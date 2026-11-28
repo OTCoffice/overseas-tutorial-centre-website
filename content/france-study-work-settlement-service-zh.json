@@ -11,7 +11,7 @@
   "socialImageVersion": "v=20261127-france-cards",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "socialImageSource": "share-only",
   "name": "法國留學",
   "directory": {
@@ -88,10 +88,14 @@
         "title": "學徒安排",
         "desc": "<p>Alternance 結合課堂與企業工作。學校錄取、企業聘用及合約生效須分別確認；拿到錄取不等於已有雇主。</p><p>先問清 apprentissage 或 professionnalisation 合約、課堂與到崗節奏、找雇主期限，以及未找到雇主時能否延期或轉自費。申請支援可涵蓋履歷、求職信與面試準備，不保證配到企業。</p>",
         "primary": {
-          "label": "課程目錄",
-          "href": "#alternance-catalogue"
+          "label": "學徒課程與工資",
+          "href": "/zh/services/france-apprenticeship/"
         },
-        "id": "apprenticeship"
+        "id": "apprenticeship",
+        "secondary": {
+          "label": "碩士完整目錄",
+          "href": "#alternance-catalogue"
+        }
       },
       {
         "tab": "alternance",
@@ -101,7 +105,7 @@
       {
         "tab": "alternance",
         "title": "薪酬條件",
-        "desc": "<p>學徒最低薪酬按年齡、培訓進度與適用集體協議計算。以第一年合約為例，18–20 歲為 SMIC 的 43%；21–25 歲取 SMIC 的 53% 與行業最低工資的 53% 中較高者；26 歲起比較完整 SMIC 與行業最低工資。</p><p>這是稅前最低計算原則，不是到手工資或 OTC 報價。縮短學制、既往合約及轉入年級可影響計算，簽約前按當期標準核對。<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2918\">官方薪酬表與試算入口</a>。</p>"
+        "desc": "<p>2026 年官方表：第一年 18–20 歲 €802.82；21–25 歲 €989.52 或行業最低工資的 53%，取較高者；26 歲起 €1,867.02 或完整行業最低工資，取較高者。金額為稅前，隨 SMIC、年齡、培訓年級及集體協議調整。</p><p>縮短學制、續約或轉入年級可能改變計算；簽約前按當期標準核對。<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2918\">官方薪酬表</a> · <a href=\"/zh/services/france-apprenticeship/\">學徒制詳細說明</a></p>"
       },
       {
         "tab": "career",
