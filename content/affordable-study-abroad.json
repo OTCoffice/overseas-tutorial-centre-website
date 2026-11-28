@@ -96,6 +96,17 @@
     "groupTitle": "全部要點",
     "cards": [
       {
+        "id": "hungary-scholarship",
+        "tab": "fund",
+        "region": "匈牙利 · 政府獎學金",
+        "title": "英授碩士｜Stipendium Hungaricum",
+        "desc": "<p>獲獎免學費，另有生活津貼及宿舍或住宿補助；仍須自備生活差額。查看具體碩士項目、派出方提名及 DIY 流程。2027/28 申請待開放。</p>",
+        "primary": {
+          "label": "查看項目 →",
+          "href": "/zh/services/hungary-scholarship/"
+        }
+      },
+      {
         "id": "topic-0",
         "tab": "choice",
         "region": "出國目的",

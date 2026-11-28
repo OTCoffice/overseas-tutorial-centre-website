@@ -32,7 +32,7 @@ const complementary=[
   ['德國','DAAD 各學科碩士獎學金','按申請地及年度查資料庫。提供津貼及其他補助，DAAD 此項一般不代付學費。','https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database?detail=50026200'],
   ['愛爾蘭','Government of Ireland International Education Scholarship','面向符合境外居籍條件的申請人。得獎年度免學費並有津貼，資助只有一年，多年課程須另作預算。','https://hea.ie/policy/internationalisation/goi-ies/'],
   ['美國','Fulbright 台灣攻讀學位獎助金','台灣有獨立申請渠道。學費、津貼及資助年限按當期獎項與院校配套確認。','https://www.fulbright.org.tw/zh-hant/graduate-study-award/'],
-  ['匈牙利','Stipendium Hungaricum','中國大陸及台灣各列有合作派出方；香港渠道須另核對。免學費及生活、住宿補助，但官方提醒補助未必覆蓋所有開支。','https://stipendiumhungaricum.hu/partners/'],
+  ['匈牙利','Stipendium Hungaricum','中國大陸及台灣各列有合作派出方；香港渠道須另核對。免學費及生活、住宿補助，但官方提醒補助未必覆蓋所有開支。','/zh/services/hungary-scholarship/'],
   ['中國大陸出境','CSC 國家公派','按具體項目核對派出條件。高水平公派研究生項目提供生活資助及指定旅費，學費須另行落實。','/zh/csc-scholarships/'],
   ['香港出境','香港卓越獎學金','有香港身分與居住要求。學費資助有上限，生活支援按經濟需要審查。','https://hkses.edb.gov.hk/tc/notes-for-applicants.html'],
   ['香港就讀','香港博士研究生獎學金 HKPFS','以津貼和研究差旅為主，學費豁免或補足由院校方案決定。','https://www.ugc.edu.hk/eng/rgc/hkphd/'],
