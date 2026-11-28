@@ -10,169 +10,407 @@
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "socialTitleZh": "歐盟聯合碩士",
-  "directory": {
-    "title": "課程與申請",
-    "searchPlaceholder": "搜尋獎學金、雅思、荷蘭",
-    "tabs": [
-      {
-        "id": "fund",
-        "label": "獎學金"
+  "guide": [
+    {
+      "id": "scholarship",
+      "tab": "fund",
+      "region": "獎學金",
+      "title": "獎學金與預算",
+      "desc": "<table><thead><tr><th>項目</th><th>獲獎學生安排</th></tr></thead><tbody><tr><td>學費</td><td>免學費及課程強制參與費用</td></tr><tr><td>補助</td><td>每月 €1,400，最長 24 個月；24 個月合計 €33,600</td></tr><tr><td>保險</td><td>項目安排綜合保險，承保地區、期限及除外責任查保單</td></tr></tbody></table><p>補助用於生活、旅費、簽證及安置開支，並非另加一筆機票報銷。「26 萬人民幣」不是固定資助額，換算隨匯率變動。預留租房押金、首筆補助到帳前的周轉金及跨國搬遷費。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
       },
-      {
-        "id": "apply",
-        "label": "申請"
+      "wide": true,
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>獎學金按每月 €1,400 乘以課程月數計算，適用全日制學習；涵蓋旅費、簽證、安置及生活開支。獲獎學生不得被收取學費或其他強制參與費；學生綜合保險由項目機構資助涵蓋。</p><p class=\"cd-source\">來源：Erasmus Mundus Action｜獎學金與機構資助。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "selection",
+      "tab": "fund",
+      "region": "獎學金",
+      "title": "獲獎條件",
+      "desc": "<p>全額獎學金按申請表現競爭，錄取可能分為獲獎、候補及自費。先確認目標入學年度仍有 EMJM 獎學金，再準備申請；曾獲 EMJM 獎學金者不能再申領同類獎學金。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
       },
-      {
-        "id": "work",
-        "label": "畢業去向"
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>獎學金面向全球優秀申請者，按聯盟的遴選程序競逐。曾獲 Erasmus Mundus 聯合碩士獎學金者，不得再獲同類獎學金。</p><p class=\"cd-source\">來源：Erasmus Mundus Action｜學生獎學金。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "degree",
+      "tab": "apply",
+      "region": "申請",
+      "title": "學制與學位",
+      "desc": "<p>課程一般為 1–2 年、60／90／120 ECTS，包含至少兩個國家的實體學習。實際兩國或三國路線按課程安排；不一定全在歐盟或申根區。畢業授予聯合學位或多個學位，依學習協議確定。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
       },
-      {
-        "id": "service",
-        "label": "OTC 服務"
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>課程長度為 1–2 學年，對應 60、90 或 120 ECTS 學分。完成後可獲至少兩所院校共同頒授的聯合學位，或由不同院校頒授的多個學位。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜修讀與學位。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "entry",
+      "tab": "apply",
+      "region": "申請",
+      "title": "本科與語言",
+      "desc": "<p>普通本科生可以按項目要求申請；歐盟沒有統一的 985／211 門檻，但課程會審查學歷認可、專業先修課、成績及相關經歷。應屆生須在碩士開課前畢業。</p><p>雅思 6.5 並非所有項目的共同門檻。逐項核對總分、單項、有效期及英語授課證明是否可替代；不能用「不卡背景」理解為不看學術表現。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+      },
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>申請人須持有本科學位，或正就讀本科最後一年，並在碩士開始前畢業。獲授予國正式認可、相當於本科程度的學歷亦可符合一般資格。具體入學要求由各課程公布。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜入學資格。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "catalogue",
+      "tab": "apply",
+      "region": "申請",
+      "title": "項目官網",
+      "desc": "<p>從 EACEA 官方目錄按學科找課程，再進入各聯盟網站核對授予學位、就讀國家、先修課及當期獎學金。人文社科、工程、環境、數據等方向均可查找，目錄收錄不等於該年度必有全獎。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+      },
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>官方學生頁面提供 Erasmus Mundus 課程目錄入口。申請人應到所選課程網站，查閱課程內容、參與大學、入學要求及申請程序。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜尋找課程。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "timeline",
+      "tab": "apply",
+      "region": "申請",
+      "title": "時間與材料",
+      "desc": "<p>多數課程在每年 10 月至次年 1 月接受下一學年申請，部分截止日期不同；以各項目獎學金截止日為準，不統一寫到 2 月。</p><p>通常準備學位或在讀證明、成績單、履歷、動機信、推薦信及語言證明；部分另需課程描述、作品或面試。2027 年入學須逐項查看 2027 intake 公告。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+      },
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>多數課程在 10 月至次年 1 月接受下一學年申請。每個課程網站會說明申請步驟及獎學金申請方式，須按個別課程的截止日期辦理。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜申請時間。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "diy",
+      "tab": "apply",
+      "region": "申請",
+      "title": "DIY 流程",
+      "desc": "<ol><li>選出專業及先修課相符的項目。</li><li>記錄獎學金與自費申請各自期限。</li><li>按項目要求準備文件及推薦人。</li><li>在聯盟官網申請，完成獎學金選項或獨立表格。</li><li>收到結果後核對資助、學習協議、簽證及住宿。</li></ol><p>學生直接向課程聯盟投遞；歐盟向大學徵集項目的資助截止日，不是學生的申請截止日。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+      },
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>學生直接向開辦課程的聯盟提交申請。課程網站載有入學條件及申請程序；應依該網站指示申請獎學金或不帶獎學金的學位名額。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜如何申請。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "netherlands",
+      "tab": "work",
+      "region": "畢業去向",
+      "title": "荷蘭求職年",
+      "desc": "<p>IND 將「申請前 3 年內取得 Erasmus Mundus 聯合碩士學位」列為求職年居留的一項資格途徑。許可有效期 1 年，仍須符合一般要求並提交申請；取得學位不會自動獲批。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
+      },
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>其中一項資格途徑，是在申請前三年內取得 Erasmus Mundus 聯合碩士學位。仍須符合一般居留要求，且未曾因同一課程取得求職年居留。許可有效期為一年，不能延長；找到工作後須按相應條件轉換居留。</p><p class=\"cd-source\">來源：IND｜高學歷人士求職年居留。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "germany",
+      "tab": "work",
+      "region": "畢業去向",
+      "title": "德國畢業求職",
+      "desc": "<p>完成德國高等院校學業者，可按德國畢業生規則申請最長 18 個月的求職居留，並須滿足生活保障等要求。須核對實際德國學位及居留身分，僅曾在德國交換一學期不能直接推定符合資格。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.make-it-in-germany.com/en/staying-in-germany-after-studies"
+      },
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>非歐盟／歐洲自由貿易聯盟國家的學生，在德國完成學業後，可申請最長十八個月的居留許可，以尋找合資格工作。應在完成學業前聯絡外國人管理局辦理；找到合適職位後，可按資格申請工作居留或歐盟藍卡。</p><p class=\"cd-source\">來源：Make it in Germany｜畢業後留德。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "france",
+      "tab": "work",
+      "region": "畢業去向",
+      "title": "法國畢業求職",
+      "desc": "<p>法國的求職／創業居留通常為 1 年，適用符合條件的法國院校畢業生。應核對所獲法國碩士或相當學歷、原居留及國籍適用規定。跨國碩士本身不是德、荷、法通用工作簽證。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=fr"
+      },
+      "more": "<p><strong>官方說明｜中文節譯</strong></p><p>在法國取得合資格碩士或同等學歷的非歐盟畢業生，可按條件申請一年期求職或創業居留。仍在法國的學生一般須持有效學生居留，並於過去十二個月內取得學位；畢業後離境者可按另一路徑在四年內申請。國籍及雙邊協定可能適用不同安排。</p><p class=\"cd-source\">來源：Service-Public｜求職或創業居留。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
+    },
+    {
+      "id": "support",
+      "tab": "service",
+      "region": "OTC 服務",
+      "title": "申請協助與費用",
+      "desc": "<p>OTC 可協助比較項目、整理材料清單、修改履歷及動機信、準備面試。初步背景梳理免費；正式諮詢、文書及申請陪跑按項目數量與服務範圍另行報價，獎學金與簽證結果由受理機構決定。</p><p>語言考試、翻譯認證、簽證、住宿等第三方開支另計。首次諮詢提供本科院校與專業、成績、語言、畢業年份及目標方向。</p>",
+      "primary": {
+        "label": "諮詢聯合碩士",
+        "href": "/consultation-chat/?source=erasmus-mundus"
       }
-    ],
-    "groupTitle": "申請指南",
-    "cards": [
-      {
-        "id": "scholarship",
-        "tab": "fund",
-        "region": "獎學金",
-        "title": "獎學金與預算",
-        "desc": "<table><thead><tr><th>項目</th><th>獲獎學生安排</th></tr></thead><tbody><tr><td>學費</td><td>免學費及課程強制參與費用</td></tr><tr><td>補助</td><td>每月 €1,400，最長 24 個月；24 個月合計 €33,600</td></tr><tr><td>保險</td><td>項目安排綜合保險，承保地區、期限及除外責任查保單</td></tr></tbody></table><p>補助用於生活、旅費、簽證及安置開支，並非另加一筆機票報銷。「26 萬人民幣」不是固定資助額，換算隨匯率變動。預留租房押金、首筆補助到帳前的周轉金及跨國搬遷費。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
-        },
-        "wide": true,
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>獎學金按每月 €1,400 乘以課程月數計算，適用全日制學習；涵蓋旅費、簽證、安置及生活開支。獲獎學生不得被收取學費或其他強制參與費；學生綜合保險由項目機構資助涵蓋。</p><p class=\"cd-source\">來源：Erasmus Mundus Action｜獎學金與機構資助。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "selection",
-        "tab": "fund",
-        "region": "獎學金",
-        "title": "獲獎條件",
-        "desc": "<p>全額獎學金按申請表現競爭，錄取可能分為獲獎、候補及自費。先確認目標入學年度仍有 EMJM 獎學金，再準備申請；曾獲 EMJM 獎學金者不能再申領同類獎學金。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>獎學金面向全球優秀申請者，按聯盟的遴選程序競逐。曾獲 Erasmus Mundus 聯合碩士獎學金者，不得再獲同類獎學金。</p><p class=\"cd-source\">來源：Erasmus Mundus Action｜學生獎學金。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "degree",
-        "tab": "apply",
-        "region": "申請",
-        "title": "學制與學位",
-        "desc": "<p>課程一般為 1–2 年、60／90／120 ECTS，包含至少兩個國家的實體學習。實際兩國或三國路線按課程安排；不一定全在歐盟或申根區。畢業授予聯合學位或多個學位，依學習協議確定。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>課程長度為 1–2 學年，對應 60、90 或 120 ECTS 學分。完成後可獲至少兩所院校共同頒授的聯合學位，或由不同院校頒授的多個學位。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜修讀與學位。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "entry",
-        "tab": "apply",
-        "region": "申請",
-        "title": "本科與語言",
-        "desc": "<p>普通本科生可以按項目要求申請；歐盟沒有統一的 985／211 門檻，但課程會審查學歷認可、專業先修課、成績及相關經歷。應屆生須在碩士開課前畢業。</p><p>雅思 6.5 並非所有項目的共同門檻。逐項核對總分、單項、有效期及英語授課證明是否可替代；不能用「不卡背景」理解為不看學術表現。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>申請人須持有本科學位，或正就讀本科最後一年，並在碩士開始前畢業。獲授予國正式認可、相當於本科程度的學歷亦可符合一般資格。具體入學要求由各課程公布。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜入學資格。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "catalogue",
-        "tab": "apply",
-        "region": "申請",
-        "title": "項目官網",
-        "desc": "<p>從 EACEA 官方目錄按學科找課程，再進入各聯盟網站核對授予學位、就讀國家、先修課及當期獎學金。人文社科、工程、環境、數據等方向均可查找，目錄收錄不等於該年度必有全獎。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>官方學生頁面提供 Erasmus Mundus 課程目錄入口。申請人應到所選課程網站，查閱課程內容、參與大學、入學要求及申請程序。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜尋找課程。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "timeline",
-        "tab": "apply",
-        "region": "申請",
-        "title": "時間與材料",
-        "desc": "<p>多數課程在每年 10 月至次年 1 月接受下一學年申請，部分截止日期不同；以各項目獎學金截止日為準，不統一寫到 2 月。</p><p>通常準備學位或在讀證明、成績單、履歷、動機信、推薦信及語言證明；部分另需課程描述、作品或面試。2027 年入學須逐項查看 2027 intake 公告。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>多數課程在 10 月至次年 1 月接受下一學年申請。每個課程網站會說明申請步驟及獎學金申請方式，須按個別課程的截止日期辦理。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜申請時間。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "diy",
-        "tab": "apply",
-        "region": "申請",
-        "title": "DIY 流程",
-        "desc": "<ol><li>選出專業及先修課相符的項目。</li><li>記錄獎學金與自費申請各自期限。</li><li>按項目要求準備文件及推薦人。</li><li>在聯盟官網申請，完成獎學金選項或獨立表格。</li><li>收到結果後核對資助、學習協議、簽證及住宿。</li></ol><p>學生直接向課程聯盟投遞；歐盟向大學徵集項目的資助截止日，不是學生的申請截止日。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>學生直接向開辦課程的聯盟提交申請。課程網站載有入學條件及申請程序；應依該網站指示申請獎學金或不帶獎學金的學位名額。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜如何申請。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "netherlands",
-        "tab": "work",
-        "region": "畢業去向",
-        "title": "荷蘭求職年",
-        "desc": "<p>IND 將「申請前 3 年內取得 Erasmus Mundus 聯合碩士學位」列為求職年居留的一項資格途徑。許可有效期 1 年，仍須符合一般要求並提交申請；取得學位不會自動獲批。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>其中一項資格途徑，是在申請前三年內取得 Erasmus Mundus 聯合碩士學位。仍須符合一般居留要求，且未曾因同一課程取得求職年居留。許可有效期為一年，不能延長；找到工作後須按相應條件轉換居留。</p><p class=\"cd-source\">來源：IND｜高學歷人士求職年居留。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "germany",
-        "tab": "work",
-        "region": "畢業去向",
-        "title": "德國畢業求職",
-        "desc": "<p>完成德國高等院校學業者，可按德國畢業生規則申請最長 18 個月的求職居留，並須滿足生活保障等要求。須核對實際德國學位及居留身分，僅曾在德國交換一學期不能直接推定符合資格。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.make-it-in-germany.com/en/staying-in-germany-after-studies"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>非歐盟／歐洲自由貿易聯盟國家的學生，在德國完成學業後，可申請最長十八個月的居留許可，以尋找合資格工作。應在完成學業前聯絡外國人管理局辦理；找到合適職位後，可按資格申請工作居留或歐盟藍卡。</p><p class=\"cd-source\">來源：Make it in Germany｜畢業後留德。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "france",
-        "tab": "work",
-        "region": "畢業去向",
-        "title": "法國畢業求職",
-        "desc": "<p>法國的求職／創業居留通常為 1 年，適用符合條件的法國院校畢業生。應核對所獲法國碩士或相當學歷、原居留及國籍適用規定。跨國碩士本身不是德、荷、法通用工作簽證。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=fr"
-        },
-        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>在法國取得合資格碩士或同等學歷的非歐盟畢業生，可按條件申請一年期求職或創業居留。仍在法國的學生一般須持有效學生居留，並於過去十二個月內取得學位；畢業後離境者可按另一路徑在四年內申請。國籍及雙邊協定可能適用不同安排。</p><p class=\"cd-source\">來源：Service-Public｜求職或創業居留。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
-      },
-      {
-        "id": "support",
-        "tab": "service",
-        "region": "OTC 服務",
-        "title": "申請協助與費用",
-        "desc": "<p>OTC 可協助比較項目、整理材料清單、修改履歷及動機信、準備面試。初步背景梳理免費；正式諮詢、文書及申請陪跑按項目數量與服務範圍另行報價，獎學金與簽證結果由受理機構決定。</p><p>語言考試、翻譯認證、簽證、住宿等第三方開支另計。首次諮詢提供本科院校與專業、成績、語言、畢業年份及目標方向。</p>",
-        "primary": {
-          "label": "諮詢聯合碩士",
-          "href": "/consultation-chat/?source=erasmus-mundus"
-        }
-      },
-      {
-        "id": "related",
-        "tab": "service",
-        "region": "OTC 服務",
-        "title": "相關服務",
-        "desc": "<p><a href=\"/zh/services/affordable-study-abroad/\">低成本留學</a></p><p><a href=\"/zh/government-scholarships/\">政府獎學金</a></p><p><a href=\"/zh/application-fees/\">申請服務收費</a></p>"
-      }
-    ],
-    "footer": "資料核對：2026 年 11 月 28 日。具體招生、獎學金及居留條件以所附官方來源與當期公告為準。"
-  }
+    },
+    {
+      "id": "related",
+      "tab": "service",
+      "region": "OTC 服務",
+      "title": "相關服務",
+      "desc": "<p><a href=\"/zh/services/affordable-study-abroad/\">低成本留學</a></p><p><a href=\"/zh/government-scholarships/\">政府獎學金</a></p><p><a href=\"/zh/application-fees/\">申請服務收費</a></p>"
+    }
+  ],
+  "programmes": [
+    {
+      "id": "globe",
+      "subject": "environment",
+      "fund": "emjm",
+      "status": "open",
+      "code": "GLOBE",
+      "title": "全球變化與生物多樣性",
+      "region": "西班牙 · 英國 · 葡萄牙",
+      "duration": "2 年 · 120 ECTS",
+      "language": "IELTS 5.5／CEFR B2",
+      "background": "生物、農業、環境、林業等相關本科",
+      "deadline": "2027-01-04｜首輪",
+      "badge": "全獎可申請",
+      "intro": "生態保育與環境管理；三國學期＋墨西哥暑校。",
+      "url": "https://globe-master.eu/apply/",
+      "details": [
+        [
+          "申請條件",
+          "相關理學本科或同等學歷，至少 180 ECTS。英語最低 B2；IELTS 最低 5.5。一般英語授課證明（MOI）不獲接受，特定英語國家國籍或學歷可按官方規則豁免。"
+        ],
+        [
+          "申請與資助",
+          "首輪至 2027 年 1 月 4 日，先填網上表格、提供動機短片與推薦人資料；入圍者再提交證明。EMJM 獎學金按競爭遴選，涵蓋參與費及 24 個月每月 €1,400。"
+        ],
+        [
+          "學習安排",
+          "兩年 120 ECTS；在馬德里、班戈、里斯本學習，並設墨西哥暑校。"
+        ]
+      ],
+      "sources": [
+        [
+          "申請及獎學金",
+          "https://globe-master.eu/apply/"
+        ],
+        [
+          "課程與流動安排",
+          "https://globe-master.eu/the-programme/"
+        ]
+      ]
+    },
+    {
+      "id": "journalism",
+      "subject": "social",
+      "fund": "emjm",
+      "status": "open",
+      "code": "Mundus Journalism",
+      "title": "新聞、媒體與全球化",
+      "region": "丹麥 → 荷／德／英／捷其中一國",
+      "duration": "2 年",
+      "language": "IELTS 7.0｜單項依路線",
+      "background": "本科學位；重視新聞及媒體經驗",
+      "deadline": "2027-01-10 13:00 CET",
+      "badge": "全獎可申請",
+      "intro": "首年奧胡斯，次年選政治傳播、文化或其他專修。",
+      "url": "https://mundusjournalism.com/admissions",
+      "details": [
+        [
+          "學位與語言",
+          "應屆生可申請，但須在 8 月 1 日前完成本科。英語須達 C1；IELTS 總分 7.0，阿姆斯特丹路線各單項至少 6.5，倫敦、慕尼黑及布拉格路線各單項至少 6.0；測試形式與豁免依路線不同。"
+        ],
+        [
+          "申請與資助",
+          "2027 年 1 月 10 日 13:00 CET 截止。同一申請同時競逐錄取與獎學金；2027–2029 屆預計提供 10–15 個 EMJM 名額，獲獎者免兩年學費，並獲最長 24 個月每月 €1,400。"
+        ],
+        [
+          "學習安排",
+          "第一年在丹麥，第二年按所選專修到荷蘭、德國、英國或捷克。"
+        ]
+      ],
+      "sources": [
+        [
+          "招生與獎學金",
+          "https://mundusjournalism.com/admissions"
+        ],
+        [
+          "語言及入學要求",
+          "https://mundusjournalism.com/admissions/admission-requirements"
+        ],
+        [
+          "申請期限",
+          "https://mundusjournalism.com/admissions/application-process"
+        ]
+      ]
+    },
+    {
+      "id": "imesc",
+      "subject": "engineering",
+      "fund": "emjm",
+      "status": "open",
+      "code": "i-MESC",
+      "title": "能源儲存與轉換材料",
+      "region": "波蘭 · 法國 · 西班牙／斯洛文尼亞等",
+      "duration": "2 年",
+      "language": "IELTS 6.5｜可按條件用 MOI",
+      "background": "化學、物理、化工、材料等本科",
+      "deadline": "2027-01-26 12:00 巴黎｜暫定",
+      "badge": "獎學金競逐",
+      "intro": "電池與能源材料方向，三學期課程＋研究論文。",
+      "url": "https://i-mesc.eu/application/student",
+      "details": [
+        [
+          "學歷與語言",
+          "本科至少 180 ECTS，主要接受化學、物理、化工、材料或電化學建模背景。IELTS 最低 6.5；此前以英語修讀者可提供院校英語授課證明。"
+        ],
+        [
+          "申請文件",
+          "需成績單、最多兩頁 Europass 履歷、兩封指定格式推薦信及不超過兩分鐘的自我介紹與動機短片。2027 年 1 月 26 日巴黎時間中午 12 時為暫定截止。"
+        ],
+        [
+          "資助與流動",
+          "申請自動納入 EMJM 或產業獎學金遴選，錄取不保證資助。首兩學期在華沙、圖盧茲，第三學期依路線分流，末學期完成研究論文。"
+        ]
+      ],
+      "sources": [
+        [
+          "申請與獎學金",
+          "https://i-mesc.eu/application/student"
+        ],
+        [
+          "本科要求",
+          "https://i-mesc.eu/application/admission-criteria"
+        ],
+        [
+          "跨國路線",
+          "https://i-mesc.eu/the-master/documentation"
+        ]
+      ]
+    },
+    {
+      "id": "globed",
+      "subject": "social",
+      "fund": "emjm",
+      "status": "upcoming",
+      "code": "GLOBED",
+      "title": "教育政策與全球發展",
+      "region": "西班牙 → 英國／德國／塞浦路斯",
+      "duration": "2 年 · 120 ECTS",
+      "language": "IELTS 7.0｜寫作 6.5",
+      "background": "教育、社會學、政治等相關本科",
+      "deadline": "預計 2027 年 1 月中至 2 月中",
+      "badge": "待開放 · 有全獎",
+      "intro": "教育與國際發展研究，包含實習、田野及論文。",
+      "url": "https://globed.eu/admission-selection/",
+      "details": [
+        [
+          "學術與語言",
+          "相關本科至少三年／180 ECTS；最低平均分 7/10 或 GPA 2.75/4。IELTS 總分至少 7.0，各單項至少 6.0，寫作至少 6.5。"
+        ],
+        [
+          "申請文件",
+          "須用 Europass 履歷，附學位、成績及一頁動機信。未及取得語言證明者，可依 FAQ 的指定程序申請有條件錄取。"
+        ],
+        [
+          "2027 屆與課程",
+          "官方預計 2027 年 1 月中至 2 月中開放，確切日期待公告；本屆可競逐 EMJM 獎學金。首學期在巴塞隆納，第二學期分流至格拉斯哥、不來梅或塞浦路斯；共兩年 120 ECTS。"
+        ]
+      ],
+      "sources": [
+        [
+          "入學條件",
+          "https://globed.eu/admission-selection/"
+        ],
+        [
+          "2027 申請期",
+          "https://globed.eu/faq/"
+        ],
+        [
+          "學習安排",
+          "https://globed.eu/study-program/"
+        ]
+      ]
+    },
+    {
+      "id": "emai",
+      "subject": "engineering",
+      "fund": "waiver",
+      "status": "open",
+      "code": "EMAI",
+      "title": "人工智能",
+      "region": "西班牙 · 意大利 · 荷蘭 · 斯洛文尼亞聯盟",
+      "duration": "2 年 · 120 ECTS",
+      "language": "IELTS 6.5 各單項｜另列 C1",
+      "background": "計算機、工程、數學等相關本科",
+      "deadline": "2027-02-02 23:59 CET｜減免",
+      "badge": "本屆無 EMJM 全獎",
+      "intro": "人工智能理論與應用；本屆有 4 個全額學費減免。",
+      "url": "https://www.upf.edu/web/emai/access-admission",
+      "details": [
+        [
+          "入學與語言",
+          "相關本科至少 180 ECTS，數學、編程及計算機課程各至少 12 ECTS。官方 IELTS 表列總分及各單項至少 6.5，並另列 CEFR C1；申請前須確認證書符合完整要求。"
+        ],
+        [
+          "2027–2029 資助",
+          "本屆不提供 EMJM 獎學金；另有 4 個全額學費減免，歐盟與非歐盟各 2 個。減免包含兩年學費及健康保險，不是每月生活津貼。"
+        ],
+        [
+          "期限與學制",
+          "學費減免申請至 2027 年 2 月 2 日 23:59 CET；全球自費申請至 6 月 5 日 23:59 CEST。兩年 120 ECTS，由巴塞隆納、羅馬、奈梅亨及盧布爾雅那院校組成聯盟。"
+        ]
+      ],
+      "sources": [
+        [
+          "入學及期限",
+          "https://www.upf.edu/web/emai/access-admission"
+        ],
+        [
+          "本屆資助",
+          "https://www.upf.edu/en/web/emai/scholarships-fees"
+        ],
+        [
+          "課程與聯盟",
+          "https://www.upf.edu/en/web/emai/about-this-master"
+        ]
+      ]
+    },
+    {
+      "id": "imete",
+      "subject": "environment",
+      "fund": "self",
+      "status": "open",
+      "code": "IMETE",
+      "title": "環境技術與工程",
+      "region": "捷克 · 荷蘭 · 比利時",
+      "duration": "2 年",
+      "language": "依 IHE 英語要求｜詳見官網",
+      "background": "相關本科；應屆生可附在讀證明",
+      "deadline": "2027-03-15｜自費",
+      "badge": "本屆自費",
+      "intro": "水與污水處理、環境工程；本屆無 EMJM 獎學金。",
+      "url": "https://www.imete.eu/faqs",
+      "details": [
+        [
+          "本屆資助與期限",
+          "2027–2029 屆不再提供 EMJM 獎學金，可按自費減免學費修讀；生活、旅費等須自行負擔。官網公布自費申請於 2027 年 3 月 15 日截止。"
+        ],
+        [
+          "文件與語言",
+          "應屆本科生可提交在讀證明及已修、未修課程資料；須在開課年度 8 月 15 日前提供有效學位證明。英語測試及豁免按 IHE 要求；一般院校 MOI 不獲接受。"
+        ],
+        [
+          "學習安排",
+          "兩年課程，前三學期依次在布拉格、代爾夫特與根特，末學期於合作院校進行研究。"
+        ]
+      ],
+      "sources": [
+        [
+          "申請 FAQ",
+          "https://www.imete.eu/faqs"
+        ],
+        [
+          "本屆公告與流動安排",
+          "https://www.imete.eu/"
+        ],
+        [
+          "申請入口",
+          "https://www.imete.eu/applications-and-scholarships"
+        ]
+      ]
+    }
+  ]
 }
