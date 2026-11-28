@@ -43,7 +43,8 @@
           "label": "官方說明",
           "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
         },
-        "wide": true
+        "wide": true,
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>獎學金按每月 €1,400 乘以課程月數計算，適用全日制學習；涵蓋旅費、簽證、安置及生活開支。獲獎學生不得被收取學費或其他強制參與費；學生綜合保險由項目機構資助涵蓋。</p><p class=\"cd-source\">來源：Erasmus Mundus Action｜獎學金與機構資助。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "selection",
@@ -54,7 +55,8 @@
         "primary": {
           "label": "官方說明",
           "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
-        }
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>獎學金面向全球優秀申請者，按聯盟的遴選程序競逐。曾獲 Erasmus Mundus 聯合碩士獎學金者，不得再獲同類獎學金。</p><p class=\"cd-source\">來源：Erasmus Mundus Action｜學生獎學金。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "degree",
@@ -65,7 +67,8 @@
         "primary": {
           "label": "官方說明",
           "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        }
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>課程長度為 1–2 學年，對應 60、90 或 120 ECTS 學分。完成後可獲至少兩所院校共同頒授的聯合學位，或由不同院校頒授的多個學位。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜修讀與學位。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "entry",
@@ -76,7 +79,8 @@
         "primary": {
           "label": "官方說明",
           "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        }
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>申請人須持有本科學位，或正就讀本科最後一年，並在碩士開始前畢業。獲授予國正式認可、相當於本科程度的學歷亦可符合一般資格。具體入學要求由各課程公布。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜入學資格。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "catalogue",
@@ -85,9 +89,10 @@
         "title": "項目官網",
         "desc": "<p>從 EACEA 官方目錄按學科找課程，再進入各聯盟網站核對授予學位、就讀國家、先修課及當期獎學金。人文社科、工程、環境、數據等方向均可查找，目錄收錄不等於該年度必有全獎。</p>",
         "primary": {
-          "label": "查找聯合碩士",
-          "href": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
-        }
+          "label": "官方說明",
+          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>官方學生頁面提供 Erasmus Mundus 課程目錄入口。申請人應到所選課程網站，查閱課程內容、參與大學、入學要求及申請程序。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜尋找課程。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "timeline",
@@ -98,7 +103,8 @@
         "primary": {
           "label": "官方說明",
           "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
-        }
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>多數課程在 10 月至次年 1 月接受下一學年申請。每個課程網站會說明申請步驟及獎學金申請方式，須按個別課程的截止日期辦理。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜申請時間。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "diy",
@@ -107,9 +113,10 @@
         "title": "DIY 流程",
         "desc": "<ol><li>選出專業及先修課相符的項目。</li><li>記錄獎學金與自費申請各自期限。</li><li>按項目要求準備文件及推薦人。</li><li>在聯盟官網申請，完成獎學金選項或獨立表格。</li><li>收到結果後核對資助、學習協議、簽證及住宿。</li></ol><p>學生直接向課程聯盟投遞；歐盟向大學徵集項目的資助截止日，不是學生的申請截止日。</p>",
         "primary": {
-          "label": "官方課程目錄",
-          "href": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
-        }
+          "label": "官方說明",
+          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>學生直接向開辦課程的聯盟提交申請。課程網站載有入學條件及申請程序；應依該網站指示申請獎學金或不帶獎學金的學位名額。</p><p class=\"cd-source\">來源：Erasmus Mundus Joint Masters｜如何申請。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "netherlands",
@@ -120,7 +127,8 @@
         "primary": {
           "label": "官方說明",
           "href": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
-        }
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>其中一項資格途徑，是在申請前三年內取得 Erasmus Mundus 聯合碩士學位。仍須符合一般居留要求，且未曾因同一課程取得求職年居留。許可有效期為一年，不能延長；找到工作後須按相應條件轉換居留。</p><p class=\"cd-source\">來源：IND｜高學歷人士求職年居留。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "germany",
@@ -131,7 +139,8 @@
         "primary": {
           "label": "官方說明",
           "href": "https://www.make-it-in-germany.com/en/staying-in-germany-after-studies"
-        }
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>非歐盟／歐洲自由貿易聯盟國家的學生，在德國完成學業後，可申請最長十八個月的居留許可，以尋找合資格工作。應在完成學業前聯絡外國人管理局辦理；找到合適職位後，可按資格申請工作居留或歐盟藍卡。</p><p class=\"cd-source\">來源：Make it in Germany｜畢業後留德。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "france",
@@ -142,7 +151,8 @@
         "primary": {
           "label": "官方說明",
           "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=fr"
-        }
+        },
+        "more": "<p><strong>官方說明｜中文節譯</strong></p><p>在法國取得合資格碩士或同等學歷的非歐盟畢業生，可按條件申請一年期求職或創業居留。仍在法國的學生一般須持有效學生居留，並於過去十二個月內取得學位；畢業後離境者可按另一路徑在四年內申請。國籍及雙邊協定可能適用不同安排。</p><p class=\"cd-source\">來源：Service-Public｜求職或創業居留。核對：2026 年 11 月 28 日。此為相關段落的中文節譯，非官方譯文；完整條件請閱原文。</p>"
       },
       {
         "id": "support",
