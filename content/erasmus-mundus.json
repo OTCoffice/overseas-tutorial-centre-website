@@ -1,0 +1,168 @@
+{
+  "slug": "erasmus-mundus",
+  "path": "/zh/services/erasmus-mundus/",
+  "name": "歐盟聯合碩士",
+  "titleZh": "Erasmus Mundus 歐盟聯合碩士｜獎學金、DIY 申請與畢業求職｜海外督導 OTC",
+  "summaryZh": "普通本科生可按項目要求申請 Erasmus Mundus 聯合碩士，競逐每月 €1,400 獎學金。查閱申請材料、官方目錄、跨國學習及荷德法畢業求職條件。",
+  "shareImageZh": "/assets/social/erasmus-mundus-share-20261128.png",
+  "socialImageVersion": "v=20261128-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "歐盟聯合碩士",
+  "directory": {
+    "title": "課程與申請",
+    "searchPlaceholder": "搜尋獎學金、雅思、荷蘭",
+    "tabs": [
+      {
+        "id": "fund",
+        "label": "獎學金"
+      },
+      {
+        "id": "apply",
+        "label": "申請"
+      },
+      {
+        "id": "work",
+        "label": "畢業去向"
+      },
+      {
+        "id": "service",
+        "label": "OTC 服務"
+      }
+    ],
+    "groupTitle": "申請指南",
+    "cards": [
+      {
+        "id": "scholarship",
+        "tab": "fund",
+        "region": "獎學金",
+        "title": "獎學金與預算",
+        "desc": "<table><thead><tr><th>項目</th><th>獲獎學生安排</th></tr></thead><tbody><tr><td>學費</td><td>免學費及課程強制參與費用</td></tr><tr><td>補助</td><td>每月 €1,400，最長 24 個月；24 個月合計 €33,600</td></tr><tr><td>保險</td><td>項目安排綜合保險，承保地區、期限及除外責任查保單</td></tr></tbody></table><p>補助用於生活、旅費、簽證及安置開支，並非另加一筆機票報銷。「26 萬人民幣」不是固定資助額，換算隨匯率變動。預留租房押金、首筆補助到帳前的周轉金及跨國搬遷費。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
+        },
+        "wide": true
+      },
+      {
+        "id": "selection",
+        "tab": "fund",
+        "region": "獎學金",
+        "title": "獲獎條件",
+        "desc": "<p>全額獎學金按申請表現競爭，錄取可能分為獲獎、候補及自費。先確認目標入學年度仍有 EMJM 獎學金，再準備申請；曾獲 EMJM 獎學金者不能再申領同類獎學金。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
+        }
+      },
+      {
+        "id": "degree",
+        "tab": "apply",
+        "region": "申請",
+        "title": "學制與學位",
+        "desc": "<p>課程一般為 1–2 年、60／90／120 ECTS，包含至少兩個國家的實體學習。實際兩國或三國路線按課程安排；不一定全在歐盟或申根區。畢業授予聯合學位或多個學位，依學習協議確定。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      },
+      {
+        "id": "entry",
+        "tab": "apply",
+        "region": "申請",
+        "title": "本科與語言",
+        "desc": "<p>普通本科生可以按項目要求申請；歐盟沒有統一的 985／211 門檻，但課程會審查學歷認可、專業先修課、成績及相關經歷。應屆生須在碩士開課前畢業。</p><p>雅思 6.5 並非所有項目的共同門檻。逐項核對總分、單項、有效期及英語授課證明是否可替代；不能用「不卡背景」理解為不看學術表現。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      },
+      {
+        "id": "catalogue",
+        "tab": "apply",
+        "region": "申請",
+        "title": "項目官網",
+        "desc": "<p>從 EACEA 官方目錄按學科找課程，再進入各聯盟網站核對授予學位、就讀國家、先修課及當期獎學金。人文社科、工程、環境、數據等方向均可查找，目錄收錄不等於該年度必有全獎。</p>",
+        "primary": {
+          "label": "查找聯合碩士",
+          "href": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+        }
+      },
+      {
+        "id": "timeline",
+        "tab": "apply",
+        "region": "申請",
+        "title": "時間與材料",
+        "desc": "<p>多數課程在每年 10 月至次年 1 月接受下一學年申請，部分截止日期不同；以各項目獎學金截止日為準，不統一寫到 2 月。</p><p>通常準備學位或在讀證明、成績單、履歷、動機信、推薦信及語言證明；部分另需課程描述、作品或面試。2027 年入學須逐項查看 2027 intake 公告。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      },
+      {
+        "id": "diy",
+        "tab": "apply",
+        "region": "申請",
+        "title": "DIY 流程",
+        "desc": "<ol><li>選出專業及先修課相符的項目。</li><li>記錄獎學金與自費申請各自期限。</li><li>按項目要求準備文件及推薦人。</li><li>在聯盟官網申請，完成獎學金選項或獨立表格。</li><li>收到結果後核對資助、學習協議、簽證及住宿。</li></ol><p>學生直接向課程聯盟投遞；歐盟向大學徵集項目的資助截止日，不是學生的申請截止日。</p>",
+        "primary": {
+          "label": "官方課程目錄",
+          "href": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+        }
+      },
+      {
+        "id": "netherlands",
+        "tab": "work",
+        "region": "畢業去向",
+        "title": "荷蘭求職年",
+        "desc": "<p>IND 將「申請前 3 年內取得 Erasmus Mundus 聯合碩士學位」列為求職年居留的一項資格途徑。許可有效期 1 年，仍須符合一般要求並提交申請；取得學位不會自動獲批。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
+        }
+      },
+      {
+        "id": "germany",
+        "tab": "work",
+        "region": "畢業去向",
+        "title": "德國畢業求職",
+        "desc": "<p>完成德國高等院校學業者，可按德國畢業生規則申請最長 18 個月的求職居留，並須滿足生活保障等要求。須核對實際德國學位及居留身分，僅曾在德國交換一學期不能直接推定符合資格。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.make-it-in-germany.com/en/staying-in-germany-after-studies"
+        }
+      },
+      {
+        "id": "france",
+        "tab": "work",
+        "region": "畢業去向",
+        "title": "法國畢業求職",
+        "desc": "<p>法國的求職／創業居留通常為 1 年，適用符合條件的法國院校畢業生。應核對所獲法國碩士或相當學歷、原居留及國籍適用規定。跨國碩士本身不是德、荷、法通用工作簽證。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319?lang=fr"
+        }
+      },
+      {
+        "id": "support",
+        "tab": "service",
+        "region": "OTC 服務",
+        "title": "申請協助與費用",
+        "desc": "<p>OTC 可協助比較項目、整理材料清單、修改履歷及動機信、準備面試。初步背景梳理免費；正式諮詢、文書及申請陪跑按項目數量與服務範圍另行報價，獎學金與簽證結果由受理機構決定。</p><p>語言考試、翻譯認證、簽證、住宿等第三方開支另計。首次諮詢提供本科院校與專業、成績、語言、畢業年份及目標方向。</p>",
+        "primary": {
+          "label": "諮詢聯合碩士",
+          "href": "/consultation-chat/?source=erasmus-mundus"
+        }
+      },
+      {
+        "id": "related",
+        "tab": "service",
+        "region": "OTC 服務",
+        "title": "相關服務",
+        "desc": "<p><a href=\"/zh/services/affordable-study-abroad/\">低成本留學</a></p><p><a href=\"/zh/government-scholarships/\">政府獎學金</a></p><p><a href=\"/zh/application-fees/\">申請服務收費</a></p>"
+      }
+    ],
+    "footer": "資料核對：2026 年 11 月 28 日。具體招生、獎學金及居留條件以所附官方來源與當期公告為準。"
+  }
+}
