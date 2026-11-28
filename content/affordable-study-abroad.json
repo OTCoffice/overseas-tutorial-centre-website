@@ -96,6 +96,17 @@
     "groupTitle": "全部要點",
     "cards": [
       {
+        "id": "japan-care-study",
+        "tab": "study",
+        "region": "日本 · 介護職業教育",
+        "title": "介護留學與修學貸款",
+        "desc": "<p>介護學校、法人支援與無息貸款；核對自付差額、工作五年免還及國家資格要求。</p>",
+        "primary": {
+          "label": "查看學校與資助",
+          "href": "/zh/services/japan-care-study/"
+        }
+      },
+      {
         "id": "france-apprenticeship",
         "tab": "study",
         "region": "法國 · 帶薪職業教育",

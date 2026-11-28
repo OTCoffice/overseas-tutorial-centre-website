@@ -993,5 +993,6 @@
   "資格與薪酬核對"
  ]
 },
-  {"route": "/zh/services/uk-admissions-rules/", "slug": "uk-admissions-rules", "head": "隱藏錄取法則", "en": "UK Admissions · 2027", "items": ["醫療專科與跨行業", "科目・EPQ・轉專業", "10 個官方課程案例"]}
+  {"route": "/zh/services/uk-admissions-rules/", "slug": "uk-admissions-rules", "head": "隱藏錄取法則", "en": "UK Admissions · 2027", "items": ["醫療專科與跨行業", "科目・EPQ・轉專業", "10 個官方課程案例"]},
+  {"route": "/zh/services/japan-care-study/", "slug": "japan-care-study", "head": "日本介護留學", "en": "Care Worker Study in Japan", "items": ["法人支援與貸款", "國家資格與免還", "學校・資助・在留"]}
 ]

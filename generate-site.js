@@ -159,3 +159,5 @@ require('./scripts/render-academic-appeal-service.cjs');
 
 // Preserve the admissions rule directory and its source-backed entries.
 require('./scripts/render-uk-admissions-rules.cjs');
+
+require('./scripts/render-japan-care-study.cjs');

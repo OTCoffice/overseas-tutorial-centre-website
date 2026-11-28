@@ -1,0 +1,193 @@
+{
+  "slug": "japan-care-study",
+  "path": "/zh/services/japan-care-study/",
+  "name": "日本介護留學",
+  "titleZh": "日本介護留學｜法人支援、修學貸款與介護在留資格｜海外督導 OTC",
+  "summaryZh": "比較介護專門學校、法人支援與無息修學貸款，核對日語、免還條件、國家考試及介護在留資格。低成本路線須逐項計算自付差額。",
+  "shareImageZh": "/assets/social/japan-care-study-share-20261128.png",
+  "socialImageVersion": "v=20261128-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "日本介護留學",
+  "programmes": [
+    {
+      "id": "tcw",
+      "subject": "school",
+      "fund": "school",
+      "status": "check",
+      "region": "東京",
+      "code": "東京福祉專門學校",
+      "title": "介護福祉士科＋設施獎學金",
+      "duration": "2 年",
+      "background": "學校與設施分別選拔；出席率至少 90%",
+      "language": "按留學生入學及面試要求",
+      "intro": "由介護設施擔任修學資金保證人，配合畢業後工作；仍有自付學費，並非零元。",
+      "deadline": "頁面標示本年度設施獎學金已截止；下屆另核",
+      "url": "https://www.tcw.ac.jp/user/foreign-students",
+      "details": [
+        [
+          "支援與限制",
+          "校方列兩年介護福祉士科的設施獎學金制度，由設施擔任修學資金保證人；畢業後工作滿五年以上可按條件免還，中途離開可能須還款。"
+        ],
+        [
+          "申請及自付",
+          "須參加留學生開放日及設施獎學金說明會，原就讀學校畢業時出席率至少 90%。官網列兩年學費支付 80 萬日圓、合格後先繳 40 萬日圓；其他費用及新屆金額另核。"
+        ],
+        [
+          "目前狀態",
+          "本年度制度利用已截止。官網亦有一般課程 2027 預計學費資料，不能據此認定獎學金仍可申請。中文入口為自動翻譯，不代表有中文專員。"
+        ]
+      ],
+      "badge": "本年度已截止",
+      "sources": [
+        [
+          "官方項目說明",
+          "https://www.tcw.ac.jp/user/foreign-students"
+        ]
+      ]
+    },
+    {
+      "id": "nippku",
+      "subject": "school",
+      "fund": "school",
+      "status": "check",
+      "region": "東京",
+      "code": "日本福祉教育專門學校",
+      "title": "介護福祉學科｜留學生入試",
+      "duration": "2 年",
+      "background": "2026 簡章：18 歲以上、12 年教育",
+      "language": "N2 或簡章列出的其他日語／在日學習條件",
+      "intro": "N2 並非唯一入學證明；另有日本語校修讀及其他測試途徑，貸款須另做保證人面談。",
+      "deadline": "本次取得 2026 簡章；2027 名額及資助須另核",
+      "url": "https://www.nippku.ac.jp/wp-content/uploads/2025/12/Admission-Guidelines-for-International-Students.pdf",
+      "details": [
+        [
+          "學歷與日語",
+          "2026 簡章列 18 歲以上且完成 12 年教育。日語等條件可包括 N2、EJU 日語 200 分、BJT 400 分，或指定日本語教育機構修讀六個月以上且出席率 90% 以上等途徑。"
+        ],
+        [
+          "貸款申請",
+          "希望使用修學資金貸款的學生，提交申請文件前須與保證人面談；錄取並不自動等於貸款批准。"
+        ],
+        [
+          "屆別",
+          "這份文件明確是 2026 年 4 月招生。只用作課程與條件參考，不能當成現正開放的 2027 招生。"
+        ]
+      ],
+      "badge": "2027 待核",
+      "sources": [
+        [
+          "官方項目說明",
+          "https://www.nippku.ac.jp/wp-content/uploads/2025/12/Admission-Guidelines-for-International-Students.pdf"
+        ]
+      ]
+    },
+    {
+      "id": "kanagawa",
+      "subject": "loan",
+      "fund": "loan",
+      "status": "check",
+      "region": "神奈川縣",
+      "code": "神奈川縣社會福祉協議會",
+      "title": "介護福祉士修學資金貸款",
+      "duration": "養成設施正規修業期間",
+      "background": "在學、學校推薦、保證人及縣內就業意向",
+      "language": "有官方中文說明；面談語言另問",
+      "intro": "修學資金每月最高 5 萬日圓；另有條件式準備金及生活費加算，須經學校申請。",
+      "deadline": "2026 年度募集已結束；2027 待公告",
+      "url": "https://www.kfjc.jp/news/detail.asp?id=20447",
+      "details": [
+        [
+          "資金分類",
+          "每月最高 5 萬日圓是修學資金；入學與就職準備金各最高 20 萬、考試對策費每年度最高 4 萬。生活費加算另有資格及金額規則，並非人人額外領取 5 萬。"
+        ],
+        [
+          "保證與免還",
+          "須有連帶保證人；支援外國留學生就業的法人可按規定擔保。一般須資格註冊後一年內在縣內相關設施開始工作，原則常勤連續五年後申請免還。"
+        ],
+        [
+          "考試與退出",
+          "官方列 2027 年 4 月以後畢業者，須於畢業年度的翌々年度前合格及註冊。退學可能從翌月開始還款；未達免還條件須償還。申請經在讀學校推薦，本年度已截止。"
+        ]
+      ],
+      "badge": "有中文資料",
+      "sources": [
+        [
+          "官方項目說明",
+          "https://www.kfjc.jp/news/detail.asp?id=20447"
+        ],
+        [
+          "厚生勞動省：無息貸款制度",
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/newpage_15126.html"
+        ]
+      ]
+    },
+    {
+      "id": "yamaguchi",
+      "subject": "support",
+      "fund": "support",
+      "status": "check",
+      "region": "山口縣",
+      "code": "山口縣福祉人材中心",
+      "title": "外國介護留學生獎學金支援",
+      "duration": "日本語校學費支援最長 1 年",
+      "background": "須有縣內接收介護設施及相關在學計畫",
+      "language": "學校與法人各自審核",
+      "intro": "政府補助向留學生提供學費、住宿支援的介護設施；學生不能直接申領這筆政府補助。",
+      "deadline": "法人 2026 年度申請：7 月 1 日至 12 月 25 日",
+      "url": "https://yamaguchi-fjc.jp/student/",
+      "details": [
+        [
+          "誰來申請",
+          "此制度補助縣內介護設施向外國留學生給付的部分獎學金，不直接補助學生本人。對象為以進入介護養成設施為前提的縣內日本語校學生，以及縣內介護養成設施學生。"
+        ],
+        [
+          "支援範圍",
+          "包括日本語校學費及在學住宿費；語校學費期間最長一年，住宿可涵蓋語校最長一年及介護養成設施二至三年。實際學生可獲多少，取決於接收法人方案。"
+        ],
+        [
+          "申請節點",
+          "2026 年度法人申請期為 7 月 1 日至 12 月 25 日；這不是學生入學截止。先向中心詢問參與設施與接收程序，再取得法人書面給付條件。"
+        ]
+      ],
+      "badge": "法人申請中",
+      "sources": [
+        [
+          "官方項目說明",
+          "https://yamaguchi-fjc.jp/student/"
+        ]
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "id": "cost",
+      "tab": "fund",
+      "title": "「0 成本」怎樣計算",
+      "desc": "<p>公費修學貸款屬無息借款，常見上限為每月 5 萬日圓，另有入學、就職及考試準備金；它不是「學費全免再送 5 萬生活費」。生活費加算、法人給付與私人墊款須各看條款，不可假定可以重複領取。</p><p>先列語言學費、學校自付差額、機票、簽證、住宿押金、保險及日常生活費，再核對款項何時到帳。未獲批准前，不把貸款或未來兼職收入當成已到帳資金。</p><p>公費貸款的五年免還與法人合約的服務年限分開計算；換工作、離職、退學或考試未過的還款責任須事先取得書面說明。</p>",
+      "primary": {
+        "label": "厚生勞動省貸款說明",
+        "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/newpage_15126.html"
+      }
+    },
+    {
+      "id": "apply",
+      "tab": "apply",
+      "title": "從日語到介護福祉士",
+      "desc": "<ol><li>學日語並選校：N3 可作準備目標，但不是全國統一申請門檻；日語證明及學歷按項目。</li><li>確認接收法人、語校與支援合約：分清給付、借款、保證與自付費。</li><li>如需先讀語校，按能力準備 N2 或學校接受的其他條件；不能保證一年必達 N2。</li><li>申請指定介護養成課程，經學校申請所在地修學資金；一般養成路線需至少兩年。</li><li>完成課程、國家考試與資格註冊，再按聘用合約申請轉換在留資格。</li><li>依貸款地區、職種、年限及申報要求工作，符合條件後辦理免還。</li></ol>"
+    },
+    {
+      "id": "work",
+      "tab": "work",
+      "title": "資格與長期在留",
+      "desc": "<p>「介護」在留資格適用於持介護福祉士資格、按日本機構合約從事介護或指導的人。可續期且無累計年限上限，但每次仍須符合審批條件；不是永久居留或保證獲批。介護福祉士與看護師（護士）是不同資格。</p><p>厚生勞動省最新改革說明列：2027–2031 年度養成設施畢業者的過渡資格，不能再只憑工作五年延續到第六年，須通過國家考試。切勿把貸款免還的「五年」誤當免考試條件；按畢業年份核對正式規定。</p><p><a href=\"https://www.mhlw.go.jp/content/12000000/001768854.pdf\" target=\"_blank\" rel=\"noopener\">官方介護在留資格說明</a> · <a href=\"https://www.mhlw.go.jp/content/11907000/001738882.pdf\" target=\"_blank\" rel=\"noopener\">資格過渡措施修訂（第 26 頁）</a></p>"
+    },
+    {
+      "id": "service",
+      "tab": "service",
+      "title": "中文資料與 OTC 協助",
+      "desc": "<p>神奈川官方頁面提供中文資料入口；有中文文件不等於保證提供中文即時諮詢。OTC 可協助比較學校、整理日語與學歷材料、核對資助及合約問題。合作代辦與獨立諮詢範圍先確認，文件翻譯、申請及第三方費用另行報價。</p><p><a href=\"/zh/nursing/japan/\">日本護士升學</a> · <a href=\"/zh/services/affordable-study-abroad/\">平價留學目錄</a></p>"
+    }
+  ]
+}
