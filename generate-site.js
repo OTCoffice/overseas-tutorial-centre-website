@@ -161,3 +161,5 @@ require('./scripts/render-academic-appeal-service.cjs');
 require('./scripts/render-uk-admissions-rules.cjs');
 
 require('./scripts/render-japan-care-study.cjs');
+
+require('./scripts/render-uk-seasonal-worker.cjs');
