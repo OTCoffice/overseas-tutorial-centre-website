@@ -63,3 +63,10 @@ Reuse the existing Herald and service-desk templates. Keep wording plain. Batch 
 - 生成：在 `content/us-style-share-cards.json` 加一項（route、slug、head、en、items），執行 `python3 scripts/generate-us-style-share.py <slug>`，輸出 `assets/social/<slug>-share-<日期>.png`。標題過長時在 head 用 `\n` 手動斷行，避免末行只剩一字。
 - 元數據：`content/service-native-headers.json`（如有該頁）把 image、version、width=1200、height=600 更新，舊圖記入 previousImage；頁面來源 JSON 設 `shareImageZh`、`socialImageVersion`、`socialImageWidth: 1200`、`socialImageHeight: 600`、`socialImageSource: "share-only"`（分享圖不放進正文）。OG／Twitter 圖片、寬高、alt 必須一致，跑 `python3 scripts/check-herald-share.py content/<頁>.json`。
 - 已發到 Threads 的連結會緩存舊預覽：換圖後如要更新，刪除舊回覆，以 `?v=<日期>` 版本參數重發。
+
+
+## 資訊按鈕配色（2026-11-28 使用者確認）
+
+「官方說明」「詳情」及同類查閱資料按鈕預設採淡灰底（#f1f2f4）、深灰字（#364152）及淡灰邊框（#dce0e5），不使用深藍滿版色條或金色底線；hover 用稍深灰（#e6e8ec），保留清楚鍵盤 focus 樣式。減少重複按鈕對正文的視覺干擾。
+
+修改時同步頁面原稿與輸出，確認動態插入的詳情按鈕也套用；優先用頁面範圍樣式，未經要求不批量重設其他既有頁面。後續新建／修訂頁面沿用此規則；頁首、題圖及主要諮詢入口的品牌配色另按原設計。
