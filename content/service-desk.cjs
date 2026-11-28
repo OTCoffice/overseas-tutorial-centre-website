@@ -40,6 +40,7 @@ const groups=[
       ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"]
     ]],
     ["subject-admissions","專業升學",[
+      ["隱藏錄取法則","/zh/services/uk-admissions-rules/","2027 英國醫療與跨行業升學：科目、EPQ、預科、轉專業與作品集條件。"],
       ["波蘭獸醫","/zh/subject-planning/poland-veterinary-sggw/","華沙生命科學大學5.5年課程、學費、申請與英歐註冊要求。"],
       ["護理升學","/zh/nursing/","護理升學、護士註冊、求職與移民；澳洲專頁及服務費用。"],
       ["護理院校","/zh/nursing/courses/","按 AQF 學歷級別及州份查閱澳洲護理課程。"],

@@ -156,3 +156,6 @@ require("./scripts/render-finland-study.cjs");
 
 // Preserve academic appeal support and directory entries.
 require('./scripts/render-academic-appeal-service.cjs');
+
+// Preserve the admissions rule directory and its source-backed entries.
+require('./scripts/render-uk-admissions-rules.cjs');
