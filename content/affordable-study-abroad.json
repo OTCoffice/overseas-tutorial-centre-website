@@ -96,6 +96,17 @@
     "groupTitle": "全部要點",
     "cards": [
       {
+        "id": "france-apprenticeship",
+        "tab": "study",
+        "region": "法國 · 帶薪職業教育",
+        "title": "Apprentissage 學徒制",
+        "desc": "<p>CAP、BTS 與碩士結合課堂和企業工作，按合約領薪。先確認非歐盟學生居留、文憑豁免及雇主，另備生活費；不是境外零門檻落地領薪。</p>",
+        "primary": {
+          "label": "查看課程與工資 →",
+          "href": "/zh/services/france-apprenticeship/"
+        }
+      },
+      {
         "id": "hungary-scholarship",
         "tab": "fund",
         "region": "匈牙利 · 政府獎學金",

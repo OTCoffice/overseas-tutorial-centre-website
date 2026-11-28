@@ -1,0 +1,251 @@
+{
+  "slug": "france-apprenticeship",
+  "path": "/zh/services/france-apprenticeship/",
+  "name": "法國學徒制",
+  "titleZh": "法國學徒制 Apprentissage｜帶薪課程、工資與非歐盟資格｜海外督導 OTC",
+  "summaryZh": "比較法國 CAP、BTS 與碩士學徒課程，核對企業合約、培訓費、2026 稅前工資，以及非歐盟學生首年居留限制與例外。",
+  "shareImageZh": "/assets/social/france-apprenticeship-share-20261128.png",
+  "socialImageVersion": "v=20261128-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "法國學徒制",
+  "programmes": [
+    {
+      "id": "ferrandi-cap",
+      "subject": "hospitality",
+      "fund": "cap",
+      "status": "check",
+      "region": "FERRANDI · Saint-Gratien",
+      "code": "CAP Cuisine",
+      "title": "烹飪職業資格",
+      "duration": "2 年",
+      "background": "完成法國 troisième；海外學歷另評",
+      "language": "法語；指定證明與程度向院校確認",
+      "intro": "1 週在校＋3 週企業；學徒培訓免費，雜費另核。",
+      "url": "https://www.ferrandi-paris.com/fr/formations-cuisine/cap-cuisine-en-apprentissage",
+      "badge": "CAP",
+      "deadline": "2027 招生、企業合約期限向校方確認",
+      "details": [
+        [
+          "課程與安排",
+          "1 週在校＋3 週企業；學徒培訓免費，雜費另核。 校方此課面向完成 collège troisième 的學生，最低年齡要求另核；並非所有海外成年申請者都符合。原頁仍列舊年度日程，須取得新屆招生及外籍受理確認。"
+        ],
+        [
+          "入學與語言",
+          "完成法國 troisième；海外學歷另評。外國學歷等值認定及法語證明須向校方確認；B1–B2 僅可作語言準備方向，不是全法統一門檻。"
+        ],
+        [
+          "外籍申請提醒",
+          "課程存在不等於對所有境外申請者開放。先核對年齡、在法居留期限或法定豁免、錄取與企業聘用，再完成相應簽證及合約程序。"
+        ]
+      ],
+      "sources": [
+        [
+          "院校官方課程",
+          "https://www.ferrandi-paris.com/fr/formations-cuisine/cap-cuisine-en-apprentissage"
+        ],
+        [
+          "非歐盟學生學徒規則",
+          "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
+        ]
+      ]
+    },
+    {
+      "id": "ferrandi-bts",
+      "subject": "hospitality",
+      "fund": "bts",
+      "status": "check",
+      "region": "FERRANDI · 巴黎／Saint-Gratien",
+      "code": "BTS MHR · option B",
+      "title": "酒店餐飲管理｜餐飲生產",
+      "duration": "2 年",
+      "background": "餐旅職業／技術 Bac；其他 Bac 須 MAN 餐旅銜接",
+      "language": "法語；指定證明與程度向院校確認",
+      "intro": "4 週在校＋4 週企業；餐飲營運、團隊及創業管理。",
+      "url": "https://www.ferrandi-paris.com/sites/default/files/2025-10/bts-management-en-hotellerie-restauration-option-a-b-et-c-mg.pdf",
+      "badge": "BTS",
+      "deadline": "2027 招生、企業合約期限向校方確認",
+      "details": [
+        [
+          "課程與安排",
+          "4 週在校＋4 週企業；餐飲營運、團隊及創業管理。 法國 Niveau 5、Bac+2 的 BTS，非本科。官方資料列學徒不付學費、由 OPCO 資助；雜費另核。原檔列 2026 入學與 Parcoursup，2027 日程及海外資格須重新確認。"
+        ],
+        [
+          "入學與語言",
+          "餐旅職業／技術 Bac；其他 Bac 須 MAN 餐旅銜接。外國學歷等值認定及法語證明須向校方確認；B1–B2 僅可作語言準備方向，不是全法統一門檻。"
+        ],
+        [
+          "外籍申請提醒",
+          "課程存在不等於對所有境外申請者開放。先核對年齡、在法居留期限或法定豁免、錄取與企業聘用，再完成相應簽證及合約程序。"
+        ]
+      ],
+      "sources": [
+        [
+          "院校官方課程",
+          "https://www.ferrandi-paris.com/sites/default/files/2025-10/bts-management-en-hotellerie-restauration-option-a-b-et-c-mg.pdf"
+        ],
+        [
+          "非歐盟學生學徒規則",
+          "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
+        ]
+      ]
+    },
+    {
+      "id": "bts-electrical",
+      "subject": "engineering",
+      "fund": "bts",
+      "status": "check",
+      "region": "CFA académique de Franche-Comté",
+      "code": "BTS Électrotechnique",
+      "title": "電氣技術",
+      "duration": "2 年 · 1,350 小時培訓",
+      "background": "Niveau 4／Bac 或經評估的相應資格",
+      "language": "法語；指定證明與程度向院校確認",
+      "intro": "電氣設備設計、優化及維護；Vesoul、Dole 培訓點。",
+      "url": "https://cfa-academique-fcomte.fr/formation/bts-electrotechnique/",
+      "badge": "BTS",
+      "deadline": "2027 招生、企業合約期限向校方確認",
+      "details": [
+        [
+          "課程與安排",
+          "電氣設備設計、優化及維護；Vesoul、Dole 培訓點。 RNCP 41007，完成後為 Niveau 5。依培訓點採 3 天在校＋2 天企業，或 3 週在校＋2 週企業。最終註冊以簽妥相關行業企業學徒合約為條件；通常九月開課，其他時間逐案審查。"
+        ],
+        [
+          "入學與語言",
+          "Niveau 4／Bac 或經評估的相應資格。外國學歷等值認定及法語證明須向校方確認；B1–B2 僅可作語言準備方向，不是全法統一門檻。"
+        ],
+        [
+          "外籍申請提醒",
+          "課程存在不等於對所有境外申請者開放。先核對年齡、在法居留期限或法定豁免、錄取與企業聘用，再完成相應簽證及合約程序。"
+        ]
+      ],
+      "sources": [
+        [
+          "院校官方課程",
+          "https://cfa-academique-fcomte.fr/formation/bts-electrotechnique/"
+        ],
+        [
+          "非歐盟學生學徒規則",
+          "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
+        ]
+      ]
+    },
+    {
+      "id": "cnam-roc",
+      "subject": "engineering",
+      "fund": "master",
+      "status": "check",
+      "region": "Cnam · 巴黎",
+      "code": "Master Informatique · ROC",
+      "title": "電腦網絡與物聯網",
+      "duration": "2 年 · 120 ECTS",
+      "background": "電腦科學或電子相關 Licence／本科相當程度",
+      "language": "法語；指定證明與程度向院校確認",
+      "intro": "國家碩士；巴黎學徒版本偏網絡與資訊安全。",
+      "url": "https://www.cnam.fr/formation/electronique-informatique-telecommunication/telecommunication/master-informatique-parcours-reseaux-et-objets-connectes-en-apprentissage-1",
+      "badge": "Master",
+      "deadline": "2027 招生、企業合約期限向校方確認",
+      "details": [
+        [
+          "課程與安排",
+          "國家碩士；巴黎學徒版本偏網絡與資訊安全。 課程代碼 MR11606C，國家碩士，RNCP 39278。須選 apprentissage 版本；同名英授全日制版不設 alternance，夜間繼續教育版也不是學生／學徒版。首年居留豁免須連同實際錄取課程、學生居留及合約確認，非保證簽證。"
+        ],
+        [
+          "入學與語言",
+          "電腦科學或電子相關 Licence／本科相當程度。外國學歷等值認定及法語證明須向校方確認；B1–B2 僅可作語言準備方向，不是全法統一門檻。"
+        ],
+        [
+          "外籍申請提醒",
+          "課程存在不等於對所有境外申請者開放。先核對年齡、在法居留期限或法定豁免、錄取與企業聘用，再完成相應簽證及合約程序。"
+        ]
+      ],
+      "sources": [
+        [
+          "院校官方課程",
+          "https://www.cnam.fr/formation/electronique-informatique-telecommunication/telecommunication/master-informatique-parcours-reseaux-et-objets-connectes-en-apprentissage-1"
+        ],
+        [
+          "非歐盟學生學徒規則",
+          "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
+        ],
+        [
+          "Cnam 各學習模式",
+          "https://master-alt.roc.cnam.fr/"
+        ]
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "id": "salary",
+      "tab": "fund",
+      "title": "2026 年稅前最低月薪參考",
+      "desc": "<table><thead><tr><th>年齡</th><th>第一年培訓</th></tr></thead><tbody><tr><td>18–20 歲</td><td>€802.82（43% SMIC）</td></tr><tr><td>21–25 歲</td><td>€989.52（53% SMIC）或行業最低工資的 53%，取較高者</td></tr><tr><td>26 歲起</td><td>€1,867.02（100% SMIC）或行業最低工資，取較高者</td></tr></tbody></table><p>依官方 2026-09-08 薪酬表，非全年不變報價，也非到手收入。金額隨 SMIC、年齡、培訓進度、續約與集體協議調整；雇主可付更高工資。縮短學制、轉入高年級不能一律按第一年計。</p>",
+      "primary": {
+        "label": "官方說明 ↗",
+        "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918"
+      }
+    },
+    {
+      "id": "cost",
+      "tab": "fund",
+      "title": "培訓費與生活費分開算",
+      "desc": "<p>學徒培訓由企業及相關資助機制承擔，學生一般不自行支付主要培訓費。仍須另備法語、文件、簽證、住宿押金、生活及交通開支；雜費及未找到企業時的自費／延期安排先問清楚。</p><p>簽訂、提交或解除學徒合約，不得向學徒索取對價。不要用尚未取得的合約工資抵作行前資金。</p>",
+      "primary": {
+        "label": "官方說明 ↗",
+        "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918"
+      }
+    },
+    {
+      "id": "eligibility",
+      "tab": "apply",
+      "title": "年齡與非歐盟學生資格",
+      "desc": "<p>Apprentissage 一般為 16–29 歲，部分 15 歲及超齡情況有法定例外。固定期限合約一般為 6 個月至 3 年，依課程及例外調整；常見課程為 1–3 年。</p><p>持適用學生 VLS-TS／居留的非歐盟學生，通常須完成首年在法居留。授予 <strong>grade de master</strong> 或法規指定清單文憑的課程可適用首年例外；不是所有 MSc 或 RNCP 7 都符合。由院校／CFA 核對實際文憑、居留及合約。</p>",
+      "primary": {
+        "label": "官方說明 ↗",
+        "href": "https://code.travail.gouv.fr/code-du-travail/r5221-7"
+      }
+    },
+    {
+      "id": "contract",
+      "tab": "apply",
+      "title": "先確認路線，再安排入境",
+      "desc": "<ol><li>核對年齡、國籍、現有學歷及在法居留；境外申請者先確認是否符合首年例外。</li><li>準備法語並選擇明確提供 apprentissage 的課程；確認海外資格、文憑及申請渠道。</li><li>依招生流程申請學校，同步尋找企業，核對工資、工作地點、節奏及合約。</li><li>在出發前確認課程、企業與簽證方案；需要先讀一年的，另備該年預算，不能保證其後找到雇主。</li><li>完成適用簽證／居留、學校註冊及合約驗證後，依核准條件開工。</li></ol><p>經 OPCO／Dreets 驗證的 apprentissage 合約可按規定超過一般學生 964 小時限制；professionnalisation 等其他合約不能直接套用。</p>",
+      "primary": {
+        "label": "官方說明 ↗",
+        "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713"
+      }
+    },
+    {
+      "id": "jobs",
+      "tab": "apply",
+      "title": "官方找企業與課程入口",
+      "desc": "<p>La bonne alternance 是法國勞動部公共服務，可按職業與城市找課程、職缺及潛在雇主。投遞不代表獲聘、簽證或免費食宿。</p><p><a href=\"/zh/france-study-work-settlement-support/#alternance-catalogue\">OTC 工讀碩士目錄</a>保留原有 2026-11-17 快照，可搜尋課程及機構；不是實時招生名額表。</p>",
+      "primary": {
+        "label": "官方說明 ↗",
+        "href": "https://labonnealternance.apprentissage.beta.gouv.fr/"
+      }
+    },
+    {
+      "id": "career",
+      "tab": "work",
+      "title": "畢業就業與居留",
+      "desc": "<p>學徒可取得相應法國資格並累積企業經驗，但畢業不自動獲工作居留或永居。符合文憑及身分條件者可研究一年期 RECE 求職／創業居留；CAP、BTS 不會單憑該文憑取得此資格。</p><p>獲聘後按合約、工作及薪酬另辦適用身分轉換；長期居留要求另核。更多法國升學與就業安排見<a href=\"/zh/france-study-work-settlement-support/\">原服務頁</a>。</p>",
+      "primary": {
+        "label": "官方說明 ↗",
+        "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319"
+      }
+    },
+    {
+      "id": "service",
+      "tab": "service",
+      "title": "OTC 可協助什麼",
+      "desc": "<p>協助課程比較、文憑辨識、申請材料及法文／英文履歷準備。獨立諮詢、非合作課程與文件服務先書面確認收費，不承諾配到企業、錄取或居留結果。</p><p><a href=\"mailto:office@overseasuk.com\">聯絡 OTC</a> · <a href=\"/zh/services/affordable-study-abroad/\">平價留學目錄</a></p>",
+      "primary": {
+        "label": "官方說明 ↗",
+        "href": "https://labonnealternance.apprentissage.beta.gouv.fr/"
+      }
+    }
+  ]
+}
