@@ -11,7 +11,7 @@
   "socialImageVersion": "v=20261127-france-cards",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "socialImageSource": "share-only",
   "name": "法國留學",
   "directory": {
@@ -29,6 +29,10 @@
       {
         "id": "alternance",
         "label": "學徒"
+      },
+      {
+        "id": "aps",
+        "label": "APS轉身分"
       },
       {
         "id": "career",
@@ -156,8 +160,186 @@
           "href": "/client-portal/?entry=france-alternance#client-app"
         },
         "id": "start"
+      },
+      {
+        "tab": "aps",
+        "title": "先分身分",
+        "region": "法國",
+        "desc": "<p>在法碩士畢業後常見兩種過渡居留：RECE（找工作／創業，通常一年）和按雙邊協議發的 APS。先看清楚手上是哪一種，條件和後續轉換不完全一樣。</p>",
+        "id": "aps",
+        "chips": [
+          "RECE",
+          "APS"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Service-Public F17319</p><h4>RECE 申請</h4><p>須持學生居留在法，並在 12 個月內取得至少碩士或 licence professionnelle 文憑。</p><h4>工作</h4><p>RECE 期內找到與學業相關、月薪毛額高於 €2,800.53 的工作，可轉工作居留。</p><p class=\"cd-source\">核對：2026-11-29。以下為法國官方或專業公開資料的中文摘要，非官方譯文；個案以省政府及當期官方要求為準。</p><ul><li><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F17319\" target=\"_blank\" rel=\"noopener\">RECE 官方說明</a></li></ul>"
+      },
+      {
+        "tab": "aps",
+        "title": "薪資門檻",
+        "region": "法國",
+        "desc": "<p>職位與碩士專業相關，且月薪毛額至少 €2,800.53（1.5 倍 SMIC），可免「勞動市場測試」，即不用證明找不到替代人選。</p>",
+        "chips": [
+          "€2,800.53",
+          "免市場測試"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2229"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Service-Public F2229</p><h4>條件</h4><p>已簽勞動合約或聘用承諾；雇主取得工作許可；職位在短缺職業清單上，或與學業相關且月薪毛額至少 €2,800.53，便不受勞動市場測試。</p><h4>SMIC</h4><p>2026 年 6 月 1 日起 SMIC 為每月毛額 €1,867.02，1.5 倍即 €2,800.53；SMIC 調整時門檻跟著變。</p><p class=\"cd-source\">核對：2026-11-29。以下為法國官方或專業公開資料的中文摘要，非官方譯文；個案以省政府及當期官方要求為準。</p><ul><li><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2229\" target=\"_blank\" rel=\"noopener\">學生轉工作居留</a></li></ul>"
+      },
+      {
+        "tab": "aps",
+        "title": "差一點點",
+        "region": "實操",
+        "desc": "<p>合約月薪只差幾歐元，最省事是請公司把固定毛薪調到門檻以上；遞件前再核對最新 SMIC，避免調整後又不夠。</p>",
+        "chips": [
+          "談固定薪",
+          "遞件前再核"
+        ],
+        "noteLabel": "注意",
+        "note": "門檻按月毛額計，跟 SMIC 調整"
+      },
+      {
+        "tab": "aps",
+        "title": "專業對口",
+        "region": "實操",
+        "desc": "<p>職位描述要寫得出與碩士課程的關係；跨領域職位可附說明信，列出相關課程、論文或實習。</p>",
+        "chips": [
+          "職位描述",
+          "說明信"
+        ]
+      },
+      {
+        "tab": "aps",
+        "title": "短缺職業",
+        "region": "法國",
+        "desc": "<p>職位如在「métiers en tension」短缺職業清單（2025 年 5 月 21 日法令，按大區列出），雇主毋須先刊登招聘，也不受勞動市場測試。</p>",
+        "chips": [
+          "按大區",
+          "免刊登"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.interieur.gouv.fr/limmigration-en-france/sejour-des-etrangers/liste-des-metiers-en-tension-pour-travailleurs-etrangers"
+        }
+      },
+      {
+        "tab": "aps",
+        "title": "刊登招聘",
+        "region": "法國",
+        "desc": "<p>不符合以上條件時，雇主一般須在申請前 6 個月內，於公共就業服務連續刊登職缺 3 週，再申請工作許可；如有合適求職者，可被拒。</p>",
+        "chips": [
+          "3週刊登",
+          "工作許可"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2229"
+        }
+      },
+      {
+        "tab": "aps",
+        "title": "人才居留",
+        "region": "法國",
+        "desc": "<p>「talent－salarié qualifié」多年居留：在法取得碩士或同等文憑，合約超過 3 個月，年毛薪至少 €39,582。</p>",
+        "chips": [
+          "€39,582／年",
+          "多年居留"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Service-Public F16922</p><h4>條件</h4><p>在法國取得至少等同碩士的文憑（或 CGE 認可文憑）；勞動合約超過 3 個月；年度毛薪不低於 €39,582。</p><h4>特點</h4><p>多年期居留，條件與一般 salarié 不同。</p><p class=\"cd-source\">核對：2026-11-29。以下為法國官方或專業公開資料的中文摘要，非官方譯文；個案以省政府及當期官方要求為準。</p><ul><li><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F16922\" target=\"_blank\" rel=\"noopener\">Talent 居留</a></li></ul>"
+      },
+      {
+        "tab": "aps",
+        "title": "歐盟藍卡",
+        "region": "法國",
+        "desc": "<p>「talent－carte bleue européenne」：2026 年年毛薪門檻 €59,373，合約至少 6 個月；門檻每年調整。</p>",
+        "chips": [
+          "€59,373／年"
+        ],
+        "noteLabel": "注意",
+        "note": "整理自專業公開資料，以官方公佈為準"
+      },
+      {
+        "tab": "aps",
+        "title": "遞件時間",
+        "region": "法國",
+        "desc": "<p>學生居留轉工作居留，須在學生居留到期前 2 個月內提出；RECE／APS 期內轉換，也要在到期前遞交並保存收據。</p>",
+        "chips": [
+          "到期前2月",
+          "保存收據"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2229"
+        }
+      },
+      {
+        "tab": "aps",
+        "title": "公司不辦",
+        "region": "實操",
+        "desc": "<p>工作許可要由雇主在官方平台提出；HR 推來推去時，可把條件和所需文件整理成一頁說明交給 HR，減少對方顧慮。</p>",
+        "chips": [
+          "一頁說明",
+          "雇主申請"
+        ]
+      },
+      {
+        "tab": "aps",
+        "title": "換工作時",
+        "region": "實操",
+        "desc": "<p>過渡居留期內換工作，新職位同樣要符合專業相關、薪資或短缺職業等條件；簽約前先核對薪資數字。</p>",
+        "chips": [
+          "先核條件"
+        ]
+      },
+      {
+        "tab": "aps",
+        "title": "律師轉介",
+        "region": "服務",
+        "desc": "<p>身分轉換屬受規管的移民事項；OTC 可協助整理求職文件與時間表，法律意見轉介合資格律師。</p>",
+        "chips": [
+          "求職文件",
+          "轉介"
+        ]
+      },
+      {
+        "tab": "career",
+        "title": "法文履歷",
+        "region": "服務",
+        "desc": "<p>法國求職常用一頁 CV＋lettre de motivation；按職位調整關鍵詞，並準備英文版給國際團隊。</p>",
+        "chips": [
+          "一頁CV",
+          "求職信"
+        ],
+        "primary": {
+          "label": "求職輔導",
+          "href": "/zh/services/english-cv-interview-support/"
+        }
+      },
+      {
+        "tab": "career",
+        "title": "求職網站",
+        "region": "法國",
+        "desc": "<p>常用 APEC（管理及技術職位）、France Travail（公共就業服務）及各大企業官網；投遞前看清職位的工作許可說明。</p>",
+        "chips": [
+          "APEC",
+          "France Travail"
+        ],
+        "primary": {
+          "label": "APEC",
+          "href": "https://www.apec.fr/"
+        }
       }
     ],
-    "footer": "資料核對：2026 年 11 月 27 日。課程目錄另標快照日期；招生、薪酬及居留依當期官方資料與個別書面決定。"
+    "footer": "資料核對：2026 年 11 月 29 日。課程目錄另標快照日期；招生、薪酬及居留依當期官方資料與個別書面決定。"
   }
 }
