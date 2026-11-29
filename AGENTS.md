@@ -78,3 +78,43 @@ Reuse the existing Herald and service-desk templates. Keep wording plain. Batch 
 ## 緊湊搜尋框（2026-11-28 使用者修訂）
 
 搜尋框保持緊湊：桌面與手機預設寬 220px、max-width:100%、高 30px、內距 4px 8px、提示與未聚焦文字 12px；手機不得 width:100%／flex-basis:100% 撐滿整行。輸入聚焦可用 16px 避免 iOS 自動放大，placeholder 仍為 12px；保留搜尋標籤、鍵盤操作與清除功能。只改指定頁，沿用到後續新建目錄。
+
+## 卡片頁新建／修訂、灰條按鈕與省 token 操作（2026-11-29 使用者確認）
+
+適用所有代理（Codex、ChatGPT、Claude）。與舊規則衝突時以本節為準。
+
+### 新建服務頁清單
+1. 以 `content/ielts-coaching.json`／`.cjs` 為範本建立 `content/<slug>.json`／`.cjs`。
+2. `content/us-style-share-cards.json` 加題圖項目，執行 `SHARE_DATE=<日期> python3 scripts/generate-us-style-share.py <slug>`，PNG 量化成 64 色。
+3. `content/service-native-headers.json` 加該路由（image、version、width 1200、height 600）；否則 og 尺寸變成 1200×630，分享檢查失敗。加後對該頁執行 `content/service-native-header.cjs` normalizer。
+4. `content/short-labels.json` 的 services 與 pageTitles 加四字短名；`content/service-desk.cjs` 加入分類。
+5. 分類頁入口卡、`zh/site-directory/` 用字串定點插入；搜尋及 sitemap 由 `node scripts/render-herald.cjs --service content/<slug>.json` 處理。
+6. `python3 scripts/check-herald-share.py content/<slug>.json` 必須 PASS。
+
+### 內容豐富度
+以「全球求職網站大全」目錄為樣本：內容頁約 30–40 張卡、6–9 個頁籤；每張卡有地區、四字標題、2–3 個 chips、具體數字或做法。政策、分數、費用類卡片必附「官方說明」連結及 `<template class="cd-more">` 中文摘要（來源、核對日期）。數字先查官方來源；查不到就寫「以官方公佈為準」，不編造。
+
+### 「官方說明｜詳情」灰條（必須手動注入）
+`/assets/cd-detail.js` 預設把「詳情」畫成全寬深藍按鈕，灰條不會自動套用。每個新建或修訂的卡片頁都要在 `</head>` 前注入（.cjs 頁放進 head 注入字串；只有輸出 HTML 的頁直接插入）：
+
+```html
+<style id="cd-graybar">
+html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
+html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
+html body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}
+html body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}
+html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
+html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
+html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
+</style>
+```
+
+沒有官方來源的卡只留「詳情」，不編造連結。驗收：本地無頭瀏覽器截圖看灰條並排；上線後用瀏覽器 JS 讀 `getComputedStyle`，`.cd-btns` 應為 rgb(225,228,232)、`.cdx-btn` 為 rgb(75,85,99)（網頁抓取工具會去掉 `<style>`，不能用來驗樣式）。
+
+### 省 token 操作（強制，開工時先聲明）
+- 只讀需要的部分：用 grep／腳本抽取 h1、頁籤、卡片標題或指定 JSON 鍵，不整頁 cat 大型 HTML。
+- 單頁定向：禁止 `node generate-site.js` 全站重建；共用腳本（apply-short-labels、apply-hub-cards、render-opt-support）會改動大量無關頁，跑完只保留本次相關檔，其餘 `git checkout --`。
+- 外部數字並行查證一輪；網頁抓取只問具體問題，不要求全文。
+- 不重做已完成的題圖、已上線內容或已模擬通過的 diff；擴充內容只改 JSON 卡片陣列。
+- 只傳本次增量 diff；推送前在新 clone 模擬套用並逐檔比對一致。
+- 截圖只裁切需要檢查的區域；回報只寫結果與下一步。
