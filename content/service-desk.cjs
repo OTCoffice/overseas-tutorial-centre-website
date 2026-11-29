@@ -104,6 +104,7 @@ const groups=[
       ["課程教學","/zh/teaching/","按課程體系與學習需要查閱教學服務。"],
       ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
       ["商業英語","/zh/services/business-english-study-support/","每週學習計劃、商業寫作與簡報練習。"],
+      ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
       ["SSCI督導","/zh/services/ssci-academic-supervision/","研究選題、期刊選擇、論文修改與投稿返修。"]
     ]],
     ["qualifications","職業資格",[

@@ -1013,5 +1013,12 @@
    "語學堂銜接",
    "讀碩比較"
   ]
- }
+ },
+  {
+  "route": "/zh/services/ielts-coaching/",
+  "slug": "ielts-coaching",
+  "head": "雅思備考輔導\n聽說讀寫逐科提分",
+  "en": "IELTS Coaching",
+  "items": ["程度評估", "寫作批改", "口語模擬"]
+  }
 ]

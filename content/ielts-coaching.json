@@ -1,0 +1,534 @@
+{
+  "slug": "ielts-coaching",
+  "name": "雅思備考輔導",
+  "sub": "IELTS 學術類・培訓類・UKVI｜聽說讀寫・分數要求・報名費用",
+  "summary": "雅思（IELTS）備考輔導：先評估四科程度、定目標分和時間表，再做聽說讀寫針對練習、寫作批改及口語模擬。適合自學卡住、在職時間少的人士。先報價，後上課。",
+  "audience": "自學雅思卡住、需要有人定計劃和批改的人士；準備留學、工作簽證或移民而要考雅思的人士；在職、只能晚上或週末學習的人士。",
+  "items": [
+    [
+      "程度評估",
+      "先評估聽說讀寫四科，定目標分和時間表。"
+    ],
+    [
+      "寫作批改",
+      "Task 1、Task 2 逐篇批改。"
+    ],
+    [
+      "口語模擬",
+      "Part 1–3 模擬及回饋。"
+    ],
+    [
+      "學習計劃",
+      "每週計劃與作業，配合在職時間。"
+    ]
+  ],
+  "materials": "目標分數及用途（留學、工作簽證或移民）、考試類別（學術類、培訓類、UKVI）、預計考試日期、過往成績（如有）、每週可用學習時間。",
+  "english": "IELTS COACHING",
+  "line": "Academic / General Training / UKVI",
+  "related": "/zh/services/business-english-study-support/",
+  "relatedName": "商業英語輔導",
+  "path": "/zh/services/ielts-coaching/",
+  "titleZh": "雅思備考輔導｜IELTS 聽說讀寫、寫作批改、口語模擬｜海外督導 OTC",
+  "shareImageZh": "/assets/social/ielts-coaching-share-20261129.png",
+  "socialImageVersion": "v=20261129-us-style",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "updated": "2026-11-29",
+  "socialImageSource": "share-only",
+  "intro": "自學雅思最常卡在三處：不知道自己差在哪一科、寫作沒人批改、口語沒人陪練。考前還要先弄清楚考哪一類、學校或簽證要幾分、在哪裡報名。本頁整理考試類型、英國及澳洲常見分數要求、各地報名費用、官方免費資源和備考時程；OTC 先評估四科程度，按目標分和考試日期定每週計劃，寫作逐篇批改，口語按考試三部分模擬，在職人士可按晚上或週末安排。",
+  "cards": [
+    [
+      "課程項目",
+      "程度評估",
+      "起步",
+      "<p>先評估聽、說、讀、寫四科現況，找出最拖分的一科，按目標分及考試日期排學習時間表。</p>",
+      {
+        "id": "topic-0",
+        "chips": [
+          "四科診斷",
+          "目標分",
+          "時間表"
+        ],
+        "noteLabel": "適合",
+        "note": "買了書但自學不下去、不知從哪開始的人士"
+      }
+    ],
+    [
+      "課程項目",
+      "聽力訓練",
+      "聽力",
+      "<p>按題型練習填空、選擇、配對及地圖題；訓練預讀題目、抓關鍵詞及同義替換，減少「聽懂但寫錯」。</p>",
+      {
+        "id": "topic-1",
+        "chips": [
+          "題型拆解",
+          "同義替換",
+          "拼寫"
+        ]
+      }
+    ],
+    [
+      "課程項目",
+      "閱讀訓練",
+      "閱讀",
+      "<p>練習略讀、定位及判斷題（True／False／Not Given），每篇控制在約 20 分鐘內完成。</p>",
+      {
+        "chips": [
+          "定位",
+          "判斷題",
+          "限時"
+        ]
+      }
+    ],
+    [
+      "課程項目",
+      "寫作批改",
+      "寫作",
+      "<p>Task 1（學術類圖表／培訓類書信）及 Task 2 議論文逐篇批改，按任務完成、連貫、詞彙、語法四項準則指出問題並給修改方向。</p>",
+      {
+        "chips": [
+          "逐篇批改",
+          "評分準則",
+          "範文對照"
+        ],
+        "noteLabel": "重點",
+        "note": "自學最難補的一科，批改比多寫更重要"
+      }
+    ],
+    [
+      "課程項目",
+      "口語模擬",
+      "口語",
+      "<p>按 Part 1–3 模擬問答，練習流利度、發音、展開回答及應對追問；每次提供回饋及下次練習重點。</p>",
+      {
+        "chips": [
+          "Part 1–3",
+          "發音",
+          "追問"
+        ]
+      }
+    ],
+    [
+      "課程項目",
+      "在職計劃",
+      "計劃",
+      "<p>按晚上或週末可用時間排每週計劃與作業，定期回看進度；上課形式、時間與課次於報價時確認。</p>",
+      {
+        "chips": [
+          "晚上週末",
+          "每週作業",
+          "進度回看"
+        ]
+      }
+    ],
+    [
+      "考試類型",
+      "學術類",
+      "Academic",
+      "<p>用於大學本科、碩士申請及部分專業註冊（如英國醫療行業）。</p>",
+      {
+        "id": "exam-types",
+        "chips": [
+          "升學",
+          "專業註冊"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.org/take-a-test/test-types"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IELTS 官網</p><h4>用途</h4><p>學術類多用於高等教育申請及專業註冊；聽力、口語與培訓類相同，閱讀和寫作題目不同。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或考場公開資料的中文摘要，非官方譯文；以報名時官方公佈為準。</p><ul><li><a href=\"https://ielts.org/take-a-test/test-types\" target=\"_blank\" rel=\"noopener\">IELTS 考試類型</a></li></ul>"
+      }
+    ],
+    [
+      "考試類型",
+      "培訓類",
+      "General",
+      "<p>用於工作、受訓及移民；澳洲學生簽證亦接受培訓類成績。</p>",
+      {
+        "chips": [
+          "工作",
+          "移民"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.org/take-a-test/test-types"
+        }
+      }
+    ],
+    [
+      "考試類型",
+      "UKVI雅思",
+      "英國簽證",
+      "<p>英國簽證要用 IELTS for UKVI（學術類或培訓類），題目設計、形式和難度與普通雅思相同，但須在英國內政部認可的考場考。</p>",
+      {
+        "chips": [
+          "SELT",
+          "認可考場"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IELTS／British Council</p><h4>與普通雅思的分別</h4><p>題型、難度相同；考場有額外保安要求，成績單（TRF）載有 UKVI 專用資料。</p><h4>升學可否用普通雅思</h4><p>英國大學普遍接受普通學術類雅思，是否要 UKVI 版先問學校。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或考場公開資料的中文摘要，非官方譯文；以報名時官方公佈為準。</p><ul><li><a href=\"https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration\" target=\"_blank\" rel=\"noopener\">IELTS for UKVI</a></li><li><a href=\"https://takeielts.britishcouncil.org/uk/ukvi\" target=\"_blank\" rel=\"noopener\">British Council UKVI</a></li></ul>"
+      }
+    ],
+    [
+      "考試類型",
+      "生活技能",
+      "Life Skills",
+      "<p>IELTS for UKVI Life Skills 只考聽力和口語，分 A1、A2、B1，結果為通過或不通過；用於家庭簽證、定居及入籍等。</p>",
+      {
+        "chips": [
+          "A1",
+          "A2",
+          "B1"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration"
+        }
+      }
+    ],
+    [
+      "考試類型",
+      "單科重考",
+      "OSR",
+      "<p>One Skill Retake：電腦考完整場後，可在 60 天內重考其中一科；每場完整考試只可重考一次。</p>",
+      {
+        "chips": [
+          "60天內",
+          "機考",
+          "限一次"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.org/take-a-test/booking-your-test/one-skill-retake"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IELTS 官網</p><h4>條件</h4><p>完整考試須為電腦考，且在提供 OSR 的考場考；重考須在原考試日起 60 天內完成。</p><h4>限制</h4><p>每場完整考試只可重考一次；用途機構是否接受，要先問清楚。英國境內考的 UKVI 版，British Council 列明暫未提供 OSR。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或考場公開資料的中文摘要，非官方譯文；以報名時官方公佈為準。</p><ul><li><a href=\"https://ielts.org/take-a-test/booking-your-test/one-skill-retake\" target=\"_blank\" rel=\"noopener\">One Skill Retake</a></li><li><a href=\"https://takeielts.britishcouncil.org/take-ielts/one-skill-retake/faqs\" target=\"_blank\" rel=\"noopener\">British Council OSR FAQ</a></li></ul>"
+      }
+    ],
+    [
+      "分數要求",
+      "英國工簽",
+      "英國",
+      "<p>技術工人簽證（Skilled Worker）新申請者須達 CEFR B2：IELTS for UKVI 四科每科至少 5.5。</p>",
+      {
+        "chips": [
+          "B2",
+          "每科5.5",
+          "UKVI"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IELTS 官網（整理自 GOV.UK）</p><h4>要求</h4><p>B2 適用於 2026 年 1 月 8 日起的新申請者；之前已在此簽證類別、只是續簽的人仍按 B1。</p><h4>注意</h4><p>要求適用於每一科，不能以高分科目補低分科目。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或考場公開資料的中文摘要，非官方譯文；以報名時官方公佈為準。</p><ul><li><a href=\"https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration\" target=\"_blank\" rel=\"noopener\">IELTS for UKVI 分數要求</a></li><li><a href=\"https://www.gov.uk/skilled-worker-visa\" target=\"_blank\" rel=\"noopener\">GOV.UK Skilled Worker</a></li></ul>"
+      }
+    ],
+    [
+      "分數要求",
+      "醫護工簽",
+      "英國",
+      "<p>醫療護理工作簽證（Health and Care Worker）同樣須達 B2：UKVI 四科每科至少 5.5。</p>",
+      {
+        "chips": [
+          "B2",
+          "每科5.5"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.org/take-a-test/test-types/ielts-tests-for-uk-visas-and-immigration"
+        }
+      }
+    ],
+    [
+      "分數要求",
+      "各級對照",
+      "英國",
+      "<p>英國簽證用 UKVI 雅思時：B1 每科至少 4.0；B2 每科至少 5.5；C1 每科至少 7.0。</p>",
+      {
+        "chips": [
+          "B1 4.0",
+          "B2 5.5",
+          "C1 7.0"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ielts.org/uk"
+        }
+      }
+    ],
+    [
+      "分數要求",
+      "英國升學",
+      "英國",
+      "<p>大學按課程自訂分數，常見本科、碩士要求約 6.0–7.0 並設單科最低分；以學校課程頁為準。</p>",
+      {
+        "chips": [
+          "按課程",
+          "單科最低"
+        ]
+      }
+    ],
+    [
+      "分數要求",
+      "澳洲學簽",
+      "澳洲",
+      "<p>學生簽證（500）一般最低雅思 6.0；配套語言課程 5.0；大學預科或銜接課程 5.5。</p>",
+      {
+        "chips": [
+          "6.0",
+          "ELICOS 5.0",
+          "預科5.5"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/english-language-requirements-changes"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Study Australia</p><h4>適用</h4><p>2024 年 3 月 23 日及之後遞交的學生簽證申請。</p><h4>其他</h4><p>純英語課程（ELICOS）、全日制中學生、交換生及研究型研究生不受此次調整影響。學術類及培訓類雅思均可用；不接受完全在家線上的考試。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或考場公開資料的中文摘要，非官方譯文；以報名時官方公佈為準。</p><ul><li><a href=\"https://www.studyaustralia.gov.au/en/tools-and-resources/news/english-language-requirements-changes\" target=\"_blank\" rel=\"noopener\">Study Australia 英語要求</a></li><li><a href=\"https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language\" target=\"_blank\" rel=\"noopener\">Home Affairs 英語考試</a></li></ul>"
+      }
+    ],
+    [
+      "分數要求",
+      "澳洲485",
+      "澳洲",
+      "<p>畢業工作簽證（485）總分至少 6.5，每科至少 5.5。</p>",
+      {
+        "chips": [
+          "總分6.5",
+          "每科5.5"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/english-language-requirements-changes"
+        }
+      }
+    ],
+    [
+      "報名費用",
+      "英國考場",
+      "英國",
+      "<p>2026 年部分英國考場：Reading 大學 £235，Sheffield 大學電腦考 £230，Bristol 電腦考 £235、Oxford £240。各考場不同。</p>",
+      {
+        "chips": [
+          "£230–£240",
+          "2026"
+        ],
+        "noteLabel": "注意",
+        "note": "精選例子，非完整名單；以考場報名頁為準",
+        "primary": {
+          "label": "考場報名",
+          "href": "https://takeielts.britishcouncil.org/united-kingdom"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 各考場公開收費</p><h4>Reading 大學 2026</h4><p>考試費 £235；改期 £45；複核（EOR）£160；單科重考 £170。考前 5 週以上取消全額退款；14 天至 5 週內取消退 75%；14 天內不可改期。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或考場公開資料的中文摘要，非官方譯文；以報名時官方公佈為準。</p><ul><li><a href=\"https://www.reading.ac.uk/global-academy/english-language-tests/ielts/ielts-fees-and-forms\" target=\"_blank\" rel=\"noopener\">University of Reading 收費</a></li><li><a href=\"https://takeielts.britishcouncil.org/united-kingdom\" target=\"_blank\" rel=\"noopener\">British Council 英國考場</a></li></ul>"
+      }
+    ],
+    [
+      "報名費用",
+      "中國大陸",
+      "中國",
+      "<p>2026 年 1 月 1 日起，中國大陸雅思考試費由人民幣 2,170 元調整為 1,990 元。</p>",
+      {
+        "chips": [
+          "¥1,990",
+          "2026起"
+        ],
+        "noteLabel": "注意",
+        "note": "以報名系統顯示為準；UKVI 及生活技能收費不同"
+      }
+    ],
+    [
+      "報名費用",
+      "香港",
+      "香港",
+      "<p>香港 IELTS for UKVI 電腦考 HK$2,650；生活技能 A1、B1 為 HK$1,515。香港已不提供紙筆 UKVI。</p>",
+      {
+        "chips": [
+          "UKVI HK$2,650"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://britishcouncil.hk/en/exam/ielts-uk-visa-immigration"
+        }
+      }
+    ],
+    [
+      "報名費用",
+      "台灣",
+      "台灣",
+      "<p>IDP 台灣：學術類／培訓類 2026 年 7 月 1 日起 NT$9,000；UKVI 版 NT$9,100。自 2026 年 2 月 1 日起全面電腦考。</p>",
+      {
+        "chips": [
+          "NT$9,000",
+          "全機考"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ielts.idp.com/taiwan/about/ielts-test-fees"
+        }
+      }
+    ],
+    [
+      "備考資源",
+      "IELTS Ready",
+      "官方免費",
+      "<p>British Council 的免費備考平台，提供練習題及模擬資源；報名前後都可用。</p>",
+      {
+        "chips": [
+          "免費",
+          "British Council"
+        ],
+        "primary": {
+          "label": "官方網站",
+          "href": "https://takeielts.britishcouncil.org/take-ielts/prepare"
+        }
+      }
+    ],
+    [
+      "備考資源",
+      "IDP備考",
+      "官方免費",
+      "<p>IDP 為報名考生提供免費備考課程、技巧影片及 IELTS by IDP 應用程式。</p>",
+      {
+        "chips": [
+          "免費",
+          "IDP"
+        ],
+        "primary": {
+          "label": "官方網站",
+          "href": "https://ielts.idp.com/prepare"
+        }
+      }
+    ],
+    [
+      "備考資源",
+      "劍橋真題",
+      "官方書籍",
+      "<p>劍橋大學出版的 Cambridge IELTS 系列收錄歷年完整試題及答案，適合考前限時模考。</p>",
+      {
+        "chips": [
+          "模考",
+          "限時"
+        ],
+        "noteLabel": "用法",
+        "note": "先學方法，最後一個月才集中做整套題"
+      }
+    ],
+    [
+      "備考資源",
+      "機考紙考",
+      "形式",
+      "<p>機考與紙考題目、時間相同；機考出分較快，並可接單科重考。多地已轉為只提供機考。</p>",
+      {
+        "chips": [
+          "出分快",
+          "可接OSR"
+        ]
+      }
+    ],
+    [
+      "備考時程",
+      "考前三月",
+      "起步",
+      "<p>做程度評估，確認學校或簽證要求、考試類別，報名預留考位。</p>",
+      {
+        "chips": [
+          "定目標",
+          "報名"
+        ]
+      }
+    ],
+    [
+      "備考時程",
+      "考前八週",
+      "主練",
+      "<p>按弱項分科練習；寫作每週至少兩篇並批改，口語每週模擬。</p>",
+      {
+        "chips": [
+          "分科",
+          "批改"
+        ]
+      }
+    ],
+    [
+      "備考時程",
+      "考前兩週",
+      "模考",
+      "<p>做兩至三套完整限時模考，調整時間分配，熟悉機考介面。</p>",
+      {
+        "chips": [
+          "整套",
+          "限時"
+        ]
+      }
+    ],
+    [
+      "備考時程",
+      "考後兩月",
+      "重考",
+      "<p>電腦考差一科時，可在 60 天內用單科重考補分，不必全科重考。</p>",
+      {
+        "chips": [
+          "OSR",
+          "60天"
+        ]
+      }
+    ],
+    [
+      "委託費用",
+      "收費說明",
+      "費用",
+      "<p>基本諮詢免費。程度評估、課程及批改按目標分、現有程度、課次及形式報價；付款前書面確認範圍、總價、上課時間及取消退款安排。考試報名費由考試機構收取，另計。</p>",
+      {
+        "id": "topic-3"
+      }
+    ],
+    [
+      "委託費用",
+      "委託流程",
+      "流程",
+      "<ol><li><b>需求諮詢</b>：說明目標分、用途及考試日期。</li><li><b>程度評估</b>：了解四科現況。</li><li><b>確認方案</b>：書面確認課次、時間、總價及退款安排。</li><li><b>上課批改</b>：按計劃上課、交作業及批改，定期檢視進度。</li></ol>",
+      {
+        "id": "topic-2",
+        "wide": true
+      }
+    ],
+    [
+      "常見問題",
+      "自學不行",
+      "問答",
+      "<p>很常見。自學最缺的是批改和陪練：寫作不知錯在哪、口語沒人回饋。先做程度評估，把時間花在最拖分的一科。</p>"
+    ],
+    [
+      "常見問題",
+      "考哪一類",
+      "問答",
+      "<p>升學多考學術類；工作移民多考培訓類；英國簽證要 UKVI 版。報名前先問清學校或簽證要求。</p>"
+    ],
+    [
+      "常見問題",
+      "多久提分",
+      "問答",
+      "<p>按現有程度、目標分及每週學習時間而定，評估後給出建議時間表。</p>"
+    ],
+    [
+      "常見問題",
+      "能否保證",
+      "問答",
+      "<p>不能保證分數。成績由考試機構評定，我們負責提升準備的質素；不代考、不押題。</p>"
+    ],
+    [
+      "常見問題",
+      "在職時間",
+      "問答",
+      "<p>可按晚上或週末安排，每週固定少量時間比偶爾突擊更有效。</p>"
+    ],
+    [
+      "常見問題",
+      "成績效期",
+      "問答",
+      "<p>很多學校及簽證只接受兩年內的成績，澳洲 485 要求一年內；考試時間要配合申請時間。</p>"
+    ]
+  ],
+  "summaryZh": "雅思（IELTS）備考輔導：先評估四科程度、定目標分和時間表，再做聽說讀寫針對練習、寫作批改及口語模擬。適合自學卡住、在職時間少的人士。先報價，後上課。"
+}
