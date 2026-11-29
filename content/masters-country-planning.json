@@ -1,9 +1,9 @@
 {
   "slug": "masters-country-planning",
-  "name": "碩士選國與申請規劃",
-  "sub": "英國・香港・澳洲／加拿大・紐西蘭・愛爾蘭",
-  "summary": "比較六個留學目的地的碩士學制、入學要求與總預算，按本科背景和職涯目標選課。",
-  "audience": "正在比較授課型碩士、考慮跨專業申請，或想衡量讀研與先工作的申請人。",
+  "name": "碩士選國",
+  "sub": "英國・香港・愛爾蘭・馬來西亞・澳洲｜一年制碩士・低均分選校・預算與認證",
+  "summary": "一年制碩士選國比較：英國、香港、愛爾蘭、馬來西亞、澳洲的學制、畢業工簽、均分要求與預算；雙非低均分選校策略、留服認證及與家長溝通要點。",
+  "audience": "想讀一年制碩士、考研與出國兩手準備、本科均分偏低或雙非背景，以及需要和家長說清費用與認證的申請人。",
   "items": [
     [
       "課程比較",
@@ -32,14 +32,14 @@
   "english": "MASTERS STUDY PLANNING",
   "line": "UK / Hong Kong / Australia · Canada / New Zealand / Ireland",
   "path": "/zh/services/masters-country-planning/",
-  "titleZh": "碩士選國與申請規劃｜海外督導 OTC",
-  "summaryZh": "比較六個留學目的地的碩士學制、入學要求與總預算，按本科背景和職涯目標選課。",
-  "shareImageZh": "/assets/social/masters-country-planning-share-safe-20261110.png",
-  "socialImageVersion": "v=20261110-safe",
+  "titleZh": "碩士選國與申請規劃｜一年制碩士、低均分選校、留服認證｜海外督導 OTC",
+  "summaryZh": "一年制碩士選國比較：英國、香港、愛爾蘭、馬來西亞、澳洲的學制、畢業工簽、均分要求與預算；雙非低均分選校策略、留服認證及與家長溝通要點。",
+  "shareImageZh": "/assets/social/masters-country-planning-share-20261129.png",
+  "socialImageVersion": "v=20261129-us-style",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
-  "updated": "2026-11-20",
-  "socialImageSource": "page-hero",
+  "updated": "2026-11-29",
+  "socialImageSource": "share-only",
   "feeScope": "英國及澳洲大多數合適課程免費代辦；加拿大、紐西蘭及愛爾蘭依現有免費代辦安排辦理；香港逐課程確認。學費、申請費、住宿、簽證及其他第三方費用另付。額外服務另行報價。",
   "relatedLinks": [
     [
@@ -54,5 +54,413 @@
       "/australia/",
       "澳洲升學"
     ]
-  ]
+  ],
+  "cards": [
+    [
+      "國別比較",
+      "英國一年",
+      "英國",
+      "<p>授課型碩士多為 12 個月（部分 9–10 個月），英國大學普遍接受先申請後補雅思；畢業可申請畢業生簽證。</p>",
+      {
+        "id": "topic-1",
+        "chips": [
+          "12個月",
+          "先申後考"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/graduate-visa"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · GOV.UK</p><h4>畢業生簽證</h4><p>2026 年 12 月 31 日或之前遞交：學士／碩士 2 年；2027 年 1 月 1 日起遞交：18 個月。</p><h4>提醒</h4><p>簽證按遞交日計算年期，畢業時間接近年底的要留意遞交日期。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.gov.uk/graduate-visa\" target=\"_blank\" rel=\"noopener\">Graduate visa</a></li></ul>"
+      }
+    ],
+    [
+      "國別比較",
+      "香港一年",
+      "香港",
+      "<p>授課型碩士多為一年；畢業 6 個月內可申請 IANG，毋須工作邀請，一般獲 24 個月逗留。</p>",
+      {
+        "chips": [
+          "一年制",
+          "IANG 24月"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immd.gov.hk/eng/services/visas/IANG.html"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 香港入境處及院校</p><h4>IANG</h4><p>非本地應屆畢業生在畢業證書日期起 6 個月內申請，毋須先獲聘，一般獲 24 個月逗留期限。</p><h4>超過 6 個月</h4><p>屬非應屆畢業生，申請時須已獲本地聘用。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.immd.gov.hk/eng/services/visas/IANG.html\" target=\"_blank\" rel=\"noopener\">入境處 IANG</a></li></ul>"
+      }
+    ],
+    [
+      "國別比較",
+      "愛爾蘭碩",
+      "愛爾蘭",
+      "<p>不少授課碩士為一年；Level 9 碩士畢業可申請 Stamp 1G，最長 24 個月，先批 12 個月。</p>",
+      {
+        "chips": [
+          "一年制",
+          "1G 24月"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Irish Immigration Service</p><h4>Stamp 1G</h4><p>Level 9（碩士）及以上畢業生可留最多 24 個月找工作，初次批 12 個月，再申請延期。</p><h4>總年期</h4><p>學生及 1G 合計設有總年期上限。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/my-situation-has-changed-since-i-arrived-in-ireland/third-level-graduate-programme/\" target=\"_blank\" rel=\"noopener\">Third Level Graduate Programme</a></li></ul>"
+      }
+    ],
+    [
+      "國別比較",
+      "大馬碩士",
+      "馬來西亞",
+      "<p>授課型碩士全日制最少 2–3 個學期；馬來亞大學一般要求 CGPA 3.00，2.50–2.99 須另符合條件（如相關工作經驗）。</p>",
+      {
+        "chips": [
+          "CGPA 3.0",
+          "預算友好"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.um.edu.my/entry-requirements"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Universiti Malaya</p><h4>一般入學</h4><p>學士 CGPA 3.00/4.00；或 CGPA 2.50–2.99 並符合至少一項條件，例如 UM 畢業、一年相關工作經驗或相關發表。</p><h4>學制</h4><p>授課型碩士全日制最少 2–3 個學期。</p><h4>學費例子</h4><p>項目管理碩士（全日制）RM50,100，不含 6% 服務稅。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://study.um.edu.my/entry-requirements\" target=\"_blank\" rel=\"noopener\">UM 入學要求</a></li><li><a href=\"https://study.um.edu.my/master-of-project-management-coursework\" target=\"_blank\" rel=\"noopener\">UM 項目管理碩士</a></li></ul>"
+      }
+    ],
+    [
+      "國別比較",
+      "澳洲碩士",
+      "澳洲",
+      "<p>多為 1.5–2 年，部分相關背景可學分減免縮短；學生簽證一般雅思 6.0，485 工簽總分 6.5、每科 5.5。</p>",
+      {
+        "chips": [
+          "1.5–2年",
+          "485工簽"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyaustralia.gov.au/en/tools-and-resources/news/english-language-requirements-changes"
+        }
+      }
+    ],
+    [
+      "國別比較",
+      "加紐比較",
+      "加拿大等",
+      "<p>加拿大先核對院校與課程是否符合畢業工簽；紐西蘭比較學位類別與學制；三國詳細比較見導報文章。</p>",
+      {
+        "chips": [
+          "工簽資格"
+        ],
+        "primary": {
+          "label": "三國比較",
+          "href": "/zh/insights/canada-nz-ireland-masters-comparison/"
+        }
+      }
+    ],
+    [
+      "均分選校",
+      "先看名單",
+      "英國",
+      "<p>英國大學常按中國本科院校分層（名單或排名）設均分線；同一均分，本科學校不同，結果可以差很遠。</p>",
+      {
+        "id": "low-gpa",
+        "chips": [
+          "院校名單",
+          "分層"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lboro.ac.uk/international/country/china/applicationinformation/entryrequirements/postgraduate/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Loughborough University</p><h4>做法</h4><p>按中國本科院校的分層決定最終均分要求；少數商科、財經或藝術特色院校另作考慮。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://lboro.ac.uk/international/country/china/applicationinformation/entryrequirements/postgraduate/\" target=\"_blank\" rel=\"noopener\">Loughborough 中國學生要求</a></li></ul>"
+      }
+    ],
+    [
+      "均分選校",
+      "85分以上",
+      "英國",
+      "<p>愛丁堡大學授課碩士按課程分 A–D 檔：A 檔須優先名單院校 85%，D 檔任何認可院校 80%。</p>",
+      {
+        "chips": [
+          "80–85%",
+          "分檔"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ed.ac.uk/studying/international/postgraduate-entry/asia/china"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Edinburgh</p><h4>要求</h4><p>本科須為優先名單或認可院校；按課程「Band」A–D 定最低分，介乎 80–85%。</p><h4>提醒</h4><p>熱門課程分數要求更高。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.ed.ac.uk/studying/international/postgraduate-entry/asia/china\" target=\"_blank\" rel=\"noopener\">愛丁堡 中國學生要求</a></li></ul>"
+      }
+    ],
+    [
+      "均分選校",
+      "75–80分",
+      "英國",
+      "<p>例如利茲大學商學院：按本科院校要求 75%–80% 最低均分，並設認可院校名單。</p>",
+      {
+        "chips": [
+          "商科",
+          "名單制"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.leeds.ac.uk/study/doc/accepted-chinese-institutions-postgraduate-admissions/page/2"
+        }
+      }
+    ],
+    [
+      "均分選校",
+      "65分起",
+      "英國",
+      "<p>例如萊斯特大學：985／211 或排名靠前院校，工程、教育、商科等授課碩士 65% 起。</p>",
+      {
+        "chips": [
+          "65%",
+          "按專業"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://le.ac.uk/study/international-students/countries/asia/china"
+        }
+      }
+    ],
+    [
+      "均分選校",
+      "60–65分",
+      "英國",
+      "<p>例如 Leeds Trinity：要求 2:1 的課程 65%，要求 2:2 的課程 60%；三年大專須 75% 及三年相關工作經驗。</p>",
+      {
+        "chips": [
+          "60%",
+          "大專可申"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://leedstrinity.ac.uk/international/your-country-or-region/china"
+        }
+      }
+    ],
+    [
+      "均分選校",
+      "低分策略",
+      "實操",
+      "<p>均分偏低：把成績最好的兩年、相關專業課、實習及作品寫進文書；選分層較寬的學校，並配一兩間把握較大的保底校。</p>",
+      {
+        "chips": [
+          "保底校",
+          "強化文書"
+        ]
+      }
+    ],
+    [
+      "費用預算",
+      "英簽費用",
+      "英國",
+      "<p>學生簽證申請費 £558；醫療附加費每年 £776（9 個月碩士約 £776、10 個月約 £1,164）。</p>",
+      {
+        "id": "budget",
+        "chips": [
+          "£558",
+          "IHS £776"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · GOV.UK／劍橋大學</p><h4>簽證費</h4><p>學生簽證申請費 £558。</p><h4>醫療附加費</h4><p>學生每年 £776；不足 6 個月按 £388 計。簽證期包括課程後的寬限期，按實際簽證長度計算。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.gov.uk/healthcare-immigration-application/how-much-pay\" target=\"_blank\" rel=\"noopener\">GOV.UK 醫療附加費</a></li><li><a href=\"https://www.internationalstudents.cam.ac.uk/costs-associated-applying-student-visa\" target=\"_blank\" rel=\"noopener\">劍橋大學 簽證費用</a></li></ul>"
+      }
+    ],
+    [
+      "費用預算",
+      "資金證明",
+      "英國",
+      "<p>生活費證明：倫敦每月 £1,529、倫敦以外 £1,171，最多 9 個月；2026 年 11 月 30 日起分別升至 £1,570、£1,203。</p>",
+      {
+        "chips": [
+          "28天存款",
+          "11月30日起"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/student-visa/money"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · GOV.UK／UKCISA</p><h4>現行</h4><p>倫敦 £1,529、倫敦以外 £1,171 每月，最多 9 個月，另加第一年學費。</p><h4>調整</h4><p>2026 年 11 月 30 日起遞交：倫敦 £1,570、倫敦以外 £1,203。</p><h4>存款</h4><p>銀行存款須連續持有 28 天，最後一天在遞交前 31 天內。</p><p class=\"cd-source\">核對：2026-11-29。以下為官方或院校公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.gov.uk/student-visa/money\" target=\"_blank\" rel=\"noopener\">GOV.UK 資金要求</a></li></ul>"
+      }
+    ],
+    [
+      "費用預算",
+      "全程預算",
+      "規劃",
+      "<p>總預算＝學費＋生活費＋簽證醫療費＋機票保險＋按金；學費按課程及年度另查，以學校報價為準。</p>",
+      {
+        "chips": [
+          "逐項相加"
+        ]
+      }
+    ],
+    [
+      "費用預算",
+      "時間成本",
+      "規劃",
+      "<p>一年制比國內兩至三年碩士早畢業，可把省下時間與工作收入一併算入，和考研方案比較。</p>",
+      {
+        "chips": [
+          "早一年",
+          "對比考研"
+        ]
+      }
+    ],
+    [
+      "認證就業",
+      "留服認證",
+      "中國",
+      "<p>回國用學歷認證向教育部留學服務中心網上申請，費用每份 360 元；須取得正式學位證書，系統會比對出入境記錄。</p>",
+      {
+        "id": "recognition",
+        "chips": [
+          "360元",
+          "出入境比對"
+        ],
+        "noteLabel": "注意",
+        "note": "整理自公開資料，以留服中心公佈為準"
+      }
+    ],
+    [
+      "認證就業",
+      "學校核查",
+      "中國",
+      "<p>選校前先查院校是否在教育部涉外監管信息網名單，並選全日制、正式學位課程；預科、語言班不屬學位認證範圍。</p>",
+      {
+        "chips": [
+          "涉外監管網",
+          "全日制"
+        ]
+      }
+    ],
+    [
+      "認證就業",
+      "跟家長談",
+      "溝通",
+      "<p>和家長談一年制碩士，準備四項資料：總費用、畢業時間、學歷認證、目標行業的招聘要求；用數字比較，不只談感覺。</p>",
+      {
+        "chips": [
+          "算賬",
+          "認證",
+          "就業"
+        ]
+      }
+    ],
+    [
+      "申請時程",
+      "大三下學",
+      "時程",
+      "<p>定國家與專業方向，開始雅思；確認本科均分走勢，準備實習。</p>",
+      {
+        "chips": [
+          "定方向",
+          "雅思"
+        ]
+      }
+    ],
+    [
+      "申請時程",
+      "大四上學",
+      "時程",
+      "<p>英國多數碩士 9–10 月起開放，滾動錄取，熱門課程宜早遞；香港分輪截止。</p>",
+      {
+        "chips": [
+          "滾動錄取",
+          "分輪"
+        ]
+      }
+    ],
+    [
+      "申請時程",
+      "拿到錄取",
+      "時程",
+      "<p>按條件補成績與語言、交留位費，再準備資金證明及簽證。</p>",
+      {
+        "chips": [
+          "條件錄取",
+          "簽證"
+        ]
+      }
+    ],
+    [
+      "服務項目",
+      "課程比較",
+      "服務",
+      "<p>按本科背景、成績及語言程度整理課程候選清單，列出入學要求、學程長度與截止日期。</p>",
+      {
+        "id": "topic-0"
+      }
+    ],
+    [
+      "服務項目",
+      "預算整理",
+      "服務",
+      "<p>分開列出全學程學費、住宿、生活與行前費用，註明年度、貨幣及報價來源。</p>"
+    ],
+    [
+      "服務項目",
+      "申請支援",
+      "服務",
+      "<p>按委託協助履歷、申請文書、推薦人資料與材料清單，跟進遞交及補件。</p>"
+    ],
+    [
+      "服務項目",
+      "行前後續",
+      "服務",
+      "<p>整理住宿及行前節點，核對官方畢業後工作資訊。個人移民資格或法律意見轉介合資格人士。</p>"
+    ],
+    [
+      "服務項目",
+      "CSC路徑",
+      "服務",
+      "<p>考慮公派碩士或在讀期間聯合培養，可查看<a href=\"/zh/csc-scholarships/\">CSC國家公派留學</a>，核對本校項目、推薦條件和學費安排。CSC專項材料輔導的服務範圍與費用另行確認。</p>"
+    ],
+    [
+      "委託費用",
+      "費用",
+      "費用",
+      "<p>英國及澳洲大多數合適課程免費代辦；加拿大、紐西蘭及愛爾蘭依現有免費代辦安排辦理；香港逐課程確認。學費、申請費、住宿、簽證及其他第三方費用另付。額外服務另行報價。</p>",
+      {
+        "id": "topic-3"
+      }
+    ],
+    [
+      "委託費用",
+      "委託流程",
+      "流程",
+      "<ol><li><b>需求諮詢</b>：本科學校、專業、均分、語言、預算及意向國家。</li><li><b>選校評估</b>：列出衝刺、穩妥、保底課程。</li><li><b>確認範圍</b>：書面確認免費代辦或另行報價項目。</li><li><b>申請跟進</b>：遞交、補件、錄取條件及簽證準備。</li></ol>",
+      {
+        "id": "topic-2",
+        "wide": true
+      }
+    ],
+    [
+      "常見問題",
+      "水碩之說",
+      "問答",
+      "<p>正規院校的全日制授課碩士是正式學位；含金量取決於學校、專業和你怎麼用這一年，選校比學制更重要。</p>"
+    ],
+    [
+      "常見問題",
+      "雙非能申",
+      "問答",
+      "<p>可以。不少英國大學對非名單院校設較高均分，但也有學校按 60–70% 起收；關鍵是逐校核對名單與分數。</p>"
+    ],
+    [
+      "常見問題",
+      "邊考研邊",
+      "問答",
+      "<p>可以兩手準備：英國滾動錄取，秋季遞交申請，考研成績出來後再決定，但要留意留位費退款條件。</p>"
+    ],
+    [
+      "常見問題",
+      "雅思未考",
+      "問答",
+      "<p>英國多數學校可先申請、後補雅思；也可讀語言班（Pre-sessional）銜接，但要計入時間與費用。</p>"
+    ]
+  ],
+  "intro": "考研壓力大、均分又不高，很多人會考慮出國讀一年制碩士。選國不只看學制：英國、香港、愛爾蘭畢業後都有找工作的簽證期，馬來西亞預算較低，澳洲學制較長但工簽年期較好；英國大學還會按本科院校分層設均分線，同一個分數，本科學校不同，結果可以差很遠。本頁整理各地學制與工簽、不同均分可參考的學校例子、英國簽證費用與資金證明、回國留服認證，以及和家長溝通時要準備的數字；OTC 再按你的背景列出衝刺、穩妥與保底課程。"
 }
