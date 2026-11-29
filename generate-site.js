@@ -163,5 +163,6 @@ require('./scripts/render-uk-admissions-rules.cjs');
 require('./scripts/render-japan-care-study.cjs');
 
 require('./scripts/render-uk-seasonal-worker.cjs');
+require('./scripts/render-korea-transfer-service.cjs');
 
 require('./scripts/render-australia-dama-cleaner.cjs');
