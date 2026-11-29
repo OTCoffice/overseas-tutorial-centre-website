@@ -19,6 +19,7 @@ const groups=[
     ]],
     ["university-admissions","本科轉學",[
       ["韓國本科","/zh/services/korea-undergraduate-application/","TOPIK、免語言學部與預錄取，選校與申請材料。"],
+      ["韓國插班","/zh/services/korea-transfer-application/","可插年級、學士編入、學分轉換、TOPIK 與語學堂銜接，比較插班與讀碩。"],
       ["大學申請","/zh/services/university-application-advisory/","選校、材料規劃、申請進度與院校溝通。"],
       ["入學面試","/zh/services/university-interview-coaching/","Kira 限時錄影、書面補充申請、經歷整理及模擬回饋。"],
       ["申請流程","/zh/study-planning/#apply","查看申請材料、提交方式及錄取後安排。"],

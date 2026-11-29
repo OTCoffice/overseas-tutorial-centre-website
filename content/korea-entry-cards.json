@@ -8,10 +8,10 @@
   ],
   "searchPlaceholder": "搜尋插班、碩士、語學院",
   "tipLabel": "插班",
-  "tip": "專科畢業或大學在讀，可查插班入讀大二至大四；年級、學分與 TOPIK 要求見<a href=\"/zh/services/korea-undergraduate-application/#undergrad-2\">韓國本科</a>。",
+  "tip": "專科畢業或大學在讀，可查插班入讀大二至大四；年級、學分與 TOPIK 要求見<a href=\"/zh/services/korea-transfer-application/\">韓國插班</a>。",
   "groupTitle": "全部入口",
   "cards": [
-    {"id": "entry-undergraduate", "tab": "degree", "region": "大學學位", "badge": "本科", "title": "韓國本科", "chips": ["新生", "插班", "TOPIK"], "desc": "<p>新生入學與插班（學士編入）：可插年級、學分轉換、語言要求、申請材料、學費及獎學金。</p>", "primary": {"label": "韓國本科 →", "href": "/zh/services/korea-undergraduate-application/"}, "secondary": {"label": "插班條件", "href": "/zh/services/korea-undergraduate-application/#undergrad-2"}},
+    {"id": "entry-undergraduate", "tab": "degree", "region": "大學學位", "badge": "本科", "title": "韓國本科", "chips": ["新生", "插班", "TOPIK"], "desc": "<p>新生入學與插班（學士編入）：可插年級、學分轉換、語言要求、申請材料、學費及獎學金。</p>", "primary": {"label": "韓國本科 →", "href": "/zh/services/korea-undergraduate-application/"}, "secondary": {"label": "韓國插班", "href": "/zh/services/korea-transfer-application/"}},
     {"id": "entry-masters", "tab": "degree", "region": "大學學位", "badge": "碩士", "title": "韓國碩士", "desc": "<p>選校、研究計劃、韓語或英語授課要求、申請時程與費用。</p>", "primary": {"label": "韓國碩士 →", "href": "/zh/services/korea-masters-application/"}},
     {"id": "entry-exchange", "tab": "degree", "region": "大學學位", "badge": "交換", "title": "韓國交換", "desc": "<p>經母校提名的交換生及自費訪問學生：選課、學分與申請安排。</p>", "primary": {"label": "韓國交換 →", "href": "/zh/services/korea-exchange-support/"}},
     {"id": "entry-nursing", "tab": "degree", "region": "大學學位", "badge": "護理", "title": "韓國護理", "desc": "<p>護理學系入學要求、韓語門檻、實習與執照考試資料。</p>", "primary": {"label": "韓國護理 →", "href": "/zh/nursing/south-korea/"}},

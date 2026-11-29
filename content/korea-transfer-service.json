@@ -1,0 +1,242 @@
+{
+  "slug": "korea-transfer-application",
+  "path": "/zh/services/korea-transfer-application/",
+  "titleZh": "韓國插班｜學士編入、可插年級、TOPIK、語學堂銜接與讀碩比較｜海外督導 OTC",
+  "summaryZh": "韓國大學插班（편입）申請：按學期與學分判斷可插年級，學士編入、學分轉換、TOPIK 要求、語學堂銜接，比較插班與直接讀碩，準備材料、時程與費用，了解 OTC 免費代辦。",
+  "socialImageVersion": "v=20261129-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "shareImageZh": "/assets/social/korea-transfer-application-share-20261129.png",
+  "socialTitleZh": "韓國插班",
+  "bodyFormat": "card-directory",
+  "name": "韓國插班",
+  "updated": "2026-11-29",
+  "directory": {
+    "title": "韓國插班",
+    "tabs": [
+      {
+        "id": "grade",
+        "label": "可插年級"
+      },
+      {
+        "id": "lang",
+        "label": "語言要求"
+      },
+      {
+        "id": "compare",
+        "label": "讀碩比較"
+      },
+      {
+        "id": "apply",
+        "label": "材料時程"
+      },
+      {
+        "id": "cost",
+        "label": "費用簽證"
+      },
+      {
+        "id": "service",
+        "label": "申請服務"
+      }
+    ],
+    "searchPlaceholder": "搜尋年級、學分、TOPIK",
+    "tipLabel": "先看學歷",
+    "tip": "可插年級按已讀學期與學分計；已有學士而目標是碩士，先比較直接讀碩。",
+    "groupTitle": "全部要點",
+    "cards": [
+      {
+        "id": "transfer-grade",
+        "tab": "grade",
+        "region": "可插年級",
+        "title": "可插年級",
+        "wide": true,
+        "desc": "<p>插班（편입，學士編入）按已讀年限和學分決定入讀年級。以下為常見條件，各校、各學系的年級與學分要求不同，以當期簡章為準。</p><table><thead><tr><th>目前學歷</th><th>常見可申請</th></tr></thead><tbody><tr><td>四年制大學讀滿 1 年（2 學期），修滿畢業學分約 25%</td><td>大二</td></tr><tr><td>四年制大學讀滿 2 年（4 學期），修滿畢業學分約 50%</td><td>大三</td></tr><tr><td>專科（2–3 年制）畢業或應屆畢業</td><td>大三；部分學校只收大二</td></tr><tr><td>三年制專科畢業，或四年制讀滿 3 年</td><td>大四（少數學校）</td></tr><tr><td>已取得學士學位</td><td>學士編入（另讀第二學位）</td></tr></tbody></table><p>部分學校對「本人外國籍」與「本人及父母均為外國籍」設不同條件，例如高麗大學外國人插班簡章。季節學期一般不計入學期數。</p>",
+        "primary": {
+          "label": "高麗簡章 →",
+          "href": "https://siae.korea.ac.kr/bbs/siae/538/166142/download.do"
+        },
+        "secondary": {
+          "label": "光云簡章 →",
+          "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
+        }
+      },
+      {
+        "id": "transfer-bachelor",
+        "tab": "grade",
+        "region": "可插年級",
+        "title": "學士編入",
+        "desc": "<p>已取得學士學位者，部分學校設「學士編入」，一般入讀大三、另讀第二學位。名額、可收學系及是否接受外國學位按校而定；若目標其實是碩士，應先比較直接申請碩士。</p>",
+        "primary": {
+          "label": "高麗簡章 →",
+          "href": "https://siae.korea.ac.kr/bbs/siae/538/166142/download.do"
+        }
+      },
+      {
+        "id": "transfer-credit",
+        "tab": "grade",
+        "region": "可插年級",
+        "title": "學分轉換",
+        "desc": "<p>錄取年級不等於全部學分獲承認。入學後學校逐科認定學分，跨專業申請常要補修專業必修，畢業時間可能延長。申請前請準備課程大綱和成績單，先問清可轉學分、轉入後必修及預計畢業學期。</p>"
+      },
+      {
+        "id": "transfer-major",
+        "tab": "grade",
+        "region": "可插年級",
+        "title": "跨專業",
+        "desc": "<p>同專業或相近專業最容易銜接。文科轉商科、傳媒一般較可行；轉入理工、設計等需要專業基礎的學系，常被拒或降一級錄取（由大二甚至大一讀起），並要補修必修課。醫學、法律等學系通常不開放插班。</p>"
+      },
+      {
+        "id": "transfer-qual",
+        "tab": "grade",
+        "region": "可插年級",
+        "title": "學歷類型",
+        "desc": "<p>學校一般看全日制學歷。自考、成考、函授等非全日制專科，只有部分地方院校接受，首爾圈名校及國立大學多不收；申請前先把學歷類型、學信網認證或海外學歷認證問清楚。</p>"
+      },
+      {
+        "id": "transfer-language",
+        "tab": "lang",
+        "region": "語言要求",
+        "title": "語言門檻",
+        "desc": "<p>韓語授課學系多要求 TOPIK 3 級以上；護理、物理治療等學系常要求 4 級，幼兒教育可高至 5 級。部分學校接受校內韓語考試或指定語學院結業代替。英語授課學系另看 TOEFL、IELTS 等成績。</p>",
+        "primary": {
+          "label": "三育例子 →",
+          "href": "https://iie.syu.ac.kr/admission/undergraduate"
+        }
+      },
+      {
+        "id": "transfer-langschool",
+        "tab": "lang",
+        "region": "語言要求",
+        "title": "語學堂路",
+        "desc": "<p>常見做法是先以 D-4-1 讀大學附設語學堂，考到 TOPIK 或完成指定級別後申請插班。語學堂一學期約 10 週；要讀幾個學期取決於起點和目標級別，零基礎到 TOPIK 3 級通常不止一學期。語學堂錄取不等於本科錄取。</p>",
+        "primary": {
+          "label": "韓國語校 →",
+          "href": "/zh/language-school-alliance/south-korea/"
+        }
+      },
+      {
+        "id": "undergrad-6",
+        "tab": "lang",
+        "region": "語言要求",
+        "title": "校考替代",
+        "desc": "<p>部分學校接受自辦韓語考試、指定語學堂結業或其他認可證明。這是以另一種方式滿足語言條件，不是免語言；可用的課程、級別、考試日期、有效期及適用學系須分別查明，也不代表不同學校的結業證通用。</p>",
+        "primary": {
+          "label": "慶熙簡章 →",
+          "href": "https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+        }
+      },
+      {
+        "id": "transfer-taught",
+        "tab": "lang",
+        "region": "語言要求",
+        "title": "中英授課",
+        "desc": "<p>部分大學設英語或中文授課的插班學系，可不交 TOPIK，英語授課常看 IELTS 5.5 或 TOEFL 80 左右。這類課程多數仍要求入學後修讀校內韓語課，或設畢業語言門檻，並非完全免語言；學費也可能另計韓語課。</p>"
+      },
+      {
+        "id": "transfer-vs-masters",
+        "tab": "compare",
+        "region": "讀碩比較",
+        "title": "讀碩插班",
+        "wide": true,
+        "desc": "<p>本來打算讀碩士、又被建議「先學語言、再插班讀本科」？兩條路的起點和終點都不同，先按自己目前學歷對照，再決定。</p><table><thead><tr><th>比較</th><th>直接讀碩士</th><th>先語學堂再插班</th></tr></thead><tbody><tr><td>前提</td><td>已有或即將取得學士學位</td><td>大學讀滿一定學期與學分，或專科畢業；已有學士可走學士編入</td></tr><tr><td>多讀時間</td><td>碩士一般約 2 年</td><td>語學堂通常數個學期，再讀約 2 年本科（大三入讀）</td></tr><tr><td>取得學位</td><td>碩士</td><td>學士（已有學士者為第二學士）</td></tr><tr><td>語言</td><td>韓語授課常看 TOPIK；部分學系英語授課</td><td>韓語授課學系多看 TOPIK 3 級以上，部分學系 4 級</td></tr><tr><td>簽證</td><td>D-2-3</td><td>先 D-4-1，錄取本科後另辦 D-2-2</td></tr></tbody></table><p>插班不一定較易：學分認定、轉入後補修和延遲畢業都要計入。已有學士而又以碩士為目標，應先查碩士是否可直接申請；選插班前，先問清楚理由和全程開支。</p>",
+        "primary": {
+          "label": "韓國碩士 →",
+          "href": "/zh/services/korea-masters-application/"
+        }
+      },
+      {
+        "id": "transfer-questions",
+        "tab": "compare",
+        "region": "讀碩比較",
+        "title": "先問五點",
+        "desc": "<ul><li>我現有學歷可插哪一年級？哪些學分會被承認？</li><li>為何建議插班而非直接讀碩？有哪幾所學校、哪個學系？</li><li>語學堂要讀多久？目標 TOPIK 級別和報考日期？</li><li>語學堂、本科學費和生活費全程合計多少？</li><li>沒考到級或沒錄取，費用與時間怎樣處理？</li></ul><p>機構答不清楚，可帶著學歷和成績來找 OTC 免費核對。</p>"
+      },
+      {
+        "id": "transfer-docs",
+        "tab": "apply",
+        "region": "材料時程",
+        "title": "插班材料",
+        "desc": "<ul><li>高中及大學／專科畢業證或在讀、修業證明</li><li>全部成績單及學分證明，按簽發地辦海牙認證或領事認證</li><li>護照、本人及父母國籍與關係證明（按校要求）</li><li>課程描述（韓文或英文翻譯），供學分認定</li><li>TOPIK 或英語成績</li><li>存款證明，金額按校，例如有學校要求 2,000 萬韓元以上</li><li>自我介紹、學習計劃，部分學校另要肺結核檢查</li></ul>",
+        "wide": false
+      },
+      {
+        "id": "transfer-timeline",
+        "tab": "apply",
+        "region": "材料時程",
+        "title": "申請時程",
+        "desc": "<p>每年兩次：3 月春季入學，招生多在前一年 8–11 月；9 月秋季入學，多在同年 3–6 月，部分學校只收秋季。網申、正本寄送、TOPIK 補交及面試可能分開截止，放榜一般在申請後 1–2 個月。以春季為例：6–8 月定校定系，8–10 月考 TOPIK、辦認證，10–11 月遞交。</p>"
+      },
+      {
+        "id": "undergrad-12",
+        "tab": "cost",
+        "region": "費用簽證",
+        "title": "學費預算",
+        "desc": "<p>以下為延世 UIC 公布的 2026 年國際生途徑學費例子，單位為韓元、按每學期計；不可套用其他學院或學校。</p><table><thead><tr><th>項目</th><th>首學期</th><th>其後每學期</th></tr></thead><tbody><tr><td>學費</td><td>8,416,000</td><td>8,202,000</td></tr><tr><td>校方另列雜費</td><td>61,000</td><td>56,000</td></tr></tbody></table><p>一般本科與國際學院收費可能不同，也須確認首年是否先修 Global Basic Education Division 及其學費。另列適用的語學課、住宿與生活費；2027 金額以新公告為準。</p>",
+        "primary": {
+          "label": "學費來源 →",
+          "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_03"
+        },
+        "wide": true
+      },
+      {
+        "id": "undergrad-13",
+        "tab": "cost",
+        "region": "費用簽證",
+        "title": "生活開支",
+        "desc": "<p>Study in Korea 的生活費規劃參考約每月 75 萬至 100 萬韓元；實際依城市、宿舍或租屋、膳食和交通而異，首爾校外住宿可能更高。另預留押金、保險、機票及初次安頓費，這項生活預算不等於簽證資金證明門檻。</p>",
+        "primary": {
+          "label": "生活資料 →",
+          "href": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+        }
+      },
+      {
+        "id": "transfer-scholar",
+        "tab": "cost",
+        "region": "費用簽證",
+        "title": "獎學金",
+        "desc": "<p>不少學校按入學時的 TOPIK 級別給學費減免，級別越高減免越多，續領通常要求每學期平均成績達標。比例與條件每校不同，申請前查清首學期與續領規則。</p>"
+      },
+      {
+        "id": "undergrad-15",
+        "tab": "cost",
+        "region": "費用簽證",
+        "title": "簽證類別",
+        "desc": "<p>學士學位通常對應 D-2-2，韓語研修通常為 D-4-1。錄取後依學校發出的標準入學許可及受理地韓國使領館清單辦理；語學堂錄取或本科預錄取，不等於已符合正式學位簽證條件。在韓國境內轉換居留須另查資格。</p>",
+        "primary": {
+          "label": "簽證資料 →",
+          "href": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do"
+        }
+      },
+      {
+        "id": "transfer-service",
+        "tab": "service",
+        "region": "申請服務",
+        "title": "服務內容",
+        "desc": "<p>OTC 協助核對可插年級與學分、比較插班與讀碩、選校選系、規劃語學堂與 TOPIK 時程、整理材料與認證、修改自我介紹與學習計劃，遞交並跟進補件。考試及面試由本人完成，不代做、不承諾錄取。</p>"
+      },
+      {
+        "id": "transfer-fee",
+        "tab": "service",
+        "region": "申請服務",
+        "title": "服務費用",
+        "desc": "<p>符合合作院校條件的標準申請免費代辦。院校報名費、TOPIK／英語考試、文件認證與翻譯、簽證、學費及生活支出等第三方費用另計。非合作院校，或另加韓語、作品及面試輔導，開始前書面確認範圍與報價，不把免費代辦理解為所有服務免費。</p>"
+      },
+      {
+        "id": "transfer-steps",
+        "tab": "service",
+        "region": "申請服務",
+        "title": "申請流程",
+        "desc": "<ol><li>提供學歷、成績概況、語言、目標專業、入學季與預算。</li><li>核對新生／插班資格、授課語言與截止日，確認委託範圍。</li><li>整理文書、作品、認證與翻譯，按要求遞交。</li><li>準備面試或校考，跟進補件及錄取結果。</li><li>錄取後核對付款、簽證與住宿，安排入學。</li></ol>",
+        "wide": true
+      },
+      {
+        "id": "transfer-related",
+        "tab": "service",
+        "region": "申請服務",
+        "title": "相關服務",
+        "desc": "<p><a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/services/korea-masters-application/\">韓國碩士</a> · <a href=\"/zh/language-school-alliance/south-korea/\">韓國語校</a> · <a href=\"/zh/countries/south-korea/\">韓國留學</a></p>"
+      }
+    ]
+  }
+}

@@ -1006,5 +1006,16 @@
     "工資・成本・限制"
   ]
 },
-  {"route": "/zh/services/australia-dama-commercial-cleaner/", "slug": "australia-dama-commercial-cleaner", "head": "澳洲 DAMA\n商業清潔工雇主擔保", "en": "Australia DAMA – Commercial Cleaner", "items": ["地區雇主擔保", "商業清潔職業", "工資與永居條件"]}
+  {"route": "/zh/services/australia-dama-commercial-cleaner/", "slug": "australia-dama-commercial-cleaner", "head": "澳洲 DAMA\n商業清潔工雇主擔保", "en": "Australia DAMA – Commercial Cleaner", "items": ["地區雇主擔保", "商業清潔職業", "工資與永居條件"]},
+ {
+  "route": "/zh/services/korea-transfer-application/",
+  "slug": "korea-transfer-application",
+  "head": "韓國插班",
+  "en": "Korea Transfer Admission",
+  "items": [
+   "可插年級",
+   "語學堂銜接",
+   "讀碩比較"
+  ]
+ }
 ]
