@@ -1,14 +1,16 @@
 const {pageShell}=require('../site');
 const g=require('./global-language-directory.json').find(c=>c.slug==='south-korea');
 const {government}=require('./language-school-government.cjs');
+const C=require('./korea-language-courses.json');
 const tabOf=r=>/首爾/.test(r)?'seoul':/京畿|仁川/.test(r)?'capital':/釜山/.test(r)?'busan':'regional';
 const a={path:'/zh/language-school-alliance/south-korea/',name:'韓國語校',titleZh:'韓國語言學校｜學校目錄・免費代辦｜海外督導 OTC',
  summaryZh:`按地區比較韓國${g.schools.length}筆大學語學院與語言學校資料。附官方網站、中文介紹、申請流程及免費代辦。`,
  shareImageZh:'/assets/social/south-korea-language-schools-share-20261113.png',socialImageVersion:'v=20261113-share',socialImageWidth:1200,socialImageHeight:600,
- programmes:g.schools.map((s,i)=>({id:'ks-'+(i+1),subject:tabOf(s.region),status:'check',region:s.city,badge:s.type==='語言學校'?'語言學校':'大學附設',code:s.nameZh||s.name,title:s.nameZh?s.name:'',
-  duration:s.region,intro:s.summary.split('。')[0]+'。',background:s.type,language:'韓語；程度按分班測試',deadline:'開課日、週數與截止按官方當期公告',url:s.url,
-  details:[['學校概況',s.summary],['申請前確認','學期與週數、學費、宿舍、分班及 D-4 簽證材料，按校方當期招生公告核對；語學堂錄取不等於簽證核准。']],
-  sources:[['學校官方網站',s.url],['中文介紹（Notion）',g.notion]],checked:s.checkedAt})),
+ programmes:g.schools.map((s,i)=>{const c=C[s.url];const facts=c?[['上課時間',c.time],['費用',c.fee],['簽證',c.visa]].filter(x=>x[1]).map(([h,t])=>h+'：'+t).join('；')+'。':'';
+  return {id:'ks-'+(i+1),subject:tabOf(s.region),status:'check',region:s.city,badge:s.type==='語言學校'?'語言學校':'大學附設',code:s.nameZh||s.name,title:s.nameZh?s.name:'',
+  duration:s.region,intro:s.summary.split('。')[0]+'。',background:s.type,language:(c&&c.term)||'程度按分班測試',deadline:(c&&c.intake)||'開課日、週數與截止按官方當期公告',url:s.url,
+  details:[c?['官方課程資料',facts]:['官方課程資料','學期、上課時間與學費未在官網公開頁核到，以校方當期招生公告為準。'],['申請前確認','名額、宿舍、分班及 D-4 簽證材料按校方當期公告核對；語學堂錄取不等於簽證核准。']],
+  sources:[...(c?[['課程／學費官方頁',c.src]]:[]),['學校官方網站',s.url],['中文介紹（Notion）',g.notion]],checked:c?'2026-11-29':s.checkedAt};}),
  guide:[]};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
