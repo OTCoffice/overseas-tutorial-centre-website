@@ -41,7 +41,7 @@
  "socialImageHeight": 600,
  "updated": "2026-11-30",
  "socialImageSource": "share-only",
- "intro": "馬來西亞留學，先選校、選專業。官方資料顯示馬來西亞有 20 所公立大學，另有大批私立大學及多所海外大學分校；中學階段可選國際學校或華文獨中。下面院校目錄按類別逐間列出所在地、特色與官網，點頁籤篩選或直接搜尋校名。核對日期 2026-11-30，此為精選目錄，並非完整名單。",
+ "intro": "馬來西亞留學，先選校、選專業。院校目錄收錄 20 所公立大學、45 所私立大學及大學學院、11 所海外分校，以及 41 所國際學校和華文獨中，逐間列出所在地、特色與官網；點頁籤篩選或直接搜尋校名。標「官網待核」的院校，網上資料不齊或未能確認官方網址，報讀前以學校書面資料為準。核對日期 2026-11-30。",
  "cards": [
   [
    "公立大學",
@@ -620,6 +620,403 @@
    }
   ],
   [
+   "私立大學",
+   "國際醫大",
+   "私立 · 吉隆坡",
+   "<p>International Medical University（IMU）。醫學、藥學、牙醫、護理等健康科學。</p>",
+   {
+    "chips": [
+     "醫藥"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.imu.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "吉隆坡大",
+   "私立 · 吉隆坡",
+   "<p>Universiti Kuala Lumpur（UniKL）。工程技術、航空、商科，多個分校區。</p>",
+   {
+    "chips": [
+     "工程",
+     "航空"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.unikl.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "雪州大學",
+   "私立 · 雪蘭莪",
+   "<p>Universiti Selangor（UNISEL）。州政府背景私立大學。</p>",
+   {
+    "chips": [
+     "綜合"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.unisel.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "開放大學",
+   "私立 · 吉隆坡",
+   "<p>Open University Malaysia（OUM）。遙距及在職課程；遙距學位回國認證受限，留學生慎選。</p>",
+   {
+    "chips": [
+     "遙距",
+     "在職"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.oum.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "宏願開大",
+   "私立 · 檳城",
+   "<p>Wawasan Open University（WOU）。遙距及在職課程；同樣要先查回國認證。</p>",
+   {
+    "chips": [
+     "遙距"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.wou.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "瑪莎大學",
+   "私立 · 雪蘭莪",
+   "<p>MAHSA University。醫學、牙醫、藥學及健康科學。</p>",
+   {
+    "chips": [
+     "醫藥"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.mahsa.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "林肯大學",
+   "私立 · 雪蘭莪 八打靈",
+   "<p>Lincoln University College。健康科學、商科等，中國學生較多。</p>",
+   {
+    "chips": [
+     "商科",
+     "健康"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.lincoln.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "城市大學",
+   "私立 · 雪蘭莪 八打靈",
+   "<p>City University Malaysia。商科、工程、藝術設計等，中國碩博生較多。</p>",
+   {
+    "chips": [
+     "碩博",
+     "商科"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.city.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "汝來大學",
+   "私立 · 森美蘭 汝來",
+   "<p>Nilai University。商科、工程、健康科學等。</p>",
+   {
+    "chips": [
+     "綜合"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.nilai.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "砂拉越科",
+   "私立 · 砂拉越 詩巫",
+   "<p>University of Technology Sarawak（UTS）。州政府背景，工程與建築。</p>",
+   {
+    "chips": [
+     "東馬",
+     "工程"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.uts.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "賽城大學",
+   "私立 · 雪蘭莪 賽城",
+   "<p>University of Cyberjaya。醫學、藥學及健康科學。</p>",
+   {
+    "chips": [
+     "醫藥"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.cyberjaya.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "伊斯蘭金",
+   "私立 · 吉隆坡",
+   "<p>INCEIF University。伊斯蘭金融專科大學，碩博為主。</p>",
+   {
+    "chips": [
+     "金融",
+     "碩博"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.inceif.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "亞洲商學",
+   "私立 · 吉隆坡",
+   "<p>Asia School of Business（ASB）。與 MIT Sloan 合作的商學院，MBA 為主。</p>",
+   {
+    "chips": [
+     "MBA"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.asb.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "拉薩大學",
+   "私立 · 吉隆坡",
+   "<p>Universiti Tun Abdul Razak（UNIRAZAK）。商科、管理。</p>",
+   {
+    "chips": [
+     "商科"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.unirazak.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "優尼塔",
+   "私立 · 雪蘭莪",
+   "<p>UNITAR International University。商科、教育、在職課程。</p>",
+   {
+    "chips": [
+     "在職"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.unitar.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "亞洲電子",
+   "私立 · 吉隆坡",
+   "<p>Asia e University（AeU）。在職及網上課程為主；回國認證要先查授課方式。</p>",
+   {
+    "chips": [
+     "網上"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.aeu.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "基建大學",
+   "私立 · 雪蘭莪 加影",
+   "<p>Infrastructure University Kuala Lumpur（IUKL）。工程、建築、測量。</p>",
+   {
+    "chips": [
+     "工程",
+     "建築"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.iukl.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "奎斯特",
+   "私立 · 霹靂 怡保",
+   "<p>Quest International University。醫學、藥學、商科等。</p>",
+   {
+    "chips": [
+     "醫藥"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.qiu.edu.my"
+    }
+   }
+  ],
+  [
+   "私立大學",
+   "柏大納",
+   "私立 · 吉隆坡",
+   "<p>Perdana University。醫學與健康科學。資料待核。</p>",
+   {
+    "chips": [
+     "醫藥",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "馬尼帕爾",
+   "私立 · 馬六甲",
+   "<p>Manipal University College Malaysia（MUCM）。醫學、牙醫。資料待核。</p>",
+   {
+    "chips": [
+     "醫學",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "萊佛士",
+   "私立 · 柔佛",
+   "<p>Raffles University。設計、商科等。資料待核。</p>",
+   {
+    "chips": [
+     "設計",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "馬科技大",
+   "私立 · 雪蘭莪",
+   "<p>Malaysia University of Science and Technology（MUST）。理工、管理。資料待核。</p>",
+   {
+    "chips": [
+     "理工",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "電腦工程",
+   "私立 · 雪蘭莪",
+   "<p>University of Malaysia of Computer Science and Engineering（UNIMY）。電腦、資訊。資料待核。</p>",
+   {
+    "chips": [
+     "IT",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "亞洲都會",
+   "私立 · 雪蘭莪",
+   "<p>Asia Metropolitan University。健康科學、商科。資料待核。</p>",
+   {
+    "chips": [
+     "健康",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "布哈里",
+   "私立 · 吉打",
+   "<p>Al-Bukhary International University。國際學生為主的私立大學。資料待核。</p>",
+   {
+    "chips": [
+     "國際化",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "阿茲蘭",
+   "私立 · 霹靂",
+   "<p>Universiti Sultan Azlan Shah（USAS）。資料待核。</p>",
+   {
+    "chips": [
+     "綜合",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "成功學院",
+   "私立 · 吉隆坡",
+   "<p>Berjaya University College。酒店管理、商科。資料待核。</p>",
+   {
+    "chips": [
+     "酒店",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "私立大學",
+   "第一城市",
+   "私立 · 雪蘭莪",
+   "<p>First City University College。工程、建築、商科。資料待核。</p>",
+   {
+    "chips": [
+     "工程",
+     "官網待核"
+    ]
+   }
+  ],
+  [
    "海外分校",
    "莫納什",
    "分校 · 雪蘭莪 雙威城",
@@ -748,6 +1145,32 @@
     "chips": [
      "澳洲",
      "傳播"
+    ]
+   }
+  ],
+  [
+   "海外分校",
+   "愛爾蘭醫",
+   "分校 · 檳城",
+   "<p>RCSI & UCD Malaysia Campus。愛爾蘭兩所醫學院合辦的醫學課程。資料待核。</p>",
+   {
+    "chips": [
+     "愛爾蘭",
+     "醫學",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "海外分校",
+   "雷丁大學",
+   "分校 · 柔佛",
+   "<p>University of Reading Malaysia。分校營運現況待核，報讀前先向學校書面確認。</p>",
+   {
+    "chips": [
+     "英國",
+     "現況待核",
+     "官網待核"
     ]
    }
   ],
@@ -901,13 +1324,399 @@
   ],
   [
    "中學",
+   "蒙基拉",
+   "中學 · 吉隆坡",
+   "<p>Mont'Kiara International School（MKIS）。美式、IB 課程。</p>",
+   {
+    "chips": [
+     "美式",
+     "IB"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.mkis.edu.my"
+    }
+   }
+  ],
+  [
+   "中學",
+   "騰比",
+   "中學 · 多州校區",
+   "<p>Tenby Schools。英式國際學校連鎖，多個州有校區。</p>",
+   {
+    "chips": [
+     "英式",
+     "多校區"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.tenby.edu.my"
+    }
+   }
+  ],
+  [
+   "中學",
+   "端姑學院",
+   "中學 · 森美蘭",
+   "<p>Kolej Tuanku Ja'afar（KTJ）。英式寄宿學校，IGCSE 及 A-Level。</p>",
+   {
+    "chips": [
+     "英式",
+     "寄宿"
+    ],
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.ktj.edu.my"
+    }
+   }
+  ],
+  [
+   "中學",
+   "泰萊國際",
+   "中學 · 吉隆坡",
+   "<p>Taylor's International School。英式課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "雙威國際",
+   "中學 · 雪蘭莪 雙威城",
+   "<p>Sunway International School。加拿大安省課程（OSSD）。資料待核。</p>",
+   {
+    "chips": [
+     "加拿大",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "聖約瑟",
+   "中學 · 雪蘭莪 八打靈",
+   "<p>St. Joseph's Institution International School Malaysia。IB 課程。資料待核。</p>",
+   {
+    "chips": [
+     "IB",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "澳洲國際",
+   "中學 · 雪蘭莪",
+   "<p>Australian International School Malaysia。澳洲課程。資料待核。</p>",
+   {
+    "chips": [
+     "澳洲",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "費爾維",
+   "中學 · 吉隆坡",
+   "<p>Fairview International School。IB 課程，多個校區。資料待核。</p>",
+   {
+    "chips": [
+     "IB",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "IGB",
+   "中學 · 吉隆坡",
+   "<p>IGB International School（IGBIS）。IB 課程。資料待核。</p>",
+   {
+    "chips": [
+     "IB",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "ELC",
+   "中學 · 雪蘭莪",
+   "<p>ELC International School。英式課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "賽福",
+   "中學 · 吉隆坡",
+   "<p>Sayfol International School。英式課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "金斯門",
+   "中學 · 吉隆坡",
+   "<p>Kingsgate International School。英式課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "KDU",
+   "中學 · 雪蘭莪",
+   "<p>Sri KDU International School。英式及 IB 課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "IB",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "高地國際",
+   "中學 · 檳城",
+   "<p>Uplands School。英式及 IB 課程，有寄宿。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "寄宿",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "大叻國際",
+   "中學 · 檳城",
+   "<p>Dalat International School。美式課程，有寄宿。資料待核。</p>",
+   {
+    "chips": [
+     "美式",
+     "寄宿",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "威爾斯島",
+   "中學 · 檳城",
+   "<p>Prince of Wales Island International School。英式課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "斯托尼",
+   "中學 · 檳城",
+   "<p>Stonyhurst International School Penang。英國斯托尼赫斯特公學海外校。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "萊佛美校",
+   "中學 · 柔佛",
+   "<p>Raffles American School。美式課程，有寄宿。資料待核。</p>",
+   {
+    "chips": [
+     "美式",
+     "寄宿",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "京那巴魯",
+   "中學 · 沙巴 亞庇",
+   "<p>Kinabalu International School。英式課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "東馬",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "洛奇國際",
+   "中學 · 砂拉越 古晉",
+   "<p>Lodge International School。英式課程。資料待核。</p>",
+   {
+    "chips": [
+     "英式",
+     "東馬",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "循人中學",
+   "中學 · 吉隆坡",
+   "<p>循人中學（Tsun Jin High School）。華文獨中，統考。</p>",
+   {
+    "chips": [
+     "獨中",
+     "統考",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "興華中學",
+   "中學 · 雪蘭莪 巴生",
+   "<p>巴生興華中學（Hin Hua High School）。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "鍾靈獨中",
+   "中學 · 檳城",
+   "<p>鍾靈獨立中學（Chung Ling Private High School）。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "檳華女中",
+   "中學 · 檳城",
+   "<p>檳華女子獨立中學。華文獨中，女校。</p>",
+   {
+    "chips": [
+     "獨中",
+     "女校",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "培南獨中",
+   "中學 · 霹靂 怡保",
+   "<p>怡保培南獨立中學。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "培風中學",
+   "中學 · 馬六甲",
+   "<p>馬六甲培風中學（Pay Fong High School）。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "麻坡中化",
+   "中學 · 柔佛 麻坡",
+   "<p>麻坡中化中學。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "居鑾中華",
+   "中學 · 柔佛 居鑾",
+   "<p>居鑾中華中學。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "古晉一中",
+   "中學 · 砂拉越 古晉",
+   "<p>古晉中華第一中學。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "東馬",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
+   "亞庇崇正",
+   "中學 · 沙巴 亞庇",
+   "<p>亞庇崇正中學。華文獨中。</p>",
+   {
+    "chips": [
+     "獨中",
+     "東馬",
+     "官網待核"
+    ]
+   }
+  ],
+  [
+   "中學",
    "獨中統考",
    "說明",
-   "<p>華文獨中學生考董總舉辦的獨中統一考試（UEC），不少私立大學及海外大學接受作入學資格；公立大學收生政策不同，按校核對。</p>",
+   "<p>全國約 60 所華文獨中，學生考董總舉辦的獨中統一考試（UEC）。不少私立大學及海外大學接受 UEC 入學；公立大學收生政策不同，按校核對。完整獨中名單見董總網站。</p>",
    {
     "chips": [
      "UEC"
-    ]
+    ],
+    "primary": {
+     "label": "董總網站",
+     "href": "https://www.dongzong.my"
+    }
    }
   ],
   [
