@@ -10,7 +10,7 @@
   "socialImageSource": "share-only",
   "socialTitleZh": "韓國插班",
   "name": "韓國插班",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "programmes": [
     {
       "id": "kwangwoon",
@@ -210,6 +210,26 @@
       "primary": {
         "label": "韓國語校 →",
         "href": "/zh/language-school-alliance/south-korea/"
+      }
+    },
+    {
+      "id": "transfer-pick-langschool",
+      "tab": "lang",
+      "title": "選語學堂",
+      "desc": "<p>語學堂不必與日後插班的大學同校，但最好先定目標學校再選。部分學校接受本校語學堂結業代替 TOPIK，例如中央大學接受本校語言教育院 4 級以上結業；別校結業證未必通用。目標學校未定時，以考 TOPIK 為主最穩妥。</p>",
+      "primary": {
+        "label": "中央簡章 →",
+        "href": "https://kecla.org/uploads/board/attach2/20260821085932.pdf"
+      }
+    },
+    {
+      "id": "transfer-langschool-timing",
+      "tab": "lang",
+      "title": "銜接時間",
+      "desc": "<p>打算 9 月插班、3 月才開始讀語學堂，時間通常偏緊：9 月入學多在同年 3–6 月遞交申請。以延世語學堂為例，2027 年春季班 3 月 5 日開課、每期 10 週，到申請截止時往往只讀完一期。零基礎要到 TOPIK 3 級，一般要提早一兩期開學，或改申下一年 3 月入學。各語學堂開課月份不同，以官方公佈為準。</p>",
+      "primary": {
+        "label": "延世語學堂 →",
+        "href": "https://www.yskli.com/course.php?mid=K01_01"
       }
     },
     {

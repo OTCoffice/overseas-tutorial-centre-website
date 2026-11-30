@@ -11,7 +11,7 @@
   "socialTitleZh": "韓國本科",
   "bodyFormat": "card-directory",
   "name": "韓國本科",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "directory": {
     "title": "韓國本科",
     "tabs": [
@@ -156,6 +156,18 @@
           "label": "條件範例 →",
           "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
         }
+      },
+      {
+        "id": "section-preadmit-review",
+        "tab": "language",
+        "region": "語言路線",
+        "title": "預錄審查",
+        "desc": "<p>無語言預錄取多數只看書面材料：高中成績、學歷資料、專業是否相符及學習動機，部分學校要求自我介紹或學習計畫，必要時加面試。不需交文書時，審查主要落在成績與學歷資料。熱門學校及專業競爭大，一所未錄不代表其他學校結果。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 學校招生簡章</p><h4>審查方式</h4><ul><li>梨花女子大學：按提交材料綜合評價學業能力、語言能力、專業適合度及學習動機；必要時可面試（海外居住者以電話或視像）。9 月入學一般在同年 3–6 月進行招生。</li><li>中央大學 2027 年 3 月入學外國人招生：多數學系書面評價 100%；醫學院書面 50% + 面試 50%；藝術及體育類書面 50% + 實技或作品集 50%。未達韓語標準的合格者列為「預備合格」，兩年內取得 TOPIK 4 級或完成本校語言教育院 4 級以上，可再申請同一學系並轉為最終合格。</li><li>慶熙大學 2027 年春季外國人招生：取消面試，藝體以外學系改為書面評價 100%。</li></ul><p class=\"cd-source\">核對：2026-11-30。以下為各校公開簡章的中文摘要，非官方譯文；各校、各學期做法不同，以當期簡章為準。</p><ul><li><a href=\"https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do\" target=\"_blank\" rel=\"noopener\">梨花女子大學外國人招生簡章</a></li><li><a href=\"https://kecla.org/uploads/board/attach2/20260821085932.pdf\" target=\"_blank\" rel=\"noopener\">中央大學 2027 年 3 月入學外國人招生簡章（轉載）</a></li><li><a href=\"https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/Guidelines%20for%20Undergraduate%20International%20Admission_2027%20Spring.pdf\" target=\"_blank\" rel=\"noopener\">慶熙大學 2027 年春季外國人招生簡章（轉載）</a></li></ul>"
       },
       {
         "id": "undergrad-8",
