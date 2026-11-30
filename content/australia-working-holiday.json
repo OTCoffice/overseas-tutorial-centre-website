@@ -1,0 +1,1058 @@
+{
+ "slug": "australia-working-holiday",
+ "path": "/zh/services/australia-working-holiday/",
+ "name": "澳洲打工",
+ "titleZh": "澳洲打工度假｜462／417 首簽、二三簽新規、指定工作、稅務｜海外督導 OTC",
+ "summaryZh": "澳洲打工度假 462／417：中國大陸首簽抽籤、香港台灣 417、2026 年 12 月 1 日二三簽登記邀請新規、2027 年 3 月 1 日起二簽 120 天指定工作、費用及背包客稅。",
+ "shareImageZh": "/assets/social/australia-working-holiday-share-20261130.png",
+ "socialImageVersion": "v=20261130-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "澳洲打工度假",
+ "programmes": [
+  {
+   "id": "cn462",
+   "code": "462",
+   "title": "大陸首簽",
+   "region": "中國大陸",
+   "badge": "抽籤",
+   "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process",
+   "intro": "中國大陸護照申請 462，首簽每年 5,000 個名額，須先抽籤。",
+   "subject": "first",
+   "fund": "cn",
+   "status": "all",
+   "chips": [
+    "每年 5,000",
+    "先抽籤"
+   ],
+   "background": "18–30 歲；大學學歷或讀滿兩年本科",
+   "language": "功能英語",
+   "deadline": "2026-27 抽籤登記 6/4–6/25 已結束",
+   "details": [
+    [
+     "名額",
+     "中國參與者每年首簽上限 5,000 個，額滿後要等下一年度。"
+    ],
+    [
+     "抽籤",
+     "中國、印度、越南護照須先參加預申請抽籤，被隨機抽中才可申請首簽。"
+    ],
+    [
+     "年度",
+     "2026-27 年度首簽抽籤登記期為 2026 年 6 月 4 日至 25 日。"
+    ]
+   ],
+   "sources": [
+    [
+     "462 預申請抽籤",
+     "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news/new-work-and-holiday-subclass-462-visa-pre-application-process"
+    ],
+    [
+     "澳洲駐華使館 2026-27",
+     "https://china.embassy.gov.au/bjng/WHV2026-27EN.html"
+    ],
+    [
+     "WHM 最新消息",
+     "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news"
+    ]
+   ]
+  },
+  {
+   "id": "elig462",
+   "code": "條件",
+   "title": "大陸條件",
+   "region": "中國大陸",
+   "badge": "官方",
+   "url": "https://china.embassy.gov.au/bjng/20141125.html",
+   "intro": "持中國護照、18 至 30 歲、有大學學歷或讀滿兩年本科、功能英語。",
+   "subject": "first",
+   "fund": "cn",
+   "status": "all",
+   "chips": [
+    "18–30 歲",
+    "兩年本科"
+   ],
+   "background": "未曾持 417",
+   "language": "功能英語",
+   "deadline": "—",
+   "details": [
+    [
+     "條件",
+     "持有效中國護照；遞交時年滿 18 歲但未滿 31 歲；未曾持 417 入境澳洲；有高等學歷或已完成至少兩年本科；具功能英語。"
+    ]
+   ],
+   "sources": [
+    [
+     "澳洲駐華使館",
+     "https://china.embassy.gov.au/bjng/20141125.html"
+    ]
+   ]
+  },
+  {
+   "id": "hk417",
+   "code": "417",
+   "title": "香港首簽",
+   "region": "香港",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+   "intro": "香港特區護照（含 BN(O)）申請 417，18 至 30 歲。",
+   "subject": "first",
+   "fund": "hk",
+   "status": "all",
+   "chips": [
+    "含 BN(O)",
+    "18–30 歲"
+   ],
+   "background": "香港特區護照或 BN(O)",
+   "language": "—",
+   "deadline": "全年可申請",
+   "details": [
+    [
+     "適用",
+     "香港特區護照持有人（包括 BN(O) 護照）屬 417 類別。"
+    ]
+   ],
+   "sources": [
+    [
+     "417 簽證頁",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417"
+    ],
+    [
+     "Tourism Australia 說明",
+     "https://australia.com/en/youth-travel/working-holiday-visa/how-to-apply-for-a-work-and-holiday-visa-462.html"
+    ]
+   ]
+  },
+  {
+   "id": "tw417",
+   "code": "417",
+   "title": "台灣首簽",
+   "region": "台灣",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+   "intro": "台灣護照（非公務或外交護照）申請 417。",
+   "subject": "first",
+   "fund": "hk",
+   "status": "all",
+   "chips": [
+    "417",
+    "18–30 歲"
+   ],
+   "background": "台灣一般護照",
+   "language": "—",
+   "deadline": "全年可申請",
+   "details": [
+    [
+     "適用",
+     "台灣（公務或外交護照除外）屬 417 合資格地區。"
+    ]
+   ],
+   "sources": [
+    [
+     "417 簽證頁",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417"
+    ]
+   ]
+  },
+  {
+   "id": "english",
+   "code": "英語",
+   "title": "功能英語",
+   "region": "中國大陸",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/functional-english",
+   "intro": "遞交時須提供功能英語證明：考試成績或英語授課學歷。",
+   "subject": "first",
+   "fund": "cn",
+   "status": "all",
+   "chips": [
+    "遞交時提供",
+    "考試或學歷"
+   ],
+   "background": "—",
+   "language": "功能英語",
+   "deadline": "遞交時",
+   "details": [
+    [
+     "要求",
+     "申請時須提交英語能力證明，可以是功能英語考試成績，或英語授課的學歷；可接受證明列表見內政部頁面。"
+    ]
+   ],
+   "sources": [
+    [
+     "功能英語",
+     "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language/functional-english"
+    ],
+    [
+     "462 中國清單 2026",
+     "https://china.embassy.gov.au/files/bjng/Checklist-462-Work-and-Holiday-China%20as%20at%2031%20Mar%202026_EN.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "edu",
+   "code": "學歷",
+   "title": "學歷證明",
+   "region": "中國大陸",
+   "badge": "官方",
+   "url": "https://china.embassy.gov.au/files/bjng/Checklist-462-Work-and-Holiday-China%20as%20at%2031%20Mar%202026_EN.pdf",
+   "intro": "中國學歷要提供學信網認證及成績單，中英文兩份。",
+   "subject": "first",
+   "fund": "cn",
+   "status": "all",
+   "chips": [
+    "學信網",
+    "中英文"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "遞交時",
+   "details": [
+    [
+     "材料",
+     "提供所有高等學歷，或讀滿兩年本科的證明，中英文版本；中國學歷附學信網（CHSI）在線驗證及經認證的成績單。"
+    ]
+   ],
+   "sources": [
+    [
+     "462 中國清單 2026",
+     "https://china.embassy.gov.au/files/bjng/Checklist-462-Work-and-Holiday-China%20as%20at%2031%20Mar%202026_EN.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "funds",
+   "code": "5,000",
+   "title": "資金證明",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://australia.com/en/youth-travel/working-holiday-visa/how-to-apply-for-a-working-holiday-visa-417.html",
+   "intro": "一般要約 5,000 澳元生活費，另加回程機票或相應資金。",
+   "subject": "first",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "約 5,000 澳元",
+    "加回程票"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "遞交時",
+   "details": [
+    [
+     "要求",
+     "銀行紀錄顯示約 5,000 澳元等值生活費，另有回程機票或足夠買回程票的資金。"
+    ]
+   ],
+   "sources": [
+    [
+     "Tourism Australia",
+     "https://australia.com/en/youth-travel/working-holiday-visa/how-to-apply-for-a-working-holiday-visa-417.html"
+    ],
+    [
+     "462 中國清單（中文）",
+     "https://china.embassy.gov.au/files/bjng/Checklist-462-Work-and-Holiday-China%20Dec%202024%20-%20CN.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "fee1",
+   "code": "840",
+   "title": "首簽費用",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
+   "intro": "2026 年 7 月 1 日起首簽申請費 840 澳元。",
+   "subject": "first",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "840 澳元",
+    "7 月 1 日起"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "費用",
+     "多方報道：2026 年 7 月 1 日起，417 及 462 首簽申請費由 670 澳元升至 840 澳元。遞交前用內政部簽證收費估算工具核對。"
+    ]
+   ],
+   "sources": [
+    [
+     "內政部收費估算",
+     "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator"
+    ]
+   ]
+  },
+  {
+   "id": "reg",
+   "code": "12/1",
+   "title": "開放登記",
+   "region": "全部",
+   "badge": "新規",
+   "url": "https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Nov/working-holiday-maker-visa-application-rules-are-changing.aspx",
+   "intro": "二簽、三簽新「登記＋邀請」程序 2026 年 12 月 1 日開放。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "417 及 462",
+    "12/1 開放"
+   ],
+   "background": "持有或曾持 WHM",
+   "language": "—",
+   "deadline": "2026-12-01 起",
+   "details": [
+    [
+     "內容",
+     "內政部 11 月 17 日公告：二簽、三簽（417 及 462）新登記及邀請程序 12 月 1 日開放；登記不是簽證申請。"
+    ],
+    [
+     "時機",
+     "完成指定工作前已可登記。"
+    ]
+   ],
+   "sources": [
+    [
+     "內政部公告",
+     "https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Nov/working-holiday-maker-visa-application-rules-are-changing.aspx"
+    ],
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "rounds",
+   "code": "1 月",
+   "title": "邀請輪次",
+   "region": "全部",
+   "badge": "新規",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "2027 年 1 月中第一輪邀請，之後每月一輪。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "1 月中首輪",
+    "每月一輪"
+   ],
+   "background": "已登記",
+   "language": "—",
+   "deadline": "2027 年 1 月中",
+   "details": [
+    [
+     "內容",
+     "獲選者得到「Next Year Regional Work Guarantee」；之後每月進行邀請。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "transition",
+   "code": "2/28",
+   "title": "過渡期",
+   "region": "全部",
+   "badge": "重要",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "2027 年 2 月 28 日前完成指定工作並遞交，可照舊直接申請。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "不用邀請",
+    "2/28 前遞交"
+   ],
+   "background": "已完成指定工作",
+   "language": "—",
+   "deadline": "2027-02-28",
+   "details": [
+    [
+     "規則",
+     "過渡期內，在 2027 年 2 月 28 日前完成指定工作並符合全部條件者，可直接申請二簽或三簽，毋須邀請。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "invite",
+   "code": "3/1",
+   "title": "須邀請",
+   "region": "全部",
+   "badge": "新規",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "2027 年 3 月 1 日起，二簽、三簽須獲邀請才能申請。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "3/1 起",
+    "英國除外"
+   ],
+   "background": "獲邀請者",
+   "language": "—",
+   "deadline": "2027-03-01 起",
+   "details": [
+    [
+     "規則",
+     "3 月 1 日起須持 Next Year Regional Work Guarantee 才可申請二簽或三簽；英國護照持有人除外。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "caps",
+   "code": "名額",
+   "title": "年度名額",
+   "region": "全部",
+   "badge": "新規",
+   "url": "https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Nov/working-holiday-maker-visa-application-rules-are-changing.aspx",
+   "intro": "2026-27 年度二簽 45,000 個、三簽 25,000 個。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "二簽 45,000",
+    "三簽 25,000"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "2026-27 年度",
+   "details": [
+    [
+     "名額",
+     "政府 11 月 17 日公佈 2026-27 年度二簽 45,000 個、三簽 25,000 個（三簽由原擬 5,000 個上調）。"
+    ]
+   ],
+   "sources": [
+    [
+     "內政部公告",
+     "https://www.homeaffairs.gov.au/News-subsite/Pages/2026-Nov/working-holiday-maker-visa-application-rules-are-changing.aspx"
+    ]
+   ]
+  },
+  {
+   "id": "validity",
+   "code": "12 月",
+   "title": "邀請有效",
+   "region": "全部",
+   "badge": "新規",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "邀請有效 12 個月；登記每年 6 月 30 日失效，7 月 1 日起再登記。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "邀請 12 個月",
+    "7/1 再登記"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規則",
+     "未獲邀請的登記於 6 月 30 日失效，可於 7 月 1 日起重新登記參加之後的輪次；邀請有效 12 個月。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "nostay",
+   "code": "注意",
+   "title": "不延簽證",
+   "region": "全部",
+   "badge": "注意",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "獲邀請不會延長現有簽證，須自行保持有效簽證或離境。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "不延簽證",
+    "保持身份"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規則",
+     "Next Year Regional Work Guarantee 不會延長現有簽證，也不容許留在澳洲；簽證到期前須另有有效簽證或離境。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "fee23",
+   "code": "1,000",
+   "title": "續簽費用",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator",
+   "intro": "2026 年 7 月 1 日起二簽、三簽申請費 1,000 澳元。",
+   "subject": "further",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "1,000 澳元",
+    "7 月 1 日起"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "費用",
+     "多方報道：二簽及三簽申請費由 670 澳元升至 1,000 澳元。遞交前用內政部收費估算工具核對。"
+    ]
+   ],
+   "sources": [
+    [
+     "內政部收費估算",
+     "https://immi.homeaffairs.gov.au/visas/visa-pricing-estimator"
+    ]
+   ]
+  },
+  {
+   "id": "sw2",
+   "code": "120 天",
+   "title": "二簽工作",
+   "region": "全部",
+   "badge": "新規",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "二簽指定工作 2027 年 3 月 1 日起由 88 天增至 120 天。",
+   "subject": "work",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "88→120 天",
+    "舊工時計入"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "2027-03-01 起",
+   "details": [
+    [
+     "規則",
+     "3 月 1 日起二簽須 120 天指定工作；3 月 1 日前完成的指定工作會計入。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "sw3",
+   "code": "179 天",
+   "title": "三簽工作",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "三簽指定工作維持 6 個月（179 天）。",
+   "subject": "work",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "179 天",
+    "不變"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規則",
+     "三簽指定工作要求維持六個月，官方流程圖寫明為 179 天。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "swlist",
+   "code": "行業",
+   "title": "指定行業",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+   "intro": "指定工作要在指定行業及郵編範圍內做，先查官方清單。",
+   "subject": "work",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "行業清單",
+    "郵編清單"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "開工前核對",
+   "details": [
+    [
+     "用法",
+     "417 與 462 的指定行業及地區不同，開工前按簽證類別在官方頁核對行業及郵編。"
+    ]
+   ],
+   "sources": [
+    [
+     "417 指定工作",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work"
+    ],
+    [
+     "462 指定工作",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work"
+    ]
+   ]
+  },
+  {
+   "id": "records",
+   "code": "糧單",
+   "title": "保留證據",
+   "region": "全部",
+   "badge": "建議",
+   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
+   "intro": "保留糧單、合約及銀行入賬，申請時要證明指定工作。",
+   "subject": "work",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "糧單",
+    "銀行入賬"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "全程保留",
+   "details": [
+    [
+     "提示",
+     "申請二簽、三簽須證明已完成指定工作；糧單、僱主資料及入賬紀錄應全程保留。"
+    ]
+   ],
+   "sources": [
+    [
+     "官方流程圖",
+     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "six",
+   "code": "6 月",
+   "title": "僱主限制",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+   "intro": "同一僱主一般最多做 6 個月（簽證條件 8547）。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "6 個月",
+    "有例外"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規則",
+     "一般同一僱主最長 6 個月，部分行業或地區有例外；用 VEVO 查自己的工作條件。"
+    ]
+   ],
+   "sources": [
+    [
+     "417 簽證頁",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417"
+    ]
+   ]
+  },
+  {
+   "id": "study",
+   "code": "4 月",
+   "title": "讀書限制",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+   "intro": "簽證期內可讀書最多 4 個月。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "最多 4 個月",
+    "可多次出入境"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規則",
+     "可學習最多 4 個月；簽證有效期內可多次出入境。"
+    ]
+   ],
+   "sources": [
+    [
+     "417 簽證頁",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417"
+    ]
+   ]
+  },
+  {
+   "id": "tax",
+   "code": "15%",
+   "title": "背包客稅",
+   "region": "全部",
+   "badge": "ATO",
+   "url": "https://www.ato.gov.au/Rates/Tax-rates---working-holiday-makers/",
+   "intro": "首 45,000 澳元收入按 15% 計稅。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "首 45,000",
+    "15%"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "稅率",
+     "2025-26 及之前：0–45,000 澳元按 15%；45,001–135,000 澳元為 6,750 澳元加超出部分 30%。"
+    ],
+    [
+     "注意",
+     "僱主未向 ATO 登記為 WHM 僱主，會按外國居民稅率由 30% 起扣稅。"
+    ]
+   ],
+   "sources": [
+    [
+     "ATO 稅率",
+     "https://www.ato.gov.au/Rates/Tax-rates---working-holiday-makers/"
+    ],
+    [
+     "ATO WHM 僱主",
+     "https://ato.gov.au/WHMemployers"
+    ]
+   ]
+  },
+  {
+   "id": "tfn",
+   "code": "TFN",
+   "title": "稅號",
+   "region": "全部",
+   "badge": "ATO",
+   "url": "https://ato.gov.au/whm",
+   "intro": "開工前申請稅號（TFN），否則按最高稅率扣稅。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "先辦 TFN",
+    "免費申請"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "開工前",
+   "details": [
+    [
+     "規則",
+     "WHM 須向僱主提供 TFN；沒有提供的話，僱主須按最高稅率扣稅。"
+    ]
+   ],
+   "sources": [
+    [
+     "ATO TFN",
+     "https://ato.gov.au/whm"
+    ],
+    [
+     "ATO WHM 僱主",
+     "https://ato.gov.au/WHMemployers"
+    ]
+   ]
+  },
+  {
+   "id": "dasp",
+   "code": "DASP",
+   "title": "退休金",
+   "region": "全部",
+   "badge": "ATO",
+   "url": "https://ato.gov.au/whm",
+   "intro": "離境後可申請退回退休金（DASP）。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "離境後申請",
+    "退休金"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "離境後",
+   "details": [
+    [
+     "規則",
+     "僱主為 WHM 繳納的退休金，離開澳洲後可申請 Departing Australia Superannuation Payment 取回，扣稅後發放。"
+    ]
+   ],
+   "sources": [
+    [
+     "ATO 僱主說明",
+     "https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/engaging-a-worker/hiring-a-new-worker/employers-of-working-holiday-makers"
+    ]
+   ]
+  },
+  {
+   "id": "return",
+   "code": "報稅",
+   "title": "年度報稅",
+   "region": "全部",
+   "badge": "ATO",
+   "url": "https://ato.gov.au/whm",
+   "intro": "財政年度結束或停工時，查收入表並視乎情況報稅。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "收入表",
+    "6/30 年結"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "財年 6 月 30 日結束",
+   "details": [
+    [
+     "步驟",
+     "僱主經 Single Touch Payroll 提供收入表；年度結束或停止工作時，檢查是否需報稅及申請 DASP。"
+    ]
+   ],
+   "sources": [
+    [
+     "ATO WHM",
+     "https://ato.gov.au/whm"
+    ]
+   ]
+  },
+  {
+   "id": "fairwork",
+   "code": "FWO",
+   "title": "工資保障",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://www.fairwork.gov.au/",
+   "intro": "WHM 與本地員工同受最低工資及勞工權益保障。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "最低工資",
+    "可投訴"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "提示",
+     "遇到欠薪、低於法定工資或要求「試工不付錢」，可向公平工作監察署查詢或投訴。"
+    ]
+   ],
+   "sources": [
+    [
+     "Fair Work 簽證持有人",
+     "https://www.fairwork.gov.au/"
+    ]
+   ]
+  },
+  {
+   "id": "immi",
+   "code": "Immi",
+   "title": "網上帳戶",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://online.immi.gov.au/",
+   "intro": "ImmiAccount：抽籤登記、遞交申請、查進度都在這裡。",
+   "subject": "tools",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "登記遞交",
+    "查進度"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "首簽抽籤登記、二三簽登記及遞交申請都經 ImmiAccount。"
+    ]
+   ],
+   "sources": [
+    [
+     "ImmiAccount",
+     "https://online.immi.gov.au/"
+    ]
+   ]
+  },
+  {
+   "id": "vevo",
+   "code": "VEVO",
+   "title": "查工作權",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online",
+   "intro": "VEVO 查簽證條件及到期日，可給僱主核實。",
+   "subject": "tools",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "簽證條件",
+    "到期日"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "輸入護照及簽證資料，查看工作限制、讀書限制及到期日。"
+    ]
+   ],
+   "sources": [
+    [
+     "VEVO",
+     "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online"
+    ]
+   ]
+  },
+  {
+   "id": "news",
+   "code": "News",
+   "title": "官方消息",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news",
+   "intro": "WHM 最新消息：抽籤、名額、新規以這頁為準。",
+   "subject": "tools",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "新規公告",
+    "名額"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "新規細節、首輪邀請日期公佈後會在此更新。"
+    ]
+   ],
+   "sources": [
+    [
+     "WHM 最新消息",
+     "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news"
+    ]
+   ]
+  },
+  {
+   "id": "emb",
+   "code": "使館",
+   "title": "駐華使館",
+   "region": "中國大陸",
+   "badge": "官方",
+   "url": "https://china.embassy.gov.au/bjng/WHV2026-27EN.html",
+   "intro": "澳洲駐華使館 462 專頁及中英文材料清單。",
+   "subject": "tools",
+   "fund": "cn",
+   "status": "all",
+   "chips": [
+    "中文清單",
+    "462 專頁"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "下載最新中國 462 材料清單，按清單準備。"
+    ]
+   ],
+   "sources": [
+    [
+     "澳洲駐華使館 2026-27",
+     "https://china.embassy.gov.au/bjng/WHV2026-27EN.html"
+    ],
+    [
+     "462 中國清單 2026",
+     "https://china.embassy.gov.au/files/bjng/Checklist-462-Work-and-Holiday-China%20as%20at%2031%20Mar%202026_EN.pdf"
+    ]
+   ]
+  }
+ ],
+ "guide": [
+  {
+   "id": "timeline",
+   "tab": "apply",
+   "title": "新規時間表",
+   "desc": "<table><thead><tr><th>日期</th><th>事項</th></tr></thead><tbody><tr><td>2026-12-01</td><td>二三簽登記開放</td></tr><tr><td>2027 年 1 月中</td><td>第一輪邀請，之後每月一輪</td></tr><tr><td>2027-02-28</td><td>過渡期最後一天：完成工作即可直接遞交</td></tr><tr><td>2027-03-01</td><td>須邀請才可申請；二簽工作增至 120 天</td></tr></tbody></table><p>核對：2026-11-30；以內政部公告為準。</p>"
+  },
+  {
+   "id": "budget",
+   "tab": "fund",
+   "title": "費用預算",
+   "desc": "<table><thead><tr><th>項目</th><th>金額</th></tr></thead><tbody><tr><td>首簽申請費</td><td>840 澳元</td></tr><tr><td>二簽、三簽申請費</td><td>1,000 澳元</td></tr><tr><td>資金證明</td><td>約 5,000 澳元＋回程機票</td></tr><tr><td>背包客稅</td><td>首 45,000 澳元按 15%</td></tr></tbody></table><p>申請費以內政部收費估算工具為準。</p>"
+  },
+  {
+   "id": "who",
+   "tab": "apply",
+   "title": "現在該做甚麼",
+   "desc": "<ul><li>已做完 88 天：盡量 2027 年 2 月 28 日前直接遞交。</li><li>還在做工：12 月 1 日起先登記，同時繼續做工。</li><li>還沒去澳洲的大陸申請人：留意 2027-28 年度首簽抽籤公告。</li></ul>"
+  },
+  {
+   "id": "otc",
+   "tab": "service",
+   "title": "OTC 服務",
+   "desc": "<p>OTC 提供打工度假材料清單、簽證陪跑及澳洲求職輔導。</p><p><a href=\"/zh/services/visa-application-support/\">簽證陪跑</a> · <a href=\"/zh/australia-job-search-coaching/\">澳洲求職</a> · <a href=\"/zh/work-travel-alliance/\">打工度假聯盟</a> · <a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a></p>"
+  }
+ ]
+}
