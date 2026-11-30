@@ -1097,5 +1097,12 @@
   "head": "紐西蘭中學",
   "en": "New Zealand Schools",
   "items": ["公立中學", "教會整合學校", "私立學校"]
+  },
+  {
+  "route": "/zh/services/ai-writing-integrity/",
+  "slug": "ai-writing-integrity",
+  "head": "AI率與寫作輔導",
+  "en": "AI Writing & Integrity",
+  "items": ["Turnitin AI 偵測", "Grammarly 界線", "真人改稿輔導"]
   }
 ]
