@@ -217,7 +217,7 @@ function pageUtilityBar({ canonicalPath, canonicalUrl, title, locale = "en" }) {
   const pageParents = {"/zh/services/australia-welder-support/": "/zh/services/australia-blue-collar/", "/zh/services/australia-electrician-support/": "/zh/services/australia-blue-collar/"};
   const parentPath = pageParents[canonicalPath] || parentFallbacks[parentPathFor(canonicalPath)] || parentPathFor(canonicalPath);
   const isZh = locale === "zh";
-  const shareText = `${title} | OTC Study Hub`;
+  const shareText = `${String(title).replace(/\s*\|\s*OTC Study Hub\s*$/, "")} | OTC Study Hub`;
   const parentLabel = isZh ? (parentPath === "/zh/" ? "返回中文首頁" : "返回上級頁面") : "Back to parent page";
   return `
     <div class="page-utility-bar" data-page-share>

@@ -1,4 +1,4 @@
-/* OTC card directory: "詳情" popup for every .cd-card (2026-11-27).
+/* OTC card directory: "詳情" popup for every .cd-card (2026-11-27); grey 官方說明｜詳情 bar by default (2026-11-30).
    Cards that already carry their own .cd-more-btn are left alone.
    A card may hold <template class="cd-more"> with extra detail; otherwise the popup shows the card's own content. */
 (() => {
@@ -7,9 +7,13 @@
 
   const WA = '447947991572', EMAIL = 'office@overseasuk.com', WECHAT = 'overseasus';
   const css = `
-.cd .cd-btns{flex-wrap:wrap}
-.cd .cd-btns .cdx-btn{flex:1 1 100%;font:inherit;font-size:13px;border:0;border-radius:6px;padding:9px 10px;cursor:pointer;background:#1b263d;color:#f9f6ee;border-bottom:2px solid #ae9340}
-.cd .cd-btns .cdx-btn:hover{background:#25334f}
+html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
+html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
+html body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}
+html body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}
+html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
+html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
+html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 .cdx-dlg{border:0;border-radius:12px;padding:0;max-width:560px;width:calc(100% - 32px);max-height:calc(100vh - 32px);overflow:auto;color:#1b263d;box-shadow:0 20px 60px rgba(0,0,0,.3)}
 .cdx-dlg::backdrop{background:rgba(27,38,61,.55)}
 .cdx-in{position:relative;padding:22px 22px 18px;border-top:4px solid #ae9340;font-size:14px;line-height:1.8}
