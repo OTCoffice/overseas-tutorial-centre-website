@@ -65,6 +65,7 @@ const groups=[
       ["美國簽證","/zh/services/us-visa-support/","DS-160 資料核對、文件整理、預約流程與面試準備。"],
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
+      ["學簽資金","/zh/services/australia-student-visa-funds/","學生簽證 500：資金金額、親屬出資、存款流水與證明材料。"],
       ["澳洲打工","/zh/services/australia-working-holiday/","462／417 首簽、二三簽登記邀請新規、指定工作與背包客稅。"],
       ["澳洲491","/zh/services/australia-491-planning/","地區技術簽證、州提名、191永居條件與行政支援。"],
       ["DAMA清潔","/zh/services/australia-dama-commercial-cleaner/","商業清潔工 811211：四個 DAMA 地區清單、英語年齡優惠、收入門檻與永居條件。"],

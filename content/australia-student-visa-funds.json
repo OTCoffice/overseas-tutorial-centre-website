@@ -1,0 +1,508 @@
+{
+ "slug": "australia-student-visa-funds",
+ "name": "澳洲學簽資金證明",
+ "sub": "學生簽證 500｜資金金額・出資人・證明材料・資金來源",
+ "summary": "澳洲學生簽證（500）資金證明：生活費、學費、旅費怎樣計算，父母、親屬或他人出資要交哪些材料，存款來源怎樣說明。經 OTC 合作院校申請一般免費。",
+ "audience": "準備申請澳洲學生簽證、由父母或親屬出資的學生及家長。",
+ "items": [
+  [
+   "金額試算",
+   "按學費、生活費、旅費及隨行家屬算出所需資金。"
+  ],
+  [
+   "出資安排",
+   "確認出資人、走存款或年收入方式。"
+  ],
+  [
+   "材料核對",
+   "關係證明、流水、收入與聲明逐項對齊。"
+  ],
+  [
+   "院校申請",
+   "合作院校申請、CoE 及遞簽跟進。"
+  ]
+ ],
+ "materials": "目標院校及課程、入學時間、出資人與申請人關係、出資人存款及收入情況、是否有家屬隨行。",
+ "english": "AUSTRALIA STUDENT VISA FUNDS",
+ "line": "Subclass 500 · Financial Capacity",
+ "related": "/zh/services/visa-application-support/",
+ "relatedName": "簽證申請",
+ "relatedLinks": [
+  [
+   "/zh/services/australia-visitor-visa/",
+   "澳洲旅簽"
+  ],
+  [
+   "/zh/insights/otc-free-study-abroad-application-agent-service/",
+   "免費申請代辦"
+  ]
+ ],
+ "path": "/zh/services/australia-student-visa-funds/",
+ "titleZh": "澳洲學簽資金證明｜學生簽證 500 生活費、親屬出資、存款流水｜海外督導 OTC",
+ "shareImageZh": "/assets/social/australia-student-visa-funds-share-20261130.png",
+ "socialImageVersion": "v=20261130-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-11-30",
+ "socialImageSource": "share-only",
+ "intro": "澳洲學生簽證要證明有錢支付首年學費、12 個月生活費（AUD29,710）及旅費。父母以外的親屬也可出資，但要交關係證明、出資人身份證件、資金來源及過往資助記錄；「年收入」方式只認父母或配偶。本頁按金額、出資人、材料、資金來源整理，數字以澳洲內政部公開資料為準（核對 2026-11-30）。",
+ "cards": [
+  [
+   "資金金額",
+   "生活費用",
+   "一年",
+   "<p>主申請人 12 個月生活費 AUD29,710；不足一年按日折算（年額 ÷ 365 × 停留天數）。</p>",
+   {
+    "id": "topic-0",
+    "chips": [
+     "AUD29,710",
+     "按日折算"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>生活費</h4><p>12 個月生活費：學生 AUD29,710；隨行伴侶 AUD10,394；隨行子女每人 AUD4,449。停留不足 12 個月可按比例計算。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "資金金額",
+   "首年學費",
+   "學費",
+   "<p>按課程首 12 個月學費計；課程不足一年用全額。已付部分可扣除，但要附收據或 CoE。</p>",
+   {
+    "chips": [
+     "首12個月",
+     "扣已付"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>學費</h4><p>例：三年課程共 AUD50,000，首年按 AUD16,666 計；18 個月課程 AUD20,000，按 (20,000÷18)×12 = AUD13,333 計。已付金額須附證明。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "資金金額",
+   "旅費預算",
+   "旅費",
+   "<p>從澳洲以外地區（非洲除外）申請，旅費一般按 AUD2,000 計；在澳洲境內申請按 AUD1,000 計。</p>",
+   {
+    "chips": [
+     "AUD2,000",
+     "境內1,000"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>旅費</h4><p>官方參考：東非或南非 AUD2,500；西非 AUD3,000；其他境外地區 AUD2,000；境內申請 AUD1,000；需返回非洲另加 AUD1,500。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "資金金額",
+   "隨行家屬",
+   "家屬",
+   "<p>伴侶隨行加 AUD10,394，每名子女加 AUD4,449；學齡子女另計學費。</p>",
+   {
+    "chips": [
+     "伴侶",
+     "子女",
+     "學費另計"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>家屬</h4><p>合併申請時須計入主申請人及每名隨行家屬的生活費、旅費，以及學齡子女的學費。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "資金金額",
+   "粗略算法",
+   "示例",
+   "<p>學費一年 AUD40,000 的單身學生，約需 40,000 + 29,710 + 2,000 = AUD71,710，再按實際已付學費扣減。</p>",
+   {
+    "chips": [
+     "估算",
+     "非官方"
+    ],
+    "noteLabel": "注意",
+    "note": "僅為示例，金額以官方及院校最新資料為準"
+   }
+  ],
+  [
+   "出資人",
+   "誰可出資",
+   "範圍",
+   "<p>官方未限定只能由父母出資。親屬或其他人提供資金都可以，但要證明關係、身份和資金來源。</p>",
+   {
+    "id": "topic-1",
+    "chips": [
+     "父母",
+     "親屬",
+     "其他人"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>他人提供資金</h4><p>如由他人提供資金，須提交：與對方關係的證明、對方身份證件、對方過往資助您或其他學生簽證持有人的證據。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "出資人",
+   "親屬出資",
+   "姑姨舅叔",
+   "<p>姑姑、舅舅、祖父母等出資常見。審核會更看重關係證明及資金是否真實可用，材料要比父母出資更完整。</p>",
+   {
+    "chips": [
+     "親屬關係",
+     "真實可用"
+    ]
+   }
+  ],
+  [
+   "出資人",
+   "年收入路",
+   "限父母",
+   "<p>「年收入」方式只接受父母或配偶：12 個月個人年收入至少 AUD87,856；攜家屬至少 AUD102,500。</p>",
+   {
+    "chips": [
+     "AUD87,856",
+     "AUD102,500"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>年收入</h4><p>可改用父母或伴侶在遞交前 12 個月個人年收入證明：至少 AUD87,856；攜家屬至少 AUD102,500。父母雙方工作可合併計算。須用政府正式文件（如 12 個月內的稅單），不接受銀行流水或僱主直接證明。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "出資人",
+   "親屬年收",
+   "不適用",
+   "<p>姑姑、舅舅等親屬的收入不能走「年收入」方式，只能以存款、貸款等資金證明提交。</p>",
+   {
+    "chips": [
+     "只走存款"
+    ]
+   }
+  ],
+  [
+   "出資人",
+   "公司出資",
+   "經營",
+   "<p>資金來自企業的，要證明企業正常經營，例如營業執照、近期流水、納稅記錄。</p>",
+   {
+    "chips": [
+     "營業執照",
+     "經營證明"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>企業資助</h4><p>如資助來自企業，須提供企業正在經營的證明。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "出資人",
+   "獎學資助",
+   "其他",
+   "<p>獎學金、政府或機構資助、教育貸款也可作資金證明；貸款以實際放款證明最有說服力。</p>",
+   {
+    "chips": [
+     "獎學金",
+     "教育貸款"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>其他方式</h4><p>可接受金融機構存款、政府貸款或金融機構貸款、獎學金或類似資助。依賴貸款時，最好的真實可用證據是放款證明。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "證明材料",
+   "關係證明",
+   "親屬",
+   "<p>能看出完整親屬鏈：戶口簿、出生證明，必要時做親屬關係公證並附英文翻譯。</p>",
+   {
+    "id": "topic-2",
+    "chips": [
+     "戶口簿",
+     "出生證明",
+     "公證"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "身份證件",
+   "出資人",
+   "<p>出資人身份證或護照影印本，姓名與存款、關係文件一致。</p>",
+   {
+    "chips": [
+     "身份證",
+     "護照"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "資助聲明",
+   "承諾",
+   "<p>出資人簽署資助聲明，寫明關係、資助金額、用途及期間。</p>",
+   {
+    "chips": [
+     "金額",
+     "期間"
+    ],
+    "noteLabel": "提示",
+    "note": "官方未指定格式，內容要與其他材料一致"
+   }
+  ],
+  [
+   "證明材料",
+   "存款證明",
+   "金額",
+   "<p>銀行存款證明或餘額證明，金額覆蓋學費、生活費及旅費。</p>",
+   {
+    "chips": [
+     "覆蓋總額"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "銀行流水",
+   "來源",
+   "<p>近期交易流水，顯示資金如何累積。只交單日餘額證明，無法說明錢從哪裡來。</p>",
+   {
+    "chips": [
+     "交易記錄",
+     "累積過程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>資金來源</h4><p>提交存款證據時，須說明資金來源及累積過程，例如近期交易流水、薪金等定期收入或增長規律。只提交某一天的銀行餘額證明，無法顯示資金如何增加。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "證明材料",
+   "收入證明",
+   "工資",
+   "<p>出資人工資單、在職證明、個稅或經營收入，與流水入賬對得上。</p>",
+   {
+    "chips": [
+     "工資",
+     "個稅",
+     "經營收入"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "過往資助",
+   "記錄",
+   "<p>出資人以前資助過申請人（學費、生活費轉賬）的記錄，可作輔助證明。</p>",
+   {
+    "chips": [
+     "轉賬記錄"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>過往資助</h4><p>由他人提供資金時，官方要求提交對方過往曾資助您或其他學生簽證持有人的證據。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "證明材料",
+   "英文翻譯",
+   "翻譯",
+   "<p>中文文件需附英文翻譯，翻譯與原件一併提交。</p>",
+   {
+    "chips": [
+     "中英對照"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "材料清單",
+   "官方工具",
+   "<p>是否要交資金證明、交哪些，按國籍和院校情況而定，用官方 Document Checklist Tool 查。</p>",
+   {
+    "chips": [
+     "按國籍",
+     "按院校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>文件清單工具</h4><p>官方建議使用 Document Checklist Tool 查看所需證據；工具會按護照國家及就讀院校顯示是否須提交財務能力證明。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool\" target=\"_blank\" rel=\"noopener\">Document Checklist Tool</a></li></ul>"
+   }
+  ],
+  [
+   "資金來源",
+   "臨時存入",
+   "風險",
+   "<p>遞交前突然存入一大筆錢、又說不清來源，最容易被追問或拒簽。</p>",
+   {
+    "id": "topic-3",
+    "chips": [
+     "大額入賬",
+     "來源不明"
+    ]
+   }
+  ],
+  [
+   "資金來源",
+   "真實可用",
+   "可動用",
+   "<p>資金要確實可供申請人使用；如被要求，須證明能夠動用這筆錢。</p>",
+   {
+    "chips": [
+     "可動用"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲內政部</p><h4>真實可用</h4><p>如被要求提供財務能力證明，申請人還須證明確實可以動用該筆資金。</p><p class=\"cd-source\">核對：2026-11-30。以下為澳洲內政部公開資料的中文摘要，非官方譯文；以遞交時官方公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500\" target=\"_blank\" rel=\"noopener\">Student visa (subclass 500)</a></li></ul>"
+   }
+  ],
+  [
+   "資金來源",
+   "提早準備",
+   "時間",
+   "<p>資金最好提前幾個月放在出資人名下，保留正常收入入賬記錄，避免臨時湊錢。</p>",
+   {
+    "chips": [
+     "提早",
+     "正常入賬"
+    ]
+   }
+  ],
+  [
+   "資金來源",
+   "理財產品",
+   "定存",
+   "<p>定期存款可用；股票、基金、房產說服力較弱，建議以銀行存款為主。</p>",
+   {
+    "chips": [
+     "定存",
+     "非存款較弱"
+    ],
+    "noteLabel": "提示",
+    "note": "以院校及官方要求為準"
+   }
+  ],
+  [
+   "資金來源",
+   "資金一致",
+   "核對",
+   "<p>聲明金額、存款證明、流水和收入要互相吻合，關係文件上的姓名拼寫要一致。</p>",
+   {
+    "chips": [
+     "金額一致",
+     "姓名一致"
+    ]
+   }
+  ],
+  [
+   "資金來源",
+   "GS 陳述",
+   "真實學生",
+   "<p>資金安排也會影響「真實學生」（GS）評估，個人陳述可簡要說明為何由親屬資助。</p>",
+   {
+    "chips": [
+     "GS",
+     "個人陳述"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "小姑可以",
+   "問答",
+   "<p>可以出資，走存款證明方式；要附親屬關係證明、身份證件、資金來源及資助聲明。</p>",
+   {
+    "id": "topic-5"
+   }
+  ],
+  [
+   "常見問題",
+   "多人出資",
+   "問答",
+   "<p>可由父母及親屬共同出資，每位出資人都要各自提供關係、身份及資金來源材料。</p>"
+  ],
+  [
+   "常見問題",
+   "要否公證",
+   "問答",
+   "<p>官方要求「關係證明」，未指定必須公證；戶口簿看不出關係時，公證最清楚。</p>"
+  ],
+  [
+   "常見問題",
+   "學校要求",
+   "問答",
+   "<p>部分院校在發 CoE 前會自行審核資金，要求可能比簽證更嚴，先問清院校。</p>"
+  ],
+  [
+   "常見問題",
+   "能否保證",
+   "問答",
+   "<p>不能。簽證由澳洲內政部決定；我們協助整理及核對文件，不保證獲批。</p>"
+  ],
+  [
+   "委託服務",
+   "免費申請",
+   "院校",
+   "<p>經 OTC 合作渠道申請的院校，學生端申請服務一般免費；包括選校、遞交、CoE 跟進。</p>",
+   {
+    "id": "topic-6",
+    "chips": [
+     "合作院校",
+     "免費"
+    ],
+    "primary": {
+     "label": "服務說明",
+     "href": "/zh/insights/otc-free-study-abroad-application-agent-service/"
+    }
+   }
+  ],
+  [
+   "委託服務",
+   "材料核對",
+   "資金",
+   "<p>按出資人情況列清單，核對金額、流水、關係證明及聲明是否一致。</p>",
+   {
+    "chips": [
+     "清單",
+     "一致性"
+    ]
+   }
+  ],
+  [
+   "委託服務",
+   "另計費用",
+   "第三方",
+   "<p>公證、翻譯、體檢、OSHC 保險、簽證申請費等由第三方收取，按實際費用另計。</p>",
+   {
+    "chips": [
+     "公證",
+     "翻譯",
+     "簽證費"
+    ]
+   }
+  ]
+ ],
+ "summaryZh": "澳洲學生簽證（500）資金證明：生活費、學費、旅費怎樣計算，父母、親屬或他人出資要交哪些材料，存款來源怎樣說明。經 OTC 合作院校申請一般免費。"
+}
