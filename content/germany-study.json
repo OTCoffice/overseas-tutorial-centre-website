@@ -10,7 +10,7 @@
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "directory": {
     "title": "德國留學",
     "tabs": [
@@ -49,11 +49,34 @@
         "tab": "overview",
         "region": "留學概覽",
         "title": "學費生活",
-        "desc": "<p>公立大學多數學士及連續型碩士課程免學費；巴登－符騰堡州一般向非歐盟學生收費，巴伐利亞部分院校及其他特定課程亦可能收費。每學期另繳學期費，是否包含交通票依校而定；住宿、保險及生活費另列預算。</p>",
+        "desc": "<p>公立大學多數州學士及連續型碩士仍免學費；目前只有巴登－符騰堡州全州向非歐盟學生收 €1,500／學期，巴伐利亞由各校自定（TUM、FAU 等）。另每學期繳學期費約 €350–400，部分含交通票；住宿、保險及生活費另列預算。</p>",
         "primary": {
-          "label": "官方資訊 →",
-          "href": "https://www.study-in-germany.com/en/"
-        }
+          "label": "官方說明",
+          "href": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/"
+        },
+        "chips": [
+          "14州免學費",
+          "BW €1,500",
+          "學期費"
+        ],
+        "more": "<p><strong>來源：</strong>DAAD 學費與生活費說明；各州高教法及大學收費章程。核對日期：2026 年 11 月 30 日。</p><ul><li>德國公立大學原則上首個學位及連續型碩士不收學費，但每學期須繳學期費（Semesterbeitrag），各校不同。</li><li>巴登－符騰堡州自 2017/18 冬季學期起向非歐盟／EEA 學生收 €1,500／學期；第二學位 €650／學期。</li><li>巴伐利亞 2023 年起容許大學自定非歐盟學費，各校金額不同。</li><li>其餘 14 州目前沒有一般性的非歐盟學費；部分州對超長修業或第二學位另收費。</li></ul>"
+      },
+      {
+        "id": "germany-18",
+        "tab": "overview",
+        "region": "留學概覽",
+        "title": "收費院校",
+        "desc": "<p>TUM 自 2024/25 冬季學期起向新入學非歐盟生收費：學士 €2,000／3,000、碩士 €4,000／6,000 每學期，2027/28 冬季學期起調升。FAU 由 2027 年夏季學期起收費；TH Nürnberg 由 2026/27 冬季學期起 €1,000／學期。</p>",
+        "chips": [
+          "TUM",
+          "FAU",
+          "巴伐利亞"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.tum.de/en/studies/fees/tuition"
+        },
+        "more": "<p><strong>來源：</strong>TUM、FAU、TH Nürnberg 官方收費頁。核對日期：2026 年 11 月 30 日。</p><ul><li><strong>TUM：</strong>適用於 2024/25 冬季學期起首次入學的非歐盟／EEA 學生；學士一般 €2,000 或 €3,000，碩士 €4,000 或 €6,000 每學期。2027/28 冬季學期起新生學士 €2,300／3,400、碩士 €4,600／6,800；已入學者維持原費率。</li><li><strong>FAU Erlangen-Nürnberg：</strong>2027 年夏季學期起，向首次入學、非歐盟國籍且無德國高中學歷的學生收費；學士 €1,000／2,000／3,000、碩士 €2,000／4,000／6,000 每學期，按課程而定。</li><li><strong>TH Nürnberg：</strong>2026/27 冬季學期起入學的非 EEA 學生 €1,000／學期，部分課程豁免。</li><li><strong>巴登－符騰堡州：</strong>海德堡、KIT、斯圖加特等全州公立大學一律 €1,500／學期。</li></ul><p>具體課程是否收費、豁免及獎學金，以各校收費章程為準。</p>"
       },
       {
         "id": "germany-2",
@@ -206,8 +229,24 @@
         "region": "常見問題",
         "title": "APS時程",
         "desc": "<p>確定申請德國後，先核對適用 APS 程序並儘早安排；不同學歷、碩士及博士申請的程序可能不同，以 APS 當期須知為準。</p>"
+      },
+      {
+        "id": "germany-19",
+        "tab": "faq",
+        "region": "常見問題",
+        "title": "會否漲價",
+        "desc": "<p>收費集中在巴符州及巴伐利亞個別大學；TUM 2027/28 起新生調價，已入學者維持原價。薩克森有收費草案仍在審議，梅前州、圖林根已否決，以各州正式立法為準。</p>",
+        "chips": [
+          "已入學不受影響",
+          "草案未立法"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.tum.de/en/studies/fees/tuition"
+        },
+        "more": "<p><strong>來源：</strong>TUM 官方收費頁；各州議會紀錄。核對日期：2026 年 11 月 30 日。</p><ul><li>TUM 調價只適用 2027/28 冬季學期起入學的新生。</li><li>FAU 新收費不影響已入學學生。</li><li>薩克森 AfD 收費草案（至少 €1,500）仍在委員會；梅克倫堡－前波美拉尼亞（2026 年 6 月 3 日）及圖林根（2026 年 6 月 25 日）已否決類似草案；北威州 2026 年 7 月新高教法未加學費。</li><li>選校前應查該校當期收費章程，並把學費寫入資金預算。</li></ul>"
       }
     ],
-    "footer": "資料核對：2026 年 11 月 26 日。<a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/\">學費資料</a> · <a href=\"https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying\">簽證資料</a>。入學、聘用與居留以當期官方公告及書面通知為準。"
+    "footer": "資料核對：2026 年 11 月 30 日。<a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/\">學費資料</a> · <a href=\"https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying\">簽證資料</a>。入學、聘用與居留以當期官方公告及書面通知為準。"
   }
 }
