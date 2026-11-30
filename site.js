@@ -57,7 +57,7 @@ function nav(current = "", locale = "en", pagePath = "/") {
       <nav class="nav">
         <a class="brand" href="${isZh ? "/" : "/en/"}">
           <span class="brand-mark"><span></span></span>
-          <span>${isZh ? "海外督導 OTC" : SHORT_BRAND_NAME}<small>${isZh ? "留學申請 · 專業陪跑 · 雙語學習" : "OTC Study Hub · Overseas Publishing"}</small></span>
+          <span>${isZh ? "海外督導 OTC" : SHORT_BRAND_NAME}<small>${isZh ? "留學申請 · 專業陪跑 · 雙語學習" : "Overseas Publishing House"}</small></span>
         </a>
         <div class="nav-links">
           ${isZh ? `
@@ -95,7 +95,7 @@ function footer(locale = "en") {
       <footer class="site-footer">
         <div class="footer-inner">
           <div class="footer-col footer-about">
-            <strong>OTC Study Hub</strong>
+            <strong>海外督導 OTC</strong>
             <p>Overseas Tutorial Centre、Overseas Publishing House 與海外教育服務的數字學習及出版平台。</p>
             <p>教育諮詢 · 課程輔導 · 雙語出版 · 研究項目 · 數字學習工具。</p>
           </div>
@@ -125,7 +125,7 @@ function footer(locale = "en") {
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-col footer-about">
-          <strong>OTC Study Hub</strong>
+          <strong>Overseas Tutorial Centre (OTC)</strong>
           <p>Digital learning and publishing platform of Overseas Tutorial Centre, Overseas Publishing House and Overseas education services.</p>
           <p>Education consulting · tutorial support · bilingual publishing · research projects · digital learning tools.</p>
         </div>
@@ -217,7 +217,7 @@ function pageUtilityBar({ canonicalPath, canonicalUrl, title, locale = "en" }) {
   const pageParents = {"/zh/services/australia-welder-support/": "/zh/services/australia-blue-collar/", "/zh/services/australia-electrician-support/": "/zh/services/australia-blue-collar/"};
   const parentPath = pageParents[canonicalPath] || parentFallbacks[parentPathFor(canonicalPath)] || parentPathFor(canonicalPath);
   const isZh = locale === "zh";
-  const shareText = `${String(title).replace(/\s*\|\s*OTC Study Hub\s*$/, "")} | OTC Study Hub`;
+  const shareText = String(title).replace(/\s*\|\s*OTC Study Hub\s*$/, "");
   const parentLabel = isZh ? (parentPath === "/zh/" ? "返回中文首頁" : "返回上級頁面") : "Back to parent page";
   return `
     <div class="page-utility-bar" data-page-share>
@@ -305,7 +305,7 @@ function relativeAssetPath(pagePath, assetPath) {
   return `${"../".repeat(depth)}${assetPath}`;
 }
 
-function pageShell({ title, current = "", body, lang = "en", locale = "en", description = "Overseas Tutorial Centre Ltd (OTC) / 海外督導 Study Hub: UK education consulting, international curriculum tutoring, bilingual study guides, exam preparation apps and Overseas Publishing resources.", path: pagePath = "/", alternatePath = "", image = "", imageWidth = 1200, imageHeight = 675, imageAlt = "", noindex = false, bodyClass = "", shareAtBottom = true }) {
+function pageShell({ title, current = "", body, lang = "en", locale = "en", description = "Overseas Tutorial Centre Ltd (OTC) / 海外督導: UK education consulting, international curriculum tutoring, bilingual study guides, exam preparation apps and Overseas Publishing resources.", path: pagePath = "/", alternatePath = "", image = "", imageWidth = 1200, imageHeight = 675, imageAlt = "", noindex = false, bodyClass = "", shareAtBottom = true }) {
   const canonicalPath = pagePath === "." ? "/" : pagePath.startsWith("/") ? pagePath : `/${pagePath.replace(/^\/+|\/+$/g, "")}/`;
   const canonicalUrl = new URL(canonicalPath, SITE_URL).toString();
   const sharePageVersion = require("./content/service-native-headers.json")[canonicalPath]?.sharePageVersion;
@@ -319,7 +319,7 @@ function pageShell({ title, current = "", body, lang = "en", locale = "en", desc
     "@type": "EducationalOrganization",
     name: BRAND_NAME,
     legalName: "Overseas Tutorial Centre Ltd",
-    alternateName: ["Overseas Tutorial Centre (OTC)", "海外督導", "OTC Study Hub", "Overseas Publishing"],
+    alternateName: ["Overseas Tutorial Centre (OTC)", "海外督導", "Overseas Publishing"],
     description: "Overseas Tutorial Centre Ltd (OTC) / 海外督導 is a UK education consulting, international curriculum tutoring, study app and bilingual publishing provider.",
     url: SITE_URL,
     email: "office@overseasuk.com",

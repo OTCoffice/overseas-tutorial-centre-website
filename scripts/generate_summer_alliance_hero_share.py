@@ -96,7 +96,7 @@ def build_share(filename, section_tag, hero_title, hero_subtitle, standfirst, ca
     meta_lines = [
         (hero_title, fonts["meta_strong"], "#e8b84b"),
         (hero_subtitle, fonts["meta"], "#9a8870"),
-        ("OTC Study Hub", fonts["meta"], "#9a8870"),
+        ("海外督導 OTC", fonts["meta"], "#9a8870"),
         ("overseasuk.com/summer-school-alliance", fonts["meta"], "#9a8870"),
     ]
     meta_y = 16

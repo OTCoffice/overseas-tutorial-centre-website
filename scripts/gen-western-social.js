@@ -78,11 +78,11 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" v
   ${summaryLines.map((line, index) => `<text x="100" y="${493 + index * 25}" fill="#5d4d3c" font-family="'Noto Serif TC', 'Songti TC', Georgia, serif" font-size="16" font-weight="600">${escapeXml(line)}</text>`).join("")}
   ${topicTags.map((tag, index) => `<rect x="${78 + index * 100}" y="540" width="88" height="30" fill="#1a1410"/><text x="${122 + index * 100}" y="560" text-anchor="middle" fill="#e8b84b" font-family="'Noto Sans TC', Arial, sans-serif" font-size="12" font-weight="900">${escapeXml(tag)}</text>`).join("")}
   <text x="506" y="560" fill="#5d4d3c" font-family="'Noto Sans TC', Arial, sans-serif" font-size="18" font-weight="900">海外督導 OTC · 留學導報文章</text>
-  <text x="78" y="589" fill="#8b7560" font-family="'Noto Sans TC', Arial, sans-serif" font-size="14">Overseas Tutorial Centre Ltd · OTC Study Hub · office@overseasuk.com · WhatsApp +44 7947 991572</text>
+  <text x="78" y="589" fill="#8b7560" font-family="'Noto Sans TC', Arial, sans-serif" font-size="14">Overseas Tutorial Centre Ltd · 海外督導 OTC · office@overseasuk.com · WhatsApp +44 7947 991572</text>
   <rect x="944" y="490" width="176" height="86" fill="#fff7e8" stroke="#d6c39f" stroke-width="2"/>
   <text x="1032" y="517" text-anchor="middle" fill="#b5272d" font-family="'Noto Sans TC', Arial, sans-serif" font-size="14" font-weight="900" letter-spacing="2">版面</text>
   <text x="1032" y="544" text-anchor="middle" fill="#1a1410" font-family="'Noto Serif TC', 'Songti TC', Georgia, serif" font-size="23" font-weight="900">留學導報</text>
-  <text x="1032" y="565" text-anchor="middle" fill="#8b7560" font-family="'Noto Sans TC', Arial, sans-serif" font-size="12" font-weight="800">OTC Study Hub</text>
+  <text x="1032" y="565" text-anchor="middle" fill="#8b7560" font-family="'Noto Sans TC', Arial, sans-serif" font-size="12" font-weight="800">海外督導 OTC</text>
 </svg>`;
 
 const svgPath = path.join(root, "assets/social", `herald-en-${article.slug}.svg`);
