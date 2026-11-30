@@ -641,6 +641,49 @@
    ]
   },
   {
+   "id": "mining",
+   "code": "礦業",
+   "title": "礦場工作",
+   "region": "全部",
+   "badge": "官方",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work",
+   "intro": "417 的指定工作包括採礦；鑽井助手等入門崗位可邊做邊學。",
+   "subject": "work",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "417 可計",
+    "鑽井助手"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "開工前核對",
+   "details": [
+    [
+     "規則",
+     "417 指定工作行業包括採礦，在指定地區完成可計入二簽、三簽；462 的指定行業清單不同，開工前在官方頁核對。"
+    ],
+    [
+     "入門崗位",
+     "鑽井助手、礦業職位介紹見 OTC 澳洲藍領頁「礦業鑽井」頁籤。"
+    ]
+   ],
+   "sources": [
+    [
+     "417 指定工作",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work"
+    ],
+    [
+     "462 指定工作",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work"
+    ],
+    [
+     "OTC 澳洲藍領：礦業鑽井",
+     "https://overseasuk.com/zh/services/australia-blue-collar/#mining"
+    ]
+   ]
+  },
+  {
    "id": "records",
    "code": "糧單",
    "title": "保留證據",

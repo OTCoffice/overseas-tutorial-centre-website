@@ -39,6 +39,10 @@
         "label": "其他技職"
       },
       {
+        "id": "mining",
+        "label": "礦業鑽井"
+      },
+      {
         "id": "prepare",
         "label": "入行準備"
       },
@@ -49,7 +53,7 @@
     ],
     "searchPlaceholder": "搜尋職業、課程、評估",
     "tipLabel": "申請須知",
-    "tip": "收錄 TRA 官方評估名錄中的 44 個職業方向供比較，並非全部藍領名錄、移民職業清單或保證可招生的課程表。",
+    "tip": "收錄 TRA 官方評估名錄中的 44 個職業方向供比較，並非全部藍領名錄、移民職業清單或保證可招生的課程表；新增礦業鑽井入門職位資料。",
     "groupTitle": "全部要點",
     "cards": [
       {
@@ -535,6 +539,134 @@
           "label": "官方職業 →",
           "href": "https://www.tradesrecognitionaustralia.gov.au/occupations-assessed-trades-recognition-australia"
         }
+      },
+      {
+        "id": "mining-0",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "鑽井助手",
+        "desc": "<span id=\"mining\"></span><p>Driller’s Offsider：協助鑽井師架設、操作及拆卸鑽井現場，開採礦石、油氣或地下水。</p>",
+        "chips": [
+          "OSCA 821931",
+          "入門崗位"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/821931-drillers-offsider"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Jobs and Skills Australia</p><h4>職業概況</h4><p>全國約 2,000 人從事，中位年齡 28 歲，全職比例 92.1%，女性約 3.7%。常見職稱包括 Driller’s Assistant、Roustabout（油氣）。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-osca/821931-drillers-offsider\" target=\"_blank\" rel=\"noopener\">JSA：Driller’s Offsider</a></li></ul>"
+      },
+      {
+        "id": "mining-1",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "入行門檻",
+        "desc": "<p>不必先讀學徒：僱主可先聘為助手，再升鑽井師；也有 1–2 年鑽井培訓生（traineeship）。</p>",
+        "chips": [
+          "不用學徒",
+          "邊做邊學"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://buildalife.wa.gov.au/driller-and-driller-offsider"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 西澳州政府 Build a Life</p><h4>入行方式</h4><p>成為鑽井師或助手不必先完成學徒；僱主可能先以助手身份聘用新人，再晉升為鑽井師。</p><h4>培訓生</h4><p>有 1 至 2 年鑽井作業培訓生計劃，培訓期間以助手身份工作。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://buildalife.wa.gov.au/driller-and-driller-offsider\" target=\"_blank\" rel=\"noopener\">西澳 Build a Life</a></li></ul>"
+      },
+      {
+        "id": "mining-2",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "鑽井證書",
+        "desc": "<p>RII31820 Certificate III in Drilling Operations，多以培訓生方式邊做邊讀。</p>",
+        "chips": [
+          "Cert III",
+          "培訓生"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://training.gov.au/assets/RII/RII31820_R4.pdf"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · training.gov.au</p><h4>課程</h4><p>全國認可的鑽井作業三級證書，代碼 RII31820；西澳及南澳以培訓生或學徒方式開辦。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://training.gov.au/assets/RII/RII31820_R4.pdf\" target=\"_blank\" rel=\"noopener\">RII31820 課程文件</a></li><li><a href=\"https://jobsandskills.wa.gov.au/courses/certificate-iii-drilling-operations\" target=\"_blank\" rel=\"noopener\">西澳課程頁</a></li></ul>"
+      },
+      {
+        "id": "mining-3",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "薪資參考",
+        "desc": "<p>鑽井、採礦及爆破工大類週薪中位數 2,824 澳元；助手本身官方未公佈中位數，招聘價差異大。</p>",
+        "chips": [
+          "大類週薪 2,824",
+          "助手 N/A"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations/7122-drillers-miners-and-shot-firers"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Jobs and Skills Australia</p><h4>官方數據</h4><p>ANZSCO 7122 鑽井、採礦及爆破工：約 62,800 人，週薪中位數 2,824 澳元。</p><h4>助手</h4><p>鑽井助手（ANZSCO 821912）週薪中位數因樣本問題未公佈；招聘廣告所列年薪不等於實際到手收入。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations/7122-drillers-miners-and-shot-firers\" target=\"_blank\" rel=\"noopener\">JSA：7122 大類</a></li><li><a href=\"https://www.jobsandskills.gov.au/data/occupation-and-industry-profiles/occupations-anzsco/821912-drillers-assistants\" target=\"_blank\" rel=\"noopener\">JSA：821912</a></li></ul>"
+      },
+      {
+        "id": "mining-4",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "礦業獎勵",
+        "desc": "<p>礦業僱員一般受《Mining Industry Award》保障，含協助工作組及操作機械；油氣業不在此列。</p>",
+        "chips": [
+          "MA000011",
+          "最低工資"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.fairwork.gov.au/employment-conditions/awards/awards-summary/ma000011-summary"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Fair Work Ombudsman</p><h4>適用</h4><p>礦業獎勵涵蓋勞務、協助工作組及技工、操作機械等服務僱員。</p><h4>不適用</h4><p>鋁、褐煤、鹽、油氣、採石等行業不受此獎勵覆蓋，各自另有規定。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://www.fairwork.gov.au/employment-conditions/awards/awards-summary/ma000011-summary\" target=\"_blank\" rel=\"noopener\">Fair Work：MA000011</a></li></ul>"
+      },
+      {
+        "id": "mining-5",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "工作簽證",
+        "desc": "<p>大部分職位要求已有澳洲工作權利；招聘寫「零經驗」不等於可為中國護照申請工簽。</p>",
+        "chips": [
+          "先有工作權",
+          "核實僱主"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 內政部</p><h4>打工度假</h4><p>417 的指定工作行業包括採礦，可計入二簽、三簽；462 的指定行業清單不同，開工前在官方頁核對。</p><h4>提醒</h4><p>不要先交高額中介費，先確認職位真實、僱主資質及簽證路徑。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work\" target=\"_blank\" rel=\"noopener\">417 指定工作</a></li><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work\" target=\"_blank\" rel=\"noopener\">462 指定工作</a></li></ul>"
+      },
+      {
+        "id": "mining-6",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "金礦區",
+        "desc": "<p>西澳金礦區 DAMA：卡爾古利－博爾德市為代表，涵蓋礦業等 145 個職業，延至 2027 年 3 月 27 日。</p>",
+        "chips": [
+          "DAMA",
+          "僱主擔保"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ckb.wa.gov.au/business-development/designated-area-migration-agreement/dama.aspx"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · City of Kalgoorlie-Boulder</p><h4>範圍</h4><p>Goldfields DAMA 有 145 個可擔保職業，包括礦業、建築、運輸、酒店及醫護。</p><h4>期限</h4><p>內政部已將協議延至 2027 年 3 月 27 日。</p><h4>流程</h4><p>僱主須先取得市政府背書，再簽勞工協議及提名；個別職業是否在清單內以官方清單為準。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://www.ckb.wa.gov.au/business-development/designated-area-migration-agreement/dama.aspx\" target=\"_blank\" rel=\"noopener\">Goldfields DAMA</a></li><li><a href=\"https://migration.wa.gov.au/news/goldfields-employers-continue-access-goldfields-dama-until-31-december-2026\" target=\"_blank\" rel=\"noopener\">WA 移民官網</a></li></ul>"
+      },
+      {
+        "id": "mining-7",
+        "tab": "mining",
+        "region": "礦業鑽井",
+        "title": "體能工時",
+        "desc": "<p>體力勞動為主，常見 FIFO 輪班及營地住宿；體檢、藥檢及現場安全培訓為常見要求。</p>",
+        "chips": [
+          "FIFO",
+          "體檢藥檢"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://buildalife.wa.gov.au/driller-and-driller-offsider"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 西澳州政府 Build a Life</p><h4>工作內容</h4><p>準備礦區鑽井場地、搬運組裝及操作鑽機、採樣及維護設備。</p><h4>提醒</h4><p>高薪多伴隨長工時及偏遠輪班；體檢、藥檢、安全培訓要求以僱主為準。</p><p class=\"cd-source\">核對：2026-11-30。以下為公開資料的中文摘要，非官方譯文；以官方當期公佈為準。</p><ul><li><a href=\"https://buildalife.wa.gov.au/driller-and-driller-offsider\" target=\"_blank\" rel=\"noopener\">西澳 Build a Life</a></li></ul>"
       },
       {
         "id": "routes-5",
