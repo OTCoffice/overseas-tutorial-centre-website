@@ -1015,6 +1015,13 @@
   ]
  },
   {
+  "route": "/zh/services/japan-undergraduate-application/",
+  "slug": "japan-undergraduate-application",
+  "head": "日本本科申請\nEJU、校內考、學費",
+  "en": "Japan Undergraduate Application",
+  "items": ["EJU 每年 6 月及 11 月", "校內筆試與面試", "國立學費 535,800 日圓"]
+  },
+  {
   "route": "/zh/services/uk-graduate-schemes/",
   "slug": "uk-graduate-schemes",
   "head": "英國畢業生計劃\n到底招什麼人",

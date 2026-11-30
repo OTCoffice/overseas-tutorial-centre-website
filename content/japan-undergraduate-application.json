@@ -1,0 +1,459 @@
+{
+ "slug": "japan-undergraduate-application",
+ "name": "日本本科申請",
+ "sub": "私費留學生入試｜EJU・校內考・學費・獎學金",
+ "summary": "日本本科申請：日語授課的私費外國人留學生入試要考 EJU 及校內考；EJU 日期、報名、科目、成績有效期，國立學費 535,800 日圓及入學金，JASSO 學習獎勵費每月 48,000 日圓。OTC 協助選校、出願材料及面試準備。",
+ "audience": "打算到日本讀本科、準備考 EJU 或比較日本與韓國等地本科費用的學生及家長。",
+ "items": [
+  [
+   "選校規劃",
+   "國立、私立及英語學位路線比較。"
+  ],
+  [
+   "EJU 時間表",
+   "按目標學校排考試場次。"
+  ],
+  [
+   "出願材料",
+   "志望理由書、學歷認證與翻譯。"
+  ],
+  [
+   "校內考",
+   "小論文與面試模擬。"
+  ]
+ ],
+ "materials": "高中學歷及成績、日語程度（EJU／JLPT）、英語成績、想讀專業、預算及計劃入學年份。",
+ "english": "JAPAN UNDERGRADUATE APPLICATION",
+ "line": "EJU · University Exams · Tuition",
+ "related": "/zh/services/japan-sgu-planning/",
+ "relatedName": "日本英語學位",
+ "relatedLinks": [
+  [
+   "/zh/services/korea-undergraduate-application/",
+   "韓國本科"
+  ]
+ ],
+ "path": "/zh/services/japan-undergraduate-application/",
+ "titleZh": "日本本科申請｜EJU 日期科目、校內考、國立學費與獎學金｜海外督導 OTC",
+ "shareImageZh": "/assets/social/japan-undergraduate-application-share-20261130.png",
+ "socialImageVersion": "v=20261130-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-11-30",
+ "socialImageSource": "share-only",
+ "intro": "日本大多數本科用日語授課，留學生一般走「私費外國人留學生入試」：先考 EJU（每年 6 月、11 月），再按大學要求參加校內筆試或面試，部分國立大學另要 TOEFL。國立大學標準學費每年 535,800 日圓、入學金 282,000 日圓；成績好的可申請 JASSO 學習獎勵費每月 48,000 日圓。本頁資料核對日期 2026-11-30，以各校最新要項為準。",
+ "cards": [
+  [
+   "申請路線",
+   "日語路線",
+   "主流",
+   "<p>大多數日本大學本科用日語授課，留學生走「私費外國人留學生入試」：EJU 成績＋校內考（筆試或面試）＋書面材料。</p>",
+   {
+    "id": "topic-0",
+    "chips": [
+     "日語授課",
+     "私費留學生入試"
+    ]
+   }
+  ],
+  [
+   "申請路線",
+   "英語學位",
+   "SGU",
+   "<p>部分大學設英語授課本科，一般不考 EJU，改看英語成績、文書及面試；學費及名額另計。</p>",
+   {
+    "chips": [
+     "英語授課",
+     "不考EJU"
+    ],
+    "primary": {
+     "label": "英語學位",
+     "href": "/zh/services/japan-sgu-planning/"
+    }
+   }
+  ],
+  [
+   "申請路線",
+   "入學資格",
+   "12 年",
+   "<p>國立大學普遍要求在外國完成 12 年學校教育；未滿 12 年要另修指定預備課程。</p>",
+   {
+    "chips": [
+     "12 年學制"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/kansuruyoko/2027-034_shihi.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 岡山大學 2027 私費外國人留學生選拔</p><h4>出願資格</h4><p>須在外國完成學校教育 12 年課程（或 2027 年 3 月 31 日前完成），或屬文部科學大臣指定的同等資格；12 年未滿者須另修指定的準備教育課程或研修設施課程。國際文憑（IB）等亦屬指定資格。</p><p class=\"cd-source\">核對：2026-11-30。以下為官方或校方公開資料的中文摘要，非官方譯文；以最新簡章為準。</p><ul><li><a href=\"https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/kansuruyoko/2027-034_shihi.pdf\" target=\"_blank\" rel=\"noopener\">岡山大學募集要項</a></li></ul>"
+   }
+  ],
+  [
+   "申請路線",
+   "入學時間",
+   "4 月",
+   "<p>日本本科主要 4 月入學；以 2027 年 4 月入學為例，多數學校用 2026 年 6 月或 11 月的 EJU 成績。</p>",
+   {
+    "chips": [
+     "4 月入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tus.ac.jp/admissions/university/list/foreignstudents/"
+    }
+   }
+  ],
+  [
+   "申請路線",
+   "名額很少",
+   "若干名",
+   "<p>國立大學私費留學生名額多寫「若干名」，並計入一般選拔名額內，熱門學部競爭激烈。</p>",
+   {
+    "chips": [
+     "若干名"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hokudai.ac.jp/admission/R9_shihi_kihonhoushin.pdf"
+    }
+   }
+  ],
+  [
+   "EJU",
+   "考試簡介",
+   "JASSO",
+   "<p>日本留學試驗（EJU）由日本學生支援機構（JASSO）主辦，考留學生在日本讀本科需要的日語及基礎學力；幾乎所有國立大學都參考 EJU。</p>",
+   {
+    "id": "topic-1",
+    "chips": [
+     "JASSO",
+     "國立必考"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinjapan.go.jp/en/assets/pdf/plan/examination/eju.pdf"
+    }
+   }
+  ],
+  [
+   "EJU",
+   "考試日期",
+   "每年兩次",
+   "<p>每年 6 月及 11 月各一次。2026 年為 6 月 21 日、11 月 8 日；2027 年為 6 月 20 日、11 月 14 日。</p>",
+   {
+    "chips": [
+     "6 月",
+     "11 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jasso.go.jp/en/ryugaku/eju/about/eju_guide/2027.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · JASSO</p><h4>EJU 日期</h4><p>2026 年第 1 回 6 月 21 日、第 2 回 11 月 8 日；成績預定分別於 7 月 28 日及 12 月 15 日公佈。2027 年第 1 回 6 月 20 日、第 2 回 11 月 14 日。</p><p class=\"cd-source\">核對：2026-11-30。以下為官方或校方公開資料的中文摘要，非官方譯文；以最新簡章為準。</p><ul><li><a href=\"https://www.jasso.go.jp/en/ryugaku/eju/about/eju_guide/2026.html\" target=\"_blank\" rel=\"noopener\">Guidelines for 2026 EJU</a></li><li><a href=\"https://www.jasso.go.jp/en/ryugaku/eju/about/eju_guide/2027.html\" target=\"_blank\" rel=\"noopener\">Guidelines for 2027 EJU</a></li></ul>"
+   }
+  ],
+  [
+   "EJU",
+   "報名時間",
+   "報名",
+   "<p>6 月考試約 2 月中至 3 月中報名，11 月考試約 7 月報名。2026 年分別為 2 月 16 日至 3 月 12 日、7 月 6 日至 30 日。</p>",
+   {
+    "chips": [
+     "2–3 月",
+     "7 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jasso.go.jp/en/ryugaku/eju/examinee/procedure/application.html"
+    }
+   }
+  ],
+  [
+   "EJU",
+   "考試科目",
+   "科目",
+   "<p>日語（讀解、聽解、聽讀解 0–400 分，記述 0–50 分）；理科（物理、化學、生物選兩科）或綜合科目；數學分 Course 1（文科及數學要求較低的理科）和 Course 2。考哪科按學校指定。</p>",
+   {
+    "chips": [
+     "日語",
+     "理科／綜合",
+     "數學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jasso.go.jp/ryugaku/eju/examinee/__icsFiles/afieldfile/2026/02/27/2026eju_bulletin_j_re.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · JASSO 2026 EJU Bulletin</p><h4>科目</h4><p>數學分 Course 1（文科學部及數學要求較少的理科學部）與 Course 2（高度需要數學的學部），考試當日按志願學校指定選一。2026 年起理科、綜合科目及數學採用新考試範圍（syllabus）。</p><p class=\"cd-source\">核對：2026-11-30。以下為官方或校方公開資料的中文摘要，非官方譯文；以最新簡章為準。</p><ul><li><a href=\"https://www.jasso.go.jp/ryugaku/eju/examinee/__icsFiles/afieldfile/2026/02/27/2026eju_bulletin_j_re.pdf\" target=\"_blank\" rel=\"noopener\">2026 EJU 受驗案內（日文）</a></li></ul>"
+   }
+  ],
+  [
+   "EJU",
+   "成績有效",
+   "兩年",
+   "<p>成績一般可用兩年，但每所學校只接受指定場次，例如只收前一年 11 月或當年 6 月的成績。</p>",
+   {
+    "chips": [
+     "2 年",
+     "指定場次"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.dus.emb-japan.go.jp/files/100892549.pdf"
+    }
+   }
+  ],
+  [
+   "EJU",
+   "海外考點",
+   "海外",
+   "<p>日本國內及部分海外城市設考點；海外考點名單每年由 JASSO 公佈，報名前先查能否在居住地應考。</p>",
+   {
+    "chips": [
+     "考點名單"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jasso.go.jp/en/ryugaku/eju/faq_eju/overseas.html"
+    }
+   }
+  ],
+  [
+   "校內考",
+   "自主考試",
+   "自主考",
+   "<p>大學會在 EJU 之外自設考試：筆試（小論文、數學、英語等）、面試或口試，按學部不同。</p>",
+   {
+    "id": "topic-2",
+    "chips": [
+     "小論文",
+     "面試"
+    ]
+   }
+  ],
+  [
+   "校內考",
+   "英語成績",
+   "TOEFL",
+   "<p>不少國立大學另要 TOEFL 等英語成績，例如佐賀大學私費留學生入試要求 EJU 及 TOEFL（經濟學部除外）。</p>",
+   {
+    "chips": [
+     "TOEFL"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sao.saga-u.ac.jp/PDF/R9/senbatsu_5.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 佐賀大學 2027 入學者選拔要項</p><h4>出願資格</h4><p>非日本國籍（未取得永住許可），須參加 2026 年 6 月或 11 月 EJU，並已考 TOEFL（經濟學部除外），且具 12 年學制等入學資格；各學部名額均為若干名。</p><p class=\"cd-source\">核對：2026-11-30。以下為官方或校方公開資料的中文摘要，非官方譯文；以最新簡章為準。</p><ul><li><a href=\"https://www.sao.saga-u.ac.jp/PDF/R9/senbatsu_5.pdf\" target=\"_blank\" rel=\"noopener\">佐賀大學選拔要項</a></li></ul>"
+   }
+  ],
+  [
+   "校內考",
+   "指定場次",
+   "例子",
+   "<p>東京理科大學 2027 年 I 期要求 2025 年第 2 回或 2026 年第 1 回 EJU，並具備上課所需日語能力。</p>",
+   {
+    "chips": [
+     "指定 EJU"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tus.ac.jp/admissions/university/list/foreignstudents/"
+    }
+   }
+  ],
+  [
+   "校內考",
+   "出願時間",
+   "秋季",
+   "<p>2027 年 4 月入學多在 2026 年秋冬出願，例如東京外國語大學國際日本學部 EJU 利用選拔 2026 年 10 月 8–16 日。</p>",
+   {
+    "chips": [
+     "10–12 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tufs.ac.jp/documents/admission/exam/01_2027_EJUriyou_yoko.pdf"
+    }
+   }
+  ],
+  [
+   "校內考",
+   "赴日應考",
+   "面試",
+   "<p>部分學校要求到日本參加校內考；也有學校接受「渡日前入學許可」，在海外完成選拔。</p>",
+   {
+    "chips": [
+     "赴日",
+     "渡日前"
+    ]
+   }
+  ],
+  [
+   "學費預算",
+   "國立學費",
+   "國立",
+   "<p>國立大學標準學費每年 535,800 日圓，入學金 282,000 日圓；各校可上調至 1.2 倍，東京大學 2025 年起本科每年 642,960 日圓。</p>",
+   {
+    "id": "topic-3",
+    "chips": [
+     "535,800",
+     "入學金 282,000"
+    ],
+    "primary": {
+     "label": "費用表",
+     "href": "/zh/services/japan-sgu-planning/"
+    }
+   }
+  ],
+  [
+   "學費預算",
+   "私立學費",
+   "私立",
+   "<p>私立大學按學校及專業收費，理工、藝術、醫學類較高，以各校當年公佈為準。</p>",
+   {
+    "chips": [
+     "按校"
+    ]
+   }
+  ],
+  [
+   "學費預算",
+   "考試費用",
+   "一次性",
+   "<p>預留 EJU 報名費、各校報名費、赴日考試的機票住宿；考幾所就要算幾份。</p>",
+   {
+    "chips": [
+     "EJU 費",
+     "報名費"
+    ]
+   }
+  ],
+  [
+   "學費預算",
+   "首年預算",
+   "預算",
+   "<p>首年要算入學金、全年學費、住宿押金、國民健康保險及生活費；國立與私立、東京與地方城市相差很大。</p>",
+   {
+    "chips": [
+     "入學金",
+     "生活費"
+    ]
+   }
+  ],
+  [
+   "獎學金",
+   "學習獎勵",
+   "JASSO",
+   "<p>文部科學省「學習獎勵費」：本科及研究生每月 48,000 日圓，由學校推薦申請。</p>",
+   {
+    "id": "topic-4",
+    "chips": [
+     "48,000/月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · JASSO</p><h4>學習獎勵費</h4><p>對學業及品行優秀的私費留學生發放；本科及研究生每月 48,000 日圓，日語學校每月 30,000 日圓。京都大學列明截至 2026 年 4 月同為每月 48,000 日圓。</p><p class=\"cd-source\">核對：2026-11-30。以下為官方或校方公開資料的中文摘要，非官方譯文；以最新簡章為準。</p><ul><li><a href=\"https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/about.html\" target=\"_blank\" rel=\"noopener\">JASSO 計劃概要</a></li><li><a href=\"https://www.kyoto-u.ac.jp/en/current/how-to/financial-aid/scholarships-for-privately-financed-international-students\" target=\"_blank\" rel=\"noopener\">京都大學獎學金</a></li></ul>"
+   }
+  ],
+  [
+   "獎學金",
+   "預約獎金",
+   "高分",
+   "<p>EJU 成績優秀者可申請「預約制度」，入學後領取學習獎勵費；在 EJU 報名時一併申請。</p>",
+   {
+    "chips": [
+     "預約",
+     "EJU 高分"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/shoreihi/yoyaku_eju/202606.html"
+    }
+   }
+  ],
+  [
+   "獎學金",
+   "學費減免",
+   "校內",
+   "<p>不少大學設私費留學生學費減免或校內獎學金，入學後按成績及經濟狀況申請，名額有限。</p>",
+   {
+    "chips": [
+     "學費減免"
+    ]
+   }
+  ],
+  [
+   "委託服務",
+   "選校規劃",
+   "路線",
+   "<p>按學歷、日語程度和預算排學校，比較國立、私立及英語學位路線，列出 EJU 場次與出願時間表。</p>",
+   {
+    "id": "topic-5",
+    "chips": [
+     "選校",
+     "時間表"
+    ]
+   }
+  ],
+  [
+   "委託服務",
+   "出願材料",
+   "文書",
+   "<p>志望理由書、學習計劃、學歷認證及翻譯整理，按各校要項逐項核對。</p>",
+   {
+    "chips": [
+     "志望理由書",
+     "學歷認證"
+    ]
+   }
+  ],
+  [
+   "委託服務",
+   "面試準備",
+   "校內考",
+   "<p>小論文及面試題型講解與模擬。</p>",
+   {
+    "chips": [
+     "小論文",
+     "面試"
+    ]
+   }
+  ],
+  [
+   "委託服務",
+   "費用說明",
+   "收費",
+   "<p>初步諮詢免費；選校、出願及面試輔導按學校數量與範圍先報價後開始。EJU、報名費、翻譯認證等第三方費用另計。</p>",
+   {
+    "chips": [
+     "先報價",
+     "第三方另計"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "免考途徑",
+   "問答",
+   "<p>日語授課本科多數要 EJU；不考的話可看英語授課學位，或部分只用校內考的私立大學。</p>",
+   {
+    "id": "topic-6"
+   }
+  ],
+  [
+   "常見問題",
+   "日語程度",
+   "問答",
+   "<p>學校一般要求「足以上課」的日語，常見以 EJU 日語分數或 JLPT N1／N2 判斷，按校而定。</p>"
+  ],
+  [
+   "常見問題",
+   "能否保證",
+   "問答",
+   "<p>不能。錄取由大學決定，名額少、競爭大，建議多校並行。</p>"
+  ]
+ ],
+ "summaryZh": "日本本科申請：日語授課的私費外國人留學生入試要考 EJU 及校內考；EJU 日期、報名、科目、成績有效期，國立學費 535,800 日圓及入學金，JASSO 學習獎勵費每月 48,000 日圓。OTC 協助選校、出願材料及面試準備。"
+}
