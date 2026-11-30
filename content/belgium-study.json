@@ -1,0 +1,1105 @@
+{
+ "slug": "belgium-study",
+ "path": "/zh/countries/belgium/",
+ "name": "比利時",
+ "titleZh": "比利時留學｜荷語區與法語區大學、學費、D 簽與求職年｜海外督導 OTC",
+ "summaryZh": "比利時荷語區、法語區大學及藝術院校學費（2026-27）、香港遞學生 D 簽、90 日審理時限、每月 1,062 歐元資金證明、每週 20 小時打工及 12 個月求職年。",
+ "shareImageZh": "/assets/social/belgium-study-share-20261130.png",
+ "socialImageVersion": "v=20261130-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "比利時留學",
+ "programmes": [
+  {
+   "id": "kul",
+   "code": "KU Leuven",
+   "title": "魯汶大學",
+   "region": "魯汶",
+   "badge": "荷語區",
+   "url": "https://www.kuleuven.be/english/",
+   "intro": "比利時規模最大的大學之一，英授碩士多，理工、商科、人文齊全。",
+   "subject": "flemish",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "英授碩士多",
+    "非歐盟約 9,494"
+   ],
+   "background": "學士學位；按專業審",
+   "language": "英授或荷語授課",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "2026-27 非歐盟標準碩士 60 學分約 9,493.90 歐元；部分課程不同。"
+    ],
+    [
+     "申請提示",
+     "熱門英授碩士競爭大，先看項目頁的錄取條件及截止日。"
+    ]
+   ],
+   "sources": [
+    [
+     "UGent 頁列 KU Leuven 收費",
+     "https://www.ugent.be/plone_portal/student/en/administration/tuition/tuitionmanama/tuitionadvancedmaster20262027"
+    ],
+    [
+     "KU Leuven",
+     "https://www.kuleuven.be/english/"
+    ]
+   ]
+  },
+  {
+   "id": "ugent",
+   "code": "UGent",
+   "title": "根特大學",
+   "region": "根特",
+   "badge": "荷語區",
+   "url": "https://www.ugent.be/en",
+   "intro": "根特大學，生命科學、工程、獸醫、人文強。",
+   "subject": "flemish",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "研究型",
+    "學費分 A／B"
+   ],
+   "background": "學士學位",
+   "language": "英授或荷語授課",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "非歐盟學費＝固定額＋每學分標準費＋學院附加費；例如部分文學院跨校碩士 60 學分 9,492.70 歐元，部分跨校碩士約 5,321.40 歐元。"
+    ],
+    [
+     "提示",
+     "同一大學不同學院差距大，逐個項目查。"
+    ]
+   ],
+   "sources": [
+    [
+     "UGent 2026-27 學費",
+     "https://www.ugent.be/student/en/administration/tuition/interuniversity-and-interfaculty-programmes26-27.htm"
+    ]
+   ]
+  },
+  {
+   "id": "ua",
+   "code": "UAntwerp",
+   "title": "安特衛普",
+   "region": "安特衛普",
+   "badge": "荷語區",
+   "url": "https://www.uantwerpen.be/en/",
+   "intro": "安特衛普大學，商科、物流、發展研究、法律。",
+   "subject": "flemish",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "港口城市",
+    "商科物流"
+   ],
+   "background": "學士學位",
+   "language": "英授或荷語授課",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "2026-27 例：治理與發展等進階碩士，非歐盟 7,800 歐元（60 學分）。其他項目以學費頁為準。"
+    ],
+    [
+     "就業",
+     "商經學院稱約三分之一國際生畢業後留比工作。"
+    ]
+   ],
+   "sources": [
+    [
+     "UAntwerp 2026-27 學費",
+     "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2026-2027/"
+    ]
+   ]
+  },
+  {
+   "id": "vub",
+   "code": "VUB",
+   "title": "荷語自由",
+   "region": "布魯塞爾",
+   "badge": "荷語區",
+   "url": "https://www.vub.be/en",
+   "intro": "布魯塞爾自由大學（荷語），歐盟機構所在地，國際生比例高。",
+   "subject": "flemish",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "布魯塞爾",
+    "國際生多"
+   ],
+   "background": "學士學位",
+   "language": "英授或荷語授課",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "按 VUB 非歐盟學費表；2026-27 荷語區多校上調，以學校公佈為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "VUB",
+     "https://www.vub.be/en"
+    ]
+   ]
+  },
+  {
+   "id": "uhasselt",
+   "code": "UHasselt",
+   "title": "哈瑟爾特",
+   "region": "哈瑟爾特",
+   "badge": "荷語區",
+   "url": "https://www.uhasselt.be/en",
+   "intro": "哈瑟爾特大學，規模小，數據科學、交通、建築。",
+   "subject": "flemish",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "小城",
+    "規模小"
+   ],
+   "background": "學士學位",
+   "language": "英授或荷語授課",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "荷語區大學按學院及課程分 A／B 等級收非歐盟學費，2026-27 起多所大學上調；以學校學費計算器為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "UHasselt",
+     "https://www.uhasselt.be/en"
+    ]
+   ]
+  },
+  {
+   "id": "kdg",
+   "code": "KdG",
+   "title": "應用大學",
+   "region": "安特衛普",
+   "badge": "荷語區",
+   "url": "https://www.kdg.be/en",
+   "intro": "卡雷爾·德格羅特應用科學與藝術大學，實務型課程。",
+   "subject": "flemish",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "應用科學",
+    "實務"
+   ],
+   "background": "按課程",
+   "language": "英授或荷語授課",
+   "deadline": "按課程公告",
+   "details": [
+    [
+     "學費",
+     "2025-26 非歐盟學位合約學費 7,529.80 歐元，歐盟 1,157 歐元；2026-27 見學校新表。"
+    ]
+   ],
+   "sources": [
+    [
+     "KdG 學費",
+     "https://kdg.be/en/programmes/what-cost-studying/tuition-fees-2025-2026"
+    ]
+   ]
+  },
+  {
+   "id": "ucl",
+   "code": "UCLouvain",
+   "title": "新魯汶",
+   "region": "新魯汶／布魯塞爾",
+   "badge": "法語區",
+   "url": "https://uclouvain.be/en",
+   "intro": "新魯汶大學，法語區規模最大，經濟、管理、工程、醫學。",
+   "subject": "french",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "法語區最大",
+    "5,369／年"
+   ],
+   "background": "學士學位",
+   "language": "法語為主，部分英授",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "法語區大學 2026-27 起標準學費（minerval）1,194 歐元；非歐盟、非豁免國籍學生另加 4,175 歐元，合共 5,369 歐元／年。"
+    ],
+    [
+     "豁免",
+     "聯合國最不發達國家等名單上的國籍可豁免附加費；中國及香港不在名單內。"
+    ]
+   ],
+   "sources": [
+    [
+     "ULB 學費",
+     "https://www.ulb.be/fr/inscriptions/frais-d-inscription"
+    ],
+    [
+     "UCLouvain 學費",
+     "https://www.uclouvain.be/fr/inscriptions/montant-droits-inscription"
+    ]
+   ]
+  },
+  {
+   "id": "ulb",
+   "code": "ULB",
+   "title": "法語自由",
+   "region": "布魯塞爾",
+   "badge": "法語區",
+   "url": "https://www.ulb.be/en",
+   "intro": "布魯塞爾自由大學（法語），政治、歐盟研究、管理。",
+   "subject": "french",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "布魯塞爾",
+    "歐盟研究"
+   ],
+   "background": "學士學位",
+   "language": "法語為主，部分英授",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "法語區大學 2026-27 起標準學費（minerval）1,194 歐元；非歐盟、非豁免國籍學生另加 4,175 歐元，合共 5,369 歐元／年。"
+    ],
+    [
+     "豁免",
+     "聯合國最不發達國家等名單上的國籍可豁免附加費；中國及香港不在名單內。"
+    ]
+   ],
+   "sources": [
+    [
+     "ULB 學費",
+     "https://www.ulb.be/fr/inscriptions/frais-d-inscription"
+    ]
+   ]
+  },
+  {
+   "id": "uliege",
+   "code": "ULiège",
+   "title": "列日大學",
+   "region": "列日",
+   "badge": "法語區",
+   "url": "https://www.uliege.be/",
+   "intro": "列日大學，工程、獸醫、農學（Gembloux）。",
+   "subject": "french",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "綜合大學",
+    "法語"
+   ],
+   "background": "學士學位",
+   "language": "法語為主",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "法語區大學 2026-27 起標準學費（minerval）1,194 歐元；非歐盟、非豁免國籍學生另加 4,175 歐元，合共 5,369 歐元／年。"
+    ],
+    [
+     "豁免",
+     "聯合國最不發達國家等名單上的國籍可豁免附加費；中國及香港不在名單內。"
+    ]
+   ],
+   "sources": [
+    [
+     "ULiège",
+     "https://www.uliege.be/"
+    ]
+   ]
+  },
+  {
+   "id": "unamur",
+   "code": "UNamur",
+   "title": "那慕爾",
+   "region": "那慕爾",
+   "badge": "法語區",
+   "url": "https://www.unamur.be/en",
+   "intro": "那慕爾大學，小城，計算機、經濟、生物。",
+   "subject": "french",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "小城",
+    "生活成本低"
+   ],
+   "background": "學士學位",
+   "language": "法語為主",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "法語區大學 2026-27 起標準學費（minerval）1,194 歐元；非歐盟、非豁免國籍學生另加 4,175 歐元，合共 5,369 歐元／年。"
+    ],
+    [
+     "豁免",
+     "聯合國最不發達國家等名單上的國籍可豁免附加費；中國及香港不在名單內。"
+    ]
+   ],
+   "sources": [
+    [
+     "UNamur",
+     "https://www.unamur.be/en"
+    ]
+   ]
+  },
+  {
+   "id": "umons",
+   "code": "UMONS",
+   "title": "蒙斯大學",
+   "region": "蒙斯",
+   "badge": "法語區",
+   "url": "https://web.umons.ac.be/",
+   "intro": "蒙斯大學，工程、翻譯、心理。",
+   "subject": "french",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "工程翻譯",
+    "法語"
+   ],
+   "background": "學士學位",
+   "language": "法語為主",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "法語區大學 2026-27 起標準學費（minerval）1,194 歐元；非歐盟、非豁免國籍學生另加 4,175 歐元，合共 5,369 歐元／年。"
+    ],
+    [
+     "預算",
+     "學校年度預算表列 2026-27 非歐盟學生按 1,194 歐元全額標準學費計，另加附加費。"
+    ]
+   ],
+   "sources": [
+    [
+     "UMONS 2026-27 預算",
+     "https://web.umons.ac.be/app/uploads/2026/02/Budget-annuel-2026-27-version-16-02.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "luca",
+   "code": "LUCA",
+   "title": "LUCA 藝術",
+   "region": "布魯塞爾等",
+   "badge": "荷語區",
+   "url": "https://www.luca-arts.be/",
+   "intro": "LUCA 藝術學院（KU Leuven 聯盟），視覺藝術、音樂、設計。",
+   "subject": "arts",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "藝術音樂",
+    "9,824／年"
+   ],
+   "background": "作品集或試演",
+   "language": "英授或荷語授課",
+   "deadline": "按課程公告",
+   "details": [
+    [
+     "學費",
+     "2026-27 起非歐盟學生統一 9,823.92 歐元（60 學分，含固定額、每學分費及 330 歐元額外費用）。"
+    ]
+   ],
+   "sources": [
+    [
+     "LUCA 非歐盟學費",
+     "https://www.luca-arts.be/nl/faq-tuition-fee-non-eea-students"
+    ]
+   ]
+  },
+  {
+   "id": "lacambre",
+   "code": "ENSAV",
+   "title": "拉康布爾",
+   "region": "布魯塞爾",
+   "badge": "法語區",
+   "url": "https://lacambre.be/",
+   "intro": "La Cambre 國立高等視覺藝術學院，設計、建築外的視覺藝術。",
+   "subject": "arts",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "視覺藝術",
+    "法語"
+   ],
+   "background": "入學考試／作品集",
+   "language": "法語為主",
+   "deadline": "按學校公告",
+   "details": [
+    [
+     "學費",
+     "2025-26 註冊費 350.03 歐元（畢業年 454.47）；非歐盟學士及碩士另加 4,175 歐元。"
+    ]
+   ],
+   "sources": [
+    [
+     "La Cambre 學費附件",
+     "https://lacambre.be/storage/uploads/815cc226-8981-4161-934c-c13dbf58645a/R%C3%A8glement-des-%C3%A9tudes,-annexe-13A-2025-2026.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "vlerick",
+   "code": "Vlerick",
+   "title": "商學院",
+   "region": "根特／魯汶／布魯塞爾",
+   "badge": "荷語區",
+   "url": "https://www.vlerick.com/",
+   "intro": "Vlerick 商學院，管理、金融、市場營銷碩士。",
+   "subject": "flemish",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "商科",
+    "全英授"
+   ],
+   "background": "學士學位",
+   "language": "英授",
+   "deadline": "多輪錄取",
+   "details": [
+    [
+     "學費",
+     "以學校當年公佈為準。"
+    ],
+    [
+     "提示",
+     "部分項目屬學校自定收費，與大學公立學費不同。"
+    ]
+   ],
+   "sources": [
+    [
+     "Vlerick",
+     "https://www.vlerick.com/"
+    ]
+   ]
+  },
+  {
+   "id": "solvay",
+   "code": "Solvay",
+   "title": "索爾維",
+   "region": "布魯塞爾",
+   "badge": "法語區",
+   "url": "https://www.solvay.edu/",
+   "intro": "ULB 旗下 Solvay 商學院，經濟、管理、金融。",
+   "subject": "french",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "商科",
+    "英法雙語"
+   ],
+   "background": "學士學位",
+   "language": "英語或法語",
+   "deadline": "按項目公告",
+   "details": [
+    [
+     "學費",
+     "以學校當年公佈為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "Solvay",
+     "https://www.solvay.edu/"
+    ]
+   ]
+  },
+  {
+   "id": "coe",
+   "code": "CoE",
+   "title": "歐洲學院",
+   "region": "布魯日",
+   "badge": "國際",
+   "url": "https://www.coleurope.eu/",
+   "intro": "歐洲學院，一年制歐盟研究碩士，培養歐盟機構人才。",
+   "subject": "french",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "歐盟研究",
+    "一年制"
+   ],
+   "background": "學士學位",
+   "language": "英語及法語",
+   "deadline": "按學院公告",
+   "details": [
+    [
+     "學費",
+     "以學校當年公佈為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "College of Europe",
+     "https://www.coleurope.eu/"
+    ]
+   ]
+  },
+  {
+   "id": "kcb",
+   "code": "KCB",
+   "title": "皇家音院",
+   "region": "布魯塞爾",
+   "badge": "荷語區",
+   "url": "https://www.kcb.be/",
+   "intro": "布魯塞爾皇家音樂學院（荷語），器樂、聲樂、爵士。",
+   "subject": "arts",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "音樂",
+    "入學考試"
+   ],
+   "background": "入學考試",
+   "language": "英授或荷語授課",
+   "deadline": "按學院公告",
+   "details": [
+    [
+     "學費",
+     "以學校當年公佈為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "KCB",
+     "https://www.kcb.be/"
+    ]
+   ]
+  },
+  {
+   "id": "ap",
+   "code": "AP",
+   "title": "安特音院",
+   "region": "安特衛普",
+   "badge": "荷語區",
+   "url": "https://www.ap-arts.be/",
+   "intro": "AP 應用大學藝術學院，含安特衛普皇家音樂學院及皇家藝術學院。",
+   "subject": "arts",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "音樂藝術",
+    "時裝設計"
+   ],
+   "background": "入學考試／作品集",
+   "language": "英授或荷語授課",
+   "deadline": "按學院公告",
+   "details": [
+    [
+     "學費",
+     "以學校當年公佈為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "AP Arts",
+     "https://www.ap-arts.be/"
+    ]
+   ]
+  },
+  {
+   "id": "visa",
+   "code": "D 簽",
+   "title": "學習簽證",
+   "region": "香港／各地",
+   "badge": "官方",
+   "url": "https://dofi.ibz.be/en/themes/third-country-nationals/study/higher-education/recognised-higher-education-public/initial",
+   "intro": "讀公立高校，移民局法定在收據日起 90 日內決定。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "90 日法定",
+    "私立較慢"
+   ],
+   "background": "已獲錄取",
+   "language": "—",
+   "deadline": "錄取後盡早遞",
+   "details": [
+    [
+     "時限",
+     "公立高等院校的學習簽證，當局須在使領館發收據之日起 90 日內決定。"
+    ],
+    [
+     "私立",
+     "私立院校申請通常慢得多，因為公立院校申請優先處理。"
+    ]
+   ],
+   "sources": [
+    [
+     "移民局：公立高校初次申請",
+     "https://dofi.ibz.be/en/themes/third-country-nationals/study/higher-education/recognised-higher-education-public/initial"
+    ],
+    [
+     "移民局：第 60 條說明",
+     "https://dofi.ibz.be/en/node/362"
+    ]
+   ]
+  },
+  {
+   "id": "hk",
+   "code": "HK",
+   "title": "香港遞簽",
+   "region": "香港",
+   "badge": "官方",
+   "url": "https://hongkong.diplomatie.belgium.be/",
+   "intro": "香港居民向比利時駐港總領事館遞交長期簽證。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "駐港總領事館",
+    "長期簽證"
+   ],
+   "background": "香港居民",
+   "language": "—",
+   "deadline": "按領事館預約",
+   "details": [
+    [
+     "提示",
+     "盧森堡官方亦指明其長期簽證交比利時駐港總領事館受理；比利時學生簽證預約及材料清單以總領事館網站為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "比利時駐港總領事館",
+     "https://hongkong.diplomatie.belgium.be/"
+    ]
+   ]
+  },
+  {
+   "id": "funds",
+   "code": "1,062",
+   "title": "資金證明",
+   "region": "全比",
+   "badge": "官方",
+   "url": "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence",
+   "intro": "2026-27 學年起每月須證明 1,062 歐元，學費另計。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "每月 1,062 歐",
+    "一年約 12,700"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "簽證前備妥",
+   "details": [
+    [
+     "金額",
+     "2025-26 為每月淨 835 歐元；2026-27 學年起調升至每月 1,062 歐元，之後每年按指數調整。"
+    ],
+    [
+     "方式",
+     "獎學金證明、擔保人（Annex 32）或大學代開的凍結帳戶等。"
+    ]
+   ],
+   "sources": [
+    [
+     "移民局：生活費證明",
+     "https://dofi.ibz.be/en/themes/ressortissants-dun-pays-tiers/etudes/favoris/sufficient-means-subsistence"
+    ],
+    [
+     "EMN Belgium",
+     "https://emnbelgium.be/nl/node/5042"
+    ]
+   ]
+  },
+  {
+   "id": "blocked",
+   "code": "凍結",
+   "title": "凍結帳戶",
+   "region": "全比",
+   "badge": "大學服務",
+   "url": "https://www.uantwerpen.be/en/life-in-antwerp/visa-and-permits/students/non-eea-nationals/sufficient-means-of-subsistence/",
+   "intro": "多數大學可代開凍結帳戶，按月發放生活費。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "大學代開",
+    "月月發放"
+   ],
+   "background": "已獲錄取",
+   "language": "—",
+   "deadline": "簽證前辦妥",
+   "details": [
+    [
+     "例子",
+     "UAntwerp 2026 年 3 月起：單身學生存 13,200 歐元（12 個月）＋手續費 200 歐元；UCLouvain 2026-27 每月 1,062 歐元＋手續費 150 歐元。"
+    ]
+   ],
+   "sources": [
+    [
+     "UAntwerp",
+     "https://www.uantwerpen.be/en/life-in-antwerp/visa-and-permits/students/non-eea-nationals/sufficient-means-of-subsistence/"
+    ],
+    [
+     "UCLouvain",
+     "https://www.uclouvain.be/en/international/administrativeprocedures/blocked-account"
+    ]
+   ]
+  },
+  {
+   "id": "track",
+   "code": "查進度",
+   "title": "查進度",
+   "region": "全比",
+   "badge": "官方",
+   "url": "https://dofi.ibz.be/fr",
+   "intro": "文件轉到移民局後，可上移民局網站查辦理進度。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "網上查詢",
+    "免乾等"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "移民局提供「Suivre une demande de visa」查詢申請狀態。"
+    ]
+   ],
+   "sources": [
+    [
+     "移民局網站",
+     "https://dofi.ibz.be/fr"
+    ]
+   ]
+  },
+  {
+   "id": "timing",
+   "code": "7 月",
+   "title": "遞簽時間",
+   "region": "全比",
+   "badge": "建議",
+   "url": "https://kenya.diplomatie.belgium.be/en/travel-belgium/visa-belgium/useful-forms-links-and-info",
+   "intro": "使館建議盡早遞，最好七月底前。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "越早越好",
+    "避開旺季"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "最好七月底前",
+   "details": [
+    [
+     "原因",
+     "暑假是高峰，預約及審理都會變慢。"
+    ]
+   ],
+   "sources": [
+    [
+     "比利時駐肯尼亞使館",
+     "https://kenya.diplomatie.belgium.be/en/travel-belgium/visa-belgium/useful-forms-links-and-info"
+    ]
+   ]
+  },
+  {
+   "id": "work20",
+   "code": "20h",
+   "title": "在學打工",
+   "region": "全比",
+   "badge": "規則",
+   "url": "https://www.uhasselt.be/en/info-for/current-students/hasselt-university-life/student-jobs",
+   "intro": "學期內每週最多 20 小時，假期不設上限。",
+   "subject": "work",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "每週 20 小時",
+    "假期全職"
+   ],
+   "background": "持學生居留",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規則",
+     "學年期間每週最多工作 20 小時；學校假期不受此限。學生合約優惠社保額度每年 650 小時。"
+    ]
+   ],
+   "sources": [
+    [
+     "UHasselt：學生工作",
+     "https://www.uhasselt.be/en/info-for/current-students/hasselt-university-life/student-jobs"
+    ]
+   ]
+  },
+  {
+   "id": "search",
+   "code": "12 月",
+   "title": "求職年",
+   "region": "全比",
+   "badge": "官方",
+   "url": "https://dofi.ibz.be/en/themes/third-country-nationals/study/search-year-after-higher-studies",
+   "intro": "畢業後可申請最長 12 個月的求職或創業居留。",
+   "subject": "work",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "最長 12 個月",
+    "不可延長"
+   ],
+   "background": "在比完成高等教育",
+   "language": "—",
+   "deadline": "學生居留到期前至少 15 日",
+   "details": [
+    [
+     "規則",
+     "在比完成學業後可申請最長 12 個月居留以找工作或創業。"
+    ],
+    [
+     "申請",
+     "最遲在學生居留到期前 15 日向居住地市政廳申請；獲批發 12 個月 A 卡，不可延長。"
+    ]
+   ],
+   "sources": [
+    [
+     "移民局：求職年",
+     "https://dofi.ibz.be/en/themes/third-country-nationals/study/search-year-after-higher-studies"
+    ],
+    [
+     "UHasselt：求職年",
+     "https://uhasselt.be/en/international/from-abroad/orientation-year"
+    ]
+   ]
+  },
+  {
+   "id": "nopermit",
+   "code": "免證",
+   "title": "求職免證",
+   "region": "全比",
+   "badge": "官方",
+   "url": "https://werk.belgie.be/en/themes/international/foreign-workers/employment-foreign-workers-special-residence-situation",
+   "intro": "求職年持有人屬特殊居留情況，可受僱工作。",
+   "subject": "work",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "求職期可工作",
+    "聯邦就業部"
+   ],
+   "background": "持求職年居留",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規則",
+     "聯邦就業部列明：畢業後獲准留比最長 12 個月者屬可受僱的特殊居留情況。"
+    ]
+   ],
+   "sources": [
+    [
+     "聯邦就業部",
+     "https://werk.belgie.be/en/themes/international/foreign-workers/employment-foreign-workers-special-residence-situation"
+    ]
+   ]
+  },
+  {
+   "id": "flanders",
+   "code": "SiF",
+   "title": "荷語留學",
+   "region": "荷語區",
+   "badge": "官方",
+   "url": "https://www.studyinflanders.be/",
+   "intro": "Study in Flanders：荷語區官方留學入口，查英授課程。",
+   "subject": "tools",
+   "fund": "flemish",
+   "status": "all",
+   "chips": [
+    "官方入口",
+    "英授課程"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "按學科、語言搜尋荷語區大學及應用大學課程。"
+    ]
+   ],
+   "sources": [
+    [
+     "Study in Flanders",
+     "https://www.studyinflanders.be/"
+    ]
+   ]
+  },
+  {
+   "id": "fwb",
+   "code": "SiB",
+   "title": "法語留學",
+   "region": "法語區",
+   "badge": "官方",
+   "url": "https://www.studyinbelgium.be/",
+   "intro": "Study in Belgium：法語區官方留學入口。",
+   "subject": "tools",
+   "fund": "french",
+   "status": "all",
+   "chips": [
+    "官方入口",
+    "法語區"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "查法語區院校、獎學金及生活資訊。"
+    ]
+   ],
+   "sources": [
+    [
+     "Study in Belgium",
+     "https://www.studyinbelgium.be/"
+    ]
+   ]
+  },
+  {
+   "id": "dofi",
+   "code": "DOFI",
+   "title": "移民局",
+   "region": "全比",
+   "badge": "官方",
+   "url": "https://dofi.ibz.be/en/themes/third-country-nationals/study",
+   "intro": "比利時移民局留學專區，簽證、續簽、求職年規定。",
+   "subject": "tools",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "官方規定",
+    "續簽"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "簽證材料、資金證明、續簽及畢業後居留規定都在這裡。"
+    ]
+   ],
+   "sources": [
+    [
+     "移民局留學專區",
+     "https://dofi.ibz.be/en/themes/third-country-nationals/study"
+    ]
+   ]
+  },
+  {
+   "id": "enic",
+   "code": "ENIC",
+   "title": "學歷資料",
+   "region": "全比",
+   "badge": "官方",
+   "url": "https://www.enic-naric.net/page-Belgium",
+   "intro": "ENIC-NARIC 比利時國別資料及學歷認可機構。",
+   "subject": "tools",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "學歷認可",
+    "主管機關"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "比利時分語區管理教育，學歷認可要找對應語區機構。"
+    ]
+   ],
+   "sources": [
+    [
+     "ENIC-NARIC Belgium",
+     "https://www.enic-naric.net/page-Belgium"
+    ]
+   ]
+  },
+  {
+   "id": "saw",
+   "code": "SaW",
+   "title": "打工額度",
+   "region": "全比",
+   "badge": "官方",
+   "url": "https://www.studentatwork.be/",
+   "intro": "Student at Work：查學生工作額度剩餘時數。",
+   "subject": "tools",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "650 小時",
+    "官方查詢"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "用法",
+     "用電子身份登入查本年度學生合約剩餘時數。"
+    ]
+   ],
+   "sources": [
+    [
+     "Student at Work",
+     "https://www.studentatwork.be/"
+    ]
+   ]
+  }
+ ],
+ "guide": [
+  {
+   "id": "budget",
+   "tab": "fund",
+   "title": "費用預算",
+   "desc": "<table><thead><tr><th>項目</th><th>2026-27 金額</th></tr></thead><tbody><tr><td>KU Leuven 非歐盟標準碩士</td><td>約 9,493.90 歐元／60 學分</td></tr><tr><td>法語區大學（非歐盟、非豁免）</td><td>1,194＋4,175＝5,369 歐元／年</td></tr><tr><td>LUCA 藝術學院非歐盟</td><td>9,823.92 歐元／60 學分</td></tr><tr><td>資金證明</td><td>每月 1,062 歐元（學費另計）</td></tr></tbody></table><p>核對：2026-11-30；荷語區各校按學院收費，以學校公佈為準。</p>"
+  },
+  {
+   "id": "timeline",
+   "tab": "apply",
+   "title": "申請時程",
+   "desc": "<ol><li>入學前一年秋冬：選校、準備英語或法語成績。</li><li>按項目截止網上申請，取得錄取。</li><li>開凍結帳戶或備擔保，辦體檢及無犯罪證明。</li><li>向比利時駐港總領事館遞 D 簽，最好七月底前。</li><li>抵比後盡快到市政廳登記，領 A 卡。</li></ol>"
+  },
+  {
+   "id": "path",
+   "tab": "apply",
+   "title": "留下路線",
+   "desc": "<p>讀公立高校碩士 → 畢業前申請 12 個月求職年（期間可工作）→ 找到工作轉工作居留。</p>"
+  },
+  {
+   "id": "otc",
+   "tab": "service",
+   "title": "OTC 服務",
+   "desc": "<p>OTC 提供比利時選校、申請材料及簽證陪跑。</p><p><a href=\"/zh/services/visa-application-support/\">簽證陪跑</a> · <a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a></p>"
+  }
+ ]
+}

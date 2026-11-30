@@ -165,6 +165,7 @@ require('./scripts/render-japan-care-study.cjs');
 require('./scripts/render-uk-seasonal-worker.cjs');
 require('./scripts/render-spain-study.cjs');
 require('./scripts/render-germany-music.cjs');
+require('./scripts/render-belgium-study.cjs');
 require('./scripts/render-korea-transfer-service.cjs');
 
 require('./scripts/render-australia-dama-cleaner.cjs');
