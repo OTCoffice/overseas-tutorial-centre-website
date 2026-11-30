@@ -9,12 +9,14 @@ const groups=[
       ["學科選擇","/zh/subject-planning/","商科、文理工科、醫學、法律、藝術與設計等專業。"],
       ["平價留學","/zh/services/affordable-study-abroad/","低學費課程、政府獎學金、研究資助與帶薪培訓。"],
       ["芬蘭留學","/zh/study-in-finland/","2027 本科與碩士申請、學費獎學金、語言學分及畢業居留條件。"],
+      ["紐國留學","/zh/services/new-zealand-study/","中學、8 所大學、護理社工升學、語言短期項目與學生簽證。"],
       ["大馬留學","/zh/services/malaysia-study/","TAR UMT、UM、UTM、USM 課程比較、申請路徑與完整預算。"],
       ["公費留學","/zh/government-scholarships/","按目的地、學位與中國大陸、香港、台灣申請渠道查找。"],
       ["收費標準","/zh/application-fees/","同等服務參考價六折；免費代辦項目與第三方費用說明。"],
     ]],
     ["school-admissions","中小學",[
       ["私校聯盟","/zh/private-school-alliance/","學校、入學年齡、課程及住宿。"],
+      ["紐國中學","/zh/services/new-zealand-schools/","62 所收國際生的公立、教會整合及私立中學目錄。"],
       ["公校聯盟","/zh/public-school-alliance/","八國公立教育；國際招生、選科、費用、收費諮詢與申請。"],
     ]],
     ["university-admissions","本科轉學",[

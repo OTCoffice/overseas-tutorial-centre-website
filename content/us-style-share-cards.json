@@ -1083,5 +1083,19 @@
   "head": "澳洲打工度假",
   "en": "Australia Working Holiday",
   "items": ["462／417 首簽", "二三簽新規", "指定工作與稅務"]
+  },
+  {
+  "route": "/zh/services/new-zealand-study/",
+  "slug": "new-zealand-study",
+  "head": "紐西蘭留學",
+  "en": "New Zealand Study",
+  "items": ["中學與大學", "專業升學", "簽證與費用"]
+  },
+  {
+  "route": "/zh/services/new-zealand-schools/",
+  "slug": "new-zealand-schools",
+  "head": "紐西蘭中學",
+  "en": "New Zealand Schools",
+  "items": ["公立中學", "教會整合學校", "私立學校"]
   }
 ]

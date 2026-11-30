@@ -1,0 +1,523 @@
+{
+  "slug": "new-zealand-study",
+  "name": "紐西蘭留學",
+  "sub": "留學總覽｜中學・大學・專業升學・語言與短期項目",
+  "summary": "紐西蘭留學總覽：中學（公立、教會整合、私立）、8 所公立大學、護理與社工等專業升學、語言學校與短期項目，以及學生簽證、費用和畢業工簽。",
+  "audience": "考慮到紐西蘭讀中學、本科、碩士或短期課程的學生及家長。",
+  "items": [
+    [
+      "院校目錄",
+      "中學與 8 所大學。"
+    ],
+    [
+      "專業升學",
+      "護理、社工、碩士比較。"
+    ],
+    [
+      "短期項目",
+      "語言、暑校、義工、打工度假。"
+    ],
+    [
+      "簽證費用",
+      "學簽、工簽與預算。"
+    ]
+  ],
+  "materials": "目前學歷與成績、英語成績、想讀專業或年級、預算、計劃入學時間。",
+  "english": "STUDY IN NEW ZEALAND",
+  "line": "Schools · Universities · Pathways",
+  "related": "/zh/services/new-zealand-schools/",
+  "relatedName": "紐國中學",
+  "relatedLinks": [
+    [
+      "/zh/universities/new-zealand/",
+      "紐西蘭大學"
+    ],
+    [
+      "/zh/services/visa-application-support/",
+      "簽證申請"
+    ]
+  ],
+  "path": "/zh/services/new-zealand-study/",
+  "titleZh": "紐西蘭留學｜中學、大學、專業升學與學生簽證｜海外督導 OTC",
+  "shareImageZh": "/assets/social/new-zealand-study-share-20261130.png",
+  "socialImageVersion": "v=20261130-us-style",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "updated": "2026-11-30",
+  "socialImageSource": "share-only",
+  "intro": "紐西蘭留學可以從中學讀起，也可以直接讀本科、碩士或短期課程。本頁按階段整理：中學分公立、教會整合和私立三類（完整學校目錄另頁）；大學共 8 所公立大學；另有護理、社工等專業升學，以及語言學校、暑校、義工和打工度假。點頁籤篩選，或搜尋城市、專業。核對日期 2026-11-30。",
+  "cards": [
+    [
+      "中學",
+      "公立中學",
+      "State",
+      "<p>收國際生的公立中學 34 所，學費較低，以 NCEA 為主，部分有劍橋或 IB。</p>",
+      {
+        "chips": [
+          "NCEA",
+          "學費較低"
+        ],
+        "secondary": {
+          "label": "學校目錄",
+          "href": "/zh/services/new-zealand-schools/#topic-0"
+        },
+        "id": "topic-0"
+      }
+    ],
+    [
+      "中學",
+      "教會學校",
+      "State-Integrated",
+      "<p>州立整合學校多為天主教、聖公會或長老會辦，用國家課程，校規較嚴，不少設寄宿。</p>",
+      {
+        "chips": [
+          "教會",
+          "寄宿"
+        ],
+        "secondary": {
+          "label": "學校目錄",
+          "href": "/zh/services/new-zealand-schools/#topic-1"
+        }
+      }
+    ],
+    [
+      "中學",
+      "私立學校",
+      "Independent",
+      "<p>私立學校小班、寄宿設施完善，多開 IB 或劍橋，全年費用可達 NZ$75,000 以上。</p>",
+      {
+        "chips": [
+          "IB",
+          "劍橋",
+          "寄宿"
+        ],
+        "secondary": {
+          "label": "學校目錄",
+          "href": "/zh/services/new-zealand-schools/#topic-2"
+        }
+      }
+    ],
+    [
+      "中學",
+      "公校申請",
+      "Offer of Place",
+      "<p>公立中學國際部申請流程：申請表、成績單、面試，錄取繳費後發 Offer of Place 辦簽證。</p>",
+      {
+        "chips": [
+          "公校",
+          "流程"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/public-school-alliance/new-zealand/"
+        }
+      }
+    ],
+    [
+      "中學",
+      "學制對照",
+      "Year 9–13",
+      "<p>Year 9 約對應國內初二讀完，Year 11 起讀 NCEA 學分；按年齡與英語定年級。</p>",
+      {
+        "chips": [
+          "學制"
+        ],
+        "secondary": {
+          "label": "查看詳情",
+          "href": "/zh/services/new-zealand-schools/#topic-3"
+        }
+      }
+    ],
+    [
+      "大學",
+      "奧克蘭大學",
+      "奧克蘭",
+      "<p>University of Auckland。紐西蘭排名最高的綜合大學，商科、工程、法律、醫學。</p>",
+      {
+        "chips": [
+          "綜合",
+          "研究型"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.auckland.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/university-of-auckland/"
+        },
+        "id": "topic-1"
+      }
+    ],
+    [
+      "大學",
+      "AUT",
+      "奧克蘭",
+      "<p>Auckland University of Technology。應用型大學，傳媒、商科、健康科學、電腦。</p>",
+      {
+        "chips": [
+          "應用型"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.aut.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/auckland-university-of-technology/"
+        }
+      }
+    ],
+    [
+      "大學",
+      "懷卡托",
+      "漢密爾頓",
+      "<p>University of Waikato。管理學院、電腦科學與教育較強，另有陶朗加校區。</p>",
+      {
+        "chips": [
+          "管理",
+          "電腦"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.waikato.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/university-of-waikato/"
+        }
+      }
+    ],
+    [
+      "大學",
+      "梅西大學",
+      "多校區",
+      "<p>Massey University。多校區，農業、航空、設計、獸醫，遙距課程多。</p>",
+      {
+        "chips": [
+          "航空",
+          "設計"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.massey.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/massey-university/"
+        }
+      }
+    ],
+    [
+      "大學",
+      "惠靈頓",
+      "威靈頓",
+      "<p>Victoria University of Wellington。首都大學，法律、公共政策、國際關係、建築。</p>",
+      {
+        "chips": [
+          "法律",
+          "政策"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.wgtn.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/victoria-university-of-wellington/"
+        }
+      }
+    ],
+    [
+      "大學",
+      "坎特伯雷",
+      "基督城",
+      "<p>University of Canterbury。工程、理科與教育較強，校園大。</p>",
+      {
+        "chips": [
+          "工程",
+          "理科"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canterbury.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/university-of-canterbury/"
+        }
+      }
+    ],
+    [
+      "大學",
+      "林肯大學",
+      "基督城",
+      "<p>Lincoln University。農業、環境、土地管理及農商。</p>",
+      {
+        "chips": [
+          "農業",
+          "環境"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.lincoln.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/lincoln-university/"
+        }
+      }
+    ],
+    [
+      "大學",
+      "奧塔哥",
+      "但尼丁",
+      "<p>University of Otago。最古老大學，醫學、牙醫、藥劑及健康科學，學生城氛圍濃。</p>",
+      {
+        "chips": [
+          "醫學",
+          "健康"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.otago.ac.nz"
+        },
+        "secondary": {
+          "label": "OTC介紹",
+          "href": "/zh/universities/new-zealand/university-of-otago/"
+        }
+      }
+    ],
+    [
+      "大學",
+      "大學總覽",
+      "八所大學",
+      "<p>紐西蘭共 8 所公立大學，學位受國際認可；本科 3 年、授課碩士 1–2 年。</p>",
+      {
+        "chips": [
+          "8 所"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/universities/new-zealand/"
+        }
+      }
+    ],
+    [
+      "專業升學",
+      "護理註冊",
+      "護理",
+      "<p>紐西蘭護理學位、海外護士註冊及就業路徑。</p>",
+      {
+        "chips": [
+          "護理",
+          "註冊"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/nursing/new-zealand/"
+        },
+        "id": "topic-2"
+      }
+    ],
+    [
+      "專業升學",
+      "社工課程",
+      "社工",
+      "<p>社工學位及碩士課程、註冊要求與就業。</p>",
+      {
+        "chips": [
+          "社工"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/subject-planning/social-work/new-zealand/courses/"
+        }
+      }
+    ],
+    [
+      "專業升學",
+      "碩士比較",
+      "碩士",
+      "<p>加拿大、紐西蘭、愛爾蘭授課碩士的學費、時長與畢業簽證比較。</p>",
+      {
+        "chips": [
+          "碩士",
+          "比較"
+        ],
+        "secondary": {
+          "label": "查看文章",
+          "href": "/zh/insights/canada-nz-ireland-masters-comparison/"
+        }
+      }
+    ],
+    [
+      "語言短期",
+      "語言學校",
+      "語言",
+      "<p>紐西蘭英語學校，短期英語、雅思備考及大學預備課程。</p>",
+      {
+        "chips": [
+          "英語",
+          "雅思"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/language-school-alliance/new-zealand/"
+        },
+        "id": "topic-3"
+      }
+    ],
+    [
+      "語言短期",
+      "暑期課程",
+      "短期",
+      "<p>紐西蘭寒暑假遊學及短期插班課程。</p>",
+      {
+        "chips": [
+          "寒暑假"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/summer-school-alliance/new-zealand/"
+        }
+      }
+    ],
+    [
+      "語言短期",
+      "義工項目",
+      "義工",
+      "<p>紐西蘭義工項目，保育、社區服務。</p>",
+      {
+        "chips": [
+          "義工"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/volunteer-alliance/new-zealand/"
+        }
+      }
+    ],
+    [
+      "語言短期",
+      "打工度假",
+      "工作假期",
+      "<p>紐西蘭工作假期簽證及短期工作安排。</p>",
+      {
+        "chips": [
+          "工作假期"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/work-travel-alliance/new-zealand/"
+        }
+      }
+    ],
+    [
+      "簽證費用",
+      "學生簽證",
+      "簽證",
+      "<p>Fee Paying Student Visa：憑錄取信、學費、資金及住宿證明申請；學校錄取與簽證審批分開。</p>",
+      {
+        "chips": [
+          "學簽"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+        },
+        "id": "topic-4"
+      }
+    ],
+    [
+      "簽證費用",
+      "畢業工簽",
+      "工簽",
+      "<p>畢業後工作簽證規定（2026 年 11 月更新）。</p>",
+      {
+        "chips": [
+          "工簽"
+        ],
+        "secondary": {
+          "label": "查看文章",
+          "href": "/zh/insights/nz-graduate-work-visa-november-2026/"
+        }
+      }
+    ],
+    [
+      "簽證費用",
+      "費用參考",
+      "費用",
+      "<p>公立中學學費約 NZ$14,000 起、私立約 NZ$25,000 起；大學學費按專業差異大，另計住宿與生活費。</p>",
+      {
+        "chips": [
+          "學費",
+          "生活費"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studywithnewzealand.govt.nz/en/plan-your-studies/cost-of-living"
+        }
+      }
+    ],
+    [
+      "簽證費用",
+      "技術移民",
+      "移民",
+      "<p>留學後工作與居留路徑。</p>",
+      {
+        "chips": [
+          "居留"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/immigration-alliance/new-zealand/"
+        }
+      }
+    ],
+    [
+      "簽證費用",
+      "簽證協助",
+      "服務",
+      "<p>OTC 協助整理學生簽證、陪讀及工作簽證材料。</p>",
+      {
+        "chips": [
+          "簽證"
+        ],
+        "secondary": {
+          "label": "查看頁面",
+          "href": "/zh/services/visa-application-support/"
+        }
+      }
+    ],
+    [
+      "常見問題",
+      "先讀中學",
+      "問答",
+      "<p>想在紐西蘭讀大學，可從 Year 11–13 讀起，以 NCEA 成績直接申請大學。</p>",
+      {
+        "chips": [],
+        "id": "topic-5"
+      }
+    ],
+    [
+      "常見問題",
+      "要考雅思",
+      "問答",
+      "<p>中學多數不設雅思；大學本科一般要求雅思 6.0 或同等成績，按課程而定。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "常見問題",
+      "邊城市好",
+      "問答",
+      "<p>奧克蘭學校多、生活費高；威靈頓、基督城、但尼丁生活費較低，英語環境更強。</p>",
+      {
+        "chips": []
+      }
+    ]
+  ],
+  "summaryZh": "紐西蘭留學總覽：中學（公立、教會整合、私立）、8 所公立大學、護理與社工等專業升學、語言學校與短期項目，以及學生簽證、費用和畢業工簽。"
+}
