@@ -53,7 +53,8 @@ const groups=[
       ["法國高商","/zh/services/france-business-schools/","IÉSEG、NEOMA、emlyon、EDHEC、SKEMA；選校、GMAT 與申請規劃。"],
       ["設計申請","/zh/services/design-application-coaching/","選校、作品集、語言與文件的申請計畫。"],
       ["動畫作品","/zh/services/animation-portfolio-support/","動畫升學初評、作品規劃、導師匹配與面談準備。"],
-      ["德國雙元","/zh/services/germany-ausbildung/","職業培訓、德語、申請材料及中介合約查核。"]
+      ["德國雙元","/zh/services/germany-ausbildung/","職業培訓、德語、申請材料及中介合約查核。"],
+      ["哥廷雙元","/zh/services/germany-dual-goettingen/","哥廷根一帶 2027 年職業培訓與雙元本科名額、津貼及簽證要求。"]
     ]],
     ["application-documents","申請文書",[
       ["個人陳述","/zh/services/personal-statement-support/","素材整理、初稿回饋、結構與英文表達。"],
