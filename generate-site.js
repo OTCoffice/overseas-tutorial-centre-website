@@ -170,5 +170,6 @@ require('./scripts/render-belgium-study.cjs');
 require('./scripts/render-australia-working-holiday.cjs');
 require('./scripts/render-korea-transfer-service.cjs');
 require('./scripts/render-diploma-to-degree-abroad.cjs');
+require('./scripts/render-hong-kong-taught-masters.cjs');
 
 require('./scripts/render-australia-dama-cleaner.cjs');

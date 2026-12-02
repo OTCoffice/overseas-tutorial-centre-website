@@ -1,0 +1,987 @@
+{
+ "slug": "hong-kong-taught-masters",
+ "path": "/zh/services/hong-kong-taught-masters/",
+ "titleZh": "港碩申請｜港大、中大、科大、理大、城大授課碩士截止日、面試與 IANG｜海外督導 OTC",
+ "summaryZh": "香港授課碩士申請：港大、中大、科大、理大、城大、浸大、都大 2027 入學開放與截止日、報名費、面試通知規則（入圍才面試）、IANG 畢業留港 24 個月，以及 OTC 申請服務範圍。",
+ "shareImageZh": "/assets/social/hong-kong-taught-masters-share-20261202.png",
+ "socialImageVersion": "v=20261202-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "港碩申請",
+ "name": "港碩申請",
+ "updated": "2026-12-02",
+ "programmes": [
+  {
+   "id": "hku-general",
+   "subject": "hku",
+   "region": "香港 · 薄扶林",
+   "badge": "總覽",
+   "code": "香港大學",
+   "title": "授課碩士總覽",
+   "chips": [
+    "10–11 月開放",
+    "網上申請",
+    "逐項目截止"
+   ],
+   "intro": "多數授課碩士每年 10–11 月起開放申請；能點「Full Time / Part Time」申請鍵才代表已開放。非本地生指持學生簽證或 IANG 者。",
+   "facts": [
+    [
+     "開放",
+     "一般 10–11 月起"
+    ],
+    [
+     "申請",
+     "TPg 網上申請系統，逐項目遞交"
+    ],
+    [
+     "截止",
+     "各學院自定，常分主輪與補錄輪"
+    ]
+   ],
+   "url": "https://admissions.hku.hk/tpg/faq",
+   "details": [
+    [
+     "開放時間",
+     "港大說明多數授課碩士的申請資料通常每年 10、11 月起公佈；申請鍵按不了即未開放。"
+    ],
+    [
+     "非本地生",
+     "持學生簽證／進入許可，或 IANG 簽證者屬非本地生，其餘為本地生。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKU TPg FAQ",
+     "https://admissions.hku.hk/tpg/faq"
+    ]
+   ]
+  },
+  {
+   "id": "hku-engg",
+   "subject": "hku",
+   "region": "香港 · 港大工程",
+   "badge": "截止日",
+   "code": "港大工程學院",
+   "title": "理學碩士",
+   "chips": [
+    "主輪 2027-01-04",
+    "補錄 2027-04-09",
+    "中午 12 時"
+   ],
+   "intro": "工程學院 MSc 2027-28 入學：主輪 2027 年 1 月 4 日、補錄輪 4 月 9 日（香港時間中午 12 時）。",
+   "facts": [
+    [
+     "主輪",
+     "2027-01-04 12:00 HKT"
+    ],
+    [
+     "補錄",
+     "2027-04-09 12:00 HKT"
+    ],
+    [
+     "提示",
+     "補錄輪名額視主輪剩餘"
+    ]
+   ],
+   "url": "https://mscadmissions.engg.hku.hk/?p=379",
+   "details": [
+    [
+     "截止日",
+     "工程學院 2027-28 入學 MSc：主輪 2027 年 1 月 4 日中午、補錄輪 2027 年 4 月 9 日中午（香港時間）。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKU Engineering MSc Admissions",
+     "https://mscadmissions.engg.hku.hk/?p=379"
+    ]
+   ]
+  },
+  {
+   "id": "hku-cds",
+   "subject": "hku",
+   "region": "香港 · 港大計算與數據",
+   "badge": "報名費",
+   "code": "港大計算與數據科學",
+   "title": "授課碩士",
+   "chips": [
+    "報名費 HK$600",
+    "信用卡",
+    "不退"
+   ],
+   "intro": "計算與數據科學學院授課碩士經網上系統申請，報名費 HK$600，信用卡付款，不設退款。",
+   "facts": [
+    [
+     "報名",
+     "HK$600（不退）"
+    ],
+    [
+     "付款",
+     "信用卡網上支付"
+    ],
+    [
+     "材料",
+     "另於學院 TPg 系統上載"
+    ]
+   ],
+   "url": "https://mscftda.cds.hku.hk/Admission/Application",
+   "details": [
+    [
+     "申請步驟",
+     "先在港大授課碩士網上申請系統建立帳戶並填表，再到學院 TPg 系統上載文件。"
+    ],
+    [
+     "報名費",
+     "HK$600，不退，信用卡網上支付。學院聲明不授權任何中介招生或錄取。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKU CDS: Application Procedures",
+     "https://mscftda.cds.hku.hk/Admission/Application"
+    ]
+   ]
+  },
+  {
+   "id": "hku-business",
+   "subject": "hku",
+   "region": "香港 · 港大商學院",
+   "badge": "報名費",
+   "code": "港大商學院",
+   "title": "碩士課程",
+   "chips": [
+    "2027 已開放",
+    "分輪申請",
+    "HK$780"
+   ],
+   "intro": "港大商學院 2027 入學碩士已按輪次開放申請，每份申請報名費 HK$780。",
+   "facts": [
+    [
+     "狀態",
+     "2027 入學已開放"
+    ],
+    [
+     "報名",
+     "每份 HK$780"
+    ],
+    [
+     "截止",
+     "按輪次，見項目頁"
+    ]
+   ],
+   "url": "https://masters.hkubs.hku.hk/?p=13926",
+   "details": [
+    [
+     "申請",
+     "經授課碩士網上申請系統遞交；2027 入學各輪已開放，每份申請須付 HK$780。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKU Business School Masters: How to Apply",
+     "https://masters.hkubs.hku.hk/?p=13926"
+    ]
+   ]
+  },
+  {
+   "id": "cuhk-general",
+   "subject": "cuhk",
+   "region": "香港 · 沙田",
+   "badge": "總覽",
+   "code": "香港中文大學",
+   "title": "研究院申請",
+   "chips": [
+    "2026-09-01 開放",
+    "逐項目截止",
+    "可能提早截止"
+   ],
+   "intro": "中大研究院 2027-28 入學 2026 年 9 月 1 日開放；各課程截止日不同，主輪後名額滿可不再考慮。",
+   "facts": [
+    [
+     "開放",
+     "2026-09-01（香港時間）"
+    ],
+    [
+     "截止",
+     "逐項目，見研究院截止表"
+    ],
+    [
+     "提示",
+     "後期輪次名額少、競爭大"
+    ]
+   ],
+   "url": "https://www.gs.cuhk.edu.hk/admissions/application-deadline",
+   "details": [
+    [
+     "開放日期",
+     "研究院列 2027-28 申請開始日為 2026 年 9 月 1 日（法律學院 PCLL 除外）。"
+    ],
+    [
+     "截止規則",
+     "部分課程寫明主輪後若名額已滿，之後收到的申請未必處理。"
+    ]
+   ],
+   "sources": [
+    [
+     "CUHK Graduate School: Application Deadline",
+     "https://www.gs.cuhk.edu.hk/admissions/application-deadline"
+    ]
+   ]
+  },
+  {
+   "id": "cuhk-chinese",
+   "subject": "cuhk",
+   "region": "香港 · 中大文學院",
+   "badge": "截止日",
+   "code": "中大",
+   "title": "中國語言及文學文學碩士",
+   "chips": [
+    "4 輪",
+    "首輪 11-15",
+    "末輪 2-28"
+   ],
+   "intro": "中國語言及文學文學碩士分四輪：2026-11-15、12-15、2027-01-31、02-28。",
+   "facts": [
+    [
+     "前輪",
+     "2026-11-15、2026-12-15"
+    ],
+    [
+     "後輪",
+     "2027-01-31、2027-02-28"
+    ],
+    [
+     "提示",
+     "越早申請名額越多"
+    ]
+   ],
+   "url": "https://www.gs.cuhk.edu.hk/admissions/application-deadline",
+   "details": [
+    [
+     "輪次",
+     "MA in Chinese Language and Literature 2027-28：第一輪 2026 年 11 月 15 日，第二輪 12 月 15 日，第三輪 2027 年 1 月 31 日，第四輪 2 月 28 日。"
+    ]
+   ],
+   "sources": [
+    [
+     "CUHK Graduate School: Application Deadline",
+     "https://www.gs.cuhk.edu.hk/admissions/application-deadline"
+    ]
+   ]
+  },
+  {
+   "id": "cuhk-masp",
+   "subject": "cuhk",
+   "region": "香港 · 中大社工",
+   "badge": "截止日",
+   "code": "中大社會工作學系",
+   "title": "社會工作文學碩士",
+   "chips": [
+    "3 輪",
+    "輪末統一審",
+    "後輪更難"
+   ],
+   "intro": "社工系 2027-28 分三輪（2026-10-20、12-07、2027-03-22），每輪截止後才審，後面輪次名額越來越少。",
+   "facts": [
+    [
+     "首輪",
+     "2026-10-20"
+    ],
+    [
+     "次輪",
+     "2026-12-07"
+    ],
+    [
+     "三輪",
+     "2027-03-22"
+    ]
+   ],
+   "url": "https://web.swk.cuhk.edu.hk/en-gb/admission/taught-postgraduate-programmes/programme-information/programme-information-masp/application-period",
+   "details": [
+    [
+     "審核方式",
+     "申請要到每輪結束才審；後面輪次名額越來越少，競爭更大，只在仍有名額時發錄取。"
+    ]
+   ],
+   "sources": [
+    [
+     "CUHK Social Work: Application Period",
+     "https://web.swk.cuhk.edu.hk/en-gb/admission/taught-postgraduate-programmes/programme-information/programme-information-masp/application-period"
+    ]
+   ]
+  },
+  {
+   "id": "hkust-general",
+   "subject": "hkust",
+   "region": "香港 · 清水灣",
+   "badge": "總覽",
+   "code": "香港科技大學",
+   "title": "研究生招生",
+   "chips": [
+    "2026-09-01 開放",
+    "滾動錄取",
+    "2027-08 註冊"
+   ],
+   "intro": "科大 2027-28 秋季入學 2026 年 9 月 1 日開放，2026 年 9 月至 2027 年 8 月按各項目時間表滾動發錄取。",
+   "facts": [
+    [
+     "開放",
+     "2026-09-01"
+    ],
+    [
+     "錄取",
+     "滾動，按項目時間表"
+    ],
+    [
+     "學費",
+     "各項目不同"
+    ]
+   ],
+   "url": "https://ebookshelf.hkust.edu.hk/flippingbook/G23842_AdmissionFlyer/",
+   "details": [
+    [
+     "時間表",
+     "2027-28 秋季：2026 年 9 月 1 日開放申請；2026 年 12 月起各項目陸續截止；錄取由 2026 年 9 月至 2027 年 8 月滾動發出；2027 年 8 月中註冊。"
+    ],
+    [
+     "學費",
+     "授課碩士學費按項目而定，見 fytgs.hkust.edu.hk/programs。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKUST PG Admission Flyer 2027-28",
+     "https://ebookshelf.hkust.edu.hk/flippingbook/G23842_AdmissionFlyer/"
+    ]
+   ]
+  },
+  {
+   "id": "hkust-ism",
+   "subject": "hkust",
+   "region": "香港 · 科大商學院",
+   "badge": "面試",
+   "code": "科大",
+   "title": "資訊系統管理理學碩士",
+   "chips": [
+    "分 4 期",
+    "截止後約 1 個月通知面試",
+    "HK$800"
+   ],
+   "intro": "資訊系統管理 MSc 按期滾動招生，每期截止後約一個月發面試通知；報名費 HK$800，須兩封學術推薦信。",
+   "facts": [
+    [
+     "面試",
+     "每期截止後約 1 個月"
+    ],
+    [
+     "報名",
+     "HK$800"
+    ],
+    [
+     "推薦",
+     "2 封學術推薦"
+    ]
+   ],
+   "url": "https://mscism.hkust.edu.hk/admissions/application-schedule-procedures",
+   "details": [
+    [
+     "時間表",
+     "2026/27 入學分四期截止，每期列出對應面試通知日期，約為截止後一個月；2027/28 時間表以項目頁為準。"
+    ],
+    [
+     "材料",
+     "網上申請、報名費 HK$800、兩封學術推薦信等。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKUST MSc ISM: Application Schedule",
+     "https://mscism.hkust.edu.hk/admissions/application-schedule-procedures"
+    ]
+   ]
+  },
+  {
+   "id": "hkust-priority",
+   "subject": "hkust",
+   "region": "香港 · 科大商學院",
+   "badge": "優先輪",
+   "code": "科大商學院",
+   "title": "MSc 優先輪",
+   "chips": [
+    "2026-07-02 至 08-15",
+    "提早審",
+    "已截止"
+   ],
+   "intro": "商學院全日制 MSc 2027/28 設優先輪，2026 年 7 月 2 日至 8 月 15 日申請，會在常規申請 9 月 1 日開始前審核。現已截止，可走常規輪。",
+   "facts": [
+    [
+     "優先",
+     "2026-07-02 至 2026-08-15（已截止）"
+    ],
+    [
+     "常規",
+     "2026-09-01 起"
+    ],
+    [
+     "截止",
+     "見各項目頁"
+    ]
+   ],
+   "url": "https://msac.hkust.edu.hk/whats-new/news/288",
+   "details": [
+    [
+     "優先輪",
+     "科大商學院為 2027/28 全日制 MSc 開設優先輪，2026 年 7 月 2 日至 8 月 15 日接受申請，在常規招生前先審核。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKUST MSc Priority Round",
+     "https://msac.hkust.edu.hk/whats-new/news/288"
+    ]
+   ]
+  },
+  {
+   "id": "polyu-general",
+   "subject": "polyu",
+   "region": "香港 · 紅磡",
+   "badge": "總覽",
+   "code": "香港理工大學",
+   "title": "授課碩士總覽",
+   "chips": [
+    "2026-07-02 開放",
+    "可報多個",
+    "HK$600"
+   ],
+   "intro": "理大 2027 年 9 月入學 2026 年 7 月 2 日起接受申請，經 eAdmission 遞交；可同時報多個課程，報名費一般 HK$600（MBA HK$800）。",
+   "facts": [
+    [
+     "開放",
+     "2026-07-02"
+    ],
+    [
+     "報名",
+     "HK$600；MBA HK$800"
+    ],
+    [
+     "多報",
+     "同一帳戶可報多個課程"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg",
+   "details": [
+    [
+     "申請期",
+     "2027 年 9 月入學由 2026 年 7 月 2 日起接受申請，部分課程另設 1 月入學。"
+    ],
+    [
+     "報名費",
+     "2027/28 授課碩士報名費 HK$600，MBA HK$800，商學院博士 HK$1,200，不退。"
+    ]
+   ],
+   "sources": [
+    [
+     "PolyU TPg FAQ",
+     "https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg"
+    ]
+   ]
+  },
+  {
+   "id": "polyu-interview",
+   "subject": "polyu",
+   "region": "香港 · 理大",
+   "badge": "面試",
+   "code": "理大",
+   "title": "面試與筆試",
+   "chips": [
+    "只限獲選者",
+    "按材料篩選",
+    "非人人面試"
+   ],
+   "intro": "理大按申請材料（成績、專業資格、工作經驗）審核；所有申請人須符合基本入學及英語要求，部分課程再要求面試或筆試。",
+   "facts": [
+    [
+     "審核",
+     "按申請材料"
+    ],
+    [
+     "面試",
+     "部分課程，獲選者才收通知"
+    ],
+    [
+     "英語",
+     "須達基本英語要求"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/admission-requirements-tpg",
+   "details": [
+    [
+     "審核方式",
+     "申請按所提交的學業成績、專業資格及工作經驗等審核；申請人可能須出席面試及／或筆試。"
+    ],
+    [
+     "英語",
+     "雅思、托福須一次考出且兩年內有效；IELTS Online、托福家考等不接受。"
+    ]
+   ],
+   "sources": [
+    [
+     "PolyU TPg Admission Requirements",
+     "https://www.polyu.edu.hk/study/pg/taught-postgraduate/admission-requirements-tpg"
+    ]
+   ]
+  },
+  {
+   "id": "polyu-msw",
+   "subject": "polyu",
+   "region": "香港 · 理大應用社會科學",
+   "badge": "面試",
+   "code": "理大",
+   "title": "社會工作碩士",
+   "chips": [
+    "入圍才面試",
+    "兩段面試期",
+    "早申請"
+   ],
+   "intro": "社會工作碩士只邀入圍申請人面試，2026/27 入學面試期為 2025 年 12 月 2–4 日或 2026 年 4 月 21–22 日。",
+   "facts": [
+    [
+     "面試",
+     "入圍者，兩段面試期之一"
+    ],
+    [
+     "名額",
+     "額滿後合資格者列候補"
+    ],
+    [
+     "建議",
+     "盡早申請"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-social-work/admissions/",
+   "details": [
+    [
+     "面試",
+     "入圍申請人獲邀在兩段時間之一面試：2025 年 12 月 2–4 日或 2026 年 4 月 21–22 日（2026/27 入學）。"
+    ],
+    [
+     "候補",
+     "所有名額填滿後，餘下合資格申請人列入候補名單。"
+    ]
+   ],
+   "sources": [
+    [
+     "PolyU MSW Admissions",
+     "https://www.polyu.edu.hk/apss/study/taught-postgraduate-programmes/master-of-social-work/admissions/"
+    ],
+    [
+     "PolyU MSW Scholarships",
+     "https://www.polyu.edu.hk/apss/Study/Taught-Postgraduate-Programmes/Master-of-Social-Work/Scholarships"
+    ]
+   ]
+  },
+  {
+   "id": "polyu-marketing",
+   "subject": "polyu",
+   "region": "香港 · 理大管理及市場學系",
+   "badge": "面試",
+   "code": "理大",
+   "title": "市場管理理學碩士",
+   "chips": [
+    "入圍者",
+    "或獲邀面試",
+    "見 Study@PolyU"
+   ],
+   "intro": "市場管理 MSc 入圍申請人可能獲邀面試；申請手續和費用以 Study@PolyU 為準。",
+   "facts": [
+    [
+     "面試",
+     "入圍者可能獲邀"
+    ],
+    [
+     "申請",
+     "經 Study@PolyU"
+    ],
+    [
+     "英語",
+     "按理大授課碩士要求"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/mm/study/backup/taught-postgraduate-programmes/master-of-science-in-marketing-management/admissions/",
+   "details": [
+    [
+     "面試",
+     "課程頁寫明入圍申請人可能獲邀出席入學面試。"
+    ]
+   ],
+   "sources": [
+    [
+     "PolyU MSc Marketing Management Admissions",
+     "https://www.polyu.edu.hk/mm/study/backup/taught-postgraduate-programmes/master-of-science-in-marketing-management/admissions/"
+    ]
+   ]
+  },
+  {
+   "id": "cityu-general",
+   "subject": "cityu",
+   "region": "香港 · 九龍塘",
+   "badge": "總覽",
+   "code": "香港城市大學",
+   "title": "授課碩士總覽",
+   "chips": [
+    "2026-09-15 開放",
+    "逐項目截止",
+    "HK$500"
+   ],
+   "intro": "城大 2027/28 授課碩士 2026 年 9 月 15 日開放，截止日逐項目而定；網上報名費每個課程 HK$500（EMBA HK$800）。",
+   "facts": [
+    [
+     "開放",
+     "2026-09-15"
+    ],
+    [
+     "報名",
+     "每個課程 HK$500"
+    ],
+    [
+     "截止",
+     "見項目頁"
+    ]
+   ],
+   "url": "https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/faq",
+   "details": [
+    [
+     "申請期",
+     "2027/28 入學由 2026 年 9 月 15 日開始申請，截止日按課程。"
+    ],
+    [
+     "報名費",
+     "授課碩士網上報名費每個課程 HK$500，EMBA HK$800，不退不轉。"
+    ]
+   ],
+   "sources": [
+    [
+     "CityU TPg FAQ",
+     "https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/faq"
+    ],
+    [
+     "CityU Notes for Applicants",
+     "https://cityu.edu.hk/pg/node/293"
+    ]
+   ]
+  },
+  {
+   "id": "cityu-cs",
+   "subject": "cityu",
+   "region": "香港 · 城大計算學院",
+   "badge": "截止日",
+   "code": "城大",
+   "title": "計算機科學理學碩士",
+   "chips": [
+    "收 250 人",
+    "截止 2027-05-31",
+    "多為晚上上課"
+   ],
+   "intro": "計算機科學 MSc（P53）2027 入學申請至 2027 年 5 月 31 日，指示收生 250 人，課堂多在平日晚上。",
+   "facts": [
+    [
+     "截止",
+     "2027-05-31"
+    ],
+    [
+     "收生",
+     "指示 250 人"
+    ],
+    [
+     "上課",
+     "多為平日晚上"
+    ]
+   ],
+   "url": "https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53",
+   "details": [
+    [
+     "項目資料",
+     "P53 MSc Computer Science：2027 入學，申請期 2026 年 9 月 15 日至 2027 年 5 月 31 日，指示收生 250，碩士需 30 學分，課堂多在平日晚上。"
+    ],
+    [
+     "英語",
+     "托福、雅思成績兩年內有效。"
+    ]
+   ],
+   "sources": [
+    [
+     "CityU P53 MSc Computer Science",
+     "https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53"
+    ]
+   ]
+  },
+  {
+   "id": "hkbu-mhrm",
+   "subject": "other",
+   "region": "香港 · 浸會大學",
+   "badge": "截止日",
+   "code": "香港浸會大學",
+   "title": "人力資源管理碩士",
+   "chips": [
+    "3 輪",
+    "非本地末輪 6-07",
+    "可提早截止"
+   ],
+   "intro": "浸大人力資源管理碩士 2026 年 9 月 1 日開放，三輪截止：2026-12-04、2027-03-05、非本地末輪 2027-06-07；額滿可提早截止。",
+   "facts": [
+    [
+     "首輪",
+     "2026-12-04"
+    ],
+    [
+     "次輪",
+     "2027-03-05"
+    ],
+    [
+     "末輪",
+     "非本地 2027-06-07"
+    ]
+   ],
+   "url": "https://mhrm.hkbu.edu.hk/admission/admission-requirements.html",
+   "details": [
+    [
+     "輪次",
+     "全日制及兼讀：2026 年 9 月 1 日開始；第一輪 12 月 4 日，第二輪 2027 年 3 月 5 日，末輪非本地 6 月 7 日、本地 7 月 30 日；額滿可提早截止。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKBU MHRM Admission",
+     "https://mhrm.hkbu.edu.hk/admission/admission-requirements.html"
+    ]
+   ]
+  },
+  {
+   "id": "hkmu-tpg",
+   "subject": "other",
+   "region": "香港 · 都會大學",
+   "badge": "申請期",
+   "code": "香港都會大學",
+   "title": "授課碩士",
+   "chips": [
+    "非本地 11-16 至 5-31",
+    "報名費 HK$950",
+    "秋季入學"
+   ],
+   "intro": "都大 2027 秋季入學：需學生簽證的非本地申請人 2026 年 11 月 16 日至 2027 年 5 月 31 日；非本地報名費每個課程 HK$950。",
+   "facts": [
+    [
+     "外地",
+     "2026-11-16 至 2027-05-31"
+    ],
+    [
+     "本地",
+     "至 2027-07-31"
+    ],
+    [
+     "報名",
+     "非本地 HK$950／課程"
+    ]
+   ],
+   "url": "https://admissions.hkmu.edu.hk/tpg/online-application/",
+   "details": [
+    [
+     "申請期",
+     "2027 秋季入學：需學生簽證者 2026 年 11 月 16 日至 2027 年 5 月 31 日；本地或無需學生簽證者至 7 月 31 日。"
+    ],
+    [
+     "報名費",
+     "非本地申請人每個課程 HK$950。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKMU TPg Online Application",
+     "https://admissions.hkmu.edu.hk/tpg/online-application/"
+    ]
+   ]
+  },
+  {
+   "id": "rule-interview",
+   "subject": "rules",
+   "region": "香港 · 面試",
+   "badge": "面試",
+   "code": "港校面試",
+   "title": "誰會收到通知",
+   "chips": [
+    "入圍才面試",
+    "部分不設面試",
+    "可直接錄取"
+   ],
+   "intro": "港校授課碩士多數先按材料篩選，入圍者才收面試通知；不少課程完全不面試，直接按材料發錄取。沒收到面試不等於被拒。",
+   "facts": [
+    [
+     "對象",
+     "入圍申請人"
+    ],
+    [
+     "免試",
+     "部分課程直接按材料錄取"
+    ],
+    [
+     "等待",
+     "按輪次，數週至數月"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/admission-requirements-tpg",
+   "details": [
+    [
+     "理大",
+     "授課碩士按申請材料審核，申請人可能須面試及／或筆試；社工碩士、市場管理等課程頁寫明只邀入圍者。"
+    ],
+    [
+     "科大",
+     "部分商學院 MSc 每期截止後約一個月才發面試通知。"
+    ]
+   ],
+   "sources": [
+    [
+     "PolyU TPg Admission Requirements",
+     "https://www.polyu.edu.hk/study/pg/taught-postgraduate/admission-requirements-tpg"
+    ],
+    [
+     "HKUST MSc ISM: Application Schedule",
+     "https://mscism.hkust.edu.hk/admissions/application-schedule-procedures"
+    ]
+   ]
+  },
+  {
+   "id": "rule-iang",
+   "subject": "rules",
+   "region": "香港 · 畢業簽",
+   "badge": "政策",
+   "code": "IANG",
+   "title": "畢業留港 24 個月",
+   "chips": [
+    "畢業 6 個月內",
+    "無需先找工",
+    "可轉工"
+   ],
+   "intro": "全日制本地認可學士或以上課程畢業的非本地生，畢業 6 個月內申請 IANG 可留港 24 個月，申請時無須已找到工作。",
+   "facts": [
+    [
+     "應屆",
+     "畢業 6 個月內申請，無需聘書"
+    ],
+    [
+     "往屆",
+     "超過 6 個月須先有聘書"
+    ],
+    [
+     "逗留",
+     "24 個月，不受其他條件限制"
+    ]
+   ],
+   "url": "https://www.immd.gov.hk/hkt/services/visas/IANG.html",
+   "details": [
+    [
+     "應屆畢業生",
+     "畢業日期起計六個月內申請者屬應屆，只須符合一般入境規定，可留港 24 個月，無須事先覓得工作。"
+    ],
+    [
+     "非應屆",
+     "超過六個月才申請者須先獲聘用，工作須屬學位持有人一般從事的職位，薪酬達市場水平。"
+    ]
+   ],
+   "sources": [
+    [
+     "入境處：非本地畢業生留港／回港就業安排",
+     "https://www.immd.gov.hk/hkt/services/visas/IANG.html"
+    ]
+   ]
+  },
+  {
+   "id": "rule-iang-extend",
+   "subject": "rules",
+   "region": "香港 · 畢業簽",
+   "badge": "政策",
+   "code": "IANG 續簽",
+   "title": "1+2+2+3 → 2+3+3",
+   "chips": [
+    "續簽要在職",
+    "學位工作",
+    "七年可申居港"
+   ],
+   "intro": "入境處列 IANG 一般逗留模式為 2+3+3；續簽時須已從事學位程度工作。連學習年期通常居港滿七年可申請居留權。",
+   "facts": [
+    [
+     "模式",
+     "2+3+3（一般）"
+    ],
+    [
+     "續簽",
+     "須從事學位程度、市場薪酬工作"
+    ],
+    [
+     "居港",
+     "通常居港連續七年可申請"
+    ]
+   ],
+   "url": "https://immd.gov.hk/eng/useful_information/admission-schemes-talents-professionals-entrepreneurs.html",
+   "details": [
+    [
+     "逗留模式",
+     "入境處人才計劃表列 IANG 一般類別 2+3+3。"
+    ],
+    [
+     "續簽",
+     "續簽時須受僱從事一般由學位持有人擔任的工作，薪酬福利達市場水平。"
+    ]
+   ],
+   "sources": [
+    [
+     "入境處：人才入境計劃",
+     "https://immd.gov.hk/eng/useful_information/admission-schemes-talents-professionals-entrepreneurs.html"
+    ],
+    [
+     "立法會答問（IANG 續簽）",
+     "https://www.info.gov.hk/gia/general/202506/11/P2025061100456.htm"
+    ]
+   ]
+  }
+ ],
+ "guide": [
+  {
+   "id": "interview",
+   "tab": "plan",
+   "title": "面試通知",
+   "desc": "<p>港校授課碩士一般先看材料：學校背景、均分、英語、相關經驗、文書。<strong>入圍才收面試通知</strong>，不是人人都有。也有不少課程不設面試，直接發錄取或拒信。沒收到面試，可能是還沒輪到審、課程不面試，或未入圍；登入申請系統看狀態最準。</p><p>面試多為 10–20 分鐘網上英語面試，常問選課原因、過往經歷、職業規劃。收到通知就按時間確認，提前準備英文自我介紹和兩三個專業問題。</p>"
+  },
+  {
+   "id": "rounds",
+   "tab": "plan",
+   "title": "分輪錄取",
+   "desc": "<p>多數港校分輪或滾動審核：越早申請名額越多，後期輪次競爭更大，熱門課程可能提早截止。2027 年 9 月入學，理大 7 月、科大和中大 9 月、城大 9 月中已開放，大部分課程在 12 月至翌年 4 月之間截止。</p>"
+  },
+  {
+   "id": "docs",
+   "tab": "apply",
+   "title": "申請材料",
+   "desc": "<ul><li>學士學位證或在讀證明、成績單（中英文）</li><li>雅思或托福（兩年內、一次考出；網考版多不接受）</li><li>個人陳述、簡歷</li><li>推薦信（多數 1–2 封）</li><li>報名費：約 HK$500–950／課程</li></ul>"
+  },
+  {
+   "id": "service",
+   "tab": "service",
+   "title": "服務內容",
+   "desc": "<p>OTC 按你的背景定校、排輪次，寫個人陳述和簡歷，起草推薦信（由你找推薦人簽署），代為遞交並跟進面試與補件；收到面試通知後可做模擬面試。錄取後協助學生簽證材料。不承諾錄取。</p>"
+  },
+  {
+   "id": "fee",
+   "tab": "service",
+   "title": "服務費用",
+   "desc": "<p>港校不屬合作院校免費代辦範圍，按學校和課程數量逐課程確認報價，開始前書面列明。學校報名費、語言考試、學歷認證、簽證和學費等第三方費用另計。</p>"
+  },
+  {
+   "id": "related",
+   "tab": "service",
+   "title": "相關服務",
+   "desc": "<p><a href=\"/zh/services/hong-kong-research-degree-application/\">香港研究型學位</a> · <a href=\"/zh/services/university-application-advisory/\">大學申請</a> · <a href=\"/zh/services/ielts-coaching/\">雅思備考輔導</a></p>"
+  }
+ ]
+}
