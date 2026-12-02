@@ -101,6 +101,7 @@ const groups=[
       ["季節工","/zh/services/uk-seasonal-worker/","六家獲批營運商、招募地區、官方申請及聯絡方式。"],
       ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
+      ["挪威工簽","/zh/services/norway-work-permit/","挪威技術工人居留：學歷與聘書條件、中國護照、求職許可、家屬團聚與永居。"],
       ["美國SWT","/zh/us-swt-work-travel-support/","資格、主辦機構、職位、成本、簽證面談與行前準備。"],
       ["營地工作","/zh/services/us-camp-work/","美國營地帶隊與後勤、機構、費用及申請準備。"],
       ["互惠生","/zh/services/au-pair-support/","選國、申請材料、家庭面試與行前準備；按國家核對機構與費用。"],
