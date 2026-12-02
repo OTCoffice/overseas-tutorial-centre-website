@@ -1,0 +1,627 @@
+{
+ "slug": "ireland-care-worker",
+ "path": "/zh/services/ireland-care-worker/",
+ "name": "愛爾蘭護工",
+ "sub": "醫護助理・居家照護｜一般工作許可・年薪門檻・Stamp 4・入籍",
+ "summary": "愛爾蘭醫護助理及居家照護工作許可：2026 年最低年薪 €32,691、雇主擔保、招聘測試、費用、轉 Stamp 4 及入籍時間。中國大陸護照可申請，必須由愛爾蘭雇主聘用。",
+ "summaryZh": "愛爾蘭醫護助理及居家照護工作許可：2026 年最低年薪 €32,691、雇主擔保、招聘測試、費用、轉 Stamp 4 及入籍時間。中國大陸護照可申請，必須由愛爾蘭雇主聘用。",
+ "audience": "想到愛爾蘭做醫護助理（HCA）或居家照護的人士；有照護、護理或相關工作經驗，準備英文求職的人士；想了解工簽、長期居留及入籍時間的人士。",
+ "items": [
+  [
+   "資格初評",
+   "看經驗、英語和學歷，判斷路線。"
+  ],
+  [
+   "求職材料",
+   "英文簡歷、求職信及推薦信。"
+  ],
+  [
+   "面試準備",
+   "照護崗位英語面試模擬。"
+  ],
+  [
+   "合約核對",
+   "核對年薪門檻、工時及扣款。"
+  ]
+ ],
+ "materials": "護照、學歷及照護／護理相關證書、工作經驗證明、英語成績（如有）、目標城市、可出發時間。",
+ "english": "IRELAND CARE WORKER",
+ "line": "General Employment Permit · HCA / Home Carer",
+ "related": "/zh/nursing/ireland/",
+ "relatedName": "愛爾蘭護理",
+ "titleZh": "愛爾蘭護工｜醫護助理工作許可、年薪 €32,691、Stamp 4 與入籍｜海外督導 OTC",
+ "shareImageZh": "/assets/social/ireland-care-worker-share-20261202.png",
+ "socialImageVersion": "v=20261202-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-02",
+ "feeScope": "資格初評免費。求職材料、面試準備或合約核對如需委託，開始前書面列明服務內容、費用及時間。OTC 不出售雇主名額，不保證取得聘書或工作許可。",
+ "thirdPartyCosts": "工作許可申請費、簽證費、IRP 登記費、翻譯公證、體檢、機票及住宿由相應機構或本人支付；許可申請費常由雇主承擔，以合約為準。",
+ "outcomes": "聘用由雇主決定，工作許可由 DETE 審批，簽證由愛爾蘭移民局審批；OTC 不代替本人面試，也不保證結果。",
+ "intro": "愛爾蘭護理院和居家照護長期缺人，醫護助理（HCA）及居家照護可以申請一般工作許可（General Employment Permit），中國大陸護照可以辦。關鍵是要先有愛爾蘭雇主聘用：雇主做 28 天招聘測試，薪資要達 2026 年最低年薪 €32,691，再遞交許可、辦 D 類簽證入境。工作滿 57 個月可轉 Stamp 4，不用再辦工作許可；累計 5 年可計居留可申請入籍。下面按崗位、薪資、條件、流程、費用和居留分類整理，官方數字均附來源。",
+ "cards": [
+  [
+   "崗位類型",
+   "醫護助理",
+   "HCA",
+   "<p>Health Care Assistant，多在護老院、醫院及殘障照護機構工作：協助起居、餵食、清潔、移位及日常觀察。</p>",
+   {
+    "id": "topic-0",
+    "chips": [
+     "護老院",
+     "醫院",
+     "SOC 6145"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 一般工作許可</p><h4>適用崗位</h4><p>官方 GEP 頁列明醫護助理（HCA）及居家支援工作者適用較低的最低年薪門檻 €32,691。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/\" target=\"_blank\" rel=\"noopener\">General Employment Permit</a></li></ul>"
+   }
+  ],
+  [
+   "崗位類型",
+   "居家照護",
+   "Home Carer",
+   "<p>到長者或需要照顧人士家中提供日常照護，常需按排班往返多個家庭；部分崗位要求駕照。</p>",
+   {
+    "chips": [
+     "上門服務",
+     "排班",
+     "駕照加分"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 一般工作許可</p><h4>適用崗位</h4><p>居家照護（Home Carer／Care Worker）與 HCA 同屬較低年薪門檻類別；過往曾設配額，以最新通告為準。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/\" target=\"_blank\" rel=\"noopener\">General Employment Permit</a></li></ul>"
+   }
+  ],
+  [
+   "崗位類型",
+   "註冊護士",
+   "另一路線",
+   "<p>已有護士執照、想在愛爾蘭當註冊護士，要先做 NMBI 註冊，一般走關鍵技能工作許可，條件與護工不同。</p>",
+   {
+    "chips": [
+     "NMBI",
+     "關鍵技能",
+     "另頁說明"
+    ],
+    "note": "見愛爾蘭護理頁",
+    "noteLabel": "參考"
+   }
+  ],
+  [
+   "崗位類型",
+   "雇主類型",
+   "愛爾蘭",
+   "<p>常見雇主：私營護老院集團、居家照護公司、殘障服務機構及部分醫院。須是在愛爾蘭註冊、能辦工作許可的雇主。</p>",
+   {
+    "chips": [
+     "護老院集團",
+     "照護公司",
+     "註冊雇主"
+    ]
+   }
+  ],
+  [
+   "薪資門檻",
+   "年薪門檻",
+   "2026",
+   "<p>2026 年 3 月 1 日起，醫護助理、居家照護的工作許可最低年薪由 €30,000 調升至 <strong>€32,691</strong>。</p>",
+   {
+    "id": "salary",
+    "chips": [
+     "€32,691",
+     "3月起生效",
+     "稅前"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/minimum-annual-remuneration-mar-thresholds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 最低年薪表</p><h4>2024–2026</h4><p>HCA、居家照護：2024 年 €27,000；2025 年 €30,000；2026 年 €32,691。</p><h4>套用時點</h4><p>門檻按遞交申請（新申請或續簽）時計算。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/minimum-annual-remuneration-mar-thresholds.html\" target=\"_blank\" rel=\"noopener\">MAR thresholds</a></li></ul>"
+   }
+  ],
+  [
+   "薪資門檻",
+   "時薪換算",
+   "估算",
+   "<p>以每週 39 小時計，€32,691 約等於每小時 €16.1（稅前，自行換算，非官方數字）。實際到手要扣稅及社保。</p>",
+   {
+    "chips": [
+     "39 小時週",
+     "稅前",
+     "非到手"
+    ]
+   }
+  ],
+  [
+   "薪資門檻",
+   "逐年調升",
+   "路線圖",
+   "<p>政府 2025 年 12 月公布路線圖：照護、肉類加工、園藝等低門檻類別會逐步提高，目標在 2030 年前與一般門檻接軌。</p>",
+   {
+    "chips": [
+     "逐步調升",
+     "2030",
+     "續簽要達標"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 新聞稿 2025-12-02</p><h4>重點</h4><p>分階段提高各類工作許可年薪門檻，並逐步取消農食及醫護行業的低門檻。</p><h4>影響</h4><p>續簽時薪資須符合屆時門檻。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html\" target=\"_blank\" rel=\"noopener\">Roadmap 新聞稿</a></li></ul>"
+   }
+  ],
+  [
+   "薪資門檻",
+   "一般門檻",
+   "對照",
+   "<p>一般工作許可（GEP）最低年薪 €36,605；關鍵技能 €40,904。護工屬特別較低門檻。</p>",
+   {
+    "chips": [
+     "GEP €36,605",
+     "CSEP €40,904"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 新聞稿</p><h4>2026 年 3 月起</h4><p>GEP 由 €34,000 升至 €36,605；CSEP 由 €38,000 升至 €40,904。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html\" target=\"_blank\" rel=\"noopener\">Roadmap 新聞稿</a></li></ul>"
+   }
+  ],
+  [
+   "申請條件",
+   "雇主擔保",
+   "必要",
+   "<p>工作許可要由愛爾蘭雇主提供崗位（或本人憑雇主聘書申請），沒有雇主聘書就不能遞交。</p>",
+   {
+    "id": "eligibility",
+    "chips": [
+     "聘書",
+     "合約",
+     "先找雇主"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 一般工作許可</p><h4>基本要求</h4><p>須有愛爾蘭雇主的聘用合約，許可綁定雇主、職位及工作地點。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/\" target=\"_blank\" rel=\"noopener\">General Employment Permit</a></li></ul>"
+   }
+  ],
+  [
+   "申請條件",
+   "招聘測試",
+   "LMNT",
+   "<p>雇主須先在 JobsIreland／EURES 連續刊登招聘廣告 28 天，期間不得修改，證明本地及歐洲招不到人。</p>",
+   {
+    "chips": [
+     "28 天",
+     "不得修改",
+     "雇主辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/What-We-Do/Workplace-and-Skills/Employment-Permits/Employment-Permit-Eligibility/Labour-Market-Needs-Test/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 勞動市場測試</p><h4>做法</h4><p>職位須在 JobsIreland 刊登 28 天；HCA 清單亦要求全國性報紙刊登 3 天。</p><h4>常見退件</h4><p>廣告中途修改或延長、薪資與申請不一致。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/What-We-Do/Workplace-and-Skills/Employment-Permits/Employment-Permit-Eligibility/Labour-Market-Needs-Test/\" target=\"_blank\" rel=\"noopener\">Labour Market Needs Test</a></li><li><a href=\"https://enterprise.gov.ie/en/publications/publication-files/health-care-assistant-employment-permit-checklist.pdf\" target=\"_blank\" rel=\"noopener\">HCA 申請清單</a></li></ul>"
+   }
+  ],
+  [
+   "申請條件",
+   "五五規則",
+   "50:50",
+   "<p>申請時雇主員工須至少一半是愛爾蘭／歐盟（EEA）國民。2026 年 5 月政府建議放寬照護行業，須修法後生效。</p>",
+   {
+    "chips": [
+     "雇主條件",
+     "擬放寬",
+     "待修法"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/news-and-events/department-news/2026/may/20260528.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 2026-05-28 公告</p><h4>現行</h4><p>一般要求雇主至少 50% 員工為 EEA 國民。</p><h4>擬議</h4><p>護老院、殘障照護及居家照護擬獲彈性處理，須修訂《2024 年工作許可法》。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/news-and-events/department-news/2026/may/20260528.html\" target=\"_blank\" rel=\"noopener\">DETE 公告</a></li></ul>"
+   }
+  ],
+  [
+   "申請條件",
+   "QQI 五級",
+   "續簽",
+   "<p>醫護助理在愛爾蘭工作滿 2 年後續簽，須取得相關 QQI Level 5 證書，或可比的醫護資格。</p>",
+   {
+    "chips": [
+     "2 年內考",
+     "QQI 5",
+     "續簽要求"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/publications/publication-files/health-care-assistant-employment-permit-checklist.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · HCA 工作許可清單</p><h4>要求</h4><p>HCA 在愛爾蘭受僱滿兩年後續簽，應取得相關 QQI 五級資格。</p><h4>等同資格</h4><p>其他相關醫護資格如可比 QQI 五級，可視為符合。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/publications/publication-files/health-care-assistant-employment-permit-checklist.pdf\" target=\"_blank\" rel=\"noopener\">HCA 申請清單</a></li><li><a href=\"https://www.qqi.ie/\" target=\"_blank\" rel=\"noopener\">QQI</a></li></ul>"
+   }
+  ],
+  [
+   "申請條件",
+   "英語水平",
+   "面試",
+   "<p>工作需要每天和長者、護士溝通。是否設英語考試以雇主要求為準，大部分雇主會面試英語。</p>",
+   {
+    "chips": [
+     "雇主面試",
+     "溝通",
+     "以雇主為準"
+    ]
+   }
+  ],
+  [
+   "申請條件",
+   "中國護照",
+   "可申請",
+   "<p>中國大陸護照可申請一般工作許可，獲批後再辦長期 D 類就業簽證入境。</p>",
+   {
+    "chips": [
+     "大陸護照",
+     "D 類簽證"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-ireland_en"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 歐盟移民門戶 · 愛爾蘭</p><h4>入境</h4><p>取得工作許可後，需簽證國籍人士要申請長期 D 類簽證，入境後辦居留登記（IRP）。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-ireland_en\" target=\"_blank\" rel=\"noopener\">EU Immigration Portal</a></li></ul>"
+   }
+  ],
+  [
+   "辦理流程",
+   "找到雇主",
+   "第一步",
+   "<p>投遞愛爾蘭照護崗位，通過面試，拿到寫明薪資、工時及地點的聘書。</p>",
+   {
+    "id": "steps",
+    "chips": [
+     "投遞",
+     "面試",
+     "聘書"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://jobsireland.ie/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · JobsIreland</p><h4>用途</h4><p>愛爾蘭政府招聘平台，雇主在此刊登 LMNT 廣告。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://jobsireland.ie/\" target=\"_blank\" rel=\"noopener\">JobsIreland</a></li><li><a href=\"https://about.hse.ie/jobs/\" target=\"_blank\" rel=\"noopener\">HSE 職位</a></li></ul>"
+   }
+  ],
+  [
+   "辦理流程",
+   "遞交許可",
+   "DETE",
+   "<p>雇主或本人在 EPOS 系統遞交工作許可申請，附合約、LMNT 證明、護照及資歷文件。</p>",
+   {
+    "chips": [
+     "EPOS",
+     "線上遞交",
+     "付申請費"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 一般工作許可</p><h4>遞交</h4><p>透過 Employment Permits Online System 遞交；首次許可最長 2 年。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/\" target=\"_blank\" rel=\"noopener\">General Employment Permit</a></li></ul>"
+   }
+  ],
+  [
+   "辦理流程",
+   "就業簽證",
+   "D 類",
+   "<p>工作許可批出後，在國內網上申請長期 D 類就業簽證，按要求遞交材料及生物資料。</p>",
+   {
+    "chips": [
+     "網上申請",
+     "長期簽證",
+     "照使館要求"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/coming-to-work-in-ireland/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛爾蘭移民局</p><h4>簽證</h4><p>許可批出後，需簽證國籍人士在原居地申請就業簽證；費用及處理時間以使館公佈為準。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/coming-to-work-in-ireland/\" target=\"_blank\" rel=\"noopener\">Coming to work in Ireland</a></li></ul>"
+   }
+  ],
+  [
+   "辦理流程",
+   "居留登記",
+   "IRP",
+   "<p>入境後到移民局辦理居留登記，取得 IRP 卡（Stamp 1）。首次登記一般有效 12 個月。</p>",
+   {
+    "chips": [
+     "Stamp 1",
+     "€300",
+     "每年續"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/ar/required-documents/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛爾蘭移民局 · 登記文件</p><h4>費用</h4><p>每人每次登記或續期 €300。</p><h4>有效期</h4><p>憑工作許可登記一般有效 12 個月，之後按條件續期。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/ar/required-documents/\" target=\"_blank\" rel=\"noopener\">Required documents</a></li></ul>"
+   }
+  ],
+  [
+   "辦理流程",
+   "轉換雇主",
+   "9 個月",
+   "<p>按《2024 年工作許可法》，一般為首位雇主工作滿 9 個月後才可轉雇主，須申請新許可。</p>",
+   {
+    "chips": [
+     "滿 9 個月",
+     "新許可"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.oecd.org/en/publications/international-migration-outlook-2024_50b0353e-en/full-report/component-28.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · OECD 國際移民展望 2024 · 愛爾蘭</p><h4>轉職</h4><p>工作許可持有人在首位雇主完成初始 9 個月（原為 12 個月）後可轉換工作。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.oecd.org/en/publications/international-migration-outlook-2024_50b0353e-en/full-report/component-28.html\" target=\"_blank\" rel=\"noopener\">OECD 2024</a></li></ul>"
+   }
+  ],
+  [
+   "辦理流程",
+   "被裁員時",
+   "6 個月",
+   "<p>如遭裁員，須在 28 天內通知部門，之後有最多 6 個月找新雇主、申請新許可。</p>",
+   {
+    "chips": [
+     "28 天通知",
+     "6 個月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-ireland_en"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 歐盟移民門戶 · 愛爾蘭</p><h4>裁員</h4><p>28 天內提交裁員通知；有最多六個月找新工作並申請新許可，此時不做勞動市場測試。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-ireland_en\" target=\"_blank\" rel=\"noopener\">EU Immigration Portal</a></li></ul>"
+   }
+  ],
+  [
+   "費用預算",
+   "許可費用",
+   "DETE",
+   "<p>一般工作許可申請費：最長 24 個月 €1,000；6 個月或以下 €500。續簽最長 36 個月 €1,500。</p>",
+   {
+    "id": "fees",
+    "chips": [
+     "€1,000",
+     "續簽 €1,500",
+     "雇主常付"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/policy-information/fees-for-employment-permits"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE 工作許可費用</p><h4>首次</h4><p>€500（6 個月或以下）；€1,000（最長 24 個月）。</p><h4>續簽</h4><p>€750（6 個月或以下）；€1,500（最長 36 個月）。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/policy-information/fees-for-employment-permits\" target=\"_blank\" rel=\"noopener\">Fees for employment permits</a></li></ul>"
+   }
+  ],
+  [
+   "費用預算",
+   "登記費用",
+   "IRP",
+   "<p>每人每次 IRP 登記或續期 €300，入境後支付。</p>",
+   {
+    "chips": [
+     "€300",
+     "每年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/ar/required-documents/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛爾蘭移民局</p><h4>費用</h4><p>每人 €300，只限信用卡或借記卡支付。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/ar/required-documents/\" target=\"_blank\" rel=\"noopener\">Required documents</a></li></ul>"
+   }
+  ],
+  [
+   "費用預算",
+   "其他開支",
+   "自備",
+   "<p>簽證費、體檢、文件翻譯公證、機票、首月租金及押金、交通。都柏林租金遠高於郊區，先問雇主有無協助住宿。</p>",
+   {
+    "chips": [
+     "機票",
+     "租房押金",
+     "翻譯"
+    ]
+   }
+  ],
+  [
+   "費用預算",
+   "買名額",
+   "警惕",
+   "<p>工作許可不需要向任何人購買。聲稱「交錢包工簽」「保證批」的，一律先停下核實雇主身份及合約。</p>",
+   {
+    "chips": [
+     "不保證批",
+     "核實雇主",
+     "防詐騙"
+    ],
+    "noteLabel": "提醒",
+    "note": "許可由政府審批，沒有人能保證結果"
+   }
+  ],
+  [
+   "居留入籍",
+   "轉 Stamp 4",
+   "57 個月",
+   "<p>憑一般工作許可在愛爾蘭工作滿 57 個月，可申請轉 Stamp 4，之後工作不再需要工作許可。</p>",
+   {
+    "id": "residency",
+    "chips": [
+     "57 個月",
+     "免工簽",
+     "ISD"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/update-to-eligibility-requirements-for-stamp-4-upgrades/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛爾蘭移民局 · Stamp 4 升級</p><h4>一般工作許可</h4><p>由開始受僱起計滿 57 個月，可申請 Stamp 4。</p><h4>關鍵技能</h4><p>關鍵技能許可只需 21 個月。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/update-to-eligibility-requirements-for-stamp-4-upgrades/\" target=\"_blank\" rel=\"noopener\">Stamp 4 eligibility</a></li></ul>"
+   }
+  ],
+  [
+   "居留入籍",
+   "長期居留",
+   "60 個月",
+   "<p>持工作許可合法居留滿 5 年（60 個月），可申請長期居留，獲批可再免許可工作 5 年。</p>",
+   {
+    "chips": [
+     "60 個月",
+     "5 年免許可"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/long-term-residency/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛爾蘭移民局 · 長期居留</p><h4>條件</h4><p>以 DETE 工作許可合法居留至少 60 個月。</p><h4>結果</h4><p>獲批後可在愛爾蘭工作 5 年，無須另辦工作許可。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/long-term-residency/\" target=\"_blank\" rel=\"noopener\">Long Term Residency</a></li></ul>"
+   }
+  ],
+  [
+   "居留入籍",
+   "申請入籍",
+   "5 年",
+   "<p>過去 9 年內累計 5 年可計居留，且申請前 1 年連續居住，可申請入籍。申請費 €175，獲批後證書費 €950。</p>",
+   {
+    "chips": [
+     "5 年",
+     "€175＋€950",
+     "審理約 6–12 個月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/how-to-become-a-citizen/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛爾蘭移民局 · 入籍</p><h4>居留</h4><p>申請前 9 年內須有 5 年可計居留，其中申請前 1 年須連續居住。</p><h4>費用</h4><p>據愛爾蘭移民委員會整理：申請 €175，獲批後入籍證書 €950；處理時間視個案而定。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/how-to-become-a-citizen/\" target=\"_blank\" rel=\"noopener\">How to become a citizen</a></li><li><a href=\"https://www.immigrantcouncil.ie/rights/citizenship-permanency\" target=\"_blank\" rel=\"noopener\">Immigrant Council：入籍費用</a></li></ul>"
+   }
+  ],
+  [
+   "居留入籍",
+   "家屬團聚",
+   "12 個月",
+   "<p>一般工作許可持有人通常要工作滿 12 個月才可申請配偶子女團聚，並須符合收入要求（2025 年 11 月新政策）。</p>",
+   {
+    "chips": [
+     "12 個月",
+     "收入門檻",
+     "新政策"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/wp-content/uploads/2026/06/Family-Reunification-Policy-12-June-2026.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · ISD 家庭團聚政策（2026-06-12 版）</p><h4>等候期</h4><p>GEP 持有人屬須等候類別，一般為 12 個月。</p><h4>收入</h4><p>新政策對擔保人設收入要求，具體金額以政策文件為準。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.irishimmigration.ie/wp-content/uploads/2026/06/Family-Reunification-Policy-12-June-2026.pdf\" target=\"_blank\" rel=\"noopener\">Family Reunification Policy</a></li></ul>"
+   }
+  ],
+  [
+   "服務內容",
+   "資格初評",
+   "免費",
+   "<p>看年齡、工作經驗、英語及學歷，判斷適合護工、註冊護士還是其他路線。</p>",
+   {
+    "id": "service",
+    "chips": [
+     "免費",
+     "路線判斷"
+    ]
+   }
+  ],
+  [
+   "服務內容",
+   "求職材料",
+   "英文版",
+   "<p>整理英文簡歷、求職信及推薦信，按照護崗位寫清經驗與證書。</p>",
+   {
+    "chips": [
+     "英文簡歷",
+     "求職信",
+     "推薦信"
+    ]
+   }
+  ],
+  [
+   "服務內容",
+   "面試準備",
+   "模擬",
+   "<p>按照護崗位常見問題做英語面試模擬：照顧經驗、緊急情況、溝通與排班。</p>",
+   {
+    "chips": [
+     "英語面試",
+     "情境題"
+    ]
+   }
+  ],
+  [
+   "服務內容",
+   "合約核對",
+   "逐條",
+   "<p>拿到聘書後，核對年薪是否達門檻、工時、地點、住宿及扣款，再決定遞交。</p>",
+   {
+    "chips": [
+     "年薪門檻",
+     "工時",
+     "扣款"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "能帶家人",
+   "分階段",
+   "<p>可以，但一般工作許可要先工作滿 12 個月並達收入要求，才可申請家屬團聚。</p>",
+   {
+    "id": "faq",
+    "chips": [
+     "12 個月後"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "沒有經驗",
+   "看雇主",
+   "<p>工作許可本身沒有寫明最低年資，但雇主多數要求照護經驗或相關證書；先考照護短課會更好找工作。</p>",
+   {
+    "chips": [
+     "經驗加分",
+     "短課"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "要讀書嗎",
+   "續簽要",
+   "<p>入職時不一定要 QQI，但做滿 2 年續簽要有 QQI Level 5 或同等資格，可邊工作邊讀。</p>",
+   {
+    "chips": [
+     "QQI 5",
+     "邊做邊讀"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "多久批出",
+   "視情況",
+   "<p>處理時間按 DETE 當期公布為準；加上 28 天招聘測試、簽證及登記，整體預留數個月較穩妥。</p>",
+   {
+    "chips": [
+     "以官方為準",
+     "預留時間"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · DETE</p><h4>處理時間</h4><p>DETE 會在網站公布當期處理進度，按申請日期排序處理。</p><p class=\"cd-source\">核對：2026-12-02。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/\" target=\"_blank\" rel=\"noopener\">General Employment Permit</a></li></ul>"
+   }
+  ]
+ ]
+}

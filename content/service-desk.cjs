@@ -54,7 +54,7 @@ const groups=[
       ["設計申請","/zh/services/design-application-coaching/","選校、作品集、語言與文件的申請計畫。"],
       ["動畫作品","/zh/services/animation-portfolio-support/","動畫升學初評、作品規劃、導師匹配與面談準備。"],
       ["德國雙元","/zh/services/germany-ausbildung/","職業培訓、德語、申請材料及中介合約查核。"],
-      ["哥廷雙元","/zh/services/germany-dual-goettingen/","哥廷根一帶 2027 年職業培訓與雙元本科名額、津貼及簽證要求。"]
+      ["哥廷雙元","哥廷雙元","哥廷根一帶 2027 年職業培訓與雙元本科名額、津貼及簽證要求。"]
     ]],
     ["application-documents","申請文書",[
       ["個人陳述","/zh/services/personal-statement-support/","素材整理、初稿回饋、結構與英文表達。"],
@@ -99,6 +99,7 @@ const groups=[
     ["work-exchange","短期工作",[
       ["打工度假","/zh/work-travel-alliance/","按地區查閱各國打工度假、青年流動、暑期工作交流及行前服務。"],
       ["季節工","/zh/services/uk-seasonal-worker/","六家獲批營運商、招募地區、官方申請及聯絡方式。"],
+      ["護工工簽","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
       ["美國SWT","/zh/us-swt-work-travel-support/","資格、主辦機構、職位、成本、簽證面談與行前準備。"],
       ["營地工作","/zh/services/us-camp-work/","美國營地帶隊與後勤、機構、費用及申請準備。"],
       ["互惠生","/zh/services/au-pair-support/","選國、申請材料、家庭面試與行前準備；按國家核對機構與費用。"],
