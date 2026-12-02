@@ -10,7 +10,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 <dl class="em-facts"><div><dt>資格</dt><dd>${esc(p.background)}</dd></div><div><dt>語言</dt><dd>${esc(p.language)}</dd></div></dl>
 <p class="em-deadline"><b>時間</b> ${esc(p.deadline)}</p>
 <template class="cd-more"><p class="cd-source">${p.sources.length?'官方說明｜中文摘要':'OTC 整理｜申請前自行核對'}</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${a.checked}。${p.sources.length?'以下官方頁面相關內容的中文整理，非官方譯文。':'無單一官方頁面，以相關院校或考試院公布為準。'}</p>${p.sources.length?`<ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul>`:''}</template>
-<div class="cd-btns">${p.url?`<a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a>`:''}</div>
+<div class="cd-btns">${p.url?`<a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a>`:''}${p.internal?`<a class="cd-s" href="${esc(p.internal)}">查看服務</a>`:''}</div>
 </article>`;
 const groups=[['check','先核三點'],['apply','申請步驟'],['fee','費用服務']];
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');

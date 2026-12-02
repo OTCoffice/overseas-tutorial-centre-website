@@ -132,6 +132,25 @@
         }
       },
       {
+        "id": "btec-hnd",
+        "tab": "overview",
+        "region": "Asso／HD 升大學｜選科",
+        "badge": "→",
+        "title": "HND銜接",
+        "chips": [
+          "BTEC HND",
+          "Level 5"
+        ],
+        "desc": "<p>在內地或海外修讀的 BTEC HND（Level 5）不等於香港本地副學士／高級文憑，港校資助插班名額未必適用。</p><p>英國 top-up、香港自資銜接、澳門台灣及內地升學路線，另見 <a href=\"/zh/services/btec-hnd-progression/\">BTEC HND 銜接</a>。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/btec-hnd-progression/"
+        }
+      },
+      {
         "id": "prepare",
         "tab": "apply",
         "region": "Asso／HD 升大學｜選科",

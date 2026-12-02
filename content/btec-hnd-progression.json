@@ -459,6 +459,34 @@
    "status": "check"
   },
   {
+   "id": "asso-hd",
+   "subject": "hk",
+   "region": "香港 · OTC 服務",
+   "code": "Asso升學",
+   "title": "香港 AD／HD 升大學",
+   "badge": "相關服務",
+   "url": "",
+   "internal": "/zh/asso-hd-university-progression/",
+   "intro": "在香港讀副學士或高級文憑？轉科、入學年級、GPA 及英文要求另見 Asso升學專頁。",
+   "duration": "—",
+   "background": "香港 AD／HD 學生",
+   "language": "按課程",
+   "deadline": "按當年 Non-JUPAS",
+   "details": [
+    [
+     "適用對象",
+     "在香港修讀副學士或高級文憑、準備經 Non-JUPAS 升讀學士的學生。"
+    ],
+    [
+     "與 HND 的分別",
+     "香港本地 AD／HD 可申請資助高年級名額；內地或海外修讀的 BTEC HND 一般須另走自資 top-up 或英國銜接。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
    "id": "hku-senior",
    "subject": "hk",
    "region": "香港 · 港大",
