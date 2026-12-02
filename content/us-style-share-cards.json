@@ -1143,5 +1143,19 @@
    "韓國插班 多插大三",
    "澳洲學分 多減 1 年"
   ]
- }
+ },
+  {
+  "route": "/zh/services/australia-study/",
+  "slug": "australia-study",
+  "head": "澳洲留學",
+  "en": "Australia Study",
+  "items": ["大學與預科文憑", "DSE 入學與英語", "簽證與畢業工簽"]
+  },
+  {
+  "route": "/zh/services/spain-design-study/",
+  "slug": "spain-design-study",
+  "head": "西班牙設計",
+  "en": "Interior Design in Spain",
+  "items": ["公立設計學院", "室內高職與學分認定", "入學與畢業居留"]
+  }
 ]

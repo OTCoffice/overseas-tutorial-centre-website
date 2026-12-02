@@ -1,0 +1,732 @@
+{
+ "slug": "australia-study",
+ "name": "澳洲留學",
+ "sub": "留學總覽｜大學・預科文憑・DSE 入學・簽證與畢業工簽",
+ "summary": "澳洲留學總覽：16 所大學、預科與文憑銜接、HKDSE 入學、學生簽證費用與資金、2027 招生總額及 485 畢業工簽；大多數合適大學課程免費代辦。",
+ "audience": "考慮到澳洲讀本科、預科、文憑或碩士的學生及家長，包括 HKDSE 考生。",
+ "items": [
+  [
+   "大學目錄",
+   "16 所大學。"
+  ],
+  [
+   "銜接課程",
+   "預科、文憑、TAFE。"
+  ],
+  [
+   "DSE入學",
+   "分數與英語。"
+  ],
+  [
+   "簽證費用",
+   "學簽與工簽。"
+  ]
+ ],
+ "materials": "DSE 或目前成績、英語成績、想讀專業與城市、預算、計劃入學時間。",
+ "english": "STUDY IN AUSTRALIA",
+ "line": "Universities · Pathways · Visas",
+ "related": "/zh/australia-vet-tafe-pathways/",
+ "relatedName": "TAFE路線",
+ "relatedLinks": [
+  [
+   "/zh/services/australia-student-visa-funds/",
+   "學簽資金"
+  ],
+  [
+   "/zh/services/australia-transfer-release-support/",
+   "澳洲轉校"
+  ]
+ ],
+ "path": "/zh/services/australia-study/",
+ "titleZh": "澳洲留學｜大學、預科文憑、DSE 入學與學生簽證｜海外督導 OTC",
+ "shareImageZh": "/assets/social/australia-study-share-20261202.png",
+ "socialImageVersion": "v=20261202-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-12-02",
+ "socialImageSource": "share-only",
+ "intro": "澳洲留學可以直入本科，也可以先讀預科或文憑再升學。本頁按階段整理：16 所大學、預科及文憑銜接、HKDSE 入學與英語、學生簽證費用，以及畢業後的 485 工簽。點頁籤篩選，或搜尋城市、專業。核對日期 2026-12-02。",
+ "cards": [
+  [
+   "大學",
+   "墨大",
+   "墨爾本",
+   "<p>University of Melbourne。本科走「墨爾本模式」：先讀文、理、商、設計等寬口徑學士，醫、法、教育等專業多在碩士階段讀。</p>",
+   {
+    "chips": [
+     "八大",
+     "研究型"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimelb.edu.au"
+    },
+    "id": "topic-0"
+   }
+  ],
+  [
+   "大學",
+   "悉大",
+   "悉尼",
+   "<p>University of Sydney。澳洲最早成立的大學（1850），商科、法律、醫學與建築選擇多，主校區在 Camperdown。</p>",
+   {
+    "chips": [
+     "八大",
+     "綜合"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sydney.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "UNSW",
+   "悉尼",
+   "<p>UNSW Sydney。工程、商科、法律及電腦科學較強；一年三個學期，節奏較快。</p>",
+   {
+    "chips": [
+     "八大",
+     "工程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unsw.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "ANU",
+   "坎培拉",
+   "<p>Australian National University。首都研究型大學，國際關係、政治、經濟與理科較強；城市小、生活節奏慢。</p>",
+   {
+    "chips": [
+     "八大",
+     "研究型"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.anu.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "蒙納許",
+   "墨爾本",
+   "<p>Monash University。規模最大的大學之一，藥劑、醫學、工程、商科；主校區 Clayton，另有 Monash College 銜接。</p>",
+   {
+    "chips": [
+     "八大",
+     "藥劑"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.monash.edu"
+    }
+   }
+  ],
+  [
+   "大學",
+   "UQ",
+   "布里斯本",
+   "<p>University of Queensland。生命科學、獸醫、環境與商科；St Lucia 校園大，布里斯本生活費一般低於悉尼。</p>",
+   {
+    "chips": [
+     "八大",
+     "生命科學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uq.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "西澳大學",
+   "珀斯",
+   "<p>University of Western Australia。西澳唯一八大成員，工程、農業、海洋科學；珀斯與香港同一時區。</p>",
+   {
+    "chips": [
+     "八大",
+     "工程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwa.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "阿德萊德",
+   "阿德萊德",
+   "<p>Adelaide University。2026 年由阿德萊德大學與南澳大學合併成立，課程與校區仍在整合，申請時逐科核對新課程代號。</p>",
+   {
+    "chips": [
+     "八大",
+     "合併新校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://adelaideuni.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "UTS",
+   "悉尼市中心",
+   "<p>University of Technology Sydney。設計、資訊科技、工程、傳媒，偏重實務與實習。</p>",
+   {
+    "chips": [
+     "科技",
+     "設計"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uts.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "麥覺理",
+   "悉尼",
+   "<p>Macquarie University。精算、會計、語言學及翻譯較知名，校園在北萊德商業區旁。</p>",
+   {
+    "chips": [
+     "精算",
+     "翻譯"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mq.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "RMIT",
+   "墨爾本市中心",
+   "<p>RMIT University。設計、建築、藝術及工程；同時開大學與職業課程，可從文憑銜接學位。</p>",
+   {
+    "chips": [
+     "設計",
+     "雙軌"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rmit.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "迪肯大學",
+   "墨爾本／吉朗",
+   "<p>Deakin University。運動科學、護理、資訊科技；Burwood 及吉朗校區，學費相對友善。</p>",
+   {
+    "chips": [
+     "運動科學",
+     "護理"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.deakin.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "QUT",
+   "布里斯本",
+   "<p>Queensland University of Technology。商科、資訊科技、創意產業，市中心校區方便實習。</p>",
+   {
+    "chips": [
+     "商科",
+     "創意"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.qut.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "格里菲斯",
+   "黃金海岸",
+   "<p>Griffith University。護理、酒店旅遊、音樂；黃金海岸及布里斯本校區。</p>",
+   {
+    "chips": [
+     "護理",
+     "旅遊"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.griffith.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "科廷大學",
+   "珀斯",
+   "<p>Curtin University。採礦、工程、地質（西澳礦業學院），與資源行業連結緊密。</p>",
+   {
+    "chips": [
+     "採礦",
+     "工程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.curtin.edu.au"
+    }
+   }
+  ],
+  [
+   "大學",
+   "CDU",
+   "達爾文",
+   "<p>Charles Darwin University。大學及職業課程並設；達爾文屬地區城市，畢業後地區居留條件另按官方清單核對。</p>",
+   {
+    "chips": [
+     "地區",
+     "雙軌"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cdu.edu.au"
+    },
+    "secondary": {
+     "label": "OTC介紹",
+     "href": "/zh/australia-universities/charles-darwin-university/"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "大學預科",
+   "Foundation",
+   "<p>讀完約一年預科、達到升學分數後入讀本科一年級。學生簽證按預科英語門檻（IELTS 5.5 或同等）審核，入學分數按院校。</p>",
+   {
+    "chips": [
+     "本科一年級",
+     "約一年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "id": "topic-1",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Home Affairs 學生簽證英語要求</p><p>就讀聲譽良好、含英語培訓的大學預科或銜接課程，學生簽證最低英語成績為 IELTS 5.5 或同等。</p><p>直接入讀主課程的一般門檻為 IELTS 6.0；學校入學要求可能更高，兩者要分別滿足。</p><p class=\"cd-source\">核對：2026-12-02。以上為官方頁面相關內容的中文整理，非官方譯文；遞交前以官方最新公佈為準。</p>"
+   }
+  ],
+  [
+   "銜接課程",
+   "文憑銜接",
+   "Diploma",
+   "<p>部分院校的 Diploma 讀完並達到成績，可直接升讀本科二年級；適合 DSE 成績未達直入要求但想省時間的學生。</p>",
+   {
+    "chips": [
+     "升本科二年級",
+     "約 8–12 個月"
+    ],
+    "note": "不同院校的升讀分數、可接專業不同，以學院公佈的銜接表為準。"
+   }
+  ],
+  [
+   "銜接課程",
+   "UNSW學院",
+   "悉尼",
+   "<p>UNSW College。辦 UNSW 預科、文憑及英語課程，完成並達分數可升讀 UNSW。</p>",
+   {
+    "chips": [
+     "預科",
+     "文憑"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unswcollege.edu.au"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "Monash學院",
+   "墨爾本",
+   "<p>Monash College。Monash 預科、文憑及英語課程；文憑可接本科二年級。</p>",
+   {
+    "chips": [
+     "預科",
+     "文憑"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.monashcollege.edu.au"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "三一學院",
+   "墨爾本",
+   "<p>Trinity College Foundation Studies。墨大指定預科之一，完成後按分數申請墨大本科。</p>",
+   {
+    "chips": [
+     "墨大預科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.trinity.unimelb.edu.au"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "UTS學院",
+   "悉尼",
+   "<p>UTS College。UTS 預科、文憑及學術英語，文憑可接本科二年級。</p>",
+   {
+    "chips": [
+     "預科",
+     "文憑"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.utscollege.edu.au"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "泰勒學院",
+   "悉尼／珀斯",
+   "<p>Taylors College。悉尼大學及西澳大學等預科，按目標大學選校區。</p>",
+   {
+    "chips": [
+     "預科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.taylorscollege.edu.au"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "TAFE升學",
+   "公立職業",
+   "<p>TAFE 文憑或高級文憑可申請大學學分減免；2027 年 TAFE 學生不計入國際學生招生規劃總額。</p>",
+   {
+    "chips": [
+     "職業",
+     "學分減免"
+    ],
+    "secondary": {
+     "label": "查看頁面",
+     "href": "/zh/australia-vet-tafe-pathways/"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "語言課程",
+   "ELICOS",
+   "<p>英語未夠可先讀 10–20 週 ELICOS 再接主課程；打包 ELICOS 的學生簽證英語門檻為 IELTS 5.0 或同等。</p>",
+   {
+    "chips": [
+     "英語",
+     "10–20 週"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language"
+    }
+   }
+  ],
+  [
+   "銜接課程",
+   "Asso升學",
+   "香港副學士",
+   "<p>香港副學士或高級文憑畢業，可按學分申請澳洲本科高年級入學。</p>",
+   {
+    "chips": [
+     "副學士",
+     "HD"
+    ],
+    "secondary": {
+     "label": "查看頁面",
+     "href": "/zh/asso-hd-university-progression/"
+    }
+   }
+  ],
+  [
+   "DSE入學",
+   "DSE直入",
+   "HKDSE",
+   "<p>澳洲大學接受 HKDSE 申請本科，一般按 4 個核心科目加選修科計分；分數線逐校逐課程公佈。</p>",
+   {
+    "chips": [
+     "HKDSE",
+     "本科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyaustralia.gov.au"
+    },
+    "id": "topic-2",
+    "note": "核心科目只有 Level 3 左右時，先比較預科、文憑及直入課程，再決定申請組合。"
+   }
+  ],
+  [
+   "DSE入學",
+   "雅思要求",
+   "英語",
+   "<p>本科直入多要求 IELTS 6.0–6.5，單項 6.0 左右；教育、護理、法律等專業可更高。</p>",
+   {
+    "chips": [
+     "IELTS",
+     "單項分"
+    ]
+   }
+  ],
+  [
+   "DSE入學",
+   "轉校安排",
+   "在讀生",
+   "<p>已在澳洲讀書想轉校或轉專業：先處理原校釋放、課程學分及簽證條件。</p>",
+   {
+    "chips": [
+     "轉校",
+     "轉專業"
+    ],
+    "secondary": {
+     "label": "查看頁面",
+     "href": "/zh/services/australia-transfer-release-support/"
+    }
+   }
+  ],
+  [
+   "DSE入學",
+   "護理升學",
+   "護理",
+   "<p>澳洲護理學士、碩士及註冊要求，按州份查課程。</p>",
+   {
+    "chips": [
+     "護理",
+     "註冊"
+    ],
+    "secondary": {
+     "label": "查看頁面",
+     "href": "/zh/nursing/australia/"
+    }
+   }
+  ],
+  [
+   "簽證費用",
+   "學生簽證",
+   "500 簽證",
+   "<p>2026 年 7 月 1 日起，學生簽證（500）主申請人申請費為 AUD 2,500；只讀英語或非學位課程另設較低費用。</p>",
+   {
+    "chips": [
+     "AUD 2,500"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyaustralia.gov.au/en/Agent-Hub/agent-news-index/student-visa-application-charge-increase"
+    },
+    "id": "topic-3",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Study Australia：Student Visa Application Charge increase</p><p>學生簽證申請費自 2026 年 7 月 1 日起由 AUD 2,000 調升至 AUD 2,500。</p><p>單獨就讀英語課程（ELICOS）或非學位課程的申請人另有 AUD 2,050 的收費檔次。</p><p class=\"cd-source\">核對：2026-12-02。以上為官方頁面相關內容的中文整理，非官方譯文；遞交前以官方最新公佈為準。</p>"
+   }
+  ],
+  [
+   "簽證費用",
+   "資金證明",
+   "生活費",
+   "<p>須證明可支付學費、生活費及旅費；單人一年生活費基準為 AUD 29,710。</p>",
+   {
+    "chips": [
+     "AUD 29,710／年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "secondary": {
+     "label": "查看頁面",
+     "href": "/zh/services/australia-student-visa-funds/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Home Affairs 學生簽證資金要求</p><p>財力證明一般包括第一年學費、12 個月生活費及旅費；主申請人 12 個月生活費基準為 AUD 29,710。</p><p>家屬同行另加金額；具體可接受的資金形式以簽證頁面清單為準。</p><p class=\"cd-source\">核對：2026-12-02。以上為官方頁面相關內容的中文整理，非官方譯文；遞交前以官方最新公佈為準。</p>"
+   }
+  ],
+  [
+   "簽證費用",
+   "英語門檻",
+   "簽證",
+   "<p>學生簽證英語門檻：直入主課程 IELTS 6.0；打包 ELICOS 5.0；預科或銜接課程 5.5（或同等成績）。</p>",
+   {
+    "chips": [
+     "6.0",
+     "5.5",
+     "5.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/english-language"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Home Affairs／Study Australia 英語要求</p><p>學生簽證最低成績由 IELTS 5.5 提高至 6.0（或同等）。</p><p>主課程前讀 ELICOS 的最低成績為 IELTS 5.0；含英語培訓的大學預科或銜接課程為 IELTS 5.5。</p><p>這是簽證門檻；大學入學英語要求通常更高，須另外滿足。</p><p class=\"cd-source\">核對：2026-12-02。以上為官方頁面相關內容的中文整理，非官方譯文；遞交前以官方最新公佈為準。</p>"
+   }
+  ],
+  [
+   "簽證費用",
+   "招生總額",
+   "2027",
+   "<p>2027 年新入學國際生規劃總額維持 295,000，與 2026 年相同；TAFE 學生不計入。</p>",
+   {
+    "chips": [
+     "295,000"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.education.gov.au/managed-system-international-education-2026"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 澳洲教育部 Managed system for international education</p><p>政府公佈 2027 年國家規劃總額（National Planning Level）為 295,000，與 2026 年持平。</p><p>2027 年在讀 TAFE 的學生豁免計入；院校 2027 年配額不會低於 2026 年。</p><p>總額通過學生簽證審理優先次序執行，熱門院校接近配額時審理可能變慢，宜提早申請。</p><p class=\"cd-source\">核對：2026-12-02。以上為官方頁面相關內容的中文整理，非官方譯文；遞交前以官方最新公佈為準。</p>"
+   }
+  ],
+  [
+   "畢業工作",
+   "畢業工簽",
+   "485 簽證",
+   "<p>學士或授課碩士畢業一般可留 2 年工作，研究碩士及博士 3 年；香港特區護照及 BNO 持有人可留 5 年。</p>",
+   {
+    "chips": [
+     "2–5 年",
+     "IELTS 6.5"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485"
+    },
+    "id": "topic-6",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Study Australia：Temporary Graduate visa (subclass 485)</p><p>申請人一般須在申請時 35 歲或以下；香港特區護照及 BNO 持有人年齡上限為 50 歲，並可停留 5 年。</p><p>英語要求為 IELTS 6.5，各單項不低於 5.5（或同等），成績須在申請前 12 個月內取得。</p><p>2026 年 7 月 1 日起主申請人申請費為 AUD 5,750。</p><p class=\"cd-source\">核對：2026-12-02。以上為官方頁面相關內容的中文整理，非官方譯文；遞交前以官方最新公佈為準。</p>"
+   }
+  ],
+  [
+   "畢業工作",
+   "地區加簽",
+   "第二次 485",
+   "<p>在指定地區院校畢業並在地區居住滿 2 年，可申請第二次 485 多留 1–2 年。</p>",
+   {
+    "chips": [
+     "地區",
+     "1–2 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485"
+    }
+   }
+  ],
+  [
+   "畢業工作",
+   "打工度假",
+   "工作假期",
+   "<p>不讀書也可先用工作假期體驗澳洲，再決定是否升學。</p>",
+   {
+    "chips": [
+     "工作假期"
+    ],
+    "secondary": {
+     "label": "查看頁面",
+     "href": "/zh/services/australia-working-holiday/"
+    }
+   }
+  ],
+  [
+   "OTC服務",
+   "免費代辦",
+   "服務費用",
+   "<p>大多數合適的澳洲大學課程可免費代辦，逐校確認合作及服務範圍；不適用的課程先報價後服務。申請費（如院校收取）、簽證費、海外學生醫保、學費、翻譯公證等第三方費用按實際自付。</p>",
+   {
+    "chips": [
+     "先確認後服務"
+    ],
+    "secondary": {
+     "label": "收費標準",
+     "href": "/zh/application-fees/"
+    },
+    "id": "topic-7"
+   }
+  ],
+  [
+   "OTC服務",
+   "申請步驟",
+   "流程",
+   "<p>① 交代成績、英語及預算 → ② 比較直入、預科、文憑 → ③ 準備材料並遞交 → ④ 收 Offer、交按金拿 CoE → ⑤ 學生簽證與行前準備。</p>",
+   {
+    "chips": [
+     "5 步"
+    ]
+   }
+  ],
+  [
+   "OTC服務",
+   "悉尼辦公",
+   "當地支援",
+   "<p>OTC 在倫敦及悉尼 Balmain 設有辦公地址，可配合澳洲當地院校及入學後跟進。</p>",
+   {
+    "chips": [
+     "倫敦",
+     "悉尼"
+    ],
+    "secondary": {
+     "label": "查看頁面",
+     "href": "/zh/australia-office-presence/"
+    }
+   }
+  ],
+  [
+   "常見問題",
+   "英文唔夠",
+   "問答",
+   "<p>IELTS 6.5 已達多數本科直入門檻；擔心跟唔上，可先讀幾週學術英語，入學後用好大學的寫作支援。</p>",
+   {
+    "chips": [],
+    "id": "topic-5"
+   }
+  ],
+  [
+   "常見問題",
+   "識唔到人",
+   "問答",
+   "<p>參加迎新週、學會（society）及宿舍活動最易識朋友；揀主修本地生比例較高的課程，英語環境也更多。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "邊個城市",
+   "問答",
+   "<p>悉尼、墨爾本學校多、生活費高；布里斯本、阿德萊德、珀斯較平，地區院校畢業後另有居留優勢。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "幾時申請",
+   "問答",
+   "<p>主要 2 月及 7 月開學；熱門課程宜提前 6–9 個月申請，預留簽證審理時間。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ],
+ "summaryZh": "澳洲留學總覽：16 所大學、預科與文憑銜接、HKDSE 入學、學生簽證費用與資金、2027 招生總額及 485 畢業工簽；大多數合適大學課程免費代辦。"
+}

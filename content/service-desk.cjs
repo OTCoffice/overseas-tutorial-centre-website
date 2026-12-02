@@ -9,6 +9,8 @@ const groups=[
       ["學科選擇","/zh/subject-planning/","商科、文理工科、醫學、法律、藝術與設計等專業。"],
       ["平價留學","/zh/services/affordable-study-abroad/","低學費課程、政府獎學金、研究資助與帶薪培訓。"],
       ["芬蘭留學","/zh/study-in-finland/","2027 本科與碩士申請、學費獎學金、語言學分及畢業居留條件。"],
+      ["西班牙設計","/zh/services/spain-design-study/","室內設計：公立高等設計學院、室內高職、私立院校、專科學分認定與畢業居留。"],
+      ["澳洲留學","/zh/services/australia-study/","16 所大學、預科文憑、DSE 入學、學生簽證與 485 畢業工簽。"],
       ["紐國留學","/zh/services/new-zealand-study/","中學、8 所大學、護理社工升學、語言短期項目與學生簽證。"],
       ["大馬留學","/zh/services/malaysia-study/","TAR UMT、UM、UTM、USM 課程比較、申請路徑與完整預算。"],
       ["公費留學","/zh/government-scholarships/","按目的地、學位與中國大陸、香港、台灣申請渠道查找。"],
