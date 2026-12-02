@@ -3,6 +3,7 @@ const a = require('./ireland-care-worker.json');
 const W = '/zh/services/ireland-care-worker/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/immigration-alliance/">移民聯盟</a> / ');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = ['崗位類型', '薪資門檻', '申請條件', '辦理流程', '費用預算', '居留入籍', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
