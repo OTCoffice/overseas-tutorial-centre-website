@@ -34,6 +34,7 @@ const groups=[
       ["轉專業","/zh/services/change-of-major/","校內轉科、先修課、學分抵免與修業安排；初步諮詢免費。"],
       ["學分抵免","/insights/credit-alliance/","學分抵免、轉學插班、課程對照、RPL 與修業預算。"],
       ["Asso升學","/zh/asso-hd-university-progression/","轉科、選校、入學年級與英文要求。"],
+      ["HND銜接","/zh/services/btec-hnd-progression/","BTEC HND 升讀英國 top-up、港澳台及內地學位路線。"],
       ["日本本科","/zh/services/japan-undergraduate-application/","EJU、校內考、國立學費與 JASSO 獎學金。"],
       ["英授目錄","/zh/services/japan-sgu-planning/","日本本科與碩博英語授課學位資料。"],
       ["日本SGU","/zh/services/japan-sgu/","本科與修士申請、英文文書、研究計畫與面試準備。"]

@@ -1,0 +1,1117 @@
+{
+ "slug": "btec-hnd-progression",
+ "path": "/zh/services/btec-hnd-progression/",
+ "name": "BTEC HND 銜接",
+ "titleZh": "BTEC HND 銜接｜英國 Top-up、香港澳門台灣及內地升學路線｜海外督導 OTC",
+ "summaryZh": "BTEC HND（Level 5）相當英國本科首兩年，可升讀 top-up 一年拿學士。比較英國、香港、澳門、台灣及內地升學路線、入學年級、學費與官方要求。",
+ "shareImageZh": "/assets/social/btec-hnd-progression-share-20261202.png",
+ "socialImageVersion": "v=20261202-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "BTEC HND 銜接",
+ "checked": "2026-12-02",
+ "programmes": [
+  {
+   "id": "hnd-level",
+   "subject": "base",
+   "region": "英國 · Pearson",
+   "code": "HND 定位",
+   "title": "RQF 第 5 級",
+   "badge": "先讀懂",
+   "url": "https://www.pearson.com/content/dam/global-store/global/btec-int/progression-recognition/hn-equivalency.pdf",
+   "intro": "HND 不是預科：在英國框架屬第 5 級，相當本科首兩年，一般可銜接本科最後一年。",
+   "duration": "兩年全日制",
+   "background": "完成 HND 並取得成績單",
+   "language": "視乎下一步院校",
+   "deadline": "—",
+   "details": [
+    [
+     "學歷級別",
+     "Pearson 文件引述英國學歷框架：HNC 屬第 4 級，相當本科第一年；HND 屬第 5 級，相當本科首兩年，持有人一般可升讀本科後段。"
+    ],
+    [
+     "常見誤解",
+     "預科（Foundation）屬本科前的銜接課程；HND 已是高等教育第 5 級，申請時應按「Level 5／高年級入學」處理，不要按預科學歷申請一年級。"
+    ]
+   ],
+   "sources": [
+    [
+     "Pearson：HN equivalency",
+     "https://www.pearson.com/content/dam/global-store/global/btec-int/progression-recognition/hn-equivalency.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "degree-finder",
+   "subject": "base",
+   "region": "全球 · Pearson",
+   "code": "銜接查詢",
+   "title": "Degree Finder",
+   "badge": "官方工具",
+   "url": "https://qualifications.pearson.com/en/support/support-for-you/progression-recognition/higher-education-institutions.html",
+   "intro": "Pearson 官方升學路線資料庫，可按 HND 科目查合作大學及入讀年級。",
+   "duration": "—",
+   "background": "已讀或已完成 HND",
+   "language": "按各校",
+   "deadline": "長期開放",
+   "details": [
+    [
+     "用途",
+     "Pearson 表示與全球大學合作建立 BTEC Higher Nationals 升學路線，可查合作院校、科目及入讀年級。"
+    ],
+    [
+     "怎樣用",
+     "先選 HND 科目（如 Business），再看院校接受第 5 級還是第 6 級入讀；最後以大學課程頁為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "Pearson：Progression & recognition",
+     "https://qualifications.pearson.com/en/support/support-for-you/progression-recognition/higher-education-institutions.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "merit-profile",
+   "subject": "base",
+   "region": "英國 · Middlesex 例子",
+   "code": "成績分檔",
+   "title": "Pass／Merit",
+   "badge": "影響年級",
+   "url": "https://www.mdx.ac.uk/business-partnerships/academic-partnerships/pearson-edexcel-hnd-top-up-partnership/",
+   "intro": "部分大學按 HND 成績檔決定入讀年級：Merit／Distinction 入最後一年，Pass 可能入第二年。",
+   "duration": "—",
+   "background": "HND 整體成績檔",
+   "language": "按課程",
+   "deadline": "—",
+   "details": [
+    [
+     "官方例子",
+     "Middlesex 與 Pearson 的 HND 銜接合作列明：取得 Pass 成績檔一般入 Level 5（第二年）；取得 Merit 或 Distinction 成績檔可入 Level 6（第三年）。"
+    ],
+    [
+     "對你的意思",
+     "最後一年成績很關鍵。若想一年拿學位，盡量拉高整體成績檔，並保留完整成績單和單元列表。"
+    ]
+   ],
+   "sources": [
+    [
+     "Middlesex：Pearson HND Top-up Partnership",
+     "https://www.mdx.ac.uk/business-partnerships/academic-partnerships/pearson-edexcel-hnd-top-up-partnership/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "english-b2",
+   "subject": "base",
+   "region": "英國 · GOV.UK",
+   "code": "英語門檻",
+   "title": "學位級 B2",
+   "badge": "簽證",
+   "url": "https://www.gov.uk/student-visa/knowledge-of-english",
+   "intro": "赴英讀 top-up 屬學位級課程，學生簽證英語要求為 CEFR B2；學校分數要求另計。",
+   "duration": "—",
+   "background": "持 CAS 申請學生簽證",
+   "language": "CEFR B2（學位級）",
+   "deadline": "按 CAS 開課日",
+   "details": [
+    [
+     "簽證英語",
+     "GOV.UK 列明：學位級或以上課程須達 CEFR B2，學位以下為 B1。由高等院校擔保時，學校可自行評估英語能力。"
+    ],
+    [
+     "學校要求",
+     "簽證門檻不等於學校錄取分數，商科 top-up 常見要求以各課程頁為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "GOV.UK：Knowledge of English",
+     "https://www.gov.uk/student-visa/knowledge-of-english"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "work-first",
+   "subject": "base",
+   "region": "就業考量",
+   "code": "先就業",
+   "title": "HND 直接工作",
+   "badge": "自行評估",
+   "url": "",
+   "intro": "Pearson 定位 HND 可直接就業或升學；但內地及香港不少職位以學士學位作基本門檻。",
+   "duration": "—",
+   "background": "已完成 HND",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "怎樣判斷",
+     "先列 5–10 個目標職位，看招聘要求寫「本科／學士」還是「大專／同等學歷」。多數要求學士的，先拿學位再求職較划算。"
+    ],
+    [
+     "邊讀邊做",
+     "英國及香港都有兼讀 top-up，可邊工作邊完成學位；見「線上兼讀」及「香港銜接」頁籤。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "ugm-bm",
+   "subject": "uk",
+   "region": "英國 · Bolton",
+   "code": "Bolton",
+   "title": "商管 Top-up",
+   "badge": "免費代辦",
+   "url": "https://bolton.ac.uk/course/BAM007-F-UOB-TX",
+   "intro": "原 University of Bolton，2024 年 12 月改名；接受 HND 商管等第 5 級學歷，一年完成 BSc (Hons)。",
+   "duration": "1 年全日制",
+   "background": "HE5／HND Business 或相關",
+   "language": "以學校英語要求為準",
+   "deadline": "9 月及 1 月開課（按當年）",
+   "details": [
+    [
+     "入學要求",
+     "課程頁列明一般須完成相關第 5 級學歷，例如 Foundation Degree 或 HND Business Management；同等專業資格亦可考慮。"
+    ],
+    [
+     "學校名稱",
+     "UCAS 頁面註明學校於 2024 年 12 月獲准改名為 University of Greater Manchester，課程頁仍可在 bolton.ac.uk 查閱。"
+    ],
+    [
+     "OTC 服務",
+     "此校向 OTC 支付佣金，OTC 為其申請提供免費代辦；學費、簽證及生活費由申請人另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://bolton.ac.uk/course/BAM007-F-UOB-TX"
+    ],
+    [
+     "UCAS 課程頁",
+     "https://www.ucas.com/explore/courses/db4f19aa-4be8-4085-bf3e-2fac9e729fe6/business-management-top-up"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "ugm-finance",
+   "subject": "uk",
+   "region": "英國 · Bolton",
+   "code": "財務方向",
+   "title": "商管（財務）",
+   "badge": "免費代辦",
+   "url": "https://bolton.ac.uk/course/BAM044-P-UOB-TX",
+   "intro": "商管 top-up 的財務方向，畢業可獲 ACCA 部分考試豁免。",
+   "duration": "1 年全日制",
+   "background": "HND 商科或相關",
+   "language": "以學校要求為準",
+   "deadline": "按當年開課",
+   "details": [
+    [
+     "專業資格",
+     "課程頁列明此方向畢業生可獲 ACCA Diploma in Business and Accounting 豁免。"
+    ],
+    [
+     "其他方向",
+     "同校另有市場、人力資源、資訊系統、創業等 top-up 方向，選課以 HND 單元相關程度為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://bolton.ac.uk/course/BAM044-P-UOB-TX"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "ugm-fee",
+   "subject": "uk",
+   "region": "英國 · Bolton",
+   "code": "學費參考",
+   "title": "國際生學費",
+   "badge": "按官方",
+   "url": "https://bolton.ac.uk/course/BAM042-F-UOB-TX",
+   "intro": "同校商管（人力資源）top-up 2024/25 國際生學費列為 £15,950；新學年金額以課程頁為準。",
+   "duration": "1 年",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "已公布金額",
+     "課程頁列 2024/25 國際生學費 £15,950、本地生 £9,250。新學年學費請以最新課程頁為準。"
+    ],
+    [
+     "其他支出",
+     "另需簽證費、醫療附加費、住宿及生活費。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://bolton.ac.uk/course/BAM042-F-UOB-TX"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "gre-bm",
+   "subject": "uk",
+   "region": "英國 · 倫敦",
+   "code": "格林威治",
+   "title": "商管第三年",
+   "badge": "直入末年",
+   "url": "https://www.gre.ac.uk/undergraduate-courses/business-school/business-management-ba-hons-year-3-direct-entry.html",
+   "intro": "為已完成第 4、5 級學習的學生設計，直接入讀 Business Management 最後一年。",
+   "duration": "1 年全日制",
+   "background": "Level 4–5 商管學習",
+   "language": "以學校要求為準",
+   "deadline": "9 月開課",
+   "details": [
+    [
+     "入學對象",
+     "課程頁說明此課程供已完成兩年大學程度學習（Level 4 及 5）的本地或國際學生直入最後一年。"
+    ],
+    [
+     "學費",
+     "2026/27 國際生學費 £17,975、本地生 £9,790。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://www.gre.ac.uk/undergraduate-courses/business-school/business-management-ba-hons-year-3-direct-entry.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "gre-studies",
+   "subject": "uk",
+   "region": "英國 · 倫敦",
+   "code": "格林威治",
+   "title": "商業研究 Top-up",
+   "badge": "HND 適用",
+   "url": "https://www.gre.ac.uk/undergraduate-courses/business-school/business-studies-ba-hons-top-up",
+   "intro": "明確接受 HND、Foundation Degree 或兩年商管高等教育，一年補足榮譽學士。",
+   "duration": "1 年全日制",
+   "background": "HND 商科或相關",
+   "language": "以學校要求為準",
+   "deadline": "按當年開課",
+   "details": [
+    [
+     "入學對象",
+     "課程頁列明供持 Foundation Degree、HND 或兩年商業／管理高等教育學歷人士升讀榮譽學士。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://www.gre.ac.uk/undergraduate-courses/business-school/business-studies-ba-hons-top-up"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "gre-acc",
+   "subject": "uk",
+   "region": "英國 · 倫敦",
+   "code": "格林威治",
+   "title": "商業與會計",
+   "badge": "只收國際",
+   "url": "https://www.gre.ac.uk/undergraduate-courses/business-school/business-accounting-year-3-direct-entry/2026",
+   "intro": "Business with Accounting 第三年直入，只供海外學生申請。",
+   "duration": "1 年全日制",
+   "background": "兩年商科高等教育",
+   "language": "以學校要求為準",
+   "deadline": "9 月開課",
+   "details": [
+    [
+     "申請限制",
+     "UCAS 頁面列明此課程只供海外學生。"
+    ],
+    [
+     "學費",
+     "2026/27 國際生 £17,975。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://www.gre.ac.uk/undergraduate-courses/business-school/business-accounting-year-3-direct-entry/2026"
+    ],
+    [
+     "UCAS",
+     "https://digital.ucas.com/coursedisplay/courses/289870cb-d5bf-430c-87ec-a01a3bbcb3fb"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "mdx-topup",
+   "subject": "uk",
+   "region": "英國 · 倫敦",
+   "code": "密德薩斯",
+   "title": "HND 銜接",
+   "badge": "Pearson 合作",
+   "url": "https://www.mdx.ac.uk/business-partnerships/academic-partnerships/pearson-edexcel-hnd-top-up-partnership/",
+   "intro": "與 Pearson 合作的 HND 升學路線，涵蓋商科、電腦、媒體、設計等。",
+   "duration": "1–2 年",
+   "background": "HND 對應科目",
+   "language": "以學校要求為準",
+   "deadline": "按課程",
+   "details": [
+    [
+     "科目範圍",
+     "合作涵蓋藝術與設計、生物醫學、商科、兒童研究、電腦及媒體等本科課程。"
+    ],
+    [
+     "入讀年級",
+     "Pass 成績檔一般入第二年；Merit 或 Distinction 可入第三年。"
+    ]
+   ],
+   "sources": [
+    [
+     "Middlesex 合作頁",
+     "https://www.mdx.ac.uk/business-partnerships/academic-partnerships/pearson-edexcel-hnd-top-up-partnership/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "school-partner",
+   "subject": "uk",
+   "region": "你的學校",
+   "code": "學分互認",
+   "title": "校方合作院校",
+   "badge": "先問校方",
+   "url": "",
+   "intro": "在讀院校若有英國學分互認夥伴，通常是最省手續的一條：入讀年級和學分已預先對好。",
+   "duration": "按協議",
+   "background": "在讀 HND 學生",
+   "language": "按合作院校",
+   "deadline": "按校方通知",
+   "details": [
+    [
+     "要問清楚",
+     "合作院校名稱、入讀第幾年、成績要求、英語要求、學費、能否不去英國（例如在國內或香港完成）。"
+    ],
+    [
+     "比較",
+     "把合作院校條件與自行申請的院校對比，再決定。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hk-local",
+   "subject": "hk",
+   "region": "香港 · 身份",
+   "code": "本地身份",
+   "title": "香港永居",
+   "badge": "先核身份",
+   "url": "https://www.polyu.edu.hk/sft/admissions/undergraduate-programmes/",
+   "intro": "持香港永久性居民身份證，申請港校時一般屬本地生（無需學生簽證）。",
+   "duration": "—",
+   "background": "香港永久居民",
+   "language": "按課程",
+   "deadline": "—",
+   "details": [
+    [
+     "本地生定義",
+     "理大說明：本地學生指在港就讀無需學生簽證的人士。"
+    ],
+    [
+     "注意",
+     "本地生身份不等於學歷合資格；內地修讀的 HND 能否用作高年級入學，仍須逐校確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "理大說明",
+     "https://www.polyu.edu.hk/sft/admissions/undergraduate-programmes/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hku-senior",
+   "subject": "hk",
+   "region": "香港 · 港大",
+   "code": "港大插班",
+   "title": "Senior Year",
+   "badge": "名額受限",
+   "url": "https://www.admissions.hku.hk/apply/hong-kong-sub-degrees",
+   "intro": "港大高年級名額只供香港社區學院全日制副學士／高級文憑學生；其他學歷只能申請一年級。",
+   "duration": "2–3 年",
+   "background": "香港本地 AD／HD",
+   "language": "按學系",
+   "deadline": "按當年 Non-JUPAS",
+   "details": [
+    [
+     "資格",
+     "港大每年為香港社區學院全日制副學士或兩年制高級文憑學生預留高年級名額。"
+    ],
+    [
+     "對內地 HND 的意思",
+     "在內地修讀的 BTEC HND 不屬「香港社區學院」學歷，一般只能經非聯招申請一年級入學。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大：Hong Kong sub-degrees",
+     "https://www.admissions.hku.hk/apply/hong-kong-sub-degrees"
+    ],
+    [
+     "港大：資格說明",
+     "https://admissions.hku.hk/node/146"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "polyu-senior",
+   "subject": "hk",
+   "region": "香港 · 理大",
+   "code": "理大插班",
+   "title": "Non-JUPAS",
+   "badge": "一般不收",
+   "url": "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-general-entrance-requirements",
+   "intro": "高年級及 top-up 名額主要供副學士／高級文憑持有人；其他學歷一般不獲考慮。",
+   "duration": "2 年",
+   "background": "認可 AD／HD",
+   "language": "非英語授課須另交英語成績",
+   "deadline": "按當年 Non-JUPAS",
+   "details": [
+    [
+     "入學要求",
+     "須持認可院校相關高級文憑或副學士；其他學歷一般不考慮。"
+    ],
+    [
+     "英語",
+     "若 AD／HD 非英語授課，須另符合大學英語要求。"
+    ]
+   ],
+   "sources": [
+    [
+     "理大：General Entrance Requirements",
+     "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-general-entrance-requirements"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "cityu-senior",
+   "subject": "hk",
+   "region": "香港 · 城大",
+   "code": "城大插班",
+   "title": "Advanced Standing II",
+   "badge": "認可院校",
+   "url": "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission",
+   "intro": "收認可院校副學士／高級文憑應屆生或畢業生；本地與海外 AD／HD 亦可申請一年級。",
+   "duration": "2 年",
+   "background": "認可 AD／HD",
+   "language": "按學系",
+   "deadline": "按當年 Non-JUPAS",
+   "details": [
+    [
+     "高年級入學",
+     "城大歡迎大學認可的副學士或高級文憑應屆生或畢業生申請高年級入學（Advanced Standing II）。"
+    ],
+    [
+     "一年級入學",
+     "非聯招一年級亦接受香港或海外認可副學士／高級文憑學生。"
+    ]
+   ],
+   "sources": [
+    [
+     "城大：Senior Year",
+     "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission"
+    ],
+    [
+     "城大：Year 1",
+     "https://cityu.edu.hk/admo/admissions/non-jupas-year-1-admission"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hkbu-direct",
+   "subject": "hk",
+   "region": "香港 · 浸大",
+   "code": "浸大直報",
+   "title": "Non-JUPAS",
+   "badge": "認可院校",
+   "url": "https://admissions.hkbu.edu.hk/en/degree-diploma.html",
+   "intro": "本地及非本地副學士／高級文憑學生可直接報名；資助高年級名額主要給本地 AD／HD。",
+   "duration": "2–4 年",
+   "background": "認可院校 AD／HD",
+   "language": "按課程",
+   "deadline": "按當年 Non-JUPAS",
+   "details": [
+    [
+     "申請對象",
+     "浸大接受認可院校全日制副學士或高級文憑在讀生及畢業生經直接報名申請。"
+    ],
+    [
+     "高年級名額",
+     "政府資助高年級名額供本地副學士／高級文憑學生作銜接。"
+    ]
+   ],
+   "sources": [
+    [
+     "浸大：Direct Admissions",
+     "https://admissions.hkbu.edu.hk/en/degree-diploma.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hkmu-senior",
+   "subject": "hk",
+   "region": "香港 · 都大",
+   "code": "都大插班",
+   "title": "直接申請",
+   "badge": "自資大學",
+   "url": "https://admissions.hkmu.edu.hk/?p=41993",
+   "intro": "本港最大自資大學，本地申請人可經網上直接申請學士高年級入學。",
+   "duration": "2 年",
+   "background": "AD／HD 或同等",
+   "language": "按課程",
+   "deadline": "每年約 11 月起接受申請",
+   "details": [
+    [
+     "申請方式",
+     "都大網站分本地非聯招、內地高考及非本地直接申請；本地申請人可申請一年級或高年級入學。"
+    ],
+    [
+     "先問清楚",
+     "內地 HND 是否獲接納作高年級入學，報名前以電郵向招生處確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "都大：Non-JUPAS (Local)",
+     "https://admissions.hkmu.edu.hk/?p=41993"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "speed-bba",
+   "subject": "hk",
+   "region": "香港 · 理大 SPEED",
+   "code": "理大SPEED",
+   "title": "BBA Top-up",
+   "badge": "理大頒授",
+   "url": "https://www.speed-polyu.edu.hk/admission/entrance-requirement/polyu-speed-articulation-top-up-degree-programmes",
+   "intro": "自資學士銜接課程，學位由理大頒授；接受副學士、高級文憑或同等學歷。",
+   "duration": "全日制約 2 年／兼讀",
+   "background": "AD／HD 或同等",
+   "language": "非英語授課者另核",
+   "deadline": "按當年招生",
+   "details": [
+    [
+     "入學要求",
+     "持認可副學士、高級文憑或同等學歷（商科相關）；非商科可能須修基礎科。"
+    ],
+    [
+     "獎學金",
+     "2026/27 入學學生最高可獲合共 HK$110,000 獎學金。"
+    ],
+    [
+     "內地學歷",
+     "以內地學歷申請須按要求提交學信網認證報告。"
+    ]
+   ],
+   "sources": [
+    [
+     "SPEED：入學要求",
+     "https://www.speed-polyu.edu.hk/admission/entrance-requirement/polyu-speed-articulation-top-up-degree-programmes"
+    ],
+    [
+     "SPEED：所需文件",
+     "https://www.speed-polyu.edu.hk/admission/application-procedures/supporting-documents-polyu-speed-articulation-top-up-degree-programmes"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "space-plymouth",
+   "subject": "hk",
+   "region": "香港 · 港大 SPACE",
+   "code": "普利茅斯",
+   "title": "商管兼讀 Top-up",
+   "badge": "兼讀",
+   "url": "https://hkuspace.hku.hk/prog/bsc-hons-business-management",
+   "intro": "港大 SPACE 與英國 Plymouth 合辦 BSc (Hons) Business Management 兼讀銜接，3 月及 9 月開課。",
+   "duration": "兼讀",
+   "background": "商科 AD／HD；其他個案考慮",
+   "language": "英語授課",
+   "deadline": "3 月及 9 月開課",
+   "details": [
+    [
+     "學費",
+     "課程費 HK$110,250（分三期），報名費 HK$200，均可能調整。"
+    ],
+    [
+     "資格",
+     "須持商科相關高級文憑或副學士；其他課程畢業生按個別情況考慮。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大 SPACE 課程頁",
+     "https://hkuspace.hku.hk/prog/bsc-hons-business-management"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "space-ic",
+   "subject": "hk",
+   "region": "香港 · 港大 SPACE",
+   "code": "國際學院",
+   "title": "全日制 Top-up",
+   "badge": "英澳學位",
+   "url": "https://ic.hkuspace.hku.hk/",
+   "intro": "與英國及澳洲大學合辦全日制銜接學位，修讀期 10–24 個月。",
+   "duration": "10–24 個月",
+   "background": "AD／HD 畢業生",
+   "language": "英語授課",
+   "deadline": "約 3 月及 5–6 月收生",
+   "details": [
+    [
+     "課程",
+     "國際學院為副學位畢業生開辦全日制學士課程，合作院校包括 Middlesex、Ulster 等。"
+    ],
+    [
+     "申請",
+     "校內生有預留回覆期；外校及非本地學歷可否入讀以學院審核為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "國際學院",
+     "https://ic.hkuspace.hku.hk/"
+    ],
+    [
+     "2026/27 招生",
+     "https://ic.hkuspace.hku.hk/news-events/consultation-sessions-and-events/tts-2026-27-reply-form-2026may-jun"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "um",
+   "subject": "mt",
+   "region": "澳門 · 澳大",
+   "code": "澳門大學",
+   "title": "學士入學",
+   "badge": "GPA 3.0",
+   "url": "https://reg.um.edu.mo/?p=3114",
+   "intro": "副學士／高級文憑畢業或應屆生可申請學士課程，累積 GPA 須達 3.0／4.0。",
+   "duration": "按課程",
+   "background": "AD／HD 持有人或應屆生",
+   "language": "按課程",
+   "deadline": "按當年招生期",
+   "details": [
+    [
+     "資格",
+     "須已完成或即將完成副學士或高級文憑，累積 GPA 達 3.0（4 分制）。"
+    ],
+    [
+     "所需文件",
+     "在讀證明、成績單、畢業證書；HND 能否等同 AD／HD 須向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "澳大入學途徑",
+     "https://reg.um.edu.mo/?p=3114"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "must",
+   "subject": "mt",
+   "region": "澳門 · 科大",
+   "code": "澳門科大",
+   "title": "直接入學",
+   "badge": "港台生",
+   "url": "https://www.must.edu.mo/images/Admission/files/ENG_admission_regulations.pdf",
+   "intro": "持香港身份證者屬港台生；副學士畢業生可經「直接入學」報讀學士課程。",
+   "duration": "4 年（學分抵免另議）",
+   "background": "AD／HD 畢業",
+   "language": "按課程",
+   "deadline": "按當年入學規則",
+   "details": [
+    [
+     "申請方式",
+     "科大常見問題列明，持副學士畢業證書者可透過「直接入學」報讀學士學位課程。"
+    ],
+    [
+     "學分",
+     "入學後學分轉移按校方規定辦理。"
+    ]
+   ],
+   "sources": [
+    [
+     "入學規則 2026",
+     "https://www.must.edu.mo/images/Admission/files/ENG_admission_regulations.pdf"
+    ],
+    [
+     "常見問題",
+     "https://www.must.edu.mo/images/Admission/files/報讀本科課程常見問題非內地生適用_v202006.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "tw-2tech",
+   "subject": "mt",
+   "region": "台灣 · 海聯會",
+   "code": "港二技",
+   "title": "二年制學士班",
+   "badge": "須港學歷",
+   "url": "https://cmn-hant.overseas.ncnu.edu.tw/wp-content/uploads/2024/10/16_114香港二技簡章.pdf",
+   "intro": "香港全日制副學士／高級文憑可免試升讀科大二年制學士班，從三年級讀起。",
+   "duration": "2 年",
+   "background": "香港全日制 AD／HD",
+   "language": "中文授課為主",
+   "deadline": "約 2–3 月報名",
+   "details": [
+    [
+     "資格",
+     "簡章對象為取得全日制副學士或高級文憑的香港學生，在台修業兩年期滿可獲學士學位。"
+    ],
+    [
+     "對內地 HND",
+     "在內地修讀的 BTEC HND 是否符合「港二技」學歷要求，須先向海聯會確認。"
+    ],
+    [
+     "身份",
+     "須持香港永久性居民身份證，並符合連續居留境外年期。"
+    ]
+   ],
+   "sources": [
+    [
+     "港二技簡章（2025）",
+     "https://cmn-hant.overseas.ncnu.edu.tw/wp-content/uploads/2024/10/16_114香港二技簡章.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "tw-bachelor",
+   "subject": "mt",
+   "region": "台灣 · 海聯會",
+   "code": "台灣學士",
+   "title": "一年級＋抵免",
+   "badge": "另一途徑",
+   "url": "https://cmn-hant.overseas.ncnu.edu.tw/wp-content/uploads/2024/10/16_114香港二技簡章.pdf",
+   "intro": "副學士／高級文憑持有人也可按學士班簡章申請，入學後按校規申請抵免學分及提高編級。",
+   "duration": "4 年（抵免後可縮短）",
+   "background": "中學畢業以上",
+   "language": "中文授課為主",
+   "deadline": "個人申請約 11–12 月",
+   "details": [
+    [
+     "規定",
+     "港二技簡章註明：具副學士或高級文憑者，可另依學士班簡章申請，以分發一年級或僑先部為限，入學後可申請抵免學分及提高編級。"
+    ]
+   ],
+   "sources": [
+    [
+     "海聯會簡章",
+     "https://cmn-hant.overseas.ncnu.edu.tw/wp-content/uploads/2024/10/16_114香港二技簡章.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "cn-liankao",
+   "subject": "cn",
+   "region": "內地 · 聯招",
+   "code": "聯招本科",
+   "title": "本科一年級",
+   "badge": "須考試",
+   "url": "https://www.hkeaa.edu.hk/DocLibrary/ipe/jee/faq_jee_2025.pdf",
+   "intro": "持香港身份證及回鄉證，具高中或以上學歷，可報考港澳台聯招讀內地本科。",
+   "duration": "4 年",
+   "background": "高中或以上；港澳身份證＋回鄉證",
+   "language": "中文",
+   "deadline": "每年約 3 月報名",
+   "details": [
+    [
+     "報考資格",
+     "考評局常見問題列明：須持有效香港身份證及回鄉證或港澳居民居住證，並具中六／高三或更高學歷。"
+    ],
+    [
+     "注意",
+     "聯招錄取為本科一年級，HND 學分能否抵免按各校規定。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：聯招常見問題",
+     "https://www.hkeaa.edu.hk/DocLibrary/ipe/jee/faq_jee_2025.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "cn-zsb",
+   "subject": "cn",
+   "region": "內地 · 專升本",
+   "code": "專升本",
+   "title": "統招學籍",
+   "badge": "先核學籍",
+   "url": "",
+   "intro": "內地專升本一般只收有統招專科學籍的學生；BTEC 證書本身不是專科學歷。",
+   "duration": "2 年",
+   "background": "統招專科學籍",
+   "language": "—",
+   "deadline": "按各省考試院",
+   "details": [
+    [
+     "先核學籍",
+     "登入學信網查自己有沒有專科學籍。有學籍：可按所在省份專升本政策報考；只有 BTEC 證書：一般不符合資格。"
+    ],
+    [
+     "按官方",
+     "各省政策不同，以省教育考試院公布為準。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "cn-cscse",
+   "subject": "cn",
+   "region": "內地 · 認證",
+   "code": "學位認證",
+   "title": "中留服",
+   "badge": "回國就業",
+   "url": "https://www.cscse.edu.cn/",
+   "intro": "英國或香港 top-up 學位回內地就業、考公或落戶，一般需辦國（境）外學歷學位認證。",
+   "duration": "—",
+   "background": "已取得學士學位",
+   "language": "—",
+   "deadline": "畢業後申請",
+   "details": [
+    [
+     "用途",
+     "內地用人單位常要求教育部留學服務中心的學歷學位認證。"
+    ],
+    [
+     "讀前先問",
+     "選擇線上、兼讀或跨境授課課程前，先查中留服對該授課方式的認證要求。"
+    ]
+   ],
+   "sources": [
+    [
+     "中國留學網",
+     "https://www.cscse.edu.cn/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "arden-online",
+   "subject": "online",
+   "region": "英國 · 線上",
+   "code": "Arden 大學",
+   "title": "商管 Top-up",
+   "badge": "可線上讀",
+   "url": "https://arden.ac.uk/our-courses/undergraduate/degree-top-ups/ba-hons-business-top-up",
+   "intro": "BA (Hons) Business Management (Top-Up)：全日制一年，或線上兼讀 1 年以上；不設考試。",
+   "duration": "1 年／兼讀 1 年+",
+   "background": "HND 商科或相關",
+   "language": "以學校要求為準",
+   "deadline": "多個開課期",
+   "details": [
+    [
+     "授課方式",
+     "可在伯明翰、利茲、倫敦、曼徹斯特等校區或線上修讀；課程不設考試。"
+    ],
+    [
+     "入學要求",
+     "一般須持相關 HND 或同等學歷。"
+    ],
+    [
+     "認證提醒",
+     "線上學位回內地用途前，先查中留服認證要求。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://arden.ac.uk/our-courses/undergraduate/degree-top-ups/ba-hons-business-top-up"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "arden-finance",
+   "subject": "online",
+   "region": "英國 · 線上",
+   "code": "Arden 大學",
+   "title": "會計與財務",
+   "badge": "兼讀",
+   "url": "https://arden.ac.uk/our-courses/undergraduate/degree-top-ups/ba-hons-business-finance-top-up",
+   "intro": "商管（會計與財務）top-up，線上兼讀 1 年以上。",
+   "duration": "兼讀 1 年+",
+   "background": "HND 商科",
+   "language": "以學校要求為準",
+   "deadline": "多個開課期",
+   "details": [
+    [
+     "授課方式",
+     "經 Arden 線上平台 ilearn 修讀。"
+    ],
+    [
+     "同類方向",
+     "另有市場、人力資源、旅遊等方向。"
+    ]
+   ],
+   "sources": [
+    [
+     "課程頁",
+     "https://arden.ac.uk/our-courses/undergraduate/degree-top-ups/ba-hons-business-finance-top-up"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "space-pt",
+   "subject": "online",
+   "region": "香港 · 兼讀",
+   "code": "邊做邊讀",
+   "title": "香港兼讀 Top-up",
+   "badge": "在職可讀",
+   "url": "https://hkuspace.hku.hk/prog/bsc-hons-business-management",
+   "intro": "想先工作的話，香港兼讀銜接課程可晚間或週末上課，例如港大 SPACE × Plymouth、理大 SPEED 兼讀 BBA。",
+   "duration": "兼讀",
+   "background": "AD／HD 或同等",
+   "language": "英語授課",
+   "deadline": "3 月／9 月等",
+   "details": [
+    [
+     "例子",
+     "港大 SPACE × Plymouth 商管兼讀；理大 SPEED 有多個兼讀 BBA 課程。"
+    ],
+    [
+     "費用",
+     "兼讀總學費一般以整個課程計，報名前看最新收費。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大 SPACE",
+     "https://hkuspace.hku.hk/prog/bsc-hons-business-management"
+    ],
+    [
+     "理大 SPEED",
+     "https://www.speed-polyu.edu.hk/admission/entrance-requirement/polyu-speed-articulation-top-up-degree-programmes"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "othm-l6",
+   "subject": "online",
+   "region": "英國 · OTHM",
+   "code": "OTHM 六級",
+   "title": "第 6 級文憑",
+   "badge": "非學位",
+   "url": "https://othm.org.uk/",
+   "intro": "OTHM Level 6 屬英國受規管第 6 級文憑，可線上修讀；它是文憑不是學士學位，部分大學接受用作申請碩士。",
+   "duration": "約 1 年",
+   "background": "第 5 級或相關學歷",
+   "language": "英語",
+   "deadline": "全年開課",
+   "details": [
+    [
+     "定位",
+     "屬 RQF 第 6 級受規管資格，不等於學士學位證書。"
+    ],
+    [
+     "用途",
+     "部分大學接受作碩士入學資格，須逐校確認；OTC 為 OTHM 認可中心，可提供課程。"
+    ]
+   ],
+   "sources": [
+    [
+     "OTHM 官方網站",
+     "https://othm.org.uk/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  }
+ ],
+ "guide": [
+  {
+   "id": "fees",
+   "tab": "fee",
+   "title": "費用服務",
+   "desc": "<p>OTC 合作並向 OTC 支付佣金的英國院校（如大曼徹斯特大學，原 Bolton），申請免費代辦。其他院校及香港、澳門、台灣課程按目標院校和課程逐項報價，先報價後開始。</p><p>學費、報名費、簽證費、學歷認證費及生活費由申請人直接向院校或機構繳付，不包括在 OTC 服務費內。</p>"
+  },
+  {
+   "id": "steps",
+   "tab": "apply",
+   "title": "申請步驟",
+   "desc": "<ol><li>整理 HND 成績單、單元列表、在讀證明及身份證件。</li><li>確認想不想離開內地或香港、預算、英語成績。</li><li>按本頁頁籤列出 3–5 個目標課程，逐一核對入讀年級及學歷是否被接受。</li><li>準備個人陳述、推薦信及英語成績後遞交申請。</li><li>收到錄取後，按地區辦理簽證或入學手續。</li></ol>"
+  },
+  {
+   "id": "checks",
+   "tab": "check",
+   "title": "先核三點",
+   "desc": "<p><b>學歷類型：</b>在內地修讀的 BTEC HND 不等於香港社區學院的副學士或高級文憑；港大、理大等資助高年級名額可能不適用。</p><p><b>成績檔：</b>Pass 與 Merit／Distinction 可能決定入第二年還是最後一年。</p><p><b>認證：</b>學位將來在哪裡用，就先查那裡的認證要求。</p>"
+  }
+ ]
+}
