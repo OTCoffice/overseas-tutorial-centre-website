@@ -8,7 +8,7 @@ module.exports = () => {
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '工簽目錄', subtitle: '崗位、年薪門檻、條件、流程、費用與居留；按頁籤篩選，或搜尋關鍵詞。',
+    title: '工簽資料', subtitle: '崗位、年薪門檻、條件、流程、費用與居留；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋 年薪、QQI、Stamp 4', groupTitle: '工簽資料',
     tabs, tipLabel: '先說清楚', tip: '必須由愛爾蘭雇主聘用；工作許可由政府審批，沒有人能保證批出。',
     cards
