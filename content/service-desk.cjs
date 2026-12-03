@@ -59,6 +59,7 @@ const groups=[
       ["設計申請","/zh/services/design-application-coaching/","選校、作品集、語言與文件的申請計畫。"],
       ["動畫作品","/zh/services/animation-portfolio-support/","動畫升學初評、作品規劃、導師匹配與面談準備。"],
       ["德國雙元","/zh/services/germany-ausbildung/","職業培訓、德語、申請材料及中介合約查核。"],
+      ["動物護理","/zh/services/germany-animal-care-ausbildung/","德國動物護理員雙元制：動物園、收容寄養、實驗臨床三方向，培訓位與簽證。"],
       ["哥廷雙元","哥廷雙元","哥廷根一帶 2027 年職業培訓與雙元本科名額、津貼及簽證要求。"]
     ]],
     ["application-documents","申請文書",[
@@ -107,6 +108,7 @@ const groups=[
       ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
       ["紅白紅卡","/zh/services/austria-red-white-red-card/","奧地利打分制工作居留：緊缺職業、薪資門檻、家屬團聚與 5 年永居。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
+      ["紐國工簽","/zh/services/new-zealand-aewv/","紐西蘭認證雇主工作簽證：技能等級、英語要求、可做工作、居留年限與家屬。"],
       ["美國SWT","/zh/us-swt-work-travel-support/","資格、主辦機構、職位、成本、簽證面談與行前準備。"],
       ["營地工作","/zh/services/us-camp-work/","美國營地帶隊與後勤、機構、費用及申請準備。"],
       ["互惠生","/zh/services/au-pair-support/","選國、申請材料、家庭面試與行前準備；按國家核對機構與費用。"],

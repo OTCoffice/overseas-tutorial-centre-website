@@ -1187,5 +1187,27 @@
    "入境前不強制德語",
    "家屬團聚 5 年永居"
   ]
- }
+ },
+  {
+    "route": "/zh/services/germany-animal-care-ausbildung/",
+    "slug": "germany-animal-care-ausbildung",
+    "head": "德國動物護理培訓",
+    "en": "Germany Animal Care",
+    "items": [
+      "Tierpfleger 雙元制",
+      "動物園培訓位",
+      "B1 與簽證"
+    ]
+  },
+  {
+    "route": "/zh/services/new-zealand-aewv/",
+    "slug": "new-zealand-aewv",
+    "head": "紐西蘭雇主工簽",
+    "en": "New Zealand AEWV",
+    "items": [
+      "技能等級與職位",
+      "英語要求",
+      "居留年限與家屬"
+    ]
+  }
 ]
