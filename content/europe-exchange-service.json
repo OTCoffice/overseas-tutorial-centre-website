@@ -73,6 +73,23 @@
         }
       },
       {
+        "id": "nordic",
+        "tab": "routes",
+        "region": "北歐",
+        "title": "北歐交換",
+        "chips": [
+          "瑞典",
+          "丹麥",
+          "芬蘭挪威"
+        ],
+        "desc": "<p>先查母校與北歐哪幾校有交換協議，再看院系名額與英授課表。協議內交換生一般不付接收校學費，但生活費高，宿舍名額緊，住宿申請要比錄取通知更早留意。</p><p>非歐盟學生在瑞典讀書超過三個月，須出發前取得學習居留；丹麥由接收校與學生分別填表，向 SIRI 申請。芬蘭、挪威另查 Migri、UDI 要求。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"
+        },
+        "more": "<p><strong>中文摘要</strong>（核對日期：2026-12-03）</p><p><strong>瑞典（Migrationsverket）：</strong>交換生適用高等教育學習居留；在瑞典學習少於三個月不需申請，居留須在入境前批出；須持有效護照、獲正式錄取全日制課程，並證明有足夠生活費。</p><p><strong>丹麥（SIRI／nyidanmark.dk）：</strong>可以客座或交換生身分申請學習居留，須獲高等教育課程錄取並全日制就讀；一般審理約 2 個月，處理費 DKK 3,060；交換生須附母國在學證明。</p><p>來源：<a href=\"https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html\" target=\"_blank\" rel=\"noopener\">Migrationsverket</a>、<a href=\"https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education\" target=\"_blank\" rel=\"noopener\">New to Denmark</a>。費用與時程以官方最新公佈為準。</p>"
+      },
+      {
         "id": "apply-3",
         "tab": "apply",
         "region": "申請準備",
