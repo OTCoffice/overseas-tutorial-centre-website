@@ -1195,5 +1195,265 @@
    "value": "9 個",
    "note": "設計及創意職缺網站"
   }
+ ],
+ "/zh/services/spain-design-study": [
+  {
+   "tab": "讀書路線",
+   "label": "設計本科",
+   "value": "4 年",
+   "note": "Título Superior，等同本科"
+  },
+  {
+   "tab": "讀書路線",
+   "label": "室內高職",
+   "value": "2 年",
+   "note": "120 ECTS"
+  },
+  {
+   "tab": "簽證工作",
+   "label": "讀書打工",
+   "value": "30 小時／週",
+   "note": "學生身份兼職上限"
+  },
+  {
+   "tab": "簽證工作",
+   "label": "找工居留",
+   "value": "EQF 6 級",
+   "note": "本科或以上學歷才適用"
+  }
+ ],
+ "/zh/services/travel-planning": [
+  {
+   "tab": "t1",
+   "label": "主題體驗",
+   "value": "12 類",
+   "note": "K-Pop、親子、動漫取景等"
+  },
+  {
+   "tab": "cost",
+   "label": "首次諮詢",
+   "value": "免費",
+   "note": "了解需求及旅行方向"
+  },
+  {
+   "tab": "overview",
+   "label": "路線示例",
+   "value": "不含長途",
+   "note": "天數含當地轉乘"
+  },
+  {
+   "tab": "apply",
+   "label": "流程",
+   "value": "路線草案",
+   "note": "需求、委託、草案、定稿"
+  }
+ ],
+ "/zh/services/travel-services": [
+  {
+   "tab": "overview",
+   "label": "英國路線",
+   "value": "倫敦＋1 區",
+   "note": "湖區、約克、愛丁堡、北威爾士"
+  },
+  {
+   "tab": "overview",
+   "label": "湖區行程",
+   "value": "5＋4 天",
+   "note": "倫敦 5 天加湖區 4 天示例"
+  },
+  {
+   "tab": "cost",
+   "label": "初步諮詢",
+   "value": "免費",
+   "note": "了解旅行需求"
+  },
+  {
+   "tab": "ref",
+   "label": "自己訂票",
+   "value": "可以",
+   "note": "只委託規劃也行"
+  }
+ ],
+ "/zh/services/uk-graduate-schemes": [
+  {
+   "tab": "時間表",
+   "label": "開放時間",
+   "value": "9–12 月",
+   "note": "額滿即止，越早越好"
+  },
+  {
+   "tab": "時間表",
+   "label": "入職時間",
+   "value": "7–9 月",
+   "note": "畢業後入職"
+  },
+  {
+   "tab": "簽證擔保",
+   "label": "畢業生簽",
+   "value": "18 個月",
+   "note": "2027 年 1 月 1 日起遞交"
+  },
+  {
+   "tab": "簽證擔保",
+   "label": "工簽門檻",
+   "value": "£41,700",
+   "note": "新入職者可按 £33,400"
+  }
+ ],
+ "/zh/services/us-community-college": [
+  {
+   "tab": "apply",
+   "label": "申請入口",
+   "value": "按身分分",
+   "note": "公民、綠卡、F-1 各走不同入口"
+  },
+  {
+   "tab": "apply",
+   "label": "學費",
+   "value": "居民認定",
+   "note": "按州與學校規則審核"
+  },
+  {
+   "tab": "t3",
+   "label": "文件初篩",
+   "value": "先核對",
+   "note": "官方入口及文件清單"
+  },
+  {
+   "tab": "ref",
+   "label": "官方入口",
+   "value": "SMC 等",
+   "note": "學校官方申請流程"
+  }
+ ],
+ "/zh/services/us-eb3-other-workers": [
+  {
+   "tab": "overview",
+   "label": "批准日期",
+   "value": "2019-10-01",
+   "note": "大陸出生 Other Workers，表 A"
+  },
+  {
+   "tab": "overview",
+   "label": "遞件日期",
+   "value": "2020-10-01",
+   "note": "2026 年 11 月 Visa Bulletin 表 B"
+  },
+  {
+   "tab": "apply",
+   "label": "僱主流程",
+   "value": "PERM→I-140",
+   "note": "勞工認證後提交 I-140"
+  },
+  {
+   "tab": "cost",
+   "label": "費用",
+   "value": "無官方總價",
+   "note": "報價須列明各階段及收款人"
+  }
+ ],
+ "/zh/services/us-masters-recommendation-letters": [
+  {
+   "tab": "要求範例",
+   "label": "一般幾封",
+   "value": "2–3 封",
+   "note": "至少一封來自大學老師"
+  },
+  {
+   "tab": "免推薦信",
+   "label": "免推薦",
+   "value": "先修後錄",
+   "note": "如哈佛延伸學院 ALM"
+  },
+  {
+   "tab": "推薦人",
+   "label": "首選",
+   "value": "專業課老師",
+   "note": "工作過可找直屬上司"
+  },
+  {
+   "tab": "提交方式",
+   "label": "提交",
+   "value": "推薦人上傳",
+   "note": "網申系統發連結"
+  }
+ ],
+ "/zh/services/us-opt-job-search-support": [
+  {
+   "label": "OPT",
+   "value": "12 個月",
+   "note": "各學歷階段一般可申請",
+   "href": "#topic-4"
+  },
+  {
+   "label": "STEM OPT",
+   "value": "24 個月",
+   "note": "延期，須符合條件",
+   "href": "#topic-4"
+  },
+  {
+   "label": "申請表",
+   "value": "如實填答",
+   "note": "工作授權與擔保分開答",
+   "href": "#topic-3"
+  },
+  {
+   "label": "雇主溝通",
+   "value": "英文句型",
+   "note": "按真實日期及身分修改",
+   "href": "#topic-5"
+  }
+ ],
+ "/zh/services/usa-itp-support": [
+  {
+   "tab": "apply",
+   "label": "簽證類別",
+   "value": "J-1",
+   "note": "Intern／Trainee 實習與培訓"
+  },
+  {
+   "tab": "overview",
+   "label": "申請方式",
+   "value": "DIY 或機構",
+   "note": "DIY 也須通過 Sponsor"
+  },
+  {
+   "tab": "overview",
+   "label": "酒店餐飲",
+   "value": "結構化培訓",
+   "note": "須與背景相符"
+  },
+  {
+   "tab": "ref",
+   "label": "資料核對",
+   "value": "2026-10-21",
+   "note": "名額及費用以項目為準"
+  }
+ ],
+ "/zh/services/vietnam-visa": [
+  {
+   "tab": "cost",
+   "label": "電子簽單次",
+   "value": "US$25",
+   "note": "官方電子簽證費"
+  },
+  {
+   "tab": "cost",
+   "label": "電子簽多次",
+   "value": "US$50",
+   "note": "官方電子簽證費"
+  },
+  {
+   "tab": "ref",
+   "label": "自己申請",
+   "value": "可以",
+   "note": "用越南官方平台"
+  },
+  {
+   "tab": "apply",
+   "label": "辦理流程",
+   "value": "5 步",
+   "note": "需求、核對、報價、遞交"
+  }
  ]
 }
