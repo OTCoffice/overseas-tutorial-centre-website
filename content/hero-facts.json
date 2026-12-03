@@ -1820,5 +1820,31 @@
    "note": "綠名單 Tier 1，有聘書即可申請",
    "href": "#nz-str"
   }
+ ],
+ "/zh/immigration-info": [
+  {
+   "label": "美國",
+   "value": "H-1B 免抽籤",
+   "note": "大學及研究機構僱主仍須擔保",
+   "href": "#us-opt"
+  },
+  {
+   "label": "英國",
+   "value": "Graduate",
+   "note": "畢業後工作，再轉 Skilled Worker",
+   "href": "#uk-work"
+  },
+  {
+   "label": "加拿大",
+   "value": "PGWP",
+   "note": "畢業工簽，Express Entry、省提名",
+   "href": "#ca-work"
+  },
+  {
+   "label": "澳洲",
+   "value": "技術移民",
+   "note": "僱主擔保、技能評估、州擔保",
+   "href": "#au-work"
+  }
  ]
 }

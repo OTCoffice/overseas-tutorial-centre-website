@@ -158,7 +158,11 @@
   "slug": "english-cv-interview-support",
   "head": "海外求職輔導\n英國・澳洲・美國",
   "en": "Overseas Career Coaching",
-  "items": ["CV與面試", "工簽出海路徑", "轉行定位"]
+  "items": [
+   "CV與面試",
+   "工簽出海路徑",
+   "轉行定位"
+  ]
  },
  {
   "route": "/zh/services/europe-agriculture-internship/",
@@ -622,194 +626,204 @@
    "工作準備"
   ]
  },
-{
+ {
   "route": "/zh/nursing/",
   "slug": "nursing-hub",
   "head": "護理升學",
   "en": "Nursing Study",
   "items": [
-    "課程與院校",
-    "入學與申請",
-    "護士註冊"
+   "課程與院校",
+   "入學與申請",
+   "護士註冊"
   ]
-},
-{
- "route": "/zh/nursing/uk/",
- "slug": "nursing-uk",
- "head": "英國護理",
- "en": "UK Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/australia/",
- "slug": "nursing-australia",
- "head": "澳洲護理",
- "en": "Australia Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/new-zealand/",
- "slug": "nursing-new-zealand",
- "head": "紐西蘭",
- "en": "New Zealand Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/canada/",
- "slug": "nursing-canada",
- "head": "加拿大",
- "en": "Canada Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/ireland/",
- "slug": "nursing-ireland",
- "head": "愛爾蘭",
- "en": "Ireland Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/germany/",
- "slug": "nursing-germany",
- "head": "德國護理",
- "en": "Germany Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/usa/",
- "slug": "nursing-usa",
- "head": "美國護理",
- "en": "US Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/singapore/",
- "slug": "nursing-singapore",
- "head": "新加坡",
- "en": "Singapore Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/hong-kong/",
- "slug": "nursing-hong-kong",
- "head": "香港護理",
- "en": "Hong Kong Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/japan/",
- "slug": "nursing-japan",
- "head": "日本護理",
- "en": "Japan Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/south-korea/",
- "slug": "nursing-south-korea",
- "head": "韓國護理",
- "en": "Korea Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/france/",
- "slug": "nursing-france",
- "head": "法國護理",
- "en": "France Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/switzerland/",
- "slug": "nursing-switzerland",
- "head": "瑞士護理",
- "en": "Switzerland Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
-{
- "route": "/zh/nursing/nordics/",
- "slug": "nursing-nordics",
- "head": "北歐護理",
- "en": "Nordic Nursing",
- "items": [
-  "課程與申請",
-  "護士資格認可",
-  "就業與居留"
- ]
-},
- {
-   "route": "/zh/language-school-alliance/japan/",
-   "slug": "japan-language-school",
-   "head": "日本語言學校",
-   "en": "Japanese Language Schools",
-   "items": [
-     "選校與申請",
-     "學費與住宿",
-     "延期及退費"
-   ]
  },
-{
- "route": "/zh/summer-school-alliance/japan/",
- "slug": "japan-winter-school",
- "head": "日本寒校\n冬季短期體驗",
- "en": "Japan Winter Study",
- "items": [
-  "20所院校課程",
-  "日期費用與住宿",
-  "語言與申請要求"
- ]
-},
-  {"route":"/zh/summer-school-alliance/south-korea/","slug":"korea-winter","head":"韓國冬校\n21個冬季項目","en":"Korea Winter School 2026–27","items":["大學冬校比較","三週韓語短期","簽證學分要點"]},
+ {
+  "route": "/zh/nursing/uk/",
+  "slug": "nursing-uk",
+  "head": "英國護理",
+  "en": "UK Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/australia/",
+  "slug": "nursing-australia",
+  "head": "澳洲護理",
+  "en": "Australia Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/new-zealand/",
+  "slug": "nursing-new-zealand",
+  "head": "紐西蘭",
+  "en": "New Zealand Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/canada/",
+  "slug": "nursing-canada",
+  "head": "加拿大",
+  "en": "Canada Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/ireland/",
+  "slug": "nursing-ireland",
+  "head": "愛爾蘭",
+  "en": "Ireland Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/germany/",
+  "slug": "nursing-germany",
+  "head": "德國護理",
+  "en": "Germany Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/usa/",
+  "slug": "nursing-usa",
+  "head": "美國護理",
+  "en": "US Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/singapore/",
+  "slug": "nursing-singapore",
+  "head": "新加坡",
+  "en": "Singapore Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/hong-kong/",
+  "slug": "nursing-hong-kong",
+  "head": "香港護理",
+  "en": "Hong Kong Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/japan/",
+  "slug": "nursing-japan",
+  "head": "日本護理",
+  "en": "Japan Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/south-korea/",
+  "slug": "nursing-south-korea",
+  "head": "韓國護理",
+  "en": "Korea Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/france/",
+  "slug": "nursing-france",
+  "head": "法國護理",
+  "en": "France Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/switzerland/",
+  "slug": "nursing-switzerland",
+  "head": "瑞士護理",
+  "en": "Switzerland Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/nursing/nordics/",
+  "slug": "nursing-nordics",
+  "head": "北歐護理",
+  "en": "Nordic Nursing",
+  "items": [
+   "課程與申請",
+   "護士資格認可",
+   "就業與居留"
+  ]
+ },
+ {
+  "route": "/zh/language-school-alliance/japan/",
+  "slug": "japan-language-school",
+  "head": "日本語言學校",
+  "en": "Japanese Language Schools",
+  "items": [
+   "選校與申請",
+   "學費與住宿",
+   "延期及退費"
+  ]
+ },
+ {
+  "route": "/zh/summer-school-alliance/japan/",
+  "slug": "japan-winter-school",
+  "head": "日本寒校\n冬季短期體驗",
+  "en": "Japan Winter Study",
+  "items": [
+   "20所院校課程",
+   "日期費用與住宿",
+   "語言與申請要求"
+  ]
+ },
+ {
+  "route": "/zh/summer-school-alliance/south-korea/",
+  "slug": "korea-winter",
+  "head": "韓國冬校\n21個冬季項目",
+  "en": "Korea Winter School 2026–27",
+  "items": [
+   "大學冬校比較",
+   "三週韓語短期",
+   "簽證學分要點"
+  ]
+ },
  {
   "route": "/zh/services/university-interview-coaching/",
   "slug": "university-interview-coaching",
@@ -909,102 +923,182 @@
    "就業倒推"
   ]
  },
- {"route": "/zh/services/japan-sgu/", "slug": "japan-sgu", "head": "日本SGU", "en": "English-Taught Degrees", "items": ["本科申請", "修士申請", "英文文書"]},
-{"route": "/zh/us-swt-work-travel-support/", "slug": "us-swt-service", "head": "美國SWT", "en": "Summer Work Travel", "items": ["申請資格", "費用退款", "行前支援"]},
-{"route": "/zh/services/us-camp-work/", "slug": "us-camp-work", "head": "營地工作", "en": "US Summer Camp Jobs", "items": ["帶隊後勤", "機構比較", "申請準備"]},
-{
- "route": "/zh/study-in-finland/",
- "slug": "study-in-finland",
- "head": "芬蘭留學\n本科與碩士申請",
- "en": "Finland · 2027 Admissions",
- "items": [
-  "選校與獎學金",
-  "15學分語言規劃",
-  "畢業居留條件"
- ]
-},
-{
- "route": "/zh/services/academic-appeal-support/",
- "slug": "academic-appeal-support",
- "head": "掛科申訴",
- "en": "Academic Appeal Support",
- "items": [
-  "院校規則與期限",
-  "證據與陳述整理",
-  "服務流程與費用"
- ]
-},
-{
- "route": "/zh/services/uk-tax-support/",
- "slug": "uk-tax-support",
- "head": "英國報稅協助",
- "en": "UK Tax Admin Support",
- "items": [
-  "收入文件整理",
-  "中英翻譯",
-  "會計師溝通"
- ]
-},
-{
- "route": "/zh/global-guide/",
- "slug": "global-guide",
- "head": "全球出國指南",
- "en": "OTC Global Guide",
- "items": [
-  "互動地球選國家",
-  "留學・工作・移民・旅遊",
-  "路線比較與個人清單"
- ]
-},
-{
- "route": "/zh/services/erasmus-mundus/",
- "slug": "erasmus-mundus",
- "head": "歐盟聯合碩士",
- "en": "Erasmus Mundus",
- "items": [
-  "全額獎學金申請",
-  "跨國學習與學位",
-  "DIY 流程與求職"
- ]
-},
-{
- "route": "/zh/services/hungary-scholarship/",
- "slug": "hungary-scholarship",
- "head": "匈牙利\n政府獎學金",
- "en": "Stipendium Hungaricum",
- "items": [
-  "英授碩士項目",
-  "學費與生活補助",
-  "官方 DIY 申請"
- ]
-},
-{
- "route": "/zh/services/france-apprenticeship/",
- "slug": "france-apprenticeship",
- "head": "法國學徒制",
- "en": "Apprentissage in France",
- "items": [
-  "學校＋企業帶薪",
-  "CAP・BTS・碩士",
-  "資格與薪酬核對"
- ]
-},
-  {"route": "/zh/services/japan-gijinkoku-change/", "slug": "japan-gijinkoku-change", "head": "留學轉技人國", "en": "Student to Work Visa · Japan", "items": ["最新審查天數", "特例期間與補件", "文件與手數料"]},
-  {"route": "/zh/services/btec-hnd-progression/", "slug": "btec-hnd-progression", "head": "BTEC HND 銜接", "en": "BTEC HND Progression", "items": ["英國 Top-up 一年", "香港・澳門・台灣", "內地升學與認證"]},
-  {"route": "/zh/services/uk-admissions-rules/", "slug": "uk-admissions-rules", "head": "隱藏錄取法則", "en": "UK Admissions · 2027", "items": ["醫療專科與跨行業", "科目・EPQ・轉專業", "10 個官方課程案例"]},
-  {"route": "/zh/services/japan-care-study/", "slug": "japan-care-study", "head": "日本介護留學", "en": "Care Worker Study in Japan", "items": ["法人支援與貸款", "國家資格與免還", "學校・資助・在留"]},
-{
+ {
+  "route": "/zh/services/japan-sgu/",
+  "slug": "japan-sgu",
+  "head": "日本SGU",
+  "en": "English-Taught Degrees",
+  "items": [
+   "本科申請",
+   "修士申請",
+   "英文文書"
+  ]
+ },
+ {
+  "route": "/zh/us-swt-work-travel-support/",
+  "slug": "us-swt-service",
+  "head": "美國SWT",
+  "en": "Summer Work Travel",
+  "items": [
+   "申請資格",
+   "費用退款",
+   "行前支援"
+  ]
+ },
+ {
+  "route": "/zh/services/us-camp-work/",
+  "slug": "us-camp-work",
+  "head": "營地工作",
+  "en": "US Summer Camp Jobs",
+  "items": [
+   "帶隊後勤",
+   "機構比較",
+   "申請準備"
+  ]
+ },
+ {
+  "route": "/zh/study-in-finland/",
+  "slug": "study-in-finland",
+  "head": "芬蘭留學\n本科與碩士申請",
+  "en": "Finland · 2027 Admissions",
+  "items": [
+   "選校與獎學金",
+   "15學分語言規劃",
+   "畢業居留條件"
+  ]
+ },
+ {
+  "route": "/zh/services/academic-appeal-support/",
+  "slug": "academic-appeal-support",
+  "head": "掛科申訴",
+  "en": "Academic Appeal Support",
+  "items": [
+   "院校規則與期限",
+   "證據與陳述整理",
+   "服務流程與費用"
+  ]
+ },
+ {
+  "route": "/zh/services/uk-tax-support/",
+  "slug": "uk-tax-support",
+  "head": "英國報稅協助",
+  "en": "UK Tax Admin Support",
+  "items": [
+   "收入文件整理",
+   "中英翻譯",
+   "會計師溝通"
+  ]
+ },
+ {
+  "route": "/zh/global-guide/",
+  "slug": "global-guide",
+  "head": "全球出國指南",
+  "en": "OTC Global Guide",
+  "items": [
+   "互動地球選國家",
+   "留學・工作・移民・旅遊",
+   "路線比較與個人清單"
+  ]
+ },
+ {
+  "route": "/zh/services/erasmus-mundus/",
+  "slug": "erasmus-mundus",
+  "head": "歐盟聯合碩士",
+  "en": "Erasmus Mundus",
+  "items": [
+   "全額獎學金申請",
+   "跨國學習與學位",
+   "DIY 流程與求職"
+  ]
+ },
+ {
+  "route": "/zh/services/hungary-scholarship/",
+  "slug": "hungary-scholarship",
+  "head": "匈牙利\n政府獎學金",
+  "en": "Stipendium Hungaricum",
+  "items": [
+   "英授碩士項目",
+   "學費與生活補助",
+   "官方 DIY 申請"
+  ]
+ },
+ {
+  "route": "/zh/services/france-apprenticeship/",
+  "slug": "france-apprenticeship",
+  "head": "法國學徒制",
+  "en": "Apprentissage in France",
+  "items": [
+   "學校＋企業帶薪",
+   "CAP・BTS・碩士",
+   "資格與薪酬核對"
+  ]
+ },
+ {
+  "route": "/zh/services/japan-gijinkoku-change/",
+  "slug": "japan-gijinkoku-change",
+  "head": "留學轉技人國",
+  "en": "Student to Work Visa · Japan",
+  "items": [
+   "最新審查天數",
+   "特例期間與補件",
+   "文件與手數料"
+  ]
+ },
+ {
+  "route": "/zh/services/btec-hnd-progression/",
+  "slug": "btec-hnd-progression",
+  "head": "BTEC HND 銜接",
+  "en": "BTEC HND Progression",
+  "items": [
+   "英國 Top-up 一年",
+   "香港・澳門・台灣",
+   "內地升學與認證"
+  ]
+ },
+ {
+  "route": "/zh/services/uk-admissions-rules/",
+  "slug": "uk-admissions-rules",
+  "head": "隱藏錄取法則",
+  "en": "UK Admissions · 2027",
+  "items": [
+   "醫療專科與跨行業",
+   "科目・EPQ・轉專業",
+   "10 個官方課程案例"
+  ]
+ },
+ {
+  "route": "/zh/services/japan-care-study/",
+  "slug": "japan-care-study",
+  "head": "日本介護留學",
+  "en": "Care Worker Study in Japan",
+  "items": [
+   "法人支援與貸款",
+   "國家資格與免還",
+   "學校・資助・在留"
+  ]
+ },
+ {
   "route": "/zh/services/uk-seasonal-worker/",
   "slug": "uk-seasonal-worker",
   "head": "英國季節工",
   "en": "UK Seasonal Worker Visa",
   "items": [
-    "2027 園藝配額",
-    "官方營運商入口",
-    "工資・成本・限制"
+   "2027 園藝配額",
+   "官方營運商入口",
+   "工資・成本・限制"
   ]
-},
-  {"route": "/zh/services/australia-dama-commercial-cleaner/", "slug": "australia-dama-commercial-cleaner", "head": "澳洲 DAMA\n商業清潔工雇主擔保", "en": "Australia DAMA – Commercial Cleaner", "items": ["地區雇主擔保", "商業清潔職業", "工資與永居條件"]},
+ },
+ {
+  "route": "/zh/services/australia-dama-commercial-cleaner/",
+  "slug": "australia-dama-commercial-cleaner",
+  "head": "澳洲 DAMA\n商業清潔工雇主擔保",
+  "en": "Australia DAMA – Commercial Cleaner",
+  "items": [
+   "地區雇主擔保",
+   "商業清潔職業",
+   "工資與永居條件"
+  ]
+ },
  {
   "route": "/zh/services/korea-transfer-application/",
   "slug": "korea-transfer-application",
@@ -1016,125 +1110,193 @@
    "讀碩比較"
   ]
  },
-  {
+ {
   "route": "/zh/services/japan-undergraduate-application/",
   "slug": "japan-undergraduate-application",
   "head": "日本本科申請\nEJU、校內考、學費",
   "en": "Japan Undergraduate Application",
-  "items": ["EJU 每年 6 月及 11 月", "校內筆試與面試", "國立學費 535,800 日圓"]
-  },
-  {
+  "items": [
+   "EJU 每年 6 月及 11 月",
+   "校內筆試與面試",
+   "國立學費 535,800 日圓"
+  ]
+ },
+ {
   "route": "/zh/services/uk-graduate-schemes/",
   "slug": "uk-graduate-schemes",
   "head": "英國畢業生計劃\n到底招什麼人",
   "en": "UK Graduate Schemes",
-  "items": ["每職位約 140 份申請", "網申到評估中心", "工簽擔保門檻"]
-  },
-  {
+  "items": [
+   "每職位約 140 份申請",
+   "網申到評估中心",
+   "工簽擔保門檻"
+  ]
+ },
+ {
   "route": "/zh/services/us-masters-recommendation-letters/",
   "slug": "us-masters-recommendation-letters",
   "head": "美國碩士推薦信\n幾封、找誰、怎樣交",
   "en": "US Master's Recommendation Letters",
-  "items": ["文科多要 2–3 封", "選交與免交項目", "推薦信參考稿"]
-  },
-  {
+  "items": [
+   "文科多要 2–3 封",
+   "選交與免交項目",
+   "推薦信參考稿"
+  ]
+ },
+ {
   "route": "/zh/services/australia-student-visa-funds/",
   "slug": "australia-student-visa-funds",
   "head": "澳洲學簽資金證明\n親屬出資怎樣準備",
   "en": "Australia Student Visa Funds",
-  "items": ["生活費 AUD29,710", "親屬出資材料", "資金來源說明"]
-  },
-  {
+  "items": [
+   "生活費 AUD29,710",
+   "親屬出資材料",
+   "資金來源說明"
+  ]
+ },
+ {
   "route": "/zh/services/ielts-coaching/",
   "slug": "ielts-coaching",
   "head": "雅思備考輔導\n聽說讀寫逐科提分",
   "en": "IELTS Coaching",
-  "items": ["程度評估", "寫作批改", "口語模擬"]
-  },
-  {
+  "items": [
+   "程度評估",
+   "寫作批改",
+   "口語模擬"
+  ]
+ },
+ {
   "route": "/zh/services/masters-country-planning/",
   "slug": "masters-country-planning",
   "head": "一年制碩士選國\n低均分也有路",
   "en": "One-Year Masters Planning",
-  "items": ["五地學制工簽", "均分選校", "預算與認證"]
-  },
-  {
+  "items": [
+   "五地學制工簽",
+   "均分選校",
+   "預算與認證"
+  ]
+ },
+ {
   "route": "/zh/countries/spain/",
   "slug": "spain-study",
   "head": "西班牙留學",
   "en": "Study in Spain",
-  "items": ["官方碩士學分價", "簽證與資金證明", "畢業轉工作居留"]
-  },
-  {
+  "items": [
+   "官方碩士學分價",
+   "簽證與資金證明",
+   "畢業轉工作居留"
+  ]
+ },
+ {
   "route": "/zh/countries/germany-music/",
   "slug": "germany-music",
   "head": "德國音樂留學",
   "en": "Music Study in Germany",
-  "items": ["音樂學院考學", "德語與簽證", "畢業與機會卡"]
-  },
-  {
+  "items": [
+   "音樂學院考學",
+   "德語與簽證",
+   "畢業與機會卡"
+  ]
+ },
+ {
   "route": "/zh/countries/belgium/",
   "slug": "belgium-study",
   "head": "比利時留學",
   "en": "Study in Belgium",
-  "items": ["荷語區與法語區", "學生 D 簽與資金", "畢業求職年"]
-  },
-  {
+  "items": [
+   "荷語區與法語區",
+   "學生 D 簽與資金",
+   "畢業求職年"
+  ]
+ },
+ {
   "route": "/zh/services/australia-working-holiday/",
   "slug": "australia-working-holiday",
   "head": "澳洲打工度假",
   "en": "Australia Working Holiday",
-  "items": ["462／417 首簽", "二三簽新規", "指定工作與稅務"]
-  },
-  {
+  "items": [
+   "462／417 首簽",
+   "二三簽新規",
+   "指定工作與稅務"
+  ]
+ },
+ {
   "route": "/zh/services/new-zealand-study/",
   "slug": "new-zealand-study",
   "head": "紐西蘭留學",
   "en": "New Zealand Study",
-  "items": ["中學與大學", "專業升學", "簽證與費用"]
-  },
-  {
+  "items": [
+   "中學與大學",
+   "專業升學",
+   "簽證與費用"
+  ]
+ },
+ {
   "route": "/zh/services/new-zealand-schools/",
   "slug": "new-zealand-schools",
   "head": "紐西蘭中學",
   "en": "New Zealand Schools",
-  "items": ["公立中學", "教會整合學校", "私立學校"]
-  },
-  {
+  "items": [
+   "公立中學",
+   "教會整合學校",
+   "私立學校"
+  ]
+ },
+ {
   "route": "/zh/services/ai-writing-integrity/",
   "slug": "ai-writing-integrity",
   "head": "AI率與寫作輔導",
   "en": "AI Writing & Integrity",
-  "items": ["Turnitin AI 偵測", "Grammarly 界線", "真人改稿輔導"]
-  },
-  {
+  "items": [
+   "Turnitin AI 偵測",
+   "Grammarly 界線",
+   "真人改稿輔導"
+  ]
+ },
+ {
   "route": "/zh/services/germany-dual-goettingen/",
   "slug": "germany-dual-goettingen",
   "head": "德國雙元制\n哥廷根 2027",
   "en": "Göttingen Dual Training",
-  "items": ["38 項 2027 職位", "津貼與德語", "簽證與資金"]
-  },
-  {
+  "items": [
+   "38 項 2027 職位",
+   "津貼與德語",
+   "簽證與資金"
+  ]
+ },
+ {
   "route": "/zh/services/ireland-care-worker/",
   "slug": "ireland-care-worker",
   "head": "愛爾蘭護工\n雇主擔保工作許可",
   "en": "Ireland Care Worker Permit",
-  "items": ["年薪 €32,691 起", "57 個月轉 Stamp 4", "5 年可申請入籍"]
-  },
-  {
-    "route": "/zh/services/japan-market-entry/",
-    "slug": "japan-market-entry",
-    "head": "日本市場開拓",
-    "en": "Japan Market Entry",
-    "items": ["醫療器械准入", "展會與經銷商", "醫院名錄整理"]
-  },
-  {
+  "items": [
+   "年薪 €32,691 起",
+   "57 個月轉 Stamp 4",
+   "5 年可申請入籍"
+  ]
+ },
+ {
+  "route": "/zh/services/japan-market-entry/",
+  "slug": "japan-market-entry",
+  "head": "日本市場開拓",
+  "en": "Japan Market Entry",
+  "items": [
+   "醫療器械准入",
+   "展會與經銷商",
+   "醫院名錄整理"
+  ]
+ },
+ {
   "route": "/zh/services/australia-healthcare-sponsorship/",
   "slug": "australia-healthcare-sponsorship",
   "head": "澳洲醫護\n雇主擔保移民",
   "en": "Australia Healthcare Sponsorship",
-  "items": ["482 年薪 A$79,423 起", "工作 2 年轉 186", "遞交永居可登 Medicare"]
-  },
+  "items": [
+   "482 年薪 A$79,423 起",
+   "工作 2 年轉 186",
+   "遞交永居可登 Medicare"
+  ]
+ },
  {
   "route": "/zh/services/diploma-to-degree-abroad/",
   "slug": "diploma-to-degree-abroad",
@@ -1146,20 +1308,28 @@
    "澳洲學分 多減 1 年"
   ]
  },
-  {
+ {
   "route": "/zh/services/australia-study/",
   "slug": "australia-study",
   "head": "澳洲留學",
   "en": "Australia Study",
-  "items": ["大學與預科文憑", "DSE 入學與英語", "簽證與畢業工簽"]
-  },
-  {
+  "items": [
+   "大學與預科文憑",
+   "DSE 入學與英語",
+   "簽證與畢業工簽"
+  ]
+ },
+ {
   "route": "/zh/services/spain-design-study/",
   "slug": "spain-design-study",
   "head": "西班牙設計",
   "en": "Interior Design in Spain",
-  "items": ["公立設計學院", "室內高職與學分認定", "入學與畢業居留"]
-  },
+  "items": [
+   "公立設計學院",
+   "室內高職與學分認定",
+   "入學與畢業居留"
+  ]
+ },
  {
   "route": "/zh/services/hong-kong-taught-masters/",
   "slug": "hong-kong-taught-masters",
@@ -1171,13 +1341,17 @@
    "IANG 畢業留港 24 個月"
   ]
  },
-  {
+ {
   "route": "/zh/asso-hd-university-progression/",
   "slug": "asso-hd-progression",
   "head": "Asso／HD 升大學",
   "en": "Associate Degree & Higher Diploma",
-  "items": ["8 間資助大學高年級", "6 間自資大學銜接", "2027 截止日期"]
-  },
+  "items": [
+   "8 間資助大學高年級",
+   "6 間自資大學銜接",
+   "2027 截止日期"
+  ]
+ },
  {
   "route": "/zh/services/austria-red-white-red-card/",
   "slug": "austria-red-white-red-card",
@@ -1189,28 +1363,28 @@
    "家屬團聚 5 年永居"
   ]
  },
-  {
-    "route": "/zh/services/germany-animal-care-ausbildung/",
-    "slug": "germany-animal-care-ausbildung",
-    "head": "德國動物護理培訓",
-    "en": "Germany Animal Care",
-    "items": [
-      "Tierpfleger 雙元制",
-      "動物園培訓位",
-      "B1 與簽證"
-    ]
-  },
-  {
-    "route": "/zh/services/new-zealand-aewv/",
-    "slug": "new-zealand-aewv",
-    "head": "紐西蘭雇主工簽",
-    "en": "New Zealand AEWV",
-    "items": [
-      "技能等級與職位",
-      "英語要求",
-      "居留年限與家屬"
-    ]
-  },
+ {
+  "route": "/zh/services/germany-animal-care-ausbildung/",
+  "slug": "germany-animal-care-ausbildung",
+  "head": "德國動物護理培訓",
+  "en": "Germany Animal Care",
+  "items": [
+   "Tierpfleger 雙元制",
+   "動物園培訓位",
+   "B1 與簽證"
+  ]
+ },
+ {
+  "route": "/zh/services/new-zealand-aewv/",
+  "slug": "new-zealand-aewv",
+  "head": "紐西蘭雇主工簽",
+  "en": "New Zealand AEWV",
+  "items": [
+   "技能等級與職位",
+   "英語要求",
+   "居留年限與家屬"
+  ]
+ },
  {
   "route": "/zh/services/chinese-major-abroad/",
   "slug": "chinese-major-abroad",
@@ -1275,6 +1449,17 @@
    "理大航運獎學金班",
    "供應鏈與物流碩士",
    "海商法 LLM 要求"
+  ]
+ },
+ {
+  "route": "/zh/immigration-info/",
+  "slug": "immigration-info",
+  "head": "移民資訊",
+  "en": "Global Work & Immigration Guide",
+  "items": [
+   "留學後工作",
+   "職業移民路線",
+   "官方政策入口"
   ]
  }
 ]
