@@ -176,6 +176,7 @@ require('./scripts/render-austria-red-white-red-card.cjs');
 require('./scripts/render-chinese-major-abroad.cjs');
 require('./scripts/render-film-directing-masters.cjs');
 require('./scripts/render-canada-us-study-work-compare.cjs');
+require('./scripts/render-hong-kong-maritime-logistics-masters.cjs');
 require('./scripts/render-australia-hong-kong-stream.cjs');
 require('./scripts/render-australia-nz-teaching.cjs');
 

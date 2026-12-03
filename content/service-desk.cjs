@@ -47,7 +47,8 @@ const groups=[
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
       ["傳播研所","/zh/services/taiwan-communication-graduate-exam/","台灣傳播研究所考科拆解、時事申論練習與資料審查準備。"],
       ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"],
-      ["影視碩士","/zh/services/film-directing-masters/","編導、電影導演碩士：英美港韓日澳歐 27 個項目與國內讀研比較。"]
+      ["影視碩士","/zh/services/film-directing-masters/","編導、電影導演碩士：英美港韓日澳歐 27 個項目與國內讀研比較。"],
+      ["航運碩士","/zh/services/hong-kong-maritime-logistics-masters/","海事航運本科讀港碩：理大航運物流（含獎學金班）、供應鏈與海商法選校。"]
     ]],
     ["subject-admissions","專業升學",[
       ["加美比較","/zh/services/canada-us-study-work-compare/","加拿大倒讀幼教、航修 vs 美國州大抽 H-1B：工簽、執照與移民比較。"],
