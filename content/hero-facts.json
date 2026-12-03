@@ -571,5 +571,317 @@
    "value": "OCR",
    "note": "掃描文件、表格及單據提取"
   }
+ ],
+ "/zh/services/ai-writing-integrity": [
+  {
+   "tab": "偵測原理",
+   "label": "低分區",
+   "value": "1%–19%",
+   "note": "只顯示星號，不給百分比"
+  },
+  {
+   "tab": "學校政策",
+   "label": "羅素集團",
+   "value": "24 所",
+   "note": "2023 年共同發佈 AI 五項原則"
+  },
+  {
+   "tab": "保留證據",
+   "label": "寫作證據",
+   "value": "版本紀錄",
+   "note": "Google Docs／Word 自動保存"
+  },
+  {
+   "tab": "被標記時",
+   "label": "收到通知",
+   "value": "先別刪檔",
+   "note": "保留草稿、版本及電郵"
+  }
+ ],
+ "/zh/services/art-study-residency": [
+  {
+   "tab": "overview",
+   "label": "申根入境",
+   "value": "申根地區",
+   "note": "表格不含英美日加澳"
+  },
+  {
+   "tab": "overview",
+   "label": "其他入境",
+   "value": "按護照分",
+   "note": "大陸、香港、台灣分別核對"
+  },
+  {
+   "tab": "cost",
+   "label": "首次諮詢",
+   "value": "免費",
+   "note": "了解興趣、作品、日期與預算"
+  },
+  {
+   "tab": "cost",
+   "label": "項目篩選",
+   "value": "按作品預算",
+   "note": "篩選課程或駐村"
+  }
+ ],
+ "/zh/services/au-pair-support": [
+  {
+   "tab": "ref",
+   "label": "德國",
+   "value": "可自找家庭",
+   "note": "各國規定不同"
+  },
+  {
+   "tab": "ref",
+   "label": "美國",
+   "value": "指定 sponsor",
+   "note": "須經指定機構辦理"
+  },
+  {
+   "tab": "cost",
+   "label": "首次諮詢",
+   "value": "免費",
+   "note": "基本資格與申請方向"
+  },
+  {
+   "tab": "cost",
+   "label": "陪跑",
+   "value": "家庭面試",
+   "note": "履歷、自介及照顧經驗整理"
+  }
+ ],
+ "/zh/services/australia-491-planning": [
+  {
+   "tab": "overview",
+   "label": "有效期",
+   "value": "5 年",
+   "note": "在指定地區生活及工作"
+  },
+  {
+   "tab": "overview",
+   "label": "年齡",
+   "value": "未滿 45 歲",
+   "note": "獲邀時；英語 Competent"
+  },
+  {
+   "tab": "cost",
+   "label": "政府費",
+   "value": "AUD 6,140 起",
+   "note": "主申請人"
+  },
+  {
+   "tab": "apply",
+   "label": "流程",
+   "value": "評估與 EOI",
+   "note": "先整理資料再評估"
+  }
+ ],
+ "/zh/services/australia-student-visa-funds": [
+  {
+   "tab": "資金金額",
+   "label": "生活費",
+   "value": "AUD 29,710",
+   "note": "主申請人 12 個月"
+  },
+  {
+   "tab": "出資人",
+   "label": "出資人",
+   "value": "不限父母",
+   "note": "親屬、他人出資須證明關係"
+  },
+  {
+   "tab": "證明材料",
+   "label": "關係證明",
+   "value": "戶口簿＋公證",
+   "note": "必要時做親屬關係公證"
+  },
+  {
+   "tab": "資金來源",
+   "label": "最大風險",
+   "value": "臨時存入",
+   "note": "大額來源不明最易被追問"
+  }
+ ],
+ "/zh/services/australia-study": [
+  {
+   "tab": "簽證費用",
+   "label": "學生簽證",
+   "value": "AUD 2,500",
+   "note": "2026 年 7 月 1 日起申請費"
+  },
+  {
+   "tab": "畢業工作",
+   "label": "畢業工簽",
+   "value": "2–5 年",
+   "note": "學士、授課碩士一般 2 年"
+  },
+  {
+   "tab": "DSE入學",
+   "label": "雅思",
+   "value": "6.0–6.5",
+   "note": "本科直入多數要求"
+  },
+  {
+   "tab": "銜接課程",
+   "label": "文憑銜接",
+   "value": "升大二",
+   "note": "約 8–12 個月"
+  }
+ ],
+ "/zh/services/business-transfer": [
+  {
+   "tab": "cost",
+   "label": "首次諮詢",
+   "value": "免費",
+   "note": "需求登記及確認支援範圍"
+  },
+  {
+   "tab": "ref",
+   "label": "賣家材料",
+   "value": "行業與叫價",
+   "note": "面積、年限、出售原因"
+  },
+  {
+   "tab": "overview",
+   "label": "查核",
+   "value": "看報稅流水",
+   "note": "叫價和口述利潤不足為憑"
+  },
+  {
+   "tab": "apply",
+   "label": "經營簽證",
+   "value": "不會自動給",
+   "note": "買生意不等於居留或工作權"
+  }
+ ],
+ "/zh/services/canada-school-application": [
+  {
+   "tab": "overview",
+   "label": "申請代辦",
+   "value": "免費",
+   "note": "不收入學申請代辦費"
+  },
+  {
+   "tab": "t0",
+   "label": "選校",
+   "value": "公校或私校",
+   "note": "按身分、城市、年級比較"
+  },
+  {
+   "tab": "t0",
+   "label": "監護住宿",
+   "value": "按地區對接",
+   "note": "確定地區後對接當地服務"
+  },
+  {
+   "tab": "apply",
+   "label": "辦理流程",
+   "value": "選校到入學",
+   "note": "需求、申請、錄取、行前"
+  }
+ ],
+ "/zh/services/english-cv-interview-support": [
+  {
+   "tab": "服務項目",
+   "label": "英文履歷",
+   "value": "1–2 頁",
+   "note": "按目標職缺整理成果"
+  },
+  {
+   "tab": "出海路徑",
+   "label": "澳洲482",
+   "value": "僱主擔保",
+   "note": "Skills in Demand 簽證"
+  },
+  {
+   "tab": "求職時程",
+   "label": "網申開放",
+   "value": "夏末起",
+   "note": "大企業陸續開放申請"
+  },
+  {
+   "tab": "委託費用",
+   "label": "基本諮詢",
+   "value": "免費",
+   "note": "其餘按英鎊一次性報價"
+  }
+ ],
+ "/zh/services/france-business-schools": [
+  {
+   "tab": "overview",
+   "label": "院校",
+   "value": "IÉSEG 等",
+   "note": "NEOMA 等五所高商比較"
+  },
+  {
+   "tab": "overview",
+   "label": "課程",
+   "value": "MiM／MSc",
+   "note": "先確認申請的課程類型"
+  },
+  {
+   "tab": "cost",
+   "label": "預算",
+   "value": "全程計算",
+   "note": "學費、申請費、住宿、保險"
+  },
+  {
+   "tab": "ref",
+   "label": "官方資料",
+   "value": "課程頁",
+   "note": "IÉSEG、NEOMA 官方課程"
+  }
+ ],
+ "/zh/services/germany-animal-care-ausbildung": [
+  {
+   "tab": "簽證居留",
+   "label": "資金證明",
+   "value": "€1,200／月",
+   "note": "2026 年培訓稅前月薪下限"
+  },
+  {
+   "tab": "簽證居留",
+   "label": "找位簽證",
+   "value": "9 個月",
+   "note": "未有培訓位可先赴德找位"
+  },
+  {
+   "tab": "就業出路",
+   "label": "畢業找工",
+   "value": "18 個月",
+   "note": "留德找對口工作"
+  },
+  {
+   "tab": "培訓名額",
+   "label": "培訓名額",
+   "value": "基爾開放中",
+   "note": "2027 年度，4 月截止"
+  }
+ ],
+ "/zh/services/germany-ausbildung": [
+  {
+   "tab": "overview",
+   "label": "學歷",
+   "value": "不一定要學位",
+   "note": "企業雙元制無統一學歷要求"
+  },
+  {
+   "tab": "apply",
+   "label": "生活簽證",
+   "value": "不是零存款",
+   "note": "津貼不足要補資金證明"
+  },
+  {
+   "tab": "apply",
+   "label": "申請流程",
+   "value": "選職業起",
+   "note": "選方向、備材料、找企業"
+  },
+  {
+   "tab": "ref",
+   "label": "資料核對",
+   "value": "2026-11-17",
+   "note": "津貼已列 2026／2027"
+  }
  ]
 }
