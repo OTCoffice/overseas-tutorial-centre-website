@@ -1455,5 +1455,318 @@
    "value": "5 步",
    "note": "需求、核對、報價、遞交"
   }
+ ],
+ "/zh/services/visiting-scholar-support": [
+  {
+   "tab": "apply",
+   "label": "學位",
+   "value": "不頒授",
+   "note": "訪學一般不頒學位"
+  },
+  {
+   "tab": "ref",
+   "label": "院校參考",
+   "value": "Oxford 等",
+   "note": "Stanford、Mayo Clinic 公開制度"
+  },
+  {
+   "tab": "apply",
+   "label": "首次諮詢",
+   "value": "交履歷",
+   "note": "簡要背景及研究方向"
+  },
+  {
+   "tab": "cost",
+   "label": "費用",
+   "value": "分開列明",
+   "note": "OTC 服務費與第三方費用"
+  }
+ ],
+ "/zh/site-directory": [],
+ "/zh/subject-planning/law": [
+  {
+   "tab": "cost",
+   "label": "留學申請",
+   "value": "¥2,800",
+   "note": "選校、入學要求及材料準備"
+  },
+  {
+   "tab": "t0",
+   "label": "升學路線",
+   "value": "LLB／LLM",
+   "note": "高中升本或法本升碩"
+  },
+  {
+   "tab": "ref",
+   "label": "執業資格",
+   "value": "另行核對",
+   "note": "取得學位不等於可執業"
+  },
+  {
+   "tab": "apply",
+   "label": "實習",
+   "value": "先核工作權",
+   "note": "期限、語言及在讀身分"
+  }
+ ],
+ "/zh/subject-planning/music": [
+  {
+   "label": "申請路線",
+   "value": "按年級分",
+   "note": "大二在讀可評估讀完再申碩",
+   "href": "#topic-0"
+  },
+  {
+   "label": "學歷資格",
+   "value": "MECES 2・3",
+   "note": "西班牙學士、碩士資格級別",
+   "href": "#topic-1"
+  },
+  {
+   "label": "語言",
+   "value": "無單一標準",
+   "note": "按課程核對 B2 等要求",
+   "href": "#topic-3"
+  },
+  {
+   "label": "費用",
+   "value": "按完整學制",
+   "note": "比較同一入學年度學費表",
+   "href": "#topic-6"
+  }
+ ],
+ "/zh/subject-planning/poland-veterinary-sggw": [
+  {
+   "label": "學制",
+   "value": "5.5 年",
+   "note": "11 學期，英語授課",
+   "href": "#topic-0"
+  },
+  {
+   "label": "學費",
+   "value": "€10,900／年",
+   "note": "2026／27 入學",
+   "href": "#topic-1"
+  },
+  {
+   "label": "英語",
+   "value": "B2",
+   "note": "並要求生物、化學",
+   "href": "#topic-2"
+  },
+  {
+   "label": "英國註冊",
+   "value": "2029 年起",
+   "note": "僅 EAEVE 認可不足以直接註冊",
+   "href": "#topic-4"
+  }
+ ],
+ "/zh/subject-planning/stage-design": [
+  {
+   "label": "專業方向",
+   "value": "3 個",
+   "note": "設計、燈光技術、製作管理",
+   "href": "#topic-0"
+  },
+  {
+   "label": "英國院校",
+   "value": "UAL 等",
+   "note": "Wimbledon 等課程示例",
+   "href": "#topic-1"
+  },
+  {
+   "label": "理科生",
+   "value": "可以申請",
+   "note": "數理能力可帶入，仍看作品",
+   "href": "#topic-2"
+  },
+  {
+   "label": "申請準備",
+   "value": "先定工作",
+   "note": "再比較模組、設施與作品要求",
+   "href": "#topic-3"
+  }
+ ],
+ "/zh/teaching": [
+  {
+   "label": "國際課程",
+   "value": "A-Level・IB",
+   "note": "AP、BTEC 科目輔導",
+   "href": "#topic-0"
+  },
+  {
+   "label": "OTHM",
+   "value": "資格課程",
+   "note": "入學要求及升學銜接",
+   "href": "#topic-2"
+  },
+  {
+   "label": "職業培訓",
+   "value": "獸醫認證",
+   "note": "ECFVG、PAVE 與北美實習",
+   "href": "#topic-3"
+  },
+  {
+   "label": "費用",
+   "value": "先確認課時",
+   "note": "按科目、程度及時間報價",
+   "href": "#topic-4"
+  }
+ ],
+ "/zh/turkiye-burslari": [
+  {
+   "label": "畢業時間",
+   "value": "8 月前",
+   "note": "當學年 8 月前畢業可申請",
+   "href": "#eligibility"
+  },
+  {
+   "label": "土耳其語",
+   "value": "C1",
+   "note": "英授得獎者也要修一年",
+   "href": "#funding"
+  },
+  {
+   "label": "資助",
+   "value": "全額",
+   "note": "學費、住宿、醫保、月津貼、機票",
+   "href": "#funding"
+  },
+  {
+   "label": "申請",
+   "value": "先選課程",
+   "note": "按學位、專業及授課語言",
+   "href": "#apply"
+  }
+ ],
+ "/zh/us-swt-refund-terms": [
+  {
+   "label": "服務費",
+   "value": "¥2,800",
+   "note": "一個年度 SWT 申請服務",
+   "href": "#topic-0"
+  },
+  {
+   "label": "拒簽保障",
+   "value": "至少 ¥1,400",
+   "note": "正式拒簽時退款",
+   "href": "#topic-3"
+  },
+  {
+   "label": "結算明細",
+   "value": "5 個工作日",
+   "note": "收到退款申請後提供",
+   "href": "#topic-7"
+  },
+  {
+   "label": "退款到賬",
+   "value": "14 天內",
+   "note": "退回原付款渠道",
+   "href": "#topic-7"
+  }
+ ],
+ "/zh/vocational-training/ecfvg": [
+  {
+   "label": "主辦",
+   "value": "AVMA",
+   "note": "海外獸醫學歷等值認證",
+   "href": "#topic-0"
+  },
+  {
+   "label": "考試",
+   "value": "BCSE・CPE",
+   "note": "知識與臨床能力評估",
+   "href": "#topic-0"
+  },
+  {
+   "label": "備考陪跑",
+   "value": "時間表",
+   "note": "解讀要求、整理術語、跟進進度",
+   "href": "#topic-1"
+  },
+  {
+   "label": "實習",
+   "value": "北美 Internship",
+   "note": "履歷、PS、推薦及面試",
+   "href": "#topic-2"
+  }
+ ],
+ "/zh/vocational-training/pave": [
+  {
+   "label": "主辦",
+   "value": "AAVSB",
+   "note": "國際獸醫課程等值評估",
+   "href": "#topic-0"
+  },
+  {
+   "label": "考試",
+   "value": "QSE",
+   "note": "知識考試；臨床另走 ECE",
+   "href": "#topic-1"
+  },
+  {
+   "label": "先確認",
+   "value": "州／省接受",
+   "note": "不是每地都認 PAVE",
+   "href": "#topic-0"
+  },
+  {
+   "label": "實習",
+   "value": "北美 Internship",
+   "note": "履歷、PS、推薦及面試",
+   "href": "#topic-2"
+  }
+ ],
+ "/zh/work-travel-alliance/netherlands": [
+  {
+   "label": "年齡",
+   "value": "18–30 歲",
+   "note": "申請時",
+   "href": "#topic-0"
+  },
+  {
+   "label": "香港名額",
+   "value": "100 名",
+   "note": "每月釋出 20 個預約位",
+   "href": "#topic-1"
+  },
+  {
+   "label": "政府費",
+   "value": "€85",
+   "note": "IND 現列",
+   "href": "#topic-3"
+  },
+  {
+   "label": "工作",
+   "value": "不可自僱",
+   "note": "不可全年為同一雇主",
+   "href": "#topic-2"
+  }
+ ],
+ "/zh/asso-hd-university-progression": [
+  {
+   "tab": "入學年級",
+   "label": "高年級",
+   "value": "約 2 年",
+   "note": "銜接後再讀約兩年畢業"
+  },
+  {
+   "tab": "申請時間",
+   "label": "面試期",
+   "value": "12 月–8 月",
+   "note": "按院校分輪安排"
+  },
+  {
+   "tab": "申請時間",
+   "label": "留位按金",
+   "value": "HK$5,000",
+   "note": "接受學位時繳付"
+  },
+  {
+   "tab": "海外銜接",
+   "label": "英國銜接",
+   "value": "Year 2–3",
+   "note": "免費代辦"
+  }
  ]
 }
