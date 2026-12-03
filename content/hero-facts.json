@@ -1,0 +1,288 @@
+{
+ "/zh/about": [
+  {
+   "label": "主要業務",
+   "value": "留學申請",
+   "note": "諮詢、選校、材料及錄取跟進",
+   "href": "#topic-0"
+  },
+  {
+   "label": "澳洲業務",
+   "value": "NSW 諮詢",
+   "note": "大學申請協調、出版與培訓",
+   "href": "#topic-2"
+  },
+  {
+   "label": "中心資料",
+   "value": "OTHM 2031",
+   "note": "中心資格續期至 2031 年 6 月 30 日",
+   "href": "#topic-3"
+  },
+  {
+   "label": "聯絡",
+   "value": "倫敦辦公室",
+   "note": "地址、電話與 Email",
+   "href": "#topic-4"
+  }
+ ],
+ "/zh/application-fees": [
+  {
+   "label": "收費標準",
+   "value": "市價 × 60%",
+   "note": "同等服務參考價打六折",
+   "href": "#topic-0"
+  },
+  {
+   "label": "計算示例",
+   "value": "1 萬 → 6 千",
+   "note": "參考價 10,000 元，服務費 6,000 元",
+   "href": "#topic-2"
+  },
+  {
+   "label": "另付費用",
+   "value": "按實際收費",
+   "note": "申請費、審核費、翻譯認證另列",
+   "href": "#topic-3"
+  },
+  {
+   "label": "專業諮詢",
+   "value": "£29／次",
+   "note": "單次專業諮詢",
+   "href": "#topic-5"
+  }
+ ],
+ "/zh/application-service-standards": [
+  {
+   "label": "學生授權",
+   "value": "按學生指示",
+   "note": "記錄誰可接收申請進度",
+   "href": "#topic-0"
+  },
+  {
+   "label": "文件真實",
+   "value": "只用真實文件",
+   "note": "不製作或修改成績、證書、推薦信",
+   "href": "#topic-1"
+  },
+  {
+   "label": "學術誠信",
+   "value": "不代寫代考",
+   "note": "協助規劃陳述、改善英文表達",
+   "href": "#topic-3"
+  },
+  {
+   "label": "申請流程",
+   "value": "7 步",
+   "note": "了解背景、收件核對到跟進錄取",
+   "href": "#topic-6"
+  }
+ ],
+ "/zh/countries/austria": [
+  {
+   "label": "公立學費",
+   "value": "€726.72",
+   "note": "第三國學生每學期",
+   "href": "#topic-3"
+  },
+  {
+   "label": "生活費",
+   "value": "€1,300／月",
+   "note": "OeAD 全國平均參考，未含學費",
+   "href": "#topic-3"
+  },
+  {
+   "label": "德語要求",
+   "value": "C1",
+   "note": "德語授課學位正式入學",
+   "href": "#topic-2"
+  },
+  {
+   "label": "院校",
+   "value": "TU Wien 等",
+   "note": "維也納大學、WU、TU Graz 比較",
+   "href": "#topic-1"
+  }
+ ],
+ "/zh/countries/canada/schools": [
+  {
+   "label": "公校學費",
+   "value": "CAD 1–1.7 萬",
+   "note": "EduCanada 國際生年度概算",
+   "href": "#topic-4"
+  },
+  {
+   "label": "監護",
+   "value": "未滿 17 歲",
+   "note": "須父母陪同或安排 custodian",
+   "href": "#topic-3"
+  },
+  {
+   "label": "私校寄宿",
+   "value": "G7／G9 起",
+   "note": "Ridley 由 G7，多數由 G9 起",
+   "href": "#topic-2"
+  },
+  {
+   "label": "公校",
+   "value": "按住址分校",
+   "note": "教育局按家長住址安置",
+   "href": "#topic-1"
+  }
+ ],
+ "/zh/countries/greece": [
+  {
+   "label": "英語本科",
+   "value": "BAAG 4 年",
+   "note": "雅典大學 240 ECTS 古希臘研究",
+   "href": "#topic-0"
+  },
+  {
+   "label": "學費",
+   "value": "€6,000／年",
+   "note": "雅典大學 BAAG 官網現列",
+   "href": "#topic-2"
+  },
+  {
+   "label": "資金證明",
+   "value": "€650／月",
+   "note": "居留申請另付 €150 及卡片費 €16",
+   "href": "#topic-4"
+  },
+  {
+   "label": "申請期",
+   "value": "待公布",
+   "note": "2027–28 日期以院校公告為準",
+   "href": "#topic-1"
+  }
+ ],
+ "/zh/countries/italy": [
+  {
+   "label": "學費",
+   "value": "€157.04",
+   "note": "博洛尼亞 2026/27 固定部分，另按家庭收入計",
+   "href": "#topic-4"
+  },
+  {
+   "label": "英語碩士",
+   "value": "2 年",
+   "note": "博洛尼亞 Global Cultures，全英語",
+   "href": "#topic-1"
+  },
+  {
+   "label": "北義選校",
+   "value": "博洛尼亞等",
+   "note": "帕多瓦、都靈按課程比較",
+   "href": "#topic-3"
+  },
+  {
+   "label": "入學要求",
+   "value": "待新公告",
+   "note": "2027/28 日期以院校公告為準",
+   "href": "#topic-2"
+  }
+ ],
+ "/zh/csc-scholarships": [
+  {
+   "label": "創新項目",
+   "value": "12–24 個月",
+   "note": "碩士留學期限",
+   "href": "#topic-0"
+  },
+  {
+   "label": "申報窗口",
+   "value": "3・6・9 月",
+   "note": "每月 1–11 日，北京時間",
+   "href": "#topic-3"
+  },
+  {
+   "label": "學費資助",
+   "value": "按項目定",
+   "note": "聯培碩博不資助學費",
+   "href": "#topic-2"
+  },
+  {
+   "label": "碩士實例",
+   "value": "匈牙利互換",
+   "note": "2026/27 學位生含碩士",
+   "href": "#topic-1"
+  }
+ ],
+ "/zh/insights/greece-study-information": [
+  {
+   "label": "英語本科",
+   "value": "2020–21 起",
+   "note": "雅典大學首個全英語本科開始招生",
+   "href": "#topic-0"
+  },
+  {
+   "label": "查找方式",
+   "value": "先查課程",
+   "note": "用學位、專業及院校名稱查官方資料",
+   "href": "#topic-1"
+  },
+  {
+   "label": "是否適合",
+   "value": "古典學優先",
+   "note": "按課程、資源及畢業方向判斷",
+   "href": "#topic-2"
+  },
+  {
+   "label": "申請準備",
+   "value": "按途徑分",
+   "note": "本科、碩士條件與日期各不同",
+   "href": "#topic-3"
+  }
+ ],
+ "/zh/insights/opt-sponsorship-job-application": [
+  {
+   "label": "OPT",
+   "value": "12 個月",
+   "note": "各學歷階段一般可申請",
+   "href": "#topic-1"
+  },
+  {
+   "label": "STEM OPT",
+   "value": "24 個月",
+   "note": "延期，須符合學位及工作條件",
+   "href": "#topic-1"
+  },
+  {
+   "label": "申請表",
+   "value": "如實填答",
+   "note": "工作授權與雇主擔保分開回答",
+   "href": "#topic-0"
+  },
+  {
+   "label": "雇主溝通",
+   "value": "英文句型",
+   "note": "按真實日期及身分修改",
+   "href": "#topic-2"
+  }
+ ],
+ "/zh/nursing/courses": [
+  {
+   "label": "課程",
+   "value": "254 項",
+   "note": "護理及相關課程",
+   "href": "#topic-0"
+  },
+  {
+   "label": "院校",
+   "value": "65 所",
+   "note": "院校及培訓機構",
+   "href": "#topic-1"
+  },
+  {
+   "label": "分類",
+   "value": "ASCED 0603",
+   "note": "護理專科分類代碼",
+   "href": "#topic-2"
+  },
+  {
+   "label": "資料更新",
+   "value": "2026-09-30",
+   "note": "澳洲教育部 CRICOS 開放資料",
+   "href": "#topic-2"
+  }
+ ]
+}

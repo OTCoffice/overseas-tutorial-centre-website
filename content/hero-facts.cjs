@@ -20,6 +20,7 @@ function heroFacts(html, facts, counts = {}) {
   const items = facts.map(f => {
     const n = counts[f.tab];
     const more = n ? `看 ${n} 項 →` : '查看 →';
+    if (f.href) return `<a href="${esc(f.href)}"><span class="hf-label">${esc(f.label)}</span><strong class="hf-value">${esc(f.value)}</strong><span class="hf-note">${esc(f.note)}</span><span class="hf-more">查看 →</span></a>`;
     return `<a href="#directory" data-cd-tab="${esc(f.tab)}"><span class="hf-label">${esc(f.label)}</span><strong class="hf-value">${esc(f.value)}</strong><span class="hf-note">${esc(f.note)}</span><span class="hf-more">${more}</span></a>`;
   }).join('');
   const aside = `<aside class="service-hero-panel" id="hero-facts" aria-label="重點數字">${items}</aside>`;

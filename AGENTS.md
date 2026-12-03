@@ -118,3 +118,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 - 不重做已完成的題圖、已上線內容或已模擬通過的 diff；擴充內容只改 JSON 卡片陣列。
 - 只傳本次增量 diff；推送前在新 clone 模擬套用並逐檔比對一致。
 - 截圖只裁切需要檢查的區域；回報只寫結果與下一步。
+
+## Hero 右側四格：重點數字（2026-12-03 使用者確認）
+
+服務頁題頭右側四色格不再寫「服務對象／服務內容／委託流程／費用＋查看相關內容」。每格放一個本頁的重點數字或事實（標題 ≤4 字、大字數值、一行小字），點擊切到下方目錄對應頁籤（`tab`）或跳到對應段落（`href`）。資料寫在 `content/hero-facts.json`，執行 `node scripts/apply-hero-facts.cjs [路徑片段]`；頁面重建後要再跑。數字只取自本頁已核對內容，不與左側簡介重複。
