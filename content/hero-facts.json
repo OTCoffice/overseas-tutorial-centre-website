@@ -284,5 +284,292 @@
    "note": "澳洲教育部 CRICOS 開放資料",
    "href": "#topic-2"
   }
+ ],
+ "/zh/private-school-alliance/canada": [
+  {
+   "label": "寄宿年級",
+   "value": "Year 8 起",
+   "note": "例如 UCC，主要入學 Year 9–11",
+   "href": "#topic-0"
+  },
+  {
+   "label": "選校",
+   "value": "先看年級",
+   "note": "寄宿部、英語支援及週末活動",
+   "href": "#topic-1"
+  },
+  {
+   "label": "監護",
+   "value": "未滿 17 歲",
+   "note": "須父母陪同或安排 custodian",
+   "href": "#topic-2"
+  },
+  {
+   "label": "入學年",
+   "value": "Year 9–11",
+   "note": "多數私校不收 Year 12 新生",
+   "href": "#topic-0"
+  }
+ ],
+ "/zh/public-school-alliance": [
+  {
+   "label": "國家",
+   "value": "8 國",
+   "note": "公立中學、教育局及學區",
+   "href": "#topic-0"
+  },
+  {
+   "label": "國際生項目",
+   "value": "加・澳・紐",
+   "note": "設國際生收費項目",
+   "href": "#topic-0"
+  },
+  {
+   "label": "美國公校",
+   "value": "最多 12 個月",
+   "note": "F-1 公立高中累計上限",
+   "href": "#topic-0"
+  },
+  {
+   "label": "限制另列",
+   "value": "德・芬・新",
+   "note": "按當地規定申請",
+   "href": "#topic-0"
+  }
+ ],
+ "/zh/public-school-alliance/australia": [
+  {
+   "label": "申請途徑",
+   "value": "州政府",
+   "note": "國際教育部門統一受理",
+   "href": "#topic-0"
+  },
+  {
+   "label": "簽證",
+   "value": "Subclass 500",
+   "note": "學校出具 CoE 後申請",
+   "href": "#topic-2"
+  },
+  {
+   "label": "未滿 18",
+   "value": "照顧安排",
+   "note": "須符合住宿及福利要求",
+   "href": "#topic-2"
+  },
+  {
+   "label": "學校",
+   "value": "維州等",
+   "note": "CRICOS 00861K 等代表學校",
+   "href": "#topic-1"
+  }
+ ],
+ "/zh/public-school-alliance/canada": [
+  {
+   "label": "申請途徑",
+   "value": "教育局",
+   "note": "按成績、年級及學額分校",
+   "href": "#topic-0"
+  },
+  {
+   "label": "2027 年 9 月",
+   "value": "已開放",
+   "note": "中學申請",
+   "href": "#topic-1"
+  },
+  {
+   "label": "代表學區",
+   "value": "溫哥華等",
+   "note": "Grade 8–12 國際生",
+   "href": "#topic-1"
+  },
+  {
+   "label": "簽證",
+   "value": "Study Permit",
+   "note": "憑錄取信申請",
+   "href": "#topic-2"
+  }
+ ],
+ "/zh/public-school-alliance/finland": [
+  {
+   "label": "赫爾辛基",
+   "value": "€10,600",
+   "note": "普通高中每學年學費（第三國學生）",
+   "href": "#topic-2"
+  },
+  {
+   "label": "IB 高中",
+   "value": "€14,000",
+   "note": "每學年，2026 年 8 月起",
+   "href": "#topic-2"
+  },
+  {
+   "label": "代表學校",
+   "value": "Ressu",
+   "note": "IB 預備年及 IB Diploma",
+   "href": "#topic-1"
+  },
+  {
+   "label": "居留",
+   "value": "憑高中錄取",
+   "note": "各校海外招生要求不同",
+   "href": "#topic-0"
+  }
+ ],
+ "/zh/public-school-alliance/germany": [
+  {
+   "label": "中學居留",
+   "value": "九年級起",
+   "note": "居留法第 16f 條",
+   "href": "#topic-3"
+  },
+  {
+   "label": "教育階段",
+   "value": "3 類",
+   "note": "公立中學、預科、公立大學",
+   "href": "#topic-0"
+  },
+  {
+   "label": "大學學費",
+   "value": "多數較低",
+   "note": "本科及不少碩士免學費或低學費",
+   "href": "#topic-1"
+  },
+  {
+   "label": "選校材料",
+   "value": "先交背景",
+   "note": "年齡、學歷、語言及預算",
+   "href": "#topic-2"
+  }
+ ],
+ "/zh/public-school-alliance/new-zealand": [
+  {
+   "label": "申請途徑",
+   "value": "國際部",
+   "note": "公立中學受理長短期留學",
+   "href": "#topic-0"
+  },
+  {
+   "label": "代表學校",
+   "value": "Sacred Heart",
+   "note": "奧克蘭 Year 7–13，可住校",
+   "href": "#topic-1"
+  },
+  {
+   "label": "簽證",
+   "value": "Fee Paying",
+   "note": "憑 Offer of Place 申請",
+   "href": "#topic-2"
+  },
+  {
+   "label": "住宿",
+   "value": "按學校安排",
+   "note": "宿舍或寄宿家庭",
+   "href": "#topic-0"
+  }
+ ],
+ "/zh/public-school-alliance/singapore": [
+  {
+   "label": "入學考試",
+   "value": "AEIS",
+   "note": "申請中一至中三學位",
+   "href": "#topic-1"
+  },
+  {
+   "label": "分配方式",
+   "value": "教育部統一",
+   "note": "不能任選名校直招",
+   "href": "#topic-0"
+  },
+  {
+   "label": "本地擔保",
+   "value": "21 歲以上",
+   "note": "新加坡公民或永久居民",
+   "href": "#topic-2"
+  },
+  {
+   "label": "學校",
+   "value": "政府中學",
+   "note": "及政府資助中學",
+   "href": "#topic-1"
+  }
+ ],
+ "/zh/public-school-alliance/usa": [
+  {
+   "label": "F-1 上限",
+   "value": "12 個月",
+   "note": "公立高中累計，轉校不重計",
+   "href": "#topic-0"
+  },
+  {
+   "label": "適合",
+   "value": "一年體驗",
+   "note": "不能讀連續兩至三年",
+   "href": "#topic-2"
+  },
+  {
+   "label": "文件",
+   "value": "Form I-20",
+   "note": "學區錄取後發出",
+   "href": "#topic-2"
+  },
+  {
+   "label": "學區",
+   "value": "有 I-20 渠道",
+   "note": "代表公立學區",
+   "href": "#topic-1"
+  }
+ ],
+ "/zh/search": [],
+ "/zh/services/ai-tool-shop": [
+  {
+   "tab": "t0",
+   "label": "選工具",
+   "value": "ChatGPT・Claude",
+   "note": "按用途、所在地及預算比較方案"
+  },
+  {
+   "tab": "t0",
+   "label": "一對一",
+   "value": "實事練習",
+   "note": "用手上的工作練，課後附要點"
+  },
+  {
+   "tab": "cost",
+   "label": "訂閱費",
+   "value": "官方直付",
+   "note": "與 OTC 教學費分開"
+  },
+  {
+   "tab": "apply",
+   "label": "預約",
+   "value": "3 步",
+   "note": "選服務、確認報價、安排教學"
+  }
+ ],
+ "/zh/services/ai-workflow-automation": [
+  {
+   "tab": "cost",
+   "label": "首次諮詢",
+   "value": "免費",
+   "note": "確認問題、現有系統及可行協助"
+  },
+  {
+   "tab": "apply",
+   "label": "概念驗證",
+   "value": "POC",
+   "note": "先用有限樣本測試效果"
+  },
+  {
+   "tab": "overview",
+   "label": "部署",
+   "value": "本地或雲端",
+   "note": "按資料敏感度及預算比較"
+  },
+  {
+   "tab": "cost",
+   "label": "文件處理",
+   "value": "OCR",
+   "note": "掃描文件、表格及單據提取"
+  }
  ]
 }

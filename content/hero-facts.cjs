@@ -17,6 +17,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts>a:hover .hf-more,html:ro
 const JS = `<script>(()=>{const p=document.getElementById('hero-facts');if(!p)return;p.addEventListener('click',e=>{const a=e.target.closest('a[data-cd-tab]');if(!a)return;const d=document.getElementById('directory');if(!d)return;const b=[...d.querySelectorAll('.cd-tab')].find(x=>x.dataset.tab===a.dataset.cdTab);if(!b)return;e.preventDefault();b.click();d.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#directory')})})();</script>`;
 
 function heroFacts(html, facts, counts = {}) {
+  if (!facts.length) return html.replace(/<aside class="service-hero-panel"[^>]*>[\s\S]*?<\/aside>/, '');
   const items = facts.map(f => {
     const n = counts[f.tab];
     const more = n ? `看 ${n} 項 →` : '查看 →';
