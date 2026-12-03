@@ -46,7 +46,8 @@ const groups=[
       ["韓國碩士","/zh/services/korea-masters-application/","選校、入學要求、學費與獎學金；合作院校免費代辦。"],
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
       ["傳播研所","/zh/services/taiwan-communication-graduate-exam/","台灣傳播研究所考科拆解、時事申論練習與資料審查準備。"],
-      ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"]
+      ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"],
+      ["影視碩士","/zh/services/film-directing-masters/","編導、電影導演碩士：英美港韓日澳歐 27 個項目與國內讀研比較。"]
     ]],
     ["subject-admissions","專業升學",[
       ["日本介護","/zh/services/japan-care-study/","介護學校、法人支援、修學貸款及畢業在留條件。"],
