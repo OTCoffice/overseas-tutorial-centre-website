@@ -883,5 +883,317 @@
    "value": "2026-11-17",
    "note": "津貼已列 2026／2027"
   }
+ ],
+ "/zh/services/germany-freelance-residence": [
+  {
+   "tab": "cost",
+   "label": "意向書",
+   "value": "至少 2 份",
+   "note": "柏林：酬勞協議或合作意向書"
+  },
+  {
+   "tab": "ref",
+   "label": "德語",
+   "value": "無統一 B1",
+   "note": "第 21 條第 5 款未列明"
+  },
+  {
+   "tab": "apply",
+   "label": "申請核心",
+   "value": "客源與收入",
+   "note": "說明服務、能力與客戶來源"
+  },
+  {
+   "tab": "overview",
+   "label": "抵德後",
+   "value": "登記與保險",
+   "note": "住址、醫保及稅務登記"
+  }
+ ],
+ "/zh/services/graduate-job-search-visas": [
+  {
+   "tab": "overview",
+   "label": "路線",
+   "value": "3 條",
+   "note": "英國 HPI、荷蘭 Zoekjaar、日本 J-Find"
+  },
+  {
+   "tab": "overview",
+   "label": "英國 HPI",
+   "value": "不用 offer",
+   "note": "免雇主擔保即可求職工作"
+  },
+  {
+   "tab": "cost",
+   "label": "初步梳理",
+   "value": "免費",
+   "note": "核對院校名單與畢業年限"
+  },
+  {
+   "tab": "ref",
+   "label": "資料核對",
+   "value": "2026-10-05",
+   "note": "申請時再核最新名單"
+  }
+ ],
+ "/zh/services/ielts-coaching": [
+  {
+   "tab": "分數要求",
+   "label": "英國工簽",
+   "value": "每科 5.5",
+   "note": "CEFR B2，須考 UKVI 雅思"
+  },
+  {
+   "tab": "報名費用",
+   "label": "大陸考費",
+   "value": "¥1,990",
+   "note": "2026 年 1 月 1 日起"
+  },
+  {
+   "tab": "備考資源",
+   "label": "官方資源",
+   "value": "免費",
+   "note": "British Council、IDP 平台"
+  },
+  {
+   "tab": "備考時程",
+   "label": "開始備考",
+   "value": "考前三月",
+   "note": "定目標、預留考位"
+  }
+ ],
+ "/zh/services/international-sourcing": [
+  {
+   "tab": "overview",
+   "label": "品類",
+   "value": "一般品類",
+   "note": "文具、家居、包裝、紡織配件"
+  },
+  {
+   "tab": "cost",
+   "label": "費用",
+   "value": "固定項目費",
+   "note": "按市場、品類及候選數量"
+  },
+  {
+   "tab": "ref",
+   "label": "小批量",
+   "value": "可以委託",
+   "note": "先提供需求確認來源"
+  },
+  {
+   "tab": "apply",
+   "label": "流程",
+   "value": "需求確認",
+   "note": "產品、數量、市場與期限"
+  }
+ ],
+ "/zh/services/japan-market-entry": [
+  {
+   "tab": "准入法規",
+   "label": "器械分類",
+   "value": "I–IV 類",
+   "note": "類別決定備案、認證或承認"
+  },
+  {
+   "tab": "經銷渠道",
+   "label": "經銷商",
+   "value": "963 家",
+   "note": "醫器販協會員，分九大區"
+  },
+  {
+   "tab": "醫療展會",
+   "label": "醫院展",
+   "value": "每年 7 月",
+   "note": "國際現代醫院展 IMHS"
+  },
+  {
+   "tab": "官方支援",
+   "label": "官方支援",
+   "value": "IBSC 免費",
+   "note": "JETRO 對日投資支援"
+  }
+ ],
+ "/zh/services/japan-sgu-planning": [
+  {
+   "tab": "overview",
+   "label": "查詢範圍",
+   "value": "已核對項目",
+   "note": "按學位層級列出"
+  },
+  {
+   "tab": "cost",
+   "label": "預算",
+   "value": "分三部分",
+   "note": "國公立與私立相差很大"
+  },
+  {
+   "tab": "cost",
+   "label": "基本梳理",
+   "value": "免費",
+   "note": "背景、目標及申請方向"
+  },
+  {
+   "tab": "apply",
+   "label": "申請流程",
+   "value": "先比較課程",
+   "note": "再準備材料與語言"
+  }
+ ],
+ "/zh/services/malaysia-study": [
+  {
+   "tab": "海外分校",
+   "label": "海外分校",
+   "value": "11 所",
+   "note": "頒發與母校相同學位"
+  },
+  {
+   "tab": "私立大學",
+   "label": "私立大學",
+   "value": "45 所",
+   "note": "泰萊、雙威、思特雅等"
+  },
+  {
+   "tab": "中學",
+   "label": "中學",
+   "value": "42 所",
+   "note": "國際學校及華文獨中"
+  },
+  {
+   "tab": "認可查詢",
+   "label": "認可查詢",
+   "value": "MQR",
+   "note": "查課程全名、院校及授課地點"
+  }
+ ],
+ "/zh/services/masters-country-planning": [
+  {
+   "tab": "費用預算",
+   "label": "英國簽證",
+   "value": "£558",
+   "note": "申請費；醫療附加費每年 £776"
+  },
+  {
+   "tab": "費用預算",
+   "label": "資金證明",
+   "value": "£1,529／月",
+   "note": "倫敦生活費，最多 9 個月"
+  },
+  {
+   "tab": "認證就業",
+   "label": "留服認證",
+   "value": "360 元",
+   "note": "每份，網上申請"
+  },
+  {
+   "tab": "國別比較",
+   "label": "香港 IANG",
+   "value": "24 個月",
+   "note": "畢業 6 個月內申請"
+  }
+ ],
+ "/zh/services/new-zealand-aewv": [
+  {
+   "tab": "英語要求",
+   "label": "英語",
+   "value": "雅思 4.0",
+   "note": "或同等成績"
+  },
+  {
+   "tab": "家屬配偶",
+   "label": "擔保家屬",
+   "value": "NZD 28／時",
+   "note": "一至三級職位，2026 年 3 月起"
+  },
+  {
+   "tab": "可做工作",
+   "label": "一級職位",
+   "value": "免英語",
+   "note": "例如護士、軟件工程師"
+  },
+  {
+   "tab": "轉居留",
+   "label": "轉居留",
+   "value": "SMC／綠名單",
+   "note": "AEWV 本身是臨時簽證"
+  }
+ ],
+ "/zh/services/new-zealand-schools": [
+  {
+   "tab": "學制費用",
+   "label": "中學年級",
+   "value": "Year 9–13",
+   "note": "Year 11 起進入 NCEA"
+  },
+  {
+   "tab": "常見問題",
+   "label": "單獨入讀",
+   "value": "約 13 歲",
+   "note": "Year 9 起可住寄宿家庭"
+  },
+  {
+   "tab": "常見問題",
+   "label": "雅思",
+   "value": "多數不設",
+   "note": "以面試或英語測試定年級"
+  },
+  {
+   "tab": "簽證監護",
+   "label": "收生資格",
+   "value": "Code 學校",
+   "note": "須簽署國際學生照顧準則"
+  }
+ ],
+ "/zh/services/new-zealand-study": [
+  {
+   "tab": "簽證費用",
+   "label": "公立中學",
+   "value": "NZ$14,000 起",
+   "note": "年學費參考"
+  },
+  {
+   "tab": "中學",
+   "label": "國際生中學",
+   "value": "34 所",
+   "note": "公立，以 NCEA 為主"
+  },
+  {
+   "tab": "常見問題",
+   "label": "本科雅思",
+   "value": "6.0",
+   "note": "或同等成績，按課程而定"
+  },
+  {
+   "tab": "常見問題",
+   "label": "升大學",
+   "value": "Year 11–13",
+   "note": "以 NCEA 成績直接申請"
+  }
+ ],
+ "/zh/services/portfolio-website-support": [
+  {
+   "tab": "簽證工簽",
+   "label": "畢業工簽",
+   "value": "2 年→18 個月",
+   "note": "2027 年 1 月 1 日起遞交縮短"
+  },
+  {
+   "tab": "簽證工簽",
+   "label": "技術工簽",
+   "value": "£41,700",
+   "note": "一般薪酬門檻或 going rate"
+  },
+  {
+   "tab": "人脈活動",
+   "label": "畢業展",
+   "value": "7 月 1–4 日",
+   "note": "2026 年倫敦設計畢業展"
+  },
+  {
+   "tab": "求職網站",
+   "label": "求職網站",
+   "value": "9 個",
+   "note": "設計及創意職缺網站"
+  }
  ]
 }
