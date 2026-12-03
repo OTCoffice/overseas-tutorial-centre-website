@@ -1,0 +1,883 @@
+{
+ "slug": "japan-gijinkoku-change",
+ "path": "/zh/services/japan-gijinkoku-change/",
+ "name": "轉技人國",
+ "titleZh": "留學轉技人國｜日本在留資格變更審查時間、條件與文件｜海外督導 OTC",
+ "summaryZh": "日本留學簽證轉「技術・人文知識・國際業務」：入管最新平均審查天數、在留期限與特例期間、補件、手數料及求職替代路線。",
+ "shareImageZh": "/assets/social/japan-gijinkoku-change-share-20261203.png",
+ "socialImageVersion": "v=20261203-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "留學轉技人國",
+ "checked": "2026-12-03",
+ "programmes": [
+  {
+   "id": "avg-aug",
+   "subject": "time",
+   "region": "日本 · 入管廳",
+   "code": "最新平均",
+   "title": "2026 年 8 月許可分",
+   "badge": "官方數據",
+   "url": "https://www.moj.go.jp/isa/content/001473096.pdf",
+   "intro": "「技術・人文知識・國際業務」在留資格變更，2026 年 8 月許可個案平均約 51 天（計到告知日）。",
+   "duration": "約 51.3 天",
+   "background": "留學等轉技人國",
+   "language": "—",
+   "deadline": "每月公布",
+   "details": [
+    [
+     "數字",
+     "入管廳「在留審查處理期間」表，令和 8 年 8 月許可分：技人國的在留資格變更平均 51.3 天；同月在留期間更新 41.0 天。"
+    ],
+    [
+     "怎樣看",
+     "這是已許可個案的平均值，個別申請可以更快或更慢。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留審查處理期間（令和8年8月）",
+     "https://www.moj.go.jp/isa/content/001473096.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "avg-jul",
+   "subject": "time",
+   "region": "日本 · 入管廳",
+   "code": "七月數據",
+   "title": "2026 年 7 月許可分",
+   "badge": "偏長月份",
+   "url": "https://www.moj.go.jp/isa/content/001470530.pdf",
+   "intro": "同類變更在 2026 年 7 月許可分平均約 73 天，可見月份之間差距不小。",
+   "duration": "約 72.9 天",
+   "background": "技人國在留資格變更",
+   "language": "—",
+   "deadline": "每月公布",
+   "details": [
+    [
+     "數字",
+     "令和 8 年 7 月許可分：技人國在留資格變更平均 72.9 天。"
+    ],
+    [
+     "意思",
+     "等了兩個多月仍未有結果，未必代表有問題。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留審查處理期間（令和8年7月）",
+     "https://www.moj.go.jp/isa/content/001470530.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "avg-may",
+   "subject": "time",
+   "region": "日本 · 入管廳",
+   "code": "五月數據",
+   "title": "2026 年 5 月許可分",
+   "badge": "比較用",
+   "url": "https://www.moj.go.jp/isa/content/001466245.pdf",
+   "intro": "2026 年 5 月許可分，技人國在留資格變更平均約 49 天。",
+   "duration": "約 48.8 天",
+   "background": "技人國在留資格變更",
+   "language": "—",
+   "deadline": "每月公布",
+   "details": [
+    [
+     "數字",
+     "令和 8 年 5 月許可分：技人國在留資格變更 48.8 天。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留審查處理期間（令和8年5月）",
+     "https://www.moj.go.jp/isa/content/001466245.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "avg-def",
+   "subject": "time",
+   "region": "日本 · 入管廳",
+   "code": "天數定義",
+   "title": "包括補件時間",
+   "badge": "先讀懂",
+   "url": "https://www.moj.go.jp/isa/content/001468644.pdf",
+   "intro": "平均天數由受理計到告知許可，包括補交資料的日子；不許可及撤回個案不計入。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "計算方法",
+     "官方註明：處理期間為受理至許可（告知）為止；如要求追加資料，提交前的日數亦計算在內；不包括不許可、撤回等個案。"
+    ],
+    [
+     "告知日",
+     "在留資格變更以許可告知日為處分日，即到入管領取許可的日子，所以包括審查完成後到領取之間的時間。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留審查處理期間註釋",
+     "https://www.moj.go.jp/isa/content/001468644.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "monthly",
+   "subject": "time",
+   "region": "日本 · 入管廳",
+   "code": "每月公布",
+   "title": "處理期間頁",
+   "badge": "官方工具",
+   "url": "https://www.moj.go.jp/isa/10_00210",
+   "intro": "入管廳自 2024 年 10 月起每月公布平均審查處理期間，可按在留資格查看最新數字。",
+   "duration": "—",
+   "background": "—",
+   "language": "日文",
+   "deadline": "每月更新",
+   "details": [
+    [
+     "公布方式",
+     "由每季改為每月公布，涵蓋認定證明書交付、在留期間更新、在留資格變更及永住申請。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留審查處理期間",
+     "https://www.moj.go.jp/isa/10_00210"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "peak",
+   "subject": "time",
+   "region": "日本 · 入管廳",
+   "code": "旺季提醒",
+   "title": "1 至 3 月",
+   "badge": "4 月入職",
+   "url": "https://www.moj.go.jp/isa/10_00240.html",
+   "intro": "每年 1–3 月大量 4 月入職申請集中；入管廳建議 4 月開工者在 12 月 1 日至 1 月底申請。",
+   "duration": "—",
+   "background": "4 月入職的留學生",
+   "language": "—",
+   "deadline": "12/1–1 月底",
+   "details": [
+    [
+     "官方提醒",
+     "1 月至 3 月有大量以 4 月就業為目的的申請，資料不齊或申請太遲，可能趕不及希望日期。"
+    ],
+    [
+     "建議時間",
+     "希望 4 月開始工作，請在 12 月 1 日至 1 月底之間申請。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：留學轉就勞資格",
+     "https://www.moj.go.jp/isa/10_00240.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "online-status",
+   "subject": "wait",
+   "region": "日本 · 線上申請",
+   "code": "查進度",
+   "title": "線上申請狀態",
+   "badge": "可自查",
+   "url": "https://www.moj.go.jp/isa/10_00210",
+   "intro": "用在留申請線上系統遞交的，可在「申請情報一覽」看到「審查中」「追完待ち」等狀態。",
+   "duration": "—",
+   "background": "線上申請者",
+   "language": "日文介面",
+   "deadline": "—",
+   "details": [
+    [
+     "查法",
+     "在留申請線上系統「申請情報一覧」→「申請状態」欄。"
+    ],
+    [
+     "補件",
+     "需要追加資料時，「添付資料」欄顯示「追完待ち」。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：處理期間及線上確認",
+     "https://www.moj.go.jp/isa/10_00210"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "no-phone",
+   "subject": "wait",
+   "region": "日本 · 入管廳",
+   "code": "電話查詢",
+   "title": "不回答個別進度",
+   "badge": "別打電話",
+   "url": "https://www.moj.go.jp/isa/10_00240.html",
+   "intro": "入管廳表示不會回答個別申請的審查進度，請避免致電查詢。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "官方說明",
+     "大量進度查詢令電話難以接通並影響審查，個別申請進度查詢不予回答。"
+    ],
+    [
+     "例外",
+     "如入管指定日期時間要求到局，須按時前往。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳說明",
+     "https://www.moj.go.jp/isa/10_00240.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "special-period",
+   "subject": "wait",
+   "region": "日本 · 入管法",
+   "code": "特例期間",
+   "title": "在留期限已過？",
+   "badge": "先核期限",
+   "url": "https://www.moj.go.jp/isa/applications/online/onlineshinsei.html",
+   "intro": "在留期限屆滿前已申請變更，而結果未出，可在原期限後繼續合法在留，最長至期限後兩個月或處分日（較早者）。",
+   "duration": "最長 2 個月",
+   "background": "期限前已遞交申請",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "規定",
+     "入管法第 20 條第 6 項：期限屆滿前申請變更而未有處分時，可在處分日或原期限屆滿後兩個月內（較早者）繼續以原在留資格在留。"
+    ],
+    [
+     "證明",
+     "線上申請者自 2026 年 1 月起可證明處於申請中（含特例期間），詳見入管廳線上申請頁。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留申請線上手續",
+     "https://www.moj.go.jp/isa/applications/online/onlineshinsei.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "no-work",
+   "subject": "wait",
+   "region": "日本 · 東京大學",
+   "code": "畢業打工",
+   "title": "資格外活動",
+   "badge": "注意",
+   "url": "https://www.u-tokyo.ac.jp/adm/inbound/ja/life-visa-gr.html",
+   "intro": "畢業後仍持「留學」等結果期間，不能沿用學生打工許可；正式開工要等新在留卡。",
+   "duration": "—",
+   "background": "已畢業的留學生",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "大學說明",
+     "東京大學留學生指引指出，畢業後若未轉為可做資格外活動的在留資格，不得留日打工。"
+    ],
+    [
+     "開工",
+     "以技人國工作須待變更許可、領取新在留卡後。"
+    ]
+   ],
+   "sources": [
+    [
+     "東京大學：畢業時注意",
+     "https://www.u-tokyo.ac.jp/adm/inbound/ja/life-visa-gr.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "pickup",
+   "subject": "wait",
+   "region": "日本 · 入管廳",
+   "code": "領取結果",
+   "title": "到局告知",
+   "badge": "窗口申請",
+   "url": "https://www.moj.go.jp/isa/applications/procedures/16-2.html",
+   "intro": "窗口申請一般收到通知明信片後，帶護照、在留卡及手數料到入管領取許可及新在留卡。",
+   "duration": "—",
+   "background": "窗口申請者",
+   "language": "—",
+   "deadline": "收到通知後",
+   "details": [
+    [
+     "告知日",
+     "在留資格變更以到入管領取許可當日為處分日。"
+    ],
+    [
+     "帶備",
+     "以通知書列明為準，一般包括護照、在留卡及手數料。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留資格變更手續",
+     "https://www.moj.go.jp/isa/applications/procedures/16-2.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "long-wait",
+   "subject": "wait",
+   "region": "OTC 整理",
+   "code": "等太久",
+   "title": "超過兩個月",
+   "badge": "自我檢查",
+   "url": "",
+   "intro": "超過近月平均仍無消息，先自查：有沒有補件通知、地址是否正確、公司資料是否齊全。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "自查清單",
+     "線上申請看是否「追完待ち」；窗口申請確認住址、電話是否寫對，留意信箱；問公司人事有沒有收到入管聯絡。"
+    ],
+    [
+     "再考慮",
+     "到局詢問或請行政書士協助，前提是不屬於單純的進度追問。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "scope",
+   "subject": "req",
+   "region": "日本 · 入管廳",
+   "code": "技人國",
+   "title": "活動範圍",
+   "badge": "先讀懂",
+   "url": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html",
+   "intro": "工作須運用理工、人文社科知識，或外國文化思考；例如工程師、翻譯、設計師、市場營銷。",
+   "duration": "5年／3年／1年／3月",
+   "background": "與日本機構簽約",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "定義",
+     "按與日本公私機構的合約，從事須自然科學或人文科學知識，或須外國文化背景思考或感受性的業務。"
+    ],
+    [
+     "在留期間",
+     "5 年、3 年、1 年或 3 個月。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：技人國",
+     "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "major-job",
+   "subject": "req",
+   "region": "日本 · 入管廳",
+   "code": "專業關聯",
+   "title": "學歷與職務",
+   "badge": "審查重點",
+   "url": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html",
+   "intro": "審查會看所學與職務內容是否相關；以語言為主的工作（翻譯、酒店前台等）要另交語言能力資料。",
+   "duration": "—",
+   "background": "大學、專門學校畢業等",
+   "language": "日語等語言證明（如適用）",
+   "deadline": "—",
+   "details": [
+    [
+     "語言工作",
+     "申請職種屬「翻譯・通譯」或酒店前台等接客業務，主要運用日語等語言能力時，須提交相關證明。"
+    ],
+    [
+     "常見補件",
+     "職務說明太籠統、與主修看不出關聯，常被要求補交說明。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：技人國",
+     "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "category",
+   "subject": "req",
+   "region": "日本 · 入管廳",
+   "code": "公司類別",
+   "title": "カテゴリー1–4",
+   "badge": "影響文件",
+   "url": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html",
+   "intro": "僱主分 4 個類別：上市公司等屬類別 1，預扣稅額大的公司屬類別 2，類別越高可省略的文件越多。",
+   "duration": "—",
+   "background": "按僱主規模",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "類別 1",
+     "例如日本上市公司、國家或地方公共團體、獨立行政法人等。"
+    ],
+    [
+     "類別 2",
+     "例如前一年工資預扣所得稅合計 1,000 萬日圓以上的團體或個人。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：技人國",
+     "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "simplify",
+   "subject": "req",
+   "region": "日本 · 入管廳",
+   "code": "文件簡化",
+   "title": "2025 年 12 月起",
+   "badge": "新措施",
+   "url": "https://www.moj.go.jp/isa/10_00240.html",
+   "intro": "日本大學（含研究生院、短大）畢業或應屆，或海外優秀大學畢業者，轉技人國可按類別 2 省略文件。",
+   "duration": "—",
+   "background": "日本大學畢業(預定)者等",
+   "language": "—",
+   "deadline": "2025-12-01 起",
+   "details": [
+    [
+     "適用",
+     "留學轉技人國或研究：日本大學畢業（預定）者，或在三個世界大學排名中有兩個排前 300 的海外大學畢業者。"
+    ],
+    [
+     "例外",
+     "派遣形式僱用不適用。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳說明",
+     "https://www.moj.go.jp/isa/10_00240.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "stats",
+   "subject": "req",
+   "region": "日本 · 入管廳",
+   "code": "許可統計",
+   "title": "2023 年",
+   "badge": "參考",
+   "url": "https://www.moj.go.jp/isa/content/001436635.pdf",
+   "intro": "2023 年留學生為就職申請在留資格變更，處分 42,786 件，其中 41,400 件獲許可。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "數字",
+     "令和 5 年處分 42,786 件，許可 41,400 件；按國籍許可數，中國 13,952 人最多。"
+    ]
+   ],
+   "sources": [
+    [
+     "令和5年留學生就職狀況",
+     "https://www.moj.go.jp/isa/content/001436635.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "docs-basic",
+   "subject": "docs",
+   "region": "日本 · JASSO",
+   "code": "基本文件",
+   "title": "本人準備",
+   "badge": "清單",
+   "url": "https://www.studyinjapan.go.jp/ja/job/immigration-procedures/",
+   "intro": "本人準備護照、在留卡、在留資格變更許可申請書、履歷書；公司提供僱用合約或錄用通知等。",
+   "duration": "—",
+   "background": "—",
+   "language": "日文",
+   "deadline": "—",
+   "details": [
+    [
+     "本人",
+     "護照、在留卡、申請書、履歷書（如實寫學歷及職種）。"
+    ],
+    [
+     "公司",
+     "僱用合約副本，亦可用公司任命書或錄用通知。"
+    ],
+    [
+     "其他",
+     "按公司類別另交登記事項證明、決算資料等。"
+    ]
+   ],
+   "sources": [
+    [
+     "Study in Japan：就勞在留資格變更",
+     "https://www.studyinjapan.go.jp/ja/job/immigration-procedures/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "where",
+   "subject": "docs",
+   "region": "日本 · 入管廳",
+   "code": "遞交地點",
+   "title": "住址管轄入管",
+   "badge": "窗口",
+   "url": "https://www.moj.go.jp/isa/applications/procedures/16-2.html",
+   "intro": "向住址所屬的地方出入國在留管理官署遞交；受理時間一般為平日上午 9–12 時、下午 1–4 時。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "平日",
+   "details": [
+    [
+     "地點",
+     "住居地管轄的地方出入國在留管理官署。"
+    ],
+    [
+     "時間",
+     "平日 9:00–12:00、13:00–16:00，部分手續另有指定日子。"
+    ],
+    [
+     "查詢",
+     "外國人在留綜合資訊中心 0570-013904。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留資格變更手續",
+     "https://www.moj.go.jp/isa/applications/procedures/16-2.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "online",
+   "subject": "docs",
+   "region": "日本 · 入管廳",
+   "code": "線上申請",
+   "title": "在留申請線上系統",
+   "badge": "可網上交",
+   "url": "https://www.moj.go.jp/isa/applications/online/onlineshinsei.html",
+   "intro": "在留資格變更可用線上系統申請；在留期限最後一天不能線上遞交，要到窗口。",
+   "duration": "—",
+   "background": "有個人號碼卡等",
+   "language": "日文介面",
+   "deadline": "期限前一天前",
+   "details": [
+    [
+     "限制",
+     "在留期間滿期當日不能用線上系統申請，須到管轄入管辦理。"
+    ],
+    [
+     "好處",
+     "可自行查看審查狀態。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留申請線上手續",
+     "https://www.moj.go.jp/isa/applications/online/onlineshinsei.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "agent",
+   "subject": "docs",
+   "region": "日本 · 入管廳",
+   "code": "代辦遞交",
+   "title": "行政書士等",
+   "badge": "可委託",
+   "url": "https://www.moj.go.jp/isa/applications/procedures/16-2.html",
+   "intro": "已向入管登記的律師或行政書士，或獲承認的公司職員，可代本人遞交申請。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "取次者",
+     "包括獲地方入管局長承認的所屬機關職員，以及已向入管申報的律師或行政書士。"
+    ]
+   ],
+   "sources": [
+    [
+     "在留資格變更手續",
+     "https://www.moj.go.jp/isa/applications/procedures/16-2.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "fee-2025",
+   "subject": "fee",
+   "region": "日本 · 入管廳",
+   "code": "舊手數料",
+   "title": "2026/9/30 前受理",
+   "badge": "你按這個",
+   "url": "https://www.moj.go.jp/isa/content/001431802.pdf",
+   "intro": "2025 年 4 月起：在留資格變更許可窗口 6,000 日圓、線上 5,500 日圓；9 月 30 日前受理的仍按此額。",
+   "duration": "—",
+   "background": "2026/9/30 前申請",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "金額",
+     "2025 年 4 月 1 日改定：在留資格變更許可，窗口 6,000 日圓、線上 5,500 日圓。"
+    ],
+    [
+     "適用",
+     "2026 年 9 月 30 日前受理的申請，即使 10 月後才許可，也按改定前金額繳付。"
+    ]
+   ],
+   "sources": [
+    [
+     "手數料改定（2025年4月）",
+     "https://www.moj.go.jp/isa/content/001431802.pdf"
+    ],
+    [
+     "手數料改定（2026年10月）",
+     "https://www.moj.go.jp/isa/01_00644.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "fee-2026",
+   "subject": "fee",
+   "region": "日本 · 入管廳",
+   "code": "新手數料",
+   "title": "2026/10/1 起",
+   "badge": "分級收費",
+   "url": "https://www.moj.go.jp/isa/01_00644.html",
+   "intro": "2026 年 10 月 1 日起，變更及更新手數料改為按許可的在留期間分級收費。",
+   "duration": "—",
+   "background": "2026/10/1 後申請",
+   "language": "—",
+   "deadline": "2026-10-01 起",
+   "details": [
+    [
+     "新制",
+     "在留資格變更及在留期間更新的手數料，按許可的在留期間區分金額。"
+    ],
+    [
+     "過渡",
+     "2026 年 9 月 30 日前受理的申請，按改定前金額。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：手數料改定",
+     "https://www.moj.go.jp/isa/01_00644.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "job-hunt",
+   "subject": "alt",
+   "region": "日本 · 入管廳",
+   "code": "繼續求職",
+   "title": "特定活動",
+   "badge": "未有內定",
+   "url": "https://www.moj.go.jp/isa/applications/status/designatedactivities14.html",
+   "intro": "畢業時未找到工作，可由留學轉「特定活動（繼續就職活動）」，6 個月可更新一次，最長一年。",
+   "duration": "最長 1 年",
+   "background": "日本大學等正規畢業生",
+   "language": "—",
+   "deadline": "畢業前後申請",
+   "details": [
+    [
+     "期限",
+     "特定活動 6 個月，可更新一次，即畢業起最長一年。"
+    ],
+    [
+     "對象",
+     "日本大學（含短大、研究生院）畢業留學生等，研究生、旁聽生除外。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：畢業留學生求職",
+     "https://www.moj.go.jp/isa/applications/status/designatedactivities14.html"
+    ],
+    [
+     "Study in Japan",
+     "https://www.studyinjapan.go.jp/ja/job/immigration-procedures/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "jfind",
+   "subject": "alt",
+   "region": "日本 · 入管廳",
+   "code": "J-Find",
+   "title": "未來創造人才",
+   "badge": "最長 2 年",
+   "url": "https://www.moj.go.jp/isa/applications/status/designatedactivities51.html",
+   "intro": "海外名校畢業生可申請「特定活動（未來創造人才）」在日求職，最長兩年。",
+   "duration": "最長 2 年",
+   "background": "指定海外名校畢業",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "內容",
+     "2023 年 4 月開始，許可後最長可在留兩年作求職等活動。"
+    ],
+    [
+     "文件",
+     "須交生計維持費證明、經歷書、滯在預定表、存款證明等。"
+    ]
+   ],
+   "sources": [
+    [
+     "入管廳：J-Find",
+     "https://www.moj.go.jp/isa/applications/status/designatedactivities51.html"
+    ],
+    [
+     "東京大學說明",
+     "https://www.u-tokyo.ac.jp/adm/inbound/ja/life-visa-gr.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "jp-work",
+   "subject": "alt",
+   "region": "OTC 服務",
+   "code": "日本就業",
+   "title": "就業準備",
+   "badge": "相關服務",
+   "url": "",
+   "intro": "想在日本找工作或轉特定技能方向，可看 OTC 日本就業準備頁。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "內容",
+     "特定技能方向、日語、考試、預算與面試準備。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check",
+   "internal": "/zh/services/japan-employment-preparation/"
+  },
+  {
+   "id": "jp-hsp",
+   "subject": "alt",
+   "region": "OTC 服務",
+   "code": "日本高才",
+   "title": "高度人才 1 號",
+   "badge": "相關服務",
+   "url": "",
+   "intro": "學歷、年薪、日語分數夠的話，可試算高度人才積分，看能否改走高才。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "—",
+   "details": [
+    [
+     "內容",
+     "三類活動、申請條件、永住規劃與積分試算。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check",
+   "internal": "/zh/services/japan-highly-skilled-professional/"
+  }
+ ],
+ "guide": [
+  {
+   "id": "checks",
+   "tab": "check",
+   "title": "先核三點",
+   "desc": "<p><b>在留期限：</b>確認原在留卡期限，期限前已遞交就受特例期間保障。</p><p><b>補件通知：</b>線上看「追完待ち」，窗口申請留意信件和電話。</p><p><b>工作內容：</b>職務說明要與主修對得上，翻譯、接客類工作要備語言證明。</p>"
+  },
+  {
+   "id": "steps",
+   "tab": "apply",
+   "title": "申請步驟",
+   "desc": "<ol><li>拿到內定，向公司索取僱用合約及公司類別資料。</li><li>準備護照、在留卡、申請書、履歷書、畢業（預定）證明。</li><li>向住址管轄入管窗口或線上遞交。</li><li>審查期間留意補件通知。</li><li>收到通知後領取許可及新在留卡，之後才開始工作。</li></ol>"
+  },
+  {
+   "id": "fees",
+   "tab": "fee",
+   "title": "費用服務",
+   "desc": "<p>OTC 提供文件核對、職務說明與理由書整理、補件回覆整理；按個案先報價後開始。遞交申請如需代辦，由已登記的行政書士處理。</p><p>入管手數料按官方金額由申請人繳付，不包括在 OTC 服務費內。</p>"
+  }
+ ]
+}

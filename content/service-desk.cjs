@@ -85,6 +85,7 @@ const groups=[
       ["波蘭居留","/zh/services/poland-work-residence-support/","工作許可、臨時居留、審理時間與文件及進度支援。"],
       ["德國自僱","/zh/services/germany-freelance-residence/","申請資格、合作意向書、材料、費用及獨立收費諮詢。"],
       ["日本高才","/zh/services/japan-highly-skilled-professional/","三類活動、申請條件、永住與自動積分試算。"],
+      ["轉技人國","/zh/services/japan-gijinkoku-change/","日本留學轉技人國：審查天數、特例期間、文件與手數料。"],
       ["求職簽證","/zh/services/graduate-job-search-visas/","英國 HPI、荷蘭求職年與日本 J-Find：學歷資格、期限及申請準備。"],
       ["獅城工簽","/zh/services/singapore-work-pass-support/","EP、S Pass、雇主條件、薪資門檻及申請流程。"],
       ["全球人才","/zh/services/uk-global-talent-support/","學術 CV、研究成果、推薦信及背書材料準備。"],
