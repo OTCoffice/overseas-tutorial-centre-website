@@ -172,5 +172,6 @@ require('./scripts/render-korea-transfer-service.cjs');
 require('./scripts/render-diploma-to-degree-abroad.cjs');
 require('./scripts/render-hong-kong-taught-masters.cjs');
 require('./scripts/render-austria-red-white-red-card.cjs');
+require('./scripts/render-chinese-major-abroad.cjs');
 
 require('./scripts/render-australia-dama-cleaner.cjs');
