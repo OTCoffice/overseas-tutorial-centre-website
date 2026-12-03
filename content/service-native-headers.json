@@ -720,8 +720,9 @@
   },
   "/zh/asso-hd-university-progression/": {
     "title": "Asso升學",
-    "image": "/assets/social/asso-hd-progression-share-20261202.png",
-    "version": "v=20261202-us-style",
+    "image": "/assets/social/asso-hd-progression-share-20261203.png",
+    "previousImage": "/assets/social/asso-hd-progression-share-20261202.png",
+    "version": "v=20261203-us-style",
     "width": 1200,
     "height": 600,
     "file": "zh/asso-hd-university-progression/index.html"
