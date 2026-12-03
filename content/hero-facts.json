@@ -1794,5 +1794,31 @@
    "note": "院校、專業、已完成學分",
    "href": "#topic-2"
   }
+ ],
+ "/zh/services/australia-nz-teaching": [
+  {
+   "label": "英語門檻",
+   "value": "雅思 8／7",
+   "note": "AITSL 評估：聽說 8.0、讀寫 7.0",
+   "href": "#aitsl-en"
+  },
+  {
+   "label": "畢業考試",
+   "value": "LANTITE",
+   "note": "讀寫、數學兩科，2025 起不限次",
+   "href": "#lantite"
+  },
+  {
+   "label": "澳洲移民",
+   "value": "189／190／491",
+   "note": "中學教師在 MLTSSL，亦可 482 擔保",
+   "href": "#occupation"
+  },
+  {
+   "label": "新西蘭",
+   "value": "直接永居",
+   "note": "綠名單 Tier 1，有聘書即可申請",
+   "href": "#nz-str"
+  }
  ]
 }
