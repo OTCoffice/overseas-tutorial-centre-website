@@ -166,6 +166,21 @@
         }
       },
       {
+        "id": "germany-20",
+        "tab": "visa",
+        "region": "簽證資金",
+        "title": "讀書打工",
+        "chips": [
+          "140 全日",
+          "每週 20 小時"
+        ],
+        "desc": "<p>學生居留每年可工作 140 個全日或 280 個半日（4 小時以內算半日），不用勞工局批准；也可選上課期間每週不超過 20 小時的工讀生身份，學期假可做全職。必修實習不計入 140 日，自願實習要計入。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.make-it-in-germany.com/en/study-vocational-training/studies-in-germany/work"
+        }
+      },
+      {
         "id": "germany-11",
         "tab": "visa",
         "region": "簽證資金",
