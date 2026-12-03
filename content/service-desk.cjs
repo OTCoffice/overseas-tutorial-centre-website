@@ -50,6 +50,7 @@ const groups=[
       ["影視碩士","/zh/services/film-directing-masters/","編導、電影導演碩士：英美港韓日澳歐 27 個項目與國內讀研比較。"]
     ]],
     ["subject-admissions","專業升學",[
+      ["加美比較","/zh/services/canada-us-study-work-compare/","加拿大倒讀幼教、航修 vs 美國州大抽 H-1B：工簽、執照與移民比較。"],
       ["日本介護","/zh/services/japan-care-study/","介護學校、法人支援、修學貸款及畢業在留條件。"],
       ["隱藏錄取法則","/zh/services/uk-admissions-rules/","2027 英國醫療與跨行業升學：科目、EPQ、預科、轉專業與作品集條件。"],
       ["波蘭獸醫","/zh/subject-planning/poland-veterinary-sggw/","華沙生命科學大學5.5年課程、學費、申請與英歐註冊要求。"],
