@@ -105,6 +105,7 @@ const groups=[
       ["打工度假","/zh/work-travel-alliance/","按地區查閱各國打工度假、青年流動、暑期工作交流及行前服務。"],
       ["季節工","/zh/services/uk-seasonal-worker/","六家獲批營運商、招募地區、官方申請及聯絡方式。"],
       ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
+      ["紅白紅卡","/zh/services/austria-red-white-red-card/","奧地利打分制工作居留：緊缺職業、薪資門檻、家屬團聚與 5 年永居。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
       ["美國SWT","/zh/us-swt-work-travel-support/","資格、主辦機構、職位、成本、簽證面談與行前準備。"],
       ["營地工作","/zh/services/us-camp-work/","美國營地帶隊與後勤、機構、費用及申請準備。"],
