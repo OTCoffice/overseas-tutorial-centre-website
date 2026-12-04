@@ -1,0 +1,614 @@
+{
+  "route": "/zh/services/au-pair-support",
+  "file": "zh/services/au-pair-support/index.html",
+  "directory": {
+    "title": "互惠生",
+    "subtitle": "各國互惠生（Au Pair）條件：年齡、零用錢、工時、申請方式及家庭要求；政策類卡片附官方說明與中文詳情。",
+    "searchPlaceholder": "國家、年齡、零用錢",
+    "tipLabel": "先看這裡",
+    "tip": "互惠生是文化交流，不是家傭工作；各國年齡、零用錢及家庭條件不同，同籍或親屬家庭在部分國家不獲批。卡上數字核對日期為 2026-12-04，申請前以官方最新公佈為準。",
+    "groupTitle": "全部國家與服務",
+    "tabs": [
+      {
+        "id": "eu",
+        "label": "歐洲"
+      },
+      {
+        "id": "na",
+        "label": "美澳"
+      },
+      {
+        "id": "guide",
+        "label": "比較"
+      },
+      {
+        "id": "svc",
+        "label": "服務"
+      }
+    ],
+    "cards": [
+      {
+        "tab": "eu",
+        "id": "france",
+        "region": "法國",
+        "badge": "簽證",
+        "title": "法國",
+        "chips": [
+          "18–30 歲",
+          "每週 25 小時",
+          "€320 起"
+        ],
+        "desc": "<p>持「jeune au pair」長期簽證（VLS-TS）入境，零用錢每月至少 €320，家務每週最多 25 小時，每週至少休息 1 天。</p>",
+        "group": "west",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15813?lang=en"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>非歐盟申請人須 18–30 歲。</li><li>出發前要和家庭簽好接待協議，寫明零用錢（至少 €320）、工作（每週最多 25 小時）、住宿（房間至少 9 平方米、有窗）及每週休息日。</li><li>協議是申請簽證的必備文件。</li></ul><p><small>來源：法國政府 Service-Public：Jeune au pair 居留。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "france-family",
+        "region": "法國",
+        "badge": "家庭",
+        "title": "不可同籍",
+        "chips": [
+          "不同國籍",
+          "無親屬關係"
+        ],
+        "desc": "<p>法國官方列明：互惠生須與接待家庭<b>不同國籍</b>，且<b>沒有親屬關係</b>。在法華人家庭找中國互惠生，按此條件不符合。</p>",
+        "group": "west",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.fr/particuliers/vosdroits/F13348?lang=en"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>互惠生須為非歐盟國籍、18–30 歲。</li><li>須與接待家庭國籍不同，且與家庭沒有親屬關係。</li><li>接待期 3 個月至 1 年，最長可延至 2 年；家務每週最多 25 小時。</li></ul><p><small>來源：法國政府 Service-Public：Stagiaire aide familial étranger et jeune au pair。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "belgium",
+        "region": "比利時",
+        "badge": "三區",
+        "title": "比利時",
+        "chips": [
+          "B 類許可",
+          "€450–750",
+          "13 歲以下孩子"
+        ],
+        "desc": "<p>由接待家庭向所在地區勞工部門申請 B 類工作許可，再辦 D 簽證。法蘭德斯、布魯塞爾 18–25 歲、每月 €450；瓦隆 18–30 歲、每月 €750。每日最多 4 小時、每週 20 小時。</p>",
+        "group": "west",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.vlaanderen.be/en/working-enterprise-and-investment/working/employing-a-foreigner-in-flanders/categories/au-pair"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>法蘭德斯：批准時未滿 26 歲；零用錢每月至少 €450；家庭開始時要有 13 歲以下孩子。</li><li>布魯塞爾：同為 18–25 歲；每月 €450 以銀行轉帳支付。</li><li>瓦隆：18–30 歲；每月 €750；5 歲以下孩子要有託兒證明。</li><li>三區均限每日 4 小時、每週 20 小時，最長 12 個月。</li></ul><p><small>來源：法蘭德斯政府、布魯塞爾專員署、瓦隆 SPW 互惠生頁。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "belgium-family",
+        "region": "比利時",
+        "badge": "家庭",
+        "title": "中比家庭",
+        "chips": [
+          "未列同籍禁令",
+          "沒有拒批率"
+        ],
+        "desc": "<p>三區官方頁面都沒有「同國籍不得申請」條款，也沒有公佈拒批率。被拒多因條件不符：年齡、孩子年齡、零用錢及時數、材料，或看起來像請家傭。家庭說中文時，須另上荷蘭語或法語課。</p>",
+        "group": "west",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.commissioner.brussels/en/i-am-an-expat/news/81-working-non-ue/101-au-pairs"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>布魯塞爾專員署列出的條件未包括國籍或親屬規定。</li><li>互惠生須上法語或荷蘭語認可課程，每三個月交出席證明。</li><li>有親屬關係雖未列明禁止，申請前宜向地區勞工部門書面確認。</li></ul><p><small>來源：布魯塞爾專員署：Au pairs；瓦隆 SPW：Jeune au pair。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "netherlands",
+        "region": "荷蘭",
+        "badge": "機構",
+        "title": "荷蘭",
+        "chips": [
+          "IND 認可機構",
+          "每週 30 小時",
+          "1 年"
+        ],
+        "desc": "<p>只能由 IND 認可的互惠生機構申請居留；每日最多 8 小時、每週 30 小時，每週至少休 2 天。許可最長 1 年，不能延期。以前替該家庭工作過不能申請。</p>",
+        "group": "west",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ind.nl/en/residence-permits/au-pair-and-exchange/residence-permit-au-pair"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>只有 IND 認可機構可代為申請。</li><li>互惠生須年滿 18 歲、未滿 31 歲，從未以交流目的在荷蘭居留。</li><li>從未與接待家庭有僱傭關係（荷蘭境內或境外）。</li><li>許可最長 1 年，不能延期；可換家庭或機構，但機構須通知 IND。</li></ul><p><small>來源：荷蘭 IND：Residence permit au pair 及申請表格。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "luxembourg",
+        "region": "盧森堡",
+        "badge": "兩步",
+        "title": "盧森堡",
+        "chips": [
+          "先批後入境",
+          "最低工資 1/5",
+          "13 歲以下孩子"
+        ],
+        "desc": "<p>先在原居國申請暫住許可或 D 簽證，獲批後入境，再報到、體檢及申請居留證。家庭須有 13 歲以下孩子，零用錢為社會最低工資的五分之一。</p>",
+        "group": "west",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://guichet.public.lu/en/citoyens/immigration/plus-3-mois/ressortissant-tiers/jeune-au-pair/au-pair-tiers.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>第三國互惠生須先申請並獲批，才可入境；在盧森堡境內遞交的申請不受理。</li><li>入境後要向市政府報到、體檢，並在簽證到期前申請居留證。</li><li>家庭開始接待時須有 13 歲以下孩子，零用錢按社會最低工資的 1/5 每月支付。</li></ul><p><small>來源：盧森堡政府 Guichet.lu：互惠生居留及接待家庭。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "germany",
+        "region": "德國",
+        "badge": "簽證",
+        "title": "德國",
+        "chips": [
+          "A1 德語",
+          "每月 €280",
+          "每週 30 小時"
+        ],
+        "desc": "<p>可自行找家庭或經機構；入境前要有 A1 德語。零用錢每月 €280，家庭另分擔語言課費共 €840（每月 €70）及上課交通費。</p>",
+        "group": "central",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-ist-kinderbetreuung-durch-au-pairs-geregelt--124946"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>入境語言要求：A1 基礎德語。</li><li>零用錢每月 €280；家庭分擔語言課費共 €840，可按每月 €70 支付。</li><li>往最近合適德語課的必要交通費由家庭另付。</li></ul><p><small>來源：德國聯邦家庭部 Familienportal；德國聯邦就業局 Au pair 說明。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "germany-agency",
+        "region": "德國",
+        "badge": "機構",
+        "title": "德國機構",
+        "chips": [
+          "媒合費上限",
+          "€150"
+        ],
+        "desc": "<p>聯邦就業局建議經提供後續支援的媒合機構；向互惠生收取的媒合費最高 €150（含稅），不得預收。</p>",
+        "group": "central",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://bruessel.diplo.de/blob/2666834/33a30881982569fa7b8d7510c36d7493/au-pair-fact-sheet-eng-data.pdf"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>德國允許自行找家庭，也可透過機構。</li><li>機構向互惠生收取的媒合費最高 €150（含稅），須在合約成立後才收。</li></ul><p><small>來源：德國聯邦就業局 Au pair fact sheet。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "german-course",
+        "region": "德國",
+        "badge": "語言",
+        "title": "德語進修",
+        "chips": [
+          "出發前 A2",
+          "到埠報課"
+        ],
+        "desc": "<p>出發前考完 A1 再學到 A2，先學育兒、購物、交通及就醫用語；簽約時寫明上課時間和課費；到埠首月報讀語言學校或成人教育中心（VHS）。</p>",
+        "group": "central"
+      },
+      {
+        "tab": "eu",
+        "id": "austria",
+        "region": "奧地利",
+        "badge": "AMS",
+        "title": "奧地利",
+        "chips": [
+          "18–28 歲",
+          "AMS 確認",
+          "最長 12 個月"
+        ],
+        "desc": "<p>接待家庭須在開始前至少兩週向勞工局（AMS）申報，取得申報確認後才可開始；互惠生須滿 18 歲、未滿 28 歲，最長 12 個月。</p>",
+        "group": "central",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.usp.gv.at/en/mitarbeiter/auslaendische-beschaeftigte/au-pair.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>第三國互惠生由家庭向 AMS 申報，AMS 發出申報確認（Anzeigebestätigung）前不得開始。</li><li>年齡 18 至未滿 28 歲；臨近 28 歲的只能發到 28 歲為止。</li><li>須登記法定社會保險；工時、薪酬按 AMS 2026 年說明。</li></ul><p><small>來源：奧地利企業服務平台 USP；奧地利社會部 2026 互惠生說明。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "switzerland",
+        "region": "瑞士",
+        "badge": "機構",
+        "title": "瑞士",
+        "chips": [
+          "SECO 認可機構",
+          "須經機構"
+        ],
+        "desc": "<p>非歐盟互惠生必須經 SECO 認可的瑞士互惠生機構安排，家庭不能自行遞交；名額及條件以州政府審批為準。</p>",
+        "group": "central",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sem.admin.ch/sem/en/home/themen/arbeit/faq.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>第三國互惠生須有 SECO 認可並授權的機構確認安排，否則不獲批。</li><li>以巴塞爾城市州為例，第三國申請須由持牌瑞士互惠生機構向州勞工局遞交。</li></ul><p><small>來源：瑞士移民局 SEM 常見問題；巴塞爾城市州 AWA。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "denmark",
+        "region": "丹麥",
+        "badge": "SIRI",
+        "title": "丹麥",
+        "chips": [
+          "DKK 5,250",
+          "每週 18–30 小時",
+          "最長 2 年"
+        ],
+        "desc": "<p>零用錢每月至少 DKK 5,250（2026），每日 3–5 小時、每週 18–30 小時。家庭另繳 DKK 20,900 語言課費；申請費 DKK 4,305，一般審理 3 個月。</p>",
+        "group": "north",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Au-pair"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>申請時須滿 18 歲、未滿 30 歲。</li><li>2026 年零用錢每月至少 DKK 5,250。</li><li>其他條件齊備後，SIRI 要求家庭一次過繳 DKK 20,900，用作丹麥語課費。</li><li>申請費 DKK 4,305，一般審理 3 個月；最長可留 2 年。</li></ul><p><small>來源：丹麥移民局 SIRI：Au pair。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "denmark-family",
+        "region": "丹麥",
+        "badge": "家庭",
+        "title": "丹麥家庭",
+        "chips": [
+          "18 歲以下孩子",
+          "違約禁收"
+        ],
+        "desc": "<p>家庭須有 18 歲以下孩子登記同住，最小的孩子滿 18 歲後不再批出；曾少付零用錢等違約，家庭會被禁止再接待一段時間。</p>",
+        "group": "north",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Au-pair"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>單親家庭也可接待，但須有 18 歲以下孩子登記同住。</li><li>最小孩子滿 18 歲後，不能再批出互惠生許可。</li><li>未按合約（如零用錢少於最低額）的家庭，可被禁止接待 2 年。</li></ul><p><small>來源：丹麥移民局 SIRI：Au pair。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "norway",
+        "region": "挪威",
+        "badge": "停辦",
+        "title": "挪威",
+        "chips": [
+          "2024 年停收",
+          "已有許可可續"
+        ],
+        "desc": "<p>挪威已停止受理首次互惠生居留：2024 年 3 月 15 日後才登記或預約的首次申請不獲批。已持許可者可在兩年期內續期換家庭。</p>",
+        "group": "north",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.udiregelverk.no/en/documents/udi-guidelines/udi-2012-015/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2024 年 3 月 15 日之後網上登記或預約遞交的首次互惠生申請，不能批出。</li><li>已有互惠生許可者，可在兩年互惠期內申請續期以更換家庭。</li></ul><p><small>來源：挪威移民局 UDI 規則指引 UDI 2012-015；UDI 互惠生要求。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "sweden",
+        "region": "瑞典",
+        "badge": "許可",
+        "title": "瑞典",
+        "chips": [
+          "18–29 歲",
+          "每週 25 小時",
+          "不可延期"
+        ],
+        "desc": "<p>須在瑞典境外申請；家務每週最多 25 小時，其餘時間主要學瑞典語，工作加學習每週不超過 40 小時。許可最長 1 年，不能延期，申請費 SEK 1,500。</p>",
+        "group": "north",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.migrationsverket.se/en/employers/you-want-to-employ/employing-someone-from-outside-the-eu-eea/temporary-employment/au-pair.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>決定時須滿 18 歲、未滿 30 歲。</li><li>協議須列明工作範圍（每週最多 25 小時）、工作與學習合計時數（不超過 40 小時）、食宿及意外保險。</li><li>許可最長 1 年，不能延期；申請費 SEK 1,500。</li></ul><p><small>來源：瑞典移民局 Migrationsverket：Au pairs。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "finland",
+        "region": "芬蘭",
+        "badge": "Migri",
+        "title": "芬蘭",
+        "chips": [
+          "17–30 歲",
+          "€340 起",
+          "每週 25 小時"
+        ],
+        "desc": "<p>申請人須曾學習或關注芬蘭語／瑞典語或芬蘭文化；零用錢每月至少 €340（2026 淨額），每週最多 25 小時，最長 1 年。</p>",
+        "group": "north",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://migri.fi/au-pair/en"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>一般要求申請人曾學習或關注芬蘭語、瑞典語或芬蘭文化。</li><li>2026 年零用錢每月至少 €340（淨額），另有食宿及保險。</li><li>家務每週最多 25 小時；最長 1 年；許可只限互惠工作。</li></ul><p><small>來源：芬蘭移民局 Migri：Au pair。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "id": "spain",
+        "region": "西班牙",
+        "badge": "學簽",
+        "title": "西班牙",
+        "chips": [
+          "學生簽證",
+          "每週 20 小時課",
+          "17–30 歲"
+        ],
+        "desc": "<p>西班牙沒有獨立互惠生簽證，一般以學生簽證辦理，須報讀每週至少 20 小時的西班牙語課程，並附接待協議。</p>",
+        "group": "south",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Au-pair-visa.aspx"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>互惠生可申請學生簽證，例如修讀每週至少 20 小時的西班牙語課程，並須符合學生簽證全部條件。</li><li>部分領館列明互惠生學簽申請人年齡 17–30 歲。</li><li>具體材料以中國境內西班牙領館及簽證中心最新清單為準。</li></ul><p><small>來源：西班牙外交部駐華盛頓總領館；西班牙駐河內大使館。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "na",
+        "id": "usa",
+        "region": "美國",
+        "badge": "J-1",
+        "title": "美國",
+        "chips": [
+          "18–26 歲",
+          "每週 45 小時",
+          "$195.75／週"
+        ],
+        "desc": "<p>須經美國國務院指定 sponsor 辦 J-1；每日最多 10 小時、每週 45 小時，每週津貼至少 $195.75，家庭另付最多 $500 學費，最長 12 個月。</p>",
+        "group": "other",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/programs/au-pair/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>Au Pair 須 18–26 歲、英語口語流利、高中畢業。</li><li>照顧孩子每日最多 10 小時、每週 45 小時。</li><li>2 歲以下孩子的家庭，須有至少 200 小時嬰兒照顧經驗。</li><li>最低每週津貼按聯邦最低工資計算（現為 $195.75）。</li></ul><p><small>來源：美國國務院 BridgeUSA：Au Pair。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "na",
+        "id": "usa-sponsor",
+        "region": "美國",
+        "badge": "機構",
+        "title": "指定機構",
+        "chips": [
+          "sponsor 名單",
+          "自找也要經機構"
+        ],
+        "desc": "<p>自行找到家庭，仍須由指定 sponsor 審核及辦理；先在國務院名單核對機構身分，再比較項目費和退款條款。</p>",
+        "group": "other",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/participants/how-to-apply/sponsor-search/"
+        }
+      },
+      {
+        "tab": "na",
+        "id": "australia",
+        "region": "澳洲",
+        "badge": "打工",
+        "title": "澳洲",
+        "chips": [
+          "462 打工度假",
+          "每年抽籤",
+          "同僱主 6 個月"
+        ],
+        "desc": "<p>澳洲沒有互惠生簽證，中國護照可經 462 打工度假（每年抽籤）做 au pair。同一僱主（家庭）一般最多 6 個月，超過要另申請許可。</p>",
+        "group": "other",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>462 簽證可在 12 個月內做任何工作，但條件 8547 限同一僱主一般最多 6 個月。</li><li>照顧家庭不在免申請的行業清單內，超過 6 個月須向移民局申請許可。</li><li>中國 462 首簽須先參加年度抽籤（2026–27 年度登記已於 6 月 25 日截止）。</li></ul><p><small>來源：澳洲內政部 Home Affairs：462 簽證及 6 個月限制。核對：2026-12-04。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "guide",
+        "id": "same-nationality",
+        "region": "比較",
+        "badge": "國籍",
+        "title": "同籍家庭",
+        "chips": [
+          "法國明禁",
+          "比利時未列"
+        ],
+        "desc": "<p>華人家庭找中國互惠生：<b>法國</b>官方明確不可（須不同國籍、無親屬）；<b>荷蘭</b>以前替該家庭工作過不可；<b>比利時</b>三區未列同籍禁令。各國以接待國官方條件為準，先核對再找家庭。</p>",
+        "group": "guide",
+        "wide": true
+      },
+      {
+        "tab": "guide",
+        "id": "language",
+        "region": "比較",
+        "badge": "語言",
+        "title": "語言課",
+        "chips": [
+          "德國 A1",
+          "丹麥家庭付費"
+        ],
+        "desc": "<p>多數國家要求上當地語言課：德國入境前 A1；比利時要交出席證明；丹麥家庭繳 DKK 20,900 課費；瑞典其餘時間主要學瑞典語；西班牙每週至少 20 小時。</p>",
+        "group": "guide"
+      },
+      {
+        "tab": "guide",
+        "id": "contract",
+        "region": "比較",
+        "badge": "合約",
+        "title": "合約要點",
+        "chips": [
+          "時數",
+          "零用錢",
+          "休息日"
+        ],
+        "desc": "<p>簽約前寫明：孩子年齡、每日及每週時數、零用錢與支付方式、休息日、私人房間、保險、語言課時間及費用、換家庭和提前結束安排。</p>",
+        "group": "guide"
+      },
+      {
+        "tab": "guide",
+        "id": "age",
+        "region": "比較",
+        "badge": "年齡",
+        "title": "年齡上限",
+        "chips": [
+          "美國 26",
+          "奧地利 28",
+          "法國 30"
+        ],
+        "desc": "<p>年齡上限差別大：美國 26 歲、比利時法蘭德斯及布魯塞爾未滿 26、奧地利未滿 28、法國、瓦隆、丹麥、瑞典、芬蘭約到 30 歲。超齡就先排除該國。</p>",
+        "group": "guide"
+      },
+      {
+        "tab": "svc",
+        "id": "support",
+        "region": "服務",
+        "badge": "陪跑",
+        "title": "選國材料",
+        "chips": [
+          "選國",
+          "時間表",
+          "材料清單"
+        ],
+        "desc": "<p>比較適用國家及項目，整理時間表及材料清單；協助履歷、自我介紹和真實照顧兒童經驗的表達。</p>",
+        "group": "svc"
+      },
+      {
+        "tab": "svc",
+        "id": "interview",
+        "region": "服務",
+        "badge": "面試",
+        "title": "家庭面試",
+        "chips": [
+          "視訊面試",
+          "問題清單"
+        ],
+        "desc": "<p>練習視訊面試，整理要問家庭的問題：孩子年齡、每日作息、家務範圍、工作時間、休息日、私人房間及語言課程。</p>",
+        "group": "svc"
+      },
+      {
+        "tab": "svc",
+        "id": "pre-departure",
+        "region": "服務",
+        "badge": "行前",
+        "title": "合約行前",
+        "chips": [
+          "書面確認",
+          "緊急聯絡"
+        ],
+        "desc": "<p>整理需要家庭或機構書面確認的事項及抵達、緊急聯絡清單。涉及法律意見時轉由合資格人士處理。</p>",
+        "group": "svc"
+      },
+      {
+        "tab": "svc",
+        "id": "fees",
+        "region": "服務",
+        "badge": "費用",
+        "title": "費用",
+        "chips": [
+          "首次免費",
+          "荷蘭不收費"
+        ],
+        "desc": "<p>首次諮詢免費。個別支援先核對目的地收費規定，允許的才按實際範圍書面報價。荷蘭 IND 限制準備費用 €34 以內，OTC 不向荷蘭互惠生收陪跑費；德國媒合費上限 €150。</p>",
+        "group": "svc"
+      },
+      {
+        "tab": "svc",
+        "id": "process",
+        "region": "服務",
+        "badge": "流程",
+        "title": "申請流程",
+        "chips": [
+          "免費初談",
+          "選國",
+          "面試",
+          "申請"
+        ],
+        "desc": "<p>① 提供年齡、護照、語言、照顧經驗及出發時間，免費初談；② 確認國家要求及所需機構；③ 準備材料與家庭面試，書面確認條件；④ 按官方程序申請許可及簽證。</p>",
+        "group": "svc"
+      },
+      {
+        "tab": "svc",
+        "id": "faq-agency",
+        "region": "問答",
+        "badge": "問答",
+        "title": "找中介？",
+        "chips": [
+          "各國不同"
+        ],
+        "desc": "<p>德國、比利時、法國可自找家庭；美國須經 sponsor；荷蘭、瑞士須經認可機構。需要指定機構，不等於要另買國內中介套餐。</p>",
+        "group": "svc"
+      },
+      {
+        "tab": "svc",
+        "id": "faq-match",
+        "region": "問答",
+        "badge": "問答",
+        "title": "配家庭？",
+        "chips": [
+          "不承諾配對"
+        ],
+        "desc": "<p>OTC 提供申請準備與資訊支援，不承諾家庭配對或錄取名額；涉及指定機構時，先核對機構身分、服務及費用。</p>",
+        "group": "svc"
+      },
+      {
+        "tab": "svc",
+        "id": "faq-swt",
+        "region": "問答",
+        "badge": "問答",
+        "title": "打工度假",
+        "chips": [
+          "SWT",
+          "WHV"
+        ],
+        "desc": "<p>互惠生圍繞接待家庭與兒童照顧；美國 SWT 是在讀學生暑期工作；打工度假按護照與雙邊協議申請。</p>",
+        "group": "svc",
+        "secondary": {
+          "label": "打工度假",
+          "href": "/zh/work-travel-alliance/"
+        }
+      }
+    ],
+    "groups": [
+      {
+        "id": "west",
+        "label": "西歐",
+        "desc": "法國・比利時・荷蘭・盧森堡",
+        "heroNote": "法國禁同籍、比利時三區",
+        "anchor": "sec-west"
+      },
+      {
+        "id": "central",
+        "label": "中歐",
+        "desc": "德國・奧地利・瑞士",
+        "heroNote": "德國 A1、奧地利 AMS",
+        "anchor": "sec-central"
+      },
+      {
+        "id": "north",
+        "label": "北歐",
+        "desc": "丹麥・挪威・瑞典・芬蘭",
+        "heroNote": "丹麥 DKK 5,250、挪威停辦",
+        "anchor": "sec-north"
+      },
+      {
+        "id": "south",
+        "label": "南歐",
+        "desc": "西班牙：以學生簽證辦理",
+        "heroNote": "西班牙學簽＋語言課",
+        "anchor": "sec-south"
+      },
+      {
+        "id": "other",
+        "label": "美澳",
+        "desc": "美國 J-1・澳洲打工度假",
+        "heroNote": "美國 J-1、澳洲 462",
+        "anchor": "sec-other"
+      },
+      {
+        "id": "guide",
+        "label": "各國比較",
+        "desc": "國籍、語言、年齡與合約",
+        "heroNote": "同籍家庭、年齡上限",
+        "anchor": "sec-guide"
+      },
+      {
+        "id": "svc",
+        "label": "陪跑服務",
+        "desc": "選國、面試、費用、流程與問答",
+        "heroNote": "首次諮詢免費",
+        "anchor": "sec-svc"
+      }
+    ],
+    "footer": "<p>OTC 為獨立申請支援服務，並非美國指定 sponsor、荷蘭 IND 認可機構或瑞士 SECO 認可機構；許可、簽證與家庭安排由相應機構決定。</p>"
+  }
+}
