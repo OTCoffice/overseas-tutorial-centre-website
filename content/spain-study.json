@@ -821,6 +821,241 @@
    ]
   },
   {
+   "id": "police-cert",
+   "code": "5 年",
+   "title": "無犯罪",
+   "region": "居住過的國家",
+   "badge": "官方",
+   "url": "https://www.exteriores.gob.es/Consulados/canton/zh/ServiciosConsulares/Paginas/VisadoNacional-SLU.aspx",
+   "intro": "讀 180 天以上、滿 18 歲，近五年住過哪國就交哪國的無犯罪證明，不只中國。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "海外也要",
+    "須認證",
+    "譯西語"
+   ],
+   "background": "近五年在海外有居留",
+   "language": "須譯成西班牙語",
+   "deadline": "廣州館：開具後 6 個月內有效",
+   "details": [
+    [
+     "誰要交",
+     "廣州總領館 SLU 清單：滿 18 歲申請人，提交最近五年曾獲居留許可的所有國家出具的無犯罪記錄證明。北京總領館寫法相同：過去 5 年居住國出具。"
+    ],
+    [
+     "認證與翻譯",
+     "外國文件須經雙認證或海牙認證，並附西班牙語譯本；交原件及複印件。"
+    ],
+    [
+     "時效",
+     "廣州館寫明自開具日起 6 個月內有效；各領館寫法可能不同，以所屬領館清單為準。（核對：2026-12-04）"
+    ]
+   ],
+   "sources": [
+    [
+     "廣州總領館：SLU",
+     "https://www.exteriores.gob.es/Consulados/canton/zh/ServiciosConsulares/Paginas/VisadoNacional-SLU.aspx"
+    ],
+    [
+     "北京總領館：留學簽證",
+     "https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    ]
+   ]
+  },
+  {
+   "id": "acro",
+   "code": "ACRO",
+   "title": "英國警證",
+   "region": "英國",
+   "badge": "官方",
+   "url": "https://www.acro.police.uk/s/acro-services/police-certificates",
+   "intro": "在英國住過要辦 ACRO Police Certificate，再送 FCDO 做海牙認證。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "ACRO",
+    "FCDO 認證"
+   ],
+   "background": "曾在英國居留",
+   "language": "英文，須譯西語",
+   "deadline": "預留辦理及郵寄時間",
+   "details": [
+    [
+     "要辦哪份",
+     "簽證用的是 ACRO 警方證明，不是僱主用的 DBS 檢查。"
+    ],
+    [
+     "海牙認證",
+     "英國文件由 FCDO Legalisation Office 加附 apostille；網上 e-Apostille 官方標示最多 2 個工作日。（核對：2026-12-04）"
+    ]
+   ],
+   "sources": [
+    [
+     "ACRO Police Certificates",
+     "https://www.acro.police.uk/s/acro-services/police-certificates"
+    ],
+    [
+     "GOV.UK：文件認證",
+     "https://www.gov.uk/get-document-legalised"
+    ]
+   ]
+  },
+  {
+   "id": "fbi",
+   "code": "FBI",
+   "title": "美國警證",
+   "region": "美國",
+   "badge": "官方",
+   "url": "https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks",
+   "intro": "在美國住過辦 FBI Identity History Summary，由美國國務院做海牙認證。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "FBI",
+    "國務院認證"
+   ],
+   "background": "曾在美國居留",
+   "language": "英文，須譯西語",
+   "deadline": "預留辦理及郵寄時間",
+   "details": [
+    [
+     "要辦哪份",
+     "聯邦層級 FBI Identity History Summary；州警或地方警局證明一般不夠用。"
+    ],
+    [
+     "海牙認證",
+     "FBI 屬聯邦文件，apostille 由美國國務院 Office of Authentications 出具。（核對：2026-12-04）"
+    ]
+   ],
+   "sources": [
+    [
+     "FBI Identity History Summary",
+     "https://www.fbi.gov/how-we-can-help-you/more-fbi-services-and-information/identity-history-summary-checks"
+    ],
+    [
+     "美國國務院：Authentications",
+     "https://travel.state.gov/content/travel/en/records-and-authentications/authenticate-your-document.html"
+    ]
+   ]
+  },
+  {
+   "id": "apostille",
+   "code": "海牙",
+   "title": "海牙認證",
+   "region": "文件簽發國",
+   "badge": "官方",
+   "url": "https://www.exteriores.gob.es/Consulados/canton/zh/ServiciosConsulares/Paginas/VisadoNacional-SLU.aspx",
+   "intro": "中國、西班牙都是海牙公約成員，文件在簽發國加 apostille 即可，不用再跑使領館。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "簽發國辦",
+    "代替雙認證"
+   ],
+   "background": "海外文件、中國公證書",
+   "language": "—",
+   "deadline": "先認證，再翻譯",
+   "details": [
+    [
+     "在哪裡辦",
+     "哪國出的文件就在哪國辦：英國 FCDO、美國國務院或州務卿、中國外交部及授權外辦。"
+    ],
+    [
+     "領館寫法",
+     "廣州、北京總領館清單均寫明外國文件須經雙認證或海牙認證。（核對：2026-12-04）"
+    ]
+   ],
+   "sources": [
+    [
+     "廣州總領館：SLU",
+     "https://www.exteriores.gob.es/Consulados/canton/zh/ServiciosConsulares/Paginas/VisadoNacional-SLU.aspx"
+    ],
+    [
+     "北京總領館：留學簽證",
+     "https://exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    ]
+   ]
+  },
+  {
+   "id": "degree-legal",
+   "code": "學歷",
+   "title": "學歷公證",
+   "region": "中國各領區",
+   "badge": "官方",
+   "url": "https://www.exteriores.gob.es/Consulados/canton/zh/ServiciosConsulares/Paginas/VisadoNacional-SLU.aspx",
+   "intro": "簽證要交最高學歷公證或認證；海外學位在頒授國做海牙認證，再譯西語。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "最高學歷",
+    "海牙認證"
+   ],
+   "background": "本科或碩士畢業",
+   "language": "須譯成西班牙語",
+   "deadline": "遞簽前備妥",
+   "details": [
+    [
+     "領館要求",
+     "廣州總領館 SLU 清單第 4 項：最高學歷證書公證書，翻譯成西班牙語並經雙認證或海牙認證（原件及複印件）。"
+    ],
+    [
+     "海外學位",
+     "英國學位證書通常先經英國律師或公證人核證，再送 FCDO 加 apostille；其他國家按當地程序。（核對：2026-12-04）"
+    ]
+   ],
+   "sources": [
+    [
+     "廣州總領館：SLU",
+     "https://www.exteriores.gob.es/Consulados/canton/zh/ServiciosConsulares/Paginas/VisadoNacional-SLU.aspx"
+    ],
+    [
+     "GOV.UK：文件認證",
+     "https://www.gov.uk/get-document-legalised"
+    ]
+   ]
+  },
+  {
+   "id": "translation",
+   "code": "西語",
+   "title": "西語翻譯",
+   "region": "西班牙",
+   "badge": "官方",
+   "url": "https://exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Traductores-Interpretes-Jurados.aspx",
+   "intro": "無犯罪、學歷等文件都要附西語譯本；西班牙外交部公佈宣誓翻譯名錄。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "宣誓翻譯",
+    "原件＋譯本"
+   ],
+   "background": "—",
+   "language": "西班牙語",
+   "deadline": "認證後再翻譯",
+   "details": [
+    [
+     "做法",
+     "先辦好認證，再把原件連 apostille 一併翻譯；交原件、譯本及複印件。"
+    ],
+    [
+     "名錄",
+     "西班牙外交部公佈 Traductores e intérpretes jurados 名錄；領館接受的譯本形式以所屬領館說明為準。（核對：2026-12-04）"
+    ]
+   ],
+   "sources": [
+    [
+     "西班牙外交部：宣誓翻譯",
+     "https://exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Traductores-Interpretes-Jurados.aspx"
+    ]
+   ]
+  },
+  {
    "id": "funds",
    "code": "IPREM",
    "title": "資金證明",
@@ -1337,7 +1572,7 @@
    "id": "otc",
    "tab": "service",
    "title": "OTC 服務",
-   "desc": "<p>OTC 提供西班牙選校定位、官方碩士核對、申請文書及簽證材料清單。合作院校代辦免費，其餘按項目報價。</p><p><a href=\"/zh/services/\">查看服務</a> · <a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a></p>"
+   "desc": "<p>OTC 提供西班牙選校定位、官方碩士核對、申請文書、簽證材料清單，以及海外無犯罪證明、學歷海牙認證和西語翻譯的協調。合作院校代辦免費，其餘按項目報價。</p><p><a href=\"/zh/services/\">查看服務</a> · <a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a></p>"
   }
  ]
 }
