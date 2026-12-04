@@ -1,0 +1,708 @@
+{
+ "slug": "gmat-coaching",
+ "name": "GMAT課程",
+ "sub": "GMAT Focus｜Quant・Verbal・Data Insights｜分數・重考・報名",
+ "summary": "GMAT 備考輔導：先看模考分科報告找短板，再做 Quant、Verbal（CR、RC）及 Data Insights 針對練習和模考複盤。適合雅思不錯但 GMAT 上不去的中國學生及在職人士。先報價，後上課。",
+ "audience": "雅思不錯但 GMAT Verbal 上不去的中國學生；準備申請英國、香港、美國商科碩士或 MBA 的人士；在職、只能晚上或週末學習的人士。",
+ "items": [
+  [
+   "程度評估",
+   "看分科報告，定目標分和時間表。"
+  ],
+  [
+   "CR 推理",
+   "批判推理按題型歸類練習。"
+  ],
+  [
+   "DI 題型",
+   "數據充分及四類圖表題。"
+  ],
+  [
+   "模考複盤",
+   "每套模考逐題找錯因。"
+  ]
+ ],
+ "materials": "目標院校及項目、目標分數、預計考試日期、過往模考或真考成績報告（如有）、每週可用學習時間。",
+ "english": "GMAT COACHING",
+ "line": "Quant / Verbal / Data Insights",
+ "related": "/zh/services/ielts-coaching/",
+ "relatedName": "雅思課程",
+ "path": "/zh/services/gmat-coaching/",
+ "titleZh": "GMAT 備考輔導｜Quant、Verbal、Data Insights 提分｜海外督導 OTC",
+ "shareImageZh": "/assets/social/gmat-coaching-share-20261204.png",
+ "socialImageVersion": "v=20261204-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-12-04",
+ "socialImageSource": "share-only",
+ "intro": "很多中國學生雅思閱讀考得不錯，GMAT 卻卡在 Verbal：雅思考的是看懂和找原文，GMAT 的批判推理考的是邏輯。數學一般不吃虧，但 Data Insights 的數據充分和圖表題要另外練。本頁整理現行 GMAT 的三科構成、分數、重考規則、大陸考場安排、各題型練法和備考時程；OTC 先看你的模考分科報告找短板，按目標分和考試日期定計劃，一對一講題並逐套複盤。",
+ "summaryZh": "GMAT 備考輔導：先看模考分科報告找短板，再做 Quant、Verbal（CR、RC）及 Data Insights 針對練習和模考複盤。適合雅思不錯但 GMAT 上不去的中國學生及在職人士。先報價，後上課。",
+ "cards": [
+  [
+   "考試結構",
+   "總分範圍",
+   "全卷",
+   "<p>總分 205–805，每 10 分一級，尾數都是 5；三科各 60–90 分，三科同權重計入總分。</p>",
+   {
+    "group": "exam",
+    "chips": [
+     "205–805",
+     "尾數 5",
+     "三科同權"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mba.com/exams-and-exam-prep/gmat-exam/gmat-focus-evolving-score-scale"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · mba.com</p><p>GMAT 總分範圍 205–805，所有總分尾數為 5，每級 10 分；Quantitative、Verbal、Data Insights 三科各 60–90 分。</p><p>總分的測量誤差約 30–40 分，分科約 3 分。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.mba.com/exams-and-exam-prep/gmat-exam/gmat-focus-evolving-score-scale\" target=\"_blank\" rel=\"noopener\">mba.com：Evolving the Score Scale</a></li></ul>",
+    "id": "topic-0"
+   }
+  ],
+  [
+   "考試結構",
+   "三科構成",
+   "全卷",
+   "<p>Quantitative Reasoning、Verbal Reasoning、Data Insights 三科；舊版的作文（AWA）和 IR 已取消，DS 數據充分題移到 Data Insights。</p>",
+   {
+    "group": "exam",
+    "chips": [
+     "Quant",
+     "Verbal",
+     "DI"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/about/exam-content"
+    }
+   }
+  ],
+  [
+   "考試結構",
+   "考試時長",
+   "全卷",
+   "<p>全卷 64 題、2 小時 15 分鐘，三科各 45 分鐘；可自選三科順序，中途可休息一次。</p>",
+   {
+    "group": "exam",
+    "chips": [
+     "64 題",
+     "2 小時 15 分",
+     "可選順序"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/about/exam-content"
+    }
+   }
+  ],
+  [
+   "考試結構",
+   "可改答案",
+   "全卷",
+   "<p>每科考完前可標記和回看，最多改 3 題答案。不會的題先選一個標記，不要卡死在一題上。</p>",
+   {
+    "group": "exam",
+    "chips": [
+     "標記回看",
+     "每科改 3 題"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/about/exam-content"
+    }
+   }
+  ],
+  [
+   "考試結構",
+   "成績效期",
+   "成績",
+   "<p>考完即時看到非正式成績；正式成績一般幾天內出，有效 5 年。</p>",
+   {
+    "group": "exam",
+    "chips": [
+     "即時出分",
+     "5 年有效"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mba.com/exams-and-exam-prep/gmat-exam/gmat-focus-evolving-score-scale"
+    }
+   }
+  ],
+  [
+   "考試結構",
+   "重考規則",
+   "報名",
+   "<p>滾動 12 個月內最多考 5 次，兩次之間至少相隔 16 天；考場和線上次數合併計算。2024 年起已取消終身 8 次上限。</p>",
+   {
+    "group": "exam",
+    "chips": [
+     "12 個月 5 次",
+     "間隔 16 天",
+     "無終身上限"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://support.mba.com/hc/en-us/articles/10118337626139-GMAT-How-Many-Times-Can-I-Take-the-Exam"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · GMAC Help Center</p><p>滾動 12 個月內最多考 5 次，線上與考場次數合併計算。</p><p>兩次考試至少間隔 16 天（例：6 月 1 日考，最早 6 月 17 日再考）。</p><p>GMAC 已取消終身 8 次的上限。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://support.mba.com/hc/en-us/articles/10118337626139-GMAT-How-Many-Times-Can-I-Take-the-Exam\" target=\"_blank\" rel=\"noopener\">GMAC：How Many Times Can I Take the Exam</a></li></ul>"
+   }
+  ],
+  [
+   "中國考生",
+   "考場考試",
+   "中國大陸",
+   "<p>大陸考生只能到考場考（Pearson VUE），各主要城市有考點；熱門日子要提早約。</p>",
+   {
+    "group": "china",
+    "chips": [
+     "只能考場",
+     "提早預約"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mba.com/exams/gmat-online-exam"
+    },
+    "id": "topic-1"
+   }
+  ],
+  [
+   "中國考生",
+   "線上考試",
+   "港澳台及海外",
+   "<p>GMAT 線上考試不適用於中國大陸；人在香港、英國等地可選線上考，監考支援只有英語。</p>",
+   {
+    "group": "china",
+    "chips": [
+     "大陸不適用",
+     "英語監考"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mba.com/exams/gmat-online-exam"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · mba.com</p><p>GMAT Online 在大多數地區提供，但不包括中國大陸、古巴、伊朗、北韓及蘇丹（因監管及本地數據私隱規定）。</p><p>線上考試的監考支援目前只提供英語。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://mba.com/exams/gmat-online-exam\" target=\"_blank\" rel=\"noopener\">mba.com：GMAT Online Exam</a></li></ul>"
+   }
+  ],
+  [
+   "中國考生",
+   "報名費用",
+   "報名",
+   "<p>報名費按考點所在地或線上應考地區定價，含當地稅；美國考場 US$275、線上 US$300，大陸考場以 mba.com 報名頁顯示為準。改期、取消另收費。</p>",
+   {
+    "group": "china",
+    "chips": [
+     "按地區定價",
+     "改期收費"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mba.com/exams/gmat/about-the-gmat-exam/gmat-exam-fees-payment-information"
+    }
+   }
+  ],
+  [
+   "中國考生",
+   "雅思落差",
+   "Verbal",
+   "<p>雅思閱讀考的是「找到原文、看懂意思」；GMAT Verbal 的 CR 考邏輯推理（假設、削弱、加強），RC 考作者意圖和結構。閱讀好不等於 Verbal 好，要重新練推理。</p>",
+   {
+    "group": "china",
+    "chips": [
+     "CR 邏輯",
+     "不是找原文"
+    ]
+   }
+  ],
+  [
+   "中國考生",
+   "數學優勢",
+   "Quant",
+   "<p>中國學生數學底子一般夠，丟分多在英文題幹看漏條件、單位換算和時間分配；DS 題型陌生，要專門練。</p>",
+   {
+    "group": "china",
+    "chips": [
+     "審題",
+     "時間分配"
+    ]
+   }
+  ],
+  [
+   "分科提分",
+   "問題求解",
+   "Quant",
+   "<p>Quant 只考 Problem Solving，21 題、45 分鐘，約 2 分鐘一題；範圍是算術和代數，不考幾何。練限時、估算和排除法。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "21 題",
+     "不考幾何",
+     "限時"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/about/exam-content"
+    },
+    "id": "topic-2"
+   }
+  ],
+  [
+   "分科提分",
+   "批判推理",
+   "Verbal",
+   "<p>Critical Reasoning：先找結論和前提，再判斷題目要找假設、削弱、加強還是推論。按題型歸類錯題，比盲目刷題有效。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "找結論",
+     "題型歸類"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/about/exam-content"
+    }
+   }
+  ],
+  [
+   "分科提分",
+   "閱讀理解",
+   "Verbal",
+   "<p>Reading Comprehension：讀文章先抓每段作用和作者態度，不逐字翻譯；細節題回原文定位。Verbal 共 23 題、45 分鐘。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "段落作用",
+     "作者態度",
+     "23 題"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/about/exam-content"
+    }
+   }
+  ],
+  [
+   "分科提分",
+   "數據充分",
+   "DI",
+   "<p>Data Sufficiency：不用算出答案，只判斷條件夠不夠。固定五個選項的邏輯要練到條件反射，是 DI 最容易拉分的題型。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "判斷充分",
+     "五選項"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/prep-for-the-exam/prep-strategies/data-insights"
+    }
+   }
+  ],
+  [
+   "分科提分",
+   "圖表解讀",
+   "DI",
+   "<p>Graphics Interpretation：看柱狀、散點等圖表，用下拉選單填空。先看座標軸和單位，再讀題。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "座標單位",
+     "下拉填空"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/prep-for-the-exam/prep-strategies/data-insights"
+    }
+   }
+  ],
+  [
+   "分科提分",
+   "表格分析",
+   "DI",
+   "<p>Table Analysis：表格可排序，每題三句判斷對錯。善用排序功能，不要用眼掃整張表。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "可排序",
+     "三句判斷"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/prep-for-the-exam/prep-strategies/data-insights"
+    }
+   }
+  ],
+  [
+   "分科提分",
+   "多源推理",
+   "DI",
+   "<p>Multi-Source Reasoning：資料分幾個分頁（文字、表格、圖表），要交叉對照。先看題目再回分頁找資料。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "分頁資料",
+     "交叉對照"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/prep-for-the-exam/prep-strategies/data-insights"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · GMAC</p><p>Data Insights 由五類題型組成：Data Sufficiency、Multi-Source Reasoning、Table Analysis、Graphics Interpretation、Two-Part Analysis。</p><p>Multi-Source Reasoning 考從文字、表格、圖表等多個來源分析資料並回答多題的能力。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://accounts.gmac.com/exams/gmat-exam/prep-for-the-exam/prep-strategies/data-insights\" target=\"_blank\" rel=\"noopener\">GMAC：Data Insights prep strategies</a></li></ul>"
+   }
+  ],
+  [
+   "分科提分",
+   "兩部分析",
+   "DI",
+   "<p>Two-Part Analysis：一題兩個答案、互相關聯，可能是數學也可能是邏輯。先確定兩欄的關係再選。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "兩欄關聯",
+     "數學或邏輯"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://accounts.gmac.com/exams/gmat-exam/prep-for-the-exam/prep-strategies/data-insights"
+    }
+   }
+  ],
+  [
+   "分科提分",
+   "計算工具",
+   "DI",
+   "<p>DI 可用屏幕計算機，Quant 不可以；Quant 要練心算和估算，DI 也別每步都按計算機，費時。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "DI 有計算機",
+     "Quant 心算"
+    ]
+   }
+  ],
+  [
+   "分科提分",
+   "錯題本子",
+   "全科",
+   "<p>每道錯題記錄：題型、錯因（看錯、不會、超時）、正確思路。每週回看一次，同類錯誤連錯三次就回去補基礎。</p>",
+   {
+    "group": "skills",
+    "chips": [
+     "錯因分類",
+     "每週回看"
+    ]
+   }
+  ],
+  [
+   "備考計劃",
+   "診斷模考",
+   "起步",
+   "<p>先在 mba.com 帳戶做官方免費模考（Official Practice Exams 1 & 2 免費），看三科分數，找出最拖分的一科再定計劃。</p>",
+   {
+    "group": "plan",
+    "chips": [
+     "官方免費",
+     "找短板"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mba.com/exams/gmat-exam"
+    },
+    "id": "topic-3"
+   }
+  ],
+  [
+   "備考計劃",
+   "四週衝刺",
+   "時程",
+   "<p>已有基礎、只差 30–50 分：集中練短板題型＋每週一套模考，考前一週只做複盤和調整作息。</p>",
+   {
+    "group": "plan",
+    "chips": [
+     "已有基礎",
+     "每週模考"
+    ]
+   }
+  ],
+  [
+   "備考計劃",
+   "標準備考",
+   "時程",
+   "<p>從零開始一般預留 8–12 週：前 4 週打基礎和學題型，中間練限時，最後 2–3 週模考衝刺。</p>",
+   {
+    "group": "plan",
+    "chips": [
+     "8–12 週",
+     "三階段"
+    ]
+   }
+  ],
+  [
+   "備考計劃",
+   "在職備考",
+   "時程",
+   "<p>平日每天 1–1.5 小時做題型練習，週末做整套或半套限時；按考試日期倒排計劃。</p>",
+   {
+    "group": "plan",
+    "chips": [
+     "每天 1 小時",
+     "週末模考"
+    ]
+   }
+  ],
+  [
+   "備考計劃",
+   "重考時機",
+   "時程",
+   "<p>第一次考得不理想，先看分科報告找出問題；最快 16 天可再考，但沒改進方法就重考，分數多半不會動。</p>",
+   {
+    "group": "plan",
+    "chips": [
+     "看分科",
+     "16 天後"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://support.mba.com/hc/en-us/articles/10118337626139-GMAT-How-Many-Times-Can-I-Take-the-Exam"
+    }
+   }
+  ],
+  [
+   "目標分數",
+   "新舊換算",
+   "分數",
+   "<p>新版 205–805 和舊版 200–800 不能直接比，同一分數新版難度更高；業內常說新版 645 約等於舊版 700。以官方換算表為準。</p>",
+   {
+    "group": "target",
+    "chips": [
+     "新舊不同",
+     "645≈700"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mba.com/exams-and-exam-prep/gmat-exam/gmat-focus-evolving-score-scale"
+    }
+   }
+  ],
+  [
+   "目標分數",
+   "分科均衡",
+   "分數",
+   "<p>三科同權重，總分好看但某科很低，院校也會看到；中國考生常見 Quant 高、Verbal 低，申請前盡量補平。</p>",
+   {
+    "group": "target",
+    "chips": [
+     "三科同權",
+     "避免短板"
+    ]
+   }
+  ],
+  [
+   "目標分數",
+   "英國碩士",
+   "英國",
+   "<p>英國不少商科碩士不強制 GMAT，但金融、管理類頂尖項目會要求或建議提交；分數要求以院校公布為準。</p>",
+   {
+    "group": "target",
+    "chips": [
+     "部分要求",
+     "以院校為準"
+    ]
+   }
+  ],
+  [
+   "目標分數",
+   "香港碩士",
+   "香港",
+   "<p>港大、港科大、中大的部分商科及金融碩士要求或建議 GMAT／GRE；要求逐個項目不同，申請前逐一核對。</p>",
+   {
+    "group": "target",
+    "chips": [
+     "逐項目核對",
+     "GMAT/GRE"
+    ]
+   }
+  ],
+  [
+   "院校申請",
+   "GMAT或GRE",
+   "申請",
+   "<p>大部分商學院兩者都收。數學強、想讀商科選 GMAT；同時申理工或其他專業可考 GRE。先查目標項目收不收。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "兩者多收",
+     "看目標項目"
+    ]
+   }
+  ],
+  [
+   "院校申請",
+   "免考項目",
+   "申請",
+   "<p>不少英國、澳洲、香港商科碩士不要求 GMAT，本科成績和雅思達標即可；時間緊可先申免考項目，GMAT 作加分。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "不強制",
+     "雅思為主"
+    ]
+   }
+  ],
+  [
+   "院校申請",
+   "成績遞送",
+   "申請",
+   "<p>正式成績出來後 48 小時內可免費送 5 所學校，之後每加送一份另收費；送出的是該次考試的總分及分科。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "5 所免費",
+     "48 小時"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mba.com/exams-and-exam-prep/gmat-exam/gmat-focus-evolving-score-scale"
+    }
+   }
+  ],
+  [
+   "院校申請",
+   "碩士申請",
+   "OTC",
+   "<p>考完 GMAT 後選校、文書、遞交，可接 OTC 院校申請服務；有佣金合作的院校免代辦費。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "選校文書",
+     "免代辦費"
+    ],
+    "secondary": {
+     "label": "院校申請",
+     "href": "/zh/services/university-application-advisory/"
+    }
+   }
+  ],
+  [
+   "OTC服務",
+   "程度評估",
+   "OTC",
+   "<p>先看你的模考或真考分科報告，找出 Quant、Verbal、DI 哪科拖分、哪類題型最常錯，再定目標分和時間表。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "分科診斷",
+     "定目標分"
+    ]
+   }
+  ],
+  [
+   "OTC服務",
+   "一對一課",
+   "OTC",
+   "<p>按短板題型一對一講解和限時練習，重點是 CR 推理和 DI；在職人士可排晚上或週末。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "一對一",
+     "晚上週末"
+    ]
+   }
+  ],
+  [
+   "OTC服務",
+   "模考複盤",
+   "OTC",
+   "<p>每套模考後逐題複盤：錯因、用時、換哪個方法；整理成錯題本，不重複犯同類錯誤。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "逐題複盤",
+     "錯題本"
+    ]
+   }
+  ],
+  [
+   "OTC服務",
+   "申請銜接",
+   "OTC",
+   "<p>GMAT 分數出來後，接著做選校、個人陳述、推薦信及遞交，一條龍處理。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "選校",
+     "文書遞交"
+    ],
+    "secondary": {
+     "label": "院校申請",
+     "href": "/zh/services/university-application-advisory/"
+    }
+   }
+  ],
+  [
+   "OTC服務",
+   "委託費用",
+   "OTC",
+   "<p>按程度評估結果、目標分和課時報價；先報價，後上課。考試報名費由考生自付給 GMAC。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "先報價",
+     "報名費自付"
+    ],
+    "noteLabel": "說明",
+    "note": "OTC 不保證考試分數；不代考、不提供洩題或押題保證。"
+   }
+  ]
+ ],
+ "groups": [
+  {
+   "id": "exam",
+   "label": "考試結構",
+   "desc": "總分、三科、時長、成績效期與重考規則",
+   "heroNote": "三科同權重 205–805",
+   "anchor": "sec-exam"
+  },
+  {
+   "id": "china",
+   "label": "中國考生",
+   "desc": "考場、報名費用與中國考生常見落差",
+   "heroNote": "大陸只能考場考",
+   "anchor": "sec-china"
+  },
+  {
+   "id": "skills",
+   "label": "分科提分",
+   "desc": "Quant、Verbal、Data Insights 各題型練法",
+   "heroNote": "DI 五類題型",
+   "anchor": "sec-skills"
+  },
+  {
+   "id": "plan",
+   "label": "備考計劃",
+   "desc": "模考診斷、衝刺與在職時間表",
+   "heroNote": "先模考再定計劃",
+   "anchor": "sec-plan"
+  },
+  {
+   "id": "target",
+   "label": "目標分數",
+   "desc": "新舊分數換算與院校要求",
+   "heroNote": "以院校公布為準",
+   "anchor": "sec-target"
+  },
+  {
+   "id": "apply",
+   "label": "院校申請",
+   "desc": "GMAT、GRE、免考與送分",
+   "heroNote": "送分 5 所免費",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "otc",
+   "label": "OTC服務",
+   "desc": "評估、一對一、模考複盤與報價",
+   "heroNote": "先報價，後上課",
+   "anchor": "sec-otc"
+  }
+ ]
+}
