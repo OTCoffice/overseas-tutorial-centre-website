@@ -48,3 +48,17 @@ html:root body:is(body,#otc-compact-layout) .otc-auto-hero .oah-links a{color:#e
 html:root body:is(body,#otc-compact-layout) .otc-auto-hero .oah-links span{margin:0 6px}
 html:root body:is(body,#otc-compact-layout) .services-hero .actions .btn-back{background:transparent!important;color:#f9f6ee!important;border:1px solid rgba(249,246,238,.6)!important}
 html:root body:is(body,#otc-compact-layout) .services-hero .actions .btn-back:hover{background:#f9f6ee!important;color:#1b263d!important}
+
+/* Hero 右側色塊：全站統一緊湊款（2026-12-04）。適用所有 .service-hero-panel；#hero-facts 另由 hero-facts.cjs 控制 */
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts){display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-auto-rows:auto!important;gap:6px!important;align-content:center!important;align-self:center!important;height:auto!important;min-height:0!important;padding:0!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts):has(>a:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a{position:relative!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;gap:2px!important;min-height:0!important;height:auto!important;padding:8px 10px 8px 14px!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:4px!important;background:rgba(255,255,255,.07)!important;color:#f9f6ee!important;text-decoration:none!important;box-shadow:none!important;transform:none!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a:hover{background:rgba(255,255,255,.13)!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a::before{content:""!important;position:absolute!important;left:0!important;top:10px!important;width:2px!important;height:11px!important;min-width:0!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:#e8b84b!important;font-size:0!important;box-shadow:none!important;transform:none!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a:nth-child(4n+2)::before{background:#6fb7a8!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a:nth-child(4n+3)::before{background:#e0664f!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a:nth-child(4n+4)::before{background:#8ea3c0!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a::after{content:none!important;display:none!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a :is(strong,b,h3){display:block!important;margin:0!important;padding:0!important;font-size:11px!important;line-height:1.4!important;font-weight:600!important;color:#fff!important;letter-spacing:0!important}
+html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts)>a :is(span,small,p){display:block!important;margin:0!important;padding:0!important;font-size:11px!important;line-height:1.45!important;font-weight:400!important;color:rgba(249,246,238,.82)!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts),html:root body:is(body,#otc-compact-layout) .service-hero-panel:not(#hero-facts):has(>a:nth-child(5)){grid-template-columns:repeat(2,minmax(0,1fr))!important}}

@@ -49,7 +49,7 @@ function elementEnd(html, s) { const c = children(html, s, html.length); return 
 const attr = (open, name) => { const m = open.match(new RegExp('\\s' + name + '="([^"]*)"')); return m ? m[1] : ''; };
 
 // ---- 共用樣式及腳本 ----
-const CSS = '<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204e">';
+const CSS = '<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">';
 const JS = `<script id="otc-back-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-otc-back]');if(!a)return;try{var r=document.referrer;if(r&&new URL(r).origin===location.origin&&r!==location.href&&history.length>1){e.preventDefault();history.back();}}catch(_){}});</script>`;
 
 // ---- 上級頁面 ----

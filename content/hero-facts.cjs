@@ -53,7 +53,7 @@ function heroFacts(html, facts, counts = {}) {
   }).join('');
   const re = /<aside class="service-hero-panel(?: hf-compact)?"[^>]*>[\s\S]*?<\/aside>/;
   const reLite = /<aside class="hf-lite" id="hero-facts"[^>]*>[\s\S]*?<\/aside>/;
-  const cx = facts.some(f => f.compact) ? ' hf-compact' : '';
+  const cx = ' hf-compact'; // 2026-12-04：全站色塊統一緊湊款
   if (re.test(html)) html = html.replace(re, `<aside class="service-hero-panel${cx}" id="hero-facts" aria-label="重點數字">${items}</aside>`);
   else if (/<section class="otc-auto-hero"/.test(html)) {
     // 由 apply-page-hero 生成的統一 hero：四格放在 hero 右側
