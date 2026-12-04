@@ -1,0 +1,791 @@
+{
+ "slug": "cross-discipline-masters",
+ "name": "跨科碩士",
+ "sub": "文泛商・文泛科・半跨｜藝術生轉型｜韓國微學位",
+ "summary": "跨專業讀碩士：文泛商、文泛科、半跨三條路，音樂和藝術生的轉型方向，韓國在讀生的複數專業、微學位、延畢與簽證，英國轉換碩士與港碩韓碩選擇，及 OTC 方向評估和申請服務。",
+ "summaryZh": "跨專業碩士怎麼選：文泛商、文泛科、半跨；音樂藝術生轉型；韓國複數專業、微學位、延畢；英國轉換碩士。",
+ "audience": "本科文科、藝術、音樂、傳媒背景，想換專業讀碩士的同學；在韓國讀本科、快畢業但還沒定方向的同學。",
+ "items": [
+  [
+   "方向評估",
+   "列 2–3 個可行方向。"
+  ],
+  [
+   "選校申請",
+   "跨國選校與遞交。"
+  ],
+  [
+   "文書推薦",
+   "講清楚為什麼轉。"
+  ],
+  [
+   "面試準備",
+   "動機問題模擬。"
+  ]
+ ],
+ "materials": "本科學校及專業、成績、剩餘學期、語言成績（如有）、想去的城市和崗位、實習或作品。",
+ "english": "CROSS-DISCIPLINE MASTER'S",
+ "line": "Arts to Business / Tech / Half-switch",
+ "related": "/zh/services/university-application-advisory/",
+ "relatedName": "大學申請",
+ "feeScope": "初步方向諮詢免費；合作院校免費代辦，非合作院校按國家、學校和服務範圍報價，開始前書面確認。",
+ "thirdPartyCosts": "學校申請費、語言考試、成績認證、翻譯公證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證錄取；轉專業的先修要求以學校當年公布為準。",
+ "path": "/zh/services/cross-discipline-masters/",
+ "titleZh": "跨專業碩士｜文科、藝術、音樂背景轉商科或科技，韓國複數專業與微學位｜海外督導 OTC",
+ "shareImageZh": "/assets/social/cross-discipline-masters-share-20261127.png",
+ "socialImageVersion": "v=20261127-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-04",
+ "intro": "想跨專業讀碩士，先決定跨多遠：營銷、管理這類「文泛商」門檻最寬；用戶體驗、數據這類「文泛科」要補作品或數理；藝術管理、媒體管理這類「半跨」最能用上原本的背景。本頁也整理了音樂和藝術生常見的轉型方向，以及在韓國讀本科的同學最關心的複數專業、副專業、微學位和延遲畢業，最後是英國、香港、韓國的選校和 OTC 能幫的部分。",
+ "groups": [
+  {
+   "id": "route",
+   "label": "路線比較",
+   "desc": "文泛商、文泛科、半跨三條路",
+   "heroNote": "先選跨多遠",
+   "anchor": "sec-route"
+  },
+  {
+   "id": "arts",
+   "label": "藝術轉型",
+   "desc": "音樂、藝術生可接的碩士方向",
+   "heroNote": "管理、科技、教育",
+   "anchor": "sec-arts"
+  },
+  {
+   "id": "korea",
+   "label": "韓國在讀",
+   "desc": "複數專業、副專業、微學位、延畢與簽證",
+   "heroNote": "微學位 12–15 學分",
+   "anchor": "sec-korea"
+  },
+  {
+   "id": "country",
+   "label": "國家選擇",
+   "desc": "英國轉換碩士、港碩、韓碩與音樂碩士",
+   "heroNote": "英國一年制",
+   "anchor": "sec-country"
+  },
+  {
+   "id": "job",
+   "label": "就業考量",
+   "desc": "先定城市和崗位，再倒推專業",
+   "heroNote": "倒推專業",
+   "anchor": "sec-job"
+  },
+  {
+   "id": "apply",
+   "label": "申請準備",
+   "desc": "動機、選校、時間、空檔與語言",
+   "heroNote": "提前一年申請",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "second",
+   "label": "二學位",
+   "desc": "碩士與第二學士怎麼選",
+   "heroNote": "碩士 1 年起",
+   "anchor": "second-degree"
+  },
+  {
+   "id": "faq",
+   "label": "常見問題",
+   "desc": "沒興趣、到瓶頸、要不要讀研",
+   "heroNote": "先試崗位",
+   "anchor": "sec-faq"
+  },
+  {
+   "id": "otc",
+   "label": "OTC服務",
+   "desc": "方向評估、選校、文書與面試",
+   "heroNote": "初步諮詢免費",
+   "anchor": "sec-otc"
+  }
+ ],
+ "cards": [
+  [
+   "路線比較",
+   "三條路線",
+   "路線比較",
+   "<p>文泛商：營銷、管理、人力資源，門檻相對寬，競爭在實習和技能；文泛科：互動設計、用戶體驗、數字媒體，多要作品集，部分要編程或數理；半跨：媒體管理、數字傳播、創意產業，本科背景直接用得上。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "文泛商",
+     "文泛科",
+     "半跨"
+    ],
+    "noteLabel": "說明",
+    "note": "各項目入學要求不同，以學校官網當年要求為準。",
+    "id": "cdm-0"
+   }
+  ],
+  [
+   "路線比較",
+   "文泛商",
+   "路線比較",
+   "<p>不少英國、香港的營銷和管理類碩士接受非商科本科。適合想去品牌、市場、運營崗位的同學；要盡早補數據和商業基礎。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "營銷",
+     "管理",
+     "補數據"
+    ],
+    "id": "cdm-1"
+   }
+  ],
+  [
+   "路線比較",
+   "文泛科",
+   "路線比較",
+   "<p>傳媒、編導背景轉用戶體驗、互動設計比較順，因為原本就有內容和視覺作品。純計算機、數據科學一般要數學和編程先修，跨度大很多。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "UX",
+     "作品集",
+     "先修課"
+    ],
+    "id": "cdm-2"
+   }
+  ],
+  [
+   "路線比較",
+   "半跨優勢",
+   "路線比較",
+   "<p>媒體管理、數字傳播這類項目，把剪輯、腳本、策劃經驗變成優勢，再加上商業或數據課，申請和求職都比全跨更好說明。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "媒體管理",
+     "數字傳播"
+    ],
+    "id": "cdm-3"
+   }
+  ],
+  [
+   "藝術轉型",
+   "音樂管理",
+   "英國",
+   "<p>音樂系轉向不演奏的崗位：樂團、場館、演出推廣和藝術籌款。利物浦 Music Management MA 一年制，可選實習，要求本科 2:1 或同等。</p>",
+   {
+    "group": "arts",
+    "chips": [
+     "1 年",
+     "可實習",
+     "2:1"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://liverpool.ac.uk/courses/music-management-ma"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · liverpool.ac.uk</p><p>Music Management MA 全日制 12 個月，必修包括樂團管理、場館管理、演出推廣與營銷、藝術籌款等。</p><p>入學要求：第一學位 2:1 或同等；可選在本地藝術機構實習。</p><p class=\"cd-source\">核對：2026-12-04。公開資料的中文摘要，非官方譯文；各校規定不同，以本校學則和當期公告為準。</p><ul><li><a href=\"https://liverpool.ac.uk/courses/music-management-ma\" target=\"_blank\" rel=\"noopener\">Liverpool Music Management MA</a></li></ul>",
+    "id": "cdm-4"
+   }
+  ],
+  [
+   "藝術轉型",
+   "音樂科技",
+   "英國",
+   "<p>想往錄音、製作、聲音設計走：音樂科技／創意科技碩士重作品和項目，本科音樂背景是加分。</p>",
+   {
+    "group": "arts",
+    "chips": [
+     "製作",
+     "聲音設計",
+     "作品集"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://port.ac.uk/study/courses/postgraduate-taught/ma-music-technology"
+    },
+    "id": "cdm-5"
+   }
+  ],
+  [
+   "藝術轉型",
+   "音樂健康",
+   "英國",
+   "<p>音樂與身心健康方向：利茲 Music and Wellbeing MA 接受音樂、心理、醫療、藝術治療等本科 2:1，可接音樂心理、藝術管理選修。</p>",
+   {
+    "group": "arts",
+    "chips": [
+     "2:1",
+     "音樂可申",
+     "跨心理"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.leeds.ac.uk/i488/music-and-wellbeing-ma"
+    },
+    "id": "cdm-6"
+   }
+  ],
+  [
+   "藝術轉型",
+   "藝術管理",
+   "英國香港",
+   "<p>藝術行政、文化政策、創意產業管理：保留藝術背景，加上管理、營銷和項目能力，是音樂生最常見的「半跨」。</p>",
+   {
+    "group": "arts",
+    "chips": [
+     "半跨",
+     "文化機構"
+    ],
+    "id": "cdm-7"
+   }
+  ],
+  [
+   "藝術轉型",
+   "音樂教育",
+   "英國",
+   "<p>想當中學音樂老師：英國 PGCE 中學音樂要求本科音樂或音樂科技，另要 GCSE 英語和數學 C 或同等。</p>",
+   {
+    "group": "arts",
+    "chips": [
+     "PGCE",
+     "音樂本科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sussex.ac.uk/study/masters/courses/secondary-music-pgce"
+    },
+    "id": "cdm-8"
+   }
+  ],
+  [
+   "藝術轉型",
+   "全跨數據",
+   "英國",
+   "<p>完全換跑道：數據科學 conversion 碩士專為非計算機本科設計，例如利茲、肯特都寫明任何本科專業可申，從統計和編程基礎教起。</p>",
+   {
+    "group": "arts",
+    "chips": [
+     "任何本科",
+     "從零教起"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.leeds.ac.uk/k319/myleedsportal.leeds.ac.uk/signin-landing/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Leeds / Kent 課程頁</p><p>Leeds Data Science MSc 屬 conversion 課程，任何學科本科可申，統計基礎模組為零基礎學生設計。</p><p>Kent Data Science conversion 課程允許任何學科本科入讀，但仍須符合其入學要求。</p><p class=\"cd-source\">核對：2026-12-04。公開資料的中文摘要，非官方譯文；各校規定不同，以本校學則和當期公告為準。</p><ul><li><a href=\"https://courses.leeds.ac.uk/k319/myleedsportal.leeds.ac.uk/signin-landing/\" target=\"_blank\" rel=\"noopener\">Leeds Data Science MSc</a></li><li><a href=\"https://www.ucas.com/explore/courses/b143dc11-55c3-4bb4-a3f4-b61eede340b6/data-science?studyYear=2027\" target=\"_blank\" rel=\"noopener\">Kent（UCAS）</a></li></ul>",
+    "id": "cdm-9"
+   }
+  ],
+  [
+   "韓國在讀",
+   "複數專業",
+   "韓國",
+   "<p>복수전공：主專業外再修另一學科的最低專業學分（不少學校 36–45 學分以上），畢業拿兩個學位。一般要先讀滿 2 個學期以上才可申請。</p>",
+   {
+    "group": "korea",
+    "chips": [
+     "36–45 學分",
+     "兩個學位"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mju.ac.kr/mjukr/12126/subview.do"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 明知大學、嶺南大學學事公告</p><p>明知大學：複數專業需修滿該學科最低專業學分（36–45 學分以上）；4-2 學期的畢業預定者不可申請。</p><p>嶺南大學：複數專業、副專業須讀滿 2 個學期並取得一年級結業學分；休學中或當期畢業預定者不可申請。</p><p class=\"cd-source\">核對：2026-12-04。公開資料的中文摘要，非官方譯文；各校規定不同，以本校學則和當期公告為準。</p><ul><li><a href=\"https://mju.ac.kr/mjukr/12126/subview.do\" target=\"_blank\" rel=\"noopener\">明知大學 다전공 안내</a></li><li><a href=\"https://www.yu.ac.kr/gbusiness/\" target=\"_blank\" rel=\"noopener\">嶺南大學 2026-2 申請公告</a></li></ul>",
+    "id": "cdm-10"
+   }
+  ],
+  [
+   "韓國在讀",
+   "副專業",
+   "韓國",
+   "<p>부전공：另修一個學科約 21 學分，不另發學位，但會寫在畢業證書和成績單上。</p>",
+   {
+    "group": "korea",
+    "chips": [
+     "約 21 學分",
+     "記入成績單"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mju.ac.kr/mjukr/12126/subview.do"
+    },
+    "id": "cdm-11"
+   }
+  ],
+  [
+   "韓國在讀",
+   "微學位",
+   "韓國",
+   "<p>마이크로디그리／마이크로전공：12–15 學分的短課程模組，修完發證書並寫在畢業和成績證明上；有數據、AI、內容製作等方向。</p>",
+   {
+    "group": "korea",
+    "chips": [
+     "12–15 學分",
+     "記入證明"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mju.ac.kr/mjukr/11553/subview.do"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 明知大學、延世大學</p><p>明知大學：模組型課程（微學位）原則上 12–15 學分，達標後另發結業證，並在畢業證明及成績證明上標示課程名。</p><p>延世大學：微專業需修 12 學分以上（含指定必修），在畢業申請時一併申請。</p><p class=\"cd-source\">核對：2026-12-04。公開資料的中文摘要，非官方譯文；各校規定不同，以本校學則和當期公告為準。</p><ul><li><a href=\"https://www.mju.ac.kr/mjukr/11553/subview.do\" target=\"_blank\" rel=\"noopener\">明知大學 마이크로디그리</a></li><li><a href=\"https://www.yonsei.ac.kr/bbs/sc/58/944478/artclView.do\" target=\"_blank\" rel=\"noopener\">延世大學 마이크로전공 신청</a></li></ul>",
+    "id": "cdm-12"
+   }
+  ],
+  [
+   "韓國在讀",
+   "最後學期",
+   "韓國",
+   "<p>只剩一學期，複數專業通常來不及（不少學校不收畢業預定者）；較現實是選修跨系課、湊微學位，或延遲畢業多讀一兩個學期。</p>",
+   {
+    "group": "korea",
+    "chips": [
+     "來不及雙學位",
+     "選微學位"
+    ],
+    "noteLabel": "說明",
+    "note": "先問本校學事支援팀：你這學期還能否申請、可否延畢。",
+    "id": "cdm-13"
+   }
+  ],
+  [
+   "韓國在讀",
+   "延遲畢業",
+   "韓國",
+   "<p>학사학위취득유예：學分已夠但延後畢業、保留學籍，法律依據為高等教育法第 23 條之 5；多數學校可延 1–2 學期，費用由學校自定。</p>",
+   {
+    "group": "korea",
+    "chips": [
+     "1–2 學期",
+     "學校收費不一"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mju.ac.kr/mjukr/12165/subview.do"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 明知大學、蔚山大學</p><p>明知大學：須已符合全部畢業要件；每次以 1 學期申請，最多 2 學期；延畢期間不可休學，無修課義務，修課則按超額學期收費。</p><p>蔚山大學：延畢 1 次、期限 1 年，並列明外國學生不可申請。外國學生能否延畢要先問本校。</p><p class=\"cd-source\">核對：2026-12-04。公開資料的中文摘要，非官方譯文；各校規定不同，以本校學則和當期公告為準。</p><ul><li><a href=\"https://mju.ac.kr/mjukr/12165/subview.do\" target=\"_blank\" rel=\"noopener\">明知大學 학위취득유예</a></li><li><a href=\"https://sports.ulsan.ac.kr/boardDownload.do?no=233712\" target=\"_blank\" rel=\"noopener\">蔚山大學 學位取得猶豫制</a></li></ul>",
+    "id": "cdm-14"
+   }
+  ],
+  [
+   "韓國在讀",
+   "簽證銜接",
+   "韓國",
+   "<p>D-2 簽證畢業即到期。留在韓國找工作可轉 D-10 求職簽：韓國大學畢業後首次轉換不用計分；延期改為每次一年，最長三年。</p>",
+   {
+    "group": "korea",
+    "chips": [
+     "D-10",
+     "首次免計分",
+     "最長 3 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://oia.cau.ac.kr/cauoie/life/after.do"
+    },
+    "id": "cdm-15"
+   }
+  ],
+  [
+   "韓國在讀",
+   "休學風險",
+   "韓國",
+   "<p>留學生休學，學校會通報出入境，D-2 簽證會被取消；想停下來想清楚，先問清楚簽證後果。</p>",
+   {
+    "group": "korea",
+    "chips": [
+     "通報出入境",
+     "簽證取消"
+    ],
+    "noteLabel": "說明",
+    "note": "以本校國際處及出入境最新規定為準。",
+    "id": "cdm-16"
+   }
+  ],
+  [
+   "國家選擇",
+   "英國轉換",
+   "英國",
+   "<p>英國有大量 conversion 碩士，一年制，不要求相關本科：伯明翰的管理、市場營銷、國際商務，阿伯丁的數據、IT、TESOL、人力資源等。</p>",
+   {
+    "group": "country",
+    "chips": [
+     "1 年",
+     "任何本科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.birmingham.ac.uk/study/postgraduate/taught/conversion-courses"
+    },
+    "secondary": {
+     "label": "英國碩士",
+     "href": "/zh/services/masters-country-planning/"
+    },
+    "id": "cdm-17"
+   }
+  ],
+  [
+   "國家選擇",
+   "香港碩士",
+   "香港",
+   "<p>港碩一年制，商科、傳播、文化管理類有接受跨專業的項目；熱門校看本科成績和動機。</p>",
+   {
+    "group": "country",
+    "chips": [
+     "1 年",
+     "逐課程看"
+    ],
+    "secondary": {
+     "label": "港碩申請",
+     "href": "/zh/services/hong-kong-taught-masters/"
+    },
+    "id": "cdm-18"
+   }
+  ],
+  [
+   "國家選擇",
+   "韓國碩士",
+   "韓國",
+   "<p>已在韓國、有 TOPIK 的同學，可留韓讀研：不同學科對跨專業的接受度差很大，部分要先修課或面試。</p>",
+   {
+    "group": "country",
+    "chips": [
+     "TOPIK",
+     "逐校核對"
+    ],
+    "secondary": {
+     "label": "韓國碩士",
+     "href": "/zh/services/korea-masters-application/"
+    },
+    "id": "cdm-19"
+   }
+  ],
+  [
+   "國家選擇",
+   "音樂碩士",
+   "港新",
+   "<p>仍想留在音樂但換方向（作曲、音樂學、教育），可看香港、新加坡音樂碩士。</p>",
+   {
+    "group": "country",
+    "chips": [
+     "留在音樂",
+     "換方向"
+    ],
+    "secondary": {
+     "label": "港新音樂",
+     "href": "/zh/services/music-masters-hk-sg/"
+    },
+    "id": "cdm-20"
+   }
+  ],
+  [
+   "就業考量",
+   "先定城市",
+   "就業考量",
+   "<p>畢業後回國還是留在當地，好就業的專業不一樣。先定城市和行業，再倒推專業，不要只看專業排名。</p>",
+   {
+    "group": "job",
+    "chips": [
+     "先定城市",
+     "倒推專業"
+    ],
+    "id": "cdm-21"
+   }
+  ],
+  [
+   "就業考量",
+   "背景加成",
+   "就業考量",
+   "<p>編導、音樂、表演技能在內容營銷、品牌傳播、新媒體運營、活動策劃都用得上。選一個能放大這些技能的碩士，比完全歸零更划算。</p>",
+   {
+    "group": "job",
+    "chips": [
+     "不歸零",
+     "內容運營"
+    ],
+    "id": "cdm-22"
+   }
+  ],
+  [
+   "就業考量",
+   "補足短板",
+   "就業考量",
+   "<p>泛商：Excel、基礎數據分析、商業案例；泛科：作品集整理、基礎編程或原型工具；兩者都要：相關實習。</p>",
+   {
+    "group": "job",
+    "chips": [
+     "Excel",
+     "作品集",
+     "實習"
+    ],
+    "id": "cdm-23"
+   }
+  ],
+  [
+   "申請準備",
+   "動機說明",
+   "申請準備",
+   "<p>個人陳述要講清楚為什麼跨、本科經歷怎樣接上新專業、畢業後想做什麼。理由具體，招生官才會相信你想清楚了。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "為什麼跨",
+     "接得上"
+    ],
+    "secondary": {
+     "label": "文書服務",
+     "href": "/zh/services/personal-statement-support/"
+    },
+    "id": "cdm-24"
+   }
+  ],
+  [
+   "申請準備",
+   "選校定位",
+   "申請準備",
+   "<p>按本科背景、成績和就業目標，列出可申請的跨專業項目和要補的材料。初步諮詢免費。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "背景評估",
+     "補材料"
+    ],
+    "secondary": {
+     "label": "大學申請",
+     "href": "/zh/services/university-application-advisory/"
+    },
+    "id": "cdm-25"
+   }
+  ],
+  [
+   "申請準備",
+   "申請時間",
+   "英國",
+   "<p>英國碩士多在入學前一年秋季開放申請（例如 2027 年 9 月入學，2026 年 10 月起開放）；畢業後再準備也來得及，熱門課早申。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "提前一年",
+     "早申為好"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://liverpool.ac.uk/courses/2024/music-mres"
+    },
+    "id": "cdm-26"
+   }
+  ],
+  [
+   "申請準備",
+   "空檔一年",
+   "規劃",
+   "<p>畢業後未想清楚，可先工作或實習一年再申：真實工作經驗比臨時湊的課程更能說明為什麼轉。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "先工作",
+     "經驗加分"
+    ],
+    "id": "cdm-27"
+   }
+  ],
+  [
+   "申請準備",
+   "語言成績",
+   "英語",
+   "<p>韓國本科畢業申英國、香港碩士，多數仍要雅思；先考出來，選校範圍會大很多。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "雅思",
+     "提早考"
+    ],
+    "secondary": {
+     "label": "雅思課程",
+     "href": "/zh/services/ielts-coaching/"
+    },
+    "id": "cdm-28"
+   }
+  ],
+  [
+   "二學位",
+   "怎麼選",
+   "二學位",
+   "<p>碩士：英國、香港多為 1 年，方向已定、本科接得上；第二學士：多為 2 年左右，完全轉到理科、要從頭補基礎時用。之後可就業或讀博，學制和學分抵免按各校規定。</p>",
+   {
+    "group": "second",
+    "chips": [
+     "碩士 1 年",
+     "二學位約 2 年"
+    ],
+    "id": "cdm-29"
+   }
+  ],
+  [
+   "二學位",
+   "想教大學",
+   "二學位",
+   "<p>大學教職一般要求該學科博士學位和研究成果。二學位只是起點，常見路線是「二學位或轉專業碩士 → 相關博士」。</p>",
+   {
+    "group": "second",
+    "chips": [
+     "要博士",
+     "先碩後博"
+    ],
+    "id": "cdm-30"
+   }
+  ],
+  [
+   "二學位",
+   "理科門檻",
+   "二學位",
+   "<p>植物學、生物等理科碩士多要求相關本科和先修課。文科背景直接申請較難；少數學校接受補過先修課的跨專業申請，要逐校核對。</p>",
+   {
+    "group": "second",
+    "chips": [
+     "先修課",
+     "逐校核對"
+    ],
+    "id": "cdm-31"
+   }
+  ],
+  [
+   "二學位",
+   "社科接軌",
+   "二學位",
+   "<p>社會學碩士也能接到環境和農業：環境社會學、食物政策、科學技術與社會（STS），可以把兩邊興趣連起來，再看是否讀博。</p>",
+   {
+    "group": "second",
+    "chips": [
+     "STS",
+     "交叉方向"
+    ],
+    "id": "cdm-32"
+   }
+  ],
+  [
+   "常見問題",
+   "沒有興趣",
+   "常見問題",
+   "<p>沒有特別感興趣的專業，怎麼選？從想做的工作倒推：先列兩三個想做的崗位，看招聘要求寫什麼專業和技能，再選最接近的碩士。</p>",
+   {
+    "group": "faq",
+    "chips": [
+     "倒推崗位",
+     "看招聘"
+    ],
+    "id": "cdm-33"
+   }
+  ],
+  [
+   "常見問題",
+   "回校任教",
+   "常見問題",
+   "<p>想回母校教某門課？先查母校教師招聘條件，通常要相關博士，再按想教的課倒推碩博路線。</p>",
+   {
+    "group": "faq",
+    "chips": [
+     "查招聘",
+     "碩博路線"
+    ],
+    "id": "cdm-34"
+   }
+  ],
+  [
+   "常見問題",
+   "音樂到頂",
+   "常見問題",
+   "<p>覺得演奏上限到了，不等於音樂背景沒用：管理、科技、教育、內容運營都能接上，先選「半跨」最穩。</p>",
+   {
+    "group": "faq",
+    "chips": [
+     "半跨優先",
+     "背景有用"
+    ],
+    "id": "cdm-35"
+   }
+  ],
+  [
+   "常見問題",
+   "一定讀研",
+   "常見問題",
+   "<p>不一定。沒想清楚就讀研，一年學費換來的可能是第二個不適合的方向；先實習或工作試一兩個崗位再定也可以。</p>",
+   {
+    "group": "faq",
+    "chips": [
+     "先試崗位",
+     "再定方向"
+    ],
+    "id": "cdm-36"
+   }
+  ],
+  [
+   "OTC服務",
+   "方向評估",
+   "OTC",
+   "<p>按本科背景、成績、想去的城市和崗位，列出 2–3 個可行方向，每個方向寫明要補什麼。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "2–3 個方向",
+     "補什麼"
+    ],
+    "id": "cdm-37"
+   }
+  ],
+  [
+   "OTC服務",
+   "選校申請",
+   "OTC",
+   "<p>英國、香港、韓國等地跨專業碩士選校、文書和遞交；合作院校免費代辦，其餘按國家和學校報價。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "跨國選校",
+     "先報價"
+    ],
+    "secondary": {
+     "label": "大學申請",
+     "href": "/zh/services/university-application-advisory/"
+    },
+    "id": "cdm-38"
+   }
+  ],
+  [
+   "OTC服務",
+   "文書推薦",
+   "OTC",
+   "<p>個人陳述重點寫「為什麼轉、怎樣接上」；推薦信由推薦人本人簽署，OTC 協助起草。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "PS",
+     "推薦信"
+    ],
+    "secondary": {
+     "label": "文書服務",
+     "href": "/zh/services/personal-statement-support/"
+    },
+    "id": "cdm-39"
+   }
+  ],
+  [
+   "OTC服務",
+   "面試準備",
+   "OTC",
+   "<p>跨專業面試常被問「為什麼轉」「怎樣補基礎」，先模擬再上場。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "模擬面試",
+     "動機問題"
+    ],
+    "secondary": {
+     "label": "面試輔導",
+     "href": "/zh/services/university-interview-coaching/"
+    },
+    "id": "cdm-40"
+   }
+  ]
+ ]
+}
