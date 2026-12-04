@@ -1,0 +1,635 @@
+{
+ "items": [
+  [
+   "選校定位",
+   "對照背景排課程。"
+  ],
+  [
+   "申請遞交",
+   "分輪網申與跟進。"
+  ],
+  [
+   "文書推薦",
+   "動機信與推薦信。"
+  ],
+  [
+   "語言簽證",
+   "雅思與預註冊。"
+  ]
+ ],
+ "related": "/zh/universities/italy/",
+ "relatedName": "意大利",
+ "feeScope": "意大利公立大學不付佣金，OTC 按服務範圍報價，開始前書面確認。",
+ "thirdPartyCosts": "學校申請費、語言考試、翻譯認證、簽證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證錄取或獎學金；申請以學生本人帳號遞交，資料由本人確認。",
+ "socialImageVersion": "v=20261204-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-04",
+ "slug": "bologna-university",
+ "name": "博洛尼亞",
+ "sub": "University of Bologna｜歐洲最古老大學・英語碩士・學費獎學金・簽證",
+ "summary": "博洛尼亞大學申請：1088 年建校，QS 2027 全球第 123，92 個英語授課課程，熱門碩士方向，Studenti Online 逐課程申請，學費上限與非經合組織國家固定低學費，International Talents 獎學金，學生簽證。",
+ "summaryZh": "博洛尼亞大學：QS 123，英語碩士、逐課程申請、學費與獎學金、學簽。",
+ "audience": "想申請博洛尼亞大學英語授課碩士（國際關係、法律、人文、工程、經管）的本科生。",
+ "materials": "本科學校及專業、成績單（課程和學分）、英語成績、GRE（申獎學金）、計劃入學年份。",
+ "english": "UNIVERSITY OF BOLOGNA",
+ "line": "Oldest University / English Masters",
+ "path": "/zh/universities/italy/university-of-bologna/",
+ "titleZh": "博洛尼亞大學申請｜英語授課碩士、申請流程、學費與獎學金、意大利學簽｜海外督導 OTC",
+ "shareImageZh": "/assets/social/bologna-university-share-20261204.png",
+ "intro": "博洛尼亞大學 1088 年建校，QS 2027 全球第 123，有 92 個英語授課課程。每個碩士單獨發招生通知，在 Studenti Online 系統申請，不少限額課程的第一輪專給境外非歐盟學生，時間早。學費按家庭收入算，碩士最高約 €2,550 一年；中國等非經合組織國家學生，家庭收入在國外的，可申請 €500–1,400 的固定低學費。本頁每項附官方連結。",
+ "groups": [
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、歷史、學科與校區",
+   "heroNote": "QS 2027 第 123",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "prog",
+   "label": "熱門方向",
+   "desc": "國關、法律、人文、工程與經管",
+   "heroNote": "92 個英語課程",
+   "anchor": "sec-prog"
+  },
+  {
+   "id": "apply",
+   "label": "申請流程",
+   "desc": "系統、通知、輪次與預註冊",
+   "heroNote": "第一輪留給非歐盟",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "fees",
+   "label": "學費獎學",
+   "desc": "學費、固定低費與獎學金",
+   "heroNote": "最高約 €2,550",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "visa",
+   "label": "簽證生活",
+   "desc": "資金、保險、居留與住宿",
+   "heroNote": "資金 €10,180／年",
+   "anchor": "sec-visa"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "世界排名",
+   "全球",
+   "<p>QS 2027 全球第 123，創歷史最好；十年升 85 位，意大利第三。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "QS 123",
+     "意大利第三"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.agi.it/cronaca/news/2026-06-18/universit-italiane-classifica-37618095/"
+    },
+    "id": "bo-0"
+   }
+  ],
+  [
+   "學校概況",
+   "歐洲最古",
+   "歷史",
+   "<p>1088 年建校，被視為西方最古老的大學，校本部在博洛尼亞老城。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "1088 年",
+     "最古老"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibo.it/en"
+    },
+    "id": "bo-1"
+   }
+  ],
+  [
+   "學校概況",
+   "強勢學科",
+   "學科",
+   "<p>THE 2026 學科排名：法學全球第 32，藝術與人文第 39，經濟與商業全球前 100。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "法學 32",
+     "人文 39"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://liuxue.xdf.cn/blog/blog_7938813.shtml"
+    },
+    "id": "bo-2"
+   }
+  ],
+  [
+   "學校概況",
+   "英語課程",
+   "課程",
+   "<p>2025/26 有 103 個本科、142 個碩士、15 個本碩連讀，其中 92 個英語授課。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "92 個英語",
+     "碩士 142"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.university.im/italy/university-of-bologna/"
+    },
+    "id": "bo-3"
+   }
+  ],
+  [
+   "學校概況",
+   "多個校區",
+   "校區",
+   "<p>博洛尼亞本部外，另有切塞納、弗利、拉文納、里米尼校區；國際關係類課程多在弗利。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "五校區",
+     "弗利國關"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibo.it/en"
+    },
+    "id": "bo-4"
+   }
+  ],
+  [
+   "學校概況",
+   "國內口碑",
+   "Censis",
+   "<p>Censis 2026/27 超大型公立大學第二（87.8 分），僅次帕多瓦。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "Censis 第二",
+     "87.8 分"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://borsaefinanza.it/migliori-universita-italiane-classifica-censis-2026-2027/"
+    },
+    "id": "bo-5"
+   }
+  ],
+  [
+   "熱門方向",
+   "國際關係",
+   "弗利",
+   "<p>國際關係碩士（限額），所有申請人同一輪選拔，英語授課。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "限額",
+     "一輪選拔"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/s/3394/p/en/how-to-enrol2/unofficial-english-call-25-26-002.pdf/@@download/file/LM%20IR%20unofficial%20translation%20CALL%2026-27.pdf"
+    },
+    "id": "bo-6"
+   }
+  ],
+  [
+   "熱門方向",
+   "法律研究",
+   "博洛尼亞",
+   "<p>法律研究碩士 LEGS，2026/27 境外非歐盟名額 75 個，另 75 個給歐盟學生。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "75 個名額",
+     "英語授課"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/s/3394/p/en/programme-enrolment-new-1/call-for-applications-legs_2026-2027.pdf/@@download/file/Call%20for%20Applications%20-%20LEGS_2026-2027.pdf"
+    },
+    "id": "bo-7"
+   }
+  ],
+  [
+   "熱門方向",
+   "全球文化",
+   "人文",
+   "<p>全球文化（Global Cultures）碩士，用歷史理解當代全球問題；人文學院另有符號學、意大利研究等英語方向。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "人文",
+     "英語授課"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://site.unibo.it/humanities"
+    },
+    "secondary": {
+     "label": "意大利留學",
+     "href": "/zh/countries/italy/"
+    },
+    "id": "bo-8"
+   }
+  ],
+  [
+   "熱門方向",
+   "電動汽車",
+   "工程",
+   "<p>電動汽車工程碩士（限額），全英語，與費拉拉等多校合辦；第一輪只收非歐盟學生。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "限額",
+     "多校合辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/s/3387/p/en/enrolling-new-11/call-for-applications_eve_2025_2026.pdf/@@download/file/Call%20for%20Applications_EVE_2026_2027.pdf"
+    },
+    "id": "bo-9"
+   }
+  ],
+  [
+   "熱門方向",
+   "航空航天",
+   "弗利",
+   "<p>航空航天工程碩士，第一輪專給境外非歐盟學生，第二輪給歐盟學生。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "第一輪留給",
+     "非歐盟"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/s/3427/p/en/programme-enrolment-new/bando-lm-mae-26-27_eng.pdf/@@download/file/Bando%20LM%20MAE%2026-27_ENG.pdf"
+    },
+    "id": "bo-10"
+   }
+  ],
+  [
+   "熱門方向",
+   "商業數據",
+   "商科",
+   "<p>商業與管理、經濟類有英語碩士；部分要 GMAT／GRE 或校內測試，看各課程通知。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "經管",
+     "看通知"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibo.it/en"
+    },
+    "id": "bo-11"
+   }
+  ],
+  [
+   "申請流程",
+   "學生系統",
+   "流程",
+   "<p>所有申請只能在 Studenti Online 系統遞交，不收紙質；註冊後會分配學校郵箱，通知都發到那裡。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "網上唯一",
+     "學校郵箱"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/s/3427/p/en/programme-enrolment-requirements-deadlines-and-methods/bis-call-for-appliation-2026-27-en.pdf/@@download/file/BIS%20-%20Call%20for%20appliation%202026-27%20-%20EN.pdf"
+    },
+    "id": "bo-12"
+   }
+  ],
+  [
+   "申請流程",
+   "逐課通知",
+   "規則",
+   "<p>每個碩士單獨發招生通知（Call for applications），名額、截止日、材料都不同，要逐個看。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "逐課程",
+     "名額不同"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/s/3394/p/en/programme-enrolment-new-1/call-for-applications-legs_2026-2027.pdf/@@download/file/Call%20for%20Applications%20-%20LEGS_2026-2027.pdf"
+    },
+    "id": "bo-13"
+   }
+  ],
+  [
+   "申請流程",
+   "第一輪",
+   "國際生",
+   "<p>不少限額碩士的第一輪專給境外非歐盟學生，時間比歐盟學生早，錯過可能沒有第二次機會。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "非歐盟優先",
+     "時間早"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/s/3427/p/en/programme-enrolment-new/bando-lm-mae-26-27_eng.pdf/@@download/file/Bando%20LM%20MAE%2026-27_ENG.pdf"
+    },
+    "id": "bo-14"
+   }
+  ],
+  [
+   "申請流程",
+   "申請費用",
+   "費用",
+   "<p>報名選拔要交申請費，部分課程為 €50；按各課程通知為準。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "約 €50",
+     "按課程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/2cycle/gioca/how-to-enrol"
+    },
+    "id": "bo-15"
+   }
+  ],
+  [
+   "申請流程",
+   "英語證明",
+   "語言",
+   "<p>英語授課碩士按通知交英語證書；學校語言中心（CLA）也辦英語測試場次。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "英語證書",
+     "CLA 測試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/2cycle/gioca/how-to-enrol"
+    },
+    "secondary": {
+     "label": "雅思課程",
+     "href": "/zh/services/ielts-coaching/"
+    },
+    "id": "bo-16"
+   }
+  ],
+  [
+   "申請流程",
+   "預註冊",
+   "簽證",
+   "<p>錄取後，境外非歐盟學生要在 Universitaly 平台預註冊，才能辦學生簽證。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "Universitaly",
+     "辦簽前"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/2cycle/gioca/how-to-enrol"
+    },
+    "id": "bo-17"
+   }
+  ],
+  [
+   "學費獎學",
+   "學費上限",
+   "2026/27",
+   "<p>學費按家庭收入算，碩士最高約 €2,550 一年，另加固定 €157.04（地區稅、印花稅、保險）。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "最高 €2,550",
+     "加 €157.04"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines"
+    },
+    "noteLabel": "說明",
+    "note": "部分課程上限更高，以學費表為準。",
+    "id": "bo-18"
+   }
+  ],
+  [
+   "學費獎學",
+   "固定低費",
+   "非經合",
+   "<p>非經合組織國家（含中國）公民、家庭收入資產只在國外，可申請固定低學費，2026/27 為 €500–1,400 加 €157.04。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€500–1,400",
+     "要按時申請"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · unibo.it 固定低學費頁</p><p>特別貧困及發展中國家，或非歐盟、非經合組織國家公民，可按固定金額註冊本科、碩士。</p><p>特別貧困國家碩士新生為 €600 加 €157.04；未按時申請則按最高學費收取。</p><p class=\"cd-source\">核對：2026-12-04。博洛尼亞大學及意大利使館公開資料的中文摘要，非官方譯文；以官方最新公布為準。</p><ul><li><a href=\"https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries\" target=\"_blank\" rel=\"noopener\">Reduced fixed fee</a></li></ul>",
+    "id": "bo-19"
+   }
+  ],
+  [
+   "學費獎學",
+   "人才獎學",
+   "校級",
+   "<p>International Talents @Unibo：上屆 30 個名額，每年約 €6,500 加免學費，按 GRE 和家庭經濟評，下一輪預計 2027 年 5 月底截止。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "約 €6,500",
+     "要 GRE"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/2cycle/leif/notice-board/international-talents-unibo"
+    },
+    "noteLabel": "說明",
+    "note": "金額和截止日以學校當屆通知為準。",
+    "id": "bo-20"
+   }
+  ],
+  [
+   "學費獎學",
+   "舊版停辦",
+   "提醒",
+   "<p>以前的 Unibo Action 1&2（€11,000 獎學金）已於 2023/24 起停止新申請，網上舊資料要小心。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "已停辦",
+     "防舊資料"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibo.it/en/services-and-opportunities/study-grants-and-subsidies/exemptions-and-incentives/unibo-actions-1-2-study-grants-and-tuition-fee-waivers-for-international-students/Unibo-actions-1-and--2-study-grants-and-tuition-fee-waivers-for-international-students"
+    },
+    "id": "bo-21"
+   }
+  ],
+  [
+   "學費獎學",
+   "地區助學",
+   "ER.GO",
+   "<p>艾米利亞－羅馬涅大區 ER.GO 按家庭經濟發助學金和學生宿舍，與學校獎學金可並存。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "助學金",
+     "宿舍"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.biocomp.unibo.it/lsbioinfo/bioinformatics2024/fee.html"
+    },
+    "id": "bo-22"
+   }
+  ],
+  [
+   "學費獎學",
+   "院系獎學",
+   "院系",
+   "<p>部分院系另設獎學金，例如數學系 2026/27 每個 €5,000，按課程通知申請。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€5,000",
+     "院系自設"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://opportunityinside.com/scholarships/unibo-international-talents-scholarships-italy-2027.html"
+    },
+    "id": "bo-23"
+   }
+  ],
+  [
+   "簽證生活",
+   "資金證明",
+   "簽證",
+   "<p>2026/27 和 2027/28 學年，學生簽證資金證明為每年 €10,179.85（每月 €783.06），比往年 €6,947 大幅提高。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "€10,180／年",
+     "新標準"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/"
+    },
+    "id": "bo-24"
+   }
+  ],
+  [
+   "簽證生活",
+   "簽證截止",
+   "簽證",
+   "<p>各使館大學註冊類學生簽證一般受理到該學年 11 月 30 日；9 月開學要提早辦，最好暑假前遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "11 月 30 日",
+     "提早辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbudapest.esteri.it/it/?p=555"
+    },
+    "id": "bo-25"
+   }
+  ],
+  [
+   "簽證生活",
+   "醫療保險",
+   "簽證",
+   "<p>辦學生簽證要附醫療保險，入境後可按規定購買或登記意大利國家醫保。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "簽證必備",
+     "入境續保"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbelgrado.esteri.it/wp-content/uploads/2026/07/VISTO-PER-STUDIO-2026-27-IMMATRICOLAZIONE-ENG-FINALE.rev_.pdf"
+    },
+    "id": "bo-26"
+   }
+  ],
+  [
+   "簽證生活",
+   "居留許可",
+   "入境",
+   "<p>到意大利後要申請居留許可；學校國際處提供辦理指引。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "入境後辦",
+     "學校指引"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibo.it/en/teaching/professional-master/information-on-professional-master/information-for-international-students"
+    },
+    "id": "bo-27"
+   }
+  ],
+  [
+   "簽證生活",
+   "學生宿舍",
+   "生活",
+   "<p>學生宿舍主要由 ER.GO 分配，按家庭經濟排名；博洛尼亞房源緊，錄取後盡早找。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "ER.GO",
+     "房源緊"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.biocomp.unibo.it/lsbioinfo/bioinformatics2024/fee.html"
+    },
+    "id": "bo-28"
+   }
+  ],
+  [
+   "簽證生活",
+   "材料認證",
+   "簽證",
+   "<p>學歷學位、成績單要翻譯和認證；中國學生按中國境內意大利使領館要求準備，時間要預留。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "翻譯認證",
+     "預留時間"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.universitaly.it/"
+    },
+    "id": "bo-29"
+   }
+  ]
+ ]
+}
