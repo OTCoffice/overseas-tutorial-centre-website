@@ -1,700 +1,350 @@
 {
+ "name": "加美比較",
+ "sub": "加拿大倒讀幼教・航空維修 vs 美國州立大學・H-1B 抽籤",
+ "audience": "已有學歷、想去加拿大倒讀大專或去美國再讀學士，以留下工作、移民為目標的人士。",
+ "items": [
+  [
+   "路線比較",
+   "加國 PGWP 與美國 OPT／H-1B 對比。"
+  ],
+  [
+   "專業核對",
+   "PGWP 名單、STEM 名單、執照要求。"
+  ],
+  [
+   "選校申請",
+   "大專、州立大學選校與遞交。"
+  ],
+  [
+   "學簽材料",
+   "學習計劃、資金證明整理。"
+  ]
+ ],
+ "materials": "年齡、最高學歷及專業、英語成績、工作經歷、預算、想去的國家及想做的工作。",
+ "english": "CANADA VS US",
+ "line": "Study / Work Permit / Immigration",
+ "related": "/zh/services/us-opt-job-search-support/",
+ "relatedName": "美國 OPT 求職",
+ "intro": "去加拿大倒讀幼教，還是去美國再讀州立大學、畢業抽 H-1B？美國靠抽籤：2026 年起按工資加權，入門薪只有 1 份，還要學士對口的專業職位；航修不在 STEM 名單，只有 12 個月 OPT。加拿大靠專業名單和積分：幼教和飛機維修大專都在 PGWP 名單，2 年課程最長 3 年工簽，之後靠經驗和英語申請 PR。下面逐項列出官方規定。",
  "slug": "canada-us-study-work-compare",
  "path": "/zh/services/canada-us-study-work-compare/",
  "titleZh": "加美比較｜加拿大倒讀幼教、航空維修 vs 美國州立大學抽 H-1B｜海外督導 OTC",
+ "summary": "去加拿大倒讀幼教，還是去美國再讀州立大學抽 H-1B？比較 PGWP 專業名單、幼教註冊與移民、加美航空維修執照、OPT 與 STEM、H-1B 加權抽籤及十萬美元費用。",
  "summaryZh": "去加拿大倒讀幼教，還是去美國再讀州立大學抽 H-1B？比較 PGWP 專業名單、幼教註冊與移民、加美航空維修執照、OPT 與 STEM、H-1B 加權抽籤及十萬美元費用。",
  "shareImageZh": "/assets/social/canada-us-study-work-compare-share-20261203.png",
- "socialImageVersion": "v=20261203-1",
+ "socialImageVersion": "v=20261204-hero",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "socialTitleZh": "加美比較",
- "name": "加美比較",
- "updated": "2026-12-03",
- "programmes": [
-  {
-   "id": "ca-ece-pgwp",
-   "subject": "ca",
-   "region": "加拿大 · 幼教",
-   "badge": "可拿 PGWP",
-   "code": "幼教",
-   "title": "倒讀幼教 PGWP",
-   "chips": [
-    "2 年大專文憑",
-    "CIP 13.1210",
-    "最長 3 年工簽"
-   ],
-   "intro": "已有本科再讀大專叫「倒讀」。幼教（Early Childhood Education）自 2024 年 12 月起列入 PGWP 可申請專業，2026 年名單凍結不增不減。",
-   "facts": [
-    [
-     "學制",
-     "多為 2 年大專文憑"
+ "updated": "2026-12-04",
+ "cards": [
+  [
+   "加拿大",
+   "幼教工簽",
+   "加拿大 · 幼教",
+   "<p>已有本科再讀大專叫「倒讀」。幼教（Early Childhood Education）自 2024 年 12 月起列入 PGWP 可申請專業，2026 年名單凍結不增不減。</p><ul class=\"cd-facts\"><li><b>學制</b> 多為 2 年大專文憑</li><li><b>工簽</b> 2 年課程最長 3 年 PGWP</li><li><b>核對</b> 入學前查學校 PGWP 名單</li></ul>",
+   {
+    "id": "ca-ece-pgwp",
+    "chips": [
+     "2 年大專文憑",
+     "CIP 13.1210",
+     "最長 3 年工簽"
     ],
-    [
-     "工簽",
-     "2 年課程最長 3 年 PGWP"
+    "badge": "可拿 PGWP",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>專業要求</b>：大專、非學位課程畢業生申請 PGWP，課程 CIP 代碼須在可申請名單上；幼教 13.1210 屬教育類可申請專業。</p><p><b>2026 年</b>：IRCC 宣佈 2026 年不新增也不移除可申請專業。</p><p><b>工簽長度</b>：課程 8 個月至不足 2 年，工簽最長同課程長度；2 年或以上最長 3 年。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html\" target=\"_blank\" rel=\"noopener\">IRCC: Field of study requirement</a></li><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html\" target=\"_blank\" rel=\"noopener\">IRCC: About the PGWP</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大",
+   "幼教註冊",
+   "加拿大 · 安省",
+   "<p>在安大略省做幼兒教師，要向安省幼教學院註冊成 RECE；其他省也有各自的幼教證書，選校前先看想留哪個省。</p><ul class=\"cd-facts\"><li><b>安省</b> College of Early Childhood Educators</li><li><b>時間</b> 畢業後申請註冊</li><li><b>職業</b> NOC 42202（TEER 2）</li></ul>",
+   {
+    "id": "ca-ece-register",
+    "chips": [
+     "College of ECE",
+     "畢業後申請",
+     "各省不同"
     ],
-    [
-     "核對",
-     "入學前查學校 PGWP 名單"
-    ]
-   ],
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html",
-   "details": [
-    [
-     "專業要求",
-     "大專、非學位課程畢業生申請 PGWP，課程 CIP 代碼須在可申請名單上；幼教 13.1210 屬教育類可申請專業。"
+    "badge": "須註冊",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.college-ece.ca/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>為甚麼要先看省份</b>：幼教執業資格由各省管，課程最好選目標省份認可的文憑，畢業後才能順利註冊上崗。</p><p><b>職業代碼</b>：幼兒教師及助理對應 NOC 42202，屬 TEER 2，可累積加拿大工作經驗。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.college-ece.ca/\" target=\"_blank\" rel=\"noopener\">College of ECE（安省）</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大",
+   "幼教移民",
+   "加拿大 · 移民",
+   "<p>幼教屬聯邦 Express Entry「教育類」職業，但 2026 年至今未見教育類專場抽選；實際多靠加拿大經驗類（CEC）或省提名。</p><ul class=\"cd-facts\"><li><b>聯邦</b> EE 教育類別（含 NOC 42202）</li><li><b>省份</b> 安省、卑詩有幼教相關抽選</li><li><b>關鍵</b> 工作經驗＋英語分</li></ul>",
+   {
+    "id": "ca-ece-pr",
+    "chips": [
+     "Express Entry",
+     "教育類別",
+     "安省、卑詩"
     ],
-    [
-     "2026 年",
-     "IRCC 宣佈 2026 年不新增也不移除可申請專業。"
+    "badge": "積分＋省提名",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>類別抽選</b>：教育類 2025 年推出並舉行過專場；2026 年類別仍保留，但截至秋季未有教育類專場。</p><p><b>現實路線</b>：多數幼教先拿 PGWP 工作滿一年，再走 CEC 或省提名；英語分數對 CRS 影響很大。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html\" target=\"_blank\" rel=\"noopener\">IRCC: Category-based selection</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大",
+   "加國航修",
+   "加拿大 · 航修",
+   "<p>想讀航空維修，加拿大也有路：飛機維修大專文憑目前在 PGWP 名單內，畢業可抵 18 個月牌照經驗，不用抽籤拿工簽。</p><ul class=\"cd-facts\"><li><b>學校例子</b> Centennial、Algonquin、BCIT 等</li><li><b>工簽</b> 2 年課程最長 3 年 PGWP</li><li><b>牌照</b> AME（Transport Canada）</li></ul>",
+   {
+    "id": "ca-ame",
+    "chips": [
+     "CIP 47.0607",
+     "2 年文憑",
+     "Transport Canada 牌照"
     ],
-    [
-     "工簽長度",
-     "課程 8 個月至不足 2 年，工簽最長同課程長度；2 年或以上最長 3 年。"
-    ]
-   ],
-   "sources": [
-    [
-     "IRCC: Field of study requirement",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html"
+    "badge": "可拿 PGWP",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>PGWP</b>：IRCC 運輸類名單列明 47.0607 飛機機體維修、47.0608 發動機、47.0609 航電均可申請。</p><p><b>學校例子</b>：Centennial 的飛機維修文憑符合 AME 基礎培訓標準，可抵 18 個月經驗；Algonquin、BCIT 均列入 PGWP 可申請課程。</p><p><b>注意</b>：名單 2026 年凍結；之後如有調整，以入學時學校公佈的 PGWP 名單為準。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html\" target=\"_blank\" rel=\"noopener\">IRCC: 運輸類 CIP 名單</a></li><li><a href=\"https://www.centennialcollege.ca/programs-courses/full-time/aircraft-maintenance-aviation-technician\" target=\"_blank\" rel=\"noopener\">Centennial: Aircraft Maintenance</a></li><li><a href=\"https://www.algonquincollege.com/international/programs/pgwp-programs\" target=\"_blank\" rel=\"noopener\">Algonquin: PGWP 課程</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大",
+   "工簽語言",
+   "加拿大 · 工簽",
+   "<p>大專畢業生申請 PGWP 要交語言成績（英語 CLB 5 或以上），成績要在有效期內；讀之前就要把英語分數準備好。</p><ul class=\"cd-facts\"><li><b>要求</b> CLB 5（英語）／NCLC 5（法語）</li><li><b>考試</b> IELTS G、CELPIP、PTE Core</li><li><b>學位生</b> 學士及以上另按規定</li></ul>",
+   {
+    "id": "ca-pgwp-lang",
+    "chips": [
+     "CLB 5",
+     "雅思 G 類",
+     "2 年內成績"
     ],
-    [
-     "IRCC: About the PGWP",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html"
-    ]
-   ]
-  },
-  {
-   "id": "ca-ece-register",
-   "subject": "ca",
-   "region": "加拿大 · 安省",
-   "badge": "須註冊",
-   "code": "幼教註冊",
-   "title": "RECE 執業註冊",
-   "chips": [
-    "College of ECE",
-    "畢業後申請",
-    "各省不同"
-   ],
-   "intro": "在安大略省做幼兒教師，要向安省幼教學院註冊成 RECE；其他省也有各自的幼教證書，選校前先看想留哪個省。",
-   "facts": [
-    [
-     "安省",
-     "College of Early Childhood Educators"
+    "badge": "有語言要求",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>語言</b>：大專、非學位課程畢業生申請 PGWP 須提交認可語言考試成績，達到 CLB／NCLC 指定水平。</p><p><b>時間</b>：成績須在申請時仍有效；建議畢業前一學期考好。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html\" target=\"_blank\" rel=\"noopener\">IRCC: PGWP who can apply</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大",
+   "學簽名額",
+   "加拿大 · 學簽",
+   "<p>加拿大學簽有總量控制，多數大專課程申請學簽要附省級認證信（PAL）；錄取後由學校協助申請，熱門學校名額緊張。</p><ul class=\"cd-facts\"><li><b>步驟</b> 錄取 → PAL → 學簽</li><li><b>資金</b> 須證明學費及生活費</li><li><b>時間</b> 建議提前 9–12 個月</li></ul>",
+   {
+    "id": "ca-permit",
+    "chips": [
+     "學簽總量控制",
+     "大專多需 PAL",
+     "先拿錄取"
     ],
-    [
-     "時間",
-     "畢業後申請註冊"
+    "badge": "名額有限",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>PAL</b>：多數大專、學士課程申請學簽須附省或地區發出的認證信，由錄取學校協助辦理。</p><p><b>建議</b>：倒讀屬「已有學位再讀大專」，學習計劃要寫清楚為甚麼轉讀幼教或航修。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html\" target=\"_blank\" rel=\"noopener\">IRCC: Study permit</a></li></ul>"
+   }
+  ],
+  [
+   "美國",
+   "美國航修",
+   "美國 · 航修",
+   "<p>美國飛機維修要考 FAA A&amp;P 執照：讀 FAA 認可的 Part 147 學校，或累積 18 個月（單項）／30 個月（雙項）實務經驗才可考。</p><ul class=\"cd-facts\"><li><b>途徑</b> Part 147 學校或實務經驗</li><li><b>條件</b> 18 歲、英語讀寫說聽</li><li><b>學校</b> 多為社區學院、技術學院</li></ul>",
+   {
+    "id": "us-ap",
+    "chips": [
+     "Part 147 學校",
+     "18 歲以上",
+     "英語要求"
     ],
-    [
-     "職業",
-     "NOC 42202（TEER 2）"
-    ]
-   ],
-   "url": "https://www.college-ece.ca/",
-   "details": [
-    [
-     "為甚麼要先看省份",
-     "幼教執業資格由各省管，課程最好選目標省份認可的文憑，畢業後才能順利註冊上崗。"
+    "badge": "FAA 執照",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.faa.gov/mechanics/become"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>資格</b>：須年滿 18 歲，能讀寫說聽英語，並完成 FAA 認可課程或有規定時數的實務經驗。</p><p><b>經驗</b>：單一評級至少 18 個月，A&amp;P 雙評級同時累積至少 30 個月。</p><p><b>學校</b>：Part 147 學校畢業證明可用作報考資格。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.faa.gov/mechanics/become\" target=\"_blank\" rel=\"noopener\">FAA: Become an Aviation Mechanic</a></li><li><a href=\"https://faa.gov/mechanics/become/experience\" target=\"_blank\" rel=\"noopener\">FAA: Experience Requirements</a></li></ul>"
+   }
+  ],
+  [
+   "美國",
+   "航修OPT",
+   "美國 · OPT",
+   "<p>飛機維修技術（CIP 47.0607）不在美國 STEM 名單，畢業只有 12 個月 OPT；同是航空方向，航太工程學士才有 STEM 延期。</p><ul class=\"cd-facts\"><li><b>OPT</b> 12 個月</li><li><b>STEM 延期</b> 航修課程一般沒有</li><li><b>替代</b> 航太工程／工程技術學士</li></ul>",
+   {
+    "id": "us-stem",
+    "chips": [
+     "47.0607 非 STEM",
+     "無 24 個月延期",
+     "航太工程屬 STEM"
     ],
-    [
-     "職業代碼",
-     "幼兒教師及助理對應 NOC 42202，屬 TEER 2，可累積加拿大工作經驗。"
-    ]
-   ],
-   "sources": [
-    [
-     "College of ECE（安省）",
-     "https://www.college-ece.ca/"
-    ]
-   ]
-  },
-  {
-   "id": "ca-ece-pr",
-   "subject": "ca",
-   "region": "加拿大 · 移民",
-   "badge": "積分＋省提名",
-   "code": "幼教移民",
-   "title": "EE 教育類與省提名",
-   "chips": [
-    "Express Entry",
-    "教育類別",
-    "安省、卑詩"
-   ],
-   "intro": "幼教屬聯邦 Express Entry「教育類」職業，但 2026 年至今未見教育類專場抽選；實際多靠加拿大經驗類（CEC）或省提名。",
-   "facts": [
-    [
-     "聯邦",
-     "EE 教育類別（含 NOC 42202）"
+    "badge": "非 STEM",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studyinthestates.dhs.gov/eligible-cip-codes-for-the-stem-opt-extension"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>STEM 名單</b>：STEM OPT 延期以 DHS STEM 名單的 CIP 代碼為準；行業協會 ATEC 曾於 2023 年要求把航修代碼加入，至今未列入。</p><p><b>影響</b>：OPT 越短，在美國參加 H-1B 抽籤的次數越少。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://studyinthestates.dhs.gov/eligible-cip-codes-for-the-stem-opt-extension\" target=\"_blank\" rel=\"noopener\">DHS: Eligible CIP Codes for STEM OPT</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students\" target=\"_blank\" rel=\"noopener\">USCIS: OPT</a></li></ul>"
+   }
+  ],
+  [
+   "美國",
+   "加權抽籤",
+   "美國 · H-1B",
+   "<p>2026 年起 H-1B 不再純隨機：按工資級別放入抽籤池，一級（入門薪）1 份、四級 4 份。應屆生多屬一、二級，中籤率偏低。</p><ul class=\"cd-facts\"><li><b>生效</b> 2026 年 2 月 27 日</li><li><b>方式</b> 工資級別越高，份數越多</li><li><b>碩士名額</b> 美國碩士另有 2 萬額外機會</li></ul>",
+   {
+    "id": "us-h1b-weight",
+    "chips": [
+     "FY2027 起",
+     "一級 1 份",
+     "四級 4 份"
     ],
-    [
-     "省份",
-     "安省、卑詩有幼教相關抽選"
+    "badge": "按工資加權",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>規則</b>：DHS 最終規則由 2026 年 2 月 27 日生效，適用 FY2027 起的 H-1B 登記；按 OEWS 工資級別分配 1–4 份。</p><p><b>碩士名額</b>：持美國碩士或以上學位者仍有額外一輪抽選機會。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process\" target=\"_blank\" rel=\"noopener\">USCIS: H-1B Electronic Registration</a></li></ul>"
+   }
+  ],
+  [
+   "美國",
+   "專業職位",
+   "美國 · H-1B",
+   "<p>H-1B 只給「專業職位」，通常要求相關學士學位。飛機機務技師多以執照和經驗為門檻，一般很難用 H-1B 辦；讀美國州立大學要選能對上專業職位的學位。</p><ul class=\"cd-facts\"><li><b>門檻</b> 職位要求相關學士或以上</li><li><b>機務崗</b> 多以 A&amp;P 執照為準</li><li><b>建議</b> 先確認目標職位能否辦 H-1B</li></ul>",
+   {
+    "id": "us-h1b-job",
+    "chips": [
+     "Specialty occupation",
+     "通常需學士",
+     "機務崗難套"
     ],
-    [
-     "關鍵",
-     "工作經驗＋英語分"
-    ]
-   ],
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html",
-   "details": [
-    [
-     "類別抽選",
-     "教育類 2025 年推出並舉行過專場；2026 年類別仍保留，但截至秋季未有教育類專場。"
+    "badge": "重點風險",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>專業職位</b>：H-1B 適用於須運用專門知識、通常須相關學士或以上學歷的職位。</p><p><b>對機務的意思</b>：招聘以 A&amp;P 執照為主的維修技師崗位，未必符合專業職位定義，須由雇主及律師個案評估。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations\" target=\"_blank\" rel=\"noopener\">USCIS: H-1B Specialty Occupations</a></li></ul>"
+   }
+  ],
+  [
+   "美國",
+   "十萬費用",
+   "美國 · H-1B",
+   "<p>2025 年 9 月起新 H-1B 申請可能要加付 10 萬美元；按 USCIS 指引，在美國境內由 F-1 轉 H-1B 一般不用付。政策仍在訴訟中。</p><ul class=\"cd-facts\"><li><b>適用</b> 境外受益人的新申請</li><li><b>不適用</b> 境內轉身份、延期、換雇主</li><li><b>狀態</b> 有法院判決，留意最新公告</li></ul>",
+   {
+    "id": "us-100k",
+    "chips": [
+     "2025 年公告",
+     "境內轉身份豁免",
+     "以 USCIS 為準"
     ],
-    [
-     "現實路線",
-     "多數幼教先拿 PGWP 工作滿一年，再走 CEC 或省提名；英語分數對 CRS 影響很大。"
-    ]
-   ],
-   "sources": [
-    [
-     "IRCC: Category-based selection",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html"
-    ]
-   ]
-  },
-  {
-   "id": "ca-ame",
-   "subject": "ca",
-   "region": "加拿大 · 航修",
-   "badge": "可拿 PGWP",
-   "code": "加國航修",
-   "title": "飛機維修大專（AME）",
-   "chips": [
-    "CIP 47.0607",
-    "2 年文憑",
-    "Transport Canada 牌照"
-   ],
-   "intro": "想讀航空維修，加拿大也有路：飛機維修大專文憑目前在 PGWP 名單內，畢業可抵 18 個月牌照經驗，不用抽籤拿工簽。",
-   "facts": [
-    [
-     "學校例子",
-     "Centennial、Algonquin、BCIT 等"
+    "badge": "有訴訟",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>指引</b>：USCIS 2025 年 10 月指引：費用針對境外受益人的新申請；境內獲批轉身份、延期或修改的申請不適用。</p><p><b>變動</b>：此費用已被法院挑戰，2026 年有判決；申請前以 USCIS 最新公告為準。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.uscis.gov/\" target=\"_blank\" rel=\"noopener\">USCIS 官網</a></li></ul>"
+   }
+  ],
+  [
+   "美國",
+   "州大學位",
+   "美國 · 州立大學",
+   "<p>去美國再讀州立大學，學分轉換後通常仍要 2–4 年；想提高留美機會，專業最好選 STEM（多 24 個月 OPT、多幾次抽籤）。</p><ul class=\"cd-facts\"><li><b>時間</b> 按轉學分 2–4 年</li><li><b>重點</b> STEM 學位多 2 年工簽</li><li><b>花費</b> 州立大學國際生學費較高</li></ul>",
+   {
+    "id": "us-state",
+    "chips": [
+     "2–4 年",
+     "學費較高",
+     "選 STEM 專業"
     ],
-    [
-     "工簽",
-     "2 年課程最長 3 年 PGWP"
+    "badge": "時間長",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studyinthestates.dhs.gov/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>為甚麼看 STEM</b>：STEM 學位可在 12 個月 OPT 之外再申請 24 個月延期，等於有更多年參加 H-1B 抽籤。</p><p><b>社區學院</b>：預算有限可先讀社區學院再轉州立大學。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://studyinthestates.dhs.gov/\" target=\"_blank\" rel=\"noopener\">Study in the States (DHS)</a></li></ul>"
+   }
+  ],
+  [
+   "怎麼選",
+   "抽籤積分",
+   "比較 · 留下來",
+   "<p>美國畢業後要雇主擔保再抽 H-1B，抽不中就要走；加拿大合資格課程畢業直接拿開放工簽，之後按經驗、英語、省提名累積移民分數。</p><ul class=\"cd-facts\"><li><b>美國</b> OPT → 抽 H-1B → 綠卡排期</li><li><b>加拿大</b> PGWP → 工作經驗 → PR</li><li><b>可控性</b> 加拿大較可規劃</li></ul>",
+   {
+    "id": "cmp-luck",
+    "chips": [
+     "H-1B 每年抽",
+     "PGWP 直接拿",
+     "PR 看分數"
     ],
-    [
-     "牌照",
-     "AME（Transport Canada）"
-    ]
-   ],
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html",
-   "details": [
-    [
-     "PGWP",
-     "IRCC 運輸類名單列明 47.0607 飛機機體維修、47.0608 發動機、47.0609 航電均可申請。"
+    "badge": "關鍵分別",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>比較</b>：兩條路都沒有保證：美國主要風險在抽籤和雇主擔保；加拿大主要風險在專業名單、學簽名額和 PR 分數。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html\" target=\"_blank\" rel=\"noopener\">IRCC: About the PGWP</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations\" target=\"_blank\" rel=\"noopener\">USCIS: H-1B</a></li></ul>"
+   }
+  ],
+  [
+   "怎麼選",
+   "興趣優先",
+   "比較 · 興趣",
+   "<p>如果真正想讀的是航空維修，不一定要在「加國幼教」和「美國抽籤」之間二選一：加拿大航修大專同樣可拿 PGWP，興趣和身份可以兼顧。</p><ul class=\"cd-facts\"><li><b>適合</b> 動手能力強、喜歡機械</li><li><b>比較</b> 幼教 vs 航修：看興趣和省份需求</li><li><b>下一步</b> 列 3–5 間學校比學費和 PGWP</li></ul>",
+   {
+    "id": "cmp-interest",
+    "chips": [
+     "興趣對口",
+     "可拿 PGWP",
+     "不用抽籤"
     ],
-    [
-     "學校例子",
-     "Centennial 的飛機維修文憑符合 AME 基礎培訓標準，可抵 18 個月經驗；Algonquin、BCIT 均列入 PGWP 可申請課程。"
-    ],
-    [
-     "注意",
-     "名單 2026 年凍結；之後如有調整，以入學時學校公佈的 PGWP 名單為準。"
-    ]
-   ],
-   "sources": [
-    [
-     "IRCC: 運輸類 CIP 名單",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html"
-    ],
-    [
-     "Centennial: Aircraft Maintenance",
-     "https://www.centennialcollege.ca/programs-courses/full-time/aircraft-maintenance-aviation-technician"
-    ],
-    [
-     "Algonquin: PGWP 課程",
-     "https://www.algonquincollege.com/international/programs/pgwp-programs"
-    ]
-   ]
-  },
-  {
-   "id": "ca-pgwp-lang",
-   "subject": "ca",
-   "region": "加拿大 · 工簽",
-   "badge": "有語言要求",
-   "code": "工簽語言",
-   "title": "大專 PGWP 英語門檻",
-   "chips": [
-    "CLB 5",
-    "雅思 G 類",
-    "2 年內成績"
-   ],
-   "intro": "大專畢業生申請 PGWP 要交語言成績（英語 CLB 5 或以上），成績要在有效期內；讀之前就要把英語分數準備好。",
-   "facts": [
-    [
-     "要求",
-     "CLB 5（英語）／NCLC 5（法語）"
-    ],
-    [
-     "考試",
-     "IELTS G、CELPIP、PTE Core"
-    ],
-    [
-     "學位生",
-     "學士及以上另按規定"
-    ]
-   ],
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
-   "details": [
-    [
-     "語言",
-     "大專、非學位課程畢業生申請 PGWP 須提交認可語言考試成績，達到 CLB／NCLC 指定水平。"
-    ],
-    [
-     "時間",
-     "成績須在申請時仍有效；建議畢業前一學期考好。"
-    ]
-   ],
-   "sources": [
-    [
-     "IRCC: PGWP who can apply",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
-    ]
-   ]
-  },
-  {
-   "id": "ca-permit",
-   "subject": "ca",
-   "region": "加拿大 · 學簽",
-   "badge": "名額有限",
-   "code": "學簽名額",
-   "title": "省級認證信 PAL",
-   "chips": [
-    "學簽總量控制",
-    "大專多需 PAL",
-    "先拿錄取"
-   ],
-   "intro": "加拿大學簽有總量控制，多數大專課程申請學簽要附省級認證信（PAL）；錄取後由學校協助申請，熱門學校名額緊張。",
-   "facts": [
-    [
-     "步驟",
-     "錄取 → PAL → 學簽"
-    ],
-    [
-     "資金",
-     "須證明學費及生活費"
-    ],
-    [
-     "時間",
-     "建議提前 9–12 個月"
-    ]
-   ],
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html",
-   "details": [
-    [
-     "PAL",
-     "多數大專、學士課程申請學簽須附省或地區發出的認證信，由錄取學校協助辦理。"
-    ],
-    [
-     "建議",
-     "倒讀屬「已有學位再讀大專」，學習計劃要寫清楚為甚麼轉讀幼教或航修。"
-    ]
-   ],
-   "sources": [
-    [
-     "IRCC: Study permit",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html"
-    ]
-   ]
-  },
-  {
-   "id": "us-ap",
-   "subject": "us",
-   "region": "美國 · 航修",
-   "badge": "FAA 執照",
-   "code": "美國航修",
-   "title": "A&P 機務執照",
-   "chips": [
-    "Part 147 學校",
-    "18 歲以上",
-    "英語要求"
-   ],
-   "intro": "美國飛機維修要考 FAA A&P 執照：讀 FAA 認可的 Part 147 學校，或累積 18 個月（單項）／30 個月（雙項）實務經驗才可考。",
-   "facts": [
-    [
-     "途徑",
-     "Part 147 學校或實務經驗"
-    ],
-    [
-     "條件",
-     "18 歲、英語讀寫說聽"
-    ],
-    [
-     "學校",
-     "多為社區學院、技術學院"
-    ]
-   ],
-   "url": "https://www.faa.gov/mechanics/become",
-   "details": [
-    [
-     "資格",
-     "須年滿 18 歲，能讀寫說聽英語，並完成 FAA 認可課程或有規定時數的實務經驗。"
-    ],
-    [
-     "經驗",
-     "單一評級至少 18 個月，A&P 雙評級同時累積至少 30 個月。"
-    ],
-    [
-     "學校",
-     "Part 147 學校畢業證明可用作報考資格。"
-    ]
-   ],
-   "sources": [
-    [
-     "FAA: Become an Aviation Mechanic",
-     "https://www.faa.gov/mechanics/become"
-    ],
-    [
-     "FAA: Experience Requirements",
-     "https://faa.gov/mechanics/become/experience"
-    ]
-   ]
-  },
-  {
-   "id": "us-stem",
-   "subject": "us",
-   "region": "美國 · OPT",
-   "badge": "非 STEM",
-   "code": "航修OPT",
-   "title": "航修只有 12 個月 OPT",
-   "chips": [
-    "47.0607 非 STEM",
-    "無 24 個月延期",
-    "航太工程屬 STEM"
-   ],
-   "intro": "飛機維修技術（CIP 47.0607）不在美國 STEM 名單，畢業只有 12 個月 OPT；同是航空方向，航太工程學士才有 STEM 延期。",
-   "facts": [
-    [
-     "OPT",
-     "12 個月"
-    ],
-    [
-     "STEM 延期",
-     "航修課程一般沒有"
-    ],
-    [
-     "替代",
-     "航太工程／工程技術學士"
-    ]
-   ],
-   "url": "https://studyinthestates.dhs.gov/eligible-cip-codes-for-the-stem-opt-extension",
-   "details": [
-    [
-     "STEM 名單",
-     "STEM OPT 延期以 DHS STEM 名單的 CIP 代碼為準；行業協會 ATEC 曾於 2023 年要求把航修代碼加入，至今未列入。"
-    ],
-    [
-     "影響",
-     "OPT 越短，在美國參加 H-1B 抽籤的次數越少。"
-    ]
-   ],
-   "sources": [
-    [
-     "DHS: Eligible CIP Codes for STEM OPT",
-     "https://studyinthestates.dhs.gov/eligible-cip-codes-for-the-stem-opt-extension"
-    ],
-    [
-     "USCIS: OPT",
-     "https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students"
-    ]
-   ]
-  },
-  {
-   "id": "us-h1b-weight",
-   "subject": "us",
-   "region": "美國 · H-1B",
-   "badge": "按工資加權",
-   "code": "新抽籤",
-   "title": "H-1B 加權抽籤",
-   "chips": [
-    "FY2027 起",
-    "一級 1 份",
-    "四級 4 份"
-   ],
-   "intro": "2026 年起 H-1B 不再純隨機：按工資級別放入抽籤池，一級（入門薪）1 份、四級 4 份。應屆生多屬一、二級，中籤率偏低。",
-   "facts": [
-    [
-     "生效",
-     "2026 年 2 月 27 日"
-    ],
-    [
-     "方式",
-     "工資級別越高，份數越多"
-    ],
-    [
-     "碩士名額",
-     "美國碩士另有 2 萬額外機會"
-    ]
-   ],
-   "url": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process",
-   "details": [
-    [
-     "規則",
-     "DHS 最終規則由 2026 年 2 月 27 日生效，適用 FY2027 起的 H-1B 登記；按 OEWS 工資級別分配 1–4 份。"
-    ],
-    [
-     "碩士名額",
-     "持美國碩士或以上學位者仍有額外一輪抽選機會。"
-    ]
-   ],
-   "sources": [
-    [
-     "USCIS: H-1B Electronic Registration",
-     "https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-electronic-registration-process"
-    ]
-   ]
-  },
-  {
-   "id": "us-h1b-job",
-   "subject": "us",
-   "region": "美國 · H-1B",
-   "badge": "重點風險",
-   "code": "專業職位",
-   "title": "H-1B 要學士對口職位",
-   "chips": [
-    "Specialty occupation",
-    "通常需學士",
-    "機務崗難套"
-   ],
-   "intro": "H-1B 只給「專業職位」，通常要求相關學士學位。飛機機務技師多以執照和經驗為門檻，一般很難用 H-1B 辦；讀美國州立大學要選能對上專業職位的學位。",
-   "facts": [
-    [
-     "門檻",
-     "職位要求相關學士或以上"
-    ],
-    [
-     "機務崗",
-     "多以 A&P 執照為準"
-    ],
-    [
-     "建議",
-     "先確認目標職位能否辦 H-1B"
-    ]
-   ],
-   "url": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations",
-   "details": [
-    [
-     "專業職位",
-     "H-1B 適用於須運用專門知識、通常須相關學士或以上學歷的職位。"
-    ],
-    [
-     "對機務的意思",
-     "招聘以 A&P 執照為主的維修技師崗位，未必符合專業職位定義，須由雇主及律師個案評估。"
-    ]
-   ],
-   "sources": [
-    [
-     "USCIS: H-1B Specialty Occupations",
-     "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
-    ]
-   ]
-  },
-  {
-   "id": "us-100k",
-   "subject": "us",
-   "region": "美國 · H-1B",
-   "badge": "有訴訟",
-   "code": "十萬費用",
-   "title": "H-1B 十萬美元費用",
-   "chips": [
-    "2025 年公告",
-    "境內轉身份豁免",
-    "以 USCIS 為準"
-   ],
-   "intro": "2025 年 9 月起新 H-1B 申請可能要加付 10 萬美元；按 USCIS 指引，在美國境內由 F-1 轉 H-1B 一般不用付。政策仍在訴訟中。",
-   "facts": [
-    [
-     "適用",
-     "境外受益人的新申請"
-    ],
-    [
-     "不適用",
-     "境內轉身份、延期、換雇主"
-    ],
-    [
-     "狀態",
-     "有法院判決，留意最新公告"
-    ]
-   ],
-   "url": "https://www.uscis.gov/",
-   "details": [
-    [
-     "指引",
-     "USCIS 2025 年 10 月指引：費用針對境外受益人的新申請；境內獲批轉身份、延期或修改的申請不適用。"
-    ],
-    [
-     "變動",
-     "此費用已被法院挑戰，2026 年有判決；申請前以 USCIS 最新公告為準。"
-    ]
-   ],
-   "sources": [
-    [
-     "USCIS 官網",
-     "https://www.uscis.gov/"
-    ]
-   ]
-  },
-  {
-   "id": "us-state",
-   "subject": "us",
-   "region": "美國 · 州立大學",
-   "badge": "時間長",
-   "code": "州大學位",
-   "title": "再讀一個學士",
-   "chips": [
-    "2–4 年",
-    "學費較高",
-    "選 STEM 專業"
-   ],
-   "intro": "去美國再讀州立大學，學分轉換後通常仍要 2–4 年；想提高留美機會，專業最好選 STEM（多 24 個月 OPT、多幾次抽籤）。",
-   "facts": [
-    [
-     "時間",
-     "按轉學分 2–4 年"
-    ],
-    [
-     "重點",
-     "STEM 學位多 2 年工簽"
-    ],
-    [
-     "花費",
-     "州立大學國際生學費較高"
-    ]
-   ],
-   "url": "https://studyinthestates.dhs.gov/",
-   "details": [
-    [
-     "為甚麼看 STEM",
-     "STEM 學位可在 12 個月 OPT 之外再申請 24 個月延期，等於有更多年參加 H-1B 抽籤。"
-    ],
-    [
-     "社區學院",
-     "預算有限可先讀社區學院再轉州立大學。"
-    ]
-   ],
-   "sources": [
-    [
-     "Study in the States (DHS)",
-     "https://studyinthestates.dhs.gov/"
-    ]
-   ]
-  },
-  {
-   "id": "cmp-luck",
-   "subject": "cmp",
-   "region": "比較 · 留下來",
-   "badge": "關鍵分別",
-   "code": "抽籤積分",
-   "title": "美國靠抽籤，加拿大靠積分",
-   "chips": [
-    "H-1B 每年抽",
-    "PGWP 直接拿",
-    "PR 看分數"
-   ],
-   "intro": "美國畢業後要雇主擔保再抽 H-1B，抽不中就要走；加拿大合資格課程畢業直接拿開放工簽，之後按經驗、英語、省提名累積移民分數。",
-   "facts": [
-    [
-     "美國",
-     "OPT → 抽 H-1B → 綠卡排期"
-    ],
-    [
-     "加拿大",
-     "PGWP → 工作經驗 → PR"
-    ],
-    [
-     "可控性",
-     "加拿大較可規劃"
-    ]
-   ],
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html",
-   "details": [
-    [
-     "比較",
-     "兩條路都沒有保證：美國主要風險在抽籤和雇主擔保；加拿大主要風險在專業名單、學簽名額和 PR 分數。"
-    ]
-   ],
-   "sources": [
-    [
-     "IRCC: About the PGWP",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/about.html"
-    ],
-    [
-     "USCIS: H-1B",
-     "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
-    ]
-   ]
-  },
-  {
-   "id": "cmp-interest",
-   "subject": "cmp",
-   "region": "比較 · 興趣",
-   "badge": "第三選項",
-   "code": "想讀航修",
-   "title": "想讀航修就看加國 AME",
-   "chips": [
-    "興趣對口",
-    "可拿 PGWP",
-    "不用抽籤"
-   ],
-   "intro": "如果真正想讀的是航空維修，不一定要在「加國幼教」和「美國抽籤」之間二選一：加拿大航修大專同樣可拿 PGWP，興趣和身份可以兼顧。",
-   "facts": [
-    [
-     "適合",
-     "動手能力強、喜歡機械"
-    ],
-    [
-     "比較",
-     "幼教 vs 航修：看興趣和省份需求"
-    ],
-    [
-     "下一步",
-     "列 3–5 間學校比學費和 PGWP"
-    ]
-   ],
-   "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html",
-   "details": [
-    [
-     "建議",
-     "先確定自己願不願意長期做幼教或機務，再比較學費、城市、牌照和移民省份，不要只為移民選冷門專業。"
-    ]
-   ],
-   "sources": [
-    [
-     "IRCC: 運輸類 CIP 名單",
-     "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html"
-    ]
-   ]
-  }
- ],
- "guide": [
-  {
-   "id": "basics",
-   "tab": "plan",
-   "title": "先看三件事",
-   "desc": "<ol><li><b>最終想留哪國、做甚麼工作</b>：幼教、機務、工程師的身份路線完全不同。</li><li><b>英語分數</b>：加拿大 PGWP 及 PR、美國 FAA 執照都看英語。</li><li><b>預算與時間</b>：加國大專約 2 年；美國學士按轉學分 2–4 年。</li></ol>"
-  },
-  {
-   "id": "materials",
-   "tab": "apply",
-   "title": "要準備的材料",
-   "desc": "<p>學歷學位證書及成績單、英語成績、資金證明、學習計劃（倒讀要講清楚轉讀原因）、工作經驗證明（如有）。</p>"
-  },
-  {
-   "id": "service",
-   "tab": "service",
-   "title": "服務與費用",
-   "desc": "<p>初步評估免費：看背景、目標和預算，比較加拿大與美國路線並給選校清單。學校申請按國家及學校數量逐一報價；文書、學簽材料可另行報價。</p><p>院校申請費、語言考試、學歷認證、簽證、機票住宿等第三方費用由學生自付。OTC 不保證錄取、工簽或移民結果。</p>"
-  },
-  {
-   "id": "steps",
-   "tab": "service",
-   "title": "申請流程",
-   "desc": "<ol><li>發年齡、學歷、專業、英語成績、預算及想去的國家。</li><li>免費評估，比較兩國路線及專業。</li><li>書面報價及確認範圍。</li><li>選校、文書、遞交申請，跟進錄取及學簽。</li></ol>"
-  }
+    "badge": "第三選項",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>建議</b>：先確定自己願不願意長期做幼教或機務，再比較學費、城市、牌照和移民省份，不要只為移民選冷門專業。</p><p class=\"cd-source\">核對：2026-12-03。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study/transport.html\" target=\"_blank\" rel=\"noopener\">IRCC: 運輸類 CIP 名單</a></li></ul>"
+   }
+  ],
+  [
+   "怎麼選",
+   "先看三點",
+   "起步",
+   "<ol><li>最終想留哪國、做甚麼工作。</li><li>英語分數：PGWP、PR、FAA 執照都看英語。</li><li>預算與時間：加國大專約 2 年；美國學士 2–4 年。</li></ol>",
+   {}
+  ],
+  [
+   "申請材料",
+   "材料清單",
+   "準備",
+   "<p>學歷學位證書及成績單、英語成績、資金證明、學習計劃（倒讀要講清楚轉讀原因）、工作經驗證明（如有）。</p>",
+   {}
+  ],
+  [
+   "委託費用",
+   "服務費用",
+   "費用",
+   "<p>初步評估免費：看背景、目標和預算，比較加拿大與美國路線並給選校清單。學校申請按國家及學校數量逐一報價；文書、學簽材料可另行報價。院校申請費、語言考試、學歷認證、簽證、機票住宿等第三方費用由學生自付。OTC 不保證錄取、工簽或移民結果。</p>",
+   {}
+  ],
+  [
+   "委託費用",
+   "申請流程",
+   "流程",
+   "<ol><li>發年齡、學歷、專業、英語成績、預算及想去的國家。</li><li>免費評估，比較兩國路線及專業。</li><li>書面報價及確認範圍。</li><li>選校、文書、遞交申請，跟進錄取及學簽。</li></ol>",
+   {}
+  ]
  ]
 }

@@ -15,4 +15,8 @@ if(!d.includes('href="'+a.path+'"')){
 }
 d=d.replace(new RegExp('(<a\\b[^>]*href="'+a.path+'"[^>]*>)[\\s\\S]*?(</a>)','g'),(_,p,q)=>p+a.name+q);
 fs.writeFileSync(dir,d);
+
+// 標準服務頁：重建後補回 native header 及 hero 重點數字四格
+{const n=require('../content/service-native-headers.json')[a.path],norm=require('../content/service-native-header.cjs');const f=path.join(root,n.file);fs.writeFileSync(f,norm(fs.readFileSync(f,'utf8'),a.path).replace(/[ \t]+$/gm,''));}
+execFileSync(process.execPath,['scripts/apply-hero-facts.cjs','hong-kong-maritime-logistics-masters'],{cwd:root,stdio:'inherit'});
 console.log('Updated Chinese search and hk maritime masters directory.');

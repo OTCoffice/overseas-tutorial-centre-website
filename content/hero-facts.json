@@ -1872,5 +1872,57 @@
    "value": "4 要點",
    "note": "模考、試堂、班型、時間"
   }
+ ],
+ "/zh/services/hong-kong-maritime-logistics-masters": [
+  {
+   "tab": "航運物流",
+   "label": "航運獎學",
+   "value": "學費全免",
+   "note": "理大全日制班，畢業留港 36 個月"
+  },
+  {
+   "tab": "航運物流",
+   "label": "理大截止",
+   "value": "2月25日",
+   "note": "2027 入學主輪"
+  },
+  {
+   "tab": "供應鏈",
+   "label": "供應鏈碩",
+   "value": "6 個",
+   "note": "理大、城大、科大、港大"
+  },
+  {
+   "tab": "海商法",
+   "label": "海商法",
+   "value": "須法學",
+   "note": "城大、港大 LLM 一般要法律學位"
+  }
+ ],
+ "/zh/services/canada-us-study-work-compare": [
+  {
+   "tab": "加拿大",
+   "label": "幼教工簽",
+   "value": "最長 3 年",
+   "note": "2 年大專文憑 PGWP"
+  },
+  {
+   "tab": "美國",
+   "label": "H-1B",
+   "value": "加權抽籤",
+   "note": "入門薪 1 份、四級 4 份"
+  },
+  {
+   "tab": "美國",
+   "label": "航修 OPT",
+   "value": "12 個月",
+   "note": "非 STEM，無延期"
+  },
+  {
+   "tab": "加拿大",
+   "label": "加國航修",
+   "value": "可拿 PGWP",
+   "note": "CIP 47.0607 在名單內"
+  }
  ]
 }
