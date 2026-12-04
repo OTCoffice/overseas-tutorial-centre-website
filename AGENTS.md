@@ -141,6 +141,10 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 **自訂 hero 的頁**（地球儀、職涯頁等放不進按鈕的）：在 `site-header` 後加 `.otc-backbar`「← 返回上頁｜上一層：上級頁名」。頁尾工具條的 `page-parent-link` 統一為帶「←」的外框按鈕。
 **樣式**：集中在 `/assets/otc-page-hero.css`（各頁 `<link id="otc-page-hero-css">`，改後更新 `?v=`），一律 `html:root body:is(body,#otc-compact-layout)` 前綴＋`!important`。新建頁若已有自訂 hero，class 須含 `hero`，腳本才不會重複加。
 
+## 說明性內容不做卡片（2026-12-04 使用者確認）
+
+卡片只用於並列的具體項目（院校、網站、規則、題型等），而且同一頁卡片必須整齊等高：正文統一截成 4 行（`-webkit-line-clamp:4`＋固定高度），完整內容放「詳情」。服務說明（適用情況、流程、所需資料、交付、報價、協議）字數不一，不做卡片，改用整齊版塊：並列原因用等寬小格、流程用編號步驟格、清單用左右兩欄、報價用等寬價格欄；協議摘要、服務邊界、官方資料收進頁底 `<details>`，原錨點保留。分組時盡量讓每組卡數是 3 的倍數（桌面三欄不留單張孤卡）；零星一張的項目改成組下一行提示。範例：`/zh/services/credential-evaluation-document-coordination/`。
+
 ## 卡片目錄分區小標題（2026-12-04 使用者確認）
 
 卡片多的目錄頁必須有分類邏輯：頁籤按大類（如大洲），卡片區內再按次區域或子類加分區小標題＋分隔線（如北美／西歐／中歐／大洋洲／東亞），每區標題 14px 粗體、後接 12px 灰色說明、右側項數，標題下一條 36px 長 1px 金色細短線（不用通欄粗線，要細緻），篩選後無卡片的分區自動隱藏；hero 右側色塊與分區一一對應。用法：`directory.groups`（`id`、`label` ≤4 字、`desc` 描述）＋每張卡 `group`；`content/card-directory.cjs` 自動輸出 `.cd-sec`。範例：`content/immigration-info.json`（`node scripts/render-immigration-info.cjs`）。

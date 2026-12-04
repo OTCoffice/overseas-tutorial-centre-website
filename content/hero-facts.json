@@ -2027,5 +2027,43 @@
    "note": "先報價，後上課",
    "href": "#sec-otc"
   }
+ ],
+ "/zh/services/credential-evaluation-document-coordination": [
+  {
+   "value": "退件原因",
+   "count": "5 類",
+   "note": "渠道、權限、文件狀態等",
+   "href": "#sec-reasons"
+  },
+  {
+   "value": "處理流程",
+   "count": "8 步",
+   "note": "診斷、三方協調與交付",
+   "href": "#sec-steps"
+  },
+  {
+   "value": "服務報價",
+   "count": "3 檔",
+   "note": "免費確認到完整協調",
+   "href": "#sec-fee"
+  },
+  {
+   "value": "申請辦理",
+   "count": "6 項",
+   "note": "申請、材料、復核與造假",
+   "href": "#sec-cscse"
+  },
+  {
+   "value": "在港學習",
+   "count": "3 項",
+   "note": "在港時長、通勤與課表",
+   "href": "#sec-study"
+  },
+  {
+   "value": "院校風險",
+   "count": "3 項",
+   "note": "院校名單、課程與網課",
+   "href": "#sec-school"
+  }
  ]
 }

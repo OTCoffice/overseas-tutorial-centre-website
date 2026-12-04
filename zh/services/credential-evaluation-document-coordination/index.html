@@ -37,6 +37,74 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 .cd .cd-btns:empty{display:none}
+</style><style id="ce-directory">
+.cd .cd-sec-wrap{margin:0 0 22px;scroll-margin-top:90px}
+.cd .cd-sec{display:flex;align-items:baseline;gap:8px;margin:0 0 12px;padding-bottom:6px;position:relative}
+.cd .cd-sec b{font-size:14px;color:#1b263d}.cd .cd-sec span{font-size:12px;color:#6b6b6b}.cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px;color:#6b6b6b;white-space:nowrap}
+.cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+.cd .ce-tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.cd .ce-tile,.cd .ce-tier{border:1px solid #e4dcc8;border-radius:6px;background:#fff;padding:10px 12px}
+.cd .ce-tile b{display:block;font-size:13px;color:#1b263d;margin-bottom:4px}
+.cd .ce-tile p{margin:0;font-size:12px;line-height:1.65;color:#4a4a4a}
+.cd .ce-foot{margin:8px 0 0;font-size:12px;line-height:1.7;color:#6b6b6b}
+.cd .ce-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:none}
+.cd .ce-steps li{display:flex;gap:8px;align-items:flex-start;border:1px solid #e4dcc8;border-radius:6px;background:#fff;padding:9px 10px;font-size:12px;line-height:1.6;color:#3d3d3d}
+.cd .ce-steps li span{flex:0 0 18px;height:18px;border-radius:50%;background:#1b263d;color:#f9f6ee;font-size:11px;line-height:18px;text-align:center;margin-top:1px}
+.cd .ce-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.cd .ce-cols>div{border:1px solid #e4dcc8;border-radius:6px;background:#fff;padding:10px 14px}
+.cd .ce-cols h3,.cd .ce-fold h3{font-size:13px;margin:0 0 6px;color:#1b263d}
+.cd .ce-cols ol,.cd .ce-cols ul{margin:0;padding-left:18px;font-size:12px;line-height:1.75;color:#3d3d3d}
+.cd .ce-tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cd .ce-tier b{display:block;font-size:13px;color:#1b263d}
+.cd .ce-tier strong{display:block;font-family:"Noto Serif TC",serif;font-size:18px;color:#74333a;margin:2px 0 4px}
+.cd .ce-tier p{margin:0;font-size:12px;line-height:1.65;color:#4a4a4a}
+.cd .cd-sec-wrap .cd-grid{align-items:stretch}
+.cd .cd-sec-wrap .cd-card .cd-desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;flex:0 0 auto;font-size:13px;line-height:1.7;height:calc(13px*1.7*4)}
+.cd .cd-sec-wrap .cd-card .cd-desc p{margin:0}
+.cd .cd-sec-wrap .cd-card .cd-btns{margin-top:auto}
+.cd .ce-fold{border:1px solid #e4dcc8;border-radius:6px;background:#fff;padding:0 14px;margin-top:6px}
+.cd .ce-fold summary{cursor:pointer;padding:10px 0;font-size:13px;font-weight:700;color:#1b263d}
+.cd .ce-fold>div{border-top:1px solid #efe8d6;padding:10px 0;font-size:12px;line-height:1.75;color:#3d3d3d;scroll-margin-top:90px}
+.cd .ce-fold>div p{margin:0 0 6px}
+@media(max-width:900px){.cd .ce-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.cd .ce-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cd .ce-tiles,.cd .ce-steps,.cd .ce-cols,.cd .ce-tiers{grid-template-columns:1fr}.cd .cd-sec span{display:none}.cd .cd-search{width:220px!important;max-width:100%;margin-left:0}}
+</style>
+<style id="hero-facts-css">
+html:root body:is(body,#otc-compact-layout) #hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-content:stretch}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:6px!important;padding:14px 16px!important;min-height:0!important;text-decoration:none!important;color:#f9f6ee!important;transition:background .2s}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact) .hf-more{display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a::before{content:none!important;display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-label{font-size:11px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:.08em;color:rgba(249,246,238,.78)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-family:inherit;font-size:12px!important;line-height:1.4!important;font-weight:700!important;color:#fff!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value .hf-count{font-size:inherit!important;font-weight:400!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-note{font-size:11px!important;line-height:1.45!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points{display:block!important;margin:0!important;padding:0!important;list-style:none!important;font-size:12px!important;line-height:1.55!important;color:rgba(249,246,238,.9)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li{margin:0!important;padding:0 0 0 10px!important;position:relative;list-style:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li::before{content:"";position:absolute;left:0;top:.65em;width:4px;height:4px;border-radius:50%;background:#e8b84b}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-points{color:#3d4640!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-more{font-size:12px!important;line-height:1.4!important;color:#e8b84b!important;font-weight:700!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a:hover .hf-more,html:root body:is(body,#otc-compact-layout) #hero-facts>a:focus-visible .hf-more{text-decoration:underline}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(4,minmax(0,1fr))!important;margin:12px 0 4px}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a{color:#29332e!important;border-left:4px solid #d7ad55;background:rgba(215,173,85,.14);border-radius:4px;padding:10px 12px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(2){border-left-color:#5b9a88;background:rgba(91,154,136,.14)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(3){border-left-color:#d85c3b;background:rgba(216,92,59,.12)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(4){border-left-color:#7e8faf;background:rgba(126,143,175,.16)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-label{color:#5d665f!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{color:#1b263d!important;font-size:16px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-note{color:#58615a!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-more{color:#74333a!important;font-size:11px!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{font-size:14px!important}}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-size:12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts>a{padding:10px 12px!important}}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite) .hf-value{font-size:11px!important;font-weight:600!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a{border-left:0!important;position:relative!important;padding-left:14px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a::before{content:""!important;display:block!important;position:absolute!important;left:0!important;top:12px!important;width:2px!important;height:11px!important;background:#ae9340!important;border-radius:1px}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+2)::before{background:#5b9a88!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
 </style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
 </head>
 <body>
@@ -80,7 +148,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
     </div>
 
 
-<section class="page-hero services-hero" data-share-image="/assets/social/credential-evaluation-document-coordination-share-20261124.png?v=20261124-us-style" data-share-width="1200" data-share-height="600" aria-label="學歷認證與補件協調"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">CREDENTIAL EVALUATION · DOCUMENT DESK</div><h1>學歷認證</h1><h2>WES 文件驗證 · 院校重送 · 截止日應急</h2><p class="hero-sub">文件被拒，不一定代表學歷被否定。先找出是文件內容、寄送方式、寄件權限還是驗證渠道出現問題，再按書面要求處理。</p></div><aside class="service-hero-panel"><a href="#diagnosis"><strong>拒件診斷</strong><span>通知、要求與時間線</span></a><a href="#process"><strong>三線協調</strong><span>評估機構、原校、收件院校</span></a><a href="#pricing"><strong>公開報價</strong><span>診斷與完整協調</span></a><a href="#agreement"><strong>委託協議</strong><span>權限、責任與資料邊界</span></a></aside></div></div></section>
+<section class="page-hero services-hero" data-share-image="/assets/social/credential-evaluation-document-coordination-share-20261124.png?v=20261124-us-style" data-share-width="1200" data-share-height="600" aria-label="學歷認證與補件協調"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">CREDENTIAL EVALUATION · DOCUMENT DESK</div><h1>學歷認證</h1><h2>WES 文件驗證 · 院校重送 · 截止日應急</h2><p class="hero-sub">文件被拒，不一定代表學歷被否定。先找出是文件內容、寄送方式、寄件權限還是驗證渠道出現問題，再按書面要求處理。</p></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"><a href="#sec-reasons"><strong class="hf-value">退件原因<span class="hf-count">（5 類）</span></strong><span class="hf-note">渠道、權限、文件狀態等</span><span class="hf-more">查看 →</span></a><a href="#sec-steps"><strong class="hf-value">處理流程<span class="hf-count">（8 步）</span></strong><span class="hf-note">診斷、三方協調與交付</span><span class="hf-more">查看 →</span></a><a href="#sec-fee"><strong class="hf-value">服務報價<span class="hf-count">（3 檔）</span></strong><span class="hf-note">免費確認到完整協調</span><span class="hf-more">查看 →</span></a><a href="#sec-cscse"><strong class="hf-value">申請辦理<span class="hf-count">（6 項）</span></strong><span class="hf-note">申請、材料、復核與造假</span><span class="hf-more">查看 →</span></a><a href="#sec-study"><strong class="hf-value">在港學習<span class="hf-count">（3 項）</span></strong><span class="hf-note">在港時長、通勤與課表</span><span class="hf-more">查看 →</span></a><a href="#sec-school"><strong class="hf-value">院校風險<span class="hf-count">（3 項）</span></strong><span class="hf-note">院校名單、課程與網課</span><span class="hf-more">查看 →</span></a></aside></div></div></section>
 
 <section class="band compact-band service-review-body"><div class="section-head compact-head service-review-head"><span>OTC 文件協調台</span><strong>不是替客戶「追一封電郵」</strong><p>每宗案件建立文件清單、證據時間線、責任人、截止日及書面回覆紀錄。</p></div><div class="service-herald-grid"><main class="service-herald-main" style="min-width:0">
 <style>
@@ -118,85 +186,8 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
-</style><div class="cd" id="directory">
-<div class="cd-head"><h2>學歷認證</h2><p>WES 或其他第三方學歷評估出現退件、無法驗證、文件未收或臨近申請截止日？海外督導協助核對要求、整理證據、起草聯絡、協調原校重送及向收件院校查詢補件安排。</p></div>
-<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><button type="button" class="cd-tab" data-tab="ref">資料提醒</button><button type="button" class="cd-tab" data-tab="cscse">回國認證</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
-
-<div class="cd-grouphead">全部要點<span><span class="cd-count">22</span> 項</span></div>
-<div class="cd-grid"><article class="cd-card" data-tab="overview" id="who">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">01</span></div>
-<h3>適用情況</h3>
-
-<div class="cd-desc"><p>WES 或同類第三方學歷評估顯示文件未收到、被拒、無法驗證或要求補件；原校表示已寄出，但評估機構仍不接受；申請院校截止日將至，需要同步查詢可否先審、後補或短期延期；或申請人需要把多所原校、多個評估項目及多所收件院校整理成可執行的跟進表。</p><p>本服務不會重新評定學歷，不替代發證院校、WES 或收件院校的審查，也不代替受監管的法律或移民意見。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="overview" id="diagnosis">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">02</span></div>
-<h3>退件類型</h3>
-<div class="cd-chips"><span>傳送渠道</span><span>寄件權限</span><span>文件狀態</span></div>
-<div class="cd-desc"><p><strong>傳送渠道：</strong>文件沒有經該筆學歷 Required Documents 指定的平台、認可電郵或密封寄送方式發出。<br><strong>寄件權限：</strong>寄件人未能被核實為教務處、註冊組、考試或學術紀錄承辦人。<br><strong>文件狀態：</strong>PDF 不能驗證、設有密碼／期限、缺頁、資料不一致或翻譯不符合要求。<br><strong>案件匹配：</strong>WES reference number、姓名、學歷或收件人資料未能正確對應。<br><strong>等待處理：</strong>文件已到達，但尚未完成收件、索引或驗證。</p><p>官方要求會因就讀國家、院校及學歷而不同；必須以客戶帳戶內該筆學歷的 Required Documents 和最新書面通知為準。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="ref" id="documents">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">03</span></div>
-<h3>所需資料</h3>
-
-<div class="cd-desc"><p>① WES reference number 或其他案件編號（初步評估可遮住中間數字）；② evaluation 類型；③ 拒件／補件通知完整截圖；④ Required Documents 頁面；⑤ 被拒的院校、學歷和文件；⑥ 原校寄件部門、方式、日期及證明；⑦ 目標院校、課程、Applicant ID 和截止日；⑧ 可聯絡的原校教務／註冊部門。</p><p>初次諮詢不需要護照、身份證、住址、銀行資料或帳戶密碼。需要查看帳戶時，客戶本人登入並透過共享畫面確認；OTC 不要求客戶交出 WES 或院校帳戶密碼。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="apply" id="process">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">04</span></div>
-<h3>協調流程</h3>
-
-<div class="cd-desc"><p>① 確認目的、機構、文件及最早截止日。<br>② 核對官方 Required Documents 和拒件通知。<br>③ 建立文件、寄送與回覆時間線。<br>④ 形成「已確認／待確認／立即行動／風險」診斷表。<br>⑤ 向評估機構提交具體問題，確認可接受的重送方式。<br>⑥ 向原校教務或註冊部門提供重送清單與郵件草稿。<br>⑦ 向目標院校查詢先審、後補或延期安排。<br>⑧ 保存回覆、更新進度表，直至約定服務期完結。</p><p>客戶授權 OTC 對外聯絡前，會先確認收件人、必要資料和郵件內容。涉及客戶本人聲明、帳戶提交或個人承諾時，優先由客戶本人發出並抄送 OTC。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="cost" id="pricing">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">05</span></div>
-<h3>服務報價</h3>
-
-<div class="cd-desc"><p><strong>免費範圍確認：</strong>判斷是否屬本服務、資料是否足以開始，以及是否需要立即尋求其他專業人士。</p><p><strong>基礎診斷 £80–£120：</strong>核對現有文件、拒件原因、官方要求及截止日，交付一份書面處理方案。資料齊全後，通常以一個工作日完成首版為目標；實際時間在接受委託前確認。</p><p><strong>完整協調 £280–£450：</strong>包括一個評估機構、一所原就讀院校、最多三所收件院校及十四日進度管理；包括郵件草稿、提交／寄送核對、回覆整理及進度表。</p><p><strong>額外收件院校每所 £30–£50：</strong>按問題複雜程度及所需跟進輪次書面確認。超出上述機構數量、服務期、翻譯或緊急工作，另行報價。</p><p><strong>第三方費用另計：</strong>WES、院校、翻譯、公證、認證、快遞、文件申請及其他第三方費用，須由客戶事先確認並直接或按書面約定支付。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="overview" id="deliverables">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">06</span></div>
-<h3>交付內容</h3>
-
-<div class="cd-desc"><p>案件診斷表；文件與寄送清單；評估機構查詢草稿；原校重送說明；收件院校截止日期應急聯絡表；回覆及證據時間線；十四日內的進度更新紀錄（完整協調方案）。</p><p>所有對外文字都區分已知事實、客戶陳述、待確認事項與請求，不把「已寄出」寫成「已被接受」，也不把等待審核寫成認證成功。</p></div>
-
-
-</article>
-<article class="cd-card cd-wide" data-tab="cost" id="agreement">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">07</span></div>
-<h3>協議摘要</h3>
-<div class="cd-chips"><span>委託雙方</span><span>服務權限</span><span>客戶責任</span></div>
-<div class="cd-desc"><p><strong>委託雙方：</strong>客戶與 Overseas Tutorial Centre Ltd（OTC）。個案確認書列明服務、費用、開始日、服務期及聯絡人。</p><p><strong>服務權限：</strong>OTC 只在客戶書面授權的範圍內整理資料、擬稿、聯絡和跟進；不索取帳戶密碼，不冒充客戶，不代表第三方作決定。</p><p><strong>客戶責任：</strong>客戶須提供真實、完整、可核實的資料，及時核對草稿並完成本人必須提交的步驟。因遲交、錯誤、隱瞞或第三方延誤產生的後果，不由 OTC 承擔。</p><p><strong>資料與保密：</strong>只收集完成服務所需資料；按客戶授權向評估機構、發證院校、收件院校及必要供應商披露。客戶應先遮除與本案無關的身份、住址、財務和第三方資料。</p><p><strong>費用與開始：</strong>正式工作在服務範圍、價格及付款安排書面確認後開始。已完成的診斷、草稿、聯絡或跟進工作不因第三方拒絕、逾期或不回覆而自動退款；尚未開始的可取消工作按個案確認書處理。</p><p><strong>結果與時限：</strong>WES、原校及收件院校保留審核與決定權。OTC 不保證文件獲接受、認證結果、院校延期、錄取或固定完成日期。</p><p><strong>暫停與終止：</strong>資料不真實、客戶要求作出誤導陳述、欠款、無法取得必要授權或繼續工作可能違反第三方規則時，OTC 可暫停或終止服務並說明已完成工作。</p><p><strong>確認方式：</strong>客戶以簽署確認書、確認電郵或其他可保存的書面方式接受個案範圍、費用及本摘要後，委託成立。個案確認書如與本摘要不同，以雙方最新書面確認為準。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="cost" id="boundaries">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">08</span></div>
-<h3>服務邊界</h3>
-
-<div class="cd-desc"><p>OTC 提供教育行政、文件整理與溝通協調，不是 WES、院校或政府機構。涉及法律、移民、受監管職業資格或正式申訴權利時，會建議客戶尋求相應司法管轄區的合資格專業人士。</p><p>本頁報價是標準範圍；收到資料後才會發出個案確認書。任何服務開始前，客戶都會看到實際工作、交付、費用、第三方支出及取消安排。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="ref" id="sources">
-<div class="cd-top"><span class="cd-region">學歷認證</span><span class="cd-badge">09</span></div>
-<h3>官方資料</h3>
-
-<div class="cd-desc"><p><a href="https://www.wes.org/resource-library/blog/credential-advice/send-electronic-academic-records/" target="_blank" rel="noopener">WES：電子學術文件傳送方式</a><br><a href="https://www.wes.org/resource-library/blog/credential-advice/understanding-required-documents-for-credential-evaluation/" target="_blank" rel="noopener">WES：Required Documents 說明</a><br><a href="https://apps.wes.org/required-documents" target="_blank" rel="noopener">WES Required Documents 查詢</a><br><a href="https://www.wes.org/contact-us/" target="_blank" rel="noopener">WES 聯絡入口</a></p><p>資料核對：2026年9月27日。實際要求以客戶帳戶、評估機構及院校當期書面通知為準。</p></div>
-
-
-</article>
-<article class="cd-card" data-tab="cscse" id="cscse-what">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
+</style><div class="cd" id="directory"><div class="cd-head"><h2>學歷認證</h2><p>WES 或其他第三方學歷評估出現退件、無法驗證、文件未收或臨近申請截止日？海外督導協助核對要求、整理證據、起草聯絡、協調原校重送及向收件院校查詢補件安排。</p></div><div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="wes">WES 補件</button><button type="button" class="cd-tab" data-tab="cscse">留服認證</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div><section class="cd-sec-wrap" data-tab="wes" id="sec-reasons"><span id="diagnosis"></span><div class="cd-sec"><b>退件原因</b><span>先分清是哪一類問題，再決定找誰補件</span><em>5 類</em></div><div class="ce-tiles"><div class="ce-tile"><b>傳送渠道</b><p>文件沒有經該筆學歷 Required Documents 指定的平台、認可電郵或密封寄送方式發出。</p></div><div class="ce-tile"><b>寄件權限</b><p>寄件人未能被核實為教務處、註冊組、考試或學術紀錄承辦人。</p></div><div class="ce-tile"><b>文件狀態</b><p>PDF 不能驗證、設有密碼／期限、缺頁、資料不一致或翻譯不符合要求。</p></div><div class="ce-tile"><b>案件匹配</b><p>WES reference number、姓名、學歷或收件人資料未能正確對應。</p></div><div class="ce-tile"><b>等待處理</b><p>文件已到達，但尚未完成收件、索引或驗證。</p></div></div><p class="ce-foot">官方要求會因就讀國家、院校及學歷而不同；必須以客戶帳戶內該筆學歷的 Required Documents 和最新書面通知為準。</p></section><section class="cd-sec-wrap" data-tab="wes" id="sec-steps"><span id="process"></span><div class="cd-sec"><b>處理流程</b><span>從診斷到三方協調，逐步留下書面紀錄</span><em>8 步</em></div><ol class="ce-steps"><li><span>1</span>確認目的、機構、文件及最早截止日</li><li><span>2</span>核對官方 Required Documents 和拒件通知</li><li><span>3</span>建立文件、寄送與回覆時間線</li><li><span>4</span>形成「已確認／待確認／立即行動／風險」診斷表</li><li><span>5</span>向評估機構提交具體問題，確認可接受的重送方式</li><li><span>6</span>向原校教務或註冊部門提供重送清單與郵件草稿</li><li><span>7</span>向目標院校查詢先審、後補或延期安排</li><li><span>8</span>保存回覆、更新進度表，直至約定服務期完結</li></ol><p class="ce-foot">客戶授權OTC 對外聯絡前，會先確認收件人、必要資料和郵件內容。涉及客戶本人聲明、帳戶提交或個人承諾時，優先由客戶本人發出並抄送 OTC。</p><div class="ce-cols"><div id="documents"><h3>所需資料</h3><ol><li>WES reference number 或其他案件編號（初步評估可遮住中間數字）</li><li>evaluation 類型</li><li>拒件／補件通知完整截圖</li><li>Required Documents 頁面</li><li>被拒的院校、學歷和文件</li><li>原校寄件部門、方式、日期及證明</li><li>目標院校、課程、Applicant ID 和截止日</li><li>可聯絡的原校教務／註冊部門</li></ol><p class="ce-foot">初次諮詢不需要護照、身份證、住址、銀行資料或帳戶密碼。需要查看帳戶時，客戶本人登入並透過共享畫面確認；OTC 不要求客戶交出 WES 或院校帳戶密碼。</p></div><div id="deliverables"><h3>交付內容</h3><ul><li>案件診斷表</li><li>文件與寄送清單</li><li>評估機構查詢草稿</li><li>原校重送說明</li><li>收件院校截止日期應急聯絡表</li><li>回覆及證據時間線</li><li>十四日內的進度更新紀錄（完整協調方案）</li></ul><p class="ce-foot">所有對外文字都區分已知事實、客戶陳述、待確認事項與請求，不把「已寄出」寫成「已被接受」，也不把等待審核寫成認證成功。</p></div></div></section><section class="cd-sec-wrap" data-tab="wes" id="sec-fee"><span id="pricing"></span><div class="cd-sec"><b>服務報價</b><span>標準範圍報價，收到資料後發個案確認書</span><em>3 檔</em></div><div class="ce-tiers"><div class="ce-tier"><b>免費範圍確認</b><strong>免費</strong><p>判斷是否屬本服務、資料是否足以開始，以及是否需要立即尋求其他專業人士。</p></div><div class="ce-tier"><b>基礎診斷</b><strong>£80–£120</strong><p>核對現有文件、拒件原因、官方要求及截止日，交付一份書面處理方案。資料齊全後，通常以一個工作日完成首版為目標；實際時間在接受委託前確認。</p></div><div class="ce-tier"><b>完整協調</b><strong>£280–£450</strong><p>包括一個評估機構、一所原就讀院校、最多三所收件院校及十四日進度管理；包括郵件草稿、提交／寄送核對、回覆整理及進度表。</p></div></div><p class="ce-foot">額外收件院校每所 £30–£50：按問題複雜程度及所需跟進輪次書面確認。超出上述機構數量、服務期、翻譯或緊急工作，另行報價。<br>第三方費用另計：WES、院校、翻譯、公證、認證、快遞、文件申請及其他第三方費用，須由客戶事先確認並直接或按書面約定支付。</p></section><section class="cd-sec-wrap" data-tab="cscse" id="sec-cscse"><div class="cd-sec"><b>申請辦理</b><span>網上申請、材料、證書與復核</span><em>6 項</em></div><div class="cd-grid"><article class="cd-card" data-tab="cscse" id="cscse-what">
+<div class="cd-top"><span class="cd-region">申請辦理</span></div>
 <h3>留服認證</h3>
 <div class="cd-chips"><span>中留服</span><span>回內地用</span><span>非強制</span></div>
 <div class="cd-desc"><p>香港學位拿回內地考公、入事業單位或國企、落戶及評職稱，一般要辦教育部留學服務中心（中留服）的國（境）外學歷學位認證。認證不是強制，按需要申請。</p></div>
@@ -204,7 +195,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
 </article>
 <article class="cd-card" data-tab="cscse" id="cscse-online">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
+<div class="cd-top"><span class="cd-region">申請辦理</span></div>
 <h3>網上申請</h3>
 <div class="cd-chips"><span>只收網上</span><span>人民幣 360 元</span><span>本人辦理</span></div>
 <div class="cd-desc"><p>只能在留學政務服務平台網上提交，收費人民幣 360 元／份；申請人本人註冊、實名核驗後提交，香港院校只會在留服查詢時按授權回覆。</p></div>
@@ -212,7 +203,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
 </article>
 <article class="cd-card" data-tab="cscse" id="cscse-docs">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
+<div class="cd-top"><span class="cd-region">申請辦理</span></div>
 <h3>所需材料</h3>
 <div class="cd-chips"><span>學位證</span><span>通行證簽注</span><span>出入境記錄</span></div>
 <div class="cd-desc"><p>一般要上傳：學位證書（或高等教育文憑）、在港學習期間用的港澳通行證及簽注、出入境記錄、近照，以及按要求簽署的核查授權聲明。</p></div>
@@ -220,62 +211,15 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
 </article>
 <article class="cd-card" data-tab="cscse" id="cscse-cert">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
+<div class="cd-top"><span class="cd-region">申請辦理</span></div>
 <h3>正式證書</h3>
 <div class="cd-chips"><span>先拿畢業證</span><span>證明信一般不收</span><span>預留時間</span></div>
 <div class="cd-desc"><p>原則上要拿到正式學位證書才可申請，院校開的畢業證明信一般不再接受。考公、入職有截止日的，要預早算好畢業證發放時間。</p></div>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>時間安排</b>：香港各校發證時間不同，部分在畢業典禮後才發；如用人單位要求認證書，須預留發證及審核時間。</p><p><b>注意</b>：臨時材料是否接受以留服最新規定為準，遞交前先看平台說明。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://zwfw.cscse.edu.cn/" target="_blank" rel="noopener">留學政務服務平台</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
 </article>
-<article class="cd-card" data-tab="cscse" id="cscse-time">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
-<h3>學習時間</h3>
-<div class="cd-chips"><span>無統一天數</span><span>逐案評估</span><span>比對出入境</span></div>
-<div class="cd-desc"><p>留服沒有公布統一的最少在港天數，而是按《國（境）外學歷學位認證辦法》逐案評估，會把出入境記錄和學制、課程安排對照。</p></div>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>官方說法</b>：留服中心表示按認證辦法、申請材料及調研情況對每份申請個案評估，未提交申請前無法就個別情況作判斷。</p><p><b>實務</b>：一年制授課碩士學期內長期不在港、只在考試時入境，容易被質疑學習真實性。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://www.eol.cn/baokao/zaizhiyanjiusheng/20251210195544.html" target="_blank" rel="noopener">中國教育在線：留服認證常見問答</a></li><li><a href="https://zwfw.cscse.edu.cn/" target="_blank" rel="noopener">留學政務服務平台</a></li></ul></template>
-<div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
-</article>
-<article class="cd-card" data-tab="cscse" id="cscse-commute">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
-<h3>港深通勤</h3>
-<div class="cd-chips"><span>天天往返</span><span>晚上回深圳</span><span>有風險</span></div>
-<div class="cd-desc"><p>天天港深往返、晚上回深圳住，出入境記錄會顯示很少在港停留，有被質疑或暫不認證的風險。要考公、落戶、入國企的，建議在港租住；晚課趕關的口岸時間見<a href="/zh/services/hong-kong-taught-masters/#rule-border">港碩申請</a>。</p></div>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>風險來源</b>：認證須提交出入境記錄並逐案評估；留服沒有寫明通勤一定不予認證，但記錄與在港學習情況不符時可能被要求補充說明或暫不認證。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://zwfw.cscse.edu.cn/" target="_blank" rel="noopener">留學政務服務平台</a></li><li><a href="https://overseasuk.com/zh/services/hong-kong-taught-masters/#rule-commute" target="_blank" rel="noopener">港碩申請：港深通勤卡</a></li></ul></template>
-<div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
-</article>
-<article class="cd-card" data-tab="cscse" id="cscse-timetable">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
-<h3>上課時間表</h3>
-<div class="cd-chips"><span>保留課表</span><span>學校系統下載</span><span>或被要求</span></div>
-<div class="cd-desc"><p>留服在個別個案中可能要求提供上課時間表。畢業前先把每學期課表、選課紀錄、成績單下載保存，畢業後帳戶關閉就麻煩。</p></div>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>院校說明</b>：香港都會大學表示：CSCSE 在個別個案中或會要求查閱畢業生的上課時間表，以作認證之用。</p><p><b>建議</b>：其他院校做法不同，畢業前向本校教務處確認畢業後能否再取得課表。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://www.hkmu.edu.hk/reg/tc/?p=27102" target="_blank" rel="noopener">香港都會大學：致畢業生常見問題</a></li></ul></template>
-<div class="cd-btns"><a class="cd-p" href="https://www.hkmu.edu.hk/reg/tc/?p=27102" rel="noopener" target="_blank">官方說明</a></div>
-</article>
-<article class="cd-card" data-tab="cscse" id="cscse-remote">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
-<h3>遠程不認</h3>
-<div class="cd-chips"><span>跨境網課</span><span>不在認證範圍</span><span>2026 年再提醒</span></div>
-<div class="cd-desc"><p>不用到香港上課、靠跨境網課拿的學歷，一直不在認證範圍內。疫情期間的特殊安排只針對被迫轉網課的面授課程，不要相信「不出境也能認證」的宣傳。</p></div>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>官方提醒</b>：留服中心 2026 年 5 月發出提醒：通過跨境遠程學習方式獲得的國（境）外學歷學位證書和高等教育文憑一直不在認證範圍內。</p><p><b>疫情規則</b>：疫情期間特殊認證規則只針對受疫情影響被迫由面授轉為線上的情況。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://m.gmw.cn/2026-05/27/content_1304473049.htm" target="_blank" rel="noopener">中國教育新聞網：留服中心提醒</a></li></ul></template>
-<div class="cd-btns"><a class="cd-p" href="https://m.gmw.cn/2026-05/27/content_1304473049.htm" rel="noopener" target="_blank">官方說明</a></div>
-</article>
-<article class="cd-card" data-tab="cscse" id="cscse-school">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
-<h3>院校名單</h3>
-<div class="cd-chips"><span>教育部涉外網</span><span>香港院校</span><span>先查再報</span></div>
-<div class="cd-desc"><p>報讀前先查學校是否在教育部教育涉外監管信息網的香港院校名單內，再對照特區政府公布的可頒授學位院校。不在名單內的學校，學位回內地可能無法認證。</p></div>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>查詢</b>：教育部教育涉外監管信息網列有可查詢的境外及港澳院校；特區政府網站列有香港可頒授學位的高等教育院校。</p><p><b>建議</b>：名單會更新，報名及畢業前各查一次。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="http://jsj.moe.gov.cn/" target="_blank" rel="noopener">教育部教育涉外監管信息網</a></li><li><a href="https://www.gov.hk/tc/residents/education/postsecondary/" target="_blank" rel="noopener">香港政府：專上教育及香港高等教育院校</a></li></ul></template>
-<div class="cd-btns"><a class="cd-p" href="http://jsj.moe.gov.cn/" rel="noopener" target="_blank">官方說明</a></div>
-</article>
-<article class="cd-card" data-tab="cscse" id="cscse-nonlocal">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
-<h3>非本地課程</h3>
-<div class="cd-chips"><span>外國大學頒授</span><span>在港授課</span><span>先問往屆</span></div>
-<div class="cd-desc"><p>在香港上課、由英國或澳洲大學頒授學位的「非本地課程」（如部分 top-up），回內地認證按頒授院校及在港學習情況個案處理。報讀前先問學校往屆內地畢業生有沒有成功認證的例子。</p></div>
-<div class="cd-btns"></div>
-</article>
 <article class="cd-card" data-tab="cscse" id="cscse-review">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
+<div class="cd-top"><span class="cd-region">申請辦理</span></div>
 <h3>審核復核</h3>
 <div class="cd-chips"><span>約 10–20 工作日</span><span>一次免費復核</span><span>12 個月內</span></div>
 <div class="cd-desc"><p>審核一般需時約 10–20 個工作日（各地不同，不設加急）；不服結果可在結果出具起 12 個月內申請一次免費復核。以平台最新說明為準。</p></div>
@@ -283,24 +227,66 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
 </article>
 <article class="cd-card" data-tab="cscse" id="cscse-fake">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
+<div class="cd-top"><span class="cd-region">申請辦理</span></div>
 <h3>材料造假</h3>
 <div class="cd-chips"><span>零容忍</span><span>列入名單</span><span>1–3 年不受理</span></div>
 <div class="cd-desc"><p>成績單、出入境記錄、證書任何修改都會被當作造假，認證不予通過，並可能被列名公示、一段時間內不再受理。所有文件用原件掃描，不要 P 圖。</p></div>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>後果</b>：2026 年留服持續公示提交虛假材料的申請人，有關人員認證被駁回，並在 1–3 年內不能再次申請。</p><p><b>建議</b>：掃描原件，不剪裁、不拼接；英文或繁體文件按系統要求上傳。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://zwfw.cscse.edu.cn/" target="_blank" rel="noopener">留學政務服務平台</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
 </article>
-<article class="cd-card" data-tab="cscse" id="cscse-otc">
-<div class="cd-top"><span class="cd-region">回國認證</span></div>
-<h3>材料整理</h3>
-<div class="cd-chips"><span>核對出入境</span><span>課表成績單</span><span>時間線</span></div>
-<div class="cd-desc"><p>OTC 可協助整理認證前材料：核對出入境記錄與學期日期、準備課表及成績單、寫清楚學習時間線；遇到暫不認證通知，協助整理補充說明。申請須本人提交，費用按個案報價。</p></div>
+</div></section><section class="cd-sec-wrap" data-tab="cscse" id="sec-study"><div class="cd-sec"><b>在港學習</b><span>在港時長、通勤與上課時間表</span><em>3 項</em></div><div class="cd-grid"><article class="cd-card" data-tab="cscse" id="cscse-time">
+<div class="cd-top"><span class="cd-region">在港學習</span></div>
+<h3>學習時間</h3>
+<div class="cd-chips"><span>無統一天數</span><span>逐案評估</span><span>比對出入境</span></div>
+<div class="cd-desc"><p>留服沒有公布統一的最少在港天數，而是按《國（境）外學歷學位認證辦法》逐案評估，會把出入境記錄和學制、課程安排對照。</p></div>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>官方說法</b>：留服中心表示按認證辦法、申請材料及調研情況對每份申請個案評估，未提交申請前無法就個別情況作判斷。</p><p><b>實務</b>：一年制授課碩士學期內長期不在港、只在考試時入境，容易被質疑學習真實性。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://www.eol.cn/baokao/zaizhiyanjiusheng/20251210195544.html" target="_blank" rel="noopener">中國教育在線：留服認證常見問答</a></li><li><a href="https://zwfw.cscse.edu.cn/" target="_blank" rel="noopener">留學政務服務平台</a></li></ul></template>
+<div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+<article class="cd-card" data-tab="cscse" id="cscse-commute">
+<div class="cd-top"><span class="cd-region">在港學習</span></div>
+<h3>港深通勤</h3>
+<div class="cd-chips"><span>天天往返</span><span>晚上回深圳</span><span>有風險</span></div>
+<div class="cd-desc"><p>天天港深往返、晚上回深圳住，出入境記錄會顯示很少在港停留，有被質疑或暫不認證的風險。要考公、落戶、入國企的，建議在港租住；晚課趕關的口岸時間見<a href="/zh/services/hong-kong-taught-masters/#rule-border">港碩申請</a>。</p></div>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>風險來源</b>：認證須提交出入境記錄並逐案評估；留服沒有寫明通勤一定不予認證，但記錄與在港學習情況不符時可能被要求補充說明或暫不認證。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://zwfw.cscse.edu.cn/" target="_blank" rel="noopener">留學政務服務平台</a></li><li><a href="https://overseasuk.com/zh/services/hong-kong-taught-masters/#rule-commute" target="_blank" rel="noopener">港碩申請：港深通勤卡</a></li></ul></template>
+<div class="cd-btns"><a class="cd-p" href="https://zwfw.cscse.edu.cn/" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+<article class="cd-card" data-tab="cscse" id="cscse-timetable">
+<div class="cd-top"><span class="cd-region">在港學習</span></div>
+<h3>上課時間表</h3>
+<div class="cd-chips"><span>保留課表</span><span>學校系統下載</span><span>或被要求</span></div>
+<div class="cd-desc"><p>留服在個別個案中可能要求提供上課時間表。畢業前先把每學期課表、選課紀錄、成績單下載保存，畢業後帳戶關閉就麻煩。</p></div>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>院校說明</b>：香港都會大學表示：CSCSE 在個別個案中或會要求查閱畢業生的上課時間表，以作認證之用。</p><p><b>建議</b>：其他院校做法不同，畢業前向本校教務處確認畢業後能否再取得課表。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://www.hkmu.edu.hk/reg/tc/?p=27102" target="_blank" rel="noopener">香港都會大學：致畢業生常見問題</a></li></ul></template>
+<div class="cd-btns"><a class="cd-p" href="https://www.hkmu.edu.hk/reg/tc/?p=27102" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+</div></section><section class="cd-sec-wrap" data-tab="cscse" id="sec-school"><div class="cd-sec"><b>院校風險</b><span>院校名單、非本地課程與跨境網課</span><em>3 項</em></div><div class="cd-grid"><article class="cd-card" data-tab="cscse" id="cscse-school">
+<div class="cd-top"><span class="cd-region">院校風險</span></div>
+<h3>院校名單</h3>
+<div class="cd-chips"><span>教育部涉外網</span><span>香港院校</span><span>先查再報</span></div>
+<div class="cd-desc"><p>報讀前先查學校是否在教育部教育涉外監管信息網的香港院校名單內，再對照特區政府公布的可頒授學位院校。不在名單內的學校，學位回內地可能無法認證。</p></div>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>查詢</b>：教育部教育涉外監管信息網列有可查詢的境外及港澳院校；特區政府網站列有香港可頒授學位的高等教育院校。</p><p><b>建議</b>：名單會更新，報名及畢業前各查一次。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="http://jsj.moe.gov.cn/" target="_blank" rel="noopener">教育部教育涉外監管信息網</a></li><li><a href="https://www.gov.hk/tc/residents/education/postsecondary/" target="_blank" rel="noopener">香港政府：專上教育及香港高等教育院校</a></li></ul></template>
+<div class="cd-btns"><a class="cd-p" href="http://jsj.moe.gov.cn/" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+<article class="cd-card" data-tab="cscse" id="cscse-nonlocal">
+<div class="cd-top"><span class="cd-region">院校風險</span></div>
+<h3>非本地課程</h3>
+<div class="cd-chips"><span>外國大學頒授</span><span>在港授課</span><span>先問往屆</span></div>
+<div class="cd-desc"><p>在香港上課、由英國或澳洲大學頒授學位的「非本地課程」（如部分 top-up），回內地認證按頒授院校及在港學習情況個案處理。報讀前先問學校往屆內地畢業生有沒有成功認證的例子。</p></div>
 <div class="cd-btns"></div>
 </article>
-</div>
-<p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
-
-</div><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
+<article class="cd-card" data-tab="cscse" id="cscse-remote">
+<div class="cd-top"><span class="cd-region">院校風險</span></div>
+<h3>遠程不認</h3>
+<div class="cd-chips"><span>跨境網課</span><span>不在認證範圍</span><span>2026 年再提醒</span></div>
+<div class="cd-desc"><p>不用到香港上課、靠跨境網課拿的學歷，一直不在認證範圍內。疫情期間的特殊安排只針對被迫轉網課的面授課程，不要相信「不出境也能認證」的宣傳。</p></div>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><p><b>官方提醒</b>：留服中心 2026 年 5 月發出提醒：通過跨境遠程學習方式獲得的國（境）外學歷學位證書和高等教育文憑一直不在認證範圍內。</p><p><b>疫情規則</b>：疫情期間特殊認證規則只針對受疫情影響被迫由面授轉為線上的情況。</p><p class="cd-source">核對：2026-12-04。以下為官方或公開資料的中文摘要，非官方譯文；以教育部留學服務中心最新公佈為準。</p><ul><li><a href="https://m.gmw.cn/2026-05/27/content_1304473049.htm" target="_blank" rel="noopener">中國教育新聞網：留服中心提醒</a></li></ul></template>
+<div class="cd-btns"><a class="cd-p" href="https://m.gmw.cn/2026-05/27/content_1304473049.htm" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+</div></section><p class="cd-tip ce-otc" id="cscse-otc" data-tab="cscse"><b>材料整理</b>OTC 可協助整理認證前材料：核對出入境記錄與學期日期、準備課表及成績單、寫清楚學習時間線；遇到暫不認證通知，協助整理補充說明。申請須本人提交，費用按個案報價。</p><p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p><details class="ce-fold" id="terms"><summary>委託協議、服務邊界與官方資料</summary><div id="who"><h3>適用範圍</h3><p>WES 或同類第三方學歷評估顯示文件未收到、被拒、無法驗證或要求補件；原校表示已寄出，但評估機構仍不接受；申請院校截止日將至，需要同步查詢可否先審、後補或短期延期；或申請人需要把多所原校、多個評估項目及多所收件院校整理成可執行的跟進表。</p><p>本服務不會重新評定學歷，不替代發證院校、WES 或收件院校的審查，也不代替受監管的法律或移民意見。</p></div><div id="agreement"><h3>協議摘要</h3><p><strong>委託雙方：</strong>客戶與 Overseas Tutorial Centre Ltd（OTC）。個案確認書列明服務、費用、開始日、服務期及聯絡人。</p><p><strong>服務權限：</strong>OTC 只在客戶書面授權的範圍內整理資料、擬稿、聯絡和跟進；不索取帳戶密碼，不冒充客戶，不代表第三方作決定。</p><p><strong>客戶責任：</strong>客戶須提供真實、完整、可核實的資料，及時核對草稿並完成本人必須提交的步驟。因遲交、錯誤、隱瞞或第三方延誤產生的後果，不由 OTC 承擔。</p><p><strong>資料與保密：</strong>只收集完成服務所需資料；按客戶授權向評估機構、發證院校、收件院校及必要供應商披露。客戶應先遮除與本案無關的身份、住址、財務和第三方資料。</p><p><strong>費用與開始：</strong>正式工作在服務範圍、價格及付款安排書面確認後開始。已完成的診斷、草稿、聯絡或跟進工作不因第三方拒絕、逾期或不回覆而自動退款；尚未開始的可取消工作按個案確認書處理。</p><p><strong>結果與時限：</strong>WES、原校及收件院校保留審核與決定權。OTC 不保證文件獲接受、認證結果、院校延期、錄取或固定完成日期。</p><p><strong>暫停與終止：</strong>資料不真實、客戶要求作出誤導陳述、欠款、無法取得必要授權或繼續工作可能違反第三方規則時，OTC 可暫停或終止服務並說明已完成工作。</p><p><strong>確認方式：</strong>客戶以簽署確認書、確認電郵或其他可保存的書面方式接受個案範圍、費用及本摘要後，委託成立。個案確認書如與本摘要不同，以雙方最新書面確認為準。</p></div><div id="boundaries"><h3>服務邊界</h3><p>OTC 提供教育行政、文件整理與溝通協調，不是 WES、院校或政府機構。涉及法律、移民、受監管職業資格或正式申訴權利時，會建議客戶尋求相應司法管轄區的合資格專業人士。</p><p>本頁報價是標準範圍；收到資料後才會發出個案確認書。任何服務開始前，客戶都會看到實際工作、交付、費用、第三方支出及取消安排。</p></div><div id="sources"><h3>官方資料</h3><p><a href="https://www.wes.org/resource-library/blog/credential-advice/send-electronic-academic-records/" target="_blank" rel="noopener">WES：電子學術文件傳送方式</a><br><a href="https://www.wes.org/resource-library/blog/credential-advice/understanding-required-documents-for-credential-evaluation/" target="_blank" rel="noopener">WES：Required Documents 說明</a><br><a href="https://apps.wes.org/required-documents" target="_blank" rel="noopener">WES Required Documents 查詢</a><br><a href="https://www.wes.org/contact-us/" target="_blank" rel="noopener">WES 聯絡入口</a></p><p>資料核對：2026年9月27日。實際要求以客戶帳戶、評估機構及院校當期書面通知為準。</p></div></details></div><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),ss=[...r.querySelectorAll('.cd-sec-wrap')],e=r.querySelector('.cd-empty');
+function f(){const k=(q.value||'').trim().toLowerCase();let any=0;ss.forEach(s=>{let ok=t==='all'||s.dataset.tab===t;const cs=[...s.querySelectorAll('.cd-card')];if(ok&&k){if(cs.length){let c=0;cs.forEach(x=>{const m=x.textContent.toLowerCase().includes(k);x.style.display=m?'':'none';if(m)c++});ok=c>0}else ok=s.textContent.toLowerCase().includes(k)}else cs.forEach(x=>x.style.display='');s.style.display=ok?'':'none';if(ok)any=1});e.style.display=any?'none':'block';const o=r.querySelector('.ce-otc');if(o)o.style.display=(t==='wes'||k)?'none':''}
+r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;
+function go(id){const x=document.getElementById(id);if(!x)return;const d=x.closest('details');if(d)d.open=true;if(x.offsetParent===null){t='all';q.value='';r.querySelectorAll('.cd-tab').forEach(y=>y.classList.toggle('on',y.dataset.tab==='all'));f()}x.scrollIntoView({behavior:'smooth',block:'start'})}
+document.addEventListener('click',ev=>{const a=ev.target.closest('a[href^="#"]');if(!a)return;const id=decodeURIComponent(a.getAttribute('href').slice(1));if(id&&r.querySelector('[id="'+id+'"]')){ev.preventDefault();go(id);history.replaceState(null,'','#'+id)}});
+if(location.hash)setTimeout(()=>go(decodeURIComponent(location.hash.slice(1))),60)})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
 </main><aside class="service-guide-side service-herald-side" id="start"><div class="service-guide-card is-urgent"><span>先做範圍確認</span><strong>五項資料即可開始</strong><p>評估機構、被拒文件、原校與國家／地區、最早截止日、目前收到的通知。</p><a href="https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E5%AD%B8%E6%AD%B7%E8%AA%8D%E8%AD%89%EF%BC%8FWES%20%E8%A3%9C%E4%BB%B6%E5%8D%94%E8%AA%BF%E3%80%82%0A%E8%A9%95%E4%BC%B0%E6%A9%9F%E6%A7%8B%EF%BC%9A%0A%E8%A2%AB%E6%8B%92%E6%88%96%E6%9C%AA%E6%94%B6%E5%88%B0%E7%9A%84%E6%96%87%E4%BB%B6%EF%BC%9A%0A%E5%8E%9F%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E6%9C%80%E6%97%A9%E6%88%AA%E6%AD%A2%E6%97%A5%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E6%94%B6%E5%88%B0%E7%9A%84%E9%80%9A%E7%9F%A5%EF%BC%9A">WhatsApp +44 7947 991572</a><a href="mailto:office@overseasuk.com?subject=%E5%AD%B8%E6%AD%B7%E8%AA%8D%E8%AD%89%E8%88%87%E8%A3%9C%E4%BB%B6%E5%8D%94%E8%AA%BF%EF%BD%9C%E5%88%9D%E6%AD%A5%E8%A9%95%E4%BC%B0&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E5%AD%B8%E6%AD%B7%E8%AA%8D%E8%AD%89%EF%BC%8FWES%20%E8%A3%9C%E4%BB%B6%E5%8D%94%E8%AA%BF%E3%80%82%0A%E8%A9%95%E4%BC%B0%E6%A9%9F%E6%A7%8B%EF%BC%9A%0A%E8%A2%AB%E6%8B%92%E6%88%96%E6%9C%AA%E6%94%B6%E5%88%B0%E7%9A%84%E6%96%87%E4%BB%B6%EF%BC%9A%0A%E5%8E%9F%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E6%9C%80%E6%97%A9%E6%88%AA%E6%AD%A2%E6%97%A5%EF%BC%9A%0A%E7%9B%AE%E5%89%8D%E6%94%B6%E5%88%B0%E7%9A%84%E9%80%9A%E7%9F%A5%EF%BC%9A">office@overseasuk.com</a></div><div class="service-guide-card"><span>文件安全</span><strong>不用交出密碼</strong><p>帳戶由客戶本人登入；初次資料先遮除完整案件編號、證件號、住址及財務資料。</p><a href="#documents">查看資料清單</a></div><div class="service-guide-card"><span>公開價格</span><strong>診斷 £80–£120</strong><p>完整協調 £280–£450；額外收件院校每所 £30–£50。第三方費用另計。</p><a href="#pricing">查看完整報價</a></div><div class="service-guide-note"><b>不保證第三方結果</b><p>評估機構、發證院校及收件院校保留審核與決定權。</p></div><div class="service-side-links"><span>相關入口</span><a href="/zh/application-service-standards/">申請服務準則</a><a href="#agreement">標準委託協議摘要</a><a href="/zh/services/">全部服務</a></div><div class="service-guide-note"><b>微信</b><p>overseasus</p></div></aside></div><a class="zh-hero-service-button" href="/zh/services/">返回服務導覽台 →</a></section>
 
       <footer class="site-footer">
@@ -388,5 +374,5 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
       });
     </script>
 
-</body>
+<script>(()=>{const p=document.getElementById('hero-facts');if(!p)return;p.addEventListener('click',e=>{const a=e.target.closest('a[data-cd-tab]');if(!a){const h=e.target.closest('a[href^="#"]');const t=h&&document.getElementById(decodeURIComponent(h.getAttribute('href').slice(1)));if(t){if(t.style.display==='none'){const all=document.querySelector('.cd-tab[data-tab="all"]');if(all)all.click()}const x=t.closest('details');if(x)x.open=true;if(t.hidden){const r=document.querySelector('#em-reset');if(r)r.click()}e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',h.getAttribute('href'))}return}const d=document.getElementById('directory');if(!d)return;const b=[...d.querySelectorAll('.cd-tab')].find(x=>x.dataset.tab===a.dataset.cdTab);if(!b)return;e.preventDefault();b.click();d.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#directory')})})();</script></body>
 </html>
