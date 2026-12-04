@@ -29,6 +29,7 @@ const groups=[
       ["大學申請","/zh/services/university-application-advisory/","選校、材料規劃、申請進度與院校溝通。"],
       ["入學面試","/zh/services/university-interview-coaching/","Kira 限時錄影、書面補充申請、經歷整理及模擬回饋。"],
       ["申請流程","/zh/study-planning/#apply","查看申請材料、提交方式及錄取後安排。"],
+      ["美國轉學","/zh/services/us-transfer/","境外轉入或境內轉校：60 學分門檻、申請系統、截止、文書與 I-20。"],
       ["國際轉學","/zh/services/international-transfer/","按國家及地區查閱轉學途徑、學分認定與官方入口。"],
       ["轉學書審","/zh/services/taiwan-transfer-exam-portfolio/","台灣寒轉、暑轉書審：自傳、轉學動機、讀書計畫與軍校生注意事項。"],
       ["澳洲轉校","/zh/services/australia-transfer-release-support/","學籍時間線、轉專業理由，原校釋放與新校入學跟進。"],

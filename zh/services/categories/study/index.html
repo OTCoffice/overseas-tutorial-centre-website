@@ -81,6 +81,11 @@
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -107,7 +112,7 @@
 <div class="cd-head"><h2>留學申請</h2><p>從選校、入學申請到轉學與學分認定。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="study-planning">選校預算</button><button type="button" class="cd-tab" data-tab="school-admissions">中小學</button><button type="button" class="cd-tab" data-tab="university-admissions">本科轉學</button><button type="button" class="cd-tab" data-tab="graduate-admissions">碩博申請</button><button type="button" class="cd-tab" data-tab="subject-admissions">專業升學</button><button type="button" class="cd-tab" data-tab="application-documents">申請文書</button><input class="cd-search" type="search" placeholder="搜尋服務（如 簽證／作品集／實習）" aria-label="搜尋"></div>
 
-<div class="cd-grouphead">全部要點<span><span class="cd-count">53</span> 項</span></div>
+<div class="cd-grouphead">全部要點<span><span class="cd-count">61</span> 項</span></div>
 <div class="cd-grid"><article class="cd-card" data-tab="study-planning">
 <div class="cd-top"><span class="cd-region">選校預算</span></div>
 <h3>全球出國指南</h3>
@@ -308,6 +313,15 @@
 </article>
 <article class="cd-card" data-tab="university-admissions">
 <div class="cd-top"><span class="cd-region">本科轉學</span></div>
+<h3>美國轉學</h3>
+
+<div class="cd-desc">境外轉入或境內轉校：60 學分門檻、申請系統、截止、文書與 I-20。</div>
+
+
+<div class="cd-btns"><a class="cd-p" href="/zh/services/us-transfer/">查看服務 →</a></div>
+</article>
+<article class="cd-card" data-tab="university-admissions">
+<div class="cd-top"><span class="cd-region">本科轉學</span></div>
 <h3>國際轉學</h3>
 
 <div class="cd-desc">按國家及地區查閱轉學途徑、學分認定與官方入口。</div>
@@ -355,7 +369,7 @@
 <div class="cd-top"><span class="cd-region">本科轉學</span></div>
 <h3>Asso升學</h3>
 
-<div class="cd-desc">轉科、選校、入學年級與英文要求。</div>
+<div class="cd-desc">8 間資助大學及 6 間自資大學高年級、海外銜接與 2027 截止日期。</div>
 
 
 <div class="cd-btns"><a class="cd-p" href="/zh/asso-hd-university-progression/">查看服務 →</a></div>
@@ -370,7 +384,7 @@
 <div class="cd-btns"><a class="cd-p" href="/zh/services/btec-hnd-progression/">查看服務 →</a></div>
 </article>
 <article class="cd-card" data-tab="university-admissions">
-<div class="cd-top"><span class="cd-region">碩士申請</span></div>
+<div class="cd-top"><span class="cd-region">本科轉學</span></div>
 <h3>音樂碩士</h3>
 
 <div class="cd-desc">香港及新加坡音樂碩士：學費、截止日、試奏與英文要求。</div>
@@ -490,7 +504,7 @@
 <div class="cd-top"><span class="cd-region">專業升學</span></div>
 <h3>加美比較</h3>
 
-<div class="cd-desc">加拿大倒讀幼教、航修 vs 美國州大抽 H-1B：工簽、執照與移民比較。</div>
+<div class="cd-desc"><span id="subject-admissions"></span>加拿大倒讀幼教、航修 vs 美國州大抽 H-1B：工簽、執照與移民比較。</div>
 
 
 <div class="cd-btns"><a class="cd-p" href="/zh/services/canada-us-study-work-compare/">查看服務 →</a></div>
@@ -499,7 +513,7 @@
 <div class="cd-top"><span class="cd-region">專業升學</span></div>
 <h3>日本介護</h3>
 
-<div class="cd-desc"><span id="subject-admissions"></span>介護學校、法人支援、修學貸款及畢業在留條件。</div>
+<div class="cd-desc">介護學校、法人支援、修學貸款及畢業在留條件。</div>
 
 
 <div class="cd-btns"><a class="cd-p" href="/zh/services/japan-care-study/">查看服務 →</a></div>

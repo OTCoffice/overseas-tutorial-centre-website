@@ -2259,5 +2259,55 @@
    "note": "收費逐校確認",
    "href": "#sec-otc"
   }
+ ],
+ "/zh/services/us-transfer": [
+  {
+   "value": "先分情況",
+   "count": "5 項",
+   "note": "先看自己屬哪種",
+   "href": "#sec-route"
+  },
+  {
+   "value": "學分要求",
+   "count": "5 項",
+   "note": "60 學分算大三",
+   "href": "#sec-credit"
+  },
+  {
+   "value": "申請系統",
+   "count": "5 項",
+   "note": "按學校分系統",
+   "href": "#sec-system"
+  },
+  {
+   "value": "時間節點",
+   "count": "5 項",
+   "note": "秋季多在 3 月截止",
+   "href": "#sec-timeline"
+  },
+  {
+   "value": "材料文書",
+   "count": "6 項",
+   "note": "逐門課評估",
+   "href": "#sec-docs"
+  },
+  {
+   "value": "選校難度",
+   "count": "5 項",
+   "note": "名校轉學名額少",
+   "href": "#sec-select"
+  },
+  {
+   "value": "簽證身分",
+   "count": "4 項",
+   "note": "境內境外不同",
+   "href": "#sec-visa"
+  },
+  {
+   "value": "OTC服務",
+   "count": "4 項",
+   "note": "佣金院校免代辦費",
+   "href": "#sec-otc"
+  }
  ]
 }

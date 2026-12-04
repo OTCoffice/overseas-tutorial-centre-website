@@ -1,0 +1,696 @@
+{
+ "slug": "us-transfer",
+ "name": "美國轉學",
+ "sub": "美本轉學｜學分・系統・截止・文書・簽證",
+ "summary": "美國本科轉學：境外轉入或美國境內轉校，60 學分門檻、學分認定、Common App 與加州大學系統、截止時間、學歷評估、轉學文書、I-20 與 SEVIS 轉檔。",
+ "audience": "在國內或其他國家讀大學、想轉美國本科的學生；已在美國讀書想換學校的 F-1 學生；在社區大學準備轉四年制的學生。",
+ "items": [
+  [
+   "背景評估",
+   "學分、GPA、英語與專業。"
+  ],
+  [
+   "選校清單",
+   "衝穩保與學分認定。"
+  ],
+  [
+   "轉學文書",
+   "轉學理由與學校報告。"
+  ],
+  [
+   "遞交簽證",
+   "學歷評估、遞交與 I-20。"
+  ]
+ ],
+ "materials": "所有大學成績單及成績制度說明、在修課程、英語成績、目標專業與入學季、預算；境內轉校另備 I-20 與簽證頁。",
+ "english": "US UNDERGRADUATE TRANSFER",
+ "line": "Credits / Applications / Deadlines / F-1",
+ "related": "/zh/services/us-community-college/",
+ "relatedName": "社區大學",
+ "path": "/zh/services/us-transfer/",
+ "titleZh": "美國本科轉學｜學分、申請系統、截止時間、文書與簽證｜海外督導 OTC",
+ "shareImageZh": "/assets/social/us-transfer-share-20261204.png",
+ "socialImageVersion": "v=20261204-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-12-04",
+ "socialImageSource": "share-only",
+ "intro": "轉美本先分兩種：人在國內或其他國家、用境外成績申請的「境外轉入」，和已在美國讀書、換學校的「境內轉校」。兩者申請系統差不多，但學分審核、簽證手續不同。多數學校以 60 學分作大三轉學門檻；加州大學系統截止最早，前一年 11 月 30 日就要交，其他學校秋季多在 3 月前後。本頁整理學分、系統、時間、材料、選校和簽證；OTC 先看你的學分和 GPA，再排選校和時間表。",
+ "summaryZh": "美國本科轉學：境外轉入或美國境內轉校，60 學分門檻、學分認定、Common App 與加州大學系統、截止時間、學歷評估、轉學文書、I-20 與 SEVIS 轉檔。",
+ "cards": [
+  [
+   "先分情況",
+   "境外轉入",
+   "中國大陸／台灣／港澳",
+   "<p>在國內或其他國家讀大學，想轉去美國讀本科：要用境外成績申請、做學歷評估，錄取後拿新 I-20 辦學生簽證。</p>",
+   {
+    "chips": [
+     "境外成績",
+     "新簽證"
+    ],
+    "id": "topic-0",
+    "group": "route"
+   }
+  ],
+  [
+   "先分情況",
+   "境內轉校",
+   "美國境內",
+   "<p>已經在美國讀書（F-1），想換學校：錄取後由現校設定 SEVIS 轉檔日期，新校再發 I-20，一般不用重新辦簽證。</p>",
+   {
+    "chips": [
+     "SEVIS 轉檔",
+     "F-1"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student"
+    },
+    "group": "route"
+   }
+  ],
+  [
+   "先分情況",
+   "社區大學",
+   "2+2 路線",
+   "<p>先在美國社區大學讀兩年、修滿可轉學分，再轉四年制大學讀大三；加州社區大學生還有轉學錄取保證（TAG）。</p>",
+   {
+    "chips": [
+     "2+2",
+     "加州 TAG"
+    ],
+    "secondary": {
+     "label": "社區大學",
+     "href": "/zh/services/us-community-college/"
+    },
+    "group": "route"
+   }
+  ],
+  [
+   "先分情況",
+   "轉學新生",
+   "怎麼申請",
+   "<p>學分太少（一般少於一年）的人，有的學校會叫你按新生申請，高中成績和標化成績也要看。先查目標學校對「轉學生」的定義。</p>",
+   {
+    "chips": [
+     "學分少",
+     "看高中成績"
+    ],
+    "group": "route"
+   }
+  ],
+  [
+   "先分情況",
+   "值不值得",
+   "先想清楚",
+   "<p>轉學要承擔學分被砍、延畢、多花一兩年學費的風險；先算清楚能轉多少學分，再決定。</p>",
+   {
+    "chips": [
+     "學分損失",
+     "延畢風險"
+    ],
+    "group": "route"
+   }
+  ],
+  [
+   "學分要求",
+   "60學分",
+   "大三轉學",
+   "<p>加州大學、加州州立大學等，以 60 學期學分（90 學季學分）作大三轉學門檻，約等於兩年課程。</p>",
+   {
+    "chips": [
+     "60 學分",
+     "約兩年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/"
+    },
+    "id": "topic-1",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of California</p><p>加州大學轉學生多以大三程度錄取：須完成 60 學期／90 學季可轉學分。</p><p>非加州居民可轉學分平均分最低 2.8（加州居民 2.4），另須完成指定 7 門課程組合。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/\" target=\"_blank\" rel=\"noopener\">UC：Applying as a transfer</a></li></ul>",
+    "group": "credit"
+   }
+  ],
+  [
+   "學分要求",
+   "低年級轉",
+   "少於 60 學分",
+   "<p>少於 60 學分的「低年級轉學」，部分加州州立大學仍收，但通常同時看高中成績等新生條件；不是每個校區都開放。</p>",
+   {
+    "chips": [
+     "低年級",
+     "看高中"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.calstatela.edu/admissions/international-transfer-application-and-admission"
+    },
+    "group": "credit"
+   }
+  ],
+  [
+   "學分要求",
+   "學分認定",
+   "逐門審核",
+   "<p>國外修的課能否算學分、算幾分，由學校逐門審核；通識、英語寫作、數學最常被要求對口。</p>",
+   {
+    "chips": [
+     "逐門審",
+     "通識英語數學"
+    ],
+    "group": "credit"
+   }
+  ],
+  [
+   "學分要求",
+   "課程描述",
+   "準備",
+   "<p>學分審核常要英文課程描述或教學大綱；在讀期間就向學校要齊，畢業後再補很麻煩。</p>",
+   {
+    "chips": [
+     "英文大綱",
+     "提早要"
+    ],
+    "group": "credit"
+   }
+  ],
+  [
+   "學分要求",
+   "學分上限",
+   "學校規定",
+   "<p>多數大學限制可轉入學分總數，並要求在本校修滿一定學分才能畢業；具體看各校規定。</p>",
+   {
+    "chips": [
+     "有上限",
+     "本校最低學分"
+    ],
+    "group": "credit"
+   }
+  ],
+  [
+   "申請系統",
+   "通用申請",
+   "Common App",
+   "<p>Common App 有專門的轉學版本，數百所大學使用；2026–27 申請季於 2026 年 7 月 31 日開放。</p>",
+   {
+    "chips": [
+     "轉學版",
+     "7 月 31 日開"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://help.liaisonedu.com/The_Common_App_for_transfer_Applicant_Help_Center/Starting_Your_Common_App_for_transfer/1_Getting_Started_with_Your_Common_App_for_transfer/1_Application_Cycle_Dates_and_Fees"
+    },
+    "id": "topic-2",
+    "group": "system"
+   }
+  ],
+  [
+   "申請系統",
+   "加州大學",
+   "UC 系統",
+   "<p>加州大學轉學用自家系統：8 月 1 日開放填寫，秋季入學在前一年 10 月 1 日至 11 月 30 日遞交。</p>",
+   {
+    "chips": [
+     "自家系統",
+     "11 月 30 日"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/"
+    },
+    "group": "system"
+   }
+  ],
+  [
+   "申請系統",
+   "加州州立",
+   "CSU 系統",
+   "<p>加州州立大學國際轉學，秋季一般在前一年 10 月 1 日至 11 月 30 日遞交；春季只有部分校區開放。</p>",
+   {
+    "chips": [
+     "10–11 月",
+     "春季有限"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.calstatela.edu/admissions/international-transfer-application-and-admission"
+    },
+    "group": "system"
+   }
+  ],
+  [
+   "申請系統",
+   "其他平台",
+   "Coalition 等",
+   "<p>部分學校用 Coalition（Scoir）或學校自建系統，例如哥倫比亞大學 2027 年轉學用 Coalition，3 月 1 日截止。</p>",
+   {
+    "chips": [
+     "Coalition",
+     "學校自建"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://undergrad.admissions.columbia.edu/updates/transfer-app-available"
+    },
+    "group": "system"
+   }
+  ],
+  [
+   "申請系統",
+   "申請費用",
+   "費用",
+   "<p>每所學校各收申請費，部分可申請減免；學歷評估、成績寄送、語言考試另計。</p>",
+   {
+    "chips": [
+     "逐校收費",
+     "可申減免"
+    ],
+    "group": "system"
+   }
+  ],
+  [
+   "時間節點",
+   "秋季截止",
+   "秋季入學",
+   "<p>秋季轉學最常見在當年 3 月前後截止；常春藤多為 3 月 1 日至 3 月 15 日。</p>",
+   {
+    "chips": [
+     "3 月前後",
+     "常春藤 3 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.cornell.edu/transfer-option-applicants"
+    },
+    "id": "topic-3",
+    "group": "timeline"
+   }
+  ],
+  [
+   "時間節點",
+   "加州提早",
+   "加州",
+   "<p>加州大學、加州州立秋季轉學要在前一年 11 月 30 日前遞交，比多數學校早 3 個月，最容易錯過。</p>",
+   {
+    "chips": [
+     "前一年 11 月",
+     "最早"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/"
+    },
+    "group": "timeline"
+   }
+  ],
+  [
+   "時間節點",
+   "春季轉學",
+   "春季入學",
+   "<p>部分學校收春季轉學，申請多在前一年秋季；例如華盛頓大學（聖路易斯）春季轉學申請 9 月 1 日開放。</p>",
+   {
+    "chips": [
+     "前一年秋",
+     "少數學校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.washu.edu/"
+    },
+    "group": "timeline"
+   }
+  ],
+  [
+   "時間節點",
+   "期中報告",
+   "Mid-term Report",
+   "<p>不少學校要本學期的期中報告，列出在修課程和中期表現，盡量接近截止日交。</p>",
+   {
+    "chips": [
+     "在修課程",
+     "接近截止交"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.cornell.edu/transfer-option-applicants"
+    },
+    "group": "timeline"
+   }
+  ],
+  [
+   "時間節點",
+   "放榜時間",
+   "錄取",
+   "<p>加州大學轉學一般 3–4 月放榜、6 月 1 日前確認入讀；其他學校多在 4–5 月。</p>",
+   {
+    "chips": [
+     "3–5 月",
+     "確認入讀"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-transfer/"
+    },
+    "group": "timeline"
+   }
+  ],
+  [
+   "材料文書",
+   "大學成績",
+   "成績單",
+   "<p>所有讀過的大學成績單都要交，連同成績制度說明；未畢業也要交到目前為止的成績。</p>",
+   {
+    "chips": [
+     "全部大學",
+     "含成績制度"
+    ],
+    "group": "docs"
+   }
+  ],
+  [
+   "材料文書",
+   "學歷評估",
+   "逐門評估",
+   "<p>轉學生通常要第三方「逐門課」評估報告（course-by-course），常見機構有 WES、ECE，以學校指定為準。</p>",
+   {
+    "chips": [
+     "逐門課",
+     "WES／ECE"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://calpoly.edu/admissions/international-student/selection-criteria/international-academic-evaluations"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Cal Poly</p><p>國際轉學申請人須提交國際學歷評估。</p><p>新生要求「逐份文件」報告，轉學生則要求「逐門課」報告。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://calpoly.edu/admissions/international-student/selection-criteria/international-academic-evaluations\" target=\"_blank\" rel=\"noopener\">Cal Poly：International Academic Evaluations</a></li></ul>",
+    "group": "docs"
+   }
+  ],
+  [
+   "材料文書",
+   "學校報告",
+   "College Report",
+   "<p>由現讀大學的輔導員或教務人員填寫，證明在校身分和紀律紀錄；要提早找學校聯絡人。</p>",
+   {
+    "chips": [
+     "學校填寫",
+     "提早聯絡"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.cornell.edu/transfer-option-applicants"
+    },
+    "group": "docs"
+   }
+  ],
+  [
+   "材料文書",
+   "轉學文書",
+   "為什麼轉",
+   "<p>轉學文書核心是「為什麼要轉、為什麼是這所」，要具體到課程、教授、資源，不要罵現在的學校。</p>",
+   {
+    "chips": [
+     "轉學理由",
+     "對口課程"
+    ],
+    "group": "docs"
+   }
+  ],
+  [
+   "材料文書",
+   "教授推薦",
+   "推薦信",
+   "<p>轉學看大學表現，推薦信一般找大學教授，最好是專業課老師。</p>",
+   {
+    "chips": [
+     "大學教授",
+     "專業課"
+    ],
+    "group": "docs"
+   }
+  ],
+  [
+   "材料文書",
+   "語言成績",
+   "英語",
+   "<p>非英語母語者多要托福、雅思或多鄰國等英語成績；分數線按學校，部分學校可用大學英語課豁免。</p>",
+   {
+    "chips": [
+     "托福雅思",
+     "可能豁免"
+    ],
+    "group": "docs"
+   }
+  ],
+  [
+   "選校難度",
+   "名校名額",
+   "名額",
+   "<p>頂尖大學每年收轉學生的名額很少，錄取率常比新生還低；別把名校當唯一目標。</p>",
+   {
+    "chips": [
+     "名額少",
+     "要有梯度"
+    ],
+    "group": "select"
+   }
+  ],
+  [
+   "選校難度",
+   "GPA門檻",
+   "加州大學",
+   "<p>加州大學非加州居民轉學 GPA 最低 2.8；熱門校區更高，例如洛杉磯分校列明可轉 GPA 3.2 以上。</p>",
+   {
+    "chips": [
+     "最低 2.8",
+     "熱門更高"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.ucla.edu/transfer"
+    },
+    "group": "select"
+   }
+  ],
+  [
+   "選校難度",
+   "加州TAG",
+   "轉學保證",
+   "<p>加州大學轉學錄取保證（TAG）只給加州社區大學學生，要在社區大學修滿 30 個加州大學可轉學分；有境外課程的國際生也可申請。</p>",
+   {
+    "chips": [
+     "加州社區大學",
+     "30 學分"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://uctap.universityofcalifornia.edu/students/index.cfm"
+    },
+    "group": "select"
+   }
+  ],
+  [
+   "選校難度",
+   "選校梯度",
+   "策略",
+   "<p>衝刺、匹配、保底各選幾所，保底校要確認學分認定寬鬆、專業有位。</p>",
+   {
+    "chips": [
+     "衝穩保",
+     "看學分認定"
+    ],
+    "group": "select"
+   }
+  ],
+  [
+   "選校難度",
+   "熱門專業",
+   "專業",
+   "<p>電腦、商科等熱門專業轉學名額更緊，部分學校要求轉入前修完指定先修課。</p>",
+   {
+    "chips": [
+     "先修課",
+     "名額更緊"
+    ],
+    "group": "select"
+   }
+  ],
+  [
+   "簽證身分",
+   "新I-20",
+   "境外轉入",
+   "<p>境外轉入的學生錄取後拿新 I-20，繳 SEVIS 費並面簽 F-1 學生簽證。</p>",
+   {
+    "chips": [
+     "I-20",
+     "F-1 簽證"
+    ],
+    "secondary": {
+     "label": "美國簽證",
+     "href": "/zh/services/us-visa-support/"
+    },
+    "group": "visa"
+   }
+  ],
+  [
+   "簽證身分",
+   "SEVIS轉檔",
+   "境內轉校",
+   "<p>境內轉校由現校國際學生辦公室設定轉檔日期；轉檔日後舊校不再管理你的紀錄，新校才能發新 I-20。</p>",
+   {
+    "chips": [
+     "轉檔日期",
+     "新校發 I-20"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Study in the States（DHS）</p><p>F-1 學生可轉到另一所學校或課程。</p><p>轉檔日到達後，原校 DSO 不能再存取你的 SEVIS 紀錄，新校 DSO 可為你製作新的 I-20。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://studyinthestates.dhs.gov/instructions-for-transferring-to-another-school-as-an-f-1-student\" target=\"_blank\" rel=\"noopener\">Study in the States：Transferring as an F-1 student</a></li></ul>",
+    "group": "visa"
+   }
+  ],
+  [
+   "簽證身分",
+   "OPT影響",
+   "境內轉校",
+   "<p>正在做 OPT 的人，轉檔日一到 OPT 就結束；轉檔日要排在最後工作日之後。</p>",
+   {
+    "chips": [
+     "OPT 終止",
+     "排好日期"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ice.gov/sevis/f1-transfers"
+    },
+    "group": "visa"
+   }
+  ],
+  [
+   "簽證身分",
+   "財力證明",
+   "I-20",
+   "<p>新校發 I-20 前要財力證明，金額按新校學費和生活費重新計算。</p>",
+   {
+    "chips": [
+     "按新校計",
+     "重新準備"
+    ],
+    "group": "visa"
+   }
+  ],
+  [
+   "OTC服務",
+   "背景評估",
+   "OTC",
+   "<p>先看在讀學校、已修學分、GPA、英語和目標專業，判斷適合秋季還是春季轉、轉大二還是大三。</p>",
+   {
+    "chips": [
+     "學分",
+     "GPA"
+    ],
+    "group": "otc"
+   }
+  ],
+  [
+   "OTC服務",
+   "選校清單",
+   "OTC",
+   "<p>按學分認定、GPA 門檻、專業名額和預算排出衝、穩、保清單，包括加州及非加州學校。</p>",
+   {
+    "chips": [
+     "衝穩保",
+     "學分認定"
+    ],
+    "group": "otc"
+   }
+  ],
+  [
+   "OTC服務",
+   "文書遞交",
+   "OTC",
+   "<p>梳理轉學理由和經歷、協調學校報告與期中報告、整理學歷評估及遞交；內容由學生本人確認。</p>",
+   {
+    "chips": [
+     "轉學文書",
+     "學校報告"
+    ],
+    "group": "otc"
+   }
+  ],
+  [
+   "OTC服務",
+   "收費說明",
+   "OTC",
+   "<p>有佣金合作的院校免代辦費；沒有佣金的，收一站式申請費 ¥2,800，不限國家、學校、專業數量，含文書、翻譯、推薦信。申請費、評估費等第三方費用自付。</p>",
+   {
+    "chips": [
+     "佣金校免費",
+     "一站式 ¥2,800"
+    ],
+    "noteLabel": "說明",
+    "note": "OTC 不保證錄取或學分認定結果。",
+    "group": "otc"
+   }
+  ]
+ ],
+ "groups": [
+  {
+   "id": "route",
+   "label": "先分情況",
+   "desc": "境外轉入、境內轉校、社區大學與重新申請",
+   "heroNote": "先看自己屬哪種",
+   "anchor": "sec-route"
+  },
+  {
+   "id": "credit",
+   "label": "學分要求",
+   "desc": "60 學分門檻、低年級轉學與學分認定",
+   "heroNote": "60 學分算大三",
+   "anchor": "sec-credit"
+  },
+  {
+   "id": "system",
+   "label": "申請系統",
+   "desc": "Common App、加州大學、加州州立與學校自有系統",
+   "heroNote": "按學校分系統",
+   "anchor": "sec-system"
+  },
+  {
+   "id": "timeline",
+   "label": "時間節點",
+   "desc": "秋季、春季截止與期中報告",
+   "heroNote": "秋季多在 3 月截止",
+   "anchor": "sec-timeline"
+  },
+  {
+   "id": "docs",
+   "label": "材料文書",
+   "desc": "成績單、學歷評估、學校報告與轉學文書",
+   "heroNote": "逐門課評估",
+   "anchor": "sec-docs"
+  },
+  {
+   "id": "select",
+   "label": "選校難度",
+   "desc": "名校名額、GPA 門檻與梯度",
+   "heroNote": "名校轉學名額少",
+   "anchor": "sec-select"
+  },
+  {
+   "id": "visa",
+   "label": "簽證身分",
+   "desc": "I-20、SEVIS 轉檔、財力與 OPT",
+   "heroNote": "境內境外不同",
+   "anchor": "sec-visa"
+  },
+  {
+   "id": "otc",
+   "label": "OTC服務",
+   "desc": "評估、選校、文書遞交與收費",
+   "heroNote": "佣金院校免代辦費",
+   "anchor": "sec-otc"
+  }
+ ]
+}
