@@ -1,0 +1,1041 @@
+{
+ "slug": "hku-university",
+ "name": "香港大學",
+ "sub": "HKU｜本科・醫科・高考・碩士",
+ "summary": "港大申請資料：2027 年各學院 IB／A-level／AP 預期最低分、醫科化學與粵語要求、高考入學、雅思、學費與獎學金、碩士分輪截止，以及 OTC 選校、遞交、文書和面試服務。",
+ "summaryZh": "香港大學申請：2027 年本科各學院 A-level／IB 預期最低分、醫科要求、高考入學、雅思、學費獎學金、碩士截止日期，及 OTC 申請服務。",
+ "audience": "準備報港大本科的 A-level、IB、AP 學生及內地高考生；想讀港大醫科、商科、法律、工程的同學；申請港大授課碩士的本科生。",
+ "items": [
+  [
+   "選校定位",
+   "對照各課程最低分排序。"
+  ],
+  [
+   "本科遞交",
+   "Non-JUPAS 材料與核對。"
+  ],
+  [
+   "港碩申請",
+   "分輪遞交與文書。"
+  ],
+  [
+   "面試輔導",
+   "醫商工面試模擬。"
+  ]
+ ],
+ "materials": "現讀課程及預估成績、目標專業、語言成績（如有）、活動及獎項、計劃入學年份。",
+ "english": "THE UNIVERSITY OF HONG KONG",
+ "line": "Undergraduate / Medicine / Taught Masters",
+ "related": "/zh/services/hong-kong-taught-masters/",
+ "relatedName": "港碩申請",
+ "feeScope": "港大屬頂尖港校，不在免費代辦範圍；按申請課程數量和學生背景逐項報價，開始前書面確認服務內容與時間。",
+ "thirdPartyCosts": "港大申請費、語言考試、成績寄送、翻譯公證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證面試邀請或錄取；申請由學生本人帳號遞交，資料由本人確認。",
+ "path": "/zh/universities/hong-kong/university-of-hong-kong/",
+ "titleZh": "香港大學申請｜2027 本科 A-level／IB 要求、醫科、學費獎學金、碩士截止｜海外督導 OTC",
+ "shareImageZh": "/assets/social/hku-university-share-20261204.png",
+ "socialImageVersion": "v=20261204-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-04",
+ "intro": "港大 2027 年入學競爭比往年更緊：醫科國際生預期最低分 A-level 4A*、IB 43 分，商科和法律 3A*；非本地本科學費升到每年 HK$25–28 萬，醫牙 HK$59 萬。本頁按學院整理入學最低分、醫科化學及粵語要求、高考入學、英語、學費獎學金和碩士截止日期，每項附港大官方連結；最後是 OTC 可以幫你做的部分。",
+ "groups": [
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、學科、教學語言與申請渠道",
+   "heroNote": "QS 2027 全球第 11",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "ug",
+   "label": "本科要求",
+   "desc": "各學院 2027 年 IB／A-level／AP 預期最低分",
+   "heroNote": "醫科 4A*、商科 3A*",
+   "anchor": "sec-ug"
+  },
+  {
+   "id": "med",
+   "label": "醫科專區",
+   "desc": "化學必修、粵語、面試日期與學費",
+   "heroNote": "Chem 必修",
+   "anchor": "sec-med"
+  },
+  {
+   "id": "gaokao",
+   "label": "高考入學",
+   "desc": "內地本科生入學計劃與多元卓越",
+   "heroNote": "不設省份名額",
+   "anchor": "sec-gaokao"
+  },
+  {
+   "id": "lang",
+   "label": "語言面試",
+   "desc": "雅思、其他英語資歷、第二語言與面試",
+   "heroNote": "雅思 6.5",
+   "anchor": "sec-lang"
+  },
+  {
+   "id": "fees",
+   "label": "學費資助",
+   "desc": "2027/28 學費與入學獎學金",
+   "heroNote": "非理科 HK$25 萬／年",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "tpg",
+   "label": "碩士申請",
+   "desc": "授課碩士申請費、分輪截止與研究學位",
+   "heroNote": "申請費 HK$780",
+   "anchor": "sec-tpg"
+  },
+  {
+   "id": "dates",
+   "label": "時間節點",
+   "desc": "國際生開放、首輪評審與滾動錄取",
+   "heroNote": "11 月 25 日首輪",
+   "anchor": "sec-dates"
+  },
+  {
+   "id": "otc",
+   "label": "OTC服務",
+   "desc": "選校、遞交、文書、面試與費用",
+   "heroNote": "按課程逐項報價",
+   "anchor": "sec-otc"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "世界排名",
+   "全球",
+   "<p>QS 2027 世界大學排名第 11 位，連續兩年排第 11，是香港排名最高的大學。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "QS 第 11",
+     "連續兩年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hku.hk/press/c_news_detail_29178.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · hku.hk 新聞稿</p><p>QS 於 2026 年 6 月 18 日公佈 2027 年世界大學排名，港大連續第二年排全球第 11 位。</p><p>同屆中大升至第 18 位，首次有兩所香港大學同入全球前 20。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://hku.hk/press/c_news_detail_29178.html\" target=\"_blank\" rel=\"noopener\">港大新聞稿（中文）</a></li></ul>",
+    "id": "hku-0"
+   }
+  ],
+  [
+   "學校概況",
+   "亞洲排名",
+   "亞洲",
+   "<p>QS 亞洲大學排名 2026 位列第一，超過北大、新加坡國立及南洋理工。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "亞洲第 1",
+     "QS Asia 2026"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.keynotes.hku.hk/tag/university-rankings/"
+    },
+    "id": "hku-1"
+   }
+  ],
+  [
+   "學校概況",
+   "強勢學科",
+   "學科",
+   "<p>QS 2026 學科排名：51 個細分學科中 29 個入全球前 50、8 個入前 20；教育學全球第 5，數據科學與 AI 第 18。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "教育 第 5",
+     "AI 第 18",
+     "8 科前 20"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hku.hk/press/news_detail_29015.html"
+    },
+    "id": "hku-2"
+   }
+  ],
+  [
+   "學校概況",
+   "教學語言",
+   "全校",
+   "<p>全英文授課；本科另有第二語言要求。醫科 MBBS 學生必須能聽講廣東話。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "英文授課",
+     "醫科要粵語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://med.hku.hk/ugadmissions2020/mbbsfaq.html"
+    },
+    "id": "hku-3"
+   }
+  ],
+  [
+   "學校概況",
+   "申請渠道",
+   "本科",
+   "<p>本科分三條路：國際資歷（A-level、IB、AP 等，Non-JUPAS）、內地高考、香港 DSE（JUPAS）。三條路互不相通，按現讀課程選。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "Non-JUPAS",
+     "高考",
+     "JUPAS"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications"
+    },
+    "id": "hku-4"
+   }
+  ],
+  [
+   "學校概況",
+   "親自遞交",
+   "提醒",
+   "<p>港大聲明：非本地申請人須自己向大學遞交申請；網上聲稱「找中介可低分、免雅思直錄」的說法不實。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "本人遞交",
+     "無捷徑"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications"
+    },
+    "noteLabel": "說明",
+    "note": "OTC 協助準備及核對，申請以學生本人帳號遞交，不承諾錄取。",
+    "id": "hku-5"
+   }
+  ],
+  [
+   "本科要求",
+   "醫科 MBBS",
+   "國際資歷",
+   "<p>內外全科醫學士 MBBS：IB 43 分／A-level 4A*／6AP（5 分）+ SAT 1500。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 43",
+     "4A*",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>內外全科醫學士 MBBS 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 43 分；GCE A-level／International A-level 4A*；SAT／AP 6AP（5 分）+ SAT 1500。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-6"
+   }
+  ],
+  [
+   "本科要求",
+   "牙醫 BDS",
+   "國際資歷",
+   "<p>牙醫學士 BDS：IB 41 分／A-level 2A*1A／3AP（5 分）+ SAT 1510 或 5AP（5 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 41",
+     "2A*1A",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>牙醫學士 BDS 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 41 分；GCE A-level／International A-level 2A*1A；SAT／AP 3AP（5 分）+ SAT 1510 或 5AP（5 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-7"
+   }
+  ],
+  [
+   "本科要求",
+   "藥劑生醫",
+   "國際資歷",
+   "<p>藥劑學士 BPharm、生物醫學 BBiomedSc：IB 39 分／A-level 3A*／3AP（3 分）+ SAT 1400 或 5AP（3 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 39",
+     "3A*",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>藥劑學士 BPharm、生物醫學 BBiomedSc 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 39 分；GCE A-level／International A-level 3A*；SAT／AP 3AP（3 分）+ SAT 1400 或 5AP（3 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-8"
+   }
+  ],
+  [
+   "本科要求",
+   "商科經濟",
+   "國際資歷",
+   "<p>工商管理 BBA、BBA（會計及金融）、經濟及金融：IB 38 分／A-level 3A*／4AP（5 分）+ SAT 1500 或 6AP（5 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 38",
+     "3A*",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>工商管理 BBA、BBA（會計及金融）、經濟及金融 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 38 分；GCE A-level／International A-level 3A*；SAT／AP 4AP（5 分）+ SAT 1500 或 6AP（5 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-9"
+   }
+  ],
+  [
+   "本科要求",
+   "法律 LLB",
+   "國際資歷",
+   "<p>法學士 LLB：IB 40 分／A-level 3A*／3AP（5 分）+ SAT 1500 或 5AP（5 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 40",
+     "3A*",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>法學士 LLB 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 40 分；GCE A-level／International A-level 3A*；SAT／AP 3AP（5 分）+ SAT 1500 或 5AP（5 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-10"
+   }
+  ],
+  [
+   "本科要求",
+   "計算數據",
+   "國際資歷",
+   "<p>計算與數據科學學院課程：IB 38 分／A-level 2A*1A／3AP（5 分）+ SAT 1400 或 3AP（5 分）+ 2AP（4 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 38",
+     "2A*1A",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>計算與數據科學學院課程 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 38 分；GCE A-level／International A-level 2A*1A；SAT／AP 3AP（5 分）+ SAT 1400 或 3AP（5 分）+ 2AP（4 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-11"
+   }
+  ],
+  [
+   "本科要求",
+   "工程 BEng",
+   "國際資歷",
+   "<p>工學士（以土木工程為例）：IB 34 分／A-level 1A*2A／3AP（4 分）+ SAT 1500 或 3AP（4 分）+ 2AP（3 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 34",
+     "1A*2A",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>工學士（以土木工程為例） 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 34 分；GCE A-level／International A-level 1A*2A；SAT／AP 3AP（4 分）+ SAT 1500 或 3AP（4 分）+ 2AP（3 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-12"
+   }
+  ],
+  [
+   "本科要求",
+   "理學 BSc",
+   "國際資歷",
+   "<p>理學士 BSc：IB 34 分／A-level 1A*2A／3AP（5 分）+ SAT 1400 或 3AP（5 分）+ 2AP（4 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 34",
+     "1A*2A",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>理學士 BSc 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 34 分；GCE A-level／International A-level 1A*2A；SAT／AP 3AP（5 分）+ SAT 1400 或 3AP（5 分）+ 2AP（4 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-13"
+   }
+  ],
+  [
+   "本科要求",
+   "文社科",
+   "國際資歷",
+   "<p>文學士 BA 34 分；社會科學 BSocSc 35 分：IB 34–35 分／A-level 1A*2A／SAT 1380–1460 + 3AP 或 5AP。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 34–35",
+     "1A*2A",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>文學士 BA 34 分；社會科學 BSocSc 35 分 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 34–35 分；GCE A-level／International A-level 1A*2A；SAT／AP SAT 1380–1460 + 3AP 或 5AP。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-14"
+   }
+  ],
+  [
+   "本科要求",
+   "護理建築",
+   "國際資歷",
+   "<p>護理 BNurs、建築學 BA(AS)：IB 34 分／A-level 1A*2A／3AP（3 分）+ SAT 1380 或 5AP（3 分）。屬「預期最低分」，達標不保證錄取。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 34",
+     "1A*2A",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（2027 國際生入學資料）</p><p>護理 BNurs、建築學 BA(AS) 2027 年入學的預期最低分（Expected Lower Boundary）：IB Diploma 34 分；GCE A-level／International A-level 1A*2A；SAT／AP 3AP（3 分）+ SAT 1380 或 5AP（3 分）。</p><p>港大說明，高於預期最低分也不保證錄取；各課程另有科目要求。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-International-Admissions-Information-2027.pdf\" target=\"_blank\" rel=\"noopener\">HKU International Admissions Information 2027（PDF）</a></li></ul>",
+    "id": "hku-15"
+   }
+  ],
+  [
+   "本科要求",
+   "年齡條款",
+   "成人",
+   "<p>入學年 9 月 1 日或之前滿 25 歲，視為已符合大學一般入學要求；但仍要過課程本身的篩選。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "滿 25 歲",
+     "不保證錄取"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications"
+    },
+    "id": "hku-16"
+   }
+  ],
+  [
+   "醫科專區",
+   "必修化學",
+   "MBBS",
+   "<p>化學是報港大醫科的必修科，沒有認可的化學成績不會被考慮。A-level 第二、三科多配生物、物理或數學。</p>",
+   {
+    "group": "med",
+    "chips": [
+     "Chem 必修",
+     "Bio 建議"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://med.hku.hk/ugadmissions2020/mbbsfaq.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · med.hku.hk（MBBS FAQ）</p><p>報讀 MBBS 必須修讀高中化學並持有認可的化學資歷，才會被考慮。</p><p>MBBS 學生必須能以廣東話聽講；錄取沒有固定分數線。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://med.hku.hk/ugadmissions2020/mbbsfaq.html\" target=\"_blank\" rel=\"noopener\">HKUMed MBBS FAQ</a></li></ul>",
+    "id": "hku-17"
+   }
+  ],
+  [
+   "醫科專區",
+   "物理商科",
+   "選科",
+   "<p>目標醫科，第四科選物理比商科更合適：理科組合更貼近課程要求，也方便同時報其他醫學相關課程。</p>",
+   {
+    "group": "med",
+    "chips": [
+     "Phy 優先",
+     "理科組合"
+    ],
+    "noteLabel": "說明",
+    "note": "OTC 建議，具體以各校公布的科目要求為準。",
+    "id": "hku-18"
+   }
+  ],
+  [
+   "醫科專區",
+   "粵語要求",
+   "MBBS",
+   "<p>MBBS 學生須能聽講廣東話，臨床實習要和本地病人溝通；不懂粵語的同學要提早評估。</p>",
+   {
+    "group": "med",
+    "chips": [
+     "聽講粵語",
+     "臨床溝通"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://med.hku.hk/ugadmissions2020/mbbsfaq.html"
+    },
+    "id": "hku-19"
+   }
+  ],
+  [
+   "醫科專區",
+   "醫科面試",
+   "MBBS",
+   "<p>國際生 MBBS 面試日：2026 年 12 月 15、16 日，2027 年 3 月 31 日、7 月 12 日、8 月 20 日，按遞交批次安排。</p>",
+   {
+    "group": "med",
+    "chips": [
+     "5 個面試日",
+     "分批"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications/interview"
+    },
+    "id": "hku-20"
+   }
+  ],
+  [
+   "醫科專區",
+   "醫牙學費",
+   "2027/28",
+   "<p>2027/28 入學的非本地醫科、牙科本科生學費每年 HK$590,000，約為其他課程的兩倍多。</p>",
+   {
+    "group": "med",
+    "chips": [
+     "HK$590,000",
+     "每年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/fees-and-scholarships/fees"
+    },
+    "id": "hku-21"
+   }
+  ],
+  [
+   "高考入學",
+   "內地計劃",
+   "全國",
+   "<p>內地本科生入學計劃全國招生，各省市不設名額上限，擇優錄取；所有本科專業都招內地生，不限文理、無選科要求。</p>",
+   {
+    "group": "gaokao",
+    "chips": [
+     "不設名額",
+     "無選科要求"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/mainland"
+    },
+    "id": "hku-22"
+   }
+  ],
+  [
+   "高考入學",
+   "多元卓越",
+   "提前選拔",
+   "<p>多元卓越入學計劃：表現優秀者高考前可獲加分，特別突出者可拿有條件錄取。高考前沒參加面試即視為放棄。</p>",
+   {
+    "group": "gaokao",
+    "chips": [
+     "高考加分",
+     "條件錄取"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/zh-hans/apply/mainland"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · admissions.hku.hk（內地高考）</p><p>上屆時間：10 月 6 日網申開放；12 月 31 日首輪截止；1–2 月起分批面試；3 月 20 日截止；5 月公布結果。</p><p>2027 屆具體日期以港大公布為準。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.hku.hk/zh-hans/apply/mainland\" target=\"_blank\" rel=\"noopener\">港大內地高考招生</a></li></ul>",
+    "id": "hku-23"
+   }
+  ],
+  [
+   "高考入學",
+   "網上面試",
+   "高考生",
+   "<p>先按報名材料初審，合格者獲邀線上面試，再結合高考成績錄取。</p>",
+   {
+    "group": "gaokao",
+    "chips": [
+     "初審",
+     "線上面試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/zh-hans/apply/mainland"
+    },
+    "id": "hku-24"
+   }
+  ],
+  [
+   "高考入學",
+   "聯合課程",
+   "高考生",
+   "<p>高考生除港大本科外，亦可報港大與海外名校合辦的聯合本科課程，報考流程另計。</p>",
+   {
+    "group": "gaokao",
+    "chips": [
+     "雙學位",
+     "另行報考"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/mainland"
+    },
+    "id": "hku-25"
+   }
+  ],
+  [
+   "語言面試",
+   "雅思要求",
+   "英語",
+   "<p>雅思學術類總分 6.5 或以上，同一次考試取得，須在入學前兩年內考；不接受 IELTS Indicator／Online。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "IELTS 6.5",
+     "兩年有效"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement"
+    },
+    "secondary": {
+     "label": "雅思課程",
+     "href": "/zh/services/ielts-coaching/"
+    },
+    "id": "hku-26"
+   }
+  ],
+  [
+   "語言面試",
+   "其他英語",
+   "英語",
+   "<p>GCSE／IGCSE 英語 C 級、IB 英語、托福等也可滿足英語要求，各資歷標準見官方列表；2026 年 1 月 21 日後的托福適用新標準。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "GCSE C",
+     "托福新制"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement"
+    },
+    "id": "hku-27"
+   }
+  ],
+  [
+   "語言面試",
+   "第二語言",
+   "本科",
+   "<p>國際資歷申請人另有第二語言要求，例如在國家考試中通過一門英語以外的語言科。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "非英語科",
+     "另行核對"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications"
+    },
+    "id": "hku-28"
+   }
+  ],
+  [
+   "語言面試",
+   "面試時間",
+   "各學院",
+   "<p>部分課程設面試：商學院 BBA(IBGM)、QFin 2026 年 12 月起；工程多個課程 2027 年 1 月下旬至 3 月；牙醫 1 月下旬。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "12 月起",
+     "1–3 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications/interview"
+    },
+    "id": "hku-29"
+   }
+  ],
+  [
+   "學費資助",
+   "非理科費",
+   "2027/28",
+   "<p>2027/28 入學非本地生，文、社科、商科等非 STEM 課程每年 HK$250,000。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "HK$250,000",
+     "每年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/fees-and-scholarships/fees"
+    },
+    "id": "hku-30"
+   }
+  ],
+  [
+   "學費資助",
+   "理科學費",
+   "2027/28",
+   "<p>STEM 學院課程（理、工、計算等）非本地生每年 HK$280,000。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "HK$280,000",
+     "STEM"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/fees-and-scholarships/fees"
+    },
+    "id": "hku-31"
+   }
+  ],
+  [
+   "學費資助",
+   "本地學費",
+   "2027/28",
+   "<p>合資格政府資助的本地生，所有課程每年 HK$49,500。持學生簽證者按非本地生收費。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "HK$49,500",
+     "本地生"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/fees-and-scholarships/fees"
+    },
+    "id": "hku-32"
+   }
+  ],
+  [
+   "學費資助",
+   "5A* 全獎",
+   "A-level",
+   "<p>A-level／International A-level 同一學年考到 5A* 並獲錄取，可獲全額學費獎學金。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "5A*",
+     "全額學費"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/taxonomy/term/52?page=1"
+    },
+    "id": "hku-33"
+   }
+  ],
+  [
+   "學費資助",
+   "入學獎學",
+   "國際生",
+   "<p>國際資歷申請人自動獲考慮入學獎學金，最高可達全額學費加住宿及生活津貼，按學業表現逐年續期。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "自動考慮",
+     "可達全額"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/events/hku-scholarships-info-session"
+    },
+    "id": "hku-34"
+   }
+  ],
+  [
+   "碩士申請",
+   "申請費用",
+   "授課碩士",
+   "<p>2027 年入學授課碩士每個申請 HK$780，不退款；可報多個課程，每個分開交費。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "HK$780",
+     "每課程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://masters.hkubs.hku.hk/articles/application_procedures"
+    },
+    "secondary": {
+     "label": "港碩申請",
+     "href": "/zh/services/hong-kong-taught-masters/"
+    },
+    "id": "hku-35"
+   }
+  ],
+  [
+   "碩士申請",
+   "計算數據",
+   "碩士",
+   "<p>計算與數據科學學院：主輪 2026 年 12 月 1 日截止，補錄輪 2027 年 4 月 30 日；學院聲明不授權任何中介招生。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "12/1 主輪",
+     "4/30 補錄"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ecom-icom.hku.hk/Admission/application"
+    },
+    "id": "hku-36"
+   }
+  ],
+  [
+   "碩士申請",
+   "工程碩士",
+   "碩士",
+   "<p>工程學院 MSc：主輪 2027 年 1 月 4 日中午截止，補錄輪 4 月 9 日。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "1/4 主輪",
+     "4/9 補錄"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mscadmissions.engg.hku.hk/?p=379"
+    },
+    "id": "hku-37"
+   }
+  ],
+  [
+   "碩士申請",
+   "商學碩士",
+   "碩士",
+   "<p>商學院 2027 入學多輪招生已開放：會計、金融、經濟、商業分析、市場營銷等，截止後兩個工作日內上傳文件。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "分輪招生",
+     "兩日補件"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://masters.hkubs.hku.hk/?p=13926"
+    },
+    "id": "hku-38"
+   }
+  ],
+  [
+   "碩士申請",
+   "電腦碩費",
+   "碩士",
+   "<p>MSc Computer Science 2026/27 非本地生學費 HK$334,800；AI 方向 HK$375,000。2027/28 以學院公布為準。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "HK$334,800",
+     "參考上屆"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://master.cds.hku.hk/?p=4376"
+    },
+    "id": "hku-39"
+   }
+  ],
+  [
+   "碩士申請",
+   "研究學位",
+   "MPhil/PhD",
+   "<p>MPhil、PhD 要先聯絡導師、寫研究計劃，流程與授課碩士不同。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "導師聯繫",
+     "研究計劃"
+    ],
+    "secondary": {
+     "label": "研究學位",
+     "href": "/zh/services/hong-kong-research-degree-application/"
+    },
+    "id": "hku-40"
+   }
+  ],
+  [
+   "時間節點",
+   "網申開放",
+   "國際生",
+   "<p>2027 年入學國際／Non-JUPAS 申請 2026 年 9 月 23 日開放。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "9 月 23 日",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/apply/international-qualifications"
+    },
+    "id": "hku-41"
+   }
+  ],
+  [
+   "時間節點",
+   "首輪評審",
+   "國際生",
+   "<p>2026 年 11 月 25 日中午前遞交的申請進入首輪評審；之後按名額滾動錄取，越早越好。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "11/25 首輪",
+     "之後滾動"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU_General_Information_NJ_2027.pdf"
+    },
+    "id": "hku-42"
+   }
+  ],
+  [
+   "時間節點",
+   "滾動錄取",
+   "國際生",
+   "<p>首輪截止後遞交的申請仍會處理，但視乎課程餘額；熱門課程首輪已發出大部分 offer。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "視乎餘額",
+     "盡早遞交"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/zh-hant/node/137"
+    },
+    "id": "hku-43"
+   }
+  ],
+  [
+   "OTC服務",
+   "選校定位",
+   "OTC",
+   "<p>按現讀課程、預估成績和目標專業，對照港大各課程最低分，定衝刺、穩妥、保底課程。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "對照分數",
+     "排序課程"
+    ],
+    "secondary": {
+     "label": "預估評估",
+     "href": "/zh/services/a-level-predicted-grade-assessment/"
+    },
+    "id": "hku-44"
+   }
+  ],
+  [
+   "OTC服務",
+   "本科遞交",
+   "OTC",
+   "<p>Non-JUPAS 申請整理：填表、成績及語言證明、個人陳述、學校推薦，核對後由學生本人帳號遞交。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "Non-JUPAS",
+     "本人遞交"
+    ],
+    "secondary": {
+     "label": "院校申請",
+     "href": "/zh/services/university-application-advisory/"
+    },
+    "id": "hku-45"
+   }
+  ],
+  [
+   "OTC服務",
+   "港碩申請",
+   "OTC",
+   "<p>授課碩士選課、文書、推薦信和分輪遞交；港大屬頂尖港校，按課程逐項報價。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "選課",
+     "分輪遞交"
+    ],
+    "secondary": {
+     "label": "港碩申請",
+     "href": "/zh/services/hong-kong-taught-masters/"
+    },
+    "id": "hku-46"
+   }
+  ],
+  [
+   "OTC服務",
+   "文書推薦",
+   "OTC",
+   "<p>個人陳述按課程重點改寫；推薦信由推薦人本人簽署，OTC 協助起草。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "PS",
+     "推薦信"
+    ],
+    "secondary": {
+     "label": "文書服務",
+     "href": "/zh/services/personal-statement-support/"
+    },
+    "id": "hku-47"
+   }
+  ],
+  [
+   "OTC服務",
+   "面試輔導",
+   "OTC",
+   "<p>醫科、商科、工程等面試模擬：常見題、小組討論、時事和個人經歷整理。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "模擬面試",
+     "小組討論"
+    ],
+    "secondary": {
+     "label": "面試輔導",
+     "href": "/zh/services/university-interview-coaching/"
+    },
+    "id": "hku-48"
+   }
+  ],
+  [
+   "OTC服務",
+   "委託費用",
+   "OTC",
+   "<p>港大屬頂尖港校，不在免費代辦範圍；按課程數量和背景逐項報價，開始前書面確認。申請費由學生自付給港大。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "逐項報價",
+     "申請費自付"
+    ],
+    "noteLabel": "說明",
+    "note": "OTC 不保證錄取；不代考，不提供「低分直錄」承諾。",
+    "id": "hku-49"
+   }
+  ]
+ ]
+}
