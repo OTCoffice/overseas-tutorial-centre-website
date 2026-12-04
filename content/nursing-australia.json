@@ -1,211 +1,519 @@
 {
-  "slug": "nursing-australia",
-  "path": "/zh/nursing/australia/",
-  "name": "澳洲護理",
-  "countryName": "澳洲",
-  "titleZh": "澳洲護理留學與護士註冊、就業居留｜海外督導雙語世界",
-  "summaryZh": "澳洲護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
-  "hero": "護理留學・護士註冊・就業居留",
-  "sub": "課程・註冊・就業",
-  "updated": "2026-11-26",
-  "shareImageZh": "/assets/social/nursing-australia-share-20261126.png",
-  "socialImageVersion": "v=20261126",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "socialImageSource": "share-only",
-  "directory": {
-    "title": "澳洲護理",
-    "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
-    "tabs": [
-      {
-        "id": "study",
-        "label": "留學課程"
-      },
-      {
-        "id": "registration",
-        "label": "護士註冊"
-      },
-      {
-        "id": "work",
-        "label": "就業居留"
-      },
-      {
-        "id": "apply",
-        "label": "申請準備"
-      },
-      {
-        "id": "cost",
-        "label": "費用服務"
-      },
-      {
-        "id": "sources",
-        "label": "官方資料"
-      }
-    ],
-    "searchPlaceholder": "搜尋課程、語言、註冊或居留",
-    "groupTitle": "全部要點",
-    "tipLabel": "重點",
-    "tip": "學位、專業註冊、僱主聘用及工作居留各有條件，請按每一步要求準備。",
-    "cards": [
-      {
-        "tab": "study",
-        "title": "升學銜接",
-        "region": "澳洲護理",
-        "desc": "<p>選擇 NMBA 認可、符合國際生招生資格的課程 → 完成學業及實習 → 申請 Ahpra／NMBA 註冊 → 求職 → 按簽證類別另核技能評估、提名或邀請。</p>",
-        "id": "study-route"
-      },
-      {
-        "tab": "registration",
-        "title": "持證銜接",
-        "region": "澳洲護理",
-        "desc": "<p>先查 NMBA 海外護士途徑 → 核對現有註冊、資格及執業經驗 → 按適用程序完成 Self-check、語言及所需考核 → 註冊 → 求職與簽證。部分人適用 IQRN 程序，不等於所有海外護士均免考。</p>",
-        "id": "licensed-route"
-      },
-      {
-        "tab": "study",
-        "title": "課程院校",
-        "region": "澳洲護理",
-        "desc": "<p>護理文憑通常對應 Enrolled Nurse；護理學士與合資格的 Graduate Entry／Pre-registration 課程以 Registered Nurse 為方向。已有非護理學士者可比較悉尼大學 Master of Nursing、ECU Master of Nursing (Graduate Entry) 及 Monash Master of Nursing Practice。院校與課程資料庫另設入口，CRICOS 收錄不代替 NMBA 認可。</p>",
-        "id": "courses",
-        "primary": {
-          "label": "護理院校",
-          "href": "/zh/nursing/courses/"
-        }
-      },
-      {
-        "tab": "study",
-        "title": "入學要求",
-        "region": "澳洲護理",
-        "desc": "<p>核對學歷等值、成績、人體科學先修課、語言與實習條件。ECU 的申請安排可能提前截止且名額有限；是否接受現有學歷及抵免，由院校審核。</p>",
-        "id": "admission"
-      },
-      {
-        "tab": "apply",
-        "title": "語言要求",
-        "region": "澳洲護理",
-        "desc": "<p>大學入學與 NMBA 英語註冊標準須分別核對，並確認接受的考試版本、成績有效期及合併規則。語言班或院校英語豁免不自動等同護士註冊豁免。</p>",
-        "id": "language"
-      },
-      {
-        "tab": "registration",
-        "title": "護士註冊",
-        "region": "澳洲護理",
-        "desc": "<p>NMBA 訂立註冊標準，Ahpra 處理申請；海外護士按資格與適用途徑審核。護士註冊與 ANMAC 移民技能評估用途不同，不能互相取代。</p>",
-        "id": "registration"
-      },
-      {
-        "tab": "work",
-        "title": "就業居留",
-        "region": "澳洲護理",
-        "desc": "<p>可按個案查技術移民 189／190／491 或僱主相關 482／186 等類別。職業清單、年齡、英語、技能評估、薪酬、提名或邀請等依類別而異；畢業或註冊均不保證簽證或永久居留。</p>",
-        "id": "migration",
-        "primary": {
-          "label": "職業簽證",
-          "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
-        }
-      },
-      {
-        "tab": "apply",
-        "title": "跨專業簽證",
-        "region": "澳洲護理",
-        "id": "career-change",
-        "desc": "<p>學生簽證須通過 Genuine Student（GS）審核。本科非護理不等於拒簽，但要在 GS 陳述中寫清楚：過往學習或工作與護理的關係、為何轉讀、畢業後的職業計劃，並附在職證明、志願服務或相關課程等佐證。讀碩士還是讀 TAFE，都要先說得通，再遞簽。</p>"
-      },
-      {
-        "tab": "apply",
-        "title": "申請材料",
-        "region": "澳洲護理",
-        "desc": "<p>學歷、成績、課程大綱、先修科目及語言。已有護士資格者另備有效註冊、執業年資、臨床科別及主管機構核實文件。實習的疫苗、健康與背景審查依院校安排。</p>",
-        "id": "materials"
-      },
-      {
-        "tab": "apply",
-        "title": "申請時程",
-        "region": "澳洲護理",
-        "desc": "<p>先確認開學期與名額，再倒排先修課和語言；按校方通知完成實習審查。註冊、ANMAC 評估及簽證分別安排，不以單一審理時間估算全程。</p>",
-        "id": "timeline"
-      },
-      {
-        "tab": "apply",
-        "title": "申請流程",
-        "region": "澳洲護理",
-        "desc": "<ol><li>確認背景：是否持有護士資格、擬讀課程或直接認可。</li><li>核對條件：專業認可、學歷、語言、臨床及可用申請渠道。</li><li>準備文件：按院校、監管機構及本人／僱主權責送件。</li><li>分段跟進：錄取、註冊、聘用與居留各自核對結果。</li></ol>",
-        "id": "process",
-        "wide": true
-      },
-      {
-        "tab": "cost",
-        "title": "費用服務",
-        "region": "澳洲護理",
-        "desc": "<p>海外督導雙語世界｜招生部協助比較課程、核對入學條件、準備材料及跟進院校；註冊申請由本人、指定僱主或主管機構按規則辦理。</p><div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">安排</th></tr></thead><tbody><tr><th scope=\"row\">學費</th><td>依課程、入學年度與學生身分查學費；列明一年／全程及後續調整。</td></tr><tr><th scope=\"row\">生活實習</th><td>住宿、保險、交通、實習通勤或異地住宿；依城市與校方要求列支。</td></tr><tr><th scope=\"row\">資格考核</th><td>語言考試、文件驗證、認證翻譯、註冊、所需補修／考核與簽證由相關機構收費，依適用程序查價。</td></tr><tr><th scope=\"row\">申請服務</th><td>非香港院校申請沿用免費代辦安排，按一級／二級代理及校方允許渠道確認；獨立諮詢與其他委託另議。</td></tr><tr><th scope=\"row\">其他委託</th><td>語言與學習輔導、註冊文件準備及求職協助按範圍另行報價；個別移民及專業資格意見由相應合資格人士處理。</td></tr></tbody></table></div>",
-        "id": "fees",
-        "wide": true
-      },
-      {
-        "tab": "sources",
-        "title": "官方資料",
-        "region": "澳洲護理",
-        "desc": "<p><a href=\"https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx\" target=\"_blank\" rel=\"noopener\">認可課程 ↗</a> · <a href=\"https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Before-you-apply\" target=\"_blank\" rel=\"noopener\">海外註冊 ↗</a> · <a href=\"https://www.nursingmidwiferyboard.gov.au/Registration-Standards/General-registration-for-IQRN.aspx\" target=\"_blank\" rel=\"noopener\">IQRN標準 ↗</a> · <a href=\"https://anmac.org.au/skilled-migrants\" target=\"_blank\" rel=\"noopener\">技能評估 ↗</a> · <a href=\"https://www.sydney.edu.au/courses/courses/pc/master-of-nursing.html\" target=\"_blank\" rel=\"noopener\">悉尼大學 ↗</a> · <a href=\"https://www.ecu.edu.au/degrees/courses/master-of-nursing-graduate-entry\" target=\"_blank\" rel=\"noopener\">ECU課程 ↗</a> · <a href=\"https://www.monash.edu/study/courses/find-a-course/nursing-practice-m6016?international=true\" target=\"_blank\" rel=\"noopener\">Monash課程 ↗</a></p><p><a href=\"https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list\" target=\"_blank\" rel=\"noopener\">職業簽證 ↗</a></p>",
-        "id": "sources",
-        "wide": true
-      }
-    ],
-    "footer": "資料核查：2026 年 11 月 26 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。"
-  },
-  "review": {
-    "date": "2026-11-26",
-    "peerReferences": [
-      {
-        "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
-        "scope": "英國課程、選校、入學與職涯的編排。"
-      },
-      {
-        "url": "https://www.acic.com.tw/Nursing%20Regional.cfm",
-        "scope": "護理課程背景分類、院校與抵免問題，沿用本次總覽修訂已閱讀記錄。"
-      },
-      {
-        "url": "https://www.urwinner.net/agent/US/mcphsnursing.htm",
-        "scope": "美國第二學位、先修課與文件分類；不採其考照、薪酬與移民宣傳。"
-      },
-      {
-        "url": "https://educaregermany.de/faq-haufig-gestellte-fragen/",
-        "scope": "德國護理培訓、語言及抵埗支援的服務分類；不採其報價。"
-      }
-    ],
-    "officialSources": [
-      {
-        "label": "認可課程",
-        "url": "https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx"
-      },
-      {
-        "label": "海外註冊",
-        "url": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Before-you-apply"
-      },
-      {
-        "label": "IQRN標準",
-        "url": "https://www.nursingmidwiferyboard.gov.au/Registration-Standards/General-registration-for-IQRN.aspx"
-      },
-      {
-        "label": "技能評估",
-        "url": "https://anmac.org.au/skilled-migrants"
-      },
-      {
-        "label": "悉尼大學",
-        "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-nursing.html"
-      },
-      {
-        "label": "ECU課程",
-        "url": "https://www.ecu.edu.au/degrees/courses/master-of-nursing-graduate-entry"
-      },
-      {
-        "label": "Monash課程",
-        "url": "https://www.monash.edu/study/courses/find-a-course/nursing-practice-m6016?international=true"
-      },
-      {
-        "label": "職業簽證",
-        "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
-      }
-    ],
-    "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
-  }
+ "slug": "nursing-australia",
+ "path": "/zh/nursing/australia/",
+ "name": "澳洲護理",
+ "countryName": "澳洲",
+ "titleZh": "澳洲護理留學與護士註冊、就業居留｜海外督導雙語世界",
+ "summaryZh": "澳洲護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
+ "hero": "護理留學・護士註冊・就業居留",
+ "sub": "課程・註冊・就業",
+ "updated": "2026-12-04",
+ "shareImageZh": "/assets/social/nursing-australia-share-20261126.png",
+ "socialImageVersion": "v=20261126",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "directory": {
+  "title": "澳洲護理",
+  "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
+  "tabs": [
+   {
+    "id": "study",
+    "label": "留學課程"
+   },
+   {
+    "id": "registration",
+    "label": "護士註冊"
+   },
+   {
+    "id": "work",
+    "label": "就業居留"
+   },
+   {
+    "id": "apply",
+    "label": "申請準備"
+   },
+   {
+    "id": "cost",
+    "label": "費用服務"
+   },
+   {
+    "id": "sources",
+    "label": "官方資料"
+   }
+  ],
+  "searchPlaceholder": "搜尋課程、語言、註冊或居留",
+  "groupTitle": "全部要點",
+  "tipLabel": "重點",
+  "tip": "學位、專業註冊、僱主聘用及工作居留各有條件，請按每一步要求準備。",
+  "cards": [
+   {
+    "tab": "study",
+    "title": "背景判斷",
+    "region": "澳洲護理",
+    "desc": "<p>先分兩種人：已有台灣或其他地區護士執照的，查海外護士註冊；非護理背景或想重新唸的，選 NMBA 認可、畢業可註冊的課程。台灣護理學歷一般不在快速通道國家名單內，多數要走 Self-check 後按分流處理。</p>",
+    "group": "route",
+    "id": "who-are-you"
+   },
+   {
+    "tab": "study",
+    "title": "升學銜接",
+    "region": "澳洲護理",
+    "desc": "<p>選擇 NMBA 認可、符合國際生招生資格的課程 → 完成學業及實習 → 申請 Ahpra／NMBA 註冊 → 求職 → 按簽證類別另核技能評估、提名或邀請。</p>",
+    "id": "study-route",
+    "group": "route"
+   },
+   {
+    "tab": "registration",
+    "title": "持證銜接",
+    "region": "澳洲護理",
+    "desc": "<p>先查 NMBA 海外護士途徑 → 核對現有註冊、資格及執業經驗 → 按適用程序完成 Self-check、語言及所需考核 → 註冊 → 求職與簽證。部分人適用 IQRN 程序，不等於所有海外護士均免考。</p>",
+    "id": "licensed-route",
+    "group": "route"
+   },
+   {
+    "tab": "study",
+    "title": "唸碩取向",
+    "region": "澳洲護理",
+    "desc": "<p>「唸碩拿永居」先分清碩士類型：Graduate Entry／Master of Nursing Practice 這類 entry-to-practice 課程，畢業可申請 RN 註冊；給已註冊護士的進修型 Master of Nursing，唸完本身不帶來註冊。報名前用 Ahpra 認可課程名錄核對。</p>",
+    "group": "route",
+    "id": "masters-type",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx"
+    }
+   },
+   {
+    "tab": "study",
+    "title": "課程院校",
+    "region": "澳洲護理",
+    "desc": "<p>護理文憑通常對應 Enrolled Nurse；護理學士與合資格的 Graduate Entry／Pre-registration 課程以 Registered Nurse 為方向。已有非護理學士者可比較悉尼大學 Master of Nursing、ECU Master of Nursing (Graduate Entry) 及 Monash Master of Nursing Practice。院校與課程資料庫另設入口，CRICOS 收錄不代替 NMBA 認可。</p>",
+    "id": "courses",
+    "primary": {
+     "label": "護理院校",
+     "href": "/zh/nursing/courses/"
+    },
+    "group": "course"
+   },
+   {
+    "tab": "study",
+    "title": "可註冊碩",
+    "region": "澳洲護理",
+    "desc": "<p>例子：悉尼大學 Master of Nursing、ECU Master of Nursing (Graduate Entry)、Monash Master of Nursing Practice。學制、開學期、名額、實習安排以院校當期公布為準；課程要在 Ahpra 認可名錄上。</p>",
+    "group": "course",
+    "id": "entry-masters",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx"
+    }
+   },
+   {
+    "tab": "study",
+    "title": "進修碩士",
+    "region": "澳洲護理",
+    "desc": "<p>臨床護理、重症、心理健康等方向的進修碩士多為已註冊護士而設，部分要求已有澳洲註冊才可做臨床實習。不能把它當成取得澳洲執照的途徑。</p>",
+    "group": "course",
+    "id": "advanced-masters"
+   },
+   {
+    "tab": "study",
+    "title": "護理文憑",
+    "region": "澳洲護理",
+    "desc": "<p>Diploma of Nursing 對應 Enrolled Nurse（EN），由 TAFE 或私立學院開設。EN 與 RN 是不同註冊類別、不同職業代碼，移民和薪酬條件也不同；之後可再銜接護理學士。</p>",
+    "group": "course",
+    "id": "diploma-en"
+   },
+   {
+    "tab": "study",
+    "title": "認可名錄",
+    "region": "澳洲護理",
+    "desc": "<p>課程是否「可註冊」只看 Ahpra／NMBA 的 Approved Programs of Study。CRICOS 只代表可招收國際生，不等於 NMBA 認可，選課時兩樣都要查。</p>",
+    "group": "course",
+    "id": "approved-list",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx"
+    }
+   },
+   {
+    "tab": "study",
+    "title": "入學要求",
+    "region": "澳洲護理",
+    "desc": "<p>核對學歷等值、成績、人體科學先修課、語言與實習條件。ECU 的申請安排可能提前截止且名額有限；是否接受現有學歷及抵免，由院校審核。</p>",
+    "id": "admission",
+    "group": "course"
+   },
+   {
+    "tab": "apply",
+    "title": "語言要求",
+    "region": "澳洲護理",
+    "desc": "<p>大學入學與 NMBA 英語註冊標準須分別核對，並確認接受的考試版本、成績有效期及合併規則。語言班或院校英語豁免不自動等同護士註冊豁免。</p>",
+    "id": "language",
+    "group": "english"
+   },
+   {
+    "tab": "apply",
+    "title": "雅思分數",
+    "region": "澳洲護理",
+    "desc": "<p>NMBA 英語註冊標準自 2025 年 3 月 18 日起生效：IELTS Academic 總分 7，聽、讀、說各 7，寫作 6.5。寫作要求由 7 降至 6.5。</p>",
+    "group": "english",
+    "id": "ielts-score",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Registration-Standards/English-language-skills"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · NMBA</p><p>修訂後的 English language skills 註冊標準於 2025 年 3 月 18 日生效。</p><p>主要改動包括把認可英語考試的寫作分數由 IELTS 7 降至 6.5（或等值），並新增 Cambridge 考試。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.nursingmidwiferyboard.gov.au/Registration-Standards/English-language-skills\" target=\"_blank\" rel=\"noopener\">NMBA：English language skills</a></li></ul>"
+   },
+   {
+    "tab": "apply",
+    "title": "其他考試",
+    "region": "澳洲護理",
+    "desc": "<p>除 IELTS Academic 外，NMBA 也接受 OET、PTE Academic、TOEFL iBT 及 Cambridge C1 Advanced／C2 Proficiency；各考試分數以 NMBA 公布對照表為準。</p>",
+    "group": "english",
+    "id": "other-tests",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Registration-Standards/English-language-skills"
+    }
+   },
+   {
+    "tab": "apply",
+    "title": "合併成績",
+    "region": "澳洲護理",
+    "desc": "<p>未能一次全科達標，NMBA 標準容許在限定期間內合併兩次考試成績，但每次都有最低分要求；合併前先看官方條件，別自行推算。</p>",
+    "group": "english",
+    "id": "combine-scores",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Registration-Standards/English-language-skills"
+    }
+   },
+   {
+    "tab": "registration",
+    "title": "護士註冊",
+    "region": "澳洲護理",
+    "desc": "<p>NMBA 訂立註冊標準，Ahpra 處理申請；海外護士按資格與適用途徑審核。護士註冊與 ANMAC 移民技能評估用途不同，不能互相取代。</p>",
+    "id": "registration",
+    "group": "register"
+   },
+   {
+    "tab": "registration",
+    "title": "自我評估",
+    "region": "澳洲護理",
+    "desc": "<p>海外護士第一步是在 Ahpra 做 Self-check，系統按學歷和註冊背景給出途徑。Self-check 結果決定之後是直接申請、要考試還是要重讀。</p>",
+    "group": "register",
+    "id": "self-check",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Before-you-apply"
+    }
+   },
+   {
+    "tab": "registration",
+    "title": "三種分流",
+    "region": "澳洲護理",
+    "desc": "<p>Stream A：學歷與澳洲相當，可直接申請註冊；Stream B：學歷相關但不完全相當，要先通過 OBA；Stream C：不符合，需重讀認可課程。實際分流以 Self-check 及 Ahpra 審核為準。</p>",
+    "group": "register",
+    "id": "streams",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Before-you-apply"
+    }
+   },
+   {
+    "tab": "registration",
+    "title": "OBA兩關",
+    "region": "澳洲護理",
+    "desc": "<p>Outcomes-Based Assessment 分兩關：第一關選擇題（RN 用 NCLEX-RN），通過後才能考第二關 OSCE 臨床考試。2020 年 3 月起取代原有的 bridging 課程。</p>",
+    "group": "register",
+    "id": "oba",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Examination/Registered-nurses"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · NMBA</p><p>OBA 包括選擇題考試和其後的 OSCE；須先通過選擇題才可考 OSCE。</p><p>RN 的選擇題由 NCSBN 合辦，經 Pearson VUE 以 NCLEX-RN 形式進行。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Examination/Registered-nurses\" target=\"_blank\" rel=\"noopener\">NMBA：Information for registered nurses</a></li></ul>"
+   },
+   {
+    "tab": "registration",
+    "title": "NCLEX台北",
+    "region": "澳洲護理",
+    "desc": "<p>OBA 第一關的 NCLEX-RN 可在國際考點考，台北、香港都有 Pearson 考場；須先由 Ahpra 授權才可預約。</p>",
+    "group": "register",
+    "id": "nclex-taipei",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nclex.com/testing-locations.htm"
+    }
+   },
+   {
+    "tab": "registration",
+    "title": "OSCE考試",
+    "region": "澳洲護理",
+    "desc": "<p>OSCE 是實地臨床模擬考試，在阿德萊德或墨爾本舉行，每次 4,000 澳元，要先付費才能確定考期。NMBA 不辦備考課程。</p>",
+    "group": "register",
+    "id": "osce",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Examination/Objective-structured-clinical-exam"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · NMBA</p><p>OSCE 是在阿德萊德或墨爾本進行的實地臨床考核，在模擬臨床環境中完成。</p><p>RN OSCE 每次考試費 4,000 澳元，須在確定考期前繳付。</p><p>NMBA 不提供選擇題或 OSCE 的備考課程。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Examination/Objective-structured-clinical-exam\" target=\"_blank\" rel=\"noopener\">NMBA：Objective Structured Clinical Exam</a></li></ul>"
+   },
+   {
+    "tab": "registration",
+    "title": "快速通道",
+    "region": "澳洲護理",
+    "desc": "<p>2025 年起，在英國、愛爾蘭、美國、加拿大（卑詩、安大略）、新加坡、西班牙執業滿 1,800 小時（2017 年後計）的護士，可走精簡註冊途徑。這就是「美國做滿再換澳洲照」的來源，但還要符合學歷及其他條件。</p>",
+    "group": "register",
+    "id": "iqrn-fast",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/News/2025-01-27-media-release-IQRN"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · NMBA</p><p>新途徑承認在 NMBA 認可的可比地區執業至少 1,800 小時的國際護士。</p><p>可比地區包括英國、愛爾蘭、美國、加拿大卑詩省及安大略省、新加坡、西班牙。</p><p>合資格者仍須符合與本地護士相同的強制註冊標準，並滿足 Pathway 1 或 Pathway 2 條件。</p><p class=\"cd-source\">核對：2026-12-04。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.nursingmidwiferyboard.gov.au/News/2025-01-27-media-release-IQRN\" target=\"_blank\" rel=\"noopener\">NMBA：Streamlined pathway (2025)</a></li></ul>"
+   },
+   {
+    "tab": "registration",
+    "title": "註冊結果",
+    "region": "澳洲護理",
+    "desc": "<p>Ahpra 審核結果可能是：批准註冊、附條件或附註的註冊、拒絕。附條件註冊會限制執業範圍或要求監督，求職前要看清楚。</p>",
+    "group": "register",
+    "id": "outcomes",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Registration/Application-outcomes"
+    }
+   },
+   {
+    "tab": "work",
+    "title": "就業居留",
+    "region": "澳洲護理",
+    "desc": "<p>可按個案查技術移民 189／190／491 或僱主相關 482／186 等類別。職業清單、年齡、英語、技能評估、薪酬、提名或邀請等依類別而異；畢業或註冊均不保證簽證或永久居留。</p>",
+    "id": "migration",
+    "primary": {
+     "label": "職業簽證",
+     "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+    },
+    "group": "work"
+   },
+   {
+    "tab": "work",
+    "title": "學生打工",
+    "region": "澳洲護理",
+    "desc": "<p>學生簽證上課期間每兩週最多工作 48 小時，假期不限；臨床實習時間另按院校安排，別把打工排滿。</p>",
+    "group": "work",
+    "id": "student-work",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    }
+   },
+   {
+    "tab": "work",
+    "title": "畢業工簽",
+    "region": "澳洲護理",
+    "desc": "<p>完成授課型碩士可申請 485 Post-Higher Education Work stream，一般最長 2 年，申請時須 35 歲或以下。工簽期間取得註冊並累積本地經驗，是不少人申請居留前的過渡。</p>",
+    "group": "work",
+    "id": "visa-485",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485"
+    }
+   },
+   {
+    "tab": "work",
+    "title": "技能評估",
+    "region": "澳洲護理",
+    "desc": "<p>走技術移民須由 ANMAC 做護士技能評估；多數人要先有 NMBA 註冊。2025 年 7 月起，在英、愛、美、加、新、西註冊的護士可在拿到 Ahpra 註冊前做 Full Skills Assessment。</p>",
+    "group": "work",
+    "id": "anmac",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://anmac.org.au/node/108"
+    }
+   },
+   {
+    "tab": "work",
+    "title": "僱主擔保",
+    "region": "澳洲護理",
+    "desc": "<p>取得註冊並找到願意擔保的醫院或護理機構，可查 482 Skills in Demand 及 186 僱主提名等類別；條件含職業清單、薪酬門檻、工作經驗與英語，按個案核對，不保證獲批。</p>",
+    "group": "work",
+    "id": "employer-sponsor",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+    }
+   },
+   {
+    "tab": "apply",
+    "title": "轉讀簽證",
+    "region": "澳洲護理",
+    "id": "career-change",
+    "desc": "<p>學生簽證須通過 Genuine Student（GS）審核。本科非護理不等於拒簽，但要在 GS 陳述中寫清楚：過往學習或工作與護理的關係、為何轉讀、畢業後的職業計劃，並附在職證明、志願服務或相關課程等佐證。讀碩士還是讀 TAFE，都要先說得通，再遞簽。</p>",
+    "group": "apply"
+   },
+   {
+    "tab": "apply",
+    "title": "申請材料",
+    "region": "澳洲護理",
+    "desc": "<p>學歷、成績、課程大綱、先修科目及語言。已有護士資格者另備有效註冊、執業年資、臨床科別及主管機構核實文件。實習的疫苗、健康與背景審查依院校安排。</p>",
+    "id": "materials",
+    "group": "apply"
+   },
+   {
+    "tab": "apply",
+    "title": "申請時程",
+    "region": "澳洲護理",
+    "desc": "<p>先確認開學期與名額，再倒排先修課和語言；按校方通知完成實習審查。註冊、ANMAC 評估及簽證分別安排，不以單一審理時間估算全程。</p>",
+    "id": "timeline",
+    "group": "apply"
+   },
+   {
+    "tab": "apply",
+    "title": "申請流程",
+    "region": "澳洲護理",
+    "desc": "<ol><li>確認背景：是否持有護士資格、擬讀課程或直接認可。</li><li>核對條件：專業認可、學歷、語言、臨床及可用申請渠道。</li><li>準備文件：按院校、監管機構及本人／僱主權責送件。</li><li>分段跟進：錄取、註冊、聘用與居留各自核對結果。</li></ol>",
+    "id": "process",
+    "wide": true,
+    "group": "apply"
+   },
+   {
+    "tab": "cost",
+    "title": "費用服務",
+    "region": "澳洲護理",
+    "desc": "<p>海外督導雙語世界｜招生部協助比較課程、核對入學條件、準備材料及跟進院校；註冊申請由本人、指定僱主或主管機構按規則辦理。</p><div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">安排</th></tr></thead><tbody><tr><th scope=\"row\">學費</th><td>依課程、入學年度與學生身分查學費；列明一年／全程及後續調整。</td></tr><tr><th scope=\"row\">生活實習</th><td>住宿、保險、交通、實習通勤或異地住宿；依城市與校方要求列支。</td></tr><tr><th scope=\"row\">資格考核</th><td>語言考試、文件驗證、認證翻譯、註冊、所需補修／考核與簽證由相關機構收費，依適用程序查價。</td></tr><tr><th scope=\"row\">申請服務</th><td>非香港院校申請沿用免費代辦安排，按一級／二級代理及校方允許渠道確認；獨立諮詢與其他委託另議。</td></tr><tr><th scope=\"row\">其他委託</th><td>語言與學習輔導、註冊文件準備及求職協助按範圍另行報價；個別移民及專業資格意見由相應合資格人士處理。</td></tr></tbody></table></div>",
+    "id": "fees",
+    "wide": true,
+    "group": "cost"
+   },
+   {
+    "tab": "cost",
+    "title": "考核費用",
+    "region": "澳洲護理",
+    "desc": "<p>NMBA 收費例子：RN OSCE 每次 4,000 澳元；EN 選擇題考試 250 澳元；IQNM 初步評估覆核 300 澳元。NCLEX-RN 報名費由考試機構另收，加上交通住宿，預算要預留。</p>",
+    "group": "cost",
+    "id": "exam-fees",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nursingmidwiferyboard.gov.au/Registration-and-Endorsement/Fees"
+    }
+   },
+   {
+    "tab": "sources",
+    "title": "官方資料",
+    "region": "澳洲護理",
+    "desc": "<p><a href=\"https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx\" target=\"_blank\" rel=\"noopener\">認可課程 ↗</a> · <a href=\"https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Before-you-apply\" target=\"_blank\" rel=\"noopener\">海外註冊 ↗</a> · <a href=\"https://www.nursingmidwiferyboard.gov.au/Registration-Standards/General-registration-for-IQRN.aspx\" target=\"_blank\" rel=\"noopener\">IQRN標準 ↗</a> · <a href=\"https://anmac.org.au/skilled-migrants\" target=\"_blank\" rel=\"noopener\">技能評估 ↗</a> · <a href=\"https://www.sydney.edu.au/courses/courses/pc/master-of-nursing.html\" target=\"_blank\" rel=\"noopener\">悉尼大學 ↗</a> · <a href=\"https://www.ecu.edu.au/degrees/courses/master-of-nursing-graduate-entry\" target=\"_blank\" rel=\"noopener\">ECU課程 ↗</a> · <a href=\"https://www.monash.edu/study/courses/find-a-course/nursing-practice-m6016?international=true\" target=\"_blank\" rel=\"noopener\">Monash課程 ↗</a></p><p><a href=\"https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list\" target=\"_blank\" rel=\"noopener\">職業簽證 ↗</a></p>",
+    "id": "sources",
+    "wide": true,
+    "group": "cost"
+   }
+  ],
+  "footer": "資料核查：2026 年 12 月 4 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。",
+  "groups": [
+   {
+    "id": "route",
+    "label": "兩條路線",
+    "desc": "已有執照或重新唸書",
+    "heroNote": "先分清自己是哪種",
+    "anchor": "sec-route"
+   },
+   {
+    "id": "course",
+    "label": "課程院校",
+    "desc": "可註冊碩士、進修碩士與 EN 文憑",
+    "heroNote": "只看 Ahpra 認可名錄",
+    "anchor": "sec-course"
+   },
+   {
+    "id": "english",
+    "label": "英語要求",
+    "desc": "NMBA 2025 英語註冊標準",
+    "heroNote": "IELTS 7／寫作 6.5",
+    "anchor": "sec-english"
+   },
+   {
+    "id": "register",
+    "label": "註冊考核",
+    "desc": "Self-check、分流、OBA 與快速通道",
+    "heroNote": "NCLEX＋OSCE 兩關",
+    "anchor": "sec-register"
+   },
+   {
+    "id": "work",
+    "label": "就業居留",
+    "desc": "打工、485、技能評估與擔保",
+    "heroNote": "居留不打包票",
+    "anchor": "sec-work"
+   },
+   {
+    "id": "apply",
+    "label": "申請準備",
+    "desc": "簽證陳述、材料與時程",
+    "heroNote": "按段跟進",
+    "anchor": "sec-apply"
+   },
+   {
+    "id": "cost",
+    "label": "費用資料",
+    "desc": "考核收費、服務安排與官方入口",
+    "heroNote": "OSCE 每次 4,000 澳元",
+    "anchor": "sec-cost"
+   }
+  ]
+ },
+ "review": {
+  "date": "2026-11-26",
+  "peerReferences": [
+   {
+    "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
+    "scope": "英國課程、選校、入學與職涯的編排。"
+   },
+   {
+    "url": "https://www.acic.com.tw/Nursing%20Regional.cfm",
+    "scope": "護理課程背景分類、院校與抵免問題，沿用本次總覽修訂已閱讀記錄。"
+   },
+   {
+    "url": "https://www.urwinner.net/agent/US/mcphsnursing.htm",
+    "scope": "美國第二學位、先修課與文件分類；不採其考照、薪酬與移民宣傳。"
+   },
+   {
+    "url": "https://educaregermany.de/faq-haufig-gestellte-fragen/",
+    "scope": "德國護理培訓、語言及抵埗支援的服務分類；不採其報價。"
+   }
+  ],
+  "officialSources": [
+   {
+    "label": "認可課程",
+    "url": "https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx"
+   },
+   {
+    "label": "海外註冊",
+    "url": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Before-you-apply"
+   },
+   {
+    "label": "IQRN標準",
+    "url": "https://www.nursingmidwiferyboard.gov.au/Registration-Standards/General-registration-for-IQRN.aspx"
+   },
+   {
+    "label": "技能評估",
+    "url": "https://anmac.org.au/skilled-migrants"
+   },
+   {
+    "label": "悉尼大學",
+    "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-nursing.html"
+   },
+   {
+    "label": "ECU課程",
+    "url": "https://www.ecu.edu.au/degrees/courses/master-of-nursing-graduate-entry"
+   },
+   {
+    "label": "Monash課程",
+    "url": "https://www.monash.edu/study/courses/find-a-course/nursing-practice-m6016?international=true"
+   },
+   {
+    "label": "職業簽證",
+    "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+   }
+  ],
+  "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
+ }
 }

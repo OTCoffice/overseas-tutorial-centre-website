@@ -2121,5 +2121,93 @@
    "note": "按課程逐項報價",
    "href": "#sec-otc"
   }
+ ],
+ "/zh/nursing/australia": [
+  {
+   "value": "兩條路線",
+   "count": "4 項",
+   "note": "先分清自己是哪種",
+   "href": "#sec-route"
+  },
+  {
+   "value": "課程院校",
+   "count": "6 項",
+   "note": "只看 Ahpra 認可名錄",
+   "href": "#sec-course"
+  },
+  {
+   "value": "英語要求",
+   "count": "4 項",
+   "note": "IELTS 7／寫作 6.5",
+   "href": "#sec-english"
+  },
+  {
+   "value": "註冊考核",
+   "count": "8 項",
+   "note": "NCLEX＋OSCE 兩關",
+   "href": "#sec-register"
+  },
+  {
+   "value": "就業居留",
+   "count": "5 項",
+   "note": "居留不打包票",
+   "href": "#sec-work"
+  },
+  {
+   "value": "申請準備",
+   "count": "4 項",
+   "note": "按段跟進",
+   "href": "#sec-apply"
+  },
+  {
+   "value": "費用資料",
+   "count": "3 項",
+   "note": "OSCE 每次 4,000 澳元",
+   "href": "#sec-cost"
+  }
+ ],
+ "/zh/nursing/usa": [
+  {
+   "value": "兩條路線",
+   "count": "3 項",
+   "note": "各州自行發照",
+   "href": "#sec-route"
+  },
+  {
+   "value": "課程院校",
+   "count": "6 項",
+   "note": "唸碩多要先有 RN",
+   "href": "#sec-course"
+  },
+  {
+   "value": "英語要求",
+   "count": "3 項",
+   "note": "IELTS 6.5／口說 7",
+   "href": "#sec-english"
+  },
+  {
+   "value": "考照執照",
+   "count": "5 項",
+   "note": "台北有 NCLEX 考場",
+   "href": "#sec-license"
+  },
+  {
+   "value": "就業居留",
+   "count": "7 項",
+   "note": "綠卡靠僱主擔保",
+   "href": "#sec-work"
+  },
+  {
+   "value": "申請準備",
+   "count": "3 項",
+   "note": "按段跟進",
+   "href": "#sec-apply"
+  },
+  {
+   "value": "費用資料",
+   "count": "2 項",
+   "note": "第三方費另計",
+   "href": "#sec-cost"
+  }
  ]
 }

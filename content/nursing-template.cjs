@@ -94,19 +94,16 @@ const hubCss=`<style>.nursing-destination-groups{display:grid;grid-template-colu
 function countryProfile(a){
  const {renderCardDirectory}=require('./card-directory.cjs');
  const hero=academic(a.name,'').split('<section class="band service-review-strip">')[0]
-  .replace('<div class="service-hero-layout">','<div>')
-  .replace(/<h2>[\s\S]*?<\/h2>/,'')
+    .replace(/<h2>[\s\S]*?<\/h2>/,'')
   .replace(/<p class="hero-sub">[\s\S]*?<\/p>/,`<p class="hero-sub">${a.hero}</p>`)
-  .replace(/<div class="actions">[\s\S]*?<\/div>/,'')
-  .replace(/<p>海外督導 OTC[\s\S]*?<\/p>/,'')
-  .replace(/<aside[\s\S]*?<\/aside>/,'')
-  .replace('<h1>','<h1 style="font-size:28px!important">');
+    .replace(/<p>海外督導 OTC[\s\S]*?<\/p>/,'')
+    .replace('<h1>','<h1 style="font-size:28px!important">');
  const breadcrumb=`<nav class="band" aria-label="頁面位置"><a href="/">首頁</a> ／ <a href="/zh/nursing/">護理升學</a> ／ <span aria-current="page">${a.name}</span></nav>`;
  let directory=renderCardDirectory(a.directory);
  const aliases=a.slug==='nursing-australia'?['admission','courses','registration','migration','fees','process','sources','materials']:['courses','registration','materials'];
  aliases.forEach((id,i)=>{directory=directory.replace(`id="${id}">`,`id="${id}"><span id="topic-${i}"></span>`)});
  const contact=`<section class="band" id="contact"><span id="topic-${a.slug==='nursing-australia'?8:3}"></span><h2>申請諮詢</h2><p>海外督導雙語世界｜招生部。準備現有學歷、護士資格與註冊地、臨床經驗、語言、預算及目標年份，透過頁腳聯絡招生部，確認合適課程及申請安排。</p><p><a class="btn btn-primary" href="#footer-contact">聯絡招生</a></p></section>`;
  const related='<section class="band"><h2>相關服務</h2><p><a href="/zh/nursing/">護理升學</a> · <a href="/zh/immigration-info/">移民資訊</a></p></section>';
- const cardStyle='<style>.cd .cd-table{overflow-x:auto}.cd .cd-card[data-tab="study"]{border-top-color:#ae9340}.cd .cd-card[data-tab="registration"]{border-top-color:#74333a}.cd .cd-card[data-tab="work"]{border-top-color:#557e77}.cd .cd-table th{min-width:5em}</style>';
+ const cardStyle='<style>.cd .cd-table{overflow-x:auto}.cd .cd-card[data-tab="study"]{border-top-color:#ae9340}.cd .cd-card[data-tab="registration"]{border-top-color:#74333a}.cd .cd-card[data-tab="work"]{border-top-color:#557e77}.cd .cd-table th{min-width:5em}</style><style id="cd-graybar">html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}html body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}html body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}</style>';
  return pageShell({title:a.titleZh,current:'services',path:a.path,locale:'zh',lang:'zh-Hant',description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name+'：課程與申請、護士資格認可、就業與居留',body:cardStyle+breadcrumb+hero+directory+contact+related,bodyClass:'nursing-page',shareAtBottom:true}).replace('<footer class="site-footer"','<footer id="footer-contact" class="site-footer"');
 }
