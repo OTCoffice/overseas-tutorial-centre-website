@@ -23,7 +23,7 @@ const groups=[
     ]],
     ["university-admissions","本科轉學",[
       ["韓國本科","/zh/services/korea-undergraduate-application/","TOPIK、免語言學部與預錄取，選校與申請材料。"],
-      ["專科出國","/zh/services/diploma-to-degree-abroad/","專科在讀或畢業：英國 Top-up、韓國插班、澳洲學分減免，打工上限與畢業簽證。"],
+      ["專科出國","專科出國","專科在讀或畢業：英國 Top-up、韓國插班、澳洲學分減免，打工上限與畢業簽證。"],
       ["韓國插班","/zh/services/korea-transfer-application/","可插年級、學士編入、學分轉換、TOPIK 與語學堂銜接，比較插班與讀碩。"],
       ["大學申請","/zh/services/university-application-advisory/","選校、材料規劃、申請進度與院校溝通。"],
       ["入學面試","/zh/services/university-interview-coaching/","Kira 限時錄影、書面補充申請、經歷整理及模擬回饋。"],
@@ -42,16 +42,16 @@ const groups=[
     ["graduate-admissions","碩博申請",[
       ["博士申請","/zh/services/phd-application-coaching/","研究方向、導師與資助、研究計劃及面試。"],
       ["日本讀研","/zh/services/japan-graduate-application/","修士與研究生路線、研究科與導師、研究計畫及出願準備。"],
-      ["港碩申請","/zh/services/hong-kong-taught-masters/","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],
+      ["港碩申請","港碩申請","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],
       ["韓國碩士","/zh/services/korea-masters-application/","選校、入學要求、學費與獎學金；合作院校免費代辦。"],
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
       ["傳播研所","/zh/services/taiwan-communication-graduate-exam/","台灣傳播研究所考科拆解、時事申論練習與資料審查準備。"],
       ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"],
-      ["影視碩士","/zh/services/film-directing-masters/","編導、電影導演碩士：英美港韓日澳歐 27 個項目與國內讀研比較。"],
-      ["航運碩士","/zh/services/hong-kong-maritime-logistics-masters/","海事航運本科讀港碩：理大航運物流（含獎學金班）、供應鏈與海商法選校。"]
+      ["影視碩士","影視碩士","編導、電影導演碩士：英美港韓日澳歐 27 個項目與國內讀研比較。"],
+      ["航運碩士","航運碩士","海事航運本科讀港碩：理大航運物流（含獎學金班）、供應鏈與海商法選校。"]
     ]],
     ["subject-admissions","專業升學",[
-      ["加美比較","/zh/services/canada-us-study-work-compare/","加拿大倒讀幼教、航修 vs 美國州大抽 H-1B：工簽、執照與移民比較。"],
+      ["加美比較","加美比較","加拿大倒讀幼教、航修 vs 美國州大抽 H-1B：工簽、執照與移民比較。"],
       ["日本介護","/zh/services/japan-care-study/","介護學校、法人支援、修學貸款及畢業在留條件。"],
       ["隱藏錄取法則","/zh/services/uk-admissions-rules/","2027 英國醫療與跨行業升學：科目、EPQ、預科、轉專業與作品集條件。"],
       ["波蘭獸醫","/zh/subject-planning/poland-veterinary-sggw/","華沙生命科學大學5.5年課程、學費、申請與英歐註冊要求。"],
@@ -110,11 +110,11 @@ const groups=[
       ["打工度假","/zh/work-travel-alliance/","按地區查閱各國打工度假、青年流動、暑期工作交流及行前服務。"],
       ["季節工","/zh/services/uk-seasonal-worker/","六家獲批營運商、招募地區、官方申請及聯絡方式。"],
       ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
-      ["紅白紅卡","/zh/services/austria-red-white-red-card/","奧地利打分制工作居留：緊缺職業、薪資門檻、家屬團聚與 5 年永居。"],
-      ["中文出路","/zh/services/chinese-major-abroad/","中文系出國：海外教中文崗位、國際中文教師證書、語言翻譯碩士與第二外語選擇。"],
+      ["紅白紅卡","紅白紅卡","奧地利打分制工作居留：緊缺職業、薪資門檻、家屬團聚與 5 年永居。"],
+      ["中文出路","中文出路","中文系出國：海外教中文崗位、國際中文教師證書、語言翻譯碩士與第二外語選擇。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
-      ["香港專線","/zh/services/australia-hong-kong-stream/","港人澳洲 189／191 香港專線永居、485／482 五年簽及核對註冊移民代理。"],
-      ["澳紐教師","/zh/services/australia-nz-teaching/","澳洲、新西蘭中學教師碩士、LANTITE、AITSL 英語及新西蘭直接永居。"],
+      ["香港專線","香港專線","港人澳洲 189／191 香港專線永居、485／482 五年簽及核對註冊移民代理。"],
+      ["澳紐教師","澳紐教師","澳洲、新西蘭中學教師碩士、LANTITE、AITSL 英語及新西蘭直接永居。"],
       ["紐國工簽","/zh/services/new-zealand-aewv/","紐西蘭認證雇主工作簽證：技能等級、英語要求、可做工作、居留年限與家屬。"],
       ["美國SWT","/zh/us-swt-work-travel-support/","資格、主辦機構、職位、成本、簽證面談與行前準備。"],
       ["營地工作","/zh/services/us-camp-work/","美國營地帶隊與後勤、機構、費用及申請準備。"],
@@ -130,6 +130,7 @@ const groups=[
       ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
       ["商業英語","/zh/services/business-english-study-support/","每週學習計劃、商業寫作與簡報練習。"],
       ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
+      ["PTE課程","/zh/services/pte-coaching/","計分模考、口語寫作訓練、澳洲簽證分數及悉尼考場；網上一對一，先報價。"],
       ["SSCI督導","/zh/services/ssci-academic-supervision/","研究選題、期刊選擇、論文修改與投稿返修。"]
     ]],
     ["qualifications","職業資格",[
