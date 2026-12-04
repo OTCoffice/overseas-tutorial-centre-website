@@ -59,6 +59,7 @@ const groups=[
       ["波蘭獸醫","/zh/subject-planning/poland-veterinary-sggw/","華沙生命科學大學5.5年課程、學費、申請與英歐註冊要求。"],
       ["護理升學","/zh/nursing/","護理升學、護士註冊、求職與移民；澳洲專頁及服務費用。"],
       ["護理院校","/zh/nursing/courses/","按 AQF 學歷級別及州份查閱澳洲護理課程。"],
+      ["神學宗教","/zh/services/theology-religious-studies/","拉丁文入門、牛津網上神學課，英國、魯汶、港台與北美神學及宗教研究課程。"],
       ["社工升學","/zh/subject-planning/social-work/","按國家查閱社工升學、院校課程、專業資格、薪資及居留。"],
       ["法國高商","/zh/services/france-business-schools/","IÉSEG、NEOMA、emlyon、EDHEC、SKEMA；選校、GMAT 與申請規劃。"],
       ["設計申請","/zh/services/design-application-coaching/","選校、作品集、語言與文件的申請計畫。"],

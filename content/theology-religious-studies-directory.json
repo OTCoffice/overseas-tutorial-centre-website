@@ -1,0 +1,1002 @@
+{
+  "path": "/zh/services/theology-religious-studies/",
+  "route": "/zh/services/theology-religious-studies",
+  "file": "zh/services/theology-religious-studies/index.html",
+  "directory": {
+    "title": "神學宗教",
+    "subtitle": "先試讀、再學語言、後讀學位：拉丁入門、網上神學課，以及英國、歐洲、北美、港台的神學與宗教研究課程；附官方說明與中文詳情。",
+    "searchPlaceholder": "院校、國家、語言",
+    "tipLabel": "起步順序",
+    "tip": "網上課或暑校試讀 → 拉丁／希臘文打底 → 申請本科、轉系或碩士。精選名單，非完整目錄；核對日期 2026-12-04，學費及截止日以官方為準。",
+    "groupTitle": "全部課程與院校",
+    "tabs": [
+      {
+        "id": "start",
+        "label": "入門"
+      },
+      {
+        "id": "uk",
+        "label": "英國"
+      },
+      {
+        "id": "west",
+        "label": "歐美"
+      },
+      {
+        "id": "asia",
+        "label": "港台"
+      },
+      {
+        "id": "svc",
+        "label": "服務"
+      }
+    ],
+    "cards": [
+      {
+        "tab": "start",
+        "region": "英國 倫敦",
+        "title": "KCL暑校",
+        "chips": [
+          "零基礎",
+          "3＋3 週",
+          "面授"
+        ],
+        "desc": "<p>倫敦國王學院暑期密集拉丁文：前三週零基礎，後三週中級，用 JACT 教材，結業時能讀簡單原文。</p>",
+        "group": "latin",
+        "id": "latin",
+        "badge": "暑期",
+        "note": "想在暑假把拉丁文打底、之後讀神學或古典學",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/summer/courses/intensive-latin-summer-school"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · King’s College London Intensive Latin Summer School</p><p>2026 年場次：初級 6 月 29 日至 7 月 17 日，中級 7 月 20 日至 8 月 7 日；2027 年日期待官方公布。</p><p>對象包括本科生、成人及準備讀碩博需要拉丁文的學生；出勤率須達 80%，以三次課堂測驗評核。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "英國 牛津（網上）",
+        "title": "牛津拉丁",
+        "chips": [
+          "每週 1 小時",
+          "直播",
+          "零基礎"
+        ],
+        "desc": "<p>牛津大學終身學習部每週一次網上直播課，Beginners Part 1、Part 2 再到 Consolidation，按學期接續。</p>",
+        "group": "latin",
+        "badge": "網上",
+        "note": "在學期間想有老師帶、又不想離開台灣上課",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lifelong-learning.ox.ac.uk/courses/latin-beginners-part-1"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Oxford Department for Continuing Education</p><p>Latin: Beginners 系列假設學員完全沒有拉丁文基礎，也適合重溫；每週須課前預習。</p><p>近期 Part 2 開課日為 2027 年 1 月 12 日，課費 £430；以課程頁為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "英國 牛津（網上）",
+        "title": "Latinitas",
+        "chips": [
+          "兩週一級",
+          "主動教學",
+          "暑期／冬季"
+        ],
+        "desc": "<p>Oxford Latinitas Project 用「主動教學法」上拉丁文與古希臘文：課堂以拉丁文溝通，兩週完成一級。</p>",
+        "group": "latin",
+        "badge": "網上",
+        "note": "自學撐不下去、需要密集節奏逼自己的人",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://oxfordlatinitas.org/2-4-week-intensives"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Oxford Latinitas Project</p><p>提供兩週及四週網上密集課，暑期分兩期，可連讀兩級；另有冬季密集班。</p><p>教學以說、聽為主，不只做翻譯練習。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "意大利 羅馬等地",
+        "title": "Paideia",
+        "chips": [
+          "遊學",
+          "原典閱讀",
+          "網上課"
+        ],
+        "desc": "<p>Paideia Institute 的遊學式拉丁文：在古蹟現場讀原典、用拉丁文對話；另有 TelePaideia 網上課。</p>",
+        "group": "latin",
+        "badge": "進階",
+        "note": "學完一年拉丁文後，想到羅馬實地讀文本",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://paideiainstitute.nationbuilder.com/travel_programs"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Paideia Institute</p><p>羅馬、巴黎等遊學課程一般要求約一年大學程度拉丁文，或完成 Paideia 自學網課。</p><p>完全零基礎可先讀其十週網上初級課；部分課程設助學金。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "意大利 羅馬近郊",
+        "title": "Vivarium",
+        "chips": [
+          "全拉丁文",
+          "住讀",
+          "暑期"
+        ],
+        "desc": "<p>Accademia Vivarium Novum 以全拉丁文環境教學，設暑期課程及長期住讀課程，重人文經典閱讀。</p>",
+        "group": "latin",
+        "badge": "進階",
+        "note": "已有基礎、想沉浸式提升的人",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.vivariumnovum.net/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Accademia Vivarium Novum</p><p>以拉丁文及古希臘文作日常教學語言；課程名額、獎學金及報名期每年公布。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "英國 牛津（網上）",
+        "title": "聖經入門",
+        "chips": [
+          "10 週",
+          "FHEQ 第 4 級",
+          "直播"
+        ],
+        "desc": "<p>牛津終身學習部 10 週網上直播課，概覽舊約、新約內容與主要神學主題，相當於大一程度。</p>",
+        "group": "online",
+        "id": "online",
+        "badge": "網上",
+        "note": "先試讀神學、確認自己是否真有興趣",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lifelong-learning.ox.ac.uk/courses/introduction-to-biblical-studies-the-bible-its-content-and-theology"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Oxford Department for Continuing Education</p><p>2027 年 1 月 12 日開課，每週一小時直播，課費 £430。</p><p>課程內容涵蓋希伯來聖經、摩西五經、歷史書及新約。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "英國 牛津（網上）",
+        "title": "宗教哲學",
+        "chips": [
+          "10 週",
+          "彈性時間",
+          "可計學分"
+        ],
+        "desc": "<p>10 個單元、每單元約 10 小時的彈性網課，從理性與信仰談到上帝存在論證、惡的問題。</p>",
+        "group": "online",
+        "badge": "網上",
+        "note": "哲學、政治系學生想從宗教哲學切入",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lifelong-learning.ox.ac.uk/courses/philosophy-of-religion-online"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Oxford Department for Continuing Education</p><p>2027 年 1 月 13 日至 4 月 2 日一期，課費 £430；指定教材為 Mawson《Belief in God》。</p><p>部分課程可申請 CATS 學分，累積至 Certificate of Higher Education。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "英國 牛津",
+        "title": "神學證書",
+        "chips": [
+          "本科證書",
+          "六門課",
+          "可升 BTh"
+        ],
+        "desc": "<p>Undergraduate Certificate in Theological Studies：六門入門課，涵蓋舊約、新約、教會史及基督教教義，可銜接 BTh。</p>",
+        "group": "online",
+        "badge": "證書",
+        "note": "想系統讀神學、但暫不轉主修",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://conted.ox.ac.uk/about/theological-studies"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Oxford Department for Continuing Education</p><p>證書課程介紹神學學科，主修聖經研究、歷史與系統神學、實踐神學。</p><p>成績合格可按結果升讀 Diploma 或 BTh。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "英國 牛津（網上）",
+        "title": "牛津網課",
+        "chips": [
+          "課程總表",
+          "直播／彈性",
+          "全年開課"
+        ],
+        "desc": "<p>牛津終身學習部的宗教與神學網上課程總表，有直播、彈性網課及日校、週末課。</p>",
+        "group": "online",
+        "badge": "網上",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lifelong-learning.ox.ac.uk/about/online-courses-in-religion-and-theology"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Oxford Department for Continuing Education</p><p>同一頁可篩選即將開課的宗教與神學網上課程。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "start",
+        "region": "比利時 魯汶",
+        "title": "魯汶學分",
+        "chips": [
+          "20 ECTS",
+          "世界宗教",
+          "宗教對話"
+        ],
+        "desc": "<p>KU Leuven 神學與宗教研究學院的 World Religions and Interreligious Dialogue 微證書，20 ECTS。</p>",
+        "group": "online",
+        "badge": "學分",
+        "note": "想先拿小學分，再評估讀魯汶學位",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_57924050.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · KU Leuven</p><p>入學要求比照學士課程一般要求；開課形式、學費及申請期以官方課程頁為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 牛津",
+        "title": "牛津神學",
+        "chips": [
+          "三年",
+          "須面試",
+          "古典語言"
+        ],
+        "desc": "<p>Theology and Religion 三年制 BA，可配哲學或東方研究；必修古典語言（希臘文、希伯來文等）。</p>",
+        "group": "uk-undergraduate",
+        "id": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/theology-and-religion"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 牛津神學</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 劍橋",
+        "title": "劍橋神學",
+        "chips": [
+          "三年",
+          "須面試",
+          "多宗教"
+        ],
+        "desc": "<p>Theology, Religion and Philosophy of Religion 三年制，一年級可選讀聖經語言，涵蓋多宗教傳統。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.undergraduate.study.cam.ac.uk/courses/theology-religion-and-philosophy-religion"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 劍橋神學</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 杜倫",
+        "title": "杜倫神學",
+        "chips": [
+          "三年",
+          "研究型",
+          "傳統強系"
+        ],
+        "desc": "<p>Durham 神學與宗教系，本科有 Theology and Religion BA，研究基督教及猶太、伊斯蘭等傳統。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.durham.ac.uk/departments/academic/theology-religion/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 杜倫神學</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 倫敦",
+        "title": "倫敦國王",
+        "chips": [
+          "三年",
+          "倫敦",
+          "宗教倫理"
+        ],
+        "desc": "<p>King’s College London 神學與宗教研究系，設 Theology、Religion Philosophy & Ethics 等本科。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/trs"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 倫敦國王</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "蘇格蘭 愛丁堡",
+        "title": "愛丁堡",
+        "chips": [
+          "四年",
+          "蘇格蘭學制",
+          "可跨科"
+        ],
+        "desc": "<p>School of Divinity：本科四年制 MA，Divinity、Religious Studies 等方向，蘇格蘭學制首年可跨科選課。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ed.ac.uk/divinity"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛丁堡</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "蘇格蘭 聖安德魯斯",
+        "title": "聖安德魯",
+        "chips": [
+          "四年",
+          "小班",
+          "BD"
+        ],
+        "desc": "<p>St Mary’s College 神學院，提供 Divinity（BD）及 Theology 相關 MA，四年制。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.st-andrews.ac.uk/divinity/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 聖安德魯</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "蘇格蘭 阿伯丁",
+        "title": "阿伯丁",
+        "chips": [
+          "四年",
+          "聯讀",
+          "蘇格蘭"
+        ],
+        "desc": "<p>Divinity, History and Philosophy 學院，本科 Divinity、Theology、Religious Studies 可與其他科聯讀。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.abdn.ac.uk/sdhp/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 阿伯丁</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 艾克塞特",
+        "title": "艾克塞特",
+        "chips": [
+          "三年",
+          "交換年",
+          "宗教與社會"
+        ],
+        "desc": "<p>Exeter 神學與宗教系，本科 Theology and Religion BA，可選海外交換年。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.exeter.ac.uk/departments/theology/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 艾克塞特</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 諾丁漢",
+        "title": "諾丁漢",
+        "chips": [
+          "三年",
+          "聯讀",
+          "中英校區"
+        ],
+        "desc": "<p>Nottingham 神學與宗教研究系，設 Theology and Religious Studies 及與哲學聯讀課程。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nottingham.ac.uk/humanities/departments/theology-and-religious-studies/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 諾丁漢</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 蘭卡斯特",
+        "title": "蘭卡斯特",
+        "chips": [
+          "三年",
+          "比較宗教",
+          "社科取向"
+        ],
+        "desc": "<p>Lancaster 政治、哲學與宗教系，宗教研究偏社會科學及比較宗教取向。</p>",
+        "group": "uk-undergraduate",
+        "badge": "本科",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.lancaster.ac.uk/ppr/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 蘭卡斯特</p><p>課程結構、入學要求及國際生學費以該校最新招生頁為準；台灣高中學歷一般須配合預科或按學校個別要求。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 牛津",
+        "title": "牛津 MSt",
+        "chips": [
+          "一年",
+          "授課",
+          "語言要求"
+        ],
+        "desc": "<p>MSt in Theology 一年制授課碩士，分聖經、教會史、教義、基督教倫理等方向；部分方向要求古典語言。</p>",
+        "group": "uk-masters",
+        "id": "uk-masters",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-theology"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 牛津 MSt</p><p>不少授課碩士接受非神學本科背景，但會看相關選修、寫作樣本及研究興趣；個別方向要求希臘文、希伯來文或拉丁文。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 劍橋",
+        "title": "劍橋 MPhil",
+        "chips": [
+          "一年",
+          "研究型",
+          "論文"
+        ],
+        "desc": "<p>劍橋神學院（Faculty of Divinity）碩士：MPhil 各研究方向，以研究及論文為主。</p>",
+        "group": "uk-masters",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.divinity.cam.ac.uk/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 劍橋 MPhil</p><p>不少授課碩士接受非神學本科背景，但會看相關選修、寫作樣本及研究興趣；個別方向要求希臘文、希伯來文或拉丁文。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 杜倫",
+        "title": "杜倫碩士",
+        "chips": [
+          "一年",
+          "方向多",
+          "天主教研究"
+        ],
+        "desc": "<p>Durham 神學與宗教系授課碩士及研究型碩士，方向含聖經研究、天主教研究、宗教與社會。</p>",
+        "group": "uk-masters",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.durham.ac.uk/departments/academic/theology-religion/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 杜倫碩士</p><p>不少授課碩士接受非神學本科背景，但會看相關選修、寫作樣本及研究興趣；個別方向要求希臘文、希伯來文或拉丁文。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "蘇格蘭 愛丁堡",
+        "title": "愛大碩士",
+        "chips": [
+          "一年",
+          "世界基督教",
+          "跨背景"
+        ],
+        "desc": "<p>School of Divinity 授課碩士，如 Religious Studies、Theology in History、World Christianity。</p>",
+        "group": "uk-masters",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ed.ac.uk/divinity"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 愛大碩士</p><p>不少授課碩士接受非神學本科背景，但會看相關選修、寫作樣本及研究興趣；個別方向要求希臘文、希伯來文或拉丁文。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 倫敦",
+        "title": "國王碩士",
+        "chips": [
+          "一年",
+          "倫敦",
+          "宗教哲學"
+        ],
+        "desc": "<p>KCL 神學與宗教研究系授課碩士，含聖經研究、宗教與哲學、基督教與社會等。</p>",
+        "group": "uk-masters",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/trs"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國王碩士</p><p>不少授課碩士接受非神學本科背景，但會看相關選修、寫作樣本及研究興趣；個別方向要求希臘文、希伯來文或拉丁文。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "uk",
+        "region": "英國 倫敦",
+        "title": "SOAS 宗教",
+        "chips": [
+          "一年",
+          "亞非宗教",
+          "區域研究"
+        ],
+        "desc": "<p>SOAS 宗教與哲學研究，偏亞洲、中東、非洲宗教傳統，適合佛教、伊斯蘭研究方向。</p>",
+        "group": "uk-masters",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.soas.ac.uk/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · SOAS 宗教</p><p>不少授課碩士接受非神學本科背景，但會看相關選修、寫作樣本及研究興趣；個別方向要求希臘文、希伯來文或拉丁文。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "比利時 魯汶",
+        "title": "魯汶學士",
+        "chips": [
+          "三年",
+          "全英文",
+          "180 ECTS"
+        ],
+        "desc": "<p>KU Leuven Bachelor of Theology and Religious Studies：三年 180 ECTS，全英文授課，研究基督教與世界宗教。</p>",
+        "group": "europe",
+        "id": "europe",
+        "badge": "本科",
+        "note": "想全英文讀神學本科、又顧慮英美學費",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kuleuven.be/bachelor-theology-religious-studies"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · KU Leuven</p><p>課程全英文授課（亦有荷蘭語版本），畢業可升讀該院授課碩士或研究碩士。</p><p>學費較英美低；非歐盟學生學費、申請截止日每年公布，以 KU Leuven 官方為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "比利時 魯汶",
+        "title": "魯汶碩士",
+        "chips": [
+          "一年",
+          "60 ECTS",
+          "英文授課"
+        ],
+        "desc": "<p>Master of Theology and Religious Studies：一年 60 ECTS，英文授課，設專責英文神學課程的招生委員會。</p>",
+        "group": "europe",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53250485.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · KU Leuven</p><p>持神學與宗教研究學士、或完成可受按立的基督教神職培育者，可直接申請。</p><p>其他背景可先讀學士縮短課程（Abridged Programme, 120 ECTS）或預備課程。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "比利時 魯汶",
+        "title": "魯汶研碩",
+        "chips": [
+          "兩年",
+          "研究型",
+          "銜接博士"
+        ],
+        "desc": "<p>Master of Advanced Studies in Theology and Religion：兩年研究碩士，銜接博士。</p>",
+        "group": "europe",
+        "badge": "研究",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://theo.kuleuven.be/en"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · KU Leuven</p><p>適合已有神學本科或碩士、打算讀博的學生；入學要求以學院頁為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "荷蘭 阿姆斯特丹",
+        "title": "VU碩士",
+        "chips": [
+          "一年",
+          "英文",
+          "全球基督教"
+        ],
+        "desc": "<p>VU Amsterdam 神學與宗教研究英文碩士，含宗教與多元、聖經詮釋、全球基督教等方向。</p>",
+        "group": "europe",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://vu.nl/en/education/master/theology-and-religious-studies"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · VU Amsterdam</p><p>方向、學費及非歐盟申請截止日以 VU 官方課程頁為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "荷蘭 烏得勒支",
+        "title": "蒂爾堡",
+        "chips": [
+          "天主教",
+          "學士／碩士",
+          "荷蘭"
+        ],
+        "desc": "<p>Tilburg University School of Catholic Theology，天主教神學學士及碩士，部分課程英文授課。</p>",
+        "group": "europe",
+        "badge": "天主教",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.tilburguniversity.edu/about/schools/catholic-theology"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Tilburg University</p><p>英文授課範圍、入學要求以學院頁為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "瑞典 烏普薩拉",
+        "title": "烏普薩拉",
+        "chips": [
+          "兩年",
+          "英文",
+          "宗教與和平"
+        ],
+        "desc": "<p>Uppsala University 神學院英文碩士 Religion in Peace and Conflict，研究宗教在衝突與和解中的角色。</p>",
+        "group": "europe",
+        "badge": "碩士",
+        "note": "國關、政治背景轉宗教研究",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uu.se/en/study/master/religion-in-peace-and-conflict"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Uppsala University</p><p>非歐盟學生須付學費並經 University Admissions 申請，申請期一般在前一年秋冬。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "意大利 羅馬",
+        "title": "額我略",
+        "chips": [
+          "宗座大學",
+          "天主教",
+          "羅馬"
+        ],
+        "desc": "<p>Pontifical Gregorian University 宗座額我略大學，天主教神學、哲學、教會史重鎮，課程以意大利文及英文授課。</p>",
+        "group": "europe",
+        "badge": "天主教",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.unigre.it/en/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Pontifical Gregorian University</p><p>學位屬教會學位體系；入學一般需教會推薦或相關背景，以學校頁為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "asia",
+        "region": "香港 沙田",
+        "title": "中大宗教",
+        "chips": [
+          "四年",
+          "學術取向",
+          "暑期實習"
+        ],
+        "desc": "<p>香港中文大學文化及宗教研究系 BA Religious Studies，以學術角度研究各大宗教，不宣揚特定信仰。</p>",
+        "group": "hong-kong-taiwan",
+        "id": "hong-kong-taiwan",
+        "badge": "本科",
+        "note": "想留在華文環境、同時用英文讀宗教研究",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://admission.cuhk.edu.hk/programme/relsn/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 香港中文大學</p><p>課程跨文化研究、心理學、社會學、哲學、人類學等方法；設田野考察及暑期實習。</p><p>台灣學生可經非聯招（Non-JUPAS）申請，要求以中大招生頁為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "asia",
+        "region": "香港 沙田",
+        "title": "崇基神學",
+        "chips": [
+          "神學學位",
+          "中英文",
+          "崇基"
+        ],
+        "desc": "<p>香港中文大學崇基學院神學院，設神學學士、碩士及研究課程，中英文授課。</p>",
+        "group": "hong-kong-taiwan",
+        "badge": "神學",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.theology.cuhk.edu.hk/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 崇基學院神學院</p><p>課程類別、入學要求以神學院官網為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "asia",
+        "region": "香港 九龍塘",
+        "title": "浸大宗哲",
+        "chips": [
+          "本科／碩士",
+          "比較宗教",
+          "倫理"
+        ],
+        "desc": "<p>香港浸會大學宗教及哲學系，本科及碩士課程，含基督教研究、比較宗教及應用倫理。</p>",
+        "group": "hong-kong-taiwan",
+        "badge": "港校",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://rel.hkbu.edu.hk/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 香港浸會大學</p><p>課程及入學要求以系網為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "asia",
+        "region": "台灣 新北",
+        "title": "輔大宗教",
+        "chips": [
+          "學士",
+          "多宗教",
+          "田野調查"
+        ],
+        "desc": "<p>全台最早成立的宗教學系，學術介紹基督宗教、佛教、道教及民間宗教，有參訪、田野調查與實習。</p>",
+        "group": "hong-kong-taiwan",
+        "badge": "台灣",
+        "note": "台灣在學生想轉系、修輔系或跨校選課",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.rsd.fju.edu.tw/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 輔仁大學宗教學系</p><p>課程強調跨域，含宗教交談專題及宗教與創作選修。</p><p>可考慮轉學考、輔系或跨校選修；名額及規定以輔大公告為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "asia",
+        "region": "台灣 台北",
+        "title": "政大宗研",
+        "chips": [
+          "碩博班",
+          "可詢旁聽",
+          "本校"
+        ],
+        "desc": "<p>政治大學宗教研究所碩、博士班；大學部學生可查詢研究所課程是否開放選修或旁聽。</p>",
+        "group": "hong-kong-taiwan",
+        "badge": "台灣",
+        "note": "政大本科生想先在本校接觸宗教研究",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://religion.nccu.edu.tw/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 政治大學宗教研究所</p><p>研究所課程選修資格、學分是否承認，以政大教務處及該所規定為準；可先電郵任課老師詢問。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "美國 劍橋市",
+        "title": "哈佛 MTS",
+        "chips": [
+          "兩年",
+          "學術型",
+          "跨宗教"
+        ],
+        "desc": "<p>Harvard Divinity School 神學研究碩士（MTS），兩年，可專攻宗教與文學、宗教與政治等領域。</p>",
+        "group": "north-america",
+        "id": "north-america",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://hds.harvard.edu/academics/degree-programs/master-theological-studies"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 哈佛 MTS</p><p>美國神學院多為研究生課程，須先完成本科；部分學位偏學術研究，部分（如 MDiv）偏教牧培育，申請前要分清。學費、獎學金及截止日以官方為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "美國 紐黑文",
+        "title": "耶魯 MAR",
+        "chips": [
+          "兩年",
+          "專攻方向",
+          "跨院選課"
+        ],
+        "desc": "<p>Yale Divinity School 宗教學碩士（MAR），可選綜合或專攻方向，與耶魯其他學院跨選課。</p>",
+        "group": "north-america",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://divinity.yale.edu/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 耶魯 MAR</p><p>美國神學院多為研究生課程，須先完成本科；部分學位偏學術研究，部分（如 MDiv）偏教牧培育，申請前要分清。學費、獎學金及截止日以官方為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "美國 芝加哥",
+        "title": "芝大神學",
+        "chips": [
+          "MA／PhD",
+          "研究型",
+          "宗教史"
+        ],
+        "desc": "<p>University of Chicago Divinity School，以宗教歷史、宗教哲學等學術研究見長，設 MA、PhD。</p>",
+        "group": "north-america",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://divinity.uchicago.edu/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 芝大神學</p><p>美國神學院多為研究生課程，須先完成本科；部分學位偏學術研究，部分（如 MDiv）偏教牧培育，申請前要分清。學費、獎學金及截止日以官方為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "美國 普林斯頓",
+        "title": "普林斯頓",
+        "chips": [
+          "神學院",
+          "MDiv",
+          "長老會"
+        ],
+        "desc": "<p>Princeton Theological Seminary 長老會傳統神學院，設 MDiv、MATS 及博士課程。</p>",
+        "group": "north-america",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ptsem.edu/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 普林斯頓</p><p>美國神學院多為研究生課程，須先完成本科；部分學位偏學術研究，部分（如 MDiv）偏教牧培育，申請前要分清。學費、獎學金及截止日以官方為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "west",
+        "region": "美國 達勒姆",
+        "title": "杜克神學",
+        "chips": [
+          "神學院",
+          "MTS",
+          "衛理宗"
+        ],
+        "desc": "<p>Duke Divinity School 衛理宗傳統神學院，設 MDiv、MTS 及 ThM 等課程。</p>",
+        "group": "north-america",
+        "badge": "碩士",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://divinity.duke.edu/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 杜克神學</p><p>美國神學院多為研究生課程，須先完成本科；部分學位偏學術研究，部分（如 MDiv）偏教牧培育，申請前要分清。學費、獎學金及截止日以官方為準。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文整理，非官方譯文；學費、截止日及入學要求以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "svc",
+        "region": "OTC",
+        "title": "路線規劃",
+        "chips": [
+          "一對一",
+          "路線規劃",
+          "台灣在學可"
+        ],
+        "desc": "<p>先看你現在的身份（在學、應屆、在職）、語言程度和目的（興趣、轉系、讀碩、教會服事），排出「網課試讀 → 語言 → 學位」的順序。</p>",
+        "group": "apply",
+        "id": "apply",
+        "note": "有興趣但不知道從哪開始的人",
+        "noteLabel": "適合"
+      },
+      {
+        "tab": "svc",
+        "region": "OTC",
+        "title": "申請文件",
+        "chips": [
+          "PS",
+          "推薦信",
+          "寫作樣本"
+        ],
+        "desc": "<p>個人陳述、研究興趣說明、推薦信草稿、寫作樣本整理；推薦人由申請人自行邀請，信件由推薦人簽署。</p>",
+        "group": "apply"
+      },
+      {
+        "tab": "svc",
+        "region": "OTC",
+        "title": "服務費用",
+        "chips": [
+          "逐課程確認",
+          "先報價",
+          "第三方另計"
+        ],
+        "desc": "<p>OTC 合作院校可免費代辦；非合作院校按課程及院校逐一確認報價，開始前書面列明範圍。申請費、語言考試、翻譯公證由第三方收取。</p>",
+        "group": "apply",
+        "note": "網課、暑校報名一般可自行在官網完成，不必付費代辦。",
+        "noteLabel": "說明"
+      },
+      {
+        "tab": "svc",
+        "region": "問答",
+        "title": "非信徒？",
+        "chips": [
+          "宗教研究",
+          "神學",
+          "教牧學位"
+        ],
+        "desc": "<p>可以。宗教研究（Religious Studies）以學術方法研究宗教，不要求信仰；神學（Theology）多數大學學位也不設信仰要求，但神學院的教牧學位可能要求教會推薦。</p>",
+        "group": "faq",
+        "id": "faq"
+      },
+      {
+        "tab": "svc",
+        "region": "問答",
+        "title": "拉丁多久",
+        "chips": [
+          "三週密集",
+          "三學期",
+          "原典"
+        ],
+        "desc": "<p>密集暑校約三週可完成入門、讀簡單文本；每週一課的網上課約三學期完成初級。讀原典研究通常還需一到兩年。</p>",
+        "group": "faq"
+      },
+      {
+        "tab": "svc",
+        "region": "問答",
+        "title": "跨科讀碩",
+        "chips": [
+          "跨科",
+          "寫作樣本",
+          "補背景"
+        ],
+        "desc": "<p>英國、比利時、美國不少授課碩士接受跨科背景，但會看相關修課、寫作樣本及研究方向；先修網課或證書課程可補背景。</p>",
+        "group": "faq"
+      },
+      {
+        "tab": "svc",
+        "region": "問答",
+        "title": "希臘文？",
+        "chips": [
+          "聖經研究",
+          "教父研究",
+          "中世紀"
+        ],
+        "desc": "<p>看方向：聖經研究多要求希臘文或希伯來文；系統神學、宗教社會學較少硬性要求。拉丁文對教父、中世紀及天主教研究最有用。</p>",
+        "group": "faq"
+      }
+    ],
+    "groups": [
+      {
+        "id": "latin",
+        "label": "拉丁入門",
+        "desc": "KCL、牛津網課、Paideia 等，零基礎到讀原典",
+        "heroNote": "三週暑校或每週網課",
+        "anchor": "sec-latin"
+      },
+      {
+        "id": "online",
+        "label": "線上課程",
+        "desc": "牛津終身學習部、魯汶微證書，先試讀再決定",
+        "heroNote": "牛津網課 £430 起",
+        "anchor": "sec-online"
+      },
+      {
+        "id": "uk-undergraduate",
+        "label": "英國本科",
+        "desc": "牛津、劍橋、杜倫、倫敦國王、蘇格蘭四校等",
+        "heroNote": "三年制，蘇格蘭四年",
+        "anchor": "sec-uk-undergraduate"
+      },
+      {
+        "id": "uk-masters",
+        "label": "英國碩士",
+        "desc": "一年制授課碩士，不少接受跨科背景",
+        "heroNote": "一年制，可跨科",
+        "anchor": "sec-uk-masters"
+      },
+      {
+        "id": "europe",
+        "label": "歐洲課程",
+        "desc": "魯汶全英文學士與碩士、荷蘭、瑞典、羅馬",
+        "heroNote": "魯汶全英文學士",
+        "anchor": "sec-europe"
+      },
+      {
+        "id": "north-america",
+        "label": "北美神學",
+        "desc": "哈佛、耶魯、芝大等神學院研究生課程",
+        "heroNote": "須先完成本科",
+        "anchor": "sec-north-america"
+      },
+      {
+        "id": "hong-kong-taiwan",
+        "label": "港台課程",
+        "desc": "中大、崇基、浸大、輔大、政大",
+        "heroNote": "華文環境起步",
+        "anchor": "sec-hong-kong-taiwan"
+      },
+      {
+        "id": "apply",
+        "label": "申請服務",
+        "desc": "路線規劃、文件及費用說明",
+        "heroNote": "逐課程確認報價",
+        "anchor": "sec-apply"
+      },
+      {
+        "id": "faq",
+        "label": "常見問題",
+        "desc": "信仰、語言、跨科讀碩等問題",
+        "heroNote": "四個常見疑問",
+        "anchor": "sec-faq"
+      }
+    ],
+    "footer": "<p>OTC 合作院校可免費代辦；非合作院校按課程及院校逐一確認報價。錄取、學費及簽證由院校及各國移民機關決定。</p>"
+  }
+}
