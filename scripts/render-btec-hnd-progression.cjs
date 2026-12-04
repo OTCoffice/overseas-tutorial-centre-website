@@ -16,5 +16,7 @@ if(!d.includes('href="'+a.path+'"')){
 d=d.replace(new RegExp('(<a\\b[^>]*href="'+a.path+'"[^>]*>)[\\s\\S]*?(</a>)','g'),(_,p,q)=>p+a.name+q);
 fs.writeFileSync(dir,d);
 console.log('Updated Chinese search and service directory.');
+// 重建後補回題頭重點數字四格（緊湊目錄頁用淺色四格）
+execFileSync(process.execPath,['scripts/apply-hero-facts.cjs','btec-hnd-progression'],{cwd:root,stdio:'inherit'});
 
 // Category entry card is inserted in place (zh/services/categories/study/); no full hub rebuild here.

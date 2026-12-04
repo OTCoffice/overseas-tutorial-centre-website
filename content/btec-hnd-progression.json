@@ -10,7 +10,7 @@
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "BTEC HND 銜接",
- "checked": "2026-12-02",
+ "checked": "2026-12-04",
  "programmes": [
   {
    "id": "hnd-level",
@@ -617,6 +617,126 @@
     [
      "浸大：Direct Admissions",
      "https://admissions.hkbu.edu.hk/en/degree-diploma.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hku-hnd-y1",
+   "subject": "hk",
+   "region": "香港 · 港大",
+   "code": "港大一年",
+   "title": "HND 讀 Year 1",
+   "badge": "有明文",
+   "url": "https://admissions.hku.hk/node/2218",
+   "intro": "港大列明以 BTEC HND 申請一年級，整體成績要 D*DD 或以上，雅思 6.5（寫作、口語不低於 6.0）。",
+   "duration": "4 年",
+   "background": "BTEC HND D*DD",
+   "language": "雅思 6.5",
+   "deadline": "按當年 Non-JUPAS",
+   "details": [
+    [
+     "學歷要求",
+     "港大國際／其他學歷要求頁列明：BTEC HND 整體 D*DD 或以上為最低要求。"
+    ],
+    [
+     "英語",
+     "雅思學術類總分 6.5 或以上，寫作及口語各不低於 6.0，須同一次考試；成績須在開課前兩年內考取，不接受 IELTS Online 及居家版。"
+    ],
+    [
+     "注意",
+     "達到最低要求不保證錄取，熱門學系一般要求更高。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大：BTEC Higher National Diploma (HND)",
+     "https://admissions.hku.hk/node/2218"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "cuhk-y1",
+   "subject": "hk",
+   "region": "香港 · 中大",
+   "code": "中大一年",
+   "title": "Non-JUPAS Year 1",
+   "badge": "逐份審核",
+   "url": "https://admission.cuhk.edu.hk/application/non-jupas/",
+   "intro": "本地生以 DSE 以外的學歷（包括副學士、高級文憑等）申請，經 Non-JUPAS 本地一年級入學計劃，逐份審核。",
+   "duration": "4 年",
+   "background": "非 DSE 學歷",
+   "language": "按學系",
+   "deadline": "按當年 Non-JUPAS",
+   "details": [
+    [
+     "申請途徑",
+     "以 DSE 以外學歷申請的本地生，須經 Non-JUPAS 本地入學計劃（一年級）直接向中大申請。"
+    ],
+    [
+     "審核方式",
+     "中大理學院說明 Non-JUPAS 申請按個人條件逐份考慮；可接受的學歷包括 A-Level、IB、副學士、高級文憑等。"
+    ],
+    [
+     "對 HND",
+     "中大沒有公佈 BTEC HND 的等級要求，申請前可電郵招生處附成績單查詢。"
+    ]
+   ],
+   "sources": [
+    [
+     "中大：Non-JUPAS 申請",
+     "https://admission.cuhk.edu.hk/application/non-jupas/"
+    ],
+    [
+     "中大理學院：Non-JUPAS",
+     "https://www.sci.cuhk.edu.hk/en-gb/prospective-students/ug/adm/non-jupas"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "lingnan-direct",
+   "subject": "hk",
+   "region": "香港 · 嶺南",
+   "code": "嶺南直報",
+   "title": "Non-JUPAS",
+   "badge": "接受 HND",
+   "url": "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php",
+   "intro": "嶺南把 BTEC HNC／HND 列入可接受的非本地學歷；認可的兩年制全日制 AD／HD 畢業可申請二、三年級，其他學歷申請一年級。",
+   "duration": "2–4 年",
+   "background": "BTEC HND 或 AD／HD",
+   "language": "雅思 6.0",
+   "deadline": "早輪及主輪",
+   "details": [
+    [
+     "學歷",
+     "嶺南《可接受非本地學歷》列有 BTEC HNC、HND 及 BTEC Level 3 Extended Diploma；未列出的學歷逐份考慮。"
+    ],
+    [
+     "入讀年級",
+     "認可的兩年制全日制副學士或高級文憑畢業生可考慮二年級或三年級；持其他學歷者考慮一年級。"
+    ],
+    [
+     "英語及名額",
+     "雅思學術類總分 6.0；Non-JUPAS 不設預定名額，按成績擇優錄取，建議在早輪或主輪遞交。"
+    ]
+   ],
+   "sources": [
+    [
+     "嶺南：Non-JUPAS 入學要求",
+     "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php"
+    ],
+    [
+     "嶺南：可接受非本地學歷（PDF）",
+     "https://www.LN.edu.hk/admissions/ug/f/page/126/3018/20231206 General Admission Requirements.pdf"
+    ],
+    [
+     "嶺南：常見問題",
+     "https://ln.edu.hk/admissions/ug/overseas/faqs"
     ]
    ],
    "fund": "na",

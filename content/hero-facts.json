@@ -1924,5 +1924,11 @@
    "value": "可拿 PGWP",
    "note": "CIP 47.0607 在名單內"
   }
+ ],
+ "/zh/services/btec-hnd-progression": [
+  {"label": "港大一年", "value": "D*DD", "note": "HND 整體成績，雅思 6.5", "href": "#hku-hnd-y1"},
+  {"label": "嶺南", "value": "接受 HND", "note": "列入可接受非本地學歷", "href": "#lingnan-direct"},
+  {"label": "港大插班", "value": "本地 AD/HD", "note": "其他學歷只能申請一年級", "href": "#hku-senior"},
+  {"label": "浸大直報", "value": "雅思 6.0", "note": "認可院校 AD／HD 可報", "href": "#hkbu-direct"}
  ]
 }
