@@ -814,5 +814,15 @@
     "width": 1200,
     "height": 600,
     "file": "zh/services/london-design-jobs/index.html"
+  },
+  "/zh/services/australia-top-up/": {
+    "title": "澳洲升本",
+    "image": "/assets/social/australia-top-up-share-20261204.png",
+    "version": "v=20261204",
+    "width": 1200,
+    "height": 600,
+    "file": "zh/services/australia-top-up/index.html",
+    "cardType": "summary_large_image",
+    "shareLayout": "us-style"
   }
 }
