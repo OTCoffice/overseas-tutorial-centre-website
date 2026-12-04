@@ -121,12 +121,16 @@
           "不背稿"
         ],
         "noteLabel": "適合",
-        "note": "Part 2 一開口就卡、想有自己素材的人士；套餐內容及費用付款前書面確認",
+        "note": "Part 2 一開口就卡、想有自己素材的人士；訂金為套餐費用一半（Stripe 付款，付款後有電郵收據），餘款按書面確認的時間支付",
         "primary": {
           "label": "官方說明",
           "href": "https://ielts.idp.com/hongkong/prepare/article-m-is-to-memorise-or-not"
         },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IELTS by IDP</p><p>IDP 指出背誦口語答案容易答非所問，發音和語氣也較難自然；背好的內容不是考生即場想法，考官受過訓練，能辨認背稿回答。</p><p>所以素材只做「內容和思路」，考試時按題目即場組織句子。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://ielts.idp.com/hongkong/prepare/article-m-is-to-memorise-or-not\" target=\"_blank\" rel=\"noopener\">IELTS by IDP：Is to memorise or not?</a></li></ul>"
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IELTS by IDP</p><p>IDP 指出背誦口語答案容易答非所問，發音和語氣也較難自然；背好的內容不是考生即場想法，考官受過訓練，能辨認背稿回答。</p><p>所以素材只做「內容和思路」，考試時按題目即場組織句子。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://ielts.idp.com/hongkong/prepare/article-m-is-to-memorise-or-not\" target=\"_blank\" rel=\"noopener\">IELTS by IDP：Is to memorise or not?</a></li></ul>",
+        "secondary": {
+          "label": "付訂金",
+          "href": "https://buy.stripe.com/eVqdR96gm0cY4NTdWQ2cg08"
+        }
       }
     ],
     [
