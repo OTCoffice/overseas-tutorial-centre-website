@@ -1926,9 +1926,55 @@
   }
  ],
  "/zh/services/btec-hnd-progression": [
-  {"label": "港大一年", "value": "D*DD", "note": "HND 整體成績，雅思 6.5", "href": "#hku-hnd-y1"},
-  {"label": "嶺南", "value": "接受 HND", "note": "列入可接受非本地學歷", "href": "#lingnan-direct"},
-  {"label": "港大插班", "value": "本地 AD/HD", "note": "其他學歷只能申請一年級", "href": "#hku-senior"},
-  {"label": "浸大直報", "value": "雅思 6.0", "note": "認可院校 AD／HD 可報", "href": "#hkbu-direct"}
+  {
+   "label": "港大一年",
+   "value": "D*DD",
+   "note": "HND 整體成績，雅思 6.5",
+   "href": "#hku-hnd-y1"
+  },
+  {
+   "label": "嶺南",
+   "value": "接受 HND",
+   "note": "列入可接受非本地學歷",
+   "href": "#lingnan-direct"
+  },
+  {
+   "label": "港大插班",
+   "value": "本地 AD/HD",
+   "note": "其他學歷只能申請一年級",
+   "href": "#hku-senior"
+  },
+  {
+   "label": "浸大直報",
+   "value": "雅思 6.0",
+   "note": "認可院校 AD／HD 可報",
+   "href": "#hkbu-direct"
+  }
+ ],
+ "/zh/services/uk-student-visa": [
+  {
+   "tab": "資金證明",
+   "label": "倫敦生活",
+   "value": "£1,570",
+   "note": "每月，最多 9 個月"
+  },
+  {
+   "tab": "資金證明",
+   "label": "存款期",
+   "value": "28 天",
+   "note": "流水截止日 31 天內"
+  },
+  {
+   "tab": "官方費用",
+   "label": "簽證費",
+   "value": "£558",
+   "note": "另付 IHS 每年 £776"
+  },
+  {
+   "tab": "入境之後",
+   "label": "畢業工簽",
+   "value": "18 個月",
+   "note": "2027 年 1 月起申請"
+  }
  ]
 }
