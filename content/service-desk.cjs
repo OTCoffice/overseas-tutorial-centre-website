@@ -255,7 +255,7 @@ ${selected?`<nav class="service-hero-panel" aria-label="服務分類">${groups.m
 ${!selected?`<nav class="desk-hero-buttons" aria-label="服務分類">${overviewButtons.map(([id,label])=>`<a href="#${id}">${label}</a>`).join('')}</nav>`:''}
 </div></div></section>
 <main class="band desk-index">${selected?categoryDirectory(selected,link):overviewDirectory(overviewGroups,moreGroups,categoryPath)}</main>`;
-return pageShell({title:title+'｜海外督導 OTC',path:selected?categoryPath(category):'/zh/services/',lang:'zh-Hant',locale:'zh',current:'services',bodyClass:selected?'service-desk-page':'service-desk-page desk-overview',description:selected?.[2] ?? '留學規劃、簽證居留、課程教學、生活監護；求職實習與專業合作。',image:selected?'':'/assets/social/service-desk-us-style-20261122.png?v=20261122-gold-red',imageWidth:1200,imageHeight:440,imageAlt:'服務總台｜海外督導・雙語世界',body}).replace(/[ \t]+$/gm,'').replace('>Translate the page · English</a>',selected?'>Translate the page · English</a>':'>English</a>');
+return pageShell({title:title+'｜海外督導 OTC',path:selected?categoryPath(category):'/zh/services/',lang:'zh-Hant',locale:'zh',current:'services',bodyClass:selected?'service-desk-page':'service-desk-page desk-overview',description:selected?.[2] ?? '留學規劃、簽證居留、課程教學、生活監護；求職實習與專業合作。',image:selected?'':'/assets/social/service-desk-us-style-20261122.png?v=20261122-gold-red',imageWidth:1200,imageHeight:440,imageAlt:'服務總台｜海外督導・雙語世界',body}).replace(/[ \t]+$/gm,'').replace('>English</a>',selected?'>English</a>':'>English</a>');
 };
 module.exports.categories=groups.map(([id])=>id);
 

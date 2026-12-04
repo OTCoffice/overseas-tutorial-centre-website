@@ -67,7 +67,7 @@ function nav(current = "", locale = "en", pagePath = "/") {
 
             <a href="/zh/search/" aria-label="搜尋" title="搜尋"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></a>
 
-            <a href="${translateUrl.replaceAll("&", "&amp;")}" lang="en" class="language-link" title="Google 自動翻譯本頁">Translate the page · English</a>
+            <a href="${translateUrl.replaceAll("&", "&amp;")}" lang="en" class="language-link" title="Google 自動翻譯本頁">English</a>
           ` : `
             <a href="/resources/" ${current === "resources" ? 'aria-current="page"' : ""}>Consulting</a>
             <a href="/services/" ${current === "services" ? 'aria-current="page"' : ""}>Services</a>
