@@ -442,6 +442,42 @@
    }
   ],
   [
+   "轉居留",
+   "三條路線",
+   "SMC",
+   "<p>2026 年 8 月 24 日起，技術移民（SMC）有三條路：原有計分路線、技術工作經驗路線（Skilled Work Experience）、技工技術員路線（Trades and Technician）。</p>",
+   {
+    "chips": [
+     "2026年8月",
+     "三條路"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/about-us/news-centre/final-details-about-changes-to-the-skilled-migrant-category-resident-visa-and-work-to-residence-visa/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 紐西蘭移民局（INZ）</p><p>INZ 2026 年 6 月 18 日公佈：SMC 新增技工技術員路線及技術工作經驗路線，2026 年 8 月 24 日生效；技工技術員路線須持 NZQCF 4 級或以上的相關學歷；兩條新路線都要提供直接相關的工作經驗證明。</p><p>其他公開報道整理：技術工作經驗路線適用 ANZSCO 一至三級職位，須約 5 年直接相關經驗，部分在紐西蘭累積；技工技術員路線須 4 級以上學歷加約 4 年取得學歷後的經驗，其中 18 個月在紐西蘭、薪資不低於中位數。紅名單職業不適用新路線，琥珀名單另有條件。具體年數及薪資以 INZ 為準。</p><p class=\"cd-source\">核對：2026-12-04。</p><ul><li><a href=\"https://www.immigration.govt.nz/about-us/news-centre/final-details-about-changes-to-the-skilled-migrant-category-resident-visa-and-work-to-residence-visa/\" target=\"_blank\" rel=\"noopener\">INZ：SMC 及工作轉居留變更最終細節</a></li></ul>",
+    "id": "smc-2026"
+   }
+  ],
+  [
+   "轉居留",
+   "釀酒職位",
+   "技能1",
+   "<p>釀酒師（Wine Maker，ANZSCO 234213）屬技能一級，要本科或約 5 年相關經驗，不在綠名單；一般先拿酒莊的 AEWV，再按 SMC 轉居留。</p>",
+   {
+    "chips": [
+     "ANZSCO 234213",
+     "非綠名單"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/find-your-anzsco-skill-level"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 紐西蘭移民局（INZ）</p><p>INZ 用 ANZSCO 判斷職位技能等級：一級最高，五級最低。Wine Maker（234213）在 ANZSCO 屬技能一級，通常要求本科學位，或至少 5 年相關經驗代替學歷。</p><p>大專學歷可先應聘酒莊相關職位，由認證雇主按職位實際要求做 Job Check 評定等級；累積在紐西蘭的對口工作經驗後，再看是否符合 SMC 任一路線。</p><p class=\"cd-source\">核對：2026-12-04。以 INZ 最新公佈為準。</p><ul><li><a href=\"https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/find-your-anzsco-skill-level\" target=\"_blank\" rel=\"noopener\">INZ：查詢職位技能等級</a></li></ul>",
+    "id": "winemaker"
+   }
+  ],
+  [
    "常見問題",
    "做啥工作",
    "問答",
