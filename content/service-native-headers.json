@@ -453,7 +453,7 @@
     "previousImage": "/assets/social/native-poland-work-residence-support-20261030.png"
   },
   "/zh/services/portfolio-website-support/": {
-    "title": "作品網站與雙語介紹",
+    "title": "作品網站",
     "image": "/assets/social/portfolio-website-support-share-20261124.png",
     "version": "v=20261124-us-style",
     "width": 1200,
@@ -806,5 +806,13 @@
     "width": 1200,
     "height": 600,
     "file": "zh/services/germany-dual-goettingen/index.html"
+  },
+  "/zh/services/london-design-jobs/": {
+    "title": "設計求職",
+    "image": "/assets/social/london-design-jobs-share-20261204.png",
+    "version": "v=20261204-us-style",
+    "width": 1200,
+    "height": 600,
+    "file": "zh/services/london-design-jobs/index.html"
   }
 }
