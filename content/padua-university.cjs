@@ -3,7 +3,7 @@ const a = require('./padua-university.json');
 const W = '/zh/universities/italy/university-of-padua/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
-  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 帕多瓦</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/university-application-advisory/">大學申請</a> / <a href="/zh/universities/italy/" class="page-parent-link">意大利院校</a> / 帕多瓦</nav>');
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 帕多瓦</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/university-application-advisory/">大學申請</a> / <a href="/zh/universities/italy/" class="page-parent-link">意大利</a> / 帕多瓦</nav>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = a.groups.map(g => ({ id: g.label, label: g.label }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
