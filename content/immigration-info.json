@@ -1,0 +1,982 @@
+{
+  "route": "/zh/immigration-info/",
+  "file": "zh/immigration-info/index.html",
+  "directory": {
+    "title": "路線目錄",
+    "subtitle": "各國工作、居留與移民路線；每張卡連到官方說明及 OTC 專頁，專頁內有完整條件、費用與核對日期。",
+    "searchPlaceholder": "國家、簽證、職業",
+    "tipLabel": "先看這裡",
+    "tip": "簽證及移民規則經常調整，卡上數字取自 OTC 專頁所列官方資料，申請前請以官方最新公布為準。OTC 提供教育規劃、求職支援及文件行政整理；具體移民法律意見須由合資格專業人士提供，不保證工作或簽證結果。",
+    "groupTitle": "全部路線",
+    "tabs": [
+      {
+        "id": "na",
+        "label": "北美"
+      },
+      {
+        "id": "eu",
+        "label": "歐洲"
+      },
+      {
+        "id": "oc",
+        "label": "大洋洲"
+      },
+      {
+        "id": "asia",
+        "label": "亞洲"
+      },
+      {
+        "id": "other",
+        "label": "其他"
+      }
+    ],
+    "cards": [
+      {
+        "tab": "na",
+        "id": "us-opt",
+        "region": "美國",
+        "badge": "畢業工作",
+        "title": "OPT",
+        "chips": [
+          "OPT",
+          "STEM OPT",
+          "H-1B"
+        ],
+        "desc": "畢業後 OPT 一般 12 個月，STEM 專業可再延 24 個月；求職時工作授權與擔保要分開回答。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ice.gov/sevis/practical-training"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-opt-job-search-support/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "美國",
+        "badge": "工作簽證",
+        "title": "H-1B",
+        "chips": [
+          "免抽籤",
+          "僱主擔保"
+        ],
+        "desc": "大學、合資格研究機構及關聯非營利機構聘用可免抽籤，但仍須僱主擔保；心理健康職位須核對州執照。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-opt-job-search-support/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "美國",
+        "badge": "綠卡",
+        "title": "EB-1A",
+        "chips": [
+          "傑出人才",
+          "自行申請",
+          "研究證據"
+        ],
+        "desc": "按論文、引用、審稿等證據自行申請；OTC 整理學術 CV 與成果目錄，法律判斷由美國律師處理。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-eb1a-niw-research-support/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "美國",
+        "badge": "綠卡",
+        "title": "EB-3",
+        "chips": [
+          "僱主擔保",
+          "PERM",
+          "排期"
+        ],
+        "desc": "全職長期工作移民：PERM 勞工認證後提交 I-140；中國大陸出生 Other Workers 須看 Visa Bulletin 排期。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/immigrate/employment-based-immigrant-visas.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-eb3-other-workers/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "美國",
+        "badge": "短期工作",
+        "title": "美國SWT",
+        "chips": [
+          "J-1",
+          "暑期工作",
+          "在讀生"
+        ],
+        "desc": "大學在讀生暑期赴美工作旅遊：比較主辦機構、職位、費用與退款，準備簽證面談。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/programs/summer-work-travel/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/us-swt-work-travel-support/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "美國",
+        "badge": "短期工作",
+        "title": "營地工作",
+        "chips": [
+          "J-1",
+          "營地輔導",
+          "後勤"
+        ],
+        "desc": "夏令營輔導員與後勤崗位，比較機構角色、費用退款及行前安排。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/programs/camp-counselor/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-camp-work/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "美國",
+        "badge": "簽證",
+        "title": "美國簽證",
+        "chips": [
+          "DS-160",
+          "ESTA",
+          "面談"
+        ],
+        "desc": "23 種赴美目的、ESTA 與 EVUS、DS-160、預約面試、續簽補件及入境停留。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-visa-support/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "id": "ca-work",
+        "region": "加拿大",
+        "badge": "官方入口",
+        "title": "加國移民",
+        "chips": [
+          "PGWP",
+          "Express Entry",
+          "省提名"
+        ],
+        "desc": "留學、畢業工簽到永居：比較 Express Entry 快速通道與各省提名。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/countries/canada/immigration/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "加拿大",
+        "badge": "留學轉工",
+        "title": "加美比較",
+        "chips": [
+          "幼教",
+          "航修",
+          "H-1B"
+        ],
+        "desc": "2 年大專文憑 PGWP 最長 3 年；加國航修 CIP 47.0607 在名單內，美國航修 OPT 12 個月、無 STEM 延期。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/canada-us-study-work-compare/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "加拿大",
+        "badge": "打工度假",
+        "title": "加國IEC",
+        "chips": [
+          "Working Holiday",
+          "入池"
+        ],
+        "desc": "IEC 打工度假：各國資格、入池時間、文件準備與行前陪跑。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/work-travel-alliance/canada/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "eu",
+        "id": "eu-work",
+        "region": "歐洲",
+        "badge": "36 國",
+        "title": "歐洲路線",
+        "chips": [
+          "工作",
+          "創業",
+          "數字遊民"
+        ],
+        "desc": "歐洲 36 國留學轉工作、技術人才、創業自僱及數字遊民路線，附各國官方入口。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immigration-portal.ec.europa.eu/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/europe-mobility-pathways/"
+        },
+        "group": "europe-all"
+      },
+      {
+        "tab": "eu",
+        "id": "uk-work",
+        "region": "英國",
+        "badge": "官方入口",
+        "title": "英國工簽",
+        "chips": [
+          "Graduate",
+          "Skilled Worker"
+        ],
+        "desc": "畢業後先用 Graduate 簽證工作，再由僱主擔保轉 Skilled Worker；核對職位代碼及薪資門檻。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/browse/visas-immigration/work-visas"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/study-planning/"
+        },
+        "group": "west-europe"
+      },
+      {
+        "tab": "eu",
+        "group": "west-europe",
+        "region": "英國",
+        "badge": "學生簽證",
+        "title": "英國學簽",
+        "chips": [
+          "CAS",
+          "28 天存款",
+          "eVisa"
+        ],
+        "desc": "簽證費 £558、IHS 每年 £776；倫敦生活費每月 £1,570，存款須滿 28 天；畢業工簽 18 個月。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/student-visa/money"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-student-visa/"
+        }
+      },
+      {
+        "tab": "eu",
+        "region": "英國",
+        "badge": "人才簽證",
+        "title": "全球人才",
+        "chips": [
+          "Global Talent",
+          "學術研究",
+          "背書"
+        ],
+        "desc": "學術研究路線經 British Academy 等機構背書；整理學術 CV、推薦信與研究成果。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/global-talent-researcher-academic/academic-or-researcher"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-global-talent-support/"
+        },
+        "group": "west-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "英國",
+        "badge": "求職簽證",
+        "title": "求職簽證",
+        "chips": [
+          "HPI",
+          "荷蘭求職年",
+          "J-Find"
+        ],
+        "desc": "英國 HPI 不用 offer、免雇主擔保即可求職工作；同頁比較荷蘭 Zoekjaar 與日本 J-Find。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/high-potential-individual-visa"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/graduate-job-search-visas/"
+        },
+        "group": "west-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "英國",
+        "badge": "短期工作",
+        "title": "季節工",
+        "chips": [
+          "園藝",
+          "41,000 配額",
+          "6 個月"
+        ],
+        "desc": "2027 園藝季節工 41,000 配額、六家獲批營運商；最多工作六個月，先確認所在地有受理渠道。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/guidance/seasonal-work-on-farms-guidance-for-workers"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-seasonal-worker/"
+        },
+        "group": "west-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "英國",
+        "badge": "志工簽證",
+        "title": "英國志工",
+        "chips": [
+          "Charity Worker",
+          "擔保機構"
+        ],
+        "desc": "官方 Charity Worker 擔保機構清單：1,531 條登記記錄，可按城市篩選及下載。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/volunteer-alliance/uk/"
+        },
+        "group": "west-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "愛爾蘭",
+        "badge": "工作許可",
+        "title": "護工許可",
+        "chips": [
+          "醫護助理",
+          "Stamp 4"
+        ],
+        "desc": "醫護助理及居家照護工作許可：2026 年最低年薪 €32,691，須由愛爾蘭雇主聘用，之後可轉 Stamp 4。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/ireland-care-worker/"
+        },
+        "group": "west-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "奧地利",
+        "badge": "打分制",
+        "title": "紅白紅卡",
+        "chips": [
+          "緊缺職業",
+          "55 分",
+          "5 年永居"
+        ],
+        "desc": "緊缺職業 55 分打分；2026 年 64 個全國緊缺職業，其他關鍵人才月薪 €3,465。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.migration.gv.at/en/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/austria-red-white-red-card/"
+        },
+        "group": "central-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "德國",
+        "badge": "自僱",
+        "title": "德國自僱",
+        "chips": [
+          "翻譯",
+          "教學",
+          "藝術"
+        ],
+        "desc": "柏林要求至少 2 份酬勞協議或合作意向書；無統一 B1 德語要求，核心是客源與收入預算。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.make-it-in-germany.com/en/working-in-germany/starting-business/visa/visa-for-freelance-business"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/germany-freelance-residence/"
+        },
+        "group": "central-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "德國",
+        "badge": "帶薪培訓",
+        "title": "德國雙元",
+        "chips": [
+          "Ausbildung",
+          "津貼",
+          "德語"
+        ],
+        "desc": "企業雙元制不一定要學位；津貼不足要補資金證明，畢業後可轉工作居留。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.make-it-in-germany.com/en/study-vocational-training/training-in-germany/requirements"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/germany-ausbildung/"
+        },
+        "group": "central-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "波蘭",
+        "badge": "居留",
+        "title": "波蘭居留",
+        "chips": [
+          "工作許可",
+          "臨時居留"
+        ],
+        "desc": "分清工作許可與臨時居留兼工作許可，按所在地核對審理時間與材料。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.praca.gov.pl/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/poland-work-residence-support/"
+        },
+        "group": "central-europe"
+      },
+      {
+        "tab": "oc",
+        "id": "au-work",
+        "region": "澳洲",
+        "badge": "技術移民",
+        "title": "澳洲491",
+        "chips": [
+          "州提名",
+          "地區",
+          "191 永居"
+        ],
+        "desc": "有效期 5 年，在指定地區生活工作；獲邀時未滿 45 歲、英語 Competent，主申請人政府費 AUD 6,140 起。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/Visa-subsite/Pages/work/491-skilled-work-regional.aspx"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-491-planning/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "港人專線",
+        "title": "香港專線",
+        "chips": [
+          "BNO",
+          "485／482",
+          "189／191"
+        ],
+        "desc": "持香港特區或 BNO 護照，485／482 可獲 5 年簽；住滿 4 年申 189，指定地區 3 年申 191。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://portal.mara.gov.au/search-the-register-of-migration-agents/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-hong-kong-stream/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "僱主擔保",
+        "title": "醫護擔保",
+        "chips": [
+          "護士",
+          "護理員",
+          "482／186"
+        ],
+        "desc": "護士、護理員及專職醫療 482 擔保、考牌評估、186 永居與 Medicare。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/work-in-australia/Pages/Skill-occupation-list.aspx"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-healthcare-sponsorship/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "僱主擔保",
+        "title": "DAMA清潔",
+        "chips": [
+          "811211",
+          "四個地區"
+        ],
+        "desc": "商業清潔工在 Townsville、Pilbara、Kimberley、Great South Coast 四個 DAMA 地區的擔保條件與永居路徑。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/labour-agreements/types-of-labour-agreements/designated-area-migration-agreements-(dama)"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-dama-commercial-cleaner/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "技職",
+        "title": "澳洲藍領",
+        "chips": [
+          "44 個職業",
+          "技能評估",
+          "牌照"
+        ],
+        "desc": "建築裝修、金工機械、汽修、電氣水務、餐飲等 44 個技職方向，分清培訓、評估、牌照及工作權利。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.tradesrecognitionaustralia.gov.au/occupations-assessed-trades-recognition-australia"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-blue-collar/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳紐",
+        "badge": "教師",
+        "title": "澳紐教師",
+        "chips": [
+          "LANTITE",
+          "AITSL",
+          "直接永居"
+        ],
+        "desc": "AITSL 英語聽說 8.0、讀寫 7.0；中學教師在澳洲 MLTSSL，新西蘭綠名單 Tier 1 有聘書即可申請永居。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.education.gov.au/teaching-and-school-leadership/literacy-and-numeracy-test-initial-teacher-education"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-nz-teaching/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "打工度假",
+        "title": "澳洲打工",
+        "chips": [
+          "462",
+          "417",
+          "二三簽"
+        ],
+        "desc": "中國大陸 462 首簽抽籤、港台 417；2026 年 12 月 1 日起二三簽登記邀請新規。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/latest-news"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-working-holiday/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "求職",
+        "title": "澳洲求職",
+        "chips": [
+          "工作權",
+          "履歷",
+          "面試"
+        ],
+        "desc": "先核對簽證工作權，再做職業定位、澳洲履歷與 LinkedIn、面試訓練及入職陪跑。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/work-rights-and-exploitation/work-restrictions"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/australia-job-search-coaching/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "拒簽",
+        "title": "澳洲拒簽",
+        "chips": [
+          "拒簽信",
+          "覆核期限"
+        ],
+        "desc": "旅遊簽、學生簽被拒後：讀懂拒簽信、核對覆核期限，再決定重新申請或找註冊代理。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/help-support/popular-questions"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/australia-visa-refusal/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "id": "nz-work",
+        "region": "紐西蘭",
+        "badge": "工作簽證",
+        "title": "紐國工簽",
+        "chips": [
+          "AEWV",
+          "認證雇主",
+          "綠名單"
+        ],
+        "desc": "技能 3–5 級職位英語雅思 4.0 或同等；一級職位如護士免英語。AEWV 是臨時簽證，轉居留看 SMC 或綠名單。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.govt.nz/aewv"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/new-zealand-aewv/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "asia",
+        "region": "日本",
+        "badge": "積分制",
+        "title": "日本高才",
+        "chips": [
+          "70 分",
+          "80 分",
+          "永住"
+        ],
+        "desc": "高度專門職 1 號三類活動，70 分與 80 分的永住條件；專頁可自動試算積分。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/applications/resources/newimmiact_3_system_index.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-highly-skilled-professional/"
+        },
+        "group": "east-asia"
+      },
+      {
+        "tab": "asia",
+        "region": "日本",
+        "badge": "留學轉工",
+        "title": "轉技人國",
+        "chips": [
+          "技人國",
+          "審查天數",
+          "特例期間"
+        ],
+        "desc": "留學簽證轉「技術・人文知識・國際業務」：入管平均審查天數、特例期間與補件。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/10_00210"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-gijinkoku-change/"
+        },
+        "group": "east-asia"
+      },
+      {
+        "tab": "asia",
+        "region": "日本",
+        "badge": "介護",
+        "title": "介護留學",
+        "chips": [
+          "專門學校",
+          "修學貸款",
+          "國家考試"
+        ],
+        "desc": "介護專門學校、法人支援與無息修學貸款；核對日語、免還條件及介護在留資格。",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-care-study/"
+        },
+        "group": "east-asia"
+      },
+      {
+        "tab": "asia",
+        "region": "新加坡",
+        "badge": "工作准證",
+        "title": "獅城工簽",
+        "chips": [
+          "EP",
+          "S Pass",
+          "COMPASS"
+        ],
+        "desc": "EP、S Pass 薪資門檻與 COMPASS 計分；新版 C1 行業薪資基準適用於 2027 年 1 月 1 日起的新申請。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility/compass-c1-salary-benchmarks"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/singapore-work-pass-support/"
+        },
+        "group": "southeast-asia"
+      },
+      {
+        "tab": "other",
+        "region": "加勒比",
+        "badge": "投資入籍",
+        "title": "第二護照",
+        "chips": [
+          "安提瓜",
+          "多米尼克",
+          "格林納達"
+        ],
+        "desc": "比較三國投資入籍官方門檻、總費用及出行規則。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cbiu.gov.dm/investment-options/economic-diversification-fund/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/caribbean-citizenship/"
+        },
+        "group": "caribbean"
+      },
+      {
+        "tab": "other",
+        "region": "全球",
+        "badge": "護理",
+        "title": "護理出國",
+        "chips": [
+          "護士註冊",
+          "求職",
+          "移民"
+        ],
+        "desc": "按國家比較護理課程、入學要求與護士註冊，再接求職及移民路線。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ahpra.gov.au/Accreditation/Approved-Programs-of-Study.aspx"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/nursing/"
+        },
+        "group": "global"
+      },
+      {
+        "tab": "other",
+        "region": "全球",
+        "badge": "潤學資料",
+        "title": "移居路線",
+        "chips": [
+          "RUN 開源",
+          "按國家",
+          "按途徑"
+        ],
+        "desc": "全球移居路線與國家資料庫：按國家及途徑瀏覽 RUN 開源海外移居資料，OTC 協助核對留學、工作及居留路線。",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/global-migration-route-library/"
+        },
+        "group": "global"
+      },
+      {
+        "tab": "other",
+        "region": "全球",
+        "badge": "政策索引",
+        "title": "移民聯盟",
+        "chips": [
+          "職業清單",
+          "永居路徑",
+          "風險提示"
+        ],
+        "desc": "美、英、澳、加、紐、歐盟等主要目的地移民政策、職業清單與永居路徑索引。",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/immigration-alliance/"
+        },
+        "group": "global"
+      },
+      {
+        "tab": "other",
+        "region": "全球",
+        "badge": "53 個目的地",
+        "title": "出國指南",
+        "chips": [
+          "留學",
+          "工作",
+          "移民"
+        ],
+        "desc": "旋轉地球查 53 個目的地的留學、工作、移民及旅行資料，可收藏和比較。",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/global-guide/"
+        },
+        "group": "global"
+      },
+      {
+        "tab": "other",
+        "region": "全球",
+        "badge": "自助工具",
+        "title": "簽證指南",
+        "chips": [
+          "資格自查",
+          "路線探索"
+        ],
+        "desc": "按個人背景初步匹配留學、工作、旅居簽證路線，核對官方要求，自己掌握申請步驟。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/browse/visas-immigration"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/immigration/diy-visa/"
+        },
+        "group": "global"
+      },
+      {
+        "tab": "other",
+        "region": "全球",
+        "badge": "青年流動",
+        "title": "打工度假",
+        "chips": [
+          "各國名額",
+          "青年流動",
+          "暑期工作"
+        ],
+        "desc": "各國打工度假、青年流動及暑期工作交流，按地區查閱資格和名額。",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/work-travel-alliance/"
+        },
+        "group": "global"
+      }
+    ],
+    "footer": "<p>OTC 提供教育規劃及求職支援；具體移民法律建議須由合資格專業人士提供，不保證工作或簽證結果。</p>",
+    "groups": [
+      {
+        "id": "north-america",
+        "label": "北美",
+        "desc": "美國・加拿大：畢業工作、綠卡與技術移民",
+        "heroNote": "OPT、H-1B、綠卡與 PGWP",
+        "anchor": "sec-north-america"
+      },
+      {
+        "id": "europe-all",
+        "label": "歐洲全區",
+        "desc": "36 國總覽與官方入口",
+        "heroNote": "36 國路線總覽",
+        "anchor": "sec-europe-all"
+      },
+      {
+        "id": "west-europe",
+        "label": "西歐",
+        "desc": "英國・愛爾蘭：畢業工簽、人才簽與工作許可",
+        "heroNote": "英國學簽、工簽、愛爾蘭護工",
+        "anchor": "sec-west-europe"
+      },
+      {
+        "id": "central-europe",
+        "label": "中歐",
+        "desc": "德國・奧地利・波蘭：打分制、自僱、雙元培訓與居留",
+        "heroNote": "紅白紅卡、德國自僱與雙元",
+        "anchor": "sec-central-europe"
+      },
+      {
+        "id": "oceania",
+        "label": "大洋洲",
+        "desc": "澳洲・紐西蘭：州擔保、僱主擔保與打工度假",
+        "heroNote": "州擔保、僱主擔保、打工度假",
+        "anchor": "sec-oceania"
+      },
+      {
+        "id": "east-asia",
+        "label": "東亞",
+        "desc": "日本：高才積分、留學轉工與介護",
+        "heroNote": "日本高才、轉技人國、介護",
+        "anchor": "sec-east-asia"
+      },
+      {
+        "id": "southeast-asia",
+        "label": "東南亞",
+        "desc": "新加坡：EP、S Pass 與 COMPASS",
+        "heroNote": "新加坡 EP、S Pass",
+        "anchor": "sec-southeast-asia"
+      },
+      {
+        "id": "caribbean",
+        "label": "加勒比",
+        "desc": "投資入籍",
+        "heroNote": "投資入籍第二護照",
+        "anchor": "sec-caribbean"
+      },
+      {
+        "id": "global",
+        "label": "全球",
+        "desc": "潤學資料庫、跨國路線與自助工具",
+        "heroNote": "潤學資料庫與自助工具",
+        "anchor": "sec-global"
+      }
+    ]
+  }
+}

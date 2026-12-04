@@ -14,6 +14,11 @@ const CSS = `<style>
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -37,10 +42,10 @@ const CSS = `<style>
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
 </style>`;
-const JS = `<script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>`;
+const JS = `<script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>`;
 const btn = (b, cls) => b && b.href ? `<a class="${cls}" href="${esc(b.href)}"${/^https?:/.test(b.href) && !b.href.includes('overseasuk.com') ? ' rel="noopener" target="_blank"' : ''}>${esc(b.label)}</a>` : '';
 function card(c) {
-  return `<article class="cd-card${c.wide ? ' cd-wide' : ''}" data-tab="${esc(c.tab)}"${c.id ? ` id="${esc(c.id)}"` : ''}>
+  return `<article class="cd-card${c.wide ? ' cd-wide' : ''}" data-tab="${esc(c.tab)}"${c.group ? ` data-sec="${esc(c.group)}"` : ''}${c.id ? ` id="${esc(c.id)}"` : ''}>
 <div class="cd-top"><span class="cd-region">${esc(c.region)}</span>${c.badge ? `<span class="cd-badge">${esc(c.badge)}</span>` : ''}</div>
 <h3>${esc(c.title)}</h3>
 ${c.chips?.length ? `<div class="cd-chips">${c.chips.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
@@ -50,6 +55,14 @@ ${c.note ? `<div class="cd-note"><b>${esc(c.noteLabel || '提醒')}：</b>${c.no
 ${c.primary || c.secondary ? `<div class="cd-btns">${btn(c.primary, 'cd-p')}${btn(c.secondary, 'cd-s')}</div>` : ''}
 </article>`;
 }
+function gridHtml(d) {
+  if (!d.groups || !d.groups.length) return d.cards.map(card).join('\n');
+  return d.groups.map(g => {
+    const cs = d.cards.filter(c => c.group === g.id);
+    if (!cs.length) return '';
+    return `<div class="cd-sec" data-sec="${esc(g.id)}" role="heading" aria-level="3"${g.anchor ? ` id="${esc(g.anchor)}"` : ''}><strong>${esc(g.label)}</strong>${g.desc ? `<span>${esc(g.desc)}</span>` : ''}<em>${cs.length} 項</em></div>\n` + cs.map(card).join('\n');
+  }).join('\n');
+}
 function renderCardDirectory(d) {
   const tabs = [{ id: 'all', label: '全部' }, ...(d.tabs || [])];
   return `${CSS}<main class="cd" id="directory">
@@ -57,7 +70,7 @@ function renderCardDirectory(d) {
 <div class="cd-bar">${tabs.map((t, i) => `<button type="button" class="cd-tab${i ? '' : ' on'}" data-tab="${esc(t.id)}">${esc(t.label)}</button>`).join('')}<input class="cd-search" type="search" placeholder="${esc(d.searchPlaceholder || '搜尋關鍵詞')}" aria-label="搜尋"></div>
 ${d.tip ? `<div class="cd-tip"><b>${esc(d.tipLabel || '小貼士')}：</b>${d.tip}</div>` : ''}
 <div class="cd-grouphead">${esc(d.groupTitle || '')}<span><span class="cd-count">${d.cards.length}</span> 項</span></div>
-<div class="cd-grid">${d.cards.map(card).join('\n')}</div>
+<div class="cd-grid">${gridHtml(d)}</div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 ${d.footer ? `<div class="cd-foot">${d.footer}</div>` : ''}
 </main>${JS}`;

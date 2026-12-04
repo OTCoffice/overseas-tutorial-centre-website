@@ -36,7 +36,8 @@ html body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background
 html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
-</style></head>
+</style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204e">
+</head>
 <body>
 
     <header class="site-header">
@@ -57,7 +58,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 
         </div>
       </nav>
-    </header>
+    </header><nav class="otc-backbar" aria-label="返回上一頁"><div class="obb-in"><a class="obb-back" href="/zh/services/" data-otc-back>← 返回上頁</a><span class="obb-up">上一層：<a href="/zh/services/">服務總台</a></span></div></nav>
 
 
 
@@ -434,5 +435,6 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
       });
     </script>
 
+<script id="otc-back-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-otc-back]');if(!a)return;try{var r=document.referrer;if(r&&new URL(r).origin===location.origin&&r!==location.href&&history.length>1){e.preventDefault();history.back();}}catch(_){}});</script>
 </body>
 </html>

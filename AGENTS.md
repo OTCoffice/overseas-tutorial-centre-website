@@ -122,3 +122,27 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 ## Hero 右側四格：重點數字（2026-12-03 使用者確認）
 
 服務頁題頭右側四色格不再寫「服務對象／服務內容／委託流程／費用＋查看相關內容」。每格放一個本頁的重點數字或事實（標題 ≤4 字、大字數值、一行小字），點擊切到下方目錄對應頁籤（`tab`）或跳到對應段落（`href`）。資料寫在 `content/hero-facts.json`，執行 `node scripts/apply-hero-facts.cjs [路徑片段]`；頁面重建後要再跑。數字只取自本頁已核對內容，不與左側簡介重複。
+
+## 每頁必有 hero（2026-12-04 使用者確認，定稿）
+
+所有有 `site-header` 的頁面都必須有 hero，沒有 hero 就不合格。由 `scripts/apply-page-hero.cjs` 統一處理，可重複執行；任何頁面重建後都要再跑（`generate-site.js` 結尾已登記）。執行順序：`apply-page-hero` → `apply-hero-facts` → 再跑一次 `apply-page-hero`（新補的 hero 才能放進色塊）。
+
+**hero 左側**
+- 眉題（OTC · 分類）→ 大標題 h1（襯線 28–42px，緊湊排版規則會把 h1 壓成 14px，已在 `/assets/otc-page-hero.css` 用同等權重修正）→ 金色副題 → 一兩行簡介。
+- 三個小按鈕並排（桌面、手機都不撐滿）：**立即諮詢｜← 返回上級｜全站目錄**，12px、padding 6px 14px。返回上級連到上級頁（優先取 `page-parent-link`，否則取最近上層路徑），title 寫上級頁名。
+- 頁面專屬連結（如「移民局 ↗」）不做按鈕，放在按鈕下一行小字連結（`.oah-links`）。
+
+**hero 右側色塊（`content/hero-facts.cjs`，資料 `content/hero-facts.json`）**
+- 色塊數量跟正文分類一一對應，有幾個分區就放幾塊（不是固定 4 塊）；5 塊以上桌面三欄，手機兩欄；點擊跳到對應分區錨點。
+- 每塊只有兩行：第一行標題 11px 半粗（600）＋同字號普通體括號項數，如「**北美**（10 項）」；第二行一行短說明（11px，手機上也要顯示，寫短以免折成三行）。
+- 左側只留細短色條：2px 寬、11px 高，金／青／橙紅／灰藍輪替；不用通欄粗邊框。色塊高度按內容，不拉伸留白。
+
+**沒有 hero 的頁**：自動把頁內 h1、眉題、副題、簡介移入標準海軍藍 hero（`.otc-auto-hero`），h1 及所有錨點 id 保留。
+**自訂 hero 的頁**（地球儀、職涯頁等放不進按鈕的）：在 `site-header` 後加 `.otc-backbar`「← 返回上頁｜上一層：上級頁名」。頁尾工具條的 `page-parent-link` 統一為帶「←」的外框按鈕。
+**樣式**：集中在 `/assets/otc-page-hero.css`（各頁 `<link id="otc-page-hero-css">`，改後更新 `?v=`），一律 `html:root body:is(body,#otc-compact-layout)` 前綴＋`!important`。新建頁若已有自訂 hero，class 須含 `hero`，腳本才不會重複加。
+
+## 卡片目錄分區小標題（2026-12-04 使用者確認）
+
+卡片多的目錄頁必須有分類邏輯：頁籤按大類（如大洲），卡片區內再按次區域或子類加分區小標題＋分隔線（如北美／西歐／中歐／大洋洲／東亞），每區標題 14px 粗體、後接 12px 灰色說明、右側項數，標題下一條 36px 長 1px 金色細短線（不用通欄粗線，要細緻），篩選後無卡片的分區自動隱藏；hero 右側色塊與分區一一對應。用法：`directory.groups`（`id`、`label` ≤4 字、`desc` 描述）＋每張卡 `group`；`content/card-directory.cjs` 自動輸出 `.cd-sec`。範例：`content/immigration-info.json`（`node scripts/render-immigration-info.cjs`）。
+
+移民資訊頁（/zh/immigration-info/）是各國工作、居留、移民專頁的總入口：每張卡對應一個 OTC 專頁，卡上數字只取自該專頁已核對內容，「詳情」彈窗自動取專頁簡介及 hero-facts。新增移民／工作類專頁時，要同時在 `content/immigration-info.json` 加卡。

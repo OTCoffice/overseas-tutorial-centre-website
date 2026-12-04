@@ -26,6 +26,7 @@
   <meta name="twitter:image:alt" content="加拿大移民政策與法規最新動態">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Overseas Tutorial Centre Ltd","legalName":"Overseas Tutorial Centre Ltd","alternateName":["Overseas Tutorial Centre (OTC)","海外督導","Overseas Publishing"],"description":"Overseas Tutorial Centre Ltd (OTC) / 海外督導 is a UK education consulting, international curriculum tutoring, study app and bilingual publishing provider.","url":"https://overseasuk.com","email":"office@overseasuk.com","telephone":"+447947991572","address":{"@type":"PostalAddress","streetAddress":"3/F Overseas Education, 207 Regent Street","addressLocality":"London","postalCode":"W1B 3HH","addressCountry":"GB"},"contactPoint":{"@type":"ContactPoint","contactType":"Customer support","email":"office@overseasuk.com","telephone":"+447947991572"}}</script>
   <link rel="stylesheet" href="/styles.css?v=times-new-roman-20260704b">
+<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204e">
 </head>
 <body>
 
@@ -47,7 +48,7 @@
 
         </div>
       </nav>
-    </header>
+    </header><nav class="otc-backbar" aria-label="返回上一頁"><div class="obb-in"><a class="obb-back" href="/zh/immigration-alliance/" data-otc-back>← 返回上頁</a><span class="obb-up">上一層：<a href="/zh/immigration-alliance/">移民聯盟</a></span></div></nav>
 
 
 
@@ -236,5 +237,6 @@
       });
     </script>
 
+<script id="otc-back-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-otc-back]');if(!a)return;try{var r=document.referrer;if(r&&new URL(r).origin===location.origin&&r!==location.href&&history.length>1){e.preventDefault();history.back();}}catch(_){}});</script>
 </body>
 </html>

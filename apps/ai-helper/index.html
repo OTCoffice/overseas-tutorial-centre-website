@@ -158,6 +158,7 @@
       }
     }
   </style>
+<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204e">
 </head>
 <body>
   
@@ -178,7 +179,7 @@
           <a class="nav-cta" href="/publishing/">Publishing Updates</a>
         </div>
       </nav>
-    </header>
+    </header><nav class="otc-backbar" aria-label="Back"><div class="obb-in"><a class="obb-back" href="/apps/" data-otc-back>← Back</a><span class="obb-up">Up: <a href="/apps/">Apps &amp; Tools</a></span></div></nav>
 
     <section class="page-hero">
       <div class="band">
@@ -345,5 +346,6 @@
 
     renderLimit();
   </script>
+<script id="otc-back-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-otc-back]');if(!a)return;try{var r=document.referrer;if(r&&new URL(r).origin===location.origin&&r!==location.href&&history.length>1){e.preventDefault();history.back();}}catch(_){}});</script>
 </body>
 </html>

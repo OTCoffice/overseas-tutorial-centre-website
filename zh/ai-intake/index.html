@@ -14,6 +14,7 @@
   <meta name="twitter:card" content="summary">
   <link rel="stylesheet" href="/styles.css?v=times-new-roman-20260704b">
   <link rel="stylesheet" href="/assets/css/ai-intake.css?v=otc-ai-intake-20260602">
+<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204e">
 </head>
 <body>
   <header class="site-header">
@@ -34,7 +35,7 @@
 
         </div>
       </nav>
-    </header>
+    </header><nav class="otc-backbar" aria-label="返回上一頁"><div class="obb-in"><a class="obb-back" href="/zh/" data-otc-back>← 返回上頁</a><span class="obb-up">上一層：<a href="/zh/">中文首頁</a></span></div></nav>
 
   <main class="ai-intake-page">
     <section class="ai-intake-hero">
@@ -288,5 +289,6 @@
       });
     })();
   </script>
+<script id="otc-back-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-otc-back]');if(!a)return;try{var r=document.referrer;if(r&&new URL(r).origin===location.origin&&r!==location.href&&history.length>1){e.preventDefault();history.back();}}catch(_){}});</script>
 </body>
 </html>

@@ -181,3 +181,7 @@ require('./scripts/render-australia-hong-kong-stream.cjs');
 require('./scripts/render-australia-nz-teaching.cjs');
 
 require('./scripts/render-australia-dama-cleaner.cjs');
+
+require('./scripts/render-immigration-info.cjs');
+// 全站 hero＋頂部返回條（必須最後執行）
+for (const f of ['apply-page-hero.cjs','apply-hero-facts.cjs','apply-page-hero.cjs']) require('child_process').execFileSync(process.execPath,[require('path').join(__dirname,'scripts',f)],{stdio:'inherit'});
