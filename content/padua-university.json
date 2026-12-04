@@ -1,0 +1,641 @@
+{
+ "slug": "padua-university",
+ "name": "帕多瓦",
+ "sub": "意大利帕多瓦大學｜傳播策略碩士・學費・獎學金・簽證",
+ "summary": "意大利帕多瓦大學申請：QS 2027 第 204 位，傳播策略碩士入學要求與分輪申請時間，英語 B2，非歐盟固定學費，卓越獎學金，學生簽證預註冊與資金證明，以及 OTC 選校和申請服務。",
+ "summaryZh": "帕多瓦大學：傳播策略碩士要求、申請輪次、學費獎學金、簽證預註冊與資金證明。",
+ "audience": "想申請意大利英語授課碩士的本科生，特別是新聞傳播、廣告、媒體背景，考慮帕多瓦傳播策略碩士的同學。",
+ "items": [
+  [
+   "選校定位",
+   "意大利英語授課碩士。"
+  ],
+  [
+   "申請遞交",
+   "分輪網申與跟進。"
+  ],
+  [
+   "文書推薦",
+   "動機信與推薦信。"
+  ],
+  [
+   "語言簽證",
+   "雅思與預註冊。"
+  ]
+ ],
+ "materials": "本科學校及專業、成績單（含課程名稱和學分）、英語成績（如有）、計劃入學年份、實習或作品。",
+ "english": "UNIVERSITY OF PADUA",
+ "line": "Communication Strategies / Fees / Visa",
+ "related": "/zh/services/university-application-advisory/",
+ "relatedName": "院校申請",
+ "feeScope": "意大利公立大學不付佣金，OTC 按服務範圍報價，開始前書面確認。",
+ "thirdPartyCosts": "學校申請費、語言考試、翻譯認證、簽證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證錄取或獎學金；申請以學生本人帳號遞交。",
+ "path": "/zh/universities/italy/university-of-padua/",
+ "titleZh": "帕多瓦大學申請｜傳播策略碩士要求、申請時間、學費獎學金、意大利學簽｜海外督導 OTC",
+ "shareImageZh": "/assets/social/padua-university-share-20261204.png",
+ "socialImageVersion": "v=20261204-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-04",
+ "intro": "帕多瓦大學 1222 年建校，QS 2027 排全球第 204。傳播策略碩士兩年制、英語授課、不限名額，本科是新聞傳播類就對口，關鍵是成績單和英語 B2；非歐盟學生學費固定，約每年 €2,700 多，成績好還能拿每年 €8,000 加免學費的獎學金。要留意 2026 年起學生簽證資金證明提高到每年 €10,180。本頁按主題整理，每項附官方連結。",
+ "groups": [
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、強勢學科與英語授課",
+   "heroNote": "QS 2027 第 204",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "comm",
+   "label": "傳播策略",
+   "desc": "傳播策略碩士：學制、要求、課程與就業",
+   "heroNote": "兩年制英語授課",
+   "anchor": "sec-comm"
+  },
+  {
+   "id": "related",
+   "label": "相近專業",
+   "desc": "帕多瓦及米蘭的相近碩士",
+   "heroNote": "數字社科限額",
+   "anchor": "sec-related"
+  },
+  {
+   "id": "apply",
+   "label": "申請時間",
+   "desc": "分輪申請與 2028 秋季規劃",
+   "heroNote": "9 月開放網申",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "lang",
+   "label": "語言要求",
+   "desc": "英語 B2 與生活語言",
+   "heroNote": "英語 B2",
+   "anchor": "sec-lang"
+  },
+  {
+   "id": "fees",
+   "label": "學費獎學",
+   "desc": "固定學費、卓越獎學金與助學金",
+   "heroNote": "學費約 €2,739",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "visa",
+   "label": "學生簽證",
+   "desc": "預註冊、資金、保險、居留與住宿",
+   "heroNote": "資金 €10,180／年",
+   "anchor": "sec-visa"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "世界排名",
+   "全球",
+   "<p>QS 2027 世界大學排名第 204 位，比上年升 29 位，是該校歷來最好成績；QS 歐洲排名 2026 第 92 位。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "QS 204",
+     "升 29 位"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/ranking"
+    },
+    "id": "pd-0"
+   }
+  ],
+  [
+   "學校概況",
+   "強勢學科",
+   "學科",
+   "<p>QS 2026 學科排名：心理學進入全球前 50，農林第 66，考古、物理天文也在全球前 100。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "心理前 50",
+     "農林 66"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://old.unipd.it/node/128342"
+    },
+    "id": "pd-1"
+   }
+  ],
+  [
+   "學校概況",
+   "歷史規模",
+   "意大利",
+   "<p>1222 年建校，意大利第二古老大學，在讀約 6 萬人，近威尼斯；有一批全英語授課本科和碩士，國際生申請、獎學金都圍繞這批課程。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "1222 年",
+     "約 6 萬人"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.timeshighereducation.com/world-university-rankings/university-padua"
+    },
+    "id": "pd-2"
+   }
+  ],
+  [
+   "傳播策略",
+   "學制語言",
+   "碩士",
+   "<p>傳播策略碩士（Communication Strategies）兩年制，英語授課，屬「開放入學、設條件」：不限名額，但要過背景審核。</p>",
+   {
+    "group": "comm",
+    "chips": [
+     "2 年",
+     "英語",
+     "不限名額"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/communication-strategies"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · unipd.it 課程頁</p><p>兩年制碩士，英語授課，入學方式為設條件的開放入學。</p><p>入學要求：至少三年制本科，專業為傳播或同等學科；英語達歐洲語言框架 B2 或同等。</p><p class=\"cd-source\">核對：2026-12-04。帕多瓦大學及意大利使館公開資料的中文摘要，非官方譯文；以官方最新公布為準。</p><ul><li><a href=\"https://www.unipd.it/en/communication-strategies\" target=\"_blank\" rel=\"noopener\">Communication Strategies 課程頁</a></li></ul>",
+    "id": "pd-3"
+   }
+  ],
+  [
+   "傳播策略",
+   "專業背景",
+   "入學",
+   "<p>要求三年制以上本科，專業是傳播或同等學科。新聞傳播類本科對口，跨專業要看課程學分能否被認可。</p>",
+   {
+    "group": "comm",
+    "chips": [
+     "新傳對口",
+     "看學分"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/communication-strategies"
+    },
+    "id": "pd-4"
+   }
+  ],
+  [
+   "傳播策略",
+   "課程內容",
+   "碩士",
+   "<p>跨學科做傳播項目和策略：多媒體與科技、商業和市場營銷、社會學、傳播實務。</p>",
+   {
+    "group": "comm",
+    "chips": [
+     "策略",
+     "營銷",
+     "多媒體"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/communication-strategies"
+    },
+    "id": "pd-5"
+   }
+  ],
+  [
+   "傳播策略",
+   "就業方向",
+   "碩士",
+   "<p>課程介紹列出的崗位：營銷傳播、廣告客戶經理、策略策劃、媒介策劃、文案、網站內容和項目管理。</p>",
+   {
+    "group": "comm",
+    "chips": [
+     "廣告",
+     "策劃",
+     "內容"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://apply.unipd.it/courses/course/81"
+    },
+    "id": "pd-6"
+   }
+  ],
+  [
+   "傳播策略",
+   "難不難申",
+   "評估",
+   "<p>不限名額、不用入學考試，關鍵是本科專業對口、成績單科目覆蓋夠、英語達 B2。雙非院校不是障礙，按材料審。</p>",
+   {
+    "group": "comm",
+    "chips": [
+     "不考試",
+     "看材料"
+    ],
+    "noteLabel": "說明",
+    "note": "OTC 經驗判斷，錄取以學校審核為準。",
+    "id": "pd-7"
+   }
+  ],
+  [
+   "傳播策略",
+   "學分結構",
+   "碩士",
+   "<p>意大利碩士兩年共 120 學分，有課程、實習或論文等部分；第二年後段寫論文。</p>",
+   {
+    "group": "comm",
+    "chips": [
+     "120 學分",
+     "含論文"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://apply.unipd.it/courses/course/81"
+    },
+    "id": "pd-8"
+   }
+  ],
+  [
+   "相近專業",
+   "數字社科",
+   "帕多瓦",
+   "<p>社會科學與數字數據碩士（Social Sciences and Digital Data），英語授課、限額，非歐盟境外名額 40 個。</p>",
+   {
+    "group": "related",
+    "chips": [
+     "限額",
+     "40 個名額"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://old.unipd.it/sites/unipd.it/files/2026/en-2026_Bando_LM_SSDD_1sel.pdf"
+    },
+    "id": "pd-9"
+   }
+  ],
+  [
+   "相近專業",
+   "歐洲全球",
+   "帕多瓦",
+   "<p>歐洲與全球研究、人權與多層治理碩士，偏國際關係和政策，傳播背景可作補充選擇。</p>",
+   {
+    "group": "related",
+    "chips": [
+     "國際關係",
+     "政策"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/sites/unipd.it/files/2026/2026_EN_Avviso_LM_ScienzePoliticheLiberi.pdf"
+    },
+    "id": "pd-10"
+   }
+  ],
+  [
+   "相近專業",
+   "米蘭策略",
+   "米蘭",
+   "<p>米蘭 IULM 大學也有策略傳播碩士，要參加入學考試：2027/28 首場 2026 年 12 月 17 日，之後 3、5、7 月各一場。</p>",
+   {
+    "group": "related",
+    "chips": [
+     "要考試",
+     "分場次"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.iulm.it/en/orientamento-iscrizioni/iscrizioni-corsi-laurea-magistrale/nuovi-studenti"
+    },
+    "id": "pd-11"
+   }
+  ],
+  [
+   "申請時間",
+   "第一輪",
+   "國際生",
+   "<p>2027/28 入學第一輪：2026 年 9 月 15 日至 11 月 15 日，大部分課程開放。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "9/15–11/15",
+     "第一輪"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/communication-strategies"
+    },
+    "id": "pd-12"
+   }
+  ],
+  [
+   "申請時間",
+   "第二輪",
+   "國際生",
+   "<p>第二輪：2026 年 12 月 1 日至 2027 年 3 月 1 日。第三輪只給歐盟學生和已在意大利居住的非歐盟學生。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "12/1–3/1",
+     "第三輪不適用"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/communication-strategies"
+    },
+    "id": "pd-13"
+   }
+  ],
+  [
+   "申請時間",
+   "限額課程",
+   "國際生",
+   "<p>限額課程對境外非歐盟學生另有通知，往年多在 1 月至 3 月申請，例如醫學生物技術 2026 年 1 月 7 日至 3 月 7 日。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "1–3 月",
+     "另有通知"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/sites/unipd.it/files/2025/Medical%20Biotechnologies_non-EU%20students%20residing%20abroad.pdf"
+    },
+    "id": "pd-14"
+   }
+  ],
+  [
+   "申請時間",
+   "二八秋季",
+   "規劃",
+   "<p>2028 年秋季入學，按往年規律，2027 年 9 月開始網申；雅思最好 2027 年上半年考出，大四上學期遞交。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "2027 年 9 月",
+     "先考雅思"
+    ],
+    "noteLabel": "說明",
+    "note": "2028/29 屆時間以學校屆時公布為準。",
+    "id": "pd-15"
+   }
+  ],
+  [
+   "申請時間",
+   "畢業證晚",
+   "規劃",
+   "<p>未畢業可先申，在讀成績單即可；畢業證和英語證明按通知在指定日期前補交。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "在讀可申",
+     "後補證書"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/node/128186"
+    },
+    "id": "pd-16"
+   }
+  ],
+  [
+   "申請時間",
+   "背景審核",
+   "入學",
+   "<p>開放入學課程也要先過「最低課程要求」審核：學校看本科成績單上的相關科目學分是否夠，不夠可能要補修。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "看科目學分",
+     "可能補修"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/sites/unipd.it/files/2026/2026_EN_Avviso_LM_ScienzeUmaneLiberi_0.pdf"
+    },
+    "id": "pd-17"
+   }
+  ],
+  [
+   "語言要求",
+   "英語 B2",
+   "英語",
+   "<p>英語授課碩士一般要求歐洲語言框架 B2。可接受的證書和最低分見學校官方列表。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "B2",
+     "看官方列表"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/requisito-inglese-ammissione"
+    },
+    "secondary": {
+     "label": "雅思課程",
+     "href": "/zh/services/ielts-coaching/"
+    },
+    "id": "pd-18"
+   }
+  ],
+  [
+   "語言要求",
+   "托福分數",
+   "英語",
+   "<p>學校國際生說明會資料列出托福最低 80 分（往屆）；雅思等其他證書以最新官方列表為準。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "托福 80",
+     "往屆資料"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ssu.elearning.unipd.it/pluginfile.php/43134/block_html/content/OPENWEEKS_Spring2023.pptx%20COMMUNICATION%20STRATEGIES.pdf"
+    },
+    "id": "pd-19"
+   }
+  ],
+  [
+   "語言要求",
+   "意大利語",
+   "生活",
+   "<p>英語授課不要求意大利語，但租房、看醫生、兼職多要用到，到校前學點基礎更方便。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "不要求",
+     "生活用得上"
+    ],
+    "id": "pd-20"
+   }
+  ],
+  [
+   "學費獎學",
+   "固定學費",
+   "非歐盟",
+   "<p>非歐盟、家庭不在意大利的學生交固定學費，不按家庭收入重算；英語授課碩士約 €2,739／年。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "約 €2,739",
+     "每年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/tuition-fees"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · unipd.it 學費頁、apply.unipd.it</p><p>自 2023/24 起，非歐盟公民且家庭不在意大利居住者，繳付固定、不重新計算的學費。</p><p>申請平台的英語授課碩士多列明學費每年 €2,739（往屆資料），具體以當年招生通知為準。</p><p class=\"cd-source\">核對：2026-12-04。帕多瓦大學及意大利使館公開資料的中文摘要，非官方譯文；以官方最新公布為準。</p><ul><li><a href=\"https://www.unipd.it/en/tuition-fees\" target=\"_blank\" rel=\"noopener\">學費說明</a></li><li><a href=\"https://apply.unipd.it/courses/browse\" target=\"_blank\" rel=\"noopener\">課程列表</a></li></ul>",
+    "id": "pd-21"
+   }
+  ],
+  [
+   "學費獎學",
+   "卓越獎學",
+   "校級",
+   "<p>帕多瓦國際卓越獎學金：每年 €8,000 津貼加免學費，碩士最長兩年；另有 100 個全額免學費名額和院系獎學金，均按成績評。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€8,000／年",
+     "免學費"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · unipd.it 2026/27 結果通知</p><p>帕多瓦國際卓越獎學金包括每學年 €8,000 津貼及學費全免。</p><p>碩士最長資助連續兩年；入選者會收到接受獎學金的程序和期限通知。</p><p class=\"cd-source\">核對：2026-12-04。帕多瓦大學及意大利使館公開資料的中文摘要，非官方譯文；以官方最新公布為準。</p><ul><li><a href=\"https://www.unipd.it/en/padua-international-excellence-scholarship-programme\" target=\"_blank\" rel=\"noopener\">獎學金頁</a></li><li><a href=\"https://www.unipd.it/node/128490\" target=\"_blank\" rel=\"noopener\">2026/27 結果</a></li></ul>",
+    "id": "pd-22"
+   }
+  ],
+  [
+   "學費獎學",
+   "地區助學",
+   "威尼托",
+   "<p>威尼托大區助學金按家庭經濟情況評，往年 10 月初截止，要準備家庭收入證明。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "按家庭經濟",
+     "10 月截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/305667/communication-strategies.html"
+    },
+    "noteLabel": "說明",
+    "note": "截止日期以大區當年公告為準。",
+    "id": "pd-23"
+   }
+  ],
+  [
+   "學生簽證",
+   "預註冊",
+   "簽證",
+   "<p>拿到錄取後，在意大利 Universitaly 平台做預註冊，學校確認後才能約使館辦學生簽證；學歷和成績單要翻譯認證，時間要預留。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "先預註冊",
+     "後約簽證"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.universitaly.it/"
+    },
+    "id": "pd-24"
+   }
+  ],
+  [
+   "學生簽證",
+   "資金證明",
+   "簽證",
+   "<p>2026/27 和 2027/28 學年，學生簽證資金證明為每年 €10,179.85（每月 €783.06），比往年 €6,947 大幅提高。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "€10,180／年",
+     "新標準"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 意大利駐外使館簽證說明</p><p>大學註冊類學生簽證須證明每年不少於 €10,179.85 的生活資金，可用本人六個月銀行流水、獎學金證明等。</p><p>資金來源須合法可追溯，不接受現金。</p><p class=\"cd-source\">核對：2026-12-04。帕多瓦大學及意大利使館公開資料的中文摘要，非官方譯文；以官方最新公布為準。</p><ul><li><a href=\"https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/\" target=\"_blank\" rel=\"noopener\">意大利駐赫爾辛基使館</a></li></ul>",
+    "id": "pd-25"
+   }
+  ],
+  [
+   "學生簽證",
+   "簽證截止",
+   "簽證",
+   "<p>各使館大學註冊類學生簽證一般受理到該學年 11 月 30 日，但 9 月開學要提早辦，最好暑假前遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "11 月 30 日",
+     "提早辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbudapest.esteri.it/it/?p=555"
+    },
+    "id": "pd-26"
+   }
+  ],
+  [
+   "學生簽證",
+   "醫療保險",
+   "簽證",
+   "<p>辦學生簽證要附醫療保險，入境後可按規定購買或登記意大利國家醫保。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "簽證必備",
+     "入境後續保"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbelgrado.esteri.it/wp-content/uploads/2026/07/VISTO-PER-STUDIO-2026-27-IMMATRICOLAZIONE-ENG-FINALE.rev_.pdf"
+    },
+    "id": "pd-27"
+   }
+  ],
+  [
+   "學生簽證",
+   "居留許可",
+   "入境",
+   "<p>到意大利後要申請居留許可；學校與當地警察局有直接聯繫渠道，協助國際生辦理。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "入境後辦",
+     "學校協助"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ssu.elearning.unipd.it/pluginfile.php/43134/block_html/content/OPENWEEKS_Spring2023.pptx%20COMMUNICATION%20STRATEGIES.pdf"
+    },
+    "id": "pd-28"
+   }
+  ],
+  [
+   "學生簽證",
+   "住宿安排",
+   "生活",
+   "<p>學校不直接提供住宿，要自己在當地找房；租房一般要先有簽證，建議錄取後盡早聯繫。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "自己找房",
+     "先有簽證"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ssu.elearning.unipd.it/pluginfile.php/43134/block_html/content/OPENWEEKS_Spring2023.pptx%20COMMUNICATION%20STRATEGIES.pdf"
+    },
+    "id": "pd-29"
+   }
+  ]
+ ]
+}
