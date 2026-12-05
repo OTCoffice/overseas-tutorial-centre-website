@@ -59,6 +59,8 @@ for(const c of selectedData){
   continue;
  }
  if(c.slug==='philippines'){
+  // 2026-12-05 起改由 content/philippines-language-directory.json + render-philippines-directory.cjs 生成，此處不再覆寫
+  continue;
   let directory=body.slice(body.indexOf('<section id="directory">'),body.indexOf('<section class="steps"'));
   for(const school of c.schools)if(school.summary)directory=directory.replace(`<strong>${esc(school.name)}</strong><small>${esc(school.city)} · ${esc(school.type)}</small>`, `<strong>${esc(school.name)}</strong><small>${esc(school.city)} · ${esc(school.type)}</small><p>${esc(school.summary)}</p>`);
   const filterScript=body.slice(body.indexOf('<script>'));

@@ -1,0 +1,563 @@
+{
+  "path": "/zh/language-school-alliance/philippines/",
+  "route": "/zh/language-school-alliance/philippines",
+  "file": "zh/language-school-alliance/philippines/index.html",
+  "checkedAt": "2026-12-05",
+  "directory": {
+    "title": "全部語校",
+    "subtitle": "按地區分區：馬尼拉、宿霧、碧瑤、克拉克及其他城市英語學校，每校附官方網站（如有）與中文詳情。",
+    "searchPlaceholder": "學校、城市",
+    "tipLabel": "選校順序",
+    "tip": "先定目的與週數 → 選城市（馬尼拉方便、宿霧選擇多、碧瑤涼爽、克拉克近機場）→ 比較一對一課時、房型與校規 → 向校方索取當期報價。精選名單，非完整名冊；核對日期 2026-12-05。",
+    "groupTitle": "全部學校",
+    "tabs": [
+      {
+        "id": "manila",
+        "label": "馬尼拉"
+      },
+      {
+        "id": "cebu",
+        "label": "宿霧"
+      },
+      {
+        "id": "baguio",
+        "label": "碧瑤"
+      },
+      {
+        "id": "clark",
+        "label": "克拉克"
+      },
+      {
+        "id": "other",
+        "label": "其他"
+      }
+    ],
+    "groups": [
+      {
+        "id": "manila",
+        "label": "馬尼拉",
+        "desc": "馬卡蒂、BGC、奧提加斯、奎松市；城市型，學費生活費偏高，通勤要計塞車",
+        "heroNote": "首都商務英語",
+        "anchor": "sec-manila"
+      },
+      {
+        "id": "cebu",
+        "label": "宿霧",
+        "desc": "宿霧市與麥克坦島；學校最多，度假與住宿式校園",
+        "heroNote": "選擇最多",
+        "anchor": "sec-cebu"
+      },
+      {
+        "id": "baguio",
+        "label": "碧瑤",
+        "desc": "高地涼爽，斯巴達與半斯巴達校較多",
+        "heroNote": "氣候涼爽重紀律",
+        "anchor": "sec-baguio"
+      },
+      {
+        "id": "clark",
+        "label": "克拉克",
+        "desc": "邦板牙克拉克經濟特區；離馬尼拉約兩三小時車程",
+        "heroNote": "近機場可訪馬尼拉",
+        "anchor": "sec-clark"
+      },
+      {
+        "id": "other",
+        "label": "其他",
+        "desc": "長灘島、達沃、大雅台等",
+        "heroNote": "海島與小城",
+        "anchor": "sec-other"
+      }
+    ],
+    "cards": [
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-grandline",
+        "region": "馬尼拉 馬卡蒂",
+        "title": "Grandline",
+        "chips": [
+          "日資",
+          "商務英語",
+          "個人房"
+        ],
+        "desc": "<p><b>Grandline English Academy</b>｜位於馬卡蒂商業區，主打商務英語，課程按個人程度訂製，學生住學校附近公寓。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "http://www.grandline.asia/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>營運公司 Grandline Philippines Corporation 為日本 Grand Line 的子公司，辦公室在馬卡蒂。</li><li>留學及實習學生住在學校步行範圍內的公寓，入口有保安。</li><li>課程以商務英語及訂製課為主；另有高爾夫＋英語的成人短期課程。</li></ul><p><small>來源：校方課程資料、留學代理介紹。核對：2026-12-05。課程、房型及學費以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-stepforward",
+        "region": "馬尼拉 BGC",
+        "title": "StepForward",
+        "chips": [
+          "BGC",
+          "一對一會話",
+          "成人"
+        ],
+        "desc": "<p><b>StepForward Philippines</b>｜位於博尼法西奧環球城（BGC），以一對一英語會話為主，按學習目標訂製課程，個人及企業學員均有。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2018 年開設 BGC 校，提供短期遊學。</li><li>課程為一對一會話，按個人或企業需要訂製。</li><li>BGC 是馬尼拉較新的商業區，步行環境較好，生活費也較高。</li></ul><p><small>來源：校方介紹資料、Primer 學校介紹。核對：2026-12-05。官網及當期收費須向校方確認。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-the-study",
+        "region": "馬尼拉 奧提加斯",
+        "title": "The Study",
+        "chips": [
+          "Enderun",
+          "ESL",
+          "大學附屬"
+        ],
+        "desc": "<p><b>The Study – Enderun Tutorial &amp; Language Center</b>｜Enderun Colleges 旗下語言及補習中心，2008 年起招收 ESL 學生。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://thestudyexams.enderuncolleges.com"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>中心原為準備升讀學位的學生加強學術英語而設，2008 年起收 ESL 學生。</li><li>官方地址：Ortigas Center, ADB Avenue, The Podium 4 樓（Mandaluyong）。</li><li>學員可參加 Enderun 校外工作坊及社交活動。</li></ul><p><small>來源：Enderun 官方頁面。核對：2026-12-05。住宿須另行安排或向校方查詢。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-ciesol",
+        "region": "馬尼拉 Taft",
+        "title": "喇沙大學",
+        "chips": [
+          "DLSU",
+          "三週一期",
+          "18 歲起"
+        ],
+        "desc": "<p><b>De La Salle University – CIESOL</b>｜喇沙大學教育學院的國際英語中心，開設三週 30 小時密集英語課，分 12 級。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.dlsu.edu.ph/?p=19366"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>每期三週、共 30 小時，分初級（1–4）、中級（5–8）、高級（9–12）共 12 級。</li><li>學員最低 18 歲，入學前須做分級測試及面試。</li><li>有實體班及網上班；與 DLSU 有合作協議的院校學生另有安排。</li></ul><p><small>來源：DLSU CIESOL 官方課程說明。核對：2026-12-05。開班日期及學費以大學公布為準。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-ateneo",
+        "region": "馬尼拉 奎松市",
+        "title": "雅典耀",
+        "chips": [
+          "Ateneo",
+          "學術英語",
+          "短期班"
+        ],
+        "desc": "<p><b>Ateneo Language Learning Center（ALLC）</b>｜雅典耀大學英文系的研究及培訓中心，開設短期密集英語、學術英語及職業英語課程。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://cms-training.ateneo.edu/soh/english/centers-publications"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>由英文系教師授課，課程分密集英語（IELP）、學術英語及職業英語三類。</li><li>校址在奎松市 Loyola Heights 校園。</li><li>過去曾開設兩週、每日三小時的網上密集班；實體班期數須向中心查詢。</li></ul><p><small>來源：Ateneo 英文系官方頁面、合作大學公布的課程簡章。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-ilam",
+        "region": "馬尼拉 馬卡蒂",
+        "title": "ILAM",
+        "chips": [
+          "馬卡蒂",
+          "商務寫作",
+          "IELTS"
+        ],
+        "desc": "<p><b>International Language Academy Manila</b>｜位於馬卡蒂 Legazpi Village，開設語法、會話、商務寫作、發音及考試課程。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ilam.ph"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>課程包括功能語法、會話、商務英語及寫作、發音、IELTS 及 TOEIC 備考。</li><li>另開菲律賓語（他加祿語）及菲律賓文化課。</li><li>地址：Creekside Mall 2 樓，Amorsolo 與 V.A. Rufino 街交界。</li></ul><p><small>來源：學校介紹資料。核對：2026-12-05。住宿須另行安排。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-aiep",
+        "region": "馬尼拉 馬卡蒂",
+        "title": "AIEP",
+        "chips": [
+          "美式口音",
+          "一對一",
+          "考試班"
+        ],
+        "desc": "<p><b>American Institute for English Proficiency</b>｜位於馬卡蒂 Salcedo Village，課程包括美式口音、會話流利度、寫作及 IELTS／TOEFL。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "http://www.aiepro.org"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>科目包括美式口音、會話流利度、批判思考、語法及寫作。</li><li>可選一對一私人課，亦有 IELTS、TOEFL 備考。</li><li>學員以本地專業人士為主，外國學員可與菲律賓同學一起上課。</li></ul><p><small>來源：學校介紹資料。核對：2026-12-05。官網資料較舊，報名前須向校方確認現行課程。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-makati-hope",
+        "region": "馬尼拉 馬卡蒂",
+        "title": "MHLC",
+        "chips": [
+          "馬卡蒂",
+          "外國學生",
+          "ESL"
+        ],
+        "desc": "<p><b>Makati Hope Language Center</b>｜Makati Hope 學校旗下語言中心，專為外國學生開設英語課程。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://makatihope.edu.ph/language-center"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>中心定位為外國學生的英語教育，目標是學術及社交場合都能溝通。</li><li>屬學校附設中心，課程、上課時數及住宿須逐項查詢。</li></ul><p><small>來源：Makati Hope Language Center 官方頁面。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "manila",
+        "group": "manila",
+        "id": "ph-basic-english-camp",
+        "region": "馬尼拉 馬卡蒂",
+        "title": "BEC",
+        "chips": [
+          "住宿式",
+          "台日學生",
+          "2015 年起"
+        ],
+        "desc": "<p><b>Basic English Camp, Inc.</b>｜馬卡蒂的住宿式 ESL 學校，2015 年 5 月開始營運，主要招收日本及台灣學生。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>在菲律賓證券交易委員會登記，2015 年 5 月營運。</li><li>校方自述為馬卡蒂專收日本及台灣學生的住宿式英語學校，課程種類多。</li></ul><p><small>來源：公司招聘頁簡介。核對：2026-12-05。官網及當期招生情況須向校方確認。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-qqenglish",
+        "region": "宿霧 IT Park／麥克坦",
+        "title": "QQ",
+        "chips": [
+          "兩個校區",
+          "一對一",
+          "網課"
+        ],
+        "desc": "<p><b>QQEnglish（CampusTop）</b>｜宿霧實體英語及網上課程，校區包括 IT Park 與 Mactan Newtown。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://qqeng.net/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>校區包括宿霧市 IT Park 及麥克坦 Mactan Newtown。</li><li>同時經營網上英語課，申請時要指明實體遊學及校區。</li></ul><p><small>來源：校方官網。核對：2026-09-30，2026-12-05 重新整理。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-cia",
+        "region": "宿霧 麥克坦",
+        "title": "CIA",
+        "chips": [
+          "ESL",
+          "IELTS",
+          "家庭課程"
+        ],
+        "desc": "<p><b>CIA – Cebu International Academy</b>｜宿霧英語學校，提供 ESL、IELTS、TOEIC、商務及家庭課程。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cebucia.com/en/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>課程有 ESL、IELTS、TOEIC、商務英語及家庭課程。</li><li>課表包含一對一與小組課，比例依方案而定。</li></ul><p><small>來源：校方官網。核對：2026-09-30，2026-12-05 重新整理。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-smeag",
+        "region": "宿霧／麥克坦",
+        "title": "SMEAG",
+        "chips": [
+          "多校區",
+          "校規清楚",
+          "考試班"
+        ],
+        "desc": "<p><b>SMEAG Global Education</b>｜宿霧多校區英語學校，校方公布分班、課堂及宿舍生活規則。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.smeag.com/student-service/general-policies.php"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>校方公開分班、課堂出席及宿舍規則。</li><li>不同校區課程與宿舍不同，報價須列明校區。</li></ul><p><small>來源：校方官網。核對：2026-09-30，2026-12-05 重新整理。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-cpils",
+        "region": "宿霧市",
+        "title": "CPILS",
+        "chips": [
+          "密集課",
+          "聽說讀寫",
+          "住宿"
+        ],
+        "desc": "<p><b>CPILS</b>｜宿霧的密集英語學習，課程涵蓋聽說讀寫，提供住宿安排。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cpils.com/new/en/about/about1.php"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>密集課程涵蓋聽、說、讀、寫。</li><li>報價須列明房型與課堂組合。</li></ul><p><small>來源：校方官網。核對：2026-09-30，2026-12-05 重新整理。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-3d",
+        "region": "宿霧市 Lahug",
+        "title": "3D",
+        "chips": [
+          "2002 年",
+          "SSP 認可",
+          "商務英語"
+        ],
+        "desc": "<p><b>3D Universal English Institute（3D Academy）</b>｜位於宿霧市中心商業區，2002 年成立，開設 ESL、TOEIC、IELTS、TOEFL 及商務英語。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://3d-universal.com/en/schoolintro.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2002 年 4 月成立，2012 年由 MTM JY 改名。</li><li>持移民局 SSP 收生認可（ADD-02-109）及 TESDA 認可。</li><li>地址：Lahug, JY Square, La Nivel Hotel 2 樓；IT Park 步行可達。</li></ul><p><small>來源：校方官網學校簡介。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-philinter",
+        "region": "宿霧 麥克坦",
+        "title": "Philinter",
+        "chips": [
+          "2003 年",
+          "IELTS 考場",
+          "商務課"
+        ],
+        "desc": "<p><b>Philinter Academy</b>｜麥克坦島拉普拉普市的英語學校，2003 年開辦，設 IELTS、TOEIC、商務英語及 TESOL 課程。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.philinter.com"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>獲 TESDA、移民局及證券交易委員會認可。</li><li>校方簡章載：獲英國文化協會認可為 IELTS 官方考場；曾推出 8 週 IELTS 保證分數班。</li><li>位於麥克坦，近機場，週末去宿霧市要預留交通時間。</li></ul><p><small>來源：校方 2025 年簡章。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-ev",
+        "region": "宿霧市 Talamban",
+        "title": "EV",
+        "chips": [
+          "斯巴達",
+          "IELTS 考場",
+          "兩個校區"
+        ],
+        "desc": "<p><b>EV Academy</b>｜宿霧市 Talamban 的住宿式英語學校，有斯巴達與半斯巴達課程，2017 年在麥克坦開設 La Mer 校區。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>主校在宿霧市 Talamban；第二校區 La Mer 位於麥克坦，度假風格。</li><li>校方資料載為 IDP IELTS 官方考場。</li><li>課程有一般英語、IELTS、TOEIC 及商務英語。</li></ul><p><small>來源：校方簡章、公司登記資料。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-cboa",
+        "region": "宿霧 麥克坦",
+        "title": "藍海",
+        "chips": [
+          "海邊校園",
+          "Pines 姊妹校",
+          "一對一"
+        ],
+        "desc": "<p><b>Cebu Blue Ocean Academy</b>｜位於麥克坦 Maribago 海邊的度假式英語學校，是碧瑤 Pines 的姊妹校。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>校區在拉普拉普市 Maribago，面海。</li><li>沿用 Pines International Academy 的教學方法，講師經約兩個月培訓才上課。</li><li>有外部宿舍 Ocean Suites。</li></ul><p><small>來源：校方 2026 年簡章。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "baguio",
+        "group": "baguio",
+        "id": "ph-pines",
+        "region": "碧瑤",
+        "title": "PINES",
+        "chips": [
+          "Power ESL",
+          "斯巴達",
+          "固定入學"
+        ],
+        "desc": "<p><b>PINES International Academy</b>｜碧瑤英語學校，Power ESL 有不同一對一課堂組合。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://pinesacademy.com/eng/program_power_esl"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>Power ESL 包含不同一對一課堂組合，可按程度與目標比較。</li><li>有固定入學日期，須提早確認。</li></ul><p><small>來源：校方官網。核對：2026-09-30，2026-12-05 重新整理。</small></p>"
+      },
+      {
+        "tab": "baguio",
+        "group": "baguio",
+        "id": "ph-jic",
+        "region": "碧瑤",
+        "title": "JIC",
+        "chips": [
+          "一對一",
+          "密集課",
+          "宿舍"
+        ],
+        "desc": "<p><b>Baguio JIC</b>｜碧瑤的英語課程，提供一對一及密集學習選項。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://baguio-jic.com/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>提供一對一及密集課程。</li><li>可比較課程強度、校規及宿舍。</li></ul><p><small>來源：校方官網。核對：2026-09-30，2026-12-05 重新整理。</small></p>"
+      },
+      {
+        "tab": "baguio",
+        "group": "baguio",
+        "id": "ph-monol",
+        "region": "碧瑤 Tacay",
+        "title": "MONOL",
+        "chips": [
+          "2003 年",
+          "親子課",
+          "校內宿舍"
+        ],
+        "desc": "<p><b>MONOL International Education Institute</b>｜2003 年創立的碧瑤英語學校，校內設宿舍，接受單身及親子學員。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://mymonol.com/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>地址：Purok 9, Tacay Road, Pinsao Proper；從克拉克機場約三小時車程。</li><li>學生約 100 人；單身 15 歲起、親子 6 歲起。</li><li>宿舍由單人房至三人房，另有親子房。</li></ul><p><small>來源：留學代理學校資料、公司登記資料。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "baguio",
+        "group": "baguio",
+        "id": "ph-wales",
+        "region": "碧瑤 市中心",
+        "title": "WALES",
+        "chips": [
+          "小型學校",
+          "市中心",
+          "IELTS"
+        ],
+        "desc": "<p><b>WALES（Widest Asian Learners English School）</b>｜碧瑤市中心的小型英語學校，近 SM 商場，課程有一般英語、學術英語及青少年課程。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.walesph.com"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>地址：4 Bukaneg St.；商場、餐廳步行 5–10 分鐘。</li><li>校方自稱碧瑤唯一 Pearson 官方 ESL 合作學校。</li><li>學生人數少，國籍比例較分散。</li></ul><p><small>來源：校方簡章、學生手冊。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "baguio",
+        "group": "baguio",
+        "id": "ph-aj",
+        "region": "碧瑤 Irisan",
+        "title": "A&J",
+        "chips": [
+          "韓資",
+          "生態校區",
+          "SSP 認可"
+        ],
+        "desc": "<p><b>A&amp;J e-Edu Academy</b>｜韓資碧瑤英語學校，2008 年開設主校區，2024 年增設生態校區。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>持 SSP 收生認可及 TESDA 登記。</li><li>兩校區合計約 180 名學生；日本學生比例不高。</li><li>生態校區位於 Irisan 的 BMI Compound，課程有 ESL、考試班及青少年課程。</li></ul><p><small>來源：留學代理學校資料。核對：2026-12-05。官網及收費須向校方確認。</small></p>"
+      },
+      {
+        "tab": "clark",
+        "group": "clark",
+        "id": "ph-help-clark",
+        "region": "克拉克",
+        "title": "HELP",
+        "chips": [
+          "住宿式",
+          "斯巴達",
+          "考試班"
+        ],
+        "desc": "<p><b>HELP English Clark</b>｜HELP 的克拉克校區提供住宿式英語學習。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.helpenglish.org/p/clark-campus.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>克拉克校區為住宿式學習。</li><li>校方曾將碧瑤校區標示為維護中，查詢以克拉克的實際招生為準。</li></ul><p><small>來源：校方官網。核對：2026-09-30，2026-12-05 重新整理。</small></p>"
+      },
+      {
+        "tab": "clark",
+        "group": "clark",
+        "id": "ph-cip",
+        "region": "克拉克／安赫勒斯",
+        "title": "CIP",
+        "chips": [
+          "母語老師",
+          "全英語",
+          "IELTS"
+        ],
+        "desc": "<p><b>CIP English Academy</b>｜克拉克的英語學校，有多名母語老師，校內只准說英語。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://cipenglish.com/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2007 年由英語教學人員創辦。</li><li>課表包括一對一、母語老師小組課及大組課。</li><li>校內實行英語政策，禁用母語。</li></ul><p><small>來源：校方簡章、官網。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "clark",
+        "group": "clark",
+        "id": "ph-clark-talk",
+        "region": "克拉克 經濟特區",
+        "title": "Talk",
+        "chips": [
+          "5 科",
+          "60 級",
+          "專科老師"
+        ],
+        "desc": "<p><b>Clark Talk Academy</b>｜位於克拉克經濟特區，課程分 5 科 60 級，教材 200 多種，各科由專科老師授課。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>營運約 15 年。</li><li>5 個科目、60 個級別、200 多種教材。</li></ul><p><small>來源：留學代理學校介紹。核對：2026-12-05。官網及收費須向校方確認。</small></p>"
+      },
+      {
+        "tab": "clark",
+        "group": "clark",
+        "id": "ph-eg",
+        "region": "克拉克",
+        "title": "EG",
+        "chips": [
+          "大校園",
+          "設施新",
+          "按目的選課"
+        ],
+        "desc": "<p><b>EG Academy</b>｜克拉克的大型校園英語學校，設施完善，課程按學習目的分類。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>校園面積大，設施在當地較完善。</li><li>課程按目的劃分，適合想要較寬鬆生活的學員。</li></ul><p><small>來源：留學代理學校介紹。核對：2026-12-05。官網及收費須向校方確認。</small></p>"
+      },
+      {
+        "tab": "other",
+        "group": "other",
+        "id": "ph-paradise",
+        "region": "長灘島",
+        "title": "Paradise",
+        "chips": [
+          "2005 年",
+          "母語老師",
+          "潛水＋英語"
+        ],
+        "desc": "<p><b>Paradise English</b>｜長灘島的英語學校，2005 年由加拿大家庭創辦，母語老師授課，可配潛水或風箏衝浪。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.paradiseenglish.com"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>位於長灘島南部，近 White Beach 及 Cagban Beach。</li><li>課程包括一般英語、商務英語、FCE、CAE、TOEIC、IELTS、TOEFL。</li><li>可選英語＋潛水、英語＋風箏衝浪組合。</li></ul><p><small>來源：校方簡章、學校介紹資料。核對：2026-12-05。</small></p>"
+      },
+      {
+        "tab": "other",
+        "group": "other",
+        "id": "ph-davao",
+        "region": "達沃 Matina",
+        "title": "DLA",
+        "chips": [
+          "小班",
+          "考試班",
+          "兒童課"
+        ],
+        "desc": "<p><b>Davao Language Academy</b>｜達沃市 Matina 山丘住宅區的小型英語學校，由曾在日本大學任教的英語教授創辦。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>課程有密集 ESL、會話、旅遊英語、IELTS、TOEFL、TOEIC 及兒童課。</li><li>位於市中心的 GSIS 住宅區，附近有商店。</li></ul><p><small>來源：學校介紹資料。核對：2026-12-05。官網及收費須向校方確認。</small></p>"
+      },
+      {
+        "tab": "other",
+        "group": "other",
+        "id": "ph-aiap",
+        "region": "甲米地 大雅台",
+        "title": "AIAP",
+        "chips": [
+          "日資",
+          "師生同住",
+          "近馬尼拉"
+        ],
+        "desc": "<p><b>Aoike International Academy（AIAP）</b>｜位於大雅台，從馬尼拉開車約一小時；學生與老師同住共享屋，週末有活動。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>日資學校，學生與老師同住共享屋。</li><li>週末有燒烤、健行等活動。</li><li>大雅台氣候比馬尼拉涼，適合想住近馬尼拉又避開市區的人。</li></ul><p><small>來源：留學代理學校介紹。核對：2026-12-05。官網及收費須向校方確認。</small></p>"
+      }
+    ],
+    "footer": "<p>精選名單，非完整名冊。OTC 合作語校可免費代辦；非合作學校逐校確認。錄取、學費、SSP 及簽證由學校及菲律賓移民局決定。</p>"
+  },
+  "shareImage": "/assets/social/philippines-language-share-20261205.png"
+}
