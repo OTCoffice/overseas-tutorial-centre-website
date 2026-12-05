@@ -8,8 +8,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/CLA-Universite-Marie-et-Louis-Pasteur",
     "regionZh": "勃艮第—法蘭琪—康堤",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e120810cb576ecebb5e0024b",
-    "keywords": "貝桑松 贝桑松"
+    "keywords": "貝桑松 贝桑松",
+    "summary": "大學應用語言中心，提供法國語言文化、大學法語文憑及教師培訓；可配合文化活動和住宿安排規劃學習。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、升學法語、職場法語"
   },
   {
     "id": "fr-002",
@@ -20,8 +21,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-Lille",
     "regionZh": "上法蘭西",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208164b37cfb5f18044260",
-    "keywords": "里爾 里尔"
+    "keywords": "里爾 里尔",
+    "summary": "里爾法語聯盟，以聽說讀寫及溝通練習教授成人法語；課程按歐洲共同語言參考架構分級。",
+    "courses": "程度分班團體課、客製個別課、線上課、一般／密集法語、法語考試準備、職場法語"
   },
   {
     "id": "fr-003",
@@ -32,8 +34,10 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/LiL-Langues",
     "regionZh": "上法蘭西",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208164b37cfb5f18044260",
-    "keywords": "里爾 里尔"
+    "keywords": "里爾 里尔",
+    "summary": "里爾市內的法語學校，提供一般及密集法語、個別課、升學與考試準備，並安排文化體驗。",
+    "courses": "程度分班團體課、客製個別課、線上課、學校團體遊學、一般／密集法語、法語教師培訓、法語考試準備、升學法語",
+    "note": "官網內容未能完整讀取；課程摘要依專業目錄，報名前須向校方再核對。"
   },
   {
     "id": "fr-004",
@@ -44,8 +48,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Carre-international-Universite-Caen-Normandie",
     "regionZh": "諾曼第",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a48f4bcc0b6591138c",
-    "keywords": "卡昂"
+    "keywords": "卡昂",
+    "summary": "卡昂大學國際中心，設學期制 DUEF、暑期課及晚間語言支援；適合比較大學附設課程。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓、升學法語"
   },
   {
     "id": "fr-005",
@@ -56,8 +61,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-Normandie-Cherbourg",
     "regionZh": "諾曼第",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a48f4bcc0b6591138c",
-    "keywords": ""
+    "keywords": "",
+    "summary": "瑟堡市中心的法語聯盟校區，提供全年團體或個別法語課，結合地方文化及戶外活動。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、學校團體遊學、一般／密集法語、法語考試準備"
   },
   {
     "id": "fr-006",
@@ -68,8 +74,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-Normandie-Le-Havre",
     "regionZh": "諾曼第",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a48f4bcc0b6591138c",
-    "keywords": ""
+    "keywords": "",
+    "summary": "勒阿弗爾校區，提供密集及較低時數法語課程與考試服務，位置接近市中心交通及大學。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-007",
@@ -80,8 +87,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-Normandie-Rouen",
     "regionZh": "諾曼第",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a48f4bcc0b6591138c",
-    "keywords": "盧昂 鲁昂"
+    "keywords": "盧昂 鲁昂",
+    "summary": "盧昂校區，提供全年不同程度的密集及一般法語，另有語言文化主題課程。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、學校團體遊學、一般／密集法語、法語教師培訓、升學法語、職場法語"
   },
   {
     "id": "fr-008",
@@ -92,8 +100,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/French-in-Normandy",
     "regionZh": "諾曼第",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a48f4bcc0b6591138c",
-    "keywords": "盧昂 鲁昂"
+    "keywords": "盧昂 鲁昂",
+    "summary": "盧昂的法語學校，提供小組、個別及專業用途課程；一般課與專業迷你組的班額不同。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、職場法語"
   },
   {
     "id": "fr-009",
@@ -104,8 +113,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Institut-Fonelia",
     "regionZh": "羅亞爾河地區",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081339dc9ea8bbbccfd7a",
-    "keywords": "南特"
+    "keywords": "南特",
+    "summary": "南特市中心語言學校，提供小組及個別法語，以口語和書面互動為核心。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、升學法語"
   },
   {
     "id": "fr-010",
@@ -116,8 +126,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/CILFA",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "安錫 安锡"
+    "keywords": "安錫 安锡",
+    "summary": "安錫私人高等教育法語中心，與薩瓦勃朗峰大學有合作，採較小班額，適合成人學習者。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓"
   },
   {
     "id": "fr-011",
@@ -128,8 +139,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/IFALPES",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "安錫 安锡"
+    "keywords": "安錫 安锡",
+    "summary": "安錫的私人法語學校，全年接待國際學生，可把語言課與湖區城市生活結合。",
+    "courses": "程度分班團體課、客製個別課、線上課、一般／密集法語、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-012",
@@ -140,8 +152,10 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/ACCENTS-Universite-Savoie-Mont-Blanc",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "尚貝里 尚贝里"
+    "keywords": "尚貝里 尚贝里",
+    "summary": "薩瓦勃朗峰大學法語中心，在尚貝里及安錫提供課程；有大學文憑、密集法語、每週課及暑期方案。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓、法語考試準備、升學法語",
+    "note": "官網內容未能完整讀取；課程摘要依專業目錄，報名前須向校方再核對。"
   },
   {
     "id": "fr-013",
@@ -152,8 +166,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Centre-FLEURA-Universite-Clermont-Auvergne",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "克萊蒙費朗 克莱蒙费朗"
+    "keywords": "克萊蒙費朗 克莱蒙费朗",
+    "summary": "克萊蒙奧弗涅大學語言中心，重視升學法語，也有科學、商業及文學等專門用途法語。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、升學法語"
   },
   {
     "id": "fr-014",
@@ -164,8 +179,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/https-fle-fr-cuef-univ-grenoble-alpes-fr",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "格勒諾布爾 格勒诺布尔"
+    "keywords": "格勒諾布爾 格勒诺布尔",
+    "summary": "格勒諾布爾阿爾卑斯大學法語中心，設密集及一般法語、學期制大學文憑、考試與教師培訓。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、法語教師培訓、升學法語、職場法語"
   },
   {
     "id": "fr-015",
@@ -176,8 +192,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-Lyon",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "里昂"
+    "keywords": "里昂",
+    "summary": "里昂法語聯盟，接待不同文化背景的學習者，提供法語課及文化交流；應按目標核對每週時數。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、學校團體遊學、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語、生活融入法語"
   },
   {
     "id": "fr-016",
@@ -188,8 +205,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/ALPADIA-Lyon",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "里昂"
+    "keywords": "里昂",
+    "summary": "位於里昂半島區的 ALPADIA 語校，提供法語課、住宿選項及活動，適合語言遊學規劃。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語考試準備"
   },
   {
     "id": "fr-017",
@@ -200,8 +218,10 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/CIEF-Universite-Lyon-2",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "里昂"
+    "keywords": "里昂",
+    "summary": "里昂第二大學 CIEF，提供學期制法語與部分學年制專門課程；DUEF 與商科、藝術等課程收費需分開比較。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語",
+    "fee": "2026/27 DUEF 每學期 €1,875、240 小時（每週 20 小時）。其他專門文憑收費不同；2027/28 費用未確認。"
   },
   {
     "id": "fr-019",
@@ -212,8 +232,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Inflexyon-French-intercultural-center-of-Lyon",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "里昂"
+    "keywords": "里昂",
+    "summary": "里昂 Inflexyon，提供口語、寫作、發音與文化工作坊，並有法語考試準備及考試服務。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語"
   },
   {
     "id": "fr-020",
@@ -224,8 +245,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Les-ateliers-FL-Lyon",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "里昂"
+    "keywords": "里昂",
+    "summary": "Les ateliers FL 的里昂校區，位於市中心 Terreaux 廣場附近，可搭配市內文化活動。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-021",
@@ -236,8 +258,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Lyon-Bleu-International",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "里昂"
+    "keywords": "里昂",
+    "summary": "里昂 Bleu 提供成人、團體及線上法語課，另有考試、住宿協助及每週文化活動。",
+    "courses": "程度分班團體課、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-022",
@@ -248,8 +271,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/cilec-saint-etienne",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "聖艾蒂安 圣埃蒂安"
+    "keywords": "聖艾蒂安 圣埃蒂安",
+    "summary": "聖艾蒂安讓莫內大學 CILEC，設學期制 DUEF、暑期課與銜接 FLE 碩士的準備課程。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語考試準備、升學法語"
   },
   {
     "id": "fr-023",
@@ -260,8 +284,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/CAVILAM-Alliance-Francaise-5700",
     "regionZh": "奧弗涅—隆河—阿爾卑斯",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081a29c80f84be3dc4c32",
-    "keywords": "維希 维希"
+    "keywords": "維希 维希",
+    "summary": "維希 CAVILAM 法語聯盟，提供法語學習及教師培訓；住宿選項包括寄宿家庭、學生宿舍、公寓或酒店。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-024",
@@ -272,8 +297,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/https-www-fle-fr-Ciel-Bretagne",
     "regionZh": "布列塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081e0ab14ca4951e5ec57",
-    "keywords": "布雷斯特"
+    "keywords": "布雷斯特",
+    "summary": "布雷斯特周邊的 CIEL Bretagne，提供法語、考試準備及教師課程，可詢問寄宿家庭安排。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、學校團體遊學、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-025",
@@ -284,8 +310,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Centre-de-langues-Universite-Bretagne-Sud",
     "regionZh": "布列塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081e0ab14ca4951e5ec57",
-    "keywords": ""
+    "keywords": "",
+    "summary": "南布列塔尼大學語言中心，涵蓋洛里昂及瓦訥，提供 DUEF、學期課、學術法語、暑期課與考試。",
+    "courses": "程度分班團體課、一般／密集法語、升學法語"
   },
   {
     "id": "fr-026",
@@ -296,8 +323,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Naturellement-Francais",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": ""
+    "keywords": "",
+    "summary": "法布勒藏的小型成人法語學校，提供客製語言文化課及戶外體驗，適合偏好小村鎮環境的人。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語"
   },
   {
     "id": "fr-027",
@@ -308,8 +336,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/foix-lingua",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": ""
+    "keywords": "",
+    "summary": "富瓦的小型學校，提供一至兩週密集體驗及住在老師家的浸入式課程，結合課堂、參訪與散步。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語"
   },
   {
     "id": "fr-028",
@@ -320,8 +349,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Institut-linguistique-du-Peyrou-ILP-13",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "蒙彼利埃"
+    "keywords": "蒙彼利埃",
+    "summary": "蒙彼利埃 ILP，接待成人、青少年、教師及團體，提供法語課與遊學安排。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語、職場法語"
   },
   {
     "id": "fr-029",
@@ -332,8 +362,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/LSF-IEF",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "蒙彼利埃"
+    "keywords": "蒙彼利埃",
+    "summary": "蒙彼利埃 LSF／IEF，提供成人及青少年法語遊學，接待個別學生和團體。",
+    "courses": "程度分班團體課、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-030",
@@ -344,8 +375,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/CUEF-Universite-de-Perpignan-7396",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "佩皮尼昂"
+    "keywords": "佩皮尼昂",
+    "summary": "佩皮尼昂大學 CUEF，設學期制與暑期法語、升學用途課程及考試，可比較住宿與文化活動安排。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓、升學法語"
   },
   {
     "id": "fr-031",
@@ -356,8 +388,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-Toulouse",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "圖盧茲 图卢兹"
+    "keywords": "圖盧茲 图卢兹",
+    "summary": "圖盧茲法語聯盟，以互動教學結合法語工作坊及文化活動，適合希望在城市中練習語言的學生。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語考試準備、職場法語"
   },
   {
     "id": "fr-032",
@@ -368,8 +401,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/IULCF-Toulouse",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "圖盧茲 图卢兹"
+    "keywords": "圖盧茲 图卢兹",
+    "summary": "圖盧茲天主教學院 IULCF，提供密集、一般、個別及暑期法語，也有法語教師進修。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語、法語教師培訓、職場法語"
   },
   {
     "id": "fr-033",
@@ -380,8 +414,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Langue-Onze-Toulouse",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "圖盧茲 图卢兹"
+    "keywords": "圖盧茲 图卢兹",
+    "summary": "Langue Onze 位於圖盧茲市中心，提供全年法語課，並協助住宿、文化活動及語言交換。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、學校團體遊學、一般／密集法語、法語教師培訓、法語考試準備、升學法語"
   },
   {
     "id": "fr-034",
@@ -392,8 +427,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Les-ateliers-FL-Biarritz",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "比亞里茨 比亚里茨"
+    "keywords": "比亞里茨 比亚里茨",
+    "summary": "Les ateliers FL 比亞里茨校區，位於海濱城市中心，可結合語言課與當地生活體驗。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、法語考試準備"
   },
   {
     "id": "fr-035",
@@ -404,8 +440,10 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Sud-Ouest-French-Institute-SOFI-64",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "比亞里茨 比亚里茨 昂格萊 昂格莱"
+    "keywords": "比亞里茨 比亚里茨 昂格萊 昂格莱",
+    "summary": "SOFI 64 位於昂格萊、鄰近比亞里茨，設小組法語及法語加衝浪／瑜伽方案。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語、職場法語",
+    "note": "官網內容未能完整讀取；課程摘要依專業目錄，報名前須向校方再核對。"
   },
   {
     "id": "fr-036",
@@ -416,8 +454,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-Bordeaux-Aquitaine-4",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "波爾多 波尔多"
+    "keywords": "波爾多 波尔多",
+    "summary": "波爾多法語聯盟，在市中心全年提供不同程度的密集及一般法語課。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備"
   },
   {
     "id": "fr-037",
@@ -428,8 +467,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Les-ateliers-FL-Bordeaux",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "波爾多 波尔多"
+    "keywords": "波爾多 波尔多",
+    "summary": "Les ateliers FL 波爾多校區，設於歷史城區，方便在課後參與城市文化生活。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-038",
@@ -440,8 +480,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Newdeal-Institut-de-Francais",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "波爾多 波尔多"
+    "keywords": "波爾多 波尔多",
+    "summary": "Newdeal 是波爾多法語學校，提供小組或個別法語、考試準備，並安排文化活動及住宿選項。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、升學法語、職場法語"
   },
   {
     "id": "fr-040",
@@ -452,8 +493,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/IEF-Excelia-International-Institute",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "拉羅謝爾 拉罗谢尔"
+    "keywords": "拉羅謝爾 拉罗谢尔",
+    "summary": "Excelia International Institute 位於拉羅謝爾大學區附近，全年提供法語教學，可結合大西洋海岸城市體驗。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓、職場法語"
   },
   {
     "id": "fr-041",
@@ -464,8 +506,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/IEFE-Universite-de-Pau-et-des-Pays-de-l-Adour",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "波城 巴約訥 巴约讷"
+    "keywords": "波城 巴約訥 巴约讷",
+    "summary": "波城大學 IEFE，在波城及巴約訥提供法語；密集 DUEF、晚間及暑期方案依校區而異。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、職場法語"
   },
   {
     "id": "fr-042",
@@ -476,8 +519,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Centre-de-FLE-Universite-de-Poitiers",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "普瓦捷"
+    "keywords": "普瓦捷",
+    "summary": "普瓦捷大學 CFLE，設學期或學年全日制法語，另有按需求安排的短期及專門用途課程。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語考試準備、升學法語"
   },
   {
     "id": "fr-043",
@@ -488,8 +532,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/CAREL",
     "regionZh": "新阿基坦",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208129bd96dd456d4ad8c5",
-    "keywords": "魯瓦揚 鲁瓦扬"
+    "keywords": "魯瓦揚 鲁瓦扬",
+    "summary": "魯瓦揚 CAREL，接待青少年、學生及成人，提供多種法語課與海濱城市文化體驗。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-044",
@@ -500,8 +545,10 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-Aix-en-Provence",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "艾克斯"
+    "keywords": "艾克斯",
+    "summary": "艾克斯法語聯盟校區，全年接待學生、旅客、專業人士與教師，按需要安排法語學習。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語",
+    "note": "官網內容未能完整讀取；課程摘要依專業目錄，報名前須向校方再核對。"
   },
   {
     "id": "fr-045",
@@ -512,8 +559,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/SUL-Universite-Aix-Marseille",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "馬賽 马赛 艾克斯"
+    "keywords": "馬賽 马赛 艾克斯",
+    "summary": "艾克斯馬賽大學 SUL，在艾克斯及馬賽提供學期制法語，另有暑期及線上方案，須按授課地點核對。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、法語教師培訓、升學法語"
   },
   {
     "id": "fr-046",
@@ -524,8 +572,9 @@
     "type": "住在老師家／多地浸入式",
     "source": "https://www.fle.fr/https-www-fle-fr-S-L-Immersion",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": ""
+    "keywords": "",
+    "summary": "S.L.Immersion 為住在老師家的成人法語浸入式網絡，提供客製課程與私人住宿；實際授課地點須按老師確認。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語、生活融入法語"
   },
   {
     "id": "fr-047",
@@ -536,8 +585,10 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-Marseille-Provence",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "馬賽 马赛"
+    "keywords": "馬賽 马赛",
+    "summary": "馬賽法語聯盟校區，提供法語及相關考試服務，適合希望在普羅旺斯大城市學習的人。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、升學法語、職場法語、生活融入法語",
+    "note": "官網內容未能完整讀取；課程摘要依專業目錄，報名前須向校方再核對。"
   },
   {
     "id": "fr-048",
@@ -548,8 +599,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Actilangue",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "尼斯"
+    "keywords": "尼斯",
+    "summary": "尼斯 Actilangue，提供一般及密集法語，結合文化與休閒活動；最低年齡及當期班型以校方為準。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語"
   },
   {
     "id": "fr-049",
@@ -560,8 +612,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-Nice-Cote-d-Azur",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "尼斯"
+    "keywords": "尼斯",
+    "summary": "尼斯蔚藍海岸法語聯盟，提供多程度法語課，配有學習與文化活動空間。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語、法語教師培訓、法語考試準備、職場法語"
   },
   {
     "id": "fr-050",
@@ -572,8 +625,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Les-ateliers-FL-Nice",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "尼斯"
+    "keywords": "尼斯",
+    "summary": "Les ateliers FL 尼斯校區，位於市中心，提供法語學習及城市文化體驗。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語教師培訓、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-051",
@@ -584,8 +638,9 @@
     "type": "大學暑期法語",
     "source": "https://www.fle.fr/Universite-Internationale-d-Ete-de-Nice",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "尼斯"
+    "keywords": "尼斯",
+    "summary": "蔚藍海岸大學的尼斯國際暑期法語，採短期密集模組並可參加文化活動；這是季節性課程。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓"
   },
   {
     "id": "fr-052",
@@ -596,8 +651,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Institut-de-Francais",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": ""
+    "keywords": "",
+    "summary": "濱海自由城 Institut de Français，面向成人及專業人士的密集浸入式法語，著重口語練習。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、職場法語"
   },
   {
     "id": "fr-053",
@@ -608,8 +664,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Les-ateliers-FL-Paris",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "Les ateliers FL 巴黎校區，位於 Saint-Lazare 車站周邊，提供法語課及文化體驗。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、法語考試準備、職場法語"
   },
   {
     "id": "fr-054",
@@ -620,8 +677,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Accord-Ecole-de-langues",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "巴黎 ACCORD，提供成人法語、青少年與家庭遊學及學校團體課程，應依年齡選方案。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、職場法語"
   },
   {
     "id": "fr-055",
@@ -632,8 +690,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-Paris",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "巴黎法語聯盟，提供法語教學、考試與文化活動，適合比較不同程度和時段的課程。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、法語教師培訓、法語考試準備、職場法語"
   },
   {
     "id": "fr-056",
@@ -644,8 +703,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/https-www-fle-fr-BTL-Business-and-Technical-Languages",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "BTL 主要提供企業及專業用途語言培訓，重視工作場景溝通；不是典型全日制留學語言年。",
+    "courses": "程度分班團體課、客製個別課、線上課、一般／密集法語、職場法語"
   },
   {
     "id": "fr-057",
@@ -656,8 +716,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Cours-de-civilisation-francaise-de-la-Sorbonne",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "索邦法國語言與文明課程 CCFS，結合法語、語音及文明課；與索邦大學其他語言單位分開招生。",
+    "courses": "程度分班團體課、暑期法語、線上課、一般／密集法語、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-058",
@@ -668,8 +729,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Institut-de-Langue-et-de-Culture-Francaises",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "巴黎天主教學院 ILCF，專注法語及法國文化教學，提供不同時長的學習方案。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓"
   },
   {
     "id": "fr-059",
@@ -680,8 +742,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/ISMAC-Paris",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "ISMAC Paris 提供法語及考試準備，著重升學和跨文化學習；實際國籍比例須向校方查詢。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語考試準備"
   },
   {
     "id": "fr-060",
@@ -692,8 +755,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/LSI-Centre-prive-de-langues-5887",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "LSI 巴黎語校，設一般、密集、個別與專業用途法語，位於巴黎中心城區。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、一般／密集法語、職場法語"
   },
   {
     "id": "fr-061",
@@ -704,8 +768,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Lutece-Langue",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "Lutèce Langue 在巴黎提供一般及專業法語，以小組口語練習及主題工作坊為特色。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、法語考試準備、升學法語、職場法語"
   },
   {
     "id": "fr-062",
@@ -716,8 +781,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Paris-Institute-of-Childcare-Training",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "Paris Institute of Childcare Training 另設成人 FLE 課程，可比較生活、升學及職場法語；須核對所選課程用途。",
+    "courses": "程度分班團體課、暑期法語、客製個別課、線上課、一般／密集法語、升學法語、職場法語、生活融入法語"
   },
   {
     "id": "fr-063",
@@ -728,8 +794,9 @@
     "type": "大學暑期法語",
     "source": "https://www.fle.fr/https-www-fle-fr-sorbonne-universite-d-ete",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "索邦大學暑期課程，結合法語與文化學科，屬暑期短期方案，下一年度日期應另查。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、法語教師培訓、升學法語"
   },
   {
     "id": "fr-065",
@@ -740,8 +807,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Sorbonne-Universite-SIAL-FLE",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "巴黎"
+    "keywords": "巴黎",
+    "summary": "索邦大學 SIAL-FLE 提供一般及學術用途法語，含不同對象的課程；外部學生資格須逐項核對。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、升學法語"
   },
   {
     "id": "fr-066",
@@ -752,8 +820,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Universite-Paris-Est-Creteil",
     "regionZh": "法蘭西島（巴黎與近郊）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ab873cd7909a331656",
-    "keywords": "克雷泰伊"
+    "keywords": "克雷泰伊",
+    "summary": "巴黎東克雷泰伊大學 UPEC 的 DUEF 為學期制密集法語，結合語言技能、文明與文化活動；授課地在克雷泰伊。",
+    "courses": "程度分班團體課、一般／密集法語、法語考試準備、升學法語"
   },
   {
     "id": "fr-067",
@@ -764,8 +833,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Universite-de-Lorraine-DeFLE",
     "regionZh": "大東部",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e120816d8da2ecc16e8c4fc2",
-    "keywords": ""
+    "keywords": "",
+    "summary": "洛林大學南錫 DéFLE，接待學生、研究人員及成人，提供法語與文化、升學準備及考試。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、升學法語"
   },
   {
     "id": "fr-068",
@@ -776,8 +846,9 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.fle.fr/Universite-d-Orleans-Institut-de-Francais",
     "regionZh": "中央—羅亞爾河谷",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e120810b908efe49eda48331",
-    "keywords": "奧爾良 奥尔良"
+    "keywords": "奧爾良 奥尔良",
+    "summary": "奧爾良大學法語學院，設學期課及語言支援，另有 DELF／DALF 準備工作坊。",
+    "courses": "程度分班團體課、暑期法語、一般／密集法語、升學法語"
   },
   {
     "id": "fr-069",
@@ -788,8 +859,9 @@
     "type": "語言學校／培訓中心",
     "source": "https://www.fle.fr/Institut-d-etudes-francaises-de-Touraine",
     "regionZh": "中央—羅亞爾河谷",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e120810b908efe49eda48331",
-    "keywords": "圖爾 图尔"
+    "keywords": "圖爾 图尔",
+    "summary": "圖爾 Institut de Touraine，提供一般、專業、升學與考試法語及教師培訓，並有文化活動與住宿選項。",
+    "courses": "程度分班團體課、客製個別課、一般／密集法語、法語教師培訓、法語考試準備、升學法語"
   },
   {
     "id": "fr-070",
@@ -800,8 +872,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-Cayenne",
     "regionZh": "法屬圭亞那（海外地區）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208179b61fe35b6710b583",
-    "keywords": ""
+    "keywords": "",
+    "summary": "卡宴法語聯盟位於南美洲法屬圭亞那，提供法語、融入課程及考試；應與法國本土分開規劃。",
+    "courses": "程度分班團體課、客製個別課、一般／密集法語、職場法語、生活融入法語"
   },
   {
     "id": "fr-071",
@@ -812,8 +885,9 @@
     "type": "法語聯盟",
     "source": "https://www.fle.fr/Alliance-Francaise-de-La-Reunion",
     "regionZh": "留尼旺（海外地區）",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208189bbccc3e564ef6c88",
-    "keywords": ""
+    "keywords": "",
+    "summary": "留尼旺法語聯盟位於印度洋，提供成人、國際學生及移居人士法語與考試；課程及入境安排需另行核對。",
+    "courses": "程度分班團體課、客製個別課、學校團體遊學、一般／密集法語、法語考試準備、職場法語、生活融入法語"
   },
   {
     "id": "fr-extra-0",
@@ -824,8 +898,8 @@
     "type": "大學／高等教育附設中心",
     "source": "https://clil.univ-lille.fr/defi/sinscrire/etudiants-hors-programmes-dechanges/",
     "regionZh": "上法蘭西",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208164b37cfb5f18044260",
-    "keywords": "里爾 里尔"
+    "keywords": "里爾 里尔",
+    "summary": "里爾大學 DEFI 提供 DUEF 學期制法語。2026/27 學費一學期 €1,858、全年 €3,252，另有 €100 申請費；2027/28 尚待公布。每學期 13 教學週、每週 15 小時，須具備進入本國高等教育的學歷資格。"
   },
   {
     "id": "fr-extra-1",
@@ -836,8 +910,8 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.cidef.uco.fr/",
     "regionZh": "羅亞爾河地區",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081339dc9ea8bbbccfd7a",
-    "keywords": "昂熱 昂热"
+    "keywords": "昂熱 昂热",
+    "summary": "昂熱西部天主教大學 CIDEF，提供學季、學期、學年及暑期法語，亦可詢問一至三週短期課；有法國文化活動與考試準備。"
   },
   {
     "id": "fr-extra-2",
@@ -848,8 +922,8 @@
     "type": "大學／高等教育附設中心",
     "source": "https://i-fle.univ-nantes.fr/",
     "regionZh": "羅亞爾河地區",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081339dc9ea8bbbccfd7a",
-    "keywords": "南特"
+    "keywords": "南特",
+    "summary": "南特大學 i-FLE 提供不同程度的長短期法語、學期課、晚間及暑期方案，並有國際學生接待及語言資源中心。"
   },
   {
     "id": "fr-extra-3",
@@ -860,8 +934,8 @@
     "type": "大學／高等教育附設中心",
     "source": "https://cirefe.univ-rennes2.fr/",
     "regionZh": "布列塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081e0ab14ca4951e5ec57",
-    "keywords": "雷恩"
+    "keywords": "雷恩",
+    "summary": "雷恩第二大學 CIREFE 位於大學校園，提供法語及文化學習，接待多國學生；須區分全日制課程與在校生語言支援。"
   },
   {
     "id": "fr-extra-4",
@@ -872,8 +946,8 @@
     "type": "大學／高等教育附設中心",
     "source": "https://fle-iief.unistra.fr/",
     "regionZh": "大東部",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e120816d8da2ecc16e8c4fc2",
-    "keywords": "史特拉斯堡 斯特拉斯堡"
+    "keywords": "史特拉斯堡 斯特拉斯堡",
+    "summary": "史特拉斯堡大學 FLE-IIEF 提供 DUEF 及校內法語課，涵蓋初級至高階。學期制課程有學歷要求，應核對外部申請者的報名條件。"
   },
   {
     "id": "fr-extra-5",
@@ -884,8 +958,8 @@
     "type": "大學／高等教育附設中心",
     "source": "https://cief.ube.fr/",
     "regionZh": "勃艮第—法蘭琪—康堤",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e120810cb576ecebb5e0024b",
-    "keywords": "第戎"
+    "keywords": "第戎",
+    "summary": "第戎勃艮第歐洲大學 CIEF 提供法語及文化課、大學文憑與 DELF／DALF 考試服務；可同時查詢國際學生住宿。"
   },
   {
     "id": "fr-extra-6",
@@ -896,8 +970,8 @@
     "type": "大學／高等教育附設中心",
     "source": "https://www.univ-montp3.fr/iefe/",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "蒙彼利埃"
+    "keywords": "蒙彼利埃",
+    "summary": "蒙彼利埃保羅瓦萊里大學 IEFE 提供大學環境中的法語培訓，課程依歐洲共同語言參考架構分級，含不同學習目的與時長的方案。"
   },
   {
     "id": "fr-extra-7",
@@ -908,8 +982,8 @@
     "type": "語言學校",
     "source": "https://www.accentfrancais.com/",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "蒙彼利埃"
+    "keywords": "蒙彼利埃",
+    "summary": "蒙彼利埃 Accent Français 提供一般、密集、長期及考試準備法語，也有青少年、家庭及主題課程；各方案班型與費用不同。"
   },
   {
     "id": "fr-extra-8",
@@ -920,8 +994,8 @@
     "type": "語言學校",
     "source": "https://www.ila-france.com/",
     "regionZh": "奧克西塔尼",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e1208166b6d7c9cfe5bcdbc6",
-    "keywords": "蒙彼利埃"
+    "keywords": "蒙彼利埃",
+    "summary": "蒙彼利埃 ILA 是市中心的獨立法語學校，全年提供小組法語、DELF／DALF 及大學入學準備課，可詢問寄宿家庭及住宿安排。"
   },
   {
     "id": "fr-extra-9",
@@ -932,7 +1006,7 @@
     "type": "語言學校",
     "source": "https://www.cia-france.com/",
     "regionZh": "普羅旺斯—阿爾卑斯—蔚藍海岸",
-    "notion": "https://overseasuk.notion.site/3eafd1e7e12081ccb4deea54b9692435",
-    "keywords": "昂蒂布"
+    "keywords": "昂蒂布",
+    "summary": "昂蒂布國際中心提供成人法語、青少年遊學及學校團體方案。成人與夏令營授課地點、年齡及住宿安排不同，應按具體課程確認。"
   }
 ]

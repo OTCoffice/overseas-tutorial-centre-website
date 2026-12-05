@@ -10,7 +10,7 @@ const a={path:'/zh/language-school-alliance/south-korea/',name:'韓國語校',ti
   return {id:'ks-'+(i+1),subject:tabOf(s.region),status:'check',region:s.city,badge:s.type==='語言學校'?'語言學校':'大學附設',code:s.nameZh||s.name,title:s.nameZh?s.name:'',
   duration:s.region,intro:s.summary.split('。')[0]+'。',background:s.type,language:(c&&c.term)||'程度按分班測試',deadline:(c&&c.intake)||'開課日、週數與截止按官方當期公告',url:s.url,
   details:[c?['官方課程資料',facts]:['官方課程資料','學期、上課時間與學費未在官網公開頁核到，以校方當期招生公告為準。'],['申請前確認','名額、宿舍、分班及 D-4 簽證材料按校方當期公告核對；語學堂錄取不等於簽證核准。']],
-  sources:[...(c?[['課程／學費官方頁',c.src]]:[]),['學校官方網站',s.url],['中文介紹（Notion）',g.notion]],checked:c?'2026-11-29':s.checkedAt};}),
+  sources:[...(c?[['課程／學費官方頁',c.src]]:[]),['學校官方網站',s.url]],checked:c?'2026-11-29':s.checkedAt};}),
  guide:[]};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
