@@ -214,6 +214,22 @@
         "noteLabel": "",
         "note": "",
         "wide": false
+      },
+      {
+        "id": "section-7",
+        "tab": "overview",
+        "region": "專題路線",
+        "badge": "07",
+        "title": "藝史轉史",
+        "chips": [],
+        "desc": "<p>本科偏藝術、媒體，想讀牛津藝術史碩士再申歷史博士（全球與帝國史、思想史）：學科關係、碩士三選、博士門檻、補歷史底子與時間線。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專題 →",
+          "href": "/zh/services/oxford-art-history-phd/"
+        }
       }
     ],
     "footer": ""
