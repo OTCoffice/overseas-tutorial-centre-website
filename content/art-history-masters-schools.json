@@ -2,8 +2,8 @@
   "slug": "art-history-masters-schools",
   "name": "藝史院校",
   "sub": "藝術史與視覺文化及相近碩士｜英國・歐洲・北美・港新・澳洲",
-  "summary": "藝術史與視覺文化及相近碩士院校集錦：英國 9 所、歐洲 3 所、北美 3 所、港新 3 所、澳洲 3 所，列學制、學費、截止日、背景要求與官方連結。",
-  "summaryZh": "藝術史碩士院校集錦：英國、歐洲、北美、港新、澳洲共 21 個項目，學制、學費、截止日與背景要求。",
+  "summary": "藝術史與視覺文化及相近碩士院校集錦：北美 37 個、英國 18 個、歐洲 21 個、港新台 9 個、澳紐 8 個，共 93 個項目；重點項目附學費與截止日，其餘列課程原名與官網。",
+  "summaryZh": "藝術史碩士院校集錦 93 個項目：北美、英國、歐洲、港新台、澳紐，課程原名與官網。",
   "audience": "想讀藝術史、視覺文化、策展相關碩士，或打算之後轉歷史博士的同學。",
   "items": [
     [
@@ -32,49 +32,105 @@
   "thirdPartyCosts": "學校申請費、語言考試、成績認證及翻譯等第三方費用由學生自付。",
   "outcomes": "OTC 不保證錄取；學費、截止日、入學要求以各校當年官網為準。",
   "path": "/zh/services/art-history-masters-schools/",
-  "titleZh": "藝術史碩士院校集錦｜英國、歐洲、北美、港新、澳洲 21 個項目｜海外督導 OTC",
+  "titleZh": "藝術史碩士院校集錦｜北美、英國、歐洲、港新台、澳紐 93 個項目｜海外督導 OTC",
   "shareImageZh": "/assets/social/art-history-masters-schools-share-20261205.png",
   "socialImageVersion": "v=20261205-us-style",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "updated": "2026-12-05",
-  "intro": "按地區整理 21 個藝術史與視覺文化及相近碩士。英國最多選擇，牛津、劍橋、考陶爾德、倫敦大學學院偏學術，最利於之後讀博；荷蘭英語授課、學費較低；北美多要求修過 4–5 門藝術史課；港新可作保底，新國大的亞洲與全球史碩士更是直通歷史方向；澳洲以策展實務為主。想轉歷史博士，先看<a href=\"/zh/services/oxford-art-history-phd/\">藝史轉史</a>。",
+  "intro": "按地區整理 93 個藝術史、視覺文化及相近碩士（策展、博物館、物質文化）。最上面 6 張大卡是重點項目，附學制、學費和截止日；其餘用小卡，列課程原名和官網，學費、截止日以官網為準。北美的獨立藝術史碩士多集中在美東；荷蘭英語授課選擇最多；德奧瑞和法國多用當地語言授課；澳紐偏策展實務。想之後轉歷史博士，先看<a href=\"/zh/services/oxford-art-history-phd/\">藝史轉史</a>。",
   "groups": [
+    {
+      "id": "feat",
+      "label": "精選",
+      "desc": "重點項目詳情",
+      "heroNote": "",
+      "anchor": "sec-feat"
+    },
     {
       "id": "uk",
       "label": "英國",
-      "desc": "牛劍、倫敦、蘇格蘭、約克",
-      "heroNote": "9 所",
+      "desc": "倫敦、英格蘭、蘇格蘭",
+      "heroNote": "",
       "anchor": "sec-uk"
     },
     {
-      "id": "eu",
-      "label": "歐洲",
-      "desc": "荷蘭英語授課，學費較低",
-      "heroNote": "€2 萬上下",
-      "anchor": "sec-eu"
+      "id": "use",
+      "label": "美東",
+      "desc": "紐約、波士頓、華府",
+      "heroNote": "",
+      "anchor": "sec-use"
     },
     {
-      "id": "na",
-      "label": "北美",
-      "desc": "多要求 4–5 門藝術史前置課",
-      "heroNote": "看前置課",
-      "anchor": "sec-na"
+      "id": "usm",
+      "label": "美中南",
+      "desc": "芝加哥、中西部、南部",
+      "heroNote": "",
+      "anchor": "sec-usm"
+    },
+    {
+      "id": "usw",
+      "label": "美西",
+      "desc": "加州、西北、西南",
+      "heroNote": "",
+      "anchor": "sec-usw"
+    },
+    {
+      "id": "ca",
+      "label": "加拿大",
+      "desc": "多倫多、蒙特利爾、溫哥華",
+      "heroNote": "",
+      "anchor": "sec-ca"
+    },
+    {
+      "id": "nlbe",
+      "label": "荷蘭",
+      "desc": "英語授課選擇最多",
+      "heroNote": "",
+      "anchor": "sec-nlbe"
+    },
+    {
+      "id": "ie",
+      "label": "愛爾蘭",
+      "desc": "都柏林兩校",
+      "heroNote": "",
+      "anchor": "sec-ie"
+    },
+    {
+      "id": "de",
+      "label": "德奧瑞",
+      "desc": "多為德語授課",
+      "heroNote": "",
+      "anchor": "sec-de"
+    },
+    {
+      "id": "nord",
+      "label": "北歐",
+      "desc": "丹麥、瑞典",
+      "heroNote": "",
+      "anchor": "sec-nord"
+    },
+    {
+      "id": "frit",
+      "label": "法意",
+      "desc": "巴黎、意大利",
+      "heroNote": "",
+      "anchor": "sec-frit"
     },
     {
       "id": "asia",
-      "label": "港新",
-      "desc": "港大、港中文、新國大",
-      "heroNote": "可作保底",
+      "label": "港新台",
+      "desc": "香港、新加坡、台灣",
+      "heroNote": "",
       "anchor": "sec-asia"
     },
     {
-      "id": "au",
-      "label": "澳洲",
+      "id": "oce",
+      "label": "澳紐",
       "desc": "偏策展實務",
-      "heroNote": "策展為主",
-      "anchor": "sec-au"
+      "heroNote": "",
+      "anchor": "sec-oce"
     }
   ],
   "cards": [
@@ -84,7 +140,7 @@
       "英國・牛津",
       "<p>牛津藝術史與視覺文化碩士：一門方法論核心課、一門選修加論文。藝術史系屬歷史學院，最方便轉歷史博士。2027-28 申請未開放，可登記提醒。</p>",
       {
-        "group": "uk",
+        "group": "feat",
         "chips": [
           "9 個月",
           "論文萬五"
@@ -103,7 +159,7 @@
       "英國・劍橋",
       "<p>劍橋全球藝術與建築史碩士（2026 年 10 月起改用此名）。2027 年入學截止 5 月 13 日，申獎學金要在 1 月 6 日前。碩士總分 70% 以上才可續讀博士。</p>",
       {
-        "group": "uk",
+        "group": "feat",
         "chips": [
           "9 個月",
           "5月13日"
@@ -122,7 +178,7 @@
       "英國・倫敦",
       "<p>考陶爾德藝術學院藝術史碩士，全球規模最大的藝術史碩士之一，以專題課為核心，1 萬字論文。2027/28 海外學費 £36,600，2027 年 1 月 11 日截止。</p>",
       {
-        "group": "uk",
+        "group": "feat",
         "chips": [
           "9 個月",
           "1月11日"
@@ -136,182 +192,12 @@
       }
     ],
     [
-      "英國",
-      "倫大學院",
-      "英國・倫敦",
-      "<p>倫敦大學學院藝術史碩士，專注藝術史訓練與方法論；官網稱畢業生升讀博士、進博物館的紀錄出色。學制、學費按當年官網。</p>",
-      {
-        "group": "uk",
-        "chips": [
-          "升博佳"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/ma-history-art"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA History of Art</p><h4>定位</h4><p>藝術史及方法論的集中訓練</p><h4>出路</h4><p>升讀博士、博物館、拍賣、文物保護等</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/graduate/courses/ma-history-art\" target=\"_blank\" rel=\"noopener\">MA History of Art</a></li></ul>",
-        "id": "ahm-4"
-      }
-    ],
-    [
-      "英國",
-      "亞非學院",
-      "英國・倫敦",
-      "<p>亞非學院藝術史與考古碩士，專攻亞洲、非洲、中東的藝術與物質文化，最貼近殖民與帝國題材。官網國際學費 £25,320。</p>",
-      {
-        "group": "uk",
-        "chips": [
-          "1 年",
-          "£25,320"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.soas.ac.uk/study/find-course/ma-history-art-and-archaeology"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA History of Art and Archaeology</p><h4>學制</h4><p>1 年，可全日或兼讀</p><h4>學費</h4><p>官網國際生 £25,320</p><h4>方向</h4><p>亞洲、非洲、中東藝術與考古</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.soas.ac.uk/study/find-course/ma-history-art-and-archaeology\" target=\"_blank\" rel=\"noopener\">MA History of Art and Archaeology</a></li></ul>",
-        "id": "ahm-5"
-      }
-    ],
-    [
-      "英國",
-      "愛丁堡",
-      "愛丁堡",
-      "<p>愛丁堡藝術學院藝術史、理論與展示碩士，2027 年 9 月開學，全日制 1 年；把藝術史和展覽、博物館展示放在一起讀，展覽史可接帝國博覽會題材。</p>",
-      {
-        "group": "uk",
-        "chips": [
-          "1 年",
-          "展示史"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/41-history-of-art-theory-and-display"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MSc History of Art, Theory and Display</p><h4>學制</h4><p>全日制 1 年／兼讀 2 年，2027 年 9 月開學</p><h4>方向</h4><p>藝術史、理論與展覽、博物館展示</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://study.ed.ac.uk/programmes/postgraduate-taught/41-history-of-art-theory-and-display\" target=\"_blank\" rel=\"noopener\">MSc History of Art, Theory and Display</a></li></ul>",
-        "id": "ahm-6"
-      }
-    ],
-    [
-      "英國",
-      "聖安德魯",
-      "蘇格蘭",
-      "<p>聖安德魯斯大學藝術史碩士，全日制 1 年，著重研究寫作與藝術史理論方法。2027 年入學海外學費 £27,750。</p>",
-      {
-        "group": "uk",
-        "chips": [
-          "1 年",
-          "£27,750"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.st-andrews.ac.uk/study/pg/taught-programmes/art-history"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MLitt Art History</p><h4>學制</h4><p>全日制 1 年，2027 年 9 月開學</p><h4>學費</h4><p>2027 入學海外 £27,750</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.st-andrews.ac.uk/study/pg/taught-programmes/art-history\" target=\"_blank\" rel=\"noopener\">MLitt Art History</a></li></ul>",
-        "id": "ahm-7"
-      }
-    ],
-    [
-      "英國",
-      "格拉斯哥",
-      "蘇格蘭",
-      "<p>格拉斯哥大學藝術史碩士，可用亨特博物館館藏；另有服飾紡織史、技術藝術史兩個分支。2026-27 國際學費 £26,460。</p>",
-      {
-        "group": "uk",
-        "chips": [
-          "1 年",
-          "£26,460"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.gla.ac.uk/postgraduate/taught/arthistory/"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MLitt Art History</p><h4>學制</h4><p>全日制 1 年</p><h4>學費</h4><p>2026-27 國際 £26,460</p><h4>分支</h4><p>服飾與紡織史、技術藝術史</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.gla.ac.uk/postgraduate/taught/arthistory/\" target=\"_blank\" rel=\"noopener\">MLitt Art History</a></li></ul>",
-        "id": "ahm-8"
-      }
-    ],
-    [
-      "英國",
-      "約克",
-      "英國・約克",
-      "<p>約克大學藝術史碩士，2027 年 9 月開學，全日制 1 年；英國最大的藝術史系之一，可選建築史、英國藝術、中世紀、現當代等方向。</p>",
-      {
-        "group": "uk",
-        "chips": [
-          "1 年",
-          "多方向"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-history-of-art/"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA History of Art</p><h4>學制</h4><p>全日制 1 年／兼讀 2 年</p><h4>方向</h4><p>建築史、英國藝術、中世紀、現當代、策展等</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.york.ac.uk/study/postgraduate-taught/courses/ma-history-of-art/\" target=\"_blank\" rel=\"noopener\">MA History of Art</a></li></ul>",
-        "id": "ahm-9"
-      }
-    ],
-    [
-      "歐洲",
-      "萊頓",
-      "荷蘭・萊頓",
-      "<p>萊頓大學藝術與文化碩士（藝術史方向），英語授課 1 年，重視比較與全球視角。2026-27 非歐盟學費 €22,300。</p>",
-      {
-        "group": "eu",
-        "chips": [
-          "1 年",
-          "€22,300"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.universiteitleiden.nl/en/education/study-programmes/master/arts-and-culture/art-history"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA Arts and Culture: Art History</p><h4>學制</h4><p>1 年，英語授課</p><h4>學費</h4><p>2026-27 非歐盟 €22,300</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.universiteitleiden.nl/en/education/study-programmes/master/arts-and-culture/art-history\" target=\"_blank\" rel=\"noopener\">MA Arts and Culture: Art History</a></li></ul>",
-        "id": "ahm-10"
-      }
-    ],
-    [
-      "歐洲",
-      "烏特勒支",
-      "烏特勒支",
-      "<p>烏特勒支大學藝術史碩士，1 年，結合藝術史、博物館與策展，可選約 5 個月實習；關注後殖民與跨文化議題。非歐盟生 2027 年入學截止 4 月 1 日。</p>",
-      {
-        "group": "eu",
-        "chips": [
-          "1 年",
-          "4月1日"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.uu.nl/en/masters/art-history"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA Art History</p><h4>學制</h4><p>1 年</p><h4>截止</h4><p>非歐盟 2027 年 4 月 1 日</p><h4>特點</h4><p>可選實習，重跨文化與後殖民議題</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.uu.nl/en/masters/art-history\" target=\"_blank\" rel=\"noopener\">MA Art History</a></li></ul>",
-        "id": "ahm-11"
-      }
-    ],
-    [
-      "歐洲",
-      "阿姆大學",
-      "荷蘭",
-      "<p>阿姆斯特丹大學與自由大學合辦的藝術與文化策展碩士，2 年。要藝術史、歷史或文化研究學士，或人文學士中至少 30 學分相關課。2026/27 非歐盟 €20,200。</p>",
-      {
-        "group": "eu",
-        "chips": [
-          "2 年",
-          "€20,200"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.uva.nl/ma-curating-art-and-cultures"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA Heritage Studies: Curating Art and Cultures</p><h4>學制</h4><p>2 年，與博物館合作</p><h4>背景</h4><p>藝術史／歷史／文化研究，或人文學士含 30 ECTS 相關課</p><h4>學費</h4><p>2026/27 非歐盟 €20,200</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.uva.nl/ma-curating-art-and-cultures\" target=\"_blank\" rel=\"noopener\">MA Heritage Studies: Curating Art and Cultures</a></li></ul>",
-        "id": "ahm-12"
-      }
-    ],
-    [
       "北美",
       "哥倫比亞",
       "美國・紐約",
       "<p>哥倫比亞大學藝術史碩士（古代至 19 世紀），畢業同時拿哥大和巴黎一大兩個碩士；現當代另有獨立碩士。申請至少要修過 4 門藝術史或相關課。</p>",
       {
-        "group": "na",
+        "group": "feat",
         "chips": [
           "雙碩士",
           "4門前置"
@@ -330,7 +216,7 @@
       "美國・紐約",
       "<p>紐約大學美術學院藝術史與考古碩士，不要求本科主修藝術史，一般要修過 4 門本科藝術史課；須通過一門研究用外語的閱讀考試。設有全額獎學金。</p>",
       {
-        "group": "na",
+        "group": "feat",
         "chips": [
           "不限主修",
           "設全獎"
@@ -344,69 +230,12 @@
       }
     ],
     [
-      "北美",
-      "多倫多",
-      "加拿大",
-      "<p>多倫多大學藝術史碩士為修課型，為讀博、策展作準備。非藝術史背景也收，但要至少 5 門藝術史課。截止往年在 1 月（2026 入學為 1 月 9 日）。</p>",
-      {
-        "group": "na",
-        "chips": [
-          "修課型",
-          "1 月截止"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.sgs.utoronto.ca/programs/art-history/"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA Art History</p><h4>定位</h4><p>修課型碩士，為博士與策展作準備</p><h4>背景</h4><p>非藝術史背景須至少 5 門藝術史課</p><h4>截止</h4><p>往年 1 月，以當年官網為準</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.sgs.utoronto.ca/programs/art-history/\" target=\"_blank\" rel=\"noopener\">MA Art History</a></li></ul>",
-        "id": "ahm-15"
-      }
-    ],
-    [
-      "港新",
-      "港大",
-      "香港",
-      "<p>香港大學藝術史碩士，香港首個藝術史授課碩士。要藝術史主修學士，或其他學位加大量藝術相關經驗。2026/27 已截止，學費按當年官網。</p>",
-      {
-        "group": "asia",
-        "chips": [
-          "可跨背景",
-          "首個藝史"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://arthistory.hku.hk/index.php/academic-programmes/master-of-arts-in-art-history/"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA in Art History</p><h4>背景</h4><p>藝術史主修，或其他學位＋大量藝術相關經驗</p><h4>申請</h4><p>2026/27 已截止，留意 2027/28 開放</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://arthistory.hku.hk/index.php/academic-programmes/master-of-arts-in-art-history/\" target=\"_blank\" rel=\"noopener\">MA in Art History</a></li></ul>",
-        "id": "ahm-16"
-      }
-    ],
-    [
-      "港新",
-      "港中文",
-      "香港",
-      "<p>香港中文大學中國藝術史碩士，全日制 1 年，學費 HK$220,000。三輪截止：2026 年 11 月 30 日、2027 年 1 月 31 日、3 月 31 日。</p>",
-      {
-        "group": "asia",
-        "chips": [
-          "HK$220,000",
-          "三輪截止"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.gs.cuhk.edu.hk/programmes/arts/ma-chinese-art-history"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>MA Chinese Art History</p><h4>學制</h4><p>全日制 1 年／兼讀 2 年</p><h4>學費</h4><p>HK$220,000（全日制）</p><h4>截止</h4><p>2026-11-30、2027-01-31、2027-03-31</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/arts/ma-chinese-art-history\" target=\"_blank\" rel=\"noopener\">MA Chinese Art History</a></li></ul>",
-        "id": "ahm-17"
-      }
-    ],
-    [
-      "港新",
+      "港新台",
       "新國大",
       "新加坡",
       "<p>新加坡國立大學亞洲與全球史碩士：屬歷史碩士，最適合往帝國史、全球史過渡。要歷史或相關人文社科學士、平均 B 以上，雅思各項 6.0。學費 S$40,550。</p>",
       {
-        "group": "asia",
+        "group": "feat",
         "chips": [
           "歷史碩士",
           "S$40,550"
@@ -420,60 +249,1221 @@
       }
     ],
     [
-      "澳洲",
-      "墨爾本",
-      "墨爾本",
-      "<p>墨爾本大學藝術策展碩士，2 年，3 月或 7 月入學；偏博物館與策展實務，學術轉博較弱，適合想先進美術館工作的人。</p>",
+      "英國",
+      "倫大學院",
+      "倫敦",
+      "",
       {
-        "group": "au",
-        "chips": [
-          "2 年",
-          "3／7月"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-art-curatorship/"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>Master of Art Curatorship</p><h4>學制</h4><p>全日制 2 年，3 月／7 月入學</p><h4>定位</h4><p>策展與美術館實務</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/master-of-art-curatorship/\" target=\"_blank\" rel=\"noopener\">Master of Art Curatorship</a></li></ul>",
-        "id": "ahm-19"
+        "mini": true,
+        "group": "uk",
+        "prog": "MA History of Art",
+        "tag": "升博佳",
+        "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/ma-history-art",
+        "id": "ahm-m1"
       }
     ],
     [
-      "澳洲",
+      "英國",
+      "亞非學院",
+      "倫敦",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA History of Art and Archaeology",
+        "tag": "亞非中東",
+        "href": "https://www.soas.ac.uk/study/find-course/ma-history-art-and-archaeology",
+        "id": "ahm-m2"
+      }
+    ],
+    [
+      "英國",
+      "伯貝克",
+      "倫敦",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA History of Art",
+        "tag": "倫敦大學",
+        "href": "https://www.bbk.ac.uk/courses/postgraduate/history-of-art",
+        "id": "ahm-m3"
+      }
+    ],
+    [
+      "英國",
+      "金匠",
+      "倫敦",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA Contemporary Art Theory",
+        "tag": "藝術理論",
+        "href": "https://www.gold.ac.uk/pg/ma-contemporary-art-theory/",
+        "id": "ahm-m4"
+      }
+    ],
+    [
+      "英國",
+      "約克",
+      "約克",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA History of Art",
+        "tag": "多方向",
+        "href": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-history-of-art/",
+        "id": "ahm-m5"
+      }
+    ],
+    [
+      "英國",
+      "曼徹斯特",
+      "曼徹斯特",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "Art History postgraduate courses",
+        "tag": "藝術史",
+        "href": "https://www.humanities.manchester.ac.uk/art-history/study/courses/",
+        "id": "ahm-m6"
+      }
+    ],
+    [
+      "英國",
+      "伯明翰",
+      "伯明翰",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA History of Art",
+        "tag": "藝術史",
+        "href": "https://www.birmingham.ac.uk/study/postgraduate/subjects/history-of-art-courses/history-of-art-ma",
+        "id": "ahm-m7"
+      }
+    ],
+    [
+      "英國",
+      "布里斯托",
+      "布里斯托",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "History of Art postgraduate",
+        "tag": "藝術史",
+        "href": "https://www.bristol.ac.uk/arthistory/study/postgraduate/",
+        "id": "ahm-m8"
+      }
+    ],
+    [
+      "英國",
+      "利茲",
+      "利茲",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA Art Gallery and Museum Studies",
+        "tag": "博物館",
+        "href": "https://courses.leeds.ac.uk/a241/art-gallery-and-museum-studies-ma",
+        "id": "ahm-m9"
+      }
+    ],
+    [
+      "英國",
+      "薩塞克斯",
+      "布萊頓",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA Art History",
+        "tag": "藝術史",
+        "href": "https://www.sussex.ac.uk/study/masters/courses/art-history-ma",
+        "id": "ahm-m10"
+      }
+    ],
+    [
+      "英國",
+      "東英吉利",
+      "諾里奇",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MA The Arts of Africa, Oceania and the Americas",
+        "tag": "非美大洋",
+        "href": "https://www.uea.ac.uk/course/postgraduate/ma-the-arts-of-africa-oceania-and-the-americas",
+        "id": "ahm-m11"
+      }
+    ],
+    [
+      "英國",
+      "愛丁堡",
+      "愛丁堡",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MSc History of Art, Theory and Display",
+        "tag": "展示史",
+        "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/41-history-of-art-theory-and-display",
+        "id": "ahm-m12"
+      }
+    ],
+    [
+      "英國",
+      "愛大當代",
+      "愛丁堡",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MSc Modern and Contemporary Art: History, Curating and Criticism",
+        "tag": "現當代",
+        "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/424-modern-and-contemporary-art-history-curating-and-criticism",
+        "id": "ahm-m13"
+      }
+    ],
+    [
+      "英國",
+      "聖安德魯",
+      "蘇格蘭",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MLitt Art History",
+        "tag": "£27,750",
+        "href": "https://www.st-andrews.ac.uk/study/pg/taught-programmes/art-history",
+        "id": "ahm-m14"
+      }
+    ],
+    [
+      "英國",
+      "格拉斯哥",
+      "格拉斯哥",
+      "",
+      {
+        "mini": true,
+        "group": "uk",
+        "prog": "MLitt Art History",
+        "tag": "£26,460",
+        "href": "https://www.gla.ac.uk/postgraduate/taught/arthistory/",
+        "id": "ahm-m15"
+      }
+    ],
+    [
+      "北美",
+      "威廉斯",
+      "威廉斯敦",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "Graduate Program in the History of Art (MA)",
+        "tag": "克拉克合辦",
+        "href": "https://gradart.williams.edu/",
+        "id": "ahm-m16"
+      }
+    ],
+    [
+      "北美",
+      "巴德策展",
+      "紐約州",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA in Curatorial Studies (CCS Bard)",
+        "tag": "策展",
+        "href": "https://ccs.bard.edu/",
+        "id": "ahm-m17"
+      }
+    ],
+    [
+      "北美",
+      "巴德BGC",
+      "紐約",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Decorative Arts, Design History, Material Culture",
+        "tag": "物質文化",
+        "href": "https://www.bgc.bard.edu/ma-phd/34/ma-program",
+        "id": "ahm-m18"
+      }
+    ],
+    [
+      "北美",
+      "亨特學院",
+      "紐約",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA in Art History (CUNY)",
+        "tag": "紐約公立",
+        "href": "https://huntercollegeart.com/art-history/ma-program/",
+        "id": "ahm-m19"
+      }
+    ],
+    [
+      "北美",
+      "普瑞特",
+      "紐約",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA History of Art and Design",
+        "tag": "設計史",
+        "href": "https://www.pratt.edu/liberal-arts-and-sciences/history-of-art-and-design/history-of-art-and-design-ma/",
+        "id": "ahm-m20"
+      }
+    ],
+    [
+      "北美",
+      "石溪",
+      "紐約州",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Art History and Criticism",
+        "tag": "藝術批評",
+        "href": "https://www.stonybrook.edu/art/degree-programs/graduate/ma-phd-art-history-criticism.html",
+        "id": "ahm-m21"
+      }
+    ],
+    [
+      "北美",
+      "雪城",
+      "紐約州",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Art History",
+        "tag": "藝術史",
+        "href": "https://artsandsciences.syracuse.edu/degree-programs/art-history-ma/",
+        "id": "ahm-m22"
+      }
+    ],
+    [
+      "北美",
+      "塔夫茨",
+      "波士頓",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Art History and Museum Studies",
+        "tag": "博物館",
+        "href": "https://as.tufts.edu/art-architecture/academics/graduate-programs/ma-art-history-and-museum-studies",
+        "id": "ahm-m23"
+      }
+    ],
+    [
+      "北美",
+      "波士頓大",
+      "波士頓",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA History of Art & Architecture",
+        "tag": "藝建史",
+        "href": "https://www.bu.edu/haa/academics/graduate-program/ma-program/",
+        "id": "ahm-m24"
+      }
+    ],
+    [
+      "北美",
+      "喬治華大",
+      "華盛頓",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Art History (Corcoran School)",
+        "tag": "華府",
+        "href": "https://corcoran.gwu.edu/art-history-graduate",
+        "id": "ahm-m25"
+      }
+    ],
+    [
+      "北美",
+      "美利堅",
+      "華盛頓",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA in Art History",
+        "tag": "華府",
+        "href": "https://www.american.edu/cas/art-history/ma/",
+        "id": "ahm-m26"
+      }
+    ],
+    [
+      "北美",
+      "羅格斯",
+      "新澤西",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Art History (Art History track)",
+        "tag": "藝術史",
+        "href": "https://arthistory.rutgers.edu/academics/graduate/program-information/master-degree",
+        "id": "ahm-m27"
+      }
+    ],
+    [
+      "北美",
+      "匹茲堡",
+      "匹茲堡",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA History of Art and Architecture",
+        "tag": "藝建史",
+        "href": "https://www.haa.pitt.edu/",
+        "id": "ahm-m28"
+      }
+    ],
+    [
+      "北美",
+      "賓州州大",
+      "賓州",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Art History",
+        "tag": "州立",
+        "href": "https://arts.psu.edu/degrees/master-of-arts-in-art-history/",
+        "id": "ahm-m29"
+      }
+    ],
+    [
+      "北美",
+      "凱斯西儲",
+      "克利夫蘭",
+      "",
+      {
+        "mini": true,
+        "group": "use",
+        "prog": "MA Art History and Museum Studies",
+        "tag": "博物館",
+        "href": "https://arthistory.case.edu/homepage/graduate/art-history/master-of-arts-in-art-history-and-museum-studies/",
+        "id": "ahm-m30"
+      }
+    ],
+    [
+      "北美",
+      "芝加哥",
+      "芝加哥",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MAPH Master of Arts Program in the Humanities",
+        "tag": "人文一年",
+        "href": "https://maph.uchicago.edu/",
+        "id": "ahm-m31"
+      }
+    ],
+    [
+      "北美",
+      "芝藝學院",
+      "芝加哥",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA Modern and Contemporary Art History (SAIC)",
+        "tag": "現當代",
+        "href": "https://www.saic.edu/art-history-theory-criticism",
+        "id": "ahm-m32"
+      }
+    ],
+    [
+      "北美",
+      "威斯康辛",
+      "麥迪遜",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA Art History",
+        "tag": "州立",
+        "href": "https://arthistory.wisc.edu/m-a-programs/",
+        "id": "ahm-m33"
+      }
+    ],
+    [
+      "北美",
+      "伊利諾",
+      "伊利諾州",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA Art History",
+        "tag": "州立",
+        "href": "https://art.illinois.edu/programs-and-applying/masters-programs/ma-art-history/",
+        "id": "ahm-m34"
+      }
+    ],
+    [
+      "北美",
+      "堪薩斯",
+      "勞倫斯",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA History of Art",
+        "tag": "州立",
+        "href": "https://degrees.ku.edu/graduate/masters/history-of-art/",
+        "id": "ahm-m35"
+      }
+    ],
+    [
+      "北美",
+      "南衛理",
+      "達拉斯",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA Art History (Meadows)",
+        "tag": "私立",
+        "href": "https://www.smu.edu/meadows/areasofstudy/arthistory/graduatestudies/arthistoryma",
+        "id": "ahm-m36"
+      }
+    ],
+    [
+      "北美",
+      "杜蘭",
+      "新奧爾良",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA History of Art",
+        "tag": "私立",
+        "href": "https://liberalarts.tulane.edu/art/art-history/graduate/master-arts-history",
+        "id": "ahm-m37"
+      }
+    ],
+    [
+      "北美",
+      "佛州州大",
+      "塔拉哈西",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA Art History",
+        "tag": "州立",
+        "href": "https://cfa.fsu.edu/programs/ma-art-history/",
+        "id": "ahm-m38"
+      }
+    ],
+    [
+      "北美",
+      "喬治亞",
+      "喬治亞州",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA Art History",
+        "tag": "州立",
+        "href": "https://grad.uga.edu/degree/ma-art-history/",
+        "id": "ahm-m39"
+      }
+    ],
+    [
+      "北美",
+      "丹佛",
+      "丹佛",
+      "",
+      {
+        "mini": true,
+        "group": "usm",
+        "prog": "MA Art History",
+        "tag": "2月1日",
+        "href": "https://www.du.edu/academics/admission-steps/art-history-ma-2027-2028",
+        "id": "ahm-m40"
+      }
+    ],
+    [
+      "北美",
+      "戴維斯",
+      "加州",
+      "",
+      {
+        "mini": true,
+        "group": "usw",
+        "prog": "MA Art History (UC Davis)",
+        "tag": "加州公立",
+        "href": "https://arts.ucdavis.edu/art-history/MA",
+        "id": "ahm-m41"
+      }
+    ],
+    [
+      "北美",
+      "俄勒岡",
+      "尤金",
+      "",
+      {
+        "mini": true,
+        "group": "usw",
+        "prog": "MA History of Art and Architecture",
+        "tag": "藝建史",
+        "href": "https://design.uoregon.edu/arthistory/grad/ma",
+        "id": "ahm-m42"
+      }
+    ],
+    [
+      "北美",
+      "亞利桑那",
+      "圖森",
+      "",
+      {
+        "mini": true,
+        "group": "usw",
+        "prog": "MA Art History",
+        "tag": "州立",
+        "href": "https://www.arizona.edu/degree-search/majors/art-history-ma",
+        "id": "ahm-m43"
+      }
+    ],
+    [
+      "北美",
+      "多倫多",
+      "多倫多",
+      "",
+      {
+        "mini": true,
+        "group": "ca",
+        "prog": "MA Art History",
+        "tag": "修課型",
+        "href": "https://www.sgs.utoronto.ca/programs/art-history/",
+        "id": "ahm-m44"
+      }
+    ],
+    [
+      "北美",
+      "麥吉爾",
+      "蒙特利爾",
+      "",
+      {
+        "mini": true,
+        "group": "ca",
+        "prog": "MA Art History",
+        "tag": "英語",
+        "href": "https://www.mcgill.ca/ahcs/graduate/ahgradprograms/ma",
+        "id": "ahm-m45"
+      }
+    ],
+    [
+      "北美",
+      "康考迪亞",
+      "蒙特利爾",
+      "",
+      {
+        "mini": true,
+        "group": "ca",
+        "prog": "MA Art History",
+        "tag": "藝術史",
+        "href": "https://www.concordia.ca/academics/graduate/art-history-ma.html",
+        "id": "ahm-m46"
+      }
+    ],
+    [
+      "北美",
+      "加約克",
+      "多倫多",
+      "",
+      {
+        "mini": true,
+        "group": "ca",
+        "prog": "MA Art History and Visual Culture",
+        "tag": "視覺文化",
+        "href": "https://www.yorku.ca/gradstudies/ahvc/programs/ma/",
+        "id": "ahm-m47"
+      }
+    ],
+    [
+      "北美",
+      "卡爾頓",
+      "渥太華",
+      "",
+      {
+        "mini": true,
+        "group": "ca",
+        "prog": "MA Art and Architectural History",
+        "tag": "藝建史",
+        "href": "https://carleton.ca/aah/graduate-studies/",
+        "id": "ahm-m48"
+      }
+    ],
+    [
+      "北美",
+      "女王大學",
+      "京士頓",
+      "",
+      {
+        "mini": true,
+        "group": "ca",
+        "prog": "MA Art History",
+        "tag": "藝術史",
+        "href": "https://www.queensu.ca/art/art-history/graduate/ma-program",
+        "id": "ahm-m49"
+      }
+    ],
+    [
+      "北美",
+      "英屬哥大",
+      "溫哥華",
+      "",
+      {
+        "mini": true,
+        "group": "ca",
+        "prog": "MA Art History",
+        "tag": "兩年制",
+        "href": "https://ahva.ubc.ca/graduate/masters-program/ma-in-art-history/",
+        "id": "ahm-m50"
+      }
+    ],
+    [
+      "歐洲",
+      "萊頓",
+      "萊頓",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "MA Arts and Culture: Art History",
+        "tag": "€22,300",
+        "href": "https://www.universiteitleiden.nl/en/education/study-programmes/master/arts-and-culture/art-history",
+        "id": "ahm-m51"
+      }
+    ],
+    [
+      "歐洲",
+      "烏特勒支",
+      "烏特勒支",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "MA Art History",
+        "tag": "4月1日",
+        "href": "https://www.uu.nl/en/masters/art-history",
+        "id": "ahm-m52"
+      }
+    ],
+    [
+      "歐洲",
+      "阿姆大學",
+      "阿姆",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "MA Heritage Studies: Curating Art and Cultures",
+        "tag": "策展",
+        "href": "https://www.uva.nl/ma-curating-art-and-cultures",
+        "id": "ahm-m53"
+      }
+    ],
+    [
+      "歐洲",
+      "自由大學",
+      "阿姆",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "Research MA Critical Studies in Art and Culture",
+        "tag": "研究型",
+        "href": "https://vu.nl/en/education/master/humanities-research-critical-studies-in-art-and-culture",
+        "id": "ahm-m54"
+      }
+    ],
+    [
+      "歐洲",
+      "格羅寧根",
+      "格羅寧根",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "MA Arts and Culture",
+        "tag": "藝術文化",
+        "href": "https://www.rug.nl/masters/arts-and-culture/",
+        "id": "ahm-m55"
+      }
+    ],
+    [
+      "歐洲",
+      "馬城大學",
+      "荷蘭",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "MA Arts and Culture: Arts and Heritage",
+        "tag": "遺產",
+        "href": "https://www.maastrichtuniversity.nl/education/master/programmes/arts-and-culture-arts-and-heritage-policy-management-and-education",
+        "id": "ahm-m56"
+      }
+    ],
+    [
+      "歐洲",
+      "伊拉斯姆",
+      "鹿特丹",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "MA Arts, Culture and Society",
+        "tag": "藝術社會",
+        "href": "https://www.eur.nl/en/master/arts-culture-and-society",
+        "id": "ahm-m57"
+      }
+    ],
+    [
+      "歐洲",
+      "拉德堡",
+      "奈梅亨",
+      "",
+      {
+        "mini": true,
+        "group": "nlbe",
+        "prog": "MA Art History",
+        "tag": "藝術史",
+        "href": "https://www.ru.nl/en/education/masters/art-history",
+        "id": "ahm-m58"
+      }
+    ],
+    [
+      "歐洲",
+      "都柏林大",
+      "都柏林",
+      "",
+      {
+        "mini": true,
+        "group": "ie",
+        "prog": "MA Art History, Collections and Curating (UCD)",
+        "tag": "策展",
+        "href": "https://www.ucd.ie/arthistory/study/graduateprogrammes/",
+        "id": "ahm-m59"
+      }
+    ],
+    [
+      "歐洲",
+      "三一學院",
+      "都柏林",
+      "",
+      {
+        "mini": true,
+        "group": "ie",
+        "prog": "MPhil in Art History",
+        "tag": "藝術史",
+        "href": "https://www.tcd.ie/History_of_Art/postgraduate/mphil/",
+        "id": "ahm-m60"
+      }
+    ],
+    [
+      "歐洲",
+      "海德堡",
+      "海德堡",
+      "",
+      {
+        "mini": true,
+        "group": "de",
+        "prog": "MA Transcultural Studies",
+        "tag": "跨文化",
+        "href": "https://www.uni-heidelberg.de/en/study/all-subjects/transcultural-studies/transcultural-studies-master",
+        "id": "ahm-m61"
+      }
+    ],
+    [
+      "歐洲",
+      "洪堡",
+      "柏林",
+      "",
+      {
+        "mini": true,
+        "group": "de",
+        "prog": "MA Kunst- und Bildgeschichte",
+        "tag": "德語",
+        "href": "https://www.hu-berlin.de/studium/studienangebot/details/kunst-und-bildgeschichte-master-of-arts-hauptfach",
+        "id": "ahm-m62"
+      }
+    ],
+    [
+      "歐洲",
+      "維也納",
+      "維也納",
+      "",
+      {
+        "mini": true,
+        "group": "de",
+        "prog": "MA History of Art and Architecture",
+        "tag": "德語",
+        "href": "https://studieren.univie.ac.at/en/find-you-degree-programme/masters-programmes/history-of-art-and-architecture-masters-programme",
+        "id": "ahm-m63"
+      }
+    ],
+    [
+      "歐洲",
+      "蘇黎世",
+      "蘇黎世",
+      "",
+      {
+        "mini": true,
+        "group": "de",
+        "prog": "MA Kunstgeschichte",
+        "tag": "德語",
+        "href": "https://www.uzh.ch/en/studies/programs/master/art_history.html",
+        "id": "ahm-m64"
+      }
+    ],
+    [
+      "歐洲",
+      "哥本哈根",
+      "哥本哈根",
+      "",
+      {
+        "mini": true,
+        "group": "nord",
+        "prog": "MA in Art History",
+        "tag": "北歐",
+        "href": "https://www.ku.dk/studies/masters/art-history",
+        "id": "ahm-m65"
+      }
+    ],
+    [
+      "歐洲",
+      "斯德哥爾",
+      "瑞典",
+      "",
+      {
+        "mini": true,
+        "group": "nord",
+        "prog": "International Master's Programme in Art History",
+        "tag": "國際碩士",
+        "href": "https://www.su.se/english/education/course-catalogue/hi/hiaho",
+        "id": "ahm-m66"
+      }
+    ],
+    [
+      "歐洲",
+      "烏普薩拉",
+      "烏普薩拉",
+      "",
+      {
+        "mini": true,
+        "group": "nord",
+        "prog": "Master's Programme in Art History",
+        "tag": "北歐",
+        "href": "https://www.uu.se/en/study/programme/masters-programme-art-history",
+        "id": "ahm-m67"
+      }
+    ],
+    [
+      "歐洲",
+      "巴黎一大",
+      "巴黎",
+      "",
+      {
+        "mini": true,
+        "group": "frit",
+        "prog": "Master Histoire de l'art",
+        "tag": "法語",
+        "href": "https://formations.pantheonsorbonne.fr/fr/catalogue-des-formations/master-M/master-histoire-de-l-art-KBUVEDV2.html",
+        "id": "ahm-m68"
+      }
+    ],
+    [
+      "歐洲",
+      "羅浮宮",
+      "巴黎",
+      "",
+      {
+        "mini": true,
+        "group": "frit",
+        "prog": "École du Louvre Master",
+        "tag": "法語",
+        "href": "https://www.ecoledulouvre.fr/en/student-training/second-cycle-master/master-1",
+        "id": "ahm-m69"
+      }
+    ],
+    [
+      "歐洲",
+      "博洛尼亞",
+      "博洛尼亞",
+      "",
+      {
+        "mini": true,
+        "group": "frit",
+        "prog": "Arts, Museology and Curatorship",
+        "tag": "策展",
+        "href": "https://corsi.unibo.it/2cycle/arts-museology-curatorship",
+        "id": "ahm-m70"
+      }
+    ],
+    [
+      "歐洲",
+      "威尼斯大",
+      "威尼斯",
+      "",
+      {
+        "mini": true,
+        "group": "frit",
+        "prog": "History of Arts and Conservation of Artistic Heritage (Ca' Foscari)",
+        "tag": "文物保護",
+        "href": "https://www.unive.it/web/en/13374/home",
+        "id": "ahm-m71"
+      }
+    ],
+    [
+      "港新台",
+      "港大",
+      "香港",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "MA in Art History",
+        "tag": "可跨背景",
+        "href": "https://arthistory.hku.hk/index.php/academic-programmes/master-of-arts-in-art-history/",
+        "id": "ahm-m72"
+      }
+    ],
+    [
+      "港新台",
+      "港大博館",
+      "香港",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "MA in Museum Studies",
+        "tag": "博物館",
+        "href": "https://admissions.hku.hk/tpg/sites/default/files/R377_PROGRAMINFORMATION_5.pdf",
+        "id": "ahm-m73"
+      }
+    ],
+    [
+      "港新台",
+      "港中文",
+      "香港",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "MA Chinese Art History",
+        "tag": "HK$220,000",
+        "href": "https://www.gs.cuhk.edu.hk/programmes/arts/ma-chinese-art-history",
+        "id": "ahm-m74"
+      }
+    ],
+    [
+      "港新台",
+      "中大文管",
+      "香港",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "MA Cultural Management",
+        "tag": "文化管理",
+        "href": "https://www.gs.cuhk.edu.hk/programmes/arts/ma-cultural-management",
+        "id": "ahm-m75"
+      }
+    ],
+    [
+      "港新台",
+      "浸會",
+      "香港",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "MA in Visual Arts",
+        "tag": "偏創作",
+        "href": "https://ava.hkbu.edu.hk/en/events/master-of-arts-in-visual-arts",
+        "id": "ahm-m76"
+      }
+    ],
+    [
+      "港新台",
+      "南洋理工",
+      "新加坡",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "MA Museum Studies and Curatorial Practices",
+        "tag": "策展",
+        "href": "https://www.ntu.edu.sg/education/graduate-programme/master-in-museums-studies-and-curatorial-practices",
+        "id": "ahm-m77"
+      }
+    ],
+    [
+      "港新台",
+      "台大藝史",
+      "台北",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "臺大藝術史研究所 碩士班",
+        "tag": "中文授課",
+        "href": "https://arthistory.ntu.edu.tw/",
+        "id": "ahm-m78"
+      }
+    ],
+    [
+      "港新台",
+      "台師大",
+      "台北",
+      "",
+      {
+        "mini": true,
+        "group": "asia",
+        "prog": "臺師大藝術史研究所 碩士班",
+        "tag": "中文授課",
+        "href": "https://en.ntnu.edu.tw/p-ArtHistory.php",
+        "id": "ahm-m79"
+      }
+    ],
+    [
+      "澳紐",
+      "墨爾本",
+      "墨爾本",
+      "",
+      {
+        "mini": true,
+        "group": "oce",
+        "prog": "Master of Art Curatorship",
+        "tag": "策展",
+        "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-art-curatorship/",
+        "id": "ahm-m80"
+      }
+    ],
+    [
+      "澳紐",
       "悉尼",
-      "澳洲・悉尼",
-      "<p>悉尼大學藝術策展碩士，72 學分，與新南威爾士美術館等合作授課；可修亞洲藝術、原住民藝術策展。適合以策展為職業目標的人。</p>",
+      "悉尼",
+      "",
       {
-        "group": "au",
-        "chips": [
-          "72 學分",
-          "策展"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.sydney.edu.au/handbooks/2027/arts/postgraduate/coursework/art-curating.html"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>Master of Art Curating</p><h4>學分</h4><p>72 學分</p><h4>特點</h4><p>與美術館、當代藝術空間合作授課</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.sydney.edu.au/handbooks/2027/arts/postgraduate/coursework/art-curating.html\" target=\"_blank\" rel=\"noopener\">Master of Art Curating</a></li></ul>",
-        "id": "ahm-20"
+        "mini": true,
+        "group": "oce",
+        "prog": "Master of Art Curating",
+        "tag": "策展",
+        "href": "https://www.sydney.edu.au/handbooks/2027/arts/postgraduate/coursework/art-curating.html",
+        "id": "ahm-m81"
       }
     ],
     [
-      "澳洲",
+      "澳紐",
       "澳國立",
       "坎培拉",
-      "<p>澳洲國立大學藝術史與策展碩士，1 年，研討課為主，另有含論文的進階版。要相關學士（藝術史、歷史、人類學等）GPA 5/7。國際生年費約 A$53,110。</p>",
+      "",
       {
-        "group": "au",
-        "chips": [
-          "1 年",
-          "A$53,110"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://programsandcourses.anu.edu.au/program/mahst"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>課程</h4><p>Master of Art History and Curatorial Studies</p><h4>學制</h4><p>1 年；進階版 1.5 年含論文</p><h4>背景</h4><p>相關學士 GPA 5.0/7.0</p><h4>學費</h4><p>國際生年費約 A$53,110</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；學費、截止日以申請當年官網為準。</p><ul><li><a href=\"https://programsandcourses.anu.edu.au/program/mahst\" target=\"_blank\" rel=\"noopener\">Master of Art History and Curatorial Studies</a></li></ul>",
-        "id": "ahm-21"
+        "mini": true,
+        "group": "oce",
+        "prog": "Master of Art History and Curatorial Studies",
+        "tag": "A$53,110",
+        "href": "https://programsandcourses.anu.edu.au/program/mahst",
+        "id": "ahm-m82"
+      }
+    ],
+    [
+      "澳紐",
+      "新南威爾",
+      "悉尼",
+      "",
+      {
+        "mini": true,
+        "group": "oce",
+        "prog": "Master of Curating and Cultural Leadership",
+        "tag": "策展",
+        "href": "https://www.unsw.edu.au/study/postgraduate/master-of-curating-and-cultural-leadership",
+        "id": "ahm-m83"
+      }
+    ],
+    [
+      "澳紐",
+      "莫納什",
+      "墨爾本",
+      "",
+      {
+        "mini": true,
+        "group": "oce",
+        "prog": "Master of Cultural and Creative Industries",
+        "tag": "文創",
+        "href": "https://www.monash.edu/study/courses/find-a-course/cultural-and-creative-industries-a6004",
+        "id": "ahm-m84"
+      }
+    ],
+    [
+      "澳紐",
+      "奧克蘭",
+      "奧克蘭",
+      "",
+      {
+        "mini": true,
+        "group": "oce",
+        "prog": "Art History postgraduate (MA)",
+        "tag": "紐西蘭",
+        "href": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/art-history/postgraduate.html",
+        "id": "ahm-m85"
+      }
+    ],
+    [
+      "澳紐",
+      "惠靈頓",
+      "惠靈頓",
+      "",
+      {
+        "mini": true,
+        "group": "oce",
+        "prog": "Art History postgraduate",
+        "tag": "紐西蘭",
+        "href": "https://www.wgtn.ac.nz/sam/study/courses/art-history",
+        "id": "ahm-m86"
+      }
+    ],
+    [
+      "澳紐",
+      "坎特伯雷",
+      "基督城",
+      "",
+      {
+        "mini": true,
+        "group": "oce",
+        "prog": "Art History and Theory postgraduate",
+        "tag": "紐西蘭",
+        "href": "https://www.canterbury.ac.nz/study/academic-study/subjects/art-history-and-theory-pg",
+        "id": "ahm-m87"
       }
     ]
   ]

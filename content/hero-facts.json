@@ -2872,34 +2872,40 @@
  ],
  "/zh/services/art-history-masters-schools": [
   {
+   "value": "精選",
+   "count": "6 項",
+   "note": "附學費截止日",
+   "href": "#sec-feat"
+  },
+  {
    "value": "英國",
-   "count": "9 項",
-   "note": "牛劍倫敦蘇格蘭",
+   "count": "18 項",
+   "note": "含精選 3 所",
    "href": "#sec-uk"
   },
   {
-   "value": "歐洲",
-   "count": "3 項",
-   "note": "荷蘭英語授課",
-   "href": "#sec-eu"
-  },
-  {
    "value": "北美",
-   "count": "3 項",
-   "note": "看前置課",
-   "href": "#sec-na"
+   "count": "37 項",
+   "note": "美東最多",
+   "href": "#sec-use"
   },
   {
-   "value": "港新",
-   "count": "3 項",
+   "value": "歐洲",
+   "count": "21 項",
+   "note": "荷蘭英語授課",
+   "href": "#sec-nlbe"
+  },
+  {
+   "value": "港新台",
+   "count": "9 項",
    "note": "可作保底",
    "href": "#sec-asia"
   },
   {
-   "value": "澳洲",
-   "count": "3 項",
-   "note": "策展為主",
-   "href": "#sec-au"
+   "value": "澳紐",
+   "count": "8 項",
+   "note": "偏策展",
+   "href": "#sec-oce"
   }
  ],
  "/zh/services": [

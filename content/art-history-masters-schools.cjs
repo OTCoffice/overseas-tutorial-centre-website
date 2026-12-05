@@ -6,12 +6,12 @@ module.exports = () => {
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/oxford-art-history-phd/">');
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 藝史院校</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/">留學申請</a> / <a href="/zh/services/oxford-art-history-phd/" class="page-parent-link">藝史轉史</a> / 藝史院校</nav>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = a.groups.map(g => ({ id: g.label, label: g.label }));
+  const tabs = ['英國','北美','歐洲','港新台','澳紐'].map(x => ({ id: x, label: x }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '院校集錦', subtitle: '按地區篩選，或搜尋學校、方向。',
-    searchPlaceholder: '搜尋 倫敦、策展、雙碩士', groupTitle: '按類瀏覽', groups: a.groups,
+    searchPlaceholder: '搜尋 紐約、策展、博物館', groupTitle: '按類瀏覽', groups: a.groups,
     tabs, tipLabel: '先說清楚', tip: '學費、截止日每年更新，以各校當年官網為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
