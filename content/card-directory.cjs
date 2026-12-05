@@ -45,11 +45,11 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 const JS = `<script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>`;
 const btn = (b, cls) => b && b.href ? `<a class="${cls}" href="${esc(b.href)}"${/^https?:/.test(b.href) && !b.href.includes('overseasuk.com') ? ' rel="noopener" target="_blank"' : ''}>${esc(b.label)}</a>` : '';
 function card(c) {
-  return `<article class="cd-card${c.wide ? ' cd-wide' : ''}" data-tab="${esc(c.tab)}"${c.group ? ` data-sec="${esc(c.group)}"` : ''}${c.id ? ` id="${esc(c.id)}"` : ''}>
+  return `<article class="cd-card${c.wide ? ' cd-wide' : ''}${c.steps?.length ? ' cd-flow' : ''}" data-tab="${esc(c.tab)}"${c.group ? ` data-sec="${esc(c.group)}"` : ''}${c.id ? ` id="${esc(c.id)}"` : ''}>
 <div class="cd-top"><span class="cd-region">${esc(c.region)}</span>${c.badge ? `<span class="cd-badge">${esc(c.badge)}</span>` : ''}</div>
 <h3>${esc(c.title)}</h3>
 ${c.chips?.length ? `<div class="cd-chips">${c.chips.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
-<div class="cd-desc">${c.desc}</div>
+<div class="cd-desc">${c.steps?.length ? require('./step-flow.cjs').renderSteps(c.steps) : c.desc}</div>
 ${c.more ? `<template class="cd-more">${c.more}</template>` : ''}
 ${c.note ? `<div class="cd-note"><b>${esc(c.noteLabel || '提醒')}：</b>${c.note}</div>` : ''}
 ${c.primary || c.secondary ? `<div class="cd-btns">${btn(c.primary, 'cd-p')}${btn(c.secondary, 'cd-s')}</div>` : ''}
@@ -65,7 +65,7 @@ function gridHtml(d) {
 }
 function renderCardDirectory(d) {
   const tabs = [{ id: 'all', label: '全部' }, ...(d.tabs || [])];
-  return `${CSS}<main class="cd" id="directory">
+  return `${CSS}${d.cards.some(c => c.steps?.length) ? require('./step-flow.cjs').STEP_CSS : ''}<main class="cd" id="directory">
 <div class="cd-head"><h2>${esc(d.title)}</h2>${d.subtitle ? `<p>${esc(d.subtitle)}</p>` : ''}</div>
 <div class="cd-bar">${tabs.map((t, i) => `<button type="button" class="cd-tab${i ? '' : ' on'}" data-tab="${esc(t.id)}">${esc(t.label)}</button>`).join('')}<input class="cd-search" type="search" placeholder="${esc(d.searchPlaceholder || '搜尋關鍵詞')}" aria-label="搜尋"></div>
 ${d.tip ? `<div class="cd-tip"><b>${esc(d.tipLabel || '小貼士')}：</b>${d.tip}</div>` : ''}

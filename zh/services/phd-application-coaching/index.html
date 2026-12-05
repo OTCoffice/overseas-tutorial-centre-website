@@ -137,6 +137,20 @@
 .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd-grid{grid-template-columns:1fr}.cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 0!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #dfe3e8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#b5272d;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#eef0f3;color:#364152;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#f7f8fa}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>博士申請</h2><p>博士申請輔導：選校與導師、研究計劃、申請文書、獎學金申請及面試。提供單項輔導及全程申請服務，按申請數量與服務內容報價。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -166,14 +180,10 @@
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="section-4">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="section-4">
 <div class="cd-top"><span class="cd-region">博士申請</span><span class="cd-badge">04</span></div>
 <h3>申請流程</h3>
-<div class="cd-chips"><span>諮詢評估</span><span>確認方案</span></div>
-<div class="cd-desc"><ol><li><strong>諮詢評估</strong> 了解學歷、研究經歷、申請目標及資助需要。</li><li><strong>確認方案</strong> 確定服務內容、申請數量、時間安排及報價。</li><li><strong>選校與文書</strong> 篩選項目與導師，準備研究計劃及申請材料。</li><li><strong>遞交與面試</strong> 按院校要求安排導師聯絡、申請遞交及面試準備。</li><li><strong>錄取跟進</strong> 跟進補件，確認錄取與資助條件。</li></ol></div>
-
-
-</article>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">諮詢評估</span></div><div class="fn-key">先看<em>研究經歷</em></div><p>了解學歷、研究經歷、申請目標及資助需要。</p><span class="fn-tag">資助需求</span></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">確認方案</span></div><div class="fn-key">定<em>數量與報價</em></div><p>確定服務內容、申請數量、時間安排及報價。</p><span class="fn-tag">書面報價</span></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">選校文書</span></div><div class="fn-key">配好<em>項目與導師</em></div><p>篩選項目與導師，準備研究計劃及申請材料。</p><span class="fn-tag">研究計劃</span></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">遞交面試</span></div><div class="fn-key">先<em>聯絡導師</em>再遞件</div><p>按院校要求聯絡導師、遞交申請、準備面試。</p><span class="fn-tag">面試準備</span></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">錄取跟進</span></div><div class="fn-key">確認<em>資助條件</em></div><p>跟進補件，確認錄取與資助條件。</p><span class="fn-tag">錄取＋資助</span></li></ol></div></article>
 <article class="cd-card cd-wide" data-tab="cost" id="section-5">
 <div class="cd-top"><span class="cd-region">博士申請</span><span class="cd-badge">05</span></div>
 <h3>服務費用</h3>
