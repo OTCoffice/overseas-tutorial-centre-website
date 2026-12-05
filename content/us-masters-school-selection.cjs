@@ -3,7 +3,7 @@ const a = require('./us-masters-school-selection.json');
 const W = '/zh/services/us-masters-school-selection/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
-    const tabs = ['衝刺院校', '主申院校', '保底院校', '語言門檻', '申請材料', '時間節點', '委託費用', '常見問題'].map(t => ({ id: t, label: t }));
+    const tabs = ['名校項目', '主申院校', '保底院校', '語言門檻', '申請材料', '時間節點', '委託費用', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
