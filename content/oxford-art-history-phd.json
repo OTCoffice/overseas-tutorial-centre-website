@@ -1,0 +1,444 @@
+{
+  "slug": "oxford-art-history-phd",
+  "name": "藝史轉史",
+  "sub": "牛津藝術史碩士｜歷史博士｜全球與帝國史・思想史",
+  "summary": "本科偏藝術、媒體，想先讀牛津藝術史與視覺文化碩士，再申歷史博士做全球與帝國史或思想史：兩條碩士路線比較、博士門檻、怎樣在碩士一年補歷史底子、時間線與保底。",
+  "summaryZh": "牛津藝術史碩士轉歷史博士：碩士怎麼選、博士要什麼、怎樣補歷史底子、時間線與保底。",
+  "audience": "本科藝術史、視覺文化、新媒體、設計等專業，研究興趣其實在歷史（帝國史、思想史），擔心歷史課修得少的同學。",
+  "items": [
+    [
+      "路線評估",
+      "比較兩條碩士路。"
+    ],
+    [
+      "選校申請",
+      "牛津加保底同投。"
+    ],
+    [
+      "研究計劃",
+      "題目連回背景。"
+    ],
+    [
+      "寫作樣本",
+      "4000 字內打磨。"
+    ]
+  ],
+  "materials": "本科成績單（標出歷史、藝術史相關課）、畢業論文或課程論文、語言成績、想研究的時期和地區、心儀導師（如有）。",
+  "english": "ART HISTORY TO HISTORY DPHIL",
+  "line": "Oxford MSt → DPhil in History",
+  "related": "/zh/services/phd-application-coaching/",
+  "relatedName": "博士申請",
+  "feeScope": "初步方向諮詢免費；選校申請、研究計劃與寫作樣本指導按範圍報價，開始前書面確認。",
+  "thirdPartyCosts": "學校申請費、語言考試、成績認證及翻譯等第三方費用由學生自付。",
+  "outcomes": "OTC 不保證錄取或獎學金；入學要求、截止日與學費以牛津當年官網為準。",
+  "path": "/zh/services/oxford-art-history-phd/",
+  "titleZh": "牛津藝術史碩士轉歷史博士｜全球與帝國史、思想史申請路線｜海外督導 OTC",
+  "shareImageZh": "/assets/social/oxford-art-history-phd-share-20261205.png",
+  "socialImageVersion": "v=20261205-us-style",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-05",
+  "intro": "本科偏藝術、媒體，研究興趣卻在歷史：先讀牛津藝術史與視覺文化碩士，再申歷史博士做全球與帝國史或思想史，是走得通的路。帝國史、思想史本來就大量用地圖、版畫、展覽和攝影這類視覺材料。難點在博士申請看「歷史訓練」：沒有歷史碩士，要把題目連回自己的背景，並拿出扎實的前期研究和寫作樣本。本頁比較兩條碩士路，列出博士門檻、補歷史底子的做法、時間線和保底。",
+  "groups": [
+    {
+      "id": "route",
+      "label": "路線比較",
+      "desc": "先藝史還是直接讀史",
+      "heroNote": "三種走法",
+      "anchor": "sec-route"
+    },
+    {
+      "id": "master",
+      "label": "碩士選擇",
+      "desc": "牛津三個相關碩士",
+      "heroNote": "都是 9 個月",
+      "anchor": "sec-master"
+    },
+    {
+      "id": "dphil",
+      "label": "博士門檻",
+      "desc": "歷史博士要交什麼",
+      "heroNote": "68% 起",
+      "anchor": "sec-dphil"
+    },
+    {
+      "id": "bridge",
+      "label": "補歷史底",
+      "desc": "碩士一年怎樣補",
+      "heroNote": "論文最關鍵",
+      "anchor": "sec-bridge"
+    },
+    {
+      "id": "plan",
+      "label": "時間保底",
+      "desc": "時間線、學費、保底",
+      "heroNote": "碩士第一學期就要遞",
+      "anchor": "sec-plan"
+    }
+  ],
+  "cards": [
+    [
+      "路線比較",
+      "先讀藝史",
+      "路線比較",
+      "<p>先讀藝術史與視覺文化碩士，發揮本科背景，論文做帝國或思想主題的視覺材料，再申歷史博士。適合本科歷史課少、但視覺研究強的人。</p>",
+      {
+        "group": "route",
+        "chips": [
+          "發揮背景",
+          "論文搭橋"
+        ],
+        "id": "oah-1"
+      }
+    ],
+    [
+      "路線比較",
+      "直讀史碩",
+      "路線比較",
+      "<p>直接申全球與帝國史碩士，博士申請時「歷史訓練」最完整；但本科歷史課少，碩士申請本身更難。</p>",
+      {
+        "group": "route",
+        "chips": [
+          "訓練完整",
+          "入門更難"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-global-and-imperial-history"
+        },
+        "id": "oah-2"
+      }
+    ],
+    [
+      "路線比較",
+      "兩邊同投",
+      "路線比較",
+      "<p>同一年同時申藝術史碩士和全球與帝國史碩士，看哪邊錄取；兩邊都能通向歷史博士，差別在補課的量。</p>",
+      {
+        "group": "route",
+        "chips": [
+          "分散風險"
+        ],
+        "id": "oah-3"
+      }
+    ],
+    [
+      "碩士選擇",
+      "藝史碩士",
+      "牛津",
+      "<p>藝術史與視覺文化碩士（MSt），9 個月全日制：一門方法論核心課、一門選修，加最多 15,000 字論文。2027-28 申請未開放，可在官網登記提醒。</p>",
+      {
+        "group": "master",
+        "chips": [
+          "9 個月",
+          "論文 1.5 萬字"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-history-art-and-visual-culture"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>結構</h4><p>核心課「藝術史議題」（方法論，研討課形式，秋冬兩學期），一門選修，論文最多 15,000 字，夏季學期提交。</p><h4>狀態</h4><p>2026-27 已截止；2027-28 尚未開放，可登記電郵提醒。</p><p class=\"cd-source\">核對：2026-12-05。牛津官方頁面中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.ox.ac.uk/admissions/graduate/courses/mst-history-art-and-visual-culture\" target=\"_blank\" rel=\"noopener\">藝術史與視覺文化碩士</a></li></ul>",
+        "id": "oah-4"
+      }
+    ],
+    [
+      "碩士選擇",
+      "帝國史碩",
+      "牛津",
+      "<p>全球與帝國史碩士（MSt），9 個月，一門核心課加論文；可作獨立學位，也可作讀博第一步。2027-28 截止：2027 年 1 月 7 日中午（英國時間）。</p>",
+      {
+        "group": "master",
+        "chips": [
+          "1月7日截止",
+          "可接博士"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-global-and-imperial-history"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>定位</h4><p>面向想以全球視角研究中東、非洲、南亞、東亞、澳洲或美洲（美國除外）歷史的學生；可作獨立學位或讀博第一步。</p><h4>截止</h4><p>2027-28：2027 年 1 月 7 日英國時間中午 12 時。</p><p class=\"cd-source\">核對：2026-12-05。牛津官方頁面中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.ox.ac.uk/admissions/graduate/courses/mst-global-and-imperial-history\" target=\"_blank\" rel=\"noopener\">全球與帝國史碩士</a></li></ul>",
+        "id": "oah-5"
+      }
+    ],
+    [
+      "碩士選擇",
+      "當代藝史",
+      "牛津",
+      "<p>拉斯金藝術學院新開當代藝術史與理論碩士，2027 年 10 月首屆，申請截止 2027 年 1 月 5 日。偏當代，離帝國史、思想史較遠，只作備選。</p>",
+      {
+        "group": "master",
+        "chips": [
+          "新開",
+          "1月5日截止"
+        ],
+        "primary": {
+          "label": "學院官網",
+          "href": "https://www.rsa.ox.ac.uk"
+        },
+        "id": "oah-6"
+      }
+    ],
+    [
+      "博士門檻",
+      "研究方向",
+      "牛津",
+      "<p>牛津歷史博士的研究主題包括全球與帝國史、思想史，另有英國史、歐洲史、科技醫學史、女性與性別史等共 13 個。</p>",
+      {
+        "group": "dphil",
+        "chips": [
+          "帝國史",
+          "思想史"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
+        },
+        "id": "oah-7"
+      }
+    ],
+    [
+      "博士門檻",
+      "成績門檻",
+      "牛津",
+      "<p>本科和碩士各要總分至少 68%、論文至少 68%，專業為歷史或相關學科；錄取者多為一等。美國制 GPA 每個學位至少 3.6。</p>",
+      {
+        "group": "dphil",
+        "chips": [
+          "68%",
+          "一等居多"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>成績</h4><p>學士、碩士各須總分至少 68%，論文至少 68%，歷史或相關學科；成功申請者多數為一等或同等。美國學位每個至少 3.6/4.0，錄取者通常 3.75 以上。（2026-27 入學要求）</p><p class=\"cd-source\">核對：2026-12-05。牛津官方頁面中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.ox.ac.uk/admissions/graduate/courses/dphil-history\" target=\"_blank\" rel=\"noopener\">歷史博士</a></li></ul>",
+        "id": "oah-8"
+      }
+    ],
+    [
+      "博士門檻",
+      "沒有史碩",
+      "牛津",
+      "<p>官方預期申請人有歷史類碩士；沒有的，要把研究題目連回自己已有的專長，並展示大量前期研究。藝術史碩士正好可以用來「連回」。</p>",
+      {
+        "group": "dphil",
+        "chips": [
+          "題目連背景"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
+        },
+        "id": "oah-9"
+      }
+    ],
+    [
+      "博士門檻",
+      "研究計劃",
+      "牛津",
+      "<p>英文研究計劃 500–1,000 字（腳註計入，參考書目不計）。要說清題目、材料、方法，以及為什麼適合在牛津做。</p>",
+      {
+        "group": "dphil",
+        "chips": [
+          "500–1000 字"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
+        },
+        "id": "oah-10"
+      }
+    ],
+    [
+      "博士門檻",
+      "寫作樣本",
+      "牛津",
+      "<p>英文寫作樣本不超過 4,000 字（腳註計入，書目不計），最好是用一手材料做的歷史分析，而不是純藝術評論。</p>",
+      {
+        "group": "dphil",
+        "chips": [
+          "≤4000 字",
+          "一手材料"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
+        },
+        "id": "oah-11"
+      }
+    ],
+    [
+      "博士門檻",
+      "推薦語言",
+      "牛津",
+      "<p>三封推薦信，以學術推薦人為佳；雅思總分 7.5、單項 7.0，成績須在開學前兩年內。</p>",
+      {
+        "group": "dphil",
+        "chips": [
+          "三封推薦",
+          "雅思 7.5"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
+        },
+        "id": "oah-12"
+      }
+    ],
+    [
+      "補歷史底",
+      "論文搭橋",
+      "做法",
+      "<p>碩士論文直接選帝國或思想主題的視覺材料：殖民攝影、博覽會、地圖、宣傳版畫、博物館收藏史。論文就是申博最有力的證據。</p>",
+      {
+        "group": "bridge",
+        "chips": [
+          "最關鍵"
+        ],
+        "id": "oah-13"
+      }
+    ],
+    [
+      "補歷史底",
+      "用一手檔",
+      "做法",
+      "<p>多用檔案館、報刊、手稿等一手材料，寫法往歷史分析靠：時間、因果、制度、人物網絡，不只做圖像解讀。</p>",
+      {
+        "group": "bridge",
+        "chips": [
+          "檔案館",
+          "報刊"
+        ],
+        "id": "oah-14"
+      }
+    ],
+    [
+      "補歷史底",
+      "蹭研討會",
+      "做法",
+      "<p>歷史系研討會和講座盡量參加，認識做帝國史、思想史的老師和博士生，比多修一門課更有用。</p>",
+      {
+        "group": "bridge",
+        "chips": [
+          "研討會"
+        ],
+        "id": "oah-15"
+      }
+    ],
+    [
+      "補歷史底",
+      "找交叉導",
+      "做法",
+      "<p>找研究同時涉及視覺或物質文化、帝國史或思想史的導師，申請前用研究問題聯繫，不要只發簡歷。</p>",
+      {
+        "group": "bridge",
+        "chips": [
+          "導師交叉"
+        ],
+        "id": "oah-16"
+      }
+    ],
+    [
+      "補歷史底",
+      "歷史課分",
+      "做法",
+      "<p>歷史系招生說明提到：總分略低但歷史課分數高，會酌情考慮。本科剩下的歷史相關課要盡量拿高分。</p>",
+      {
+        "group": "bridge",
+        "chips": [
+          "歷史課高分"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.history.ox.ac.uk/applying-graduate-study"
+        },
+        "id": "oah-17"
+      }
+    ],
+    [
+      "補歷史底",
+      "閱讀清單",
+      "做法",
+      "<p>碩士前把帝國史、思想史的經典和近年研究讀一輪，研究計劃裡要能說清自己站在哪場學術對話裡。</p>",
+      {
+        "group": "bridge",
+        "chips": [
+          "學術對話"
+        ],
+        "id": "oah-18"
+      }
+    ],
+    [
+      "時間保底",
+      "港校保底",
+      "保底",
+      "<p>港大、港中文的藝術史或文化研究碩士可同年申請作保底，和牛津不衝突；之後同樣可以申歷史博士。</p>",
+      {
+        "group": "plan",
+        "chips": [
+          "同年同投"
+        ],
+        "primary": {
+          "label": "港碩申請",
+          "href": "/zh/services/hong-kong-taught-masters/"
+        },
+        "id": "oah-19"
+      }
+    ],
+    [
+      "時間保底",
+      "學費預算",
+      "預算",
+      "<p>牛津歷史博士海外學費 2026-27 為每年 £37,080，另計生活費；碩士學費按課程公布。獎學金多在一月截止前一併申請。</p>",
+      {
+        "group": "plan",
+        "chips": [
+          "£37,080／年"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
+        },
+        "id": "oah-20"
+      }
+    ],
+    [
+      "時間保底",
+      "時間安排",
+      "時間線",
+      "",
+      {
+        "group": "plan",
+        "wide": true,
+        "id": "oah-21",
+        "steps": [
+          {
+            "label": "大四上",
+            "key": "申請<em>牛津碩士</em>",
+            "text": "秋季準備寫作樣本與陳述，按各課程截止日遞交；港校同步遞。",
+            "tag": "雙線同投"
+          },
+          {
+            "label": "10月入學",
+            "key": "碩士<em>只有 9 個月</em>",
+            "text": "一入學就定論文方向，聯繫歷史系導師。",
+            "tag": "論文搭橋"
+          },
+          {
+            "label": "1月",
+            "key": "同年<em>遞交博士</em>",
+            "text": "牛津博士截止多在一月（以官網為準），研究計劃與寫作樣本要在第一學期完成。",
+            "tag": "或空一年再申"
+          },
+          {
+            "label": "6月",
+            "key": "交論文<em>拿成績</em>",
+            "text": "論文要拿 68% 以上，才符合歷史博士的成績門檻。",
+            "tag": "成績達標"
+          }
+        ]
+      }
+    ]
+  ]
+}
