@@ -1,0 +1,587 @@
+{
+ "slug": "french-tutoring",
+ "name": "法語輔導",
+ "sub": "DELF・DALF・TCF・TEF｜程度評估・文法・口說・寫作・模考",
+ "summary": "法語一對一輔導：先評估程度、定目標考試，再做文法梳理、口說陪練、寫作批改及模考。適合留學、交換、居留入籍及加拿大移民備考。先評估，後報價。",
+ "audience": "在法國交換或留學、覺得法語進步太慢的學生；要考 DELF、DALF、TCF、TEF 申請法國大學、居留、入籍或加拿大移民的人士；讀國際課程或英國中學法語科的中學生。",
+ "items": [
+  [
+   "程度評估",
+   "按四項能力定出目前級別及學習計劃。"
+  ],
+  [
+   "文法口說",
+   "逐級梳理文法，一對一主題口說陪練。"
+  ],
+  [
+   "寫作批改",
+   "按考試題型逐篇批改。"
+  ],
+  [
+   "考前模擬",
+   "計時模考及口試模擬，考後覆盤。"
+  ]
+ ],
+ "materials": "目前法語程度或過往成績、學習用途（升學、交換、居留、入籍、加拿大移民或校內考試）、目標考試及日期、所在時區及每週可上課時間。",
+ "english": "FRENCH TUTORING",
+ "line": "DELF / DALF / TCF / TEF",
+ "related": "/zh/services/ielts-coaching/",
+ "relatedName": "雅思課程",
+ "path": "/zh/services/french-tutoring/",
+ "titleZh": "法語輔導｜DELF、DALF、TCF、TEF 備考，文法口說寫作一對一｜海外督導 OTC",
+ "shareImageZh": "/assets/social/french-tutoring-share-20261205.png",
+ "socialImageVersion": "v=20261205-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-12-05",
+ "socialImageSource": "share-only",
+ "feeScope": "程度評估及學習建議免費。一對一課程按程度、目標考試及堂數報價，開始前以書面確認堂數、上課時間及費用，再付款上課。",
+ "thirdPartyCosts": "考試報名費由各考試中心收取，各地不同，以考試中心公佈為準；語言學校學費、住宿及簽證費用另計。",
+ "outcomes": "考試成績由考試機構評定，OTC 不保證分數或錄取結果；不代考、不提供押題保證。",
+ "intro": "法語進步慢，常見原因是文法沒有系統梳理、口說少開口、寫作沒人批改。要考試的話，還要先分清楚考哪一種：DELF、DALF 是終身有效的文憑；TCF、TEF 是兩年有效的測驗，入籍、居留及加拿大移民各有專用版本。本頁整理法語考試、法國升學及居留入籍的法語門檻，以及幾所大學附設語校；OTC 先評估程度，再按目標排一對一課程。",
+ "summaryZh": "法語一對一輔導：先評估程度、定目標考試，再做文法梳理、口說陪練、寫作批改及模考。適合留學、交換、居留入籍及加拿大移民備考。先評估，後報價。",
+ "cards": [
+  [
+   "課程項目",
+   "程度評估",
+   "起步",
+   "<p>先做聽、說、讀、寫四項程度評估，對照歐洲語言共同參考框架定出現在的級別，按目標考試或用途排出每週學習計劃。</p>",
+   {
+    "chips": [
+     "四項診斷",
+     "定級別",
+     "學習計劃"
+    ],
+    "group": "lesson",
+    "id": "topic-0",
+    "noteLabel": "適合",
+    "note": "不知道自己在哪個級別、學了一陣子卻感覺沒進步的人士"
+   }
+  ],
+  [
+   "課程項目",
+   "文法梳理",
+   "文法",
+   "<p>按級別把動詞變位、時態、代名詞、虛擬式等文法逐項掃過，配練習題及錯題整理，補齊語言課跳過或講太快的部分。</p>",
+   {
+    "chips": [
+     "逐級掃過",
+     "錯題整理",
+     "配練習"
+    ],
+    "group": "lesson"
+   }
+  ],
+  [
+   "課程項目",
+   "口說陪練",
+   "口說",
+   "<p>一對一按主題練口說：日常、學習、工作及考試口試題型，練完即時點評發音、用詞和句子結構，不背逐字稿。</p>",
+   {
+    "chips": [
+     "主題練習",
+     "即時點評",
+     "不背稿"
+    ],
+    "group": "lesson"
+   }
+  ],
+  [
+   "課程項目",
+   "寫作批改",
+   "寫作",
+   "<p>按考試或學校要求寫信、短文、議論文，逐篇批改文法、用詞及結構，並整理常犯錯誤清單。</p>",
+   {
+    "chips": [
+     "逐篇批改",
+     "錯誤清單",
+     "考試題型"
+    ],
+    "group": "lesson"
+   }
+  ],
+  [
+   "課程項目",
+   "考前模擬",
+   "模考",
+   "<p>按目標考試的題型和時間做模擬，口試由老師扮演考官，考後逐題覆盤，找出最拖分的一項。</p>",
+   {
+    "chips": [
+     "計時模考",
+     "口試模擬",
+     "逐題覆盤"
+    ],
+    "group": "lesson"
+   }
+  ],
+  [
+   "課程項目",
+   "校內法語",
+   "中學",
+   "<p>配合中學法語科：國際文憑法語、英國普通中學證書及高級程度證書法語等，按學校課程進度補習及備考。</p>",
+   {
+    "chips": [
+     "國際課程",
+     "英國中學",
+     "按進度"
+    ],
+    "group": "lesson",
+    "noteLabel": "適合",
+    "note": "在英國或國際學校讀法語科的中學生"
+   }
+  ],
+  [
+   "文憑考試",
+   "DELF成人",
+   "A1–B2",
+   "<p>法國教育部頒發的法語文憑，分 A1、A2、B1、B2 四個獨立級別，終身有效；B2 可用於申請法國大學及入籍。</p>",
+   {
+    "chips": [
+     "終身有效",
+     "四個級別",
+     "教育部"
+    ],
+    "group": "diploma",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://france-education-international.fr/diplome/delf-tout-public"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>DELF 成人版由法國教育部頒發，分 A1、A2、B1、B2 四個互相獨立的文憑，全球認可並終身有效。</p><p>官方指出 DELF B2 可用於取得法國國籍；DELF B2 及越來越多學校要求的 DALF C1 可用於進入法國及其他法語區大學。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://france-education-international.fr/diplome/delf-tout-public\" target=\"_blank\" rel=\"noopener\">France Éducation international：DELF tout public</a></li></ul>"
+   }
+  ],
+  [
+   "文憑考試",
+   "DALF高階",
+   "C1–C2",
+   "<p>法語高階文憑，分 C1、C2 兩個獨立文憑，終身有效；部分法國大學及專業課程要求 C1。</p>",
+   {
+    "chips": [
+     "終身有效",
+     "C1／C2",
+     "高階"
+    ],
+    "group": "diploma",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.france-education-international.fr/diplome/dalf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>DALF 由法國教育部頒發，分 C1、C2 兩個獨立文憑，對應歐洲語言共同參考框架高階級別。</p><p>文憑全球認可並終身有效，適合成人及年紀較大的青少年。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.france-education-international.fr/diplome/dalf\" target=\"_blank\" rel=\"noopener\">France Éducation international：DALF</a></li></ul>"
+   }
+  ],
+  [
+   "文憑考試",
+   "DELF青少",
+   "12–17 歲",
+   "<p>DELF 的青少年版本，題材按中學生生活設計，級別與成人版相同，適合在學中學生考取。</p>",
+   {
+    "chips": [
+     "中學生",
+     "A1–B2",
+     "題材貼近"
+    ],
+    "group": "diploma",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://france-education-international.fr/document/brochure-certifications-francais"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>DELF 青少年版及學校版供約 12 至 17 歲中學生報考，題目與主題按青少年設計。</p><p>考取的文憑與成人版同等效力。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://france-education-international.fr/document/brochure-certifications-francais\" target=\"_blank\" rel=\"noopener\">France Éducation international：法語證書簡介</a></li></ul>"
+   }
+  ],
+  [
+   "文憑考試",
+   "DELF兒童",
+   "小學",
+   "<p>DELF 的小學版本，由 A1.1 起步，用遊戲和圖像題型評估小朋友的法語基礎。</p>",
+   {
+    "chips": [
+     "小學生",
+     "A1.1 起",
+     "圖像題"
+    ],
+    "group": "diploma",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://france-education-international.fr/document/brochure-certifications-francais"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>DELF Prim 供小學年齡兒童報考，可驗證 A1.1、A1、A2 級別。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://france-education-international.fr/document/brochure-certifications-francais\" target=\"_blank\" rel=\"noopener\">France Éducation international：法語證書簡介</a></li></ul>"
+   }
+  ],
+  [
+   "文憑考試",
+   "DILF入門",
+   "A1.1",
+   "<p>給 16 歲以上、法語剛起步的新移民或初學者的入門文憑，驗證最基礎的日常溝通能力。</p>",
+   {
+    "chips": [
+     "16 歲以上",
+     "新到法國",
+     "入門"
+    ],
+    "group": "diploma",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://france-education-international.fr/es/hub/diplomes-tests?langue=fr"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>DILF 適合 16 歲以上、具最基本法語能力的非法語人士，包括初學者及剛到法國的新移民。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://france-education-international.fr/es/hub/diplomes-tests?langue=fr\" target=\"_blank\" rel=\"noopener\">France Éducation international：證書與測驗總覽</a></li></ul>"
+   }
+  ],
+  [
+   "文憑考試",
+   "DFP商務",
+   "職場",
+   "<p>巴黎大區工商會頒發的職業法語文憑，考商務、酒店、醫療等職場情境，適合在法語環境工作的人士。</p>",
+   {
+    "chips": [
+     "工商會",
+     "職場情境",
+     "工作用"
+    ],
+    "group": "diploma",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lefrancaisdesaffaires.fr/en/partner/certify/certifications/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Le français des affaires · CCI Paris Île-de-France</p><p>巴黎大區工商會轄下的「商務法語」部門設計並管理 TEF 測驗及 DFP 職業法語文憑。</p><p>其考試網絡遍及 120 個國家、超過 500 個認可考試中心。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.lefrancaisdesaffaires.fr/en/partner/certify/certifications/\" target=\"_blank\" rel=\"noopener\">Le français des affaires：證書介紹</a></li></ul>"
+   }
+  ],
+  [
+   "測驗考試",
+   "TCF通用",
+   "A1–C2",
+   "<p>一次考出 A1 至 C2 的級別分數，適合求職、個人評估或學校要求；成績兩年有效，不能用於入籍及居留申請。</p>",
+   {
+    "chips": [
+     "兩年有效",
+     "A1–C2",
+     "一次定級"
+    ],
+    "group": "test",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.france-education-international.fr/test/tcf-tout-public"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>TCF 屬測驗而非文憑，反映考生在考試當時的程度，成績兩年有效。</p><p>移民、居留及入籍申請要考專用的 TCF IRN。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.france-education-international.fr/test/tcf-tout-public\" target=\"_blank\" rel=\"noopener\">France Éducation international：TCF tout public</a></li></ul>"
+   }
+  ],
+  [
+   "測驗考試",
+   "TCF DAP",
+   "法國本科",
+   "<p>申請法國大學本科一年級（DAP 程序）專用的 TCF，含必考寫作；已有 DELF B2 或 DALF 可免考。</p>",
+   {
+    "chips": [
+     "本科一年級",
+     "必考寫作",
+     "B2 免考"
+    ],
+    "group": "test",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.france-education-international.fr/article/tcf-dap"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>DAP 程序下的 TCF 適合 16 歲以上、申請法國大學本科一年級或建築學院的外國學生。</p><p>持有 DELF B2、DALF C1 或 C2 者可獲豁免。法國境內 DAP 考試報名截止日為 12 月 15 日。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.france-education-international.fr/article/tcf-dap\" target=\"_blank\" rel=\"noopener\">France Éducation international：TCF DAP</a></li></ul>"
+   }
+  ],
+  [
+   "測驗考試",
+   "TCF IRN",
+   "居留入籍",
+   "<p>法國居留證及入籍專用的 TCF，2025 年 5 月 12 日起可評到 B2；全長約 1 小時 35 分。</p>",
+   {
+    "chips": [
+     "居留入籍",
+     "評到 B2",
+     "約 95 分鐘"
+    ],
+    "group": "test",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.france-education-international.fr/test/tcf-irn"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>TCF IRN 供 16 歲以上外國人申請法國國籍、長期居留證或多年居留證時證明法語程度。</p><p>自 2025 年 5 月 12 日起可評估至 B2；考試只評語言能力，不考法國歷史文化，全長 1 小時 35 分。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.france-education-international.fr/test/tcf-irn\" target=\"_blank\" rel=\"noopener\">France Éducation international：TCF IRN</a></li></ul>"
+   }
+  ],
+  [
+   "測驗考試",
+   "TCF加拿大",
+   "移民",
+   "<p>加拿大移民局接受的法語測驗，用於快速通道及入籍；全長約 2 小時 47 分，成績兩年有效。</p>",
+   {
+    "chips": [
+     "兩年有效",
+     "快速通道",
+     "入籍"
+    ],
+    "group": "test",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://france-education-international.fr/test/tcf-canada"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>TCF Canada 供申請加拿大永久居留或入籍者證明法語能力，全長 2 小時 47 分。</p><p>成績證明自發出結果之日起兩年有效，有效日期會印在證明上。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://france-education-international.fr/test/tcf-canada\" target=\"_blank\" rel=\"noopener\">France Éducation international：TCF Canada</a></li></ul>"
+   }
+  ],
+  [
+   "測驗考試",
+   "TEF加拿大",
+   "移民",
+   "<p>巴黎大區工商會主辦的加拿大移民法語測驗，與 TCF 加拿大同樣被快速通道接受，成績兩年有效。</p>",
+   {
+    "chips": [
+     "兩年有效",
+     "工商會",
+     "快速通道"
+    ],
+    "group": "test",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://lefrancaisdesaffaires.fr/en/tests-diplomas/test-for-evaluating-french-tef/tef-canada"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Le français des affaires · CCI Paris Île-de-France</p><p>TEF 由巴黎大區工商會於 1998 年推出，成績兩年有效。</p><p>TEF Canada 由該部門主辦，報名資料會按加拿大移民法規處理。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://lefrancaisdesaffaires.fr/en/tests-diplomas/test-for-evaluating-french-tef/tef-canada\" target=\"_blank\" rel=\"noopener\">Le français des affaires：TEF Canada</a></li></ul>"
+   }
+  ],
+  [
+   "測驗考試",
+   "TCF魁北克",
+   "魁北克",
+   "<p>申請長期定居魁北克專用的 TCF 版本；聯邦快速通道要考 TCF 加拿大，兩者不要報錯。</p>",
+   {
+    "chips": [
+     "魁北克",
+     "定居",
+     "別報錯"
+    ],
+    "group": "test",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.france-education-international.fr/en/node/129?langue=el"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · France Éducation international</p><p>官方列明：申請魁北克永久定居考 TCF pour le Québec；申請加拿大永久居留或入籍考 TCF pour le Canada。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.france-education-international.fr/en/node/129?langue=el\" target=\"_blank\" rel=\"noopener\">France Éducation international：證書用途</a></li></ul>"
+   }
+  ],
+  [
+   "用途門檻",
+   "法國本科",
+   "B2",
+   "<p>非歐盟學生申請法國大學本科一年級要走 DAP 程序，法語建議達 B2，須交 TCF DAP 成績，或以 DELF B2、DALF 豁免。</p>",
+   {
+    "chips": [
+     "DAP 程序",
+     "建議 B2",
+     "TCF DAP"
+    ],
+    "group": "use",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ressources.campusfrance.org/esr/diplomes/fr/fle_fr.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Campus France</p><p>非歐盟學生首次入讀大學本科一年級或建築學院，須走「預先入學申請」（DAP）程序。</p><p>須以 TCF DAP 證明法語程度；獲豁免者可交 TEF（寫作 14/20 以上）或 DELF B2 以上文憑。TCF 成績兩年有效，重考須相隔至少 30 天。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://ressources.campusfrance.org/esr/diplomes/fr/fle_fr.pdf\" target=\"_blank\" rel=\"noopener\">Campus France：法語學習與證書</a></li></ul>"
+   }
+  ],
+  [
+   "用途門檻",
+   "法國碩士",
+   "按課程",
+   "<p>本科二、三年級及碩士不走 DAP，法語要求由各校各課程自訂；英語授課課程可能不要求法語。</p>",
+   {
+    "chips": [
+     "各校自訂",
+     "英授例外",
+     "先查課程"
+    ],
+    "group": "use",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://usa.campusfrance.org/node/2470"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Campus France USA</p><p>DAP 程序適用於本科一年級、醫科一年級及建築課程；本科二、三年級及碩士課程走 HDAP（非 DAP）程序。</p><p>語言要求以各校招生說明為準。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://usa.campusfrance.org/node/2470\" target=\"_blank\" rel=\"noopener\">Campus France：申請法國院校</a></li></ul>"
+   }
+  ],
+  [
+   "用途門檻",
+   "多年居留",
+   "A2",
+   "<p>2026 年 1 月 1 日起，非歐盟人士首次申請多年居留證，須證明法語達 A2，並通過公民考試；續證不受此限。</p>",
+   {
+    "chips": [
+     "2026 新規",
+     "A2",
+     "公民考試"
+    ],
+    "group": "use",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34501?lang=fr"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Service-Public.fr（2026-02-10 核對）</p><p>自 2026 年 1 月 1 日起，非歐盟外國人首次申請多年居留證須證明法語達 A2，首次申請居民卡須達 B1。</p><p>並非所有居留證類別都受此要求；首次申請亦須通過公民考試。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F34501?lang=fr\" target=\"_blank\" rel=\"noopener\">Service-Public.fr：居留證法語要求</a></li></ul>"
+   }
+  ],
+  [
+   "用途門檻",
+   "十年居留",
+   "B1",
+   "<p>首次申請十年居民卡（含長期居民類別）須證明法語達 B1，2026 年起由 A2 提高；同樣要通過公民考試。</p>",
+   {
+    "chips": [
+     "2026 新規",
+     "B1",
+     "十年卡"
+    ],
+    "group": "use",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34501?lang=fr"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Service-Public.fr（2026-02-10 核對）</p><p>首次申請居民卡須證明法語達 B1。</p><p>部分居民卡類別不受此要求，以官方清單為準。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F34501?lang=fr\" target=\"_blank\" rel=\"noopener\">Service-Public.fr：居留證法語要求</a></li></ul>"
+   }
+  ],
+  [
+   "用途門檻",
+   "法國入籍",
+   "B2",
+   "<p>2026 年 1 月 1 日起申請入籍，口語及書面法語都要達 B2；TCF 成績須兩年內，DELF B2 或 DALF 則長期有效。</p>",
+   {
+    "chips": [
+     "2026 新規",
+     "B2",
+     "口筆皆要"
+    ],
+    "group": "use",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926?lang=fr"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Service-Public.fr（2026-01-01 核對）</p><p>以政府決定方式申請法國國籍，須證明口語及書面法語至少達 B2。</p><p>可接受證明包括達 B2 的文憑，或兩年內由 France Éducation international 發出的 TCF 成績證明。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F11926?lang=fr\" target=\"_blank\" rel=\"noopener\">Service-Public.fr：入籍法語要求</a></li></ul>"
+   }
+  ],
+  [
+   "用途門檻",
+   "加國移民",
+   "兩年有效",
+   "<p>加拿大快速通道接受 TCF 加拿大及 TEF 加拿大；建立檔案及遞交永居申請時，成績都必須在兩年內。</p>",
+   {
+    "chips": [
+     "TCF／TEF",
+     "兩年內",
+     "快速通道"
+    ],
+    "group": "use",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 加拿大移民局（IRCC）</p><p>快速通道接受的法語考試為 TEF Canada 及 TCF Canada。</p><p>建立快速通道檔案及遞交永久居留申請時，成績都不能超過兩年。各項目最低分數以官方頁面為準。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.canada.ca/fr/immigration-refugies-citoyennete/services/immigrer-canada/entree-express/documents/exigences-linguistiques.html\" target=\"_blank\" rel=\"noopener\">加拿大政府：語言考試成績</a></li></ul>"
+   }
+  ],
+  [
+   "法國語校",
+   "波爾多",
+   "新亞奎丹",
+   "<p>波爾多蒙田大學附設的外語法文系，提供日間課、夜間課及暑期班，按程度分班，也是 DELF、DALF 考試中心。</p>",
+   {
+    "chips": [
+     "大學附設",
+     "夜間課",
+     "考試中心"
+    ],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.u-bordeaux-montaigne.fr/en/study/french-courses-for-foreigners.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Université Bordeaux Montaigne</p><p>外國人法語系（DEFLE）是波爾多蒙田大學專門教授非法語學生的部門，位於佩薩克校區。</p><p>提供日間課、夜間課及暑期班；夜間課主要對象為交換生、語言助教及在職人士。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.u-bordeaux-montaigne.fr/en/study/french-courses-for-foreigners.html\" target=\"_blank\" rel=\"noopener\">波爾多蒙田大學：外國人法語課程</a></li></ul>"
+   }
+  ],
+  [
+   "法國語校",
+   "圖爾學院",
+   "中央盧瓦爾",
+   "<p>1912 年創立、由圖爾大學學術監督的私立語言學院，位於圖爾市中心，是 DELF、DALF 認可考試中心。</p>",
+   {
+    "chips": [
+     "1912 年",
+     "市中心",
+     "考試中心"
+    ],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ressources.campusfrance.org/pratique/etablissements/en/lang_touraine_en.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Campus France</p><p>圖爾學院為私立高等教育機構，接受圖爾大學學術監督，是 Campus France 論壇成員。</p><p>學院提供住宿預訂、輔導及升學諮詢等服務；距巴黎高鐵約一小時。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://ressources.campusfrance.org/pratique/etablissements/en/lang_touraine_en.pdf\" target=\"_blank\" rel=\"noopener\">Campus France：圖爾學院簡介</a></li></ul>"
+   }
+  ],
+  [
+   "法國語校",
+   "維希語校",
+   "奧弗涅",
+   "<p>1964 年由維希市及克萊蒙費朗大學創立，2012 年加入法語聯盟網絡，全年開課，一週起報。</p>",
+   {
+    "chips": [
+     "全年開課",
+     "一週起",
+     "法語聯盟"
+    ],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cavilam.com/wp-content/uploads/2022/10/4-PAGES-FR-30-09.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CAVILAM - Alliance Française</p><p>CAVILAM 於 1964 年由維希市及克萊蒙費朗各大學創立，2012 年加入法語聯盟國際網絡。</p><p>提供一週起的沉浸式法語課、升學預備、私人課，以及 DELF、DALF、TCF 備考及考試。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cavilam.com/wp-content/uploads/2022/10/4-PAGES-FR-30-09.pdf\" target=\"_blank\" rel=\"noopener\">CAVILAM：學校簡介</a></li></ul>"
+   }
+  ],
+  [
+   "法國語校",
+   "貝桑松",
+   "勃艮第",
+   "<p>大學附設的應用語言學中心，1958 年創立，持法國語言教學質量標籤最高 15 星，可考 DELF、DALF、TCF。</p>",
+   {
+    "chips": [
+     "大學附設",
+     "15 星標籤",
+     "1958 年"
+    ],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cla.univ-fcomte.fr/wp-content/uploads/2026/08/Livret-DUEF_2026-2027_leger.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CLA Besançon</p><p>應用語言學中心（CLA）獲法國政府法語教學質量標籤最高 15 星，為大學法語中心聯盟成員。</p><p>強化課程可接續考 DELF、DALF 或 TCF；費用及日期每年公佈。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://cla.univ-fcomte.fr/wp-content/uploads/2026/08/Livret-DUEF_2026-2027_leger.pdf\" target=\"_blank\" rel=\"noopener\">CLA：2026–2027 課程手冊</a></li></ul>"
+   }
+  ],
+  [
+   "法國語校",
+   "語校目錄",
+   "全法國",
+   "<p>法國官方「在法國學法語」目錄，列出持語言教學質量標籤的語校，可按城市、課程類型篩選。</p>",
+   {
+    "chips": [
+     "官方目錄",
+     "質量標籤",
+     "按城市"
+    ],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.fle.fr/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · fle.fr</p><p>fle.fr 收錄持法語教學質量標籤（Label Qualité FLE）的語校，每校列出地址、課程類型及官網。</p><p class=\"cd-source\">核對：2026-12-05。以上為官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.fle.fr/\" target=\"_blank\" rel=\"noopener\">fle.fr：在法國學法語</a></li></ul>"
+   }
+  ],
+  [
+   "法國語校",
+   "校內語課",
+   "交換生",
+   "<p>交換生可先問本校國際處或語言中心有沒有免費或減費的學分法語課，再決定要不要另報語校。</p>",
+   {
+    "chips": [
+     "先問本校",
+     "學分課",
+     "省學費"
+    ],
+    "group": "school",
+    "noteLabel": "做法",
+    "note": "報名前先問清楚能否試聽、一班人數及分班方式"
+   }
+  ]
+ ]
+}
