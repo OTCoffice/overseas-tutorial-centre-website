@@ -1,15 +1,14 @@
 const { renderCardDirectory } = require('./card-directory.cjs');
 const a = require('./a-level-photography-uk-degrees.json');
-const W = '/zh/services/a-level-photography-uk-degrees/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
-    const tabs = ['牛劍帝國', '倫敦名校', '其他名校', '選科組合', '申請要點'].map(t => ({ id: t, label: t }));
+    const tabs = a.dir.tabs.map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '選科目錄', subtitle: '11 所英國名校的藝術、建築、傳媒、影視與藝術史專業；按頁籤篩選，或搜尋校名、專業。',
-    searchPlaceholder: '搜尋 建築、愛丁堡、ABB', groupTitle: '專業與要點',
-    tabs, tipLabel: '先說清楚', tip: '選科示例是規劃建議，不是大學規定；2029 年入學要求未公佈，以各校官網為準。',
+    title: a.dir.title, subtitle: a.dir.subtitle,
+    searchPlaceholder: a.dir.search, groupTitle: a.dir.group || '專業與要點', groups: a.groups,
+    tabs, tipLabel: '先說清楚', tip: a.dir.tip,
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
