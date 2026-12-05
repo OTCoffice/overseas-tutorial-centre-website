@@ -2901,5 +2901,55 @@
    "note": "策展為主",
    "href": "#sec-au"
   }
+ ],
+ "/zh/services": [
+  {
+   "value": "留學・規劃",
+   "count": "64 項",
+   "note": "選國選校、申請與轉學",
+   "href": "#study"
+  },
+  {
+   "value": "簽證・居留",
+   "count": "44 項",
+   "note": "簽證、移民、遊學打工",
+   "href": "#visa"
+  },
+  {
+   "value": "課程・教學",
+   "count": "15 項",
+   "note": "學科輔導、職業資格",
+   "href": "#learning"
+  },
+  {
+   "value": "生活・監護",
+   "count": "11 項",
+   "note": "住宿監護、親子旅行",
+   "href": "#living"
+  },
+  {
+   "value": "求職・實習",
+   "count": "14 項",
+   "note": "履歷面試、海外求職",
+   "href": "#careers"
+  },
+  {
+   "value": "翻譯・出版",
+   "count": "7 項",
+   "note": "翻譯文件、出版研究",
+   "href": "#professional"
+  },
+  {
+   "value": "商務・支援",
+   "count": "5 項",
+   "note": "跨境採購、AI 應用",
+   "href": "#business"
+  },
+  {
+   "value": "機構・合作",
+   "count": "7 項",
+   "note": "院校活動、機構培訓",
+   "href": "#partners"
+  }
  ]
 }
