@@ -97,6 +97,11 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -137,7 +142,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-head"><h2>法國留學</h2><p>法國本科、碩士與語言課程申請，涵蓋選校、文書、Alternance 學徒制、求職、抵法生活與費用說明。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="study">選校</button><button type="button" class="cd-tab" data-tab="apply">申請</button><button type="button" class="cd-tab" data-tab="alternance">學徒</button><button type="button" class="cd-tab" data-tab="aps">APS轉身分</button><button type="button" class="cd-tab" data-tab="career">就業</button><button type="button" class="cd-tab" data-tab="life">生活</button><button type="button" class="cd-tab" data-tab="fees">費用</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
 <div class="cd-tip"><b>先看方向：</b>按目前學歷與語言選課，再確認申請、企業合約及居留條件。下方保留可搜尋的學徒制碩士課程快照。</div>
-<div class="cd-grouphead">全部要點<span><span class="cd-count">30</span> 項</span></div>
+<div class="cd-grouphead"><span><span class="cd-count">31</span> 項</span></div>
 <div class="cd-grid"><article class="cd-card" data-tab="study" id="programmes">
 <div class="cd-top"><span class="cd-region"></span></div>
 <h3>選校課程</h3>
@@ -146,6 +151,15 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 <div class="cd-btns"><a class="cd-p" href="/zh/services/france-business-schools/">法國高商</a><a class="cd-s" href="/zh/language-school-alliance/france/">法語課程</a></div>
+</article>
+<article class="cd-card" data-tab="study" id="perfume-schools">
+<div class="cd-top"><span class="cd-region"></span></div>
+<h3>香水院校</h3>
+
+<div class="cd-desc"><p>想讀香水、香妝或奢侈品營銷：格拉斯、尼斯、巴黎、凡爾賽 26 個課程，從公立大學到 ISIPCA、調香學院、商學院，每項附學費、地點和入學要求。</p></div>
+
+
+<div class="cd-btns"><a class="cd-p" href="/zh/services/france-perfume-schools/">香水院校</a></div>
 </article>
 <article class="cd-card" data-tab="study" id="route">
 <div class="cd-top"><span class="cd-region"></span></div>
@@ -190,7 +204,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>Alternance 結合課堂與企業工作。學校錄取、企業聘用及合約生效須分別確認；拿到錄取不等於已有雇主。</p><p>先問清 apprentissage 或 professionnalisation 合約、課堂與到崗節奏、找雇主期限，以及未找到雇主時能否延期或轉自費。申請支援可涵蓋履歷、求職信與面試準備，不保證配到企業。</p></div>
 
 
-<div class="cd-btns"><a class="cd-p" href="/zh/services/france-apprenticeship/">查看 →</a><a class="cd-s" href="#alternance-catalogue">查看 →</a></div>
+<div class="cd-btns"><a class="cd-p" href="/zh/services/france-apprenticeship/">學徒課程與工資</a><a class="cd-s" href="#alternance-catalogue">碩士完整目錄</a></div>
 </article>
 <article class="cd-card" data-tab="alternance">
 <div class="cd-top"><span class="cd-region"></span></div>
@@ -294,7 +308,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <article class="cd-card" data-tab="aps">
 <div class="cd-top"><span class="cd-region">法國</span></div>
 <h3>薪資門檻</h3>
-<div class="cd-chips"><span>€2,800.53</span></div>
+<div class="cd-chips"><span>€2,800.53</span><span>免市場測試</span></div>
 <div class="cd-desc"><p>職位與碩士專業相關，且月薪毛額至少 €2,800.53（1.5 倍 SMIC），可免「勞動市場測試」，即不用證明找不到替代人選。</p></div>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · Service-Public F2229</p><h4>條件</h4><p>已簽勞動合約或聘用承諾；雇主取得工作許可；職位在短缺職業清單上，或與學業相關且月薪毛額至少 €2,800.53，便不受勞動市場測試。</p><h4>SMIC</h4><p>2026 年 6 月 1 日起 SMIC 為每月毛額 €1,867.02，1.5 倍即 €2,800.53；SMIC 調整時門檻跟著變。</p><p class="cd-source">核對：2026-11-29。以下為法國官方或專業公開資料的中文摘要，非官方譯文；個案以省政府及當期官方要求為準。</p><ul><li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2229" target="_blank" rel="noopener">學生轉工作居留</a></li></ul></template>
 
@@ -303,7 +317,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <article class="cd-card" data-tab="aps">
 <div class="cd-top"><span class="cd-region">實操</span></div>
 <h3>差一點點</h3>
-<div class="cd-chips"><span>談固定薪</span></div>
+<div class="cd-chips"><span>談固定薪</span><span>遞件前再核</span></div>
 <div class="cd-desc"><p>合約月薪只差幾歐元，最省事是請公司把固定毛薪調到門檻以上；遞件前再核對最新 SMIC，避免調整後又不夠。</p></div>
 
 <div class="cd-note"><b>注意：</b>門檻按月毛額計，跟 SMIC 調整</div>
@@ -339,7 +353,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <article class="cd-card" data-tab="aps">
 <div class="cd-top"><span class="cd-region">法國</span></div>
 <h3>人才居留</h3>
-<div class="cd-chips"><span>多年居留</span></div>
+<div class="cd-chips"><span>€39,582／年</span><span>多年居留</span></div>
 <div class="cd-desc"><p>「talent－salarié qualifié」多年居留：在法取得碩士或同等文憑，合約超過 3 個月，年毛薪至少 €39,582。</p></div>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · Service-Public F16922</p><h4>條件</h4><p>在法國取得至少等同碩士的文憑（或 CGE 認可文憑）；勞動合約超過 3 個月；年度毛薪不低於 €39,582。</p><h4>特點</h4><p>多年期居留，條件與一般 salarié 不同。</p><p class="cd-source">核對：2026-11-29。以下為法國官方或專業公開資料的中文摘要，非官方譯文；個案以省政府及當期官方要求為準。</p><ul><li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16922" target="_blank" rel="noopener">Talent 居留</a></li></ul></template>
 
@@ -348,7 +362,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <article class="cd-card" data-tab="aps">
 <div class="cd-top"><span class="cd-region">法國</span></div>
 <h3>歐盟藍卡</h3>
-
+<div class="cd-chips"><span>€59,373／年</span></div>
 <div class="cd-desc"><p>「talent－carte bleue européenne」：2026 年年毛薪門檻 €59,373，合約至少 6 個月；門檻每年調整。</p></div>
 
 <div class="cd-note"><b>注意：</b>整理自專業公開資料，以官方公佈為準</div>
@@ -357,7 +371,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <article class="cd-card" data-tab="aps">
 <div class="cd-top"><span class="cd-region">法國</span></div>
 <h3>遞件時間</h3>
-<div class="cd-chips"><span>保存收據</span></div>
+<div class="cd-chips"><span>到期前2月</span><span>保存收據</span></div>
 <div class="cd-desc"><p>學生居留轉工作居留，須在學生居留到期前 2 個月內提出；RECE／APS 期內轉換，也要在到期前遞交並保存收據。</p></div>
 
 
@@ -410,7 +424,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 <div class="cd-foot">資料核對：2026 年 11 月 29 日。課程目錄另標快照日期；招生、薪酬及居留依當期官方資料與個別書面決定。</div>
-</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script><section class="band compact-band fr-nat" id="naturalisation"><h2>碩士入籍</h2>
+</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script><section class="band compact-band fr-nat" id="naturalisation"><h2>碩士入籍</h2>
 <style id="fr-nat-css">
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-lead{font-size:13px!important;color:#5b6472;margin:0 0 12px}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0 0 12px;padding:0;list-style:none}
