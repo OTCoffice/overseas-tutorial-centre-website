@@ -559,6 +559,27 @@
         "tab": "oc",
         "region": "澳洲",
         "badge": "僱主擔保",
+        "title": "澳洲幼教",
+        "chips": [
+          "幼教老師",
+          "托育員",
+          "482／186"
+        ],
+        "desc": "幼教老師及托育員 ACECQA 評估、482／186 擔保、189／190 打分、維州提名與入行獎勵。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-early-childhood/"
+        },
+        "group": "oceania"
+      },
+      {
+        "tab": "oc",
+        "region": "澳洲",
+        "badge": "僱主擔保",
         "title": "DAMA清潔",
         "chips": [
           "811211",

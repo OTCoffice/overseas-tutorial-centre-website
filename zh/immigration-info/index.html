@@ -30,9 +30,10 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 </style><style id="hero-facts-css">
 html:root body:is(body,#otc-compact-layout) #hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-content:stretch}
 html:root body:is(body,#otc-compact-layout) #hero-facts>a{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:6px!important;padding:14px 16px!important;min-height:0!important;text-decoration:none!important;color:#f9f6ee!important;transition:background .2s}
-html:root body:is(body,#otc-compact-layout) #hero-facts:has(>a:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:has(>a:nth-child(5)) .hf-more{display:none!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:has(>a:nth-child(5))>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact) .hf-more{display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
 html:root body:is(body,#otc-compact-layout) #hero-facts>a::before{content:none!important;display:none!important}
 html:root body:is(body,#otc-compact-layout) #hero-facts .hf-label{font-size:11px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:.08em;color:rgba(249,246,238,.78)!important}
 html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-family:inherit;font-size:12px!important;line-height:1.4!important;font-weight:700!important;color:#fff!important}
@@ -61,7 +62,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a::before{
 html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+2)::before{background:#5b9a88!important}
 html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
 html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
-@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:has(>a:nth-child(5)){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:has(>a:nth-child(5))>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:has(>a:nth-child(5))>a::before{top:10px!important}}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
 </style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
 </head>
 <body>
@@ -90,7 +91,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
     
 
 
-    <style>.otc-directory{max-width:1180px;margin:24px auto;padding:18px;background:#faf9f5;border:1px solid #dddcd5;border-radius:9px;color:#292b27;font-family:system-ui,sans-serif}.otc-directory h1{font-size:24px;margin:0 0 5px}.otc-directory p{font-size:13px;line-height:1.6}.otc-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-block:1px solid #e2e0d8;padding:12px 0;margin:14px 0}.otc-filter button,.otc-filter input{border:1px solid #d7d6cf;border-radius:20px;padding:7px 12px;background:#fff;color:#333;font:inherit;font-size:12px}.otc-filter button[aria-pressed=true]{background:#30332e;color:white}.otc-filter input{margin-left:auto;min-width:0;max-width:100%}.otc-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.otc-entry{border:1px solid #d9d8d0;background:#f4f3ee;border-radius:7px;padding:13px;display:flex;flex-direction:column;gap:8px}.otc-entry[hidden]{display:none}.otc-entry h2{font-size:16px;margin:0}.otc-entry p{margin:0}.otc-country{display:flex;justify-content:space-between;font-size:12px;color:#666}.otc-status{background:#737f70;color:white;border-radius:3px;padding:2px 6px}.otc-tags{display:flex;flex-wrap:wrap;gap:4px}.otc-tags span{background:white;padding:3px 5px;font-size:11px}.otc-note{background:white;padding:7px;border-radius:3px;font-size:12px}.otc-actions{display:flex;gap:6px;margin-top:auto}.otc-actions a{font-size:12px;text-align:center;padding:9px 6px;border-radius:4px;text-decoration:none;border:1px solid #d5d4cd;color:#333;background:white}.otc-actions a:first-child{flex:1;background:#30332e;color:white}.otc-actions a:last-child{background:#555;color:white}@media(max-width:850px){.otc-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.otc-directory{margin:12px;padding:12px}.otc-cards{grid-template-columns:1fr}.otc-filter input{width:100%;margin:0}}</style><section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外督導</div><h1>移民資訊</h1><h2>留學後工作與居留</h2><p class="hero-sub">按國別整理留學後工作、職業移民路線與官方政策入口；OTC 協助核對資格及準備英文求職材料。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/" title="返回上級：中文首頁">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel" id="hero-facts" aria-label="重點數字"><a href="#sec-north-america"><strong class="hf-value">北美<span class="hf-count">（10 項）</span></strong><span class="hf-note">OPT、H-1B、綠卡與 PGWP</span><span class="hf-more">查看 →</span></a><a href="#sec-europe-all"><strong class="hf-value">歐洲全區<span class="hf-count">（1 項）</span></strong><span class="hf-note">36 國路線總覽</span><span class="hf-more">查看 →</span></a><a href="#sec-west-europe"><strong class="hf-value">西歐<span class="hf-count">（7 項）</span></strong><span class="hf-note">英國學簽、工簽、愛爾蘭護工</span><span class="hf-more">查看 →</span></a><a href="#sec-central-europe"><strong class="hf-value">中歐<span class="hf-count">（4 項）</span></strong><span class="hf-note">紅白紅卡、德國自僱與雙元</span><span class="hf-more">查看 →</span></a><a href="#sec-oceania"><strong class="hf-value">大洋洲<span class="hf-count">（10 項）</span></strong><span class="hf-note">州擔保、僱主擔保、打工度假</span><span class="hf-more">查看 →</span></a><a href="#sec-east-asia"><strong class="hf-value">東亞<span class="hf-count">（3 項）</span></strong><span class="hf-note">日本高才、轉技人國、介護</span><span class="hf-more">查看 →</span></a><a href="#sec-southeast-asia"><strong class="hf-value">東南亞<span class="hf-count">（1 項）</span></strong><span class="hf-note">新加坡 EP、S Pass</span><span class="hf-more">查看 →</span></a><a href="#sec-caribbean"><strong class="hf-value">加勒比<span class="hf-count">（1 項）</span></strong><span class="hf-note">投資入籍第二護照</span><span class="hf-more">查看 →</span></a><a href="#sec-global"><strong class="hf-value">全球<span class="hf-count">（6 項）</span></strong><span class="hf-note">潤學資料庫與自助工具</span><span class="hf-more">查看 →</span></a></aside></div></div></section><style>
+    <style>.otc-directory{max-width:1180px;margin:24px auto;padding:18px;background:#faf9f5;border:1px solid #dddcd5;border-radius:9px;color:#292b27;font-family:system-ui,sans-serif}.otc-directory h1{font-size:24px;margin:0 0 5px}.otc-directory p{font-size:13px;line-height:1.6}.otc-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;border-block:1px solid #e2e0d8;padding:12px 0;margin:14px 0}.otc-filter button,.otc-filter input{border:1px solid #d7d6cf;border-radius:20px;padding:7px 12px;background:#fff;color:#333;font:inherit;font-size:12px}.otc-filter button[aria-pressed=true]{background:#30332e;color:white}.otc-filter input{margin-left:auto;min-width:0;max-width:100%}.otc-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.otc-entry{border:1px solid #d9d8d0;background:#f4f3ee;border-radius:7px;padding:13px;display:flex;flex-direction:column;gap:8px}.otc-entry[hidden]{display:none}.otc-entry h2{font-size:16px;margin:0}.otc-entry p{margin:0}.otc-country{display:flex;justify-content:space-between;font-size:12px;color:#666}.otc-status{background:#737f70;color:white;border-radius:3px;padding:2px 6px}.otc-tags{display:flex;flex-wrap:wrap;gap:4px}.otc-tags span{background:white;padding:3px 5px;font-size:11px}.otc-note{background:white;padding:7px;border-radius:3px;font-size:12px}.otc-actions{display:flex;gap:6px;margin-top:auto}.otc-actions a{font-size:12px;text-align:center;padding:9px 6px;border-radius:4px;text-decoration:none;border:1px solid #d5d4cd;color:#333;background:white}.otc-actions a:first-child{flex:1;background:#30332e;color:white}.otc-actions a:last-child{background:#555;color:white}@media(max-width:850px){.otc-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.otc-directory{margin:12px;padding:12px}.otc-cards{grid-template-columns:1fr}.otc-filter input{width:100%;margin:0}}</style><section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外督導</div><h1>移民資訊</h1><h2>留學後工作與居留</h2><p class="hero-sub">按國別整理留學後工作、職業移民路線與官方政策入口；OTC 協助核對資格及準備英文求職材料。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/" title="返回上級：中文首頁">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"><a href="#sec-north-america"><strong class="hf-value">北美<span class="hf-count">（10 項）</span></strong><span class="hf-note">OPT、H-1B、綠卡與 PGWP</span><span class="hf-more">查看 →</span></a><a href="#sec-europe-all"><strong class="hf-value">歐洲全區<span class="hf-count">（1 項）</span></strong><span class="hf-note">36 國路線總覽</span><span class="hf-more">查看 →</span></a><a href="#sec-west-europe"><strong class="hf-value">西歐<span class="hf-count">（7 項）</span></strong><span class="hf-note">英國學簽、工簽、愛爾蘭護工</span><span class="hf-more">查看 →</span></a><a href="#sec-central-europe"><strong class="hf-value">中歐<span class="hf-count">（4 項）</span></strong><span class="hf-note">紅白紅卡、德國自僱與雙元</span><span class="hf-more">查看 →</span></a><a href="#sec-oceania"><strong class="hf-value">大洋洲<span class="hf-count">（11 項）</span></strong><span class="hf-note">州擔保、僱主擔保、打工度假</span><span class="hf-more">查看 →</span></a><a href="#sec-east-asia"><strong class="hf-value">東亞<span class="hf-count">（3 項）</span></strong><span class="hf-note">日本高才、轉技人國、介護</span><span class="hf-more">查看 →</span></a><a href="#sec-southeast-asia"><strong class="hf-value">東南亞<span class="hf-count">（1 項）</span></strong><span class="hf-note">新加坡 EP、S Pass</span><span class="hf-more">查看 →</span></a><a href="#sec-caribbean"><strong class="hf-value">加勒比<span class="hf-count">（1 項）</span></strong><span class="hf-note">投資入籍第二護照</span><span class="hf-more">查看 →</span></a><a href="#sec-global"><strong class="hf-value">全球<span class="hf-count">（6 項）</span></strong><span class="hf-note">潤學資料庫與自助工具</span><span class="hf-more">查看 →</span></a></aside></div></div></section><style>
 .cd{max-width:1120px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:#1b263d}
 .cd .cd-head h2{font-size:20px;margin:18px 0 4px;padding-left:10px;border-left:4px solid #74333a}
 .cd .cd-head p{margin:0 0 14px;color:#6b6b6b;font-size:13px}
@@ -131,10 +132,10 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
 </style><main class="cd" id="directory">
-<div class="cd-head"><h2>路線目錄</h2><p>各國工作、居留與移民路線；每張卡連到官方說明及 OTC 專頁，專頁內有完整條件、費用與核對日期。</p></div>
+<div class="cd-head"><h2>移民資訊</h2><p>各國工作、居留與移民路線；每張卡連到官方說明及 OTC 專頁，專頁內有完整條件、費用與核對日期。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="na">北美</button><button type="button" class="cd-tab" data-tab="eu">歐洲</button><button type="button" class="cd-tab" data-tab="oc">大洋洲</button><button type="button" class="cd-tab" data-tab="asia">亞洲</button><button type="button" class="cd-tab" data-tab="other">其他</button><input class="cd-search" type="search" placeholder="國家、簽證、職業" aria-label="搜尋"></div>
 <div class="cd-tip"><b>先看這裡：</b>簽證及移民規則經常調整，卡上數字取自 OTC 專頁所列官方資料，申請前請以官方最新公布為準。OTC 提供教育規劃、求職支援及文件行政整理；具體移民法律意見須由合資格專業人士提供，不保證工作或簽證結果。</div>
-<div class="cd-grouphead">全部路線<span><span class="cd-count">43</span> 項</span></div>
+<div class="cd-grouphead">全部要點<span><span class="cd-count">44</span> 項</span></div>
 <div class="cd-grid"><div class="cd-sec" data-sec="north-america" role="heading" aria-level="3" id="sec-north-america"><strong>北美</strong><span>美國・加拿大：畢業工作、綠卡與技術移民</span><em>10 項</em></div>
 <article class="cd-card" data-tab="na" data-sec="north-america" id="us-opt">
 <div class="cd-top"><span class="cd-region">美國</span><span class="cd-badge">畢業工作</span></div>
@@ -260,14 +261,14 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 <h3>全球人才</h3>
 <div class="cd-chips"><span>Global Talent</span><span>學術研究</span><span>背書</span></div>
 <div class="cd-desc">學術研究路線經 British Academy 等機構背書；整理學術 CV、推薦信與研究成果。</div>
-<template class="cd-more"><p>英國 Global Talent 學術研究路線：British Academy 同行評審、博士資格、未發表成果、會議經歷、學術CV、推薦信、研究計劃、流程及費用。</p><p><small>來源：OTC 專頁《全球人才》整理；官方原文見「官方說明」。專頁列有核對日期，申請前以官方最新公布為準。</small></p></template>
+<template class="cd-more"><p>英國 Global Talent 學術研究路線：British Academy 同行評審、博士資格、未發表成果、會議經歷、學術CV、推薦信、研究計劃、流程及費用。</p><p><small>來源：OTC 專頁《海外督導｜英國 Global Talent》整理；官方原文見「官方說明」。專頁列有核對日期，申請前以官方最新公布為準。</small></p></template>
 
 <div class="cd-btns"><a class="cd-p" href="https://www.gov.uk/global-talent-researcher-academic/academic-or-researcher" rel="noopener" target="_blank">官方說明</a><a class="cd-s" href="/zh/services/uk-global-talent-support/">查看專頁</a></div>
 </article>
 <article class="cd-card" data-tab="eu" data-sec="west-europe">
 <div class="cd-top"><span class="cd-region">英國</span><span class="cd-badge">求職簽證</span></div>
 <h3>求職簽證</h3>
-<div class="cd-chips"><span>HPI</span><span>荷蘭求職年</span><span>J-Find</span></div>
+<div class="cd-chips"><span>HPI</span><span>J-Find</span></div>
 <div class="cd-desc">英國 HPI 不用 offer、免雇主擔保即可求職工作；同頁比較荷蘭 Zoekjaar 與日本 J-Find。</div>
 <template class="cd-more"><p>比較英國 HPI、荷蘭求職年及日本 J-Find 的學歷資格、停留期限、工作權利與申請準備。</p><ul><li><b>路線：</b>3 條（英國 HPI、荷蘭 Zoekjaar、日本 J-Find）</li><li><b>英國 HPI：</b>不用 offer（免雇主擔保即可求職工作）</li><li><b>初步梳理：</b>免費（核對院校名單與畢業年限）</li><li><b>資料核對：</b>2026-10-05（申請時再核最新名單）</li></ul><p><small>來源：OTC 專頁《求職簽證》整理；官方原文見「官方說明」。專頁列有核對日期，申請前以官方最新公布為準。</small></p></template>
 
@@ -337,7 +338,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 
 <div class="cd-btns"><a class="cd-p" href="https://www.praca.gov.pl/" rel="noopener" target="_blank">官方說明</a><a class="cd-s" href="/zh/services/poland-work-residence-support/">查看專頁</a></div>
 </article>
-<div class="cd-sec" data-sec="oceania" role="heading" aria-level="3" id="sec-oceania"><strong>大洋洲</strong><span>澳洲・紐西蘭：州擔保、僱主擔保與打工度假</span><em>10 項</em></div>
+<div class="cd-sec" data-sec="oceania" role="heading" aria-level="3" id="sec-oceania"><strong>大洋洲</strong><span>澳洲・紐西蘭：州擔保、僱主擔保與打工度假</span><em>11 項</em></div>
 <article class="cd-card" data-tab="oc" data-sec="oceania" id="au-work">
 <div class="cd-top"><span class="cd-region">澳洲</span><span class="cd-badge">技術移民</span></div>
 <h3>澳洲491</h3>
@@ -364,6 +365,15 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 
 
 <div class="cd-btns"><a class="cd-p" href="https://immi.homeaffairs.gov.au/work-in-australia/Pages/Skill-occupation-list.aspx" rel="noopener" target="_blank">官方說明</a><a class="cd-s" href="/zh/services/australia-healthcare-sponsorship/">查看專頁</a></div>
+</article>
+<article class="cd-card" data-tab="oc" data-sec="oceania">
+<div class="cd-top"><span class="cd-region">澳洲</span><span class="cd-badge">僱主擔保</span></div>
+<h3>澳洲幼教</h3>
+<div class="cd-chips"><span>幼教老師</span><span>托育員</span><span>482／186</span></div>
+<div class="cd-desc">幼教老師及托育員 ACECQA 評估、482／186 擔保、189／190 打分、維州提名與入行獎勵。</div>
+<template class="cd-more"><p>澳洲幼教移民：幼教老師（241111）可走 189、190、491 打分及 482、186 擔保；托育員（421111）走雇主擔保，2026–27 年薪門檻 A$79,423。ACECQA 做技能評估，維州幼教老師要在 VIT 註冊，政府另有加薪及入行獎勵。</p><ul><li><b>undefined：</b>職業代碼（老師、主管、托育員）</li><li><b>undefined：</b>簽證路徑（打分永居或雇主擔保）</li><li><b>undefined：</b>評估註冊（ACECQA、維州 VIT）</li><li><b>undefined：</b>維州政策（190 名額 900 個）</li><li><b>undefined：</b>薪資補貼（政府加薪 15%）</li><li><b>undefined：</b>讀書升級（證書、文憑、學士）</li></ul><p><small>來源：OTC 專頁《澳洲幼教》整理；官方原文見「官方說明」。專頁列有核對日期，申請前以官方最新公布為準。</small></p></template>
+
+<div class="cd-btns"><a class="cd-p" href="https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list" rel="noopener" target="_blank">官方說明</a><a class="cd-s" href="/zh/services/australia-early-childhood/">查看專頁</a></div>
 </article>
 <article class="cd-card" data-tab="oc" data-sec="oceania">
 <div class="cd-top"><span class="cd-region">澳洲</span><span class="cd-badge">僱主擔保</span></div>
@@ -505,7 +515,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 <div class="cd-btns"><a class="cd-s" href="/zh/immigration-alliance/">查看專頁</a></div>
 </article>
 <article class="cd-card" data-tab="other" data-sec="global">
-<div class="cd-top"><span class="cd-region">全球</span><span class="cd-badge">53 個目的地</span></div>
+<div class="cd-top"><span class="cd-region">全球</span></div>
 <h3>出國指南</h3>
 <div class="cd-chips"><span>留學</span><span>工作</span><span>移民</span></div>
 <div class="cd-desc">旋轉地球查 53 個目的地的留學、工作、移民及旅行資料，可收藏和比較。</div>
