@@ -109,6 +109,20 @@
 .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd-grid{grid-template-columns:1fr}.cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>波蘭居留</h2><p>波蘭工作許可、臨時居留與工作許可的區別、審理時間、材料及申請進度整理。按所在地與申請類別核對官方資訊，附OTC支援範圍與收費。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -138,11 +152,11 @@
 <div class="cd-note"><b>提醒：</b>請雇主或代理確認提交回執、案號、主管機關、補件與送達通知；居留申請則整理本人案件狀態。工作許可待批不代表可以先上工，須另核現有工作及停留權利。</div>
 <div class="cd-btns"><a class="cd-p" href="https://www.gov.pl/web/uw-mazowiecki/zezwolenia-na-prace-cudzoziemcow2" rel="noopener" target="_blank">官方頁 ↗</a></div>
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="section-4">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="section-4">
 <div class="cd-top"><span class="cd-region">波蘭居留</span><span class="cd-badge">04</span></div>
 <h3>準備流程</h3>
 
-<div class="cd-desc"><ol><li>確認申請類別、主管機關、現有工作與居留狀態。</li><li>整理回執、案號、雇主資料、職位條件與收到的補件要求。</li><li>按官方清單列出缺件、截止日期及需雇主或本人確認的事項。</li><li>交付文件目錄、進度表及詢問草稿，按委託範圍更新。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">確認類別</span></div><div class="fn-key">先看<em>現有居留</em></div><p>確認申請類別、主管機關、現有工作與居留狀態。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">整理資料</span></div><div class="fn-key">回執<em>案號雇主</em></div><p>整理回執、案號、雇主資料、職位條件與收到的補件要求。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">列出缺件</span></div><div class="fn-key">對照<em>官方清單</em></div><p>按官方清單列出缺件、截止日期及需雇主或本人確認的事項。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">交付更新</span></div><div class="fn-key">文件目錄<em>進度表</em></div><p>交付文件目錄、進度表及詢問草稿，按委託範圍更新。</p></li></ol></div>
 <div class="cd-note"><b>提醒：</b>初次只需說明國籍、申請全名、省份、提交日期及有無補件；不要公開張貼護照、居留卡、案號或雇主敏感資料。</div>
 
 </article>

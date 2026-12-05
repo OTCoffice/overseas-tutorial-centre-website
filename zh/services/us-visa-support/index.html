@@ -90,6 +90,20 @@
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>美國簽證</h2></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="purpose">赴美目的</button><button type="button" class="cd-tab" data-tab="entry">入境登記</button><button type="button" class="cd-tab" data-tab="fund">收入資金</button><button type="button" class="cd-tab" data-tab="docs">申請材料</button><button type="button" class="cd-tab" data-tab="process">申請流程</button><button type="button" class="cd-tab" data-tab="follow">續簽補件</button><button type="button" class="cd-tab" data-tab="service">協助服務</button><input class="cd-search" type="search" placeholder="搜尋目的、資格、預算" aria-label="搜尋"></div>
@@ -500,11 +514,11 @@
 
 <div class="cd-btns"><a class="cd-p" href="https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html" rel="noopener" target="_blank">官方說明 →</a></div>
 </article>
-<article class="cd-card cd-wide" data-tab="process" id="section-3">
+<article class="cd-card cd-wide cd-flow" data-tab="process" id="section-3">
 <div class="cd-top"><span class="cd-region">申請流程</span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol><li>提供護照國家／地區、現居地、赴美目的及日期。</li><li>確認適用類別、支援範圍、交付及費用。</li><li>整理材料與表格，由本人核實。</li><li>按相應官方流程及必要的先行申請，繳費預約，準備並出席適用的面試。</li></ol><p>DS-160 主要用於非移民簽證；移民簽證通常涉及 DS-260 及其他申請程序，應另按類別確認。</p></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供資料</span></div><div class="fn-key">護照<em>目的日期</em></div><p>提供護照國家／地區、現居地、赴美目的及日期。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">確認類別</span></div><div class="fn-key">定好<em>支援範圍</em></div><p>確認適用類別、支援範圍、交付及費用。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">整理材料</span></div><div class="fn-key">由本人<em>核實</em></div><p>整理材料與表格，由本人核實。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">預約面試</span></div><div class="fn-key">按<em>官方流程</em></div><p>按相應官方流程及必要的先行申請，繳費預約，準備並出席適用的面試。</p></li></ol><p>DS-160 主要用於非移民簽證；移民簽證通常涉及 DS-260 及其他申請程序，應另按類別確認。</p></div>
 
 
 

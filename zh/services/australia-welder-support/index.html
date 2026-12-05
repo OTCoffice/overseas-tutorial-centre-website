@@ -90,6 +90,20 @@
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>澳洲焊工</h2></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="routes">入行途徑</button><button type="button" class="cd-tab" data-tab="course">課程資格</button><button type="button" class="cd-tab" data-tab="assess">技能評估</button><button type="button" class="cd-tab" data-tab="work">工作準備</button><button type="button" class="cd-tab" data-tab="cost">時間成本</button><button type="button" class="cd-tab" data-tab="service">規劃服務</button><input class="cd-search" type="search" placeholder="搜尋職業、課程、評估" aria-label="搜尋"></div>
@@ -255,11 +269,11 @@
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="service" id="service-20">
+<article class="cd-card cd-wide cd-flow" data-tab="service" id="service-20">
 <div class="cd-top"><span class="cd-region">規劃服務</span></div>
 <h3>規劃流程</h3>
 
-<div class="cd-desc"><ol><li>提供背景、工作內容、目標州及課程。</li><li>確認職業、訓練資格與適用評估。</li><li>取得實作、雇主、工作權利及各項報價。</li><li>比較時間成本，確認委託範圍後準備文件。</li><li>按約定跟進回覆及尚待補齊的事項。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供背景</span></div><div class="fn-key">講清<em>目標州</em></div><p>提供背景、工作內容、目標州及課程。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">確認評估</span></div><div class="fn-key">對好<em>職業與資格</em></div><p>確認職業、訓練資格與適用評估。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">取得報價</span></div><div class="fn-key">實作與<em>雇主安排</em></div><p>取得實作、雇主、工作權利及各項報價。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">比較成本</span></div><div class="fn-key">定範圍<em>再備文件</em></div><p>比較時間成本，確認委託範圍後準備文件。</p></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">跟進回覆</span></div><div class="fn-key">補齊<em>待辦事項</em></div><p>按約定跟進回覆及尚待補齊的事項。</p></li></ol></div>
 
 
 </article>

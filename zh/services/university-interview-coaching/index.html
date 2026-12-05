@@ -112,6 +112,20 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>入學面試</h2><p>大學入學面試、Kira 限時錄影與書面補充申請準備：整理真實經歷、練習作答、模擬面試及回饋。由招生部按院校要求安排。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="mock">模擬面試</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -243,11 +257,11 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 
 <div class="cd-btns"><a class="cd-p" href="https://rotmancommerce.utoronto.ca/future-students/our-supplemental-application/" rel="noopener" target="_blank">查看資料 ↗</a></div>
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="process">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="process">
 <div class="cd-top"><span class="cd-region">入學面試</span><span class="cd-badge">05</span></div>
 <h3>流程</h3>
 
-<div class="cd-desc"><ol><li>提供院校、課程、入學年份、截止日、面試或補充申請通知，以及目前最想練習的部分。</li><li>確認可承接範圍、導師安排、練習次數、回饋方式與交付時間。</li><li>書面確認委託及付款後，整理經歷、安排練習與模擬回饋。</li><li>按回饋自行修訂與再練習；正式作答及最終提交由申請人本人完成。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供通知</span></div><div class="fn-key">面試<em>通知截止日</em></div><p>提供院校、課程、入學年份、截止日、面試或補充申請通知，以及目前最想練習的部分。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">確認安排</span></div><div class="fn-key">練習<em>次數回饋</em></div><p>確認可承接範圍、導師安排、練習次數、回饋方式與交付時間。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">模擬回饋</span></div><div class="fn-key">付款後<em>開始練習</em></div><p>書面確認委託及付款後，整理經歷、安排練習與模擬回饋。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">本人作答</span></div><div class="fn-key">正式作答<em>本人完成</em></div><p>按回饋自行修訂與再練習；正式作答及最終提交由申請人本人完成。</p></li></ol></div>
 
 <div class="cd-note"><b>提醒：</b>首次聯絡毋須提供證件或申請帳號密碼；通知和材料可遮去姓名、學號及登入資料。查詢時請說明「入學面試與補充申請輔導」，聯絡方式見頁腳。</div>
 

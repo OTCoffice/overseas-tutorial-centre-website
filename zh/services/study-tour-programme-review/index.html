@@ -109,6 +109,20 @@
 .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd-grid{grid-template-columns:1fr}.cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>研學評估</h2><p>比較學校推薦的海外研學、名校參訪與寒暑校：整理主辦及授課單位、每日課表、費用、住宿帶隊、保險與退款條件，列出付款前待確認事項。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -138,11 +152,11 @@
 <div class="cd-note"><b>提醒：</b>若宣傳稱保證錄取、必有教授推薦信或證書等同學分，要求對方提供具體條件與官方依據。缺少資料時先列待確認，不直接判定詐騙或替項目背書。</div>
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="section-4">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="section-4">
 <div class="cd-top"><span class="cd-region">研學評估</span><span class="cd-badge">04</span></div>
 <h3>流程交付</h3>
 
-<div class="cd-desc"><ol><li>提供簡章、行程、報價及你希望達到的學習目的。</li><li>確認需要比較的項目數量、服務範圍與費用。</li><li>核對官方公開資料，整理課程、主辦、費用及生活安排對照表。</li><li>交付待確認問題、來源與核對日期；收到主辦方回覆後，按約定更新。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供簡章</span></div><div class="fn-key">說清<em>學習目的</em></div><p>提供簡章、行程、報價及你希望達到的學習目的。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">確認範圍</span></div><div class="fn-key">比較<em>項目數量</em></div><p>確認需要比較的項目數量、服務範圍與費用。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">核對資料</span></div><div class="fn-key">整理<em>對照表</em></div><p>核對官方公開資料，整理課程、主辦、費用及生活安排對照表。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">交付更新</span></div><div class="fn-key">列明<em>待確認問題</em></div><p>交付待確認問題、來源與核對日期；收到主辦方回覆後，按約定更新。</p></li></ol></div>
 <div class="cd-note"><b>提醒：</b>評估以能取得的文件為限，未獲官方或主辦方確認的內容會標明。OTC 不替第三方簽約收款，也不提供法律合約審查、財務保證或安全認證；需要法律判斷的條款交由合資格人士處理。</div>
 
 </article>

@@ -88,6 +88,20 @@
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>掛科申訴</h2></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="scope">申訴範圍</button><button type="button" class="cd-tab" data-tab="korea">韓國處分</button><button type="button" class="cd-tab" data-tab="prepare">材料準備</button><button type="button" class="cd-tab" data-tab="service">服務安排</button><button type="button" class="cd-tab" data-tab="faq">常見問題</button><input class="cd-search" type="search" placeholder="搜尋改分、作弊、韓國、補考" aria-label="搜尋"></div>
@@ -237,11 +251,11 @@
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="service">
+<article class="cd-card cd-wide cd-flow" data-tab="service">
 <div class="cd-top"><span class="cd-region">服務安排</span></div>
 <h3>服務流程</h3>
 
-<div class="cd-desc"><ol><li>了解國家、院校、通知類型和截止日。</li><li>確認可承接範圍、報價及完成時間。</li><li>確認委託並付款後，詳細審閱文件及整理陳述。</li><li>由學生核實事實，按校方渠道提交並保留回執。</li><li>檢視答覆，說明已完成工作及下一步。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">了解情況</span></div><div class="fn-key">先看<em>通知與截止日</em></div><p>了解國家、院校、通知類型和截止日。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">確認報價</span></div><div class="fn-key">定好<em>範圍與時間</em></div><p>確認可承接範圍、報價及完成時間。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">審閱整理</span></div><div class="fn-key">付款後<em>整理陳述</em></div><p>確認委託並付款後，詳細審閱文件及整理陳述。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">本人提交</span></div><div class="fn-key">走<em>校方渠道</em></div><p>由學生核實事實，按校方渠道提交並保留回執。</p></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">檢視答覆</span></div><div class="fn-key">說明<em>下一步</em></div><p>檢視答覆，說明已完成工作及下一步。</p></li></ol></div>
 
 
 

@@ -88,6 +88,20 @@
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>北歐護理</h2><p>先分清尚未持證或已有護士資格，再按階段查看條件。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="study">留學課程</button><button type="button" class="cd-tab" data-tab="registration">護士註冊</button><button type="button" class="cd-tab" data-tab="work">就業居留</button><button type="button" class="cd-tab" data-tab="apply">申請準備</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="sources">官方資料</button><input class="cd-search" type="search" placeholder="搜尋課程、語言、註冊或居留" aria-label="搜尋"></div>
@@ -197,11 +211,11 @@
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="process">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="process">
 <div class="cd-top"><span class="cd-region">北歐護理</span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol><li>確認背景：是否持有護士資格、擬讀課程或直接認可。</li><li>核對條件：專業認可、學歷、語言、臨床及可用申請渠道。</li><li>準備文件：按院校、監管機構及本人／僱主權責送件。</li><li>分段跟進：錄取、註冊、聘用與居留各自核對結果。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">確認背景</span></div><div class="fn-key">先看<em>走哪條路</em></div><p>是否持有護士資格、擬讀課程或直接認可。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">核對條件</span></div><div class="fn-key">逐項對<em>認可與語言</em></div><p>專業認可、學歷、語言、臨床及可用申請渠道。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">準備文件</span></div><div class="fn-key">按<em>權責分開</em>送件</div><p>按院校、監管機構及本人／僱主權責送件。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">分段跟進</span></div><div class="fn-key">錄取註冊<em>各自核對</em></div><p>錄取、註冊、聘用與居留各自核對結果。</p></li></ol></div>
 
 
 </article>

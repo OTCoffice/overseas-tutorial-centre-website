@@ -49,7 +49,7 @@ function card(c) {
 <div class="cd-top"><span class="cd-region">${esc(c.region)}</span>${c.badge ? `<span class="cd-badge">${esc(c.badge)}</span>` : ''}</div>
 <h3>${esc(c.title)}</h3>
 ${c.chips?.length ? `<div class="cd-chips">${c.chips.map(x => `<span>${esc(x)}</span>`).join('')}</div>` : ''}
-<div class="cd-desc">${c.steps?.length ? require('./step-flow.cjs').renderSteps(c.steps) : c.desc}</div>
+<div class="cd-desc">${c.steps?.length ? require('./step-flow.cjs').renderSteps(c.steps) + (c.desc || '') : c.desc}</div>
 ${c.more ? `<template class="cd-more">${c.more}</template>` : ''}
 ${c.note ? `<div class="cd-note"><b>${esc(c.noteLabel || '提醒')}：</b>${c.note}</div>` : ''}
 ${c.primary || c.secondary ? `<div class="cd-btns">${btn(c.primary, 'cd-p')}${btn(c.secondary, 'cd-s')}</div>` : ''}

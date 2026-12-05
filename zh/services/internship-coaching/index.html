@@ -140,6 +140,20 @@
 .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd-grid{grid-template-columns:1fr}.cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>實習申請</h2><p>海外督導協助實習方向、履歷與面試、項目比較、在崗復盤及成果整理。按需要選擇服務，委託前確認交付內容與費用。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><button type="button" class="cd-tab" data-tab="ref">資料提醒</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -185,11 +199,10 @@
 <div class="cd-note"><b>提醒：</b>實習可幫助確認職業興趣及累積經歷，但不會改寫原有 GPA。學術準備不足時，仍需考慮剩餘學期成績、相關課程與院校接受的能力證明。</div>
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="section-6">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="section-6">
 <div class="cd-top"><span class="cd-region">實習申請</span><span class="cd-badge">06</span></div>
 <h3>流程</h3>
-<div class="cd-chips"><span>需求諮詢</span><span>服務確認</span></div>
-<div class="cd-desc"><ol><li><strong>需求諮詢</strong> 說明專業、年級或畢業時間、目標方向、可開始日期及所需協助。</li><li><strong>服務確認</strong> 確認可承接範圍、交付物、修改輪次、期限、費用及取消安排。</li><li><strong>申請與面試</strong> 整理材料、安排練習、追蹤投遞；對外提交前由本人確認。</li><li><strong>實習與結案</strong> 按約定復盤，整理真實成果及後續升學或求職計劃。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">需求諮詢</span></div><div class="fn-key">說清<em>方向與日期</em></div><p>說明專業、年級或畢業時間、目標方向、可開始日期及所需協助。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">服務確認</span></div><div class="fn-key">定好<em>交付與費用</em></div><p>確認可承接範圍、交付物、修改輪次、期限、費用及取消安排。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">申請面試</span></div><div class="fn-key">提交前<em>本人確認</em></div><p>整理材料、安排練習、追蹤投遞；對外提交前由本人確認。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">實習結案</span></div><div class="fn-key">整理<em>真實成果</em></div><p>按約定復盤，整理真實成果及後續升學或求職計劃。</p></li></ol></div>
 
 
 </article>

@@ -109,6 +109,20 @@
 .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd-grid{grid-template-columns:1fr}.cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>台灣藝設</h2><p>台灣本地高中與高職藝術設計升學：比較繪畫、動畫、視傳與互動設計，核對統測、學測、術科及單獨招生，安排作品集與面試準備。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -138,11 +152,11 @@
 <div class="cd-note"><b>提醒：</b>各校單獨招生與特殊選才另有時程及資格。作品集不能替代規定的考試成績，競賽經驗也不代表自動符合特殊選才資格。</div>
 <div class="cd-btns"><a class="cd-p" href="https://www.jctv.ntut.edu.tw/" rel="noopener" target="_blank">官方頁 ↗</a></div>
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="section-4">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="section-4">
 <div class="cd-top"><span class="cd-region">台灣藝設</span><span class="cd-badge">04</span></div>
 <h3>準備流程</h3>
 
-<div class="cd-desc"><ol><li>提供學校與科別、預計入學年度、報考身分、目前準備的考試及成績概況。</li><li>說明想做的創作、可接受地區、公私立偏好與預算，附少量現有作品供討論。</li><li>整理校系與招生管道對照表，列出採計科目、材料、截止日期及待確認事項。</li><li>按各校規格整理觀察、草圖、試作、修改與完成作品，安排備審及面試回饋。</li></ol><p>角色創作可從人物設定、表情與動作、場景及短篇分鏡發展；繪畫方向可整理觀察素描、媒材實驗與系列創作。保留自己的過程，標明參考來源。OTC 提供指導與回饋，作品及申請內容由學生本人完成。</p></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供現況</span></div><div class="fn-key">報考身分<em>與成績</em></div><p>提供學校與科別、預計入學年度、報考身分、目前準備的考試及成績概況。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">說明偏好</span></div><div class="fn-key">附上<em>現有作品</em></div><p>說明想做的創作、可接受地區、公私立偏好與預算，附少量現有作品供討論。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">校系對照</span></div><div class="fn-key">列出<em>採計科目</em></div><p>整理校系與招生管道對照表，列出採計科目、材料、截止日期及待確認事項。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">作品備審</span></div><div class="fn-key">安排<em>面試回饋</em></div><p>按各校規格整理觀察、草圖、試作、修改與完成作品，安排備審及面試回饋。</p></li></ol><p>角色創作可從人物設定、表情與動作、場景及短篇分鏡發展；繪畫方向可整理觀察素描、媒材實驗與系列創作。保留自己的過程，標明參考來源。OTC 提供指導與回饋，作品及申請內容由學生本人完成。</p></div>
 
 
 </article>

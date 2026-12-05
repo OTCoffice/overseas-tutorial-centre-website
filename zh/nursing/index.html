@@ -88,6 +88,20 @@
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory"><span id="topic-0"></span>
 <div class="cd-head"><h2>護理升學</h2><p>按地區或主題篩選；各國專頁分別整理未持證升學與海外護士認可。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="歐洲">歐洲</button><button type="button" class="cd-tab" data-tab="大洋洲">大洋洲</button><button type="button" class="cd-tab" data-tab="北美洲">北美洲</button><button type="button" class="cd-tab" data-tab="亞洲">亞洲</button><button type="button" class="cd-tab" data-tab="courses">課程院校</button><button type="button" class="cd-tab" data-tab="apply">申請準備</button><button type="button" class="cd-tab" data-tab="registration">護士註冊</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><input class="cd-search" type="search" placeholder="搜尋國家、課程或材料" aria-label="搜尋"></div>
@@ -285,11 +299,11 @@
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply">
+<article class="cd-card cd-wide cd-flow" data-tab="apply">
 <div class="cd-top"><span class="cd-region">護理升學</span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol><li>確認背景：學歷、是否持證、目標國家、入學年份及預算。</li><li>比較課程：核對專業認可、入學條件、實習與全程費用。</li><li>安排申請：按截止日期倒排語言、先修課、翻譯及文件驗證。</li><li>提交跟進：確認送件渠道，處理補件、面試及錄取條件。</li><li>入學銜接：按錄取通知安排繳費、簽證、住宿與實習文件；護士註冊另按當地程序辦理。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">確認背景</span></div><div class="fn-key">學歷<em>與目標國</em></div><p>學歷、是否持證、目標國家、入學年份及預算。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">比較課程</span></div><div class="fn-key">核對<em>專業認可</em></div><p>核對專業認可、入學條件、實習與全程費用。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">安排申請</span></div><div class="fn-key">按截止日<em>倒排</em></div><p>按截止日期倒排語言、先修課、翻譯及文件驗證。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">提交跟進</span></div><div class="fn-key">處理<em>補件面試</em></div><p>確認送件渠道，處理補件、面試及錄取條件。</p></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">入學銜接</span></div><div class="fn-key">註冊<em>另按當地程序</em></div><p>按錄取通知安排繳費、簽證、住宿與實習文件；護士註冊另按當地程序辦理。</p></li></ol></div>
 
 
 </article>

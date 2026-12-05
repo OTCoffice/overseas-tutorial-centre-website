@@ -1,435 +1,457 @@
 {
- "slug": "nursing-usa",
- "path": "/zh/nursing/usa/",
- "name": "美國護理",
- "countryName": "美國",
- "titleZh": "美國護理留學與護士註冊、就業居留｜海外督導雙語世界",
- "summaryZh": "美國護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
- "hero": "護理留學・護士註冊・就業居留",
- "sub": "課程・註冊・就業",
- "updated": "2026-12-04",
- "shareImageZh": "/assets/social/nursing-usa-share-20261126.png",
- "socialImageVersion": "v=20261126",
- "socialImageWidth": 1200,
- "socialImageHeight": 600,
- "socialImageSource": "share-only",
- "directory": {
-  "title": "美國護理",
-  "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
-  "tabs": [
-   {
-    "id": "study",
-    "label": "留學課程"
-   },
-   {
-    "id": "registration",
-    "label": "護士註冊"
-   },
-   {
-    "id": "work",
-    "label": "就業居留"
-   },
-   {
-    "id": "apply",
-    "label": "申請準備"
-   },
-   {
-    "id": "cost",
-    "label": "費用服務"
-   },
-   {
-    "id": "sources",
-    "label": "官方資料"
-   }
-  ],
-  "searchPlaceholder": "搜尋課程、語言、註冊或居留",
-  "groupTitle": "全部要點",
-  "tipLabel": "重點",
-  "tip": "學位、專業註冊、僱主聘用及工作居留各有條件，請按每一步要求準備。",
-  "cards": [
-   {
-    "tab": "study",
-    "title": "選州先行",
-    "region": "美國護理",
-    "desc": "<p>美國執照由各州護理委員會（BON）發，條件不一：學歷評估機構、英語分數、背景審查都可能不同。先定想在哪州考照和工作，再選課、選評估服務。</p>",
-    "group": "route",
-    "id": "pick-state",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.ncsbn.org/nurse-licensure-guidance"
-    }
-   },
-   {
-    "tab": "study",
-    "title": "升學銜接",
-    "region": "美國護理",
-    "desc": "<p>先選擬申領牌照州份 → 比較該州認可的 RN 課程 → 完成先修與臨床學習 → 達到州委員會及 NCLEX 要求 → 求職並另核合法工作身分。</p>",
-    "id": "study-route",
-    "group": "route"
-   },
-   {
-    "tab": "registration",
-    "title": "持證銜接",
-    "region": "美國護理",
-    "desc": "<p>向目標州護理委員會確認境外資格要求 → 按指定渠道驗證學歷／執照 → 完成適用語言及 NCLEX 等要求 → 取得州牌照 → 另辦僱主聘用與移民／工作程序。</p>",
-    "id": "licensed-route",
-    "group": "route"
-   },
-   {
-    "tab": "study",
-    "title": "課程院校",
-    "region": "美國護理",
-    "desc": "<p>RN 可有不同教育途徑，BSN、加速第二學位與 RN-to-BSN 的招生對象不同。RN-to-BSN 多供已有護士資格者進修，不能當成所有國際生首次考照途徑。以目標州委員會確認課程是否符合其教育要求。</p>",
-    "id": "courses",
-    "group": "course"
-   },
-   {
-    "tab": "study",
-    "title": "直入碩士",
-    "region": "美國護理",
-    "desc": "<p>Direct-entry MSN 給非護理學士唸，畢業可考 NCLEX-RN；國際生名額、先修課及能否辦學生身分逐校核對。</p>",
-    "group": "course",
-    "id": "direct-entry"
-   },
-   {
-    "tab": "study",
-    "title": "加速學士",
-    "region": "美國護理",
-    "desc": "<p>Accelerated BSN（ABSN）給已有其他學士的人，課程密集；國際生能否入讀、是否接受境外先修課，按學校規定。</p>",
-    "group": "course",
-    "id": "absn"
-   },
-   {
-    "tab": "study",
-    "title": "進修碩士",
-    "region": "美國護理",
-    "desc": "<p>一般 MSN、NP 等進階課程多要求已有美國 RN 執照才能做臨床；台灣護理師想「唸碩」通常要先考到 NCLEX 和州執照。</p>",
-    "group": "course",
-    "id": "advanced-msn"
-   },
-   {
-    "tab": "study",
-    "title": "NP進階",
-    "region": "美國護理",
-    "desc": "<p>NP、助產、麻醉護理等進階護理師屬另一類執照，2024 年 5 月全美年薪中位數 132,050 美元；要先有 RN 執照及研究生學歷。</p>",
-    "group": "course",
-    "id": "np",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm"
-    }
-   },
-   {
-    "tab": "study",
-    "title": "入學要求",
-    "region": "美國護理",
-    "desc": "<p>按課程核對解剖、生理、微生物等先修課、成績、轉學分、語言及臨床資格；並查國際生是否可申請及是否可獲所需入學身分文件。不要將大學錄取等同州考照資格。</p>",
-    "id": "admission",
-    "group": "course"
-   },
-   {
-    "tab": "apply",
-    "title": "語言要求",
-    "region": "美國護理",
-    "desc": "<p>大學、州護理委員會與適用醫療工作者認證可能分別要求英語證據；接受考試與分數不可混用，也不能憑英文授課學位自行推定全部豁免。</p>",
-    "id": "language",
-    "group": "english"
-   },
-   {
-    "tab": "apply",
-    "title": "簽證英語",
-    "region": "美國護理",
-    "desc": "<p>辦工作簽證的 VisaScreen 證書，RN 英語要求例：IELTS Academic 總分 6.5、口說 7；TOEFL iBT 83、口說 26。HRSA 會更新對照表，以最新版為準。</p>",
-    "group": "english",
-    "id": "visa-english",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.hrsa.gov/es/node/2744"
-    }
-   },
-   {
-    "tab": "apply",
-    "title": "州別英語",
-    "region": "美國護理",
-    "desc": "<p>考照用的英語要求由各州 BON 定，可能與 VisaScreen 不同，例如有州要求 IELTS 各單項不低於 6。兩邊分別核對。</p>",
-    "group": "english",
-    "id": "state-english"
-   },
-   {
-    "tab": "registration",
-    "title": "護士註冊",
-    "region": "美國護理",
-    "desc": "<p>NCSBN 說明各州自行發牌，RN 及 LPN／VN 的要求有別；NCLEX 是考試，不是移民簽證。境外學歷評估、背景審查及其他州別要求先向目標委員會確認。</p>",
-    "id": "registration",
-    "group": "license"
-   },
-   {
-    "tab": "registration",
-    "title": "學歷評估",
-    "region": "美國護理",
-    "desc": "<p>境外護理學歷要經州 BON 指定的機構評估，常見為 CGFNS 的 Credentials Evaluation Service；用途選錯會要重做，申請前先看目標州的指定服務。</p>",
-    "group": "license",
-    "id": "credential-eval",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.ncsbn.org/null/null/internationally-educated-nurses"
-    }
-   },
-   {
-    "tab": "registration",
-    "title": "NCLEX台北",
-    "region": "美國護理",
-    "desc": "<p>NCLEX-RN 在台北、香港等國際考點有考場；先由州 BON 批准資格、收到 Authorization to Test 才能預約。國際考點另收預約費。</p>",
-    "group": "license",
-    "id": "nclex-taipei",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nclex.com/testing-locations.htm"
-    }
-   },
-   {
-    "tab": "registration",
-    "title": "考試形式",
-    "region": "美國護理",
-    "desc": "<p>NCLEX-RN 是電腦適應性考試，題數按作答表現調整。它只證明護理知識，不證明英語能力，也不是簽證。</p>",
-    "group": "license",
-    "id": "nclex-format",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nclex.com/"
-    }
-   },
-   {
-    "tab": "registration",
-    "title": "多州執照",
-    "region": "美國護理",
-    "desc": "<p>Nurse Licensure Compact 目前有 43 個州及屬地參與，主要居住州發的多州執照可在其他成員州執業；加州、紐約等未加入的州要另考照。</p>",
-    "group": "license",
-    "id": "nlc",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.ncsbn.org/compacts/nurse-licensure-compact.page"
-    }
-   },
-   {
-    "tab": "work",
-    "title": "就業居留",
-    "region": "美國護理",
-    "desc": "<p>州牌照與工作／移民身分分開。受適用規則約束的醫療工作者還可能需要 health care worker certification；僱主申請、簽證類別、配額或排期另核，不把 NCLEX 合格寫成可立即赴美上班。</p>",
-    "id": "migration",
-    "primary": {
-     "label": "就業移民",
-     "href": "https://www.uscis.gov/working-in-the-united-states"
-    },
-    "group": "work"
-   },
-   {
-    "tab": "work",
-    "title": "簽證認證",
-    "region": "美國護理",
-    "desc": "<p>多數外國護士辦工作或移民簽證，須取得 health care worker certification（VisaScreen），內容含學歷、執照、英語審核。</p>",
-    "group": "work",
-    "id": "visascreen",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.uscis.gov/sites/default/files/document/forms/i-905instr.pdf"
-    }
-   },
-   {
-    "tab": "work",
-    "title": "EB-3綠卡",
-    "region": "美國護理",
-    "desc": "<p>RN 屬勞工部 Schedule A Group I，僱主可免做 PERM 勞工證明，直接向 USCIS 遞 I-140；這是外國護士最常見的綠卡路線，要有醫院願意擔保。</p>",
-    "group": "work",
-    "id": "eb3",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-third-preference-eb-3"
-    }
-   },
-   {
-    "tab": "work",
-    "title": "排期等候",
-    "region": "美國護理",
-    "desc": "<p>EB-3 有年度名額，2023 年起長期排期（retrogression）。台灣出生者一般按 Rest of World 排；每月看國務院 Visa Bulletin，排期會前進也會倒退。</p>",
-    "group": "work",
-    "id": "visa-bulletin",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
-    }
-   },
-   {
-    "tab": "work",
-    "title": "H-1B少用",
-    "region": "美國護理",
-    "desc": "<p>H-1B 要求職位屬專業職業，一般 RN 職位多不符合；除少數須學士以上的職位外，不宜當主要路線。</p>",
-    "group": "work",
-    "id": "h1b"
-   },
-   {
-    "tab": "work",
-    "title": "收入水準",
-    "region": "美國護理",
-    "desc": "<p>2024 年 5 月全美 RN 年薪中位數 93,600 美元，各州、城市差距大；「美國賺」是真的，但生活成本和稅也要一起算。</p>",
-    "group": "work",
-    "id": "salary",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
-    }
-   },
-   {
-    "tab": "work",
-    "title": "轉澳洲照",
-    "region": "美國護理",
-    "desc": "<p>在美國執業滿 1,800 小時（2017 年後計），可按澳洲 2025 年起的精簡途徑申請註冊；還要符合 NMBA 的學歷和其他條件。</p>",
-    "group": "work",
-    "id": "to-australia",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nursingmidwiferyboard.gov.au/News/2025-01-27-media-release-IQRN"
-    },
-    "secondary": {
-     "label": "澳洲護理",
-     "href": "/zh/nursing/australia/#iqrn-fast"
-    }
-   },
-   {
-    "tab": "apply",
-    "title": "申請材料",
-    "region": "美國護理",
-    "desc": "<p>所有相關院校成績、科目與實習資料、原註冊機構驗證、語言及州別文件；先確認州指定的驗證服務，再申請，避免選錯報告用途。</p>",
-    "id": "materials",
-    "group": "apply"
-   },
-   {
-    "tab": "apply",
-    "title": "申請時程",
-    "region": "美國護理",
-    "desc": "<p>先選州再選課與驗證服務；先修課、臨床名額、考試授權與簽證進度分開安排。學位學制不能當成取得工作或居留資格的全程時間。</p>",
-    "id": "timeline",
-    "group": "apply"
-   },
-   {
-    "tab": "apply",
-    "title": "申請流程",
-    "region": "美國護理",
-    "desc": "<ol><li>確認背景：是否持有護士資格、擬讀課程或直接認可。</li><li>核對條件：專業認可、學歷、語言、臨床及可用申請渠道。</li><li>準備文件：按院校、監管機構及本人／僱主權責送件。</li><li>分段跟進：錄取、註冊、聘用與居留各自核對結果。</li></ol>",
-    "id": "process",
-    "wide": true,
-    "group": "apply"
-   },
-   {
-    "tab": "cost",
-    "title": "費用服務",
-    "region": "美國護理",
-    "desc": "<p>海外督導雙語世界｜招生部協助比較課程、核對入學條件、準備材料及跟進院校；註冊申請由本人、指定僱主或主管機構按規則辦理。</p><div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">安排</th></tr></thead><tbody><tr><th scope=\"row\">學費</th><td>依課程、入學年度與學生身分查學費；列明一年／全程及後續調整。</td></tr><tr><th scope=\"row\">生活實習</th><td>住宿、保險、交通、實習通勤或異地住宿；依城市與校方要求列支。</td></tr><tr><th scope=\"row\">資格考核</th><td>語言考試、文件驗證、認證翻譯、註冊、所需補修／考核與簽證由相關機構收費，依適用程序查價。</td></tr><tr><th scope=\"row\">申請服務</th><td>非香港院校申請沿用免費代辦安排，按一級／二級代理及校方允許渠道確認；獨立諮詢與其他委託另議。</td></tr><tr><th scope=\"row\">其他委託</th><td>語言與學習輔導、註冊文件準備及求職協助按範圍另行報價；個別移民及專業資格意見由相應合資格人士處理。</td></tr></tbody></table></div>",
-    "id": "fees",
-    "wide": true,
-    "group": "cost"
-   },
-   {
-    "tab": "sources",
-    "title": "官方資料",
-    "region": "美國護理",
-    "desc": "<p><a href=\"https://www.ncsbn.org/nurse-licensure-guidance\" target=\"_blank\" rel=\"noopener\">州別要求 ↗</a> · <a href=\"https://www.ncsbn.org/null/null/internationally-educated-nurses\" target=\"_blank\" rel=\"noopener\">海外護士 ↗</a> · <a href=\"https://www.uscis.gov/sites/default/files/document/forms/i-905instr.pdf\" target=\"_blank\" rel=\"noopener\">認證說明 ↗</a></p><p><a href=\"https://www.uscis.gov/working-in-the-united-states\" target=\"_blank\" rel=\"noopener\">就業移民 ↗</a></p>",
-    "id": "sources",
-    "wide": true,
-    "group": "cost"
-   }
-  ],
-  "footer": "資料核查：2026 年 12 月 4 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。",
-  "groups": [
-   {
-    "id": "route",
-    "label": "兩條路線",
-    "desc": "先選州，再分已有執照或重新唸書",
-    "heroNote": "各州自行發照",
-    "anchor": "sec-route"
-   },
-   {
-    "id": "course",
-    "label": "課程院校",
-    "desc": "直入碩士、加速學士與進階護理",
-    "heroNote": "唸碩多要先有 RN",
-    "anchor": "sec-course"
-   },
-   {
-    "id": "english",
-    "label": "英語要求",
-    "desc": "VisaScreen 與州 BON 分開核對",
-    "heroNote": "IELTS 6.5／口說 7",
-    "anchor": "sec-english"
-   },
-   {
-    "id": "license",
-    "label": "考照執照",
-    "desc": "學歷評估、NCLEX 與多州執照",
-    "heroNote": "台北有 NCLEX 考場",
-    "anchor": "sec-license"
-   },
-   {
-    "id": "work",
-    "label": "就業居留",
-    "desc": "VisaScreen、EB-3、排期與收入",
-    "heroNote": "綠卡靠僱主擔保",
-    "anchor": "sec-work"
-   },
-   {
-    "id": "apply",
-    "label": "申請準備",
-    "desc": "材料、時程與流程",
-    "heroNote": "按段跟進",
-    "anchor": "sec-apply"
-   },
-   {
-    "id": "cost",
-    "label": "費用資料",
-    "desc": "服務安排與官方入口",
-    "heroNote": "第三方費另計",
-    "anchor": "sec-cost"
-   }
-  ]
- },
- "review": {
-  "date": "2026-11-26",
-  "peerReferences": [
-   {
-    "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
-    "scope": "英國課程、選校、入學與職涯的編排。"
-   },
-   {
-    "url": "https://www.acic.com.tw/Nursing%20Regional.cfm",
-    "scope": "護理課程背景分類、院校與抵免問題，沿用本次總覽修訂已閱讀記錄。"
-   },
-   {
-    "url": "https://www.urwinner.net/agent/US/mcphsnursing.htm",
-    "scope": "美國第二學位、先修課與文件分類；不採其考照、薪酬與移民宣傳。"
-   },
-   {
-    "url": "https://educaregermany.de/faq-haufig-gestellte-fragen/",
-    "scope": "德國護理培訓、語言及抵埗支援的服務分類；不採其報價。"
-   }
-  ],
-  "officialSources": [
-   {
-    "label": "州別要求",
-    "url": "https://www.ncsbn.org/nurse-licensure-guidance"
-   },
-   {
-    "label": "海外護士",
-    "url": "https://www.ncsbn.org/null/null/internationally-educated-nurses"
-   },
-   {
-    "label": "認證說明",
-    "url": "https://www.uscis.gov/sites/default/files/document/forms/i-905instr.pdf"
-   },
-   {
-    "label": "就業移民",
-    "url": "https://www.uscis.gov/working-in-the-united-states"
-   }
-  ],
-  "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
- }
+  "slug": "nursing-usa",
+  "path": "/zh/nursing/usa/",
+  "name": "美國護理",
+  "countryName": "美國",
+  "titleZh": "美國護理留學與護士註冊、就業居留｜海外督導雙語世界",
+  "summaryZh": "美國護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
+  "hero": "護理留學・護士註冊・就業居留",
+  "sub": "課程・註冊・就業",
+  "updated": "2026-12-04",
+  "shareImageZh": "/assets/social/nursing-usa-share-20261126.png",
+  "socialImageVersion": "v=20261126",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "directory": {
+    "title": "美國護理",
+    "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
+    "tabs": [
+      {
+        "id": "study",
+        "label": "留學課程"
+      },
+      {
+        "id": "registration",
+        "label": "護士註冊"
+      },
+      {
+        "id": "work",
+        "label": "就業居留"
+      },
+      {
+        "id": "apply",
+        "label": "申請準備"
+      },
+      {
+        "id": "cost",
+        "label": "費用服務"
+      },
+      {
+        "id": "sources",
+        "label": "官方資料"
+      }
+    ],
+    "searchPlaceholder": "搜尋課程、語言、註冊或居留",
+    "groupTitle": "全部要點",
+    "tipLabel": "重點",
+    "tip": "學位、專業註冊、僱主聘用及工作居留各有條件，請按每一步要求準備。",
+    "cards": [
+      {
+        "tab": "study",
+        "title": "選州先行",
+        "region": "美國護理",
+        "desc": "<p>美國執照由各州護理委員會（BON）發，條件不一：學歷評估機構、英語分數、背景審查都可能不同。先定想在哪州考照和工作，再選課、選評估服務。</p>",
+        "group": "route",
+        "id": "pick-state",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ncsbn.org/nurse-licensure-guidance"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "升學銜接",
+        "region": "美國護理",
+        "desc": "<p>先選擬申領牌照州份 → 比較該州認可的 RN 課程 → 完成先修與臨床學習 → 達到州委員會及 NCLEX 要求 → 求職並另核合法工作身分。</p>",
+        "id": "study-route",
+        "group": "route"
+      },
+      {
+        "tab": "registration",
+        "title": "持證銜接",
+        "region": "美國護理",
+        "desc": "<p>向目標州護理委員會確認境外資格要求 → 按指定渠道驗證學歷／執照 → 完成適用語言及 NCLEX 等要求 → 取得州牌照 → 另辦僱主聘用與移民／工作程序。</p>",
+        "id": "licensed-route",
+        "group": "route"
+      },
+      {
+        "tab": "study",
+        "title": "課程院校",
+        "region": "美國護理",
+        "desc": "<p>RN 可有不同教育途徑，BSN、加速第二學位與 RN-to-BSN 的招生對象不同。RN-to-BSN 多供已有護士資格者進修，不能當成所有國際生首次考照途徑。以目標州委員會確認課程是否符合其教育要求。</p>",
+        "id": "courses",
+        "group": "course"
+      },
+      {
+        "tab": "study",
+        "title": "直入碩士",
+        "region": "美國護理",
+        "desc": "<p>Direct-entry MSN 給非護理學士唸，畢業可考 NCLEX-RN；國際生名額、先修課及能否辦學生身分逐校核對。</p>",
+        "group": "course",
+        "id": "direct-entry"
+      },
+      {
+        "tab": "study",
+        "title": "加速學士",
+        "region": "美國護理",
+        "desc": "<p>Accelerated BSN（ABSN）給已有其他學士的人，課程密集；國際生能否入讀、是否接受境外先修課，按學校規定。</p>",
+        "group": "course",
+        "id": "absn"
+      },
+      {
+        "tab": "study",
+        "title": "進修碩士",
+        "region": "美國護理",
+        "desc": "<p>一般 MSN、NP 等進階課程多要求已有美國 RN 執照才能做臨床；台灣護理師想「唸碩」通常要先考到 NCLEX 和州執照。</p>",
+        "group": "course",
+        "id": "advanced-msn"
+      },
+      {
+        "tab": "study",
+        "title": "NP進階",
+        "region": "美國護理",
+        "desc": "<p>NP、助產、麻醉護理等進階護理師屬另一類執照，2024 年 5 月全美年薪中位數 132,050 美元；要先有 RN 執照及研究生學歷。</p>",
+        "group": "course",
+        "id": "np",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.bls.gov/ooh/healthcare/nurse-anesthetists-nurse-midwives-and-nurse-practitioners.htm"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "入學要求",
+        "region": "美國護理",
+        "desc": "<p>按課程核對解剖、生理、微生物等先修課、成績、轉學分、語言及臨床資格；並查國際生是否可申請及是否可獲所需入學身分文件。不要將大學錄取等同州考照資格。</p>",
+        "id": "admission",
+        "group": "course"
+      },
+      {
+        "tab": "apply",
+        "title": "語言要求",
+        "region": "美國護理",
+        "desc": "<p>大學、州護理委員會與適用醫療工作者認證可能分別要求英語證據；接受考試與分數不可混用，也不能憑英文授課學位自行推定全部豁免。</p>",
+        "id": "language",
+        "group": "english"
+      },
+      {
+        "tab": "apply",
+        "title": "簽證英語",
+        "region": "美國護理",
+        "desc": "<p>辦工作簽證的 VisaScreen 證書，RN 英語要求例：IELTS Academic 總分 6.5、口說 7；TOEFL iBT 83、口說 26。HRSA 會更新對照表，以最新版為準。</p>",
+        "group": "english",
+        "id": "visa-english",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hrsa.gov/es/node/2744"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "州別英語",
+        "region": "美國護理",
+        "desc": "<p>考照用的英語要求由各州 BON 定，可能與 VisaScreen 不同，例如有州要求 IELTS 各單項不低於 6。兩邊分別核對。</p>",
+        "group": "english",
+        "id": "state-english"
+      },
+      {
+        "tab": "registration",
+        "title": "護士註冊",
+        "region": "美國護理",
+        "desc": "<p>NCSBN 說明各州自行發牌，RN 及 LPN／VN 的要求有別；NCLEX 是考試，不是移民簽證。境外學歷評估、背景審查及其他州別要求先向目標委員會確認。</p>",
+        "id": "registration",
+        "group": "license"
+      },
+      {
+        "tab": "registration",
+        "title": "學歷評估",
+        "region": "美國護理",
+        "desc": "<p>境外護理學歷要經州 BON 指定的機構評估，常見為 CGFNS 的 Credentials Evaluation Service；用途選錯會要重做，申請前先看目標州的指定服務。</p>",
+        "group": "license",
+        "id": "credential-eval",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ncsbn.org/null/null/internationally-educated-nurses"
+        }
+      },
+      {
+        "tab": "registration",
+        "title": "NCLEX台北",
+        "region": "美國護理",
+        "desc": "<p>NCLEX-RN 在台北、香港等國際考點有考場；先由州 BON 批准資格、收到 Authorization to Test 才能預約。國際考點另收預約費。</p>",
+        "group": "license",
+        "id": "nclex-taipei",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nclex.com/testing-locations.htm"
+        }
+      },
+      {
+        "tab": "registration",
+        "title": "考試形式",
+        "region": "美國護理",
+        "desc": "<p>NCLEX-RN 是電腦適應性考試，題數按作答表現調整。它只證明護理知識，不證明英語能力，也不是簽證。</p>",
+        "group": "license",
+        "id": "nclex-format",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nclex.com/"
+        }
+      },
+      {
+        "tab": "registration",
+        "title": "多州執照",
+        "region": "美國護理",
+        "desc": "<p>Nurse Licensure Compact 目前有 43 個州及屬地參與，主要居住州發的多州執照可在其他成員州執業；加州、紐約等未加入的州要另考照。</p>",
+        "group": "license",
+        "id": "nlc",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ncsbn.org/compacts/nurse-licensure-compact.page"
+        }
+      },
+      {
+        "tab": "work",
+        "title": "就業居留",
+        "region": "美國護理",
+        "desc": "<p>州牌照與工作／移民身分分開。受適用規則約束的醫療工作者還可能需要 health care worker certification；僱主申請、簽證類別、配額或排期另核，不把 NCLEX 合格寫成可立即赴美上班。</p>",
+        "id": "migration",
+        "primary": {
+          "label": "就業移民",
+          "href": "https://www.uscis.gov/working-in-the-united-states"
+        },
+        "group": "work"
+      },
+      {
+        "tab": "work",
+        "title": "簽證認證",
+        "region": "美國護理",
+        "desc": "<p>多數外國護士辦工作或移民簽證，須取得 health care worker certification（VisaScreen），內容含學歷、執照、英語審核。</p>",
+        "group": "work",
+        "id": "visascreen",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uscis.gov/sites/default/files/document/forms/i-905instr.pdf"
+        }
+      },
+      {
+        "tab": "work",
+        "title": "EB-3綠卡",
+        "region": "美國護理",
+        "desc": "<p>RN 屬勞工部 Schedule A Group I，僱主可免做 PERM 勞工證明，直接向 USCIS 遞 I-140；這是外國護士最常見的綠卡路線，要有醫院願意擔保。</p>",
+        "group": "work",
+        "id": "eb3",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-third-preference-eb-3"
+        }
+      },
+      {
+        "tab": "work",
+        "title": "排期等候",
+        "region": "美國護理",
+        "desc": "<p>EB-3 有年度名額，2023 年起長期排期（retrogression）。台灣出生者一般按 Rest of World 排；每月看國務院 Visa Bulletin，排期會前進也會倒退。</p>",
+        "group": "work",
+        "id": "visa-bulletin",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html"
+        }
+      },
+      {
+        "tab": "work",
+        "title": "H-1B少用",
+        "region": "美國護理",
+        "desc": "<p>H-1B 要求職位屬專業職業，一般 RN 職位多不符合；除少數須學士以上的職位外，不宜當主要路線。</p>",
+        "group": "work",
+        "id": "h1b"
+      },
+      {
+        "tab": "work",
+        "title": "收入水準",
+        "region": "美國護理",
+        "desc": "<p>2024 年 5 月全美 RN 年薪中位數 93,600 美元，各州、城市差距大；「美國賺」是真的，但生活成本和稅也要一起算。</p>",
+        "group": "work",
+        "id": "salary",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+        }
+      },
+      {
+        "tab": "work",
+        "title": "轉澳洲照",
+        "region": "美國護理",
+        "desc": "<p>在美國執業滿 1,800 小時（2017 年後計），可按澳洲 2025 年起的精簡途徑申請註冊；還要符合 NMBA 的學歷和其他條件。</p>",
+        "group": "work",
+        "id": "to-australia",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nursingmidwiferyboard.gov.au/News/2025-01-27-media-release-IQRN"
+        },
+        "secondary": {
+          "label": "澳洲護理",
+          "href": "/zh/nursing/australia/#iqrn-fast"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "申請材料",
+        "region": "美國護理",
+        "desc": "<p>所有相關院校成績、科目與實習資料、原註冊機構驗證、語言及州別文件；先確認州指定的驗證服務，再申請，避免選錯報告用途。</p>",
+        "id": "materials",
+        "group": "apply"
+      },
+      {
+        "tab": "apply",
+        "title": "申請時程",
+        "region": "美國護理",
+        "desc": "<p>先選州再選課與驗證服務；先修課、臨床名額、考試授權與簽證進度分開安排。學位學制不能當成取得工作或居留資格的全程時間。</p>",
+        "id": "timeline",
+        "group": "apply"
+      },
+      {
+        "tab": "apply",
+        "title": "申請流程",
+        "region": "美國護理",
+        "desc": "",
+        "id": "process",
+        "wide": true,
+        "group": "apply",
+        "steps": [
+          {
+            "label": "確認背景",
+            "key": "先看<em>走哪條路</em>",
+            "text": "是否持有護士資格、擬讀課程或直接認可。"
+          },
+          {
+            "label": "核對條件",
+            "key": "逐項對<em>認可與語言</em>",
+            "text": "專業認可、學歷、語言、臨床及可用申請渠道。"
+          },
+          {
+            "label": "準備文件",
+            "key": "按<em>權責分開</em>送件",
+            "text": "按院校、監管機構及本人／僱主權責送件。"
+          },
+          {
+            "label": "分段跟進",
+            "key": "錄取註冊<em>各自核對</em>",
+            "text": "錄取、註冊、聘用與居留各自核對結果。"
+          }
+        ]
+      },
+      {
+        "tab": "cost",
+        "title": "費用服務",
+        "region": "美國護理",
+        "desc": "<p>海外督導雙語世界｜招生部協助比較課程、核對入學條件、準備材料及跟進院校；註冊申請由本人、指定僱主或主管機構按規則辦理。</p><div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">安排</th></tr></thead><tbody><tr><th scope=\"row\">學費</th><td>依課程、入學年度與學生身分查學費；列明一年／全程及後續調整。</td></tr><tr><th scope=\"row\">生活實習</th><td>住宿、保險、交通、實習通勤或異地住宿；依城市與校方要求列支。</td></tr><tr><th scope=\"row\">資格考核</th><td>語言考試、文件驗證、認證翻譯、註冊、所需補修／考核與簽證由相關機構收費，依適用程序查價。</td></tr><tr><th scope=\"row\">申請服務</th><td>非香港院校申請沿用免費代辦安排，按一級／二級代理及校方允許渠道確認；獨立諮詢與其他委託另議。</td></tr><tr><th scope=\"row\">其他委託</th><td>語言與學習輔導、註冊文件準備及求職協助按範圍另行報價；個別移民及專業資格意見由相應合資格人士處理。</td></tr></tbody></table></div>",
+        "id": "fees",
+        "wide": true,
+        "group": "cost"
+      },
+      {
+        "tab": "sources",
+        "title": "官方資料",
+        "region": "美國護理",
+        "desc": "<p><a href=\"https://www.ncsbn.org/nurse-licensure-guidance\" target=\"_blank\" rel=\"noopener\">州別要求 ↗</a> · <a href=\"https://www.ncsbn.org/null/null/internationally-educated-nurses\" target=\"_blank\" rel=\"noopener\">海外護士 ↗</a> · <a href=\"https://www.uscis.gov/sites/default/files/document/forms/i-905instr.pdf\" target=\"_blank\" rel=\"noopener\">認證說明 ↗</a></p><p><a href=\"https://www.uscis.gov/working-in-the-united-states\" target=\"_blank\" rel=\"noopener\">就業移民 ↗</a></p>",
+        "id": "sources",
+        "wide": true,
+        "group": "cost"
+      }
+    ],
+    "footer": "資料核查：2026 年 12 月 4 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。",
+    "groups": [
+      {
+        "id": "route",
+        "label": "兩條路線",
+        "desc": "先選州，再分已有執照或重新唸書",
+        "heroNote": "各州自行發照",
+        "anchor": "sec-route"
+      },
+      {
+        "id": "course",
+        "label": "課程院校",
+        "desc": "直入碩士、加速學士與進階護理",
+        "heroNote": "唸碩多要先有 RN",
+        "anchor": "sec-course"
+      },
+      {
+        "id": "english",
+        "label": "英語要求",
+        "desc": "VisaScreen 與州 BON 分開核對",
+        "heroNote": "IELTS 6.5／口說 7",
+        "anchor": "sec-english"
+      },
+      {
+        "id": "license",
+        "label": "考照執照",
+        "desc": "學歷評估、NCLEX 與多州執照",
+        "heroNote": "台北有 NCLEX 考場",
+        "anchor": "sec-license"
+      },
+      {
+        "id": "work",
+        "label": "就業居留",
+        "desc": "VisaScreen、EB-3、排期與收入",
+        "heroNote": "綠卡靠僱主擔保",
+        "anchor": "sec-work"
+      },
+      {
+        "id": "apply",
+        "label": "申請準備",
+        "desc": "材料、時程與流程",
+        "heroNote": "按段跟進",
+        "anchor": "sec-apply"
+      },
+      {
+        "id": "cost",
+        "label": "費用資料",
+        "desc": "服務安排與官方入口",
+        "heroNote": "第三方費另計",
+        "anchor": "sec-cost"
+      }
+    ]
+  },
+  "review": {
+    "date": "2026-11-26",
+    "peerReferences": [
+      {
+        "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
+        "scope": "英國課程、選校、入學與職涯的編排。"
+      },
+      {
+        "url": "https://www.acic.com.tw/Nursing%20Regional.cfm",
+        "scope": "護理課程背景分類、院校與抵免問題，沿用本次總覽修訂已閱讀記錄。"
+      },
+      {
+        "url": "https://www.urwinner.net/agent/US/mcphsnursing.htm",
+        "scope": "美國第二學位、先修課與文件分類；不採其考照、薪酬與移民宣傳。"
+      },
+      {
+        "url": "https://educaregermany.de/faq-haufig-gestellte-fragen/",
+        "scope": "德國護理培訓、語言及抵埗支援的服務分類；不採其報價。"
+      }
+    ],
+    "officialSources": [
+      {
+        "label": "州別要求",
+        "url": "https://www.ncsbn.org/nurse-licensure-guidance"
+      },
+      {
+        "label": "海外護士",
+        "url": "https://www.ncsbn.org/null/null/internationally-educated-nurses"
+      },
+      {
+        "label": "認證說明",
+        "url": "https://www.uscis.gov/sites/default/files/document/forms/i-905instr.pdf"
+      },
+      {
+        "label": "就業移民",
+        "url": "https://www.uscis.gov/working-in-the-united-states"
+      }
+    ],
+    "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
+  }
 }

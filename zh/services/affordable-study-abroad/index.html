@@ -90,6 +90,20 @@
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>平價留學</h2></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="choice">出國目的</button><button type="button" class="cd-tab" data-tab="short">旅行交流</button><button type="button" class="cd-tab" data-tab="study">低費升學</button><button type="button" class="cd-tab" data-tab="fund">獎學資助</button><button type="button" class="cd-tab" data-tab="budget">全程預算</button><button type="button" class="cd-tab" data-tab="service">規劃服務</button><input class="cd-search" type="search" placeholder="搜尋目的、資格、預算" aria-label="搜尋"></div>
@@ -311,11 +325,11 @@
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="service" id="topic-5">
+<article class="cd-card cd-wide cd-flow" data-tab="service" id="topic-5">
 <div class="cd-top"><span class="cd-region">規劃服務</span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol><li>說明真正目的、護照與現居地、時間及可用預算。</li><li>短遊核對入境與行程；交流核對學籍；升學核對課程與資助。</li><li>取得逐項費用、付款及退款條款。</li><li>確認能承擔後準備真實材料，完成相應審核。</li><li>結果與資金安排確認後，再完成行前預訂。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">說明目的</span></div><div class="fn-key">先講<em>目的與預算</em></div><p>說明真正目的、護照與現居地、時間及可用預算。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">分類核對</span></div><div class="fn-key">短遊交流<em>升學各核</em></div><p>短遊核對入境與行程；交流核對學籍；升學核對課程與資助。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">費用條款</span></div><div class="fn-key">拿到<em>逐項費用</em></div><p>取得逐項費用、付款及退款條款。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">準備材料</span></div><div class="fn-key">能承擔<em>再準備</em></div><p>確認能承擔後準備真實材料，完成相應審核。</p></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">行前預訂</span></div><div class="fn-key">結果確認<em>再預訂</em></div><p>結果與資金安排確認後，再完成行前預訂。</p></li></ol></div>
 
 
 

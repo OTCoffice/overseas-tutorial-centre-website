@@ -109,6 +109,20 @@
 .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd-grid{grid-template-columns:1fr}.cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>首爾親子</h2><p>首爾親子 K-Pop 舞蹈、妝髮及拍攝體驗比較與預訂協助。按孩子年齡、舞蹈程度、日期及預算確認活動、家長陪同與照片使用條款。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="ref">資料提醒</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -146,11 +160,11 @@
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="cost" id="section-5">
+<article class="cd-card cd-wide cd-flow" data-tab="cost" id="section-5">
 <div class="cd-top"><span class="cd-region">首爾親子</span><span class="cd-badge">05</span></div>
 <h3>流程費用</h3>
 
-<div class="cd-desc"><ol><li>提供年齡、日期、人數、興趣與預算。</li><li>比較可參加項目，向承辦方確認年齡、陪同、語言及拍攝安排。</li><li>書面列明套餐、總價、收款方、包含內容與取消條款，由家長確認。</li><li>按授權協助預訂，整理地址、抵達時間、聯絡方式及作品交付安排。</li></ol><div class="table-wrap"><table><thead><tr><th>項目</th><th>費用安排</th></tr></thead><tbody><tr><td>初步諮詢</td><td>免費了解需求與可協助範圍。</td></tr><tr><td>正式比較、聯絡及預訂協助</td><td>按項目數、聯絡與修改範圍書面報價；可免費辦理的項目會在委託前列明，未確認前不收費。</td></tr><tr><td>活動及旅行支出</td><td>舞蹈、妝髮、服裝、拍攝、加購照片、交通、住宿與保險等另計，按供應商正式報價。</td></tr></tbody></table></div></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:4"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供資料</span></div><div class="fn-key">年齡<em>日期預算</em></div><p>提供年齡、日期、人數、興趣與預算。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">比較項目</span></div><div class="fn-key">問清<em>陪同語言</em></div><p>比較可參加項目，向承辦方確認年齡、陪同、語言及拍攝安排。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">書面確認</span></div><div class="fn-key">總價<em>取消條款</em></div><p>書面列明套餐、總價、收款方、包含內容與取消條款，由家長確認。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">協助預訂</span></div><div class="fn-key">整理<em>抵達聯絡</em></div><p>按授權協助預訂，整理地址、抵達時間、聯絡方式及作品交付安排。</p></li></ol><div class="table-wrap"><table><thead><tr><th>項目</th><th>費用安排</th></tr></thead><tbody><tr><td>初步諮詢</td><td>免費了解需求與可協助範圍。</td></tr><tr><td>正式比較、聯絡及預訂協助</td><td>按項目數、聯絡與修改範圍書面報價；可免費辦理的項目會在委託前列明，未確認前不收費。</td></tr><tr><td>活動及旅行支出</td><td>舞蹈、妝髮、服裝、拍攝、加購照片、交通、住宿與保險等另計，按供應商正式報價。</td></tr></tbody></table></div></div>
 <div class="cd-note"><b>提醒：</b>各項取消、改期、遲到、未到場與退款安排按預訂條款確認。OTC 委託費的取消規則及服務時間另於委託前列明。</div>
 
 </article>

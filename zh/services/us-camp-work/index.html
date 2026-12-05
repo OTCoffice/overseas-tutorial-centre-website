@@ -129,6 +129,20 @@ body.us-camp-work-page .footer-inner,body.us-camp-work-page .footer-inner p,body
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>營地工作</h2><p>比較營地輔導員與後勤崗位、申請資格、機構角色、費用退款及行前安排。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="roles">崗位</button><button type="button" class="cd-tab" data-tab="eligibility">資格</button><button type="button" class="cd-tab" data-tab="orgs">機構</button><button type="button" class="cd-tab" data-tab="fees">費用</button><button type="button" class="cd-tab" data-tab="apply">申請</button><button type="button" class="cd-tab" data-tab="support">支援</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -222,11 +236,11 @@ body.us-camp-work-page .footer-inner,body.us-camp-work-page .footer-inner p,body
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="process">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="process">
 <div class="cd-top"><span class="cd-region"></span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol><li><strong>確認方向：</strong>選帶隊或後勤，核對資格、英語及可完整工作時段。</li><li><strong>比較方案：</strong>讀清營地、sponsor、職責、食宿、費用及退款條款。</li><li><strong>材料面試：</strong>按真實經歷準備活動帶領、兒童相處、團隊合作及突發情況的例子。</li><li><strong>錄用確認：</strong>保存工作合約，完成 sponsor 審核與文件；簽證按受理機關流程辦理。</li><li><strong>行前報到：</strong>核對保險、抵達交通、培訓、住宿及緊急聯絡方式。</li></ol></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">確認方向</span></div><div class="fn-key">帶隊<em>或後勤</em></div><p>選帶隊或後勤，核對資格、英語及可完整工作時段。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">比較方案</span></div><div class="fn-key">讀清<em>退款條款</em></div><p>讀清營地、sponsor、職責、食宿、費用及退款條款。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">材料面試</span></div><div class="fn-key">準備<em>真實例子</em></div><p>按真實經歷準備活動帶領、兒童相處、團隊合作及突發情況的例子。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">錄用確認</span></div><div class="fn-key">保存<em>工作合約</em></div><p>保存工作合約，完成 sponsor 審核與文件；簽證按受理機關流程辦理。</p></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">行前報到</span></div><div class="fn-key">核對<em>保險交通</em></div><p>核對保險、抵達交通、培訓、住宿及緊急聯絡方式。</p></li></ol></div>
 
 
 </article>

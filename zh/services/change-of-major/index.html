@@ -101,6 +101,20 @@
 .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd-grid{grid-template-columns:1fr}.cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>轉專業</h2><p>校內轉專業與轉學院諮詢：比較課程、申請期限、先修課、學分抵免及剩餘修業時間，以 UBC 保育方向為例。初步諮詢免費，後續按服務範圍書面報價。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -138,11 +152,11 @@
 <div class="cd-note"><b>提醒：</b>帳號及最終提交由學生本人掌握；錄取、學分認定及畢業要求由院校決定。不代做課業、考試或虛構轉科理由，不保證轉入、抵免或職業結果。</div>
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="process">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="process">
 <div class="cd-top"><span class="cd-region">轉專業</span><span class="cd-badge">05</span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol><li>提供目前院校、專業與年級、目標方向、已修課程、希望轉入的學期及最近截止日。</li><li>向接收學院確認申請類別、期限、先修課與學分抵免規定。</li><li>比較剩餘課程、修業時間與預算，決定是否申請；如需 OTC 協助，先書面確認服務範圍與費用。</li><li>按時間表準備及提交材料，保存校方回覆，跟進補件。</li><li>取得結果後核對新課程要求、已認定學分、選課及國際生手續。</li></ol><p>初次聯絡不用提供證件號碼。成績資料可先遮去姓名及學號；如需完整文件，會另行說明用途。</p><p>國際生官方參考：<a href="https://students.ubc.ca/international-student-guide/study-permits/">UBC 學習許可指引</a> · <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/change-schools.html">IRCC 更換學校或課程</a>。資料核對：2026-11-18。</p></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供現況</span></div><div class="fn-key">說清<em>目標與截止日</em></div><p>提供目前院校、專業與年級、目標方向、已修課程、希望轉入的學期及最近截止日。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">問接收院</span></div><div class="fn-key">確認<em>學分抵免</em></div><p>向接收學院確認申請類別、期限、先修課與學分抵免規定。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">比較取捨</span></div><div class="fn-key">算好<em>時間與預算</em></div><p>比較剩餘課程、修業時間與預算，決定是否申請；如需 OTC 協助，先書面確認服務範圍與費用。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">提交材料</span></div><div class="fn-key">按時間表<em>跟進補件</em></div><p>按時間表準備及提交材料，保存校方回覆，跟進補件。</p></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">結果銜接</span></div><div class="fn-key">核對<em>新課程要求</em></div><p>取得結果後核對新課程要求、已認定學分、選課及國際生手續。</p></li></ol><p>初次聯絡不用提供證件號碼。成績資料可先遮去姓名及學號；如需完整文件，會另行說明用途。</p><p>國際生官方參考：<a href="https://students.ubc.ca/international-student-guide/study-permits/">UBC 學習許可指引</a> · <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/change-schools.html">IRCC 更換學校或課程</a>。資料核對：2026-11-18。</p></div>
 
 <div class="cd-btns"><a class="cd-p" href="https://students.ubc.ca/international-student-guide/study-permits/" rel="noopener" target="_blank">官方頁 ↗</a></div>
 </article>

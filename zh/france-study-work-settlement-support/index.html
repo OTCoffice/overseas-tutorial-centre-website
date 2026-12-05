@@ -119,6 +119,20 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-step-flow">
+html:root body:is(body,#otc-compact-layout) .fn-steps{display:grid;grid-template-columns:repeat(var(--fn-n,5),minmax(0,1fr));gap:10px;margin:4px 0 10px!important;padding:0!important;list-style:none}
+html:root body:is(body,#otc-compact-layout) .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px!important;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .fn-no{display:inline-block;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fn-label{font-size:12px!important;color:#364152;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .fn-key em{font-style:normal;color:#74333a;font-size:inherit!important;font-weight:inherit}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow .cd-btns{display:none!important}
+html:root body:is(body,#otc-compact-layout) .fn-step p{font-size:12px!important;line-height:1.6!important;color:#5b6472;margin:0 0 8px!important}
+html:root body:is(body,#otc-compact-layout) .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
+html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>法國留學</h2><p>法國本科、碩士與語言課程申請，涵蓋選校、文書、Alternance 學徒制、求職、抵法生活與費用說明。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="study">選校</button><button type="button" class="cd-tab" data-tab="apply">申請</button><button type="button" class="cd-tab" data-tab="alternance">學徒</button><button type="button" class="cd-tab" data-tab="aps">APS轉身分</button><button type="button" class="cd-tab" data-tab="career">就業</button><button type="button" class="cd-tab" data-tab="life">生活</button><button type="button" class="cd-tab" data-tab="fees">費用</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
@@ -232,11 +246,11 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 
 
 </article>
-<article class="cd-card cd-wide" data-tab="apply" id="process">
+<article class="cd-card cd-wide cd-flow" data-tab="apply" id="process">
 <div class="cd-top"><span class="cd-region"></span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol><li>提供學歷、成績概況、語言、目標專業、入學年及預算，確認服務範圍。</li><li>比較院校與文憑，核對申請渠道、招生輪次與截止日期。</li><li>整理文書、推薦與指定材料，完成申請、面試及補件。</li><li>核對錄取條件、訂金、退款與入學安排；學徒項目另確認企業合約。</li><li>按所在地流程完成簽證準備，安排住宿、抵達與註冊。</li></ol><p>2027 入學日程按各校當期公告建立，不把上一年度截止日直接沿用。</p></div>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提供背景</span></div><div class="fn-key">先定<em>服務範圍</em></div><p>提供學歷、成績概況、語言、目標專業、入學年及預算，確認服務範圍。</p></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">比較院校</span></div><div class="fn-key">核對<em>渠道與截止</em></div><p>比較院校與文憑，核對申請渠道、招生輪次與截止日期。</p></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">完成申請</span></div><div class="fn-key">文書<em>面試補件</em></div><p>整理文書、推薦與指定材料，完成申請、面試及補件。</p></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">核對錄取</span></div><div class="fn-key">學徒另核<em>企業合約</em></div><p>核對錄取條件、訂金、退款與入學安排；學徒項目另確認企業合約。</p></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">簽證抵法</span></div><div class="fn-key">安排<em>住宿註冊</em></div><p>按所在地流程完成簽證準備，安排住宿、抵達與註冊。</p></li></ol><p>2027 入學日程按各校當期公告建立，不把上一年度截止日直接沿用。</p></div>
 
 
 
@@ -400,19 +414,19 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <style id="fr-nat-css">
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-lead{font-size:13px!important;color:#5b6472;margin:0 0 12px}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:0 0 12px;padding:0;list-style:none}
-html:root body:is(body,#otc-compact-layout) .fr-nat .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #dfe3e8;border-radius:6px;padding:10px 11px;margin:0}
-html:root body:is(body,#otc-compact-layout) .fr-nat .fn-no{display:inline-block;align-self:flex-start;background:#1b263d;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
+html:root body:is(body,#otc-compact-layout) .fr-nat .fn-step{display:flex;flex-direction:column;background:#fff;border:1px solid #e4dcc8;border-radius:6px;padding:10px 11px;margin:0}
+html:root body:is(body,#otc-compact-layout) .fr-nat .fn-no{display:inline-block;align-self:flex-start;background:#1b263d;box-shadow:0 2px 0 #ae9340;color:#fff;font-size:11px!important;font-weight:700;line-height:1;padding:3px 5px;border-radius:3px;margin:0 6px 0 0}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-label{font-size:12px!important;color:#364152;font-weight:600}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-key{font-size:14px!important;font-weight:700;color:#1b263d;margin:8px 0 6px;line-height:1.35}
-html:root body:is(body,#otc-compact-layout) .fr-nat .fn-key em{font-style:normal;color:#b5272d}
+html:root body:is(body,#otc-compact-layout) .fr-nat .fn-key em{font-style:normal;color:#74333a}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-step p{font-size:12px!important;line-height:1.6;color:#5b6472;margin:0 0 8px}
-html:root body:is(body,#otc-compact-layout) .fr-nat .fn-tag{margin-top:auto;display:block;text-align:center;background:#eef0f3;color:#364152;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
+html:root body:is(body,#otc-compact-layout) .fr-nat .fn-tag{margin-top:auto;display:block;text-align:center;background:#f9f6ee;border:1px solid #e4dcc8;color:#1b263d;font-size:11px!important;font-weight:600;border-radius:3px;padding:4px 6px}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-tag a{color:inherit;font-weight:600;text-decoration:none}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panels{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel{border-radius:6px;padding:11px 13px;border:1px solid #d6dde8;background:#f1f4f9}
-html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel.warn{background:#fbf2f1;border-color:#ecd3d0}
+html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel{border-radius:6px;padding:11px 13px;border:1px solid #e4dcc8;background:#f9f6ee}
+html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel.warn{background:#f7efef;border-color:#e3cfd1}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel h3{font-size:13px!important;font-weight:700;color:#1b263d;margin:0 0 6px}
-html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel.warn h3{color:#b5272d}
+html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel.warn h3{color:#74333a}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel p,html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel li{font-size:12px!important;line-height:1.65;color:#364152;margin:0}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-panel ul{margin:0;padding-left:16px}
 html:root body:is(body,#otc-compact-layout) .fr-nat .fn-src{font-size:11px!important;color:#7a808a;margin:8px 0 0}

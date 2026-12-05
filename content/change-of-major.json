@@ -155,14 +155,41 @@
         "badge": "05",
         "title": "申請流程",
         "chips": [],
-        "desc": "<ol><li>提供目前院校、專業與年級、目標方向、已修課程、希望轉入的學期及最近截止日。</li><li>向接收學院確認申請類別、期限、先修課與學分抵免規定。</li><li>比較剩餘課程、修業時間與預算，決定是否申請；如需 OTC 協助，先書面確認服務範圍與費用。</li><li>按時間表準備及提交材料，保存校方回覆，跟進補件。</li><li>取得結果後核對新課程要求、已認定學分、選課及國際生手續。</li></ol><p>初次聯絡不用提供證件號碼。成績資料可先遮去姓名及學號；如需完整文件，會另行說明用途。</p><p>國際生官方參考：<a href=\"https://students.ubc.ca/international-student-guide/study-permits/\">UBC 學習許可指引</a> · <a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/change-schools.html\">IRCC 更換學校或課程</a>。資料核對：2026-11-18。</p>",
+        "desc": "<p>初次聯絡不用提供證件號碼。成績資料可先遮去姓名及學號；如需完整文件，會另行說明用途。</p><p>國際生官方參考：<a href=\"https://students.ubc.ca/international-student-guide/study-permits/\">UBC 學習許可指引</a> · <a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/change-schools.html\">IRCC 更換學校或課程</a>。資料核對：2026-11-18。</p>",
         "noteLabel": "",
         "note": "",
         "wide": true,
         "primary": {
           "label": "UBC 學習許可指引 ↗",
           "href": "https://students.ubc.ca/international-student-guide/study-permits/"
-        }
+        },
+        "steps": [
+          {
+            "label": "提供現況",
+            "key": "說清<em>目標與截止日</em>",
+            "text": "提供目前院校、專業與年級、目標方向、已修課程、希望轉入的學期及最近截止日。"
+          },
+          {
+            "label": "問接收院",
+            "key": "確認<em>學分抵免</em>",
+            "text": "向接收學院確認申請類別、期限、先修課與學分抵免規定。"
+          },
+          {
+            "label": "比較取捨",
+            "key": "算好<em>時間與預算</em>",
+            "text": "比較剩餘課程、修業時間與預算，決定是否申請；如需 OTC 協助，先書面確認服務範圍與費用。"
+          },
+          {
+            "label": "提交材料",
+            "key": "按時間表<em>跟進補件</em>",
+            "text": "按時間表準備及提交材料，保存校方回覆，跟進補件。"
+          },
+          {
+            "label": "結果銜接",
+            "key": "核對<em>新課程要求</em>",
+            "text": "取得結果後核對新課程要求、已認定學分、選課及國際生手續。"
+          }
+        ]
       },
       {
         "id": "fees",
