@@ -1,0 +1,632 @@
+{
+ "items": [
+  [
+   "選校定位",
+   "對照背景排課程。"
+  ],
+  [
+   "申請遞交",
+   "分輪網申與跟進。"
+  ],
+  [
+   "文書推薦",
+   "動機信與推薦信。"
+  ],
+  [
+   "語言簽證",
+   "雅思與預註冊。"
+  ]
+ ],
+ "related": "/zh/universities/italy/",
+ "relatedName": "意大利",
+ "feeScope": "意大利公立大學不付佣金，OTC 按服務範圍報價，開始前書面確認。",
+ "thirdPartyCosts": "學校申請費、語言考試、翻譯認證、簽證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證錄取或獎學金；申請以學生本人帳號遞交，資料由本人確認。",
+ "socialImageVersion": "v=20261205-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-05",
+ "slug": "torvergata-university",
+ "name": "羅馬二大",
+ "sub": "Tor Vergata University of Rome｜經管・理工・生物・學費・簽證",
+ "summary": "羅馬二大申請：QS 2027 全球第 342，十年升 137 位，工商管理、經濟商法、生物技術、ICT 等英語碩士，分輪申請和 DELPHI 系統，學費約 €1,000–2,500，一年制碩士，學生簽證。",
+ "summaryZh": "羅馬二大：QS 342，英語碩士、分輪申請、學費、學簽。",
+ "audience": "想在羅馬讀經管、理工、生物類英語碩士，預算有限的學生。",
+ "materials": "本科學校及專業、成績單、英語成績、計劃入學年份。",
+ "english": "TOR VERGATA UNIVERSITY OF ROME",
+ "line": "Economics / Science / Biotech",
+ "path": "/zh/universities/italy/tor-vergata-university/",
+ "titleZh": "羅馬二大申請｜英語碩士、分輪申請、學費獎學金、意大利學簽｜海外督導 OTC",
+ "shareImageZh": "/assets/social/torvergata-university-share-20261205.png",
+ "intro": "羅馬二大（Tor Vergata）1982 年建校，QS 2027 全球第 342，十年升了 137 位。英語碩士覆蓋經管、理工、生命科學，部分課程分三輪申請，越早名額越多。理科碩士學費約每年 €1,000，經管約 €2,500，在羅馬讀書的性價比高。本頁每項附官方連結。",
+ "groups": [
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、歷史與強項",
+   "heroNote": "QS 2027 第 342",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "prog",
+   "label": "熱門方向",
+   "desc": "經管、生物、ICT 與物理",
+   "heroNote": "約 21 個英語碩士",
+   "anchor": "sec-prog"
+  },
+  {
+   "id": "apply",
+   "label": "申請流程",
+   "desc": "輪次、系統、評審與預註冊",
+   "heroNote": "分三輪",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "fees",
+   "label": "學費獎學",
+   "desc": "學費參考與獎學金",
+   "heroNote": "約 €1,000 起",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "visa",
+   "label": "簽證生活",
+   "desc": "資金、保險、居留與材料",
+   "heroNote": "資金 €10,180／年",
+   "anchor": "sec-visa"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "世界排名",
+   "全球",
+   "<p>QS 2027 全球第 342，比 2017 年第 479 升 137 位，是意大利進步最快的大學之一。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "QS 342",
+     "升 137 位"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sapere.virgilio.it/scuola/mondo-scuola/classifica-migliori-universita-qs-2027-record-per-italia"
+    },
+    "id": "tv-0"
+   }
+  ],
+  [
+   "學校概況",
+   "年輕大學",
+   "歷史",
+   "<p>1982 年建校，在羅馬東南郊，校園大、設施新。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "1982 年",
+     "羅馬"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/universities/902"
+    },
+    "id": "tv-1"
+   }
+  ],
+  [
+   "學校概況",
+   "經濟學院",
+   "強項",
+   "<p>經濟學院英語課程多，有歐洲經濟與商法、國際發展等項目。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "經濟",
+     "英語課多"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/16331/european-economy-and-business-law.html"
+    },
+    "id": "tv-2"
+   }
+  ],
+  [
+   "學校概況",
+   "物理數據",
+   "強項",
+   "<p>物理有基礎相互作用、複雜系統與大數據等英語碩士。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "物理",
+     "大數據"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/373343/physics-of-complex-systems-and-big-data.html"
+    },
+    "id": "tv-3"
+   }
+  ],
+  [
+   "學校概況",
+   "英語碩士",
+   "課程",
+   "<p>英語授課碩士約 21 個，覆蓋經管、理工、生命科學。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "約 21 個",
+     "理工經管"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/universities/902"
+    },
+    "noteLabel": "說明",
+    "note": "第三方統計，以學校課程目錄為準。",
+    "id": "tv-4"
+   }
+  ],
+  [
+   "學校概況",
+   "政府合作",
+   "獎學金",
+   "<p>是意大利外交部「投資你的天賦」獎學金合作大學。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "外交部",
+     "合作校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma2.it/en/contenuto/invest_your_talent_in_italy"
+    },
+    "id": "tv-5"
+   }
+  ],
+  [
+   "熱門方向",
+   "工商管理",
+   "經管",
+   "<p>工商管理碩士，6 個專業方向加一個跨學科方向。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "6 個方向",
+     "英語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/16328/business-administration.html"
+    },
+    "id": "tv-6"
+   }
+  ],
+  [
+   "熱門方向",
+   "經濟商法",
+   "經管",
+   "<p>歐洲經濟與商法碩士（EEBL），經濟結合法律、管理和統計。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "經濟法律",
+     "兩年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/16331/european-economy-and-business-law.html"
+    },
+    "id": "tv-7"
+   }
+  ],
+  [
+   "熱門方向",
+   "生物技術",
+   "生命",
+   "<p>工業與健康生物技術碩士，2026/27 分三輪申請。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "三輪",
+     "生物"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://biotechnology.uniroma2.it/wp-content/uploads/2026/02/Call-_-Biotechnology-for-Industry-and-Health_2026-2027_EN.pdf"
+    },
+    "id": "tv-8"
+   }
+  ],
+  [
+   "熱門方向",
+   "互聯網",
+   "工程",
+   "<p>ICT 與互聯網工程碩士，英語授課。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "ICT",
+     "工程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma2.it/allegato/53479/contenuto/ict-and-internet-engineering-aa-2023-20241955"
+    },
+    "id": "tv-9"
+   }
+  ],
+  [
+   "熱門方向",
+   "複雜系統",
+   "理科",
+   "<p>物理學複雜系統與大數據方向，兩年制。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "大數據",
+     "物理"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/373343/physics-of-complex-systems-and-big-data.html"
+    },
+    "id": "tv-10"
+   }
+  ],
+  [
+   "熱門方向",
+   "運動健康",
+   "健康",
+   "<p>運動與健康促進碩士，2026/27 有英語招生通知。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "運動",
+     "健康"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma2.it/allegato/59016/contenuto/sport-and-health-promotion-aa-2026-2027"
+    },
+    "id": "tv-11"
+   }
+  ],
+  [
+   "申請流程",
+   "分輪申請",
+   "時間",
+   "<p>部分碩士分三輪申請，越早申請名額越多。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "三輪",
+     "早申"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://biotechnology.uniroma2.it/wp-content/uploads/2026/02/Call-_-Biotechnology-for-Industry-and-Health_2026-2027_EN.pdf"
+    },
+    "id": "tv-12"
+   }
+  ],
+  [
+   "申請流程",
+   "系統驗證",
+   "流程",
+   "<p>申請要在學校 DELPHI 系統驗證後才會進入評審。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "DELPHI",
+     "先驗證"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma2.it/allegato/59016/contenuto/sport-and-health-promotion-aa-2026-2027"
+    },
+    "id": "tv-13"
+   }
+  ],
+  [
+   "申請流程",
+   "委員評審",
+   "評審",
+   "<p>截止後由課程委員會評審材料，再發錄取結果。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "截止後審",
+     "委員會"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma2.it/allegato/59016/contenuto/sport-and-health-promotion-aa-2026-2027"
+    },
+    "id": "tv-14"
+   }
+  ],
+  [
+   "申請流程",
+   "申請繳費",
+   "費用",
+   "<p>申請費經 PagoPA 系統繳付，可線上或線下付款。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "PagoPA",
+     "線上付"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://biotechnology.uniroma2.it/wp-content/uploads/2025/03/EN_Call_Biotechnology_2025_2026.pdf"
+    },
+    "id": "tv-15"
+   }
+  ],
+  [
+   "申請流程",
+   "預註冊",
+   "簽證",
+   "<p>錄取後在 Universitaly 選羅馬二大和被錄取的課程做預註冊。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "Universitaly",
+     "選對課程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://biotechnology.uniroma2.it/?p=84"
+    },
+    "id": "tv-16"
+   }
+  ],
+  [
+   "申請流程",
+   "英語證明",
+   "語言",
+   "<p>英語授課碩士要英語成績，具體分數看各課程通知。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "看通知",
+     "英語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma2.it/allegato/53798/contenuto/science-in-biotechnology-aa-2024-20252054"
+    },
+    "secondary": {
+     "label": "雅思課程",
+     "href": "/zh/services/ielts-coaching/"
+    },
+    "id": "tv-17"
+   }
+  ],
+  [
+   "學費獎學",
+   "理科學費",
+   "參考",
+   "<p>物理、生物技術等碩士國際生學費約每年 €1,000（第三方資料）。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "約 €1,000",
+     "理科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/373342/physics-of-fundamental-interactions-and-experimental-techniques.html"
+    },
+    "noteLabel": "說明",
+    "note": "以學校學費規定為準。",
+    "id": "tv-18"
+   }
+  ],
+  [
+   "學費獎學",
+   "經管學費",
+   "參考",
+   "<p>工商管理、歐洲經濟商法約每年 €2,500，部分國籍 €5,250（第三方資料）。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€2,500",
+     "按國籍"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/16328/business-administration.html"
+    },
+    "noteLabel": "說明",
+    "note": "以學校學費規定為準。",
+    "id": "tv-19"
+   }
+  ],
+  [
+   "學費獎學",
+   "發展經濟",
+   "一年制",
+   "<p>國際發展經濟與合作碩士（MESCI）一年制，學費 €7,000，優秀者減半，2026 年 10 月 15 日截止。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€7,000",
+     "減半"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://inomics.com/it/program/master-in-development-economics-and-international-cooperation-mesci-university-of-rome-tor-vergata-1554385"
+    },
+    "id": "tv-20"
+   }
+  ],
+  [
+   "學費獎學",
+   "公共採購",
+   "一年制",
+   "<p>國際公共採購管理碩士，一年制，學費約 €10,000。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€10,000",
+     "一年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mastersportal.com/studies/72318/public-procurement-management.html"
+    },
+    "id": "tv-21"
+   }
+  ],
+  [
+   "學費獎學",
+   "投資天賦",
+   "政府",
+   "<p>外交部「投資你的天賦」獎學金，面向指定國家學生。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "外交部",
+     "指定國家"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma2.it/en/contenuto/invest_your_talent_in_italy"
+    },
+    "id": "tv-22"
+   }
+  ],
+  [
+   "學費獎學",
+   "大區助學",
+   "拉齊奧",
+   "<p>拉齊奧大區 LazioDisco 按家庭經濟發助學金。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "LazioDisco",
+     "按經濟"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma1.it/trasparenza/sites/default/files/bando_IUPALS_.pdf"
+    },
+    "id": "tv-23"
+   }
+  ],
+  [
+   "簽證生活",
+   "資金證明",
+   "簽證",
+   "<p>2026/27 和 2027/28 學年，學生簽證資金證明為每年 €10,179.85（每月 €783.06），比往年 €6,947 大幅提高。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "€10,180／年",
+     "新標準"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/"
+    },
+    "id": "tv-24"
+   }
+  ],
+  [
+   "簽證生活",
+   "簽證截止",
+   "簽證",
+   "<p>各使館大學註冊類學生簽證一般受理到該學年 11 月 30 日；9 月開學要提早辦，最好暑假前遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "11 月 30 日",
+     "提早辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbudapest.esteri.it/it/?p=555"
+    },
+    "id": "tv-25"
+   }
+  ],
+  [
+   "簽證生活",
+   "醫療保險",
+   "簽證",
+   "<p>辦學生簽證要附醫療保險，入境後可按規定購買或登記意大利國家醫保。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "簽證必備",
+     "入境續保"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbelgrado.esteri.it/wp-content/uploads/2026/07/VISTO-PER-STUDIO-2026-27-IMMATRICOLAZIONE-ENG-FINALE.rev_.pdf"
+    },
+    "id": "tv-26"
+   }
+  ],
+  [
+   "簽證生活",
+   "居留許可",
+   "入境",
+   "<p>入境後 8 天內要申請居留許可，可在意大利郵局遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "8 天內",
+     "郵局遞交"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/international-student-office"
+    },
+    "id": "tv-27"
+   }
+  ],
+  [
+   "簽證生活",
+   "材料認證",
+   "簽證",
+   "<p>學歷、成績單要翻譯認證，按課程通知上傳。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "翻譯認證",
+     "按通知"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://biotechnology.uniroma2.it/?p=84"
+    },
+    "id": "tv-28"
+   }
+  ],
+  [
+   "簽證生活",
+   "學生手冊",
+   "生活",
+   "<p>學校每年出學生手冊，介紹課程、服務和校園生活。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "學生手冊",
+     "校園"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://farmacia.uniroma2.it/wp-content/uploads/2026/02/STUDENT-HANDBOOK-TOR-VERGATA-20252026.pdf"
+    },
+    "id": "tv-29"
+   }
+  ]
+ ]
+}

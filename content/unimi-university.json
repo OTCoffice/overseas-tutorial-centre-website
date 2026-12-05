@@ -1,0 +1,631 @@
+{
+ "items": [
+  [
+   "選校定位",
+   "對照背景排課程。"
+  ],
+  [
+   "申請遞交",
+   "分輪網申與跟進。"
+  ],
+  [
+   "文書推薦",
+   "動機信與推薦信。"
+  ],
+  [
+   "語言簽證",
+   "雅思與預註冊。"
+  ]
+ ],
+ "related": "/zh/universities/italy/",
+ "relatedName": "意大利",
+ "feeScope": "意大利公立大學不付佣金，OTC 按服務範圍報價，開始前書面確認。",
+ "thirdPartyCosts": "學校申請費、語言考試、翻譯認證、簽證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證錄取或獎學金；申請以學生本人帳號遞交，資料由本人確認。",
+ "socialImageVersion": "v=20261205-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-05",
+ "slug": "unimi-university",
+ "name": "米蘭大學",
+ "sub": "University of Milan（La Statale）｜醫學・生命科學・國關・學費獎學金",
+ "summary": "米蘭大學申請：QS 2027 全球第 270，生命科學與醫學意大利第一，英語授課碩士，非歐盟 4 月 30 日截止，英語由語言中心評估，國際生學費按國家組別，卓越獎學金 €8,000，學生簽證。",
+ "summaryZh": "米蘭大學：QS 270，醫學生命科學強，碩士申請截止、學費獎學金、學簽。",
+ "audience": "想申請米蘭大學醫學、生命科學、國際關係、經濟政治等碩士的學生。",
+ "materials": "本科學校及專業、完整成績單、英語成績（不收授課證明信）、計劃入學年份。",
+ "english": "UNIVERSITY OF MILAN",
+ "line": "La Statale / Life Sciences / Masters",
+ "path": "/zh/universities/italy/university-of-milan/",
+ "titleZh": "米蘭大學申請｜醫學生命科學、英語碩士、申請截止、學費獎學金、意大利學簽｜海外督導 OTC",
+ "shareImageZh": "/assets/social/unimi-university-share-20261205.png",
+ "intro": "米蘭大學（Statale）是米蘭的綜合公立大學，QS 2027 全球第 270，生命科學與醫學大類意大利第一，獸醫、藥學排名全球前 60。非歐盟簽證申請人碩士截止比歐盟學生早，2026/27 是 4 月 30 日；英語成績只認學校指定方式，不收「英語授課證明信」。國際生學費按國籍組別計算，優秀國際生可拿 €8,000 加免學費。本頁每項附官方連結。",
+ "groups": [
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、強勢學科與位置",
+   "heroNote": "QS 2027 第 270",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "prog",
+   "label": "熱門方向",
+   "desc": "國關、經濟、認知與醫藥",
+   "heroNote": "英語碩士",
+   "anchor": "sec-prog"
+  },
+  {
+   "id": "apply",
+   "label": "申請流程",
+   "desc": "時間、審批、英語與預註冊",
+   "heroNote": "4 月 30 日截止",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "fees",
+   "label": "學費獎學",
+   "desc": "學費、獎學金與助學",
+   "heroNote": "€8,000 加免學費",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "visa",
+   "label": "簽證生活",
+   "desc": "資金、保險、居留與宿舍",
+   "heroNote": "資金 €10,180／年",
+   "anchor": "sec-visa"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "世界排名",
+   "全球",
+   "<p>QS 2027 全球第 270（上年第 276），意大利第六；比 2017 年升了 100 位。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "QS 270",
+     "意大利第六"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sapere.virgilio.it/scuola/mondo-scuola/classifica-migliori-universita-qs-2027-record-per-italia"
+    },
+    "id": "mi-0"
+   }
+  ],
+  [
+   "學校概況",
+   "生命醫學",
+   "學科",
+   "<p>QS 2026 生命科學與醫學大類意大利第一、全球第 76。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "意大利第一",
+     "全球 76"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/sites/default/files/comunicati_stampa/images/CS%20QS%20by%20Subject%202026.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · unimi.it 新聞稿</p><p>QS 2026 學科排名：生命科學與醫學大類意大利第一、全球第 76。</p><p>共 7 個學科進入全球前 100，包括獸醫、哲學、藥學、社會學等。</p><p class=\"cd-source\">核對：2026-12-05。米蘭大學及意大利使館公開資料的中文摘要，非官方譯文；以官方最新公布為準。</p><ul><li><a href=\"https://www.unimi.it/sites/default/files/comunicati_stampa/images/CS%20QS%20by%20Subject%202026.pdf\" target=\"_blank\" rel=\"noopener\">UniMi QS by Subject 2026（PDF）</a></li></ul>",
+    "id": "mi-1"
+   }
+  ],
+  [
+   "學校概況",
+   "獸醫藥學",
+   "學科",
+   "<p>獸醫學全球第 49，藥學與藥理學第 52。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "獸醫 49",
+     "藥學 52"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://xuanxiao.org/en/universities/university-of-milan"
+    },
+    "id": "mi-2"
+   }
+  ],
+  [
+   "學校概況",
+   "前百學科",
+   "學科",
+   "<p>共 7 個學科進入全球前 100，包括哲學、社會學。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "7 科前百",
+     "哲學社會"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/sites/default/files/comunicati_stampa/images/CS%20QS%20by%20Subject%202026.pdf"
+    },
+    "id": "mi-3"
+   }
+  ],
+  [
+   "學校概況",
+   "學科面廣",
+   "綜合",
+   "<p>2025 年有 38 個學科上 QS 學科榜，醫學、法律、人文、理科都有。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "38 科",
+     "綜合"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/sites/default/files/comunicati_stampa/images/Cs_Qs.pdf"
+    },
+    "id": "mi-4"
+   }
+  ],
+  [
+   "學校概況",
+   "市中心",
+   "米蘭",
+   "<p>主校區在米蘭市中心老醫院舊址，交通方便，生活和實習機會多。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "市中心",
+     "實習多"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.timeshighereducation.com/node/704/linked-resources"
+    },
+    "id": "mi-5"
+   }
+  ],
+  [
+   "熱門方向",
+   "國際關係",
+   "碩士",
+   "<p>國際關係碩士；境外本科申請人要先把完整成績單發給課程導師審核。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "先寄成績單",
+     "導師審"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://rel.cdl.unimi.it/en/enrolment"
+    },
+    "id": "mi-6"
+   }
+  ],
+  [
+   "熱門方向",
+   "創新創業",
+   "碩士",
+   "<p>創新與創業管理碩士（MIE），英語授課；非歐盟簽證申請人必須參加網上入學考試。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "英語",
+     "網上考試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mie.cdl.unimi.it/en/enrolment"
+    },
+    "id": "mi-7"
+   }
+  ],
+  [
+   "熱門方向",
+   "經濟政治",
+   "碩士",
+   "<p>經濟學與政治科學碩士（EPS），英語授課，學費分兩期繳。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "英語",
+     "經濟政治"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://eps.cdl.unimi.it/en/enrolment"
+    },
+    "id": "mi-8"
+   }
+  ],
+  [
+   "熱門方向",
+   "認知決策",
+   "碩士",
+   "<p>認知科學與決策過程碩士；非歐盟申請人另有語言證書提交時間表。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "認知科學",
+     "看時間表"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/en/node/46371"
+    },
+    "id": "mi-9"
+   }
+  ],
+  [
+   "熱門方向",
+   "商業法律",
+   "碩士",
+   "<p>工商管理、法律與公司治理碩士，意大利語授課，要過意大利語入學測試。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "意語授課",
+     "要考意語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/en/node/46371"
+    },
+    "id": "mi-10"
+   }
+  ],
+  [
+   "熱門方向",
+   "藥學獸醫",
+   "強項",
+   "<p>藥學、獸醫是學校王牌，課程多為意大利語授課，要先學意大利語。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "王牌學科",
+     "意語為主"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/sites/default/files/comunicati_stampa/images/CS%20QS%20by%20Subject%202026.pdf"
+    },
+    "id": "mi-11"
+   }
+  ],
+  [
+   "申請流程",
+   "開放申請",
+   "時間",
+   "<p>2026/27 開放入學碩士從 2026 年 1 月 22 日開始申請；非歐盟簽證申請人 4 月 30 日截止。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "1 月 22 日開",
+     "4 月 30 截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/index.php/en/study/bachelor-and-master-study/degree-programme-enrolment/enrolment-masters-programme/open-admission-master-programmes"
+    },
+    "noteLabel": "說明",
+    "note": "2027/28 日期以學校屆時公布為準。",
+    "id": "mi-12"
+   }
+  ],
+  [
+   "申請流程",
+   "委員會審",
+   "流程",
+   "<p>先提交入學申請，招生委員會批准後才能註冊；2026/27 註冊 5 月 5 日起開放。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "先批准",
+     "5 月註冊"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/index.php/en/study/bachelor-and-master-study/degree-programme-enrolment/enrolment-masters-programme/open-admission-master-programmes"
+    },
+    "id": "mi-13"
+   }
+  ],
+  [
+   "申請流程",
+   "英語要求",
+   "語言",
+   "<p>部分碩士要求英語 B1 或 B2，由學校語言中心（SLAM）按指定方式評估。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "B1／B2",
+     "SLAM"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/index.php/en/study/language-proficiency/placement-tests-and-english-courses/english-requirements-masters-degree-courses"
+    },
+    "id": "mi-14"
+   }
+  ],
+  [
+   "申請流程",
+   "授課證明",
+   "提醒",
+   "<p>學校明確不接受「英語授課證明信」代替英語成績，即使本科是全英課程。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "不收證明信",
+     "要考英語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mie.cdl.unimi.it/en/enrolment"
+    },
+    "secondary": {
+     "label": "雅思課程",
+     "href": "/zh/services/ielts-coaching/"
+    },
+    "id": "mi-15"
+   }
+  ],
+  [
+   "申請流程",
+   "意語測試",
+   "語言",
+   "<p>意大利語授課碩士，非歐盟申請人要在指定場次前過意大利語入學測試。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "意語授課",
+     "按場次"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/en/node/46371"
+    },
+    "id": "mi-16"
+   }
+  ],
+  [
+   "申請流程",
+   "預註冊",
+   "簽證",
+   "<p>錄取後在 Universitaly 平台預註冊，才能辦學生簽證。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "Universitaly",
+     "辦簽前"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://unimi.it/en/node/314"
+    },
+    "id": "mi-17"
+   }
+  ],
+  [
+   "學費獎學",
+   "收入在外",
+   "學費",
+   "<p>家庭在國外居住和收入的學生，按國籍所屬國家組別算學費，不用意大利收入證明。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "按國家組",
+     "不用 ISEE"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/en/node/305"
+    },
+    "id": "mi-18"
+   }
+  ],
+  [
+   "學費獎學",
+   "兩期繳付",
+   "繳費",
+   "<p>學費分兩期，各期算法和期限不同；交了第一期就必須交第二期。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "兩期",
+     "不可退"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/en/node/109/"
+    },
+    "id": "mi-19"
+   }
+  ],
+  [
+   "學費獎學",
+   "卓越獎學",
+   "國際生",
+   "<p>2025/26 國際碩士生激勵 160 個：60 個 €8,000 加免學費，100 個全額免學費。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€8,000",
+     "160 個"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://unimi.it/en/study/financial-support/international-scholarships"
+    },
+    "noteLabel": "說明",
+    "note": "2027/28 名額和金額以當屆通知為準。",
+    "id": "mi-20"
+   }
+  ],
+  [
+   "學費獎學",
+   "歐盟專項",
+   "提醒",
+   "<p>「歐洲未來」獎學金 30 個、每個 €10,000，只給歐盟國家來的學生，中國學生不適用。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "只限歐盟",
+     "防誤會"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/sites/default/files/2026-05/European_Futures_Scholarships_2026_2027_EN.pdf"
+    },
+    "id": "mi-21"
+   }
+  ],
+  [
+   "學費獎學",
+   "大區助學",
+   "DSU",
+   "<p>大區助學金按家庭經濟和成績評，可免第二期學費並有免費午餐。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "免第二期",
+     "免費午餐"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/en/study/financial-support/dsu-regional-scholarships"
+    },
+    "id": "mi-22"
+   }
+  ],
+  [
+   "學費獎學",
+   "政府獎學",
+   "MAECI",
+   "<p>意大利外交部 MAECI 給外國學生的政府獎學金，按國別名額申請。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "外交部",
+     "按國別"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/index.php/en/study/financial-support/international-scholarships"
+    },
+    "id": "mi-23"
+   }
+  ],
+  [
+   "簽證生活",
+   "資金證明",
+   "簽證",
+   "<p>2026/27 和 2027/28 學年，學生簽證資金證明為每年 €10,179.85（每月 €783.06），比往年 €6,947 大幅提高。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "€10,180／年",
+     "新標準"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/"
+    },
+    "id": "mi-24"
+   }
+  ],
+  [
+   "簽證生活",
+   "簽證截止",
+   "簽證",
+   "<p>各使館大學註冊類學生簽證一般受理到該學年 11 月 30 日；9 月開學要提早辦，最好暑假前遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "11 月 30 日",
+     "提早辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbudapest.esteri.it/it/?p=555"
+    },
+    "id": "mi-25"
+   }
+  ],
+  [
+   "簽證生活",
+   "醫療保險",
+   "簽證",
+   "<p>辦學生簽證要附醫療保險，入境後可按規定購買或登記意大利國家醫保。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "簽證必備",
+     "入境續保"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbelgrado.esteri.it/wp-content/uploads/2026/07/VISTO-PER-STUDIO-2026-27-IMMATRICOLAZIONE-ENG-FINALE.rev_.pdf"
+    },
+    "id": "mi-26"
+   }
+  ],
+  [
+   "簽證生活",
+   "居留許可",
+   "入境",
+   "<p>入境後 8 天內要申請居留許可，可在意大利郵局遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "8 天內",
+     "郵局遞交"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/international-student-office"
+    },
+    "id": "mi-27"
+   }
+  ],
+  [
+   "簽證生活",
+   "材料認證",
+   "簽證",
+   "<p>學歷、成績單要翻譯認證；國際生除註冊步驟外，另有材料和預註冊要求。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "翻譯認證",
+     "另有要求"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://unimi.it/en/node/314"
+    },
+    "id": "mi-28"
+   }
+  ],
+  [
+   "簽證生活",
+   "學生宿舍",
+   "生活",
+   "<p>學校有自己的學生宿舍，部分獎學金附宿舍名額；米蘭房租高，要早找。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "校內宿舍",
+     "房租高"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unimi.it/index.php/en/study/financial-support/unimi-path-scholarships"
+    },
+    "id": "mi-29"
+   }
+  ]
+ ]
+}

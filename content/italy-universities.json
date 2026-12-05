@@ -168,27 +168,31 @@
    "綜合名校",
    "米蘭大學",
    "米蘭",
-   "<p>米蘭國立大學（Statale）；QS 2027 第 270，一年升 100 位，醫學、法律、政治學、數據類課程多。</p>",
+   "<p>米蘭國立大學（Statale）；QS 2027 第 270，比 2017 年升 100 位，醫學、法律、政治學、數據類課程多。</p>",
    {
     "group": "top",
     "chips": [
      "QS 270",
      "米蘭",
-     "升 100 位"
+     "十年升百位"
     ],
     "primary": {
      "label": "官方網站",
      "href": "https://www.unimi.it/en"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · QS 2027 排名報道</p><p>QS 世界大學排名 2027（2026 年 6 月 18 日公布）中，米蘭大學位列全球第 270 位；意大利共 47 所大學上榜。</p><p class=\"cd-source\">核對：2026-12-04。排名每年變動，以 QS 最新公布為準。</p><ul><li><a href=\"https://sapere.virgilio.it/scuola/mondo-scuola/classifica-migliori-universita-qs-2027-record-per-italia\" target=\"_blank\" rel=\"noopener\">QS 2027 意大利排名報道</a></li></ul>",
-    "id": "it-3"
+    "id": "it-3",
+    "secondary": {
+     "label": "OTC 專頁",
+     "href": "/zh/universities/italy/university-of-milan/"
+    }
    }
   ],
   [
    "綜合名校",
    "比薩大學",
    "比薩",
-   "<p>QS 2027 第 341，理科、計算機、工程傳統強；同城有比薩高師和聖安娜高等學院。</p>",
+   "<p>QS 2027 第 341，意大利第七；理科、計算機、工程傳統強；同城有比薩高師和聖安娜高等學院。</p>",
    {
     "group": "top",
     "chips": [
@@ -200,7 +204,11 @@
      "href": "https://www.unipi.it/en/"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · QS 2027 排名報道</p><p>QS 世界大學排名 2027（2026 年 6 月 18 日公布）中，比薩大學位列全球第 341 位；意大利共 47 所大學上榜。</p><p class=\"cd-source\">核對：2026-12-04。排名每年變動，以 QS 最新公布為準。</p><ul><li><a href=\"https://sapere.virgilio.it/scuola/mondo-scuola/classifica-migliori-universita-qs-2027-record-per-italia\" target=\"_blank\" rel=\"noopener\">QS 2027 意大利排名報道</a></li></ul>",
-    "id": "it-4"
+    "id": "it-4",
+    "secondary": {
+     "label": "OTC 專頁",
+     "href": "/zh/universities/italy/university-of-pisa/"
+    }
    }
   ],
   [
@@ -220,7 +228,11 @@
      "href": "https://web.uniroma2.it/en"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · QS 2027 排名報道</p><p>QS 世界大學排名 2027（2026 年 6 月 18 日公布）中，羅馬托爾維加塔大學位列全球第 342 位；意大利共 47 所大學上榜。</p><p class=\"cd-source\">核對：2026-12-04。排名每年變動，以 QS 最新公布為準。</p><ul><li><a href=\"https://sapere.virgilio.it/scuola/mondo-scuola/classifica-migliori-universita-qs-2027-record-per-italia\" target=\"_blank\" rel=\"noopener\">QS 2027 意大利排名報道</a></li></ul>",
-    "id": "it-5"
+    "id": "it-5",
+    "secondary": {
+     "label": "OTC 專頁",
+     "href": "/zh/universities/italy/tor-vergata-university/"
+    }
    }
   ],
   [
@@ -330,7 +342,7 @@
    "北部公立",
    "特倫托",
    "特倫托",
-   "<p>QS 2027 第 438，一年升 47 位；Censis 中型公立大學常年前列，計算機、認知科學、經濟強。</p>",
+   "<p>QS 2027 第 438，排名上升 47 位；Censis 中型公立大學常年前列，計算機、認知科學、經濟強。</p>",
    {
     "group": "north",
     "chips": [
