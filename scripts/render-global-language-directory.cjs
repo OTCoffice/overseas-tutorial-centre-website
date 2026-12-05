@@ -67,6 +67,8 @@ for(const c of selectedData){
   continue;
  }
  if(c.slug==='japan'){
+  // 2026-12-04 起改由 content/japan-language-directory.json + render-grouped-directory.cjs 生成，此處不再覆寫
+  continue;
   body=body.replace('更新：2026 年 9 月 30 日','更新：'+c.updatedAt);
   for(const school of c.schools){
    if(school.summary)body=body.replace(`<strong>${esc(school.name)}</strong><small>${esc(school.city)} · ${esc(school.type)}</small>`,`<strong>${esc(school.name)}</strong><small>${esc(school.city)} · ${esc(school.type)}</small><p>${esc(school.summary)}</p>`);
