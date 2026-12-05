@@ -930,5 +930,29 @@
     "width": 1200,
     "height": 600,
     "file": "zh/services/us-masters-school-selection/index.html"
+  },
+  "/zh/universities/italy/sapienza-university-of-rome/": {
+    "title": "羅馬智慧",
+    "image": "/assets/social/sapienza-university-share-20261205.png",
+    "version": "v=20261205-us-style",
+    "width": 1200,
+    "height": 600,
+    "file": "zh/universities/italy/sapienza-university-of-rome/index.html"
+  },
+  "/zh/universities/italy/politecnico-di-torino/": {
+    "title": "都靈理工",
+    "image": "/assets/social/polito-university-share-20261205.png",
+    "version": "v=20261205-us-style",
+    "width": 1200,
+    "height": 600,
+    "file": "zh/universities/italy/politecnico-di-torino/index.html"
+  },
+  "/zh/universities/italy/bocconi-university/": {
+    "title": "博科尼",
+    "image": "/assets/social/bocconi-university-share-20261205.png",
+    "version": "v=20261205-us-style",
+    "width": 1200,
+    "height": 600,
+    "file": "zh/universities/italy/bocconi-university/index.html"
   }
 }

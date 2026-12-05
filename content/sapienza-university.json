@@ -1,0 +1,629 @@
+{
+ "items": [
+  [
+   "選校定位",
+   "對照背景排課程。"
+  ],
+  [
+   "申請遞交",
+   "分輪網申與跟進。"
+  ],
+  [
+   "文書推薦",
+   "動機信與推薦信。"
+  ],
+  [
+   "語言簽證",
+   "雅思與預註冊。"
+  ]
+ ],
+ "related": "/zh/universities/italy/",
+ "relatedName": "意大利",
+ "feeScope": "意大利公立大學不付佣金，OTC 按服務範圍報價，開始前書面確認。",
+ "thirdPartyCosts": "學校申請費、語言考試、翻譯認證、簽證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證錄取或獎學金；申請以學生本人帳號遞交，資料由本人確認。",
+ "socialImageVersion": "v=20261205-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-05",
+ "slug": "sapienza-university",
+ "name": "羅馬智慧",
+ "sub": "Sapienza University of Rome｜英語碩士・預選・學費・簽證",
+ "summary": "羅馬智慧大學申請：QS 2027 全球第 111，59 個英語授課課程，MoveIn 預選與非歐盟截止日，每年最多 2 個申請，學費約 €300–1,500，優秀學生獎學金，學生簽證與居留。",
+ "summaryZh": "羅馬智慧大學：QS 111，英語碩士、預選截止、學費獎學金、學簽。",
+ "audience": "想申請羅馬智慧大學英語授課碩士（經管、設計、生命科學）或意大利語課程的學生。",
+ "materials": "本科學校及專業、成績單、英語成績、計劃入學年份、想讀英語還是意大利語課程。",
+ "english": "SAPIENZA UNIVERSITY OF ROME",
+ "line": "English Masters / Pre-selection",
+ "path": "/zh/universities/italy/sapienza-university-of-rome/",
+ "titleZh": "羅馬智慧大學申請｜英語授課碩士、預選截止、學費獎學金、意大利學簽｜海外督導 OTC",
+ "shareImageZh": "/assets/social/sapienza-university-share-20261205.png",
+ "intro": "羅馬智慧大學是意大利綜合大學第一，QS 2027 全球第 111，有 59 個英語授課課程。申請英語課程要先在 MoveIn 平台預選，每人每年最多兩個申請；境外非歐盟學生的預選期比歐盟學生早截止，上屆是 12 月 22 日到 5 月 15 日。學費按居住國家定，約每年 €300–1,500，是意大利名校裡最便宜的一檔。本頁每項附官方連結。",
+ "groups": [
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、聲譽、學科與課程",
+   "heroNote": "QS 2027 第 111",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "prog",
+   "label": "英語碩士",
+   "desc": "經管、設計與生命科學",
+   "heroNote": "59 個英語課程",
+   "anchor": "sec-prog"
+  },
+  {
+   "id": "apply",
+   "label": "申請流程",
+   "desc": "預選、截止、預註冊與要求",
+   "heroNote": "5 月截止",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "fees",
+   "label": "學費獎學",
+   "desc": "學費、分期與獎學金",
+   "heroNote": "€300–1,500",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "visa",
+   "label": "簽證生活",
+   "desc": "資金、保險、居留與材料",
+   "heroNote": "資金 €10,180／年",
+   "anchor": "sec-visa"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "世界排名",
+   "全球",
+   "<p>QS 2027 全球第 111，比上年升 17 位，創歷史最佳；意大利綜合大學第一。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "QS 111",
+     "綜合第一"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/539532"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · uniroma1.it 新聞</p><p>QS 2027（2026 年 6 月 18 日公布）羅馬智慧全球第 111，意大利總排名第二、綜合大學第一。</p><p>學術聲譽全球第 65、意大利第一；僱主聲譽升 37 位至全球第 124。</p><p class=\"cd-source\">核對：2026-12-05。羅馬智慧大學及意大利使館公開資料的中文摘要，非官方譯文；以官方最新公布為準。</p><ul><li><a href=\"https://www.uniroma1.it/en/node/539532\" target=\"_blank\" rel=\"noopener\">Sapienza QS 2027 新聞</a></li></ul>",
+    "id": "sa-0"
+   }
+  ],
+  [
+   "學校概況",
+   "學術聲譽",
+   "聲譽",
+   "<p>QS 學術聲譽全球第 65、意大利第一，基於全球逾 12 萬名學者調查。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "聲譽 65",
+     "意大利第一"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/539532"
+    },
+    "id": "sa-1"
+   }
+  ],
+  [
+   "學校概況",
+   "僱主聲譽",
+   "就業",
+   "<p>QS 僱主聲譽一年升 37 位，全球第 124、意大利第二。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "僱主 124",
+     "升 37 位"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/539532"
+    },
+    "id": "sa-2"
+   }
+  ],
+  [
+   "學校概況",
+   "人文考古",
+   "學科",
+   "<p>THE 2026 藝術與人文全球第 33，法學第 61；古典學、考古學在 QS 學科排名中全球領先。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "人文 33",
+     "考古強"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://liuxue.xdf.cn/blog/blog_7938813.shtml"
+    },
+    "id": "sa-3"
+   }
+  ],
+  [
+   "學校概況",
+   "英語課程",
+   "課程",
+   "<p>59 個全英語本科和碩士，240 多個意大利語課程，另有國際生預科。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "59 個英語",
+     "有預科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/https%3A//www.uniroma1.it/en/admissions"
+    },
+    "id": "sa-4"
+   }
+  ],
+  [
+   "學校概況",
+   "七百年",
+   "歷史",
+   "<p>700 多年歷史的公立綜合大學，主校區在羅馬市中心。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "700 年",
+     "羅馬市中心"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/https%3A//www.uniroma1.it/en/admissions"
+    },
+    "id": "sa-5"
+   }
+  ],
+  [
+   "英語碩士",
+   "工商管理",
+   "經濟學院",
+   "<p>工商管理碩士（Business Administration and Management），英語授課，經濟學院開設。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "經管",
+     "英語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/538796"
+    },
+    "id": "sa-6"
+   }
+  ],
+  [
+   "英語碩士",
+   "經濟金融",
+   "經濟學院",
+   "<p>經濟與金融碩士（Economics and Finance），英語授課。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "金融",
+     "英語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/538796"
+    },
+    "id": "sa-7"
+   }
+  ],
+  [
+   "英語碩士",
+   "創新經濟",
+   "經濟學院",
+   "<p>創新經濟碩士（Economics of Innovation），英語授課，偏科技與產業經濟。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "創新",
+     "產業"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/538796"
+    },
+    "id": "sa-8"
+   }
+  ],
+  [
+   "英語碩士",
+   "產品設計",
+   "建築學院",
+   "<p>產品與服務設計碩士（Product and Service Design），限額，建築學院與信息工程學院合辦，要考試。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "限額",
+     "要考試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/call-applications-english-taught-programmes"
+    },
+    "id": "sa-9"
+   }
+  ],
+  [
+   "英語碩士",
+   "生物化學",
+   "醫藥學院",
+   "<p>生物化學碩士（Biochemistry），英語授課、限額，2026/27 招生通知 6 月發佈。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "限額",
+     "英語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/sites/default/files/field_file_allegati/biochemistry.pdf"
+    },
+    "id": "sa-10"
+   }
+  ],
+  [
+   "英語碩士",
+   "遺傳分子",
+   "理學院",
+   "<p>遺傳與分子生物學碩士，英語授課，數理學院開設。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "生命科學",
+     "英語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/call-applications-english-taught-programmes"
+    },
+    "id": "sa-11"
+   }
+  ],
+  [
+   "申請流程",
+   "預選平台",
+   "流程",
+   "<p>英語授課課程大多要先在 MoveIn 平台做預選，拿到預錄取信再按課程通知註冊。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "MoveIn",
+     "預錄取信"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/256794"
+    },
+    "id": "sa-12"
+   }
+  ],
+  [
+   "申請流程",
+   "兩個申請",
+   "規則",
+   "<p>每人每學年最多提交 2 個申請，選課要想清楚。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "最多 2 個",
+     "每學年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/it/pagina/international-admissions-2026-2027"
+    },
+    "id": "sa-13"
+   }
+  ],
+  [
+   "申請流程",
+   "非歐截止",
+   "時間",
+   "<p>2026/27 境外非歐盟學生預選期為 2025 年 12 月 22 日至 2026 年 5 月 15 日，比歐盟學生早兩個多月截止。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "12 月開",
+     "5 月截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/it/pagina/international-admissions-2026-2027"
+    },
+    "noteLabel": "說明",
+    "note": "2027/28 日期以學校屆時公布為準，按往年規律 12 月開放。",
+    "id": "sa-14"
+   }
+  ],
+  [
+   "申請流程",
+   "預註冊",
+   "簽證",
+   "<p>預錄取後，非歐盟學生要在 6 月 30 日前到 Universitaly 平台預註冊。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "6 月 30 日",
+     "Universitaly"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/https%3A//www.uniroma1.it/en/admissions"
+    },
+    "id": "sa-15"
+   }
+  ],
+  [
+   "申請流程",
+   "本科要求",
+   "入學",
+   "<p>碩士要求三年制以上認可本科，專業相關；部分課程指定本科學科類別和英語 B2。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "三年本科",
+     "專業相關"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/256794/1000"
+    },
+    "id": "sa-16"
+   }
+  ],
+  [
+   "申請流程",
+   "意語課程",
+   "語言",
+   "<p>讀意大利語授課課程的境外非歐盟學生，要先過意大利語 B2 考試。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "意語 B2",
+     "意語課程"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/international-student-office"
+    },
+    "id": "sa-17"
+   }
+  ],
+  [
+   "學費獎學",
+   "學費範圍",
+   "國際生",
+   "<p>本科和碩士全額學費按居住國家定，約每年 €300–1,500。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€300–1,500",
+     "按國家"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/admissions2022"
+    },
+    "noteLabel": "說明",
+    "note": "以學校當年學費頁為準。",
+    "id": "sa-18"
+   }
+  ],
+  [
+   "學費獎學",
+   "分期繳付",
+   "繳費",
+   "<p>學費分三期：30%、35%、35%；未在期限內提交收入證明會按最高額收。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "三期",
+     "逾期按最高"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/24520"
+    },
+    "id": "sa-19"
+   }
+  ],
+  [
+   "學費獎學",
+   "收入在外",
+   "規則",
+   "<p>有外國國籍或收入在國外的學生，另有專門的學費計算規則。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "外國收入",
+     "另算"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/tuition-fees-and-benefits"
+    },
+    "id": "sa-20"
+   }
+  ],
+  [
+   "學費獎學",
+   "優秀獎學",
+   "校級",
+   "<p>「Wanted the best」優秀學生獎學金，面向意大利和國際大學畢業生，2026/27 已開放。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "按成績",
+     "國際可申"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/scholarships-meritorious-students-italian-and-international-universities"
+    },
+    "id": "sa-21"
+   }
+  ],
+  [
+   "學費獎學",
+   "大區助學",
+   "拉齊奧",
+   "<p>拉齊奧大區 LazioDisco 按家庭經濟發助學金和食堂福利。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "LazioDisco",
+     "按經濟"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.uniroma1.it/trasparenza/sites/default/files/bando_IUPALS_.pdf"
+    },
+    "id": "sa-22"
+   }
+  ],
+  [
+   "學費獎學",
+   "高等學院",
+   "精英",
+   "<p>入讀校內高等研究學院（School for Advanced Studies）的學生可全免學費，選拔嚴。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "全免學費",
+     "選拔嚴"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://globalscholarships.com/institutions/sapienza-university-of-rome/"
+    },
+    "noteLabel": "說明",
+    "note": "第三方整理資料，以學校官方為準。",
+    "id": "sa-23"
+   }
+  ],
+  [
+   "簽證生活",
+   "資金證明",
+   "簽證",
+   "<p>2026/27 和 2027/28 學年，學生簽證資金證明為每年 €10,179.85（每月 €783.06），比往年 €6,947 大幅提高。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "€10,180／年",
+     "新標準"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/"
+    },
+    "id": "sa-24"
+   }
+  ],
+  [
+   "簽證生活",
+   "簽證截止",
+   "簽證",
+   "<p>各使館大學註冊類學生簽證一般受理到該學年 11 月 30 日；9 月開學要提早辦，最好暑假前遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "11 月 30 日",
+     "提早辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbudapest.esteri.it/it/?p=555"
+    },
+    "id": "sa-25"
+   }
+  ],
+  [
+   "簽證生活",
+   "醫療保險",
+   "簽證",
+   "<p>辦學生簽證要附醫療保險，入境後可按規定購買或登記意大利國家醫保。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "簽證必備",
+     "入境續保"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbelgrado.esteri.it/wp-content/uploads/2026/07/VISTO-PER-STUDIO-2026-27-IMMATRICOLAZIONE-ENG-FINALE.rev_.pdf"
+    },
+    "id": "sa-26"
+   }
+  ],
+  [
+   "簽證生活",
+   "居留許可",
+   "入境",
+   "<p>入境後 8 天內要申請居留許可，可在任何意大利郵局遞交申請。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "8 天內",
+     "郵局遞交"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/international-student-office"
+    },
+    "id": "sa-27"
+   }
+  ],
+  [
+   "簽證生活",
+   "馬可波羅",
+   "中國學生",
+   "<p>中國學生讀意大利語授課課程可走「馬可波羅計劃」，入學和材料要求另有規定。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "意語課程",
+     "中國學生"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/international-student-office"
+    },
+    "id": "sa-28"
+   }
+  ],
+  [
+   "簽證生活",
+   "材料認證",
+   "簽證",
+   "<p>學歷學位、成績單要翻譯認證；學校只在所有步驟完成後才確認錄取，部分步驟由使館等外部機構處理。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "翻譯認證",
+     "步驟多"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/node/256794"
+    },
+    "id": "sa-29"
+   }
+  ]
+ ]
+}

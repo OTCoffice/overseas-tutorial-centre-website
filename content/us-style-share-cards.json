@@ -1648,5 +1648,38 @@
    "語言門檻",
    "時間節點"
   ]
+ },
+ {
+  "route": "/zh/universities/italy/sapienza-university-of-rome/",
+  "slug": "sapienza-university",
+  "head": "羅馬智慧大學\n英語授課碩士",
+  "en": "Sapienza University of Rome",
+  "items": [
+   "QS 全球第 111",
+   "預選與截止日",
+   "學費 €300–1,500"
+  ]
+ },
+ {
+  "route": "/zh/universities/italy/politecnico-di-torino/",
+  "slug": "polito-university",
+  "head": "都靈理工大學\n工程・建築",
+  "en": "Politecnico di Torino",
+  "items": [
+   "QS 全球第 206",
+   "獎學金 €16,000",
+   "學簽資金證明"
+  ]
+ },
+ {
+  "route": "/zh/universities/italy/bocconi-university/",
+  "slug": "bocconi-university",
+  "head": "博科尼大學\n經濟・金融・管理",
+  "en": "Bocconi University",
+  "items": [
+   "經濟全球第 18",
+   "GMAT 與四輪申請",
+   "優秀獎全免學費"
+  ]
  }
 ]

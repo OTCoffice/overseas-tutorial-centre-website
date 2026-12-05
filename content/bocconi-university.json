@@ -1,0 +1,626 @@
+{
+ "items": [
+  [
+   "選校定位",
+   "對照背景排課程。"
+  ],
+  [
+   "申請遞交",
+   "分輪網申與跟進。"
+  ],
+  [
+   "文書推薦",
+   "動機信與推薦信。"
+  ],
+  [
+   "語言簽證",
+   "雅思與預註冊。"
+  ]
+ ],
+ "related": "/zh/universities/italy/",
+ "relatedName": "意大利",
+ "feeScope": "意大利公立大學不付佣金，OTC 按服務範圍報價，開始前書面確認。",
+ "thirdPartyCosts": "學校申請費、語言考試、翻譯認證、簽證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證錄取或獎學金；申請以學生本人帳號遞交，資料由本人確認。",
+ "socialImageVersion": "v=20261205-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-05",
+ "slug": "bocconi-university",
+ "name": "博科尼",
+ "sub": "Bocconi University｜經濟金融管理碩士・GMAT・學費・獎學金",
+ "summary": "博科尼大學申請：QS 經濟學全球第 18，SDA MBA 第 20，2027/28 國際生四輪申請、最多 5 個志願，GMAT／GRE／博科尼考試必交，學費 €18,550，優秀獎全免，錄取押金，學生簽證。",
+ "summaryZh": "博科尼大學：經濟 18，碩士四輪申請、GMAT 要求、學費 €18,550、獎學金。",
+ "audience": "想申請博科尼經濟、金融、管理、AI、法律碩士的商科及理工科本科生。",
+ "materials": "本科學校及專業、成績單、GMAT／GRE 或博科尼考試成績、英語成績、簡歷和動機信。",
+ "english": "BOCCONI UNIVERSITY",
+ "line": "Economics / Finance / Management",
+ "path": "/zh/universities/italy/bocconi-university/",
+ "titleZh": "博科尼大學申請｜經濟金融管理碩士、GMAT、申請輪次、學費獎學金｜海外督導 OTC",
+ "shareImageZh": "/assets/social/bocconi-university-share-20261205.png",
+ "intro": "博科尼是意大利頂尖私立商科大學，QS 經濟學全球第 18，旗下 SDA MBA 全球第 20。2027/28 碩士給國際生四輪申請，一份申請最多 5 個志願，必須交 GMAT、GRE 或博科尼網上考試成績，沒有就不評審。學費每年 €18,550，遠高於公立，但成績頂尖可拿全免學費的優秀獎。本頁每項附官方連結。",
+ "groups": [
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、商學院與合作項目",
+   "heroNote": "經濟全球 18",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "prog",
+   "label": "熱門方向",
+   "desc": "管理、金融、AI、法律",
+   "heroNote": "最多 5 個志願",
+   "anchor": "sec-prog"
+  },
+  {
+   "id": "apply",
+   "label": "申請流程",
+   "desc": "輪次、考試、評審與畢業時間",
+   "heroNote": "GMAT／GRE 必交",
+   "anchor": "sec-apply"
+  },
+  {
+   "id": "fees",
+   "label": "學費獎學",
+   "desc": "學費、減免、優秀獎與押金",
+   "heroNote": "學費 €18,550",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "visa",
+   "label": "簽證生活",
+   "desc": "資金、保險、居留與住宿",
+   "heroNote": "資金 €10,180／年",
+   "anchor": "sec-visa"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "經濟排名",
+   "學科",
+   "<p>QS 2026 經濟學全球第 18，意大利第一，遠超第二的博洛尼亞（第 78）。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "經濟 18",
+     "意大利第一"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.universita.it/migliori-universita-di-economia/"
+    },
+    "id": "bc-0"
+   }
+  ],
+  [
+   "學校概況",
+   "商學院",
+   "SDA",
+   "<p>旗下 SDA 博科尼管理學院，QS Global MBA 2027 全球第 20，意大利唯一進前 20。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "MBA 20",
+     "意大利第一"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sapere.virgilio.it/scuola/mondo-scuola/migliori-business-school-in-italia-e-nel-mondo-classifica-2027"
+    },
+    "id": "bc-1"
+   }
+  ],
+  [
+   "學校概況",
+   "不排綜合",
+   "排名",
+   "<p>博科尼只參加 QS 社科與管理等學科排名，不參加綜合排名，所以綜合榜上看不到。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "只排學科",
+     "非落榜"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/it/chi-siamo/ranking-bocconi-nel-mondo"
+    },
+    "id": "bc-2"
+   }
+  ],
+  [
+   "學校概況",
+   "國內口碑",
+   "Censis",
+   "<p>Censis 2026/27 大型私立大學第二（92.6 分），僅次 LUISS。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "Censis 第二",
+     "私立"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://quifinanza.it/lavoro/migliori-universita-italiane-classifica-censis-2026-2027/1008267/"
+    },
+    "id": "bc-3"
+   }
+  ],
+  [
+   "學校概況",
+   "聯合學位",
+   "合作",
+   "<p>與米蘭理工合辦網絡風險、可持續轉型聯合碩士，由兩校聯合評審。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "米蘭理工",
+     "聯合碩士"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/im-global-experience-and-finance-global-experience"
+    },
+    "id": "bc-4"
+   }
+  ],
+  [
+   "學校概況",
+   "雙學位",
+   "合作",
+   "<p>有倫敦政經（LSE）、巴黎政治學院等雙學位項目，錄取後另有專門註冊程序。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "LSE",
+     "巴黎政治"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/results-and-enrollment"
+    },
+    "id": "bc-5"
+   }
+  ],
+  [
+   "熱門方向",
+   "國際管理",
+   "碩士",
+   "<p>國際管理（IM）及 CEMS 國際管理碩士、亞洲方向等；部分要 GMAT 600 以上。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "IM",
+     "CEMS"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/im-cems-mim-im-asia-china-mim-im-asia-dd-bocconi-essec-and-im-concentration-dd"
+    },
+    "id": "bc-6"
+   }
+  ],
+  [
+   "熱門方向",
+   "金融碩士",
+   "碩士",
+   "<p>金融碩士及「金融全球體驗」項目，熱門度最高之一。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "Finance",
+     "熱門"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/im-global-experience-and-finance-global-experience"
+    },
+    "id": "bc-7"
+   }
+  ],
+  [
+   "熱門方向",
+   "人工智能",
+   "碩士",
+   "<p>人工智能碩士，另設「AI 獎」全免學費，第二年按成績續領。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "AI",
+     "可全免"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-award-artificial-intelligence-2027-2028"
+    },
+    "id": "bc-8"
+   }
+  ],
+  [
+   "熱門方向",
+   "網絡風險",
+   "聯合",
+   "<p>網絡風險策略與治理碩士，與米蘭理工聯合，有等同優秀獎的合作獎學金。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "與 Polimi",
+     "合作獎學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/current-students/funding/funding-master-science-programs/bocconi-graduate-merit-awards"
+    },
+    "id": "bc-9"
+   }
+  ],
+  [
+   "熱門方向",
+   "全球法律",
+   "法律",
+   "<p>全球法律文學碩士（GLOBE），有獨立申請程序，截止日與標準輪一致。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "GLOBE",
+     "獨立申請"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions-italian-applicants"
+    },
+    "id": "bc-10"
+   }
+  ],
+  [
+   "熱門方向",
+   "全球體驗",
+   "專項",
+   "<p>國際管理全球體驗、金融全球體驗兩個項目另開兩輪：第一輪 2026 年 9 月 16 日至 10 月 15 日。</p>",
+   {
+    "group": "prog",
+    "chips": [
+     "另開兩輪",
+     "10/15 截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/im-global-experience-and-finance-global-experience"
+    },
+    "id": "bc-11"
+   }
+  ],
+  [
+   "申請流程",
+   "四輪申請",
+   "國際生",
+   "<p>2027/28 給國際生四輪選拔；第一輪錄取後註冊期為 2026 年 12 月 17 日至 2027 年 1 月 14 日。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "四輪",
+     "早申好"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions"
+    },
+    "id": "bc-12"
+   }
+  ],
+  [
+   "申請流程",
+   "五個志願",
+   "規則",
+   "<p>一份申請最多可選 5 個碩士課程。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "最多 5 個",
+     "一份申請"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions"
+    },
+    "id": "bc-13"
+   }
+  ],
+  [
+   "申請流程",
+   "考試成績",
+   "規則",
+   "<p>必須有 GMAT、GRE 或博科尼網上考試成績，缺少的申請不評審。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "GMAT／GRE",
+     "必交"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-programs/application-and-admissions"
+    },
+    "secondary": {
+     "label": "GMAT 輔導",
+     "href": "/zh/services/gmat-coaching/"
+    },
+    "id": "bc-14"
+   }
+  ],
+  [
+   "申請流程",
+   "評審四項",
+   "評審",
+   "<p>按考試成績、本科 GPA、個人材料（Dossier）和動機四項綜合評審。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "GPA",
+     "動機"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-programs/application-and-admissions"
+    },
+    "id": "bc-15"
+   }
+  ],
+  [
+   "申請流程",
+   "GMAT 門檻",
+   "門檻",
+   "<p>CEMS、IM 亞洲等項目要 GMAT 600（新版 555）或對應 GRE（數學、語文各 150 以上）。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "GMAT 600",
+     "GRE 150"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/im-cems-mim-im-asia-china-mim-im-asia-dd-bocconi-essec-and-im-concentration-dd"
+    },
+    "id": "bc-16"
+   }
+  ],
+  [
+   "申請流程",
+   "畢業時間",
+   "規則",
+   "<p>國際生要在 2027 年 10 月前拿到本科學位；部分項目要求 6 月前畢業。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "10 月前",
+     "部分 6 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/results-and-enrollment"
+    },
+    "id": "bc-17"
+   }
+  ],
+  [
+   "學費獎學",
+   "學費標準",
+   "2026/27",
+   "<p>碩士學費每年 €18,550，私立名校，比公立高得多。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€18,550",
+     "每年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-programs/fees"
+    },
+    "id": "bc-18"
+   }
+  ],
+  [
+   "學費獎學",
+   "部分減免",
+   "減免",
+   "<p>部分減免 20% 後為 €14,840，減免 60% 後為 €7,420。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "減 20%",
+     "減 60%"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-programs/fees"
+    },
+    "id": "bc-19"
+   }
+  ],
+  [
+   "學費獎學",
+   "優秀全免",
+   "校級",
+   "<p>研究生優秀獎（Merit Award）全免學費，按入學申請自動評，不用另交表。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "全免",
+     "自動評"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28"
+    },
+    "id": "bc-20"
+   }
+  ],
+  [
+   "學費獎學",
+   "續領條件",
+   "規則",
+   "<p>優秀獎第二年要達學分要求才續領，不達標會被收回。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "要學分",
+     "可收回"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/current-students/funding/funding-master-science-programs/bocconi-graduate-merit-awards-ay-2026-27"
+    },
+    "id": "bc-21"
+   }
+  ],
+  [
+   "學費獎學",
+   "錄取押金",
+   "繳費",
+   "<p>錄取後註冊要先付第一期預付款：一般課程 €2,000，國際管理等項目約 €3,710。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "€2,000",
+     "IM €3,710"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/results-and-enrollment"
+    },
+    "id": "bc-22"
+   }
+  ],
+  [
+   "學費獎學",
+   "按需助學",
+   "ISU",
+   "<p>ISU 博科尼助學金按家庭經濟評，與優秀獎分開申請。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "按經濟",
+     "分開申請"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding?key=infoper"
+    },
+    "id": "bc-23"
+   }
+  ],
+  [
+   "簽證生活",
+   "資金證明",
+   "簽證",
+   "<p>2026/27 和 2027/28 學年，學生簽證資金證明為每年 €10,179.85（每月 €783.06），比往年 €6,947 大幅提高。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "€10,180／年",
+     "新標準"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/"
+    },
+    "id": "bc-24"
+   }
+  ],
+  [
+   "簽證生活",
+   "簽證截止",
+   "簽證",
+   "<p>各使館大學註冊類學生簽證一般受理到該學年 11 月 30 日；9 月開學要提早辦，最好暑假前遞交。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "11 月 30 日",
+     "提早辦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbudapest.esteri.it/it/?p=555"
+    },
+    "id": "bc-25"
+   }
+  ],
+  [
+   "簽證生活",
+   "醫療保險",
+   "簽證",
+   "<p>辦學生簽證要附醫療保險，入境後可按規定購買或登記意大利國家醫保。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "簽證必備",
+     "入境續保"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambbelgrado.esteri.it/wp-content/uploads/2026/07/VISTO-PER-STUDIO-2026-27-IMMATRICOLAZIONE-ENG-FINALE.rev_.pdf"
+    },
+    "id": "bc-26"
+   }
+  ],
+  [
+   "簽證生活",
+   "居留許可",
+   "入境",
+   "<p>入境後 8 天內要申請居留許可，可在任何意大利郵局遞交申請。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "8 天內",
+     "郵局遞交"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uniroma1.it/en/pagina/international-student-office"
+    },
+    "id": "bc-27"
+   }
+  ],
+  [
+   "簽證生活",
+   "材料認證",
+   "簽證",
+   "<p>學歷學位、成績單要翻譯認證；錄取後註冊、繳費、簽證要在學校規定期限內完成。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "翻譯認證",
+     "按期限"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/results-and-enrollment"
+    },
+    "id": "bc-28"
+   }
+  ],
+  [
+   "簽證生活",
+   "住宿繳費",
+   "生活",
+   "<p>學校設學費資助與住房辦公室（Fees Funding and Housing Office），學費分三期繳。</p>",
+   {
+    "group": "visa",
+    "chips": [
+     "住房辦公室",
+     "三期繳"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees?key=infoper"
+    },
+    "id": "bc-29"
+   }
+  ]
+ ]
+}
