@@ -1,0 +1,293 @@
+{
+ "path": "/zh/subject-planning/accounting-finance/",
+ "name": "會計金融",
+ "titleZh": "會計金融｜3+1 插班、英國本科最後一年、碩士銜接與 ACCA｜海外督導 OTC",
+ "summaryZh": "會計金融留學：3+1 學生怎樣自己申請英國本科最後一年，雅思 5.5–6.0 可選的插班院校、學費與入學要求，語言課過渡、碩士銜接及 ACCA 豁免。",
+ "updated": "2026-12-06",
+ "shareImageZh": "/assets/social/accounting-finance-share-20261206.png",
+ "socialImageVersion": "v=20261206-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "intro": "國際貿易、會計或金融專業的 3+1、2+2 學生，想自己申請英國最後一年，先看兩件事：國內學分能不能被承認、雅思能考到多少。雅思 5–6 的同學，英國前 50 的本科插班不用考慮；下面列出接受 Level 5／6 入學、要求雅思 6.0 的會計金融插班課程，以及語言課過渡、碩士銜接和 ACCA 證書。以下為一般規劃，並非個案錄取評估；核對 2026-12-06，以各校官網為準。",
+ "sources": [
+  [
+   "Northumbria：Accounting and Finance (Top-Up)",
+   "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/"
+  ],
+  [
+   "Coventry：Accounting and Finance for International Business top-up",
+   "https://www.coventry.ac.uk/course-structure/ug/top-up/accounting-and-finance-for-international-business-bsc-top-up/"
+  ],
+  [
+   "Greenwich：Accounting and Finance Direct Entry",
+   "https://www.gre.ac.uk/undergraduate-courses/business-school/accounting-finance-year-three-direct-entry"
+  ],
+  [
+   "ACCA：Exemptions",
+   "https://www.accaglobal.com/gb/en/student/exam-entry-and-administration/exemptions.html"
+  ]
+ ],
+ "groups": [
+  {
+   "id": "route",
+   "label": "3+1 路線",
+   "desc": "合作校、定位、學位、時間表",
+   "anchor": "sec-route",
+   "heroNote": "先看這裡"
+  },
+  {
+   "id": "school",
+   "label": "插班院校",
+   "desc": "雅思 6.0 可申請的會計金融插班",
+   "anchor": "sec-school",
+   "heroNote": "雅思 6.0"
+  },
+  {
+   "id": "lang",
+   "label": "語言過渡",
+   "desc": "語言課與雅思衝刺",
+   "anchor": "sec-lang",
+   "heroNote": "差 0.5–1 分"
+  },
+  {
+   "id": "master",
+   "label": "碩士銜接",
+   "desc": "本科畢業後再升一級",
+   "anchor": "sec-master",
+   "heroNote": "雅思 6.5+"
+  },
+  {
+   "id": "cert",
+   "label": "專業資格",
+   "desc": "ACCA、ACA、CIMA",
+   "anchor": "sec-cert",
+   "heroNote": "科目豁免"
+  }
+ ],
+ "dir": {
+  "tabs": [
+   "3+1路線",
+   "插班院校",
+   "語言過渡",
+   "碩士銜接",
+   "專業資格"
+  ],
+  "title": "會計金融",
+  "subtitle": "3+1、2+2 學生自己申請英國最後一年：先看路線，再看雅思 6.0 能讀的插班院校。",
+  "search": "搜尋 插班、雅思、ACCA",
+  "tip": "插班錄取看學分對接，不看排名；學費與要求以入學年度官網為準。"
+ },
+ "cards": [
+  [
+   "3+1路線",
+   "先查合作校",
+   "第一步",
+   "<div class=\"ap-g\"><b>為甚麼先查</b><dl><dt>合作校</dt><dd>學分已對接，按協議錄取</dd><dt>自己找校</dt><dd>須逐科重新評估學分</dd><dt>查哪裡</dt><dd>本校國際處或學院 3+1 項目通知</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>北京交通大學等高校的 3+1 項目，「+1」通常只對應指定英國合作院校；家長想自己申請別的學校，第一件事是確認國內學分能否被對方承認為 Level 5（大二）學分。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "學分互認",
+     "國際處"
+    ]
+   }
+  ],
+  [
+   "3+1路線",
+   "雅思5–6能選甚麼",
+   "定位",
+   "<div class=\"ap-g\"><b>現實選擇</b><dl><dt>雅思 5–5.5</dt><dd>先讀大學語言課，或專攻雅思</dd><dt>雅思 6.0</dt><dd>可直接申請本頁插班院校</dd><dt>雅思 6.5 以上</dt><dd>選校範圍明顯變大</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英國 QS 前 50 的大學基本不收會計金融本科最後一年插班，語言要求也多在 6.5–7.0；雅思 5–6 想這條路不現實。先選能讀、能畢業的學校，碩士再上一級。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "不追前50",
+     "能畢業優先"
+    ]
+   }
+  ],
+  [
+   "3+1路線",
+   "學位與認證",
+   "畢業",
+   "<div class=\"ap-g\"><b>拿到甚麼</b><dl><dt>英國學位</dt><dd>讀完最後一年，由英國大學頒發學士學位</dd><dt>國內學位</dt><dd>按 3+1 協議而定，自己轉校須問清是否仍能拿</dd><dt>回國認證</dt><dd>教育部留學服務中心學歷認證，以留服最新規定為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>自己申請非合作院校前，要先問國內學校：轉出後還能否拿國內畢業證和學位證。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "英國學士",
+     "留服認證"
+    ]
+   }
+  ],
+  [
+   "3+1路線",
+   "申請時間表",
+   "時間",
+   "<div class=\"ap-g\"><b>大三一年</b><dl><dt>大三上（9–12 月）</dt><dd>定校、考雅思、準備成績單與在讀證明</dd><dt>大三下（1–5 月）</dt><dd>遞交申請，插班課程多為滾動錄取</dd><dt>6–8 月</dt><dd>補交成績與雅思、換無條件錄取、CAS、簽證</dd><dt>9 月</dt><dd>入學（部分院校另有 1 月入學）</dd></dl></div>",
+   {
+    "group": "route",
+    "chips": [
+     "滾動錄取",
+     "CAS 簽證"
+    ]
+   }
+  ],
+  [
+   "插班院校",
+   "會計金融插班",
+   "諾森比亞",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">諾森比亞大學 <i>Northumbria University</i></span><span class=\"ap-qs\">QS 2027 #=528</span></p><p class=\"ap-en\">Accounting and Finance (Top-Up) BSc (Hons)</p><div class=\"ap-tags\"><span>Level 6 入學</span><span>1 年</span><span>AACSB 認證</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐卡斯爾</dd><dt>學制</dt><dd>1 年（最後一年入學）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£21,500（第一年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修完兩年相關課程（Level 5），未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請，按已修課程審核</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>雅思剛到 6.0、想一年讀完拿英國學士的會計金融學生。</p>",
+   {
+    "group": "school",
+    "chips": [
+     "雅思 6.0",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Northumbria：Accounting and Finance (Top-Up)</p><p>課程為本科最後一年（Level 6）入學，一年全日制，屬紐卡斯爾商學院；國際生第一年學費 £21,500。語言要求取自同系本科頁，入學前以課程頁最新要求為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/\" target=\"_blank\" rel=\"noopener\">Northumbria：Accounting and Finance (Top-Up)</a></li></ul>"
+   }
+  ],
+  [
+   "插班院校",
+   "國際會計金融插班",
+   "考文垂",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考文垂大學 <i>Coventry University</i></span><span class=\"ap-qs\">QS 2027 #=581</span></p><p class=\"ap-en\">Accounting and Finance for International Business BSc (Hons) top-up</p><div class=\"ap-tags\"><span>Level 5／6 入學</span><span>1–2 年</span><span>9／1／5 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>考文垂（另有倫敦校區）</dd><dt>學制</dt><dd>1 年（Level 6）或 2 年（Level 5）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">約 £16,000–17,600／年（第三方資料，按校區）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修相關課程至 Level 5（或 Level 4 入 2 年制），未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請，一年三次開學</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>只讀完國內兩年、學分對接不夠一年 top-up 的學生，可走 2 年制。</p>",
+   {
+    "group": "school",
+    "chips": [
+     "雅思 6.0",
+     "三次開學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.coventry.ac.uk/course-structure/ug/top-up/accounting-and-finance-for-international-business-bsc-top-up/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Coventry：Accounting and Finance for International Business top-up</p><p>課程專為國際生設計，內含商務英語訓練；Level 6 入學讀一年，Level 5 入學讀兩年，9 月、1 月、5 月開學。學費按校區不同，取自第三方資料。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.coventry.ac.uk/course-structure/ug/top-up/accounting-and-finance-for-international-business-bsc-top-up/\" target=\"_blank\" rel=\"noopener\">Coventry：Accounting and Finance for International Business BSc top-up</a></li></ul>"
+   }
+  ],
+  [
+   "插班院校",
+   "會計金融插班",
+   "格林威治",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">格林威治大學 <i>University of Greenwich</i></span><span class=\"ap-qs\">QS 2027 #791–800（第三方資料）</span></p><p class=\"ap-en\">Accounting and Finance BA (Hons) (Year 2 & 3 Direct Entry)</p><div class=\"ap-tags\"><span>大二／大三入學</span><span>僅限國際生</span><span>倫敦</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦（格林威治校區）</dd><dt>學制</dt><dd>1–2 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,975／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修 1–2 年相關課程（Level 4／5），未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5，第三方資料）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀、國內已修一到兩年會計或金融的學生。</p>",
+   {
+    "group": "school",
+    "chips": [
+     "倫敦",
+     "大二／大三"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gre.ac.uk/undergraduate-courses/business-school/accounting-finance-year-three-direct-entry"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Greenwich：Accounting and Finance (Year 2 & 3 Direct Entry)</p><p>此直入課程只招海外學生，適合已在英國以外修讀 1–2 年相關課程者，可插入大二或大三。學費 £17,975 為同系本科國際生學費。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.gre.ac.uk/undergraduate-courses/business-school/accounting-finance-year-three-direct-entry\" target=\"_blank\" rel=\"noopener\">Greenwich：Accounting and Finance Direct Entry</a></li></ul>"
+   }
+  ],
+  [
+   "插班院校",
+   "商管（金融）插班",
+   "大曼徹斯特",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大曼徹斯特大學（原博爾頓大學） <i>University of Greater Manchester</i></span><span class=\"ap-qs\">QS 2027 未查到排名</span></p><p class=\"ap-en\">BSc (Hons) Business Management (Finance) top-up</p><div class=\"ap-tags\"><span>1 年</span><span>9／1 月開學</span><span>OTC 免費代辦</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>博爾頓（大曼徹斯特）</dd><dt>學制</dt><dd>1 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,500（2027 暫定，第三方資料）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修相關課程至 Level 5，未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（第三方資料）；托福見官網</dd><dt>入學方式</dt><dd>經 OTC 免費代辦</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>預算有限、只求一年拿英國學士的學生；OTC 為官方合作渠道，申請代辦免費。</p>",
+   {
+    "group": "school",
+    "chips": [
+     "免費代辦",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bolton.ac.uk/course/BAM044-F-UOB-TX"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Greater Manchester：Business Management (Finance) top-up</p><p>博爾頓大學已更名為大曼徹斯特大學。此為一年制商管（金融）插班，2027 年國際生學費暫定 £17,500，取自第三方網站；語言要求以學校課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.bolton.ac.uk/course/BAM044-F-UOB-TX\" target=\"_blank\" rel=\"noopener\">University of Greater Manchester：BSc Business Management (Finance) top-up</a></li></ul>"
+   }
+  ],
+  [
+   "語言過渡",
+   "大學語言課",
+   "雅思不夠",
+   "<div class=\"ap-g\"><b>怎樣運作</b><dl><dt>適合</dt><dd>雅思差 0.5–1.0 分</dd><dt>長度</dt><dd>多為 6–12 週，暑假開課</dd><dt>結果</dt><dd>課程考核通過即可升讀，不必再考雅思</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多數英國大學自辦語言課（Pre-sessional English）。拿到有條件錄取後報讀；各校最低入讀分數不同，逐校核對。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "Pre-sessional",
+     "免再考"
+    ]
+   }
+  ],
+  [
+   "語言過渡",
+   "雅思衝刺",
+   "OTC",
+   "<div class=\"ap-g\"><b>怎樣補</b><dl><dt>目標</dt><dd>5.5 → 6.0，先保住插班資格</dd><dt>重點</dt><dd>寫作與口語最易拉低單項</dd><dt>時間</dt><dd>大三上至少考一次，留時間重考</dd></dl></div>",
+   {
+    "group": "lang",
+    "chips": [
+     "雅思輔導"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/ielts-coaching/"
+    }
+   }
+  ],
+  [
+   "碩士銜接",
+   "一年制碩士",
+   "畢業後",
+   "<div class=\"ap-g\"><b>下一步</b><dl><dt>時間</dt><dd>英國學士畢業後直接讀一年碩士</dd><dt>語言</dt><dd>會計金融碩士多要雅思 6.5，逐校核對</dd><dt>可看院校</dt><dd>利物浦（QS 2027 #139）、薩塞克斯（#=273）、布魯內爾（#353）等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本科先求穩，碩士再升一級，比本科硬衝前 50 實際。</p>",
+   {
+    "group": "master",
+    "chips": [
+     "雅思 6.5",
+     "1 年"
+    ]
+   }
+  ],
+  [
+   "碩士銜接",
+   "前50 留到碩士",
+   "名校",
+   "<div class=\"ap-g\"><b>要準備甚麼</b><dl><dt>語言</dt><dd>前 50 院校普遍要更高雅思，常見 7.0</dd><dt>成績</dt><dd>本科成績越高越好，二等一以上更有競爭力</dd><dt>其他</dt><dd>實習、ACCA 進度可加分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進前 50，碩士階段機會比本科插班大得多；但前提是雅思先過 6.5–7.0。</p>",
+   {
+    "group": "master",
+    "chips": [
+     "前 50",
+     "雅思 7.0"
+    ]
+   }
+  ],
+  [
+   "專業資格",
+   "ACCA 科目豁免",
+   "證書",
+   "<div class=\"ap-g\"><b>怎樣用</b><dl><dt>豁免</dt><dd>認可學位可豁免部分基礎科目</dd><dt>數量</dt><dd>按院校與課程逐一認定</dd><dt>查詢</dt><dd>ACCA 官網豁免計算工具</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會計金融學位配合 ACCA，回國或留英求職都更好用。</p>",
+   {
+    "group": "cert",
+    "chips": [
+     "ACCA",
+     "豁免"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.accaglobal.com/gb/en/student/exam-entry-and-administration/exemptions.html"
+    }
+   }
+  ],
+  [
+   "專業資格",
+   "ACA／CIMA",
+   "證書",
+   "<div class=\"ap-g\"><b>另兩個常見證書</b><dl><dt>ACA（ICAEW）</dt><dd>英格蘭及威爾斯特許會計師，多配合事務所培訓</dd><dt>CIMA</dt><dd>管理會計方向，企業財務崗位常見</dd><dt>選擇</dt><dd>按想做審計、企業財務還是金融再定</dd></dl></div>",
+   {
+    "group": "cert",
+    "chips": [
+     "ACA",
+     "CIMA"
+    ]
+   }
+  ]
+ ],
+ "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助核對國內已修課程與英國插班課程的學分對接、比較院校、準備成績單與在讀證明、跟進申請與 CAS。專升本、插班（Top-up）申請代辦免費；學費、申請費、簽證及翻譯認證等第三方費用另計。錄取與簽證由院校及相關機構決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=會計金融插班諮詢\">電郵諮詢</a></div><p>WhatsApp：+44 7947 991572<br>電郵：<a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a><br>微信：overseasus</p></section>"
+}
