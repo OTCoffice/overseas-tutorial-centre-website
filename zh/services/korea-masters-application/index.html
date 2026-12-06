@@ -68,6 +68,11 @@
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -108,12 +113,22 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-head"><h2>韓國碩士</h2></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">選校方向</button><button type="button" class="cd-tab" data-tab="requirements">入學要求</button><button type="button" class="cd-tab" data-tab="apply">材料時程</button><button type="button" class="cd-tab" data-tab="cost">費用資助</button><button type="button" class="cd-tab" data-tab="visa">簽證行前</button><button type="button" class="cd-tab" data-tab="service">申請服務</button><input class="cd-search" type="search" placeholder="搜尋 TOPIK、作品、費用" aria-label="搜尋"></div>
 <div class="cd-tip"><b>申請準備：</b>先確定課程與授課語言，再比對資格、文件和截止日；語學堂結業不等於碩士錄取。</div>
-<div class="cd-grouphead">全部要點<span><span class="cd-count">24</span> 項</span></div>
-<div class="cd-grid"><article class="cd-card" data-tab="overview" id="section-1">
+<div class="cd-grouphead">全部要點<span><span class="cd-count">28</span> 項</span></div>
+<div class="cd-grid"><article class="cd-card cd-wide cd-flow" data-tab="overview" id="korea-flow">
+<div class="cd-top"><span class="cd-region">總覽</span></div>
+<h3>整體流程</h3>
+
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:8"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">定方向</span></div><div class="fn-key">選好<em>專業與授課語言</em></div><p>本科背景、目標方向、韓語或英語授課，連同總預算一起定。</p><span class="fn-tag">入學前 12 個月</span></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">考語言</span></div><div class="fn-key">按學系<em>考到門檻</em></div><p>TOPIK、IELTS 或 TOEFL 按學系要求準備，截止日前要出分。</p><span class="fn-tag">6–12 個月前</span></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">選學校</span></div><div class="fn-key">先查<em>認證大學名單</em></div><p>比較課程、導師與截止日；被限制發簽證的學校先排除。</p><span class="fn-tag">6–9 個月前</span></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">辦文件</span></div><div class="fn-key">學歷<em>海牙認證</em></div><p>學位、成績單辦 Apostille 或領事認證；翻譯公證另計時間。</p><span class="fn-tag">預留 1–2 個月</span></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">網申面試</span></div><div class="fn-key">按輪次<em>遞交申請</em></div><p>多數在入學前一學期受理，部分學系另安排面試。</p><span class="fn-tag">入學前 4–6 個月</span></li><li class="fn-step"><div><span class="fn-no">06</span><span class="fn-label">錄取繳費</span></div><div class="fn-key">拿到<em>標準入學許可書</em></div><p>按錄取通知繳費後由學校發出，是辦簽證的核心文件。</p><span class="fn-tag">入學前 2–3 個月</span></li><li class="fn-step"><div><span class="fn-no">07</span><span class="fn-label">辦 D-2</span></div><div class="fn-key">碩士對應<em>D-2-3</em></div><p>按使領館清單交入學許可、學歷、資金證明及適用的肺結核檢查。</p><span class="fn-tag">入學前 1–2 個月</span></li><li class="fn-step"><div><span class="fn-no">08</span><span class="fn-label">入境登記</span></div><div class="fn-key">90 天內<em>外國人登錄</em></div><p>辦外國人登錄證、加入國民健康保險；打工要先申請許可。</p><span class="fn-tag">入境後 90 天內</span></li></ol></div>
+
+
+
+</article>
+<article class="cd-card" data-tab="overview" id="section-1">
 <div class="cd-top"><span class="cd-region">選校方向</span></div>
 <h3>學制課程</h3>
 
 <div class="cd-desc"><p>韓國碩士通常修讀兩年，部分課程為兩年半或另有安排。一般大學院偏重學術研究；專門大學院面向特定領域；特殊大學院常設在職課程。選校時一併確認修業年限、論文或學分畢業要求，以及是否接受國際生。</p></div>
+
 
 
 </article>
@@ -123,6 +138,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-desc"><p>韓語、英語與中文課程須分別比較。例如延世 GSIS 的韓國學、Global Studies 以英語授課，Global Citizenship and Cooperation 則主要用中文；同一學院也可能有不同招生途徑。授課語言與申請時可接受的語言證明並非同一件事。</p></div>
 
+
 <div class="cd-btns"><a class="cd-p" href="https://gsis.yonsei.ac.kr/gsis/community/boards1_01.do?articleNo=478909&amp;mode=view" rel="noopener" target="_blank">課程簡章 →</a></div>
 </article>
 <article class="cd-card" data-tab="overview" id="section-2">
@@ -131,6 +147,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-desc"><p>商科先分一般經營研究與 MBA；理工先查研究室、方法及設備；設計、藝術與影視先分研究型和創作型課程。教育、美容等方向也要核對課程偏研究、管理還是技術實務，不只憑中文系名選校。</p></div>
 
+
 <div class="cd-btns"><a class="cd-p" href="/zh/subject-planning/">學科選擇 →</a></div>
 </article>
 <article class="cd-card" data-tab="overview" id="section-4">
@@ -138,6 +155,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <h3>院校比較</h3>
 
 <div class="cd-desc"><p>可從首爾大學、高麗、延世、成均館、漢陽，以及釜山、慶北、全南等院校比較目標學科。這些是查詢例子，並非完整名單或合作保證；比較重點為招生學系、導師、授課語言、總預算及畢業要求，不把地方院校一概視為門檻較低。</p></div>
+
 
 <div class="cd-btns"><a class="cd-p" href="/zh/universities/south-korea/">院校目錄 →</a></div>
 </article>
@@ -148,12 +166,14 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>通常須持學士學位或在指定期限前取得學位。國際生招生常核對申請人及父母國籍，另有全程海外教育等不同資格途徑；雙重國籍或曾有韓國國籍者應另查規則。應屆生何時補交正式學位及成績單，以當期簡章為準。</p></div>
 
 
+
 </article>
 <article class="cd-card" data-tab="requirements" id="korea-6">
 <div class="cd-top"><span class="cd-region">入學要求</span></div>
 <h3>語言門檻</h3>
 
 <div class="cd-desc"><p>TOPIK、IELTS、TOEFL 的門檻依學校、學系及招生途徑而異。以高麗官網所列通則為例，列有 TOPIK 3 級或 Academic IELTS 5.5 等途徑，但部分專業要求更高韓語或指定英語證明；經濟系另要求韓英兩種。達最低門檻不代表錄取，應再查當期學系細則。</p></div>
+
 
 <div class="cd-btns"><a class="cd-p" href="https://graduate2.korea.ac.kr/admission/eligibility.html" rel="noopener" target="_blank">要求範例 →</a></div>
 </article>
@@ -164,6 +184,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>先比對本科課程、研究方法及相關經驗，再確認目標學系是否接受跨科。轉商管、傳媒、設計或生物等方向的先修與作品要求不同；工作經驗能否替代學分或作品，由系所判定，不先承諾可以補課入學。</p></div>
 
 
+
 </article>
 <article class="cd-card" data-tab="requirements" id="korea-8">
 <div class="cd-top"><span class="cd-region">入學要求</span></div>
@@ -172,12 +193,14 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>研究型碩士可先查導師近年的研究及招生安排；若學系要求事前同意，須按指定方式聯繫。授課型或統一招生課程未必需要套磁。教授願意交流不等於正式錄取、學費減免或已確認研究助理薪資。</p></div>
 
 
+
 </article>
 <article class="cd-card" data-tab="apply" id="section-6">
 <div class="cd-top"><span class="cd-region">材料時程</span></div>
 <h3>申請時程</h3>
 
 <div class="cd-desc"><p>常見為 3 月與 9 月入學，申請通常在入學前一學期進行，另有學校分多輪招生。以延世 GSIS 2027 春季國際生為例，網申於 2026 年 9 月 21 日至 10 月 2 日受理，該輪已截止；不能套用舊年度月份表判斷仍可報名。建議提前 6–12 個月整理語言、文件及研究方向。</p></div>
+
 
 <div class="cd-btns"><a class="cd-p" href="https://gsis.yonsei.ac.kr/gsis/community/boards1_01.do?articleNo=478909&amp;mode=view" rel="noopener" target="_blank">時程範例 →</a></div>
 </article>
@@ -188,12 +211,14 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>常見為畢業或預計畢業證明、學位及成績單、護照、國籍與親屬關係資料；按學歷簽發地查 Apostille（海牙認證）、領事認證或指定學歷驗證。翻譯、公證、認證的用途不同，亦要分清網申上傳、郵寄正本與錄取後補件期限。</p></div>
 
 
+
 </article>
 <article class="cd-card" data-tab="apply" id="korea-11">
 <div class="cd-top"><span class="cd-region">材料時程</span></div>
 <h3>申請文書</h3>
 
 <div class="cd-desc"><p>按學系模板準備自我介紹、學習或研究計畫、履歷及推薦信；說清楚已有基礎、目標問題與為何選該課程。藝術、設計及影視另核對作品集格式、影片時長、個人貢獻及版權。推薦信是否由推薦人直接提交，也要按校方規則安排。</p></div>
+
 
 <div class="cd-btns"><a class="cd-p" href="/zh/services/art-portfolio-coaching/">作品輔導 →</a></div>
 </article>
@@ -204,12 +229,14 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>確認是否面試、使用語言、線上或到場，以及作品展示要求。練習說明申請動機、研究可行性、本科基礎與未來規劃；理工可能問研究方法，創作方向可能要求介紹作品。部分課程只做書面評核，不能一概保證免面試。</p></div>
 
 
+
 </article>
 <article class="cd-card cd-wide" data-tab="cost" id="section-7">
 <div class="cd-top"><span class="cd-region">費用資助</span></div>
 <h3>學費參考</h3>
 
 <div class="cd-desc"><p>以下為延世大學公布的 2026 年一般研究生院國際生收費例子，單位為韓元；學費按每學期、入學金按首次入學另列。</p><table><thead><tr><th>學科</th><th>學費／學期</th><th>入學金</th></tr></thead><tbody><tr><td>文科及社會科學</td><td>5,479,000</td><td>1,028,000</td></tr><tr><td>商學及經濟</td><td>5,508,000</td><td>1,028,000</td></tr><tr><td>工學</td><td>7,711,000</td><td>1,028,000</td></tr><tr><td>音樂</td><td>8,442,000</td><td>1,028,000</td></tr></tbody></table><p>心理、圖書資訊、認知科學等分項另有標準。此表不能套用 GSIS、MBA 或其他院校；2027 年入學須等當期收費。生活費及其他支出另計。</p></div>
+
 
 <div class="cd-btns"><a class="cd-p" href="https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee2.pdf" rel="noopener" target="_blank">學費來源 →</a></div>
 </article>
@@ -219,6 +246,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-desc"><p>Study in Korea 的生活費參考約每月 75 萬至 100 萬韓元；這是規劃參考，並非簽證資金門檻。實際須按城市、宿舍或校外租屋、膳食及交通報價；另預留押金、保險、機票、教材與首次安頓費，首爾校外租屋可能超過上述範圍。</p></div>
 
+
 <div class="cd-btns"><a class="cd-p" href="https://www.studyinkorea.go.kr/ko/life/livingExpense.do" rel="noopener" target="_blank">生活開支 →</a></div>
 </article>
 <article class="cd-card" data-tab="cost" id="section-8">
@@ -226,6 +254,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <h3>GKS獎金</h3>
 
 <div class="cd-desc"><p>GKS-G 按年度指定的大學、學系及申請途徑招生，不能只按「一般／專門大學院」判斷資格。2026 年公告分使館與大學途徑；一般碩士資助通常包含韓語研修及學位課程，豁免與專項另有安排。準備下一年度申請時，須重查國籍、成績、名額、補助及截止日。</p></div>
+
 
 <div class="cd-btns"><a class="cd-p" href="https://www.studyinkorea.go.kr/ko/notice/scholarshipsRead.do?bbsId=BBSMSTR_000000000461&amp;nttId=4420" rel="noopener" target="_blank">年度公告 →</a></div>
 </article>
@@ -236,6 +265,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>比較入學獎學金、在學成績獎學金與研究助理資助，分清學費減免、生活補助及工作合同。確認首學期或全程、續領 GPA／語言要求、可否與其他資助併領，以及是否須另行申請；未取得書面結果前，不把獎學金算成已落實預算。</p></div>
 
 
+
 </article>
 <article class="cd-card" data-tab="visa" id="korea-17">
 <div class="cd-top"><span class="cd-region">簽證行前</span></div>
@@ -244,12 +274,41 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>學校與領事機關可能分別要求財力證明。金額、幣別、帳戶持有人、開立時間及存期依院校、國籍、簽證受理地而異；使用父母帳戶時常需親屬關係資料。不同學校與簽證類別的金額不能互相套用。</p></div>
 
 
+
+</article>
+<article class="cd-card" data-tab="visa" id="korea-cert">
+<div class="cd-top"><span class="cd-region">簽證行前</span></div>
+<h3>認證大學</h3>
+
+<div class="cd-desc">法務部與教育部 2026 年 2 月 12 日公布結果：學位課程認證大學 181 所；另有 16 所學位課程院校被列為「簽證精密審查大學」，由 2026 年秋季學期起一年內原則上不發學生簽證。優秀認證大學（2026 年 39 所）可只憑標準入學許可書審簽證。選校前先在 Study in Korea 核對當年名單。</div>
+
+
+<div class="cd-btns"><a class="cd-p" href="https://www.moj.go.kr/bbs/moj/182/603491/artclView.do" rel="noopener" target="_blank">官方公告 →</a></div>
+</article>
+<article class="cd-card" data-tab="visa" id="korea-work">
+<div class="cd-top"><span class="cd-region">簽證行前</span></div>
+<h3>打工許可</h3>
+
+<div class="cd-desc">D-2 留學生打工必須先向出入境申請許可，獲批後才能上班；未獲批先做，可被罰款或影響延簽。每週可工作時數按課程、韓語能力、成績及是否就讀認證大學而定，製造業、外送等行業另有限制，以 HiKorea 當期手冊為準。</div>
+
+
+<div class="cd-btns"><a class="cd-p" href="https://www.studyinkorea.go.kr/popup/employment_regulations_full.jsp" rel="noopener" target="_blank">打工規定 →</a></div>
+</article>
+<article class="cd-card" data-tab="visa" id="korea-policy">
+<div class="cd-top"><span class="cd-region">簽證行前</span></div>
+<h3>新規動向</h3>
+
+<div class="cd-desc">法務部 2026 年 10 月 7 日公布留學生簽證改革方向，可自行調整的部分由 2026 年下半年起推行，其餘待跨部門協商：TOPIK 4 級（或社會統合課程 4 階段）擬免資金證明；打工許可改以韓語能力和成績審核，由學校出具確認書；D-10 求職停留期擬按韓語能力給 1–3 年；另擬設理工碩士由 D-2 接 F-2 居留的通道。正式施行前，仍按現行規定準備。</div>
+
+
+<div class="cd-btns"><a class="cd-p" href="https://www.moj.go.kr/bbs/moj/182/500463/download.do" rel="noopener" target="_blank">官方頁 ↗</a></div>
 </article>
 <article class="cd-card" data-tab="visa" id="section-9">
 <div class="cd-top"><span class="cd-region">簽證行前</span></div>
 <h3>學生簽證</h3>
 
 <div class="cd-desc"><p>碩士學位通常對應 D-2-3。錄取及完成校方要求後，按受理地韓國使領館清單準備標準入學許可、學歷、資金及適用的體檢資料；在職、夜間或非學位課程應先問清是否適用。語學堂 D-4-1 與學位簽證是不同類別。</p></div>
+
 
 <div class="cd-btns"><a class="cd-p" href="https://www.studyinkorea.go.kr/en/plan/visaAndStay.do" rel="noopener" target="_blank">簽證資料 →</a></div>
 </article>
@@ -260,12 +319,14 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>宿舍申請與學位錄取可能分開處理，須查名額、入住日、房費、餐費及取消規則。校外租屋先核對押金、租期與通勤，再安排保險、入境及居留登記；錄取不代表已安排住宿。</p></div>
 
 
+
 </article>
 <article class="cd-card" data-tab="visa" id="korea-20">
 <div class="cd-top"><span class="cd-region">簽證行前</span></div>
 <h3>畢業求職</h3>
 
-<div class="cd-desc"><p>畢業後能否轉 D-10 求職或工作居留，須另看學歷、求職活動與主管機關的當期條件。取得碩士學位不等於自動獲工作簽證；職種、僱主及工作資格須另行確認。</p></div>
+<div class="cd-desc">現行規定：在韓國大學取得專科以上學位、畢業未滿 3 年，並持 TOPIK 4 級以上有效成績（或社會統合課程對應等級）者，申請 D-10 求職簽證可免計分；其餘按計分制審核。取得碩士不等於自動拿到工作簽證，E-7 等工作簽證要另看職種、僱主及薪資。</div>
+
 
 <div class="cd-btns"><a class="cd-p" href="/zh/services/graduate-job-search-visas/">求職居留 →</a></div>
 </article>
@@ -276,6 +337,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>協助比較院校與課程、核對資格和材料、整理時程，按委託範圍提供文書修改、遞交與補件跟進及面試準備。申請人提供真實經歷並確認最終文件；研究內容、考試及作品由本人完成，不代做作品或承諾錄取。</p></div>
 
 
+
 </article>
 <article class="cd-card cd-wide" data-tab="service" id="section-10">
 <div class="cd-top"><span class="cd-region">申請服務</span></div>
@@ -284,12 +346,17 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><table><thead><tr><th>項目</th><th>OTC 服務費（人民幣）</th><th>範圍</th></tr></thead><tbody><tr><td>合作院校標準申請</td><td>免費</td><td>符合合作院校條件時，選校、材料準備、遞交及錄取跟進免收服務費。</td></tr><tr><td>標準申請（非合作院校）</td><td>¥6,000／一個入學季</td><td>最多6校：選校與要求整理、材料清單、履歷及學習計畫修改（各2輪）、作品提交規格檢查、遞交與補件跟進、1次面試準備。</td></tr><tr><td>追加學校</td><td>¥1,200／校</td><td>超過6校時按校計算。</td></tr><tr><td>學習或研究計畫修改</td><td>¥1,000／份</td><td>結構與表達修改2輪。</td></tr><tr><td>面試輔導</td><td>¥600／次</td><td>模擬面試及回饋。</td></tr><tr><td>作品集輔導</td><td>按時數報價</td><td>藝術、設計及影視方向；作品不代做。</td></tr></tbody></table><p>初步評估免費。學費、院校申請費、語言考試、文件認證與翻譯、簽證、住宿及保險等第三方費用另計；開始前書面確認免費代辦是否適用、服務範圍與付款安排。</p></div>
 
 
+
 </article>
 <article class="cd-card cd-wide cd-flow" data-tab="service" id="section-11">
 <div class="cd-top"><span class="cd-region">申請服務</span></div>
 <h3>申請流程</h3>
 
-<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提交背景</span></div><div class="fn-key">說清<em>專業與預算</em></div><p>本科專業、成績概況、語言、目標方向和入學季。</p><span class="fn-tag">先定方向</span></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">比較選校</span></div><div class="fn-key">對好<em>資格與截止日</em></div><p>比較課程與申請資格，確認委託範圍。</p><span class="fn-tag">定委託範圍</span></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">準備材料</span></div><div class="fn-key">文件<em>按規定驗證</em></div><p>整理文件、文書及作品，按要求辦理驗證。</p><span class="fn-tag">文書＋作品</span></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">遞交面試</span></div><div class="fn-key">遞件後<em>跟進補件</em></div><p>遞交申請、準備面試，跟進補件及結果。</p><span class="fn-tag">面試準備</span></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">錄取入學</span></div><div class="fn-key">核對<em>費用與簽證</em></div><p>錄取後核對費用、簽證與住宿，安排入學。</p><span class="fn-tag">簽證＋住宿</span></li></ol></div></article>
+<div class="cd-desc"><ol class="fn-steps" style="--fn-n:5"><li class="fn-step"><div><span class="fn-no">01</span><span class="fn-label">提交背景</span></div><div class="fn-key">說清<em>專業與預算</em></div><p>本科專業、成績概況、語言、目標方向和入學季。</p><span class="fn-tag">先定方向</span></li><li class="fn-step"><div><span class="fn-no">02</span><span class="fn-label">比較選校</span></div><div class="fn-key">對好<em>資格與截止日</em></div><p>比較課程與申請資格，確認委託範圍。</p><span class="fn-tag">定委託範圍</span></li><li class="fn-step"><div><span class="fn-no">03</span><span class="fn-label">準備材料</span></div><div class="fn-key">文件<em>按規定驗證</em></div><p>整理文件、文書及作品，按要求辦理驗證。</p><span class="fn-tag">文書＋作品</span></li><li class="fn-step"><div><span class="fn-no">04</span><span class="fn-label">遞交面試</span></div><div class="fn-key">遞件後<em>跟進補件</em></div><p>遞交申請、準備面試，跟進補件及結果。</p><span class="fn-tag">面試準備</span></li><li class="fn-step"><div><span class="fn-no">05</span><span class="fn-label">錄取入學</span></div><div class="fn-key">核對<em>費用與簽證</em></div><p>錄取後核對費用、簽證與住宿，安排入學。</p><span class="fn-tag">簽證＋住宿</span></li></ol></div>
+
+
+
+</article>
 <article class="cd-card" data-tab="service" id="section-12">
 <div class="cd-top"><span class="cd-region">申請服務</span></div>
 <h3>相關服務</h3>
@@ -297,10 +364,11 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p><a href="/zh/services/korea-undergraduate-application/">韓國本科</a> · <a href="/zh/services/korea-exchange-support/">韓國交換</a> · <a href="/zh/services/art-portfolio-coaching/">作品輔導</a> · <a href="/zh/services/phd-application-coaching/">博士輔導</a></p></div>
 
 
+
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
-<div class="cd-foot"><span id="section-13"></span>資料核對：2026 年 11 月 26 日。費用、招生與簽證依當期官方公告；錄取、獎學金及居留由院校與主管機關審定。<a href="/zh/countries/south-korea/">韓國留學</a>。</div>
-</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script>
+<div class="cd-foot"><span id="section-13"></span>資料核對：2026 年 12 月 6 日。費用、招生與簽證依當期官方公告；錄取、獎學金及居留由院校與主管機關審定。<a href="/zh/countries/south-korea/">韓國留學</a>。</div>
+</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
 
     <div class="page-utility-bar" data-page-share>
       <div class="page-utility-inner">
@@ -405,7 +473,6 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
       });
     </script>
 
-<script src="/assets/cd-detail.js?v=20261130b" defer></script>
 <script id="otc-back-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-otc-back]');if(!a)return;try{var r=document.referrer;if(r&&new URL(r).origin===location.origin&&r!==location.href&&history.length>1){e.preventDefault();history.back();}}catch(_){}});</script>
 </body>
 </html>

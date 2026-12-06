@@ -11,7 +11,7 @@
   "socialImageSource": "share-only",
   "bodyFormat": "card-directory",
   "name": "韓國碩士",
-  "updated": "2026-11-26",
+  "updated": "2026-12-06",
   "directory": {
     "title": "韓國碩士",
     "tabs": [
@@ -45,6 +45,64 @@
     "tip": "先確定課程與授課語言，再比對資格、文件和截止日；語學堂結業不等於碩士錄取。",
     "groupTitle": "全部要點",
     "cards": [
+      {
+        "id": "korea-flow",
+        "tab": "overview",
+        "region": "總覽",
+        "title": "整體流程",
+        "desc": "",
+        "wide": true,
+        "steps": [
+          {
+            "label": "定方向",
+            "key": "選好<em>專業與授課語言</em>",
+            "text": "本科背景、目標方向、韓語或英語授課，連同總預算一起定。",
+            "tag": "入學前 12 個月"
+          },
+          {
+            "label": "考語言",
+            "key": "按學系<em>考到門檻</em>",
+            "text": "TOPIK、IELTS 或 TOEFL 按學系要求準備，截止日前要出分。",
+            "tag": "6–12 個月前"
+          },
+          {
+            "label": "選學校",
+            "key": "先查<em>認證大學名單</em>",
+            "text": "比較課程、導師與截止日；被限制發簽證的學校先排除。",
+            "tag": "6–9 個月前"
+          },
+          {
+            "label": "辦文件",
+            "key": "學歷<em>海牙認證</em>",
+            "text": "學位、成績單辦 Apostille 或領事認證；翻譯公證另計時間。",
+            "tag": "預留 1–2 個月"
+          },
+          {
+            "label": "網申面試",
+            "key": "按輪次<em>遞交申請</em>",
+            "text": "多數在入學前一學期受理，部分學系另安排面試。",
+            "tag": "入學前 4–6 個月"
+          },
+          {
+            "label": "錄取繳費",
+            "key": "拿到<em>標準入學許可書</em>",
+            "text": "按錄取通知繳費後由學校發出，是辦簽證的核心文件。",
+            "tag": "入學前 2–3 個月"
+          },
+          {
+            "label": "辦 D-2",
+            "key": "碩士對應<em>D-2-3</em>",
+            "text": "按使領館清單交入學許可、學歷、資金證明及適用的肺結核檢查。",
+            "tag": "入學前 1–2 個月"
+          },
+          {
+            "label": "入境登記",
+            "key": "90 天內<em>外國人登錄</em>",
+            "text": "辦外國人登錄證、加入國民健康保險；打工要先申請許可。",
+            "tag": "入境後 90 天內"
+          }
+        ]
+      },
       {
         "id": "section-1",
         "tab": "overview",
@@ -202,6 +260,39 @@
         "desc": "<p>學校與領事機關可能分別要求財力證明。金額、幣別、帳戶持有人、開立時間及存期依院校、國籍、簽證受理地而異；使用父母帳戶時常需親屬關係資料。不同學校與簽證類別的金額不能互相套用。</p>"
       },
       {
+        "id": "korea-cert",
+        "tab": "visa",
+        "region": "簽證行前",
+        "title": "認證大學",
+        "primary": {
+          "label": "官方公告 →",
+          "href": "https://www.moj.go.kr/bbs/moj/182/603491/artclView.do"
+        },
+        "desc": "法務部與教育部 2026 年 2 月 12 日公布結果：學位課程認證大學 181 所；另有 16 所學位課程院校被列為「簽證精密審查大學」，由 2026 年秋季學期起一年內原則上不發學生簽證。優秀認證大學（2026 年 39 所）可只憑標準入學許可書審簽證。選校前先在 Study in Korea 核對當年名單。"
+      },
+      {
+        "id": "korea-work",
+        "tab": "visa",
+        "region": "簽證行前",
+        "title": "打工許可",
+        "primary": {
+          "label": "打工規定 →",
+          "href": "https://www.studyinkorea.go.kr/popup/employment_regulations_full.jsp"
+        },
+        "desc": "D-2 留學生打工必須先向出入境申請許可，獲批後才能上班；未獲批先做，可被罰款或影響延簽。每週可工作時數按課程、韓語能力、成績及是否就讀認證大學而定，製造業、外送等行業另有限制，以 HiKorea 當期手冊為準。"
+      },
+      {
+        "id": "korea-policy",
+        "tab": "visa",
+        "region": "簽證行前",
+        "title": "新規動向",
+        "primary": {
+          "label": "法務部公告 →",
+          "href": "https://www.moj.go.kr/bbs/moj/182/500463/download.do"
+        },
+        "desc": "法務部 2026 年 10 月 7 日公布留學生簽證改革方向，可自行調整的部分由 2026 年下半年起推行，其餘待跨部門協商：TOPIK 4 級（或社會統合課程 4 階段）擬免資金證明；打工許可改以韓語能力和成績審核，由學校出具確認書；D-10 求職停留期擬按韓語能力給 1–3 年；另擬設理工碩士由 D-2 接 F-2 居留的通道。正式施行前，仍按現行規定準備。"
+      },
+      {
         "id": "section-9",
         "tab": "visa",
         "region": "簽證行前",
@@ -224,7 +315,7 @@
         "tab": "visa",
         "region": "簽證行前",
         "title": "畢業求職",
-        "desc": "<p>畢業後能否轉 D-10 求職或工作居留，須另看學歷、求職活動與主管機關的當期條件。取得碩士學位不等於自動獲工作簽證；職種、僱主及工作資格須另行確認。</p>",
+        "desc": "現行規定：在韓國大學取得專科以上學位、畢業未滿 3 年，並持 TOPIK 4 級以上有效成績（或社會統合課程對應等級）者，申請 D-10 求職簽證可免計分；其餘按計分制審核。取得碩士不等於自動拿到工作簽證，E-7 等工作簽證要另看職種、僱主及薪資。",
         "primary": {
           "label": "求職居留 →",
           "href": "/zh/services/graduate-job-search-visas/"
@@ -293,6 +384,6 @@
         "desc": "<p><a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/services/korea-exchange-support/\">韓國交換</a> · <a href=\"/zh/services/art-portfolio-coaching/\">作品輔導</a> · <a href=\"/zh/services/phd-application-coaching/\">博士輔導</a></p>"
       }
     ],
-    "footer": "<span id=\"section-13\"></span>資料核對：2026 年 11 月 26 日。費用、招生與簽證依當期官方公告；錄取、獎學金及居留由院校與主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a>。"
+    "footer": "<span id=\"section-13\"></span>資料核對：2026 年 12 月 6 日。費用、招生與簽證依當期官方公告；錄取、獎學金及居留由院校與主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a>。"
   }
 }
