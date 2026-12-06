@@ -6,11 +6,11 @@ module.exports = () => {
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/study/">');
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 荷蘭音樂</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/" class="page-parent-link">留學申請</a> / 荷蘭音樂</nav>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['院校','申請'].map(x => ({ id: x, label: x }));
+  const tabs = ['院校','主修','入學考','申請','費用','簽證'].map(x => ({ id: x, label: x }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '荷蘭音樂', subtitle: '按院校或申請步驟篩選。',
+    title: '荷蘭音樂', subtitle: '按類篩選，或搜尋學校、樂種。',
     searchPlaceholder: '搜尋 阿姆、海牙、錄影', groupTitle: '按類瀏覽', groups: a.groups,
     tabs, tipLabel: '先說清楚', tip: '截止日、試音日期每年更新，以各校當年官網為準。',
     cards

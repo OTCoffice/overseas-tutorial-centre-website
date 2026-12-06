@@ -2,8 +2,8 @@
   "slug": "netherlands-conservatories",
   "name": "荷蘭音樂",
   "sub": "荷蘭音樂學院申請｜阿姆斯特丹音樂學院・海牙皇家・錄影預選與試音",
-  "summary": "荷蘭音樂學院申請：阿姆斯特丹音樂學院、海牙皇家音樂學院等 5 所，錄影預選、入學考、Studielink 註冊與非歐盟學費。",
-  "summaryZh": "荷蘭音樂學院申請：阿姆斯特丹音樂學院、海牙皇家等 5 所，錄影預選、試音與學費。",
+  "summary": "荷蘭音樂學院申請：阿姆斯特丹、海牙皇家、鹿特丹、烏特勒支、馬城、格羅寧根、阿納姆、蒂爾堡 8 所；主修、入學考、截止日、學費、生活費與居留許可。",
+  "summaryZh": "荷蘭音樂學院申請：8 所音樂學院、主修特色、入學考、學費生活費與居留，2026-12 核對。",
   "audience": "想去荷蘭讀音樂本科或碩士的同學，包括香港學生。",
   "items": [
     [
@@ -39,28 +39,49 @@
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "updated": "2026-12-06",
-  "intro": "荷蘭音樂學院屬應用科學大學（HBO）體系，入學主要看錄影預選和入學考（演奏加樂理），考的是能否達到荷蘭應用科學大學的音樂程度。阿姆斯特丹音樂學院、海牙皇家音樂學院最熱門，古典、早期音樂、爵士、流行都有。非歐盟學生付院校學費，並要趕最早一輪截止日，以便留時間辦居留許可。想比較德國，可看<a href=\"/zh/countries/germany-music/\">德國音樂</a>。",
+  "intro": "荷蘭音樂學院屬應用科學大學（HBO）體系，入學主要看錄影預選和入學考（演奏加樂理），考的是能否達到荷蘭應用科學大學的音樂程度。阿姆斯特丹音樂學院、海牙皇家音樂學院最熱門，古典、早期音樂、爵士、流行都有。下面按院校、主修、入學考、申請、費用、簽證六類整理，數字均附官方來源。香港學生屬非歐盟，要付院校學費，並要趕最早一輪截止日。想比較德國，可看<a href=\"/zh/countries/germany-music/\">德國音樂</a>。",
   "groups": [
     {
-      "id": "feat",
-      "label": "精選",
-      "desc": "附學費與考試流程",
-      "heroNote": "",
-      "anchor": "sec-feat"
+      "id": "sch",
+      "label": "院校",
+      "desc": "八所音樂學院",
+      "heroNote": "八所",
+      "anchor": "sec-sch"
     },
     {
-      "id": "nl",
-      "label": "荷蘭",
-      "desc": "其他音樂學院",
-      "heroNote": "",
-      "anchor": "sec-nl"
+      "id": "maj",
+      "label": "主修",
+      "desc": "樂種與特色學位",
+      "heroNote": "樂種",
+      "anchor": "sec-maj"
     },
     {
-      "id": "flow",
+      "id": "exam",
+      "label": "入學考",
+      "desc": "預選、樂理、面談",
+      "heroNote": "考試",
+      "anchor": "sec-exam"
+    },
+    {
+      "id": "app",
       "label": "申請",
       "desc": "流程與時間",
-      "heroNote": "",
-      "anchor": "sec-flow"
+      "heroNote": "流程",
+      "anchor": "sec-app"
+    },
+    {
+      "id": "fee",
+      "label": "費用",
+      "desc": "學費與生活費",
+      "heroNote": "費用",
+      "anchor": "sec-fee"
+    },
+    {
+      "id": "visa",
+      "label": "簽證",
+      "desc": "居留、打工、英語",
+      "heroNote": "居留",
+      "anchor": "sec-visa"
     }
   ],
   "cards": [
@@ -68,137 +89,507 @@
       "院校",
       "阿姆音樂",
       "阿姆",
-      "<p>阿姆斯特丹音樂學院（Conservatorium van Amsterdam），屬阿姆斯特丹藝術大學。古典、早期音樂、爵士、流行都有本科和碩士；香港等歐洲經濟區以外學生，2026/27 本碩學費每年 €8,250，2027/28 起 €10,000。</p>",
+      "<p>阿姆斯特丹音樂學院，屬阿姆斯特丹藝術大學：古典、早期音樂、爵士、流行、音樂教育、歌劇、電子音樂都有。課程用荷蘭語或英語上，只有全日制。香港學生付院校學費：2026/27 本碩每年 €8,250，2027/28 起 €10,000。</p>",
       {
-        "group": "feat",
+        "group": "sch",
         "chips": [
           "€8,250",
           "全日制"
         ],
+        "id": "nlc-1",
         "primary": {
           "label": "官方說明",
           "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/how-to-apply/"
         },
-        "id": "nlc-1",
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>申請方式</h4><p>先在截止日前填學院申請表、上傳錄影，再參加主修入學考；錄取後經 Studielink 註冊</p><h4>預選</h4><p>古典與早期音樂各主修先憑錄影連結預選；作曲交作品集及動機信</p><h4>樂理考</h4><p>歐洲經濟區以外考生的樂理入學考在網上進行</p><h4>碩士</h4><p>開學時須已持音樂學士學位；入學考分演奏和面談</p><h4>語言</h4><p>課程以荷蘭語或英語授課，須能聽說其中一種</p><h4>學費</h4><p>非歐盟院校學費：2026/27 本碩 €8,250；2027/28 €10,000</p><h4>學制</h4><p>只有全日制，不設兼讀</p><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；截止日、考試日期與學費以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/how-to-apply/\" target=\"_blank\" rel=\"noopener\">How to apply</a></li></ul>"
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>學系</h4><p>古典、早期音樂、爵士、流行、音樂教育、歌劇、電子音樂</p><h4>申請</h4><p>截止日前填申請表、上傳錄影，再考主修；錄取後經 Studielink 註冊</p><h4>語言</h4><p>荷蘭語或英語授課，聽說其中一種都要過關</p><h4>學費</h4><p>非歐盟：2026/27 本碩 €8,250；2027/28 €10,000（阿姆斯特丹藝術大學學費頁）</p><h4>學制</h4><p>只有全日制</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/how-to-apply/\" target=\"_blank\" rel=\"noopener\">How to apply</a></li></ul>"
       }
     ],
     [
       "院校",
       "海牙皇家",
       "海牙",
-      "<p>海牙皇家音樂學院（Royal Conservatoire The Hague）。法定學費 2026/27 €2,694、2027/28 €2,771，只適用合資格的歐盟學生；香港學生按院校學費，金額見官網學費頁。</p>",
+      "<p>海牙皇家音樂學院，與阿姆合辦國家樂團指揮碩士和荷蘭國家歌劇學院。法定學費 2026/27 €2,694、2027/28 €2,771，只給合資格歐盟學生；香港學生付院校學費。非歐盟學生必須交英語成績，澳、加、紐、英、美、南非、瑞士國籍才免。</p>",
       {
-        "group": "feat",
+        "group": "sch",
         "chips": [
-          "海牙",
+          "需英語",
           "學費表"
         ],
+        "id": "nlc-2",
         "primary": {
           "label": "官方說明",
           "href": "https://www.koncon.nl/en/application-process/tuitionfees"
         },
-        "id": "nlc-2",
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>學費</h4><p>法定學費 2026/27 €2,694、2027/28 €2,771；非歐盟學生付院校學費</p><h4>提示</h4><p>2026/27 與 2027/28 院校學費分列，以入學年份為準</p><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；截止日、考試日期與學費以申請當年官網為準。</p><ul><li><a href=\"https://www.koncon.nl/en/application-process/tuitionfees\" target=\"_blank\" rel=\"noopener\">Tuition fees</a></li></ul>"
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>學費</h4><p>法定學費 2026/27 €2,694；2027/28 €2,771；非歐盟付院校學費，金額見學費頁</p><h4>英語</h4><p>非歐盟學生本科、碩士、預科都要交英語成績；澳洲、加拿大、紐西蘭、蘇利南、英國、美國、南非、瑞士國籍豁免</p><h4>碩士</h4><p>須按學院指引寫碩士研究計劃（Master Project Plan）</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.koncon.nl/en/application-process/tuitionfees\" target=\"_blank\" rel=\"noopener\">Tuition fees</a></li></ul>"
       }
     ],
     [
       "院校",
-      "阿姆音樂",
-      "阿姆",
-      "",
+      "鹿特丹",
+      "鹿特丹",
+      "<p>Codarts 鹿特丹藝術大學：古典、爵士、流行、世界音樂都有。申請要在截止日前完成 Studielink 和學校系統兩步；只有非歐盟考生可選網上入學考，選定後不能改。2026-27 主要輪次已截止，2027-28 請留意開放日期。</p>",
       {
-        "mini": true,
-        "group": "nl",
-        "prog": "Classical / Early Music / Jazz / Pop — Bachelor & Master",
-        "tag": "阿姆",
-        "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/how-to-apply/",
-        "id": "nlc-m1"
+        "group": "sch",
+        "chips": [
+          "網上考",
+          "世界音樂"
+        ],
+        "id": "nlc-3",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.codarts.nl/en/education/bachelors/pop/admission/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>兩步報名</h4><p>先在 Studielink 登記，再按電郵在學校系統完成申請；兩步都要在截止日前完成</p><h4>網上考</h4><p>歐盟考生在校內現場考；非歐盟考生可選網上考，選了不能改</p><h4>碩士</h4><p>入讀碩士須持音樂學士</p><h4>學費</h4><p>法定學費 2026/27 €2,694；非歐盟付較高的院校學費</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.codarts.nl/en/education/bachelors/pop/admission/\" target=\"_blank\" rel=\"noopener\">Pop admission</a></li></ul>"
       }
     ],
     [
       "院校",
-      "海牙皇家",
-      "海牙",
-      "",
+      "烏特勒支",
+      "烏特勒支",
+      "<p>烏特勒支藝術大學音樂學院（HKU），25/26 學年慶祝建校 150 年，是荷蘭最老的音樂學院之一。本科英語要求雅思 5.5 或托福 70；另設預科和碩士預備年。碩士可在其他學院選課。</p>",
       {
-        "mini": true,
-        "group": "nl",
-        "prog": "Royal Conservatoire The Hague — Bachelor & Master",
-        "tag": "海牙",
-        "href": "https://www.koncon.nl/en/application-process/tuitionfees",
-        "id": "nlc-m2"
+        "group": "sch",
+        "chips": [
+          "IELTS5.5",
+          "150年"
+        ],
+        "id": "nlc-4",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hku.nl/en/study-at-hku/utrechts-conservatorium/master-of-music"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>歷史</h4><p>25/26 學年 150 週年，荷蘭最老的音樂學院之一</p><h4>英語</h4><p>音樂本科：IELTS Academic 5.5／TOEFL iBT 70</p><h4>預備</h4><p>設預科及碩士預備年（pre-master）</p><h4>碩士</h4><p>可修 HKU 其他學院以至其他院校的課</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.hku.nl/en/study-at-hku/utrechts-conservatorium/master-of-music\" target=\"_blank\" rel=\"noopener\">Master of Music</a></li></ul>"
+      }
+    ],
+    [
+      "院校",
+      "馬城音樂",
+      "馬城",
+      "<p>馬斯特里赫特音樂學院（屬 Zuyd 應用科學大學），自稱歐洲最國際化的音樂學院，超過 75% 學生來自外國。不收試音費；先在 Studielink 報名。古典碩士 3 月 1 日後不收申請，第一輪試音 3 月 15 日至 4 月 15 日。</p>",
+      {
+        "group": "sch",
+        "chips": [
+          "免試音費",
+          "3月1日"
+        ],
+        "id": "nlc-5",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriummaastricht.nl/admission/how-apply/classical-master-preparatory-course-master"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>國際化</h4><p>學生超過 75% 來自外國</p><h4>費用</h4><p>不收試音費</p><h4>碩士</h4><p>須持音樂學士或同等水平；3 月 1 日後不收申請</p><h4>試音</h4><p>第一輪 3 月 15 日–4 月 15 日；第二輪 5 月 15 日–6 月 15 日</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriummaastricht.nl/admission/how-apply/classical-master-preparatory-course-master\" target=\"_blank\" rel=\"noopener\">Classical Master</a></li></ul>"
       }
     ],
     [
       "院校",
       "克勞斯",
       "格羅寧根",
-      "",
+      "<p>格羅寧根克勞斯親王音樂學院（Hanze）。本科截止：古典 3 月 1 日、爵士 4 月 1 日；碩士：古典 3 月 1 日，紐約爵士與新觀眾創新實踐（NAIP）4 月 1 日。</p>",
       {
-        "mini": true,
-        "group": "nl",
-        "prog": "Prince Claus Conservatoire：古典 3 月 1 日、爵士 4 月 1 日截止",
-        "tag": "北部",
-        "href": "https://hanze.nl/prince-claus-conservatoire/practical-matters/application-and-admission-general-text",
-        "id": "nlc-m3"
+        "group": "sch",
+        "chips": [
+          "3月1日",
+          "紐約爵士"
+        ],
+        "id": "nlc-6",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://hanze.nl/prince-claus-conservatoire/practical-matters/application-and-admission-general-text"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>本科截止</h4><p>古典 3 月 1 日；爵士 4 月 1 日（流行類歸入爵士）</p><h4>碩士截止</h4><p>古典 3 月 1 日；紐約爵士 4 月 1 日；NAIP 4 月 1 日</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://hanze.nl/prince-claus-conservatoire/practical-matters/application-and-admission-general-text\" target=\"_blank\" rel=\"noopener\">Application and admission</a></li></ul>"
       }
     ],
     [
       "院校",
       "阿特茲",
       "阿納姆",
-      "",
+      "<p>ArtEZ 藝術大學（阿納姆、茲沃勒）。音樂碩士 3 月試音截止 2 月 1 日，非歐盟考生必須趕這一輪；2027 年小組試音 3 月 17 日、網上面談 3 月 22 和 24 日。本科院校學費 €11,870。</p>",
       {
-        "mini": true,
-        "group": "nl",
-        "prog": "ArtEZ Master of Music：非歐盟考生須趕 2 月 1 日截止",
-        "tag": "東部",
-        "href": "https://www.artez.nl/en/programmes/master/master-of-music-arnhem/entrance-exam",
-        "id": "nlc-m4"
+        "group": "sch",
+        "chips": [
+          "2月1日",
+          "€11,870"
+        ],
+        "id": "nlc-7",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.artez.nl/en/programmes/master/master-of-music-arnhem/entrance-exam"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>截止</h4><p>3 月試音：2 月 1 日；6 月試音：5 月 1 日；非歐盟只能報 2 月 1 日輪</p><h4>日期</h4><p>2027 年小組試音 3 月 17 日；網上面談 3 月 22、24 日</p><h4>學費</h4><p>2025-26 或 2026-27 入學：本科院校學費 €11,870</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.artez.nl/en/programmes/master/master-of-music-arnhem/entrance-exam\" target=\"_blank\" rel=\"noopener\">Master of Music entrance exam</a></li></ul>"
       }
     ],
     [
       "院校",
       "蒂爾堡",
       "蒂爾堡",
-      "",
+      "<p>Fontys 蒂爾堡音樂學院。2027 年試音 3 月 15–19 日，非歐盟考生預選錄影 2 月 21 日前上傳；5 月那輪不收非歐盟考生。學校估計國際生每月開支 €1,100–1,500。</p>",
       {
-        "mini": true,
-        "group": "nl",
-        "prog": "Fontys Conservatory of Music：非歐盟 4 月 1 日前報名，3 月試音",
-        "tag": "南部",
-        "href": "https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor/Requirements-application.htm",
-        "id": "nlc-m5"
+        "group": "sch",
+        "chips": [
+          "2月21日",
+          "3月試音"
+        ],
+        "id": "nlc-8",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor-full-time/Requirements-application.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>試音</h4><p>2027 年 3 月 15–19 日</p><h4>錄影截止</h4><p>非歐盟 2 月 21 日；歐盟 4 月 30 日</p><h4>限制</h4><p>5 月試音因簽證時間不收非歐盟考生</p><h4>生活費</h4><p>學校估計每月 €1,100–1,500</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor-full-time/Requirements-application.htm\" target=\"_blank\" rel=\"noopener\">Requirements & application</a></li></ul>"
+      }
+    ],
+    [
+      "院校",
+      "德國對比",
+      "德國",
+      "<p>想同時比較德國音樂學院，可看站內「德國音樂」頁：德國公立音樂學院多數不收或少收學費，但入學考同樣看現場試音。</p>",
+      {
+        "group": "sch",
+        "chips": [
+          "站內頁",
+          "免學費"
+        ],
+        "id": "nlc-9",
+        "primary": {
+          "label": "德國音樂 →",
+          "href": "/zh/countries/germany-music/"
+        }
+      }
+    ],
+    [
+      "主修",
+      "古典音樂",
+      "阿姆",
+      "<p>阿姆古典：先憑錄影預選，過了才考主修。歐盟考生要到阿姆斯特丹至少兩天（樂理考在主修考前一天或後一天）。2026 年各樂器考期不同，例如小號 3 月 17 日、小提琴 3 月 18–19 日。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "錄影預選",
+          "3月考"
+        ],
+        "id": "nlc-10",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/classical-entrance-exam/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>預選</h4><p>申請表內貼錄影連結；作曲交作品集＋動機信</p><h4>考期</h4><p>按樂器分日：如小號 3 月 17 日、小提琴本科／網上碩士 3 月 18–19 日（2026 年）</p><h4>非歐盟</h4><p>樂理入學考在網上進行</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/classical-entrance-exam/\" target=\"_blank\" rel=\"noopener\">Classical entrance exam</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "早期音樂",
+      "阿姆",
+      "<p>早期音樂即歷史演奏實踐（古樂器、巴洛克演奏）。阿姆設本科和碩士，入學考與古典同一套：錄影預選＋主修考。烏特勒支 HKU 也有歷史演奏本科，2026 年現場考在 4 月 7 日。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "古樂",
+          "本碩"
+        ],
+        "id": "nlc-11",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/classical-entrance-exam/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>阿姆</h4><p>本科、碩士；錄影預選後考主修</p><h4>烏特勒支</h4><p>歷史演奏實踐本科，2026 年現場考 4 月 7 日（HKU 入學頁）</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/classical-entrance-exam/\" target=\"_blank\" rel=\"noopener\">Classical and Early Music Entrance Exam</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "爵士",
+      "阿姆",
+      "<p>阿姆爵士考試當天，學校安排鋼琴、低音提琴、鼓三重奏，考前有 20–30 分鐘排練。另有歐洲爵士碩士（EuJAM），五校聯合，阿姆斯特丹截止 3 月 1 日，文件和試音用英語。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "配三重奏",
+          "歐洲爵碩"
+        ],
+        "id": "nlc-12",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>伴奏</h4><p>爵士考生由學校提供鋼琴、低音、鼓三重奏，考前排練 20–30 分鐘</p><h4>歐洲爵碩</h4><p>特隆赫姆、哥本哈根、阿姆斯特丹、柏林、巴黎合辦；阿姆斯特丹 3 月 1 日截止</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/\" target=\"_blank\" rel=\"noopener\">FAQ</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "流行音樂",
+      "阿姆",
+      "<p>阿姆流行考生要自帶樂隊或自彈自唱，學校不提供伴奏。流行碩士現場要演三首，至少兩首是自己的原創。鹿特丹 Codarts 的流行本科，非歐盟考生可選網上考。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "自帶樂隊",
+          "原創曲"
+        ],
+        "id": "nlc-13",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>伴奏</h4><p>流行考生自帶樂隊或自己伴奏</p><h4>碩士</h4><p>現場三首，至少兩首原創，可帶樂隊</p><h4>Codarts</h4><p>非歐盟考生可選網上入學考</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/\" target=\"_blank\" rel=\"noopener\">FAQ</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "歌劇",
+      "阿姆",
+      "<p>荷蘭國家歌劇學院（DNOA）兩年碩士，由阿姆和海牙合辦，經阿姆報名。2027 年秋入學截止 2027 年 1 月 17 日；2 月 3 日前通知進第二輪，3 月 6 日第二輪、3 月 7–8 日第三輪，現場提供鋼琴伴奏。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "1月17日",
+          "聯合碩士"
+        ],
+        "id": "nlc-14",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.opera-academy.nl/apply/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>報名</h4><p>經阿姆申請系統，選「Specific master's」</p><h4>截止</h4><p>2027 年 1 月 17 日</p><h4>輪次</h4><p>2 月 3 日前通知；第二輪 3 月 6 日；第三輪 3 月 7–8 日，在阿姆舉行</p><h4>伴奏</h4><p>現場提供鋼琴伴奏</p><p class=\"cd-source\">來源：DNOA 官網；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.opera-academy.nl/apply/\" target=\"_blank\" rel=\"noopener\">DNOA Apply</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "樂團指揮",
+      "阿姆",
+      "<p>國家樂團指揮碩士（National Master in Orchestral Conducting）兩年制，由海牙皇家與阿姆合辦；考過後可選在其中一校註冊。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "兩年",
+          "兩校合辦"
+        ],
+        "id": "nlc-15",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/study/classical-music/principal-subjects/conducting/national-master-in-orchestral-conducting/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>學制</h4><p>兩年碩士</p><h4>合辦</h4><p>海牙皇家音樂學院＋阿姆斯特丹音樂學院；錄取後擇一註冊</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/study/classical-music/principal-subjects/conducting/national-master-in-orchestral-conducting/\" target=\"_blank\" rel=\"noopener\">National Master</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "作曲",
+      "阿姆",
+      "<p>作曲不交演奏錄影，改交作品集和動機信。烏特勒支 HKU 作曲本科要交自己作品的音檔（wav 或 mp3）和最多一頁 A4 的動機信，並按電郵限期上傳家課。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "作品集",
+          "動機信"
+        ],
+        "id": "nlc-16",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hku.nl/en/admissions/utrechts-conservatorium/bmus-comp_confirmation"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>阿姆</h4><p>作曲預選：作品集＋動機信</p><h4>HKU</h4><p>作品音檔 wav／mp3；動機信最多 1 頁 A4；按電郵限期交家課</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.hku.nl/en/admissions/utrechts-conservatorium/bmus-comp_confirmation\" target=\"_blank\" rel=\"noopener\">BMus Composition</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "音樂設計",
+      "烏特勒支",
+      "<p>HKU 音樂設計碩士（Music Design）分多輪收件，每輪上傳後幾週內評核。上一屆上傳截止為 11 月 25 日、1 月 13 日、2 月 17 日、4 月 14 日；每年 10 月 1 日開放下一年申請。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "多輪上傳",
+          "科技"
+        ],
+        "id": "nlc-17",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hku.nl/en/study-at-hku/music-and-technology/master-of-music-pathway-music-design"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>收件</h4><p>多輪；上一屆截止 11 月 25 日、1 月 13 日、2 月 17 日、4 月 14 日</p><h4>開放</h4><p>每年 10 月 1 日起可申請下一學年</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.hku.nl/en/study-at-hku/music-and-technology/master-of-music-pathway-music-design\" target=\"_blank\" rel=\"noopener\">Music Design</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "音樂治療",
+      "鹿特丹",
+      "<p>Codarts 音樂治療碩士隔年招生：2026 年 9 月開班後，下一班是 2028 年 9 月。流程：報名、小組音樂試音、網上面談；非荷蘭學生（除持荷蘭或英國學士）要交英語證明。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "隔年開班",
+          "2028年"
+        ],
+        "id": "nlc-18",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.codarts.nl/en/education/masters/master-of-arts-therapies/music-therapy/admission"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>開班</h4><p>每兩年一次：2026 年 9 月、2028 年 9 月</p><h4>流程</h4><p>報名 → 小組試音 → 網上面談 → 英語證明</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.codarts.nl/en/education/masters/master-of-arts-therapies/music-therapy/admission\" target=\"_blank\" rel=\"noopener\">Music Therapy</a></li></ul>"
+      }
+    ],
+    [
+      "主修",
+      "世界音樂",
+      "鹿特丹",
+      "<p>Codarts 的世界音樂（Global Musics）是荷蘭少見的方向，本科和碩士都有。2026 年碩士曾加開第二輪試音，截止 5 月 7 日；有沒有加開每年不同，不能預算在內。</p>",
+      {
+        "group": "maj",
+        "chips": [
+          "鹿特丹",
+          "第二輪"
+        ],
+        "id": "nlc-19",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.codarts.nl/en/education/bachelors/global-musics/master"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>方向</h4><p>世界音樂（Global Musics）本科、碩士</p><h4>第二輪</h4><p>2026 年碩士第二輪截止 5 月 7 日；是否加開每年不同</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.codarts.nl/en/education/bachelors/global-musics/master\" target=\"_blank\" rel=\"noopener\">Global Musics</a></li></ul>"
+      }
+    ],
+    [
+      "入學考",
+      "錄影預選",
+      "通用",
+      "<p>阿姆古典、爵士、流行都必須交錄影，貼在申請表的連結裡；按主修頁的曲目要求錄。錄影過關才會被邀請參加主修入學考，所以錄影質素直接決定能否進下一輪。</p>",
+      {
+        "group": "exam",
+        "chips": [
+          "必交錄影",
+          "連結"
+        ],
+        "id": "nlc-20",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>要求</h4><p>古典、爵士、流行必須交錄影；曲目要求見各主修頁</p><h4>作用</h4><p>錄影是第一輪預選，通過才獲邀主修考</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/\" target=\"_blank\" rel=\"noopener\">FAQ</a></li></ul>"
+      }
+    ],
+    [
+      "入學考",
+      "樂理考",
+      "阿姆",
+      "<p>阿姆本科樂理考 2026 年在 3 月 2–13 日。非歐盟考生的樂理考在網上進行；歐盟考生樂理與主修考相連，要在阿姆斯特丹至少兩天。阿姆網上平台有付費樂理預備課。</p>",
+      {
+        "group": "exam",
+        "chips": [
+          "網上考",
+          "3月"
+        ],
+        "id": "nlc-21",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/dates-of-entrance-exams/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>日期</h4><p>本科樂理考 2026 年 3 月 2–13 日</p><h4>非歐盟</h4><p>網上考</p><h4>預備</h4><p>阿姆網上平台有樂理預備課可購買</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/dates-of-entrance-exams/\" target=\"_blank\" rel=\"noopener\">Dates of entrance exams</a></li></ul>"
+      }
+    ],
+    [
+      "入學考",
+      "碩士面談",
+      "阿姆",
+      "<p>阿姆碩士入學考分兩部分：演奏和面談。2026 年碩士學習計劃面談在 3 月 23 日至 4 月 3 日。海牙皇家碩士要按學院指引交研究計劃。</p>",
+      {
+        "group": "exam",
+        "chips": [
+          "兩部分",
+          "3–4月"
+        ],
+        "id": "nlc-22",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/dates-of-entrance-exams/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>內容</h4><p>演奏＋面談</p><h4>日期</h4><p>2026 年 3 月 23 日–4 月 3 日</p><h4>海牙</h4><p>碩士須交 Master Project Plan</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/entrance-exams/dates-of-entrance-exams/\" target=\"_blank\" rel=\"noopener\">Dates of entrance exams</a></li></ul>"
+      }
+    ],
+    [
+      "入學考",
+      "雙主修",
+      "阿姆",
+      "<p>可以同時報兩種樂器，但要分別填兩份申請表，兩個主修都要考實踐入學考。</p>",
+      {
+        "group": "exam",
+        "chips": [
+          "兩份表",
+          "兩場考"
+        ],
+        "id": "nlc-23",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>規定</h4><p>兩種樂器各填一份申請表，各考一場實踐考</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/faq/\" target=\"_blank\" rel=\"noopener\">FAQ</a></li></ul>"
+      }
+    ],
+    [
+      "入學考",
+      "分班會面",
+      "阿姆",
+      "<p>全部入學考輪次都判定合格後，阿姆才安排分班會面（placement）。想先讀預科的，可在申請時說明，考委會評核時會一併考慮。</p>",
+      {
+        "group": "exam",
+        "chips": [
+          "過關後",
+          "預科"
+        ],
+        "id": "nlc-24",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/how-to-apply/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>流程</h4><p>所有輪次合格 → 分班會面</p><h4>預科</h4><p>可申明想讀預科，考委會一併考慮</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.conservatoriumvanamsterdam.nl/en/application-and-admission/how-to-apply/\" target=\"_blank\" rel=\"noopener\">How to apply</a></li></ul>"
+      }
+    ],
+    [
+      "入學考",
+      "預備課程",
+      "烏特勒支",
+      "<p>程度未夠可先讀預備年。HKU 碩士預備年（pre-master）2026-27 的入學評核在 2026 年 3 月 30 日至 4 月 10 日；HKU 預科和碩士預備年英語要求雅思 5。蒂爾堡也有本科預備課程。</p>",
+      {
+        "group": "exam",
+        "chips": [
+          "碩士預備",
+          "IELTS5"
+        ],
+        "id": "nlc-25",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hku.nl/en/study-at-hku/utrechts-conservatorium/pre-masters-utrechts-conservatorium"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>HKU</h4><p>碩士預備年入學評核：2026 年 3 月 30 日–4 月 10 日</p><h4>英語</h4><p>預科、碩士預備年 IELTS Academic 5</p><h4>蒂爾堡</h4><p>設本科試音預備課程</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.hku.nl/en/study-at-hku/utrechts-conservatorium/pre-masters-utrechts-conservatorium\" target=\"_blank\" rel=\"noopener\">Pre-masters</a></li></ul>"
       }
     ],
     [
       "申請",
       "申請流程",
-      "五步",
-      "",
+      "通用",
+      "<p></p>",
       {
-        "group": "flow",
+        "group": "app",
+        "chips": [
+          "五步",
+          "非歐盟"
+        ],
+        "id": "nlc-26",
         "wide": true,
-        "id": "nlc-flow",
         "steps": [
           {
             "label": "選主修",
             "key": "定<em>樂種與學位</em>",
-            "text": "古典、早期音樂、爵士或流行；本科或碩士。",
+            "text": "古典、早期、爵士、流行；本科或碩士。",
             "tag": "先查截止日"
           },
           {
             "label": "錄影預選",
             "key": "上傳<em>演奏錄影</em>",
-            "text": "按主修曲目要求錄影，連結貼在申請表。",
-            "tag": "多在 1–2 月"
+            "text": "按主修曲目錄，連結貼在申請表。",
+            "tag": "多在 1–3 月截止"
           },
           {
             "label": "入學考",
             "key": "演奏<em>＋樂理</em>",
-            "text": "通過預選才獲邀；碩士另有面談。",
-            "tag": "約 2–4 月"
+            "text": "通過預選獲邀；碩士另有面談。",
+            "tag": "約 3–4 月"
           },
           {
             "label": "錄取註冊",
@@ -209,30 +600,257 @@
           {
             "label": "簽證住宿",
             "key": "學校代辦<em>居留許可</em>",
-            "text": "非歐盟學生由學校申請居留，須按時交資金擔保。",
-            "tag": "5–6 月"
+            "text": "非歐盟由學校申請居留，按時存入資金擔保。",
+            "tag": "5 月底前"
           }
         ]
       }
     ],
     [
       "申請",
-      "預選錄影",
-      "錄影",
-      "<p>錄影是第一道關。按目標主修的曲目清單錄，連結貼在申請表裡；錄影過了預選才會收到入學考邀請。各主修要求不同，先看學院主修頁。</p>",
+      "非歐時間",
+      "通用",
+      "<p>非歐盟考生只能報最早一輪：ArtEZ 要趕 2 月 1 日、蒂爾堡 5 月試音不收非歐盟、馬城古典碩士 3 月 1 日後不收。原因是錄取後還要留時間辦居留許可，所以要按最早截止日倒推準備錄影和英語成績。</p>",
       {
-        "group": "flow",
-        "id": "nlc-6"
+        "group": "app",
+        "chips": [
+          "趕第一輪",
+          "簽證"
+        ],
+        "id": "nlc-27",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor-full-time/Requirements-application.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>ArtEZ</h4><p>非歐盟須趕 2 月 1 日截止</p><h4>蒂爾堡</h4><p>5 月試音不收非歐盟</p><h4>馬城</h4><p>古典碩士 3 月 1 日後不收申請</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor-full-time/Requirements-application.htm\" target=\"_blank\" rel=\"noopener\">Fontys</a></li></ul>"
       }
     ],
     [
       "申請",
-      "非歐時間",
-      "簽證",
-      "<p>非歐盟考生通常只能參加第一輪試音，因為要留時間辦居留許可；有些學校的第二輪不收非歐盟考生。所以要按最早一輪的截止日準備。</p>",
+      "兩步報名",
+      "通用",
+      "<p>荷蘭多數音樂學院要先在全國系統 Studielink 登記，再到學校自己的系統交申請、錄影和文件；兩步都要在截止日前完成。阿姆則先填學院申請表考試，錄取後才經 Studielink 註冊。</p>",
       {
-        "group": "flow",
-        "id": "nlc-7"
+        "group": "app",
+        "chips": [
+          "Studielink",
+          "校內系統"
+        ],
+        "id": "nlc-28",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.codarts.nl/en/education/bachelors/pop/admission/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>一般做法</h4><p>Studielink 登記 → 學校系統完成申請（Codarts、馬城）</p><h4>阿姆</h4><p>先填學院申請表；錄取後經 Studielink 註冊</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.codarts.nl/en/education/bachelors/pop/admission/\" target=\"_blank\" rel=\"noopener\">Codarts admission</a></li></ul>"
+      }
+    ],
+    [
+      "費用",
+      "法定學費",
+      "全國",
+      "<p>荷蘭政府定的法定學費 2026/27 €2,694、2027/28 €2,771，只適用歐盟、歐洲經濟區、瑞士、蘇利南等合資格學生。香港學生不符合，要付各校院校學費。</p>",
+      {
+        "group": "fee",
+        "chips": [
+          "€2,694",
+          "€2,771"
+        ],
+        "id": "nlc-29",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.koncon.nl/en/application-process/tuitionfees"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>金額</h4><p>2026/27 €2,694；2027/28 €2,771</p><h4>對象</h4><p>合資格歐盟等學生；非歐盟付院校學費</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.koncon.nl/en/application-process/tuitionfees\" target=\"_blank\" rel=\"noopener\">Tuition fees</a></li></ul>"
+      }
+    ],
+    [
+      "費用",
+      "院校學費",
+      "各校",
+      "<p>阿姆斯特丹藝術大學 2026/27 音樂本碩院校學費 €8,250，2027/28 起 €10,000（2024-25 後入學者全額，四年內升至最少 €10,000）。ArtEZ 本科 €11,870。其他學校查官網學費頁。</p>",
+      {
+        "group": "fee",
+        "chips": [
+          "€8,250",
+          "€10,000"
+        ],
+        "id": "nlc-30",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.atd.ahk.nl/en/practical-matters/tuition-fees/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>阿姆</h4><p>2026/27 音樂本科、碩士 €8,250；2027/28 €10,000</p><h4>規則</h4><p>2024-25 起入學付全額院校學費，四年內升至最少 €10,000</p><h4>ArtEZ</h4><p>2025-26 或 2026-27 入學本科 €11,870</p><p class=\"cd-source\">來源：阿姆斯特丹藝術大學、ArtEZ 學費頁；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.atd.ahk.nl/en/practical-matters/tuition-fees/\" target=\"_blank\" rel=\"noopener\">AHK tuition fees</a></li></ul>"
+      }
+    ],
+    [
+      "費用",
+      "生活費",
+      "全國",
+      "<p>移民局（IND）2026 年規定的學生生活費標準：應用科學大學或大學每月 €1,130.77，一學年即 €13,569.24。蒂爾堡估計國際生實際每月開支 €1,100–1,500，包括租金、保險、膳食、交通。</p>",
+      {
+        "group": "fee",
+        "chips": [
+          "€1,130",
+          "每月"
+        ],
+        "id": "nlc-31",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ind.nl/en/required-amounts-income-requirements"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>IND 標準</h4><p>2026 年高等教育每月 €1,130.77</p><h4>一學年</h4><p>€13,569.24（ArtEZ 簽證頁）</p><h4>實際開支</h4><p>每月 €1,100–1,500（Fontys 估計）</p><p class=\"cd-source\">來源：IND、ArtEZ、Fontys；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://ind.nl/en/required-amounts-income-requirements\" target=\"_blank\" rel=\"noopener\">IND required amounts</a></li></ul>"
+      }
+    ],
+    [
+      "費用",
+      "分期繳費",
+      "阿姆",
+      "<p>阿姆斯特丹藝術大學學費可授權自動轉賬分九期付，2026-27 扣款日由 2026 年 9 月 25 日開始，每月約 26 日一次，最後一期 2027 年 5 月 26 日。</p>",
+      {
+        "group": "fee",
+        "chips": [
+          "九期",
+          "自動轉賬"
+        ],
+        "id": "nlc-32",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ahk.nl/en/study/during-your-study-programme/student-affairs/financial-matters/tuition-fees/payment/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>分期</h4><p>九期，每期九分之一</p><h4>日期</h4><p>2026-27：9 月 25 日起，至 2027 年 5 月 26 日</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.ahk.nl/en/study/during-your-study-programme/student-affairs/financial-matters/tuition-fees/payment/\" target=\"_blank\" rel=\"noopener\">Payment</a></li></ul>"
+      }
+    ],
+    [
+      "費用",
+      "試音費",
+      "各校",
+      "<p>試音費各校不同：馬城音樂學院不收試音費；Codarts 部分入學測試的費用由考生負擔。報名前在各校入學頁確認。</p>",
+      {
+        "group": "fee",
+        "chips": [
+          "馬城免收",
+          "Codarts"
+        ],
+        "id": "nlc-33",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://conservatoriummaastricht.nl/admission/how-apply/classical-bachelor"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>馬城</h4><p>不收試音費</p><h4>Codarts</h4><p>部分測試費用由考生支付</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://conservatoriummaastricht.nl/admission/how-apply/classical-bachelor\" target=\"_blank\" rel=\"noopener\">Classical Bachelor</a></li></ul>"
+      }
+    ],
+    [
+      "費用",
+      "簽證費",
+      "阿納姆",
+      "<p>居留許可申請費 2026 年 €254，以 ArtEZ 為例直接轉給學校，由學校代辦。</p>",
+      {
+        "group": "fee",
+        "chips": [
+          "€254",
+          "交學校"
+        ],
+        "id": "nlc-34",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.artez.nl/en/study-at-artez/arrange-your-study/visa-and-permits"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>金額</h4><p>2026 年 €254</p><h4>付款</h4><p>轉給學校，學校代辦</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.artez.nl/en/study-at-artez/arrange-your-study/visa-and-permits\" target=\"_blank\" rel=\"noopener\">Visa and permits</a></li></ul>"
+      }
+    ],
+    [
+      "簽證",
+      "居留許可",
+      "全國",
+      "<p>非歐盟學生讀應用科學大學或大學，要申請學生居留許可：須有學校的註冊或臨時註冊證明，課程須經荷蘭－法蘭德斯認證組織（NVAO）認可。許可也包括通常 1 年的預備期居留權。</p>",
+      {
+        "group": "visa",
+        "chips": [
+          "學校代辦",
+          "IND"
+        ],
+        "id": "nlc-35",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ind.nl/en/study/pages/study-at-university.aspx"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>條件</h4><p>符合一般要求；持學校註冊證明；課程經 NVAO 或 EQAR 認證</p><h4>預備期</h4><p>居留許可包括通常 1 年的預備期</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://ind.nl/en/study/pages/study-at-university.aspx\" target=\"_blank\" rel=\"noopener\">Student residence permit</a></li></ul>"
+      }
+    ],
+    [
+      "簽證",
+      "資金擔保",
+      "阿納姆",
+      "<p>要證明夠錢生活：學校遞交申請時，帳戶裡就要有錢。以 ArtEZ 為例，非歐盟學生要在 5 月 31 日前把一學年生活費 €13,569.24 轉給學校，辦完簽證後退回到你在荷蘭的帳戶。</p>",
+      {
+        "group": "visa",
+        "chips": [
+          "5月31日",
+          "可退回"
+        ],
+        "id": "nlc-36",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.artez.nl/en/study-at-artez/arrange-your-study/visa-and-permits"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>時間</h4><p>學校遞交申請時，款項須已在帳戶（IND）</p><h4>ArtEZ</h4><p>5 月 31 日前轉入；簽證完成後退回荷蘭帳戶</p><h4>金額</h4><p>2026 年 €1,130.77／月，一學年 €13,569.24</p><p class=\"cd-source\">來源：IND、ArtEZ；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.artez.nl/en/study-at-artez/arrange-your-study/visa-and-permits\" target=\"_blank\" rel=\"noopener\">Visa and permits</a></li></ul>"
+      }
+    ],
+    [
+      "簽證",
+      "學業進度",
+      "全國",
+      "<p>讀書期間學業進度不足、又沒有合理原因，學校必須通報移民局；註銷學籍後學校會為你在移民局除名，居留許可隨之失效。</p>",
+      {
+        "group": "visa",
+        "chips": [
+          "學校通報",
+          "撤居留"
+        ],
+        "id": "nlc-37",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ind.nl/en/study/pages/study-at-university.aspx"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>通報</h4><p>進度不足且無合理原因，學校須通報 IND</p><h4>後果</h4><p>註銷學籍後學校通知 IND，居留隨之受影響</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://ind.nl/en/study/pages/study-at-university.aspx\" target=\"_blank\" rel=\"noopener\">Student residence permit</a></li></ul>"
+      }
+    ],
+    [
+      "簽證",
+      "打工限制",
+      "全國",
+      "<p>持學生居留許可，學期中每週最多工作 16 小時，或 6–8 月暑假全職；僱主要先取得工作許可（TWV）。超時或無許可工作可被撤居留。</p>",
+      {
+        "group": "visa",
+        "chips": [
+          "每週16時",
+          "暑假全職"
+        ],
+        "id": "nlc-38",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.wittenborg.eu/residence-permit-study-tev.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>時數</h4><p>學期每週 16 小時；6–8 月可全職</p><h4>許可</h4><p>僱主須有 TWV 工作許可</p><p class=\"cd-source\">來源：院校說明（Wittenborg）；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.wittenborg.eu/residence-permit-study-tev.htm\" target=\"_blank\" rel=\"noopener\">Wittenborg</a></li></ul>"
+      }
+    ],
+    [
+      "簽證",
+      "英語成績",
+      "各校",
+      "<p>香港不在豁免國籍名單，申請一般要交英語成績：阿姆要求非歐盟、非英語國家考生交托福、雅思或劍橋英語；HKU 音樂本科雅思 5.5／托福 70；海牙皇家只豁免澳、加、紐、英、美、南非、瑞士等國籍。</p>",
+      {
+        "group": "visa",
+        "chips": [
+          "IELTS",
+          "香港要交"
+        ],
+        "id": "nlc-39",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.koncon.nl/en/application-process/language-proficiency"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>阿姆</h4><p>非歐盟非英語國家：TOEFL iBT、IELTS Academic 或 Cambridge</p><h4>HKU</h4><p>音樂本科 IELTS 5.5／TOEFL iBT 70</p><h4>海牙</h4><p>澳、加、紐、蘇利南、英、美、南非、瑞士國籍豁免</p><p class=\"cd-source\">來源：官方頁面；核對：2026-12-06。中文摘要，非官方譯文；以申請當年官網為準。</p><ul><li><a href=\"https://www.koncon.nl/en/application-process/language-proficiency\" target=\"_blank\" rel=\"noopener\">Language proficiency</a></li></ul>"
       }
     ]
   ]

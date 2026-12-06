@@ -2872,22 +2872,40 @@
  ],
  "/zh/services/netherlands-conservatories": [
   {
-   "value": "精選",
-   "count": "2 所",
-   "note": "附學費流程",
-   "href": "#sec-feat"
+   "value": "院校",
+   "count": "9 項",
+   "note": "八所音樂學院",
+   "href": "#sec-sch"
   },
   {
-   "value": "荷蘭",
-   "count": "5 所",
-   "note": "阿姆・海牙等",
-   "href": "#sec-nl"
+   "value": "主修",
+   "count": "10 項",
+   "note": "樂種與特色學位",
+   "href": "#sec-maj"
+  },
+  {
+   "value": "入學考",
+   "count": "6 項",
+   "note": "預選、樂理、面談",
+   "href": "#sec-exam"
   },
   {
    "value": "申請",
    "count": "3 項",
-   "note": "錄影・試音",
-   "href": "#sec-flow"
+   "note": "流程與時間",
+   "href": "#sec-app"
+  },
+  {
+   "value": "費用",
+   "count": "6 項",
+   "note": "學費與生活費",
+   "href": "#sec-fee"
+  },
+  {
+   "value": "簽證",
+   "count": "5 項",
+   "note": "居留、打工、英語",
+   "href": "#sec-visa"
   }
  ],
  "/zh/services/history-phd-schools": [
