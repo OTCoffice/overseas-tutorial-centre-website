@@ -2,6 +2,8 @@ const { renderCardDirectory } = require('./card-directory.cjs');
 const a = require('./a-level-photography-uk-degrees.json');
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
+  html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/subject-planning/photography/">');
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / A-level 攝影選科</nav>', '<nav aria-label="麵包屑"><a href="/zh/subject-planning/">學科選擇</a> / <a href="/zh/subject-planning/photography/" class="page-parent-link">攝影留學</a> / 攝影選科</nav>');
     const tabs = a.dir.tabs.map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
