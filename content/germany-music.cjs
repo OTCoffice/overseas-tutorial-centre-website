@@ -2,7 +2,18 @@ const {pageShell}=require('../site');
 const a=require('./germany-music.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
+const apCard=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
+<div class="cd-top ap-head"><span class="ap-uni">${esc(p.uni)} <i>${esc(p.uen)}</i></span><span class="ap-qs">${esc(p.qs)}</span></div>
+<h3>${esc(p.title)} <span class="ap-en">${esc(p.en)}</span></h3>
+<div class="cd-desc"><div class="ap-tags">${p.chips.map(x=>`<span>${esc(x)}</span>`).join('')}<span>德語授課</span></div>
+<div class="ap-g"><b>基本資料</b><dl><dt>城市</dt><dd>${esc(p.region)}</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>學費</dt><dd class="ap-fee">${esc(p.fee)}</dd></dl></div>
+<div class="ap-g"><b>入學要求</b><dl><dt>成績</dt><dd class="ap-score">${esc(p.score)}</dd><dt>語言</dt><dd class="ap-score">${esc(p.lang)}</dd><dt>時間</dt><dd>${esc(p.deadline)}</dd></dl></div>
+<p class="ap-hl"><b>專業學術地位：</b>${esc(p.intro)}</p></div>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：2026-12-06。以下官方頁面相關內容的中文整理，非官方譯文。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
+<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.uni)} 官方說明">官方說明</a></div>
+</article>`;
+const card=p=>p.uni?apCard(p):cardOld(p);
+const cardOld=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge ${p.badge==='已截止'||p.badge==='注意'?'warn':''}">${esc(p.badge)}</span></div>
 <h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
 <div class="cd-chips">${p.chips.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
@@ -49,4 +60,4 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-<script src="/assets/cd-detail.js?v=20261130b" defer></script>`}))().replace('<a class="page-parent-link" href="/zh/countries/">','<a class="page-parent-link" href="/zh/subject-planning/music/">');
+${require('./card-page-styles.cjs').apcss}<script src="/assets/cd-detail.js?v=20261130b" defer></script>`}))().replace('<a class="page-parent-link" href="/zh/countries/">','<a class="page-parent-link" href="/zh/subject-planning/music/">');

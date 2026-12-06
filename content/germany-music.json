@@ -14,7 +14,7 @@
   {
    "id": "udk",
    "code": "UdK",
-   "title": "柏林藝大",
+   "title": "音樂本碩",
    "region": "柏林",
    "badge": "國立",
    "url": "https://www.udk-berlin.de/",
@@ -44,12 +44,19 @@
      "學校官網",
      "https://www.udk-berlin.de/"
     ]
-   ]
+   ],
+   "uni": "柏林藝術大學",
+   "uen": "Universität der Künste Berlin",
+   "qs": "藝術專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；作曲碩士 B2，其他主修以學校為準（常見 B1–B2）"
   },
   {
    "id": "eisler",
    "code": "Eisler",
-   "title": "艾斯勒",
+   "title": "音樂本碩",
    "region": "柏林",
    "badge": "國立",
    "url": "https://www.hfm-berlin.de/",
@@ -79,12 +86,19 @@
      "學校官網",
      "https://www.hfm-berlin.de/"
     ]
-   ]
+   ],
+   "uni": "柏林漢斯·艾斯勒音樂學院",
+   "uen": "Hochschule für Musik Hanns Eisler Berlin",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；學期費約 €300／學期",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "hamburg",
    "code": "HfMT",
-   "title": "漢堡",
+   "title": "音樂本碩",
    "region": "漢堡",
    "badge": "國立",
    "url": "https://www.hfmt-hamburg.de/",
@@ -114,12 +128,19 @@
      "學校官網",
      "https://www.hfmt-hamburg.de/"
     ]
-   ]
+   ],
+   "uni": "漢堡音樂與戲劇學院",
+   "uen": "Hochschule für Musik und Theater Hamburg",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語 B2（本科可先修校內音樂德語課）"
   },
   {
    "id": "hannover",
    "code": "HMTMH",
-   "title": "漢諾威",
+   "title": "音樂本碩",
    "region": "漢諾威",
    "badge": "國立",
    "url": "https://www.hmtm-hannover.de/",
@@ -149,12 +170,19 @@
      "學校官網",
      "https://www.hmtm-hannover.de/"
     ]
-   ]
+   ],
+   "uni": "漢諾威音樂、戲劇與媒體學院",
+   "uen": "Hochschule für Musik, Theater und Medien Hannover",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "luebeck",
    "code": "MHL",
-   "title": "呂貝克",
+   "title": "音樂本碩",
    "region": "呂貝克",
    "badge": "國立",
    "url": "https://www.mh-luebeck.de/",
@@ -184,12 +212,19 @@
      "學校官網",
      "https://www.mh-luebeck.de/"
     ]
-   ]
+   ],
+   "uni": "呂貝克音樂學院",
+   "uen": "Musikhochschule Lübeck",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "rostock",
    "code": "HMT",
-   "title": "羅斯托克",
+   "title": "音樂本碩",
    "region": "羅斯托克",
    "badge": "國立",
    "url": "https://www.hmt-rostock.de/",
@@ -219,12 +254,19 @@
      "HMT 德語要求",
      "https://www.hmt-rostock.de/storages/hmt-rostock/1_Studium/Deutschkenntnisse.pdf"
     ]
-   ]
+   ],
+   "uni": "羅斯托克音樂與戲劇學院",
+   "uen": "Hochschule für Musik und Theater Rostock",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語 B2（指揮 C1）；B1 可有條件錄取"
   },
   {
    "id": "bremen",
    "code": "HfK",
-   "title": "不來梅",
+   "title": "音樂本碩",
    "region": "不來梅",
    "badge": "國立",
    "url": "https://www.hfk-bremen.de/",
@@ -254,12 +296,19 @@
      "HfK 國際申請說明",
      "https://www.hfk-bremen.de/media/filer_public/ac/25/ac252ab4-705f-452d-a5eb-4eb311e31d08/hfk_bremen-informationen_fuer_auslaendische_bewerber_innen.pdf"
     ]
-   ]
+   ],
+   "uni": "不來梅藝術學院",
+   "uen": "Hochschule für Künste Bremen",
+   "qs": "藝術專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "演奏類德語 B1；教育類 B2／TestDaF 3"
   },
   {
    "id": "rsh",
    "code": "RSH",
-   "title": "杜塞道夫",
+   "title": "音樂本碩",
    "region": "杜塞道夫",
    "badge": "國立",
    "url": "https://www.rsh-duesseldorf.de/",
@@ -289,12 +338,19 @@
      "RSH 德語要求",
      "https://rsh-duesseldorf.de/en/application/application-process/proficiency-in-german"
     ]
-   ]
+   ],
+   "uni": "杜塞道夫羅伯特·舒曼音樂學院",
+   "uen": "Robert Schumann Hochschule Düsseldorf",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "須證明足夠德語；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "koeln",
    "code": "HfMT",
-   "title": "科隆",
+   "title": "音樂本碩",
    "region": "科隆／亞琛／烏帕塔",
    "badge": "國立",
    "url": "https://www.hfmt-koeln.de/",
@@ -324,12 +380,19 @@
      "學校官網",
      "https://www.hfmt-koeln.de/"
     ]
-   ]
+   ],
+   "uni": "科隆音樂與舞蹈學院",
+   "uen": "Hochschule für Musik und Tanz Köln",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "須通過校內德語考試或同等證書"
   },
   {
    "id": "folkwang",
    "code": "Folkwang",
-   "title": "福克旺",
+   "title": "音樂本碩",
    "region": "埃森",
    "badge": "國立",
    "url": "https://www.folkwang-uni.de/",
@@ -359,12 +422,19 @@
      "學校官網",
      "https://www.folkwang-uni.de/"
     ]
-   ]
+   ],
+   "uni": "福克旺藝術大學",
+   "uen": "Folkwang Universität der Künste",
+   "qs": "藝術專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "作曲 B1；音樂教育 B2；演奏主修以學校為準（常見 B1–B2）"
   },
   {
    "id": "detmold",
    "code": "HfM",
-   "title": "德特莫德",
+   "title": "音樂本碩",
    "region": "德特莫爾德",
    "badge": "國立",
    "url": "https://www.hfm-detmold.de/",
@@ -394,12 +464,19 @@
      "學校官網",
      "https://www.hfm-detmold.de/"
     ]
-   ]
+   ],
+   "uni": "德特莫爾德音樂學院",
+   "uen": "Hochschule für Musik Detmold",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "muenster",
    "code": "WWU",
-   "title": "明斯特",
+   "title": "音樂本碩",
    "region": "明斯特",
    "badge": "國立",
    "url": "https://www.uni-muenster.de/Musikhochschule/",
@@ -429,12 +506,19 @@
      "明斯特德語要求",
      "https://www.uni-muenster.de/Musikhochschule/en/Studieninteressierte/Eignungspruefung/Sprachkenntnisse.html"
     ]
-   ]
+   ],
+   "uni": "明斯特大學音樂學院",
+   "uen": "Musikhochschule Münster, Universität Münster",
+   "qs": "大學音樂學院",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語 B2（Goethe B2／TestDaF 各項 3）；未交可考校內德語"
   },
   {
    "id": "saar",
    "code": "HfM",
-   "title": "薩爾",
+   "title": "音樂本碩",
    "region": "薩爾布呂肯",
    "badge": "國立",
    "url": "https://www.hfm.saarland.de/",
@@ -464,12 +548,19 @@
      "學校官網",
      "https://www.hfm.saarland.de/"
     ]
-   ]
+   ],
+   "uni": "薩爾音樂學院",
+   "uen": "Hochschule für Musik Saar",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "frankfurt",
    "code": "HfMDK",
-   "title": "法蘭克福",
+   "title": "音樂本碩",
    "region": "法蘭克福",
    "badge": "國立",
    "url": "https://www.hfmdk-frankfurt.de/",
@@ -499,12 +590,19 @@
      "HfMDK 德語要求",
      "https://hfmdk-frankfurt.de/sites/default/files/2025-01/Nachweis%20Sprachkenntnisse%20DE.pdf"
     ]
-   ]
+   ],
+   "uni": "法蘭克福音樂與表演藝術學院",
+   "uen": "Hochschule für Musik und Darstellende Kunst Frankfurt am Main",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "演奏本碩 B1／TestDaF 3；音樂教育碩士 C1"
   },
   {
    "id": "leipzig",
    "code": "HMT",
-   "title": "萊比錫",
+   "title": "音樂本碩",
    "region": "萊比錫",
    "badge": "國立",
    "url": "https://www.hmt-leipzig.de/",
@@ -534,12 +632,19 @@
      "學校官網",
      "https://www.hmt-leipzig.de/"
     ]
-   ]
+   ],
+   "uni": "萊比錫孟德爾頌音樂與戲劇學院",
+   "uen": "Hochschule für Musik und Theater „Felix Mendelssohn Bartholdy“ Leipzig",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "dresden",
    "code": "HfM",
-   "title": "德勒斯登",
+   "title": "音樂本碩",
    "region": "德勒斯登",
    "badge": "國立",
    "url": "https://www.hfmdd.de/",
@@ -569,12 +674,19 @@
      "學校官網",
      "https://www.hfmdd.de/"
     ]
-   ]
+   ],
+   "uni": "德勒斯登韋伯音樂學院",
+   "uen": "Hochschule für Musik Carl Maria von Weber Dresden",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "weimar",
    "code": "HfM",
-   "title": "魏瑪",
+   "title": "音樂本碩",
    "region": "魏瑪",
    "badge": "國立",
    "url": "https://www.hfm-weimar.de/",
@@ -604,12 +716,19 @@
      "學校官網",
      "https://www.hfm-weimar.de/"
     ]
-   ]
+   ],
+   "uni": "魏瑪李斯特音樂學院",
+   "uen": "Hochschule für Musik Franz Liszt Weimar",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語 B2"
   },
   {
    "id": "wuerzburg",
    "code": "HfM",
-   "title": "維爾茨堡",
+   "title": "音樂本碩",
    "region": "維爾茨堡",
    "badge": "國立",
    "url": "https://www.hfm-wuerzburg.de/",
@@ -639,12 +758,19 @@
      "學校官網",
      "https://www.hfm-wuerzburg.de/"
     ]
-   ]
+   ],
+   "uni": "維爾茨堡音樂學院",
+   "uen": "Hochschule für Musik Würzburg",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "mainz",
    "code": "JGU",
-   "title": "美因茨",
+   "title": "音樂本碩",
    "region": "美因茨",
    "badge": "國立",
    "url": "https://www.uni-mainz.de/",
@@ -674,12 +800,19 @@
      "美因茨大學",
      "https://www.uni-mainz.de/"
     ]
-   ]
+   ],
+   "uni": "美因茨大學音樂學院",
+   "uen": "Hochschule für Musik Mainz, Johannes Gutenberg-Universität",
+   "qs": "大學音樂學院",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "hmtm",
    "code": "HMTM",
-   "title": "慕尼黑",
+   "title": "音樂本碩",
    "region": "慕尼黑",
    "badge": "國立",
    "url": "https://hmtm.de/",
@@ -709,12 +842,19 @@
      "HMTM 認可語言證書",
      "https://hmtm.de/wp-content/uploads/PDF/akzeptierte-Sprachzertifikate_DE.pdf"
     ]
-   ]
+   ],
+   "uni": "慕尼黑音樂與戲劇學院",
+   "uen": "Hochschule für Musik und Theater München",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "演奏本科 B1；歌劇、合唱指揮等碩士 B2"
   },
   {
    "id": "nuernberg",
    "code": "HfM",
-   "title": "紐倫堡",
+   "title": "音樂本碩",
    "region": "紐倫堡",
    "badge": "國立",
    "url": "https://www.hfm-nuernberg.de/",
@@ -744,12 +884,19 @@
      "學校官網",
      "https://www.hfm-nuernberg.de/"
     ]
-   ]
+   ],
+   "uni": "紐倫堡音樂學院",
+   "uen": "Hochschule für Musik Nürnberg",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟免學費；每學期交學期費（金額以學校公告為準）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "stuttgart",
    "code": "HMDK",
-   "title": "斯圖加特",
+   "title": "音樂本碩",
    "region": "斯圖加特",
    "badge": "收學費",
    "url": "https://www.hmdk-stuttgart.de/",
@@ -779,12 +926,19 @@
      "學校官網",
      "https://www.hmdk-stuttgart.de/"
     ]
-   ]
+   ],
+   "uni": "斯圖加特國立音樂與表演藝術學院",
+   "uen": "Staatliche Hochschule für Musik und Darstellende Kunst Stuttgart",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟 €1,500／學期（巴符州）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "freiburg",
    "code": "HfM",
-   "title": "弗萊堡",
+   "title": "音樂本碩",
    "region": "弗萊堡",
    "badge": "收學費",
    "url": "https://www.mh-freiburg.de/",
@@ -814,12 +968,19 @@
      "學校官網",
      "https://www.mh-freiburg.de/"
     ]
-   ]
+   ],
+   "uni": "弗萊堡音樂學院",
+   "uen": "Hochschule für Musik Freiburg",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟 €1,500／學期（巴符州）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "karlsruhe",
    "code": "HfM",
-   "title": "卡城",
+   "title": "音樂本碩",
    "region": "卡爾斯魯厄",
    "badge": "收學費",
    "url": "https://www.hfm-karlsruhe.de/",
@@ -849,12 +1010,19 @@
      "學校官網",
      "https://www.hfm-karlsruhe.de/"
     ]
-   ]
+   ],
+   "uni": "卡爾斯魯厄音樂學院",
+   "uen": "Hochschule für Musik Karlsruhe",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟 €1,500／學期（巴符州）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "mannheim",
    "code": "HfMDK",
-   "title": "曼海姆",
+   "title": "音樂本碩",
    "region": "曼海姆",
    "badge": "收學費",
    "url": "https://www.muho-mannheim.de/",
@@ -884,12 +1052,19 @@
      "學校官網",
      "https://www.muho-mannheim.de/"
     ]
-   ]
+   ],
+   "uni": "曼海姆國立音樂與表演藝術學院",
+   "uen": "Staatliche Hochschule für Musik und Darstellende Kunst Mannheim",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟 €1,500／學期（巴符州）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；入學後按級別修校內德語課"
   },
   {
    "id": "trossingen",
    "code": "HfM",
-   "title": "特羅辛根",
+   "title": "音樂本碩",
    "region": "特羅辛根",
    "badge": "收學費",
    "url": "https://www.mh-trossingen.de/",
@@ -919,7 +1094,14 @@
      "學校官網",
      "https://www.mh-trossingen.de/"
     ]
-   ]
+   ],
+   "uni": "特羅辛根國立音樂學院",
+   "uen": "Staatliche Hochschule für Musik Trossingen",
+   "qs": "音樂專門院校",
+   "en": "Bachelor of Music / Master of Music",
+   "fee": "非歐盟 €1,500／學期（巴符州）",
+   "score": "未設分數線，以入學考試（試音）為準；本科一般須高中畢業，碩士須相關學士",
+   "lang": "德語授課；級別以學校為準（常見 B1–B2）"
   },
   {
    "id": "applicant",
