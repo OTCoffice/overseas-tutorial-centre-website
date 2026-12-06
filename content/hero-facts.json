@@ -1512,28 +1512,52 @@
  ],
  "/zh/subject-planning/music": [
   {
-   "label": "申請路線",
-   "value": "按年級分",
-   "note": "大二在讀可評估讀完再申碩",
-   "href": "#topic-0"
+   "value": "歐洲國家",
+   "count": "2 項",
+   "note": "荷蘭、德國：國家專頁",
+   "href": "#sec-eu"
   },
   {
-   "label": "學歷資格",
-   "value": "MECES 2・3",
-   "note": "西班牙學士、碩士資格級別",
-   "href": "#topic-1"
+   "value": "西班牙",
+   "count": "3 項",
+   "note": "巴塞隆拿三校官方要求",
+   "href": "#sec-es"
   },
   {
-   "label": "語言",
-   "value": "無單一標準",
-   "note": "按課程核對 B2 等要求",
-   "href": "#topic-3"
+   "value": "香港新加坡",
+   "count": "1 項",
+   "note": "音樂碩士專頁",
+   "href": "#sec-asia"
   },
   {
-   "label": "費用",
-   "value": "按完整學制",
-   "note": "比較同一入學年度學費表",
-   "href": "#topic-6"
+   "value": "申請路線",
+   "count": "6 項",
+   "note": "交換、轉學、升碩與學歷資格",
+   "href": "#sec-route"
+  },
+  {
+   "value": "專業方向",
+   "count": "4 項",
+   "note": "演奏、作曲、教育、科技",
+   "href": "#sec-major"
+  },
+  {
+   "value": "準備時間",
+   "count": "4 項",
+   "note": "大二到錄取後",
+   "href": "#sec-time"
+  },
+  {
+   "value": "申請材料",
+   "count": "2 項",
+   "note": "學歷與音樂材料",
+   "href": "#sec-docs"
+  },
+  {
+   "value": "費用預算",
+   "count": "4 項",
+   "note": "學費到行前",
+   "href": "#sec-fee"
   }
  ],
  "/zh/subject-planning/poland-veterinary-sggw": [

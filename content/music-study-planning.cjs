@@ -5,16 +5,20 @@ module.exports=function(){
  const wa='https://wa.me/447947991572?text='+encodeURIComponent('你好，我想向招生部諮詢音樂留學。\n目前學制／年級：\n主修：\n目標入學年份與國家：\n語言與全程預算：');
  const cover=a.shareImageZh+'?'+a.socialImageVersion;
  const refs=a.sources.map(([name,url])=>`<li><a href="${url}" target="_blank" rel="noopener">${name} ↗</a></li>`).join('');
- const body=a.bodyHtml.replaceAll('MUSIC_CONTACT',wa)+`<section><h2>09　官方資料</h2><p>資料核查：2026 年 10 月 13 日。院校示例按現行官方頁整理，申請時請以目標入學年度的招生簡章為準。</p><ul>${refs}</ul><p><a href="/zh/subject-planning/">返回學科規劃</a> · <a href="/zh/countries/">國別留學規劃</a> · <a href="/zh/services/europe-exchange-support/">歐洲交換申請</a></p><figure><img src="${cover}" width="1200" height="630" loading="lazy" alt="音樂留學規劃：本科交換、本科申請與畢業升碩；海外督導雙語世界招生部"><figcaption>音樂留學規劃｜海外督導雙語世界・招生部</figcaption></figure></section>`;
+ const {renderCardDirectory}=require('./card-directory.cjs');
+ const st=require('./card-page-styles.cjs');
+ const tabs=a.dir.tabs.map(x=>({id:x,label:x}));
+ const cards=a.cards.map(c=>({tab:c[0],title:c[1],region:c[2],desc:c[3],...(c[4]||{})}));
+ const dir=st.apHead(renderCardDirectory({title:a.dir.title,subtitle:a.dir.subtitle,searchPlaceholder:a.dir.search,groupTitle:'按類瀏覽',groups:a.groups,tabs,tipLabel:'先說清楚',tip:a.dir.tip,cards}).replace('<main class="cd" id="directory">','<section class="cd" id="directory">').replace('</main>','</section>'));
+ const body=`<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`+dir+a.bodyHtml.replaceAll('MUSIC_CONTACT',wa)+`<section><h2>官方資料</h2><p>資料核查：2026 年 12 月 6 日。院校示例按現行官方頁整理，申請時請以目標入學年度的招生簡章為準。</p><ul>${refs}</ul><p><a href="/zh/subject-planning/">返回學科選擇</a> · <a href="/zh/countries/">國別留學</a> · <a href="/zh/services/europe-exchange-support/">歐洲交換</a></p></section>`;
  let content=frame(a.name,body)
   .replace('OTC · 海外督導','海外督導雙語世界')
-  .replace('<h2>教育服務與雙語學習</h2>','<h2>本科・碩士・西班牙院校</h2>')
-  .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','從現在的年級與音樂方向出發，安排學歷、語言、試音及作品準備。')
-  .replace('<strong>03　西班牙院校實例</strong>','<strong>03　西班牙院校</strong>')
+  .replace('<h2>教育服務與雙語學習</h2>','<h2>荷蘭・德國・西班牙・港新</h2>')
+  .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','按地區看音樂院校，按階段看申請準備；國家專頁逐校列授課語言、學費與試音。')
+  
   .replace('海外督導 OTC｜海圖規劃・留學諮詢','海外督導雙語世界｜招生部')
   .replace('href="https://wa.me/447947991572">立即諮詢','href="'+wa+'">聯絡招生部')
-  .replace('href="/zh/site-directory/">全站目錄','href="/zh/subject-planning/">學科規劃')
-  .replace(/<section class="band service-review-strip">[\s\S]*?<\/section>/,`<nav class="band service-review-strip" aria-label="音樂留學快捷導覽"><a href="#topic-0"><b>01</b><strong>申請路線</strong><span>交換、本科與碩士</span></a><a href="#topic-2"><b>02</b><strong>院校實例</strong><span>西班牙官方要求</span></a><a href="#topic-4"><b>03</b><strong>準備時間</strong><span>大二到畢業的安排</span></a><a href="#topic-7"><b>04</b><strong>招生部服務</strong><span>申請、費用與聯絡</span></a></nav>`);
+  .replace(/<section class="band service-review-strip">[\s\S]*?<\/section>/,'');
  const css=`<style>
  .music-page .consolidated-page{max-width:1100px;margin:auto;padding:8px 28px 36px;font-size:16px;line-height:1.85;color:#283c4a}
  .music-page .services-hero h1{font-size:clamp(2rem,4vw,3rem);line-height:1.3}.music-page .services-hero h2{font-size:1.25rem;line-height:1.6}
@@ -32,5 +36,5 @@ module.exports=function(){
  .music-page figure{max-width:600px;margin:28px 0 8px}.music-page figure img{display:block;width:100%;height:auto}.music-page figcaption{font-size:13px;color:#526374;margin-top:8px}
  @media(max-width:700px){.music-columns{grid-template-columns:1fr;gap:0}.music-page .consolidated-page{padding:8px 18px 28px}.music-page .consolidated-page h2{font-size:22px}.music-page .service-hero-panel,.music-page .service-review-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.music-page .service-hero-panel a{min-height:88px;padding:14px!important}.music-page .service-hero-panel strong{font-size:16px}.music-example{padding:4px 16px 16px}.music-page .actions{flex-wrap:wrap}}
  </style>`;
- return pageShell({title:a.titleZh,path:a.path,current:'zh',lang:'zh-Hant',locale:'zh',description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:630,imageAlt:a.name,bodyClass:'music-page',body:css+content});
+ return pageShell({title:a.titleZh,path:a.path,current:'zh',lang:'zh-Hant',locale:'zh',description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:600,imageAlt:a.name,bodyClass:'music-page',body:css+st.css+st.graybar+st.apcss+content});
 };

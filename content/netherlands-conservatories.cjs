@@ -3,8 +3,8 @@ const a = require('./netherlands-conservatories.json');
 const W = '/zh/services/netherlands-conservatories/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
-  html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/study/">');
-  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 荷蘭音樂</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/" class="page-parent-link">留學申請</a> / 荷蘭音樂</nav>');
+  html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/subject-planning/music/">');
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 荷蘭音樂</nav>', '<nav aria-label="麵包屑"><a href="/zh/subject-planning/">學科選擇</a> / <a href="/zh/subject-planning/music/" class="page-parent-link">音樂留學</a> / 荷蘭音樂</nav>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = ['院校','主修','入學考','申請','費用','簽證'].map(x => ({ id: x, label: x }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
