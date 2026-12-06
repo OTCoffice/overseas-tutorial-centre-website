@@ -32,6 +32,14 @@
    "https://lsbu.ac.uk/study/course-finder/computer-science-top-up-bsc"
   ],
   [
+   "Hertfordshire：Computer Science (top-up)",
+   "https://www.herts.ac.uk/courses/bsc-hons-computer-science-top-up"
+  ],
+  [
+   "BCU：Computing (Level 6 Top-up)",
+   "https://www.bcu.ac.uk/courses/computing-top-up-bsc-hons-2026-27"
+  ],
+  [
    "Northumbria：Accounting and Finance (Top-Up)",
    "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/"
   ],
@@ -46,6 +54,22 @@
   [
    "University of Greater Manchester：Business Management (Finance) top-up",
    "https://www.bolton.ac.uk/course/BAM044-F-UOB-TX"
+  ],
+  [
+   "Chichester：Finance & Accounting (International Route) Top-up",
+   "https://www.chi.ac.uk/?p=23424"
+  ],
+  [
+   "UWE Bristol：Accounting and Finance (Top Up)",
+   "https://courses.uwe.ac.uk/N30H/2025/accounting-and-finance-top-up"
+  ],
+  [
+   "Huddersfield：Business Accounting (Top-up)",
+   "https://courses.hud.ac.uk/2027-28/undergraduate/business-accounting-top-up-ba-hons"
+  ],
+  [
+   "Portsmouth：Accounting and Global Financial Management (Top-up)",
+   "https://www.port.ac.uk/study/courses/undergraduate/ba-hons-accounting-and-global-financial-management-top-up"
   ],
   [
    "Coventry：Media BA (Hons) top-up",
@@ -90,6 +114,14 @@
   [
    "Sheffield Hallam：International Tourism and Hospitality Business Management (1 year top-up)",
    "https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-international-tourism-and-hospitality-business-management-1-year-topup/full-time/2026"
+  ],
+  [
+   "UCAS／Bournemouth：International Tourism & Hospitality Management (Top-up)",
+   "https://www.ucas.com/explore/courses/890cd63a-ba84-fdc4-be95-ea3d8bc0b540/international-tourism-hospitality-management-top-up"
+  ],
+  [
+   "Oxford Brookes：International Hospitality and Tourism Management (Final Year Entry)",
+   "https://www.brookes.ac.uk/courses/undergraduate/intl-hospitality-and-tourism-management-top-up"
   ]
  ],
  "groups": [
@@ -364,6 +396,42 @@
    }
   ],
   [
+   "電腦資訊",
+   "計算機插班",
+   "赫特福德",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">赫特福德大學 <i>University of Hertfordshire</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Computer Science BSc (Hons) (top-up)</p><div class=\"ap-tags\"><span>哈特菲爾德</span><span>1 年</span><span>另有 AI 方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哈特菲爾德（近倫敦）</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,450（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需兩年制計算機基礎學位或文憑</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>計算機專科或讀完兩年、想在倫敦附近讀的學生。</p>",
+   {
+    "group": "it",
+    "chips": [
+     "近倫敦",
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.herts.ac.uk/courses/bsc-hons-computer-science-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Hertfordshire：Computer Science (top-up)</p><p>供持兩年制基礎學位或文憑者插入計算機本科最後一年；2026/27 國際生學費 £17,450；雅思 6.0（各項 5.5，取自 UCAS 課程頁）。同校另有 Applied Computing and AI (Top Up)。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.herts.ac.uk/courses/bsc-hons-computer-science-top-up\" target=\"_blank\" rel=\"noopener\">Hertfordshire：Computer Science (top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "電腦資訊",
+   "電腦插班",
+   "伯明翰城市",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">伯明翰城市大學 <i>Birmingham City University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Computing (Level 6 Top-up) BSc (Hons)</p><div class=\"ap-tags\"><span>伯明翰</span><span>1 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>伯明翰</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,570（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需計算機相關 Level 5 資歷</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在伯明翰大城市讀計算機最後一年的學生。</p>",
+   {
+    "group": "it",
+    "chips": [
+     "伯明翰",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bcu.ac.uk/courses/computing-top-up-bsc-hons-2026-27"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · BCU：Computing (Level 6 Top-up)</p><p>一年制計算機插班，課程涵蓋系統設計、開發與維護；2026/27 國際生學費 £18,570。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.bcu.ac.uk/courses/computing-top-up-bsc-hons-2026-27\" target=\"_blank\" rel=\"noopener\">BCU：Computing (Level 6 Top-up)</a></li></ul>"
+   }
+  ],
+  [
    "會計金融",
    "會計金融插班",
    "諾森比亞",
@@ -433,6 +501,78 @@
      "href": "https://www.bolton.ac.uk/course/BAM044-F-UOB-TX"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Greater Manchester：Business Management (Finance) top-up</p><p>博爾頓大學已更名為大曼徹斯特大學。此為一年制商管（金融）插班，2027 年國際生學費暫定 £17,500，取自第三方網站；語言要求以學校課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.bolton.ac.uk/course/BAM044-F-UOB-TX\" target=\"_blank\" rel=\"noopener\">University of Greater Manchester：BSc Business Management (Finance) top-up</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "會計插班（國際生路線）",
+   "奇切斯特",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">奇切斯特大學 <i>University of Chichester</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Finance & Accounting (International Route) BA (Hons) Level 6 Top-up</p><div class=\"ap-tags\"><span>1 年</span><span>內含學術英語</span><span>雅思 5.5</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>奇切斯特</dd><dt>學制</dt><dd>1 年（Level 6，9 月至翌年 6 月）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,788（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需會計或金融 Level 5 資歷，如 HND（Pass 以上）或大專文憑 65–70%</dd><dt>語言</dt><dd class=\"ap-score\">雅思 5.5（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>雅思只有 5.5、讀國際貿易或會計的專科及 3+1 學生；課程內含學術英語模組。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "雅思 5.5",
+     "英語模組"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chi.ac.uk/?p=23424"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Chichester：Finance & Accounting (International Route) Top-up</p><p>專為已有 Level 5 資歷的國際生設計，一學年六個模組，其中三個為學術英語與商務英語；2027/28 國際生學費 £17,788；雅思 5.5（各項 5.5）；以二等學位（50% 以上）畢業可保證錄取本校國際商務（金融）碩士。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.chi.ac.uk/?p=23424\" target=\"_blank\" rel=\"noopener\">Chichester：Finance & Accounting (International Route) Top-up</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "會計金融插班",
+   "西英格蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">西英格蘭大學 <i>University of the West of England (UWE Bristol)</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Accounting and Finance BA (Hons) (Top Up)</p><div class=\"ap-tags\"><span>布里斯托</span><span>1 年</span><span>ACCA 認證</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布里斯托</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,500（全程）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需會計金融 HND、基礎學位，或已修英國本科兩年同等學分（240 學分）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在布里斯托讀、考慮之後考 ACCA 的會計學生。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "ACCA 認證",
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.uwe.ac.uk/N30H/2025/accounting-and-finance-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UWE Bristol：Accounting and Finance (Top Up)</p><p>一年制會計金融插班，獲 ACCA 認證；國際生學費 £17,500；入學要求為會計金融 HND、基礎學位或同等 240 學分；雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://courses.uwe.ac.uk/N30H/2025/accounting-and-finance-top-up\" target=\"_blank\" rel=\"noopener\">UWE Bristol：Accounting and Finance (Top Up)</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "商業會計插班",
+   "哈德斯菲爾德",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哈德斯菲爾德大學 <i>University of Huddersfield</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Business Accounting (Top-up) BA (Hons)</p><div class=\"ap-tags\"><span>10 個月</span><span>9 月／1 月開學</span><span>會計師事務所合作</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哈德斯菲爾德</dd><dt>學制</dt><dd>最多 10 個月（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,600／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需商科基礎學位或 120 ECTS（相當 240 學分）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>趕時間、想 1 月入學的商科會計學生；另有國際會計插班可選。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "1 月開學",
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.hud.ac.uk/2027-28/undergraduate/business-accounting-top-up-ba-hons"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Huddersfield：Business Accounting (Top-up)</p><p>最多 10 個月完成，9 月或 1 月入學；2027/28 國際生學費 £17,600；要求商科基礎學位或 120 ECTS；雅思 6.0（各項 5.5）。同校另有 International Accountancy (Top-up)。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://courses.hud.ac.uk/2027-28/undergraduate/business-accounting-top-up-ba-hons\" target=\"_blank\" rel=\"noopener\">Huddersfield：Business Accounting (Top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "會計插班",
+   "朴茨茅斯",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">朴茨茅斯大學 <i>University of Portsmouth</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Accounting and Global Financial Management (Top-up) BA (Hons)</p><div class=\"ap-tags\"><span>1 年</span><span>ACCA 科目豁免</span><span>AACSB 認證</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>朴茨茅斯</dd><dt>學制</dt><dd>1 年（Level 6）；另有 2 年制</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需曾修讀高等教育會計相關課程</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>國內讀會計、想同時拿 ACCA 豁免的學生；學分只夠大二可讀 2 年制。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "ACCA 豁免",
+     "1–2 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.port.ac.uk/study/courses/undergraduate/ba-hons-accounting-and-global-financial-management-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Portsmouth：Accounting and Global Financial Management (Top-up)</p><p>一年制會計插班，部分模組可豁免 ACCA 等專業考試；雅思 6.0（各項 5.5）。另設兩年制 Accountancy and Financial Management (Top-up)。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.port.ac.uk/study/courses/undergraduate/ba-hons-accounting-and-global-financial-management-top-up\" target=\"_blank\" rel=\"noopener\">Portsmouth：Accounting and Global Financial Management (Top-up)</a></li></ul>"
    }
   ],
   [
@@ -631,6 +771,42 @@
      "href": "https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-international-tourism-and-hospitality-business-management-1-year-topup/full-time/2026"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Sheffield Hallam：International Tourism and Hospitality Business Management (1 year top-up)</p><p>一年制插班，可在旅遊或酒店方向選修；2026/27 國際生學費 £18,000／年。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-international-tourism-and-hospitality-business-management-1-year-topup/full-time/2026\" target=\"_blank\" rel=\"noopener\">Sheffield Hallam：International Tourism and Hospitality Business Management (1 year top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "旅遊酒店",
+   "旅遊酒店插班",
+   "伯恩茅斯",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">伯恩茅斯大學 <i>Bournemouth University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">International Tourism & Hospitality Management BA (Hons) (Top-up)</p><div class=\"ap-tags\"><span>1 年</span><span>AACSB 認證</span><span>旅遊強校</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>伯恩茅斯</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£19,635（第一年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">基礎學位 60% 以上，或 HND Merit 以上（酒店、旅遊或商管）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>旅遊酒店專業成績中上、想讀旅遊強校的學生。</p>",
+   {
+    "group": "tour",
+    "chips": [
+     "均分 60%",
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucas.com/explore/courses/890cd63a-ba84-fdc4-be95-ea3d8bc0b540/international-tourism-hospitality-management-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCAS／Bournemouth：International Tourism & Hospitality Management (Top-up)</p><p>一年制插班，獲 AACSB 及聯合國世界旅遊組織認可；第一年國際生學費 £19,635；入學要求為相關基礎學位 60% 以上或 HND Merit 以上；雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.ucas.com/explore/courses/890cd63a-ba84-fdc4-be95-ea3d8bc0b540/international-tourism-hospitality-management-top-up\" target=\"_blank\" rel=\"noopener\">UCAS／Bournemouth：International Tourism & Hospitality Management (Top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "旅遊酒店",
+   "酒店旅遊插班",
+   "牛津布魯克斯",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">牛津布魯克斯大學 <i>Oxford Brookes University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">International Hospitality and Tourism Management BSc (Hons) (Final Year Entry)</p><div class=\"ap-tags\"><span>牛津</span><span>1 年</span><span>1 月／9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>牛津</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,600（2026/27）；£18,500（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關學位讀完 Level 5，或相關 HND</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在牛津讀酒店旅遊、1 月也可入學的學生。</p>",
+   {
+    "group": "tour",
+    "chips": [
+     "牛津",
+     "1 月開學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.brookes.ac.uk/courses/undergraduate/intl-hospitality-and-tourism-management-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Oxford Brookes：International Hospitality and Tourism Management (Final Year Entry)</p><p>最後一年入學，1 月或 9 月開學；國際生學費 2026/27 £17,600、2027/28 £18,500；要求相關學位讀完 Level 5 或相關 HND；語言按學校本科標準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.brookes.ac.uk/courses/undergraduate/intl-hospitality-and-tourism-management-top-up\" target=\"_blank\" rel=\"noopener\">Oxford Brookes：International Hospitality and Tourism Management (Final Year Entry)</a></li></ul>"
    }
   ],
   [
