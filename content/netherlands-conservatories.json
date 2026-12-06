@@ -39,7 +39,7 @@
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "updated": "2026-12-06",
-  "intro": "荷蘭音樂學院屬應用科學大學（HBO）體系，入學主要看錄影預選和入學考（演奏加樂理），考的是能否達到荷蘭應用科學大學的音樂程度。阿姆斯特丹音樂學院、海牙皇家音樂學院最熱門，古典、早期音樂、爵士、流行都有。下面按院校、主修、入學考、申請、費用、簽證六類整理，數字均附官方來源。香港學生屬非歐盟，要付院校學費，並要趕最早一輪截止日。想比較德國，可看<a href=\"/zh/countries/germany-music/\">德國音樂</a>。",
+  "intro": "荷蘭音樂學院屬應用科學大學（HBO）體系，入學主要看錄影預選和入學考（演奏加樂理），考的是能否達到荷蘭應用科學大學的音樂程度。阿姆斯特丹音樂學院、海牙皇家音樂學院最熱門，古典、早期音樂、爵士、流行都有。下面按院校、主修、入學考、申請、費用、簽證六類整理，數字均附官方來源。院校卡右上角標「音樂專門院校」：荷蘭音樂學院屬應用科學大學，不參加 QS 綜合排名；授課語言寫在每張院校卡上。香港學生屬非歐盟，要付院校學費，並要趕最早一輪截止日。想比較德國，可看<a href=\"/zh/countries/germany-music/\">德國音樂</a>。",
   "groups": [
     {
       "id": "sch",
@@ -89,13 +89,10 @@
       "院校",
       "阿姆音樂",
       "阿姆",
-      "<p>阿姆斯特丹音樂學院，屬阿姆斯特丹藝術大學：古典、早期音樂、爵士、流行、音樂教育、歌劇、電子音樂都有。課程用荷蘭語或英語上，只有全日制。香港學生付院校學費：2026/27 本碩每年 €8,250，2027/28 起 €10,000。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">阿姆斯特丹音樂學院 <i>Conservatorium van Amsterdam (AHK)</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>荷英雙語</span><span>學系最齊</span><span>只限全日制</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿姆斯特丹</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">€8,250／年（2026/27）；2027/28 起 €10,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>錄影預選 → 主修考＋樂理</dd><dt>授課語言</dt><dd>荷蘭語或英語（聽說其中一種要過關）</dd><dt>截止</dt><dd>按主修，以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>屬阿姆斯特丹藝術大學，古典、早期音樂、爵士、流行、音樂教育、歌劇、電子音樂一應俱全；與海牙皇家合辦國家歌劇學院及國家樂團指揮碩士。</p>",
       {
         "group": "sch",
-        "chips": [
-          "€8,250",
-          "全日制"
-        ],
+        "chips": [],
         "id": "nlc-1",
         "primary": {
           "label": "官方說明",
@@ -108,13 +105,10 @@
       "院校",
       "海牙皇家",
       "海牙",
-      "<p>海牙皇家音樂學院，與阿姆合辦國家樂團指揮碩士和荷蘭國家歌劇學院。法定學費 2026/27 €2,694、2027/28 €2,771，只給合資格歐盟學生；香港學生付院校學費。非歐盟學生必須交英語成績，澳、加、紐、英、美、南非、瑞士國籍才免。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">海牙皇家音樂學院 <i>Royal Conservatoire The Hague (KonCon)</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>英語授課</span><span>歌劇指揮合辦</span><span>須英語成績</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>海牙</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">院校學費，見學校學費頁</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>錄影預選 → 試音</dd><dt>授課語言</dt><dd>英語；非歐盟須交英語成績（英美澳加紐南非瑞士國籍免）</dd><dt>截止</dt><dd>按主修，以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>與阿姆斯特丹音樂學院合辦荷蘭國家歌劇學院與國家樂團指揮碩士；碩士須按學院指引寫研究計劃。</p>",
       {
         "group": "sch",
-        "chips": [
-          "需英語",
-          "學費表"
-        ],
+        "chips": [],
         "id": "nlc-2",
         "primary": {
           "label": "官方說明",
@@ -127,13 +121,10 @@
       "院校",
       "鹿特丹",
       "鹿特丹",
-      "<p>Codarts 鹿特丹藝術大學：古典、爵士、流行、世界音樂都有。申請要在截止日前完成 Studielink 和學校系統兩步；只有非歐盟考生可選網上入學考，選定後不能改。2026-27 主要輪次已截止，2027-28 請留意開放日期。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">鹿特丹藝術大學 <i>Codarts Rotterdam</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>英語授課</span><span>可網上考</span><span>世界音樂</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>鹿特丹</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">院校學費，高於法定學費 €2,694</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>Studielink＋學校系統兩步報名 → 入學考</dd><dt>授課語言</dt><dd>英語</dd><dt>截止</dt><dd>2027-28 輪次留意官網開放日期</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>古典、爵士、流行之外，設荷蘭少見的世界音樂（Global Musics）本碩及音樂治療碩士；非歐盟考生可選網上入學考。</p>",
       {
         "group": "sch",
-        "chips": [
-          "網上考",
-          "世界音樂"
-        ],
+        "chips": [],
         "id": "nlc-3",
         "primary": {
           "label": "官方說明",
@@ -146,13 +137,10 @@
       "院校",
       "烏特勒支",
       "烏特勒支",
-      "<p>烏特勒支藝術大學音樂學院（HKU），25/26 學年慶祝建校 150 年，是荷蘭最老的音樂學院之一。本科英語要求雅思 5.5 或托福 70；另設預科和碩士預備年。碩士可在其他學院選課。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">烏特勒支藝術大學音樂學院 <i>HKU Utrechts Conservatorium</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>英語授課</span><span>雅思 5.5</span><span>設預科</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>烏特勒支</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">院校學費，見學校學費頁</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>入學考；另設預科與碩士預備年</dd><dt>授課語言</dt><dd>英語（本科 IELTS 5.5／TOEFL 70）</dd><dt>截止</dt><dd>按主修，以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>25/26 學年慶祝建校 150 年，是荷蘭最老的音樂學院之一；碩士可跨院選課，另設音樂設計等科技方向。</p>",
       {
         "group": "sch",
-        "chips": [
-          "IELTS5.5",
-          "150年"
-        ],
+        "chips": [],
         "id": "nlc-4",
         "primary": {
           "label": "官方說明",
@@ -165,13 +153,10 @@
       "院校",
       "馬城音樂",
       "馬城",
-      "<p>馬斯特里赫特音樂學院（屬 Zuyd 應用科學大學），自稱歐洲最國際化的音樂學院，超過 75% 學生來自外國。不收試音費；先在 Studielink 報名。古典碩士 3 月 1 日後不收申請，第一輪試音 3 月 15 日至 4 月 15 日。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">馬斯特里赫特音樂學院 <i>Conservatorium Maastricht (Zuyd)</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>英語授課</span><span>免試音費</span><span>3 月 1 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>馬斯特里赫特</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">院校學費，見學校學費頁</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>Studielink 報名 → 兩輪試音</dd><dt>授課語言</dt><dd>英語</dd><dt>截止</dt><dd>古典碩士 3 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>屬 Zuyd 應用科學大學，自稱歐洲最國際化的音樂學院，超過 75% 學生來自外國；不收試音費。</p>",
       {
         "group": "sch",
-        "chips": [
-          "免試音費",
-          "3月1日"
-        ],
+        "chips": [],
         "id": "nlc-5",
         "primary": {
           "label": "官方說明",
@@ -184,13 +169,10 @@
       "院校",
       "克勞斯",
       "格羅寧根",
-      "<p>格羅寧根克勞斯親王音樂學院（Hanze）。本科截止：古典 3 月 1 日、爵士 4 月 1 日；碩士：古典 3 月 1 日，紐約爵士與新觀眾創新實踐（NAIP）4 月 1 日。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">克勞斯親王音樂學院 <i>Prince Claus Conservatoire (Hanze)</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>英語授課</span><span>紐約爵士碩士</span><span>3 月 1 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>格羅寧根</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">院校學費，見學校學費頁</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>入學考</dd><dt>授課語言</dt><dd>英語</dd><dt>截止</dt><dd>古典 3 月 1 日；爵士 4 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>屬漢斯應用科學大學，設紐約爵士碩士與新觀眾創新實踐（NAIP）碩士。</p>",
       {
         "group": "sch",
-        "chips": [
-          "3月1日",
-          "紐約爵士"
-        ],
+        "chips": [],
         "id": "nlc-6",
         "primary": {
           "label": "官方說明",
@@ -203,13 +185,10 @@
       "院校",
       "阿特茲",
       "阿納姆",
-      "<p>ArtEZ 藝術大學（阿納姆、茲沃勒）。音樂碩士 3 月試音截止 2 月 1 日，非歐盟考生必須趕這一輪；2027 年小組試音 3 月 17 日、網上面談 3 月 22 和 24 日。本科院校學費 €11,870。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">ArtEZ 藝術大學 <i>ArtEZ University of the Arts</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>荷英雙語</span><span>非歐盟只考 3 月</span><span>2 月 1 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿納姆／茲沃勒</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">本科 €11,870／年（2025-26 或 2026-27 入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>小組試音＋網上面談</dd><dt>授課語言</dt><dd>荷蘭語或英語，視主修而定</dd><dt>截止</dt><dd>3 月試音 2 月 1 日（非歐盟只能報這輪）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>多校區藝術大學，音樂學院設於阿納姆與茲沃勒；2027 年小組試音 3 月 17 日。</p>",
       {
         "group": "sch",
-        "chips": [
-          "2月1日",
-          "€11,870"
-        ],
+        "chips": [],
         "id": "nlc-7",
         "primary": {
           "label": "官方說明",
@@ -222,13 +201,10 @@
       "院校",
       "蒂爾堡",
       "蒂爾堡",
-      "<p>Fontys 蒂爾堡音樂學院。2027 年試音 3 月 15–19 日，非歐盟考生預選錄影 2 月 21 日前上傳；5 月那輪不收非歐盟考生。學校估計國際生每月開支 €1,100–1,500。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">蒂爾堡 Fontys 音樂學院 <i>Fontys Conservatorium Tilburg</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Bachelor of Music / Master of Music</p><div class=\"ap-tags\"><span>英語授課</span><span>古典＋爵士</span><span>3 月試音</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>蒂爾堡</dd><dt>學制</dt><dd>本科 4 年；碩士 2 年</dd><dt>非歐盟學費</dt><dd class=\"ap-fee\">院校學費，見學校學費頁</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>入學方式</dt><dd>錄影預選 → 試音</dd><dt>授課語言</dt><dd>英語（須英語成績）</dd><dt>截止</dt><dd>非歐盟錄影 2 月 21 日；5 月輪不收非歐盟</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>1918 年創校，2017 年起本科全英語授課，分古典與爵士兩大方向；音樂與藝術學院共約 600 名音樂生、1,500 名藝術生。</p>",
       {
         "group": "sch",
-        "chips": [
-          "2月21日",
-          "3月試音"
-        ],
+        "chips": [],
         "id": "nlc-8",
         "primary": {
           "label": "官方說明",
