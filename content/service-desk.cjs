@@ -113,7 +113,8 @@ const groups=[
       ["德國物流","/zh/services/germany-logistics-ausbildung/","潤學案例：文科大專一年半學德語到 B2，海投貨運代理學徒崗，3 年培訓有津貼，工商會考證留任，滿兩年申請永居。"],
       ["德國護士","/zh/services/germany-nurse-ausbildung/","潤學案例：高中畢業一年半學德語到 B2，海投醫院養老院護理培訓位，3 年免學費有津貼，國家考試拿執照留任，滿兩年申請永居。"],
       ["德國酒店","/zh/services/germany-hotel-ausbildung/","潤學案例：大專一年學德語到 B1，海投度假區酒店學徒崗，3 年輪崗有津貼常包住，工商會考證留任，滿兩年申請永居。"],
-      ["澳洲木工","/zh/services/australia-carpenter/","潤學案例：裝修木工半年考雅思 5，中國護照評估有簡化，找建築公司擔保 482 赴澳，同一雇主滿兩年轉 186 永居。"]
+      ["澳洲木工","/zh/services/australia-carpenter/","潤學案例：裝修木工半年考雅思 5，中國護照評估有簡化，找建築公司擔保 482 赴澳，同一雇主滿兩年轉 186 永居。"],
+      ["日本護工","/zh/services/japan-care-worker/","潤學案例：國內護理員一年學日語到 N4，考過介護兩試拿特定技能赴日，3 年後考介護福祉士轉介護簽證，在日滿 10 年申請永住。"]
     ]],
     ["study-exchange","遊學交流",[
       ["語言學校","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
