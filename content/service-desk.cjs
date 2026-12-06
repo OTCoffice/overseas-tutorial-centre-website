@@ -50,6 +50,7 @@ const groups=[
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
       ["傳播研所","/zh/services/taiwan-communication-graduate-exam/","台灣傳播研究所考科拆解、時事申論練習與資料審查準備。"],
       ["藝史院校","/zh/services/art-history-masters-schools/","藝術史與視覺文化碩士院校集錦：英國、北美、歐洲、港新台、澳紐 93 個項目。"],
+      ["荷蘭音樂","/zh/services/netherlands-conservatories/","荷蘭音樂學院申請：阿姆斯特丹音樂學院、海牙皇家等 5 所，錄影預選、試音與學費。"],
       ["史博院校","/zh/services/history-phd-schools/","全球與帝國史、思想史博士院校集錦：英國、北美、歐洲、亞太 47 個項目。"],
       ["藝史轉史","/zh/services/oxford-art-history-phd/","牛津藝術史碩士轉歷史博士：碩士兩條路、博士門檻、補歷史底與時間線。"],
       ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"],
