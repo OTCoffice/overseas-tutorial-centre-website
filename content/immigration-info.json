@@ -202,6 +202,27 @@
       },
       {
         "tab": "na",
+        "id": "ca-ee",
+        "region": "加拿大",
+        "badge": "經驗認定",
+        "title": "加拿大EE",
+        "chips": [
+          "1,560 時",
+          "遠程"
+        ],
+        "desc": "快速移民工作經驗：1 年 1,560 小時、TEER 0–3；在加遠程替國內公司工作不算加國經驗。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/canada-express-entry/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
         "region": "加拿大",
         "badge": "留學轉工",
         "title": "加美比較",

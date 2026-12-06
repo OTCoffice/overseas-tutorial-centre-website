@@ -1,0 +1,652 @@
+{
+ "slug": "canada-express-entry",
+ "path": "/zh/services/canada-express-entry/",
+ "name": "加拿大EE",
+ "sub": "快速移民・工作經驗認定｜FSW・CEC・遠程工作・推薦信・CRS",
+ "summary": "加拿大快速移民（Express Entry）工作經驗認定：1 年 1,560 小時、TEER 0–3、10 年內；國內遠程、在加遠程算不算；推薦信與證明；CLB 7、安家資金 $15,263、2026 年 11 月 CRS 新規。",
+ "summaryZh": "加拿大快速移民（Express Entry）工作經驗認定：1 年 1,560 小時、TEER 0–3、10 年內；國內遠程、在加遠程算不算；推薦信與證明；CLB 7、安家資金 $15,263、2026 年 11 月 CRS 新規。",
+ "audience": "準備加拿大快速移民、要確認工作經驗算不算的人士；持加拿大工簽、同時遠程為國內公司工作的人士；在國內工作、想走聯邦技術移民的人士。",
+ "items": [
+  [
+   "經驗初評",
+   "判斷 NOC、工時及可用經驗。"
+  ],
+  [
+   "材料核對",
+   "推薦信、合同、工資單、稅單。"
+  ],
+  [
+   "語言規劃",
+   "CLB 目標及考試安排。"
+  ],
+  [
+   "顧問銜接",
+   "轉介加拿大持牌移民顧問。"
+  ]
+ ],
+ "materials": "簡歷、各段工作的合同或在職證明、工資單／銀行流水、個稅及社保記錄、學歷學位證、語言成績（如有）、目前在加身份。",
+ "english": "CANADA EXPRESS ENTRY",
+ "line": "Federal Skilled Worker · Canadian Experience Class",
+ "related": "/countries/canada/immigration/",
+ "relatedName": "加拿大移民",
+ "titleZh": "加拿大快速移民工作經驗認定｜FSW、CEC、遠程工作、推薦信、CRS｜海外督導 OTC",
+ "shareImageZh": "/assets/social/canada-express-entry-share-20261206.png",
+ "socialImageVersion": "v=20261206-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-06",
+ "feeScope": "經驗初評免費。材料核對、翻譯或語言規劃如需委託，開始前書面列明服務內容、費用及時間。正式遞交及代表申請由加拿大持牌移民顧問（RCIC）或律師處理。OTC 不保證取得邀請或永居。",
+ "thirdPartyCosts": "IRCC 處理費、永居權利費、生物信息、語言考試、學歷認證、體檢、無犯罪證明及翻譯公證由本人支付；持牌顧問收費另計。",
+ "outcomes": "邀請按 CRS 分數及抽籤決定，永居由 IRCC 審批；境內遠程替外國雇主工作能否算國外經驗屬個案判斷，OTC 不作保證。",
+ "intro": "加拿大快速移民（Express Entry）最常卡在工作經驗：要 TEER 0–3 技術崗位、有薪、1 年全職（1,560 小時，每週最多算 30 小時），聯邦技術移民（FSW）看 10 年內，加國經驗類（CEC）看申請前 3 年內的加國經驗。人在加拿大、遠程替國內公司上班不算加國經驗，能否當國外經驗未有正式定論。下面按類別、門檻、遠程情形、證明、語言學歷、費用和加分整理，官方數字均附來源。",
+ "cards": [
+  [
+   "三大類別",
+   "聯邦技術",
+   "FSW",
+   "<p>給有技術工作經驗的人，經驗可以在加拿大境外累積；要 67 分、CLB 7、學歷認證，一般要有安家資金。</p>",
+   {
+    "chips": [
+     "境外經驗",
+     "67 分",
+     "CLB 7"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>適用對象</h4><p>聯邦技術移民（FSW）面向有外國工作經驗的技術人士；經驗須屬 TEER 0–3、10 年內、有薪，並取得 100 分選拔分數中的 67 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>",
+    "id": "topic-0"
+   }
+  ],
+  [
+   "三大類別",
+   "加國經驗",
+   "CEC",
+   "<p>給在加拿大合法工作過的人：申請前 3 年內有 1 年加國技術工作經驗；不用安家資金和學歷要求。</p>",
+   {
+    "chips": [
+     "加國工作",
+     "3 年內",
+     "免資金"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canadian Experience Class</p><h4>經驗要求</h4><p>加拿大經驗類（CEC）要求申請前 3 年內累積 1 年（1,560 小時）加拿大技術工作經驗，須持有合法工作身份；全日制學生期間的工作不計。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "三大類別",
+   "聯邦技工",
+   "FSTP",
+   "<p>給電工、焊工、廚師等技工：要有加國雇主聘書或省級技工資格證書；本頁主要講前兩類。</p>",
+   {
+    "chips": [
+     "技工",
+     "證書",
+     "聘書"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Express Entry</p><h4>三個項目</h4><p>Express Entry 管理三個聯邦項目：聯邦技術移民、加拿大經驗類及聯邦技工類。各項目對工作經驗的要求不同。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html\" target=\"_blank\" rel=\"noopener\">Express Entry</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "一年全職",
+   "1,560 時",
+   "<p>至少 1 年連續全職，或累計 1,560 小時；每週超過 30 小時的部分不計，做得多也不會縮短一年。</p>",
+   {
+    "chips": [
+     "每週 30",
+     "1,560 時",
+     "連續"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>工時計算</h4><p>全職以每週 30 小時計，12 個月共 1,560 小時；每週超過 30 小時的部分不計入。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>",
+    "id": "hours"
+   }
+  ],
+  [
+   "經驗門檻",
+   "兼職累計",
+   "可累計",
+   "<p>兼職也能算：例如每週 15 小時做 24 個月，同樣湊滿 1,560 小時；同時做幾份工可以合併計。</p>",
+   {
+    "chips": [
+     "兼職",
+     "多份工",
+     "合併"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>兼職與多份工作</h4><p>官方列明可用全職、多份全職或兼職方式累計 1,560 小時。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "十年之內",
+   "FSW",
+   "<p>聯邦技術移民只看最近 10 年內的經驗；加國經驗類只看申請前 3 年內。</p>",
+   {
+    "chips": [
+     "10 年內",
+     "CEC 3 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>時間範圍</h4><p>FSW 的工作經驗須在過去 10 年內取得，可在加拿大境內或境外。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "技術崗位",
+   "TEER 0–3",
+   "<p>工作要屬加拿大職業分類（NOC）TEER 0–3：管理、專業、技術及部分技工崗位；餐館服務員、普工等 TEER 4–5 不算。</p>",
+   {
+    "chips": [
+     "NOC",
+     "TEER 0–3"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://noc.esdc.gc.ca/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · National Occupational Classification</p><h4>職業分類</h4><p>用 NOC 搜尋自己的職位，核對代碼、TEER 等級及主要職責。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://noc.esdc.gc.ca/\" target=\"_blank\" rel=\"noopener\">National Occupational Classification</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "必須有薪",
+   "工資",
+   "<p>要拿工資或佣金；義工、無薪實習不算。</p>",
+   {
+    "chips": [
+     "有薪",
+     "義工不計"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>有薪工作</h4><p>工作經驗須為有薪（工資或佣金）；義工及無薪實習不計入。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "職責對上",
+   "NOC",
+   "<p>不看職稱看職責：推薦信上寫的工作內容要對得上所選 NOC 的主要職責，對不上可能被拒。</p>",
+   {
+    "chips": [
+     "職責",
+     "對號"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>主要職業</h4><p>經驗須與主要職業的 NOC 相符。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "遠程情形",
+   "境外本地",
+   "國外經驗",
+   "<p>人在國內、替國內公司上班：典型的國外經驗，FSW 可以用，也能加 CRS 分。</p>",
+   {
+    "chips": [
+     "在國內",
+     "國外雇主"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC Help Centre：FSW 工作經驗</p><h4>境內或境外</h4><p>FSW 要求至少 1 年連續全職有薪工作經驗，可在加拿大或境外取得。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132\" target=\"_blank\" rel=\"noopener\">IRCC Help Centre：FSW 工作經驗</a></li></ul>",
+    "id": "remote"
+   }
+  ],
+  [
+   "遠程情形",
+   "境外加企",
+   "算國外",
+   "<p>人在國外、遠程替加拿大公司做：算國外經驗，不算加國經驗，不能拿來申請 CEC。</p>",
+   {
+    "chips": [
+     "在國外",
+     "加國雇主"
+    ]
+   }
+  ],
+  [
+   "遠程情形",
+   "在加加企",
+   "加國經驗",
+   "<p>人在加拿大、持合法工簽替加拿大雇主做（包括遠程）：算加國經驗，可用於 CEC。</p>",
+   {
+    "chips": [
+     "在加國",
+     "合法工簽"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canadian Experience Class</p><h4>加國經驗</h4><p>加拿大工作經驗須在加拿大境內、持有合法工作授權期間取得。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "遠程情形",
+   "在加遠程",
+   "有爭議",
+   "<p>人在加拿大、遠程替國內公司上班：不算加國經驗；IRCC 曾在往來答覆中說「可能」算國外經驗，但規定原文寫「在加拿大境外取得」，未有正式指引。</p>",
+   {
+    "chips": [
+     "不算CEC",
+     "未定論"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC Help Centre：FSW 工作經驗</p><h4>法規原文</h4><p>官方未發佈正式指引確認境內遠程替外國雇主工作屬於國外經驗。IRCC 曾在答覆中表示「可能」計入國外經驗，但部長指令把國外經驗定義為在加拿大境外取得的經驗；屬個案判斷。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132\" target=\"_blank\" rel=\"noopener\">IRCC Help Centre：FSW 工作經驗</a></li></ul>",
+    "noteLabel": "提醒",
+    "note": "這種情況要特別小心準備證明，並先找持牌顧問評估。"
+   }
+  ],
+  [
+   "遠程情形",
+   "讀書期間",
+   "分情況",
+   "<p>在加拿大全日制讀書時的工作不算加國經驗；但讀書期間遠程替國外雇主做的技術工作，有機會算國外經驗。</p>",
+   {
+    "chips": [
+     "學生",
+     "分情況"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canadian Experience Class</p><h4>學生工作</h4><p>全日制學生期間的工作（包括實習）不計入 CEC 經驗。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "遠程情形",
+   "同時兩份",
+   "可加分",
+   "<p>在加拿大做一份技術工、同時遠程做國外的另一份技術工：有人兩邊都拿到分，但同上，屬未定論的做法。</p>",
+   {
+    "chips": [
+     "兩份工",
+     "未定論"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "推薦信",
+   "核心",
+   "<p>公司抬頭紙、聯絡方式、主管或人事簽名；寫職稱、起訖日期、每週工時、年薪福利、具體職責。</p>",
+   {
+    "chips": [
+     "抬頭紙",
+     "簽名",
+     "職責"
+    ],
+    "id": "proof"
+   }
+  ],
+  [
+   "證明材料",
+   "寫明工時",
+   "每週",
+   "<p>要寫具體數字（如每週 40 小時），只寫「全職」不夠；兼職更要寫清楚。</p>",
+   {
+    "chips": [
+     "工時",
+     "數字"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "工資流水",
+   "佐證",
+   "<p>工資單、銀行入賬記錄，證明真的有發工資；遠程工作最好每月都有。</p>",
+   {
+    "chips": [
+     "工資單",
+     "流水"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "稅單社保",
+   "佐證",
+   "<p>個稅記錄、社保或公積金繳納記錄，對應同一段時間和同一家公司。</p>",
+   {
+    "chips": [
+     "個稅",
+     "社保"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "勞動合同",
+   "佐證",
+   "<p>合同寫明職位、工時和薪資；遠程崗位最好註明工作地點可在境外。</p>",
+   {
+    "chips": [
+     "合同",
+     "遠程"
+    ]
+   }
+  ],
+  [
+   "證明材料",
+   "公司倒閉",
+   "替代",
+   "<p>拿不到推薦信時，可用合同、工資單、前主管聲明等替代，但舉證責任在申請人。</p>",
+   {
+    "chips": [
+     "替代",
+     "舉證"
+    ]
+   }
+  ],
+  [
+   "語言學歷",
+   "語言門檻",
+   "CLB 7",
+   "<p>FSW 第一官方語言四項都要 CLB 7 以上，CLB 9 以上分數最高；CEC 視崗位 CLB 5 或 7。</p>",
+   {
+    "chips": [
+     "CLB 7",
+     "四項"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>語言要求</h4><p>第一官方語言四項須達 CLB 7；CLB 9 或以上可得最多分數。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>",
+    "id": "language"
+   }
+  ],
+  [
+   "語言學歷",
+   "認可考試",
+   "五種",
+   "<p>英語：雅思培訓類、思培、PTE Core；法語：TEF、TCF。學術類雅思不收。</p>",
+   {
+    "chips": [
+     "雅思G類",
+     "思培",
+     "PTE"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Language test results</p><h4>認可考試</h4><p>英語可考 CELPIP-General、IELTS General Training 或 PTE Core；法語可考 TEF Canada 或 TCF Canada。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements.html\" target=\"_blank\" rel=\"noopener\">Language test results</a></li></ul>"
+   }
+  ],
+  [
+   "語言學歷",
+   "學歷認證",
+   "ECA",
+   "<p>國外學歷要做移民用學歷認證（ECA），FSW 主申請人必須有；也影響學歷分數。</p>",
+   {
+    "chips": [
+     "ECA",
+     "必須"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessed.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Educational credential assessment</p><h4>學歷認證</h4><p>在加拿大以外完成的學歷，須做 ECA 才能以主申請人身份符合 FSW 資格或取得學歷分數。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessed.html\" target=\"_blank\" rel=\"noopener\">Educational credential assessment</a></li></ul>"
+   }
+  ],
+  [
+   "資金費用",
+   "安家資金",
+   "$15,263",
+   "<p>單人至少 15,263 加元，4 口之家 28,362 加元；已有加國聘書並可合法工作者免。</p>",
+   {
+    "chips": [
+     "單人",
+     "加元"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Proof of funds</p><h4>金額</h4><p>1 人 $15,263、2 人 $19,001、3 人 $23,360、4 人 $28,362，每多 1 人另加 $4,112（2025-07-07 更新，至今未改）。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html\" target=\"_blank\" rel=\"noopener\">Proof of funds</a></li></ul>",
+    "id": "fees"
+   }
+  ],
+  [
+   "資金費用",
+   "申請費用",
+   "$1,590",
+   "<p>主申請人處理費 990 加元＋永居費 600 加元（2026 年 4 月 30 日起）；配偶相同。</p>",
+   {
+    "chips": [
+     "處理費",
+     "永居費"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/permanent-residence-fees-increasing.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Permanent residence fees increasing on April 30, 2026</p><h4>2026 新收費</h4><p>2026-04-30 起：永居權利費 $575 → $600；聯邦技術類等處理費 $950 → $990。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/permanent-residence-fees-increasing.html\" target=\"_blank\" rel=\"noopener\">Permanent residence fees increasing on April 30, 2026</a></li></ul>"
+   }
+  ],
+  [
+   "資金費用",
+   "其他開支",
+   "自備",
+   "<p>語言考試、學歷認證、體檢、無犯罪證明、翻譯公證等由本人支付，金額以各機構為準。</p>",
+   {
+    "chips": [
+     "考試",
+     "體檢",
+     "公證"
+    ]
+   }
+  ],
+  [
+   "加分選拔",
+   "六十七分",
+   "FSW",
+   "<p>FSW 先過 100 分制的 67 分門檻，才能進池；進池後再按 CRS 排名。</p>",
+   {
+    "chips": [
+     "67 分",
+     "進池"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>選拔分數</h4><p>六項選拔因素總分 100 分中須取得 67 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>",
+    "id": "crs"
+   }
+  ],
+  [
+   "加分選拔",
+   "國外經驗",
+   "最多 50",
+   "<p>國外經驗本身不加核心分，要配合 CLB 7 以上或加國經驗，才在「技能可轉移」拿 13–50 分。</p>",
+   {
+    "chips": [
+     "CRS",
+     "技能轉移"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CRS criteria</p><h4>技能可轉移</h4><p>國外工作經驗配合語言或加國經驗，在技能可轉移因素中最多 50 分；該部分總上限 100 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">CRS criteria</a></li></ul>"
+   }
+  ],
+  [
+   "加分選拔",
+   "十一月新規",
+   "150 分",
+   "<p>2026 年 11 月 3 日起，CRS 新增勞動市場融合分，加國高薪職業經驗及合資格聘書最多 150 分。</p>",
+   {
+    "chips": [
+     "新規",
+     "高薪"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canada refocusing Express Entry（2026-10-16）</p><h4>CRS 改動</h4><p>2026-10-16 公佈、11-03 生效，按加拿大工作經驗及高薪職業調整 CRS 分數。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html\" target=\"_blank\" rel=\"noopener\">Canada refocusing Express Entry（2026-10-16）</a></li></ul>"
+   }
+  ],
+  [
+   "加分選拔",
+   "聘書免勞評",
+   "LMIA",
+   "<p>同日起，合資格的加國工作邀請不再需要 LMIA 也能加分。</p>",
+   {
+    "chips": [
+     "聘書",
+     "免 LMIA"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canada refocusing Express Entry（2026-10-16）</p><h4>工作邀請</h4><p>合資格工作邀請取得加分不再需要勞動市場影響評估（LMIA）。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/canada-refocusing-express-entry-on-top-talent-that-drives-economic-growth.html\" target=\"_blank\" rel=\"noopener\">Canada refocusing Express Entry（2026-10-16）</a></li></ul>"
+   }
+  ],
+  [
+   "加分選拔",
+   "類別抽籤",
+   "2026",
+   "<p>除綜合抽籤外，還有醫療、技工、教育、研究、運輸、法語等類別抽籤，分數線可能低一些。</p>",
+   {
+    "chips": [
+     "類別",
+     "法語"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Express Entry</p><h4>類別抽籤</h4><p>IRCC 按職業或語言類別另行抽籤。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html\" target=\"_blank\" rel=\"noopener\">Express Entry</a></li></ul>"
+   }
+  ],
+  [
+   "加分選拔",
+   "省提名",
+   "+600",
+   "<p>拿到省提名直接加 600 分，基本等於拿到邀請；各省要求不同。</p>",
+   {
+    "chips": [
+     "省提名",
+     "600 分"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CRS criteria</p><h4>省提名</h4><p>省提名在 CRS 附加分中為 600 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">CRS criteria</a></li></ul>"
+   }
+  ],
+  [
+   "服務內容",
+   "經驗初評",
+   "免費",
+   "<p>按你的工作經歷判斷 NOC、算工時、看哪段經驗可用、能走 FSW 還是 CEC。</p>",
+   {
+    "chips": [
+     "免費",
+     "NOC"
+    ],
+    "id": "service"
+   }
+  ],
+  [
+   "服務內容",
+   "材料核對",
+   "逐份",
+   "<p>核對推薦信、合同、工資單、稅單是否對得上；中文材料安排翻譯。</p>",
+   {
+    "chips": [
+     "推薦信",
+     "翻譯"
+    ]
+   }
+  ],
+  [
+   "服務內容",
+   "顧問銜接",
+   "RCIC",
+   "<p>正式遞交及代表申請由加拿大持牌移民顧問（RCIC）或律師處理，OTC 協助轉介和準備材料。</p>",
+   {
+    "chips": [
+     "持牌",
+     "轉介"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "遠程能算",
+   "看情況",
+   "<p>在加拿大替國內公司遠程上班：不能當加國經驗；能否當國外經驗未有定論，要準備好完整證明並先評估。</p>",
+   {
+    "chips": [
+     "遠程",
+     "國外經驗"
+    ],
+    "id": "faq"
+   }
+  ],
+  [
+   "常見問題",
+   "零工算嗎",
+   "看崗位",
+   "<p>兼職零工要屬 TEER 0–3 技術崗位、有薪、有證明才能累計；送外賣、普通零售一般不算。</p>",
+   {
+    "chips": [
+     "零工",
+     "TEER"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "多久能批",
+   "約 6 月",
+   "<p>拿到邀請後 60 天內遞交；IRCC 目標多數在 6 個月內處理，最終看分數和抽籤。</p>",
+   {
+    "chips": [
+     "邀請",
+     "處理"
+    ]
+   }
+  ]
+ ]
+}
