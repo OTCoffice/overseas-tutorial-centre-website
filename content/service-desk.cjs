@@ -108,7 +108,8 @@ const groups=[
       ["EB-3移民","/zh/services/us-eb3-other-workers/","僱主擔保、PERM流程、中國大陸出生排期與費用責任。"],
       ["第二護照","/zh/services/caribbean-citizenship/","安提瓜和巴布達、多米尼克、格林納達官方方案與申請協調。"],
       ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
-      ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"]
+      ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"],
+      ["加拿大木工","/zh/services/canada-carpenter/","35 歲前打工度假、上工不一定要紅證、紅證挑戰考與學徒、加國經驗類 CLB 5、各省木工時薪。"]
     ]],
     ["study-exchange","遊學交流",[
       ["語言學校","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
