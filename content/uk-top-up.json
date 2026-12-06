@@ -1,0 +1,421 @@
+{
+ "path": "/zh/services/uk-top-up/",
+ "name": "英國插班",
+ "titleZh": "英國插班｜Top-up 本科最後一年、3+1／2+2、專科與 HND 升英國學士｜海外督導 OTC",
+ "summaryZh": "英國插班（Top-up）：QS 前 200 基本沒有最後一年插班；按商科、會計金融、計算機列出接受 Level 5／6 入學的英國大學，含 QS 排名、學費、學分與雅思要求，申請代辦免費。",
+ "updated": "2026-12-06",
+ "shareImageZh": "/assets/social/uk-top-up-share-20261206.png",
+ "socialImageVersion": "v=20261206-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "intro": "英國插班（Top-up）是讀英國本科的大二或最後一年，一到兩年拿英國學士。先說清楚：英國 QS 前 200 的大學基本沒有最後一年插班，能插班的多是 QS 400 名以後、重實用的大學，語言多要雅思 6.0。下面先按學生情況看路線，再按專業看院校；每張卡寫明排名、學費、學分與語言要求。核對 2026-12-06，以各校官網為準。",
+ "sources": [
+  [
+   "Middlesex：Business Management (2-year top-up) BA",
+   "https://www.mdx.ac.uk/courses/undergraduate/business-management-2-year-top-up"
+  ],
+  [
+   "Sheffield Hallam：Business Management (1 year top-up)",
+   "https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-management-1-year-topup/full-time/2027"
+  ],
+  [
+   "Manchester Met：Business Administration and Management (Top-Up)",
+   "https://www.mmu.ac.uk/study/undergraduate/course/ba-business-administration-and-management-top-up/september-2026/"
+  ],
+  [
+   "Northumbria：Computing (Top-Up) BSc",
+   "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-computing-top-up-award-uufcou1/"
+  ],
+  [
+   "LSBU：Computer Science (Top-Up) BSc",
+   "https://lsbu.ac.uk/study/course-finder/computer-science-top-up-bsc"
+  ],
+  [
+   "Northumbria：Accounting and Finance (Top-Up)",
+   "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/"
+  ],
+  [
+   "Coventry：Accounting and Finance for International Business top-up",
+   "https://www.coventry.ac.uk/course-structure/ug/top-up/accounting-and-finance-for-international-business-bsc-top-up/"
+  ],
+  [
+   "Greenwich：Accounting and Finance (Year 2 & 3 Direct Entry)",
+   "https://www.gre.ac.uk/undergraduate-courses/business-school/accounting-finance-year-three-direct-entry"
+  ],
+  [
+   "University of Greater Manchester：Business Management (Finance) top-up",
+   "https://www.bolton.ac.uk/course/BAM044-F-UOB-TX"
+  ]
+ ],
+ "groups": [
+  {
+   "id": "route",
+   "label": "先看路線",
+   "desc": "現實定位、學分、各類學生入口",
+   "anchor": "sec-route",
+   "heroNote": "先看這裡"
+  },
+  {
+   "id": "biz",
+   "label": "商科管理",
+   "desc": "商管、國際商務插班",
+   "anchor": "sec-biz",
+   "heroNote": "1–2 年"
+  },
+  {
+   "id": "acc",
+   "label": "會計金融",
+   "desc": "會計金融、商管（金融）插班",
+   "anchor": "sec-acc",
+   "heroNote": "雅思 6.0"
+  },
+  {
+   "id": "it",
+   "label": "電腦資訊",
+   "desc": "計算機、資訊插班",
+   "anchor": "sec-it",
+   "heroNote": "1 年"
+  },
+  {
+   "id": "lang",
+   "label": "語言過渡",
+   "desc": "語言課與雅思衝刺",
+   "anchor": "sec-lang",
+   "heroNote": "差 0.5–1 分"
+  },
+  {
+   "id": "after",
+   "label": "畢業之後",
+   "desc": "碩士與畢業生簽證",
+   "anchor": "sec-after",
+   "heroNote": "下一步"
+  }
+ ],
+ "dir": {
+  "tabs": [
+   "先看路線",
+   "商科管理",
+   "會計金融",
+   "電腦資訊",
+   "語言過渡",
+   "畢業之後"
+  ],
+  "title": "英國插班",
+  "subtitle": "先按學生情況看路線，再按專業看可插班的英國院校。",
+  "search": "搜尋 會計、計算機、倫敦",
+  "tip": "插班錄取看學分對接，不看排名；學費與要求以入學年度官網為準。"
+ },
+ "cards": [
+  [
+   "先看路線",
+   "先看現實",
+   "定位",
+   "<div class=\"ap-g\"><b>英國插班的真實情況</b><dl><dt>QS 前 200</dt><dd>基本沒有本科最後一年插班</dd><dt>能插班的</dt><dd>多為 QS 400 名以後的實用型大學</dd><dt>語言</dt><dd>多數要雅思 6.0（各項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>插班看的是學分對接，不是排名。想讀名校，留到碩士階段更實際。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "不追排名",
+     "學分對接"
+    ]
+   }
+  ],
+  [
+   "先看路線",
+   "學分怎麼算",
+   "Level",
+   "<div class=\"ap-g\"><b>英國本科三層</b><dl><dt>Level 4</dt><dd>大一，120 學分</dd><dt>Level 5</dt><dd>大二，120 學分</dd><dt>Level 6</dt><dd>大三（最後一年），120 學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內讀完兩年相關專業，通常可申請 Level 6（讀一年）；只讀完一年或專業不對口，多走 Level 5（讀兩年）。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "Level 5",
+     "Level 6"
+    ]
+   }
+  ],
+  [
+   "先看路線",
+   "3+1／2+2 項目",
+   "中外合作",
+   "<div class=\"ap-g\"><b>先查合作校</b><dl><dt>合作校</dt><dd>按協議錄取，學分已對接</dd><dt>自己找校</dt><dd>須逐科重新評估學分</dd><dt>國內學位</dt><dd>自己轉校前問清還發不發</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>「+1」或「+2」通常只對應指定英國合作院校；家長想自己申請別校，先問本校國際處。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "合作院校",
+     "國際處"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/subject-planning/accounting-finance/"
+    }
+   }
+  ],
+  [
+   "先看路線",
+   "國內本科轉出",
+   "大二大三",
+   "<div class=\"ap-g\"><b>自己轉出去</b><dl><dt>準備</dt><dd>中英文成績單、在讀證明、課程大綱</dd><dt>評估</dt><dd>英方按課程內容認定可抵學分</dd><dt>注意</dt><dd>轉出後國內學籍與學位按本校規定處理</dd></dl></div>",
+   {
+    "group": "route",
+    "chips": [
+     "成績單",
+     "課程大綱"
+    ]
+   }
+  ],
+  [
+   "先看路線",
+   "專科、高職畢業",
+   "大專",
+   "<div class=\"ap-g\"><b>專科升英國學士</b><dl><dt>常見入口</dt><dd>Level 5（讀兩年）或 Level 6（讀一年）</dd><dt>看甚麼</dt><dd>專業是否對口、已修學分</dd><dt>專頁</dt><dd>專科出國的完整路線</dd></dl></div>",
+   {
+    "group": "route",
+    "chips": [
+     "專升本",
+     "免費代辦"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/diploma-to-degree-abroad/"
+    }
+   }
+  ],
+  [
+   "先看路線",
+   "HND、OTHM 銜接",
+   "英國資歷",
+   "<div class=\"ap-g\"><b>英國資歷直接接</b><dl><dt>HND／OTHM Level 5</dt><dd>可申請 Level 6 讀一年</dd><dt>OTHM</dt><dd>OTC 為 OTHM 認可中心</dd><dt>專頁</dt><dd>BTEC HND 銜接院校</dd></dl></div>",
+   {
+    "group": "route",
+    "chips": [
+     "HND",
+     "OTHM"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/btec-hnd-progression/"
+    }
+   }
+  ],
+  [
+   "商科管理",
+   "商管插班",
+   "米德塞斯",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">米德塞斯大學 <i>Middlesex University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Business Management BA (Hons)（1 年／2 年 top-up）</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年或 2 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦（亨頓校區）</dd><dt>學制</dt><dd>1 年（Level 6）或 2 年（Level 5）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,200／年（2 年制，2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">2 年制：已修 120 學分，其中至少 90 學分為商科；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀商科、學分只夠大二入學的學生可走 2 年制。</p>",
+   {
+    "group": "biz",
+    "chips": [
+     "倫敦",
+     "1–2 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mdx.ac.uk/courses/undergraduate/business-management-2-year-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Middlesex：Business Management (2-year top-up) BA</p><p>2 年制要求已修 120 個本科學分，其中至少 90 學分屬商科或相關 HND；2026 年國際生學費 £17,200。另設 1 年制 top-up，要求以課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mdx.ac.uk/courses/undergraduate/business-management-2-year-top-up\" target=\"_blank\" rel=\"noopener\">Middlesex：Business Management (2-year top-up) BA</a></li></ul>"
+   }
+  ],
+  [
+   "商科管理",
+   "商管插班",
+   "謝菲爾德哈勒姆",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS #1001–1200</span></p><p class=\"ap-en\">Business Management BA (Hons)（1 year top-up）</p><div class=\"ap-tags\"><span>1 年</span><span>9 月開學</span><span>實戰諮詢項目</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>謝菲爾德</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,000／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關基礎學位、HND 或已修學分；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想讀一年、做企業實戰項目的商科學生。</p>",
+   {
+    "group": "biz",
+    "chips": [
+     "1 年",
+     "實戰項目"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-management-1-year-topup/full-time/2027"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Sheffield Hallam：Business Management (1 year top-up)</p><p>一年制最後一年插班，可把基礎學位、HND 或已修學分轉成商管學士；國際生學費 £18,000／年，另有國際商務管理插班可選。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-management-1-year-topup/full-time/2027\" target=\"_blank\" rel=\"noopener\">Sheffield Hallam：Business Management (1 year top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "商科管理",
+   "商管插班",
+   "曼城都會",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">QS 2027 #=600</span></p><p class=\"ap-en\">Business Administration and Management BA (Hons) top-up</p><div class=\"ap-tags\"><span>曼徹斯特</span><span>1 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£20,000／年（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關 Level 5 資歷；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在曼徹斯特大城市讀一年商科的學生。</p>",
+   {
+    "group": "biz",
+    "chips": [
+     "曼徹斯特",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mmu.ac.uk/study/undergraduate/course/ba-business-administration-and-management-top-up/september-2026/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Manchester Met：Business Administration and Management (Top-Up)</p><p>2026 年 9 月入學的國際生學費 £20,000／年；語言及國別入學要求在課程頁按國家列出。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/undergraduate/course/ba-business-administration-and-management-top-up/september-2026/\" target=\"_blank\" rel=\"noopener\">Manchester Met：Business Administration and Management (Top-Up)</a></li></ul>"
+   }
+  ],
+  [
+   "電腦資訊",
+   "電腦插班",
+   "諾森比亞",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">諾森比亞大學 <i>Northumbria University</i></span><span class=\"ap-qs\">QS 2027 #=528</span></p><p class=\"ap-en\">Computing (Top-Up) BSc (Hons)</p><div class=\"ap-tags\"><span>1 年</span><span>可選雲計算／機器學習</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐卡斯爾</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£21,500（第一年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需電腦、資訊或相關專業 HND、基礎學位或同等資歷；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>計算機、軟件、資訊管理專業讀完兩年的學生。</p>",
+   {
+    "group": "it",
+    "chips": [
+     "雅思 6.0",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-computing-top-up-award-uufcou1/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Northumbria：Computing (Top-Up) BSc</p><p>一年全日制，可選雲計算、大數據、機器學習或用戶體驗等專項；國際生第一年學費 £21,500，雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-computing-top-up-award-uufcou1/\" target=\"_blank\" rel=\"noopener\">Northumbria：Computing (Top-Up) BSc</a></li></ul>"
+   }
+  ],
+  [
+   "電腦資訊",
+   "計算機插班",
+   "倫敦南岸",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Computer Science BSc (Hons)（Top-Up）</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年</span><span>可申高年級入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需計算機相關基礎學位或 HND；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀計算機最後一年的學生。</p>",
+   {
+    "group": "it",
+    "chips": [
+     "倫敦",
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://lsbu.ac.uk/study/course-finder/computer-science-top-up-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · LSBU：Computer Science (Top-Up) BSc</p><p>課程為計算機科學最後一年插班；國際生英語要求為雅思 6.0；已在其他大學修讀的學生可申請高年級入學。國際生學費以課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://lsbu.ac.uk/study/course-finder/computer-science-top-up-bsc\" target=\"_blank\" rel=\"noopener\">LSBU：Computer Science (Top-Up) BSc</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "會計金融插班",
+   "諾森比亞",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">諾森比亞大學 <i>Northumbria University</i></span><span class=\"ap-qs\">QS 2027 #=528</span></p><p class=\"ap-en\">Accounting and Finance (Top-Up) BSc (Hons)</p><div class=\"ap-tags\"><span>Level 6 入學</span><span>1 年</span><span>AACSB 認證</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐卡斯爾</dd><dt>學制</dt><dd>1 年（最後一年入學）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£21,500（第一年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修完兩年相關課程（Level 5），未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請，按已修課程審核</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>雅思剛到 6.0、想一年讀完拿英國學士的會計金融學生。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "雅思 6.0",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Northumbria：Accounting and Finance (Top-Up)</p><p>課程為本科最後一年（Level 6）入學，一年全日制，屬紐卡斯爾商學院；國際生第一年學費 £21,500。語言要求取自同系本科頁，入學前以課程頁最新要求為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/\" target=\"_blank\" rel=\"noopener\">Northumbria：Accounting and Finance (Top-Up)</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "國際會計金融插班",
+   "考文垂",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考文垂大學 <i>Coventry University</i></span><span class=\"ap-qs\">QS 2027 #=581</span></p><p class=\"ap-en\">Accounting and Finance for International Business BSc (Hons) top-up</p><div class=\"ap-tags\"><span>Level 5／6 入學</span><span>1–2 年</span><span>9／1／5 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>考文垂（另有倫敦校區）</dd><dt>學制</dt><dd>1 年（Level 6）或 2 年（Level 5）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">約 £16,000–17,600／年（第三方資料，按校區）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修相關課程至 Level 5（或 Level 4 入 2 年制），未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請，一年三次開學</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>只讀完國內兩年、學分對接不夠一年 top-up 的學生，可走 2 年制。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "雅思 6.0",
+     "三次開學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.coventry.ac.uk/course-structure/ug/top-up/accounting-and-finance-for-international-business-bsc-top-up/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Coventry：Accounting and Finance for International Business top-up</p><p>課程專為國際生設計，內含商務英語訓練；Level 6 入學讀一年，Level 5 入學讀兩年，9 月、1 月、5 月開學。學費按校區不同，取自第三方資料。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.coventry.ac.uk/course-structure/ug/top-up/accounting-and-finance-for-international-business-bsc-top-up/\" target=\"_blank\" rel=\"noopener\">Coventry：Accounting and Finance for International Business BSc top-up</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "會計金融插班",
+   "格林威治",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">格林威治大學 <i>University of Greenwich</i></span><span class=\"ap-qs\">QS 2027 #791–800（第三方資料）</span></p><p class=\"ap-en\">Accounting and Finance BA (Hons) (Year 2 & 3 Direct Entry)</p><div class=\"ap-tags\"><span>大二／大三入學</span><span>僅限國際生</span><span>倫敦</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦（格林威治校區）</dd><dt>學制</dt><dd>1–2 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,975／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修 1–2 年相關課程（Level 4／5），未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5，第三方資料）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀、國內已修一到兩年會計或金融的學生。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "倫敦",
+     "大二／大三"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gre.ac.uk/undergraduate-courses/business-school/accounting-finance-year-three-direct-entry"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Greenwich：Accounting and Finance (Year 2 & 3 Direct Entry)</p><p>此直入課程只招海外學生，適合已在英國以外修讀 1–2 年相關課程者，可插入大二或大三。學費 £17,975 為同系本科國際生學費。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.gre.ac.uk/undergraduate-courses/business-school/accounting-finance-year-three-direct-entry\" target=\"_blank\" rel=\"noopener\">Greenwich：Accounting and Finance Direct Entry</a></li></ul>"
+   }
+  ],
+  [
+   "會計金融",
+   "商管（金融）插班",
+   "大曼徹斯特",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大曼徹斯特大學（原博爾頓大學） <i>University of Greater Manchester</i></span><span class=\"ap-qs\">QS 2027 未查到排名</span></p><p class=\"ap-en\">BSc (Hons) Business Management (Finance) top-up</p><div class=\"ap-tags\"><span>1 年</span><span>9／1 月開學</span><span>OTC 免費代辦</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>博爾頓（大曼徹斯特）</dd><dt>學制</dt><dd>1 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,500（2027 暫定，第三方資料）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須已修相關課程至 Level 5，未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（第三方資料）；托福見官網</dd><dt>入學方式</dt><dd>經 OTC 免費代辦</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>預算有限、只求一年拿英國學士的學生；OTC 為官方合作渠道，申請代辦免費。</p>",
+   {
+    "group": "acc",
+    "chips": [
+     "免費代辦",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bolton.ac.uk/course/BAM044-F-UOB-TX"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Greater Manchester：Business Management (Finance) top-up</p><p>博爾頓大學已更名為大曼徹斯特大學。此為一年制商管（金融）插班，2027 年國際生學費暫定 £17,500，取自第三方網站；語言要求以學校課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.bolton.ac.uk/course/BAM044-F-UOB-TX\" target=\"_blank\" rel=\"noopener\">University of Greater Manchester：BSc Business Management (Finance) top-up</a></li></ul>"
+   }
+  ],
+  [
+   "語言過渡",
+   "大學語言課",
+   "雅思不夠",
+   "<div class=\"ap-g\"><b>怎樣運作</b><dl><dt>適合</dt><dd>雅思差 0.5–1.0 分</dd><dt>長度</dt><dd>多為 6–12 週，暑假開課</dd><dt>結果</dt><dd>課程考核通過即可升讀，不必再考雅思</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多數英國大學自辦語言課（Pre-sessional English），拿到有條件錄取後報讀；最低入讀分數逐校核對。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "Pre-sessional",
+     "免再考"
+    ]
+   }
+  ],
+  [
+   "語言過渡",
+   "雅思衝刺",
+   "OTC",
+   "<div class=\"ap-g\"><b>怎樣補</b><dl><dt>目標</dt><dd>5.5 → 6.0，先保住插班資格</dd><dt>重點</dt><dd>寫作與口語最易拉低單項</dd><dt>時間</dt><dd>遞申請前至少考一次，留時間重考</dd></dl></div>",
+   {
+    "group": "lang",
+    "chips": [
+     "雅思輔導"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/ielts-coaching/"
+    }
+   }
+  ],
+  [
+   "畢業之後",
+   "一年制碩士",
+   "升一級",
+   "<div class=\"ap-g\"><b>插班之後</b><dl><dt>時間</dt><dd>英國學士畢業後直接讀一年碩士</dd><dt>語言</dt><dd>多數授課碩士要雅思 6.5</dd><dt>目標</dt><dd>本科求穩，碩士再升一級院校</dd></dl></div>",
+   {
+    "group": "after",
+    "chips": [
+     "1 年碩士"
+    ]
+   }
+  ],
+  [
+   "畢業之後",
+   "畢業生簽證",
+   "留英",
+   "<div class=\"ap-g\"><b>留英工作</b><dl><dt>簽證</dt><dd>英國學士畢業可申請畢業生簽證</dd><dt>時長</dt><dd>以英國內政部最新規定為準</dd><dt>專頁</dt><dd>英國學簽與留英規劃</dd></dl></div>",
+   {
+    "group": "after",
+    "chips": [
+     "畢業生簽證"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/uk-student-visa/"
+    }
+   }
+  ]
+ ],
+ "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助核對國內已修課程與英國課程的學分對接、比較插班院校、準備成績單與課程大綱、跟進申請、CAS 與簽證。英國插班（專升本、Top-up）申請代辦免費，家長只需支付學費、申請費、簽證及翻譯認證等第三方費用。錄取與簽證由院校及相關機構決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=英國插班諮詢\">電郵諮詢</a></div><p>WhatsApp：+44 7947 991572<br>電郵：<a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a><br>微信：overseasus</p></section>"
+}
