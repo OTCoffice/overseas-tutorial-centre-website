@@ -13,4 +13,4 @@ const render=module.exports; module.exports=()=>render(require('./australia-visi
 
 const __inner = module.exports;
 const VERDICT = {};
-module.exports = (...x) => { const R = require('./rule-card.cjs'); return R.richify(__inner(...x), { verdict: VERDICT }).replace('</head>', R.css + '</head>'); };
+module.exports = (...x) => { const R = require('./rule-card.cjs'); return R.richify(R.liftTop(__inner(...x)), { verdict: VERDICT }).replace('</head>', R.css + '</head>'); };

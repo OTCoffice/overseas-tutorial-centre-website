@@ -1,233 +1,525 @@
 {
-  "slug": "uk-seasonal-worker",
-  "path": "/zh/services/uk-seasonal-worker/",
-  "name": "英國季節工",
-  "titleZh": "英國季節工｜2027 配額、營運商與申請成本｜海外督導 OTC",
-  "summaryZh": "2027 園藝季節工 41,000 配額、六家獲批營運商、招募地區、工資與費用。短期工作最多六個月，先確認所在地有受理渠道。",
-  "shareImageZh": "/assets/social/uk-seasonal-worker-share-20261128.png",
-  "socialImageVersion": "v=20261128-1",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "socialImageSource": "share-only",
-  "socialTitleZh": "英國季節工",
-  "programmes": [
-    {
-      "id": "agri",
-      "code": "AGRI-HR",
-      "title": "園藝季節工",
-      "region": "哈薩克、吉爾吉斯、保加利亞",
-      "badge": "招募地區限定",
-      "url": "https://agri-hr.com/",
-      "intro": "官網列海外招聘團隊所在地，安排甄選、面試及赴英農場工作準備。",
-      "subject": "horticulture",
-      "fund": "operator",
-      "status": "check",
-      "duration": "最長 6 個月",
-      "background": "18 歲以上；須符合招聘地區及甄選",
-      "language": "簽證無統一英語考試；工作溝通另核",
-      "deadline": "按營運商公告；非全英統一報名截止",
-      "details": [
-        [
-          "官方招募安排",
-          "官網列哈薩克、吉爾吉斯及保加利亞的團隊，亦處理其他農業工作。須明確詢問英國 Seasonal Worker Scheme；其他歐洲工作不能當作英國擔保職位。"
-        ],
-        [
-          "申請前確認",
-          "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
-        ]
-      ],
-      "sources": [
-        [
-          "營運商官方說明",
-          "https://agri-hr.com/"
-        ]
+ "slug": "uk-seasonal-worker",
+ "path": "/zh/services/uk-seasonal-worker/",
+ "name": "英國季節工",
+ "titleZh": "英國季節工｜2027 配額、營運商與申請成本｜海外督導 OTC",
+ "summaryZh": "2027 園藝季節工 41,000 配額、六家獲批營運商、招募地區、工資與費用。短期工作最多六個月，先確認所在地有受理渠道。",
+ "shareImageZh": "/assets/social/uk-seasonal-worker-share-20261128.png",
+ "socialImageVersion": "v=20261128-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "英國季節工",
+ "programmes": [
+  {
+   "id": "agri",
+   "code": "AGRI-HR",
+   "title": "園藝季節工",
+   "region": "哈薩克、吉爾吉斯、保加利亞",
+   "badge": "招募地區限定",
+   "url": "https://agri-hr.com/",
+   "intro": "官網列海外招聘團隊所在地，安排甄選、面試及赴英農場工作準備。",
+   "subject": "horticulture",
+   "fund": "operator",
+   "status": "check",
+   "duration": "最長 6 個月",
+   "background": "18 歲以上；須符合招聘地區及甄選",
+   "language": "簽證無統一英語考試；工作溝通另核",
+   "deadline": "按營運商公告；非全英統一報名截止",
+   "details": [
+    [
+     "官方招募安排",
+     "官網列哈薩克、吉爾吉斯及保加利亞的團隊，亦處理其他農業工作。須明確詢問英國 Seasonal Worker Scheme；其他歐洲工作不能當作英國擔保職位。"
+    ],
+    [
+     "申請前確認",
+     "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
+    ]
+   ],
+   "sources": [
+    [
+     "營運商官方說明",
+     "https://agri-hr.com/"
+    ]
+   ],
+   "rich": {
+    "v": "tbd",
+    "vt": "招募地區限定",
+    "en": "Seasonal Worker · Horticulture",
+    "groups": [
+     [
+      "招募地區",
+      [
+       [
+        "官網所列",
+        "哈薩克、吉爾吉斯、保加利亞",
+        "ap-score"
+       ],
+       [
+        "中國大陸、港台",
+        "未核實有個人申請入口",
+        "ap-no"
+       ],
+       [
+        "工作",
+        "最長 6 個月",
+        "ap-fee"
+       ]
       ]
-    },
-    {
-      "id": "concordia",
-      "code": "Concordia (UK) Ltd",
-      "title": "園藝季節工",
-      "region": "官方所列八個招募國家",
-      "badge": "按地區申請",
-      "url": "https://www.concordia.org.uk/seasonal-work/information-for-workers/how-to-apply/",
-      "intro": "經官網認可招聘方申請；未列地區目前不提供農場工作機會。",
-      "subject": "horticulture",
-      "fund": "operator",
-      "status": "check",
-      "duration": "最長 6 個月",
-      "background": "18 歲以上；須符合招聘地區及甄選",
-      "language": "簽證無統一英語考試；工作溝通另核",
-      "deadline": "按營運商公告；非全英統一報名截止",
-      "details": [
-        [
-          "官方招募安排",
-          "官網列保加利亞、哈薩克、北馬其頓、摩爾多瓦、南非、羅馬尼亞、塔吉克及烏克蘭。申請人須居住於所列地區並經認可招聘方；中國大陸、香港、台灣不在目前名單。"
-        ],
-        [
-          "申請前確認",
-          "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
-        ]
-      ],
-      "sources": [
-        [
-          "營運商官方說明",
-          "https://www.concordia.org.uk/seasonal-work/information-for-workers/how-to-apply/"
-        ]
+     ],
+     [
+      "申請條件",
+      [
+       [
+        "年齡",
+        "18 歲以上",
+        "ap-fee"
+       ],
+       [
+        "英語",
+        "簽證無統一考試",
+        "ap-yes"
+       ],
+       [
+        "報名",
+        "按營運商公告，無統一截止",
+        "ap-tbd"
+       ]
       ]
-    },
-    {
-      "id": "fruitful",
-      "code": "Fruitful Jobs",
-      "title": "園藝季節工",
-      "region": "按認可招聘方",
-      "badge": "2027 批次待核",
-      "url": "https://www.fruitfuljobs.com/how-to-apply",
-      "intro": "官網目前仍列 2026 配額與招聘安排；2027 個人名額另行確認。",
-      "subject": "horticulture",
-      "fund": "operator",
-      "status": "check",
-      "duration": "最長 6 個月",
-      "background": "18 歲以上；須符合招聘地區及甄選",
-      "language": "簽證無統一英語考試；工作溝通另核",
-      "deadline": "按營運商公告；非全英統一報名截止",
-      "details": [
-        [
-          "官方招募安排",
-          "官方申請頁列 AGRI-HR 招聘入口，明確表示不能在所有國家招募。目前不招巴基斯坦、印度、烏茲別克、塔吉克、尼泊爾、孟加拉新候選人，也不在非洲招募。勿把全英配額當作此公司可用名額。"
-        ],
-        [
-          "申請前確認",
-          "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
-        ]
-      ],
-      "sources": [
-        [
-          "營運商官方說明",
-          "https://www.fruitfuljobs.com/how-to-apply"
-        ]
+     ]
+    ],
+    "hl": "問清是不是英國季節工計劃的職位。"
+   },
+   "chips": [
+    "最長 6 個月",
+    "需核資格"
+   ]
+  },
+  {
+   "id": "concordia",
+   "code": "Concordia (UK) Ltd",
+   "title": "園藝季節工",
+   "region": "官方所列八個招募國家",
+   "badge": "按地區申請",
+   "url": "https://www.concordia.org.uk/seasonal-work/information-for-workers/how-to-apply/",
+   "intro": "經官網認可招聘方申請；未列地區目前不提供農場工作機會。",
+   "subject": "horticulture",
+   "fund": "operator",
+   "status": "check",
+   "duration": "最長 6 個月",
+   "background": "18 歲以上；須符合招聘地區及甄選",
+   "language": "簽證無統一英語考試；工作溝通另核",
+   "deadline": "按營運商公告；非全英統一報名截止",
+   "details": [
+    [
+     "官方招募安排",
+     "官網列保加利亞、哈薩克、北馬其頓、摩爾多瓦、南非、羅馬尼亞、塔吉克及烏克蘭。申請人須居住於所列地區並經認可招聘方；中國大陸、香港、台灣不在目前名單。"
+    ],
+    [
+     "申請前確認",
+     "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
+    ]
+   ],
+   "sources": [
+    [
+     "營運商官方說明",
+     "https://www.concordia.org.uk/seasonal-work/information-for-workers/how-to-apply/"
+    ]
+   ],
+   "rich": {
+    "v": "no",
+    "vt": "未列地區不招",
+    "en": "Seasonal Worker · Horticulture",
+    "groups": [
+     [
+      "招募地區",
+      [
+       [
+        "官網所列",
+        "保加利亞、哈薩克、北馬其頓、摩爾多瓦、南非、羅馬尼亞、塔吉克、烏克蘭",
+        "ap-score"
+       ],
+       [
+        "中國大陸、港台",
+        "不在目前名單",
+        "ap-no"
+       ],
+       [
+        "方式",
+        "須經認可招聘方",
+        null
+       ]
       ]
-    },
-    {
-      "id": "hops",
-      "code": "HOPS Labour Solutions",
-      "title": "園藝季節工",
-      "region": "按當期國家批次",
-      "badge": "部分 2027 批次",
-      "url": "https://www.hopslaboursolutions.com/recruitment-instructions",
-      "intro": "各國申請方式不同；肯尼亞有合作農業院校限制，吉爾吉斯已進入篩選。",
-      "subject": "horticulture",
-      "fund": "operator",
-      "status": "check",
-      "duration": "最長 6 個月",
-      "background": "18 歲以上；須符合招聘地區及甄選",
-      "language": "簽證無統一英語考試；工作溝通另核",
-      "deadline": "按營運商公告；非全英統一報名截止",
-      "details": [
-        [
-          "官方招募安排",
-          "肯尼亞申請人須完成指定合作院校課程，由院校提供登記及面試安排。吉爾吉斯 2027 登記後正在審核，下一輪指引會寄給入選者。這不是向所有護照開放的統一報名表。"
-        ],
-        [
-          "申請前確認",
-          "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
-        ]
-      ],
-      "sources": [
-        [
-          "營運商官方說明",
-          "https://www.hopslaboursolutions.com/recruitment-instructions"
-        ]
+     ],
+     [
+      "申請條件",
+      [
+       [
+        "年齡",
+        "18 歲以上",
+        "ap-fee"
+       ],
+       [
+        "英語",
+        "簽證無統一考試",
+        "ap-yes"
+       ],
+       [
+        "報名",
+        "按營運商公告，無統一截止",
+        "ap-tbd"
+       ]
       ]
-    },
-    {
-      "id": "proforce",
-      "code": "Pro-Force Limited",
-      "title": "園藝季節工",
-      "region": "按公布的居住地",
-      "badge": "新申請／回流分開",
-      "url": "https://www.pro-force.co.uk/support/visa-information",
-      "intro": "透過所列國家官方移民服務渠道；未列居住地目前不招募。",
-      "subject": "horticulture",
-      "fund": "operator",
-      "status": "check",
-      "duration": "最長 6 個月",
-      "background": "18 歲以上；須符合招聘地區及甄選",
-      "language": "簽證無統一英語考試；工作溝通另核",
-      "deadline": "按營運商公告；非全英統一報名截止",
-      "details": [
-        [
-          "官方招募安排",
-          "烏茲別克及吉爾吉斯有政府服務聯絡入口；烏克蘭、北馬其頓及哈薩克目前僅邀回流工人，塔吉克 2026 年無後續招募計畫。官網明示不收求職或簽證申請支援費。"
-        ],
-        [
-          "申請前確認",
-          "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
-        ]
-      ],
-      "sources": [
-        [
-          "營運商官方說明",
-          "https://www.pro-force.co.uk/support/visa-information"
-        ]
+     ]
+    ],
+    "hl": "不住在所列國家就申請不了。"
+   },
+   "chips": [
+    "最長 6 個月",
+    "需核資格"
+   ]
+  },
+  {
+   "id": "fruitful",
+   "code": "Fruitful Jobs",
+   "title": "園藝季節工",
+   "region": "按認可招聘方",
+   "badge": "2027 批次待核",
+   "url": "https://www.fruitfuljobs.com/how-to-apply",
+   "intro": "官網目前仍列 2026 配額與招聘安排；2027 個人名額另行確認。",
+   "subject": "horticulture",
+   "fund": "operator",
+   "status": "check",
+   "duration": "最長 6 個月",
+   "background": "18 歲以上；須符合招聘地區及甄選",
+   "language": "簽證無統一英語考試；工作溝通另核",
+   "deadline": "按營運商公告；非全英統一報名截止",
+   "details": [
+    [
+     "官方招募安排",
+     "官方申請頁列 AGRI-HR 招聘入口，明確表示不能在所有國家招募。目前不招巴基斯坦、印度、烏茲別克、塔吉克、尼泊爾、孟加拉新候選人，也不在非洲招募。勿把全英配額當作此公司可用名額。"
+    ],
+    [
+     "申請前確認",
+     "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
+    ]
+   ],
+   "sources": [
+    [
+     "營運商官方說明",
+     "https://www.fruitfuljobs.com/how-to-apply"
+    ]
+   ],
+   "rich": {
+    "v": "tbd",
+    "vt": "2027 待核",
+    "en": "Seasonal Worker · Horticulture",
+    "groups": [
+     [
+      "現況",
+      [
+       [
+        "官網",
+        "仍列 2026 配額",
+        "ap-tbd"
+       ],
+       [
+        "2027 名額",
+        "另行確認",
+        "ap-tbd"
+       ]
       ]
-    },
-    {
-      "id": "re",
-      "code": "RE Recruitment",
-      "title": "家禽季節工",
-      "region": "家禽行業",
-      "badge": "家禽；非園藝",
-      "url": "https://www.rerecruitment.com/seasonal-worker-scheme",
-      "intro": "只作家禽路線補充，不能把此入口當成果蔬或花卉農場招聘。",
-      "subject": "poultry",
-      "fund": "operator",
-      "status": "check",
-      "duration": "10/2–12/31",
-      "background": "18 歲以上；須符合招聘地區及甄選",
-      "language": "簽證無統一英語考試；工作溝通另核",
-      "deadline": "按營運商公告；非全英統一報名截止",
-      "details": [
-        [
-          "官方招募安排",
-          "官網目前介紹 2026 年家禽安排，工作集中於十月至十二月，職種包括家禽處理。其配額及工資規則與園藝不同；2027 個人申請渠道、居住地與職缺須另核。"
-        ],
-        [
-          "申請前確認",
-          "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
-        ]
-      ],
-      "sources": [
-        [
-          "營運商官方說明",
-          "https://www.rerecruitment.com/seasonal-worker-scheme"
-        ]
+     ],
+     [
+      "不招",
+      [
+       [
+        "新候選人",
+        "巴基斯坦、印度、烏茲別克、塔吉克、尼泊爾、孟加拉",
+        "ap-no"
+       ],
+       [
+        "非洲",
+        "不招募",
+        "ap-no"
+       ]
       ]
-    }
-  ],
-  "guide": [
-    {
-      "id": "cost",
-      "tab": "fund",
-      "title": "工資與成本",
-      "desc": "<p>21 歲及以上一般最低時薪：2026 年 4 月起 £12.71；已公布 2027 年 4 月起 £13.21。現行園藝擔保指引另外要求每週至少 32 小時有薪工作、每小時至少 £12.71，並非只看年齡套用較低最低工資；2027 合約須符合屆時適用規則。</p><p>以 32 小時作算例，£12.71 × 32＝£406.72／週；£13.21 × 32＝£422.72／週，均為稅前，並非到手收入或儲蓄承諾。先確認工時、發薪日、住宿與交通扣款，再計算個人預算。</p><table><thead><tr><th>項目</th><th>金額／安排</th></tr></thead><tbody><tr><td>簽證申請費</td><td>目前 £340，遞交時重核</td></tr><tr><td>資金證明</td><td>通常 £1,270；連續持有 28 天，第 28 天須在申請前 31 天內。CoS 確認擔保生活費時可豁免此證明</td></tr><tr><td>招聘與 CoS</td><td>不得購買名額；CoS 無須付費</td></tr><tr><td>其他費用</td><td>往返機票、住宿、膳食、交通及按需辦理的文件費，依實際報價</td></tr></tbody></table><p>資金證明不是交給政府的費用。六個月淨結餘＝實際稅後收入－住宿、膳食、交通、機票、簽證及其他支出；「一萬多人民幣啟動」不是統一標準。</p><p><a href=\"https://www.gov.uk/national-minimum-wage-rates\">官方最低工資</a> · <a href=\"https://www.gov.uk/seasonal-worker-visa/eligibility\">資金要求</a> · <a href=\"https://assets.publishing.service.gov.uk/media/6ac38660241ecad55a97937d/Sponsor-a-Seasonal-Worker-10-26-v1.0.pdf\">擔保工資及工時（第 21 頁）</a></p>"
-    },
-    {
-      "id": "apply",
-      "tab": "apply",
-      "title": "申請流程",
-      "desc": "<ol><li>確認年滿 18 歲、能適應體力勞動，向獲批營運商查所在地的招募渠道。簽證無大學學位或先留學要求；招聘方仍會甄選。</li><li>核實農場地址、工作期間、時薪、有薪工時、住宿扣款及退費安排；只使用營運商官網列出的招聘方。</li><li>獲錄用後由營運商簽發 CoS 參考號碼；CoS 不是保證獲簽。</li><li>備妥護照、資金及所需文件，最早在 CoS 工作開始日前三個月線上申請。</li><li>完成身份核驗及遞交；通常三週有結果，按實際審理及獲批日期安排行程。</li></ol><p><a href=\"https://www.gov.uk/seasonal-worker-visa/apply\">GOV.UK 簽證申請入口</a></p>"
-    },
-    {
-      "id": "work",
-      "tab": "work",
-      "title": "2027 配額與限制",
-      "desc": "<p>英國官方 2026 年 10 月版擔保指引列：2027 年園藝 41,000 名額，家禽另有 1,900。這是行業總配額，不是剩餘職缺、單一公司的名額或中國護照專屬配額。</p><p>園藝可從事符合範圍的種植、採收及相關工作，最長六個月；現行擔保規則為任何十個月內最多六個月，並有再次入境前的間隔要求。家禽工作期為同年 10 月 2 日至 12 月 31 日，簽證申請最遲 11 月 15 日。</p><p>不能攜配偶或孩子作家屬，不能做永久職位或未列於 CoS 的第二份工作，也不能領公共福利。此短期工作路線不直接通往永居；不是留學課程或保證長期身份的安排。</p><p><a href=\"https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-sponsor-a-seasonal-worker\">配額與擔保指引</a> · <a href=\"https://www.gov.uk/seasonal-worker-visa\">簽證限制</a></p>"
-    },
-    {
-      "id": "service",
-      "tab": "service",
-      "title": "免費資料與防詐",
-      "desc": "<p>OTC 免費整理公開資訊及提供查詢指引，不簽發 CoS、不出售工作名額，也不保證錄用或獲簽。申請人依營運商指引直接申請；目前未確認 OTC 為任何營運商的認可招聘代理。</p><p>不要向陌生中介付款購買擔保、招聘或履歷翻譯套餐。政府指引提醒核實官網列出的招聘方及聯絡方式，勿相信 WhatsApp、Telegram 或私人帳戶發來的工作邀請。</p><p><a href=\"https://www.gov.uk/guidance/seasonal-work-on-farms-guidance-for-workers\">官方工人權益與防詐指引</a> · <a href=\"/zh/work-travel-alliance/uk/#seasonal-workers\">英國打工度假與季節工</a></p>"
-    }
-  ]
+     ]
+    ],
+    "hl": "別把全英配額當成這家可用的名額。"
+   },
+   "chips": [
+    "最長 6 個月",
+    "需核資格"
+   ]
+  },
+  {
+   "id": "hops",
+   "code": "HOPS Labour Solutions",
+   "title": "園藝季節工",
+   "region": "按當期國家批次",
+   "badge": "部分 2027 批次",
+   "url": "https://www.hopslaboursolutions.com/recruitment-instructions",
+   "intro": "各國申請方式不同；肯尼亞有合作農業院校限制，吉爾吉斯已進入篩選。",
+   "subject": "horticulture",
+   "fund": "operator",
+   "status": "check",
+   "duration": "最長 6 個月",
+   "background": "18 歲以上；須符合招聘地區及甄選",
+   "language": "簽證無統一英語考試；工作溝通另核",
+   "deadline": "按營運商公告；非全英統一報名截止",
+   "details": [
+    [
+     "官方招募安排",
+     "肯尼亞申請人須完成指定合作院校課程，由院校提供登記及面試安排。吉爾吉斯 2027 登記後正在審核，下一輪指引會寄給入選者。這不是向所有護照開放的統一報名表。"
+    ],
+    [
+     "申請前確認",
+     "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
+    ]
+   ],
+   "sources": [
+    [
+     "營運商官方說明",
+     "https://www.hopslaboursolutions.com/recruitment-instructions"
+    ]
+   ],
+   "rich": {
+    "v": "tbd",
+    "vt": "部分 2027 批次",
+    "en": "Seasonal Worker · Horticulture",
+    "groups": [
+     [
+      "各國不同",
+      [
+       [
+        "肯尼亞",
+        "須完成指定合作院校課程",
+        "ap-score"
+       ],
+       [
+        "吉爾吉斯",
+        "2027 登記後審核中",
+        "ap-tbd"
+       ],
+       [
+        "統一報名表",
+        "沒有",
+        "ap-no"
+       ]
+      ]
+     ],
+     [
+      "申請條件",
+      [
+       [
+        "年齡",
+        "18 歲以上",
+        "ap-fee"
+       ],
+       [
+        "英語",
+        "簽證無統一考試",
+        "ap-yes"
+       ],
+       [
+        "報名",
+        "按營運商公告，無統一截止",
+        "ap-tbd"
+       ]
+      ]
+     ]
+    ],
+    "hl": "每個國家方式不同，按國家看。"
+   },
+   "chips": [
+    "最長 6 個月",
+    "需核資格"
+   ]
+  },
+  {
+   "id": "proforce",
+   "code": "Pro-Force Limited",
+   "title": "園藝季節工",
+   "region": "按公布的居住地",
+   "badge": "新申請／回流分開",
+   "url": "https://www.pro-force.co.uk/support/visa-information",
+   "intro": "透過所列國家官方移民服務渠道；未列居住地目前不招募。",
+   "subject": "horticulture",
+   "fund": "operator",
+   "status": "check",
+   "duration": "最長 6 個月",
+   "background": "18 歲以上；須符合招聘地區及甄選",
+   "language": "簽證無統一英語考試；工作溝通另核",
+   "deadline": "按營運商公告；非全英統一報名截止",
+   "details": [
+    [
+     "官方招募安排",
+     "烏茲別克及吉爾吉斯有政府服務聯絡入口；烏克蘭、北馬其頓及哈薩克目前僅邀回流工人，塔吉克 2026 年無後續招募計畫。官網明示不收求職或簽證申請支援費。"
+    ],
+    [
+     "申請前確認",
+     "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
+    ]
+   ],
+   "sources": [
+    [
+     "營運商官方說明",
+     "https://www.pro-force.co.uk/support/visa-information"
+    ]
+   ],
+   "rich": {
+    "v": "ok",
+    "vt": "不收中介費",
+    "en": "Seasonal Worker · Horticulture",
+    "groups": [
+     [
+      "招募",
+      [
+       [
+        "烏茲別克、吉爾吉斯",
+        "政府服務聯絡入口",
+        "ap-yes"
+       ],
+       [
+        "烏克蘭、北馬其頓、哈薩克",
+        "只邀回流工人",
+        "ap-no"
+       ],
+       [
+        "塔吉克",
+        "2026 無後續招募",
+        "ap-no"
+       ]
+      ]
+     ],
+     [
+      "收費",
+      [
+       [
+        "求職或簽證支援費",
+        "官網明示不收",
+        "ap-yes"
+       ]
+      ]
+     ]
+    ],
+    "hl": "正規營運商不收求職費。"
+   },
+   "chips": [
+    "最長 6 個月",
+    "需核資格"
+   ]
+  },
+  {
+   "id": "re",
+   "code": "RE Recruitment",
+   "title": "家禽季節工",
+   "region": "家禽行業",
+   "badge": "家禽；非園藝",
+   "url": "https://www.rerecruitment.com/seasonal-worker-scheme",
+   "intro": "只作家禽路線補充，不能把此入口當成果蔬或花卉農場招聘。",
+   "subject": "poultry",
+   "fund": "operator",
+   "status": "check",
+   "duration": "10/2–12/31",
+   "background": "18 歲以上；須符合招聘地區及甄選",
+   "language": "簽證無統一英語考試；工作溝通另核",
+   "deadline": "按營運商公告；非全英統一報名截止",
+   "details": [
+    [
+     "官方招募安排",
+     "官網目前介紹 2026 年家禽安排，工作集中於十月至十二月，職種包括家禽處理。其配額及工資規則與園藝不同；2027 個人申請渠道、居住地與職缺須另核。"
+    ],
+    [
+     "申請前確認",
+     "從本頁官方入口核對當期招募國家、居住地、職缺及合約。未核實中國大陸、香港或台灣居民可用的 2027 個人申請入口；這不等於英國簽證一概排除上述護照。"
+    ]
+   ],
+   "sources": [
+    [
+     "營運商官方說明",
+     "https://www.rerecruitment.com/seasonal-worker-scheme"
+    ]
+   ],
+   "rich": {
+    "v": "no",
+    "vt": "家禽；非園藝",
+    "en": "Seasonal Worker · Poultry",
+    "groups": [
+     [
+      "工作",
+      [
+       [
+        "行業",
+        "家禽，非果蔬花卉",
+        "ap-no"
+       ],
+       [
+        "時間",
+        "10 月 2 日至 12 月 31 日",
+        "ap-fee"
+       ],
+       [
+        "配額及工資",
+        "與園藝不同",
+        "ap-tbd"
+       ]
+      ]
+     ],
+     [
+      "申請條件",
+      [
+       [
+        "年齡",
+        "18 歲以上",
+        "ap-fee"
+       ],
+       [
+        "英語",
+        "簽證無統一考試",
+        "ap-yes"
+       ],
+       [
+        "報名",
+        "按營運商公告，無統一截止",
+        "ap-tbd"
+       ]
+      ]
+     ]
+    ],
+    "hl": "只作家禽路線參考。"
+   },
+   "chips": [
+    "10/2–12/31",
+    "需核資格"
+   ]
+  }
+ ],
+ "guide": [
+  {
+   "id": "cost",
+   "tab": "fund",
+   "title": "工資與成本",
+   "desc": "<p>21 歲及以上一般最低時薪：2026 年 4 月起 £12.71；已公布 2027 年 4 月起 £13.21。現行園藝擔保指引另外要求每週至少 32 小時有薪工作、每小時至少 £12.71，並非只看年齡套用較低最低工資；2027 合約須符合屆時適用規則。</p><p>以 32 小時作算例，£12.71 × 32＝£406.72／週；£13.21 × 32＝£422.72／週，均為稅前，並非到手收入或儲蓄承諾。先確認工時、發薪日、住宿與交通扣款，再計算個人預算。</p><table><thead><tr><th>項目</th><th>金額／安排</th></tr></thead><tbody><tr><td>簽證申請費</td><td>目前 £340，遞交時重核</td></tr><tr><td>資金證明</td><td>通常 £1,270；連續持有 28 天，第 28 天須在申請前 31 天內。CoS 確認擔保生活費時可豁免此證明</td></tr><tr><td>招聘與 CoS</td><td>不得購買名額；CoS 無須付費</td></tr><tr><td>其他費用</td><td>往返機票、住宿、膳食、交通及按需辦理的文件費，依實際報價</td></tr></tbody></table><p>資金證明不是交給政府的費用。六個月淨結餘＝實際稅後收入－住宿、膳食、交通、機票、簽證及其他支出；「一萬多人民幣啟動」不是統一標準。</p><p><a href=\"https://www.gov.uk/national-minimum-wage-rates\">官方最低工資</a> · <a href=\"https://www.gov.uk/seasonal-worker-visa/eligibility\">資金要求</a> · <a href=\"https://assets.publishing.service.gov.uk/media/6ac38660241ecad55a97937d/Sponsor-a-Seasonal-Worker-10-26-v1.0.pdf\">擔保工資及工時（第 21 頁）</a></p>"
+  },
+  {
+   "id": "apply",
+   "tab": "apply",
+   "title": "申請流程",
+   "desc": "<ol><li>確認年滿 18 歲、能適應體力勞動，向獲批營運商查所在地的招募渠道。簽證無大學學位或先留學要求；招聘方仍會甄選。</li><li>核實農場地址、工作期間、時薪、有薪工時、住宿扣款及退費安排；只使用營運商官網列出的招聘方。</li><li>獲錄用後由營運商簽發 CoS 參考號碼；CoS 不是保證獲簽。</li><li>備妥護照、資金及所需文件，最早在 CoS 工作開始日前三個月線上申請。</li><li>完成身份核驗及遞交；通常三週有結果，按實際審理及獲批日期安排行程。</li></ol><p><a href=\"https://www.gov.uk/seasonal-worker-visa/apply\">GOV.UK 簽證申請入口</a></p>"
+  },
+  {
+   "id": "work",
+   "tab": "work",
+   "title": "2027 配額與限制",
+   "desc": "<p>英國官方 2026 年 10 月版擔保指引列：2027 年園藝 41,000 名額，家禽另有 1,900。這是行業總配額，不是剩餘職缺、單一公司的名額或中國護照專屬配額。</p><p>園藝可從事符合範圍的種植、採收及相關工作，最長六個月；現行擔保規則為任何十個月內最多六個月，並有再次入境前的間隔要求。家禽工作期為同年 10 月 2 日至 12 月 31 日，簽證申請最遲 11 月 15 日。</p><p>不能攜配偶或孩子作家屬，不能做永久職位或未列於 CoS 的第二份工作，也不能領公共福利。此短期工作路線不直接通往永居；不是留學課程或保證長期身份的安排。</p><p><a href=\"https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-sponsor-a-seasonal-worker\">配額與擔保指引</a> · <a href=\"https://www.gov.uk/seasonal-worker-visa\">簽證限制</a></p>"
+  },
+  {
+   "id": "service",
+   "tab": "service",
+   "title": "免費資料與防詐",
+   "desc": "<p>OTC 免費整理公開資訊及提供查詢指引，不簽發 CoS、不出售工作名額，也不保證錄用或獲簽。申請人依營運商指引直接申請；目前未確認 OTC 為任何營運商的認可招聘代理。</p><p>不要向陌生中介付款購買擔保、招聘或履歷翻譯套餐。政府指引提醒核實官網列出的招聘方及聯絡方式，勿相信 WhatsApp、Telegram 或私人帳戶發來的工作邀請。</p><p><a href=\"https://www.gov.uk/guidance/seasonal-work-on-farms-guidance-for-workers\">官方工人權益與防詐指引</a> · <a href=\"/zh/work-travel-alliance/uk/#seasonal-workers\">英國打工度假與季節工</a></p>"
+  }
+ ]
 }

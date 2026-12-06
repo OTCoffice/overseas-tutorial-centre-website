@@ -2,7 +2,8 @@ const {pageShell}=require('../site');
 const a=require('./uk-seasonal-worker.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
+const card=p=>require('./rule-card.cjs').programmeRich(card0(p),p);
+const card0=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge ${p.fund==='emjm'?'funded':''}">${esc(p.badge)}</span></div>
 <h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
 <div class="cd-chips"><span>${esc(p.duration)}</span><span>需核資格</span></div>
