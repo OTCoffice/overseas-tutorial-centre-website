@@ -13,7 +13,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 </article>`;
 const groups=[['plan','適合誰'],['apply','申請材料'],['service','評估服務']];
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
-module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'at-rwr-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
+module.exports=()=>{const R=require('./rule-card.cjs');return R.richify(pageShell({title:a.titleZh,current:'services',bodyClass:'at-rwr-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 奧地利工作</p><h1>${a.name}<span>Rot-Weiß-Rot – Karte · 打分 · 薪資 · 家屬 · 永居</span></h1></div><a class="em-catalogue" href="https://www.migration.gv.at/en/" target="_blank" rel="noopener">官方計分器 ↗</a></header>
 <p class="em-intro">奧地利給非歐盟技術人才的打分制工作居留。按類別查分數、2026 年薪資門檻、申請流程，以及家屬團聚和 5 年永居的德語要求。</p>
@@ -47,4 +47,5 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-<script src="/assets/cd-detail.js?v=20261130b" defer></script>`});
+<script src="/assets/cd-detail.js?v=20261130b" defer></script>`}),{verdict:VERDICT}).replace('</head>',R.css+'</head>')};
+const VERDICT={keyworker:'ok',graduates:'ok',regular:'ok',selfemployed:'ok',startup:'ok',bluecard:'ok','german-entry':'ok',qualification:'no','employer-file':'ok',insurance:'ok'};
