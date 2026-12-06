@@ -45,14 +45,10 @@
    "崗位類型",
    "醫護助理",
    "HCA",
-   "<p>Health Care Assistant，多在護老院、醫院及殘障照護機構工作：協助起居、餵食、清潔、移位及日常觀察。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">崗位 <i>Job type</i></span><span class=\"ap-v ok\">適用</span></p><p class=\"ap-en\">Health Care Assistant</p><div class=\"ap-tags\"><span>護老院</span><span>醫院</span><span>SOC 6145</span></div><div class=\"ap-g\"><b>工作內容</b><dl><dt>地點</dt><dd>護老院、醫院、殘障照護機構</dd><dt>職責</dt><dd>協助起居、餵食、清潔、移位、日常觀察</dd></dl></div><div class=\"ap-g\"><b>許可</b><dl><dt>年薪門檻</dt><dd class=ap-fee>€32,691（較低門檻類別）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>最常見的護工崗位，名額最多。</p>",
    {
     "id": "topic-0",
-    "chips": [
-     "護老院",
-     "醫院",
-     "SOC 6145"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
@@ -64,13 +60,9 @@
    "崗位類型",
    "居家照護",
    "Home Carer",
-   "<p>到長者或需要照顧人士家中提供日常照護，常需按排班往返多個家庭；部分崗位要求駕照。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">崗位 <i>Job type</i></span><span class=\"ap-v ok\">適用</span></p><p class=\"ap-en\">Home Carer</p><div class=\"ap-tags\"><span>上門服務</span><span>排班</span><span>駕照加分</span></div><div class=\"ap-g\"><b>工作內容</b><dl><dt>地點</dt><dd>長者或受照顧人士家中</dd><dt>特點</dt><dd>按排班往返多個家庭</dd><dt>駕照</dt><dd class=ap-tbd>部分崗位要求</dd></dl></div><div class=\"ap-g\"><b>許可</b><dl><dt>年薪門檻</dt><dd class=ap-fee>與醫護助理同屬較低門檻</dd><dt>配額</dt><dd class=ap-tbd>過往曾設，以最新通告為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有駕照會好找很多。</p>",
    {
-    "chips": [
-     "上門服務",
-     "排班",
-     "駕照加分"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
@@ -82,13 +74,9 @@
    "崗位類型",
    "註冊護士",
    "另一路線",
-   "<p>已有護士執照、想在愛爾蘭當註冊護士，要先做 NMBI 註冊，一般走關鍵技能工作許可，條件與護工不同。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">另一路線 <i>Different route</i></span><span class=\"ap-v no\">不走這頁</span></p><p class=\"ap-en\">Registered Nurse</p><div class=\"ap-tags\"><span>NMBI</span><span>關鍵技能</span><span>另頁說明</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>註冊</dt><dd class=ap-score>先做 NMBI 護士註冊</dd><dt>許可</dt><dd>一般走關鍵技能工作許可</dd><dt>門檻</dt><dd class=ap-no>與護工不同</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有護士執照的，看愛爾蘭護理頁。</p>",
    {
-    "chips": [
-     "NMBI",
-     "關鍵技能",
-     "另頁說明"
-    ],
+    "chips": [],
     "note": "見愛爾蘭護理頁",
     "noteLabel": "參考"
    }
@@ -97,27 +85,19 @@
    "崗位類型",
    "雇主類型",
    "愛爾蘭",
-   "<p>常見雇主：私營護老院集團、居家照護公司、殘障服務機構及部分醫院。須是在愛爾蘭註冊、能辦工作許可的雇主。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">雇主 <i>Employer type</i></span><span class=\"ap-v tbd\">須註冊</span></p><p class=\"ap-en\">Who hires</p><div class=\"ap-tags\"><span>護老院集團</span><span>照護公司</span><span>註冊雇主</span></div><div class=\"ap-g\"><b>常見雇主</b><dl><dt>私營</dt><dd>護老院集團、居家照護公司</dd><dt>其他</dt><dd>殘障服務機構、部分醫院</dd></dl></div><div class=\"ap-g\"><b>條件</b><dl><dt>雇主</dt><dd class=ap-score>須在愛爾蘭註冊、能辦工作許可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先查雇主是不是正規註冊公司。</p>",
    {
-    "chips": [
-     "護老院集團",
-     "照護公司",
-     "註冊雇主"
-    ]
+    "chips": []
    }
   ],
   [
    "薪資門檻",
    "年薪門檻",
    "2026",
-   "<p>2026 年 3 月 1 日起，醫護助理、居家照護的工作許可最低年薪由 €30,000 調升至 <strong>€32,691</strong>。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>Minimum salary</i></span><span class=\"ap-v tbd\">€32,691</span></p><p class=\"ap-en\">2026 minimum salary</p><div class=\"ap-tags\"><span>€32,691</span><span>3月起生效</span><span>稅前</span></div><div class=\"ap-g\"><b>歷年</b><dl><dt>2024</dt><dd>€27,000</dd><dt>2025</dt><dd>€30,000</dd><dt>2026 年 3 月起</dt><dd class=ap-fee>€32,691</dd></dl></div><div class=\"ap-g\"><b>套用</b><dl><dt>計算時點</dt><dd class=ap-score>按遞交申請（新申請或續簽）時</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>聘書年薪低於門檻，許可批不下來。</p>",
    {
     "id": "salary",
-    "chips": [
-     "€32,691",
-     "3月起生效",
-     "稅前"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/economic-migration-policy/minimum-annual-remuneration/minimum-annual-remuneration-mar-thresholds.html"
@@ -129,26 +109,18 @@
    "薪資門檻",
    "時薪換算",
    "估算",
-   "<p>以每週 39 小時計，€32,691 約等於每小時 €16.1（稅前，自行換算，非官方數字）。實際到手要扣稅及社保。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>Hourly estimate</i></span><span class=\"ap-v tbd\">約 €16.1</span></p><p class=\"ap-en\">Hourly equivalent</p><div class=\"ap-tags\"><span>39 小時週</span><span>稅前</span><span>非到手</span></div><div class=\"ap-g\"><b>換算</b><dl><dt>每週</dt><dd>39 小時</dd><dt>時薪</dt><dd class=ap-fee>約 €16.1（自行估算）</dd><dt>到手</dt><dd class=ap-no>要扣稅及社保</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>看聘書時先換算時薪核對。</p>",
    {
-    "chips": [
-     "39 小時週",
-     "稅前",
-     "非到手"
-    ]
+    "chips": []
    }
   ],
   [
    "薪資門檻",
    "逐年調升",
    "路線圖",
-   "<p>政府 2025 年 12 月公布路線圖：照護、肉類加工、園藝等低門檻類別會逐步提高，目標在 2030 年前與一般門檻接軌。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>Salary roadmap</i></span><span class=\"ap-v tbd\">到 2030</span></p><p class=\"ap-en\">Salary roadmap</p><div class=\"ap-tags\"><span>逐步調升</span><span>2030</span><span>續簽要達標</span></div><div class=\"ap-g\"><b>路線圖</b><dl><dt>公布</dt><dd>2025 年 12 月</dd><dt>行業</dt><dd>照護、肉類加工、園藝等</dd><dt>目標</dt><dd class=ap-fee>2030 年前與一般門檻接軌</dd></dl></div><div class=\"ap-g\"><b>影響</b><dl><dt>續簽</dt><dd class=ap-tbd>薪資須符合屆時門檻</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>現在達標，不代表續簽時也達標。</p>",
    {
-    "chips": [
-     "逐步調升",
-     "2030",
-     "續簽要達標"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html"
@@ -160,12 +132,9 @@
    "薪資門檻",
    "一般門檻",
    "對照",
-   "<p>一般工作許可（GEP）最低年薪 €36,605；關鍵技能 €40,904。護工屬特別較低門檻。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">對照 <i>Other permits</i></span><span class=\"ap-v tbd\">對照</span></p><p class=\"ap-en\">General thresholds</p><div class=\"ap-tags\"><span>GEP €36,605</span><span>CSEP €40,904</span></div><div class=\"ap-g\"><b>2026 年 3 月起</b><dl><dt>一般工作許可</dt><dd class=ap-fee>€34,000 → €36,605</dd><dt>關鍵技能</dt><dd class=ap-fee>€38,000 → €40,904</dd><dt>護工</dt><dd class=ap-yes>特別較低門檻</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>護工門檻目前比一般崗位低不少。</p>",
    {
-    "chips": [
-     "GEP €36,605",
-     "CSEP €40,904"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/news-and-events/department-news/2025/december/20251202.html"
@@ -177,14 +146,10 @@
    "申請條件",
    "雇主擔保",
    "必要",
-   "<p>工作許可要由愛爾蘭雇主提供崗位（或本人憑雇主聘書申請），沒有雇主聘書就不能遞交。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">必要條件 <i>Employer sponsorship</i></span><span class=\"ap-v no\">沒聘書不行</span></p><p class=\"ap-en\">Job offer required</p><div class=\"ap-tags\"><span>聘書</span><span>合約</span><span>先找雇主</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>聘書</dt><dd class=ap-score>愛爾蘭雇主聘用合約</dd><dt>許可綁定</dt><dd>雇主、職位、工作地點</dd><dt>沒有聘書</dt><dd class=ap-no>不能遞交</dd></dl></div><div class=\"ap-g\"><b>誰申請</b><dl><dt>申請人</dt><dd>雇主或本人均可遞交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>第一步永遠是先找到雇主。</p>",
    {
     "id": "eligibility",
-    "chips": [
-     "聘書",
-     "合約",
-     "先找雇主"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
@@ -196,13 +161,9 @@
    "申請條件",
    "招聘測試",
    "LMNT",
-   "<p>雇主須先在 JobsIreland／EURES 連續刊登招聘廣告 28 天，期間不得修改，證明本地及歐洲招不到人。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">雇主義務 <i>Labour Market Needs Test</i></span><span class=\"ap-v tbd\">雇主辦</span></p><p class=\"ap-en\">Labour Market Needs Test</p><div class=\"ap-tags\"><span>28 天</span><span>不得修改</span><span>雇主辦</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>JobsIreland／EURES</dt><dd class=ap-fee>連續刊登 28 天</dd><dt>全國性報紙</dt><dd>HCA 另刊 3 天</dd><dt>證明</dt><dd>本地及歐洲招不到人</dd></dl></div><div class=\"ap-g\"><b>常見退件</b><dl><dt>廣告</dt><dd class=ap-no>中途修改或延長</dd><dt>薪資</dt><dd class=ap-no>與申請不一致</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>雇主沒做好招聘測試，許可直接被退。</p>",
    {
-    "chips": [
-     "28 天",
-     "不得修改",
-     "雇主辦"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/What-We-Do/Workplace-and-Skills/Employment-Permits/Employment-Permit-Eligibility/Labour-Market-Needs-Test/"
@@ -214,13 +175,9 @@
    "申請條件",
    "五五規則",
    "50:50",
-   "<p>申請時雇主員工須至少一半是愛爾蘭／歐盟（EEA）國民。2026 年 5 月政府建議放寬照護行業，須修法後生效。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">雇主條件 <i>50:50 rule</i></span><span class=\"ap-v tbd\">擬放寬</span></p><p class=\"ap-en\">50:50 rule</p><div class=\"ap-tags\"><span>雇主條件</span><span>擬放寬</span><span>待修法</span></div><div class=\"ap-g\"><b>現行</b><dl><dt>要求</dt><dd class=ap-score>雇主員工至少一半為愛爾蘭／歐盟國民</dd></dl></div><div class=\"ap-g\"><b>擬議</b><dl><dt>行業</dt><dd class=ap-tbd>護老院、殘障照護、居家照護</dd><dt>生效</dt><dd class=ap-tbd>須修訂《2024 年工作許可法》</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>小型照護公司可能卡在這條，先問清楚雇主。</p>",
    {
-    "chips": [
-     "雇主條件",
-     "擬放寬",
-     "待修法"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/news-and-events/department-news/2026/may/20260528.html"
@@ -232,13 +189,9 @@
    "申請條件",
    "QQI 五級",
    "續簽",
-   "<p>醫護助理在愛爾蘭工作滿 2 年後續簽，須取得相關 QQI Level 5 證書，或可比的醫護資格。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">續簽條件 <i>Renewal requirement</i></span><span class=\"ap-v tbd\">2 年內考</span></p><p class=\"ap-en\">QQI Level 5</p><div class=\"ap-tags\"><span>2 年內考</span><span>QQI 5</span><span>續簽要求</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>時間</dt><dd class=ap-fee>在愛爾蘭工作滿 2 年後續簽</dd><dt>資格</dt><dd class=ap-score>相關 QQI 五級證書</dd><dt>等同</dt><dd>可比的醫護資格亦可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>入境後就要開始計劃考證，別等到續簽。</p>",
    {
-    "chips": [
-     "2 年內考",
-     "QQI 5",
-     "續簽要求"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/publications/publication-files/health-care-assistant-employment-permit-checklist.pdf"
@@ -250,25 +203,18 @@
    "申請條件",
    "英語水平",
    "面試",
-   "<p>工作需要每天和長者、護士溝通。是否設英語考試以雇主要求為準，大部分雇主會面試英語。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">語言 <i>English level</i></span><span class=\"ap-v tbd\">看雇主</span></p><p class=\"ap-en\">English at interview</p><div class=\"ap-tags\"><span>雇主面試</span><span>溝通</span><span>以雇主為準</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>官方考試</dt><dd class=ap-tbd>未統一規定</dd><dt>雇主</dt><dd>大部分會面試英語</dd><dt>工作</dt><dd>每天和長者、護士溝通</dd></dl></div><div class=\"ap-g\"><b>準備</b><dl><dt>重點</dt><dd class=ap-score>照護場景口語</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>英語面試過不了，其他條件再好也沒用。</p>",
    {
-    "chips": [
-     "雇主面試",
-     "溝通",
-     "以雇主為準"
-    ]
+    "chips": []
    }
   ],
   [
    "申請條件",
    "中國護照",
    "可申請",
-   "<p>中國大陸護照可申請一般工作許可，獲批後再辦長期 D 類就業簽證入境。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國籍 <i>Nationality</i></span><span class=\"ap-v ok\">可申請</span></p><p class=\"ap-en\">Mainland China passport</p><div class=\"ap-tags\"><span>大陸護照</span><span>D 類簽證</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>工作許可</dt><dd class=ap-yes>大陸護照可申請</dd><dt>入境</dt><dd>再辦長期 D 類簽證</dd><dt>抵達後</dt><dd>辦居留登記（IRP）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>國籍不是障礙，雇主才是。</p>",
    {
-    "chips": [
-     "大陸護照",
-     "D 類簽證"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-ireland_en"
@@ -280,14 +226,10 @@
    "辦理流程",
    "找到雇主",
    "第一步",
-   "<p>投遞愛爾蘭照護崗位，通過面試，拿到寫明薪資、工時及地點的聘書。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">流程 1 <i>Step 1</i></span><span class=\"ap-v tbd\">第一步</span></p><p class=\"ap-en\">Find an employer</p><div class=\"ap-tags\"><span>投遞</span><span>面試</span><span>聘書</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>投遞</dt><dd>愛爾蘭照護崗位</dd><dt>面試</dt><dd>英語面試</dd><dt>聘書</dt><dd class=ap-score>寫明薪資、工時、地點</dd></dl></div><div class=\"ap-g\"><b>平台</b><dl><dt>JobsIreland</dt><dd>政府招聘平台</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>聘書寫得清楚，後面才順。</p>",
    {
     "id": "steps",
-    "chips": [
-     "投遞",
-     "面試",
-     "聘書"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://jobsireland.ie/"
@@ -299,13 +241,9 @@
    "辦理流程",
    "遞交許可",
    "DETE",
-   "<p>雇主或本人在 EPOS 系統遞交工作許可申請，附合約、LMNT 證明、護照及資歷文件。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">流程 2 <i>Step 2</i></span><span class=\"ap-v tbd\">DETE</span></p><p class=\"ap-en\">Apply for the permit</p><div class=\"ap-tags\"><span>EPOS</span><span>線上遞交</span><span>付申請費</span></div><div class=\"ap-g\"><b>遞交</b><dl><dt>系統</dt><dd>EPOS 線上系統</dd><dt>遞交人</dt><dd>雇主或本人</dd><dt>附件</dt><dd>合約、招聘測試證明、護照、資歷文件</dd></dl></div><div class=\"ap-g\"><b>結果</b><dl><dt>首次許可</dt><dd class=ap-fee>最長 2 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料齊全再交，退件要重排隊。</p>",
    {
-    "chips": [
-     "EPOS",
-     "線上遞交",
-     "付申請費"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"
@@ -317,13 +255,9 @@
    "辦理流程",
    "就業簽證",
    "D 類",
-   "<p>工作許可批出後，在國內網上申請長期 D 類就業簽證，按要求遞交材料及生物資料。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">流程 3 <i>Step 3</i></span><span class=\"ap-v tbd\">D 類</span></p><p class=\"ap-en\">Employment visa</p><div class=\"ap-tags\"><span>網上申請</span><span>長期簽證</span><span>照使館要求</span></div><div class=\"ap-g\"><b>辦理</b><dl><dt>時點</dt><dd>工作許可批出後</dd><dt>地點</dt><dd>在國內網上申請</dd><dt>類別</dt><dd class=ap-score>長期 D 類就業簽證</dd></dl></div><div class=\"ap-g\"><b>費用時間</b><dl><dt>費用時間</dt><dd>以使館公佈為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>許可批了還要簽證，別急著辭職。</p>",
    {
-    "chips": [
-     "網上申請",
-     "長期簽證",
-     "照使館要求"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.irishimmigration.ie/coming-to-work-in-ireland/"
@@ -335,13 +269,9 @@
    "辦理流程",
    "居留登記",
    "IRP",
-   "<p>入境後到移民局辦理居留登記，取得 IRP 卡（Stamp 1）。首次登記一般有效 12 個月。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">流程 4 <i>Step 4</i></span><span class=\"ap-v tbd\">IRP</span></p><p class=\"ap-en\">Register residence</p><div class=\"ap-tags\"><span>Stamp 1</span><span>€300</span><span>每年續</span></div><div class=\"ap-g\"><b>登記</b><dl><dt>時點</dt><dd>入境後</dd><dt>證件</dt><dd class=ap-score>IRP 卡（Stamp 1）</dd><dt>費用</dt><dd class=ap-fee>每人每次 €300</dd></dl></div><div class=\"ap-g\"><b>有效期</b><dl><dt>首次</dt><dd>一般 12 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>到埠後盡快預約登記。</p>",
    {
-    "chips": [
-     "Stamp 1",
-     "€300",
-     "每年續"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.irishimmigration.ie/ar/required-documents/"
@@ -353,12 +283,9 @@
    "辦理流程",
    "轉換雇主",
    "9 個月",
-   "<p>按《2024 年工作許可法》，一般為首位雇主工作滿 9 個月後才可轉雇主，須申請新許可。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作中 <i>Changing employer</i></span><span class=\"ap-v tbd\">滿 9 月</span></p><p class=\"ap-en\">Changing employer</p><div class=\"ap-tags\"><span>滿 9 個月</span><span>新許可</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>法例</dt><dd>《2024 年工作許可法》</dd><dt>時間</dt><dd class=ap-fee>首位雇主滿 9 個月（原 12 個月）</dd><dt>做法</dt><dd>新雇主申請新許可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>頭 9 個月不能跳槽。</p>",
    {
-    "chips": [
-     "滿 9 個月",
-     "新許可"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.oecd.org/en/publications/international-migration-outlook-2024_50b0353e-en/full-report/component-28.html"
@@ -370,12 +297,9 @@
    "辦理流程",
    "被裁員時",
    "6 個月",
-   "<p>如遭裁員，須在 28 天內通知部門，之後有最多 6 個月找新雇主、申請新許可。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作中 <i>Redundancy</i></span><span class=\"ap-v tbd\">6 個月</span></p><p class=\"ap-en\">If made redundant</p><div class=\"ap-tags\"><span>28 天通知</span><span>6 個月</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>通知</dt><dd class=ap-fee>28 天內提交裁員通知</dd><dt>找新工</dt><dd class=ap-fee>最多 6 個月</dd><dt>招聘測試</dt><dd class=ap-yes>此時不用做</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>被裁不等於要走，記得 28 天內通知。</p>",
    {
-    "chips": [
-     "28 天通知",
-     "6 個月"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/employed-worker-ireland_en"
@@ -387,14 +311,10 @@
    "費用預算",
    "許可費用",
    "DETE",
-   "<p>一般工作許可申請費：最長 24 個月 €1,000；6 個月或以下 €500。續簽最長 36 個月 €1,500。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Permit fee</i></span><span class=\"ap-v tbd\">€1,000</span></p><p class=\"ap-en\">Employment permit fee</p><div class=\"ap-tags\"><span>€1,000</span><span>續簽 €1,500</span><span>雇主常付</span></div><div class=\"ap-g\"><b>首次</b><dl><dt>6 個月或以下</dt><dd>€500</dd><dt>最長 24 個月</dt><dd class=ap-fee>€1,000</dd></dl></div><div class=\"ap-g\"><b>續簽</b><dl><dt>6 個月或以下</dt><dd>€750</dd><dt>最長 36 個月</dt><dd class=ap-fee>€1,500</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>許可費常由雇主付，以合約為準。</p>",
    {
     "id": "fees",
-    "chips": [
-     "€1,000",
-     "續簽 €1,500",
-     "雇主常付"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.ie/en/department-of-enterprise-tourism-and-employment/policy-information/fees-for-employment-permits"
@@ -406,12 +326,9 @@
    "費用預算",
    "登記費用",
    "IRP",
-   "<p>每人每次 IRP 登記或續期 €300，入境後支付。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>IRP fee</i></span><span class=\"ap-v tbd\">€300</span></p><p class=\"ap-en\">Registration fee</p><div class=\"ap-tags\"><span>€300</span><span>每年</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>每人每次</dt><dd class=ap-fee>€300</dd><dt>付款</dt><dd>只收信用卡或借記卡</dd><dt>時點</dt><dd>入境後登記時</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每次續期都要再付。</p>",
    {
-    "chips": [
-     "€300",
-     "每年"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.irishimmigration.ie/ar/required-documents/"
@@ -423,26 +340,18 @@
    "費用預算",
    "其他開支",
    "自備",
-   "<p>簽證費、體檢、文件翻譯公證、機票、首月租金及押金、交通。都柏林租金遠高於郊區，先問雇主有無協助住宿。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Other costs</i></span><span class=\"ap-v tbd\">自備</span></p><p class=\"ap-en\">Other costs</p><div class=\"ap-tags\"><span>機票</span><span>租房押金</span><span>翻譯</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>證件</dt><dd>簽證費、體檢、翻譯公證</dd><dt>出發</dt><dd>機票、交通</dd><dt>住宿</dt><dd class=ap-fee>首月租金及押金</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>都柏林</dt><dd class=ap-no>租金遠高於郊區</dd><dt>先問</dt><dd>雇主有沒有協助住宿</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>住宿是最大一筆，先問雇主。</p>",
    {
-    "chips": [
-     "機票",
-     "租房押金",
-     "翻譯"
-    ]
+    "chips": []
    }
   ],
   [
    "費用預算",
    "買名額",
    "警惕",
-   "<p>工作許可不需要向任何人購買。聲稱「交錢包工簽」「保證批」的，一律先停下核實雇主身份及合約。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">防騙 <i>Scam warning</i></span><span class=\"ap-v no\">不用買</span></p><p class=\"ap-en\">No permit for sale</p><div class=\"ap-tags\"><span>不保證批</span><span>核實雇主</span><span>防詐騙</span></div><div class=\"ap-g\"><b>要知道</b><dl><dt>工作許可</dt><dd class=ap-no>不需要向任何人購買</dd><dt>保證批</dt><dd class=ap-no>沒有人能保證</dd><dt>遇到時</dt><dd>先核實雇主身份及合約</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>聽到「交錢包工簽」就先停下。</p>",
    {
-    "chips": [
-     "不保證批",
-     "核實雇主",
-     "防詐騙"
-    ],
+    "chips": [],
     "noteLabel": "提醒",
     "note": "許可由政府審批，沒有人能保證結果"
    }
@@ -451,14 +360,10 @@
    "居留入籍",
    "轉 Stamp 4",
    "57 個月",
-   "<p>憑一般工作許可在愛爾蘭工作滿 57 個月，可申請轉 Stamp 4，之後工作不再需要工作許可。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">居留 <i>Stamp 4</i></span><span class=\"ap-v ok\">57 個月</span></p><p class=\"ap-en\">Stamp 4 upgrade</p><div class=\"ap-tags\"><span>57 個月</span><span>免工簽</span><span>ISD</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>一般工作許可</dt><dd class=ap-fee>受僱起計滿 57 個月</dd><dt>對照</dt><dd>關鍵技能只需 21 個月</dd></dl></div><div class=\"ap-g\"><b>好處</b><dl><dt>工作</dt><dd class=ap-yes>不再需要工作許可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>熬過 57 個月，就不再綁雇主。</p>",
    {
     "id": "residency",
-    "chips": [
-     "57 個月",
-     "免工簽",
-     "ISD"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.irishimmigration.ie/update-to-eligibility-requirements-for-stamp-4-upgrades/"
@@ -470,12 +375,9 @@
    "居留入籍",
    "長期居留",
    "60 個月",
-   "<p>持工作許可合法居留滿 5 年（60 個月），可申請長期居留，獲批可再免許可工作 5 年。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">居留 <i>Long-term residency</i></span><span class=\"ap-v ok\">60 個月</span></p><p class=\"ap-en\">Long Term Residency</p><div class=\"ap-tags\"><span>60 個月</span><span>5 年免許可</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>居留</dt><dd class=ap-fee>以工作許可合法居留至少 60 個月</dd></dl></div><div class=\"ap-g\"><b>結果</b><dl><dt>工作</dt><dd class=ap-yes>5 年內無須另辦許可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>和 Stamp 4 二選一看個人情況。</p>",
    {
-    "chips": [
-     "60 個月",
-     "5 年免許可"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.irishimmigration.ie/long-term-residency/"
@@ -487,13 +389,9 @@
    "居留入籍",
    "申請入籍",
    "5 年",
-   "<p>過去 9 年內累計 5 年可計居留，且申請前 1 年連續居住，可申請入籍。申請費 €175，獲批後證書費 €950。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入籍 <i>Citizenship</i></span><span class=\"ap-v ok\">5 年</span></p><p class=\"ap-en\">Naturalisation</p><div class=\"ap-tags\"><span>5 年</span><span>€175＋€950</span><span>審理約 6–12 個月</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>居留</dt><dd class=ap-fee>申請前 9 年內累計 5 年可計居留</dd><dt>連續</dt><dd>申請前 1 年連續居住</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>申請</dt><dd>€175</dd><dt>證書</dt><dd class=ap-fee>獲批後 €950</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>一路做下去，5 年可以入籍。</p>",
    {
-    "chips": [
-     "5 年",
-     "€175＋€950",
-     "審理約 6–12 個月"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.irishimmigration.ie/how-to-become-a-citizen/"
@@ -505,13 +403,9 @@
    "居留入籍",
    "家屬團聚",
    "12 個月",
-   "<p>一般工作許可持有人通常要工作滿 12 個月才可申請配偶子女團聚，並須符合收入要求（2025 年 11 月新政策）。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">家屬 <i>Family reunification</i></span><span class=\"ap-v tbd\">12 個月</span></p><p class=\"ap-en\">Family reunification</p><div class=\"ap-tags\"><span>12 個月</span><span>收入門檻</span><span>新政策</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>等候期</dt><dd class=ap-fee>一般工作許可一般 12 個月</dd><dt>收入</dt><dd class=ap-tbd>擔保人須達收入要求</dd><dt>依據</dt><dd>ISD 家庭團聚政策</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>家人要分階段過去，先算好收入。</p>",
    {
-    "chips": [
-     "12 個月",
-     "收入門檻",
-     "新政策"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.irishimmigration.ie/wp-content/uploads/2026/06/Family-Reunification-Policy-12-June-2026.pdf"
@@ -523,99 +417,74 @@
    "服務內容",
    "資格初評",
    "免費",
-   "<p>看年齡、工作經驗、英語及學歷，判斷適合護工、註冊護士還是其他路線。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Eligibility check</p><div class=\"ap-tags\"><span>免費</span><span>路線判斷</span></div><div class=\"ap-g\"><b>看甚麼</b><dl><dt>背景</dt><dd>年齡、工作經驗、英語、學歷</dd><dt>路線</dt><dd class=ap-score>護工、註冊護士或其他</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先評估，再決定要不要走這條路。</p>",
    {
     "id": "service",
-    "chips": [
-     "免費",
-     "路線判斷"
-    ]
+    "chips": []
    }
   ],
   [
    "服務內容",
    "求職材料",
    "英文版",
-   "<p>整理英文簡歷、求職信及推薦信，按照護崗位寫清經驗與證書。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Job application</i></span><span class=\"ap-v tbd\">英文版</span></p><p class=\"ap-en\">English CV pack</p><div class=\"ap-tags\"><span>英文簡歷</span><span>求職信</span><span>推薦信</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>簡歷</dt><dd>英文，寫清照護經驗</dd><dt>求職信</dt><dd>對應崗位</dd><dt>推薦信</dt><dd>前雇主或主管</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料像樣，回覆率才高。</p>",
    {
-    "chips": [
-     "英文簡歷",
-     "求職信",
-     "推薦信"
-    ]
+    "chips": []
    }
   ],
   [
    "服務內容",
    "面試準備",
    "模擬",
-   "<p>按照護崗位常見問題做英語面試模擬：照顧經驗、緊急情況、溝通與排班。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Interview prep</i></span><span class=\"ap-v tbd\">模擬</span></p><p class=\"ap-en\">Interview practice</p><div class=\"ap-tags\"><span>英語面試</span><span>情境題</span></div><div class=\"ap-g\"><b>練甚麼</b><dl><dt>經驗</dt><dd>照顧經驗怎麼講</dd><dt>情境題</dt><dd class=ap-score>緊急情況、溝通、排班</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>照護面試多問情境題，要練。</p>",
    {
-    "chips": [
-     "英語面試",
-     "情境題"
-    ]
+    "chips": []
    }
   ],
   [
    "服務內容",
    "合約核對",
    "逐條",
-   "<p>拿到聘書後，核對年薪是否達門檻、工時、地點、住宿及扣款，再決定遞交。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Contract check</i></span><span class=\"ap-v tbd\">逐條</span></p><p class=\"ap-en\">Contract review</p><div class=\"ap-tags\"><span>年薪門檻</span><span>工時</span><span>扣款</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>年薪</dt><dd class=ap-score>是否達門檻</dd><dt>工時地點</dt><dd>寫清楚</dd><dt>扣款</dt><dd class=ap-no>住宿、培訓費等</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>簽字前逐條看，尤其是扣款。</p>",
    {
-    "chips": [
-     "年薪門檻",
-     "工時",
-     "扣款"
-    ]
+    "chips": []
    }
   ],
   [
    "常見問題",
    "能帶家人",
    "分階段",
-   "<p>可以，但一般工作許可要先工作滿 12 個月並達收入要求，才可申請家屬團聚。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">分階段</span></p><p class=\"ap-en\">Can I bring family?</p><div class=\"ap-tags\"><span>12 個月後</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>可以</dt><dd>但不是一開始</dd><dt>時間</dt><dd class=ap-fee>工作滿 12 個月後</dd><dt>條件</dt><dd class=ap-tbd>達收入要求</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先自己過去站穩，再接家人。</p>",
    {
     "id": "faq",
-    "chips": [
-     "12 個月後"
-    ]
+    "chips": []
    }
   ],
   [
    "常見問題",
    "沒有經驗",
    "看雇主",
-   "<p>工作許可本身沒有寫明最低年資，但雇主多數要求照護經驗或相關證書；先考照護短課會更好找工作。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看雇主</span></p><p class=\"ap-en\">No experience?</p><div class=\"ap-tags\"><span>經驗加分</span><span>短課</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>許可</dt><dd class=ap-yes>沒寫明最低年資</dd><dt>雇主</dt><dd class=ap-tbd>多數要求經驗或證書</dd><dt>建議</dt><dd>先考照護短課</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒經驗先補證書，比硬投好。</p>",
    {
-    "chips": [
-     "經驗加分",
-     "短課"
-    ]
+    "chips": []
    }
   ],
   [
    "常見問題",
    "要讀書嗎",
    "續簽要",
-   "<p>入職時不一定要 QQI，但做滿 2 年續簽要有 QQI Level 5 或同等資格，可邊工作邊讀。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">續簽要</span></p><p class=\"ap-en\">Do I need QQI?</p><div class=\"ap-tags\"><span>QQI 5</span><span>邊做邊讀</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>入職時</dt><dd>不一定要</dd><dt>續簽時</dt><dd class=ap-fee>滿 2 年要 QQI 五級或同等</dd><dt>做法</dt><dd>可以邊工作邊讀</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>早讀早安心。</p>",
    {
-    "chips": [
-     "QQI 5",
-     "邊做邊讀"
-    ]
+    "chips": []
    }
   ],
   [
    "常見問題",
    "多久批出",
    "視情況",
-   "<p>處理時間按 DETE 當期公布為準；加上 28 天招聘測試、簽證及登記，整體預留數個月較穩妥。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">數個月</span></p><p class=\"ap-en\">How long does it take?</p><div class=\"ap-tags\"><span>以官方為準</span><span>預留時間</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>招聘測試</dt><dd>28 天</dd><dt>許可審批</dt><dd class=ap-tbd>以 DETE 當期公布為準</dd><dt>簽證登記</dt><dd>另需時間</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>整體預留數個月較穩妥。</p>",
    {
-    "chips": [
-     "以官方為準",
-     "預留時間"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://enterprise.gov.ie/en/what-we-do/workplace-and-skills/employment-permits/permit-types/general-employment-permit/"

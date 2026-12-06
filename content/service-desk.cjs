@@ -105,7 +105,9 @@ const groups=[
       ["全球人才","/zh/services/uk-global-talent-support/","學術 CV、研究成果、推薦信及背書材料準備。"],
       ["EB-1A申請","/zh/services/us-eb1a-niw-research-support/","學歷、學術 CV、研究成果、引用與審稿證據整理。"],
       ["EB-3移民","/zh/services/us-eb3-other-workers/","僱主擔保、PERM流程、中國大陸出生排期與費用責任。"],
-      ["第二護照","/zh/services/caribbean-citizenship/","安提瓜和巴布達、多米尼克、格林納達官方方案與申請協調。"]
+      ["第二護照","/zh/services/caribbean-citizenship/","安提瓜和巴布達、多米尼克、格林納達官方方案與申請協調。"],
+      ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
+      ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"]
     ]],
     ["study-exchange","遊學交流",[
       ["語言學校","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
@@ -120,8 +122,6 @@ const groups=[
     ["work-exchange","短期工作",[
       ["打工度假","/zh/work-travel-alliance/","按地區查閱各國打工度假、青年流動、暑期工作交流及行前服務。"],
       ["季節工","/zh/services/uk-seasonal-worker/","六家獲批營運商、招募地區、官方申請及聯絡方式。"],
-      ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
-      ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"],
       ["紅白紅卡","/zh/services/austria-red-white-red-card/","奧地利打分制工作居留：緊缺職業、薪資門檻、家屬團聚與 5 年永居。"],
       ["中文出路","/zh/services/chinese-major-abroad/","中文系出國：海外教中文崗位、國際中文教師證書、語言翻譯碩士與第二外語選擇。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
