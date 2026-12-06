@@ -1,18 +1,20 @@
 // 規則卡通用轉換（2026-12-06）：把已渲染的 .cd-card 轉成結論色標＋小方塊＋要點小格＋數字標色。
 // 用法：html = require('./rule-card.cjs').richify(html, { verdict: {卡片id或標題: 'ok'|'no'|'tbd'} })
-const NO = /不可|不能|不算|不收|不用買|不保證|禁止|警惕|防騙|須離境|綁|拒|取消|停|風險|過期|截止/;
-const OK = /可|免|適用|自由|永居|升級|入籍|團聚|主路|推薦|開放|快|直接|首選|包括/;
+const NO = /不可|不能|不算|不收|不用買|不保證|保證成功|禁止|警惕|防騙|須離境|綁|拒|取消|風險|過期|截止|限制|不延|買擔保|稅/;
+const OK = /可以|可先|可申|可轉|可帶|能轉|免費|免|適用|自由|永居|升級|入籍|團聚|主路|推薦|開放|直接|首選|互惠/;
 const num = s => s.replace(/((?:[€£$¥]|AUD|NZD|SGD|CAD|HK\$|S\$|A\$)\s?[\d,.]+[\d]*(?:\s?(?:萬|千))?|[\d,.]*\d+(?:\.\d+)?\s?(?:%|分|個月|個工作日|週|周|天|年|歲|小時|時|萬|人|項|級|次))/g, '<b class="ap-num">$1</b>');
 const strip = s => s.replace(/<[^>]+>/g, '').trim();
 function verdictOf(badge, title, opt) {
   const o = (opt.verdict || {});
   if (o[title]) return o[title];
-  if (NO.test(badge)) return 'no';
-  if (OK.test(badge)) return 'ok';
-  return 'tbd';
+  const k = badge + ' ' + title;
+  if (NO.test(k)) return 'no';
+  if (OK.test(k)) return 'ok';
+  if (/看情況|視情況|分情況|待|未定|擬/.test(k)) return 'tbd';
+  return 'info';
 }
 function richify(html, opt = {}) {
-  return html.replace(/<article class="cd-card"([^>]*)>([\s\S]*?)<\/article>/g, (m, attrs, body) => {
+  return html.replace(/<article class="(cd-card[^"]*)"([^>]*)>([\s\S]*?)<\/article>/g, (m, cls, attrs, body) => {
     if (/ap-head|ap-v /.test(body)) return m;
     const id = (attrs.match(/id="([^"]+)"/) || [])[1] || '';
     const top = body.match(/<div class="cd-top">([\s\S]*?)<\/div>/);
@@ -21,7 +23,8 @@ function richify(html, opt = {}) {
     const h3 = (body.match(/<h3>([\s\S]*?)<\/h3>/) || [, ''])[1];
     const title = strip(h3);
     const v = (opt.verdict || {})[id] || verdictOf(badge, title, opt);
-    const label = badge || ({ ok: '可以', no: '注意', tbd: '看情況' })[v];
+    const chip1 = strip((body.match(/<div class="cd-chips">\s*<span>([\s\S]*?)<\/span>/) || [, ''])[1]);
+    const label = badge || chip1 || ({ ok: '可以', no: '注意', tbd: '看情況', info: '要點' })[v];
     let out = body;
     if (top) out = out.replace(top[0], `<div class="cd-top ap-head"><span class="ap-uni">${region}</span><span class="ap-v ${v}">${label}</span></div>`);
     else out = `<div class="cd-top ap-head"><span class="ap-uni"></span><span class="ap-v ${v}">${label}</span></div>` + out;
@@ -31,8 +34,8 @@ function richify(html, opt = {}) {
       return `<div class="ap-g"><b>要點</b><dl>${rows}</dl></div>`;
     });
     out = out.replace(/<(p|div) class="cd-desc">([\s\S]*?)<\/\1>/, (_, t, c) => `<${t} class="cd-desc ap-body">${num(c)}</${t}>`);
-    return `<article class="cd-card"${attrs}>${out}</article>`;
+    return `<article class="${cls}"${attrs}>${out}</article>`;
   });
 }
-const css = '<style id="rule-card-auto">html:root body .ap-v{flex:none;font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:4px;white-space:nowrap;color:#fff!important}html:root body .ap-v.ok{background:#2f6b4f!important}html:root body .ap-v.no{background:#74333a!important}html:root body .ap-v.tbd{background:#ae9340!important}html:root body .cd-card:has(.ap-v.ok){border-top:3px solid #2f6b4f!important}html:root body .cd-card:has(.ap-v.no){border-top:3px solid #74333a!important}html:root body .cd-card:has(.ap-v.tbd){border-top:3px solid #ae9340!important}html body .cd .ap-num,html body .ap-num{font-weight:700;color:#74333a}html body .cd .ap-body{font-size:12.5px;line-height:1.6;color:#374151;-webkit-line-clamp:unset!important;display:block!important;max-height:none!important;overflow:visible!important}html body .cd-card .ap-tags span{font-size:12px;padding:2px 8px;border:1px solid #e3d9bf;background:#fbf8f0;border-radius:4px;color:#1b263d}html body .cd-card .ap-tags{display:flex;flex-wrap:wrap;gap:6px}html body .cd-card .ap-g{margin:6px 0 0;padding:7px 9px;background:#f7f5ef;border-radius:5px}html body .cd-card .ap-g>b{display:block;font-size:11px;color:#ae9340;letter-spacing:.06em;margin-bottom:3px}html body .cd-card .ap-g dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0;font-size:12.5px;line-height:1.55}html body .cd-card .ap-g dt{color:#6b7280;white-space:nowrap}html body .cd-card .ap-g dd{margin:0;color:#1b263d}html body .cd-card .ap-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}html body .cd-card .ap-uni{font-size:12px;font-weight:700;color:#1b263d}</style>';
+const css = '<style id="rule-card-auto">html:root body .ap-v{flex:none;font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:4px;white-space:nowrap;color:#fff!important}html:root body .ap-v.ok{background:#2f6b4f!important}html:root body .ap-v.no{background:#74333a!important}html:root body .ap-v.tbd{background:#ae9340!important}html:root body .ap-v.info{background:#1b263d!important}html:root body .cd-card:has(.ap-v.ok){border-top:3px solid #2f6b4f!important}html:root body .cd-card:has(.ap-v.no){border-top:3px solid #74333a!important}html:root body .cd-card:has(.ap-v.tbd){border-top:3px solid #ae9340!important}html:root body .cd-card:has(.ap-v.info){border-top:3px solid #1b263d!important}html body .cd .ap-num,html body .ap-num{font-weight:700;color:#74333a}html body .cd .ap-body{font-size:12.5px;line-height:1.6;color:#374151;-webkit-line-clamp:unset!important;display:block!important;max-height:none!important;overflow:visible!important}html body .cd-card .ap-tags span{font-size:12px;padding:2px 8px;border:1px solid #e3d9bf;background:#fbf8f0;border-radius:4px;color:#1b263d}html body .cd-card .ap-tags{display:flex;flex-wrap:wrap;gap:6px}html body .cd-card .ap-g{margin:6px 0 0;padding:7px 9px;background:#f7f5ef;border-radius:5px}html body .cd-card .ap-g>b{display:block;font-size:11px;color:#ae9340;letter-spacing:.06em;margin-bottom:3px}html body .cd-card .ap-g dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0;font-size:12.5px;line-height:1.55}html body .cd-card .ap-g dt{color:#6b7280;white-space:nowrap}html body .cd-card .ap-g dd{margin:0;color:#1b263d}html body .cd-card .ap-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}html body .cd-card .ap-uni{font-size:12px;font-weight:700;color:#1b263d}</style>';
 module.exports = { richify, css };

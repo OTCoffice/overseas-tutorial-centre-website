@@ -49,3 +49,7 @@ html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
 <script src="/assets/cd-detail.js?v=20261130b" defer></script>`});
+
+const __inner = module.exports;
+const VERDICT = {};
+module.exports = (...x) => { const R = require('./rule-card.cjs'); return R.richify(__inner(...x), { verdict: VERDICT }).replace('</head>', R.css + '</head>'); };
