@@ -52,6 +52,9 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-c
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!important}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-loc{font-size:10.5px!important;line-height:1.4;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3.cdm-zh{font-size:12.5px!important;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-en{font-family:Georgia,serif;font-size:10.5px!important;line-height:1.35!important;color:#74333a;margin:0 0 2px!important}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
@@ -66,9 +69,9 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body
 </style>`;
 function miniCard(c) {
   return `<article class="cd-card cd-mini" data-tab="${esc(c.tab)}"${c.group ? ` data-sec="${esc(c.group)}"` : ''}${c.id ? ` id="${esc(c.id)}"` : ''}>
-<div class="cd-top"><span class="cd-region">${esc(c.region)}</span></div>
-<h3>${esc(c.title)}</h3>
-<p class="cdm-prog">${esc(c.prog)}</p>
+${c.loc ? `<div class="cd-top"><span class="cdm-loc">${esc(c.loc)}</span></div>` : `<div class="cd-top"><span class="cd-region">${esc(c.region)}</span></div>`}
+<h3${c.zh ? ' class="cdm-zh"' : ''}>${esc(c.zh || c.title)}</h3>
+${c.en ? `<p class="cdm-en">${esc(c.en)}</p>` : ''}<p class="cdm-prog">${esc(c.prog)}</p>
 ${(c.fee || c.len || c.req) ? `<dl class="cdm-facts">${c.fee ? `<dt>學費</dt><dd class="cdm-fee">${esc(c.fee)}</dd>` : ''}${c.len ? `<dt>期程</dt><dd>${esc(c.len)}</dd>` : ''}${c.req ? `<dt>要求</dt><dd>${esc(c.req)}</dd>` : ''}</dl>` : ''}
 <div class="cdm-foot"><span>${esc(c.tag || '')}</span>${c.href ? `<a href="${esc(c.href)}" target="_blank" rel="noopener">官網 ↗</a>` : ''}</div>
 </article>`;
