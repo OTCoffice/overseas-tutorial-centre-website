@@ -41,15 +41,10 @@
    "官方費用",
    "簽證費用",
    "英國 · UKVI",
-   "<p>學生簽證（Student visa）境外申請費，每位申請人各付一份；2026 年 4 月 8 日起由 £524 調至 £558。</p><ul class=\"cd-facts\"><li><b>金額</b> £558／人</li><li><b>付款</b> 網申時線上支付</li><li><b>退款</b> 拒簽一般不退</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">官方收費 <i>Visa fee</i></span><span class=\"ap-v tbd\">£558</span></p><p class=\"ap-en\">Student visa application fee</p><div class=\"ap-tags\"><span>每人一份</span><span>網申支付</span><span>拒簽不退</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>境外申請</dt><dd class=ap-fee>£558／人</dd><dt>調整</dt><dd>2026-04-08 起由 £524 上調</dd><dt>家屬</dt><dd>每人另付</dd></dl></div><div class=\"ap-g\"><b>退款</b><dl><dt>拒簽</dt><dd class=ap-no>一般不退</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>簽證費和醫療附加費要一起準備。</p>",
    {
     "id": "fee",
-    "chips": [
-     "£558 一次付",
-     "每人一份",
-     "拒簽不退"
-    ],
-    "badge": "官方收費",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/money"
@@ -61,15 +56,10 @@
    "官方費用",
    "醫療附加",
    "英國 · NHS",
-   "<p>醫療附加費（IHS）按簽證年期預繳，學生每年 £776；一年制碩士簽證通常約 16 個月，按簽證實際長度計算。</p><ul class=\"cd-facts\"><li><b>學生</b> £776／年</li><li><b>付款</b> 網申時一次付清</li><li><b>作用</b> 在英可用 NHS 醫療</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">官方收費 <i>Immigration Health Surcharge</i></span><span class=\"ap-v tbd\">£776／年</span></p><p class=\"ap-en\">Immigration Health Surcharge</p><div class=\"ap-tags\"><span>按簽證長度</span><span>一次付清</span><span>可用 NHS</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>學生</dt><dd class=ap-fee>每年 £776</dd><dt>不足半年</dt><dd>按半年計</dd><dt>一年制碩士</dt><dd>簽證約 16 個月</dd></dl></div><div class=\"ap-g\"><b>付款</b><dl><dt>方式</dt><dd class=ap-score>網申時一次付清</dd><dt>分期</dt><dd class=ap-no>不可以</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>一年制碩士按 16 個月左右算。</p>",
    {
     "id": "ihs",
-    "chips": [
-     "£776／年",
-     "按簽證長度",
-     "一次付清"
-    ],
-    "badge": "官方收費",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
@@ -81,15 +71,10 @@
    "官方費用",
    "加急服務",
    "中國 · 簽證中心",
-   "<p>標準審理約 3 週。趕開學可加購優先服務，費用另付給 UKVI，只加快排隊，不影響審批結果。</p><ul class=\"cd-facts\"><li><b>優先</b> £500，約 5 個工作天</li><li><b>超級優先</b> £1,000，約次一工作天</li><li><b>名額</b> 視簽證中心供應</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">可選 <i>Priority service</i></span><span class=\"ap-v ok\">可選</span></p><p class=\"ap-en\">Faster decision</p><div class=\"ap-tags\"><span>£500</span><span>£1,000</span><span>不保證結果</span></div><div class=\"ap-g\"><b>選項</b><dl><dt>優先</dt><dd class=ap-fee>£500，約 5 個工作天</dd><dt>超級優先</dt><dd class=ap-fee>£1,000，約次一工作天</dd><dt>名額</dt><dd class=ap-tbd>看簽證中心供應</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>結果</dt><dd>只加快排隊，不影響審批</dd><dt>超時</dt><dd class=ap-no>加急費一般不退</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>時間來得及就不必加急。</p>",
    {
     "id": "priority",
-    "chips": [
-     "£500",
-     "£1,000",
-     "不保證結果"
-    ],
-    "badge": "可選",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/faster-decision-visa-settlement"
@@ -101,15 +86,10 @@
    "官方費用",
    "肺結核檢測",
    "中國 · 指定診所",
-   "<p>在中國居住的申請人須到英國政府指定診所做肺結核（TB）檢測，證明有效期 6 個月，費用由診所收取。</p><ul class=\"cd-facts\"><li><b>對象</b> 在中國居住超過 6 個月</li><li><b>地點</b> UKVI 指定診所</li><li><b>效期</b> 6 個月</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">必備 <i>TB test</i></span><span class=\"ap-v no\">必做</span></p><p class=\"ap-en\">Tuberculosis test</p><div class=\"ap-tags\"><span>指定診所</span><span>6 個月有效</span><span>中國居民</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>對象</dt><dd class=ap-score>在中國居住、赴英超過 6 個月</dd><dt>地點</dt><dd>UKVI 指定診所</dd><dt>證明效期</dt><dd class=ap-fee>6 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>TB 證明過期要重做，留意遞簽日期。</p>",
    {
     "id": "tb",
-    "chips": [
-     "必做",
-     "指定診所",
-     "6 個月有效"
-    ],
-    "badge": "必備",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/tb-test-visa"
@@ -121,15 +101,10 @@
    "資金證明",
    "倫敦生活",
    "倫敦",
-   "<p>2026 年 11 月 30 日起遞簽，在倫敦讀書須證明每月 £1,570 生活費，最多計 9 個月。</p><ul class=\"cd-facts\"><li><b>每月</b> £1,570</li><li><b>9 個月</b> £14,130</li><li><b>另加</b> 未付學費</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金證明 <i>Living costs · London</i></span><span class=\"ap-v tbd\">£14,130</span></p><p class=\"ap-en\">Maintenance · London</p><div class=\"ap-tags\"><span>每月 £1,570</span><span>最多 9 個月</span><span>11/30 起</span></div><div class=\"ap-g\"><b>新標準</b><dl><dt>每月</dt><dd class=ap-fee>£1,570</dd><dt>9 個月</dt><dd class=ap-fee>£14,130</dd><dt>之前</dt><dd>£1,529／月</dd></dl></div><div class=\"ap-g\"><b>適用</b><dl><dt>地區</dt><dd>倫敦市及 32 個區</dd><dt>生效</dt><dd class=ap-score>2026-11-30 起遞交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>倫敦讀書另加未付學費一起算。</p>",
    {
     "id": "london",
-    "chips": [
-     "£14,130",
-     "11/30 起",
-     "倫敦32區"
-    ],
-    "badge": "新標準",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/money"
@@ -141,15 +116,10 @@
    "資金證明",
    "外地生活",
    "倫敦以外",
-   "<p>倫敦以外地區每月 £1,203，最多計 9 個月；例如在曼徹斯特、伯明翰、博爾頓讀書都按這個標準。</p><ul class=\"cd-facts\"><li><b>每月</b> £1,203</li><li><b>9 個月</b> £10,827</li><li><b>另加</b> 未付學費</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金證明 <i>Living costs · outside London</i></span><span class=\"ap-v tbd\">£10,827</span></p><p class=\"ap-en\">Maintenance · outside London</p><div class=\"ap-tags\"><span>每月 £1,203</span><span>最多 9 個月</span><span>11/30 起</span></div><div class=\"ap-g\"><b>新標準</b><dl><dt>每月</dt><dd class=ap-fee>£1,203</dd><dt>9 個月</dt><dd class=ap-fee>£10,827</dd><dt>之前</dt><dd>£1,171／月</dd></dl></div><div class=\"ap-g\"><b>適用</b><dl><dt>例如</dt><dd>曼徹斯特、伯明翰、博爾頓</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>倫敦以外便宜一截，但也要加學費。</p>",
    {
     "id": "outside",
-    "chips": [
-     "£10,827",
-     "11/30 起",
-     "英國其他地區"
-    ],
-    "badge": "新標準",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/money"
@@ -161,14 +131,10 @@
    "資金證明",
    "學費餘額",
    "CAS 所示",
-   "<p>除生活費外，還要證明第一年未付學費。已交的訂金、學費寫在 CAS 上可以扣減；付給學校的住宿費也可扣減，但有上限。</p><ul class=\"cd-facts\"><li><b>金額</b> 第一年學費 − 已付</li><li><b>依據</b> 以 CAS 記錄為準</li><li><b>一年制</b> 全期學費</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金證明 <i>Outstanding tuition</i></span><span class=\"ap-v tbd\">看 CAS</span></p><p class=\"ap-en\">Outstanding course fees</p><div class=\"ap-tags\"><span>第一年</span><span>已付可扣</span><span>看 CAS</span></div><div class=\"ap-g\"><b>要證明</b><dl><dt>學費</dt><dd class=ap-score>第一年未付學費</dd><dt>一年制</dt><dd>全期學費</dd></dl></div><div class=\"ap-g\"><b>可扣減</b><dl><dt>已付學費</dt><dd class=ap-yes>CAS 上列明的</dd><dt>住宿費</dt><dd class=ap-tbd>付給學校的，有上限</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先付訂金，資金要求就降下來。</p>",
    {
     "id": "tuition",
-    "chips": [
-     "看 CAS",
-     "已付可扣",
-     "第一年"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-finance"
@@ -180,15 +146,10 @@
    "資金證明",
    "28 天規則",
    "存款要求",
-   "<p>存款要連續 28 天不低於要求金額，流水單最後日期距遞簽不超過 31 天。中間一天低於標準就要重新計算。</p><ul class=\"cd-facts\"><li><b>存期</b> 連續 28 天</li><li><b>流水</b> 截止日 31 天內</li><li><b>帳戶</b> 本人或父母</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金證明 <i>28-day rule</i></span><span class=\"ap-v no\">常見拒因</span></p><p class=\"ap-en\">28-day rule</p><div class=\"ap-tags\"><span>連續 28 天</span><span>31 天內</span><span>不能斷</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>存期</dt><dd class=ap-fee>連續 28 天不低於要求</dd><dt>流水截止</dt><dd class=ap-fee>距遞簽不超過 31 天</dd><dt>帳戶</dt><dd>本人或父母</dd></dl></div><div class=\"ap-g\"><b>常見錯誤</b><dl><dt>中間某天低於標準</dt><dd class=ap-no>要重新計算</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>最多人栽在這條，一天都不能少。</p>",
    {
     "id": "rule28",
-    "chips": [
-     "28 天",
-     "31 天內",
-     "不能斷"
-    ],
-    "badge": "常見拒因",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-finance"
@@ -200,14 +161,10 @@
    "資金證明",
    "父母資助",
    "本人或父母帳戶",
-   "<p>錢存在父母名下可以用，另附出生證明（或戶口本等關係證明）及父母同意信，中文文件要附英文翻譯。</p><ul class=\"cd-facts\"><li><b>關係</b> 出生公證／戶口本</li><li><b>同意信</b> 父母簽名</li><li><b>翻譯</b> 附譯者聲明</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金證明 <i>Parents funds</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Funds held by parents</p><div class=\"ap-tags\"><span>父母名下</span><span>同意信</span><span>須翻譯</span></div><div class=\"ap-g\"><b>要附</b><dl><dt>關係證明</dt><dd class=ap-score>出生公證或戶口本</dd><dt>同意信</dt><dd>父母簽名</dd><dt>翻譯</dt><dd>中文文件附英譯及譯者聲明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錢在父母名下沒問題，三件文件要齊。</p>",
    {
     "id": "parents",
-    "chips": [
-     "父母名下可用",
-     "同意信",
-     "須翻譯"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/documents-you-must-provide"
@@ -219,15 +176,10 @@
    "申請材料",
    "CAS 號碼",
    "院校簽發",
-   "<p>CAS（錄取確認）是學簽核心文件，院校在收到押金及條件達成後簽發，簽發後 6 個月內要用來遞簽。</p><ul class=\"cd-facts\"><li><b>效期</b> 6 個月</li><li><b>內容</b> 課程、學費、已付款</li><li><b>核對</b> 姓名、護照號</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請材料 <i>CAS</i></span><span class=\"ap-v tbd\">核心</span></p><p class=\"ap-en\">Confirmation of Acceptance for Studies</p><div class=\"ap-tags\"><span>院校簽發</span><span>6 個月內用</span><span>先核對</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>簽發</dt><dd>收押金、條件達成後</dd><dt>效期</dt><dd class=ap-fee>簽發後 6 個月內遞簽</dd></dl></div><div class=\"ap-g\"><b>核對</b><dl><dt>內容</dt><dd class=ap-score>課程、學費、已付款</dd><dt>身份</dt><dd class=ap-score>姓名、護照號</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>CAS 有錯先找學校改，再遞簽。</p>",
    {
     "id": "cas",
-    "chips": [
-     "CAS",
-     "6 個月內用",
-     "先核對資料"
-    ],
-    "badge": "核心",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/documents-you-must-provide"
@@ -239,14 +191,10 @@
    "申請材料",
    "護照材料",
    "申請人",
-   "<p>有效護照、CAS 上列出的學歷證書、資金證明、TB 證明；有需要時再加 ATAS 及父母同意文件。中文材料附英文翻譯。</p><ul class=\"cd-facts\"><li><b>護照</b> 有空白頁</li><li><b>學歷</b> 按 CAS 所列</li><li><b>翻譯</b> 逐份附譯文</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請材料 <i>Documents</i></span><span class=\"ap-v tbd\">逐份核對</span></p><p class=\"ap-en\">Supporting documents</p><div class=\"ap-tags\"><span>護照</span><span>學歷</span><span>翻譯</span></div><div class=\"ap-g\"><b>基本</b><dl><dt>護照</dt><dd>有效、有空白頁</dd><dt>學歷</dt><dd class=ap-score>CAS 上列出的</dd><dt>資金、TB 證明</dt><dd></dd></dl></div><div class=\"ap-g\"><b>按情況</b><dl><dt>ATAS、父母同意</dt><dd></dd><dt>翻譯</dt><dd>中文材料逐份附英譯</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>CAS 寫了哪份學歷，就交哪份。</p>",
    {
     "id": "docs",
-    "chips": [
-     "護照",
-     "學歷",
-     "翻譯"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/documents-you-must-provide"
@@ -258,14 +206,10 @@
    "申請材料",
    "英語要求",
    "學位課程",
-   "<p>本科及以上課程須達 CEFR B2；學位課程一般由大學自行評估英語，CAS 會寫明評估方式。語言班則要 UKVI 認可的 SELT 成績。</p><ul class=\"cd-facts\"><li><b>學位</b> B2，大學評估</li><li><b>語言班</b> SELT 成績</li><li><b>看</b> CAS 寫法</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請材料 <i>English</i></span><span class=\"ap-v tbd\">B2</span></p><p class=\"ap-en\">Knowledge of English</p><div class=\"ap-tags\"><span>B2</span><span>大學評估</span><span>SELT</span></div><div class=\"ap-g\"><b>等級</b><dl><dt>學位課程</dt><dd class=ap-fee>CEFR B2</dd><dt>學位以下</dt><dd>B1</dd></dl></div><div class=\"ap-g\"><b>證明</b><dl><dt>學位課程</dt><dd class=ap-yes>多由大學自行評估</dd><dt>語言班</dt><dd class=ap-score>UKVI 認可 SELT</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>看 CAS 怎麼寫英語評估方式。</p>",
    {
     "id": "english",
-    "chips": [
-     "B2",
-     "大學評估",
-     "SELT"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/knowledge-of-english"
@@ -277,15 +221,10 @@
    "申請材料",
    "ATAS 證書",
    "部分理工科",
-   "<p>讀部分理工科碩士、博士（如材料、機械、電子、物理相關），CAS 會註明須先申請 ATAS，免費但要約 20 個工作天。</p><ul class=\"cd-facts\"><li><b>對象</b> CAS 註明者</li><li><b>費用</b> 免費</li><li><b>時間</b> 約 20 個工作天</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請材料 <i>ATAS</i></span><span class=\"ap-v tbd\">提早辦</span></p><p class=\"ap-en\">Academic Technology Approval Scheme</p><div class=\"ap-tags\"><span>理工科</span><span>免費</span><span>先辦再遞簽</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>對象</dt><dd class=ap-score>CAS 註明須 ATAS 的課程</dd><dt>費用</dt><dd class=ap-yes>免費</dd><dt>時間</dt><dd class=ap-fee>約 20 個工作天，旺季更長</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工科碩博拿到 offer 就去辦。</p>",
    {
     "id": "atas",
-    "chips": [
-     "理工科",
-     "免費",
-     "先辦再遞簽"
-    ],
-    "badge": "提早辦",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/guidance/academic-technology-approval-scheme"
@@ -297,14 +236,10 @@
    "遞簽流程",
    "遞簽時間",
    "境外申請",
-   "<p>境外申請最早可在開課前 6 個月遞交，最晚要預留審理及出行時間；一般建議拿到 CAS、存款滿 28 天就遞。</p><ul class=\"cd-facts\"><li><b>最早</b> 開課前 6 個月</li><li><b>審理</b> 約 3 週</li><li><b>入境</b> 開課前 1 個月內</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">遞簽流程 <i>Timing</i></span><span class=\"ap-v ok\">提早遞</span></p><p class=\"ap-en\">When to apply</p><div class=\"ap-tags\"><span>提前 6 個月</span><span>約 3 週</span><span>開課前 1 個月入境</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>最早</dt><dd class=ap-fee>開課前 6 個月</dd><dt>審理</dt><dd class=ap-fee>約 3 週</dd><dt>入境</dt><dd>開課前 1 個月內</dd></dl></div><div class=\"ap-g\"><b>建議</b><dl><dt>時機</dt><dd class=ap-yes>拿到 CAS、存款滿 28 天就遞</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>越早遞越從容。</p>",
    {
     "id": "when",
-    "chips": [
-     "提前 6 個月",
-     "約 3 週",
-     "提早遞"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa"
@@ -316,14 +251,10 @@
    "遞簽流程",
    "網申填表",
    "GOV.UK",
-   "<p>在 GOV.UK 填寫英文申請表，包括學習計劃、出行記錄、家庭及資金資料；填錯可能影響審批，交表前逐項核對。</p><ul class=\"cd-facts\"><li><b>語言</b> 英文</li><li><b>付款</b> 簽證費＋IHS</li><li><b>之後</b> 預約生物信息</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">遞簽流程 <i>Online form</i></span><span class=\"ap-v tbd\">逐項核對</span></p><p class=\"ap-en\">Online application</p><div class=\"ap-tags\"><span>英文表格</span><span>付費</span><span>逐項核對</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>填表</dt><dd>GOV.UK 英文表格</dd><dt>付款</dt><dd class=ap-fee>簽證費＋IHS</dd><dt>之後</dt><dd>預約生物信息</dd></dl></div><div class=\"ap-g\"><b>風險</b><dl><dt>填錯</dt><dd class=ap-no>可能影響審批</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>交表前逐項核對一次。</p>",
    {
     "id": "form",
-    "chips": [
-     "英文表格",
-     "付費",
-     "逐項核對"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/apply"
@@ -335,14 +266,10 @@
    "遞簽流程",
    "生物信息",
    "簽證中心／App",
-   "<p>中國申請人一般到簽證中心錄指紋和照片並上傳材料；部分護照可用 UK Immigration: ID Check App 完成，按網申提示選擇。</p><ul class=\"cd-facts\"><li><b>方式</b> 簽證中心或 App</li><li><b>上傳</b> 材料掃描件</li><li><b>預約</b> 網申後進行</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">遞簽流程 <i>Biometrics</i></span><span class=\"ap-v tbd\">中心或 App</span></p><p class=\"ap-en\">Identity check</p><div class=\"ap-tags\"><span>VFS</span><span>App</span><span>上傳材料</span></div><div class=\"ap-g\"><b>方式</b><dl><dt>簽證中心</dt><dd>錄指紋、照片</dd><dt>ID Check App</dt><dd class=ap-yes>部分護照可用</dd><dt>材料</dt><dd>上傳掃描件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>按網申提示選方式。</p>",
    {
     "id": "bio",
-    "chips": [
-     "VFS",
-     "App",
-     "上傳材料"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/apply"
@@ -354,15 +281,10 @@
    "遞簽流程",
    "電子簽證",
    "eVisa",
-   "<p>2025 年 7 月 15 日後在簽證中心錄入生物信息的申請，不再發 90 天貼紙，改為 eVisa。出發前要開通 UKVI 帳戶並綁定護照。</p><ul class=\"cd-facts\"><li><b>形式</b> eVisa</li><li><b>帳戶</b> UKVI account</li><li><b>出行</b> 綁定所持護照</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">遞簽流程 <i>eVisa</i></span><span class=\"ap-v tbd\">新變化</span></p><p class=\"ap-en\">eVisa</p><div class=\"ap-tags\"><span>無貼紙</span><span>UKVI 帳戶</span><span>綁護照</span></div><div class=\"ap-g\"><b>變化</b><dl><dt>貼紙</dt><dd class=ap-no>2025-07-15 後不再發</dd><dt>形式</dt><dd class=ap-score>eVisa</dd></dl></div><div class=\"ap-g\"><b>出發前</b><dl><dt>UKVI 帳戶</dt><dd>要開通</dd><dt>護照</dt><dd class=ap-score>綁定所持護照</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>換護照記得在帳戶更新。</p>",
    {
     "id": "evisa",
-    "chips": [
-     "無貼紙",
-     "UKVI 帳戶",
-     "綁護照"
-    ],
-    "badge": "新變化",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/evisa"
@@ -374,14 +296,10 @@
    "入境之後",
    "打工限制",
    "學位課程",
-   "<p>學位課程學期中每週最多工作 20 小時，假期可全職；不能自僱或當職業運動員。實際以 eVisa 條件為準。</p><ul class=\"cd-facts\"><li><b>學期中</b> 每週 20 小時</li><li><b>假期</b> 可全職</li><li><b>禁止</b> 自僱</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入境之後 <i>Work rules</i></span><span class=\"ap-v no\">20 小時</span></p><p class=\"ap-en\">Work conditions</p><div class=\"ap-tags\"><span>20 小時</span><span>假期全職</span><span>不可自僱</span></div><div class=\"ap-g\"><b>學位課程</b><dl><dt>學期中</dt><dd class=ap-fee>每週最多 20 小時</dd><dt>假期</dt><dd class=ap-yes>可全職</dd></dl></div><div class=\"ap-g\"><b>禁止</b><dl><dt>自僱</dt><dd class=ap-no>不可以</dd><dt>職業運動員</dt><dd class=ap-no>不可以</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>超時打工會影響簽證。</p>",
    {
     "id": "work",
-    "chips": [
-     "20 小時",
-     "假期全職",
-     "不可自僱"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa"
@@ -393,14 +311,10 @@
    "入境之後",
    "家屬隨行",
    "研究生為主",
-   "<p>現時只有博士等研究型研究生課程，或政府資助 6 個月以上課程的學生，可以帶配偶和子女；授課型碩士一般不能帶家屬。</p><ul class=\"cd-facts\"><li><b>可帶</b> 博士／研究型</li><li><b>一般不可</b> 授課碩士</li><li><b>家屬資金</b> 每人另計</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入境之後 <i>Dependants</i></span><span class=\"ap-v no\">授課碩士不行</span></p><p class=\"ap-en\">Dependants</p><div class=\"ap-tags\"><span>研究型可帶</span><span>授課碩士不行</span><span>另計資金</span></div><div class=\"ap-g\"><b>可以帶</b><dl><dt>研究型研究生</dt><dd class=ap-yes>博士等</dd><dt>政府資助</dt><dd class=ap-yes>6 個月以上課程</dd></dl></div><div class=\"ap-g\"><b>不可以</b><dl><dt>授課型碩士</dt><dd class=ap-no>一般不行</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀授課碩士的，家人只能探親。</p>",
    {
     "id": "dependants",
-    "chips": [
-     "研究型可帶",
-     "授課碩士不行",
-     "另計資金"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa/family-members"
@@ -412,15 +326,10 @@
    "入境之後",
    "畢業工簽",
    "Graduate visa",
-   "<p>畢業後在英國境內申請畢業生簽證；2027 年 1 月 1 日起遞交的本科、碩士申請只給 18 個月，博士仍為 3 年。</p><ul class=\"cd-facts\"><li><b>碩士本科</b> 18 個月（2027 起）</li><li><b>博士</b> 3 年</li><li><b>申請地</b> 須在英國</li></ul>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入境之後 <i>Graduate visa</i></span><span class=\"ap-v tbd\">2027 新規</span></p><p class=\"ap-en\">Graduate visa</p><div class=\"ap-tags\"><span>18 個月</span><span>博士 3 年</span><span>境內申請</span></div><div class=\"ap-g\"><b>年期（2027 起）</b><dl><dt>本科、碩士</dt><dd class=ap-fee>18 個月</dd><dt>博士</dt><dd class=ap-fee>3 年</dd></dl></div><div class=\"ap-g\"><b>申請</b><dl><dt>地點</dt><dd class=ap-score>必須在英國境內</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>畢業前別離境，要在英國申請。</p>",
    {
     "id": "graduate",
-    "chips": [
-     "18 個月",
-     "博士 3 年",
-     "境內申請"
-    ],
-    "badge": "2027 新規",
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/graduate-visa"
@@ -432,33 +341,30 @@
    "陪跑服務",
    "陪跑內容",
    "OTC",
-   "<p>從 CAS 到出簽一條龍跟進：核對 CAS、列材料清單、指導資金存款和 28 天計算、填寫英文網申、預約簽證中心、遞簽前逐份檢查，補件和入境注意事項也一併提醒。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Visa support</i></span><span class=\"ap-v ok\">一條龍</span></p><p class=\"ap-en\">Student visa support</p><div class=\"ap-tags\"><span>CAS 核對</span><span>網申填表</span><span>遞簽前檢查</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>材料</dt><dd>CAS 核對、材料清單</dd><dt>資金</dt><dd class=ap-score>存款與 28 天計算</dd><dt>網申</dt><dd>填表、預約、遞簽前檢查</dd><dt>之後</dt><dd>補件、入境注意</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>從 CAS 到出簽全程跟。</p>",
    {
     "id": "scope",
-    "chips": [
-     "CAS 核對",
-     "網申填表",
-     "遞簽前檢查"
-    ],
-    "badge": "OTC"
+    "chips": []
    }
   ],
   [
    "陪跑服務",
    "委託流程",
    "流程",
-   "<ol><li>發 CAS、護照及資金情況。</li><li>免費初看，確認可遞簽時間。</li><li>書面確認範圍及費用，付款。</li><li>出材料清單，跟進存款、TB 及翻譯。</li><li>填網申、預約，遞簽前逐份核對。</li><li>跟進審理、eVisa 開通及入境。</li></ol>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Process</i></span><span class=\"ap-v tbd\">6 步</span></p><p class=\"ap-en\">How it works</p><div class=\"ap-tags\"><span>免費初看</span><span>書面確認</span><span>全程跟進</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>1–2</dt><dd class=ap-yes>發 CAS 與資金情況，免費初看</dd><dt>3</dt><dd>書面確認範圍及費用</dd><dt>4–5</dt><dd>材料、存款、網申、核對</dd><dt>6</dt><dd>審理、eVisa、入境</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先免費看，再決定委託。</p>",
    {
-    "id": "process"
+    "id": "process",
+    "chips": []
    }
   ],
   [
    "陪跑服務",
    "服務費用",
    "費用",
-   "<p>初步評估免費。陪跑服務按書面確認的範圍收費，付款前列明。簽證費、IHS、加急費、TB 檢測、翻譯公證及簽證中心增值服務等第三方費用由學生直接支付。簽證由 UKVI 審批，OTC 不保證結果。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Fees</i></span><span class=\"ap-v tbd\">書面報價</span></p><p class=\"ap-en\">Service fees</p><div class=\"ap-tags\"><span>初評免費</span><span>第三方另付</span><span>不保證</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>初步評估</dt><dd class=ap-yes>免費</dd><dt>陪跑</dt><dd>按書面確認範圍</dd></dl></div><div class=\"ap-g\"><b>第三方</b><dl><dt>學生直接支付</dt><dd>簽證費、IHS、加急、TB、翻譯</dd></dl></div><div class=\"ap-g\"><b>結果</b><dl><dt>審批</dt><dd class=ap-no>UKVI 決定，不保證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>官費直接付給官方，不經 OTC。</p>",
    {
-    "id": "fee-otc"
+    "id": "fee-otc",
+    "chips": []
    }
   ]
  ],

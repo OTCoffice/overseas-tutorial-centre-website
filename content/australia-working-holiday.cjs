@@ -2,7 +2,8 @@ const {pageShell}=require('../site');
 const a=require('./australia-working-holiday.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
+const card=p=>require('./rule-card.cjs').programmeRich(card0(p),p);
+const card0=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge ${p.badge==='已截止'||p.badge==='注意'?'warn':''}">${esc(p.badge)}</span></div>
 <h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
 <div class="cd-chips">${p.chips.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
