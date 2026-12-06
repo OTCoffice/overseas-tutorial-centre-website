@@ -110,7 +110,8 @@ const groups=[
       ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
       ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"],
       ["加拿大木工","/zh/services/canada-carpenter/","35 歲前打工度假、上工不一定要紅證、紅證挑戰考與學徒、加國經驗類 CLB 5、各省木工時薪。"],
-      ["德國物流","/zh/services/germany-logistics-ausbildung/","潤學案例：文科大專一年半學德語到 B2，海投貨運代理學徒崗，3 年培訓有津貼，工商會考證留任，滿兩年申請永居。"]
+      ["德國物流","/zh/services/germany-logistics-ausbildung/","潤學案例：文科大專一年半學德語到 B2，海投貨運代理學徒崗，3 年培訓有津貼，工商會考證留任，滿兩年申請永居。"],
+      ["德國護士","/zh/services/germany-nurse-ausbildung/","潤學案例：高中畢業一年半學德語到 B2，海投醫院養老院護理培訓位，3 年免學費有津貼，國家考試拿執照留任，滿兩年申請永居。"]
     ]],
     ["study-exchange","遊學交流",[
       ["語言學校","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
