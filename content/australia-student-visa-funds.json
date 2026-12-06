@@ -51,13 +51,10 @@
    "資金金額",
    "生活費用",
    "一年",
-   "<p>主申請人 12 個月生活費 AUD29,710；不足一年按日折算（年額 ÷ 365 × 停留天數）。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">金額 <i>Living costs</i></span><span class=\"ap-v tbd\">AUD29,710</span></p><p class=\"ap-en\">12-month living costs</p><div class=\"ap-tags\"><span>AUD29,710</span><span>按日折算</span></div><div class=\"ap-g\"><b>12 個月</b><dl><dt>學生</dt><dd class=ap-fee>AUD29,710</dd><dt>隨行伴侶</dt><dd>AUD10,394</dd><dt>每名子女</dt><dd>AUD4,449</dd></dl></div><div class=\"ap-g\"><b>不足一年</b><dl><dt>算法</dt><dd>年額 ÷ 365 × 停留天數</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>生活費是固定數，最好算。</p>",
    {
     "id": "topic-0",
-    "chips": [
-     "AUD29,710",
-     "按日折算"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -69,12 +66,9 @@
    "資金金額",
    "首年學費",
    "學費",
-   "<p>按課程首 12 個月學費計；課程不足一年用全額。已付部分可扣除，但要附收據或 CoE。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">金額 <i>First-year tuition</i></span><span class=\"ap-v tbd\">首 12 個月</span></p><p class=\"ap-en\">First-year tuition</p><div class=\"ap-tags\"><span>首12個月</span><span>扣已付</span></div><div class=\"ap-g\"><b>算法</b><dl><dt>三年課程 AUD50,000</dt><dd class=ap-fee>首年按 AUD16,666</dd><dt>18 個月 AUD20,000</dt><dd class=ap-fee>按 AUD13,333</dd><dt>不足一年</dt><dd>用全額</dd></dl></div><div class=\"ap-g\"><b>已付學費</b><dl><dt>可扣除</dt><dd class=ap-yes>附收據或 CoE</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>已交的學費記得扣，附收據。</p>",
    {
-    "chips": [
-     "首12個月",
-     "扣已付"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -86,12 +80,9 @@
    "資金金額",
    "旅費預算",
    "旅費",
-   "<p>從澳洲以外地區（非洲除外）申請，旅費一般按 AUD2,000 計；在澳洲境內申請按 AUD1,000 計。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">金額 <i>Travel costs</i></span><span class=\"ap-v tbd\">AUD2,000</span></p><p class=\"ap-en\">Travel costs</p><div class=\"ap-tags\"><span>AUD2,000</span><span>境內1,000</span></div><div class=\"ap-g\"><b>官方參考</b><dl><dt>境外（非洲除外）</dt><dd class=ap-fee>AUD2,000</dd><dt>境內申請</dt><dd>AUD1,000</dd><dt>東非／南非</dt><dd>AUD2,500</dd><dt>西非</dt><dd>AUD3,000</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>中國申請按 AUD2,000 算。</p>",
    {
-    "chips": [
-     "AUD2,000",
-     "境內1,000"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -103,13 +94,9 @@
    "資金金額",
    "隨行家屬",
    "家屬",
-   "<p>伴侶隨行加 AUD10,394，每名子女加 AUD4,449；學齡子女另計學費。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">金額 <i>Family members</i></span><span class=\"ap-v tbd\">另加</span></p><p class=\"ap-en\">Accompanying family</p><div class=\"ap-tags\"><span>伴侶</span><span>子女</span><span>學費另計</span></div><div class=\"ap-g\"><b>另加</b><dl><dt>伴侶</dt><dd class=ap-fee>AUD10,394</dd><dt>每名子女</dt><dd class=ap-fee>AUD4,449</dd><dt>學齡子女</dt><dd class=ap-no>另計學費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>帶家人去，資金要多準備一截。</p>",
    {
-    "chips": [
-     "伴侶",
-     "子女",
-     "學費另計"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -121,12 +108,9 @@
    "資金金額",
    "粗略算法",
    "示例",
-   "<p>學費一年 AUD40,000 的單身學生，約需 40,000 + 29,710 + 2,000 = AUD71,710，再按實際已付學費扣減。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">金額 <i>Quick estimate</i></span><span class=\"ap-v info\">示例</span></p><p class=\"ap-en\">Worked example</p><div class=\"ap-tags\"><span>估算</span><span>非官方</span></div><div class=\"ap-g\"><b>單身學生</b><dl><dt>學費</dt><dd>AUD40,000</dd><dt>生活費</dt><dd>AUD29,710</dd><dt>旅費</dt><dd>AUD2,000</dd><dt>合計</dt><dd class=ap-fee>約 AUD71,710</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>示例而已，以官方和院校最新數字為準。</p>",
    {
-    "chips": [
-     "估算",
-     "非官方"
-    ],
+    "chips": [],
     "noteLabel": "注意",
     "note": "僅為示例，金額以官方及院校最新資料為準"
    }
@@ -135,14 +119,10 @@
    "出資人",
    "誰可出資",
    "範圍",
-   "<p>官方未限定只能由父母出資。親屬或其他人提供資金都可以，但要證明關係、身份和資金來源。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出資人 <i>Who can sponsor</i></span><span class=\"ap-v ok\">不限父母</span></p><p class=\"ap-en\">Who can provide funds</p><div class=\"ap-tags\"><span>父母</span><span>親屬</span><span>其他人</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>父母</dt><dd class=ap-yes>可以</dd><dt>親屬或其他人</dt><dd class=ap-yes>可以</dd></dl></div><div class=\"ap-g\"><b>要附</b><dl><dt>關係證明</dt><dd>✓</dd><dt>身份證件</dt><dd>✓</dd><dt>過往資助證據</dt><dd>✓</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不是只有父母才能出錢。</p>",
    {
     "id": "topic-1",
-    "chips": [
-     "父母",
-     "親屬",
-     "其他人"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -154,24 +134,18 @@
    "出資人",
    "親屬出資",
    "姑姨舅叔",
-   "<p>姑姑、舅舅、祖父母等出資常見。審核會更看重關係證明及資金是否真實可用，材料要比父母出資更完整。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出資人 <i>Relatives</i></span><span class=\"ap-v tbd\">材料要齊</span></p><p class=\"ap-en\">Relatives as sponsors</p><div class=\"ap-tags\"><span>親屬關係</span><span>真實可用</span></div><div class=\"ap-g\"><b>常見</b><dl><dt>出資人</dt><dd>姑姑、舅舅、祖父母</dd></dl></div><div class=\"ap-g\"><b>審核重點</b><dl><dt>關係</dt><dd class=ap-no>比父母出資要求更完整</dd><dt>資金</dt><dd class=ap-score>真實可用</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>親屬出資可行，材料要比父母更齊。</p>",
    {
-    "chips": [
-     "親屬關係",
-     "真實可用"
-    ]
+    "chips": []
    }
   ],
   [
    "出資人",
    "年收入路",
    "限父母",
-   "<p>「年收入」方式只接受父母或配偶：12 個月個人年收入至少 AUD87,856；攜家屬至少 AUD102,500。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出資人 <i>Annual income option</i></span><span class=\"ap-v tbd\">限父母配偶</span></p><p class=\"ap-en\">Annual income option</p><div class=\"ap-tags\"><span>AUD87,856</span><span>AUD102,500</span></div><div class=\"ap-g\"><b>門檻</b><dl><dt>單身</dt><dd class=ap-fee>年收入 AUD87,856</dd><dt>攜家屬</dt><dd class=ap-fee>AUD102,500</dd><dt>父母雙方</dt><dd class=ap-yes>可合併</dd></dl></div><div class=\"ap-g\"><b>證明</b><dl><dt>接受</dt><dd class=ap-yes>政府正式文件（如稅單）</dd><dt>不接受</dt><dd class=ap-no>銀行流水、僱主證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只有父母或配偶能走這條。</p>",
    {
-    "chips": [
-     "AUD87,856",
-     "AUD102,500"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -183,23 +157,18 @@
    "出資人",
    "親屬年收",
    "不適用",
-   "<p>姑姑、舅舅等親屬的收入不能走「年收入」方式，只能以存款、貸款等資金證明提交。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出資人 <i>Relatives income</i></span><span class=\"ap-v no\">不適用</span></p><p class=\"ap-en\">Relatives cannot use income option</p><div class=\"ap-tags\"><span>只走存款</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>親屬收入</dt><dd class=ap-no>不能走年收入方式</dd><dt>改用</dt><dd class=ap-yes>存款、貸款等資金證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>姑姑舅舅出錢，只能交存款證明。</p>",
    {
-    "chips": [
-     "只走存款"
-    ]
+    "chips": []
    }
   ],
   [
    "出資人",
    "公司出資",
    "經營",
-   "<p>資金來自企業的，要證明企業正常經營，例如營業執照、近期流水、納稅記錄。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出資人 <i>Company funding</i></span><span class=\"ap-v tbd\">證明經營</span></p><p class=\"ap-en\">Funds from a business</p><div class=\"ap-tags\"><span>營業執照</span><span>經營證明</span></div><div class=\"ap-g\"><b>要附</b><dl><dt>營業執照</dt><dd>✓</dd><dt>近期流水</dt><dd>✓</dd><dt>納稅記錄</dt><dd>✓</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>公司出錢要證明公司真的在經營。</p>",
    {
-    "chips": [
-     "營業執照",
-     "經營證明"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -211,12 +180,9 @@
    "出資人",
    "獎學資助",
    "其他",
-   "<p>獎學金、政府或機構資助、教育貸款也可作資金證明；貸款以實際放款證明最有說服力。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出資人 <i>Scholarships & loans</i></span><span class=\"ap-v ok\">可用</span></p><p class=\"ap-en\">Scholarships & loans</p><div class=\"ap-tags\"><span>獎學金</span><span>教育貸款</span></div><div class=\"ap-g\"><b>可接受</b><dl><dt>獎學金</dt><dd class=ap-yes>可以</dd><dt>政府／機構資助</dt><dd class=ap-yes>可以</dd><dt>教育貸款</dt><dd class=ap-yes>可以</dd></dl></div><div class=\"ap-g\"><b>最好證據</b><dl><dt>貸款</dt><dd class=ap-score>實際放款證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>貸款要放了款才最有說服力。</p>",
    {
-    "chips": [
-     "獎學金",
-     "教育貸款"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -228,38 +194,28 @@
    "證明材料",
    "關係證明",
    "親屬",
-   "<p>能看出完整親屬鏈：戶口簿、出生證明，必要時做親屬關係公證並附英文翻譯。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Relationship proof</i></span><span class=\"ap-v tbd\">完整親屬鏈</span></p><p class=\"ap-en\">Proof of relationship</p><div class=\"ap-tags\"><span>戶口簿</span><span>出生證明</span><span>公證</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>戶口簿</dt><dd>✓</dd><dt>出生證明</dt><dd>✓</dd><dt>親屬公證</dt><dd class=ap-tbd>必要時，附英譯</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>關係要一眼看得出來。</p>",
    {
     "id": "topic-2",
-    "chips": [
-     "戶口簿",
-     "出生證明",
-     "公證"
-    ]
+    "chips": []
    }
   ],
   [
    "證明材料",
    "身份證件",
    "出資人",
-   "<p>出資人身份證或護照影印本，姓名與存款、關係文件一致。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Sponsor ID</i></span><span class=\"ap-v tbd\">姓名一致</span></p><p class=\"ap-en\">Sponsor identity</p><div class=\"ap-tags\"><span>身份證</span><span>護照</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>出資人</dt><dd>身份證或護照影印本</dd><dt>姓名</dt><dd class=ap-score>與存款、關係文件一致</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>名字拼寫不一致最常出問題。</p>",
    {
-    "chips": [
-     "身份證",
-     "護照"
-    ]
+    "chips": []
    }
   ],
   [
    "證明材料",
    "資助聲明",
    "承諾",
-   "<p>出資人簽署資助聲明，寫明關係、資助金額、用途及期間。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Sponsorship declaration</i></span><span class=\"ap-v tbd\">自擬格式</span></p><p class=\"ap-en\">Sponsorship declaration</p><div class=\"ap-tags\"><span>金額</span><span>期間</span></div><div class=\"ap-g\"><b>寫明</b><dl><dt>關係</dt><dd>✓</dd><dt>金額</dt><dd>✓</dd><dt>用途及期間</dt><dd>✓</dd></dl></div><div class=\"ap-g\"><b>格式</b><dl><dt>官方</dt><dd class=ap-tbd>未指定</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>內容要和其他材料對得上。</p>",
    {
-    "chips": [
-     "金額",
-     "期間"
-    ],
+    "chips": [],
     "noteLabel": "提示",
     "note": "官方未指定格式，內容要與其他材料一致"
    }
@@ -268,23 +224,18 @@
    "證明材料",
    "存款證明",
    "金額",
-   "<p>銀行存款證明或餘額證明，金額覆蓋學費、生活費及旅費。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Bank deposit</i></span><span class=\"ap-v tbd\">覆蓋總額</span></p><p class=\"ap-en\">Deposit certificate</p><div class=\"ap-tags\"><span>覆蓋總額</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>類型</dt><dd>存款證明或餘額證明</dd><dt>金額</dt><dd class=ap-fee>覆蓋學費、生活費、旅費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>金額寧多勿少。</p>",
    {
-    "chips": [
-     "覆蓋總額"
-    ]
+    "chips": []
    }
   ],
   [
    "證明材料",
    "銀行流水",
    "來源",
-   "<p>近期交易流水，顯示資金如何累積。只交單日餘額證明，無法說明錢從哪裡來。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Bank statements</i></span><span class=\"ap-v no\">只交餘額不夠</span></p><p class=\"ap-en\">Bank statements</p><div class=\"ap-tags\"><span>交易記錄</span><span>累積過程</span></div><div class=\"ap-g\"><b>要說明</b><dl><dt>資金來源</dt><dd>✓</dd><dt>累積過程</dt><dd>近期流水、薪金入賬</dd></dl></div><div class=\"ap-g\"><b>常見錯誤</b><dl><dt>只交單日餘額</dt><dd class=ap-no>看不出錢從哪來</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>流水比餘額更重要。</p>",
    {
-    "chips": [
-     "交易記錄",
-     "累積過程"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -296,24 +247,18 @@
    "證明材料",
    "收入證明",
    "工資",
-   "<p>出資人工資單、在職證明、個稅或經營收入，與流水入賬對得上。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Income proof</i></span><span class=\"ap-v tbd\">對得上</span></p><p class=\"ap-en\">Income evidence</p><div class=\"ap-tags\"><span>工資</span><span>個稅</span><span>經營收入</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>工資單／在職證明</dt><dd>✓</dd><dt>個稅</dt><dd>✓</dd><dt>經營收入</dt><dd>✓</dd></dl></div><div class=\"ap-g\"><b>核對</b><dl><dt>與流水入賬</dt><dd class=ap-score>要對得上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>收入和流水互相印證。</p>",
    {
-    "chips": [
-     "工資",
-     "個稅",
-     "經營收入"
-    ]
+    "chips": []
    }
   ],
   [
    "證明材料",
    "過往資助",
    "記錄",
-   "<p>出資人以前資助過申請人（學費、生活費轉賬）的記錄，可作輔助證明。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Past support</i></span><span class=\"ap-v ok\">加分</span></p><p class=\"ap-en\">Evidence of past support</p><div class=\"ap-tags\"><span>轉賬記錄</span></div><div class=\"ap-g\"><b>可附</b><dl><dt>記錄</dt><dd class=ap-yes>以前付學費、生活費的轉賬</dd><dt>要求</dt><dd class=ap-score>他人出資時官方要求</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>以前幫過你交錢的記錄留好。</p>",
    {
-    "chips": [
-     "轉賬記錄"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -325,23 +270,18 @@
    "證明材料",
    "英文翻譯",
    "翻譯",
-   "<p>中文文件需附英文翻譯，翻譯與原件一併提交。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Translation</i></span><span class=\"ap-v tbd\">中英對照</span></p><p class=\"ap-en\">English translation</p><div class=\"ap-tags\"><span>中英對照</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>中文文件</dt><dd class=ap-score>附英文翻譯</dd><dt>提交</dt><dd>翻譯與原件一起</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每份中文材料都要有英譯。</p>",
    {
-    "chips": [
-     "中英對照"
-    ]
+    "chips": []
    }
   ],
   [
    "證明材料",
    "材料清單",
    "官方工具",
-   "<p>是否要交資金證明、交哪些，按國籍和院校情況而定，用官方 Document Checklist Tool 查。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Checklist</i></span><span class=\"ap-v info\">官方工具</span></p><p class=\"ap-en\">Document Checklist Tool</p><div class=\"ap-tags\"><span>按國籍</span><span>按院校</span></div><div class=\"ap-g\"><b>怎麼查</b><dl><dt>工具</dt><dd class=ap-score>Document Checklist Tool</dd><dt>看甚麼</dt><dd>護照國家、就讀院校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先用官方工具查要交甚麼。</p>",
    {
-    "chips": [
-     "按國籍",
-     "按院校"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/web-evidentiary-tool"
@@ -353,24 +293,19 @@
    "資金來源",
    "臨時存入",
    "風險",
-   "<p>遞交前突然存入一大筆錢、又說不清來源，最容易被追問或拒簽。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">來源 <i>Sudden deposits</i></span><span class=\"ap-v no\">風險高</span></p><p class=\"ap-en\">Large recent deposits</p><div class=\"ap-tags\"><span>大額入賬</span><span>來源不明</span></div><div class=\"ap-g\"><b>風險</b><dl><dt>遞交前突然存錢</dt><dd class=ap-no>易被追問</dd><dt>來源說不清</dt><dd class=ap-no>可能拒簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>別臨時湊錢。</p>",
    {
     "id": "topic-3",
-    "chips": [
-     "大額入賬",
-     "來源不明"
-    ]
+    "chips": []
    }
   ],
   [
    "資金來源",
    "真實可用",
    "可動用",
-   "<p>資金要確實可供申請人使用；如被要求，須證明能夠動用這筆錢。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">來源 <i>Genuine access</i></span><span class=\"ap-v tbd\">可動用</span></p><p class=\"ap-en\">Genuine access to funds</p><div class=\"ap-tags\"><span>可動用</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>資金</dt><dd class=ap-score>確實可供申請人使用</dd><dt>被要求時</dt><dd>須證明能動用</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錢要是真的能拿來用。</p>",
    {
-    "chips": [
-     "可動用"
-    ],
+    "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
@@ -382,24 +317,18 @@
    "資金來源",
    "提早準備",
    "時間",
-   "<p>資金最好提前幾個月放在出資人名下，保留正常收入入賬記錄，避免臨時湊錢。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">來源 <i>Prepare early</i></span><span class=\"ap-v ok\">提前幾個月</span></p><p class=\"ap-en\">Prepare early</p><div class=\"ap-tags\"><span>提早</span><span>正常入賬</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>時間</dt><dd class=ap-yes>提前幾個月放在出資人名下</dd><dt>記錄</dt><dd>保留正常收入入賬</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>越早準備，流水越好看。</p>",
    {
-    "chips": [
-     "提早",
-     "正常入賬"
-    ]
+    "chips": []
    }
   ],
   [
    "資金來源",
    "理財產品",
    "定存",
-   "<p>定期存款可用；股票、基金、房產說服力較弱，建議以銀行存款為主。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">來源 <i>Investments</i></span><span class=\"ap-v tbd\">存款為主</span></p><p class=\"ap-en\">Deposits vs investments</p><div class=\"ap-tags\"><span>定存</span><span>非存款較弱</span></div><div class=\"ap-g\"><b>說服力</b><dl><dt>定期存款</dt><dd class=ap-yes>可用</dd><dt>股票、基金、房產</dt><dd class=ap-no>較弱</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>以銀行存款為主最穩。</p>",
    {
-    "chips": [
-     "定存",
-     "非存款較弱"
-    ],
+    "chips": [],
     "noteLabel": "提示",
     "note": "以院校及官方要求為準"
    }
@@ -408,70 +337,74 @@
    "資金來源",
    "資金一致",
    "核對",
-   "<p>聲明金額、存款證明、流水和收入要互相吻合，關係文件上的姓名拼寫要一致。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">來源 <i>Consistency</i></span><span class=\"ap-v no\">要一致</span></p><p class=\"ap-en\">Consistency check</p><div class=\"ap-tags\"><span>金額一致</span><span>姓名一致</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>金額</dt><dd class=ap-score>聲明、存款、流水、收入吻合</dd><dt>姓名</dt><dd class=ap-score>拼寫一致</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>數字、名字一處不對就會被問。</p>",
    {
-    "chips": [
-     "金額一致",
-     "姓名一致"
-    ]
+    "chips": []
    }
   ],
   [
    "資金來源",
    "GS 陳述",
    "真實學生",
-   "<p>資金安排也會影響「真實學生」（GS）評估，個人陳述可簡要說明為何由親屬資助。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">來源 <i>Genuine Student</i></span><span class=\"ap-v tbd\">要交代</span></p><p class=\"ap-en\">Genuine Student statement</p><div class=\"ap-tags\"><span>GS</span><span>個人陳述</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>影響</dt><dd class=ap-tbd>資金安排影響 GS 評估</dd><dt>寫法</dt><dd>簡要說明為何由親屬資助</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>親屬出錢的，在陳述裡交代一句。</p>",
    {
-    "chips": [
-     "GS",
-     "個人陳述"
-    ]
+    "chips": []
    }
   ],
   [
    "常見問題",
    "小姑可以",
    "問答",
-   "<p>可以出資，走存款證明方式；要附親屬關係證明、身份證件、資金來源及資助聲明。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Can my aunt sponsor me?</p><div class=\"ap-tags\"><span>存款證明</span><span>關係證明</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>可以</dt><dd class=ap-yes>走存款證明</dd><dt>要附</dt><dd>關係、身份、資金來源、資助聲明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>可以，材料備齊就行。</p>",
    {
-    "id": "topic-5"
+    "id": "topic-5",
+    "chips": []
    }
   ],
   [
    "常見問題",
    "多人出資",
    "問答",
-   "<p>可由父母及親屬共同出資，每位出資人都要各自提供關係、身份及資金來源材料。</p>"
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Multiple sponsors</p><div class=\"ap-tags\"><span>父母</span><span>親屬</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>共同出資</dt><dd class=ap-yes>可以</dd><dt>每位出資人</dt><dd class=ap-score>各自交關係、身份、來源</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>人多材料就多，要一一備齊。</p>",
+   {
+    "chips": []
+   }
   ],
   [
    "常見問題",
    "要否公證",
    "問答",
-   "<p>官方要求「關係證明」，未指定必須公證；戶口簿看不出關係時，公證最清楚。</p>"
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看情況</span></p><p class=\"ap-en\">Is notarisation needed?</p><div class=\"ap-tags\"><span>關係證明</span><span>公證</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>官方</dt><dd>要關係證明，未指定公證</dd><dt>戶口簿看不出關係</dt><dd class=ap-tbd>公證最清楚</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>看不出關係才需要公證。</p>",
+   {
+    "chips": []
+   }
   ],
   [
    "常見問題",
    "學校要求",
    "問答",
-   "<p>部分院校在發 CoE 前會自行審核資金，要求可能比簽證更嚴，先問清院校。</p>"
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">先問院校</span></p><p class=\"ap-en\">School requirements</p><div class=\"ap-tags\"><span>CoE</span><span>院校審核</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>部分院校</dt><dd class=ap-tbd>發 CoE 前自行審核資金</dd><dt>要求</dt><dd class=ap-no>可能比簽證更嚴</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先過院校這關。</p>",
+   {
+    "chips": []
+   }
   ],
   [
    "常見問題",
    "能否保證",
    "問答",
-   "<p>不能。簽證由澳洲內政部決定；我們協助整理及核對文件，不保證獲批。</p>"
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v no\">不能</span></p><p class=\"ap-en\">Is approval guaranteed?</p><div class=\"ap-tags\"><span>內政部決定</span><span>無保證</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>簽證</dt><dd>澳洲內政部決定</dd><dt>OTC</dt><dd class=ap-no>協助整理核對，不保證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>說能保證的要小心。</p>",
+   {
+    "chips": []
+   }
   ],
   [
    "委託服務",
    "免費申請",
    "院校",
-   "<p>經 OTC 合作渠道申請的院校，學生端申請服務一般免費；包括選校、遞交、CoE 跟進。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Free application</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free application service</p><div class=\"ap-tags\"><span>合作院校</span><span>CoE</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>選校</dt><dd>✓</dd><dt>遞交</dt><dd>✓</dd><dt>CoE 跟進</dt><dd>✓</dd></dl></div><div class=\"ap-g\"><b>條件</b><dl><dt>院校</dt><dd class=ap-score>經 OTC 合作渠道</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>合作院校申請不收服務費。</p>",
    {
     "id": "topic-6",
-    "chips": [
-     "合作院校",
-     "免費"
-    ],
+    "chips": [],
     "primary": {
      "label": "服務說明",
      "href": "/zh/insights/otc-free-study-abroad-application-agent-service/"
@@ -482,25 +415,18 @@
    "委託服務",
    "材料核對",
    "資金",
-   "<p>按出資人情況列清單，核對金額、流水、關係證明及聲明是否一致。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Document check</i></span><span class=\"ap-v tbd\">逐項</span></p><p class=\"ap-en\">Funds document check</p><div class=\"ap-tags\"><span>清單</span><span>一致性</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>清單</dt><dd>按出資人情況列</dd><dt>一致性</dt><dd class=ap-score>金額、流水、關係、聲明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>遞交前核一遍，少被追問。</p>",
    {
-    "chips": [
-     "清單",
-     "一致性"
-    ]
+    "chips": []
    }
   ],
   [
    "委託服務",
    "另計費用",
    "第三方",
-   "<p>公證、翻譯、體檢、OSHC 保險、簽證申請費等由第三方收取，按實際費用另計。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Third-party costs</i></span><span class=\"ap-v tbd\">另計</span></p><p class=\"ap-en\">Third-party costs</p><div class=\"ap-tags\"><span>公證</span><span>翻譯</span><span>保險</span></div><div class=\"ap-g\"><b>第三方收取</b><dl><dt>公證、翻譯</dt><dd>✓</dd><dt>體檢、OSHC</dt><dd>✓</dd><dt>簽證申請費</dt><dd>✓</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這些按實際費用另計。</p>",
    {
-    "chips": [
-     "公證",
-     "翻譯",
-     "簽證費"
-    ]
+    "chips": []
    }
   ]
  ],
