@@ -2,7 +2,7 @@
  "path": "/zh/services/uk-top-up/",
  "name": "英國插班",
  "titleZh": "英國插班｜Top-up 本科最後一年、3+1／2+2、專科與 HND 升英國學士｜海外督導 OTC",
- "summaryZh": "英國插班（Top-up）：QS 前 200 基本沒有最後一年插班；按商科、會計金融、計算機列出接受 Level 5／6 入學的英國大學，含 QS 排名、學費、學分與雅思要求，申請代辦免費。",
+ "summaryZh": "英國插班（Top-up）：QS 前 200 基本沒有最後一年插班；按商科、會計金融、計算機、傳媒設計、工程、健康社工、旅遊酒店列出接受 Level 5／6 入學的英國大學，含 QS 排名、學費、學分與雅思要求，申請代辦免費。",
  "updated": "2026-12-06",
  "shareImageZh": "/assets/social/uk-top-up-share-20261206.png",
  "socialImageVersion": "v=20261206-us-style",
@@ -12,8 +12,8 @@
  "intro": "英國插班（Top-up）是讀英國本科的大二或最後一年，一到兩年拿英國學士。先說清楚：英國 QS 前 200 的大學基本沒有最後一年插班，能插班的多是 QS 400 名以後、重實用的大學，語言多要雅思 6.0。下面先按學生情況看路線，再按專業看院校；每張卡寫明排名、學費、學分與語言要求。核對 2026-12-06，以各校官網為準。",
  "sources": [
   [
-   "Middlesex：Business Management (2-year top-up) BA",
-   "https://www.mdx.ac.uk/courses/undergraduate/business-management-2-year-top-up"
+   "Middlesex：Business Management (1-year top-up) BA",
+   "https://www.mdx.ac.uk/courses/undergraduate/business-management-1-year-top-up"
   ],
   [
    "Sheffield Hallam：Business Management (1 year top-up)",
@@ -46,6 +46,50 @@
   [
    "University of Greater Manchester：Business Management (Finance) top-up",
    "https://www.bolton.ac.uk/course/BAM044-F-UOB-TX"
+  ],
+  [
+   "Coventry：Media BA (Hons) top-up",
+   "https://www.coventry.ac.uk/course-structure/ug/top-up/media-ba-hons-top-up/"
+  ],
+  [
+   "Manchester Met：International Graphic Design (Top Up)",
+   "https://www.mmu.ac.uk/study/undergraduate/course/ba-international-graphic-design-top-up"
+  ],
+  [
+   "UCA：Studio Practice (Visual Communication) top-up",
+   "https://uca.ac.uk/study/courses/ba-studio-practice-visual-communication"
+  ],
+  [
+   "UCAS：LSBU Civil Engineering (Top Up)",
+   "https://www.ucas.com/explore/courses/e306b24b-777d-494e-a92c-9f473ca5640b/civil-engineering-top-up"
+  ],
+  [
+   "UCAS／Manchester Met：Engineering Science (Top-up)",
+   "https://www.mmu.ac.uk/study/undergraduate/course/bsc-engineering-science-top-up/"
+  ],
+  [
+   "Northampton：Engineering (Top-Up) BSc",
+   "https://www.northampton.ac.uk/courses/engineering-topup-bsc-hons/"
+  ],
+  [
+   "Sheffield Hallam：Health and Social Care Studies (1 year top-up)",
+   "https://www.shu.ac.uk/courses/health-and-social-care-management/bsc-honours-health-and-social-care-studies-1-year-topup/full-time/2026"
+  ],
+  [
+   "Greenwich：Health and Social Care BA (Top-up)",
+   "https://www.gre.ac.uk/undergraduate-courses/eduhea/health-social-care-ba-hons-top-up/2026"
+  ],
+  [
+   "University of Lancashire：Health & Social Care (Top-up)",
+   "https://www.lancashire.ac.uk/undergraduate/courses/health-social-care-bsc-top-up"
+  ],
+  [
+   "Manchester Met：International Hospitality and Tourism Management (Top-Up)",
+   "https://www.mmu.ac.uk/study/undergraduate/course/bsc-international-hospitality-and-tourism-management-top-up/september-2027"
+  ],
+  [
+   "Sheffield Hallam：International Tourism and Hospitality Business Management (1 year top-up)",
+   "https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-international-tourism-and-hospitality-business-management-1-year-topup/full-time/2026"
   ]
  ],
  "groups": [
@@ -78,6 +122,34 @@
    "heroNote": "1 年"
   },
   {
+   "id": "media",
+   "label": "傳媒設計",
+   "desc": "傳媒、平面、視傳插班",
+   "anchor": "sec-media",
+   "heroNote": "多要作品集"
+  },
+  {
+   "id": "eng",
+   "label": "工程",
+   "desc": "土木、工程科學插班",
+   "anchor": "sec-eng",
+   "heroNote": "看 HND／均分"
+  },
+  {
+   "id": "health",
+   "label": "健康社工",
+   "desc": "健康與社會照護插班",
+   "anchor": "sec-health",
+   "heroNote": "非註冊崗位"
+  },
+  {
+   "id": "tour",
+   "label": "旅遊酒店",
+   "desc": "酒店、旅遊管理插班",
+   "anchor": "sec-tour",
+   "heroNote": "1 年"
+  },
+  {
    "id": "lang",
    "label": "語言過渡",
    "desc": "語言課與雅思衝刺",
@@ -98,12 +170,16 @@
    "商科管理",
    "會計金融",
    "電腦資訊",
+   "傳媒設計",
+   "工程",
+   "健康社工",
+   "旅遊酒店",
    "語言過渡",
    "畢業之後"
   ],
   "title": "英國插班",
   "subtitle": "先按學生情況看路線，再按專業看可插班的英國院校。",
-  "search": "搜尋 會計、計算機、倫敦",
+  "search": "搜尋 會計、設計、倫敦",
   "tip": "插班錄取看學分對接，不看排名；學費與要求以入學年度官網為準。"
  },
  "cards": [
@@ -201,7 +277,7 @@
    "商科管理",
    "商管插班",
    "米德塞斯",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">米德塞斯大學 <i>Middlesex University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Business Management BA (Hons)（1 年／2 年 top-up）</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年或 2 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦（亨頓校區）</dd><dt>學制</dt><dd>1 年（Level 6）或 2 年（Level 5）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,200／年（2 年制，2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">2 年制：已修 120 學分，其中至少 90 學分為商科；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀商科、學分只夠大二入學的學生可走 2 年制。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">米德塞斯大學 <i>Middlesex University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Business Management BA (Hons)（1 年 top-up；另有 2 年制）</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年或 2 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦（亨頓校區）</dd><dt>學制</dt><dd>1 年（Level 6）；學分不足可讀 2 年制</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,200／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">1 年制：已修 240 學分，其中 100 學分為商科 Level 4；2 年制：120 學分；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5，學校本科通用標準）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀商科的學生；學分只夠大二入學可走 2 年制。</p>",
    {
     "group": "biz",
     "chips": [
@@ -210,16 +286,16 @@
     ],
     "primary": {
      "label": "官方說明",
-     "href": "https://www.mdx.ac.uk/courses/undergraduate/business-management-2-year-top-up"
+     "href": "https://www.mdx.ac.uk/courses/undergraduate/business-management-1-year-top-up"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Middlesex：Business Management (2-year top-up) BA</p><p>2 年制要求已修 120 個本科學分，其中至少 90 學分屬商科或相關 HND；2026 年國際生學費 £17,200。另設 1 年制 top-up，要求以課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mdx.ac.uk/courses/undergraduate/business-management-2-year-top-up\" target=\"_blank\" rel=\"noopener\">Middlesex：Business Management (2-year top-up) BA</a></li></ul>"
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Middlesex：Business Management (1-year top-up) BA</p><p>1 年制要求已修 240 個本科學分，其中 100 學分為商科 Level 4；2026/27 國際生學費 £17,200。課程頁未列雅思分數，雅思取自學校本科通用語言要求；語言不足可讀校內語言課。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mdx.ac.uk/courses/undergraduate/business-management-1-year-top-up\" target=\"_blank\" rel=\"noopener\">Middlesex：Business Management (1-year top-up)</a></li><li><a href=\"https://www.mdx.ac.uk/international/entry-requirements-for-international-students/english-language-requirements-for-international-students/\" target=\"_blank\" rel=\"noopener\">Middlesex：English Language Requirements</a></li></ul>"
    }
   ],
   [
    "商科管理",
    "商管插班",
    "謝菲爾德哈勒姆",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS #1001–1200</span></p><p class=\"ap-en\">Business Management BA (Hons)（1 year top-up）</p><div class=\"ap-tags\"><span>1 年</span><span>9 月開學</span><span>實戰諮詢項目</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>謝菲爾德</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,000／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關基礎學位、HND 或已修學分；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想讀一年、做企業實戰項目的商科學生。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS #1001–1200</span></p><p class=\"ap-en\">Business Management BA (Hons)（1 year top-up）</p><div class=\"ap-tags\"><span>1 年</span><span>9 月開學</span><span>實戰諮詢項目</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>謝菲爾德</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,900／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">HND 或基礎學位二年級總評 Merit；或已修 240 學分、總平均 55% 以上</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想讀一年、做企業實戰項目的商科學生。</p>",
    {
     "group": "biz",
     "chips": [
@@ -230,14 +306,14 @@
      "label": "官方說明",
      "href": "https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-management-1-year-topup/full-time/2027"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Sheffield Hallam：Business Management (1 year top-up)</p><p>一年制最後一年插班，可把基礎學位、HND 或已修學分轉成商管學士；國際生學費 £18,000／年，另有國際商務管理插班可選。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-management-1-year-topup/full-time/2027\" target=\"_blank\" rel=\"noopener\">Sheffield Hallam：Business Management (1 year top-up)</a></li></ul>"
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Sheffield Hallam：Business Management (1 year top-up)</p><p>一年制最後一年插班，可把基礎學位、HND 或已修學分轉成商管學士；2027/28 國際生學費 £18,900／年；入學要求為商管 HND 或基礎學位（二年級總評 Merit），或相關學位已修 240 學分、平均 55% 以上；雅思 6.0（各項 5.5），另有國際商務管理插班可選。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-management-1-year-topup/full-time/2027\" target=\"_blank\" rel=\"noopener\">Sheffield Hallam：Business Management (1 year top-up)</a></li></ul>"
    }
   ],
   [
    "商科管理",
    "商管插班",
    "曼城都會",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">QS 2027 #=600</span></p><p class=\"ap-en\">Business Administration and Management BA (Hons) top-up</p><div class=\"ap-tags\"><span>曼徹斯特</span><span>1 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£20,000／年（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關 Level 5 資歷；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在曼徹斯特大城市讀一年商科的學生。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">QS 2027 #=600</span></p><p class=\"ap-en\">Business Administration and Management BA (Hons) top-up</p><div class=\"ap-tags\"><span>曼徹斯特</span><span>1 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£20,000／年（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關 Level 5 資歷；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5，學校本科通用標準）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在曼徹斯特大城市讀一年商科的學生。</p>",
    {
     "group": "biz",
     "chips": [
@@ -248,7 +324,7 @@
      "label": "官方說明",
      "href": "https://www.mmu.ac.uk/study/undergraduate/course/ba-business-administration-and-management-top-up/september-2026/"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Manchester Met：Business Administration and Management (Top-Up)</p><p>2026 年 9 月入學的國際生學費 £20,000／年；語言及國別入學要求在課程頁按國家列出。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/undergraduate/course/ba-business-administration-and-management-top-up/september-2026/\" target=\"_blank\" rel=\"noopener\">Manchester Met：Business Administration and Management (Top-Up)</a></li></ul>"
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Manchester Met：Business Administration and Management (Top-Up)</p><p>2026 年 9 月入學的國際生學費 £20,000／年；課程頁未列雅思分數，雅思取自學校本科通用語言要求。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/undergraduate/course/ba-business-administration-and-management-top-up/september-2026/\" target=\"_blank\" rel=\"noopener\">Manchester Met：Business Administration and Management (Top-Up)</a></li></ul>"
    }
   ],
   [
@@ -273,7 +349,7 @@
    "電腦資訊",
    "計算機插班",
    "倫敦南岸",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Computer Science BSc (Hons)（Top-Up）</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年</span><span>可申高年級入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需計算機相關基礎學位或 HND；未設均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀計算機最後一年的學生。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Computer Science BSc (Hons)（Top-Up）</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年</span><span>可申高年級入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,600（2025/26）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">HND 且二年級至少 60 學分達 Merit，或同等高等教育資歷</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>想在倫敦讀計算機最後一年的學生。</p>",
    {
     "group": "it",
     "chips": [
@@ -284,7 +360,7 @@
      "label": "官方說明",
      "href": "https://lsbu.ac.uk/study/course-finder/computer-science-top-up-bsc"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · LSBU：Computer Science (Top-Up) BSc</p><p>課程為計算機科學最後一年插班；國際生英語要求為雅思 6.0；已在其他大學修讀的學生可申請高年級入學。國際生學費以課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://lsbu.ac.uk/study/course-finder/computer-science-top-up-bsc\" target=\"_blank\" rel=\"noopener\">LSBU：Computer Science (Top-Up) BSc</a></li></ul>"
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · LSBU：Computer Science (Top-Up) BSc</p><p>課程為計算機科學最後一年插班；國際生英語要求為雅思 6.0；已在其他大學修讀的學生可申請高年級入學。2025/26 國際生學費 £17,600；入學要求為 HND（二年級至少 60 學分 Merit）或同等資歷。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://lsbu.ac.uk/study/course-finder/computer-science-top-up-bsc\" target=\"_blank\" rel=\"noopener\">LSBU：Computer Science (Top-Up) BSc</a></li></ul>"
    }
   ],
   [
@@ -357,6 +433,204 @@
      "href": "https://www.bolton.ac.uk/course/BAM044-F-UOB-TX"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Greater Manchester：Business Management (Finance) top-up</p><p>博爾頓大學已更名為大曼徹斯特大學。此為一年制商管（金融）插班，2027 年國際生學費暫定 £17,500，取自第三方網站；語言要求以學校課程頁為準。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.bolton.ac.uk/course/BAM044-F-UOB-TX\" target=\"_blank\" rel=\"noopener\">University of Greater Manchester：BSc Business Management (Finance) top-up</a></li></ul>"
+   }
+  ],
+  [
+   "傳媒設計",
+   "傳媒插班",
+   "考文垂",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考文垂大學 <i>Coventry University</i></span><span class=\"ap-qs\">QS 2027 #=581</span></p><p class=\"ap-en\">Media BA (Hons) top-up</p><div class=\"ap-tags\"><span>1 年</span><span>一年六次開學</span><span>攝影影視視傳</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>考文垂</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需傳媒相關 Level 5 資歷，逐份審核，可能要求作品集</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請，附作品集</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>傳媒、廣告、影視專業讀完兩年的學生。</p>",
+   {
+    "group": "media",
+    "chips": [
+     "雅思 6.0",
+     "作品集"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.coventry.ac.uk/course-structure/ug/top-up/media-ba-hons-top-up/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Coventry：Media BA (Hons) top-up</p><p>一年制傳媒插班，涵蓋攝影、影視、電視與視覺傳達，9 月至翌年 7 月多次開學；雅思 6.0（各項 5.5），申請可能需要作品集。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.coventry.ac.uk/course-structure/ug/top-up/media-ba-hons-top-up/\" target=\"_blank\" rel=\"noopener\">Coventry：Media BA (Hons) top-up</a></li></ul>"
+   }
+  ],
+  [
+   "傳媒設計",
+   "平面設計插班",
+   "曼城都會",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">QS 2027 #=600</span></p><p class=\"ap-en\">International Graphic Design BA (Hons) (Top Up)</p><div class=\"ap-tags\"><span>1 年</span><span>與畢業班同修</span><span>藝術設計學院</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準（同院國際插畫插班 £21,500）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關 HND 或已讀完相關本科二年級</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請，附作品集</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>平面設計、視傳專業讀完兩年的學生。</p>",
+   {
+    "group": "media",
+    "chips": [
+     "作品集",
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mmu.ac.uk/study/undergraduate/course/ba-international-graphic-design-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Manchester Met：International Graphic Design (Top Up)</p><p>直接入讀學士最後一年，適合已完成相關 HND 或本科二年級者；與本科畢業班一起修設計實踐課並參加年度展。雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/undergraduate/course/ba-international-graphic-design-top-up\" target=\"_blank\" rel=\"noopener\">Manchester Met：International Graphic Design (Top Up)</a></li></ul>"
+   }
+  ],
+  [
+   "傳媒設計",
+   "視傳插班",
+   "創意藝術大學",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">創意藝術大學 <i>University for the Creative Arts (UCA)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Studio Practice (Visual Communication) BA (Hons) (Top-Up)</p><div class=\"ap-tags\"><span>1 年</span><span>坎特伯雷校區</span><span>插畫平面動畫</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>坎特伯雷</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,500（2025/26）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關 Level 5 資歷，按作品集審核</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福 88</dd><dt>入學方式</dt><dd>官網直接申請，附作品集</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>插畫、平面、動畫背景，想讀一年拿英國藝術學士的學生。</p>",
+   {
+    "group": "media",
+    "chips": [
+     "藝術院校",
+     "托福 88"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://uca.ac.uk/study/courses/ba-studio-practice-visual-communication"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCA：Studio Practice (Visual Communication) top-up</p><p>一年制混合媒材插班（插畫、平面設計、動畫、攝影），以個人畢業項目為主；2025/26 國際生學費 £17,500。語言要求取自同系平面設計插班：雅思 6.0（各項 5.5）或托福 88。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://uca.ac.uk/study/courses/ba-studio-practice-visual-communication\" target=\"_blank\" rel=\"noopener\">UCA：Studio Practice (Visual Communication) top-up</a></li></ul>"
+   }
+  ],
+  [
+   "工程",
+   "土木插班",
+   "倫敦南岸",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Civil Engineering BEng (Hons) (Top Up)</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年</span><span>HND 或讀完兩年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需土木 HND，或已在他校讀完兩年土木</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福 80</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>土木工程專業讀完兩年、想在倫敦讀完的學生。</p>",
+   {
+    "group": "eng",
+    "chips": [
+     "托福 80",
+     "倫敦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucas.com/explore/courses/e306b24b-777d-494e-a92c-9f473ca5640b/civil-engineering-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCAS：LSBU Civil Engineering (Top Up)</p><p>適合已完成土木 HND，或已在他校讀完兩年土木工程者，修讀本校土木學士第三年課程。國際生語言：雅思 6.0（各項 5.5）或托福 iBT 80。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.ucas.com/explore/courses/e306b24b-777d-494e-a92c-9f473ca5640b/civil-engineering-top-up\" target=\"_blank\" rel=\"noopener\">UCAS：LSBU Civil Engineering (Top Up)</a></li></ul>"
+   }
+  ],
+  [
+   "工程",
+   "工程科學插班",
+   "曼城都會",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">QS 2027 #=600</span></p><p class=\"ap-en\">Engineering Science BSc (Hons) (Top-Up)</p><div class=\"ap-tags\"><span>1 年</span><span>專為國際生設計</span><span>電子電氣強項</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關 HND Merit 以上，或本科 Level 5 平均 50% 以上</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>國內工科讀完兩年、成績中等以上的學生。</p>",
+   {
+    "group": "eng",
+    "chips": [
+     "均分 50%",
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mmu.ac.uk/study/undergraduate/course/bsc-engineering-science-top-up/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCAS／Manchester Met：Engineering Science (Top-up)</p><p>專為持工程文憑的國際生設計的一年制插班；入學示例為相關 HND Merit 以上，或相關本科 Level 5 平均 50% 以上；雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/undergraduate/course/bsc-engineering-science-top-up/\" target=\"_blank\" rel=\"noopener\">UCAS／Manchester Met：Engineering Science (Top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "工程",
+   "工程插班",
+   "北安普頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">北安普頓大學 <i>University of Northampton</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Engineering BSc (Hons) (Top-Up)</p><div class=\"ap-tags\"><span>1 年</span><span>機電系統</span><span>可讀兼讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>北安普頓</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,500／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需工程相關 Level 5 資歷</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>機械、電子背景，預算中等的學生。</p>",
+   {
+    "group": "eng",
+    "chips": [
+     "雅思 6.0",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.northampton.ac.uk/courses/engineering-topup-bsc-hons/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Northampton：Engineering (Top-Up) BSc</p><p>一年全日制工程插班，涵蓋電子與機械系統設計；國際生全日制學費 £18,500；本科國際生語言要求雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.northampton.ac.uk/courses/engineering-topup-bsc-hons/\" target=\"_blank\" rel=\"noopener\">Northampton：Engineering (Top-Up) BSc</a></li></ul>"
+   }
+  ],
+  [
+   "健康社工",
+   "健康社照插班",
+   "謝菲爾德哈勒姆",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS #1001–1200</span></p><p class=\"ap-en\">Health and Social Care Studies BSc (Hons)（1 year top-up）</p><div class=\"ap-tags\"><span>1 年</span><span>非註冊護理崗位</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>謝菲爾德</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,000／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需健康社照相關基礎學位或 Level 5 資歷</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>健康管理、護理助理背景，想做醫療社照非註冊崗位的學生。</p>",
+   {
+    "group": "health",
+    "chips": [
+     "1 年",
+     "社照"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.shu.ac.uk/courses/health-and-social-care-management/bsc-honours-health-and-social-care-studies-1-year-topup/full-time/2026"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Sheffield Hallam：Health and Social Care Studies (1 year top-up)</p><p>課程面向健康與社會照護機構的非註冊崗位（如助理執業員）；2026/27 國際生學費 £18,000／年。注意：此學位不等於註冊護士或註冊社工資格。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.shu.ac.uk/courses/health-and-social-care-management/bsc-honours-health-and-social-care-studies-1-year-topup/full-time/2026\" target=\"_blank\" rel=\"noopener\">Sheffield Hallam：Health and Social Care Studies (1 year top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "健康社工",
+   "健康社照插班",
+   "格林威治",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">格林威治大學 <i>University of Greenwich</i></span><span class=\"ap-qs\">QS 2027 #791–800（第三方資料）</span></p><p class=\"ap-en\">Health and Social Care BA (Hons) (Top-up)</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年</span><span>可兼讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,975（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需社照、房屋、健康或護理相關文憑</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>有社照、護理文憑，需要學位升職的學生。</p>",
+   {
+    "group": "health",
+    "chips": [
+     "倫敦",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gre.ac.uk/undergraduate-courses/eduhea/health-social-care-ba-hons-top-up/2026"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Greenwich：Health and Social Care BA (Top-up)</p><p>面向持文憑、有社照、房屋、健康或護理背景、需要學位晉升的人士；2026/27 國際生學費 £17,975，可全日或兼讀。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.gre.ac.uk/undergraduate-courses/eduhea/health-social-care-ba-hons-top-up/2026\" target=\"_blank\" rel=\"noopener\">Greenwich：Health and Social Care BA (Top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "健康社工",
+   "健康社照插班",
+   "蘭開夏",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">蘭開夏大學 <i>University of Lancashire</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Health & Social Care BSc (Hons) (Top-up)</p><div class=\"ap-tags\"><span>1 年</span><span>普雷斯頓</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>普雷斯頓</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,325／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需健康社照基礎學位或同等 Level 5 資歷</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>健康社照專業讀完兩年、想讀一年拿學士的學生。</p>",
+   {
+    "group": "health",
+    "chips": [
+     "1 年",
+     "社照"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lancashire.ac.uk/undergraduate/courses/health-social-care-bsc-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Lancashire：Health & Social Care (Top-up)</p><p>把健康社照基礎學位或同等 Level 5 資歷升為榮譽學士；2026/27 國際生全日制學費 £17,325／年。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.lancashire.ac.uk/undergraduate/courses/health-social-care-bsc-top-up\" target=\"_blank\" rel=\"noopener\">University of Lancashire：Health & Social Care (Top-up)</a></li></ul>"
+   }
+  ],
+  [
+   "旅遊酒店",
+   "酒店旅遊插班",
+   "曼城都會",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">QS 2027 #=600</span></p><p class=\"ap-en\">International Hospitality and Tourism Management BSc (Hons) (Top-Up)</p><div class=\"ap-tags\"><span>1 年</span><span>酒店營運</span><span>危機管理</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£20,000／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關 HND、基礎學位或同等 Level 5 學分</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>酒店、旅遊管理專業讀完兩年的學生。</p>",
+   {
+    "group": "tour",
+    "chips": [
+     "雅思 6.0",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mmu.ac.uk/study/undergraduate/course/bsc-international-hospitality-and-tourism-management-top-up/september-2027"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Manchester Met：International Hospitality and Tourism Management (Top-Up)</p><p>一年制插班，核心課包括跨文化酒店管理、全球旅遊發展、酒店營運策略；2026/27 國際生學費 £20,000；雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/undergraduate/course/bsc-international-hospitality-and-tourism-management-top-up/september-2027\" target=\"_blank\" rel=\"noopener\">Manchester Met：International Hospitality and Tourism Management (Top-Up)</a></li></ul>"
+   }
+  ],
+  [
+   "旅遊酒店",
+   "旅遊酒店插班",
+   "謝菲爾德哈勒姆",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS #1001–1200</span></p><p class=\"ap-en\">International Tourism and Hospitality Business Management BSc (Hons)（1 year top-up）</p><div class=\"ap-tags\"><span>1 年</span><span>可選旅遊或酒店</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>謝菲爾德</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,000／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">需相關 HND、基礎學位或已修學分</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準；托福見官網</dd><dt>入學方式</dt><dd>官網直接申請</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>旅遊或酒店管理背景，想讀一年的學生。</p>",
+   {
+    "group": "tour",
+    "chips": [
+     "1 年",
+     "旅遊酒店"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-international-tourism-and-hospitality-business-management-1-year-topup/full-time/2026"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Sheffield Hallam：International Tourism and Hospitality Business Management (1 year top-up)</p><p>一年制插班，可在旅遊或酒店方向選修；2026/27 國際生學費 £18,000／年。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-international-tourism-and-hospitality-business-management-1-year-topup/full-time/2026\" target=\"_blank\" rel=\"noopener\">Sheffield Hallam：International Tourism and Hospitality Business Management (1 year top-up)</a></li></ul>"
    }
   ],
   [
