@@ -74,6 +74,11 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -98,13 +103,13 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>德國留學</h2></div>
-<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">留學概覽</button><button type="button" class="cd-tab" data-tab="masters">碩士申請</button><button type="button" class="cd-tab" data-tab="phd">博士申請</button><button type="button" class="cd-tab" data-tab="visa">簽證資金</button><button type="button" class="cd-tab" data-tab="alternatives">其他選擇</button><button type="button" class="cd-tab" data-tab="faq">常見問題</button><input class="cd-search" type="search" placeholder="搜尋專業、APS、簽證" aria-label="搜尋"></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">留學概覽</button><button type="button" class="cd-tab" data-tab="bachelor">本科申請</button><button type="button" class="cd-tab" data-tab="masters">碩士申請</button><button type="button" class="cd-tab" data-tab="phd">博士申請</button><button type="button" class="cd-tab" data-tab="visa">簽證資金</button><button type="button" class="cd-tab" data-tab="alternatives">其他選擇</button><button type="button" class="cd-tab" data-tab="faq">常見問題</button><input class="cd-search" type="search" placeholder="搜尋專業、APS、簽證" aria-label="搜尋"></div>
 <div class="cd-tip"><b>申請準備：</b>先確認課程學分、授課語言與申請截止，再安排 APS、材料及資金。</div>
-<div class="cd-grouphead">全部要點<span><span class="cd-count">20</span> 項</span></div>
+<div class="cd-grouphead">全部要點<span><span class="cd-count">23</span> 項</span></div>
 <div class="cd-grid"><article class="cd-card" data-tab="overview" id="germany-1">
 <div class="cd-top"><span class="cd-region">留學概覽</span></div>
 <h3>學費生活</h3>
-<div class="cd-chips"><span>14州免學費</span><span>BW €1,500</span><span>學期費</span></div>
+<div class="cd-chips"><span>BW €1,500</span><span>學期費</span></div>
 <div class="cd-desc"><p>公立大學多數州學士及連續型碩士仍免學費；目前只有巴登－符騰堡州全州向非歐盟學生收 €1,500／學期，巴伐利亞由各校自定（TUM、FAU 等）。另每學期繳學期費約 €350–400，部分含交通票；住宿、保險及生活費另列預算。</p></div>
 <template class="cd-more"><p><strong>來源：</strong>DAAD 學費與生活費說明；各州高教法及大學收費章程。核對日期：2026 年 11 月 30 日。</p><ul><li>德國公立大學原則上首個學位及連續型碩士不收學費，但每學期須繳學期費（Semesterbeitrag），各校不同。</li><li>巴登－符騰堡州自 2017/18 冬季學期起向非歐盟／EEA 學生收 €1,500／學期；第二學位 €650／學期。</li><li>巴伐利亞 2023 年起容許大學自定非歐盟學費，各校金額不同。</li><li>其餘 14 州目前沒有一般性的非歐盟學費；部分州對超長修業或第二學位另收費。</li></ul></template>
 
@@ -136,6 +141,33 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 
 
 
+</article>
+<article class="cd-card" data-tab="bachelor" id="germany-b1">
+<div class="cd-top"><span class="cd-region">本科申請</span></div>
+<h3>高考直申</h3>
+
+<div class="cd-desc"><p>2019 年起參加高考、持普通高中畢業證者，高考總分達本省滿分約 70%（750 分卷約 525 分）且選考科目對口，可經 APS 高考程序直接申請相關專業本科，不用讀預科。醫學、法律等熱門專業門檻更高。</p></div>
+<template class="cd-more"><p><b>中文摘要</b>：APS「70% 高考程序」說明，符合全部條件者取得相關專業的本科直接入學資格；須提交高中畢業證及高考成績等，專業範圍按高考科目判斷。分數線及科目以 APS 當期須知為準。</p><p>來源：APS 北京審核部；核對日期：2026-12-06。</p></template>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.aps.org.cn/wp-content/uploads/272_voraussetzungen_70_verfahren_gaokao_deu.pdf" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+<article class="cd-card" data-tab="bachelor" id="germany-b2">
+<div class="cd-top"><span class="cd-region">本科申請</span></div>
+<h3>預科路線</h3>
+
+<div class="cd-desc"><p>高考未達七成但符合 APS 60% 程序者，可先讀一年預科（Studienkolleg），考過結業考試（FSP）再讀本科。公立預科免學費，只交學期費約 €95–439；私立約 €2,180–10,750／學期。一般要德語 B1，部分要 B2，並須通過入學考試。</p></div>
+<template class="cd-more"><p><b>中文摘要</b>：APS「60% 高考程序」給予經預科或結業考試取得的專業定向入學資格；是否錄取由各預科決定。預科多數要求德語 B1 起、須考入學試；公私立費用為第三方整理（studienkolleg.org，2026）。</p><p>來源：APS；studienkolleg.org；核對日期：2026-12-06。</p></template>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.aps.org.cn/wp-content/uploads/271_voraussetzungen_60_verfahren_gaokao_deu.pdf" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+<article class="cd-card" data-tab="bachelor" id="germany-b3">
+<div class="cd-top"><span class="cd-region">本科申請</span></div>
+<h3>已讀大學</h3>
+
+<div class="cd-desc"><p>國內已讀過大學再去德國重讀本科，可用大學成績申請：已有本科畢業證、學位證的可直接申請對口本科；在讀生一般 211 院校讀滿 1 學期、普通院校讀滿 3 學期（均分要求以 APS 為準）。學分通常不互認，要從一年級讀起。</p></div>
+<template class="cd-more"><p><b>中文摘要</b>：uni-assist 中國申請須知列明，可用高考成績、本科學位證或大學成績單等作為入學資格依據，並須附 APS 證書。在讀學期數及均分門檻為業界整理數字，遞交前以 APS 及目標大學要求核對。</p><p>來源：uni-assist；APS；核對日期：2026-12-06。</p></template>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.uni-assist.de/tools/laenderhinweise/laenderdetails/country/cn/" rel="noopener" target="_blank">官方說明</a></div>
 </article>
 <article class="cd-card" data-tab="masters" id="germany-4">
 <div class="cd-top"><span class="cd-region">碩士申請</span></div>
@@ -203,7 +235,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <article class="cd-card" data-tab="visa" id="germany-20">
 <div class="cd-top"><span class="cd-region">簽證資金</span></div>
 <h3>讀書打工</h3>
-<div class="cd-chips"><span>140 全日</span><span>每週 20 小時</span></div>
+<div class="cd-chips"><span>140 全日</span></div>
 <div class="cd-desc"><p>學生居留每年可工作 140 個全日或 280 個半日（4 小時以內算半日），不用勞工局批准；也可選上課期間每週不超過 20 小時的工讀生身份，學期假可做全職。必修實習不計入 140 日，自願實習要計入。</p></div>
 
 
@@ -275,7 +307,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <article class="cd-card" data-tab="faq" id="germany-19">
 <div class="cd-top"><span class="cd-region">常見問題</span></div>
 <h3>會否漲價</h3>
-<div class="cd-chips"><span>已入學不受影響</span><span>草案未立法</span></div>
+
 <div class="cd-desc"><p>收費集中在巴符州及巴伐利亞個別大學；TUM 2027/28 起新生調價，已入學者維持原價。薩克森有收費草案仍在審議，梅前州、圖林根已否決，以各州正式立法為準。</p></div>
 <template class="cd-more"><p><strong>來源：</strong>TUM 官方收費頁；各州議會紀錄。核對日期：2026 年 11 月 30 日。</p><ul><li>TUM 調價只適用 2027/28 冬季學期起入學的新生。</li><li>FAU 新收費不影響已入學學生。</li><li>薩克森 AfD 收費草案（至少 €1,500）仍在委員會；梅克倫堡－前波美拉尼亞（2026 年 6 月 3 日）及圖林根（2026 年 6 月 25 日）已否決類似草案；北威州 2026 年 7 月新高教法未加學費。</li><li>選校前應查該校當期收費章程，並把學費寫入資金預算。</li></ul></template>
 
@@ -283,7 +315,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 <div class="cd-foot">資料核對：2026 年 11 月 30 日。<a href="https://www.daad.de/en/studying-in-germany/living-in-germany/finances/">學費資料</a> · <a href="https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying">簽證資料</a>。入學、聘用與居留以當期官方公告及書面通知為準。</div>
-</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script><section class="band"><h2>預約諮詢</h2><p>提供學歷、專業、語言程度、入學年份與預算，了解免費代辦是否適用；其他申請輔導依委託範圍書面報價，院校及第三方費用另付。</p><p><a class="btn btn-primary" href="https://wa.me/447947991572?text=%E5%BE%B7%E5%9C%8B%E7%95%99%E5%AD%B8%E8%AB%AE%E8%A9%A2">預約諮詢</a> <a href="mailto:office@overseasuk.com?subject=Germany%20study%20enquiry">電郵諮詢</a> · <a href="/zh/services/ai-tool-shop/">申請工具</a> · <a href="/zh/countries/">國家目錄</a></p></section>
+</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script><section class="band"><h2>預約諮詢</h2><p>提供學歷、專業、語言程度、入學年份與預算，了解免費代辦是否適用；其他申請輔導依委託範圍書面報價，院校及第三方費用另付。</p><p><a class="btn btn-primary" href="https://wa.me/447947991572?text=%E5%BE%B7%E5%9C%8B%E7%95%99%E5%AD%B8%E8%AB%AE%E8%A9%A2">預約諮詢</a> <a href="mailto:office@overseasuk.com?subject=Germany%20study%20enquiry">電郵諮詢</a> · <a href="/zh/services/ai-tool-shop/">申請工具</a> · <a href="/zh/countries/">國家目錄</a></p></section>
 
     <div class="page-utility-bar" data-page-share>
       <div class="page-utility-inner">
