@@ -2932,44 +2932,7 @@
    "href": "#sec-visa"
   }
  ],
- "/zh/services/history-phd-schools": [
-  {
-   "value": "精選",
-   "count": "3 項",
-   "note": "附截止日資助",
-   "href": "#sec-feat"
-  },
-  {
-   "value": "英國",
-   "count": "10 項",
-   "note": "帝國・思想史",
-   "href": "#sec-uk"
-  },
-  {
-   "value": "美東",
-   "count": "11 項",
-   "note": "常春藤為主",
-   "href": "#sec-use"
-  },
-  {
-   "value": "美中西",
-   "count": "7 項",
-   "note": "芝大・西岸",
-   "href": "#sec-usw"
-  },
-  {
-   "value": "歐洲",
-   "count": "7 項",
-   "note": "國際史・殖民史",
-   "href": "#sec-eu"
-  },
-  {
-   "value": "亞太",
-   "count": "6 項",
-   "note": "港新澳",
-   "href": "#sec-asia"
-  }
- ],
+ "/zh/services/history-phd-schools": [{"value": "牛劍", "count": "2 項", "note": "學院制博士", "href": "#sec-ox"}, {"value": "倫敦", "count": "5 項", "note": "國際史・帝國史", "href": "#sec-lon"}, {"value": "其他英校", "count": "6 項", "note": "帝國中心・思想史", "href": "#sec-ukx"}, {"value": "美東", "count": "11 項", "note": "常春藤為主", "href": "#sec-use"}, {"value": "美中西", "count": "7 項", "note": "芝大・西岸", "href": "#sec-usw"}, {"value": "加拿大", "count": "3 項", "note": "含學費資助", "href": "#sec-ca"}, {"value": "歐洲", "count": "7 項", "note": "多為受薪職位", "href": "#sec-eu"}, {"value": "亞太", "count": "6 項", "note": "獎學金制", "href": "#sec-asia"}],
  "/zh/services/france-perfume-schools": [
   {"value": "南法", "count": "8 項", "note": "格拉斯・尼斯", "href": "#sec-south"},
   {"value": "巴黎", "count": "15 項", "note": "ISIPCA・商學院", "href": "#sec-paris"},

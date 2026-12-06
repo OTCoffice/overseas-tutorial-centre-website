@@ -2,7 +2,7 @@
   "slug": "history-phd-schools",
   "name": "史博院校",
   "sub": "全球與帝國史・思想史博士院校集錦｜英國・北美・歐洲・亞太",
-  "summary": "全球與帝國史、思想史方向的歷史博士院校集錦：英國、北美、歐洲、亞太共 47 個項目；精選 3 個附截止日與資助，其餘列項目原名與官網。",
+  "summary": "全球與帝國史、思想史方向的歷史博士院校集錦：英國、北美、歐洲、亞太共 47 個項目；每個項目列校名中英、QS 2027、官網課程原名、學費或資助、入學要求。",
   "summaryZh": "帝國史、思想史博士院校集錦 47 個項目：英國、北美、歐洲、亞太，項目原名與官網。",
   "audience": "想讀歷史博士、方向是全球與帝國史或思想史的同學，包括藝術史、文學等跨專業背景。",
   "items": [
@@ -39,730 +39,816 @@
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "updated": "2026-12-05",
-  "intro": "全球與帝國史、思想史大多不是獨立的博士學位，而是歷史博士底下的研究方向，所以選校要看有沒有做這個方向的導師和研究中心，例如倫敦政經的國際史、埃克塞特的帝國與全球史中心、瑪麗皇后的政治思想史中心、聖安德魯斯的思想史研究所。英國博士一般 3–4 年、多要求相關碩士；美國博士年限較長、含修課與資格考，資助條件以各校為準。最上面 3 張大卡附截止日與資助；其餘列項目原名與官網。路線怎樣走，先看<a href=\"/zh/services/oxford-art-history-phd/\">藝史轉史</a>。",
+  "intro": "全球與帝國史、思想史大多不是獨立的博士學位，而是歷史博士底下的研究方向，所以選校要看有沒有做這個方向的導師和研究中心。本頁按地區列出 47 個項目，每張卡寫明學校中英文名、官網課程原名、學制、學費或資助、入學要求和專業學術地位。卡片右上角「QS 2027 第 N」指 QS 世界大學綜合排名（2026 年 6 月公佈）；歐洲大學學院、日內瓦研究院屬研究生院，不參加綜合排名。英國博士多數自費（國際生每年約 £24,000–37,000），美加名校博士一般附多年資助，歐陸不少是受薪職位。學費、資助、截止日核對於 2026-12-06，查不到官方數字的寫「以官方為準」。路線怎樣走，先看<a href=\"/zh/services/oxford-art-history-phd/\">藝史轉史</a>。",
   "groups": [
     {
-      "id": "feat",
-      "label": "精選",
-      "desc": "附截止日與資助",
-      "heroNote": "",
-      "anchor": "sec-feat"
+      "id": "ox",
+      "label": "牛劍",
+      "desc": "牛津、劍橋",
+      "heroNote": "學院制博士",
+      "anchor": "sec-ox"
     },
     {
-      "id": "uk",
-      "label": "英國",
-      "desc": "帝國史、思想史研究中心集中",
-      "heroNote": "",
-      "anchor": "sec-uk"
+      "id": "lon",
+      "label": "倫敦",
+      "desc": "倫敦政經、國王、UCL、亞非、瑪麗女王",
+      "heroNote": "國際史・帝國史",
+      "anchor": "sec-lon"
+    },
+    {
+      "id": "ukx",
+      "label": "其他英校",
+      "desc": "華威、埃克塞特、聖安德魯斯、薩塞克斯、愛丁堡",
+      "heroNote": "帝國中心・思想史",
+      "anchor": "sec-ukx"
     },
     {
       "id": "use",
       "label": "美東",
       "desc": "常春藤與東岸名校",
-      "heroNote": "",
+      "heroNote": "常春藤為主",
       "anchor": "sec-use"
     },
     {
       "id": "usw",
       "label": "美中西",
       "desc": "中西部與西岸",
-      "heroNote": "",
+      "heroNote": "芝大・西岸",
       "anchor": "sec-usw"
     },
     {
       "id": "ca",
       "label": "加拿大",
       "desc": "多倫多、蒙特利爾、溫哥華",
-      "heroNote": "",
+      "heroNote": "含學費資助",
       "anchor": "sec-ca"
     },
     {
       "id": "eu",
       "label": "歐洲",
-      "desc": "國際史、殖民與全球史",
-      "heroNote": "",
+      "desc": "意、瑞、荷、法、德、丹",
+      "heroNote": "多為受薪職位",
       "anchor": "sec-eu"
     },
     {
       "id": "asia",
       "label": "亞太",
-      "desc": "港新澳",
-      "heroNote": "",
+      "desc": "港、新、澳",
+      "heroNote": "獎學金制",
       "anchor": "sec-asia"
     }
   ],
   "cards": [
     [
       "英國",
+      "歷史博士",
       "牛津",
-      "英國牛津",
-      "<p>牛津歷史博士：一個學位、13 個研究主題，其中包括全球與帝國史、思想史。本碩各要 68% 以上；研究計劃 500–1,000 字、寫作樣本 4,000 字內；2026-27 海外學費每年 £37,080。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">牛津大學 <i>University of Oxford</i></span><span class=\"ap-qs\">QS 2027 第 4</span></p><p class=\"ap-en\">DPhil in History</p><div class=\"ap-tags\"><span>13 個研究主題</span><span>含帝國・思想史</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>牛津</dd><dt>學制</dt><dd>全日制 3–4 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£37,080／年（2026-27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd>本科、碩士總分及論文均 68% 以上</dd><dt>材料</dt><dd>研究計劃 500–1,000 字；寫作樣本 4,000 字內；三封推薦信</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>歷史博士下設 13 個研究主題，全球與帝國史、思想史都是其中之一。</p>",
       {
-        "group": "feat",
-        "chips": [
-          "兩主題",
-          "68%"
-        ],
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 牛津大學：DPhil in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>牛津大學（University of Oxford）</td></tr><tr><th>課程</th><td>DPhil in History</td></tr><tr><th>城市</th><td>牛津</td></tr><tr><th>學制</th><td>全日制 3–4 年</td></tr><tr><th>國際生學費</th><td>£37,080／年（2026-27）</td></tr><tr><th>成績</th><td>本科、碩士總分及論文均 68% 以上</td></tr><tr><th>材料</th><td>研究計劃 500–1,000 字；寫作樣本 4,000 字內；三封推薦信</td></tr><tr><th>學術地位</th><td>歷史博士下設 13 個研究主題，全球與帝國史、思想史都是其中之一。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.ox.ac.uk/admissions/graduate/courses/dphil-history\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-1",
+        "group": "ox",
         "primary": {
           "label": "官方說明",
           "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-history"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>主題</h4><p>13 個研究主題，含全球與帝國史、思想史</p><h4>成績</h4><p>本科、碩士各須總分及論文 68% 以上</p><h4>材料</h4><p>研究計劃 500–1,000 字；寫作樣本 4,000 字內；三封推薦信</p><h4>學費</h4><p>2026-27 海外全日制每年 £37,080</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；截止日、學費與資助以申請當年官網為準。</p><ul><li><a href=\"https://www.ox.ac.uk/admissions/graduate/courses/dphil-history\" target=\"_blank\" rel=\"noopener\">DPhil in History</a></li></ul>",
-        "id": "hps-1"
+        }
       }
     ],
     [
       "英國",
+      "歷史博士",
       "劍橋",
-      "英國劍橋",
-      "<p>劍橋歷史博士（PhD in History）。2027/28 入學的大學主要獎學金截止日為 2026 年 12 月 8 日和 2027 年 1 月 6 日，想申獎學金要趕在這兩個日期前。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">劍橋大學 <i>University of Cambridge</i></span><span class=\"ap-qs\">QS 2027 第 6</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>導師名額決定錄取</span><span>學院制</span><span>12月8日資助截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>劍橋</dd><dt>學制</dt><dd>全日制 3–4 年；兼讀 4–7 年</dd><dt>申請</dt><dd>2027-05-13 截止；資助 2026-12-08</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官方費用頁為準（另付書院費）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd>碩轉博一般要求碩士平均 70 分</dd><dt>條件</dt><dd>須有合適導師可接收</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網說明歷史學院學生在 Gates、Cambridge Trust、AHRC 等全校資助競爭中成績突出。</p>",
       {
-        "group": "feat",
-        "chips": [
-          "12月8日",
-          "1月6日"
-        ],
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 劍橋大學：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>劍橋大學（University of Cambridge）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>劍橋</td></tr><tr><th>學制</th><td>全日制 3–4 年；兼讀 4–7 年</td></tr><tr><th>申請</th><td>2027-05-13 截止；資助 2026-12-08</td></tr><tr><th>國際生學費</th><td>以官方費用頁為準（另付書院費）</td></tr><tr><th>成績</th><td>碩轉博一般要求碩士平均 70 分</td></tr><tr><th>條件</th><td>須有合適導師可接收</td></tr><tr><th>學術地位</th><td>官網說明歷史學院學生在 Gates、Cambridge Trust、AHRC 等全校資助競爭中成績突出。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.postgraduate.study.cam.ac.uk/courses/directory/hihipdhis\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-2",
+        "group": "ox",
         "primary": {
           "label": "官方說明",
           "href": "https://www.postgraduate.study.cam.ac.uk/courses/directory/hihipdhis"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>獎學金</h4><p>2027/28 入學大學主要資助截止：2026-12-08、2027-01-06</p><h4>提示</h4><p>入學截止與獎學金截止不同，以課程頁為準</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；截止日、學費與資助以申請當年官網為準。</p><ul><li><a href=\"https://www.postgraduate.study.cam.ac.uk/courses/directory/hihipdhis\" target=\"_blank\" rel=\"noopener\">PhD in History</a></li></ul>",
-        "id": "hps-2"
+        }
       }
     ],
     [
       "英國",
-      "倫敦政經",
-      "英國倫敦",
-      "<p>倫敦政經國際史博士（MPhil/PhD International History），帝國、冷戰、全球史方向集中。博士獎學金及 ESRC 資助截止 2027 年 1 月 13 日；最後申請截止 2027 年 5 月 27 日。</p>",
+      "國際史",
+      "倫敦",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦政治經濟學院 <i>London School of Economics and Political Science</i></span><span class=\"ap-qs\">QS 2027 第 62</span></p><p class=\"ap-en\">MPhil/PhD International History</p><div class=\"ap-tags\"><span>冷戰研究研討會</span><span>約 20 位教員</span><span>1月13日資助截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>全日制 3–4 年（至少 2 年）</dd><dt>申請</dt><dd>2027-05-27 截止；資助 2027-01-13</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官方費用表為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>相關授課碩士，總分及論文 67% 以上</dd><dt>語言</dt><dd>LSE「Research」級英語</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系自稱英國歷史研究重鎮之一，約 20 位教員、35 名以上博士生。</p>",
       {
-        "group": "feat",
-        "chips": [
-          "1月13日",
-          "國際史"
-        ],
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 倫敦政治經濟學院：MPhil/PhD International History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>倫敦政治經濟學院（London School of Economics and Political Science）</td></tr><tr><th>課程</th><td>MPhil/PhD International History</td></tr><tr><th>城市</th><td>倫敦</td></tr><tr><th>學制</th><td>全日制 3–4 年（至少 2 年）</td></tr><tr><th>申請</th><td>2027-05-27 截止；資助 2027-01-13</td></tr><tr><th>國際生學費</th><td>以官方費用表為準</td></tr><tr><th>學歷</th><td>相關授課碩士，總分及論文 67% 以上</td></tr><tr><th>語言</th><td>LSE「Research」級英語</td></tr><tr><th>學術地位</th><td>學系自稱英國歷史研究重鎮之一，約 20 位教員、35 名以上博士生。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/mphilphd-international-history\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-3",
+        "group": "lon",
         "primary": {
           "label": "官方說明",
           "href": "https://www.lse.ac.uk/study-at-lse/graduate/mphilphd-international-history"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><h4>資助</h4><p>LSE 博士獎學金及 ESRC 資助截止：2027-01-13</p><h4>最後截止</h4><p>2027-05-27（仍可競爭未頒出的獎學金）</p><p class=\"cd-source\">核對：2026-12-05。官方頁面中文摘要，非官方譯文；截止日、學費與資助以申請當年官網為準。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/mphilphd-international-history\" target=\"_blank\" rel=\"noopener\">MPhil/PhD International History</a></li></ul>",
-        "id": "hps-3"
+        }
       }
     ],
     [
       "英國",
-      "國王學院",
+      "歷史博士",
       "倫敦",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦國王學院 <i>King&#x27;s College London</i></span><span class=\"ap-qs\">QS 2027 第 37</span></p><p class=\"ap-en\">History Research MPhil/PhD</p><div class=\"ap-tags\"><span>可與港大或新國大聯培</span><span>中世紀至現代</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>全日制 3–4 年；兼讀 6–7 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£30,750／年（2027-28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>研究計劃、推薦信（細節見官網）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱歷史系在 REF 研究評估中英國第五；學生可免費使用利德爾・哈特軍事檔案館。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "History Research MPhil/PhD",
-        "tag": "倫敦",
-        "href": "https://www.kcl.ac.uk/history/phd",
-        "id": "hps-m1"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 倫敦國王學院：History Research MPhil/PhD</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>倫敦國王學院（King&#x27;s College London）</td></tr><tr><th>課程</th><td>History Research MPhil/PhD</td></tr><tr><th>城市</th><td>倫敦</td></tr><tr><th>學制</th><td>全日制 3–4 年；兼讀 6–7 年</td></tr><tr><th>國際生學費</th><td>£30,750／年（2027-28）</td></tr><tr><th>材料</th><td>研究計劃、推薦信（細節見官網）</td></tr><tr><th>學術地位</th><td>官網稱歷史系在 REF 研究評估中英國第五；學生可免費使用利德爾・哈特軍事檔案館。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.kcl.ac.uk/history/phd\" target=\"_blank\" rel=\"noopener\">課程官網</a></li><li><a href=\"https://www.kcl.ac.uk/study/postgraduate-research/areas/history-research-mphil-phd/funding-fees-and-costs\" target=\"_blank\" rel=\"noopener\">費用頁</a></li></ul>",
+        "id": "hps-4",
+        "group": "lon",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/history/phd"
+        }
       }
     ],
     [
       "英國",
-      "倫大學院",
+      "歷史博士",
+      "倫敦布魯",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學學院 <i>University College London</i></span><span class=\"ap-qs\">QS 2027 第 8</span></p><p class=\"ap-en\">History MPhil/PhD</p><div class=\"ap-tags\"><span>約 12 個月轉博</span><span>70–90 名博士生</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦布魯姆斯伯里</dd><dt>學制</dt><dd>全日制 3 年；兼讀 5 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£31,300／年（2026-27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>優於榮譽學士，一般已有含研究成分的碩士</dd><dt>語言</dt><dd>UCL 英語 Level 4</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系同時有 70 至 90 名博士生；畢業 15 個月後 95.8% 已就業或升學。</p>",
+      {
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 倫敦大學學院：History MPhil/PhD</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>倫敦大學學院（University College London）</td></tr><tr><th>課程</th><td>History MPhil/PhD</td></tr><tr><th>城市</th><td>倫敦布魯姆斯伯里</td></tr><tr><th>學制</th><td>全日制 3 年；兼讀 5 年</td></tr><tr><th>國際生學費</th><td>£31,300／年（2026-27）</td></tr><tr><th>學歷</th><td>優於榮譽學士，一般已有含研究成分的碩士</td></tr><tr><th>語言</th><td>UCL 英語 Level 4</td></tr><tr><th>學術地位</th><td>學系同時有 70 至 90 名博士生；畢業 15 個月後 95.8% 已就業或升學。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/graduate/courses/history-mphilphd\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-5",
+        "group": "lon",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/history-mphilphd"
+        }
+      }
+    ],
+    [
+      "英國",
+      "歷史博士",
       "倫敦",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學亞非學院 <i>SOAS University of London</i></span><span class=\"ap-qs\">QS 2027 第 458</span></p><p class=\"ap-en\">MPhil/PhD in History</p><div class=\"ap-tags\"><span>亞非中東區域史</span><span>研究計劃 2,000 字</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>3 年，全日制或兼讀</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£24,330／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>2:1 學士＋相關碩士，碩士論文 65% 以上</dd><dt>材料</dt><dd>2,000 字研究計劃、一封推薦信</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網引 QS 2026 學科排名：歷史英國第 7、全球第 36。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "History MPhil/PhD",
-        "tag": "倫敦",
-        "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/history-mphilphd",
-        "id": "hps-m2"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 倫敦大學亞非學院：MPhil/PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>倫敦大學亞非學院（SOAS University of London）</td></tr><tr><th>課程</th><td>MPhil/PhD in History</td></tr><tr><th>城市</th><td>倫敦</td></tr><tr><th>學制</th><td>3 年，全日制或兼讀</td></tr><tr><th>國際生學費</th><td>£24,330／年</td></tr><tr><th>學歷</th><td>2:1 學士＋相關碩士，碩士論文 65% 以上</td></tr><tr><th>材料</th><td>2,000 字研究計劃、一封推薦信</td></tr><tr><th>學術地位</th><td>官網引 QS 2026 學科排名：歷史英國第 7、全球第 36。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.soas.ac.uk/study/find-course/mphil/phd-history\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-6",
+        "group": "lon",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.soas.ac.uk/study/find-course/mphil/phd-history"
+        }
       }
     ],
     [
       "英國",
-      "亞非學院",
+      "歷史博士",
       "倫敦",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦瑪麗女王大學 <i>Queen Mary University of London</i></span><span class=\"ap-qs\">QS 2027 第 103</span></p><p class=\"ap-en\">PhD History</p><div class=\"ap-tags\"><span>政治思想史中心</span><span>海外交換</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦</dd><dt>學制</dt><dd>以官網為準</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官方費用表為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>2007 年成立政治思想史與思想史研究中心；官網稱歷史學院在上次 REF 評估中全英第 7。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "MPhil/PhD in History",
-        "tag": "亞非中東",
-        "href": "https://www.soas.ac.uk/study/find-course/mphil/phd-history",
-        "id": "hps-m3"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 倫敦瑪麗女王大學：PhD History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>倫敦瑪麗女王大學（Queen Mary University of London）</td></tr><tr><th>課程</th><td>PhD History</td></tr><tr><th>城市</th><td>倫敦</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>國際生學費</th><td>以官方費用表為準</td></tr><tr><th>學歷</th><td>以官網為準</td></tr><tr><th>學術地位</th><td>2007 年成立政治思想史與思想史研究中心；官網稱歷史學院在上次 REF 評估中全英第 7。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://qmul.ac.uk/history/study/phd\" target=\"_blank\" rel=\"noopener\">課程官網</a></li><li><a href=\"https://projects.history.qmul.ac.uk/hpt/\" target=\"_blank\" rel=\"noopener\">政治思想史中心</a></li></ul>",
+        "id": "hps-7",
+        "group": "lon",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://qmul.ac.uk/history/study/phd"
+        }
       }
     ],
     [
       "英國",
-      "瑪麗皇后",
-      "倫敦",
-      "",
-      {
-        "mini": true,
-        "group": "uk",
-        "prog": "Centre for the Study of the History of Political Thought",
-        "tag": "政治思想",
-        "href": "https://projects.history.qmul.ac.uk/hpt/",
-        "id": "hps-m4"
-      }
-    ],
-    [
-      "英國",
-      "華威",
+      "歷史博士",
       "考文垂",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">華威大學 <i>University of Warwick</i></span><span class=\"ap-qs\">QS 2027 第 68</span></p><p class=\"ap-en\">History MPhil/PhD</p><div class=\"ap-tags\"><span>全球史與文化中心</span><span>研究計劃 2,000 字</span><span>8月2日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>考文垂</dd><dt>學制</dt><dd>全日制 3–4 年；兼讀 5–7 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">約 £25,920／年（第三方資料）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>2:1 學士＋歷史或相近碩士</dd><dt>語言</dt><dd>IELTS 7.0（Band B）</dd><dt>材料</dt><dd>約 2,000 字研究計劃＋書目、兩封推薦信</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱 REF 2021 有 92% 研究屬世界領先或國際卓越，全英第四。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "History MPhil/PhD (Global History and Culture Centre)",
-        "tag": "全球史",
-        "href": "https://warwick.ac.uk/study/postgraduate/courses/mphil-phd-history/",
-        "id": "hps-m5"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 華威大學：History MPhil/PhD</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>華威大學（University of Warwick）</td></tr><tr><th>課程</th><td>History MPhil/PhD</td></tr><tr><th>城市</th><td>考文垂</td></tr><tr><th>學制</th><td>全日制 3–4 年；兼讀 5–7 年</td></tr><tr><th>國際生學費</th><td>約 £25,920／年（第三方資料）</td></tr><tr><th>學歷</th><td>2:1 學士＋歷史或相近碩士</td></tr><tr><th>語言</th><td>IELTS 7.0（Band B）</td></tr><tr><th>材料</th><td>約 2,000 字研究計劃＋書目、兩封推薦信</td></tr><tr><th>學術地位</th><td>官網稱 REF 2021 有 92% 研究屬世界領先或國際卓越，全英第四。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://warwick.ac.uk/study/postgraduate/courses/mphil-phd-history/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-8",
+        "group": "ukx",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://warwick.ac.uk/study/postgraduate/courses/mphil-phd-history/"
+        }
       }
     ],
     [
       "英國",
+      "歷史博士",
       "埃克塞特",
-      "埃克塞特",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">埃克塞特大學 <i>University of Exeter</i></span><span class=\"ap-qs\">QS 2027 第 136</span></p><p class=\"ap-en\">MPhil/PhD History</p><div class=\"ap-tags\"><span>帝國與全球史中心</span><span>有國際生全額獎學金</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>埃克塞特</dd><dt>學制</dt><dd>以官網為準</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£24,450／年（2027-28 人文社科標準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>帝國與全球史中心自稱英國規模最大的帝國史、全球史學者群之一；歷史研究 REF 全英第 6。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "History PhD (Centre for Imperial and Global History)",
-        "tag": "帝國史",
-        "href": "https://www.exeter.ac.uk/research-centres/imperial-and-global-history/",
-        "id": "hps-m6"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 埃克塞特大學：MPhil/PhD History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>埃克塞特大學（University of Exeter）</td></tr><tr><th>課程</th><td>MPhil/PhD History</td></tr><tr><th>城市</th><td>埃克塞特</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>國際生學費</th><td>£24,450／年（2027-28 人文社科標準）</td></tr><tr><th>學歷</th><td>以官網為準</td></tr><tr><th>學術地位</th><td>帝國與全球史中心自稱英國規模最大的帝國史、全球史學者群之一；歷史研究 REF 全英第 6。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.exeter.ac.uk/study/pg-research/degrees/history/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li><li><a href=\"https://www.exeter.ac.uk/research-centres/imperial-and-global-history/\" target=\"_blank\" rel=\"noopener\">帝國與全球史中心</a></li></ul>",
+        "id": "hps-9",
+        "group": "ukx",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.exeter.ac.uk/study/pg-research/degrees/history/"
+        }
       }
     ],
     [
       "英國",
-      "聖安德魯",
-      "蘇格蘭",
-      "",
+      "思想史",
+      "蘇格蘭聖",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">聖安德魯斯大學 <i>University of St Andrews</i></span><span class=\"ap-qs\">QS 2027 第 115</span></p><p class=\"ap-en\">MLitt in Intellectual History ／ PhD</p><div class=\"ap-tags\"><span>思想史研究所</span><span>碩博兩段</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>蘇格蘭聖安德魯斯</dd><dt>學制</dt><dd>以官網為準</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官方費用表為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>申請</dt><dd>博士資助經歷史學院獎學金系統申請</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>思想史研究所開設 MLitt 及博士資助；St Leonard’s 獎學金一般補足國際生與本地生學費差額。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "Institute of Intellectual History: MLitt / PhD",
-        "tag": "思想史所",
-        "href": "https://www.intellectualhistory.net/graduate-study",
-        "id": "hps-m7"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 聖安德魯斯大學：MLitt in Intellectual History ／ PhD</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>聖安德魯斯大學（University of St Andrews）</td></tr><tr><th>課程</th><td>MLitt in Intellectual History ／ PhD</td></tr><tr><th>城市</th><td>蘇格蘭聖安德魯斯</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>國際生學費</th><td>以官方費用表為準</td></tr><tr><th>申請</th><td>博士資助經歷史學院獎學金系統申請</td></tr><tr><th>學術地位</th><td>思想史研究所開設 MLitt 及博士資助；St Leonard’s 獎學金一般補足國際生與本地生學費差額。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.intellectualhistory.net/graduate-study\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-10",
+        "group": "ukx",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.intellectualhistory.net/graduate-study"
+        }
       }
     ],
     [
       "英國",
-      "薩塞克斯",
+      "思想史",
       "布萊頓",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">薩塞克斯大學 <i>University of Sussex</i></span><span class=\"ap-qs\">QS 2027 第 273</span></p><p class=\"ap-en\">Intellectual History PhD</p><div class=\"ap-tags\"><span>蘇格蘭啟蒙</span><span>英國政治思想</span><span>開學前3個月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布萊頓</dd><dt>學制</dt><dd>全日制最多 4 年；兼讀 8 年</dd><dt>入學</dt><dd>9 月、1 月、4 月</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官方費用表為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>2:1 學士＋碩士（歷史或相關）</dd><dt>語言</dt><dd>IELTS 6.5，單項 6.0</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱思想史是薩塞克斯開創的研究領域，傳統悠久。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "Intellectual History PhD",
-        "tag": "思想史",
-        "href": "https://www.sussex.ac.uk/study/phd/degrees/intellectual-history-phd",
-        "id": "hps-m8"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 薩塞克斯大學：Intellectual History PhD</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>薩塞克斯大學（University of Sussex）</td></tr><tr><th>課程</th><td>Intellectual History PhD</td></tr><tr><th>城市</th><td>布萊頓</td></tr><tr><th>學制</th><td>全日制最多 4 年；兼讀 8 年</td></tr><tr><th>入學</th><td>9 月、1 月、4 月</td></tr><tr><th>國際生學費</th><td>以官方費用表為準</td></tr><tr><th>學歷</th><td>2:1 學士＋碩士（歷史或相關）</td></tr><tr><th>語言</th><td>IELTS 6.5，單項 6.0</td></tr><tr><th>學術地位</th><td>官網稱思想史是薩塞克斯開創的研究領域，傳統悠久。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.sussex.ac.uk/study/phd/degrees/intellectual-history-phd\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-11",
+        "group": "ukx",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sussex.ac.uk/study/phd/degrees/intellectual-history-phd"
+        }
       }
     ],
     [
       "英國",
+      "歷史博士",
       "愛丁堡",
-      "愛丁堡",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">愛丁堡大學 <i>University of Edinburgh</i></span><span class=\"ap-qs\">QS 2027 第 35</span></p><p class=\"ap-en\">History PhD</p><div class=\"ap-tags\"><span>至少兩位導師</span><span>可遠程讀博</span><span>7月1日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>愛丁堡</dd><dt>學制</dt><dd>全日制 3 年；兼讀 6 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">約 £30,450／年（第三方資料）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>2:1 學士＋相關碩士 65% 以上</dd><dt>語言</dt><dd>IELTS 7.0，單項 6.0</dd><dt>材料</dt><dd>研究計劃、書面導師同意、兩封推薦信、網上面試</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱擁有英國大學中規模最大的歷史學者群之一；免申請費。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "History PhD",
-        "tag": "歷史",
-        "href": "https://study.ed.ac.uk/programmes/postgraduate-research/158-history",
-        "id": "hps-m9"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 愛丁堡大學：History PhD</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>愛丁堡大學（University of Edinburgh）</td></tr><tr><th>課程</th><td>History PhD</td></tr><tr><th>城市</th><td>愛丁堡</td></tr><tr><th>學制</th><td>全日制 3 年；兼讀 6 年</td></tr><tr><th>國際生學費</th><td>約 £30,450／年（第三方資料）</td></tr><tr><th>學歷</th><td>2:1 學士＋相關碩士 65% 以上</td></tr><tr><th>語言</th><td>IELTS 7.0，單項 6.0</td></tr><tr><th>材料</th><td>研究計劃、書面導師同意、兩封推薦信、網上面試</td></tr><tr><th>學術地位</th><td>官網稱擁有英國大學中規模最大的歷史學者群之一；免申請費。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://study.ed.ac.uk/programmes/postgraduate-research/158-history\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-12",
+        "group": "ukx",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.ed.ac.uk/programmes/postgraduate-research/158-history"
+        }
       }
     ],
     [
       "英國",
-      "愛大思想",
+      "思想史碩",
       "愛丁堡",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">愛丁堡大學 <i>University of Edinburgh</i></span><span class=\"ap-qs\">QS 2027 第 35</span></p><p class=\"ap-en\">MSc Intellectual History</p><div class=\"ap-tags\"><span>讀博前的碩士入口</span><span>60 學分論文</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>愛丁堡</dd><dt>學制</dt><dd>1 年全日制授課碩士</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官方費用表為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>課程</dt><dd>必修史學方法、研究課，思想史方向論文</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>由歷史、古典與考古學院開設，可作申請思想史博士前的準備。</p>",
       {
-        "mini": true,
-        "group": "uk",
-        "prog": "MSc Intellectual History（碩士入口）",
-        "tag": "碩士入口",
-        "href": "https://www.drps.ed.ac.uk/current/dpt/ptmscinthi1f.htm",
-        "id": "hps-m10"
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 愛丁堡大學：MSc Intellectual History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>愛丁堡大學（University of Edinburgh）</td></tr><tr><th>課程</th><td>MSc Intellectual History</td></tr><tr><th>城市</th><td>愛丁堡</td></tr><tr><th>學制</th><td>1 年全日制授課碩士</td></tr><tr><th>國際生學費</th><td>以官方費用表為準</td></tr><tr><th>課程</th><td>必修史學方法、研究課，思想史方向論文</td></tr><tr><th>學術地位</th><td>由歷史、古典與考古學院開設，可作申請思想史博士前的準備。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.drps.ed.ac.uk/current/dpt/ptmscinthi1f.htm\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-13",
+        "group": "ukx",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.drps.ed.ac.uk/current/dpt/ptmscinthi1f.htm"
+        }
       }
     ],
     [
       "北美",
-      "哈佛",
-      "波士頓",
-      "",
+      "歷史博士",
+      "麻省劍橋",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛大學 <i>Harvard University</i></span><span class=\"ap-qs\">QS 2027 第 5</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>平均 7 年畢業</span><span>不設終端碩士</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>麻省劍橋</dd><dt>學制</dt><dd>平均約 7 年</dd><dt>資助</dt><dd class=\"ap-fee\">有獎學金與研究資助，金額以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>歷史系只收博士生，不開設終端碩士。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 哈佛大學：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>哈佛大學（Harvard University）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>麻省劍橋</td></tr><tr><th>學制</th><td>平均約 7 年</td></tr><tr><th>資助</th><td>有獎學金與研究資助，金額以官網為準</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>歷史系只收博士生，不開設終端碩士。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.fas.harvard.edu/graduate-programs\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-14",
         "group": "use",
-        "prog": "PhD in History",
-        "tag": "常春藤",
-        "href": "https://history.fas.harvard.edu/graduate-programs",
-        "id": "hps-m11"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.fas.harvard.edu/graduate-programs"
+        }
       }
     ],
     [
       "北美",
-      "耶魯",
+      "歷史博士",
       "紐黑文",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">耶魯大學 <i>Yale University</i></span><span class=\"ap-qs\">QS 2027 第 16</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>錄取者全額資助</span><span>可讀聯合博士</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐黑文</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">所有錄取博士生獲全額資助</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>設科學與醫學史方向，並可與非裔研究、猶太研究、古典學等合讀聯合博士。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 耶魯大學：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>耶魯大學（Yale University）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>紐黑文</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>所有錄取博士生獲全額資助</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>設科學與醫學史方向，並可與非裔研究、猶太研究、古典學等合讀聯合博士。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.yale.edu/graduate/prospective-students/phd-programs\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-15",
         "group": "use",
-        "prog": "PhD in History",
-        "tag": "常春藤",
-        "href": "https://history.yale.edu/graduate/prospective-students/phd-programs",
-        "id": "hps-m12"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.yale.edu/graduate/prospective-students/phd-programs"
+        }
       }
     ],
     [
       "北美",
-      "普林斯頓",
-      "新澤西",
-      "",
+      "歷史博士",
+      "新澤西普",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">普林斯頓大學 <i>Princeton University</i></span><span class=\"ap-qs\">QS 2027 第 27</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>每年約收 25 人</span><span>一手史料寫作樣本</span><span>12月1日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>新澤西普林斯頓</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>用一手史料的研究寫作樣本，最長 35 頁</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>每年審閱約 400 份申請，錄取約 25 人。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 普林斯頓大學：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>普林斯頓大學（Princeton University）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>新澤西普林斯頓</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>材料</th><td>用一手史料的研究寫作樣本，最長 35 頁</td></tr><tr><th>學術地位</th><td>每年審閱約 400 份申請，錄取約 25 人。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.princeton.edu/graduate/prospective-students/his-admissions\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-16",
         "group": "use",
-        "prog": "PhD in History",
-        "tag": "常春藤",
-        "href": "https://history.princeton.edu/graduate/prospective-students/his-admissions",
-        "id": "hps-m13"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.princeton.edu/graduate/prospective-students/his-admissions"
+        }
       }
     ],
     [
       "北美",
-      "哥倫比亞",
+      "歷史博士",
       "紐約",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">哥倫比亞大學 <i>Columbia University</i></span><span class=\"ap-qs\">QS 2027 第 43</span></p><p class=\"ap-en\">Doctoral Program in History (Ph.D.)</p><div class=\"ap-tags\"><span>方法取向多元</span><span>紐約檔案資源</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐約</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網獎學金頁為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系自稱是美國現代博士教育開始以來最重要的歷史研究生教育中心之一。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 哥倫比亞大學：Doctoral Program in History (Ph.D.)</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>哥倫比亞大學（Columbia University）</td></tr><tr><th>課程</th><td>Doctoral Program in History (Ph.D.)</td></tr><tr><th>城市</th><td>紐約</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網獎學金頁為準</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>學系自稱是美國現代博士教育開始以來最重要的歷史研究生教育中心之一。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.columbia.edu/graduate/doctoral-program/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-17",
         "group": "use",
-        "prog": "Doctoral Program in History",
-        "tag": "常春藤",
-        "href": "https://history.columbia.edu/graduate/doctoral-program/",
-        "id": "hps-m14"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.columbia.edu/graduate/doctoral-program/"
+        }
       }
     ],
     [
       "北美",
-      "賓大",
+      "歷史博士",
       "費城",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">賓夕法尼亞大學 <i>University of Pennsylvania</i></span><span class=\"ap-qs\">QS 2027 第 15</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>首屆博士 1891 年</span><span>第三年候選考</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>費城</dd><dt>學制</dt><dd>約 4 年課程考試＋論文</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>要求</dt><dd>語言及技術能力要求、第一年資格考、第三年候選人考試</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱為美國最早提供歷史博士的項目之一，1891 年授出首個歷史博士。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 賓夕法尼亞大學：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>賓夕法尼亞大學（University of Pennsylvania）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>費城</td></tr><tr><th>學制</th><td>約 4 年課程考試＋論文</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>要求</th><td>語言及技術能力要求、第一年資格考、第三年候選人考試</td></tr><tr><th>學術地位</th><td>官網稱為美國最早提供歷史博士的項目之一，1891 年授出首個歷史博士。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://catalog.upenn.edu/graduate/programs/history-phd/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-18",
         "group": "use",
-        "prog": "History PhD",
-        "tag": "常春藤",
-        "href": "https://catalog.upenn.edu/graduate/programs/history-phd/",
-        "id": "hps-m15"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://catalog.upenn.edu/graduate/programs/history-phd/"
+        }
       }
     ],
     [
       "北美",
-      "布朗",
+      "歷史博士",
       "普羅維登",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">布朗大學 <i>Brown University</i></span><span class=\"ap-qs\">QS 2027 第 66</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>保證 6 年資助</span><span>同屆同步推進</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>普羅維登斯</dd><dt>學制</dt><dd>預計 5–6 年</dd><dt>資助</dt><dd class=\"ap-fee\">學業良好保證 6 年資助</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>要求</dt><dd>按方向的語言要求；三筆一口資格考；15–20 頁開題</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>每屆學生跨方向一起推進，第 2、3、5 年一般擔任助教。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 布朗大學：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>布朗大學（Brown University）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>普羅維登斯</td></tr><tr><th>學制</th><td>預計 5–6 年</td></tr><tr><th>資助</th><td>學業良好保證 6 年資助</td></tr><tr><th>要求</th><td>按方向的語言要求；三筆一口資格考；15–20 頁開題</td></tr><tr><th>學術地位</th><td>每屆學生跨方向一起推進，第 2、3、5 年一般擔任助教。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.brown.edu/graduate/prospective-students/phd-program-overview\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-19",
         "group": "use",
-        "prog": "PhD in History",
-        "tag": "常春藤",
-        "href": "https://history.brown.edu/graduate/prospective-students/phd-program-overview",
-        "id": "hps-m16"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.brown.edu/graduate/prospective-students/phd-program-overview"
+        }
       }
     ],
     [
       "北美",
-      "康乃爾",
-      "紐約州",
-      "",
+      "歷史博士",
+      "紐約州伊",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">康奈爾大學 <i>Cornell University</i></span><span class=\"ap-qs\">QS 2027 第 16</span></p><p class=\"ap-en\">History Ph.D.</p><div class=\"ap-tags\"><span>七門研究研討課</span><span>一年教學</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐約州伊薩卡</dd><dt>學制</dt><dd>至少 6 學期全日制</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>語言</dt><dd>美國、英國、非洲史需一門外語；其他方向兩門</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>修七門研究研討課，第二年底前完成一篇研究論文。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 康奈爾大學：History Ph.D.</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>康奈爾大學（Cornell University）</td></tr><tr><th>課程</th><td>History Ph.D.</td></tr><tr><th>城市</th><td>紐約州伊薩卡</td></tr><tr><th>學制</th><td>至少 6 學期全日制</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>語言</th><td>美國、英國、非洲史需一門外語；其他方向兩門</td></tr><tr><th>學術地位</th><td>修七門研究研討課，第二年底前完成一篇研究論文。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://catalog.cornell.edu/graduate-school/history/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-20",
         "group": "use",
-        "prog": "History PhD",
-        "tag": "常春藤",
-        "href": "https://catalog.cornell.edu/graduate-school/history/",
-        "id": "hps-m17"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://catalog.cornell.edu/graduate-school/history/"
+        }
       }
     ],
     [
       "北美",
-      "紐約大學",
+      "歷史博士",
       "紐約",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">紐約大學 <i>New York University</i></span><span class=\"ap-qs\">QS 2027 第 58</span></p><p class=\"ap-en\">Graduate Program in History (PhD)</p><div class=\"ap-tags\"><span>大西洋・全球史</span><span>紐約檔案資源</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐約</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網核對未成功，詳情以學系頁為準。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 紐約大學：Graduate Program in History (PhD)</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>紐約大學（New York University）</td></tr><tr><th>課程</th><td>Graduate Program in History (PhD)</td></tr><tr><th>城市</th><td>紐約</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>官網核對未成功，詳情以學系頁為準。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://as.nyu.edu/departments/history/graduate.html\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-21",
         "group": "use",
-        "prog": "Graduate Program in History (PhD)",
-        "tag": "紐約",
-        "href": "https://as.nyu.edu/departments/history/graduate.html",
-        "id": "hps-m18"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://as.nyu.edu/departments/history/graduate.html"
+        }
       }
     ],
     [
       "北美",
-      "霍普金斯",
+      "歷史博士",
       "巴爾的摩",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">約翰斯・霍普金斯大學 <i>Johns Hopkins University</i></span><span class=\"ap-qs\">QS 2027 第 20</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>6 年資助</span><span>需讀一門外語</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>巴爾的摩</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">2023 年起入學者獲 6 年獎學金</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>一手史料研究寫作樣本</dd><dt>語言</dt><dd>至少能讀一門外語</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱是美國最古老的歷史博士項目。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 約翰斯・霍普金斯大學：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>約翰斯・霍普金斯大學（Johns Hopkins University）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>巴爾的摩</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>2023 年起入學者獲 6 年獎學金</td></tr><tr><th>材料</th><td>一手史料研究寫作樣本</td></tr><tr><th>語言</th><td>至少能讀一門外語</td></tr><tr><th>學術地位</th><td>官網稱是美國最古老的歷史博士項目。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.jhu.edu/graduate/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-22",
         "group": "use",
-        "prog": "Graduate Program in History",
-        "tag": "研究型",
-        "href": "https://history.jhu.edu/graduate/",
-        "id": "hps-m19"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.jhu.edu/graduate/"
+        }
       }
     ],
     [
       "北美",
-      "杜克",
-      "北卡",
-      "",
+      "歷史博士",
+      "北卡達勒",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">杜克大學 <i>Duke University</i></span><span class=\"ap-qs\">QS 2027 第 70</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>每年約收 8 人</span><span>GRE 可選</span><span>12月15日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>北卡達勒姆</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">博士生一般均獲資助</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>10–15 頁寫作樣本；GRE 可選</dd><dt>語言</dt><dd>TOEFL／IELTS／多鄰國（可豁免）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>每年約錄取 8 名博士生。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 杜克大學：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>杜克大學（Duke University）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>北卡達勒姆</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>博士生一般均獲資助</td></tr><tr><th>材料</th><td>10–15 頁寫作樣本；GRE 可選</td></tr><tr><th>語言</th><td>TOEFL／IELTS／多鄰國（可豁免）</td></tr><tr><th>學術地位</th><td>每年約錄取 8 名博士生。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://gradschool.duke.edu/academics/programs-degrees/history/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-23",
         "group": "use",
-        "prog": "PhD in History",
-        "tag": "南部",
-        "href": "https://gradschool.duke.edu/academics/programs-degrees/history/",
-        "id": "hps-m20"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://gradschool.duke.edu/academics/programs-degrees/history/"
+        }
       }
     ],
     [
       "北美",
-      "喬治城",
-      "華盛頓",
-      "",
+      "歷史博士",
+      "華盛頓特",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">喬治城大學 <i>Georgetown University</i></span><span class=\"ap-qs\">QS 2027 第 289</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>設跨區域史方向</span><span>華盛頓檔案</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>華盛頓特區</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>方向</dt><dd>非洲、亞洲、歐洲、中東北非、俄國、跨區域、美國等</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系稱沒有一座城市比華盛頓擁有更多歷史研究資源。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 喬治城大學：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>喬治城大學（Georgetown University）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>華盛頓特區</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>方向</th><td>非洲、亞洲、歐洲、中東北非、俄國、跨區域、美國等</td></tr><tr><th>學術地位</th><td>學系稱沒有一座城市比華盛頓擁有更多歷史研究資源。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.georgetown.edu/programs/doctoral/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-24",
         "group": "use",
-        "prog": "PhD Program in History",
-        "tag": "華府",
-        "href": "https://history.georgetown.edu/programs/doctoral/",
-        "id": "hps-m21"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.georgetown.edu/programs/doctoral/"
+        }
       }
     ],
     [
       "北美",
+      "歷史博士",
       "芝加哥",
-      "芝加哥",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">芝加哥大學 <i>University of Chicago</i></span><span class=\"ap-qs\">QS 2027 第 24</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>全額大學獎學金</span><span>禁用生成式AI</span><span>12月1日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>芝加哥</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">錄取者獲整個學程的全額大學獎學金</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>寫作樣本、個人陳述、推薦信；GRE 可選</dd><dt>語言</dt><dd>入學第一季考語言</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系明言候選陳述和寫作樣本不得使用生成式 AI。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 芝加哥大學：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>芝加哥大學（University of Chicago）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>芝加哥</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>錄取者獲整個學程的全額大學獎學金</td></tr><tr><th>材料</th><td>寫作樣本、個人陳述、推薦信；GRE 可選</td></tr><tr><th>語言</th><td>入學第一季考語言</td></tr><tr><th>學術地位</th><td>學系明言候選陳述和寫作樣本不得使用生成式 AI。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.uchicago.edu/phd-study/prospective-students/phd-history\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-25",
         "group": "usw",
-        "prog": "PhD in History",
-        "tag": "中西部",
-        "href": "https://history.uchicago.edu/phd-study/prospective-students/phd-history",
-        "id": "hps-m22"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.uchicago.edu/phd-study/prospective-students/phd-history"
+        }
       }
     ],
     [
       "北美",
-      "西北",
-      "芝加哥",
-      "",
+      "歷史博士",
+      "伊利諾伊",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">西北大學 <i>Northwestern University</i></span><span class=\"ap-qs\">QS 2027 第 46</span></p><p class=\"ap-en\">Graduate Program in History (PhD)</p><div class=\"ap-tags\"><span>研究生自治組織</span><span>芝加哥近郊</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>伊利諾伊州埃文斯頓</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>所有歷史研究生自動加入研究生組織，參與教學及招生事務。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 西北大學：Graduate Program in History (PhD)</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>西北大學（Northwestern University）</td></tr><tr><th>課程</th><td>Graduate Program in History (PhD)</td></tr><tr><th>城市</th><td>伊利諾伊州埃文斯頓</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>所有歷史研究生自動加入研究生組織，參與教學及招生事務。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.northwestern.edu/graduate/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-26",
         "group": "usw",
-        "prog": "Graduate Program in History",
-        "tag": "中西部",
-        "href": "https://history.northwestern.edu/graduate/",
-        "id": "hps-m23"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.northwestern.edu/graduate/"
+        }
       }
     ],
     [
       "北美",
-      "密歇根",
+      "歷史博士",
       "安娜堡",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">密歇根大學安娜堡分校 <i>University of Michigan-Ann Arbor</i></span><span class=\"ap-qs\">QS 2027 第 51</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>不設獨立碩士</span><span>方法多元</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>安娜堡</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系稱研究取向多元，是躋身全球前十歷史系的原因之一。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 密歇根大學安娜堡分校：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>密歇根大學安娜堡分校（University of Michigan-Ann Arbor）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>安娜堡</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>學系稱研究取向多元，是躋身全球前十歷史系的原因之一。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://lsa.umich.edu/history/graduates.html\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-27",
         "group": "usw",
-        "prog": "History Graduate Program",
-        "tag": "中西部",
-        "href": "https://lsa.umich.edu/history/graduates.html",
-        "id": "hps-m24"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lsa.umich.edu/history/graduates.html"
+        }
       }
     ],
     [
       "北美",
-      "威斯康辛",
+      "歷史博士",
       "麥迪遜",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">威斯康辛大學麥迪遜分校 <i>University of Wisconsin–Madison</i></span><span class=\"ap-qs\">QS 2027 第 131</span></p><p class=\"ap-en\">History, PhD</p><div class=\"ap-tags\"><span>資助一般 5 年</span><span>不需 GRE</span><span>12月1日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>麥迪遜</dd><dt>學制</dt><dd>只收秋季入學</dd><dt>資助</dt><dd class=\"ap-fee\">多數 5 年資助，首年為研究生院獎學金</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>寫作樣本最好不超過 50 頁；不需 GRE</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>資助只給準備讀到博士的學生。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 威斯康辛大學麥迪遜分校：History, PhD</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>威斯康辛大學麥迪遜分校（University of Wisconsin–Madison）</td></tr><tr><th>課程</th><td>History, PhD</td></tr><tr><th>城市</th><td>麥迪遜</td></tr><tr><th>學制</th><td>只收秋季入學</td></tr><tr><th>資助</th><td>多數 5 年資助，首年為研究生院獎學金</td></tr><tr><th>材料</th><td>寫作樣本最好不超過 50 頁；不需 GRE</td></tr><tr><th>學術地位</th><td>資助只給準備讀到博士的學生。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://guide.wisc.edu/graduate/history/history-phd/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-28",
         "group": "usw",
-        "prog": "History PhD",
-        "tag": "中西部",
-        "href": "https://guide.wisc.edu/graduate/history/history-phd/",
-        "id": "hps-m25"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://guide.wisc.edu/graduate/history/history-phd/"
+        }
       }
     ],
     [
       "北美",
-      "史丹佛",
-      "加州",
-      "",
+      "歷史博士",
+      "加州斯坦",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">斯坦福大學 <i>Stanford University</i></span><span class=\"ap-qs\">QS 2027 第 2</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>每年收 10–12 人</span><span>12 個月資助 5 年</span><span>12月1日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>加州斯坦福</dd><dt>學制</dt><dd>多數 4–6 年</dd><dt>資助</dt><dd class=\"ap-fee\">首 5 年全年資助：學費、津貼、暑期津貼、保險</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>申請</dt><dd>2026-12-01 美東時間 23:59，硬截止</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>每年只收 10 至 12 人，學系稱師生個別指導多於多數美國項目。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 斯坦福大學：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>斯坦福大學（Stanford University）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>加州斯坦福</td></tr><tr><th>學制</th><td>多數 4–6 年</td></tr><tr><th>資助</th><td>首 5 年全年資助：學費、津貼、暑期津貼、保險</td></tr><tr><th>申請</th><td>2026-12-01 美東時間 23:59，硬截止</td></tr><tr><th>學術地位</th><td>每年只收 10 至 12 人，學系稱師生個別指導多於多數美國項目。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.stanford.edu/graduate-degree-programs/doctoral-degree-programs/phd-program-history\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-29",
         "group": "usw",
-        "prog": "PhD Program in History",
-        "tag": "西岸",
-        "href": "https://history.stanford.edu/graduate-degree-programs/doctoral-degree-programs/phd-program-history",
-        "id": "hps-m26"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.stanford.edu/graduate-degree-programs/doctoral-degree-programs/phd-program-history"
+        }
       }
     ],
     [
       "北美",
-      "柏克萊",
-      "加州",
-      "",
+      "歷史博士",
+      "加州柏克",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">加州大學柏克萊分校 <i>University of California, Berkeley</i></span><span class=\"ap-qs\">QS 2027 第 20</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>16 個研究方向</span><span>不需 GRE</span><span>12月1日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>加州柏克萊</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>結構</dt><dd>三個歷史方向＋一個外系方向</dd><dt>材料</dt><dd>不需 GRE</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系涵蓋 16 個成熟研究方向。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 加州大學柏克萊分校：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>加州大學柏克萊分校（University of California, Berkeley）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>加州柏克萊</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>結構</th><td>三個歷史方向＋一個外系方向</td></tr><tr><th>材料</th><td>不需 GRE</td></tr><tr><th>學術地位</th><td>學系涵蓋 16 個成熟研究方向。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://grad.berkeley.edu/program/history-phd/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-30",
         "group": "usw",
-        "prog": "History PhD",
-        "tag": "西岸",
-        "href": "https://grad.berkeley.edu/program/history-phd/",
-        "id": "hps-m27"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://grad.berkeley.edu/program/history-phd/"
+        }
       }
     ],
     [
       "北美",
-      "UCLA",
+      "歷史博士",
       "洛杉磯",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">加州大學洛杉磯分校 <i>University of California, Los Angeles</i></span><span class=\"ap-qs\">QS 2027 第 49</span></p><p class=\"ap-en\">Doctor of Philosophy (Ph.D.) in History</p><div class=\"ap-tags\"><span>博士軌附碩士</span><span>洛杉磯</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>洛杉磯</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以學系網站為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>博士軌途中可取得碩士學位。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 加州大學洛杉磯分校：Doctor of Philosophy (Ph.D.) in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>加州大學洛杉磯分校（University of California, Los Angeles）</td></tr><tr><th>課程</th><td>Doctor of Philosophy (Ph.D.) in History</td></tr><tr><th>城市</th><td>洛杉磯</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網為準</td></tr><tr><th>材料</th><td>以學系網站為準</td></tr><tr><th>學術地位</th><td>博士軌途中可取得碩士學位。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://grad.ucla.edu/programs/social-sciences/history/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-31",
         "group": "usw",
-        "prog": "History PhD",
-        "tag": "西岸",
-        "href": "https://grad.ucla.edu/programs/social-sciences/history/",
-        "id": "hps-m28"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://grad.ucla.edu/programs/social-sciences/history/"
+        }
       }
     ],
     [
       "北美",
+      "歷史博士",
       "多倫多",
-      "多倫多",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學 <i>University of Toronto</i></span><span class=\"ap-qs\">QS 2027 第 32</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>資助最多 5 年</span><span>國際生同額學費</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>多倫多</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">全校博士基本資助 C$40,000／年（含學費，2025 秋起）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系提供博士生最多 5 年的基本資助方案。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 多倫多大學：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>多倫多大學（University of Toronto）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>多倫多</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>全校博士基本資助 C$40,000／年（含學費，2025 秋起）</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>學系提供博士生最多 5 年的基本資助方案。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.history.utoronto.ca/graduate/phd\" target=\"_blank\" rel=\"noopener\">課程官網</a></li><li><a href=\"https://sgs.utoronto.ca/?p=127169\" target=\"_blank\" rel=\"noopener\">全校資助說明</a></li></ul>",
+        "id": "hps-32",
         "group": "ca",
-        "prog": "PhD in History",
-        "tag": "加拿大",
-        "href": "https://www.history.utoronto.ca/graduate/phd",
-        "id": "hps-m29"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.history.utoronto.ca/graduate/phd"
+        }
       }
     ],
     [
       "北美",
-      "麥吉爾",
+      "歷史博士",
       "蒙特利爾",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">麥吉爾大學 <i>McGill University</i></span><span class=\"ap-qs\">QS 2027 第 30</span></p><p class=\"ap-en\">Ph.D. (History)</p><div class=\"ap-tags\"><span>一主兩副綜考</span><span>法語城市</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>蒙特利爾</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">以官網資助頁為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>要求</dt><dd>綜合考試（一主修兩副修方向）、語言考試、論文</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>綜合考試按一個主修方向和兩個副修方向進行。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 麥吉爾大學：Ph.D. (History)</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>麥吉爾大學（McGill University）</td></tr><tr><th>課程</th><td>Ph.D. (History)</td></tr><tr><th>城市</th><td>蒙特利爾</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>以官網資助頁為準</td></tr><tr><th>要求</th><td>綜合考試（一主修兩副修方向）、語言考試、論文</td></tr><tr><th>學術地位</th><td>綜合考試按一個主修方向和兩個副修方向進行。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.mcgill.ca/history/graduate/phd\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-33",
         "group": "ca",
-        "prog": "PhD in History",
-        "tag": "加拿大",
-        "href": "https://www.mcgill.ca/history/graduate/phd",
-        "id": "hps-m30"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mcgill.ca/history/graduate/phd"
+        }
       }
     ],
     [
       "北美",
-      "英屬哥大",
+      "歷史博士",
       "溫哥華",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">英屬哥倫比亞大學 <i>The University of British Columbia</i></span><span class=\"ap-qs\">QS 2027 第 45</span></p><p class=\"ap-en\">PhD in History</p><div class=\"ap-tags\"><span>設計 5 年完成</span><span>會議旅費 C$3,000</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>溫哥華</dd><dt>學制</dt><dd>設計 5 年</dd><dt>資助</dt><dd class=\"ap-fee\">以官網資助頁為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>一般須已完成碩士</dd><dt>要求</dt><dd>兩個方向綜考，入學 15 個月內完成</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>每位博士生有 C$3,000 會議旅費。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 英屬哥倫比亞大學：PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>英屬哥倫比亞大學（The University of British Columbia）</td></tr><tr><th>課程</th><td>PhD in History</td></tr><tr><th>城市</th><td>溫哥華</td></tr><tr><th>學制</th><td>設計 5 年</td></tr><tr><th>資助</th><td>以官網資助頁為準</td></tr><tr><th>學歷</th><td>一般須已完成碩士</td></tr><tr><th>要求</th><td>兩個方向綜考，入學 15 個月內完成</td></tr><tr><th>學術地位</th><td>每位博士生有 C$3,000 會議旅費。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.ubc.ca/graduate/phd-program/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-34",
         "group": "ca",
-        "prog": "PhD in History",
-        "tag": "加拿大",
-        "href": "https://history.ubc.ca/graduate/phd-program/",
-        "id": "hps-m31"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.ubc.ca/graduate/phd-program/"
+        }
       }
     ],
     [
       "歐洲",
-      "歐洲大學",
-      "佛羅倫斯",
-      "",
+      "歷史文明",
+      "意大利佛",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲大學學院 <i>European University Institute</i></span><span class=\"ap-qs\">QS 未排名</span></p><p class=\"ap-en\">Doctoral Programme in History and Civilisation</p><div class=\"ap-tags\"><span>全額資助 4 年</span><span>全球帝國殖民史</span><span>1月15日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>意大利佛羅倫斯</dd><dt>學制</dt><dd>4 年</dd><dt>資助</dt><dd class=\"ap-fee\">學費及月津貼由成員國政府資助；全院每年約 130 個名額</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>資格</dt><dd>國家資助有國籍條件；不符者可申 EUI 特別獎學金或外部資助</dd><dt>學歷</dt><dd>碩士或同等</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>歷史系研究主題包括全球、帝國與殖民史，以及思想史與科學史。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 歐洲大學學院：Doctoral Programme in History and Civilisation</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>歐洲大學學院（European University Institute）</td></tr><tr><th>課程</th><td>Doctoral Programme in History and Civilisation</td></tr><tr><th>城市</th><td>意大利佛羅倫斯</td></tr><tr><th>學制</th><td>4 年</td></tr><tr><th>資助</th><td>學費及月津貼由成員國政府資助；全院每年約 130 個名額</td></tr><tr><th>資格</th><td>國家資助有國籍條件；不符者可申 EUI 特別獎學金或外部資助</td></tr><tr><th>學歷</th><td>碩士或同等</td></tr><tr><th>學術地位</th><td>歷史系研究主題包括全球、帝國與殖民史，以及思想史與科學史。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.eui.eu/departmentsandcentres/historyandcivilization/doctoralprogramme\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-35",
         "group": "eu",
-        "prog": "EUI Doctoral Programme in History and Civilisation",
-        "tag": "史與文明",
-        "href": "https://www.eui.eu/apply",
-        "id": "hps-m32"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.eui.eu/departmentsandcentres/historyandcivilization/doctoralprogramme"
+        }
       }
     ],
     [
       "歐洲",
+      "國際史",
       "日內瓦",
-      "日內瓦",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">日內瓦國際與發展研究院 <i>Geneva Graduate Institute</i></span><span class=\"ap-qs\">QS 未排名</span></p><p class=\"ap-en\">PhD in International History and Politics</p><div class=\"ap-tags\"><span>4 年資助方案</span><span>師生比 1:4</span><span>1月截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>日內瓦</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">首年 CHF 3,000，之後每年 CHF 1,000（研究院資助生）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>資助</dt><dd>錄取一般附 4 年方案，獎學金 CHF 20,000／年</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學系 2025 年師生比為 1:4。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 日內瓦國際與發展研究院：PhD in International History and Politics</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>日內瓦國際與發展研究院（Geneva Graduate Institute）</td></tr><tr><th>課程</th><td>PhD in International History and Politics</td></tr><tr><th>城市</th><td>日內瓦</td></tr><tr><th>學制</th><td>4 年</td></tr><tr><th>學費</th><td>首年 CHF 3,000，之後每年 CHF 1,000（研究院資助生）</td></tr><tr><th>資助</th><td>錄取一般附 4 年方案，獎學金 CHF 20,000／年</td></tr><tr><th>學術地位</th><td>學系 2025 年師生比為 1:4。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.graduateinstitute.ch/international-history-politics\" target=\"_blank\" rel=\"noopener\">課程官網</a></li><li><a href=\"https://graduateinstitute.ch/tuition\" target=\"_blank\" rel=\"noopener\">學費頁</a></li></ul>",
+        "id": "hps-36",
         "group": "eu",
-        "prog": "International History and Politics (Master & PhD)",
-        "tag": "國際史",
-        "href": "https://www.graduateinstitute.ch/international-history-politics",
-        "id": "hps-m33"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.graduateinstitute.ch/international-history-politics"
+        }
       }
     ],
     [
       "歐洲",
-      "萊頓",
-      "萊頓",
-      "",
+      "歷史博士",
+      "荷蘭萊頓",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">萊頓大學 <i>Leiden University</i></span><span class=\"ap-qs\">QS 2027 第 119</span></p><p class=\"ap-en\">PhD, Institute for History</p><div class=\"ap-tags\"><span>受聘博士 4 年</span><span>先找導師</span><span>職位制</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>荷蘭萊頓</dd><dt>學制</dt><dd>受聘一般 4 年</dd><dt>費用</dt><dd class=\"ap-fee\">受聘生免費；外部獎學金生 €2,800／年；自費 €400／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>研究型碩士，論文 8.0／10 以上</dd><dt>流程</dt><dd>先在八個研究團隊中找導師，受聘職位在大學招聘網</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>歷史研究所下設八個研究團隊。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 萊頓大學：PhD, Institute for History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>萊頓大學（Leiden University）</td></tr><tr><th>課程</th><td>PhD, Institute for History</td></tr><tr><th>城市</th><td>荷蘭萊頓</td></tr><tr><th>學制</th><td>受聘一般 4 年</td></tr><tr><th>費用</th><td>受聘生免費；外部獎學金生 €2,800／年；自費 €400／年</td></tr><tr><th>學歷</th><td>研究型碩士，論文 8.0／10 以上</td></tr><tr><th>流程</th><td>先在八個研究團隊中找導師，受聘職位在大學招聘網</td></tr><tr><th>學術地位</th><td>歷史研究所下設八個研究團隊。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.universiteitleiden.nl/en/humanities/institute-for-history/phd-programme\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-37",
         "group": "eu",
-        "prog": "Institute for History PhD Programme",
-        "tag": "殖民全球",
-        "href": "https://www.universiteitleiden.nl/en/humanities/institute-for-history/phd-programme",
-        "id": "hps-m34"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.universiteitleiden.nl/en/humanities/institute-for-history/phd-programme"
+        }
       }
     ],
     [
       "歐洲",
-      "阿姆大學",
-      "阿姆",
-      "",
+      "歷史研究",
+      "阿姆斯特",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">阿姆斯特丹大學 <i>University of Amsterdam</i></span><span class=\"ap-qs\">QS 2027 第 60</span></p><p class=\"ap-en\">ASH PhD Programme</p><div class=\"ap-tags\"><span>受聘或自費兩軌</span><span>需兩位導師</span><span>9/1、4/1 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿姆斯特丹</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">受聘職位見大學招聘；自費生自籌</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>自費申請</dt><dd>9 月 1 日、4 月 1 日交研究計劃，需兩位導師</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>阿姆斯特丹歷史研究學院有 25 名以上受聘博士生、約 70 名外部或自費博士生。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 阿姆斯特丹大學：ASH PhD Programme</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>阿姆斯特丹大學（University of Amsterdam）</td></tr><tr><th>課程</th><td>ASH PhD Programme</td></tr><tr><th>城市</th><td>阿姆斯特丹</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>受聘職位見大學招聘；自費生自籌</td></tr><tr><th>自費申請</th><td>9 月 1 日、4 月 1 日交研究計劃，需兩位導師</td></tr><tr><th>學術地位</th><td>阿姆斯特丹歷史研究學院有 25 名以上受聘博士生、約 70 名外部或自費博士生。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://ash.uva.nl/phd/ash-phd-programme.html\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-38",
         "group": "eu",
-        "prog": "ASH PhD Programme (Amsterdam School for Historical Studies)",
-        "tag": "荷蘭",
-        "href": "https://ash.uva.nl/phd/ash-phd-programme.html",
-        "id": "hps-m35"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ash.uva.nl/phd/ash-phd-programme.html"
+        }
       }
     ],
     [
       "歐洲",
-      "巴黎政治",
+      "歷史博士",
       "巴黎",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">巴黎政治學院 <i>Sciences Po</i></span><span class=\"ap-qs\">QS 2027 第 354</span></p><p class=\"ap-en\">Doctorate in History</p><div class=\"ap-tags\"><span>法英雙語</span><span>受薪 3 年</span><span>1月／5月截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>巴黎</dd><dt>學制</dt><dd>資助 3 年，多數 3–5 年完成</dd><dt>資助</dt><dd class=\"ap-fee\">博士合同月薪 €2,300（稅前，2026 起）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>歷史中心導師、2–3 頁履歷、3,000 字內研究計劃、兩位推薦人</dd><dt>面試</dt><dd>2 月或 6 月</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>博士生成為歷史中心成員，有工位並可用其檔案與圖書館。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 巴黎政治學院：Doctorate in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>巴黎政治學院（Sciences Po）</td></tr><tr><th>課程</th><td>Doctorate in History</td></tr><tr><th>城市</th><td>巴黎</td></tr><tr><th>學制</th><td>資助 3 年，多數 3–5 年完成</td></tr><tr><th>資助</th><td>博士合同月薪 €2,300（稅前，2026 起）</td></tr><tr><th>材料</th><td>歷史中心導師、2–3 頁履歷、3,000 字內研究計劃、兩位推薦人</td></tr><tr><th>面試</th><td>2 月或 6 月</td></tr><tr><th>學術地位</th><td>博士生成為歷史中心成員，有工位並可用其檔案與圖書館。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.sciencespo.fr/ecole-recherche/en/academics/phd/doctorate-history/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-39",
         "group": "eu",
-        "prog": "Doctorate in History (Sciences Po)",
-        "tag": "法國",
-        "href": "https://www.sciencespo.fr/ecole-recherche/en/academics/phd/doctorate-history/",
-        "id": "hps-m36"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sciencespo.fr/ecole-recherche/en/academics/phd/doctorate-history/"
+        }
       }
     ],
     [
       "歐洲",
-      "洪堡",
+      "歷史博士",
       "柏林",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">柏林洪堡大學 <i>Humboldt-Universität zu Berlin</i></span><span class=\"ap-qs\">QS 2027 第 140</span></p><p class=\"ap-en\">Doctorate, Department of History</p><div class=\"ap-tags\"><span>先找導師</span><span>德國體制</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>柏林</dd><dt>學制</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>流程</dt><dd>德國博士一般先取得導師同意</dd><dt>語言</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網核對未成功（網站驗證頁），詳情以學系頁為準。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 柏林洪堡大學：Doctorate, Department of History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>柏林洪堡大學（Humboldt-Universität zu Berlin）</td></tr><tr><th>課程</th><td>Doctorate, Department of History</td></tr><tr><th>城市</th><td>柏林</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>學費</th><td>以官網為準</td></tr><tr><th>流程</th><td>德國博士一般先取得導師同意</td></tr><tr><th>語言</th><td>以官網為準</td></tr><tr><th>學術地位</th><td>官網核對未成功（網站驗證頁），詳情以學系頁為準。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.geschichte.hu-berlin.de/en/international-students/incoming-promotions\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-40",
         "group": "eu",
-        "prog": "Doctorate, Department of History",
-        "tag": "德語",
-        "href": "https://www.geschichte.hu-berlin.de/en/international-students/incoming-promotions",
-        "id": "hps-m37"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.geschichte.hu-berlin.de/en/international-students/incoming-promotions"
+        }
       }
     ],
     [
       "歐洲",
+      "歷史博士",
       "哥本哈根",
-      "哥本哈根",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">哥本哈根大學 <i>University of Copenhagen</i></span><span class=\"ap-qs\">QS 2027 第 90</span></p><p class=\"ap-en\">PhD at the Saxo Institute</p><div class=\"ap-tags\"><span>受聘 3 年</span><span>有月薪</span><span>按職位公告</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哥本哈根</dd><dt>學制</dt><dd>3 年全日制（180 ECTS）</dd><dt>薪資</dt><dd class=\"ap-fee\">月薪約 DKK 31,800 起＋18.07% 退休金（職位公告）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>流程</dt><dd>按學系公開職位申請，需項目計劃書</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>博士生以僱員身份受聘，按丹麥公務薪資協議支薪。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 哥本哈根大學：PhD at the Saxo Institute</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>哥本哈根大學（University of Copenhagen）</td></tr><tr><th>課程</th><td>PhD at the Saxo Institute</td></tr><tr><th>城市</th><td>哥本哈根</td></tr><tr><th>學制</th><td>3 年全日制（180 ECTS）</td></tr><tr><th>薪資</th><td>月薪約 DKK 31,800 起＋18.07% 退休金（職位公告）</td></tr><tr><th>流程</th><td>按學系公開職位申請，需項目計劃書</td></tr><tr><th>學術地位</th><td>博士生以僱員身份受聘，按丹麥公務薪資協議支薪。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://saxoinstitute.ku.dk/phd/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-41",
         "group": "eu",
-        "prog": "PhD at the Saxo Institute",
-        "tag": "北歐",
-        "href": "https://saxoinstitute.ku.dk/phd/",
-        "id": "hps-m38"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://saxoinstitute.ku.dk/phd/"
+        }
       }
     ],
     [
       "亞太",
-      "港大",
+      "歷史博士",
       "香港",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">MPhil/PhD in History</p><div class=\"ap-tags\"><span>3 年／4 年博士</span><span>檔案原創研究</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港</dd><dt>學制</dt><dd>MPhil 2 年；PhD 3 年或 4 年</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>研究計劃（題目、綜述、方法、章節、書目）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>論文須基於原創檔案研究，四門系內必修課多為與導師一對一。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 香港大學：MPhil/PhD in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>香港大學（The University of Hong Kong）</td></tr><tr><th>課程</th><td>MPhil/PhD in History</td></tr><tr><th>城市</th><td>香港</td></tr><tr><th>學制</th><td>MPhil 2 年；PhD 3 年或 4 年</td></tr><tr><th>學費</th><td>以官網為準</td></tr><tr><th>材料</th><td>研究計劃（題目、綜述、方法、章節、書目）</td></tr><tr><th>學術地位</th><td>論文須基於原創檔案研究，四門系內必修課多為與導師一對一。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.history.hku.hk/mphil-phd\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-42",
         "group": "asia",
-        "prog": "MPhil/PhD in History",
-        "tag": "香港",
-        "href": "https://www.history.hku.hk/mphil-phd",
-        "id": "hps-m39"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.history.hku.hk/mphil-phd"
+        }
       }
     ],
     [
       "亞太",
-      "港中文",
+      "歷史博士",
       "香港",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">Ph.D. in History</p><div class=\"ap-tags\"><span>研究生獎學金</span><span>有碩士 3 年</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港</dd><dt>學制</dt><dd>有研究型碩士 3 年，否則 4 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$49,500／年（2027-28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>獎學金</dt><dd>全日制月津貼 HK$19,100–19,660（2026-27），須協助教研</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>獎學金生須協助學系教學與研究工作。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 香港中文大學：Ph.D. in History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>香港中文大學（The Chinese University of Hong Kong）</td></tr><tr><th>課程</th><td>Ph.D. in History</td></tr><tr><th>城市</th><td>香港</td></tr><tr><th>學制</th><td>有研究型碩士 3 年，否則 4 年</td></tr><tr><th>學費</th><td>HK$49,500／年（2027-28）</td></tr><tr><th>獎學金</th><td>全日制月津貼 HK$19,100–19,660（2026-27），須協助教研</td></tr><tr><th>學術地位</th><td>獎學金生須協助學系教學與研究工作。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.history.cuhk.edu.hk/en/study/phd-programme/overview/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-43",
         "group": "asia",
-        "prog": "PhD Programme in History",
-        "tag": "香港",
-        "href": "https://www.history.cuhk.edu.hk/en/study/phd-programme/overview/",
-        "id": "hps-m40"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.history.cuhk.edu.hk/en/study/phd-programme/overview/"
+        }
       }
     ],
     [
       "亞太",
-      "新國大",
+      "歷史博士",
       "新加坡",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>National University of Singapore</i></span><span class=\"ap-qs\">QS 2027 第 10</span></p><p class=\"ap-en\">PhD, Department of History</p><div class=\"ap-tags\"><span>學費生活全包獎學金</span><span>GRE 可選</span><span>11月1日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>新加坡</dd><dt>學制</dt><dd>最長 60 個月，至少在新加坡 18 個月</dd><dt>資助</dt><dd class=\"ap-fee\">有學費及生活費獎學金，競爭激烈</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>相關優秀碩士，或優等榮譽學士</dd><dt>語言</dt><dd>非英語母語需 TOEFL／IELTS</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>論文不超過 10 萬字，資格考含 20–25 頁開題。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 新加坡國立大學：PhD, Department of History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>新加坡國立大學（National University of Singapore）</td></tr><tr><th>課程</th><td>PhD, Department of History</td></tr><tr><th>城市</th><td>新加坡</td></tr><tr><th>學制</th><td>最長 60 個月，至少在新加坡 18 個月</td></tr><tr><th>資助</th><td>有學費及生活費獎學金，競爭激烈</td></tr><tr><th>學歷</th><td>相關優秀碩士，或優等榮譽學士</td></tr><tr><th>語言</th><td>非英語母語需 TOEFL／IELTS</td></tr><tr><th>學術地位</th><td>論文不超過 10 萬字，資格考含 20–25 頁開題。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://fass.nus.edu.sg/hist/phd/\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-44",
         "group": "asia",
-        "prog": "PhD, Department of History",
-        "tag": "新加坡",
-        "href": "https://fass.nus.edu.sg/hist/phd/",
-        "id": "hps-m41"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://fass.nus.edu.sg/hist/phd/"
+        }
       }
     ],
     [
       "亞太",
-      "澳國立",
+      "歷史博士",
       "坎培拉",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲國立大學 <i>The Australian National University</i></span><span class=\"ap-qs\">QS 2027 第 29</span></p><p class=\"ap-en\">PhD / MPhil, School of History</p><div class=\"ap-tags\"><span>先找導師</span><span>國際獎學金</span><span>8月31日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>坎培拉</dd><dt>學制</dt><dd>以官網為準</dd><dt>資助</dt><dd class=\"ap-fee\">ANU 及政府獎學金；榜首另補 A$20,000／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>流程</dt><dd>第一步先確定導師</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學院只收有能力指導的方向。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 澳洲國立大學：PhD / MPhil, School of History</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>澳洲國立大學（The Australian National University）</td></tr><tr><th>課程</th><td>PhD / MPhil, School of History</td></tr><tr><th>城市</th><td>坎培拉</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>資助</th><td>ANU 及政府獎學金；榜首另補 A$20,000／年</td></tr><tr><th>流程</th><td>第一步先確定導師</td></tr><tr><th>學術地位</th><td>學院只收有能力指導的方向。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://history.cass.anu.edu.au/graduate-research-degrees\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-45",
         "group": "asia",
-        "prog": "Graduate Research Degrees, School of History",
-        "tag": "澳洲",
-        "href": "https://history.cass.anu.edu.au/graduate-research-degrees",
-        "id": "hps-m42"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://history.cass.anu.edu.au/graduate-research-degrees"
+        }
       }
     ],
     [
       "亞太",
+      "歷史研究",
       "墨爾本",
-      "墨爾本",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">墨爾本大學 <i>The University of Melbourne</i></span><span class=\"ap-qs\">QS 2027 第 22</span></p><p class=\"ap-en\">History (graduate research)</p><div class=\"ap-tags\"><span>歷史與哲學學院</span><span>研究學位</span><span>截止見官網</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>墨爾本</dd><dt>學制</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>材料</dt><dd>以官網申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>由歷史與哲學研究學院開設研究學位。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 墨爾本大學：History (graduate research)</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>墨爾本大學（The University of Melbourne）</td></tr><tr><th>課程</th><td>History (graduate research)</td></tr><tr><th>城市</th><td>墨爾本</td></tr><tr><th>學制</th><td>以官網為準</td></tr><tr><th>學費</th><td>以官網為準</td></tr><tr><th>材料</th><td>以官網申請頁為準</td></tr><tr><th>學術地位</th><td>由歷史與哲學研究學院開設研究學位。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://arts.unimelb.edu.au/school-of-historical-and-philosophical-studies/discipline-areas/history\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-46",
         "group": "asia",
-        "prog": "History (graduate research)",
-        "tag": "澳洲",
-        "href": "https://arts.unimelb.edu.au/school-of-historical-and-philosophical-studies/discipline-areas/history",
-        "id": "hps-m43"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://arts.unimelb.edu.au/school-of-historical-and-philosophical-studies/discipline-areas/history"
+        }
       }
     ],
     [
       "亞太",
+      "人文博士",
       "悉尼",
-      "悉尼",
-      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>The University of Sydney</i></span><span class=\"ap-qs\">QS 2027 第 28</span></p><p class=\"ap-en\">Doctor of Philosophy (Arts and Social Sciences)</p><div class=\"ap-tags\"><span>3–4 年全日制</span><span>3 月／7 月入學</span><span>9月30日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>悉尼</dd><dt>學制</dt><dd>全日制 3–4 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官方費用頁為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd>一等或二等榮譽學士、研究型碩士，或研究成分 75% 以上的授課碩士</dd><dt>語言</dt><dd>IELTS 6.5，單項 6.0</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>3 月入學前一年 9 月 30 日截止；7 月入學 3 月 31 日截止。</p>",
       {
-        "mini": true,
+        "chips": [],
+        "more": "<p class=\"cd-source\">課程資料｜中文摘要 · 悉尼大學：Doctor of Philosophy (Arts and Social Sciences)</p><table class=\"fp-tbl\"><tbody><tr><th>學校</th><td>悉尼大學（The University of Sydney）</td></tr><tr><th>課程</th><td>Doctor of Philosophy (Arts and Social Sciences)</td></tr><tr><th>城市</th><td>悉尼</td></tr><tr><th>學制</th><td>全日制 3–4 年</td></tr><tr><th>國際生學費</th><td>以官方費用頁為準</td></tr><tr><th>學歷</th><td>一等或二等榮譽學士、研究型碩士，或研究成分 75% 以上的授課碩士</td></tr><tr><th>語言</th><td>IELTS 6.5，單項 6.0</td></tr><tr><th>學術地位</th><td>3 月入學前一年 9 月 30 日截止；7 月入學 3 月 31 日截止。</td></tr></tbody></table><p class=\"cd-source\">核對：2026-12-06。官方頁面中文摘要，非官方譯文；寫「第三方資料」的數字未在官網找到，學費、資助、截止日以申請當年官網為準。</p><ul><li><a href=\"https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-arts-and-social-sciences0.html\" target=\"_blank\" rel=\"noopener\">課程官網</a></li></ul>",
+        "id": "hps-47",
         "group": "asia",
-        "prog": "Doctor of Philosophy (Arts and Social Sciences)",
-        "tag": "澳洲",
-        "href": "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-arts-and-social-sciences0.html",
-        "id": "hps-m44"
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sydney.edu.au/courses/courses/pr/doctor-of-philosophy-arts-and-social-sciences0.html"
+        }
       }
     ]
   ]
