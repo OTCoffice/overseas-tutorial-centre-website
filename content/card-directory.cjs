@@ -53,6 +53,10 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!import
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd{margin:0!important;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd.cdm-fee{color:#74333a;font-weight:700}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot span{font-size:11px!important;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:3px;padding:0 5px;color:#1b263d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot a{font-size:11px!important;color:#74333a;text-decoration:none;white-space:nowrap;font-weight:600}
@@ -65,6 +69,7 @@ function miniCard(c) {
 <div class="cd-top"><span class="cd-region">${esc(c.region)}</span></div>
 <h3>${esc(c.title)}</h3>
 <p class="cdm-prog">${esc(c.prog)}</p>
+${(c.fee || c.len || c.req) ? `<dl class="cdm-facts">${c.fee ? `<dt>學費</dt><dd class="cdm-fee">${esc(c.fee)}</dd>` : ''}${c.len ? `<dt>期程</dt><dd>${esc(c.len)}</dd>` : ''}${c.req ? `<dt>要求</dt><dd>${esc(c.req)}</dd>` : ''}</dl>` : ''}
 <div class="cdm-foot"><span>${esc(c.tag || '')}</span>${c.href ? `<a href="${esc(c.href)}" target="_blank" rel="noopener">官網 ↗</a>` : ''}</div>
 </article>`;
 }
