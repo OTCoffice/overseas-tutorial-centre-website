@@ -111,6 +111,7 @@ const groups=[
       ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"],
       ["加拿大木工","/zh/services/canada-carpenter/","35 歲前打工度假、上工不一定要紅證、紅證挑戰考與學徒、加國經驗類 CLB 5、各省木工時薪。"],
       ["德國物流","/zh/services/germany-logistics-ausbildung/","潤學案例：文科大專一年半學德語到 B2，海投貨運代理學徒崗，3 年培訓有津貼，工商會考證留任，滿兩年申請永居。"],
+      ["美國土木","/zh/services/us-civil-engineer-pe/","潤學案例：台灣土木本科考 FE，赴美讀土木碩士，3 年理工實習期抽 H-1B，累積經驗考 PE 執照，雇主擔保 EB-2 綠卡。"],
       ["德國護士","/zh/services/germany-nurse-ausbildung/","潤學案例：高中畢業一年半學德語到 B2，海投醫院養老院護理培訓位，3 年免學費有津貼，國家考試拿執照留任，滿兩年申請永居。"],
       ["德國酒店","/zh/services/germany-hotel-ausbildung/","潤學案例：大專一年學德語到 B1，海投度假區酒店學徒崗，3 年輪崗有津貼常包住，工商會考證留任，滿兩年申請永居。"],
       ["澳洲木工","/zh/services/australia-carpenter/","潤學案例：裝修木工半年考雅思 5，中國護照評估有簡化，找建築公司擔保 482 赴澳，同一雇主滿兩年轉 186 永居。"],
