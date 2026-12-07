@@ -1375,6 +1375,41 @@
   ]
  },
  {
+  "route": "/zh/services/canada-electrician/",
+  "slug": "canada-electrician",
+  "head": "加拿大電工\n持證上工到永居",
+  "en": "Canada Electrician Pathway",
+  "items": ["多數省份強制持證", "學徒・經驗直考", "1 年經驗・CLB 5"]
+ },
+ {
+  "route": "/zh/services/canada-working-holiday/",
+  "slug": "canada-working-holiday",
+  "head": "加拿大打工度假\n開放工簽到永居",
+  "en": "Canada Working Holiday",
+  "items": ["台灣韓國 35 歲", "開放工簽・抽籤", "一年經驗轉移民"]
+ },
+ {
+  "route": "/zh/services/canada-pnp/",
+  "slug": "canada-pnp",
+  "head": "加拿大省提名\n2026 各省怎麼選",
+  "en": "Canada Provincial Nominee",
+  "items": ["卑詩醫護技工優先", "亞省要聘書工簽", "安省名額最多"]
+ },
+ {
+  "route": "/zh/services/canada-caregiver/",
+  "slug": "canada-caregiver",
+  "head": "加拿大護工\n試點暫停怎麼走",
+  "en": "Canada Caregiver Pathway",
+  "items": ["試點暫停至 2030", "幼教 TEER 2", "省提名替代路線"]
+ },
+ {
+  "route": "/zh/services/canada-study-to-pr/",
+  "slug": "canada-study-to-pr",
+  "head": "加拿大留學轉移民\n2026 怎麼走",
+  "en": "Canada Study to PR",
+  "items": ["學籤限額・碩博豁免", "畢業工簽看專業", "一年經驗轉永居"]
+ },
+ {
   "route": "/zh/services/canada-carpenter/",
   "slug": "canada-carpenter",
   "head": "加拿大木工\n打工度假到永居",
