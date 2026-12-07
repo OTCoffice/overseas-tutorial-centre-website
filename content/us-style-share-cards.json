@@ -1969,5 +1969,6 @@
   ]
  },
   {"route": "/zh/subject-planning/accounting-finance/", "slug": "accounting-finance", "head": "會計金融", "en": "Accounting & Finance", "items": ["3+1 插班最後一年", "雅思 6.0 可讀院校", "碩士與 ACCA"]},
-  {"route": "/zh/services/uk-top-up/", "slug": "uk-top-up", "head": "英國插班", "en": "UK Top-up Degrees", "items": ["大二或最後一年入學", "雅思 6.0 可讀院校", "申請代辦免費"]}
+  {"route": "/zh/services/uk-top-up/", "slug": "uk-top-up", "head": "英國插班", "en": "UK Top-up Degrees", "items": ["大二或最後一年入學", "雅思 6.0 可讀院校", "申請代辦免費"]},
+  {"route": "/zh/services/canada-blue-collar/", "slug": "canada-blue-collar", "head": "加拿大藍領", "en": "Canadian Trade Pathways", "items": ["打工上工", "證照分類", "技工移民"]}
 ]
