@@ -7,7 +7,7 @@
   "summaryZh": "澳洲護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
   "hero": "護理留學・護士註冊・就業居留",
   "sub": "課程・註冊・就業",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "shareImageZh": "/assets/social/nursing-australia-share-20261126.png",
   "socialImageVersion": "v=20261126",
   "socialImageWidth": 1200,
@@ -15,15 +15,23 @@
   "socialImageSource": "share-only",
   "directory": {
     "title": "澳洲護理",
-    "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
+    "subtitle": "先分清尚未持證、已有台灣執照或想到偏遠地區唸書，再按階段查看條件。",
     "tabs": [
       {
         "id": "study",
         "label": "留學課程"
       },
       {
+        "id": "regional",
+        "label": "偏遠院校"
+      },
+      {
         "id": "registration",
         "label": "護士註冊"
+      },
+      {
+        "id": "taiwan",
+        "label": "台灣護士"
       },
       {
         "id": "work",
@@ -142,6 +150,131 @@
         "desc": "<p>核對學歷等值、成績、人體科學先修課、語言與實習條件。ECU 的申請安排可能提前截止且名額有限；是否接受現有學歷及抵免，由院校審核。</p>",
         "id": "admission",
         "group": "course"
+      },
+      {
+        "tab": "regional",
+        "title": "偏遠加分",
+        "region": "偏遠地區",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">移民打分 <i>Points test</i></span><span class=\"ap-v ok\">加 5 分</span></p><p class=\"ap-en\">Regional study · 5 points</p><div class=\"ap-tags\"><span>讀滿兩學年</span><span>住在當地</span><span>到校上課</span></div><div class=\"ap-g\"><b>拿分條件</b><dl><dt>學歷</dt><dd>符合澳洲學習要求（至少 2 學年）</dd><dt>居住</dt><dd>讀書期間住在偏遠地區</dd><dt>上課</dt><dd class=\"ap-tbd\">須到校，不能遠程</dd><dt>加分</dt><dd class=\"ap-yes\">189／190／491 打分 +5</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只讀 1 年或 1 年半的碩士，湊不夠兩學年，這 5 分拿不到。</p>",
+        "group": "rrule",
+        "id": "regional-points",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Home Affairs 打分表</p><p>在偏遠地區取得至少一個符合澳洲學習要求的學位、文憑或技工資格，且讀書期間住在偏遠地區，技術移民打分可加 5 分。</p><p>澳洲學習要求指在澳洲完成至少 2 個學年的 CRICOS 課程，並須到校修讀。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table\" target=\"_blank\" rel=\"noopener\">Home Affairs：Points table</a></li></ul>"
+      },
+      {
+        "tab": "regional",
+        "title": "工簽延長",
+        "region": "偏遠地區",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業工簽 <i>Subclass 485</i></span><span class=\"ap-v ok\">多 1–2 年</span></p><p class=\"ap-en\">Second post-higher education work stream</p><div class=\"ap-tags\"><span>第 2 類 +1 年</span><span>第 3 類 +2 年</span><span>須住偏遠</span></div><div class=\"ap-g\"><b>延長幅度</b><dl><dt>第 2 類地區</dt><dd class=\"ap-yes\">再多 1 年</dd><dt>第 3 類地區</dt><dd class=\"ap-yes\">再多 2 年</dd><dt>條件</dt><dd class=\"ap-tbd\">第一段 485 期間住在偏遠地區並工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>畢業工簽越長，越有時間拿註冊、累積本地年資、等僱主擔保。</p>",
+        "group": "rrule",
+        "id": "regional-485",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Home Affairs：485</p><p>在指定偏遠地區畢業、並在第一段 485 期間住在偏遠地區的畢業生，可申請第二段畢業工簽。</p><p>延長年數按地區類別而定，一般第 2 類多 1 年、第 3 類多 2 年。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485\" target=\"_blank\" rel=\"noopener\">Home Affairs：Subclass 485</a></li></ul>"
+      },
+      {
+        "tab": "regional",
+        "title": "地區分類",
+        "region": "偏遠地區",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">怎麼算偏遠 <i>Regional categories</i></span><span class=\"ap-v tbd\">看校區</span></p><p class=\"ap-en\">Category 2 vs Category 3</p><div class=\"ap-tags\"><span>悉墨布不算</span><span>第 2 類</span><span>第 3 類</span></div><div class=\"ap-g\"><b>分類</b><dl><dt>第 2 類</dt><dd>坎培拉、紐卡斯爾、臥龍崗、吉朗、荷巴特等</dd><dt>第 3 類</dt><dd class=\"ap-yes\">達爾文、湯斯維爾、朗瑟斯頓等</dd><dt>不算</dt><dd class=\"ap-no\">悉尼、墨爾本、布里斯本</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>同一所大學不同校區分類不同：塔大荷巴特是第 2 類、朗瑟斯頓是第 3 類，悉尼校區不算。</p>",
+        "group": "rrule",
+        "id": "regional-areas",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/regional-migration"
+        }
+      },
+      {
+        "tab": "regional",
+        "title": "護理碩士",
+        "region": "達爾文",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">查爾斯達爾文大學 <i>Charles Darwin University</i></span><span class=\"ap-qs\">QS 2027 第 551</span></p><p class=\"ap-en\">Master of Nursing Practice (Pre-Registration)</p><div class=\"ap-tags\"><span>2 年可註冊</span><span>第 3 類偏遠</span><span>台灣學士可讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>達爾文 Darwin｜北領地 Northern Territory</dd><dt>學制</dt><dd>2 年全日制</dd><dt>國際生學費</dt><dd class=\"ap-fee\">A$40,416／年（2027）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">認可學士學位，未列分數線</dd><dt>語言</dt><dd class=\"ap-score\">按 NMBA 註冊標準：雅思 7（寫作 6.5）</dd><dt>畢業</dt><dd>可申請 NMBA 註冊（Division 1）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>北領地唯一的綜合大學，護理課程獲 NMBA 認可；偏遠程度最高的一類，畢業工簽可多 2 年。</p>",
+        "group": "rschool",
+        "id": "cdu-mnp",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cdu.edu.au/study/course/master-nursing-practice-pre-registration"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CDU：Master of Nursing Practice (Pre-Registration)</p><p>已有學士學位者可修讀，最快兩年成為註冊護士；畢業生符合向 NMBA 申請 Division 1 註冊的學歷條件。</p><p>2027 年國際生全日制年學費 A$40,416；英語須達註冊機構要求。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://www.cdu.edu.au/study/course/master-nursing-practice-pre-registration\" target=\"_blank\" rel=\"noopener\">CDU 課程頁</a></li></ul>"
+      },
+      {
+        "tab": "regional",
+        "title": "護理學士",
+        "region": "達爾文",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">查爾斯達爾文大學 <i>Charles Darwin University</i></span><span class=\"ap-qs\">QS 2027 第 551</span></p><p class=\"ap-en\">Bachelor of Nursing</p><div class=\"ap-tags\"><span>3 年學士</span><span>學費減 20%</span><span>第 3 類偏遠</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>達爾文 Darwin｜北領地 Northern Territory</dd><dt>學制</dt><dd>3 年全日制</dd><dt>國際生學費</dt><dd class=\"ap-fee\">A$38,720／年（2027）；2027 年第 1 學期入學自動減 20%</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">高中畢業同等學歷（ATAR 60 等值，第三方資料）</dd><dt>語言</dt><dd class=\"ap-score\">按 NMBA 註冊標準：雅思 7（寫作 6.5）</dd><dt>畢業</dt><dd>可申請 NMBA 註冊</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>CDU 為 2027 年第 1 學期入學、到校全日制的國際生自動提供 20% 學費減免，整個學程有效。</p>",
+        "group": "rschool",
+        "id": "cdu-bn",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cdu.edu.au/study/course/bachelor-nursing"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CDU：Bachelor of Nursing</p><p>2027 年國際生全日制年學費 A$38,720。</p><p>CDU Bachelor of Nursing Scholarship：2027 年第 1 學期入學、到校全日制修讀的新國際生，自動減免 20% 學費，適用整個學程。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://www.cdu.edu.au/study/course/bachelor-nursing\" target=\"_blank\" rel=\"noopener\">CDU 課程頁</a></li><li><a href=\"https://www.cdu.edu.au/files/2026-09/2027%20CDU%20Bachelor%20of%20Nursing%20Scholarship_Terms%20and%20Conditions.pdf\" target=\"_blank\" rel=\"noopener\">2027 獎學金條款</a></li></ul>"
+      },
+      {
+        "tab": "regional",
+        "title": "護理學士",
+        "region": "湯斯維爾",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">詹姆斯庫克大學 <i>James Cook University</i></span><span class=\"ap-qs\">QS 2027 第 438</span></p><p class=\"ap-en\">Bachelor of Nursing Science</p><div class=\"ap-tags\"><span>熱帶護理</span><span>第 3 類偏遠</span><span>2027 改三學期</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>湯斯維爾 Townsville／凱恩斯 Cairns｜昆士蘭 Queensland</dd><dt>學制</dt><dd>3 年全日制</dd><dt>國際生學費</dt><dd class=\"ap-fee\">A$38,365 起／年（官網估算，含學生服務費）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7（各項 7，JCU 手冊）</dd><dt>畢業</dt><dd>可申請 NMBA 註冊</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>以熱帶與偏遠地區醫療見長，課程設有北澳及偏遠地區護理單元；2027 年起改為三學期制。</p>",
+        "group": "rschool",
+        "id": "jcu-bnsc",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.jcu.edu.au/courses-and-study/international-courses/bachelor-of-nursing-science"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · JCU：Bachelor of Nursing Science</p><p>湯斯維爾、凱恩斯 2 月開學，2027 年起改為三學期制。</p><p>官網國際生估算年費 A$38,365 起（含學生服務費）。</p><p>JCU 手冊列明英語要求為雅思 7，各項不低於 7。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://www.jcu.edu.au/courses-and-study/international-courses/bachelor-of-nursing-science\" target=\"_blank\" rel=\"noopener\">JCU 課程頁</a></li></ul>"
+      },
+      {
+        "tab": "regional",
+        "title": "護理學士",
+        "region": "塔州",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">塔斯馬尼亞大學 <i>University of Tasmania</i></span><span class=\"ap-qs\">QS 2027 第 311</span></p><p class=\"ap-en\">Bachelor of Nursing</p><div class=\"ap-tags\"><span>可加速 2 年</span><span>荷巴特第 2 類</span><span>朗瑟斯頓第 3 類</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>荷巴特 Hobart／朗瑟斯頓 Launceston｜塔斯馬尼亞州 Tasmania</dd><dt>學制</dt><dd>3 年，可加速至 2 年</dd><dt>國際生學費</dt><dd class=\"ap-fee\">全程 A$119,757（約 A$39,900／年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">ATAR 70 等值（第三方資料）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7（各項 7；第三方資料）</dd><dt>畢業</dt><dd>可申請 NMBA 註冊</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>課程獲 ANMAC 認證；生活費比悉尼、墨爾本低，選朗瑟斯頓校區可算第 3 類偏遠。</p>",
+        "group": "rschool",
+        "id": "utas-bn",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.utas.edu.au/courses/h3o"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UTAS：Bachelor of Nursing</p><p>3 年全日制，可選加速修讀縮短至 2 年（國際生須符合簽證條件）；開設於荷巴特、朗瑟斯頓、Cradle Coast。</p><p>澳洲政府 Study Australia 課程搜尋列出國際生全程學費 A$119,757。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://www.utas.edu.au/courses/h3o\" target=\"_blank\" rel=\"noopener\">UTAS 課程頁</a></li><li><a href=\"https://search.studyaustralia.gov.au/course/bachelor-of-nursing/197cf65a186ffbc0c877fee98ab10f4d\" target=\"_blank\" rel=\"noopener\">Study Australia 課程資料</a></li></ul>"
+      },
+      {
+        "tab": "regional",
+        "title": "護理碩士",
+        "region": "臥龍崗",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臥龍崗大學 <i>University of Wollongong</i></span><span class=\"ap-qs\">QS 2027 第 195</span></p><p class=\"ap-en\">Master of Nursing (Pre-Registration)</p><div class=\"ap-tags\"><span>學士轉護理</span><span>第 2 類偏遠</span><span>不給學分抵免</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>臥龍崗 Wollongong｜新南威爾斯州 New South Wales</dd><dt>學制</dt><dd>約 2 年全日制</dd><dt>國際生學費</dt><dd class=\"ap-fee\">A$20,880／學期；全程 A$88,740（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">認可學士學位，未列分數線</dd><dt>語言</dt><dd class=\"ap-score\">按 UOW 護理英語要求（雅思 7 級，以官網為準）</dd><dt>畢業</dt><dd>可申請 NMBA 註冊</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>QS 2027 澳洲第 13；離悉尼約 1.5 小時，算第 2 類偏遠。此課程不接受學分抵免，想抵學分要改讀學士。</p>",
+        "group": "rschool",
+        "id": "uow-mnpr",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uow.edu.au/study/courses/master-of-nursing-pre-registration/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UOW：Master of Nursing (Pre-Registration)</p><p>2026 年國際生每學期 A$20,880，全程 A$88,740。</p><p>本課程不提供先前學習的學分抵免；需要抵免者，校方建議申請 Bachelor of Nursing。</p><p>英語須符合 UOW 護理課程專屬要求，不接受語言課銜接。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://www.uow.edu.au/study/courses/master-of-nursing-pre-registration/\" target=\"_blank\" rel=\"noopener\">UOW 課程頁</a></li></ul>"
+      },
+      {
+        "tab": "regional",
+        "title": "護理學士",
+        "region": "紐卡斯爾",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">紐卡斯爾大學 <i>University of Newcastle</i></span><span class=\"ap-qs\">QS 2027 第 244</span></p><p class=\"ap-en\">Bachelor of Nursing</p><div class=\"ap-tags\"><span>3 年學士</span><span>第 2 類偏遠</span><span>海灘城市</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐卡斯爾 Newcastle｜新南威爾斯州 New South Wales</dd><dt>學制</dt><dd>3 年全日制</dd><dt>國際生學費</dt><dd class=\"ap-fee\">約 A$46,421／年（第三方資料）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7（各項 7，官網手冊）</dd><dt>畢業</dt><dd>可申請 NMBA 註冊</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>校內設護理與助產學院，國際生可申請最高 30% 學費減免的國際卓越獎學金。</p>",
+        "group": "rschool",
+        "id": "uon-bn",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.newcastle.edu.au/degrees/bachelor-of-nursing"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UoN：Bachelor of Nursing</p><p>課程手冊列明英語要求：雅思總分 7，各項不低於 7；主校區 Callaghan。</p><p>國際卓越獎學金最高減免 30% 學費；學費第三方資料約 A$46,421／年，以官網為準。</p><p class=\"cd-source\">核對：2026-12-07。官方公開資料的中文摘要，非官方譯文；學費、要求逐年調整，以院校最新公佈為準。</p><ul><li><a href=\"https://www.newcastle.edu.au/degrees/bachelor-of-nursing\" target=\"_blank\" rel=\"noopener\">UoN 課程頁</a></li><li><a href=\"https://www.newcastle.edu.au/degrees/bachelor-of-nursing/handbook\" target=\"_blank\" rel=\"noopener\">UoN 課程手冊</a></li></ul>"
       },
       {
         "tab": "apply",
@@ -281,6 +414,45 @@
         "primary": {
           "label": "官方說明",
           "href": "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Registration/Application-outcomes"
+        }
+      },
+      {
+        "tab": "taiwan",
+        "title": "台灣分流",
+        "region": "台灣",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣護理師 <i>Taiwan-registered nurse</i></span><span class=\"ap-v tbd\">多要考試</span></p><p class=\"ap-en\">Self-check → Stream B → OBA</p><div class=\"ap-tags\"><span>台灣執照</span><span>Self-check</span><span>NCLEX＋OSCE</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>第一步</dt><dd>Ahpra 線上 Self-check</dd><dt>常見結果</dt><dd class=\"ap-tbd\">Stream B：先過 OBA 才能註冊</dd><dt>考試</dt><dd>NCLEX-RN（台北可考）→ OSCE</dd><dt>費用</dt><dd class=\"ap-fee\">OSCE A$4,000／次</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有台灣執照和臨床經驗，不必再唸兩年書也能考澳洲照；分流以 Self-check 結果為準。</p>",
+        "group": "tw",
+        "id": "taiwan-stream",
+        "chips": [],
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/insights/taiwan-nursing-ahpra-stream-b-gcan-rn-pathway/"
+        }
+      },
+      {
+        "tab": "taiwan",
+        "title": "年資加分",
+        "region": "台灣",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外年資 <i>Overseas employment points</i></span><span class=\"ap-v ok\">3 年 5 分</span></p><p class=\"ap-en\">Skilled employment outside Australia</p><div class=\"ap-tags\"><span>過去 10 年</span><span>護理本行</span><span>可疊加</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>3–4 年</dt><dd class=\"ap-yes\">+5 分</dd><dt>5–7 年</dt><dd class=\"ap-yes\">+10 分</dd><dt>8 年以上</dt><dd class=\"ap-yes\">+15 分</dd><dt>條件</dt><dd class=\"ap-tbd\">須是技能評估認可的護士工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先在台灣做滿 3 年再出國，年資本身就能加分，和偏遠讀書的 5 分可以疊加。</p>",
+        "group": "tw",
+        "id": "taiwan-years",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+        }
+      },
+      {
+        "tab": "taiwan",
+        "title": "兩條路線",
+        "region": "台灣",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考照或唸書 <i>Exam vs study</i></span><span class=\"ap-v tbd\">看預算</span></p><p class=\"ap-en\">OBA only vs regional degree</p><div class=\"ap-tags\"><span>直接考照</span><span>偏遠唸書</span><span>先算預算</span></div><div class=\"ap-g\"><b>比較</b><dl><dt>直接考照</dt><dd>NCLEX＋OSCE，花費以考試、旅費為主</dd><dt>沒有的</dt><dd class=\"ap-no\">偏遠讀書 5 分、畢業工簽</dd><dt>偏遠唸書</dt><dd class=\"ap-fee\">2 年碩士學費約 A$8–9 萬</dd><dt>多得的</dt><dd class=\"ap-yes\">打分 +5、485 多 1–2 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>預算有限先考照找僱主擔保；想多拿分、多留幾年找工，再考慮到偏遠地區唸書。</p>",
+        "group": "tw",
+        "id": "taiwan-choose",
+        "chips": [],
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/insights/taiwan-nursing-ahpra-stream-b-gcan-rn-pathway/"
         }
       },
       {
@@ -429,7 +601,7 @@
         "group": "cost"
       }
     ],
-    "footer": "資料核查：2026 年 12 月 4 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。",
+    "footer": "資料核查：2026 年 12 月 7 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。",
     "groups": [
       {
         "id": "route",
@@ -446,6 +618,20 @@
         "anchor": "sec-course"
       },
       {
+        "id": "rrule",
+        "label": "偏遠加分",
+        "desc": "5 分、畢業工簽與地區分類",
+        "heroNote": "讀滿兩學年才算",
+        "anchor": "sec-rrule"
+      },
+      {
+        "id": "rschool",
+        "label": "偏遠院校",
+        "desc": "第 2、3 類偏遠地區可註冊護理課程",
+        "heroNote": "學費 A$3.8–4.6 萬／年",
+        "anchor": "sec-rschool"
+      },
+      {
         "id": "english",
         "label": "英語要求",
         "desc": "NMBA 2025 英語註冊標準",
@@ -458,6 +644,13 @@
         "desc": "Self-check、分流、OBA 與快速通道",
         "heroNote": "NCLEX＋OSCE 兩關",
         "anchor": "sec-register"
+      },
+      {
+        "id": "tw",
+        "label": "台灣護士",
+        "desc": "台灣執照、年資加分與路線比較",
+        "heroNote": "Stream B 多要考試",
+        "anchor": "sec-tw"
       },
       {
         "id": "work",
