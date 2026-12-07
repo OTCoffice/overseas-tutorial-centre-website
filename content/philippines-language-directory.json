@@ -5,7 +5,7 @@
   "checkedAt": "2026-12-05",
   "directory": {
     "title": "全部語校",
-    "subtitle": "按地區分區：馬尼拉、宿霧、碧瑤、克拉克及其他城市英語學校，每校附官方網站（如有）與中文詳情。",
+    "subtitle": "按地區分區：馬尼拉、宿霧、碧瑤、克拉克及其他城市英語學校，另列七八月暑期短期營；每項附官方網站（如有）與中文詳情。",
     "searchPlaceholder": "學校、城市",
     "tipLabel": "選校順序",
     "tip": "先定目的與週數 → 選城市（馬尼拉方便、宿霧選擇多、碧瑤涼爽、克拉克近機場）→ 比較一對一課時、房型與校規 → 向校方索取當期報價。精選名單，非完整名冊；核對日期 2026-12-05。",
@@ -30,6 +30,10 @@
       {
         "id": "other",
         "label": "其他"
+      },
+      {
+        "id": "summer",
+        "label": "暑期短期"
       }
     ],
     "groups": [
@@ -67,6 +71,13 @@
         "desc": "長灘島、達沃、大雅台等",
         "heroNote": "海島與小城",
         "anchor": "sec-other"
+      },
+      {
+        "id": "summer",
+        "label": "暑期短期",
+        "desc": "七八月青少年營、親子營及大學三週班；每年三到五月公佈當年梯次，熱門梯次常提早額滿",
+        "heroNote": "七八月營隊",
+        "anchor": "sec-summer"
       }
     ],
     "cards": [
@@ -555,6 +566,110 @@
         ],
         "desc": "<p><b>Aoike International Academy（AIAP）</b>｜位於大雅台，從馬尼拉開車約一小時；學生與老師同住共享屋，週末有活動。</p>",
         "more": "<p><strong>中文摘要</strong></p><ul><li>日資學校，學生與老師同住共享屋。</li><li>週末有燒烤、健行等活動。</li><li>大雅台氣候比馬尼拉涼，適合想住近馬尼拉又避開市區的人。</li></ul><p><small>來源：留學代理學校介紹。核對：2026-12-05。官網及收費須向校方確認。</small></p>"
+      },
+      {
+        "tab": "summer",
+        "group": "summer",
+        "id": "ph-sum-cia-junior",
+        "region": "宿霧 麥克坦",
+        "title": "CIA 青少年營",
+        "chips": [
+          "小四至國三",
+          "約三週",
+          "住飯店"
+        ],
+        "desc": "<p><b>CIA Junior English Camp</b>｜2003 年開辦的老牌青少年營，夏冬各一梯；2026 夏季梯 7/29–8/19，住麥克坦飯店三人房。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cebucia.com/en/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2026 夏季梯：7 月 29 日至 8 月 19 日，約 22 天；報名截止 6 月 19 日，額滿提前截止。</li><li>對象：小學四年級至國中三年級，要能守營隊規則和團體生活。</li><li>住宿：麥克坦 Mercure 飯店三人房；營期手機由老師保管，週日可聯絡家裡。</li></ul><p><small>來源：日本代理刊登的 2026 營隊簡章。核對：2026-12-07。2027 年日期、價錢以校方公佈為準。</small></p>"
+      },
+      {
+        "tab": "summer",
+        "group": "summer",
+        "id": "ph-sum-cia-family",
+        "region": "宿霧 麥克坦",
+        "title": "CIA 親子營",
+        "chips": [
+          "親子同行",
+          "暑假",
+          "麥克坦"
+        ],
+        "desc": "<p><b>CIA Family English Camp</b>｜爸媽和小孩一起上課，夏冬兩季開班，家長也有自己的英語課。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cebucia.com/en/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>CIA 夏冬兩季都有家庭及青少年英語營。</li><li>親子可一起上課，也安排宿霧當地活動。</li><li>家長與小孩課表、房型、週數按當期簡章。</li></ul><p><small>來源：CIA 校方簡介、代理刊登的 2026 親子營簡章。核對：2026-12-07。2027 年日期、價錢以校方公佈為準。</small></p>"
+      },
+      {
+        "tab": "summer",
+        "group": "summer",
+        "id": "ph-sum-winning",
+        "region": "宿霧",
+        "title": "Winning 暑期營",
+        "chips": [
+          "台資",
+          "6–17 歲",
+          "2–8 週"
+        ],
+        "desc": "<p><b>Winning English Academy Summer Camp</b>｜2015 年成立的台資語校，海洋校區收 6–17 歲；2–8 週，週末有跳島、市區導覽。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://winningenglishschool.com/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>台資學校，2015 年成立；暑期營分市區校區（12 歲以上）與海洋校區（6–17 歲）。</li><li>2026 參考價：2 週 USD 1,600–1,900、4 週 USD 2,700–2,900、6 週 USD 3,900–4,300、8 週 USD 5,000–5,600，按校區與房型。</li><li>週末活動有跳島、宿霧市區、海洋公園等。</li></ul><p><small>來源：校方暑期營頁面。核對：2026-12-07。2027 年日期、價錢以校方公佈為準。</small></p>"
+      },
+      {
+        "tab": "summer",
+        "group": "summer",
+        "id": "ph-sum-ev",
+        "region": "宿霧 麥克坦",
+        "title": "EV 青少年營",
+        "chips": [
+          "營隊專用校區",
+          "限手機",
+          "有泳池"
+        ],
+        "desc": "<p><b>EV Academy Junior Camp</b>｜麥克坦島營隊專用的住宿兼上課校區，有草地和大泳池；平日手機只在晚上 9 點到 9 點半使用。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.evenglish.com/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>青少年營使用麥克坦島專用校區，上課住宿同一處，門禁管理。</li><li>限制電子產品，晚上 21:00–21:30 才可用手機；沒手機的學生由老師協助聯絡家裡。</li><li>暑期活動有看鯨鯊等；另有親子課程。</li></ul><p><small>來源：校方 2025 青少年營及親子課程簡章（代理刊登）。核對：2026-12-07。2027 年日期、價錢以校方公佈為準。</small></p>"
+      },
+      {
+        "tab": "summer",
+        "group": "summer",
+        "id": "ph-sum-monol",
+        "region": "碧瑤",
+        "title": "MONOL 青少年營",
+        "chips": [
+          "小三至高三",
+          "一對一 5 堂",
+          "四人房"
+        ],
+        "desc": "<p><b>CNS-MONOL Junior Camp</b>｜碧瑤涼爽高地，2005 年開辦，2026 夏季是第 42 梯；每天一對一 5 堂＋團體 2 堂，晚上背單字。</p>",
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2005 年開辦，2026 年夏季為第 42 梯。</li><li>對象：小學三年級至高中三年級。</li><li>課表：一對一 5 堂、團體 2 堂，晚上單字測驗與會話背誦；住營隊四人房，可加價半雙人房。</li><li>先到先得，額滿為止。</li></ul><p><small>來源：韓國代理刊登的 CNS-MONOL 營隊介紹。核對：2026-12-07。2027 年日期、價錢以校方公佈為準。</small></p>"
+      },
+      {
+        "tab": "summer",
+        "group": "summer",
+        "id": "ph-sum-dlsu",
+        "region": "馬尼拉",
+        "title": "德拉薩三週班",
+        "chips": [
+          "大學附設",
+          "3 週 30 小時",
+          "成人"
+        ],
+        "desc": "<p><b>De La Salle University CIESOL</b>｜大學附設的三週密集英語，每期 30 小時，適合大學生、社會人士或學校團。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.dlsu.edu.ph/?p=19366"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>課程以三週為一期，每期 30 小時，分會話、專業英語等級別。</li><li>一般在每月第二個星期一開課，或按學校年曆。</li><li>結業給結業證書和評估；有合作協議的學校團另有方案。</li></ul><p><small>來源：DLSU CIESOL 官網及課程說明。核對：2026-12-07。2027 年日期、價錢以校方公佈為準。</small></p>"
       }
     ],
     "footer": "<p>精選名單，非完整名冊。OTC 合作語校可免費代辦；非合作學校逐校確認。錄取、學費、SSP 及簽證由學校及菲律賓移民局決定。</p>"

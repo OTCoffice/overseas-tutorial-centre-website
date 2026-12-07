@@ -72,11 +72,12 @@ if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GR
 html = html.replace('</head>', css + '</head>');
 
 // hero：標準服務頁 class（apply-page-hero 才會補三個按鈕），標題與簡介
-const n = data.directory.cards.length;
+const n = data.directory.cards.filter(c => c.group !== 'summer').length;
+const nsum = data.directory.cards.filter(c => c.group === 'summer').length;
 const nm = data.directory.cards.filter(c => c.group === 'manila').length;
 html = html.replace('<section class="page-hero services-hero ph-hero">', '<section class="page-hero services-hero" data-share-image="' + (data.shareImage || '') + '" data-share-width="1200" data-share-height="600" aria-label="菲律賓語校">')
   .replace(/<h1>菲律賓語校｜免費代辦<\/h1><h2>[^<]*<\/h2><p class="hero-sub">[^<]*<\/p>/,
-    `<h1>菲律賓</h1><h2>馬尼拉・宿霧・碧瑤・克拉克英語學校目錄</h2><p class="hero-sub">按地區整理 ${n} 所菲律賓英語學校，其中馬尼拉 ${nm} 所；每校附官方網站（如有）與中文詳情。目錄下方有免費代辦範圍、費用清單、SSP 學習許可與申請流程。</p>`)
+    `<h1>菲律賓</h1><h2>馬尼拉・宿霧・碧瑤・克拉克英語學校目錄</h2><p class="hero-sub">按地區整理 ${n} 所菲律賓英語學校，其中馬尼拉 ${nm} 所；另列七八月暑期短期營 ${nsum} 項。每項附官方網站（如有）與中文詳情。目錄下方有免費代辦範圍、費用清單、SSP 學習許可與申請流程。</p>`)
   .replace(/(<div class="actions"><a class="btn btn-primary" href="[^"]*">)免費選校諮詢(<\/a>)<a class="btn btn-secondary" href="#fees">查看收費範圍<\/a>/, '$1立即諮詢$2');
 
 // meta 描述與分享題圖
