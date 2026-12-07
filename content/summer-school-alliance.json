@@ -1,804 +1,1563 @@
 {
- "route": "/zh/summer-school-alliance/",
- "file": "zh/summer-school-alliance/index.html",
- "directory": {
-  "title": "寒暑校目錄",
-  "subtitle": "35 個國家與地區的寒校、暑校與遊學營；有專頁的國家附項目表，其餘先做方向諮詢。",
-  "searchPlaceholder": "國家、年齡、冬校",
-  "tipLabel": "先看這裡",
-  "tip": "同一項目可能同時在語校聯盟出現：寒暑校按假期與體驗整理，語校按語言課程整理。「通用資訊」國家只是方向介紹，不代表 OTC 與當地機構有代理或名額關係；日期、費用以項目方最新公布為準。",
-  "groupTitle": "全部項目",
-  "tabs": [
-   {
-    "id": "eu",
-    "label": "歐洲"
-   },
-   {
-    "id": "asia",
-    "label": "亞洲"
-   },
-   {
-    "id": "oc",
-    "label": "澳紐"
-   },
-   {
-    "id": "na",
-    "label": "北美"
-   },
-   {
-    "id": "af",
-    "label": "非洲"
-   },
-   {
-    "id": "pick",
-    "label": "怎麼選"
-   },
-   {
-    "id": "svc",
-    "label": "服務流程"
-   },
-   {
-    "id": "faq",
-    "label": "常見問題"
-   }
-  ],
-  "groups": [
-   {
-    "id": "europe",
-    "label": "歐洲",
-    "desc": "英國、愛爾蘭專頁＋9 國通用方向",
-    "heroNote": "英國名校營、愛爾蘭英語",
-    "anchor": "summer-continent-europe"
-   },
-   {
-    "id": "asia",
-    "label": "亞洲",
-    "desc": "日韓台冬校、東南亞暑校",
-    "heroNote": "日韓台冬校、菲律賓英語",
-    "anchor": "summer-continent-asia"
-   },
-   {
-    "id": "oceania",
-    "label": "澳紐",
-    "desc": "澳洲、新西蘭青少年營",
-    "heroNote": "英語營、私校觀察",
-    "anchor": "summer-continent-oceania"
-   },
-   {
-    "id": "north-america",
-    "label": "北美",
-    "desc": "美加名校營與中美洲方向",
-    "heroNote": "美國名校 pre-college",
-    "anchor": "summer-continent-north-america"
-   },
-   {
-    "id": "africa",
-    "label": "非洲",
-    "desc": "保育、社區服務與田野學習",
-    "heroNote": "保育與社區服務",
-    "anchor": "summer-continent-africa"
-   },
-   {
-    "id": "pick",
-    "label": "怎麼選",
-    "desc": "四種項目類型",
-    "heroNote": "英文、學術、職涯、低齡",
-    "anchor": "summer-pick"
-   },
-   {
-    "id": "service",
-    "label": "服務流程",
-    "desc": "申請時間軸與代辦內容",
-    "heroNote": "免代辦費、文件包",
-    "anchor": "summer-service"
-   },
-   {
-    "id": "faq",
-    "label": "常見問題",
-    "desc": "家長最常問的四題",
-    "heroNote": "還能報嗎、團或代辦",
-    "anchor": "summer-faq"
-   }
-  ],
-  "cards": [
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "西歐",
-    "badge": "寒暑校",
-    "title": "英國",
-    "chips": [
-     "29 項",
-     "名校營",
-     "寄宿"
+  "route": "/zh/summer-school-alliance/",
+  "file": "zh/summer-school-alliance/index.html",
+  "directory": {
+    "title": "寒暑校目錄",
+    "subtitle": "37 個具體營隊（學費、年齡、期程、要求）＋35 個國家與地區方向；小卡標籤寫明 1 週起或 2 週制，搜尋「1週」即可篩選。",
+    "searchPlaceholder": "國家、1週、整團",
+    "tipLabel": "先看這裡",
+    "tip": "學費取自各營隊 2026／2027 年官網或價目表；標「第三方」為轉載資料，以營隊最新報價為準；機票、簽證、保險（如未含）另計。團體價和帶隊老師免費名額按人數另報。核對日期 2026-12-07。",
+    "groupTitle": "全部項目",
+    "tabs": [
+      {
+        "id": "grp",
+        "label": "整團"
+      },
+      {
+        "id": "uk",
+        "label": "英國"
+      },
+      {
+        "id": "eu",
+        "label": "歐洲"
+      },
+      {
+        "id": "na",
+        "label": "北美"
+      },
+      {
+        "id": "oc",
+        "label": "澳紐"
+      },
+      {
+        "id": "asia",
+        "label": "亞洲"
+      },
+      {
+        "id": "af",
+        "label": "非洲"
+      },
+      {
+        "id": "pick",
+        "label": "怎麼選"
+      },
+      {
+        "id": "qa",
+        "label": "服務問答"
+      }
     ],
-    "desc": "<p>UK：牛津、劍橋、倫敦名校 pre-university 與青少年英語營；學術型、寄宿型選擇最多。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/uk/programmes/\">29 個項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/uk/"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "西歐",
-    "badge": "寒暑校",
-    "title": "愛爾蘭",
-    "chips": [
-     "5 項",
-     "英語營",
-     "可語校"
+    "groups": [
+      {
+        "id": "grp",
+        "label": "整團方案",
+        "desc": "補習班、學校整團：帶隊老師免費名額與成團人數",
+        "heroNote": "帶隊老師免費名額",
+        "anchor": "summer-grp"
+      },
+      {
+        "id": "uk-en",
+        "label": "英語營",
+        "desc": "英國青少年英語營，1–2 週可讀",
+        "heroNote": "£398–£3,870",
+        "anchor": "summer-uk-en"
+      },
+      {
+        "id": "uk-ac",
+        "label": "學術營",
+        "desc": "牛津名校學術營，多為 2 週",
+        "heroNote": "£2,995 起",
+        "anchor": "summer-uk-ac"
+      },
+      {
+        "id": "ie",
+        "label": "愛爾蘭",
+        "desc": "都柏林、基爾代爾青少年營",
+        "heroNote": "€1,253／週起",
+        "anchor": "summer-ie"
+      },
+      {
+        "id": "mt",
+        "label": "馬耳他",
+        "desc": "地中海英語營，價錢較英國低",
+        "heroNote": "€950／週起",
+        "anchor": "summer-mt"
+      },
+      {
+        "id": "eu-dir",
+        "label": "歐洲方向",
+        "desc": "其他歐洲國家方向介紹",
+        "heroNote": "英國、愛爾蘭專頁",
+        "anchor": "summer-continent-europe"
+      },
+      {
+        "id": "us",
+        "label": "美國營",
+        "desc": "耶魯等名校學術營",
+        "heroNote": "US$7,500／2週",
+        "anchor": "summer-us"
+      },
+      {
+        "id": "ca",
+        "label": "加拿大",
+        "desc": "溫哥華、蒙特利爾英語營",
+        "heroNote": "CA$1,700／2週起",
+        "anchor": "summer-ca"
+      },
+      {
+        "id": "na-dir",
+        "label": "北美方向",
+        "desc": "美加專頁與中美洲方向",
+        "heroNote": "美加專頁",
+        "anchor": "summer-continent-north-america"
+      },
+      {
+        "id": "au",
+        "label": "澳洲營",
+        "desc": "悉尼、墨爾本假期課程",
+        "heroNote": "A$820／週起",
+        "anchor": "summer-au"
+      },
+      {
+        "id": "nz",
+        "label": "紐西蘭",
+        "desc": "奧克蘭英語＋活動",
+        "heroNote": "NZ$720／週",
+        "anchor": "summer-nz"
+      },
+      {
+        "id": "oc-dir",
+        "label": "澳紐方向",
+        "desc": "澳洲、新西蘭專頁",
+        "heroNote": "澳紐專頁",
+        "anchor": "summer-continent-oceania"
+      },
+      {
+        "id": "ph",
+        "label": "菲律賓",
+        "desc": "宿霧英語營，預算最省",
+        "heroNote": "US$1,600／2週",
+        "anchor": "summer-ph"
+      },
+      {
+        "id": "th",
+        "label": "泰國營",
+        "desc": "清邁、曼谷英語營",
+        "heroNote": "THB 13,000／週起",
+        "anchor": "summer-th"
+      },
+      {
+        "id": "asia-dir",
+        "label": "亞洲方向",
+        "desc": "日韓台冬校、東南亞專頁",
+        "heroNote": "日韓台冬校",
+        "anchor": "summer-continent-asia"
+      },
+      {
+        "id": "af",
+        "label": "非洲",
+        "desc": "保育、社區服務與田野學習",
+        "heroNote": "保育與社區服務",
+        "anchor": "summer-continent-africa"
+      },
+      {
+        "id": "pick",
+        "label": "怎麼選",
+        "desc": "四種項目類型",
+        "heroNote": "英文、學術、職涯、低齡",
+        "anchor": "summer-pick"
+      },
+      {
+        "id": "qa",
+        "label": "服務問答",
+        "desc": "時間軸、代辦內容與常見問題",
+        "heroNote": "免代辦費",
+        "anchor": "summer-faq"
+      }
     ],
-    "desc": "<p>Ireland：青少年寒暑校、短期英語，另有 25 週成人英語課程（可兼讀工作）。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/ireland/programmes/\">項目表 →</a>｜<a href=\"/zh/summer-school-alliance/ireland/language-study/\">語言遊學 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/ireland/"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "南歐",
-    "badge": "語校",
-    "title": "葡萄牙",
-    "chips": [
-     "10 筆",
-     "葡語班",
-     "短期"
+    "cards": [
+      {
+        "tab": "grp",
+        "group": "grp",
+        "id": "g0",
+        "wide": true,
+        "region": "整團",
+        "title": "五步成團",
+        "chips": [],
+        "desc": "<ol class=\"ssa-steps\"><li><b>01 定人數年齡</b>確認學生人數、年齡層、英文程度、帶隊老師人數。</li><li><b>02 選國家日期</b>英國、愛爾蘭、馬耳他、澳紐、菲律賓按預算和假期挑。</li><li><b>03 比團體報價</b>同一營隊團體價與個人價不同，帶隊老師免費名額另計。</li><li><b>04 報名與簽證</b>名單、護照、監護同意書、健康表，按國家辦簽證或入境許可。</li><li><b>05 行前說明</b>家長說明會、行李清單、緊急聯絡、保險與零用錢。</li></ol><p class=\"ssa-links\">補習班、學校整團：先把人數、年齡、預算、偏好國家發來，免費整理方案比較。</p>"
+      },
+      {
+        "tab": "grp",
+        "group": "grp",
+        "id": "g1",
+        "mini": true,
+        "region": "英國",
+        "title": "PGL",
+        "zh": "PGL 英語營（團體）",
+        "en": "PGL Travel – English Language Programme",
+        "loc": "英國多個營地｜UK centres",
+        "prog": "7 晚英語課＋戶外活動＋短途遊；可整團包場",
+        "fee": "以團體報價為準",
+        "len": "7 晚一期，全年可訂",
+        "req": "8–16 歲；整團 15 人起可定制",
+        "tag": "可整團",
+        "href": "https://www.pgl.co.uk/en-gb/international-agents/courses/tailor-made-english-experience"
+      },
+      {
+        "tab": "grp",
+        "group": "grp",
+        "id": "g2",
+        "mini": true,
+        "region": "英國",
+        "title": "牛津國際",
+        "zh": "牛津國際語言學院青少年營",
+        "en": "Oxford International Junior Programmes",
+        "loc": "格林威治、牛津、布萊頓｜Greenwich, Oxford, Brighton",
+        "prog": "住宿營、寄宿家庭營；團體可另排活動",
+        "fee": "帶隊老師 1:15 免費",
+        "len": "1–2 週起",
+        "req": "8–17 歲",
+        "tag": "師1:15免",
+        "href": "https://www.oxfordinternationalenglish.com/product-category/junior-programmes/"
+      },
+      {
+        "tab": "grp",
+        "group": "grp",
+        "id": "g3",
+        "mini": true,
+        "region": "英美",
+        "title": "學習假期",
+        "zh": "Study Holidays（Stafford House）",
+        "en": "Study Holidays – Adventures in English",
+        "loc": "英國、美國多校區｜UK & USA",
+        "prog": "英語課＋活動，美國點設在大學校園",
+        "fee": "帶隊老師 1:12–1:15 免費（2025）",
+        "len": "1 週起",
+        "req": "10–17 歲",
+        "tag": "師1:12起",
+        "href": "https://www.studyholidays.com/feesanddates.htm"
+      },
+      {
+        "tab": "grp",
+        "group": "grp",
+        "id": "g4",
+        "mini": true,
+        "region": "倫敦",
+        "title": "倫敦英語",
+        "zh": "倫敦英語學校青年營",
+        "en": "London School of English – Young Adults Summer",
+        "loc": "倫敦｜London",
+        "prog": "團體 10–25 人：1 位帶隊老師免費全膳住宿＋接機",
+        "fee": "帶隊老師免費住宿",
+        "len": "2 週起",
+        "req": "16–19 歲",
+        "tag": "10人成團",
+        "href": "https://londonschool.com/media/filer_public/c0/df/c0df4452-7219-4b0b-a8b1-8b1a5e109cb6/groups_booking_terms_and_conditions_27_sept_2024.pdf"
+      },
+      {
+        "tab": "grp",
+        "group": "grp",
+        "id": "g5",
+        "mini": true,
+        "region": "澳洲",
+        "title": "格林威治",
+        "zh": "格林威治學院遊學團",
+        "en": "Greenwich College – Study Groups",
+        "loc": "悉尼、墨爾本等｜Sydney, Melbourne",
+        "prog": "封閉團、可定制內容，全年開班",
+        "fee": "以團體報價為準",
+        "len": "1–4 週",
+        "req": "7 歲起",
+        "tag": "全年成團",
+        "href": "https://www.greenwichcollege.edu.au/elicos/junior-holiday-study-groups"
+      },
+      {
+        "tab": "grp",
+        "group": "grp",
+        "id": "g6",
+        "mini": true,
+        "region": "紐西蘭",
+        "title": "NZLC",
+        "zh": "NZLC 學生團",
+        "en": "NZLC – Student Group Programme",
+        "loc": "奧克蘭｜Auckland",
+        "prog": "英語課＋寄宿家庭＋觀光，可定制課程",
+        "fee": "以團體報價為準",
+        "len": "按團安排",
+        "req": "13–17 歲",
+        "tag": "可定制",
+        "href": "https://nzlc.ac.nz/english-activities-programme/"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-en",
+        "id": "u1",
+        "mini": true,
+        "region": "倫敦",
+        "title": "巴克斯摩",
+        "zh": "巴克斯摩 IELTS 營（倫敦國王學院）",
+        "en": "Bucksmore IELTS Preparation @ King’s College London",
+        "loc": "倫敦｜London",
+        "prog": "每週 25 小時雅思技巧與模考，住國王學院宿舍",
+        "fee": "£2,595／週（全包）",
+        "len": "1 週起",
+        "req": "15–17 歲；英語 B1",
+        "tag": "1週起",
+        "href": "https://www.bucksmore.com/summer-courses/english-courses/ielts-preparation-course/"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-en",
+        "id": "u2",
+        "mini": true,
+        "region": "劍橋",
+        "title": "貝爾",
+        "zh": "貝爾 Summer Explorer（萊斯中學）",
+        "en": "Bell Summer Explorer – The Leys, Cambridge",
+        "loc": "劍橋｜Cambridge",
+        "prog": "英語課＋專題＋活動，寄宿名校校園",
+        "fee": "£3,550／2週",
+        "len": "2 週一期",
+        "req": "14–17 歲",
+        "tag": "2週制",
+        "href": "https://bellenglish.com/wp-content/uploads/2025/10/Bell-Dates-Fees-2026-68ed1d3091f35.pdf"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-en",
+        "id": "u3",
+        "mini": true,
+        "region": "倫敦",
+        "title": "貝爾",
+        "zh": "貝爾 London Explorer",
+        "en": "Bell London Explorer",
+        "loc": "倫敦｜London",
+        "prog": "英語課＋城市探索，適合年紀較大的學生",
+        "fee": "£2,300／2週",
+        "len": "2 週一期",
+        "req": "16–17 歲",
+        "tag": "2週制",
+        "href": "https://bellenglish.com/wp-content/uploads/2025/10/Bell-Dates-Fees-2026-68ed1d3091f35.pdf"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-en",
+        "id": "u4",
+        "mini": true,
+        "region": "牛津",
+        "title": "聖克萊爾",
+        "zh": "聖克萊爾 Active English（青少年）",
+        "en": "St Clare’s Oxford – Active English",
+        "loc": "牛津｜Oxford",
+        "prog": "每週 18 堂英語＋表演或足球選修",
+        "fee": "£3,870／2週（住宿）",
+        "len": "2–3 週（2027）",
+        "req": "9–15 歲；英語 A2 起",
+        "tag": "2週制",
+        "href": "https://www.stclares.ac.uk/summer-fees-and-dates-juniors"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-en",
+        "id": "u5",
+        "mini": true,
+        "region": "溫徹斯特",
+        "title": "路易斯",
+        "zh": "路易斯語言學校青少年營",
+        "en": "Lewis School of English – Winchester Junior",
+        "loc": "溫徹斯特｜Winchester",
+        "prog": "每週 15 小時英語，每週一整天＋半天旅行",
+        "fee": "£870／週（住宿）",
+        "len": "1 週起",
+        "req": "11–17 歲",
+        "tag": "1週起",
+        "href": "https://lewis-school.co.uk/junior-english-summer-centre/winchester/"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-en",
+        "id": "u6",
+        "mini": true,
+        "region": "布里斯托",
+        "title": "IH布里",
+        "zh": "IH 布里斯托青少年營（走讀）",
+        "en": "International House Bristol – Young Learner Camp",
+        "loc": "布里斯托｜Bristol",
+        "prog": "上午英語課、下午活動；不含住宿",
+        "fee": "£398／週（不含住宿）",
+        "len": "1 週起",
+        "req": "青少年",
+        "tag": "走讀",
+        "href": "https://ihbristol.com/young-learners/summer-programme"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-en",
+        "id": "u7",
+        "mini": true,
+        "region": "英國",
+        "title": "PGL",
+        "zh": "PGL Kids Camp 戶外營",
+        "en": "PGL Kids Camp",
+        "loc": "英國營地｜UK centres",
+        "prog": "與英國本地孩子一起戶外活動，不是固定英語課",
+        "fee": "£679–£789／7晚（2027）",
+        "len": "3–7 晚",
+        "req": "8–16 歲",
+        "tag": "1週內",
+        "href": "https://www.pgl.co.uk/"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-ac",
+        "id": "u8",
+        "mini": true,
+        "region": "牛津",
+        "title": "沉浸教育",
+        "zh": "沉浸教育牛津學術營",
+        "en": "Immerse Education – Oxford Academic Insights",
+        "loc": "牛津｜Oxford",
+        "prog": "住牛津書院，每班平均 7 人，按學科上課",
+        "fee": "£7,495／2週（住宿）",
+        "len": "2 週一期",
+        "req": "13–18 歲",
+        "tag": "2週制",
+        "href": "https://www.immerse.education/study-abroad/oxford-university-summer-school-cost"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-ac",
+        "id": "u9",
+        "mini": true,
+        "region": "牛津",
+        "title": "牛津皇家",
+        "zh": "牛津皇家暑校（12–15 歲）",
+        "en": "Oxford Royale – Explore (12–15)",
+        "loc": "牛津｜Oxford",
+        "prog": "人工智能、商科、英語等主題，住書院",
+        "fee": "£6,995／2週（住宿）",
+        "len": "2 週一期",
+        "req": "12–15 歲",
+        "tag": "2週制",
+        "href": "https://oxford-royale.com/oxford-summer-school/explore-artificial-intelligence-12-15"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-ac",
+        "id": "u10",
+        "mini": true,
+        "region": "牛津",
+        "title": "牛津經院",
+        "zh": "牛津經院暑校",
+        "en": "Oxford Scholastica Academy",
+        "loc": "牛津｜Oxford",
+        "prog": "學術課程＋推薦信、結業證書",
+        "fee": "£7,495／2週",
+        "len": "2 或 4 週",
+        "req": "高中生",
+        "tag": "2週制",
+        "href": "https://www.oxfordscholastica.com/dates-price"
+      },
+      {
+        "tab": "uk",
+        "group": "uk-ac",
+        "id": "u11",
+        "mini": true,
+        "region": "牛津",
+        "title": "牛津暑課",
+        "zh": "牛津暑期課程（9–12 歲）",
+        "en": "Oxford Summer Courses – Juniors",
+        "loc": "牛津｜Oxford",
+        "prog": "小班、全膳，按主題探索學科",
+        "fee": "£2,995／1週（第三方）",
+        "len": "1 週一期",
+        "req": "9–12 歲",
+        "tag": "1週制",
+        "href": "https://oxfordsummercourses.com/9-12-years"
+      },
+      {
+        "tab": "eu",
+        "group": "ie",
+        "id": "e1",
+        "mini": true,
+        "region": "都柏林",
+        "title": "翡翠",
+        "zh": "翡翠文化學院青少年營",
+        "en": "Emerald Cultural Institute – Junior Summer",
+        "loc": "都柏林｜Dublin",
+        "prog": "英語＋多元活動，寄宿家庭",
+        "fee": "€2,200／2週",
+        "len": "2 週起",
+        "req": "青少年",
+        "tag": "2週起",
+        "href": "https://www.eci.ie/wp-content/uploads/2023/09/2026-Junior-Price-List.pdf"
+      },
+      {
+        "tab": "eu",
+        "group": "ie",
+        "id": "e2",
+        "mini": true,
+        "region": "都柏林",
+        "title": "ATC",
+        "zh": "ATC 都柏林大學學院青少年營",
+        "en": "ATC Language Schools – Summer Centre UCD",
+        "loc": "都柏林｜Dublin",
+        "prog": "住都柏林大學校園單人房，每週 15 堂課",
+        "fee": "€1,287／週起（第三方）",
+        "len": "1 週起",
+        "req": "青少年",
+        "tag": "1週起",
+        "href": "https://www.languagecourse.net/zh/school-atc-language-schools-summer-centre---ucd-dublin"
+      },
+      {
+        "tab": "eu",
+        "group": "ie",
+        "id": "e3",
+        "mini": true,
+        "region": "基爾代爾",
+        "title": "ICE",
+        "zh": "愛爾蘭英語學院青少年營",
+        "en": "Irish College of English – Junior Summer Centre",
+        "loc": "基爾代爾｜Kildare",
+        "prog": "與愛爾蘭同齡人一起上課活動，住寄宿學校",
+        "fee": "€1,253／週起（第三方）",
+        "len": "1 週起",
+        "req": "11–17 歲",
+        "tag": "1週起",
+        "href": "https://www.languagecourse.net/zh/school-ice-irish-college-of-english-junior-summer-centre-kildare"
+      },
+      {
+        "tab": "eu",
+        "group": "ie",
+        "id": "e4",
+        "mini": true,
+        "region": "都柏林",
+        "title": "ATC",
+        "zh": "ATC 三一學院青少年營",
+        "en": "ATC Language Schools – Trinity Hall",
+        "loc": "都柏林｜Dublin",
+        "prog": "三一學院宿舍，含半日及全日遊",
+        "fee": "€2,910／2週起（第三方）",
+        "len": "2 週起",
+        "req": "15–17 歲",
+        "tag": "2週起",
+        "href": "https://smapse.com/atc-trinity-hall-trinity-college-dublin-atc-language-schools-trinity-college/"
+      },
+      {
+        "tab": "eu",
+        "group": "mt",
+        "id": "e5",
+        "mini": true,
+        "region": "馬耳他",
+        "title": "馬耳他語",
+        "zh": "Maltalingua 青少年營",
+        "en": "Maltalingua Junior Programme",
+        "loc": "聖朱利安斯｜St Julian’s",
+        "prog": "每週 20 堂課，三餐、活動、接機、保險全包",
+        "fee": "€2,507／2週（住宿）",
+        "len": "1 週起",
+        "req": "青少年",
+        "tag": "1週起",
+        "href": "https://www.maltalingua.com/junior/prices/"
+      },
+      {
+        "tab": "eu",
+        "group": "mt",
+        "id": "e6",
+        "mini": true,
+        "region": "馬耳他",
+        "title": "ESE",
+        "zh": "ESE 青少年營（10–13 歲）",
+        "en": "European School of English – Junior Camp",
+        "loc": "馬耳他｜Malta",
+        "prog": "全包式英語營，適合第一次出國",
+        "fee": "€950／週起",
+        "len": "1 週起",
+        "req": "10–13 歲",
+        "tag": "1週起",
+        "href": "https://ese-edu.com/english-courses/junior-camp-10-13-years/"
+      },
+      {
+        "tab": "eu",
+        "group": "mt",
+        "id": "e7",
+        "mini": true,
+        "region": "馬耳他",
+        "title": "伯利茲",
+        "zh": "伯利茲 ELA 馬耳他營",
+        "en": "Berlitz ELA Malta Summer Camp",
+        "loc": "馬耳他｜Malta",
+        "prog": "每週 20 堂課，寄宿家庭或宿舍",
+        "fee": "€1,570／2週（寄宿家庭，第三方）",
+        "len": "1–2 週",
+        "req": "青少年",
+        "tag": "1週起",
+        "href": "https://world-camps.org/?p=58014"
+      },
+      {
+        "tab": "na",
+        "group": "us",
+        "id": "n1",
+        "mini": true,
+        "region": "紐黑文",
+        "title": "耶魯",
+        "zh": "耶魯青年全球學者",
+        "en": "Yale Young Global Scholars (YYGS)",
+        "loc": "紐黑文｜New Haven, Connecticut",
+        "prog": "兩週學術營，需申請審核，有助學金",
+        "fee": "US$7,500／2週",
+        "len": "2 週一期",
+        "req": "16–18 歲；需錄取",
+        "tag": "需申請",
+        "href": "https://globalscholars.yale.edu/tuition"
+      },
+      {
+        "tab": "na",
+        "group": "us",
+        "id": "n2",
+        "mini": true,
+        "region": "紐黑文",
+        "title": "牛津皇家",
+        "zh": "牛津皇家耶魯校園營",
+        "en": "Oxford Royale – Yale Summer School",
+        "loc": "紐黑文｜New Haven",
+        "prog": "住耶魯校園，按年齡分學科",
+        "fee": "£6,995／2週（第三方）",
+        "len": "2 或 4 週",
+        "req": "13–18 歲",
+        "tag": "2週制",
+        "href": "https://www.immerse.education/knowledge-base/oxford-royale-complete-guide-2026"
+      },
+      {
+        "tab": "na",
+        "group": "ca",
+        "id": "n3",
+        "mini": true,
+        "region": "溫哥華",
+        "title": "坦伍德",
+        "zh": "坦伍德卑詩大學英語營",
+        "en": "Tamwood English & Culture Camp @ UBC",
+        "loc": "溫哥華｜Vancouver",
+        "prog": "每週 20 堂英語、每週兩天全日遊，住宿含三餐",
+        "fee": "CA$5,415／2週",
+        "len": "1–6 週",
+        "req": "11–17 歲",
+        "tag": "1週起",
+        "href": "https://tamwood.com/?p=3466"
+      },
+      {
+        "tab": "na",
+        "group": "ca",
+        "id": "n4",
+        "mini": true,
+        "region": "蒙特利爾",
+        "title": "ILSC",
+        "zh": "ILSC 青少年營（寄宿家庭）",
+        "en": "ILSC Junior Camp – Homestay",
+        "loc": "蒙特利爾｜Montréal",
+        "prog": "每週 16.5 堂課＋活動，寄宿家庭",
+        "fee": "CA$1,700／2週（2027）",
+        "len": "1–6 週",
+        "req": "13–17 歲",
+        "tag": "1週起",
+        "href": "https://www.ilsc.com/language-schools/price-list/montreal"
+      },
+      {
+        "tab": "na",
+        "group": "ca",
+        "id": "n5",
+        "mini": true,
+        "region": "溫哥華",
+        "title": "ILSC",
+        "zh": "ILSC 卑詩大學青少年營",
+        "en": "ILSC Junior Camp @ UBC",
+        "loc": "溫哥華｜Vancouver",
+        "prog": "住大學宿舍、全膳，含接機與保險",
+        "fee": "CA$5,030／2週（2025）",
+        "len": "1–6 週",
+        "req": "9–17 歲",
+        "tag": "1週起",
+        "href": "https://www.ilsc.com/hubfs/pricing/market-price-flyers/canada/ilsc-junior-camps-summer-promo.pdf"
+      },
+      {
+        "tab": "oc",
+        "group": "au",
+        "id": "o1",
+        "mini": true,
+        "region": "悉尼",
+        "title": "UEC",
+        "zh": "環球英語學院青少年假期課程",
+        "en": "Universal English College – Junior Holiday",
+        "loc": "悉尼｜Sydney",
+        "prog": "每週 25 堂課＋活動",
+        "fee": "A$1,200／週（第三方）",
+        "len": "1 週起",
+        "req": "12–17 歲",
+        "tag": "1週起",
+        "href": "https://www.languagecourse.net/schools--australia/junior"
+      },
+      {
+        "tab": "oc",
+        "group": "au",
+        "id": "o2",
+        "mini": true,
+        "region": "墨爾本",
+        "title": "布朗斯",
+        "zh": "布朗斯青少年假期課程",
+        "en": "BROWNS Junior Holiday Program",
+        "loc": "墨爾本｜Melbourne",
+        "prog": "每週 15 小時英語＋活動；寄宿家庭另計",
+        "fee": "A$820／週＋住宿 A$475／週",
+        "len": "1 週起",
+        "req": "7–17 歲",
+        "tag": "1週起",
+        "href": "https://brownsenglish.edu.au/files/pdf/course-guides/jhp-mel-mar-2026.pdf"
+      },
+      {
+        "tab": "oc",
+        "group": "nz",
+        "id": "o3",
+        "mini": true,
+        "region": "奧克蘭",
+        "title": "NZLC",
+        "zh": "NZLC 青少年英語＋活動",
+        "en": "NZLC Young Learner English + Activities",
+        "loc": "奧克蘭｜Auckland",
+        "prog": "上午英語、下午活動，寒暑假開班",
+        "fee": "NZ$720／週（第三方）",
+        "len": "1 週起",
+        "req": "13–17 歲",
+        "tag": "1週起",
+        "href": "https://nzlc.ac.nz/english-activities-programme/"
+      },
+      {
+        "tab": "asia",
+        "group": "ph",
+        "id": "a1",
+        "mini": true,
+        "region": "宿霧",
+        "title": "溫寧",
+        "zh": "Winning 宿霧夏令營",
+        "en": "Winning English School – Cebu Summer Camp",
+        "loc": "宿霧｜Cebu",
+        "prog": "英語課＋住宿三餐＋外出活動，費用最省",
+        "fee": "US$1,600／2週",
+        "len": "2–8 週",
+        "req": "6–17 歲",
+        "tag": "2週起",
+        "href": "https://winningenglishschool.com/?p=23403"
+      },
+      {
+        "tab": "asia",
+        "group": "ph",
+        "id": "a2",
+        "mini": true,
+        "region": "宿霧",
+        "title": "SRD",
+        "zh": "宿霧青少年英語營",
+        "en": "Cebu Junior English Camp (SRD)",
+        "loc": "宿霧｜Cebu",
+        "prog": "兩週英語＋文化活動",
+        "fee": "US$900–1,250／2週（第三方）",
+        "len": "2 週",
+        "req": "9–17 歲",
+        "tag": "2週制",
+        "href": "https://www.goabroad.com/providers/srd-coltd/programs/cebu-junior-english-camp-2026-2-week-summer-program-199320"
+      },
+      {
+        "tab": "asia",
+        "group": "th",
+        "id": "a3",
+        "mini": true,
+        "region": "清邁",
+        "title": "泰德霍",
+        "zh": "泰德霍住宿夏令營",
+        "en": "Traidhos Summer Activity Camp",
+        "loc": "清邁｜Chiang Mai",
+        "prog": "7 天住宿營，全英語帶領的戶外主題活動",
+        "fee": "THB 27,500／7天",
+        "len": "7 天",
+        "req": "9–14 歲",
+        "tag": "1週制",
+        "href": "https://www.threegeneration.org/post/traidhos-summer-activity-camp-5-traidhos-aqua-odyssey-19-25-july-2026-age-9-14"
+      },
+      {
+        "tab": "asia",
+        "group": "th",
+        "id": "a4",
+        "mini": true,
+        "region": "清邁",
+        "title": "泰德霍",
+        "zh": "泰德霍英語日營",
+        "en": "Traidhos Summer English Day Camp",
+        "loc": "清邁｜Chiang Mai",
+        "prog": "走讀 5 天，英語＋戶外探險",
+        "fee": "THB 18,000／5天",
+        "len": "5 天",
+        "req": "8–14 歲",
+        "tag": "1週內",
+        "href": "https://www.threegeneration.org/post/summer-english-day-camp-5-english-and-adventure-3-7-august-2026-age-8-14"
+      },
+      {
+        "tab": "asia",
+        "group": "th",
+        "id": "a5",
+        "mini": true,
+        "region": "曼谷",
+        "title": "曼谷預校",
+        "zh": "曼谷預備國際學校英語營",
+        "en": "Bangkok Prep – EAL Holiday Camp",
+        "loc": "曼谷｜Bangkok",
+        "prog": "國際學校假期英語營，走讀",
+        "fee": "THB 13,000／週",
+        "len": "1 週起",
+        "req": "4–14 歲",
+        "tag": "1週起",
+        "href": "https://www.bangkokprep.ac.th/holiday-camps/"
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "西歐",
+        "badge": "寒暑校",
+        "title": "英國",
+        "chips": [
+          "29 項",
+          "名校營",
+          "寄宿"
+        ],
+        "desc": "<p>UK：牛津、劍橋、倫敦名校 pre-university 與青少年英語營；學術型、寄宿型選擇最多。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/uk/programmes/\">29 個項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/uk/"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "西歐",
+        "badge": "寒暑校",
+        "title": "愛爾蘭",
+        "chips": [
+          "5 項",
+          "英語營",
+          "可語校"
+        ],
+        "desc": "<p>Ireland：青少年寒暑校、短期英語，另有 25 週成人英語課程（可兼讀工作）。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/ireland/programmes/\">項目表 →</a>｜<a href=\"/zh/summer-school-alliance/ireland/language-study/\">語言遊學 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/ireland/"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "南歐",
+        "badge": "語校",
+        "title": "葡萄牙",
+        "chips": [
+          "10 筆",
+          "葡語班",
+          "短期"
+        ],
+        "desc": "<p>Portugal：葡語語言班、暑期課程與文化體驗，按城市比較語校。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/language-school-alliance/portugal/"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "西歐",
+        "badge": "通用資訊",
+        "title": "法國",
+        "chips": [],
+        "desc": "<p>France：法語、藝術、時尚設計、文化與城市學習。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=france"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "中歐",
+        "badge": "通用資訊",
+        "title": "德國",
+        "chips": [],
+        "desc": "<p>Germany：STEM、工程、科研體驗、德語與大學預備。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=germany"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "中歐",
+        "badge": "通用資訊",
+        "title": "瑞士",
+        "chips": [],
+        "desc": "<p>Switzerland：多語環境、國際學校、酒店管理與高端寄宿。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=switzerland"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "西歐",
+        "badge": "通用資訊",
+        "title": "荷蘭",
+        "chips": [],
+        "desc": "<p>Netherlands：可持續發展、社會科學、商業創新與大學體驗。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=netherlands"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "南歐",
+        "badge": "通用資訊",
+        "title": "西班牙",
+        "chips": [],
+        "desc": "<p>Spain：西語、體育、藝術文化與地中海短期學習。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=spain"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "南歐",
+        "badge": "通用資訊",
+        "title": "意大利",
+        "chips": [],
+        "desc": "<p>Italy：藝術史、設計、建築、文化遺產與語言。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=italy"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "中歐",
+        "badge": "通用資訊",
+        "title": "奧地利",
+        "chips": [],
+        "desc": "<p>Austria：音樂、表演藝術、德語與大學學術體驗。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=austria"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "南歐",
+        "badge": "通用資訊",
+        "title": "馬耳他",
+        "chips": [],
+        "desc": "<p>Malta：英語課程、地中海住宿、戶外活動與低齡遊學。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=malta"
+        },
+        "country": true
+      },
+      {
+        "tab": "eu",
+        "group": "eu-dir",
+        "region": "中歐",
+        "badge": "通用資訊",
+        "title": "捷克",
+        "chips": [],
+        "desc": "<p>Czechia：歐洲歷史、藝術文化、語言與城市學習。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=czechia"
+        },
+        "country": true
+      },
+      {
+        "tab": "asia",
+        "group": "asia-dir",
+        "region": "東亞",
+        "badge": "冬校",
+        "title": "韓國",
+        "chips": [
+          "21 項",
+          "冬校",
+          "韓語"
+        ],
+        "desc": "<p>South Korea：首爾大、延世、高麗、成均館等冬季項目；比較日期、截止、學分與費用。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/south-korea/"
+        },
+        "country": true
+      },
+      {
+        "tab": "asia",
+        "group": "asia-dir",
+        "region": "東亞",
+        "badge": "冬校",
+        "title": "日本",
+        "chips": [
+          "20 所",
+          "冬校",
+          "日語"
+        ],
+        "desc": "<p>Japan：英語授課大學冬校、日語入門與生活文化體驗；區分已公布與待確認。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/japan/"
+        },
+        "country": true
+      },
+      {
+        "tab": "asia",
+        "group": "asia-dir",
+        "region": "東亞",
+        "badge": "冬校",
+        "title": "台灣",
+        "chips": [
+          "2 校",
+          "2027",
+          "華語"
+        ],
+        "desc": "<p>Taiwan：輔仁、東吳大學冬校；2027 日期、課程、費用與資格比較。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/taiwan/"
+        },
+        "country": true
+      },
+      {
+        "tab": "asia",
+        "group": "asia-dir",
+        "region": "東南亞",
+        "badge": "寒暑校",
+        "title": "菲律賓",
+        "chips": [
+          "宿霧",
+          "一對一",
+          "便宜"
+        ],
+        "desc": "<p>Philippines：宿霧等地英語語校、短期遊學；一對一課多、費用相對低。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/philippines/"
+        },
+        "country": true
+      },
+      {
+        "tab": "asia",
+        "group": "asia-dir",
+        "region": "東南亞",
+        "badge": "寒暑校",
+        "title": "新加坡",
+        "chips": [
+          "5 項",
+          "STEM",
+          "日營"
+        ],
+        "desc": "<p>Singapore：日營、STEM、雙語幼兒與親子短住路線。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/singapore/programmes/\">項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/singapore/"
+        },
+        "country": true
+      },
+      {
+        "tab": "asia",
+        "group": "asia-dir",
+        "region": "東南亞",
+        "badge": "寒暑校",
+        "title": "馬來西亞",
+        "chips": [
+          "5 項",
+          "英語",
+          "距離近"
+        ],
+        "desc": "<p>Malaysia：吉隆坡、雙威一帶英語課程；距離近，適合第一次出國試水。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/malaysia/programmes/\">項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/malaysia/"
+        },
+        "country": true
+      },
+      {
+        "tab": "asia",
+        "group": "asia-dir",
+        "region": "東南亞",
+        "badge": "寒暑校",
+        "title": "泰國",
+        "chips": [
+          "42 項",
+          "日營",
+          "親子"
+        ],
+        "desc": "<p>Thailand：國際學校日營、戶外住宿營與低齡親子雙語路線。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/thailand/programmes/\">42 個項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/thailand/"
+        },
+        "country": true
+      },
+      {
+        "tab": "oc",
+        "group": "oc-dir",
+        "region": "大洋洲",
+        "badge": "寒暑校",
+        "title": "澳洲",
+        "chips": [
+          "19 項",
+          "英語營",
+          "私校"
+        ],
+        "desc": "<p>Australia：墨爾本、悉尼青少年英語營、私校觀察與大學學術體驗。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/australia/programmes/\">19 個項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/australia/"
+        },
+        "country": true
+      },
+      {
+        "tab": "oc",
+        "group": "oc-dir",
+        "region": "大洋洲",
+        "badge": "寒暑校",
+        "title": "新西蘭",
+        "chips": [
+          "13 項",
+          "自然",
+          "寄宿家庭"
+        ],
+        "desc": "<p>New Zealand：奧克蘭、基督城假期營與預備課程；節奏溫和，適合第一次出國。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/new-zealand/programmes/\">13 個項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/new-zealand/"
+        },
+        "country": true
+      },
+      {
+        "tab": "na",
+        "group": "na-dir",
+        "region": "北美",
+        "badge": "寒暑校",
+        "title": "美國",
+        "chips": [
+          "44 項",
+          "名校營",
+          "科研"
+        ],
+        "desc": "<p>USA：耶魯、哥大、柏克萊、UCLA 等 pre-college 與學術營；適合科研、專業探索。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/united-states/programmes/\">44 個項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/united-states/"
+        },
+        "country": true
+      },
+      {
+        "tab": "na",
+        "group": "na-dir",
+        "region": "北美",
+        "badge": "寒暑校",
+        "title": "加拿大",
+        "chips": [
+          "7 項",
+          "寄宿家庭",
+          "領袖營"
+        ],
+        "desc": "<p>Canada：溫哥華、多倫多、UBC、多大校園營與寄宿家庭路線；安全友善。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/canada/programmes/\">項目表 →</a></p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/summer-school-alliance/canada/"
+        },
+        "country": true
+      },
+      {
+        "tab": "na",
+        "group": "na-dir",
+        "region": "中美洲",
+        "badge": "通用資訊",
+        "title": "墨西哥",
+        "chips": [],
+        "desc": "<p>Mexico：西語、文化遺產、社區學習與生態旅行。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=mexico"
+        },
+        "country": true
+      },
+      {
+        "tab": "na",
+        "group": "na-dir",
+        "region": "中美洲",
+        "badge": "通用資訊",
+        "title": "哥斯達",
+        "chips": [],
+        "desc": "<p>Costa Rica 哥斯達黎加：西語、雨林與海洋保育、責任旅行。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=costa-rica"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "南部非洲",
+        "badge": "通用資訊",
+        "title": "南非",
+        "chips": [],
+        "desc": "<p>South Africa：大學體驗、實習觀察、社區項目與海洋保育。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=south-africa"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "南部非洲",
+        "badge": "通用資訊",
+        "title": "納米比亞",
+        "chips": [],
+        "desc": "<p>Namibia：沙漠生態、保育研究與戶外考察。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=namibia"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "南部非洲",
+        "badge": "通用資訊",
+        "title": "博茨瓦納",
+        "chips": [],
+        "desc": "<p>Botswana：野生動物觀察與生態田野學習。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=botswana"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "東非",
+        "badge": "通用資訊",
+        "title": "肯尼亞",
+        "chips": [],
+        "desc": "<p>Kenya：社區服務、教育支持與野生動物保育。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=kenya"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "東非",
+        "badge": "通用資訊",
+        "title": "坦桑尼亞",
+        "chips": [],
+        "desc": "<p>Tanzania：野生動物生態、社區發展與戶外研習。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=tanzania"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "東非",
+        "badge": "通用資訊",
+        "title": "盧旺達",
+        "chips": [],
+        "desc": "<p>Rwanda：保育、社區發展與社會創新。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=rwanda"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "東非",
+        "badge": "通用資訊",
+        "title": "馬島",
+        "chips": [],
+        "desc": "<p>Madagascar 馬達加斯加：生物多樣性、海洋與森林生態保育。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=madagascar"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "北非",
+        "badge": "通用資訊",
+        "title": "摩洛哥",
+        "chips": [],
+        "desc": "<p>Morocco：阿拉伯語與法語、文化遺產與責任旅行。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=morocco"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "北非",
+        "badge": "通用資訊",
+        "title": "埃及",
+        "chips": [],
+        "desc": "<p>Egypt：阿拉伯語、考古與文化遺產、酒店業觀察。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=egypt"
+        },
+        "country": true
+      },
+      {
+        "tab": "af",
+        "group": "af",
+        "region": "西非",
+        "badge": "通用資訊",
+        "title": "加納",
+        "chips": [],
+        "desc": "<p>Ghana：文化交流、社區服務與社會企業觀察。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "/consultation-chat/?source=summer-school-alliance&country=ghana"
+        },
+        "country": true
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "region": "項目類型",
+        "badge": "怎麼選",
+        "title": "英文提升",
+        "chips": [
+          "口說",
+          "寄宿",
+          "第一次"
+        ],
+        "desc": "<p>先練開口和寄宿生活，日常英語輸出為主；第一次出國、12 歲上下最常選。</p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "region": "項目類型",
+        "badge": "怎麼選",
+        "title": "學術體驗",
+        "chips": [
+          "名校",
+          "學科",
+          "16歲起"
+        ],
+        "desc": "<p>感受大學課堂和校園，短期接觸學科主題；名校 pre-college 多數 15、16 歲起收。</p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "region": "項目類型",
+        "badge": "怎麼選",
+        "title": "職涯探索",
+        "chips": [
+          "醫法商",
+          "設計",
+          "工程"
+        ],
+        "desc": "<p>已對醫學、法律、設計、媒體、工程、商科有興趣，想提早確認方向。</p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "region": "項目類型",
+        "badge": "怎麼選",
+        "title": "低齡寄宿",
+        "chips": [
+          "全程舍監",
+          "作息",
+          "照看"
+        ],
+        "desc": "<p>年齡較小、家長最在意舍監、作息和照看；先看監護安排，再看課程。</p>"
+      },
+      {
+        "tab": "qa",
+        "group": "qa",
+        "region": "申請時間",
+        "title": "時間軸",
+        "wide": true,
+        "chips": [],
+        "desc": "<p>熱門營隊名額有限，建議提早半年起步；冬校看各校公布日期。</p>",
+        "steps": [
+          {
+            "label": "先看路線",
+            "key": "<em>9–11月</em>",
+            "text": "定目標、預算和大方向。",
+            "tag": "定方向"
+          },
+          {
+            "label": "遞交申請",
+            "key": "<em>12–2月</em>",
+            "text": "準備材料，鎖名額和項目。",
+            "tag": "鎖名額"
+          },
+          {
+            "label": "錄取住宿",
+            "key": "<em>3–4月</em>",
+            "text": "確認錄取、簽證、接送與住宿。",
+            "tag": "辦手續"
+          },
+          {
+            "label": "出發上課",
+            "key": "<em>6–8月</em>",
+            "text": "入營上課，結束後整理成果。",
+            "tag": "出發"
+          }
+        ]
+      },
+      {
+        "tab": "qa",
+        "group": "qa",
+        "region": "OTC 服務",
+        "title": "代辦內容",
+        "wide": true,
+        "chips": [],
+        "desc": "<p>代辦本身不收代辦費；報名前把項目方學費、住宿、接送、保險和家長自付部分講清楚。</p><p class=\"ssa-links\"><a href=\"/zh/insights/summer-school-vaccine-medical-consent-parent-checklist/\">家長健康文件清單 →</a></p>",
+        "steps": [
+          {
+            "label": "選項初篩",
+            "key": "<em>2–4 個</em>可比選項",
+            "text": "按年齡、英文、住宿接受度、預算縮小範圍。",
+            "tag": "初篩"
+          },
+          {
+            "label": "免費代辦",
+            "key": "<em>不收</em>代辦費",
+            "text": "報名、繳費指引、名額跟進，無隱藏收費。",
+            "tag": "透明"
+          },
+          {
+            "label": "家長文件",
+            "key": "文件包<em>一次</em>整理",
+            "text": "護照、健康表、疫苗、同意書、緊急聯絡。",
+            "tag": "健康文件清單"
+          },
+          {
+            "label": "海外督導",
+            "key": "在外期間<em>有人跟</em>",
+            "text": "第一次出國的孩子，在外有額外聯絡協調。",
+            "tag": "督導"
+          }
+        ]
+      },
+      {
+        "tab": "qa",
+        "group": "qa",
+        "region": "常見問題",
+        "badge": "問答",
+        "title": "還能報嗎",
+        "chips": [
+          "名額",
+          "時間"
+        ],
+        "desc": "<p>先看時間窗口、年齡、簽證與健康同意書文件，再給還能報的名單，不亂推。</p>",
+        "secondary": {
+          "label": "先看英國",
+          "href": "/zh/summer-school-alliance/uk/"
+        }
+      },
+      {
+        "tab": "qa",
+        "group": "qa",
+        "region": "常見問題",
+        "badge": "問答",
+        "title": "團或代辦",
+        "chips": [
+          "高中生",
+          "北美澳洲"
+        ],
+        "desc": "<p>關鍵不是「團」還是「代辦」，而是孩子成熟度、英文輸出、住宿接受度和家長要不要在途支援。</p>",
+        "secondary": {
+          "label": "看美國頁",
+          "href": "/zh/summer-school-alliance/united-states/"
+        }
+      },
+      {
+        "tab": "qa",
+        "group": "qa",
+        "region": "常見問題",
+        "badge": "問答",
+        "title": "兄弟同行",
+        "chips": [
+          "7–9年級",
+          "戶外"
+        ],
+        "desc": "<p>第一次出國、要多國學生和戶外：選英文提升或低齡寄宿型，重點看混國籍比例、校內上課和舍監。</p>",
+        "secondary": {
+          "label": "看加拿大",
+          "href": "/zh/summer-school-alliance/canada/"
+        }
+      },
+      {
+        "tab": "qa",
+        "group": "qa",
+        "region": "常見問題",
+        "badge": "問答",
+        "title": "打工度假",
+        "chips": [
+          "大學生",
+          "SWT"
+        ],
+        "desc": "<p>大四或剛畢業想去美國 Summer Work Travel，先核對在讀身分、畢業日和項目開始日。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/us-swt-work-travel-support/"
+        }
+      }
     ],
-    "desc": "<p>Portugal：葡語語言班、暑期課程與文化體驗，按城市比較語校。</p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/language-school-alliance/portugal/"
+    "footer": "<p>OTC 寒暑校代辦不收代辦費；學費、住宿、保險、機票等由家長直接支付給項目方或第三方。</p>",
+    "tabNotes": {
+      "grp": "帶隊老師免費名額",
+      "uk": "£398／週起",
+      "eu": "愛爾蘭、馬耳他",
+      "na": "耶魯、溫哥華營",
+      "oc": "悉尼、墨爾本、奧克蘭",
+      "asia": "宿霧、清邁、日韓冬校",
+      "af": "保育與社區服務",
+      "pick": "英文、學術、職涯、低齡",
+      "qa": "免代辦費"
     }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "西歐",
-    "badge": "通用資訊",
-    "title": "法國",
-    "chips": [],
-    "desc": "<p>France：法語、藝術、時尚設計、文化與城市學習。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=france"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "中歐",
-    "badge": "通用資訊",
-    "title": "德國",
-    "chips": [],
-    "desc": "<p>Germany：STEM、工程、科研體驗、德語與大學預備。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=germany"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "中歐",
-    "badge": "通用資訊",
-    "title": "瑞士",
-    "chips": [],
-    "desc": "<p>Switzerland：多語環境、國際學校、酒店管理與高端寄宿。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=switzerland"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "西歐",
-    "badge": "通用資訊",
-    "title": "荷蘭",
-    "chips": [],
-    "desc": "<p>Netherlands：可持續發展、社會科學、商業創新與大學體驗。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=netherlands"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "南歐",
-    "badge": "通用資訊",
-    "title": "西班牙",
-    "chips": [],
-    "desc": "<p>Spain：西語、體育、藝術文化與地中海短期學習。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=spain"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "南歐",
-    "badge": "通用資訊",
-    "title": "意大利",
-    "chips": [],
-    "desc": "<p>Italy：藝術史、設計、建築、文化遺產與語言。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=italy"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "中歐",
-    "badge": "通用資訊",
-    "title": "奧地利",
-    "chips": [],
-    "desc": "<p>Austria：音樂、表演藝術、德語與大學學術體驗。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=austria"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "南歐",
-    "badge": "通用資訊",
-    "title": "馬耳他",
-    "chips": [],
-    "desc": "<p>Malta：英語課程、地中海住宿、戶外活動與低齡遊學。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=malta"
-    }
-   },
-   {
-    "tab": "eu",
-    "group": "europe",
-    "region": "中歐",
-    "badge": "通用資訊",
-    "title": "捷克",
-    "chips": [],
-    "desc": "<p>Czechia：歐洲歷史、藝術文化、語言與城市學習。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=czechia"
-    }
-   },
-   {
-    "tab": "asia",
-    "group": "asia",
-    "region": "東亞",
-    "badge": "冬校",
-    "title": "韓國",
-    "chips": [
-     "21 項",
-     "冬校",
-     "韓語"
-    ],
-    "desc": "<p>South Korea：首爾大、延世、高麗、成均館等冬季項目；比較日期、截止、學分與費用。</p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/south-korea/"
-    }
-   },
-   {
-    "tab": "asia",
-    "group": "asia",
-    "region": "東亞",
-    "badge": "冬校",
-    "title": "日本",
-    "chips": [
-     "20 所",
-     "冬校",
-     "日語"
-    ],
-    "desc": "<p>Japan：英語授課大學冬校、日語入門與生活文化體驗；區分已公布與待確認。</p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/japan/"
-    }
-   },
-   {
-    "tab": "asia",
-    "group": "asia",
-    "region": "東亞",
-    "badge": "冬校",
-    "title": "台灣",
-    "chips": [
-     "2 校",
-     "2027",
-     "華語"
-    ],
-    "desc": "<p>Taiwan：輔仁、東吳大學冬校；2027 日期、課程、費用與資格比較。</p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/taiwan/"
-    }
-   },
-   {
-    "tab": "asia",
-    "group": "asia",
-    "region": "東南亞",
-    "badge": "寒暑校",
-    "title": "菲律賓",
-    "chips": [
-     "宿霧",
-     "一對一",
-     "便宜"
-    ],
-    "desc": "<p>Philippines：宿霧等地英語語校、短期遊學；一對一課多、費用相對低。</p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/philippines/"
-    }
-   },
-   {
-    "tab": "asia",
-    "group": "asia",
-    "region": "東南亞",
-    "badge": "寒暑校",
-    "title": "新加坡",
-    "chips": [
-     "5 項",
-     "STEM",
-     "日營"
-    ],
-    "desc": "<p>Singapore：日營、STEM、雙語幼兒與親子短住路線。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/singapore/programmes/\">項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/singapore/"
-    }
-   },
-   {
-    "tab": "asia",
-    "group": "asia",
-    "region": "東南亞",
-    "badge": "寒暑校",
-    "title": "馬來西亞",
-    "chips": [
-     "5 項",
-     "英語",
-     "距離近"
-    ],
-    "desc": "<p>Malaysia：吉隆坡、雙威一帶英語課程；距離近，適合第一次出國試水。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/malaysia/programmes/\">項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/malaysia/"
-    }
-   },
-   {
-    "tab": "asia",
-    "group": "asia",
-    "region": "東南亞",
-    "badge": "寒暑校",
-    "title": "泰國",
-    "chips": [
-     "42 項",
-     "日營",
-     "親子"
-    ],
-    "desc": "<p>Thailand：國際學校日營、戶外住宿營與低齡親子雙語路線。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/thailand/programmes/\">42 個項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/thailand/"
-    }
-   },
-   {
-    "tab": "oc",
-    "group": "oceania",
-    "region": "大洋洲",
-    "badge": "寒暑校",
-    "title": "澳洲",
-    "chips": [
-     "19 項",
-     "英語營",
-     "私校"
-    ],
-    "desc": "<p>Australia：墨爾本、悉尼青少年英語營、私校觀察與大學學術體驗。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/australia/programmes/\">19 個項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/australia/"
-    }
-   },
-   {
-    "tab": "oc",
-    "group": "oceania",
-    "region": "大洋洲",
-    "badge": "寒暑校",
-    "title": "新西蘭",
-    "chips": [
-     "13 項",
-     "自然",
-     "寄宿家庭"
-    ],
-    "desc": "<p>New Zealand：奧克蘭、基督城假期營與預備課程；節奏溫和，適合第一次出國。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/new-zealand/programmes/\">13 個項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/new-zealand/"
-    }
-   },
-   {
-    "tab": "na",
-    "group": "north-america",
-    "region": "北美",
-    "badge": "寒暑校",
-    "title": "美國",
-    "chips": [
-     "44 項",
-     "名校營",
-     "科研"
-    ],
-    "desc": "<p>USA：耶魯、哥大、柏克萊、UCLA 等 pre-college 與學術營；適合科研、專業探索。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/united-states/programmes/\">44 個項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/united-states/"
-    }
-   },
-   {
-    "tab": "na",
-    "group": "north-america",
-    "region": "北美",
-    "badge": "寒暑校",
-    "title": "加拿大",
-    "chips": [
-     "7 項",
-     "寄宿家庭",
-     "領袖營"
-    ],
-    "desc": "<p>Canada：溫哥華、多倫多、UBC、多大校園營與寄宿家庭路線；安全友善。</p><p class=\"ssa-links\"><a href=\"/zh/summer-school-alliance/canada/programmes/\">項目表 →</a></p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/summer-school-alliance/canada/"
-    }
-   },
-   {
-    "tab": "na",
-    "group": "north-america",
-    "region": "中美洲",
-    "badge": "通用資訊",
-    "title": "墨西哥",
-    "chips": [],
-    "desc": "<p>Mexico：西語、文化遺產、社區學習與生態旅行。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=mexico"
-    }
-   },
-   {
-    "tab": "na",
-    "group": "north-america",
-    "region": "中美洲",
-    "badge": "通用資訊",
-    "title": "哥斯達",
-    "chips": [],
-    "desc": "<p>Costa Rica 哥斯達黎加：西語、雨林與海洋保育、責任旅行。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=costa-rica"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "南部非洲",
-    "badge": "通用資訊",
-    "title": "南非",
-    "chips": [],
-    "desc": "<p>South Africa：大學體驗、實習觀察、社區項目與海洋保育。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=south-africa"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "南部非洲",
-    "badge": "通用資訊",
-    "title": "納米比亞",
-    "chips": [],
-    "desc": "<p>Namibia：沙漠生態、保育研究與戶外考察。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=namibia"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "南部非洲",
-    "badge": "通用資訊",
-    "title": "博茨瓦納",
-    "chips": [],
-    "desc": "<p>Botswana：野生動物觀察與生態田野學習。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=botswana"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "東非",
-    "badge": "通用資訊",
-    "title": "肯尼亞",
-    "chips": [],
-    "desc": "<p>Kenya：社區服務、教育支持與野生動物保育。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=kenya"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "東非",
-    "badge": "通用資訊",
-    "title": "坦桑尼亞",
-    "chips": [],
-    "desc": "<p>Tanzania：野生動物生態、社區發展與戶外研習。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=tanzania"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "東非",
-    "badge": "通用資訊",
-    "title": "盧旺達",
-    "chips": [],
-    "desc": "<p>Rwanda：保育、社區發展與社會創新。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=rwanda"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "東非",
-    "badge": "通用資訊",
-    "title": "馬島",
-    "chips": [],
-    "desc": "<p>Madagascar 馬達加斯加：生物多樣性、海洋與森林生態保育。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=madagascar"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "北非",
-    "badge": "通用資訊",
-    "title": "摩洛哥",
-    "chips": [],
-    "desc": "<p>Morocco：阿拉伯語與法語、文化遺產與責任旅行。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=morocco"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "北非",
-    "badge": "通用資訊",
-    "title": "埃及",
-    "chips": [],
-    "desc": "<p>Egypt：阿拉伯語、考古與文化遺產、酒店業觀察。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=egypt"
-    }
-   },
-   {
-    "tab": "af",
-    "group": "africa",
-    "region": "西非",
-    "badge": "通用資訊",
-    "title": "加納",
-    "chips": [],
-    "desc": "<p>Ghana：文化交流、社區服務與社會企業觀察。</p>",
-    "secondary": {
-     "label": "立即諮詢",
-     "href": "/consultation-chat/?source=summer-school-alliance&country=ghana"
-    }
-   },
-   {
-    "tab": "pick",
-    "group": "pick",
-    "region": "項目類型",
-    "badge": "怎麼選",
-    "title": "英文提升",
-    "chips": [
-     "口說",
-     "寄宿",
-     "第一次"
-    ],
-    "desc": "<p>先練開口和寄宿生活，日常英語輸出為主；第一次出國、12 歲上下最常選。</p>"
-   },
-   {
-    "tab": "pick",
-    "group": "pick",
-    "region": "項目類型",
-    "badge": "怎麼選",
-    "title": "學術體驗",
-    "chips": [
-     "名校",
-     "學科",
-     "16歲起"
-    ],
-    "desc": "<p>感受大學課堂和校園，短期接觸學科主題；名校 pre-college 多數 15、16 歲起收。</p>"
-   },
-   {
-    "tab": "pick",
-    "group": "pick",
-    "region": "項目類型",
-    "badge": "怎麼選",
-    "title": "職涯探索",
-    "chips": [
-     "醫法商",
-     "設計",
-     "工程"
-    ],
-    "desc": "<p>已對醫學、法律、設計、媒體、工程、商科有興趣，想提早確認方向。</p>"
-   },
-   {
-    "tab": "pick",
-    "group": "pick",
-    "region": "項目類型",
-    "badge": "怎麼選",
-    "title": "低齡寄宿",
-    "chips": [
-     "全程舍監",
-     "作息",
-     "照看"
-    ],
-    "desc": "<p>年齡較小、家長最在意舍監、作息和照看；先看監護安排，再看課程。</p>"
-   },
-   {
-    "tab": "svc",
-    "group": "service",
-    "region": "申請時間",
-    "title": "時間軸",
-    "wide": true,
-    "chips": [],
-    "desc": "<p>熱門營隊名額有限，建議提早半年起步；冬校看各校公布日期。</p>",
-    "steps": [
-     {
-      "label": "先看路線",
-      "key": "<em>9–11月</em>",
-      "text": "定目標、預算和大方向。",
-      "tag": "定方向"
-     },
-     {
-      "label": "遞交申請",
-      "key": "<em>12–2月</em>",
-      "text": "準備材料，鎖名額和項目。",
-      "tag": "鎖名額"
-     },
-     {
-      "label": "錄取住宿",
-      "key": "<em>3–4月</em>",
-      "text": "確認錄取、簽證、接送與住宿。",
-      "tag": "辦手續"
-     },
-     {
-      "label": "出發上課",
-      "key": "<em>6–8月</em>",
-      "text": "入營上課，結束後整理成果。",
-      "tag": "出發"
-     }
-    ]
-   },
-   {
-    "tab": "svc",
-    "group": "service",
-    "region": "OTC 服務",
-    "title": "代辦內容",
-    "wide": true,
-    "chips": [],
-    "desc": "<p>代辦本身不收代辦費；報名前把項目方學費、住宿、接送、保險和家長自付部分講清楚。</p><p class=\"ssa-links\"><a href=\"/zh/insights/summer-school-vaccine-medical-consent-parent-checklist/\">家長健康文件清單 →</a></p>",
-    "steps": [
-     {
-      "label": "選項初篩",
-      "key": "<em>2–4 個</em>可比選項",
-      "text": "按年齡、英文、住宿接受度、預算縮小範圍。",
-      "tag": "初篩"
-     },
-     {
-      "label": "免費代辦",
-      "key": "<em>不收</em>代辦費",
-      "text": "報名、繳費指引、名額跟進，無隱藏收費。",
-      "tag": "透明"
-     },
-     {
-      "label": "家長文件",
-      "key": "文件包<em>一次</em>整理",
-      "text": "護照、健康表、疫苗、同意書、緊急聯絡。",
-      "tag": "健康文件清單"
-     },
-     {
-      "label": "海外督導",
-      "key": "在外期間<em>有人跟</em>",
-      "text": "第一次出國的孩子，在外有額外聯絡協調。",
-      "tag": "督導"
-     }
-    ]
-   },
-   {
-    "tab": "faq",
-    "group": "faq",
-    "region": "常見問題",
-    "badge": "問答",
-    "title": "還能報嗎",
-    "chips": [
-     "名額",
-     "時間"
-    ],
-    "desc": "<p>先看時間窗口、年齡、簽證與健康同意書文件，再給還能報的名單，不亂推。</p>",
-    "secondary": {
-     "label": "先看英國",
-     "href": "/zh/summer-school-alliance/uk/"
-    }
-   },
-   {
-    "tab": "faq",
-    "group": "faq",
-    "region": "常見問題",
-    "badge": "問答",
-    "title": "團或代辦",
-    "chips": [
-     "高中生",
-     "北美澳洲"
-    ],
-    "desc": "<p>關鍵不是「團」還是「代辦」，而是孩子成熟度、英文輸出、住宿接受度和家長要不要在途支援。</p>",
-    "secondary": {
-     "label": "看美國頁",
-     "href": "/zh/summer-school-alliance/united-states/"
-    }
-   },
-   {
-    "tab": "faq",
-    "group": "faq",
-    "region": "常見問題",
-    "badge": "問答",
-    "title": "兄弟同行",
-    "chips": [
-     "7–9年級",
-     "戶外"
-    ],
-    "desc": "<p>第一次出國、要多國學生和戶外：選英文提升或低齡寄宿型，重點看混國籍比例、校內上課和舍監。</p>",
-    "secondary": {
-     "label": "看加拿大",
-     "href": "/zh/summer-school-alliance/canada/"
-    }
-   },
-   {
-    "tab": "faq",
-    "group": "faq",
-    "region": "常見問題",
-    "badge": "問答",
-    "title": "打工度假",
-    "chips": [
-     "大學生",
-     "SWT"
-    ],
-    "desc": "<p>大四或剛畢業想去美國 Summer Work Travel，先核對在讀身分、畢業日和項目開始日。</p>",
-    "secondary": {
-     "label": "查看專頁",
-     "href": "/zh/us-swt-work-travel-support/"
-    }
-   }
-  ],
-  "footer": "<p>OTC 寒暑校代辦不收代辦費；學費、住宿、保險、機票等由家長直接支付給項目方或第三方。</p>"
- }
+  }
 }

@@ -10,13 +10,14 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const unesc = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const PARENT = { href: '/zh/services/categories/visa/', name: '簽證交流' };
 const D = data.directory;
-const nCountry = D.cards.filter(c => ['eu', 'asia', 'oc', 'na', 'af'].includes(c.tab)).length;
+const nCountry = D.cards.filter(c => c.country).length;
+const nCamp = D.cards.filter(c => c.mini).length;
 
 // 1. hero：整段替換（第一次為舊版學術 hero，之後為本腳本輸出）
 const hs = html.search(/<section class="page-hero[^"]*(summer-alliance-academic-hero|" data-ssa-hero)/);
 if (hs < 0) throw Error('hero not found');
 const he = html.indexOf('</section>', hs) + 10;
-const hero = `<section class="page-hero services-hero" data-ssa-hero><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 遊學交流</div><h1>寒暑校</h1><h2>寒校・暑校・遊學營</h2><p class="hero-sub">${nCountry} 個國家與地區的青少年寒暑校、大學冬校與遊學營；按年齡、英文和住宿接受度幫你挑，代辦不收代辦費。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="${PARENT.href}" title="返回上級：${PARENT.name}">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel" aria-label="寒暑校分區"></aside></div></div></section>`;
+const hero = `<section class="page-hero services-hero" data-ssa-hero><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 遊學交流</div><h1>寒暑校</h1><h2>寒校・暑校・遊學營</h2><p class="hero-sub">${nCamp} 個具體營隊寫明學費、年齡和期程，1 週起可讀，補習班、學校可整團；另有 ${nCountry} 個國家與地區方向。代辦不收代辦費。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="${PARENT.href}" title="返回上級：${PARENT.name}">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel" aria-label="寒暑校分區"></aside></div></div></section>`;
 html = html.slice(0, hs) + hero + html.slice(he);
 
 // 2. 正文：hero 之後到分享條之前，整段換成卡片目錄
@@ -35,7 +36,7 @@ for (const c of D.cards) {
   if (!d) continue;
   c.more = `<p>${esc(unesc(d))}</p><p><small>來源：OTC 專頁整理；日期、費用以項目方最新公布為準。</small></p>`;
 }
-const STYLE = `<style id="ssa-page">html:root body:is(body,#otc-compact-layout) .cd .ssa-links{margin:6px 0 0!important;font-size:12px!important}html:root body:is(body,#otc-compact-layout) .cd .ssa-links a{color:#74333a;font-weight:600;text-decoration:none}</style>`;
+const STYLE = `<style id="ssa-page">html:root body:is(body,#otc-compact-layout) .cd .ssa-steps{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:6px 0 4px!important;padding:0!important;list-style:none}html:root body:is(body,#otc-compact-layout) .cd .ssa-steps li{background:#fbf9f4;border:1px solid #e4dcc8;border-radius:6px;padding:8px 10px!important;font-size:12px!important;line-height:1.6!important;color:#5b6472}html:root body:is(body,#otc-compact-layout) .cd .ssa-steps li b{display:block;color:#1b263d;font-size:12.5px;margin-bottom:2px;border-bottom:1px solid #ae9340;padding-bottom:2px}@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .cd .ssa-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){html:root body:is(body,#otc-compact-layout) .cd .ssa-steps{grid-template-columns:1fr}}html:root body:is(body,#otc-compact-layout) .cd .ssa-links{margin:6px 0 0!important;font-size:12px!important}html:root body:is(body,#otc-compact-layout) .cd .ssa-links a{color:#74333a;font-weight:600;text-decoration:none}</style>`;
 html = html.slice(0, bs) + '\n' + STYLE + renderCardDirectory(D) + '\n' + tail;
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
@@ -44,7 +45,8 @@ html = html.replace(/(class="page-parent-link"[^>]*href=")[^"]*("[^>]*>)[^<]*/, 
 // 3. hero 右側色塊：與分區一一對應
 const counts = {};
 for (const c of D.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;
-const hf = D.groups.map(g => ({ count: `${D.cards.filter(c => c.group === g.id).length} 項`, value: g.label, note: g.heroNote, href: '#' + g.anchor }));
+const TABNOTE = D.tabNotes || {};
+const hf = D.tabs.map(t => { const g = D.groups.find(g => D.cards.some(c => c.tab === t.id && c.group === g.id)); return { count: `${D.cards.filter(c => c.tab === t.id).length} 項`, value: t.label, note: TABNOTE[t.id] || (g && g.heroNote) || '', href: '#' + (g ? g.anchor : '') }; });
 html = heroFacts(html, hf, counts);
 fs.writeFileSync(file, html);
 console.log('ok', data.route, D.cards.length, 'cards');
