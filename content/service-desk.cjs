@@ -8,6 +8,7 @@ const groups=[
       ["留學國家","/zh/countries/","按國家查閱院校、學費及生活費。"],
       ["學科選擇","/zh/subject-planning/","商科、文理工科、醫學、法律、藝術與設計等專業。"],
       ["平價留學","/zh/services/affordable-study-abroad/","低學費課程、政府獎學金、研究資助與帶薪培訓。"],
+      ["平價小國","/zh/services/affordable-small-country-masters/","留學案例：30 萬讀研，對比奧地利、西班牙、捷克公立碩士的學費、資金證明、打工與畢業留下。"],
       ["芬蘭留學","/zh/study-in-finland/","2027 本科與碩士申請、學費獎學金、語言學分及畢業居留條件。"],
       ["西班牙設計","/zh/services/spain-design-study/","室內設計：公立高等設計學院、室內高職、私立院校、專科學分認定與畢業居留。"],
       ["澳洲留學","/zh/services/australia-study/","16 所大學、預科文憑、DSE 入學、學生簽證與 485 畢業工簽。"],
