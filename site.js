@@ -115,7 +115,7 @@ function footer(locale = "en") {
           </div>
         </div>
         <div class="footer-legal">
-          <span>© 2026 ${BRAND_NAME}. All rights reserved.</span>
+          <span>© 2026 ${BRAND_NAME}. All rights reserved.</span><span><a href="/zh/confidentiality/">資料保密</a></span>
           <span>London, United Kingdom · Public Bookshop Editions · Bilingual Digital Learning Resources · Research and Editorial Projects</span>
         </div>
       </footer>

@@ -1,5 +1,16 @@
 [
  {
+  "route": "/zh/confidentiality/",
+  "slug": "confidentiality",
+  "head": "資料保密",
+  "en": "Client Confidentiality",
+  "items": [
+   "只用於委託服務",
+   "不披露不宣傳",
+   "簽署回傳存檔"
+  ]
+ },
+ {
   "route": "/zh/services/a-level-predicted-grade-assessment/",
   "slug": "a-level-predicted-grade-assessment",
   "head": "A Level 科目評估",

@@ -150,3 +150,10 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 卡片多的目錄頁必須有分類邏輯：頁籤按大類（如大洲），卡片區內再按次區域或子類加分區小標題＋分隔線（如北美／西歐／中歐／大洋洲／東亞），每區標題 14px 粗體、後接 12px 灰色說明、右側項數，標題下一條 36px 長 1px 金色細短線（不用通欄粗線，要細緻），篩選後無卡片的分區自動隱藏；hero 右側色塊與分區一一對應。用法：`directory.groups`（`id`、`label` ≤4 字、`desc` 描述）＋每張卡 `group`；`content/card-directory.cjs` 自動輸出 `.cd-sec`。範例：`content/immigration-info.json`（`node scripts/render-immigration-info.cjs`）。
 
 移民資訊頁（/zh/immigration-info/）是各國工作、居留、移民專頁的總入口：每張卡對應一個 OTC 專頁，卡上數字只取自該專頁已核對內容，「詳情」彈窗自動取專頁簡介及 hero-facts。新增移民／工作類專頁時，要同時在 `content/immigration-info.json` 加卡。
+
+## 資料保密承諾與付款提示（2026-12-07 使用者確認）
+
+- 頁面 `/zh/confidentiality/`（資料保密）：原稿 `content/confidentiality.html`＋`.cjs`，渲染 `node scripts/render-confidentiality.cjs`。通用 PDF 在 `/downloads/otc-confidentiality-undertaking.pdf`（中英文對照，含學生、家長、OTC 三方簽名欄）。
+- 收費服務一律要求客戶付款前下載閱讀並**填妥簽名回傳**保密承諾，OTC 會簽後寄回一份；個別客戶另發有姓名的專屬版本時也照此流程。
+- 有 Stripe 付款連結的頁面必須在付款按鈕旁顯示「付款前請先下載閱讀《資料保密承諾》」：渲染或修改這類頁面後執行 `node scripts/apply-pay-note.cjs <頁面路徑>`（可重複執行；generate-site.js 已登記）。
+- 中文共用頁腳 footer-legal 已加「資料保密」連結（site.js 及現有輸出頁）。
