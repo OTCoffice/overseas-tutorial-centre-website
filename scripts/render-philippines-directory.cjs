@@ -4,6 +4,7 @@
 const fs = require('fs'), path = require('path');
 const { renderCardDirectory } = require('../content/card-directory.cjs');
 const { heroFacts } = require('../content/hero-facts.cjs');
+const { apcss, apHead, rulecss } = require('../content/card-page-styles.cjs');
 const ROOT = path.join(__dirname, '..');
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/philippines-language-directory.json'), 'utf8'));
 const file = path.join(ROOT, data.file);
@@ -65,11 +66,12 @@ let head = html.slice(0, ms).replace(/<style>\s*\.cd\{max-width:1120px[\s\S]*?<\
 let tail = html.slice(me).replace(/^\s*<section class="ph-guide"[\s\S]*?<\/script>/, '')
   .replace(/^\s*<script>\(\(\)=>\{const r=document\.querySelector\('\.cd'\)[\s\S]*?<\/script><script src="\/assets\/cd-detail\.js[^"]*" defer><\/script>/, '')
   .replace(/^\s*<section class="ph-guide"[\s\S]*?<\/script>/, '');
-html = head + renderCardDirectory(data.directory) + guide + tail;
+html = head + apHead(renderCardDirectory(data.directory)) + guide + tail;
 
 const GRAY = fs.readFileSync(path.join(ROOT, 'content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
-html = html.replace('</head>', css + '</head>');
+html = html.replace(/<style id="ap-facts">[\s\S]*?<\/style>|<style id="rule-card">[\s\S]*?<\/style>/g, '');
+html = html.replace('</head>', css + apcss + rulecss + '</head>');
 
 // hero：標準服務頁 class（apply-page-hero 才會補三個按鈕），標題與簡介
 const n = data.directory.cards.filter(c => c.group !== 'summer').length;
