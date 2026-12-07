@@ -1386,6 +1386,50 @@
   ]
  },
  {
+  "route": "/zh/services/canada-express-entry/eligibility/",
+  "slug": "canada-ee-eligibility",
+  "head": "加拿大快速移民\n資格門檻",
+  "en": "Express Entry Eligibility",
+  "items": [
+   "FSW・CEC・FSTP",
+   "TEER 0–3 才算",
+   "自僱、遠程算不算"
+  ]
+ },
+ {
+  "route": "/zh/services/canada-express-entry/documents/",
+  "slug": "canada-ee-documents",
+  "head": "加拿大快速移民\n材料準備",
+  "en": "Express Entry Documents",
+  "items": [
+   "推薦信寫法",
+   "雅思 CLB 對照",
+   "ECA・資金・無犯罪"
+  ]
+ },
+ {
+  "route": "/zh/services/canada-express-entry/crs/",
+  "slug": "canada-ee-crs",
+  "head": "加拿大快速移民\nCRS 加分",
+  "en": "Express Entry CRS",
+  "items": [
+   "2026-11 新規",
+   "高薪聘書免 LMIA",
+   "類別抽籤分數"
+  ]
+ },
+ {
+  "route": "/zh/services/canada-express-entry/pnp/",
+  "slug": "canada-ee-pnp",
+  "head": "加拿大省提名\n+600 分",
+  "en": "Provincial Nominee Program",
+  "items": [
+   "各省 EE 類別",
+   "2026 改動",
+   "薩省免聘書"
+  ]
+ },
+ {
   "route": "/zh/services/canada-express-entry/",
   "slug": "canada-express-entry",
   "head": "加拿大快速移民\n工作經驗認定",

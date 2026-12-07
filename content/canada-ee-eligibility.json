@@ -1,0 +1,541 @@
+{
+ "slug": "canada-ee-eligibility",
+ "path": "/zh/services/canada-express-entry/eligibility/",
+ "name": "資格門檻",
+ "sub": "FSW・CEC・FSTP｜TEER・工時・自僱・遠程",
+ "summary": "加拿大快速移民（Express Entry）資格門檻：FSW、CEC、FSTP 三類怎麼選；NOC TEER 0–3；1,560 小時與時間窗；自僱、讀書、Co-op、無證工作、遠程工作算不算。",
+ "summaryZh": "加拿大快速移民（Express Entry）資格門檻：FSW、CEC、FSTP 三類怎麼選；NOC TEER 0–3；1,560 小時與時間窗；自僱、讀書、Co-op、無證工作、遠程工作算不算。",
+ "audience": "準備加拿大快速移民、要確認工作經驗算不算的人士；持加拿大工簽、同時遠程為國內公司工作的人士；在國內工作、想走聯邦技術移民的人士。",
+ "english": "EXPRESS ENTRY ELIGIBILITY",
+ "line": "Programs · NOC TEER · Work hours · Special cases",
+ "related": "/zh/services/canada-express-entry/",
+ "relatedName": "加拿大EE",
+ "titleZh": "加拿大快速移民資格門檻｜FSW、CEC、FSTP、TEER、自僱、遠程工作｜海外督導 OTC",
+ "shareImageZh": "/assets/social/canada-ee-eligibility-share-20261206.png",
+ "socialImageVersion": "v=20261206-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-06",
+ "feeScope": "經驗初評免費。材料核對、翻譯或語言規劃如需委託，開始前書面列明服務內容、費用及時間。正式遞交及代表申請由加拿大持牌移民顧問（RCIC）或律師處理。OTC 不保證取得邀請或永居。",
+ "thirdPartyCosts": "IRCC 處理費、永居權利費、生物信息、語言考試、學歷認證、體檢、無犯罪證明及翻譯公證由本人支付；持牌顧問收費另計。",
+ "outcomes": "邀請按 CRS 分數及抽籤決定，永居由 IRCC 審批；境內遠程替外國雇主工作能否算國外經驗屬個案判斷，OTC 不作保證。",
+ "intro": "Express Entry 三個項目都要技術工作經驗：TEER 0–3、有薪、每週最多算 30 小時。這一頁按類別、職業分類、工時門檻、特殊情形和遠程情形逐項說明哪些經驗能用、哪些不能用，官方規定均附來源。",
+ "items": [
+  [
+   "經驗初評",
+   "判斷 NOC、工時及可用經驗。"
+  ],
+  [
+   "路線判斷",
+   "FSW、CEC 還是 FSTP。"
+  ]
+ ],
+ "materials": "簡歷、各段工作的合同或在職證明、工資單／銀行流水、目前在加身份及工簽記錄。",
+ "tabs": [
+  "三大類別",
+  "職業分類",
+  "經驗門檻",
+  "特殊情形",
+  "遠程情形"
+ ],
+ "groups": [
+  {
+   "tab": "三大類別",
+   "desc": "FSW、CEC、FSTP 怎麼分",
+   "anchor": "sec-programs",
+   "note": "FSW・CEC・FSTP"
+  },
+  {
+   "tab": "職業分類",
+   "desc": "TEER 0–3 才算技術工作",
+   "anchor": "sec-noc",
+   "note": "TEER 0–3 才算"
+  },
+  {
+   "tab": "經驗門檻",
+   "desc": "1,560 小時、時間窗、有薪",
+   "anchor": "sec-hours",
+   "note": "每週最多算 30 小時"
+  },
+  {
+   "tab": "特殊情形",
+   "desc": "自僱、讀書、無證工作",
+   "anchor": "sec-special",
+   "note": "自僱、Co-op 不算 CEC"
+  },
+  {
+   "tab": "遠程情形",
+   "desc": "國內、在加遠程算不算",
+   "anchor": "sec-remote",
+   "note": "在加遠程未有定論"
+  }
+ ],
+ "directory": {
+  "title": "資格門檻",
+  "subtitle": "三大類別、職業分類、工時門檻、特殊情形與遠程情形；按頁籤篩選，或搜尋關鍵詞。",
+  "searchPlaceholder": "搜尋 自僱、Co-op、TEER",
+  "groupTitle": "資格門檻",
+  "tipLabel": "先說清楚",
+  "tip": "資格由 IRCC 按個案審核；在加遠程替國內公司工作能否算國外經驗未有定論，沒有人能保證。"
+ },
+ "cards": [
+  [
+   "三大類別",
+   "聯邦技術",
+   "FSW",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">聯邦項目 <i>Federal program</i></span><span class=\"ap-v ok\">境外可用</span></p><p class=\"ap-en\">Federal Skilled Worker</p><div class=\"ap-tags\"><span>境外經驗</span><span>67 分</span><span>CLB 7</span></div><div class=\"ap-g\"><b>門檻</b><dl><dt>工作經驗</dt><dd class=ap-score>10 年內 1 年技術工</dd><dt>語言</dt><dd class=ap-fee>CLB 7（四項）</dd><dt>學歷</dt><dd>國外學歷須 ECA</dd></dl></div><div class=\"ap-g\"><b>其他</b><dl><dt>選拔分</dt><dd class=ap-fee>100 分中取 67 分</dd><dt>安家資金</dt><dd>一般需要；有聘書可免</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒有加國經驗的人主要走這條。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>適用對象</h4><p>聯邦技術移民（FSW）面向有外國工作經驗的技術人士；經驗須屬 TEER 0–3、10 年內、有薪，並取得 100 分選拔分數中的 67 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>",
+    "id": "topic-0"
+   }
+  ],
+  [
+   "三大類別",
+   "加國經驗",
+   "CEC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">聯邦項目 <i>Federal program</i></span><span class=\"ap-v ok\">免資金</span></p><p class=\"ap-en\">Canadian Experience Class</p><div class=\"ap-tags\"><span>加國工作</span><span>3 年內</span><span>免資金</span></div><div class=\"ap-g\"><b>門檻</b><dl><dt>工作經驗</dt><dd class=ap-score>3 年內 1 年加國技術工</dd><dt>語言</dt><dd class=ap-fee>CLB 7（TEER 0–1）／CLB 5（TEER 2–3）</dd><dt>學歷</dt><dd class=ap-yes>不設要求</dd></dl></div><div class=\"ap-g\"><b>其他</b><dl><dt>安家資金</dt><dd class=ap-yes>不需要</dd><dt>學生打工</dt><dd class=ap-no>不計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在加拿大有合法技術工作經驗的人最快。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canadian Experience Class</p><h4>經驗要求</h4><p>加拿大經驗類（CEC）要求申請前 3 年內累積 1 年（1,560 小時）加拿大技術工作經驗，須持有合法工作身份；全日制學生期間的工作不計。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "三大類別",
+   "聯邦技工",
+   "看工種",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">聯邦項目 <i>Federal program</i></span><span class=\"ap-v tbd\">看工種</span></p><p class=\"ap-en\">Federal Skilled Trades</p><div class=\"ap-tags\"><span>技工</span><span>聘書</span><span>資格證</span></div><div class=\"ap-g\"><b>門檻</b><dl><dt>工作經驗</dt><dd class=\"ap-score\">5 年內 2 年（3,120 小時）</dd><dt>二選一</dt><dd>1 年全職聘書或加國技工資格證</dd><dt>學歷</dt><dd>不設要求</dd></dl></div><div class=\"ap-g\"><b>其他</b><dl><dt>執業</dt><dd>要能在當地獨立從業</dd><dt>讀書時經驗</dt><dd class=\"ap-no\">不算</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先確認工種在 FSTP 名單內，再找聘書或考證。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/skilled-trades.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Federal Skilled Trades Program</p><h4>重點</h4><p>申請前 5 年內要有 2 年全職（或等量兼職）技工經驗，並符合 NOC 對該工種的要求（資格證除外）。</p><p>須持有至少 1 年全職工作的有效聘書，或加拿大省、地區或聯邦機構發出的該工種資格證書。不設學歷要求；讀書期間的經驗不計。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/skilled-trades.html\" target=\"_blank\" rel=\"noopener\">IRCC：Federal Skilled Trades Program</a></li></ul>"
+   }
+  ],
+  [
+   "三大類別",
+   "怎麼選",
+   "先對號",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">路線判斷 <i>Which program</i></span><span class=\"ap-v tbd\">先對號</span></p><p class=\"ap-en\">Choosing a program</p><div class=\"ap-tags\"><span>國外經驗</span><span>加國經驗</span><span>技工</span></div><div class=\"ap-g\"><b>看你屬哪種</b><dl><dt>只有國外經驗</dt><dd class=\"ap-yes\">走 FSW</dd><dt>有 1 年加國技術工</dt><dd class=\"ap-yes\">走 CEC</dd><dt>技工有聘書或證</dt><dd class=\"ap-yes\">可走 FSTP</dd></dl></div><div class=\"ap-g\"><b>同時符合</b><dl><dt>入池</dt><dd>系統自動判斷合資格項目</dd><dt>邀請</dt><dd>按 CRS 排名</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>三類都要技術工作經驗，沒有經驗的話 EE 走不通。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry</p><h4>重點</h4><p>Express Entry 管理三個聯邦經濟移民項目：FSW、CEC、FSTP。填寫 profile 後，系統按資料判斷合資格項目，再按 CRS 分數排名邀請。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry</a></li></ul>"
+   }
+  ],
+  [
+   "職業分類",
+   "TEER 0",
+   "算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">職業分類 <i>NOC TEER</i></span><span class=\"ap-v ok\">算</span></p><p class=\"ap-en\">Management occupations</p><div class=\"ap-tags\"><span>管理崗</span><span>經理</span><span>代碼 x0xxx</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>類型</dt><dd>管理職位</dd><dt>例子</dt><dd>廣告營銷經理、財務經理</dd></dl></div><div class=\"ap-g\"><b>CEC 語言</b><dl><dt>要求</dt><dd class=\"ap-score\">CLB 7</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>真正管人、管預算才算，職稱叫經理不夠。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Find your NOC</p><h4>重點</h4><p>IRCC 用 2021 版 NOC 按培訓、教育、經驗及責任（TEER）把職業分為 0–5 六類；Express Entry 三個項目只認 TEER 0、1、2、3 的經驗。</p><p>查法：在 NOC 搜職稱，核對引言（lead statement）及大部分主要職責是否與自己的工作一致；不一致就要換一個代碼。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html\" target=\"_blank\" rel=\"noopener\">IRCC：Find your NOC</a></li></ul>"
+   }
+  ],
+  [
+   "職業分類",
+   "TEER 1",
+   "算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">職業分類 <i>NOC TEER</i></span><span class=\"ap-v ok\">算</span></p><p class=\"ap-en\">University degree usually required</p><div class=\"ap-tags\"><span>大學學歷</span><span>專業崗</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>一般要求</dt><dd>學士或以上學位</dd><dt>例子</dt><dd>理財顧問、軟件工程師</dd></dl></div><div class=\"ap-g\"><b>CEC 語言</b><dl><dt>要求</dt><dd class=\"ap-score\">CLB 7</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>多數白領專業崗在這一類。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Find your NOC</p><h4>重點</h4><p>IRCC 用 2021 版 NOC 按培訓、教育、經驗及責任（TEER）把職業分為 0–5 六類；Express Entry 三個項目只認 TEER 0、1、2、3 的經驗。</p><p>查法：在 NOC 搜職稱，核對引言（lead statement）及大部分主要職責是否與自己的工作一致；不一致就要換一個代碼。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html\" target=\"_blank\" rel=\"noopener\">IRCC：Find your NOC</a></li></ul>"
+   }
+  ],
+  [
+   "職業分類",
+   "TEER 2",
+   "算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">職業分類 <i>NOC TEER</i></span><span class=\"ap-v ok\">算</span></p><p class=\"ap-en\">College diploma or apprenticeship</p><div class=\"ap-tags\"><span>大專</span><span>學徒</span><span>督導</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>一般要求</dt><dd>2–3 年大專、2 年以上學徒，或有督導、安全責任</dd><dt>例子</dt><dd>網絡技術員、醫學化驗技師</dd></dl></div><div class=\"ap-g\"><b>CEC 語言</b><dl><dt>要求</dt><dd class=\"ap-score\">CLB 5</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>技術員、主管崗多在這裡。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Find your NOC</p><h4>重點</h4><p>IRCC 用 2021 版 NOC 按培訓、教育、經驗及責任（TEER）把職業分為 0–5 六類；Express Entry 三個項目只認 TEER 0、1、2、3 的經驗。</p><p>查法：在 NOC 搜職稱，核對引言（lead statement）及大部分主要職責是否與自己的工作一致；不一致就要換一個代碼。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html\" target=\"_blank\" rel=\"noopener\">IRCC：Find your NOC</a></li></ul>"
+   }
+  ],
+  [
+   "職業分類",
+   "TEER 3",
+   "算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">職業分類 <i>NOC TEER</i></span><span class=\"ap-v ok\">算</span></p><p class=\"ap-en\">Short college or on-the-job training</p><div class=\"ap-tags\"><span>短期大專</span><span>在職培訓</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>一般要求</dt><dd>2 年以下大專、學徒，或 6 個月以上在職培訓</dd><dt>例子</dt><dd>麵包師、牙科助理</dd></dl></div><div class=\"ap-g\"><b>CEC 語言</b><dl><dt>要求</dt><dd class=\"ap-score\">CLB 5</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>門檻最低的一類，但仍算技術工作。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Find your NOC</p><h4>重點</h4><p>IRCC 用 2021 版 NOC 按培訓、教育、經驗及責任（TEER）把職業分為 0–5 六類；Express Entry 三個項目只認 TEER 0、1、2、3 的經驗。</p><p>查法：在 NOC 搜職稱，核對引言（lead statement）及大部分主要職責是否與自己的工作一致；不一致就要換一個代碼。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html\" target=\"_blank\" rel=\"noopener\">IRCC：Find your NOC</a></li></ul>"
+   }
+  ],
+  [
+   "職業分類",
+   "TEER 4–5",
+   "不算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">職業分類 <i>NOC TEER</i></span><span class=\"ap-v no\">不算</span></p><p class=\"ap-en\">High school or short demonstration</p><div class=\"ap-tags\"><span>零售</span><span>送貨</span><span>普工</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>一般要求</dt><dd>高中，或短期示範、無正式學歷</dd><dt>例子</dt><dd>家庭托兒、零售員、園林工、送貨司機</dd></dl></div><div class=\"ap-g\"><b>EE 三類</b><dl><dt>算不算</dt><dd class=\"ap-no\">不算</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這類經驗再長也湊不到 EE 門檻。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Find your NOC</p><h4>重點</h4><p>IRCC 用 2021 版 NOC 按培訓、教育、經驗及責任（TEER）把職業分為 0–5 六類；Express Entry 三個項目只認 TEER 0、1、2、3 的經驗。</p><p>查法：在 NOC 搜職稱，核對引言（lead statement）及大部分主要職責是否與自己的工作一致；不一致就要換一個代碼。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html\" target=\"_blank\" rel=\"noopener\">IRCC：Find your NOC</a></li></ul>"
+   }
+  ],
+  [
+   "職業分類",
+   "怎麼查",
+   "要對號",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">職業分類 <i>Find your NOC</i></span><span class=\"ap-v tbd\">要對號</span></p><p class=\"ap-en\">Match duties, not titles</p><div class=\"ap-tags\"><span>NOC 官網</span><span>五位代碼</span><span>職責</span></div><div class=\"ap-g\"><b>三步</b><dl><dt>搜職稱</dt><dd>NOC 官網輸入職位名稱</dd><dt>對職責</dt><dd>引言＋大部分主要職責</dd><dt>看第二位</dt><dd>代碼第二位數字＝TEER</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>寧可選職責對得上的代碼，不要選聽起來高級的。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Find your NOC</p><h4>重點</h4><p>IRCC 用 2021 版 NOC 按培訓、教育、經驗及責任（TEER）把職業分為 0–5 六類；Express Entry 三個項目只認 TEER 0、1、2、3 的經驗。</p><p>查法：在 NOC 搜職稱，核對引言（lead statement）及大部分主要職責是否與自己的工作一致；不一致就要換一個代碼。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/find-national-occupation-code.html\" target=\"_blank\" rel=\"noopener\">IRCC：Find your NOC</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "一年全職",
+   "1,560 時",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工時門檻 <i>Work hours</i></span><span class=\"ap-v ok\">1,560 時</span></p><p class=\"ap-en\">One year full-time</p><div class=\"ap-tags\"><span>每週 30</span><span>12 個月</span><span>連續</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>全職</dt><dd class=ap-score>每週 30 小時 × 12 個月</dd><dt>合計</dt><dd class=ap-fee>1,560 小時</dd><dt>超時</dt><dd class=ap-no>每週超過 30 小時不計</dd></dl></div><div class=\"ap-g\"><b>常見誤會</b><dl><dt>加班多</dt><dd class=ap-no>不會縮短一年</dd><dt>寫「全職」</dt><dd>要寫具體每週工時</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先數清楚每週工時和月份。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>工時計算</h4><p>全職以每週 30 小時計，12 個月共 1,560 小時；每週超過 30 小時的部分不計入。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>",
+    "id": "hours"
+   }
+  ],
+  [
+   "經驗門檻",
+   "兼職累計",
+   "可累計",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工時門檻 <i>Part-time hours</i></span><span class=\"ap-v ok\">可累計</span></p><p class=\"ap-en\">Part-time adds up</p><div class=\"ap-tags\"><span>兼職</span><span>多份工</span><span>合併</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>兼職</dt><dd class=ap-score>例：每週 15 小時 × 24 個月</dd><dt>多份工</dt><dd class=ap-yes>可合併至 1,560 小時</dd><dt>上限</dt><dd>合計每週仍以 30 小時計</dd></dl></div><div class=\"ap-g\"><b>條件</b><dl><dt>崗位</dt><dd>每份都要 TEER 0–3</dd><dt>證明</dt><dd>每份都要推薦信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>兼職可以湊，但每份都要有證明。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>兼職與多份工作</h4><p>官方列明可用全職、多份全職或兼職方式累計 1,560 小時。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "十年之內",
+   "FSW",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">時間範圍 <i>Time window</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">Within the last 10 years</p><div class=\"ap-tags\"><span>FSW 10 年</span><span>CEC 3 年</span></div><div class=\"ap-g\"><b>時間窗</b><dl><dt>FSW</dt><dd class=ap-fee>過去 10 年內</dd><dt>CEC</dt><dd class=ap-fee>申請前 3 年內</dd><dt>計算點</dt><dd>以遞交時為準</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>舊經驗</dt><dd class=ap-no>太舊的經驗會過期</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>經驗快過期的要早點入池。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>時間範圍</h4><p>FSW 的工作經驗須在過去 10 年內取得，可在加拿大境內或境外。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "必須有薪",
+   "工資",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作性質 <i>Paid work</i></span><span class=\"ap-v no\">義工不算</span></p><p class=\"ap-en\">Paid work only</p><div class=\"ap-tags\"><span>有薪</span><span>義工不計</span></div><div class=\"ap-g\"><b>算不算</b><dl><dt>工資／佣金</dt><dd class=ap-yes>算</dd><dt>義工</dt><dd class=ap-no>不算</dd><dt>無薪實習</dt><dd class=ap-no>不算</dd></dl></div><div class=\"ap-g\"><b>證明</b><dl><dt>佐證</dt><dd>工資單、銀行入賬</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒有工資記錄的經驗等於沒有。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>有薪工作</h4><p>工作經驗須為有薪（工資或佣金）；義工及無薪實習不計入。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "職責對上",
+   "NOC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">職業分類 <i>NOC duties</i></span><span class=\"ap-v tbd\">要對號</span></p><p class=\"ap-en\">Duties must match NOC</p><div class=\"ap-tags\"><span>職責</span><span>對號</span></div><div class=\"ap-g\"><b>審核看</b><dl><dt>主要職責</dt><dd class=ap-score>須對上所選 NOC</dd><dt>職稱</dt><dd>只作參考</dd><dt>照抄</dt><dd class=ap-no>不要逐字抄 NOC</dd></dl></div><div class=\"ap-g\"><b>後果</b><dl><dt>對不上</dt><dd class=ap-no>可被拒簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>推薦信職責寫實寫細，比職稱重要。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>主要職業</h4><p>經驗須與主要職業的 NOC 相符。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "多份工作",
+   "看項目",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工時門檻 <i>Multiple jobs</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">More than one job or NOC</p><div class=\"ap-tags\"><span>多份工</span><span>多個 NOC</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>同時兩份</dt><dd>合計仍按每週 30 小時</dd><dt>CEC</dt><dd class=\"ap-yes\">可合併多個 TEER 0–3 職業</dd><dt>FSW</dt><dd>主要職業要同一個 NOC</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>換過工種的，CEC 比 FSW 好湊。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Canadian Experience Class</p><h4>重點</h4><p>CEC 可把多份 TEER 0–3 工作合計至 1,560 小時；每週最多計 30 小時。</p><p>FSW 須在主要職業（同一 NOC）有連續 1 年全職或等量兼職經驗。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">IRCC：Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "經驗門檻",
+   "要否連續",
+   "看項目",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工時門檻 <i>Continuity</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">Continuous work</p><div class=\"ap-tags\"><span>中斷</span><span>空檔</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>FSW</dt><dd class=\"ap-no\">要連續、無中斷</dd><dt>CEC</dt><dd class=\"ap-yes\">不必連續</dd></dl></div><div class=\"ap-g\"><b>做法</b><dl><dt>中間有空檔</dt><dd>分段寫清日期</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有空檔的先別急著走 FSW，算清楚再定。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/permanent-residence/economic-classes/experience/qualifying-work-experience.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC 內部指引：CEC 合資格經驗</p><h4>重點</h4><p>IRCC 內部指引寫明 CEC 的工作經驗不必連續。FSW 的最低要求則是連續 1 年全職有薪經驗。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/permanent-residence/economic-classes/experience/qualifying-work-experience.html\" target=\"_blank\" rel=\"noopener\">IRCC 內部指引：CEC 合資格經驗</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "自僱經驗",
+   "看項目",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作性質 <i>Self-employment</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">Self-employed work</p><div class=\"ap-tags\"><span>自僱</span><span>開公司</span></div><div class=\"ap-g\"><b>算不算</b><dl><dt>CEC</dt><dd class=\"ap-no\">不算</dd><dt>CRS 加國經驗分</dt><dd class=\"ap-no\">不算</dd><dt>FSW 選拔分</dt><dd class=\"ap-yes\">可計</dd></dl></div><div class=\"ap-g\"><b>證明</b><dl><dt>要交</dt><dd>公司註冊、收入、客戶付款證明</dd><dt>不接受</dt><dd class=\"ap-no\">自述職責、自寫聲明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>自僱的人不要指望 CEC，FSW 要備足第三方證明。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-87.1.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 加拿大移民法規 R87.1</p><h4>重點</h4><p>移民法規第 87.1(3)(b) 條：自僱及未獲授權工作的期間不計入 CEC 工作經驗。</p><p>FSW 官方頁面列明自僱經驗可計選擇因素分；IRCC 指引要求自僱者提供公司登記、收入及第三方付款證明，自述職責不接受。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-87.1.html\" target=\"_blank\" rel=\"noopener\">加拿大移民法規 R87.1</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "自僱醫生",
+   "可以算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">例外情形 <i>Physicians</i></span><span class=\"ap-v ok\">可以算</span></p><p class=\"ap-en\">Fee-for-service physicians</p><div class=\"ap-tags\"><span>醫生</span><span>公費醫療</span></div><div class=\"ap-g\"><b>例外</b><dl><dt>誰</dt><dd>在加提供公費醫療服務的醫生</dd><dt>CEC</dt><dd class=\"ap-yes\">按加國經驗計</dd></dl></div><div class=\"ap-g\"><b>填表</b><dl><dt>注意</dt><dd>不要勾「自僱」</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只限醫生，其他自僱職業沒有這個例外。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Canadian Experience Class</p><h4>重點</h4><p>在加拿大提供公費醫療（如按服務收費）而被視為自僱的醫生，其經驗現可計作加國工作經驗。填寫 profile 時不要勾選「Self-employed work」。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">IRCC：Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "加國讀書",
+   "看項目",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">讀書期間 <i>Full-time study in Canada</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">Work while studying full-time</p><div class=\"ap-tags\"><span>全日制</span><span>打工</span></div><div class=\"ap-g\"><b>算不算</b><dl><dt>CEC</dt><dd class=\"ap-no\">不算</dd><dt>FSTP</dt><dd class=\"ap-no\">不算</dd><dt>CRS 加國經驗分</dt><dd class=\"ap-no\">不算</dd><dt>FSW 門檻</dt><dd class=\"ap-yes\">有薪、連續可計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>畢業後拿 PGWP 全職做的那一年才是 CEC 用的。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=394"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC Help Centre：學生工作經驗</p><h4>重點</h4><p>全日制讀書期間取得的工作經驗，不計入 CEC 及 FSTP 的最低要求；也不計 CRS 的加國工作經驗分。</p><p>若有薪、連續並符合其他要求，可計入 FSW 最低要求。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=394\" target=\"_blank\" rel=\"noopener\">IRCC Help Centre：學生工作經驗</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "Co-op",
+   "看項目",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">讀書期間 <i>Co-op work term</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">Co-op and internships</p><div class=\"ap-tags\"><span>實習學期</span><span>學徒</span></div><div class=\"ap-g\"><b>算不算</b><dl><dt>CEC</dt><dd class=\"ap-no\">不算</dd><dt>FSW 門檻</dt><dd class=\"ap-yes\">有薪、連續可計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>Co-op 是加分項，不是 CEC 的門票。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=667"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC Help Centre：CEC 工作經驗</p><h4>重點</h4><p>CEC：全日制讀書期間的經驗（例如 Co-op）不計。</p><p>FSW：有薪、連續的學生工作經驗可計，包括 Co-op 和學徒。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=667\" target=\"_blank\" rel=\"noopener\">IRCC Help Centre：CEC 工作經驗</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "國外讀書",
+   "可以算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">讀書期間 <i>Study outside Canada</i></span><span class=\"ap-v ok\">可以算</span></p><p class=\"ap-en\">Foreign work while studying</p><div class=\"ap-tags\"><span>境外</span><span>邊讀邊做</span></div><div class=\"ap-g\"><b>算不算</b><dl><dt>CRS 國外經驗</dt><dd class=\"ap-yes\">可計</dd><dt>FSW 門檻</dt><dd class=\"ap-yes\">有薪、連續可計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在國內讀研時有正式全職工作的，記得寫進去。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=394"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC Help Centre：學生工作經驗</p><h4>重點</h4><p>IRCC 說明：在加拿大境外全日制讀書期間取得的工作經驗，可計入 CRS 排名分數。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=394\" target=\"_blank\" rel=\"noopener\">IRCC Help Centre：學生工作經驗</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "義工實習",
+   "不算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作性質 <i>Unpaid work</i></span><span class=\"ap-v no\">不算</span></p><p class=\"ap-en\">Volunteer or unpaid internship</p><div class=\"ap-tags\"><span>義工</span><span>無薪</span></div><div class=\"ap-g\"><b>算不算</b><dl><dt>義工</dt><dd class=\"ap-no\">不算</dd><dt>無薪實習</dt><dd class=\"ap-no\">不算</dd><dt>有薪實習</dt><dd class=\"ap-tbd\">按 TEER 判斷</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒有工資記錄就不能用。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Federal Skilled Worker Program</p><h4>重點</h4><p>Express Entry 的工作經驗必須是有薪工作（工資或佣金）。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">IRCC：Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "無證工作",
+   "不算",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作身份 <i>Unauthorized work</i></span><span class=\"ap-v no\">不算</span></p><p class=\"ap-en\">Working without authorization</p><div class=\"ap-tags\"><span>黑工</span><span>超時打工</span></div><div class=\"ap-g\"><b>算不算</b><dl><dt>CEC</dt><dd class=\"ap-no\">不算</dd><dt>CRS 加國經驗分</dt><dd class=\"ap-no\">不算</dd></dl></div><div class=\"ap-g\"><b>風險</b><dl><dt>另外</dt><dd class=\"ap-no\">可能影響申請可信度</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒有工簽或超出許可範圍的工作，一小時都不要算。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-87.1.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 加拿大移民法規 R87.1</p><h4>重點</h4><p>移民法規第 87.1(3)(b) 條：未獲授權工作的期間不計入 CEC 工作經驗。IRCC 計 CRS 分時，同樣不計不准在加工作期間的經驗。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-87.1.html\" target=\"_blank\" rel=\"noopener\">加拿大移民法規 R87.1</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "合法身份",
+   "必須",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作身份 <i>Temporary resident status</i></span><span class=\"ap-v ok\">必須</span></p><p class=\"ap-en\">Status during work</p><div class=\"ap-tags\"><span>工簽</span><span>臨時居民</span></div><div class=\"ap-g\"><b>CEC 規定</b><dl><dt>工作期間</dt><dd class=\"ap-score\">必須持臨時居民身份</dd><dt>工作許可</dt><dd class=\"ap-score\">要有相應工作授權</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每段加國經驗都要對得上一份有效工簽。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-87.1.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 加拿大移民法規 R87.1</p><h4>重點</h4><p>移民法規第 87.1(3)(c) 條：申請人在累積工作經驗期間必須持有臨時居民身份。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-227/section-87.1.html\" target=\"_blank\" rel=\"noopener\">加拿大移民法規 R87.1</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "回國之後",
+   "可以",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作身份 <i>After leaving Canada</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Applying CEC from abroad</p><div class=\"ap-tags\"><span>已回國</span><span>3 年內</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>經驗</dt><dd class=\"ap-score\">申請前 3 年內 1 年加國技術工</dd><dt>人在哪</dt><dd class=\"ap-yes\">不影響 CEC</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>回國了也別放棄，3 年窗口內仍可用 CEC。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Canadian Experience Class</p><h4>重點</h4><p>IRCC 說明：已返回原居國的人，只要符合 CEC 要求（申請前 3 年內有 12 個月全職或等量兼職的加國經驗），仍可申請。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">IRCC：Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "特殊情形",
+   "技工執業",
+   "看地區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作性質 <i>Trades qualification</i></span><span class=\"ap-v tbd\">看地區</span></p><p class=\"ap-en\">Qualified to practise</p><div class=\"ap-tags\"><span>技工</span><span>當地執照</span></div><div class=\"ap-g\"><b>FSTP 規定</b><dl><dt>經驗</dt><dd>要在當地可獨立執業時取得</dd><dt>需執照地區</dt><dd>持證後的經驗才算</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>技工經驗先查當地要不要執照。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/skilled-trades.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Federal Skilled Trades Program</p><h4>重點</h4><p>IRCC 說明：FSTP 的技工經驗，只有在取得經驗的地區已具資格獨立從事該工種時才計。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/skilled-trades.html\" target=\"_blank\" rel=\"noopener\">IRCC：Federal Skilled Trades Program</a></li></ul>"
+   }
+  ],
+  [
+   "遠程情形",
+   "境外本地",
+   "國外經驗",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國外經驗 <i>Foreign work experience</i></span><span class=\"ap-v ok\">可以算</span></p><p class=\"ap-en\">Abroad · Foreign employer</p><div class=\"ap-tags\"><span>人在國內</span><span>國內公司</span><span>FSW 可用</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>經驗類別</dt><dd class=ap-score>國外經驗</dd><dt>可用於</dt><dd class=ap-yes>FSW 資格＋CRS 加分</dd><dt>不可用於</dt><dd class=ap-no>加國經驗類（CEC）</dd></dl></div><div class=\"ap-g\"><b>加分幅度</b><dl><dt>1–2 年</dt><dd>CRS 13–25 分</dd><dt>3 年以上</dt><dd class=ap-fee>CRS 25–50 分</dd><dt>前提</dt><dd>語言 CLB 7 以上或有加國經驗</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>最穩的一種，推薦信、合同、流水齊全就行。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC Help Centre：FSW 工作經驗</p><h4>境內或境外</h4><p>FSW 要求至少 1 年連續全職有薪工作經驗，可在加拿大或境外取得。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132\" target=\"_blank\" rel=\"noopener\">IRCC Help Centre：FSW 工作經驗</a></li></ul>",
+    "id": "remote"
+   }
+  ],
+  [
+   "遠程情形",
+   "境外加企",
+   "算國外",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國外經驗 <i>Foreign work experience</i></span><span class=\"ap-v ok\">算國外</span></p><p class=\"ap-en\">Abroad · Canadian employer</p><div class=\"ap-tags\"><span>人在國外</span><span>加國公司</span><span>遠程</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>經驗類別</dt><dd class=ap-score>國外經驗</dd><dt>可用於</dt><dd class=ap-yes>FSW 資格＋CRS 加分</dd><dt>不可用於</dt><dd class=ap-no>CEC（人不在加拿大）</dd></dl></div><div class=\"ap-g\"><b>加分幅度</b><dl><dt>1–2 年</dt><dd>CRS 13–25 分</dd><dt>3 年以上</dt><dd class=ap-fee>CRS 25–50 分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>雇主是加拿大公司也沒用，看的是人在哪裡工作。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "遠程情形",
+   "在加加企",
+   "加國經驗",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">加國經驗 <i>Canadian work experience</i></span><span class=\"ap-v ok\">加國經驗</span></p><p class=\"ap-en\">In Canada · Canadian employer</p><div class=\"ap-tags\"><span>人在加國</span><span>合法工簽</span><span>含遠程</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>經驗類別</dt><dd class=ap-score>加國經驗</dd><dt>可用於</dt><dd class=ap-yes>CEC＋FSW＋CRS 核心分</dd><dt>條件</dt><dd>人在加拿大、持合法工作授權</dd></dl></div><div class=\"ap-g\"><b>加分幅度</b><dl><dt>核心分</dt><dd class=ap-fee>單身最高 80 分</dd><dt>11 月新規</dt><dd>高薪職業另有加分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數最高的一種，也是走加國經驗類的唯一來源。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canadian Experience Class</p><h4>加國經驗</h4><p>加拿大工作經驗須在加拿大境內、持有合法工作授權期間取得。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "遠程情形",
+   "在加遠程",
+   "有爭議",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國外經驗？ <i>Remote for a foreign employer</i></span><span class=\"ap-v tbd\">未定論</span></p><p class=\"ap-en\">In Canada · Foreign employer</p><div class=\"ap-tags\"><span>人在加國</span><span>國內公司</span><span>最多人問</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>加國經驗</dt><dd class=ap-no>不算</dd><dt>國外經驗</dt><dd class=ap-tbd>IRCC 答覆「可能」計入</dd><dt>規定原文</dt><dd>「在加拿大境外取得」</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>推薦信</dt><dd>寫明遠程、工作地點、時區、每週工時</dd><dt>佐證</dt><dd>工資流水、個稅社保要連續</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>可以試，但別把整個申請押在這一段。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC Help Centre：FSW 工作經驗</p><h4>法規原文</h4><p>官方未發佈正式指引確認境內遠程替外國雇主工作屬於國外經驗。IRCC 曾在答覆中表示「可能」計入國外經驗，但部長指令把國外經驗定義為在加拿大境外取得的經驗；屬個案判斷。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1132\" target=\"_blank\" rel=\"noopener\">IRCC Help Centre：FSW 工作經驗</a></li></ul>",
+    "noteLabel": "提醒",
+    "note": "這種情況要特別小心準備證明，並先找持牌顧問評估。"
+   }
+  ],
+  [
+   "遠程情形",
+   "讀書期間",
+   "分情況",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">看做什麼 <i>While studying full-time</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">Full-time student</p><div class=\"ap-tags\"><span>全日制</span><span>打工</span><span>遠程</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>在加打工</dt><dd class=ap-no>不算加國經驗</dd><dt>遠程國外技術工</dt><dd class=ap-tbd>有機會算國外經驗</dd><dt>條件</dt><dd>TEER 0–3、有薪、有證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀書時打的工不算，畢業後拿工簽再做才開始累計。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Canadian Experience Class</p><h4>學生工作</h4><p>全日制學生期間的工作（包括實習）不計入 CEC 經驗。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/eligibility/canadian-experience-class.html\" target=\"_blank\" rel=\"noopener\">Canadian Experience Class</a></li></ul>"
+   }
+  ],
+  [
+   "遠程情形",
+   "同時兩份",
+   "可加分",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">疊加加分 <i>Two jobs at once</i></span><span class=\"ap-v tbd\">可疊加</span></p><p class=\"ap-en\">Canadian job + remote job</p><div class=\"ap-tags\"><span>加國工</span><span>國外遠程</span><span>兩份分</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>加國那份</dt><dd class=ap-yes>計加國經驗</dd><dt>國外遠程那份</dt><dd class=ap-tbd>同「在加遠程」，未定論</dd><dt>工時</dt><dd>每週超過 30 小時不計，不會讓一年變短</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有人兩邊都拿到分，但屬個案，要先評估。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ]
+}

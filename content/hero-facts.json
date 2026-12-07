@@ -3731,61 +3731,41 @@
    "note": "讀書、超齡、轉永居"
   }
  ],
+ "/zh/services/canada-express-entry/eligibility": [
+  {"tab": "三大類別", "value": "三大類別", "count": "4 項", "note": "FSW・CEC・FSTP"},
+  {"tab": "職業分類", "value": "職業分類", "count": "6 項", "note": "TEER 0–3 才算"},
+  {"tab": "經驗門檻", "value": "經驗門檻", "count": "7 項", "note": "每週最多算 30 小時"},
+  {"tab": "特殊情形", "value": "特殊情形", "count": "10 項", "note": "自僱、Co-op 不算 CEC"},
+  {"tab": "遠程情形", "value": "遠程情形", "count": "6 項", "note": "在加遠程未有定論"}
+ ],
+ "/zh/services/canada-express-entry/documents": [
+  {"tab": "工作證明", "value": "工作證明", "count": "8 項", "note": "每段經驗一封推薦信"},
+  {"tab": "各地佐證", "value": "各地佐證", "count": "5 項", "note": "個稅、MPF、勞保、P60"},
+  {"tab": "語言考試", "value": "語言考試", "count": "7 項", "note": "FSW 要 CLB 7"},
+  {"tab": "學歷認證", "value": "學歷認證", "count": "5 項", "note": "ECA 5 年有效"},
+  {"tab": "資金費用", "value": "資金費用", "count": "5 項", "note": "單人 $15,263"},
+  {"tab": "遞件文件", "value": "遞件文件", "count": "4 項", "note": "無犯罪、體檢先辦"}
+ ],
+ "/zh/services/canada-express-entry/crs": [
+  {"tab": "核心因素", "value": "核心因素", "count": "7 項", "note": "核心最高 570"},
+  {"tab": "勞動融合", "value": "勞動融合", "count": "7 項", "note": "加國經驗或聘書最多 150"},
+  {"tab": "技能轉移", "value": "技能轉移", "count": "5 項", "note": "語言 CLB 9 是關鍵"},
+  {"tab": "附加分數", "value": "附加分數", "count": "4 項", "note": "省提名 +600"},
+  {"tab": "抽籤類別", "value": "抽籤類別", "count": "8 項", "note": "法語類最低 401"}
+ ],
+ "/zh/services/canada-express-entry/pnp": [
+  {"tab": "基本概念", "value": "基本概念", "count": "5 項", "note": "省提名 +600"},
+  {"tab": "西部省份", "value": "西部省份", "count": "6 項", "note": "薩省 EE 免聘書"},
+  {"tab": "中部省份", "value": "中部省份", "count": "2 項", "note": "安省舊 EE 類已撤"},
+  {"tab": "大西洋省", "value": "大西洋省", "count": "4 項", "note": "多要在省內工作"},
+  {"tab": "北部地區", "value": "北部地區", "count": "2 項", "note": "雇主主導"},
+  {"tab": "申請要點", "value": "申請要點", "count": "4 項", "note": "先看有沒有聘書"}
+ ],
  "/zh/services/canada-express-entry": [
-  {
-   "tab": "三大類別",
-   "value": "三大類別",
-   "count": "3 項",
-   "note": "FSW・CEC・FSTP"
-  },
-  {
-   "tab": "經驗門檻",
-   "value": "經驗門檻",
-   "count": "6 項",
-   "note": "1,560 小時・TEER 0–3"
-  },
-  {
-   "tab": "遠程情形",
-   "value": "遠程情形",
-   "count": "6 項",
-   "note": "國內、在加遠程算不算"
-  },
-  {
-   "tab": "證明材料",
-   "value": "證明材料",
-   "count": "6 項",
-   "note": "推薦信、工資、稅單"
-  },
-  {
-   "tab": "語言學歷",
-   "value": "語言學歷",
-   "count": "3 項",
-   "note": "CLB 7・學歷認證"
-  },
-  {
-   "tab": "資金費用",
-   "value": "資金費用",
-   "count": "3 項",
-   "note": "單人 $15,263"
-  },
-  {
-   "tab": "加分選拔",
-   "value": "加分選拔",
-   "count": "6 項",
-   "note": "CRS・11 月新規"
-  },
-  {
-   "tab": "服務內容",
-   "value": "服務內容",
-   "count": "3 項",
-   "note": "初評免費"
-  },
-  {
-   "tab": "常見問題",
-   "value": "常見問題",
-   "count": "3 項",
-   "note": "遠程、零工、時間"
-  }
+  {"tab": "專頁入口", "value": "專頁入口", "count": "4 項", "note": "資格、材料、CRS、省提名"},
+  {"tab": "服務內容", "value": "服務內容", "count": "3 項", "note": "初評免費"},
+  {"tab": "相關專頁", "value": "相關專頁", "count": "5 項", "note": "PGWP、省提名新政"},
+  {"tab": "常見問題", "value": "常見問題", "count": "8 項", "note": "最多人問的 8 題"}
  ],
  "/zh/services/ireland-care-worker": [
   {

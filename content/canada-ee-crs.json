@@ -1,0 +1,519 @@
+{
+ "slug": "canada-ee-crs",
+ "path": "/zh/services/canada-express-entry/crs/",
+ "name": "CRS加分",
+ "sub": "年齡・學歷・語言｜2026 新規・技能轉移・類別抽籤",
+ "summary": "加拿大快速移民（Express Entry）CRS 評分：年齡、學歷、語言、配偶因素；2026 年 11 月 3 日勞動市場融合新規與免 LMIA 高薪聘書；技能轉移、附加分與 2026 類別抽籤分數。",
+ "summaryZh": "加拿大快速移民（Express Entry）CRS 評分：年齡、學歷、語言、配偶因素；2026 年 11 月 3 日勞動市場融合新規與免 LMIA 高薪聘書；技能轉移、附加分與 2026 類別抽籤分數。",
+ "audience": "準備加拿大快速移民、要確認工作經驗算不算的人士；持加拿大工簽、同時遠程為國內公司工作的人士；在國內工作、想走聯邦技術移民的人士。",
+ "english": "EXPRESS ENTRY CRS",
+ "line": "Core factors · Labour market integration · Draws",
+ "related": "/zh/services/canada-express-entry/",
+ "relatedName": "加拿大EE",
+ "titleZh": "加拿大快速移民CRS加分｜2026年11月新規、高薪聘書、技能轉移、類別抽籤分數｜海外督導 OTC",
+ "shareImageZh": "/assets/social/canada-ee-crs-share-20261207.png",
+ "socialImageVersion": "v=20261207-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-06",
+ "feeScope": "經驗初評免費。材料核對、翻譯或語言規劃如需委託，開始前書面列明服務內容、費用及時間。正式遞交及代表申請由加拿大持牌移民顧問（RCIC）或律師處理。OTC 不保證取得邀請或永居。",
+ "thirdPartyCosts": "IRCC 處理費、永居權利費、生物信息、語言考試、學歷認證、體檢、無犯罪證明及翻譯公證由本人支付；持牌顧問收費另計。",
+ "outcomes": "邀請按 CRS 分數及抽籤決定，永居由 IRCC 審批；境內遠程替外國雇主工作能否算國外經驗屬個案判斷，OTC 不作保證。",
+ "intro": "CRS 分數決定能不能獲邀。2026 年 11 月 3 日起新增勞動市場融合因素：加國經驗分和高薪聘書分二選一，最多 150 分。這一頁按核心因素、勞動融合、技能轉移、附加分數和抽籤類別逐項列出分值，抽籤分數附日期。",
+ "items": [
+  [
+   "分數估算",
+   "按個人資料估算 CRS。"
+  ],
+  [
+   "拉分方案",
+   "語言、聘書、省提名哪項最划算。"
+  ]
+ ],
+ "materials": "年齡、學歷及 ECA、語言成績、各段工作經驗、配偶資料。",
+ "tabs": [
+  "核心因素",
+  "勞動融合",
+  "技能轉移",
+  "附加分數",
+  "抽籤類別"
+ ],
+ "groups": [
+  {
+   "tab": "核心因素",
+   "desc": "年齡、學歷、語言、配偶",
+   "anchor": "sec-core",
+   "note": "核心最高 570"
+  },
+  {
+   "tab": "勞動融合",
+   "desc": "2026-11-03 新規",
+   "anchor": "sec-lmi",
+   "note": "加國經驗或聘書最多 150"
+  },
+  {
+   "tab": "技能轉移",
+   "desc": "組合加分最多 100",
+   "anchor": "sec-transfer",
+   "note": "語言 CLB 9 是關鍵"
+  },
+  {
+   "tab": "附加分數",
+   "desc": "省提名、法語、加國學歷",
+   "anchor": "sec-extra",
+   "note": "省提名 +600"
+  },
+  {
+   "tab": "抽籤類別",
+   "desc": "2026 類別與分數線",
+   "anchor": "sec-draws",
+   "note": "法語類最低 401"
+  }
+ ],
+ "directory": {
+  "title": "CRS加分",
+  "subtitle": "核心因素、2026 勞動融合新規、技能轉移、附加分數與抽籤類別；按頁籤篩選，或搜尋關鍵詞。",
+  "searchPlaceholder": "搜尋 年齡、聘書、法語",
+  "groupTitle": "CRS加分",
+  "tipLabel": "先說清楚",
+  "tip": "抽籤分數每輪都變；表內數字附日期，最新以 IRCC 抽籤頁為準。"
+ },
+ "cards": [
+  [
+   "核心因素",
+   "分數結構",
+   "四部分",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">CRS <i>Structure</i></span><span class=\"ap-v tbd\">四部分</span></p><p class=\"ap-en\">How CRS adds up</p><div class=\"ap-tags\"><span>核心</span><span>配偶</span><span>轉移</span><span>附加</span></div><div class=\"ap-g\"><b>各部分上限</b><dl><dt>核心／人力資本</dt><dd class=\"ap-score\">570（有配偶 530）</dd><dt>配偶因素</dt><dd class=\"ap-score\">40</dd><dt>技能轉移</dt><dd class=\"ap-score\">100</dd><dt>附加分</dt><dd class=\"ap-score\">600</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>附加分只有省提名能一次給滿 600。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>CRS 由核心／人力資本（無配偶 570、有配偶 530，含勞動市場融合）、配偶因素（40）、技能轉移（100）及附加分（600）組成；各部分相加上限約 1,270（OTC 按官方各部分上限相加）。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "核心因素",
+   "年齡",
+   "影響大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">CRS 核心 <i>Age</i></span><span class=\"ap-v tbd\">影響大</span></p><p class=\"ap-en\">Age points</p><div class=\"ap-tags\"><span>20–29 最高</span><span>45 歲 0 分</span></div><div class=\"ap-g\"><b>單身／有配偶</b><dl><dt>20–29 歲</dt><dd class=\"ap-fee\">110／100</dd><dt>30 歲</dt><dd>105／95</dd><dt>35 歲</dt><dd>77／70</dd><dt>40 歲</dt><dd>50／45</dd><dt>45 歲起</dt><dd class=\"ap-no\">0</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>過了 30 歲每年少幾分，早入池早受益。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>年齡分（無配偶／有配偶）：20–29 歲 110／100，30 歲 105／95，35 歲 77／70，40 歲 50／45，44 歲 6／5，45 歲或以上 0。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "核心因素",
+   "學歷",
+   "最高 150",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">CRS 核心 <i>Education</i></span><span class=\"ap-v tbd\">最高 150</span></p><p class=\"ap-en\">Education points</p><div class=\"ap-tags\"><span>博士最高</span><span>ECA</span></div><div class=\"ap-g\"><b>上限</b><dl><dt>單身</dt><dd class=\"ap-fee\">150</dd><dt>有配偶</dt><dd class=\"ap-fee\">140</dd></dl></div><div class=\"ap-g\"><b>條件</b><dl><dt>國外學歷</dt><dd class=\"ap-score\">要有效 ECA</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學歷分靠 ECA，沒認證就是 0。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>學歷分上限：無配偶 150、有配偶 140，博士學位最高。國外學歷須有有效 ECA 才計分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "核心因素",
+   "第一語言",
+   "最高 136",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">CRS 核心 <i>First official language</i></span><span class=\"ap-v tbd\">最高 136</span></p><p class=\"ap-en\">Language points</p><div class=\"ap-tags\"><span>CLB 10</span><span>四項</span></div><div class=\"ap-g\"><b>上限</b><dl><dt>每項</dt><dd class=\"ap-fee\">34（有配偶 32）</dd><dt>四項合計</dt><dd class=\"ap-fee\">136（有配偶 128）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語言是最容易拉分的一項。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>第一官方語言每項最高 34 分（有配偶 32），CLB 10 或以上滿分；四項合計最高 136（有配偶 128）。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "核心因素",
+   "第二語言",
+   "最高 24",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">CRS 核心 <i>Second official language</i></span><span class=\"ap-v tbd\">最高 24</span></p><p class=\"ap-en\">Second language points</p><div class=\"ap-tags\"><span>法語</span><span>英語</span></div><div class=\"ap-g\"><b>上限</b><dl><dt>每項</dt><dd class=\"ap-fee\">6</dd><dt>合計</dt><dd class=\"ap-fee\">24（有配偶 22）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>第二語言分不多，法語的大頭在附加分。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>第二官方語言每項最高 6 分，合計上限無配偶 24、有配偶 22。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "核心因素",
+   "配偶因素",
+   "最高 40",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">CRS 核心 <i>Spouse factors</i></span><span class=\"ap-v tbd\">最高 40</span></p><p class=\"ap-en\">Spouse or partner</p><div class=\"ap-tags\"><span>配偶</span><span>隨行</span></div><div class=\"ap-g\"><b>配偶可加</b><dl><dt>學歷、語言、加國經驗</dt><dd class=\"ap-fee\">合共最多 40</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>有配偶</dt><dd>主申請人各項上限較低</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>配偶分數高的，可比較誰做主申請人。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>隨行配偶的學歷、語言及加國工作經驗合共最多 40 分；有隨行配偶時，主申請人核心各項上限較低。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "核心因素",
+   "選拔分",
+   "FSW",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">選拔分 <i>FSW points</i></span><span class=\"ap-v tbd\">67 分</span></p><p class=\"ap-en\">67-point grid</p><div class=\"ap-tags\"><span>67 分</span><span>進池</span></div><div class=\"ap-g\"><b>六項因素</b><dl><dt>看甚麼</dt><dd>語言、學歷、經驗、年齡、聘書、適應性</dd><dt>及格</dt><dd class=ap-fee>100 分中 67 分</dd></dl></div><div class=\"ap-g\"><b>之後</b><dl><dt>進池後</dt><dd>按 CRS 排名</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先過 67 分，才談 CRS。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Federal Skilled Worker Program</p><h4>選拔分數</h4><p>六項選拔因素總分 100 分中須取得 67 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html\" target=\"_blank\" rel=\"noopener\">Federal Skilled Worker Program</a></li></ul>"
+   }
+  ],
+  [
+   "勞動融合",
+   "新規總覽",
+   "最多 150",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2026 新規 <i>Labour Market Integration</i></span><span class=\"ap-v ok\">最多 150</span></p><p class=\"ap-en\">Effective 3 Nov 2026</p><div class=\"ap-tags\"><span>二選一</span><span>免 LMIA</span></div><div class=\"ap-g\"><b>LMI 上限</b><dl><dt>單身</dt><dd class=\"ap-fee\">150</dd><dt>有配偶</dt><dd class=\"ap-fee\">140</dd></dl></div><div class=\"ap-g\"><b>計法</b><dl><dt>加國經驗分</dt><dd>或</dd><dt>高薪聘書分</dt><dd class=\"ap-score\">取較高者，不疊加</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有加國高薪經驗或高薪聘書的，分數明顯上升。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 Express Entry 改動</p><h4>重點</h4><p>2026 年 11 月 3 日起，CRS 新增勞動市場融合（LMI）因素，最多 150 分（有配偶 140）；加國工作經驗分與合資格高薪聘書分二選一，取較高者。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 Express Entry 改動</a></li></ul>",
+    "id": "crs"
+   }
+  ],
+  [
+   "勞動融合",
+   "經驗年資",
+   "按年",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2026 新規 <i>Canadian work length</i></span><span class=\"ap-v tbd\">按年</span></p><p class=\"ap-en\">Canadian experience points</p><div class=\"ap-tags\"><span>加國經驗</span><span>年資</span></div><div class=\"ap-g\"><b>單身／有配偶</b><dl><dt>1 年</dt><dd class=\"ap-fee\">40／35</dd><dt>2 年</dt><dd class=\"ap-fee\">53／46</dd><dt>3 年</dt><dd class=\"ap-fee\">64／56</dd><dt>5 年以上</dt><dd class=\"ap-fee\">80／70</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>加國經驗年資分仍在，只是搬進了 LMI。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 Express Entry 改動</p><h4>重點</h4><p>加國工作經驗年資分（無配偶／有配偶）：1 年 40／35，2 年 53／46，3 年 64／56，4 年 72／63，5 年或以上 80／70。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 Express Entry 改動</a></li></ul>"
+   }
+  ],
+  [
+   "勞動融合",
+   "高薪加分",
+   "最多 70",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2026 新規 <i>High-wage bonus</i></span><span class=\"ap-v ok\">最多 70</span></p><p class=\"ap-en\">Bonus on top of work length</p><div class=\"ap-tags\"><span>高薪職業</span><span>滿 12 個月</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>經驗</dt><dd class=\"ap-score\">高薪職業滿 12 個月</dd></dl></div><div class=\"ap-g\"><b>加分</b><dl><dt>中位薪 2 倍以上</dt><dd class=\"ap-fee\">+70</dd><dt>1.5 倍</dt><dd class=\"ap-fee\">+40</dd><dt>1.3 倍</dt><dd class=\"ap-fee\">+20</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>職業本身工資高才算，看 NOC 不看你個人工資。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 Express Entry 改動</p><h4>重點</h4><p>在高薪職業有至少 12 個月加國經驗，可在年資分上再加：職業中位工資達整體平均中位數 2 倍或以上加 70，1.5 倍加 40，1.3 倍加 20。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 Express Entry 改動</a></li></ul>"
+   }
+  ],
+  [
+   "勞動融合",
+   "高薪聘書",
+   "最多 100",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2026 新規 <i>Job offer points</i></span><span class=\"ap-v ok\">最多 100</span></p><p class=\"ap-en\">No LMIA needed</p><div class=\"ap-tags\"><span>聘書</span><span>境外可用</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>2 倍以上</dt><dd class=\"ap-fee\">100</dd><dt>1.5–2 倍</dt><dd class=\"ap-fee\">70</dd><dt>1.3–1.5 倍</dt><dd class=\"ap-fee\">50</dd><dt>非高薪職業</dt><dd class=\"ap-no\">0</dd></dl></div><div class=\"ap-g\"><b>LMIA</b><dl><dt>需要嗎</dt><dd class=\"ap-yes\">不需要；有也不加分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>人在國外，有加國高薪聘書也能加分。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 Express Entry 改動</p><h4>重點</h4><p>合資格高薪職業聘書按職業工資水平加 100、70 或 50 分；不需 LMIA，持有 LMIA 也不額外加分。官員會審核聘書真實性及雇主履行能力。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 Express Entry 改動</a></li></ul>"
+   }
+  ],
+  [
+   "勞動融合",
+   "高薪定義",
+   "看 NOC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2026 新規 <i>High-wage occupation</i></span><span class=\"ap-v tbd\">看 NOC</span></p><p class=\"ap-en\">What counts as high-wage</p><div class=\"ap-tags\"><span>NOC 中位薪</span><span>1.3 倍</span></div><div class=\"ap-g\"><b>定義</b><dl><dt>門檻</dt><dd class=\"ap-score\">該 NOC 全國中位工資 ≥ 整體 1.3 倍</dd><dt>依據</dt><dd>按職業，不按個人職位</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先查自己 NOC 屬不屬高薪職業。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 Express Entry 改動</p><h4>重點</h4><p>高薪職業指該 NOC 在加拿大的中位工資達全體勞動人口平均中位工資 1.3 倍或以上；按 NOC 判斷，不按個人職位。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 Express Entry 改動</a></li></ul>"
+   }
+  ],
+  [
+   "勞動融合",
+   "填表陷阱",
+   "要留意",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2026 新規 <i>Profile form</i></span><span class=\"ap-v no\">要留意</span></p><p class=\"ap-en\">LMIA question in the form</p><div class=\"ap-tags\"><span>profile</span><span>LMIA 題</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>系統</dt><dd class=\"ap-no\">表格未更新</dd><dt>持免 LMIA 聘書</dt><dd class=\"ap-tbd\">LMIA 題仍要答「是」，按官方指示填資料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>填錯會拿不到聘書分，先看官方說明。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 Express Entry 改動</p><h4>重點</h4><p>由於線上 profile 尚未更新，持有免 LMIA 聘書的申請人仍須在 LMIA 問題答「是」，並按官方頁面指示填寫資料。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 Express Entry 改動</a></li></ul>"
+   }
+  ],
+  [
+   "勞動融合",
+   "教授新規",
+   "新增",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2026 新規 <i>Professors · 17 Nov 2026</i></span><span class=\"ap-v ok\">新增</span></p><p class=\"ap-en\">University professors (NOC 41200)</p><div class=\"ap-tags\"><span>NOC 41200</span><span>研究類別</span></div><div class=\"ap-g\"><b>11 月 17 日起</b><dl><dt>大學教授講師</dt><dd class=\"ap-yes\">研究經費、獎助金可計加國經驗</dd><dt>助教研究助理</dt><dd class=\"ap-no\">不再屬研究人員類別</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>大學教職的，留意新規怎麼算經驗。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 Express Entry 改動</p><h4>重點</h4><p>2026 年 11 月 17 日起，大學教授及講師（NOC 41200）可把津貼及研究經費、助學金、獎學金計作加國工作經驗；專上教學及研究助理（NOC 41201）不再符合「有加國經驗的研究人員」類別。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 Express Entry 改動</a></li></ul>"
+   }
+  ],
+  [
+   "技能轉移",
+   "學歷語言",
+   "最多 50",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">技能轉移 <i>Education + language</i></span><span class=\"ap-v tbd\">最多 50</span></p><p class=\"ap-en\">Transferability</p><div class=\"ap-tags\"><span>學歷</span><span>CLB 9</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>四項 CLB 9+</dt><dd class=\"ap-fee\">最多 50</dd><dt>CLB 7+（部分未達 9）</dt><dd class=\"ap-fee\">最多 25</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語言考到 CLB 9，學歷才能發揮全部分數。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>技能轉移最多 100 分：學歷＋語言最多 50（四項 CLB 9 或以上），學歷＋加國經驗最多 50；國外經驗＋語言最多 50（3 年以上且 CLB 9 或以上），國外經驗＋加國經驗最多 50；技工證書＋語言最多 50。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "技能轉移",
+   "學歷經驗",
+   "最多 50",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">技能轉移 <i>Education + Canadian work</i></span><span class=\"ap-v tbd\">最多 50</span></p><p class=\"ap-en\">Transferability</p><div class=\"ap-tags\"><span>學歷</span><span>加國經驗</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>專上學歷＋加國經驗</dt><dd class=\"ap-fee\">最多 50</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>加國經驗越長，學歷分越值錢。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>技能轉移最多 100 分：學歷＋語言最多 50（四項 CLB 9 或以上），學歷＋加國經驗最多 50；國外經驗＋語言最多 50（3 年以上且 CLB 9 或以上），國外經驗＋加國經驗最多 50；技工證書＋語言最多 50。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "技能轉移",
+   "國外語言",
+   "最多 50",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">綜合排名 <i>CRS transferability</i></span><span class=\"ap-v ok\">最多 50</span></p><p class=\"ap-en\">Foreign experience points</p><div class=\"ap-tags\"><span>CRS</span><span>技能轉移</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>1–2 年</dt><dd>13–25 分</dd><dt>3 年以上</dt><dd class=ap-fee>25–50 分</dd><dt>前提</dt><dd>CLB 7 以上或有加國經驗</dd></dl></div><div class=\"ap-g\"><b>上限</b><dl><dt>技能轉移</dt><dd>總共 100 分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語言越高，國外經驗越值錢。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CRS criteria</p><h4>技能可轉移</h4><p>國外工作經驗配合語言或加國經驗，在技能可轉移因素中最多 50 分；該部分總上限 100 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">CRS criteria</a></li></ul>"
+   }
+  ],
+  [
+   "技能轉移",
+   "國外加國",
+   "最多 50",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">技能轉移 <i>Foreign + Canadian work</i></span><span class=\"ap-v tbd\">最多 50</span></p><p class=\"ap-en\">Transferability</p><div class=\"ap-tags\"><span>國外經驗</span><span>加國經驗</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>國外經驗＋加國經驗</dt><dd class=\"ap-fee\">最多 50</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>兩邊都有經驗的，這一組最好拿分。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>技能轉移最多 100 分：學歷＋語言最多 50（四項 CLB 9 或以上），學歷＋加國經驗最多 50；國外經驗＋語言最多 50（3 年以上且 CLB 9 或以上），國外經驗＋加國經驗最多 50；技工證書＋語言最多 50。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "技能轉移",
+   "技工證書",
+   "最多 50",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">技能轉移 <i>Trade certificate + language</i></span><span class=\"ap-v tbd\">最多 50</span></p><p class=\"ap-en\">Transferability</p><div class=\"ap-tags\"><span>技工</span><span>資格證</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>加國技工資格證＋語言</dt><dd class=\"ap-fee\">最多 50</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>技工考了加國證書，另有加分。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>技能轉移最多 100 分：學歷＋語言最多 50（四項 CLB 9 或以上），學歷＋加國經驗最多 50；國外經驗＋語言最多 50（3 年以上且 CLB 9 或以上），國外經驗＋加國經驗最多 50；技工證書＋語言最多 50。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "附加分數",
+   "省提名分",
+   "+600",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">加分 <i>Provincial nomination</i></span><span class=\"ap-v ok\">+600</span></p><p class=\"ap-en\">Provincial Nominee Program</p><div class=\"ap-tags\"><span>省提名</span><span>600 分</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>省提名</dt><dd class=ap-fee>CRS +600</dd><dt>效果</dt><dd class=ap-yes>基本等於拿到邀請</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>各省</dt><dd>要求不同</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數不夠時，省提名是捷徑。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CRS criteria</p><h4>省提名</h4><p>省提名在 CRS 附加分中為 600 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">CRS criteria</a></li></ul>"
+   }
+  ],
+  [
+   "附加分數",
+   "法語加分",
+   "最多 50",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">附加分 <i>French skills</i></span><span class=\"ap-v ok\">最多 50</span></p><p class=\"ap-en\">Additional points</p><div class=\"ap-tags\"><span>NCLC 7</span><span>雙語</span></div><div class=\"ap-g\"><b>四項 NCLC 7+</b><dl><dt>英語 CLB 4 以下</dt><dd class=\"ap-fee\">+25</dd><dt>英語四項 CLB 5+</dt><dd class=\"ap-fee\">+50</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>雙語是最大附加分之一。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>法語四項 NCLC 7 或以上：英語 CLB 4 或以下加 25 分；英語四項 CLB 5 或以上加 50 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "附加分數",
+   "加國學歷",
+   "最多 30",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">附加分 <i>Canadian post-secondary</i></span><span class=\"ap-v ok\">最多 30</span></p><p class=\"ap-en\">Additional points</p><div class=\"ap-tags\"><span>加國畢業</span></div><div class=\"ap-g\"><b>加分</b><dl><dt>1–2 年課程</dt><dd class=\"ap-fee\">+15</dd><dt>3 年以上</dt><dd class=\"ap-fee\">+30</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先讀書再移民的，這一項自動有。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>在加拿大完成的專上教育：1–2 年加 15 分，3 年或以上加 30 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "附加分數",
+   "兄弟姊妹",
+   "+15",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">附加分 <i>Sibling in Canada</i></span><span class=\"ap-v ok\">+15</span></p><p class=\"ap-en\">Additional points</p><div class=\"ap-tags\"><span>公民</span><span>永居</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>兄弟姊妹</dt><dd class=\"ap-score\">18 歲以上、加國公民或永居</dd><dt>加分</dt><dd class=\"ap-fee\">+15</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>親兄弟姊妹在加拿大的別漏填。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：CRS 評分標準</p><h4>重點</h4><p>在加拿大有 18 歲或以上、為公民或永久居民的兄弟姊妹（本人或配偶的），加 15 分。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">IRCC：CRS 評分標準</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "類別一覽",
+   "10 類",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>Category-based selection</i></span><span class=\"ap-v tbd\">10 類</span></p><p class=\"ap-en\">2026 categories</p><div class=\"ap-tags\"><span>新增 5 類</span><span>延續 5 類</span></div><div class=\"ap-g\"><b>延續</b><dl><dt>五類</dt><dd>法語、醫療社服、教育、STEM、技工</dd></dl></div><div class=\"ap-g\"><b>新增</b><dl><dt>五類</dt><dd>加國經驗醫生／研究人員／高管、運輸、技術軍人</dd></dl></div><div class=\"ap-g\"><b>經驗</b><dl><dt>延續類別</dt><dd class=\"ap-score\">3 年內 1 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先看自己 NOC 在不在任何一類。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/attracting-the-worlds-best-talent-to-fill-canadas-labour-gaps-and-build-our-economy.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：2026 類別抽籤公告</p><h4>重點</h4><p>2026 年類別：新增有加國經驗的醫生、研究人員、高級管理人員，以及運輸職業、獲加拿大軍隊聘書的技術軍人；延續法語、醫療社服、教育、STEM、技工。延續類別的經驗要求由 6 個月提高到 1 年（加國或境外、3 年內）。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/attracting-the-worlds-best-talent-to-fill-canadas-labour-gaps-and-build-our-economy.html\" target=\"_blank\" rel=\"noopener\">IRCC：2026 類別抽籤公告</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "法語類",
+   "分數最低",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>French-language proficiency</i></span><span class=\"ap-v ok\">分數最低</span></p><p class=\"ap-en\">Most rounds in 2026</p><div class=\"ap-tags\"><span>NCLC 7</span><span>大批邀請</span></div><div class=\"ap-g\"><b>2026</b><dl><dt>輪數</dt><dd>13 輪</dd><dt>最近</dt><dd class=\"ap-fee\">11 月 25 日 401 分、6,000 人</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>法語到 NCLC 7，分數線比其他類低很多。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry 抽籤結果</p><h4>重點</h4><p>2026 年法語類共 13 輪；11 月 25 日一輪邀請 6,000 人，最低分 401。</p><p>抽籤分數取自 IRCC 每輪公佈結果，經第三方彙整；以 IRCC 官方抽籤頁為準。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry 抽籤結果</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "醫療社服",
+   "470 分左右",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>Health care & social services</i></span><span class=\"ap-v tbd\">470 分左右</span></p><p class=\"ap-en\">Health category</p><div class=\"ap-tags\"><span>護士</span><span>社工</span></div><div class=\"ap-g\"><b>2026</b><dl><dt>分數範圍</dt><dd class=\"ap-fee\">467–475</dd><dt>最近一輪</dt><dd class=\"ap-fee\">9 月 4 日 475 分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>醫護背景的，比綜合抽籤低幾十分。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry 抽籤結果</p><h4>重點</h4><p>2026 年醫療及社會服務類共 3 輪，最低分在 467–475 之間。</p><p>抽籤分數取自 IRCC 每輪公佈結果，經第三方彙整；以 IRCC 官方抽籤頁為準。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry 抽籤結果</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "技工類",
+   "476 分左右",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>Trade occupations</i></span><span class=\"ap-v tbd\">476 分左右</span></p><p class=\"ap-en\">Trades category</p><div class=\"ap-tags\"><span>電工</span><span>焊工</span></div><div class=\"ap-g\"><b>2026</b><dl><dt>分數範圍</dt><dd class=\"ap-fee\">476–477</dd><dt>最近一輪</dt><dd class=\"ap-fee\">10 月 1 日</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>廚師</dt><dd class=\"ap-no\">2026 年已移出技工類</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>技工類分數穩定，廚師不再適用。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry 抽籤結果</p><h4>重點</h4><p>2026 年技工類共 2 輪，最低分 476–477；廚師已從 2026 年技工類名單移除。</p><p>抽籤分數取自 IRCC 每輪公佈結果，經第三方彙整；以 IRCC 官方抽籤頁為準。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry 抽籤結果</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "STEM類",
+   "547 分",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>STEM occupations</i></span><span class=\"ap-v no\">547 分</span></p><p class=\"ap-en\">First STEM round since 2024</p><div class=\"ap-tags\"><span>理工</span><span>軟件</span></div><div class=\"ap-g\"><b>2026</b><dl><dt>輪數</dt><dd>1 輪</dd><dt>11 月 26 日</dt><dd class=\"ap-fee\">547 分、600 人</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>STEM 類分數反而比 CEC 高，別指望它降分。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry 抽籤結果</p><h4>重點</h4><p>2026 年 STEM 類只有 11 月 26 日一輪，邀請 600 人，最低分 547，是 2024 年 4 月後首次 STEM 抽籤。</p><p>抽籤分數取自 IRCC 每輪公佈結果，經第三方彙整；以 IRCC 官方抽籤頁為準。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry 抽籤結果</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "CEC抽籤",
+   "507–523",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>Canadian Experience Class</i></span><span class=\"ap-v tbd\">507–523</span></p><p class=\"ap-en\">CEC rounds in 2026</p><div class=\"ap-tags\"><span>加國經驗</span><span>綜合</span></div><div class=\"ap-g\"><b>2026</b><dl><dt>分數範圍</dt><dd class=\"ap-fee\">約 507–523</dd></dl></div><div class=\"ap-g\"><b>比較</b><dl><dt>除 STEM 外</dt><dd class=\"ap-yes\">各類別線都低於 CEC</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只靠 CEC 要 500 分以上，類別抽籤是捷徑。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry 抽籤結果</p><h4>重點</h4><p>2026 年 CEC 抽籤最低分約在 507–523 之間；除 STEM 外，各類別抽籤分數線都低於這個範圍。</p><p>抽籤分數取自 IRCC 每輪公佈結果，經第三方彙整；以 IRCC 官方抽籤頁為準。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry 抽籤結果</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "省提名輪",
+   "+600 後",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>PNP rounds</i></span><span class=\"ap-v ok\">+600 後</span></p><p class=\"ap-en\">Provincial nominee draws</p><div class=\"ap-tags\"><span>省提名</span><span>600 分</span></div><div class=\"ap-g\"><b>2026</b><dl><dt>輪數</dt><dd>約 22 輪</dd><dt>11 月 23 日</dt><dd class=\"ap-fee\">673 分、1,999 人</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>拿到省提名基本等於拿到邀請。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry 抽籤結果</p><h4>重點</h4><p>11 月 23 日省提名輪邀請 1,999 人，最低分 673（已含省提名 600 分），為 2026 年省提名輪最低。</p><p>抽籤分數取自 IRCC 每輪公佈結果，經第三方彙整；以 IRCC 官方抽籤頁為準。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry 抽籤結果</a></li></ul>"
+   }
+  ],
+  [
+   "抽籤類別",
+   "池中分佈",
+   "23.9 萬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽籤 <i>Pool</i></span><span class=\"ap-v tbd\">23.9 萬</span></p><p class=\"ap-en\">Candidates in the pool</p><div class=\"ap-tags\"><span>排隊人數</span></div><div class=\"ap-g\"><b>截至 11 月 22 日</b><dl><dt>池中人數</dt><dd class=\"ap-fee\">238,692</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>池子很大，先算清自己落在哪一段。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · IRCC：Express Entry 抽籤結果</p><h4>重點</h4><p>截至 2026 年 11 月 22 日，Express Entry 池中共 238,692 份檔案。</p><p>抽籤分數取自 IRCC 每輪公佈結果，經第三方彙整；以 IRCC 官方抽籤頁為準。</p><p class=\"cd-source\">核對：2026-12-06。以下為官方公開資料的中文摘要，非官方譯文；以申請時官方公佈為準。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html\" target=\"_blank\" rel=\"noopener\">IRCC：Express Entry 抽籤結果</a></li></ul>"
+   }
+  ]
+ ]
+}
