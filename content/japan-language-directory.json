@@ -1,2739 +1,2695 @@
 {
- "path": "/zh/language-school-alliance/japan/",
- "route": "/zh/language-school-alliance/japan",
- "file": "zh/language-school-alliance/japan/index.html",
- "directory": {
-  "title": "全部語校",
-  "subtitle": "按地區分區：東京、名古屋、大阪、京都、福岡、沖繩等地日語學校，每校附官方或日振協名錄連結與中文詳情。",
-  "searchPlaceholder": "學校、城市",
-  "tipLabel": "選校順序",
-  "tip": "先定目的與時長 → 選城市 → 看名錄的學費、入學月份與國籍比例 → 向校方索取當期報價。精選名單，非完整名冊；核對日期 2026-12-04。",
-  "groupTitle": "全部學校與指南",
-  "tabs": [
-   {
-    "id": "kanto",
-    "label": "關東"
-   },
-   {
-    "id": "chubu",
-    "label": "中部"
-   },
-   {
-    "id": "kansai",
-    "label": "關西"
-   },
-   {
-    "id": "other",
-    "label": "其他"
-   },
-   {
-    "id": "guide",
-    "label": "指南"
-   }
-  ],
-  "cards": [
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "KAI",
-    "chips": [
-     "新宿區",
-     "一般日語",
-     "短期可選"
-    ],
-    "desc": "<p><b>KAI Japanese Language School</b>｜東京的日語學校，提供一般日語及短期相關選項。可按日常溝通或較長期學習目的比較。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.kaij.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>東京的日語學校，提供一般日語及短期相關選項。可按日常溝通或較長期學習目的比較。</li><li>日振協名錄另列學費、入學月份及學生國籍人數：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=117\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp1"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 日暮里",
-    "title": "赤門會",
-    "chips": [
-     "荒川區",
-     "升學就業",
-     "長期"
-    ],
-    "desc": "<p><b>Akamonkai Japanese Language School</b>｜位於東京日暮里的日語學校，提供長期日語及升學／就業準備相關課程。住宿支援與入學材料依所選課程確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.akamonkai.ac.jp/english/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>位於東京日暮里的日語學校，提供長期日語及升學／就業準備相關課程。住宿支援與入學材料依所選課程確認。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp2"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "新宿日語",
-    "chips": [
-     "新宿區",
-     "非全日制",
-     "考試"
-    ],
-    "desc": "<p><b>Shinjuku Japanese Language Institute</b>｜東京新宿的日語學習，包含一般日語、考試及短期選項，亦有非全日制班別。按上課頻率選擇。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.sng.ac.jp/en/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>東京新宿的日語學習，包含一般日語、考試及短期選項，亦有非全日制班別。按上課頻率選擇。</li><li>日振協名錄另列學費、入學月份及學生國籍人數：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=132\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp3"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京",
-    "title": "九段學院",
-    "chips": [
-     "千代田區",
-     "文化課程",
-     "短期"
-    ],
-    "desc": "<p><b>Kudan Institute of Japanese Language & Culture</b>｜一般及短期日語，亦有語言與文化、漫畫等內容結合的課程。不同專題班的日期與最低程度須另查。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.kudan-japanese-school.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>一般及短期日語，亦有語言與文化、漫畫等內容結合的課程。不同專題班的日期與最低程度須另查。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp4"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京都",
-    "title": "ARC東京",
-    "chips": [
-     "東京都",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ARC Tokyo Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.arc.ac.jp/Tokyo/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp5"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京都",
-    "title": "東京工學",
-    "chips": [
-     "東京都",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Tokyo Kogakuin Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.technos-jpschool.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp6"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京都",
-    "title": "青山國際",
-    "chips": [
-     "東京都",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Aoyama International Education Institute</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.aoyama-international.com/en/institute-outline.html"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp7"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京都",
-    "title": "國書日語",
-    "chips": [
-     "東京都",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Kokusho Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.kokusho-edu.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp8"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "TCJ",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>TCJ日本語學院留學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=176"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp9"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "精英日語",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>エリート日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=125"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp10"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "東京國際",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>東京國際日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=102"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp11"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "新宿御苑",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>新宿御苑學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=103"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp12"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "KCP",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ＫＣＰ地球市民日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=104"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp13"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "東新宿",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>東新宿日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=105"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp14"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "日東國際",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>日本東京國際學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=555"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp15"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "早稻言語",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>早稻田言語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=237"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp16"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "早稻EDU",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>早稻田EDU日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=139"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp17"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "吉田日語",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ヨシダ日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=116"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp18"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "Unitas",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ユニタス日本語學校東京校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=118"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp19"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "Midream",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ミッドリーム日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=121"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp20"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "東京世界",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>東京ワールド日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=131"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp21"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "SAM教育",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>サム教育學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=123"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp22"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "新宿平和",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>新宿平和日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=127"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp23"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "行知學園",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>行知學園日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=508"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp24"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "行知馬場",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>行知學園日本語學校高田馬場校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=597"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp25"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "新世界",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>新世界語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=566"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp26"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "育秀國際",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>育秀國際語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=651"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp27"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "JASSO東京",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>日本學生支援機構東京日本語教育センター</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=128"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp28"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "三峰日語",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ミツミネキャリアアカデミー 日本語コース</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=130"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp29"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "東日研",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>東京日本語硏究所</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=630"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp30"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "精英願景",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>エリートビジョン日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=640"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp31"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "東進語言",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>東進ランゲージスクール</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=138"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp32"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "Human東京",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ヒューマンアカデミー日本語學校東京校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=140"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp33"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "早稻外語",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>早稻田外語專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=141"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp34"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "澀谷外語",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>澁谷外語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=593"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp35"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "東京 新宿區",
-    "title": "ECC新宿",
-    "chips": [
-     "新宿區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ECC日本語學院 新宿校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=574"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp36"
-   },
-   {
-    "tab": "kanto",
-    "group": "kanto",
-    "region": "茨城縣",
-    "title": "日立櫻",
-    "chips": [
-     "茨城縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Hitachi Sakura Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "http://www.hitachi-sakura.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp37"
-   },
-   {
-    "tab": "kanto",
-    "group": "kanto",
-    "region": "茨城縣",
-    "title": "大洗學院",
-    "chips": [
-     "茨城縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Orai International Exchange Academy</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.oarai-academy.com/index.html"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp38"
-   },
-   {
-    "tab": "kanto",
-    "group": "kanto",
-    "region": "埼玉縣",
-    "title": "深谷外語",
-    "chips": [
-     "埼玉縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Fukaya International Foreign Languages Academy</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://fukayakgg.academy/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp39"
-   },
-   {
-    "tab": "kanto",
-    "group": "kanto",
-    "region": "埼玉縣",
-    "title": "浦和國際",
-    "chips": [
-     "埼玉縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Urawa International Education Center</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://uiec.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp40"
-   },
-   {
-    "tab": "kanto",
-    "group": "kanto",
-    "region": "千葉縣",
-    "title": "Meiyuu",
-    "chips": [
-     "千葉縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Meiyuu Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://meiyuu-jls.com/us/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp41"
-   },
-   {
-    "tab": "chubu",
-    "group": "chubu",
-    "region": "長野 上田市",
-    "title": "ISI長野",
-    "chips": [
-     "長野縣",
-     "短期兩週起",
-     "宿舍"
-    ],
-    "desc": "<p><b>ISI 長野校｜長野商務外語專門學校</b>｜短期一般日語兩週起。學生宿舍共用廚房、浴室及廁所；家庭同住與陪同者入住須向校方確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.isi-education.com/school/campus/nagano/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>短期一般日語兩週起。學生宿舍共用廚房、浴室及廁所；家庭同住與陪同者入住須向校方確認。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp42"
-   },
-   {
-    "tab": "chubu",
-    "group": "chubu",
-    "region": "長野 上田市",
-    "title": "MANABI",
-    "chips": [
-     "長野縣",
-     "短期",
-     "住宿"
-    ],
-    "desc": "<p><b>MANABI 外語學院｜長野校</b>｜提供日語學習及短期課程資訊；開班日期、年齡條件、住宿與家庭同行安排按個案查詢。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.manabi.co.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>提供日語學習及短期課程資訊；開班日期、年齡條件、住宿與家庭同行安排按個案查詢。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp43"
-   },
-   {
-    "tab": "chubu",
-    "group": "chubu",
-    "region": "長野 長野市",
-    "title": "長野21",
-    "chips": [
-     "長野市",
-     "短期旁聽",
-     "家庭同行"
-    ],
-    "desc": "<p><b>長野21日本語學院</b>｜位於長野市。短期旁聽、家庭同行及住宿是否可安排，須先向校方確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nagano21jp.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>位於長野市。短期旁聽、家庭同行及住宿是否可安排，須先向校方確認。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp44"
-   },
-   {
-    "tab": "chubu",
-    "group": "chubu",
-    "region": "靜岡縣",
-    "title": "靜岡國際",
-    "chips": [
-     "靜岡縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Shizuoka International School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "http://www.sins.co.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp45"
-   },
-   {
-    "tab": "chubu",
-    "group": "chubu",
-    "region": "愛知 岡崎市",
-    "title": "Yamasa",
-    "chips": [
-     "岡崎市",
-     "長期",
-     "成人多"
-    ],
-    "desc": "<p><b>Yamasa Institute</b>｜岡崎的日語教學機構，設較長期日語學習。學校公布的招生梯次與制度調整需按當期申請資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.yamasa.org/en/home/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>岡崎的日語教學機構，設較長期日語學習。學校公布的招生梯次與制度調整需按當期申請資料確認。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp46"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "名古國際",
-    "chips": [
-     "名古屋市",
-     "升學課程",
-     "有宿舍"
-    ],
-    "desc": "<p><b>Nagoya International School of Japanese Language</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=298"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><strong>名錄數據摘要（2025 年 7 月更新）</strong></p><ul><li>名古屋市昭和區，2003 年開始日語教育，收容定員 158 人，兩部制上課。</li><li>課程：大學升學 1 年 9 個月（7 月入學，總額約 121.75 萬日圓）、2 年（4 月入學，總額約 136.6 萬日圓）。</li><li>宿舍月租約 2.3 萬至 4.5 萬日圓；在讀以越南、尼泊爾、菲律賓、緬甸學生較多。</li></ul><p>校方網站：<a href=\"http://nagoyais.com/\" target=\"_blank\" rel=\"noopener\">nagoyais.com</a></p><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp47"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "中部日本",
-    "chips": [
-     "名古屋",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Central Japan Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "http://cj-manabi.nagoya/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp48"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知",
-    "title": "SPC",
-    "chips": [
-     "愛知縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>SPC Japanese College</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.spcjapan.me/jp-school"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp49"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "YWCA",
-    "chips": [
-     "名古屋",
-     "成人課程",
-     "非營利"
-    ],
-    "desc": "<p><b>Nagoya YWCA School of Japanese Language</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://ywca.nagoya/en/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp50"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "名經會計",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>名古屋經營會計專門學校日本語科</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=284"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp51"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "JP教育",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>JPエデュケーション</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=580"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp52"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "NorthRiver",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ノースリバー日本語スクール</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=291"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp53"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "福德日語",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>名古屋福德日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=288"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp54"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "愛知國際",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>愛知國際學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=294"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp55"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "名古SKY",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>名古屋ＳＫＹ日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=286"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp56"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "上山學院",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>上山學院日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=295"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp57"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "ECC名古屋",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ECC日本語學院名古屋校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=296"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp58"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "ARMS",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ＡＲＭＳ日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=297"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp59"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 名古屋市",
-    "title": "ASAHI",
-    "chips": [
-     "名古屋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ASAHI文化學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=533"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp60"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 豐橋市",
-    "title": "豐橋日語",
-    "chips": [
-     "豐橋市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>豐橋日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=549"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp61"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 岡崎市",
-    "title": "岡崎日語",
-    "chips": [
-     "岡崎市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>岡崎日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=542"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp62"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 犬山市",
-    "title": "名古教育",
-    "chips": [
-     "犬山市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>名古屋教育學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=303"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp63"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 新城市",
-    "title": "Koubun",
-    "chips": [
-     "新城市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>コウブンインターナショナル</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=305"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp64"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 知立市",
-    "title": "H&A",
-    "chips": [
-     "知立市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>H&A日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=639"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp65"
-   },
-   {
-    "tab": "chubu",
-    "group": "aichi",
-    "region": "愛知 岩倉市",
-    "title": "愛知言葉",
-    "chips": [
-     "岩倉市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>あいちコトノハ學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=545"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp66"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪",
-    "title": "ECC國際",
-    "chips": [
-     "大阪",
-     "長短期",
-     "專門學校"
-    ],
-    "desc": "<p><b>ECC Kokusai College of Foreign Languages</b>｜大阪 ECC 國際外語專門學校的日本語學科，設長期及短期課程。按學習目的與修讀時間查詢入學材料。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "http://japan.ecc.ac.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>大阪 ECC 國際外語專門學校的日本語學科，設長期及短期課程。按學習目的與修讀時間查詢入學材料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp67"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪",
-    "title": "SEIFU",
-    "chips": [
-     "大阪府",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>SEIFU Institute of Information Technology</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://jsus.info/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp68"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪",
-    "title": "WELL",
-    "chips": [
-     "大阪府",
-     "長期",
-     "照護方向"
-    ],
-    "desc": "<p><b>WELL Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "http://www.healthcare-jinzai.or.jp/japanese-school/school_info.html"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp69"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 都島區",
-    "title": "OnePurpose",
-    "chips": [
-     "都島區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ワン・パーパス國際學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=321"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp70"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 此花區",
-    "title": "大阪國教",
-    "chips": [
-     "此花區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪國際教育學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=323"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp71"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 西區",
-    "title": "Clover",
-    "chips": [
-     "西區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>クローバー學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=326"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp72"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 天王寺區",
-    "title": "JASSO大阪",
-    "chips": [
-     "天王寺區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>日本學生支援機構大阪日本語教育センター</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=327"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp73"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 天王寺區",
-    "title": "日中語學",
-    "chips": [
-     "天王寺區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>日中語學專門學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=351"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp74"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 天王寺區",
-    "title": "蘆屋國際",
-    "chips": [
-     "天王寺區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>蘆屋國際學院大阪校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=329"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp75"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 天王寺區",
-    "title": "YMCA大阪",
-    "chips": [
-     "天王寺區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪YMCA學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=330"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp76"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 浪速區",
-    "title": "YELL",
-    "chips": [
-     "浪速區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>エール學園日本語教育學科</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=333"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp77"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 生野區",
-    "title": "大阪太陽",
-    "chips": [
-     "生野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪太陽言語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=633"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp78"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 生野區",
-    "title": "向日葵",
-    "chips": [
-     "生野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ひまわり大阪日本語學園</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=610"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp79"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 生野區",
-    "title": "海風學舎",
-    "chips": [
-     "生野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>アジアハウス附屬海風日本語學舎</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=341"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp80"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 阿倍野區",
-    "title": "阿倍野",
-    "chips": [
-     "阿倍野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>阿倍野日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=557"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp81"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 阿倍野區",
-    "title": "文林學院",
-    "chips": [
-     "阿倍野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>文林學院 日本語科</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=342"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp82"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 住吉區",
-    "title": "Seigan",
-    "chips": [
-     "住吉區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>せいがん日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=605"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp83"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 住吉區",
-    "title": "SevenStars",
-    "chips": [
-     "住吉區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Seven Stars 日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=660"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp84"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 淀川區",
-    "title": "大阪高科",
-    "chips": [
-     "淀川區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪ハイテクノロジー專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=346"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp85"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 淀川區",
-    "title": "櫻言葉",
-    "chips": [
-     "淀川區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>櫻ことのは日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=569"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp86"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 住之江區",
-    "title": "GK日語",
-    "chips": [
-     "住之江區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>GK日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=612"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp87"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 平野區",
-    "title": "大阪日語",
-    "chips": [
-     "平野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪日本語アカデミー</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=495"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp88"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 平野區",
-    "title": "大阪南",
-    "chips": [
-     "平野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪みなみ日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=347"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp89"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 平野區",
-    "title": "SANWA",
-    "chips": [
-     "平野區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>SANWA外國語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=516"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp90"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 中央區",
-    "title": "京進大阪",
-    "chips": [
-     "中央區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>京進ランゲージアカデミー大阪中央校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=28"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp91"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 中央區",
-    "title": "Human大阪",
-    "chips": [
-     "中央區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ヒューマンアカデミー日本語學校大阪校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=353"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp92"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 中央區",
-    "title": "ISI大阪",
-    "chips": [
-     "中央區",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ISIランゲージスクール大阪校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=224"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp93"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 堺市",
-    "title": "新亞國際",
-    "chips": [
-     "堺市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>新亞國際語言學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=354"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp94"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 堺市",
-    "title": "Daiwa",
-    "chips": [
-     "堺市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ダイワアカデミー</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=355"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp95"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 堺市",
-    "title": "大阪國際",
-    "chips": [
-     "堺市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪國際アカデミー南キャンパス</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=656"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp96"
-   },
-   {
-    "tab": "kansai",
-    "group": "osaka",
-    "region": "大阪 堺市",
-    "title": "Frontier",
-    "chips": [
-     "堺市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>大阪フロンティア日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=515"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp97"
-   },
-   {
-    "tab": "kansai",
-    "group": "kyoto",
-    "region": "京都",
-    "title": "京都日語",
-    "chips": [
-     "京都市",
-     "老牌",
-     "長短期"
-    ],
-    "desc": "<p><b>Kyoto Japanese Language School</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://kjls.or.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li><li>日振協名錄另列學費、入學月份及學生國籍人數：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=310\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp98"
-   },
-   {
-    "tab": "kansai",
-    "group": "kyoto",
-    "region": "京都",
-    "title": "日語中心",
-    "chips": [
-     "京都市",
-     "長期",
-     "小班"
-    ],
-    "desc": "<p><b>Nihongo Center</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://nihongo-center.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li><li>日振協名錄另列學費、入學月份及學生國籍人數：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=315\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp99"
-   },
-   {
-    "tab": "kansai",
-    "group": "kyoto",
-    "region": "京都 京都市",
-    "title": "京都文化",
-    "chips": [
-     "京都市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>京都文化日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=313"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp100"
-   },
-   {
-    "tab": "kansai",
-    "group": "kyoto",
-    "region": "京都 京都市",
-    "title": "京都民際",
-    "chips": [
-     "京都市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>京都民際日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=317"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp101"
-   },
-   {
-    "tab": "kansai",
-    "group": "kyoto",
-    "region": "京都 京都市",
-    "title": "京都勵學",
-    "chips": [
-     "京都市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>京都勵學國際學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=319"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp102"
-   },
-   {
-    "tab": "kansai",
-    "group": "kyoto",
-    "region": "兵庫",
-    "title": "Sochi",
-    "chips": [
-     "兵庫縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Sochi International Academy</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "http://sochi-nihongo.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp103"
-   },
-   {
-    "tab": "kansai",
-    "group": "kyoto",
-    "region": "兵庫",
-    "title": "AMA",
-    "chips": [
-     "兵庫縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>AMA Japan College</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.amajc.ac.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp104"
-   },
-   {
-    "tab": "other",
-    "group": "north",
-    "region": "北海道 札幌",
-    "title": "北海學院",
-    "chips": [
-     "札幌",
-     "短期",
-     "文化活動"
-    ],
-    "desc": "<p><b>Hokkaido Japanese Language Academy</b>｜札幌的短期日語與文化課程。可按上課週數與活動安排比較北海道學習體驗。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://japanese-languageschool.com/hokkaido/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>札幌的短期日語與文化課程。可按上課週數與活動安排比較北海道學習體驗。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp105"
-   },
-   {
-    "tab": "other",
-    "group": "north",
-    "region": "北海道 函館市",
-    "title": "理知函館",
-    "chips": [
-     "函館市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>理知の杜日本語學校函館校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=573"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp106"
-   },
-   {
-    "tab": "other",
-    "group": "north",
-    "region": "北海道 東川町",
-    "title": "東川國際",
-    "chips": [
-     "東川町",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>東川國際文化福祉專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=499"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp107"
-   },
-   {
-    "tab": "other",
-    "group": "north",
-    "region": "宮城 仙台市",
-    "title": "環球學習",
-    "chips": [
-     "仙台市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>環球日本語學習院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=591"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp108"
-   },
-   {
-    "tab": "other",
-    "group": "north",
-    "region": "宮城 仙台市",
-    "title": "理知仙台",
-    "chips": [
-     "仙台市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>理知の杜日本語學校仙臺校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=570"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp109"
-   },
-   {
-    "tab": "other",
-    "group": "north",
-    "region": "宮城 仙台市",
-    "title": "國際學院",
-    "chips": [
-     "仙台市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>國際アカデミーランゲージスクール</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=611"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp110"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "島根",
-    "title": "花丸島根",
-    "chips": [
-     "島根縣",
-     "長期",
-     "小城市"
-    ],
-    "desc": "<p><b>Hanamaru Japanese Language School Shimane</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://en.hanamarujapan.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp111"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 廣島市",
-    "title": "Trinity",
-    "chips": [
-     "廣島市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>トリニティカレッジ廣島醫療福祉專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=565"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp112"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 廣島市",
-    "title": "YMCA廣島",
-    "chips": [
-     "廣島市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>廣島ＹＭＣＡ專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=394"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp113"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 廣島市",
-    "title": "廣島醫福",
-    "chips": [
-     "廣島市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>廣島國際醫療福祉專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=643"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp114"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 廣島市",
-    "title": "IGL",
-    "chips": [
-     "廣島市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>IGL醫療福祉專門學校日本語學科</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=396"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp115"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 三原市",
-    "title": "三原外語",
-    "chips": [
-     "三原市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>學校法人山中學園 三原國際外語學院日本語科</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=398"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp116"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 福山市",
-    "title": "廣島商務",
-    "chips": [
-     "福山市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>專門學校廣島國際ビジネスカレッジ</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=402"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp117"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 東廣島市",
-    "title": "HLA日語",
-    "chips": [
-     "東廣島市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>HLA日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=548"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp118"
-   },
-   {
-    "tab": "other",
-    "group": "west",
-    "region": "廣島 東廣島市",
-    "title": "HLA學院",
-    "chips": [
-     "東廣島市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>HLA學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=582"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp119"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "熊本",
-    "title": "COTO",
-    "chips": [
-     "熊本縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>COTO College</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.coto.ac.jp/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp120"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩",
-    "title": "Gores",
-    "chips": [
-     "沖繩縣",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>Japan Institute of Culture & Economics by Gores Academy</b>｜日語教育機構，長期課程及入學月份按校方當期招生資料確認。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://gores.ac.jp/en/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>日語教育機構；課程、入學月份及費用向校方索取當期資料。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp121"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 北九州市",
-    "title": "北九日語",
-    "chips": [
-     "北九州市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>日本語學學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=601"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp122"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 福岡市",
-    "title": "麻生外語",
-    "chips": [
-     "福岡市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>麻生外語觀光＆ブライダル專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=418"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp123"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 福岡市",
-    "title": "福岡國土",
-    "chips": [
-     "福岡市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>福岡國土建設專門學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=618"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp124"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 福岡市",
-    "title": "英數學舘",
-    "chips": [
-     "福岡市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>九州英數學舘國際言語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=642"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp125"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 福岡市",
-    "title": "亞洲日語",
-    "chips": [
-     "福岡市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>アジア日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=429"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp126"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 久留米市",
-    "title": "久留國際",
-    "chips": [
-     "久留米市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>くるめ國際交流學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=659"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp127"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 久留米市",
-    "title": "久留米塾",
-    "chips": [
-     "久留米市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>專修學校久留米ゼミナール</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=613"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp128"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "福岡 新宮町",
-    "title": "櫻花日語",
-    "chips": [
-     "新宮町",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>さくら日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=438"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp129"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 那霸市",
-    "title": "SciTec",
-    "chips": [
-     "那霸市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>學校法人南星學園サイ・テク・カレッジ那霸</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=592"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp130"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 那霸市",
-    "title": "IT沖繩",
-    "chips": [
-     "那霸市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>學校法人フジ學園專門學校ITカレッジ沖繩</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=599"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp131"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 那霸市",
-    "title": "JCS",
-    "chips": [
-     "那霸市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>沖繩JCS學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=453"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp132"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 那霸市",
-    "title": "國際語文",
-    "chips": [
-     "那霸市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>國際言語文化センター附屬日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=455"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp133"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 那霸市",
-    "title": "日亞外語",
-    "chips": [
-     "那霸市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>日亞外語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=456"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp134"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 宜野灣市",
-    "title": "異文化",
-    "chips": [
-     "宜野灣市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>異文化間コミュニケーションセンター附屬日本語學校</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=502"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp135"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 浦添市",
-    "title": "JSL",
-    "chips": [
-     "浦添市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>J S L日本アカデミー</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=458"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp136"
-   },
-   {
-    "tab": "other",
-    "group": "kyushu",
-    "region": "沖繩 那霸市",
-    "title": "LifeJunior",
-    "chips": [
-     "那霸市",
-     "長期",
-     "升學"
-    ],
-    "desc": "<p><b>ライフジュニア日本語學院</b>｜日振協會員日語學校，設長期日語及升學課程；學費、入學月份與學生國籍構成見名錄頁。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=586"
-    },
-    "more": "<p><strong>日振協名錄可查</strong></p><ul><li>入學資格、選考方式（書面、面試、經費支付人面談等）。</li><li>課程與入學月份、各課程學費總額、宿舍月租。</li><li>在讀學生國籍人數、日語能力考與留學試成績、畢業生升學去向。</li></ul><p><small>來源：日本語教育振興協會（日振協）日本語教育機關名錄。核對：2026-12-04。中文摘要，非官方譯文；招生、學費及名額以校方當期資料為準。</small></p>",
-    "id": "jp137"
-   },
-   {
-    "tab": "kanto",
-    "group": "tokyo",
-    "region": "多城市",
-    "title": "Genki",
-    "chips": [
-     "東京京都",
-     "福岡名古屋",
-     "短期"
-    ],
-    "desc": "<p><b>Genki Japanese and Culture School</b>｜在東京、京都、福岡及名古屋提供日語與文化學習選項。課程供應按校區確認，適合比較短期沉浸式學習。</p>",
-    "badge": "短期",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.genkijacs.com/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><ul><li>在東京、京都、福岡及名古屋提供日語與文化學習選項。課程供應按校區確認，適合比較短期沉浸式學習。</li></ul><p><small>來源：校方官網／Study in Japan 機構資料。核對：2026-12-04。開課、學費及名額以校方為準。</small></p>",
-    "id": "jp138"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "選校",
-    "title": "先定目的",
-    "chips": [
-     "日常溝通",
-     "考試",
-     "升學"
-    ],
-    "desc": "<p>先確定學日語是為了日常溝通、考日語能力試、升學，還是短期文化體驗，再比較城市、每週課時、開課日期與住宿。</p>",
-    "note": "剛開始比較學校",
-    "noteLabel": "適合",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/japanese-language-schools/"
-    },
-    "more": "<ul><li>短期（數週至三個月內）多以短期停留身份上課，課程較彈性。</li><li>長期升學課程（約 1 年至 2 年）一般 4、7、10、1 月入學，需辦留學簽證。</li><li>大城市學校多、選擇廣；地方城市生活費較低、華人較少。</li></ul><p><small>來源：Study in Japan 日語學校介紹。核對：2026-12-04。</small></p>",
-    "id": "jp139"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "大人選校",
-    "title": "大齡學員",
-    "chips": [
-     "三十歲以上",
-     "國籍比例",
-     "試聽"
-    ],
-    "desc": "<p>三四十歲以上想找同齡同學：直接問校方班上年齡層、國籍比例，能否試聽。短期班、半天班、歐美學生多的學校，成人學員通常較多。</p>",
-    "note": "年齡較大、想找同齡同學",
-    "noteLabel": "適合",
-    "more": "<ul><li>日振協名錄頁列有各校在讀學生國籍人數，可先看國籍構成。</li><li>長期升學課程以應屆或二十多歲學生為主；以興趣、生活或工作為目的，可看短期或非全日制課程。</li><li>換校前先拿到新學校錄取，再按入管規定辦手續。</li></ul><p><small>來源：日振協名錄、校方資料。核對：2026-12-04。</small></p>",
-    "id": "jp140"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "費用清單",
-    "title": "費用清單",
-    "chips": [
-     "課程",
-     "住宿",
-     "行前"
-    ],
-    "desc": "<p>報價分四塊比：課程（課時、週數、報名費、教材）、住宿（房型、餐食、押金、安排費）、生活（交通、餐飲、電話）、行前（機票、保險、翻譯、簽證）。</p>",
-    "more": "<ul><li>課程：每週課時、單節分鐘數、總週數、報名費與教材。</li><li>住宿：房型、餐食、入住日期、押金及安排費。</li><li>生活：當地交通、餐飲、電話及個人開支。</li><li>行前：機票、保險、翻譯、簽證官費與簽證中心等第三方費用。</li></ul><p><small>來源：OTC 語校申請資料（原 Notion 中文資料）。核對：2026-12-04。</small></p>",
-    "id": "jp141"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "延期退費",
-    "title": "延期退費",
-    "chips": [
-     "書面條款",
-     "簽證被拒",
-     "轉梯次"
-    ],
-    "desc": "<p>延期、取消入學或簽證未獲批時，請校方書面列明各項費用能否退、申請期限及所需文件；延期者索取新梯次費用單，並確認已付款項能否轉用。</p>",
-    "more": "<ul><li>向校方索取當期費用單，確認學費涵蓋的月份、入學金、教材、住宿押金及付款期限。</li><li>另列機票、保險、交通和生活費，再比較總預算。</li></ul><p><small>來源：OTC 語校申請資料。核對：2026-12-04。</small></p>",
-    "id": "jp142"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "申請材料",
-    "title": "申請材料",
-    "chips": [
-     "年齡程度",
-     "開課月份",
-     "預算"
-    ],
-    "desc": "<p>初次諮詢請提供年齡、日語程度、預計開課月份、學習週數、住宿偏好與總預算。正式報名通常要填申請表並提供身分資料。</p>",
-    "more": "<ul><li>長期課程常見：學歷證明、日語學習證明、經費支付人資料及存款證明。</li><li>學術銜接、長期或未成年課程可能另有成績、程度測試、監護等要求，按校方清單準備。</li></ul><p><small>來源：OTC 語校申請資料、校方招生簡章。核對：2026-12-04。</small></p>",
-    "id": "jp143"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "長期留學",
-    "title": "長期留學",
-    "chips": [
-     "留學簽證",
-     "在留資格",
-     "四期入學"
-    ],
-    "desc": "<p>以「留學」身份赴日讀長期課程，由學校向入管局申請在留資格認定證明書，獲發後再到使領館辦簽證。先確認所選課程能否受理。</p>",
-    "badge": "簽證",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.moj.go.jp/isa/03_00195.html"
-    },
-    "more": "<ul><li>日本語教育機構分「認定日本語教育機關」（文部科學大臣認定）和「告示日本語教育機關」（法務大臣告示）。</li><li>認定機構的課程分留學、就勞、生活三類；不是每所都設就勞課程。</li></ul><p><small>來源：出入國在留管理廳。核對：2026-12-04。</small></p>",
-    "id": "jp144"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "申請流程",
-    "title": "申請流程",
-    "chips": [
-     "四步",
-     "逐校確認",
-     "錄取"
-    ],
-    "desc": "<p>一、告訴我們時間與預算，選出合適課程；二、核對報價、名額、住宿、付款及取消條款；三、按該校流程協助遞交，確認錄取與付款；四、整理入學、簽證及行前材料。</p>",
-    "more": "<ul><li>簽證資格與結果由主管機關決定。</li><li>各校接受代辦或自行申請的程序不同，申請前逐校確認。</li></ul><p><small>來源：OTC 語校申請資料。核對：2026-12-04。</small></p>",
-    "id": "jp145"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "免費代辦",
-    "title": "免費代辦",
-    "chips": [
-     "選校免費",
-     "逐校確認",
-     "第三方另付"
-    ],
-    "desc": "<p>初次選校及預算梳理免費。合作院校的申請代辦及簽證材料協助免收服務費；學校、政府及第三方費用另付。非合作院校委託前先確認。</p>",
-    "badge": "OTC",
-    "more": "<ul><li>電郵：office@overseasuk.com；微信：overseasus；WhatsApp：+44 7947 991572。</li></ul><p><small>來源：OTC。核對：2026-12-04。</small></p>",
-    "id": "jp146"
-   },
-   {
-    "tab": "guide",
-    "group": "guide",
-    "region": "資料說明",
-    "title": "資料說明",
-    "chips": [
-     "精選名單",
-     "非完整",
-     "定期核對"
-    ],
-    "desc": "<p>本頁收錄已核對的學校與課程，不是全國完整名冊，也不表示每校都與 OTC 簽約。日振協會員校按地區整理，完整名單見協會網站。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nisshinkyo.org/search/area.php?lng=1"
-    },
-    "more": "<ul><li>新增學校依日振協名錄（地區檢索）及 Study in Japan 機構資料整理。</li><li>校區、課程及招生對象按各校官方資料確認。</li></ul><p><small>來源：日振協、Study in Japan。核對：2026-12-04。</small></p>",
-    "id": "jp147"
-   }
-  ],
-  "groups": [
-   {
-    "id": "tokyo",
-    "label": "東京",
-    "desc": "新宿、日暮里、千代田等東京語校",
-    "heroNote": "學校最多選擇廣",
-    "anchor": "sec-tokyo"
-   },
-   {
-    "id": "kanto",
-    "label": "關東周邊",
-    "desc": "茨城、埼玉、千葉",
-    "heroNote": "近東京生活費低",
-    "anchor": "sec-kanto"
-   },
-   {
-    "id": "chubu",
-    "label": "中部長野",
-    "desc": "長野、靜岡、岡崎",
-    "heroNote": "短期遊學與小城",
-    "anchor": "sec-chubu"
-   },
-   {
-    "id": "aichi",
-    "label": "名古屋",
-    "desc": "名古屋市及愛知縣",
-    "heroNote": "愛知 20 所",
-    "anchor": "sec-aichi"
-   },
-   {
-    "id": "osaka",
-    "label": "大阪",
-    "desc": "大阪市各區及堺市",
-    "heroNote": "關西最多語校",
-    "anchor": "sec-osaka"
-   },
-   {
-    "id": "kyoto",
-    "label": "京都兵庫",
-    "desc": "京都市、兵庫縣",
-    "heroNote": "古都與神戶周邊",
-    "anchor": "sec-kyoto"
-   },
-   {
-    "id": "north",
-    "label": "北海東北",
-    "desc": "札幌、函館、仙台",
-    "heroNote": "冬季體驗",
-    "anchor": "sec-north"
-   },
-   {
-    "id": "west",
-    "label": "中國地方",
-    "desc": "廣島、島根",
-    "heroNote": "醫療福祉方向多",
-    "anchor": "sec-west"
-   },
-   {
-    "id": "kyushu",
-    "label": "九州沖繩",
-    "desc": "福岡、熊本、沖繩",
-    "heroNote": "近亞洲氣候暖",
-    "anchor": "sec-kyushu"
-   },
-   {
-    "id": "guide",
-    "label": "申請指南",
-    "desc": "選校、費用、退費、材料與簽證",
-    "heroNote": "費用與流程",
-    "anchor": "sec-guide"
-   }
-  ],
-  "footer": "<p>OTC 合作語校可免費代辦；非合作學校按課程逐校確認。錄取、學費及簽證由學校及日本入管決定。</p>"
- }
+  "path": "/zh/language-school-alliance/japan/",
+  "route": "/zh/language-school-alliance/japan",
+  "file": "zh/language-school-alliance/japan/index.html",
+  "directory": {
+    "title": "全部語校",
+    "subtitle": "精選 6 校＋138 所語校小卡：每校寫明中英校名、城市、學費、期程與入學要求；學費取自日振協 2025 年名錄或校方資料。",
+    "searchPlaceholder": "學校、城市",
+    "tipLabel": "選校順序",
+    "tip": "先定目的與時長 → 選城市 → 比學費和入學月份 → 向校方索取當期報價。學費為首付合計（含報名、入學、學費、雜費），住宿另計；標「第三方」為轉載資料，「以官網為準」表示未找到公開數字。核對日期 2026-12-07。",
+    "groupTitle": "全部學校與指南",
+    "tabs": [
+      {
+        "id": "pick",
+        "label": "精選"
+      },
+      {
+        "id": "kanto",
+        "label": "關東"
+      },
+      {
+        "id": "chubu",
+        "label": "中部"
+      },
+      {
+        "id": "kansai",
+        "label": "關西"
+      },
+      {
+        "id": "other",
+        "label": "其他"
+      },
+      {
+        "id": "guide",
+        "label": "指南"
+      }
+    ],
+    "cards": [
+      {
+        "tab": "pick",
+        "group": "pick",
+        "id": "pk1",
+        "region": "京都",
+        "title": "京都文化",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">京都文化日本語學校<i>Kyoto Institute of Culture and Language</i></span><span class=\"ap-qs\">台生 98 人</span></p><p class=\"ap-en\">Comprehensive Japanese Course</p><div class=\"ap-tags\"><span>1969 年創校</span><span>4／10 月入學</span><span>京都市</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>京都府 京都市｜Kyoto</dd><dt>學制</dt><dd>綜合日本語學科 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥1,608,000／2年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業（12年學歷）</dd><dt>日語</dt><dd class=\"ap-score\">未列分數線，書面審查</dd><dt>入學</dt><dd>4 月、10 月</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>名錄所列台灣在籍學生 98 人，是本頁台生最多的學校；古都生活、文化體驗多，適合想慢慢練會話的學生。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kicl.ac.jp/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>日振協名錄列出認定課程、修業期間、入學月份及首付納付金合計（選考料＋入學金＋授業料＋其他）。</li><li>2025 年 7 月名錄資料：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=313\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：日本語教育振興協會名錄。核對：2026-12-07。學費以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "id": "pk2",
+        "region": "大阪",
+        "title": "大阪YMCA",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大阪YMCA學院<i>Osaka YMCA Gakuin</i></span><span class=\"ap-qs\">台生 89 人</span></p><p class=\"ap-en\">Career Practical Japanese / University Preparatory</p><div class=\"ap-tags\"><span>升學或實用</span><span>四季入學</span><span>非營利</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>大阪府 大阪市｜Osaka</dd><dt>學制</dt><dd>實用日本語學科 1／1.5／2 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥1,630,000／2年（實用）；¥1,710,000／2年（升學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業（12年學歷）</dd><dt>日語</dt><dd class=\"ap-score\">未列分數線，書面審查</dd><dt>入學</dt><dd>實用科 1、4、7、10 月；升學科 4、10 月</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>同一間學校分「升學」和「實用會話＋就業」兩條線，不考大學的學生可選實用科；台灣在籍學生 89 人。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://osakaymca.ac.jp/nihongo/en/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>日振協名錄列出認定課程、修業期間、入學月份及首付納付金合計（選考料＋入學金＋授業料＋其他）。</li><li>2025 年 7 月名錄資料：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=330\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：日本語教育振興協會名錄。核對：2026-12-07。學費以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "id": "pk3",
+        "region": "東京",
+        "title": "新宿日語",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新宿日本語學校<i>Shinjuku Japanese Language Institute</i></span><span class=\"ap-qs\">1951 年創校</span></p><p class=\"ap-en\">Japanese Language Course 1–4</p><div class=\"ap-tags\"><span>老牌名校</span><span>1 年或 2 年</span><span>新宿高田馬場</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>東京 新宿區｜Shinjuku, Tokyo</dd><dt>學制</dt><dd>日本語學科 1 年／1.5 年／2 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥990,000／1年；¥1,840,000／2年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業（12年學歷）</dd><dt>日語</dt><dd class=\"ap-score\">未列分數線，書面審查</dd><dt>入學</dt><dd>1、4、7、10 月（按學科）</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>1951 年開辦，是名錄中最早的語校之一；有 1 年課程，適合只想讀一年、體驗生活的學生；台灣在籍 52 人。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sng.ac.jp/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>日振協名錄列出認定課程、修業期間、入學月份及首付納付金合計（選考料＋入學金＋授業料＋其他）。</li><li>2025 年 7 月名錄資料：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=132\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：日本語教育振興協會名錄。核對：2026-12-07。學費以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "id": "pk4",
+        "region": "大阪",
+        "title": "Human",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">Human Academy日本語學校大阪校<i>Human Academy Japanese Language School Osaka</i></span><span class=\"ap-qs\">台生 64 人</span></p><p class=\"ap-en\">General Course / University Preparatory Course</p><div class=\"ap-tags\"><span>一般或升學</span><span>1 年起</span><span>難波附近</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>大阪府 大阪市｜Osaka</dd><dt>學制</dt><dd>一般 1 年／2 年；升學 1.25–2 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥924,000／1年；¥1,738,000／2年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業（12年學歷）</dd><dt>日語</dt><dd class=\"ap-score\">未列分數線，書面審查</dd><dt>入學</dt><dd>一般 2 年課程 1、4、7、10 月</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>有不考大學的「一般課程」，1 年就能讀；大阪生活費比東京低，台灣在籍 64 人。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://hajl.athuman.com/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>日振協名錄列出認定課程、修業期間、入學月份及首付納付金合計（選考料＋入學金＋授業料＋其他）。</li><li>2025 年 7 月名錄資料：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=353\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：日本語教育振興協會名錄。核對：2026-12-07。學費以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "id": "pk5",
+        "region": "東京",
+        "title": "早稻田外",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田外語專門學校<i>Waseda Foreign Language College</i></span><span class=\"ap-qs\">台生 40 人</span></p><p class=\"ap-en\">University Preparatory Course (1 yr / 1.5 yr)</p><div class=\"ap-tags\"><span>1 年即可</span><span>新宿高田馬場</span><span>學費較低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>東京 新宿區｜Shinjuku, Tokyo</dd><dt>學制</dt><dd>升學課程 1 年／1.5 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥730,000／1年；¥1,045,000／1年半</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業（12年學歷）</dd><dt>日語</dt><dd class=\"ap-score\">未列分數線，書面審查</dd><dt>入學</dt><dd>4 月（1 年）、10 月（1 年半）</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>東京市區少見的 1 年課程低學費選項；台灣在籍 40 人，想先讀一年看看的可以考慮。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.wfl.ac.jp/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>日振協名錄列出認定課程、修業期間、入學月份及首付納付金合計（選考料＋入學金＋授業料＋其他）。</li><li>2025 年 7 月名錄資料：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=141\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：日本語教育振興協會名錄。核對：2026-12-07。學費以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "pick",
+        "group": "pick",
+        "id": "pk6",
+        "region": "多城",
+        "title": "Genki",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">Genki日語文化學校<i>Genki Japanese and Culture School (GenkiJACS)</i></span><span class=\"ap-qs\">短期首選</span></p><p class=\"ap-en\">Standard Japanese Course</p><div class=\"ap-tags\"><span>1 週起讀</span><span>每班最多 8 人</span><span>四城可選</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>東京・京都・福岡・名古屋</dd><dt>學制</dt><dd>短期 1 週起；20 週、1 年課程</dd><dt>學費</dt><dd class=\"ap-fee\">¥36,000／週；1年 ¥1,070,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">不限</dd><dt>日語</dt><dd class=\"ap-score\">不限程度；零基礎每月首週開班</dd><dt>入學</dt><dd>每週一開課</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>不辦留學簽也能先去讀幾週體驗；每班最多 8 人、課程重會話，想確認自己適不適合長讀，可以先從這裡開始。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.genkijacs.com/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>標準日語課程每週 ¥36,000（含教材）；報名費 ¥16,000。</li><li>1 年課程學費 ¥1,070,000，18 個月 ¥1,520,000。</li></ul><p><small>來源：GenkiJACS 官網條款頁。核對：2026-12-07。</small></p>"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp1",
+        "mini": true,
+        "region": "東京 新",
+        "title": "KAI",
+        "zh": "KAI日本語學校",
+        "en": "KAI Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 8 人（2025）",
+        "fee": "¥1,640,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生8人",
+        "href": "https://www.kaij.jp/"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp2",
+        "mini": true,
+        "region": "東京 日",
+        "title": "赤門會",
+        "zh": "赤門會日本語學校",
+        "en": "Akamonkai Japanese Language School",
+        "loc": "東京 荒川區｜Arakawa, Tokyo",
+        "prog": "位於東京日暮里的日語學校，提供長期日語及升學／就業準備相關課程。住宿支援與入學材",
+        "fee": "¥1,428,000／2年（第三方）",
+        "len": "1–2年長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1985年創校",
+        "href": "https://www.akamonkai.ac.jp/english/"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp3",
+        "mini": true,
+        "region": "東京 新",
+        "title": "新宿日語",
+        "zh": "新宿日本語學校",
+        "en": "Shinjuku Japanese Language Institute",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 52 人（2025）",
+        "fee": "¥1,840,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生52人",
+        "href": "https://www.sng.ac.jp/en/"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp4",
+        "mini": true,
+        "region": "東京",
+        "title": "九段學院",
+        "zh": "九段日本文化研究所日本語學院",
+        "en": "Kudan Institute of Japanese Language & Culture",
+        "loc": "東京 千代田區｜Chiyoda, Tokyo",
+        "prog": "一般及短期日語，亦有語言與文化、漫畫等內容結合的課程。不同專題班的日期與最低程度",
+        "fee": "以官網為準",
+        "len": "長期半年–2年；短期2週起",
+        "req": "入學分級測試",
+        "tag": "短期可讀",
+        "href": "https://www.kudan-japanese-school.com/"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp5",
+        "mini": true,
+        "region": "東京都",
+        "title": "ARC東京",
+        "zh": "ARC東京日本語學校",
+        "en": "ARC Tokyo Japanese Language School",
+        "loc": "東京 文京區｜Bunkyo, Tokyo",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "¥1,540,000／2年（第三方）",
+        "len": "1–2年長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1986年創校",
+        "href": "https://www.arc.ac.jp/Tokyo/"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp6",
+        "mini": true,
+        "region": "東京都",
+        "title": "東京工學",
+        "zh": "東京工學院日本語學校",
+        "en": "Tokyo Kogakuin Japanese Language School",
+        "loc": "東京 澀谷區｜Shibuya, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,230,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業＋150小時",
+        "tag": "1971年創校",
+        "href": "https://www.technos-jpschool.com/"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp7",
+        "mini": true,
+        "region": "東京都",
+        "title": "青山國際",
+        "zh": "青山國際教育學院",
+        "en": "Aoyama International Education Institute",
+        "loc": "東京 港區｜Minato, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,740,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1988年創校",
+        "href": "https://www.aoyama-international.com/en/institute-outline.html"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp8",
+        "mini": true,
+        "region": "東京都",
+        "title": "國書日語",
+        "zh": "國書日本語學校",
+        "en": "Kokusho Japanese Language School",
+        "loc": "東京 板橋區｜Itabashi, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,690,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1987年創校",
+        "href": "https://www.kokusho-edu.jp/"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp9",
+        "mini": true,
+        "region": "東京 新",
+        "title": "TCJ",
+        "zh": "TCJ日本語學院留學校",
+        "en": "TCJ Japanese Language School for International Students",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥2,154,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1988年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=176"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp10",
+        "mini": true,
+        "region": "東京 新",
+        "title": "精英日語",
+        "zh": "精英日本語學校",
+        "en": "Elite Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,507,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋150小時",
+        "tag": "1993年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=125"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp11",
+        "mini": true,
+        "region": "東京 新",
+        "title": "東京國際",
+        "zh": "東京國際日本語學院",
+        "en": "Tokyo International Japanese School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 19 人（2025）",
+        "fee": "¥1,400,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生19人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=102"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp12",
+        "mini": true,
+        "region": "東京 新",
+        "title": "新宿御苑",
+        "zh": "新宿御苑學院",
+        "en": "Shinjuku Gyoen Gakuin",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,482,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1988年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=103"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp13",
+        "mini": true,
+        "region": "東京 新",
+        "title": "KCP",
+        "zh": "KCP地球市民日本語學校",
+        "en": "KCP International Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,496,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1983年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=104"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp14",
+        "mini": true,
+        "region": "東京 新",
+        "title": "東新宿",
+        "zh": "東新宿日本語學院",
+        "en": "Higashi Shinjuku Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,698,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2002年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=105"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp15",
+        "mini": true,
+        "region": "東京 新",
+        "title": "日東國際",
+        "zh": "日本東京國際學院",
+        "en": "Japan Tokyo International School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,409,700／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1986年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=555"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp16",
+        "mini": true,
+        "region": "東京 新",
+        "title": "早稻言語",
+        "zh": "早稻田言語學院",
+        "en": "Waseda Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,542,200／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2003年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=237"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp17",
+        "mini": true,
+        "region": "東京 新",
+        "title": "早稻EDU",
+        "zh": "早稻田EDU日本語學校",
+        "en": "Waseda EDU Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,450,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋150小時",
+        "tag": "1990年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=139"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp18",
+        "mini": true,
+        "region": "東京 新",
+        "title": "吉田日語",
+        "zh": "吉田日本語學院",
+        "en": "Yoshida Institute of Japanese Language",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,491,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1986年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=116"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp19",
+        "mini": true,
+        "region": "東京 新",
+        "title": "Unitas",
+        "zh": "UNITAS日本語學校東京校",
+        "en": "Unitas Japanese Language School Tokyo",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,560,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1990年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=118"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp20",
+        "mini": true,
+        "region": "東京 新",
+        "title": "Midream",
+        "zh": "MIDREAM日本語學校",
+        "en": "Midream School of Japanese Language",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,436,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1985年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=121"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp21",
+        "mini": true,
+        "region": "東京 新",
+        "title": "東京世界",
+        "zh": "東京世界日本語學校",
+        "en": "Tokyo World Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,669,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1989年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=131"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp22",
+        "mini": true,
+        "region": "東京 新",
+        "title": "SAM教育",
+        "zh": "SAMU教育學院",
+        "en": "Samu Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,402,400／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1990年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=123"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp23",
+        "mini": true,
+        "region": "東京 新",
+        "title": "新宿平和",
+        "zh": "新宿平和日本語學校",
+        "en": "Shinjuku Heiwa Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,558,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2010年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=127"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp24",
+        "mini": true,
+        "region": "東京 新",
+        "title": "行知學園",
+        "zh": "行知學園日本語學校",
+        "en": "Coach Academy Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,540,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2015年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=508"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp25",
+        "mini": true,
+        "region": "東京 新",
+        "title": "行知馬場",
+        "zh": "行知學園日本語學校高田馬場校",
+        "en": "Coach Academy Japanese Language School Takadanobaba",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,870,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2023年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=597"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp26",
+        "mini": true,
+        "region": "東京 新",
+        "title": "新世界",
+        "zh": "新世界語學院",
+        "en": "Newglobal Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,460,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1988年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=566"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp27",
+        "mini": true,
+        "region": "東京 新",
+        "title": "育秀國際",
+        "zh": "育秀國際語學院",
+        "en": "Ikushu International Language Academy",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,700,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1985年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=651"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp28",
+        "mini": true,
+        "region": "東京 新",
+        "title": "JASSO東京",
+        "zh": "日本學生支援機構東京日本語教育中心",
+        "en": "JASSO Tokyo Japanese Language Education Center",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 14 人（2025）",
+        "fee": "¥822,867／1年",
+        "len": "1年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生14人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=128"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp29",
+        "mini": true,
+        "region": "東京 新",
+        "title": "三峰日語",
+        "zh": "三峰職涯學院日本語課程",
+        "en": "Mitsumine Career Academy Japanese Language Course",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 38 人（2025）",
+        "fee": "¥1,636,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生38人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=130"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp30",
+        "mini": true,
+        "region": "東京 新",
+        "title": "東日研",
+        "zh": "東京日本語研究所",
+        "en": "Tokyo Institute for Japanese Language",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,550,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋日檢N5",
+        "tag": "2012年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=630"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp31",
+        "mini": true,
+        "region": "東京 新",
+        "title": "精英願景",
+        "zh": "精英願景日本語學校",
+        "en": "Elite Vision Japanese Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,628,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋150小時或日檢N5",
+        "tag": "1989年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=640"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp32",
+        "mini": true,
+        "region": "東京 新",
+        "title": "東進語言",
+        "zh": "東進語言學校",
+        "en": "Toshin Language School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,376,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1988年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=138"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp33",
+        "mini": true,
+        "region": "東京 新",
+        "title": "Human東京",
+        "zh": "Human Academy日本語學校東京校",
+        "en": "Human Academy Japanese Language School Tokyo",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 16 人（2025）",
+        "fee": "¥1,738,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生16人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=140"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp34",
+        "mini": true,
+        "region": "東京 新",
+        "title": "早稻外語",
+        "zh": "早稻田外語專門學校",
+        "en": "Waseda Foreign Language College",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 40 人（2025）",
+        "fee": "¥730,000／1年",
+        "len": "1年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生40人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=141"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp35",
+        "mini": true,
+        "region": "東京 新",
+        "title": "澀谷外語",
+        "zh": "澀谷外語學院",
+        "en": "Shibuya Gaigo Gakuin",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,470,500／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1990年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=593"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp36",
+        "mini": true,
+        "region": "東京 新",
+        "title": "ECC新宿",
+        "zh": "ECC日本語學院新宿校",
+        "en": "ECC Japanese Language Institute Shinjuku School",
+        "loc": "東京 新宿區｜Shinjuku, Tokyo",
+        "prog": "長期日語｜台灣在籍 5 人（2025）",
+        "fee": "¥1,574,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生5人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=574"
+      },
+      {
+        "tab": "kanto",
+        "group": "kanto",
+        "id": "jp37",
+        "mini": true,
+        "region": "茨城縣",
+        "title": "日立櫻",
+        "zh": "日立櫻日本語學校",
+        "en": "Hitachi Sakura Japanese Language School",
+        "loc": "茨城縣 日立市｜Hitachi, Ibaraki",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,355,500／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業＋150小時或日檢N5",
+        "tag": "2018年創校",
+        "href": "http://www.hitachi-sakura.com/"
+      },
+      {
+        "tab": "kanto",
+        "group": "kanto",
+        "id": "jp38",
+        "mini": true,
+        "region": "茨城縣",
+        "title": "大洗學院",
+        "zh": "大洗國際交流學院",
+        "en": "Oarai International Exchange Academy",
+        "loc": "茨城縣 大洗町｜Oarai, Ibaraki",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "海邊小鎮",
+        "href": "https://www.oarai-academy.com/index.html"
+      },
+      {
+        "tab": "kanto",
+        "group": "kanto",
+        "id": "jp39",
+        "mini": true,
+        "region": "埼玉縣",
+        "title": "深谷外語",
+        "zh": "深谷國際外語學院",
+        "en": "Fukaya International Foreign Languages Academy",
+        "loc": "埼玉縣 深谷市｜Fukaya, Saitama",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,340,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2019年創校",
+        "href": "https://fukayakgg.academy/"
+      },
+      {
+        "tab": "kanto",
+        "group": "kanto",
+        "id": "jp40",
+        "mini": true,
+        "region": "埼玉縣",
+        "title": "浦和國際",
+        "zh": "浦和國際教育センター",
+        "en": "Urawa International Education Center",
+        "loc": "埼玉縣 埼玉市｜Saitama City, Saitama",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,400,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2003年創校",
+        "href": "https://uiec.jp/"
+      },
+      {
+        "tab": "kanto",
+        "group": "kanto",
+        "id": "jp41",
+        "mini": true,
+        "region": "千葉縣",
+        "title": "Meiyuu",
+        "zh": "Meiyuu日本語學校",
+        "en": "Meiyuu Japanese Language School",
+        "loc": "千葉縣｜Chiba",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "近東京",
+        "href": "https://meiyuu-jls.com/us/"
+      },
+      {
+        "tab": "chubu",
+        "group": "chubu",
+        "id": "jp42",
+        "mini": true,
+        "region": "長野 上",
+        "title": "ISI長野",
+        "zh": "長野商務外語專門學校（ISI長野校）",
+        "en": "Nagano Business and Language College (ISI Nagano)",
+        "loc": "長野縣 上田市｜Ueda, Nagano",
+        "prog": "長野商務外語專門學校｜短期一般日語兩週起。學生宿舍共用廚房、浴室及廁所；家庭同住",
+        "fee": "¥834,000／20週（第三方）",
+        "len": "短期2週起；長期",
+        "req": "入學分級測試",
+        "tag": "有宿舍",
+        "href": "https://www.isi-education.com/school/campus/nagano/"
+      },
+      {
+        "tab": "chubu",
+        "group": "chubu",
+        "id": "jp43",
+        "mini": true,
+        "region": "長野 上",
+        "title": "MANABI",
+        "zh": "MANABI外語學院東京校",
+        "en": "Manabi Japanese Language Institute Tokyo",
+        "loc": "東京 墨田區｜Sumida, Tokyo",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,427,760／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1994年創校",
+        "href": "https://www.manabi.co.jp/"
+      },
+      {
+        "tab": "chubu",
+        "group": "chubu",
+        "id": "jp44",
+        "mini": true,
+        "region": "長野 長",
+        "title": "長野21",
+        "zh": "長野21日本語學院",
+        "en": "Nagano 21 Japanese Language School",
+        "loc": "長野縣 長野市｜Nagano City, Nagano",
+        "prog": "位於長野市。短期旁聽、家庭同行及住宿是否可安排，須先向校方確認。",
+        "fee": "以官網為準",
+        "len": "短期旁聽；長期",
+        "req": "入學分級測試",
+        "tag": "小城生活",
+        "href": "https://www.nagano21jp.com/"
+      },
+      {
+        "tab": "chubu",
+        "group": "chubu",
+        "id": "jp45",
+        "mini": true,
+        "region": "靜岡縣",
+        "title": "靜岡國際",
+        "zh": "靜岡國際學校",
+        "en": "Shizuoka International School",
+        "loc": "靜岡縣 靜岡市｜Shizuoka City, Shizuoka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,362,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1991年創校",
+        "href": "http://www.sins.co.jp/"
+      },
+      {
+        "tab": "chubu",
+        "group": "chubu",
+        "id": "jp46",
+        "mini": true,
+        "region": "愛知 岡",
+        "title": "Yamasa",
+        "zh": "YAMASA言語文化研究所",
+        "en": "The YAMASA Institute",
+        "loc": "愛知縣 岡崎市｜Okazaki, Aichi",
+        "prog": "岡崎的日語教學機構，設較長期日語學習。學校公布的招生梯次與制度調整需按當期申請資",
+        "fee": "以官網為準",
+        "len": "留學簽只限2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "成人學員多",
+        "href": "https://www.yamasa.org/en/home/"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp47",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "名古國際",
+        "zh": "名古屋國際日本語學校",
+        "en": "Nagoya International School of Japanese Language",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,366,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2003年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=298"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp48",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "中部日本",
+        "zh": "中部日本日本語學校",
+        "en": "Central Japan Japanese Language School",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "名古屋",
+        "href": "http://cj-manabi.nagoya/"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp49",
+        "mini": true,
+        "region": "愛知",
+        "title": "SPC",
+        "zh": "SPC日本語學院",
+        "en": "SPC Japanese College",
+        "loc": "愛知縣｜Aichi",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "愛知",
+        "href": "https://www.spcjapan.me/jp-school"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp50",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "YWCA",
+        "zh": "名古屋YWCA日本語學校",
+        "en": "Nagoya YWCA School of Japanese Language",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "成人課程",
+        "req": "入學分級測試",
+        "tag": "非營利",
+        "href": "https://ywca.nagoya/en/"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp51",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "名經會計",
+        "zh": "名古屋經營會計專門學校日本語科",
+        "en": "Nagoya Management and Accounting College",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,639,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2010年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=284"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp52",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "JP教育",
+        "zh": "JP教育學院",
+        "en": "Japan Professional Education",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,600,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業＋150小時或日檢N5",
+        "tag": "2023年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=580"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp53",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "NorthRiver",
+        "zh": "北河日本語學校",
+        "en": "North River Japanese Language School",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,214,150／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2000年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=291"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp54",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "福德日語",
+        "zh": "名古屋福德日本語學院",
+        "en": "Nagoya Fukutoku Japanese Academy",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,330,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2010年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=288"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp55",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "愛知國際",
+        "zh": "愛知國際學院",
+        "en": "Aichi International Academy",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語｜台灣在籍 5 人（2025）",
+        "fee": "¥1,329,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生5人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=294"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp56",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "名古SKY",
+        "zh": "名古屋SKY日本語學校",
+        "en": "Nagoya SKY Japanese Language School",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,410,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2003年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=286"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp57",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "上山學院",
+        "zh": "上山學院日本語學校",
+        "en": "Kamiyamagakuin Japanese Language School",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,547,600／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2010年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=295"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp58",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "ECC名古屋",
+        "zh": "ECC日本語學院名古屋校",
+        "en": "ECC Japanese Language Institute Nagoya School",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語｜台灣在籍 15 人（2025）",
+        "fee": "¥1,574,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生15人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=296"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp59",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "ARMS",
+        "zh": "ARMS日本語學校",
+        "en": "ARMS Japanese Language School",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,408,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2010年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=297"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp60",
+        "mini": true,
+        "region": "愛知 名",
+        "title": "ASAHI",
+        "zh": "ASAHI文化學院",
+        "en": "ASAHI Culture Academy",
+        "loc": "愛知縣 名古屋市｜Nagoya, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,396,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋日檢N5或150小時",
+        "tag": "2018年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=533"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp61",
+        "mini": true,
+        "region": "愛知 豐",
+        "title": "豐橋日語",
+        "zh": "豐橋日本語學校",
+        "en": "Toyohashi Japanese Language School",
+        "loc": "愛知縣 豐橋市｜Toyohashi, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,220,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2019年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=549"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp62",
+        "mini": true,
+        "region": "愛知 岡",
+        "title": "岡崎日語",
+        "zh": "岡崎日本語學校",
+        "en": "Okazaki Japanese Language School",
+        "loc": "愛知縣 岡崎市｜Okazaki, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,240,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋基礎日語",
+        "tag": "2018年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=542"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp63",
+        "mini": true,
+        "region": "愛知 犬",
+        "title": "名古教育",
+        "zh": "名古屋教育學院",
+        "en": "Nagoya Academy of Education",
+        "loc": "愛知縣 犬山市｜Inuyama, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,425,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2010年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=303"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp64",
+        "mini": true,
+        "region": "愛知 新",
+        "title": "Koubun",
+        "zh": "KOUBUN國際學院",
+        "en": "Koubun International",
+        "loc": "愛知縣 新城市｜Shinshiro, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,410,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋日檢N5或200時間",
+        "tag": "2009年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=305"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp65",
+        "mini": true,
+        "region": "愛知 知",
+        "title": "H&A",
+        "zh": "H&A日本語學校",
+        "en": "H&a Japanese Language School",
+        "loc": "愛知縣 知立市｜Chiryu, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,501,500／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2019年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=639"
+      },
+      {
+        "tab": "chubu",
+        "group": "aichi",
+        "id": "jp66",
+        "mini": true,
+        "region": "愛知 岩",
+        "title": "愛知言葉",
+        "zh": "愛知言之葉學院",
+        "en": "Aichi Kotonoha Academy",
+        "loc": "愛知縣 岩倉市｜Iwakura, Aichi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,470,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2018年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=545"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp67",
+        "mini": true,
+        "region": "大阪",
+        "title": "ECC國際",
+        "zh": "ECC國際外語專門學校日本語學科",
+        "en": "ECC Kokusai College of Foreign Languages",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "大阪 ECC 國際外語專門學校的日本語學科，設長期及短期課程。按學習目的與修讀時",
+        "fee": "以官網為準",
+        "len": "長期；短期",
+        "req": "高中畢業（12年學歷）",
+        "tag": "專門學校",
+        "href": "http://japan.ecc.ac.jp/"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp68",
+        "mini": true,
+        "region": "大阪",
+        "title": "SEIFU",
+        "zh": "清風情報工科學院日本語科",
+        "en": "SEIFU Institute of Information Technology",
+        "loc": "大阪府｜Osaka",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "升專門校",
+        "href": "https://jsus.info/"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp69",
+        "mini": true,
+        "region": "大阪",
+        "title": "WELL",
+        "zh": "WELL日本語學校",
+        "en": "WELL Japanese Language School",
+        "loc": "大阪府｜Osaka",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "照護方向",
+        "href": "http://www.healthcare-jinzai.or.jp/japanese-school/school_info.html"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp70",
+        "mini": true,
+        "region": "大阪 都",
+        "title": "OnePurpose",
+        "zh": "One Purpose國際學院",
+        "en": "One Purpose International Academy",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,380,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2003年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=321"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp71",
+        "mini": true,
+        "region": "大阪 此",
+        "title": "大阪國教",
+        "zh": "大阪國際教育學院",
+        "en": "Osaka International Language Institute",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語｜台灣在籍 14 人（2025）",
+        "fee": "¥1,470,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業＋150小時",
+        "tag": "台生14人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=323"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp72",
+        "mini": true,
+        "region": "大阪 西",
+        "title": "Clover",
+        "zh": "Clover學院",
+        "en": "Clover Language Institute",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,440,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1989年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=326"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp73",
+        "mini": true,
+        "region": "大阪 天",
+        "title": "JASSO大阪",
+        "zh": "日本學生支援機構大阪日本語教育中心",
+        "en": "JASSO Osaka Japanese Language Education Center",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語｜台灣在籍 13 人（2025）",
+        "fee": "¥822,867／1年",
+        "len": "1年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生13人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=327"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp74",
+        "mini": true,
+        "region": "大阪 天",
+        "title": "日中語學",
+        "zh": "日中語學專門學院",
+        "en": "Japan-china Language Academy",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,420,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1990年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=351"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp75",
+        "mini": true,
+        "region": "大阪 天",
+        "title": "蘆屋國際",
+        "zh": "蘆屋國際學院大阪校",
+        "en": "Ashiya Kokusai Gakuin Osaka",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,334,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2003年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=329"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp76",
+        "mini": true,
+        "region": "大阪 天",
+        "title": "YMCA大阪",
+        "zh": "大阪YMCA學院",
+        "en": "Osaka YMCA Gakuin",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語｜台灣在籍 89 人（2025）",
+        "fee": "¥1,710,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生89人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=330"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp77",
+        "mini": true,
+        "region": "大阪 浪",
+        "title": "YELL",
+        "zh": "ELLE學園日本語教育學科",
+        "en": "Ehle Institute Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語｜台灣在籍 24 人（2025）",
+        "fee": "¥1,600,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生24人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=333"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp78",
+        "mini": true,
+        "region": "大阪 生",
+        "title": "大阪太陽",
+        "zh": "大阪太陽言語學院",
+        "en": "Osaka Taiyo Language Academy",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,560,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2022年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=633"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp79",
+        "mini": true,
+        "region": "大阪 生",
+        "title": "向日葵",
+        "zh": "向日葵大阪日本語學園",
+        "en": "Himawari Osaka Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,463,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2024年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=610"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp80",
+        "mini": true,
+        "region": "大阪 生",
+        "title": "海風學舎",
+        "zh": "亞洲之家附屬海風日本語學舍",
+        "en": "Umikaze Academy of Japanese",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,490,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2006年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=341"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp81",
+        "mini": true,
+        "region": "大阪 阿",
+        "title": "阿倍野",
+        "zh": "阿倍野日本語學院",
+        "en": "Abeno Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,545,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2019年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=557"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp82",
+        "mini": true,
+        "region": "大阪 阿",
+        "title": "文林學院",
+        "zh": "文林學院日本語科",
+        "en": "Bunrin Gakuin Nihongo-ka",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,310,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1992年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=342"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp83",
+        "mini": true,
+        "region": "大阪 住",
+        "title": "Seigan",
+        "zh": "誓願日本語學校",
+        "en": "Seigan Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,460,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋基礎日語",
+        "tag": "2012年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=605"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp84",
+        "mini": true,
+        "region": "大阪 住",
+        "title": "SevenStars",
+        "zh": "Seven Stars日本語學校",
+        "en": "Seven Stars Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,650,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋基礎日語",
+        "tag": "2026年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=660"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp85",
+        "mini": true,
+        "region": "大阪 淀",
+        "title": "大阪高科",
+        "zh": "大阪高科技專門學校",
+        "en": "Osaka College of High-technology",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥745,000／1年",
+        "len": "1年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2004年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=346"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp86",
+        "mini": true,
+        "region": "大阪 淀",
+        "title": "櫻言葉",
+        "zh": "櫻言之葉日本語學院",
+        "en": "Sakura Kotonoha Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,625,800／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋基礎日語",
+        "tag": "2021年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=569"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp87",
+        "mini": true,
+        "region": "大阪 住",
+        "title": "GK日語",
+        "zh": "GK日本語學校",
+        "en": "GK Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,674,200／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2022年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=612"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp88",
+        "mini": true,
+        "region": "大阪 平",
+        "title": "大阪日語",
+        "zh": "大阪日本語學院",
+        "en": "Osaka Japanese Language Academy",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,440,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2012年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=495"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp89",
+        "mini": true,
+        "region": "大阪 平",
+        "title": "大阪南",
+        "zh": "大阪南日本語學校",
+        "en": "Osaka Minami Japanese Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,380,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2007年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=347"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp90",
+        "mini": true,
+        "region": "大阪 平",
+        "title": "SANWA",
+        "zh": "SANWA外國語學院",
+        "en": "SANWA Foreign Language School",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,394,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2017年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=516"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp91",
+        "mini": true,
+        "region": "大阪 中",
+        "title": "京進大阪",
+        "zh": "京進語言學院大阪中央校",
+        "en": "Kyoshin Language Academy Osaka-chuo",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,848,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1992年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=28"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp92",
+        "mini": true,
+        "region": "大阪 中",
+        "title": "Human大阪",
+        "zh": "Human Academy日本語學校大阪校",
+        "en": "Human Academy Japanese Language School Osaka",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語｜台灣在籍 64 人（2025）",
+        "fee": "¥1,738,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生64人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=353"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp93",
+        "mini": true,
+        "region": "大阪 中",
+        "title": "ISI大阪",
+        "zh": "ISI語言學校大阪校",
+        "en": "ISI Language School Osaka",
+        "loc": "大阪府 大阪市｜Osaka City, Osaka",
+        "prog": "長期日語｜台灣在籍 26 人（2025）",
+        "fee": "¥1,691,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生26人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=224"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp94",
+        "mini": true,
+        "region": "大阪 堺",
+        "title": "新亞國際",
+        "zh": "新亞國際語言學院",
+        "en": "Shin-a International Language School",
+        "loc": "大阪府 堺市｜Sakai, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,473,200／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2002年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=354"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp95",
+        "mini": true,
+        "region": "大阪 堺",
+        "title": "Daiwa",
+        "zh": "大和學院",
+        "en": "Daiwa Academy Japanese Language",
+        "loc": "大阪府 堺市｜Sakai, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,335,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2007年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=355"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp96",
+        "mini": true,
+        "region": "大阪 堺",
+        "title": "大阪國際",
+        "zh": "大阪國際學院南校區",
+        "en": "Osaka Kokusai Academy South Campus",
+        "loc": "大阪府 堺市｜Sakai, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,650,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2021年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=656"
+      },
+      {
+        "tab": "kansai",
+        "group": "osaka",
+        "id": "jp97",
+        "mini": true,
+        "region": "大阪 堺",
+        "title": "Frontier",
+        "zh": "大阪フロンティア日本語學校",
+        "en": "Osaka Frontier Japanese Language School",
+        "loc": "大阪府 堺市｜Sakai, Osaka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,310,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2017年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=515"
+      },
+      {
+        "tab": "kansai",
+        "group": "kyoto",
+        "id": "jp98",
+        "mini": true,
+        "region": "京都",
+        "title": "京都日語",
+        "zh": "京都日本語教育中心京都日本語學校",
+        "en": "The Kyoto Center for Japanese Linguistic Studies",
+        "loc": "京都府 京都市｜Kyoto City, Kyoto",
+        "prog": "長期日語｜台灣在籍 5 人（2025）",
+        "fee": "¥1,668,800／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生5人",
+        "href": "https://kjls.or.jp/"
+      },
+      {
+        "tab": "kansai",
+        "group": "kyoto",
+        "id": "jp99",
+        "mini": true,
+        "region": "京都",
+        "title": "日語中心",
+        "zh": "日本語中心",
+        "en": "Nihongo Center",
+        "loc": "京都府 京都市｜Kyoto City, Kyoto",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,460,160／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1979年創校",
+        "href": "https://nihongo-center.com/"
+      },
+      {
+        "tab": "kansai",
+        "group": "kyoto",
+        "id": "jp100",
+        "mini": true,
+        "region": "京都 京",
+        "title": "京都文化",
+        "zh": "京都文化日本語學校",
+        "en": "Kyoto Institute of Culture and Language",
+        "loc": "京都府 京都市｜Kyoto City, Kyoto",
+        "prog": "長期日語｜台灣在籍 98 人（2025）",
+        "fee": "¥1,608,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生98人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=313"
+      },
+      {
+        "tab": "kansai",
+        "group": "kyoto",
+        "id": "jp101",
+        "mini": true,
+        "region": "京都 京",
+        "title": "京都民際",
+        "zh": "京都民際日本語學校",
+        "en": "Kyoto Minsai Japanese Language School",
+        "loc": "京都府 京都市｜Kyoto City, Kyoto",
+        "prog": "長期日語｜台灣在籍 10 人（2025）",
+        "fee": "¥1,815,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生10人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=317"
+      },
+      {
+        "tab": "kansai",
+        "group": "kyoto",
+        "id": "jp102",
+        "mini": true,
+        "region": "京都 京",
+        "title": "京都勵學",
+        "zh": "京都勵學國際學院",
+        "en": "Kyoto Reigaku International Academy",
+        "loc": "京都府 京都市｜Kyoto City, Kyoto",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,370,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2006年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=319"
+      },
+      {
+        "tab": "kansai",
+        "group": "kyoto",
+        "id": "jp103",
+        "mini": true,
+        "region": "兵庫",
+        "title": "Sochi",
+        "zh": "Sochi國際學院",
+        "en": "Sochi International Academy",
+        "loc": "兵庫縣｜Hyogo",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "兵庫",
+        "href": "http://sochi-nihongo.com/"
+      },
+      {
+        "tab": "kansai",
+        "group": "kyoto",
+        "id": "jp104",
+        "mini": true,
+        "region": "兵庫",
+        "title": "AMA",
+        "zh": "AMA日本學院",
+        "en": "AMA Japan College",
+        "loc": "兵庫縣｜Hyogo",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "兵庫",
+        "href": "https://www.amajc.ac.jp/"
+      },
+      {
+        "tab": "other",
+        "group": "north",
+        "id": "jp105",
+        "mini": true,
+        "region": "北海道 ",
+        "title": "北海學院",
+        "zh": "北海道JaLS日本語學校",
+        "en": "Hokkaido Japanese Language School (JaLS)",
+        "loc": "北海道 札幌市｜Sapporo, Hokkaido",
+        "prog": "札幌的短期日語與文化課程。可按上課週數與活動安排比較北海道學習體驗。",
+        "fee": "¥23,500／週起（第三方）",
+        "len": "短期1週起",
+        "req": "不限程度",
+        "tag": "文化活動",
+        "href": "https://japanese-languageschool.com/hokkaido/"
+      },
+      {
+        "tab": "other",
+        "group": "north",
+        "id": "jp106",
+        "mini": true,
+        "region": "北海道 ",
+        "title": "理知函館",
+        "zh": "理知之杜日本語學校函館校",
+        "en": "Richinomori Japanese Language School Hakodate",
+        "loc": "北海道 函館市｜Hakodate, Hokkaido",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,240,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋日檢N5或150小時",
+        "tag": "2022年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=573"
+      },
+      {
+        "tab": "other",
+        "group": "north",
+        "id": "jp107",
+        "mini": true,
+        "region": "北海道 ",
+        "title": "東川國際",
+        "zh": "東川國際文化福祉專門學校",
+        "en": "Higashikawa Training College of International Culture and Welfare",
+        "loc": "北海道 上川郡東川町｜Higashikawa, Hokkaido",
+        "prog": "長期日語｜台灣在籍 19 人（2025）",
+        "fee": "¥1,600,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生19人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=499"
+      },
+      {
+        "tab": "other",
+        "group": "north",
+        "id": "jp108",
+        "mini": true,
+        "region": "宮城 仙",
+        "title": "環球學習",
+        "zh": "環球日本語學習院",
+        "en": "Kankyu Academy of Japanese Language",
+        "loc": "宮城縣 仙台市｜Sendai, Miyagi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,780,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2005年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=591"
+      },
+      {
+        "tab": "other",
+        "group": "north",
+        "id": "jp109",
+        "mini": true,
+        "region": "宮城 仙",
+        "title": "理知仙台",
+        "zh": "理知之杜日本語學校仙台校",
+        "en": "Richinomori Japanese Language School Sendai",
+        "loc": "宮城縣 仙台市｜Sendai, Miyagi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,360,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋基礎日語",
+        "tag": "2022年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=570"
+      },
+      {
+        "tab": "other",
+        "group": "north",
+        "id": "jp110",
+        "mini": true,
+        "region": "宮城 仙",
+        "title": "國際學院",
+        "zh": "國際學院語言學校",
+        "en": "International Academy Language School",
+        "loc": "宮城縣 仙台市｜Sendai, Miyagi",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,575,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋150小時",
+        "tag": "2007年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=611"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp111",
+        "mini": true,
+        "region": "島根",
+        "title": "花丸島根",
+        "zh": "花丸日本語學校島根校",
+        "en": "Hanamaru Japanese Language School Shimane",
+        "loc": "島根縣｜Shimane",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "小城生活",
+        "href": "https://en.hanamarujapan.com/"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp112",
+        "mini": true,
+        "region": "廣島 廣",
+        "title": "Trinity",
+        "zh": "廣島三一醫療福祉專門學校",
+        "en": "Trinity College Hiroshima Medical Care and Welfare",
+        "loc": "廣島縣 廣島市｜Hiroshima City, Hiroshima",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,635,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業＋日檢N5",
+        "tag": "2020年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=565"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp113",
+        "mini": true,
+        "region": "廣島 廣",
+        "title": "YMCA廣島",
+        "zh": "廣島YMCA專門學校",
+        "en": "Hiroshima YMCA College",
+        "loc": "廣島縣 廣島市｜Hiroshima City, Hiroshima",
+        "prog": "長期日語｜台灣在籍 7 人（2025）",
+        "fee": "¥1,390,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生7人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=394"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp114",
+        "mini": true,
+        "region": "廣島 廣",
+        "title": "廣島醫福",
+        "zh": "廣島國際醫療福祉專門學校",
+        "en": "Hiroshima International and Medical Welfare College",
+        "loc": "廣島縣 廣島市｜Hiroshima City, Hiroshima",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,480,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2020年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=643"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp115",
+        "mini": true,
+        "region": "廣島 廣",
+        "title": "IGL",
+        "zh": "IGL醫療福祉專門學校日本語學科",
+        "en": "IGL Medical and Welfare College",
+        "loc": "廣島縣 廣島市｜Hiroshima City, Hiroshima",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,349,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2009年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=396"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp116",
+        "mini": true,
+        "region": "廣島 三",
+        "title": "三原外語",
+        "zh": "三原國際外語學院日本語科",
+        "en": "Mihara International Foreign Language Academy",
+        "loc": "廣島縣 三原市｜Mihara, Hiroshima",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥675,000／1年",
+        "len": "1年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1989年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=398"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp117",
+        "mini": true,
+        "region": "廣島 福",
+        "title": "廣島商務",
+        "zh": "廣島國際商務專門學校",
+        "en": "Hiroshima International Business College",
+        "loc": "廣島縣 福山市｜Fukuyama, Hiroshima",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,200,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2004年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=402"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp118",
+        "mini": true,
+        "region": "廣島 東",
+        "title": "HLA日語",
+        "zh": "HLA日本語學校",
+        "en": "HLA Japanese Language School",
+        "loc": "廣島縣 東廣島市｜Higashi-Hiroshima, Hiroshima",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,494,800／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2019年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=548"
+      },
+      {
+        "tab": "other",
+        "group": "west",
+        "id": "jp119",
+        "mini": true,
+        "region": "廣島 東",
+        "title": "HLA學院",
+        "zh": "HLA學院",
+        "en": "HLA Gakuin",
+        "loc": "廣島縣 東廣島市｜Higashi-Hiroshima, Hiroshima",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,358,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2024年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=582"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp120",
+        "mini": true,
+        "region": "熊本",
+        "title": "COTO",
+        "zh": "COTO學院",
+        "en": "COTO College",
+        "loc": "熊本縣｜Kumamoto",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "九州",
+        "href": "https://www.coto.ac.jp/"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp121",
+        "mini": true,
+        "region": "沖繩",
+        "title": "Gores",
+        "zh": "Gores學院日本文化經濟學院",
+        "en": "Japan Institute of Culture & Economics by Gores Academy",
+        "loc": "沖繩縣｜Okinawa",
+        "prog": "日語教育機構，長期課程及入學月份按校方當期招生資料確認。",
+        "fee": "以官網為準",
+        "len": "長期課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "沖繩",
+        "href": "https://gores.ac.jp/en/"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp122",
+        "mini": true,
+        "region": "福岡 北",
+        "title": "北九日語",
+        "zh": "日本語學學校",
+        "en": "Nihon Gogaku Gakko",
+        "loc": "福岡縣 北九州市｜Kitakyushu, Fukuoka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,474,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋日檢N5或150小時",
+        "tag": "2017年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=601"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp123",
+        "mini": true,
+        "region": "福岡 福",
+        "title": "麻生外語",
+        "zh": "麻生外語觀光與婚禮專門學校",
+        "en": "ASO Foreign Language Tourism and Bridal College",
+        "loc": "福岡縣 福岡市｜Fukuoka City, Fukuoka",
+        "prog": "長期日語｜台灣在籍 25 人（2025）",
+        "fee": "¥1,395,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生25人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=418"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp124",
+        "mini": true,
+        "region": "福岡 福",
+        "title": "福岡國土",
+        "zh": "福岡國土建設專門學校",
+        "en": "Fukuoka Kokudo Kensetsu College",
+        "loc": "福岡縣 福岡市｜Fukuoka City, Fukuoka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,610,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2009年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=618"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp125",
+        "mini": true,
+        "region": "福岡 福",
+        "title": "英數學舘",
+        "zh": "九州英數學館國際言語學院",
+        "en": "Kyushu Eisu Gakkan Japanese Language School",
+        "loc": "福岡縣 福岡市｜Fukuoka City, Fukuoka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,567,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1995年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=642"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp126",
+        "mini": true,
+        "region": "福岡 福",
+        "title": "亞洲日語",
+        "zh": "亞洲日本語學院",
+        "en": "Asia Japanese Academy",
+        "loc": "福岡縣 福岡市｜Fukuoka City, Fukuoka",
+        "prog": "長期日語｜台灣在籍 20 人（2025）",
+        "fee": "¥1,410,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生20人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=429"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp127",
+        "mini": true,
+        "region": "福岡 久",
+        "title": "久留國際",
+        "zh": "久留米國際交流學院",
+        "en": "Kurume Institute of International Relations",
+        "loc": "福岡縣 久留米市｜Kurume, Fukuoka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,614,400／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋基礎日語",
+        "tag": "2011年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=659"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp128",
+        "mini": true,
+        "region": "福岡 久",
+        "title": "久留米塾",
+        "zh": "久留米研修專修學校",
+        "en": "Kurume Seminar Specialized Training College",
+        "loc": "福岡縣 久留米市｜Kurume, Fukuoka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,530,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2002年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=613"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp129",
+        "mini": true,
+        "region": "福岡 新",
+        "title": "櫻花日語",
+        "zh": "櫻日本語學院",
+        "en": "Sakura Japanese Language Academy",
+        "loc": "福岡縣 糟屋郡｜Kasuya, Fukuoka",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,510,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2010年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=438"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp130",
+        "mini": true,
+        "region": "沖繩 那",
+        "title": "SciTec",
+        "zh": "Sci-Tec College那霸",
+        "en": "Sci-Tec College Naha",
+        "loc": "沖繩縣 那霸市｜Naha, Okinawa",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,005,000／1年半",
+        "len": "1年半課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2013年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=592"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp131",
+        "mini": true,
+        "region": "沖繩 那",
+        "title": "IT沖繩",
+        "zh": "IT College沖繩",
+        "en": "IT College Okinawa",
+        "loc": "沖繩縣 那霸市｜Naha, Okinawa",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,585,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業＋150小時或日檢N5",
+        "tag": "2014年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=599"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp132",
+        "mini": true,
+        "region": "沖繩 那",
+        "title": "JCS",
+        "zh": "沖繩JCS學院",
+        "en": "Japanese Cultural Study Academy",
+        "loc": "沖繩縣 那霸市｜Naha, Okinawa",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,448,392／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2011年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=453"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp133",
+        "mini": true,
+        "region": "沖繩 那",
+        "title": "國際語文",
+        "zh": "國際言語文化中心附屬日本語學校",
+        "en": "International Center of Language & Culture in Okinawa",
+        "loc": "沖繩縣 那霸市｜Naha, Okinawa",
+        "prog": "長期日語｜台灣在籍 5 人（2025）",
+        "fee": "¥1,434,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "台生5人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=455"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp134",
+        "mini": true,
+        "region": "沖繩 那",
+        "title": "日亞外語",
+        "zh": "日亞外語學院",
+        "en": "Nichia Foreign Language Academy",
+        "loc": "沖繩縣 那霸市｜Naha, Okinawa",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,433,000／2年",
+        "len": "2年課程；另有1年",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1997年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=456"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp135",
+        "mini": true,
+        "region": "沖繩 宜",
+        "title": "異文化",
+        "zh": "異文化間溝通中心附屬日本語學校",
+        "en": "Cross Cultural Communication Center Japanese Language School",
+        "loc": "沖繩縣 宜野灣市｜Ginowan, Okinawa",
+        "prog": "長期日語｜台灣在籍 5 人（2025）",
+        "fee": "¥891,000／1年",
+        "len": "1年課程",
+        "req": "高中畢業＋基礎日語",
+        "tag": "台生5人",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=502"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp136",
+        "mini": true,
+        "region": "沖繩 浦",
+        "title": "JSL",
+        "zh": "JSL日本學院",
+        "en": "JSL Nippon Academy",
+        "loc": "沖繩縣 浦添市｜Urasoe, Okinawa",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥830,000／1年",
+        "len": "1年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "1986年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=458"
+      },
+      {
+        "tab": "other",
+        "group": "kyushu",
+        "id": "jp137",
+        "mini": true,
+        "region": "沖繩 那",
+        "title": "LifeJunior",
+        "zh": "Life Junior日本語學院",
+        "en": "Life Junior Japanese Language Academy",
+        "loc": "沖繩縣 那霸市｜Naha, Okinawa",
+        "prog": "長期日語（升學／一般）｜日振協名錄",
+        "fee": "¥1,572,000／2年",
+        "len": "2年課程",
+        "req": "高中畢業（12年學歷）",
+        "tag": "2015年創校",
+        "href": "https://www.nisshinkyo.org/search/college.php?lng=1&id=586"
+      },
+      {
+        "tab": "kanto",
+        "group": "tokyo",
+        "id": "jp138",
+        "mini": true,
+        "region": "多城市",
+        "title": "Genki",
+        "zh": "Genki日語文化學校",
+        "en": "Genki Japanese and Culture School (GenkiJACS)",
+        "loc": "東京・京都・福岡・名古屋｜Tokyo, Kyoto, Fukuoka, Nagoya",
+        "prog": "在東京、京都、福岡及名古屋提供日語與文化學習選項。課程供應按校區確認，適合比較短",
+        "fee": "¥36,000／週（官網）",
+        "len": "短期1週起；1年課程",
+        "req": "不限程度",
+        "tag": "小班8人",
+        "href": "https://www.genkijacs.com/"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "選校",
+        "title": "先定目的",
+        "chips": [
+          "日常溝通",
+          "考試",
+          "升學"
+        ],
+        "desc": "<p>先確定學日語是為了日常溝通、考日語能力試、升學，還是短期文化體驗，再比較城市、每週課時、開課日期與住宿。</p>",
+        "note": "剛開始比較學校",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/japanese-language-schools/"
+        },
+        "more": "<ul><li>短期（數週至三個月內）多以短期停留身份上課，課程較彈性。</li><li>長期升學課程（約 1 年至 2 年）一般 4、7、10、1 月入學，需辦留學簽證。</li><li>大城市學校多、選擇廣；地方城市生活費較低、華人較少。</li></ul><p><small>來源：Study in Japan 日語學校介紹。核對：2026-12-04。</small></p>",
+        "id": "jp139"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "大人選校",
+        "title": "大齡學員",
+        "chips": [
+          "三十歲以上",
+          "國籍比例",
+          "試聽"
+        ],
+        "desc": "<p>三四十歲以上想找同齡同學：直接問校方班上年齡層、國籍比例，能否試聽。短期班、半天班、歐美學生多的學校，成人學員通常較多。</p>",
+        "note": "年齡較大、想找同齡同學",
+        "noteLabel": "適合",
+        "more": "<ul><li>日振協名錄頁列有各校在讀學生國籍人數，可先看國籍構成。</li><li>長期升學課程以應屆或二十多歲學生為主；以興趣、生活或工作為目的，可看短期或非全日制課程。</li><li>換校前先拿到新學校錄取，再按入管規定辦手續。</li></ul><p><small>來源：日振協名錄、校方資料。核對：2026-12-04。</small></p>",
+        "id": "jp140"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "費用清單",
+        "title": "費用清單",
+        "chips": [
+          "課程",
+          "住宿",
+          "行前"
+        ],
+        "desc": "<p>報價分四塊比：課程（課時、週數、報名費、教材）、住宿（房型、餐食、押金、安排費）、生活（交通、餐飲、電話）、行前（機票、保險、翻譯、簽證）。</p>",
+        "more": "<ul><li>課程：每週課時、單節分鐘數、總週數、報名費與教材。</li><li>住宿：房型、餐食、入住日期、押金及安排費。</li><li>生活：當地交通、餐飲、電話及個人開支。</li><li>行前：機票、保險、翻譯、簽證官費與簽證中心等第三方費用。</li></ul><p><small>來源：OTC 語校申請資料（原 Notion 中文資料）。核對：2026-12-04。</small></p>",
+        "id": "jp141"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "延期退費",
+        "title": "延期退費",
+        "chips": [
+          "書面條款",
+          "簽證被拒",
+          "轉梯次"
+        ],
+        "desc": "<p>延期、取消入學或簽證未獲批時，請校方書面列明各項費用能否退、申請期限及所需文件；延期者索取新梯次費用單，並確認已付款項能否轉用。</p>",
+        "more": "<ul><li>向校方索取當期費用單，確認學費涵蓋的月份、入學金、教材、住宿押金及付款期限。</li><li>另列機票、保險、交通和生活費，再比較總預算。</li></ul><p><small>來源：OTC 語校申請資料。核對：2026-12-04。</small></p>",
+        "id": "jp142"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "申請材料",
+        "title": "申請材料",
+        "chips": [
+          "年齡程度",
+          "開課月份",
+          "預算"
+        ],
+        "desc": "<p>初次諮詢請提供年齡、日語程度、預計開課月份、學習週數、住宿偏好與總預算。正式報名通常要填申請表並提供身分資料。</p>",
+        "more": "<ul><li>長期課程常見：學歷證明、日語學習證明、經費支付人資料及存款證明。</li><li>學術銜接、長期或未成年課程可能另有成績、程度測試、監護等要求，按校方清單準備。</li></ul><p><small>來源：OTC 語校申請資料、校方招生簡章。核對：2026-12-04。</small></p>",
+        "id": "jp143"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "長期留學",
+        "title": "長期留學",
+        "chips": [
+          "留學簽證",
+          "在留資格",
+          "四期入學"
+        ],
+        "desc": "<p>以「留學」身份赴日讀長期課程，由學校向入管局申請在留資格認定證明書，獲發後再到使領館辦簽證。先確認所選課程能否受理。</p>",
+        "badge": "簽證",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/03_00195.html"
+        },
+        "more": "<ul><li>日本語教育機構分「認定日本語教育機關」（文部科學大臣認定）和「告示日本語教育機關」（法務大臣告示）。</li><li>認定機構的課程分留學、就勞、生活三類；不是每所都設就勞課程。</li></ul><p><small>來源：出入國在留管理廳。核對：2026-12-04。</small></p>",
+        "id": "jp144"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "申請流程",
+        "title": "申請流程",
+        "chips": [
+          "四步",
+          "逐校確認",
+          "錄取"
+        ],
+        "desc": "<p>一、告訴我們時間與預算，選出合適課程；二、核對報價、名額、住宿、付款及取消條款；三、按該校流程協助遞交，確認錄取與付款；四、整理入學、簽證及行前材料。</p>",
+        "more": "<ul><li>簽證資格與結果由主管機關決定。</li><li>各校接受代辦或自行申請的程序不同，申請前逐校確認。</li></ul><p><small>來源：OTC 語校申請資料。核對：2026-12-04。</small></p>",
+        "id": "jp145"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "免費代辦",
+        "title": "免費代辦",
+        "chips": [
+          "選校免費",
+          "逐校確認",
+          "第三方另付"
+        ],
+        "desc": "<p>初次選校及預算梳理免費。合作院校的申請代辦及簽證材料協助免收服務費；學校、政府及第三方費用另付。非合作院校委託前先確認。</p>",
+        "badge": "OTC",
+        "more": "<ul><li>電郵：office@overseasuk.com；微信：overseasus；WhatsApp：+44 7947 991572。</li></ul><p><small>來源：OTC。核對：2026-12-04。</small></p>",
+        "id": "jp146"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "region": "資料說明",
+        "title": "資料說明",
+        "chips": [
+          "精選名單",
+          "非完整",
+          "定期核對"
+        ],
+        "desc": "<p>本頁收錄已核對的學校與課程，不是全國完整名冊，也不表示每校都與 OTC 簽約。日振協會員校按地區整理，完整名單見協會網站。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nisshinkyo.org/search/area.php?lng=1"
+        },
+        "more": "<ul><li>新增學校依日振協名錄（地區檢索）及 Study in Japan 機構資料整理。</li><li>校區、課程及招生對象按各校官方資料確認。</li></ul><p><small>來源：日振協、Study in Japan。核對：2026-12-04。</small></p>",
+        "id": "jp147"
+      }
+    ],
+    "groups": [
+      {
+        "id": "pick",
+        "label": "精選語校",
+        "desc": "台生多、有 1 年課程或可短讀的學校",
+        "heroNote": "台生多可短讀",
+        "anchor": "sec-pick"
+      },
+      {
+        "id": "tokyo",
+        "label": "東京",
+        "desc": "新宿、日暮里、千代田等東京語校",
+        "heroNote": "學校最多選擇廣",
+        "anchor": "sec-tokyo"
+      },
+      {
+        "id": "kanto",
+        "label": "關東周邊",
+        "desc": "茨城、埼玉、千葉",
+        "heroNote": "近東京生活費低",
+        "anchor": "sec-kanto"
+      },
+      {
+        "id": "chubu",
+        "label": "中部長野",
+        "desc": "長野、靜岡、岡崎",
+        "heroNote": "短期遊學與小城",
+        "anchor": "sec-chubu"
+      },
+      {
+        "id": "aichi",
+        "label": "名古屋",
+        "desc": "名古屋市及愛知縣",
+        "heroNote": "愛知 20 所",
+        "anchor": "sec-aichi"
+      },
+      {
+        "id": "osaka",
+        "label": "大阪",
+        "desc": "大阪市各區及堺市",
+        "heroNote": "關西最多語校",
+        "anchor": "sec-osaka"
+      },
+      {
+        "id": "kyoto",
+        "label": "京都兵庫",
+        "desc": "京都市、兵庫縣",
+        "heroNote": "古都與神戶周邊",
+        "anchor": "sec-kyoto"
+      },
+      {
+        "id": "north",
+        "label": "北海東北",
+        "desc": "札幌、函館、仙台",
+        "heroNote": "冬季體驗",
+        "anchor": "sec-north"
+      },
+      {
+        "id": "west",
+        "label": "中國地方",
+        "desc": "廣島、島根",
+        "heroNote": "醫療福祉方向多",
+        "anchor": "sec-west"
+      },
+      {
+        "id": "kyushu",
+        "label": "九州沖繩",
+        "desc": "福岡、熊本、沖繩",
+        "heroNote": "近亞洲氣候暖",
+        "anchor": "sec-kyushu"
+      },
+      {
+        "id": "guide",
+        "label": "申請指南",
+        "desc": "選校、費用、退費、材料與簽證",
+        "heroNote": "費用與流程",
+        "anchor": "sec-guide"
+      }
+    ],
+    "footer": "<p>OTC 合作語校可免費代辦；非合作學校按課程逐校確認。錄取、學費及簽證由學校及日本入管決定。</p>"
+  }
 }
