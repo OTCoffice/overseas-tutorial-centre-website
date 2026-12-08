@@ -63,11 +63,11 @@ test('provider refusal or malformed answer never returns upstream details or ref
 
 const client=await readFile(new URL('../client-portal/interview-coach/client.js',import.meta.url),'utf8');
 function clientFixture({microphone,post}={}){
-  const elements=Object.fromEntries(['start','finish','stop','status','consent','audio','language','credits','feedback','captions','clock'].map(id=>[id,{disabled:false,textContent:'',checked:true,value:'en',play:async()=>{}}]));
+  const elements=Object.fromEntries(['start','finish','stop','status','consent','audio','language','credits','feedback','captions','clock','sign-in-prompt','account-status'].map(id=>[id,{disabled:false,textContent:'',checked:true,value:'en',play:async()=>{}}]));
   const peers=[],tracks=[],posts=[];
   const stream=()=>{const track={stopped:false,stop(){this.stopped=true;}};tracks.push(track);return {getTracks:()=>[track],getAudioTracks:()=>[track]};};
   class Peer{constructor(){peers.push(this);this.dc={readyState:'open',send(){},close(){this.onclose?.();}};}addTrack(){}createDataChannel(){return this.dc;}async createOffer(){return {sdp:'v=0 offer'};}async setLocalDescription(){}async setRemoteDescription(){this.dc.onopen();}close(){this.closed=true;}}
-  const fetch=async(url,opts={})=>{if(opts.method==='POST'){posts.push(opts);return post?post(opts):Response.json({sdp:'v=0 answer',remaining:0});}return Response.json({remaining:1,voiceConfigured:true});};
+  const fetch=async(url,opts={})=>{if(url.includes('get-session'))return Response.json({user:{id:'synthetic-student',email:'student@example.invalid',emailVerified:true}});if(opts.method==='POST'){posts.push(opts);return post?post(opts):Response.json({sdp:'v=0 answer',remaining:0});}return Response.json({remaining:1,voiceConfigured:true});};
   vm.runInNewContext(client,{document:{getElementById:id=>elements[id]},navigator:{mediaDevices:{getUserMedia:()=>microphone?microphone(stream):Promise.resolve(stream())}},window:{addEventListener(){}},fetch,AbortController,RTCPeerConnection:Peer,Date,setInterval:()=>1,clearInterval(){},setTimeout:()=>2,clearTimeout(){}});
   return {elements,peers,tracks,posts};
 }

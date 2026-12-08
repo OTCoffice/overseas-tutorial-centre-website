@@ -16,10 +16,19 @@ function controls() {
 async function refresh(preserveStatus = false) {
   const request = ++accessRequest;
   try {
+    const authResponse = await fetch('/api/client-auth/?path=get-session', {cache:'no-store'});
+    const auth = await authResponse.json();
+    if (request !== accessRequest) return;
+    const signedIn = authResponse.ok && !!auth.user?.id;
+    if ($('sign-in-prompt')) $('sign-in-prompt').hidden = signedIn;
+    if ($('account-status')) $('account-status').textContent = signedIn
+      ? '已登入：'+auth.user.email+'，無需再次登入。' : '尚未登入，請使用客戶中心帳戶登入。';
+    if (!signedIn) throw Error('請先登入客戶中心。');
+    if (!auth.user.emailVerified) throw Error('請先完成電郵驗證，無需重新註冊。');
     const response = await fetch(endpoint, {cache: 'no-store'});
     const data = await response.json();
     if (request !== accessRequest) return;
-    if (!response.ok) throw Error(data.error || 'Access unavailable.');
+    if (!response.ok) throw Error(response.status===403 ? '面試次數尚未分配，請等待 OTC 按註冊電郵開通。老師可直接使用下方的覆核清單。' : data.error || 'Access unavailable.');
     eligible = data.remaining > 0 && data.voiceConfigured;
     $('credits').textContent = data.remaining + ' practice credit(s) available';
     if (!preserveStatus && !attempt) status.textContent = data.voiceConfigured
