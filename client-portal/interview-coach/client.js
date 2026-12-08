@@ -119,6 +119,9 @@ async function connect() {
         if (message.type === 'response.created') session.responding = true;
         if (message.type === 'response.done') {
           session.responding = false;
+          if (session.feedbackRequested) status.textContent = message.response?.status === 'completed'
+            ? 'Feedback ready. End & disconnect when you have copied your notes.'
+            : 'Feedback was cut short. Copy available notes or contact OTC.';
           if (session.timeComplete && !session.feedbackRequested) requestFeedback();
         }
         if (message.type === 'response.output_audio_transcript.done' && message.transcript) {

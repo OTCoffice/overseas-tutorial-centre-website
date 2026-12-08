@@ -48,7 +48,7 @@ test('concurrent starts with one credit permit one provider call',async()=>{
 test('connection payload keeps the project key on the server and bounds each generated response',async()=>{
   const f=fixture({upstream:async(url,options)=>{
     assert.equal(url,'https://api.openai.com/v1/realtime/calls');assert.equal(options.headers.Authorization,'Bearer synthetic-test-key');
-    const session=JSON.parse(options.body.get('session'));assert.equal(session.max_output_tokens,1200);
+    const session=JSON.parse(options.body.get('session'));assert.equal(session.max_output_tokens,4096);
     assert.match(session.instructions,/Cantonese/);assert.match(session.instructions,/one question at a time/);
     assert.notEqual(options.headers['OpenAI-Safety-Identifier'],'synthetic-student');
     return new Response('v=0\r\nanswer');}});
