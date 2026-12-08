@@ -2091,5 +2091,16 @@
   {"route": "/zh/services/us-k12-accompany/", "slug": "us-k12-accompany", "head": "美國陪讀\n孩子讀書看家長身份", "en": "US K-12 for Families", "items": ["家屬簽讀公校免學費", "學生簽只限私校", "回台按年齡編班"]},
   {"route": "/zh/services/recommendation-letters/", "slug": "recommendation-letters", "head": "推薦信\n按推薦人口吻起草", "en": "Recommendation Letters", "items": ["一頁紙・四五百字", "推薦人審閱後簽名", "港碩・英碩・美碩"]},
   {"route": "/zh/services/japan-summer-research/", "slug": "japan-summer-research", "head": "日本暑研\n實驗室暑期研究", "en": "Japan Summer Research", "items": ["東大暑研 12/25 截止", "有獎學金・免費住宿", "不設最低成績"]},
-  {"route": "/zh/services/art-portfolio-coaching/", "slug": "art-portfolio-coaching", "head": "設計申請\n藝術作品集指導", "en": "Art & Design Portfolio Coaching", "items": ["預科・本科・碩士", "八類作品集指導", "八國選校清單"]}
+  {"route": "/zh/services/art-portfolio-coaching/", "slug": "art-portfolio-coaching", "head": "設計申請\n藝術作品集指導", "en": "Art & Design Portfolio Coaching", "items": ["預科・本科・碩士", "八類作品集指導", "八國選校清單"]},
+ {
+   "route": "/zh/study-planning/ucl-slade-fine-art/",
+   "slug": "ucl-slade-fine-art",
+   "head": "Slade 純藝術",
+   "en": "UCL Fine Art BA / BFA",
+   "items": [
+     "作品集格式",
+     "攝影媒介",
+     "A-level 選科"
+   ]
+ }
 ]
