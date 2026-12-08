@@ -112,8 +112,8 @@
   },
   "rewrites": [
     {
-      "source": "/api/client-account/:path*",
-      "destination": "/api/client-auth?path=account"
+      "source": "/api/client-account/:accountPath*",
+      "destination": "/api/client-auth/?path=account"
     },
     {
       "source": "/.well-known/workflow/v1/flow",
