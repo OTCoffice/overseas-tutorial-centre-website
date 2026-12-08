@@ -119,5 +119,6 @@
       "source": "/.well-known/workflow/v1/flow",
       "destination": "/api/interview-deadline"
     }
-  ]
+  ],
+  "outputDirectory": "."
 }
