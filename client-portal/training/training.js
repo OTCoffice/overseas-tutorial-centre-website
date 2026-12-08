@@ -1,0 +1,269 @@
+import { questionSets, writingTasks, listeningSets } from './question-bank.mjs';
+
+const get = id => document.getElementById(id);
+const fillOptions = (select, options) => {
+  for (const [value, label] of options) select.add(new Option(label, value));
+};
+const API = '/api/client-training';
+async function request(payload, signal) {
+  const response = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), signal });
+  const result = await response.json();
+  if (!response.ok) throw new Error(result.error || '未能完成練習。');
+  return result;
+}
+
+const tabs = [...document.querySelectorAll('[data-panel]')];
+const status = get('voice-status');
+const voiceButtons = [get('start-speaking'), get('start-interview')];
+let voice;
+function stopVoice(message = '通話已結束。') {
+  const active = voice;
+  voice = null;
+  if (active) {
+    clearTimeout(active.timer);
+    active.controller.abort();
+    active.stream?.getTracks().forEach(track => track.stop());
+    active.peer?.close();
+  }
+  get('examiner').srcObject = null;
+  voiceButtons.forEach(button => { button.disabled = false; });
+  get('end-voice').hidden = true;
+  status.textContent = message;
+}
+async function startVoice(mode) {
+  if (voice) return;
+  if (!navigator.mediaDevices?.getUserMedia || !window.RTCPeerConnection) {
+    status.textContent = '瀏覽器未提供麥克風或即時通話功能。';
+    return;
+  }
+  const connection = { controller: new AbortController() };
+  voice = connection;
+  voiceButtons.forEach(button => { button.disabled = true; });
+  get('end-voice').hidden = false;
+  status.textContent = '正在連線…';
+  connection.timer = setTimeout(() => { if (voice === connection) stopVoice('連線逾時，請再試一次。'); }, 45000);
+  try {
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+    if (voice !== connection) { stream.getTracks().forEach(track => track.stop()); return; }
+    connection.stream = stream;
+    const peer = new RTCPeerConnection();
+    connection.peer = peer;
+    peer.ontrack = event => {
+      const audio = get('examiner');
+      audio.srcObject = event.streams[0];
+      audio.play().catch(() => { audio.controls = true; });
+    };
+    peer.onconnectionstatechange = () => {
+      if (voice === connection && peer.connectionState === 'failed') stopVoice('連線中斷，請重新開始。');
+    };
+    stream.getTracks().forEach(track => peer.addTrack(track, stream));
+    const events = peer.createDataChannel('oai-events');
+    events.onopen = () => {
+      if (voice !== connection) return;
+      events.send(JSON.stringify({ type: 'response.create' }));
+      clearTimeout(connection.timer);
+      connection.timer = setTimeout(() => stopVoice('本輪語音練習時間已到。'), 15 * 60 * 1000);
+      status.textContent = '已連線。請等候第一題，想要回饋時可說「I’m finished. Please give me feedback.」。';
+    };
+    events.onmessage = event => {
+      try {
+        if (JSON.parse(event.data).type === 'error') status.textContent = '本輪遇到語音錯誤，可結束後重試。';
+      } catch { /* Ignore non-JSON events. */ }
+    };
+    await peer.setLocalDescription(await peer.createOffer());
+    const result = await request({ action:'voice', mode, set: Number(get('topic').value), part:get('part').value, language:get('language').value, sdp:peer.localDescription.sdp }, connection.controller.signal);
+    if (voice === connection) await peer.setRemoteDescription({ type:'answer', sdp:result.sdp });
+  } catch (error) {
+    if (voice === connection) stopVoice(error.name === 'NotAllowedError' ? '請在瀏覽器允許使用麥克風。' : error.message);
+  }
+}
+get('start-speaking').onclick = () => startVoice('ielts');
+get('start-interview').onclick = () => startVoice(get('interview-mode').value);
+get('end-voice').onclick = () => stopVoice();
+get('interview-mode').onchange = () => { get('language-field').hidden = get('interview-mode').value === 'scholarship'; };
+window.addEventListener('pagehide', () => { stopVoice(); window.speechSynthesis?.cancel(); });
+
+const questions = get('questions');
+fillOptions(get('topic'), questionSets.map((set, index) => [index, set.title]));
+let clock;
+function resetClock() {
+  clearInterval(clock);
+  get('speaking-timer').textContent = '';
+}
+function renderQuestions() {
+  resetClock();
+  const part = get('part').value;
+  get('prep-timer').hidden = get('answer-timer').hidden = part === '1' || part === '3';
+  questions.replaceChildren();
+  for (const [stage, question] of questionSets[Number(get('topic').value)].questions) {
+    if (part !== 'all' && part !== stage) continue;
+    const item = document.createElement('li');
+    item.textContent = 'Part ' + stage + ' · ' + question;
+    questions.append(item);
+  }
+}
+function countdown(seconds, label) {
+  resetClock();
+  const end = Date.now() + seconds * 1000;
+  const tick = () => {
+    const remaining = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+    get('speaking-timer').textContent = remaining ? label + ' ' + remaining + ' 秒' : label + '時間到。';
+    if (!remaining) clearInterval(clock);
+  };
+  tick();
+  clock = setInterval(tick, 250);
+}
+get('prep-timer').onclick = () => countdown(60, '準備');
+get('answer-timer').onclick = () => countdown(120, '作答');
+get('topic').onchange = get('part').onchange = renderQuestions;
+renderQuestions();
+
+fillOptions(get('listening-topic'), listeningSets.map((set,index) => [index,set.title]));
+let listened = false;
+let playing = false;
+const listening = () => listeningSets[Number(get('listening-topic').value)];
+function renderListening() {
+  window.speechSynthesis?.cancel();
+  listened = playing = false;
+  get('play-listening').disabled = false;
+  get('mark-listening').disabled = false;
+  get('transcript').hidden = true;
+  get('transcript').open = false;
+  get('listening-result').textContent = '';
+  const children = listening().items.map(([question]) => {
+    const label = document.createElement('label');
+    const input = document.createElement('input');
+    input.maxLength = 80;
+    input.autocomplete = 'off';
+    label.append(question, input);
+    return label;
+  });
+  get('listening-items').replaceChildren(...children);
+}
+get('listening-topic').onchange = renderListening;
+get('play-listening').onclick = () => {
+  if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') {
+    get('listening-result').textContent = '此瀏覽器未提供英文朗讀功能。';
+    return;
+  }
+  const script = listening();
+  const voice = new SpeechSynthesisUtterance(script.transcript);
+  voice.lang = 'en-GB';
+  voice.rate = 0.93;
+  const localVoice = speechSynthesis.getVoices().find(item => item.lang === 'en-GB');
+  if (localVoice) voice.voice = localVoice;
+  playing = true;
+  get('play-listening').disabled = true;
+  voice.onend = () => { if (listening() === script) { playing = false; listened = true; } };
+  voice.onerror = () => {
+    if (listening() !== script) return;
+    playing = false;
+    get('play-listening').disabled = false;
+    get('listening-result').textContent = '音訊播放失敗，請重試。';
+  };
+  speechSynthesis.speak(voice);
+};
+const normalize = value => value.trim().toLowerCase().replace(/[.!]$/, '').replace(/\s+/g,' ');
+const equivalents = { '6':'six', '48':'forty-eight', '2':'two', second:'2nd' };
+get('listening-form').onsubmit = event => {
+  event.preventDefault();
+  if (playing || !listened) {
+    get('listening-result').textContent = '請先聽完音訊。';
+    return;
+  }
+  const current = listening();
+  const inputs = [...event.currentTarget.querySelectorAll('input')];
+  let points = 0;
+  const results = current.items.map(([,expected], index) => {
+    const value = normalize(inputs[index].value);
+    const key = normalize(expected);
+    const correct = value === key || value === equivalents[key];
+    if (correct) points++;
+    inputs[index].readOnly = true;
+    return (index + 1) + '. ' + (correct ? '正確' : '答案：' + expected);
+  });
+  get('listening-result').textContent = points + ' / ' + inputs.length + ' 答對。' + results.join('　');
+  get('mark-listening').disabled = true;
+  get('transcript').querySelector('p').textContent = current.transcript;
+  get('transcript').hidden = false;
+};
+renderListening();
+
+const grammar = [
+  ['The number of students ___ increased since 2020.', ['has','have','is'], 0, '主語是 The number，使用單數 has。'],
+  ['If I had more time, I ___ volunteer.', ['will','would','have'], 1, '假設目前情況不同，用 If + 過去式，主句用 would。'],
+  ['In 2025, the proportion ___ to 35%.', ['rise','has risen','rose'], 2, '2025 年是指定的過去時間，用簡單過去式 rose。'],
+  ['The study ___ by a team of volunteers.', ['conducted','was conducted','has conducting'], 1, '研究是被執行的，用被動式 was conducted。'],
+  ['Equipment ___ available in the library.', ['are','is','have'], 1, 'Equipment 是不可數名詞，使用單數 is。'],
+  ['I know a researcher ___ work focuses on transport.', ['who','which','whose'], 2, 'whose work 表示「這位研究員的研究工作」。'],
+];
+grammar.forEach(([prompt, options, answer, explanation], index) => {
+  const group = document.createElement('fieldset');
+  const legend = document.createElement('legend');
+  legend.textContent = prompt;
+  legend.lang = 'en';
+  group.append(legend);
+  const feedback = document.createElement('p');
+  feedback.setAttribute('role','status');
+  options.forEach((option, choice) => {
+    const label = document.createElement('label');
+    const input = document.createElement('input');
+    input.type = 'radio';
+    input.name = 'grammar-' + index;
+    input.onchange = () => {
+      feedback.textContent = (choice === answer ? '正確。' : '正確答案是 ' + options[answer] + '。') + explanation;
+    };
+    label.append(input, ' ' + option);
+    group.append(label);
+  });
+  group.append(feedback);
+  get('grammar-items').append(group);
+});
+
+fillOptions(get('writing-task'), writingTasks.map(item => [item.id,item.title]));
+get('writing-task').onchange = () => {
+  get('writing-prompt').textContent = writingTasks.find(item => item.id === get('writing-task').value).prompt;
+};
+get('writing-task').onchange();
+get('essay').oninput = () => {
+  get('word-count').textContent = get('essay').value.trim().split(/\s+/).filter(Boolean).length + ' words';
+};
+get('writing-form').onsubmit = async event => {
+  event.preventDefault();
+  const button = event.currentTarget.querySelector('button');
+  button.disabled = true;
+  const feedback = get('writing-feedback');
+  feedback.textContent = '正在批改…';
+  try {
+    const result = await request({ action:'writing', task:get('writing-task').value, answer:get('essay').value });
+    feedback.textContent = result.feedback;
+  } catch (error) {
+    feedback.textContent = error.message;
+  } finally {
+    button.disabled = false;
+  }
+};
+
+for (const tab of tabs) tab.onclick = () => {
+  if (voice) stopVoice();
+  if (tab.dataset.panel !== 'listening' && playing) window.speechSynthesis?.cancel();
+  for (const option of tabs) {
+    const active = option === tab;
+    if (active) option.setAttribute('aria-current','page');
+    else option.removeAttribute('aria-current');
+    get(option.dataset.panel).hidden = !active;
+  }
+  get('voice-controls').hidden = !['speaking','interview'].includes(tab.dataset.panel);
+};
+
+try {
+  const response = await fetch('/api/client-account', { cache:'no-store' });
+  if (response.ok) {
+    get('access').hidden = true;
+    get('workspace').hidden = false;
+  } else {
+    get('access').textContent = [401,403].includes(response.status) ? '請返回客戶中心登入並完成電郵驗證。' : '目前無法確認帳戶，請稍後再試。';
+  }
+} catch {
+  get('access').textContent = '目前無法確認帳戶，請稍後再試。';
+}
