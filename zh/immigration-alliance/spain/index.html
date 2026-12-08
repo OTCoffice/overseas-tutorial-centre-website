@@ -62,7 +62,7 @@
               <h1>西班牙移民政策</h1>
               <p>Digital Nomad、創業、非盈利居留與歐盟長居銜接。</p>
               <div class="actions">
-                <a class="btn btn-primary" href="#routes">主要路線</a>
+                <a class="btn btn-primary" href="#directory">全部路線</a>
                 <a class="btn btn-secondary" href="/zh/immigration-alliance/">返回移民聯盟</a>
               </div>
             </div>
@@ -75,41 +75,237 @@
         </div>
       </section>
 
-      <section class="band compact-band immigration-alliance-country-body" id="routes">
-        <div class="section-head compact-head">
-          <div class="eyebrow">Exteriores</div>
-          <h2>主要路線</h2>
-        <p><a href="#public-fp">西班牙公立 FP｜職業教育與畢業後工作居留</a></p>
-          <p>西班牙數字游民路線對遠程工作來源、NIE、文件認證、收入與社保/稅務安排很敏感；僱員與自僱人可工作的範圍也不同。</p>
-        </div>
-        <div class="immigration-country-route-grid">
+      
+      <style>
+.cd{max-width:1120px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:#1b263d}
+.cd .cd-head h2{font-size:20px;margin:18px 0 4px;padding-left:10px;border-left:4px solid #74333a}
+.cd .cd-head p{margin:0 0 14px;color:#6b6b6b;font-size:13px}
+.cd .cd-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.cd .cd-tab{border:1px solid #d9cfb4;background:#fff;color:#1b263d;border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+.cd .cd-tab.on{background:#1b263d;color:#f9f6ee;border-color:#1b263d;box-shadow:inset 0 -2px 0 #ae9340}
+.cd .cd-search{margin-left:auto;min-width:220px;border:1px solid #d9cfb4;border-radius:999px;padding:7px 14px;font-size:13px}
+.cd .cd-tip{background:#f9f6ee;border-left:4px solid #ae9340;border-radius:8px;padding:10px 14px;font-size:13px;margin:0 0 14px}
+.cd .cd-tip b{margin-right:6px;color:#74333a}
+.cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
+.cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
+.cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
+.cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
+.cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.cd .cd-region{font-size:11px;color:#7a7a7a}
+.cd .cd-badge{font-size:11px;background:#74333a;color:#f9f6ee;border-radius:4px;padding:2px 7px;white-space:nowrap}
+.cd .cd-card h3{font-size:15px;margin:0;line-height:1.4;color:#1b263d}
+.cd .cd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cd .cd-chips span{font-size:11px;background:#f9f6ee;color:#1b263d;border:1px solid #e4dcc8;border-radius:4px;padding:2px 7px}
+.cd .cd-desc{margin:0;line-height:1.75;color:#3d3d3d;flex:1}
+.cd .cd-desc a{color:#74333a}
+.cd .cd-desc p{margin:0 0 8px}.cd .cd-desc p:last-child{margin:0}.cd .cd-desc ol,.cd-desc ul{margin:0;padding-left:20px}.cd .cd-desc table{width:100%;border-collapse:collapse;font-size:13px}.cd .cd-desc th,.cd-desc td{border:1px solid #e4dcc8;padding:7px;text-align:left;vertical-align:top}.cd .cd-desc th{background:#f9f6ee;color:#1b263d}.cd .cd-desc .btn{display:inline-block;margin:4px 0}
+.cd .cd-wide{grid-column:1/-1}
+.cd .cd-note{background:#f9f6ee;border:0;border-left:3px solid #ae9340;border-radius:6px;padding:7px 10px;font-size:12px;color:#5a5a5a;line-height:1.6}
+.cd .cd-note b{color:#74333a;margin-right:4px}
+.cd .cd-btns{display:flex;gap:8px}
+.cd .cd-btns a,.cd .cd-btns a:visited{font-size:13px;text-decoration:none;border-radius:6px;padding:8px 10px;text-align:center}
+.cd .cd-p{flex:1;background:#1b263d;color:#f9f6ee;border-bottom:2px solid #ae9340}
+.cd .cd-s{border:1px solid #ae9340;color:#1b263d;background:#fff}
+.cd .cd-foot{margin-top:18px;font-size:12px;color:#6b6b6b;line-height:1.8}
+.cd .cd-foot a{color:#74333a}
+.cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
+@media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-mini-cards">
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:10px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 4}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-wide{grid-column:1/-1}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 3;padding:8px 10px!important;min-height:0!important;gap:2px!important;border-top-width:2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-loc{font-size:10.5px!important;line-height:1.4;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3.cdm-zh{font-size:12.5px!important;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-en{font-family:Georgia,serif;font-size:10.5px!important;line-height:1.35!important;color:#74333a;margin:0 0 2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd{margin:0!important;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd.cdm-fee{color:#74333a;font-weight:700}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot span{font-size:11px!important;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:3px;padding:0 5px;color:#1b263d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot a{font-size:11px!important;color:#74333a;text-decoration:none;white-space:nowrap;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdx-btn{display:none!important}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 6}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 4}}
+@media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
+</style><section class="cd band" id="directory"><span id="routes"></span>
+<div class="cd-head"><h2>西班牙移民路線</h2><p>非營利居留、數字遊民、自雇、創業、高技術人才、留學轉工作、紮根與入籍；黃金簽證已取消。細節以西班牙移民部門為準。</p></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="otc">OTC專頁</button><button type="button" class="cd-tab" data-tab="res">居留簽證</button><button type="button" class="cd-tab" data-tab="work">工作簽證</button><button type="button" class="cd-tab" data-tab="study">留學轉工</button><button type="button" class="cd-tab" data-tab="settle">紮根定居</button><input class="cd-search" type="search" placeholder="搜尋簽證、職業或關鍵詞" aria-label="搜尋"></div>
+<div class="cd-tip"><b>先說清楚：</b>每張卡一條路線：身份、期限、門檻一眼看；「專頁」是 OTC 已做的詳細頁，「官網」連官方說明。規則常變，以官方最新公告為準；OTC 不保證簽證或永居。</div>
+<div class="cd-grouphead">西班牙移民路線<span><span class="cd-count">22</span> 項</span></div>
+<div class="cd-grid"><div class="cd-sec" data-sec="otc" role="heading" aria-level="3" id="r-otc"><strong>OTC專頁</strong><span>已做成專頁的路線</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>公立職教</h3>
+<p class="cdm-en">Public FP</p><p class="cdm-prog">西班牙公立職業教育（FP）與畢業後工作居留。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生居留</dd><dt>期限</dt><dd>2 年</dd><dt>門檻</dt><dd>高中或專科</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="#public-fp">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>西班牙設計</h3>
+<p class="cdm-en">Design study</p><p class="cdm-prog">室內設計本科、高職、入學要求與畢業居留。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生居留</dd><dt>期限</dt><dd>2–4 年</dd><dt>門檻</dt><dd>錄取</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/spain-design-study/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>平價小國讀研</h3>
+<p class="cdm-en">Affordable masters</p><p class="cdm-prog">30 萬讀奧地利、西班牙、捷克公立碩士。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生居留</dd><dt>期限</dt><dd>1–2 年</dd><dt>門檻</dt><dd>學士學歷</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/affordable-small-country-masters/">專頁 →</a></div>
+</article>
+<div class="cd-sec" data-sec="res" role="heading" aria-level="3" id="r-res"><strong>居留簽證</strong><span>非營利、數字遊民、自雇與創業</span><em>5 項</em></div>
+<article class="cd-card cd-mini" data-tab="res" data-sec="res">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>非營利</h3>
+<p class="cdm-en">Non-lucrative residence</p><p class="cdm-prog">有穩定被動收入或存款，在西班牙居住但不工作。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>1 年，續 2+2</dd><dt>門檻</dt><dd>資金門檻</dd></dl>
+<div class="cdm-foot"><span>不工作</span><a href="https://www.exteriores.gob.es/" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="res" data-sec="res">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>數字遊民</h3>
+<p class="cdm-en">International teleworker</p><p class="cdm-prog">為海外公司遠程工作或接海外客戶。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>最長 3 年，可續</dd><dt>門檻</dt><dd>海外收入</dd></dl>
+<div class="cdm-foot"><span>遠程</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="res" data-sec="res">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>自雇</h3>
+<p class="cdm-en">Self-employment</p><p class="cdm-prog">在西班牙開店、做貿易等自雇經營。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>1 年，可續</dd><dt>門檻</dt><dd>商業計劃＋資金</dd></dl>
+<div class="cdm-foot"><span>自雇</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="res" data-sec="res">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>創業</h3>
+<p class="cdm-en">Entrepreneur (ENISA)</p><p class="cdm-prog">創新型項目，需 ENISA 評估認可。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>最長 3 年</dd><dt>門檻</dt><dd>創新項目</dd></dl>
+<div class="cdm-foot"><span>創業</span><a href="https://www.inclusion.gob.es/web/unidadgrandesempresas" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="res" data-sec="res">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>黃金簽證</h3>
+<p class="cdm-en">Golden visa</p><p class="cdm-prog">購房投資居留已於 2025 年 4 月取消。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">已取消</dd><dt>期限</dt><dd>—</dd><dt>門檻</dt><dd>—</dd></dl>
+<div class="cdm-foot"><span>已取消</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="work" role="heading" aria-level="3" id="r-work"><strong>工作簽證</strong><span>受僱與高技術人才</span><em>6 項</em></div>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>高技術</h3>
+<p class="cdm-en">Highly qualified professional</p><p class="cdm-prog">高學歷專業人才，大企業聘用；由大企業單位審批。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>最長 3 年</dd><dt>門檻</dt><dd>學歷＋薪資</dd></dl>
+<div class="cdm-foot"><span>高技術</span><a href="https://www.inclusion.gob.es/web/unidadgrandesempresas" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>藍卡</h3>
+<p class="cdm-en">EU Blue Card</p><p class="cdm-prog">高學歷或經驗＋薪資門檻。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>最長 3 年</dd><dt>門檻</dt><dd>學歷＋薪資</dd></dl>
+<div class="cdm-foot"><span>藍卡</span><a href="https://www.inclusion.gob.es/web/unidadgrandesempresas" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>受僱</h3>
+<p class="cdm-en">Employee work permit</p><p class="cdm-prog">雇主聘用，一般需證明本地招不到人或屬緊缺職業。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作居留</dd><dt>期限</dt><dd>1 年，可續</dd><dt>門檻</dt><dd>雇主聘書</dd></dl>
+<div class="cdm-foot"><span>雇主擔保</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>企業調派</h3>
+<p class="cdm-en">Intra-corporate transfer</p><p class="cdm-prog">跨國企業調派經理、專家或實習生，由大企業單位審批。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>最長 3 年</dd><dt>門檻</dt><dd>海外任職</dd></dl>
+<div class="cdm-foot"><span>調派</span><a href="https://www.inclusion.gob.es/web/unidadgrandesempresas" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>科研人員</h3>
+<p class="cdm-en">Researcher</p><p class="cdm-prog">大學及研究機構的研究人員。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>最長 3 年</dd><dt>門檻</dt><dd>研究合約</dd></dl>
+<div class="cdm-foot"><span>科研</span><a href="https://www.inclusion.gob.es/web/unidadgrandesempresas" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>季節工</h3>
+<p class="cdm-en">Seasonal work</p><p class="cdm-prog">農業等季節性工作，通過原籍國招聘管理。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作居留</dd><dt>期限</dt><dd>最長 9 個月</dd><dt>門檻</dt><dd>雇主招聘</dd></dl>
+<div class="cdm-foot"><span>季節工</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="study" role="heading" aria-level="3" id="r-study"><strong>留學轉工</strong><span>學生與畢業求職</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>學生</h3>
+<p class="cdm-en">Student stay</p><p class="cdm-prog">學位、碩士及語言課程，2025 年起可兼職每週 30 小時。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生居留</dd><dt>期限</dt><dd>學制期間</dd><dt>門檻</dt><dd>錄取＋資金</dd></dl>
+<div class="cdm-foot"><span>留學</span><a href="https://www.exteriores.gob.es/" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>畢業求職</h3>
+<p class="cdm-en">Job search after studies</p><p class="cdm-prog">西班牙學位畢業後找工作或創業。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時居留</dd><dt>期限</dt><dd>12 個月</dd><dt>門檻</dt><dd>西班牙學歷</dd></dl>
+<div class="cdm-foot"><span>畢業</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>實習</h3>
+<p class="cdm-en">Internship</p><p class="cdm-prog">學生或應屆生在西班牙企業實習。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生居留</dd><dt>期限</dt><dd>按實習</dd><dt>門檻</dt><dd>實習協議</dd></dl>
+<div class="cdm-foot"><span>實習</span><a href="https://www.exteriores.gob.es/" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="settle" role="heading" aria-level="3" id="r-settle"><strong>紮根定居</strong><span>紮根、家庭、永居與入籍</span><em>5 項</em></div>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>紮根</h3>
+<p class="cdm-en">Arraigo</p><p class="cdm-prog">在西班牙住滿一定年限，按社會、勞動、培訓或家庭紐帶申請居留；2025 年改革。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留</dd><dt>期限</dt><dd>按類別</dd><dt>門檻</dt><dd>居住 2 年起</dd></dl>
+<div class="cdm-foot"><span>紮根</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>家庭團聚</h3>
+<p class="cdm-en">Family reunification</p><p class="cdm-prog">合法居留人士的配偶、子女及父母。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">家庭居留</dd><dt>期限</dt><dd>隨主申請</dd><dt>門檻</dt><dd>居留 1 年起</dd></dl>
+<div class="cdm-foot"><span>家庭</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>長期居留</h3>
+<p class="cdm-en">Long-term residence</p><p class="cdm-prog">合法居住滿 5 年。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">長期居留</dd><dt>期限</dt><dd>5 年</dd><dt>門檻</dt><dd>連續居住</dd></dl>
+<div class="cdm-foot"><span>永居</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>入籍</h3>
+<p class="cdm-en">Spanish nationality</p><p class="cdm-prog">一般 10 年；拉美、菲律賓等國籍 2 年。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">公民</dd><dt>期限</dt><dd>10 年</dd><dt>門檻</dt><dd>語言及文化考試</dd></dl>
+<div class="cdm-foot"><span>入籍</span><a href="https://www.mjusticia.gob.es/" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">西班牙</span></div>
+<h3>歐盟家屬</h3>
+<p class="cdm-en">EU family member card</p><p class="cdm-prog">歐盟公民（含西班牙公民）的非歐盟家屬。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">家屬居留</dd><dt>期限</dt><dd>5 年</dd><dt>門檻</dt><dd>家屬關係</dd></dl>
+<div class="cdm-foot"><span>家屬</span><a href="https://www.inclusion.gob.es/web/migraciones" target="_blank" rel="noopener">官網 ↗</a></div>
+</article></div>
+<p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
-            <article>
-              <b>01</b>
-              <strong>Telework / Digital Nomad visa</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
+</section><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
 
-            <article>
-              <b>02</b>
-              <strong>Entrepreneur / startup route</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>03</b>
-              <strong>Non-lucrative residence</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>04</b>
-              <strong>Self-employed professional route</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-        </div>
-      </section>
 
       <section class="band compact-band immigration-alliance-country-body" id="public-fp" aria-labelledby="public-fp-title">
       <div class="section-head compact-head"><h2 id="public-fp-title">西班牙公立 FP｜職業教育與畢業後工作居留</h2></div>

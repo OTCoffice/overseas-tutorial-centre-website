@@ -77,7 +77,7 @@
               <h1>英國移民政策</h1>
               <p>Skilled Worker、Global Talent、Graduate route、ILR 與僱主擔保合規。</p>
               <div class="actions">
-                <a class="btn btn-primary" href="#routes">主要路線</a>
+                <a class="btn btn-primary" href="#directory">全部路線</a>
                 <a class="btn btn-secondary" href="/zh/immigration-alliance/">返回移民聯盟</a>
               </div>
             </div>
@@ -90,40 +90,330 @@
         </div>
       </section>
 
-      <section class="band compact-band immigration-alliance-country-body" id="routes">
-        <div class="section-head compact-head">
-          <div class="eyebrow">GOV.UK</div>
-          <h2>主要路線</h2>
-          <p>2026 年英國路線重點在 sponsor compliance、Skilled Worker Appendix、薪資與英語要求；學生家庭要把 offer、雇主 sponsor 與 ILR 時間線分開看。</p>
-        </div>
-        <div class="immigration-country-route-grid">
+      
+      <style>
+.cd{max-width:1120px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:#1b263d}
+.cd .cd-head h2{font-size:20px;margin:18px 0 4px;padding-left:10px;border-left:4px solid #74333a}
+.cd .cd-head p{margin:0 0 14px;color:#6b6b6b;font-size:13px}
+.cd .cd-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.cd .cd-tab{border:1px solid #d9cfb4;background:#fff;color:#1b263d;border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+.cd .cd-tab.on{background:#1b263d;color:#f9f6ee;border-color:#1b263d;box-shadow:inset 0 -2px 0 #ae9340}
+.cd .cd-search{margin-left:auto;min-width:220px;border:1px solid #d9cfb4;border-radius:999px;padding:7px 14px;font-size:13px}
+.cd .cd-tip{background:#f9f6ee;border-left:4px solid #ae9340;border-radius:8px;padding:10px 14px;font-size:13px;margin:0 0 14px}
+.cd .cd-tip b{margin-right:6px;color:#74333a}
+.cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
+.cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
+.cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
+.cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
+.cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.cd .cd-region{font-size:11px;color:#7a7a7a}
+.cd .cd-badge{font-size:11px;background:#74333a;color:#f9f6ee;border-radius:4px;padding:2px 7px;white-space:nowrap}
+.cd .cd-card h3{font-size:15px;margin:0;line-height:1.4;color:#1b263d}
+.cd .cd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cd .cd-chips span{font-size:11px;background:#f9f6ee;color:#1b263d;border:1px solid #e4dcc8;border-radius:4px;padding:2px 7px}
+.cd .cd-desc{margin:0;line-height:1.75;color:#3d3d3d;flex:1}
+.cd .cd-desc a{color:#74333a}
+.cd .cd-desc p{margin:0 0 8px}.cd .cd-desc p:last-child{margin:0}.cd .cd-desc ol,.cd-desc ul{margin:0;padding-left:20px}.cd .cd-desc table{width:100%;border-collapse:collapse;font-size:13px}.cd .cd-desc th,.cd-desc td{border:1px solid #e4dcc8;padding:7px;text-align:left;vertical-align:top}.cd .cd-desc th{background:#f9f6ee;color:#1b263d}.cd .cd-desc .btn{display:inline-block;margin:4px 0}
+.cd .cd-wide{grid-column:1/-1}
+.cd .cd-note{background:#f9f6ee;border:0;border-left:3px solid #ae9340;border-radius:6px;padding:7px 10px;font-size:12px;color:#5a5a5a;line-height:1.6}
+.cd .cd-note b{color:#74333a;margin-right:4px}
+.cd .cd-btns{display:flex;gap:8px}
+.cd .cd-btns a,.cd .cd-btns a:visited{font-size:13px;text-decoration:none;border-radius:6px;padding:8px 10px;text-align:center}
+.cd .cd-p{flex:1;background:#1b263d;color:#f9f6ee;border-bottom:2px solid #ae9340}
+.cd .cd-s{border:1px solid #ae9340;color:#1b263d;background:#fff}
+.cd .cd-foot{margin-top:18px;font-size:12px;color:#6b6b6b;line-height:1.8}
+.cd .cd-foot a{color:#74333a}
+.cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
+@media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-mini-cards">
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:10px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 4}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-wide{grid-column:1/-1}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 3;padding:8px 10px!important;min-height:0!important;gap:2px!important;border-top-width:2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-loc{font-size:10.5px!important;line-height:1.4;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3.cdm-zh{font-size:12.5px!important;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-en{font-family:Georgia,serif;font-size:10.5px!important;line-height:1.35!important;color:#74333a;margin:0 0 2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd{margin:0!important;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd.cdm-fee{color:#74333a;font-weight:700}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot span{font-size:11px!important;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:3px;padding:0 5px;color:#1b263d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot a{font-size:11px!important;color:#74333a;text-decoration:none;white-space:nowrap;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdx-btn{display:none!important}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 6}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 4}}
+@media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
+</style><section class="cd band" id="directory"><span id="routes"></span>
+<div class="cd-head"><h2>英國移民路線</h2><p>工作簽證、人才簽證、留學轉工作、家庭與定居入籍；每卡連 GOV.UK 或 OTC 專頁。2025 年白皮書提出定居年限改革，以官方最新規則為準。</p></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="otc">OTC專頁</button><button type="button" class="cd-tab" data-tab="work">工作簽證</button><button type="button" class="cd-tab" data-tab="talent">人才創業</button><button type="button" class="cd-tab" data-tab="youth">短期打工</button><button type="button" class="cd-tab" data-tab="study">留學轉工</button><button type="button" class="cd-tab" data-tab="family">家庭團聚</button><button type="button" class="cd-tab" data-tab="settle">定居入籍</button><input class="cd-search" type="search" placeholder="搜尋簽證、職業或關鍵詞" aria-label="搜尋"></div>
+<div class="cd-tip"><b>先說清楚：</b>每張卡一條路線：身份、期限、門檻一眼看；「專頁」是 OTC 已做的詳細頁，「官網」連官方說明。規則常變，以官方最新公告為準；OTC 不保證簽證或永居。</div>
+<div class="cd-grouphead">英國移民路線<span><span class="cd-count">35</span> 項</span></div>
+<div class="cd-grid"><div class="cd-sec" data-sec="otc" role="heading" aria-level="3" id="r-otc"><strong>OTC專頁</strong><span>已做成專頁的路線</span><em>8 項</em></div>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>英國學簽</h3>
+<p class="cdm-en">Student visa</p><p class="cdm-prog">CAS、資金證明 28 天、TB 檢測、網申及遞簽全程跟進。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>學制期間</dd><dt>門檻</dt><dd>錄取＋CAS</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/uk-student-visa/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>英國插班</h3>
+<p class="cdm-en">Top-up</p><p class="cdm-prog">專科、HND 升英國學士最後一年，3+1／2+2。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>1 年</dd><dt>門檻</dt><dd>專科或 HND</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/uk-top-up/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>平價私校</h3>
+<p class="cdm-en">Affordable private school</p><p class="cdm-prog">潤學案例：英國私校怎麼讀最省。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>中學階段</dd><dt>門檻</dt><dd>入學評估</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/uk-affordable-private-school/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>平價公校</h3>
+<p class="cdm-en">Affordable state school</p><p class="cdm-prog">潤學案例：家長簽證帶孩子讀英國公立學校。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">家長身份</dd><dt>期限</dt><dd>按簽證</dd><dt>門檻</dt><dd>家長簽證</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/uk-affordable-state-school/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>求職簽證</h3>
+<p class="cdm-en">High Potential Individual</p><p class="cdm-prog">英國 HPI、荷蘭 Zoekjaar、日本 J-Find 名校畢業求職簽證。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">求職簽證</dd><dt>期限</dt><dd>2–3 年</dd><dt>門檻</dt><dd>名校畢業</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/graduate-job-search-visas/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>全球人才</h3>
+<p class="cdm-en">Global Talent</p><p class="cdm-prog">學術研究、數字科技、藝術文化領域人才簽證申請支援。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">人才簽證</dd><dt>期限</dt><dd>最長 5 年</dd><dt>門檻</dt><dd>背書機構認可</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/uk-global-talent-support/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>季節工</h3>
+<p class="cdm-en">Seasonal Worker</p><p class="cdm-prog">英國農場季節工簽證與持牌機構。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>最長 6 個月</dd><dt>門檻</dt><dd>持牌機構擔保</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/uk-seasonal-worker/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>英國護理</h3>
+<p class="cdm-en">UK nursing</p><p class="cdm-prog">NMC 註冊、OSCE 考試、醫護工簽與定居。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">醫護工簽</dd><dt>期限</dt><dd>按合約</dd><dt>門檻</dt><dd>護理學歷</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/nursing/uk/">專頁 →</a></div>
+</article>
+<div class="cd-sec" data-sec="work" role="heading" aria-level="3" id="r-work"><strong>工作簽證</strong><span>雇主擔保工簽</span><em>10 項</em></div>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>技術工簽</h3>
+<p class="cdm-en">Skilled Worker</p><p class="cdm-prog">持牌雇主擔保，職位及薪資要達門檻。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作簽證</dd><dt>期限</dt><dd>最長 5 年，可續</dd><dt>門檻</dt><dd>雇主擔保＋英語</dd></dl>
+<div class="cdm-foot"><span>雇主擔保</span><a href="https://www.gov.uk/skilled-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>醫護工簽</h3>
+<p class="cdm-en">Health and Care Worker</p><p class="cdm-prog">醫生、護士、專職醫療人員的醫護工簽，簽證費較低。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作簽證</dd><dt>期限</dt><dd>最長 5 年，可續</dd><dt>門檻</dt><dd>NHS 等雇主</dd></dl>
+<div class="cdm-foot"><span>醫護</span><a href="https://www.gov.uk/health-care-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>高管專家</h3>
+<p class="cdm-en">Senior or Specialist Worker</p><p class="cdm-prog">跨國公司調派高管或專家（全球商業流動類）。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>按調派</dd><dt>門檻</dt><dd>海外任職</dd></dl>
+<div class="cdm-foot"><span>跨國調派</span><a href="https://www.gov.uk/senior-specialist-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>擴張工簽</h3>
+<p class="cdm-en">Scale-up Worker</p><p class="cdm-prog">高增長企業聘用，半年後可換工作不受擔保限制。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作簽證</dd><dt>期限</dt><dd>2 年，可續</dd><dt>門檻</dt><dd>擴張企業聘書</dd></dl>
+<div class="cdm-foot"><span>高薪</span><a href="https://www.gov.uk/scale-up-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>創意工簽</h3>
+<p class="cdm-en">Creative Worker</p><p class="cdm-prog">演藝、文化領域短期工作。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>最長 12 個月</dd><dt>門檻</dt><dd>持牌擔保</dd></dl>
+<div class="cdm-foot"><span>藝術</span><a href="https://www.gov.uk/creative-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>慈善工作</h3>
+<p class="cdm-en">Charity Worker</p><p class="cdm-prog">在慈善機構做無薪志願工作。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>最長 12 個月</dd><dt>門檻</dt><dd>持牌擔保</dd></dl>
+<div class="cdm-foot"><span>志願</span><a href="https://www.gov.uk/charity-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>宗教工作</h3>
+<p class="cdm-en">Religious Worker</p><p class="cdm-prog">宗教機構的支援性工作。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>最長 2 年</dd><dt>門檻</dt><dd>宗教機構</dd></dl>
+<div class="cdm-foot"><span>宗教</span><a href="https://www.gov.uk/religious-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>運動員</h3>
+<p class="cdm-en">International Sportsperson</p><p class="cdm-prog">國際認可運動員、教練。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作簽證</dd><dt>期限</dt><dd>按簽證</dd><dt>門檻</dt><dd>體育機構背書</dd></dl>
+<div class="cdm-foot"><span>體育</span><a href="https://www.gov.uk/international-sportsperson-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>祖籍簽證</h3>
+<p class="cdm-en">UK Ancestry</p><p class="cdm-prog">英聯邦公民，祖父母一方在英國出生。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作簽證</dd><dt>期限</dt><dd>5 年</dd><dt>門檻</dt><dd>英聯邦＋祖籍</dd></dl>
+<div class="cdm-foot"><span>祖籍</span><a href="https://www.gov.uk/ancestry-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>家政工人</h3>
+<p class="cdm-en">Domestic Workers</p><p class="cdm-prog">隨雇主赴英的私人家政工人。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>最長 6 個月</dd><dt>門檻</dt><dd>原雇主</dd></dl>
+<div class="cdm-foot"><span>家政</span><a href="https://www.gov.uk/domestic-workers-in-a-private-household-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="talent" role="heading" aria-level="3" id="r-talent"><strong>人才創業</strong><span>不需雇主或自行創業</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="talent" data-sec="talent">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>全球人才</h3>
+<p class="cdm-en">Global Talent</p><p class="cdm-prog">研究、科技、藝術領袖或潛力人才，不需雇主。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">人才簽證</dd><dt>期限</dt><dd>最長 5 年</dd><dt>門檻</dt><dd>背書或獎項</dd></dl>
+<div class="cdm-foot"><span>不需雇主</span><a href="https://www.gov.uk/global-talent" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="talent" data-sec="talent">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>高潛人才</h3>
+<p class="cdm-en">High Potential Individual</p><p class="cdm-prog">全球名校畢業 5 年內，不需聘書。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">求職簽證</dd><dt>期限</dt><dd>2 年（博士 3 年）</dd><dt>門檻</dt><dd>名單內大學</dd></dl>
+<div class="cdm-foot"><span>名校</span><a href="https://www.gov.uk/high-potential-individual-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="talent" data-sec="talent">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>創新創業</h3>
+<p class="cdm-en">Innovator Founder</p><p class="cdm-prog">創新、可行、可擴展的新業務，需背書機構認可。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">創業簽證</dd><dt>期限</dt><dd>3 年，可續</dd><dt>門檻</dt><dd>背書機構</dd></dl>
+<div class="cdm-foot"><span>創業</span><a href="https://www.gov.uk/innovator-founder-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="youth" role="heading" aria-level="3" id="r-youth"><strong>短期打工</strong><span>青年交流與季節工</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="youth" data-sec="youth">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>青年交流</h3>
+<p class="cdm-en">Youth Mobility Scheme</p><p class="cdm-prog">香港、台灣、日本、韓國等地青年赴英打工度假，部分地區抽籤。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">打工度假</dd><dt>期限</dt><dd>2 年（部分 3 年）</dd><dt>門檻</dt><dd>18–30／35 歲</dd></dl>
+<div class="cdm-foot"><span>打工度假</span><a href="https://www.gov.uk/youth-mobility" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="youth" data-sec="youth">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>季節工</h3>
+<p class="cdm-en">Seasonal Worker</p><p class="cdm-prog">農場園藝、家禽季節工。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>最長 6 個月</dd><dt>門檻</dt><dd>持牌機構</dd></dl>
+<div class="cdm-foot"><span>季節工</span><a href="https://www.gov.uk/seasonal-worker-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="youth" data-sec="youth">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>政府交流</h3>
+<p class="cdm-en">Government Authorised Exchange</p><p class="cdm-prog">實習、研究、培訓類交流項目。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>最長 1–2 年</dd><dt>門檻</dt><dd>交流機構擔保</dd></dl>
+<div class="cdm-foot"><span>實習</span><a href="https://www.gov.uk/government-authorised-exchange" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="study" role="heading" aria-level="3" id="r-study"><strong>留學轉工</strong><span>學生簽證與畢業工作</span><em>4 項</em></div>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>學生簽證</h3>
+<p class="cdm-en">Student visa</p><p class="cdm-prog">16 歲以上學位及預科課程。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>學制期間</dd><dt>門檻</dt><dd>CAS＋英語</dd></dl>
+<div class="cdm-foot"><span>留學</span><a href="https://www.gov.uk/student-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>兒童學簽</h3>
+<p class="cdm-en">Child Student</p><p class="cdm-prog">4–17 歲讀英國私立學校。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>學制期間</dd><dt>門檻</dt><dd>私校錄取</dd></dl>
+<div class="cdm-foot"><span>私校</span><a href="https://www.gov.uk/child-study-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>陪讀家長</h3>
+<p class="cdm-en">Parent of a Child Student</p><p class="cdm-prog">陪 4–11 歲孩子在英國讀私立學校。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">陪讀簽證</dd><dt>期限</dt><dd>最長 12 個月，可續</dd><dt>門檻</dt><dd>孩子持兒童學簽</dd></dl>
+<div class="cdm-foot"><span>陪讀</span><a href="https://www.gov.uk/parent-of-a-child-at-school-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>畢業工簽</h3>
+<p class="cdm-en">Graduate visa</p><p class="cdm-prog">英國學位畢業後留英工作，不需雇主；政府擬縮短期限。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">畢業工簽</dd><dt>期限</dt><dd>2 年（博士 3 年）</dd><dt>門檻</dt><dd>英國學位</dd></dl>
+<div class="cdm-foot"><span>不需雇主</span><a href="https://www.gov.uk/graduate-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="family" role="heading" aria-level="3" id="r-family"><strong>家庭團聚</strong><span>配偶、父母與親屬</span><em>4 項</em></div>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>配偶簽證</h3>
+<p class="cdm-en">Partner or Spouse visa</p><p class="cdm-prog">英國公民或定居人士的配偶、伴侶。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">家庭簽證</dd><dt>期限</dt><dd>先 30–33 個月</dd><dt>門檻</dt><dd>收入門檻</dd></dl>
+<div class="cdm-foot"><span>家庭</span><a href="https://www.gov.uk/uk-family-visa/partner-spouse" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>父母簽證</h3>
+<p class="cdm-en">Parent visa</p><p class="cdm-prog">照顧在英國的子女的父母。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">家庭簽證</dd><dt>期限</dt><dd>先 30–33 個月</dd><dt>門檻</dt><dd>子女在英</dd></dl>
+<div class="cdm-foot"><span>家庭</span><a href="https://www.gov.uk/uk-family-visa/parent" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>成年親屬</h3>
+<p class="cdm-en">Adult Dependent Relative</p><p class="cdm-prog">需長期照顧的年長親屬，門檻很高。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">定居</dd><dt>期限</dt><dd>直接定居</dd><dt>門檻</dt><dd>嚴格照護要求</dd></dl>
+<div class="cdm-foot"><span>難度高</span><a href="https://www.gov.uk/uk-family-visa/adult-dependant-relative" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>BN(O)</h3>
+<p class="cdm-en">British National (Overseas)</p><p class="cdm-prog">BN(O) 身份港人及家屬。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留簽證</dd><dt>期限</dt><dd>5 年轉定居</dd><dt>門檻</dt><dd>BN(O) 身份</dd></dl>
+<div class="cdm-foot"><span>港人</span><a href="https://www.gov.uk/british-national-overseas-bno-visa" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="settle" role="heading" aria-level="3" id="r-settle"><strong>定居入籍</strong><span>永居、長居與入籍</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>永居</h3>
+<p class="cdm-en">Indefinite Leave to Remain</p><p class="cdm-prog">多數工作路線滿 5 年可申請定居；改革方案擬延長，以官方為準。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>5 年（擬改）</dd><dt>門檻</dt><dd>英語及生活考試</dd></dl>
+<div class="cdm-foot"><span>定居</span><a href="https://www.gov.uk/settle-in-the-uk" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>長居</h3>
+<p class="cdm-en">Long Residence</p><p class="cdm-prog">合法居住滿 10 年申請定居。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>10 年</dd><dt>門檻</dt><dd>連續合法居留</dd></dl>
+<div class="cdm-foot"><span>長居</span><a href="https://www.gov.uk/long-residence" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="settle" data-sec="settle">
+<div class="cd-top"><span class="cd-region">英國</span></div>
+<h3>入籍</h3>
+<p class="cdm-en">British citizenship</p><p class="cdm-prog">取得定居身份後一般再滿 12 個月可申請入籍。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">公民</dd><dt>期限</dt><dd>定居後 1 年</dd><dt>門檻</dt><dd>生活考試</dd></dl>
+<div class="cdm-foot"><span>入籍</span><a href="https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain" target="_blank" rel="noopener">官網 ↗</a></div>
+</article></div>
+<p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
-            <article>
-              <b>01</b>
-              <strong>Skilled Worker</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
+</section><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
 
-            <article>
-              <b>02</b>
-              <strong>Global Talent</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>03</b>
-              <strong>Graduate route → sponsored work</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>04</b>
-              <strong>ILR long-term planning</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-        </div>
-      </section>
 
       <section class="band compact-band immigration-alliance-country-sources">
         <div class="section-head compact-head">

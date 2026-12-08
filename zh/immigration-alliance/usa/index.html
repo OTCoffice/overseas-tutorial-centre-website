@@ -77,7 +77,7 @@
               <h1>美國移民政策</h1>
               <p>EB-1 / EB-2 / EB-5、H-1B、OPT / STEM OPT、綠卡排期與身份銜接。</p>
               <div class="actions">
-                <a class="btn btn-primary" href="#routes">主要路線</a>
+                <a class="btn btn-primary" href="#directory">全部路線</a>
                 <a class="btn btn-secondary" href="/zh/immigration-alliance/">返回移民聯盟</a>
               </div>
             </div>
@@ -90,40 +90,372 @@
         </div>
       </section>
 
-      <section class="band compact-band immigration-alliance-country-body" id="routes">
-        <div class="section-head compact-head">
-          <div class="eyebrow">USCIS / DOS</div>
-          <h2>主要路線</h2>
-          <p>2026 年應同時查看 USCIS STEM professional options、Department of State Visa Bulletin 與 EB-5 投資額口徑；中國大陸出生申請人尤其要核對 employment-based 排期。</p>
-        </div>
-        <div class="immigration-country-route-grid">
+      
+      <style>
+.cd{max-width:1120px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:#1b263d}
+.cd .cd-head h2{font-size:20px;margin:18px 0 4px;padding-left:10px;border-left:4px solid #74333a}
+.cd .cd-head p{margin:0 0 14px;color:#6b6b6b;font-size:13px}
+.cd .cd-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.cd .cd-tab{border:1px solid #d9cfb4;background:#fff;color:#1b263d;border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+.cd .cd-tab.on{background:#1b263d;color:#f9f6ee;border-color:#1b263d;box-shadow:inset 0 -2px 0 #ae9340}
+.cd .cd-search{margin-left:auto;min-width:220px;border:1px solid #d9cfb4;border-radius:999px;padding:7px 14px;font-size:13px}
+.cd .cd-tip{background:#f9f6ee;border-left:4px solid #ae9340;border-radius:8px;padding:10px 14px;font-size:13px;margin:0 0 14px}
+.cd .cd-tip b{margin-right:6px;color:#74333a}
+.cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
+.cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
+.cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
+.cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
+.cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.cd .cd-region{font-size:11px;color:#7a7a7a}
+.cd .cd-badge{font-size:11px;background:#74333a;color:#f9f6ee;border-radius:4px;padding:2px 7px;white-space:nowrap}
+.cd .cd-card h3{font-size:15px;margin:0;line-height:1.4;color:#1b263d}
+.cd .cd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cd .cd-chips span{font-size:11px;background:#f9f6ee;color:#1b263d;border:1px solid #e4dcc8;border-radius:4px;padding:2px 7px}
+.cd .cd-desc{margin:0;line-height:1.75;color:#3d3d3d;flex:1}
+.cd .cd-desc a{color:#74333a}
+.cd .cd-desc p{margin:0 0 8px}.cd .cd-desc p:last-child{margin:0}.cd .cd-desc ol,.cd-desc ul{margin:0;padding-left:20px}.cd .cd-desc table{width:100%;border-collapse:collapse;font-size:13px}.cd .cd-desc th,.cd-desc td{border:1px solid #e4dcc8;padding:7px;text-align:left;vertical-align:top}.cd .cd-desc th{background:#f9f6ee;color:#1b263d}.cd .cd-desc .btn{display:inline-block;margin:4px 0}
+.cd .cd-wide{grid-column:1/-1}
+.cd .cd-note{background:#f9f6ee;border:0;border-left:3px solid #ae9340;border-radius:6px;padding:7px 10px;font-size:12px;color:#5a5a5a;line-height:1.6}
+.cd .cd-note b{color:#74333a;margin-right:4px}
+.cd .cd-btns{display:flex;gap:8px}
+.cd .cd-btns a,.cd .cd-btns a:visited{font-size:13px;text-decoration:none;border-radius:6px;padding:8px 10px;text-align:center}
+.cd .cd-p{flex:1;background:#1b263d;color:#f9f6ee;border-bottom:2px solid #ae9340}
+.cd .cd-s{border:1px solid #ae9340;color:#1b263d;background:#fff}
+.cd .cd-foot{margin-top:18px;font-size:12px;color:#6b6b6b;line-height:1.8}
+.cd .cd-foot a{color:#74333a}
+.cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
+@media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-mini-cards">
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:10px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 4}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-wide{grid-column:1/-1}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 3;padding:8px 10px!important;min-height:0!important;gap:2px!important;border-top-width:2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-loc{font-size:10.5px!important;line-height:1.4;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3.cdm-zh{font-size:12.5px!important;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-en{font-family:Georgia,serif;font-size:10.5px!important;line-height:1.35!important;color:#74333a;margin:0 0 2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd{margin:0!important;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd.cdm-fee{color:#74333a;font-weight:700}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot span{font-size:11px!important;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:3px;padding:0 5px;color:#1b263d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot a{font-size:11px!important;color:#74333a;text-decoration:none;white-space:nowrap;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdx-btn{display:none!important}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 6}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 4}}
+@media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
+</style><section class="cd band" id="directory"><span id="routes"></span>
+<div class="cd-head"><h2>美國移民路線</h2><p>工作簽證、職業綠卡、投資、留學轉工作、家庭團聚與特殊路線；每卡連官方說明或 OTC 專頁。</p></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="otc">OTC專頁</button><button type="button" class="cd-tab" data-tab="work">工作簽證</button><button type="button" class="cd-tab" data-tab="study">留學轉工</button><button type="button" class="cd-tab" data-tab="gc">職業綠卡</button><button type="button" class="cd-tab" data-tab="invest">投資創業</button><button type="button" class="cd-tab" data-tab="family">家庭團聚</button><button type="button" class="cd-tab" data-tab="other">其他路線</button><input class="cd-search" type="search" placeholder="搜尋簽證、職業或關鍵詞" aria-label="搜尋"></div>
+<div class="cd-tip"><b>先說清楚：</b>每張卡一條路線：身份、期限、門檻一眼看；「專頁」是 OTC 已做的詳細頁，「官網」連官方說明。規則常變，以官方最新公告為準；OTC 不保證簽證或永居。</div>
+<div class="cd-grouphead">美國移民路線<span><span class="cd-count">41</span> 項</span></div>
+<div class="cd-grid"><div class="cd-sec" data-sec="otc" role="heading" aria-level="3" id="r-otc"><strong>OTC專頁</strong><span>已做成專頁的路線</span><em>7 項</em></div>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>美國土木</h3>
+<p class="cdm-en">Civil Engineer · PE</p><p class="cdm-prog">潤學案例：土木本科赴美讀碩，3 年理工實習期抽 H-1B，考 PE 執照，雇主擔保綠卡。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業案例</dd><dt>期限</dt><dd>碩士到綠卡</dd><dt>門檻</dt><dd>土木本科</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/us-civil-engineer-pe/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-1A申請</h3>
+<p class="cdm-en">EB-1A / NIW research</p><p class="cdm-prog">科研人員自主申請綠卡：論文、引用、推薦信與研究材料整理。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">自主申請</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>研究成果</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/us-eb1a-niw-research-support/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-3移民</h3>
+<p class="cdm-en">EB-3 Other Workers</p><p class="cdm-prog">非技術職位雇主擔保綠卡：勞工證、雇主資格與排期。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">雇主擔保</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>雇主擔保</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/us-eb3-other-workers/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>美國OPT</h3>
+<p class="cdm-en">OPT job search</p><p class="cdm-prog">F-1 畢業生 OPT 找工作、STEM OPT 延長與轉 H-1B。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">畢業實習</dd><dt>期限</dt><dd>12–36個月</dd><dt>門檻</dt><dd>F-1 畢業</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/us-opt-job-search-support/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>美國護理</h3>
+<p class="cdm-en">US nursing</p><p class="cdm-prog">護士 NCLEX 考牌、州執照與護士綠卡路線。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業案例</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>護理學歷</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/nursing/usa/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>營地工作</h3>
+<p class="cdm-en">Camp work</p><p class="cdm-prog">暑期營地工作與交流簽證安排。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">短期交流</dd><dt>期限</dt><dd>暑期</dd><dt>門檻</dt><dd>在讀學生</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/us-camp-work/">專頁 →</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>美國ITP</h3>
+<p class="cdm-en">Internship &amp; Training</p><p class="cdm-prog">J-1 實習及培訓項目：雇主、贊助機構與簽證。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">交流簽證</dd><dt>期限</dt><dd>最長 18 個月</dd><dt>門檻</dt><dd>學歷或經驗</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/usa-itp-support/">專頁 →</a></div>
+</article>
+<div class="cd-sec" data-sec="work" role="heading" aria-level="3" id="r-work"><strong>工作簽證</strong><span>雇主擔保或條約國身份的臨時工簽</span><em>12 項</em></div>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>H-1B</h3>
+<p class="cdm-en">H-1B Specialty Occupation</p><p class="cdm-prog">專業職位工簽，雇主遞交，名額不足時年度抽籤。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>3 年，可延至 6 年</dd><dt>門檻</dt><dd>學士＋雇主</dd></dl>
+<div class="cdm-foot"><span>抽籤</span><a href="https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>L-1A</h3>
+<p class="cdm-en">L-1A Intracompany Executive</p><p class="cdm-prog">海外關聯公司調派高管或經理赴美。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>最長 7 年</dd><dt>門檻</dt><dd>海外任職 1 年</dd></dl>
+<div class="cdm-foot"><span>跨國調派</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1a-intracompany-transferee-executive-or-manager" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>L-1B</h3>
+<p class="cdm-en">L-1B Specialized Knowledge</p><p class="cdm-prog">調派具公司專門知識的員工赴美。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>最長 5 年</dd><dt>門檻</dt><dd>海外任職 1 年</dd></dl>
+<div class="cdm-foot"><span>跨國調派</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/l-1b-intracompany-transferee-specialized-knowledge" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>O-1</h3>
+<p class="cdm-en">O-1 Extraordinary Ability</p><p class="cdm-prog">科學、藝術、教育、商業、體育傑出人才。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>3 年，可延</dd><dt>門檻</dt><dd>持續受業內認可</dd></dl>
+<div class="cdm-foot"><span>人才</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>E-2</h3>
+<p class="cdm-en">E-2 Treaty Investor</p><p class="cdm-prog">條約國公民在美實質投資經營企業；中國大陸不在條約國名單。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>可續期</dd><dt>門檻</dt><dd>條約國國籍</dd></dl>
+<div class="cdm-foot"><span>投資</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>E-1</h3>
+<p class="cdm-en">E-1 Treaty Trader</p><p class="cdm-prog">條約國公民與美國有大量貿易往來。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>可續期</dd><dt>門檻</dt><dd>條約國國籍</dd></dl>
+<div class="cdm-foot"><span>貿易</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-1-treaty-traders" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>E-3</h3>
+<p class="cdm-en">E-3 Australian Professionals</p><p class="cdm-prog">澳洲公民專業職位工簽。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>2 年，可續</dd><dt>門檻</dt><dd>澳洲公民</dd></dl>
+<div class="cdm-foot"><span>國籍限定</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-3-specialty-occupation-workers-from-australia" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>TN</h3>
+<p class="cdm-en">TN USMCA Professionals</p><p class="cdm-prog">加拿大、墨西哥公民按清單職業赴美工作。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>3 年，可續</dd><dt>門檻</dt><dd>加墨公民</dd></dl>
+<div class="cdm-foot"><span>國籍限定</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/tn-usmca-professionals" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>H-2B</h3>
+<p class="cdm-en">H-2B Non-agricultural</p><p class="cdm-prog">非農業季節性或臨時職位，如酒店、景區。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>按雇主需求</dd><dt>門檻</dt><dd>雇主擔保</dd></dl>
+<div class="cdm-foot"><span>季節工</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2b-temporary-non-agricultural-workers" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>H-2A</h3>
+<p class="cdm-en">H-2A Agricultural</p><p class="cdm-prog">農業季節工。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>按農季</dd><dt>門檻</dt><dd>雇主擔保</dd></dl>
+<div class="cdm-foot"><span>季節工</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-2a-temporary-agricultural-workers" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>P-1</h3>
+<p class="cdm-en">P-1 Athletes &amp; Entertainers</p><p class="cdm-prog">國際認可運動員、演藝團體赴美比賽演出。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>按活動</dd><dt>門檻</dt><dd>國際認可</dd></dl>
+<div class="cdm-foot"><span>體育演藝</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/p-1a-internationally-recognized-athlete" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>R-1</h3>
+<p class="cdm-en">R-1 Religious Workers</p><p class="cdm-prog">宗教團體擔保的宗教工作者。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時簽證</dd><dt>期限</dt><dd>最長 5 年</dd><dt>門檻</dt><dd>宗教團體</dd></dl>
+<div class="cdm-foot"><span>宗教</span><a href="https://www.uscis.gov/working-in-the-united-states/temporary-workers/r-1-temporary-nonimmigrant-religious-workers" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="study" role="heading" aria-level="3" id="r-study"><strong>留學轉工</strong><span>學生簽證、實習與畢業工作</span><em>6 項</em></div>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>F-1</h3>
+<p class="cdm-en">F-1 Student</p><p class="cdm-prog">學術課程學生簽證，校內可打工。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>學制期間</dd><dt>門檻</dt><dd>錄取＋I-20</dd></dl>
+<div class="cdm-foot"><span>留學</span><a href="https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>M-1</h3>
+<p class="cdm-en">M-1 Vocational Student</p><p class="cdm-prog">職業技術學校學生簽證。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>學制期間</dd><dt>門檻</dt><dd>職校錄取</dd></dl>
+<div class="cdm-foot"><span>技職</span><a href="https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>OPT</h3>
+<p class="cdm-en">Optional Practical Training</p><p class="cdm-prog">F-1 畢業後與專業相關的工作許可。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作許可</dd><dt>期限</dt><dd>12 個月</dd><dt>門檻</dt><dd>F-1 畢業</dd></dl>
+<div class="cdm-foot"><span>畢業實習</span><a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>STEM OPT</h3>
+<p class="cdm-en">STEM OPT Extension</p><p class="cdm-prog">STEM 專業 OPT 延長，雇主需參加 E-Verify。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">工作許可</dd><dt>期限</dt><dd>延長 24 個月</dd><dt>門檻</dt><dd>STEM 學位</dd></dl>
+<div class="cdm-foot"><span>理工</span><a href="https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>J-1</h3>
+<p class="cdm-en">J-1 Exchange Visitor</p><p class="cdm-prog">研究學者、實習生、訪問教授等交流項目。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">交流簽證</dd><dt>期限</dt><dd>按項目</dd><dt>門檻</dt><dd>贊助機構</dd></dl>
+<div class="cdm-foot"><span>交流</span><a href="https://j1visa.state.gov/" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>社區大學</h3>
+<p class="cdm-en">Community College</p><p class="cdm-prog">兩年制社區大學再轉四年制大學，費用較低。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>2 年</dd><dt>門檻</dt><dd>高中畢業</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/us-community-college/">專頁 →</a></div>
+</article>
+<div class="cd-sec" data-sec="gc" role="heading" aria-level="3" id="r-gc"><strong>職業綠卡</strong><span>EB 類職業移民與排期</span><em>9 項</em></div>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-1A</h3>
+<p class="cdm-en">EB-1A Extraordinary Ability</p><p class="cdm-prog">傑出人才自主申請綠卡，不需雇主。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>10 項標準中 3 項</dd></dl>
+<div class="cdm-foot"><span>人才</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-1B</h3>
+<p class="cdm-en">EB-1B Outstanding Researcher</p><p class="cdm-prog">傑出教授及研究員，需雇主提出。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>3 年科研經驗</dd></dl>
+<div class="cdm-foot"><span>科研</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-1C</h3>
+<p class="cdm-en">EB-1C Multinational Manager</p><p class="cdm-prog">跨國公司高管經理。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>海外任職 1 年</dd></dl>
+<div class="cdm-foot"><span>跨國</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>NIW</h3>
+<p class="cdm-en">EB-2 National Interest Waiver</p><p class="cdm-prog">國家利益豁免，可免雇主及勞工證自主申請。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>碩士或特殊能力</dd></dl>
+<div class="cdm-foot"><span>自主申請</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-2</h3>
+<p class="cdm-en">EB-2 Advanced Degree</p><p class="cdm-prog">碩士以上或學士＋5 年經驗，雇主擔保並辦勞工證。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>高學歷＋雇主</dd></dl>
+<div class="cdm-foot"><span>雇主擔保</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-3</h3>
+<p class="cdm-en">EB-3 Skilled / Professional</p><p class="cdm-prog">技術工人、專業人員，雇主擔保；護士常走此類。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>2 年經驗或學士</dd></dl>
+<div class="cdm-foot"><span>雇主擔保</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-third-preference-eb-3" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-4</h3>
+<p class="cdm-en">EB-4 Special Immigrants</p><p class="cdm-prog">宗教工作者等特殊移民。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>按類別</dd></dl>
+<div class="cdm-foot"><span>特殊</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-fourth-preference-eb-4" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>勞工證</h3>
+<p class="cdm-en">PERM Labor Certification</p><p class="cdm-prog">EB-2、EB-3 雇主擔保前置程序，證明招不到本地人。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">前置程序</dd><dt>期限</dt><dd>以官方為準</dd><dt>門檻</dt><dd>雇主遞交</dd></dl>
+<div class="cdm-foot"><span>雇主</span><a href="https://www.dol.gov/agencies/eta/foreign-labor/programs/permanent" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="gc" data-sec="gc">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>排期表</h3>
+<p class="cdm-en">Visa Bulletin</p><p class="cdm-prog">每月公佈各類綠卡排期；中國大陸、印度出生者排期較長。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">排期</dd><dt>期限</dt><dd>每月更新</dd><dt>門檻</dt><dd>按出生地</dd></dl>
+<div class="cdm-foot"><span>必看</span><a href="https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="invest" role="heading" aria-level="3" id="r-invest"><strong>投資創業</strong><span>投資移民與創業者</span><em>2 項</em></div>
+<article class="cd-card cd-mini" data-tab="invest" data-sec="invest">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>EB-5</h3>
+<p class="cdm-en">EB-5 Immigrant Investor</p><p class="cdm-prog">投資創造 10 個就業崗位；目標就業區 US$80 萬，其他 US$105 萬。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>先拿 2 年條件綠卡</dd><dt>門檻</dt><dd>合法資金</dd></dl>
+<div class="cdm-foot"><span>投資</span><a href="https://www.uscis.gov/working-in-the-united-states/permanent-workers/eb-5-immigrant-investor-program" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="invest" data-sec="invest">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>創業假釋</h3>
+<p class="cdm-en">International Entrepreneur Parole</p><p class="cdm-prog">初創企業創始人獲美國投資者注資後申請入境經營。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">假釋身份</dd><dt>期限</dt><dd>首期最長 30 個月</dd><dt>門檻</dt><dd>融資門檻</dd></dl>
+<div class="cdm-foot"><span>創業</span><a href="https://www.uscis.gov/humanitarian/humanitarian-parole/international-entrepreneur-parole" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="family" role="heading" aria-level="3" id="r-family"><strong>家庭團聚</strong><span>美籍或綠卡親屬擔保</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>直系親屬</h3>
+<p class="cdm-en">Immediate Relatives</p><p class="cdm-prog">美國公民的配偶、未成年子女、父母（公民年滿 21 歲），不受排期限制。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>無排期</dd><dt>門檻</dt><dd>美籍擔保</dd></dl>
+<div class="cdm-foot"><span>不排期</span><a href="https://www.uscis.gov/family/bring-family-members-to-the-united-states" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>親屬優先</h3>
+<p class="cdm-en">Family Preference F1–F4</p><p class="cdm-prog">美國公民其他子女、兄弟姐妹，綠卡持有人配偶子女。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>按排期</dd><dt>門檻</dt><dd>親屬擔保</dd></dl>
+<div class="cdm-foot"><span>排期長</span><a href="https://www.uscis.gov/family/bring-family-members-to-the-united-states" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>K-1</h3>
+<p class="cdm-en">K-1 Fiancé(e) Visa</p><p class="cdm-prog">美國公民的未婚夫妻入境後 90 天內結婚。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">未婚夫妻</dd><dt>期限</dt><dd>入境 90 天</dd><dt>門檻</dt><dd>美籍未婚夫妻</dd></dl>
+<div class="cdm-foot"><span>婚姻</span><a href="https://www.uscis.gov/family/family-of-us-citizens/visas-for-fiancees-of-us-citizens" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="other" role="heading" aria-level="3" id="r-other"><strong>其他路線</strong><span>抽籤、入籍等</span><em>2 項</em></div>
+<article class="cd-card cd-mini" data-tab="other" data-sec="other">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>多元抽籤</h3>
+<p class="cdm-en">Diversity Visa Lottery</p><p class="cdm-prog">每年抽籤發綠卡；中國大陸出生者不合資格，港澳台出生可報。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居綠卡</dd><dt>期限</dt><dd>每年報名</dd><dt>門檻</dt><dd>高中或 2 年經驗</dd></dl>
+<div class="cdm-foot"><span>抽籤</span><a href="https://travel.state.gov/content/travel/en/us-visas/immigrate/diversity-visa-program-entry.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="other" data-sec="other">
+<div class="cd-top"><span class="cd-region">美國</span></div>
+<h3>入籍</h3>
+<p class="cdm-en">Naturalization N-400</p><p class="cdm-prog">綠卡滿 5 年（與美籍配偶 3 年）可申請入籍。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">公民</dd><dt>期限</dt><dd>綠卡 5 年</dd><dt>門檻</dt><dd>英語及公民考試</dd></dl>
+<div class="cdm-foot"><span>入籍</span><a href="https://www.uscis.gov/citizenship" target="_blank" rel="noopener">官網 ↗</a></div>
+</article></div>
+<p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
-            <article>
-              <b>01</b>
-              <strong>EB-1 / EB-2 / NIW</strong><a href="/zh/services/us-eb1a-niw-research-support/">研究材料支援與本科直博說明 →</a>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
+</section><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
 
-            <article>
-              <b>02</b>
-              <strong>H-1B → employment-based green card</strong><a href="/zh/services/us-civil-engineer-pe/">美國土木｜潤學案例：碩士、PE 執照到綠卡 →</a>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>03</b>
-              <strong>EB-5 investor route</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>04</b>
-              <strong>F-1 OPT / STEM OPT transition</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-        </div>
-      </section>
 
       <section class="band compact-band immigration-alliance-country-sources">
         <div class="section-head compact-head">

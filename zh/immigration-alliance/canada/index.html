@@ -70,7 +70,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
               <h1>加拿大移民政策</h1>
               <p>Express Entry、PNP、省提名、PGWP、CEC 與職業類別邀請。</p>
               <div class="actions">
-                <a class="btn btn-primary" href="#directory">加拿大專頁</a>
+                <a class="btn btn-primary" href="#directory">全部路線</a>
                 <a class="btn btn-secondary" href="/zh/immigration-alliance/">返回移民聯盟</a>
               </div>
             </div>
@@ -123,132 +123,281 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 .cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
 @media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
-</style><section class="cd band" id="directory">
-<div class="cd-head"><h2>加拿大移民政策</h2><p>按職業或移民渠道選；每張卡連到一個專頁，數字均已核對官方來源。</p></div>
-<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="職業路線">職業路線</button><button type="button" class="cd-tab" data-tab="移民渠道">移民渠道</button><input class="cd-search" type="search" placeholder="搜尋 木工、打工度假、省提名" aria-label="搜尋"></div>
-<div class="cd-tip"><b>先說清楚：</b>各項目名額及規則隨時調整；OTC 不包工作、不保證簽證或永居。</div>
-<div class="cd-grouphead">加拿大專頁<span><span class="cd-count">9</span> 項</span></div>
-<div class="cd-grid"><div class="cd-sec" data-sec="job" role="heading" aria-level="3" id="jobs"><strong>職業路線</strong><span>按工種看入行、證照、薪資與移民</span><em>5 項</em></div>
-<article class="cd-card" data-tab="職業路線" data-sec="job">
+</style>
+      <style>
+.cd{max-width:1120px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:#1b263d}
+.cd .cd-head h2{font-size:20px;margin:18px 0 4px;padding-left:10px;border-left:4px solid #74333a}
+.cd .cd-head p{margin:0 0 14px;color:#6b6b6b;font-size:13px}
+.cd .cd-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.cd .cd-tab{border:1px solid #d9cfb4;background:#fff;color:#1b263d;border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
+.cd .cd-tab.on{background:#1b263d;color:#f9f6ee;border-color:#1b263d;box-shadow:inset 0 -2px 0 #ae9340}
+.cd .cd-search{margin-left:auto;min-width:220px;border:1px solid #d9cfb4;border-radius:999px;padding:7px 14px;font-size:13px}
+.cd .cd-tip{background:#f9f6ee;border-left:4px solid #ae9340;border-radius:8px;padding:10px 14px;font-size:13px;margin:0 0 14px}
+.cd .cd-tip b{margin-right:6px;color:#74333a}
+.cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
+.cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
+.cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
+.cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
+.cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.cd .cd-region{font-size:11px;color:#7a7a7a}
+.cd .cd-badge{font-size:11px;background:#74333a;color:#f9f6ee;border-radius:4px;padding:2px 7px;white-space:nowrap}
+.cd .cd-card h3{font-size:15px;margin:0;line-height:1.4;color:#1b263d}
+.cd .cd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.cd .cd-chips span{font-size:11px;background:#f9f6ee;color:#1b263d;border:1px solid #e4dcc8;border-radius:4px;padding:2px 7px}
+.cd .cd-desc{margin:0;line-height:1.75;color:#3d3d3d;flex:1}
+.cd .cd-desc a{color:#74333a}
+.cd .cd-desc p{margin:0 0 8px}.cd .cd-desc p:last-child{margin:0}.cd .cd-desc ol,.cd-desc ul{margin:0;padding-left:20px}.cd .cd-desc table{width:100%;border-collapse:collapse;font-size:13px}.cd .cd-desc th,.cd-desc td{border:1px solid #e4dcc8;padding:7px;text-align:left;vertical-align:top}.cd .cd-desc th{background:#f9f6ee;color:#1b263d}.cd .cd-desc .btn{display:inline-block;margin:4px 0}
+.cd .cd-wide{grid-column:1/-1}
+.cd .cd-note{background:#f9f6ee;border:0;border-left:3px solid #ae9340;border-radius:6px;padding:7px 10px;font-size:12px;color:#5a5a5a;line-height:1.6}
+.cd .cd-note b{color:#74333a;margin-right:4px}
+.cd .cd-btns{display:flex;gap:8px}
+.cd .cd-btns a,.cd .cd-btns a:visited{font-size:13px;text-decoration:none;border-radius:6px;padding:8px 10px;text-align:center}
+.cd .cd-p{flex:1;background:#1b263d;color:#f9f6ee;border-bottom:2px solid #ae9340}
+.cd .cd-s{border:1px solid #ae9340;color:#1b263d;background:#fff}
+.cd .cd-foot{margin-top:18px;font-size:12px;color:#6b6b6b;line-height:1.8}
+.cd .cd-foot a{color:#74333a}
+.cd .cd-empty{display:none;color:#6b6b6b;padding:20px 0}
+@media(max-width:900px){.cd .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cd .cd-grid{grid-template-columns:1fr}.cd .cd-search{margin-left:0;width:100%}}
+</style><style id="otc-mini-cards">
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:10px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 4}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-wide{grid-column:1/-1}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 3;padding:8px 10px!important;min-height:0!important;gap:2px!important;border-top-width:2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-loc{font-size:10.5px!important;line-height:1.4;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3.cdm-zh{font-size:12.5px!important;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-en{font-family:Georgia,serif;font-size:10.5px!important;line-height:1.35!important;color:#74333a;margin:0 0 2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd{margin:0!important;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd.cdm-fee{color:#74333a;font-weight:700}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot span{font-size:11px!important;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:3px;padding:0 5px;color:#1b263d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot a{font-size:11px!important;color:#74333a;text-decoration:none;white-space:nowrap;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdx-btn{display:none!important}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 6}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 4}}
+@media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
+</style><section class="cd band" id="directory"><span id="routes"></span>
+<div class="cd-head"><h2>加拿大移民路線</h2><p>職業專頁、快速移民、省提名、留學轉移民、工簽、投資創業與家庭團聚；每卡連 IRCC 或 OTC 專頁。</p></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="otc">OTC專頁</button><button type="button" class="cd-tab" data-tab="ee">快速移民</button><button type="button" class="cd-tab" data-tab="pnp">省區項目</button><button type="button" class="cd-tab" data-tab="work">工作許可</button><button type="button" class="cd-tab" data-tab="study">留學轉移</button><button type="button" class="cd-tab" data-tab="invest">創業自雇</button><button type="button" class="cd-tab" data-tab="family">家庭團聚</button><input class="cd-search" type="search" placeholder="搜尋簽證、職業或關鍵詞" aria-label="搜尋"></div>
+<div class="cd-tip"><b>先說清楚：</b>每張卡一條路線：身份、期限、門檻一眼看；「專頁」是 OTC 已做的詳細頁，「官網」連官方說明。規則常變，以官方最新公告為準；OTC 不保證簽證或永居。</div>
+<div class="cd-grouphead">加拿大移民路線<span><span class="cd-count">28</span> 項</span></div>
+<div class="cd-grid"><div class="cd-sec" data-sec="otc" role="heading" aria-level="3" id="r-otc"><strong>OTC專頁</strong><span>已做成專頁的職業與渠道</span><em>9 項</em></div>
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大木工</h3>
-<div class="cd-chips"><span>打工度假</span><span>紅證</span></div>
-<div class="cd-desc"><p>多數省份不用先有紅證，35 歲前可用打工度假上工；做滿一年、CLB 5 走加國經驗類。全國木工中位時薪 $32.12。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-carpenter/">查看專頁</a></div>
+<p class="cdm-en">Carpenter</p><p class="cdm-prog">35 歲前打工度假上工，做滿一年、CLB 5 走加國經驗類。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業案例</dd><dt>期限</dt><dd>1 年經驗</dd><dt>門檻</dt><dd>CLB 5</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-carpenter/">專頁 →</a></div>
 </article>
-<article class="cd-card" data-tab="職業路線" data-sec="job">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大藍領</h3>
-<div class="cd-chips"><span>56 個工種</span><span>證照分類</span><span>技工移民</span></div>
-<div class="cd-desc"><p>焊工、電工、水管、汽修等 56 個工種：哪些要強制持證、打工度假怎麼上工、技工移民路線。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-blue-collar/">查看專頁</a></div>
+<p class="cdm-en">Skilled trades</p><p class="cdm-prog">焊工、電工、水管、汽修等 56 個工種的證照與移民。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業案例</dd><dt>期限</dt><dd>按工種</dd><dt>門檻</dt><dd>按省證照</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-blue-collar/">專頁 →</a></div>
 </article>
-<article class="cd-card" data-tab="職業路線" data-sec="job">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大電工</h3>
-<div class="cd-chips"><span>強制持證</span><span>學徒直考</span><span>時薪 $35</span></div>
-<div class="cd-desc"><p>建築電工在亞省、安省、魁北克等多數省份強制持證；亞省經驗直考要 9,180 小時，安省學徒 9,000 小時。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-electrician/">查看專頁</a></div>
+<p class="cdm-en">Electrician</p><p class="cdm-prog">多數省份強制持證；學徒與直考路線。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業案例</dd><dt>期限</dt><dd>學徒數年</dd><dt>門檻</dt><dd>強制持證</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-electrician/">專頁 →</a></div>
 </article>
-<article class="cd-card" data-tab="職業路線" data-sec="job">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大護工</h3>
-<div class="cd-chips"><span>試點暫停</span><span>幼教</span><span>省提名</span></div>
-<div class="cd-desc"><p>居家護工移民試點 2026 年 3 月 31 日至 2030 年 3 月 30 日不收新申請；改走幼教、護理助理及醫護托兒省提名。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-caregiver/">查看專頁</a></div>
+<p class="cdm-en">Caregiver</p><p class="cdm-prog">居家護工試點暫停收件；幼教、護理助理等替代路線。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">暫停</dd><dt>期限</dt><dd>至 2030 年</dd><dt>門檻</dt><dd>替代路線</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-caregiver/">專頁 →</a></div>
 </article>
-<article class="cd-card" data-tab="職業路線" data-sec="job">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大護士</h3>
-<div class="cd-chips"><span>護士註冊</span><span>醫護優先</span><span>高薪</span></div>
-<div class="cd-desc"><p>護士要先做省級註冊；多省省提名優先醫護，卑詩 2025 年提名醫護 3,887 人。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/nursing/canada/">查看專頁</a></div>
+<p class="cdm-en">Nurse</p><p class="cdm-prog">省級註冊、醫護優先省提名。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業案例</dd><dt>期限</dt><dd>按省</dd><dt>門檻</dt><dd>護士註冊</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/nursing/canada/">專頁 →</a></div>
 </article>
-<div class="cd-sec" data-sec="route" role="heading" aria-level="3" id="channels"><strong>移民渠道</strong><span>按身份路線看門檻與流程</span><em>4 項</em></div>
-<article class="cd-card" data-tab="移民渠道" data-sec="route">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大EE</h3>
-<div class="cd-chips"><span>快速移民</span><span>1,560 小時</span><span>CRS</span></div>
-<div class="cd-desc"><p>快速移民工作經驗認定：TEER 0–3、1 年 1,560 小時、遠程工作算不算、推薦信與排名加分。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-express-entry/">查看專頁</a></div>
+<p class="cdm-en">Express Entry</p><p class="cdm-prog">工作經驗認定：TEER 0–3、1,560 小時、遠程工作與推薦信。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按輪次</dd><dt>門檻</dt><dd>經驗＋語言</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-express-entry/">專頁 →</a></div>
 </article>
-<article class="cd-card" data-tab="移民渠道" data-sec="route">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大打工度假</h3>
-<div class="cd-chips"><span>開放工簽</span><span>35 歲</span><span>抽籤</span></div>
-<div class="cd-desc"><p>台灣、韓國 35 歲，香港、日本 30 歲；開放工簽、隨機抽籤，參加費 C$184.75＋開放工簽費 C$100。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-working-holiday/">查看專頁</a></div>
+<p class="cdm-en">Working Holiday</p><p class="cdm-prog">台灣、韓國 35 歲，香港、日本 30 歲；開放工簽、隨機抽籤。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">開放工簽</dd><dt>期限</dt><dd>1–2 年</dd><dt>門檻</dt><dd>年齡上限</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-working-holiday/">專頁 →</a></div>
 </article>
-<article class="cd-card" data-tab="移民渠道" data-sec="route">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大省提名</h3>
-<div class="cd-chips"><span>卑詩</span><span>亞省</span><span>安省</span></div>
-<div class="cd-desc"><p>2026 年全國目標 91,500；卑詩優先醫護、托兒、建築技工，亞省機會類別要有效工簽和亞省聘書。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-pnp/">查看專頁</a></div>
+<p class="cdm-en">Provincial Nominee</p><p class="cdm-prog">卑詩、亞省、安省名額與優先職業。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按省</dd><dt>門檻</dt><dd>省份條件</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-pnp/">專頁 →</a></div>
 </article>
-<article class="cd-card" data-tab="移民渠道" data-sec="route">
+<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
 <div class="cd-top"><span class="cd-region">加拿大</span></div>
 <h3>加拿大留學轉移民</h3>
-<div class="cd-chips"><span>學籤限額</span><span>畢業工簽</span><span>經驗類</span></div>
-<div class="cd-desc"><p>學籤上限約 408,000、公立碩博豁免；非學位課程要在專業清單內才拿畢業工簽，畢業後做滿一年轉經驗類。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="/zh/services/canada-study-to-pr/">查看專頁</a></div>
+<p class="cdm-en">Study to PR</p><p class="cdm-prog">學籤限額、畢業工簽專業清單、轉加國經驗類。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學籤→永居</dd><dt>期限</dt><dd>2–5 年</dd><dt>門檻</dt><dd>學位或文憑</dd></dl>
+<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/canada-study-to-pr/">專頁 →</a></div>
+</article>
+<div class="cd-sec" data-sec="ee" role="heading" aria-level="3" id="r-ee"><strong>快速移民</strong><span>Express Entry 三類及類別邀請</span><em>4 項</em></div>
+<article class="cd-card cd-mini" data-tab="ee" data-sec="ee">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>聯邦技工</h3>
+<p class="cdm-en">Federal Skilled Worker</p><p class="cdm-prog">海外經驗也可申請，按 67 分評分再進 EE 池排名。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按輪次</dd><dt>門檻</dt><dd>1 年經驗＋CLB 7</dd></dl>
+<div class="cdm-foot"><span>積分</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="ee" data-sec="ee">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>加國經驗</h3>
+<p class="cdm-en">Canadian Experience Class</p><p class="cdm-prog">在加拿大做滿 1 年技術工作。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按輪次</dd><dt>門檻</dt><dd>加國經驗＋CLB</dd></dl>
+<div class="cdm-foot"><span>經驗類</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="ee" data-sec="ee">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>技工類別</h3>
+<p class="cdm-en">Federal Skilled Trades</p><p class="cdm-prog">技工工種，需聘書或加拿大資格證。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按輪次</dd><dt>門檻</dt><dd>2 年技工經驗</dd></dl>
+<div class="cdm-foot"><span>技工</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-trades.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="ee" data-sec="ee">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>類別邀請</h3>
+<p class="cdm-en">Category-based selection</p><p class="cdm-prog">醫護、技工、法語等類別專場抽取，分數線較低。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按輪次</dd><dt>門檻</dt><dd>類別職業經驗</dd></dl>
+<div class="cdm-foot"><span>類別</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="pnp" role="heading" aria-level="3" id="r-pnp"><strong>省區項目</strong><span>省提名、魁北克與大西洋、鄉村試點</span><em>4 項</em></div>
+<article class="cd-card cd-mini" data-tab="pnp" data-sec="pnp">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>省提名</h3>
+<p class="cdm-en">Provincial Nominee Program</p><p class="cdm-prog">各省按本省需要提名，EE 掛鈎類別加 600 分。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按省</dd><dt>門檻</dt><dd>省份條件</dd></dl>
+<div class="cdm-foot"><span>省提名</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/provincial-nominees.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="pnp" data-sec="pnp">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>魁北克</h3>
+<p class="cdm-en">Québec skilled workers</p><p class="cdm-prog">魁北克自行甄選技術移民，重視法語。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按輪次</dd><dt>門檻</dt><dd>法語</dd></dl>
+<div class="cdm-foot"><span>法語區</span><a href="https://www.quebec.ca/en/immigration" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="pnp" data-sec="pnp">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>大西洋</h3>
+<p class="cdm-en">Atlantic Immigration Program</p><p class="cdm-prog">大西洋四省指定雇主聘用即可申請。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按雇主</dd><dt>門檻</dt><dd>指定雇主聘書</dd></dl>
+<div class="cdm-foot"><span>雇主</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="pnp" data-sec="pnp">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>鄉村試點</h3>
+<p class="cdm-en">Rural &amp; Francophone pilots</p><p class="cdm-prog">鄉村社區與法語社區移民試點，需社區推薦。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按社區</dd><dt>門檻</dt><dd>社區推薦</dd></dl>
+<div class="cdm-foot"><span>試點</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="work" role="heading" aria-level="3" id="r-work"><strong>工作許可</strong><span>雇主工簽、開放工簽與畢業工簽</span><em>4 項</em></div>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>雇主工簽</h3>
+<p class="cdm-en">LMIA work permit</p><p class="cdm-prog">雇主先拿勞動力市場評估，再為外籍員工申請工簽。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>按合約</dd><dt>門檻</dt><dd>雇主 LMIA</dd></dl>
+<div class="cdm-foot"><span>雇主擔保</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>全球人才</h3>
+<p class="cdm-en">Global Talent Stream</p><p class="cdm-prog">科技類高技能職位快速審批。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>按合約</dd><dt>門檻</dt><dd>指定職業</dd></dl>
+<div class="cdm-foot"><span>科技</span><a href="https://www.canada.ca/en/employment-social-development/services/foreign-workers/global-talent.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>跨國調派</h3>
+<p class="cdm-en">Intra-company transferee</p><p class="cdm-prog">跨國公司調派高管、經理或專門知識員工。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">臨時工簽</dd><dt>期限</dt><dd>按調派</dd><dt>門檻</dt><dd>海外任職</dd></dl>
+<div class="cdm-foot"><span>調派</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="work" data-sec="work">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>配偶工簽</h3>
+<p class="cdm-en">Spousal open work permit</p><p class="cdm-prog">部分學生、工簽持有人的配偶可申請開放工簽，資格已收緊。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">開放工簽</dd><dt>期限</dt><dd>與主申請同期</dd><dt>門檻</dt><dd>按主申請資格</dd></dl>
+<div class="cdm-foot"><span>配偶</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="study" role="heading" aria-level="3" id="r-study"><strong>留學轉移</strong><span>學籤、畢業工簽、轉經驗類</span><em>2 項</em></div>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>學習許可</h3>
+<p class="cdm-en">Study permit</p><p class="cdm-prog">學籤有年度上限，多數需省級證明信；公立碩博豁免。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">學生簽證</dd><dt>期限</dt><dd>學制期間</dd><dt>門檻</dt><dd>錄取＋省證明</dd></dl>
+<div class="cdm-foot"><span>留學</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="study" data-sec="study">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>畢業工簽</h3>
+<p class="cdm-en">Post-Graduation Work Permit</p><p class="cdm-prog">畢業後開放工簽；非學位課程須在合資格專業清單內。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">開放工簽</dd><dt>期限</dt><dd>最長 3 年</dd><dt>門檻</dt><dd>語言＋專業清單</dd></dl>
+<div class="cdm-foot"><span>畢業工簽</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="invest" role="heading" aria-level="3" id="r-invest"><strong>創業自雇</strong><span>創業簽證與自雇移民</span><em>2 項</em></div>
+<article class="cd-card cd-mini" data-tab="invest" data-sec="invest">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>創業簽證</h3>
+<p class="cdm-en">Start-up Visa</p><p class="cdm-prog">指定機構投資或孵化的創業項目；名額及規則收緊，以官方為準。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按審批</dd><dt>門檻</dt><dd>指定機構支持</dd></dl>
+<div class="cdm-foot"><span>創業</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/start-visa.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="invest" data-sec="invest">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>自雇移民</h3>
+<p class="cdm-en">Self-employed persons</p><p class="cdm-prog">文化、體育類自雇人士；暫停收件中。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">暫停</dd><dt>期限</dt><dd>以官方為準</dd><dt>門檻</dt><dd>文體經驗</dd></dl>
+<div class="cdm-foot"><span>暫停</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/self-employed.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="family" role="heading" aria-level="3" id="r-family"><strong>家庭團聚</strong><span>配偶、父母與入籍</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>配偶擔保</h3>
+<p class="cdm-en">Spouse or partner sponsorship</p><p class="cdm-prog">加拿大公民或永居擔保配偶、伴侶。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居</dd><dt>期限</dt><dd>按審批</dd><dt>門檻</dt><dd>擔保人資格</dd></dl>
+<div class="cdm-foot"><span>家庭</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>父母團聚</h3>
+<p class="cdm-en">Parents and Grandparents</p><p class="cdm-prog">父母祖父母移民按邀請；另有可多次停留的超級簽證。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">永居／探親</dd><dt>期限</dt><dd>按邀請</dd><dt>門檻</dt><dd>擔保收入</dd></dl>
+<div class="cdm-foot"><span>父母</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/parent-grandparent-super-visa.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="family" data-sec="family">
+<div class="cd-top"><span class="cd-region">加拿大</span></div>
+<h3>入籍</h3>
+<p class="cdm-en">Canadian citizenship</p><p class="cdm-prog">5 年內實際住滿 1,095 天可申請入籍。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">公民</dd><dt>期限</dt><dd>住滿 3 年</dd><dt>門檻</dt><dd>語言及入籍考試</dd></dl>
+<div class="cdm-foot"><span>入籍</span><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship.html" target="_blank" rel="noopener">官網 ↗</a></div>
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
 </section><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
-      <section class="band compact-band immigration-alliance-country-body" id="routes">
-        <div class="section-head compact-head">
-          <div class="eyebrow">IRCC</div>
-          <h2>主要路線</h2>
-        <p><a href="#college-skilled-trades">加拿大技工｜College、畢業工簽與考牌</a></p>
-          <p>加拿大要把 Express Entry pool、PNP nomination、省份職業偏好和畢業後工作權分開讀；PNP 可顯著改變 CRS，但省份要求不同。</p>
-        </div>
-        <div class="immigration-country-route-grid">
 
-            <article>
-              <b>01</b>
-              <strong>Express Entry</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>02</b>
-              <strong>Provincial Nominee Program</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>03</b>
-              <strong>Canadian Experience Class</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-            <article>
-              <b>04</b>
-              <strong>PGWP → skilled work</strong>
-              <span>需按官方條件、文件與個案背景逐項核對。</span>
-            </article>
-
-        </div>
-      </section>
 
       <section class="band compact-band immigration-alliance-country-body" id="college-skilled-trades" aria-labelledby="college-skilled-trades-title">
       <div class="section-head compact-head"><h2 id="college-skilled-trades-title">加拿大技工｜College、畢業工簽與考牌</h2></div>
