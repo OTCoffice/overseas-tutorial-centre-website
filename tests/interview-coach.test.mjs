@@ -9,7 +9,7 @@ const config = {VERCEL_ENV:'preview', OTC_INTERVIEW_PILOT:'enabled', DATABASE_UR
 const body = {consent:true, mode:'mixed', sdp:'v=0\r\nsynthetic offer'};
 function fixture({env={}, user={id:'synthetic-student'}, rows=[{remaining_sessions:0}], query, upstream}={}) {
   const calls={auth:0, queries:0, upstream:0};
-  const handler=interviewHandler({env:{...config,...env},
+  const handler=interviewHandler({lookupRound:async()=>null,env:{...config,...env},
     identity:async()=>{calls.auth++; if(user instanceof Error)throw user; return user;},
     assertSameOrigin:req=>{if(req.headers.origin!=='https://pilot.invalid')throw Object.assign(Error('Wrong origin'),{status:403});},
     fail:(res,e)=>res.status(e.status||500).json({error:e.status?e.message:'Service unavailable'}),

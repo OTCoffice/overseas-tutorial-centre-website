@@ -1,5 +1,6 @@
 const paths=new Set(['get-session','sign-in/email','sign-up/email','sign-out','email-otp/send-verification-otp','email-otp/verify-email','email-otp/passcode','request-password-reset','reset-password']);
 module.exports=async function handler(req,res){
+if(req.query?.path==='account')return require('../lib/client-account-handler.cjs')(req,res);
 const {assertSameOrigin,authResponse,sendAuthResponse,fail}=await import('../lib/client-auth.mjs');
 
   try{

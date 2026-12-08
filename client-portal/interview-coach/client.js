@@ -5,7 +5,7 @@ const endpoint = '/api/interview-coach';
 let attempt, pending = false, eligible = false, accessRequest = 0;
 
 function controls() {
-  start.disabled = !eligible || pending || !!attempt || !consent.checked || window.otcReview?.busy();
+  start.disabled = !eligible || pending || !!attempt || !consent.checked || window.otcReview?.busy() || (window.otcPlan && !window.otcPlan.allowed());
   finish.disabled = !attempt?.started || attempt.feedbackRequested || attempt.responding;
   stop.disabled = !attempt;
   consent.disabled = pending || !!attempt;
@@ -25,6 +25,7 @@ async function refresh(preserveStatus = false) {
       ? '已登入：'+auth.user.email+'，無需再次登入。' : '尚未登入，請使用客戶中心帳戶登入。';
     if (!signedIn) throw Error('請先登入客戶中心。');
     if (!auth.user.emailVerified) throw Error('請先完成電郵驗證，無需重新註冊。');
+    await window.otcPlan?.refresh();
     const response = await fetch(endpoint, {cache: 'no-store'});
     const data = await response.json();
     if (request !== accessRequest) return;
@@ -51,6 +52,7 @@ function cleanup(session, message, refreshAccess = true) {
   session.cancelled = true;
   session.abort.abort();
   window.otcReview?.end(session);
+  window.otcPlan?.end(session);
   clearInterval(session.timer);
   clearTimeout(session.feedbackTimeout);
   session.stream?.getTracks().forEach(track => track.stop());
@@ -80,6 +82,8 @@ function requestFeedback() {
 function tick(session) {
   const seconds = Math.max(0, Math.ceil((session.deadline - Date.now()) / 1000));
   $('clock').textContent = String(Math.floor(seconds / 60)).padStart(2, '0') + ':' + String(seconds % 60).padStart(2, '0');
+  if(session.sessionId&&seconds<=120&&!session.feedbackRequested)requestFeedback();
+  if(!seconds&&session.sessionId){cleanup(session,'預約時段已結束，正在保存復盤。');return;}
   if (!seconds) {
     session.timeComplete = true;
     clearInterval(session.timer);
@@ -88,7 +92,7 @@ function tick(session) {
 }
 
 async function connect() {
-  if (!eligible || pending || attempt || !consent.checked || window.otcReview?.busy()) return;
+  if (!eligible || pending || attempt || !consent.checked || window.otcReview?.busy() || (window.otcPlan && !window.otcPlan.allowed())) return;
   const session = {abort: new AbortController(), cancelled: false, started: false, responding: false, feedbackRequested: false};
   attempt = session;
   pending = true;
@@ -118,7 +122,7 @@ async function connect() {
       session.started = true;
       window.otcReview?.start(session);
       session.responding = true;
-      session.deadline = Date.now() + 30 * 60000;
+      session.deadline ||= Date.now() + 30 * 60000;
       session.timer = setInterval(() => tick(session), 1000);
       tick(session);
       status.textContent = 'Interview connected. Speak when the examiner asks a question.';
@@ -152,11 +156,12 @@ async function connect() {
     await pc.setLocalDescription(offer);
     if (session.cancelled) return;
     const response = await fetch(endpoint, {method: 'POST', headers: {'Content-Type': 'application/json'}, signal: session.abort.signal,
-      body: JSON.stringify({sdp: offer.sdp, mode: $('language').value, consent: true,...(window.otcReview?.options()||{})})});
+      body: JSON.stringify({sdp: offer.sdp, mode: $('language').value, consent: true,...(window.otcReview?.options()||{}),...(window.otcPlan?.options()||{})})});
     const data = await response.json();
     if (session.cancelled) return;
     if (!response.ok) throw Error(data.error || 'Connection failed.');
-    session.reviewId=data.reviewId;
+    session.reviewId=data.reviewId;session.sessionId=data.sessionId;
+    if(data.deadline&&data.serverNow)session.deadline=Date.now()+Math.max(0,new Date(data.deadline)-new Date(data.serverNow));
     await pc.setRemoteDescription({type: 'answer', sdp: data.sdp});
     if (!session.cancelled) $('credits').textContent = data.remaining + ' practice credit(s) remaining';
   } catch (error) {

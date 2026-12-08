@@ -97,5 +97,28 @@
         }
       ]
     }
+  ],
+  "buildCommand": "node scripts/build-interview-workflow.mjs",
+  "functions": {
+    "api/interview-deadline.js": {
+      "experimentalTriggers": [
+        {
+          "type": "queue/v2beta",
+          "topic": "__wkf_workflow_*",
+          "consumer": "default",
+          "retryAfterSeconds": 5
+        }
+      ]
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/client-account/:path*",
+      "destination": "/api/client-auth?path=account"
+    },
+    {
+      "source": "/.well-known/workflow/v1/flow",
+      "destination": "/api/interview-deadline"
+    }
   ]
 }

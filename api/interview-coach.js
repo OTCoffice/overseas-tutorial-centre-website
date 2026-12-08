@@ -2,6 +2,12 @@
 module.exports=async function handler(req,res){
  const {identity,assertSameOrigin,fail}=await import('../lib/client-auth.mjs');
  const {sql}=await import('../lib/client-portal.mjs');
+ if(req.query?.plans==='1'){
+  const {planHandler}=await import('../lib/interview-plans.mjs');return planHandler({identity,assertSameOrigin,fail,sql})(req,res);
+ }
+ if(req.query?.lifecycle==='1'){
+  const {lifecycleHandler}=await import('../lib/interview-lifecycle.mjs');return lifecycleHandler({identity,assertSameOrigin,fail,sql})(req,res);
+ }
  if(req.query?.credits==='1'){
   const {creditHandler}=await import('../lib/interview-credits.mjs');
   return creditHandler({identity,assertSameOrigin,fail,sql})(req,res);
