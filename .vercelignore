@@ -6,7 +6,8 @@ screenshots/*
 !screenshots/australia-office-presence-executive-preview.png
 !screenshots/australia-business-landing-desktop.png
 tests/
-scripts/
+scripts/*
+!scripts/build-interview-workflow.mjs
 publishing/btec-level-3-business-assignment-writing-toolkit/claude-review/
 publishing/btec-level-3-business-assignment-writing-toolkit/manuscript/
 publishing/nclex-rn-bilingual-study-companion/manuscript/
