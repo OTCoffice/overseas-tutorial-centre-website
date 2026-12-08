@@ -511,6 +511,30 @@
    "status": "check"
   },
   {
+   "id": "other-quals-hk",
+   "region": "OTC 專頁",
+   "code": "職資升港",
+   "title": "其他學歷",
+   "badge": "專頁",
+   "url": "",
+   "internal": "/zh/services/vocational-quals-hong-kong/",
+   "intro": "讀的不是 BTEC，而是 OTHM、NCC、ATHE、T Level、SQA HND、英國預科、新加坡理工文憑或美國副學士？八大點名與否另見職資升港頁。",
+   "duration": "—",
+   "background": "OTHM、NCC 等",
+   "language": "按各校",
+   "deadline": "多數一年級",
+   "details": [
+    [
+     "內容",
+     "逐種學歷列出八大清單有沒有點名、要求成績、入讀年級，以及未點名學歷怎樣申。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check",
+   "subject": "hk"
+  },
+  {
    "id": "hku-senior",
    "subject": "hk",
    "region": "香港 · 港大",

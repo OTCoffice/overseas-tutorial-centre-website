@@ -4569,5 +4569,11 @@
   {"value": "按校題庫", "count": "9 校", "note": "RVC、愛丁堡、格拉斯哥等", "tab": "school"},
   {"value": "題型範圍", "count": "6 類", "note": "動機、倫理、時事、角色扮演", "tab": "type"},
   {"value": "模擬套餐", "count": "HK$2,800", "note": "兩輪模擬＋學員平台", "href": "#topic-2"}
+ ],
+ "/zh/services/vocational-quals-hong-kong": [
+  {"label": "先讀懂", "value": "點名與否", "note": "未點名＝個別考慮", "href": "#named-or-not"},
+  {"label": "未點名", "value": "10 種", "note": "OTHM、NCC、T Level、SQA HND", "href": "#othm-l3"},
+  {"label": "已點名", "value": "3 種", "note": "國際 A-Level、Pre-U、蘇格蘭", "href": "#ial"},
+  {"label": "海外文憑", "value": "3 種", "note": "新加坡理工、美國副學士、DEC", "href": "#sg-poly"}
  ]
 }
