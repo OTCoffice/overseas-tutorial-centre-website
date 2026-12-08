@@ -14,6 +14,7 @@ function timestamp(ms){return Math.floor(ms/60000)+':'+String(Math.floor(ms/1000
 async function list(queue=false){
  const data=await api(null,queue?'?queue=1':'');$('review-list').replaceChildren();
  $('teacher-queue').hidden=!data.admin;
+ $('credit-management').hidden=!data.admin;
  if(!data.sessions.length)node('p',queue?'目前沒有學生提交的覆核。':'還沒有保存的面試。請在開始前勾選錄音與復盤。',$('review-list'));
  for(const s of data.sessions){
   const row=node('div',undefined,$('review-list'));row.className='review-row';

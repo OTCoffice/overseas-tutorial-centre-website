@@ -50,3 +50,11 @@ Live synthetic English/Cantonese tests showed that the model sometimes assigned 
 - Live OpenAI review and new transcription configuration require deployment verification. Real microphone mixed-track recording, Safari/iOS and long/background recordings still need human checks. Existing hard server-side voice cutoff/accounting and validated scoring remain release blockers.
 
 - Review dispatch reuses the existing interview Function to stay within the current 12-Function Hobby limit. No plan upgrade or extra endpoint deployment is needed.
+
+## Teacher credit management
+- Verified interview teachers can use the private credit panel to look up one registered verified email, add 1–100 sessions (total live balance capped at 100), extend access by 1–90 days and revoke new interview starts.
+- The existing Function dispatches `?credits=1`; it uses the same preview/database-host gates and isolated teacher allowlist. Student payloads cannot grant themselves access. No automatic registration email notification or payment entitlement is added.
+- Active balance increments atomically; expired/revoked balances reset to the newly assigned amount. An existing later expiry is preserved. Revocation does not hang up an already connected call or delete recordings.
+- Every grant/revoke and its audit insert share one SQL statement. A unique request UUID makes network retries idempotent: duplicate audit insertion rolls back the entire repeated grant change before the matching original receipt is returned.
+- Audit records include actor/subject IDs, amount, validity days, optional note, resulting balance/expiry and time. The UI returns only the selected student's recent operations.
+- Unit suite: 55 tests passed. Additional PGlite SQL integration covers duplicate-request rollback, balance increments after consumption, cap, revoke and reactivation. No real student's balance was changed for these checks.
