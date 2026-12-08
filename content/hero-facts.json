@@ -1559,43 +1559,67 @@
   }
  ],
  "/zh/subject-planning/intercultural-studies": [
-  {
-   "value": "先看定位",
-   "count": "3 項",
-   "note": "讀甚麼、出路、怎樣選國家",
-   "href": "#sec-route"
-  },
-  {
-   "value": "德國",
-   "count": "4 項",
-   "note": "英授、雙語、德授及博士研究中心",
-   "href": "#sec-de"
-  },
-  {
-   "value": "荷蘭芬蘭",
-   "count": "2 項",
-   "note": "英語授課碩士",
-   "href": "#sec-nf"
-  },
-  {
-   "value": "英國",
-   "count": "7 項",
-   "note": "一年制碩士與博士",
-   "href": "#sec-uk"
-  },
-  {
-   "value": "香港",
-   "count": "3 項",
-   "note": "本科、碩士、博士",
-   "href": "#sec-hk"
-  },
-  {
-   "value": "獎學金",
-   "count": "7 項",
-   "note": "博士資助為主，碩士多為減免",
-   "href": "#sec-sch"
-  }
- ],
+    {
+     "value": "先看定位",
+     "count": "3 項",
+     "note": "讀甚麼、出路、怎樣選國家",
+     "href": "#sec-route"
+    },
+    {
+     "value": "美國",
+     "count": "12 所",
+     "note": "跨文化傳播與國際比較教育，博士多全額資助",
+     "href": "#sec-us"
+    },
+    {
+     "value": "加拿大",
+     "count": "8 所",
+     "note": "研究型碩博多附資助，另有法語課程",
+     "href": "#sec-ca"
+    },
+    {
+     "value": "英國",
+     "count": "14 所",
+     "note": "一年制碩士與博士",
+     "href": "#sec-uk"
+    },
+    {
+     "value": "德國",
+     "count": "8 所",
+     "note": "英授、雙語、德授及博士研究中心",
+     "href": "#sec-de"
+    },
+    {
+     "value": "荷蘭比利時",
+     "count": "7 所",
+     "note": "萊頓、烏得勒支、魯汶等英授碩士",
+     "href": "#sec-nl"
+    },
+    {
+     "value": "北歐",
+     "count": "7 所",
+     "note": "丹麥、瑞典、芬蘭兩年制碩士",
+     "href": "#sec-nord"
+    },
+    {
+     "value": "其他歐洲",
+     "count": "8 所",
+     "note": "愛爾蘭、奧地利、瑞士、意大利",
+     "href": "#sec-eu"
+    },
+    {
+     "value": "香港",
+     "count": "3 所",
+     "note": "本科、碩士、博士",
+     "href": "#sec-hk"
+    },
+    {
+     "value": "獎學金",
+     "count": "12 項",
+     "note": "博士資助為主，碩士多為減免",
+     "href": "#sec-sch"
+    }
+   ],
  "/zh/subject-planning/accounting-finance": [
   {
    "value": "3+1 路線",
