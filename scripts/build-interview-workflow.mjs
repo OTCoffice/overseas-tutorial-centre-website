@@ -1,11 +1,14 @@
 import {BaseBuilder} from '@workflow/builders';
 import {resolve} from 'node:path';
-import {mkdir, readdir, cp, rm} from 'node:fs/promises';
+import {mkdir, readdir, cp, rm, readFile, writeFile} from 'node:fs/promises';
 class InterviewWorkflowBuilder extends BaseBuilder{
  async build(){
   const inputFiles=await this.getInputFiles();
   await this.createCombinedBundle({inputFiles,stepsOutfile:resolve('lib/generated/__step_registrations.mjs'),flowOutfile:resolve('lib/generated/interview-flow.mjs'),format:'esm',bundleFinalOutput:true});
   await this.createClientLibrary();
+  const clientPath=resolve('lib/generated/interview-client.mjs');
+  const clientCode=await readFile(clientPath,'utf8');
+  await writeFile(clientPath,"import {createRequire as __clientCreateRequire} from 'node:module';\nconst require=__clientCreateRequire(import.meta.url);\n"+clientCode);
  }
 }
 await mkdir('lib/generated',{recursive:true});
