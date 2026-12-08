@@ -1,0 +1,470 @@
+{
+ "path": "/zh/subject-planning/uk-veterinary/",
+ "name": "英國獸醫",
+ "titleZh": "英國獸醫｜RVC、劍橋、愛丁堡、格拉斯哥等 11 所獸醫學院與面試｜海外督導 OTC",
+ "summaryZh": "英國獸醫學院一覽：RVC、劍橋、布里斯托、愛丁堡、格拉斯哥、利物浦、諾丁漢、薩里、阿伯里斯特威斯、哈珀與基爾、蘭開夏的本科、畢業生及預科課程，學費、入學要求、面試形式與 OTC 獸醫面試培訓。",
+ "updated": "2026-12-08",
+ "shareImageZh": "/assets/social/uk-veterinary-share-20261208.png",
+ "socialImageVersion": "v=20261208-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "intro": "英國獸醫是五年制本科，國際生每年學費約四到五萬鎊，名額少、競爭大，幾乎每所學校都要面試。下面列出 11 所英國獸醫學院：每所分本科、畢業生加速課程和預科三層，寫明學費、入學要求和面試形式。面試是最後一關，也是最多人卡住的地方，頁底有 OTC 獸醫面試題庫和 MMI 模擬的入口。",
+ "sources": [
+  [
+   "RCVS 認可狀態",
+   "https://www.rcvs.org.uk/about-us/what-we-do/accrediting-qualifications/accrediting-veterinary-qualifications"
+  ],
+  [
+   "RVC 本科",
+   "https://www.rvc.ac.uk/study/undergraduate"
+  ],
+  [
+   "劍橋獸醫",
+   "https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb"
+  ],
+  [
+   "布里斯托 2027 招生說明",
+   "https://www.bristol.ac.uk/study/media/undergraduate/admissions-statements/2027/veterinary-science.pdf"
+  ],
+  [
+   "愛丁堡面試",
+   "https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews"
+  ],
+  [
+   "愛丁堡學費",
+   "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/veterinary-medicine"
+  ],
+  [
+   "格拉斯哥 BVMS",
+   "https://www.gla.ac.uk/schools/bohvm/study/futurevetstudents/undergraduate-veterinary-welcome-hub/veterinarymedicinesurgerybvms/"
+  ],
+  [
+   "利物浦 BVSc",
+   "https://www.liverpool.ac.uk/courses/2027/veterinary-science-bvsc"
+  ],
+  [
+   "諾丁漢獸醫",
+   "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
+  ],
+  [
+   "薩里獸醫",
+   "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science"
+  ],
+  [
+   "阿伯／RVC BVSc",
+   "https://www.ucas.com/explore/courses/18d252a1-8cc3-4012-9c9f-c159c084711e/course?studyYear=2027"
+  ],
+  [
+   "哈珀與基爾",
+   "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/veterinarymedicineandsurgery/"
+  ],
+  [
+   "蘭開夏大學 BVMS",
+   "https://www.lancashire.ac.uk/undergraduate/courses/veterinary-medicine-surgery-bvms"
+  ]
+ ],
+ "groups": [
+  {
+   "id": "route",
+   "label": "先看定位",
+   "desc": "認證、志願、時程、面試、工作經驗、預算",
+   "anchor": "sec-route",
+   "heroNote": "先看這裡"
+  },
+  {
+   "id": "old",
+   "label": "老牌名校",
+   "desc": "RVC、劍橋、布里斯托、愛丁堡、格拉斯哥、利物浦",
+   "anchor": "sec-old",
+   "heroNote": "6 所"
+  },
+  {
+   "id": "new",
+   "label": "新設院校",
+   "desc": "2006 年後成立，部分仍在認可程序",
+   "anchor": "sec-new",
+   "heroNote": "5 所"
+  },
+  {
+   "id": "iv",
+   "label": "面試培訓",
+   "desc": "OTC 獸醫面試題庫與 MMI 模擬",
+   "anchor": "sec-iv",
+   "heroNote": "題庫＋模擬"
+  }
+ ],
+ "dir": {
+  "tabs": [
+   "先看定位",
+   "老牌名校",
+   "新設院校",
+   "面試培訓"
+  ],
+  "title": "英國獸醫",
+  "subtitle": "按院校看本科、畢業生加速和預科課程，附學費、入學要求與面試形式；用層級篩選只看某一層。",
+  "search": "搜尋 學校、MMI、學費、雅思",
+  "tip": "標「第三方」的學費與工作經驗數字來自升學資料網站，申請前以官網為準；OTC 不保證錄取。"
+ },
+ "cards": [
+  [
+   "先看定位",
+   "先看認證",
+   "RCVS",
+   "<p>英國獸醫學位要由皇家獸醫學院（RCVS）認可，畢業才能註冊執業；RVC、布里斯托、愛丁堡、格拉斯哥等校的學位亦獲澳紐、愛爾蘭、南非互認。新設院校在第一屆畢業前屬「待認可」，選校要問清楚。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "RCVS",
+     "互認"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rcvs.org.uk/about-us/what-we-do/accrediting-qualifications/accrediting-veterinary-qualifications"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>RCVS 定期探訪各英國獸醫學院並公佈認可狀態；劍橋目前為有條件認可，學校預計 2026 年 10 月探訪後作出全面認可決定。</p><ul><li><a href=\"https://www.rcvs.org.uk/about-us/what-we-do/accrediting-qualifications/accrediting-veterinary-qualifications\" target=\"_blank\" rel=\"noopener\">RCVS 認可狀態 ↗</a></li><li><a href=\"https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb\" target=\"_blank\" rel=\"noopener\">劍橋獸醫課程 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "先看定位",
+   "只報四所",
+   "UCAS",
+   "<p>UCAS 五個志願中，獸醫最多只能填四所，第五個可填生物獸醫科學等相關學位作後備。四所都要面試的話，12 月到 3 月要連續應對不同面試形式。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "最多4所",
+     "第5志願後備"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://surrey.ac.uk/sites/default/files/2024-07/vet-admissions-process-2025-entry.pdf"
+    }
+   }
+  ],
+  [
+   "先看定位",
+   "申請時程",
+   "UCAS",
+   "<p>2027 年入學的 UCAS 截止日是 2026 年 10 月 15 日；劍橋另須在 10 月考 ESAT。面試主要在 12 月至翌年 2 月，愛丁堡、格拉斯哥會到香港等地辦面試，愛丁堡目標在 3 月底前發錄取決定。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "10月15日",
+     "12–2月面試"
+    ]
+   }
+  ],
+  [
+   "先看定位",
+   "面試形式",
+   "MMI",
+   "<p>多數學校用多站式迷你面試（MMI）：每站一個主題，如動機、工作經驗、倫理、團隊合作。愛丁堡是七站、每站 10 分鐘；諾丁漢為面試加觀察題；劍橋是學院面試；薩里為網上錄影。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "MMI",
+     "網上／現場"
+    ],
+    "primary": {
+     "label": "愛丁堡面試",
+     "href": "https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews"
+    }
+   }
+  ],
+  [
+   "先看定位",
+   "工作經驗",
+   "準備",
+   "<p>各校要求差很遠：諾丁漢要求至少 5 週（第三方資料）；阿伯里斯特威斯要獸醫診所和動物飼養各約 70 小時（第三方）；布里斯托、薩里不設硬性要求。無論要求多少，面試都會問「你從經驗中學到甚麼」。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "診所",
+     "農場",
+     "反思"
+    ]
+   }
+  ],
+  [
+   "先看定位",
+   "學費預算",
+   "費用",
+   "<p>國際生每年約 £40,000–£53,000，劍橋更高；讀 5 年加生活費，總預算一般超過 £250,000。畢業生加速課程按全費計，不分本地或國際。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "每年4–5萬鎊",
+     "5年制"
+    ]
+   }
+  ],
+  [
+   "老牌名校",
+   "皇家獸醫學院",
+   "倫敦／赫特福德郡",
+   "<p class=\"ap-en\">Royal Veterinary College, University of London (RVC)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫學士 Bachelor of Veterinary Medicine (BVetMed)</span><small>5 年；另有加讀一年的 6 年制。國際生 2026–27 £47,960</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">加速獸醫學士 Graduate Accelerated BVetMed</span><small>4 年，生物科學畢業生；國際生 2027–28 £52,880（暫定）</small></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">獸醫學士連整合預科 BVetMed with Integrated Foundation Year</span><small>2027 年新設，給學制未能直入的國際生</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>A-level 及雅思分數見官網；所有獸醫課程必須面試，同時報多個 RVC 獸醫課程只面試一次</p><p class=\"ap-ex\"><b>專業學術地位：</b>學校自述為 QS 獸醫學科世界第一；獲英國 RCVS、歐洲 EAEVE 及美國 AVMA 認可</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "old",
+    "chips": [
+     "QS 獸醫學科第 1",
+     "MMI"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rvc.ac.uk/study/undergraduate"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>本科｜BVetMed</b><br>2026–27 國際生首年學費 £47,960。不經面試不發錄取；面試採 MMI，每站評一項非學術特質。</p><p><b>畢業生｜Graduate Accelerated BVetMed</b><br>4 年制，國際生 2027–28 暫定 £52,880。</p><p><b>預科</b><br>2027 年起為國際生開設整合預科年，經 UCAS 於 2026 年 10 月 15 日前申請。</p><ul><li><a href=\"https://www.rvc.ac.uk/study/undergraduate\" target=\"_blank\" rel=\"noopener\">RVC 本科課程 ↗</a></li><li><a href=\"https://www.rvc.ac.uk/Media/Default/study/Undergraduate/documents/How%20do%20we%20select%20applicants%20for%20our%20Veterinary%20Medicine%20degrees%202026%20entry.pdf\" target=\"_blank\" rel=\"noopener\">RVC 面試甄選說明 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "老牌名校",
+   "劍橋大學",
+   "劍橋",
+   "<p class=\"ap-en\">University of Cambridge</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫學士 Veterinary Medicine (VetMB)</span><small>6 年；國際生約 £70,554／年（第三方）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生加速課程</span></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">本校無獸醫預科</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>A-level 一般 A*AA（化學加生物、數學或物理其一）；須考 ESAT；雅思見官網</p><p class=\"ap-ex\"><b>專業學術地位：</b>RCVS 目前為有條件認可，2026 年 10 月再探訪；學院制，前三年打科學基礎</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "old",
+    "chips": [
+     "QS 2027 第 6",
+     "ESAT",
+     "學院面試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>VetMB</b><br>一般錄取條件 A*AA；所有申請人須考工程與科學入學試 ESAT。面試由學院安排，2027 入學主要在 2026 年 12 月 7–18 日，可能網上或現場。</p><ul><li><a href=\"https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb\" target=\"_blank\" rel=\"noopener\">劍橋獸醫課程 ↗</a></li><li><a href=\"https://www.vet.cam.ac.uk/study/vet/howtoapply\" target=\"_blank\" rel=\"noopener\">劍橋獸醫系申請 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "老牌名校",
+   "布里斯托大學",
+   "布里斯托",
+   "<p class=\"ap-en\">University of Bristol</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫學士 BVSc Veterinary Science (D100)</span><small>5 年；國際生學費見官網</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">加速獸醫學士 BVSc Accelerated Graduate Entry (D102)</span><small>4 年，主要在 Langford 校區</small></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">預科路線見官網</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>A-level 見官網；歐洲文憑 85%（化學 8.5）；雅思見官網。一般不面試，按 GCSE 10%、A-level 20%、補充問卷 70% 排序</p><p class=\"ap-ex\"><b>專業學術地位：</b>獲 RCVS、EAEVE、AVMA 認可，學位獲澳紐、愛爾蘭、南非互認</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "old",
+    "chips": [
+     "QS 2027 第 57",
+     "補充問卷"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/undergraduate/vet-science/bvsc-veterinary-science-accelerated-graduate-entry/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>甄選</b><br>2027 年招生說明按 GCSE 10%、A-level 20%、補充評估問卷（SAQ）70% 排序發錄取；只在特殊情況才面試。</p><p><b>工作經驗</b><br>沒有指定週數，改在問卷中寫相關經驗。</p><ul><li><a href=\"https://www.bristol.ac.uk/study/media/undergraduate/admissions-statements/2027/veterinary-science.pdf\" target=\"_blank\" rel=\"noopener\">布里斯托 2027 招生說明 ↗</a></li><li><a href=\"https://www.bristol.ac.uk/study/undergraduate/vet-science/bvsc-veterinary-science-accelerated-graduate-entry/\" target=\"_blank\" rel=\"noopener\">加速課程 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "老牌名校",
+   "愛丁堡大學",
+   "愛丁堡",
+   "<p class=\"ap-en\">The University of Edinburgh (Royal (Dick) School of Veterinary Studies)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫學士 BVM&S Veterinary Medicine</span><small>5 年；國際生 2027–28 £44,620</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">四年制畢業生課程 Graduate Entry Programme</span><small>一律按全費計</small></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">預科路線見官網</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>學術及雅思要求見官網；UCAS 10 月 15 日截止，另須 10 月 22 日前交工作經驗表（WES）</p><p class=\"ap-ex\"><b>專業學術地位：</b>百年獸醫學院，學費按入學年度鎖定</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "old",
+    "chips": [
+     "QS 2027 第 35",
+     "MMI 7站",
+     "香港面試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>面試</b><br>2027 入學面試現場進行：歡迎講座後是 MMI，共七站、每站 10 分鐘，其中五站有面試官，包括工作經驗站。學校目標 2027 年 3 月 31 日前發錄取決定。</p><p><b>學費</b><br>國際生 2027–28 年度 £44,620，全程鎖定。</p><ul><li><a href=\"https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews\" target=\"_blank\" rel=\"noopener\">愛丁堡面試說明 ↗</a></li><li><a href=\"https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/veterinary-medicine\" target=\"_blank\" rel=\"noopener\">愛丁堡獸醫學費 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "老牌名校",
+   "格拉斯哥大學",
+   "格拉斯哥",
+   "<p class=\"ap-en\">University of Glasgow</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫內外科學士 BVMS Veterinary Medicine & Surgery (D100)</span><small>5 年；國際生約 £38,670（第三方）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">畢業生獸醫 BVMS (Graduates Only)</span><small>5 年，全費</small></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">本校不設由其他學位轉入</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>蘇格蘭 Higher AAAAB＋AH BB（第三方）；A-level 及雅思見官網；UCAS 後須交工作經驗表</p><p class=\"ap-ex\"><b>專業學術地位：</b>2026 年《泰晤士報》英國獸醫第一；歐洲九所獲 AVMA 認可的獸醫學院之一</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "old",
+    "chips": [
+     "QS 2027 第 80",
+     "香港面試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gla.ac.uk/schools/bohvm/study/futurevetstudents/undergraduate-veterinary-welcome-hub/veterinarymedicinesurgerybvms/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>面試時間（2027 入學）</b><br>國際生網上面試 2026 年 12 月至 2027 年 2 月；香港及新加坡現場面試 2027 年 1 月。</p><p><b>評核內容</b><br>解難能力、倫理、格拉斯哥課程、工作經驗、時事、團隊合作。</p><ul><li><a href=\"https://www.gla.ac.uk/schools/bohvm/study/futurevetstudents/undergraduate-veterinary-welcome-hub/veterinarymedicinesurgerybvms/\" target=\"_blank\" rel=\"noopener\">格拉斯哥 BVMS ↗</a></li><li><a href=\"https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/guidelines/\" target=\"_blank\" rel=\"noopener\">面試指引 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "老牌名校",
+   "利物浦大學",
+   "利物浦",
+   "<p class=\"ap-en\">University of Liverpool</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫學士 BVSc Veterinary Science (D100)</span><small>5 年；國際生學費見官網</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">畢業生申請按國家要求，見官網</span></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">獸醫預科 Foundation to Veterinary Science (Year 0)</span><small>6 年，主要給成年學生</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>A-level AAA（含生物、化學）；IB 36 分，HL 生物 6；國際生 2026 年 10 月 15 日截止；雅思見官網</p><p class=\"ap-ex\"><b>專業學術地位：</b>英國首所大學附屬獸醫學院，與根特、赫爾辛基、阿爾福等獸醫學院有交流</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "old",
+    "chips": [
+     "QS 2027 第 139",
+     "AAA",
+     "面試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.liverpool.ac.uk/courses/2027/veterinary-science-bvsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>BVSc</b><br>A-level AAA；IB 36 分（HL 生物 6）。須面試。</p><p><b>校內轉入</b><br>相關一年級課程成績達標的本校學生可獲面試，表現最好的五人可升讀 BVSc。</p><ul><li><a href=\"https://www.liverpool.ac.uk/courses/2027/veterinary-science-bvsc\" target=\"_blank\" rel=\"noopener\">利物浦 BVSc 2027 ↗</a></li><li><a href=\"https://www.liverpool.ac.uk/veterinary-science/study/how-to-apply/\" target=\"_blank\" rel=\"noopener\">申請指引 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "新設院校",
+   "諾丁漢大學",
+   "諾丁漢",
+   "<p class=\"ap-en\">University of Nottingham</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫內外科學士 BVM BVS with BVMedSci</span><small>5 年；9 月或 4 月入學；國際生約 £43,830（第三方）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">見官網</span></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">預備年 Preliminary Year／Gateway Year</span><small>6 年制入讀路線</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>A-level 及雅思見官網；工作經驗至少 5 週，其中 3 週動物飼養（第三方）</p><p class=\"ap-ex\"><b>專業學術地位：</b>第三年完成研究項目，另頒 BVMedSci；一年兩次入學</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "new",
+    "chips": [
+     "QS 2027 第 97",
+     "網上面試",
+     "4月入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>BVM BVS with BVMedSci</b><br>可選 9 月或翌年 4 月入學；畢業同時獲 BVM、BVS 及 BVMedSci。</p><p><b>面試</b><br>網上面試加觀察題；學校未公佈具體日期（第三方資料，2026 年 10 月核對）。</p><ul><li><a href=\"https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html\" target=\"_blank\" rel=\"noopener\">諾丁漢獸醫 2027 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "新設院校",
+   "薩里大學",
+   "吉爾福德",
+   "<p class=\"ap-en\">University of Surrey</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫醫學與科學學士 BVMSci (Hons) Veterinary Medicine and Science</span><small>5 年；國際生約 £39,900（第三方）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生加速課程</span></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">連預科獸醫學士 with Foundation Year (D101)</span><small>6 年</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>A-level AAA；雅思 7.0，各項 7.0（托福見官網）；不需獸醫工作經驗；不可延遲入學</p><p class=\"ap-ex\"><b>專業學術地位：</b>2014 年成立，RCVS、EAEVE 認可；2026 NSS 英國學生滿意度第一</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "new",
+    "chips": [
+     "QS 2027 第 246",
+     "網上錄影 MMI"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>BVMSci</b><br>雅思 7.0，各項不低於 7.0。不再要求獸醫工作經驗。</p><p><b>面試</b><br>網上預錄 MMI，2026 年 11 月至 2027 年 1 月（第三方資料）。</p><ul><li><a href=\"https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science\" target=\"_blank\" rel=\"noopener\">薩里獸醫 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "新設院校",
+   "阿伯里斯特威斯大學",
+   "威爾士",
+   "<p class=\"ap-en\">Aberystwyth University (with RVC)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫學士 BVSc Veterinary Science (D105)</span><small>5 年；首兩年在阿伯，之後在 RVC；國際生 £47,960</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生加速課程</span></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">預科見官網</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>A-level AAA 左右（含化學）；經 RVC 申請；雅思見 RVC 要求</p><p class=\"ap-ex\"><b>專業學術地位：</b>威爾士首間獸醫學院，與 RVC 合辦，偏重農場及生產動物</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "new",
+    "chips": [
+     "與 RVC 合辦",
+     "現場 MMI"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucas.com/explore/courses/18d252a1-8cc3-4012-9c9f-c159c084711e/course?studyYear=2027"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>BVSc（D105）</b><br>申請交 RVC 處理，面試在阿伯里斯特威斯現場舉行；不面試不發錄取。</p><ul><li><a href=\"https://www.ucas.com/explore/courses/18d252a1-8cc3-4012-9c9f-c159c084711e/course?studyYear=2027\" target=\"_blank\" rel=\"noopener\">UCAS 課程頁 ↗</a></li><li><a href=\"https://aber.ac.uk/en/vet-sci/bvsc-vet\" target=\"_blank\" rel=\"noopener\">阿伯獸醫 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "新設院校",
+   "哈珀與基爾獸醫學院",
+   "什羅普郡",
+   "<p class=\"ap-en\">Harper & Keele Veterinary School</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫內外科學士 BVetMS Veterinary Medicine and Surgery</span><small>5 年</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生加速課程</span></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">獸醫生物科學預科 Veterinary Bioscience Foundation Year</span><small>每年最多 20 人，預科期間考 MMI</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>目前不接受需要學生簽證的申請人；適合已有英國居留身份者</p><p class=\"ap-ex\"><b>專業學術地位：</b>Harper Adams 與 Keele 合辦，2027 Complete University Guide 學生滿意度第一</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "new",
+    "chips": [
+     "暫不收學簽",
+     "MMI"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/veterinarymedicineandsurgery/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>國際生</b><br>學校在 UCAS 註明目前未能考慮需要學生簽證的申請。</p><ul><li><a href=\"https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/veterinarymedicineandsurgery/\" target=\"_blank\" rel=\"noopener\">基爾大學課程頁 ↗</a></li><li><a href=\"https://digital.ucas.com/coursedisplay/courses/6f80a7a0-2ce7-471b-9e43-562715dd72f0\" target=\"_blank\" rel=\"noopener\">UCAS 課程頁 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "新設院校",
+   "蘭開夏大學",
+   "普雷斯頓",
+   "<p class=\"ap-en\">University of Lancashire (formerly UCLan)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫內外科學士 BVMS Veterinary Medicine & Surgery</span><small>5 年；國際生學費待定</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生加速課程</span></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">預科</b><div><span class=\"lv-n\">連預科 BVMS with Foundation Year (D110)</span><small>6 年，完成預科不保證升讀</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>雅思 6.5，各項 6.5（預科路線，第三方）；A-level 見官網</p><p class=\"ap-ex\"><b>專業學術地位：</b>與 Myerscough College 合作；新課程正與 RCVS 推進認可</p><p class=\"ap-ex\"><b>面試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "new",
+    "chips": [
+     "待認可",
+     "新校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lancashire.ac.uk/undergraduate/courses/veterinary-medicine-surgery-bvms"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>BVMS</b><br>新開設課程，學校表示與 RCVS 合作確保畢業可註冊，按新課程慣例在認可程序中。</p><ul><li><a href=\"https://www.lancashire.ac.uk/undergraduate/courses/veterinary-medicine-surgery-bvms\" target=\"_blank\" rel=\"noopener\">蘭開夏大學 BVMS ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "新設院校",
+   "新校須知",
+   "選校",
+   "<p>新校學費較低、競爭較小，但要看清三點：RCVS 認可進度、是否收國際生（哈珀基爾暫不收學簽），以及臨床實習安排。四個志願可以兩所老牌加兩所新校。</p>",
+   {
+    "group": "new",
+    "chips": [
+     "認可進度",
+     "分散志願"
+    ]
+   }
+  ],
+  [
+   "面試培訓",
+   "面試題庫",
+   "OTC",
+   "<p>OTC 按英國獸醫學院整理面試題庫：動機、工作經驗反思、動物福利與倫理、One Health 與抗藥性等時事、團隊與溝通、數據與解難。題目附作答框架和追問。</p>",
+   {
+    "group": "iv",
+    "chips": [
+     "按校分類",
+     "附追問"
+    ],
+    "primary": {
+     "label": "了解培訓",
+     "href": "/zh/services/vet-school-interview/"
+    }
+   }
+  ],
+  [
+   "面試培訓",
+   "MMI 模擬",
+   "OTC",
+   "<p>按目標學校的形式模擬：愛丁堡七站、格拉斯哥網上或香港現場、諾丁漢觀察題、薩里錄影、劍橋學院面試。每輪模擬後給書面回饋。</p>",
+   {
+    "group": "iv",
+    "chips": [
+     "全真模擬",
+     "書面回饋"
+    ],
+    "primary": {
+     "label": "了解培訓",
+     "href": "/zh/services/vet-school-interview/"
+    }
+   }
+  ],
+  [
+   "面試培訓",
+   "付費入口",
+   "OTC",
+   "<p>題庫與練習內容在付款後於 OTC 學員平台開放。先看培訓介紹，確認目標學校和面試日期，再付款開通。</p>",
+   {
+    "group": "iv",
+    "chips": [
+     "學員平台",
+     "付款開通"
+    ],
+    "primary": {
+     "label": "培訓介紹",
+     "href": "/zh/services/vet-school-interview/"
+    }
+   }
+  ]
+ ],
+ "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助比較英國獸醫學院、核對成績與語言要求、規劃工作經驗、撰寫個人陳述、遞交 UCAS 及準備面試。英國有合作傭金的院校免費代辦；面試培訓另收費，見<a href=\"/zh/services/vet-school-interview/\">獸醫面試</a>。學費、申請費、考試費及簽證等第三方費用另計。錄取由院校決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"/zh/services/vet-school-interview/\">獸醫面試培訓</a></div></section>"
+}

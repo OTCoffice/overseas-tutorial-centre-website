@@ -1,0 +1,302 @@
+{
+ "path": "/zh/services/vet-school-interview/",
+ "name": "獸醫面試",
+ "titleZh": "獸醫面試｜英國獸醫學院 MMI 題庫與模擬培訓｜海外督導 OTC",
+ "summaryZh": "英國獸醫學院面試培訓：按 RVC、劍橋、愛丁堡、格拉斯哥、諾丁漢等校的面試形式整理題庫，涵蓋動機、工作經驗、倫理、時事、角色扮演及數據題，配合 MMI 全真模擬與書面回饋；付款後在 OTC 學員平台練習。",
+ "shareImageZh": "/assets/social/vet-school-interview-share-20261208.png",
+ "socialImageVersion": "v=20261208-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-08",
+ "intro": "英國獸醫錄取的最後一關是面試，各校形式差很遠：愛丁堡七站 MMI、格拉斯哥網上或香港現場、諾丁漢觀察題、薩里錄影、劍橋學院面試。OTC 的獸醫面試題庫按這些學校分類，覆蓋英國 11 所獸醫學院的本科、畢業生加速和預科課程，再配合全真模擬。題庫和練習內容在付款後於學員平台開放，這頁先介紹內容和流程。",
+ "directory": {
+  "title": "題庫範圍",
+  "subtitle": "按學校看面試形式和題庫重點，或按題型瀏覽；完整題目在學員平台。",
+  "searchPlaceholder": "搜尋 學校、MMI、倫理",
+  "tabs": [
+   {
+    "id": "school",
+    "label": "按校題庫"
+   },
+   {
+    "id": "type",
+    "label": "題型範圍"
+   }
+  ],
+  "tip": "面試形式以學校當年面試通知為準；題目為練習用，不是學校實際試題。",
+  "groupTitle": "題庫範圍",
+  "cards": [
+   {
+    "id": "rvc",
+    "tab": "school",
+    "region": "倫敦",
+    "title": "RVC",
+    "chips": [
+     "MMI",
+     "只面一次"
+    ],
+    "desc": "<p>皇家獸醫學院所有獸醫課程必面試，同時報幾個課程只面一次。題庫按 MMI 站點分：動機、動物福利、團隊、溝通、工作經驗反思。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rvc.ac.uk/study/undergraduate"
+    }
+   },
+   {
+    "id": "cam",
+    "tab": "school",
+    "region": "劍橋",
+    "title": "劍橋",
+    "chips": [
+     "學院面試",
+     "ESAT"
+    ],
+    "desc": "<p>學院面試多為兩場：一場看是否適合讀獸醫，一場偏科學推理，從 A-level 內容延伸追問。練習重點是邊想邊講、接受提示後修正。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb"
+    }
+   },
+   {
+    "id": "ed",
+    "tab": "school",
+    "region": "愛丁堡",
+    "title": "愛丁堡",
+    "chips": [
+     "7站",
+     "每站10分"
+    ],
+    "desc": "<p>七站 MMI，每站 10 分鐘，五站有面試官，包括工作經驗站；國際生可在香港等地面試。題庫按七站時長做限時練習。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews"
+    }
+   },
+   {
+    "id": "gla",
+    "tab": "school",
+    "region": "格拉斯哥",
+    "title": "格拉斯哥",
+    "chips": [
+     "網上",
+     "香港現場"
+    ],
+    "desc": "<p>國際生網上面試 12 月至 2 月，香港及新加坡現場 1 月。評核解難、倫理、格拉斯哥課程、工作經驗、時事和團隊合作，題庫逐項對應。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/guidelines/"
+    }
+   },
+   {
+    "id": "nott",
+    "tab": "school",
+    "region": "諾丁漢",
+    "title": "諾丁漢",
+    "chips": [
+     "網上",
+     "觀察題"
+    ],
+    "desc": "<p>網上面試加觀察題：先看一段情境，再講你觀察到甚麼、會怎樣處理。練習重點是描述要具體、先講動物福利和安全。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
+    }
+   },
+   {
+    "id": "liv",
+    "tab": "school",
+    "region": "利物浦",
+    "title": "利物浦",
+    "chips": [
+     "面試",
+     "工作經驗"
+    ],
+    "desc": "<p>須面試才發錄取。題庫側重工作經驗反思、職業認識和溝通情境，配合工作經驗紀錄逐段整理答案。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.liverpool.ac.uk/courses/2027/veterinary-science-bvsc"
+    }
+   },
+   {
+    "id": "sur",
+    "tab": "school",
+    "region": "吉爾福德",
+    "title": "薩里",
+    "chips": [
+     "錄影 MMI",
+     "不需經驗"
+    ],
+    "desc": "<p>網上預錄 MMI，不要求獸醫工作經驗。練習看鏡頭作答、限時開頭和收尾，錄影後逐題回看。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science"
+    }
+   },
+   {
+    "id": "aber",
+    "tab": "school",
+    "region": "威爾士",
+    "title": "阿伯",
+    "chips": [
+     "現場 MMI",
+     "RVC 處理"
+    ],
+    "desc": "<p>與 RVC 合辦，申請交 RVC，面試在阿伯里斯特威斯現場。題庫加入農場及生產動物、鄉村獸醫服務的題目。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucas.com/explore/courses/18d252a1-8cc3-4012-9c9f-c159c084711e/course?studyYear=2027"
+    }
+   },
+   {
+    "id": "bri",
+    "tab": "school",
+    "region": "布里斯托",
+    "title": "布里斯托",
+    "chips": [
+     "補充問卷",
+     "少面試"
+    ],
+    "desc": "<p>一般不面試，改以補充評估問卷（佔 70%）排序。我們把面試題庫的經驗反思用在問卷寫作上。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/media/undergraduate/admissions-statements/2027/veterinary-science.pdf"
+    }
+   },
+   {
+    "id": "q1",
+    "tab": "type",
+    "region": "題型",
+    "title": "動機職業",
+    "chips": [
+     "為何獸醫",
+     "職業現實"
+    ],
+    "desc": "<p>為何讀獸醫而不是醫科或護理、獸醫工作的難處、壓力與心理健康、畢業後想做的方向。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false
+   },
+   {
+    "id": "q2",
+    "tab": "type",
+    "region": "題型",
+    "title": "經驗反思",
+    "chips": [
+     "診所",
+     "農場"
+    ],
+    "desc": "<p>從診所、農場、收容所經驗中挑一兩件事，講清楚看到甚麼、學到甚麼、會怎樣改進。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false
+   },
+   {
+    "id": "q3",
+    "tab": "type",
+    "region": "題型",
+    "title": "倫理福利",
+    "chips": [
+     "安樂死",
+     "客人費用"
+    ],
+    "desc": "<p>安樂死、主人付不起醫藥費、品種健康問題、動物福利五大需要等兩難題，練習先列持份者再表態。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false
+   },
+   {
+    "id": "q4",
+    "tab": "type",
+    "region": "題型",
+    "title": "時事議題",
+    "chips": [
+     "One Health",
+     "抗藥性"
+    ],
+    "desc": "<p>One Health、抗生素抗藥性、禽流感、獸醫人手短缺、農場動物福利等，附最新背景與正反觀點。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false
+   },
+   {
+    "id": "q5",
+    "tab": "type",
+    "region": "題型",
+    "title": "團隊溝通",
+    "chips": [
+     "角色扮演",
+     "壞消息"
+    ],
+    "desc": "<p>MMI 常見角色扮演：向主人解釋、處理投訴、和同學合作完成任務；練習聆聽、同理和清楚表達。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false
+   },
+   {
+    "id": "q6",
+    "tab": "type",
+    "region": "題型",
+    "title": "數據解難",
+    "chips": [
+     "計算",
+     "圖表"
+    ],
+    "desc": "<p>藥量換算、讀圖表、排序決策等限時題，練習邊算邊講思路。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false
+   }
+  ]
+ },
+ "steps": [
+  [
+   "初談",
+   "看面試通知：學校、日期、網上或現場、站數與時長。"
+  ],
+  [
+   "經歷整理",
+   "把工作經驗、動物相關活動整理成可講的故事。"
+  ],
+  [
+   "題庫練習",
+   "開通學員平台，按目標學校練題，附作答框架。"
+  ],
+  [
+   "全真模擬",
+   "兩輪 MMI 模擬，按學校站數和時長計時。"
+  ],
+  [
+   "書面回饋",
+   "每輪後給內容、結構、表達三方面回饋。"
+  ]
+ ],
+ "fee": "模擬面試套餐 HK$2,800：初談、經歷提綱、獸醫面試題庫（學員平台）、兩輪全真模擬及書面回饋。經 OTC 公司 Stripe 帳戶收款，付款後寄電郵收據並開通學員平台。增加模擬輪次、個人陳述修改另列。",
+ "stripe": "https://buy.stripe.com/3cI9ATfQWf7Sa8daKE2cg05"
+}
