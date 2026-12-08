@@ -1,0 +1,214 @@
+{
+ "slug": "recommendation-letters",
+ "path": "/zh/services/recommendation-letters/",
+ "name": "推薦信",
+ "sub": "按推薦人口吻起草・推薦人審閱簽名・網申跟進",
+ "summary": "碩士申請推薦信：怎麼選推薦人、寫什麼、一頁多少字、香港、英國、美國的封數與提交方式；OTC 按推薦人口吻起草，推薦人審閱同意後簽名或自行提交。",
+ "audience": "申請香港、英國、美國等碩士課程，需要準備推薦信的學生。",
+ "items": [
+  [
+   "資料整理",
+   "按資料表整理具體事例。"
+  ],
+  [
+   "起草",
+   "按推薦人口吻，中英文。"
+  ],
+  [
+   "修改",
+   "按推薦人意見修改。"
+  ],
+  [
+   "網申跟進",
+   "填推薦人資料、提醒提交。"
+  ]
+ ],
+ "materials": "推薦人姓名、職稱及與你的關係，相關課程與成績、排名，項目、論文或實習經歷，申請的學校及項目。",
+ "english": "RECOMMENDATION LETTERS",
+ "line": "Referee Letters · Drafting · Online Submission",
+ "related": "/zh/services/hong-kong-taught-masters/",
+ "relatedName": "港碩申請",
+ "titleZh": "推薦信｜碩士申請推薦信撰寫、推薦人選擇與網申提交｜海外督導 OTC",
+ "shareImageZh": "/assets/social/recommendation-letters-share-20261208.png",
+ "socialImageVersion": "v=20261208-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-08",
+ "feeScope": "一站式申請服務已包含推薦信起草；單獨委託按封數及語言報價，開始前書面列明內容、修改次數、費用及時間。",
+ "thirdPartyCosts": "學校申請費、文件公證翻譯由本人支付。",
+ "outcomes": "推薦信須經推薦人本人審閱同意並簽名或提交；OTC 不代簽、不冒用推薦人帳號、不編造經歷，也不保證錄取。",
+ "intro": "推薦信由推薦人自己找：任課老師、論文導師或工作主管都可以。OTC 按你填的資料表，以推薦人的口吻起草，一封約一頁、四五百字；推薦人看過、改好、同意後簽名，或在學校網申系統自行上傳。香港不少碩士項目要兩封學術推薦，美國多數要三封，英國有的錄取後才補，具體按各校公布為準。",
+ "cards": [
+  [
+   "服務流程",
+   "四步流程",
+   "通用",
+   "<p class=\"ap-hl\"><b>一句話：</b>推薦人由你自己找；我們按推薦人的口吻起草，推薦人看過、改過、同意後簽名或自行提交。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "找推薦人",
+      "key": "你自己<em>先聯絡</em>",
+      "text": "任課老師、論文導師或工作主管，先確認對方願意推薦。",
+      "tag": "服務流程"
+     },
+     {
+      "label": "填資料",
+      "key": "經歷<em>具體事例</em>",
+      "text": "填我們的資料表：課程、分數排名、項目、實習。",
+      "tag": "寫什麼"
+     },
+     {
+      "label": "起草",
+      "key": "按推薦人<em>口吻</em>",
+      "text": "一封約一頁，中英文版本都可以。",
+      "tag": "服務內容"
+     },
+     {
+      "label": "推薦人確認",
+      "key": "改完<em>簽名或提交</em>",
+      "text": "推薦人審閱同意後簽名，或在網申系統自行上傳。",
+      "tag": "服務流程"
+     },
+     {
+      "label": "遞交",
+      "key": "網申<em>跟進</em>",
+      "text": "填好推薦人郵箱，提醒對方在截止前提交。",
+      "tag": "服務流程"
+     }
+    ]
+   }
+  ],
+  [
+   "服務流程",
+   "誰來當推薦人",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">推薦人 <i>Referee</i></span><span class=\"ap-v tbd\">看申請</span></p><p class=\"ap-en\">Academic or professional referee</p><div class=\"ap-tags\"><span>任課老師</span><span>論文導師</span><span>工作主管</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>讀碩士</dt><dd class=ap-yes>優先選教過你的老師</dd><dt>工作多年</dt><dd class=ap-tbd>可用主管當一封</dd><dt>名氣</dt><dd class=ap-no>比不上熟悉程度</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>找真正了解你的人，比找頭銜大的人有用。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務流程",
+   "網申怎麼交",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">網上提交 <i>Online referee system</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Most schools email the referee a link</p><div class=\"ap-tags\"><span>填推薦人郵箱</span><span>系統發連結</span><span>推薦人上傳</span></div><div class=\"ap-g\"><b>一般做法</b><dl><dt>填表</dt><dd class=ap-yes>網申時填推薦人資料</dd><dt>連結</dt><dd class=ap-yes>系統發郵件給推薦人</dd><dt>時間</dt><dd class=ap-tbd>預留至少兩週</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>大部分學校讓推薦人自己上傳，提早打招呼最要緊。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "寫什麼",
+   "基本結構",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">內容結構 <i>Structure</i></span><span class=\"ap-v ok\">固定</span></p><p class=\"ap-en\">What a strong letter covers</p><div class=\"ap-tags\"><span>怎麼認識</span><span>具體表現</span><span>明確推薦</span></div><div class=\"ap-g\"><b>一封信要有</b><dl><dt>開頭</dt><dd class=ap-yes>推薦人身份、認識多久</dd><dt>中段</dt><dd class=ap-yes>課程、項目的具體事例</dd><dt>結尾</dt><dd class=ap-yes>跟同學比較＋明確推薦</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>三段寫清楚：誰在推薦、憑什麼推薦、推薦到什麼程度。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "寫什麼",
+   "篇幅",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">字數 <i>Length</i></span><span class=\"ap-v ok\">一頁</span></p><p class=\"ap-en\">About one page</p><div class=\"ap-tags\"><span>一頁紙</span><span>四五百字</span><span>中英皆可</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>一般</dt><dd class=ap-yes>一頁紙，四五百字</dd><dt>網申表格</dt><dd class=ap-tbd>按欄位填，每欄字數有上限</dd><dt>太長</dt><dd class=ap-no>推薦人和審核都不愛看</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>一頁就夠，寫具體比寫長重要。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "寫什麼",
+   "別這樣寫",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>Pitfalls</i></span><span class=\"ap-v no\">避免</span></p><p class=\"ap-en\">Common weak spots</p><div class=\"ap-tags\"><span>空洞誇獎</span><span>和文書重複</span><span>多封雷同</span></div><div class=\"ap-g\"><b>避免</b><dl><dt>空話</dt><dd class=ap-no>只寫勤奮認真</dd><dt>重複</dt><dd class=ap-no>照抄個人陳述</dd><dt>雷同</dt><dd class=ap-no>兩封信一個模子</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>兩封信寫不同的角度，一封講學術，一封講項目或實習。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "各地要求",
+   "香港碩士",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港 <i>Hong Kong</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">Many programmes ask for two academic referees</p><div class=\"ap-tags\"><span>多數兩封</span><span>網申上傳</span><span>截止前提交</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>封數</dt><dd class=ap-tbd>不少項目要兩封學術推薦</dd><dt>提交</dt><dd class=ap-yes>推薦人網上提交</dd><dt>要求</dt><dd class=ap-tbd>按項目公布為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>港碩按項目查，商學院碩士一般要兩封學術推薦。</p>",
+   {
+    "chips": [],
+    "more": "<p>香港各校授課碩士的推薦信要求按項目不同：部分項目不設推薦信，部分要求兩封學術推薦，由推薦人經網申系統提交。各項目要求見 OTC 港碩申請頁。</p><p class=\"cd-src\">來源：各校研究生院網站；核對日期 2026-12-08。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "各地要求",
+   "英國碩士",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英國 <i>United Kingdom</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Online references or uploaded letters</p><div class=\"ap-tags\"><span>一至兩封</span><span>有的錄取後補</span><span>按學校公布</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>封數</dt><dd class=ap-tbd>一般一至兩封</dd><dt>時間</dt><dd class=ap-tbd>有的錄取後才要</dd><dt>格式</dt><dd class=ap-tbd>網上提交或上傳</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>英國各校差異大，有的先錄取再補推薦信。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "各地要求",
+   "美國碩士",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">美國 <i>United States</i></span><span class=\"ap-v tbd\">通常三封</span></p><p class=\"ap-en\">Usually three letters</p><div class=\"ap-tags\"><span>一般三封</span><span>網上提交</span><span>截止前完成</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>封數</dt><dd class=ap-tbd>多數要三封</dd><dt>提交</dt><dd class=ap-yes>推薦人網上提交</dd><dt>內容</dt><dd class=ap-tbd>學術、研究、實習</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>美國碩士推薦信要求最多，建議提早準備。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "起草推薦信",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">起草 <i>Drafting</i></span><span class=\"ap-v tbd\">按封報價</span></p><p class=\"ap-en\">Draft in the referee's voice</p><div class=\"ap-tags\"><span>按推薦人口吻</span><span>中英文</span><span>兩封不同角度</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>資料整理</dt><dd class=ap-yes>按資料表整理事例</dd><dt>起草</dt><dd class=ap-yes>一封約一頁</dd><dt>修改</dt><dd class=ap-yes>按推薦人意見修改</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>開始前書面列明封數、語言、修改次數和費用。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "申請套餐",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">套餐 <i>Application package</i></span><span class=\"ap-v ok\">已含</span></p><p class=\"ap-en\">Included in full application service</p><div class=\"ap-tags\"><span>一站式申請</span><span>文書翻譯</span><span>推薦信</span></div><div class=\"ap-g\"><b>說明</b><dl><dt>一站式申請</dt><dd class=ap-yes>已含推薦信起草</dd><dt>單獨購買</dt><dd class=ap-tbd>按封報價</dd><dt>網申</dt><dd class=ap-yes>可代填、跟進提交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>買了一站式申請的，推薦信已經包在裡面。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "我們不做的",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務邊界 <i>What we don't do</i></span><span class=\"ap-v no\">不做</span></p><p class=\"ap-en\">No forged letters or signatures</p><div class=\"ap-tags\"><span>不代簽名</span><span>不冒用推薦人郵箱</span><span>不編造經歷</span></div><div class=\"ap-g\"><b>邊界</b><dl><dt>簽名</dt><dd class=ap-no>必須推薦人本人簽</dd><dt>提交</dt><dd class=ap-no>不冒用推薦人帳號</dd><dt>內容</dt><dd class=ap-no>只寫真實經歷</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>推薦人沒看過、沒同意的信，我們不交。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "老師讓我自己寫",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">自己起草 <i>Self-drafted</i></span><span class=\"ap-v ok\">常見</span></p><p class=\"ap-en\">Referees often ask applicants to draft</p><div class=\"ap-tags\"><span>很常見</span><span>老師要審閱</span><span>最後由老師交</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>起草</dt><dd class=ap-yes>學生先寫草稿很常見</dd><dt>審閱</dt><dd class=ap-yes>老師改完再提交</dd><dt>口吻</dt><dd class=ap-tbd>要像老師寫的</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>老師讓你自己寫很正常，關鍵是寫得像老師的口吻。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "找不到老師",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">推薦人難找 <i>No referee</i></span><span class=\"ap-v tbd\">看情況</span></p><p class=\"ap-en\">Graduated years ago</p><div class=\"ap-tags\"><span>聯絡舊導師</span><span>用工作主管</span><span>問學校替代</span></div><div class=\"ap-g\"><b>辦法</b><dl><dt>畢業多年</dt><dd class=ap-tbd>先聯絡論文導師</dd><dt>工作經驗</dt><dd class=ap-tbd>主管可以當一封</dd><dt>真找不到</dt><dd class=ap-tbd>問學校能否替代</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>畢業太久的，先問學校能不能用工作推薦代替。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "中文還是英文",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">語言 <i>Language</i></span><span class=\"ap-v tbd\">按學校</span></p><p class=\"ap-en\">English unless the school says otherwise</p><div class=\"ap-tags\"><span>英文為主</span><span>中文附翻譯</span><span>按學校要求</span></div><div class=\"ap-g\"><b>一般</b><dl><dt>英語授課</dt><dd class=ap-yes>英文推薦信</dd><dt>中文推薦</dt><dd class=ap-tbd>附英文翻譯</dd><dt>台港</dt><dd class=ap-tbd>部分接受中文</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請英語授課項目，推薦信一般用英文。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ],
+ "summaryZh": "碩士申請推薦信：怎麼選推薦人、寫什麼、一頁多少字、香港、英國、美國的封數與提交方式；OTC 按推薦人口吻起草，推薦人審閱同意後簽名或自行提交。"
+}

@@ -2073,5 +2073,6 @@
   {"route": "/zh/services/uk-top-up/", "slug": "uk-top-up", "head": "英國插班", "en": "UK Top-up Degrees", "items": ["大二或最後一年入學", "雅思 6.0 可讀院校", "申請代辦免費"]},
   {"route": "/zh/services/canada-blue-collar/", "slug": "canada-blue-collar", "head": "加拿大藍領", "en": "Canadian Trade Pathways", "items": ["打工上工", "證照分類", "技工移民"]},
   {"route": "/zh/summer-school-alliance/", "slug": "summer-school-alliance", "head": "寒暑校", "en": "Summer & Winter Schools", "items": ["35 個國家與地區", "暑校冬校一起比", "代辦不收代辦費"]},
-  {"route": "/zh/services/us-k12-accompany/", "slug": "us-k12-accompany", "head": "美國陪讀\n孩子讀書看家長身份", "en": "US K-12 for Families", "items": ["家屬簽讀公校免學費", "學生簽只限私校", "回台按年齡編班"]}
+  {"route": "/zh/services/us-k12-accompany/", "slug": "us-k12-accompany", "head": "美國陪讀\n孩子讀書看家長身份", "en": "US K-12 for Families", "items": ["家屬簽讀公校免學費", "學生簽只限私校", "回台按年齡編班"]},
+  {"route": "/zh/services/recommendation-letters/", "slug": "recommendation-letters", "head": "推薦信\n按推薦人口吻起草", "en": "Recommendation Letters", "items": ["一頁紙・四五百字", "推薦人審閱後簽名", "港碩・英碩・美碩"]}
 ]
