@@ -2126,6 +2126,32 @@
    "note": "CIP 47.0607 在名單內"
   }
  ],
+ "/zh/services/btec-hong-kong-universities": [
+  {
+   "label": "先分清",
+   "value": "身份",
+   "note": "本地／非本地年級不同",
+   "href": "#two-quals"
+  },
+  {
+   "label": "BTEC 三級",
+   "value": "7 校點名",
+   "note": "港大 D*DD、理大 DDD、中大 MMM",
+   "href": "#hku-l3"
+  },
+  {
+   "label": "HND",
+   "value": "4 校點名",
+   "note": "港大、中大、浸大、嶺南",
+   "href": "#hku-hnd"
+  },
+  {
+   "label": "插班",
+   "value": "本地為主",
+   "note": "城大、理大非本地不可",
+   "href": "#cityu-sy"
+  }
+ ],
  "/zh/services/btec-hnd-progression": [
   {
    "label": "港大一年",

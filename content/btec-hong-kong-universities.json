@@ -1,0 +1,879 @@
+{
+ "slug": "btec-hong-kong-universities",
+ "path": "/zh/services/btec-hong-kong-universities/",
+ "name": "BTEC升港",
+ "titleZh": "BTEC升港｜BTEC 三級文憑、HND 申請香港大學：港大中大城大理大科大接受度｜海外督導 OTC",
+ "summaryZh": "BTEC Level 3 Extended Diploma 和 BTEC HND 在香港各大學的接受度：港大、中大、科大、理大、城大、浸大、嶺南、教大逐校列出原文、成績要求、入讀年級，並分本地生與非本地生。",
+ "shareImageZh": "/assets/social/btec-hong-kong-universities-share-20261208.png",
+ "socialImageVersion": "v=20261208-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "BTEC升港",
+ "checked": "2026-12-08",
+ "programmes": [
+  {
+   "id": "two-quals",
+   "subject": "base",
+   "region": "Pearson",
+   "code": "兩張文憑",
+   "title": "L3 與 HND",
+   "badge": "先讀懂",
+   "url": "https://www.pearson.com/content/dam/global-store/global/btec-int/progression-recognition/hn-equivalency.pdf",
+   "internal": "",
+   "intro": "BTEC 三級文憑（Level 3 National Diploma／Extended Diploma）是高中畢業同級；HND 屬英國第 5 級，相當本科首兩年。兩者在香港的用法不同。",
+   "duration": "—",
+   "background": "L3＝高中畢業；HND＝第 5 級",
+   "language": "—",
+   "deadline": "L3 申大一；HND 申大一或插班",
+   "details": [
+    [
+     "三級文憑",
+     "BTEC Level 3 National Diploma／Extended Diploma 屬英國學歷框架第 3 級，港校把它與 A-Level 並列，作為申請一年級的入學學歷。"
+    ],
+    [
+     "HND",
+     "Pearson 文件引述英國學歷框架：HNC 屬第 4 級，相當本科第一年；HND 屬第 5 級，相當本科首兩年。"
+    ]
+   ],
+   "sources": [
+    [
+     "Pearson：HN equivalency",
+     "https://www.pearson.com/content/dam/global-store/global/btec-int/progression-recognition/hn-equivalency.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "local-nonlocal",
+   "subject": "base",
+   "region": "身份",
+   "code": "先分身份",
+   "title": "本地／非本地",
+   "badge": "決定路線",
+   "url": "https://www.cityu.edu.hk/admo/faq?kind=jupas",
+   "internal": "",
+   "intro": "持學生簽證或進入許可來港讀書的屬非本地生，要走非本地生（國際）申請；同一張文憑，本地生和非本地生能申的年級不一樣。",
+   "duration": "—",
+   "background": "看香港身份證、簽證",
+   "language": "—",
+   "deadline": "非本地生一般只申一年級",
+   "details": [
+    [
+     "非本地生定義",
+     "城大常見問題列明：持香港入境處發出的學生簽證／進入許可、非本地畢業生留港安排簽證等人士屬非本地生，須經非聯招途徑申請。"
+    ],
+    [
+     "影響",
+     "多間大學的高年級（插班）名額只開放給本地生，非本地生以 HND 申請一般只能入一年級，部分可獲學分轉移。"
+    ]
+   ],
+   "sources": [
+    [
+     "城大：常見問題",
+     "https://www.cityu.edu.hk/admo/faq?kind=jupas"
+    ],
+    [
+     "教大：非本地生常見問題",
+     "https://www.apply.eduhk.hk/ug/faq_nonlocal"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uses",
+   "subject": "base",
+   "region": "用途",
+   "code": "兩張的用途",
+   "title": "怎樣用",
+   "badge": "用途總覽",
+   "url": "",
+   "internal": "/zh/services/btec-hnd-progression/",
+   "intro": "三級文憑：當高中畢業學歷申港校一年級，或本地生報職訓局高級文憑。HND：申港校一年級（部分可轉學分）；本地生能否插班看是否香港認可副學位；也可去英國讀一年 top-up。",
+   "duration": "—",
+   "background": "見各卡",
+   "language": "見各卡",
+   "deadline": "見各卡",
+   "details": [
+    [
+     "BTEC 三級文憑",
+     "港大、中大、科大、理大、城大、浸大、嶺南的非本地或國際學歷清單都有點名，屬申請一年級的入學學歷；職訓局高級文憑也接受（本地生）。"
+    ],
+    [
+     "HND",
+     "港大、中大、浸大、嶺南清單有點名 HND；城大、理大、科大的清單沒點名，要看該校是否認作高級文憑同等學歷。英國銜接見 BTEC HND 銜接頁。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hku-l3",
+   "subject": "l3",
+   "region": "港大",
+   "code": "港大三級",
+   "title": "BTEC Level 3",
+   "badge": "點名接受",
+   "url": "https://admissions.hku.hk/node/2219",
+   "internal": "",
+   "intro": "港大國際學歷要求頁列明：BTEC National Diploma (ND)／BTEC Level 3 Extended Diploma 整體 D*DD 或以上；雅思學術類 6.5。",
+   "duration": "—",
+   "background": "D*DD 或以上",
+   "language": "雅思 6.5（寫作、口語 6.0）",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "港大國際學歷要求頁列明：BTEC National Diploma (ND)／BTEC Level 3 Extended Diploma 整體 D*DD 或以上；雅思學術類 6.5。"
+    ],
+    [
+     "注意",
+     "達到最低要求不等於錄取，熱門學系要求更高；英語要求按該校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大：BTEC ND／L3 Extended Diploma",
+     "https://admissions.hku.hk/node/2219"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "cuhk-l3",
+   "subject": "l3",
+   "region": "中大",
+   "code": "中大三級",
+   "title": "BTEC Level 3",
+   "badge": "點名接受",
+   "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+   "internal": "",
+   "intro": "中大非本地生（國際）入學一般要求英國一欄：BTEC Level 3 National Extended Diploma，整體成績須達 MMM。屬一年級入學資格。",
+   "duration": "—",
+   "background": "整體 MMM",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "中大非本地生（國際）入學一般要求英國一欄：BTEC Level 3 National Extended Diploma，整體成績須達 MMM。屬一年級入學資格。"
+    ],
+    [
+     "注意",
+     "達到最低要求不等於錄取，熱門學系要求更高；英語要求按該校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "中大：海外及其他學歷要求",
+     "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "hkust-l3",
+   "subject": "l3",
+   "region": "科大",
+   "code": "科大三級",
+   "title": "BTEC Level 3",
+   "badge": "點名接受",
+   "url": "https://seng.hkust.edu.hk/node/9939",
+   "internal": "",
+   "intro": "科大國際學歷一般入學要求列明：GCE A-Level 三科，或 Cambridge Pre-U Diploma，或 BTEC National Level 3 Extended Diploma。",
+   "duration": "—",
+   "background": "點名接受",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "科大國際學歷一般入學要求列明：GCE A-Level 三科，或 Cambridge Pre-U Diploma，或 BTEC National Level 3 Extended Diploma。"
+    ],
+    [
+     "注意",
+     "達到最低要求不等於錄取，熱門學系要求更高；英語要求按該校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "科大工學院：International Qualifications",
+     "https://seng.hkust.edu.hk/node/9939"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "polyu-l3",
+   "subject": "l3",
+   "region": "理大",
+   "code": "理大三級",
+   "title": "BTEC Level 3",
+   "badge": "點名接受",
+   "url": "https://polyu.edu.hk/study/ug/admissions/international/general-entrance-requirements",
+   "internal": "",
+   "intro": "理大非本地學歷一般入學要求英國一欄：BTEC National Diploma (ND)／BTEC Level 3 Extended Diploma 成績 DDD 或以上。",
+   "duration": "—",
+   "background": "DDD 或以上",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "理大非本地學歷一般入學要求英國一欄：BTEC National Diploma (ND)／BTEC Level 3 Extended Diploma 成績 DDD 或以上。"
+    ],
+    [
+     "注意",
+     "達到最低要求不等於錄取，熱門學系要求更高；英語要求按該校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "理大：General Entrance Requirements",
+     "https://polyu.edu.hk/study/ug/admissions/international/general-entrance-requirements"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "cityu-l3",
+   "subject": "l3",
+   "region": "城大",
+   "code": "城大三級",
+   "title": "BTEC Level 3",
+   "badge": "點名接受",
+   "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+   "internal": "",
+   "intro": "城大非本地生（國際）入學要求英國一欄列明：Business and Technology Education Council (BTEC) Level 3 National Diploma／Extended Diploma，可申一年級。",
+   "duration": "—",
+   "background": "點名接受",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "城大非本地生（國際）入學要求英國一欄列明：Business and Technology Education Council (BTEC) Level 3 National Diploma／Extended Diploma，可申一年級。"
+    ],
+    [
+     "注意",
+     "達到最低要求不等於錄取，熱門學系要求更高；英語要求按該校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "城大：International Admission",
+     "https://www.cityu.edu.hk/admo/admissions/international-admissions"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "hkbu-l3",
+   "subject": "l3",
+   "region": "浸大",
+   "code": "浸大三級",
+   "title": "BTEC Level 3",
+   "badge": "點名接受",
+   "url": "https://admissions.hkbu.edu.hk/ug/lang_req",
+   "internal": "",
+   "intro": "浸大入學要求英國一欄列有 BTEC Level 3 Extended Diploma；英國其他基礎、文憑及證書課程按個別情況考慮，不獲高年級入學。",
+   "duration": "—",
+   "background": "點名接受",
+   "language": "相當 DSE 英文第 3 級",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "浸大入學要求英國一欄列有 BTEC Level 3 Extended Diploma；英國其他基礎、文憑及證書課程按個別情況考慮，不獲高年級入學。"
+    ],
+    [
+     "注意",
+     "達到最低要求不等於錄取，熱門學系要求更高；英語要求按該校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "浸大：入學要求",
+     "https://admissions.hkbu.edu.hk/ug/lang_req"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "ln-l3",
+   "subject": "l3",
+   "region": "嶺南",
+   "code": "嶺南三級",
+   "title": "BTEC Level 3",
+   "badge": "點名接受",
+   "url": "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php",
+   "internal": "",
+   "intro": "嶺南《可接受非本地學歷》列有 BTEC Level 3 Extended Diploma（嶺南 2023-12-06 版文件），未列出的學歷逐份考慮。",
+   "duration": "—",
+   "background": "點名接受",
+   "language": "雅思 6.0",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "嶺南《可接受非本地學歷》列有 BTEC Level 3 Extended Diploma（嶺南 2023-12-06 版文件），未列出的學歷逐份考慮。"
+    ],
+    [
+     "注意",
+     "達到最低要求不等於錄取，熱門學系要求更高；英語要求按該校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "嶺南：Non-JUPAS 入學要求",
+     "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "vtc-l3",
+   "subject": "l3",
+   "region": "職訓局",
+   "code": "職訓局",
+   "title": "高級文憑",
+   "badge": "本地生",
+   "url": "https://www.vtc.edu.hk/vb/graduate-destinations/further-studies-higher-diploma/",
+   "internal": "",
+   "intro": "職訓局列出以 BTEC 三級文憑報讀其高級文憑的最低要求：BTEC Level 3 Extended Diploma 整體 Pass, Pass, Pass。",
+   "duration": "—",
+   "background": "PPP",
+   "language": "—",
+   "deadline": "高級文憑一年級（本地生）",
+   "details": [
+    [
+     "原文要點",
+     "職訓局高級文憑課程對持 BTEC 及 IGCSE 學歷申請人的最低要求：BTEC Level 3 Extended Diploma 整體 Pass, Pass, Pass（有特定要求的課程除外）。"
+    ],
+    [
+     "適用",
+     "職訓局全日制課程報名只開放給本地申請人。"
+    ]
+   ],
+   "sources": [
+    [
+     "職訓局：Further Studies (Higher Diploma)",
+     "https://www.vtc.edu.hk/vb/graduate-destinations/further-studies-higher-diploma/"
+    ],
+    [
+     "職訓局：報名程序",
+     "https://www.vtc.edu.hk/admission/en/procedure/s6/admission-procedure/"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "hku-hnd",
+   "subject": "hnd",
+   "region": "港大",
+   "code": "港大 HND",
+   "title": "點名接受",
+   "badge": "點名接受",
+   "url": "https://admissions.hku.hk/node/2218",
+   "internal": "",
+   "intro": "港大國際學歷要求頁列明 BTEC Higher National Diploma (HND)：整體 D*DD 或以上；雅思 6.5，寫作、口語不低於 6.0，同一次考試。頁面沒寫明入讀年級。",
+   "duration": "—",
+   "background": "D*DD 或以上",
+   "language": "雅思 6.5（寫作、口語 6.0）",
+   "deadline": "頁面未寫明",
+   "details": [
+    [
+     "原文要點",
+     "BTEC Higher National Diploma (HND) with an overall grade of D*DD or better；雅思學術類總分 6.5 或以上，寫作及口語不低於 6.0，須同一次考試，開課前兩年內考取。"
+    ],
+    [
+     "入讀年級",
+     "頁面放在國際學歷（International Qualifications）之下，沒有寫明以 HND 入讀第幾年。港大高年級名額只供香港社區學院副學士／高級文憑學生。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大：BTEC HND",
+     "https://admissions.hku.hk/node/2218"
+    ],
+    [
+     "港大：香港副學位",
+     "https://www.admissions.hku.hk/apply/hong-kong-sub-degrees"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "cuhk-hnd",
+   "subject": "hnd",
+   "region": "中大",
+   "code": "中大 HND",
+   "title": "點名接受",
+   "badge": "點名接受",
+   "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
+   "internal": "",
+   "intro": "中大非本地生（國際）一般入學要求英國一欄列有 BTEC Higher National Certificate (HNC) 或 HND，屬一年級入學資格。",
+   "duration": "—",
+   "background": "頁面未列等級",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "「1. General Requirements」英國一欄：BTEC HNC；或 BTEC HND；或 BTEC Level 3 National Extended Diploma（整體 MMM）。"
+    ],
+    [
+     "入讀年級",
+     "這一節是一年級入學資格；「Admission with Advanced Standing」一節沒有提到 BTEC。"
+    ]
+   ],
+   "sources": [
+    [
+     "中大：海外及其他學歷要求",
+     "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "hkbu-hnd",
+   "subject": "hnd",
+   "region": "浸大",
+   "code": "浸大 HND",
+   "title": "點名接受",
+   "badge": "點名接受",
+   "url": "https://ar.hkbu.edu.hk/upload/as/uni_admission/uk.htm",
+   "internal": "",
+   "intro": "浸大教務處英國學歷頁列有 BTEC HNC、HND、Level 3 ND／Extended Diploma；英國其他基礎、文憑及證書課程個別考慮，不獲高年級入學。",
+   "duration": "—",
+   "background": "頁面未列等級",
+   "language": "相當 DSE 英文第 3 級",
+   "deadline": "一年級為主",
+   "details": [
+    [
+     "原文要點",
+     "BTEC Higher National Certificate (HNC)；或 BTEC Higher National Diploma (HND)；或 BTEC Level 3 ND／Extended Diploma。"
+    ],
+    [
+     "注意",
+     "此頁屬浸大教務處舊式頁面，申請年度要求以浸大招生處最新頁面為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "浸大：UK 學歷",
+     "https://ar.hkbu.edu.hk/upload/as/uni_admission/uk.htm"
+    ],
+    [
+     "浸大：國際學歷",
+     "https://admissions.hkbu.edu.hk/ug/international"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "ln-hnd",
+   "subject": "hnd",
+   "region": "嶺南",
+   "code": "嶺南 HND",
+   "title": "點名接受",
+   "badge": "點名接受",
+   "url": "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php",
+   "internal": "",
+   "intro": "嶺南《可接受非本地學歷》列有 BTEC HNC、HND；認可的兩年制全日制副學士／高級文憑畢業可考慮二、三年級，其他學歷考慮一年級。",
+   "duration": "—",
+   "background": "頁面未列等級",
+   "language": "雅思 6.0",
+   "deadline": "一年級；認可 AD／HD 可二、三年級",
+   "details": [
+    [
+     "原文要點",
+     "可接受非本地學歷列有 BTEC HNC、HND 及 BTEC Level 3 Extended Diploma（2023-12-06 版文件）；未列出的學歷逐份考慮。"
+    ],
+    [
+     "入讀年級",
+     "認可的兩年制全日制副學士或高級文憑畢業生可考慮二年級或三年級；持其他學歷者考慮一年級。"
+    ]
+   ],
+   "sources": [
+    [
+     "嶺南：Non-JUPAS 入學要求",
+     "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "cityu-hnd",
+   "subject": "hnd",
+   "region": "城大",
+   "code": "城大 HND",
+   "title": "未點名",
+   "badge": "未點名",
+   "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+   "internal": "",
+   "intro": "城大非本地生頁：持副學士、高級文憑或同等學歷可申一年級或一年級帶學分轉移（Advanced Standing I）；英國一欄只點名 BTEC 三級文憑，沒有點名 HND。",
+   "duration": "—",
+   "background": "未列等級",
+   "language": "按大學英語要求",
+   "deadline": "一年級／Advanced Standing I",
+   "details": [
+    [
+     "原文要點",
+     "Applicants holding a 13-year school-leaving qualification, IB Diploma, GCEAL/IAL, Associate Degree, Higher Diploma, Bachelor's degree study or equivalent qualifications：Admission to first-year studies OR Admission with Advanced Standing I。"
+    ],
+    [
+     "HND",
+     "整頁沒有出現「Higher National」；HND 是否算「Higher Diploma 或同等學歷」，由城大審核。"
+    ],
+    [
+     "本地生",
+     "本地生非聯招一年級接受香港或海外認可副學士、高級文憑在讀生或畢業生。"
+    ]
+   ],
+   "sources": [
+    [
+     "城大：International Admission",
+     "https://www.cityu.edu.hk/admo/admissions/international-admissions"
+    ],
+    [
+     "城大：Non-JUPAS Year 1",
+     "https://www.cityu.edu.hk/admo/admissions/non-jupas-year-1-admission"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "polyu-hnd",
+   "subject": "hnd",
+   "region": "理大",
+   "code": "理大 HND",
+   "title": "未點名",
+   "badge": "未點名",
+   "url": "https://polyu.edu.hk/study/international-other-qualifications-general-entrance-requirements",
+   "internal": "",
+   "intro": "理大非本地學歷清單沒有點名 HND；清單上沒有的學歷按個別情況考慮。本地生持認可副學士／高級文憑申一年級最多轉 25% 學分。",
+   "duration": "—",
+   "background": "未列",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "非本地學歷指引：清單上找不到的學歷按個別情況考慮（Qualifications that cannot be found below will be considered on a case-by-case basis）。"
+    ],
+    [
+     "本地生",
+     "本地非聯招一年級：持認可院校副學士／高級文憑申請一年級，最多可轉學士課程 25% 學分。"
+    ]
+   ],
+   "sources": [
+    [
+     "理大：非本地學歷要求",
+     "https://polyu.edu.hk/study/international-other-qualifications-general-entrance-requirements"
+    ],
+    [
+     "理大：Non-JUPAS Year 1",
+     "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-year-1/non-jupas-year-1-general-entrance-requirements"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hkust-hnd",
+   "subject": "hnd",
+   "region": "科大",
+   "code": "科大 HND",
+   "title": "未點名",
+   "badge": "未點名",
+   "url": "https://join.hkust.edu.hk/node/6",
+   "internal": "",
+   "intro": "科大國際學歷申請人要高中畢業並符合一般入學要求；英國學歷點名的是 A-Level、Pre-U 和 BTEC 三級，沒有點名 HND。",
+   "duration": "—",
+   "background": "未列",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "所有國際學歷申請人須高中畢業，並符合一般入學要求、學院／課程要求及英語要求。"
+    ],
+    [
+     "學分轉移",
+     "持某些學歷或修過進階課程的學生，入學時或可申請學分轉移。"
+    ]
+   ],
+   "sources": [
+    [
+     "科大：International Qualifications",
+     "https://join.hkust.edu.hk/node/6"
+    ],
+    [
+     "科大：國際學歷申請人",
+     "https://join.hkust.edu.hk/node/7"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "eduhk-hnd",
+   "subject": "hnd",
+   "region": "教大",
+   "code": "教大 HND",
+   "title": "個別考慮",
+   "badge": "個別考慮",
+   "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+   "internal": "",
+   "intro": "教大非本地生常見問題：海外院校頒發的學歷按個別情況考慮；非本地生一般只考慮入讀全日制學士一年級。",
+   "duration": "—",
+   "background": "未列",
+   "language": "按大學英語要求",
+   "deadline": "一年級",
+   "details": [
+    [
+     "原文要點",
+     "Consideration of qualifications awarded by overseas institutes will be made on an individual basis. Non-local applicants will normally be considered for admission to Year 1."
+    ]
+   ],
+   "sources": [
+    [
+     "教大：非本地生常見問題",
+     "https://www.apply.eduhk.hk/ug/faq_nonlocal"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "cityu-sy",
+   "subject": "senior",
+   "region": "城大",
+   "code": "城大插班",
+   "title": "Advanced Standing II",
+   "badge": "只限本地生",
+   "url": "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission",
+   "internal": "",
+   "intro": "城大高年級入學（Advanced Standing II）只開放給本地生；未獲高年級學位的副學士／高級文憑畢業生可考慮 Advanced Standing I。",
+   "duration": "—",
+   "background": "認可副學士／高級文憑",
+   "language": "按學系",
+   "deadline": "高年級",
+   "details": [
+    [
+     "原文要點",
+     "城大高年級入學（Advanced Standing II）只開放給本地生；未獲高年級學位的副學士／高級文憑畢業生可考慮 Advanced Standing I。"
+    ],
+    [
+     "對 HND",
+     "在香港以外讀的 HND 不屬香港社區學院副學位；能否當作同等學歷由各校審核。"
+    ]
+   ],
+   "sources": [
+    [
+     "城大：Senior Year",
+     "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "polyu-sy",
+   "subject": "senior",
+   "region": "理大",
+   "code": "理大插班",
+   "title": "高年級／Top-up",
+   "badge": "非本地不可",
+   "url": "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-frequently-asked-questions",
+   "internal": "",
+   "intro": "理大常見問題：持副學士／高級文憑的非本地申請人不能申請高年級或 top-up，應以非本地生身份申請學士課程。",
+   "duration": "—",
+   "background": "認可副學士／高級文憑",
+   "language": "按學系",
+   "deadline": "高年級",
+   "details": [
+    [
+     "原文要點",
+     "理大常見問題：持副學士／高級文憑的非本地申請人不能申請高年級或 top-up，應以非本地生身份申請學士課程。"
+    ],
+    [
+     "對 HND",
+     "在香港以外讀的 HND 不屬香港社區學院副學位；能否當作同等學歷由各校審核。"
+    ]
+   ],
+   "sources": [
+    [
+     "理大：Senior Year FAQ",
+     "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-frequently-asked-questions"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hku-sy",
+   "subject": "senior",
+   "region": "港大",
+   "code": "港大插班",
+   "title": "Senior Year",
+   "badge": "香港社區學院",
+   "url": "https://www.admissions.hku.hk/apply/hong-kong-sub-degrees",
+   "internal": "",
+   "intro": "港大每年為香港社區學院全日制副學士或兩年制高級文憑學生預留高年級名額；其他學歷申請一年級。",
+   "duration": "—",
+   "background": "認可副學士／高級文憑",
+   "language": "按學系",
+   "deadline": "高年級",
+   "details": [
+    [
+     "原文要點",
+     "港大每年為香港社區學院全日制副學士或兩年制高級文憑學生預留高年級名額；其他學歷申請一年級。"
+    ],
+    [
+     "對 HND",
+     "在香港以外讀的 HND 不屬香港社區學院副學位；能否當作同等學歷由各校審核。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大：香港副學位",
+     "https://www.admissions.hku.hk/apply/hong-kong-sub-degrees"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hkbu-sy",
+   "subject": "senior",
+   "region": "浸大",
+   "code": "浸大插班",
+   "title": "高年級名額",
+   "badge": "本地 AD／HD",
+   "url": "https://admissions.hkbu.edu.hk/en/degree-diploma.html",
+   "internal": "",
+   "intro": "浸大接受認可院校副學士或高級文憑學生直接報名；政府資助高年級名額供本地副學士／高級文憑學生銜接。",
+   "duration": "—",
+   "background": "認可副學士／高級文憑",
+   "language": "按學系",
+   "deadline": "高年級",
+   "details": [
+    [
+     "原文要點",
+     "浸大接受認可院校副學士或高級文憑學生直接報名；政府資助高年級名額供本地副學士／高級文憑學生銜接。"
+    ],
+    [
+     "對 HND",
+     "在香港以外讀的 HND 不屬香港社區學院副學位；能否當作同等學歷由各校審核。"
+    ]
+   ],
+   "sources": [
+    [
+     "浸大：Direct Admissions",
+     "https://admissions.hkbu.edu.hk/en/degree-diploma.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "ln-sy",
+   "subject": "senior",
+   "region": "嶺南",
+   "code": "嶺南插班",
+   "title": "二、三年級",
+   "badge": "認可 AD／HD",
+   "url": "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php",
+   "internal": "",
+   "intro": "嶺南：認可的兩年制全日制副學士或高級文憑畢業生可考慮二年級或三年級入學。",
+   "duration": "—",
+   "background": "認可副學士／高級文憑",
+   "language": "按學系",
+   "deadline": "高年級",
+   "details": [
+    [
+     "原文要點",
+     "嶺南：認可的兩年制全日制副學士或高級文憑畢業生可考慮二年級或三年級入學。"
+    ],
+    [
+     "對 HND",
+     "在香港以外讀的 HND 不屬香港社區學院副學位；能否當作同等學歷由各校審核。"
+    ]
+   ],
+   "sources": [
+    [
+     "嶺南：Non-JUPAS 入學要求",
+     "https://www.ln.edu.hk/admissions/ug/nonjupas/requirements.php"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "otc-hk",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "港校遞交",
+   "title": "HK$2,800",
+   "badge": "OTC 服務",
+   "url": "",
+   "internal": "/zh/services/btec-hnd-progression/",
+   "intro": "按你的身份、HND 或三級文憑成績，列 8–10 所可申港校和課程，代填表格、寫個人陳述、遞交及跟進。HK$1,400 先付，收到錄取再付餘下 HK$1,400。",
+   "duration": "—",
+   "background": "先看成績單",
+   "language": "雅思按各校",
+   "deadline": "按當年非聯招",
+   "details": [
+    [
+     "收費",
+     "香港院校遞交服務 HK$2,800：HK$1,400 先付，取得錄取後付餘下 HK$1,400。"
+    ],
+    [
+     "不包",
+     "申請費、學費、簽證費由申請人直接繳付。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "open"
+  }
+ ],
+ "guide": [
+  {
+   "id": "g-check",
+   "tab": "check",
+   "title": "先問三件事",
+   "desc": "<p><b>身份：</b>有沒有香港身份證？要不要學生簽證？這決定走本地生還是非本地生路線。</p><p><b>在哪裡讀：</b>BTEC／HND 在香港、英國還是內地合作辦學讀？香港社區學院的副學位才有資格爭高年級資助名額。</p><p><b>讀完沒有：</b>成績單上的整體等級（如 D*DD、MMM）決定能申哪幾間。</p>"
+  },
+  {
+   "id": "g-apply",
+   "tab": "apply",
+   "title": "申請步驟",
+   "desc": "<ol><li>先確認身份及就讀地點。</li><li>按本頁逐校看是否點名接受、要求等級。</li><li>未點名的學校，附成績單電郵招生處查詢後再遞交。</li><li>非聯招一般 9 月至翌年 1 月接受申請，分早輪、主輪。</li></ol>"
+  },
+  {
+   "id": "g-fee",
+   "tab": "fee",
+   "title": "費用服務",
+   "desc": "<p>香港院校遞交服務 HK$2,800：HK$1,400 先付，取得錄取後付餘下 HK$1,400；一般建議遞 8–10 所。申請費、學費、簽證費另付。</p>"
+  }
+ ]
+}

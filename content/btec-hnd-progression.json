@@ -10,7 +10,7 @@
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "BTEC HND 銜接",
- "checked": "2026-12-04",
+ "checked": "2026-12-08",
  "programmes": [
   {
    "id": "hnd-level",
@@ -487,6 +487,30 @@
    "status": "check"
   },
   {
+   "id": "btec-hk",
+   "subject": "hk",
+   "region": "香港 · OTC 專頁",
+   "code": "BTEC升港",
+   "title": "逐校接受度",
+   "badge": "專頁",
+   "url": "",
+   "internal": "/zh/services/btec-hong-kong-universities/",
+   "intro": "BTEC 三級文憑和 HND 在港大、中大、科大、理大、城大、浸大、嶺南、教大的接受度，分本地生與非本地生，附官方原文。",
+   "duration": "—",
+   "background": "BTEC 三級／HND",
+   "language": "按各校",
+   "deadline": "按當年非聯招",
+   "details": [
+    [
+     "內容",
+     "逐校列出是否點名接受、成績要求、入讀年級，以及插班名額是否只限本地生。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
    "id": "hku-senior",
    "subject": "hk",
    "region": "香港 · 港大",
@@ -560,9 +584,9 @@
    "region": "香港 · 城大",
    "code": "城大插班",
    "title": "Advanced Standing II",
-   "badge": "認可院校",
+   "badge": "只限本地",
    "url": "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission",
-   "intro": "收認可院校副學士／高級文憑應屆生或畢業生；本地與海外 AD／HD 亦可申請一年級。",
+   "intro": "高年級入學（Advanced Standing II）只開放給本地生；非本地生持副學士、高級文憑或同等學歷可申一年級或 Advanced Standing I，HND 未被點名。",
    "duration": "2 年",
    "background": "認可 AD／HD",
    "language": "按學系",
@@ -570,11 +594,11 @@
    "details": [
     [
      "高年級入學",
-     "城大歡迎大學認可的副學士或高級文憑應屆生或畢業生申請高年級入學（Advanced Standing II）。"
+     "城大高年級入學只開放給本地生，收大學認可的副學士或高級文憑應屆生或畢業生。"
     ],
     [
-     "一年級入學",
-     "非聯招一年級亦接受香港或海外認可副學士／高級文憑學生。"
+     "非本地生",
+     "非本地生頁：持副學士、高級文憑或同等學歷可申一年級或一年級帶學分轉移；英國一欄只點名 BTEC 三級文憑，沒有點名 HND。"
     ]
    ],
    "sources": [
@@ -585,6 +609,10 @@
     [
      "城大：Year 1",
      "https://cityu.edu.hk/admo/admissions/non-jupas-year-1-admission"
+    ],
+    [
+     "城大：International Admission",
+     "https://www.cityu.edu.hk/admo/admissions/international-admissions"
     ]
    ],
    "fund": "na",
@@ -682,7 +710,7 @@
     ],
     [
      "對 HND",
-     "中大沒有公佈 BTEC HND 的等級要求，申請前可電郵招生處附成績單查詢。"
+     "中大非本地生（國際）一般入學要求英國一欄列有 BTEC HNC 或 HND，屬一年級入學資格；未公佈 HND 等級要求。"
     ]
    ],
    "sources": [
@@ -693,6 +721,10 @@
     [
      "中大理學院：Non-JUPAS",
      "https://www.sci.cuhk.edu.hk/en-gb/prospective-students/ug/adm/non-jupas"
+    ],
+    [
+     "中大：海外及其他學歷要求",
+     "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/"
     ]
    ],
    "fund": "na",
