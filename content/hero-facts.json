@@ -4297,6 +4297,50 @@
    "note": "選科、年齡、續簽"
   }
  ],
+ "/zh/services/korea-exchange-support": [
+  {
+   "tab": "routes",
+   "value": "交換途徑",
+   "count": "3 項",
+   "note": "交換、自費訪問、遊學"
+  },
+  {
+   "tab": "select",
+   "value": "交換選校",
+   "count": "11 項",
+   "note": "商科・傳媒・理工 11 校卡"
+  },
+  {
+   "tab": "apply",
+   "value": "申請準備",
+   "count": "3 項",
+   "note": "資格、提名、文件"
+  },
+  {
+   "tab": "courses",
+   "value": "選課學分",
+   "count": "3 項",
+   "note": "英文課、限制、學分"
+  },
+  {
+   "tab": "cost",
+   "value": "費用行前",
+   "count": "4 項",
+   "note": "學費、生活、住宿簽證"
+  },
+  {
+   "tab": "return",
+   "value": "在韓返校",
+   "count": "3 項",
+   "note": "在韓變更、返校文件"
+  },
+  {
+   "tab": "service",
+   "value": "申請服務",
+   "count": "5 項",
+   "note": "服務內容與費用"
+  }
+ ],
  "/zh/services/canada-carpenter": [
   {
    "tab": "路線總覽",

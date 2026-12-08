@@ -1,13 +1,13 @@
 {
   "slug": "korea-exchange-support",
   "path": "/zh/services/korea-exchange-support/",
-  "titleZh": "韓國交換申請｜校際交換、自費訪問、選課學分與行前準備｜海外督導 OTC",
-  "summaryZh": "分清韓國校際交換、自費訪問生與語言遊學，核對母校提名、課程語言、學分認可、學費、住宿保險及 D-2 簽證，了解 OTC 初步評估與持續支援範圍。",
+  "titleZh": "韓國交換申請｜高麗、延世、漢陽、西江、中央交換選校，選課學分與行前準備｜海外督導 OTC",
+  "summaryZh": "按商科、傳媒旅遊、理工比較首爾交換院校（高麗、延世、成均館、漢陽、西江、中央、慶熙）；分清韓國校際交換、自費訪問生與語言遊學，核對母校提名、課程語言、學分認可、學費、住宿保險及 D-2 簽證，了解 OTC 初步評估與持續支援範圍。",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialTitleZh": "韓國交換",
-  "shareImageZh": "/assets/social/korea-exchange-support-share-20261126.png",
-  "socialImageVersion": "v=20261126-1",
+  "shareImageZh": "/assets/social/korea-exchange-support-share-20261208.png",
+  "socialImageVersion": "v=20261208-us-style",
   "socialImageSource": "share-only",
   "bodyFormat": "card-directory",
   "name": "韓國交換",
@@ -18,6 +18,10 @@
       {
         "id": "routes",
         "label": "交換途徑"
+      },
+      {
+        "id": "select",
+        "label": "交換選校"
       },
       {
         "id": "apply",
@@ -40,9 +44,9 @@
         "label": "申請服務"
       }
     ],
-    "searchPlaceholder": "搜尋提名、訪問生、學分",
+    "searchPlaceholder": "搜尋學校、商科、英文課",
     "tipLabel": "申請途徑",
-    "tip": "先確認母校協議與在學資格；交換提名、自費訪問及學分認可是不同程序。",
+    "tip": "先確認母校協議與在學資格，再按科別選校；交換提名、自費訪問及學分認可是不同程序。",
     "groupTitle": "全部要點",
     "cards": [
       {
@@ -54,7 +58,8 @@
         "primary": {
           "label": "申請範例 →",
           "href": "https://gsc.korea.ac.kr/gsc/ExchangeVisitingProgram/Application/Application.do"
-        }
+        },
+        "group": "routes"
       },
       {
         "id": "exchange-2",
@@ -65,7 +70,8 @@
         "primary": {
           "label": "訪問申請 →",
           "href": "https://gsc.korea.ac.kr/gsc/ExchangeVisitingProgram/Application/Application.do"
-        }
+        },
+        "group": "routes"
       },
       {
         "id": "exchange-3",
@@ -76,14 +82,16 @@
         "primary": {
           "label": "韓國留學 →",
           "href": "/zh/countries/south-korea/"
-        }
+        },
+        "group": "routes"
       },
       {
         "id": "exchange-4",
         "tab": "apply",
         "region": "申請準備",
         "title": "申請資格",
-        "desc": "<p>按母校及接收校兩份規定核對在學資格、已修學期、成績、年級與語言能力。交換未必需要 TOPIK，但實際韓語或英語程度仍須足以完成所選課程；研究生與本科生、藝術及專業課程可能有不同准入限制。</p>"
+        "desc": "<p>按母校及接收校兩份規定核對在學資格、已修學期、成績、年級與語言能力。交換未必需要 TOPIK，但實際韓語或英語程度仍須足以完成所選課程；研究生與本科生、藝術及專業課程可能有不同准入限制。</p>",
+        "group": "apply"
       },
       {
         "id": "section-2",
@@ -94,14 +102,16 @@
         "primary": {
           "label": "校方流程 →",
           "href": "https://gsc.korea.ac.kr/gsc/ExchangeVisitingProgram/Application/Application.do"
-        }
+        },
+        "group": "apply"
       },
       {
         "id": "exchange-6",
         "tab": "apply",
         "region": "申請準備",
         "title": "申請文件",
-        "desc": "<p>常見為在學與成績證明、學習計畫、護照及適用的語言、財力、保險資料；交換另需提名或協議資料。翻譯、文件格式、正本寄送與有效期依校方確認，初次諮詢只需基本背景，毋須先傳護照或銀行文件。</p>"
+        "desc": "<p>常見為在學與成績證明、學習計畫、護照及適用的語言、財力、保險資料；交換另需提名或協議資料。翻譯、文件格式、正本寄送與有效期依校方確認，初次諮詢只需基本背景，毋須先傳護照或銀行文件。</p>",
+        "group": "apply"
       },
       {
         "id": "exchange-7",
@@ -112,7 +122,8 @@
         "primary": {
           "label": "課程來源 →",
           "href": "https://www.inu.ac.kr/global/12376/subview.do"
-        }
+        },
+        "group": "courses"
       },
       {
         "id": "exchange-8",
@@ -123,14 +134,16 @@
         "primary": {
           "label": "選課資料 →",
           "href": "https://www.inu.ac.kr/global/12376/subview.do"
-        }
+        },
+        "group": "courses"
       },
       {
         "id": "exchange-9",
         "tab": "courses",
         "region": "選課學分",
         "title": "學分認可",
-        "desc": "<p>出發前向母校申請預先審批，保存課程大綱、學時、評量、學分及最低成績要求。韓國學分與母校學分不一定一對一換算；必修、選修、成績轉換及最低修課量均由母校決定，交換或訪問生身分本身不保證抵免。</p>"
+        "desc": "<p>出發前向母校申請預先審批，保存課程大綱、學時、評量、學分及最低成績要求。韓國學分與母校學分不一定一對一換算；必修、選修、成績轉換及最低修課量均由母校決定，交換或訪問生身分本身不保證抵免。</p>",
+        "group": "courses"
       },
       {
         "id": "exchange-10",
@@ -142,7 +155,8 @@
           "label": "費用範例 →",
           "href": "https://gsc.korea.ac.kr/gsc/ExchangeVisitingProgram/Application/Application.do"
         },
-        "wide": true
+        "wide": true,
+        "group": "cost"
       },
       {
         "id": "exchange-11",
@@ -153,14 +167,16 @@
         "primary": {
           "label": "生活開支 →",
           "href": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
-        }
+        },
+        "group": "cost"
       },
       {
         "id": "exchange-12",
         "tab": "cost",
         "region": "費用行前",
         "title": "住宿保險",
-        "desc": "<p>宿舍通常須另外申請，確認名額、入住期間、餐費、寢具、押金及取消規則；校外住宿另核對租約與通勤。保險須查校方指定保障、海外保單是否獲接納，以及適用的韓國健保安排，不假設任何一張保單已涵蓋全部要求。</p>"
+        "desc": "<p>宿舍通常須另外申請，確認名額、入住期間、餐費、寢具、押金及取消規則；校外住宿另核對租約與通勤。保險須查校方指定保障、海外保單是否獲接納，以及適用的韓國健保安排，不假設任何一張保單已涵蓋全部要求。</p>",
+        "group": "cost"
       },
       {
         "id": "exchange-13",
@@ -171,21 +187,24 @@
         "primary": {
           "label": "簽證範例 →",
           "href": "https://irt.seoultech.ac.kr/inbound/exchange_tab/exchange_visa"
-        }
+        },
+        "group": "cost"
       },
       {
         "id": "section-3",
         "tab": "return",
         "region": "在韓返校",
         "title": "在韓變更",
-        "desc": "<p>選課結果、校區或時程有變時，先依接收校加退選規則處理，再向母校確認替代課認可，保存批准及溝通紀錄。OTC 按委託範圍協助整理問題與校方回覆，學業決定仍由學生與兩校完成。</p>"
+        "desc": "<p>選課結果、校區或時程有變時，先依接收校加退選規則處理，再向母校確認替代課認可，保存批准及溝通紀錄。OTC 按委託範圍協助整理問題與校方回覆，學業決定仍由學生與兩校完成。</p>",
+        "group": "return"
       },
       {
         "id": "section-4",
         "tab": "return",
         "region": "在韓返校",
         "title": "返校文件",
-        "desc": "<p>整理正式成績單、課程大綱、原批准及變更紀錄，按母校期限辦學分認可。另確認宿舍退房、費用結算及在韓手續；如需延長交換或留韓，必須先取得適用批准，不能只延後機票。</p>"
+        "desc": "<p>整理正式成績單、課程大綱、原批准及變更紀錄，按母校期限辦學分認可。另確認宿舍退房、費用結算及在韓手續；如需延長交換或留韓，必須先取得適用批准，不能只延後機票。</p>",
+        "group": "return"
       },
       {
         "id": "exchange-16",
@@ -196,21 +215,24 @@
         "primary": {
           "label": "三校指南 →",
           "href": "/zh/insights/korea-exchange-kookmin-incheon-chungnam-guide/"
-        }
+        },
+        "group": "return"
       },
       {
         "id": "exchange-17",
         "tab": "service",
         "region": "申請服務",
         "title": "服務內容",
-        "desc": "<p>提供院校與課程比較、提名及申請時程整理、選課與認可清單、預算表，以及約定範圍內的文件與變更跟進。交換、自費訪問與語學課先分清再承接；不代做作業、考試或保證名額、宿舍與學分。</p>"
+        "desc": "<p>提供院校與課程比較、提名及申請時程整理、選課與認可清單、預算表，以及約定範圍內的文件與變更跟進。交換、自費訪問與語學課先分清再承接；不代做作業、考試或保證名額、宿舍與學分。</p>",
+        "group": "service"
       },
       {
         "id": "section-5",
         "tab": "service",
         "region": "申請服務",
         "title": "服務費用",
-        "desc": "<span id=\"scope\"></span><p>初步評估免費：了解在學背景、目標學期與最急事項。持續支援開始前，書面確認期間、院校範圍、文件、跟進頻率、費用及取消規則；院校、考試、翻譯認證、住宿、交通、保險與入境手續等第三方支出另付。</p>"
+        "desc": "<span id=\"scope\"></span><p>初步評估免費：了解在學背景、目標學期與最急事項。持續支援開始前，書面確認期間、院校範圍、文件、跟進頻率、費用及取消規則；院校、考試、翻譯認證、住宿、交通、保險與入境手續等第三方支出另付。</p>",
+        "group": "service"
       },
       {
         "id": "section-6",
@@ -245,23 +267,230 @@
             "key": "返校<em>成績認可</em>",
             "text": "按委託跟進在韓變更，返校整理成績與認可文件。"
           }
-        ]
+        ],
+        "group": "service"
       },
       {
         "id": "section-7",
         "tab": "service",
         "region": "申請服務",
         "title": "開始諮詢",
-        "desc": "<span id=\"start\"></span><p>先提供母校與專業、年級、院校及交換學期、韓語／英語程度，以及最重視的條件與截止日。未確定可留空；已在諮詢中的學生可在原有對話補充。完整文件於確認適用清單後再準備。</p>"
+        "desc": "<span id=\"start\"></span><p>先提供母校與專業、年級、院校及交換學期、韓語／英語程度，以及最重視的條件與截止日。未確定可留空；已在諮詢中的學生可在原有對話補充。完整文件於確認適用清單後再準備。</p>",
+        "group": "service"
       },
       {
         "id": "exchange-21",
         "tab": "service",
         "region": "申請服務",
         "title": "相關服務",
-        "desc": "<p><a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/services/korea-masters-application/\">韓國碩士</a> · <a href=\"/zh/services/europe-exchange-support/\">歐洲交換</a></p>"
+        "desc": "<p><a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/services/korea-masters-application/\">韓國碩士</a> · <a href=\"/zh/services/europe-exchange-support/\">歐洲交換</a></p>",
+        "group": "service"
+      },
+      {
+        "id": "ex-korea-biz",
+        "tab": "select",
+        "group": "biz",
+        "region": "交換選校",
+        "title": "高麗商學",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">高麗大學 <i>Korea University</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">KUBS · Business School</p><div class=\"ap-tags\"><span>安岩洞</span><span>BBA 英文課多</span><span>名額搶手</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾城北區安岩洞</dd><dt>英文課</dt><dd class=\"ap-yes\">商學院本科約六成以英文授課</dd><dt>限制</dt><dd class=\"ap-no\">本科商科課需求極高，不保證選到；最後一年不收</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>商科英文課最齊，但選課要搶，母校規定必修的課別指望在這修。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://biz.korea.ac.kr/eng/undergraduate/inbound.html"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · KUBS Incoming Exchange</p><p>高麗大學商學院（KUBS）本科課程約 63% 以英文授課，標明「(English)」的課才可報讀，誤選韓語課會被取消。本科商科課需求極高，學院表明無法保證選課，最後一年或需在交換期修畢業必修的學生不建議參加。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://biz.korea.ac.kr/eng/undergraduate/inbound.html\" target=\"_blank\" rel=\"noopener\">KUBS Incoming Exchange</a></li></ul>"
+      },
+      {
+        "id": "ex-yonsei-biz",
+        "tab": "select",
+        "group": "biz",
+        "region": "交換選校",
+        "title": "延世商學",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">延世大學 <i>Yonsei University</i></span><span class=\"ap-qs\">QS 2027 第 42</span></p><p class=\"ap-en\">School of Business · Sinchon</p><div class=\"ap-tags\"><span>新村</span><span>英文課逾千</span><span>商科限 4 門</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾西大門區新村</dd><dt>英文課</dt><dd class=\"ap-yes\">全校逾 1,200 門英文授課</dd><dt>語言</dt><dd class=\"ap-score\">英文授課需托福 79／雅思 6.5（英語授課學位可免）</dd><dt>限制</dt><dd class=\"ap-tbd\">商學院課只開給商科主修生，最多 4 門</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>名氣最大的一間，商科生可修 4 門商學院課，其餘配經濟、通識和韓語。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://oia.yonsei.ac.kr/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Yonsei OIA Exchange Student Program</p><p>延世大學交換生計劃開放文科、商經等學院；商學院課程只限母校主修商科的學生，最多修 4 門。英文授課課程要求托福 iBT 79 或雅思 6.5，母語或英語授課學位學生可免。醫、牙、護、藥、音樂、MBA、法律及松島國際校區課程不開放。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://oia.yonsei.ac.kr/\" target=\"_blank\" rel=\"noopener\">Yonsei OIA Exchange Student Program</a></li></ul>"
+      },
+      {
+        "id": "ex-skku-biz",
+        "tab": "select",
+        "group": "biz",
+        "region": "交換選校",
+        "title": "成均商學",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">成均館大學 <i>Sungkyunkwan University</i></span><span class=\"ap-qs\">QS 2027 第 108</span></p><p class=\"ap-en\">SKK Business School · Seoul</p><div class=\"ap-tags\"><span>惠化・明倫洞</span><span>英文課三成</span><span>校區分兩地</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>商科在首爾人文社科校區（鍾路區）</dd><dt>英文課</dt><dd class=\"ap-score\">每學期約三成課程英文授課（2017 資料）</dd><dt>注意</dt><dd class=\"ap-tbd\">理工在水原校區，選課前看清校區</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想要首爾老城區生活又要商科英文課，成均館是穩當選擇。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.skku.edu/eng/International/StudySKKU/Introduction.do"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · SKKU Inbound Program</p><p>成均館大學設首爾人文社會科學校區（工商管理、經濟、媒體傳播等）及水原自然科學校區（理工）。2017 年資料表顯示每學期約 30–35%、約 1,800 個課程以英文授課。兩校區均有宿舍。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://www.skku.edu/eng/International/StudySKKU/Introduction.do\" target=\"_blank\" rel=\"noopener\">SKKU Inbound Program</a></li></ul>"
+      },
+      {
+        "id": "ex-hanyang-biz",
+        "tab": "select",
+        "group": "biz",
+        "region": "交換選校",
+        "title": "漢陽商學",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">漢陽大學 <i>Hanyang University</i></span><span class=\"ap-qs\">QS 2027 第 155</span></p><p class=\"ap-en\">School of Business · Seoul</p><div class=\"ap-tags\"><span>往十里</span><span>英文課逾千</span><span>只收本科</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾城東區往十里</dd><dt>英文課</dt><dd class=\"ap-yes\">每年逾 1,000 門英文授課，含商學院、經濟金融</dd><dt>限制</dt><dd class=\"ap-tbd\">交換只收本科；熱門課不保證選到</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>英文課量大，想多選幾門商科課的首選之一。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://exchangein.hanyang.ac.kr"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Hanyang Exchange (Inbound)</p><p>漢陽大學每年開設逾 1,000 門英文授課課程，涵蓋工學院、商學院、經濟金融學院等 15 個學院。首爾校區交換只接受本科（研究生可修本科課）。部分熱門領域課程需求高，不保證選到首選課程。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://exchangein.hanyang.ac.kr\" target=\"_blank\" rel=\"noopener\">Hanyang Exchange (Inbound)</a></li></ul>"
+      },
+      {
+        "id": "ex-sogang-biz",
+        "tab": "select",
+        "group": "biz",
+        "region": "交換選校",
+        "title": "西江商學",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">西江大學 <i>Sogang University</i></span><span class=\"ap-qs\">QS 2027 第 494</span></p><p class=\"ap-en\">Sogang Business School</p><div class=\"ap-tags\"><span>新村・麻浦</span><span>英文課約兩成</span><span>學校小而精</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾麻浦區（新村一帶）</dd><dt>英文課</dt><dd class=\"ap-score\">全校約 15–30% 課程英文授課，各學院都有</dd><dt>語言</dt><dd class=\"ap-score\">建議托福 79／雅思 6.5（不強制交成績）</dd><dt>注意</dt><dd class=\"ap-tbd\">商學院英文課量各方資料說法不一，報名前逐學期查課表</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>校園小、生活方便，商經口碑好；但商科英文課要先查清楚再填。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://oia.sogang.ac.kr"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Sogang OIA</p><p>西江大學由耶穌會於 1960 年創辦，各主修均有英文課，全校約 15–30% 課程以英文授課；並非所有英文課都開放交換生，選課時須勾選「Courses for Exchange Students」。不強制提交英語成績，但建議托福 iBT 79 或雅思 6.5。QS 2027 排名取自第三方整理。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://oia.sogang.ac.kr\" target=\"_blank\" rel=\"noopener\">Sogang OIA</a></li></ul>"
+      },
+      {
+        "id": "ex-cau-biz",
+        "tab": "select",
+        "group": "biz",
+        "region": "交換選校",
+        "title": "中央商學",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中央大學 <i>Chung-Ang University</i></span><span class=\"ap-qs\">QS 2027 第 432</span></p><p class=\"ap-en\">Business & Economics · Seoul</p><div class=\"ap-tags\"><span>黑石洞</span><span>英文課逾 900</span><span>商科有名額</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾銅雀區黑石洞</dd><dt>英文課</dt><dd class=\"ap-yes\">每學年逾 900 門英文授課</dd><dt>限制</dt><dd class=\"ap-tbd\">商科課曾限每班 7 名交換生、先到先得（2017 資料）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>英文課量不少，商科課要早點搶；整體性價比高。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://oia.cau.ac.kr/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · CAU OIA</p><p>中央大學首爾校區（黑石洞）開放人文、社科、理工、商經等學院予交換生，每學年逾 900 門英文授課課程。2017 年資料表顯示，商科課因需求大，每門限 7 名交換生、先到先得。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://oia.cau.ac.kr/\" target=\"_blank\" rel=\"noopener\">CAU OIA</a></li></ul>"
+      },
+      {
+        "id": "ex-khu-hotel",
+        "tab": "select",
+        "group": "media",
+        "region": "交換選校",
+        "title": "慶熙酒旅",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">慶熙大學 <i>Kyung Hee University</i></span><span class=\"ap-qs\">QS 2027 第 309</span></p><p class=\"ap-en\">Hotel & Tourism Management</p><div class=\"ap-tags\"><span>回基・東大門</span><span>酒店旅遊</span><span>中英雙語課</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾東大門區（首爾校區）</dd><dt>學院</dt><dd class=\"ap-yes\">酒店旅遊學院、經營學院開放交換生</dd><dt>語言</dt><dd class=\"ap-score\">英文組建議托福 82／雅思 6.5</dd><dt>注意</dt><dd class=\"ap-tbd\">「雙語」課主要用韓語講、英文教材</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>唸酒店、觀光、會展的，慶熙最對口。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.khu.ac.kr/eng/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Kyung Hee University</p><p>慶熙大學首爾校區開放人文、政經、經營、酒店旅遊、理學、生活科學等學院予交換生；國際校區（龍仁）開放工學、軟件、電子信息等。英文組建議托福 iBT 82／雅思 6.5。標示「Bilingual」的課程主要以韓語授課、配英文教材。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://www.khu.ac.kr/eng/\" target=\"_blank\" rel=\"noopener\">Kyung Hee University</a></li></ul>"
+      },
+      {
+        "id": "ex-skku-media",
+        "tab": "select",
+        "group": "media",
+        "region": "交換選校",
+        "title": "成均傳媒",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">成均館大學 <i>Sungkyunkwan University</i></span><span class=\"ap-qs\">QS 2027 第 108</span></p><p class=\"ap-en\">Media & Communication · Seoul</p><div class=\"ap-tags\"><span>鍾路區</span><span>媒體傳播</span><span>藝術課少</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾人文社科校區</dd><dt>開放</dt><dd class=\"ap-yes\">媒體傳播、政治外交等有英文課</dd><dt>限制</dt><dd class=\"ap-no\">藝術學院英文課很少，戲劇不開放交換</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>唸傳播新聞的可以看成均館；唸表演藝術的就不適合。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.skku.edu/eng/International/StudySKKU/Introduction.do"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · SKKU Inbound Program</p><p>成均館大學人文社會科學校區列出工商管理、經濟、媒體傳播、政治外交等英文課程較多的主修；藝術學院開放但英文課很少，戲劇科目不開放交換生。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://www.skku.edu/eng/International/StudySKKU/Introduction.do\" target=\"_blank\" rel=\"noopener\">SKKU Inbound Program</a></li></ul>"
+      },
+      {
+        "id": "ex-hanyang-eng",
+        "tab": "select",
+        "group": "stem",
+        "region": "交換選校",
+        "title": "漢陽工科",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">漢陽大學 <i>Hanyang University</i></span><span class=\"ap-qs\">QS 2027 第 155</span></p><p class=\"ap-en\">College of Engineering · Seoul</p><div class=\"ap-tags\"><span>往十里</span><span>工學院</span><span>英文課多</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>首爾城東區往十里</dd><dt>開放</dt><dd class=\"ap-yes\">工學院英文課包含在全年逾千門之內</dd><dt>限制</dt><dd class=\"ap-tbd\">熱門領域選課競爭大</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>韓國工科老牌，工科生交換最常選。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://exchangein.hanyang.ac.kr"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Hanyang Exchange (Inbound)</p><p>漢陽大學每年逾 1,000 門英文課程涵蓋工學院等 15 個學院、62 個學系；交換只收本科。部分熱門領域需求高，學校提醒首選課程不保證。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://exchangein.hanyang.ac.kr\" target=\"_blank\" rel=\"noopener\">Hanyang Exchange (Inbound)</a></li></ul>"
+      },
+      {
+        "id": "ex-skku-eng",
+        "tab": "select",
+        "group": "stem",
+        "region": "交換選校",
+        "title": "成均理工",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">成均館大學 <i>Sungkyunkwan University</i></span><span class=\"ap-qs\">QS 2027 第 108</span></p><p class=\"ap-en\">Natural Sciences Campus · Suwon</p><div class=\"ap-tags\"><span>水原校區</span><span>理工科</span><span>有宿舍</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>京畿道水原自然科學校區</dd><dt>開放</dt><dd class=\"ap-yes\">理工科開放交換生，校區設宿舍</dd><dt>注意</dt><dd class=\"ap-tbd\">不在首爾市區，生活圈和首爾校區不同</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工設施新，但要接受住在水原、進首爾要搭車。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.skku.edu/eng/International/StudySKKU/Introduction.do"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · SKKU Inbound Program</p><p>成均館大學理工類學系在水原自然科學校區，首爾、水原兩校區均有宿舍。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://www.skku.edu/eng/International/StudySKKU/Introduction.do\" target=\"_blank\" rel=\"noopener\">SKKU Inbound Program</a></li></ul>"
+      },
+      {
+        "id": "ex-khu-eng",
+        "tab": "select",
+        "group": "stem",
+        "region": "交換選校",
+        "title": "慶熙工科",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">慶熙大學 <i>Kyung Hee University</i></span><span class=\"ap-qs\">QS 2027 第 309</span></p><p class=\"ap-en\">Global Campus · Yongin</p><div class=\"ap-tags\"><span>龍仁校區</span><span>工學・軟件</span><span>英文組</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>校區</dt><dd>京畿道龍仁國際校區</dd><dt>開放</dt><dd class=\"ap-yes\">工學、軟件、電子信息學院開放交換生</dd><dt>注意</dt><dd class=\"ap-tbd\">部分工科學系只用韓語授課，先查課表</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工科可以考慮，但要住龍仁，英文課不一定夠排滿。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.khu.ac.kr/eng/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Kyung Hee University</p><p>慶熙大學國際校區（龍仁）開放工學、軟件、電子信息等學院予交換生；2026–27 資料顯示部分學系（如電子工程、半導體工程）只以韓語授課。</p><p class=\"cd-source\">核對：2026-12-08。據學校交換生資料表（fact sheet）整理的中文摘要，非官方譯文；當期開課、名額與限制以學校最新公告及母校協議為準。</p><ul><li><a href=\"https://www.khu.ac.kr/eng/\" target=\"_blank\" rel=\"noopener\">Kyung Hee University</a></li></ul>"
       }
     ],
-    "footer": "資料核對：2026 年 11 月 26 日。當期院校與簽證規則以官方公告及兩校書面回覆為準；名額、選課、住宿與學分結果由相關機構決定。"
+    "footer": "資料核對：2026 年 11 月 26 日；交換選校 2026 年 12 月 8 日（QS 2027 世界大學綜合排名）。當期院校、英文課與名額以官方公告及母校協議為準；名額、選課、住宿與學分結果由相關機構決定。",
+    "groups": [
+      {
+        "id": "routes",
+        "label": "交換途徑",
+        "anchor": "sec-ex-routes"
+      },
+      {
+        "id": "biz",
+        "label": "商科管理",
+        "desc": "高麗、延世、成均館、漢陽、西江、中央",
+        "anchor": "sec-ex-biz"
+      },
+      {
+        "id": "media",
+        "label": "傳媒旅遊",
+        "desc": "慶熙酒店旅遊、成均館媒體傳播",
+        "anchor": "sec-ex-media"
+      },
+      {
+        "id": "stem",
+        "label": "理工科技",
+        "desc": "漢陽、成均館水原、慶熙龍仁",
+        "anchor": "sec-ex-stem"
+      },
+      {
+        "id": "apply",
+        "label": "申請準備",
+        "anchor": "sec-ex-apply"
+      },
+      {
+        "id": "courses",
+        "label": "選課學分",
+        "anchor": "sec-ex-courses"
+      },
+      {
+        "id": "cost",
+        "label": "費用行前",
+        "anchor": "sec-ex-cost"
+      },
+      {
+        "id": "return",
+        "label": "在韓返校",
+        "anchor": "sec-ex-return"
+      },
+      {
+        "id": "service",
+        "label": "申請服務",
+        "anchor": "sec-ex-service"
+      }
+    ]
   }
 }
