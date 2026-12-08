@@ -31,7 +31,7 @@ Live synthetic English/Cantonese tests showed that the model sometimes assigned 
 ## Five-step review pilot (2026-12-08)
 
 1. Optional explicit recording consent enables mixed student/examiner MediaRecorder audio and automated student transcription (`gpt-transcribe`). No retroactive recording. Media and text are private to the authenticated owner.
-2. `/api/interview-review` stores bounded audio chunks and timestamped turns in the isolated Neon branch. Playback fetches authenticated chunks and assembles a browser Blob, never a public media URL. Timestamps approximate event arrival, not precise alignment.
+2. `/api/interview-coach/?review=1` stores bounded audio chunks and timestamped turns in the isolated Neon branch. Playback fetches authenticated chunks and assembles a browser Blob, never a public media URL. Timestamps approximate event arrival, not precise alignment.
 3. Explicit one-time AI review uses Responses (`gpt-4.1-mini`, `store:false`), schema-constrained qualitative guidance and verified verbatim evidence. Transcripts are untrusted and may contain recognition errors. No pronunciation/fluency/numerical/admissions assessment. Provider errors or uncertain calls are not automatically retried.
 4. A chosen question starts a new credited Realtime interview linked to the original owner record. The student can view both rounds; AI summary compares saved text if the original still exists. No guarantees of improvement.
 5. An isolated `otc_interview_teachers` allowlist grants review access only to verified email identities and only after a student submits that session. It grants no portal administrator permissions. Withdrawal removes future teacher access. Teacher opinions require real authenticated teacher input.
@@ -48,3 +48,5 @@ Live synthetic English/Cantonese tests showed that the model sometimes assigned 
 - Local PostgreSQL (PGlite) integration checks actual DDL/bytea SQL, idempotence, retry links, teacher submission/withdrawal, expiry and cascading deletion.
 - Browser test with synthetic oscillator audio verifies MediaRecorder capture, saved replay, transcript display, structured-review UI and teacher note persistence. This is a synthetic development test, not proof of real OpenAI transcription or advice quality.
 - Live OpenAI review and new transcription configuration require deployment verification. Real microphone mixed-track recording, Safari/iOS and long/background recordings still need human checks. Existing hard server-side voice cutoff/accounting and validated scoring remain release blockers.
+
+- Review dispatch reuses the existing interview Function to stay within the current 12-Function Hobby limit. No plan upgrade or extra endpoint deployment is needed.

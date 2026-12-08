@@ -1,8 +1,8 @@
 const $=id=>document.getElementById(id);
-const endpoint='/api/interview-review';
+const endpoint='/api/interview-coach/?review=1';
 let selected, retry, backupUrls=[], objectUrls=[], recording, viewVersion=0;
 async function api(body,query=''){
- const r=await fetch(endpoint+query,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'});
+ const r=await fetch(endpoint+(query?'&'+query.slice(1):''),body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'});
  const data=await r.json();if(!r.ok)throw Error(data.error||'復盤服務暫時未能完成。');return data;
 }
 function node(tag,text,parent){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;parent?.append(el);return el;}
@@ -64,7 +64,7 @@ async function open(id){
  else node('p',s.review_requested?'已提交覆核，等待老師處理。老師意見由真人填寫，系統不會自動假設已覆核。':'提交後，獲授權的 OTC 老師可查看本輪錄音、字幕和 AI 建議。覆核時間請與 OTC 約定。',pane);
  if(data.owner&&s.ended)button(s.review_requested?'撤回老師存取':'同意並提交老師',pane,async()=>{await api({id,action:s.review_requested?'withdraw':'request-teacher'});await open(id);await list()});
  if(data.admin&&s.review_requested){const label=node('label','老師意見',pane),input=node('textarea',undefined,label);input.rows=7;input.maxLength=10000;input.value=s.teacher_note;button('保存老師意見',pane,async()=>{await api({id,action:'teacher',note:input.value});await open(id);notice('老師意見已保存。')});}
- if(data.owner){button('刪除此輪錄音與復盤',pane,async()=>{if(!confirm('刪除本輪錄音、字幕、AI 建議和老師意見？此操作無法復原。'))return;const r=await fetch(endpoint+'?id='+id,{method:'DELETE'});if(!r.ok)throw Error('刪除未完成。');clearUrls();pane.replaceChildren();await list();notice('已刪除本輪紀錄。')});}
+ if(data.owner){button('刪除此輪錄音與復盤',pane,async()=>{if(!confirm('刪除本輪錄音、字幕、AI 建議和老師意見？此操作無法復原。'))return;const r=await fetch(endpoint+'&id='+id,{method:'DELETE'});if(!r.ok)throw Error('刪除未完成。');clearUrls();pane.replaceChildren();await list();notice('已刪除本輪紀錄。')});}
 }
 function chooseRetry(s,question){retry={parentId:s.id,focus:question};$('retry-focus').textContent='下一輪重答：'+question;$('save-review').checked=true;$('start').scrollIntoView({behavior:'smooth',block:'center'});notice('已選好重答題目。請回到上方開始新一輪，將使用一個面試次數。');}
 function encoded(blob){return new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=()=>reject(Error('未能讀取錄音。'));reader.onload=()=>resolve(String(reader.result).split(',')[1]);reader.readAsDataURL(blob)});}
