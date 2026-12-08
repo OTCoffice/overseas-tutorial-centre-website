@@ -4,7 +4,7 @@ const W = '/zh/services/masters-country-planning/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['國別比較', '均分選校', '費用預算', '認證考公', '認證就業', '申請時程', '服務項目', '委託費用', '常見問題'].map(t => ({ id: t, label: t }));
+  const tabs = ['國別比較', '均分選校', '費用預算', '認證考公', '認證就業', '申請時程', '交換實習', '服務項目', '委託費用', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
