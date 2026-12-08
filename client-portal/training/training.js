@@ -32,6 +32,7 @@ function stopVoice(message = '通話已結束。') {
 }
 async function startVoice(mode) {
   if (voice) return;
+  if (recording) { status.textContent = '請先停止錄音。'; return; }
   if (!navigator.mediaDevices?.getUserMedia || !window.RTCPeerConnection) {
     status.textContent = '瀏覽器未提供麥克風或即時通話功能。';
     return;
@@ -82,6 +83,67 @@ get('start-interview').onclick = () => startVoice(get('interview-mode').value);
 get('end-voice').onclick = () => stopVoice();
 get('interview-mode').onchange = () => { get('language-field').hidden = get('interview-mode').value === 'scholarship'; };
 window.addEventListener('pagehide', () => { stopVoice(); window.speechSynthesis?.cancel(); });
+
+let recording;
+let recordingUrl;
+const recordButton = get('record-answer');
+const recordingStatus = get('record-status');
+const answerPlayback = get('answer-playback');
+function closeRecording(discard = false) {
+  const current = recording;
+  if (!current) return;
+  current.discard = discard;
+  if (current.recorder?.state === 'recording') current.recorder.stop();
+  current.stream?.getTracks().forEach(track => track.stop());
+  clearTimeout(current.timer);
+  recording = null;
+  recordButton.textContent = '錄音自評';
+}
+recordButton.onclick = async () => {
+  if (recording) {
+    closeRecording();
+    return;
+  }
+  if (voice || !navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
+    recordingStatus.textContent = voice ? '請先結束即時通話。' : '此瀏覽器不支援錄音。';
+    return;
+  }
+  const current = {};
+  recording = current;
+  recordButton.textContent = '取消錄音';
+  try {
+    current.stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    if (recording !== current) {
+      current.stream.getTracks().forEach(track => track.stop());
+      return;
+    }
+    const parts = [];
+    const recorder = new MediaRecorder(current.stream);
+    current.recorder = recorder;
+    recorder.ondataavailable = event => { if (event.data.size) parts.push(event.data); };
+    recorder.onstop = () => {
+      if (current.discard || !parts.length) return;
+      if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+      recordingUrl = URL.createObjectURL(new Blob(parts, {type:recorder.mimeType}));
+      answerPlayback.src = recordingUrl;
+      answerPlayback.hidden = false;
+      recordingStatus.textContent = '可回放自評。錄音只留在目前頁面。';
+    };
+    recorder.start();
+    current.timer = setTimeout(() => { if (recording === current) closeRecording(); }, 120000);
+    recordButton.textContent = '停止錄音';
+    recordingStatus.textContent = '正在錄音，最長兩分鐘。';
+  } catch {
+    if (recording === current) {
+      closeRecording(true);
+      recordingStatus.textContent = '無法使用麥克風，請檢查瀏覽器權限。';
+    }
+  }
+};
+window.addEventListener('pagehide', () => {
+  closeRecording(true);
+  if (recordingUrl) URL.revokeObjectURL(recordingUrl);
+});
 
 const questions = get('questions');
 fillOptions(get('topic'), questionSets.map((set, index) => [index, set.title]));
@@ -246,6 +308,7 @@ get('writing-form').onsubmit = async event => {
 
 for (const tab of tabs) tab.onclick = () => {
   if (voice) stopVoice();
+  if (recording) closeRecording(true);
   if (tab.dataset.panel !== 'listening' && playing) window.speechSynthesis?.cancel();
   for (const option of tabs) {
     const active = option === tab;
