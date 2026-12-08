@@ -24,6 +24,7 @@ const groups=[
       ["公校聯盟","/zh/public-school-alliance/","八國公立教育；國際招生、選科、費用、收費諮詢與申請。"],
       ["平價私校","/zh/services/uk-affordable-private-school/","潤學案例：英國私校怎麼讀最省——避開倫敦、走讀住家或週寄宿、只讀高中兩年、問獎助學金。"],
       ["平價公校","/zh/services/uk-affordable-state-school/","潤學案例：家長拿工作或高潛人才簽證，孩子以受養人身份免學費讀英國公立學校。"],
+      ["美國陪讀","/zh/services/us-k12-accompany/","帶孩子去美國讀中小學：家長讀書或工作、孩子家屬簽讀公校免學費；學生簽只限私校；逾期居留後果；回台銜接。"],
     ]],
     ["university-admissions","本科轉學",[
       ["韓國本科","/zh/services/korea-undergraduate-application/","TOPIK、免語言學部與預錄取，選校與申請材料。"],
