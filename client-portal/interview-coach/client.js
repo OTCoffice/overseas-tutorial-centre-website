@@ -60,7 +60,7 @@ function requestFeedback() {
   status.textContent = 'Requesting final feedback…';
   controls();
   send(session, {type: 'conversation.item.create', item: {type: 'message', role: 'user', content: [
-    {type: 'input_text', text: 'End the mock interview now and give the final assessment and improvement advice.'}
+    {type: 'input_text', text: 'End the mock interview now. Give qualitative feedback only, with one observed strength and two preparation priorities. Do not give any scores or assess unanswered follow-ups.'}
   ]}});
   send(session, {type: 'response.create'});
   session.feedbackTimeout = setTimeout(() => cleanup(session, 'Feedback time complete. Session disconnected.'), 120000);

@@ -24,3 +24,6 @@ Reference: https://developers.openai.com/api/docs/guides/voice-webrtc?voice-api=
 - `DATABASE_URL`, `NEON_AUTH_BASE_URL` and interview configuration are scoped to `feature/interview-coach-pilot`. Database host pinning fails closed if an integration overwrites the branch connection.
 - UI cancellation stops late microphone streams, aborts pending SDP requests and prevents a second start while cancellation settles. Access refresh no longer overwrites connection errors. Interviewer captions remain only in page memory.
 - Run `node --test tests/interview-coach.test.mjs tests/client-portal.test.mjs tests/client-invoices.test.mjs`.
+
+## Scoring gate
+Live synthetic English/Cantonese tests showed that the model sometimes assigned follow-up scores even when the candidate had requested ending instead of answering. The pilot therefore requests qualitative feedback only (one observed strength and two preparation priorities); numerical assessment is deferred until a validated rubric and teacher review are in place. Do not treat this pilot as a validated admissions, language or clinical assessment.
