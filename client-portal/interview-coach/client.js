@@ -1,0 +1,156 @@
+const $ = id => document.getElementById(id);
+const start = $('start'), finish = $('finish'), stop = $('stop');
+const status = $('status'), consent = $('consent'), audio = $('audio');
+const endpoint = '/api/interview-coach';
+let attempt, pending = false, eligible = false, accessRequest = 0;
+
+function controls() {
+  start.disabled = !eligible || pending || !!attempt || !consent.checked;
+  finish.disabled = !attempt?.started || attempt.feedbackRequested || attempt.responding;
+  stop.disabled = !attempt;
+  consent.disabled = pending || !!attempt;
+  $('language').disabled = pending || !!attempt;
+}
+
+async function refresh(preserveStatus = false) {
+  const request = ++accessRequest;
+  try {
+    const response = await fetch(endpoint, {cache: 'no-store'});
+    const data = await response.json();
+    if (request !== accessRequest) return;
+    if (!response.ok) throw Error(data.error || 'Access unavailable.');
+    eligible = data.remaining > 0 && data.voiceConfigured;
+    $('credits').textContent = data.remaining + ' practice credit(s) available';
+    if (!preserveStatus && !attempt) status.textContent = data.voiceConfigured
+      ? (data.remaining ? 'Ready to practise.' : 'No practice credits remain.') : 'Voice is not configured.';
+  } catch (error) {
+    if (request !== accessRequest) return;
+    eligible = false;
+    if (!preserveStatus && !attempt) status.textContent = error.message;
+  }
+  controls();
+}
+
+function send(session, event) {
+  if (attempt === session && session.dc?.readyState === 'open') session.dc.send(JSON.stringify(event));
+}
+
+function cleanup(session, message, refreshAccess = true) {
+  const active = attempt === session;
+  if (active) attempt = undefined;
+  session.cancelled = true;
+  session.abort.abort();
+  clearInterval(session.timer);
+  clearTimeout(session.feedbackTimeout);
+  session.stream?.getTracks().forEach(track => track.stop());
+  session.dc?.close();
+  session.pc?.close();
+  if (!active) return;
+  audio.srcObject = null;
+  status.textContent = message;
+  controls();
+  if (refreshAccess) refresh(true);
+}
+
+function requestFeedback() {
+  const session = attempt;
+  if (!session?.started || session.feedbackRequested || session.responding) return;
+  session.feedbackRequested = true;
+  session.stream.getAudioTracks().forEach(track => { track.enabled = false; });
+  status.textContent = 'Requesting final feedback…';
+  controls();
+  send(session, {type: 'conversation.item.create', item: {type: 'message', role: 'user', content: [
+    {type: 'input_text', text: 'End the mock interview now and give the final assessment and improvement advice.'}
+  ]}});
+  send(session, {type: 'response.create'});
+  session.feedbackTimeout = setTimeout(() => cleanup(session, 'Feedback time complete. Session disconnected.'), 120000);
+}
+
+function tick(session) {
+  const seconds = Math.max(0, Math.ceil((session.deadline - Date.now()) / 1000));
+  $('clock').textContent = String(Math.floor(seconds / 60)).padStart(2, '0') + ':' + String(seconds % 60).padStart(2, '0');
+  if (!seconds) {
+    session.timeComplete = true;
+    clearInterval(session.timer);
+    requestFeedback();
+  }
+}
+
+async function connect() {
+  if (!eligible || pending || attempt || !consent.checked) return;
+  const session = {abort: new AbortController(), cancelled: false, started: false, responding: false, feedbackRequested: false};
+  attempt = session;
+  pending = true;
+  ++accessRequest;
+  controls();
+  $('feedback').textContent = $('captions').textContent = '';
+  status.textContent = 'Requesting microphone…';
+  try {
+    if (!navigator.mediaDevices?.getUserMedia) throw Error('A secure browser with microphone access is required.');
+    session.stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}});
+    if (session.cancelled) { session.stream.getTracks().forEach(track => track.stop()); return; }
+    const pc = session.pc = new RTCPeerConnection();
+    for (const track of session.stream.getAudioTracks()) pc.addTrack(track, session.stream);
+    pc.ontrack = event => {
+      if (attempt !== session) return;
+      audio.srcObject = event.streams[0] || new MediaStream([event.track]);
+      audio.play().catch(() => { status.textContent = 'Press play on the audio control to hear the interviewer.'; });
+    };
+    pc.onconnectionstatechange = () => {
+      if (attempt === session && ['failed', 'closed'].includes(pc.connectionState)) cleanup(session, 'Voice connection ended.');
+    };
+    const dc = session.dc = pc.createDataChannel('oai-events');
+    dc.onopen = () => {
+      if (attempt !== session || session.cancelled) return;
+      session.started = true;
+      session.responding = true;
+      session.deadline = Date.now() + 30 * 60000;
+      session.timer = setInterval(() => tick(session), 1000);
+      tick(session);
+      status.textContent = 'Interview connected. Speak when the examiner asks a question.';
+      controls();
+      send(session, {type: 'response.create'});
+    };
+    dc.onclose = () => { if (attempt === session) cleanup(session, 'Voice connection ended.'); };
+    dc.onmessage = event => {
+      if (attempt !== session) return;
+      try {
+        const message = JSON.parse(event.data);
+        if (message.type === 'response.created') session.responding = true;
+        if (message.type === 'response.done') {
+          session.responding = false;
+          if (session.timeComplete && !session.feedbackRequested) requestFeedback();
+        }
+        if (message.type === 'response.output_audio_transcript.done' && message.transcript) {
+          $('captions').textContent += message.transcript + '\n';
+          if (session.feedbackRequested) $('feedback').textContent += message.transcript + '\n';
+        }
+        if (message.type === 'error') status.textContent = 'Voice service reported an error. You can disconnect.';
+        controls();
+      } catch { /* Ignore malformed service events without interrupting cleanup. */ }
+    };
+    const offer = await pc.createOffer();
+    if (session.cancelled) return;
+    await pc.setLocalDescription(offer);
+    if (session.cancelled) return;
+    const response = await fetch(endpoint, {method: 'POST', headers: {'Content-Type': 'application/json'}, signal: session.abort.signal,
+      body: JSON.stringify({sdp: offer.sdp, mode: $('language').value, consent: true})});
+    const data = await response.json();
+    if (session.cancelled) return;
+    if (!response.ok) throw Error(data.error || 'Connection failed.');
+    await pc.setRemoteDescription({type: 'answer', sdp: data.sdp});
+    if (!session.cancelled) $('credits').textContent = data.remaining + ' practice credit(s) remaining';
+  } catch (error) {
+    if (!session.cancelled) cleanup(session, error.message || 'Unable to connect.');
+  } finally {
+    pending = false;
+    controls();
+  }
+}
+
+consent.onchange = controls;
+start.onclick = connect;
+finish.onclick = requestFeedback;
+stop.onclick = () => { if (attempt) cleanup(attempt, 'Session ended.'); };
+window.addEventListener('pagehide', () => { if (attempt) cleanup(attempt, 'Session ended.', false); });
+refresh();
