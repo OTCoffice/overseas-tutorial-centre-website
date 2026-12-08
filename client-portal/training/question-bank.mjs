@@ -1,6 +1,7 @@
 export const speakingModes = {
   ielts: 'Conduct IELTS Speaking practice in natural English. Ask exactly the supplied questions in sequence, one at a time. For Part 2, let the student prepare silently and speak uninterrupted until they say they have finished. For Part 3, follow up only if it clarifies the answer. Once finished, give brief Traditional Chinese feedback on fluency and coherence, vocabulary, grammatical range and accuracy, and pronunciation when directly audible. Do not issue an official band score.',
   interview: 'Conduct a university admissions mock interview with emphasis on speech-language pathology. Ask one question at a time about motivation, evidence, ethical scenarios and reflection. Follow up on the student’s own examples. Use English, Cantonese or a mix as selected. When the student finishes, give short Traditional Chinese feedback on motivation, subject understanding, evidence and reflection, clarity and adaptability.',
+  vet: 'Conduct a UK veterinary school admissions interview practice in English, in the format described below (often Multiple Mini Interview stations). Act as one station interviewer at a time: read the station prompt, let the candidate answer fully, then ask one or two follow-up questions based on what they said. Move to the next station when the candidate finishes or the station time is reached. Prompts are OTC practice questions, not real school questions. When the candidate says they have finished, give brief Traditional Chinese feedback on motivation and insight into the profession, reflection on experience, ethical reasoning and animal welfare, communication and empathy, and structure and clarity, with one concrete improvement per station. Never give medical or treatment advice for real animals.',
   scholarship: 'Conduct a practice interview for a Canadian university scholarship in English. Ask one question at a time on academic interests, contributions and how the award supports their plans. Ask for concrete examples, avoid asking for financial or identity details, and never imply that a specific award is available or guaranteed. Give brief Traditional Chinese feedback at the end.',
 };
 
@@ -414,4 +415,80 @@ export const listeningSets = [
   { title: 'Community photography class', transcript: 'Thanks for calling the Riverside community centre. The evening photography course begins on Tuesday the fourteenth of April. The course meets in Room 6, on the first floor. You should bring a camera if you have one, but please do not buy anything in advance. The fee is forty-eight pounds for six sessions. To reserve a place, bring the completed registration form to reception by Friday.', items: [['Day the course begins', 'Tuesday'], ['Room number', '6'], ['Course fee in pounds', '48'], ['Registration deadline', 'Friday']] },
   { title: 'Campus library orientation', transcript: 'Welcome to Westfield College. The quiet study room is on the second floor. To reserve a group room, use the library website. Book at least two hours before you arrive. You can borrow a laptop from the help desk, but you will need to show your student card. The library closes at eight on weekdays and at five on Saturday.', items: [['Floor for quiet study', 'second'], ['Book a group room via the library …', 'website'], ['Minimum advance booking time in hours', '2'], ['Show a student … to borrow a laptop', 'card']] },
   { title: 'A study on travel habits', transcript: 'Our team surveyed students about their journeys to college. We initially expected travel time to be the main concern, but cost was mentioned most often. Students who cycled wanted covered parking. The survey was conducted in October, before the winter weather began. To improve the study, we plan a second survey in February and will invite staff as well as students to participate.', items: [['Most frequently mentioned concern', 'cost'], ['Cyclists wanted covered …', 'parking'], ['Month of the first survey', 'October'], ['Month of the second survey', 'February']] },
+];
+
+// 英國獸醫學院面試題庫（OTC 原創練習題，非學校實際試題；2026-12-08）
+export const vetSchools = [
+  { id: 'rvc', name: '皇家獸醫學院 RVC', format: 'MMI，多站；同時報多個 RVC 獸醫課程只面試一次', minutes: 7, focus: ['motivation','experience','welfare','team','comms'] },
+  { id: 'cam', name: '劍橋大學', format: '學院面試，通常兩場：適合性及科學推理；先考 ESAT', minutes: 20, focus: ['motivation','science','data','current'] },
+  { id: 'ed', name: '愛丁堡大學', format: 'MMI 七站，每站 10 分鐘，五站有面試官（含工作經驗站）', minutes: 10, focus: ['experience','welfare','comms','team','data'] },
+  { id: 'gla', name: '格拉斯哥大學', format: '國際生網上或香港／新加坡現場；評解難、倫理、課程、工作經驗、時事、團隊', minutes: 8, focus: ['data','welfare','course','experience','current','team'] },
+  { id: 'nott', name: '諾丁漢大學', format: '網上面試加觀察題（看情境後描述與處理）', minutes: 8, focus: ['observe','motivation','experience','welfare'] },
+  { id: 'liv', name: '利物浦大學', format: '面試，側重工作經驗反思、職業認識與溝通', minutes: 8, focus: ['experience','motivation','comms','current'] },
+  { id: 'sur', name: '薩里大學', format: '網上預錄 MMI；不要求獸醫工作經驗', minutes: 3, focus: ['motivation','welfare','team','current'] },
+  { id: 'aber', name: '阿伯里斯特威斯大學（與 RVC 合辦）', format: '現場 MMI；加入農場、生產動物與鄉郊服務題', minutes: 7, focus: ['farm','welfare','experience','comms'] },
+  { id: 'bri', name: '布里斯托大學', format: '一般不面試，以補充評估問卷排序；用經驗反思題練問卷寫作', minutes: 5, focus: ['experience','motivation','welfare'] },
+];
+
+export const vetCategories = [
+  ['motivation','動機職業'],['experience','經驗反思'],['welfare','倫理福利'],['current','時事議題'],
+  ['comms','溝通角色扮演'],['team','團隊任務'],['data','數據解難'],['observe','觀察題'],['science','科學推理'],['farm','農場鄉郊'],['course','課程認識'],
+];
+
+export const vetStations = [
+  // 動機職業
+  { cat:'motivation', q:'Why do you want to be a vet rather than a veterinary nurse or a doctor?', frame:'講一個觸發點→說清獸醫獨有的職責（診斷、手術、對動物和主人雙重責任）→點出你比較過其他職業→收在你準備好的地方。避免「我從小愛動物」作唯一理由。', follow:['What would a veterinary nurse do better than you?','What part of a vet’s job would you find least appealing?'] },
+  { cat:'motivation', q:'What are the biggest challenges facing vets in their working lives?', frame:'工時與值班、客人經濟壓力、道德壓力（安樂死）、心理健康與流失率。每點配一個你親眼見過或讀過的例子，再講你會怎樣應對。', follow:['How would you look after your own wellbeing at university?','Where would you go for support?'] },
+  { cat:'motivation', q:'Where do you see yourself ten years after graduating?', frame:'可以講方向（小動物、農場、馬、研究、公共衛生），但要顯示開放：先打好全科基礎，再看興趣。提到持續進修（CPD）。', follow:['Why that area?','What if that area does not suit you?'] },
+  { cat:'motivation', q:'Veterinary degrees are long and expensive. How have you prepared for that commitment?', frame:'時間、學費、離家、課業量。講你做過的了解（和獸醫生、在讀學生談、讀課程結構），不談家庭收入細節。', follow:['What will you find hardest about living away from home?'] },
+  { cat:'motivation', q:'Tell me about something you have read or watched recently about veterinary science.', frame:'選一篇具體文章或節目→一句話摘要→你學到甚麼→你有甚麼問題或保留。要準備好被追問細節。', follow:['What did you disagree with?','How reliable was the source?'] },
+  // 經驗反思
+  { cat:'experience', q:'Tell me about one moment from your work experience that changed how you see the profession.', frame:'STAR 加反思：情境→你看到甚麼→獸醫怎樣處理→你學到甚麼→如果你是獸醫會怎樣做。重點在最後兩步。', follow:['How did the owner react?','What would you do differently?'] },
+  { cat:'experience', q:'What did you learn from working with animals outside a clinic, such as on a farm or at a stable?', frame:'具體動物和工作（餵飼、清潔、處理）→健康和福利觀察→和臨床工作的連結。', follow:['How did you know an animal was unwell?','What hazards did you notice?'] },
+  { cat:'experience', q:'Describe a time you saw a vet communicate difficult news.', frame:'描述場景（不透露客人身份）→語氣、用詞、停頓→主人反應→你學到的溝通技巧。', follow:['What made it effective or ineffective?'] },
+  { cat:'experience', q:'Your work experience was limited. What did you do to understand the profession anyway?', frame:'坦白限制（地點、疫情、名額）→替代方法：網上課程、講座、與獸醫訪談、義工→你從中得到的具體認識。', follow:['Which source taught you the most?'] },
+  { cat:'experience', q:'What did you notice about how the practice team worked together?', frame:'獸醫、護士、接待、助理各自職責→一次交接或合作例子→團隊對動物福利的影響。', follow:['Who is the most important person in the team?'] },
+  // 倫理福利
+  { cat:'welfare', q:'A client cannot afford the recommended treatment for their dog. What would you do?', frame:'先動物福利→列出選項（分期、較便宜但合理的治療、慈善機構、安樂死作最後選項）→尊重主人決定→誠實溝通→記錄。提到「contextualised care」更佳。', follow:['What if the owner refuses all options?','Should vets offer free treatment?'] },
+  { cat:'welfare', q:'An owner asks you to euthanise a healthy young dog because they are moving abroad. How do you respond?', frame:'持份者：動物、主人、獸醫自身、診所。探索原因→提出替代（轉讓、收容所）→專業判斷與良知→RCVS 指引容許獸醫拒絕但須確保福利。', follow:['Would your answer change for a cat or a horse?'] },
+  { cat:'welfare', q:'Should breeding of flat-faced dogs such as pugs and French bulldogs be restricted?', frame:'BOAS 等健康問題→主人需求和市場→教育、育種標準、法規三條路→你的立場加理由加反方觀點。', follow:['Who should be responsible: breeders, buyers or vets?'] },
+  { cat:'welfare', q:'What are the Five Welfare Needs, and how would you apply them to a rabbit kept alone in a hutch?', frame:'英國 Animal Welfare Act 2006 五需要：環境、飲食、正常行為、同伴／獨處、免於痛苦疾病。逐項評估兔子情況並提出改善。', follow:['How would you raise this with the owner without upsetting them?'] },
+  { cat:'welfare', q:'Is it ethical to use animals in medical research?', frame:'3Rs（Replacement、Reduction、Refinement）→收益與代價→英國法規監管→你的立場。保持平衡，不說絕對。', follow:['Where would you draw the line?'] },
+  { cat:'welfare', q:'You notice a colleague seems to have been drinking before a shift. What would you do?', frame:'病人安全先行→私下直接關心→如不改善上報主管→支援同事（心理健康）。不要直接公開指責。', follow:['What if the colleague is your senior?'] },
+  { cat:'welfare', q:'Should zoos exist?', frame:'保育、教育、研究 vs 圈養福利。舉具體例子（繁殖計劃）→評估條件→立場。', follow:['What role could a vet play in a zoo?'] },
+  // 時事
+  { cat:'current', q:'What is One Health, and why does it matter to vets?', frame:'人、動物、環境健康相連→例子：人畜共通病（禽流感、狂犬病）、抗藥性、食品安全→獸醫在監測和預防的角色。', follow:['Give an example of vets and doctors working together.'] },
+  { cat:'current', q:'How can vets help reduce antimicrobial resistance?', frame:'只在需要時處方、正確劑量和療程、培養及藥敏測試、農場預防（疫苗、衛生）、教育主人。', follow:['Why might a farmer or owner push for antibiotics?'] },
+  { cat:'current', q:'Avian influenza has affected UK poultry and wild birds. What is the vet’s role in an outbreak?', frame:'通報與監測、隔離和撲殺的福利考量、生物安全、與政府（APHA）合作、對人類健康的風險溝通。', follow:['How would you support a farmer whose flock must be culled?'] },
+  { cat:'current', q:'The UK has reported a shortage of vets. What are the causes and possible solutions?', frame:'原因：流失、工時、心理健康、需求上升、海外註冊變化。方案：新增獸醫學院、彈性工時、支援護士擴大職能、留任措施。', follow:['Should veterinary nurses be allowed to do more procedures?'] },
+  { cat:'current', q:'The Competition and Markets Authority has investigated veterinary pricing. What do you think about corporate ownership of practices?', frame:'事實：大型集團擁有大部分診所→好處（資源、培訓）與疑慮（價格、透明度、選擇）→對客人和獸醫的影響。保持平衡。', follow:['How could practices make pricing clearer for clients?'] },
+  { cat:'current', q:'How might climate change affect animal health in the UK?', frame:'病媒疾病（如藍舌病）北移、熱應激、飼料和水供應、野生動物棲地變化→監測與適應。', follow:['What could farm vets do to reduce emissions?'] },
+  // 溝通角色扮演
+  { cat:'comms', q:'Role-play: tell an owner that their elderly cat has advanced kidney disease and treatment options are limited.', frame:'先問主人知道多少→分段給資訊→停頓、留意情緒→提出選項（舒緩、生活質素、安樂死）→不催促決定→約跟進。', follow:['The owner starts crying. What do you do?'] },
+  { cat:'comms', q:'Role-play: an angry client says the practice overcharged them. Calm the situation.', frame:'聆聽不打斷→確認感受→解釋收費項目→提出可做的（覆核、找主管）→不推卸責任。', follow:['The client threatens to post a bad review. Now what?'] },
+  { cat:'comms', q:'Explain to a 10-year-old why their dog needs a vaccination.', frame:'用簡單比喻（身體的保護盾）→回應怕痛的擔心→給孩子一個角色（陪伴、獎勵）。', follow:['How would you explain it differently to a farmer?'] },
+  { cat:'comms', q:'Give clear instructions to someone who must give their dog tablets twice a day for two weeks.', frame:'劑量、時間、與食物、漏服怎樣辦、副作用警號、何時回診。最後請對方複述。', follow:['How would you check they understood?'] },
+  { cat:'comms', q:'A farmer disagrees with your advice to call you earlier when calves are ill. How do you build trust?', frame:'尊重經驗→用數據或例子說明→找共同目標（成本、福利）→小步合作。', follow:['What if the farmer still refuses?'] },
+  // 團隊
+  { cat:'team', q:'Team task: with a partner, plan the order in which to see five emergency cases with limited staff.', frame:'先分診（ABC：氣道、呼吸、循環）→溝通分工→說出理由→接受夥伴意見並調整。評分看合作過程多於答案。', follow:['How did you handle disagreement with your partner?'] },
+  { cat:'team', q:'Tell me about a time you worked in a team that was not working well.', frame:'情境→問題（角色不清、衝突）→你做了甚麼→結果→學到甚麼。', follow:['What was your weakness in that team?'] },
+  { cat:'team', q:'Instruct your partner to draw a diagram you can see but they cannot.', frame:'先講整體形狀和大小→由上至下逐部分→確認對方理解→不怪責對方。這題考清晰表達和耐性。', follow:['What would you change in your instructions?'] },
+  { cat:'team', q:'Who is the leader in a veterinary practice?', frame:'視情況而定：手術時是獸醫，麻醉監測是護士，客人溝通是接待。好的團隊按專長分擔領導。', follow:['When should a student speak up?'] },
+  // 數據
+  { cat:'data', q:'A 24 kg dog needs a drug at 15 mg/kg. Tablets are 100 mg. How many tablets?', frame:'24 × 15 = 360 mg → 3.6 片。要講出不可隨意四捨五入，需和獸醫確認可否分割或改用其他規格。邊算邊講。', follow:['What else would you check before dispensing?'] },
+  { cat:'data', q:'A farm’s calf mortality rose from 4% to 9% in a year. What questions would you ask?', frame:'數字含義（每 100 頭死 9 頭）→時間和年齡分佈→初乳、衛生、疫苗、天氣、管理改變→收集資料再下結論。', follow:['What would you recommend first?'] },
+  { cat:'data', q:'Look at this claim: “Dogs fed brand X live two years longer.” How would you evaluate it?', frame:'樣本、對照、相關不等於因果、誰資助研究、同行評審。', follow:['What study design would answer the question better?'] },
+  { cat:'data', q:'Rank these in order of priority for a practice budget: new X-ray machine, staff wellbeing programme, client website.', frame:'沒有標準答案→講評估準則（病人安全、員工流失成本、收入）→排序→承認取捨。', follow:['Would your order change for a farm practice?'] },
+  // 觀察
+  { cat:'observe', q:'Scenario: in a short clip, a dog walks into a waiting room with its tail low, ears back, lip licking, and the owner pulls the lead tight. Describe what you observe and what you would do.', frame:'先客觀描述（身體語言）→解讀（恐懼、壓力）→行動：給空間、減少刺激、建議主人放鬆牽繩、安排安靜房間→安全先行。', follow:['What could the practice change to reduce stress?'] },
+  { cat:'observe', q:'Scenario: a sheep is lying apart from the flock, not eating, with its head held low. What do you notice and what are your next steps?', frame:'描述→可能原因（跛行、代謝病、寄生蟲）→通知獸醫或農場主→記錄→不自行處理超出能力的事。', follow:['What information would the vet want from you?'] },
+  // 科學推理（劍橋類）
+  { cat:'science', q:'Why might a cow be able to digest grass when a dog cannot?', frame:'反芻動物多室胃、微生物發酵纖維素、反芻→對比狗的消化系統→延伸到飲食管理。', follow:['What happens if a cow is fed too much grain?'] },
+  { cat:'science', q:'How would you design an experiment to test whether a new wormer works in horses?', frame:'對照組、隨機、樣本數、量度（糞便蟲卵計數）、盲法、倫理。', follow:['What would make your results unreliable?'] },
+  // 農場
+  { cat:'farm', q:'What does a farm vet do differently from a small-animal vet?', frame:'群體健康、預防、經濟、食物鏈與公共衛生、長途出診、與農場主長期合作。', follow:['What would you find hardest about farm work?'] },
+  { cat:'farm', q:'How can vets support farmers’ mental health in rural communities?', frame:'認識壓力來源（孤立、經濟、疾病爆發）→傾聽、轉介支援機構→自己也要有支援。', follow:['How would you notice a farmer is struggling?'] },
+  // 課程
+  { cat:'course', q:'Why have you applied to this vet school, and what do you know about its course?', frame:'說出 2–3 個具體點：教學方式（早期臨床接觸、整合式課程）、設施（農場、醫院）、地點與實習。用學校官網內容，不背宣傳語。', follow:['What would you do if you did not get a place this year?'] },
+  { cat:'course', q:'Extra-mural studies (EMS) are part of the course. What do you hope to gain from them?', frame:'EMS 讓學生在診所、農場實習→你想補的經驗→怎樣反思和記錄。', follow:['Which placement would challenge you most?'] },
 ];

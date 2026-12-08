@@ -1,7 +1,7 @@
 module.exports = async function handler(req, res) {
   const { identity, assertSameOrigin, fail } = await import('../lib/client-auth.mjs');
   const { sql } = await import('../lib/client-portal.mjs');
-  const { speakingModes, naturalDelivery, questionSets, writingTasks } = await import('../client-portal/training/question-bank.mjs');
+  const { speakingModes, naturalDelivery, questionSets, writingTasks, vetSchools, vetStations } = await import('../client-portal/training/question-bank.mjs');
   res.setHeader('Cache-Control', 'private, no-store');
   try {
     if (req.method !== 'POST') {
@@ -10,7 +10,7 @@ module.exports = async function handler(req, res) {
     }
     assertSameOrigin(req);
     const user = await identity(req);
-    const { action, mode, language, set, part, sdp, task, answer } = req.body || {};
+    const { action, mode, language, set, part, sdp, task, answer, school, cat } = req.body || {};
     const key = process.env.OTC_TRAINING_OPENAI_KEY || process.env.OPENAI_API_KEY || process.env.OTC_INTERVIEW_OPENAI_KEY;
     const speaking = action === 'voice';
     const writing = writingTasks.find(item => item.id === task);
@@ -34,7 +34,13 @@ module.exports = async function handler(req, res) {
       const selected = (questionSets[Number.isInteger(set) ? set : 0] || questionSets[0]).questions;
       const questions = selected.filter(([stage]) => part === 'all' || stage === part);
       const spokenLanguage = { en: 'English', yue: 'colloquial Hong Kong Cantonese', mixed: 'mostly English with a few natural Cantonese questions' }[language] || 'English';
-      const extra = mode === 'ielts' ? JSON.stringify(questions.length ? questions : selected) : 'Interview language: ' + spokenLanguage;
+      let extra = mode === 'ielts' ? JSON.stringify(questions.length ? questions : selected) : 'Interview language: ' + spokenLanguage;
+      if (mode === 'vet') {
+        const sch = vetSchools.find(item => item.id === school) || vetSchools[0];
+        const pool = vetStations.filter(item => cat && cat !== 'all' ? item.cat === cat : sch.focus.includes(item.cat));
+        const picked = pool.map(value => [Math.random(), value]).sort((a, b) => a[0] - b[0]).slice(0, 5).map(([, item]) => ({ prompt: item.q, followUps: item.follow }));
+        extra = 'School format: ' + sch.format + '. Station time: about ' + sch.minutes + ' minutes each.\nStations: ' + JSON.stringify(picked);
+      }
       body = new FormData();
       body.set('sdp', sdp);
       body.set('session', JSON.stringify({

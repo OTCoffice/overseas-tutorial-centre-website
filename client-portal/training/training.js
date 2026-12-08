@@ -1,4 +1,4 @@
-import { questionSets, writingTasks, listeningSets } from './question-bank.mjs';
+import { questionSets, writingTasks, listeningSets, vetSchools, vetCategories, vetStations } from './question-bank.mjs';
 
 const get = id => document.getElementById(id);
 const fillOptions = (select, options) => {
@@ -14,7 +14,7 @@ async function request(payload, signal) {
 
 const tabs = [...document.querySelectorAll('[data-panel]')];
 const status = get('voice-status');
-const voiceButtons = [get('start-speaking'), get('start-interview')];
+const voiceButtons = [get('start-speaking'), get('start-interview'), get('start-vet')];
 let voice;
 function stopVoice(message = '通話已結束。') {
   const active = voice;
@@ -72,7 +72,7 @@ async function startVoice(mode) {
       } catch { /* Ignore non-JSON events. */ }
     };
     await peer.setLocalDescription(await peer.createOffer());
-    const result = await request({ action:'voice', mode, set: Number(get('topic').value), part:get('part').value, language:get('language').value, sdp:peer.localDescription.sdp }, connection.controller.signal);
+    const result = await request({ action:'voice', mode, set: Number(get('topic').value), part:get('part').value, language:get('language').value, school:get('vet-school').value, cat:get('vet-cat').value, sdp:peer.localDescription.sdp }, connection.controller.signal);
     if (voice === connection) await peer.setRemoteDescription({ type:'answer', sdp:result.sdp });
   } catch (error) {
     if (voice === connection) stopVoice(error.name === 'NotAllowedError' ? '請在瀏覽器允許使用麥克風。' : error.message);
@@ -81,6 +81,30 @@ async function startVoice(mode) {
 get('start-speaking').onclick = () => startVoice('ielts');
 get('start-interview').onclick = () => startVoice(get('interview-mode').value);
 get('end-voice').onclick = () => stopVoice();
+get('start-vet').onclick = () => startVoice('vet');
+const catName = Object.fromEntries(vetCategories);
+fillOptions(get('vet-school'), vetSchools.map(item => [item.id, item.name]));
+fillOptions(get('vet-cat'), vetCategories);
+const esc = text => String(text).replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+function renderVet() {
+  const school = vetSchools.find(item => item.id === get('vet-school').value) || vetSchools[0];
+  const cat = get('vet-cat').value;
+  get('vet-format').textContent = '面試形式：' + school.format + '｜每站約 ' + school.minutes + ' 分鐘';
+  const list = vetStations.filter(item => cat === 'all' ? school.focus.includes(item.cat) : item.cat === cat);
+  get('vet-list').innerHTML = list.map(item => `<li><span class="tag">${esc(catName[item.cat])}</span><span class="q" lang="en">${esc(item.q)}</span><details><summary>作答框架與追問</summary><p>${esc(item.frame)}</p><ul lang="en">${item.follow.map(f => `<li>${esc(f)}</li>`).join('')}</ul></details></li>`).join('');
+}
+get('vet-school').onchange = renderVet;
+get('vet-cat').onchange = renderVet;
+renderVet();
+let vetTick;
+get('vet-timer').onclick = () => {
+  clearInterval(vetTick);
+  const school = vetSchools.find(item => item.id === get('vet-school').value) || vetSchools[0];
+  let left = school.minutes * 60;
+  const show = () => { get('vet-clock').textContent = left > 0 ? `剩餘 ${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : '時間到。'; };
+  show();
+  vetTick = setInterval(() => { left -= 1; show(); if (left <= 0) clearInterval(vetTick); }, 1000);
+};
 get('interview-mode').onchange = () => { get('language-field').hidden = get('interview-mode').value === 'scholarship'; };
 window.addEventListener('pagehide', () => { stopVoice(); window.speechSynthesis?.cancel(); });
 
@@ -316,7 +340,7 @@ for (const tab of tabs) tab.onclick = () => {
     else option.removeAttribute('aria-current');
     get(option.dataset.panel).hidden = !active;
   }
-  get('voice-controls').hidden = !['speaking','interview'].includes(tab.dataset.panel);
+  get('voice-controls').hidden = !['speaking','interview','vet'].includes(tab.dataset.panel);
 };
 
 try {
