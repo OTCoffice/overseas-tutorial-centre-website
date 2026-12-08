@@ -1,0 +1,513 @@
+{
+ "path": "/zh/subject-planning/gender-media-culture/",
+ "name": "性別媒體",
+ "titleZh": "性別媒體｜LSE Gender, Media and Culture 放榜時間、UCL、金匠、SOAS、中大碩士｜海外督導 OTC",
+ "summaryZh": "性別與媒體文化碩士一覽：LSE MSc Gender, Media and Culture 滾動錄取與約 8 週放榜，UCL、金匠、亞非學院、約克、利茲、薩塞克斯、格拉斯哥、烏得勒支、香港中文大學課程的學費、成績與雅思要求。",
+ "updated": "2026-12-08",
+ "shareImageZh": "/assets/social/gender-media-culture-share-20261208.png",
+ "socialImageVersion": "v=20261208-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "intro": "性別與媒體文化（Gender, Media and Culture）研究媒體、流行文化和數字平台怎樣塑造性別。英國最對口的是 LSE 和金匠，UCL、SOAS、約克、利茲等學校則偏性別研究本身。LSE 這個碩士沒有統一放榜日：滾動錄取，材料齊全轉交審核後平均約 8 週出結果，名額收滿就關，2025 年 213 人申請只收 21 人。下面按地區列出課程，每張卡寫明學費、成績和語言要求。以下為一般規劃，並非個案錄取評估；核對 2026-12-08，以各校官網為準。",
+ "sources": [
+  [
+   "LSE｜MSc Gender, Media and Culture",
+   "https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-media-and-culture"
+  ],
+  [
+   "LSE｜Available programmes 2027/8",
+   "https://www.lse.ac.uk/study-at-lse/Graduate/Available-programmes"
+  ],
+  [
+   "LSE｜Current processing times",
+   "https://www.lse.ac.uk/study-at-lse/Graduate/News/Current-processing-times"
+  ],
+  [
+   "LSE｜Selection Process - Postgraduate Taught",
+   "https://www.lse.ac.uk/study-at-lse/Graduate/Prospective-students/Selection-Process-Postgraduate-Taught"
+  ],
+  [
+   "LSE｜MSc Gender, Media and Culture",
+   "https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-media-and-culture"
+  ],
+  [
+   "LSE｜MSc Gender (Sexuality)",
+   "https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-sexuality"
+  ],
+  [
+   "Goldsmiths｜MA Gender, Sexuality and Creative Practice",
+   "https://www.gold.ac.uk/pg/ma-gender-sexuality-creative-practice/"
+  ],
+  [
+   "UCL｜Gender, Society and Representation MA",
+   "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/gender-society-and-representation-ma-2026"
+  ],
+  [
+   "SOAS｜MA Gender and Sexuality",
+   "https://www.soas.ac.uk/study/find-course/ma-gender-and-sexuality"
+  ],
+  [
+   "York｜MA Women's and Gender Studies",
+   "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-womens-gender-studies/"
+  ],
+  [
+   "Leeds｜Gender Studies MA",
+   "https://courses.leeds.ac.uk/7395/gender-studies-ma"
+  ],
+  [
+   "Sussex｜Gender Studies MA",
+   "https://www.sussex.ac.uk/study/masters/courses/gender-studies-ma"
+  ],
+  [
+   "Glasgow｜Gender History MSc",
+   "https://www.gla.ac.uk/postgraduate/taught/genderhistory/"
+  ],
+  [
+   "KCL｜Digital Culture and Society MA",
+   "https://www.kcl.ac.uk/study/postgraduate-taught/courses/digital-culture-and-society-ma"
+  ],
+  [
+   "Utrecht｜MA Gender Studies",
+   "https://www.uu.nl/en/masters/gender-studies"
+  ],
+  [
+   "CUHK｜MA in Gender Studies",
+   "https://www.gender.cuhk.edu.hk/admission/postgraduate/m-a-in-gender-studies"
+  ],
+  [
+   "CUHK｜MPhil-PhD in Gender Studies",
+   "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-gender-studies-inter-faculty"
+  ]
+ ],
+ "groups": [
+  {
+   "id": "route",
+   "label": "先看定位",
+   "desc": "讀甚麼、出路、錄取難度",
+   "anchor": "sec-route",
+   "heroNote": "先分方向"
+  },
+  {
+   "id": "offer",
+   "label": "放榜時間",
+   "desc": "LSE 滾動錄取、8 週出結果、各校截止",
+   "anchor": "sec-offer",
+   "heroNote": "約 8 週"
+  },
+  {
+   "id": "uk",
+   "label": "英國",
+   "desc": "倫敦政經、UCL、金匠、亞非學院等",
+   "anchor": "sec-uk",
+   "heroNote": "1 年碩士"
+  },
+  {
+   "id": "eu",
+   "label": "歐洲",
+   "desc": "烏得勒支英語授課",
+   "anchor": "sec-eu",
+   "heroNote": "€21,342"
+  },
+  {
+   "id": "hk",
+   "label": "香港",
+   "desc": "中大碩士、博士",
+   "anchor": "sec-hk",
+   "heroNote": "離家近"
+  },
+  {
+   "id": "apply",
+   "label": "申請要點",
+   "desc": "背景、文書與服務",
+   "anchor": "sec-apply",
+   "heroNote": "免代辦費起"
+  }
+ ],
+ "dir": {
+  "tabs": [
+   "先看定位",
+   "放榜時間",
+   "英國",
+   "歐港",
+   "申請要點"
+  ],
+  "title": "性別媒體",
+  "subtitle": "按地區看課程：每張卡寫學費、成績、語言和截止日；先看「放榜時間」了解 LSE 怎樣發 offer。",
+  "search": "搜尋 學校、雅思、截止",
+  "tip": "學費標「第三方」的為轉載資料；LSE 2027/28 學費按第三方，官方學費表公布後以官網為準。"
+ },
+ "cards": [
+  [
+   "先看定位",
+   "讀甚麼",
+   "專業內容",
+   "<div class=\"ap-g\"><b>三個方向</b><dl><dt>性別媒體文化</dt><dd>媒體再現、流行文化、數字平台裏的性別，LSE、金匠最對口</dd><dt>性別研究</dt><dd>女性主義理論、酷兒研究、跨國女性主義，SOAS、約克、利茲</dd><dt>性別與發展政策</dt><dd>國際發展、人權、公共政策，LSE 其他性別碩士、UCL 教育性別</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想讀「性別＋媒體」，名字裏有 Media、Culture、Representation 的課才對口；只寫 Gender Studies 的偏理論和社會議題。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "先分清方向"
+    ]
+   }
+  ],
+  [
+   "先看定位",
+   "畢業出路",
+   "就業方向",
+   "<div class=\"ap-g\"><b>常見去向</b><dl><dt>媒體出版</dt><dd>編輯、內容策劃、媒體研究</dd><dt>公共部門</dt><dd>政府部門、國際組織</dd><dt>NGO 慈善</dt><dd>性別平等、人權倡議項目</dd><dt>讀博</dt><dd>傳播學、性別研究、文化研究博士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年制授課碩士偏學術，想進媒體行業要自己補實習和作品，學校不包就業。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "學術為主"
+    ]
+   }
+  ],
+  [
+   "先看定位",
+   "錄取難度",
+   "LSE 數據",
+   "<div class=\"ap-g\"><b>MSc Gender, Media and Culture</b><dl><dt>申請人數</dt><dd><span class=\"ap-score\">213 人</span></dd><dt>錄取入學</dt><dd><span class=\"ap-score\">21 人</span></dd><dt>比例</dt><dd>約 10 人搶 1 個位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>小紅書上搜不到新帖，不等於申請的人少：LSE 官網列出這個專業 213 人申請、只收 21 人，名額很少，越早遞越好。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "名額少"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-media-and-culture"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LSE｜MSc Gender, Media and Culture</b><br>官網課程頁列出：申請 213 人，入學 21 人，2025 年申請與名額比約 10:1；研討課通常 10–15 人一組。全日制 12 個月，兼讀 24 個月。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-media-and-culture\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "放榜時間",
+   "滾動錄取",
+   "LSE",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦政經 <i>LSE</i></span><span class=\"ap-v tbd\">沒有固定放榜日</span></p><div class=\"ap-g\"><b>怎樣錄</b><dl><dt>制度</dt><dd>滾動錄取（rolling），收滿就關</dd><dt>2027 申請季</dt><dd>2026 年 10 月 7 日開放</dd><dt>截止</dt><dd>沒有固定截止日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>LSE 不是統一某天發 offer，而是逐份審、隨時發；看到「Limited availability」代表名額快滿。</p>",
+   {
+    "group": "offer",
+    "chips": [
+     "先到先審"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lse.ac.uk/study-at-lse/Graduate/Available-programmes"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LSE｜Available programmes 2027/8</b><br>2027/8 申請季於 10 月 7 日開放；LSE 採滾動錄取，課程收滿即關閉，建議盡早遞交完整申請。頁面按課程列出 Open／Limited availability／Closed。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/Graduate/Available-programmes\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "放榜時間",
+   "8 週出結果",
+   "LSE",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦政經 <i>LSE</i></span><span class=\"ap-v ok\">約 8 週</span></p><div class=\"ap-g\"><b>等多久</b><dl><dt>授課碩士</dt><dd>第一志願平均約 8 週出結果</dd><dt>起計時間</dt><dd>收到「材料齊全、已轉交審核」郵件起計</dd><dt>查結果</dt><dd>Graduate Applicant Portal 一出就顯示</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>等了超過 8 週要先查郵件有沒有「已轉交審核」，沒有的話多半是材料不齊，卡在招生辦。</p>",
+   {
+    "group": "offer",
+    "chips": [
+     "看申請系統"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lse.ac.uk/study-at-lse/Graduate/News/Current-processing-times"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LSE｜Current processing times</b><br>授課碩士申請者一般需等待最多 8 週取得第一志願結果；等待時間由收到確認申請完整並已送交課程審核的郵件起計。官網每個工作日更新處理進度。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/Graduate/News/Current-processing-times\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "放榜時間",
+   "延遲決定",
+   "LSE",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦政經 <i>LSE</i></span><span class=\"ap-v tbd\">最遲 4 月底</span></p><div class=\"ap-g\"><b>幾種結果</b><dl><dt>Offer</dt><dd>有條件或無條件錄取</dd><dt>Reject</dt><dd>拒絕</dd><dt>延遲</dt><dd>需要更多時間，4 月底前再決定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>系部說「recommended for an offer」還不算數，要等招生辦正式郵件。</p>",
+   {
+    "group": "offer",
+    "chips": [
+     "以郵件為準"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lse.ac.uk/study-at-lse/Graduate/Prospective-students/Selection-Process-Postgraduate-Taught"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LSE｜Selection Process - Postgraduate Taught</b><br>錄取以學術成績、動機、潛力及名額決定；只有招生辦正式郵件才算正式決定。若課程需要更多時間，會在 4 月底前作出決定。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/Graduate/Prospective-students/Selection-Process-Postgraduate-Taught\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "放榜時間",
+   "各校截止",
+   "英國香港",
+   "<div class=\"ap-g\"><b>國際生截止</b><dl><dt>香港中文大學</dt><dd>3 月 15 日（之後有位才審）</dd><dt>烏得勒支大學</dt><dd>4 月 1 日</dd><dt>利茲大學</dt><dd>6 月 26 日</dd><dt>UCL</dt><dd>7 月 31 日（需簽證）</dd><dt>薩塞克斯大學</dt><dd>8 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日期按 2026 入學官網，2027 年以官網為準；英國多數學校同樣滾動錄取，熱門課提前滿額。</p>",
+   {
+    "group": "offer",
+    "chips": [
+     "以官網為準"
+    ]
+   }
+  ],
+  [
+   "英國",
+   "倫敦政經",
+   "倫敦",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦政治經濟學院 <i>London School of Economics</i></span><span class=\"ap-v ok\">最對口</span></p><p class=\"ap-en\">MSc Gender, Media and Culture</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£32,000／年（2027/28，第三方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">2:1 或同等；社科、人文背景</span></dd><dt>語言</dt><dd><span class=\"ap-score\">雅思 7.0（閱讀 7.0，其餘 6.5）；托福約 100</span></dd><dt>材料</dt><dd>兩封學術推薦信＋履歷</dd><dt>截止</dt><dd>無固定截止，滾動錄取</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>性別研究系是歐洲最大的獨立性別系，這個碩士和媒體傳播系合開，一年制。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年",
+     "約 10:1"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-media-and-culture"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LSE｜MSc Gender, Media and Culture</b><br>探討性別、媒體與文化如何影響社會；核心課為性別理論及媒體傳播理論，選修由性別研究系和媒體傳播系提供。入學要求為社會科學或相關人文學科 2:1 或同等學位；英語要求屬 LSE「Higher」級（雅思 7.0，閱讀 7.0，其餘 6.5）。無固定截止日，滾動錄取。學費按 2027/28 第三方資料。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-media-and-culture\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。部分數字來自第三方，已在卡上註明；官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "政經其他",
+   "倫敦",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦政治經濟學院 <i>London School of Economics</i></span><span class=\"ap-v ok\">可同時申</span></p><p class=\"ap-en\">MSc Gender（含性向、人權等方向）</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£28,900／年（2025/26 官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">2:1 或同等；社科、人文背景</span></dd><dt>語言</dt><dd><span class=\"ap-score\">雅思 7.0（以官網級別為準）</span></dd><dt>其他</dt><dd>Gender, Policy and Inequalities；Gender, Development and Globalisation；Gender, Peace and Security</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>LSE 可填兩個志願：第一志願給媒體文化，第二志願放一個性別碩士。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "兩個志願"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-sexuality"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LSE｜MSc Gender (Sexuality)</b><br>LSE 性別研究系開設多個 MSc：Gender、Gender (Sexuality)、Gender (Rights and Human Rights)、Gender, Policy and Inequalities 等；入學要求為社科或人文 2:1。2025/26 官方學費表各性別碩士海外生 £28,900。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/msc-gender-sexuality\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "金匠學院",
+   "倫敦",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學金匠學院 <i>Goldsmiths, University of London</i></span><span class=\"ap-v ok\">對口</span></p><p class=\"ap-en\">MA Gender, Media and Culture（官網新名：Gender, Sexuality and Creative Practice）</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£23,900／年（2027/28 官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">一般 2:1（以官網為準）</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>特色</dt><dd>偏創意實踐，可做影像、寫作作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>媒體與文化研究是金匠的強項，學費比 LSE、UCL 低近萬鎊。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年",
+     "學費較低"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gold.ac.uk/pg/ma-gender-sexuality-creative-practice/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Goldsmiths｜MA Gender, Sexuality and Creative Practice</b><br>原 MA Gender, Media and Culture，官網課程頁現以新名稱招生，屬媒體、傳播與文化研究學院；2026/27 國際生全日制 £23,000。學校 2027/28 研究生學費表仍以 MA Gender, Media and Culture 列出，國際生 £23,900。</p><ul><li><a href=\"https://www.gold.ac.uk/pg/ma-gender-sexuality-creative-practice/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "UCL",
+   "倫敦",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學學院 <i>University College London</i></span><span class=\"ap-v ok\">對口</span></p><p class=\"ap-en\">Gender, Society and Representation MA</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£35,400／年（2026/27 官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">2:1，相關學科</span></dd><dt>語言</dt><dd><span class=\"ap-score\">英語 Level 4：雅思 7.5（單項 7.0）；托福 109</span></dd><dt>截止</dt><dd>需簽證 7 月 31 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名字裏的 Representation 就是「再現」，跨院系選課，媒體、文學、人類學都能選。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年",
+     "跨院系"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/gender-society-and-representation-ma-2026"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>UCL｜Gender, Society and Representation MA</b><br>多學科性別與性向碩士，可跨學院選修。2026/27 海外生學費 £35,400；需簽證申請者 2025-10-20 至 2026-07-31 接受申請。入學要求為相關學科二級甲等（2:1），英語 Level 4（雅思及托福分數按第三方整理）。</p><ul><li><a href=\"https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/gender-society-and-representation-ma-2026\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。部分數字來自第三方，已在卡上註明；官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學亞非學院 <i>SOAS University of London</i></span><span class=\"ap-v ok\">好申</span></p><p class=\"ap-en\">MA Gender Studies／MA Gender and Sexuality</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£25,320／年（2026/27）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">2:2 或以上可考慮</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>特色</dt><dd>跨國、去殖民視角，亞非中東議題</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>門檻比 LSE、UCL 低，適合本科成績一般、又想在倫敦讀性別的同學。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年",
+     "2:2 可申"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.soas.ac.uk/study/find-course/ma-gender-and-sexuality"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>SOAS｜MA Gender and Sexuality</b><br>SOAS 性別研究系開設 MA Gender Studies 及 MA Gender and Sexuality，聚焦亞洲、非洲、中東的性別與性向議題。2026/27 國際生學費 £25,320；二級乙等（2:2）或同等即可申請。</p><ul><li><a href=\"https://www.soas.ac.uk/study/find-course/ma-gender-and-sexuality\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "約克大學",
+   "約克",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">約克大學 <i>University of York</i></span><span class=\"ap-v ok\">老牌</span></p><p class=\"ap-en\">MA Women's and Gender Studies</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£26,900／年（2026/27 官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>特色</dt><dd>英國最早的女性研究中心之一</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校在約克，生活費比倫敦低不少，可選英文系、社會學系課。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年",
+     "生活費低"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-womens-gender-studies/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>York｜MA Women's and Gender Studies</b><br>由女性研究中心（Centre for Women's Studies）開辦，可選英文及相關文學系、社會學系等單元。2026/27 國際生全日制 £26,900。</p><ul><li><a href=\"https://www.york.ac.uk/study/postgraduate-taught/courses/ma-womens-gender-studies/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "利茲大學",
+   "利茲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">利茲大學 <i>University of Leeds</i></span><span class=\"ap-v ok\">好申</span></p><p class=\"ap-en\">Gender Studies MA</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£26,500（2026 入學官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>截止</dt><dd>國際生 6 月 26 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>社會學與社會政策學院開設，核心課是性別理論和女性主義研究方法。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "12 個月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.leeds.ac.uk/7395/gender-studies-ma"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Leeds｜Gender Studies MA</b><br>由社會學與社會政策學院開設，必修 Theorising Gender、Researching Gender／Feminist Research。2026 入學國際生學費 £26,500；國際生截止 2026-06-26。</p><ul><li><a href=\"https://courses.leeds.ac.uk/7395/gender-studies-ma\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "薩塞克斯",
+   "布萊頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薩塞克斯大學 <i>University of Sussex</i></span><span class=\"ap-v ok\">好申</span></p><p class=\"ap-en\">Gender Studies MA</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£23,500／年（第三方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">2:1（第三方）</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>截止</dt><dd>國際生 8 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>女性主義、酷兒理論和方法論並重，布萊頓本身是英國最開放的城市之一。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sussex.ac.uk/study/masters/courses/gender-studies-ma"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Sussex｜Gender Studies MA</b><br>全日制一年；2026 入學國際生 8 月 1 日前申請、英國學生 9 月 1 日前。學費 £23,500 及 2:1 要求來自第三方資料。</p><ul><li><a href=\"https://www.sussex.ac.uk/study/masters/courses/gender-studies-ma\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。部分數字來自第三方，已在卡上註明；官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "格拉斯哥",
+   "格拉斯哥",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">格拉斯哥大學 <i>University of Glasgow</i></span><span class=\"ap-v tbd\">偏歷史</span></p><p class=\"ap-en\">Gender History MSc</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£26,460／年（2026/27 官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>訂金</dt><dd>錄取後 £2,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏性別史，適合本科讀歷史、想研究女性與媒體歷史的同學。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年",
+     "偏歷史"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gla.ac.uk/postgraduate/taught/genderhistory/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Glasgow｜Gender History MSc</b><br>2026-27 國際及歐盟學生全日制 £26,460；國際生錄取後須付 £2,000 訂金。課程設研究研討會及論文，適合打算讀博。</p><ul><li><a href=\"https://www.gla.ac.uk/postgraduate/taught/genderhistory/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國",
+   "國王學院",
+   "倫敦",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦國王學院 <i>King's College London</i></span><span class=\"ap-v tbd\">偏數字媒體</span></p><p class=\"ap-en\">Digital Culture and Society MA</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">£33,600／年（第三方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>特色</dt><dd>數字人文系，英國最大</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不是性別專業，但想研究社交平台、網紅文化裏的性別議題，可以當作媒體方向的備選。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "1 年",
+     "備選"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/digital-culture-and-society-ma"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>KCL｜Digital Culture and Society MA</b><br>數字人文系開設，研究數字科技對當代文化與社會的影響，可選人工智能與社會等單元並完成數字項目。學費 £33,600 來自第三方資料。</p><ul><li><a href=\"https://www.kcl.ac.uk/study/postgraduate-taught/courses/digital-culture-and-society-ma\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。部分數字來自第三方，已在卡上註明；官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "歐港",
+   "烏得勒支",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">烏得勒支大學 <i>Utrecht University</i></span><span class=\"ap-v ok\">歐洲首選</span></p><p class=\"ap-en\">MA Gender Studies</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">€21,342（非歐盟，2026/27 官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">以官網為準</span></dd><dt>語言</dt><dd><span class=\"ap-score\">托福 93（雅思以官網為準）</span></dd><dt>截止</dt><dd>4 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷蘭性別研究重鎮，一年制英語授課，總費用比倫敦低。</p>",
+   {
+    "group": "eu",
+    "chips": [
+     "1 年",
+     "英語授課"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uu.nl/en/masters/gender-studies"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Utrecht｜MA Gender Studies</b><br>一年制（兼讀兩年），9 月入學；歐盟學生 €2,694，非歐盟學生 2026-2027 院校學費 €21,342。截止日按荷蘭留學網資料為 4 月 1 日。</p><ul><li><a href=\"https://www.uu.nl/en/masters/gender-studies\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "歐港",
+   "中大碩士",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">離家近</span></p><p class=\"ap-en\">MA in Gender Studies</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">HK$189,000（2026-27 官方）</span></dd><dt>成績</dt><dd><span class=\"ap-score\">研究院一般要求</span></dd><dt>語言</dt><dd><span class=\"ap-score\">以研究院要求為準</span></dd><dt>截止</dt><dd>3 月 15 日，之後有位才審</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港第一個性別研究研究生課程，一年制，可兼讀兩年。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "1 年",
+     "可兼讀"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gender.cuhk.edu.hk/admission/postgraduate/m-a-in-gender-studies"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>CUHK｜MA in Gender Studies</b><br>全日制一年 HK$189,000（2026-27），兼讀兩年每年 HK$94,500。申請截止 2026-03-15，之後的申請視乎餘額。需附履歷及研究院所列文件。</p><ul><li><a href=\"https://www.gender.cuhk.edu.hk/admission/postgraduate/m-a-in-gender-studies\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "歐港",
+   "中大博士",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v tbd\">讀博</span></p><p class=\"ap-en\">MPhil-PhD in Gender Studies</p><div class=\"ap-g\"><b>入學要求</b><dl><dt>學費</dt><dd><span class=\"ap-fee\">HK$49,500／年（2027/28）</span></dd><dt>截止</dt><dd>主輪 2026 年 12 月 1 日；補錄 2027 年 3 月 31 日</dd><dt>資助</dt><dd>可申香港博士研究生獎學金（HKPFS）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>主輪已截止，補錄看名額；碩士讀完再申也可以。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "補錄 3 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-gender-studies-inter-faculty"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>CUHK｜MPhil-PhD in Gender Studies</b><br>跨學院研究型課程，2027/28 學費 HK$49,500；主輪截止 2026-12-01，補錄輪 2027-03-31（視乎名額）。可同時申請 HKPFS。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/social-science/mphil-phd-gender-studies-inter-faculty\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-08。官方公開資料的中文摘要，非官方譯文；以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "申請要點",
+   "背景要求",
+   "成績語言",
+   "<div class=\"ap-g\"><b>一般門檻</b><dl><dt>本科</dt><dd>社科、人文、傳播、新聞、文學較順</dd><dt>成績</dt><dd>LSE、UCL 要 2:1（國內均分約 80+，以學校清單為準）</dd><dt>雅思</dt><dd>LSE、UCL 7.0–7.5；其他校多數 6.5–7.0</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理工商背景也可以申，但文書要交代清楚為甚麼轉到性別與媒體。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "跨專業可申"
+    ]
+   }
+  ],
+  [
+   "申請要點",
+   "文書重點",
+   "個人陳述",
+   "<div class=\"ap-g\"><b>寫甚麼</b><dl><dt>研究興趣</dt><dd>具體到一個議題，如短視頻裏的女性形象</dd><dt>讀過甚麼</dt><dd>提一兩本性別、媒體理論書</dd><dt>經歷</dt><dd>媒體實習、NGO、自媒體作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要只寫「我關心性別平等」，評審看的是你能不能做研究。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "寫具體"
+    ]
+   }
+  ],
+  [
+   "申請要點",
+   "OTC 服務",
+   "招生部",
+   "<div class=\"ap-g\"><b>我們做甚麼</b><dl><dt>選校</dt><dd>按成績、雅思排 LSE、UCL、金匠、SOAS 等梯度</dd><dt>文書</dt><dd>個人陳述、履歷、推薦信擬稿</dd><dt>遞交跟進</dt><dd>填表、遞交、跟進 offer</dd><dt>費用</dt><dd>有合作傭金院校免代辦費；其餘 ¥2,800 申 5 所</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>LSE 滾動錄取，越早遞越好；材料齊了再遞，免得卡在審核前。</p>",
+   {
+    "group": "apply",
+    "chips": [
+     "免代辦費起"
+    ]
+   }
+  ]
+ ],
+ "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助比較課程方向、核對成績與語言要求、撰寫個人陳述和履歷、擬推薦信、遞交申請及跟進錄取。有合作傭金的院校免費代辦；不付傭金的院校 ¥2,800 申請 5 所（可付等值港幣或新台幣）。學費、申請費、簽證等第三方費用另計。錄取由院校決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=性別媒體碩士諮詢\">電郵諮詢</a></div></section>"
+}
