@@ -5,11 +5,12 @@ const endpoint = '/api/interview-coach';
 let attempt, pending = false, eligible = false, accessRequest = 0;
 
 function controls() {
-  start.disabled = !eligible || pending || !!attempt || !consent.checked;
+  start.disabled = !eligible || pending || !!attempt || !consent.checked || window.otcReview?.busy();
   finish.disabled = !attempt?.started || attempt.feedbackRequested || attempt.responding;
   stop.disabled = !attempt;
   consent.disabled = pending || !!attempt;
   $('language').disabled = pending || !!attempt;
+  if($('save-review'))$('save-review').disabled=pending||!!attempt;
 }
 
 async function refresh(preserveStatus = false) {
@@ -40,6 +41,7 @@ function cleanup(session, message, refreshAccess = true) {
   if (active) attempt = undefined;
   session.cancelled = true;
   session.abort.abort();
+  window.otcReview?.end(session);
   clearInterval(session.timer);
   clearTimeout(session.feedbackTimeout);
   session.stream?.getTracks().forEach(track => track.stop());
@@ -77,7 +79,7 @@ function tick(session) {
 }
 
 async function connect() {
-  if (!eligible || pending || attempt || !consent.checked) return;
+  if (!eligible || pending || attempt || !consent.checked || window.otcReview?.busy()) return;
   const session = {abort: new AbortController(), cancelled: false, started: false, responding: false, feedbackRequested: false};
   attempt = session;
   pending = true;
@@ -89,11 +91,13 @@ async function connect() {
     if (!navigator.mediaDevices?.getUserMedia) throw Error('A secure browser with microphone access is required.');
     session.stream = await navigator.mediaDevices.getUserMedia({audio: {echoCancellation: true, noiseSuppression: true}});
     if (session.cancelled) { session.stream.getTracks().forEach(track => track.stop()); return; }
+    window.otcReview?.prepare(session);
     const pc = session.pc = new RTCPeerConnection();
     for (const track of session.stream.getAudioTracks()) pc.addTrack(track, session.stream);
     pc.ontrack = event => {
       if (attempt !== session) return;
       audio.srcObject = event.streams[0] || new MediaStream([event.track]);
+      window.otcReview?.remote(session,audio.srcObject);
       audio.play().catch(() => { status.textContent = 'Press play on the audio control to hear the interviewer.'; });
     };
     pc.onconnectionstatechange = () => {
@@ -103,6 +107,7 @@ async function connect() {
     dc.onopen = () => {
       if (attempt !== session || session.cancelled) return;
       session.started = true;
+      window.otcReview?.start(session);
       session.responding = true;
       session.deadline = Date.now() + 30 * 60000;
       session.timer = setInterval(() => tick(session), 1000);
@@ -116,6 +121,7 @@ async function connect() {
       if (attempt !== session) return;
       try {
         const message = JSON.parse(event.data);
+        window.otcReview?.event(session,message);
         if (message.type === 'response.created') session.responding = true;
         if (message.type === 'response.done') {
           session.responding = false;
@@ -137,10 +143,11 @@ async function connect() {
     await pc.setLocalDescription(offer);
     if (session.cancelled) return;
     const response = await fetch(endpoint, {method: 'POST', headers: {'Content-Type': 'application/json'}, signal: session.abort.signal,
-      body: JSON.stringify({sdp: offer.sdp, mode: $('language').value, consent: true})});
+      body: JSON.stringify({sdp: offer.sdp, mode: $('language').value, consent: true,...(window.otcReview?.options()||{})})});
     const data = await response.json();
     if (session.cancelled) return;
     if (!response.ok) throw Error(data.error || 'Connection failed.');
+    session.reviewId=data.reviewId;
     await pc.setRemoteDescription({type: 'answer', sdp: data.sdp});
     if (!session.cancelled) $('credits').textContent = data.remaining + ' practice credit(s) remaining';
   } catch (error) {
@@ -151,6 +158,7 @@ async function connect() {
   }
 }
 
+window.addEventListener('review-statechange',controls);
 consent.onchange = controls;
 start.onclick = connect;
 finish.onclick = requestFeedback;

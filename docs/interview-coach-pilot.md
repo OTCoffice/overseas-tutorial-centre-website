@@ -22,8 +22,29 @@ Reference: https://developers.openai.com/api/docs/guides/voice-webrtc?voice-api=
 - API service-account key is stored only as a branch-scoped Vercel Secret; expires 2027-01-07. The initial unused key was revoked and replaced. No key material is committed.
 - Independent schema-only Neon branch `otc-interview-pilot`, with separate Auth endpoint and cookie-signing secret. It contains no copied client records and expires 2026-12-15. Renew or replace it before that date to continue testing.
 - `DATABASE_URL`, `NEON_AUTH_BASE_URL` and interview configuration are scoped to `feature/interview-coach-pilot`. Database host pinning fails closed if an integration overwrites the branch connection.
-- UI cancellation stops late microphone streams, aborts pending SDP requests and prevents a second start while cancellation settles. Access refresh no longer overwrites connection errors. Interviewer captions remain only in page memory.
+- UI cancellation stops late microphone streams, aborts pending SDP requests and prevents a second start while cancellation settles. Access refresh no longer overwrites connection errors. Without recording consent, captions remain only in page memory. Consented sessions use the private review workflow below.
 - Run `node --test tests/interview-coach.test.mjs tests/client-portal.test.mjs tests/client-invoices.test.mjs`.
 
 ## Scoring gate
 Live synthetic English/Cantonese tests showed that the model sometimes assigned follow-up scores even when the candidate had requested ending instead of answering. The pilot therefore requests qualitative feedback only (one observed strength and two preparation priorities); numerical assessment is deferred until a validated rubric and teacher review are in place. Do not treat this pilot as a validated admissions, language or clinical assessment.
+
+## Five-step review pilot (2026-12-08)
+
+1. Optional explicit recording consent enables mixed student/examiner MediaRecorder audio and automated student transcription (`gpt-transcribe`). No retroactive recording. Media and text are private to the authenticated owner.
+2. `/api/interview-review` stores bounded audio chunks and timestamped turns in the isolated Neon branch. Playback fetches authenticated chunks and assembles a browser Blob, never a public media URL. Timestamps approximate event arrival, not precise alignment.
+3. Explicit one-time AI review uses Responses (`gpt-4.1-mini`, `store:false`), schema-constrained qualitative guidance and verified verbatim evidence. Transcripts are untrusted and may contain recognition errors. No pronunciation/fluency/numerical/admissions assessment. Provider errors or uncertain calls are not automatically retried.
+4. A chosen question starts a new credited Realtime interview linked to the original owner record. The student can view both rounds; AI summary compares saved text if the original still exists. No guarantees of improvement.
+5. An isolated `otc_interview_teachers` allowlist grants review access only to verified email identities and only after a student submits that session. It grants no portal administrator permissions. Withdrawal removes future teacher access. Teacher opinions require real authenticated teacher input.
+
+### Storage and recovery
+- DDL: `db/interview-review-pilot.sql`; idempotent initialization is preview-only after identity verification and DB host pinning. No production migration.
+- Maximum 20 sessions per owner, 240 turns / 120k JSON characters, 256 audio chunks of at most 512k bytes and 16MB per session. Chunk inserts lock the parent row; retries are idempotent.
+- Seven-day logical expiry, checked on every read/write; expired rows are physically purged opportunistically on review requests, including cascading audio deletion. Manual deletion removes primary records/chunks immediately. Provider backups follow provider retention, not this logical expiry. The temporary Neon branch expires December 15, which can shorten availability. No unrequested new storage subscription.
+- Failed uploads retain a download backup in browser memory and a retry-save action. Completed uploads are marked complete only when all numbered chunks exist. Saved unfinished sessions can be closed explicitly. Page close cannot guarantee the last upload; the UI warns about unsaved recordings. Browser memory backups disappear on navigation.
+- Teacher activation must be performed in the isolated DB for the user-designated verified mailbox. No client payload or sign-up grants teacher access. Do not commit private allowlist entries or student data.
+
+### Verification and limits
+- 49 Node tests cover existing portal gates plus review ownership, teacher submission, frozen transcripts, upload limits/idempotence, missing audio, evidence validation and concurrent paid calls.
+- Local PostgreSQL (PGlite) integration checks actual DDL/bytea SQL, idempotence, retry links, teacher submission/withdrawal, expiry and cascading deletion.
+- Browser test with synthetic oscillator audio verifies MediaRecorder capture, saved replay, transcript display, structured-review UI and teacher note persistence. This is a synthetic development test, not proof of real OpenAI transcription or advice quality.
+- Live OpenAI review and new transcription configuration require deployment verification. Real microphone mixed-track recording, Safari/iOS and long/background recordings still need human checks. Existing hard server-side voice cutoff/accounting and validated scoring remain release blockers.
