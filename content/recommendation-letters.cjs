@@ -5,12 +5,12 @@ module.exports = () => {
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['服務流程', '寫什麼', '各地要求', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
+  const tabs = ['服務流程', '寫什麼', '英國院校', '香港院校', '其他地區', '推薦人', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '推薦信', subtitle: '流程、寫法、各地要求與服務；按頁籤篩選，或搜尋關鍵詞。',
-    searchPlaceholder: '搜尋 香港、字數、導師', groupTitle: '推薦信',
+    searchPlaceholder: '搜尋 倫敦、兩封、郵箱', groupTitle: '推薦信',
     tabs, tipLabel: '先說清楚', tip: '推薦人自己找，信由推薦人審閱同意後簽名或提交；我們不代簽、不冒用推薦人郵箱。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');

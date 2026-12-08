@@ -227,6 +227,48 @@
    }
   ],
   [
+   "公立學校",
+   "入學文件",
+   "洛杉磯",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入學文件 <i>LAUSD enrolment</i></span><span class=\"ap-v tbd\">先準備</span></p><p class=\"ap-en\">Documents for Los Angeles Unified</p><div class=\"ap-tags\"><span>住址證明</span><span>年齡證明</span><span>疫苗紀錄</span></div><div class=\"ap-g\"><b>洛杉磯學區</b><dl><dt>住址</dt><dd class=ap-yes>租約、水電費單、工資單等</dd><dt>年齡</dt><dd class=ap-yes>出生證明、護照等</dd><dt>疫苗</dt><dd class=ap-yes>疫苗接種紀錄</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>文件不齊也可以先交網上預先登記，再跟學校補。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enroll.lausd.net"
+    },
+    "more": "<p>洛杉磯聯合學區新生網上預先登記須提交住址證明（如水電合約或帳單、租約、政府信件、工資單）、未成年人年齡證明（如出生證明、護照）及疫苗紀錄；文件不齊仍可提交申請，再與學校完成登記。</p><p class=\"cd-src\">來源：洛杉磯聯合學區；核對日期 2026-12-08。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "公立學校",
+   "疫苗要求",
+   "加州",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">疫苗 <i>Immunisation</i></span><span class=\"ap-v tbd\">必查</span></p><p class=\"ap-en\">California school immunisation checks</p><div class=\"ap-tags\"><span>新生必查</span><span>七年級再查</span><span>中文紀錄要翻譯</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>新生</dt><dd class=ap-yes>過渡幼稚園至十二年級都查</dd><dt>升七年級</dt><dd class=ap-yes>入學前再查</dd><dt>台灣紀錄</dt><dd class=ap-tbd>帶疫苗卡英文版</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>出發前在台灣把兒童健康手冊的疫苗紀錄翻成英文。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cdph.ca.gov/Programs/CID/DCDC/Pages/Immunization/School/tk-12-immunizations.aspx"
+    },
+    "more": "<p>加州公共衛生部：加州學校須檢查所有過渡幼稚園至十二年級新生，以及升讀七年級學生的疫苗紀錄。</p><p class=\"cd-src\">來源：加州公共衛生部；核對日期 2026-12-08。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "公立學校",
+   "紐約公校",
+   "紐約",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">紐約市 <i>New York City</i></span><span class=\"ap-v ok\">可以讀</span></p><p class=\"ap-en\">NYC public schools for all children</p><div class=\"ap-tags\"><span>不問身份</span><span>3–4 歲免費學前班</span><span>家庭歡迎中心</span></div><div class=\"ap-g\"><b>紐約市</b><dl><dt>入學</dt><dd class=ap-yes>任何住在紐約市的學生都可讀</dd><dt>身份</dt><dd class=ap-yes>校方不會詢問並須保密</dd><dt>學前班</dt><dd class=ap-yes>3、4 歲免費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>紐約 3 歲起就有免費學前班，到家庭歡迎中心登記。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/immigrants/city-services/family-services.page"
+    },
+    "more": "<p>紐約市：任何住在紐約市的學生，不論何時抵美，都可就讀公立學校；公立學校職員不會詢問學生或家人的移民身份，如得知亦須保密；所有 3、4 歲兒童不論家庭或兒童身份，均可免費入讀 3-K 及 Pre-K。</p><p class=\"cd-src\">來源：紐約市移民事務辦公室；核對日期 2026-12-08。以官方最新公布為準。</p>"
+   }
+  ],
+  [
    "私立學校",
    "要有認證",
    "美國",
@@ -340,6 +382,20 @@
    "<p class=\"ap-top\"><span class=\"ap-uni\">出發時間 <i>When to go</i></span><span class=\"ap-v tbd\">看家庭</span></p><p class=\"ap-en\">Timing by age</p><div class=\"ap-tags\"><span>幼稚園</span><span>小學低年級</span><span>初中</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>五、六歲</dt><dd class=ap-tbd>英文學得快，中文要顧</dd><dt>小學高年級</dt><dd class=ap-tbd>回台銜接較麻煩</dd><dt>初中以上</dt><dd class=ap-tbd>回台要走學歷採認</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>越早去英文越自然，但回台的中文銜接也越要花心思。</p>",
    {
     "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "要先租房嗎",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">住址 <i>Residence</i></span><span class=\"ap-v tbd\">要住址</span></p><p class=\"ap-en\">Proof of residence first</p><div class=\"ap-tags\"><span>按住址分校</span><span>租約可用</span><span>先定區再租</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>分校</dt><dd class=ap-yes>按住址所屬學區</dd><dt>證明</dt><dd class=ap-yes>租約或水電單</dd><dt>做法</dt><dd class=ap-tbd>先選學區再租房</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>公校按住址分，所以先揀學區、再租房，順序不要倒過來。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://enroll.lausd.net"
+    },
+    "more": "<p>洛杉磯聯合學區網上預先登記適用於按住址分配的學校（school of residence），須提交住址證明一份及年齡證明一份。</p><p class=\"cd-src\">來源：洛杉磯聯合學區；核對日期 2026-12-08。以官方最新公布為準。</p>"
    }
   ]
  ],
