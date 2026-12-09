@@ -22,13 +22,18 @@ function textEntries(){const entries=[],walker=document.createTreeWalker(documen
 }
 async function translate(texts,target){const response=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({language:target,texts})});const data=await response.json();if(!response.ok)throw Error(data.error||'Translation failed');return data.translations;}
 const observe=()=>observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['hidden','open']});
-function apply(entries){observer.disconnect();for(const entry of entries){const translated=cache.get(language+'\0'+entry.text);if(translated)entry.set(translated);}observe();}
+function apply(entries){observer.disconnect();for(const entry of entries){
+ let match=entry.text.match(/^(\d+) practice credit\(s\) (available|remaining)$/);
+ if(match)cache.set(language+'\0'+entry.text,{en:match[1]+' practice session(s) '+match[2],zh:'可用面試次數：'+match[1],yue:'可用面試次數：'+match[1]}[language]);
+ match=entry.text.match(/^已登入：(.+)，無需再次登入。$/);
+ if(match)cache.set(language+'\0'+entry.text,{en:'Signed in as '+match[1]+'. No need to sign in again.',zh:entry.text,yue:'已登入：'+match[1]+'，唔使再登入。'}[language]);
+ const translated=cache.get(language+'\0'+entry.text);if(translated)entry.set(translated);}observe();}
 async function refresh(){if(working){dirty=true;return;}dirty=false;working=true;const version=revision,target=language;failed=false;header();bar.querySelector('#translation-retry').hidden=true;
  try{const entries=textEntries();apply(entries);const texts=[...new Set(entries.map(e=>e.text))].filter(t=>!cache.has(target+'\0'+t));
   if(texts.length)bar.querySelector('#translation-state').textContent=labels[target].busy;
   let batch=[],size=0;const flush=async()=>{if(!batch.length)return;const selected=batch;batch=[];size=0;const result=await translate(selected,target);result.forEach((t,i)=>cache.set(target+'\0'+selected[i],t));if(version===revision)apply(textEntries());};
   for(const text of texts){if(version!==revision)break;if(batch.length>=12||size+text.length>3000)await flush();batch.push(text);size+=text.length;}if(version===revision)await flush();
-  if(version===revision)bar.querySelector('#translation-state').textContent=labels[target].done;
+  if(version===revision&&!dirty)bar.querySelector('#translation-state').textContent=labels[target].done;
  }catch(error){failed=true;if(version===revision){bar.querySelector('#translation-state').textContent=labels[target].error+' '+error.message;bar.querySelector('#translation-retry').hidden=false;}}
  finally{working=false;if(version!==revision||dirty)schedule();}
 }
