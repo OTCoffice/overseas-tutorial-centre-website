@@ -31,7 +31,7 @@ async function change(action){
  if(pending||!studentEmail||studentEmail!==email.value.trim().toLowerCase())return;
  const body={email:studentEmail,action,amount:Number(amount.value),days:Number(days.value),note:note.value.trim()};
  if(action==='add'&&(!Number.isInteger(body.amount)||body.amount<1||body.amount>100||!Number.isInteger(body.days)||body.days<1||body.days>90)){message.textContent='次數須為 1–100，有效期須為 1–90 天。';return;}
- if(!confirm(action==='add'?'為 '+studentEmail+' 增加 '+body.amount+' 次面試，有效期至少 '+body.days+' 天？':'停用 '+studentEmail+' 的面試權限？已有錄音和復盤仍會保留，已連線的面試不會立即中斷。'))return;
+ if(!await window.otcI18n.confirm(action==='add'?'為 '+studentEmail+' 增加 '+body.amount+' 次面試，有效期至少 '+body.days+' 天？':'停用 '+studentEmail+' 的面試權限？已有錄音和復盤仍會保留，已連線的面試不會立即中斷。'))return;
  const signature=JSON.stringify(body);if(!keys.has(signature))keys.set(signature,crypto.randomUUID());body.requestId=keys.get(signature);
  locked(true);try{const data=await call(body);keys.delete(signature);render(data);message.textContent=action==='add'?'次數已分配。學生刷新面試頁即可使用，毋須重新登入。':'面試權限已停用。';}catch(e){message.textContent=e.message+' 若網絡中斷，可用相同內容重試，不會重複增加次數。';}finally{locked(false)}
 }
