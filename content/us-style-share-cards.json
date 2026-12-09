@@ -2114,5 +2114,16 @@
      "A-level 選科"
    ]
  },
- {"route": "/zh/services/vocational-quals-hong-kong/", "slug": "vocational-quals-hong-kong", "head": "職資升港\nOTHM・NCC 等", "en": "Other Qualifications · HK Universities", "items": ["八大點名與否", "個別考慮怎樣申", "附官方原文連結"]}
+ {"route": "/zh/services/vocational-quals-hong-kong/", "slug": "vocational-quals-hong-kong", "head": "職資升港\nOTHM・NCC 等", "en": "Other Qualifications · HK Universities", "items": ["八大點名與否", "個別考慮怎樣申", "附官方原文連結"]},
+ {
+  "route": "/zh/services/presentation-engineering-contests/",
+  "slug": "presentation-engineering-contests",
+  "head": "大學生寒假\n英文簡報與工程比賽",
+  "en": "Presentation & Engineering Contests",
+  "items": [
+   "演講會免費旁聽",
+   "全國簡報比賽",
+   "土木抗震盃"
+  ]
+ }
 ]

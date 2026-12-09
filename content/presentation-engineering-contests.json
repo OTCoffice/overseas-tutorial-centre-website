@@ -1,0 +1,219 @@
+{
+ "slug": "presentation-engineering-contests",
+ "name": "簡報競賽",
+ "sub": "大學生寒假｜英文簡報・工程比賽・出國短課",
+ "summary": "大學生寒假提升英文簡報：國際演講協會例會、全國英語簡報比賽、土木抗震盃，以及一月工程冬校。",
+ "audience": "想在寒假練英文簡報、準備比賽或累積工程經歷的大學生，特別是土木、建築、營建系學生。",
+ "items": [
+  [
+   "選比賽",
+   "按科系、年級與時間挑比賽。"
+  ],
+  [
+   "組隊準備",
+   "題目、分工與時間表。"
+  ],
+  [
+   "英文稿",
+   "講稿與投影片英文修改。"
+  ],
+  [
+   "上台練習",
+   "模擬發表與提問回應。"
+  ]
+ ],
+ "materials": "就讀學校與科系、年級、英文程度（如有成績）、想參加的比賽或課程、寒假可用時間與預算。",
+ "english": "PRESENTATION & ENGINEERING CONTESTS",
+ "line": "Toastmasters / Contests / Winter Schools",
+ "related": "/zh/summer-school-alliance/",
+ "relatedName": "寒暑校",
+ "path": "/zh/services/presentation-engineering-contests/",
+ "titleZh": "簡報競賽｜大學生寒假英文簡報、工程比賽與冬校｜海外督導 OTC",
+ "shareImageZh": "/assets/social/presentation-engineering-contests-share-20261209.png",
+ "socialImageVersion": "v=20261209-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-12-09",
+ "socialImageSource": "share-only",
+ "intro": "寒假想練英文簡報，最快的是每週上台：校園或線上的國際演講協會例會可以免費旁聽。比賽多在春季報名，寒假正好組隊、寫稿、練台風；土木系可加看抗震盃，要做模型也要上台講設計。想出國的話，一月有工程冬校，多以英文分組發表收尾，但截止很早。本頁按這三條路整理，日期都以主辦單位當年公告為準。OTC 免費幫你挑比賽、排時間表；英文講稿修改和上台模擬按次報價；報名費、課程費直接付給主辦單位。",
+ "summaryZh": "大學生寒假英文簡報與工程比賽：國際演講協會、德明盃英語簡報、國家地震中心抗震盃、日本東北大學工學短期課程、德國及英國工程冬校。",
+ "groups": [
+  {
+   "id": "practice",
+   "label": "寒假練習",
+   "desc": "不用等比賽，寒假就能每週上台練英文",
+   "heroNote": "演講會可免費旁聽",
+   "anchor": "sec-practice"
+  },
+  {
+   "id": "contest",
+   "label": "比賽報名",
+   "desc": "英語簡報及土木相關比賽，寒假準備、上學期報名",
+   "heroNote": "多在春季截止",
+   "anchor": "sec-contest"
+  },
+  {
+   "id": "abroad",
+   "label": "寒假出國",
+   "desc": "一月的工程短期課程，多以英文分組報告收尾",
+   "heroNote": "一月開課、早截止",
+   "anchor": "sec-abroad"
+  }
+ ],
+ "cards": [
+  [
+   "寒假練習",
+   "校園演講會",
+   "國際演講協會",
+   "<p>很多大學有國際演講協會（Toastmasters）英語社團，例會輪流做備稿演講、即席演講和講評，練上台最直接。台大、師大都有，可先去旁聽。</p>",
+   {
+    "chips": [
+     "免費旁聽",
+     "每月兩次"
+    ],
+    "group": "practice",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.toastmasters.org/Find-a-Club/06904798-national-taiwan-normal-university-english-toastmasters"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Toastmasters International</p><p>國際演講協會是以演講與領導訓練為主的非營利組織，例會包含備稿演講、即席演講（Table Topics）與講評。</p><p>臺灣師範大學英語演講會：台北，每月第一、第三個週四晚上 7:15 例會。臺大也有校內 Toastmasters 社團。</p><p>訪客可先免費參觀例會，不必上台，習慣後再決定是否入會。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.toastmasters.org/Find-a-Club/06904798-national-taiwan-normal-university-english-toastmasters\" target=\"_blank\" rel=\"noopener\">NTNU English Toastmasters</a></li><li><a href=\"https://osa_activity.ntu.edu.tw/en/club/detail/sn/0690\" target=\"_blank\" rel=\"noopener\">臺大社團：NTU Toastmasters</a></li></ul>"
+   }
+  ],
+  [
+   "寒假練習",
+   "線上演講會",
+   "國際演講協會",
+   "<p>寒假回家也能練：台灣有全線上的英語演講會，用視訊開會，不限會員身分可旁聽。適合住得遠、想先試試看的人。</p>",
+   {
+    "chips": [
+     "視訊參加",
+     "不限身分"
+    ],
+    "group": "practice",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.toastmasters.org/Find-a-Club/05518097-05518097"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Toastmasters International</p><p>English Conversation Toastmasters Club：屬台灣第 67 區，只在線上開會。</p><p>每月第一、第三個週二晚上 8:00–9:30 例會，7:40 開放進入；對所有人開放，可線上旁聽。</p><p>官網「Find a Club」可依城市找其他分會。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.toastmasters.org/Find-a-Club/05518097-05518097\" target=\"_blank\" rel=\"noopener\">English Conversation Toastmasters Club</a></li><li><a href=\"https://www.toastmasters.org/find-a-club\" target=\"_blank\" rel=\"noopener\">Find a Club</a></li></ul>"
+   }
+  ],
+  [
+   "寒假練習",
+   "冬季學院",
+   "臺灣師範大學",
+   "<p>師大 2026 年寒假辦過全英語的國際永續冬季學院，開放全台大專生跨校修，有學分和雙語結業證書，期末要做英文報告。2027 年是否續辦以學校公告為準。</p>",
+   {
+    "chips": [
+     "可拿學分",
+     "跨校修讀"
+    ],
+    "group": "practice",
+    "more": "<p class=\"cd-source\">詳情｜新聞摘要</p><p>臺灣師範大學 2026 年寒假辦理「國際永續冬季學院」，開放臺灣大學系統三校學生跨校修讀，也開放全台大專院校學生及社會人士；修課可取得 2 學分通識認定及中英雙語結業證書。</p><p>2027 年是否續辦、報名時間，以師大公告為準。</p><p class=\"cd-source\">核對：2026-12-09。資料來自新聞報導，未找到官方課程頁。</p>"
+   }
+  ],
+  [
+   "比賽報名",
+   "德明盃",
+   "德明財經科技大學",
+   "<p>全國大專英語簡報比賽：3–6 人一隊，6–8 分鐘英文簡報，2026 年主題「行銷推廣」。春季報名、六月比賽，寒假剛好組隊寫稿、練台風。</p>",
+   {
+    "chips": [
+     "3–6 人一隊",
+     "6–8 分鐘"
+    ],
+    "group": "contest",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://afldep.takming.edu.tw/p/406-1028-15711,r384.php"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 德明財經科技大學應用外語系</p><p>2026 德明盃全國大專院校英語簡報比賽：具中華民國國籍的大專在學生，每隊 3–6 人；報名至 2026 年 5 月 6 日，上限 20 組，額滿提前截止。</p><p>決賽 2026 年 6 月 3 日在德明伯南館；每隊 6–8 分鐘，主題「Promote it!」，推廣商品、服務、景點或理念。</p><p>簡報與服裝不可透露校名，違者扣分。2027 年辦法以主辦公告為準。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://afldep.takming.edu.tw/p/406-1028-15711,r384.php\" target=\"_blank\" rel=\"noopener\">德明應外系：2026 德明盃</a></li></ul>"
+   }
+  ],
+  [
+   "比賽報名",
+   "國際抗震盃",
+   "國家地震工程研究中心",
+   "<p>土木、建築、營建系大專生四人一隊做耐震模型上振動台，另有結構設計與創意、設計理念展示等獎，要上台講設計。往年夏天前報名、秋天比賽。</p>",
+   {
+    "chips": [
+     "四人一隊",
+     "土木建築營建"
+    ],
+    "group": "contest",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ncree.org/ideers/2025"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國家地震工程研究中心</p><p>抗震盃（IDEERS）大專組：大專土木、建築及營建相關科系在學生，四人一隊。</p><p>獎項：第一名每隊新台幣 20,000 元、第二名 15,000 元、第三名 10,000 元，另設效率比佳作、耐震獎、結構設計與創意獎、設計理念展示獎。</p><p>2025 年場次在 9 月 30 日至 10 月 1 日舉行，報名截止 6 月 20 日；新一屆日期以中心網頁公告為準。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ncree.org/ideers/2025\" target=\"_blank\" rel=\"noopener\">NCREE 抗震盃 2025</a></li></ul>"
+   }
+  ],
+  [
+   "比賽報名",
+   "校內比賽",
+   "各校雙語教學推動中心",
+   "<p>先看自己學校：不少大學的雙語教學推動中心每年辦專業英語簡報比賽，個人 2–4 分鐘就能參加，門檻低、有獎金，適合先練第一場。</p>",
+   {
+    "chips": [
+     "個人參加",
+     "門檻低"
+    ],
+    "group": "contest",
+    "more": "<p class=\"cd-source\">詳情｜各校公告摘要</p><p>以南臺科技大學為例：雙語教學推動中心每年第二學期辦「專業英語簡報比賽」，2026 年為個人賽，每人 2–4 分鐘，可用一頁式或多頁簡報；報名至 4 月 10 日，決賽 5 月 13 日。此比賽只限該校學生。</p><p>其他學校請查本校雙語中心或語言中心公告。</p><p class=\"cd-source\">核對：2026-12-09。</p>"
+   }
+  ],
+  [
+   "寒假出國",
+   "東北大學",
+   "日本東北大學工學部",
+   "<p>工學部辦的十天英文短期課程：分組做專題、參訪企業，最後用英文發表，官方明寫要練解決問題和簡報能力。2026 年 1 月辦過一屆。</p>",
+   {
+    "chips": [
+     "十天",
+     "期末英文發表"
+    ],
+    "group": "abroad",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ied.eng.tohoku.ac.jp/?p=4715"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Tohoku University School of Engineering</p><p>2026 年冬季場：1 月 14–23 日，共 10 天，全英文授課。</p><p>內容：專題式學習、企業參訪（如豐田）、創業講座，最後做期末發表；課程目標包括提升解決問題與簡報能力。</p><p>大學部或研究所學生皆可報名，不限科系，有基礎工程知識較佳。2027 年場次以學校公告為準。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ied.eng.tohoku.ac.jp/?p=4715\" target=\"_blank\" rel=\"noopener\">Tohoku Engineering Short Program Winter 2026</a></li></ul>"
+   }
+  ],
+  [
+   "寒假出國",
+   "普福爾茨海姆",
+   "德國普福爾茨海姆應用科技大學",
+   "<p>兩週的國際工程冬校，2027 年 1 月 2–16 日，修一門課拿 3 學分，學員合住公寓，有德國產業參訪。日期很早，要先確認報名是否還開放。</p>",
+   {
+    "chips": [
+     "兩週",
+     "3 學分"
+    ],
+    "group": "abroad",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://techpf.hs-pforzheim.de/international/incoming/emig_winter_school"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Hochschule Pforzheim</p><p>EMIG Winter School：2027 年 1 月 2–16 日。</p><p>修一門課可得 3 學分，可從所列課程中擇一。</p><p>所有學員同住雙人房合租公寓，課外有德國產業參訪與冬季文化活動。報名截止與費用以官網為準。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://techpf.hs-pforzheim.de/international/incoming/emig_winter_school\" target=\"_blank\" rel=\"noopener\">EMIG Winter School</a></li></ul>"
+   }
+  ],
+  [
+   "寒假出國",
+   "帝國理工",
+   "英國帝國理工學院",
+   "<p>帝國理工有給工程本科生的兩週冬校，例如策略工程冬校，練系統思考與決策，適合想走工程顧問方向的人。日期、費用和英文要求以官網為準。</p>",
+   {
+    "chips": [
+     "兩週",
+     "工程本科生"
+    ],
+    "group": "abroad",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.imperial.ac.uk/continuing-professional-development/short-courses/winter-schools/winterschool/strategic-engineering-winter-school/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Imperial College London</p><p>策略工程冬校（Strategic Engineering Winter School）：對象為本科生，工程、理科或相關科系優先，適合對系統設計、科技策略或管理顧問有興趣者。</p><p>兩週密集課程，走完整套策略工程框架。</p><p>另有設計工程創新冬校等其他冬校；日期、費用與英文要求以官網為準。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.imperial.ac.uk/continuing-professional-development/short-courses/winter-schools/winterschool/strategic-engineering-winter-school/\" target=\"_blank\" rel=\"noopener\">Strategic Engineering Winter School</a></li></ul>"
+   }
+  ]
+ ]
+}

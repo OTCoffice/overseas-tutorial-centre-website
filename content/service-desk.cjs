@@ -137,6 +137,7 @@ const groups=[
       ["語言學校","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
       ["大學語校","/zh/services/north-america-university-esl/","美國、加拿大 72 所大學附設語言中心：每校學費、期程、簽證與選校要點。"],
       ["寒暑校","/zh/summer-school-alliance/","按國家比較暑校、遊學及假期短期項目。"],
+      ["簡報競賽","/zh/services/presentation-engineering-contests/","大學生寒假：英文演講會、全國英語簡報比賽、土木抗震盃與一月工程冬校。"],
       ["研學評估","/zh/services/study-tour-programme-review/","名校參訪、寒暑校及第三方研學的課程、主辦、費用與退款資料比較。"],
       ["藝術駐村","/zh/services/art-study-residency/","14國藝術短課、自費及徵選駐村；按國家查看資格、費用與申請安排。"],
       ["歐洲交換","/zh/services/europe-exchange-support/","交換選校、選課、學分、均分與升碩銜接。"],
