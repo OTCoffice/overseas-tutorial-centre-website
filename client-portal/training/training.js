@@ -4,7 +4,7 @@ const get = id => document.getElementById(id);
 const fillOptions = (select, options) => {
   for (const [value, label] of options) select.add(new Option(label, value));
 };
-const API = '/api/client-training';
+const API = '/api/study-helper?training=1';
 async function request(payload, signal) {
   const response = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload), signal });
   const result = await response.json();

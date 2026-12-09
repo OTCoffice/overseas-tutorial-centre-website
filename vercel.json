@@ -112,6 +112,10 @@
   },
   "rewrites": [
     {
+      "source": "/api/client-training",
+      "destination": "/api/study-helper?training=1"
+    },
+    {
       "source": "/api/client-account/:accountPath*",
       "destination": "/api/client-auth/?path=account"
     },
