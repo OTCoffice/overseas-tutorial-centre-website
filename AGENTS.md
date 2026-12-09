@@ -157,3 +157,10 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 - 收費服務一律要求客戶付款前下載閱讀並**填妥簽名回傳**保密承諾，OTC 會簽後寄回一份；個別客戶另發有姓名的專屬版本時也照此流程。
 - 有 Stripe 付款連結的頁面必須在付款按鈕旁顯示「付款前請先下載閱讀《資料保密承諾》」：渲染或修改這類頁面後執行 `node scripts/apply-pay-note.cjs <頁面路徑>`（可重複執行；generate-site.js 已登記）。
 - 中文共用頁腳 footer-legal 已加「資料保密」連結（site.js 及現有輸出頁）。
+
+## 中文導航與海外書局頁（2026-12-09 使用者確認）
+
+- 中文頁導航統一為：留學服務｜潤學合集｜學習平台（/learning-platform/）｜暑校寒校｜海外書局（/zh/publishing/）｜客戶中心＋搜尋。新建中文頁照此，不再用「課程學習／留學與服務／出版」等舊項。
+- 品牌英文名在頁面上一律寫 **Overseas Publishing House**，不寫 Overseas Publishing。
+- 層級：海外督導 → 海外書局 → 留學導報。首頁「服務資源」下有海外書局板塊（書架＋全部書目／留學導報／版權合作）；學習資源只放導報、出國指南、學習工具。
+- /zh/publishing/ 由 `content/publishing-house.cjs` 產生（書目陣列 B，按書系分頁籤：遠東文庫、文學譯本、專業教材、考牌練習，書系內分小節）。新書上架時在陣列加一行，執行 `node scripts/render-publishing-house.cjs && node scripts/apply-hero-facts.cjs /zh/publishing`，並更新 hero-facts.json 該頁的數目。封面直接引用 Payhip CDN。

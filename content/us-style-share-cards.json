@@ -1489,35 +1489,55 @@
   "slug": "canada-electrician",
   "head": "加拿大電工\n持證上工到永居",
   "en": "Canada Electrician Pathway",
-  "items": ["多數省份強制持證", "學徒・經驗直考", "1 年經驗・CLB 5"]
+  "items": [
+   "多數省份強制持證",
+   "學徒・經驗直考",
+   "1 年經驗・CLB 5"
+  ]
  },
  {
   "route": "/zh/services/canada-working-holiday/",
   "slug": "canada-working-holiday",
   "head": "加拿大打工度假\n開放工簽到永居",
   "en": "Canada Working Holiday",
-  "items": ["台灣韓國 35 歲", "開放工簽・抽籤", "一年經驗轉移民"]
+  "items": [
+   "台灣韓國 35 歲",
+   "開放工簽・抽籤",
+   "一年經驗轉移民"
+  ]
  },
  {
   "route": "/zh/services/canada-pnp/",
   "slug": "canada-pnp",
   "head": "加拿大省提名\n2026 各省怎麼選",
   "en": "Canada Provincial Nominee",
-  "items": ["卑詩醫護技工優先", "亞省要聘書工簽", "安省名額最多"]
+  "items": [
+   "卑詩醫護技工優先",
+   "亞省要聘書工簽",
+   "安省名額最多"
+  ]
  },
  {
   "route": "/zh/services/canada-caregiver/",
   "slug": "canada-caregiver",
   "head": "加拿大護工\n試點暫停怎麼走",
   "en": "Canada Caregiver Pathway",
-  "items": ["試點暫停至 2030", "幼教 TEER 2", "省提名替代路線"]
+  "items": [
+   "試點暫停至 2030",
+   "幼教 TEER 2",
+   "省提名替代路線"
+  ]
  },
  {
   "route": "/zh/services/canada-study-to-pr/",
   "slug": "canada-study-to-pr",
   "head": "加拿大留學轉移民\n2026 怎麼走",
   "en": "Canada Study to PR",
-  "items": ["學籤限額・碩博豁免", "畢業工簽看專業", "一年經驗轉永居"]
+  "items": [
+   "學籤限額・碩博豁免",
+   "畢業工簽看專業",
+   "一年經驗轉永居"
+  ]
  },
  {
   "route": "/zh/services/canada-carpenter/",
@@ -2124,43 +2144,193 @@
    "港新音樂碩士"
   ]
  },
-  {"route": "/zh/subject-planning/gender-media-culture/", "slug": "gender-media-culture", "head": "性別媒體\nLSE 放榜與選校", "en": "Gender, Media and Culture", "items": ["LSE 約 8 週放榜", "45 校碩士博士", "17 項獎學金連結"]},
-  {"route": "/zh/subject-planning/intercultural-studies/", "slug": "intercultural-studies", "head": "跨文化研究", "en": "Intercultural Studies", "items": ["德國英授與雙語碩士", "英國香港一年制", "學費雅思對比"]},
-  {"route": "/zh/subject-planning/uk-fine-art/", "slug": "uk-fine-art", "head": "純藝留學", "en": "Fine Art Master's", "items": ["五大洲 46 所", "一年制與兩年制", "學費與避雷"]},
-  {"route": "/zh/subject-planning/curating-arts-management/", "slug": "curating-arts-management", "head": "策展藝管", "en": "Curating & Arts Management", "items": ["英美歐亞 26 個碩士", "策展・藝管・藝術市場", "錢途與學費"]},
-  {"route": "/zh/subject-planning/uk-veterinary/", "slug": "uk-veterinary", "head": "英國獸醫", "en": "UK Vet Schools", "items": ["11 所獸醫學院", "學費與入學要求", "MMI 面試培訓"]},
-  {"route": "/zh/services/vet-school-interview/", "slug": "vet-school-interview", "head": "獸醫面試", "en": "Vet School Interview", "items": ["按校分類題庫", "MMI 全真模擬", "學員平台練習"]},
-  {"route": "/zh/subject-planning/accounting-finance/", "slug": "accounting-finance", "head": "會計金融", "en": "Accounting & Finance", "items": ["3+1 插班最後一年", "雅思 6.0 可讀院校", "碩士與 ACCA"]},
-  {"route": "/zh/services/uk-top-up/", "slug": "uk-top-up", "head": "英國插班", "en": "UK Top-up Degrees", "items": ["大二或最後一年入學", "雅思 6.0 可讀院校", "申請代辦免費"]},
-  {"route": "/zh/services/canada-blue-collar/", "slug": "canada-blue-collar", "head": "加拿大藍領", "en": "Canadian Trade Pathways", "items": ["打工上工", "證照分類", "技工移民"]},
-  {"route": "/zh/summer-school-alliance/", "slug": "summer-school-alliance", "head": "寒暑校", "en": "Summer & Winter Schools", "items": ["35 個國家與地區", "暑校冬校一起比", "代辦不收代辦費"]},
-  {"route": "/zh/services/us-k12-accompany/", "slug": "us-k12-accompany", "head": "美國陪讀\n孩子讀書看家長身份", "en": "US K-12 for Families", "items": ["家屬簽讀公校免學費", "學生簽只限私校", "回台按年齡編班"]},
-  {"route": "/zh/services/recommendation-letters/", "slug": "recommendation-letters", "head": "推薦信\n按推薦人口吻起草", "en": "Recommendation Letters", "items": ["一頁紙・四五百字", "推薦人審閱後簽名", "港碩・英碩・美碩"]},
-  {"route": "/zh/services/japan-summer-research/", "slug": "japan-summer-research", "head": "日本暑研\n實驗室暑期研究", "en": "Japan Summer Research", "items": ["東大暑研 12/25 截止", "有獎學金・免費住宿", "不設最低成績"]},
-  {"route": "/zh/services/art-portfolio-coaching/", "slug": "art-portfolio-coaching", "head": "藝術作品集\n輔導", "en": "Art & Design Portfolio Coaching", "items": ["想法變畫面", "八大門類導師", "整本總審分版"]},
  {
-   "route": "/zh/language-school-alliance/",
-   "slug": "language-school-alliance",
-   "head": "語校聯盟",
-   "en": "Language School Alliance · 17 Countries",
-   "items": [
-     "17 國語校目錄",
-     "官方簽證入口",
-     "合作學校免費代辦"
-   ]
+  "route": "/zh/subject-planning/gender-media-culture/",
+  "slug": "gender-media-culture",
+  "head": "性別媒體\nLSE 放榜與選校",
+  "en": "Gender, Media and Culture",
+  "items": [
+   "LSE 約 8 週放榜",
+   "45 校碩士博士",
+   "17 項獎學金連結"
+  ]
  },
  {
-   "route": "/zh/study-planning/ucl-slade-fine-art/",
-   "slug": "ucl-slade-fine-art",
-   "head": "Slade 純藝術",
-   "en": "UCL Fine Art BA / BFA",
-   "items": [
-     "作品集格式",
-     "攝影媒介",
-     "A-level 選科"
-   ]
+  "route": "/zh/subject-planning/intercultural-studies/",
+  "slug": "intercultural-studies",
+  "head": "跨文化研究",
+  "en": "Intercultural Studies",
+  "items": [
+   "德國英授與雙語碩士",
+   "英國香港一年制",
+   "學費雅思對比"
+  ]
  },
- {"route": "/zh/services/vocational-quals-hong-kong/", "slug": "vocational-quals-hong-kong", "head": "職資升港\nOTHM・NCC 等", "en": "Other Qualifications · HK Universities", "items": ["八大點名與否", "個別考慮怎樣申", "附官方原文連結"]},
+ {
+  "route": "/zh/subject-planning/uk-fine-art/",
+  "slug": "uk-fine-art",
+  "head": "純藝留學",
+  "en": "Fine Art Master's",
+  "items": [
+   "五大洲 46 所",
+   "一年制與兩年制",
+   "學費與避雷"
+  ]
+ },
+ {
+  "route": "/zh/subject-planning/curating-arts-management/",
+  "slug": "curating-arts-management",
+  "head": "策展藝管",
+  "en": "Curating & Arts Management",
+  "items": [
+   "英美歐亞 26 個碩士",
+   "策展・藝管・藝術市場",
+   "錢途與學費"
+  ]
+ },
+ {
+  "route": "/zh/subject-planning/uk-veterinary/",
+  "slug": "uk-veterinary",
+  "head": "英國獸醫",
+  "en": "UK Vet Schools",
+  "items": [
+   "11 所獸醫學院",
+   "學費與入學要求",
+   "MMI 面試培訓"
+  ]
+ },
+ {
+  "route": "/zh/services/vet-school-interview/",
+  "slug": "vet-school-interview",
+  "head": "獸醫面試",
+  "en": "Vet School Interview",
+  "items": [
+   "按校分類題庫",
+   "MMI 全真模擬",
+   "學員平台練習"
+  ]
+ },
+ {
+  "route": "/zh/subject-planning/accounting-finance/",
+  "slug": "accounting-finance",
+  "head": "會計金融",
+  "en": "Accounting & Finance",
+  "items": [
+   "3+1 插班最後一年",
+   "雅思 6.0 可讀院校",
+   "碩士與 ACCA"
+  ]
+ },
+ {
+  "route": "/zh/services/uk-top-up/",
+  "slug": "uk-top-up",
+  "head": "英國插班",
+  "en": "UK Top-up Degrees",
+  "items": [
+   "大二或最後一年入學",
+   "雅思 6.0 可讀院校",
+   "申請代辦免費"
+  ]
+ },
+ {
+  "route": "/zh/services/canada-blue-collar/",
+  "slug": "canada-blue-collar",
+  "head": "加拿大藍領",
+  "en": "Canadian Trade Pathways",
+  "items": [
+   "打工上工",
+   "證照分類",
+   "技工移民"
+  ]
+ },
+ {
+  "route": "/zh/summer-school-alliance/",
+  "slug": "summer-school-alliance",
+  "head": "寒暑校",
+  "en": "Summer & Winter Schools",
+  "items": [
+   "35 個國家與地區",
+   "暑校冬校一起比",
+   "代辦不收代辦費"
+  ]
+ },
+ {
+  "route": "/zh/services/us-k12-accompany/",
+  "slug": "us-k12-accompany",
+  "head": "美國陪讀\n孩子讀書看家長身份",
+  "en": "US K-12 for Families",
+  "items": [
+   "家屬簽讀公校免學費",
+   "學生簽只限私校",
+   "回台按年齡編班"
+  ]
+ },
+ {
+  "route": "/zh/services/recommendation-letters/",
+  "slug": "recommendation-letters",
+  "head": "推薦信\n按推薦人口吻起草",
+  "en": "Recommendation Letters",
+  "items": [
+   "一頁紙・四五百字",
+   "推薦人審閱後簽名",
+   "港碩・英碩・美碩"
+  ]
+ },
+ {
+  "route": "/zh/services/japan-summer-research/",
+  "slug": "japan-summer-research",
+  "head": "日本暑研\n實驗室暑期研究",
+  "en": "Japan Summer Research",
+  "items": [
+   "東大暑研 12/25 截止",
+   "有獎學金・免費住宿",
+   "不設最低成績"
+  ]
+ },
+ {
+  "route": "/zh/services/art-portfolio-coaching/",
+  "slug": "art-portfolio-coaching",
+  "head": "藝術作品集\n輔導",
+  "en": "Art & Design Portfolio Coaching",
+  "items": [
+   "想法變畫面",
+   "八大門類導師",
+   "整本總審分版"
+  ]
+ },
+ {
+  "route": "/zh/language-school-alliance/",
+  "slug": "language-school-alliance",
+  "head": "語校聯盟",
+  "en": "Language School Alliance · 17 Countries",
+  "items": [
+   "17 國語校目錄",
+   "官方簽證入口",
+   "合作學校免費代辦"
+  ]
+ },
+ {
+  "route": "/zh/study-planning/ucl-slade-fine-art/",
+  "slug": "ucl-slade-fine-art",
+  "head": "Slade 純藝術",
+  "en": "UCL Fine Art BA / BFA",
+  "items": [
+   "作品集格式",
+   "攝影媒介",
+   "A-level 選科"
+  ]
+ },
+ {
+  "route": "/zh/services/vocational-quals-hong-kong/",
+  "slug": "vocational-quals-hong-kong",
+  "head": "職資升港\nOTHM・NCC 等",
+  "en": "Other Qualifications · HK Universities",
+  "items": [
+   "八大點名與否",
+   "個別考慮怎樣申",
+   "附官方原文連結"
+  ]
+ },
  {
   "route": "/zh/services/presentation-engineering-contests/",
   "slug": "presentation-engineering-contests",
@@ -2203,6 +2373,17 @@
    "76 所院校",
    "QS 排名・學費",
    "六種視圖"
+  ]
+ },
+ {
+  "route": "/zh/publishing/",
+  "slug": "publishing-house",
+  "head": "海外書局",
+  "en": "Overseas Publishing House",
+  "items": [
+   "遠東文庫・文學譯本",
+   "專業教材・考牌指南",
+   "Kindle・Payhip 上架"
   ]
  }
 ]

@@ -1,4 +1,12 @@
 {
+ "/zh/publishing": [
+  {"tab": "far", "value": "遠東文庫", "count": "10 種", "note": "博德亞洲、美洲旅行文獻"},
+  {"tab": "lit", "value": "文學譯本", "count": "10 種", "note": "威爾斯、康拉德、吉爾曼等"},
+  {"tab": "edu", "value": "專業教材", "count": "12 項", "note": "專業英語、商管、預科"},
+  {"tab": "exam", "value": "考牌練習", "count": "8 項", "note": "英國牌照指南、練習 App"},
+  {"href": "#herald", "value": "留學導報", "note": "書局下屬教育欄目"},
+  {"href": "#licensing", "value": "版權合作", "note": "授權、轉載、合作出版"}
+ ],
  "/zh/about": [
   {
    "label": "主要業務",
