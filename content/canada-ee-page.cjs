@@ -7,7 +7,7 @@ module.exports = (a, o = {}) => {
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, op, inner, c) => op + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
   const sub = a.path !== HUB;
-  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/immigration-alliance/">移民聯盟</a> / <a href="/zh/immigration-alliance/canada/">加拿大</a> / ' + (sub ? `<a href="${HUB}">加拿大EE</a> / ` : ''));
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/runxue/">潤學合集</a> / ' + (sub ? `<a href="${HUB}">加拿大EE</a> / ` : ''));
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', `<a class="page-parent-link" href="${sub ? HUB : '/zh/immigration-alliance/canada/'}">`);
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = a.tabs.map(t => ({ id: t, label: t }));

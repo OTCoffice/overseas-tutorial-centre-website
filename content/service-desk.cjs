@@ -112,18 +112,10 @@ const groups=[
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
       ["學簽資金","/zh/services/australia-student-visa-funds/","學生簽證 500：資金金額、親屬出資、存款流水與證明材料。"],
-      ["澳洲491","/zh/services/australia-491-planning/","地區技術簽證、州提名、191永居條件與行政支援。"],
-      ["澳洲藍領","/zh/services/australia-blue-collar/","技職方向、培訓、技能評估與考牌；電工詳頁及焊工資料。"],
-      ["波蘭居留","/zh/services/poland-work-residence-support/","工作許可、臨時居留、審理時間與文件及進度支援。"],
-      ["德國自僱","/zh/services/germany-freelance-residence/","申請資格、合作意向書、材料、費用及獨立收費諮詢。"],
       ["轉技人國","/zh/services/japan-gijinkoku-change/","日本留學轉技人國：審查天數、特例期間、文件與手數料。"],
       ["求職簽證","/zh/services/graduate-job-search-visas/","英國 HPI、荷蘭求職年與日本 J-Find：學歷資格、期限及申請準備。"],
       ["獅城工簽","/zh/services/singapore-work-pass-support/","EP、S Pass、雇主條件、薪資門檻及申請流程。"],
-      ["第二護照","/zh/services/caribbean-citizenship/","安提瓜和巴布達、多米尼克、格林納達官方方案與申請協調。"],
-      ["愛爾蘭護工","/zh/services/ireland-care-worker/","愛爾蘭醫護助理及居家照護工作許可：年薪門檻、雇主擔保、Stamp 4 與入籍。"],
-      ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"],
-      ["加拿大省提名","/zh/services/canada-pnp/","全國目標 91,500；安省 14,119、亞省 6,603、卑詩 6,254 名額；卑詩改為醫護、托兒、建築技工優先，學生類別取消；亞省機會類別要有效工簽和亞省聘書。"],
-      ["加拿大護工","/zh/services/canada-caregiver/","兩個居家護工試點自 2026 年 3 月 31 日起暫停收件至 2030 年 3 月 30 日；改走幼教（TEER 2）、護理助理、卑詩托兒及醫護省提名等替代路線。"]
+      ["第二護照","/zh/services/caribbean-citizenship/","安提瓜和巴布達、多米尼克、格林納達官方方案與申請協調。"]
     ]],
     ["work-exchange","短期工作",[
       ["打工度假","/zh/work-travel-alliance/","按地區查閱各國打工度假、青年流動、暑期工作交流及行前服務。"],
