@@ -4937,6 +4937,14 @@
    "note": "選科、年齡、續簽"
   }
  ],
+ "/zh/services/korea-transfer-application": [
+  {"href": "#sec-brochure", "value": "簡章精選", "count": "4 所", "note": "已核對最近一期插班簡章"},
+  {"href": "#sec-seoul-top", "value": "首爾名校", "count": "8 所", "note": "QS 前 700，競爭較大"},
+  {"href": "#sec-seoul-more", "value": "首爾其他", "count": "7 所", "note": "排名中段或專業見長"},
+  {"href": "#sec-capital", "value": "京畿仁川", "count": "6 所", "note": "首爾周邊，通勤一小時內"},
+  {"href": "#sec-regional-national", "value": "地方國立", "count": "10 所", "note": "學費低，國立據點大學"},
+  {"href": "#sec-regional-private", "value": "地方私立", "count": "4 所", "note": "錄取較寬，生活費低"}
+ ],
  "/zh/services/korea-exchange-support": [
   {
    "tab": "routes",

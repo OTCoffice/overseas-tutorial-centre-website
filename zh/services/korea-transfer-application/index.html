@@ -28,7 +28,43 @@
   <meta name="twitter:image:alt" content="韓國插班">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Overseas Tutorial Centre Ltd","legalName":"Overseas Tutorial Centre Ltd","alternateName":["Overseas Tutorial Centre (OTC)","海外督導","Overseas Publishing House"],"description":"Overseas Tutorial Centre Ltd (OTC) / 海外督導 is a UK education consulting, international curriculum tutoring, study app and bilingual publishing provider.","url":"https://overseasuk.com","email":"office@overseasuk.com","telephone":"+447947991572","address":{"@type":"PostalAddress","streetAddress":"3/F Overseas Education, 207 Regent Street","addressLocality":"London","postalCode":"W1B 3HH","addressCountry":"GB"},"contactPoint":{"@type":"ContactPoint","contactType":"Customer support","email":"office@overseasuk.com","telephone":"+447947991572"}}</script>
   <link rel="stylesheet" href="../../../styles.css?v=zh-mobile-workbench-20260602f">
-<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
+<style id="hero-facts-css">
+html:root body:is(body,#otc-compact-layout) #hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-content:stretch}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:6px!important;padding:14px 16px!important;min-height:0!important;text-decoration:none!important;color:#f9f6ee!important;transition:background .2s}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact) .hf-more{display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a::before{content:none!important;display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-label{font-size:11px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:.08em;color:rgba(249,246,238,.78)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-family:inherit;font-size:12px!important;line-height:1.4!important;font-weight:700!important;color:#fff!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value .hf-count{font-size:inherit!important;font-weight:400!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-note{font-size:11px!important;line-height:1.45!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points{display:block!important;margin:0!important;padding:0!important;list-style:none!important;font-size:12px!important;line-height:1.55!important;color:rgba(249,246,238,.9)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li{margin:0!important;padding:0 0 0 10px!important;position:relative;list-style:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li::before{content:"";position:absolute;left:0;top:.65em;width:4px;height:4px;border-radius:50%;background:#e8b84b}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-points{color:#3d4640!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-more{font-size:12px!important;line-height:1.4!important;color:#e8b84b!important;font-weight:700!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a:hover .hf-more,html:root body:is(body,#otc-compact-layout) #hero-facts>a:focus-visible .hf-more{text-decoration:underline}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(4,minmax(0,1fr))!important;margin:12px 0 4px}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a{color:#29332e!important;border-left:4px solid #d7ad55;background:rgba(215,173,85,.14);border-radius:4px;padding:10px 12px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(2){border-left-color:#5b9a88;background:rgba(91,154,136,.14)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(3){border-left-color:#d85c3b;background:rgba(216,92,59,.12)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(4){border-left-color:#7e8faf;background:rgba(126,143,175,.16)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-label{color:#5d665f!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{color:#1b263d!important;font-size:16px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-note{color:#58615a!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-more{color:#74333a!important;font-size:11px!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{font-size:14px!important}}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-size:12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts>a{padding:10px 12px!important}}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite) .hf-value{font-size:11px!important;font-weight:600!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a{border-left:0!important;position:relative!important;padding-left:14px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a::before{content:""!important;display:block!important;position:absolute!important;left:0!important;top:12px!important;width:2px!important;height:11px!important;background:#ae9340!important;border-radius:1px}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+2)::before{background:#5b9a88!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
+</style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
 </head>
 <body class="korea-transfer-page">
 
@@ -56,50 +92,295 @@
 
 
 
-<section class="otc-auto-hero" aria-label="韓國插班"><div class="oah-in"><p class="oah-kicker">OTC · 韓國留學</p><h1>韓國插班</h1><p class="oah-sub">學士編入 · 院校簡章與讀碩比較</p><p class="oah-desc">按已讀學期與學分判斷可插年級，先查各校簡章，再比較插班與直接讀碩。</p><div class="oah-actions"><a class="oah-btn oah-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="oah-btn oah-back" href="/zh/services/" title="返回上級：服務總台">← 返回上級</a><a class="oah-btn oah-dir" href="/zh/site-directory/">全站目錄</a></div><p class="oah-links"><a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea ↗</a></p></div><div class="oah-stripes" aria-hidden="true"><i></i><i></i></div></section><main class="em-directory cd" id="directory">
+<section class="otc-auto-hero" aria-label="韓國插班"><div class="oah-in has-facts"><div class="oah-main"><p class="oah-kicker">OTC · 韓國留學</p><h1>韓國插班</h1><p class="oah-sub">學士編入 · 院校簡章與讀碩比較</p><p class="oah-desc">按已讀學期與學分判斷可插年級，先查各校簡章，再比較插班與直接讀碩。右上角「QS 2027 第 N」為 QS 世界大學綜合排名；學費為外國人每學期本科學費（韓元，₩100 萬約人民幣 5,000 元）。</p><div class="oah-actions"><a class="oah-btn oah-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="oah-btn oah-back" href="/zh/services/" title="返回上級：服務總台">← 返回上級</a><a class="oah-btn oah-dir" href="/zh/site-directory/">全站目錄</a></div><p class="oah-links"><a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea ↗</a></p></div><aside class="service-hero-panel oah-facts hf-compact" id="hero-facts" aria-label="重點數字"><a href="#sec-brochure"><strong class="hf-value">簡章精選<span class="hf-count">（4 所）</span></strong><span class="hf-note">已核對最近一期插班簡章</span><span class="hf-more">查看 →</span></a><a href="#sec-seoul-top"><strong class="hf-value">首爾名校<span class="hf-count">（8 所）</span></strong><span class="hf-note">QS 前 700，競爭較大</span><span class="hf-more">查看 →</span></a><a href="#sec-seoul-more"><strong class="hf-value">首爾其他<span class="hf-count">（7 所）</span></strong><span class="hf-note">排名中段或專業見長</span><span class="hf-more">查看 →</span></a><a href="#sec-capital"><strong class="hf-value">京畿仁川<span class="hf-count">（6 所）</span></strong><span class="hf-note">首爾周邊，通勤一小時內</span><span class="hf-more">查看 →</span></a><a href="#sec-regional-national"><strong class="hf-value">地方國立<span class="hf-count">（10 所）</span></strong><span class="hf-note">學費低，國立據點大學</span><span class="hf-more">查看 →</span></a><a href="#sec-regional-private"><strong class="hf-value">地方私立<span class="hf-count">（4 所）</span></strong><span class="hf-note">錄取較寬，生活費低</span><span class="hf-more">查看 →</span></a></aside></div><div class="oah-stripes" aria-hidden="true"><i></i><i></i></div></section><main class="em-directory cd" id="directory">
 
 
-<div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="seoul" aria-pressed="false">首爾</button><button type="button" data-subject="regional" aria-pressed="false">地方</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="院校、年級、TOPIK"></div>
+<div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="seoul" aria-pressed="false">首爾</button><button type="button" data-subject="capital" aria-pressed="false">京畿仁川</button><button type="button" data-subject="regional" aria-pressed="false">地方</button><button type="button" data-subject="tour" aria-pressed="false">旅遊酒店</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="院校、年級、TOPIK"></div>
 <div class="em-refine"><select id="em-fund" aria-label="資助類型" hidden><option value="all">全部</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
-<p class="em-tip"><strong>已有學士、目標是碩士？</strong>插班通常是讀第二學士，先看下方「讀碩比較」。</p>
-<div class="em-count"><h2>院校簡章</h2><span role="status" aria-live="polite"><b id="em-count">4</b> / 4 所院校（精選，非完整名單）</span></div>
-<div class="em-grid"><article class="cd-card" id="kwangwoon" data-subject="seoul" data-status="closed">
-<div class="cd-top"><span class="cd-region">首爾 · 蘆原區</span><span class="cd-badge">2026 秋季</span></div>
+<p class="em-tip"><strong>旅遊管理專科生：</strong>對口學校看「旅遊酒店」：慶熙、世宗的酒店觀光學院最強，京畿大學觀光是老牌，預算緊可看濟州、嘉泉。<strong>已有學士？</strong>插班是讀第二學士，先看下方「讀碩比較」。</p>
+<div class="em-count"><h2>院校簡章</h2><span role="status" aria-live="polite"><b id="em-count">39</b> / 39 所院校（非完整名單）</span></div>
+<section class="km-sec" id="sec-brochure"><div class="km-sec-h"><h3>簡章精選</h3><span>已核對最近一期插班簡章 · 4 所</span></div><div class="em-grid"><article class="cd-card" id="kwangwoon" data-subject="seoul" data-status="closed">
+<div class="cd-top"><span class="cd-region">韓國插班</span><span class="cd-badge">2026 秋季</span></div>
 <h3>光云大學 <span>外國人插班（大二至大四）</span></h3>
-<div class="cd-chips"><span>插大二／大三／大四</span><span>上期已截止</span></div>
+
 <p class="cd-desc">四年制大學讀滿 1 年（25 學分）可插大二、讀滿 2 年（60 學分）可插大三；三年制專科畢業 80 學分以上可插大四。</p>
 <dl class="em-facts"><div><dt>背景</dt><dd>專科畢業或四年制在讀；本人及父母外國籍</dd></div><div><dt>語言</dt><dd>TOPIK 3 級或校內筆試；未過可選有條件錄取</dd></div></dl>
 <p class="em-deadline"><b>申請期</b> 2026 秋季：第一批 4/2–4/16、第二批 5/26–6/12（已截止）</p>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 插班簡章</p><h4>年級與學分</h4><p>大二：專科畢業，或四年制全日制大學讀滿 1 年並修 25 學分以上；大三：專科畢業，或讀滿 2 年並修 60 學分以上；大四：三年制專科畢業且 80 學分以上。部分學系只開放指定年級。</p><h4>語言與有條件錄取</h4><p>韓語授課須符合 TOPIK 條件或通過校內筆試；未通過可選有條件錄取，先修韓語、下學期達標後入讀，但不能轉 D-2，保留期最長兩年。畢業須 TOPIK 4 級。</p><h4>費用參考</h4><p>報名費 130,000 韓元；2026 年學費每學期約 404 萬至 525 萬韓元（按學院）；須有 2,000 萬韓元以上存款證明。</p><p class="cd-source">核對：2026-11-29。以下為官方簡章相關內容的中文摘要，非官方譯文；新一期以校方公告為準。</p><ul class="em-sources"><li><a href="https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf" target="_blank" rel="noopener">光云大學 2026 秋季外國人招生簡章（中文）</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf" target="_blank" rel="noopener" aria-label="光云大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="korea-sejong" data-subject="regional" data-status="closed">
-<div class="cd-top"><span class="cd-region">世宗市 · 世宗校區</span><span class="cd-badge">後期招生</span></div>
+<div class="cd-top"><span class="cd-region">韓國插班</span><span class="cd-badge">後期招生</span></div>
 <h3>高麗大學 <span>世宗校區外國人插班</span></h3>
-<div class="cd-chips"><span>插大二／大三</span><span>上期已截止</span></div>
+
 <p class="cd-desc">四年制讀滿 2 年（4 學期）且修滿畢業學分 50% 可插大三；讀滿 1 年、修 25% 可插大二；專科畢業或應屆亦可申請。</p>
 <dl class="em-facts"><div><dt>背景</dt><dd>分「本人及父母外國籍」與「僅本人外國籍」；雙重國籍不可</dd></div><div><dt>語言</dt><dd>大三：TOPIK 3 級、KLIP 3 級或英語成績等擇一</dd></div></dl>
 <p class="em-deadline"><b>申請期</b> 上一期（2025 後期）4/14–5/7，7/4 放榜；新一期待公告</p>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 插班簡章</p><h4>年級與學分</h4><p>大三：四年制大學讀滿 4 學期並修滿學位最低學分 50%，或 2–3 年制專科畢業／應屆；大二：讀滿 2 學期並修 25%，或專科畢業／應屆。</p><h4>國籍與學歷</h4><p>本人及父母均外國籍者，須完成相當韓國 12 年的正規教育；僅本人外國籍者須在海外完成 12 年教育並另交材料。GED、在家教育等不算正規教育。</p><h4>語言</h4><p>大三可用 TOPIK 3 級以上、KLIP 3 級、世宗學堂中級、TOEFL／IELTS 或全程韓英語授課高中證明擇一；未有 TOPIK 4 級者須在畢業前取得（數位經營專業要 6 級）。</p><h4>費用與材料</h4><p>報名費 150,000 韓元；須交教授推薦信、前校全部成績單、在讀或畢業證明，3 個月內簽發並辦 Apostille 或領事認證。</p><p class="cd-source">核對：2026-11-29。以下為官方簡章相關內容的中文摘要，非官方譯文；新一期以校方公告為準。</p><ul class="em-sources"><li><a href="https://siae.korea.ac.kr/bbs/siae/538/166142/download.do" target="_blank" rel="noopener">高麗大學世宗校區 2025 後期外國人插班簡章</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://siae.korea.ac.kr/bbs/siae/538/166142/download.do" target="_blank" rel="noopener" aria-label="高麗大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="sahmyook" data-subject="seoul" data-status="closed">
-<div class="cd-top"><span class="cd-region">首爾 · 蘆原區</span><span class="cd-badge">三輪招生</span></div>
+<div class="cd-top"><span class="cd-region">韓國插班</span><span class="cd-badge">三輪招生</span></div>
 <h3>三育大學 <span>外國人插班（含雙語學系）</span></h3>
-<div class="cd-chips"><span>插大二／大三／大四</span><span>上期已截止</span></div>
+
 <p class="cd-desc">專科讀滿 2 學期或四年制讀滿 1 年可插大二；四年制讀滿 2 年可插大三；三年制專科畢業可插大四。100% 書面審查。</p>
 <dl class="em-facts"><div><dt>背景</dt><dd>本人及父母外國籍；GED、在家教育不承認</dd></div><div><dt>語言</dt><dd>一般 TOPIK 3 級；護理、物理治療 4 級；幼教 5 級；雙語學系免 TOPIK</dd></div></dl>
 <p class="em-deadline"><b>申請期</b> 2025：4/15–30、6/3–18、7/2–16 三輪（已截止）</p>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 插班簡章</p><h4>年級</h4><p>大二：專科讀滿 2 學期，或四年制讀滿 1 年；大三：專科讀滿 4 學期，或四年制讀滿 2 年；大四：三年制專科畢業，或四年制讀滿 3 年。英文、動物資源等學系只收大二、大三。</p><h4>語言</h4><p>韓語授課一般學系 TOPIK 3 級；藝術設計、體育等 2 級；物理治療、護理 4 級；幼兒教育 5 級。可用校內 SU-TOPIK 或指定韓語課程代替。英語授課看 TOEFL iBT 71、IELTS 5.5 等；雙語學系不要求 TOPIK。</p><h4>財力與審查</h4><p>存款 2,000 萬韓元以上（雙語學系 2 萬美元），證明須於網申開始前 30 天內簽發；書面審查，正本須親身遞交。物理治療、護理只收 3 月入學。</p><p class="cd-source">核對：2026-11-29。以下為官方簡章相關內容的中文摘要，非官方譯文；新一期以校方公告為準。</p><ul class="em-sources"><li><a href="https://iie.syu.ac.kr/admission/undergraduate" target="_blank" rel="noopener">三育大學國際教育院 本科招生</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://iie.syu.ac.kr/admission/undergraduate" target="_blank" rel="noopener" aria-label="三育大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="kyunghee" data-subject="seoul" data-status="upcoming">
-<div class="cd-top"><span class="cd-region">首爾 · 東大門區／京畿龍仁</span><span class="cd-badge">2027 春季</span></div>
+<div class="cd-top"><span class="cd-region">韓國插班</span><span class="cd-badge">2027 春季</span></div>
 <h3>慶熙大學 <span>外國人新生與插班</span></h3>
-<div class="cd-chips"><span>年級按簡章</span><span>待核簡章</span></div>
+<div class="cd-chips"><span>待核簡章</span></div>
 <p class="cd-desc">國際招生頁已上載 2027 學年第 1 學期外國人新生與插班招生簡章（案）；年級、學分與語言條件須按正式簡章核對。</p>
 <dl class="em-facts"><div><dt>背景</dt><dd>按正式簡章核對</dd></div><div><dt>語言</dt><dd>按正式簡章核對（校方另接受指定語學堂結業）</dd></div></dl>
 <p class="em-deadline"><b>申請期</b> 2027 春季（3 月）入學；日期見簡章（案）</p>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 插班簡章</p><h4>目前狀態</h4><p>校方國際招生頁列出「2027 學年第 1 學期學部外國人新·插班招生簡章（案）」PDF；屬草案，正式版公布後再核對年級、學分、語言及截止日。</p><h4>聯絡</h4><p>首爾校區 admission@khu.ac.kr；國際校區 ciss_gc@khu.ac.kr。</p><p class="cd-source">核對：2026-11-29。以下為官方簡章相關內容的中文摘要，非官方譯文；新一期以校方公告為準。</p><ul class="em-sources"><li><a href="https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020" target="_blank" rel="noopener">慶熙大學國際招生 招生簡章頁</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020" target="_blank" rel="noopener" aria-label="慶熙大學 官方說明">官方說明</a></div>
-</article></div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
+</article></div></section><section class="km-sec" id="sec-seoul-top"><div class="km-sec-h"><h3>首爾名校</h3><span>QS 前 700，競爭較大 · 8 所</span></div><div class="km-grid"><article class="cd-card cd-mini" id="sch-1" data-subject="seoul" data-tour="1" data-status="all">
+<div class="km-top"><span class="km-loc">首爾東大門區 Seoul｜國際校區 京畿龍仁 Yongin</span><span class="km-qs">QS 2027 第 309</span></div>
+<h3 class="km-zh">慶熙大學</h3><p class="km-en">Kyung Hee University</p>
+<p class="km-tag tour">酒店觀光</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩497.7–671.8 萬／學期（2026 秋）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 3 級；英授學系看英語成績</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+<p class="km-note">設酒店觀光學院（College of Hotel &amp; Tourism Management），另有英語授課的全球酒店觀光管理學系。</p>
+<div class="cd-btns"><a class="cd-p" href="https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020" target="_blank" rel="noopener" aria-label="慶熙大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-2" data-subject="seoul" data-tour="1" data-status="all">
+<div class="km-top"><span class="km-loc">首爾廣津區 Gwangjin-gu, Seoul</span><span class="km-qs">QS 2027 第 398</span></div>
+<h3 class="km-zh">世宗大學</h3><p class="km-en">Sejong University</p>
+<p class="km-tag tour">酒店觀光</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩466.9 萬／學期（人文、酒店觀光，2026）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 3 級起（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+<p class="km-note">設酒店觀光經營學院（College of Hospitality and Tourism Management），含酒店觀光餐飲經營、全球烹飪。</p>
+<div class="cd-btns"><a class="cd-p" href="https://en.sejong.ac.kr/eng/academics/Undergraduate_School.do" target="_blank" rel="noopener" aria-label="世宗大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-3" data-subject="seoul" data-tour="1" data-status="all">
+<div class="km-top"><span class="km-loc">首爾城東區 Seongdong-gu, Seoul</span><span class="km-qs">QS 2027 第 155</span></div>
+<h3 class="km-zh">漢陽大學</h3><p class="km-en">Hanyang University</p>
+<p class="km-tag tour">觀光學部</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩527.9 萬／學期（人文社科，2026 秋）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>多數學系 TOPIK 4 級</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+<p class="km-note">社會科學學院設觀光學部（Division of Tourism）；部分學系不收插班。</p>
+<div class="cd-btns"><a class="cd-p" href="https://www.hanyang.ac.kr/web/eng" target="_blank" rel="noopener" aria-label="漢陽大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-4" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾銅雀區 Dongjak-gu, Seoul</span><span class="km-qs">QS 2027 第 432</span></div>
+<h3 class="km-zh">中央大學</h3><p class="km-en">Chung-Ang University</p>
+<p class="km-tag">傳媒影視</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（按學院）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 4 級（設計等 3 級）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://oia.cau.ac.kr/bbs/board.php?tbl=bbs65" target="_blank" rel="noopener" aria-label="中央大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-5" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾西大門區 Seodaemun-gu, Seoul</span><span class="km-qs">QS 2027 第 488</span></div>
+<h3 class="km-zh">梨花女子大學</h3><p class="km-en">Ewha Womans University</p>
+<p class="km-tag">女子大學</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 ₩464–643 萬／學期（二年級起，2026 秋）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）；只收女生</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf" target="_blank" rel="noopener" aria-label="梨花女子大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-6" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾中區 Jung-gu, Seoul</span><span class="km-qs">QS 2027 第 520</span></div>
+<h3 class="km-zh">東國大學</h3><p class="km-en">Dongguk University</p>
+<p class="km-tag">影視藝術</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩468.9 萬（人文社科，2026）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 3 級</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.dongguk.edu/eng" target="_blank" rel="noopener" aria-label="東國大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-7" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾東大門區 Seoul｜全球校區 京畿龍仁</span><span class="km-qs">QS 2027 第 620</span></div>
+<h3 class="km-zh">韓國外國語大學</h3><p class="km-en">Hankuk University of Foreign Studies</p>
+<p class="km-tag">語言區域</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩429.8–539.4 萬／學期（2026 秋）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 3 級；國際學系英語授課</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://international.hufs.ac.kr" target="_blank" rel="noopener" aria-label="韓國外國語大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-8" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾廣津區 Gwangjin-gu, Seoul</span><span class="km-qs">QS 2027 第 683</span></div>
+<h3 class="km-zh">建國大學</h3><p class="km-en">Konkuk University</p>
+<p class="km-tag">商科</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩476.8–715.3 萬（首學期，另入學費 ₩18.7 萬，2026）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 或校內韓語考試</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://ciss.konkuk.ac.kr" target="_blank" rel="noopener" aria-label="建國大學 官方說明">官方說明</a></div>
+</article></div></section><section class="km-sec" id="sec-seoul-more"><div class="km-sec-h"><h3>首爾其他</h3><span>排名中段或專業見長 · 7 所</span></div><div class="km-grid"><article class="cd-card cd-mini" id="sch-9" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾東大門區 Dongdaemun-gu, Seoul</span><span class="km-qs">QS 2027 第 851–900</span></div>
+<h3 class="km-zh">首爾市立大學</h3><p class="km-en">University of Seoul</p>
+<p class="km-tag">公立平價</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">工學 ₩284.8 萬／學期（外國人，2026）；人文更低</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="http://oia.uos.ac.kr" target="_blank" rel="noopener" aria-label="首爾市立大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-10" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾城北區 Seongbuk-gu, Seoul</span><span class="km-qs">QS 2027 第 1001–1200</span></div>
+<h3 class="km-zh">國民大學</h3><p class="km-en">Kookmin University</p>
+<p class="km-tag">設計汽車</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 ₩431–635 萬／學期（第三方）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 3 級起（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://english.kookmin.ac.kr" target="_blank" rel="noopener" aria-label="國民大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-11" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾蘆原區 Nowon-gu, Seoul</span><span class="km-qs">QS 2027 第 1001–1200</span></div>
+<h3 class="km-zh">首爾科學技術大學</h3><p class="km-en">Seoul National University of Science and Technology</p>
+<p class="km-tag">國立理工</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://en.seoultech.ac.kr" target="_blank" rel="noopener" aria-label="首爾科學技術大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-12" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾龍山區 Yongsan-gu, Seoul</span><span class="km-qs">QS 2027 第 1201–1400</span></div>
+<h3 class="km-zh">淑明女子大學</h3><p class="km-en">Sookmyung Women&#39;s University</p>
+<p class="km-tag">女子大學</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 ₩510–699 萬／學期（第三方）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標；只收女生</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://e.sookmyung.ac.kr" target="_blank" rel="noopener" aria-label="淑明女子大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-13" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾城北區 Seongbuk-gu, Seoul</span><span class="km-qs">QS 2027 第 1201–1400</span></div>
+<h3 class="km-zh">誠信女子大學</h3><p class="km-en">Sungshin Women&#39;s University</p>
+<p class="km-tag">女子大學</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標；只收女生</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.sungshin.ac.kr" target="_blank" rel="noopener" aria-label="誠信女子大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-14" data-subject="seoul" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">首爾麻浦區 Mapo-gu, Seoul</span><span class="km-qs">QS 2027 第 1401+</span></div>
+<h3 class="km-zh">弘益大學</h3><p class="km-en">Hongik University</p>
+<p class="km-tag">美術設計</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（美術設計較高）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標；美術類另看作品</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.hongik.ac.kr" target="_blank" rel="noopener" aria-label="弘益大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-15" data-subject="seoul" data-tour="1" data-status="all">
+<div class="km-top"><span class="km-loc">首爾校區 西大門區 Seoul｜水原校區 Suwon</span><span class="km-qs">QS 未入榜</span></div>
+<h3 class="km-zh">京畿大學</h3><p class="km-en">Kyonggi University</p>
+<p class="km-tag tour">觀光名校</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 ₩339–438 萬／學期（第三方）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+<p class="km-note">首爾校區設觀光文化大學，觀光經營、觀光開發、酒店經營等學系是招牌專業。</p>
+<div class="cd-btns"><a class="cd-p" href="https://www.kyonggi.ac.kr" target="_blank" rel="noopener" aria-label="京畿大學 官方說明">官方說明</a></div>
+</article></div></section><section class="km-sec" id="sec-capital"><div class="km-sec-h"><h3>京畿仁川</h3><span>首爾周邊，通勤一小時內 · 6 所</span></div><div class="km-grid"><article class="cd-card cd-mini" id="sch-16" data-subject="capital" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">仁川彌鄒忽區 Michuhol-gu, Incheon</span><span class="km-qs">QS 2027 第 555</span></div>
+<h3 class="km-zh">仁荷大學</h3><p class="km-en">Inha University</p>
+<p class="km-tag">物流工科</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩425.3–546.2 萬／學期（2026）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 3 級</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://eng.inha.ac.kr" target="_blank" rel="noopener" aria-label="仁荷大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-17" data-subject="capital" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">京畿水原 Suwon, Gyeonggi</span><span class="km-qs">QS 2027 第 570</span></div>
+<h3 class="km-zh">亞洲大學</h3><p class="km-en">Ajou University</p>
+<p class="km-tag">工科</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 US$3,406–4,338／學期</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://ajou.ac.kr/iadmissions_en/undergraduate/tuition.do" target="_blank" rel="noopener" aria-label="亞洲大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-18" data-subject="capital" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">京畿富川 Bucheon, Gyeonggi</span><span class="km-qs">QS 2027 第 652</span></div>
+<h3 class="km-zh">韓國天主教大學</h3><p class="km-en">The Catholic University of Korea</p>
+<p class="km-tag">醫護</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 ₩545–769 萬／學期（第三方）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.catholic.ac.kr" target="_blank" rel="noopener" aria-label="韓國天主教大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-19" data-subject="capital" data-tour="1" data-status="all">
+<div class="km-top"><span class="km-loc">京畿城南 Seongnam, Gyeonggi</span><span class="km-qs">QS 2027 第 901–950</span></div>
+<h3 class="km-zh">嘉泉大學</h3><p class="km-en">Gachon University</p>
+<p class="km-tag tour">觀光經營</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 ₩397–538 萬／學期（第三方）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 3 級起（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+<p class="km-note">設觀光經營學系；插班生有 TOPIK 3 級首學期學費減免（以簡章為準）。</p>
+<div class="cd-btns"><a class="cd-p" href="https://www.gachon.ac.kr/sites/english/index.do" target="_blank" rel="noopener" aria-label="嘉泉大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-20" data-subject="capital" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">京畿龍仁 Yongin｜忠南天安 Cheonan</span><span class="km-qs">QS 2027 第 1001–1200</span></div>
+<h3 class="km-zh">檀國大學</h3><p class="km-en">Dankook University</p>
+<p class="km-tag">兩個校區</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（2026 學年 1 月公布）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://cms.dankook.ac.kr/web/primus/tuition-fees" target="_blank" rel="noopener" aria-label="檀國大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-21" data-subject="capital" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">仁川松島 Songdo, Incheon</span><span class="km-qs">QS 未入榜</span></div>
+<h3 class="km-zh">仁川大學</h3><p class="km-en">Incheon National University</p>
+<p class="km-tag">國立平價</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">₩255.7 萬／學期（人文社科，2026）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標；部分英授</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://inu.ac.kr/inuengl/13944/subview" target="_blank" rel="noopener" aria-label="仁川大學 官方說明">官方說明</a></div>
+</article></div></section><section class="km-sec" id="sec-regional-national"><div class="km-sec-h"><h3>地方國立</h3><span>學費低，國立據點大學 · 10 所</span></div><div class="km-grid"><article class="cd-card cd-mini" id="sch-22" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">釜山金井區 Busan</span><span class="km-qs">QS 2027 第 449</span></div>
+<h3 class="km-zh">釜山大學</h3><p class="km-en">Pusan National University</p>
+<p class="km-tag">國立第一</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">約 US$2,000／學期（官方小冊）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標；TOPIK 4 級起有減免</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://international.pusan.ac.kr" target="_blank" rel="noopener" aria-label="釜山大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-23" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">大邱北區 Daegu</span><span class="km-qs">QS 2027 第 481</span></div>
+<h3 class="km-zh">慶北大學</h3><p class="km-en">Kyungpook National University</p>
+<p class="km-tag">國立名校</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://en.knu.ac.kr" target="_blank" rel="noopener" aria-label="慶北大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-24" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">全北全州 Jeonju</span><span class="km-qs">QS 2027 第 677</span></div>
+<h3 class="km-zh">全北大學</h3><p class="km-en">Jeonbuk National University</p>
+<p class="km-tag">首期全免</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準；新生首學期學費全免</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標；插班不可轉專業</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://ioffice.jbnu.ac.kr" target="_blank" rel="noopener" aria-label="全北大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-25" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">光州北區 Gwangju</span><span class="km-qs">QS 2027 第 781–790</span></div>
+<h3 class="km-zh">全南大學</h3><p class="km-en">Chonnam National University</p>
+<p class="km-tag">國立平價</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">經營 ₩183.7 萬／學期起</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://global.jnu.ac.kr/Academics/Resources/Tuition" target="_blank" rel="noopener" aria-label="全南大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-26" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">大田儒城區 Daejeon</span><span class="km-qs">QS 2027 第 801–850</span></div>
+<h3 class="km-zh">忠南大學</h3><p class="km-en">Chungnam National University</p>
+<p class="km-tag">國立</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://plus.cnu.ac.kr" target="_blank" rel="noopener" aria-label="忠南大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-27" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">忠北清州 Cheongju</span><span class="km-qs">QS 2027 第 951–1000</span></div>
+<h3 class="km-zh">忠北大學</h3><p class="km-en">Chungbuk National University</p>
+<p class="km-tag">國立</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.chungbuk.ac.kr" target="_blank" rel="noopener" aria-label="忠北大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-28" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">慶南晉州 Jinju</span><span class="km-qs">QS 2027 第 1001–1200</span></div>
+<h3 class="km-zh">慶尚國立大學</h3><p class="km-en">Gyeongsang National University</p>
+<p class="km-tag">國立</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.gnu.ac.kr" target="_blank" rel="noopener" aria-label="慶尚國立大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-29" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">江原春川 Chuncheon</span><span class="km-qs">QS 2027 第 1001–1200</span></div>
+<h3 class="km-zh">江原大學</h3><p class="km-en">Kangwon National University</p>
+<p class="km-tag">國立</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.kangwon.ac.kr" target="_blank" rel="noopener" aria-label="江原大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-30" data-subject="regional" data-tour="1" data-status="all">
+<div class="km-top"><span class="km-loc">濟州市 Jeju</span><span class="km-qs">QS 2027 第 1201–1400</span></div>
+<h3 class="km-zh">濟州大學</h3><p class="km-en">Jeju National University</p>
+<p class="km-tag tour">觀光經營</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+<p class="km-note">濟州是韓國最大的旅遊島，經商大學設觀光經營學系。</p>
+<div class="cd-btns"><a class="cd-p" href="https://intl.jejunu.ac.kr" target="_blank" rel="noopener" aria-label="濟州大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-31" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">釜山南區 Busan</span><span class="km-qs">QS 2027 第 1201–1400</span></div>
+<h3 class="km-zh">釜慶大學</h3><p class="km-en">Pukyong National University</p>
+<p class="km-tag">國立</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準（國立）</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.pknu.ac.kr" target="_blank" rel="noopener" aria-label="釜慶大學 官方說明">官方說明</a></div>
+</article></div></section><section class="km-sec" id="sec-regional-private"><div class="km-sec-h"><h3>地方私立</h3><span>錄取較寬，生活費低 · 4 所</span></div><div class="km-grid"><article class="cd-card cd-mini" id="sch-32" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">慶北慶山 Gyeongsan</span><span class="km-qs">QS 2027 第 791–800</span></div>
+<h3 class="km-zh">嶺南大學</h3><p class="km-en">Yeungnam University</p>
+<p class="km-tag">大邱近郊</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.yu.ac.kr" target="_blank" rel="noopener" aria-label="嶺南大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-33" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">蔚山南區 Ulsan</span><span class="km-qs">QS 2027 第 851–900</span></div>
+<h3 class="km-zh">蔚山大學</h3><p class="km-en">University of Ulsan</p>
+<p class="km-tag">工科</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.ulsan.ac.kr" target="_blank" rel="noopener" aria-label="蔚山大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-34" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">忠南牙山 Asan</span><span class="km-qs">QS 2027 第 1001–1200</span></div>
+<h3 class="km-zh">順天鄉大學</h3><p class="km-en">Soonchunhyang University</p>
+<p class="km-tag">醫護</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.sch.ac.kr" target="_blank" rel="noopener" aria-label="順天鄉大學 官方說明">官方說明</a></div>
+</article><article class="cd-card cd-mini" id="sch-35" data-subject="regional" data-tour="0" data-status="all">
+<div class="km-top"><span class="km-loc">江原春川 Chuncheon</span><span class="km-qs">QS 2027 第 1001–1200</span></div>
+<h3 class="km-zh">翰林大學</h3><p class="km-en">Hallym University</p>
+<p class="km-tag">醫護</p>
+<dl class="km-facts"><div><dt>學費</dt><dd class="km-fee">以官網為準</dd></div><div><dt>成績</dt><dd>未設均分線，看前校成績單</dd></div><div><dt>語言</dt><dd>TOPIK 達標（以簡章為準）</dd></div><div><dt>年級</dt><dd>專科畢業一般插大三，按簡章</dd></div></dl>
+
+<div class="cd-btns"><a class="cd-p" href="https://www.hallym.ac.kr" target="_blank" rel="noopener" aria-label="翰林大學 官方說明">官方說明</a></div>
+</article></div></section><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
 <p class="em-checked">核對：2026-11-29 · 年級、語言與日期按各校最近一期簡章；新一期招生以校方公告為準。完整院校名單見 <a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea</a>。</p>
 <section class="em-guides" aria-label="共用申請說明"><details class="em-guide"><summary>可插年級</summary><div class="em-guide-body"><section id="transfer-grade"><h3>可插年級</h3><p>插班（편입，學士編入）按已讀年限和學分決定入讀年級。以下為常見條件，各校、各學系的年級與學分要求不同，以當期簡章為準。</p><table><thead><tr><th>目前學歷</th><th>常見可申請</th></tr></thead><tbody><tr><td>四年制大學讀滿 1 年（2 學期），修滿畢業學分約 25%</td><td>大二</td></tr><tr><td>四年制大學讀滿 2 年（4 學期），修滿畢業學分約 50%</td><td>大三</td></tr><tr><td>專科（2–3 年制）畢業或應屆畢業</td><td>大三；部分學校只收大二</td></tr><tr><td>三年制專科畢業，或四年制讀滿 3 年</td><td>大四（少數學校）</td></tr><tr><td>已取得學士學位</td><td>學士編入（另讀第二學位）</td></tr></tbody></table><p>部分學校對「本人外國籍」與「本人及父母均為外國籍」設不同條件，例如高麗大學外國人插班簡章。季節學期一般不計入學期數。</p><p><a href="https://siae.korea.ac.kr/bbs/siae/538/166142/download.do" target="_blank" rel="noopener">高麗簡章 →</a></p></section><section id="transfer-bachelor"><h3>學士編入</h3><p>已取得學士學位者，部分學校設「學士編入」，一般入讀大三、另讀第二學位。名額、可收學系及是否接受外國學位按校而定；若目標其實是碩士，應先比較直接申請碩士。</p><p><a href="https://siae.korea.ac.kr/bbs/siae/538/166142/download.do" target="_blank" rel="noopener">高麗簡章 →</a></p></section><section id="transfer-credit"><h3>學分轉換</h3><p>錄取年級不等於全部學分獲承認。入學後學校逐科認定學分，跨專業申請常要補修專業必修，畢業時間可能延長。申請前請準備課程大綱和成績單，先問清可轉學分、轉入後必修及預計畢業學期。</p></section><section id="transfer-major"><h3>跨專業</h3><p>同專業或相近專業最容易銜接。文科轉商科、傳媒一般較可行；轉入理工、設計等需要專業基礎的學系，常被拒或降一級錄取（由大二甚至大一讀起），並要補修必修課。醫學、法律等學系通常不開放插班。</p></section><section id="transfer-qual"><h3>學歷類型</h3><p>學校一般看全日制學歷。自考、成考、函授等非全日制專科，只有部分地方院校接受，首爾圈名校及國立大學多不收；申請前先把學歷類型、學信網認證或海外學歷認證問清楚。</p></section></div></details><details class="em-guide"><summary>語言要求</summary><div class="em-guide-body"><section id="transfer-language"><h3>語言門檻</h3><p>韓語授課學系多要求 TOPIK 3 級以上；護理、物理治療等學系常要求 4 級，幼兒教育可高至 5 級。部分學校接受校內韓語考試或指定語學院結業代替。英語授課學系另看 TOEFL、IELTS 等成績。</p><p><a href="https://iie.syu.ac.kr/admission/undergraduate" target="_blank" rel="noopener">三育例子 →</a></p></section><section id="transfer-langschool"><h3>語學堂路</h3><p>常見做法是先以 D-4-1 讀大學附設語學堂，考到 TOPIK 或完成指定級別後申請插班。語學堂一學期約 10 週；要讀幾個學期取決於起點和目標級別，零基礎到 TOPIK 3 級通常不止一學期。語學堂錄取不等於本科錄取。</p><p><a href="/zh/language-school-alliance/south-korea/" target="_blank" rel="noopener">韓國語校 →</a></p></section><section id="transfer-pick-langschool"><h3>選語學堂</h3><p>語學堂不必與日後插班的大學同校，但最好先定目標學校再選。部分學校接受本校語學堂結業代替 TOPIK，例如中央大學接受本校語言教育院 4 級以上結業；別校結業證未必通用。目標學校未定時，以考 TOPIK 為主最穩妥。</p><p><a href="https://kecla.org/uploads/board/attach2/20260821085932.pdf" target="_blank" rel="noopener">中央簡章 →</a></p></section><section id="transfer-langschool-timing"><h3>銜接時間</h3><p>打算 9 月插班、3 月才開始讀語學堂，時間通常偏緊：9 月入學多在同年 3–6 月遞交申請。以延世語學堂為例，2027 年春季班 3 月 5 日開課、每期 10 週，到申請截止時往往只讀完一期。零基礎要到 TOPIK 3 級，一般要提早一兩期開學，或改申下一年 3 月入學。各語學堂開課月份不同，以官方公佈為準。</p><p><a href="https://www.yskli.com/course.php?mid=K01_01" target="_blank" rel="noopener">延世語學堂 →</a></p></section><section id="transfer-alt"><h3>校考替代</h3><p>部分學校接受自辦韓語考試、指定語學堂結業或其他認可證明。這是以另一種方式滿足語言條件，不是免語言；可用的課程、級別、考試日期、有效期及適用學系須分別查明，也不代表不同學校的結業證通用。</p><p><a href="https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020" target="_blank" rel="noopener">慶熙簡章 →</a></p></section><section id="transfer-taught"><h3>中英授課</h3><p>部分大學設英語或中文授課的插班學系，可不交 TOPIK，英語授課常看 IELTS 5.5 或 TOEFL 80 左右。這類課程多數仍要求入學後修讀校內韓語課，或設畢業語言門檻，並非完全免語言；學費也可能另計韓語課。</p></section></div></details><details class="em-guide"><summary>讀碩比較</summary><div class="em-guide-body"><section id="transfer-vs-masters"><h3>讀碩插班</h3><p>本來打算讀碩士、又被建議「先學語言、再插班讀本科」？兩條路的起點和終點都不同，先按自己目前學歷對照，再決定。</p><table><thead><tr><th>比較</th><th>直接讀碩士</th><th>先語學堂再插班</th></tr></thead><tbody><tr><td>前提</td><td>已有或即將取得學士學位</td><td>大學讀滿一定學期與學分，或專科畢業；已有學士可走學士編入</td></tr><tr><td>多讀時間</td><td>碩士一般約 2 年</td><td>語學堂通常數個學期，再讀約 2 年本科（大三入讀）</td></tr><tr><td>取得學位</td><td>碩士</td><td>學士（已有學士者為第二學士）</td></tr><tr><td>語言</td><td>韓語授課常看 TOPIK；部分學系英語授課</td><td>韓語授課學系多看 TOPIK 3 級以上，部分學系 4 級</td></tr><tr><td>簽證</td><td>D-2-3</td><td>先 D-4-1，錄取本科後另辦 D-2-2</td></tr></tbody></table><p>插班不一定較易：學分認定、轉入後補修和延遲畢業都要計入。已有學士而又以碩士為目標，應先查碩士是否可直接申請；選插班前，先問清楚理由和全程開支。</p><p><a href="/zh/services/korea-masters-application/" target="_blank" rel="noopener">韓國碩士 →</a></p></section><section id="transfer-questions"><h3>先問五點</h3><ul><li>我現有學歷可插哪一年級？哪些學分會被承認？</li><li>為何建議插班而非直接讀碩？有哪幾所學校、哪個學系？</li><li>語學堂要讀多久？目標 TOPIK 級別和報考日期？</li><li>語學堂、本科學費和生活費全程合計多少？</li><li>沒考到級或沒錄取，費用與時間怎樣處理？</li></ul></section></div></details><details class="em-guide"><summary>材料費用</summary><div class="em-guide-body"><section id="transfer-docs"><h3>插班材料</h3><ul><li>高中及大學／專科畢業證或在讀、修業證明</li><li>全部成績單及學分證明，按簽發地辦海牙認證或領事認證</li><li>護照、本人及父母國籍與關係證明（按校要求）</li><li>課程描述（韓文或英文翻譯），供學分認定</li><li>TOPIK 或英語成績</li><li>存款證明，金額按校，例如有學校要求 2,000 萬韓元以上</li><li>自我介紹、學習計劃，部分學校另要肺結核檢查</li></ul></section><section id="transfer-timeline"><h3>申請時程</h3><p>每年兩次：3 月春季入學，招生多在前一年 8–11 月；9 月秋季入學，多在同年 3–6 月，部分學校只收秋季。網申、正本寄送、TOPIK 補交及面試可能分開截止，放榜一般在申請後 1–2 個月。以春季為例：6–8 月定校定系，8–10 月考 TOPIK、辦認證，10–11 月遞交。</p></section><section id="transfer-tuition"><h3>學費預算</h3><p>以下為延世 UIC 公布的 2026 年國際生途徑學費例子，單位為韓元、按每學期計；不可套用其他學院或學校。</p><table><thead><tr><th>項目</th><th>首學期</th><th>其後每學期</th></tr></thead><tbody><tr><td>學費</td><td>8,416,000</td><td>8,202,000</td></tr><tr><td>校方另列雜費</td><td>61,000</td><td>56,000</td></tr></tbody></table><p>一般本科與國際學院收費可能不同，也須確認首年是否先修 Global Basic Education Division 及其學費。另列適用的語學課、住宿與生活費；2027 金額以新公告為準。</p><p><a href="https://uic.yonsei.ac.kr/admission.php?mid=m04_03" target="_blank" rel="noopener">學費來源 →</a></p></section><section id="transfer-living"><h3>生活開支</h3><p>Study in Korea 的生活費規劃參考約每月 75 萬至 100 萬韓元；實際依城市、宿舍或租屋、膳食和交通而異，首爾校外住宿可能更高。另預留押金、保險、機票及初次安頓費，這項生活預算不等於簽證資金證明門檻。</p><p><a href="https://www.studyinkorea.go.kr/ko/life/livingExpense.do" target="_blank" rel="noopener">生活資料 →</a></p></section><section id="transfer-scholar"><h3>獎學金</h3><p>不少學校按入學時的 TOPIK 級別給學費減免，級別越高減免越多，續領通常要求每學期平均成績達標。比例與條件每校不同，申請前查清首學期與續領規則。</p></section><section id="transfer-visa"><h3>簽證類別</h3><p>學士學位通常對應 D-2-2，韓語研修通常為 D-4-1。錄取後依學校發出的標準入學許可及受理地韓國使領館清單辦理；語學堂錄取或本科預錄取，不等於已符合正式學位簽證條件。在韓國境內轉換居留須另查資格。</p><p><a href="https://www.studyinkorea.go.kr/en/plan/visaAndStay.do" target="_blank" rel="noopener">簽證資料 →</a></p></section></div></details><details class="em-guide"><summary>申請服務</summary><div class="em-guide-body"><section id="transfer-service"><h3>服務內容</h3><p>OTC 協助核對可插年級與學分、比較插班與讀碩、選校選系、規劃語學堂與 TOPIK 時程、整理材料與認證、修改自我介紹與學習計劃，遞交並跟進補件。考試及面試由本人完成，不代做、不承諾錄取。</p></section><section id="transfer-fee"><h3>服務費用</h3><p>符合合作院校條件的標準申請免費代辦。院校報名費、TOPIK／英語考試、文件認證與翻譯、簽證、學費及生活支出等第三方費用另計。非合作院校，或另加韓語、作品及面試輔導，開始前書面確認範圍與報價，不把免費代辦理解為所有服務免費。</p></section><section id="transfer-steps"><h3>申請流程</h3><ol><li>提供學歷、成績概況、語言、目標專業、入學季與預算。</li><li>核對新生／插班資格、授課語言與截止日，確認委託範圍。</li><li>整理文書、作品、認證與翻譯，按要求遞交。</li><li>準備面試或校考，跟進補件及錄取結果。</li><li>錄取後核對付款、簽證與住宿，安排入學。</li></ol></section><section id="transfer-related"><h3>相關服務</h3><p><a href="/zh/services/korea-undergraduate-application/">韓國本科</a> · <a href="/zh/services/korea-masters-application/">韓國碩士</a> · <a href="/zh/language-school-alliance/south-korea/">韓國語校</a> · <a href="/zh/countries/south-korea/">韓國留學</a></p></section></div></details></section>
 </main>
@@ -114,8 +395,28 @@
 @media(max-width:900px){.em-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.em-controls{flex-wrap:wrap}#em-search{flex:0 1 220px}}
 @media(max-width:600px){.korea-transfer-page .em-directory{padding:16px 12px 24px}.em-heading{gap:8px;padding-left:9px}.em-heading h1{font-size:21px}.em-heading h1 span{font-size:10px}.em-catalogue{font-size:10px;white-space:normal;max-width:65px}.em-intro{font-size:11px}.em-controls{gap:8px;padding-top:9px}.em-tabs{width:100%;gap:4px}.em-tabs button{padding:6px 9px;font-size:11px}#em-search{width:220px;max-width:100%;min-width:0;flex:0 1 220px;margin-left:0;font-size:12px}#em-search:focus{font-size:16px}.em-refine{flex-wrap:wrap;gap:4px}.em-refine select,.em-refine button{font-size:11px;padding:6px}.em-grid,.em-guide-body{grid-template-columns:1fr}.korea-transfer-page .cd .cd-btns .cd-p,.korea-transfer-page .cd .cd-btns .cdx-btn{min-height:40px}.korea-transfer-page .site-header .nav{padding-top:8px;padding-bottom:8px;gap:8px}.korea-transfer-page .site-header .brand small{display:none}.korea-transfer-page .site-header .brand-mark{width:30px;height:30px}.korea-transfer-page .site-header .nav-links{gap:2px}.korea-transfer-page .site-header .nav-links a{font-size:11px;padding:5px 6px}}
 .korea-transfer-page .cd .cd-btns{overflow:hidden}.korea-transfer-page .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff}.korea-transfer-page .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
+
+html:root body:is(body,#otc-compact-layout) .korea-transfer-page .km-sec{margin:16px 0 4px!important}.korea-transfer-page .km-sec[hidden]{display:none!important}
+html:root body:is(body,#otc-compact-layout) .korea-transfer-page .km-sec-h{display:flex!important;align-items:baseline;gap:8px;margin:0 0 9px!important;padding-bottom:6px;position:relative}
+.korea-transfer-page .km-sec-h:after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .korea-transfer-page .km-sec-h h3{font-size:14px!important;font-weight:700!important;margin:0!important;color:#1b263d!important}
+.korea-transfer-page .km-sec-h span{font-size:12px;color:#747c74}.korea-transfer-page .km-sec-h b{margin-left:auto;font-size:11px;font-weight:400;color:#747c74}
+.korea-transfer-page .km-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.korea-transfer-page .cd-mini{padding:9px!important;gap:4px!important;background:#fbf9f4!important;border-color:#e4dcc8!important}
+.korea-transfer-page .cd-mini[data-tour="1"]{border-top:2px solid #74333a!important}
+.korea-transfer-page .km-top{display:flex;justify-content:space-between;gap:6px;align-items:flex-start}.korea-transfer-page .km-loc{font-size:10px;line-height:1.45;color:#7a7f78}
+.korea-transfer-page .km-qs{font-size:9.5px;white-space:nowrap;background:#74333a;color:#fff;border-radius:3px;padding:1px 5px;line-height:1.5}
+html:root body:is(body,#otc-compact-layout) .korea-transfer-page h3.km-zh{font-size:13px!important;line-height:1.35!important;margin:2px 0 0!important;color:#1b263d!important}
+.korea-transfer-page .km-en{margin:0;font-family:Georgia,serif;font-size:10.5px;color:#74333a;line-height:1.35}
+.korea-transfer-page .km-tag{margin:2px 0 0;align-self:flex-start;font-size:10px;padding:1px 6px;border-radius:3px;background:#eef0f3;color:#4b5563}.korea-transfer-page .km-tag.tour{background:#f7efef;color:#74333a;font-weight:600}
+.korea-transfer-page .km-facts{margin:3px 0 0;display:grid;gap:2px}.korea-transfer-page .km-facts div{display:grid;grid-template-columns:30px 1fr;gap:4px;font-size:11px;line-height:1.45}
+.korea-transfer-page .km-facts dt{color:#8a8f88}.korea-transfer-page .km-facts dd{margin:0;color:#1b263d}.korea-transfer-page .km-facts dd.km-fee{color:#74333a;font-weight:700}
+.korea-transfer-page .km-note{margin:2px 0 0;font-size:11px;line-height:1.5;color:#5b6472}
+.korea-transfer-page .cd-mini .cd-btns{margin-top:auto!important}
+@media(max-width:900px){.korea-transfer-page .km-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.korea-transfer-page .km-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.korea-transfer-page .km-sec-h span{display:none}}
 </style>
-<script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
+<script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject||(subject==='tour'&&c.dataset.tour==='1'))&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelectorAll('.km-sec').forEach(x=>{x.hidden=![...x.querySelectorAll('.cd-card')].some(c=>!c.hidden)});r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
 <script src="/assets/cd-detail.js?v=20261130b" defer></script>
 
     <div class="page-utility-bar" data-page-share>
@@ -221,5 +522,5 @@
       });
     </script>
 
-</body>
+<script>(()=>{const p=document.getElementById('hero-facts');if(!p)return;p.addEventListener('click',e=>{const a=e.target.closest('a[data-cd-tab]');if(!a){const h=e.target.closest('a[href^="#"]');const t=h&&document.getElementById(decodeURIComponent(h.getAttribute('href').slice(1)));if(t){if(t.style.display==='none'){const all=document.querySelector('.cd-tab[data-tab="all"]');if(all)all.click()}const x=t.closest('details');if(x)x.open=true;if(t.hidden){const r=document.querySelector('#em-reset');if(r)r.click()}e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',h.getAttribute('href'))}return}const d=document.getElementById('directory');if(!d)return;const b=[...d.querySelectorAll('.cd-tab')].find(x=>x.dataset.tab===a.dataset.cdTab);if(!b)return;e.preventDefault();b.click();d.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#directory')})})();</script></body>
 </html>
