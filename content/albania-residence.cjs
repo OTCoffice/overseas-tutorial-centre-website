@@ -5,8 +5,8 @@ module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
-  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/immigration-alliance/">移民聯盟</a> / ');
-  html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/immigration-alliance/">');
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/immigration-alliance/">移民聯盟</a> / <a href="/zh/immigration-alliance/balkans/">巴爾幹</a> / ');
+  html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/immigration-alliance/balkans/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = ['路線總覽', '申請資格', '文件準備', '費用時間', '長期路線', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });

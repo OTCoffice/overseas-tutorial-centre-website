@@ -59,7 +59,7 @@
      {
       "label": "免簽入境",
       "key": "中國護照<em>免簽</em>",
-      "text": "兩國互免簽證，每 180 天可停留 90 天；入境後盡快申請。",
+      "text": "2023 年起中阿互免普通護照簽證；入境後盡快申請。",
       "tag": "申請資格"
      },
      {
@@ -110,10 +110,10 @@
    "申請資格",
    "免簽入境",
    "阿爾巴尼亞",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>Visa-free entry</i></span><span class=\"ap-v ok\">免簽</span></p><p class=\"ap-en\">90 days in 180</p><div class=\"ap-tags\"><span>互免簽證</span><span>90／180 天</span><span>短期停留</span></div><div class=\"ap-g\"><b>入境</b><dl><dt>簽證</dt><dd class=ap-yes>中國普通護照免簽</dd><dt>停留</dt><dd class=ap-score>每 180 天最多 90 天</dd><dt>長住</dt><dd class=ap-tbd>須在境內申請居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>免簽只是讓你進去，長住一定要辦居留。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>Visa-free entry</i></span><span class=\"ap-v ok\">免簽</span></p><p class=\"ap-en\">90 days in 180</p><div class=\"ap-tags\"><span>互免協定</span><span>90／180 天</span><span>短期停留</span></div><div class=\"ap-g\"><b>入境</b><dl><dt>簽證</dt><dd class=ap-yes>2023 年起互免</dd><dt>停留</dt><dd class=ap-score>每 180 天最多 90 天</dd><dt>長住</dt><dd class=ap-tbd>須在境內申請居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>免簽只是讓你進去，長住一定要辦居留。</p>",
    {
     "chips": [],
-    "more": "<p>中國與阿爾巴尼亞於 2026 年 2 月簽署互免普通護照簽證協定，雙方公民每 180 天可免簽停留最多 90 天。超過 90 天須辦理居留。</p><p class=\"cd-src\">來源：阿爾巴尼亞媒體報道（Tirana Times）；核對日期 2026-12-09。以官方最新公布為準。</p>"
+    "more": "<p>中國與阿爾巴尼亞互免普通護照簽證協定自 2023 年 3 月 18 日生效，中國公民持普通護照可免簽短期入境；常見說法為每 180 天停留最多 90 天，以阿方公布為準。超過 90 天須辦理居留。</p><p class=\"cd-src\">來源：中國外交部《中外互免簽證協定一覽表》；核對日期 2026-12-09。以官方最新公布為準。</p>"
    }
   ],
   [
@@ -293,5 +293,6 @@
     "chips": []
    }
   ]
- ]
+ ],
+ "breadcrumbParent": "balkans"
 }
