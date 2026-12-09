@@ -16,7 +16,7 @@ module.exports=function(){
  const body=`<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`+lvcss+dir.replace('<div class="cd-grouphead">',lvbar+'<div class="cd-grouphead">')+lvjs+a.bodyHtml.replaceAll('AF_CONTACT',wa)+`<section><h2>官方資料</h2><p>資料核查：2026 年 12 月 9 日。院校與課程按現行官方頁整理，第三方資料已在卡上註明；申請時以目標入學年度官網為準。</p><ul>${refs}</ul><p><a href="/zh/subject-planning/">返回學科選擇</a> · <a href="/zh/services/art-portfolio-coaching/">作品輔導</a> · <a href="/zh/study-planning/ucl-slade-fine-art/">UCL Slade 純藝術</a> · <a href="/zh/subject-planning/photography/">攝影留學</a> · <a href="/zh/services/ielts-coaching/">雅思輔導</a></p></section>`;
  let content=frame(a.name,body)
   .replace('OTC · 海外督導','海外督導雙語世界')
-  .replace('<h2>教育服務與雙語學習</h2>','<h2>Slade・RCA・金匠・聖馬丁</h2>')
+  .replace('<h2>教育服務與雙語學習</h2>','<h2>英國・美國・歐洲・亞太</h2>')
   .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','先分清一年制還是兩年制，再比較工作室、學費和入學要求。')
   
   .replace('海外督導 OTC｜海圖規劃・留學諮詢','海外督導雙語世界｜招生部')
