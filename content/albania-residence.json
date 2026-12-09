@@ -36,7 +36,7 @@
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "updated": "2026-12-09",
- "feeScope": "路線初評免費。文件清單、認證指引、翻譯安排及遞件協助如需委託，開始前書面列明內容、費用及時間。法律意見由阿爾巴尼亞當地律師提供。OTC 不保證獲批或永久居留。",
+ "feeScope": "路線初評免費。普通居留（遠程工作、自僱開公司等）服務費人民幣 8,000 元起，可付等值港幣或新台幣，包文件清單、翻譯公證安排及遞件協助，跟到領卡；買房居留按房價另計。開始前書面列明內容、費用及時間。法律意見由阿爾巴尼亞當地律師提供。OTC 不保證獲批或永久居留。",
  "thirdPartyCosts": "e-Albania 官費、海牙認證、阿爾巴尼亞語翻譯公證、醫療保險、機票、住宿及當地律師費由本人支付。",
  "outcomes": "居留由阿爾巴尼亞內政部審批；永久居留須連續合法居住滿五年，OTC 不作保證。",
  "intro": "網上流傳「5,000 元拿歐洲永居」，說的是阿爾巴尼亞的居留卡。路線是真的：中國護照免簽入境，在 e-Albania 網上申請單一許可，收入門檻不高，獲批後領晶片居留卡。但要分清三件事：第一批是一年起的臨時居留，不是永居，住滿五年才可申請永久居留；阿爾巴尼亞不是歐盟成員國，這張卡不能拿去住申根國家；而且要有合法居留理由（如數字遊民、退休），光有存款不夠。數字均附來源，核對日期 2026-12-09。",
@@ -206,6 +206,20 @@
    }
   ],
   [
+   "費用時間",
+   "中介行情",
+   "阿爾巴尼亞",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">市場價 <i>Agency fees</i></span><span class=\"ap-v tbd\">差很大</span></p><p class=\"ap-en\">Local lawyer vs full package</p><div class=\"ap-tags\"><span>本地律師</span><span>打包代辦</span><span>買房另計</span></div><div class=\"ap-g\"><b>網上行情（2026）</b><dl><dt>本地律師</dt><dd class=ap-fee>約 €150–800</dd><dt>國際代辦</dt><dd class=ap-fee>約 €1,125–1,625（含官費、保險）</dd><dt>買房居留</dt><dd class=ap-tbd>房產中介約房價 2–5%，律師費另計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>官費只要一兩百歐元，中介費主要收文件翻譯認證和全程跟進；先問清包不包官費、翻譯和遞件。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://e-albania.al/"
+    },
+    "more": "<p>阿爾巴尼亞首次居留許可官費約 1–2 萬列克（約 60–100 歐元），續期約 50 歐元。當地移民律師代辦首次申請，網上公開報價多在 150–400 歐元，亦有 300–800 歐元；國際數字遊民代辦套餐約 1,125–1,625 歐元，包政府費、保險，高價套餐另含住宿協議及遞件費。購房居留另有房產中介費（一般為房價 2–5%）及律師、公證費。</p><p class=\"cd-src\">來源：himara.net、directoryalbania.com、sherbimekontabiliteti.al、immigrationua.com 及中文移民網站公開報價；核對日期 2026-12-09。第三方資料，僅供參考，官費以 e-Albania 公布為準。</p>"
+   }
+  ],
+  [
    "長期路線",
    "續簽",
    "阿爾巴尼亞",
@@ -253,6 +267,15 @@
    "文件整理",
    "阿爾巴尼亞",
    "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Document prep</i></span><span class=\"ap-v tbd\">可委託</span></p><p class=\"ap-en\">Checklist, apostille, translation</p><div class=\"ap-tags\"><span>清單</span><span>認證指引</span><span>阿語翻譯</span></div><div class=\"ap-g\"><b>可做</b><dl><dt>清單</dt><dd class=ap-yes>按類別列齊</dd><dt>認證</dt><dd class=ap-yes>海牙認證流程指引</dd><dt>翻譯</dt><dd class=ap-tbd>安排阿語翻譯</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>文件一次備齊，免得人到了當地才補件。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "服務費用",
+   "阿爾巴尼亞",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">收費 <i>Service fee</i></span><span class=\"ap-v ok\">¥8,000 起</span></p><p class=\"ap-en\">Standard residence permit</p><div class=\"ap-tags\"><span>遠程工作</span><span>自僱開公司</span><span>港幣台幣可付</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>普通居留</dt><dd class=ap-fee>¥8,000 起</dd><dt>包括</dt><dd class=ap-yes>文件清單、翻譯公證安排、遞件，跟到領卡</dd><dt>買房居留</dt><dd class=ap-tbd>按房價另計</dd><dt>另付</dt><dd class=ap-tbd>官費、認證翻譯、保險、機票住宿</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先免費評估走哪種居留，確認後書面列明內容和費用才開始。</p>",
    {
     "chips": []
    }
