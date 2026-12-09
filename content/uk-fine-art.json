@@ -9,7 +9,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "intro": "純藝碩士差別很大：有一年就畢業的 MA，也有兩年工作室的 MFA；學費從免費（德國施泰德、英國皇家藝術研究院）到每年六萬多美元。下面按地區列出 34 所院校：英國分「名校／倫敦藝校／各地／另類路線」，另有美國、歐洲、亞太。每張卡寫明學制、國際生學費、入學要求，以及一句「值不值」。非英語授課：巴黎美院（法語）、東京藝大大部分專攻（日語）；施泰德以英語為主、輔以德語。QS 排名為 QS 2027 世界大學綜合排名；專門藝校不參加綜合排名，改寫學科排名或特點。以下為一般規劃，並非個案錄取評估；核對 2026-12-09，以各校官網為準。",
+ "intro": "純藝碩士差別很大：有一年就畢業的 MA，也有兩年工作室的 MFA；學費從免費（德國施泰德、英國皇家藝術研究院）到每年六萬多美元。下面按地區列出 34 所院校：英國、北美、歐洲、亞洲、大洋洲；英國院校卡上標明綜合大學、倫敦藝校、英國各地或免學費／轉專業路線。每張卡寫明學制、國際生學費、入學要求，以及一句「值不值」。非英語授課：巴黎美院（法語）、東京藝大大部分專攻（日語）；施泰德以英語為主、輔以德語。QS 排名為 QS 2027 世界大學綜合排名；專門藝校不參加綜合排名，改寫學科排名或特點。以下為一般規劃，並非個案錄取評估；核對 2026-12-09，以各校官網為準。",
  "sources": [
   [
    "倫敦大學學院｜官方頁面",
@@ -158,45 +158,17 @@
  ],
  "groups": [
   {
-   "id": "route",
-   "label": "先看定位",
-   "desc": "怎樣算值得、避雷、MA 與 MFA",
-   "anchor": "sec-route",
-   "heroNote": "先看這裡"
+   "id": "uk",
+   "label": "英國院校",
+   "desc": "綜合大學、倫敦藝校、各地院校、免學費與轉專業路線",
+   "anchor": "sec-uk",
+   "heroNote": "名校與藝校"
   },
   {
-   "id": "uni",
-   "label": "英國名校",
-   "desc": "綜合大學裏的藝術學院",
-   "anchor": "sec-uni",
-   "heroNote": "學歷含金量高"
-  },
-  {
-   "id": "art",
-   "label": "倫敦藝校",
-   "desc": "專門藝術院校",
-   "anchor": "sec-art",
-   "heroNote": "圈子與畢業展"
-  },
-  {
-   "id": "reg",
-   "label": "英國各地",
-   "desc": "格拉斯哥、曼徹斯特、列斯",
-   "anchor": "sec-reg",
-   "heroNote": "生活費低"
-  },
-  {
-   "id": "alt",
-   "label": "另類路線",
-   "desc": "英國免學費名額與轉專業銜接",
-   "anchor": "sec-alt",
-   "heroNote": "免學費／轉專業"
-  },
-  {
-   "id": "us",
-   "label": "美國院校",
+   "id": "na",
+   "label": "北美院校",
    "desc": "兩年制 MFA，學費高、獎助多",
-   "anchor": "sec-us",
+   "anchor": "sec-na",
    "heroNote": "兩年 MFA"
   },
   {
@@ -207,31 +179,27 @@
    "heroNote": "學費低"
   },
   {
-   "id": "ap",
-   "label": "亞太院校",
-   "desc": "香港、新加坡、澳洲、日本",
-   "anchor": "sec-ap",
+   "id": "asia",
+   "label": "亞洲院校",
+   "desc": "香港、新加坡、日本",
+   "anchor": "sec-asia",
    "heroNote": "離家近"
   },
   {
-   "id": "apply",
-   "label": "申請要點",
-   "desc": "作品集、面試、時間與預算",
-   "anchor": "sec-apply",
-   "heroNote": "準備材料"
+   "id": "oc",
+   "label": "大洋洲院校",
+   "desc": "澳洲研究型碩士",
+   "anchor": "sec-oc",
+   "heroNote": "可留澳"
   }
  ],
  "dir": {
   "tabs": [
-   "先看定位",
-   "英國名校",
-   "倫敦藝校",
-   "英國各地",
-   "另類路線",
-   "美國院校",
+   "英國院校",
+   "北美院校",
    "歐洲院校",
-   "亞太院校",
-   "申請要點"
+   "亞洲院校",
+   "大洋洲院校"
   ],
   "title": "純藝留學",
   "subtitle": "按地區看院校，每所學校列出課程名、學費和要求，並附一句值不值得讀。",
@@ -240,49 +208,14 @@
  },
  "cards": [
   [
-   "先看定位",
-   "怎樣算值",
-   "選校標準",
-   "<div class=\"ap-g\"><b>看四樣</b><dl><dt>工作室</dt><dd>有沒有獨立工作室、能用多久</dd><dt>導師</dt><dd>是不是在展的藝術家</dd><dt>畢業展</dt><dd>藏家、畫廊會不會來看</dd><dt>學制</dt><dd>一年太趕，兩年才夠做出作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>純藝碩士不是買學歷，是買兩年工作室、導師和圈子。排名只作參考，畢業展和校友去向更實在。</p>",
-   {
-    "group": "route",
-    "chips": [
-     "先看這裡"
-    ]
-   }
-  ],
-  [
-   "先看定位",
-   "避雷提醒",
-   "常見坑",
-   "<div class=\"ap-g\"><b>容易後悔</b><dl><dt>一年制 MA</dt><dd>9–12 個月，作品剛起步就畢業</dd><dt>大班授課</dt><dd>人多工作室小，導師見得少</dd><dt>只看名氣</dt><dd>名校學費高，工作室條件未必最好</dd><dt>後補申請</dt><dd>熱門課國際生名額早滿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想認真做創作，優先兩年制 MFA 或 60 週 MA；只想要學歷轉行，一年制也可以，但要清楚取捨。</p>",
-   {
-    "group": "route",
-    "chips": [
-     "避雷"
-    ]
-   }
-  ],
-  [
-   "先看定位",
-   "MA與MFA",
-   "學位分別",
-   "<div class=\"ap-g\"><b>英國叫法</b><dl><dt>MA</dt><dd>多為一年，部分藝校延長到 15 個月或兩年</dd><dt>MFA</dt><dd>多為兩年，工作室時間更長</dd><dt>研究生文憑</dt><dd>非本科純藝背景的銜接課</dd><dt>博士</dt><dd>實踐型博士，要研究計劃</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名字不重要，看實際週數和工作室安排。Slade 的 MA 也是兩年，牛津 MFA 卻只有 9 個月。</p>",
-   {
-    "group": "route",
-    "chips": [
-     "看週數"
-    ]
-   }
-  ],
-  [
-   "英國名校",
+   "英國院校",
    "倫敦大學學院",
    "倫敦",
    "<p class=\"ap-en\">University College London｜Slade School of Fine Art</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 Fine Art BA（4 年）</span><small>£42,700／年</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Fine Art MA／MFA（2 年）</span><small>£39,200／年｜純藝本科二等學位以上｜英語 Level 2（雅思 7.0，各項 6.5；托福 100）｜約 1 月初截止</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">Slade 純藝博士 MPhil/PhD</span><small>£31,300／年</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>英國最老牌的大學純藝系之一，分繪畫、雕塑、純藝媒體三組。學費全英最高一檔，每組每年只有一個 £3,750 國際生獎學金。</p>",
    {
-    "group": "uni",
+    "group": "uk",
     "chips": [
+     "綜合大學",
      "QS 2027 第 8",
      "兩年制"
     ],
@@ -294,13 +227,14 @@
    }
   ],
   [
-   "英國名校",
+   "英國院校",
    "牛津大學",
    "牛津",
    "<p class=\"ap-en\">University of Oxford｜Ruskin School of Art</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 Fine Art BFA（3 年）</span><small>£43,600／年（2026/27）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Master of Fine Art（9 個月）</span><small>£41,250（2025-26 入學）｜學位與作品集審核</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">純藝博士 DPhil</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>牛津名氣大、資源好（阿什莫林博物館），但 MFA 只有 9 個月，人數很少。想要牛津學歷可以考慮，想慢慢做作品不夠時間。</p>",
    {
-    "group": "uni",
+    "group": "uk",
     "chips": [
+     "綜合大學",
      "QS 2027 第 4",
      "9 個月"
     ],
@@ -312,13 +246,14 @@
    }
   ],
   [
-   "英國名校",
+   "英國院校",
    "愛丁堡大學",
    "愛丁堡",
    "<p class=\"ap-en\">The University of Edinburgh｜Edinburgh College of Art</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 Fine Art MA (Hons)（5 年，純藝加藝術史）</span><small>約 £36,800／年（第三方）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">當代藝術實踐 Contemporary Art Practice MA（1 年）／MFA（2 年）</span><small>MA £31,600；MFA £21,650／年（2025-26）｜雅思以官網為準</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>綜合大學裏的老牌藝術學院，MFA 每年學費比 MA 便宜，兩年總價接近。蘇格蘭生活費比倫敦低。</p>",
    {
-    "group": "uni",
+    "group": "uk",
     "chips": [
+     "綜合大學",
      "QS 2027 第 35",
      "有 MFA"
     ],
@@ -330,13 +265,14 @@
    }
   ],
   [
-   "英國名校",
+   "英國院校",
    "列斯大學",
    "列斯",
    "<p class=\"ap-en\">University of Leeds｜School of Fine Art, History of Art and Cultural Studies</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Fine Art MA（12 個月）</span><small>£26,000（2025 入學全程）｜相關專業 2:1｜雅思 6.5，各項 6.0</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">其他</b><div><span class=\"lv-n\">本科、博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>羅素集團大學，一年制、價錢中等，附近有亨利摩爾研究所和赫普沃斯美術館。適合想兼顧理論、日後讀博的人。</p>",
    {
-    "group": "uni",
+    "group": "uk",
     "chips": [
+     "綜合大學",
      "QS 2027 第 77",
      "一年制"
     ],
@@ -348,13 +284,14 @@
    }
   ],
   [
-   "英國名校",
+   "英國院校",
    "紐卡素大學",
    "紐卡素",
    "<p class=\"ap-en\">Newcastle University｜School of Arts and Cultures</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Master of Fine Art（2 年）</span><small>約 £27,450／年（第三方）｜純藝 2:2 加近期作品集</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Fine Art MA（1 年）</span><small>約 £26,500（第三方）｜讀完可申請直升 MFA 第二階段</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">純藝博士 MPhil／PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>羅素集團大學裏少有的兩年制 MFA，入學門檻 2:2，比倫敦名校友善。先讀一年 MA 再決定要不要升 MFA，很有彈性。</p>",
    {
-    "group": "uni",
+    "group": "uk",
     "chips": [
+     "綜合大學",
      "羅素集團",
      "兩年制"
     ],
@@ -366,13 +303,14 @@
    }
   ],
   [
-   "英國名校",
+   "英國院校",
    "雷丁大學",
    "雷丁",
    "<p class=\"ap-en\">University of Reading｜Reading School of Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Fine Art MA（12 個月）</span><small>約 £26,450（第三方）｜24 小時獨立工作室</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">其他</b><div><span class=\"lv-n\">本科、博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>倫敦近郊，學生有 24 小時可用的獨立工作室，導師多為在展藝術家，看重展覽和出版實踐。</p>",
    {
-    "group": "uni",
+    "group": "uk",
     "chips": [
+     "綜合大學",
      "一年制",
      "近倫敦"
     ],
@@ -384,14 +322,14 @@
    }
   ],
   [
-   "倫敦藝校",
+   "英國院校",
    "皇家藝術學院",
    "倫敦",
    "<p class=\"ap-en\">Royal College of Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">當代藝術實踐 Contemporary Art Practice MA（1 年）／MFA（2 年）</span><small>以官網為準（第三方約 £39,200–40,200／年）｜作品集＋300 字陳述</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">繪畫 Painting MA／雕塑 Sculpture MA／攝影 Photography MA</span><small>1 年（45 週）｜分三輪截止</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">藝術博士 MPhil／PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>只辦研究生的藝術大學，名氣最大、學費最高。一年制 MA 很緊湊，想多做一年可選 MFA；校友網絡是最大賣點。</p>",
    {
-    "group": "art",
+    "group": "uk",
     "chips": [
-     "專門藝校",
+     "倫敦藝校",
      "分三輪"
     ],
     "primary": {
@@ -402,13 +340,14 @@
    }
   ],
   [
-   "倫敦藝校",
+   "英國院校",
    "金匠學院",
    "倫敦",
    "<p class=\"ap-en\">Goldsmiths, University of London</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 BA Fine Art</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 MFA Fine Art（2 年）</span><small>約 £30,750／年（第三方）｜雅思 7.0，寫作 7.0（第三方）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">藝術博士 MPhil／PhD Art</span><small>£27,500／年（2026/27）</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>YBA（英國青年藝術家）一代出身的學校，評圖出名嚴格、理論重。每年有 6 個 £5,000 第一年學費減免。</p>",
    {
-    "group": "art",
+    "group": "uk",
     "chips": [
+     "倫敦藝校",
      "兩年制",
      "理論重"
     ],
@@ -420,13 +359,14 @@
    }
   ],
   [
-   "倫敦藝校",
+   "英國院校",
    "中央聖馬丁",
    "倫敦",
    "<p class=\"ap-en\">University of the Arts London｜Central Saint Martins</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 MA Fine Art（2 年，60 週）</span><small>£20,240／年（2027 入學）｜雅思 6.5，各項 5.5｜2026-12-01、2027-02-17 兩輪</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝數碼 MA Fine Art: Digital（網上）</span><small>£17,440／年（2026 入學）</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">其他</b><div><span class=\"lv-n\">本科、博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>倫敦名校裏每年學費最低的兩年制純藝碩士，工作室在 Archway 獨立大樓。國際生人多，第一輪就要遞。</p>",
    {
-    "group": "art",
+    "group": "uk",
     "chips": [
+     "倫敦藝校",
      "60 週",
      "兩輪截止"
     ],
@@ -438,13 +378,14 @@
    }
   ],
   [
-   "倫敦藝校",
+   "英國院校",
    "切爾西藝術學院",
    "倫敦",
    "<p class=\"ap-en\">University of the Arts London｜Chelsea College of Arts</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 BA (Hons) Fine Art（3 年）</span><small>£31,510／年（2027 入學）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 MA Fine Art（15 個月）</span><small>£35,585（2027 入學）｜雅思 6.5，各項 5.5｜2026-12-01、2027-02-17 兩輪</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>泰特不列顛旁邊，重專業實踐和就業。2026/27 國際生名額提早收滿，要趁第一輪申請。</p>",
    {
-    "group": "art",
+    "group": "uk",
     "chips": [
+     "倫敦藝校",
      "15 個月",
      "早滿"
     ],
@@ -456,13 +397,14 @@
    }
   ],
   [
-   "倫敦藝校",
+   "英國院校",
    "倫敦城市行會藝術學院",
    "倫敦",
    "<p class=\"ap-en\">City & Guilds of London Art School</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 BA (Hons) Fine Art</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 MA Fine Art（1 年）</span><small>£22,660（2026/27）｜純藝或相關本科｜15–20 張作品集</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>小型獨立藝校，學生少、一對一時間多，偏重繪畫和材料。倫敦學費最低一檔，適合想要小班的人。</p>",
    {
-    "group": "art",
+    "group": "uk",
     "chips": [
+     "倫敦藝校",
      "小班",
      "學費低"
     ],
@@ -474,13 +416,14 @@
    }
   ],
   [
-   "倫敦藝校",
+   "英國院校",
    "金斯頓大學",
    "倫敦",
    "<p class=\"ap-en\">Kingston University｜Kingston School of Art</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 Fine Art BA (Hons)</span><small>£21,400／年（2026/27）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Fine Art MFA（2 年）</span><small>約 £23,700／年（第三方）｜純藝 2:2</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>倫敦西南的老牌藝校，兩年制 MFA、2:2 可申，學費在倫敦屬中低。</p>",
    {
-    "group": "art",
+    "group": "uk",
     "chips": [
+     "倫敦藝校",
      "兩年制",
      "2:2 可申"
     ],
@@ -492,13 +435,14 @@
    }
   ],
   [
-   "英國各地",
+   "英國院校",
    "格拉斯哥藝術學院",
    "格拉斯哥",
    "<p class=\"ap-en\">The Glasgow School of Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Master of Fine Art（2 年）</span><small>£26,420／年（2026/27，第三方）｜純藝或相關本科</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">當代藝術實踐 MLitt Contemporary Art Practice（1 年）</span><small>以官網為準</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">其他</b><div><span class=\"lv-n\">本科、博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>英國少數仍獨立的藝術學院，學位由格拉斯哥大學頒發，透納獎得主很多出自這裏。城市藝術氣氛濃，生活費比倫敦低。</p>",
    {
-    "group": "reg",
+    "group": "uk",
     "chips": [
+     "英國各地",
      "QS 藝設第 8",
      "兩年制"
     ],
@@ -510,13 +454,14 @@
    }
   ],
   [
-   "英國各地",
+   "英國院校",
    "曼徹斯特城市大學",
    "曼徹斯特",
    "<p class=\"ap-en\">Manchester Metropolitan University｜Manchester School of Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 MA Fine Art（1 年）／MFA（2 年）</span><small>£22,000／年（2026 入學）</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">其他</b><div><span class=\"lv-n\">本科、博士以官網為準</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>1838 年創辦的曼徹斯特藝術學院，學費中等，城市大、畫廊多。可以先讀 MA，想多做再升 MFA。</p>",
    {
-    "group": "reg",
+    "group": "uk",
     "chips": [
+     "英國各地",
      "有 MFA",
      "學費中"
     ],
@@ -528,13 +473,14 @@
    }
   ],
   [
-   "英國各地",
+   "英國院校",
    "列斯藝術大學",
    "列斯",
    "<p class=\"ap-en\">Leeds Arts University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 Fine Art BA (Hons)</span><small>約 £18,600／年（第三方）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 Fine Art MA（1 年）</span><small>約 £18,900（第三方）</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>專門藝術大學，規模小、學費在英國最低一檔。適合預算緊、想先在英國拿碩士的人。</p>",
    {
-    "group": "reg",
+    "group": "uk",
     "chips": [
+     "英國各地",
      "預算低",
      "一年制"
     ],
@@ -546,13 +492,14 @@
    }
   ],
   [
-   "另類路線",
+   "英國院校",
    "皇家藝術研究院",
    "倫敦",
    "<p class=\"ap-en\">Royal Academy Schools</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">研究生課程 Postgraduate Programme（3 年）</span><small>免學費｜每年 10–17 人｜無須學歷，看作品</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>全英唯一完全免學費的三年制研究生課程，發的是皇家藝術研究院研究生文憑，不是學位，但業界認可。名額極少，適合已經有成熟作品的人。</p>",
    {
-    "group": "alt",
+    "group": "uk",
     "chips": [
+     "免學費／轉專業",
      "免學費",
      "3 年"
     ],
@@ -564,13 +511,14 @@
    }
   ],
   [
-   "另類路線",
+   "英國院校",
    "金匠研究生文憑",
    "倫敦",
    "<p class=\"ap-en\">Goldsmiths｜Graduate Diploma in Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">藝術研究生文憑 Graduate Diploma in Art（1 年）</span><small>以官網為準｜讀完保證升金匠 MA／MFA 藝術課</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>本科不是純藝、作品還不夠的人，先讀一年文憑再升碩士，比直接申請穩。</p>",
    {
-    "group": "alt",
+    "group": "uk",
     "chips": [
+     "免學費／轉專業",
      "轉專業",
      "保升碩"
     ],
@@ -582,13 +530,14 @@
    }
   ],
   [
-   "另類路線",
+   "英國院校",
    "城市行會研究生文憑",
    "倫敦",
    "<p class=\"ap-en\">City & Guilds of London Art School｜Graduate Diploma Arts: Fine Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝研究生文憑 Graduate Diploma Arts: Fine Art（1 年）</span><small>£20,215（2026/27）</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>同樣是轉專業銜接，學費比直接讀碩士低，小班手把手補作品集。</p>",
    {
-    "group": "alt",
+    "group": "uk",
     "chips": [
+     "免學費／轉專業",
      "轉專業",
      "小班"
     ],
@@ -600,12 +549,12 @@
    }
   ],
   [
-   "美國院校",
+   "北美院校",
    "耶魯大學",
    "紐黑文",
    "<p class=\"ap-en\">Yale University｜Yale School of Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">繪畫與版畫 Painting/Printmaking MFA、雕塑 Sculpture MFA、攝影 Photography MFA（2 年）</span><small>US$50,198／年（2026-27）｜約 1 月上旬截止｜申請費 US$100</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>美國最頂尖的研究生藝術學院之一，只辦 MFA，每個方向收很少人。學費加住宿、材料，一年總開支接近八萬美元，但有獎助學金。</p>",
    {
-    "group": "us",
+    "group": "na",
     "chips": [
      "QS 2027 第 16",
      "只辦碩士"
@@ -618,12 +567,12 @@
    }
   ],
   [
-   "美國院校",
+   "北美院校",
    "哥倫比亞大學",
    "紐約",
    "<p class=\"ap-en\">Columbia University｜School of the Arts</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">視覺藝術 Visual Arts MFA（2 年）</span><small>學費以官網為準｜每年約 1,000–1,200 人申請 27 個名額｜本科不必是藝術</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>紐約畫廊圈中心，每位 MFA 學生有 24 小時私人工作室。錄取率很低，本科不是藝術也能申請。</p>",
    {
-    "group": "us",
+    "group": "na",
     "chips": [
      "QS 2027 第 43",
      "27 個名額"
@@ -636,12 +585,12 @@
    }
   ],
   [
-   "美國院校",
+   "北美院校",
    "芝加哥藝術學院",
    "芝加哥",
    "<p class=\"ap-en\">School of the Art Institute of Chicago</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝工作室 BFA</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">工作室藝術 MFA in Studio（2 年）</span><small>US$61,980／年（2026-27，30 學分）</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>美國最大的獨立藝術學院之一，旁邊就是芝加哥藝術博物館。MFA 不分死系別，可跨部門找導師。</p>",
    {
-    "group": "us",
+    "group": "na",
     "chips": [
      "專門藝校",
      "可跨系"
@@ -654,12 +603,12 @@
    }
   ],
   [
-   "美國院校",
+   "北美院校",
    "加州大學洛杉磯分校",
    "洛杉磯",
    "<p class=\"ap-en\">University of California, Los Angeles｜School of the Arts and Architecture</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">藝術 Art MFA</span><small>學費以官網為準｜另收專業學位附加學費</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>公立大學裏最強的 MFA 之一，洛杉磯藝術圈資源多。國際生按非加州居民收費，學費比私立藝校低。</p>",
    {
-    "group": "us",
+    "group": "na",
     "chips": [
      "QS 2027 第 49",
      "公立"
@@ -672,12 +621,12 @@
    }
   ],
   [
-   "美國院校",
+   "北美院校",
    "羅德島設計學院",
    "普羅維登斯",
    "<p class=\"ap-en\">Rhode Island School of Design</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">繪畫 Painting BFA 等</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">繪畫 Painting MFA（2 年）／雕塑、版畫、攝影 MFA</span><small>約 US$66,460／年（2026-27，第三方）｜托福 93 或雅思 6.5｜1 月 5 日截止</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>美國排名最高的藝術設計學院之一，MFA 學生有 24 小時私人或半私人工作室，國際生與本地生同價。</p>",
    {
-    "group": "us",
+    "group": "na",
     "chips": [
      "專門藝校",
      "兩年制"
@@ -690,12 +639,12 @@
    }
   ],
   [
-   "美國院校",
+   "北美院校",
    "加州藝術學院",
    "洛杉磯",
    "<p class=\"ap-en\">California Institute of the Arts (CalArts)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">藝術 Art BFA</span><small>US$62,954／年（2026-27）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">藝術 MFA: Art（2 年）</span><small>研究生與本科同一學費標準｜12 月 1 日優先截止、1 月 5 日正式截止</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>迪士尼創辦的實驗派藝校，觀念、跨媒材很強。學費高，校園在洛杉磯近郊，生活要有車。</p>",
    {
-    "group": "us",
+    "group": "na",
     "chips": [
      "專門藝校",
      "實驗派"
@@ -816,12 +765,12 @@
    }
   ],
   [
-   "亞太院校",
+   "亞洲院校",
    "香港浸會大學",
    "香港",
    "<p class=\"ap-en\">Hong Kong Baptist University｜Academy of Visual Arts</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">視覺藝術 BA (Hons) in Visual Arts（4 年）</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">視覺藝術 MA in Visual Arts（1 年）</span><small>非本地 HK$168,000（全程，2026 入學）｜英語授課</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">視覺藝術博士 PhD／MPhil</span><small>HK$49,500／年（2027/28，政府資助名額）</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>香港最主要的實踐型視覺藝術學院，碩士一年、價錢比英國低很多，離內地近。</p>",
    {
-    "group": "ap",
+    "group": "asia",
     "chips": [
      "QS 2027 第 216",
      "一年制"
@@ -834,12 +783,12 @@
    }
   ],
   [
-   "亞太院校",
+   "亞洲院校",
    "香港中文大學",
    "香港",
    "<p class=\"ap-en\">The Chinese University of Hong Kong｜Department of Fine Arts</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">藝術碩士 Master of Fine Arts</span><small>HK$49,500（2027/28）｜宜主修藝術</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">藝術文學碩士 MA in Fine Arts（兼讀 2 年）</span><small>HK$96,500／年</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>學費以本地研究生標準計，很便宜，但名額少，偏好純藝本科。中國書畫傳統強。</p>",
    {
-    "group": "ap",
+    "group": "asia",
     "chips": [
      "QS 2027 第 18",
      "學費低"
@@ -852,12 +801,12 @@
    }
   ],
   [
-   "亞太院校",
+   "亞洲院校",
    "新加坡拉薩爾藝術學院",
    "新加坡",
    "<p class=\"ap-en\">LASALLE College of the Arts｜University of the Arts Singapore</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝 MA Fine Arts（1 年）</span><small>S$31,500（全程，2026 年 8 月入學，含消費稅）｜英語授課</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>新加坡藝術大學成員，研究型一年制，本地生與國際生同價。適合想留在東南亞發展的人。</p>",
    {
-    "group": "ap",
+    "group": "asia",
     "chips": [
      "一年制",
      "同價"
@@ -870,12 +819,12 @@
    }
   ],
   [
-   "亞太院校",
+   "大洋洲院校",
    "墨爾本大學",
    "墨爾本",
    "<p class=\"ap-en\">The University of Melbourne｜Victorian College of the Arts</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">純藝 Bachelor of Fine Arts (Visual Art)（3 年）</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">藝術碩士 Master of Fine Arts（研究型，2 年）</span><small>約 A$50,720／年（第三方）｜均分 75（第三方）</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>澳洲最強的綜合大學之一，研究型 MFA 要寫研究計劃，畢業有年度畢業展。</p>",
    {
-    "group": "ap",
+    "group": "oc",
     "chips": [
      "QS 2027 第 22",
      "研究型"
@@ -888,12 +837,12 @@
    }
   ],
   [
-   "亞太院校",
+   "大洋洲院校",
    "莫納什大學",
    "墨爾本",
    "<p class=\"ap-en\">Monash University｜Faculty of Art, Design and Architecture</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">純藝碩士 Master of Fine Art（研究型）</span><small>約 A$44,200／年（第三方）｜約 11 月 1 日截止（翌年 3 月入學）</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>研究型純藝碩士，以創作加展覽結業，繪畫、版畫、裝置、攝影都可以做。</p>",
    {
-    "group": "ap",
+    "group": "oc",
     "chips": [
      "QS 2027 第 31",
      "研究型"
@@ -906,12 +855,12 @@
    }
   ],
   [
-   "亞太院校",
+   "亞洲院校",
    "東京藝術大學",
    "東京",
    "<p class=\"ap-en\">Tokyo University of the Arts｜Global Art Practice</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">國際藝術實踐 Global Art Practice 修士（2 年）</span><small>學費約 ¥642,960／年＋入學金 ¥338,400（第三方）｜設外國留學生入試</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>日本唯一國立藝術大學。國際藝術實踐專攻有專門的留學生考試，與海外藝術大學合辦課程、經常出國。其他專攻多為日語授課。</p>",
    {
-    "group": "ap",
+    "group": "asia",
     "chips": [
      "國立藝大",
      "留學生考"
@@ -922,43 +871,8 @@
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>美術研究科修士課程｜グローバルアートプラクティス專攻</b><br>設外國留學生入試（第一期）；課程 4 月開始。多國籍學生協作，含與海外藝術大學的聯合課程、長期海外交流及工房實技。沒有日本在留資格者須在入學手續時取得，申請約需三個月。</p><ul><li><a href=\"https://admissions.geidai.ac.jp/en/wp-content/uploads/2025/06/2026finearts_gap_period1_jp.pdf\" target=\"_blank\" rel=\"noopener\">官方課程頁 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-09。官方公開資料中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p>"
    }
-  ],
-  [
-   "申請要點",
-   "作品集",
-   "準備材料",
-   "<div class=\"ap-g\"><b>一般要交</b><dl><dt>作品</dt><dd>15–20 件，近兩年為主</dd><dt>說明</dt><dd>每件寫媒材、尺寸、想法</dd><dt>陳述</dt><dd>300–500 字，講清創作方向</dd><dt>研究</dt><dd>部分學校要短文或研究計劃</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>作品要能看出一條連貫的創作線索，不是作品越多越好。</p>",
-   {
-    "group": "apply",
-    "chips": [
-     "作品集"
-    ]
-   }
-  ],
-  [
-   "申請要點",
-   "面試",
-   "評圖式問答",
-   "<div class=\"ap-g\"><b>常被問</b><dl><dt>你的作品</dt><dd>為甚麼這樣做、受誰影響</dd><dt>為何此校</dt><dd>說得出導師和工作室</dd><dt>兩年計劃</dt><dd>想實驗甚麼新方向</dd><dt>看展</dt><dd>最近看過哪些展、怎樣看</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>純藝面試像一次小型評圖，要能用英文講自己的作品。</p>",
-   {
-    "group": "apply",
-    "chips": [
-     "面試"
-    ]
-   }
-  ],
-  [
-   "申請要點",
-   "時間預算",
-   "截止與花費",
-   "<div class=\"ap-g\"><b>時間</b><dl><dt>9–10 月</dt><dd>定校、整理作品集</dd><dt>12–1 月</dt><dd>UAL 第一輪、Slade 截止</dd><dt>2–6 月</dt><dd>其他學校、RCA 後輪</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>學費</dt><dd>英國約 £18,900–41,250／年；美國約 US$50,000–67,000／年；德國施泰德免學費</dd><dt>材料</dt><dd>另計，畢業展更多</dd></dl></div>",
-   {
-    "group": "apply",
-    "chips": [
-     "截止"
-    ]
-   }
   ]
  ],
- "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助選校、整理作品集和創作陳述、準備英文面試、遞交申請及跟進錄取。有合作傭金的院校免費代辦；不付傭金的院校 ¥2,800 申請 5 所（可付等值港幣或新台幣）。作品集輔導另見<a href=\"/zh/services/art-portfolio-coaching/\">作品輔導</a>。學費、申請費、語言考試及簽證等第三方費用另計。錄取由院校決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=英國純藝碩士諮詢\">電郵諮詢</a></div></section>"
+ "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助選校、整理作品集和創作陳述、準備英文面試、遞交申請及跟進錄取。有合作傭金的院校免費代辦；不付傭金的院校 ¥2,800 申請 5 所（可付等值港幣或新台幣）。作品集輔導另見<a href=\"/zh/services/art-portfolio-coaching/\">作品輔導</a>。學費、申請費、語言考試及簽證等第三方費用另計。錄取由院校決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=英國純藝碩士諮詢\">電郵諮詢</a></div></section>",
+ "guideHtml": "<section class=\"fa-guide\" id=\"sec-guide\"><h2>選校與申請</h2><div class=\"fa-g-grid\"><div class=\"fa-g-item\"><h3>怎樣算值</h3><div class=\"ap-g\"><b>看四樣</b><dl><dt>工作室</dt><dd>有沒有獨立工作室、能用多久</dd><dt>導師</dt><dd>是不是在展的藝術家</dd><dt>畢業展</dt><dd>藏家、畫廊會不會來看</dd><dt>學制</dt><dd>一年太趕，兩年才夠做出作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>純藝碩士不是買學歷，是買兩年工作室、導師和圈子。排名只作參考，畢業展和校友去向更實在。</p></div><div class=\"fa-g-item\"><h3>避雷提醒</h3><div class=\"ap-g\"><b>容易後悔</b><dl><dt>一年制 MA</dt><dd>9–12 個月，作品剛起步就畢業</dd><dt>大班授課</dt><dd>人多工作室小，導師見得少</dd><dt>只看名氣</dt><dd>名校學費高，工作室條件未必最好</dd><dt>後補申請</dt><dd>熱門課國際生名額早滿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想認真做創作，優先兩年制 MFA 或 60 週 MA；只想要學歷轉行，一年制也可以，但要清楚取捨。</p></div><div class=\"fa-g-item\"><h3>MA與MFA</h3><div class=\"ap-g\"><b>英國叫法</b><dl><dt>MA</dt><dd>多為一年，部分藝校延長到 15 個月或兩年</dd><dt>MFA</dt><dd>多為兩年，工作室時間更長</dd><dt>研究生文憑</dt><dd>非本科純藝背景的銜接課</dd><dt>博士</dt><dd>實踐型博士，要研究計劃</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名字不重要，看實際週數和工作室安排。Slade 的 MA 也是兩年，牛津 MFA 卻只有 9 個月。</p></div><div class=\"fa-g-item\"><h3>作品集</h3><div class=\"ap-g\"><b>一般要交</b><dl><dt>作品</dt><dd>15–20 件，近兩年為主</dd><dt>說明</dt><dd>每件寫媒材、尺寸、想法</dd><dt>陳述</dt><dd>300–500 字，講清創作方向</dd><dt>研究</dt><dd>部分學校要短文或研究計劃</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>作品要能看出一條連貫的創作線索，不是作品越多越好。</p></div><div class=\"fa-g-item\"><h3>面試</h3><div class=\"ap-g\"><b>常被問</b><dl><dt>你的作品</dt><dd>為甚麼這樣做、受誰影響</dd><dt>為何此校</dt><dd>說得出導師和工作室</dd><dt>兩年計劃</dt><dd>想實驗甚麼新方向</dd><dt>看展</dt><dd>最近看過哪些展、怎樣看</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>純藝面試像一次小型評圖，要能用英文講自己的作品。</p></div><div class=\"fa-g-item\"><h3>時間預算</h3><div class=\"ap-g\"><b>時間</b><dl><dt>9–10 月</dt><dd>定校、整理作品集</dd><dt>12–1 月</dt><dd>UAL 第一輪、Slade 截止</dd><dt>2–6 月</dt><dd>其他學校、RCA 後輪</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>學費</dt><dd>英國約 £18,900–41,250／年；美國約 US$50,000–67,000／年；德國施泰德免學費</dd><dt>材料</dt><dd>另計，畢業展更多</dd></dl></div></div></div></section>"
 }
