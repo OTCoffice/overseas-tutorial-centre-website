@@ -534,6 +534,27 @@
         "group": "central-europe"
       },
       {
+        "tab": "eu",
+        "region": "阿爾巴尼亞",
+        "badge": "居留",
+        "title": "阿國居留",
+        "chips": [
+          "免簽入境",
+          "e-Albania",
+          "五年永居"
+        ],
+        "desc": "中國護照免簽入境，網上申請單一許可（數字遊民、退休等）；一年起臨時居留，住滿五年才可申永居，非歐盟身份。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://e-albania.al/assets/services/DPPSH/15146_anglisht_kerkese_leje_unike.pdf"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/albania-residence/"
+        },
+        "group": "central-europe"
+      },
+      {
         "tab": "oc",
         "id": "au-work",
         "region": "澳洲",
