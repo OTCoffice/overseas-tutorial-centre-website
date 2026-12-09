@@ -1,7 +1,7 @@
 const {pageShell}=require('../site');
 const {categoryDirectory,overviewDirectory}=require('./hub-cards.cjs');
 const groups=[
-  ["study","留學申請","從選校、入學申請到轉學與學分認定。",[
+  ["study","留學申請","長期留學（本科、碩士、博士、升本）與短期遊學（寒暑校、語言學校、研學）。",[
     ["study-planning","選校預算",[
       ["全球出國指南","/zh/global-guide/","互動地球、國家路線、官方入口、收藏與個人清單。"],
       ["留學規劃","/zh/study-planning/","按學歷、預算和入學時間安排選校及申請。"],
@@ -89,9 +89,20 @@ const groups=[
       ["美碩推薦","/zh/services/us-masters-recommendation-letters/","美國文科碩士推薦信要求、選交項目、推薦人與網申提交。"],
       ["推薦信","/zh/services/recommendation-letters/","按推薦人口吻起草，一頁約四五百字；推薦人審閱同意後簽名或自行提交，港碩、英碩、美碩要求。"],
       ["學歷認證","/zh/services/credential-evaluation-document-coordination/","WES 等學歷評估文件、原校重送與收件跟進。"]
+    ]],
+    ["study-exchange","短期遊學",[
+      ["語校聯盟","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
+      ["寒暑校","/zh/summer-school-alliance/","按國家比較暑校、遊學及假期短期項目。"],
+      ["簡報競賽","/zh/services/presentation-engineering-contests/","大學生寒假：英文演講會、全國英語簡報比賽、土木抗震盃與一月工程冬校。"],
+      ["研學評估","/zh/services/study-tour-programme-review/","名校參訪、寒暑校及第三方研學的課程、主辦、費用與退款資料比較。"],
+      ["藝術駐村","/zh/services/art-study-residency/","14國藝術短課、自費及徵選駐村；按國家查看資格、費用與申請安排。"],
+      ["歐洲交換","/zh/services/europe-exchange-support/","交換選校、選課、學分、均分與升碩銜接。"],
+      ["韓國交換","/zh/services/korea-exchange-support/","韓國交換選校、課程語言、學分與行前準備。"],
+      ["美高交換","/zh/us-high-school-exchange-support/","交換項目、申請條件及文件準備。"],
+      ["訪問學者","/zh/services/visiting-scholar-support/","項目與導師、研究計劃、訪問邀請及醫學觀摩申請支援。"]
     ]]
   ]],
-  ["visa","簽證交流","簽證文件、工作與居留，以及交換、遊學與短期計劃。",[
+  ["visa","簽證交流","簽證文件、工作與居留。",[
     ["visa-applications","簽證居留",[
       ["簽證申請","/zh/services/visa-application-support/","文件清單、準備時間表、進度與行前資料。"],
       ["移民聯盟","/zh/immigration-alliance/","各國工作與居留政策、歐洲36國專頁及外部資料索引。"],
@@ -113,18 +124,6 @@ const groups=[
       ["加拿大EE","/zh/services/canada-express-entry/","加拿大快速移民工作經驗認定：1 年 1,560 小時、TEER 0–3、遠程工作算不算、推薦信與 CRS 加分。"],
       ["加拿大省提名","/zh/services/canada-pnp/","全國目標 91,500；安省 14,119、亞省 6,603、卑詩 6,254 名額；卑詩改為醫護、托兒、建築技工優先，學生類別取消；亞省機會類別要有效工簽和亞省聘書。"],
       ["加拿大護工","/zh/services/canada-caregiver/","兩個居家護工試點自 2026 年 3 月 31 日起暫停收件至 2030 年 3 月 30 日；改走幼教（TEER 2）、護理助理、卑詩托兒及醫護省提名等替代路線。"]
-    ]],
-    ["study-exchange","遊學交流",[
-      ["語言學校","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
-      ["大學語校","/zh/services/north-america-university-esl/","美國、加拿大 72 所大學附設語言中心：每校學費、期程、簽證與選校要點。"],
-      ["寒暑校","/zh/summer-school-alliance/","按國家比較暑校、遊學及假期短期項目。"],
-      ["簡報競賽","/zh/services/presentation-engineering-contests/","大學生寒假：英文演講會、全國英語簡報比賽、土木抗震盃與一月工程冬校。"],
-      ["研學評估","/zh/services/study-tour-programme-review/","名校參訪、寒暑校及第三方研學的課程、主辦、費用與退款資料比較。"],
-      ["藝術駐村","/zh/services/art-study-residency/","14國藝術短課、自費及徵選駐村；按國家查看資格、費用與申請安排。"],
-      ["歐洲交換","/zh/services/europe-exchange-support/","交換選校、選課、學分、均分與升碩銜接。"],
-      ["韓國交換","/zh/services/korea-exchange-support/","韓國交換選校、課程語言、學分與行前準備。"],
-      ["美高交換","/zh/us-high-school-exchange-support/","交換項目、申請條件及文件準備。"],
-      ["訪問學者","/zh/services/visiting-scholar-support/","項目與導師、研究計劃、訪問邀請及醫學觀摩申請支援。"]
     ]],
     ["work-exchange","短期工作",[
       ["打工度假","/zh/work-travel-alliance/","按地區查閱各國打工度假、青年流動、暑期工作交流及行前服務。"],

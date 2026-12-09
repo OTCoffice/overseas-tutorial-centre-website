@@ -1,0 +1,489 @@
+{
+ "file": "zh/language-school-alliance/index.html",
+ "route": "/zh/language-school-alliance/",
+ "directory": {
+  "title": "語校聯盟",
+  "subtitle": "17 國語校目錄與大學附設語言中心；每張卡連到官方簽證說明及 OTC 學校目錄頁。",
+  "searchPlaceholder": "國家、語言、城市",
+  "tipLabel": "先看這裡",
+  "tip": "語校錄取不等於簽證核准，語言課程也不一定可以打工。卡上簽證要點取自各國主管機關，申請前以官方最新公布為準。合作學校的申請代辦免收服務費，學費、住宿、保險及簽證等第三方費用另付。未滿 18 歲、只在寒暑假出去，看<a href=\"/zh/summer-school-alliance/\">寒暑校</a>。",
+  "groupTitle": "全部國家",
+  "tabs": [
+   {
+    "id": "en",
+    "label": "英語國家"
+   },
+   {
+    "id": "asia",
+    "label": "亞洲語言"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲語言"
+   }
+  ],
+  "footer": "<p>官方入口整理：2026-10-05；學校資料的核對日期見各國目錄頁。</p>",
+  "groups": [
+   {
+    "id": "eu-en",
+    "label": "歐洲英語",
+    "desc": "英國・愛爾蘭・馬耳他",
+    "heroNote": "短期學簽、ILEP 課程",
+    "anchor": "sec-eu-en"
+   },
+   {
+    "id": "na",
+    "label": "北美",
+    "desc": "美國・加拿大・大學附設語言中心",
+    "heroNote": "I-20、學習許可",
+    "anchor": "sec-na"
+   },
+   {
+    "id": "oc",
+    "label": "大洋洲",
+    "desc": "澳洲・新西蘭",
+    "heroNote": "CRICOS、英語學生簽",
+    "anchor": "sec-oc"
+   },
+   {
+    "id": "sea",
+    "label": "東南亞",
+    "desc": "菲律賓・馬來西亞・新加坡",
+    "heroNote": "一對一課、學生准證",
+    "anchor": "sec-sea"
+   },
+   {
+    "id": "ea",
+    "label": "東亞",
+    "desc": "日本・韓國",
+    "heroNote": "留學 COE、D-4 語學堂",
+    "anchor": "sec-ea"
+   },
+   {
+    "id": "weu",
+    "label": "西中歐",
+    "desc": "法國・德國",
+    "heroNote": "大學語言中心、語言簽",
+    "anchor": "sec-weu"
+   },
+   {
+    "id": "seu",
+    "label": "南歐",
+    "desc": "西班牙・意大利・葡萄牙",
+    "heroNote": "按領館核對學生簽",
+    "anchor": "sec-seu"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "en",
+    "id": "lsa-united-kingdom",
+    "region": "歐洲",
+    "badge": "英語",
+    "title": "英國語校",
+    "chips": [
+     "12 筆",
+     "倫敦",
+     "劍橋"
+    ],
+    "desc": "<p>比較倫敦、劍橋、牛津及其他城市的成人英語與考試課程。</p><p class=\"cd-note\"><b>簽證</b>依課程長度區分訪客、短期學生及學生簽證；英語短期學生簽證不允許工作。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/visa-to-study-english/overview"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/united-kingdom/"
+    },
+    "more": "<p><b>GOV.UK｜英語短期學生簽證</b></p><p>依課程長度區分訪客、短期學生及學生簽證；英語短期學生簽證不允許工作。</p><p><small>來源：GOV.UK｜英語短期學生簽證（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "eu-en"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-ireland",
+    "region": "歐洲",
+    "badge": "英語",
+    "title": "愛爾蘭",
+    "chips": [
+     "67 筆",
+     "ILEP",
+     "都柏林"
+    ],
+    "desc": "<p>按 ILEP 與 TrustEd Ireland 官方合資格英語課程表，整理 67 筆機構／校區記錄及學校官網。</p><p class=\"cd-note\"><b>簽證</b>付款前查核課程資格、ILEP／TrustEd Ireland、財力及居留條件。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/ireland/"
+    },
+    "more": "<p><b>ISD｜留學與課程資格</b></p><p>付款前查核課程資格、ILEP／TrustEd Ireland、財力及居留條件。</p><p><small>來源：ISD｜留學與課程資格（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "eu-en"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-malta",
+    "region": "歐洲",
+    "badge": "英語",
+    "title": "馬耳他",
+    "chips": [
+     "7 筆",
+     "本島",
+     "Gozo"
+    ],
+    "desc": "<p>比較馬耳他本島與 Gozo 的英語學校，亦可查詢親子及成熟學員課程。</p><p class=\"cd-note\"><b>簽證</b>按國籍、課程及停留長度核對學生簽證、延期與所需文件。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://identita.gov.mt/frequently-asked-questions/visa/"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/malta/"
+    },
+    "more": "<p><b>Identità｜簽證問答及學生文件</b></p><p>按國籍、課程及停留長度核對學生簽證、延期與所需文件。</p><p><small>來源：Identità｜簽證問答及學生文件（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "eu-en"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-united-states",
+    "region": "北美",
+    "badge": "英語",
+    "title": "美國語校",
+    "chips": [
+     "7 筆",
+     "I-20",
+     "暑期營"
+    ],
+    "desc": "<p>按地區比較成人英語課程；青少年暑期營隊另作標示。</p><p class=\"cd-note\"><b>簽證</b>確認學校資格、I-20、SEVIS 與簽證類別，勿將訪客身分視作全日制語言課程許可。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/united-states/"
+    },
+    "more": "<p><b>美國國務院｜學生簽證</b></p><p>確認學校資格、I-20、SEVIS 與簽證類別，勿將訪客身分視作全日制語言課程許可。</p><p><small>來源：美國國務院｜學生簽證（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "na"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-canada",
+    "region": "北美",
+    "badge": "英法語",
+    "title": "加拿大",
+    "chips": [
+     "139 筆",
+     "英語",
+     "法語"
+    ],
+    "desc": "<p>139 筆院校、校區與英法語課程記錄，按省份、語言及機構類別搜尋。</p><p class=\"cd-note\"><b>簽證</b>確認是否需要學習許可；僅修讀英語或法語語言課程不能據此在校外打工。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5269-applying-study-permit-outside-canada.html"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/canada/"
+    },
+    "more": "<p><b>IRCC｜學習許可申請指南</b></p><p>確認是否需要學習許可；僅修讀英語或法語語言課程不能據此在校外打工。</p><p><small>來源：IRCC｜學習許可申請指南（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "na"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-esl",
+    "region": "北美",
+    "badge": "英語",
+    "title": "大學語校",
+    "chips": [
+     "72 所",
+     "美國",
+     "加拿大"
+    ],
+    "desc": "<p>美國、加拿大 72 所大學附設語言中心，每校列學費、期程與入學要點。</p><p class=\"cd-note\"><b>適合</b>想在大學校園短讀英語、銜接升學的學生。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/north-america-university-esl/"
+    },
+    "group": "na"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-australia",
+    "region": "大洋洲",
+    "badge": "英語",
+    "title": "澳洲語校",
+    "chips": [
+     "CRICOS",
+     "雪梨",
+     "墨爾本"
+    ],
+    "desc": "<p>按城市查詢澳洲註冊教育機構；須另確認機構目前開設的語言課程。</p><p class=\"cd-note\"><b>簽證</b>同時查核院校與具體課程代碼、校區及註冊狀態，再確認學生簽證條件。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cricos.education.gov.au/"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/australia/"
+    },
+    "more": "<p><b>澳洲教育部｜CRICOS 官方課程查詢</b></p><p>同時查核院校與具體課程代碼、校區及註冊狀態，再確認學生簽證條件。</p><p><small>來源：澳洲教育部｜CRICOS 官方課程查詢（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "oc"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-new-zealand",
+    "region": "大洋洲",
+    "badge": "英語",
+    "title": "新西蘭",
+    "chips": [
+     "8 筆",
+     "奧克蘭",
+     "南島"
+    ],
+    "desc": "<p>從奧克蘭到南島，按城市比較一般英語、考試準備與院校語言課程。</p><p class=\"cd-note\"><b>簽證</b>查閱全日制英語課程、資金、保險、年齡及個別工作條件。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/visas/english-language-student-visa/"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/new-zealand/"
+    },
+    "more": "<p><b>Immigration New Zealand｜英語學生簽證</b></p><p>查閱全日制英語課程、資金、保險、年齡及個別工作條件。</p><p><small>來源：Immigration New Zealand｜英語學生簽證（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "oc"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-philippines",
+    "region": "東南亞",
+    "badge": "英語",
+    "title": "菲律賓",
+    "chips": [
+     "29 筆",
+     "一對一",
+     "宿霧"
+    ],
+    "desc": "<p>比較馬尼拉、宿霧、碧瑤與克拉克的英語學校，按一對一課時、房型及校規選擇。</p><p class=\"cd-note\"><b>簽證</b>查核 SSP 特別學習許可；另向校方確認入境停留、延期及其他適用費用。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immigration.gov.ph/services/special-study-permit/"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/philippines/"
+    },
+    "more": "<p><b>Bureau of Immigration｜Special Study Permit</b></p><p>查核 SSP 特別學習許可；另向校方確認入境停留、延期及其他適用費用。</p><p><small>來源：Bureau of Immigration｜Special Study Permit（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "sea"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-malaysia",
+    "region": "東南亞",
+    "badge": "英語",
+    "title": "馬來西亞",
+    "chips": [
+     "4 筆",
+     "口說",
+     "考試"
+    ],
+    "desc": "<p>比較一般英語、口說及考試準備，並確認課程所在地與招生對象。</p><p class=\"cd-note\"><b>簽證</b>語言中心有特定學生准證規則；確認校方資格、申請程序與體檢要求。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.imi.gov.my/index.php/en/main-services/pass/student-pass/"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/malaysia/"
+    },
+    "more": "<p><b>移民局｜Student Pass</b></p><p>語言中心有特定學生准證規則；確認校方資格、申請程序與體檢要求。</p><p><small>來源：移民局｜Student Pass（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "sea"
+   },
+   {
+    "tab": "en",
+    "id": "lsa-singapore",
+    "region": "東南亞",
+    "badge": "英語",
+    "title": "新加坡",
+    "chips": [
+     "6 筆",
+     "成人",
+     "兒童"
+    ],
+    "desc": "<p>成人英語、院校語言課程與兒童英語分開列出，方便按年齡及學習目的選擇。</p><p class=\"cd-note\"><b>簽證</b>先確認機構及課程是否適用 Student’s Pass，按 ICA 要求辦理。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ica.gov.sg/reside/STP/apply/pei"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/singapore/"
+    },
+    "more": "<p><b>ICA｜私立教育機構 Student’s Pass</b></p><p>先確認機構及課程是否適用 Student’s Pass，按 ICA 要求辦理。</p><p><small>來源：ICA｜私立教育機構 Student’s Pass（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "sea"
+   },
+   {
+    "tab": "asia",
+    "id": "lsa-japan",
+    "region": "東亞",
+    "badge": "日語",
+    "title": "日本語校",
+    "chips": [
+     "138 所",
+     "東京",
+     "大阪"
+    ],
+    "desc": "<p>按地區整理 138 所日語學校，每所寫明學費、期程和入學要求；另選出可短讀的學校。</p><p class=\"cd-note\"><b>簽證</b>長期留學核對在留資格認定證明書 COE、簽證與所在地使領館文件要求。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mofa.go.jp/j_info/visit/visa/long/visa6.html"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/japan/"
+    },
+    "more": "<p><b>外務省｜留學簽證</b></p><p>長期留學核對在留資格認定證明書 COE、簽證與所在地使領館文件要求。</p><p><small>來源：外務省｜留學簽證（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "ea"
+   },
+   {
+    "tab": "asia",
+    "id": "lsa-south-korea",
+    "region": "東亞",
+    "badge": "韓語",
+    "title": "韓國語校",
+    "chips": [
+     "44 筆",
+     "語學堂",
+     "首爾"
+    ],
+    "desc": "<p>按首爾、京畿、仁川、釜山及其他地區比較大學語學院與私人語校。校區分開列示，並附官方課程與申請入口。</p><p class=\"cd-note\"><b>簽證</b>政府留學入口；按課程核對 D-4 等適用資格及所在地使領館要求。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/south-korea/"
+    },
+    "more": "<p><b>Study in Korea｜簽證與居留</b></p><p>政府留學入口；按課程核對 D-4 等適用資格及所在地使領館要求。</p><p><small>來源：Study in Korea｜簽證與居留（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "ea"
+   },
+   {
+    "tab": "eu",
+    "id": "lsa-france",
+    "region": "西中歐",
+    "badge": "法語",
+    "title": "法國語校",
+    "chips": [
+     "78 筆",
+     "里昂",
+     "巴黎"
+    ],
+    "desc": "<p>78 個學校、中心及校區，按法國地區分類；先比大學附設中心與獨立語校。</p><p class=\"cd-note\"><b>簽證</b>用官方簽證助手按國籍、居住地及課程查詢；短期和長期程序不同。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://france-visas.gouv.fr/web/france-visas/etudier-se-former"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/france/"
+    },
+    "more": "<p><b>France-Visas｜學習與培訓</b></p><p>用官方簽證助手按國籍、居住地及課程查詢；短期和長期程序不同。</p><p><small>來源：France-Visas｜學習與培訓（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "weu"
+   },
+   {
+    "tab": "eu",
+    "id": "lsa-germany",
+    "region": "西中歐",
+    "badge": "德語",
+    "title": "德國語校",
+    "chips": [
+     "8 筆",
+     "柏林",
+     "漢堡"
+    ],
+    "desc": "<p>比較柏林、漢堡、海德堡及其他城市的德語課程，涵蓋一般、學術及專業用途。</p><p class=\"cd-note\"><b>簽證</b>獨立語言課程與升學前語言準備可能適用不同居留目的。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-residence/types/other/language-acquisition"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/germany/"
+    },
+    "more": "<p><b>聯邦政府 Make it in Germany｜語言學習簽證</b></p><p>獨立語言課程與升學前語言準備可能適用不同居留目的。</p><p><small>來源：聯邦政府 Make it in Germany｜語言學習簽證（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "weu"
+   },
+   {
+    "tab": "eu",
+    "id": "lsa-spain",
+    "region": "南歐",
+    "badge": "西語",
+    "title": "西班牙",
+    "chips": [
+     "7 筆",
+     "馬德里",
+     "南岸"
+    ],
+    "desc": "<p>按地區比較西班牙語學校，從大城市到南部海岸及北部城市。</p><p class=\"cd-note\"><b>簽證</b>可參考學生簽證及語言課程條件；遞交地點和材料以本人居住地所屬領館為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.exteriores.gob.es/Consulados/londres/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/spain/"
+    },
+    "more": "<p><b>外交部｜學生簽證（倫敦領館說明）</b></p><p>可參考學生簽證及語言課程條件；遞交地點和材料以本人居住地所屬領館為準。</p><p><small>來源：外交部｜學生簽證（倫敦領館說明）（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "seu"
+   },
+   {
+    "tab": "eu",
+    "id": "lsa-italy",
+    "region": "南歐",
+    "badge": "意語",
+    "title": "意大利",
+    "chips": [
+     "7 筆",
+     "羅馬",
+     "佛羅倫斯"
+    ],
+    "desc": "<p>比較羅馬、佛羅倫斯、波隆那、威尼斯與西西里的意大利語及文化課程。</p><p class=\"cd-note\"><b>簽證</b>輸入國籍、居住地、停留天數與 Study 目的，查詢適用材料及領館。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://vistoperitalia.esteri.it/?lang=en"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/italy/"
+    },
+    "more": "<p><b>外交部｜Visa for Italy</b></p><p>輸入國籍、居住地、停留天數與 Study 目的，查詢適用材料及領館。</p><p><small>來源：外交部｜Visa for Italy（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "seu"
+   },
+   {
+    "tab": "eu",
+    "id": "lsa-portugal",
+    "region": "南歐",
+    "badge": "葡語",
+    "title": "葡萄牙",
+    "chips": [
+     "10 筆",
+     "里斯本",
+     "波多"
+    ],
+    "desc": "<p>比較里斯本、波多、科英布拉及法魯的葡萄牙語課程，另列網上自學選項。</p><p class=\"cd-note\"><b>簽證</b>按課程及停留目的確認臨時停留或其他簽證，勿把一般語言課程等同高等教育學位。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://vistos.mne.gov.pt/en/national-visas/necessary-documentation/temporary-stay"
+    },
+    "secondary": {
+     "label": "學校目錄",
+     "href": "/zh/language-school-alliance/portugal/"
+    },
+    "more": "<p><b>外交部｜臨時停留簽證文件</b></p><p>按課程及停留目的確認臨時停留或其他簽證，勿把一般語言課程等同高等教育學位。</p><p><small>來源：外交部｜臨時停留簽證文件（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
+    "group": "seu"
+   }
+  ]
+ }
+}

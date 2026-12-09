@@ -45,7 +45,7 @@ function japanSchoolCards(body) {
   .replace('筆結果；點開地區查看學校。','筆結果');
 }
 
-function write(route,title,description,body,slug,share={}){const file=path.join(root,route,'index.html');fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,pageShell({title,current:'services',lang:'zh-Hant',locale:'zh',path:route,image:'/assets/language-'+slug+'-20260930.png',imageWidth:1200,imageHeight:630,imageAlt:title,description,body:css+body,...share}).replace(/[ \t]+$/gm,''));entries.push({type:'Page',title,url:route,desc:description})}
+function write(route,title,description,body,slug,share={}){const file=path.join(root,route,'index.html');fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,pageShell({title,current:'services',lang:'zh-Hant',locale:'zh',path:route,image:slug==='alliance'?'/assets/social/language-school-alliance-share-20261208.png':'/assets/language-'+slug+'-20260930.png',imageWidth:1200,imageHeight:slug==='alliance'?600:630,imageAlt:title,description,body:css+body,...share}).replace(/[ \t]+$/gm,''));entries.push({type:'Page',title,url:route,desc:description})}
 for(const c of selectedData){
  if(c.slug==='canada'){entries.push(...require('../content/canada-language-directory.cjs')());continue;}
  if(c.slug==='south-korea'){entries.push(...require('../content/korea-language-directory.cjs')());continue;}
@@ -115,6 +115,7 @@ hub=hub.replace('<section class="notes">','<section class="notes"><figure style=
 hub=hub.replace('<section class="steps" id="process">',serviceGuide()+'<section class="steps" id="process">').replace('<section class="notes">',government()+'<section class="notes">');
 hub=hub.replace('<a href="#process">申請流程 ↓</a>','<a href="#service-scope">免費代辦範圍 ↓</a><a href="#budget">費用與文件 ↓</a><a href="#government">政府入口 ↓</a>');
 if(!selected)write(base,'語校聯盟｜17 國語言學校・免費申請代辦｜海外督導 OTC','17國語言學校目錄，按地區及城市比較英語、法語、日語、韓語、德語、西班牙語、意大利語與葡萄牙語課程。官方連結、中文介紹及免費代辦。',hub,'alliance');
+if(!selected)require('child_process').execFileSync('node',[path.join(__dirname,'render-language-alliance-hub.cjs')],{stdio:'inherit'});
 if(selected==='south-korea'){const file=path.join(root,'zh/language-school-alliance/index.html');let page=fs.readFileSync(file,'utf8');const c=selectedData[0];page=page.replace(/<article class="country" data-country="韓國[\s\S]*?<\/article>/,card=>card.replace(/韓語 · \d+ 筆資料/,'韓語 · '+c.schools.length+' 筆資料').replace(/<p>[\s\S]*?<\/p>/,'<p>'+esc(c.intro)+'</p>'));page=page.replace(/另外 15 國的 \d+ 筆/,'另外 15 國的 '+data.reduce((n,c)=>n+c.schools.length,0)+' 筆');fs.writeFileSync(file,page);}
 if(selected==='canada'){
  const file=path.join(root,'zh/language-school-alliance/index.html');let page=fs.readFileSync(file,'utf8');

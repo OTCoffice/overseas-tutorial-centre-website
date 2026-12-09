@@ -8,7 +8,7 @@ const file = path.join(__dirname, '..', data.file);
 let html = fs.readFileSync(file, 'utf8');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const unesc = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
-const PARENT = { href: '/zh/services/categories/visa/', name: '簽證交流' };
+const PARENT = { href: '/zh/services/categories/study/#study-exchange', name: '留學申請' };
 const D = data.directory;
 const nCountry = D.cards.filter(c => c.country).length;
 const nCamp = D.cards.filter(c => c.mini).length;
@@ -17,7 +17,7 @@ const nCamp = D.cards.filter(c => c.mini).length;
 const hs = html.search(/<section class="page-hero[^"]*(summer-alliance-academic-hero|" data-ssa-hero)/);
 if (hs < 0) throw Error('hero not found');
 const he = html.indexOf('</section>', hs) + 10;
-const hero = `<section class="page-hero services-hero" data-ssa-hero><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 遊學交流</div><h1>寒暑校</h1><h2>寒校・暑校・遊學營</h2><p class="hero-sub">${nCamp} 個具體營隊寫明學費、年齡和期程，1 週起可讀，補習班、學校可整團；另有 ${nCountry} 個國家與地區方向。代辦不收代辦費。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="${PARENT.href}" title="返回上級：${PARENT.name}">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel" aria-label="寒暑校分區"></aside></div></div></section>`;
+const hero = `<section class="page-hero services-hero" data-ssa-hero><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 短期遊學</div><h1>寒暑校</h1><h2>寒校・暑校・遊學營</h2><p class="hero-sub">${nCamp} 個具體營隊寫明學費、年齡和期程，1 週起可讀，補習班、學校可整團；另有 ${nCountry} 個國家與地區方向。代辦不收代辦費。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="${PARENT.href}" title="返回上級：${PARENT.name}">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel" aria-label="寒暑校分區"></aside></div></div></section>`;
 html = html.slice(0, hs) + hero + html.slice(he);
 
 // 2. 正文：hero 之後到分享條之前，整段換成卡片目錄

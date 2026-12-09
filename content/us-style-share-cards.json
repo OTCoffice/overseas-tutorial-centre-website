@@ -2138,6 +2138,17 @@
   {"route": "/zh/services/japan-summer-research/", "slug": "japan-summer-research", "head": "日本暑研\n實驗室暑期研究", "en": "Japan Summer Research", "items": ["東大暑研 12/25 截止", "有獎學金・免費住宿", "不設最低成績"]},
   {"route": "/zh/services/art-portfolio-coaching/", "slug": "art-portfolio-coaching", "head": "藝術作品集\n輔導", "en": "Art & Design Portfolio Coaching", "items": ["想法變畫面", "八大門類導師", "整本總審分版"]},
  {
+   "route": "/zh/language-school-alliance/",
+   "slug": "language-school-alliance",
+   "head": "語校聯盟",
+   "en": "Language School Alliance · 17 Countries",
+   "items": [
+     "17 國語校目錄",
+     "官方簽證入口",
+     "合作學校免費代辦"
+   ]
+ },
+ {
    "route": "/zh/study-planning/ucl-slade-fine-art/",
    "slug": "ucl-slade-fine-art",
    "head": "Slade 純藝術",
