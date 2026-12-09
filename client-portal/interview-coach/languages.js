@@ -10,6 +10,7 @@ function header(){document.documentElement.lang={en:'en',zh:'zh-Hant',yue:'yue-H
 function source(node){if(!nodes.has(node))nodes.set(node,node.nodeValue);return nodes.get(node);}
 function textEntries(){const entries=[],walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let node;while(node=walker.nextNode()){
  const p=node.parentElement;if(!p||p.closest('#page-language,script,style,textarea,input,[hidden],[data-no-translate]'))continue;
+ if(p.closest('#captions,#feedback')&&!document.getElementById('stop').disabled)continue;
  const raw=source(node),text=raw.trim();if(!/[A-Za-z\u3400-\u9fff]/.test(text)||/^(https?:\/\/\S+|[\w.+-]+@[\w.-]+)$/.test(text)||text.length>6000)continue;
  entries.push({text,set(value){node.nodeValue=raw.replace(text,value);}});
  }
