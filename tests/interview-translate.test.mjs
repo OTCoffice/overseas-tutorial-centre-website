@@ -6,3 +6,14 @@ test('translation rejects unbounded batches and unsupported languages',()=>{for(
 test('translation preview, origin and identity gates precede database or provider',async()=>{for(const [setup,origin,status]of [[{config:{VERCEL_ENV:'production'}},'same',503],[{},'evil',403],[{verified:false},'same',403]]){const f=fixture(setup);assert.equal((await f.run(undefined,origin)).statusCode,status);assert.equal(f.queries,0);assert.equal(f.paid,0);}});
 test('daily character budget prevents upstream billing and incomplete batches are rejected',async()=>{const f=fixture({allowed:false});assert.equal((await f.run()).statusCode,429);assert.equal(f.paid,0);const incomplete=fixture({result:[]});assert.equal((await incomplete.run()).statusCode,502);});
 test('returns only complete ordered translations without leaking the server key',async()=>{const f=fixture();const r=await f.run();assert.deepEqual(r.body,{translations:['Start writing']});assert.equal(f.paid,1);assert.ok(!JSON.stringify(r.body).includes('synthetic-key'));});
+
+test('page translation updates each captured text node and keeps its original for later switches',async()=>{
+ const {readFile}=await import('node:fs/promises');const vm=await import('node:vm');
+ const script=await readFile(new URL('../client-portal/interview-coach/languages.js',import.meta.url),'utf8');
+ const nodeList=['  Start interview  ','Writing guidance'].map(nodeValue=>({nodeValue,isConnected:true,parentElement:{closest:()=>null}}));
+ const ctx={nodes:new WeakMap(),attributes:new WeakMap(),NodeFilter:{SHOW_TEXT:4},document:{body:{},getElementById:()=>({disabled:true}),querySelectorAll:()=>[],createTreeWalker:()=>{let i=0;return{nextNode:()=>nodeList[i++]||null};}}};
+ const collect=vm.runInNewContext(script.slice(script.indexOf('function source('),script.indexOf('async function translate('))+';textEntries',ctx);
+ const first=collect();first[0].set('開始面試');first[1].set('寫作指導');assert.equal(nodeList[0].nodeValue,'  開始面試  ');assert.equal(nodeList[1].nodeValue,'寫作指導');
+ const second=collect();assert.equal(second[0].text,'Start interview');assert.equal(second[1].text,'Writing guidance');second[0].set('開始面試練習');assert.equal(nodeList[0].nodeValue,'  開始面試練習  ');
+ nodeList[1].isConnected=false;second[1].set('Detached');assert.equal(nodeList[1].nodeValue,'寫作指導');
+});

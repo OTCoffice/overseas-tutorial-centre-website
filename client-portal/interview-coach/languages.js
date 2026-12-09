@@ -15,7 +15,7 @@ function textEntries(){const entries=[],walker=document.createTreeWalker(documen
  const p=node.parentElement;if(!p||p.closest('#page-language,script,style,textarea,input,[hidden],[data-no-translate]'))continue;
  if(p.closest('#captions,#feedback')&&!document.getElementById('stop').disabled)continue;
  const raw=source(node),text=raw.trim();if(!/[A-Za-z\u3400-\u9fff]/.test(text)||/^(https?:\/\/\S+|[\w.+-]+@[\w.-]+)$/.test(text)||text.length>6000)continue;
- entries.push({text,set(value){node.nodeValue=raw.replace(text,value);}});
+ const targetNode=node;entries.push({text,set(value){if(targetNode.isConnected)targetNode.nodeValue=raw.replace(text,value);}});
  }
  for(const el of document.querySelectorAll('[placeholder],[aria-label],[title]')){if(el.closest('#page-language,script,style,[hidden],[data-no-translate]'))continue;let map=attributes.get(el);if(!map){map={};attributes.set(el,map);}for(const attr of ['placeholder','aria-label','title']){if(!el.hasAttribute(attr))continue;map[attr]??=el.getAttribute(attr);const text=map[attr];if(text?.trim()&&/[A-Za-z\u3400-\u9fff]/.test(text))entries.push({text,set:value=>el.setAttribute(attr,value)});}}
  return entries;
