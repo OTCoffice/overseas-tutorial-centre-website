@@ -111,11 +111,33 @@ html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:
 html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 @media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
+</style><style id="otc-mini-cards">
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:10px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 4}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-wide{grid-column:1/-1}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 3;padding:8px 10px!important;min-height:0!important;gap:2px!important;border-top-width:2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-loc{font-size:10.5px!important;line-height:1.4;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3.cdm-zh{font-size:12.5px!important;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-en{font-family:Georgia,serif;font-size:10.5px!important;line-height:1.35!important;color:#74333a;margin:0 0 2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd{margin:0!important;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd.cdm-fee{color:#74333a;font-weight:700}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot span{font-size:11px!important;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:3px;padding:0 5px;color:#1b263d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot a{font-size:11px!important;color:#74333a;text-decoration:none;white-space:nowrap;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdx-btn{display:none!important}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 6}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 4}}
+@media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
 </style><main class="cd" id="directory">
 <div class="cd-head"><h2>韓國碩士</h2></div>
-<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">選校方向</button><button type="button" class="cd-tab" data-tab="requirements">入學要求</button><button type="button" class="cd-tab" data-tab="apply">材料時程</button><button type="button" class="cd-tab" data-tab="cost">費用資助</button><button type="button" class="cd-tab" data-tab="visa">簽證行前</button><button type="button" class="cd-tab" data-tab="service">申請服務</button><input class="cd-search" type="search" placeholder="搜尋 TOPIK、作品、費用" aria-label="搜尋"></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">選校方向</button><button type="button" class="cd-tab" data-tab="national">地方國立</button><button type="button" class="cd-tab" data-tab="requirements">入學要求</button><button type="button" class="cd-tab" data-tab="apply">材料時程</button><button type="button" class="cd-tab" data-tab="cost">費用資助</button><button type="button" class="cd-tab" data-tab="visa">簽證行前</button><button type="button" class="cd-tab" data-tab="service">申請服務</button><input class="cd-search" type="search" placeholder="搜尋釜山、TOPIK、費用" aria-label="搜尋"></div>
 <div class="cd-tip"><b>申請準備：</b>先確定課程與授課語言，再比對資格、文件和截止日；語學堂結業不等於碩士錄取。</div>
-<div class="cd-grouphead">全部要點<span><span class="cd-count">28</span> 項</span></div>
+<div class="cd-grouphead">全部要點<span><span class="cd-count">37</span> 項</span></div>
 <div class="cd-grid"><article class="cd-card cd-wide cd-flow" data-tab="overview" id="korea-flow">
 <div class="cd-top"><span class="cd-region">總覽</span></div>
 <h3>整體流程</h3>
@@ -124,6 +146,69 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-1">
+<div class="cd-top"><span class="cdm-loc">釜山・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立釜山大學</h3>
+<p class="cdm-en">Pusan National University</p><p class="cdm-prog">釜山・地方國立第一梯隊，理工、經濟貿易強</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">人文約 ₩283 萬／學期起（含首學期入學金）；理工更高</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 449</span><a href="https://international.pusan.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-2">
+<div class="cd-top"><span class="cdm-loc">大邱・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立慶北大學</h3>
+<p class="cdm-en">Kyungpook National University</p><p class="cdm-prog">大邱・電子、IT 及醫學出名，KINGS 學費減免</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">人文 ₩243.9 萬／學期起（2024 簡章）；理工更高</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 481</span><a href="https://en.knu.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-3">
+<div class="cd-top"><span class="cdm-loc">光州・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立全南大學</h3>
+<p class="cdm-en">Chonnam National University</p><p class="cdm-prog">光州・綜合型，有英授與韓授課程</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">人文約 ₩250 萬／學期；工學約 ₩333 萬</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 781–790</span><a href="https://international.jnu.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-4">
+<div class="cd-top"><span class="cdm-loc">全州・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立全北大學</h3>
+<p class="cdm-en">Jeonbuk National University</p><p class="cdm-prog">全州・農學、獸醫及工學強，生活費低</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">人文 ₩251.9 萬／學期；工學 ₩353.9 萬（2026）</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 677</span><a href="https://graduate.jbnu.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-5">
+<div class="cd-top"><span class="cdm-loc">大田・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立忠南大學</h3>
+<p class="cdm-en">Chungnam National University</p><p class="cdm-prog">大田・大德研究園區旁，理工研究資源多</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">按學院收費，以當期簡章為準</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 801–850</span><a href="https://plus.cnu.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-6">
+<div class="cd-top"><span class="cdm-loc">清州・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立忠北大學</h3>
+<p class="cdm-en">Chungbuk National University</p><p class="cdm-prog">清州・半導體、藥學及農生方向</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">按學院收費，以當期簡章為準</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 951–1000</span><a href="https://www.chungbuk.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-7">
+<div class="cd-top"><span class="cdm-loc">晉州・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立慶尚大學</h3>
+<p class="cdm-en">Gyeongsang National University</p><p class="cdm-prog">晉州・農生、航空及獸醫方向</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">按學院收費，以當期簡章為準</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 1001–1200</span><a href="https://www.gnu.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-8">
+<div class="cd-top"><span class="cdm-loc">春川・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立江原大學</h3>
+<p class="cdm-en">Kangwon National University</p><p class="cdm-prog">春川・離首爾近，生物、林學及獸醫方向</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">按學院收費，以當期簡章為準</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 第 1001–1200</span><a href="https://www.kangwon.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="national" id="nat-9">
+<div class="cd-top"><span class="cdm-loc">濟州・國家據點國立大學</span></div>
+<h3 class="cdm-zh">國立濟州大學</h3>
+<p class="cdm-en">Jeju National University</p><p class="cdm-prog">濟州島・觀光、海洋及畜產方向</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">按學院收費，以當期簡章為準</dd><dt>要求</dt><dd>學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則</dd></dl>
+<div class="cdm-foot"><span>QS 2027 第 1201–1400</span><a href="https://www.jejunu.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
 </article>
 <article class="cd-card" data-tab="overview" id="section-1">
 <div class="cd-top"><span class="cd-region">選校方向</span></div>

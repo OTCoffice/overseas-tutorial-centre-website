@@ -11,13 +11,17 @@
   "socialImageSource": "share-only",
   "bodyFormat": "card-directory",
   "name": "韓國碩士",
-  "updated": "2026-12-06",
+  "updated": "2026-12-09",
   "directory": {
     "title": "韓國碩士",
     "tabs": [
       {
         "id": "overview",
         "label": "選校方向"
+      },
+      {
+        "id": "national",
+        "label": "地方國立"
       },
       {
         "id": "requirements",
@@ -40,7 +44,7 @@
         "label": "申請服務"
       }
     ],
-    "searchPlaceholder": "搜尋 TOPIK、作品、費用",
+    "searchPlaceholder": "搜尋釜山、TOPIK、費用",
     "tipLabel": "申請準備",
     "tip": "先確定課程與授課語言，再比對資格、文件和截止日；語學堂結業不等於碩士錄取。",
     "groupTitle": "全部要點",
@@ -102,6 +106,123 @@
             "tag": "入境後 90 天內"
           }
         ]
+      },
+      {
+        "id": "nat-1",
+        "tab": "national",
+        "mini": true,
+        "loc": "釜山・國家據點國立大學",
+        "zh": "國立釜山大學",
+        "en": "Pusan National University",
+        "prog": "釜山・地方國立第一梯隊，理工、經濟貿易強",
+        "fee": "人文約 ₩283 萬／學期起（含首學期入學金）；理工更高",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 449",
+        "href": "https://international.pusan.ac.kr"
+      },
+      {
+        "id": "nat-2",
+        "tab": "national",
+        "mini": true,
+        "loc": "大邱・國家據點國立大學",
+        "zh": "國立慶北大學",
+        "en": "Kyungpook National University",
+        "prog": "大邱・電子、IT 及醫學出名，KINGS 學費減免",
+        "fee": "人文 ₩243.9 萬／學期起（2024 簡章）；理工更高",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 481",
+        "href": "https://en.knu.ac.kr"
+      },
+      {
+        "id": "nat-3",
+        "tab": "national",
+        "mini": true,
+        "loc": "光州・國家據點國立大學",
+        "zh": "國立全南大學",
+        "en": "Chonnam National University",
+        "prog": "光州・綜合型，有英授與韓授課程",
+        "fee": "人文約 ₩250 萬／學期；工學約 ₩333 萬",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 781–790",
+        "href": "https://international.jnu.ac.kr"
+      },
+      {
+        "id": "nat-4",
+        "tab": "national",
+        "mini": true,
+        "loc": "全州・國家據點國立大學",
+        "zh": "國立全北大學",
+        "en": "Jeonbuk National University",
+        "prog": "全州・農學、獸醫及工學強，生活費低",
+        "fee": "人文 ₩251.9 萬／學期；工學 ₩353.9 萬（2026）",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 677",
+        "href": "https://graduate.jbnu.ac.kr"
+      },
+      {
+        "id": "nat-5",
+        "tab": "national",
+        "mini": true,
+        "loc": "大田・國家據點國立大學",
+        "zh": "國立忠南大學",
+        "en": "Chungnam National University",
+        "prog": "大田・大德研究園區旁，理工研究資源多",
+        "fee": "按學院收費，以當期簡章為準",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 801–850",
+        "href": "https://plus.cnu.ac.kr"
+      },
+      {
+        "id": "nat-6",
+        "tab": "national",
+        "mini": true,
+        "loc": "清州・國家據點國立大學",
+        "zh": "國立忠北大學",
+        "en": "Chungbuk National University",
+        "prog": "清州・半導體、藥學及農生方向",
+        "fee": "按學院收費，以當期簡章為準",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 951–1000",
+        "href": "https://www.chungbuk.ac.kr"
+      },
+      {
+        "id": "nat-7",
+        "tab": "national",
+        "mini": true,
+        "loc": "晉州・國家據點國立大學",
+        "zh": "國立慶尚大學",
+        "en": "Gyeongsang National University",
+        "prog": "晉州・農生、航空及獸醫方向",
+        "fee": "按學院收費，以當期簡章為準",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 1001–1200",
+        "href": "https://www.gnu.ac.kr"
+      },
+      {
+        "id": "nat-8",
+        "tab": "national",
+        "mini": true,
+        "loc": "春川・國家據點國立大學",
+        "zh": "國立江原大學",
+        "en": "Kangwon National University",
+        "prog": "春川・離首爾近，生物、林學及獸醫方向",
+        "fee": "按學院收費，以當期簡章為準",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 第 1001–1200",
+        "href": "https://www.kangwon.ac.kr"
+      },
+      {
+        "id": "nat-9",
+        "tab": "national",
+        "mini": true,
+        "loc": "濟州・國家據點國立大學",
+        "zh": "國立濟州大學",
+        "en": "Jeju National University",
+        "prog": "濟州島・觀光、海洋及畜產方向",
+        "fee": "按學院收費，以當期簡章為準",
+        "req": "學士學位；官網未列統一均分線，看成績單與研究計畫；TOPIK 3 級起；英語途徑約雅思 5.5（≈托福 iBT 72），按學系細則",
+        "tag": "QS 2027 第 1201–1400",
+        "href": "https://www.jejunu.ac.kr"
       },
       {
         "id": "section-1",
