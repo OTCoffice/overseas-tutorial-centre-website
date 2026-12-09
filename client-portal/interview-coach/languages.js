@@ -1,6 +1,9 @@
+import {catalogue,aliases} from './language-catalog.js';
 // Translate text nodes in place: preserve forms, event handlers and original records.
 const endpoint='/api/interview-coach/?translate=1';
 const nodes=new WeakMap(),attributes=new WeakMap(),cache=new Map();
+for(const row of catalogue)for(const source of row)for(const [i,target]of ['en','zh','yue'].entries())cache.set(target+'\0'+source,row[i]);
+for(const [source,key]of Object.entries(aliases)){const row=catalogue.find(r=>r.includes(key));if(row)for(const [i,target]of ['en','zh','yue'].entries())cache.set(target+'\0'+source,row[i]);}
 let language='zh',revision=0,scheduled,working=false,failed=false,dirty=false;
 try{const saved=localStorage.getItem('otc-interview-language');if(['en','zh','yue'].includes(saved))language=saved;}catch{}
 const bar=document.createElement('aside');bar.id='page-language';bar.setAttribute('aria-label','Page language / 頁面語言');bar.innerHTML='<div><button data-language="en">English</button><button data-language="zh">繁體中文</button><button data-language="yue">廣東話</button></div><p id="translation-note"></p><p id="translation-state" role="status" aria-live="polite"></p><button id="translation-retry" hidden>Retry translation / 重試翻譯</button>';
@@ -24,9 +27,9 @@ async function refresh(){if(working){dirty=true;return;}dirty=false;working=true
  try{const entries=textEntries();apply(entries);const texts=[...new Set(entries.map(e=>e.text))].filter(t=>!cache.has(target+'\0'+t));
   if(texts.length)bar.querySelector('#translation-state').textContent=labels[target].busy;
   let batch=[],size=0;const flush=async()=>{if(!batch.length)return;const selected=batch;batch=[];size=0;const result=await translate(selected,target);result.forEach((t,i)=>cache.set(target+'\0'+selected[i],t));if(version===revision)apply(textEntries());};
-  for(const text of texts){if(version!==revision)break;if(batch.length>=40||size+text.length>7000)await flush();batch.push(text);size+=text.length;}if(version===revision)await flush();
+  for(const text of texts){if(version!==revision)break;if(batch.length>=12||size+text.length>3000)await flush();batch.push(text);size+=text.length;}if(version===revision)await flush();
   if(version===revision)bar.querySelector('#translation-state').textContent=labels[target].done;
- }catch{failed=true;if(version===revision){bar.querySelector('#translation-state').textContent=labels[target].error;bar.querySelector('#translation-retry').hidden=false;}}
+ }catch(error){failed=true;if(version===revision){bar.querySelector('#translation-state').textContent=labels[target].error+' '+error.message;bar.querySelector('#translation-retry').hidden=false;}}
  finally{working=false;if(version!==revision||dirty)schedule();}
 }
 function schedule(){clearTimeout(scheduled);scheduled=setTimeout(()=>refresh(),650);}
