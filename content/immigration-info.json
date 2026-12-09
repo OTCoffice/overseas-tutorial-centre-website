@@ -118,6 +118,27 @@
       {
         "tab": "na",
         "region": "美國",
+        "badge": "綠卡",
+        "title": "排期接力",
+        "chips": [
+          "優先日",
+          "EW3 轉 EB-3",
+          "學技能"
+        ],
+        "desc": "先用非技術工人移民拿優先日，學技能後由新雇主申請技術類或 EB-2，沿用原優先日；2026 年 12 月排期對比。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.law.cornell.edu/cfr/text/8/204.5"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-priority-date-relay/"
+        },
+        "group": "north-america"
+      },
+      {
+        "tab": "na",
+        "region": "美國",
         "badge": "短期工作",
         "title": "美國SWT",
         "chips": [
