@@ -7,7 +7,8 @@ const a={path:'/zh/language-school-alliance/south-korea/',name:'韓國語校',ti
  summaryZh:`按地區比較韓國${g.schools.length}筆大學語學院與語言學校資料。附官方網站、中文介紹、申請流程及免費代辦。`,
  shareImageZh:'/assets/social/south-korea-language-schools-share-20261113.png',socialImageVersion:'v=20261113-share',socialImageWidth:1200,socialImageHeight:600,
  programmes:g.schools.map((s,i)=>{const c=C[s.url];const facts=c?[['上課時間',c.time],['費用',c.fee],['簽證',c.visa]].filter(x=>x[1]).map(([h,t])=>h+'：'+t).join('；')+'。':'';
-  return {id:'ks-'+(i+1),subject:tabOf(s.region),status:'check',region:s.city,badge:s.type==='語言學校'?'語言學校':'大學附設',code:s.nameZh||s.name,title:s.nameZh?s.name:'',
+  let fee=c&&c.fee?c.fee.replace(/^費用：/,'').split('；')[0].replace(/學費\s*/g,''):'';if(!fee||/未列/.test(fee))fee='以官網為準';
+  return {fee,id:'ks-'+(i+1),subject:tabOf(s.region),status:'check',region:s.city,badge:s.type==='語言學校'?'語言學校':'大學附設',code:s.nameZh||s.name,title:s.nameZh?s.name:'',
   duration:s.region,intro:s.summary.split('。')[0]+'。',background:s.type,language:(c&&c.term)||'程度按分班測試',deadline:(c&&c.intake)||'開課日、週數與截止按官方當期公告',url:s.url,
   details:[c?['官方課程資料',facts]:['官方課程資料','學期、上課時間與學費未在官網公開頁核到，以校方當期招生公告為準。'],['申請前確認','名額、宿舍、分班及 D-4 簽證材料按校方當期公告核對；語學堂錄取不等於簽證核准。']],
   sources:[...(c?[['課程／學費官方頁',c.src]]:[]),['學校官方網站',s.url]],checked:c?'2026-11-29':s.checkedAt};}),
@@ -20,6 +21,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 <div class="cd-chips"><span>${esc(p.duration)}</span><span>核對 ${esc(p.checked)}</span></div>
 <p class="cd-desc">${esc(p.intro)}</p>
 <dl class="em-facts"><div><dt>類別</dt><dd>${esc(p.background)}</dd></div><div><dt>課程</dt><dd>${esc(p.language)}</dd></div></dl>
+<p class="em-fee"><b>學費</b> ${esc(p.fee)}</p>
 <p class="em-deadline"><b>開課</b> ${esc(p.deadline)}</p>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 學校資料</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${esc(p.checked)}。以下為學校官方資料的中文摘要，非官方譯文；當期課程以校方公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
 <div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a></div>
@@ -42,6 +44,7 @@ const render=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'korea-
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
+.korea-language-page .em-fee{margin:0;font-size:12px;line-height:1.5;color:#74333a;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.korea-language-page .em-fee b{color:#5b6472;font-weight:600;margin-right:4px}
 .korea-language-page .em-directory{max-width:1120px;margin:0 auto;padding:22px 20px 32px;color:#303b43;font-family:Arial,"Noto Sans TC",sans-serif;font-size:13px}
 .em-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;border-left:3px solid #74333a;padding-left:12px}.em-heading h1{font-size:24px;line-height:1.35;margin:0;color:#1b263d}.em-heading h1 span{display:block;font-size:12px;font-weight:400;color:#677078;margin-top:3px}.em-kicker{margin:0 0 3px;font-size:10px;letter-spacing:.08em;color:#68756c}.em-catalogue{white-space:nowrap;font-size:12px;color:#44514a}.em-intro{margin:12px 0;color:#606970;font-size:12px}
 .em-controls{display:flex;gap:12px;align-items:center;border-top:1px solid #deded8;padding-top:12px}.em-tabs{display:flex;gap:5px;flex-wrap:wrap}.em-tabs button,.em-refine select,.em-refine button,#em-search{font:inherit;font-size:12px;border:1px solid #d4d8d4;background:#fcfcfa;color:#39423d;border-radius:5px;min-height:34px;padding:6px 10px}.em-tabs button{border-radius:18px;cursor:pointer}.em-tabs button[aria-pressed="true"]{background:#344139;color:#fff;border-color:#344139}#em-search{margin-left:auto;flex:0 1 220px;min-width:0;width:220px;max-width:100%;min-height:30px;height:30px;padding:4px 8px;font-size:12px;line-height:20px}#em-search::placeholder{font-size:12px}.em-refine{display:flex;gap:7px;align-items:center;margin:8px 0 10px}.em-refine button{background:transparent;border-color:transparent;color:#68716c;cursor:pointer}.em-tip{padding:8px 10px;margin:0 0 12px;background:#f0f2ef;border:1px solid #e1e4df;border-radius:4px;font-size:12px;line-height:1.6}.em-tip strong{color:#40564a;margin-right:5px}.em-count{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:10px}.em-count h2{font-size:13px;margin:0}.em-count>span{color:#6a736d;font-size:11px}.em-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
