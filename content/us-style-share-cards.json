@@ -1375,6 +1375,17 @@
   ]
  },
  {
+  "route": "/zh/services/language-assistant-programmes/",
+  "slug": "language-assistant-programmes",
+  "head": "各國語言助教\n按護照看能報哪些",
+  "en": "Language Assistant Programmes",
+  "items": [
+   "西班牙・英國・法國・德國",
+   "日本・韓國・美國",
+   "大陸・台灣・港澳護照"
+  ]
+ },
+ {
   "route": "/zh/services/runxue/",
   "slug": "runxue",
   "head": "潤學合集\n按背景找出國路線",
