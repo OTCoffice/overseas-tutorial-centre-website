@@ -33,7 +33,7 @@
  "socialImageVersion": "v=20261204-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "socialImageSource": "share-only",
  "intro": "轉美本先分兩種：人在國內或其他國家、用境外成績申請的「境外轉入」，和已在美國讀書、換學校的「境內轉校」。兩者申請系統差不多，但學分審核、簽證手續不同。多數學校以 60 學分作大三轉學門檻；加州大學系統截止最早，前一年 11 月 30 日就要交，其他學校秋季多在 3 月前後。本頁整理學分、系統、時間、材料、選校和簽證；OTC 先看你的學分和 GPA，再排選校和時間表。",
  "summaryZh": "美國本科轉學：境外轉入或美國境內轉校，60 學分門檻、學分認定、Common App 與加州大學系統、截止時間、學歷評估、轉學文書、I-20 與 SEVIS 轉檔。",
@@ -516,6 +516,60 @@
    }
   ],
   [
+   "去留判斷",
+   "計算機名額",
+   "密西根大學安娜堡",
+   "<p>計算機可經文理學院或工學院讀，兩邊核心課相同。轉學申請時要在 Common App 勾選計算機；文理學院錄取時沒進計算機通道，入學後不能再申請轉入。</p>",
+   {
+    "chips": [
+     "先看錄取信",
+     "文理／工學院"
+    ],
+    "group": "decide",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://prod.lsa.umich.edu/transfer/prospective-students/faqs.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Michigan</p><p>計算機專業同時開在文理學院（LSA，120 學分，理學士）和工學院（128 學分，工學理學士），核心計算機課相同，差別在學院通識要求。</p><p>文理學院轉學生想讀計算機，須在 Common App 的密大補充題申請；結果只有兩種：錄進可申報計算機的通道，或不錄取。沒申請計算機而被文理學院錄取的，入學後沒有第二次申請機會。外校轉入計算機建議先修兩學期微積分及一學期程式設計，修完也不保證錄取。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://prod.lsa.umich.edu/transfer/prospective-students/faqs.html\" target=\"_blank\" rel=\"noopener\">LSA Transfer FAQs</a></li><li><a href=\"https://cse.engin.umich.edu/academics/undergraduate/admissions/external-transfers-to-cs\" target=\"_blank\" rel=\"noopener\">CSE：External transfers to CS</a></li><li><a href=\"https://cse.engin.umich.edu/academics/undergraduate/computer-science-lsa-vs-computer-science-engineering\" target=\"_blank\" rel=\"noopener\">CS-LSA vs CS-Eng</a></li></ul>"
+   }
+  ],
+  [
+   "去留判斷",
+   "學分評估",
+   "密西根大學安娜堡",
+   "<p>錄取後六週內會收到暫定學分評估。先看原校的課能抵多少、雙主修還要補幾門，再算能不能按時畢業。</p>",
+   {
+    "chips": [
+     "錄取後六週",
+     "C 以上才算"
+    ],
+    "group": "decide",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.umich.edu/apply/transfer-applicants/transfer-credit/transfer-credit-faqs"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Michigan</p><p>錄取的轉學生會在收到錄取後約六週內拿到暫定學分評估。很多外校課程已評估過，可在轉學分對照資料庫查；未收錄的課在審核時另行評估。外校課程一般要 C 或以上才可轉。</p><p>只算「系內學分」（departmental credit）的課，不能用來滿足入學先修要求。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admissions.umich.edu/apply/transfer-applicants/transfer-credit/transfer-credit-faqs\" target=\"_blank\" rel=\"noopener\">Transfer Credit FAQs</a></li><li><a href=\"https://transfercredit.ugadmiss.umich.edu/\" target=\"_blank\" rel=\"noopener\">Transfer Credit Equivalency Database</a></li></ul>"
+   }
+  ],
+  [
+   "去留判斷",
+   "跨校選課",
+   "費城四校聯盟",
+   "<p>哈弗福德、布林莫爾、斯沃斯莫爾三校互通選課，三校學生也可到賓大選課。但賓大只開放原校沒有的課，也不保證有位，留下來前要算清楚能修到什麼。</p>",
+   {
+    "chips": [
+     "三校互選",
+     "賓大不保證有位"
+    ],
+    "group": "decide",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://srfs.upenn.edu/student-records/quaker-consortium"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Pennsylvania／Bryn Mawr College</p><p>貴格聯盟（Quaker Consortium）讓布林莫爾、哈弗福德、斯沃斯莫爾三校學生在秋、春季到賓大選本科課，須經原校註冊處辦理；暑期課不在協議內。</p><p>按賓大規定，聯盟學生只能選原校沒有開的課；聯盟學生沒有選課優先權，賓大課位不保證，要準備原校後備課。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://srfs.upenn.edu/student-records/quaker-consortium\" target=\"_blank\" rel=\"noopener\">Penn SRFS：Quaker Consortium</a></li><li><a href=\"https://www.brynmawr.edu/inside/offices-services/deans-office/academic-opportunities/haverford-swarthmore-penn\" target=\"_blank\" rel=\"noopener\">Bryn Mawr：Haverford, Swarthmore, Penn</a></li></ul>"
+   }
+  ],
+  [
    "簽證身分",
    "新I-20",
    "境外轉入",
@@ -677,6 +731,13 @@
    "desc": "名校名額、GPA 門檻與梯度",
    "heroNote": "名校轉學名額少",
    "anchor": "sec-select"
+  },
+  {
+   "id": "decide",
+   "label": "去留判斷",
+   "desc": "拿到轉學錄取後，決定去不去前要核對的事",
+   "heroNote": "先看錄取信寫什麼",
+   "anchor": "sec-decide"
   },
   {
    "id": "visa",
