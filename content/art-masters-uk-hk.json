@@ -1,0 +1,344 @@
+{
+ "route": "/zh/services/art-masters-uk-hk/",
+ "file": "zh/services/art-masters-uk-hk/index.html",
+ "slug": "art-masters-uk-hk",
+ "titleZh": "藝術碩士｜英國 vs 港澳：皇家藝術學院、中央聖馬丁、斯萊德、港中大、澳大 學費與要求｜海外督導 OTC",
+ "summaryZh": "藝術碩士英國與港澳對比：皇家藝術學院、中央聖馬丁、斯萊德、愛丁堡、金匠、港中大、浸大、理大、城大、澳大、澳科大 12 個課程的學費、成績、雅思及截止，另附留服認證與上海落戶要點。",
+ "shareImageZh": "/assets/social/art-masters-uk-hk-share-20261209.png",
+ "socialImageVersion": "v=20261209-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "藝術碩士",
+ "checked": "2026-12-09",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "英國及港澳藝術碩士精選 12 個課程（非完整名單）；每張卡附官方說明及中文摘要。右上角 QS 為綜合排名，藝術專門院校另標學科排名。",
+  "searchPlaceholder": "院校、方向、城市",
+  "tipLabel": "先看截止",
+  "tip": "中央聖馬丁第二輪 2027/2/17；皇家藝術學院下一輪 2027/1/8；金匠 MFA 1/31；港中大 MFA 補充收生 3/31；理大 MDes 主輪 2/25。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "uk",
+    "label": "英國"
+   },
+   {
+    "id": "hk",
+    "label": "香港"
+   },
+   {
+    "id": "mo",
+    "label": "澳門"
+   },
+   {
+    "id": "cmp",
+    "label": "認可對比"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "uk-art",
+    "label": "英國藝校",
+    "desc": "皇家藝術學院、中央聖馬丁、格拉斯哥藝術學院",
+    "heroNote": "RCA、UAL、GSA",
+    "anchor": "sec-uk-art"
+   },
+   {
+    "id": "uk-uni",
+    "label": "英國名校",
+    "desc": "綜合大學內的美術學院：UCL 斯萊德、愛丁堡、金匠",
+    "heroNote": "UCL、愛丁堡、金匠",
+    "anchor": "sec-uk-uni"
+   },
+   {
+    "id": "hk-uni",
+    "label": "香港院校",
+    "desc": "中大、浸大、理大、城大：純藝術、視藝、設計及新媒體",
+    "heroNote": "中大、浸大、理大、城大",
+    "anchor": "sec-hk-uni"
+   },
+   {
+    "id": "mo-uni",
+    "label": "澳門院校",
+    "desc": "澳門大學、澳門科技大學",
+    "heroNote": "澳大、澳科大",
+    "anchor": "sec-mo-uni"
+   },
+   {
+    "id": "cmp",
+    "label": "認可對比",
+    "desc": "留服認證、在讀居留、上海落戶及英港澳怎麼選",
+    "heroNote": "認證、落戶、怎麼選",
+    "anchor": "sec-cmp"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "OTC 相關專頁",
+    "heroNote": "作品集、港碩",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "uk-art",
+    "tab": "uk",
+    "id": "rca-cap",
+    "region": "倫敦",
+    "title": "當代藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">皇家藝術學院 <i>Royal College of Art</i></span><span class=\"ap-qs\">QS 藝術設計第 1</span></p><p class=\"ap-en\">Contemporary Art Practice MA / MFA</p><div class=\"ap-tags\"><span>1 年 MA</span><span>只收研究生</span><span>1/8 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學制</dt><dd>MA 1 年（45 週）；MFA 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">£43,000（2027/28 首年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，一般要求美術類良好學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 5.5）；托福見官網（2026 新制）</dd><dt>材料</dt><dd>作品集＋個人陳述</dd><dt>截止</dt><dd>下一輪 2027 年 1 月 8 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱連續十二年（QS 2015–2026）獲評全球藝術與設計第一。</p>",
+    "more": "<h4>課程</h4><p>可讀一年 MA，或兩年 MFA（第一年與 MA 相同，第二年進階實踐）。</p><h4>學費</h4><p>2027 年 9 月入學海外生：MA £43,000；MFA 首年 £43,000、第二年 £35,600。</p><h4>英文</h4><p>雅思 6.5，各項不低於 5.5；6.0 且寫作 5.5 者或可先讀校內學術英語課。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.rca.ac.uk/study/programme-finder/contemporary-art-practice-ma/\" target=\"_blank\" rel=\"noopener\">RCA：Contemporary Art Practice</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rca.ac.uk/study/programme-finder/contemporary-art-practice-ma/"
+    }
+   },
+   {
+    "group": "uk-art",
+    "tab": "uk",
+    "id": "csm-mafa",
+    "region": "倫敦",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦藝術大學・中央聖馬丁 <i>University of the Arts London · Central Saint Martins</i></span><span class=\"ap-qs\">QS 藝術設計第 2</span></p><p class=\"ap-en\">MA Fine Art</p><div class=\"ap-tags\"><span>2 年 60 週</span><span>兩輪截止</span><span>學費最低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學制</dt><dd>延長全日制 2 年（60 週）</dd><dt>學費</dt><dd class=\"ap-fee\">£20,240／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，要求榮譽學士或同等學歷</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 5.5）；托福見官網（2026 新制）</dd><dt>材料</dt><dd>電子作品集＋短片任務</dd><dt>截止</dt><dd>第一輪 2026/12/1（已過）；第二輪 2027/2/17</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>倫敦藝術大學為 QS 藝術設計全球第二；碩士工作室設於 Archway 獨立大樓。</p>",
+    "more": "<h4>截止</h4><p>第一輪 2026 年 12 月 1 日、第二輪 2027 年 2 月 17 日（倫敦時間下午 1 時）；作品集及短片任務分別於 12 月 15 日、3 月 3 日前交。</p><h4>學費</h4><p>國際生 £20,240／年，2028/29 或調整。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.arts.ac.uk/csm/courses/postgraduate/ma-fine-art/\" target=\"_blank\" rel=\"noopener\">UAL：CSM MA Fine Art</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.arts.ac.uk/csm/courses/postgraduate/ma-fine-art/"
+    }
+   },
+   {
+    "group": "uk-art",
+    "tab": "uk",
+    "id": "gsa-mlitt",
+    "region": "格拉斯哥",
+    "title": "當代實踐",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">格拉斯哥藝術學院 <i>The Glasgow School of Art</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">MLitt Contemporary Art Practice</p><div class=\"ap-tags\"><span>1 年 12 個月</span><span>UCAS 申請</span><span>格大頒授</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>格拉斯哥 Glasgow｜蘇格蘭 Scotland</dd><dt>學制</dt><dd>1 年（12 個月）</dd><dt>學費</dt><dd class=\"ap-fee\">約 £26,420（2026，第三方資料）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，要求美術良好榮譽學士或同等專業實踐</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>材料</dt><dd>經 UCAS 申請後上傳電子作品集</dd><dt>截止</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學位由格拉斯哥大學頒授；原名 MLitt Fine Art Practice。</p>",
+    "more": "<h4>課程</h4><p>一年制，以創作實踐及公開展演為核心；前身為 MLitt Fine Art Practice。</p><h4>學費</h4><p>官網未能讀取，約 £26,420 為第三方整理數字，以官方為準。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.ucas.com/explore/courses/787a669f-70ff-4a06-8d63-4ecdf098e254/contemporary-art-practice\" target=\"_blank\" rel=\"noopener\">UCAS：MLitt Contemporary Art Practice</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gsa.ac.uk/"
+    }
+   },
+   {
+    "group": "uk-uni",
+    "tab": "uk",
+    "id": "ucl-slade",
+    "region": "倫敦",
+    "title": "斯萊德",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學學院・斯萊德美術學院 <i>UCL · Slade School of Fine Art</i></span><span class=\"ap-qs\">QS 2027 第 8</span></p><p class=\"ap-en\">Fine Art MA</p><div class=\"ap-tags\"><span>2 年</span><span>繪畫雕塑媒體</span><span>英文要求高</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學制</dt><dd>2 年（24 個月）</dd><dt>學費</dt><dd class=\"ap-fee\">£40,800（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">美術學士二等或以上（或同等）</dd><dt>語言</dt><dd class=\"ap-score\">UCL 第 4 級：雅思 7.5（單項 7.0）；托福見官網</dd><dt>材料</dt><dd>作品集＋個人陳述＋1 封推薦信</dd><dt>截止</dt><dd>2026 屆為 1 月 6 日；2027 屆以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>斯萊德由 UCL 開辦，教師多為在職藝術家；另設 Fine Art MFA。</p>",
+    "more": "<h4>入學</h4><p>須持美術學士（二等或以上）或同等學歷；藝術史等相關學位例外考慮，但須證明創作水平高。</p><h4>英文</h4><p>第 4 級：雅思總分 7.5、各項 7.0。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/fine-art-ma\" target=\"_blank\" rel=\"noopener\">UCL：Fine Art MA</a></li><li><a href=\"https://www.ucl.ac.uk/prospective-students/graduate/english-language-requirements\" target=\"_blank\" rel=\"noopener\">UCL：英語要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/fine-art-ma"
+    }
+   },
+   {
+    "group": "uk-uni",
+    "tab": "uk",
+    "id": "ed-cap",
+    "region": "愛丁堡",
+    "title": "當代藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛丁堡大學・愛丁堡藝術學院 <i>University of Edinburgh · Edinburgh College of Art</i></span><span class=\"ap-qs\">QS 2027 第 35</span></p><p class=\"ap-en\">Contemporary Art Practice MA (eca)</p><div class=\"ap-tags\"><span>1 年</span><span>作品集</span><span>可能面試</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>愛丁堡 Edinburgh｜蘇格蘭 Scotland</dd><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">£31,600（2025/26；2027 以官網為準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">英國 2:1 榮譽學士或同等</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）；托福 92（單項 20，舊制）</dd><dt>材料</dt><dd>作品集，可能線上面試</dd><dt>截止</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>在綜合名校內讀藝術學院，可用愛丁堡藝術學院全部工作坊。</p>",
+    "more": "<h4>入學</h4><p>一般要求英國 2:1 或同等，須交作品集，或安排線上面試。</p><h4>學費</h4><p>2025/26 海外生 £31,600；2027/28 學費待官網公布。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://study.ed.ac.uk/pg/747\" target=\"_blank\" rel=\"noopener\">愛丁堡大學：Contemporary Art Practice</a></li><li><a href=\"https://tuition-fees.is.ed.ac.uk/fees/fee-tables/pgt/2025?page=4\" target=\"_blank\" rel=\"noopener\">愛丁堡大學：碩士學費表</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.ed.ac.uk/pg/747"
+    }
+   },
+   {
+    "group": "uk-uni",
+    "tab": "uk",
+    "id": "gold-mfa",
+    "region": "倫敦",
+    "title": "金匠美碩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學金匠學院 <i>Goldsmiths, University of London</i></span><span class=\"ap-qs\">QS 藝術設計第 26</span></p><p class=\"ap-en\">MFA Fine Art</p><div class=\"ap-tags\"><span>2 年</span><span>學費減免</span><span>1/31 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">£33,300／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">二等學士或以上，另須有藝術創作經驗</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（寫作 6.5，其餘不低於 6.0）；托福見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>2027 年 1 月 31 日午夜</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱此 MFA 為全球最具影響力的藝術碩士之一；設 6 個 £5,000 學費減免。</p>",
+    "more": "<h4>學費</h4><p>2027/28 國際生全日制 £33,300／年。</p><h4>獎學金</h4><p>MFA Fine Art 首年設 6 個 £5,000 學費減免（2026 屆）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.gold.ac.uk/pg/mfa-fine-art/\" target=\"_blank\" rel=\"noopener\">金匠：MFA Fine Art</a></li><li><a href=\"https://www.gold.ac.uk/media/docs/students/pg-fees-2027-28.pdf\" target=\"_blank\" rel=\"noopener\">金匠：2027-28 研究生學費表</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gold.ac.uk/pg/mfa-fine-art/"
+    }
+   },
+   {
+    "group": "hk-uni",
+    "tab": "hk",
+    "id": "cuhk-mfa",
+    "region": "香港",
+    "title": "中大美碩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">Master of Fine Arts (MFA)</p><div class=\"ap-tags\"><span>兩年內完成</span><span>學費低</span><span>要面試</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>學制</dt><dd>一般兩年內完成，含論文及創作</dd><dt>學費</dt><dd class=\"ap-fee\">HK$49,500／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，研究生院通用要求；以美術主修優先</dd><dt>語言</dt><dd class=\"ap-score\">研究生院通用要求，見官網</dd><dt>材料</dt><dd>1000 字陳述＋10–15 件作品（單一 PDF）</dd><dt>截止</dt><dd>正式 2026/12/1（已過）；補充 2027/3/31</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>中大藝術系同設當代藝術、中國藝術兩條路線，兼顧創作與研究。</p>",
+    "more": "<h4>學費</h4><p>2027/28 學年 HK$49,500，不論修讀模式。</p><h4>入學</h4><p>以美術主修者優先，輔修美術或相關主修亦會考慮；須交不少於 1000 字陳述、10–15 件原創作品，入圍者面試。</p><h4>截止</h4><p>正式收生 2026/12/1；補充收生 2027/3/31（視乎名額）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/arts/master-fine-arts\" target=\"_blank\" rel=\"noopener\">中大研究院：MFA</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/programmes/arts/master-fine-arts"
+    }
+   },
+   {
+    "group": "hk-uni",
+    "tab": "hk",
+    "id": "hkbu-mava",
+    "region": "香港",
+    "title": "浸大視藝",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港浸會大學 <i>Hong Kong Baptist University</i></span><span class=\"ap-qs\">QS 2027 第 216</span></p><p class=\"ap-en\">Master of Arts (MA) in Visual Arts</p><div class=\"ap-tags\"><span>1 年</span><span>兩個方向</span><span>獎學金課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$168,000 全課程（非本地，2026 入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>方向</dt><dd>工作室與媒體藝術／工藝與設計</dd><dt>截止</dt><dd>2026 屆至 7 月 15 日；2027 屆以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>浸大視覺藝術院專注創作實踐，碩士可續讀哲學碩士及博士。</p>",
+    "more": "<h4>學費</h4><p>2026 年 9 月入學：本地 HK$144,000、非本地 HK$168,000（全課程）。</p><h4>資助</h4><p>2026/27 屬「香港未來人才獎學金」認可課程。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-visual-arts\" target=\"_blank\" rel=\"noopener\">浸大：MA in Visual Arts</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-visual-arts"
+    }
+   },
+   {
+    "group": "hk-uni",
+    "tab": "hk",
+    "id": "polyu-mdes",
+    "region": "香港",
+    "title": "理大設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學・設計學院 <i>The Hong Kong Polytechnic University · School of Design</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">Master of Design (MDes)</p><div class=\"ap-tags\"><span>1 年</span><span>偏設計</span><span>2/25 主輪</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>學制</dt><dd>全日制 1 年，37 學分</dd><dt>學費</dt><dd class=\"ap-fee\">HK$266,400（2026/27；2027 以官網為準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>材料</dt><dd>設計背景須審作品集</dd><dt>截止</dt><dd>2027 屆提早輪 2026/10/20（已過）；主輪 2027/2/25</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>理大設計學院按專業方向開設多個設計碩士，偏商業、服務及智能系統設計。</p>",
+    "more": "<h4>學費</h4><p>2026/27 每學分 HK$7,400，全課程 HK$266,400。</p><h4>截止</h4><p>2027 年 9 月入學：提早輪 2026/10/20、主輪 2027/2/25；之後名額視乎餘額。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.polyu.edu.hk/sd/study/admissions/faq-mdes/\" target=\"_blank\" rel=\"noopener\">理大設計：MDes 常見問題</a></li><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep\" target=\"_blank\" rel=\"noopener\">理大：2027 入學課程</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/sd/study/admissions/faq-mdes/"
+    }
+   },
+   {
+    "group": "hk-uni",
+    "tab": "hk",
+    "id": "cityu-mfa",
+    "region": "香港",
+    "title": "城大媒體",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學・創意媒體學院 <i>City University of Hong Kong · School of Creative Media</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">MFA Creative Media</p><div class=\"ap-tags\"><span>2 年</span><span>新媒體藝術</span><span>作品集</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$7,600／學分（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>材料</dt><dd>作品集＋藝術家陳述，或須面試</dd><dt>截止</dt><dd>2027 屆以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>城大創意媒體學院偏新媒體、動畫、遊戲及影像創作。</p>",
+    "more": "<h4>學費</h4><p>2027/28 入學：每學分 HK$7,600，修讀期間不變。</p><h4>材料</h4><p>主修及遊戲方向申請人須在指定期限前交作品集及藝術家陳述。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.cityu.edu.hk/sgs/tuitionfee/sf_p80.htm\" target=\"_blank\" rel=\"noopener\">城大：MFA Creative Media 學費</a></li><li><a href=\"https://www.scm.cityu.edu.hk/admissions/postgraduate/mfacm\" target=\"_blank\" rel=\"noopener\">城大創媒：MFACM 招生</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.scm.cityu.edu.hk/admissions/postgraduate/mfacm"
+    }
+   },
+   {
+    "group": "mo-uni",
+    "tab": "mo",
+    "id": "um-mfa",
+    "region": "澳門",
+    "title": "澳大藝碩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳門大學 <i>University of Macau</i></span><span class=\"ap-qs\">QS 2027 第 267</span></p><p class=\"ap-en\">Master of Fine Arts (MFA)</p><div class=\"ap-tags\"><span>3 年</span><span>中英授課</span><span>國畫西畫</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>澳門 Macau</dd><dt>學制</dt><dd>3 年</dd><dt>學費</dt><dd class=\"ap-fee\">MOP 217,500 全課程（非本地，學費表僅供參考）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">授課中文／英文，要求以官網為準</dd><dt>方向</dt><dd>國畫／西畫／數碼與新媒體</dd><dt>截止</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>課程兼修藝術史、藝術理論、專業寫作及展覽，須辦作品展方可畢業。</p>",
+    "more": "<h4>學費</h4><p>非本地生全額學費 MOP 217,500，分六期，每期 MOP 36,250（學費表僅供參考）。</p><h4>課程</h4><p>必修藝術史、藝術理論、藝術專業寫作、藝術展覽及項目報告；選國畫、西畫或數碼與新媒體方向。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://fah.um.edu.mo/wp-content/uploads/2024/09/MFA學費.pdf\" target=\"_blank\" rel=\"noopener\">澳大人文學院：MFA 學費</a></li><li><a href=\"https://fah.um.edu.mo/wp-content/uploads/2023/11/mfa-chn-2.pdf\" target=\"_blank\" rel=\"noopener\">澳大：MFA 課程簡介</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fah.um.edu.mo/wp-content/uploads/2023/11/mfa-chn-2.pdf"
+    }
+   },
+   {
+    "group": "mo-uni",
+    "tab": "mo",
+    "id": "must-mfa",
+    "region": "澳門",
+    "title": "澳科美碩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳門科技大學 <i>Macau University of Science and Technology</i></span><span class=\"ap-qs\">QS 2027 第 398</span></p><p class=\"ap-en\">美術學碩士／設計學碩士</p><div class=\"ap-tags\"><span>2 年</span><span>人文藝術學院</span><span>另有設計</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>澳門 Macau</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">首年 HK$135,000（2027/28，非澳門居民）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>其他</dt><dd>設計學碩士首年同為 HK$135,000</dd><dt>截止</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>人文藝術學院設陶藝、數字構建、文物修復實驗室及美術館。</p>",
+    "more": "<h4>學費</h4><p>2027/28 非澳門居民：美術學碩士、設計學碩士首年各 HK$135,000；互動媒體藝術碩士 HK$141,000。另須交保證金。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.must.edu.mo/images/pdf/MasterFT_Non_Macao_residents.pdf\" target=\"_blank\" rel=\"noopener\">澳科大：碩士學費表（非澳門居民）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.must.edu.mo/images/pdf/MasterFT_Non_Macao_residents.pdf"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "cscse",
+    "region": "內地",
+    "title": "留服認證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學歷認證 <i>CSCSE</i></span><span class=\"ap-v ok\">照樣認證</span></p><p class=\"ap-en\">UK one-year & HK/Macau master</p><div class=\"ap-tags\"><span>英國一年制</span><span>港澳碩士</span><span>逐份評估</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>英國授課碩士</dt><dd class=\"ap-yes\">可申請認證</dd><dt>港澳碩士</dt><dd class=\"ap-yes\">走港澳台通道</dd><dt>評估方式</dt><dd>逐份個案評估</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>正規院校、全日制在當地讀完，英國一年制和港澳碩士都能做留服認證。</p>",
+    "more": "<h4>依據</h4><p>教育部留學服務中心按《國（境）外學歷學位認證辦法》，依申請人材料對每份申請個案評估。</p><h4>港澳</h4><p>香港、澳門學歷在系統內選「港澳台」類別申請。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.cscse.edu.cn/\" target=\"_blank\" rel=\"noopener\">教育部留學服務中心</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cscse.edu.cn/"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "stay",
+    "region": "港澳",
+    "title": "住夠才穩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">在讀居留 <i>Residence</i></span><span class=\"ap-v tbd\">要留意</span></p><p class=\"ap-en\">Stay records are checked</p><div class=\"ap-tags\"><span>出入境記錄</span><span>跨境走讀</span><span>認證風險</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>讀港澳碩士</dt><dd class=\"ap-tbd\">在當地住宿</dd><dt>天天回內地</dt><dd class=\"ap-no\">認證有風險</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀港澳別貪方便天天過關回家住，留服會看出入境記錄。</p>",
+    "more": "<h4>官方提醒</h4><p>香港教育大學課程頁提醒：留服中心會審查申請人的出入境記錄，修讀期間居港時間過短或不符要求，會為學歷認證帶來不確定性及風險。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.eduhk.hk/fhm/sc/postgraduate-programme/master-of-arts-in-chinese-studies-language-education-macsle/faqs\" target=\"_blank\" rel=\"noopener\">香港教育大學：學歷認證須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.eduhk.hk/fhm/sc/postgraduate-programme/master-of-arts-in-chinese-studies-language-education-macsle/faqs"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "hukou",
+    "region": "上海",
+    "title": "落戶加分",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">留學生落戶 <i>Shanghai hukou</i></span><span class=\"ap-v tbd\">看排名</span></p><p class=\"ap-en\">World top 50 / 51–100</p><div class=\"ap-tags\"><span>前 50 直落</span><span>51–100 半年</span><span>四大排名</span></div><div class=\"ap-g\"><b>怎麼歸類</b><dl><dt>前 50 院校</dt><dd class=\"ap-yes\">全職來滬即可申辦</dd><dt>51–100</dt><dd class=\"ap-tbd\">社保滿 6 個月</dd><dt>不參與綜排</dt><dd class=\"ap-tbd\">按一般條件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想回上海落戶，選 UCL、愛丁堡、港中大這類綜合排名前 50 更划算；RCA、UAL 不參加綜合排名。</p>",
+    "more": "<h4>政策要點</h4><p>上海人社局：世界排名前 50 院校留學回國人員全職來滬工作即可申辦落戶；51–100 名繳社保滿 6 個月。排名參照泰晤士、U.S. News、QS、軟科四大排名，以申報系統名單為準。</p><p class=\"cd-source\">政策摘要，細則以上海市人社局最新公布及申報系統為準。核對：2026-12-09。</p><ul><li><a href=\"https://rsj.sh.gov.cn/\" target=\"_blank\" rel=\"noopener\">上海市人力資源和社會保障局</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://rsj.sh.gov.cn/"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "where",
+    "region": "比較",
+    "title": "英還港澳",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">怎麼選 <i>UK vs HK/Macau</i></span><span class=\"ap-v tbd\">看目標</span></p><p class=\"ap-en\">Pure art vs budget</p><div class=\"ap-tags\"><span>純藝術</span><span>預算</span><span>大灣區</span></div><div class=\"ap-g\"><b>對照</b><dl><dt>英國</dt><dd class=\"ap-yes\">RCA、UAL 全球一二</dd><dt>英國學費</dt><dd class=\"ap-fee\">£20,240–43,000／年</dd><dt>香港中大</dt><dd class=\"ap-fee\">HK$49,500／年</dd><dt>港澳課程</dt><dd class=\"ap-tbd\">多偏設計媒體</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想做純藝術創作、進國際藝術圈選英國；預算緊、想在大灣區工作，港中大、澳大性價比高。</p>",
+    "more": "<h4>依據</h4><p>QS 藝術設計學科排名：皇家藝術學院第一、倫敦藝術大學第二（2026）。學費取自本頁各校卡片，均附官方來源。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-09。</p><ul><li><a href=\"https://www.arts.ac.uk/about-ual/press-office/stories/qs-world-rankings-2026\" target=\"_blank\" rel=\"noopener\">倫敦藝術大學：QS 2026 學科排名</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.arts.ac.uk/about-ual/press-office/stories/qs-world-rankings-2026"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "portfolio",
+    "region": "OTC",
+    "title": "作品輔導",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">作品集輔導 <i>Portfolio</i></span><span class=\"ap-v ok\">可協助</span></p><p class=\"ap-en\">Portfolio coaching</p><div class=\"ap-tags\"><span>選校對照</span><span>逐輪回饋</span><span>總審</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>對照院校要求</dt><dd class=\"ap-yes\">作品補充清單</dd><dt>草圖到成稿</dt><dd class=\"ap-yes\">逐輪回饋</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>藝術碩士成敗多看作品集，先對照目標院校要求再補作品。</p>",
+    "more": "<h4>內容</h4><p>選校與作品評估、選題調研、逐輪回饋、作品集編排及總審。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/art-portfolio-coaching/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "hk-apply",
+    "region": "OTC",
+    "title": "港碩申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">港碩申請 <i>HK taught masters</i></span><span class=\"ap-v ok\">可協助</span></p><p class=\"ap-en\">Hong Kong taught masters</p><div class=\"ap-tags\"><span>截止輪次</span><span>文書</span><span>IANG</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>選校及截止</dt><dd class=\"ap-yes\">按輪次排期</dd><dt>文書及遞交</dt><dd class=\"ap-yes\">代為遞交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>港碩多分輪次收生，越早遞交越有利。</p>",
+    "more": "<h4>內容</h4><p>港大、中大、科大、理大、城大等授課碩士截止輪次、面試通知與畢業留港（IANG）。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/hong-kong-taught-masters/"
+    }
+   }
+  ],
+  "footer": "<p>學費、截止日及要求以各校官方最新公布為準。核對：2026-12-09。托福自 2026 年 1 月起改為 1–6 分新制，各校對照分數見官網。OTC 提供選校、作品集、文書及申請遞交協助，費用逐課程確認，不保證錄取結果。</p>"
+ },
+ "path": "/zh/services/art-masters-uk-hk/"
+}
