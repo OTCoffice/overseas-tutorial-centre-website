@@ -2,7 +2,7 @@ import json,re,subprocess,sys
 import os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 def strip(s): return re.sub(r'<[^>]+>','',s or '').strip()
-RATE={'£':1,'NZ$':0.44,'CA$':0.54}
+RATE={'£':1,'NZ$':0.44,'CA$':0.54,'US$':0.75,'A$':0.49}
 recs=[]
 def add(**k):
     k.setdefault('faith',''); k.setdefault('grades',''); k.setdefault('fee',''); k.setdefault('feeNote','')
@@ -58,6 +58,7 @@ for c in nz['cards']:
     add(**rec)
 
 # ---------- UK private ----------
+exec(open(R+'scripts/young-learners-extra.py').read())
 sys.path.insert(0,'.')
 ukp=json.loads(subprocess.check_output(['node','-e',"console.log(JSON.stringify(require('./content/uk-school-directory.cjs').schools))"],cwd=R))
 UKZH={'Notting Hill Prep':'諾丁山預備學校','Eaton Square Prep':'伊頓廣場預備學校','Eaton House Schools':'伊頓屋學校','Devonshire House':'德文郡屋學校','Orchard House':'果園屋學校','Prospect House':'展望屋學校','Broomwood':'布魯姆伍德學校','Kneller Hall Junior':'內勒堂小學部','Kneller Hall Senior':'內勒堂中學部','Hampton Court House':'漢普頓宮學校','Knightsbridge School':'騎士橋學校','London Park Schools':'倫敦公園學校','Sancton Wood':'桑克頓伍德學校','Concord College':'康科德學院','TASIS England':'英國美國學校','Gordonstoun':'戈登斯頓學校','Christ College Brecon':'布雷肯基督學院','Rochester Independent College':'羅切斯特獨立學院','St Clare’s, Oxford':'牛津聖克萊爾學院','Hampstead Fine Arts College':'漢普斯特德藝術學院','Hurtwood House':'赫特伍德學院','St Andrew’s College':'劍橋聖安德魯學院','Cardiff Sixth Form College Cambridge':'加的夫高中學院劍橋校區','Abingdon School':'阿賓頓學校','Ackworth School':'阿克沃斯學校','ACS International School Cobham':'ACS 科巴姆國際學校','Adcote School for Girls':'阿德科特女子學校','Aldenham School':'奧登漢姆學校','Ampleforth College':'安普爾福斯公學','Ardingly College':'阿丁利公學','Badminton School':'巴德明頓女子學校','Barnard Castle School':'巴納德城堡學校','Bedales School':'比德爾斯學校','Bede’s Senior School':'比德中學','Bedford School':'貝德福德公學','Berkhamsted School':'伯克翰斯德學校','Bishop’s Stortford College':'主教斯托福德學院','Bloxham School':'布洛克斯漢姆學校','Blundell’s School':'布倫德爾學校','Bootham School':'布特姆學校','Bournemouth Collegiate School':'伯恩茅斯學院學校','Bredon School':'布雷登學校','Brentwood School':'布倫特伍德學校','Brighton College':'布萊頓公學','Westminster School':'威斯敏斯特公學','Westonbirt School':'韋斯頓伯特學校','Whitgift School':'惠特吉夫特學校','Woldingham School':'沃爾丁漢姆女子學校','Woodbridge School':'伍德布里奇學校','Worksop College':'沃克索普學院','Worth School':'沃斯公學','Wycombe Abbey':'威科姆修道院女校','Eton College':'伊頓公學','Harrow School':'哈羅公學','Rugby School':'拉格比公學','Fettes College':'菲特斯公學','Glenalmond College':'格倫阿爾蒙德學院','Loretto School':'洛雷托學校','Strathallan School':'斯特拉蘭學校'}
@@ -91,7 +92,10 @@ for s in ukp:
         type='私校',grades=(parts[0] if re.search(r'\d',parts[0]) else '') if cat!='boarding-schools' else '13–18 歲為主',stage=stage,board=board,gender=UKG.get(n,'混校'),curr=curr,
         faith=UKF.get(n,''),highlight=hl,url=s['source'],cat=CATN[cat])
     if n=='Westminster School': rec['gender']='男校'; rec['highlight']+='13–16 歲男生，高中部男女合校。'
-    if n in UKFEE:
+    if n in UKFEEFIX:
+        t,note=UKFEEFIX[n]; rec.update(feeAnnual=t*3,cur='£',fee=f'£{t*3:,}／年',feeNote=note)
+        if n in UKFEE: rec['url']=UKFEE[n][2]
+    elif n in UKFEE:
         t,note,u=UKFEE[n]; rec.update(feeAnnual=t*3,cur='£',fee=f'£{t*3:,}／年',feeNote=note,url=u)
     else:
         if cat=='boarding-schools': rec.update(band='貴校',feeNote='英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準')
@@ -138,6 +142,61 @@ for c in g:
         if c['code']=='usa': rec['highlight']+=' F-1 讀公立高中累計最多 12 個月。'
         add(**rec)
 
+# ---------- UK private: additions ----------
+ISC='英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準'
+for zh,en,city,area,g,curr,faith,dom,term,note in UK:
+    cl=curr.split()
+    rec=dict(id='ukx-'+str(len(recs)),zh=zh,en=en,short='',country='英國',cc='UK',city=city.split()[0],cityEn=' '.join(city.split()[1:]),area=area,type='私校',grades='13–18 歲為主',stage=['初中','高中'],board=['寄宿','走讀'],gender=g,curr=cl,faith=faith,
+        highlight=f'{area}寄宿學校，{"男校" if g=="男校" else "女校" if g=="女校" else "男女合校"}'+('，提供 IB 國際文憑。' if 'IB' in cl else '。')+'校內寄宿，宿舍老師負責生活照顧。',url='https://www.'+dom+'/',cat='寄宿學校')
+    if term: rec.update(feeAnnual=term*3,cur='£',fee=f'£{term*3:,}／年',feeNote=note)
+    else: rec.update(band='貴校',feeNote=ISC)
+    add(**rec)
+for zh,en,city,area,g,dom,ann,note in UKSTATE:
+    add(id='uks-'+str(len(recs)),zh=zh,en=en,short='',country='英國',cc='UK',city=city.split()[0],cityEn=city.split()[1],area=area,type='公校',grades='',stage=['初中','高中'],board=['寄宿'],gender=g,curr=['GCSE','A-Level'],
+        highlight='公立寄宿學校，學費全免，只收寄宿費；一般只收英國或愛爾蘭護照、或有英國居留權的學生，國際生要先確認資格。',url='https://www.'+dom+'/',cat='公立寄宿',feeAnnual=ann,cur='£',fee=f'£{ann:,}／年（寄宿費）',feeNote=note)
+# ---------- USA ----------
+USST={'New Hampshire':'新罕布什爾','Massachusetts':'麻省','Connecticut':'康州','New Jersey':'新澤西','Pennsylvania':'賓州','California':'加州','Colorado':'科羅拉多','Oregon':'俄勒岡','Washington':'華盛頓州','Rhode Island':'羅德島','Maine':'緬因','Vermont':'佛蒙特','New York':'紐約州','Delaware':'特拉華','Virginia':'維吉尼亞','Tennessee':'田納西','North Carolina':'北卡','Georgia':'喬治亞','Texas':'德州','Florida':'佛州','Indiana':'印第安納','Michigan':'密西根','Illinois':'伊利諾'}
+for zh,en,city,st,area,g,faith,dom,ann,note in US:
+    curr=['AP','IB'] if en in USIB else ['AP']
+    rec=dict(id='us-'+str(len(recs)),zh=zh,en=en,short='',country='美國',cc='US',city=USST[st],cityEn=city+', '+st,area=area,type='私校',grades='Grade 9–12',stage=['高中'],board=['寄宿','走讀'],gender=g,curr=curr,faith=faith,
+        highlight=f'{area}寄宿高中（{USST[st]}），'+('男校。' if g=='男校' else '女校。' if g=='女校' else '男女分校上課。' if g=='分校' else '男女合校。')+'私校可簽 I-20，F-1 學生無讀書年限限制。',url='https://www.'+dom+'/',cat='美國寄宿')
+    if en=='Groton School': rec['grades']='Grade 8–12'
+    if ann: rec.update(feeAnnual=ann,cur='US$',fee=f'US${ann:,}／年',feeNote=note)
+    else: rec.update(band='貴校',feeNote='美國頂尖寄宿高中 2025–26 寄宿學費多在 US$65,000–85,000（第三方匯總），以學校為準')
+    add(**rec)
+# ---------- Australia ----------
+CATH={'Marist College Ashgrove','St Joseph’s Nudgee College','Loreto Normanhurst','Kincoppal-Rose Bay School','Sacré Cœur','Genazzano FCJ College','Avila College','Siena College','Whitefriars College','Mt Alvernia College','St Rita’s College','Stuartholme School','Santa Maria College','Rostrevor College','Saint Ignatius’ College','Blackfriars Priory School','St Dominic’s Priory College','St Patrick’s College','Chevalier College','Ambrose Treacy College'}
+PRES={'Scotch College Melbourne','Scotch College Perth','Scotch College Adelaide','The Scots College','Knox Grammar School','Ravenswood School for Girls','Presbyterian Ladies’ College Sydney','Presbyterian Ladies’ College Melbourne','PLC Armidale','Fairholme College','Somerville House'}
+for line in AU_RAW.splitlines():
+    city,en,sub,cricos,fee=line.split('|')
+    st,cz=AUSTATE[city]
+    g='男校' if en in AU_BOYS else '女校' if (en in AU_GIRLS_EXTRA or 'Girls' in en or 'Ladies' in en or 'PLC' in en) else '混校'
+    faith=next((v for k,v in [('Anglican','聖公會'),('Church of England','聖公會'),('Lutheran','路德會'),('Catholic','天主教'),('Baptist','浸信會'),('Christian','基督教'),('Presbyterian','長老會'),('Methodist','衛理會')] if k in en),'')
+    if en in CATH: faith='天主教'
+    if en in PRES: faith=faith or '長老會'
+    if en=='The Friends’ School': faith='貴格會'
+    if en=='Moriah College': faith='猶太教'
+    board=['寄宿','寄宿家庭'] if en in AU_BOARD else ['寄宿家庭']
+    curr=[AUCERT[st]]+(['IB'] if en in AU_IB else [])
+    rec=dict(id='au-'+str(len(recs)),zh=AU_ZH.get(en,en),en=en,short='',country='澳洲',cc='AU',city=cz,cityEn=sub,area=st,type='私校',grades='Year 7–12',stage=['初中','高中'],board=board,gender=g,curr=curr,faith=faith,
+        highlight=f'{st}{cz}私校，'+(f'CRICOS 註冊編號 {cricos}，' if cricos else '')+('設校內寄宿。' if en in AU_BOARD else '國際生住寄宿家庭或監護人家。'),
+        url=('https://cricos.education.gov.au/Institution/InstitutionDetails.aspx?ProviderCode='+cricos) if cricos else '',cat='澳洲私校')
+    bf=AU_BOARDFEE.get(en)
+    if fee:
+        rec.update(feeAnnual=int(fee)+(bf or 0),cur='A$',fee=f'A${int(fee):,}／年（學費）',feeNote=f'國際生 Year 12 學費 A${int(fee):,}'+(f'，寄宿另 A${bf:,}' if bf else '')+'（第三方匯總，2026）')
+    else:
+        rec.update(band='貴校' if en in AU_BOARD else '平校',feeNote='澳洲私校國際生學費約 A$30,000–67,000／年，寄宿另約 A$27,000–44,000（第三方匯總，2026），以學校為準'+(f'；本校寄宿費 A${bf:,}' if bf else ''))
+    add(**rec)
+# normalise UK area
+for r in recs:
+    if r['country']=='英國':
+        a=r['area'].replace('｜','').replace('威爾斯','威爾士')
+        if '倫敦' in a: a='倫敦'
+        elif a.startswith('英格蘭') and not a.endswith('部'): a=a+'部'
+        r['area']={'劍橋':'英格蘭東部','牛津':'英格蘭東南部'}.get(a,a)
+    if r['country']=='澳洲':
+        for k,v in [('南澳','南澳'),('新南威爾士','新州'),('昆士蘭','昆州'),('維多利亞','維州'),('西澳','西澳')]:
+            if r['area'].startswith(k): r['area']=v
 json.dump({'updated':'2026-12-09','rates':{'NZ$':0.44,'CA$':0.54,'£':1},'records':recs},open(R+'content/young-learners-db.json','w'),ensure_ascii=False,indent=0)
 import collections
 print(len(recs),collections.Counter((r['country'],r['type']) for r in recs),collections.Counter(r['band'] for r in recs),sum(1 for r in recs if r['fee']))
