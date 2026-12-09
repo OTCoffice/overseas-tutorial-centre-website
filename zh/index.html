@@ -72,10 +72,10 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 .cd .cd-card .cd-btns .cd-p,.cd .cd-card .cd-btns .cd-s{color:var(--t)!important;font-weight:600}
 .cd .cd-tab[data-tab]:not([data-tab="all"])::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px;background:#1b263d}
 .cd .cd-tab[data-tab="g1"]::before{background:#74333a}.cd .cd-tab[data-tab="g2"]::before{background:#1e6b6b}.cd .cd-tab[data-tab="g3"]::before{background:#ae9340}
-.home-press{max-width:1080px;margin:8px auto 36px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:#f6efe2;border:1px solid #e4d6b8;border-left:4px solid #74333a;border-radius:10px;color:#1b263d}
-.home-press .hp-kicker{margin:0;font-size:11px;letter-spacing:.08em;color:#8a6a1c;font-weight:600}
-.home-press h2{margin:6px 0 8px;font-size:22px;color:#74333a;font-family:"Noto Serif TC",serif}
-.home-press .hp-intro{margin:0 0 14px;font-size:13px;line-height:1.8;color:#463f38}
+.home-press{margin-left:auto!important;margin-right:auto!important}.home-press{width:calc(100% - 40px);box-sizing:border-box;max-width:1080px;margin:8px auto 36px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:#f6efe2;border:1px solid #e4d6b8;border-left:4px solid #74333a;border-radius:10px;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .home-press .hp-kicker{margin:0!important;font-size:11px!important;letter-spacing:.08em;color:#8a6a1c;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .home-press h2{margin:6px 0 8px!important;font-size:24px!important;line-height:1.3!important;color:#74333a;font-family:"Noto Serif TC",serif}
+html:root body:is(body,#otc-compact-layout) .home-press .hp-intro{margin:0 0 14px!important;font-size:13px!important;line-height:1.8;color:#463f38}
 .home-press .hp-intro b{color:#1e6b6b}
 .home-press .hp-links{display:flex;flex-wrap:wrap;gap:8px}
 .home-press .hp-links a{font-size:12px;padding:6px 14px;border-radius:6px;border:1px solid #c9b382;color:#1b263d;background:#fff;text-decoration:none}
@@ -87,7 +87,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 .home-press .hp-shelf a:hover img{transform:translateY(-3px)}
 .home-press .hp-shelf span{margin-top:7px;font-size:12px;font-weight:600;line-height:1.35}
 .home-press .hp-shelf small{font-size:11px;color:#8a6a1c}
-@media(max-width:760px){.home-press{grid-template-columns:1fr;margin:8px 16px 28px;padding:18px}.home-press .hp-shelf{gap:10px}.home-press .hp-shelf a,.home-press .hp-shelf img{width:30vw;max-width:96px}.home-press .hp-shelf img{height:auto;aspect-ratio:2/3}}
+@media(max-width:760px){.home-press{grid-template-columns:1fr;margin:8px 16px 28px!important;padding:18px;width:calc(100% - 32px)}.home-press .hp-shelf{gap:10px}.home-press .hp-shelf a,.home-press .hp-shelf img{width:30vw;max-width:96px}.home-press .hp-shelf img{height:auto;aspect-ratio:2/3}}
 </style></head>
 <body>
 
@@ -364,8 +364,8 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
 </main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script>
-<section class="home-press" id="publishing-house" aria-labelledby="press-title"><span id="othm-books"></span>
-<div class="hp-text">
+<section class="home-press" id="publishing-house" aria-labelledby="press-title">
+<div class="hp-text"><span id="othm-books"></span>
 <p class="hp-kicker">海外督導旗下出版社 · Overseas Publishing House</p>
 <h2 id="press-title">海外書局</h2>
 <p class="hp-intro">出版漢學譯叢、外國文學譯本與雙語教輔；<b>留學導報</b>亦由書局編輯出版。電子書上架 Kindle 及 Payhip。</p>
