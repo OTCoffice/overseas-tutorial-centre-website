@@ -17,6 +17,15 @@ A separate module inside the existing verified-email client portal. No student P
 
 Reference: https://developers.openai.com/api/docs/guides/voice-webrtc?voice-api=realtime
 
+## Chinese handwriting practice (2026-12-09)
+- Five original OTC prompts in `lib/interview-writing-bank.mjs`; not official HKU questions. HKU's supplied invitation specifies an early Zoom arrival and pen/A4 paper, without a published task duration, word count or rubric. The optional 10-minute timer and 150–250-character suggestion are OTC exercises only.
+- The existing interview Function dispatches `?writing=1`; no new Function, storage service or voice-credit consumption. Creation requires verified identity and an active coaching grant (or existing interview teacher role).
+- Photos are compressed to JPEG in the browser to remove metadata, previewed before submission, and validated again by MIME/signature/size on the server. Up to three 750KB pages per immutable submission; 15 slots per owner enforced by a unique database constraint. Images remain in private Neon JSONB, accessible only to their verified owner and existing authorized interview teachers. Teacher access and vision processing are disclosed and explicitly accepted before upload.
+- Seven-day expiry and opportunistic physical deletion use the existing isolated preview gate; the temporary database expiry can shorten availability. Owners can delete photos/results. A request UUID prevents duplicate submissions. Rewrite submissions link only to the owner's same-task original.
+- Explicit generation sends only task and photos to Responses vision (`gpt-4.1-mini`, `store:false`). One atomic claim prevents duplicate paid calls; failures are not retried automatically. Exact OCR substrings are required for suggested corrections, unreadable photos cannot have sentence corrections. OCR accuracy still requires a teacher checking the original photo.
+- Unapproved OCR/draft is omitted from every student detail response. Existing teacher allowlist may read it, edit a final note, confirm image/text review and publish. Teacher identity/time are recorded. Students only see published comments, never the unpublished draft. A manual teacher comment is supported when generation fails.
+- `node --test tests/interview-writing.test.mjs` checks security gates, draft privacy and image/evidence validation. Local PostgreSQL integration also checks real upload/idempotence, ownership, concurrent generation, publication, rewrite links, storage cap, deletion and expiry. Live image processing and actual handwriting quality must be verified separately.
+
 ## Configured preview (2026-12-08)
 - Dedicated OpenAI project, US$10 monthly hard limit and 80%/100% spend alerts. Hard enforcement is not instantaneous.
 - API service-account key is stored only as a branch-scoped Vercel Secret; expires 2027-01-07. The initial unused key was revoked and replaced. No key material is committed.
