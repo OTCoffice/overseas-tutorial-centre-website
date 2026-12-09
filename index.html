@@ -57,6 +57,37 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
 html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
 @media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
+</style><style id="home-card-tones">
+/* 2026-12-09 首頁卡片分組色調與文字配色 */
+.cd .cd-card{--t:#1b263d;--tl:#2c4a7a;--bg:#f3f6fb;--bd:#d8e0ec;background:var(--bg)!important;border-color:var(--bd)!important;border-top:3px solid var(--t)!important}
+.cd .cd-card[data-tab="g1"]{--t:#74333a;--tl:#a0453f;--bg:#fbf3f0;--bd:#efd9d3}
+.cd .cd-card[data-tab="g2"]{--t:#1e6b6b;--tl:#1e7a74;--bg:#eef6f5;--bd:#cfe4e1}
+.cd .cd-card[data-tab="g3"]{--t:#ae9340;--tl:#8a6a1c;--bg:#fbf6e8;--bd:#ecdfbd}
+.cd .cd-card .cd-region{color:var(--tl)!important;font-weight:600;letter-spacing:.04em}
+.cd .cd-card .cd-region::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--t);margin-right:6px;vertical-align:1px}
+.cd .cd-card h3{color:var(--t)!important}
+.cd .cd-card[data-tab="g3"] h3{color:#6e5416!important}
+.cd .cd-card .cd-desc{color:#463f38!important}
+.cd .cd-card .cd-desc a,.cd .cd-card .cd-links,.cd .cd-card .cd-links a{color:var(--tl)!important}
+.cd .cd-card .cd-btns .cd-p,.cd .cd-card .cd-btns .cd-s{color:var(--t)!important;font-weight:600}
+.cd .cd-tab[data-tab]:not([data-tab="all"])::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px;background:#1b263d}
+.cd .cd-tab[data-tab="g1"]::before{background:#74333a}.cd .cd-tab[data-tab="g2"]::before{background:#1e6b6b}.cd .cd-tab[data-tab="g3"]::before{background:#ae9340}
+.home-press{max-width:1080px;margin:8px auto 36px;padding:22px 24px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;background:#f6efe2;border:1px solid #e4d6b8;border-left:4px solid #74333a;border-radius:10px;color:#1b263d}
+.home-press .hp-kicker{margin:0;font-size:11px;letter-spacing:.08em;color:#8a6a1c;font-weight:600}
+.home-press h2{margin:6px 0 8px;font-size:22px;color:#74333a;font-family:"Noto Serif TC",serif}
+.home-press .hp-intro{margin:0 0 14px;font-size:13px;line-height:1.8;color:#463f38}
+.home-press .hp-intro b{color:#1e6b6b}
+.home-press .hp-links{display:flex;flex-wrap:wrap;gap:8px}
+.home-press .hp-links a{font-size:12px;padding:6px 14px;border-radius:6px;border:1px solid #c9b382;color:#1b263d;background:#fff;text-decoration:none}
+.home-press .hp-links a:hover{background:#fbf6e8}
+.home-press .hp-links a.hp-main{background:#74333a;border-color:#74333a;color:#fff}
+.home-press .hp-shelf{display:flex;gap:14px;align-items:flex-end}
+.home-press .hp-shelf a{display:flex;flex-direction:column;width:96px;text-decoration:none;color:#1b263d}
+.home-press .hp-shelf img{width:96px;height:144px;object-fit:cover;border-radius:3px;box-shadow:0 4px 10px rgba(27,38,61,.22);transition:transform .2s}
+.home-press .hp-shelf a:hover img{transform:translateY(-3px)}
+.home-press .hp-shelf span{margin-top:7px;font-size:12px;font-weight:600;line-height:1.35}
+.home-press .hp-shelf small{font-size:11px;color:#8a6a1c}
+@media(max-width:760px){.home-press{grid-template-columns:1fr;margin:8px 16px 28px;padding:18px}.home-press .hp-shelf{gap:10px}.home-press .hp-shelf a,.home-press .hp-shelf img{width:30vw;max-width:96px}.home-press .hp-shelf img{height:auto;aspect-ratio:2/3}}
 </style></head>
 <body>
   
@@ -69,8 +100,10 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
         <div class="nav-links">
           
             <a href="/zh/services/" >留學服務</a>
-            <a href="/zh/study-planning/">課程學習</a>
-            <a href="/zh/summer-school-alliance/">暑校寒校</a>            <a href="/client-portal/" >客戶中心</a>
+            <a href="/zh/services/runxue/">潤學合集</a>
+            <a href="/learning-platform/">學習平台</a>
+            <a href="/zh/summer-school-alliance/">暑校寒校</a>
+            <a href="/zh/publishing/">海外書局</a>            <a href="/client-portal/" >客戶中心</a>
 
             <a href="/zh/search/" aria-label="搜尋" title="搜尋"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></a>
           
@@ -207,7 +240,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 /* 2026-11-19: homepage hero display headline only */
 .otc-home .home-brand-title h1{font-size:clamp(112px,15vw,240px)!important;line-height:1.05!important;letter-spacing:-.035em!important;max-width:100%!important;overflow-wrap:normal!important}
 @media(max-width:680px){.otc-home .home-brand-title h1{font-size:clamp(64px,15vw,105px)!important;line-height:1.1!important;letter-spacing:-.025em!important}}
-.otc-home .home-masthead{position:relative;overflow:hidden}.otc-home .home-masthead::after{content:"";position:absolute;top:0;bottom:0;right:4%;width:11%;background:linear-gradient(90deg,#74333a 0 74%,#ae9340 74% 100%);pointer-events:none}.otc-home .home-masthead>.home-wrap{position:relative;z-index:1}@media(max-width:680px){.otc-home .home-masthead::after{right:0;width:8px;background:linear-gradient(180deg,#74333a 0 72%,#ae9340 72% 100%)}}</style><section class="page-hero services-hero home-hero" aria-label="海外督導 OTC"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · Overseas Tutorial Centre</div><h1 id="home-title">海外督導</h1><h2>留學・潤學・辦事・學習</h2><p class="hero-sub">倫敦註冊教育機構，提供選校申請、簽證居留協調、國際課程與語言輔導，以及海外生活與監護支援；按需要查看服務、要求及費用。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="btn btn-secondary" href="/zh/services/">服務總台</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"><a href="#directory" data-cd-tab="g0"><strong class="hf-value">我要留學<span class="hf-count">（4 項）</span></strong><span class="hf-note">留學申請、遊學、課程、監護</span><span class="hf-more">看 4 項 →</span></a><a href="#directory" data-cd-tab="g1"><strong class="hf-value">我要潤學<span class="hf-count">（4 項）</span></strong><span class="hf-note">潤學路線、打工度假、助教</span><span class="hf-more">看 4 項 →</span></a><a href="#directory" data-cd-tab="g2"><strong class="hf-value">我要辦事<span class="hf-count">（6 項）</span></strong><span class="hf-note">簽證、翻譯、求職、出版</span><span class="hf-more">看 6 項 →</span></a><a href="#directory" data-cd-tab="g3"><strong class="hf-value">學習資源<span class="hf-count">（4 項）</span></strong><span class="hf-note">導報、學習工具、教輔</span><span class="hf-more">看 4 項 →</span></a></aside></div></div></section><main class="otc-home">
+.otc-home .home-masthead{position:relative;overflow:hidden}.otc-home .home-masthead::after{content:"";position:absolute;top:0;bottom:0;right:4%;width:11%;background:linear-gradient(90deg,#74333a 0 74%,#ae9340 74% 100%);pointer-events:none}.otc-home .home-masthead>.home-wrap{position:relative;z-index:1}@media(max-width:680px){.otc-home .home-masthead::after{right:0;width:8px;background:linear-gradient(180deg,#74333a 0 72%,#ae9340 72% 100%)}}</style><section class="page-hero services-hero home-hero" aria-label="海外督導 OTC"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · Overseas Tutorial Centre</div><h1 id="home-title">海外督導</h1><h2>留學・潤學・辦事・學習</h2><p class="hero-sub">倫敦註冊教育機構，提供選校申請、簽證居留協調、國際課程與語言輔導，以及海外生活與監護支援；按需要查看服務、要求及費用。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="btn btn-secondary" href="/zh/services/">服務總台</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"><a href="#directory" data-cd-tab="g0"><strong class="hf-value">我要留學<span class="hf-count">（4 項）</span></strong><span class="hf-note">留學申請、遊學、課程、監護</span><span class="hf-more">看 4 項 →</span></a><a href="#directory" data-cd-tab="g1"><strong class="hf-value">我要潤學<span class="hf-count">（4 項）</span></strong><span class="hf-note">潤學路線、打工度假、助教</span><span class="hf-more">看 4 項 →</span></a><a href="#directory" data-cd-tab="g2"><strong class="hf-value">我要辦事<span class="hf-count">（6 項）</span></strong><span class="hf-note">簽證、翻譯、求職、出版</span><span class="hf-more">看 6 項 →</span></a><a href="#directory" data-cd-tab="g3"><strong class="hf-value">學習資源<span class="hf-count">（3 項）</span></strong><span class="hf-note">導報、指南、學習工具</span><span class="hf-more">看 3 項 →</span></a><a href="#publishing-house"><strong class="hf-value">海外書局</strong><span class="hf-note">旗下出版社：譯叢、文學、教輔</span><span class="hf-more">查看 →</span></a></aside></div></div></section><main class="otc-home">
 
 <style>
 .cd{max-width:1120px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:#1b263d}
@@ -248,7 +281,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 <div class="cd-head"><h2>服務資源</h2><p>我要留學、我要潤學、我要辦事；按頁籤篩選或搜尋。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="g0">我要留學</button><button type="button" class="cd-tab" data-tab="g1">我要潤學</button><button type="button" class="cd-tab" data-tab="g2">我要辦事</button><button type="button" class="cd-tab" data-tab="g3">學習資源</button><input class="cd-search" type="search" placeholder="搜尋服務或資源" aria-label="搜尋"></div>
 
-<div class="cd-grouphead">全部項目<span><span class="cd-count">18</span> 項</span></div>
+<div class="cd-grouphead">全部項目<span><span class="cd-count">17</span> 項</span></div>
 <div class="cd-grid"><article class="cd-card" data-tab="g0">
 <div class="cd-top"><span class="cd-region">我要留學</span></div>
 <h3>留學申請</h3>
@@ -269,7 +302,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 <div class="cd-top"><span class="cd-region">我要留學</span></div>
 <h3>課程教學</h3>
 
-<div class="cd-desc">國際課程輔導、英語及學術寫作、職業資格課程與學習進度管理。按課程體系、科目和目前程度安排學習。</div>
+<div class="cd-desc"><span id="curriculum"></span>國際課程輔導、英語及學術寫作、職業資格課程與學習進度管理。按課程體系、科目和目前程度安排學習。</div>
 
 <div class="cd-btns"><a class="cd-p" href="/zh/teaching/">課程教學 →</a><a class="cd-s" href="/zh/othm-qualifications/">OTHM課程 →</a></div>
 </article>
@@ -365,37 +398,42 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 <div class="cd-top"><span class="cd-region">學習資源</span></div>
 <h3>留學導報</h3>
 
-<div class="cd-desc">院校、申請、留學生活及政策資訊。</div>
+<div class="cd-desc">院校、申請、留學生活及政策資訊。<p class="cd-links">海外書局出品</p></div>
 
 <div class="cd-btns"><a class="cd-p" href="/zh/insights/">閱讀導報 →</a></div>
 </article>
 <article class="cd-card" data-tab="g3">
 <div class="cd-top"><span class="cd-region">學習資源</span></div>
+<h3>出國指南</h3>
+
+<div class="cd-desc">各國留學、工作與生活的基本資訊，出發前先查一遍。</div>
+
+<div class="cd-btns"><a class="cd-p" href="/zh/global-guide/">出國指南 →</a></div>
+</article>
+<article class="cd-card" data-tab="g3">
+<div class="cd-top"><span class="cd-region">學習資源</span></div>
 <h3>學習工具</h3>
 
-<div class="cd-desc"><span id="learning-tools"></span>英語練習、口語模擬、詞彙及學習記錄。</div>
+<div class="cd-desc"><span id="learning-tools"></span>英語練習、口語模擬、詞彙及學習記錄，免費使用。</div>
 
-<div class="cd-btns"><a class="cd-p" href="/zh/global-guide/">全球出國指南 →</a><a class="cd-s" href="/zh/site-directory/#tools">學習工具 →</a></div>
-</article>
-<article class="cd-card" data-tab="g3">
-<div class="cd-top"><span class="cd-region">學習資源</span></div>
-<h3>書籍教輔</h3>
-
-<div class="cd-desc"><span id="othm-books"></span>雙語教輔、課程伴讀、書籍與樣章。</div>
-
-<div class="cd-btns"><a class="cd-p" href="/zh/publishing/">海外書局 →</a></div>
-</article>
-<article class="cd-card" data-tab="g3">
-<div class="cd-top"><span class="cd-region">學習資源</span></div>
-<h3>課程資料</h3>
-
-<div class="cd-desc"><span id="curriculum"></span>國際課程、語言學習及資格課程介紹。</div>
-
-<div class="cd-btns"><a class="cd-p" href="/zh/teaching/">課程教學 →</a></div>
+<div class="cd-btns"><a class="cd-p" href="/zh/site-directory/#tools">學習工具 →</a><a class="cd-s" href="/learning-platform/">學習平台 →</a></div>
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
 </main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script>
+<section class="home-press" id="publishing-house" aria-labelledby="press-title"><span id="othm-books"></span>
+<div class="hp-text">
+<p class="hp-kicker">海外督導旗下出版社 · Overseas Publishing House</p>
+<h2 id="press-title">海外書局</h2>
+<p class="hp-intro">出版漢學譯叢、外國文學譯本與雙語教輔；<b>留學導報</b>亦由書局編輯出版。電子書上架 Kindle 及 Payhip。</p>
+<div class="hp-links"><a class="hp-main" href="/zh/publishing/">全部書目 →</a><a href="/zh/insights/">留學導報 →</a><a href="mailto:office@overseasuk.com?subject=%E7%89%88%E6%AC%8A%E5%90%88%E4%BD%9C">版權合作 →</a></div>
+</div>
+<div class="hp-shelf">
+<a href="/zh/publishing/yangtze-valley-beyond/"><img src="/assets/press/yangtze-thumb.jpg" alt="《長江流域及其腹地》封面" width="240" height="384" loading="lazy"><span>長江流域及其腹地</span><small>博德著</small></a>
+<a href="/zh/publishing/conrad-personal-record/"><img src="/assets/press/conrad-thumb.jpg" alt="《個人紀事》封面" width="240" height="360" loading="lazy"><span>個人紀事</span><small>康拉德著</small></a>
+<a href="/zh/publishing/wells-autobiography/"><img src="/assets/press/wells-thumb.jpg" alt="《自傳實驗》封面" width="240" height="357" loading="lazy"><span>自傳實驗</span><small>威爾斯著</small></a>
+</div>
+</section>
 </main>
   
     <div class="page-utility-bar" data-page-share>
