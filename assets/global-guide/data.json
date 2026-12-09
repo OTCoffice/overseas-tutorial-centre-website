@@ -440,6 +440,19 @@
           ]
         },
         {
+          "id": "immigrate",
+          "type": "immigrate",
+          "title": "移民與居留",
+          "summary": "查閱 OTC 國別居留資料、適用路線及官方來源。資格與費用請按具體計劃確認。",
+          "links": [
+            {
+              "label": "愛爾蘭移民與居留",
+              "url": "/zh/immigration-alliance/ireland/",
+              "official": false
+            }
+          ]
+        },
+        {
           "id": "travel",
           "type": "travel",
           "title": "旅行規劃",
@@ -613,6 +626,16 @@
             {
               "label": "德國留學",
               "url": "/zh/countries/germany/",
+              "official": false
+            },
+            {
+              "label": "德國院校",
+              "url": "/zh/countries/germany-universities/",
+              "official": false
+            },
+            {
+              "label": "德國音樂留學",
+              "url": "/zh/countries/germany-music/",
               "official": false
             },
             {
@@ -2109,6 +2132,24 @@
       ],
       "region": "europe",
       "routes": [
+        {
+          "id": "study",
+          "type": "study",
+          "title": "留學與院校申請",
+          "summary": "官方碩士、學費、簽證與畢業轉工作。",
+          "links": [
+            {
+              "label": "西班牙留學規劃",
+              "url": "/zh/countries/spain/",
+              "official": false
+            },
+            {
+              "label": "RUCT 官方學位登記",
+              "url": "https://www.educacion.gob.es/ruct/home",
+              "official": true
+            }
+          ]
+        },
         {
           "id": "work-0",
           "type": "work",

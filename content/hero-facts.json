@@ -3438,6 +3438,44 @@
   {"value": "巴黎", "count": "15 項", "note": "ISIPCA・商學院", "href": "#sec-paris"},
   {"value": "其他", "count": "3 項", "note": "公立化妝品碩士", "href": "#sec-other"}
  ],
+ "/zh/countries/germany-universities": [
+  {
+   "value": "精選",
+   "count": "6 項",
+   "note": "熱門六校詳情",
+   "href": "#sec-feat"
+  },
+  {
+   "value": "TU9 工大",
+   "count": "9 項",
+   "note": "頂尖工業大學聯盟",
+   "href": "#sec-type-tu9"
+  },
+  {
+   "value": "綜合大學",
+   "count": "47 項",
+   "note": "研究型，可讀博士",
+   "href": "#sec-type-uni"
+  },
+  {
+   "value": "應用科大",
+   "count": "14 項",
+   "note": "重實踐、就業導向",
+   "href": "#sec-type-haw"
+  },
+  {
+   "value": "藝術院校",
+   "count": "2 項",
+   "note": "音樂另見德國音樂",
+   "href": "#sec-type-art"
+  },
+  {
+   "value": "私立院校",
+   "count": "4 項",
+   "note": "收費高、全英授",
+   "href": "#sec-type-private"
+  }
+ ],
  "/zh/services/art-history-masters-schools": [
   {
    "value": "精選",
