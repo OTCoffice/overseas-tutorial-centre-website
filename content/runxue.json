@@ -1,0 +1,468 @@
+{
+ "slug": "runxue",
+ "path": "/zh/services/runxue/",
+ "name": "潤學合集",
+ "sub": "職業培訓・技工移民・平價留學・語言助教・打工度假・人才簽證・學歷轉身",
+ "summary": "OTC 潤學合集：按你的背景找出路——職業培訓、技工移民、平價留學、語言助教、打工度假、人才簽證、學歷轉身，每張卡連到一條完整路線的專頁，寫明語言門檻、費用、簽證與留下來的條件。",
+ "audience": "想出國讀書、工作或長期留下，但還沒想好走哪條路的人；先按自己的學歷、職業和預算挑一類看。",
+ "items": [
+  [
+   "免費初評",
+   "看學歷、職業、語言和預算，先挑兩三條路。"
+  ],
+  [
+   "路線規劃",
+   "按選定路線排時間線和預算。"
+  ],
+  [
+   "材料代辦",
+   "申請材料、投遞與簽證材料按專頁報價。"
+  ]
+ ],
+ "materials": "學歷及成績、工作經歷、語言成績、可用預算、想去的國家。",
+ "english": "OTC PATHWAYS ABROAD",
+ "line": "Study · Train · Work · Stay",
+ "related": "/zh/immigration-alliance/",
+ "relatedName": "移民聯盟",
+ "titleZh": "潤學合集｜職業培訓、技工移民、平價留學、語言助教、打工度假｜海外督導 OTC",
+ "shareImageZh": "/assets/social/runxue-share-20261209.png",
+ "socialImageVersion": "v=20261209-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-09",
+ "feeScope": "初評免費。各路線的材料、投遞、簽證協助按專頁列明內容和費用，開始前書面報價。OTC 不包崗位、不保證錄取、簽證或居留。",
+ "thirdPartyCosts": "語言課程及考試、學歷認證翻譯、簽證費、機票、保險及生活費由本人支付。",
+ "outcomes": "錄取、崗位、簽證和居留分別由學校、僱主及各國移民部門決定。",
+ "intro": "潤學合集把 OTC 寫過的各條出國路線放在一起，按你是誰、能怎麼走分成七類：有職業技能的看技工移民，想邊學邊拿津貼的看職業培訓，預算有限的看平價留學，英語或中文好的看語言助教，年輕想先出去看看的看打工度假，有研究或專業成果的看人才簽證，有專科學歷想升級的看學歷轉身。每條路線的專頁都寫了語言門檻、費用、簽證和留下來的條件，數字取自官方，附核對日期。",
+ "cards": [
+  [
+   "職業培訓",
+   "德國物流",
+   "德國",
+   "<p>文科大專一年半學德語到 B2，海投貨運代理學徒崗，3 年培訓有津貼，工商會考證留任，滿兩年申請永居。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/germany-logistics-ausbildung/"
+    }
+   }
+  ],
+  [
+   "職業培訓",
+   "德國護士",
+   "德國",
+   "<p>高中畢業一年半學德語到 B2，海投醫院養老院護理培訓位，3 年免學費有津貼，國家考試拿執照留任，滿兩年申請永居。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/germany-nurse-ausbildung/"
+    }
+   }
+  ],
+  [
+   "職業培訓",
+   "德國酒店",
+   "德國",
+   "<p>大專一年學德語到 B1，海投度假區酒店學徒崗，3 年輪崗有津貼常包住，工商會考證留任，滿兩年申請永居。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/germany-hotel-ausbildung/"
+    }
+   }
+  ],
+  [
+   "職業培訓",
+   "德國雙元",
+   "德國",
+   "<p>職業培訓、德語、申請材料及中介合約查核。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/germany-ausbildung/"
+    }
+   }
+  ],
+  [
+   "職業培訓",
+   "哥廷雙元",
+   "德國",
+   "<p>哥廷根一帶 2027 年職業培訓與雙元本科名額、津貼及簽證要求。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/germany-dual-goettingen/"
+    }
+   }
+  ],
+  [
+   "職業培訓",
+   "日本護工",
+   "日本",
+   "<p>國內護理員一年學日語到 N4，考過介護兩試拿特定技能赴日，3 年後考介護福祉士轉介護簽證，在日滿 10 年申請永住。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-care-worker/"
+    }
+   }
+  ],
+  [
+   "技工移民",
+   "澳洲木工",
+   "澳洲",
+   "<p>裝修木工半年考雅思 5，中國護照評估有簡化，找建築公司擔保 482 赴澳，同一雇主滿兩年轉 186 永居。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-carpenter/"
+    }
+   }
+  ],
+  [
+   "技工移民",
+   "澳洲櫥櫃",
+   "澳洲",
+   "<p>室內設計專科讀兩年公立技校櫥櫃證書，約 A$2.7 萬，邊讀邊打工，評估拿職業類 485 畢業工簽，再走州擔保或雇主擔保。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-cabinetmaker/"
+    }
+   }
+  ],
+  [
+   "技工移民",
+   "焊工赴澳",
+   "澳洲",
+   "<p>特定技能、JIS 證書與澳洲焊工職業評估；190、491 州擔保。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/insights/japan-welder-australia-pathway/"
+    }
+   }
+  ],
+  [
+   "技工移民",
+   "加拿大木工",
+   "加拿大",
+   "<p>35 歲前打工度假、上工不一定要紅證、紅證挑戰考與學徒、加國經驗類 CLB 5、各省木工時薪。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-carpenter/"
+    }
+   }
+  ],
+  [
+   "技工移民",
+   "加拿大電工",
+   "加拿大",
+   "<p>多數省份強制持證、亞省經驗直考 9,180 小時、安省學徒 9,000 小時、紅證、加國經驗類 CLB 5、各省電工時薪（全國中位 $35）。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-electrician/"
+    }
+   }
+  ],
+  [
+   "技工移民",
+   "加拿大藍領",
+   "加拿大",
+   "<p>台灣人打工度假可做的 40 多個藍領工種：亞省強制與非強制證照、紅證、資格考、快速移民技工類。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-blue-collar/"
+    }
+   }
+  ],
+  [
+   "技工移民",
+   "DAMA清潔",
+   "澳洲",
+   "<p>商業清潔工 811211：四個 DAMA 地區清單、英語年齡優惠、收入門檻與永居條件。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-dama-commercial-cleaner/"
+    }
+   }
+  ],
+  [
+   "平價留學",
+   "平價法碩",
+   "法國",
+   "<p>12–15 萬讀法國公立大學兩年制碩士，學費、簽證資金、住房補貼新規、求職居留到入籍條件。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/affordable-france-public-masters/"
+    }
+   }
+  ],
+  [
+   "平價留學",
+   "平價小國",
+   "歐洲",
+   "<p>30 萬讀研，對比奧地利、西班牙、捷克公立碩士的學費、資金證明、打工與畢業留下。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/affordable-small-country-masters/"
+    }
+   }
+  ],
+  [
+   "平價留學",
+   "芬蘭留學",
+   "芬蘭",
+   "<p>2027 本科與碩士申請、學費獎學金、語言學分及畢業居留條件。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/study-in-finland/"
+    }
+   }
+  ],
+  [
+   "平價留學",
+   "平價私校",
+   "英國",
+   "<p>英國私校怎麼讀最省——避開倫敦、走讀住家或週寄宿、只讀高中兩年、問獎助學金。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/uk-affordable-private-school/"
+    }
+   }
+  ],
+  [
+   "平價留學",
+   "平價公校",
+   "英國",
+   "<p>家長拿工作或高潛人才簽證，孩子以受養人身份免學費讀英國公立學校。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/uk-affordable-state-school/"
+    }
+   }
+  ],
+  [
+   "語言助教",
+   "語言助教",
+   "西班牙",
+   "<p>西班牙教育部語言助教，本科或大四、英語 C2，每週 14–16 小時，每月 €800–1,000 加醫保，一年一簽。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/spain-language-assistant/"
+    }
+   }
+  ],
+  [
+   "打工度假",
+   "加拿大打工度假",
+   "加拿大",
+   "<p>台灣、韓國 35 歲，香港、日本 30 歲；開放工簽、隨機抽籤、參加費 C$184.75＋開放工簽費 C$100；做滿一年技術崗位可轉加國經驗類。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-working-holiday/"
+    }
+   }
+  ],
+  [
+   "打工度假",
+   "澳洲打工",
+   "澳洲",
+   "<p>462／417 首簽、二三簽登記邀請新規、指定工作與背包客稅。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-working-holiday/"
+    }
+   }
+  ],
+  [
+   "打工度假",
+   "季節工",
+   "英國",
+   "<p>六家獲批營運商、招募地區、官方申請及聯絡方式。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/uk-seasonal-worker/"
+    }
+   }
+  ],
+  [
+   "打工度假",
+   "互惠生",
+   "歐美",
+   "<p>選國、申請材料、家庭面試與行前準備；按國家核對機構與費用。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/au-pair-support/"
+    }
+   }
+  ],
+  [
+   "打工度假",
+   "打工換宿",
+   "多國",
+   "<p>換宿與雪季短工、履歷聯絡信、食宿條件及行前準備。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/work-exchange-support/"
+    }
+   }
+  ],
+  [
+   "人才簽證",
+   "全球人才",
+   "英國",
+   "<p>學術 CV、研究成果、推薦信及背書材料準備。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/uk-global-talent-support/"
+    }
+   }
+  ],
+  [
+   "人才簽證",
+   "日本高才",
+   "日本",
+   "<p>三類活動、申請條件、永住與自動積分試算。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-highly-skilled-professional/"
+    }
+   }
+  ],
+  [
+   "人才簽證",
+   "EB-1A申請",
+   "美國",
+   "<p>學歷、學術 CV、研究成果、引用與審稿證據整理。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/us-eb1a-niw-research-support/"
+    }
+   }
+  ],
+  [
+   "人才簽證",
+   "EB-3移民",
+   "美國",
+   "<p>僱主擔保、PERM流程、中國大陸出生排期與費用責任。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/us-eb3-other-workers/"
+    }
+   }
+  ],
+  [
+   "學歷轉身",
+   "澳洲設計",
+   "澳洲",
+   "<p>室內設計專科申請學分減免，插班讀兩年本科（托倫斯、科廷、阿德萊德），滿兩學年拿 485 畢業工簽，再找設計工作走擔保。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-interior-design-pathway/"
+    }
+   }
+  ],
+  [
+   "學歷轉身",
+   "加拿大留學轉移民",
+   "加拿大",
+   "<p>學籤上限約 408,000、公立院校碩博豁免；非學位課程要在合資格專業清單內才拿畢業工簽（2026 年清單不變）；學位 CLB 7、學院 CLB 5；畢業後技術崗位滿 1,560 小時轉加國經驗類。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-study-to-pr/"
+    }
+   }
+  ],
+  [
+   "學歷轉身",
+   "美國土木",
+   "美國",
+   "<p>台灣土木本科考 FE，赴美讀土木碩士，3 年理工實習期抽 H-1B，累積經驗考 PE 執照，雇主擔保 EB-2 綠卡。</p>",
+   {
+    "chips": [
+     "潤學案例"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/us-civil-engineer-pe/"
+    }
+   }
+  ]
+ ],
+ "summaryZh": "OTC 潤學合集：職業培訓、技工移民、平價留學、語言助教、打工度假、人才簽證、學歷轉身，每張卡連到一條完整路線專頁。"
+}
