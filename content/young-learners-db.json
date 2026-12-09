@@ -1,0 +1,5711 @@
+{
+"updated": "2026-12-09",
+"rates": {
+"NZ$": 0.44,
+"CA$": 0.54,
+"£": 1
+},
+"records": [
+{
+"id": "nz-0",
+"zh": "奧克蘭文法學校",
+"en": "Auckland Grammar School",
+"short": "AGS",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭・Epsom",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA",
+"劍橋"
+],
+"faith": "",
+"highlight": "男校，Year 9–13；NCEA 與劍橋國際課程並行，學術及體育傳統強。",
+"url": "https://www.ags.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-1",
+"zh": "艾伯特山文法學校",
+"en": "Mount Albert Grammar School",
+"short": "MAGS",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA",
+"劍橋"
+],
+"faith": "",
+"highlight": "男校，另設女校部；有校內寄宿，NCEA 與劍橋課程。",
+"url": "https://www.mags.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-2",
+"zh": "埃普索姆女子文法學校",
+"en": "Epsom Girls Grammar School",
+"short": "EGGS",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭・Epsom",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA",
+"劍橋"
+],
+"faith": "",
+"highlight": "大型女校，NCEA 與劍橋課程，國際部規模大。",
+"url": "https://www.eggs.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-3",
+"zh": "西湖男子高中",
+"en": "Westlake Boys High School",
+"short": "西湖男校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北岸",
+"cityEn": "North Shore",
+"area": "北岸",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "北岸大型男校，國際部設第一語言支援；2027 新國際生於 1 月下旬報到迎新。",
+"url": "https://www.westlake.school.nz/international/apply-study",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-4",
+"zh": "西湖女子高中",
+"en": "Westlake Girls High School",
+"short": "西湖女校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北岸",
+"cityEn": "North Shore",
+"area": "北岸",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "北岸大型女校，國際團隊提供寄宿家庭跟進及 24 小時緊急電話。",
+"url": "https://international.westlakegirls.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-5",
+"zh": "朗伊托托學院",
+"en": "Rangitoto College",
+"short": "朗伊托托",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北岸",
+"cityEn": "North Shore",
+"area": "北岸",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "紐西蘭學生人數最多的中學之一，男女合校；錄取及繳費後發 Offer of Place。",
+"url": "https://www.rangitoto.school.nz/international/apply-to-study/",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-6",
+"zh": "塔卡普納文法學校",
+"en": "Takapuna Grammar School",
+"short": "塔卡普納",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北岸",
+"cityEn": "North Shore",
+"area": "北岸",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA",
+"IB"
+],
+"faith": "",
+"highlight": "男女合校，近海灘；NCEA 與 IB 文憑並行。",
+"url": "https://www.takapuna.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-7",
+"zh": "長灣學院",
+"en": "Long Bay College",
+"short": "長灣書院",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北岸",
+"cityEn": "North Shore",
+"area": "北岸",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "北岸男女合校，環境安靜，以 NCEA 為主。",
+"url": "https://www.longbaycollege.com",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-8",
+"zh": "奧爾巴尼高中",
+"en": "Albany Senior High School",
+"short": "ASHS",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭・Albany",
+"type": "公校",
+"grades": "Year 11–13",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "只收 Year 11–13 高中生，男女合校，適合直接讀高中階段。",
+"url": "https://www.ashs.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-9",
+"zh": "麥克林學院",
+"en": "Macleans College",
+"short": "麥克林",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭東",
+"cityEn": "",
+"area": "奧克蘭東",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA",
+"劍橋",
+"IB"
+],
+"faith": "",
+"highlight": "男女合校，NCEA、劍橋與 IB 三軌，華人家庭熟悉。",
+"url": "https://www.macleans.school.nz",
+"cat": "公立中學",
+"feeAnnual": 26000,
+"cur": "NZ$",
+"fee": "NZ$26,000／年",
+"feeNote": "2027 年學費（官網）",
+"feeUrl": "https://www.macleans.school.nz/international-students/fees",
+"feeGBP": 11440,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-10",
+"zh": "博塔尼丘中學",
+"en": "Botany Downs Secondary College",
+"short": "BDSC",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭東",
+"cityEn": "",
+"area": "奧克蘭東",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "東區男女合校，校舍較新，以 NCEA 為主。",
+"url": "https://www.bdsc.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-11",
+"zh": "帕庫蘭加學院",
+"en": "Pakuranga College",
+"short": "帕庫蘭加",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭東",
+"cityEn": "",
+"area": "奧克蘭東",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "東區男女合校，國際生項目歷史長。",
+"url": "https://www.pakuranga.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-12",
+"zh": "格倫多伊學院",
+"en": "Glendowie College",
+"short": "格倫多伊",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭東",
+"cityEn": "",
+"area": "奧克蘭東",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "男女合校，與聖心書院同區，校園規模中等。",
+"url": "https://www.glendowie.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-13",
+"zh": "埃文代爾學院",
+"en": "Avondale College",
+"short": "埃文代爾",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭西",
+"cityEn": "",
+"area": "奧克蘭西",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "大型男女合校，選科多。",
+"url": "https://www.avcol.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-14",
+"zh": "羅斯基爾山文法學校",
+"en": "Mount Roskill Grammar School",
+"short": "MRGS",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "大型男女合校，多元文化社區。",
+"url": "https://www.mrgs.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-15",
+"zh": "漢密爾頓男子高中",
+"en": "Hamilton Boys’ High School",
+"short": "漢密男校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "漢密爾頓",
+"cityEn": "Hamilton",
+"area": "漢密爾頓",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA",
+"劍橋"
+],
+"faith": "",
+"highlight": "男校，NCEA 1–3 級、獎學金考試及劍橋課程；設國際水球及欖球項目（另收費）。",
+"url": "https://www.hbhs.school.nz/our-international-centre/",
+"cat": "公立中學",
+"feeAnnual": 20000,
+"cur": "NZ$",
+"fee": "NZ$20,000／年",
+"feeNote": "2027 年學費；2026 年 NZ$18,000（官網）",
+"feeUrl": "https://www.hbhs.school.nz/our-international-fees/",
+"feeGBP": 8800,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-16",
+"zh": "希爾克斯高中",
+"en": "Hillcrest High School",
+"short": "希爾克斯",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "漢密爾頓",
+"cityEn": "Hamilton",
+"area": "漢密爾頓",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "漢密爾頓男女合校，約 50 名國際生，運動項目超過 30 種。",
+"url": "https://www.hillcrest-high.school.nz/international/",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-17",
+"zh": "陶朗加男子學院",
+"en": "Tauranga Boys’ College",
+"short": "陶朗加男",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "陶朗加",
+"cityEn": "Tauranga",
+"area": "陶朗加",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "豐盛灣男校，城市規模小、生活節奏慢。",
+"url": "https://www.tbc.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-18",
+"zh": "芒格努伊山學院",
+"en": "Mount Maunganui College",
+"short": "芒格努伊",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "陶朗加",
+"cityEn": "Tauranga",
+"area": "陶朗加",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "海灘城市男女合校，衝浪等戶外活動多。",
+"url": "https://www.mmc.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-19",
+"zh": "北帕默斯頓男子高中",
+"en": "Palmerston North Boys’ High School",
+"short": "北帕男校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北帕",
+"cityEn": "Palmerston North",
+"area": "北帕",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "傳統男校，設寄宿，梅西大學所在城市。",
+"url": "https://www.pnbhs.school.nz",
+"cat": "公立中學",
+"feeAnnual": 16500,
+"cur": "NZ$",
+"fee": "NZ$16,500／年",
+"feeNote": "2026 年學費（官網）",
+"feeUrl": "https://www.pnbhs.school.nz/",
+"feeGBP": 7260,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-20",
+"zh": "納皮爾男子高中",
+"en": "Napier Boys’ High School",
+"short": "納皮爾男",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "納皮爾",
+"cityEn": "Napier",
+"area": "納皮爾",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "霍克斯灣男校，設寄宿。",
+"url": "https://www.nbhs.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-21",
+"zh": "威靈頓學院",
+"en": "Wellington College",
+"short": "惠市男校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "首都傳統男校，學術成績突出。",
+"url": "https://www.wellington-college.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-22",
+"zh": "威靈頓女子學院",
+"en": "Wellington Girls’ College",
+"short": "惠市女校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "市中心女校，近國會及大學。",
+"url": "https://www.wgc.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-23",
+"zh": "威靈頓高中",
+"en": "Wellington High School",
+"short": "惠市高中",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "男女合校，設國際生申請及簽證合規支援；高中階段第四學期不收新生。",
+"url": "https://www.whs.school.nz/international/application/",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-24",
+"zh": "翁斯洛學院",
+"en": "Onslow College",
+"short": "翁斯洛",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "男女合校，校風較自由，重視藝術與科學。",
+"url": "https://www.onslow.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-25",
+"zh": "伯恩賽德高中",
+"en": "Burnside High School",
+"short": "伯恩賽德",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "南島最大中學之一，男女合校；長期課程及短期留學，安排寄宿家庭。",
+"url": "https://www.burnside.school.nz/international-students/",
+"cat": "公立中學",
+"feeAnnual": 19000,
+"cur": "NZ$",
+"fee": "NZ$19,000／年",
+"feeNote": "2026 年學費，含作業本（官網）",
+"feeUrl": "https://www.burnside.school.nz/international-fees/",
+"feeGBP": 8360,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-26",
+"zh": "基督城男子高中",
+"en": "Christchurch Boys’ High School",
+"short": "基城男校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "傳統男校，學術與欖球並重。",
+"url": "https://www.cbhs.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-27",
+"zh": "基督城女子高中",
+"en": "Christchurch Girls’ High School",
+"short": "基城女校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "傳統女校，近哈格利公園。",
+"url": "https://www.cghs.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-28",
+"zh": "卡什米爾高中",
+"en": "Cashmere High School",
+"short": "卡什米爾",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "大型男女合校，選科及課外活動多。",
+"url": "https://www.cashmere.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-29",
+"zh": "奧塔哥男子高中",
+"en": "Otago Boys’ High School",
+"short": "奧塔哥男",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "但尼丁",
+"cityEn": "Dunedin",
+"area": "但尼丁",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "大學城男校，設 School House 寄宿；學費相對低。",
+"url": "https://obhs.school.nz/our-approach/international/fees",
+"cat": "公立中學",
+"feeAnnual": 17600,
+"cur": "NZ$",
+"fee": "NZ$17,600／年",
+"feeNote": "2026 年學費＋行政費 NZ$550（官網）",
+"feeUrl": "https://obhs.school.nz/our-approach/international/fees",
+"feeGBP": 7744,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-30",
+"zh": "奧塔哥女子高中",
+"en": "Otago Girls’ High School",
+"short": "奧塔哥女",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "但尼丁",
+"cityEn": "Dunedin",
+"area": "但尼丁",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "大學城女校，歷史悠久。",
+"url": "https://www.otagogirls.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-31",
+"zh": "尼爾森學院",
+"en": "Nelson College",
+"short": "尼爾森男",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "尼爾森",
+"cityEn": "Nelson",
+"area": "尼爾森",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "傳統男校，設寄宿，日照充足的小城市。",
+"url": "https://www.nelsoncollege.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-32",
+"zh": "尼爾森女子學院",
+"en": "Nelson College for Girls",
+"short": "尼爾森女",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "尼爾森",
+"cityEn": "Nelson",
+"area": "尼爾森",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "女校，設寄宿。",
+"url": "https://www.ncg.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-33",
+"zh": "瓦卡蒂普高中",
+"en": "Wakatipu High School",
+"short": "皇后鎮中",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "皇后鎮",
+"cityEn": "Queenstown",
+"area": "皇后鎮",
+"type": "公校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "",
+"highlight": "旅遊小鎮男女合校，戶外及滑雪活動多。",
+"url": "https://www.wakatipu.school.nz",
+"cat": "公立中學",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-34",
+"zh": "奧克蘭聖心書院",
+"en": "Sacred Heart College Auckland",
+"short": "聖心書院",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭東",
+"cityEn": "",
+"area": "奧克蘭東",
+"type": "整合校",
+"grades": "Year 7–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "天主教",
+"highlight": "1903 年創校的天主教 Marist 男校，Year 7–13，NCEA；校內宿舍收 Year 9–13，約 130 個床位。",
+"url": "https://www.sacredheart.school.nz/international-students",
+"cat": "教會整合",
+"feeAnnual": 22300,
+"cur": "NZ$",
+"fee": "NZ$22,300／年",
+"feeNote": "2027 年學費（官網）",
+"feeGBP": 9812,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-35",
+"zh": "聖彼得學院",
+"en": "St Peter’s College",
+"short": "聖彼得",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭・Epsom",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA",
+"劍橋"
+],
+"faith": "天主教",
+"highlight": "天主教男校，位於市中心邊，NCEA 與劍橋課程。",
+"url": "https://www.stpeters.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-36",
+"zh": "巴拉丁聖心學院",
+"en": "Baradene College of the Sacred Heart",
+"short": "巴拉丁",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭・Remuera",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "天主教",
+"highlight": "天主教女校，學術成績好。",
+"url": "https://www.baradene.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-37",
+"zh": "教區女子學校",
+"en": "Diocesan School for Girls",
+"short": "教區女校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭・Epsom",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA",
+"IB"
+],
+"faith": "聖公會",
+"highlight": "聖公會女校，NCEA 與 IB 並行，設寄宿。",
+"url": "https://www.dio.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-38",
+"zh": "金斯威學校",
+"en": "Kingsway School",
+"short": "金斯威",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭北",
+"cityEn": "",
+"area": "奧克蘭北",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "基督教",
+"highlight": "基督教男女合校，位於希比斯克斯海岸；網上申請後安排線上面試，3–7 天內出錄取結果。",
+"url": "https://www.kingsway.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-39",
+"zh": "懷卡托教區女子學校",
+"en": "Waikato Diocesan School for Girls",
+"short": "懷卡托教",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "漢密爾頓",
+"cityEn": "Hamilton",
+"area": "漢密爾頓",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "聖公會",
+"highlight": "聖公會女校，設寄宿。",
+"url": "https://www.waikatodiocesan.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-40",
+"zh": "漢密爾頓聖心女子學院",
+"en": "Sacred Heart Girls’ College Hamilton",
+"short": "漢密聖心",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "漢密爾頓",
+"cityEn": "Hamilton",
+"area": "漢密爾頓",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "天主教",
+"highlight": "天主教女校，寄宿家庭安排。",
+"url": "https://shgcham.school.nz/documents/international",
+"cat": "教會整合",
+"feeAnnual": 20000,
+"cur": "NZ$",
+"fee": "NZ$20,000／年",
+"feeNote": "2027 年四學期學費（官網）",
+"feeGBP": 8800,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-41",
+"zh": "艾奧納學院",
+"en": "Iona College",
+"short": "艾奧納",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "霍克斯灣",
+"cityEn": "Hawke's Bay",
+"area": "霍克斯灣",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "長老會",
+"highlight": "長老會女校，寄宿為主，位於 Havelock North。",
+"url": "https://www.iona.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-42",
+"zh": "拉斯基爾學院",
+"en": "Rathkeale College",
+"short": "拉斯基爾",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "懷拉拉帕",
+"cityEn": "Wairarapa",
+"area": "懷拉拉帕",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "聖公會",
+"highlight": "聖公會寄宿學校，鄉郊環境。",
+"url": "https://www.rathkeale.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-43",
+"zh": "威靈頓聖帕特里克學院",
+"en": "St Patrick’s College Wellington",
+"short": "聖帕特",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "天主教",
+"highlight": "天主教男校，紐西蘭最早的天主教中學之一。",
+"url": "https://www.stpats.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-44",
+"zh": "聖比德學院",
+"en": "St Bede’s College",
+"short": "聖比德",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "天主教",
+"highlight": "天主教男校，設寄宿；賽艇與欖球傳統強。",
+"url": "https://www.stbedes.school.nz",
+"cat": "教會整合",
+"feeAnnual": 22000,
+"cur": "NZ$",
+"fee": "NZ$22,000／年",
+"feeNote": "2027 年學費；寄宿另 NZ$23,000（官網）",
+"feeGBP": 9680,
+"band": "平校",
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-45",
+"zh": "約翰麥格拉申學院",
+"en": "John McGlashan College",
+"short": "麥格拉申",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "但尼丁",
+"cityEn": "Dunedin",
+"area": "但尼丁",
+"type": "整合校",
+"grades": "Year 7–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA",
+"IB"
+],
+"faith": "長老會",
+"highlight": "長老會男校，Year 7–13，設寄宿；NCEA 與 IB 文憑雙軌，南島唯一提供 IB 的男校。",
+"url": "https://www.mcglashan.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-46",
+"zh": "聖希爾達學院",
+"en": "St Hilda’s Collegiate School",
+"short": "聖希爾達",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "但尼丁",
+"cityEn": "Dunedin",
+"area": "但尼丁",
+"type": "整合校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "聖公會",
+"highlight": "聖公會女校，設寄宿。",
+"url": "https://www.sthildas.school.nz",
+"cat": "教會整合",
+"band": "平校",
+"feeNote": "公立及整合校國際生學費約 NZ$16,500–26,000／年（同類學校官網區間）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-47",
+"zh": "國王學院",
+"en": "King’s College",
+"short": "國王學院",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA",
+"劍橋"
+],
+"faith": "聖公會",
+"highlight": "私立寄宿學校，Year 9–13 男女合校（女生 Year 11 起），NCEA 與劍橋。",
+"url": "https://www.kingscollege.school.nz",
+"cat": "私立學校",
+"feeAnnual": 77500,
+"cur": "NZ$",
+"fee": "NZ$77,500／年",
+"feeNote": "2027 年學費 NZ$57,000＋寄宿 NZ$20,500（官網）",
+"feeUrl": "https://www.kingscollege.school.nz/admissions/international-students/fees-for-international-students",
+"feeGBP": 34100,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-48",
+"zh": "聖卡斯伯特學院",
+"en": "St Cuthbert’s College",
+"short": "聖卡斯伯",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭",
+"cityEn": "Auckland",
+"area": "奧克蘭",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA",
+"IB"
+],
+"faith": "長老會",
+"highlight": "私立女校，NCEA 與 IB，設寄宿。",
+"url": "https://www.stcuthberts.school.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-49",
+"zh": "聖肯蒂根學院",
+"en": "Saint Kentigern College",
+"short": "聖肯特",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "奧克蘭東",
+"cityEn": "",
+"area": "奧克蘭東",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA",
+"IB"
+],
+"faith": "長老會",
+"highlight": "長老會私校，男女分班，NCEA 與 IB，設寄宿。",
+"url": "https://www.saintkentigern.com",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-50",
+"zh": "克里斯汀學校",
+"en": "Kristin School",
+"short": "克里斯汀",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北岸",
+"cityEn": "North Shore",
+"area": "北岸",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"IB"
+],
+"faith": "",
+"highlight": "私立男女合校，提供完整 IB 課程。",
+"url": "https://www.kristin.school.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-51",
+"zh": "松林學校",
+"en": "Pinehurst School",
+"short": "松林學校",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "北岸",
+"cityEn": "North Shore",
+"area": "北岸",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"劍橋"
+],
+"faith": "",
+"highlight": "私立男女合校，劍橋國際課程。",
+"url": "https://www.pinehurst.school.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-52",
+"zh": "ACG 學校集團",
+"en": "ACG Schools",
+"short": "ACG",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "多個校區",
+"cityEn": "Auckland",
+"area": "多個校區",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"劍橋"
+],
+"faith": "",
+"highlight": "私立學校集團（含 ACG Parnell、ACG Senior College 等），劍橋國際課程為主。",
+"url": "https://www.acg.ac.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-53",
+"zh": "聖保羅聯合學校",
+"en": "St Paul’s Collegiate School",
+"short": "聖保羅",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "漢密爾頓",
+"cityEn": "Hamilton",
+"area": "漢密爾頓",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "聖公會",
+"highlight": "私立寄宿學校，男女合校；Year 10 有野外營地學年（Tihoi）。",
+"url": "https://www.stpauls.school.nz/page/fees-international",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-54",
+"zh": "旺格努伊聯合學校",
+"en": "Whanganui Collegiate School",
+"short": "旺格努伊",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "旺格努伊",
+"cityEn": "Whanganui",
+"area": "旺格努伊",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "聖公會",
+"highlight": "私立寄宿學校，男女合校。",
+"url": "https://www.collegiate.school.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-55",
+"zh": "蘇格蘭學院",
+"en": "Scots College",
+"short": "蘇格蘭",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"IB"
+],
+"faith": "長老會",
+"highlight": "私立長老會學校，IB 世界學校；威靈頓唯一從 Year 9 起提供男女分館寄宿的學校。",
+"url": "https://www.scotscollege.school.nz/international/",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-56",
+"zh": "瑪格麗特皇后學院",
+"en": "Queen Margaret College",
+"short": "瑪格麗特",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA",
+"IB"
+],
+"faith": "長老會",
+"highlight": "私立女校，NCEA 與 IB，蘇格蘭書院的姊妹校。",
+"url": "https://www.qmc.school.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-57",
+"zh": "塞繆爾馬斯登學院",
+"en": "Samuel Marsden Collegiate School",
+"short": "馬斯登",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "威靈頓",
+"cityEn": "Wellington",
+"area": "威靈頓",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"劍橋"
+],
+"faith": "聖公會",
+"highlight": "紐西蘭最早的私立女校之一；國際生住寄宿家庭，2026 年起重新開設劍橋課程。",
+"url": "https://www.marsden.school.nz/international/",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-58",
+"zh": "聖安德魯學院",
+"en": "St Andrew’s College",
+"short": "聖安德魯",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "私校",
+"grades": "Year 1–13",
+"stage": [
+"小學",
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"NCEA"
+],
+"faith": "長老會",
+"highlight": "私立男女合校，Year 1–13，設寄宿。",
+"url": "https://www.stac.school.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-59",
+"zh": "基督學院",
+"en": "Christ’s College",
+"short": "基督學院",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "男校",
+"curr": [
+"NCEA"
+],
+"faith": "聖公會",
+"highlight": "私立男校，市中心傳統寄宿學校。",
+"url": "https://www.christscollege.com",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-60",
+"zh": "朗吉魯魯女子學校",
+"en": "Rangi Ruru Girls’ School",
+"short": "朗吉魯魯",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA"
+],
+"faith": "長老會",
+"highlight": "私立女校，設寄宿。",
+"url": "https://www.rangiruru.school.nz",
+"cat": "私立學校",
+"band": "貴校",
+"feeNote": "私校國際生學費一般高於公校（以官網為準）",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "nz-61",
+"zh": "聖瑪格麗特學院",
+"en": "St Margaret’s College",
+"short": "聖瑪格麗",
+"country": "紐西蘭",
+"cc": "NZ",
+"city": "基督城",
+"cityEn": "Christchurch",
+"area": "基督城",
+"type": "私校",
+"grades": "Year 9–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"寄宿家庭"
+],
+"gender": "女校",
+"curr": [
+"NCEA",
+"IB"
+],
+"faith": "聖公會",
+"highlight": "私立女校，NCEA 與 IB，設寄宿；學費屬紐西蘭最高一檔。",
+"url": "https://stmargarets.school.nz",
+"cat": "私立學校",
+"feeAnnual": 56984,
+"cur": "NZ$",
+"fee": "NZ$56,984／年",
+"feeNote": "2027 年估算學費（含寄宿，官網）",
+"feeUrl": "https://stmargarets.school.nz/",
+"feeGBP": 25073,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-62",
+"zh": "諾丁山預備學校",
+"en": "Notting Hill Prep",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西區",
+"cityEn": "",
+"area": "倫敦西區",
+"type": "私校",
+"grades": "4–13 歲",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "4–13 歲，Prep。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://www.nottinghillprep.com/admissions/nhp-fees/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-63",
+"zh": "伊頓廣場預備學校",
+"en": "Eaton Square Prep",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦中心區",
+"cityEn": "",
+"area": "倫敦中心區",
+"type": "私校",
+"grades": "2–11 歲",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "2–11 歲，Nursery / Prep。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://dukeseducation.com/schools-colleges/eaton-square-school/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-64",
+"zh": "伊頓屋學校",
+"en": "Eaton House Schools",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦中心區及南區",
+"cityEn": "",
+"area": "倫敦中心區及南區",
+"type": "私校",
+"grades": "",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "Belgravia / The Manor，預備學校。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://dukeseducation.com/schools-colleges/eaton-house-schools/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-65",
+"zh": "德文郡屋學校",
+"en": "Devonshire House",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦北區",
+"cityEn": "",
+"area": "倫敦北區",
+"type": "私校",
+"grades": "2–13 歲",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "2–13 歲，Nursery / Prep。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://dukeseducation.com/schools-colleges/devonshire-house-prep-school/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-66",
+"zh": "果園屋學校",
+"en": "Orchard House",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西區",
+"cityEn": "",
+"area": "倫敦西區",
+"type": "私校",
+"grades": "3–11 歲",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "3–11 歲，走讀小學。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://dukeseducation.com/schools-colleges/orchard-house-school/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-67",
+"zh": "展望屋學校",
+"en": "Prospect House",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西南區",
+"cityEn": "",
+"area": "倫敦西南區",
+"type": "私校",
+"grades": "3–11 歲",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "3–11 歲，走讀小學。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://dukeseducation.com/schools-colleges/prospect-house-school/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-68",
+"zh": "布魯姆伍德學校",
+"en": "Broomwood",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦南區",
+"cityEn": "",
+"area": "倫敦南區",
+"type": "私校",
+"grades": "",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "Pre-prep 及男女生 Prep 部。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://dukeseducation.com/london-day-schools/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-69",
+"zh": "內勒堂小學部",
+"en": "Kneller Hall Junior",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西南區",
+"cityEn": "",
+"area": "倫敦西南區",
+"type": "私校",
+"grades": "4–11 歲",
+"stage": [
+"小學"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"預備課程"
+],
+"faith": "",
+"highlight": "4–11 歲，Junior。倫敦走讀預備學校，為 11+／13+ 升讀中學做準備。",
+"url": "https://knellerhallschool.org/junior/",
+"cat": "小學預備",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-70",
+"zh": "內勒堂中學部",
+"en": "Kneller Hall Senior",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西南區",
+"cityEn": "",
+"area": "倫敦西南區",
+"type": "私校",
+"grades": "Y7–13",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Y7–13，中學及高中。走讀為主，適合有家人在英國或住寄宿家庭的學生。",
+"url": "https://knellerhallschool.org/senior/",
+"cat": "走讀中學",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-71",
+"zh": "漢普頓宮學校",
+"en": "Hampton Court House",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西南區",
+"cityEn": "",
+"area": "倫敦西南區",
+"type": "私校",
+"grades": "",
+"stage": [
+"小學",
+"初中",
+"高中"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Nursery 至 A-level，一貫制。走讀為主，適合有家人在英國或住寄宿家庭的學生。",
+"url": "https://www.hamptoncourthouse.co.uk/",
+"cat": "走讀中學",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-72",
+"zh": "騎士橋學校",
+"en": "Knightsbridge School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦中心區",
+"cityEn": "",
+"area": "倫敦中心區",
+"type": "私校",
+"grades": "3–16 歲",
+"stage": [
+"小學",
+"初中",
+"高中"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "3–16 歲，小學及中學。走讀為主，適合有家人在英國或住寄宿家庭的學生。",
+"url": "https://dukeseducation.com/schools-colleges/knightsbridge-school/",
+"cat": "走讀中學",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-73",
+"zh": "倫敦公園學校",
+"en": "London Park Schools",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦中心區及南區",
+"cityEn": "",
+"area": "倫敦中心區及南區",
+"type": "私校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Clapham / Mayfair / Sixth。走讀為主，適合有家人在英國或住寄宿家庭的學生。",
+"url": "https://dukeseducation.com/schools-colleges/london-park-schools/",
+"cat": "走讀中學",
+"band": "貴校",
+"feeNote": "倫敦走讀平均約 £27,300／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-74",
+"zh": "桑克頓伍德學校",
+"en": "Sancton Wood",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "劍橋",
+"cityEn": "",
+"area": "劍橋",
+"type": "私校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE"
+],
+"faith": "",
+"highlight": "走讀學校，課程至 GCSE。走讀為主，適合有家人在英國或住寄宿家庭的學生。",
+"url": "https://www.sanctonwood.co.uk/",
+"cat": "走讀中學",
+"band": "平校",
+"feeNote": "倫敦外走讀平均約 £22,400／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-75",
+"zh": "康科德學院",
+"en": "Concord College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭中部",
+"cityEn": "",
+"area": "英格蘭中部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://concordcollegeuk.com/admissions/boarding-fees/",
+"cat": "寄宿學校",
+"feeAnnual": 63000,
+"cur": "£",
+"fee": "£63,000／年",
+"feeNote": "寄宿每學期 £21,000 含稅（官網）",
+"feeGBP": 63000,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-76",
+"zh": "英國美國學校",
+"en": "TASIS England",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "美式國際教育",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"IB",
+"AP"
+],
+"faith": "",
+"highlight": "美式國際教育，寄宿及走讀。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.tasisengland.org/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-77",
+"zh": "戈登斯頓學校",
+"en": "Gordonstoun",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "蘇格蘭",
+"cityEn": "",
+"area": "蘇格蘭",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"小學",
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.gordonstoun.org.uk/",
+"cat": "寄宿學校",
+"feeAnnual": 63900,
+"cur": "£",
+"fee": "£63,900／年",
+"feeNote": "2025/26 寄宿最高每學期 £21,300（第三方匯總）",
+"feeGBP": 63900,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-78",
+"zh": "布雷肯基督學院",
+"en": "Christ College Brecon",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "威爾斯",
+"cityEn": "",
+"area": "威爾斯",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"小學",
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.christcollegebrecon.com/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-79",
+"zh": "羅切斯特獨立學院",
+"en": "Rochester Independent College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "GCSE / A-level，走讀及寄宿。以 16–19 歲高中課程為主，國際生比例較高。",
+"url": "https://rochester-college.org.uk/",
+"cat": "高中國際",
+"band": "貴校",
+"feeNote": "國際高中學院多為寄宿收費，以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-80",
+"zh": "牛津聖克萊爾學院",
+"en": "St Clare’s, Oxford",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "牛津",
+"cityEn": "",
+"area": "牛津",
+"type": "私校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [],
+"gender": "混校",
+"curr": [
+"IB"
+],
+"faith": "",
+"highlight": "IB，國際教育。以 16–19 歲高中課程為主，國際生比例較高。",
+"url": "https://www.stclares.ac.uk/",
+"cat": "高中國際",
+"band": "貴校",
+"feeNote": "國際高中學院多為寄宿收費，以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-81",
+"zh": "漢普斯特德藝術學院",
+"en": "Hampstead Fine Arts College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦北區",
+"cityEn": "",
+"area": "倫敦北區",
+"type": "私校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "藝術、視覺及表演方向。以 16–19 歲高中課程為主，國際生比例較高。",
+"url": "https://dukeseducation.com/schools-colleges/fine-arts-college/",
+"cat": "高中國際",
+"band": "貴校",
+"feeNote": "國際高中學院多為寄宿收費，以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-82",
+"zh": "赫特伍德學院",
+"en": "Hurtwood House",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "A-level，學術與創意科目，寄宿。以 16–19 歲高中課程為主，國際生比例較高。",
+"url": "https://www.hurtwoodhouse.com/",
+"cat": "高中國際",
+"band": "貴校",
+"feeNote": "國際高中學院多為寄宿收費，以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-83",
+"zh": "劍橋聖安德魯學院",
+"en": "St Andrew’s College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "劍橋",
+"cityEn": "",
+"area": "劍橋",
+"type": "私校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "高中學院，提供寄宿。以 16–19 歲高中課程為主，國際生比例較高。",
+"url": "https://dukeseducation.com/schools-colleges/st-andrews-college/",
+"cat": "高中國際",
+"band": "貴校",
+"feeNote": "國際高中學院多為寄宿收費，以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-84",
+"zh": "加的夫高中學院劍橋校區",
+"en": "Cardiff Sixth Form College Cambridge",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "劍橋",
+"cityEn": "",
+"area": "劍橋",
+"type": "私校",
+"grades": "14–19 歲",
+"stage": [
+"高中"
+],
+"board": [],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "14–19 歲，劍橋校區。以 16–19 歲高中課程為主，國際生比例較高。",
+"url": "https://dukeseducation.com/schools-colleges/cardiff-sixth-form-college-cambridge/",
+"cat": "高中國際",
+"band": "貴校",
+"feeNote": "國際高中學院多為寄宿收費，以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-85",
+"zh": "阿賓頓學校",
+"en": "Abingdon School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "Oxfordshire",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "男校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Oxfordshire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/abingdon-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-86",
+"zh": "阿克沃斯學校",
+"en": "Ackworth School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭北部",
+"cityEn": "West Yorkshire",
+"area": "英格蘭北部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "貴格會",
+"highlight": "West Yorkshire，全寄宿、彈性寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/ackworth-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-87",
+"zh": "ACS 科巴姆國際學校",
+"en": "ACS International School Cobham",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "Surrey",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"IB",
+"AP"
+],
+"faith": "",
+"highlight": "Surrey，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/acs-international-school-cobham/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-88",
+"zh": "阿德科特女子學校",
+"en": "Adcote School for Girls",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭中部",
+"cityEn": "Shropshire",
+"area": "英格蘭中部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "女校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Shropshire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/adcote-school-for-girls/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-89",
+"zh": "奧登漢姆學校",
+"en": "Aldenham School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東部",
+"cityEn": "Hertfordshire",
+"area": "英格蘭東部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Hertfordshire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/aldenham-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-90",
+"zh": "安普爾福斯公學",
+"en": "Ampleforth College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭北部",
+"cityEn": "North Yorkshire",
+"area": "英格蘭北部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "天主教",
+"highlight": "North Yorkshire，寄宿學校。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/ampleforth-college/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-91",
+"zh": "阿丁利公學",
+"en": "Ardingly College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "West Sussex",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "West Sussex，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/ardingly-college/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-92",
+"zh": "巴德明頓女子學校",
+"en": "Badminton School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭西南部",
+"cityEn": "Bristol",
+"area": "英格蘭西南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "女校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Bristol，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/badminton-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-93",
+"zh": "巴納德城堡學校",
+"en": "Barnard Castle School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭北部",
+"cityEn": "County Durham",
+"area": "英格蘭北部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "County Durham，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/barnard-castle-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-94",
+"zh": "比德爾斯學校",
+"en": "Bedales School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "Hampshire",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Hampshire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/bedales-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-95",
+"zh": "比德中學",
+"en": "Bede’s Senior School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "East Sussex",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "East Sussex，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-96",
+"zh": "貝德福德公學",
+"en": "Bedford School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東部",
+"cityEn": "Bedfordshire",
+"area": "英格蘭東部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "男校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Bedfordshire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/bedford-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-97",
+"zh": "伯克翰斯德學校",
+"en": "Berkhamsted School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東部",
+"cityEn": "Hertfordshire",
+"area": "英格蘭東部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Hertfordshire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/berkhamsted-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-98",
+"zh": "主教斯托福德學院",
+"en": "Bishop’s Stortford College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東部",
+"cityEn": "Hertfordshire",
+"area": "英格蘭東部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Hertfordshire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-99",
+"zh": "布洛克斯漢姆學校",
+"en": "Bloxham School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "Oxfordshire",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Oxfordshire，全寄宿、彈性寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-100",
+"zh": "布倫德爾學校",
+"en": "Blundell’s School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭西南部",
+"cityEn": "Devon",
+"area": "英格蘭西南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Devon，全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-101",
+"zh": "布特姆學校",
+"en": "Bootham School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭北部",
+"cityEn": "York",
+"area": "英格蘭北部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "貴格會",
+"highlight": "York，全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-102",
+"zh": "伯恩茅斯學院學校",
+"en": "Bournemouth Collegiate School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭西南部",
+"cityEn": "Dorset",
+"area": "英格蘭西南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Dorset，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-103",
+"zh": "布雷登學校",
+"en": "Bredon School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭西南部",
+"cityEn": "Gloucestershire",
+"area": "英格蘭西南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Gloucestershire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-104",
+"zh": "布倫特伍德學校",
+"en": "Brentwood School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東部",
+"cityEn": "Essex",
+"area": "英格蘭東部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Essex，全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/2/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-105",
+"zh": "布萊頓公學",
+"en": "Brighton College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "East Sussex",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "East Sussex，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.brightoncollege.org.uk/",
+"cat": "寄宿學校",
+"feeAnnual": 66375,
+"cur": "£",
+"fee": "£66,375／年",
+"feeNote": "2025/26 寄宿最高每學期 £22,125（第三方匯總）",
+"feeGBP": 66375,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-106",
+"zh": "威斯敏斯特公學",
+"en": "Westminster School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦",
+"cityEn": "Westminster",
+"area": "倫敦",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "男校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Westminster，寄宿及走讀。校內寄宿，宿舍老師負責生活照顧，週末有活動。13–16 歲男生，高中部男女合校。",
+"url": "https://www.westminster.org.uk/",
+"cat": "寄宿學校",
+"feeAnnual": 65976,
+"cur": "£",
+"fee": "£65,976／年",
+"feeNote": "2025/26 寄宿最高每學期 £21,992（第三方匯總）",
+"feeGBP": 65976,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-107",
+"zh": "韋斯頓伯特學校",
+"en": "Westonbirt School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭西南部",
+"cityEn": "Gloucestershire",
+"area": "英格蘭西南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Gloucestershire，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/17/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-108",
+"zh": "惠特吉夫特學校",
+"en": "Whitgift School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦",
+"cityEn": "Croydon",
+"area": "倫敦",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "男校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Croydon，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.whitgift.co.uk/admissions/fees",
+"cat": "寄宿學校",
+"feeAnnual": 61614,
+"cur": "£",
+"fee": "£61,614／年",
+"feeNote": "2026/27 全寄宿每學期 £20,538 含稅（官網）",
+"feeGBP": 61614,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-109",
+"zh": "沃爾丁漢姆女子學校",
+"en": "Woldingham School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "Surrey",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "女校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "天主教",
+"highlight": "Surrey，全寄宿、週寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/17/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-110",
+"zh": "伍德布里奇學校",
+"en": "Woodbridge School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東部",
+"cityEn": "Suffolk",
+"area": "英格蘭東部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Suffolk，全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/17/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-111",
+"zh": "沃克索普學院",
+"en": "Worksop College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭中部",
+"cityEn": "Nottinghamshire",
+"area": "英格蘭中部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Nottinghamshire，全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/worksop-college/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-112",
+"zh": "沃斯公學",
+"en": "Worth School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "West Sussex",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "天主教",
+"highlight": "West Sussex，全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.boarding.org.uk/schools/page/17/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-113",
+"zh": "威科姆修道院女校",
+"en": "Wycombe Abbey",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "Buckinghamshire",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "女校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Buckinghamshire，全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.wycombeabbey.com/",
+"cat": "寄宿學校",
+"feeAnnual": 61500,
+"cur": "£",
+"fee": "£61,500／年",
+"feeNote": "2026 寄宿每學期 £20,500（第三方匯總）",
+"feeGBP": 61500,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-114",
+"zh": "伊頓公學",
+"en": "Eton College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭東南部",
+"cityEn": "Berkshire",
+"area": "英格蘭東南部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "男校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Berkshire，男校、全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.etoncollege.com/",
+"cat": "寄宿學校",
+"feeAnnual": 63297,
+"cur": "£",
+"fee": "£63,297／年",
+"feeNote": "2025/26 每學期 £21,099（第三方匯總）",
+"feeGBP": 63297,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-115",
+"zh": "哈羅公學",
+"en": "Harrow School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦",
+"cityEn": "Harrow",
+"area": "倫敦",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "男校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Harrow，男校、全寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.harrowschool.org.uk/",
+"cat": "寄宿學校",
+"feeAnnual": 63735,
+"cur": "£",
+"fee": "£63,735／年",
+"feeNote": "2025/26 每學期 £21,245（第三方匯總）",
+"feeGBP": 63735,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-116",
+"zh": "拉格比公學",
+"en": "Rugby School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "英格蘭中部",
+"cityEn": "Warwickshire",
+"area": "英格蘭中部",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Warwickshire，男女校、全寄宿及走讀。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.isc.co.uk/schools/england/warwickshire/rugby/rugby-school/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-117",
+"zh": "菲特斯公學",
+"en": "Fettes College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "蘇格蘭",
+"cityEn": "Edinburgh",
+"area": "蘇格蘭",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"IB",
+"A-Level"
+],
+"faith": "",
+"highlight": "Edinburgh，寄宿及走讀。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.fettes.com/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-118",
+"zh": "格倫阿爾蒙德學院",
+"en": "Glenalmond College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "蘇格蘭",
+"cityEn": "Perthshire",
+"area": "蘇格蘭",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Perthshire，寄宿及走讀。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.glenalmondcollege.co.uk/school-life/boarding-at-glenalmond/boarding-houses",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-119",
+"zh": "洛雷托學校",
+"en": "Loretto School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "蘇格蘭",
+"cityEn": "Edinburgh 周邊",
+"area": "蘇格蘭",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Edinburgh 周邊，全寄宿、週寄宿及彈性寄宿。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.loretto.com/junior-and-senior-school/boarding/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "uk-120",
+"zh": "斯特拉蘭學校",
+"en": "Strathallan School",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "蘇格蘭",
+"cityEn": "Perthshire",
+"area": "蘇格蘭",
+"type": "私校",
+"grades": "13–18 歲為主",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"GCSE",
+"A-Level"
+],
+"faith": "",
+"highlight": "Perthshire，寄宿及走讀。校內寄宿，宿舍老師負責生活照顧，週末有活動。",
+"url": "https://www.strathallan.co.uk/uk-boarding/",
+"cat": "寄宿學校",
+"band": "貴校",
+"feeNote": "英國寄宿學費普查平均約 £53,900／年含稅（ISC 2026），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "ukc-121",
+"zh": "漢普郡南唐斯學院",
+"en": "HSDC",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Alton／Havant",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level：攝影、歷史、心理、地理、數學。按校區確認科目、入學要求、名額及CAS安排。",
+"url": "https://www.hsdc.ac.uk/study-with-us/international-tuition-fees-accommodation/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 9000,
+"cur": "£",
+"fee": "£9,000／年",
+"feeNote": "£9,000／年（官網／校方回覆）",
+"feeGBP": 9000,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-122",
+"zh": "東薩塞克斯學院集團",
+"en": "East Sussex College Group",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Lewes／Eastbourne／Hastings；選科按校區確認",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level、International Study Year、英語及藝術預科；校區按課程確認。。",
+"url": "https://international.escg.ac.uk/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 9500,
+"cur": "£",
+"fee": "£9,500／年起",
+"feeNote": "2027–28非歐盟學生A-Level：£9,500／學年（官網／校方回覆）",
+"feeGBP": 9500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-123",
+"zh": "瓦恩丁學院",
+"en": "Varndean College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Brighton",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level：攝影、歷史、心理、地理、數學。按校區確認科目、入學要求、名額及CAS安排。",
+"url": "https://www.varndean.ac.uk/international-fees",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 12979,
+"cur": "£",
+"fee": "£12,979／年起",
+"feeNote": "首年£12,979；次年£12,138（官網／校方回覆）",
+"feeGBP": 12979,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-124",
+"zh": "奇切斯特學院集團",
+"en": "Chichester College Group",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Worthing",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level：歷史、心理、地理、數學；攝影已停辦。按校區確認科目、入學要求、名額及CAS安排。",
+"url": "https://www.ccgstudyabroad.com/a-levels-worthing-college",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 8500,
+"cur": "£",
+"fee": "£8,500／年",
+"feeNote": "£8,500／年（官網／校方回覆）",
+"feeGBP": 8500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-125",
+"zh": "布羅肯赫斯特學院",
+"en": "Brockenhurst College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "New Forest",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level：攝影、歷史、心理、地理、數學。按校區確認科目、入學要求、名額及CAS安排。",
+"url": "https://www.brock.ac.uk/sixth-form/international/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 12500,
+"cur": "£",
+"fee": "£12,500／年",
+"feeNote": "£12,500／年（官網／校方回覆）",
+"feeGBP": 12500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-126",
+"zh": "貝克斯希爾學院",
+"en": "Bexhill College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Bexhill-on-Sea",
+"cityEn": "",
+"area": "英格蘭東南部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level：攝影、歷史、心理、地理、數學。按校區確認科目、入學要求、名額及CAS安排。",
+"url": "https://www.bexhillcollege.ac.uk/international/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"band": "平校",
+"fee": "",
+"feeNote": "向校方索取現行報價",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-127",
+"zh": "哈羅里士滿烏克斯橋學院",
+"en": "HRUC",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西部／西北部",
+"cityEn": "",
+"area": "英格蘭倫敦及周邊",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level；UAL／BTEC Level 3；商科、電腦、工程 HNC／HND。不擔保Level 1／2；按課程確認授課校區。",
+"url": "https://www.hruc.ac.uk/international-students.html",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 8900,
+"cur": "£",
+"fee": "£8,900／年起",
+"feeNote": "A-Level £8,900／年；Level 3 £8,500／年；HNC／HND £8,700／年（官網／校方回覆）",
+"feeGBP": 8900,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-128",
+"zh": "金斯頓學院",
+"en": "Kingston College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦西南部 Kingston upon Thames",
+"cityEn": "",
+"area": "英格蘭倫敦及周邊",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "Level 3 藝術設計、攝影、創意媒體、商科；工程 Access。只擔保Kingston College全日制課程：Kingston Hall Road及Creative Industries Centre。",
+"url": "https://www.stcg.ac.uk/students/international-study/international-student-fees",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 8500,
+"cur": "£",
+"fee": "£8,500／年起",
+"feeNote": "Level 3 £8,500／年；Level 4–6 £9,500／年（官網／校方回覆）",
+"feeGBP": 8500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-129",
+"zh": "劍橋區域學院",
+"en": "Cambridge Regional College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "劍橋 Cambridge",
+"cityEn": "",
+"area": "英格蘭東部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "大學預備班：商科、人文、科學；HNC／HND。官網確認Student Sponsor – Track Record；須按所選課程及長度確認CAS安排。",
+"url": "https://www.camre.ac.uk/international/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"band": "平校",
+"fee": "",
+"feeNote": "按課程索取現行國際生報價",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-130",
+"zh": "威格斯頓與伊麗莎白一世學院",
+"en": "WQE",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Leicester／英格蘭中部",
+"cityEn": "",
+"area": "英格蘭中部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level；Level 3 BTEC／Cambridge Technical。招收Student簽證Level 3學生；官網申請說明列有CAS簽發流程。",
+"url": "https://wqe.ac.uk/prospective-students/international-applications/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 7500,
+"cur": "£",
+"fee": "£7,500／學年",
+"feeNote": "£7,500／學年（官網／校方回覆）",
+"feeGBP": 7500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-131",
+"zh": "約克學院",
+"en": "York College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "York／英格蘭北部",
+"cityEn": "",
+"area": "英格蘭北部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level；全日制Level 3職業課程。限16–18歲，入學年6月1日前須滿16歲；不擔保學位、Access或HNC／HND。",
+"url": "https://www.yorkcollege.ac.uk/international",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 8800,
+"cur": "£",
+"fee": "£8,800／年起",
+"feeNote": "學費£8,800起／年；住宿£8,800／年（官網／校方回覆）",
+"feeGBP": 8800,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-132",
+"zh": "約翰萊戈特學院",
+"en": "John Leggott College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Scunthorpe／North Lincolnshire",
+"cityEn": "",
+"area": "英格蘭北部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "三科A-Level或BTEC Level 3。官網確認在符合入學要求後由學校建立UKVI CAS紀錄。",
+"url": "https://www.leggott.ac.uk/international-fees-cost-of-study-uk",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 12000,
+"cur": "£",
+"fee": "基本學費£12,000／年",
+"feeNote": "基本學費£12,000／年（官網／校方回覆）",
+"feeGBP": 12000,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-133",
+"zh": "新城學院",
+"en": "New City College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦東部及Essex校區",
+"cityEn": "",
+"area": "英格蘭倫敦及周邊",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level；Level 3職業課程；Access to HE。官網明示可發CAS。A-Level及Level 3職業課程列16–18歲；Access列21歲以上；按課程確認校區。短期Semester in London不列作Student簽證課程。",
+"url": "https://www.ncclondon.ac.uk/international/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 10117,
+"cur": "£",
+"fee": "£10,117／年起",
+"feeNote": "A-Level／Level 3 £10,117.98／年（官網／校方回覆）",
+"feeGBP": 10117,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-134",
+"zh": "首都城市學院",
+"en": "Capital City College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "倫敦Angel校區",
+"cityEn": "",
+"area": "英格蘭倫敦及周邊",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "兩年制三科A-Level。國際A-Level限16–18歲，於Angel校區授課。申請須經國際部與課程面試，並符合學術、英語及資金要求。",
+"url": "https://www.capitalccg.ac.uk/international/a-levels",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 13500,
+"cur": "£",
+"fee": "£13,500／年",
+"feeNote": "£13,500／年（官網／校方回覆）",
+"feeGBP": 13500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-135",
+"zh": "林肯學院",
+"en": "Lincoln College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Lincoln／英格蘭中部",
+"cityEn": "",
+"area": "英格蘭中部",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level；其他Level 3職業課程。官網確認Student route擔保資格，只接受指定全日制Level 3或以上課程；未成年學生須另確認住宿。校方表示不使用招生代理。",
+"url": "https://www.lincolncollege.ac.uk/international-students",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 7500,
+"cur": "£",
+"fee": "£7,500／學年",
+"feeNote": "£7,500／學年（官網／校方回覆）",
+"feeGBP": 7500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-136",
+"zh": "加的夫與谷地學院",
+"en": "Cardiff and Vale College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Cardiff／威爾斯；A-Level於City Centre Campus",
+"cityEn": "",
+"area": "威爾斯",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level：攝影、歷史、心理、數學等。官網提供Student簽證申請途徑，費用頁明列需Student簽證者的CAS費；須完成錄取條件及校方審核。",
+"url": "https://cavc.ac.uk/en/international",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 9400,
+"cur": "£",
+"fee": "£9,400／年起",
+"feeNote": "國際生Level 3 £9,400／年（官網／校方回覆）",
+"feeGBP": 9400,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-137",
+"zh": "斯旺西高爾學院",
+"en": "Gower College Swansea",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Swansea／威爾斯",
+"cityEn": "",
+"area": "威爾斯",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "",
+"highlight": "A-Level；BTEC；International Foundation Programme。校方明列CAS條件：達到學術要求、繳付指定學費並提供符合UKVI要求的證明；由校方確認簽發時間。",
+"url": "https://www.gcs.ac.uk/international",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"feeAnnual": 23500,
+"cur": "£",
+"fee": "£23,500／年起",
+"feeNote": "A-Level／BTEC £23,500／年（含住宿）（官網／校方回覆）",
+"feeGBP": 23500,
+"band": "平校",
+"alliance": "公校聯盟"
+},
+{
+"id": "ukc-138",
+"zh": "聖大衛天主教高中學院",
+"en": "St David’s Catholic Sixth Form College",
+"short": "",
+"country": "英國",
+"cc": "UK",
+"city": "Cardiff／威爾斯",
+"cityEn": "",
+"area": "威爾斯",
+"type": "公校",
+"grades": "16–19 歲",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"A-Level",
+"BTEC"
+],
+"faith": "天主教",
+"highlight": "AS／A-Level；BTEC及WJEC Diploma。招收16–19歲；滿足錄取條件並支付全額或指定押金後，校方寄出CAS。此處為Cardiff的公立六年級學院。",
+"url": "https://www.stdavidscollege.ac.uk/st-davids-college-as-an-international-student/",
+"cat": "公立學院",
+"checked": "2026-10-30",
+"band": "平校",
+"fee": "",
+"feeNote": "現行完整國際生學費待校方報價",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "ca-139",
+"zh": "上加拿大學院",
+"en": "Upper Canada College",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "多倫多",
+"cityEn": "Toronto",
+"area": "多倫多",
+"type": "私校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "男校",
+"curr": [
+"IB"
+],
+"faith": "",
+"highlight": "寄宿由 Year 8 起；主要入學年 Year 9–11。",
+"url": "https://www.ucc.on.ca/tuition",
+"cat": "加拿大私校",
+"feeAnnual": 87580,
+"cur": "CA$",
+"fee": "CA$87,580–89,570／年",
+"feeNote": "2026–27 國際寄宿生學費（官網）",
+"feeGBP": 47293,
+"band": "貴校",
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "ca-140",
+"zh": "阿普爾比學院",
+"en": "Appleby College",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "奧克維爾",
+"cityEn": "Oakville",
+"area": "奧克維爾",
+"type": "私校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"安省課程"
+],
+"faith": "",
+"highlight": "學校 G7–12；校內寄宿 G9–12。",
+"url": "/zh/private-school-alliance/canada/",
+"cat": "加拿大私校",
+"band": "貴校",
+"feeNote": "安省寄宿私校國際生學費多在 CA$80,000 以上（同類學校官網），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "ca-141",
+"zh": "里德利學院",
+"en": "Ridley College",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "聖凱瑟琳斯",
+"cityEn": "St. Catharines",
+"area": "聖凱瑟琳斯",
+"type": "私校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"IB"
+],
+"faith": "",
+"highlight": "JK–G12；Junior Boarding G7–8，Senior 寄宿 G9–12。",
+"url": "/zh/private-school-alliance/canada/",
+"cat": "加拿大私校",
+"band": "貴校",
+"feeNote": "安省寄宿私校國際生學費多在 CA$80,000 以上（同類學校官網），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "ca-142",
+"zh": "聖邁克爾大學學校",
+"en": "St. Michaels University School",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "維多利亞",
+"cityEn": "Victoria",
+"area": "維多利亞",
+"type": "私校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"卑詩課程"
+],
+"faith": "",
+"highlight": "JK–G12；寄宿限 G9–12。",
+"url": "/zh/private-school-alliance/canada/",
+"cat": "加拿大私校",
+"band": "貴校",
+"feeNote": "安省寄宿私校國際生學費多在 CA$80,000 以上（同類學校官網），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "ca-143",
+"zh": "主教學院學校",
+"en": "Bishop’s College School",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "舍布魯克",
+"cityEn": "Sherbrooke",
+"area": "舍布魯克",
+"type": "私校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿",
+"走讀"
+],
+"gender": "混校",
+"curr": [
+"魁省課程"
+],
+"faith": "",
+"highlight": "G7–12，英語授課，位於魁北克。",
+"url": "/zh/private-school-alliance/canada/",
+"cat": "加拿大私校",
+"band": "貴校",
+"feeNote": "安省寄宿私校國際生學費多在 CA$80,000 以上（同類學校官網），以學校為準",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "私校聯盟",
+"checked": "2026-12-09"
+},
+{
+"id": "canada-144",
+"zh": "溫哥華教育局",
+"en": "Vancouver School Board",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "溫哥華",
+"cityEn": "",
+"area": "卑詩省｜溫哥華",
+"type": "公校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "中學Grade 8–12。2027年9月中學申請已開放；校區、年級及學額按申請時確認。",
+"url": "https://vsb.bc.ca/international-education/admissions",
+"cat": "加拿大公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "canada-145",
+"zh": "多倫多公校教育局",
+"en": "Toronto District School Board",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "多倫多",
+"cityEn": "",
+"area": "安大略省｜多倫多",
+"type": "公校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "安大略省中學課程。選校受學額限制；國際生不適用其部分特殊項目，包括IB及區域藝術項目。",
+"url": "https://www.tdsb.on.ca/internationalstudents/Home/Future-Students/How-to-Apply",
+"cat": "加拿大公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "canada-146",
+"zh": "泰晤士河谷教育局",
+"en": "Thames Valley District School Board",
+"short": "",
+"country": "加拿大",
+"cc": "CA",
+"city": "倫敦市",
+"cityEn": "",
+"area": "安大略省｜倫敦市",
+"type": "公校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "安大略省中學課程。學校安排與住址、英語支援需求等有關；此處為加拿大倫敦市。",
+"url": "https://www.tvdsb.ca/students/one-world-international-welcome-centre/international-students/how-to-apply/",
+"cat": "加拿大公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "australia-147",
+"zh": "博士山高中",
+"en": "Box Hill High School",
+"short": "",
+"country": "澳洲",
+"cc": "AU",
+"city": "墨爾本",
+"cityEn": "",
+"area": "維多利亞州｜墨爾本",
+"type": "公校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "中學及高中課程。提供英語與生活支援、寄宿家庭安排；入讀年級及名額另核對。",
+"url": "https://www.boxhillhs.vic.edu.au/enrolment-transition/international-student-program/",
+"cat": "澳洲公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "australia-148",
+"zh": "鮑爾溫高中",
+"en": "Balwyn High School",
+"short": "",
+"country": "澳洲",
+"cc": "AU",
+"city": "墨爾本",
+"cityEn": "",
+"area": "維多利亞州｜墨爾本",
+"type": "公校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "高中課程及英語準備。國際生項目限高中階段；部分學生須先修英語課程。",
+"url": "https://www.balwynhs.vic.edu.au/?page_id=4837",
+"cat": "澳洲公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "australia-149",
+"zh": "英多普利州立高中",
+"en": "Indooroopilly State High School",
+"short": "",
+"country": "澳洲",
+"cc": "AU",
+"city": "布里斯本",
+"cityEn": "",
+"area": "昆士蘭州｜布里斯本",
+"type": "公校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"IB"
+],
+"highlight": "高中預備、中學及IB。IB另有費用；先確認課程與名額。",
+"url": "https://indoorooshs.eq.edu.au/international",
+"cat": "澳洲公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "australia-150",
+"zh": "阿德萊德高中",
+"en": "Adelaide High School",
+"short": "",
+"country": "澳洲",
+"cc": "AU",
+"city": "阿德萊德",
+"cityEn": "",
+"area": "南澳州｜阿德萊德",
+"type": "公校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "高中畢業、SACE及短期留學。英語準備及入讀年級按評估安排。",
+"url": "https://www.internationalstudents.sa.edu.au/en/school/adelaide-high-school/",
+"cat": "澳洲公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "australia-151",
+"zh": "新州政府學校",
+"en": "NSW Government Schools",
+"short": "",
+"country": "澳洲",
+"cc": "AU",
+"city": "悉尼及其他地區",
+"cityEn": "",
+"area": "新南威爾士州｜悉尼及其他地區",
+"type": "公校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "政府中學國際生項目。學額隨學校變動；Chatswood High目前官網表示因容量限制不能接收國際生，不列為可招生個校。",
+"url": "https://www.deinternational.nsw.edu.au/study-options/study-programs/international-student-program/international-student-program-high-schools",
+"cat": "澳洲公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "usa-152",
+"zh": "東區聯合高中學區",
+"en": "East Side Union High School District",
+"short": "",
+"country": "美國",
+"cc": "US",
+"city": "聖荷西",
+"cityEn": "",
+"area": "加州｜聖荷西",
+"type": "公校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "公立高中課程。最多12個月；須按學區要求提交學業、財力及其他材料。 F-1 讀公立高中累計最多 12 個月。",
+"url": "https://www.esuhsd.org/International-Student-Program/Requirements/",
+"cat": "美國公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "usa-153",
+"zh": "奇諾谷聯合學區",
+"en": "Chino Valley Unified School District",
+"short": "",
+"country": "美國",
+"cc": "US",
+"city": "Chino Valley",
+"cityEn": "",
+"area": "加州｜Chino Valley",
+"type": "公校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "公立高中課程。最多12個月；校區與年級按錄取安排。 F-1 讀公立高中累計最多 12 個月。",
+"url": "https://www.chino.k12.ca.us/international-program",
+"cat": "美國公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "singapore-154",
+"zh": "新加坡政府中學",
+"en": "MOE Government Schools (AEIS)",
+"short": "",
+"country": "新加坡",
+"cc": "SG",
+"city": "教育部統一招生",
+"cityEn": "",
+"area": "全國｜教育部統一招生",
+"type": "公校",
+"grades": "",
+"stage": [
+"初中",
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"本地課程"
+],
+"highlight": "AEIS申請下一學年中一至中三。須符合年齡、考試及學額要求；AEIS考試入場證不是入境許可。",
+"url": "https://www.seab.gov.sg/aeis/about-aeis/",
+"cat": "新加坡公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+},
+{
+"id": "finland-155",
+"zh": "雷蘇 IB 學校",
+"en": "Ressu IB World School",
+"short": "",
+"country": "芬蘭",
+"cc": "FI",
+"city": "赫爾辛基",
+"cityEn": "",
+"area": "新地區｜赫爾辛基",
+"type": "公校",
+"grades": "",
+"stage": [
+"高中"
+],
+"board": [
+"寄宿家庭"
+],
+"gender": "混校",
+"curr": [
+"IB"
+],
+"highlight": "IB預備年及IB Diploma。官網不接收希望獨自移居且沒有監護人的學生；屬有條件途徑，非一般寄宿直招。",
+"url": "https://www.hel.fi/en/childhood-and-education/ressu-ib-world-school/get-to-know-our-school-and-apply",
+"cat": "芬蘭公校",
+"band": "平校",
+"feeNote": "公立學校國際生收費，按學區／學校公佈為準",
+"checked": "2026-10-30",
+"faith": "",
+"fee": "",
+"feeAnnual": null,
+"cur": "",
+"feeGBP": null,
+"alliance": "公校聯盟"
+}
+]
+}

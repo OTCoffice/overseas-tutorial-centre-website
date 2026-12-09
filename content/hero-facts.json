@@ -1104,6 +1104,44 @@
    "note": "AEWV 本身是臨時簽證"
   }
  ],
+ "/zh/services/young-learners": [
+  {
+   "href": "#私校聯盟",
+   "value": "私校聯盟",
+   "count": "79 所",
+   "note": "英、紐、加私校"
+  },
+  {
+   "href": "#公校聯盟",
+   "value": "公校聯盟",
+   "count": "77 所",
+   "note": "公立及教會整合"
+  },
+  {
+   "href": "#貴校",
+   "value": "貴校",
+   "count": "78 所",
+   "note": "年學費約 £2.5 萬以上"
+  },
+  {
+   "href": "#平校",
+   "value": "平校",
+   "count": "78 所",
+   "note": "年學費約 £2.5 萬以下"
+  },
+  {
+   "href": "#寄宿學校",
+   "value": "寄宿學校",
+   "count": "72 所",
+   "note": "校內有宿舍"
+  },
+  {
+   "href": "#按學費",
+   "value": "按學費",
+   "count": "34 所",
+   "note": "已核學費，由高到低"
+  }
+ ],
  "/zh/services/new-zealand-schools": [
   {
    "tab": "學制費用",
