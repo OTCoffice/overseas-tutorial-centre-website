@@ -31,6 +31,7 @@ html = html.replace(/(<div class="layout")(>[\s\S]*?)<aside><h2>免費代辦<\/h
 // 上級頁：服務總台「簽證交流」頁的遊學交流分組
 const PARENT = '/zh/services/categories/study/#study-exchange', PNAME = '留學申請';
 html = html.replace('上一層：<a href="/zh/">中文首頁</a>', `上一層：<a href="${PARENT}">${PNAME}</a>`)
+  .replace('<a class="obb-back" href="/zh/" data-otc-back>', `<a class="obb-back" href="${PARENT}" data-otc-back>`)
   .replace('<a class="page-parent-link" href="/zh/">返回中文首頁</a>', `<a class="page-parent-link" href="${PARENT}">返回${PNAME}</a>`);
 
 const GRAY = fs.readFileSync(path.join(root, 'content/cd-graybar.css.html'), 'utf8');
