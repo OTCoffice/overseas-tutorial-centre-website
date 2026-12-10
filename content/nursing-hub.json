@@ -12,7 +12,7 @@
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "directory": {
-    "title": "升學資料",
+    "title": "護理升學",
     "subtitle": "按地區或主題篩選；各國專頁分別整理未持證升學與海外護士認可。",
     "tabs": [
       {
@@ -30,6 +30,10 @@
       {
         "id": "亞洲",
         "label": "亞洲"
+      },
+      {
+        "id": "daily",
+        "label": "讀書日常"
       },
       {
         "id": "courses",
@@ -206,6 +210,73 @@
           "label": "北歐護理",
           "href": "/zh/nursing/nordics/"
         }
+      },
+      {
+        "id": "daily-uk",
+        "tab": "daily",
+        "region": "英國",
+        "title": "英國：實習一半",
+        "desc": "<p><b>3 年、4,600 小時</b>，理論和臨床實習各佔一半：實習 2,300 小時，其中最多 600 小時可用模擬實習。畢業後直接向 NMC 註冊，沒有另考全國執照試。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nmc.org.uk/standards/standards-for-nurses/standards-for-pre-registration-nursing-programmes/"
+        },
+        "more": "<p>NMC 註冊前護理課程標準：全日制最少三學年、4,600 小時，理論與實習各半；實習 2,300 小時中最多 600 小時可為模擬實習。NMC 正諮詢把總時數降至 3,600 小時（仍各半），以最終公佈為準。</p><p><small>核對日期 2026-12-10。課時與考試按院校及監管機構當期規定為準。</small></p>"
+      },
+      {
+        "id": "daily-au",
+        "tab": "daily",
+        "region": "澳洲",
+        "title": "澳洲：實習 800 小時",
+        "desc": "<p>護理學士一般 <b>3 年</b>；ANMAC 認可的註冊護士課程，臨床實習<b>最少 800 小時</b>（不計模擬），要去不同醫療場所輪轉。畢業向 Ahpra／NMBA 註冊，本地畢業生沒有全國執照試。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://anmac.org.au/sites/default/files/2024-06/registerednurseaccreditationstandards2019_0.pdf"
+        },
+        "more": "<p>ANMAC 註冊護士課程認證標準：學生須有最少 800 小時工作場所實習，不包括模擬活動，並接觸多種醫療場所；登記護士（EN）課程最少 400 小時。</p><p><small>核對日期 2026-12-10。課時與考試按院校及監管機構當期規定為準。</small></p>"
+      },
+      {
+        "id": "daily-hk",
+        "tab": "daily",
+        "region": "香港",
+        "title": "香港：本地讀免執照試",
+        "desc": "<p>本地護理學士多為 <b>5 年</b>，每年都有醫院實習。讀護士管理局認可的本地課程，畢業可直接申請註冊；海外畢業要考執照試，或走 2024 年起的有限度／特別註冊。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nchk.org.hk/"
+        },
+        "more": "<p>香港護士管理局：完成認可本地課程者可申請註冊為註冊護士（普通科）。非本地培訓護士一般須通過管理局執照試；2024 年 7 月修訂《護士註冊條例》後，另設有限度註冊及特別註冊途徑。</p><p><small>核對日期 2026-12-10。課時與考試按院校及監管機構當期規定為準。</small></p>"
+      },
+      {
+        "id": "daily-us",
+        "tab": "daily",
+        "region": "美國",
+        "title": "美國：要考 NCLEX",
+        "desc": "<p>護理學士（BSN）<b>4 年</b>，前段多是解剖、生理、化學等先修科，後段進醫院實習。畢業後要考 <b>NCLEX-RN</b>，再向所在州的護理委員會申請執照。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ncsbn.org/exams.page"
+        },
+        "more": "<p>美國各州註冊護士執照均要求通過 NCSBN 的 NCLEX-RN 考試；臨床實習時數由各州及院校規定。</p><p><small>核對日期 2026-12-10。課時與考試按院校及監管機構當期規定為準。</small></p>"
+      },
+      {
+        "id": "daily-ca",
+        "tab": "daily",
+        "region": "加拿大",
+        "title": "加拿大：NCLEX／OIIQ",
+        "desc": "<p>護理學士（BScN）一般 <b>4 年</b>。安省等大部分省份畢業後考 <b>NCLEX-RN</b>；魁北克考 OIIQ 的法語執照試。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://cno.org/become-a-nurse/examinations/registered-nurse-examinations"
+        },
+        "more": "<p>安大略省護士協會（CNO）：註冊護士申請人須通過 NCLEX-RN，最多三次機會。魁北克由 OIIQ 主辦專業考試。</p><p><small>核對日期 2026-12-10。課時與考試按院校及監管機構當期規定為準。</small></p>"
+      },
+      {
+        "id": "daily-load",
+        "tab": "daily",
+        "region": "通用",
+        "title": "課業與考核",
+        "desc": "<p>平時：理論課＋技能實驗室練習。考核：筆試（藥理、解剖生理）、<b>OSCE</b> 模擬臨床考、論文或個案報告、實習評核。實習要跟醫院排班，可能有早晚更和週末。</p>"
       },
       {
         "tab": "courses",
