@@ -143,6 +143,7 @@ const groups=[
       ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
       ["商業英語","/zh/services/business-english-study-support/","每週學習計劃、商業寫作與簡報練習。"],
       ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
+      ["TOPIK報考","/zh/services/topik-registration/","香港考評局 TOPIK 機考報名、2027 日程、備考方法；可協助報名或代報名。"],
       ["法語輔導","/zh/services/french-tutoring/","DELF、DALF、TCF、TEF 備考，文法、口說、寫作一對一；先評估，後報價。"],
       ["GMAT課程","/zh/services/gmat-coaching/","分科診斷、CR 推理、Data Insights 題型及模考複盤；先報價，後上課。"],
       ["PTE課程","/zh/services/pte-coaching/","計分模考、口語寫作訓練、澳洲簽證分數及悉尼考場；網上一對一，先報價。"],

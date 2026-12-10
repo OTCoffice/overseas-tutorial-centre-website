@@ -1,0 +1,249 @@
+{
+ "slug": "topik-registration",
+ "path": "/zh/services/topik-registration/",
+ "name": "TOPIK報考",
+ "sub": "韓語能力考試・香港報名、2027 日程、備考與代報名",
+ "summary": "TOPIK 韓語能力考試：TOPIK I／II 分級、機考與紙筆分別、香港考評局報名方式與費用、2027 年機考日程、題型級數線與備考方法；OTC 提供協助報名、代報名及開報提醒。",
+ "audience": "準備考 TOPIK 申請韓國大學、碩士或工作的香港及內地考生。",
+ "items": [
+  [
+   "協助報名",
+   "開帳戶、填表、相片核對。"
+  ],
+  [
+   "代報名",
+   "授權後開報首日代填代交。"
+  ],
+  [
+   "備考輔導",
+   "寫作批改、真題模擬。"
+  ]
+ ],
+ "materials": "護照或身份證、證件相片、電郵、想考的場次與級別、目標學校截止日。",
+ "english": "TOPIK REGISTRATION",
+ "line": "Register · Prepare · Apply",
+ "related": "/zh/services/korea-masters-application/",
+ "relatedName": "韓國碩士",
+ "titleZh": "TOPIK報考｜香港韓語能力考試機考報名、2027 日程、備考與代報名｜海外督導 OTC",
+ "shareImageZh": "/assets/social/topik-registration-share-20261210.png",
+ "socialImageVersion": "v=20261210-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-10",
+ "feeScope": "協助報名、代報名及備考輔導開始前書面報價；考試報名費由考生本人支付。OTC 不保證搶到名額或考試成績。",
+ "thirdPartyCosts": "TOPIK 報名費（2025 年香港 TOPIK I HK$730、TOPIK II HK$850，以當期為準）由本人支付。",
+ "outcomes": "考位分配與成績由香港考評局及韓國國立國際教育院決定。",
+ "intro": "TOPIK 分 TOPIK I（1–2 級）和 TOPIK II（3–6 級），讀韓國大學或碩士考 TOPIK II。香港由考評局主辦，報名在考評局網站，持身份證或護照即可報考機考；機考考後 3 週內出分，成績有效 2 年。2027 年海外第一場機考是 3 月 20 日（第 18 屆），香港報名期以考評局公布為準。OTC 可協助報名或代報名，並提供寫作批改和真題模擬。",
+ "cards": [
+  [
+   "考試簡介",
+   "兩個級別",
+   "總覽",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">TOPIK 分級 <i>TOPIK I · TOPIK II</i></span><span class=\"ap-v ok\">先選卷別</span></p><p class=\"ap-en\">Levels 1–6</p><div class=\"ap-tags\"><span>TOPIK I 1–2 級</span><span>TOPIK II 3–6 級</span><span>有效 2 年</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>TOPIK I</dt><dd>初級，考 1–2 級</dd><dt>TOPIK II</dt><dd class=ap-score>中高級，考 3–6 級；讀碩士、打工要看這張</dd><dt>有效期</dt><dd class=ap-tbd>成績公布起 2 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請韓國大學、研究生，直接報 TOPIK II。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.topik.go.kr"
+    },
+    "more": "<p>TOPIK 由韓國國立國際教育院（NIIED）主辦，分 TOPIK I（1–2 級）及 TOPIK II（3–6 級）；成績自公布日起有效 2 年。</p><p class=\"cd-src\">來源：TOPIK 官網、韓國國立國際教育院 IBT 介紹單張；核對日期 2026-12-10。以香港考評局及 TOPIK 官網最新公布為準。</p>"
+   }
+  ],
+  [
+   "考試簡介",
+   "紙筆機考",
+   "總覽",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">PBT 與 IBT <i>Paper vs Internet-based</i></span><span class=\"ap-v ok\">機考出分快</span></p><p class=\"ap-en\">PBT · IBT</p><div class=\"ap-tags\"><span>機考 3 週出分</span><span>紙筆 5–8 週</span><span>同等效力</span></div><div class=\"ap-g\"><b>分別</b><dl><dt>紙筆 PBT</dt><dd>傳統紙本，出分約 5–8 週</dd><dt>機考 IBT</dt><dd class=ap-yes>電腦作答，考後 3 週內出分</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>學校</dt><dd class=ap-tbd>多數大學 PBT、IBT 同等接受，個別學校以簡章為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>趕申請截止的，優先考機考，出分快。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.topik.go.kr"
+    },
+    "more": "<p>TOPIK IBT 成績於考試日起 3 週內公布，可在 TOPIK 官網查詢，有效期 2 年。2027 年共 6 次 PBT、6 次 IBT、3 次口語考試。</p><p class=\"cd-src\">來源：韓國國立國際教育院 TOPIK IBT 單張、2027 年 TOPIK 施行計劃（2026-09-29 公布）；核對日期 2026-12-10。以香港考評局及 TOPIK 官網最新公布為準。</p>"
+   }
+  ],
+  [
+   "考試簡介",
+   "考幾級夠",
+   "用途",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">級別用途 <i>What level you need</i></span><span class=\"ap-v tbd\">看用途</span></p><p class=\"ap-en\">By purpose</p><div class=\"ap-tags\"><span>碩士 3–4 級</span><span>畢業 4 級</span><span>打工看級數</span></div><div class=\"ap-g\"><b>常見門檻</b><dl><dt>首爾碩士</dt><dd class=ap-score>首爾大、高麗、中央、世宗 3 級起；梨花 4 級</dd><dt>畢業</dt><dd class=ap-tbd>不少學校要求畢業或論文前達 4 級</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>3 級能申請，4 級才穩；各校門檻看韓國碩士頁。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-masters-application/"
+    }
+   }
+  ],
+  [
+   "香港報名",
+   "誰來主辦",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港考評局 <i>HKEAA</i></span><span class=\"ap-v ok\">網上報名</span></p><p class=\"ap-en\">Hong Kong administrator</p><div class=\"ap-tags\"><span>考評局</span><span>網上報名</span><span>身份證／護照</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>主辦</dt><dd>香港考試及評核局（HKEAA）</dd><dt>方式</dt><dd class=ap-yes>報名期內在考評局網站網上報名</dd><dt>資格</dt><dd class=ap-yes>持身份證或護照即可報考機考</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>香港考生不在韓國官網報名，要上考評局網站。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hkeaa.edu.hk/en/IPE/TOPIK/TOPIK.html"
+    },
+    "more": "<p>香港考評局 TOPIK IBT 考生指引：任何人持身份證或護照核實身份即可報考；香港地區於報名期內經 HKEAA 網站網上報名。</p><p class=\"cd-src\">來源：香港考評局 TOPIK IBT 考生指引（2025 年 9 月版）；核對日期 2026-12-10。以香港考評局及 TOPIK 官網最新公布為準。</p>"
+   }
+  ],
+  [
+   "香港報名",
+   "報名費",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">報名費參考 <i>Fees in Hong Kong</i></span><span class=\"ap-v tbd\">以當期為準</span></p><p class=\"ap-en\">Fees (2025 sitting)</p><div class=\"ap-tags\"><span>TOPIK I HK$730</span><span>TOPIK II HK$850</span><span>2025 年</span></div><div class=\"ap-g\"><b>2025 年 3 月場</b><dl><dt>TOPIK I</dt><dd class=ap-fee>HK$730</dd><dt>TOPIK II</dt><dd class=ap-fee>HK$850</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>考試</dt><dd>2025-03-22（六）</dd><dt>報名</dt><dd>2025-01-10 10:00 至 02-03 17:30</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>2027 年費用和報名期以考評局公布為準，往年大約考前兩個月開報。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hkeaa.edu.hk/en/IPE/TOPIK/TOPIK.html"
+    },
+    "more": "<p>香港考評局 TOPIK 頁面列 2025 年 3 月 22 日場次：報名期 2025 年 1 月 10 日上午 10 時至 2 月 3 日下午 5 時 30 分；費用 TOPIK I 港幣 730 元、TOPIK II 港幣 850 元。2026、2027 年香港場次及費用頁面未更新。</p><p class=\"cd-src\">來源：香港考評局 TOPIK 頁面；核對日期 2026-12-10。以香港考評局及 TOPIK 官網最新公布為準。</p>"
+   }
+  ],
+  [
+   "香港報名",
+   "2027 香港",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2027 香港場 <i>Hong Kong 2027</i></span><span class=\"ap-v tbd\">待考評局公布</span></p><p class=\"ap-en\">First overseas IBT: 20 Mar 2027</p><div class=\"ap-tags\"><span>3 月 20 日</span><span>韓國 1 月開報</span><span>香港期另公布</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>首場海外機考</dt><dd class=ap-score>第 18 屆 IBT，2027-03-20（六）</dd><dt>韓國報名期</dt><dd>2027-01-12 至 01-18</dd><dt>香港報名期</dt><dd class=ap-tbd>以考評局公布為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想 3 月考，1 月就要盯考評局網站，名額先到先得。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hkeaa.edu.hk/en/IPE/TOPIK/TOPIK.html"
+    }
+   }
+  ],
+  [
+   "2027日程",
+   "機考日程",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2027 IBT <i>Internet-based 2027</i></span><span class=\"ap-v ok\">6 次</span></p><p class=\"ap-en\">IBT 17–22</p><div class=\"ap-tags\"><span>海外 5 次</span><span>週六考</span><span>3 週出分</span></div><div class=\"ap-g\"><b>海外可考場次</b><dl><dt>第 18 屆</dt><dd>3 月 20 日｜4 月 9 日出分</dd><dt>第 19 屆</dt><dd>6 月 12 日｜7 月 2 日出分</dd><dt>第 20 屆</dt><dd>8 月 28 日｜9 月 17 日出分</dd><dt>第 21 屆</dt><dd>10 月 23 日｜11 月 12 日出分</dd><dt>第 22 屆</dt><dd>11 月 27 日｜12 月 17 日出分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>第 17 屆（2 月 20 日）只在韓國考；香港實際開哪幾場以考評局為準。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.topik.go.kr"
+    },
+    "more": "<p>2027 年 TOPIK 施行計劃：IBT 第 17 屆（2 月 20 日，僅韓國）、第 18 屆 3 月 20 日、第 19 屆 6 月 12 日、第 20 屆 8 月 28 日、第 21 屆 10 月 23 日、第 22 屆 11 月 27 日；海外場地每屆不同，以 topik.go.kr 公布為準。</p><p class=\"cd-src\">來源：2027 年 TOPIK 施行計劃（教育部、NIIED，2026-09-29）；核對日期 2026-12-10。以香港考評局及 TOPIK 官網最新公布為準。</p>"
+   }
+  ],
+  [
+   "2027日程",
+   "紙筆日程",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2027 PBT <i>Paper-based 2027</i></span><span class=\"ap-v tbd\">海外 4 月起</span></p><p class=\"ap-en\">PBT 110–115</p><div class=\"ap-tags\"><span>第 111 屆起</span><span>週六／日</span><span>5–8 週出分</span></div><div class=\"ap-g\"><b>2027</b><dl><dt>第 110 屆</dt><dd class=ap-no>1 月 10 日，僅韓國</dd><dt>第 111 屆</dt><dd>4 月 10–11 日，首場海外</dd><dt>其後</dt><dd>5、7、10、11 月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>香港以往主要辦機考，紙筆場次以考評局公布為準。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.topik.go.kr"
+    }
+   }
+  ],
+  [
+   "2027日程",
+   "倒推時間",
+   "規劃",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">時間倒推 <i>Plan backwards</i></span><span class=\"ap-v ok\">先看截止</span></p><p class=\"ap-en\">Work back from deadline</p><div class=\"ap-tags\"><span>4 月前要成績</span><span>考 3 月場</span><span>6 月場來不及</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>4 月中要成績</dt><dd class=ap-score>只有 3 月 20 日 IBT（4 月 9 日出分）</dd><dt>6 月底要成績</dt><dd class=ap-no>6 月 12 日 IBT 7 月 2 日才出分，來不及</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先查學校截止，再倒推報哪一場，別報了才發現趕不上。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "備考方法",
+   "題型分數",
+   "TOPIK II",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">TOPIK II 題型 <i>Listening · Writing · Reading</i></span><span class=\"ap-v ok\">300 分</span></p><p class=\"ap-en\">Score bands</p><div class=\"ap-tags\"><span>聽力</span><span>寫作</span><span>閱讀</span></div><div class=\"ap-g\"><b>級數線</b><dl><dt>3 級</dt><dd class=ap-score>120 分</dd><dt>4 級</dt><dd class=ap-score>150 分</dd><dt>5 級</dt><dd>190 分</dd><dt>6 級</dt><dd>230 分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>差幾分 4 級的，寫作最容易拉分。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "備考方法",
+   "官方題目",
+   "免費",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">官方練習 <i>Study TOPIK</i></span><span class=\"ap-v ok\">每天刷</span></p><p class=\"ap-en\">Free practice</p><div class=\"ap-tags\"><span>每日 5 題</span><span>歷屆真題</span><span>機考模擬</span></div><div class=\"ap-g\"><b>官網</b><dl><dt>今日 TOPIK</dt><dd class=ap-yes>每天各卷各部分 5 題</dd><dt>真題</dt><dd>官網公開歷屆試題</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先刷官網真題，熟悉機考介面和時間。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.topik.go.kr"
+    },
+    "more": "<p>TOPIK 官網「STUDY TOPIK」每天提供各卷各部分 5 道樣題，另有口語模擬一整套。</p><p class=\"cd-src\">來源：香港考評局 TOPIK IBT 考生指引；核對日期 2026-12-10。以香港考評局及 TOPIK 官網最新公布為準。</p>"
+   }
+  ],
+  [
+   "備考方法",
+   "寫作拉分",
+   "技巧",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">寫作 <i>Writing tasks 51–54</i></span><span class=\"ap-v tbd\">最難也最值</span></p><p class=\"ap-en\">Writing is the swing</p><div class=\"ap-tags\"><span>51–52 填句</span><span>53 圖表</span><span>54 議論文</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>51–53</dt><dd class=ap-yes>背句型，穩拿分</dd><dt>54</dt><dd>600–700 字議論文，先練結構</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>從 3 級衝 4 級，先把 53、54 題練穩。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "備考方法",
+   "衝刺安排",
+   "計劃",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">衝刺 8 週 <i>8-week plan</i></span><span class=\"ap-v ok\">照表做</span></p><p class=\"ap-en\">Plan</p><div class=\"ap-tags\"><span>前 4 週詞彙語法</span><span>後 4 週真題</span><span>每週一套模擬</span></div><div class=\"ap-g\"><b>節奏</b><dl><dt>第 1–4 週</dt><dd>中級詞彙、語法、聽力精聽</dd><dt>第 5–8 週</dt><dd>每週一套完整真題＋寫作批改</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有人改作文進步最快。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "協助報名",
+   "協助報名",
+   "OTC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">協助報名 <i>Registration help</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">We guide you through it</p><div class=\"ap-tags\"><span>開帳戶</span><span>填表</span><span>核對</span></div><div class=\"ap-g\"><b>OTC 做</b><dl><dt>開帳戶</dt><dd>教你註冊考評局／TOPIK 帳戶</dd><dt>填表</dt><dd>逐欄核對姓名、證件、考卷級別</dd><dt>照片</dt><dd>按規格處理相片</dd></dl></div><div class=\"ap-g\"><b>你做</b><dl><dt>付款</dt><dd class=ap-tbd>本人付報名費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>自己報怕填錯的，我們陪你一起填。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "協助報名",
+   "代報名",
+   "OTC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">代報名 <i>Register on your behalf</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">We register for you</p><div class=\"ap-tags\"><span>授權</span><span>代填代交</span><span>截圖回執</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>授權</dt><dd>簽代辦授權及保密承諾</dd><dt>材料</dt><dd>證件、相片、電郵、想考的場次</dd><dt>代報</dt><dd class=ap-yes>開報首日代填代交，回執截圖給你</dd></dl></div><div class=\"ap-g\"><b>邊界</b><dl><dt>名額</dt><dd class=ap-no>先到先得，不保證搶到</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>人在外地或忙的，交給我們開報第一天就幫你報。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "協助報名",
+   "報名提醒",
+   "OTC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">開報提醒 <i>Reminders</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">We remind you</p><div class=\"ap-tags\"><span>開報提醒</span><span>考前須知</span><span>出分提醒</span></div><div class=\"ap-g\"><b>內容</b><dl><dt>開報</dt><dd>考評局公布後通知你</dd><dt>考前</dt><dd>證件、時間、考場須知</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>把想考的月份告訴我們，開報前提醒你。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務問答",
+   "OTC 幫什麼",
+   "總覽",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務 <i>Services</i></span><span class=\"ap-v ok\">逐項報價</span></p><p class=\"ap-en\">Registration · Prep · Application</p><div class=\"ap-tags\"><span>報名</span><span>備考</span><span>申請</span></div><div class=\"ap-g\"><b>可委託</b><dl><dt>報名</dt><dd>協助報名或代報名</dd><dt>備考</dt><dd>韓語課、寫作批改、模擬</dd><dt>申請</dt><dd>韓國本科、碩士申請</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>收費</dt><dd class=ap-fee>開始前書面報價</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先說想考哪一場、目標幾級，我們給你方案。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-masters-application/"
+    }
+   }
+  ],
+  [
+   "服務問答",
+   "常見問題",
+   "總覽",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看三件事</span></p><p class=\"ap-en\">FAQ</p><div class=\"ap-tags\"><span>場次</span><span>級別</span><span>截止</span></div><div class=\"ap-g\"><b>先問</b><dl><dt>哪一場</dt><dd>按學校截止倒推</dd><dt>考 I 還是 II</dt><dd>申請升學考 II</dd><dt>成績多久</dt><dd>機考 3 週內</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不確定就私訊，我們幫你對截止和場次。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ],
+ "summaryZh": "各國語言助教合集：按大陸、台灣、港澳護照標明能報的西班牙、英國、法國、德國、日本、韓國、美國等項目，附條件、補助與官方連結。"
+}

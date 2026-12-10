@@ -1386,6 +1386,17 @@
   ]
  },
  {
+  "route": "/zh/services/topik-registration/",
+  "slug": "topik-registration",
+  "head": "TOPIK 報考\n香港機考報名與備考",
+  "en": "TOPIK Registration",
+  "items": [
+   "香港考評局報名",
+   "2027 機考日程",
+   "協助報名・代報名"
+  ]
+ },
+ {
   "route": "/zh/services/language-assistant-programmes/",
   "slug": "language-assistant-programmes",
   "head": "各國語言助教\n按護照看能報哪些",
