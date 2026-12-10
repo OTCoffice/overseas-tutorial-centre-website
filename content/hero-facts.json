@@ -5427,5 +5427,11 @@
   {"label": "未點名", "value": "10 種", "note": "OTHM、NCC、T Level、SQA HND", "href": "#othm-l3"},
   {"label": "已點名", "value": "3 種", "note": "國際 A-Level、Pre-U、蘇格蘭", "href": "#ial"},
   {"label": "海外文憑", "value": "3 種", "note": "新加坡理工、美國副學士、DEC", "href": "#sg-poly"}
+ ],
+ "/zh/services/spain-partner-residence": [
+  {"tab": "關係選擇", "value": "關係選擇", "count": "3 項", "note": "結婚、登記、同居一年"},
+  {"tab": "居留申請", "value": "居留申請", "count": "2 項", "note": "五年卡，可工作"},
+  {"tab": "文件準備", "value": "文件準備", "count": "2 項", "note": "海牙認證＋西語"},
+  {"tab": "入籍", "value": "入籍", "count": "1 項", "note": "結婚滿一年可申請"}
  ]
 }
