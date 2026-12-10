@@ -15,3 +15,11 @@ AGENTS.md
 README.md
 build_university_capability_statement.py
 generate-site.js
+
+# The runtime workflow builder is required at build time.
+!scripts/
+scripts/*
+!scripts/build-interview-workflow.mjs
+.swc/
+public/
+node_modules/
