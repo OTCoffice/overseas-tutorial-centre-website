@@ -113,6 +113,14 @@
   "outputDirectory": "public",
   "rewrites": [
     {
+      "source": "/api/client-account/",
+      "destination": "/api/client-auth/?path=account"
+    },
+    {
+      "source": "/api/client-training/",
+      "destination": "/api/study-helper/?training=1"
+    },
+    {
       "source": "/.well-known/workflow/v1/flow",
       "destination": "/api/interview-deadline"
     },
