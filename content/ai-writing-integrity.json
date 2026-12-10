@@ -1,513 +1,581 @@
 {
-  "slug": "ai-writing-integrity",
-  "name": "AI 率與寫作輔導",
-  "sub": "Turnitin AI 偵測・Grammarly 界線・學校政策・保留寫作證據",
-  "summary": "怕 essay 被查 AI 率？真人導師改稿輔導；整理 Turnitin AI 偵測怎樣計分和誤判、Grammarly 哪些功能可用、各校政策、怎樣保留寫作證據，以及被標記後的處理步驟；另有英語寫作輔導與面談準備。",
-  "audience": "海外大學及中學生，特別是英語非母語、擔心 essay 被 AI 偵測誤判的學生。",
-  "items": [
-    [
-      "偵測原理",
-      "AI 分數、誤判與 20% 門檻。"
-    ],
-    [
-      "工具界線",
-      "Grammarly 哪些可用。"
-    ],
-    [
-      "保留證據",
-      "版本紀錄與寫作回放。"
-    ],
-    [
-      "被標記時",
-      "報告、面談與申訴。"
-    ]
+ "slug": "ai-writing-integrity",
+ "name": "AI 率與寫作輔導",
+ "sub": "Turnitin AI 偵測・Grammarly 界線・學校政策・保留寫作證據",
+ "summary": "怕 essay 被查 AI 率？真人導師改稿輔導；整理 Turnitin AI 偵測怎樣計分和誤判、Grammarly 哪些功能可用、各校政策、怎樣保留寫作證據，以及被標記後的處理步驟；另有英語寫作輔導與面談準備。",
+ "audience": "海外大學及中學生，特別是英語非母語、擔心 essay 被 AI 偵測誤判的學生。",
+ "items": [
+  [
+   "偵測原理",
+   "AI 分數、誤判與 20% 門檻。"
   ],
-  "materials": "課程大綱及 AI 規定、作業要求、草稿或版本紀錄、Turnitin 報告（如有）、學校通知（如有）。",
-  "english": "AI WRITING & INTEGRITY",
-  "line": "Turnitin · Grammarly · Academic Integrity",
-  "related": "/zh/services/academic-appeal-support/",
-  "relatedName": "掛科申訴",
-  "relatedLinks": [
-    [
-      "/zh/services/business-english-study-support/",
-      "商業英語"
-    ],
-    [
-      "/zh/services/ielts-coaching/",
-      "雅思課程"
-    ]
+  [
+   "工具界線",
+   "Grammarly 哪些可用。"
   ],
-  "path": "/zh/services/ai-writing-integrity/",
-  "titleZh": "AI 率與寫作輔導｜Turnitin AI 偵測、Grammarly 使用界線與學術誠信｜海外督導 OTC",
-  "shareImageZh": "/assets/social/ai-writing-integrity-share-20261130.png",
-  "socialImageVersion": "v=20261130-us-style",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "updated": "2026-11-30",
-  "socialImageSource": "share-only",
-  "intro": "Turnitin 的 AI 分數和抄襲相似度是兩回事，官方也說 AI 偵測會誤判、不能單憑分數處分學生。本頁整理偵測怎樣計分、Grammarly 哪些功能多數學校容許、各校政策差異，以及最重要的一步：保留寫作過程。按頁籤篩選或搜尋關鍵字；有「詳情」的卡附官方內容中文摘要。OTC 提供真人導師改稿輔導（指出問題、由學生自己改寫）及被標記後的證據整理；不代寫、不代改、不保證分數。核對日期 2026-11-30。",
-  "cards": [
-    [
-      "偵測原理",
-      "AI 分數",
-      "Turnitin",
-      "<p>Turnitin 的 AI 百分比與相似度分數是兩份獨立報告；官方說明 AI 偵測可能誤判，不應作為處分學生的唯一依據。</p>",
-      {
-        "chips": [
-          "AI分數",
-          "相似度"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://guides.turnitin.com/hc/jp/articles/22774058814093"
-        },
-        "more": "<p class=\"cd-source\">來源：Turnitin 指南：AI Writing Report｜核對：2026-11-30</p><p>AI 百分比與相似度（Similarity）分開計算，AI 標示不會出現在相似度報告。</p><p>模型可能把人寫、AI 生成或 AI 改寫的文字判錯，不應作為對學生採取不利行動的唯一依據。</p><p>1%–19% 不顯示具體數字，只顯示星號（*%），表示結果較不可靠。</p>",
-        "id": "topic-0"
-      }
-    ],
-    [
-      "偵測原理",
-      "低於二成",
-      "Turnitin",
-      "<p>AI 分數在 1%–19% 之間時只顯示星號，不給百分比；官方測試發現這個區間誤判較多。</p>",
-      {
-        "chips": [
-          "星號",
-          "誤判"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.turnitin.co.uk/blog/ai-writing-detection-update-from-turnitins-chief-product-officer"
-        },
-        "more": "<p class=\"cd-source\">來源：Turnitin 首席產品官更新｜核對：2026-11-30</p><p>少於 20% 時誤判較多，因此改為顯示星號。</p><p>最低字數由 150 字提高到 300 字。</p><p>調整文章開頭及結尾句子的計算方式以減少誤判。</p>"
-      }
-    ],
-    [
-      "偵測原理",
-      "誤判比率",
-      "Turnitin",
-      "<p>官方稱 AI 內容超過 20% 的文件誤判率低於 1%；但誤判率不是零，老師要按學生和作業情況判斷。</p>",
-      {
-        "chips": [
-          "1%",
-          "專業判斷"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://turnitin.com/blog/understanding-false-positives-within-our-ai-writing-detection-capabilities.html"
-        }
-      }
-    ],
-    [
-      "偵測原理",
-      "只看長文",
-      "Turnitin",
-      "<p>只分析長篇文字；列點、大綱、詩、程式碼或很短的作業不能可靠判斷，所以分數不一定代表整份文件。</p>",
-      {
-        "chips": [
-          "長文",
-          "列點"
-        ]
-      }
-    ],
-    [
-      "偵測原理",
-      "非母語者",
-      "研究",
-      "<p>史丹福研究發現，多款 AI 偵測器把非英語母語者的文章誤判為 AI 的比率偏高；用詞簡單、句式規整的文章較易被標記。</p>",
-      {
-        "chips": [
-          "國際生",
-          "偏差"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://themarkup.org/machine-learning/2023/08/14/ai-detection-tools-falsely-accuse-international-students-of-cheating"
-        }
-      }
-    ],
-    [
-      "工具界線",
-      "基本校對",
-      "Grammarly",
-      "<p>Turnitin 表示 Grammarly 的拼寫、文法、標點修改在多數測試中不會被標成 AI；Grammarly 亦稱這些建議不是生成式 AI。</p>",
-      {
-        "chips": [
-          "拼寫",
-          "標點"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.fastcompany.com/91074029/can-using-grammarly-set-off-ai-detection-software"
-        },
-        "id": "topic-1"
-      }
-    ],
-    [
-      "工具界線",
-      "生成功能",
-      "Grammarly",
-      "<p>改寫整段、調語氣、按提示生成句子等功能屬生成式 AI，不少學校禁止用在計分作業。</p>",
-      {
-        "chips": [
-          "改寫",
-          "生成"
-        ]
-      }
-    ],
-    [
-      "工具界線",
-      "安全範圍",
-      "英國例子",
-      "<p>伯明翰大學：可用 Grammarly 改拼寫、標點和基本文法；進階功能不得用於計分作業。</p>",
-      {
-        "chips": [
-          "可用",
-          "禁用"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://intranet.birmingham.ac.uk/student/libraries/asc/grammarly.aspx"
-        },
-        "more": "<p class=\"cd-source\">來源：University of Birmingham：負責任使用 Grammarly｜核對：2026-11-30</p><p>安全範圍：修正拼寫、標點及基本文法錯誤。</p><p>Grammarly（尤其 Pro）的進階功能超出基本校對，不得用於計分作業。</p><p>由他人或 AI 代為改寫內容、結構或論點，違反學術誠信。</p>"
-      }
-    ],
-    [
-      "工具界線",
-      "全算 AI",
-      "美國例子",
-      "<p>聖母大學把 Grammarly、WordTune 等 AI 編輯工具的修改建議視為 AI 生成文字，要按課程規定使用。</p>",
-      {
-        "chips": [
-          "嚴格",
-          "課程規定"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://honorcode.nd.edu/policy-update-ai-editing-tools-fall-2024/"
-        }
-      }
-    ],
-    [
-      "工具界線",
-      "真實案例",
-      "美國案例",
-      "<p>有學生稱只用 Grammarly 改文法和拼寫，論文被 Turnitin 標記後得零分並留校察看；可見同一工具在不同學校後果差很遠。</p>",
-      {
-        "chips": [
-          "案例",
-          "留校察看"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.fox5atlanta.com/news/grammarly-georgia-college-student-academic-probation-plagiarism-allegations"
-        }
-      }
-    ],
-    [
-      "學校政策",
-      "先查規定",
-      "課程大綱",
-      "<p>每個課程可以有不同 AI 規定：全禁、可用於校對、可用但要聲明。以課程大綱和作業說明為準，不清楚就電郵問老師並保留回覆。</p>",
-      {
-        "chips": [
-          "大綱",
-          "電郵"
-        ],
-        "id": "topic-2"
-      }
-    ],
-    [
-      "學校政策",
-      "羅素集團",
-      "英國",
-      "<p>英國 24 所羅素集團大學 2023 年共同發佈生成式 AI 五項原則，包括培養 AI 素養、確保學術誠信；各校再定細則。</p>",
-      {
-        "chips": [
-          "英國",
-          "五原則"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://russellgroup.ac.uk/news/new-principles-on-use-of-ai-in-education/"
-        }
-      }
-    ],
-    [
-      "學校政策",
-      "停用偵測",
-      "美國",
-      "<p>范德堡大學因可靠性、誤判及透明度問題停用 Turnitin AI 偵測；喬治城、匹茲堡等校亦停用。</p>",
-      {
-        "chips": [
-          "停用",
-          "可靠性"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/"
-        },
-        "more": "<p class=\"cd-source\">來源：Vanderbilt University 公告｜核對：2026-11-30</p><p>測試數月後決定停用 Turnitin AI 偵測。</p><p>以 1% 誤判率計，該校一年 75,000 份論文可能約 750 份被誤標。</p><p>另指出偵測器較易把非英語母語者的文字判為 AI。</p>"
-      }
-    ],
-    [
-      "學校政策",
-      "只作參考",
-      "美國",
-      "<p>喬治亞大學說明分數不能作為違規的定論，老師應看句子層級結果，並與學生過往寫作比較。</p>",
-      {
-        "chips": [
-          "參考",
-          "比較"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://ctl.uga.edu/academic-honesty-and-generative-ai/"
-        }
-      }
-    ],
-    [
-      "學校政策",
-      "聲明用法",
-      "通用",
-      "<p>學校容許用 AI 時，多要求在文末寫明用了甚麼工具、做了甚麼；沒聲明的使用最容易出事。</p>",
-      {
-        "chips": [
-          "聲明",
-          "附錄"
-        ]
-      }
-    ],
-    [
-      "保留證據",
-      "版本紀錄",
-      "Google Docs",
-      "<p>用 Google Docs 或 Word 線上版寫作，系統自動保存版本歷史；被質疑時可以展示逐步寫作過程。</p>",
-      {
-        "chips": [
-          "版本",
-          "時間戳"
-        ],
-        "id": "topic-3"
-      }
-    ],
-    [
-      "保留證據",
-      "寫作回放",
-      "Grammarly",
-      "<p>Grammarly Authorship 可在 Google Docs 和 Word 記錄打字、貼上及 AI 輔助的來源，生成可分享報告；免費版亦可用。</p>",
-      {
-        "chips": [
-          "回放",
-          "報告"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://www.grammarly.com/authorship"
-        }
-      }
-    ],
-    [
-      "保留證據",
-      "草稿筆記",
-      "紙本電子",
-      "<p>保留大綱、閱讀筆記、參考文獻清單、舊草稿和老師回饋；這些比任何偵測分數更能說明是自己寫的。</p>",
-      {
-        "chips": [
-          "大綱",
-          "筆記"
-        ]
-      }
-    ],
-    [
-      "保留證據",
-      "私隱考慮",
-      "爭議",
-      "<p>部分老師要求交版本歷史，也有寫作教師認為這是監控；先看課程是否要求，再決定分享範圍。</p>",
-      {
-        "chips": [
-          "私隱"
-        ],
-        "primary": {
-          "label": "官方說明",
-          "href": "https://edsurge.com/news/2024-12-20-should-instructors-ask-students-to-show-document-histories-to-guard-against-ai-cheating"
-        }
-      }
-    ],
-    [
-      "被標記時",
-      "先別刪檔",
-      "第一步",
-      "<p>收到 AI 疑問通知後，保留所有草稿、版本紀錄和電郵，不要修改或刪除原檔。</p>",
-      {
-        "chips": [
-          "保留",
-          "冷靜"
-        ],
-        "id": "topic-4"
-      }
-    ],
-    [
-      "被標記時",
-      "索取報告",
-      "第二步",
-      "<p>要求學校提供標記段落、使用的工具及指控依據；只有一個百分比不足以構成證據。</p>",
-      {
-        "chips": [
-          "報告",
-          "依據"
-        ]
-      }
-    ],
-    [
-      "被標記時",
-      "口頭說明",
-      "面談",
-      "<p>準備用自己的話解釋論點、資料來源和寫作過程；聽證會常會問你為甚麼這樣寫。</p>",
-      {
-        "chips": [
-          "面談",
-          "聽證"
-        ]
-      }
-    ],
-    [
-      "被標記時",
-      "結果申訴",
-      "申訴",
-      "<p>對判決不服，按校規在限期內提出申訴；OTC 掛科申訴服務協助整理事實陳述與材料。</p>",
-      {
-        "chips": [
-          "申訴",
-          "限期"
-        ],
-        "secondary": {
-          "label": "掛科申訴",
-          "href": "/zh/services/academic-appeal-support/"
-        }
-      }
-    ],
-    [
-      "自己改稿",
-      "讀出來",
-      "自查",
-      "<p>把文章讀出聲，卡住、要換氣的長句通常就是文法或邏輯有問題的地方。</p>",
-      {
-        "chips": [
-          "朗讀"
-        ],
-        "id": "topic-5"
-      }
-    ],
-    [
-      "自己改稿",
-      "常見錯誤",
-      "自查",
-      "<p>國際生常見：主謂一致、冠詞 a/the、時態混用、逗號連句、介詞搭配；列成自己的錯誤清單逐項檢查。</p>",
-      {
-        "chips": [
-          "冠詞",
-          "時態"
-        ]
-      }
-    ],
-    [
-      "自己改稿",
-      "學校資源",
-      "免費",
-      "<p>多數大學有寫作中心、Academic Skills 或語言中心，提供一對一寫作諮詢，屬學校認可的協助。</p>",
-      {
-        "chips": [
-          "寫作中心",
-          "免費"
-        ]
-      }
-    ],
-    [
-      "OTC服務",
-      "人工改稿",
-      "服務",
-      "<p>真人英語導師一對一看你的 essay，標出文法錯誤和模板化、容易被誤判的句式，講解原因，再由你用自己的話改寫；改寫過程留在版本紀錄。不代寫、不保證 AI 分數。</p>",
-      {
-        "chips": [
-          "真人導師",
-          "自己改寫"
-        ],
-        "secondary": {
-          "label": "收費標準",
-          "href": "/zh/application-fees/"
-        },
-        "id": "topic-6"
-      }
-    ],
-    [
-      "OTC服務",
-      "文法講解",
-      "服務",
-      "<p>逐段解釋文法、用詞和句子銜接問題，整理個人錯誤清單，下一篇自己避開。</p>",
-      {
-        "chips": [
-          "文法",
-          "錯誤清單"
-        ]
-      }
-    ],
-    [
-      "OTC服務",
-      "政策解讀",
-      "服務",
-      "<p>協助看懂課程和學校的 AI 及校對工具規定，整理可用與不可用的範圍。</p>",
-      {
-        "chips": [
-          "政策",
-          "清單"
-        ]
-      }
-    ],
-    [
-      "OTC服務",
-      "證據整理",
-      "服務",
-      "<p>被標記或收到調查通知時，協助整理寫作時間線、版本紀錄及說明稿，並準備面談。</p>",
-      {
-        "chips": [
-          "時間線",
-          "面談"
-        ],
-        "secondary": {
-          "label": "掛科申訴",
-          "href": "/zh/services/academic-appeal-support/"
-        }
-      }
-    ],
-    [
-      "常見問題",
-      "自己寫都中",
-      "問答",
-      "<p>有可能。AI 偵測會誤判，特別是非母語者寫的簡單句子；所以保留寫作過程比追求低分數更重要。</p>",
-      {
-        "chips": [],
-        "id": "topic-7"
-      }
-    ],
-    [
-      "常見問題",
-      "可否降分",
-      "問答",
-      "<p>不建議用改寫工具或找人代改：改出來的常更不通順，代改本身亦違反校規。較穩的是由導師指出問題、自己改寫，並保留過程。</p>",
-      {
-        "chips": []
-      }
-    ],
-    [
-      "常見問題",
-      "問老師",
-      "問答",
-      "<p>可以。直接電郵問老師「拼寫文法檢查可否用 Grammarly」，有書面回覆最穩陣。</p>",
-      {
-        "chips": []
-      }
-    ]
+  [
+   "保留證據",
+   "版本紀錄與寫作回放。"
   ],
-  "summaryZh": "怕 essay 被查 AI 率？真人導師改稿輔導；整理 Turnitin AI 偵測怎樣計分和誤判、Grammarly 哪些功能可用、各校政策、怎樣保留寫作證據，以及被標記後的處理步驟；另有英語寫作輔導與面談準備。"
+  [
+   "被標記時",
+   "報告、面談與申訴。"
+  ]
+ ],
+ "materials": "課程大綱及 AI 規定、作業要求、草稿或版本紀錄、Turnitin 報告（如有）、學校通知（如有）。",
+ "english": "AI WRITING & INTEGRITY",
+ "line": "Turnitin · Grammarly · Academic Integrity",
+ "related": "/zh/services/academic-appeal-support/",
+ "relatedName": "掛科申訴",
+ "relatedLinks": [
+  [
+   "/zh/services/business-english-study-support/",
+   "商業英語"
+  ],
+  [
+   "/zh/services/ielts-coaching/",
+   "雅思課程"
+  ]
+ ],
+ "path": "/zh/services/ai-writing-integrity/",
+ "titleZh": "AI 率與寫作輔導｜Turnitin AI 偵測、Grammarly 使用界線與學術誠信｜海外督導 OTC",
+ "shareImageZh": "/assets/social/ai-writing-integrity-share-20261130.png",
+ "socialImageVersion": "v=20261130-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-11-30",
+ "socialImageSource": "share-only",
+ "intro": "Turnitin 的 AI 分數和抄襲相似度是兩回事，官方也說 AI 偵測會誤判、不能單憑分數處分學生。本頁整理偵測怎樣計分、Grammarly 哪些功能多數學校容許、各校政策差異（含港大、中大、理大、浸大），以及最重要的一步：保留寫作過程。按頁籤篩選或搜尋關鍵字；有「詳情」的卡附官方內容中文摘要。OTC 提供真人導師改稿輔導（指出問題、由學生自己改寫）及被標記後的證據整理；不代寫、不代改、不保證分數。核對日期 2026-11-30；香港院校 2026-12-10。",
+ "cards": [
+  [
+   "偵測原理",
+   "AI 分數",
+   "Turnitin",
+   "<p>Turnitin 的 AI 百分比與相似度分數是兩份獨立報告；官方說明 AI 偵測可能誤判，不應作為處分學生的唯一依據。</p>",
+   {
+    "chips": [
+     "AI分數",
+     "相似度"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://guides.turnitin.com/hc/jp/articles/22774058814093"
+    },
+    "more": "<p class=\"cd-source\">來源：Turnitin 指南：AI Writing Report｜核對：2026-11-30</p><p>AI 百分比與相似度（Similarity）分開計算，AI 標示不會出現在相似度報告。</p><p>模型可能把人寫、AI 生成或 AI 改寫的文字判錯，不應作為對學生採取不利行動的唯一依據。</p><p>1%–19% 不顯示具體數字，只顯示星號（*%），表示結果較不可靠。</p>",
+    "id": "topic-0"
+   }
+  ],
+  [
+   "偵測原理",
+   "低於二成",
+   "Turnitin",
+   "<p>AI 分數在 1%–19% 之間時只顯示星號，不給百分比；官方測試發現這個區間誤判較多。</p>",
+   {
+    "chips": [
+     "星號",
+     "誤判"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.turnitin.co.uk/blog/ai-writing-detection-update-from-turnitins-chief-product-officer"
+    },
+    "more": "<p class=\"cd-source\">來源：Turnitin 首席產品官更新｜核對：2026-11-30</p><p>少於 20% 時誤判較多，因此改為顯示星號。</p><p>最低字數由 150 字提高到 300 字。</p><p>調整文章開頭及結尾句子的計算方式以減少誤判。</p>"
+   }
+  ],
+  [
+   "偵測原理",
+   "誤判比率",
+   "Turnitin",
+   "<p>官方稱 AI 內容超過 20% 的文件誤判率低於 1%；但誤判率不是零，老師要按學生和作業情況判斷。</p>",
+   {
+    "chips": [
+     "1%",
+     "專業判斷"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://turnitin.com/blog/understanding-false-positives-within-our-ai-writing-detection-capabilities.html"
+    }
+   }
+  ],
+  [
+   "偵測原理",
+   "只看長文",
+   "Turnitin",
+   "<p>只分析長篇文字；列點、大綱、詩、程式碼或很短的作業不能可靠判斷，所以分數不一定代表整份文件。</p>",
+   {
+    "chips": [
+     "長文",
+     "列點"
+    ]
+   }
+  ],
+  [
+   "偵測原理",
+   "非母語者",
+   "研究",
+   "<p>史丹福研究發現，多款 AI 偵測器把非英語母語者的文章誤判為 AI 的比率偏高；用詞簡單、句式規整的文章較易被標記。</p>",
+   {
+    "chips": [
+     "國際生",
+     "偏差"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://themarkup.org/machine-learning/2023/08/14/ai-detection-tools-falsely-accuse-international-students-of-cheating"
+    }
+   }
+  ],
+  [
+   "工具界線",
+   "基本校對",
+   "Grammarly",
+   "<p>Turnitin 表示 Grammarly 的拼寫、文法、標點修改在多數測試中不會被標成 AI；Grammarly 亦稱這些建議不是生成式 AI。</p>",
+   {
+    "chips": [
+     "拼寫",
+     "標點"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.fastcompany.com/91074029/can-using-grammarly-set-off-ai-detection-software"
+    },
+    "id": "topic-1"
+   }
+  ],
+  [
+   "工具界線",
+   "生成功能",
+   "Grammarly",
+   "<p>改寫整段、調語氣、按提示生成句子等功能屬生成式 AI，不少學校禁止用在計分作業。</p>",
+   {
+    "chips": [
+     "改寫",
+     "生成"
+    ]
+   }
+  ],
+  [
+   "工具界線",
+   "安全範圍",
+   "英國例子",
+   "<p>伯明翰大學：可用 Grammarly 改拼寫、標點和基本文法；進階功能不得用於計分作業。</p>",
+   {
+    "chips": [
+     "可用",
+     "禁用"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://intranet.birmingham.ac.uk/student/libraries/asc/grammarly.aspx"
+    },
+    "more": "<p class=\"cd-source\">來源：University of Birmingham：負責任使用 Grammarly｜核對：2026-11-30</p><p>安全範圍：修正拼寫、標點及基本文法錯誤。</p><p>Grammarly（尤其 Pro）的進階功能超出基本校對，不得用於計分作業。</p><p>由他人或 AI 代為改寫內容、結構或論點，違反學術誠信。</p>"
+   }
+  ],
+  [
+   "工具界線",
+   "全算 AI",
+   "美國例子",
+   "<p>聖母大學把 Grammarly、WordTune 等 AI 編輯工具的修改建議視為 AI 生成文字，要按課程規定使用。</p>",
+   {
+    "chips": [
+     "嚴格",
+     "課程規定"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://honorcode.nd.edu/policy-update-ai-editing-tools-fall-2024/"
+    }
+   }
+  ],
+  [
+   "工具界線",
+   "真實案例",
+   "美國案例",
+   "<p>有學生稱只用 Grammarly 改文法和拼寫，論文被 Turnitin 標記後得零分並留校察看；可見同一工具在不同學校後果差很遠。</p>",
+   {
+    "chips": [
+     "案例",
+     "留校察看"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.fox5atlanta.com/news/grammarly-georgia-college-student-academic-probation-plagiarism-allegations"
+    }
+   }
+  ],
+  [
+   "學校政策",
+   "先查規定",
+   "課程大綱",
+   "<p>每個課程可以有不同 AI 規定：全禁、可用於校對、可用但要聲明。以課程大綱和作業說明為準，不清楚就電郵問老師並保留回覆。</p>",
+   {
+    "chips": [
+     "大綱",
+     "電郵"
+    ],
+    "id": "topic-2"
+   }
+  ],
+  [
+   "學校政策",
+   "中大全禁",
+   "香港",
+   "<p>中大預設是「方法一」：所有作業禁止用任何 AI 工具，除非老師在課程大綱寫明可用；未經許可使用按抄襲處理，嚴重可被退學。</p>",
+   {
+    "chips": [
+     "預設全禁",
+     "可退學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aqs.cuhk.edu.hk/documents/A-guide-for-students_use-of-AI-tools.pdf"
+    },
+    "more": "<p class=\"cd-source\">來源：香港中文大學《Use of AI Tools in Teaching, Learning and Assessments – A Guide for Students》、社會科學院《Honesty in Academic Work》｜核對：2026-12-10</p><p>原則上學生不得用任何 AI 工具完成作業；各課程可選方法一（預設，全禁）、方法二（事先獲准才可用）等。</p><p>未經授權或不當使用 AI 視同學術不誠實；中大對學術不誠實採零容忍，處分可包括降低畢業榮譽級別以至終止學籍。</p>"
+   }
+  ],
+  [
+   "學校政策",
+   "理大註明",
+   "香港",
+   "<p>理大容許在課外作業用 AI，但要按學術規範註明；叫 AI 代寫等同請人代寫，把 AI 內容當自己作品交上去屬學術不誠實，會受紀律處分。</p>",
+   {
+    "chips": [
+     "可用要註明",
+     "代寫算作弊"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/ar/docdrive/polyu-students/Student-guide-on-the-use-of-GenAI-revised-260105.pdf"
+    },
+    "more": "<p class=\"cd-source\">來源：香港理工大學《Guidelines for Students on the Use of Generative Artificial Intelligence》（2026-01 修訂）｜核對：2026-12-10</p><p>學生使用生成式 AI 須按學術慣例註明；請 AI 完成作業如同請他人代做，抄錄 AI 內容如同抄襲他人作品，均屬作弊。</p><p>任課老師可限制使用；不准用 AI 的作業若交出 AI 內容，屬學術不誠實並受紀律處分。部分作業須簽榮譽聲明。</p>"
+   }
+  ],
+  [
+   "學校政策",
+   "港大按課",
+   "香港",
+   "<p>港大按課程決定可用範圍，老師須在作業說明寫清楚；把 AI 生成內容當作自己的獨立作品、或未聲明使用，按校規屬學術失當，可被紀律處分。</p>",
+   {
+    "chips": [
+     "按課程",
+     "未聲明違規"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://talic.hku.hk/innovation/ai-ethics/core-principles"
+    },
+    "more": "<p class=\"cd-source\">來源：香港大學教與學創新中心《Academic Integrity and University-wide Core Principles for Using AI》、理學院學術操守說明｜核對：2026-12-10</p><p>老師須清楚說明每份作業可接受的 AI 用法。</p><p>誤用 AI 或把 AI 生成內容當作自己的獨立作品，按港大規例屬學術失當，可能引致紀律處分。</p>"
+   }
+  ],
+  [
+   "學校政策",
+   "浸大申報",
+   "香港",
+   "<p>浸大要求學生在作業申報 AI 用法（用了甚麼工具、怎樣用）；偵測工具只輔助老師判斷，老師另用多種方法核查。</p>",
+   {
+    "chips": [
+     "須申報",
+     "偵測只輔助"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ar.hkbu.edu.hk/f/upload/6036/GenAI_Advisory_Guidelines__Summarised_version_for_students__2025.pdf"
+    },
+    "more": "<p class=\"cd-source\">來源：香港浸會大學《Advisory Guidelines Pertaining to the Use of Generative AI Tools in Assessed Assignment Tasks》學生版（2025 夏）｜核對：2026-12-10</p><p>學生須在作業中申報 AI 使用，說明用了甚麼工具及用途。</p><p>AI 偵測工具可輔助、但不能取代老師的專業判斷；老師會用多種方法識別學術失當。</p>"
+   }
+  ],
+  [
+   "學校政策",
+   "羅素集團",
+   "英國",
+   "<p>英國 24 所羅素集團大學 2023 年共同發佈生成式 AI 五項原則，包括培養 AI 素養、確保學術誠信；各校再定細則。</p>",
+   {
+    "chips": [
+     "英國",
+     "五原則"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://russellgroup.ac.uk/news/new-principles-on-use-of-ai-in-education/"
+    }
+   }
+  ],
+  [
+   "學校政策",
+   "停用偵測",
+   "美國",
+   "<p>范德堡大學因可靠性、誤判及透明度問題停用 Turnitin AI 偵測；喬治城、匹茲堡等校亦停用。</p>",
+   {
+    "chips": [
+     "停用",
+     "可靠性"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.vanderbilt.edu/brightspace/2023/08/16/guidance-on-ai-detection-and-why-were-disabling-turnitins-ai-detector/"
+    },
+    "more": "<p class=\"cd-source\">來源：Vanderbilt University 公告｜核對：2026-11-30</p><p>測試數月後決定停用 Turnitin AI 偵測。</p><p>以 1% 誤判率計，該校一年 75,000 份論文可能約 750 份被誤標。</p><p>另指出偵測器較易把非英語母語者的文字判為 AI。</p>"
+   }
+  ],
+  [
+   "學校政策",
+   "只作參考",
+   "美國",
+   "<p>喬治亞大學說明分數不能作為違規的定論，老師應看句子層級結果，並與學生過往寫作比較。</p>",
+   {
+    "chips": [
+     "參考",
+     "比較"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ctl.uga.edu/academic-honesty-and-generative-ai/"
+    }
+   }
+  ],
+  [
+   "學校政策",
+   "聲明用法",
+   "通用",
+   "<p>學校容許用 AI 時，多要求在文末寫明用了甚麼工具、做了甚麼；沒聲明的使用最容易出事。</p>",
+   {
+    "chips": [
+     "聲明",
+     "附錄"
+    ]
+   }
+  ],
+  [
+   "保留證據",
+   "版本紀錄",
+   "Google Docs",
+   "<p>用 Google Docs 或 Word 線上版寫作，系統自動保存版本歷史；被質疑時可以展示逐步寫作過程。</p>",
+   {
+    "chips": [
+     "版本",
+     "時間戳"
+    ],
+    "id": "topic-3"
+   }
+  ],
+  [
+   "保留證據",
+   "寫作回放",
+   "Grammarly",
+   "<p>Grammarly Authorship 可在 Google Docs 和 Word 記錄打字、貼上及 AI 輔助的來源，生成可分享報告；免費版亦可用。</p>",
+   {
+    "chips": [
+     "回放",
+     "報告"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.grammarly.com/authorship"
+    }
+   }
+  ],
+  [
+   "保留證據",
+   "草稿筆記",
+   "紙本電子",
+   "<p>保留大綱、閱讀筆記、參考文獻清單、舊草稿和老師回饋；這些比任何偵測分數更能說明是自己寫的。</p>",
+   {
+    "chips": [
+     "大綱",
+     "筆記"
+    ]
+   }
+  ],
+  [
+   "保留證據",
+   "私隱考慮",
+   "爭議",
+   "<p>部分老師要求交版本歷史，也有寫作教師認為這是監控；先看課程是否要求，再決定分享範圍。</p>",
+   {
+    "chips": [
+     "私隱"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://edsurge.com/news/2024-12-20-should-instructors-ask-students-to-show-document-histories-to-guard-against-ai-cheating"
+    }
+   }
+  ],
+  [
+   "被標記時",
+   "先別刪檔",
+   "第一步",
+   "<p>收到 AI 疑問通知後，保留所有草稿、版本紀錄和電郵，不要修改或刪除原檔。</p>",
+   {
+    "chips": [
+     "保留",
+     "冷靜"
+    ],
+    "id": "topic-4"
+   }
+  ],
+  [
+   "被標記時",
+   "索取報告",
+   "第二步",
+   "<p>要求學校提供標記段落、使用的工具及指控依據；只有一個百分比不足以構成證據。</p>",
+   {
+    "chips": [
+     "報告",
+     "依據"
+    ]
+   }
+  ],
+  [
+   "被標記時",
+   "口頭說明",
+   "面談",
+   "<p>準備用自己的話解釋論點、資料來源和寫作過程；聽證會常會問你為甚麼這樣寫。</p>",
+   {
+    "chips": [
+     "面談",
+     "聽證"
+    ]
+   }
+  ],
+  [
+   "被標記時",
+   "結果申訴",
+   "申訴",
+   "<p>對判決不服，按校規在限期內提出申訴；OTC 掛科申訴服務協助整理事實陳述與材料。</p>",
+   {
+    "chips": [
+     "申訴",
+     "限期"
+    ],
+    "secondary": {
+     "label": "掛科申訴",
+     "href": "/zh/services/academic-appeal-support/"
+    }
+   }
+  ],
+  [
+   "自己改稿",
+   "讀出來",
+   "自查",
+   "<p>把文章讀出聲，卡住、要換氣的長句通常就是文法或邏輯有問題的地方。</p>",
+   {
+    "chips": [
+     "朗讀"
+    ],
+    "id": "topic-5"
+   }
+  ],
+  [
+   "自己改稿",
+   "常見錯誤",
+   "自查",
+   "<p>國際生常見：主謂一致、冠詞 a/the、時態混用、逗號連句、介詞搭配；列成自己的錯誤清單逐項檢查。</p>",
+   {
+    "chips": [
+     "冠詞",
+     "時態"
+    ]
+   }
+  ],
+  [
+   "自己改稿",
+   "學校資源",
+   "免費",
+   "<p>多數大學有寫作中心、Academic Skills 或語言中心，提供一對一寫作諮詢，屬學校認可的協助。</p>",
+   {
+    "chips": [
+     "寫作中心",
+     "免費"
+    ]
+   }
+  ],
+  [
+   "OTC服務",
+   "人工改稿",
+   "服務",
+   "<p>真人英語導師一對一看你的 essay，標出文法錯誤和模板化、容易被誤判的句式，講解原因，再由你用自己的話改寫；改寫過程留在版本紀錄。不代寫、不保證 AI 分數。</p>",
+   {
+    "chips": [
+     "真人導師",
+     "自己改寫"
+    ],
+    "secondary": {
+     "label": "收費標準",
+     "href": "/zh/application-fees/"
+    },
+    "id": "topic-6"
+   }
+  ],
+  [
+   "OTC服務",
+   "文法講解",
+   "服務",
+   "<p>逐段解釋文法、用詞和句子銜接問題，整理個人錯誤清單，下一篇自己避開。</p>",
+   {
+    "chips": [
+     "文法",
+     "錯誤清單"
+    ]
+   }
+  ],
+  [
+   "OTC服務",
+   "政策解讀",
+   "服務",
+   "<p>協助看懂課程和學校的 AI 及校對工具規定，整理可用與不可用的範圍。</p>",
+   {
+    "chips": [
+     "政策",
+     "清單"
+    ]
+   }
+  ],
+  [
+   "OTC服務",
+   "證據整理",
+   "服務",
+   "<p>被標記或收到調查通知時，協助整理寫作時間線、版本紀錄及說明稿，並準備面談。</p>",
+   {
+    "chips": [
+     "時間線",
+     "面談"
+    ],
+    "secondary": {
+     "label": "掛科申訴",
+     "href": "/zh/services/academic-appeal-support/"
+    }
+   }
+  ],
+  [
+   "常見問題",
+   "自己寫都中",
+   "問答",
+   "<p>有可能。AI 偵測會誤判，特別是非母語者寫的簡單句子；所以保留寫作過程比追求低分數更重要。</p>",
+   {
+    "chips": [],
+    "id": "topic-7"
+   }
+  ],
+  [
+   "常見問題",
+   "可否降分",
+   "問答",
+   "<p>不建議用改寫工具或找人代改：改出來的常更不通順，代改本身亦違反校規。較穩的是由導師指出問題、自己改寫，並保留過程。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "問老師",
+   "問答",
+   "<p>可以。直接電郵問老師「拼寫文法檢查可否用 Grammarly」，有書面回覆最穩陣。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ],
+ "summaryZh": "怕 essay 被查 AI 率？真人導師改稿輔導；整理 Turnitin AI 偵測怎樣計分和誤判、Grammarly 哪些功能可用、各校政策、怎樣保留寫作證據，以及被標記後的處理步驟；另有英語寫作輔導與面談準備。"
 }
