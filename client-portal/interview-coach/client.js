@@ -1,11 +1,12 @@
 const $ = id => document.getElementById(id);
 const start = $('start'), finish = $('finish'), stop = $('stop');
 const status = $('status'), consent = $('consent'), audio = $('audio');
-const endpoint = '/api/interview-coach';
+const deviceTest = typeof location!=='undefined' && new URLSearchParams(location.search).get('device-test')==='1';
+const endpoint = deviceTest?'/api/interview-coach/?deviceTest=1':'/api/interview-coach';
 let attempt, pending = false, eligible = false, accessRequest = 0;
 
 function controls() {
-  start.disabled = !eligible || pending || !!attempt || !consent.checked || window.otcReview?.busy() || (window.otcPlan && !window.otcPlan.allowed());
+  start.disabled = !eligible || pending || !!attempt || !consent.checked || window.otcReview?.busy() || (!deviceTest && window.otcPlan && !window.otcPlan.allowed());
   finish.disabled = !attempt?.started || attempt.feedbackRequested || attempt.responding;
   stop.disabled = !attempt;
   consent.disabled = pending || !!attempt;
@@ -25,15 +26,15 @@ async function refresh(preserveStatus = false) {
       ? '已登入：'+auth.user.email+'，無需再次登入。' : '尚未登入，請使用客戶中心帳戶登入。';
     if (!signedIn) throw Error('請先登入客戶中心。');
     if (!auth.user.emailVerified) throw Error('請先完成電郵驗證，無需重新註冊。');
-    await window.otcPlan?.refresh();
+    if(!deviceTest)await window.otcPlan?.refresh();
     const response = await fetch(endpoint, {cache: 'no-store'});
     const data = await response.json();
     if (request !== accessRequest) return;
     if (!response.ok) throw Error(response.status===403 ? '面試次數尚未分配，請等待 OTC 按註冊電郵開通。老師可直接使用下方的覆核清單。' : data.error || 'Access unavailable.');
     eligible = data.remaining > 0 && data.voiceConfigured;
-    $('credits').textContent = data.remaining + ' practice credit(s) available';
+    $('credits').textContent = data.remaining + (deviceTest?' 次語音短測可用（每日 3 次，UTC 午夜重設）；不扣正式次數':' practice credit(s) available');
     if (!preserveStatus && !attempt) status.textContent = data.voiceConfigured
-      ? (data.remaining ? 'Ready to practise.' : 'No practice credits remain.') : 'Voice is not configured.';
+      ? (data.remaining ? (deviceTest?'短測已準備好，不受預約時段限制。':'Ready to practise.') : (deviceTest?'今日語音短測已用完；UTC 午夜重設，正式次數保留。':'No practice credits remain.')) : 'Voice is not configured.';
   } catch (error) {
     if (request !== accessRequest) return;
     eligible = false;
@@ -52,7 +53,8 @@ function cleanup(session, message, refreshAccess = true) {
   session.cancelled = true;
   session.abort.abort();
   window.otcReview?.end(session);
-  window.otcPlan?.end(session);
+  if(deviceTest&&session.sessionId)fetch('/api/interview-coach/?lifecycle=1',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:session.sessionId}),keepalive:true}).catch(()=>{});
+  else window.otcPlan?.end(session);
   clearInterval(session.timer);
   clearTimeout(session.feedbackTimeout);
   session.stream?.getTracks().forEach(track => track.stop());
@@ -73,7 +75,7 @@ function requestFeedback() {
   status.textContent = 'Requesting final feedback…';
   controls();
   send(session, {type: 'conversation.item.create', item: {type: 'message', role: 'user', content: [
-    {type: 'input_text', text: 'End the mock interview now. Give qualitative feedback only, with one observed strength and two preparation priorities. Do not give any scores or assess unanswered follow-ups.'}
+    {type: 'input_text', text: deviceTest?'End the equipment short test now. Briefly confirm only the replies you actually heard. Ask the user to end, save and check playback. Do not score or claim recording success.':'End the mock interview now. Give qualitative feedback only, with one observed strength and two preparation priorities. Do not give any scores or assess unanswered follow-ups.'}
   ]}});
   send(session, {type: 'response.create'});
   session.feedbackTimeout = setTimeout(() => cleanup(session, 'Feedback time complete. Session disconnected.'), 120000);
@@ -82,8 +84,8 @@ function requestFeedback() {
 function tick(session) {
   const seconds = Math.max(0, Math.ceil((session.deadline - Date.now()) / 1000));
   $('clock').textContent = String(Math.floor(seconds / 60)).padStart(2, '0') + ':' + String(seconds % 60).padStart(2, '0');
-  if(session.sessionId&&seconds<=120&&!session.feedbackRequested)requestFeedback();
-  if(!seconds&&session.sessionId){cleanup(session,'預約時段已結束，正在保存復盤。');return;}
+  if(session.sessionId&&seconds<=(deviceTest?20:120)&&!session.feedbackRequested)requestFeedback();
+  if(!seconds&&session.sessionId){cleanup(session,deviceTest?'短測已結束，正在保存；正式次數未扣除。':'預約時段已結束，正在保存復盤。');return;}
   if (!seconds) {
     session.timeComplete = true;
     clearInterval(session.timer);
@@ -92,7 +94,7 @@ function tick(session) {
 }
 
 async function connect() {
-  if (!eligible || pending || attempt || !consent.checked || window.otcReview?.busy() || (window.otcPlan && !window.otcPlan.allowed())) return;
+  if (!eligible || pending || attempt || !consent.checked || window.otcReview?.busy() || (!deviceTest && window.otcPlan && !window.otcPlan.allowed())) return;
   const session = {abort: new AbortController(), cancelled: false, started: false, responding: false, feedbackRequested: false};
   attempt = session;
   pending = true;
@@ -122,10 +124,10 @@ async function connect() {
       session.started = true;
       window.otcReview?.start(session);
       session.responding = true;
-      session.deadline ||= Date.now() + 30 * 60000;
+      session.deadline ||= Date.now() + (deviceTest?3:30) * 60000;
       session.timer = setInterval(() => tick(session), 1000);
       tick(session);
-      status.textContent = 'Interview connected. Speak when the examiner asks a question.';
+      status.textContent = deviceTest?'短測已連線，請回答兩條簡短問題；完成後按「結束並保存短測」。':'Interview connected. Speak when the examiner asks a question.';
       controls();
       send(session, {type: 'response.create'});
     };
@@ -163,7 +165,7 @@ async function connect() {
     session.reviewId=data.reviewId;session.sessionId=data.sessionId;
     if(data.deadline&&data.serverNow)session.deadline=Date.now()+Math.max(0,new Date(data.deadline)-new Date(data.serverNow));
     await pc.setRemoteDescription({type: 'answer', sdp: data.sdp});
-    if (!session.cancelled) $('credits').textContent = data.remaining + ' practice credit(s) remaining';
+    if (!session.cancelled) $('credits').textContent = data.remaining + (deviceTest?' 次語音短測餘額；正式次數未扣除':' practice credit(s) remaining');
   } catch (error) {
     if (!session.cancelled) cleanup(session, error.message || 'Unable to connect.');
   } finally {

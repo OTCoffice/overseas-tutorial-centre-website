@@ -1,5 +1,6 @@
 const $=id=>document.getElementById(id);
-const endpoint='/api/interview-coach/?review=1';
+const deviceTest=new URLSearchParams(location.search).get('device-test')==='1';
+const endpoint='/api/interview-coach/?review=1'+(deviceTest?'&deviceReview=1':'');
 let selected, retry, backupUrls=[], objectUrls=[], recording, viewVersion=0;
 async function api(body,query=''){
  const r=await fetch(endpoint+(query?'&'+query.slice(1):''),body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'});
@@ -17,9 +18,9 @@ async function list(queue=false){
  $('credit-management').hidden=!data.admin;
  $('plan-management').hidden=!data.admin;
  if(!data.sessions.length)node('p',queue?'目前沒有學生提交的覆核。':'還沒有保存的面試。請在開始前勾選錄音與復盤。',$('review-list'));
- for(const s of data.sessions){
+ for(const s of data.sessions.filter(s=>deviceTest?String(s.mode).startsWith('device-test-'):!String(s.mode).startsWith('device-test-'))){
   const row=node('div',undefined,$('review-list'));row.className='review-row';
-  button(new Date(s.created_at).toLocaleString()+' · '+(s.parent_id?'重答練習':'模擬面試'),row,()=>open(s.id));
+  button(new Date(s.created_at).toLocaleString()+' · '+(String(s.mode).startsWith('device-test-')?'設備短測':s.parent_id?'重答練習':'模擬面試'),row,()=>open(s.id));
   node('span',s.reviewed_at?'老師已覆核':s.review_requested?'待老師覆核':s.ended?'已保存':'保存中／未完成',row);
  }
 }
@@ -34,7 +35,7 @@ async function play(data,target){
 async function open(id){
  const version=++viewVersion;const data=await api(null,'?id='+id);if(version!==viewVersion)return;
  clearUrls();selected=id;const s=data.session,pane=$('review-detail');pane.replaceChildren();
- node('h3',new Date(s.created_at).toLocaleString()+' 面試復盤',pane);
+ node('h3',new Date(s.created_at).toLocaleString()+(deviceTest?' 設備短測復盤':' 面試復盤'),pane);
  node('p','保存至 '+new Date(s.expires_at).toLocaleString()+'。自動字幕可能有誤，請以錄音核對。',pane);
  node('h3','1. 錄音回放',pane);const audioPane=node('div',undefined,pane);let player;
  button('載入錄音',audioPane,async()=>{if(player)return;player=await play(data,audioPane)});
@@ -53,15 +54,16 @@ async function open(id){
  if(data.owner&&s.ended&&s.analysis_state==='none')button('生成逐題建議',pane,async()=>{notice('正在生成，請勿重複提交…');await api({id,action:'analyse'});await open(id);notice('逐題建議已保存，請核對引用的回答。')});
  if(['pending','failed'].includes(s.analysis_state))node('p',s.analysis_state==='pending'?'AI 復盤處理中。稍後重新開啟；如一直未完成，請聯絡 OTC。':'AI 復盤未完成，請交由老師覆核。系統不會自動再次收費提交。',pane);
  if(s.analysis){node('p',s.analysis.summary,pane);for(const item of s.analysis.questions){const d=node('article',undefined,pane);d.className='review-turn';node('h4',item.question,d);for(const [label,key]of [['回答依據','evidence'],['已有優點','strength'],['改善重點','improvement'],['練習方法','practice'],['表達示例，請確認真實經歷','example']]){node('strong',label,d);node('p',item[key],d);}
-  if(data.owner)button('重答這一題',d,()=>chooseRetry(s,item.question));
+  if(data.owner&&!deviceTest)button('重答這一題',d,()=>chooseRetry(s,item.question));
  }}
- node('h3','4. 重答與比較',pane);
+ if(!deviceTest){node('h3','4. 重答與比較',pane);
  node('p','選一道題重新進行語音練習。新一輪使用一個面試次數；保存後可對照兩輪回答，並生成文字比較。',pane);
  if(data.owner)for(const t of s.turns.filter(t=>t.role==='examiner').slice(0,12))button('練習：'+t.text.slice(0,75),pane,()=>chooseRetry(s,t.text));
  if(s.parent_id)button('查看原面試',pane,()=>open(s.parent_id));
  const children=await api();if(version!==viewVersion)return;
  for(const child of children.sessions.filter(x=>x.parent_id===id))button('查看重答 '+new Date(child.created_at).toLocaleString(),pane,()=>open(child.id));
- node('h3','5. 老師覆核',pane);
+ }
+ node('h3',deviceTest?'支援與老師覆核':'5. 老師覆核',pane);
  if(s.teacher_note){node('p','老師意見（'+new Date(s.reviewed_at).toLocaleString()+'）',pane);node('p',s.teacher_note,pane);}
  else node('p',s.review_requested?'已提交覆核，等待老師處理。老師意見由真人填寫，系統不會自動假設已覆核。':'提交後，獲授權的 OTC 老師可查看本輪錄音、字幕和 AI 建議。覆核時間請與 OTC 約定。',pane);
  if(data.owner&&s.ended)button(s.review_requested?'撤回老師存取':'同意並提交老師',pane,async()=>{await api({id,action:s.review_requested?'withdraw':'request-teacher'});await open(id);await list()});

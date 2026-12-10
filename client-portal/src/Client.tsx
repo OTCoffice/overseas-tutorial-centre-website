@@ -11,13 +11,13 @@ import {Profile} from './Profile';
 import {clientEntry} from '../../lib/client-entry.mjs';
 import {intakeQuestions} from '../../lib/client-intake.mjs';
 import {applicationStages,stageForStatus} from '../../lib/client-progress.mjs';
-const tabs=['我的首頁','面試輔導','全球目的地','申請工作台','個人資料','申請項目','待辦與日期','文件中心','服務與費用','發票與付款','顧問訊息'];
+const tabs=['我的首頁','面試輔導','設備短測','全球目的地','申請工作台','個人資料','申請項目','待辦與日期','文件中心','服務與費用','發票與付款','顧問訊息'];
 export default function Client({account}:{account:any}){
  const [cases,setCases]=useState<any[]>([]),[selected,setSelected]=useState(''),[create,setCreate]=useState(!!clientEntry(location.search)),[createDestination,setCreateDestination]=useState(''),[section,setSection]=useState('我的首頁'),[step,setStep]=useState(0),[messageDraft,setMessageDraft]=useState(''),[notice,setNotice]=useState(''),[loading,setLoading]=useState(true);
  async function load(){try{const b=await api('/api/client-cases');setCases(b.cases);setLoading(false)}catch(e:any){setNotice(e.message);setLoading(false)}}
  useEffect(()=>{load();document.body.classList.add('portal-signed-in');return()=>document.body.classList.remove('portal-signed-in')},[]);
  const c=cases.find(row=>row.id===selected)||cases[0],tasks=cases.flatMap(row=>(row.tasks||[]).map((t:any)=>({...t,caseId:row.id,service:row.service,country:row.country}))),pending=tasks.filter(t=>!t.done),docs=cases.reduce((n,row)=>n+(row.docs?.length||0),0),active=c?stageForStatus(c.status):null;
- function go(name:string){if(name==='面試輔導'){location.assign('/client-portal/interview-coach/');return}setSection(name);setCreate(false)}
+ function go(name:string){if(name==='設備短測'){location.assign('/client-portal/interview-coach/?device-test=1');return}if(name==='面試輔導'){location.assign('/client-portal/interview-coach/');return}setSection(name);setCreate(false)}
  return <div className="client-workspace"><CountryOptions/><header className="client-topbar"><div className="client-identity"><span className="client-avatar">{(account.user.name||account.user.email).slice(0,1).toUpperCase()}</span><div><small>OTC · 我的申請空間</small><h2>{account.user.name||'你好'}</h2><span>{account.user.email}{account.role==='admin'?' · 管理員帳戶':' · 客戶帳戶'}</span></div></div><div className="actions">{account.role==='admin'&&<a className="btn" href="/client-portal/manage/">顧問工作台</a>}<button onClick={()=>load()}>重新載入</button><button onClick={async()=>{try{await api('/api/auth/sign-out',{});location.reload()}catch(e:any){setNotice(e.message)}}}>登出</button></div></header>
  <nav className="client-tabs" aria-label="個人中心">{tabs.map(t=><button key={t} aria-current={section===t?'page':undefined} onClick={()=>go(t)}>{t}</button>)}</nav>
  <p role="status" className="portalnotice">{notice}</p>

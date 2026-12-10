@@ -9,3 +9,9 @@ Registration alone grants no interview credits or staff access. An authorised te
 Production records retain the seven-day review/photo limit; they do not inherit the disposable pilot database's December 15 expiry. API account and training handlers share existing functions through rewrites to retain the 12-function deployment limit.
 
 Validation: unit suite covers registration verification gating, mail content, guardians, provider idempotency/failure, primary and backup windows, ownership, quotas, consent and production fail-closed behaviour. SQL integration covers verified binding, probe-gated activation, single allocation and concurrent credit reservation. Live deployment still requires a fresh deadline probe and actual mail delivery verification.
+
+## Anytime equipment short test
+
+Portal → 設備短測, or `/client-portal/interview-coach/?device-test=1`, opens a separate three-minute voice check. Any verified portal account can use it without appointment windows or a formal grant. It permits three voice connections per UTC day, atomically reserved in `otc_interview_device_quota`; failed connections count against only this separate quota. No formal balance or round-used flag is read or changed. The same server-enforced deadline workflow terminates the call; manual stop also requests a server hangup. The prompt asks only two equipment-check questions and has no student profile or plan data.
+
+Recording is opt-in and uses the existing private, owner-scoped seven-day review service. Device recordings use `device-test-` mode tags, have a separate 20-record allowance, and are listed separately from formal interviews. The student must listen to playback to confirm both sides can be heard; the system does not equate successful connection with proven audio quality. The page retains all three reading languages. Students should not run a short test while a formal call is open.
