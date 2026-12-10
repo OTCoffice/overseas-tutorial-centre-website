@@ -164,3 +164,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 - 品牌英文名在頁面上一律寫 **Overseas Publishing House**，不寫 Overseas Publishing。
 - 層級：海外督導 → 海外書局 → 留學導報。首頁「服務資源」下有海外書局板塊（書架＋全部書目／留學導報／版權合作）；學習資源只放導報、出國指南、學習工具。
 - /zh/publishing/ 由 `content/publishing-house.cjs` 產生（書目陣列 B，按書系分頁籤：遠東文庫、文學譯本、專業教材、考牌練習，書系內分小節）。新書上架時在陣列加一行，執行 `node scripts/render-publishing-house.cjs && node scripts/apply-hero-facts.cjs /zh/publishing`，並更新 hero-facts.json 該頁的數目。封面直接引用 Payhip CDN。
+
+## 簽證移民頁頁底聲明（2026-12-10 使用者確認）
+
+簽證、居留、移民、入籍類頁面，在分享條前放一行小字灰色聲明：OTC 只做前期準備（陪跑），進入正式申請或代理程序由專職執業律師或持牌移民顧問接手，OTC 不擔任法律代理、不提供法律意見。由 `node scripts/apply-legal-note.cjs [路徑片段]` 統一插入（可重複執行）；這類頁面新建或重建後都要再跑。對外文案不要寫成 OTC 代理簽證或提供法律服務。
