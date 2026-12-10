@@ -3,10 +3,10 @@ const a=require('./hong-kong-taught-masters.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-status="all">
-<div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${esc(p.badge)}</span></div>
+${p.uni?`<div class="cd-top hk-ut"><span class="hk-un"><b>${esc(p.uni.zh)}</b><i>${esc(p.uni.en)}</i></span><span class="hk-qs">QS 2027 第 ${p.uni.qs}</span></div>`:`<div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${esc(p.badge)}</span></div>`}
 <h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
 <div class="cd-chips">${p.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
-<p class="cd-desc">${esc(p.intro)}</p>
+<p class="cd-desc">${esc(p.intro)}</p>${p.uni?`<dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">${esc(p.uni.fee)}</dd></div><div><dt>成績</dt><dd class="ap-score">${esc(p.uni.score)}</dd></div><div><dt>語言</dt><dd class="ap-score">${esc(p.uni.lang)}</dd></div></dl>`:''}
 <dl class="em-facts">${p.facts.map(([t,v])=>`<div><dt>${esc(t)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
 <div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a></div>
@@ -16,13 +16,13 @@ const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${titl
 module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'hk-tpg-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 香港留學</p><h1>${a.name}<span>授課碩士 · 截止日 · 面試 · IANG</span></h1></div><a class="em-catalogue" href="#interview">面試通知 ↓</a></header>
-<p class="em-intro">按學校查 2027 年入學的開放日、截止輪次、報名費和面試安排；另列畢業留港的 IANG 規則。</p>
+<p class="em-intro">按學校查 2027 年入學的開放日、截止輪次、報名費和面試安排；另列畢業留港的 IANG 規則。每校第一張是院校卡：大學中英文全名、QS 2027 世界大學綜合排名、學費、成績和語言要求。</p>
 <div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="hku" aria-pressed="false">港大</button><button type="button" data-subject="cuhk" aria-pressed="false">中大</button><button type="button" data-subject="hkust" aria-pressed="false">科大</button><button type="button" data-subject="polyu" aria-pressed="false">理大</button><button type="button" data-subject="cityu" aria-pressed="false">城大</button><button type="button" data-subject="other" aria-pressed="false">其他</button><button type="button" data-subject="rules" aria-pressed="false">面試簽證</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="院校、課程、截止"></div>
 <div class="em-refine"><select id="em-fund" aria-label="資助類型" hidden><option value="all">全部</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
 <p class="em-tip"><strong>面試是人人都有嗎？</strong>不是。多數先篩材料，入圍才通知，也有課程不面試直接錄取，見下方「面試通知」。</p>
 <div class="em-count"><h2>院校與課程</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 項（精選，非完整名單）</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">核對：2026-12-02 · 日期與費用按各校 2027 入學公開頁面；個別課程以項目頁為準。完整課程目錄見各校研究生院網站。</p>
+<p class="em-checked">核對：2026-12-02（院校卡學費、語言要求 2026-12-10）· 日期與費用按各校 2027 入學公開頁面；個別課程以項目頁為準。完整課程目錄見各校研究生院網站。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
@@ -38,6 +38,19 @@ module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'hk-t
 .hk-tpg-page .cd .cd-btns{overflow:hidden}.hk-tpg-page .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff}.hk-tpg-page .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 </style>
 <script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
+<style id="hk-uni">
+html:root body.hk-tpg-page .hk-ut{align-items:flex-start!important}
+html:root body.hk-tpg-page .hk-un{display:flex;flex-direction:column;min-width:0}
+html:root body.hk-tpg-page .hk-un b{font-size:13px!important;color:#1b263d;line-height:1.35}
+html:root body.hk-tpg-page .hk-un i{font-style:normal;font-family:Georgia,serif;font-size:10.5px!important;color:#74333a;line-height:1.35}
+html:root body.hk-tpg-page .hk-qs{white-space:nowrap;background:#74333a;color:#fff;font-size:10px!important;font-weight:600;border-radius:3px;padding:2px 6px}
+html:root body.hk-tpg-page .hk-uf{margin:0;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:5px;padding:6px 8px;display:grid;gap:3px}
+html:root body.hk-tpg-page .hk-uf div{display:grid;grid-template-columns:34px 1fr;gap:6px;font-size:11.5px!important;line-height:1.5}
+html:root body.hk-tpg-page .hk-uf dt{color:#ae9340;font-weight:600}
+html:root body.hk-tpg-page .hk-uf dd{margin:0}
+html:root body.hk-tpg-page .hk-fee{color:#74333a;font-weight:700}
+html:root body.hk-tpg-page .hk-uf .ap-score{color:#1b263d;font-weight:700}
+</style>
 <style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}

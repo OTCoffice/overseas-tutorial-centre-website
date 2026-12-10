@@ -48,14 +48,34 @@
     [
      "非本地生",
      "持學生簽證／進入許可，或 IANG 簽證者屬非本地生，其餘為本地生。"
+    ],
+    [
+     "學費與要求",
+     "學費：按課程定價｜例：會計碩士 HK$426,000（2026 入學）。成績：未設統一分數線，要求學士（榮譽）或同等學歷。語言：雅思 6（單項不低於 5.5）；托福 80。"
     ]
    ],
    "sources": [
     [
      "HKU TPg FAQ",
      "https://admissions.hku.hk/tpg/faq"
+    ],
+    [
+     "HKU Business School 學費",
+     "https://msc.hkubs.hku.hk/articles/tuitionfee"
+    ],
+    [
+     "HKU TPg 入學要求",
+     "https://admissions.hku.hk/tpg/node/176"
     ]
-   ]
+   ],
+   "uni": {
+    "zh": "香港大學",
+    "en": "The University of Hong Kong",
+    "qs": 11,
+    "fee": "按課程定價｜例：會計碩士 HK$426,000（2026 入學）",
+    "score": "未設統一分數線，要求學士（榮譽）或同等學歷",
+    "lang": "雅思 6（單項不低於 5.5）；托福 80"
+   }
   },
   {
    "id": "hku-engg",
@@ -220,14 +240,34 @@
     [
      "截止規則",
      "部分課程寫明主輪後若名額已滿，之後收到的申請未必處理。"
+    ],
+    [
+     "學費與要求",
+     "學費：按課程定價｜例：工程學院一年全日制 HK$210,000（2026-27）。成績：未設統一分數線，要求認可大學學士。語言：雅思 6.5；托福 79。"
     ]
    ],
    "sources": [
     [
      "CUHK Graduate School: Application Deadline",
      "https://www.gs.cuhk.edu.hk/admissions/application-deadline"
+    ],
+    [
+     "CUHK Engineering 學費",
+     "https://www.eng.cuhk.edu.hk/?p=5779"
+    ],
+    [
+     "CUHK 研究院入學要求",
+     "https://www.gs.cuhk.edu.hk/requirements"
     ]
-   ]
+   ],
+   "uni": {
+    "zh": "香港中文大學",
+    "en": "The Chinese University of Hong Kong",
+    "qs": 18,
+    "fee": "按課程定價｜例：工程學院一年全日制 HK$210,000（2026-27）",
+    "score": "未設統一分數線，要求認可大學學士",
+    "lang": "雅思 6.5；托福 79"
+   }
   },
   {
    "id": "cuhk-chinese",
@@ -347,14 +387,34 @@
     [
      "學費",
      "授課碩士學費按項目而定，見 fytgs.hkust.edu.hk/programs。"
+    ],
+    [
+     "學費與要求",
+     "學費：按課程定價｜例：商業分析理學碩士 HK$395,000（2026-27）。成績：未設統一分數線，要求認可學士或同等學歷。語言：雅思 6.5（單項不低於 5.5）；托福 80。"
     ]
    ],
    "sources": [
     [
      "HKUST PG Admission Flyer 2027-28",
      "https://ebookshelf.hkust.edu.hk/flippingbook/G23842_AdmissionFlyer/"
+    ],
+    [
+     "HKUST MSBA 學費",
+     "https://msba.hkust.edu.hk/admission/program-fee-expenses"
+    ],
+    [
+     "HKUST 入學要求",
+     "https://fytgs.hkust.edu.hk/adm-req"
     ]
-   ]
+   ],
+   "uni": {
+    "zh": "香港科技大學",
+    "en": "The Hong Kong University of Science and Technology",
+    "qs": 33,
+    "fee": "按課程定價｜例：商業分析理學碩士 HK$395,000（2026-27）",
+    "score": "未設統一分數線，要求認可學士或同等學歷",
+    "lang": "雅思 6.5（單項不低於 5.5）；托福 80"
+   }
   },
   {
    "id": "hkust-ism",
@@ -478,14 +538,34 @@
     [
      "報名費",
      "2027/28 授課碩士報名費 HK$600，MBA HK$800，商學院博士 HK$1,200，不退。"
+    ],
+    [
+     "學費與要求",
+     "學費：按課程定價｜約 HK$256,800–372,000／課程（2026-27 學費表）。成績：未設統一分數線，要求理大認可學士。語言：雅思 6；托福 80。"
     ]
    ],
    "sources": [
     [
      "PolyU TPg FAQ",
      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg"
+    ],
+    [
+     "PolyU TPG 學費",
+     "https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg"
+    ],
+    [
+     "PolyU TPG 入學要求",
+     "https://www.polyu.edu.hk/study/pg/taught-postgraduate/admission-requirements-tpg"
     ]
-   ]
+   ],
+   "uni": {
+    "zh": "香港理工大學",
+    "en": "The Hong Kong Polytechnic University",
+    "qs": 50,
+    "fee": "按課程定價｜約 HK$256,800–372,000／課程（2026-27 學費表）",
+    "score": "未設統一分數線，要求理大認可學士",
+    "lang": "雅思 6；托福 80"
+   }
   },
   {
    "id": "polyu-interview",
@@ -658,6 +738,10 @@
     [
      "報名費",
      "授課碩士網上報名費每個課程 HK$500，EMBA HK$800，不退不轉。"
+    ],
+    [
+     "學費與要求",
+     "學費：按學分計｜商科自資約 HK$9,600–11,000／學分（2026-27）。成績：未設統一分數線，要求認可學士。語言：雅思 6.5；托福 79（部分課程 6 分要加面試）。"
     ]
    ],
    "sources": [
@@ -668,8 +752,24 @@
     [
      "CityU Notes for Applicants",
      "https://cityu.edu.hk/pg/node/293"
+    ],
+    [
+     "CityU MSc BDA 學費",
+     "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p84.htm"
+    ],
+    [
+     "CityU 授課碩士入學要求",
+     "https://www.cityu.edu.hk/pg/node/267"
     ]
-   ]
+   ],
+   "uni": {
+    "zh": "香港城市大學",
+    "en": "City University of Hong Kong",
+    "qs": 52,
+    "fee": "按學分計｜商科自資約 HK$9,600–11,000／學分（2026-27）",
+    "score": "未設統一分數線，要求認可學士",
+    "lang": "雅思 6.5；托福 79（部分課程 6 分要加面試）"
+   }
   },
   {
    "id": "cityu-cs",
@@ -717,6 +817,54 @@
    ]
   },
   {
+   "id": "hkbu-general",
+   "subject": "other",
+   "region": "香港 · 九龍塘",
+   "badge": "總覽",
+   "code": "香港浸會大學",
+   "title": "授課碩士總覽",
+   "chips": [
+    "逐項目截止",
+    "網上申請"
+   ],
+   "intro": "浸大授課碩士逐課程招生，傳理、商科、中醫藥較多內地生報讀；學費按課程公布。",
+   "facts": [
+    [
+     "申請",
+     "研究生院網上申請"
+    ],
+    [
+     "截止",
+     "各課程自定"
+    ]
+   ],
+   "url": "https://ar.hkbu.edu.hk/tpg-studies/faq/before-submission-of-admission-application",
+   "details": [
+    [
+     "語言",
+     "大學通用要求：雅思（學術）總分 6.5 或托福網考 79；個別課程另定。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKBU TPG FAQ",
+     "https://ar.hkbu.edu.hk/tpg-studies/faq/before-submission-of-admission-application"
+    ],
+    [
+     "HKBU 語言要求（大學章程）",
+     "https://calendar.ar.hkbu.edu.hk/2018-2019/admission-of-students/postgraduate-admissions/language-proficiency-requirements"
+    ]
+   ],
+   "uni": {
+    "zh": "香港浸會大學",
+    "en": "Hong Kong Baptist University",
+    "qs": 216,
+    "fee": "按課程定價，以官網為準",
+    "score": "未設統一分數線，要求認可學士",
+    "lang": "雅思 6.5；托福 79（大學通用）"
+   }
+  },
+  {
    "id": "hkbu-mhrm",
    "subject": "other",
    "region": "香港 · 浸會大學",
@@ -756,6 +904,54 @@
      "https://mhrm.hkbu.edu.hk/admission/admission-requirements.html"
     ]
    ]
+  },
+  {
+   "id": "eduhk-general",
+   "subject": "other",
+   "region": "香港 · 大埔",
+   "badge": "總覽",
+   "code": "香港教育大學",
+   "title": "授課碩士總覽",
+   "chips": [
+    "教育類強",
+    "網上申請"
+   ],
+   "intro": "教大以教育、語言教學、心理輔導類碩士為主；授課語言逐課程註明。",
+   "facts": [
+    [
+     "申請",
+     "網上申請"
+    ],
+    [
+     "截止",
+     "各課程自定"
+    ]
+   ],
+   "url": "https://www.eduhk.hk/acadprog/EnReq(Pg)/",
+   "details": [
+    [
+     "語言",
+     "授課碩士：雅思（學術）總分 6.0，或托福網考 80（2026 年 1 月 21 日前考試）／新制 4.0；不接受居家考、Duolingo。"
+    ]
+   ],
+   "sources": [
+    [
+     "EdUHK 研究生入學要求",
+     "https://www.eduhk.hk/acadprog/EnReq(Pg)/"
+    ],
+    [
+     "EdUHK 2026/27 學費表",
+     "https://www.eduhk.hk/re/uploads/docs/000000000017838658349245VCg9"
+    ]
+   ],
+   "uni": {
+    "zh": "香港教育大學",
+    "en": "The Education University of Hong Kong",
+    "qs": 406,
+    "fee": "按課程定價｜例：「一帶一路」商務傳意文學碩士 HK$165,000（2026-27）",
+    "score": "未設統一分數線，要求認可學士",
+    "lang": "雅思 6；托福 80"
+   }
   },
   {
    "id": "hkmu-tpg",

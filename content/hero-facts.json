@@ -1,4 +1,13 @@
 {
+ "/zh/services/hong-kong-taught-masters/": [
+  {"href": "#hku-general", "value": "香港大學", "count": "4 項", "note": "QS 第 11・雅思 6"},
+  {"href": "#cuhk-general", "value": "香港中文大學", "count": "3 項", "note": "QS 第 18・雅思 6.5"},
+  {"href": "#hkust-general", "value": "香港科技大學", "count": "3 項", "note": "QS 第 33・雅思 6.5"},
+  {"href": "#polyu-general", "value": "香港理工大學", "count": "4 項", "note": "QS 第 50・雅思 6"},
+  {"href": "#cityu-general", "value": "香港城市大學", "count": "2 項", "note": "QS 第 52・雅思 6.5"},
+  {"href": "#hkbu-general", "value": "浸大、教大、都大", "count": "4 項", "note": "學費較低的選擇"},
+  {"href": "#rule-interview", "value": "面試與簽證", "count": "5 項", "note": "面試通知・IANG 留港"}
+ ],
  "/zh/publishing": [
   {"tab": "far", "value": "遠東文庫", "count": "10 種", "note": "博德亞洲、美洲旅行文獻"},
   {"tab": "lit", "value": "文學譯本", "count": "10 種", "note": "威爾斯、康拉德、吉爾曼等"},

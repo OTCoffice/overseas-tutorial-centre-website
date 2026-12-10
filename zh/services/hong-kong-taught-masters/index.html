@@ -28,7 +28,43 @@
   <meta name="twitter:image:alt" content="港碩申請">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Overseas Tutorial Centre Ltd","legalName":"Overseas Tutorial Centre Ltd","alternateName":["Overseas Tutorial Centre (OTC)","海外督導","Overseas Publishing House"],"description":"Overseas Tutorial Centre Ltd (OTC) / 海外督導 is a UK education consulting, international curriculum tutoring, study app and bilingual publishing provider.","url":"https://overseasuk.com","email":"office@overseasuk.com","telephone":"+447947991572","address":{"@type":"PostalAddress","streetAddress":"3/F Overseas Education, 207 Regent Street","addressLocality":"London","postalCode":"W1B 3HH","addressCountry":"GB"},"contactPoint":{"@type":"ContactPoint","contactType":"Customer support","email":"office@overseasuk.com","telephone":"+447947991572"}}</script>
   <link rel="stylesheet" href="../../../styles.css?v=zh-mobile-workbench-20260602f">
-<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
+<style id="hero-facts-css">
+html:root body:is(body,#otc-compact-layout) #hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-content:stretch}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:6px!important;padding:14px 16px!important;min-height:0!important;text-decoration:none!important;color:#f9f6ee!important;transition:background .2s}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact) .hf-more{display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a::before{content:none!important;display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-label{font-size:11px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:.08em;color:rgba(249,246,238,.78)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-family:inherit;font-size:12px!important;line-height:1.4!important;font-weight:700!important;color:#fff!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value .hf-count{font-size:inherit!important;font-weight:400!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-note{font-size:11px!important;line-height:1.45!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points{display:block!important;margin:0!important;padding:0!important;list-style:none!important;font-size:12px!important;line-height:1.55!important;color:rgba(249,246,238,.9)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li{margin:0!important;padding:0 0 0 10px!important;position:relative;list-style:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li::before{content:"";position:absolute;left:0;top:.65em;width:4px;height:4px;border-radius:50%;background:#e8b84b}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-points{color:#3d4640!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-more{font-size:12px!important;line-height:1.4!important;color:#e8b84b!important;font-weight:700!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a:hover .hf-more,html:root body:is(body,#otc-compact-layout) #hero-facts>a:focus-visible .hf-more{text-decoration:underline}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(4,minmax(0,1fr))!important;margin:12px 0 4px}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a{color:#29332e!important;border-left:4px solid #d7ad55;background:rgba(215,173,85,.14);border-radius:4px;padding:10px 12px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(2){border-left-color:#5b9a88;background:rgba(91,154,136,.14)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(3){border-left-color:#d85c3b;background:rgba(216,92,59,.12)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(4){border-left-color:#7e8faf;background:rgba(126,143,175,.16)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-label{color:#5d665f!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{color:#1b263d!important;font-size:16px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-note{color:#58615a!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-more{color:#74333a!important;font-size:11px!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{font-size:14px!important}}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-size:12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts>a{padding:10px 12px!important}}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite) .hf-value{font-size:11px!important;font-weight:600!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a{border-left:0!important;position:relative!important;padding-left:14px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a::before{content:""!important;display:block!important;position:absolute!important;left:0!important;top:12px!important;width:2px!important;height:11px!important;background:#ae9340!important;border-radius:1px}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+2)::before{background:#5b9a88!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
+</style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
 </head>
 <body class="hk-tpg-page">
 
@@ -56,20 +92,20 @@
 
 
 
-<section class="otc-auto-hero" aria-label="港碩申請"><div class="oah-in"><p class="oah-kicker">OTC · 香港留學</p><h1>港碩申請</h1><p class="oah-sub">授課碩士 · 截止日 · 面試 · IANG</p><p class="oah-desc">按學校查 2027 年入學的開放日、截止輪次、報名費和面試安排；另列畢業留港的 IANG 規則。</p><div class="oah-actions"><a class="oah-btn oah-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="oah-btn oah-back" href="/zh/services/" title="返回上級：服務總台">← 返回上級</a><a class="oah-btn oah-dir" href="/zh/site-directory/">全站目錄</a></div><p class="oah-links"><a href="#interview">面試通知 ↓</a></p></div><div class="oah-stripes" aria-hidden="true"><i></i><i></i></div></section><main class="em-directory cd" id="directory">
+<section class="otc-auto-hero" aria-label="港碩申請"><div class="oah-in has-facts"><div class="oah-main"><p class="oah-kicker">OTC · 香港留學</p><h1>港碩申請</h1><p class="oah-sub">授課碩士 · 截止日 · 面試 · IANG</p><p class="oah-desc">按學校查 2027 年入學的開放日、截止輪次、報名費和面試安排；另列畢業留港的 IANG 規則。每校第一張是院校卡：大學中英文全名、QS 2027 世界大學綜合排名、學費、成績和語言要求。</p><div class="oah-actions"><a class="oah-btn oah-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="oah-btn oah-back" href="/zh/services/" title="返回上級：服務總台">← 返回上級</a><a class="oah-btn oah-dir" href="/zh/site-directory/">全站目錄</a></div><p class="oah-links"><a href="#interview">面試通知 ↓</a></p></div><aside class="service-hero-panel oah-facts hf-compact" id="hero-facts" aria-label="重點數字"><a href="#hku-general"><strong class="hf-value">香港大學<span class="hf-count">（4 項）</span></strong><span class="hf-note">QS 第 11・雅思 6</span><span class="hf-more">查看 →</span></a><a href="#cuhk-general"><strong class="hf-value">香港中文大學<span class="hf-count">（3 項）</span></strong><span class="hf-note">QS 第 18・雅思 6.5</span><span class="hf-more">查看 →</span></a><a href="#hkust-general"><strong class="hf-value">香港科技大學<span class="hf-count">（3 項）</span></strong><span class="hf-note">QS 第 33・雅思 6.5</span><span class="hf-more">查看 →</span></a><a href="#polyu-general"><strong class="hf-value">香港理工大學<span class="hf-count">（4 項）</span></strong><span class="hf-note">QS 第 50・雅思 6</span><span class="hf-more">查看 →</span></a><a href="#cityu-general"><strong class="hf-value">香港城市大學<span class="hf-count">（2 項）</span></strong><span class="hf-note">QS 第 52・雅思 6.5</span><span class="hf-more">查看 →</span></a><a href="#hkbu-general"><strong class="hf-value">浸大、教大、都大<span class="hf-count">（4 項）</span></strong><span class="hf-note">學費較低的選擇</span><span class="hf-more">查看 →</span></a><a href="#rule-interview"><strong class="hf-value">面試與簽證<span class="hf-count">（5 項）</span></strong><span class="hf-note">面試通知・IANG 留港</span><span class="hf-more">查看 →</span></a></aside></div><div class="oah-stripes" aria-hidden="true"><i></i><i></i></div></section><main class="em-directory cd" id="directory">
 
 
 <div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="hku" aria-pressed="false">港大</button><button type="button" data-subject="cuhk" aria-pressed="false">中大</button><button type="button" data-subject="hkust" aria-pressed="false">科大</button><button type="button" data-subject="polyu" aria-pressed="false">理大</button><button type="button" data-subject="cityu" aria-pressed="false">城大</button><button type="button" data-subject="other" aria-pressed="false">其他</button><button type="button" data-subject="rules" aria-pressed="false">面試簽證</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="院校、課程、截止"></div>
 <div class="em-refine"><select id="em-fund" aria-label="資助類型" hidden><option value="all">全部</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
 <p class="em-tip"><strong>面試是人人都有嗎？</strong>不是。多數先篩材料，入圍才通知，也有課程不面試直接錄取，見下方「面試通知」。</p>
-<div class="em-count"><h2>院校與課程</h2><span role="status" aria-live="polite"><b id="em-count">23</b> / 23 項（精選，非完整名單）</span></div>
+<div class="em-count"><h2>院校與課程</h2><span role="status" aria-live="polite"><b id="em-count">25</b> / 25 項（精選，非完整名單）</span></div>
 <div class="em-grid"><article class="cd-card" id="hku-general" data-subject="hku" data-status="all">
-<div class="cd-top"><span class="cd-region">香港 · 薄扶林</span><span class="cd-badge">總覽</span></div>
+<div class="cd-top hk-ut"><span class="hk-un"><b>香港大學</b><i>The University of Hong Kong</i></span><span class="hk-qs">QS 2027 第 11</span></div>
 <h3>香港大學 <span>授課碩士總覽</span></h3>
 <div class="cd-chips"><span>10–11 月開放</span><span>網上申請</span><span>逐項目截止</span></div>
-<p class="cd-desc">多數授課碩士每年 10–11 月起開放申請；能點「Full Time / Part Time」申請鍵才代表已開放。非本地生指持學生簽證或 IANG 者。</p>
+<p class="cd-desc">多數授課碩士每年 10–11 月起開放申請；能點「Full Time / Part Time」申請鍵才代表已開放。非本地生指持學生簽證或 IANG 者。</p><dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">按課程定價｜例：會計碩士 HK$426,000（2026 入學）</dd></div><div><dt>成績</dt><dd class="ap-score">未設統一分數線，要求學士（榮譽）或同等學歷</dd></div><div><dt>語言</dt><dd class="ap-score">雅思 6（單項不低於 5.5）；托福 80</dd></div></dl>
 <dl class="em-facts"><div><dt>開放</dt><dd>一般 10–11 月起</dd></div><div><dt>申請</dt><dd>TPg 網上申請系統，逐項目遞交</dd></div><div><dt>截止</dt><dd>各學院自定，常分主輪與補錄輪</dd></div></dl>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>開放時間</h4><p>港大說明多數授課碩士的申請資料通常每年 10、11 月起公佈；申請鍵按不了即未開放。</p><h4>非本地生</h4><p>持學生簽證／進入許可，或 IANG 簽證者屬非本地生，其餘為本地生。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://admissions.hku.hk/tpg/faq" target="_blank" rel="noopener">HKU TPg FAQ</a></li></ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>開放時間</h4><p>港大說明多數授課碩士的申請資料通常每年 10、11 月起公佈；申請鍵按不了即未開放。</p><h4>非本地生</h4><p>持學生簽證／進入許可，或 IANG 簽證者屬非本地生，其餘為本地生。</p><h4>學費與要求</h4><p>學費：按課程定價｜例：會計碩士 HK$426,000（2026 入學）。成績：未設統一分數線，要求學士（榮譽）或同等學歷。語言：雅思 6（單項不低於 5.5）；托福 80。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://admissions.hku.hk/tpg/faq" target="_blank" rel="noopener">HKU TPg FAQ</a></li><li><a href="https://msc.hkubs.hku.hk/articles/tuitionfee" target="_blank" rel="noopener">HKU Business School 學費</a></li><li><a href="https://admissions.hku.hk/tpg/node/176" target="_blank" rel="noopener">HKU TPg 入學要求</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://admissions.hku.hk/tpg/faq" target="_blank" rel="noopener" aria-label="香港大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="hku-engg" data-subject="hku" data-status="all">
 <div class="cd-top"><span class="cd-region">香港 · 港大工程</span><span class="cd-badge">截止日</span></div>
@@ -96,12 +132,12 @@
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>申請</h4><p>經授課碩士網上申請系統遞交；2027 入學各輪已開放，每份申請須付 HK$780。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://masters.hkubs.hku.hk/?p=13926" target="_blank" rel="noopener">HKU Business School Masters: How to Apply</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://masters.hkubs.hku.hk/?p=13926" target="_blank" rel="noopener" aria-label="港大商學院 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="cuhk-general" data-subject="cuhk" data-status="all">
-<div class="cd-top"><span class="cd-region">香港 · 沙田</span><span class="cd-badge">總覽</span></div>
+<div class="cd-top hk-ut"><span class="hk-un"><b>香港中文大學</b><i>The Chinese University of Hong Kong</i></span><span class="hk-qs">QS 2027 第 18</span></div>
 <h3>香港中文大學 <span>研究院申請</span></h3>
 <div class="cd-chips"><span>2026-09-01 開放</span><span>逐項目截止</span><span>可能提早截止</span></div>
-<p class="cd-desc">中大研究院 2027-28 入學 2026 年 9 月 1 日開放；各課程截止日不同，主輪後名額滿可不再考慮。</p>
+<p class="cd-desc">中大研究院 2027-28 入學 2026 年 9 月 1 日開放；各課程截止日不同，主輪後名額滿可不再考慮。</p><dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">按課程定價｜例：工程學院一年全日制 HK$210,000（2026-27）</dd></div><div><dt>成績</dt><dd class="ap-score">未設統一分數線，要求認可大學學士</dd></div><div><dt>語言</dt><dd class="ap-score">雅思 6.5；托福 79</dd></div></dl>
 <dl class="em-facts"><div><dt>開放</dt><dd>2026-09-01（香港時間）</dd></div><div><dt>截止</dt><dd>逐項目，見研究院截止表</dd></div><div><dt>提示</dt><dd>後期輪次名額少、競爭大</dd></div></dl>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>開放日期</h4><p>研究院列 2027-28 申請開始日為 2026 年 9 月 1 日（法律學院 PCLL 除外）。</p><h4>截止規則</h4><p>部分課程寫明主輪後若名額已滿，之後收到的申請未必處理。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.gs.cuhk.edu.hk/admissions/application-deadline" target="_blank" rel="noopener">CUHK Graduate School: Application Deadline</a></li></ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>開放日期</h4><p>研究院列 2027-28 申請開始日為 2026 年 9 月 1 日（法律學院 PCLL 除外）。</p><h4>截止規則</h4><p>部分課程寫明主輪後若名額已滿，之後收到的申請未必處理。</p><h4>學費與要求</h4><p>學費：按課程定價｜例：工程學院一年全日制 HK$210,000（2026-27）。成績：未設統一分數線，要求認可大學學士。語言：雅思 6.5；托福 79。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.gs.cuhk.edu.hk/admissions/application-deadline" target="_blank" rel="noopener">CUHK Graduate School: Application Deadline</a></li><li><a href="https://www.eng.cuhk.edu.hk/?p=5779" target="_blank" rel="noopener">CUHK Engineering 學費</a></li><li><a href="https://www.gs.cuhk.edu.hk/requirements" target="_blank" rel="noopener">CUHK 研究院入學要求</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://www.gs.cuhk.edu.hk/admissions/application-deadline" target="_blank" rel="noopener" aria-label="香港中文大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="cuhk-chinese" data-subject="cuhk" data-status="all">
 <div class="cd-top"><span class="cd-region">香港 · 中大文學院</span><span class="cd-badge">截止日</span></div>
@@ -120,12 +156,12 @@
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>審核方式</h4><p>申請要到每輪結束才審；後面輪次名額越來越少，競爭更大，只在仍有名額時發錄取。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://web.swk.cuhk.edu.hk/en-gb/admission/taught-postgraduate-programmes/programme-information/programme-information-masp/application-period" target="_blank" rel="noopener">CUHK Social Work: Application Period</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://web.swk.cuhk.edu.hk/en-gb/admission/taught-postgraduate-programmes/programme-information/programme-information-masp/application-period" target="_blank" rel="noopener" aria-label="中大社會工作學系 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="hkust-general" data-subject="hkust" data-status="all">
-<div class="cd-top"><span class="cd-region">香港 · 清水灣</span><span class="cd-badge">總覽</span></div>
+<div class="cd-top hk-ut"><span class="hk-un"><b>香港科技大學</b><i>The Hong Kong University of Science and Technology</i></span><span class="hk-qs">QS 2027 第 33</span></div>
 <h3>香港科技大學 <span>研究生招生</span></h3>
 <div class="cd-chips"><span>2026-09-01 開放</span><span>滾動錄取</span><span>2027-08 註冊</span></div>
-<p class="cd-desc">科大 2027-28 秋季入學 2026 年 9 月 1 日開放，2026 年 9 月至 2027 年 8 月按各項目時間表滾動發錄取。</p>
+<p class="cd-desc">科大 2027-28 秋季入學 2026 年 9 月 1 日開放，2026 年 9 月至 2027 年 8 月按各項目時間表滾動發錄取。</p><dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">按課程定價｜例：商業分析理學碩士 HK$395,000（2026-27）</dd></div><div><dt>成績</dt><dd class="ap-score">未設統一分數線，要求認可學士或同等學歷</dd></div><div><dt>語言</dt><dd class="ap-score">雅思 6.5（單項不低於 5.5）；托福 80</dd></div></dl>
 <dl class="em-facts"><div><dt>開放</dt><dd>2026-09-01</dd></div><div><dt>錄取</dt><dd>滾動，按項目時間表</dd></div><div><dt>學費</dt><dd>各項目不同</dd></div></dl>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>時間表</h4><p>2027-28 秋季：2026 年 9 月 1 日開放申請；2026 年 12 月起各項目陸續截止；錄取由 2026 年 9 月至 2027 年 8 月滾動發出；2027 年 8 月中註冊。</p><h4>學費</h4><p>授課碩士學費按項目而定，見 fytgs.hkust.edu.hk/programs。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://ebookshelf.hkust.edu.hk/flippingbook/G23842_AdmissionFlyer/" target="_blank" rel="noopener">HKUST PG Admission Flyer 2027-28</a></li></ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>時間表</h4><p>2027-28 秋季：2026 年 9 月 1 日開放申請；2026 年 12 月起各項目陸續截止；錄取由 2026 年 9 月至 2027 年 8 月滾動發出；2027 年 8 月中註冊。</p><h4>學費</h4><p>授課碩士學費按項目而定，見 fytgs.hkust.edu.hk/programs。</p><h4>學費與要求</h4><p>學費：按課程定價｜例：商業分析理學碩士 HK$395,000（2026-27）。成績：未設統一分數線，要求認可學士或同等學歷。語言：雅思 6.5（單項不低於 5.5）；托福 80。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://ebookshelf.hkust.edu.hk/flippingbook/G23842_AdmissionFlyer/" target="_blank" rel="noopener">HKUST PG Admission Flyer 2027-28</a></li><li><a href="https://msba.hkust.edu.hk/admission/program-fee-expenses" target="_blank" rel="noopener">HKUST MSBA 學費</a></li><li><a href="https://fytgs.hkust.edu.hk/adm-req" target="_blank" rel="noopener">HKUST 入學要求</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://ebookshelf.hkust.edu.hk/flippingbook/G23842_AdmissionFlyer/" target="_blank" rel="noopener" aria-label="香港科技大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="hkust-ism" data-subject="hkust" data-status="all">
 <div class="cd-top"><span class="cd-region">香港 · 科大商學院</span><span class="cd-badge">面試</span></div>
@@ -144,12 +180,12 @@
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>優先輪</h4><p>科大商學院為 2027/28 全日制 MSc 開設優先輪，2026 年 7 月 2 日至 8 月 15 日接受申請，在常規招生前先審核。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://msac.hkust.edu.hk/whats-new/news/288" target="_blank" rel="noopener">HKUST MSc Priority Round</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://msac.hkust.edu.hk/whats-new/news/288" target="_blank" rel="noopener" aria-label="科大商學院 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="polyu-general" data-subject="polyu" data-status="all">
-<div class="cd-top"><span class="cd-region">香港 · 紅磡</span><span class="cd-badge">總覽</span></div>
+<div class="cd-top hk-ut"><span class="hk-un"><b>香港理工大學</b><i>The Hong Kong Polytechnic University</i></span><span class="hk-qs">QS 2027 第 50</span></div>
 <h3>香港理工大學 <span>授課碩士總覽</span></h3>
 <div class="cd-chips"><span>2026-07-02 開放</span><span>可報多個</span><span>HK$600</span></div>
-<p class="cd-desc">理大 2027 年 9 月入學 2026 年 7 月 2 日起接受申請，經 eAdmission 遞交；可同時報多個課程，報名費一般 HK$600（MBA HK$800）。</p>
+<p class="cd-desc">理大 2027 年 9 月入學 2026 年 7 月 2 日起接受申請，經 eAdmission 遞交；可同時報多個課程，報名費一般 HK$600（MBA HK$800）。</p><dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">按課程定價｜約 HK$256,800–372,000／課程（2026-27 學費表）</dd></div><div><dt>成績</dt><dd class="ap-score">未設統一分數線，要求理大認可學士</dd></div><div><dt>語言</dt><dd class="ap-score">雅思 6；托福 80</dd></div></dl>
 <dl class="em-facts"><div><dt>開放</dt><dd>2026-07-02</dd></div><div><dt>報名</dt><dd>HK$600；MBA HK$800</dd></div><div><dt>多報</dt><dd>同一帳戶可報多個課程</dd></div></dl>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>申請期</h4><p>2027 年 9 月入學由 2026 年 7 月 2 日起接受申請，部分課程另設 1 月入學。</p><h4>報名費</h4><p>2027/28 授課碩士報名費 HK$600，MBA HK$800，商學院博士 HK$1,200，不退。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg" target="_blank" rel="noopener">PolyU TPg FAQ</a></li></ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>申請期</h4><p>2027 年 9 月入學由 2026 年 7 月 2 日起接受申請，部分課程另設 1 月入學。</p><h4>報名費</h4><p>2027/28 授課碩士報名費 HK$600，MBA HK$800，商學院博士 HK$1,200，不退。</p><h4>學費與要求</h4><p>學費：按課程定價｜約 HK$256,800–372,000／課程（2026-27 學費表）。成績：未設統一分數線，要求理大認可學士。語言：雅思 6；托福 80。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg" target="_blank" rel="noopener">PolyU TPg FAQ</a></li><li><a href="https://www.polyu.edu.hk/study/pg/taught-postgraduate/tuition-fees-tpg" target="_blank" rel="noopener">PolyU TPG 學費</a></li><li><a href="https://www.polyu.edu.hk/study/pg/taught-postgraduate/admission-requirements-tpg" target="_blank" rel="noopener">PolyU TPG 入學要求</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg" target="_blank" rel="noopener" aria-label="香港理工大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="polyu-interview" data-subject="polyu" data-status="all">
 <div class="cd-top"><span class="cd-region">香港 · 理大</span><span class="cd-badge">面試</span></div>
@@ -176,12 +212,12 @@
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>面試</h4><p>課程頁寫明入圍申請人可能獲邀出席入學面試。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.polyu.edu.hk/mm/study/backup/taught-postgraduate-programmes/master-of-science-in-marketing-management/admissions/" target="_blank" rel="noopener">PolyU MSc Marketing Management Admissions</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://www.polyu.edu.hk/mm/study/backup/taught-postgraduate-programmes/master-of-science-in-marketing-management/admissions/" target="_blank" rel="noopener" aria-label="理大 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="cityu-general" data-subject="cityu" data-status="all">
-<div class="cd-top"><span class="cd-region">香港 · 九龍塘</span><span class="cd-badge">總覽</span></div>
+<div class="cd-top hk-ut"><span class="hk-un"><b>香港城市大學</b><i>City University of Hong Kong</i></span><span class="hk-qs">QS 2027 第 52</span></div>
 <h3>香港城市大學 <span>授課碩士總覽</span></h3>
 <div class="cd-chips"><span>2026-09-15 開放</span><span>逐項目截止</span><span>HK$500</span></div>
-<p class="cd-desc">城大 2027/28 授課碩士 2026 年 9 月 15 日開放，截止日逐項目而定；網上報名費每個課程 HK$500（EMBA HK$800）。</p>
+<p class="cd-desc">城大 2027/28 授課碩士 2026 年 9 月 15 日開放，截止日逐項目而定；網上報名費每個課程 HK$500（EMBA HK$800）。</p><dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">按學分計｜商科自資約 HK$9,600–11,000／學分（2026-27）</dd></div><div><dt>成績</dt><dd class="ap-score">未設統一分數線，要求認可學士</dd></div><div><dt>語言</dt><dd class="ap-score">雅思 6.5；托福 79（部分課程 6 分要加面試）</dd></div></dl>
 <dl class="em-facts"><div><dt>開放</dt><dd>2026-09-15</dd></div><div><dt>報名</dt><dd>每個課程 HK$500</dd></div><div><dt>截止</dt><dd>見項目頁</dd></div></dl>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>申請期</h4><p>2027/28 入學由 2026 年 9 月 15 日開始申請，截止日按課程。</p><h4>報名費</h4><p>授課碩士網上報名費每個課程 HK$500，EMBA HK$800，不退不轉。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/faq" target="_blank" rel="noopener">CityU TPg FAQ</a></li><li><a href="https://cityu.edu.hk/pg/node/293" target="_blank" rel="noopener">CityU Notes for Applicants</a></li></ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>申請期</h4><p>2027/28 入學由 2026 年 9 月 15 日開始申請，截止日按課程。</p><h4>報名費</h4><p>授課碩士網上報名費每個課程 HK$500，EMBA HK$800，不退不轉。</p><h4>學費與要求</h4><p>學費：按學分計｜商科自資約 HK$9,600–11,000／學分（2026-27）。成績：未設統一分數線，要求認可學士。語言：雅思 6.5；托福 79（部分課程 6 分要加面試）。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/faq" target="_blank" rel="noopener">CityU TPg FAQ</a></li><li><a href="https://cityu.edu.hk/pg/node/293" target="_blank" rel="noopener">CityU Notes for Applicants</a></li><li><a href="https://www.cityu.edu.hk/sgs/tuitionfee/sf_p84.htm" target="_blank" rel="noopener">CityU MSc BDA 學費</a></li><li><a href="https://www.cityu.edu.hk/pg/node/267" target="_blank" rel="noopener">CityU 授課碩士入學要求</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/faq" target="_blank" rel="noopener" aria-label="香港城市大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="cityu-cs" data-subject="cityu" data-status="all">
 <div class="cd-top"><span class="cd-region">香港 · 城大計算學院</span><span class="cd-badge">截止日</span></div>
@@ -191,6 +227,14 @@
 <dl class="em-facts"><div><dt>截止</dt><dd>2027-05-31</dd></div><div><dt>收生</dt><dd>指示 250 人</dd></div><div><dt>上課</dt><dd>多為平日晚上</dd></div></dl>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>項目資料</h4><p>P53 MSc Computer Science：2027 入學，申請期 2026 年 9 月 15 日至 2027 年 5 月 31 日，指示收生 250，碩士需 30 學分，課堂多在平日晚上。</p><h4>英語</h4><p>托福、雅思成績兩年內有效。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53" target="_blank" rel="noopener">CityU P53 MSc Computer Science</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53" target="_blank" rel="noopener" aria-label="城大 官方說明">官方說明</a></div>
+</article><article class="cd-card" id="hkbu-general" data-subject="other" data-status="all">
+<div class="cd-top hk-ut"><span class="hk-un"><b>香港浸會大學</b><i>Hong Kong Baptist University</i></span><span class="hk-qs">QS 2027 第 216</span></div>
+<h3>香港浸會大學 <span>授課碩士總覽</span></h3>
+<div class="cd-chips"><span>逐項目截止</span><span>網上申請</span></div>
+<p class="cd-desc">浸大授課碩士逐課程招生，傳理、商科、中醫藥較多內地生報讀；學費按課程公布。</p><dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">按課程定價，以官網為準</dd></div><div><dt>成績</dt><dd class="ap-score">未設統一分數線，要求認可學士</dd></div><div><dt>語言</dt><dd class="ap-score">雅思 6.5；托福 79（大學通用）</dd></div></dl>
+<dl class="em-facts"><div><dt>申請</dt><dd>研究生院網上申請</dd></div><div><dt>截止</dt><dd>各課程自定</dd></div></dl>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>語言</h4><p>大學通用要求：雅思（學術）總分 6.5 或托福網考 79；個別課程另定。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://ar.hkbu.edu.hk/tpg-studies/faq/before-submission-of-admission-application" target="_blank" rel="noopener">HKBU TPG FAQ</a></li><li><a href="https://calendar.ar.hkbu.edu.hk/2018-2019/admission-of-students/postgraduate-admissions/language-proficiency-requirements" target="_blank" rel="noopener">HKBU 語言要求（大學章程）</a></li></ul></template>
+<div class="cd-btns"><a class="cd-p" href="https://ar.hkbu.edu.hk/tpg-studies/faq/before-submission-of-admission-application" target="_blank" rel="noopener" aria-label="香港浸會大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="hkbu-mhrm" data-subject="other" data-status="all">
 <div class="cd-top"><span class="cd-region">香港 · 浸會大學</span><span class="cd-badge">截止日</span></div>
 <h3>香港浸會大學 <span>人力資源管理碩士</span></h3>
@@ -199,6 +243,14 @@
 <dl class="em-facts"><div><dt>首輪</dt><dd>2026-12-04</dd></div><div><dt>次輪</dt><dd>2027-03-05</dd></div><div><dt>末輪</dt><dd>非本地 2027-06-07</dd></div></dl>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>輪次</h4><p>全日制及兼讀：2026 年 9 月 1 日開始；第一輪 12 月 4 日，第二輪 2027 年 3 月 5 日，末輪非本地 6 月 7 日、本地 7 月 30 日；額滿可提早截止。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://mhrm.hkbu.edu.hk/admission/admission-requirements.html" target="_blank" rel="noopener">HKBU MHRM Admission</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://mhrm.hkbu.edu.hk/admission/admission-requirements.html" target="_blank" rel="noopener" aria-label="香港浸會大學 官方說明">官方說明</a></div>
+</article><article class="cd-card" id="eduhk-general" data-subject="other" data-status="all">
+<div class="cd-top hk-ut"><span class="hk-un"><b>香港教育大學</b><i>The Education University of Hong Kong</i></span><span class="hk-qs">QS 2027 第 406</span></div>
+<h3>香港教育大學 <span>授課碩士總覽</span></h3>
+<div class="cd-chips"><span>教育類強</span><span>網上申請</span></div>
+<p class="cd-desc">教大以教育、語言教學、心理輔導類碩士為主；授課語言逐課程註明。</p><dl class="hk-uf"><div><dt>學費</dt><dd class="hk-fee">按課程定價｜例：「一帶一路」商務傳意文學碩士 HK$165,000（2026-27）</dd></div><div><dt>成績</dt><dd class="ap-score">未設統一分數線，要求認可學士</dd></div><div><dt>語言</dt><dd class="ap-score">雅思 6；托福 80</dd></div></dl>
+<dl class="em-facts"><div><dt>申請</dt><dd>網上申請</dd></div><div><dt>截止</dt><dd>各課程自定</dd></div></dl>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>語言</h4><p>授課碩士：雅思（學術）總分 6.0，或托福網考 80（2026 年 1 月 21 日前考試）／新制 4.0；不接受居家考、Duolingo。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.eduhk.hk/acadprog/EnReq(Pg)/" target="_blank" rel="noopener">EdUHK 研究生入學要求</a></li><li><a href="https://www.eduhk.hk/re/uploads/docs/000000000017838658349245VCg9" target="_blank" rel="noopener">EdUHK 2026/27 學費表</a></li></ul></template>
+<div class="cd-btns"><a class="cd-p" href="https://www.eduhk.hk/acadprog/EnReq(Pg)/" target="_blank" rel="noopener" aria-label="香港教育大學 官方說明">官方說明</a></div>
 </article><article class="cd-card" id="hkmu-tpg" data-subject="other" data-status="all">
 <div class="cd-top"><span class="cd-region">香港 · 都會大學</span><span class="cd-badge">申請期</span></div>
 <h3>香港都會大學 <span>授課碩士</span></h3>
@@ -248,7 +300,7 @@
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p><h4>開放時間</h4><p>入境處列明：羅湖上午 6:30 至午夜 12 時；落馬洲支線上午 6:30 至晚上 10:30；落馬洲全日 24 小時；深圳灣旅檢大樓上午 6:30 至午夜 12 時。</p><h4>24 小時口岸</h4><p>保安局 2025 年表示，落馬洲／皇崗是深港之間唯一 24 小時旅客清關的陸路口岸。</p><p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources"><li><a href="https://www.immd.gov.hk/hkt/contactus/control_points.html" target="_blank" rel="noopener">入境處：出入境管制站</a></li><li><a href="https://www.districtcouncils.gov.hk/yl/doc/2024_2027/tc/dc_meetings_doc/29266/DC_2025_12th_Meeting_87a.pdf" target="_blank" rel="noopener">元朗區議會文件：保安局回覆（2025）</a></li></ul></template>
 <div class="cd-btns"><a class="cd-p" href="https://www.immd.gov.hk/hkt/contactus/control_points.html" target="_blank" rel="noopener" aria-label="口岸時間 官方說明">官方說明</a></div>
 </article></div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">核對：2026-12-02 · 日期與費用按各校 2027 入學公開頁面；個別課程以項目頁為準。完整課程目錄見各校研究生院網站。</p>
+<p class="em-checked">核對：2026-12-02（院校卡學費、語言要求 2026-12-10）· 日期與費用按各校 2027 入學公開頁面；個別課程以項目頁為準。完整課程目錄見各校研究生院網站。</p>
 <section class="em-guides" aria-label="共用申請說明"><details class="em-guide"><summary>面試輪次</summary><div class="em-guide-body"><section id="interview"><h3>面試通知</h3><p>港校授課碩士一般先看材料：學校背景、均分、英語、相關經驗、文書。<strong>入圍才收面試通知</strong>，不是人人都有。也有不少課程不設面試，直接發錄取或拒信。沒收到面試，可能是還沒輪到審、課程不面試，或未入圍；登入申請系統看狀態最準。</p><p>面試多為 10–20 分鐘網上英語面試，常問選課原因、過往經歷、職業規劃。收到通知就按時間確認，提前準備英文自我介紹和兩三個專業問題。</p></section><section id="rounds"><h3>分輪錄取</h3><p>多數港校分輪或滾動審核：越早申請名額越多，後期輪次競爭更大，熱門課程可能提早截止。2027 年 9 月入學，理大 7 月、科大和中大 9 月、城大 9 月中已開放，大部分課程在 12 月至翌年 4 月之間截止。</p></section></div></details><details class="em-guide"><summary>申請材料</summary><div class="em-guide-body"><section id="docs"><h3>申請材料</h3><ul><li>學士學位證或在讀證明、成績單（中英文）</li><li>雅思或托福（兩年內、一次考出；網考版多不接受）</li><li>個人陳述、簡歷</li><li>推薦信（多數 1–2 封）</li><li>報名費：約 HK$500–950／課程</li></ul></section></div></details><details class="em-guide"><summary>申請服務</summary><div class="em-guide-body"><section id="service"><h3>服務內容</h3><p>OTC 按你的背景定校、排輪次，寫個人陳述和簡歷，起草推薦信（由你找推薦人簽署），代為遞交並跟進面試與補件；收到面試通知後可做模擬面試。錄取後協助學生簽證材料。不承諾錄取。</p></section><section id="fee"><h3>服務費用</h3><p>港校不屬合作院校免費代辦範圍，按學校和課程數量逐課程確認報價，開始前書面列明。學校報名費、語言考試、學歷認證、簽證和學費等第三方費用另計。</p></section><section id="related"><h3>相關服務</h3><p><a href="/zh/services/hong-kong-research-degree-application/">香港研究型學位</a> · <a href="/zh/services/university-application-advisory/">大學申請</a> · <a href="/zh/services/ielts-coaching/">雅思備考輔導</a></p></section></div></details></section>
 </main>
 <style>
@@ -264,6 +316,19 @@
 .hk-tpg-page .cd .cd-btns{overflow:hidden}.hk-tpg-page .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff}.hk-tpg-page .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 </style>
 <script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
+<style id="hk-uni">
+html:root body.hk-tpg-page .hk-ut{align-items:flex-start!important}
+html:root body.hk-tpg-page .hk-un{display:flex;flex-direction:column;min-width:0}
+html:root body.hk-tpg-page .hk-un b{font-size:13px!important;color:#1b263d;line-height:1.35}
+html:root body.hk-tpg-page .hk-un i{font-style:normal;font-family:Georgia,serif;font-size:10.5px!important;color:#74333a;line-height:1.35}
+html:root body.hk-tpg-page .hk-qs{white-space:nowrap;background:#74333a;color:#fff;font-size:10px!important;font-weight:600;border-radius:3px;padding:2px 6px}
+html:root body.hk-tpg-page .hk-uf{margin:0;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:5px;padding:6px 8px;display:grid;gap:3px}
+html:root body.hk-tpg-page .hk-uf div{display:grid;grid-template-columns:34px 1fr;gap:6px;font-size:11.5px!important;line-height:1.5}
+html:root body.hk-tpg-page .hk-uf dt{color:#ae9340;font-weight:600}
+html:root body.hk-tpg-page .hk-uf dd{margin:0}
+html:root body.hk-tpg-page .hk-fee{color:#74333a;font-weight:700}
+html:root body.hk-tpg-page .hk-uf .ap-score{color:#1b263d;font-weight:700}
+</style>
 <style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
@@ -378,5 +443,5 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
       });
     </script>
 
-</body>
+<script>(()=>{const p=document.getElementById('hero-facts');if(!p)return;p.addEventListener('click',e=>{const a=e.target.closest('a[data-cd-tab]');if(!a){const h=e.target.closest('a[href^="#"]');const t=h&&document.getElementById(decodeURIComponent(h.getAttribute('href').slice(1)));if(t){if(t.style.display==='none'){const all=document.querySelector('.cd-tab[data-tab="all"]');if(all)all.click()}const x=t.closest('details');if(x)x.open=true;if(t.hidden){const r=document.querySelector('#em-reset');if(r)r.click()}e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',h.getAttribute('href'))}return}const d=document.getElementById('directory');if(!d)return;const b=[...d.querySelectorAll('.cd-tab')].find(x=>x.dataset.tab===a.dataset.cdTab);if(!b)return;e.preventDefault();b.click();d.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#directory')})})();</script></body>
 </html>
