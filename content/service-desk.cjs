@@ -8,6 +8,7 @@ const groups=[
       ["留學國家","/zh/countries/","按國家查閱院校、學費及生活費。"],
       ["學科選擇","/zh/subject-planning/","商科、文理工科、醫學、法律、藝術與設計等專業。"],
       ["平價留學","/zh/services/affordable-study-abroad/","低學費課程、政府獎學金、研究資助與帶薪培訓。"],
+      ["免費大學","/zh/services/free-tuition-universities/","國際生可申的免學費或全額資助大學：伯里亞、MIT 等八所全助名校、歐洲公立、政府獎學金。"],
       ["平價小國","/zh/services/affordable-small-country-masters/","留學案例：30 萬讀研，對比奧地利、西班牙、捷克公立碩士的學費、資金證明、打工與畢業留下。"],
       ["平價法碩","/zh/services/affordable-france-public-masters/","潤學案例：12–15 萬讀法國公立大學兩年制碩士，學費、簽證資金、住房補貼新規、求職居留到入籍條件。"],
       ["芬蘭留學","/zh/study-in-finland/","2027 本科與碩士申請、學費獎學金、語言學分及畢業居留條件。"],

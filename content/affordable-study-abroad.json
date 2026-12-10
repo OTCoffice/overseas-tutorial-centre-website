@@ -95,7 +95,7 @@
     "tip": "先看目的、可用資金與資格，不按家庭收入貼標籤；旅行、工作交流與學位課程分別準備。",
     "groupTitle": "全部要點",
     "cards": [
-      {
+      {"id": "free-tuition-universities", "tab": "study", "region": "全球 · 免學費", "title": "免費大學", "desc": "<p>國際生可申的免學費或全額資助選項：伯里亞、深泉、柯蒂斯，MIT、哈佛等八所按需全助名校，德國、捷克、奧地利公立，政府獎學金。共 21 項。</p>", "primary": {"label": "查看專頁", "href": "/zh/services/free-tuition-universities/"}}, {
         "id": "japan-care-study",
         "tab": "study",
         "region": "日本 · 介護職業教育",
