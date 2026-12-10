@@ -20,7 +20,7 @@ module.exports=function(){
   .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','11 所英國獸醫學院的課程、學費、入學要求和面試形式，附 OTC 獸醫面試培訓。')
   
   .replace('海外督導 OTC｜海圖規劃・留學諮詢','海外督導雙語世界｜招生部')
-  .replace('href="https://wa.me/447947991572">立即諮詢','href="'+wa+'">聯絡招生部')
+  .replace('href="https://wa.me/447947991572">立即諮詢','href="'+wa+'">立即諮詢')
   .replace(/<section class="band service-review-strip">[\s\S]*?<\/section>/,'');
  const css=`<style>
  .music-page .consolidated-page{max-width:1100px;margin:auto;padding:8px 28px 36px;font-size:16px;line-height:1.85;color:#283c4a}

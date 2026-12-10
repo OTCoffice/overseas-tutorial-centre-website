@@ -1,0 +1,468 @@
+{
+ "path": "/zh/subject-planning/australia-veterinary/",
+ "name": "澳洲獸醫",
+ "titleZh": "澳洲獸醫｜墨大、悉大 DVM 先修科目，昆大等 7 所獸醫學院與香港城大｜海外督導 OTC",
+ "summaryZh": "澳洲獸醫兩條路：本科直入或學士後 4 年 DVM。墨大要一學期生物＋生化，悉大要化學、生物、生化各一學期；香港醫療科畢業生點樣補修先修科、學費、Casper 與面試。",
+ "updated": "2026-12-10",
+ "shareImageZh": "/assets/social/australia-veterinary-share-20261210.png",
+ "socialImageVersion": "v=20261210-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "intro": "澳洲獸醫有兩條路：中學畢業讀 5–6 年本科獸醫，或者有學士學位再讀 4 年獸醫博士（DVM）。香港讀完醫療科，主要申請墨爾本大學同悉尼大學的 DVM。兩間都要先修科：墨大要一個學期生物同一個學期生物化學；悉大要化學、生物、生物化學各一個學期。醫療科通常生物夠，化學最常欠，欠就要喺申請前補修單科。下面列出澳洲 7 間獸醫學院同香港城大，寫明學費、入學要求、先修科同測試；核對日期 2026-12-10，以入學年度官網為準。",
+ "sources": [
+  [
+   "墨大 DVM 入學要求",
+   "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/entry-requirements/"
+  ],
+  [
+   "墨大 DVM 常見問題",
+   "https://mvs.unimelb.edu.au/study/DVM-FAQs"
+  ],
+  [
+   "墨大申請日期",
+   "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/how-to-apply/"
+  ],
+  [
+   "悉大 DVM 課程規則",
+   "https://sydney.edu.au/handbooks/science_pg/accredited/veterinary_medicine.html"
+  ],
+  [
+   "悉大 2027 DVM 招生指南",
+   "https://www.sydney.edu.au/content/dam/courses/science/2027-dvm-admission-guide.pdf"
+  ],
+  [
+   "昆大獸醫科學學士",
+   "https://study.uq.edu.au/program/2378"
+  ],
+  [
+   "莫道克獸醫課程",
+   "https://www.murdoch.edu.au/course/undergraduate/b1402"
+  ],
+  [
+   "阿德萊德 DVM",
+   "https://adelaide.edu.au/study/degrees/doctor-of-veterinary-medicine/"
+  ],
+  [
+   "JCU 國際生常見問題",
+   "https://www.jcu.edu.au/applying-to-jcu/international/coursework/capped-courses/faqs"
+  ],
+  [
+   "查爾斯特國際生學費",
+   "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students"
+  ],
+  [
+   "城大獸醫學學士",
+   "https://www.cityu.edu.hk/admo/programmes/bachelor-veterinary-medicine"
+  ],
+  [
+   "城大學費",
+   "https://www.cityu.edu.hk/fo/htm/Degree_Fees.htm"
+  ]
+ ],
+ "groups": [
+  {
+   "id": "route",
+   "label": "先看定位",
+   "desc": "兩種入法、認證、時程、經驗、預算",
+   "anchor": "sec-route",
+   "heroNote": "先看這裡"
+  },
+  {
+   "id": "prereq",
+   "label": "先修科目",
+   "desc": "墨大生物＋生化，悉大再加化學",
+   "anchor": "sec-prereq",
+   "heroNote": "點樣補修"
+  },
+  {
+   "id": "pg",
+   "label": "畢業生入",
+   "desc": "墨大、悉大 4 年 DVM",
+   "anchor": "sec-pg",
+   "heroNote": "2 所"
+  },
+  {
+   "id": "ug",
+   "label": "本科直入",
+   "desc": "昆大、莫道克、阿德萊德、詹姆斯庫克、查爾斯特",
+   "anchor": "sec-ug",
+   "heroNote": "5 所"
+  },
+  {
+   "id": "other",
+   "label": "香港院校",
+   "desc": "城大獸醫學學士",
+   "anchor": "sec-other",
+   "heroNote": "1 所"
+  },
+  {
+   "id": "iv",
+   "label": "面試培訓",
+   "desc": "Casper、面試題庫與申請代辦",
+   "anchor": "sec-iv",
+   "heroNote": "題庫＋代辦"
+  }
+ ],
+ "dir": {
+  "tabs": [
+   "先看定位",
+   "先修科目",
+   "院校一覽",
+   "面試培訓"
+  ],
+  "title": "澳洲獸醫",
+  "subtitle": "先修科目、DVM 與本科獸醫院校、學費與入學要求；用層級篩選只看本科或畢業生課程。",
+  "search": "搜尋 學校、生化、Casper、學費",
+  "tip": "標「第三方」的數字來自升學資料網站，申請前以官網為準；先修科是否符合由大學錄取時審核，OTC 不保證錄取。"
+ },
+ "cards": [
+  [
+   "先看定位",
+   "兩種入法",
+   "路線",
+   "<p>澳洲獸醫有兩條路：一是中學畢業直接讀<b>本科獸醫</b>（昆士蘭、詹姆斯庫克、查爾斯特、莫道克等，5–6 年）；二是已有學士學位，再讀 4 年<b>畢業生獸醫博士（DVM）</b>，墨爾本大學和悉尼大學走呢條。香港讀完醫療科學位，主要睇 DVM。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "本科直入",
+     "DVM",
+     "4 年"
+    ]
+   }
+  ],
+  [
+   "先看定位",
+   "先看認證",
+   "AVBC",
+   "<p>澳洲獸醫學位由澳紐獸醫委員會（AVBC）認證，畢業可在澳洲註冊；墨大表示其 DVM 畢業生可在澳、紐、美、加、新加坡及香港執業，無須再考額外資格。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "AVBC",
+     "香港可執業"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/pathways/veterinarian/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>墨爾本大學：DVM 為國際認證學位，畢業可在澳洲、紐西蘭、美國、加拿大、新加坡及香港工作，無須另考資格。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/pathways/veterinarian/\" target=\"_blank\" rel=\"noopener\">墨大獸醫路徑 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "先看定位",
+   "申請時程",
+   "時程",
+   "<p>2027 入學已截止：墨大 DVM 2026 年 8 月 10 日開放、9 月 20 日截止，要考情境判斷測試（Casper）；悉大 DVM 2027 年入學的 Casper 最後考期為 2026 年 9 月 13 日。想讀 2028 年，2027 年年中就要補齊先修科、預約 Casper。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "Casper",
+     "9 月截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/how-to-apply/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>墨大 DVM 2027 入學（3 月開課）申請於 2026 年 8 月 10 日開放、9 月 20 日截止；所有申請人須完成認可的情境判斷測試（Casper）。悉大 2027 DVM 招生指南列明 Casper 最後考期為 2026 年 9 月 13 日。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/how-to-apply/\" target=\"_blank\" rel=\"noopener\">墨大申請日期 ↗</a></li><li><a href=\"https://www.sydney.edu.au/content/dam/courses/science/2027-dvm-admission-guide.pdf\" target=\"_blank\" rel=\"noopener\">悉大 2027 DVM 招生指南 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "先看定位",
+   "動物經驗",
+   "經驗",
+   "<p>悉大要交 DVM 招生陳述，列明獸醫及動物相關工作經驗與動物處理經驗，並附證明；墨大亦看個人陳述與動物相關經歷。醫療科背景唔代替動物經驗，最好有獸醫診所、農場、動物收容所實習。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "診所實習",
+     "招生陳述"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sydney.edu.au/content/dam/courses/science/2027-dvm-admission-guide.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>悉大 DVM 錄取依據：學士學位 GPA 最低達 credit 平均、完成先修科目、提交包括獸醫及動物處理經驗的 DVM 招生陳述並附證明。</p><ul><li><a href=\"https://www.sydney.edu.au/content/dam/courses/science/2027-dvm-admission-guide.pdf\" target=\"_blank\" rel=\"noopener\">悉大 2027 DVM 招生指南 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "先看定位",
+   "學費預算",
+   "預算",
+   "<p>澳洲獸醫國際生學費大約每年 7–9 萬澳元，DVM 讀 4 年，連生活費總預算要預 40 萬澳元以上；香港城大非本地生學費更高。下面每間學校卡上寫咗具體數字。</p>",
+   {
+    "group": "route",
+    "chips": [
+     "每年 7–9 萬",
+     "4 年"
+    ]
+   }
+  ],
+  [
+   "先修科目",
+   "墨大先修",
+   "墨爾本",
+   "<p class=\"ap-ex\"><b>要求：</b>學士學位內修過<b>一個學期生物</b>（細胞／普通生物）同<b>一個學期生物化學</b>；化學唔係硬性先修。</p><p class=\"ap-ex\"><b>未修過：</b>可經墨大「社區修讀計劃」（CAP）單科補修，或喺其他院校修讀合適科目；補修科目本身可能有先修要求。</p>",
+   {
+    "group": "prereq",
+    "chips": [
+     "生物",
+     "生化"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mvs.unimelb.edu.au/study/DVM-FAQs"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>墨大 DVM 常見問題：非加速路徑的畢業生申請人須完成一個學期生物及一個學期生物化學；未修讀者可透過墨大社區修讀計劃（CAP）修讀，或在其他院校修讀合適科目，惟這些科目本身可能另有先修要求。</p><ul><li><a href=\"https://mvs.unimelb.edu.au/study/DVM-FAQs\" target=\"_blank\" rel=\"noopener\">墨大 DVM 常見問題 ↗</a></li><li><a href=\"https://study.unimelb.edu.au/find/pathways/veterinarian/\" target=\"_blank\" rel=\"noopener\">墨大獸醫路徑 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "先修科目",
+   "悉大先修",
+   "悉尼",
+   "<p class=\"ap-ex\"><b>要求：</b>學士學位，另各修過<b>一個學期化學、生物、生物化學</b>，三科缺一不可。</p><p class=\"ap-ex\"><b>對照：</b>悉大列明可對應本校一年級化學（如 CHEM1011／1012）、生物等科目，自己對照課程大綱。</p>",
+   {
+    "group": "prereq",
+    "chips": [
+     "化學",
+     "生物",
+     "生化"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sydney.edu.au/handbooks/science_pg/accredited/veterinary_medicine.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>悉大 DVM 課程規則：申請人須持悉大或同等學士學位，並各完成一個學期的化學、生物及生物化學。</p><ul><li><a href=\"https://sydney.edu.au/handbooks/science_pg/accredited/veterinary_medicine.html\" target=\"_blank\" rel=\"noopener\">悉大 DVM 課程規則 ↗</a></li><li><a href=\"https://www.sydney.edu.au/handbooks/2027/science/postgraduate/accredited/veterinary-medicine/unit-of-study-table.html\" target=\"_blank\" rel=\"noopener\">悉大 DVM 科目表 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "先修科目",
+   "香港醫療",
+   "香港",
+   "<p>香港醫療科（護理、醫務化驗、健康科學等）通常讀過生理、微生物，<b>生物</b>多數夠；<b>生物化學</b>要睇科目名同大綱；<b>化學</b>最常欠。先攞成績表同科目大綱逐科對，欠邊科補邊科。</p>",
+   {
+    "group": "prereq",
+    "chips": [
+     "逐科對",
+     "化學常欠"
+    ]
+   }
+  ],
+  [
+   "先修科目",
+   "點樣補修",
+   "補修",
+   "<p>常見做法：一、報墨大 CAP 單科；二、喺本地或網上大學單科修讀一年級化學、生化（要有學分同成績表）；三、讀一年銜接理科。補完先申請，成績都計入競爭。</p>",
+   {
+    "group": "prereq",
+    "chips": [
+     "單科",
+     "網上",
+     "銜接"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mvs.unimelb.edu.au/study/DVM-FAQs"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>墨大表示，未修讀生物及生物化學的申請人可透過社區修讀計劃（CAP）修讀，或在其他院校修讀合適科目。</p><ul><li><a href=\"https://mvs.unimelb.edu.au/study/DVM-FAQs\" target=\"_blank\" rel=\"noopener\">墨大 DVM 常見問題 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "先修科目",
+   "成績門檻",
+   "GPA",
+   "<p class=\"ap-ex\"><b>悉大：</b>學士學位最低 credit 平均（65 分）。</p><p class=\"ap-ex\"><b>墨大：</b>按 DVM 專用 GPA 計法排名競爭，加個人陳述及 Casper。</p><p class=\"ap-ex\"><b>英語：</b>墨大雅思 7（寫作 7、單項不低於 6）；托福 91（寫作 26）。</p>",
+   {
+    "group": "prereq",
+    "chips": [
+     "credit 65",
+     "雅思 7"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/entry-requirements/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>墨大 DVM 英語要求：雅思 7.0（寫作 7.0，單項不低於 6.0），或托福 91（寫作 26、口語 19、閱讀 16、聽力 16）。悉大 DVM 要求學士學位 GPA 最低達 credit 平均。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/entry-requirements/\" target=\"_blank\" rel=\"noopener\">墨大 DVM 入學要求 ↗</a></li><li><a href=\"https://www.sydney.edu.au/content/dam/courses/science/2027-dvm-admission-guide.pdf\" target=\"_blank\" rel=\"noopener\">悉大 2027 DVM 招生指南 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "墨爾本大學",
+   "墨爾本",
+   "<p class=\"ap-en\">The University of Melbourne</p><div class=\"lv\"><div class=\"lv-row lv-ug lv-none\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">無本科直入；可讀理學士獸醫生物科學主修走加速路徑</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">獸醫博士 Doctor of Veterinary Medicine (DVM)</span><small>4 年；國際生 A$85,984／年（2026）</small></div></div><div class=\"lv-row lv-pd\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">理學士獸醫生物科學主修 → DVM 減一年</span><small>成績達 70% 並修指定科目</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>學士學位＋一學期生物＋一學期生化</span>；<span class=ap-score>雅思 7（寫作 7）；托福 91</span>；須考 Casper</p><p class=\"ap-ex\"><b>專業學術地位：</b>澳洲第一個 DVM 課程，維里比（Werribee）設教學獸醫院</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "pg",
+    "chips": [
+     "QS 2027 第 22",
+     "生物＋生化",
+     "Casper"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/entry-requirements/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>墨大 DVM 國際生 2026 年學費 A$85,984；入學須學士學位並修過一個學期生物及生物化學；雅思 7.0（寫作 7.0）或托福 91。2027 年 3 月入學申請 2026 年 9 月 20 日截止。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/entry-requirements/\" target=\"_blank\" rel=\"noopener\">墨大 DVM 入學要求 ↗</a></li><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/how-to-apply/\" target=\"_blank\" rel=\"noopener\">墨大申請日期 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "悉尼大學",
+   "悉尼",
+   "<p class=\"ap-en\">The University of Sydney</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫生物學士＋獸醫博士 Bachelor of Veterinary Biology / DVM</span><small>6 年；國際生約 A$65,900／年（第三方，2026）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">獸醫博士 Doctor of Veterinary Medicine (DVM)</span><small>4 年；國際生約 A$84,000／年（第三方）</small></div></div><div class=\"lv-row lv-pd lv-none\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">本校理科學位修齊先修科再申請 DVM</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>學士 credit 平均（65）＋化學、生物、生化各一學期</span>；<span class=ap-score>雅思 7（第三方）；托福見官網</span>；須考 Casper，交動物經驗陳述</p><p class=\"ap-ex\"><b>專業學術地位：</b>畢業可在澳洲及南非註冊，並可考北美獸醫執照試（NAVLE）</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "pg",
+    "chips": [
+     "QS 2027 第 28",
+     "化生生三科",
+     "Casper"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sydney.edu.au/handbooks/science_pg/accredited/veterinary_medicine.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>悉大 DVM 課程規則：須學士學位，並各修一個學期化學、生物及生物化學；畢業生可在澳洲及南非註冊執業，並可參加北美獸醫執照考試（NAVLE）。</p><ul><li><a href=\"https://sydney.edu.au/handbooks/science_pg/accredited/veterinary_medicine.html\" target=\"_blank\" rel=\"noopener\">悉大 DVM 課程規則 ↗</a></li><li><a href=\"https://www.sydney.edu.au/content/dam/courses/science/2027-dvm-admission-guide.pdf\" target=\"_blank\" rel=\"noopener\">悉大 2027 DVM 招生指南 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "昆士蘭大學",
+   "布里斯本",
+   "<p class=\"ap-en\">The University of Queensland</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫科學學士（榮譽）Bachelor of Veterinary Science (Honours)</span><small>5 年；國際生 A$89,712／年（2027）</small></div></div><div class=\"lv-row lv-pg lv-none\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生 DVM</span></div></div><div class=\"lv-row lv-pd lv-none\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">獸醫技術學士可作銜接路徑</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>中學成績競爭（本地錄取中位 ATAR 約 98.7）＋英文、化學</span>；<span class=ap-score>雅思 7（單項 7）；托福 100（第三方）</span>；須考 Casper</p><p class=\"ap-ex\"><b>專業學術地位：</b>位於蓋頓（Gatton）校區；獲澳紐、英國皇家獸醫學院、美國獸醫協會認證</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "ug",
+    "chips": [
+     "QS 2027 第 40",
+     "本科直入",
+     "Casper"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.uq.edu.au/program/2378"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>昆大獸醫科學學士（榮譽）5 年，蓋頓校區，國際生學費 A$89,712（2027）；先修英文及化學，須完成情境判斷測試。</p><ul><li><a href=\"https://study.uq.edu.au/program/2378\" target=\"_blank\" rel=\"noopener\">昆大獸醫科學學士 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "莫道克大學",
+   "珀斯",
+   "<p class=\"ap-en\">Murdoch University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">理學士／獸醫博士 Bachelor of Science / DVM</span><small>5 年；國際生首年 A$71,880（2027）</small></div></div><div class=\"lv-row lv-pg lv-none\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無獨立畢業生 DVM</span></div></div><div class=\"lv-row lv-pd lv-none\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">已有大學學歷可按大學成績申請</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>本地 ATAR 94；大學成績亦可申請</span>；<span class=ap-score>雅思見官網</span></p><p class=\"ap-ex\"><b>專業學術地位：</b>西澳唯一獸醫學位</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "ug",
+    "chips": [
+     "西澳唯一",
+     "5 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.murdoch.edu.au/course/undergraduate/b1402"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>莫道克理學士／獸醫博士：國際生首年學費 2027 年 A$71,880，全程 A$431,280；為西澳唯一獸醫學位。</p><ul><li><a href=\"https://www.murdoch.edu.au/course/undergraduate/b1402\" target=\"_blank\" rel=\"noopener\">莫道克獸醫課程 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "阿德萊德大學",
+   "阿德萊德",
+   "<p class=\"ap-en\">Adelaide University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">理學士（獸醫生物科學）Bachelor of Science (Veterinary Bioscience)</span><small>3 年；之後直升 DVM</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">獸醫博士 Doctor of Veterinary Medicine</span><small>3 年；國際生約 A$84,700／年（第三方，2027）；不接受直接申請</small></div></div><div class=\"lv-row lv-pd lv-none\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">只限本校理學士（獸醫生物科學）畢業生</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>DVM 只收本校理學士（獸醫生物科學）畢業生</span>；<span class=ap-score>雅思 7（單項 7）</span></p><p class=\"ap-ex\"><b>專業學術地位：</b>六年制獸醫課程，羅斯沃西（Roseworthy）校區</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "ug",
+    "chips": [
+     "QS 2027 第 79",
+     "不收外校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://adelaide.edu.au/study/degrees/doctor-of-veterinary-medicine/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>阿德萊德大學 DVM 不設直接入學，只收完成本校理學士（獸醫生物科學）的學生；該學士雅思要求總分及各單項 7.0。</p><ul><li><a href=\"https://adelaide.edu.au/study/degrees/doctor-of-veterinary-medicine/\" target=\"_blank\" rel=\"noopener\">阿德萊德 DVM ↗</a></li><li><a href=\"https://adelaideuni.edu.au/study/degrees/bachelor-of-science-veterinary-bioscience\" target=\"_blank\" rel=\"noopener\">理學士（獸醫生物科學） ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "詹姆斯庫克大學",
+   "湯斯維爾",
+   "<p class=\"ap-en\">James Cook University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫科學學士（榮譽）Bachelor of Veterinary Science (Honours)</span><small>5 年；國際生約 A$71,688／年（第三方）</small></div></div><div class=\"lv-row lv-pg lv-none\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生 DVM</span></div></div><div class=\"lv-row lv-pd lv-none\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">理學士動物獸醫生物科學首 45 學分後可申轉</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>國際生名額約 5 個，另交申請表</span>；<span class=ap-score>托福 94（寫作 27）</span>；2027 入學國際生 2026 年 6 月 30 日截止</p><p class=\"ap-ex\"><b>專業學術地位：</b>熱帶及鄉郊獸醫特色</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "ug",
+    "chips": [
+     "國際約 5 位",
+     "熱帶獸醫"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jcu.edu.au/applying-to-jcu/international/coursework/capped-courses/faqs"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>詹姆斯庫克大學 2026 年獸醫科學約有 5 個國際生名額；2027 入學國際生申請及文件截止日為 2026 年 6 月 30 日。</p><ul><li><a href=\"https://www.jcu.edu.au/applying-to-jcu/international/coursework/capped-courses/faqs\" target=\"_blank\" rel=\"noopener\">JCU 常見問題 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "查爾斯特大學",
+   "沃加沃加",
+   "<p class=\"ap-en\">Charles Sturt University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫生物學士／獸醫科學學士 Bachelor of Veterinary Biology / Bachelor of Veterinary Science</span><small>國際生 A$74,800／年（2027）</small></div></div><div class=\"lv-row lv-pg lv-none\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生 DVM</span></div></div><div class=\"lv-row lv-pd lv-none\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">本校無獸醫預科</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>以官網為準</span>；<span class=ap-score>雅思 7（第三方）</span></p><p class=\"ap-ex\"><b>專業學術地位：</b>沃加沃加（Wagga Wagga）校區，鄉郊大動物為主</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "ug",
+    "chips": [
+     "鄉郊",
+     "大動物"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>查爾斯特大學 2027 年國際生學費表：獸醫生物學士／獸醫科學學士（沃加沃加）每學年 A$74,800。</p><ul><li><a href=\"https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students\" target=\"_blank\" rel=\"noopener\">查爾斯特國際生學費 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "院校一覽",
+   "香港城市大學",
+   "香港",
+   "<p class=\"ap-en\">City University of Hong Kong</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫學學士 Bachelor of Veterinary Medicine (BVM)</span><small>6 年；本地生 HK$47,000／年（2026/27）；非本地生 HK$392,000／年（2026 入學）</small></div></div><div class=\"lv-row lv-pg lv-none\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">本校無畢業生 DVM</span></div></div><div class=\"lv-row lv-pd lv-none\"><b class=\"lv-b\">銜接</b><div><span class=\"lv-n\">本校無獸醫預科</span></div></div></div><p class=\"ap-ex\"><b>入學要求：</b><span class=ap-score>本地生經大學聯招 JS1801／非聯招 1801，本地名額約 30</span>；<span class=ap-score>非本地生雅思 6.5；托福 79（大學通用）</span>；入圍要面試</p><p class=\"ap-ex\"><b>專業學術地位：</b>與康奈爾大學獸醫學院合辦；獲 AVBC 及英國皇家獸醫學院雙認證</p><p class=\"ap-ex\"><b>面試／測試：</b><a href=\"/zh/services/vet-school-interview/\">OTC 獸醫面試題庫與模擬 →</a></p>",
+   {
+    "group": "other",
+    "chips": [
+     "QS 2027 第 52",
+     "本地 30 位",
+     "面試"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/admo/programmes/bachelor-veterinary-medicine"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>城大獸醫學學士 6 年，本地首年名額約 30（聯招及非聯招）；課程獲澳紐獸醫委員會（AVBC）及英國皇家獸醫學院（RCVS）認證；非本地生 2026 年入學學費每年 HK$392,000。</p><ul><li><a href=\"https://www.cityu.edu.hk/admo/programmes/bachelor-veterinary-medicine\" target=\"_blank\" rel=\"noopener\">城大獸醫學學士 ↗</a></li><li><a href=\"https://www.cityu.edu.hk/fo/htm/Degree_Fees.htm\" target=\"_blank\" rel=\"noopener\">城大學費 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-10。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。標「第三方」的數字來自升學資料網站，申請前須以官網核對。</p>"
+   }
+  ],
+  [
+   "面試培訓",
+   "面試題庫",
+   "OTC",
+   "<p>澳洲獸醫要考 Casper 情境判斷測試，城大入圍要面試。OTC 獸醫面試題庫與模擬：動機題、動物福利倫理、情境判斷，一對一模擬。</p>",
+   {
+    "group": "iv",
+    "chips": [
+     "Casper",
+     "模擬面試"
+    ],
+    "primary": {
+     "label": "培訓介紹",
+     "href": "/zh/services/vet-school-interview/"
+    }
+   }
+  ],
+  [
+   "面試培訓",
+   "申請代辦",
+   "OTC",
+   "<p>OTC 幫你逐科對先修科、揀補修科目、寫招生陳述同動物經驗、遞交申請。合作院校免代辦費；無佣金院校 ¥2,800（可付等值港幣）報 5 間。學費、申請費、考試費另計，錄取由學校決定。</p>",
+   {
+    "group": "iv",
+    "chips": [
+     "先修核對",
+     "招生陳述"
+    ]
+   }
+  ]
+ ],
+ "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助香港及海外學生核對獸醫先修科、規劃補修、準備動物經驗與招生陳述、遞交澳洲 DVM 及本科獸醫申請，並提供 Casper 與面試準備。合作院校免代辦費；無佣金院校 ¥2,800（或等值港幣／台幣）報 5 間。面試培訓見<a href=\"/zh/services/vet-school-interview/\">獸醫面試</a>。學費、申請費、考試費及簽證等第三方費用另計。錄取由院校決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">立即諮詢</a><a class=\"btn btn-secondary\" href=\"/zh/services/vet-school-interview/\">獸醫面試培訓</a></div></section>"
+}
