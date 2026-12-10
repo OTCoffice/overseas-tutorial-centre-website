@@ -1,326 +1,623 @@
 {
-  "slug": "korea-undergraduate-application",
-  "path": "/zh/services/korea-undergraduate-application/",
-  "titleZh": "韓國本科申請｜新生插班、TOPIK、預錄取、學費與獎學金｜海外督導 OTC",
-  "summaryZh": "韓國大學本科新生與插班申請：比較學歷、國籍、TOPIK 與英語課程、校考及預錄取條件，準備材料、費用、獎學金與 D-2-2 簽證，了解 OTC 免費代辦適用範圍。",
-  "socialImageVersion": "v=20261126-1",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "socialImageSource": "share-only",
-  "shareImageZh": "/assets/social/korea-undergraduate-application-share-20261126.png",
-  "socialTitleZh": "韓國本科",
-  "bodyFormat": "card-directory",
-  "name": "韓國本科",
-  "updated": "2026-11-30",
-  "directory": {
-    "title": "韓國本科",
-    "tabs": [
-      {
-        "id": "overview",
-        "label": "入學選擇"
-      },
-      {
-        "id": "transfer",
-        "label": "插班申請"
-      },
-      {
-        "id": "language",
-        "label": "語言路線"
-      },
-      {
-        "id": "apply",
-        "label": "材料時程"
-      },
-      {
-        "id": "cost",
-        "label": "費用資助"
-      },
-      {
-        "id": "visa",
-        "label": "簽證行前"
-      },
-      {
-        "id": "service",
-        "label": "申請服務"
-      }
+ "slug": "korea-undergraduate-application",
+ "path": "/zh/services/korea-undergraduate-application/",
+ "titleZh": "韓國本科申請｜新生插班、TOPIK、預錄取、學費與獎學金｜海外督導 OTC",
+ "summaryZh": "韓國大學本科新生與插班申請：比較學歷、國籍、TOPIK 與英語課程、校考及預錄取條件，準備材料、費用、獎學金與 D-2-2 簽證，了解 OTC 免費代辦適用範圍。",
+ "socialImageVersion": "v=20261126-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "shareImageZh": "/assets/social/korea-undergraduate-application-share-20261126.png",
+ "socialTitleZh": "韓國本科",
+ "bodyFormat": "card-directory",
+ "name": "韓國本科",
+ "updated": "2026-11-30",
+ "directory": {
+  "title": "韓國本科",
+  "tabs": [
+   {
+    "id": "schools",
+    "label": "院校清單"
+   },
+   {
+    "id": "overview",
+    "label": "入學選擇"
+   },
+   {
+    "id": "transfer",
+    "label": "插班申請"
+   },
+   {
+    "id": "language",
+    "label": "語言路線"
+   },
+   {
+    "id": "apply",
+    "label": "材料時程"
+   },
+   {
+    "id": "cost",
+    "label": "費用資助"
+   },
+   {
+    "id": "visa",
+    "label": "簽證行前"
+   },
+   {
+    "id": "service",
+    "label": "申請服務"
+   }
+  ],
+  "searchPlaceholder": "搜尋插班、學分、TOPIK",
+  "tipLabel": "語言路線",
+  "tip": "免 TOPIK 不等於免語言；有條件錄取須另查正式入學、補件期限及簽證條件。",
+  "groupTitle": "全部要點",
+  "cards": [
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "top",
+    "id": "kus-snu",
+    "zh": "首爾大學",
+    "en": "Seoul National University",
+    "loc": "首爾 Seoul｜冠岳區 Gwanak-gu",
+    "prog": "國際招生（韓語或英語）",
+    "fee": "以官網為準",
+    "len": "4 年制",
+    "req": "TOPIK 3 或雅思 6.0／托福 80",
+    "tag": "QS 38",
+    "href": "https://en-cdn.snu.ac.kr/admission/overview/faq/admission"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "top",
+    "id": "kus-yonsei",
+    "zh": "延世大學",
+    "en": "Yonsei University",
+    "loc": "首爾 Seoul｜西大門區 Seodaemun-gu",
+    "prog": "外國人特別招生（韓語授課）",
+    "fee": "₩4,770,000／首學期（文社科，2026）",
+    "len": "4 年制",
+    "req": "韓語或英語成績擇一；牙醫・護理・藥學須 TOPIK 5",
+    "tag": "QS 42",
+    "href": "https://www2.yonsei.ac.kr/entrance/2026/intl/2026_3_docu/2026.3_Int_Application_Guide(Eng).pdf"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "top",
+    "id": "kus-korea",
+    "zh": "高麗大學",
+    "en": "Korea University",
+    "loc": "首爾 Seoul｜城北區 Seongbuk-gu",
+    "prog": "第一類定專業・第二類大二選系",
+    "fee": "以官網為準",
+    "len": "4 年制",
+    "req": "第二類選系須 TOPIK 5 或雅思 7.0／托福 100",
+    "tag": "QS 52",
+    "href": "https://oia.korea.ac.kr/oia2026/Admission-Guide.do"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "top",
+    "id": "kus-skku",
+    "zh": "成均館大學",
+    "en": "Sungkyunkwan University",
+    "loc": "首爾 Seoul｜鍾路區 Jongno-gu",
+    "prog": "韓語授課・英語授課・自由探索",
+    "fee": "₩5,380,000／首學期（人文社科含入學金，2026）",
+    "len": "4 年制",
+    "req": "韓語授課升大二前須 TOPIK 4",
+    "tag": "QS 108",
+    "href": "https://admission-global.skku.edu/eng/"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "top",
+    "id": "kus-hanyang",
+    "zh": "漢陽大學",
+    "en": "Hanyang University",
+    "loc": "首爾 Seoul｜城東區 Seongdong-gu",
+    "prog": "經營學・媒體傳播（韓語授課）",
+    "fee": "₩5,279,000／學期（人文社科，第三方）",
+    "len": "4 年制",
+    "req": "入學前 TOPIK 4（第三方）；TOPIK 5 學費減 70%",
+    "tag": "QS 155",
+    "href": "https://oia.hanyang.ac.kr/"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "media",
+    "id": "kus-cau",
+    "zh": "中央大學",
+    "en": "Chung-Ang University",
+    "loc": "首爾 Seoul｜銅雀區 Dongjak-gu",
+    "prog": "大眾傳播・廣告公關・經營學",
+    "fee": "以官網為準；TOPIK 5 首學期減 50%",
+    "len": "4 年制",
+    "req": "TOPIK 4（設計、藝術類 3 級）",
+    "tag": "傳媒強",
+    "href": "https://oia.cau.ac.kr/bbs/board.php?tbl=bbs65"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "media",
+    "id": "kus-sogang",
+    "zh": "西江大學",
+    "en": "Sogang University",
+    "loc": "首爾 Seoul｜麻浦區 Mapo-gu",
+    "prog": "經營學・傳播（招牌專業）",
+    "fee": "以官網為準；TOPIK 5 獎學金 40%",
+    "len": "4 年制",
+    "req": "TOPIK 3（第三方）",
+    "tag": "經營強",
+    "href": "https://wwwe.sogang.ac.kr/wwwe/scholarships_01.html"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "media",
+    "id": "kus-khu",
+    "zh": "慶熙大學",
+    "en": "Kyung Hee University",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "媒體學・經營學（首爾校區）",
+    "fee": "以官網為準",
+    "len": "4 年制",
+    "req": "以當期簡章為準",
+    "tag": "QS 309",
+    "href": "http://iadmission.khu.ac.kr"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "t3",
+    "id": "kus-uos",
+    "zh": "首爾市立大學",
+    "en": "University of Seoul",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "外國人本科（韓語授課）",
+    "fee": "以官網為準",
+    "len": "4 年制",
+    "req": "TOPIK 3；未達 4 級限修學分",
+    "tag": "市立大",
+    "href": "https://eng.uos.ac.kr/koia/web/file/download/uu/0f4f20c9ab614e2d9e298e00692005e5"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "t3",
+    "id": "kus-kookmin",
+    "zh": "國民大學",
+    "en": "Kookmin University",
+    "loc": "首爾 Seoul｜城北區 Seongbuk-gu",
+    "prog": "外國人本科（韓語授課）",
+    "fee": "以官網為準；按 TOPIK 減 30–100%",
+    "len": "4 年制",
+    "req": "TOPIK 3 或語學堂 3 級",
+    "tag": "獎學金",
+    "href": "https://english.kookmin.ac.kr/admissions/undergraduate"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "t3",
+    "id": "kus-seoultech",
+    "zh": "首爾科學技術大學",
+    "en": "Seoul National University of Science and Technology",
+    "loc": "首爾 Seoul｜蘆原區 Nowon-gu",
+    "prog": "韓語授課・英語授課（經營、ITM 等）",
+    "fee": "以官網為準",
+    "len": "4 年制",
+    "req": "TOPIK 3；英授雅思 5.5／托福 71",
+    "tag": "可英授",
+    "href": "https://global.seoultech.ac.kr/apply"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "en",
+    "id": "kus-khu-gks",
+    "zh": "慶熙大學（國際校區）",
+    "en": "Kyung Hee University, Global Campus",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "全球韓國學（英語授課）",
+    "fee": "以官網為準",
+    "len": "4 年制",
+    "req": "雅思 5.5／托福 80",
+    "tag": "英授",
+    "href": "https://news.khu.ac.kr/resources/eng/GlobalKoreanStudies_0328.pdf"
+   },
+   {
+    "mini": true,
+    "tab": "schools",
+    "group": "en",
+    "id": "kus-hufs",
+    "zh": "韓國外國語大學（松島）",
+    "en": "Hankuk University of Foreign Studies, Songdo",
+    "loc": "松島 Songdo｜仁川 Incheon",
+    "prog": "外國學生不定專業（2027 新設）",
+    "fee": "以官網為準",
+    "len": "4 年制",
+    "req": "以當期簡章為準",
+    "tag": "新設",
+    "href": "https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631"
+   },
+   {
+    "id": "undergrad-1",
+    "tab": "overview",
+    "region": "入學選擇",
+    "title": "新生入學",
+    "desc": "<p>新生通常須完成相當於韓國高中教育的正規學歷，應屆生另查補交畢業證明的期限。A Level、IB、HKDSE、職業高中、轉學或非傳統教育背景，須逐校確認學歷與修業年限；不把「高中同等學歷」理解為所有證書均獲接納。</p>",
+    "primary": {
+     "label": "資格範例 →",
+     "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02"
+    },
+    "group": "g-overview"
+   },
+   {
+    "id": "undergrad-2",
+    "tab": "transfer",
+    "region": "插班申請",
+    "title": "插班入學",
+    "wide": true,
+    "desc": "<p>插班（편입，學士編入）按已讀年限和學分決定入讀年級。以下為常見條件，各校、各學系的年級與學分要求不同，以當期簡章為準。學士編入、跨專業、語學堂銜接及與讀碩比較，見<a href=\"/zh/services/korea-transfer-application/\">韓國插班</a>。</p><table><thead><tr><th>目前學歷</th><th>常見可申請</th></tr></thead><tbody><tr><td>四年制大學讀滿 1 年（2 學期），修滿畢業學分約 25%</td><td>大二</td></tr><tr><td>四年制大學讀滿 2 年（4 學期），修滿畢業學分約 50%</td><td>大三</td></tr><tr><td>專科（2–3 年制）畢業或應屆畢業</td><td>大三；部分學校只收大二</td></tr><tr><td>三年制專科畢業，或四年制讀滿 3 年</td><td>大四（少數學校）</td></tr><tr><td>已取得學士學位</td><td>學士編入（另讀第二學位）</td></tr></tbody></table><p>部分學校對「本人外國籍」與「本人及父母均為外國籍」設不同條件，例如高麗大學外國人插班簡章。季節學期一般不計入學期數。</p>",
+    "primary": {
+     "label": "高麗簡章 →",
+     "href": "https://siae.korea.ac.kr/bbs/siae/538/166142/download.do"
+    },
+    "secondary": {
+     "label": "光云簡章 →",
+     "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
+    },
+    "group": "g-transfer"
+   },
+   {
+    "id": "transfer-credit",
+    "tab": "transfer",
+    "region": "插班申請",
+    "title": "學分轉換",
+    "desc": "<p>錄取年級不等於全部學分獲承認。入學後學校逐科認定學分，跨專業申請常要補修專業必修，畢業時間可能延長。申請前請準備課程大綱和成績單，先問清可轉學分、轉入後必修及預計畢業學期。</p>",
+    "group": "g-transfer"
+   },
+   {
+    "id": "transfer-language",
+    "tab": "transfer",
+    "region": "插班申請",
+    "title": "插班語言",
+    "desc": "<p>韓語授課學系多要求 TOPIK 3 級以上；護理、物理治療等學系常要求 4 級，幼兒教育可高至 5 級。部分學校接受校內韓語考試或指定語學院結業代替。英語授課學系另看 TOEFL、IELTS 等成績。</p>",
+    "primary": {
+     "label": "三育例子 →",
+     "href": "https://iie.syu.ac.kr/admission/undergraduate"
+    },
+    "group": "g-transfer"
+   },
+   {
+    "id": "transfer-docs",
+    "tab": "transfer",
+    "region": "插班申請",
+    "title": "插班材料",
+    "desc": "<ul><li>高中及大學／專科畢業證或在讀、修業證明</li><li>全部成績單及學分證明，按簽發地辦海牙認證或領事認證</li><li>護照、本人及父母國籍與關係證明（按校要求）</li><li>TOPIK 或英語成績</li><li>存款證明，金額按校，例如有學校要求 2,000 萬韓元以上</li><li>自我介紹、學習計劃，部分學校另要肺結核檢查</li></ul>",
+    "wide": false,
+    "group": "g-transfer"
+   },
+   {
+    "id": "undergrad-3",
+    "tab": "overview",
+    "region": "入學選擇",
+    "title": "選校專業",
+    "desc": "<p>按授課語言、學科內容、校區、入學資格及全程預算比較。商科、傳媒、理工與藝術的審查方式不同，設計、音樂、表演或美容方向還須分清學位課程與短期職業培訓。院校目錄中的收錄不代表合作或保證錄取。</p>",
+    "primary": {
+     "label": "院校目錄 →",
+     "href": "/zh/universities/south-korea/"
+    },
+    "group": "g-overview"
+   },
+   {
+    "id": "section-1",
+    "tab": "language",
+    "region": "語言路線",
+    "title": "韓語要求",
+    "desc": "<p>韓語授課常要求 TOPIK 或校方認可證明，級別、有效期及補件期限須按學系確認。例如光云 2026 秋季簡章列有 TOPIK 3 級及指定語學課程等途徑；這是單校例子，不能當作全韓國統一門檻。入學與畢業語言條件也可能不同。</p>",
+    "primary": {
+     "label": "要求範例 →",
+     "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
+    },
+    "group": "g-language"
+   },
+   {
+    "id": "undergrad-5",
+    "tab": "language",
+    "region": "語言路線",
+    "title": "英授課程",
+    "desc": "<p>英語授課須另查語言證明。延世 UIC 自 2027 年入學起，要求提交認可英語考試或替代證明；指定考試未設最低分數，不代表免交文件。校方列有符合條件的全英語高中授課證明等途徑，應按當期清單判斷。</p>",
+    "primary": {
+     "label": "UIC申請 →",
+     "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02"
+    },
+    "group": "g-language"
+   },
+   {
+    "id": "undergrad-6",
+    "tab": "language",
+    "region": "語言路線",
+    "title": "校考替代",
+    "desc": "<p>部分學校接受自辦韓語考試、指定語學堂結業或其他認可證明。這是以另一種方式滿足語言條件，不是免語言；可用的課程、級別、考試日期、有效期及適用學系須分別查明，也不代表不同學校的結業證通用。</p>",
+    "primary": {
+     "label": "慶熙簡章 →",
+     "href": "https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "group": "g-language"
+   },
+   {
+    "id": "section-2",
+    "tab": "language",
+    "region": "語言路線",
+    "title": "預錄條件",
+    "desc": "<p>有條件錄取可能要求先修韓語，達標後才正式升讀學位。例如光云 2026 秋季簡章要求完成指定韓語條件後於下一學期入讀本科，且有條件錄取本身不能用來轉為 D-2 居留。須查最長保留期限、未達標處理及另外的語言課費用。</p>",
+    "primary": {
+     "label": "條件範例 →",
+     "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
+    },
+    "group": "g-language"
+   },
+   {
+    "id": "section-preadmit-review",
+    "tab": "language",
+    "region": "語言路線",
+    "title": "預錄審查",
+    "desc": "<p>無語言預錄取多數只看書面材料：高中成績、學歷資料、專業是否相符及學習動機，部分學校要求自我介紹或學習計畫，必要時加面試。不需交文書時，審查主要落在成績與學歷資料。熱門學校及專業競爭大，一所未錄不代表其他學校結果。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 學校招生簡章</p><h4>審查方式</h4><ul><li>梨花女子大學：按提交材料綜合評價學業能力、語言能力、專業適合度及學習動機；必要時可面試（海外居住者以電話或視像）。9 月入學一般在同年 3–6 月進行招生。</li><li>中央大學 2027 年 3 月入學外國人招生：多數學系書面評價 100%；醫學院書面 50% + 面試 50%；藝術及體育類書面 50% + 實技或作品集 50%。未達韓語標準的合格者列為「預備合格」，兩年內取得 TOPIK 4 級或完成本校語言教育院 4 級以上，可再申請同一學系並轉為最終合格。</li><li>慶熙大學 2027 年春季外國人招生：取消面試，藝體以外學系改為書面評價 100%。</li></ul><p class=\"cd-source\">核對：2026-11-30。以下為各校公開簡章的中文摘要，非官方譯文；各校、各學期做法不同，以當期簡章為準。</p><ul><li><a href=\"https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do\" target=\"_blank\" rel=\"noopener\">梨花女子大學外國人招生簡章</a></li><li><a href=\"https://kecla.org/uploads/board/attach2/20260821085932.pdf\" target=\"_blank\" rel=\"noopener\">中央大學 2027 年 3 月入學外國人招生簡章（轉載）</a></li><li><a href=\"https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/Guidelines%20for%20Undergraduate%20International%20Admission_2027%20Spring.pdf\" target=\"_blank\" rel=\"noopener\">慶熙大學 2027 年春季外國人招生簡章（轉載）</a></li></ul>",
+    "group": "g-language"
+   },
+   {
+    "id": "undergrad-8",
+    "tab": "apply",
+    "region": "材料時程",
+    "title": "學歷國籍",
+    "desc": "<p>外國人招生常要求本人及父母均非韓國國籍；另有全程海外教育等其他資格途徑。雙重國籍、曾有韓國國籍或特殊家庭情況應另核對。學歷審核也會查看畢業證明、歷年成績及修業經歷，不能只看護照判斷資格。</p>",
+    "group": "g-apply"
+   },
+   {
+    "id": "section-3",
+    "tab": "apply",
+    "region": "材料時程",
+    "title": "申請材料",
+    "desc": "<p>常見為申請表、高中畢業或預計畢業證明、歷年成績、本人及父母國籍與親屬關係資料、語言及財力證明；插班另交前置大學學歷、成績及學分。按文件簽發地與校方要求辦翻譯、公證、Apostille 或領事認證，並分清上傳及正本遞交。</p>",
+    "group": "g-apply"
+   },
+   {
+    "id": "undergrad-10",
+    "tab": "apply",
+    "region": "材料時程",
+    "title": "文書作品",
+    "desc": "<p>依學校要求準備自我介紹、學習計畫、活動或其他補充資料，說明興趣、已有基礎及學習目標。藝術、設計、音樂與表演另查作品集、試演或面試規格，尤其作品數量、影片長度及本人貢獻；不將所有專業一概列為免試入學。</p>",
+    "primary": {
+     "label": "作品輔導 →",
+     "href": "/zh/services/art-portfolio-coaching/"
+    },
+    "group": "g-apply"
+   },
+   {
+    "id": "section-4",
+    "tab": "apply",
+    "region": "材料時程",
+    "title": "申請時程",
+    "desc": "<p>常見有 3 月與 9 月入學，但網申、正本收件、語言補交及面試可能分開截止。延世 UIC 2027 春季網申已於 2026 年 9 月 22 日截止，正本收件為 10 月 2 日；秋季 2027 時程仍須按校方公告確認。建議提前 6–12 個月準備，不套用統一月份表。</p>",
+    "primary": {
+     "label": "時程範例 →",
+     "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02"
+    },
+    "group": "g-apply"
+   },
+   {
+    "id": "undergrad-12",
+    "tab": "cost",
+    "region": "費用資助",
+    "title": "學費預算",
+    "desc": "<p>以下為延世 UIC 公布的 2026 年國際生途徑學費例子，單位為韓元、按每學期計；不可套用其他學院或學校。</p><table><thead><tr><th>項目</th><th>首學期</th><th>其後每學期</th></tr></thead><tbody><tr><td>學費</td><td>8,416,000</td><td>8,202,000</td></tr><tr><td>校方另列雜費</td><td>61,000</td><td>56,000</td></tr></tbody></table><p>一般本科與國際學院收費可能不同，也須確認首年是否先修 Global Basic Education Division 及其學費。另列適用的語學課、住宿與生活費；2027 金額以新公告為準。</p>",
+    "primary": {
+     "label": "學費來源 →",
+     "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_03"
+    },
+    "wide": true,
+    "group": "g-cost"
+   },
+   {
+    "id": "undergrad-13",
+    "tab": "cost",
+    "region": "費用資助",
+    "title": "生活開支",
+    "desc": "<p>Study in Korea 的生活費規劃參考約每月 75 萬至 100 萬韓元；實際依城市、宿舍或租屋、膳食和交通而異，首爾校外住宿可能更高。另預留押金、保險、機票及初次安頓費，這項生活預算不等於簽證資金證明門檻。</p>",
+    "primary": {
+     "label": "生活資料 →",
+     "href": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    "group": "g-cost"
+   },
+   {
+    "id": "undergrad-14",
+    "tab": "cost",
+    "region": "費用資助",
+    "title": "獎學金",
+    "desc": "<p>校內獎學金須分清首學期、全程及續領條件，並查是否另行申請。GKS-U 2027 指南已公布，須按國籍、學歷、年齡、成績與指定院校／學系核對；使館與大學途徑的期限不同，公布指南不等於目前仍受理，也不能套用 GKS 碩士規則。</p>",
+    "primary": {
+     "label": "GKS指南 →",
+     "href": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsRead.do?bbsId=BBSMSTR_000000000461&nttId=4522"
+    },
+    "group": "g-cost"
+   },
+   {
+    "id": "undergrad-15",
+    "tab": "visa",
+    "region": "簽證行前",
+    "title": "簽證類別",
+    "desc": "<p>學士學位通常對應 D-2-2，韓語研修通常為 D-4-1。錄取後依學校發出的標準入學許可及受理地韓國使領館清單辦理；語學堂錄取或本科預錄取，不等於已符合正式學位簽證條件。在韓國境內轉換居留須另查資格。</p>",
+    "primary": {
+     "label": "簽證資料 →",
+     "href": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do"
+    },
+    "group": "g-visa"
+   },
+   {
+    "id": "undergrad-16",
+    "tab": "visa",
+    "region": "簽證行前",
+    "title": "資金證明",
+    "desc": "<p>學校與領事機關可能分別要求存款或其他財力證明，金額、幣別、帳戶持有人、開立時間及存期依個案確認。使用父母帳戶時常須親屬關係資料；未成年申請者也須查簽署與監護要求，不將單校或舊年度金額概括為所有申請。</p>",
+    "group": "g-visa"
+   },
+   {
+    "id": "undergrad-17",
+    "tab": "visa",
+    "region": "簽證行前",
+    "title": "住宿行前",
+    "desc": "<p>宿舍通常須另行申請，確認名額、校區、入住日期、膳食、押金及取消安排；校外租屋則另核對合約與通勤。完成錄取與簽證後，再依學校安排準備保險、入境及居留登記，未成年學生另外確認校方接收與住宿政策。</p>",
+    "group": "g-visa"
+   },
+   {
+    "id": "undergrad-18",
+    "tab": "service",
+    "region": "申請服務",
+    "title": "服務內容",
+    "desc": "<p>OTC 協助比較新生或插班途徑、核對當期簡章、整理材料時程、修改自我介紹與學習計畫、遞交及跟進補件，並提供簽證材料清單。申請人確認真實資料與最終文件；作品、考試及面試由本人完成，不代做或承諾錄取。</p>",
+    "group": "g-service"
+   },
+   {
+    "id": "section-5",
+    "tab": "service",
+    "region": "申請服務",
+    "title": "服務費用",
+    "desc": "<p>符合合作院校條件的標準申請免費代辦。院校報名費、TOPIK／英語考試、文件認證與翻譯、簽證、學費及生活支出等第三方費用另計。非合作院校，或另加韓語、作品及面試輔導，開始前書面確認範圍與報價，不把免費代辦理解為所有服務免費。</p>",
+    "group": "g-service"
+   },
+   {
+    "id": "section-6",
+    "tab": "service",
+    "region": "申請服務",
+    "title": "申請流程",
+    "desc": "",
+    "wide": true,
+    "steps": [
+     {
+      "label": "提供背景",
+      "key": "說清<em>專業與預算</em>",
+      "text": "提供學歷、成績概況、語言、目標專業、入學季與預算。"
+     },
+     {
+      "label": "核對資格",
+      "key": "新生或<em>插班</em>",
+      "text": "核對新生／插班資格、授課語言與截止日，確認委託範圍。"
+     },
+     {
+      "label": "整理遞交",
+      "key": "文書<em>作品認證</em>",
+      "text": "整理文書、作品、認證與翻譯，按要求遞交。"
+     },
+     {
+      "label": "面試校考",
+      "key": "跟進<em>錄取結果</em>",
+      "text": "準備面試或校考，跟進補件及錄取結果。"
+     },
+     {
+      "label": "錄取入學",
+      "key": "核對<em>付款簽證</em>",
+      "text": "錄取後核對付款、簽證與住宿，安排入學。"
+     }
     ],
-    "searchPlaceholder": "搜尋插班、學分、TOPIK",
-    "tipLabel": "語言路線",
-    "tip": "免 TOPIK 不等於免語言；有條件錄取須另查正式入學、補件期限及簽證條件。",
-    "groupTitle": "全部要點",
-    "cards": [
-      {
-        "id": "undergrad-1",
-        "tab": "overview",
-        "region": "入學選擇",
-        "title": "新生入學",
-        "desc": "<p>新生通常須完成相當於韓國高中教育的正規學歷，應屆生另查補交畢業證明的期限。A Level、IB、HKDSE、職業高中、轉學或非傳統教育背景，須逐校確認學歷與修業年限；不把「高中同等學歷」理解為所有證書均獲接納。</p>",
-        "primary": {
-          "label": "資格範例 →",
-          "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02"
-        }
-      },
-      {
-        "id": "undergrad-2",
-        "tab": "transfer",
-        "region": "插班申請",
-        "title": "插班入學",
-        "wide": true,
-        "desc": "<p>插班（편입，學士編入）按已讀年限和學分決定入讀年級。以下為常見條件，各校、各學系的年級與學分要求不同，以當期簡章為準。學士編入、跨專業、語學堂銜接及與讀碩比較，見<a href=\"/zh/services/korea-transfer-application/\">韓國插班</a>。</p><table><thead><tr><th>目前學歷</th><th>常見可申請</th></tr></thead><tbody><tr><td>四年制大學讀滿 1 年（2 學期），修滿畢業學分約 25%</td><td>大二</td></tr><tr><td>四年制大學讀滿 2 年（4 學期），修滿畢業學分約 50%</td><td>大三</td></tr><tr><td>專科（2–3 年制）畢業或應屆畢業</td><td>大三；部分學校只收大二</td></tr><tr><td>三年制專科畢業，或四年制讀滿 3 年</td><td>大四（少數學校）</td></tr><tr><td>已取得學士學位</td><td>學士編入（另讀第二學位）</td></tr></tbody></table><p>部分學校對「本人外國籍」與「本人及父母均為外國籍」設不同條件，例如高麗大學外國人插班簡章。季節學期一般不計入學期數。</p>",
-        "primary": {
-          "label": "高麗簡章 →",
-          "href": "https://siae.korea.ac.kr/bbs/siae/538/166142/download.do"
-        },
-        "secondary": {
-          "label": "光云簡章 →",
-          "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
-        }
-      },
-      {
-        "id": "transfer-credit",
-        "tab": "transfer",
-        "region": "插班申請",
-        "title": "學分轉換",
-        "desc": "<p>錄取年級不等於全部學分獲承認。入學後學校逐科認定學分，跨專業申請常要補修專業必修，畢業時間可能延長。申請前請準備課程大綱和成績單，先問清可轉學分、轉入後必修及預計畢業學期。</p>"
-      },
-      {
-        "id": "transfer-language",
-        "tab": "transfer",
-        "region": "插班申請",
-        "title": "插班語言",
-        "desc": "<p>韓語授課學系多要求 TOPIK 3 級以上；護理、物理治療等學系常要求 4 級，幼兒教育可高至 5 級。部分學校接受校內韓語考試或指定語學院結業代替。英語授課學系另看 TOEFL、IELTS 等成績。</p>",
-        "primary": {
-          "label": "三育例子 →",
-          "href": "https://iie.syu.ac.kr/admission/undergraduate"
-        }
-      },
-      {
-        "id": "transfer-docs",
-        "tab": "transfer",
-        "region": "插班申請",
-        "title": "插班材料",
-        "desc": "<ul><li>高中及大學／專科畢業證或在讀、修業證明</li><li>全部成績單及學分證明，按簽發地辦海牙認證或領事認證</li><li>護照、本人及父母國籍與關係證明（按校要求）</li><li>TOPIK 或英語成績</li><li>存款證明，金額按校，例如有學校要求 2,000 萬韓元以上</li><li>自我介紹、學習計劃，部分學校另要肺結核檢查</li></ul>",
-        "wide": false
-      },
-      {
-        "id": "undergrad-3",
-        "tab": "overview",
-        "region": "入學選擇",
-        "title": "選校專業",
-        "desc": "<p>按授課語言、學科內容、校區、入學資格及全程預算比較。商科、傳媒、理工與藝術的審查方式不同，設計、音樂、表演或美容方向還須分清學位課程與短期職業培訓。院校目錄中的收錄不代表合作或保證錄取。</p>",
-        "primary": {
-          "label": "院校目錄 →",
-          "href": "/zh/universities/south-korea/"
-        }
-      },
-      {
-        "id": "section-1",
-        "tab": "language",
-        "region": "語言路線",
-        "title": "韓語要求",
-        "desc": "<p>韓語授課常要求 TOPIK 或校方認可證明，級別、有效期及補件期限須按學系確認。例如光云 2026 秋季簡章列有 TOPIK 3 級及指定語學課程等途徑；這是單校例子，不能當作全韓國統一門檻。入學與畢業語言條件也可能不同。</p>",
-        "primary": {
-          "label": "要求範例 →",
-          "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
-        }
-      },
-      {
-        "id": "undergrad-5",
-        "tab": "language",
-        "region": "語言路線",
-        "title": "英授課程",
-        "desc": "<p>英語授課須另查語言證明。延世 UIC 自 2027 年入學起，要求提交認可英語考試或替代證明；指定考試未設最低分數，不代表免交文件。校方列有符合條件的全英語高中授課證明等途徑，應按當期清單判斷。</p>",
-        "primary": {
-          "label": "UIC申請 →",
-          "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02"
-        }
-      },
-      {
-        "id": "undergrad-6",
-        "tab": "language",
-        "region": "語言路線",
-        "title": "校考替代",
-        "desc": "<p>部分學校接受自辦韓語考試、指定語學堂結業或其他認可證明。這是以另一種方式滿足語言條件，不是免語言；可用的課程、級別、考試日期、有效期及適用學系須分別查明，也不代表不同學校的結業證通用。</p>",
-        "primary": {
-          "label": "慶熙簡章 →",
-          "href": "https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
-        }
-      },
-      {
-        "id": "section-2",
-        "tab": "language",
-        "region": "語言路線",
-        "title": "預錄條件",
-        "desc": "<p>有條件錄取可能要求先修韓語，達標後才正式升讀學位。例如光云 2026 秋季簡章要求完成指定韓語條件後於下一學期入讀本科，且有條件錄取本身不能用來轉為 D-2 居留。須查最長保留期限、未達標處理及另外的語言課費用。</p>",
-        "primary": {
-          "label": "條件範例 →",
-          "href": "https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf"
-        }
-      },
-      {
-        "id": "section-preadmit-review",
-        "tab": "language",
-        "region": "語言路線",
-        "title": "預錄審查",
-        "desc": "<p>無語言預錄取多數只看書面材料：高中成績、學歷資料、專業是否相符及學習動機，部分學校要求自我介紹或學習計畫，必要時加面試。不需交文書時，審查主要落在成績與學歷資料。熱門學校及專業競爭大，一所未錄不代表其他學校結果。</p>",
-        "primary": {
-          "label": "官方說明",
-          "href": "https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do"
-        },
-        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 學校招生簡章</p><h4>審查方式</h4><ul><li>梨花女子大學：按提交材料綜合評價學業能力、語言能力、專業適合度及學習動機；必要時可面試（海外居住者以電話或視像）。9 月入學一般在同年 3–6 月進行招生。</li><li>中央大學 2027 年 3 月入學外國人招生：多數學系書面評價 100%；醫學院書面 50% + 面試 50%；藝術及體育類書面 50% + 實技或作品集 50%。未達韓語標準的合格者列為「預備合格」，兩年內取得 TOPIK 4 級或完成本校語言教育院 4 級以上，可再申請同一學系並轉為最終合格。</li><li>慶熙大學 2027 年春季外國人招生：取消面試，藝體以外學系改為書面評價 100%。</li></ul><p class=\"cd-source\">核對：2026-11-30。以下為各校公開簡章的中文摘要，非官方譯文；各校、各學期做法不同，以當期簡章為準。</p><ul><li><a href=\"https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do\" target=\"_blank\" rel=\"noopener\">梨花女子大學外國人招生簡章</a></li><li><a href=\"https://kecla.org/uploads/board/attach2/20260821085932.pdf\" target=\"_blank\" rel=\"noopener\">中央大學 2027 年 3 月入學外國人招生簡章（轉載）</a></li><li><a href=\"https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/Guidelines%20for%20Undergraduate%20International%20Admission_2027%20Spring.pdf\" target=\"_blank\" rel=\"noopener\">慶熙大學 2027 年春季外國人招生簡章（轉載）</a></li></ul>"
-      },
-      {
-        "id": "undergrad-8",
-        "tab": "apply",
-        "region": "材料時程",
-        "title": "學歷國籍",
-        "desc": "<p>外國人招生常要求本人及父母均非韓國國籍；另有全程海外教育等其他資格途徑。雙重國籍、曾有韓國國籍或特殊家庭情況應另核對。學歷審核也會查看畢業證明、歷年成績及修業經歷，不能只看護照判斷資格。</p>"
-      },
-      {
-        "id": "section-3",
-        "tab": "apply",
-        "region": "材料時程",
-        "title": "申請材料",
-        "desc": "<p>常見為申請表、高中畢業或預計畢業證明、歷年成績、本人及父母國籍與親屬關係資料、語言及財力證明；插班另交前置大學學歷、成績及學分。按文件簽發地與校方要求辦翻譯、公證、Apostille 或領事認證，並分清上傳及正本遞交。</p>"
-      },
-      {
-        "id": "undergrad-10",
-        "tab": "apply",
-        "region": "材料時程",
-        "title": "文書作品",
-        "desc": "<p>依學校要求準備自我介紹、學習計畫、活動或其他補充資料，說明興趣、已有基礎及學習目標。藝術、設計、音樂與表演另查作品集、試演或面試規格，尤其作品數量、影片長度及本人貢獻；不將所有專業一概列為免試入學。</p>",
-        "primary": {
-          "label": "作品輔導 →",
-          "href": "/zh/services/art-portfolio-coaching/"
-        }
-      },
-      {
-        "id": "section-4",
-        "tab": "apply",
-        "region": "材料時程",
-        "title": "申請時程",
-        "desc": "<p>常見有 3 月與 9 月入學，但網申、正本收件、語言補交及面試可能分開截止。延世 UIC 2027 春季網申已於 2026 年 9 月 22 日截止，正本收件為 10 月 2 日；秋季 2027 時程仍須按校方公告確認。建議提前 6–12 個月準備，不套用統一月份表。</p>",
-        "primary": {
-          "label": "時程範例 →",
-          "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02"
-        }
-      },
-      {
-        "id": "undergrad-12",
-        "tab": "cost",
-        "region": "費用資助",
-        "title": "學費預算",
-        "desc": "<p>以下為延世 UIC 公布的 2026 年國際生途徑學費例子，單位為韓元、按每學期計；不可套用其他學院或學校。</p><table><thead><tr><th>項目</th><th>首學期</th><th>其後每學期</th></tr></thead><tbody><tr><td>學費</td><td>8,416,000</td><td>8,202,000</td></tr><tr><td>校方另列雜費</td><td>61,000</td><td>56,000</td></tr></tbody></table><p>一般本科與國際學院收費可能不同，也須確認首年是否先修 Global Basic Education Division 及其學費。另列適用的語學課、住宿與生活費；2027 金額以新公告為準。</p>",
-        "primary": {
-          "label": "學費來源 →",
-          "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_03"
-        },
-        "wide": true
-      },
-      {
-        "id": "undergrad-13",
-        "tab": "cost",
-        "region": "費用資助",
-        "title": "生活開支",
-        "desc": "<p>Study in Korea 的生活費規劃參考約每月 75 萬至 100 萬韓元；實際依城市、宿舍或租屋、膳食和交通而異，首爾校外住宿可能更高。另預留押金、保險、機票及初次安頓費，這項生活預算不等於簽證資金證明門檻。</p>",
-        "primary": {
-          "label": "生活資料 →",
-          "href": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
-        }
-      },
-      {
-        "id": "undergrad-14",
-        "tab": "cost",
-        "region": "費用資助",
-        "title": "獎學金",
-        "desc": "<p>校內獎學金須分清首學期、全程及續領條件，並查是否另行申請。GKS-U 2027 指南已公布，須按國籍、學歷、年齡、成績與指定院校／學系核對；使館與大學途徑的期限不同，公布指南不等於目前仍受理，也不能套用 GKS 碩士規則。</p>",
-        "primary": {
-          "label": "GKS指南 →",
-          "href": "https://www.studyinkorea.go.kr/ko/notice/scholarshipsRead.do?bbsId=BBSMSTR_000000000461&nttId=4522"
-        }
-      },
-      {
-        "id": "undergrad-15",
-        "tab": "visa",
-        "region": "簽證行前",
-        "title": "簽證類別",
-        "desc": "<p>學士學位通常對應 D-2-2，韓語研修通常為 D-4-1。錄取後依學校發出的標準入學許可及受理地韓國使領館清單辦理；語學堂錄取或本科預錄取，不等於已符合正式學位簽證條件。在韓國境內轉換居留須另查資格。</p>",
-        "primary": {
-          "label": "簽證資料 →",
-          "href": "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do"
-        }
-      },
-      {
-        "id": "undergrad-16",
-        "tab": "visa",
-        "region": "簽證行前",
-        "title": "資金證明",
-        "desc": "<p>學校與領事機關可能分別要求存款或其他財力證明，金額、幣別、帳戶持有人、開立時間及存期依個案確認。使用父母帳戶時常須親屬關係資料；未成年申請者也須查簽署與監護要求，不將單校或舊年度金額概括為所有申請。</p>"
-      },
-      {
-        "id": "undergrad-17",
-        "tab": "visa",
-        "region": "簽證行前",
-        "title": "住宿行前",
-        "desc": "<p>宿舍通常須另行申請，確認名額、校區、入住日期、膳食、押金及取消安排；校外租屋則另核對合約與通勤。完成錄取與簽證後，再依學校安排準備保險、入境及居留登記，未成年學生另外確認校方接收與住宿政策。</p>"
-      },
-      {
-        "id": "undergrad-18",
-        "tab": "service",
-        "region": "申請服務",
-        "title": "服務內容",
-        "desc": "<p>OTC 協助比較新生或插班途徑、核對當期簡章、整理材料時程、修改自我介紹與學習計畫、遞交及跟進補件，並提供簽證材料清單。申請人確認真實資料與最終文件；作品、考試及面試由本人完成，不代做或承諾錄取。</p>"
-      },
-      {
-        "id": "section-5",
-        "tab": "service",
-        "region": "申請服務",
-        "title": "服務費用",
-        "desc": "<p>符合合作院校條件的標準申請免費代辦。院校報名費、TOPIK／英語考試、文件認證與翻譯、簽證、學費及生活支出等第三方費用另計。非合作院校，或另加韓語、作品及面試輔導，開始前書面確認範圍與報價，不把免費代辦理解為所有服務免費。</p>"
-      },
-      {
-        "id": "section-6",
-        "tab": "service",
-        "region": "申請服務",
-        "title": "申請流程",
-        "desc": "",
-        "wide": true,
-        "steps": [
-          {
-            "label": "提供背景",
-            "key": "說清<em>專業與預算</em>",
-            "text": "提供學歷、成績概況、語言、目標專業、入學季與預算。"
-          },
-          {
-            "label": "核對資格",
-            "key": "新生或<em>插班</em>",
-            "text": "核對新生／插班資格、授課語言與截止日，確認委託範圍。"
-          },
-          {
-            "label": "整理遞交",
-            "key": "文書<em>作品認證</em>",
-            "text": "整理文書、作品、認證與翻譯，按要求遞交。"
-          },
-          {
-            "label": "面試校考",
-            "key": "跟進<em>錄取結果</em>",
-            "text": "準備面試或校考，跟進補件及錄取結果。"
-          },
-          {
-            "label": "錄取入學",
-            "key": "核對<em>付款簽證</em>",
-            "text": "錄取後核對付款、簽證與住宿，安排入學。"
-          }
-        ]
-      },
-      {
-        "id": "section-7",
-        "tab": "service",
-        "region": "申請服務",
-        "title": "相關服務",
-        "desc": "<p><a href=\"/zh/services/korea-transfer-application/\">韓國插班</a> · <a href=\"/zh/services/korea-masters-application/\">韓國碩士</a> · <a href=\"/zh/services/korea-exchange-support/\">韓國交換</a> · <a href=\"/zh/services/art-portfolio-coaching/\">作品輔導</a></p>"
-      }
-    ],
-    "footer": "<span id=\"section-8\"></span>資料核對：2026 年 11 月 27 日。各校招生、費用及簽證以當期官方公告為準；結果由院校及主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a> · <a href=\"/apps/korean-self-study/\">韓語自學</a>。"
-  }
+    "group": "g-service"
+   },
+   {
+    "id": "section-7",
+    "tab": "service",
+    "region": "申請服務",
+    "title": "相關服務",
+    "desc": "<p><a href=\"/zh/services/korea-transfer-application/\">韓國插班</a> · <a href=\"/zh/services/korea-masters-application/\">韓國碩士</a> · <a href=\"/zh/services/korea-exchange-support/\">韓國交換</a> · <a href=\"/zh/services/art-portfolio-coaching/\">作品輔導</a></p>",
+    "group": "g-service"
+   }
+  ],
+  "footer": "<span id=\"section-8\"></span>資料核對：2026 年 11 月 27 日；院校清單 2026 年 12 月 10 日。院校清單的 QS 為 2027 世界大學綜合排名。各校招生、費用及簽證以當期官方公告為準；結果由院校及主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a> · <a href=\"/apps/korean-self-study/\">韓語自學</a>。",
+  "groups": [
+   {
+    "id": "top",
+    "label": "頂尖名校",
+    "desc": "SKY、成均館、漢陽；傳媒經營韓語門檻多在 4–5 級",
+    "heroNote": "TOPIK 4–5 為主",
+    "anchor": "sec-top"
+   },
+   {
+    "id": "media",
+    "label": "傳媒經營",
+    "desc": "傳媒、廣告、經營學強校，TOPIK 5 有學費減免",
+    "heroNote": "TOPIK 5 減 40–50%",
+    "anchor": "sec-media"
+   },
+   {
+    "id": "t3",
+    "label": "三級起申",
+    "desc": "TOPIK 3 可申，錄取把握較大",
+    "heroNote": "TOPIK 3 起申",
+    "anchor": "sec-t3"
+   },
+   {
+    "id": "en",
+    "label": "英授新設",
+    "desc": "雅思申請或 2027 新設通道",
+    "heroNote": "雅思 5.5 起",
+    "anchor": "sec-en"
+   },
+   {
+    "id": "g-overview",
+    "label": "入學選擇",
+    "desc": "",
+    "anchor": "sec-g-overview"
+   },
+   {
+    "id": "g-transfer",
+    "label": "插班申請",
+    "desc": "",
+    "anchor": "sec-g-transfer"
+   },
+   {
+    "id": "g-language",
+    "label": "語言路線",
+    "desc": "",
+    "anchor": "sec-g-language"
+   },
+   {
+    "id": "g-apply",
+    "label": "材料時程",
+    "desc": "",
+    "anchor": "sec-g-apply"
+   },
+   {
+    "id": "g-cost",
+    "label": "費用資助",
+    "desc": "",
+    "anchor": "sec-g-cost"
+   },
+   {
+    "id": "g-visa",
+    "label": "簽證行前",
+    "desc": "",
+    "anchor": "sec-g-visa"
+   },
+   {
+    "id": "g-service",
+    "label": "申請服務",
+    "desc": "",
+    "anchor": "sec-g-service"
+   }
+  ],
+  "subtitle": "13 所韓國大學本科：QS 2027 排名、學費、韓語／英語門檻；另附新生、插班、語言、材料、費用、簽證要點。"
+ }
 }

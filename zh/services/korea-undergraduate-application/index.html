@@ -78,6 +78,11 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -114,12 +119,130 @@ html:root body:is(body,#otc-compact-layout) .fn-tag a{color:inherit;font-weight:
 html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 @media(max-width:900px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:340px){html:root body:is(body,#otc-compact-layout) .fn-steps{grid-template-columns:1fr}}
+</style><style id="otc-mini-cards">
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;gap:10px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 4}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-wide{grid-column:1/-1}
+html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 3;padding:8px 10px!important;min-height:0!important;gap:2px!important;border-top-width:2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-top{margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-region{font-size:11px!important;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3{font-size:14px!important;margin:1px 0 2px!important;line-height:1.3}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-loc{font-size:10.5px!important;line-height:1.4;color:#8a8f98}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini h3.cdm-zh{font-size:12.5px!important;line-height:1.35}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-en{font-family:Georgia,serif;font-size:10.5px!important;line-height:1.35!important;color:#74333a;margin:0 0 2px!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-prog{font-size:11px!important;line-height:1.45!important;color:#5b6472;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts{display:grid!important;grid-template-columns:auto 1fr;gap:1px 6px;margin:4px 0 0!important;padding:4px 6px!important;background:#fbf9f4;border-radius:3px;font-size:11px!important;line-height:1.5!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dt{color:#8a8f98;font-weight:400;margin:0!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd{margin:0!important;color:#1b263d}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-facts dd.cdm-fee{color:#74333a;font-weight:700}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:5px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot span{font-size:11px!important;background:#f9f6ee;border:1px solid #e4dcc8;border-radius:3px;padding:0 5px;color:#1b263d;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdm-foot a{font-size:11px!important;color:#74333a;text-decoration:none;white-space:nowrap;font-weight:600}
+html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cdx-btn{display:none!important}
+@media(max-width:900px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:span 6}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 4}}
+@media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
 </style><main class="cd" id="directory">
-<div class="cd-head"><h2>韓國本科</h2></div>
-<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="overview">入學選擇</button><button type="button" class="cd-tab" data-tab="transfer">插班申請</button><button type="button" class="cd-tab" data-tab="language">語言路線</button><button type="button" class="cd-tab" data-tab="apply">材料時程</button><button type="button" class="cd-tab" data-tab="cost">費用資助</button><button type="button" class="cd-tab" data-tab="visa">簽證行前</button><button type="button" class="cd-tab" data-tab="service">申請服務</button><input class="cd-search" type="search" placeholder="搜尋插班、學分、TOPIK" aria-label="搜尋"></div>
+<div class="cd-head"><h2>韓國本科</h2><p>13 所韓國大學本科：QS 2027 排名、學費、韓語／英語門檻；另附新生、插班、語言、材料、費用、簽證要點。</p></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="schools">院校清單</button><button type="button" class="cd-tab" data-tab="overview">入學選擇</button><button type="button" class="cd-tab" data-tab="transfer">插班申請</button><button type="button" class="cd-tab" data-tab="language">語言路線</button><button type="button" class="cd-tab" data-tab="apply">材料時程</button><button type="button" class="cd-tab" data-tab="cost">費用資助</button><button type="button" class="cd-tab" data-tab="visa">簽證行前</button><button type="button" class="cd-tab" data-tab="service">申請服務</button><input class="cd-search" type="search" placeholder="搜尋插班、學分、TOPIK" aria-label="搜尋"></div>
 <div class="cd-tip"><b>語言路線：</b>免 TOPIK 不等於免語言；有條件錄取須另查正式入學、補件期限及簽證條件。</div>
-<div class="cd-grouphead">全部要點<span><span class="cd-count">25</span> 項</span></div>
-<div class="cd-grid"><article class="cd-card" data-tab="overview" id="undergrad-1">
+<div class="cd-grouphead">全部要點<span><span class="cd-count">38</span> 項</span></div>
+<div class="cd-grid"><div class="cd-sec" data-sec="top" role="heading" aria-level="3" id="sec-top"><strong>頂尖名校</strong><span>SKY、成均館、漢陽；傳媒經營韓語門檻多在 4–5 級</span><em>5 項</em></div>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="top" id="kus-snu">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜冠岳區 Gwanak-gu</span></div>
+<h3 class="cdm-zh">首爾大學</h3>
+<p class="cdm-en">Seoul National University</p><p class="cdm-prog">國際招生（韓語或英語）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>TOPIK 3 或雅思 6.0／托福 80</dd></dl>
+<div class="cdm-foot"><span>QS 38</span><a href="https://en-cdn.snu.ac.kr/admission/overview/faq/admission" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="top" id="kus-yonsei">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜西大門區 Seodaemun-gu</span></div>
+<h3 class="cdm-zh">延世大學</h3>
+<p class="cdm-en">Yonsei University</p><p class="cdm-prog">外國人特別招生（韓語授課）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">₩4,770,000／首學期（文社科，2026）</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>韓語或英語成績擇一；牙醫・護理・藥學須 TOPIK 5</dd></dl>
+<div class="cdm-foot"><span>QS 42</span><a href="https://www2.yonsei.ac.kr/entrance/2026/intl/2026_3_docu/2026.3_Int_Application_Guide(Eng).pdf" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="top" id="kus-korea">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜城北區 Seongbuk-gu</span></div>
+<h3 class="cdm-zh">高麗大學</h3>
+<p class="cdm-en">Korea University</p><p class="cdm-prog">第一類定專業・第二類大二選系</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>第二類選系須 TOPIK 5 或雅思 7.0／托福 100</dd></dl>
+<div class="cdm-foot"><span>QS 52</span><a href="https://oia.korea.ac.kr/oia2026/Admission-Guide.do" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="top" id="kus-skku">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜鍾路區 Jongno-gu</span></div>
+<h3 class="cdm-zh">成均館大學</h3>
+<p class="cdm-en">Sungkyunkwan University</p><p class="cdm-prog">韓語授課・英語授課・自由探索</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">₩5,380,000／首學期（人文社科含入學金，2026）</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>韓語授課升大二前須 TOPIK 4</dd></dl>
+<div class="cdm-foot"><span>QS 108</span><a href="https://admission-global.skku.edu/eng/" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="top" id="kus-hanyang">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜城東區 Seongdong-gu</span></div>
+<h3 class="cdm-zh">漢陽大學</h3>
+<p class="cdm-en">Hanyang University</p><p class="cdm-prog">經營學・媒體傳播（韓語授課）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">₩5,279,000／學期（人文社科，第三方）</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>入學前 TOPIK 4（第三方）；TOPIK 5 學費減 70%</dd></dl>
+<div class="cdm-foot"><span>QS 155</span><a href="https://oia.hanyang.ac.kr/" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="media" role="heading" aria-level="3" id="sec-media"><strong>傳媒經營</strong><span>傳媒、廣告、經營學強校，TOPIK 5 有學費減免</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="media" id="kus-cau">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜銅雀區 Dongjak-gu</span></div>
+<h3 class="cdm-zh">中央大學</h3>
+<p class="cdm-en">Chung-Ang University</p><p class="cdm-prog">大眾傳播・廣告公關・經營學</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準；TOPIK 5 首學期減 50%</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>TOPIK 4（設計、藝術類 3 級）</dd></dl>
+<div class="cdm-foot"><span>傳媒強</span><a href="https://oia.cau.ac.kr/bbs/board.php?tbl=bbs65" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="media" id="kus-sogang">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜麻浦區 Mapo-gu</span></div>
+<h3 class="cdm-zh">西江大學</h3>
+<p class="cdm-en">Sogang University</p><p class="cdm-prog">經營學・傳播（招牌專業）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準；TOPIK 5 獎學金 40%</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>TOPIK 3（第三方）</dd></dl>
+<div class="cdm-foot"><span>經營強</span><a href="https://wwwe.sogang.ac.kr/wwwe/scholarships_01.html" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="media" id="kus-khu">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜東大門區 Dongdaemun-gu</span></div>
+<h3 class="cdm-zh">慶熙大學</h3>
+<p class="cdm-en">Kyung Hee University</p><p class="cdm-prog">媒體學・經營學（首爾校區）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>以當期簡章為準</dd></dl>
+<div class="cdm-foot"><span>QS 309</span><a href="http://iadmission.khu.ac.kr" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="t3" role="heading" aria-level="3" id="sec-t3"><strong>三級起申</strong><span>TOPIK 3 可申，錄取把握較大</span><em>3 項</em></div>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="t3" id="kus-uos">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜東大門區 Dongdaemun-gu</span></div>
+<h3 class="cdm-zh">首爾市立大學</h3>
+<p class="cdm-en">University of Seoul</p><p class="cdm-prog">外國人本科（韓語授課）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>TOPIK 3；未達 4 級限修學分</dd></dl>
+<div class="cdm-foot"><span>市立大</span><a href="https://eng.uos.ac.kr/koia/web/file/download/uu/0f4f20c9ab614e2d9e298e00692005e5" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="t3" id="kus-kookmin">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜城北區 Seongbuk-gu</span></div>
+<h3 class="cdm-zh">國民大學</h3>
+<p class="cdm-en">Kookmin University</p><p class="cdm-prog">外國人本科（韓語授課）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準；按 TOPIK 減 30–100%</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>TOPIK 3 或語學堂 3 級</dd></dl>
+<div class="cdm-foot"><span>獎學金</span><a href="https://english.kookmin.ac.kr/admissions/undergraduate" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="t3" id="kus-seoultech">
+<div class="cd-top"><span class="cdm-loc">首爾 Seoul｜蘆原區 Nowon-gu</span></div>
+<h3 class="cdm-zh">首爾科學技術大學</h3>
+<p class="cdm-en">Seoul National University of Science and Technology</p><p class="cdm-prog">韓語授課・英語授課（經營、ITM 等）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>TOPIK 3；英授雅思 5.5／托福 71</dd></dl>
+<div class="cdm-foot"><span>可英授</span><a href="https://global.seoultech.ac.kr/apply" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="en" role="heading" aria-level="3" id="sec-en"><strong>英授新設</strong><span>雅思申請或 2027 新設通道</span><em>2 項</em></div>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="en" id="kus-khu-gks">
+<div class="cd-top"><span class="cdm-loc">龍仁 Yongin｜京畿道 Gyeonggi-do</span></div>
+<h3 class="cdm-zh">慶熙大學（國際校區）</h3>
+<p class="cdm-en">Kyung Hee University, Global Campus</p><p class="cdm-prog">全球韓國學（英語授課）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>雅思 5.5／托福 80</dd></dl>
+<div class="cdm-foot"><span>英授</span><a href="https://news.khu.ac.kr/resources/eng/GlobalKoreanStudies_0328.pdf" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<article class="cd-card cd-mini" data-tab="schools" data-sec="en" id="kus-hufs">
+<div class="cd-top"><span class="cdm-loc">松島 Songdo｜仁川 Incheon</span></div>
+<h3 class="cdm-zh">韓國外國語大學（松島）</h3>
+<p class="cdm-en">Hankuk University of Foreign Studies, Songdo</p><p class="cdm-prog">外國學生不定專業（2027 新設）</p>
+<dl class="cdm-facts"><dt>學費</dt><dd class="cdm-fee">以官網為準</dd><dt>期程</dt><dd>4 年制</dd><dt>要求</dt><dd>以當期簡章為準</dd></dl>
+<div class="cdm-foot"><span>新設</span><a href="https://www.koreajoongangdaily.com/korea/korean-universities-open-spring-2027-admissions-for-international-students/12863631" target="_blank" rel="noopener">官網 ↗</a></div>
+</article>
+<div class="cd-sec" data-sec="g-overview" role="heading" aria-level="3" id="sec-g-overview"><strong>入學選擇</strong><em>2 項</em></div>
+<article class="cd-card" data-tab="overview" data-sec="g-overview" id="undergrad-1">
 <div class="cd-top"><span class="cd-region">入學選擇</span></div>
 <h3>新生入學</h3>
 
@@ -128,43 +251,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02" rel="noopener" target="_blank">資格範例 →</a></div>
 </article>
-<article class="cd-card cd-wide" data-tab="transfer" id="undergrad-2">
-<div class="cd-top"><span class="cd-region">插班申請</span></div>
-<h3>插班入學</h3>
-
-<div class="cd-desc"><p>插班（편입，學士編入）按已讀年限和學分決定入讀年級。以下為常見條件，各校、各學系的年級與學分要求不同，以當期簡章為準。學士編入、跨專業、語學堂銜接及與讀碩比較，見<a href="/zh/services/korea-transfer-application/">韓國插班</a>。</p><table><thead><tr><th>目前學歷</th><th>常見可申請</th></tr></thead><tbody><tr><td>四年制大學讀滿 1 年（2 學期），修滿畢業學分約 25%</td><td>大二</td></tr><tr><td>四年制大學讀滿 2 年（4 學期），修滿畢業學分約 50%</td><td>大三</td></tr><tr><td>專科（2–3 年制）畢業或應屆畢業</td><td>大三；部分學校只收大二</td></tr><tr><td>三年制專科畢業，或四年制讀滿 3 年</td><td>大四（少數學校）</td></tr><tr><td>已取得學士學位</td><td>學士編入（另讀第二學位）</td></tr></tbody></table><p>部分學校對「本人外國籍」與「本人及父母均為外國籍」設不同條件，例如高麗大學外國人插班簡章。季節學期一般不計入學期數。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="https://siae.korea.ac.kr/bbs/siae/538/166142/download.do" rel="noopener" target="_blank">高麗簡章 →</a><a class="cd-s" href="https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf" rel="noopener" target="_blank">光云簡章 →</a></div>
-</article>
-<article class="cd-card" data-tab="transfer" id="transfer-credit">
-<div class="cd-top"><span class="cd-region">插班申請</span></div>
-<h3>學分轉換</h3>
-
-<div class="cd-desc"><p>錄取年級不等於全部學分獲承認。入學後學校逐科認定學分，跨專業申請常要補修專業必修，畢業時間可能延長。申請前請準備課程大綱和成績單，先問清可轉學分、轉入後必修及預計畢業學期。</p></div>
-
-
-
-</article>
-<article class="cd-card" data-tab="transfer" id="transfer-language">
-<div class="cd-top"><span class="cd-region">插班申請</span></div>
-<h3>插班語言</h3>
-
-<div class="cd-desc"><p>韓語授課學系多要求 TOPIK 3 級以上；護理、物理治療等學系常要求 4 級，幼兒教育可高至 5 級。部分學校接受校內韓語考試或指定語學院結業代替。英語授課學系另看 TOEFL、IELTS 等成績。</p></div>
-
-
-<div class="cd-btns"><a class="cd-p" href="https://iie.syu.ac.kr/admission/undergraduate" rel="noopener" target="_blank">三育例子 →</a></div>
-</article>
-<article class="cd-card" data-tab="transfer" id="transfer-docs">
-<div class="cd-top"><span class="cd-region">插班申請</span></div>
-<h3>插班材料</h3>
-
-<div class="cd-desc"><ul><li>高中及大學／專科畢業證或在讀、修業證明</li><li>全部成績單及學分證明，按簽發地辦海牙認證或領事認證</li><li>護照、本人及父母國籍與關係證明（按校要求）</li><li>TOPIK 或英語成績</li><li>存款證明，金額按校，例如有學校要求 2,000 萬韓元以上</li><li>自我介紹、學習計劃，部分學校另要肺結核檢查</li></ul></div>
-
-
-
-</article>
-<article class="cd-card" data-tab="overview" id="undergrad-3">
+<article class="cd-card" data-tab="overview" data-sec="g-overview" id="undergrad-3">
 <div class="cd-top"><span class="cd-region">入學選擇</span></div>
 <h3>選校專業</h3>
 
@@ -173,7 +260,45 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="/zh/universities/south-korea/">院校目錄 →</a></div>
 </article>
-<article class="cd-card" data-tab="language" id="section-1">
+<div class="cd-sec" data-sec="g-transfer" role="heading" aria-level="3" id="sec-g-transfer"><strong>插班申請</strong><em>4 項</em></div>
+<article class="cd-card cd-wide" data-tab="transfer" data-sec="g-transfer" id="undergrad-2">
+<div class="cd-top"><span class="cd-region">插班申請</span></div>
+<h3>插班入學</h3>
+
+<div class="cd-desc"><p>插班（편입，學士編入）按已讀年限和學分決定入讀年級。以下為常見條件，各校、各學系的年級與學分要求不同，以當期簡章為準。學士編入、跨專業、語學堂銜接及與讀碩比較，見<a href="/zh/services/korea-transfer-application/">韓國插班</a>。</p><table><thead><tr><th>目前學歷</th><th>常見可申請</th></tr></thead><tbody><tr><td>四年制大學讀滿 1 年（2 學期），修滿畢業學分約 25%</td><td>大二</td></tr><tr><td>四年制大學讀滿 2 年（4 學期），修滿畢業學分約 50%</td><td>大三</td></tr><tr><td>專科（2–3 年制）畢業或應屆畢業</td><td>大三；部分學校只收大二</td></tr><tr><td>三年制專科畢業，或四年制讀滿 3 年</td><td>大四（少數學校）</td></tr><tr><td>已取得學士學位</td><td>學士編入（另讀第二學位）</td></tr></tbody></table><p>部分學校對「本人外國籍」與「本人及父母均為外國籍」設不同條件，例如高麗大學外國人插班簡章。季節學期一般不計入學期數。</p></div>
+
+
+<div class="cd-btns"><a class="cd-p" href="https://siae.korea.ac.kr/bbs/siae/538/166142/download.do" rel="noopener" target="_blank">高麗簡章 →</a><a class="cd-s" href="https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf" rel="noopener" target="_blank">光云簡章 →</a></div>
+</article>
+<article class="cd-card" data-tab="transfer" data-sec="g-transfer" id="transfer-credit">
+<div class="cd-top"><span class="cd-region">插班申請</span></div>
+<h3>學分轉換</h3>
+
+<div class="cd-desc"><p>錄取年級不等於全部學分獲承認。入學後學校逐科認定學分，跨專業申請常要補修專業必修，畢業時間可能延長。申請前請準備課程大綱和成績單，先問清可轉學分、轉入後必修及預計畢業學期。</p></div>
+
+
+
+</article>
+<article class="cd-card" data-tab="transfer" data-sec="g-transfer" id="transfer-language">
+<div class="cd-top"><span class="cd-region">插班申請</span></div>
+<h3>插班語言</h3>
+
+<div class="cd-desc"><p>韓語授課學系多要求 TOPIK 3 級以上；護理、物理治療等學系常要求 4 級，幼兒教育可高至 5 級。部分學校接受校內韓語考試或指定語學院結業代替。英語授課學系另看 TOEFL、IELTS 等成績。</p></div>
+
+
+<div class="cd-btns"><a class="cd-p" href="https://iie.syu.ac.kr/admission/undergraduate" rel="noopener" target="_blank">三育例子 →</a></div>
+</article>
+<article class="cd-card" data-tab="transfer" data-sec="g-transfer" id="transfer-docs">
+<div class="cd-top"><span class="cd-region">插班申請</span></div>
+<h3>插班材料</h3>
+
+<div class="cd-desc"><ul><li>高中及大學／專科畢業證或在讀、修業證明</li><li>全部成績單及學分證明，按簽發地辦海牙認證或領事認證</li><li>護照、本人及父母國籍與關係證明（按校要求）</li><li>TOPIK 或英語成績</li><li>存款證明，金額按校，例如有學校要求 2,000 萬韓元以上</li><li>自我介紹、學習計劃，部分學校另要肺結核檢查</li></ul></div>
+
+
+
+</article>
+<div class="cd-sec" data-sec="g-language" role="heading" aria-level="3" id="sec-g-language"><strong>語言路線</strong><em>5 項</em></div>
+<article class="cd-card" data-tab="language" data-sec="g-language" id="section-1">
 <div class="cd-top"><span class="cd-region">語言路線</span></div>
 <h3>韓語要求</h3>
 
@@ -182,7 +307,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf" rel="noopener" target="_blank">要求範例 →</a></div>
 </article>
-<article class="cd-card" data-tab="language" id="undergrad-5">
+<article class="cd-card" data-tab="language" data-sec="g-language" id="undergrad-5">
 <div class="cd-top"><span class="cd-region">語言路線</span></div>
 <h3>英授課程</h3>
 
@@ -191,7 +316,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02" rel="noopener" target="_blank">UIC申請 →</a></div>
 </article>
-<article class="cd-card" data-tab="language" id="undergrad-6">
+<article class="cd-card" data-tab="language" data-sec="g-language" id="undergrad-6">
 <div class="cd-top"><span class="cd-region">語言路線</span></div>
 <h3>校考替代</h3>
 
@@ -200,7 +325,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://globalcenter.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020" rel="noopener" target="_blank">慶熙簡章 →</a></div>
 </article>
-<article class="cd-card" data-tab="language" id="section-2">
+<article class="cd-card" data-tab="language" data-sec="g-language" id="section-2">
 <div class="cd-top"><span class="cd-region">語言路線</span></div>
 <h3>預錄條件</h3>
 
@@ -209,7 +334,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://oia.kw.ac.kr/admission/download2/202602_KWU_Admission_Guide_CN.pdf" rel="noopener" target="_blank">條件範例 →</a></div>
 </article>
-<article class="cd-card" data-tab="language" id="section-preadmit-review">
+<article class="cd-card" data-tab="language" data-sec="g-language" id="section-preadmit-review">
 <div class="cd-top"><span class="cd-region">語言路線</span></div>
 <h3>預錄審查</h3>
 
@@ -218,7 +343,8 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do" rel="noopener" target="_blank">官方說明</a></div>
 </article>
-<article class="cd-card" data-tab="apply" id="undergrad-8">
+<div class="cd-sec" data-sec="g-apply" role="heading" aria-level="3" id="sec-g-apply"><strong>材料時程</strong><em>4 項</em></div>
+<article class="cd-card" data-tab="apply" data-sec="g-apply" id="undergrad-8">
 <div class="cd-top"><span class="cd-region">材料時程</span></div>
 <h3>學歷國籍</h3>
 
@@ -227,7 +353,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 </article>
-<article class="cd-card" data-tab="apply" id="section-3">
+<article class="cd-card" data-tab="apply" data-sec="g-apply" id="section-3">
 <div class="cd-top"><span class="cd-region">材料時程</span></div>
 <h3>申請材料</h3>
 
@@ -236,7 +362,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 </article>
-<article class="cd-card" data-tab="apply" id="undergrad-10">
+<article class="cd-card" data-tab="apply" data-sec="g-apply" id="undergrad-10">
 <div class="cd-top"><span class="cd-region">材料時程</span></div>
 <h3>文書作品</h3>
 
@@ -245,7 +371,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="/zh/services/art-portfolio-coaching/">作品輔導 →</a></div>
 </article>
-<article class="cd-card" data-tab="apply" id="section-4">
+<article class="cd-card" data-tab="apply" data-sec="g-apply" id="section-4">
 <div class="cd-top"><span class="cd-region">材料時程</span></div>
 <h3>申請時程</h3>
 
@@ -254,7 +380,8 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://uic.yonsei.ac.kr/admission.php?mid=m04_02_02" rel="noopener" target="_blank">時程範例 →</a></div>
 </article>
-<article class="cd-card cd-wide" data-tab="cost" id="undergrad-12">
+<div class="cd-sec" data-sec="g-cost" role="heading" aria-level="3" id="sec-g-cost"><strong>費用資助</strong><em>3 項</em></div>
+<article class="cd-card cd-wide" data-tab="cost" data-sec="g-cost" id="undergrad-12">
 <div class="cd-top"><span class="cd-region">費用資助</span></div>
 <h3>學費預算</h3>
 
@@ -263,7 +390,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://uic.yonsei.ac.kr/admission.php?mid=m04_03" rel="noopener" target="_blank">學費來源 →</a></div>
 </article>
-<article class="cd-card" data-tab="cost" id="undergrad-13">
+<article class="cd-card" data-tab="cost" data-sec="g-cost" id="undergrad-13">
 <div class="cd-top"><span class="cd-region">費用資助</span></div>
 <h3>生活開支</h3>
 
@@ -272,7 +399,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://www.studyinkorea.go.kr/ko/life/livingExpense.do" rel="noopener" target="_blank">生活資料 →</a></div>
 </article>
-<article class="cd-card" data-tab="cost" id="undergrad-14">
+<article class="cd-card" data-tab="cost" data-sec="g-cost" id="undergrad-14">
 <div class="cd-top"><span class="cd-region">費用資助</span></div>
 <h3>獎學金</h3>
 
@@ -281,7 +408,8 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://www.studyinkorea.go.kr/ko/notice/scholarshipsRead.do?bbsId=BBSMSTR_000000000461&amp;nttId=4522" rel="noopener" target="_blank">GKS指南 →</a></div>
 </article>
-<article class="cd-card" data-tab="visa" id="undergrad-15">
+<div class="cd-sec" data-sec="g-visa" role="heading" aria-level="3" id="sec-g-visa"><strong>簽證行前</strong><em>3 項</em></div>
+<article class="cd-card" data-tab="visa" data-sec="g-visa" id="undergrad-15">
 <div class="cd-top"><span class="cd-region">簽證行前</span></div>
 <h3>簽證類別</h3>
 
@@ -290,7 +418,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 <div class="cd-btns"><a class="cd-p" href="https://www.studyinkorea.go.kr/en/plan/visaAndStay.do" rel="noopener" target="_blank">簽證資料 →</a></div>
 </article>
-<article class="cd-card" data-tab="visa" id="undergrad-16">
+<article class="cd-card" data-tab="visa" data-sec="g-visa" id="undergrad-16">
 <div class="cd-top"><span class="cd-region">簽證行前</span></div>
 <h3>資金證明</h3>
 
@@ -299,7 +427,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 </article>
-<article class="cd-card" data-tab="visa" id="undergrad-17">
+<article class="cd-card" data-tab="visa" data-sec="g-visa" id="undergrad-17">
 <div class="cd-top"><span class="cd-region">簽證行前</span></div>
 <h3>住宿行前</h3>
 
@@ -308,7 +436,8 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 </article>
-<article class="cd-card" data-tab="service" id="undergrad-18">
+<div class="cd-sec" data-sec="g-service" role="heading" aria-level="3" id="sec-g-service"><strong>申請服務</strong><em>4 項</em></div>
+<article class="cd-card" data-tab="service" data-sec="g-service" id="undergrad-18">
 <div class="cd-top"><span class="cd-region">申請服務</span></div>
 <h3>服務內容</h3>
 
@@ -317,7 +446,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 </article>
-<article class="cd-card" data-tab="service" id="section-5">
+<article class="cd-card" data-tab="service" data-sec="g-service" id="section-5">
 <div class="cd-top"><span class="cd-region">申請服務</span></div>
 <h3>服務費用</h3>
 
@@ -326,7 +455,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 </article>
-<article class="cd-card cd-wide cd-flow" data-tab="service" id="section-6">
+<article class="cd-card cd-wide cd-flow" data-tab="service" data-sec="g-service" id="section-6">
 <div class="cd-top"><span class="cd-region">申請服務</span></div>
 <h3>申請流程</h3>
 
@@ -335,7 +464,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 
 </article>
-<article class="cd-card" data-tab="service" id="section-7">
+<article class="cd-card" data-tab="service" data-sec="g-service" id="section-7">
 <div class="cd-top"><span class="cd-region">申請服務</span></div>
 <h3>相關服務</h3>
 
@@ -345,8 +474,8 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
-<div class="cd-foot"><span id="section-8"></span>資料核對：2026 年 11 月 27 日。各校招生、費用及簽證以當期官方公告為準；結果由院校及主管機關審定。<a href="/zh/countries/south-korea/">韓國留學</a> · <a href="/apps/korean-self-study/">韓語自學</a>。</div>
-</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
+<div class="cd-foot"><span id="section-8"></span>資料核對：2026 年 11 月 27 日；院校清單 2026 年 12 月 10 日。院校清單的 QS 為 2027 世界大學綜合排名。各校招生、費用及簽證以當期官方公告為準；結果由院校及主管機關審定。<a href="/zh/countries/south-korea/">韓國留學</a> · <a href="/apps/korean-self-study/">韓語自學</a>。</div>
+</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
 
     <div class="page-utility-bar" data-page-share>
       <div class="page-utility-inner">
