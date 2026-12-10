@@ -343,11 +343,11 @@
  {
   "route": "/zh/services/phd-application-coaching/",
   "slug": "phd-application-coaching",
-  "head": "申博陪跑",
+  "head": "博士申請",
   "en": "PhD Application Coaching",
   "items": [
    "研究方向",
-   "導師與資助",
+   "英國與歐洲院校",
    "申請及面試"
   ]
  },
@@ -1570,6 +1570,17 @@
    "伯里亞・深泉・柯蒂斯",
    "MIT 哈佛等八校全助",
    "歐洲公立・政府獎學金"
+  ]
+ },
+ {
+  "route": "/zh/services/europe-phd/",
+  "slug": "europe-phd",
+  "head": "歐洲讀博\n31 國 145 所大學",
+  "en": "PhD in Europe",
+  "items": [
+   "英國全獎・德國免學費",
+   "荷蘭北歐受僱發工資",
+   "法意西獎學金與合約"
   ]
  },
  {

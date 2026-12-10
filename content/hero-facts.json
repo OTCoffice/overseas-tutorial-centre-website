@@ -5229,6 +5229,88 @@
    "note": "評估・代辦"
   }
  ],
+ "/zh/services/europe-phd": [
+  {
+   "href": "#sec-uk-rule",
+   "value": "英國院校",
+   "count": "27 項",
+   "note": "倫敦、英格蘭、蘇威北愛"
+  },
+  {
+   "href": "#sec-ie",
+   "value": "西歐院校",
+   "count": "33 項",
+   "note": "愛爾蘭、荷蘭、比盧、法國"
+  },
+  {
+   "href": "#sec-de",
+   "value": "德語院校",
+   "count": "31 項",
+   "note": "德國、瑞士、奧地利"
+  },
+  {
+   "href": "#sec-se",
+   "value": "北歐院校",
+   "count": "19 項",
+   "note": "瑞典、丹麥、挪威、芬蘭、冰島"
+  },
+  {
+   "href": "#sec-it",
+   "value": "南歐院校",
+   "count": "23 項",
+   "note": "意大利、西班牙、葡萄牙、地中海"
+  },
+  {
+   "href": "#sec-pl",
+   "value": "中東歐",
+   "count": "12 項",
+   "note": "波蘭、中歐、波羅的海、東南歐"
+  },
+  {
+   "href": "#sec-jobs",
+   "value": "職缺管道",
+   "count": "9 項",
+   "note": "EURAXESS、荷蘭、英國、挪威"
+  },
+  {
+   "href": "#sec-tips",
+   "value": "申請要點",
+   "count": "6 項",
+   "note": "招法、導師、文書、截止"
+  },
+  {
+   "href": "#sec-svc",
+   "value": "服務內容",
+   "count": "2 項",
+   "note": "免費評估與申請協助"
+  }
+ ],
+ "/zh/services/phd-application-coaching": [
+  {
+   "href": "#sec-svc",
+   "value": "服務內容",
+   "count": "7 項",
+   "note": "選校、文書、面試與費用"
+  },
+  {
+   "href": "#sec-p-ldn",
+   "value": "英國院校",
+   "count": "27 項",
+   "note": "倫敦、英格蘭、蘇威北愛"
+  },
+  {
+   "href": "#sec-p-west",
+   "value": "歐洲院校",
+   "count": "118 項",
+   "note": "西歐、德語區、北歐、南歐、中東歐"
+  },
+  {
+   "href": "/zh/services/europe-phd/",
+   "value": "歐洲讀博",
+   "count": "31 國",
+   "note": "各國制度、薪資與職缺"
+  }
+ ],
  "/zh/services/europe-funded-phd": [
   {
    "href": "#sec-at",

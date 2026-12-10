@@ -1,238 +1,3354 @@
 {
-  "slug": "phd-application-coaching",
-  "path": "/zh/services/phd-application-coaching/",
-  "titleZh": "申博陪跑｜研究方向、導師與資助、申請及面試｜海外督導 OTC",
-  "summaryZh": "博士申請輔導：選校與導師、研究計劃、申請文書、獎學金申請及面試。提供單項輔導及全程申請服務，按申請數量與服務內容報價。",
-  "socialImageVersion": "v=20261124-us-style",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "shareImageZh": "/assets/social/phd-application-coaching-share-20261124.png",
-  "sections": [
-    {
-      "heading": "選校與導師",
-      "paragraphs": [
-        "根據學術背景、研究方向及預算，篩選博士課程、研究職位與導師，整理入學要求、截止日期及獎學金資訊。需要提前聯絡導師的項目，協助準備聯絡信及學術履歷。",
-        "已有學位或保留原校學籍、計劃短期赴海外研究，可查看<a href=\"/zh/services/visiting-scholar-support/\">訪問學者與學術交流</a>服務。",
-        "計劃申請國家公派留學，可查看<a href=\"/zh/csc-scholarships/\">CSC碩士、博士與聯合培養路徑</a>，比較項目資格、校內推薦及學費資助。"
-      ]
-    },
-    {
-      "heading": "申請文書",
-      "paragraphs": [
-        "提供研究計劃（Research Proposal）、個人陳述及學術履歷的修改建議，協助整理推薦信要求、成績單與語言成績等申請材料。研究內容由申請人撰寫，顧問就結構、論證及表達提供指導。"
-      ]
-    },
-    {
-      "heading": "面試與錄取",
-      "paragraphs": [
-        "安排模擬面試，練習研究介紹與學術問答；跟進申請進度及補件要求。收到錄取後，協助比較入學條件、學費與資助方案。"
-      ]
-    },
-    {
-      "heading": "申請流程",
-      "steps": [
-        {
-          "title": "諮詢評估",
-          "text": "了解學歷、研究經歷、申請目標及資助需要。"
-        },
-        {
-          "title": "確認方案",
-          "text": "確定服務內容、申請數量、時間安排及報價。"
-        },
-        {
-          "title": "選校與文書",
-          "text": "篩選項目與導師，準備研究計劃及申請材料。"
-        },
-        {
-          "title": "遞交與面試",
-          "text": "按院校要求安排導師聯絡、申請遞交及面試準備。"
-        },
-        {
-          "title": "錄取跟進",
-          "text": "跟進補件，確認錄取與資助條件。"
-        }
-      ],
-      "paragraphs": [
-        "<ol><li><strong>諮詢評估</strong> 了解學歷、研究經歷、申請目標及資助需要。</li><li><strong>確認方案</strong> 確定服務內容、申請數量、時間安排及報價。</li><li><strong>選校與文書</strong> 篩選項目與導師，準備研究計劃及申請材料。</li><li><strong>遞交與面試</strong> 按院校要求安排導師聯絡、申請遞交及面試準備。</li><li><strong>錄取跟進</strong> 跟進補件，確認錄取與資助條件。</li></ol>"
-      ]
-    },
-    {
-      "heading": "服務費用",
-      "paragraphs": [
-        "可選單項輔導或全程申請服務，按申請數量及服務內容提供書面報價。",
-        "<table><tbody><tr><td>單項輔導</td><td>選校諮詢、文書修改或模擬面試</td><td>按諮詢次數、文件篇幅及修改輪次報價</td></tr><tr><td>全程申請</td><td>選校、導師聯絡準備、文書、面試及申請跟進</td><td>按申請項目數量、服務期間及輔導次數報價</td></tr></tbody></table>",
-        "報價列明文件修改輪次、面試次數、跟進安排及取消條款。院校申請費、考試費、翻譯認證、學費及其他第三方費用另計。"
-      ],
-      "fees": [
-        {
-          "name": "單項輔導",
-          "scope": "選校諮詢、文書修改或模擬面試",
-          "basis": "按諮詢次數、文件篇幅及修改輪次報價"
-        },
-        {
-          "name": "全程申請",
-          "scope": "選校、導師聯絡準備、文書、面試及申請跟進",
-          "basis": "按申請項目數量、服務期間及輔導次數報價"
-        }
-      ],
-      "after": [
-        "報價列明文件修改輪次、面試次數、跟進安排及取消條款。院校申請費、考試費、翻譯認證、學費及其他第三方費用另計。"
-      ]
-    },
-    {
-      "heading": "求職輔導",
-      "paragraphs": [
-        "仍在考慮就業或讀博，可一併諮詢職涯方向。求職服務包括履歷、求職信修改、面試練習及投遞跟進，另行報價。"
-      ]
-    }
-  ],
-  "socialImageSource": "share-only",
-  "directory": {
-    "title": "申博陪跑｜研究方向、導師與資助、申請及面試｜海外督導 OTC",
-    "subtitle": "博士申請輔導：選校與導師、研究計劃、申請文書、獎學金申請及面試。提供單項輔導及全程申請服務，按申請數量與服務內容報價。",
-    "searchPlaceholder": "搜尋關鍵詞",
-    "tabs": [
-      {
-        "id": "overview",
-        "label": "概況與選擇"
-      },
-      {
-        "id": "cost",
-        "label": "費用與服務"
-      },
-      {
-        "id": "apply",
-        "label": "申請與材料"
-      }
-    ],
-    "tip": "",
-    "groupTitle": "申博陪跑｜研究方向、導師與資助、申請及面試｜海外督導 OTC要點",
-    "cards": [
-      {
-        "id": "section-1",
-        "tab": "overview",
-        "region": "申博陪跑｜研究方向、導師與資",
-        "badge": "01",
-        "title": "選校導師",
-        "chips": [],
-        "desc": "<p>根據學術背景、研究方向及預算，篩選博士課程、研究職位與導師，整理入學要求、截止日期及獎學金資訊。需要提前聯絡導師的項目，協助準備聯絡信及學術履歷。</p><p>已有學位或保留原校學籍、計劃短期赴海外研究，可查看<a href=\"/zh/services/visiting-scholar-support/\">訪問學者與學術交流</a>服務。</p><p>計劃申請國家公派留學，可查看<a href=\"/zh/csc-scholarships/\">CSC碩士、博士與聯合培養路徑</a>，比較項目資格、校內推薦及學費資助。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false,
-        "primary": {
-          "label": "訪問學者與學術交流",
-          "href": "/zh/services/visiting-scholar-support/"
-        }
-      },
-      {
-        "id": "section-2",
-        "tab": "apply",
-        "region": "申博陪跑｜研究方向、導師與資",
-        "badge": "02",
-        "title": "申請文書",
-        "chips": [],
-        "desc": "<p>提供研究計劃（Research Proposal）、個人陳述及學術履歷的修改建議，協助整理推薦信要求、成績單與語言成績等申請材料。研究內容由申請人撰寫，顧問就結構、論證及表達提供指導。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-3",
-        "tab": "apply",
-        "region": "申博陪跑｜研究方向、導師與資",
-        "badge": "03",
-        "title": "面試錄取",
-        "chips": [],
-        "desc": "<p>安排模擬面試，練習研究介紹與學術問答；跟進申請進度及補件要求。收到錄取後，協助比較入學條件、學費與資助方案。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-4",
-        "tab": "apply",
-        "region": "申博陪跑｜研究方向、導師與資",
-        "badge": "04",
-        "title": "申請流程",
-        "desc": "",
-        "noteLabel": "",
-        "note": "",
-        "wide": true,
-        "steps": [
-          {
-            "label": "諮詢評估",
-            "key": "先看<em>研究經歷</em>",
-            "text": "了解學歷、研究經歷、申請目標及資助需要。",
-            "tag": "資助需求"
-          },
-          {
-            "label": "確認方案",
-            "key": "定<em>數量與報價</em>",
-            "text": "確定服務內容、申請數量、時間安排及報價。",
-            "tag": "書面報價"
-          },
-          {
-            "label": "選校文書",
-            "key": "配好<em>項目與導師</em>",
-            "text": "篩選項目與導師，準備研究計劃及申請材料。",
-            "tag": "研究計劃"
-          },
-          {
-            "label": "遞交面試",
-            "key": "先<em>聯絡導師</em>再遞件",
-            "text": "按院校要求聯絡導師、遞交申請、準備面試。",
-            "tag": "面試準備"
-          },
-          {
-            "label": "錄取跟進",
-            "key": "確認<em>資助條件</em>",
-            "text": "跟進補件，確認錄取與資助條件。",
-            "tag": "錄取＋資助"
-          }
-        ]
-      },
-      {
-        "id": "section-5",
-        "tab": "cost",
-        "region": "申博陪跑｜研究方向、導師與資",
-        "badge": "05",
-        "title": "服務費用",
-        "chips": [],
-        "desc": "<p>可選單項輔導或全程申請服務，按申請數量及服務內容提供書面報價。</p><table><tbody><tr><td>單項輔導</td><td>選校諮詢、文書修改或模擬面試</td><td>按諮詢次數、文件篇幅及修改輪次報價</td></tr><tr><td>全程申請</td><td>選校、導師聯絡準備、文書、面試及申請跟進</td><td>按申請項目數量、服務期間及輔導次數報價</td></tr></tbody></table>",
-        "noteLabel": "提醒",
-        "note": "報價列明文件修改輪次、面試次數、跟進安排及取消條款。院校申請費、考試費、翻譯認證、學費及其他第三方費用另計。",
-        "wide": true
-      },
-      {
-        "id": "section-6",
-        "tab": "overview",
-        "region": "申博陪跑｜研究方向、導師與資",
-        "badge": "06",
-        "title": "求職輔導",
-        "chips": [],
-        "desc": "<p>仍在考慮就業或讀博，可一併諮詢職涯方向。求職服務包括履歷、求職信修改、面試練習及投遞跟進，另行報價。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-7",
-        "tab": "overview",
-        "region": "專題路線",
-        "badge": "07",
-        "title": "藝史轉史",
-        "chips": [],
-        "desc": "<p>本科偏藝術、媒體，想讀牛津藝術史碩士再申歷史博士（全球與帝國史、思想史）：學科關係、碩士三選、博士門檻、補歷史底子與時間線。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false,
-        "primary": {
-          "label": "查看專題 →",
-          "href": "/zh/services/oxford-art-history-phd/"
-        }
-      }
-    ],
-    "footer": ""
+ "slug": "phd-application-coaching",
+ "path": "/zh/services/phd-application-coaching/",
+ "titleZh": "博士申請｜英國與歐洲博士院校、導師與資助、研究計劃及面試｜海外督導 OTC",
+ "summaryZh": "博士申請輔導：選校與導師、研究計劃、申請文書及面試；收錄英國及歐洲 31 國 145 所大學博士院校，附 QS 2027 排名與官網。",
+ "socialImageVersion": "v=20261210-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "shareImageZh": "/assets/social/phd-application-coaching-share-20261210.png",
+ "sections": [
+  {
+   "heading": "選校與導師",
+   "paragraphs": [
+    "根據學術背景、研究方向及預算，篩選博士課程、研究職位與導師，整理入學要求、截止日期及獎學金資訊。需要提前聯絡導師的項目，協助準備聯絡信及學術履歷。",
+    "已有學位或保留原校學籍、計劃短期赴海外研究，可查看<a href=\"/zh/services/visiting-scholar-support/\">訪問學者與學術交流</a>服務。",
+    "計劃申請國家公派留學，可查看<a href=\"/zh/csc-scholarships/\">CSC碩士、博士與聯合培養路徑</a>，比較項目資格、校內推薦及學費資助。"
+   ]
   },
-  "bodyFormat": "card-directory"
+  {
+   "heading": "申請文書",
+   "paragraphs": [
+    "提供研究計劃（Research Proposal）、個人陳述及學術履歷的修改建議，協助整理推薦信要求、成績單與語言成績等申請材料。研究內容由申請人撰寫，顧問就結構、論證及表達提供指導。"
+   ]
+  },
+  {
+   "heading": "面試與錄取",
+   "paragraphs": [
+    "安排模擬面試，練習研究介紹與學術問答；跟進申請進度及補件要求。收到錄取後，協助比較入學條件、學費與資助方案。"
+   ]
+  },
+  {
+   "heading": "申請流程",
+   "steps": [
+    {
+     "title": "諮詢評估",
+     "text": "了解學歷、研究經歷、申請目標及資助需要。"
+    },
+    {
+     "title": "確認方案",
+     "text": "確定服務內容、申請數量、時間安排及報價。"
+    },
+    {
+     "title": "選校與文書",
+     "text": "篩選項目與導師，準備研究計劃及申請材料。"
+    },
+    {
+     "title": "遞交與面試",
+     "text": "按院校要求安排導師聯絡、申請遞交及面試準備。"
+    },
+    {
+     "title": "錄取跟進",
+     "text": "跟進補件，確認錄取與資助條件。"
+    }
+   ],
+   "paragraphs": [
+    "<ol><li><strong>諮詢評估</strong> 了解學歷、研究經歷、申請目標及資助需要。</li><li><strong>確認方案</strong> 確定服務內容、申請數量、時間安排及報價。</li><li><strong>選校與文書</strong> 篩選項目與導師，準備研究計劃及申請材料。</li><li><strong>遞交與面試</strong> 按院校要求安排導師聯絡、申請遞交及面試準備。</li><li><strong>錄取跟進</strong> 跟進補件，確認錄取與資助條件。</li></ol>"
+   ]
+  },
+  {
+   "heading": "服務費用",
+   "paragraphs": [
+    "可選單項輔導或全程申請服務，按申請數量及服務內容提供書面報價。",
+    "<table><tbody><tr><td>單項輔導</td><td>選校諮詢、文書修改或模擬面試</td><td>按諮詢次數、文件篇幅及修改輪次報價</td></tr><tr><td>全程申請</td><td>選校、導師聯絡準備、文書、面試及申請跟進</td><td>按申請項目數量、服務期間及輔導次數報價</td></tr></tbody></table>",
+    "報價列明文件修改輪次、面試次數、跟進安排及取消條款。院校申請費、考試費、翻譯認證、學費及其他第三方費用另計。"
+   ],
+   "fees": [
+    {
+     "name": "單項輔導",
+     "scope": "選校諮詢、文書修改或模擬面試",
+     "basis": "按諮詢次數、文件篇幅及修改輪次報價"
+    },
+    {
+     "name": "全程申請",
+     "scope": "選校、導師聯絡準備、文書、面試及申請跟進",
+     "basis": "按申請項目數量、服務期間及輔導次數報價"
+    }
+   ],
+   "after": [
+    "報價列明文件修改輪次、面試次數、跟進安排及取消條款。院校申請費、考試費、翻譯認證、學費及其他第三方費用另計。"
+   ]
+  },
+  {
+   "heading": "求職輔導",
+   "paragraphs": [
+    "仍在考慮就業或讀博，可一併諮詢職涯方向。求職服務包括履歷、求職信修改、面試練習及投遞跟進，另行報價。"
+   ]
+  }
+ ],
+ "socialImageSource": "share-only",
+ "directory": {
+  "title": "博士申請｜研究方向、導師與資助、申請及面試｜海外督導 OTC",
+  "subtitle": "選校、文書、面試及英國與歐洲 145 所大學博士院校；按頁籤切換，或搜尋校名、國家。",
+  "searchPlaceholder": "搜尋 校名、國家、城市",
+  "tabs": [
+   {
+    "id": "overview",
+    "label": "概況與選擇"
+   },
+   {
+    "id": "cost",
+    "label": "費用與服務"
+   },
+   {
+    "id": "apply",
+    "label": "申請與材料"
+   },
+   {
+    "id": "英國院校",
+    "label": "英國院校"
+   },
+   {
+    "id": "歐洲院校",
+    "label": "歐洲院校"
+   }
+  ],
+  "tip": "",
+  "groupTitle": "博士申請要點",
+  "cards": [
+   {
+    "id": "section-1",
+    "tab": "overview",
+    "region": "博士申請｜研究方向、導師與資",
+    "badge": "01",
+    "title": "選校導師",
+    "chips": [],
+    "desc": "<p>根據學術背景、研究方向及預算，篩選博士課程、研究職位與導師，整理入學要求、截止日期及獎學金資訊。需要提前聯絡導師的項目，協助準備聯絡信及學術履歷。</p><p>已有學位或保留原校學籍、計劃短期赴海外研究，可查看<a href=\"/zh/services/visiting-scholar-support/\">訪問學者與學術交流</a>服務。</p><p>計劃申請國家公派留學，可查看<a href=\"/zh/csc-scholarships/\">CSC碩士、博士與聯合培養路徑</a>，比較項目資格、校內推薦及學費資助。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "訪問學者與學術交流",
+     "href": "/zh/services/visiting-scholar-support/"
+    },
+    "group": "p-svc"
+   },
+   {
+    "id": "section-2",
+    "tab": "apply",
+    "region": "博士申請｜研究方向、導師與資",
+    "badge": "02",
+    "title": "申請文書",
+    "chips": [],
+    "desc": "<p>提供研究計劃（Research Proposal）、個人陳述及學術履歷的修改建議，協助整理推薦信要求、成績單與語言成績等申請材料。研究內容由申請人撰寫，顧問就結構、論證及表達提供指導。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "group": "p-svc"
+   },
+   {
+    "id": "section-3",
+    "tab": "apply",
+    "region": "博士申請｜研究方向、導師與資",
+    "badge": "03",
+    "title": "面試錄取",
+    "chips": [],
+    "desc": "<p>安排模擬面試，練習研究介紹與學術問答；跟進申請進度及補件要求。收到錄取後，協助比較入學條件、學費與資助方案。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "group": "p-svc"
+   },
+   {
+    "id": "section-4",
+    "tab": "apply",
+    "region": "博士申請｜研究方向、導師與資",
+    "badge": "04",
+    "title": "申請流程",
+    "desc": "",
+    "noteLabel": "",
+    "note": "",
+    "wide": true,
+    "steps": [
+     {
+      "label": "諮詢評估",
+      "key": "先看<em>研究經歷</em>",
+      "text": "了解學歷、研究經歷、申請目標及資助需要。",
+      "tag": "資助需求"
+     },
+     {
+      "label": "確認方案",
+      "key": "定<em>數量與報價</em>",
+      "text": "確定服務內容、申請數量、時間安排及報價。",
+      "tag": "書面報價"
+     },
+     {
+      "label": "選校文書",
+      "key": "配好<em>項目與導師</em>",
+      "text": "篩選項目與導師，準備研究計劃及申請材料。",
+      "tag": "研究計劃"
+     },
+     {
+      "label": "遞交面試",
+      "key": "先<em>聯絡導師</em>再遞件",
+      "text": "按院校要求聯絡導師、遞交申請、準備面試。",
+      "tag": "面試準備"
+     },
+     {
+      "label": "錄取跟進",
+      "key": "確認<em>資助條件</em>",
+      "text": "跟進補件，確認錄取與資助條件。",
+      "tag": "錄取＋資助"
+     }
+    ],
+    "group": "p-svc"
+   },
+   {
+    "id": "section-5",
+    "tab": "cost",
+    "region": "博士申請｜研究方向、導師與資",
+    "badge": "05",
+    "title": "服務費用",
+    "chips": [],
+    "desc": "<p>可選單項輔導或全程申請服務，按申請數量及服務內容提供書面報價。</p><table><tbody><tr><td>單項輔導</td><td>選校諮詢、文書修改或模擬面試</td><td>按諮詢次數、文件篇幅及修改輪次報價</td></tr><tr><td>全程申請</td><td>選校、導師聯絡準備、文書、面試及申請跟進</td><td>按申請項目數量、服務期間及輔導次數報價</td></tr></tbody></table>",
+    "noteLabel": "提醒",
+    "note": "報價列明文件修改輪次、面試次數、跟進安排及取消條款。院校申請費、考試費、翻譯認證、學費及其他第三方費用另計。",
+    "wide": true,
+    "group": "p-svc"
+   },
+   {
+    "id": "section-6",
+    "tab": "overview",
+    "region": "博士申請｜研究方向、導師與資",
+    "badge": "06",
+    "title": "求職輔導",
+    "chips": [],
+    "desc": "<p>仍在考慮就業或讀博，可一併諮詢職涯方向。求職服務包括履歷、求職信修改、面試練習及投遞跟進，另行報價。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "group": "p-svc"
+   },
+   {
+    "id": "section-7",
+    "tab": "overview",
+    "region": "專題路線",
+    "badge": "07",
+    "title": "藝史轉史",
+    "chips": [],
+    "desc": "<p>本科偏藝術、媒體，想讀牛津藝術史碩士再申歷史博士（全球與帝國史、思想史）：學科關係、碩士三選、博士門檻、補歷史底子與時間線。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "查看專題 →",
+     "href": "/zh/services/oxford-art-history-phd/"
+    },
+    "group": "p-svc"
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-ldn",
+    "id": "phd-imperial",
+    "region": "英國",
+    "title": "帝國理工",
+    "zh": "帝國理工學院",
+    "en": "Imperial College London",
+    "loc": "倫敦 London｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 2",
+    "href": "https://www.imperial.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-imperial",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-ldn",
+    "id": "phd-ucl",
+    "region": "英國",
+    "title": "倫敦大學",
+    "zh": "倫敦大學學院",
+    "en": "UCL",
+    "loc": "倫敦 London｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 8",
+    "href": "https://www.ucl.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ucl",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-ldn",
+    "id": "phd-kcl",
+    "region": "英國",
+    "title": "倫敦國王",
+    "zh": "倫敦國王學院",
+    "en": "King's College London",
+    "loc": "倫敦 London｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 37",
+    "href": "https://www.kcl.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-kcl",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-ldn",
+    "id": "phd-lse",
+    "region": "英國",
+    "title": "倫敦政治",
+    "zh": "倫敦政治經濟學院",
+    "en": "The London School of Economics and Political Science",
+    "loc": "倫敦 London｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 62",
+    "href": "https://www.lse.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-lse",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-ldn",
+    "id": "phd-qmul",
+    "region": "英國",
+    "title": "倫敦瑪麗",
+    "zh": "倫敦瑪麗女王大學",
+    "en": "Queen Mary University of London",
+    "loc": "倫敦 London｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 103",
+    "href": "https://www.qmul.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-qmul",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-oxford",
+    "region": "英國",
+    "title": "牛津大學",
+    "zh": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 4",
+    "href": "https://www.ox.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-oxford",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-cambridge",
+    "region": "英國",
+    "title": "劍橋大學",
+    "zh": "劍橋大學",
+    "en": "University of Cambridge",
+    "loc": "劍橋 Cambridge｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 6",
+    "href": "https://www.cam.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-cambridge",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-manchester",
+    "region": "英國",
+    "title": "曼徹斯特",
+    "zh": "曼徹斯特大學",
+    "en": "The University of Manchester",
+    "loc": "曼徹斯特 Manchester｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 40",
+    "href": "https://www.manchester.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-manchester",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-bristol",
+    "region": "英國",
+    "title": "布里斯托",
+    "zh": "布里斯托大學",
+    "en": "University of Bristol",
+    "loc": "布里斯托 Bristol｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 57",
+    "href": "https://www.bristol.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-bristol",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-warwick",
+    "region": "英國",
+    "title": "華威大學",
+    "zh": "華威大學",
+    "en": "University of Warwick",
+    "loc": "考文垂 Coventry｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 68",
+    "href": "https://warwick.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-warwick",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-birmingham",
+    "region": "英國",
+    "title": "伯明翰大",
+    "zh": "伯明翰大學",
+    "en": "University of Birmingham",
+    "loc": "伯明翰 Birmingham｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 68",
+    "href": "https://www.birmingham.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-birmingham",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-leeds",
+    "region": "英國",
+    "title": "利茲大學",
+    "zh": "利茲大學",
+    "en": "University of Leeds",
+    "loc": "利茲 Leeds｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 77",
+    "href": "https://www.leeds.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-leeds",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-sheffield",
+    "region": "英國",
+    "title": "謝菲爾德",
+    "zh": "謝菲爾德大學",
+    "en": "The University of Sheffield",
+    "loc": "謝菲爾德 Sheffield｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 82",
+    "href": "https://www.sheffield.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-sheffield",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-durham",
+    "region": "英國",
+    "title": "杜倫大學",
+    "zh": "杜倫大學",
+    "en": "Durham University",
+    "loc": "杜倫 Durham｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 85",
+    "href": "https://www.durham.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-durham",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-nottingham",
+    "region": "英國",
+    "title": "諾丁漢大",
+    "zh": "諾丁漢大學",
+    "en": "University of Nottingham",
+    "loc": "諾丁漢 Nottingham｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 97",
+    "href": "https://www.nottingham.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-nottingham",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-southampton",
+    "region": "英國",
+    "title": "南安普頓",
+    "zh": "南安普頓大學",
+    "en": "University of Southampton",
+    "loc": "南安普頓 Southampton｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 111",
+    "href": "https://www.southampton.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-southampton",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-bath",
+    "region": "英國",
+    "title": "巴斯大學",
+    "zh": "巴斯大學",
+    "en": "University of Bath",
+    "loc": "巴斯 Bath｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 125",
+    "href": "https://www.bath.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-bath",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-exeter",
+    "region": "英國",
+    "title": "埃克塞特",
+    "zh": "埃克塞特大學",
+    "en": "University of Exeter",
+    "loc": "埃克塞特 Exeter｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 136",
+    "href": "https://www.exeter.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-exeter",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-liverpool",
+    "region": "英國",
+    "title": "利物浦大",
+    "zh": "利物浦大學",
+    "en": "University of Liverpool",
+    "loc": "利物浦 Liverpool｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 139",
+    "href": "https://www.liverpool.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-liverpool",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-newcastle",
+    "region": "英國",
+    "title": "紐卡斯爾",
+    "zh": "紐卡斯爾大學",
+    "en": "Newcastle University",
+    "loc": "紐卡斯爾 Newcastle｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 149",
+    "href": "https://www.ncl.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-newcastle",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-york",
+    "region": "英國",
+    "title": "約克大學",
+    "zh": "約克大學",
+    "en": "University of York",
+    "loc": "約克 York｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 158",
+    "href": "https://www.york.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-york",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-eng",
+    "id": "phd-lancaster",
+    "region": "英國",
+    "title": "蘭卡斯特",
+    "zh": "蘭卡斯特大學",
+    "en": "Lancaster University",
+    "loc": "蘭卡斯特 Lancaster｜英格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 164",
+    "href": "https://www.lancaster.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-lancaster",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-sco",
+    "id": "phd-edinburgh",
+    "region": "英國",
+    "title": "愛丁堡大",
+    "zh": "愛丁堡大學",
+    "en": "The University of Edinburgh",
+    "loc": "愛丁堡 Edinburgh｜蘇格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 35",
+    "href": "https://www.ed.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-edinburgh",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-sco",
+    "id": "phd-glasgow",
+    "region": "英國",
+    "title": "格拉斯哥",
+    "zh": "格拉斯哥大學",
+    "en": "University of Glasgow",
+    "loc": "格拉斯哥 Glasgow｜蘇格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 80",
+    "href": "https://www.gla.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-glasgow",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-sco",
+    "id": "phd-standrews",
+    "region": "英國",
+    "title": "聖安德魯",
+    "zh": "聖安德魯斯大學",
+    "en": "University of St Andrews",
+    "loc": "聖安德魯斯 St Andrews｜蘇格蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 115",
+    "href": "https://www.st-andrews.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-standrews",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-sco",
+    "id": "phd-qub",
+    "region": "英國",
+    "title": "貝爾法斯",
+    "zh": "貝爾法斯特女王大學",
+    "en": "Queen's University Belfast",
+    "loc": "貝爾法斯特 Belfast｜北愛爾蘭",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 174",
+    "href": "https://www.qub.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-qub",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "英國院校",
+    "group": "p-sco",
+    "id": "phd-cardiff",
+    "region": "英國",
+    "title": "卡迪夫大",
+    "zh": "卡迪夫大學",
+    "en": "Cardiff University",
+    "loc": "卡迪夫 Cardiff｜威爾士",
+    "prog": "按項目或導師招生；全獎含學費＋生活費",
+    "fee": "全獎生活費 £21,805／年起",
+    "len": "3–4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 179",
+    "href": "https://www.cardiff.ac.uk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-cardiff",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-tcd",
+    "region": "愛爾蘭",
+    "title": "都柏林聖",
+    "zh": "都柏林聖三一學院",
+    "en": "Trinity College Dublin",
+    "loc": "都柏林 Dublin｜愛爾蘭",
+    "prog": "導師項目或國家獎學金；4 年制",
+    "fee": "國家獎學金 €25,000／年",
+    "len": "4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 75",
+    "href": "https://www.tcd.ie/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tcd",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-ucd",
+    "region": "愛爾蘭",
+    "title": "都柏林大",
+    "zh": "都柏林大學學院",
+    "en": "University College Dublin",
+    "loc": "都柏林 Dublin｜愛爾蘭",
+    "prog": "導師項目或國家獎學金；4 年制",
+    "fee": "國家獎學金 €25,000／年",
+    "len": "4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 100",
+    "href": "https://www.ucd.ie/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ucd",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-ucc",
+    "region": "愛爾蘭",
+    "title": "科克大學",
+    "zh": "科克大學學院",
+    "en": "University College Cork",
+    "loc": "科克 Cork｜愛爾蘭",
+    "prog": "導師項目或國家獎學金；4 年制",
+    "fee": "國家獎學金 €25,000／年",
+    "len": "4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 220",
+    "href": "https://www.ucc.ie/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ucc",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-galway",
+    "region": "愛爾蘭",
+    "title": "高威大學",
+    "zh": "高威大學",
+    "en": "University of Galway",
+    "loc": "高威 Galway｜愛爾蘭",
+    "prog": "導師項目或國家獎學金；4 年制",
+    "fee": "國家獎學金 €25,000／年",
+    "len": "4 年",
+    "req": "碩士或一等學士；語言按學系",
+    "tag": "QS 第 275",
+    "href": "https://www.universityofgalway.ie/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-galway",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-delft",
+    "region": "荷蘭",
+    "title": "代爾夫特",
+    "zh": "代爾夫特理工大學",
+    "en": "Delft University of Technology",
+    "loc": "代爾夫特 Delft｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 48",
+    "href": "https://www.tudelft.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-delft",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-uva",
+    "region": "荷蘭",
+    "title": "阿姆斯特",
+    "zh": "阿姆斯特丹大學",
+    "en": "University of Amsterdam",
+    "loc": "阿姆斯特丹 Amsterdam｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 60",
+    "href": "https://www.uva.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uva",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-utrecht",
+    "region": "荷蘭",
+    "title": "烏得勒支",
+    "zh": "烏得勒支大學",
+    "en": "Utrecht University",
+    "loc": "烏得勒支 Utrecht｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 113",
+    "href": "https://www.uu.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-utrecht",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-leiden",
+    "region": "荷蘭",
+    "title": "萊頓大學",
+    "zh": "萊頓大學",
+    "en": "Leiden University",
+    "loc": "萊頓 Leiden｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 119",
+    "href": "https://www.universiteitleiden.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-leiden",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-erasmus",
+    "region": "荷蘭",
+    "title": "鹿特丹伊",
+    "zh": "鹿特丹伊拉斯姆斯大學",
+    "en": "Erasmus University Rotterdam",
+    "loc": "鹿特丹 Rotterdam｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 148",
+    "href": "https://www.eur.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-erasmus",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-tue",
+    "region": "荷蘭",
+    "title": "埃因霍溫",
+    "zh": "埃因霍溫理工大學",
+    "en": "Eindhoven University of Technology",
+    "loc": "埃因霍溫 Eindhoven｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 152",
+    "href": "https://www.tue.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tue",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-wur",
+    "region": "荷蘭",
+    "title": "瓦赫寧根",
+    "zh": "瓦赫寧根大學",
+    "en": "Wageningen University & Research",
+    "loc": "瓦赫寧根 Wageningen｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 154",
+    "href": "https://www.wur.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-wur",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-groningen",
+    "region": "荷蘭",
+    "title": "格羅寧根",
+    "zh": "格羅寧根大學",
+    "en": "University of Groningen",
+    "loc": "格羅寧根 Groningen｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 157",
+    "href": "https://www.rug.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-groningen",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-vu",
+    "region": "荷蘭",
+    "title": "阿姆斯特",
+    "zh": "阿姆斯特丹自由大學",
+    "en": "Vrije Universiteit Amsterdam",
+    "loc": "阿姆斯特丹 Amsterdam｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 185",
+    "href": "https://vu.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-vu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-twente",
+    "region": "荷蘭",
+    "title": "特文特大",
+    "zh": "特文特大學",
+    "en": "University of Twente",
+    "loc": "恩斯赫德 Enschede｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 223",
+    "href": "https://www.utwente.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-twente",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-maastricht",
+    "region": "荷蘭",
+    "title": "馬斯特里",
+    "zh": "馬斯特里赫特大學",
+    "en": "Maastricht University",
+    "loc": "馬斯特里赫特 Maastricht｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 254",
+    "href": "https://www.maastrichtuniversity.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-maastricht",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-radboud",
+    "region": "荷蘭",
+    "title": "拉德堡德",
+    "zh": "拉德堡德大學",
+    "en": "Radboud University",
+    "loc": "奈梅亨 Nijmegen｜荷蘭",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪約 €3,204–4,051（第三方）",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 283",
+    "href": "https://www.ru.nl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-radboud",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-kuleuven",
+    "region": "比利時",
+    "title": "魯汶大學",
+    "zh": "魯汶大學",
+    "en": "KU Leuven",
+    "loc": "魯汶 Leuven｜比利時",
+    "prog": "大學職位或研究基金獎學金",
+    "fee": "獎學金或受僱，以職位為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 59",
+    "href": "https://www.kuleuven.be/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-kuleuven",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-ghent",
+    "region": "比利時",
+    "title": "根特大學",
+    "zh": "根特大學",
+    "en": "Ghent University",
+    "loc": "根特 Ghent｜比利時",
+    "prog": "大學職位或研究基金獎學金",
+    "fee": "獎學金或受僱，以職位為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 150",
+    "href": "https://www.ugent.be/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ghent",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-uclouvain",
+    "region": "比利時",
+    "title": "新魯汶大",
+    "zh": "新魯汶大學",
+    "en": "Université catholique de Louvain",
+    "loc": "新魯汶 Louvain-la-Neuve｜比利時",
+    "prog": "大學職位或研究基金獎學金",
+    "fee": "獎學金或受僱，以職位為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 196",
+    "href": "https://uclouvain.be/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uclouvain",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-ulb",
+    "region": "比利時",
+    "title": "布魯塞爾",
+    "zh": "布魯塞爾自由大學（法語）",
+    "en": "Université libre de Bruxelles",
+    "loc": "布魯塞爾 Brussels｜比利時",
+    "prog": "大學職位或研究基金獎學金",
+    "fee": "獎學金或受僱，以職位為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 248",
+    "href": "https://www.ulb.be/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ulb",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-antwerp",
+    "region": "比利時",
+    "title": "安特衛普",
+    "zh": "安特衛普大學",
+    "en": "University of Antwerp",
+    "loc": "安特衛普 Antwerp｜比利時",
+    "prog": "大學職位或研究基金獎學金",
+    "fee": "獎學金或受僱，以職位為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 277",
+    "href": "https://www.uantwerpen.be/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-antwerp",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-vub",
+    "region": "比利時",
+    "title": "布魯塞爾",
+    "zh": "布魯塞爾自由大學（荷語）",
+    "en": "Vrije Universiteit Brussel",
+    "loc": "布魯塞爾 Brussels｜比利時",
+    "prog": "大學職位或研究基金獎學金",
+    "fee": "獎學金或受僱，以職位為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 295",
+    "href": "https://www.vub.be/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-vub",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-liege",
+    "region": "比利時",
+    "title": "列日大學",
+    "zh": "列日大學",
+    "en": "Université de Liège",
+    "loc": "列日 Liège｜比利時",
+    "prog": "大學職位或研究基金獎學金",
+    "fee": "獎學金或受僱，以職位為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 364",
+    "href": "https://www.uliege.be/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-liege",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-unilu",
+    "region": "盧森堡",
+    "title": "盧森堡大",
+    "zh": "盧森堡大學",
+    "en": "University of Luxembourg",
+    "loc": "埃施 Esch-sur-Alzette｜盧森堡",
+    "prog": "受僱博士，按職缺招聘",
+    "fee": "受僱，月薪見職位公告",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 376",
+    "href": "https://www.uni.lu/en/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-unilu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-psl",
+    "region": "法國",
+    "title": "巴黎文理",
+    "zh": "巴黎文理研究大學",
+    "en": "Université PSL",
+    "loc": "巴黎 Paris｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 34",
+    "href": "https://psl.eu/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-psl",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-ipparis",
+    "region": "法國",
+    "title": "巴黎理工",
+    "zh": "巴黎理工學院",
+    "en": "Institut Polytechnique de Paris",
+    "loc": "巴黎 Paris｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 43",
+    "href": "https://www.ip-paris.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ipparis",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-sorbonne",
+    "region": "法國",
+    "title": "索邦大學",
+    "zh": "索邦大學",
+    "en": "Sorbonne University",
+    "loc": "巴黎 Paris｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 73",
+    "href": "https://www.sorbonne-universite.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-sorbonne",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-saclay",
+    "region": "法國",
+    "title": "巴黎薩克",
+    "zh": "巴黎薩克雷大學",
+    "en": "Université Paris-Saclay",
+    "loc": "巴黎 Paris｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 76",
+    "href": "https://www.universite-paris-saclay.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-saclay",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-enslyon",
+    "region": "法國",
+    "title": "里昂高等",
+    "zh": "里昂高等師範學院",
+    "en": "École Normale Supérieure de Lyon",
+    "loc": "里昂 Lyon｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 235",
+    "href": "https://www.ens-lyon.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-enslyon",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-paris1",
+    "region": "法國",
+    "title": "巴黎第一",
+    "zh": "巴黎第一大學（先賢祠索邦）",
+    "en": "Université Paris 1 Panthéon-Sorbonne",
+    "loc": "巴黎 Paris｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 246",
+    "href": "https://www.pantheonsorbonne.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-paris1",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-pariscite",
+    "region": "法國",
+    "title": "巴黎西岱",
+    "zh": "巴黎西岱大學",
+    "en": "Université Paris Cité",
+    "loc": "巴黎 Paris｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 303",
+    "href": "https://u-paris.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-pariscite",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-sciencespo",
+    "region": "法國",
+    "title": "巴黎政治",
+    "zh": "巴黎政治學院",
+    "en": "Sciences Po",
+    "loc": "巴黎 Paris｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 354",
+    "href": "https://www.sciencespo.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-sciencespo",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-west",
+    "id": "phd-uga",
+    "region": "法國",
+    "title": "格勒諾布",
+    "zh": "格勒諾布爾阿爾卑斯大學",
+    "en": "Université Grenoble Alpes",
+    "loc": "格勒諾布爾 Grenoble｜法國",
+    "prog": "博士合約 3 年；先找導師與題目",
+    "fee": "合約月薪 €2,300 起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；法語或英語按團隊",
+    "tag": "QS 第 387",
+    "href": "https://www.univ-grenoble-alpes.fr/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uga",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-tum",
+    "region": "德國",
+    "title": "慕尼黑工",
+    "zh": "慕尼黑工業大學",
+    "en": "Technical University of Munich",
+    "loc": "慕尼黑 Munich｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 25",
+    "href": "https://www.tum.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tum",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-lmu",
+    "region": "德國",
+    "title": "慕尼黑大",
+    "zh": "慕尼黑大學",
+    "en": "Ludwig-Maximilians-Universität München",
+    "loc": "慕尼黑 Munich｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 61",
+    "href": "https://www.lmu.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-lmu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-heidelberg",
+    "region": "德國",
+    "title": "海德堡大",
+    "zh": "海德堡大學",
+    "en": "Heidelberg University",
+    "loc": "海德堡 Heidelberg｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 86",
+    "href": "https://www.uni-heidelberg.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-heidelberg",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-fu",
+    "region": "德國",
+    "title": "柏林自由",
+    "zh": "柏林自由大學",
+    "en": "Freie Universität Berlin",
+    "loc": "柏林 Berlin｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 98",
+    "href": "https://www.fu-berlin.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-fu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-rwth",
+    "region": "德國",
+    "title": "亞琛工業",
+    "zh": "亞琛工業大學",
+    "en": "RWTH Aachen University",
+    "loc": "亞琛 Aachen｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 104",
+    "href": "https://www.rwth-aachen.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-rwth",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-kit",
+    "region": "德國",
+    "title": "卡爾斯魯",
+    "zh": "卡爾斯魯厄理工學院",
+    "en": "Karlsruhe Institute of Technology",
+    "loc": "卡爾斯魯厄 Karlsruhe｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 110",
+    "href": "https://www.kit.edu/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-kit",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-hu",
+    "region": "德國",
+    "title": "柏林洪堡",
+    "zh": "柏林洪堡大學",
+    "en": "Humboldt-Universität zu Berlin",
+    "loc": "柏林 Berlin｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 140",
+    "href": "https://www.hu-berlin.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-hu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-tub",
+    "region": "德國",
+    "title": "柏林工業",
+    "zh": "柏林工業大學",
+    "en": "Technische Universität Berlin",
+    "loc": "柏林 Berlin｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 158",
+    "href": "https://www.tu.berlin/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tub",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-tud",
+    "region": "德國",
+    "title": "德累斯頓",
+    "zh": "德累斯頓工業大學",
+    "en": "TU Dresden",
+    "loc": "德累斯頓 Dresden｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 185",
+    "href": "https://tu-dresden.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tud",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-bonn",
+    "region": "德國",
+    "title": "波恩大學",
+    "zh": "波恩大學",
+    "en": "University of Bonn",
+    "loc": "波恩 Bonn｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 209",
+    "href": "https://www.uni-bonn.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-bonn",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-hamburg",
+    "region": "德國",
+    "title": "漢堡大學",
+    "zh": "漢堡大學",
+    "en": "Universität Hamburg",
+    "loc": "漢堡 Hamburg｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 209",
+    "href": "https://www.uni-hamburg.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-hamburg",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-fau",
+    "region": "德國",
+    "title": "埃爾朗根",
+    "zh": "埃爾朗根－紐倫堡大學",
+    "en": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+    "loc": "埃爾朗根 Erlangen｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 218",
+    "href": "https://www.fau.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-fau",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-tuebingen",
+    "region": "德國",
+    "title": "圖賓根大",
+    "zh": "圖賓根大學",
+    "en": "University of Tübingen",
+    "loc": "圖賓根 Tübingen｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 230",
+    "href": "https://uni-tuebingen.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tuebingen",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-freiburg",
+    "region": "德國",
+    "title": "弗萊堡大",
+    "zh": "弗萊堡大學",
+    "en": "University of Freiburg",
+    "loc": "弗萊堡 Freiburg｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 245",
+    "href": "https://uni-freiburg.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-freiburg",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-tuda",
+    "region": "德國",
+    "title": "達姆施塔",
+    "zh": "達姆施塔特工業大學",
+    "en": "Technical University of Darmstadt",
+    "loc": "達姆施塔特 Darmstadt｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 250",
+    "href": "https://www.tu-darmstadt.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tuda",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-goettingen",
+    "region": "德國",
+    "title": "哥廷根大",
+    "zh": "哥廷根大學",
+    "en": "University of Göttingen",
+    "loc": "哥廷根 Göttingen｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 261",
+    "href": "https://www.uni-goettingen.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-goettingen",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-cologne",
+    "region": "德國",
+    "title": "科隆大學",
+    "zh": "科隆大學",
+    "en": "University of Cologne",
+    "loc": "科隆 Cologne｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 269",
+    "href": "https://www.uni-koeln.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-cologne",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-stuttgart",
+    "region": "德國",
+    "title": "斯圖加特",
+    "zh": "斯圖加特大學",
+    "en": "University of Stuttgart",
+    "loc": "斯圖加特 Stuttgart｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 318",
+    "href": "https://www.uni-stuttgart.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-stuttgart",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-muenster",
+    "region": "德國",
+    "title": "明斯特大",
+    "zh": "明斯特大學",
+    "en": "University of Münster",
+    "loc": "明斯特 Münster｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 370",
+    "href": "https://www.uni-muenster.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-muenster",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-frankfurt",
+    "region": "德國",
+    "title": "法蘭克福",
+    "zh": "法蘭克福大學",
+    "en": "Goethe University Frankfurt",
+    "loc": "法蘭克福 Frankfurt｜德國",
+    "prog": "受僱研究員或結構化項目",
+    "fee": "公立免學費；受僱多為 TV-L E13",
+    "len": "3–4 年",
+    "req": "碩士學位；英語或德語按項目",
+    "tag": "QS 第 376",
+    "href": "https://www.uni-frankfurt.de/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-frankfurt",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-eth",
+    "region": "瑞士",
+    "title": "蘇黎世聯",
+    "zh": "蘇黎世聯邦理工學院",
+    "en": "ETH Zurich",
+    "loc": "蘇黎世 Zürich｜瑞士",
+    "prog": "受僱博士，按導師職缺招聘",
+    "fee": "SNSF 年薪 CHF 50,000 起",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 8",
+    "href": "https://ethz.ch/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-eth",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-epfl",
+    "region": "瑞士",
+    "title": "洛桑聯邦",
+    "zh": "洛桑聯邦理工學院",
+    "en": "EPFL",
+    "loc": "洛桑 Lausanne｜瑞士",
+    "prog": "受僱博士，按導師職缺招聘",
+    "fee": "SNSF 年薪 CHF 50,000 起",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 22",
+    "href": "https://www.epfl.ch/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-epfl",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-uzh",
+    "region": "瑞士",
+    "title": "蘇黎世大",
+    "zh": "蘇黎世大學",
+    "en": "University of Zurich",
+    "loc": "蘇黎世 Zürich｜瑞士",
+    "prog": "受僱博士，按導師職缺招聘",
+    "fee": "SNSF 年薪 CHF 50,000 起",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 98",
+    "href": "https://www.uzh.ch/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uzh",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-basel",
+    "region": "瑞士",
+    "title": "巴塞爾大",
+    "zh": "巴塞爾大學",
+    "en": "University of Basel",
+    "loc": "巴塞爾 Basel｜瑞士",
+    "prog": "受僱博士，按導師職缺招聘",
+    "fee": "SNSF 年薪 CHF 50,000 起",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 150",
+    "href": "https://www.unibas.ch/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-basel",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-geneva",
+    "region": "瑞士",
+    "title": "日內瓦大",
+    "zh": "日內瓦大學",
+    "en": "University of Geneva",
+    "loc": "日內瓦 Geneva｜瑞士",
+    "prog": "受僱博士，按導師職缺招聘",
+    "fee": "SNSF 年薪 CHF 50,000 起",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 168",
+    "href": "https://www.unige.ch/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-geneva",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-bern",
+    "region": "瑞士",
+    "title": "伯爾尼大",
+    "zh": "伯爾尼大學",
+    "en": "University of Bern",
+    "loc": "伯爾尼 Bern｜瑞士",
+    "prog": "受僱博士，按導師職缺招聘",
+    "fee": "SNSF 年薪 CHF 50,000 起",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 191",
+    "href": "https://www.unibe.ch/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-bern",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-unil",
+    "region": "瑞士",
+    "title": "洛桑大學",
+    "zh": "洛桑大學",
+    "en": "University of Lausanne",
+    "loc": "洛桑 Lausanne｜瑞士",
+    "prog": "受僱博士，按導師職缺招聘",
+    "fee": "SNSF 年薪 CHF 50,000 起",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 233",
+    "href": "https://www.unil.ch/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-unil",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-univie",
+    "region": "奧地利",
+    "title": "維也納大",
+    "zh": "維也納大學",
+    "en": "University of Vienna",
+    "loc": "維也納 Vienna｜奧地利",
+    "prog": "項目受僱或博士學院",
+    "fee": "FWF 月薪 €2,832（每週 30 小時）",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 140",
+    "href": "https://www.univie.ac.at/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-univie",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-tuwien",
+    "region": "奧地利",
+    "title": "維也納工",
+    "zh": "維也納工業大學",
+    "en": "TU Wien",
+    "loc": "維也納 Vienna｜奧地利",
+    "prog": "項目受僱或博士學院",
+    "fee": "FWF 月薪 €2,832（每週 30 小時）",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 191",
+    "href": "https://www.tuwien.at/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tuwien",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-ceu",
+    "region": "奧地利",
+    "title": "中歐大學",
+    "zh": "中歐大學",
+    "en": "Central European University",
+    "loc": "維也納 Vienna｜奧地利",
+    "prog": "項目受僱或博士學院",
+    "fee": "FWF 月薪 €2,832（每週 30 小時）",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 239",
+    "href": "https://www.ceu.edu/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ceu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-de",
+    "id": "phd-innsbruck",
+    "region": "奧地利",
+    "title": "因斯布魯",
+    "zh": "因斯布魯克大學",
+    "en": "Universität Innsbruck",
+    "loc": "因斯布魯克 Innsbruck｜奧地利",
+    "prog": "項目受僱或博士學院",
+    "fee": "FWF 月薪 €2,832（每週 30 小時）",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 333",
+    "href": "https://www.uibk.ac.at/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-innsbruck",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-lund",
+    "region": "瑞典",
+    "title": "隆德大學",
+    "zh": "隆德大學",
+    "en": "Lund University",
+    "loc": "隆德 Lund｜瑞典",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪 SEK 34,000 起（烏普薩拉）",
+    "len": "4 年",
+    "req": "碩士或相當學分；英語按職位",
+    "tag": "QS 第 71",
+    "href": "https://www.lu.se/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-lund",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-kth",
+    "region": "瑞典",
+    "title": "瑞典皇家",
+    "zh": "瑞典皇家理工學院",
+    "en": "KTH Royal Institute of Technology",
+    "loc": "斯德哥爾摩 Stockholm｜瑞典",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪 SEK 34,000 起（烏普薩拉）",
+    "len": "4 年",
+    "req": "碩士或相當學分；英語按職位",
+    "tag": "QS 第 82",
+    "href": "https://www.kth.se/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-kth",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-uppsala",
+    "region": "瑞典",
+    "title": "烏普薩拉",
+    "zh": "烏普薩拉大學",
+    "en": "Uppsala University",
+    "loc": "烏普薩拉 Uppsala｜瑞典",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪 SEK 34,000 起（烏普薩拉）",
+    "len": "4 年",
+    "req": "碩士或相當學分；英語按職位",
+    "tag": "QS 第 87",
+    "href": "https://www.uu.se/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uppsala",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-su",
+    "region": "瑞典",
+    "title": "斯德哥爾",
+    "zh": "斯德哥爾摩大學",
+    "en": "Stockholm University",
+    "loc": "斯德哥爾摩 Stockholm｜瑞典",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪 SEK 34,000 起（烏普薩拉）",
+    "len": "4 年",
+    "req": "碩士或相當學分；英語按職位",
+    "tag": "QS 第 167",
+    "href": "https://www.su.se/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-su",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-chalmers",
+    "region": "瑞典",
+    "title": "查爾姆斯",
+    "zh": "查爾姆斯理工大學",
+    "en": "Chalmers University of Technology",
+    "loc": "哥德堡 Gothenburg｜瑞典",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪 SEK 34,000 起（烏普薩拉）",
+    "len": "4 年",
+    "req": "碩士或相當學分；英語按職位",
+    "tag": "QS 第 174",
+    "href": "https://www.chalmers.se/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-chalmers",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-gu",
+    "region": "瑞典",
+    "title": "哥德堡大",
+    "zh": "哥德堡大學",
+    "en": "University of Gothenburg",
+    "loc": "哥德堡 Gothenburg｜瑞典",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪 SEK 34,000 起（烏普薩拉）",
+    "len": "4 年",
+    "req": "碩士或相當學分；英語按職位",
+    "tag": "QS 第 225",
+    "href": "https://www.gu.se/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-gu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-liu",
+    "region": "瑞典",
+    "title": "林雪平大",
+    "zh": "林雪平大學",
+    "en": "Linköping University",
+    "loc": "林雪平 Linköping｜瑞典",
+    "prog": "博士是大學員工，按職缺招聘",
+    "fee": "月薪 SEK 34,000 起（烏普薩拉）",
+    "len": "4 年",
+    "req": "碩士或相當學分；英語按職位",
+    "tag": "QS 第 308",
+    "href": "https://liu.se/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-liu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-ku",
+    "region": "丹麥",
+    "title": "哥本哈根",
+    "zh": "哥本哈根大學",
+    "en": "University of Copenhagen",
+    "loc": "哥本哈根 Copenhagen｜丹麥",
+    "prog": "受僱博士，多為 3 年",
+    "fee": "受僱，月薪見職位公告",
+    "len": "3 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 90",
+    "href": "https://www.ku.dk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ku",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-dtu",
+    "region": "丹麥",
+    "title": "丹麥技術",
+    "zh": "丹麥技術大學",
+    "en": "Technical University of Denmark",
+    "loc": "靈比 Kongens Lyngby｜丹麥",
+    "prog": "受僱博士，多為 3 年",
+    "fee": "受僱，月薪見職位公告",
+    "len": "3 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 105",
+    "href": "https://www.dtu.dk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-dtu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-aarhus",
+    "region": "丹麥",
+    "title": "奧胡斯大",
+    "zh": "奧胡斯大學",
+    "en": "Aarhus University",
+    "loc": "奧胡斯 Aarhus｜丹麥",
+    "prog": "受僱博士，多為 3 年",
+    "fee": "受僱，月薪見職位公告",
+    "len": "3 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 128",
+    "href": "https://www.au.dk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-aarhus",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-sdu",
+    "region": "丹麥",
+    "title": "南丹麥大",
+    "zh": "南丹麥大學",
+    "en": "University of Southern Denmark",
+    "loc": "歐登塞 Odense｜丹麥",
+    "prog": "受僱博士，多為 3 年",
+    "fee": "受僱，月薪見職位公告",
+    "len": "3 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 283",
+    "href": "https://www.sdu.dk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-sdu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-aau",
+    "region": "丹麥",
+    "title": "奧爾堡大",
+    "zh": "奧爾堡大學",
+    "en": "Aalborg University",
+    "loc": "奧爾堡 Aalborg｜丹麥",
+    "prog": "受僱博士，多為 3 年",
+    "fee": "受僱，月薪見職位公告",
+    "len": "3 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 329",
+    "href": "https://www.aau.dk/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-aau",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-oslo",
+    "region": "挪威",
+    "title": "奧斯陸大",
+    "zh": "奧斯陸大學",
+    "en": "University of Oslo",
+    "loc": "奧斯陸 Oslo｜挪威",
+    "prog": "博士是國家僱員（stipendiat）",
+    "fee": "受僱，年薪見職位公告",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 131",
+    "href": "https://www.uio.no/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-oslo",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-ntnu",
+    "region": "挪威",
+    "title": "挪威科技",
+    "zh": "挪威科技大學",
+    "en": "Norwegian University of Science and Technology",
+    "loc": "特隆赫姆 Trondheim｜挪威",
+    "prog": "博士是國家僱員（stipendiat）",
+    "fee": "受僱，年薪見職位公告",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 264",
+    "href": "https://www.ntnu.edu/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ntnu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-bergen",
+    "region": "挪威",
+    "title": "卑爾根大",
+    "zh": "卑爾根大學",
+    "en": "University of Bergen",
+    "loc": "卑爾根 Bergen｜挪威",
+    "prog": "博士是國家僱員（stipendiat）",
+    "fee": "受僱，年薪見職位公告",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 283",
+    "href": "https://www.uib.no/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-bergen",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-helsinki",
+    "region": "芬蘭",
+    "title": "赫爾辛基",
+    "zh": "赫爾辛基大學",
+    "en": "University of Helsinki",
+    "loc": "赫爾辛基 Helsinki｜芬蘭",
+    "prog": "受僱或基金資助，博士學院招生",
+    "fee": "受僱或基金，以公告為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 123",
+    "href": "https://www.helsinki.fi/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-helsinki",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-aalto",
+    "region": "芬蘭",
+    "title": "阿爾托大",
+    "zh": "阿爾托大學",
+    "en": "Aalto University",
+    "loc": "埃斯波 Espoo｜芬蘭",
+    "prog": "受僱或基金資助，博士學院招生",
+    "fee": "受僱或基金，以公告為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 126",
+    "href": "https://www.aalto.fi/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-aalto",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-oulu",
+    "region": "芬蘭",
+    "title": "奧盧大學",
+    "zh": "奧盧大學",
+    "en": "University of Oulu",
+    "loc": "奧盧 Oulu｜芬蘭",
+    "prog": "受僱或基金資助，博士學院招生",
+    "fee": "受僱或基金，以公告為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 360",
+    "href": "https://www.oulu.fi/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-oulu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-north",
+    "id": "phd-iceland",
+    "region": "冰島",
+    "title": "冰島大學",
+    "zh": "冰島大學",
+    "en": "University of Iceland",
+    "loc": "雷克雅未克 Reykjavík｜冰島",
+    "prog": "導師項目資助",
+    "fee": "以項目公告為準",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "國家旗艦",
+    "href": "https://english.hi.is/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-iceland",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-polimi",
+    "region": "意大利",
+    "title": "米蘭理工",
+    "zh": "米蘭理工大學",
+    "en": "Politecnico di Milano",
+    "loc": "米蘭 Milan｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 87",
+    "href": "https://www.polimi.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-polimi",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-sapienza",
+    "region": "意大利",
+    "title": "羅馬第一",
+    "zh": "羅馬第一大學",
+    "en": "Sapienza University of Rome",
+    "loc": "羅馬 Rome｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 111",
+    "href": "https://www.uniroma1.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-sapienza",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-bologna",
+    "region": "意大利",
+    "title": "博洛尼亞",
+    "zh": "博洛尼亞大學",
+    "en": "University of Bologna",
+    "loc": "博洛尼亞 Bologna｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 123",
+    "href": "https://www.unibo.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-bologna",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-padova",
+    "region": "意大利",
+    "title": "帕多瓦大",
+    "zh": "帕多瓦大學",
+    "en": "University of Padua",
+    "loc": "帕多瓦 Padua｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 204",
+    "href": "https://www.unipd.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-padova",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-polito",
+    "region": "意大利",
+    "title": "都靈理工",
+    "zh": "都靈理工大學",
+    "en": "Politecnico di Torino",
+    "loc": "都靈 Turin｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 206",
+    "href": "https://www.polito.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-polito",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-unimi",
+    "region": "意大利",
+    "title": "米蘭大學",
+    "zh": "米蘭大學",
+    "en": "University of Milan",
+    "loc": "米蘭 Milan｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 270",
+    "href": "https://www.unimi.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-unimi",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-pisa",
+    "region": "意大利",
+    "title": "比薩大學",
+    "zh": "比薩大學",
+    "en": "University of Pisa",
+    "loc": "比薩 Pisa｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 341",
+    "href": "https://www.unipi.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-pisa",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-torvergata",
+    "region": "意大利",
+    "title": "羅馬第二",
+    "zh": "羅馬第二大學",
+    "en": "University of Rome Tor Vergata",
+    "loc": "羅馬 Rome｜意大利",
+    "prog": "全國博士招考，獎學金名額",
+    "fee": "獎學金 €16,243／年起（稅前）",
+    "len": "3 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "QS 第 342",
+    "href": "https://web.uniroma2.it/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-torvergata",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-ub",
+    "region": "西班牙",
+    "title": "巴塞羅那",
+    "zh": "巴塞羅那大學",
+    "en": "Universitat de Barcelona",
+    "loc": "巴塞羅那 Barcelona｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 165",
+    "href": "https://www.ub.edu/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ub",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-ucm",
+    "region": "西班牙",
+    "title": "馬德里康",
+    "zh": "馬德里康普頓斯大學",
+    "en": "Complutense University of Madrid",
+    "loc": "馬德里 Madrid｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 199",
+    "href": "https://www.ucm.es/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ucm",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-uab",
+    "region": "西班牙",
+    "title": "巴塞羅那",
+    "zh": "巴塞羅那自治大學",
+    "en": "Universitat Autònoma de Barcelona",
+    "loc": "巴塞羅那 Barcelona｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 211",
+    "href": "https://www.uab.cat/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uab",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-uam",
+    "region": "西班牙",
+    "title": "馬德里自",
+    "zh": "馬德里自治大學",
+    "en": "Universidad Autónoma de Madrid",
+    "loc": "馬德里 Madrid｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 226",
+    "href": "https://www.uam.es/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uam",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-upf",
+    "region": "西班牙",
+    "title": "龐培法布",
+    "zh": "龐培法布拉大學",
+    "en": "Universitat Pompeu Fabra",
+    "loc": "巴塞羅那 Barcelona｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 263",
+    "href": "https://www.upf.edu/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-upf",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-navarra",
+    "region": "西班牙",
+    "title": "納瓦拉大",
+    "zh": "納瓦拉大學",
+    "en": "University of Navarra",
+    "loc": "潘普洛納 Pamplona｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 279",
+    "href": "https://www.unav.edu/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-navarra",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-uc3m",
+    "region": "西班牙",
+    "title": "馬德里卡",
+    "zh": "馬德里卡洛斯三世大學",
+    "en": "Universidad Carlos III de Madrid",
+    "loc": "馬德里 Madrid｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 314",
+    "href": "https://www.uc3m.es/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-uc3m",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-upm",
+    "region": "西班牙",
+    "title": "馬德里理",
+    "zh": "馬德里理工大學",
+    "en": "Universidad Politécnica de Madrid",
+    "loc": "馬德里 Madrid｜西班牙",
+    "prog": "博士項目＋預博士合約（FPU 等）",
+    "fee": "FPU 年薪 €25,457 起",
+    "len": "3–4 年",
+    "req": "碩士學位；西語或英語按項目",
+    "tag": "QS 第 364",
+    "href": "https://www.upm.es/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-upm",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-ulisboa",
+    "region": "葡萄牙",
+    "title": "里斯本大",
+    "zh": "里斯本大學",
+    "en": "University of Lisbon",
+    "loc": "里斯本 Lisbon｜葡萄牙",
+    "prog": "FCT 博士獎學金或項目資助",
+    "fee": "FCT 約 €1,310／月（第三方）",
+    "len": "4 年",
+    "req": "學士或碩士；英語按項目",
+    "tag": "QS 第 237",
+    "href": "https://www.ulisboa.pt/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ulisboa",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-porto",
+    "region": "葡萄牙",
+    "title": "波爾圖大",
+    "zh": "波爾圖大學",
+    "en": "University of Porto",
+    "loc": "波爾圖 Porto｜葡萄牙",
+    "prog": "FCT 博士獎學金或項目資助",
+    "fee": "FCT 約 €1,310／月（第三方）",
+    "len": "4 年",
+    "req": "學士或碩士；英語按項目",
+    "tag": "QS 第 255",
+    "href": "https://www.up.pt/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-porto",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-nova",
+    "region": "葡萄牙",
+    "title": "里斯本新",
+    "zh": "里斯本新大學",
+    "en": "Universidade Nova de Lisboa",
+    "loc": "里斯本 Lisbon｜葡萄牙",
+    "prog": "FCT 博士獎學金或項目資助",
+    "fee": "FCT 約 €1,310／月（第三方）",
+    "len": "4 年",
+    "req": "學士或碩士；英語按項目",
+    "tag": "QS 第 337",
+    "href": "https://www.unl.pt/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-nova",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-coimbra",
+    "region": "葡萄牙",
+    "title": "科英布拉",
+    "zh": "科英布拉大學",
+    "en": "University of Coimbra",
+    "loc": "科英布拉 Coimbra｜葡萄牙",
+    "prog": "FCT 博士獎學金或項目資助",
+    "fee": "FCT 約 €1,310／月（第三方）",
+    "len": "4 年",
+    "req": "學士或碩士；英語按項目",
+    "tag": "QS 第 342",
+    "href": "https://www.uc.pt/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-coimbra",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-ntua",
+    "region": "希臘",
+    "title": "雅典國立",
+    "zh": "雅典國立技術大學",
+    "en": "National Technical University of Athens",
+    "loc": "雅典 Athens｜希臘",
+    "prog": "導師與系所招生",
+    "fee": "以系所公告為準",
+    "len": "3–4 年",
+    "req": "碩士學位；語言按系所",
+    "tag": "QS 第 378",
+    "href": "https://www.ntua.gr/en/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ntua",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-ucy",
+    "region": "塞浦路斯",
+    "title": "塞浦路斯",
+    "zh": "塞浦路斯大學",
+    "en": "University of Cyprus",
+    "loc": "尼科西亞 Nicosia｜塞浦路斯",
+    "prog": "導師與系所招生",
+    "fee": "以系所公告為準",
+    "len": "3–4 年",
+    "req": "碩士學位；英語按系所",
+    "tag": "國家旗艦",
+    "href": "https://www.ucy.ac.cy/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ucy",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-south",
+    "id": "phd-um",
+    "region": "馬耳他",
+    "title": "馬耳他大",
+    "zh": "馬耳他大學",
+    "en": "University of Malta",
+    "loc": "姆西達 Msida｜馬耳他",
+    "prog": "導師與學院招生",
+    "fee": "以學校公告為準",
+    "len": "3–4 年",
+    "req": "碩士學位；英語",
+    "tag": "國家旗艦",
+    "href": "https://www.um.edu.mt/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-um",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-warsaw",
+    "region": "波蘭",
+    "title": "華沙大學",
+    "zh": "華沙大學",
+    "en": "University of Warsaw",
+    "loc": "華沙 Warsaw｜波蘭",
+    "prog": "博士學院招生，人人有津貼",
+    "fee": "津貼 PLN 3,570.50／月起",
+    "len": "4 年",
+    "req": "碩士學位；英語按學院",
+    "tag": "QS 第 289",
+    "href": "https://en.uw.edu.pl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-warsaw",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-jagiellonian",
+    "region": "波蘭",
+    "title": "雅蓋隆大",
+    "zh": "雅蓋隆大學",
+    "en": "Jagiellonian University",
+    "loc": "克拉科夫 Kraków｜波蘭",
+    "prog": "博士學院招生，人人有津貼",
+    "fee": "津貼 PLN 3,570.50／月起",
+    "len": "4 年",
+    "req": "碩士學位；英語按學院",
+    "tag": "QS 第 329",
+    "href": "https://en.uj.edu.pl/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-jagiellonian",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-charles",
+    "region": "捷克",
+    "title": "布拉格查",
+    "zh": "布拉格查理大學",
+    "en": "Charles University",
+    "loc": "布拉格 Prague｜捷克",
+    "prog": "博士項目招生，有學校津貼",
+    "fee": "學校津貼，以公告為準",
+    "len": "4 年",
+    "req": "碩士學位；英語項目可能收費",
+    "tag": "QS 第 273",
+    "href": "https://cuni.cz/UKEN-1.html",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-charles",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-tartu",
+    "region": "愛沙尼亞",
+    "title": "塔爾圖大",
+    "zh": "塔爾圖大學",
+    "en": "University of Tartu",
+    "loc": "塔爾圖 Tartu｜愛沙尼亞",
+    "prog": "受僱博士，按職缺招聘",
+    "fee": "受僱，月薪見職位公告",
+    "len": "4 年",
+    "req": "碩士學位；英語按職位",
+    "tag": "QS 第 367",
+    "href": "https://ut.ee/en",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-tartu",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-elte",
+    "region": "匈牙利",
+    "title": "羅蘭大學",
+    "zh": "羅蘭大學",
+    "en": "Eötvös Loránd University",
+    "loc": "布達佩斯 Budapest｜匈牙利",
+    "prog": "博士學院招生；可申政府獎學金",
+    "fee": "匈牙利獎學金可免學費",
+    "len": "4 年",
+    "req": "碩士學位；英語按學院",
+    "tag": "國家旗艦",
+    "href": "https://www.elte.hu/en/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-elte",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-ljubljana",
+    "region": "斯洛文尼亞",
+    "title": "盧布爾雅",
+    "zh": "盧布爾雅那大學",
+    "en": "University of Ljubljana",
+    "loc": "盧布爾雅那 Ljubljana｜斯洛文尼亞",
+    "prog": "博士項目招生",
+    "fee": "以學校公告為準",
+    "len": "3–4 年",
+    "req": "碩士學位；語言按項目",
+    "tag": "國家旗艦",
+    "href": "https://www.uni-lj.si/eng/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-ljubljana",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-zagreb",
+    "region": "克羅地亞",
+    "title": "薩格勒布",
+    "zh": "薩格勒布大學",
+    "en": "University of Zagreb",
+    "loc": "薩格勒布 Zagreb｜克羅地亞",
+    "prog": "博士項目招生",
+    "fee": "以學校公告為準",
+    "len": "3 年",
+    "req": "碩士學位；語言按項目",
+    "tag": "國家旗艦",
+    "href": "https://www.unizg.hr/homepage/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-zagreb",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-vilnius",
+    "region": "立陶宛",
+    "title": "維爾紐斯",
+    "zh": "維爾紐斯大學",
+    "en": "Vilnius University",
+    "loc": "維爾紐斯 Vilnius｜立陶宛",
+    "prog": "博士項目招生，有國家津貼",
+    "fee": "以學校公告為準",
+    "len": "4 年",
+    "req": "碩士學位；英語按項目",
+    "tag": "國家旗艦",
+    "href": "https://www.vu.lt/en/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-vilnius",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-latvia",
+    "region": "拉脫維亞",
+    "title": "拉脫維亞",
+    "zh": "拉脫維亞大學",
+    "en": "University of Latvia",
+    "loc": "里加 Riga｜拉脫維亞",
+    "prog": "博士項目招生",
+    "fee": "以學校公告為準",
+    "len": "3–4 年",
+    "req": "碩士學位；語言按項目",
+    "tag": "國家旗艦",
+    "href": "https://www.lu.lv/en/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-latvia",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-comenius",
+    "region": "斯洛伐克",
+    "title": "夸美紐斯",
+    "zh": "夸美紐斯大學",
+    "en": "Comenius University Bratislava",
+    "loc": "布拉迪斯拉發 Bratislava｜斯洛伐克",
+    "prog": "博士項目招生",
+    "fee": "以學校公告為準",
+    "len": "3–4 年",
+    "req": "碩士學位；語言按項目",
+    "tag": "國家旗艦",
+    "href": "https://uniba.sk/en/",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-comenius",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-bucharest",
+    "region": "羅馬尼亞",
+    "title": "布加勒斯",
+    "zh": "布加勒斯特大學",
+    "en": "University of Bucharest",
+    "loc": "布加勒斯特 Bucharest｜羅馬尼亞",
+    "prog": "博士學院招生",
+    "fee": "以學校公告為準",
+    "len": "3 年",
+    "req": "碩士學位；語言按項目",
+    "tag": "國家旗艦",
+    "href": "https://unibuc.ro/?lang=en",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-bucharest",
+     "label": "歐洲讀博 →"
+    }
+   },
+   {
+    "mini": true,
+    "tab": "歐洲院校",
+    "group": "p-cee",
+    "id": "phd-sofia",
+    "region": "保加利亞",
+    "title": "索非亞大",
+    "zh": "索非亞大學",
+    "en": "Sofia University",
+    "loc": "索非亞 Sofia｜保加利亞",
+    "prog": "博士項目招生",
+    "fee": "以學校公告為準",
+    "len": "3 年",
+    "req": "碩士學位；語言按項目",
+    "tag": "國家旗艦",
+    "href": "https://www.uni-sofia.bg/index.php/eng",
+    "xlink": {
+     "href": "/zh/services/europe-phd/#eu-sofia",
+     "label": "歐洲讀博 →"
+    }
+   }
+  ],
+  "footer": "",
+  "groups": [
+   {
+    "id": "p-svc",
+    "label": "服務內容",
+    "desc": "選校、文書、面試與費用",
+    "anchor": "sec-svc"
+   },
+   {
+    "id": "p-ldn",
+    "label": "倫敦",
+    "desc": "倫敦五校",
+    "anchor": "sec-p-ldn"
+   },
+   {
+    "id": "p-eng",
+    "label": "英格蘭",
+    "desc": "倫敦以外英格蘭名校",
+    "anchor": "sec-p-eng"
+   },
+   {
+    "id": "p-sco",
+    "label": "蘇威北愛",
+    "desc": "蘇格蘭、威爾士、北愛爾蘭",
+    "anchor": "sec-p-sco"
+   },
+   {
+    "id": "p-west",
+    "label": "西歐",
+    "desc": "愛爾蘭、荷蘭、比盧、法國",
+    "anchor": "sec-p-west"
+   },
+   {
+    "id": "p-de",
+    "label": "德語區",
+    "desc": "德國、瑞士、奧地利",
+    "anchor": "sec-p-de"
+   },
+   {
+    "id": "p-north",
+    "label": "北歐",
+    "desc": "瑞典、丹麥、挪威、芬蘭、冰島",
+    "anchor": "sec-p-north"
+   },
+   {
+    "id": "p-south",
+    "label": "南歐",
+    "desc": "意大利、西班牙、葡萄牙、地中海",
+    "anchor": "sec-p-south"
+   },
+   {
+    "id": "p-cee",
+    "label": "中東歐",
+    "desc": "波蘭、捷克、匈牙利、波羅的海等",
+    "anchor": "sec-p-cee"
+   }
+  ]
+ },
+ "bodyFormat": "card-directory"
 }

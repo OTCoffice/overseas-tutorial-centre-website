@@ -1,14 +1,14 @@
 const {pageShell}=require('../site');
 const a=require('./phd-application-coaching.json');
 const {renderCardDirectory}=require('./card-directory.cjs');
-module.exports=()=>{
-const intro='你好，我想諮詢申博陪跑。\n專業、學位及畢業年月：\n研究方向：\n研究／論文／項目經歷：\n目標國家及入學時間：\n語言程度及資助需要：\n目前最想解決的問題：';
+const __page=()=>{
+const intro='你好，我想諮詢博士申請。\n專業、學位及畢業年月：\n研究方向：\n研究／論文／項目經歷：\n目標國家及入學時間：\n語言程度及資助需要：\n目前最想解決的問題：';
 const wa='https://wa.me/447947991572?text='+encodeURIComponent(intro);
-const email='mailto:office@overseasuk.com?subject='+encodeURIComponent('申博陪跑｜立即諮詢')+'&body='+encodeURIComponent(intro);
+const email='mailto:office@overseasuk.com?subject='+encodeURIComponent('博士申請｜立即諮詢')+'&body='+encodeURIComponent(intro);
 const cover=a.shareImageZh+'?'+a.socialImageVersion;
 const btn=`<div class="phd-actions"><a class="phd-button" href="${wa}">立即諮詢 <span aria-hidden="true">↗</span></a><a class="phd-email" href="${email}">電郵諮詢 →</a></div>`;
 const heroBtn=`<div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢｜開始規劃申博</a><a class="btn btn-secondary" href="${email}">電郵諮詢</a></div>`;
-return pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:630,imageAlt:'申博陪跑：研究方向、導師與資助、研究計劃及面試',body:`
+return pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:600,imageAlt:'博士申請：研究方向、導師與資助、研究計劃及面試',body:`
 <style>
 .phd-layout .phd-intro{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;border-top:3px solid #263e4f;border-bottom:1px solid #cacbc5;margin-top:28px}
 .phd-layout .phd-intro h2{font-size:28px;margin:0 0 10px;line-height:1.4}.phd-intro p{font-size:15px;margin:0;color:#43525b;line-height:1.8}.phd-intro .phd-kicker{font-size:12px;margin-bottom:8px;color:#8b7549}.phd-intro .phd-button{flex-shrink:0}
@@ -36,11 +36,14 @@ return pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',
 .phd-cover{margin:0}.phd-cover img{display:block;width:100%;height:auto;border:1px solid #d7dbd6}.phd-cover figcaption{font-size:10px;margin-top:6px;color:#788083}
 @media(max-width:700px){.phd-layout{padding:0 20px 36px}.phd-row{grid-template-columns:1fr;gap:10px;padding:22px 0}.phd-text p{font-size:14px}.phd-contact{padding:22px}.phd-references{grid-template-columns:1fr;gap:20px}.phd-cover{max-width:220px}}
 </style>
-<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · PHD APPLICATION COACHING</div><h1>申博陪跑</h1><h2>博士申請與研究規劃</h2><p class="hero-sub">提供選校與導師、研究計劃、申請文書及面試輔導。可選單項服務或全程申請。</p>${heroBtn}<p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"><a href="#section-1"><strong>選校與導師</strong><span>學術背景與研究方向</span></a><a href="#section-1"><strong>導師與資助</strong><span>核對項目和研究契合度</span></a><a href="#section-3"><strong>材料與面試</strong><span>研究計劃、履歷與表達</span></a><a href="#section-5"><strong>服務費用</strong><span>單項輔導與全程申請</span></a></aside></div></div></section>
+<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · PHD APPLICATION COACHING</div><h1>博士申請</h1><h2>博士申請與研究規劃</h2><p class="hero-sub">提供選校與導師、研究計劃、申請文書及面試輔導。可選單項服務或全程申請。</p>${heroBtn}<p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"><a href="#sec-svc"><strong>服務內容</strong><span>選校、文書與面試</span></a><a href="#sec-p-ldn"><strong>英國院校</strong><span>倫敦、英格蘭、蘇威北愛</span></a><a href="#sec-p-west"><strong>歐洲院校</strong><span>西歐、德語區、北歐、南歐、中東歐</span></a><a href="/zh/services/europe-phd/"><strong>歐洲讀博</strong><span>各國制度與職缺</span></a></aside></div></div></section>
 
 <div class="phd-layout">
 <section class="phd-intro"><div><p class="phd-kicker">博士申請輔導</p><h2>服務內容</h2><p>選校、文書、面試及錄取跟進，按申請進度安排輔導。</p></div><a class="phd-button" href="${wa}">立即諮詢 <span aria-hidden="true">↗</span></a></section>
 ${renderCardDirectory(a.directory)}
 <section class="phd-contact" id="consultation"><h2>申博諮詢</h2><p>請提供學歷與專業、研究方向、目標國家、入學時間及資助需要。未確定的項目可留空。</p>${btn}<p class="phd-contact-meta">海外督導 OTC｜海圖規劃・留學諮詢<br>WhatsApp +44 7947 991572 · <a href="${email}">office@overseasuk.com</a></p></section>
-<section class="phd-references" id="sources"><div><h2>官方資料</h2><p>申請要求以院校公布為準。OTC 不保證錄取或獎學金。</p><ul><li><a href="https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/research-project-and-supervisor">Oxford｜研究項目與導師</a></li><li><a href="https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal">Oxford｜研究計劃要求</a></li><li><a href="https://euraxess.ec.europa.eu/jobs">EURAXESS｜研究職位與資助</a></li></ul><p><a href="/application-service-standards/">申請服務準則</a> · <a href="/zh/services/">所有服務</a></p></div><figure class="phd-cover"><img src="${cover}" width="1200" height="630" alt="申博陪跑：研究方向、導師與資助、研究計劃及面試" loading="lazy"><figcaption>海外督導 OTC · 申博陪跑</figcaption></figure></section>
+<section class="phd-references" id="sources"><div><h2>官方資料</h2><p>申請要求以院校公布為準。OTC 不保證錄取或獎學金。</p><ul><li><a href="https://www.ox.ac.uk/admissions/graduate/application-guide/starting-your-application/research-project-and-supervisor">Oxford｜研究項目與導師</a></li><li><a href="https://www.ox.ac.uk/admissions/graduate/application-guide/supporting-documents/research-proposal">Oxford｜研究計劃要求</a></li><li><a href="https://euraxess.ec.europa.eu/jobs">EURAXESS｜研究職位與資助</a></li></ul><p><a href="/application-service-standards/">申請服務準則</a> · <a href="/zh/services/">所有服務</a></p></div><figure class="phd-cover"><img src="${cover}" width="1200" height="600" alt="博士申請：研究方向、導師與資助、研究計劃及面試" loading="lazy"><figcaption>海外督導 OTC · 博士申請</figcaption></figure></section>
 </div>`});};
+
+const GRAYBAR='<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
+module.exports=()=>__page().replace('</head>',GRAYBAR+'</head>');

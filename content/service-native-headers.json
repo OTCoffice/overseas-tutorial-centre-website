@@ -341,6 +341,14 @@
     "height": 600,
     "file": "zh/services/free-tuition-universities/index.html"
   },
+  "/zh/services/europe-phd/": {
+    "title": "歐洲讀博",
+    "image": "/assets/social/europe-phd-share-20261210.png",
+    "version": "v=20261210-1",
+    "width": 1200,
+    "height": 600,
+    "file": "zh/services/europe-phd/index.html"
+  },
   "/zh/services/europe-funded-phd/": {
     "title": "受薪博士",
     "image": "/assets/social/europe-funded-phd-share-20261210.png",
@@ -699,13 +707,13 @@
     "previousImage": "/assets/social/personal-statement-support-share-20261124.png"
   },
   "/zh/services/phd-application-coaching/": {
-    "title": "申博陪跑",
-    "image": "/assets/social/phd-application-coaching-share-20261124.png",
-    "version": "v=20261124-us-style",
+    "title": "博士申請",
+    "image": "/assets/social/phd-application-coaching-share-20261210.png",
+    "version": "v=20261210-1",
     "width": 1200,
     "height": 600,
     "file": "zh/services/phd-application-coaching/index.html",
-    "previousImage": "/assets/social/native-phd-application-coaching-20261030.png"
+    "previousImage": "/assets/social/phd-application-coaching-share-20261124.png"
   },
   "/zh/services/poland-work-residence-support/": {
     "title": "波蘭工作與居留",
