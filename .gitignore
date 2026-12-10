@@ -8,3 +8,10 @@ node_modules/
 work/
 .vercel
 .env*
+
+# Generated workflow bundles and local build staging
+.swc/
+lib/generated/
+public/
+
+node_modules

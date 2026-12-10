@@ -7,7 +7,7 @@ export function Auth({done,advisor=false}:{done:()=>void,advisor?:boolean}){
  async function sendCode(type:string){await api('/api/auth/email-otp/send-verification-otp',{email,type});setNotice('驗證碼已寄出，請查看收件匣或垃圾郵件。');}
  async function submit(e:any){e.preventDefault();setBusy(true);setNotice('');try{
  if(mode==='register'){await api('/api/auth/sign-up/email',{name,email,password});setMode('verify');setPassword('');await sendCode('email-verification');}
- else if(mode==='verify'){await api('/api/auth/email-otp/verify-email',{email,otp});setMode('login');setOtp('');setNotice('電郵已驗證，請使用密碼登入。');}
+ else if(mode==='verify'){await api('/api/auth/email-otp/verify-email',{email,otp});setMode('login');setOtp('');setNotice('電郵已驗證，請使用密碼登入。Office 會自動收到通知；確認及下一步指引會寄到你的電郵，毋須另寄信通知註冊完成。');}
  else if(mode==='reset'){await api('/api/auth/email-otp/passcode',{email,otp,password});setMode('login');setPassword('');setOtp('');setNotice('密碼已重設，請重新登入。');}
  else {const b=await api('/api/auth/sign-in/email',{email,password});setPassword('');if(b.user&&!b.user.emailVerified){setMode('verify');setNotice('請先驗證電郵；按下方按鈕取得驗證碼。');}else done();}
  }catch(e:any){if(e.code==='EMAIL_NOT_VERIFIED'){setMode('verify');setNotice('請先驗證電郵；按下方按鈕取得驗證碼。');}else setNotice(e.message)}finally{setBusy(false)}}

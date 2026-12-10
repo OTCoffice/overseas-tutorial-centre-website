@@ -119,6 +119,7 @@ function chooseProvider() {
 }
 
 module.exports = async function handler(req, res) {
+  if(req.query?.training==='1')return require('../lib/client-training.cjs')(req,res);
   if (req.method !== "POST") return send(res, 405, { error: "Method not allowed" });
   const limit = checkLimit(req);
   if (!limit.ok) return send(res, 429, { error: "Daily AI helper limit reached.", remaining: 0, reset: limit.reset });
