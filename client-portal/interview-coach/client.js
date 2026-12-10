@@ -20,7 +20,7 @@ async function refresh(preserveStatus = false) {
     const authResponse = await fetch('/api/client-auth/?path=get-session', {cache:'no-store'});
     const auth = await authResponse.json();
     if (request !== accessRequest) return;
-    const signedIn = authResponse.ok && !!auth.user?.id;
+    const signedIn = authResponse.ok && !!auth?.user?.id;
     if ($('sign-in-prompt')) $('sign-in-prompt').hidden = signedIn;
     if ($('account-status')) $('account-status').textContent = signedIn
       ? '已登入：'+auth.user.email+'，無需再次登入。' : '尚未登入，請使用客戶中心帳戶登入。';
