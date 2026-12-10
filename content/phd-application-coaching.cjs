@@ -37,7 +37,7 @@ return pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',
 @media(max-width:700px){.phd-layout{padding:0 20px 36px}.phd-row{grid-template-columns:1fr;gap:10px;padding:22px 0}.phd-text p{font-size:14px}.phd-contact{padding:22px}.phd-references{grid-template-columns:1fr;gap:20px}.phd-cover{max-width:220px}}
 </style>
 <section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · PHD APPLICATION COACHING</div><h1>申博陪跑</h1><h2>博士申請與研究規劃</h2><p class="hero-sub">提供選校與導師、研究計劃、申請文書及面試輔導。可選單項服務或全程申請。</p>${heroBtn}<p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"><a href="#section-1"><strong>選校與導師</strong><span>學術背景與研究方向</span></a><a href="#section-1"><strong>導師與資助</strong><span>核對項目和研究契合度</span></a><a href="#section-3"><strong>材料與面試</strong><span>研究計劃、履歷與表達</span></a><a href="#section-5"><strong>服務費用</strong><span>單項輔導與全程申請</span></a></aside></div></div></section>
-<section class="band service-review-strip"><a href="${wa}"><b>ASK</b><strong>立即諮詢</strong><span>WhatsApp 聯絡海外督導</span></a><a href="#section-2"><b>PLAN</b><strong>申請文書</strong><span>研究計劃與學術履歷</span></a><a href="#section-6"><b>CAREER</b><strong>求職輔導</strong><span>履歷、面試與投遞跟進</span></a><a href="#consultation"><b>START</b><strong>申請諮詢</strong><span>學歷、研究方向與入學時間</span></a></section>
+
 <div class="phd-layout">
 <section class="phd-intro"><div><p class="phd-kicker">博士申請輔導</p><h2>服務內容</h2><p>選校、文書、面試及錄取跟進，按申請進度安排輔導。</p></div><a class="phd-button" href="${wa}">立即諮詢 <span aria-hidden="true">↗</span></a></section>
 ${renderCardDirectory(a.directory)}

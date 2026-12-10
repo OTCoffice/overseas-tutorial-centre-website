@@ -23,7 +23,7 @@ module.exports = function renderCaribbeanCitizenshipService() {
 <p class="hero-sub">比較三國官方投資入籍方案、總費用與出行規則。先了解資格和預算，再由當地授權代理辦理正式申請。</p>
 <a class="button" href="${contact}">WhatsApp 諮詢</a>
 </div><aside class="service-hero-panel"><a href="#fees"><strong>官方門檻</strong><span>三國最低合資格投入</span></a><a href="#travel"><strong>出行規則</strong><span>中國、申根、澳洲與北美</span></a><a href="#process"><strong>申請流程</strong><span>審查與授權代理</span></a><a href="#scope"><strong>OTC 服務</strong><span>資料、費用與聯絡</span></a></aside></div></div></section>
-<section class="band service-review-strip"><a href="#fees"><b>USD</b><strong>費用比較</strong><span>20 萬美元起，另有費用</span></a><a href="#travel"><b>VISA</b><strong>出行條件</strong><span>按目的地逐項確認</span></a><a href="#process"><b>AGENT</b><strong>正式申請</strong><span>透過當地授權代理</span></a><a href="#contact"><b>ASK</b><strong>了解服務</strong><span>先說明人數與用途</span></a></section>
+
 <section class="band service-review-body cbi-page"><div class="service-herald-grid"><main class="service-herald-main" style="min-width:0">
 <section id="fees"><h2 class="zh-herald-section-head" data-num="01">費用</h2>
 <p>以下為截至 <strong>2026 年 10 月 1 日</strong>可從三國官方機構核對的最低合資格投入，均以<strong>美元</strong>計，並非完成入籍的總價。申請人數、年齡、盡職調查、政府處理費、授權代理費及其他文件支出會改變總費用。</p>

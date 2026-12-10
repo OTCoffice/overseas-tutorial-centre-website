@@ -44,7 +44,7 @@ module.exports=()=>{
 </style>
 <div class="japan-employment">
 <section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">海外督導 OTC · 學生服務部</div><h1>日本就業準備陪跑</h1><h2>方向、考試、材料與面試</h2><p class="hero-sub">從日語與技能考試，到履歷、面試及赴日前準備，按你的基礎和預算安排。分階段跟進，每一步都有清楚的準備事項與交付內容。</p></div><nav class="service-hero-panel" aria-label="本頁導覽"><a href="#section-2"><strong>陪跑流程</strong><span>四個階段與交付成果</span></a><a href="#section-3"><strong>交付項目</strong><span>方案、時間表與修改反饋</span></a><a href="#section-5"><strong>收費</strong><span>免費初談，按範圍報價</span></a><a href="#contact"><strong>諮詢</strong><span>聯絡學生服務部</span></a></nav></div></div></section>
-<section class="band service-review-strip"><a href="#section-2"><b>01—04</b><strong>階段準備</strong><span>方向評估到赴日前安排</span></a><a href="#section-3"><b>PLAN</b><strong>個人方案</strong><span>時間、預算與文件清單</span></a><a href="#section-5"><b>FEES</b><strong>收費說明</strong><span>服務費與另付項目</span></a><a href="${wa}"><b>CONTACT</b><strong>免費初步諮詢</strong><span>說明背景與工作意向</span></a></section>
+
 <section class="band compact-band service-review-body"><div class="service-herald-grid"><main class="service-herald-main">
 <section id="section-1"><h2 class="zh-herald-section-head" data-num="01">服務對象</h2><div class="japan-lead">${paragraphs(0)}</div></section>
 <figure class="zh-herald-share-cover" style="margin:24px 0;max-width:580px"><img src="${cover}" width="1200" height="630" alt="日本就業準備陪跑：方向、考試、預算、材料及面試" style="display:block;width:100%;height:auto" fetchpriority="high"></figure>

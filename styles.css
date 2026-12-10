@@ -31911,3 +31911,6 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-desc table:has(tbody>tr>th:f
  html:root body:is(body,#otc-compact-layout) .cd :is(#sponsors-china,#program-fees) .cd-desc tr>:nth-child(2) {width:var(--swt-col-2)!important;}
  html:root body:is(body,#otc-compact-layout) .cd :is(#sponsors-china,#program-fees) .cd-desc tr>:nth-child(3) {width:var(--swt-col-3)!important;}
 }
+
+/* 2026-12-10 使用者要求：全站移除 hero 下 ASK/PLAN/LEARN/READ 快捷四格條（生成器若再輸出亦隱藏） */
+.service-review-strip{display:none!important}

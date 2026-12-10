@@ -40,7 +40,7 @@ return pageShell({title:a.titleZh,current:'services',bodyClass:'internship-page'
 @media(max-width:700px){.phd-layout{padding:0 20px 36px}.phd-row{grid-template-columns:1fr;gap:10px;padding:22px 0}.phd-text p{font-size:14px}.phd-contact{padding:22px}.phd-references{grid-template-columns:1fr;gap:20px}.phd-cover{max-width:220px}}
 </style>
 <section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · INTERNSHIP COACHING</div><h1>實習陪跑</h1><h2>申請準備・面試・實習復盤</h2><p class="hero-sub">協助選擇實習方向、準備申請、練習面試，並整理實習期間的經驗與成果。可按需要選擇服務。</p>${heroBtn}<p>海外督導 OTC｜海外就業與落地服務部</p></div><aside class="service-hero-panel"><a href="#section-2"><strong>申請準備</strong><span>履歷、求職信與面試</span></a><a href="#section-3"><strong>實習選擇</strong><span>任務、督導與項目比較</span></a><a href="#section-4"><strong>在崗復盤</strong><span>工作記錄與成果整理</span></a><a href="#section-7"><strong>服務費用</strong><span>按範圍與期限確認</span></a></aside></div></div></section>
-<section class="band service-review-strip"><a href="#section-1"><b>WHO</b><strong>服務對象</strong><span>大學生與畢業生</span></a><a href="#section-5"><b>STUDY</b><strong>升學銜接</strong><span>經驗與學術準備</span></a><a href="#section-6"><b>PLAN</b><strong>服務流程</strong><span>諮詢、準備與結案</span></a><a href="#consultation"><b>ASK</b><strong>實習諮詢</strong><span>時間、方向與所需協助</span></a></section>
+
 <div class="phd-layout">
 <section class="phd-intro"><div><p class="phd-kicker">實習輔導</p><h2>服務內容</h2><p>從申請準備到實習復盤，按目前需要安排支援。</p></div><a class="phd-button" href="${wa}">立即諮詢 <span aria-hidden="true">↗</span></a></section>
 ${renderCardDirectory(a.directory)}
