@@ -1,489 +1,750 @@
 {
- "path": "/zh/services/australia-visitor-visa/",
  "slug": "australia-visitor-visa",
+ "path": "/zh/services/australia-visitor-visa/",
  "name": "澳洲旅簽",
- "titleZh": "澳洲旅遊簽證（600）材料準備｜海外督導 OTC",
- "summaryZh": "澳洲訪客簽證（600）旅遊、探親、商務及十年常旅客類別：選對類別、按職業準備材料清單、補強資金與回國約束，拒簽後重新申請評估。",
- "shareImageZh": "/assets/social/australia-visitor-visa-share-20261126.png",
- "socialImageVersion": "v=20261126-us-style",
+ "sub": "601 電簽・600 材料・8503 新規・485 新生兒",
+ "summary": "澳洲 601 電簽一年內可多次入境、每次最長 3 個月；11 月 28 日起新申請的訪客簽一律加 8503 不准續留；11 月 13 日起 485 批准後境外出生的孩子不能再加入。帶小孩往返、頻繁進出前先看清楚。",
+ "audience": "持台灣、香港等護照辦澳洲電簽或訪客簽探親旅遊的人，以及持 485 等臨時簽證、孩子在澳洲境外出生的家庭。",
+ "items": [
+  [
+   "免費評估",
+   "看護照、申請日期與父母簽證。"
+  ],
+  [
+   "材料整理",
+   "入境文件、出生證明、翻譯。"
+  ],
+  [
+   "長期路線",
+   "父母轉 482、技術移民帶孩子。"
+  ],
+  [
+   "代理銜接",
+   "轉介澳洲註冊移民代理。"
+  ]
+ ],
+ "materials": "護照（含孩子）、出生證明、父母簽證批准信、在職或在學證明、回程機票、資金證明。",
+ "english": "AUSTRALIA VISITOR VISAS",
+ "line": "ETA 601 · eVisitor 651 · Visitor 600 · Condition 8503",
+ "related": "/zh/immigration-alliance/australia/",
+ "relatedName": "澳洲移民政策",
+ "titleZh": "澳洲旅遊簽證｜601 電簽多次入境、600 材料、8503 新規、485 新生兒｜海外督導 OTC",
+ "shareImageZh": "/assets/social/australia-visitor-visa-share-20261210.png",
+ "socialImageVersion": "v=20261210-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "lang": "zh",
+ "updated": "2026-12-10",
+ "feeScope": "初步評估免費。材料整理、路線規劃如需委託，開始前書面列明內容、費用及時間。正式簽證遞交由澳洲註冊移民代理處理。OTC 不包簽證、不包入境。",
+ "thirdPartyCosts": "ETA 服務費 A$20、600 訪客簽申請費（境外 A$250）、翻譯、機票及其他第三方費用由本人支付。",
+ "outcomes": "簽證由澳洲內政部審批，能否入境及停留由邊境人員決定，OTC 不作保證。",
+ "intro": "601 電簽（台灣普通護照可辦）12 個月內可多次入境，每次最長停留 3 個月，App 服務費 A$20。2026 年 11 月 28 日或之後申請的 600、601、651 訪客簽一律附加 8503「不准續留」條件，在澳洲境內基本不能再轉其他簽證；之前申請的不受影響，多次入境和每次停留期也沒改。另外 11 月 13 日起，485 家屬只能與主申請人同時申請：孩子在 485 批准後於境外出生，不能再加入已批的 485，只能等第二個 485 一併申請，或由父母轉到能帶家屬的簽證。規則上電簽可以反覆進出，但每次入境都要像真正的訪客，頻繁「待滿出境又回來」常被問話。核對日期 2026-12-10，以澳洲內政部最新公布為準。",
  "cards": [
-  {
-   "tab": "types",
-   "region": "600 / 旅遊",
-   "title": "旅遊類別",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v ok\">最常用</span></p><p class=\"ap-en\">Tourist stream</p><div class=\"ap-tags\"><span>觀光探親</span><span>短期遊學</span><span>多次入境</span></div><div class=\"ap-g\"><b>用途</b><dl><dt>觀光、探親訪友</dt><dd></dd><dt>短期課程</dt><dd class=ap-fee>3 個月內</dd></dl></div><div class=\"ap-g\"><b>停留</b><dl><dt>一般獲批</dt><dd class=ap-fee>3、6 或 12 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>大陸護照自由行最常用這一類。</p>",
-   "note": "大陸護照自由行最常用的類別。",
-   "noteLabel": "類別提醒",
-   "primary": {
-    "label": "官方頁面 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
-   },
-   "secondary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "id": "types"
-  },
-  {
-   "tab": "types",
-   "region": "600 / 探親",
-   "title": "親屬擔保",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v tbd\">要擔保人</span></p><p class=\"ap-en\">Sponsored family stream</p><div class=\"ap-tags\"><span>親屬擔保</span><span>探親</span><span>保證金</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>擔保人</dt><dd class=ap-score>澳洲公民或永久居民親屬</dd><dt>擔保申請</dt><dd>擔保人另行遞交</dd><dt>保證金</dt><dd class=ap-tbd>可能要求</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有直系親屬在澳洲可以考慮。</p>",
-   "note": "移民局可要求擔保人繳交保證金。",
-   "noteLabel": "類別提醒",
-   "primary": {
-    "label": "官方頁面 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/sponsored-family-stream"
-   },
-   "secondary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
+  [
+   "路線總覽",
+   "五步判斷",
+   "澳洲",
+   "<p class=\"ap-hl\"><b>一句話：</b>先分清是「真的來玩、探親」還是「其實要在澳洲住下來」；前者用訪客簽，後者要找能長住的簽證，別靠反覆出入境撐。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "看護照",
+      "key": "台灣、港、日、美可辦<em>601 電簽</em>",
+      "text": "歐洲護照走 651；其他護照辦 600。",
+      "tag": "601電簽"
+     },
+     {
+      "label": "看日期",
+      "key": "11/28 前申請<em>無 8503</em>",
+      "text": "之後申請的訪客簽一律不能在境內轉簽。",
+      "tag": "新規8503"
+     },
+     {
+      "label": "看目的",
+      "key": "真探親、旅遊<em>每次 3 個月</em>",
+      "text": "一年內可多次入境，但每次都要像訪客。",
+      "tag": "入境問話"
+     },
+     {
+      "label": "看家庭",
+      "key": "485 家屬<em>不能後補</em>",
+      "text": "境外出生的新生兒，485 批下後不能再加。",
+      "tag": "485家屬"
+     },
+     {
+      "label": "找長路",
+      "key": "跟父母<em>下一個簽證</em>",
+      "text": "482、技術移民或第二個 485 一併帶孩子。",
+      "tag": "485家屬"
+     }
+    ]
    }
-  },
-  {
-   "tab": "types",
-   "region": "600 / 商務",
-   "title": "商務訪客",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v no\">不可受僱</span></p><p class=\"ap-en\">Business visitor stream</p><div class=\"ap-tags\"><span>會議洽談</span><span>考察</span><span>不可受僱</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>會議、洽談、考察</dt><dd></dd></dl></div><div class=\"ap-g\"><b>不可以</b><dl><dt>在澳受僱工作</dt><dd class=ap-no></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>商務簽不能上班。</p>",
-   "note": "需公司派遣函及澳方邀請資料。",
-   "noteLabel": "類別提醒",
-   "primary": {
-    "label": "官方頁面 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/business-visitor-stream"
-   },
-   "secondary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
+  ],
+  [
+   "路線總覽",
+   "三種訪客",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">訪客簽證 <i>Visitor visas</i></span><span class=\"ap-v tbd\">看護照</span></p><p class=\"ap-en\">ETA 601 · eVisitor 651 · Visitor 600</p><div class=\"ap-tags\"><span>601 電簽</span><span>651 免費</span><span>600 審批</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>台港日美加</dt><dd class=ap-yes>601 電簽 A$20</dd><dt>歐洲護照</dt><dd class=ap-yes>651 免費</dd><dt>大陸護照</dt><dd class=ap-tbd>600 須審批</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>三種都是訪客簽，都不能工作；差別只在誰能辦、要不要審、能停多久。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+    },
+    "more": "<p>澳洲訪客簽證分三類：601（指定護照，透過 ETA App 申請）、651（歐洲護照，免費）、600（任何護照，按申請審批，可批 3、6 或 12 個月停留）。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "types",
-   "region": "600 / 十年",
-   "title": "常旅客類",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v ok\">最長 10 年</span></p><p class=\"ap-en\">Frequent traveller stream</p><div class=\"ap-tags\"><span>最長10年</span><span>每次3月</span><span>常赴澳</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>中國及部分東南亞國家</dd><dt>記錄</dt><dd class=ap-score>近年常赴澳或發達國家</dd></dl></div><div class=\"ap-g\"><b>批出</b><dl><dt>有效期</dt><dd class=ap-fee>最長 10 年</dd><dt>每次停留</dt><dd class=ap-fee>3 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>經常去澳洲的，一次辦十年。</p>",
-   "note": "政府費用明顯高於旅遊類別，適合確有頻繁往來需要的人。",
-   "noteLabel": "類別提醒",
-   "primary": {
-    "label": "官方頁面 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/frequent-traveller-stream"
-   },
-   "secondary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
+  ],
+  [
+   "路線總覽",
+   "適合誰",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">適合人群 <i>Who fits</i></span><span class=\"ap-v tbd\">看目的</span></p><p class=\"ap-en\">Genuine visitor test</p><div class=\"ap-tags\"><span>探親</span><span>旅遊</span><span>短期陪伴</span></div><div class=\"ap-g\"><b>適合</b><dl><dt>探親旅遊</dt><dd class=ap-yes>每次 3 個月內</dd><dt>有回程</dt><dd class=ap-yes>家、工作在海外</dd></dl></div><div class=\"ap-g\"><b>不適合</b><dl><dt>實際長住</dt><dd class=ap-no>輪流出入境撐</dd><dt>打工</dt><dd class=ap-no>訪客簽不能工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>用訪客簽「變相住澳洲」，風險是被問話、被縮短停留甚至取消簽證。</p>",
+   {
+    "chips": []
    }
-  },
-  {
-   "tab": "types",
-   "region": "600 / 跟團",
-   "title": "ADS團組",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v info\">跟團</span></p><p class=\"ap-en\">Approved Destination Status</p><div class=\"ap-tags\"><span>指定旅行社</span><span>團進團出</span><span>非自由行</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>遞交</dt><dd>經批准旅行社統一遞交</dd><dt>行程</dt><dd class=ap-no>團進團出</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>自由行不適用這一類。</p>",
-   "note": "自由行不適用，請改申請旅遊類別。",
-   "noteLabel": "類別提醒",
-   "primary": {
-    "label": "官方頁面 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/approved-destination-status-stream"
-   },
-   "secondary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
+  ],
+  [
+   "601電簽",
+   "誰能辦",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">電子旅行簽 <i>ETA subclass 601</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Taiwan ordinary passport · ETA App</p><div class=\"ap-tags\"><span>台灣護照</span><span>香港護照</span><span>用手機辦</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>台灣普通護照可辦</dd><dt>申請</dt><dd class=ap-score>Australian ETA App</dd><dt>人在</dt><dd class=ap-score>須在澳洲境外</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>台灣護照辦澳洲探親、旅遊，最方便就是 601 電簽。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://australia.org.tw/tpei/Visas_and_Migration.html"
+    },
+    "more": "<p>澳洲駐台辦事處：台灣普通護照持有人赴澳洲旅遊、探親訪友或商務訪問，停留 3 個月以內，可透過 Australian ETA App 申請電子旅行簽證（ETA）。</p><p class=\"cd-src\">來源：澳洲辦事處（台北）；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "docs",
-   "region": "材料 / 受僱",
-   "title": "在職人士",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Employed</i></span><span class=\"ap-v info\">受僱</span></p><p class=\"ap-en\">Employed applicants</p><div class=\"ap-tags\"><span>在職證明</span><span>工資流水</span><span>准假返崗</span></div><div class=\"ap-g\"><b>在職證明寫明</b><dl><dt>職位、入職時間、收入</dt><dd></dd><dt>准假日期、返崗安排</dt><dd class=ap-score></dd></dl></div><div class=\"ap-g\"><b>另附</b><dl><dt>營業執照副本</dt><dd></dd><dt>工資流水</dt><dd class=ap-fee>近 6 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>准假和返崗日期一定要寫。</p>",
-   "note": "證明上的收入要與流水對得上。",
-   "noteLabel": "材料重點",
-   "primary": {
-    "label": "請人核對",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "拒簽原因",
-    "href": "#risk"
-   },
-   "id": "docs"
-  },
-  {
-   "tab": "docs",
-   "region": "材料 / 自僱",
-   "title": "自僱經營",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Self-employed</i></span><span class=\"ap-v info\">自僱</span></p><p class=\"ap-en\">Self-employed applicants</p><div class=\"ap-tags\"><span>營業執照</span><span>公司流水</span><span>納稅紀錄</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>營業執照</dt><dd></dd><dt>公司流水或納稅紀錄</dt><dd class=ap-score></dd><dt>股東或法人身份證明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>證明生意在正常經營。</p>",
-   "note": "個人與公司資金分開說明，來源要清楚。",
-   "noteLabel": "材料重點",
-   "primary": {
-    "label": "請人核對",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "拒簽原因",
-    "href": "#risk"
+  ],
+  [
+   "601電簽",
+   "停留規則",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">有效期與停留 <i>Validity & stay</i></span><span class=\"ap-v ok\">多次入境</span></p><p class=\"ap-en\">12 months · up to 3 months each visit</p><div class=\"ap-tags\"><span>12 個月</span><span>多次入境</span><span>每次 3 月</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>有效期</dt><dd class=ap-score>12 個月（或護照到期）</dd><dt>每次停留</dt><dd class=ap-score>最長 3 個月</dd><dt>入境次數</dt><dd class=ap-yes>不限次數</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>規則上一年內可以進出好幾次，每次最多待 3 個月。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+    },
+    "more": "<p>ETA（601）自核發起 12 個月有效（護照效期較短則以護照為準），有效期內可多次入境澳洲，每次入境最長停留 3 個月。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "docs",
-   "region": "材料 / 學生",
-   "title": "在讀學生",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Students</i></span><span class=\"ap-v info\">學生</span></p><p class=\"ap-en\">Students</p><div class=\"ap-tags\"><span>在讀證明</span><span>准假信</span><span>父母資助</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>學校</dt><dd class=ap-score>在讀證明及准假信</dd></dl></div><div class=\"ap-g\"><b>父母資助時</b><dl><dt>父母收入證明</dt><dd></dd><dt>親屬關係證明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學生重點是學校准假信。</p>",
-   "note": "未成年人另需父母同意書。",
-   "noteLabel": "材料重點",
-   "primary": {
-    "label": "請人核對",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "拒簽原因",
-    "href": "#risk"
+  ],
+  [
+   "601電簽",
+   "費用時間",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請費用 <i>Service charge</i></span><span class=\"ap-v ok\">A$20</span></p><p class=\"ap-en\">No visa application charge</p><div class=\"ap-tags\"><span>服務費</span><span>即時出結果</span><span>免簽證費</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>簽證費</dt><dd class=ap-yes>無</dd><dt>App 服務費</dt><dd class=ap-fee>A$20</dd><dt>審批</dt><dd class=ap-score>多數幾分鐘</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>便宜又快，但便宜不等於可以拿來長住。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+    },
+    "more": "<p>601 不收簽證申請費，透過 ETA App 申請時收 A$20 服務費；多數申請很快出結果。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "docs",
-   "region": "材料 / 退休",
-   "title": "退休人士",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Retirees</i></span><span class=\"ap-v info\">退休</span></p><p class=\"ap-en\">Retirees</p><div class=\"ap-tags\"><span>退休證</span><span>養老金</span><span>子女資助</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>退休證</dt><dd></dd><dt>養老金流水</dt><dd class=ap-score></dd></dl></div><div class=\"ap-g\"><b>子女資助時</b><dl><dt>關係證明、資助說明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>養老金流水就是收入證明。</p>",
-   "note": "年長申請人可能被要求體檢。",
-   "noteLabel": "材料重點",
-   "primary": {
-    "label": "請人核對",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "拒簽原因",
-    "href": "#risk"
+  ],
+  [
+   "601電簽",
+   "能做什麼",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">准許活動 <i>Permitted activities</i></span><span class=\"ap-v tbd\">有限制</span></p><p class=\"ap-en\">Tourism · family visit · short study</p><div class=\"ap-tags\"><span>探親旅遊</span><span>短期上課</span><span>不能工作</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>探親旅遊</dt><dd class=ap-yes>可以</dd><dt>短課程</dt><dd class=ap-yes>最多 3 個月</dd></dl></div><div class=\"ap-g\"><b>不可以</b><dl><dt>工作</dt><dd class=ap-no>不可以</dd><dt>長期讀書</dt><dd class=ap-no>不可以</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在澳洲打工、長期上學，都要換其他簽證。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+    },
+    "more": "<p>601 持有人可旅遊、探親、作商務訪問，可修讀最長 3 個月的課程，不可在澳洲工作。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "docs",
-   "region": "材料 / 財力",
-   "title": "資金證明",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Funds</i></span><span class=\"ap-v info\">財力</span></p><p class=\"ap-en\">Financial capacity</p><div class=\"ap-tags\"><span>銀行流水</span><span>存款證明</span><span>資產證明</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>本人銀行流水</dt><dd class=ap-score></dd><dt>存款證明</dt><dd></dd><dt>資產</dt><dd>理財、房產、車輛</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錢和資產都能加分。</p>",
-   "note": "避免遞交前突然大額存入，看的是穩定性。",
-   "noteLabel": "材料重點",
-   "primary": {
-    "label": "請人核對",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "拒簽原因",
-    "href": "#risk"
+  ],
+  [
+   "601電簽",
+   "換護照",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">換護照重辦 <i>New passport</i></span><span class=\"ap-v no\">要重辦</span></p><p class=\"ap-en\">ETA is linked to passport</p><div class=\"ap-tags\"><span>電簽綁護照</span><span>換照重辦</span><span>嬰兒同理</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>換新護照</dt><dd class=ap-no>舊 ETA 不跟過去</dd><dt>嬰兒護照</dt><dd class=ap-tbd>效期短，注意到期</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>小孩護照到期早，電簽也會跟著短，出發前先看清楚。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://australia.org.tw/tpei/Visas_and_Migration.html"
+    },
+    "more": "<p>ETA 以電子方式綁定護照；護照更換後須重新申請 ETA。</p><p class=\"cd-src\">來源：澳洲辦事處（台北）；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "docs",
-   "region": "材料 / 行程",
-   "title": "行程探親",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Itinerary</i></span><span class=\"ap-v info\">行程</span></p><p class=\"ap-en\">Itinerary & invitation</p><div class=\"ap-tags\"><span>行程安排</span><span>住宿</span><span>邀請信</span></div><div class=\"ap-g\"><b>一般</b><dl><dt>簡要行程</dt><dd></dd><dt>住宿安排</dt><dd></dd></dl></div><div class=\"ap-g\"><b>探親另附</b><dl><dt>邀請信</dt><dd class=ap-score></dd><dt>親屬身份及關係證明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>行程寫簡單合理就好。</p>",
-   "note": "行程長度要與假期及身份相符。",
-   "noteLabel": "材料重點",
-   "primary": {
-    "label": "請人核對",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "拒簽原因",
-    "href": "#risk"
+  ],
+  [
+   "601電簽",
+   "歐洲護照",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲電簽 <i>eVisitor subclass 651</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">EU & selected European passports</p><div class=\"ap-tags\"><span>歐洲護照</span><span>免費</span><span>每次 3 月</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>費用</dt><dd class=ap-yes>免費</dd><dt>有效期</dt><dd class=ap-score>12 個月</dd><dt>每次停留</dt><dd class=ap-score>最長 3 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>歐洲護照用 651，規則跟 601 差不多，只是不收錢。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"
+    },
+    "more": "<p>eVisitor（651）供指定歐洲國家護照申請，免費，12 個月內可多次入境，每次最長停留 3 個月。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "risk",
-   "region": "審核 / 風險",
-   "title": "真實目的",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v no\">重點</span></p><p class=\"ap-en\">Genuine temporary entrant</p><div class=\"ap-tags\"><span>行程合理</span><span>類別一致</span><span>停留時長</span></div><div class=\"ap-g\"><b>移民局看</b><dl><dt>行程與停留時間</dt><dd class=ap-score>是否合理</dd><dt>身份</dt><dd>是否相符</dd><dt>類別</dt><dd class=ap-score>與目的一致</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>目的說不清是拒簽主因。</p>",
-   "note": "目的與類別不符是常見拒簽原因。",
-   "noteLabel": "注意",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
-   },
-   "id": "risk"
-  },
-  {
-   "tab": "risk",
-   "region": "審核 / 風險",
-   "title": "國內約束",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v no\">重點</span></p><p class=\"ap-en\">Ties to home country</p><div class=\"ap-tags\"><span>工作學業</span><span>家庭</span><span>房產經營</span></div><div class=\"ap-g\"><b>證明會回國</b><dl><dt>工作或學業</dt><dd class=ap-score></dd><dt>家庭</dt><dd></dd><dt>房產或經營</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>約束越強，越容易批。</p>",
-   "note": "約束證明不足，會被認為有逾期滯留風險。",
-   "noteLabel": "注意",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "601電簽",
+   "雙重國籍",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">雙護照怎麼用 <i>Dual nationals</i></span><span class=\"ap-v tbd\">看護照</span></p><p class=\"ap-en\">Enter on the passport you applied with</p><div class=\"ap-tags\"><span>入出境同照</span><span>用哪本辦</span><span>別混用</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>申請護照</dt><dd class=ap-score>用哪本就持哪本入境</dd><dt>混用</dt><dd class=ap-no>容易在機場卡住</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有兩本護照的人，用哪本申請就用哪本進出。</p>",
+   {
+    "chips": []
    }
-  },
-  {
-   "tab": "risk",
-   "region": "審核 / 風險",
-   "title": "資料一致",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v no\">重點</span></p><p class=\"ap-en\">Consistency</p><div class=\"ap-tags\"><span>表格</span><span>文件</span><span>日期收入</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>職位、收入、日期</dt><dd class=ap-score>表格與文件完全一致</dd><dt>不一致</dt><dd class=ap-no>易被拒</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>填表前先對一遍文件。</p>",
-   "note": "不一致或不實資料可導致拒簽並影響日後申請。",
-   "noteLabel": "注意",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "600類別",
+   "費用",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">訪客簽 600 <i>Visitor 600 · Tourist</i></span><span class=\"ap-v ok\">A$250</span></p><p class=\"ap-en\">From 1 July 2026 · outside Australia</p><div class=\"ap-tags\"><span>境外 A$250</span><span>境內 A$630</span><span>逐案審批</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>境外申請</dt><dd class=ap-fee>A$250</dd><dt>境內申請</dt><dd class=ap-fee>A$630</dd><dt>常旅客 10 年</dt><dd class=ap-fee>A$1,845</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要停比 3 個月久，或電簽辦不下來，就申請 600。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/fees-and-charges/current-visa-pricing/visitor"
+    },
+    "more": "<p>2026 年 7 月 1 日起，600 旅遊類境外申請費 A$250、境內申請 A$630；常旅客類 A$1,845。</p><p class=\"cd-src\">來源：澳洲內政部簽證收費表；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "risk",
-   "region": "審核 / 風險",
-   "title": "出入境史",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v ok\">白本可申</span></p><p class=\"ap-en\">Travel history</p><div class=\"ap-tags\"><span>過往出國</span><span>按期返回</span><span>白本護照</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>按期返回記錄</dt><dd class=ap-yes>加分</dd><dt>白本護照</dt><dd class=ap-yes>可以申請</dd><dt>補強</dt><dd>工作和資產材料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒出過國也能辦，材料要扎實。</p>",
-   "note": "如實申報過往拒簽紀錄。",
-   "noteLabel": "注意",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "600類別",
+   "停留期",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">可批停留期 <i>Stay period</i></span><span class=\"ap-v tbd\">看審批</span></p><p class=\"ap-en\">3, 6 or 12 months</p><div class=\"ap-tags\"><span>3 個月</span><span>6 個月</span><span>12 個月</span></div><div class=\"ap-g\"><b>停留</b><dl><dt>一般</dt><dd class=ap-score>3 個月</dd><dt>探親長住</dt><dd class=ap-tbd>可申請 6 或 12 個月</dd><dt>批多久</dt><dd class=ap-score>看批准信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>能停多久以批准信為準，不是想住多久就多久。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+    },
+    "more": "<p>600 訪客簽可批 3、6 或 12 個月停留期，可單次或多次入境，具體以批准信為準。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "risk",
-   "region": "審核 / 風險",
-   "title": "拒簽重遞",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v tbd\">可再申</span></p><p class=\"ap-en\">Reapplying after refusal</p><div class=\"ap-tags\"><span>拒簽信</span><span>針對補強</span><span>境內限制</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>再申請</dt><dd class=ap-yes>多數情況可以</dd><dt>先做</dt><dd class=ap-score>針對拒簽理由補強</dd><dt>原樣重遞</dt><dd class=ap-no>通常不會改變結果</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先讀懂拒簽信再動手。</p>",
-   "note": "在澳境內被拒者可能受《移民法》第 48 條限制。",
-   "noteLabel": "注意",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "600類別",
+   "父母探親",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">父母長探親 <i>Parents · longer stay</i></span><span class=\"ap-v tbd\">看條件</span></p><p class=\"ap-en\">Multiple entry · 12 in 18 months</p><div class=\"ap-tags\"><span>父母</span><span>多次入境</span><span>18 月內 12 月</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>對象</dt><dd class=ap-score>澳洲公民／永居的父母</dd><dt>限制</dt><dd class=ap-tbd>18 個月內最多待 12 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這是給公民／永居父母的安排，臨時簽證家庭不適用。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://japan.embassy.gov.au/tkyo/longertourist.html"
+    },
+    "more": "<p>澳洲公民或永久居民的父母可獲考慮多次入境訪客簽，但須遵守任何 18 個月內停留不超過 12 個月的條件。</p><p class=\"cd-src\">來源：澳洲駐日本大使館；核對日期 2026-12-10。以官方最新公布為準。</p>"
    }
-  },
-  {
-   "tab": "plans",
-   "region": "OTC / 方案一",
-   "title": "材料審核",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 方案 <i>Option 1</i></span><span class=\"ap-v info\">方案一</span></p><p class=\"ap-en\">Document review</p><div class=\"ap-tags\"><span>自己準備</span><span>逐份檢查</span><span>指出缺漏</span></div><div class=\"ap-g\"><b>做甚麼</b><dl><dt>核對</dt><dd class=ap-score>文件與表格是否一致</dd><dt>列出</dt><dd>缺漏及要補強處</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>自己準備、OTC 把關。</p>",
-   "note": "適合首次申請、背景清晰的申請人。",
-   "noteLabel": "適合",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "材料清單",
-    "href": "#docs"
-   },
-   "id": "plans"
-  },
-  {
-   "tab": "plans",
-   "region": "OTC / 方案二",
-   "title": "全程準備",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 方案 <i>Option 2</i></span><span class=\"ap-v info\">方案二</span></p><p class=\"ap-en\">Full preparation</p><div class=\"ap-tags\"><span>類別評估</span><span>個人清單</span><span>補件跟進</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>評估</dt><dd>類別</dd><dt>清單</dt><dd>個人材料清單、翻譯指引</dd><dt>表格</dt><dd class=ap-score>核對 ImmiAccount</dd><dt>之後</dt><dd>補件及進度跟進</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>從頭到尾一起準備。</p>",
-   "note": "適合白本護照、自僱、探親等情況。",
-   "noteLabel": "適合",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "審核重點",
-    "href": "#risk"
+  ],
+  [
+   "600類別",
+   "旅遊類別",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v ok\">最常用</span></p><p class=\"ap-en\">Tourist stream</p><div class=\"ap-tags\"><span>觀光探親</span><span>短期遊學</span><span>多次入境</span></div><div class=\"ap-g\"><b>用途</b><dl><dt>觀光、探親訪友</dt><dd></dd><dt>短期課程</dt><dd class=ap-fee>3 個月內</dd></dl></div><div class=\"ap-g\"><b>停留</b><dl><dt>一般獲批</dt><dd class=ap-fee>3、6 或 12 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>大陸護照自由行最常用這一類。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
+    },
+    "note": "大陸護照自由行最常用的類別。",
+    "noteLabel": "類別提醒",
+    "id": "types"
    }
-  },
-  {
-   "tab": "plans",
-   "region": "OTC / 方案三",
-   "title": "拒簽重遞",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 方案 <i>Option 3</i></span><span class=\"ap-v info\">方案三</span></p><p class=\"ap-en\">Reapplication support</p><div class=\"ap-tags\"><span>分析拒簽信</span><span>重整證據</span><span>轉介代理</span></div><div class=\"ap-g\"><b>做甚麼</b><dl><dt>分析</dt><dd class=ap-score>拒簽理由</dd><dt>重整</dt><dd>證據</dd><dt>判斷</dt><dd>是否轉介註冊移民代理（MARA）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>重遞前先找出被拒的原因。</p>",
-   "note": "涉及法律意見、上訴時轉介 MARA 代理或律師。",
-   "noteLabel": "適合",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "拒簽原因",
-    "href": "#risk"
+  ],
+  [
+   "600類別",
+   "親屬擔保",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v tbd\">要擔保人</span></p><p class=\"ap-en\">Sponsored family stream</p><div class=\"ap-tags\"><span>親屬擔保</span><span>探親</span><span>保證金</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>擔保人</dt><dd class=ap-score>澳洲公民或永久居民親屬</dd><dt>擔保申請</dt><dd>擔保人另行遞交</dd><dt>保證金</dt><dd class=ap-tbd>可能要求</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有直系親屬在澳洲可以考慮。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/sponsored-family-stream"
+    },
+    "note": "移民局可要求擔保人繳交保證金。",
+    "noteLabel": "類別提醒"
    }
-  },
-  {
-   "tab": "plans",
-   "region": "流程 / 五步",
-   "title": "辦理流程",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">流程 <i>Five steps</i></span><span class=\"ap-v info\">五步</span></p><p class=\"ap-en\">How it works</p><div class=\"ap-tags\"><span>免費評估</span><span>準備材料</span><span>本人遞交</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>1</dt><dd>說明護照、職業、目的及日期</dd><dt>2</dt><dd class=ap-yes>免費評估類別與風險</dd><dt>3</dt><dd>按清單準備並核對</dd><dt>4</dt><dd class=ap-score>本人在 ImmiAccount 遞交繳費</dd><dt>5</dt><dd>跟進補件及獲批條件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請由本人遞交。</p>",
-   "note": "建議出發前至少一個月遞交，審理時間以官方公布為準。",
-   "noteLabel": "時間",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "600類別",
+   "商務訪客",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v no\">不可受僱</span></p><p class=\"ap-en\">Business visitor stream</p><div class=\"ap-tags\"><span>會議洽談</span><span>考察</span><span>不可受僱</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>會議、洽談、考察</dt><dd></dd></dl></div><div class=\"ap-g\"><b>不可以</b><dl><dt>在澳受僱工作</dt><dd class=ap-no></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>商務簽不能上班。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/business-visitor-stream"
+    },
+    "note": "需公司派遣函及澳方邀請資料。",
+    "noteLabel": "類別提醒"
    }
-  },
-  {
-   "tab": "plans",
-   "region": "費用 / 透明",
-   "title": "費用說明",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Fees</i></span><span class=\"ap-v tbd\">書面報價</span></p><p class=\"ap-en\">Fees</p><div class=\"ap-tags\"><span>評估免費</span><span>書面報價</span><span>政府費另計</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>首次評估</dt><dd class=ap-yes>免費</dd><dt>OTC 服務</dt><dd>按方案書面報價</dd><dt>開始前確認</dt><dd class=ap-score>總價、修改次數、退款</dd></dl></div><div class=\"ap-g\"><b>另計</b><dl><dt>政府費</dt><dd class=ap-fee></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>價格先講清楚再開始。</p>",
-   "note": "政府簽證費（境外旅遊類別目前約 A$250）每年 7 月 1 日調整、拒簽不退；體檢、翻譯等第三方費用另計。",
-   "noteLabel": "另計",
-   "primary": {
-    "label": "免費評估",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "查官方費用 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
-   },
-   "id": "fees"
-  },
-  {
-   "tab": "faq",
-   "region": "Q1",
-   "title": "特殊渠道",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v no\">沒有</span></p><p class=\"ap-en\">Any special channel?</p><div class=\"ap-tags\"><span>包過</span><span>內部關係</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>特殊渠道</dt><dd class=ap-no>沒有</dd><dt>審理</dt><dd>澳洲內政部</dd><dt>聲稱包過</dt><dd class=ap-no>不可信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>說能包過的都要小心。</p>",
-   "note": "提交虛假材料可能被拒並影響日後申請。",
-   "noteLabel": "提醒",
-   "primary": {
-    "label": "問我們",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
-   },
-   "id": "faq"
-  },
-  {
-   "tab": "faq",
-   "region": "Q2",
-   "title": "白本護照",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">First-time traveller?</p><div class=\"ap-tags\"><span>白本護照</span><span>回國約束</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>可以申請</dt><dd class=ap-yes></dd><dt>重點</dt><dd class=ap-score>工作、收入、資產、家庭材料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料扎實就不怕白本。</p>",
-   "note": "白本不等於拒簽，材料完整更重要。",
-   "noteLabel": "提醒",
-   "primary": {
-    "label": "問我們",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "600類別",
+   "常旅客類",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v ok\">最長 10 年</span></p><p class=\"ap-en\">Frequent traveller stream</p><div class=\"ap-tags\"><span>最長10年</span><span>每次3月</span><span>常赴澳</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>中國及部分東南亞國家</dd><dt>記錄</dt><dd class=ap-score>近年常赴澳或發達國家</dd></dl></div><div class=\"ap-g\"><b>批出</b><dl><dt>有效期</dt><dd class=ap-fee>最長 10 年</dd><dt>每次停留</dt><dd class=ap-fee>3 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>經常去澳洲的，一次辦十年。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/frequent-traveller-stream"
+    },
+    "note": "政府費用明顯高於旅遊類別，適合確有頻繁往來需要的人。",
+    "noteLabel": "類別提醒"
    }
-  },
-  {
-   "tab": "faq",
-   "region": "Q3",
-   "title": "能否打工",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v no\">不可以</span></p><p class=\"ap-en\">Can I work?</p><div class=\"ap-tags\"><span>不可受僱</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>訪客簽證</dt><dd class=ap-no>不允許受僱工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想打工要辦打工度假簽。</p>",
-   "note": "想打工度假應另看 462 簽證。",
-   "noteLabel": "提醒",
-   "primary": {
-    "label": "問我們",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "600類別",
+   "ADS團組",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽證類別 <i>Visitor 600</i></span><span class=\"ap-v info\">跟團</span></p><p class=\"ap-en\">Approved Destination Status</p><div class=\"ap-tags\"><span>指定旅行社</span><span>團進團出</span><span>非自由行</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>遞交</dt><dd>經批准旅行社統一遞交</dd><dt>行程</dt><dd class=ap-no>團進團出</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>自由行不適用這一類。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/approved-destination-status-stream"
+    },
+    "note": "自由行不適用，請改申請旅遊類別。",
+    "noteLabel": "類別提醒"
    }
-  },
-  {
-   "tab": "faq",
-   "region": "Q4",
-   "title": "境內延期",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看條件</span></p><p class=\"ap-en\">Can I extend in Australia?</p><div class=\"ap-tags\"><span>8503</span><span>簽證條件</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>要看</dt><dd>簽證條件</dd><dt>附 8503</dt><dd class=ap-no>一般不能境內轉簽或續簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>出發前先看清簽證條件。</p>",
-   "note": "獲批後先核對簽證條件。",
-   "noteLabel": "提醒",
-   "primary": {
-    "label": "問我們",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "材料清單",
+   "在職人士",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Employed</i></span><span class=\"ap-v info\">受僱</span></p><p class=\"ap-en\">Employed applicants</p><div class=\"ap-tags\"><span>在職證明</span><span>工資流水</span><span>准假返崗</span></div><div class=\"ap-g\"><b>在職證明寫明</b><dl><dt>職位、入職時間、收入</dt><dd></dd><dt>准假日期、返崗安排</dt><dd class=ap-score></dd></dl></div><div class=\"ap-g\"><b>另附</b><dl><dt>營業執照副本</dt><dd></dd><dt>工資流水</dt><dd class=ap-fee>近 6 個月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>准假和返崗日期一定要寫。</p>",
+   {
+    "chips": [],
+    "note": "證明上的收入要與流水對得上。",
+    "noteLabel": "材料重點",
+    "id": "docs"
    }
-  },
-  {
-   "tab": "faq",
-   "region": "Q5",
-   "title": "審理時間",
-   "chips": [],
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看官方</span></p><p class=\"ap-en\">Processing time</p><div class=\"ap-tags\"><span>官方處理時間</span><span>材料完整</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>時間</dt><dd class=ap-tbd>以官方公布為準</dd><dt>較快</dt><dd class=ap-yes>材料完整、無需補件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料一次交齊最快。</p>",
-   "note": "預訂機票前先遞交。",
-   "noteLabel": "提醒",
-   "primary": {
-    "label": "問我們",
-    "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E4%BA%86%E8%A7%A3%E6%BE%B3%E6%B4%B2%E6%97%85%E9%81%8A%E7%B0%BD%E8%AD%89%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E5%AE%B6%EF%BC%8F%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%E7%8B%80%E6%B3%81%EF%BC%9A%0A%E5%87%BA%E8%A1%8C%E7%9B%AE%E7%9A%84%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E6%97%A5%E6%9C%9F%E5%8F%8A%E5%81%9C%E7%95%99%E6%99%82%E9%96%93%EF%BC%9A"
-   },
-   "secondary": {
-    "label": "官方說明 ↗",
-    "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+  ],
+  [
+   "材料清單",
+   "自僱經營",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Self-employed</i></span><span class=\"ap-v info\">自僱</span></p><p class=\"ap-en\">Self-employed applicants</p><div class=\"ap-tags\"><span>營業執照</span><span>公司流水</span><span>納稅紀錄</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>營業執照</dt><dd></dd><dt>公司流水或納稅紀錄</dt><dd class=ap-score></dd><dt>股東或法人身份證明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>證明生意在正常經營。</p>",
+   {
+    "chips": [],
+    "note": "個人與公司資金分開說明，來源要清楚。",
+    "noteLabel": "材料重點"
    }
-  }
+  ],
+  [
+   "材料清單",
+   "在讀學生",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Students</i></span><span class=\"ap-v info\">學生</span></p><p class=\"ap-en\">Students</p><div class=\"ap-tags\"><span>在讀證明</span><span>准假信</span><span>父母資助</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>學校</dt><dd class=ap-score>在讀證明及准假信</dd></dl></div><div class=\"ap-g\"><b>父母資助時</b><dl><dt>父母收入證明</dt><dd></dd><dt>親屬關係證明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學生重點是學校准假信。</p>",
+   {
+    "chips": [],
+    "note": "未成年人另需父母同意書。",
+    "noteLabel": "材料重點"
+   }
+  ],
+  [
+   "材料清單",
+   "退休人士",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Retirees</i></span><span class=\"ap-v info\">退休</span></p><p class=\"ap-en\">Retirees</p><div class=\"ap-tags\"><span>退休證</span><span>養老金</span><span>子女資助</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>退休證</dt><dd></dd><dt>養老金流水</dt><dd class=ap-score></dd></dl></div><div class=\"ap-g\"><b>子女資助時</b><dl><dt>關係證明、資助說明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>養老金流水就是收入證明。</p>",
+   {
+    "chips": [],
+    "note": "年長申請人可能被要求體檢。",
+    "noteLabel": "材料重點"
+   }
+  ],
+  [
+   "材料清單",
+   "資金證明",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Funds</i></span><span class=\"ap-v info\">財力</span></p><p class=\"ap-en\">Financial capacity</p><div class=\"ap-tags\"><span>銀行流水</span><span>存款證明</span><span>資產證明</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>本人銀行流水</dt><dd class=ap-score></dd><dt>存款證明</dt><dd></dd><dt>資產</dt><dd>理財、房產、車輛</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錢和資產都能加分。</p>",
+   {
+    "chips": [],
+    "note": "避免遞交前突然大額存入，看的是穩定性。",
+    "noteLabel": "材料重點"
+   }
+  ],
+  [
+   "材料清單",
+   "行程探親",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Itinerary</i></span><span class=\"ap-v info\">行程</span></p><p class=\"ap-en\">Itinerary & invitation</p><div class=\"ap-tags\"><span>行程安排</span><span>住宿</span><span>邀請信</span></div><div class=\"ap-g\"><b>一般</b><dl><dt>簡要行程</dt><dd></dd><dt>住宿安排</dt><dd></dd></dl></div><div class=\"ap-g\"><b>探親另附</b><dl><dt>邀請信</dt><dd class=ap-score></dd><dt>親屬身份及關係證明</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>行程寫簡單合理就好。</p>",
+   {
+    "chips": [],
+    "note": "行程長度要與假期及身份相符。",
+    "noteLabel": "材料重點"
+   }
+  ],
+  [
+   "審核拒簽",
+   "真實目的",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v no\">重點</span></p><p class=\"ap-en\">Genuine temporary entrant</p><div class=\"ap-tags\"><span>行程合理</span><span>類別一致</span><span>停留時長</span></div><div class=\"ap-g\"><b>移民局看</b><dl><dt>行程與停留時間</dt><dd class=ap-score>是否合理</dd><dt>身份</dt><dd>是否相符</dd><dt>類別</dt><dd class=ap-score>與目的一致</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>目的說不清是拒簽主因。</p>",
+   {
+    "chips": [],
+    "note": "目的與類別不符是常見拒簽原因。",
+    "noteLabel": "注意",
+    "id": "risk"
+   }
+  ],
+  [
+   "審核拒簽",
+   "國內約束",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v no\">重點</span></p><p class=\"ap-en\">Ties to home country</p><div class=\"ap-tags\"><span>工作學業</span><span>家庭</span><span>房產經營</span></div><div class=\"ap-g\"><b>證明會回國</b><dl><dt>工作或學業</dt><dd class=ap-score></dd><dt>家庭</dt><dd></dd><dt>房產或經營</dt><dd></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>約束越強，越容易批。</p>",
+   {
+    "chips": [],
+    "note": "約束證明不足，會被認為有逾期滯留風險。",
+    "noteLabel": "注意"
+   }
+  ],
+  [
+   "審核拒簽",
+   "資料一致",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v no\">重點</span></p><p class=\"ap-en\">Consistency</p><div class=\"ap-tags\"><span>表格</span><span>文件</span><span>日期收入</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>職位、收入、日期</dt><dd class=ap-score>表格與文件完全一致</dd><dt>不一致</dt><dd class=ap-no>易被拒</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>填表前先對一遍文件。</p>",
+   {
+    "chips": [],
+    "note": "不一致或不實資料可導致拒簽並影響日後申請。",
+    "noteLabel": "注意"
+   }
+  ],
+  [
+   "審核拒簽",
+   "出入境史",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v ok\">白本可申</span></p><p class=\"ap-en\">Travel history</p><div class=\"ap-tags\"><span>過往出國</span><span>按期返回</span><span>白本護照</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>按期返回記錄</dt><dd class=ap-yes>加分</dd><dt>白本護照</dt><dd class=ap-yes>可以申請</dd><dt>補強</dt><dd>工作和資產材料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒出過國也能辦，材料要扎實。</p>",
+   {
+    "chips": [],
+    "note": "如實申報過往拒簽紀錄。",
+    "noteLabel": "注意"
+   }
+  ],
+  [
+   "審核拒簽",
+   "拒簽重遞",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">審核重點 <i>Assessment</i></span><span class=\"ap-v tbd\">可再申</span></p><p class=\"ap-en\">Reapplying after refusal</p><div class=\"ap-tags\"><span>拒簽信</span><span>針對補強</span><span>境內限制</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>再申請</dt><dd class=ap-yes>多數情況可以</dd><dt>先做</dt><dd class=ap-score>針對拒簽理由補強</dd><dt>原樣重遞</dt><dd class=ap-no>通常不會改變結果</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先讀懂拒簽信再動手。</p>",
+   {
+    "chips": [],
+    "note": "在澳境內被拒者可能受《移民法》第 48 條限制。",
+    "noteLabel": "注意"
+   }
+  ],
+  [
+   "新規8503",
+   "是什麼",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">不准續留 <i>No Further Stay 8503</i></span><span class=\"ap-v no\">新規</span></p><p class=\"ap-en\">Condition 8503 · from 28 Nov 2026</p><div class=\"ap-tags\"><span>不能轉簽</span><span>不能續簽</span><span>須出境</span></div><div class=\"ap-g\"><b>影響</b><dl><dt>在澳轉簽</dt><dd class=ap-no>基本不行</dd><dt>在澳續訪客</dt><dd class=ap-no>基本不行</dd><dt>出境再申</dt><dd class=ap-yes>可以</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有 8503 就是「時間到就走」，想換身份要出境辦。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.legislation.gov.au/F2026L01503/asmade/text"
+    },
+    "more": "<p>《2026 年移民修正（防止訪客簽續留）條例》規定，2026 年 11 月 28 日或之後申請的 600、601、651 訪客簽一律附加 8503「不准續留」條件；持有人在澳洲境內基本不能再申請其他簽證（豁免除外）。</p><p class=\"cd-src\">來源：澳洲聯邦立法登記冊 F2026L01503；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "新規8503",
+   "誰受影響",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">生效日期 <i>Applied on or after 28 Nov</i></span><span class=\"ap-v tbd\">看日期</span></p><p class=\"ap-en\">Lodgement date decides</p><div class=\"ap-tags\"><span>11/28 起</span><span>舊簽不變</span><span>看申請日</span></div><div class=\"ap-g\"><b>判斷</b><dl><dt>11/27 前申請</dt><dd class=ap-yes>不受影響</dd><dt>11/28 後申請</dt><dd class=ap-no>一律有 8503</dd><dt>已持有</dt><dd class=ap-yes>原條件不變</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>看的是「申請日」，不是批准日或入境日。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.legislation.gov.au/F2026L01503/asmade/text"
+    },
+    "more": "<p>11 月 28 日前提交的訪客簽申請，即使之後才批，也不會被強制附加 8503；已持有的簽證條件不變。</p><p class=\"cd-src\">來源：澳洲聯邦立法登記冊 F2026L01503；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "新規8503",
+   "次數規則",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多次入境 <i>Multiple entry unchanged</i></span><span class=\"ap-v ok\">沒改</span></p><p class=\"ap-en\">8503 does not shorten stays</p><div class=\"ap-tags\"><span>仍可多次</span><span>每次 3 月</span><span>停留沒縮</span></div><div class=\"ap-g\"><b>沒改的</b><dl><dt>多次入境</dt><dd class=ap-yes>照舊</dd><dt>每次停留</dt><dd class=ap-yes>照舊 3 個月</dd></dl></div><div class=\"ap-g\"><b>改了的</b><dl><dt>境內轉簽</dt><dd class=ap-no>不行了</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>網上說「不能重複入境了」不準確，改的是境內轉簽。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.legislation.gov.au/F2026L01503/asmade/text"
+    },
+    "more": "<p>8503 並不縮短停留期，也不取消多次入境；限制的是在澳洲境內申請其他簽證。</p><p class=\"cd-src\">來源：澳洲聯邦立法登記冊 F2026L01503；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "新規8503",
+   "新規影響",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">8503 影響我嗎 <i>FAQ · 8503</i></span><span class=\"ap-v tbd\">看申請日</span></p><p class=\"ap-en\">Lodged before 28 Nov?</p><div class=\"ap-tags\"><span>11/27 前</span><span>11/28 後</span><span>境內轉簽</span></div><div class=\"ap-g\"><b>答</b><dl><dt>11/27 前申請</dt><dd class=ap-yes>不受影響</dd><dt>11/28 後申請</dt><dd class=ap-no>境內不能轉簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先查電簽的申請日期。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "485家屬",
+   "新規",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">485 家屬 <i>485 family rules</i></span><span class=\"ap-v no\">收緊</span></p><p class=\"ap-en\">From 13 November 2026</p><div class=\"ap-tags\"><span>一起申請</span><span>不能後補</span><span>六種情形</span></div><div class=\"ap-g\"><b>新規</b><dl><dt>家屬</dt><dd class=ap-no>不能事後單獨申請</dd><dt>一起遞</dt><dd class=ap-score>須與主申請人同時</dd><dt>舊申請</dt><dd class=ap-yes>按舊規審</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>11/13 起，485 家屬只能跟主申請人一起遞，批了之後不能再補。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules"
+    },
+    "more": "<p>2026 年 11 月 13 日起，485 家屬只限六種情形，且須與主申請人同時申請，不能以後補家屬方式另行申請；此前已遞交的申請按舊規審理。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "485家屬",
+   "境外出生",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">境外出生 <i>Born outside Australia</i></span><span class=\"ap-v no\">不能加</span></p><p class=\"ap-en\">After 485 is granted</p><div class=\"ap-tags\"><span>境外出生</span><span>已批 485</span><span>不能加</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>批後出生</dt><dd class=ap-no>不能加進已批 485</dd><dt>下一個 485</dt><dd class=ap-yes>可一併申請</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>小孩在台灣出生、你的 485 已批，就不能把他加進去。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules"
+    },
+    "more": "<p>孩子在你最近一次學生簽或 485 批准後於澳洲境外出生，可納入你的第一或第二個 485 申請（須同時申請、你須在澳洲境內），但不能在 485 批准後再加入。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "485家屬",
+   "境內出生",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">境內出生 <i>Born in Australia</i></span><span class=\"ap-v ok\">自動</span></p><p class=\"ap-en\">Child automatically holds 485</p><div class=\"ap-tags\"><span>在澳出生</span><span>自動持簽</span><span>要通報</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>簽證</dt><dd class=ap-yes>自動持 485 家屬簽</dd><dt>手續</dt><dd class=ap-tbd>須通知移民局</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在澳洲出生的小孩自動跟父母同簽，但要記得通報。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules"
+    },
+    "more": "<p>持 485 期間孩子在澳洲出生，會自動持有 485（家屬），無須另外申請，但須通知移民局孩子出生。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "485家屬",
+   "第二個485",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第二個 485 <i>Second 485</i></span><span class=\"ap-v tbd\">看資格</span></p><p class=\"ap-en\">Regional study · selected passports</p><div class=\"ap-tags\"><span>偏遠地區</span><span>須有資格</span><span>一併帶上</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>資格</dt><dd class=ap-tbd>偏遠地區讀書等</dd><dt>孩子</dt><dd class=ap-yes>可一併申請</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有資格辦第二個 485 的，可趁那次把孩子帶上。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-temporary-graduate-visa-subclass-485-family-member-rules"
+    },
+    "more": "<p>符合第二個 485 資格者，可在第二個 485 申請中一併納入境外出生的新生兒。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "485家屬",
+   "先用電簽",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">先用 601 <i>Bridge with ETA</i></span><span class=\"ap-v tbd\">短期可</span></p><p class=\"ap-en\">Each visit up to 3 months</p><div class=\"ap-tags\"><span>先回澳</span><span>每次 3 月</span><span>有風險</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>短期</dt><dd class=ap-yes>先陪爸媽回澳</dd><dt>長期</dt><dd class=ap-no>靠進出撐不穩</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>電簽只能過渡，長期要靠父母下一個簽證。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "485家屬",
+   "改辦600",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">改辦 600 <i>Visitor 600</i></span><span class=\"ap-v tbd\">可試</span></p><p class=\"ap-en\">Apply outside Australia</p><div class=\"ap-tags\"><span>境外申請</span><span>最長 12 月</span><span>說明情況</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>申請地</dt><dd class=ap-score>在澳洲境外</dd><dt>停留</dt><dd class=ap-tbd>可申請較長停留</dd><dt>費用</dt><dd class=ap-fee>A$250</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要待久一點，在境外老實說明家庭情況申請 600。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600"
+    },
+    "more": "<p>600 訪客簽可在境外申請，可批 3、6 或 12 個月停留，按個案審批。</p><p class=\"cd-src\">來源：澳洲內政部移民局；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "485家屬",
+   "父母轉簽",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">父母轉簽 <i>Next visa for parent</i></span><span class=\"ap-v ok\">長路</span></p><p class=\"ap-en\">482 · 190 · 491 · 189</p><div class=\"ap-tags\"><span>雇主擔保</span><span>技術移民</span><span>全家同簽</span></div><div class=\"ap-g\"><b>長路</b><dl><dt>482 雇主</dt><dd class=ap-yes>可帶配偶子女</dd><dt>技術移民</dt><dd class=ap-yes>可帶配偶子女</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>真正的解法是父母換到能帶家屬的簽證，一家人一起辦。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/immigration-alliance/australia/"
+    }
+   }
+  ],
+  [
+   "485家屬",
+   "孩子上學",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">孩子能讀書嗎 <i>FAQ · Childcare/school</i></span><span class=\"ap-v no\">不行長讀</span></p><p class=\"ap-en\">Visitors: study up to 3 months</p><div class=\"ap-tags\"><span>托兒</span><span>上學</span><span>3 個月內</span></div><div class=\"ap-g\"><b>答</b><dl><dt>長期上學</dt><dd class=ap-no>訪客簽不行</dd><dt>短課程</dt><dd class=ap-yes>3 個月內可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>孩子要長期上學，得跟著父母換長期簽證。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "入境問話",
+   "頻繁進出",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">頻繁進出 <i>Frequent re-entry</i></span><span class=\"ap-v tbd\">會被問</span></p><p class=\"ap-en\">Border officers assess each entry</p><div class=\"ap-tags\"><span>待滿出境</span><span>馬上回來</span><span>重點審查</span></div><div class=\"ap-g\"><b>常見</b><dl><dt>84 天出境再入</dt><dd class=ap-tbd>常被問話</dd><dt>問什麼</dt><dd class=ap-score>行程、資金、目的</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每次入境都重新看你是不是「真訪客」，次數越多越容易被問。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.abf.gov.au/entering-and-leaving-australia/crossing-the-border"
+    },
+    "more": "<p>邊境人員在每次入境時查核旅客是否符合簽證條件及訪客目的；不符合者可被拒入境或取消簽證。</p><p class=\"cd-src\">來源：澳洲邊境執法署；核對日期 2026-12-10。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "入境問話",
+   "準備材料",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">要帶什麼 <i>Documents to carry</i></span><span class=\"ap-v ok\">先備好</span></p><p class=\"ap-en\">Return ticket · parent visa · funds</p><div class=\"ap-tags\"><span>回程機票</span><span>父母簽證</span><span>出生證明</span></div><div class=\"ap-g\"><b>帶齊</b><dl><dt>孩子</dt><dd class=ap-score>護照、出生證明</dd><dt>父母</dt><dd class=ap-score>485 批准信、在職證明</dd><dt>行程</dt><dd class=ap-score>回程或下段機票</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料齊、說法一致，被問也不怕。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "入境問話",
+   "老實回答",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">老實回答 <i>Be honest</i></span><span class=\"ap-v no\">別亂講</span></p><p class=\"ap-en\">False answers risk cancellation</p><div class=\"ap-tags\"><span>照實說</span><span>別說旅遊</span><span>別說工作</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>說謊</dt><dd class=ap-no>可被取消簽證</dd><dt>照實</dt><dd class=ap-yes>說明家庭安排</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>寧可照實說明是陪父母，也不要編故事。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "入境問話",
+   "進出幾次",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">能一直進出嗎 <i>FAQ · Re-entry</i></span><span class=\"ap-v tbd\">規則可以</span></p><p class=\"ap-en\">Legal but risky</p><div class=\"ap-tags\"><span>規則允許</span><span>實務有險</span><span>看紀錄</span></div><div class=\"ap-g\"><b>答</b><dl><dt>規則</dt><dd class=ap-yes>一年內可多次</dd><dt>實務</dt><dd class=ap-tbd>頻繁會被問</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>能，但別當長住方案。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務問答",
+   "材料審核",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 方案 <i>Option 1</i></span><span class=\"ap-v info\">方案一</span></p><p class=\"ap-en\">Document review</p><div class=\"ap-tags\"><span>自己準備</span><span>逐份檢查</span><span>指出缺漏</span></div><div class=\"ap-g\"><b>做甚麼</b><dl><dt>核對</dt><dd class=ap-score>文件與表格是否一致</dd><dt>列出</dt><dd>缺漏及要補強處</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>自己準備、OTC 把關。</p>",
+   {
+    "chips": [],
+    "note": "適合首次申請、背景清晰的申請人。",
+    "noteLabel": "適合",
+    "id": "plans"
+   }
+  ],
+  [
+   "服務問答",
+   "全程準備",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 方案 <i>Option 2</i></span><span class=\"ap-v info\">方案二</span></p><p class=\"ap-en\">Full preparation</p><div class=\"ap-tags\"><span>類別評估</span><span>個人清單</span><span>補件跟進</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>評估</dt><dd>類別</dd><dt>清單</dt><dd>個人材料清單、翻譯指引</dd><dt>表格</dt><dd class=ap-score>核對 ImmiAccount</dd><dt>之後</dt><dd>補件及進度跟進</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>從頭到尾一起準備。</p>",
+   {
+    "chips": [],
+    "note": "適合白本護照、自僱、探親等情況。",
+    "noteLabel": "適合"
+   }
+  ],
+  [
+   "服務問答",
+   "拒簽重遞",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 方案 <i>Option 3</i></span><span class=\"ap-v info\">方案三</span></p><p class=\"ap-en\">Reapplication support</p><div class=\"ap-tags\"><span>分析拒簽信</span><span>重整證據</span><span>轉介代理</span></div><div class=\"ap-g\"><b>做甚麼</b><dl><dt>分析</dt><dd class=ap-score>拒簽理由</dd><dt>重整</dt><dd>證據</dd><dt>判斷</dt><dd>是否轉介註冊移民代理（MARA）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>重遞前先找出被拒的原因。</p>",
+   {
+    "chips": [],
+    "note": "涉及法律意見、上訴時轉介 MARA 代理或律師。",
+    "noteLabel": "適合"
+   }
+  ],
+  [
+   "服務問答",
+   "辦理流程",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">流程 <i>Five steps</i></span><span class=\"ap-v info\">五步</span></p><p class=\"ap-en\">How it works</p><div class=\"ap-tags\"><span>免費評估</span><span>準備材料</span><span>本人遞交</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>1</dt><dd>說明護照、職業、目的及日期</dd><dt>2</dt><dd class=ap-yes>免費評估類別與風險</dd><dt>3</dt><dd>按清單準備並核對</dd><dt>4</dt><dd class=ap-score>本人在 ImmiAccount 遞交繳費</dd><dt>5</dt><dd>跟進補件及獲批條件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請由本人遞交。</p>",
+   {
+    "chips": [],
+    "note": "建議出發前至少一個月遞交，審理時間以官方公布為準。",
+    "noteLabel": "時間"
+   }
+  ],
+  [
+   "服務問答",
+   "費用說明",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Fees</i></span><span class=\"ap-v tbd\">書面報價</span></p><p class=\"ap-en\">Fees</p><div class=\"ap-tags\"><span>評估免費</span><span>書面報價</span><span>政府費另計</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>首次評估</dt><dd class=ap-yes>免費</dd><dt>OTC 服務</dt><dd>按方案書面報價</dd><dt>開始前確認</dt><dd class=ap-score>總價、修改次數、退款</dd></dl></div><div class=\"ap-g\"><b>另計</b><dl><dt>政府費</dt><dd class=ap-fee></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>價格先講清楚再開始。</p>",
+   {
+    "chips": [],
+    "note": "政府簽證費（境外旅遊類別目前約 A$250）每年 7 月 1 日調整、拒簽不退；體檢、翻譯等第三方費用另計。",
+    "noteLabel": "另計",
+    "id": "fees"
+   }
+  ],
+  [
+   "服務問答",
+   "特殊渠道",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v no\">沒有</span></p><p class=\"ap-en\">Any special channel?</p><div class=\"ap-tags\"><span>包過</span><span>內部關係</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>特殊渠道</dt><dd class=ap-no>沒有</dd><dt>審理</dt><dd>澳洲內政部</dd><dt>聲稱包過</dt><dd class=ap-no>不可信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>說能包過的都要小心。</p>",
+   {
+    "chips": [],
+    "note": "提交虛假材料可能被拒並影響日後申請。",
+    "noteLabel": "提醒",
+    "id": "faq"
+   }
+  ],
+  [
+   "服務問答",
+   "白本護照",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">First-time traveller?</p><div class=\"ap-tags\"><span>白本護照</span><span>回國約束</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>可以申請</dt><dd class=ap-yes></dd><dt>重點</dt><dd class=ap-score>工作、收入、資產、家庭材料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料扎實就不怕白本。</p>",
+   {
+    "chips": [],
+    "note": "白本不等於拒簽，材料完整更重要。",
+    "noteLabel": "提醒"
+   }
+  ],
+  [
+   "服務問答",
+   "能否打工",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v no\">不可以</span></p><p class=\"ap-en\">Can I work?</p><div class=\"ap-tags\"><span>不可受僱</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>訪客簽證</dt><dd class=ap-no>不允許受僱工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想打工要辦打工度假簽。</p>",
+   {
+    "chips": [],
+    "note": "想打工度假應另看 462 簽證。",
+    "noteLabel": "提醒"
+   }
+  ],
+  [
+   "服務問答",
+   "境內延期",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看條件</span></p><p class=\"ap-en\">Can I extend in Australia?</p><div class=\"ap-tags\"><span>8503</span><span>簽證條件</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>要看</dt><dd>簽證條件</dd><dt>附 8503</dt><dd class=ap-no>一般不能境內轉簽或續簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>出發前先看清簽證條件。</p>",
+   {
+    "chips": [],
+    "note": "獲批後先核對簽證條件。",
+    "noteLabel": "提醒"
+   }
+  ],
+  [
+   "服務問答",
+   "審理時間",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看官方</span></p><p class=\"ap-en\">Processing time</p><div class=\"ap-tags\"><span>官方處理時間</span><span>材料完整</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>時間</dt><dd class=ap-tbd>以官方公布為準</dd><dt>較快</dt><dd class=ap-yes>材料完整、無需補件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料一次交齊最快。</p>",
+   {
+    "chips": [],
+    "note": "預訂機票前先遞交。",
+    "noteLabel": "提醒"
+   }
+  ]
  ],
- "tabs": [
-  {
-   "id": "types",
-   "label": "簽證類別"
-  },
-  {
-   "id": "docs",
-   "label": "材料清單"
-  },
-  {
-   "id": "risk",
-   "label": "審核拒簽"
-  },
-  {
-   "id": "plans",
-   "label": "服務方案"
-  },
-  {
-   "id": "faq",
-   "label": "常見問題"
-  }
- ],
- "tip": "沒有特殊渠道，所有申請都由澳洲內政部審理。先選對類別，材料如實並與表格一致，最影響結果。",
- "tipLabel": "辦簽貼士",
- "groupTitle": "600 訪客簽證要點（類別、材料、審核、方案）",
- "footer": "<b>服務範圍：</b>OTC 提供公開資訊整理、文件行政支援及進度跟進，不承諾簽證結果或審理時間；涉及拒簽法律分析、上訴或移民法律意見時，轉介澳洲註冊移民代理（MARA）或律師。實際要求以 <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600\">澳洲內政部官網</a> 為準。更新：2026年11月26日。"
+ "summaryZh": "澳洲 601 電簽一年內可多次入境、每次最長 3 個月；11 月 28 日起新申請的訪客簽一律加 8503 不准續留；11 月 13 日起 485 批准後境外出生的孩子不能再加入。帶小孩往返、頻繁進出前先看清楚。"
 }
