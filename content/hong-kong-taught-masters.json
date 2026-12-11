@@ -205,6 +205,55 @@
    ]
   },
   {
+   "id": "hku-jd",
+   "subject": "hku",
+   "region": "香港 · 港大法律學院",
+   "badge": "轉讀法律",
+   "code": "港大法律學院",
+   "title": "法律博士 JD",
+   "chips": [
+    "非法律本科",
+    "讀 2 年",
+    "可接 PCLL"
+   ],
+   "intro": "給非法律本科生的第一個法律學位，全日制 2 年，讀完可申請 PCLL，再走香港律師之路。2026 年 9 月入學學費 HK$299,000／年。",
+   "facts": [
+    [
+     "學費",
+     "HK$299,000／年（2026 入學）"
+    ],
+    [
+     "學制",
+     "全日制 2 年"
+    ],
+    [
+     "對象",
+     "非法律學士"
+    ]
+   ],
+   "url": "https://admissions.hku.hk/tpg/programme/juris-doctor",
+   "details": [
+    [
+     "學費",
+     "港大法律學院公佈 2026 年 9 月入學 JD 學費 HK$299,000／年；JD 網站公佈 2027-28 學年為 HK$314,000／年（待校方批准）。"
+    ],
+    [
+     "出路",
+     "JD 是香港認可的第一個法律學位，可用來申請 PCLL（法學專業證書）。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKU Law 學費",
+     "https://www.law.hku.hk/prospective-students/tuition-fees/"
+    ],
+    [
+     "HKU JD 學費",
+     "https://jd.law.hku.hk/applicants/tuition-fee/"
+    ]
+   ]
+  },
+  {
    "id": "cuhk-general",
    "subject": "cuhk",
    "region": "香港 · 沙田",
@@ -348,6 +397,96 @@
     [
      "CUHK Social Work: Application Period",
      "https://web.swk.cuhk.edu.hk/en-gb/admission/taught-postgraduate-programmes/programme-information/programme-information-masp/application-period"
+    ]
+   ]
+  },
+  {
+   "id": "cuhk-jd",
+   "subject": "cuhk",
+   "region": "香港 · 中大法律學院",
+   "badge": "轉讀法律",
+   "code": "中大法律學院",
+   "title": "法律博士 JD",
+   "chips": [
+    "非法律本科",
+    "三輪截止",
+    "可兼讀"
+   ],
+   "intro": "法律作第二職業的入門學位，全日制 24 個月或兼讀 42 個月，72 學分，每學分 HK$7,360（約 HK$529,920 全程）。2026 入學分三輪：1 月 31 日、2 月 28 日、4 月 10 日。",
+   "facts": [
+    [
+     "學費",
+     "HK$7,360／學分 × 72 學分"
+    ],
+    [
+     "學制",
+     "全日制 24 個月／兼讀 42 個月"
+    ],
+    [
+     "截止",
+     "三輪：1/31、2/28、4/10"
+    ]
+   ],
+   "url": "https://www.gs.cuhk.edu.hk/programmes/law/juris-doctor",
+   "details": [
+    [
+     "學費與學制",
+     "中大研究院：JD 全日制 24 個月、兼讀 42 個月，最少 72 學分，每學分 HK$7,360。"
+    ],
+    [
+     "截止",
+     "2026 入學第一輪 2026-01-31，第二輪 2026-02-28，第三輪 2026-04-10。"
+    ],
+    [
+     "出路",
+     "可通往香港大律師或律師資格（須再讀 PCLL）。"
+    ]
+   ],
+   "sources": [
+    [
+     "CUHK Graduate School JD",
+     "https://www.gs.cuhk.edu.hk/programmes/law/juris-doctor"
+    ]
+   ]
+  },
+  {
+   "id": "cuhk-llm",
+   "subject": "cuhk",
+   "region": "香港 · 中大法律學院",
+   "badge": "法學碩士",
+   "code": "中大法律學院",
+   "title": "普通法法學碩士 LLM",
+   "chips": [
+    "法律本科",
+    "一年制",
+    "HK$192,000"
+   ],
+   "intro": "給已有法律學位的人（如內地法學本科）讀普通法，2026-27 學年全程學費 HK$192,000，全日制分兩期繳。",
+   "facts": [
+    [
+     "學費",
+     "HK$192,000（全程，2026-27）"
+    ],
+    [
+     "對象",
+     "已有法律學位"
+    ],
+    [
+     "後續",
+     "可讀 MPhil／PhD"
+    ]
+   ],
+   "url": "https://www.law.cuhk.edu.hk/app/master-of-laws-llm-in-common-law",
+   "details": [
+    [
+     "學費",
+     "中大法律學院：普通法 LLM 2026-27 學年學費 HK$192,000（規定修業期內全程），全日制分兩期。"
+    ]
+   ],
+   "sources": [
+    [
+     "CUHK LLM in Common Law",
+     "https://www.law.cuhk.edu.hk/app/master-of-laws-llm-in-common-law"
     ]
    ]
   },
@@ -813,6 +952,96 @@
     [
      "CityU P53 MSc Computer Science",
      "https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53"
+    ]
+   ]
+  },
+  {
+   "id": "cityu-jd",
+   "subject": "cityu",
+   "region": "香港 · 城大法律學院",
+   "badge": "轉讀法律",
+   "code": "城大法律學院",
+   "title": "法律博士 JD",
+   "chips": [
+    "收 140 人",
+    "雅思 7",
+    "香港首個 JD"
+   ],
+   "intro": "香港第一個開辦 JD 的大學，2026 入學指示收生 140 人。語言要求高：雅思 7（單項不低於 6.5）或托福 100。讀完可申請 PCLL，但不保證錄取。",
+   "facts": [
+    [
+     "收生",
+     "指示 140 人"
+    ],
+    [
+     "語言",
+     "雅思 7（單項 6.5）；托福 100"
+    ],
+    [
+     "學費",
+     "約 HK$7,600／學分（第三方）"
+    ]
+   ],
+   "url": "https://www.cityu.edu.hk/pg/programme/p43",
+   "details": [
+    [
+     "入學要求",
+     "城大 P43：非法律學士或非普通法地區法律學位；雅思 7、單項不低於 6.5，或托福 100。"
+    ],
+    [
+     "PCLL",
+     "校方說明讀完 JD 不自動保證入讀 PCLL，但多數學生憑成績獲錄取。"
+    ]
+   ],
+   "sources": [
+    [
+     "CityU P43 Juris Doctor",
+     "https://www.cityu.edu.hk/zh-hk/pg/programme/program-list/2026/school-of-law/school-of-law/p43"
+    ],
+    [
+     "CityU JD 2027 入學要求",
+     "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/school-of-law/school-of-law/p43"
+    ]
+   ]
+  },
+  {
+   "id": "cityu-llm",
+   "subject": "cityu",
+   "region": "香港 · 城大法律學院",
+   "badge": "法學碩士",
+   "code": "城大法律學院",
+   "title": "法學碩士 LLM",
+   "chips": [
+    "法律本科",
+    "24 學分",
+    "4/30 截止"
+   ],
+   "intro": "已有法律學位可讀，2026 入學每學分 HK$8,000，最少 24 學分（約 HK$192,000）；非本地生 2026 年 4 月 30 日截止。",
+   "facts": [
+    [
+     "學費",
+     "HK$8,000／學分 × 24 學分"
+    ],
+    [
+     "截止",
+     "非本地 4/30，本地 6/30"
+    ],
+    [
+     "對象",
+     "已有法律學位"
+    ]
+   ],
+   "url": "https://www.cityu.edu.hk/zh-cn/slw/prospective-students/postgraduate-programmes/master-laws-llm",
+   "details": [
+    [
+     "學費與截止",
+     "城大法律學院：2026 入學 LLM 每學分 HK$8,000，最少 24 學分；非本地申請 2026-04-30、本地 2026-06-30 截止。"
+    ]
+   ],
+   "sources": [
+    [
+     "CityU LLM",
+     "https://www.cityu.edu.hk/zh-cn/slw/prospective-students/postgraduate-programmes/master-laws-llm"
     ]
    ]
   },

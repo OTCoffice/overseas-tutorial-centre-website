@@ -22,7 +22,7 @@ module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'hk-t
 <p class="em-tip"><strong>面試是人人都有嗎？</strong>不是。多數先篩材料，入圍才通知，也有課程不面試直接錄取，見下方「面試通知」。</p>
 <div class="em-count"><h2>院校與課程</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 項（精選，非完整名單）</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">核對：2026-12-02（院校卡學費、語言要求 2026-12-10）· 日期與費用按各校 2027 入學公開頁面；個別課程以項目頁為準。完整課程目錄見各校研究生院網站。</p>
+<p class="em-checked">核對：2026-12-02（院校卡學費、語言要求 2026-12-10；法律 JD／LLM 2026-12-11）· 日期與費用按各校 2027 入學公開頁面；個別課程以項目頁為準。完整課程目錄見各校研究生院網站。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
