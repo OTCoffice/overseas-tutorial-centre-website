@@ -1,4 +1,12 @@
 {
+ "/zh/services/korea-art-design-study": [
+  {"tab": "overview", "value": "選擇路線", "count": "1 項", "note": "本科、插班、碩士、交換"},
+  {"tab": "design", "value": "設計強校", "count": "12 項", "note": "弘益、國民、首爾大等"},
+  {"tab": "arts", "value": "藝術專門", "count": "3 項", "note": "韓藝綜、首爾藝大等"},
+  {"tab": "portfolio", "value": "作品集", "count": "6 項", "note": "實技比重、TOPIK、格式"},
+  {"tab": "cost", "value": "費用減免", "count": "3 項", "note": "學費、TOPIK 減免"},
+  {"tab": "service", "value": "申請服務", "count": "3 項", "note": "收費與流程"}
+ ],
  "/zh/services/hong-kong-taught-masters/": [
   {"href": "#hku-general", "value": "香港大學", "count": "5 項", "note": "QS 第 11・雅思 6"},
   {"href": "#cuhk-general", "value": "香港中文大學", "count": "5 項", "note": "QS 第 18・雅思 6.5"},

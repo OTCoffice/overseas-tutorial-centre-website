@@ -1,0 +1,489 @@
+{
+ "slug": "korea-art-design-study",
+ "path": "/zh/services/korea-art-design-study/",
+ "titleZh": "韓國設計｜弘益、國民、首爾大、中央大等 15 所設計藝術院校：本科、插班、碩士作品集與 TOPIK｜海外督導 OTC",
+ "summaryZh": "韓國設計與藝術留學：弘益、國民、首爾大學、梨花、中央、建國等 15 所院校的學費、TOPIK 與作品集要求，本科、插班、碩士、交換四條路線，以及 OTC 申請與作品集輔導收費。",
+ "socialImageVersion": "v=20261211-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "shareImageZh": "/assets/social/korea-art-design-study-share-20261211.png",
+ "socialTitleZh": "韓國設計",
+ "socialImageSource": "share-only",
+ "bodyFormat": "card-directory",
+ "name": "韓國設計",
+ "updated": "2026-12-11",
+ "directory": {
+  "title": "韓國設計",
+  "tabs": [
+   {
+    "id": "overview",
+    "label": "選擇路線"
+   },
+   {
+    "id": "design",
+    "label": "設計強校"
+   },
+   {
+    "id": "arts",
+    "label": "藝術專門"
+   },
+   {
+    "id": "portfolio",
+    "label": "作品集"
+   },
+   {
+    "id": "cost",
+    "label": "費用減免"
+   },
+   {
+    "id": "service",
+    "label": "申請服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "g-overview",
+    "label": "選擇路線",
+    "desc": "按學歷選本科、插班、碩士或交換"
+   },
+   {
+    "id": "seoul",
+    "label": "首爾名校",
+    "desc": "綜合大學設計學院"
+   },
+   {
+    "id": "seoul2",
+    "label": "更多選擇",
+    "desc": "傳媒影視、女校、國立、動漫"
+   },
+   {
+    "id": "arts",
+    "label": "藝術專門",
+    "desc": "藝術學校與門檻較低的設計學系"
+   },
+   {
+    "id": "g-portfolio",
+    "label": "作品集",
+    "desc": "實技比重、韓語、格式與時程"
+   },
+   {
+    "id": "g-cost",
+    "label": "費用減免",
+    "desc": "學費、TOPIK 減免、生活費"
+   },
+   {
+    "id": "g-service",
+    "label": "申請服務",
+    "desc": "收費、流程、相關服務"
+   }
+  ],
+  "searchPlaceholder": "搜尋弘益、TOPIK、作品集",
+  "tipLabel": "先看作品",
+  "tip": "韓國設計類錄取主要看作品集和韓語；QS 排名不代表設計專業實力，弘益、國民等設計強校綜合排名並不高。",
+  "groupTitle": "全部要點",
+  "footer": "資料核對：2026 年 12 月 11 日。學費、TOPIK 與實技要求以各校當期外國人招生簡章為準，標「第三方」的數字來自大學資訊公示整理網站；錄取、獎學金及簽證由院校與主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a>。",
+  "cards": [
+   {
+    "id": "kad-routes",
+    "tab": "overview",
+    "region": "路線",
+    "title": "四條路線",
+    "wide": true,
+    "desc": "<p>按你現在的學歷選路線：高中畢業讀本科，專科或在讀本科走插班，本科畢業讀碩士，在讀生也可以先交換。設計類大多要作品集，韓語門檻按學校和學系定。</p>",
+    "steps": [
+     {
+      "label": "高中畢業",
+      "key": "讀<em>本科新生</em>",
+      "text": "外國人特別招生；設計類多看書面材料加作品或實技。",
+      "tag": "4 年制"
+     },
+     {
+      "label": "專科／在讀",
+      "key": "走<em>插班編入</em>",
+      "text": "專科畢業一般插大三；看前校成績單、韓語和作品。",
+      "tag": "約 2 年"
+     },
+     {
+      "label": "本科畢業",
+      "key": "讀<em>碩士</em>",
+      "text": "看作品集、研究計畫和成績單；跨專業要先補作品。",
+      "tag": "2 年制"
+     },
+     {
+      "label": "不想退學",
+      "key": "先<em>交換</em>",
+      "text": "國內學籍保留，先去韓國上課攢作品，畢業證仍是國內學校。",
+      "tag": "1–2 學期"
+     },
+     {
+      "label": "韓語不夠",
+      "key": "先讀<em>語學堂</em>",
+      "text": "邊學韓語邊做作品集，考到 TOPIK 再申學位。",
+      "tag": "半年起"
+     }
+    ],
+    "group": "g-overview"
+   },
+   {
+    "id": "kad-hongik",
+    "tab": "design",
+    "group": "seoul",
+    "mini": true,
+    "loc": "首爾・麻浦",
+    "zh": "弘益大學",
+    "en": "Hongik University",
+    "prog": "韓國設計美術第一梯隊：視覺傳達、工業、數碼媒體設計",
+    "fee": "碩士：產業美術大學院設計約 ₩636.4 萬（第三方公示）；本科以官網為準",
+    "req": "本科 TOPIK 達標＋作品；碩士看作品集與研究計畫",
+    "tag": "QS 2027 第 1401+",
+    "href": "https://www.hongik.ac.kr"
+   },
+   {
+    "id": "kad-kookmin",
+    "tab": "design",
+    "group": "seoul",
+    "mini": true,
+    "loc": "首爾・城北",
+    "zh": "國民大學",
+    "en": "Kookmin University",
+    "prog": "造型大學：視覺傳達、工業、汽車運輸設計、AI 設計",
+    "fee": "約 ₩431–635 萬／學期（第三方）；新生 TOPIK 3 級起首學期減免 30–100%",
+    "req": "新生 TOPIK 3 或語學堂 3 級；插班 TOPIK 4 級起有減免",
+    "tag": "QS 2027 第 1001–1200",
+    "href": "https://english.kookmin.ac.kr/admissions/"
+   },
+   {
+    "id": "kad-snu",
+    "tab": "design",
+    "group": "seoul",
+    "mini": true,
+    "loc": "首爾・冠岳",
+    "zh": "首爾大學",
+    "en": "Seoul National University",
+    "prog": "美術大學設計學部：國立第一",
+    "fee": "碩士設計學部約 ₩468.6 萬／年（第三方）；本科人文 ₩244.2 萬／學期",
+    "req": "本科 TOPIK 3 或雅思 6.0／托福 80；碩士看作品集",
+    "tag": "QS 2027 第 38",
+    "href": "https://admission.snu.ac.kr/"
+   },
+   {
+    "id": "kad-ewha",
+    "tab": "design",
+    "group": "seoul",
+    "mini": true,
+    "loc": "首爾・西大門",
+    "zh": "梨花女子大學",
+    "en": "Ewha Womans University",
+    "prog": "造型藝術大學設計學部；只收女生",
+    "fee": "約 ₩464–643 萬／學期（2026 秋）",
+    "req": "本科 TOPIK 達標；研究生 TOPIK 4",
+    "tag": "QS 2027 第 488",
+    "href": "https://www.ewha.ac.kr/"
+   },
+   {
+    "id": "kad-cau",
+    "tab": "design",
+    "group": "seoul",
+    "mini": true,
+    "loc": "首爾・銅雀",
+    "zh": "中央大學",
+    "en": "Chung-Ang University",
+    "prog": "藝術大學：設計、時尚、室內環境設計；傳媒影視出名",
+    "fee": "以官網為準（按學院）",
+    "req": "設計藝術類 TOPIK 3；藝術大學書面 50%＋實技（作品集）50%",
+    "tag": "QS 2027 第 432",
+    "href": "https://oia.cau.ac.kr/"
+   },
+   {
+    "id": "kad-konkuk",
+    "tab": "design",
+    "group": "seoul",
+    "mini": true,
+    "loc": "首爾・廣津",
+    "zh": "建國大學",
+    "en": "Konkuk University",
+    "prog": "藝術設計大學：傳達設計、工業設計、時尚設計",
+    "fee": "₩476.8–715.3 萬（首學期，另入學費 ₩18.7 萬，2026）",
+    "req": "TOPIK 或校內韓語考試",
+    "tag": "QS 2027 第 683",
+    "href": "https://ciss.konkuk.ac.kr"
+   },
+   {
+    "id": "kad-hanyang",
+    "tab": "design",
+    "group": "seoul2",
+    "mini": true,
+    "loc": "首爾・城東｜京畿安山",
+    "zh": "漢陽大學",
+    "en": "Hanyang University",
+    "prog": "ERICA 校區設計大學；工學、建築強",
+    "fee": "人文 ₩527.9 萬／學期起；設計類更高",
+    "req": "多數學系 TOPIK 4",
+    "tag": "QS 2027 第 155",
+    "href": "https://oia.hanyang.ac.kr/"
+   },
+   {
+    "id": "kad-khu",
+    "tab": "design",
+    "group": "seoul2",
+    "mini": true,
+    "loc": "首爾｜京畿龍仁",
+    "zh": "慶熙大學",
+    "en": "Kyung Hee University",
+    "prog": "國際校區藝術設計大學：視覺、工業、數碼內容設計",
+    "fee": "₩497.7–671.8 萬／學期（2026 秋）",
+    "req": "TOPIK 3；藝體類書面 50%＋實技 50%（2027 春）",
+    "tag": "QS 2027 第 309",
+    "href": "https://globalcenter.khu.ac.kr/"
+   },
+   {
+    "id": "kad-dongguk",
+    "tab": "design",
+    "group": "seoul2",
+    "mini": true,
+    "loc": "首爾・中區",
+    "zh": "東國大學",
+    "en": "Dongguk University",
+    "prog": "影視藝術、美術出名",
+    "fee": "₩468.9 萬（人文社科，2026）",
+    "req": "TOPIK 3",
+    "tag": "QS 2027 第 520",
+    "href": "https://www.dongguk.edu/eng"
+   },
+   {
+    "id": "kad-sookmyung",
+    "tab": "design",
+    "group": "seoul2",
+    "mini": true,
+    "loc": "首爾・龍山",
+    "zh": "淑明女子大學",
+    "en": "Sookmyung Women's University",
+    "prog": "美術大學：視覺影像設計、產業設計；只收女生",
+    "fee": "約 ₩510–699 萬／學期（第三方）",
+    "req": "TOPIK 達標（以簡章為準）",
+    "tag": "QS 2027 第 1201–1400",
+    "href": "https://e.sookmyung.ac.kr"
+   },
+   {
+    "id": "kad-seoultech",
+    "tab": "design",
+    "group": "seoul2",
+    "mini": true,
+    "loc": "首爾・蘆原",
+    "zh": "首爾科學技術大學",
+    "en": "Seoul National University of Science and Technology",
+    "prog": "國立；造型大學設計學科",
+    "fee": "以官網為準（國立）",
+    "req": "TOPIK 3；英授學系雅思 5.5／托福 71",
+    "tag": "QS 2027 第 1001–1200",
+    "href": "https://global.seoultech.ac.kr/apply"
+   },
+   {
+    "id": "kad-sejong",
+    "tab": "design",
+    "group": "seoul2",
+    "mini": true,
+    "loc": "首爾・廣津",
+    "zh": "世宗大學",
+    "en": "Sejong University",
+    "prog": "漫畫動畫、遊戲設計強",
+    "fee": "₩466.9 萬／學期（人文，2026）",
+    "req": "本科 TOPIK 3 起；研究生藝體類 TOPIK 2",
+    "tag": "QS 2027 第 398",
+    "href": "https://en.sejong.ac.kr/"
+   },
+   {
+    "id": "kad-karts",
+    "tab": "arts",
+    "group": "arts",
+    "mini": true,
+    "loc": "首爾・城北",
+    "zh": "韓國藝術綜合學校",
+    "en": "Korea National University of Arts",
+    "prog": "國立藝術專門學校；設有亞洲學生 AMA+ 獎學金",
+    "fee": "國立；以官網為準",
+    "req": "AMA+ 獎學金另有簡章，含入學前韓語研修",
+    "tag": "國立藝術",
+    "href": "https://www.karts.ac.kr/en/"
+   },
+   {
+    "id": "kad-seoularts",
+    "tab": "arts",
+    "group": "arts",
+    "mini": true,
+    "loc": "京畿安山",
+    "zh": "首爾藝術大學",
+    "en": "Seoul Institute of the Arts",
+    "prog": "影視、表演、設計實務型專門大學",
+    "fee": "以官網為準",
+    "req": "外國人特別招生 TOPIK 2 級起",
+    "tag": "實務專門",
+    "href": "https://www.seoularts.ac.kr"
+   },
+   {
+    "id": "kad-hansung",
+    "tab": "arts",
+    "group": "arts",
+    "mini": true,
+    "loc": "首爾・城北",
+    "zh": "漢城大學",
+    "en": "Hansung University",
+    "prog": "ICT 設計學部、時尚美容、影像娛樂",
+    "fee": "以官網為準",
+    "req": "設計學部 TOPIK 3；時尚美容、影像娛樂新生 TOPIK 2",
+    "tag": "門檻較低",
+    "href": "https://hansung.ac.kr/cis/3203/subview.do"
+   },
+   {
+    "id": "kad-pf1",
+    "tab": "portfolio",
+    "region": "作品集",
+    "title": "實技比重",
+    "desc": "<p>多數學系書面審查 100%，但藝體類常加實技或作品集。中央大學 2027 學年外國人招生：藝術大學按書面 50%＋實技（作品集）50% 評分；慶熙大學 2027 春也把藝體類定為書面 50%＋實技 50%。作品分量和書面一樣重。</p>",
+    "primary": {
+     "label": "中央大學 →",
+     "href": "https://oia.cau.ac.kr/"
+    },
+    "group": "g-portfolio"
+   },
+   {
+    "id": "kad-pf2",
+    "tab": "portfolio",
+    "region": "作品集",
+    "title": "韓語門檻",
+    "desc": "<p>一般本科入學要 TOPIK 3 級、畢業要 4 級；藝體類有些學校放寬到 2 級，例如三育大學、漢城大學部分學系和首爾藝術大學。中央大學韓語未達標可先發預錄取，兩年內補足再申同一學系轉正式錄取。</p>",
+    "primary": {
+     "label": "TOPIK 要求 →",
+     "href": "https://www.studyinkorea.go.kr/en/plan/examAndKoreanStudy.do"
+    },
+    "group": "g-portfolio"
+   },
+   {
+    "id": "kad-pf3",
+    "tab": "portfolio",
+    "region": "作品集",
+    "title": "作品格式",
+    "desc": "<p>按學系指定格式整理，常見要求每件寫作品名、製作年份、媒材和創作說明。弘益大學研究生 GKS 作品集用指定模板，檔名寫明學系與姓名。張數、尺寸和檔案大小以當期簡章為準，不要整本照搬國內畢設。</p>",
+    "group": "g-portfolio"
+   },
+   {
+    "id": "kad-pf4",
+    "tab": "portfolio",
+    "region": "作品集",
+    "title": "碩士審查",
+    "desc": "<p>設計碩士看作品集、研究計畫和成績單，部分學系另設面試或實技。國民大學研究生招生寫明實技考生的作品集要另交學系辦公室。研究計畫要和作品方向對得上，教授看的是你能不能做研究。</p>",
+    "group": "g-portfolio"
+   },
+   {
+    "id": "kad-pf5",
+    "tab": "portfolio",
+    "region": "作品集",
+    "title": "跨專業",
+    "desc": "<p>非設計背景申設計碩士，學校多要求補作品或先修課。可以先讀語學堂或短期課程，邊學韓語邊做 6–10 件成套作品。作品必須本人完成，OTC 只做輔導和規格檢查，不代做。</p>",
+    "group": "g-portfolio"
+   },
+   {
+    "id": "kad-pf6",
+    "tab": "portfolio",
+    "region": "作品集",
+    "title": "時間安排",
+    "desc": "<p>3 月入學一般前一年 9–11 月遞交，9 月入學約 3–5 月遞交，各校不同。建議入學前 12 個月開始整理作品、6 個月前考到 TOPIK。學歷文件辦海牙認證要預留 1–2 個月。</p>",
+    "group": "g-portfolio"
+   },
+   {
+    "id": "kad-cost1",
+    "tab": "cost",
+    "region": "費用",
+    "title": "本科學費",
+    "desc": "<p>首爾私立大學人文社科每學期約 ₩430–720 萬，設計藝術類通常比人文高；國立大學明顯便宜，例如首爾大學人文每學期 ₩244.2 萬。另有首學期入學金。</p>",
+    "primary": {
+     "label": "首爾大學學費 →",
+     "href": "https://www.snu.ac.kr/webdata/uploads/kor/file/2026/08/2026_tuition.pdf"
+    },
+    "group": "g-cost"
+   },
+   {
+    "id": "kad-cost2",
+    "tab": "cost",
+    "region": "費用",
+    "title": "TOPIK 減免",
+    "desc": "<p>韓語越高，學費減免越多：國民大學新生 TOPIK 3 級起首學期減 30–100%、插班 TOPIK 4 級起減 50–100%；漢陽大學 TOPIK 5 減 70%；中央大學 TOPIK 5 首學期減 50%。以各校當期公告為準。</p>",
+    "primary": {
+     "label": "國民大學 →",
+     "href": "https://english.kookmin.ac.kr/admissions/"
+    },
+    "group": "g-cost"
+   },
+   {
+    "id": "kad-cost3",
+    "tab": "cost",
+    "region": "費用",
+    "title": "生活預算",
+    "desc": "<p>Study in Korea 的生活費參考約每月 75–100 萬韓元，首爾校外租房可能更高。材料費、打印和展覽開支設計生另計。簽證資金證明另有門檻，例如三育大學要求存款 2,000 萬韓元以上。</p>",
+    "primary": {
+     "label": "生活開支 →",
+     "href": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    "group": "g-cost"
+   },
+   {
+    "id": "kad-svc1",
+    "tab": "service",
+    "region": "申請服務",
+    "title": "服務費用",
+    "desc": "<table><thead><tr><th>項目</th><th>OTC 服務費（人民幣）</th><th>範圍</th></tr></thead><tbody><tr><td>合作院校申請</td><td>免費</td><td>選校、材料、遞交及錄取跟進。</td></tr><tr><td>無傭金院校申請</td><td>¥2,800／5校（可付等值港幣或新台幣）</td><td>選校、材料清單、自我介紹與學習計畫修改、作品提交規格檢查、遞交與補件跟進、1次面試準備。</td></tr><tr><td>作品集輔導</td><td>按時數報價</td><td>選題、版面、作品說明；作品不代做。</td></tr><tr><td>學習或研究計畫</td><td>¥1,000／份</td><td>結構與表達修改 2 輪。</td></tr><tr><td>面試輔導</td><td>¥600／次</td><td>模擬面試及回饋。</td></tr></tbody></table><p>初步評估免費。學費、院校申請費、TOPIK 報名、文件認證翻譯、簽證、住宿等第三方費用另計；開始前書面確認服務範圍與付款安排。</p>",
+    "wide": true,
+    "group": "g-service"
+   },
+   {
+    "id": "kad-svc2",
+    "tab": "service",
+    "region": "申請服務",
+    "title": "申請流程",
+    "desc": "",
+    "wide": true,
+    "steps": [
+     {
+      "label": "免費評估",
+      "key": "看<em>學歷與作品</em>",
+      "text": "學歷、成績、韓語和現有作品，先定路線。",
+      "tag": "先定方向"
+     },
+     {
+      "label": "選校",
+      "key": "對好<em>學系與門檻</em>",
+      "text": "列 5 所左右，核對實技、TOPIK 和截止日。",
+      "tag": "5 校起"
+     },
+     {
+      "label": "作品文書",
+      "key": "作品＋<em>學習計畫</em>",
+      "text": "整理作品集，修改自我介紹和學習計畫。",
+      "tag": "作品不代做"
+     },
+     {
+      "label": "遞交",
+      "key": "網申＋<em>郵寄文件</em>",
+      "text": "遞交、補件、安排面試或實技。",
+      "tag": "跟進結果"
+     },
+     {
+      "label": "入學",
+      "key": "簽證<em>與住宿</em>",
+      "text": "錄取後繳費、拿入學許可、辦簽證和住宿。",
+      "tag": "D-2 簽證"
+     }
+    ],
+    "group": "g-service"
+   },
+   {
+    "id": "kad-svc3",
+    "tab": "service",
+    "region": "申請服務",
+    "title": "相關服務",
+    "desc": "<p><a href=\"/zh/services/korea-transfer-application/\">韓國插班</a> · <a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/services/korea-masters-application/\">韓國碩士</a> · <a href=\"/zh/services/korea-exchange-support/\">韓國交換</a> · <a href=\"/zh/services/art-portfolio-coaching/\">作品輔導</a> · <a href=\"/zh/language-school-alliance/south-korea/\">韓國語校</a></p>",
+    "group": "g-service"
+   }
+  ]
+ }
+}
