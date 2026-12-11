@@ -132,14 +132,70 @@
    "免語言",
    "布大MOI",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">布里斯托大學 <i>University of Bristol</i></span><span class=\"ap-v tbd\">可爭取</span></p><p class=\"ap-en\">Medium of Instruction letter</p><div class=\"ap-tags\"><span>全英授課</span><span>授課語言證明</span><span>7 年內</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>條件</dt><dd class=ap-score>學位全程英文授課＋英文考核</dd><dt>證明</dt><dd class=ap-score>頒授院校出具授課語言證明</dd><dt>期限</dt><dd class=ap-score>學位頒授不超過 7 年</dd><dt>另一條路</dt><dd class=ap-yes>ECCTIS 英語能力聲明 C1 以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>雙學位只算外方那個，就要讓外方頒授院校出信，寫明整個課程英文授課和考核。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">布里斯托大學 <i>University of Bristol</i></span><span class=\"ap-v tbd\">看證明</span></p><p class=\"ap-en\">Medium of Instruction letter</p><div class=\"ap-tags\"><span>全英授課</span><span>頒授院校出證明</span><span>7 年內</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>條件</dt><dd class=ap-score>學位全程英文授課＋英文考核</dd><dt>證明</dt><dd class=ap-score>頒授學位的院校出授課語言證明</dd><dt>期限</dt><dd class=ap-score>按頒授年份計，不超過 7 年</dd><dt>學校保留</dt><dd class=ap-no>有疑慮仍可拒絕豁免</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>證明要蓋住整個學位，只蓋外方課程就會被拒。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
     },
-    "more": "<p>布里斯托大學語言要求頁說明：在任何國家全程以英語授課及考核的大學學歷，可憑頒授院校的官方授課語言證明滿足語言要求；學歷須在入學前 7 年內頒授；亦接受 ECCTIS 英語能力聲明達 C1 或以上；學校保留拒絕豁免的權利。</p><p class=\"cd-src\">來源：University of Bristol English language profile；核對日期 2026-12-11。以官方最新公布為準。</p>"
+    "more": "<p>布里斯托大學語言要求頁說明：在任何國家全程以英語授課及考核的大學學歷（不含交換年），可憑頒授院校的官方授課語言證明滿足要求；學歷有效期按頒授年份計，不超過 7 年；學校如對申請人英語能力有疑慮，可拒絕豁免。</p><p class=\"cd-src\">來源：University of Bristol English language profile；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "合辦卡點",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中外合作 4+0 <i>Sino-foreign 4+0 case</i></span><span class=\"ap-v no\">難豁免</span></p><p class=\"ap-en\">MOI covers partner modules only</p><div class=\"ap-tags\"><span>雙學位</span><span>中方中文課</span><span>外方非英國</span></div><div class=\"ap-g\"><b>真實拒信</b><dl><dt>拒因</dt><dd class=ap-no>證明只涵蓋外方院校教授的模塊</dd><dt>卡在</dt><dd class=ap-no>中方學位有中文授課課程（如思政）</dd><dt>中美合作</dt><dd class=ap-no>同樣被拒，關鍵不在合作國家</dd><dt>較易免</dt><dd class=ap-tbd>學位由英國大學頒發的中英合作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>雙學位、外方非英國大學的，別花時間爭授課語言證明，直接考雅思或報語言班。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
+    },
+    "more": "<p>2026 年 12 月 OTC 跟進個案：布里斯托大學授課碩士拒信寫明所交授課語言證明只涵蓋外方院校教授的模塊，未達英語條件。布大要求全程英文授課及考核並由頒授院校出證明，中方學位含中文授課課程即難以滿足。</p><p class=\"cd-src\">來源：OTC 個案；University of Bristol；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "英語國家",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">跨國合作學位 <i>TNE / partnership degree</i></span><span class=\"ap-v tbd\">看地點</span></p><p class=\"ap-en\">Completed in an English-speaking country</p><div class=\"ap-tags\"><span>兩年</span><span>英語國家名單</span><span>英國海外領地</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>可算</dt><dd class=ap-yes>英語國家讀完兩年跨國合作學位</dd><dt>也算</dt><dd class=ap-yes>本科兩年或碩士一年</dd><dt>必須</dt><dd class=ap-score>在英語國家名單內完成</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>人在國內讀的合辦項目，一般不靠這條免。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
+    },
+    "more": "<p>布里斯托大學語言要求頁列明：在英語國家完成本科兩年、碩士一年或兩年跨國合作學位，可滿足語言要求，學歷須在英語國家名單內完成。</p><p class=\"cd-src\">來源：University of Bristol English language profile；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "學歷認證",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英語能力聲明 <i>ECCTIS ELPS</i></span><span class=\"ap-v tbd\">可試</span></p><p class=\"ap-en\">English Language Proficiency Statement</p><div class=\"ap-tags\"><span>C1 以上</span><span>另付費</span><span>不保證</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>布大接受</dt><dd class=ap-yes>證明達 C1 或以上的聲明</dd><dt>風險</dt><dd class=ap-tbd>評估也可能被中文課程卡住</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>證明爭不到時可以加試這條，但主推仍是雅思或語言班。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
+    },
+    "more": "<p>布里斯托大學語言要求頁說明亦接受 ECCTIS 英語能力聲明，須證明程度達 C1 或以上。</p><p class=\"cd-src\">來源：University of Bristol English language profile；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "布大夥伴",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">布里斯托合作院校 <i>Global Transfer partners</i></span><span class=\"ap-v ok\">先查名單</span></p><p class=\"ap-en\">Global Transfer Programme</p><div class=\"ap-tags\"><span>內地 32 所</span><span>香港 2 所</span><span>升讀通道</span></div><div class=\"ap-g\"><b>名單節錄</b><dl><dt>內地</dt><dd class=ap-score>上海交大、中山、南開、天津、武大、西交、人大等</dd><dt>香港</dt><dd class=ap-score>港科大、港大</dd><dt>形式</dt><dd class=ap-score>如蘭州大學 3+1 升讀碩士</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>中方學校在名單上，先查有沒有專屬升讀通道和語言規定。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/international/global-transfer-programme/partners/"
+    },
+    "more": "<p>布里斯托大學轉學合作名單列出內地 32 所（如北航、北理工、中南、重慶、大連理工、哈工大深圳、華中科技、湖南、江南、吉林、南開、人大、上外、上海交大、四川大學匹茲堡學院、中山、天津、電子科大、武大、西交、西電等）及香港 2 所（港科大、港大）；部分院校有 3+1 升讀碩士項目。名單頁未說明合作院校學生是否另有英語安排。</p><p class=\"cd-src\">來源：University of Bristol Global Transfer Programme；核對日期 2026-12-11。以官方最新公布為準。</p>"
    }
   ],
   [
@@ -322,14 +378,14 @@
    "條件錄取",
    "語言班轉",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">語言班升讀 <i>Pre-sessional route</i></span><span class=\"ap-v ok\">常見做法</span></p><p class=\"ap-en\">Pre-sessional progression</p><div class=\"ap-tags\"><span>6 週</span><span>10 週</span><span>差 0.5 分</span></div><div class=\"ap-g\"><b>布大做法</b><dl><dt>無語言條件</dt><dd class=ap-yes>也可選 6 週語言班</dd><dt>有語言條件</dt><dd class=ap-score>按分數排不同長度課程</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>爭免語言失敗，就把語言班當保底，不耽誤入學。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">布大語言班 <i>Pre-sessional English</i></span><span class=\"ap-v ok\">最穩</span></p><p class=\"ap-en\">6-week · 10-week</p><div class=\"ap-tags\"><span>名額緊</span><span>考核過升讀</span><span>免費代報</span></div><div class=\"ap-g\"><b>布大做法</b><dl><dt>兩種班</dt><dd class=ap-score>6 週及 10 週，10 週分數線較低</dd><dt>A 級例子</dt><dd class=ap-fee>10 週雅思 6.5、單項 6；6 週 7.0、單項 6.5</dd><dt>考試</dt><dd class=ap-score>在校班須英國簽證認可雅思</dd><dt>OTC</dt><dd class=ap-yes>免費代報，只付學校學費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>免語言爭不到，最穩是報語言班；名額緊要盡早報，考核通過才升讀，不是自動。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://bristol.ac.uk/academic-language/study/pre-sessional/entry-requirements"
     },
-    "more": "<p>布里斯托大學語言班頁說明：已有直接入讀錄取、沒有語言條件的學生也可以考慮 6 週語言班作準備。</p><p class=\"cd-src\">來源：University of Bristol；核對日期 2026-12-11。以官方最新公布為準。</p>"
+    "more": "<p>布里斯托大學語言班入學要求頁列出 6 週及 10 週課程，按錄取信英語等級（A 至 G）對應分數，10 週班分數線一律較低；例如 A 級 10 週班雅思 6.5、各單項 6，6 週班 7.0、各單項 6.5；在校課程須英國簽證認可考試。完成語言班不等於自動升讀。</p><p class=\"cd-src\">來源：University of Bristol Pre-sessional；核對日期 2026-12-11。以官方最新公布為準。</p>"
    }
   ],
   [
