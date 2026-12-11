@@ -5,7 +5,7 @@ const C=require('./korea-language-courses.json');
 const tabOf=r=>/首爾/.test(r)?'seoul':/京畿|仁川/.test(r)?'capital':/釜山/.test(r)?'busan':'regional';
 const a={path:'/zh/language-school-alliance/south-korea/',name:'韓國語校',titleZh:'韓國語言學校｜學校目錄・免費代辦｜海外督導 OTC',
  summaryZh:`按地區比較韓國${g.schools.length}筆大學語學院與語言學校資料。附官方網站、中文介紹、申請流程及免費代辦。`,
- shareImageZh:'/assets/social/south-korea-language-schools-share-20261113.png',socialImageVersion:'v=20261113-share',socialImageWidth:1200,socialImageHeight:600,
+ shareImageZh:'/assets/social/south-korea-language-schools-share-20261211.png',socialImageVersion:'v=20261211-us-style',socialImageWidth:1200,socialImageHeight:600,
  programmes:g.schools.map((s,i)=>{const c=C[s.url];const facts=c?[['上課時間',c.time],['費用',c.fee],['簽證',c.visa]].filter(x=>x[1]).map(([h,t])=>h+'：'+t).join('；')+'。':'';
   let fee=c&&c.fee?c.fee.replace(/^費用：/,'').split('；')[0].replace(/學費\s*/g,''):'';if(!fee||/未列/.test(fee))fee='以官網為準';
   return {fee,id:'ks-'+(i+1),subject:tabOf(s.region),status:'check',region:s.city,badge:s.type==='語言學校'?'語言學校':'大學附設',code:s.nameZh||s.name,title:s.nameZh?s.name:'',
