@@ -210,6 +210,24 @@
    },
    {
     "tab": "en",
+    "id": "lsa-au-uni",
+    "region": "大洋洲",
+    "badge": "英語",
+    "title": "澳洲語言班",
+    "chips": [
+     "14 所",
+     "悉大",
+     "昆大"
+    ],
+    "desc": "<p>悉尼大學、昆士蘭大學等 14 所澳洲大學直升語言班，列週數、學費與入學分數。</p><p class=\"cd-note\"><b>適合</b>雅思未達標、想讀語言班直升澳洲大學的學生。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-university-english/"
+    },
+    "group": "oc"
+   },
+   {
+    "tab": "en",
     "id": "lsa-australia",
     "region": "大洋洲",
     "badge": "英語",
