@@ -2,6 +2,7 @@
 module.exports=async function handler(req,res){
  const {identity,assertSameOrigin,fail}=await import('../lib/client-auth.mjs');
  const {sql}=await import('../lib/client-portal.mjs');
+ if(req.query?.german==='1'){const {germanVoiceHandler}=await import('../lib/german-voice.mjs');return germanVoiceHandler({identity,assertSameOrigin,fail,sql})(req,res);}
  if(req.query?.deviceTest==='1'){const {deviceTestHandler}=await import('../lib/interview-device-test.mjs');return deviceTestHandler({identity,assertSameOrigin,fail,sql})(req,res);}
  if(req.query?.translate==='1'){
   const {translationHandler}=await import('../lib/interview-translate.mjs');return translationHandler({identity,assertSameOrigin,fail,sql})(req,res);
