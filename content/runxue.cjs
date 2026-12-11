@@ -10,7 +10,7 @@ module.exports = () => {
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '潤學路線', subtitle: '七類出國路線，每張卡連到一條完整路線的專頁；按頁籤篩選，或搜尋國家、職業。',
+    title: '潤學路線', subtitle: '八類出國路線，每張卡連到一條完整路線的專頁；按頁籤篩選，或搜尋國家、職業。',
     searchPlaceholder: '搜尋德國、木工、打工度假', groupTitle: '全部路線',
     tabs, tipLabel: '先說清楚', tip: '每條路都要真本事：語言、證書、工作經驗缺一不可；OTC 幫你規劃和準備材料，不包崗位、不包簽證和居留，交錢包移民的千萬別信。',
     cards
