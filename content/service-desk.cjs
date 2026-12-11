@@ -57,6 +57,7 @@ const groups=[
       ["歐洲讀博","/zh/services/europe-phd/","歐洲 31 國 145 所大學博士：英國全獎、荷蘭北歐受僱、德國免學費、法意西獎學金，按國家分組。"],
       ["受薪博士","/zh/services/europe-funded-phd/","歐洲 13 個全英語受薪博士：ISTA、EMBL、EPFL、荷蘭、挪威等，按國家分組。"],
       ["日本讀研","/zh/services/japan-graduate-application/","修士與研究生路線、研究科與導師、研究計畫及出願準備。"],
+      ["美研申請","/zh/services/us-masters-application/","美國授課碩士：第二輪截止、雅思 7.0／7.5 門檻、12 所名校英語要求。"],
       ["港碩申請","/zh/services/hong-kong-taught-masters/","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],
       ["韓國碩士","/zh/services/korea-masters-application/","選校、入學要求、學費與獎學金；合作院校免費代辦。"],
       ["中東碩士","/zh/services/middle-east-masters/","沙特、阿聯、卡塔爾、埃及、約旦、摩洛哥碩士：全額獎學金、阿語碩士、學費與要求。"],
