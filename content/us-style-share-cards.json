@@ -275,6 +275,20 @@
   ]
  },
  {
+  "route": "/zh/services/taiwan-exchange-support/",
+  "slug": "taiwan-exchange-support",
+  "head": "台灣交換",
+  "en": "Taiwan Exchange Support",
+  "items": ["十一校比較", "入臺許可", "選課學分"]
+ },
+ {
+  "route": "/zh/services/middle-east-masters/",
+  "slug": "middle-east-masters",
+  "head": "中東碩士",
+  "en": "Middle East Master's",
+  "items": ["全額獎學金", "阿語碩士", "學費要求"]
+ },
+ {
   "route": "/zh/services/korea-exchange-support/",
   "slug": "korea-exchange-support",
   "head": "韓國交換",

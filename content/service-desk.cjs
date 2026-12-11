@@ -58,6 +58,7 @@ const groups=[
       ["日本讀研","/zh/services/japan-graduate-application/","修士與研究生路線、研究科與導師、研究計畫及出願準備。"],
       ["港碩申請","/zh/services/hong-kong-taught-masters/","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],
       ["韓國碩士","/zh/services/korea-masters-application/","選校、入學要求、學費與獎學金；合作院校免費代辦。"],
+      ["中東碩士","/zh/services/middle-east-masters/","沙特、阿聯、卡塔爾、埃及、約旦、摩洛哥碩士：全額獎學金、阿語碩士、學費與要求。"],
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
       ["傳播研所","/zh/services/taiwan-communication-graduate-exam/","台灣傳播研究所考科拆解、時事申論練習與資料審查準備。"],
       ["藝史院校","/zh/services/art-history-masters-schools/","藝術史與視覺文化碩士院校集錦：英國、北美、歐洲、港新台、澳紐 93 個項目。"],
@@ -104,6 +105,7 @@ const groups=[
       ["藝術駐村","/zh/services/art-study-residency/","14國藝術短課、自費及徵選駐村；按國家查看資格、費用與申請安排。"],
       ["歐洲交換","/zh/services/europe-exchange-support/","交換選校、選課、學分、均分與升碩銜接。"],
       ["韓國交換","/zh/services/korea-exchange-support/","韓國交換選校、課程語言、學分與行前準備。"],
+      ["台灣交換","/zh/services/taiwan-exchange-support/","陸港澳學生赴台交換研修：11 校比較、入臺許可、學分與費用。"],
       ["美高交換","/zh/us-high-school-exchange-support/","交換項目、申請條件及文件準備。"],
       ["訪問學者","/zh/services/visiting-scholar-support/","項目與導師、研究計劃、訪問邀請及醫學觀摩申請支援。"]
     ]]

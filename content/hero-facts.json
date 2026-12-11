@@ -5738,6 +5738,23 @@
    "note": "初評免費"
   }
  ],
+ "/zh/services/taiwan-exchange-support/": [
+  {"tab": "routes", "value": "交換途徑", "count": "3 項", "note": "校際交換、自費訪問、陸生現況"},
+  {"tab": "select", "value": "交換選校", "count": "11 項", "note": "台北、新竹、南部、私立"},
+  {"tab": "apply", "value": "入臺手續", "count": "3 項", "note": "單次證、多次證、提名"},
+  {"tab": "courses", "value": "選課學分", "count": "3 項", "note": "中文授課、學分認可"},
+  {"tab": "cost", "value": "費用行前", "count": "3 項", "note": "學費、住宿、保險"},
+  {"tab": "service", "value": "申請服務", "count": "4 項", "note": "服務內容與收費"}
+ ],
+ "/zh/services/middle-east-masters/": [
+  {"tab": "routes", "value": "路線總覽", "count": "3 項", "note": "全獎理工、阿語碩士、自費"},
+  {"tab": "saudi", "value": "沙特院校", "count": "4 項", "note": "獎學金最多，留意年齡"},
+  {"tab": "uae", "value": "阿聯院校", "count": "3 項", "note": "哈利法全獎、沙迦自費"},
+  {"tab": "qatar", "value": "卡塔爾", "count": "2 項", "note": "海灣研究、伊斯蘭研究"},
+  {"tab": "naf", "value": "北非埃約", "count": "3 項", "note": "開羅、安曼、伊夫蘭"},
+  {"tab": "apply", "value": "申請要點", "count": "4 項", "note": "年齡、英語、時程、簽證"},
+  {"tab": "service", "value": "申請服務", "count": "4 項", "note": "服務內容與收費"}
+ ],
  "/zh/services/europe-exchange-support/": [
   {"tab": "routes", "value": "交換途徑", "count": "7 項", "note": "校際、自費、荷比法北歐"},
   {"tab": "apply", "value": "申請準備", "count": "3 項", "note": "資格、提名、文件"},
