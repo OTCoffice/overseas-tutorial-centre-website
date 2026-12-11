@@ -1606,6 +1606,39 @@
   ]
  },
  {
+  "route": "/zh/services/ireland-nurse/",
+  "slug": "ireland-nurse",
+  "head": "愛爾蘭護士\n認證到長居",
+  "en": "Ireland Nurse Pathway",
+  "items": [
+   "雅思 7 或 OET B",
+   "RCSI 適應考試",
+   "約兩年轉 Stamp 4"
+  ]
+ },
+ {
+  "route": "/zh/services/nz-nurse/",
+  "slug": "nz-nurse",
+  "head": "紐西蘭護士\n註冊到居留",
+  "en": "New Zealand Nurse Pathway",
+  "items": [
+   "雅思 7 或 OET B",
+   "理論＋實操考試",
+   "綠名單直接居留"
+  ]
+ },
+ {
+  "route": "/zh/services/nurse-abroad/",
+  "slug": "nurse-abroad",
+  "head": "護士出國\n七國怎麼選",
+  "en": "Nurses Abroad",
+  "items": [
+   "英愛紐一考三用",
+   "居留快慢對比",
+   "澳加中東德國"
+  ]
+ },
+ {
   "route": "/zh/services/uk-nurse/",
   "slug": "uk-nurse",
   "head": "英國護士\n考證到永居",
