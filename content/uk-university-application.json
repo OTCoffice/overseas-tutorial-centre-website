@@ -1,0 +1,784 @@
+{
+ "slug": "uk-university-application",
+ "name": "英國申請",
+ "sub": "英國本科、碩士申請｜除 G5 外免代辦費｜26 所大學學費與入學要求",
+ "summary": "英國大學申請：除 G5 外本科、碩士免代辦費；整理 26 所 QS 前 200 英國大學的國際生學費、中國學生均分要求和雅思托福，附五步申請流程。",
+ "summaryZh": "英國大學申請：除 G5 外免代辦費，26 所大學學費、均分與雅思一覽。",
+ "audience": "想讀英國本科或碩士的中國大陸、香港、台灣學生和家長。",
+ "items": [
+  [
+   "免代辦費",
+   "除 G5 全免。"
+  ],
+  [
+   "選校定檔",
+   "按均分排校。"
+  ],
+  [
+   "文書網申",
+   "代填你核對。"
+  ],
+  [
+   "錄取簽證",
+   "跟到拿 CAS。"
+  ]
+ ],
+ "materials": "本科成績單（均分）、在讀或畢業院校、雅思或托福成績（沒有也可以先評估）、預算和想讀的專業。",
+ "english": "UK UNIVERSITY APPLICATION",
+ "line": "Undergraduate & Master's Applications",
+ "related": "/zh/services/uk-top-up/",
+ "relatedName": "英國插班",
+ "feeScope": "除 G5（牛津、劍橋、帝國理工、倫敦大學學院、倫敦政經）外，英國大學申請不收代辦費；G5 按課程先書面報價。",
+ "thirdPartyCosts": "學校學費及訂金、學校申請費、語言考試、學生簽證費及醫療附加費由學生自付。",
+ "outcomes": "OTC 不保證錄取；學費、均分、語言要求以各校當年官網為準。",
+ "path": "/zh/services/uk-university-application/",
+ "titleZh": "英國大學申請｜除 G5 外免代辦費、26 所大學學費均分雅思一覽｜海外督導 OTC",
+ "shareImageZh": "/assets/social/uk-university-application-share-20261211.png",
+ "socialImageVersion": "v=20261211-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-11",
+ "intro": "整理 QS 2027 前 200 的 26 所英國大學（右上角「QS第N」為 QS 世界大學綜合排名）。學費是國際生授課型碩士起價，來自第三方整理，以官網為準；均分是中國大陸本科生申請碩士的要求，多數學校按本科院校分檔，點「官網 ↗」看名單。除 G5 外全部免代辦費。",
+ "groups": [
+  {
+   "id": "fee",
+   "label": "收費",
+   "desc": "免代辦費範圍",
+   "heroNote": "",
+   "anchor": "sec-fee"
+  },
+  {
+   "id": "g5",
+   "label": "G5名校",
+   "desc": "牛劍與倫敦三校",
+   "heroNote": "",
+   "anchor": "sec-g5"
+  },
+  {
+   "id": "ldn",
+   "label": "倫敦",
+   "desc": "G5 以外倫敦名校",
+   "heroNote": "",
+   "anchor": "sec-ldn"
+  },
+  {
+   "id": "eng",
+   "label": "英格蘭",
+   "desc": "羅素集團為主",
+   "heroNote": "",
+   "anchor": "sec-eng"
+  },
+  {
+   "id": "sco",
+   "label": "蘇威北愛",
+   "desc": "蘇格蘭、威爾斯、北愛",
+   "heroNote": "",
+   "anchor": "sec-sco"
+  },
+  {
+   "id": "flow",
+   "label": "流程",
+   "desc": "從評估到簽證",
+   "heroNote": "",
+   "anchor": "sec-flow"
+  },
+  {
+   "id": "faq",
+   "label": "常見問題",
+   "desc": "費用、雙非、雅思",
+   "heroNote": "",
+   "anchor": "sec-faq"
+  }
+ ],
+ "cards": [
+  [
+   "收費說明",
+   "免代辦費",
+   "英國",
+   "<p>除 G5 外，英國大學本科、碩士經 OTC 合作渠道遞交，不收代辦費；選校、文書修改、網申填表、拿錄取到簽證材料都包括在內。</p>",
+   {
+    "group": "fee",
+    "chips": [
+     "除G5外",
+     "本碩都免"
+    ]
+   }
+  ],
+  [
+   "收費說明",
+   "G5另報",
+   "倫敦・牛劍",
+   "<p>牛津、劍橋、帝國理工、倫敦大學學院、倫敦政經不在免費範圍，按課程和工作量先書面報價，客人確認後才開始。</p>",
+   {
+    "group": "fee",
+    "chips": [
+     "先報價",
+     "逐校確認"
+    ]
+   }
+  ],
+  [
+   "收費說明",
+   "專升本",
+   "英國",
+   "<p>3+1、2+2、專科或 HND 升讀英國學士最後一年，全部國家都免代辦費；可讀哪些學校看英國插班頁。</p>",
+   {
+    "group": "fee",
+    "chips": [
+     "全部免費",
+     "插讀大三"
+    ],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/uk-top-up/"
+    }
+   }
+  ],
+  [
+   "收費說明",
+   "自付費用",
+   "英國",
+   "<p>學生只付三類錢：學校學費（含錄取後的訂金）、學校申請費（多數碩士免或約 £50–£100，以官網為準）、學生簽證費和醫療附加費。</p>",
+   {
+    "group": "fee",
+    "chips": [
+     "學費",
+     "簽證費"
+    ]
+   }
+  ],
+  [
+   "G5名校",
+   "帝國理工",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "g5",
+    "zh": "帝國理工學院",
+    "en": "Imperial College London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£39,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "均分見官網；雅思 6.5 起（托福 92）",
+    "tag": "QS第2",
+    "href": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/entry-requirements/",
+    "id": "uk-m1"
+   }
+  ],
+  [
+   "G5名校",
+   "牛津大學",
+   "牛津",
+   "",
+   {
+    "mini": true,
+    "group": "g5",
+    "zh": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£33,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "一等或高 2:1；雅思 7.0（托福 100）",
+    "tag": "QS第4",
+    "href": "https://www.ox.ac.uk/admissions/graduate/applying-to-oxford/application-guide",
+    "id": "uk-m2"
+   }
+  ],
+  [
+   "G5名校",
+   "劍橋大學",
+   "劍橋",
+   "",
+   {
+    "mini": true,
+    "group": "g5",
+    "zh": "劍橋大學",
+    "en": "University of Cambridge",
+    "loc": "劍橋 Cambridge｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£30,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "一等或高 2:1；雅思 7.5（托福 110）",
+    "tag": "QS第6",
+    "href": "https://www.postgraduate.study.cam.ac.uk/application-process/entry-requirements",
+    "id": "uk-m3"
+   }
+  ],
+  [
+   "G5名校",
+   "倫敦大學",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "g5",
+    "zh": "倫敦大學學院",
+    "en": "University College London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£35,400 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "均分見官網；雅思 6.5 起（托福 92）",
+    "tag": "QS第8",
+    "href": "https://www.ucl.ac.uk/prospective-students/graduate/entry-requirements",
+    "id": "uk-m4"
+   }
+  ],
+  [
+   "G5名校",
+   "倫敦政治",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "g5",
+    "zh": "倫敦政治經濟學院",
+    "en": "London School of Economics",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£30,400 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "均分見官網；雅思 7.0（托福 100）",
+    "tag": "QS第62",
+    "href": "https://www.lse.ac.uk/study-at-lse/Graduate/Prospective-Students/Entry-requirements",
+    "id": "uk-m5"
+   }
+  ],
+  [
+   "倫敦院校",
+   "倫敦國王",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "ldn",
+    "zh": "倫敦國王學院",
+    "en": "King's College London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£27,300 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "2:1 等級，見國際生頁；雅思 6.5 起（托福 92）",
+    "tag": "QS第37",
+    "href": "https://www.kcl.ac.uk/study/postgraduate/apply/entry-requirements/international",
+    "id": "uk-m6"
+   }
+  ],
+  [
+   "倫敦院校",
+   "倫敦瑪麗",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "ldn",
+    "zh": "倫敦瑪麗女王大學",
+    "en": "Queen Mary University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "見中國入學頁；雅思 6.5 起（托福 92）",
+    "tag": "QS第103",
+    "href": "https://www.qmul.ac.uk/international-students/regions/east-asia/entry-requirements/mainland-china/",
+    "id": "uk-m7"
+   }
+  ],
+  [
+   "英格蘭",
+   "曼徹斯特",
+   "曼徹斯特",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "曼徹斯特大學",
+    "en": "University of Manchester",
+    "loc": "曼徹斯特 Manchester｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£28,900 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "均分 80 或 GPA 3.0；雅思 6.5 起（托福 90）",
+    "tag": "QS第40",
+    "href": "https://www.manchester.ac.uk/study/international/country-specific-information/china-mainland/entry-requirements/",
+    "id": "uk-m8"
+   }
+  ],
+  [
+   "英格蘭",
+   "布里斯托",
+   "布里斯托",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "布里斯托大學",
+    "en": "University of Bristol",
+    "loc": "布里斯托 Bristol｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 90）",
+    "tag": "QS第57",
+    "href": "https://www.bristol.ac.uk/international/countries/china/",
+    "id": "uk-m9"
+   }
+  ],
+  [
+   "英格蘭",
+   "華威大學",
+   "考文垂",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "華威大學",
+    "en": "University of Warwick",
+    "loc": "考文垂 Coventry｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£27,700 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 92）",
+    "tag": "QS第68",
+    "href": "https://warwick.ac.uk/study/international/countryinformation/china/",
+    "id": "uk-m10"
+   }
+  ],
+  [
+   "英格蘭",
+   "伯明翰大",
+   "伯明翰",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "伯明翰大學",
+    "en": "University of Birmingham",
+    "loc": "伯明翰 Birmingham｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,600 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "均分 75–85（按院校三類）；雅思 6.5 起（托福 88）",
+    "tag": "QS第68",
+    "href": "https://www.birmingham.ac.uk/study/international/country/china",
+    "id": "uk-m11"
+   }
+  ],
+  [
+   "英格蘭",
+   "利茲大學",
+   "利茲",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "利茲大學",
+    "en": "University of Leeds",
+    "loc": "利茲 Leeds｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£27,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "商學院均分 75–80；按院校名單；雅思 6.5 起（托福 92）",
+    "tag": "QS第77",
+    "href": "https://www.leeds.ac.uk/international-applying/doc/accepted-chinese-institutions-postgraduate-admissions",
+    "id": "uk-m12"
+   }
+  ],
+  [
+   "英格蘭",
+   "謝菲爾德",
+   "謝菲爾德",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "謝菲爾德大學",
+    "en": "University of Sheffield",
+    "loc": "謝菲爾德 Sheffield｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,320 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 88）",
+    "tag": "QS第82",
+    "href": "https://www.sheffield.ac.uk/international/entry-requirements/china/ranking-list",
+    "id": "uk-m13"
+   }
+  ],
+  [
+   "英格蘭",
+   "杜倫大學",
+   "杜倫",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "杜倫大學",
+    "en": "Durham University",
+    "loc": "杜倫 Durham｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£27,500 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "偏好名校，見中國入學頁；雅思 6.5 起（托福 92）",
+    "tag": "QS第85",
+    "href": "https://www.durham.ac.uk/study/international/regional-pages/mainland-china-/",
+    "id": "uk-m14"
+   }
+  ],
+  [
+   "英格蘭",
+   "諾丁漢大",
+   "諾丁漢",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "諾丁漢大學",
+    "en": "University of Nottingham",
+    "loc": "諾丁漢 Nottingham｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£25,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 87）",
+    "tag": "QS第97",
+    "href": "https://www.nottingham.ac.uk/studywithus/international-applicants/countries/china.aspx",
+    "id": "uk-m15"
+   }
+  ],
+  [
+   "英格蘭",
+   "南安普敦",
+   "南安普敦",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "南安普敦大學",
+    "en": "University of Southampton",
+    "loc": "南安普敦 Southampton｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "均分 70–83（按院校分級）；雅思 6.5 起（托福 92）",
+    "tag": "QS第111",
+    "href": "https://www.southampton.ac.uk/international/entry-qualification-equivalencies/china",
+    "id": "uk-m16"
+   }
+  ],
+  [
+   "英格蘭",
+   "巴斯大學",
+   "巴斯",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "巴斯大學",
+    "en": "University of Bath",
+    "loc": "巴斯 Bath｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£27,500 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 90）",
+    "tag": "QS第125",
+    "href": "https://www.bath.ac.uk/topics/china/",
+    "id": "uk-m17"
+   }
+  ],
+  [
+   "英格蘭",
+   "埃克塞特",
+   "埃克塞特",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "埃克塞特大學",
+    "en": "University of Exeter",
+    "loc": "埃克塞特 Exeter｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,300 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 90）",
+    "tag": "QS第136",
+    "href": "https://www.exeter.ac.uk/study/international/countries/china/",
+    "id": "uk-m18"
+   }
+  ],
+  [
+   "英格蘭",
+   "利物浦大",
+   "利物浦",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "利物浦大學",
+    "en": "University of Liverpool",
+    "loc": "利物浦 Liverpool｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£28,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 88）",
+    "tag": "QS第139",
+    "href": "https://www.liverpool.ac.uk/study/international/countries/china/",
+    "id": "uk-m19"
+   }
+  ],
+  [
+   "英格蘭",
+   "紐卡斯爾",
+   "紐卡斯爾",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "紐卡斯爾大學",
+    "en": "Newcastle University",
+    "loc": "紐卡斯爾 Newcastle｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£25,900 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 90）",
+    "tag": "QS第149",
+    "href": "https://www.ncl.ac.uk/international/country/china/",
+    "id": "uk-m20"
+   }
+  ],
+  [
+   "英格蘭",
+   "蘭卡斯特",
+   "蘭卡斯特",
+   "",
+   {
+    "mini": true,
+    "group": "eng",
+    "zh": "蘭卡斯特大學",
+    "en": "Lancaster University",
+    "loc": "蘭卡斯特 Lancaster｜英格蘭 England",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£25,000 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 87）",
+    "tag": "QS第164",
+    "href": "https://www.lancaster.ac.uk/study/international-students/country/china/",
+    "id": "uk-m21"
+   }
+  ],
+  [
+   "蘇威北愛",
+   "愛丁堡大",
+   "愛丁堡",
+   "",
+   {
+    "mini": true,
+    "group": "sco",
+    "zh": "愛丁堡大學",
+    "en": "University of Edinburgh",
+    "loc": "愛丁堡 Edinburgh｜蘇格蘭 Scotland",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£30,100 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "均分 80–85（分 A–D 檔）；雅思 6.5 起（托福 92）",
+    "tag": "QS第35",
+    "href": "https://www.ed.ac.uk/studying/international/postgraduate-entry/asia/china",
+    "id": "uk-m22"
+   }
+  ],
+  [
+   "蘇威北愛",
+   "格拉斯哥",
+   "格拉斯哥",
+   "",
+   {
+    "mini": true,
+    "group": "sco",
+    "zh": "格拉斯哥大學",
+    "en": "University of Glasgow",
+    "loc": "格拉斯哥 Glasgow｜蘇格蘭 Scotland",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,460 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 90）",
+    "tag": "QS第80",
+    "href": "https://www.gla.ac.uk/international/country/china/",
+    "id": "uk-m23"
+   }
+  ],
+  [
+   "蘇威北愛",
+   "聖安德魯",
+   "聖安德魯斯",
+   "",
+   {
+    "mini": true,
+    "group": "sco",
+    "zh": "聖安德魯斯大學",
+    "en": "University of St Andrews",
+    "loc": "聖安德魯斯 St Andrews｜蘇格蘭 Scotland",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "£26,700 起／年（第三方）",
+    "len": "碩士 1 年",
+    "req": "見國際生頁；雅思 7.0 起（托福 100）",
+    "tag": "QS第115",
+    "href": "https://www.st-andrews.ac.uk/study/international/china/",
+    "id": "uk-m24"
+   }
+  ],
+  [
+   "蘇威北愛",
+   "貝爾法斯",
+   "貝爾法斯特",
+   "",
+   {
+    "mini": true,
+    "group": "sco",
+    "zh": "貝爾法斯特女王大學",
+    "en": "Queen's University Belfast",
+    "loc": "貝爾法斯特 Belfast｜北愛爾蘭 Northern Ireland",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "以官網為準",
+    "len": "碩士 1 年",
+    "req": "均分 75–85（按院校三級）；雅思 6.5 起（托福 90）",
+    "tag": "QS第174",
+    "href": "https://www.qub.ac.uk/china/en/study/applying-to-queens/entry-requirements",
+    "id": "uk-m25"
+   }
+  ],
+  [
+   "蘇威北愛",
+   "卡迪夫大",
+   "卡迪夫",
+   "",
+   {
+    "mini": true,
+    "group": "sco",
+    "zh": "卡迪夫大學",
+    "en": "Cardiff University",
+    "loc": "卡迪夫 Cardiff｜威爾斯 Wales",
+    "prog": "授課型碩士 MA／MSc；本科經預科或 A-level",
+    "fee": "以官網為準",
+    "len": "碩士 1 年",
+    "req": "按院校名單；雅思 6.5 起（托福 90）",
+    "tag": "QS第179",
+    "href": "https://www.cardiff.ac.uk/study/international/countries/china",
+    "id": "uk-m26"
+   }
+  ],
+  [
+   "申請流程",
+   "五步申請",
+   "英國",
+   "<p class=\"ap-hl\"><b>一句話：</b>碩士最好提前一年開始；熱門課程滾動錄取，越早交越好。</p>",
+   {
+    "group": "flow",
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "免費評估",
+      "key": "看均分<em>定檔次</em>",
+      "text": "成績單、本科院校、語言成績、預算，先排好衝刺、主申、保底。",
+      "tag": "私信評估"
+     },
+     {
+      "label": "選校定案",
+      "key": "每人<em>5–8 所</em>",
+      "text": "按院校名單和均分線篩課程，列截止日和學費。",
+      "tag": "免費選校"
+     },
+     {
+      "label": "文書推薦",
+      "key": "個人陳述<em>一校一改</em>",
+      "text": "OTC 起草修改，推薦人自己找，OTC 擬稿、推薦人簽名。",
+      "tag": "文書修改"
+     },
+     {
+      "label": "網申遞交",
+      "key": "代填表格<em>你核對</em>",
+      "text": "OTC 先填好各校網申，客人核對後簽名提交，跟進面試補件。",
+      "tag": "網申代填"
+     },
+     {
+      "label": "錄取簽證",
+      "key": "交訂金<em>拿 CAS</em>",
+      "text": "比較錄取、交訂金、滿足條件拿 CAS，準備學生簽證。",
+      "tag": "簽證材料"
+     }
+    ]
+   }
+  ],
+  [
+   "申請流程",
+   "本科路線",
+   "英國",
+   "<p>國內高中生讀英國本科，常見三條路：國際高中 A-level 直申；讀一年大學預科；部分學校接受高考成績（如伯明翰、利茲列明分數要求）。G5 以外本科同樣免代辦費。</p>",
+   {
+    "group": "flow",
+    "chips": [
+     "A-level",
+     "預科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.birmingham.ac.uk/study/international/country/china"
+    }
+   }
+  ],
+  [
+   "申請流程",
+   "碩士時間",
+   "英國",
+   "<p>英國授課型碩士多數 9 月入學、讀 1 年；申請通常前一年 9–10 月開放，熱門商科、計算機名額滿就關，建議 10–12 月前交。</p>",
+   {
+    "group": "flow",
+    "chips": [
+     "9 月入學",
+     "讀 1 年"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "真的免費",
+   "英國",
+   "<p>是。OTC 是學校的合作代理，佣金由學校付，所以除 G5 外不向學生收代辦費；學費直接交給學校，價錢和自己申請一樣。</p>",
+   {
+    "group": "faq",
+    "chips": [
+     "學校付佣",
+     "學費不加"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "雙非可申",
+   "英國",
+   "<p>可以。不少英國大學按院校名單分檔，雙非院校均分要求通常比 985、211 高 5–10 分；具體看每所學校的名單。</p>",
+   {
+    "group": "faq",
+    "chips": [
+     "看名單",
+     "分數更高"
+    ]
+   }
+  ],
+  [
+   "常見問題",
+   "雅思不夠",
+   "英國",
+   "<p>雅思差 0.5–1 分，可先拿有條件錄取，再讀學校的語言班（pre-sessional）銜接，讀完達標直接入學。</p>",
+   {
+    "group": "faq",
+    "chips": [
+     "語言班",
+     "有條件"
+    ]
+   }
+  ]
+ ]
+}

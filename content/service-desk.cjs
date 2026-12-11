@@ -29,6 +29,7 @@ const groups=[
     ]],
     ["university-admissions","本科轉學",[
       ["韓國本科","/zh/services/korea-undergraduate-application/","TOPIK、免語言學部與預錄取，選校與申請材料。"],
+      ["英國申請","/zh/services/uk-university-application/","英國本科、碩士申請：除 G5 外免代辦費，26 所大學學費、均分與雅思一覽。"],
       ["英國插班","/zh/services/uk-top-up/","讀英國本科大二或最後一年：3+1／2+2、專科、HND 升英國學士，按商科、會計、計算機比較。"],
       ["澳洲升本","/zh/services/australia-top-up/","大專插讀澳洲學士：大學及私立學院學分減免，按商科、IT、設計比較。"],
       ["專科出國","/zh/services/diploma-to-degree-abroad/","專科在讀或畢業：英國 Top-up、韓國插班、澳洲學分減免，打工上限與畢業簽證。"],
@@ -149,7 +150,7 @@ const groups=[
       ["攝影選科","/zh/services/a-level-photography-uk-degrees/","保留 A-level 攝影：五大洲名校與藝術院校的藝術、設計、傳媒、影視本科要求與選科組合。"],
       ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
       ["商業英語","/zh/services/business-english-study-support/","每週學習計劃、商業寫作與簡報練習。"],
-      ["德語課程","/zh/services/german-course/","AI 語音分級練習，中文講解與德語對話。"],
+      ["德語課程","德語課程","AI 語音分級練習，中文講解與德語對話。"],
       ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
       ["TOPIK報考","/zh/services/topik-registration/","香港考評局 TOPIK 機考報名、2027 日程、備考方法；可協助報名或代報名。"],
       ["法語輔導","/zh/services/french-tutoring/","DELF、DALF、TCF、TEF 備考，文法、口說、寫作一對一；先評估，後報價。"],
