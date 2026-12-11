@@ -100,6 +100,10 @@
   ],
   "buildCommand": "node scripts/build-interview-workflow.mjs",
   "functions": {
+    "api/study-helper.js": {
+      "maxDuration": 300,
+      "includeFiles": "apps/english-four-skills-check/content.js"
+    },
     "api/interview-deadline.js": {
       "experimentalTriggers": [
         {
@@ -115,6 +119,14 @@
     {
       "source": "/api/client-account/",
       "destination": "/api/client-auth/?path=account"
+    },
+    {
+      "source": "/api/client-diagnostic/",
+      "destination": "/api/study-helper/?diagnostic=1"
+    },
+    {
+      "source": "/api/client-diagnostic",
+      "destination": "/api/study-helper?diagnostic=1"
     },
     {
       "source": "/api/client-training/",
