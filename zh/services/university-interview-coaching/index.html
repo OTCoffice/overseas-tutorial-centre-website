@@ -92,6 +92,11 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -132,7 +137,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-head"><h2>入學面試</h2><p>大學入學面試、Kira 限時錄影與書面補充申請準備：整理真實經歷、練習作答、模擬面試及回饋。由招生部按院校要求安排。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="mock">模擬面試</button><button type="button" class="cd-tab" data-tab="overview">概況</button><button type="button" class="cd-tab" data-tab="cost">費用服務</button><button type="button" class="cd-tab" data-tab="apply">申請材料</button><input class="cd-search" type="search" placeholder="搜尋關鍵詞" aria-label="搜尋"></div>
 
-<div class="cd-grouphead">全部要點<span><span class="cd-count">17</span> 項</span></div>
+<div class="cd-grouphead">全部要點<span><span class="cd-count">18</span> 項</span></div>
 <div class="cd-grid"><article class="cd-card" data-tab="mock" id="mock-hku-slp">
 <div class="cd-top"><span class="cd-region">香港</span><span class="cd-badge">例子</span></div>
 <h3>港大言語</h3>
@@ -141,6 +146,15 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <template class="cd-more"><p><strong>中文摘要（非官方翻譯）</strong></p><ul><li>課程：香港大學言語病理學理學士 BSc(SLP)，JUPAS 編號 JS6157，前稱言語及聽覺科學理學士，全日制五年。</li><li>錄取：JUPAS 與非聯招申請人均按學業成績及面試表現甄選；入圍者由學系以電郵或電話通知面試安排。</li><li>獲邀面試不代表錄取機會；面試讓評審了解申請人的個人特質及對課程的興趣。</li><li>港大國際及其他學歷申請人的面試時間表列明 BSc(SLP) 由 2026 年 12 月起安排。</li><li>課程涵蓋醫學、心理學、中英語言學及聽覺科學，並包括逾 300 小時督導下的臨床接觸。</li></ul><p>來源：港大教育學院 BSc(SLP) FAQ 及 Admissions 頁、港大招生處面試時間表、課程介紹資料。核對日期：2026年12月4日；以面試通知為準。</p></template>
 
 <div class="cd-btns"><a class="cd-p" href="https://web.edu.hku.hk/programme/bsslp_6157/faq" rel="noopener" target="_blank">官方說明</a></div>
+</article>
+<article class="cd-card" data-tab="mock" id="mock-hkmu-bsb">
+<div class="cd-top"><span class="cd-region">香港</span><span class="cd-badge">例子</span></div>
+<h3>都大生醫</h3>
+<div class="cd-chips"><span>英文面試</span></div>
+<div class="cd-desc"><p>都會大學生物醫學及生物科技榮譽理學士（Bachelor of Science with Honours in Biomedical Sciences and Biotechnology），課程以英語授課，高年級入學（Senior Year Entry）編號 BSCHLSJS。</p><p>模擬時按常見題目設計：一分鐘英文自我介紹、為何選這科、冇相關背景點解想讀、最難忘的一次實驗、將來想做的工作，再按自我介紹內容追問。</p></div>
+<template class="cd-more"><p><strong>中文摘要（非官方翻譯）</strong></p><ul><li>課程：香港都會大學生物醫學及生物科技榮譽理學士，理工學院開辦，英語授課。</li><li>入學編號：聯招一年級 JS9732；非聯招一年級 BSCHLSJ1；高年級入學 BSCHLSJS。</li><li>都大說明學士課程一般需要面試；高年級申請按先到先審處理，本地申請費 HK$300。</li><li>常見題目整理自過往考生分享，非官方資料，以面試通知為準。</li></ul><p>來源：都大入學處課程頁及常見問題。核對日期：2026年12月11日。</p></template>
+
+<div class="cd-btns"><a class="cd-p" href="https://admissions.hkmu.edu.hk/?p=68690" rel="noopener" target="_blank">官方說明</a></div>
 </article>
 <article class="cd-card" data-tab="mock" id="mock-intake">
 <div class="cd-top"><span class="cd-region">全部院校</span><span class="cd-badge">1</span></div>
@@ -221,7 +235,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-desc"><p>模擬面試套餐一般包括：初談及面試通知核對、經歷提綱、課程題庫、兩輪全真模擬、一次小組討論練習（如適用）、書面回饋及面試前答疑。套餐費用見<a href="#fees">費用</a>；增加模擬次數或院校另行報價。</p></div>
 
 <div class="cd-note"><b>提醒：</b>不代寫背誦答案，不保證錄取；面試結果由院校決定。</div>
-<div class="cd-btns"><a class="cd-p" href="https://buy.stripe.com/3cI9ATfQWf7Sa8daKE2cg05" rel="noopener" target="_blank">付款</a></div><p class="otc-pay-note" style="margin:6px 0 0;font-size:12px;line-height:1.6;color:#74333a">付款前請先下載閱讀<a href="/downloads/otc-confidentiality-undertaking.pdf" download style="color:#74333a;font-weight:700">《資料保密承諾》</a>，填妥簽名後回傳 office@overseasuk.com｜<a href="/zh/confidentiality/" style="color:#74333a">說明</a></p>
+<div class="cd-btns"><a class="cd-p" href="https://buy.stripe.com/3cI9ATfQWf7Sa8daKE2cg05" rel="noopener" target="_blank">付款</a></div>
 </article>
 <article class="cd-card" data-tab="cost" id="scope">
 <div class="cd-top"><span class="cd-region">入學面試</span><span class="cd-badge">01</span></div>
@@ -272,7 +286,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-top"><span class="cd-region">入學面試</span><span class="cd-badge">06</span></div>
 <h3>費用</h3>
 
-<div class="cd-desc"><div class="table-wrap"><table><thead><tr><th>項目</th><th>安排</th></tr></thead><tbody><tr><td>初步查詢</td><td>免費了解需求，確認可承接範圍及時間。</td></tr><tr><td>正式輔導</td><td>按院校數量、準備形式、模擬次數、材料篇幅與回饋範圍書面報價；確認並完成付款後開始詳細審閱及輔導。</td></tr><tr><td>模擬面試套餐</td><td><b>HK$2,800</b>：初談、經歷提綱、課程題庫、兩輪全真模擬、小組討論練習（如適用）及書面回饋。經 OTC 公司 Stripe 帳戶收款，付款後寄電郵收據。<br><a class="btn" style="display:inline-block;margin-top:8px;padding:7px 16px;background:#b5272d;color:#fff;border-radius:5px;font-weight:700;text-decoration:none" href="https://buy.stripe.com/3cI9ATfQWf7Sa8daKE2cg05" target="_blank" rel="noopener">付款 HK$2,800</a></td></tr><tr><td>其他支出</td><td>院校及平台申請費、翻譯認證、額外文書修改或新增課次另列。免費代辦如適用，不代表本項輔導自動免費；已包含的項目會在委託中說明。</td></tr></tbody></table></div><p class="otc-pay-note" style="margin:6px 0 0;font-size:12px;line-height:1.6;color:#74333a">付款前請先下載閱讀<a href="/downloads/otc-confidentiality-undertaking.pdf" download style="color:#74333a;font-weight:700">《資料保密承諾》</a>，填妥簽名後回傳 office@overseasuk.com｜<a href="/zh/confidentiality/" style="color:#74333a">說明</a></p></div>
+<div class="cd-desc"><div class="table-wrap"><table><thead><tr><th>項目</th><th>安排</th></tr></thead><tbody><tr><td>初步查詢</td><td>免費了解需求，確認可承接範圍及時間。</td></tr><tr><td>正式輔導</td><td>按院校數量、準備形式、模擬次數、材料篇幅與回饋範圍書面報價；確認並完成付款後開始詳細審閱及輔導。</td></tr><tr><td>模擬面試套餐</td><td><b>HK$2,800</b>：初談、經歷提綱、課程題庫、兩輪全真模擬、小組討論練習（如適用）及書面回饋。經 OTC 公司 Stripe 帳戶收款，付款後寄電郵收據。<br><a class="btn" style="display:inline-block;margin-top:8px;padding:7px 16px;background:#b5272d;color:#fff;border-radius:5px;font-weight:700;text-decoration:none" href="https://buy.stripe.com/3cI9ATfQWf7Sa8daKE2cg05" target="_blank" rel="noopener">付款 HK$2,800</a></td></tr><tr><td>其他支出</td><td>院校及平台申請費、翻譯認證、額外文書修改或新增課次另列。免費代辦如適用，不代表本項輔導自動免費；已包含的項目會在委託中說明。</td></tr></tbody></table></div></div>
 
 <div class="cd-note"><b>提醒：</b>開始前書面確認總額、課次或修改輪次、交付時間、付款、取消與退款安排。</div>
 
@@ -288,7 +302,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
-</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
+</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261130b" defer></script>
 <nav class="interview-related" aria-label="相關服務"><h2>相關服務</h2><a href="/zh/services/personal-statement-support/">個人陳述與申請文書</a><a href="/zh/services/university-application-advisory/">大學申請</a></nav></main>
 
     <div class="page-utility-bar" data-page-share>
