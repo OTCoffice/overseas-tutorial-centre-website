@@ -1661,6 +1661,105 @@
   ]
  },
  {
+  "route": "/zh/immigration-alliance/australia/",
+  "slug": "immigration-alliance-australia",
+  "head": "澳洲移民政策\n雇主擔保到永居",
+  "en": "Australia Immigration Routes",
+  "items": [
+   "雇主擔保・技術移民",
+   "留學轉工・短期工作",
+   "人才投資・家庭團聚"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/canada/",
+  "slug": "immigration-alliance-canada",
+  "head": "加拿大移民政策\n快速移民・省提名",
+  "en": "Canada Immigration Routes",
+  "items": [
+   "快速移民・省區項目",
+   "工作許可・留學轉移",
+   "創業自雇・家庭團聚"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/france/",
+  "slug": "immigration-alliance-france",
+  "head": "法國移民政策\n人才護照到定居",
+  "en": "France Immigration Routes",
+  "items": [
+   "人才護照・工作居留",
+   "留學轉工・家庭定居",
+   "人才護照四年居留"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/ireland/",
+  "slug": "immigration-alliance-ireland",
+  "head": "愛爾蘭移民政策\n關鍵技能到長居",
+  "en": "Ireland Immigration Routes",
+  "items": [
+   "工作許可・留學轉工",
+   "創業其他・家庭定居",
+   "Stamp 4 長居"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/italy/",
+  "slug": "immigration-alliance-italy",
+  "head": "義大利移民政策\n數字遊民・自僱",
+  "en": "Italy Immigration Routes",
+  "items": [
+   "工作簽證・居留簽證",
+   "投資創業・留學",
+   "家庭定居"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/singapore/",
+  "slug": "immigration-alliance-singapore",
+  "head": "新加坡移民政策\n就業准證到永居",
+  "en": "Singapore Immigration Routes",
+  "items": [
+   "工作准證・人才創業",
+   "留學實習・家屬永居",
+   "COMPASS 評分"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/spain/",
+  "slug": "immigration-alliance-spain",
+  "head": "西班牙移民政策\n數字遊民到長居",
+  "en": "Spain Immigration Routes",
+  "items": [
+   "居留簽證・工作簽證",
+   "留學轉工・紮根定居",
+   "歐盟長居銜接"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/uk/",
+  "slug": "immigration-alliance-uk",
+  "head": "英國移民政策\n工簽到永居入籍",
+  "en": "UK Immigration Routes",
+  "items": [
+   "工作簽證・人才創業",
+   "短期打工・留學轉工",
+   "家庭團聚・定居入籍"
+  ]
+ },
+ {
+  "route": "/zh/immigration-alliance/usa/",
+  "slug": "immigration-alliance-usa",
+  "head": "美國移民政策\n工簽到綠卡",
+  "en": "USA Immigration Routes",
+  "items": [
+   "工作簽證・留學轉工",
+   "職業綠卡・投資創業",
+   "家庭團聚・其他路線"
+  ]
+ },
+ {
   "route": "/zh/services/uk-nurse/",
   "slug": "uk-nurse",
   "head": "英國護士\n考證到永居",
