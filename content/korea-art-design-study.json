@@ -1,8 +1,8 @@
 {
  "slug": "korea-art-design-study",
  "path": "/zh/services/korea-art-design-study/",
- "titleZh": "韓國設計｜弘益、國民、首爾大、中央大等 15 所設計藝術院校：本科、插班、碩士作品集與 TOPIK｜海外督導 OTC",
- "summaryZh": "韓國設計與藝術留學：弘益、國民、首爾大學、梨花、中央、建國等 15 所院校的學費、TOPIK 與作品集要求，本科、插班、碩士、交換四條路線，以及 OTC 申請與作品集輔導收費。",
+ "titleZh": "韓國設計｜弘益、國民、首爾大、中央大等 16 所設計藝術院校：本科、插班、碩士作品集與 TOPIK｜海外督導 OTC",
+ "summaryZh": "韓國設計與藝術留學：弘益、國民、首爾大學、梨花、中央、建國等 16 所院校的學費、TOPIK 與作品集要求，本科、插班、碩士、交換四條路線，以及 OTC 申請與作品集輔導收費。",
  "socialImageVersion": "v=20261211-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
@@ -48,13 +48,8 @@
    },
    {
     "id": "seoul",
-    "label": "首爾名校",
-    "desc": "綜合大學設計學院"
-   },
-   {
-    "id": "seoul2",
-    "label": "更多選擇",
-    "desc": "傳媒影視、女校、國立、動漫"
+    "label": "設計強校",
+    "desc": "綜合大學設計學院，弘益、國民、首爾大等"
    },
    {
     "id": "arts",
@@ -211,7 +206,7 @@
    {
     "id": "kad-hanyang",
     "tab": "design",
-    "group": "seoul2",
+    "group": "seoul",
     "mini": true,
     "loc": "首爾・城東｜京畿安山",
     "zh": "漢陽大學",
@@ -225,7 +220,7 @@
    {
     "id": "kad-khu",
     "tab": "design",
-    "group": "seoul2",
+    "group": "seoul",
     "mini": true,
     "loc": "首爾｜京畿龍仁",
     "zh": "慶熙大學",
@@ -239,7 +234,7 @@
    {
     "id": "kad-dongguk",
     "tab": "design",
-    "group": "seoul2",
+    "group": "seoul",
     "mini": true,
     "loc": "首爾・中區",
     "zh": "東國大學",
@@ -253,7 +248,7 @@
    {
     "id": "kad-sookmyung",
     "tab": "design",
-    "group": "seoul2",
+    "group": "seoul",
     "mini": true,
     "loc": "首爾・龍山",
     "zh": "淑明女子大學",
@@ -267,7 +262,7 @@
    {
     "id": "kad-seoultech",
     "tab": "design",
-    "group": "seoul2",
+    "group": "seoul",
     "mini": true,
     "loc": "首爾・蘆原",
     "zh": "首爾科學技術大學",
@@ -281,7 +276,7 @@
    {
     "id": "kad-sejong",
     "tab": "design",
-    "group": "seoul2",
+    "group": "seoul",
     "mini": true,
     "loc": "首爾・廣津",
     "zh": "世宗大學",
@@ -319,6 +314,20 @@
     "req": "外國人特別招生 TOPIK 2 級起",
     "tag": "實務專門",
     "href": "https://www.seoularts.ac.kr"
+   },
+   {
+    "id": "kad-sahmyook",
+    "tab": "arts",
+    "group": "arts",
+    "mini": true,
+    "loc": "首爾・蘆原",
+    "zh": "三育大學",
+    "en": "Sahmyook University",
+    "prog": "藝術設計、全球藝術文化融合學系",
+    "fee": "以官網為準",
+    "req": "藝體類學系 TOPIK 2 級起；存款證明 2,000 萬韓元以上",
+    "tag": "門檻較低",
+    "href": "https://iie.syu.ac.kr/admission/undergraduate"
    },
    {
     "id": "kad-hansung",
