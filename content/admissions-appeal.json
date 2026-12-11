@@ -1,0 +1,471 @@
+{
+ "slug": "admissions-appeal",
+ "path": "/zh/services/admissions-appeal/",
+ "name": "全面申訴",
+ "sub": "免語言・拒信・條件・押金・簽證・掛科",
+ "summary": "英國等地留學申請全面申訴：中外合辦免語言（授課語言證明）、拒信申訴、條件錄取更正、押金退款與延期、簽證行政覆核、在讀掛科申訴；逐條對照官網原文。",
+ "audience": "被拒、被要求補雅思、條件寫錯、押金退不了、簽證被拒或在讀掛科，想跟學校據理力爭的學生和家長。",
+ "items": [
+  [
+   "條文對照",
+   "逐句對照學校官網原文。"
+  ],
+  [
+   "申訴信",
+   "中英申訴信、郵件撰寫。"
+  ],
+  [
+   "證據整理",
+   "授課語言證明、成績說明。"
+  ],
+  [
+   "後路安排",
+   "語言班、換校同步準備。"
+  ]
+ ],
+ "materials": "拒信或門戶截圖、錄取信、成績單（中外方）、學位證、授課語言證明、課程大綱、語言成績、簽證拒簽信、押金收據。",
+ "english": "ADMISSIONS APPEAL",
+ "line": "English waiver · Admissions appeal · Visa review",
+ "related": "/zh/services/academic-appeal-support/",
+ "relatedName": "掛科申訴",
+ "titleZh": "留學申訴 argue｜免語言、拒信申訴、條件更正、押金、簽證覆核｜海外督導 OTC",
+ "shareImageZh": "/assets/social/admissions-appeal-share-20261211.png",
+ "socialImageVersion": "v=20261211-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-11",
+ "feeScope": "初步評估免費。申訴信、證據整理、全程跟進如需委託，按目標學校逐案報價，開始前書面列明內容、費用及時間。簽證正式覆核、上訴或法律代理由專門律師處理，OTC 不作正式法律代表。OTC 不保證申訴結果。",
+ "thirdPartyCosts": "簽證行政覆核費 £80（成功退還）、語言考試、ECCTIS 等評估費、成績單及證明寄送、翻譯公證、律師收費由本人支付。",
+ "outcomes": "錄取、豁免及簽證決定由學校和英國內政部作出，OTC 不作保證。",
+ "intro": "學校拒你、要你補雅思、條件寫錯，不一定是最終結果。能不能爭，要看學校官網條文：寫「任何國家全英授課可免」的，補一封頒授院校的授課語言證明就有機會；寫「英語國家或名單院校」的，就別硬爭，直接排考試或語言班。下面按情況列出常見申訴點、官方條文和期限，數字均附官方來源，核對日期 2026-12-11。",
+ "cards": [
+  [
+   "路線總覽",
+   "五步申訴",
+   "通用",
+   "<p class=\"ap-hl\"><b>一句話：</b>被拒、被要求補雅思、被卡條件，先別急著重考或放棄：讀懂學校條文，找出能爭的點，按期限遞上證據，該換路就換路。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "讀拒信",
+      "key": "找出<em>拒的理由</em>",
+      "text": "拒信、門戶留言、郵件逐句看，分清是規則問題還是學術判斷。",
+      "tag": "拒信申訴"
+     },
+     {
+      "label": "對條文",
+      "key": "找<em>官網原文</em>",
+      "text": "語言政策、國家要求、申訴程序，每一句都要有出處。",
+      "tag": "免語言"
+     },
+     {
+      "label": "補證據",
+      "key": "MOI、成績單<em>一次補齊</em>",
+      "text": "授課語言證明、課程大綱、學分說明、校方蓋章信。",
+      "tag": "條件錄取"
+     },
+     {
+      "label": "正式遞交",
+      "key": "按<em>期限</em>走程序",
+      "text": "先非正式詢問，再走學校申訴／投訴表格；劍橋 28 天、簽證覆核 28 天。",
+      "tag": "簽證覆核"
+     },
+     {
+      "label": "兩手準備",
+      "key": "同時<em>備好後路</em>",
+      "text": "語言班、換校、補考同時排，不把全部希望押在一封信上。",
+      "tag": "服務內容"
+     }
+    ]
+   }
+  ],
+  [
+   "路線總覽",
+   "能爭什麼",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">規則問題 <i>Procedural issues</i></span><span class=\"ap-v ok\">可以爭</span></p><p class=\"ap-en\">Policy · Evidence · Error</p><div class=\"ap-tags\"><span>條文用錯</span><span>材料漏看</span><span>程序出錯</span></div><div class=\"ap-g\"><b>能爭的</b><dl><dt>看漏材料</dt><dd class=ap-yes>學校沒看到你交的證明</dd><dt>條文用錯</dt><dd class=ap-yes>明明符合卻按別的規定判</dd><dt>程序錯誤</dt><dd class=ap-yes>沒按公布政策處理</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有條文、有證據的，才值得爭。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "路線總覽",
+   "不能爭的",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學術判斷 <i>Academic judgement</i></span><span class=\"ap-v no\">難翻案</span></p><p class=\"ap-en\">Quality of application</p><div class=\"ap-tags\"><span>競爭落選</span><span>覺得自己夠好</span><span>名額已滿</span></div><div class=\"ap-g\"><b>一般不受理</b><dl><dt>學術判斷</dt><dd class=ap-no>教授對申請質量的判斷</dd><dt>重述背景</dt><dd class=ap-no>再講一次自己多優秀</dd><dt>單純不服</dt><dd class=ap-no>「我比別人好」</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這類情況與其申訴，不如換校或補強下一輪。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.postgraduate.study.cam.ac.uk/apply/after/appeals-complaints"
+    },
+    "more": "<p>劍橋研究生申訴頁說明：申訴只可基於指定理由，不可就學術判斷提出，也不可用來重述自己的資歷；多數申訴不成功。</p><p class=\"cd-src\">來源：University of Cambridge Postgraduate Admissions；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "路線總覽",
+   "先問後申",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">非正式詢問 <i>Informal enquiry</i></span><span class=\"ap-v tbd\">先試這步</span></p><p class=\"ap-en\">Email admissions first</p><div class=\"ap-tags\"><span>先發郵件</span><span>附證據</span><span>留紀錄</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>第一步</dt><dd class=ap-score>門戶或郵件禮貌詢問</dd><dt>附上</dt><dd class=ap-score>條文原文＋證明文件</dd><dt>沒回音</dt><dd>再走正式表格</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>很多免語言、看漏材料的問題，一封有條文有附件的郵件就解決。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "路線總覽",
+   "期限要緊",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">時間限制 <i>Deadlines</i></span><span class=\"ap-v no\">過期作廢</span></p><p class=\"ap-en\">Act within days</p><div class=\"ap-tags\"><span>拒信日期</span><span>簽證 28 天</span><span>成績 10 天</span></div><div class=\"ap-g\"><b>常見期限</b><dl><dt>劍橋研究生錄取</dt><dd class=ap-fee>28 個日曆天</dd><dt>英國簽證境外覆核</dt><dd class=ap-fee>28 天</dd><dt>倫敦大學學院考試申訴</dt><dd class=ap-fee>成績公布後 10 個工作天</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>看到拒信當天就要開始，晚了就沒得爭。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/ask-for-a-visa-administrative-review"
+    },
+    "more": "<p>英國政府頁面說明境外遞簽被拒須在收到決定 28 天內申請行政覆核；劍橋研究生錄取申訴須在收到正式決定 28 個日曆天內提交；倫敦大學學院考試申訴須在成績公布後 10 個工作天內提交。</p><p class=\"cd-src\">來源：GOV.UK；University of Cambridge；UCL；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "布大MOI",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">布里斯托大學 <i>University of Bristol</i></span><span class=\"ap-v tbd\">可爭取</span></p><p class=\"ap-en\">Medium of Instruction letter</p><div class=\"ap-tags\"><span>全英授課</span><span>授課語言證明</span><span>7 年內</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>條件</dt><dd class=ap-score>學位全程英文授課＋英文考核</dd><dt>證明</dt><dd class=ap-score>頒授院校出具授課語言證明</dd><dt>期限</dt><dd class=ap-score>學位頒授不超過 7 年</dd><dt>另一條路</dt><dd class=ap-yes>ECCTIS 英語能力聲明 C1 以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>雙學位只算外方那個，就要讓外方頒授院校出信，寫明整個課程英文授課和考核。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
+    },
+    "more": "<p>布里斯托大學語言要求頁說明：在任何國家全程以英語授課及考核的大學學歷，可憑頒授院校的官方授課語言證明滿足語言要求；學歷須在入學前 7 年內頒授；亦接受 ECCTIS 英語能力聲明達 C1 或以上；學校保留拒絕豁免的權利。</p><p class=\"cd-src\">來源：University of Bristol English language profile；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "愛大名單",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">愛丁堡大學 <i>University of Edinburgh</i></span><span class=\"ap-v tbd\">看名單</span></p><p class=\"ap-en\">Approved universities list</p><div class=\"ap-tags\"><span>英語國家</span><span>核准名單</span><span>5 年內</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>可免</dt><dd class=ap-yes>英語國家學位，或核准名單院校</dd><dt>名單院校</dt><dd class=ap-score>至少 50% 英文修讀，含最後一年</dd><dt>期限</dt><dd class=ap-score>畢業 5 年內</dd><dt>不收</dt><dd class=ap-no>英國大學海外校區，除非在名單</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不在名單上就別硬爭，直接準備考試。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.ed.ac.uk/postgraduate/applying/your-application/entry-requirements/english-requirements"
+    },
+    "more": "<p>愛丁堡大學研究生語言要求頁說明：接受在英語國家或核准名單院校以英語授課及考核的學位；名單院校須至少一半課程以英語修讀並包括最後一年；學位須在 5 年內完成；英國大學在非英語國家海外校區的學位一般不接受，除非在名單內。</p><p class=\"cd-src\">來源：University of Edinburgh；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "倫大規定",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學學院 <i>University College London</i></span><span class=\"ap-v no\">國內不免</span></p><p class=\"ap-en\">Majority English-speaking country</p><div class=\"ap-tags\"><span>英語國家</span><span>12 個月</span><span>英文授課</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>可免</dt><dd class=ap-yes>英語國家至少 12 個月學歷教育</dd><dt>授課語言</dt><dd class=ap-score>必須英文</dd><dt>國內中外合辦</dt><dd class=ap-no>一般不符合</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>倫大的條件看地點，國內讀的全英課程基本不算。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/prospective-students/graduate/english-language-requirements"
+    },
+    "more": "<p>倫敦大學學院研究生語言要求頁說明：以學歷豁免，須在倫大認可的英語國家完成至少 12 個月並獲頒資歷的學業，且授課語言為英文。</p><p class=\"cd-src\">來源：UCL Graduate English language requirements；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "合辦學位",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中外合辦 <i>Joint programmes</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">Joint and dual degrees</p><div class=\"ap-tags\"><span>雙學位</span><span>外方學位</span><span>國內就讀</span></div><div class=\"ap-g\"><b>常見情況</b><dl><dt>中英合作</dt><dd class=ap-yes>部分學校接受英方學位</dd><dt>非英方合作</dt><dd class=ap-tbd>看學校有沒有寫「任何國家」</dd><dt>有中文課</dt><dd class=ap-no>整體不算全英，易被拒</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先看目標校條文是「地點」還是「授課語言」，再決定爭不爭。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "免語言",
+   "證明怎寫",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">授課語言證明 <i>MOI letter</i></span><span class=\"ap-v ok\">要寫全</span></p><p class=\"ap-en\">What the letter must say</p><div class=\"ap-tags\"><span>頒授院校</span><span>全程英文</span><span>考核英文</span></div><div class=\"ap-g\"><b>信裡要有</b><dl><dt>出信單位</dt><dd class=ap-score>頒授學位的院校，不是學院辦公室隨便寫</dd><dt>授課</dt><dd class=ap-score>整個課程英文授課</dd><dt>考核</dt><dd class=ap-score>所有考試及作業英文</dd><dt>細節</dt><dd class=ap-score>學位名稱、就讀起止日期、蓋章</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>少了「考核也是英文」這一句，很多學校就不認。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/language-requirements/profile-b/"
+    },
+    "more": "<p>布里斯托大學要求授課語言證明由頒授院校出具，確認教學及考核均以英語進行。</p><p class=\"cd-src\">來源：University of Bristol English language profile；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "免語言",
+   "後備方案",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">語言班 <i>Pre-sessional English</i></span><span class=\"ap-v ok\">保底</span></p><p class=\"ap-en\">Pre-sessional · ECCTIS</p><div class=\"ap-tags\"><span>語言班</span><span>學校自評</span><span>ECCTIS</span></div><div class=\"ap-g\"><b>爭不到時</b><dl><dt>語言班</dt><dd class=ap-yes>多數英國大學接受本校語言班</dd><dt>學校自評</dt><dd class=ap-score>學位課程可由大學自行評估英語</dd><dt>ECCTIS</dt><dd class=ap-tbd>部分學校接受英語能力聲明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>爭免語言的同時，把語言班或考試日期定好。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gla.ac.uk/postgraduate/taught/public-policy/englangers"
+    },
+    "more": "<p>格拉斯哥大學研究生語言頁說明：內政部確認大學可自行評估學位課程申請人的英語能力用於簽證，不一定要求指定的 UKVI 考試。</p><p class=\"cd-src\">來源：University of Glasgow；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "拒信申訴",
+   "曼大程序",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特大學 <i>University of Manchester</i></span><span class=\"ap-v ok\">有程序</span></p><p class=\"ap-en\">Applicant Appeals and Complaints</p><div class=\"ap-tags\"><span>先非正式</span><span>電郵提交</span><span>同一申請季</span></div><div class=\"ap-g\"><b>官網程序</b><dl><dt>適用</dt><dd class=ap-score>本科、授課碩士、研究型碩博申請人</dd><dt>投訴遞交</dt><dd class=ap-score>電郵招生團隊，同一申請季內</dd><dt>回覆</dt><dd class=ap-fee>約 10 個工作天</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>曼大有專門的申請人申訴程序，按表格寫，不要隨便發長信。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.regulations.manchester.ac.uk/non-academic/applicants-appeals-complaints-procedure/"
+    },
+    "more": "<p>曼徹斯特大學申請人申訴及投訴程序適用於本科、授課及研究型課程申請人；投訴須在同一申請季內以電郵提交，一般約 10 個工作天回覆。</p><p class=\"cd-src\">來源：University of Manchester；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "拒信申訴",
+   "劍橋程序",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">劍橋大學 <i>University of Cambridge</i></span><span class=\"ap-v tbd\">三個理由</span></p><p class=\"ap-en\">Postgraduate admissions appeal</p><div class=\"ap-tags\"><span>28 天內</span><span>三個理由</span><span>多數不成</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>期限</dt><dd class=ap-fee>收到正式決定 28 個日曆天內</dd><dt>理由</dt><dd class=ap-score>只限指定三類，如嚴重程序錯誤</dd><dt>結果</dt><dd class=ap-no>多數申訴不成功</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>劍橋申訴門檻高，只有程序真的出錯才值得遞。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.postgraduate.study.cam.ac.uk/apply/after/appeals-complaints"
+    },
+    "more": "<p>劍橋研究生錄取申訴只能基於指定的三類理由，例如嚴重程序錯誤；須在收到正式決定 28 個日曆天內提交；招生辦公室不提供落選原因。</p><p class=\"cd-src\">來源：University of Cambridge；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "拒信申訴",
+   "院校名單",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學校分級 <i>Institution lists</i></span><span class=\"ap-v tbd\">看名單</span></p><p class=\"ap-en\">Priority / tier lists</p><div class=\"ap-tags\"><span>本科院校</span><span>均分</span><span>分級表</span></div><div class=\"ap-g\"><b>常見拒因</b><dl><dt>愛大</dt><dd class=ap-no>部分課程只收優先名單院校</dd><dt>倫大</dt><dd class=ap-fee>受審院校均分 85%，其他 90%</dd><dt>爭取點</dt><dd class=ap-yes>名單更新、學院更名、合併</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>被拒先查名單：學校改名、合併、名單新版有你，就有得爭。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.ed.ac.uk/postgraduate/applying/after/unsuccessful-applicants/china"
+    },
+    "more": "<p>愛丁堡大學中國申請人落選說明頁指出：部分授課碩士要求本科來自其優先名單院校，否則可能因此被拒。倫敦大學學院中國研究生要求為受審院校均分 85%，其他教育部認可院校 90%。</p><p class=\"cd-src\">來源：University of Edinburgh；UCL；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "拒信申訴",
+   "均分差點",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">差一點分數 <i>Near-miss grades</i></span><span class=\"ap-v tbd\">可問</span></p><p class=\"ap-en\">Grades just below</p><div class=\"ap-tags\"><span>差 1–2 分</span><span>核心科目</span><span>加權均分</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>貝爾法斯特女王大學</dt><dd class=ap-yes>多數授碩接受低於條件最多 2%</dd><dt>重算均分</dt><dd class=ap-score>用學校要求的加權方式</dd><dt>補說明</dt><dd class=ap-score>成績單評分制度說明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>差一兩分別先放棄，先問學校有沒有彈性。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.qub.ac.uk/china/en/study/applying-to-queens/entry-requirements"
+    },
+    "more": "<p>貝爾法斯特女王大學中國入學要求頁說明：多數授課碩士課程一般接受最終均分比錄取條件低最多 2% 的中國畢業生，前提是核心科目表現合適。</p><p class=\"cd-src\">來源：Queen’s University Belfast；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "拒信申訴",
+   "代為溝通",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第三方授權 <i>Nominee</i></span><span class=\"ap-v ok\">可授權</span></p><p class=\"ap-en\">Nominate someone to act</p><div class=\"ap-tags\"><span>授權書</span><span>門戶設定</span><span>學生本人</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>倫敦國王學院</dt><dd class=ap-yes>遞交申請後可指定代表與學校溝通</dd><dt>多數學校</dt><dd class=ap-score>申訴須由申請人本人或書面授權者提交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>我們幫你寫、幫你整理，遞交以你本人名義或按學校授權程序。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kcl.ac.uk/study/postgraduate-research/how-to-apply/policies-and-guidance"
+    },
+    "more": "<p>倫敦國王學院說明申請人遞交申請後可指定另一人代表本人直接與學院溝通。</p><p class=\"cd-src\">來源：King’s College London；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "條件錄取",
+   "改條件",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">修改錄取條件 <i>Offer conditions</i></span><span class=\"ap-v tbd\">可協商</span></p><p class=\"ap-en\">Change of conditions</p><div class=\"ap-tags\"><span>語言條件</span><span>成績條件</span><span>截止日</span></div><div class=\"ap-g\"><b>能談的</b><dl><dt>語言</dt><dd class=ap-tbd>改為語言班或校內測試</dd><dt>成績</dt><dd class=ap-yes>畢業證晚出可申請延期交</dd><dt>截止</dt><dd class=ap-yes>考試日期證明＋延期申請</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>條件錄取不是死的，越早溝通越好談。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "條件錄取",
+   "錯誤條件",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件寫錯 <i>Wrong condition</i></span><span class=\"ap-v ok\">要求更正</span></p><p class=\"ap-en\">Administrative error</p><div class=\"ap-tags\"><span>已交卻要求</span><span>錯用國家要求</span><span>錯專業</span></div><div class=\"ap-g\"><b>要做</b><dl><dt>對照</dt><dd class=ap-score>錄取信條件 vs 官網條文</dd><dt>證據</dt><dd class=ap-score>已上傳文件截圖、日期</dd><dt>要求</dt><dd class=ap-yes>更正條件並重新出信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學校寫錯的條件，帶著證據要求改，不是求情。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "條件錄取",
+   "語言班轉",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">語言班升讀 <i>Pre-sessional route</i></span><span class=\"ap-v ok\">常見做法</span></p><p class=\"ap-en\">Pre-sessional progression</p><div class=\"ap-tags\"><span>6 週</span><span>10 週</span><span>差 0.5 分</span></div><div class=\"ap-g\"><b>布大做法</b><dl><dt>無語言條件</dt><dd class=ap-yes>也可選 6 週語言班</dd><dt>有語言條件</dt><dd class=ap-score>按分數排不同長度課程</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>爭免語言失敗，就把語言班當保底，不耽誤入學。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bristol.ac.uk/academic-language/study/pre-sessional/entry-requirements"
+    },
+    "more": "<p>布里斯托大學語言班頁說明：已有直接入讀錄取、沒有語言條件的學生也可以考慮 6 週語言班作準備。</p><p class=\"cd-src\">來源：University of Bristol；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "押金延期",
+   "押金退款",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">押金退還 <i>Deposit refund</i></span><span class=\"ap-v tbd\">看政策</span></p><p class=\"ap-en\">Deposit terms</p><div class=\"ap-tags\"><span>拒簽退</span><span>未達條件</span><span>逾期不退</span></div><div class=\"ap-g\"><b>通常可退</b><dl><dt>拒簽</dt><dd class=ap-yes>附拒簽信</dd><dt>未達條件</dt><dd class=ap-yes>學校不錄取</dd><dt>自己改主意</dt><dd class=ap-no>多數不退或有期限</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>交押金前先讀退款條款，拒簽信要留好。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/postgraduate/after-you-apply/policies/2026/"
+    },
+    "more": "<p>各校押金退款條款不同，一般拒簽或未達條件可申請退款，須在學校規定期限內附證明提出；以學校當年政策為準。</p><p class=\"cd-src\">來源：University of Bristol 2026 policies；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "押金延期",
+   "申請延期",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">推遲入學 <i>Deferral</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Deferred entry</p><div class=\"ap-tags\"><span>倫大授碩不收</span><span>本科可問</span><span>研究型另議</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>倫大授課碩士</dt><dd class=ap-no>不接受延期，須下一輪重申</dd><dt>其他學校</dt><dd class=ap-tbd>部分可延一年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>延期不是每校都可以，倫大授課碩士就要重新申請。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/current-students/academic-manual/chapters/chapter-1-student-recruitment-and-admissions/section-2-admissions-and-selection"
+    },
+    "more": "<p>倫敦大學學院學術手冊說明：授課碩士課程不接受延期入學申請，申請人須在希望入學的申請季申請。</p><p class=\"cd-src\">來源：UCL Academic Manual；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "押金延期",
+   "錄取信錯",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">CAS 錯誤 <i>CAS errors</i></span><span class=\"ap-v ok\">要求更正</span></p><p class=\"ap-en\">Fees · Dates · Course</p><div class=\"ap-tags\"><span>學費金額</span><span>開課日</span><span>已付押金</span></div><div class=\"ap-g\"><b>要核對</b><dl><dt>學費</dt><dd class=ap-score>總額及已付金額</dd><dt>日期</dt><dd class=ap-score>開課結束日期</dd><dt>課程</dt><dd class=ap-score>名稱、級別</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錄取確認號（CAS）有錯先改再遞簽，不要帶著錯誤去簽證。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uel.ac.uk/visa-immigration-advice/applying-your-student-visa-outside-uk"
+    },
+    "more": "<p>東倫敦大學簽證頁提醒學生遞簽前核對 CAS 上的學費總額和已付金額是否正確。</p><p class=\"cd-src\">來源：University of East London；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "簽證覆核",
+   "行政覆核",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英國簽證 <i>UK administrative review</i></span><span class=\"ap-v tbd\">看錯誤</span></p><p class=\"ap-en\">Administrative review</p><div class=\"ap-tags\"><span>£80</span><span>境外 28 天</span><span>境內 14 天</span></div><div class=\"ap-g\"><b>官方</b><dl><dt>費用</dt><dd class=ap-fee>£80，成功退還</dd><dt>境外遞簽</dt><dd class=ap-fee>28 天內申請</dd><dt>結果</dt><dd class=ap-score>通常 28 天以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只能爭簽證官的處理錯誤，不能補新材料。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/ask-for-a-visa-administrative-review/if-you-are-in-the-uk"
+    },
+    "more": "<p>英國政府頁說明行政覆核費用 £80，必須在收到決定 28 天內申請；行政覆核由另一人在英國審查原決定是否有處理錯誤。</p><p class=\"cd-src\">來源：GOV.UK；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "簽證覆核",
+   "重新遞簽",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">重新申請 <i>Reapply</i></span><span class=\"ap-v ok\">常更快</span></p><p class=\"ap-en\">New application</p><div class=\"ap-tags\"><span>新 CAS</span><span>補齊材料</span><span>說明拒因</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>找學校</dt><dd class=ap-score>附拒簽信申請新 CAS</dd><dt>改材料</dt><dd class=ap-yes>針對拒簽理由補件</dd><dt>紀錄</dt><dd class=ap-no>拒簽要如實申報</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料問題被拒，多半重新遞簽比覆核快。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cardiff.ac.uk/new-students/international-students/before-you-arrive/visas-and-immigration/applying-for-your-visa/if-your-visa-is-refused"
+    },
+    "more": "<p>卡迪夫大學說明境外遞簽被拒，可在 28 天內申請行政覆核，或聯絡學校並說明如何處理拒簽原因以申請新 CAS。</p><p class=\"cd-src\">來源：Cardiff University；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "簽證覆核",
+   "律師接手",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">正式代理 <i>Legal representation</i></span><span class=\"ap-v no\">不代理</span></p><p class=\"ap-en\">Lawyer takes over</p><div class=\"ap-tags\"><span>陪跑準備</span><span>律師代理</span><span>不打包票</span></div><div class=\"ap-g\"><b>分工</b><dl><dt>OTC</dt><dd class=ap-score>整理材料、時間線、翻譯</dd><dt>律師</dt><dd class=ap-score>正式覆核、上訴、代理</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>我們做前期準備，正式程序交專門律師。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "掛科成績",
+   "掛科申訴",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">在讀成績 <i>Academic appeal</i></span><span class=\"ap-v tbd\">看理由</span></p><p class=\"ap-en\">Board of Examiners decision</p><div class=\"ap-tags\"><span>10 個工作天</span><span>特殊情況</span><span>程序錯誤</span></div><div class=\"ap-g\"><b>倫大條文</b><dl><dt>期限</dt><dd class=ap-fee>成績公布後 10 個工作天</dd><dt>可爭</dt><dd class=ap-yes>程序錯誤、特殊情況</dd><dt>不受理</dt><dd class=ap-no>不同意老師評分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在讀掛科、退學通知，另見掛科申訴專頁。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/academic-appeal-support/"
+    },
+    "more": "<p>倫敦大學學院學術申訴頁說明：申訴須在成績公布後 10 個工作天內提交第一階段表格，不受理對學術判斷的異議。</p><p class=\"cd-src\">來源：UCL Academic Appeals；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "掛科成績",
+   "獨立裁決",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學生裁決辦公室 <i>OIA</i></span><span class=\"ap-v tbd\">最後一步</span></p><p class=\"ap-en\">Office of the Independent Adjudicator</p><div class=\"ap-tags\"><span>校內走完</span><span>完成信</span><span>英格蘭威爾士</span></div><div class=\"ap-g\"><b>前提</b><dl><dt>先走完</dt><dd class=ap-score>學校內部程序</dd><dt>拿到</dt><dd class=ap-score>程序完成信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>校內程序走完仍不服，可以再找獨立裁決辦公室。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studentsunionucl.org/student-complaints-appeal-procedures"
+    },
+    "more": "<p>倫敦大學學院學生會說明學校內部申訴程序結束後，學生可向獨立裁決辦公室（OIA）提出。</p><p class=\"cd-src\">來源：Students’ Union UCL；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "服務內容",
+   "免費評估",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">初評 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Letter · Policy · Odds</p><div class=\"ap-tags\"><span>看拒信</span><span>查條文</span><span>判勝算</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>拒信</dt><dd class=ap-score>真正拒因</dd><dt>條文</dt><dd class=ap-yes>官網原文對照</dd><dt>勝算</dt><dd class=ap-tbd>值不值得爭</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>把拒信和成績單發來，先免費幫你判斷能不能爭。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "委託項目",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">全程申訴 <i>Full appeal support</i></span><span class=\"ap-v ok\">書面報價</span></p><p class=\"ap-en\">What we do</p><div class=\"ap-tags\"><span>申訴信</span><span>證據包</span><span>跟進</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>寫信</dt><dd class=ap-score>中英申訴信、郵件</dd><dt>證據</dt><dd class=ap-score>授課語言證明模板、課程說明</dd><dt>跟進</dt><dd class=ap-score>回覆、補件、期限提醒</dd><dt>費用</dt><dd class=ap-fee>按校逐案報價，開始前書面列明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不包結果；爭不到也會同時排好後路。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "值不值得",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">值得爭嗎 <i>Worth it?</i></span><span class=\"ap-v tbd\">看條文</span></p><p class=\"ap-en\">Policy first</p><div class=\"ap-tags\"><span>有條文</span><span>有證據</span><span>有期限</span></div><div class=\"ap-g\"><b>判斷</b><dl><dt>有條文支持</dt><dd class=ap-yes>值得</dd><dt>只是覺得不公平</dt><dd class=ap-no>難</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先對條文，再決定。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "會被拉黑",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">會影響申請 <i>Will it hurt?</i></span><span class=\"ap-v ok\">不會</span></p><p class=\"ap-en\">No disadvantage</p><div class=\"ap-tags\"><span>正式程序</span><span>禮貌</span><span>有據</span></div><div class=\"ap-g\"><b>說明</b><dl><dt>學校程序</dt><dd class=ap-yes>多數寫明申訴不影響申請人</dd><dt>注意</dt><dd class=ap-score>語氣專業，勿群發騷擾</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>按程序禮貌申訴，不會因此被另眼看待。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cliffcollege.ac.uk/assets/downloadables/Appeals-and-Complaints-Procedure-for-Applicants-v-1.0.pdf"
+    },
+    "more": "<p>部分院校申請人申訴程序明文寫明，申請人不會因使用程序而受不利影響。</p><p class=\"cd-src\">來源：Cliff College（曼徹斯特大學合作學院）；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "常見問題",
+   "包成功嗎",
+   "通用",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">保證結果 <i>Guarantee</i></span><span class=\"ap-v no\">不保證</span></p><p class=\"ap-en\">No guarantee</p><div class=\"ap-tags\"><span>學校決定</span><span>不打包票</span><span>防騙</span></div><div class=\"ap-g\"><b>提醒</b><dl><dt>決定權</dt><dd class=ap-score>在學校及移民局</dd><dt>說包過的</dt><dd class=ap-no>不可信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>任何說保證申訴成功的，都別信。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ],
+ "summaryZh": "英國等地留學申請全面申訴：中外合辦免語言（授課語言證明）、拒信申訴、條件錄取更正、押金退款與延期、簽證行政覆核、在讀掛科申訴；逐條對照官網原文。"
+}
