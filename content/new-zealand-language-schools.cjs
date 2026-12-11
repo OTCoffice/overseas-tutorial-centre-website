@@ -8,7 +8,7 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/language-school-alliance/">語校聯盟</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/language-school-alliance/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['南島語校', '北島語校', '打工度假', '怎麼選', '服務問答'].map(t => ({ id: t, label: t }));
+  const tabs = ['南島語校', '北島語校', '打工度假', '學簽打工', '移民跳板', '怎麼選', '服務問答'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({

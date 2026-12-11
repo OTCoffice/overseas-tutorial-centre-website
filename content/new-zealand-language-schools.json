@@ -30,11 +30,11 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "feeScope": "語校申請免費代辦。簽證或其他委託服務開始前書面列明內容、費用及時間。",
  "thirdPartyCosts": "學費、報名費、教材費、寄宿家庭、接機、保險、簽證費及機票由本人支付。",
  "outcomes": "錄取、開課安排由學校決定；簽證由新西蘭移民局審批。",
- "intro": "新西蘭語校按城市分：南島的基督城有 LSNZ、CCEL（在坎特伯雷大學校園）和 Ara 公立學院；皇后鎮有 LSNZ 和 ABC，旅遊業工作多；但尼丁、因弗卡吉爾學費較低、華人更少。北島以奧克蘭選擇最多，但華人也最多。全日一般英語每週約 NZ$300–500，另有報名費和教材費。台灣打工度假簽證可以讀書累計 6 個月，先讀 1–2 個月語校再打工完全可以。學費為各校公布或 TEC 名錄價，報名前以學校最新報價為準。",
+ "intro": "新西蘭語校按城市分：南島的基督城有 LSNZ、CCEL（在坎特伯雷大學校園）和 Ara 公立學院；皇后鎮有 LSNZ 和 ABC，旅遊業工作多；但尼丁、因弗卡吉爾學費較低、華人更少。北島以奧克蘭選擇最多，但華人也最多。全日一般英語每週約 NZ$300–500，另有報名費和教材費。台灣打工度假簽證可以讀書累計 6 個月，先讀 1–2 個月語校再打工完全可以。學費為各校公布或 TEC 名錄價，報名前以學校最新報價為準。想長留的，可走一類語校連續 14 週全日制英語學簽：免雅思入學、每週可打工 25 小時（2026 年 4 月起最低時薪 NZ$23.95），之後讀新西蘭碩士拿最長 3 年畢業工簽；2026 年 8 月 24 日起，新西蘭碩士（全日制 30 週以上）加學士學位可得 6 分技術移民分數，但仍須有合資格技術工作和雅思 6.5。",
  "cards": [
   [
    "南島語校",
@@ -301,6 +301,142 @@
    {
     "chips": [],
     "more": "<p>寄宿家庭費用參考：Cities Insider 引述 CCEL 2026 價目約 NZ$385／週；各校安排費及接機費另計，以校方報價為準。</p><p class=\"cd-src\">來源：Cities Insider Christchurch 英語學習指南（第三方）；核對日期 2026-12-09。以學校最新報價為準。</p>"
+   }
+  ],
+  [
+   "學簽打工",
+   "14 週打工",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">打工權 <i>Work rights</i> <i>English study · 14 consecutive weeks</i></span><span class=\"ap-v ok\">25 小時</span></p><p class=\"ap-en\">University or Category One provider</p><div class=\"ap-tags\"><span>一類語校</span><span>連續 14 週</span><span>全日制</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>課程</dt><dd class=ap-score>全日制英語，連續 14 週以上</dd><dt>學校</dt><dd class=ap-score>大學或一類（Category One）機構</dd><dt>打工</dt><dd class=ap-yes>每週最多 25 小時</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不夠 14 週、或學校不是一類，就沒有打工權。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/opsmanual/91434.htm"
+    },
+    "more": "<p>新西蘭移民局指引 U13.15.1：學生在大學或持 NZQA 一類資格的機構修讀連續至少 14 週的全日制英語課程，可獲每週最多 25 小時的打工條件。</p><p>移民局說明：2025 年 11 月 3 日起，合資格學生每週打工上限由 20 小時改為 25 小時；舊簽證要申請變更條件，不會自動加。</p><p class=\"cd-src\">來源：官方網站；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "學簽打工",
+   "免雅思",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入學 <i>No IELTS for entry</i> <i>Placement test at school</i></span><span class=\"ap-v ok\">免考</span></p><p class=\"ap-en\">English Language Student Visa</p><div class=\"ap-tags\"><span>分級測試</span><span>零基礎可</span><span>語言學簽</span></div><div class=\"ap-g\"><b>答</b><dl><dt>入學</dt><dd class=ap-yes>學校分級測試</dd><dt>簽證費</dt><dd class=ap-fee>NZ$850 起</dd><dt>審理</dt><dd>80% 八週內</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀語言課不用先考雅思，但之後讀碩士、申永居都要考。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/visas/english-language-student-visa/"
+    },
+    "more": "<p>新西蘭移民局英語學生簽證頁：可全日修讀英語課程、停留最長 4 年、簽證費 NZ$850 起，80% 申請 8 週內審完；視簽證條件，學期中可每週打工最多 25 小時、假期可全職。</p><p class=\"cd-src\">來源：官方網站；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "學簽打工",
+   "最低時薪",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">時薪 <i>Adult minimum wage</i> <i>From 1 April 2026</i></span><span class=\"ap-v ok\">NZ$23.95</span></p><p class=\"ap-en\">Per hour, before tax</p><div class=\"ap-tags\"><span>成人最低</span><span>稅前</span><span>每年 4 月調</span></div><div class=\"ap-g\"><b>算一算（稅前）</b><dl><dt>時薪</dt><dd class=ap-fee>NZ$23.95</dd><dt>每週 25 小時</dt><dd class=ap-fee>約 NZ$599</dd><dt>現實</dt><dd class=ap-tbd>找工要時間</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工能補生活費，但別指望全靠打工交學費。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.employment.govt.nz/news-and-updates/minimum-wage-is-increasing-on-1-april-2026"
+    },
+    "more": "<p>新西蘭就業部：2026 年 4 月 1 日起成人最低工資由 NZ$23.50 調至 NZ$23.95／小時。每週 25 小時約 NZ$599 為稅前估算。</p><p class=\"cd-src\">來源：官方網站；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "學簽打工",
+   "資金證明",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金 <i>Living costs</i> <i>Funds for study under 1 year</i></span><span class=\"ap-v ok\">每月 NZ$1,667</span></p><p class=\"ap-en\">Plus tuition and outward travel</p><div class=\"ap-tags\"><span>生活費</span><span>學費</span><span>回程機票</span></div><div class=\"ap-g\"><b>要證明</b><dl><dt>一年以下</dt><dd class=ap-fee>每月 NZ$1,667</dd><dt>一年以上</dt><dd class=ap-fee>每年 NZ$20,000</dd><dt>另加</dt><dd class=ap-tbd>學費及回程機票</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>14 週語校按月算，大約要準備 4 個月生活費證明。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/new-zealand-visas/visas/visa/full-fee-paying-student-visa"
+    },
+    "more": "<p>移民局學簽要求：大專、英語或其他非義務教育課程，須證明每年 NZ$20,000、或課程不足一年時每月 NZ$1,667 的生活費，另須能支付學費及離境機票。</p><p class=\"cd-src\">來源：官方網站；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "學簽打工",
+   "先批後付",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">付款 <i>Approval in Principle</i> <i>Pay tuition after AIP</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Applying from outside NZ</p><div class=\"ap-tags\"><span>境外申請</span><span>原則批准</span><span>再交學費</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>遞簽</dt><dd>先證明有錢付學費</dd><dt>原則批准</dt><dd class=ap-yes>移民局發 AIP</dd><dt>交學費</dt><dd class=ap-score>交了再出簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>拒簽不用退學費，比先交學費安全。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/assets/inz/documents/checklists/Student-visa-information-sheet-first-time-international-students.pdf"
+    },
+    "more": "<p>移民局首次學簽資料：在新西蘭境外申請者可選擇在簽證「原則批准」後才繳學費，之後提交學費收據才會發簽；也可預先繳費加快處理。</p><p class=\"cd-src\">來源：官方網站；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "學簽打工",
+   "查一類",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">核對 <i>Category One check</i> <i>NZQA quality category</i></span><span class=\"ap-v tbd\">報名前查</span></p><p class=\"ap-en\">Not every school qualifies</p><div class=\"ap-tags\"><span>NZQA</span><span>一類</span><span>大學語言中心</span></div><div class=\"ap-g\"><b>怎麼查</b><dl><dt>大學語言中心</dt><dd class=ap-yes>直接符合</dd><dt>私立語校</dt><dd class=ap-tbd>查 NZQA 類別</dd><dt>不符合</dt><dd class=ap-no>沒有打工權</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>報名前把學校的 NZQA 類別查清楚，OTC 可幫你核對。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/opsmanual/91434.htm"
+    }
+   }
+  ],
+  [
+   "移民跳板",
+   "讀碩士",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">升學 <i>Master’s study</i> <i>Next step after English</i></span><span class=\"ap-v tbd\">要考雅思</span></p><p class=\"ap-en\">Entry set by each university</p><div class=\"ap-tags\"><span>雅思約 6.5</span><span>本科學歷</span><span>學費另算</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>英文</dt><dd class=ap-tbd>多數要雅思 6.5 左右（看學校）</dd><dt>學歷</dt><dd class=ap-score>國內本科</dd><dt>學費</dt><dd class=ap-fee>按學校，比語校高很多</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語校是熱身，真正的身份跳板是新西蘭碩士。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/new-zealand-study/"
+    }
+   }
+  ],
+  [
+   "移民跳板",
+   "畢業工簽",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工簽 <i>Post Study Work Visa</i> <i>After a NZ master’s</i></span><span class=\"ap-v ok\">3 年</span></p><p class=\"ap-en\">Open work visa</p><div class=\"ap-tags\"><span>碩士畢業</span><span>開放工簽</span><span>任何雇主</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>碩士</dt><dd class=ap-yes>最長 3 年</dd><dt>雇主</dt><dd class=ap-yes>不限</dd><dt>語言課</dt><dd class=ap-no>不能拿畢業工簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語言課本身不給畢業工簽，要讀到碩士才有。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/visas/post-study-work-visa/"
+    }
+   }
+  ],
+  [
+   "移民跳板",
+   "6 分永居",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">永居 <i>Skilled Migrant Category</i> <i>From 24 August 2026</i></span><span class=\"ap-v ok\">碩士 6 分</span></p><p class=\"ap-en\">NZ master’s + bachelor’s</p><div class=\"ap-tags\"><span>新西蘭碩士</span><span>全日制 30 週</span><span>要本科</span></div><div class=\"ap-g\"><b>2026 年 8 月新規</b><dl><dt>新西蘭碩士＋本科</dt><dd class=ap-yes>6 分（全日制 30 週以上）</dd><dt>只有碩士</dt><dd class=ap-tbd>5 分，再工作 1 年補 1 分</dd><dt>還要</dt><dd class=ap-score>技術工作、工資門檻、雅思 6.5</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>6 分不是自動拿永居，還要有合資格的技術工作。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/about-us/news-centre/further-changes-to-the-skilled-migrant-category-to-come-into-effect-in-august-2026"
+    },
+    "more": "<p>移民局 2026 年 3 月公布、8 月 24 日生效：以新西蘭碩士申請 6 分，須在新西蘭全日制就讀至少 30 週並持有學士學位（任何國家）。移民局另說明，5 分者須在新西蘭做 1 年技術工作補 1 分。</p><p class=\"cd-src\">來源：官方網站；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "移民跳板",
+   "實話",
+   "新西蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">提醒 <i>Reality check</i> <i>Language visa is not residence</i></span><span class=\"ap-v no\">不是捷徑</span></p><p class=\"ap-en\">Plan the whole budget</p><div class=\"ap-tags\"><span>語校不算分</span><span>碩士要錢</span><span>工作要找</span></div><div class=\"ap-g\"><b>要算清楚</b><dl><dt>語校</dt><dd class=ap-no>不算永居分數</dd><dt>碩士</dt><dd class=ap-fee>學費＋一年生活費</dd><dt>永居</dt><dd class=ap-tbd>最後看技術工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語言簽是起點不是捷徑，整條路的預算先算清楚再出發。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/live/resident-visas-to-live-in-new-zealand/skilled-residence-pathways-in-new-zealand/skilled-migrant-category-pathway-to-residence/"
+    }
    }
   ],
   [
