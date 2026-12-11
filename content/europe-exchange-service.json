@@ -90,6 +90,57 @@
         "more": "<p><strong>中文摘要</strong>（核對日期：2026-12-03）</p><p><strong>瑞典（Migrationsverket）：</strong>交換生適用高等教育學習居留；在瑞典學習少於三個月不需申請，居留須在入境前批出；須持有效護照、獲正式錄取全日制課程，並證明有足夠生活費。</p><p><strong>丹麥（SIRI／nyidanmark.dk）：</strong>可以客座或交換生身分申請學習居留，須獲高等教育課程錄取並全日制就讀；一般審理約 2 個月，處理費 DKK 3,060；交換生須附母國在學證明。</p><p>來源：<a href=\"https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html\" target=\"_blank\" rel=\"noopener\">Migrationsverket</a>、<a href=\"https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education\" target=\"_blank\" rel=\"noopener\">New to Denmark</a>。費用與時程以官方最新公佈為準。</p>"
       },
       {
+        "id": "netherlands",
+        "tab": "routes",
+        "region": "荷蘭",
+        "title": "荷蘭交換",
+        "chips": [
+          "自由大學",
+          "鹿特丹",
+          "萊頓"
+        ],
+        "desc": "<p>阿姆斯特丹自由大學、鹿特丹伊拉斯謨、萊頓等交換生課表多英授，生活用英語也通。住宿是頭號難題，錄取後要第一時間搶學校宿舍。</p><p>非歐盟學生停留超過 90 天要辦居留，由接收大學代向移民局（IND）申請，部分國籍連同入境簽證（MVV）一併辦；學生自己不能直接遞件。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education"
+        },
+        "more": "<p><strong>中文摘要</strong>（核對日期：2026-12-11）</p><p><strong>荷蘭移民局（IND）：</strong>非歐盟學生在荷蘭讀書超過 90 天須取得學生居留；申請由就讀院校提交，院校同時申請入境簽證（MVV）及居留；MVV 有效 90 天，護照在貼簽時須至少還有 6 個月效期。是否需要 MVV 視國籍而定。</p><p>來源：<a href=\"https://ind.nl/en/residence-permits/study/student-residence-permit-for-university-or-higher-professional-education\" target=\"_blank\" rel=\"noopener\">IND</a>、<a href=\"https://vu.nl/en/education/more-about/exchange-visa\" target=\"_blank\" rel=\"noopener\">VU Amsterdam 交換生簽證</a>。以官方最新公佈為準。</p>"
+      },
+      {
+        "id": "belgium",
+        "tab": "routes",
+        "region": "比利時",
+        "title": "比國交換",
+        "chips": [
+          "魯汶大學",
+          "根特",
+          "布魯塞爾"
+        ],
+        "desc": "<p>荷語魯汶大學（KU Leuven）研究強、課業較重；城市小，去布魯塞爾、阿姆斯特丹、巴黎都近。英授課程多，日常生活英語足夠。</p><p>非歐盟學生停留超過 90 天要先辦 D 類長期簽證，到埠後 8 個工作天內向居住地市政府登記；在魯汶讀書的經學校轉交文件給市府。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://leuven.be/en/student-visa-leuven"
+        },
+        "more": "<p><strong>中文摘要</strong>（核對日期：2026-12-11）</p><p><strong>歐盟移民入口（比利時學生）：</strong>非歐盟學生須持 D 類簽證入境，抵達後 8 個工作天內向居住地市政府登記，領取限期居留卡（A 卡），一般有效期為一學年加一個月，可續。</p><p><strong>魯汶市政府：</strong>持 D 類簽證就讀 KU Leuven 的學生，先把文件交學校，由學校轉交市府辦理登記；須已住在魯汶的固定地址。</p><p>來源：<a href=\"https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-belgium_en\" target=\"_blank\" rel=\"noopener\">EU Immigration Portal</a>、<a href=\"https://leuven.be/en/student-visa-leuven\" target=\"_blank\" rel=\"noopener\">Leuven</a>。以官方最新公佈為準。</p>"
+      },
+      {
+        "id": "france",
+        "tab": "routes",
+        "region": "法國",
+        "title": "法國交換",
+        "chips": [
+          "巴黎政治",
+          "勃艮第",
+          "里昂"
+        ],
+        "desc": "<p>巴黎政治學院等名校英授課多；外省大學如勃艮第，專業課常以法語授課，選課前逐門確認語言。生活費巴黎明顯高過外省。</p><p>停留超過三個月要辦長期學生簽證（VLS-TS）：先在法國教育中心「Études en France」線上註冊、面談，再向簽證組遞件；到法國後三個月內要上網生效。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://depart.moe.edu.tw/frch/cp.aspx?n=3E3BF893061F82BA"
+        },
+        "more": "<p><strong>中文摘要</strong>（核對日期：2026-12-11）</p><p><strong>駐法國代表處教育組：</strong>到法國進修停留超過三個月，須先經法國教育中心 Études en France 線上系統註冊及面試審核，再向法國在台協會簽證組申請簽證；兩步分屬不同程序。持台灣護照停留不超過 90 天可免簽。持 VLS-TS 者抵法後須上網辦理生效。</p><p>來源：<a href=\"https://depart.moe.edu.tw/frch/cp.aspx?n=3E3BF893061F82BA\" target=\"_blank\" rel=\"noopener\">教育部駐法國代表處教育組</a>、<a href=\"https://www.taiwan.campusfrance.org/\" target=\"_blank\" rel=\"noopener\">法國教育中心</a>。大陸、香港學生按所在地法國教育中心流程。以官方最新公佈為準。</p>"
+      },
+      {
         "id": "apply-3",
         "tab": "apply",
         "region": "申請準備",

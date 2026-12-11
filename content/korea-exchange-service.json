@@ -191,6 +191,42 @@
         "group": "cost"
       },
       {
+        "id": "gks-exchange",
+        "tab": "cost",
+        "region": "獎學金",
+        "title": "GKS交換",
+        "chips": [
+          "韓國政府",
+          "一學期",
+          "機票"
+        ],
+        "desc": "<p>韓國政府獎學金有交換生專案（GKS 優秀外國交換生支援），由韓方參與大學向國立國際教育院推薦，名額約 500 人，補一學期四個月生活費及來回機票等。</p><p>須是夥伴大學正規交換生，只讀語學堂不算；能不能申請，先看你去的韓國學校有沒有參加這個專案。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://studyinkorea.go.kr/de/scholarship/Gks2Gov2.do"
+        },
+        "more": "<p><strong>中文摘要</strong>（核對日期：2026-12-11）</p><p><strong>Study in Korea（國立國際教育院 NIIED）：</strong>優秀外國交換生支援為期 4 個月（一學期），名額約 500 人，按預算調整；資助包括生活費、準備金、來回機票及醫療保險。申請人須為參與學校夥伴大學的本科生、參加正規交換計畫，僅就讀韓語課程者不獲推薦；由參與大學推薦，NIIED 最終甄選。</p><p>來源：<a href=\"https://studyinkorea.go.kr/de/scholarship/Gks2Gov2.do\" target=\"_blank\" rel=\"noopener\">Study in Korea</a>。以當年簡章為準。</p>",
+        "group": "cost"
+      },
+      {
+        "id": "moe-scholarship",
+        "tab": "cost",
+        "region": "獎學金",
+        "title": "學海飛颺",
+        "chips": [
+          "教育部",
+          "母校薦送",
+          "機票學費"
+        ],
+        "desc": "<p>台灣教育部「學海飛颺」由母校甄選薦送，每人補助新台幣 5 萬到 30 萬元，可含一張來回機票、國外學費和生活費，實際金額由母校定。</p><p>和韓國 GKS 都會補機票，能不能同時領、機票單據怎麼核銷，要看母校簡章和教育部要點，出發前先問國際處，別兩邊都報同一張票。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL038574"
+        },
+        "more": "<p><strong>中文摘要</strong>（核對日期：2026-12-11）</p><p><strong>教育部鼓勵國內大專校院選送學生出國研修或國外專業實習補助要點：</strong>學海飛颺選送優秀學生赴國外大專校院修讀學分，以薦送學校為申請單位；補助期限一學期或一學年，每人新台幣 5 萬元以上 30 萬元以下，實際額度由薦送學校自訂，可含一張國際來回經濟艙機票、國外學費及生活費。同一申請人同一教育階段以補助一次為限。</p><p>來源：<a href=\"https://edu.law.moe.gov.tw/LawContent.aspx?id=FL038574\" target=\"_blank\" rel=\"noopener\">全國教育法規資料庫</a>。與其他獎學金能否並領，以母校簡章為準。</p>",
+        "group": "cost"
+      },
+      {
         "id": "section-3",
         "tab": "return",
         "region": "在韓返校",
