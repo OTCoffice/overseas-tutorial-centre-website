@@ -149,6 +149,7 @@ const groups=[
       ["攝影選科","/zh/services/a-level-photography-uk-degrees/","保留 A-level 攝影：五大洲名校與藝術院校的藝術、設計、傳媒、影視本科要求與選科組合。"],
       ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
       ["商業英語","/zh/services/business-english-study-support/","每週學習計劃、商業寫作與簡報練習。"],
+      ["德語課程","/zh/services/german-course/","AI 語音分級練習，中文講解與德語對話。"],
       ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
       ["TOPIK報考","/zh/services/topik-registration/","香港考評局 TOPIK 機考報名、2027 日程、備考方法；可協助報名或代報名。"],
       ["法語輔導","/zh/services/french-tutoring/","DELF、DALF、TCF、TEF 備考，文法、口說、寫作一對一；先評估，後報價。"],

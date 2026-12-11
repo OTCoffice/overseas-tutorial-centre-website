@@ -1,0 +1,65 @@
+[
+  {
+    "id": "a0",
+    "level": "零基礎",
+    "title": "問候與名字",
+    "phrase": "Hallo! Ich heiße …",
+    "goal": "Teach Hallo, Guten Tag, Ich heiße. Use Mandarin explanations. Model one phrase then wait for repetition."
+  },
+  {
+    "id": "a1",
+    "level": "A1",
+    "title": "自我介紹",
+    "phrase": "Ich komme aus …",
+    "goal": "Practise name, country and languages. Ask one simple German question at a time."
+  },
+  {
+    "id": "a1-shop",
+    "level": "A1",
+    "title": "點餐購物",
+    "phrase": "Ich möchte einen Kaffee.",
+    "goal": "Role-play a café: ordering, polite requests and prices. Correct articles gently."
+  },
+  {
+    "id": "a2",
+    "level": "A2",
+    "title": "日常與過去",
+    "phrase": "Gestern habe ich …",
+    "goal": "Practise daily routine and Perfekt through short follow-up questions."
+  },
+  {
+    "id": "a2-travel",
+    "level": "A2",
+    "title": "旅行問路",
+    "phrase": "Wie komme ich zum Bahnhof?",
+    "goal": "Role-play asking directions and buying tickets. Teach modal verbs in context."
+  },
+  {
+    "id": "b1",
+    "level": "B1",
+    "title": "共同計劃",
+    "phrase": "Wir könnten …",
+    "goal": "Practise collaboratively planning an outing. Ask for suggestions, reasons, alternatives and agreement."
+  },
+  {
+    "id": "b1-opinion",
+    "level": "B1",
+    "title": "表達意見",
+    "phrase": "Ich finde, dass …",
+    "goal": "Ask for an opinion about studying online; practise reasons and a short example. Not an official exam."
+  },
+  {
+    "id": "b2",
+    "level": "B2",
+    "title": "討論與論證",
+    "phrase": "Einerseits … andererseits …",
+    "goal": "Discuss remote work with advantages, counterarguments and a conclusion. Adapt follow-ups to the response."
+  },
+  {
+    "id": "b2-interview",
+    "level": "B2",
+    "title": "升學與工作",
+    "phrase": "Meine Erfahrung zeigt, dass …",
+    "goal": "Role-play a study or work interview using invented details only. Practise precise explanations and follow-ups."
+  }
+]
