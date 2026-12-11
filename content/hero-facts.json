@@ -5682,6 +5682,14 @@
    "note": "初評免費"
   }
  ],
+ "/zh/services/europe-exchange-support/": [
+  {"tab": "routes", "value": "交換途徑", "count": "4 項", "note": "校際、歐盟、自費、北歐"},
+  {"tab": "apply", "value": "申請準備", "count": "3 項", "note": "資格、提名、文件"},
+  {"tab": "credits", "value": "選課學分", "count": "4 項", "note": "授課語言、學分轉換"},
+  {"tab": "cost", "value": "費用行前", "count": "4 項", "note": "學費、預算、簽證、住宿"},
+  {"tab": "return", "value": "在外返校", "count": "3 項", "note": "實習、升碩、學分認可"},
+  {"tab": "service", "value": "申請服務", "count": "5 項", "note": "服務內容與收費"}
+ ],
  "/zh/immigration-alliance/germany": [
   {
    "tab": "otc",
