@@ -3,8 +3,8 @@
  "path": "/zh/services/admissions-appeal/",
  "name": "全面申訴",
  "sub": "免語言・拒信・條件・押金・簽證・掛科",
- "summary": "英國等地留學申請全面申訴：中外合辦免語言（授課語言證明）、拒信申訴、條件錄取更正、押金退款與延期、簽證行政覆核、在讀掛科申訴；逐條對照官網原文。",
- "audience": "被拒、被要求補雅思、條件寫錯、押金退不了、簽證被拒或在讀掛科，想跟學校據理力爭的學生和家長。",
+ "summary": "英國等地留學申請全面申訴：中外合辦免語言（授課語言證明）、拒信申訴、港校補件、條件錄取更正、獎學金再議、押金退款與延期、簽證行政覆核、英澳港及國內掛科補考申訴；逐條對照官網原文。",
+ "audience": "被拒、港校泡池子、被要求補雅思、條件寫錯、想加獎學金、押金退不了、簽證被拒或在讀缺考掛科，想跟學校據理力爭的學生和家長。",
  "items": [
   [
    "條文對照",
@@ -278,6 +278,29 @@
    }
   ],
   [
+   "拒信申訴",
+   "港校補件",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港院校 <i>Update application</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Extra documents</p><div class=\"ap-tags\"><span>新成績</span><span>新雅思</span><span>新實習</span></div><div class=\"ap-g\"><b>官網做法</b><dl><dt>浸會大學</dt><dd class=ap-yes>遞交後可在申請系統補交文件</dd><dt>港大電腦與數據科學院</dt><dd class=ap-no>上傳期過後不能再補</dd><dt>中大</dt><dd class=ap-score>只在系統更新狀態，不另發通知</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>泡池子時能做的，是把新雅思、新成績按學校規定補進系統，不是天天發郵件催。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ar.hkbu.edu.hk/tpg-studies/faq/after-submission-of-admission-application"
+    },
+    "more": "<p>浸會大學授課碩士常見問題說明遞交申請後可經網上申請系統補交支持文件；港大電腦與數據科學院說明上傳期結束後不能再上傳或替換文件；中大研究院說明不會另發錄取通知，申請人須登入系統查看狀態。</p><p class=\"cd-src\">來源：HKBU；HKU School of Computing and Data Science；CUHK Graduate School；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "拒信申訴",
+   "續意信",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">表達續讀意願 <i>Letter of continued interest</i></span><span class=\"ap-v tbd\">錦上添花</span></p><p class=\"ap-en\">Short · New facts only</p><div class=\"ap-tags\"><span>一頁內</span><span>新事實</span><span>不重述</span></div><div class=\"ap-g\"><b>要寫</b><dl><dt>新事實</dt><dd class=ap-yes>新成績、新獎項、新實習</dd><dt>只寫一次</dt><dd class=ap-no>不要連環催</dd><dt>不寫</dt><dd class=ap-no>重述申請材料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>所謂「情書」只有帶新事實才有用，空話寫再長也沒用。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
    "條件錄取",
    "改條件",
    "英國",
@@ -307,6 +330,34 @@
      "href": "https://bristol.ac.uk/academic-language/study/pre-sessional/entry-requirements"
     },
     "more": "<p>布里斯托大學語言班頁說明：已有直接入讀錄取、沒有語言條件的學生也可以考慮 6 週語言班作準備。</p><p class=\"cd-src\">來源：University of Bristol；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "條件錄取",
+   "獎學金議",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">獎學金再議 <i>Scholarship reconsideration</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Competing offers</p><div class=\"ap-tags\"><span>同級別錄取</span><span>書面獎學金</span><span>只申請一次</span></div><div class=\"ap-g\"><b>官網做法</b><dl><dt>芝大哈里斯公共政策學院</dt><dd class=ap-yes>接受新資料，如同級學校的競爭獎學金</dd><dt>貝勒大學法學院</dt><dd class=ap-score>只可申請一次，附其他學校錄取</dd><dt>巴斯大學授課碩士獎學金</dt><dd class=ap-no>決定為最終，不設申訴</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>手上有更好的學校、更高的獎學金，就有籌碼；沒有新事實別去要。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://harris.uchicago.edu/admissions/blog/scholarship-reconsideration"
+    },
+    "more": "<p>芝加哥大學哈里斯公共政策學院的獎學金再議頁接受新資料，例如可比學校的競爭獎學金，並建議只申請一次；貝勒大學法學院的再議表格要求附上其他學校的錄取，只可申請一次。</p><p class=\"cd-src\">來源：UChicago Harris；Baylor Law；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "條件錄取",
+   "韓語補交",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">韓國院校 <i>TOPIK submission</i></span><span class=\"ap-v no\">多數不行</span></p><p class=\"ap-en\">Valid by deadline</p><div class=\"ap-tags\"><span>申請截止前</span><span>原件寄送</span><span>逾期不收</span></div><div class=\"ap-g\"><b>延世條文</b><dl><dt>本科國際生</dt><dd class=ap-no>證書須在申請截止時有效</dd><dt>文件</dt><dd class=ap-score>須在截止日前寄到</dd><dt>入學後</dt><dd class=ap-tbd>部分學院建議入學一學期內補考</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>韓國大部分學校要截止前有成績，報明年四月考九月入學要先查招生簡章。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www2.yonsei.ac.kr/entrance/2026/intl/2026_9_docu/Fall 2026 Application Guide for International Students(Eng).pdf"
+    },
+    "more": "<p>延世大學 2026 年秋季國際生招生簡章寫明只接受申請截止時有效的證書，所有文件須在截止日前提交。</p><p class=\"cd-src\">來源：Yonsei University；核對日期 2026-12-11。以官方最新公布為準。</p>"
    }
   ],
   [
@@ -417,6 +468,48 @@
    }
   ],
   [
+   "掛科成績",
+   "澳洲特考",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲院校 <i>Special consideration</i></span><span class=\"ap-v tbd\">看證明</span></p><p class=\"ap-en\">Special consideration · Supplementary</p><div class=\"ap-tags\"><span>特別考慮</span><span>補考</span><span>門檻考核</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>墨爾本大學</dt><dd class=ap-yes>可申特別考慮，獲批可補考或延期</dd><dt>技術故障</dt><dd class=ap-fee>考後 4 個工作天內申請</dd><dt>澳國立大學</dt><dd class=ap-yes>門檻沒過、總分不低於 45% 可補考</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>門檻沒過先看總分和學校補考規則，有病假或特殊情況就申特別考慮。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://anu.edu.au/students/program-administration/assessments-exams/supplementary-assessment"
+    },
+    "more": "<p>澳洲國立大學說明：因門檻考核未通過而不及格、總成績不低於 45% 的學生可獲補考；墨爾本大學特別考慮獲批可安排延期考核、特別考試等，網上考試技術故障須在考後 4 個工作天內申請。</p><p class=\"cd-src\">來源：ANU；University of Melbourne；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "掛科成績",
+   "港碩補考",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港院校 <i>Supplementary exam</i></span><span class=\"ap-v tbd\">有門路</span></p><p class=\"ap-en\">Make-up · Supplementary</p><div class=\"ap-tags\"><span>病假證明</span><span>2 個工作天</span><span>缺考零分</span></div><div class=\"ap-g\"><b>官網條文</b><dl><dt>港大經管學院</dt><dd class=ap-fee>病假須在缺考後 2 個工作天內申請補考</dd><dt>浸會大學</dt><dd class=ap-no>缺考又沒申請補考，該考試零分</dd><dt>證明</dt><dd class=ap-score>醫生證明須涵蓋考試時段</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>港碩缺考、掛科先查學院補考規則，證明要趕在期限內交。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.fbeitt.hku.hk/download/msc/Application-for-Supplementary-Exam_2023-24.pdf"
+    },
+    "more": "<p>港大經管學院補考申請表說明考試當日生病須在缺考後兩個工作天內申請補考並附病假證明；浸會大學規定缺考而未申請補考或申請不獲批者，該考試以零分計。</p><p class=\"cd-src\">來源：HKU FBE；HKBU；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "掛科成績",
+   "國內緩考",
+   "國內",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國內高校 <i>Deferred exam</i></span><span class=\"ap-v tbd\">看校規</span></p><p class=\"ap-en\">缓考 · 补考 · 重修</p><div class=\"ap-tags\"><span>先請假</span><span>附證明</span><span>無故缺考</span></div><div class=\"ap-g\"><b>常見校規</b><dl><dt>無故缺考</dt><dd class=ap-no>多數學校不准補考，只能重修</dd><dt>有正當理由</dt><dd class=ap-yes>事先請假、附證明申請緩考</dd><dt>依據</dt><dd class=ap-score>教育部令第 41 號及各校學籍規定</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>缺考先別認命，有正當理由就馬上找教務處申請緩考，附齊證明。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bksy.nefu.edu.cn/__local/4/93/4A/232053E94392D57218C647DB77A_8FF26507_2D31D.pdf"
+    },
+    "more": "<p>東北林業大學補考規定：期末考試無故缺考者不得參加該課程補考。各校學籍規定依據教育部《普通高等學校學生管理規定》（教育部令第 41 號）制定。</p><p class=\"cd-src\">來源：東北林業大學；教育部；核對日期 2026-12-11。以官方最新公布為準。</p>"
+   }
+  ],
+  [
    "服務內容",
    "免費評估",
    "通用",
@@ -467,5 +560,5 @@
    }
   ]
  ],
- "summaryZh": "英國等地留學申請全面申訴：中外合辦免語言（授課語言證明）、拒信申訴、條件錄取更正、押金退款與延期、簽證行政覆核、在讀掛科申訴；逐條對照官網原文。"
+ "summaryZh": "英國等地留學申請全面申訴：中外合辦免語言（授課語言證明）、拒信申訴、港校補件、條件錄取更正、獎學金再議、押金退款與延期、簽證行政覆核、英澳港及國內掛科補考申訴；逐條對照官網原文。"
 }
