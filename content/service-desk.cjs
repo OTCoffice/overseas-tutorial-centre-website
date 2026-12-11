@@ -89,6 +89,7 @@ const groups=[
     ["application-documents","申請文書",[
       ["個人陳述","/zh/services/personal-statement-support/","素材整理、初稿回饋、結構與英文表達。"],
       ["全面申訴","/zh/services/admissions-appeal/","免語言、拒信、條件、押金、簽證覆核及掛科申訴：逐條對照官網原文。"],
+      ["合辦免語","/zh/services/joint-programme-english-waiver/","中外合作、雙學位、海外校區畢業申英碩能否免雅思：17 所英國大學官網條文逐校對照。"],
       ["SOP修改","/zh/services/uk-sop-editing/","申請動機、經歷證據、課程契合度與文章架構。"],
       ["美碩定校","/zh/services/us-masters-school-selection/","美國商業分析、市場營銷碩士：衝刺、主申、保底梯度，語言門檻與時間節點。"],
       ["美碩推薦","/zh/services/us-masters-recommendation-letters/","美國文科碩士推薦信要求、選交項目、推薦人與網申提交。"],
