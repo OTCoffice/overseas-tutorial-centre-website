@@ -3,8 +3,8 @@ const g=require('./global-language-directory.json').find(c=>c.slug==='south-kore
 const {government}=require('./language-school-government.cjs');
 const C=require('./korea-language-courses.json');
 const tabOf=r=>/首爾/.test(r)?'seoul':/京畿|仁川/.test(r)?'capital':/釜山/.test(r)?'busan':'regional';
-const a={path:'/zh/language-school-alliance/south-korea/',name:'韓國語校',titleZh:'韓國語言學校｜學校目錄・免費代辦｜海外督導 OTC',
- summaryZh:`按地區比較韓國${g.schools.length}筆大學語學院與語言學校資料。附官方網站、中文介紹、申請流程及免費代辦。`,
+const a={path:'/zh/language-school-alliance/south-korea/',name:'韓國語校',titleZh:'韓國語言學校｜學校目錄・申請代辦｜海外督導 OTC',
+ summaryZh:`按地區比較韓國${g.schools.length}筆大學語學院與語言學校資料。附官方網站、中文介紹、申請流程及代辦收費說明：簽約語學堂免代辦費，未簽約的只收少量代辦費。`,
  shareImageZh:'/assets/social/south-korea-language-schools-share-20261211.png',socialImageVersion:'v=20261211-us-style',socialImageWidth:1200,socialImageHeight:600,
  programmes:g.schools.map((s,i)=>{const c=C[s.url];const facts=c?[['上課時間',c.time],['費用',c.fee],['簽證',c.visa]].filter(x=>x[1]).map(([h,t])=>h+'：'+t).join('；')+'。':'';
   let fee=c&&c.fee?c.fee.replace(/^費用：/,'').split('；')[0].replace(/學費\s*/g,''):'';if(!fee||/未列/.test(fee))fee='以官網為準';
@@ -28,7 +28,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 </article>`;
 const guides=[['申請流程','<ol><li>提供學習目標、開課月份、週數、韓語程度與預算。</li><li>比較課程、確認名額、完整報價及取消條款。</li><li>按校方程序準備及遞交申請。</li><li>確認入學，準備 D-4 簽證材料與行前安排。</li></ol>'],
  ['簽證資格',government('south-korea')],
- ['服務費用','<p>確認適用合作項目後，語校申請代辦及簽證材料協助免收 OTC 服務費；學費、報名費、住宿、翻譯、保險、簽證官費等第三方費用另付。</p><p>相關服務：<a href="/zh/services/korea-transfer-application/">韓國插班</a> · <a href="/zh/services/korea-undergraduate-application/">韓國本科</a> · <a href="/zh/services/korea-masters-application/">韓國碩士</a></p>'],
+ ['服務費用','<p><b>簽約語學堂：</b>申請代辦及簽證材料協助免收 OTC 代辦費。</p><p><b>未簽約語學堂：</b>校方不付佣金，OTC 只收少量代辦費，比一般韓國本科、插班、碩士申請便宜，按學校於開始前書面確認。</p><p>學費、報名費、住宿、翻譯、保險、簽證官費等第三方費用另付。</p><p>相關服務：<a href="/zh/services/korea-transfer-application/">韓國插班</a> · <a href="/zh/services/korea-undergraduate-application/">韓國本科</a> · <a href="/zh/services/korea-masters-application/">韓國碩士</a></p>'],
  ['資料說明','<p>'+g.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a>`).join(' · ')+'</p><p>本清單不是全國完整登記冊；收錄不表示每所學校均與 OTC 簽有合作協議。同校不同校區分開列示；實際校區、開課與代辦安排由校方確認。</p>']];
 const ids=['process','government','service','notes'];const guide=guides.map(([t,b],i)=>`<details class="em-guide" id="${ids[i]}"><summary>${t}</summary><div class="em-guide-body one">${b}</div></details>`).join('');
 const render=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'korea-language-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
