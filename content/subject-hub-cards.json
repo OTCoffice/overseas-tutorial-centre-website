@@ -1,0 +1,518 @@
+{
+ "tabs": [
+  "人文社科",
+  "商科法學",
+  "理工電腦",
+  "醫學健康",
+  "藝術音樂"
+ ],
+ "groups": [
+  {
+   "id": "hum",
+   "label": "人文社科",
+   "desc": "跨文化、性別、社工、社會科學",
+   "anchor": "sec-hum",
+   "heroNote": ""
+  },
+  {
+   "id": "biz",
+   "label": "商科法學",
+   "desc": "會計金融、經濟管理、法學",
+   "anchor": "sec-biz",
+   "heroNote": ""
+  },
+  {
+   "id": "stem",
+   "label": "理工電腦",
+   "desc": "理科、工科、電腦與 AI",
+   "anchor": "sec-stem",
+   "heroNote": ""
+  },
+  {
+   "id": "med",
+   "label": "醫學健康",
+   "desc": "獸醫、中醫、護理",
+   "anchor": "sec-med",
+   "heroNote": ""
+  },
+  {
+   "id": "art",
+   "label": "藝術設計",
+   "desc": "純藝、視傳、攝影、策展、舞美、作品集",
+   "anchor": "sec-art",
+   "heroNote": ""
+  },
+  {
+   "id": "fm",
+   "label": "影視音樂",
+   "desc": "電影製作、導演、音樂院校",
+   "anchor": "sec-fm",
+   "heroNote": ""
+  }
+ ],
+ "cards": [
+  {
+   "tab": "人文社科",
+   "group": "hum",
+   "title": "跨文化研究",
+   "region": "人文",
+   "desc": "耶魯、牛津、劍橋、LSE、海德堡、萊頓、港大等 118 所大學的跨文化、性別、移民與文化研究碩博課程。",
+   "chips": [
+    "碩博",
+    "118 所"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/intercultural-studies/"
+   },
+   "id": "humanities"
+  },
+  {
+   "tab": "人文社科",
+   "group": "hum",
+   "title": "性別媒體",
+   "region": "人文",
+   "desc": "LSE 性別媒體文化碩士、英國歐洲美國及港台院校，碩士與博士並列。",
+   "chips": [
+    "LSE",
+    "碩博"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/gender-media-culture/"
+   }
+  },
+  {
+   "tab": "人文社科",
+   "group": "hum",
+   "title": "社工留學",
+   "region": "社科",
+   "desc": "按國家查社工本科、轉專業碩士、專業註冊、就業與居留：英美加澳紐愛新港。",
+   "chips": [
+    "九地",
+    "註冊"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/social-work/"
+   },
+   "id": "social-work"
+  },
+  {
+   "tab": "人文社科",
+   "group": "hum",
+   "title": "社科選校",
+   "region": "社科",
+   "desc": "社會學、心理學、政治、教育：研究方法、資料分析與寫作，按背景選校。",
+   "chips": [
+    "選校",
+    "文書"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/university-application-advisory/"
+   },
+   "id": "social"
+  },
+  {
+   "tab": "商科法學",
+   "group": "biz",
+   "title": "會計金融",
+   "region": "商科",
+   "desc": "3+1 插班、會計金融碩士與 ACCA 豁免，按成績和預算選校。",
+   "chips": [
+    "3+1",
+    "ACCA"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/accounting-finance/"
+   },
+   "id": "business"
+  },
+  {
+   "tab": "商科法學",
+   "group": "biz",
+   "title": "商科選校",
+   "region": "商科",
+   "desc": "經濟、金融、管理、市場營銷：數學基礎、案例分析與學術表達。",
+   "chips": [
+    "選校",
+    "文書"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/university-application-advisory/"
+   }
+  },
+  {
+   "tab": "商科法學",
+   "group": "biz",
+   "title": "法學留學",
+   "region": "法學",
+   "desc": "高中申本科、法本升碩、非法本轉法學；比較 LLB、JD、LLM 與研究型學位，連接實習和求職。",
+   "chips": [
+    "LLB",
+    "LLM"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/law/"
+   },
+   "id": "law"
+  },
+  {
+   "tab": "理工電腦",
+   "group": "stem",
+   "title": "理科選校",
+   "region": "理科",
+   "desc": "數學、物理、化學、生物：核對先修科目，整理實驗與研究經歷。",
+   "chips": [
+    "先修科",
+    "研究"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/university-application-advisory/"
+   },
+   "id": "science"
+  },
+  {
+   "tab": "理工電腦",
+   "group": "stem",
+   "title": "工科選校",
+   "region": "工科",
+   "desc": "機械、電機、土木、化學工程：數理基礎、工程項目及實作經歷。",
+   "chips": [
+    "數理",
+    "項目"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/university-application-advisory/"
+   },
+   "id": "engineering"
+  },
+  {
+   "tab": "理工電腦",
+   "group": "stem",
+   "title": "電腦資訊",
+   "region": "電腦",
+   "desc": "電腦科學、數據科學、人工智能：數學、程式設計與個人項目。",
+   "chips": [
+    "AI",
+    "項目"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/university-application-advisory/"
+   },
+   "id": "computing"
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "英國獸醫",
+   "region": "獸醫",
+   "desc": "RVC、劍橋、布里斯托、愛丁堡等 11 所獸醫學院，本科、畢業生課程與面試。",
+   "chips": [
+    "11 所",
+    "面試"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/uk-veterinary/"
+   },
+   "id": "medicine"
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "澳洲獸醫",
+   "region": "獸醫",
+   "desc": "墨大、悉大 DVM 先修科與 7 所獸醫學院，本科直入或學士後四年。",
+   "chips": [
+    "DVM",
+    "7 所"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/australia-veterinary/"
+   }
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "波蘭獸醫",
+   "region": "獸醫",
+   "desc": "華沙生命科學大學英語獸醫 5.5 年課程，學費與歐洲註冊。",
+   "chips": [
+    "英語授課",
+    "歐洲註冊"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/poland-veterinary-sggw/"
+   }
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "香港中醫",
+   "region": "醫護",
+   "desc": "副學士到大學的香港中醫課程與註冊路線。",
+   "chips": [
+    "香港",
+    "註冊"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/chinese-medicine-hong-kong/"
+   }
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "護理升學",
+   "region": "醫護",
+   "desc": "按國家比較護理課程、入學要求與護士註冊。",
+   "chips": [
+    "多國",
+    "護士"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/nursing/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "純藝留學",
+   "region": "藝術",
+   "desc": "五大洲 46 所純藝 MFA／MA：學制、學費、入學要求與值不值。",
+   "chips": [
+    "46 所",
+    "碩博"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/uk-fine-art/"
+   },
+   "id": "art"
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "視覺傳達",
+   "region": "設計",
+   "desc": "27 個國家地區、137 項視傳與相關設計課程，本碩層次與學費。",
+   "chips": [
+    "137 項",
+    "本碩"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/visual-communication/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "攝影留學",
+   "region": "藝術",
+   "desc": "50 所國際院校攝影本碩博，偏藝術創作。",
+   "chips": [
+    "50 所",
+    "本碩博"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/photography/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "攝影選科",
+   "region": "藝術",
+   "desc": "A-level 攝影怎樣配科，申英國名校和藝術院校。",
+   "chips": [
+    "A-level",
+    "選科"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/a-level-photography-uk-degrees/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "策展藝管",
+   "region": "藝術",
+   "desc": "策展、藝管與藝術收藏 26 個碩士，起薪和市場數字。",
+   "chips": [
+    "26 個",
+    "碩士"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/curating-arts-management/"
+   },
+   "id": "curating"
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "藝史院校",
+   "region": "藝術",
+   "desc": "藝術史碩士 93 個項目：北美、英國、歐洲、港新台、澳紐。",
+   "chips": [
+    "93 項",
+    "碩士"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/art-history-masters-schools/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "藝術碩士",
+   "region": "藝術",
+   "desc": "英國與港澳 12 個藝術碩士的學費、成績與語言。",
+   "chips": [
+    "英港澳",
+    "12 個"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/art-masters-uk-hk/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "舞台設計",
+   "region": "設計",
+   "desc": "舞美、燈光與製作管理的英國課程方向。",
+   "chips": [
+    "英國",
+    "舞美"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/stage-design/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "台灣藝設",
+   "region": "設計",
+   "desc": "台灣本地高中高職藝術設計升學：統測、學測、術科。",
+   "chips": [
+    "台灣",
+    "術科"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/taiwan-art-design-admissions/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "art",
+   "title": "作品輔導",
+   "region": "作品",
+   "desc": "作品集從關鍵詞、草稿到過程頁，按各校分版本。",
+   "chips": [
+    "作品集",
+    "導師"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/art-portfolio-coaching/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "fm",
+   "title": "影視留學",
+   "region": "影視",
+   "desc": "五大洲 32 所院校的電影製作、導演與影視研究，本碩博、學費與拍片隱形開銷。",
+   "chips": [
+    "32 所",
+    "本碩博"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/film-media/"
+   },
+   "id": "film"
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "fm",
+   "title": "影視碩士",
+   "region": "影視",
+   "desc": "編導、電影導演碩士怎麼選：NFTS、USC、浸大、中央大學、K-Arts 等。",
+   "chips": [
+    "導演",
+    "碩士"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/film-directing-masters/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "fm",
+   "title": "音樂留學",
+   "region": "音樂",
+   "desc": "荷蘭、德國、西班牙、香港、新加坡音樂院校，交換、轉學與升碩。",
+   "chips": [
+    "多國",
+    "試奏"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/music/"
+   },
+   "id": "music"
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "fm",
+   "title": "音樂碩士",
+   "region": "音樂",
+   "desc": "港新音樂碩士：港大、中大、浸大、演藝、國大等的學費與試奏。",
+   "chips": [
+    "港新",
+    "碩士"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/music-masters-hk-sg/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
+   "group": "fm",
+   "title": "德國音樂",
+   "region": "音樂",
+   "desc": "德國 24 所國立音樂學院，德語要求、學費與畢業找工。",
+   "chips": [
+    "24 所",
+    "德語"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/germany-music/"
+   }
+  }
+ ]
+}

@@ -1,0 +1,812 @@
+{
+ "path": "/zh/subject-planning/film-media/",
+ "name": "影視留學",
+ "titleZh": "影視留學｜五大洲 32 所院校：NFTS、倫敦電影學院、南加大、東國大學、中央大學、韓藝綜、浸會學費與隱形開銷｜海外督導 OTC",
+ "summaryZh": "電影、導演、影視製作與電影研究留學院校對比：英國 NFTS、倫敦電影學院、金匠、愛丁堡、約克，美國南加大、紐約大學、UCLA、AFI，歐洲 FAMU、阿爾托，韓國東國大學、中央大學、韓國藝術綜合學校，香港浸會、演藝學院，東京藝大，澳洲 AFTRS 等 32 所，列明本碩博課程、學費、入學要求和拍片隱形開銷。",
+ "updated": "2026-12-11",
+ "shareImageZh": "/assets/social/film-media-share-20261211.png",
+ "socialImageVersion": "v=20261211-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "intro": "影視留學先分兩條路：拍片實作（導演、製片、攝影、剪輯）和影視研究（影史、理論、評論）。下面按地區列出 32 所院校：英國、北美、歐洲、韓國、港新日台、澳洲，每張卡把本科、碩士、博士放在一起，寫明學費和入學要求。非英語授課：韓國院校（韓語，看 TOPIK）、東京藝大（日語）、臺北藝大（中文）；FAMU、阿爾托、香港和新加坡院校英語授課。影視比其他專業多一筆「隱形開銷」：拍作業和畢業片的演員、場地、道具、交通，多數學校要學生自付或小組分攤；NFTS、倫敦電影學院等片校把製作費含在學費內。QS 排名為 QS 2027 世界大學綜合排名；專門片校不參加綜合排名。以下為一般規劃，並非個案錄取評估；核對 2026-12-11，以各校官網為準。",
+ "sources": [
+  [
+   "英國國家電影電視學校｜官方頁面",
+   "https://nfts.co.uk/directing-fiction"
+  ],
+  [
+   "倫敦電影學院｜官方頁面",
+   "https://lfs.org.uk/node/4537"
+  ],
+  [
+   "倫敦大學金匠學院｜官方頁面",
+   "https://www.gold.ac.uk/pg/ma-filmmaking-directing-fiction/"
+  ],
+  [
+   "愛丁堡大學｜官方頁面",
+   "https://study.ed.ac.uk/programmes/postgraduate-taught/733-film-directing"
+  ],
+  [
+   "約克大學｜官方頁面",
+   "https://www.york.ac.uk/study/undergraduate/courses/bsc-film-television-production/"
+  ],
+  [
+   "布里斯托大學｜官方頁面",
+   "https://www.bristol.ac.uk/study/undergraduate/2026/film-television/ba-film-and-television/"
+  ],
+  [
+   "華威大學｜官方頁面",
+   "https://warwick.ac.uk/study/undergraduate/courses/ba-film-studies"
+  ],
+  [
+   "倫敦大學學院｜官方頁面",
+   "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/film-studies-ma-2026"
+  ],
+  [
+   "金斯頓大學｜官方頁面",
+   "https://www.kingston.ac.uk/study/postgraduate/film-making-ma"
+  ],
+  [
+   "威斯敏斯特大學｜官方頁面",
+   "https://www.westminster.ac.uk/film-and-television-courses/2026-27/september/full-time/film"
+  ],
+  [
+   "南加州大學｜官方頁面",
+   "https://cinema.usc.edu/admissions/tuition.cfm"
+  ],
+  [
+   "紐約大學｜官方頁面",
+   "https://tisch.nyu.edu/grad-film"
+  ],
+  [
+   "加州大學洛杉磯分校｜官方頁面",
+   "https://www.tft.ucla.edu/programs/production-directing-mfa/"
+  ],
+  [
+   "美國電影學院｜官方頁面",
+   "https://conservatory.afi.com/directing/"
+  ],
+  [
+   "布拉格表演藝術學院電影學院｜官方頁面",
+   "https://www.famu.cz/en/departments/famu-international-fi/master-studies/directing/"
+  ],
+  [
+   "阿爾托大學｜官方頁面",
+   "https://www.aalto.fi/en/study-options/film-directing-master-of-arts-art-and-design"
+  ],
+  [
+   "荷蘭電影學院｜官方頁面",
+   "https://www.filmacademie.ahk.nl/en/master-programmes/master-of-film-artistic-research-in-and-through-cinema/"
+  ],
+  [
+   "東國大學｜官方頁面",
+   "https://www.dongguk.edu/"
+  ],
+  [
+   "中央大學｜官方頁面",
+   "https://gci.cau.ac.kr/sub03/sub01.php"
+  ],
+  [
+   "韓國藝術綜合學校｜官方頁面",
+   "https://www.karts.ac.kr/en/karts/finance.do"
+  ],
+  [
+   "漢陽大學｜官方頁面",
+   "https://www.hanyang.ac.kr/"
+  ],
+  [
+   "成均館大學｜官方頁面",
+   "https://www.skku.edu/"
+  ],
+  [
+   "慶熙大學｜官方頁面",
+   "https://www.khu.ac.kr/"
+  ],
+  [
+   "香港浸會大學｜官方頁面",
+   "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-fine-arts-mfa-in-cinematic-arts-and-creative-practice"
+  ],
+  [
+   "香港演藝學院｜官方頁面",
+   "https://www.hkapa.edu/admissions/fees-and-scholarships/fees"
+  ],
+  [
+   "香港城市大學｜官方頁面",
+   "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p80.htm"
+  ],
+  [
+   "南洋理工大學｜官方頁面",
+   "https://www.ntu.edu.sg/adm"
+  ],
+  [
+   "東京藝術大學｜官方頁面",
+   "https://admissions.geidai.ac.jp/"
+  ],
+  [
+   "國立臺北藝術大學｜官方頁面",
+   "https://www.tnua.edu.tw/"
+  ],
+  [
+   "澳洲電影電視廣播學院｜官方頁面",
+   "https://www.aftrs.edu.au/?p=449"
+  ],
+  [
+   "墨爾本大學｜官方頁面",
+   "https://study.unimelb.edu.au/find/courses/graduate/master-of-film-and-television"
+  ],
+  [
+   "悉尼大學｜官方頁面",
+   "https://www.sydney.edu.au/courses/courses/pc/master-of-film-and-screen-arts.html"
+  ]
+ ],
+ "groups": [
+  {
+   "id": "uk",
+   "label": "英國院校",
+   "desc": "專業片校、倫敦一年制碩士、綜合大學影視系",
+   "anchor": "sec-uk",
+   "heroNote": "片校與名校"
+  },
+  {
+   "id": "na",
+   "label": "北美院校",
+   "desc": "好萊塢片校，三年制 MFA 為主",
+   "anchor": "sec-na",
+   "heroNote": "學費最高"
+  },
+  {
+   "id": "eu",
+   "label": "歐洲院校",
+   "desc": "英語授課的導演碩士，學費較低",
+   "anchor": "sec-eu",
+   "heroNote": "英語授課"
+  },
+  {
+   "id": "kr",
+   "label": "韓國院校",
+   "desc": "韓語授課，看 TOPIK 和實技",
+   "anchor": "sec-kr",
+   "heroNote": "韓語授課"
+  },
+  {
+   "id": "asia",
+   "label": "港新日台",
+   "desc": "香港、新加坡英語授課；日本、台灣本地語言",
+   "anchor": "sec-asia",
+   "heroNote": "離家近"
+  },
+  {
+   "id": "oc",
+   "label": "澳洲院校",
+   "desc": "國家片校與綜合名校",
+   "anchor": "sec-oc",
+   "heroNote": "國際生受限"
+  }
+ ],
+ "dir": {
+  "tabs": [
+   "英國院校",
+   "北美院校",
+   "歐洲院校",
+   "亞洲院校",
+   "大洋洲院校"
+  ],
+  "title": "影視留學",
+  "subtitle": "按地區看院校，每所學校列出本科、碩士、博士課程、學費和要求，並附一句值不值得讀。",
+  "search": "搜尋 學校、導演、TOPIK、雅思",
+  "tip": "學費、截止日每年更新；第三方數字已註明，申請時以官網為準。"
+ },
+ "cards": [
+  [
+   "英國院校",
+   "英國國家電影電視學校",
+   "倫敦近郊",
+   "<p class=\"ap-en\">National Film and Television School (NFTS)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">劇情導演 MA Directing Fiction（2 年，1 月入學）</span><small>學費以官網為準；同校紀錄片導演 MA 國際生 £26,000／年（UCAS）｜作品＋面試，不設統一分數線</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>英國最強的專業片廠式學校，兩年都在拍片；製作費、器材和場地全含在學費內，隱形開銷最少。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "專業片校",
+     "含製作費",
+     "兩年制"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nfts.co.uk/directing-fiction"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>劇情導演碩士兩年全日制，錄取後先上約 4 週導演基礎課（差旅住宿自理）。每份碩士申請收 £25 不退費；確認學位交 £500 訂金；學生製作費、校內設施和器材都已包含在學費內。紀錄片導演 MA 在 UCAS 列明國際生 £26,000／年。</p><ul><li><a href=\"https://nfts.co.uk/directing-fiction\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "倫敦電影學院",
+   "倫敦",
+   "<p class=\"ap-en\">London Film School (LFS)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影製作 MA Filmmaking（2 年）</span><small>國際生第一年 £34,626、第二年 £34,326（2026/27 入學）｜一年三次入學（9、1、5 月）｜作品＋面試</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">編劇／製片 MA（1 年）</span><small>製片 MA 國際生約 £26,041（2026/27）</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>倫敦市中心的老牌片校，不先分科、各崗位輪著做；學費含練習片和畢業片的拍攝預算。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "老牌片校",
+     "含拍片費",
+     "一年三招"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://lfs.org.uk/node/4537"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>MA Filmmaking 兩年制，2026 年 9 月、2027 年 1 月和 5 月入學：國際生第一年 £34,626（含 £300 簽證行政費）、第二年 £34,326，兩年合共 £68,952；申請費 £50 不退。學費包含三個模組的練習片及畢業片製作費。</p><ul><li><a href=\"https://lfs.org.uk/node/4537\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "倫敦大學金匠學院",
+   "倫敦",
+   "<p class=\"ap-en\">Goldsmiths, University of London</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">媒體傳播 BA Media and Communications</span><small>學費以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影製作（導演）MA/MFA Filmmaking (Directing)（1 年）</span><small>國際生 £32,000（2026/27）、£33,300（2027/28）｜雅思 7.0（申請時）｜導演問卷＋PechaKucha</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">媒體傳播 MPhil/PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>倫敦最熱門的一年制拍片碩士，分導演、攝影、剪輯、製片等方向組片組；導演方向競爭最大。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "一年制",
+     "雅思7",
+     "倫敦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gold.ac.uk/pg/ma-filmmaking-directing-fiction/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>MA/MFA Filmmaking（Directing）一年全日制，每學期至少一部片，最後完成大型製作。2026/27 國際生學費 £32,000；學校 2027/28 研究生學費表列明 £33,300。非英語國家申請人遞交時須有雅思 7.0，另交導演問卷及 PechaKucha。</p><ul><li><a href=\"https://www.gold.ac.uk/pg/ma-filmmaking-directing-fiction/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "愛丁堡大學",
+   "愛丁堡",
+   "<p class=\"ap-en\">The University of Edinburgh｜Edinburgh College of Art</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影導演 MA Film Directing（1 年）</span><small>國際生 £31,600（2025/26）｜二等一（2:1）學位（第三方）｜偏紀錄片</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影研究 MSc Film Studies</span><small>以官網為準</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">電影與跨媒介 PhD Film Studies</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>英國歷史最久的導演碩士之一，方向偏紀錄片和非虛構；另有一年愛丁堡＋一年巴黎的 MFA Film Art。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "QS 2027 第 35",
+     "紀錄片強",
+     "藝術學院"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/733-film-directing"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>MA Film Directing 一年全日制，2027 年 9 月入學。學校 2025-26 年授課碩士學費表列明國際生 £31,600；愛丁堡畢業生可享 10% 學費折扣。課程聚焦紀錄片實務。</p><ul><li><a href=\"https://study.ed.ac.uk/programmes/postgraduate-taught/733-film-directing\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "約克大學",
+   "約克",
+   "<p class=\"ap-en\">University of York</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">影視製作 BSc Film and Television Production（3 年）</span><small>國際生 £26,900（2026/27，第三方）｜IB 35 分｜雅思 6.5；托福 87</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影視導演 MA Directing for Film and Television（1 年）</span><small>國際生約 £32,900（2026/27，同系製片、剪輯 MA 價）｜雅思 6.5（單項 6.0）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">影視 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>英國少數把拍片放進理學士的學校，校友參與《粗野派》等片；製片、剪輯、導演分開讀碩士。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "ScreenSkills",
+     "本碩都有",
+     "分科碩士"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.york.ac.uk/study/undergraduate/courses/bsc-film-television-production/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>BSc Film and Television Production 三年制，UCAS 代碼 W600；第三方資料列國際生 £26,900（2026/27），雅思 6.5、托福 87、IB 35 分。影視碩士分導演、製片、剪輯等，同系製片和剪輯 MA 2026/27 國際生學費 £32,900，一年全日制，雅思 6.5、單項不低於 6.0。</p><ul><li><a href=\"https://www.york.ac.uk/study/undergraduate/courses/bsc-film-television-production/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "布里斯托大學",
+   "布里斯托",
+   "<p class=\"ap-en\">University of Bristol</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">影視 BA Film and Television（3 年）</span><small>約 £32,500（2027/28，同系電影英文雙學位價）｜A-level AAB；IB 34（HL 17）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">製片導演 MA Producing and Directing</span><small>以官網為準</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">影視 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>理論＋實踐並重的老牌影視系，布里斯托是聯合國教科文組織「電影之都」。想讀研究又想動手拍片的人合適。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "QS 2027 第 57",
+     "電影之都",
+     "理論實踐"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/undergraduate/2026/film-television/ba-film-and-television/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>BA Film and Television（4M5N）標準錄取 AAB，IB 34 分（HL 17）。同系 BA Film and English 2027/28 國際生學費 £32,500。碩士 MA Producing and Directing 同時訓練製片和導演，最後選獨立製作或業界實習。</p><ul><li><a href=\"https://www.bristol.ac.uk/study/undergraduate/2026/film-television/ba-film-and-television/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "華威大學",
+   "考文垂",
+   "<p class=\"ap-en\">University of Warwick</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">電影研究 BA Film Studies（3 年）</span><small>約 £27,870（2026，第三方）｜A-level AAB，含一科論述類科目</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影視研究 MA Film and Television Studies</span><small>以官網為準</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">影視研究 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>偏理論、評論和影史，不以拍片為主；《衛報》2026 媒體與電影研究排英國第一。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "QS 2027 第 68",
+     "偏理論",
+     "衛報第一"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://warwick.ac.uk/study/undergraduate/courses/ba-film-studies"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>BA Film Studies 典型錄取 AAB，須含一科 A 級：古典文明、戲劇、英語、英國文學、電影、歷史、媒體、哲學、政治、宗教或社會學其中之一。課程涵蓋影視史、理論、分析與評論，最後一年可選拍片、剪輯、策展等。</p><ul><li><a href=\"https://warwick.ac.uk/study/undergraduate/courses/ba-film-studies\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "倫敦大學學院",
+   "倫敦",
+   "<p class=\"ap-en\">University College London (UCL)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影研究 MA Film Studies（1 年）</span><small>國際生 £35,400（2026/27）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">電影研究 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>純理論碩士，名校光環強，適合想讀研究、走策展、評論或學術的人；不教拍片。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "QS 2027 第 8",
+     "理論碩士",
+     "倫敦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/film-studies-ma-2026"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>MA Film Studies 全日制一年，2026/27 海外生學費 £35,400（兼讀兩年每年 £17,700），2026 年 9 月入學。</p><ul><li><a href=\"https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/film-studies-ma-2026\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "金斯頓大學",
+   "倫敦",
+   "<p class=\"ap-en\">Kingston University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">電影製作 Filmmaking BA (Hons)</span><small>學費以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影製作 Film Making MA（1 年）</span><small>約 £22,600（第三方）</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>倫敦學費較低的拍片學校，有 4K、8mm、16mm 菲林機；校內辦金斯頓國際電影節。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "學費較低",
+     "菲林機",
+     "影展合作"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kingston.ac.uk/study/postgraduate/film-making-ma"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Film Making MA 實務為主，學生輪做各製作崗位，有 8mm、16mm 菲林機和 Cintel 掃描機；學校主辦金斯頓國際電影節。本科 Filmmaking BA 獲《衛報》2027 電影製作與攝影倫敦第一。</p><ul><li><a href=\"https://www.kingston.ac.uk/study/postgraduate/film-making-ma\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "英國院校",
+   "威斯敏斯特大學",
+   "倫敦",
+   "<p class=\"ap-en\">University of Westminster</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影視動態影像 MA Film, TV and Moving Image（1 年）</span><small>國際生 £18,685（2025/26）｜可交 5 分鐘內短片或 400 字分析</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>倫敦一年制碩士裡學費最低一檔，可選劇情編劇、非虛構拍攝或影像策展。</p>",
+   {
+    "group": "uk",
+    "chips": [
+     "學費低",
+     "一年制",
+     "倫敦"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.westminster.ac.uk/film-and-television-courses/2026-27/september/full-time/film"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Film, TV and Moving Image MA 一年全日制，2025/26 國際生學費 £18,685。申請可交 5 分鐘內的非虛構短片或影像論文，或 400 字片段分析。</p><ul><li><a href=\"https://www.westminster.ac.uk/film-and-television-courses/2026-27/september/full-time/film\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "北美院校",
+   "南加州大學",
+   "洛杉磯",
+   "<p class=\"ap-en\">University of Southern California｜School of Cinematic Arts</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">影視製作 BA Film and Television Production</span><small>US$75,384／年（2026-27 本科統一學費）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影視製作 MFA Film & Television Production（3 年）</span><small>第一年約 US$49,495（2025-26，18 學分）｜秋季 11 月 15 日、春季 8 月 15 日截止</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">電影與媒體研究 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>好萊塢最強的電影學院之一，校友遍佈業界；學費高，拍片器材費另計。</p>",
+   {
+    "group": "na",
+    "chips": [
+     "好萊塢",
+     "秋春入學",
+     "學費高"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cinema.usc.edu/admissions/tuition.cfm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>電影學院 2025-26 研究生學費每學分 US$2,624，影視製作 MFA 第一年 18 學分約 US$49,495；另有強制雜費。2026-27 本科統一學費 US$75,384。MFA 秋季入學 11 月 15 日截止，另設春季入學 8 月 15 日截止。</p><ul><li><a href=\"https://cinema.usc.edu/admissions/tuition.cfm\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "北美院校",
+   "紐約大學",
+   "紐約",
+   "<p class=\"ap-en\">New York University｜Tisch School of the Arts</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">影視 BFA Film and Television</span><small>約 US$60,160／年（第三方）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">研究生電影 Graduate Film MFA（3 年）</span><small>每學分約 US$1,551（第三方）｜至少拍 4 部短片＋畢業作</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">電影研究 PhD Cinema Studies</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>紐約獨立電影重鎮，三年 MFA 至少拍四部短片，其中一部須用菲林；拍片費主要自付。</p>",
+   {
+    "group": "na",
+    "chips": [
+     "QS 2027 第 58",
+     "須拍菲林",
+     "三年制"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tisch.nyu.edu/grad-film"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Graduate Film MFA 三年連續課程，每人至少拍四部短片加畢業作，其中一個項目須用菲林拍攝，不接受轉學分。</p><ul><li><a href=\"https://tisch.nyu.edu/grad-film\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "北美院校",
+   "加州大學洛杉磯分校",
+   "洛杉磯",
+   "<p class=\"ap-en\">University of California, Los Angeles｜School of Theater, Film and Television</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">影視數碼媒體 BA Film, Television and Digital Media</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">製作／導演 MFA Production/Directing（3 年）</span><small>以官網為準｜目的陳述、個人陳述、1–3 頁短片梗概</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">電影與媒體研究 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>公立名校，三年制 MFA，劇情和紀錄片二選一；每年只收秋季。</p>",
+   {
+    "group": "na",
+    "chips": [
+     "QS 2027 第 49",
+     "三年制",
+     "秋季入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tft.ucla.edu/programs/production-directing-mfa/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>製作／導演 MFA 三年全日制，每年只收秋季。申請交目的陳述 1–2 頁、個人陳述及 1–3 頁短片梗概，選劇情或紀錄片方向。</p><ul><li><a href=\"https://www.tft.ucla.edu/programs/production-directing-mfa/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "北美院校",
+   "美國電影學院",
+   "洛杉磯",
+   "<p class=\"ap-en\">AFI Conservatory</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">導演 MFA Directing（2 年）</span><small>以官網為準｜GradCAS 申請，同年最多報兩科</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>片廠式兩年制，第一年最多拍三部劇情短片，畢業作參加業界展映。</p>",
+   {
+    "group": "na",
+    "chips": [
+     "專業片校",
+     "兩年制",
+     "秋季入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://conservatory.afi.com/directing/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>導演 MFA 兩年全日制，每年只收秋季。第一年最多執導三部劇情短片，第二年完成畢業作並參加業界導演展映；經 GradCAS 申請，同一年最多報兩個專業。</p><ul><li><a href=\"https://conservatory.afi.com/directing/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "歐洲院校",
+   "布拉格表演藝術學院電影學院",
+   "布拉格",
+   "<p class=\"ap-en\">FAMU, Academy of Performing Arts in Prague</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影導演 MA Directing Cinema and Digital Media（3 年，英語授課）</span><small>以官網為準</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>歐洲老牌電影學院的英語國際部，劇情和紀錄片都可；學費比英美低。</p>",
+   {
+    "group": "eu",
+    "chips": [
+     "英語授課",
+     "三年制",
+     "歐洲老牌"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.famu.cz/en/departments/famu-international-fi/master-studies/directing/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>FAMU International 的導演碩士英語授課，三年全日制，面向已有學士學位、想發展導演及編導能力的人。</p><ul><li><a href=\"https://www.famu.cz/en/departments/famu-international-fi/master-studies/directing/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "歐洲院校",
+   "阿爾托大學",
+   "赫爾辛基",
+   "<p class=\"ap-en\">Aalto University｜ELO Film School Helsinki</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影導演 MA Film Directing（2 年，英語）</span><small>非歐盟生收費，以官網為準</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">藝術實踐博士 Doctoral Programme in Arts</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>集中劇情長片和劇集導演，目標是畢業就能拍長片；設獎學金。</p>",
+   {
+    "group": "eu",
+    "chips": [
+     "英語授課",
+     "兩年制",
+     "劇集導演"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aalto.fi/en/study-options/film-directing-master-of-arts-art-and-design"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>電影電視碩士下的導演主修，集中有劇本的劇情及劇集製作。非歐盟、歐洲經濟區及瑞士公民須付學費，金額及獎學金以阿爾托官網為準。</p><ul><li><a href=\"https://www.aalto.fi/en/study-options/film-directing-master-of-arts-art-and-design\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "歐洲院校",
+   "荷蘭電影學院",
+   "荷蘭",
+   "<p class=\"ap-en\">Netherlands Film Academy (AHK)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影碩士 Master of Film（2 年）</span><small>以官網為準｜每屆不超過 10 人｜2027 年入學 1 月 12 日截止</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>以電影做藝術研究的小班碩士，不是拍片入門課，要有學士和相當專業經驗。</p>",
+   {
+    "group": "eu",
+    "chips": [
+     "小班",
+     "兩年制",
+     "藝術研究"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.filmacademie.ahk.nl/en/master-programmes/master-of-film-artistic-research-in-and-through-cinema/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Master of Film 以電影進行藝術研究，每屆不超過 10 人；需學士學位及相當專業經驗，2027 年入學截止日 2027 年 1 月 12 日。</p><ul><li><a href=\"https://www.filmacademie.ahk.nl/en/master-programmes/master-of-film-artistic-research-in-and-through-cinema/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "東國大學",
+   "首爾",
+   "<p class=\"ap-en\">Dongguk University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">電影影像學科 영화영상학과（韓語授課）</span><small>學費以官網為準｜外國人特別招生，多數 TOPIK 3 級起</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">一般大學院 電影影像學科（碩博）</span><small>每年約 673 萬韓元＋入學金約 105 萬（大學資訊公示，第三方整理）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影像大學院 電影影像製作學科（專門）</span><small>每年約 659 萬韓元（同上）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">電影影像學 博士</span><small>同一般大學院</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>韓國影視圈名校，南山腳下，校友多在業內。拍作業、畢業作品的製作費主要自付，小組分攤。</p>",
+   {
+    "group": "kr",
+    "chips": [
+     "QS 2027 第 520",
+     "韓語授課",
+     "影視名校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.dongguk.edu/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>東國大學設本科電影影像學科，研究生有一般大學院（學術、日間）、影像大學院（專門）及文化藝術大學院（特殊、夜間）。韓國大學資訊公示整理：一般大學院電影影像學科年學費約 6,730,000 韓元、入學金 1,047,000 韓元；影像大學院電影影像製作學科年學費約 6,593,000 韓元。文化藝術大學院每學期 5,380,000 韓元。</p><ul><li><a href=\"https://www.dongguk.edu/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "中央大學",
+   "首爾",
+   "<p class=\"ap-en\">Chung-Ang University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">表演影像創作學部（電影）공연영상창작학부</span><small>學費以官網為準｜韓語未達標可先預錄取，2 年內考到 TOPIK 4 級</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">先端影像大學院 GSAIM（MFA 電影製作）</span><small>以官網為準｜經 Global Content Institute 招外國生</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">先端影像大學院 博士</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>韓國首個電影媒體製作 MFA，2022 年入選 OTT 專門大學院支援；本科影視實技考試競爭大。</p>",
+   {
+    "group": "kr",
+    "chips": [
+     "QS 2027 第 432",
+     "韓語授課",
+     "OTT 支援"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gci.cau.ac.kr/sub03/sub01.php"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>先端影像大學院自 2025 年 12 月起經 Global Content Institute 招外國學生。本科外國人招生：韓語未達標者可獲「預備合格」，2 年內取得 TOPIK 4 級或修畢本校語學院 4 級後再報同一學系成為最終合格。</p><ul><li><a href=\"https://gci.cau.ac.kr/sub03/sub01.php\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "韓國藝術綜合學校",
+   "首爾",
+   "<p class=\"ap-en\">Korea National University of Arts (K-Arts)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">影像院 電影製作系（外國人定額外）</span><small>國立學費約每年 480 萬韓元（學校公佈）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影製作 MFA（2–3 年）</span><small>同上｜2027 研究生外國人招生已於 2026 年 7 月截止</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>韓國唯一國立藝術大學，影像院出了不少導演；學費比私立大學低很多。</p>",
+   {
+    "group": "kr",
+    "chips": [
+     "國立藝大",
+     "學費低",
+     "導演主修"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.karts.ac.kr/en/karts/finance.do"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>影像院設電影製作、廣播、多媒體、動畫、電影研究等系；研究生電影製作分導演、製片、攝影（含燈光）、錄音、剪輯、編劇主修，兩年或三年制。學校公佈年學費約 480 萬韓元，並設外國人獎學金及校內工讀。</p><ul><li><a href=\"https://www.karts.ac.kr/en/karts/finance.do\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "漢陽大學",
+   "首爾",
+   "<p class=\"ap-en\">Hanyang University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">戲劇電影學科 연극영화학과（韓語授課）</span><small>學費以官網為準｜外國人特別招生，TOPIK 要求以簡章為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">戲劇電影 碩士</span><small>以官網為準</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">戲劇電影 博士</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>綜合排名高的私立名校，戲劇電影系出了不少演員和導演。</p>",
+   {
+    "group": "kr",
+    "chips": [
+     "QS 2027 第 155",
+     "韓語授課",
+     "名校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hanyang.ac.kr/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>漢陽大學設戲劇電影學科，本科、碩士、博士齊全；外國人特別招生的韓語要求、實技考試和學費以當年簡章為準。</p><ul><li><a href=\"https://www.hanyang.ac.kr/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "成均館大學",
+   "首爾",
+   "<p class=\"ap-en\">Sungkyunkwan University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">影像學科 영상학과（韓語授課）</span><small>學費以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影像學 碩士</span><small>以官網為準</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">影像學 博士</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>韓國頂尖私立名校之一，影像學偏影視製作與媒體內容。</p>",
+   {
+    "group": "kr",
+    "chips": [
+     "QS 2027 第 108",
+     "韓語授課",
+     "名校"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.skku.edu/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>成均館大學設影像學科（Film, TV & Multimedia），外國人招生韓語要求、作品與學費以當年簡章為準。</p><ul><li><a href=\"https://www.skku.edu/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "慶熙大學",
+   "首爾",
+   "<p class=\"ap-en\">Kyung Hee University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">戲劇電影學科 연극영화학과（韓語授課）</span><small>學費以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">戲劇電影 碩士</span><small>以官網為準</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>韓國中國留學生最多的學校之一，戲劇電影學科偏表演與創作。</p>",
+   {
+    "group": "kr",
+    "chips": [
+     "QS 2027 第 309",
+     "韓語授課",
+     "中國生多"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.khu.ac.kr/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>慶熙大學設戲劇電影學科，外國人招生韓語要求、實技與學費以當年簡章為準。</p><ul><li><a href=\"https://www.khu.ac.kr/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "香港浸會大學",
+   "香港",
+   "<p class=\"ap-en\">Hong Kong Baptist University｜Academy of Film</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">電影電視 BA (Hons) Film and Television</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影視藝術與創意實踐 MFA Cinematic Arts and Creative Practice（2 年）</span><small>HK$436,000／全課程（2026/27 起）｜2027 年入學非本地生 6 月 7 日截止</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">電影學院 MPhil/PhD</span><small>自費全日制 HK$94,000／年；資助位 HK$47,000（2026/27）</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>香港影視教育重鎮，MFA 由三年改兩年，加入虛擬製片、VR、AI。</p>",
+   {
+    "group": "asia",
+    "chips": [
+     "QS 2027 第 216",
+     "英語授課",
+     "虛擬製片"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-fine-arts-mfa-in-cinematic-arts-and-creative-practice"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>MFA 影視藝術與創意實踐全日制兩年，學費 HK$436,000／全課程，英語授課；2027 年 9 月入學 2026 年 10 月 6 日開放，非本地生 2027 年 6 月 7 日截止。電影學院研究型碩博：資助學額 2026/27 年 HK$47,000，自費全日制 HK$94,000／年。</p><ul><li><a href=\"https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-fine-arts-mfa-in-cinematic-arts-and-creative-practice\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "香港演藝學院",
+   "香港",
+   "<p class=\"ap-en\">The Hong Kong Academy for Performing Arts</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">電影電視學院 藝術學士</span><small>非本地生 HK$63,000／年（2026/27）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影製作 MFA（全日 2 年／兼讀 3–4 年）</span><small>以官網為準｜主修導演、製片、編劇、攝影、剪輯、錄音等</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>香港唯一專門表演藝術學府，本科學費比英美低很多；碩士主修分得很細。</p>",
+   {
+    "group": "asia",
+    "chips": [
+     "專門藝校",
+     "學費低",
+     "主修細"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hkapa.edu/admissions/fees-and-scholarships/fees"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>2026/27 學士學位課程非本地生年學費 HK$63,000，分兩期繳付；電影製作 MFA 全日制兩年、兼讀三至四年，共 60 學分。</p><ul><li><a href=\"https://www.hkapa.edu/admissions/fees-and-scholarships/fees\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "香港城市大學",
+   "香港",
+   "<p class=\"ap-en\">City University of Hong Kong｜School of Creative Media</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">創意媒體 BA Creative Media</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">創意媒體 MFA Creative Media</span><small>HK$7,600／學分（2027/28 入學）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">創意媒體 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>偏新媒體、實驗影像和藝術科技，跟傳統拍片學校不同。</p>",
+   {
+    "group": "asia",
+    "chips": [
+     "QS 2027 第 52",
+     "新媒體",
+     "英語授課"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p80.htm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>MFA Creative Media 全日制自負盈虧課程，2027/28 入學學費每學分 HK$7,600，讀完前不變。</p><ul><li><a href=\"https://www.cityu.edu.hk/sgs/tuitionfee/sf_p80.htm\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "南洋理工大學",
+   "新加坡",
+   "<p class=\"ap-en\">Nanyang Technological University｜School of Art, Design and Media</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">數碼電影製作 BFA Digital Filmmaking</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">藝術設計媒體 碩士（研究型）</span><small>以官網為準</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">藝術設計媒體 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>亞洲頂尖綜合大學的藝術設計媒體學院，本科有數碼電影製作方向，英語授課。</p>",
+   {
+    "group": "asia",
+    "chips": [
+     "QS 2027 第 12",
+     "英語授課",
+     "新加坡"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/adm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>南洋理工大學藝術設計媒體學院本科設數碼電影製作方向，研究型碩博另行申請；學費及作品集要求以學校官網為準。</p><ul><li><a href=\"https://www.ntu.edu.sg/adm\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "東京藝術大學",
+   "橫濱",
+   "<p class=\"ap-en\">Tokyo University of the Arts｜Graduate School of Film and New Media</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">映像研究科 映畫專攻（導演等領域）</span><small>國立標準學費約每年 53.58 萬日圓（以官網為準）｜日語授課，須能用日語應試</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">映像研究科 博士</span><small>同上</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>日本唯一國立藝術大學的電影研究生院，考試要即日拍片，日語要好。</p>",
+   {
+    "group": "asia",
+    "chips": [
+     "國立藝大",
+     "日語授課",
+     "即日拍片"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.geidai.ac.jp/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>映像研究科映畫專攻設導演等領域。2026 年度二試按電郵發的劇本拍片上傳；2025 年度三試在馬車道校舍即日拍攝 10 分鐘內短片。日語授課。</p><ul><li><a href=\"https://admissions.geidai.ac.jp/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "國立臺北藝術大學",
+   "臺北",
+   "<p class=\"ap-en\">Taipei National University of the Arts｜School of Film and New Media</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">電影創作學系</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影創作學系碩士班</span><small>以官網為準</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>台灣電影人才搖籃之一，中文授課，學費比歐美低。</p>",
+   {
+    "group": "asia",
+    "chips": [
+     "中文授課",
+     "學費低",
+     "台灣"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tnua.edu.tw/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>電影與新媒體學院設電影創作學系學士班與碩士班，中文授課；境外生招生簡章、作品與學費以學校公佈為準。</p><ul><li><a href=\"https://www.tnua.edu.tw/\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "大洋洲院校",
+   "澳洲電影電視廣播學院",
+   "悉尼",
+   "<p class=\"ap-en\">Australian Film Television and Radio School (AFTRS)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">銀幕製作 Bachelor of Arts Screen: Production</span><small>以官網為準</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">銀幕碩士 Master of Arts Screen（2 年，分導演、編劇、製片等）</span><small>2025 全課程參考價 A$108,000｜目前國際生只收 Screen: Business 方向</small></div></div><div class=\"lv-row lv-none\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">博士不設</span></div></div></div><p class=\"ap-ex\"><b>值不值：</b>澳洲國家片校，碩士按崗位分科；但現時國際生只能報讀銀幕商業碩士，申請前要先確認。</p>",
+   {
+    "group": "oc",
+    "chips": [
+     "國家片校",
+     "兩年制",
+     "國際受限"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aftrs.edu.au/?p=449"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>AFTRS 國際生頁面寫明目前只接受國際學生申請 Master of Arts Screen: Business；2026 年國際生申請 10 月 13 日截止。2025 年 Master of Arts Screen 全日制參考課程費 A$108,000。</p><ul><li><a href=\"https://www.aftrs.edu.au/?p=449\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "大洋洲院校",
+   "墨爾本大學",
+   "墨爾本",
+   "<p class=\"ap-en\">The University of Melbourne｜Victorian College of the Arts</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">影視碩士 Master of Film and Television（2 年）</span><small>以官網為準｜作品集，入圍者面試｜每年 2 月入學</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">影視 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>澳洲排名最高的大學之一，維多利亞藝術學院的影視碩士兩年制、重實作。</p>",
+   {
+    "group": "oc",
+    "chips": [
+     "QS 2027 第 22",
+     "兩年制",
+     "2 月入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-film-and-television"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Master of Film and Television 兩年全日制，Southbank 校區，每年 2 月入學；須交作品集，入圍者另有面試。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/master-of-film-and-television\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "大洋洲院校",
+   "悉尼大學",
+   "悉尼",
+   "<p class=\"ap-en\">The University of Sydney</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">電影與銀幕藝術 Master of Film and Screen Arts</span><small>國際生學費以官網為準｜須視覺藝術等相關學士</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">藝術實踐 PhD</span><small>以官網為準</small></div></div></div><p class=\"ap-ex\"><b>值不值：</b>綜合名校的拍片碩士，從構思到成片，結合傳統電影和新影像。</p>",
+   {
+    "group": "oc",
+    "chips": [
+     "QS 2027 第 28",
+     "綜合名校",
+     "實作"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sydney.edu.au/courses/courses/pc/master-of-film-and-screen-arts.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Master of Film and Screen Arts 為授課型碩士，核心單元包括故事開發等，學位要求視覺藝術等相關學士或同等學歷；國際生學費以官網為準。</p><ul><li><a href=\"https://www.sydney.edu.au/courses/courses/pc/master-of-film-and-screen-arts.html\" target=\"_blank\" rel=\"noopener\">官方頁面 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-11。官方公開資料中文摘要，非官方譯文；註明「第三方」的數字來自課程資料網站；學費與要求以入學年度官網為準。</p>"
+   }
+  ]
+ ],
+ "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助選校、整理作品集和創作陳述、準備面試、遞交申請及跟進錄取。有合作傭金的院校免費代辦；不付傭金的院校 ¥2,800 申請 5 所（可付等值港幣或新台幣）。學費、申請費、語言考試、拍片製作費及簽證等第三方費用另計。錄取由院校決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=影視留學諮詢\">電郵諮詢</a></div></section>",
+ "guideHtml": "<section class=\"fa-guide\" id=\"sec-guide\"><h2>選校與申請</h2><div class=\"fa-g-grid\"><div class=\"fa-g-item\"><h3>先分路線</h3><div class=\"ap-g\"><b>兩條路</b><dl><dt>拍片實作</dt><dd>導演、製片、攝影、剪輯、編劇</dd><dt>影視研究</dt><dd>影史、理論、評論、策展</dd><dt>新媒體</dt><dd>實驗影像、VR、AI 影像</dd><dt>轉行</dt><dd>非本科可讀一年制碩士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進片場就選實作；想讀博、做評論或策展就選研究型，兩者課程差很遠。</p></div><div class=\"fa-g-item\"><h3>隱形開銷</h3><div class=\"ap-g\"><b>學費以外</b><dl><dt>拍作業</dt><dd>演員、場地、道具、吃飯交通，多為自付或小組分攤</dd><dt>畢業作品</dt><dd>最花錢的一年</dd><dt>器材</dt><dd>學校多數可借，不必一開始就買</dd><dt>剪輯</dt><dd>一台夠力的電腦和軟件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拍多大花多少，彈性很大；NFTS、倫敦電影學院把製作費含在學費內，其他學校要另留預算。</p></div><div class=\"fa-g-item\"><h3>作品集</h3><div class=\"ap-g\"><b>一般要交</b><dl><dt>短片</dt><dd>1–3 部，5 分鐘內最好</dd><dt>劇本／梗概</dt><dd>1–3 頁故事梗概或劇本</dd><dt>陳述</dt><dd>說清楚想拍甚麼、為甚麼</dd><dt>問卷</dt><dd>部分片校另有導演問卷</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>片子不用貴，要看得出你的視角和講故事的能力。</p></div><div class=\"fa-g-item\"><h3>語言要求</h3><div class=\"ap-g\"><b>按授課語言</b><dl><dt>英美澳</dt><dd>雅思 6.5–7.0</dd><dt>韓國</dt><dd>TOPIK 3–4 級起，部分可先預錄取</dd><dt>日本</dt><dd>日語授課，須能日語應試</dd><dt>台灣</dt><dd>中文授課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓國影視系以韓語授課，韓語不夠先讀語學院，別急着報。</p></div><div class=\"fa-g-item\"><h3>時間預算</h3><div class=\"ap-g\"><b>時間</b><dl><dt>9–11 月</dt><dd>定校、拍作品</dd><dt>11–1 月</dt><dd>美國 MFA、英國片校截止</dd><dt>韓國</dt><dd>春季、秋季兩期招生</dd><dt>香港</dt><dd>10 月開放、6 月截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>熱門片校名額少，最好提前一年準備作品。</p></div></div></section>"
+}

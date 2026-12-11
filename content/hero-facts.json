@@ -1751,6 +1751,82 @@
    "href": "#ks-31"
   }
  ],
+ "/zh/subject-planning": [
+  {
+   "value": "人文社科",
+   "count": "4 項",
+   "note": "跨文化、性別、社工",
+   "href": "#sec-hum"
+  },
+  {
+   "value": "商科法學",
+   "count": "3 項",
+   "note": "會計金融、法學",
+   "href": "#sec-biz"
+  },
+  {
+   "value": "理工電腦",
+   "count": "3 項",
+   "note": "理科、工科、AI",
+   "href": "#sec-stem"
+  },
+  {
+   "value": "醫學健康",
+   "count": "5 項",
+   "note": "獸醫、中醫、護理",
+   "href": "#sec-med"
+  },
+  {
+   "value": "藝術設計",
+   "count": "10 項",
+   "note": "純藝、視傳、攝影",
+   "href": "#sec-art"
+  },
+  {
+   "value": "影視音樂",
+   "count": "5 項",
+   "note": "影視、音樂院校",
+   "href": "#sec-fm"
+  }
+ ],
+ "/zh/subject-planning/film-media": [
+  {
+   "value": "英國院校",
+   "count": "10 所",
+   "note": "片校、倫敦碩士、綜合大學",
+   "href": "#sec-uk"
+  },
+  {
+   "value": "北美院校",
+   "count": "4 所",
+   "note": "好萊塢片校，學費最高",
+   "href": "#sec-na"
+  },
+  {
+   "value": "歐洲院校",
+   "count": "3 所",
+   "note": "英語授課，學費較低",
+   "href": "#sec-eu"
+  },
+  {
+   "value": "韓國院校",
+   "count": "6 所",
+   "note": "韓語授課，看 TOPIK",
+   "href": "#sec-kr"
+  },
+  {
+   "value": "港新日台",
+   "count": "6 所",
+   "note": "香港新加坡英語授課",
+   "href": "#sec-asia"
+  },
+  {
+   "value": "澳洲院校",
+   "count": "3 所",
+   "note": "國際生名額受限",
+   "href": "#sec-oc"
+  }
+ ],
  "/zh/subject-planning/uk-fine-art": [
   {
    "value": "英國院校",
