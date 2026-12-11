@@ -282,6 +282,13 @@
   "items": ["十一校比較", "入臺許可", "選課學分"]
  },
  {
+  "route": "/zh/services/japan-company-support/",
+  "slug": "japan-company-support",
+  "head": "日本公司",
+  "en": "Japan Company Support",
+  "items": ["本店遷址", "設立變更", "經管簽證"]
+ },
+ {
   "route": "/zh/services/middle-east-masters/",
   "slug": "middle-east-masters",
   "head": "中東碩士",

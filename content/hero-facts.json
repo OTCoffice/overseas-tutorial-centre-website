@@ -5808,6 +5808,14 @@
   {"tab": "cost", "value": "費用行前", "count": "3 項", "note": "學費、住宿、保險"},
   {"tab": "service", "value": "申請服務", "count": "4 項", "note": "服務內容與收費"}
  ],
+ "/zh/services/japan-company-support/": [
+  {"tab": "routes", "value": "誰來辦", "count": "3 項", "note": "司法書士、行政書士分工"},
+  {"tab": "move", "value": "遷址登記", "count": "4 項", "note": "管轄內 3 萬、跨區 6 萬"},
+  {"tab": "setup", "value": "設立公司", "count": "4 項", "note": "株式、合同會社費用"},
+  {"tab": "change", "value": "變更登記", "count": "3 項", "note": "董事、商號、解散"},
+  {"tab": "visa", "value": "經管簽證", "count": "4 項", "note": "2025 新規 3,000 萬"},
+  {"tab": "service", "value": "服務內容", "count": "4 項", "note": "中文協調、對接專業人士"}
+ ],
  "/zh/services/middle-east-masters/": [
   {"tab": "routes", "value": "路線總覽", "count": "3 項", "note": "全獎理工、阿語碩士、自費"},
   {"tab": "saudi", "value": "沙特院校", "count": "4 項", "note": "獎學金最多，留意年齡"},

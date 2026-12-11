@@ -1,0 +1,327 @@
+{
+  "slug": "japan-company-support",
+  "path": "/zh/services/japan-company-support/",
+  "titleZh": "日本公司｜本店遷址登記、株式會社與合同會社設立、變更登記、經營管理簽證新規｜海外督導 OTC",
+  "summaryZh": "日本公司事務：本店遷址登記（管轄內 3 萬日圓、管轄外 6 萬日圓）、株式會社與合同會社設立費用、董事商號變更、解散清算，以及 2025 年 10 月起經營管理簽證新基準；司法書士與行政書士分工，OTC 中文協調並對接合作專業人士。",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialTitleZh": "日本公司",
+  "shareImageZh": "/assets/social/japan-company-support-share-20261211.png",
+  "socialImageVersion": "v=20261211-us-style",
+  "socialImageSource": "share-only",
+  "bodyFormat": "card-directory",
+  "name": "日本公司",
+  "updated": "2026-12-11",
+  "directory": {
+    "title": "日本公司",
+    "tabs": [
+      {
+        "id": "routes",
+        "label": "誰來辦"
+      },
+      {
+        "id": "move",
+        "label": "遷址登記"
+      },
+      {
+        "id": "setup",
+        "label": "設立公司"
+      },
+      {
+        "id": "change",
+        "label": "變更登記"
+      },
+      {
+        "id": "visa",
+        "label": "經管簽證"
+      },
+      {
+        "id": "service",
+        "label": "服務內容"
+      }
+    ],
+    "searchPlaceholder": "搜尋遷址、設立、簽證",
+    "tipLabel": "先看這裡",
+    "tip": "公司地址搬家屬登記，歸司法書士；簽證和營業許可歸行政書士。遷址後 2 週內要登記。",
+    "groupTitle": "全部要點",
+    "footer": "資料核對：2026-12-11（國稅廳登錄免許稅、法務局商業登記、出入國在留管理廳 2025 年修訂）。費用以申請時官方規定為準；OTC 為中文協調與前期準備，正式登記及簽證由合作的日本司法書士、行政書士辦理，不保證許可結果。",
+    "groups": [
+      {
+        "id": "routes",
+        "label": "誰來辦",
+        "desc": "司法書士、行政書士、稅理士分工",
+        "anchor": "sec-jp-routes"
+      },
+      {
+        "id": "move",
+        "label": "遷址登記",
+        "desc": "管轄內、管轄外、期限與事前確認",
+        "anchor": "sec-jp-move"
+      },
+      {
+        "id": "setup",
+        "label": "設立公司",
+        "desc": "株式會社、合同會社、減免、開戶",
+        "anchor": "sec-jp-setup"
+      },
+      {
+        "id": "change",
+        "label": "變更登記",
+        "desc": "董事、商號目的、解散清算",
+        "anchor": "sec-jp-change"
+      },
+      {
+        "id": "visa",
+        "label": "經管簽證",
+        "desc": "2025 年新基準與替代路線",
+        "anchor": "sec-jp-visa"
+      },
+      {
+        "id": "service",
+        "label": "服務內容",
+        "anchor": "sec-jp-service"
+      }
+    ],
+    "cards": [
+      {
+        "id": "jp-who-shiho",
+        "tab": "routes",
+        "group": "routes",
+        "region": "誰來辦",
+        "title": "司法書士",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">登記 <i>Judicial scrivener</i></span><span class=\"ap-v ok\">找他</span></p><p class=\"ap-en\">Shiho-shoshi · Registration</p><div class=\"ap-tags\"><span>公司登記</span><span>遷址</span><span>變更登記</span></div><div class=\"ap-g\"><b>負責</b><dl><dt>設立登記</dt><dd class=\"ap-yes\">可代辦</dd><dt>本店遷址</dt><dd class=\"ap-yes\">可代辦</dd><dt>董事、商號、目的變更</dt><dd class=\"ap-yes\">可代辦</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>公司地址搬家是登記，找司法書士，不是行政書士。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://houmukyoku.moj.go.jp/homu/COMMERCE_11-1.html"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 法務局：商業・法人登記申請</p><p>日本商業登記（設立、本店移轉、董事及商號等變更）向管轄法務局申請；可由本人或受委託的代理人辦理，代理申請登記為司法書士的業務範圍。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://houmukyoku.moj.go.jp/homu/COMMERCE_11-1.html\" target=\"_blank\" rel=\"noopener\">法務局 商業登記申請書樣式</a></li></ul>"
+      },
+      {
+        "id": "jp-who-gyosei",
+        "tab": "routes",
+        "group": "routes",
+        "region": "誰來辦",
+        "title": "行政書士",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證許可 <i>Administrative scrivener</i></span><span class=\"ap-v tbd\">分事項</span></p><p class=\"ap-en\">Gyosei-shoshi · Permits & Visas</p><div class=\"ap-tags\"><span>在留資格</span><span>營業許可</span><span>定款文書</span></div><div class=\"ap-g\"><b>負責</b><dl><dt>經營管理簽證申請</dt><dd class=\"ap-yes\">可代辦</dd><dt>飲食、古物等營業許可</dt><dd class=\"ap-yes\">可代辦</dd><dt>法務局登記</dt><dd class=\"ap-no\">不能代辦</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>簽證、許可找行政書士；同一事務所常兩種資格都有。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-who-tax",
+        "tab": "routes",
+        "group": "routes",
+        "region": "誰來辦",
+        "title": "稅理士等",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">稅務社保 <i>Tax & labour</i></span><span class=\"ap-v tbd\">另找</span></p><p class=\"ap-en\">Zeirishi / Sharoshi</p><div class=\"ap-tags\"><span>稅務申報</span><span>社保</span><span>勞務</span></div><div class=\"ap-g\"><b>負責</b><dl><dt>遷址後稅務異動申報</dt><dd class=\"ap-tbd\">稅理士</dd><dt>社會保險、勞動保險</dt><dd class=\"ap-tbd\">社會保險勞務士</dd><dt>記帳報稅</dt><dd class=\"ap-tbd\">稅理士</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>登記搞定後，稅務局、市役所、年金事務所的變更也要跟上。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-mv-in",
+        "tab": "move",
+        "group": "move",
+        "region": "遷址登記",
+        "title": "管轄內遷",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">本店移轉 <i>Same registry</i></span><span class=\"ap-v ok\">3萬日圓</span></p><p class=\"ap-en\">Relocation within the same registry</p><div class=\"ap-tags\"><span>同一法務局</span><span>2週內</span><span>登錄免許稅</span></div><div class=\"ap-g\"><b>費用期限</b><dl><dt>登錄免許稅</dt><dd class=\"ap-fee\">3 萬日圓</dd><dt>期限</dt><dd class=\"ap-tbd\">遷址後 2 週內申請</dd><dt>文件</dt><dd>股東會或董事會決議、申請書</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>同一法務局管轄內搬家最省事，一份申請就搞定。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國稅廳：登錄免許稅稅額表</p><p>本店移轉登記的登錄免許稅：管轄內移轉每件 3 萬日圓；管轄外移轉須分別向舊、新本店所在地法務局申請，各 3 萬日圓，合計 6 萬日圓。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm\" target=\"_blank\" rel=\"noopener\">國稅廳 登錄免許稅</a></li><li><a href=\"https://houmukyoku.moj.go.jp/homu/COMMERCE_11-1.html\" target=\"_blank\" rel=\"noopener\">法務局 申請書樣式</a></li></ul>"
+      },
+      {
+        "id": "jp-mv-out",
+        "tab": "move",
+        "group": "move",
+        "region": "遷址登記",
+        "title": "跨區遷址",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">本店移轉 <i>Different registry</i></span><span class=\"ap-v tbd\">6萬日圓</span></p><p class=\"ap-en\">Relocation to another registry</p><div class=\"ap-tags\"><span>新舊兩局</span><span>合計6萬</span><span>一併遞交</span></div><div class=\"ap-g\"><b>費用期限</b><dl><dt>登錄免許稅</dt><dd class=\"ap-fee\">舊本店 3 萬＋新本店 3 萬＝6 萬日圓</dd><dt>期限</dt><dd class=\"ap-tbd\">舊本店 2 週內、新本店 3 週內</dd><dt>遞交</dt><dd>一般一併交給舊本店法務局轉送</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>跨縣、跨區搬家要兩份申請書，費用翻倍。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國稅廳：登錄免許稅稅額表</p><p>管轄外移轉：舊本店所在地與新本店所在地各課登錄免許稅 3 萬日圓。依會社法，遷址後舊本店所在地 2 週內、新本店所在地 3 週內須辦理登記。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm\" target=\"_blank\" rel=\"noopener\">國稅廳 登錄免許稅</a></li></ul>"
+      },
+      {
+        "id": "jp-mv-late",
+        "tab": "move",
+        "group": "move",
+        "region": "遷址登記",
+        "title": "逾期罰款",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">過料 <i>Late filing</i></span><span class=\"ap-v no\">別拖</span></p><p class=\"ap-en\">Late Registration Penalty</p><div class=\"ap-tags\"><span>過料</span><span>最高百萬</span><span>代表個人</span></div><div class=\"ap-g\"><b>風險</b><dl><dt>逾期登記</dt><dd class=\"ap-no\">可被處過料，最高 100 萬日圓</dd><dt>對象</dt><dd class=\"ap-no\">由代表董事個人負擔</dd><dt>另外</dt><dd class=\"ap-tbd\">銀行、稅務資料地址對不上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>搬完先登記，人在海外也要在期限內委託辦好。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-mv-docs",
+        "tab": "move",
+        "group": "move",
+        "region": "遷址登記",
+        "title": "遷址前查",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">事前確認 <i>Before moving</i></span><span class=\"ap-v tbd\">先確認</span></p><p class=\"ap-en\">Pre-move Checks</p><div class=\"ap-tags\"><span>同名商號</span><span>可否登記</span><span>定款地址</span></div><div class=\"ap-g\"><b>要查</b><dl><dt>新址</dt><dd class=\"ap-tbd\">租約是否允許法人登記</dd><dt>商號</dt><dd class=\"ap-tbd\">同一地址不能有同名公司</dd><dt>定款</dt><dd class=\"ap-tbd\">定款寫了具體地址就要先改定款</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>共享辦公室、住宅地址先問清楚能不能登記。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-set-kk",
+        "tab": "setup",
+        "group": "setup",
+        "region": "設立公司",
+        "title": "株式會社",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">設立 <i>Kabushiki Kaisha</i></span><span class=\"ap-v tbd\">約20萬起</span></p><p class=\"ap-en\">KK Incorporation</p><div class=\"ap-tags\"><span>定款認證</span><span>登錄免許稅</span><span>電子定款</span></div><div class=\"ap-g\"><b>法定費用</b><dl><dt>登錄免許稅</dt><dd class=\"ap-fee\">資本金 0.7%，最低 15 萬日圓</dd><dt>定款認證</dt><dd class=\"ap-fee\">約 3–5 萬日圓（按資本金）</dd><dt>印花稅</dt><dd class=\"ap-fee\">紙本定款 4 萬日圓，電子定款免</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要對外顯得正規、將來辦經營管理簽證，多數選株式會社。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國稅廳／日本公證人聯合會</p><p>株式會社設立登記登錄免許稅為資本金的千分之七，不足 15 萬日圓按 15 萬日圓；株式會社須由公證人認證定款。紙本定款須貼 4 萬日圓印花，電子定款不需印花。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm\" target=\"_blank\" rel=\"noopener\">國稅廳 登錄免許稅</a></li><li><a href=\"https://www.koshonin.gr.jp/\" target=\"_blank\" rel=\"noopener\">日本公證人聯合會</a></li></ul>"
+      },
+      {
+        "id": "jp-set-gk",
+        "tab": "setup",
+        "group": "setup",
+        "region": "設立公司",
+        "title": "合同會社",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">設立 <i>Godo Kaisha</i></span><span class=\"ap-v ok\">約6萬起</span></p><p class=\"ap-en\">GK Incorporation</p><div class=\"ap-tags\"><span>免定款認證</span><span>費用低</span><span>結構簡單</span></div><div class=\"ap-g\"><b>法定費用</b><dl><dt>登錄免許稅</dt><dd class=\"ap-fee\">資本金 0.7%，最低 6 萬日圓</dd><dt>定款認證</dt><dd class=\"ap-yes\">不需要</dd><dt>印花稅</dt><dd class=\"ap-yes\">電子定款免</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只想有個日本法人收款、成本最低就選合同會社。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國稅廳：登錄免許稅稅額表</p><p>合同會社設立登記登錄免許稅為資本金的千分之七，不足 6 萬日圓按 6 萬日圓；合同會社無須公證人認證定款。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm\" target=\"_blank\" rel=\"noopener\">國稅廳 登錄免許稅</a></li></ul>"
+      },
+      {
+        "id": "jp-set-half",
+        "tab": "setup",
+        "group": "setup",
+        "region": "設立公司",
+        "title": "創業減半",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">減免 <i>Start-up relief</i></span><span class=\"ap-v ok\">可減半</span></p><p class=\"ap-en\">Registration Tax Relief</p><div class=\"ap-tags\"><span>特定創業支援</span><span>市區町村</span><span>申請前取證</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>株式會社</dt><dd class=\"ap-yes\">最低稅額減為 7.5 萬日圓</dd><dt>合同會社</dt><dd class=\"ap-yes\">最低稅額減為 3 萬日圓</dd><dt>時機</dt><dd class=\"ap-tbd\">登記時須附證明，事後不退</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先上市區町村的創業支援課程拿證明，再遞登記。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-set-bank",
+        "tab": "setup",
+        "group": "setup",
+        "region": "設立公司",
+        "title": "開戶難題",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">銀行 <i>Bank account</i></span><span class=\"ap-v tbd\">要準備</span></p><p class=\"ap-en\">Corporate Bank Account</p><div class=\"ap-tags\"><span>審查嚴</span><span>需營業實績</span><span>網銀較易</span></div><div class=\"ap-g\"><b>實務</b><dl><dt>大銀行</dt><dd class=\"ap-tbd\">新公司、外國人代表審查較嚴</dd><dt>網路銀行</dt><dd class=\"ap-tbd\">門檻相對低</dd><dt>準備</dt><dd>營業說明、網站、合同、辦公室租約</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>設立前就想好開戶策略，否則資本金都不好匯。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-chg-dir",
+        "tab": "change",
+        "group": "change",
+        "region": "變更登記",
+        "title": "董事變更",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">役員變更 <i>Directors</i></span><span class=\"ap-v tbd\">2週內</span></p><p class=\"ap-en\">Director Changes</p><div class=\"ap-tags\"><span>就任辭任</span><span>改選</span><span>住址變更</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>登錄免許稅</dt><dd class=\"ap-fee\">資本金 1 億日圓以下每件 1 萬日圓</dd><dt>期限</dt><dd class=\"ap-tbd\">變更後 2 週內</dd><dt>外國人代表</dt><dd class=\"ap-yes\">可不住日本</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>任期到了忘記改選登記，也會被罰。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國稅廳：登錄免許稅稅額表</p><p>董事等役員變更登記登錄免許稅為每件 3 萬日圓（資本金 1 億日圓以下的公司為 1 萬日圓）；變更後 2 週內須申請。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.nta.go.jp/taxes/shiraberu/taxanswer/inshi/7191.htm\" target=\"_blank\" rel=\"noopener\">國稅廳 登錄免許稅</a></li></ul>"
+      },
+      {
+        "id": "jp-chg-name",
+        "tab": "change",
+        "group": "change",
+        "region": "變更登記",
+        "title": "商號目的",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">商號目的 <i>Name & purpose</i></span><span class=\"ap-v tbd\">改定款</span></p><p class=\"ap-en\">Trade Name / Business Purpose</p><div class=\"ap-tags\"><span>股東會決議</span><span>改定款</span><span>3萬日圓</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>登錄免許稅</dt><dd class=\"ap-fee\">每件 3 萬日圓</dd><dt>程序</dt><dd class=\"ap-tbd\">股東會特別決議修改定款</dd><dt>簽證</dt><dd class=\"ap-no\">目的不含實際業務會影響簽證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>做新業務前先把目的寫進定款，許可、簽證都看它。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-chg-close",
+        "tab": "change",
+        "group": "change",
+        "region": "變更登記",
+        "title": "解散清算",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">解散 <i>Dissolution</i></span><span class=\"ap-v tbd\">分兩步</span></p><p class=\"ap-en\">Dissolution & Liquidation</p><div class=\"ap-tags\"><span>解散登記</span><span>官報公告</span><span>清算結了</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>解散登記</dt><dd class=\"ap-fee\">3 萬日圓</dd><dt>公告</dt><dd class=\"ap-tbd\">官報公告債權人 2 個月以上</dd><dt>清算結了</dt><dd class=\"ap-fee\">2,000 日圓</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不做了也要正式清算，否則每年住民稅均等割照收。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-v-new",
+        "tab": "visa",
+        "group": "visa",
+        "region": "經管簽證",
+        "title": "經管新規",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">經營管理 <i>Business Manager visa</i></span><span class=\"ap-v no\">門檻大升</span></p><p class=\"ap-en\">2025 Revised Criteria</p><div class=\"ap-tags\"><span>3,000萬日圓</span><span>僱1人</span><span>日語B2</span></div><div class=\"ap-g\"><b>新基準</b><dl><dt>資本金</dt><dd class=\"ap-no\">3,000 萬日圓以上（原 500 萬）</dd><dt>常勤職員</dt><dd class=\"ap-no\">須僱 1 名以上</dd><dt>日語</dt><dd class=\"ap-no\">申請人或職員其一達 B2 程度</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>2025 年 10 月 16 日起大幅提高，舊的 500 萬方案已不適用。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/content/001448231"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 出入國在留管理廳：經營・管理許可基準修訂</p><p>修訂自 2025 年 10 月 16 日施行：資本金或出資總額由 500 萬日圓提高至 3,000 萬日圓；經營者須有 3 年以上經營管理經驗或相關碩士以上學位；須僱用 1 名以上常勤職員；申請人或常勤職員任一具相當程度（B2）日語；新事業計劃須經營專家確認。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/resources/10_00237.html\" target=\"_blank\" rel=\"noopener\">入管廳 修訂說明</a></li><li><a href=\"https://www.moj.go.jp/isa/content/001448231\" target=\"_blank\" rel=\"noopener\">修訂概要 PDF</a></li></ul>"
+      },
+      {
+        "id": "jp-v-exp",
+        "tab": "visa",
+        "group": "visa",
+        "region": "經管簽證",
+        "title": "經歷學歷",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">經營者條件 <i>Applicant profile</i></span><span class=\"ap-v tbd\">二選一</span></p><p class=\"ap-en\">Experience or Degree</p><div class=\"ap-tags\"><span>3年經管</span><span>相關碩士</span><span>專家確認</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>經營管理經驗</dt><dd class=\"ap-tbd\">3 年以上</dd><dt>或學位</dt><dd class=\"ap-tbd\">經營管理或相關領域碩士以上</dd><dt>事業計劃</dt><dd class=\"ap-tbd\">須經營專家確認</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒經驗也沒碩士，現在基本拿不到經營管理簽證。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/content/001448231"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 出入國在留管理廳：修訂概要</p><p>改正後要求經營者具 3 年以上經營・管理經驗，或取得經營管理或所經營事業領域相關的碩士以上學位。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.moj.go.jp/isa/content/001448231\" target=\"_blank\" rel=\"noopener\">修訂概要 PDF</a></li></ul>"
+      },
+      {
+        "id": "jp-v-old",
+        "tab": "visa",
+        "group": "visa",
+        "region": "經管簽證",
+        "title": "舊簽續簽",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">過渡 <i>Existing holders</i></span><span class=\"ap-v ok\">有過渡</span></p><p class=\"ap-en\">Transition for Existing Holders</p><div class=\"ap-tags\"><span>施行後3年</span><span>逐案判斷</span><span>非立即回國</span></div><div class=\"ap-g\"><b>官方說法</b><dl><dt>過渡期</dt><dd class=\"ap-yes\">施行後 3 年內續簽個別考量</dd><dt>3,000萬傳言</dt><dd class=\"ap-yes\">「不夠就得回國」並非事實</dd><dt>長期</dt><dd class=\"ap-tbd\">最終仍要符合新基準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>已持舊簽的別慌，先按入管廳問答準備續簽材料。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/applications/resources/10_00237.html"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 出入國在留管理廳：常見問答</p><p>入管廳問答指出：修訂前已持經營・管理簽證者，在施行後 3 年內的更新申請，不會僅因未滿足新基準即不許可；「2028 年 10 月 16 日前籌不到 3,000 萬日圓就必須回國」的說法並非事實。</p><p class=\"cd-source\">核對：2026-12-11。據官方資料整理的中文摘要，非官方譯文；以學校及政府最新公告為準。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/resources/10_00237.html\" target=\"_blank\" rel=\"noopener\">入管廳 修訂說明</a></li></ul>"
+      },
+      {
+        "id": "jp-v-alt",
+        "tab": "visa",
+        "group": "visa",
+        "region": "經管簽證",
+        "title": "替代路線",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">其他身份 <i>Alternatives</i></span><span class=\"ap-v tbd\">看背景</span></p><p class=\"ap-en\">Other Routes</p><div class=\"ap-tags\"><span>技人國</span><span>高度人才</span><span>不必常駐</span></div><div class=\"ap-g\"><b>可考慮</b><dl><dt>人不去日本</dt><dd class=\"ap-yes\">只設公司、委任日本董事或司法書士辦事</dd><dt>在日本工作</dt><dd class=\"ap-tbd\">技術・人文知識・國際業務</dd><dt>高學歷高收入</dt><dd class=\"ap-tbd\">高度專門職</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只是要日本公司做生意，不一定要辦經營管理簽證。</p>",
+        "chips": []
+      },
+      {
+        "id": "jp-svc",
+        "tab": "service",
+        "group": "service",
+        "region": "服務內容",
+        "title": "服務內容",
+        "desc": "<p>中文溝通與需求整理、日文文件翻譯、決議書與申請材料準備，對接合作司法書士辦登記、行政書士辦簽證與許可，跟進到登記完成並取得新登記簿謄本。</p><p class=\"ap-hl\"><b>說明：</b>OTC 做前期準備與全程協調；正式登記及簽證申請由合作的日本司法書士、行政書士辦理，OTC 不作為法律代理人。</p>"
+      },
+      {
+        "id": "jp-fee",
+        "tab": "service",
+        "group": "service",
+        "region": "服務內容",
+        "title": "服務費用",
+        "desc": "<span id=\"scope\"></span><p>初步評估免費。按事項報價（遷址、變更、設立、簽證分開計），登錄免許稅、公證費、謄本費及司法書士／行政書士報酬另列，報價前寫清楚。可付等值人民幣、港幣或台幣。</p>"
+      },
+      {
+        "id": "jp-start",
+        "tab": "service",
+        "group": "service",
+        "region": "服務內容",
+        "title": "開始諮詢",
+        "desc": "<span id=\"start\"></span><p>先提供：公司類型（株式會社／合同會社）、現本店地址與新地址、代表人居住地、遷址日期、是否有營業許可或在留資格要跟著改。文件以電郵發送。</p>"
+      },
+      {
+        "id": "jp-rel",
+        "tab": "service",
+        "group": "service",
+        "region": "服務內容",
+        "title": "相關服務",
+        "desc": "<p><a href=\"/zh/services/japan-market-entry/\">日本開拓</a> · <a href=\"/zh/services/japan-gijinkoku-change/\">技人國轉換</a> · <a href=\"/zh/services/japan-highly-skilled-professional/\">日本高度人才</a> · <a href=\"/zh/services/uk-company-registration-business-bank-account/\">英國公司</a></p>"
+      }
+    ]
+  }
+}

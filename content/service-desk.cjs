@@ -215,6 +215,7 @@ const groups=[
     ["business","跨境商務",[
       ["國際採購","/zh/services/international-sourcing/","供應商搜尋、報價比較、採購跟進與海外客戶開發；按項目報價。"],
       ["日本開拓","/zh/services/japan-market-entry/","醫療器械准入分類、醫療展會、經銷商與醫院名錄整理及開發對接；按項目報價。"],
+      ["日本公司","/zh/services/japan-company-support/","本店遷址、設立與變更登記、經營管理簽證新規；對接合作司法書士、行政書士。"],
       ["生意轉讓","/zh/services/business-transfer/","店舖、企業與資產轉讓；資料整理、買家搜尋、看店及交接協調。"],
       ["AI自動化","/zh/services/ai-workflow-automation/","文件辨識與知識庫、數據報表、影像識別及 AI Agent；需求整理、技術對接與交付協調。"],
       ["AI小舖","/zh/services/ai-tool-shop/","ChatGPT、Claude 方案選擇、訂閱操作協助、實用教學與個別輔導。"]
