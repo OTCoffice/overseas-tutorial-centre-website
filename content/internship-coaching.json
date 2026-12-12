@@ -111,34 +111,328 @@
   ],
   "socialImageSource": "share-only",
   "directory": {
-    "title": "實習陪跑｜申請準備・面試・實習復盤",
-    "subtitle": "海外督導協助實習方向、履歷與面試、項目比較、在崗復盤及成果整理。按需要選擇服務，委託前確認交付內容與費用。",
-    "searchPlaceholder": "搜尋關鍵詞",
+    "title": "實習陪跑",
+    "subtitle": "寒假實習還是兼職、律所或考公、海外假期實習、簡歷與作品集；按頁籤篩選或搜尋。",
+    "searchPlaceholder": "搜尋 律所、考公、簡歷",
     "tabs": [
       {
         "id": "overview",
-        "label": "概況與選擇"
+        "label": "怎麼選"
       },
       {
-        "id": "cost",
-        "label": "費用與服務"
+        "id": "law",
+        "label": "法律方向"
+      },
+      {
+        "id": "abroad",
+        "label": "海外實習"
       },
       {
         "id": "apply",
-        "label": "申請與材料"
+        "label": "申請材料"
+      },
+      {
+        "id": "cost",
+        "label": "費用服務"
       },
       {
         "id": "ref",
-        "label": "資料與提醒"
+        "label": "常見問題"
       }
     ],
-    "tip": "",
+    "tip": "先定方向再投遞：大二大三一段對口實習，比多份零散兼職更有用。OTC 不保證錄取，不收實習單位的推薦費。",
     "groupTitle": "實習陪跑｜申請準備・面試・實習復盤要點",
     "cards": [
       {
+        "id": "pick-intern-vs-job",
+        "tab": "overview",
+        "region": "大二",
+        "badge": "先想清楚",
+        "title": "實習兼職",
+        "chips": [
+          "寒假",
+          "簡歷",
+          "收入"
+        ],
+        "desc": "<p>寒假只有一個月左右。想讓畢業簡歷有東西寫，優先找<b>和專業相關</b>的實習，哪怕短、哪怕報酬少；只為賺錢可以兼職，但盡量選和目標沾邊的，例如律所行政、法律文書、家教寫作。</p><p><b>兩樣都要：</b>白天線上實習或助理，晚上兼職，也是常見做法。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "pick-three-routes",
+        "tab": "overview",
+        "region": "法學",
+        "badge": "三條路",
+        "title": "三條路線",
+        "chips": [
+          "律所",
+          "考公",
+          "法務"
+        ],
+        "desc": "<p><b>律所</b>：要法考證，前幾年累、收入差距大。<b>公檢法／考公</b>：穩定，法官、檢察官崗位要法律職業資格。<b>企業法務／合規</b>：朝九晚五較多，重英語和商業理解。</p><p>方向沒定時，大二先各試一段，比空想更快知道自己喜歡哪種。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "pick-blank-cv",
+        "tab": "overview",
+        "region": "簡歷",
+        "badge": "都算數",
+        "title": "簡歷空白",
+        "chips": [
+          "模擬法庭",
+          "法援",
+          "項目"
+        ],
+        "desc": "<p>找不到對口實習，校內也有能寫進簡歷的經歷：模擬法庭、法律援助中心、法學會、老師課題、案例研究、公眾號法律科普。寫清楚你做了什麼、成果是什麼。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "pick-timing",
+        "tab": "overview",
+        "region": "時間",
+        "badge": "早問早定",
+        "title": "寒假時間",
+        "chips": [
+          "提前問",
+          "實習證明",
+          "三至五週"
+        ],
+        "desc": "<p>寒假實習一般三到五週，要在期末考前就聯絡好。小律所、地方法院和檢察院不一定公開招，主動發郵件或請老師、學長姐引薦更有效。結束時記得開實習證明。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "law-fakao",
+        "tab": "law",
+        "region": "法考",
+        "badge": "大四可考",
+        "title": "法考時間",
+        "chips": [
+          "應屆可報",
+          "本科生",
+          "法考證"
+        ],
+        "desc": "<p>全日制普通高校<b>應屆本科生</b>在畢業前一年就可報法考：例如 2027 年應屆本科畢業生，可以報名參加 2026 年的法律職業資格考試，即大四上學期就能考。</p><p>所以大二大三的實習，最好和法考複習時間錯開。</p>",
+        "noteLabel": "提醒",
+        "note": "報名條件以司法部當年公告為準。",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.eol.cn/kaoshi/gwy/flzyzg/202607/t20260713_2755503.shtml"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2026 年法考公告：全日制普通高等學校、軍隊院校 2027 年應屆本科、碩士及以上學歷畢業生，可以報名參加 2026 年國家統一法律職業資格考試。</li><li>法學類本科專業以教育部專業目錄為準。</li></ul><p class=\"cd-source\">核對：2026-12-12。非官方譯文，以司法部公告為準。</p>"
+      },
+      {
+        "id": "law-civil",
+        "tab": "law",
+        "region": "考公",
+        "badge": "先實習",
+        "title": "考公方向",
+        "chips": [
+          "法院",
+          "檢察院",
+          "選調"
+        ],
+        "desc": "<p>家裡想讓考公，寒假可以去<b>基層法院、檢察院或司法局</b>實習，既是對口經歷，也能親眼看看體制內的日常，再決定要不要走這條路。法官、檢察官崗位通常要先通過法考。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "law-firm",
+        "tab": "law",
+        "region": "律所",
+        "badge": "大所小所",
+        "title": "律所實習",
+        "chips": [
+          "小所多做",
+          "大所規範",
+          "實習證明"
+        ],
+        "desc": "<p><b>小所</b>：接觸真實案件多，起草、立案、跟庭都可能做到。<b>大所／紅圈所</b>：流程規範、名氣大，但大二名額少，多數要大三以上。大二寒假去小所或中型所，把「做過什麼」寫實最重要。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "law-inhouse",
+        "tab": "law",
+        "region": "企業",
+        "badge": "朝九晚五",
+        "title": "企業法務",
+        "chips": [
+          "合規",
+          "合同審查",
+          "英語"
+        ],
+        "desc": "<p>企業法務、合規崗實習多在大城市，看重合同審查、英語和辦公軟件。想將來走外企或跨境方向，這類實習加英文簡歷會很加分。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/english-cv-interview-support/"
+        }
+      },
+      {
+        "id": "law-aid",
+        "tab": "law",
+        "region": "校內",
+        "badge": "零門檻",
+        "title": "法律援助",
+        "chips": [
+          "法律診所",
+          "志願",
+          "案例"
+        ],
+        "desc": "<p>學校法律援助中心或法律診所，能接觸真實諮詢、寫法律意見，門檻低又對口。寒假找不到實習時，這是最實在的簡歷內容。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "abroad-uk-vac",
+        "tab": "abroad",
+        "region": "英國",
+        "badge": "大二可申",
+        "title": "英國律所",
+        "chips": [
+          "律所",
+          "10月開",
+          "1月截止"
+        ],
+        "desc": "<p>英國律所的假期實習（vacation scheme）一般收<b>法律專業倒數第二年</b>的學生，大多 10 月開放申請、1 月底截止；部分律所每週發 £500 補貼。</p><p>注意：國際學生要簽證允許工作才能參加，不少律所不為假期實習辦簽證。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://targetjobs.co.uk/vacation-schemes?page=1"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>法律系學生通常在大二申請，非法律系在大三；春夏季項目多在 10 月開放、1 月底截止。</li><li>例：Norton Rose Fulbright 2027 假期實習每週 £500；Forsters 寫明不為假期實習擔保簽證。</li></ul><p class=\"cd-source\">核對：2026-12-12。各律所日期不同，以官網為準。</p>"
+      },
+      {
+        "id": "abroad-remote",
+        "tab": "abroad",
+        "region": "遠程",
+        "badge": "在家做",
+        "title": "遠程實習",
+        "chips": [
+          "線上",
+          "時差",
+          "證明"
+        ],
+        "desc": "<p>不出國也能做海外公司的遠程實習，寒假在家就能完成，有實習證明和推薦信，適合想積累英文工作經歷的學生。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/media-remote-internship/"
+        }
+      },
+      {
+        "id": "abroad-sg",
+        "tab": "abroad",
+        "region": "新加坡",
+        "badge": "有薪",
+        "title": "新加坡實習",
+        "chips": [
+          "帶薪",
+          "英語",
+          "簽證"
+        ],
+        "desc": "<p>新加坡有帶薪實習項目，英語環境，離家近；要看項目是否辦理實習簽證。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/singapore-internship-support/"
+        }
+      },
+      {
+        "id": "abroad-us",
+        "tab": "abroad",
+        "region": "美國",
+        "badge": "留學生",
+        "title": "美國實習",
+        "chips": [
+          "CPT",
+          "F-1",
+          "學分"
+        ],
+        "desc": "<p>在美國讀書的學生，實習要走 CPT 等學校批准的工作許可，先問學校國際學生辦公室。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-cpt-internship/"
+        }
+      },
+      {
+        "id": "apply-cv",
+        "tab": "apply",
+        "region": "簡歷",
+        "badge": "一頁紙",
+        "title": "法律簡歷",
+        "chips": [
+          "一頁",
+          "量化",
+          "中英"
+        ],
+        "desc": "<p>大二簡歷控制在一頁：教育背景、成績排名、相關課程、模擬法庭、法援、實習（寫做了什麼和結果）、證書。中文版投國內，英文版投外所和外企。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "apply-portfolio",
+        "tab": "apply",
+        "region": "網站",
+        "badge": "加分",
+        "title": "作品集網站",
+        "chips": [
+          "個人網站",
+          "文書樣本",
+          "長期用"
+        ],
+        "desc": "<p>把法律文書樣本、研究小論文、比賽獲獎放進個人作品集網站，簡歷附一個連結，面試官一眼看完。OTC 先搭好網站模板，你再慢慢填內容。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/portfolio-website-support/"
+        }
+      },
+      {
+        "id": "apply-mass",
+        "tab": "apply",
+        "region": "投遞",
+        "badge": "海投",
+        "title": "批量投遞",
+        "chips": [
+          "百家起",
+          "專用郵箱",
+          "先說明"
+        ],
+        "desc": "<p>找不到門路時，可以用專用求職郵箱批量投遞 100–200 家單位，提高回覆率。OTC 會先和你說明做法，以你的名義開郵箱再投遞。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
         "id": "section-1",
         "tab": "cost",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "01",
         "title": "服務對象",
         "chips": [],
@@ -150,7 +444,7 @@
       {
         "id": "section-2",
         "tab": "apply",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "02",
         "title": "申請準備",
         "chips": [],
@@ -162,7 +456,7 @@
       {
         "id": "section-3",
         "tab": "overview",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "03",
         "title": "實習選擇",
         "chips": [],
@@ -174,7 +468,7 @@
       {
         "id": "section-4",
         "tab": "overview",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "04",
         "title": "在崗成果",
         "chips": [],
@@ -186,7 +480,7 @@
       {
         "id": "section-5",
         "tab": "overview",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "05",
         "title": "升學銜接",
         "chips": [],
@@ -198,7 +492,7 @@
       {
         "id": "section-6",
         "tab": "apply",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "06",
         "title": "流程",
         "desc": "",
@@ -231,7 +525,7 @@
       {
         "id": "section-7",
         "tab": "cost",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "07",
         "title": "費用",
         "chips": [],
@@ -243,7 +537,7 @@
       {
         "id": "section-8",
         "tab": "ref",
-        "region": "實習陪跑｜申請準備・面試・實",
+        "region": "通用",
         "badge": "08",
         "title": "常見問題",
         "chips": [
