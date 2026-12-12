@@ -2643,6 +2643,13 @@
    "href": "#svc-assess"
   }
  ],
+ "/zh/services/hong-kong-university-transfer": [
+  {"label": "先分清", "value": "身份", "note": "非本地多由一年級讀起", "href": "#who"},
+  {"label": "港校三大", "value": "3 校", "note": "港大、中大、科大轉校規則", "href": "#hku"},
+  {"label": "理大城大", "value": "2 校", "note": "後備選擇", "href": "#polyu"},
+  {"label": "準備路線", "value": "5 項", "note": "成績、時間、材料、後備", "href": "#plan-score"},
+  {"label": "OTC服務", "value": "HK$2,800", "note": "免費評估＋港校遞交", "href": "#otc-free"}
+ ],
  "/zh/services/btec-hong-kong-universities": [
   {
    "label": "先分清",
