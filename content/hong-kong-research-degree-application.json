@@ -1,194 +1,381 @@
 {
-  "path": "/zh/services/hong-kong-research-degree-application/",
-  "titleZh": "香港研究型碩博申請｜MPhil、PhD 與 PGS 資助｜海外督導 OTC",
-  "summaryZh": "香港 MPhil 與 PhD 選校、導師聯絡、研究計劃、PGS 資助及面試輔導。先免費了解背景與資助需要，再確認服務範圍及報價。",
-  "shareImageZh": "/assets/social/hong-kong-research-degree-application-share-20261124.png",
-  "socialImageVersion": "v=20261124-us-style",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "sections": [
-    {
-      "heading": "選校與導師",
-      "paragraphs": [
-        "按本科或碩士成績、研究經歷、語言能力及資助需要，比較香港研究型碩士（MPhil）與博士（PhD）課程。文化研究、傳播、語言及其他學科須逐項核對課程要求、導師研究方向和當期招生安排。",
-        "協助閱讀導師近年的研究成果，整理學術履歷與聯絡信。小語種背景可用於跨語際文獻、田野或比較研究；申請仍須提出具體問題、材料與方法。導師回覆或表示興趣不等於正式錄取。"
-      ]
-    },
-    {
-      "heading": "獎學金與學費",
-      "paragraphs": [
-        "PGS（Postgraduate Studentships）是研究生助學金，與學費豁免屬不同安排。中大中國研究中心列明，符合資格的全日制研究型研究生可獲考慮，結果隨錄取通知公布；錄取本身不等於已獲資助。",
-        "<div class=\"table-wrap\"><table><thead><tr><th>項目</th><th>官方資料與適用範圍</th></tr></thead><tbody><tr><td>PGS 參考金額</td><td>中大 2026–27 年度每年 HK$229,200，於標準修業期內發放；2027–28 金額待研究生院公布。</td></tr><tr><td>學費</td><td>中大中國研究 MPhil／PhD 頁列 2027–28 年度每年 HK$49,500；其他課程及年度另行核對。</td></tr><tr><td>本地生學費豁免</td><td>官方列明適用於符合條件的本地全日制、教資會資助研究型研究生，不能直接套用至非本地學生。</td></tr><tr><td>HKPFS</td><td>香港博士研究生獎學金計劃，屬博士資助途徑；申請程序、期限及資助條件須另查當期公告。</td></tr></tbody></table></div>",
-        "以上 PGS 與學費來自不同學年，不能相減作為同一年度的可用生活費。預算須以正式資助信核對金額、年限及續領條件，再計入學費、住宿、生活與抵港初期支出。能否足夠負擔生活，取決於實際住宿與支出。"
-      ]
-    },
-    {
-      "heading": "材料與流程",
-      "paragraphs": [
-        "請先提供學歷與專業、成績、語言成績、研究題目或初步想法、相關作品或研究經歷、目標入學年份及可負擔預算。",
-        "<ol><li>免費了解背景、研究方向與資助需要。</li><li>確認課程、導師、截止日期及服務報價。</li><li>指導研究計劃、學術履歷及申請材料，按課程要求準備導師聯絡。</li><li>協助申請檢查、補件與模擬面試。</li><li>收到結果後，逐項比較錄取條件、資助與學費。</li></ol>",
-        "研究計劃由申請人撰寫；海外督導提供問題設定、結構、論證與表達的修改建議。推薦信由推薦人依實際了解撰寫及提交，不提供代寫研究成果或虛構經歷。"
-      ]
-    },
-    {
-      "heading": "費用",
-      "paragraphs": [
-        "<div class=\"table-wrap\"><table><thead><tr><th>項目</th><th>收費安排</th></tr></thead><tbody><tr><td>初步諮詢</td><td>免費了解背景及可協助範圍。</td></tr><tr><td>單項輔導</td><td>選校、研究計劃修改或面試練習，依文件篇幅、次數及交付內容書面報價。</td></tr><tr><td>全程申請</td><td>按申請數量、服務期間及輔導範圍報價，委託前列明交付、修改安排及取消條款。</td></tr><tr><td>第三方支出</td><td>院校申請費、語言考試、翻譯認證、學費、住宿及簽證等另計。</td></tr></tbody></table></div>",
-        "OTC 不保證錄取、導師接收或獎學金；服務費不包含購買名額或資助。"
-      ]
-    },
-    {
-      "heading": "聯絡",
-      "paragraphs": [
-        "海外督導 OTC｜研究型碩博申請",
-        "<a class=\"btn btn-primary\" href=\"https://wa.me/447947991572?text=Hong%20Kong%20MPhil%20PhD%20enquiry\">免費諮詢</a>　<a href=\"mailto:office@overseasuk.com?subject=Hong%20Kong%20MPhil%20PhD%20enquiry\">office@overseasuk.com</a>",
-        "WhatsApp +44 7947 991572 · 微信 overseasus。請附專業、成績、研究方向、入學年份及資助需要。"
-      ]
-    },
-    {
-      "heading": "官方資料",
-      "paragraphs": [
-        "<a href=\"https://www.ccs.cuhk.edu.hk/admission/mphil-phd-in-chinese-studies/tuition-fees-and-financial-aid/\">中大中國研究中心：學費與資助</a> · <a href=\"https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/hkpfs\">中大研究生院：HKPFS</a>",
-        "資料核對：2026 年 10 月 29 日。所列金額以註明課程及學年為限；其他院校的 PGS 安排須分別核實。",
-        "<a href=\"/zh/services/phd-application-coaching/\">博士申請陪跑</a> · <a href=\"/zh/services/\">服務導覽台</a>"
-      ]
-    }
+ "slug": "hong-kong-research-degree-application",
+ "name": "香港研博",
+ "sub": "香港研究型碩士與博士・八校獎學金、助學金、學費與申請時間",
+ "summary": "想讀香港 MPhil／PhD？本頁整理香港博士研究生獎學金、各校助學金和學費，以及港大、中大、科大等八所大學的研究型碩博要點。",
+ "audience": "想申請香港研究型碩士（MPhil）或博士（PhD），需要選校、聯絡導師、準備研究計劃和爭取獎學金的學生。",
+ "items": [
+  [
+   "選校配導師",
+   "八校按研究方向配導師。"
   ],
-  "socialImageSource": "share-only",
-  "directory": {
-    "title": "香港研究型碩博申請｜MPhil、PhD 與 PGS 資助｜海外督導 OTC",
-    "subtitle": "香港 MPhil 與 PhD 選校、導師聯絡、研究計劃、PGS 資助及面試輔導。先免費了解背景與資助需要，再確認服務範圍及報價。",
-    "searchPlaceholder": "搜尋關鍵詞",
-    "tabs": [
-      {
-        "id": "overview",
-        "label": "概況與選擇"
-      },
-      {
-        "id": "cost",
-        "label": "費用與服務"
-      },
-      {
-        "id": "apply",
-        "label": "申請與材料"
-      },
-      {
-        "id": "ref",
-        "label": "資料與提醒"
-      }
-    ],
-    "tip": "",
-    "groupTitle": "香港研究型碩博申請｜MPhil、PhD 與 PGS 資助｜海外督導 OTC要點",
-    "cards": [
-      {
-        "id": "section-1",
-        "tab": "overview",
-        "region": "香港研究型碩博申請｜MPhi",
-        "badge": "01",
-        "title": "選校導師",
-        "chips": [],
-        "desc": "<p>按本科或碩士成績、研究經歷、語言能力及資助需要，比較香港研究型碩士（MPhil）與博士（PhD）課程。文化研究、傳播、語言及其他學科須逐項核對課程要求、導師研究方向和當期招生安排。</p>",
-        "noteLabel": "提醒",
-        "note": "協助閱讀導師近年的研究成果，整理學術履歷與聯絡信。小語種背景可用於跨語際文獻、田野或比較研究；申請仍須提出具體問題、材料與方法。導師回覆或表示興趣不等於正式錄取。",
-        "wide": false
-      },
-      {
-        "id": "section-2",
-        "tab": "overview",
-        "region": "香港研究型碩博申請｜MPhi",
-        "badge": "02",
-        "title": "獎學學費",
-        "chips": [],
-        "desc": "<p>PGS（Postgraduate Studentships）是研究生助學金，與學費豁免屬不同安排。中大中國研究中心列明，符合資格的全日制研究型研究生可獲考慮，結果隨錄取通知公布；錄取本身不等於已獲資助。</p><div class=\"table-wrap\"><table><thead><tr><th>項目</th><th>官方資料與適用範圍</th></tr></thead><tbody><tr><td>PGS 參考金額</td><td>中大 2026–27 年度每年 HK$229,200，於標準修業期內發放；2027–28 金額待研究生院公布。</td></tr><tr><td>學費</td><td>中大中國研究 MPhil／PhD 頁列 2027–28 年度每年 HK$49,500；其他課程及年度另行核對。</td></tr><tr><td>本地生學費豁免</td><td>官方列明適用於符合條件的本地全日制、教資會資助研究型研究生，不能直接套用至非本地學生。</td></tr><tr><td>HKPFS</td><td>香港博士研究生獎學金計劃，屬博士資助途徑；申請程序、期限及資助條件須另查當期公告。</td></tr></tbody></table></div><p>以上 PGS 與學費來自不同學年，不能相減作為同一年度的可用生活費。預算須以正式資助信核對金額、年限及續領條件，再計入學費、住宿、生活與抵港初期支出。能否足夠負擔生活，取決於實際住宿與支出。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": true
-      },
-      {
-        "id": "section-3",
-        "tab": "apply",
-        "region": "香港研究型碩博申請｜MPhi",
-        "badge": "03",
-        "title": "材料流程",
-        "chips": [],
-        "desc": "<p>請先提供學歷與專業、成績、語言成績、研究題目或初步想法、相關作品或研究經歷、目標入學年份及可負擔預算。</p>",
-        "noteLabel": "提醒",
-        "note": "研究計劃由申請人撰寫；海外督導提供問題設定、結構、論證與表達的修改建議。推薦信由推薦人依實際了解撰寫及提交，不提供代寫研究成果或虛構經歷。",
-        "wide": true,
-        "steps": [
-          {
-            "label": "免費了解",
-            "key": "研究方向<em>與資助</em>",
-            "text": "免費了解背景、研究方向與資助需要。"
-          },
-          {
-            "label": "確認報價",
-            "key": "課程導師<em>截止日</em>",
-            "text": "確認課程、導師、截止日期及服務報價。"
-          },
-          {
-            "label": "準備材料",
-            "key": "研究計劃<em>導師聯絡</em>",
-            "text": "指導研究計劃、學術履歷及申請材料，按課程要求準備導師聯絡。"
-          },
-          {
-            "label": "檢查面試",
-            "key": "補件<em>模擬面試</em>",
-            "text": "協助申請檢查、補件與模擬面試。"
-          },
-          {
-            "label": "比較錄取",
-            "key": "對比<em>資助學費</em>",
-            "text": "收到結果後，逐項比較錄取條件、資助與學費。"
-          }
-        ]
-      },
-      {
-        "id": "section-4",
-        "tab": "cost",
-        "region": "香港研究型碩博申請｜MPhi",
-        "badge": "04",
-        "title": "費用",
-        "chips": [],
-        "desc": "<div class=\"table-wrap\"><table><thead><tr><th>項目</th><th>收費安排</th></tr></thead><tbody><tr><td>初步諮詢</td><td>免費了解背景及可協助範圍。</td></tr><tr><td>單項輔導</td><td>選校、研究計劃修改或面試練習，依文件篇幅、次數及交付內容書面報價。</td></tr><tr><td>全程申請</td><td>按申請數量、服務期間及輔導範圍報價，委託前列明交付、修改安排及取消條款。</td></tr><tr><td>第三方支出</td><td>院校申請費、語言考試、翻譯認證、學費、住宿及簽證等另計。</td></tr></tbody></table></div>",
-        "noteLabel": "提醒",
-        "note": "OTC 不保證錄取、導師接收或獎學金；服務費不包含購買名額或資助。",
-        "wide": true
-      },
-      {
-        "id": "section-5",
-        "tab": "cost",
-        "region": "香港研究型碩博申請｜MPhi",
-        "badge": "05",
-        "title": "聯絡",
-        "chips": [],
-        "desc": "<p>海外督導 OTC｜研究型碩博申請</p><p><a class=\"btn btn-primary\" href=\"https://wa.me/447947991572?text=Hong%20Kong%20MPhil%20PhD%20enquiry\">免費諮詢</a>　<a href=\"mailto:office@overseasuk.com?subject=Hong%20Kong%20MPhil%20PhD%20enquiry\">office@overseasuk.com</a></p>",
-        "noteLabel": "提醒",
-        "note": "WhatsApp +44 7947 991572 · 微信 overseasus。請附專業、成績、研究方向、入學年份及資助需要。",
-        "wide": false,
-        "primary": {
-          "label": "免費諮詢 ↗",
-          "href": "https://wa.me/447947991572?text=Hong%20Kong%20MPhil%20PhD%20enquiry"
-        }
-      },
-      {
-        "id": "section-6",
-        "tab": "ref",
-        "region": "香港研究型碩博申請｜MPhi",
-        "badge": "06",
-        "title": "官方資料",
-        "chips": [],
-        "desc": "<p><a href=\"https://www.ccs.cuhk.edu.hk/admission/mphil-phd-in-chinese-studies/tuition-fees-and-financial-aid/\">中大中國研究中心：學費與資助</a> · <a href=\"https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/hkpfs\">中大研究生院：HKPFS</a></p><p>資料核對：2026 年 10 月 29 日。所列金額以註明課程及學年為限；其他院校的 PGS 安排須分別核實。</p><p><a href=\"/zh/services/phd-application-coaching/\">博士申請陪跑</a> · <a href=\"/zh/services/\">服務導覽台</a></p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false,
-        "primary": {
-          "label": "中大中國研究中心：學費與資助 ↗",
-          "href": "https://www.ccs.cuhk.edu.hk/admission/mphil-phd-in-chinese-studies/tuition-fees-and-financial-aid/"
-        }
-      }
-    ],
-    "footer": ""
+  [
+   "導師郵件",
+   "簡歷、郵件、研究想法。"
+  ],
+  [
+   "研究計劃",
+   "問題、方法、可行性修改。"
+  ],
+  [
+   "面試獎學金",
+   "模擬面試、比較資助。"
+  ]
+ ],
+ "materials": "本科及碩士成績單、論文或研究經歷、英語成績、研究方向、目標入學年份。",
+ "english": "HONG KONG MPHIL & PHD",
+ "line": "Research Postgraduate · Hong Kong",
+ "related": "/zh/services/phd-application-coaching/",
+ "relatedName": "博士申請",
+ "path": "/zh/services/hong-kong-research-degree-application/",
+ "titleZh": "香港研博｜香港 MPhil／PhD 申請：博士獎學金、助學金、學費與八校要點｜海外督導 OTC",
+ "shareImageZh": "/assets/social/hong-kong-research-degree-application-share-20261212.png",
+ "socialImageVersion": "v=20261212-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "updated": "2026-12-12",
+ "socialImageSource": "share-only",
+ "intro": "香港研究型碩士（MPhil）和博士（PhD）基本是「導師說了算」：先找對導師、寫好研究計劃，錄取後大多會發研究生助學金，每年約 HK$23 萬，扣完學費仍有生活費。最頂的是研究資助局的香港博士研究生獎學金，2027/28 年每月 HK$28,700。右上角為 QS 2027 世界大學綜合排名；金額取自官網並註明學年。",
+ "cards": [
+  [
+   "獎學資助",
+   "博士獎金",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港博士研究生獎學金 <i>Hong Kong PhD Fellowship Scheme (HKPFS)</i></span><span class=\"ap-v ok\">最頂</span></p><p class=\"ap-en\">RGC fellowship</p><div class=\"ap-tags\"><span>每年 400 名</span><span>八校通用</span><span>三年起</span></div><div class=\"ap-g\"><b>2027/28 待遇</b><dl><dt>每月</dt><dd class=\"ap-fee\">HK$28,700</dd><dt>差旅</dt><dd class=\"ap-fee\">HK$14,400／年</dd><dt>名額</dt><dd class=\"ap-yes\">400 名</dd><dt>截止</dt><dd class=\"ap-no\">2026 年 12 月 1 日（已過）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>2027 年入學這輪已截止，2028 年入學約 2027 年 9 月開放，現在準備正合適。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "fund",
+    "id": "topic-f1",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cerg1.ugc.edu.hk/hkpfs/index.html"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 研究資助局：香港博士研究生獎學金計劃</p><p>2027/28 學年共 400 個名額，每月 HK$28,700、每年研究及會議差旅津貼 HK$14,400，最長三年；先在研究資助局系統申請取得編號，再向大學遞交完整申請。</p><p class=\"cd-source\">核對：2026-12-12。</p><ul><li><a href=\"https://cerg1.ugc.edu.hk/hkpfs/index.html\" target=\"_blank\" rel=\"noopener\">研究資助局：香港博士研究生獎學金計劃</a></li></ul>"
+   }
+  ],
+  [
+   "獎學資助",
+   "助學金",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">研究生助學金 <i>Postgraduate Studentship (PGS)</i></span><span class=\"ap-v ok\">大多有</span></p><p class=\"ap-en\">Studentship</p><div class=\"ap-tags\"><span>隨錄取發</span><span>不用另申</span><span>每年約 23 萬</span></div><div class=\"ap-g\"><b>參考金額</b><dl><dt>中大</dt><dd class=\"ap-fee\">HK$229,200／年（2026-27）</dd><dt>科大</dt><dd class=\"ap-fee\">HK$229,620／年</dd><dt>浸大</dt><dd class=\"ap-fee\">HK$19,310／月（2026/27）</dd><dt>義務</dt><dd class=\"ap-tbd\">每週約 10 小時助教／研究</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒拿到博士獎學金也不怕，大部分全日制研究生都會考慮發助學金。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "fund",
+    "id": "topic-f2",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大研究生院：學費及資助</p><p>中大全日制研究型研究生可獲考慮研究生助學金，2026-27 年度每年 HK$229,200，於標準修業期內發放，結果隨錄取通知公布。</p><p class=\"cd-source\">核對：2026-12-12。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees\" target=\"_blank\" rel=\"noopener\">中大研究生院：學費及資助</a></li></ul>"
+   }
+  ],
+  [
+   "獎學資助",
+   "學費",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學費 <i>Tuition (RPg)</i></span><span class=\"ap-v tbd\">看身份</span></p><p class=\"ap-en\">Composition fee</p><div class=\"ap-tags\"><span>每年 49,500</span><span>本地生豁免</span><span>非本地要付</span></div><div class=\"ap-g\"><b>2027/28</b><dl><dt>資助學額</dt><dd class=\"ap-fee\">HK$49,500／年</dd><dt>本地生</dt><dd class=\"ap-yes\">政府豁免學費</dd><dt>非本地生</dt><dd class=\"ap-tbd\">要付，部分大學有入學獎學金抵扣</dd><dt>自費學額</dt><dd class=\"ap-fee\">浸大 HK$99,000／年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>內地生一般要付學費，但助學金扣完學費每月仍有一萬多港元生活費。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "fund",
+    "id": "topic-f3",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gs.hkbu.edu.hk/prospective-students/fees-scholarships-and-financial-aid"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 浸大研究生院：學費及資助</p><p>研究型研究生資助學額全日制學費 2026/27 年 HK$47,000、2027/28 年 HK$49,500；自費全日制 2027/28 年 HK$99,000。</p><p class=\"cd-source\">核對：2026-12-12。</p><ul><li><a href=\"https://gs.hkbu.edu.hk/prospective-students/fees-scholarships-and-financial-aid\" target=\"_blank\" rel=\"noopener\">浸大研究生院：學費及資助</a></li></ul>"
+   }
+  ],
+  [
+   "獎學資助",
+   "校內加碼",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">校內加碼 <i>University top-ups</i></span><span class=\"ap-v ok\">可疊加</span></p><p class=\"ap-en\">Extra awards</p><div class=\"ap-tags\"><span>科大紅鳥</span><span>港大校長</span><span>城大入學</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>科大</dt><dd class=\"ap-yes\">國際博士生首年 HK$40,000＋免首年學費</dd><dt>港大</dt><dd class=\"ap-yes\">首年 HK$40,000，之後每年 HK$20,000</dd><dt>城大</dt><dd class=\"ap-yes\">入學獎學金抵學費及宿費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>拿到博士獎學金的人，各校還會再加錢，選校時要一起比。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "fund",
+    "id": "topic-f4",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fytgs.hkust.edu.hk/fees"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 科大研究生院：獎學金與學費</p><p>科大全日制研究生助學金每年 HK$229,620（碩士最多兩年、博士最多四年）；國際博士新生另有紅鳥博士獎：首年 HK$40,000 及豁免首年學費。</p><p class=\"cd-source\">核對：2026-12-12。</p><ul><li><a href=\"https://fytgs.hkust.edu.hk/fees\" target=\"_blank\" rel=\"noopener\">科大研究生院：獎學金與學費</a></li></ul>"
+   }
+  ],
+  [
+   "八校研博",
+   "港大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>首年加 4 萬</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 約 HK$19,135／月（2025/26 基本額）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">港大通用：雅思 6；托福 80（第三方）</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>排名最高，獎學金加碼也最多。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gradsch.hku.hk/hkpfs"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 香港大學研究生院：香港博士研究生獎學金</p><p>港大 2027/28 獲香港博士研究生獎學金者每月 HK$28,700、差旅津貼每年 HK$14,400，並自動升級為港大校長博士獎學金：首年另發 HK$40,000、其後每年 HK$20,000，並豁免標準修業期學費（2027/28 年每年 HK$49,500）。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://gradsch.hku.hk/hkpfs\" target=\"_blank\" rel=\"noopener\">香港大學研究生院：香港博士研究生獎學金</a></li></ul>",
+    "group": "uni",
+    "id": "hk-hku"
+   }
+  ],
+  [
+   "八校研博",
+   "中大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>資助最高</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 HK$229,200／年（2026-27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在讀中大碩士的同學，跟現導師做出成果最加分。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大研究生院</p><p>中大研究型研究生學費 2027-28 年每年 HK$49,500；2027-28 年博士獎學金整套資助最高約 HK$181 萬；未獲研究資助局選中的提名人仍可獲錄取並發助學金。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees\" target=\"_blank\" rel=\"noopener\">中大研究生院</a></li></ul>",
+    "group": "uni",
+    "id": "hk-cuhk"
+   }
+  ],
+  [
+   "八校研博",
+   "科大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>The Hong Kong University of Science and Technology</i></span><span class=\"ap-qs\">QS 2027 第 33</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>首年免學費</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 HK$229,620／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工科首選之一，國際生福利好。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fytgs.hkust.edu.hk/fees"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 科大研究生院：獎學金與學費</p><p>科大研究生助學金每年 HK$229,620；博士獎學金每年 HK$344,400，最長四年；國際博士新生另有紅鳥博士獎。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://fytgs.hkust.edu.hk/fees\" target=\"_blank\" rel=\"noopener\">科大研究生院：獎學金與學費</a></li></ul>",
+    "group": "uni",
+    "id": "hk-hkust"
+   }
+  ],
+  [
+   "八校研博",
+   "理大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>校內獎多</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 國際博士獎學金 HK$230,640／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>校內獎學金種類多，應用學科強。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/en/gs/prospective-students/fellowship-scholarship-schemes/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 理大研究生院：獎學金計劃</p><p>理大博士獎學金得主每年 HK$344,400，並以學費豁免形式發研究卓越獎學金；國際博士獎學金每年 HK$230,640（確認資格後 HK$235,920）。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.polyu.edu.hk/en/gs/prospective-students/fellowship-scholarship-schemes/\" target=\"_blank\" rel=\"noopener\">理大研究生院：獎學金計劃</a></li></ul>",
+    "group": "uni",
+    "id": "hk-polyu"
+   }
+  ],
+  [
+   "八校研博",
+   "城大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>補第四年</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 HK$19,100／月（2025/26 基本額）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（博士獎學金申請頁）</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>計算機、數據方向強。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/en/pg/research-degree-programmes/hk-phd-fellowship-scheme"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 城大研究生院：香港博士研究生獎學金</p><p>城大 2027/28 獲獎者每月 HK$28,700、差旅津貼每年 HK$14,400；另有入學獎學金約 HK$111,300 抵學費及宿費；四年制博士第四年由城大補足同等生活費。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.cityu.edu.hk/en/pg/research-degree-programmes/hk-phd-fellowship-scheme\" target=\"_blank\" rel=\"noopener\">城大研究生院：香港博士研究生獎學金</a></li></ul>",
+    "group": "uni",
+    "id": "hk-cityu"
+   }
+  ],
+  [
+   "八校研博",
+   "浸大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港浸會大學 <i>Hong Kong Baptist University</i></span><span class=\"ap-qs\">QS 2027 第 216</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>精英獎</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 HK$19,310／月（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>傳理、中醫、商科有特色。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gs.hkbu.edu.hk/page/detail/281"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 浸大研究生院：香港博士研究生獎學金</p><p>浸大 2027/28 博士獎學金得主每月 HK$28,700，另有精英學者獎每年 HK$40,000（首三年）；學費資助學額 2027/28 年每年 HK$49,500。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://gs.hkbu.edu.hk/page/detail/281\" target=\"_blank\" rel=\"noopener\">浸大研究生院：香港博士研究生獎學金</a></li></ul>",
+    "group": "uni",
+    "id": "hk-hkbu"
+   }
+  ],
+  [
+   "八校研博",
+   "教大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港教育大學 <i>The Education University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 406</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>教育最強</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀教育、語言學的首選。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gs.eduhk.hk/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 教大研究生院</p><p>教大研究型研究生課程以教育、語言、心理為主；四年制博士由研究生院在標準修業期內補足每月生活費。金額以官網為準。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://gs.eduhk.hk/\" target=\"_blank\" rel=\"noopener\">教大研究生院</a></li></ul>",
+    "group": "uni",
+    "id": "hk-eduhk"
+   }
+  ],
+  [
+   "八校研博",
+   "嶺大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">嶺南大學 <i>Lingnan University</i></span><span class=\"ap-qs\">QS 2027 第 581</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>小而精</span><span>研究型碩博</span><span>可申博士獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 Hong Kong</dd><dt>期程</dt><dd>碩士 2 年；博士 3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">學費 HK$49,500／年（2027/28）；助學金 以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設統一分數線，以學系為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>前提</dt><dd>先聯絡導師，導師支持最關鍵</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>人文社科門檻相對友好。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ln.edu.hk/sgs/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 嶺南大學研究生院</p><p>嶺南大學研究型碩博以人文、社科、商科為主，規模小、師生比高。助學金金額以官網為準。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.ln.edu.hk/sgs/\" target=\"_blank\" rel=\"noopener\">嶺南大學研究生院</a></li></ul>",
+    "group": "uni",
+    "id": "hk-lingnan"
+   }
+  ],
+  [
+   "申請要點",
+   "時間線",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">時間線 <i>Timeline</i></span><span class=\"ap-v tbd\">要趕</span></p><p class=\"ap-en\">When to apply</p><div class=\"ap-tags\"><span>9 月開</span><span>12 月截</span><span>3 月補錄</span></div><div class=\"ap-g\"><b>2027 年入學</b><dl><dt>博士獎學金</dt><dd class=\"ap-no\">2026 年 12 月 1 日已截止</dd><dt>常規申請</dt><dd class=\"ap-tbd\">多數學系 12 月主輪，部分有春季補錄</dd><dt>2028 年入學</dt><dd class=\"ap-yes\">2027 年 9 月開始準備</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錯過博士獎學金也能走常規申請拿助學金，盯緊各學系補錄。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "tips",
+    "id": "topic-t1",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ie.cuhk.edu.hk/programmes/mphil-phd-in-information-engineering/admission-to-mphil-phd/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大信息工程：碩博入學</p><p>中大信息工程系 2027-28 年入學主輪 2026 年 12 月 1 日截止，補錄輪 2027 年 3 月 31 日截止（視名額）。</p><p class=\"cd-source\">核對：2026-12-12。</p><ul><li><a href=\"https://www.ie.cuhk.edu.hk/programmes/mphil-phd-in-information-engineering/admission-to-mphil-phd/\" target=\"_blank\" rel=\"noopener\">中大信息工程：碩博入學</a></li></ul>"
+   }
+  ],
+  [
+   "申請要點",
+   "聯絡導師",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">聯絡導師 <i>Supervisor first</i></span><span class=\"ap-v ok\">最關鍵</span></p><p class=\"ap-en\">Contact supervisors</p><div class=\"ap-tags\"><span>讀論文</span><span>寫郵件</span><span>約面談</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>先讀</dt><dd class=\"ap-yes\">導師近三年論文</dd><dt>郵件</dt><dd class=\"ap-yes\">簡歷＋研究想法一頁</dd><dt>本校在讀</dt><dd class=\"ap-yes\">現導師推薦最有力</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>香港研博基本是導師說了算，導師點頭比分數更重要。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "tips",
+    "id": "topic-t2"
+   }
+  ],
+  [
+   "申請要點",
+   "研究計劃",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">研究計劃 <i>Research proposal</i></span><span class=\"ap-v tbd\">要打磨</span></p><p class=\"ap-en\">Proposal</p><div class=\"ap-tags\"><span>問題</span><span>方法</span><span>可行性</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>長度</dt><dd class=\"ap-tbd\">多為 2–5 頁，以學系要求為準</dd><dt>重點</dt><dd class=\"ap-yes\">問題具體、方法可行、貼導師方向</dd><dt>代寫</dt><dd class=\"ap-no\">不代寫，提供修改建議</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>計劃書寫得貼導師的方向，面試就成功一半。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "tips",
+    "id": "topic-t3"
+   }
+  ],
+  [
+   "服務內容",
+   "免費評估",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Profile check</p><div class=\"ap-tags\"><span>看背景</span><span>配導師</span><span>定時間</span></div><div class=\"ap-g\"><b>我們做什麼</b><dl><dt>評估</dt><dd class=\"ap-yes\">成績、論文、科研經歷</dd><dt>選校</dt><dd class=\"ap-yes\">八校按方向配導師</dd><dt>費用</dt><dd class=\"ap-fee\">評估免費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>把成績單和研究經歷發來，先幫你看能衝哪幾所。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "svc",
+    "id": "topic-s1"
+   }
+  ],
+  [
+   "服務內容",
+   "代辦申請",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">代辦申請 <i>Application service</i></span><span class=\"ap-v tbd\">按項目</span></p><p class=\"ap-en\">Fees</p><div class=\"ap-tags\"><span>導師郵件</span><span>研究計劃</span><span>面試</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>申請代辦</dt><dd class=\"ap-fee\">¥2,800 五所（可付等值港幣／台幣）</dd><dt>研究計劃</dt><dd class=\"ap-tbd\">按難度另報價</dd><dt>第三方</dt><dd class=\"ap-tbd\">申請費 HK$500／項等另計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先免費評估再報價，不保證錄取或獎學金。</p>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "svc",
+    "id": "topic-s2"
+   }
+  ]
+ ],
+ "summaryZh": "想讀香港 MPhil／PhD？本頁整理香港博士研究生獎學金、各校助學金和學費，以及港大、中大、科大等八所大學的研究型碩博要點。",
+ "dir": {
+  "tabs": [
+   "獎學資助",
+   "八校研博",
+   "申請要點",
+   "服務內容"
+  ],
+  "title": "香港研博目錄",
+  "subtitle": "獎學金 4 項＋八校研博＋申請要點；按按鈕切換，或搜尋校名、獎學金。",
+  "search": "搜尋 中大、博士獎學金、助學金",
+  "tip": "金額以各校及研究資助局最新公佈為準；錄取與資助由大學決定。",
+  "group": "按類別瀏覽"
+ },
+ "groups": [
+  {
+   "id": "fund",
+   "label": "獎學資助",
+   "desc": "博士獎學金、助學金、學費",
+   "anchor": "sec-fund",
+   "heroNote": ""
   },
-  "bodyFormat": "card-directory"
+  {
+   "id": "uni",
+   "label": "八校研博",
+   "desc": "港大、中大、科大等八校",
+   "anchor": "sec-uni",
+   "heroNote": ""
+  },
+  {
+   "id": "tips",
+   "label": "申請要點",
+   "desc": "時間線、導師、計劃書",
+   "anchor": "sec-tips",
+   "heroNote": ""
+  },
+  {
+   "id": "svc",
+   "label": "服務內容",
+   "desc": "免費評估、代辦費",
+   "anchor": "sec-svc",
+   "heroNote": ""
+  }
+ ],
+ "relatedLinks": [
+  [
+   "/zh/services/phd-application-coaching/",
+   "博士申請"
+  ],
+  [
+   "/zh/services/hong-kong-taught-masters/",
+   "港碩申請"
+  ]
+ ]
 }

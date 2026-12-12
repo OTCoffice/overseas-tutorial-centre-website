@@ -1,8 +1,24 @@
-const {pageShell}=require('../site');
-const a=require('./hong-kong-research-degree-application.json');
-const {renderCardDirectory}=require('./card-directory.cjs');
-module.exports=()=>pageShell({title:a.titleZh,path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:630,imageAlt:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',body:`
-<style>.japan-body{max-width:1040px;padding-bottom:32px}.japan-body section{margin:24px 0}.japan-body h2{font-size:23px;border-top:2px solid #17364b;padding-top:14px}.japan-body p,.japan-body li{line-height:1.85}.japan-body table{width:100%;border-collapse:collapse}.japan-body th,.japan-body td{padding:12px;border:1px solid #d8d4ca;text-align:left}.japan-body th{background:#edf1f4}.table-wrap{overflow-x:auto}.japan-hero .service-hero-panel a{min-height:72px}@media(max-width:700px){.japan-hero .service-hero-panel{grid-template-columns:repeat(2,minmax(0,1fr))}.japan-body h2{font-size:21px}}</style>
-<section class="page-hero services-hero japan-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">海外督導雙語世界 · 學生服務部</div><h1>香港研究型碩博申請</h1><h2>MPhil、PhD 與研究資助</h2><p class="hero-sub">選校與導師、研究計劃、資助及面試，按申請進度安排輔導。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">免費諮詢</a><a class="btn btn-secondary" href="#section-4">服務費用</a></div></div><aside class="service-hero-panel"><a href="#section-1"><strong>服務內容</strong><span>研究方向與導師</span></a><a href="#section-2"><strong>獎學金與學費</strong><span>PGS 與學費安排</span></a><a href="#section-4"><strong>服務費用</strong><span>交付與支出</span></a><a href="#section-5"><strong>聯絡</strong><span>WhatsApp與電郵</span></a></aside></div></div></section>
-
-<main class="band japan-body"><figure style="max-width:760px;margin:24px auto"><img src="${a.shareImageZh}?${a.socialImageVersion}" width="1200" height="630" alt="香港研究型碩博申請" style="display:block;width:100%;height:auto"></figure>${renderCardDirectory(a.directory)}</main>`});
+const { renderCardDirectory } = require('./card-directory.cjs');
+const a = require('./hong-kong-research-degree-application.json');
+module.exports = () => {
+  let html = require('./professional-service-page.cjs')(a);
+  html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/phd-application-coaching/">');
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 香港研博</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/phd-application-coaching/">博士申請</a> / 香港研博</nav>');
+    const tabs = a.dir.tabs.map(t => ({ id: t, label: t }));
+  const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
+  const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
+  const dir = renderCardDirectory({
+    title: a.dir.title, subtitle: a.dir.subtitle,
+    searchPlaceholder: a.dir.search, groupTitle: a.dir.group || '專業與要點', groups: a.groups,
+    tabs, tipLabel: '先說清楚', tip: a.dir.tip,
+    cards
+  }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
+  const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
+  if (start < 0 || end < 0) throw Error('topic markers changed');
+  const intro = `<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`;
+  const css = `<style>.cd .cd-fee-table{overflow-x:auto}.cd .cd-fee-table .btn{white-space:nowrap!important;padding:8px;min-width:3.5em}.cd .cd-fee-table caption{text-align:left;font-weight:700;margin-bottom:8px}.cd .cd-fee-table td:nth-child(2),.cd .cd-fee-table td:last-child{white-space:nowrap}</style>`;
+  const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
+  const dir2 = dir.replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (m, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`);
+  const { apcss, rulecss } = require("./card-page-styles.cjs");
+  return (html.slice(0, start) + intro + dir2 + html.slice(end)).replace("</head>", css + graybar + apcss + rulecss + "</head>");
+};
