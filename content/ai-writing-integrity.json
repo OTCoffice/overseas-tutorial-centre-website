@@ -493,6 +493,20 @@
   ],
   [
    "OTC服務",
+   "代查重",
+   "提醒",
+   "<div class=\"ap-head\"><span class=\"ap-uni\">網上代查 Turnitin<i>Third-party similarity checks</i></span><span class=\"ap-v no\">慎用</span></div><p>網上「代查重」多數借用教師或機構帳號上傳；如果檔案被存入 Turnitin 資料庫，正式交功課時可能同自己份初稿撞到，相似度反而好高。</p><div class=\"ap-g\"><b>安全做法</b><dl><dt>學校</dt><dd class=\"ap-yes\">用課程的草稿提交（draft）或問導師</dd><dt>自查</dt><dd>逐段核對引用、轉述有冇標出處</dd><dt>OTC</dt><dd>真人導師睇引用同轉述，唔上傳任何查重系統</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>來歷不明的查重網站唔好用，份稿一旦入庫就攞唔返。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://teach.its.uiowa.edu/turnitin-teaching-best-practices"
+    },
+    "id": "topic-6b"
+   }
+  ],
+  [
+   "OTC服務",
    "人工改稿",
    "服務",
    "<p>真人英語導師一對一看你的 essay，標出文法錯誤和模板化、容易被誤判的句式，講解原因，再由你用自己的話改寫；改寫過程留在版本紀錄。不代寫、不保證 AI 分數。</p>",
