@@ -1,0 +1,971 @@
+{
+  "slug": "high-school-to-degree",
+  "path": "/zh/services/high-school-to-degree/",
+  "titleZh": "高中學歷升本科｜成人高考、自考、國家開放大學、OTHM 銜接英國本科｜海外督導 OTC",
+  "summaryZh": "高中畢業想拿大專或本科：比較國內成人高考、自學考試、國家開放大學，以及 OTHM 3–5 級網上讀、最後一年到英國 Top-up 拿學士的路線、年限、費用和升學院校。",
+  "shareImageZh": "/assets/social/high-school-to-degree-share-20261212.png",
+  "socialImageVersion": "v=20261212-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "高中升本",
+  "name": "高中升本",
+  "updated": "2026-12-12",
+  "programmes": [
+    {
+      "id": "cn-chengkao",
+      "subject": "cn",
+      "region": "國內 · 各省考試院",
+      "badge": "國家承認",
+      "code": "成人高考",
+      "title": "高起專／高起本",
+      "chips": [
+        "每年十月考",
+        "18 歲起",
+        "業餘讀"
+      ],
+      "intro": "高中畢業、不在校的社會人員可報。高起專讀大專，高起本直接讀本科；考上後業餘或函授上課，畢業證學信網可查。",
+      "facts": [
+        [
+          "背景",
+          "高中、中專、職高、技校畢業或同等學力"
+        ],
+        [
+          "時間",
+          "每年秋季統考，2026 年考試已在 10 月舉行"
+        ],
+        [
+          "費用",
+          "學費按省和院校定，以當地考試院為準"
+        ]
+      ],
+      "url": "https://www.neea.edu.cn/",
+      "details": [
+        [
+          "報考對象",
+          "在校生以外的從業人員和社會人員；一般須年滿 18 歲，未滿 18 歲要有高中階段畢業證書。"
+        ],
+        [
+          "層次",
+          "高中起點可報高起專或高起本；專升本須有專科畢業證。"
+        ]
+      ],
+      "sources": [
+        [
+          "中國教育考試網",
+          "https://www.neea.edu.cn/"
+        ]
+      ]
+    },
+    {
+      "id": "cn-zikao-zk",
+      "subject": "cn",
+      "region": "國內 · 各省考試院",
+      "badge": "國家承認",
+      "code": "自學考試",
+      "title": "自考大專",
+      "chips": [
+        "不限學歷",
+        "逐科考",
+        "進度自定"
+      ],
+      "intro": "沒有入學考試，一科一科考，全部合格就發專科證。進度全靠自律；部分省份已停招助學專科，先查本省。",
+      "facts": [
+        [
+          "背景",
+          "不限學歷，有身份證即可建檔"
+        ],
+        [
+          "時間",
+          "按科目累積，快的一年半到兩年"
+        ],
+        [
+          "費用",
+          "按科目繳考試費，以各省為準"
+        ]
+      ],
+      "url": "https://www.neea.edu.cn/",
+      "details": [
+        [
+          "報考",
+          "國務院自考條例：公民不受年齡、已受教育程度限制，均可報考。"
+        ],
+        [
+          "注意",
+          "首次報名須本人親自辦理；各省開設專業不同。"
+        ]
+      ],
+      "sources": [
+        [
+          "中國教育考試網",
+          "https://www.neea.edu.cn/"
+        ]
+      ]
+    },
+    {
+      "id": "cn-zikao-bk",
+      "subject": "cn",
+      "region": "國內 · 各省考試院",
+      "badge": "先拿專科",
+      "code": "自學考試",
+      "title": "自考本科",
+      "chips": [
+        "可先考",
+        "畢業要專科",
+        "學信網"
+      ],
+      "intro": "高中學歷也能先報自考本科的科目，但申請本科畢業時必須拿出國家承認的專科證。所以要同時拿一個專科。",
+      "facts": [
+        [
+          "背景",
+          "報考不限；畢業須有專科證"
+        ],
+        [
+          "做法",
+          "自考／成考／國開專科＋自考本科一起讀"
+        ],
+        [
+          "費用",
+          "以各省考試院為準"
+        ]
+      ],
+      "url": "https://www.neea.edu.cn/",
+      "details": [
+        [
+          "畢業條件",
+          "申請自考本科畢業須持國家承認的專科或以上學歷證書（學信網可查）。"
+        ]
+      ],
+      "sources": [
+        [
+          "中國教育考試網",
+          "https://www.neea.edu.cn/"
+        ]
+      ]
+    },
+    {
+      "id": "cn-ouchn",
+      "subject": "cn",
+      "region": "國內 · 國家開放大學",
+      "badge": "免試入學",
+      "code": "國家開放大學",
+      "title": "開放教育專科",
+      "chips": [
+        "免試",
+        "網上上課",
+        "兩年半起"
+      ],
+      "intro": "不用參加入學統考，報名審核後就註冊學籍，網上學習、期末到學習中心考試，最短兩年半畢業，證書學信網可查。",
+      "facts": [
+        [
+          "背景",
+          "高中、中專、職高、技校畢業"
+        ],
+        [
+          "時間",
+          "春秋兩季招生；最短學習年限兩年半"
+        ],
+        [
+          "費用",
+          "各地學習中心收費不同，以官方簡章為準"
+        ]
+      ],
+      "url": "https://www.ouchn.edu.cn/",
+      "details": [
+        [
+          "入學",
+          "開放教育免試入學，學籍八年有效；有校內期末考試。"
+        ],
+        [
+          "防騙",
+          "國開官方提醒不與中介合作，「不用考試」「包過」都是虛假宣傳。"
+        ]
+      ],
+      "sources": [
+        [
+          "國家開放大學",
+          "https://www.ouchn.edu.cn/"
+        ]
+      ]
+    },
+    {
+      "id": "othm-l3bs",
+      "subject": "othm",
+      "region": "英國 · OTHM 3 級",
+      "badge": "16 歲起",
+      "code": "OTHM 3 級",
+      "title": "商科文憑",
+      "chips": [
+        "60 學分",
+        "約半年",
+        "可網上讀"
+      ],
+      "intro": "英國 Ofqual 監管的 3 級資歷，學術上相當於 A-Level／AS，完成後可直接申請英國三年制本科大一，或接著讀 4 級。",
+      "facts": [
+        [
+          "背景",
+          "16 歲起；OTHM 不設學歷門檻"
+        ],
+        [
+          "年限",
+          "官方建議約 6 個月，60 學分"
+        ],
+        [
+          "升學",
+          "英國本科大一或 OTHM 4 級"
+        ]
+      ],
+      "url": "https://othm.org.uk/othm-level-3-diploma-in-business.html",
+      "details": [
+        [
+          "入學",
+          "OTHM 3 級資歷可提供給 16 歲以上學員。"
+        ],
+        [
+          "升學",
+          "完成後可直接進入英國三年制學士大一，或讀 4 級文憑。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 3 級商科文憑",
+          "https://othm.org.uk/othm-level-3-diploma-in-business.html"
+        ]
+      ]
+    },
+    {
+      "id": "othm-l3fd",
+      "subject": "othm",
+      "region": "英國 · OTHM 3 級",
+      "badge": "18 歲起",
+      "code": "OTHM 3 級",
+      "title": "升學預科",
+      "chips": [
+        "120 學分",
+        "約一年",
+        "含學術英語"
+      ],
+      "intro": "專為升大學設計的 3 級預科文憑，含學術英語、數學等六個必修單元，完成後可申請英國及國際本科。",
+      "facts": [
+        [
+          "背景",
+          "18 歲起"
+        ],
+        [
+          "年限",
+          "約 1 年，120 學分"
+        ],
+        [
+          "升學",
+          "英國及國際本科一年級"
+        ]
+      ],
+      "url": "https://www.othm.org.uk/othm-level-3-foundation-higher-education-studies.html",
+      "details": [
+        [
+          "結構",
+          "6 個必修單元共 120 學分，1,200 小時總學習時間。"
+        ],
+        [
+          "定位",
+          "為英國及國際大學提供入學途徑。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 升學預科說明",
+          "https://www.othm.org.uk/othm-level-3-foundation-higher-education-studies.html"
+        ]
+      ]
+    },
+    {
+      "id": "othm-l5ext",
+      "subject": "othm",
+      "region": "英國 · OTHM 5 級",
+      "badge": "重點路線",
+      "code": "OTHM 5 級",
+      "title": "商管延伸文憑",
+      "chips": [
+        "240 學分",
+        "相當本科頭兩年",
+        "可 Top-up"
+      ],
+      "intro": "4 級＋5 級共 240 學分，相當英國本科前兩年。讀完申請英國大學最後一年（Top-up），一年拿學士學位。",
+      "facts": [
+        [
+          "背景",
+          "3 級文憑或同等；或年滿 18 歲；21 歲以上可憑工作經驗"
+        ],
+        [
+          "年限",
+          "一般 18–24 個月，視讀法而定"
+        ],
+        [
+          "升學",
+          "英國本科最後一年／Top-up"
+        ]
+      ],
+      "url": "https://othm.org.uk/othm-level-5-extended-diploma-business-management.html",
+      "details": [
+        [
+          "結構",
+          "須取得 240 學分：4 級 120 學分（6 單元）＋5 級 120 學分（6 單元）。"
+        ],
+        [
+          "升學",
+          "OTHM 公佈多所英國大學接受此文憑進入最後一年或 Top-up 學位。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 5 級商管延伸文憑",
+          "https://othm.org.uk/othm-level-5-extended-diploma-business-management.html"
+        ],
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ]
+      ]
+    },
+    {
+      "id": "othm-acc",
+      "subject": "othm",
+      "region": "英國 · OTHM 4–5 級",
+      "badge": "18 歲起",
+      "code": "OTHM 4–5 級",
+      "title": "會計商業",
+      "chips": [
+        "會計方向",
+        "每級 120 學分",
+        "可 Top-up"
+      ],
+      "intro": "想走會計財務的，讀 4 級＋5 級會計商業文憑，同樣可申請英國大學最後一年。",
+      "facts": [
+        [
+          "背景",
+          "18 歲以上；5 級須先有相關 4 級"
+        ],
+        [
+          "年限",
+          "每級約一年，視讀法而定"
+        ],
+        [
+          "升學",
+          "英國本科最後一年"
+        ]
+      ],
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-accounting-and-business",
+      "details": [
+        [
+          "入學",
+          "5 級須持相關 4 級文憑或同等，並於開課時年滿 18 歲。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 5 級會計商業",
+          "https://othm.org.uk/qualification/othm-level-5-diploma-in-accounting-and-business"
+        ]
+      ]
+    },
+    {
+      "id": "othm-otc",
+      "subject": "othm",
+      "region": "英國 · 倫敦",
+      "badge": "授權中心",
+      "code": "海外督導 OTC",
+      "title": "OTHM 中心",
+      "chips": [
+        "中心 DC1802235",
+        "倫敦",
+        "網上輔導"
+      ],
+      "intro": "OTC 是 OTHM 授權教學中心，在國內也可網上學、交作業評核，拿英國監管資歷，再銜接英國大學。",
+      "facts": [
+        [
+          "資質",
+          "OTHM 中心號 DC1802235，有效至 2031 年 6 月 30 日"
+        ],
+        [
+          "讀法",
+          "網上授課＋作業評核，不用先出國"
+        ],
+        [
+          "費用",
+          "按級別及讀法報價，先免費評估"
+        ]
+      ],
+      "url": "/othm-qualifications/",
+      "details": [
+        [
+          "說明",
+          "OTC 獲 OTHM 授權開辦受英國監管的正規資歷課程。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTC OTHM 資歷頁",
+          "https://overseasuk.com/othm-qualifications/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-dmu",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "德蒙福特大學",
+      "title": "De Montfort University",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級進大三。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級進大三"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.dmu.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "De Montfort University",
+          "https://www.dmu.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-sunderland",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "桑德蘭大學",
+      "title": "University of Sunderland",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級進大三；3 級進大一。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級進大三；3 級進大一"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.sunderland.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "University of Sunderland",
+          "https://www.sunderland.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-ugm",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "大曼徹斯特大學",
+      "title": "University of Greater Manchester",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級讀 Top-up；3 級進大一。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級讀 Top-up；3 級進大一"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://greatermanchester.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "University of Greater Manchester",
+          "https://greatermanchester.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-bangor",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "班戈大學",
+      "title": "Bangor University",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級讀 Top-up；3 級進大一。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級讀 Top-up；3 級進大一"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.bangor.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "Bangor University",
+          "https://www.bangor.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-northumbria",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "諾森比亞大學",
+      "title": "Northumbria University",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級讀 Top-up。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級讀 Top-up"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.northumbria.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "Northumbria University",
+          "https://www.northumbria.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-shu",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "謝菲爾德哈勒姆大學",
+      "title": "Sheffield Hallam University",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級讀 Top-up。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級讀 Top-up"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.shu.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "Sheffield Hallam University",
+          "https://www.shu.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-westminster",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "威斯敏斯特大學",
+      "title": "University of Westminster",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級讀 Top-up。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級讀 Top-up"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.westminster.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "University of Westminster",
+          "https://www.westminster.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-staffs",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "斯塔福德郡大學",
+      "title": "University of Staffordshire",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：5 級讀 Top-up。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "5 級讀 Top-up"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.staffs.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "University of Staffordshire",
+          "https://www.staffs.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-aru",
+      "subject": "uk",
+      "region": "英國 · OTHM 升學名單",
+      "badge": "OTHM 名單",
+      "code": "安格利亞魯斯金大學",
+      "title": "Anglia Ruskin University",
+      "chips": [
+        "OTHM 銜接",
+        "英國學士",
+        "逐份評估"
+      ],
+      "intro": "OTHM 公佈的升學院校之一（商管方向）：3 級進大一。仍要符合校方英語及個別評估要求。",
+      "facts": [
+        [
+          "路線",
+          "3 級進大一"
+        ],
+        [
+          "學費",
+          "以校方當年課程頁為準"
+        ],
+        [
+          "代辦",
+          "Top-up 申請免代辦費"
+        ]
+      ],
+      "url": "https://www.aru.ac.uk/",
+      "details": [
+        [
+          "升學安排",
+          "OTHM 列明此校接受相關 OTHM 文憑的升學安排；每位申請人仍須個別評估及符合其他入學要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "OTHM 大學升學名單",
+          "https://othm.org.uk/university-progression.html"
+        ],
+        [
+          "Anglia Ruskin University",
+          "https://www.aru.ac.uk/"
+        ]
+      ]
+    },
+    {
+      "id": "uk-ugm-ify",
+      "subject": "uk",
+      "region": "英國 · 大曼徹斯特",
+      "badge": "直接出國",
+      "code": "大曼徹斯特大學",
+      "title": "國際預科本科",
+      "chips": [
+        "4 年制",
+        "一個簽證",
+        "高中可申"
+      ],
+      "intro": "高中畢業直接出國的話，可讀含國際預科年的四年制本科，一個學生簽證讀到畢業。",
+      "facts": [
+        [
+          "學費",
+          "國際生每年 £17,500（暫定，UCAS）"
+        ],
+        [
+          "年限",
+          "4 年（預科＋3 年本科）"
+        ],
+        [
+          "要求",
+          "以校方國際生入學要求為準"
+        ]
+      ],
+      "url": "https://greatermanchester.ac.uk/international/international-general-entry-requirements",
+      "details": [
+        [
+          "學費",
+          "UCAS 課程頁列國際生每年 £17,500，為暫定學費。"
+        ],
+        [
+          "簽證",
+          "預科年專為國際生設計，全程可用同一個簽證。"
+        ]
+      ],
+      "sources": [
+        [
+          "UCAS 課程頁",
+          "https://www.ucas.com/explore/courses/405547c9-565b-4b2f-8eca-24795a96b582/artificial-intelligence-with-international-foundation-year?studyYear=2027"
+        ]
+      ]
+    },
+    {
+      "id": "asia-korea",
+      "subject": "asia",
+      "region": "韓國 · 本科新生",
+      "badge": "高中可申",
+      "code": "韓國本科",
+      "title": "新生入學",
+      "chips": [
+        "韓檢 3 級起",
+        "可先讀語學堂",
+        "學費較低"
+      ],
+      "intro": "高中畢業可直接申請韓國大學大一，多數要韓檢 3 級；不夠可先讀語學堂再升學。",
+      "facts": [
+        [
+          "背景",
+          "高中畢業"
+        ],
+        [
+          "語言",
+          "多數韓檢 3 級起，英語授課另計"
+        ],
+        [
+          "代辦",
+          "申請代辦費 ¥2,800 五所"
+        ]
+      ],
+      "url": "/zh/services/korea-undergraduate-application/",
+      "details": [
+        [
+          "說明",
+          "詳見 OTC 韓國本科專頁的院校與要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "Study in Korea",
+          "https://www.studyinkorea.go.kr/"
+        ]
+      ]
+    },
+    {
+      "id": "asia-japan",
+      "subject": "asia",
+      "region": "日本 · 本科新生",
+      "badge": "高中可申",
+      "code": "日本本科",
+      "title": "新生入學",
+      "chips": [
+        "日語 N2 前後",
+        "可先讀語校",
+        "EJU"
+      ],
+      "intro": "高中畢業可申請日本大學，常見做法是先讀語言學校，再考留學生考試（EJU）升本科。",
+      "facts": [
+        [
+          "背景",
+          "高中畢業（12 年學歷）"
+        ],
+        [
+          "語言",
+          "多數要 N2 前後＋EJU"
+        ],
+        [
+          "代辦",
+          "以專頁說明為準"
+        ]
+      ],
+      "url": "/zh/services/japan-undergraduate-application/",
+      "details": [
+        [
+          "說明",
+          "詳見 OTC 日本本科專頁。"
+        ]
+      ],
+      "sources": [
+        [
+          "JASSO 留學生考試",
+          "https://www.jasso.go.jp/en/eju/"
+        ]
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "id": "which",
+      "tab": "plan",
+      "title": "怎麼選",
+      "desc": "<p>只要國內學歷、預算最低：成人高考或國家開放大學拿大專，再考慮專升本。想要英國學位、又不想一開始就出國花大錢：國內網上讀 OTHM 3–5 級，最後一年再到英國讀 Top-up。想直接出國：讀英國含預科的四年本科，或韓國、日本本科。</p>"
+    },
+    {
+      "id": "time",
+      "tab": "plan",
+      "title": "大概多久",
+      "desc": "<p>國內大專一般兩年半到三年。OTHM 3 級約半年到一年，5 級延伸文憑約一年半到兩年，Top-up 一年；合計約三到四年拿英國學士。實際以個人進度和學校評估為準。</p>"
+    },
+    {
+      "id": "docs",
+      "tab": "apply",
+      "title": "要準備",
+      "desc": "<p>身份證或護照、高中畢業證和成績單；出國路線另要英語成績（雅思）或學校認可的英語證明。</p>"
+    },
+    {
+      "id": "service",
+      "tab": "service",
+      "title": "服務內容",
+      "desc": "<p>免費評估你的學歷、預算和時間，列出可走路線和具體學校；OTHM 課程報讀及輔導；英國 Top-up 申請（合作院校免代辦費）；韓國、日本等無佣金院校按 ¥2,800 五所收申請代辦費。</p><p>我們只建議正規、國家或英國官方承認的學歷，不做包過、買證。</p>"
+    }
+  ]
+}

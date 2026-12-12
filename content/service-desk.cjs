@@ -33,6 +33,7 @@ const groups=[
       ["英國插班","/zh/services/uk-top-up/","讀英國本科大二或最後一年：3+1／2+2、專科、HND 升英國學士，按商科、會計、計算機比較。"],
       ["澳洲升本","/zh/services/australia-top-up/","大專插讀澳洲學士：大學及私立學院學分減免，按商科、IT、設計比較。"],
       ["專科出國","/zh/services/diploma-to-degree-abroad/","專科在讀或畢業：英國 Top-up、韓國插班、澳洲學分減免，打工上限與畢業簽證。"],
+      ["高中升本","/zh/services/high-school-to-degree/","高中畢業拿大專或本科：成考、自考、國家開放大學，OTHM 銜接英國 Top-up。"],
       ["韓國插班","/zh/services/korea-transfer-application/","可插年級、學士編入、學分轉換、TOPIK 與語學堂銜接，比較插班與讀碩。"],
       ["大學申請","/zh/services/university-application-advisory/","選校、材料規劃、申請進度與院校溝通。"],
       ["入學面試","/zh/services/university-interview-coaching/","Kira 限時錄影、書面補充申請、經歷整理及模擬回饋。"],
