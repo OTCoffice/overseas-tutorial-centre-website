@@ -22,7 +22,7 @@ module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'dipl
 <p class="em-tip"><strong>防騙提醒</strong>說「不用考試」「包過」「買證」的一律別信；學歷要學信網或英國 Ofqual 名冊查得到。</p>
 <div class="em-count"><h2>路線與院校</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 項（精選，非完整名單）</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">核對：2026-12-12 · 國內報考條件以各省教育考試院為準；英國升學院校取自 OTHM 公佈名單，入讀年級及學費以校方評估和錄取通知為準。見 <a href="https://www.neea.edu.cn/" target="_blank" rel="noopener">中國教育考試網</a>、<a href="https://www.ouchn.edu.cn/" target="_blank" rel="noopener">國家開放大學</a>、<a href="https://othm.org.uk/university-progression.html" target="_blank" rel="noopener">OTHM 升學名單</a>。</p>
+<p class="em-checked">核對：2026-12-12 · 國內報考條件以各省教育考試院為準；英國升學院校取自 OTHM 公佈名單，入讀年級及學費以校方評估和錄取通知為準。見 <a href="https://www.neea.edu.cn/" target="_blank" rel="noopener">中國教育考試網</a>、<a href="https://www.ouchn.edu.cn/" target="_blank" rel="noopener">國家開放大學</a>、<a href="https://othm.org.uk/university-progression" target="_blank" rel="noopener">OTHM 升學名單</a>。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>

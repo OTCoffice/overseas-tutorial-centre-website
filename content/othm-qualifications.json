@@ -1,0 +1,3732 @@
+{
+  "slug": "othm-qualifications",
+  "path": "/zh/othm-qualifications/",
+  "name": "OTHM課程",
+  "titleZh": "OTHM課程｜英國 Ofqual 3–8 級資歷、網上學習及大學 Top-up 銜接｜海外督導 OTC",
+  "summaryZh": "比較 45 個 OTHM 資歷：商業管理、會計金融、健康社護、旅遊酒店、資訊科技、教學評核、專案法律及策略領導。逐課程查閱學分、入學要求、單元與升學安排。",
+  "shareImageZh": "/assets/social/othm-qualifications-share-20261212.png",
+  "socialImageVersion": "v=20261212-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-12",
+  "courses": [
+    {
+      "id": "level-3-award-in-assessing-vocationally-related-achievement",
+      "level": 3,
+      "title": "OTHM Level 3 Award in Assessing Vocationally Related Achievement",
+      "short": "職業評核",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "603/5198/6",
+      "credits": 10,
+      "duration": "彈性安排（規格書列 1 年）",
+      "unitSummary": "2 個必修",
+      "units": [
+        {
+          "en": "Understanding the Principles and Practices of Assessment",
+          "zh": "評核原則與實踐",
+          "credits": 4
+        },
+        {
+          "en": "Assess Vocational Skills, Knowledge and Understanding",
+          "zh": "職業技能、知識與理解評核",
+          "credits": 6
+        }
+      ],
+      "entry": "無正式學歷門檻；適合工作涉及職業評核的人士，須能提供評核實務證據。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "RQF 3 級；不等於完整學年學分",
+      "route": "相關評核／品質保證資歷或工作發展；不直接代表 Top-up 入學資格。",
+      "universities": [],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-3-award-in-assessing-vocationally-related-achievement",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-3-award-in-assessing-vocationally-related-achievement/specification_files/othm_l3_award_avra_spec_june_2025_2025-06-23_09-37.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "There are no formal entry requirements for this qualification. This qualification is suitable for those who work within any sector where assessment forms part of the education and training cycle. It provides Learners with an opportunity to demonstrate their competence in assessing vocational achievement.\nEnglish requirements: If a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-3-diploma-in-business-management",
+      "level": 3,
+      "title": "OTHM Level 3 Diploma in Business Management",
+      "short": "商業管理",
+      "tab": "商業管理",
+      "subjectEn": "Business Management",
+      "number": "603/7795/1",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Communication for Business",
+          "zh": "商務溝通",
+          "credits": 20
+        },
+        {
+          "en": "The Business Environment",
+          "zh": "商業環境",
+          "credits": 20
+        },
+        {
+          "en": "People Management",
+          "zh": "人員管理",
+          "credits": 20
+        },
+        {
+          "en": "Customer Service",
+          "zh": "客戶服務",
+          "credits": 20
+        },
+        {
+          "en": "Finance in Business",
+          "zh": "企業財務",
+          "credits": 20
+        },
+        {
+          "en": "Marketing",
+          "zh": "行銷",
+          "credits": 20
+        }
+      ],
+      "entry": "16 歲起；無統一指定學歷，中心須確認具備完成課程與評核的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "A-level 同級程度",
+      "route": "相關 4 級文憑／本科一年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 3 Diploma in Business Studies OTHM Level 3 Diploma in Business Management OTHM Level 3 Foundation Diploma in Accountancy Progress to year 1 of: BSc Business Management BSc Marketing BSc Accounting and Management BSc Banking and Finance BSc Accounting and Finance BSc Banking with Financial Technology BSc Accounting and Management BSc Economics BSc Economics and Finance",
+          "qualifications": [
+            "OTHM Level 3 Diploma in Business Management,OTHM Level 3 Diploma in Business Studies,OTHM Level 3 Foundation Diploma in Accountancy"
+          ],
+          "degrees": [
+            {
+              "name": "BSc Business Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+            },
+            {
+              "name": "BSc Marketing",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n501-marketing-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            },
+            {
+              "name": "BSc Banking and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n391-banking-and-finance-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/nn4h-accounting-and-finance-bsc-hons"
+            },
+            {
+              "name": "BSc Banking with Financial Technology",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n312-banking-with-financial-technology-fintech-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            },
+            {
+              "name": "BSc Economics BSc Economics and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/l1n3-economics-and-finance-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "De Montfort University",
+          "zh": "德蒙福特大學",
+          "text": "OTHM Level 3 Diploma in Business Management Progress to year 1 of: BA (Hons) International Tourism and Hospitality Management",
+          "qualifications": [
+            "OTHM Level 3 Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) International Tourism and Hospitality Management",
+              "url": "https://www.dmu.ac.uk/study/courses/undergraduate-courses/international-tourism-and-hospitality-management/international-tourism-hospitality-management.aspx"
+            }
+          ]
+        },
+        {
+          "university": "University of Greater Manchester",
+          "zh": "大曼徹斯特大學",
+          "text": "OTHM Level 3 Diploma in Business Studies OTHM Level 3 Diploma in Business Management OTHM Level 3 Foundation Diploma in Employability and Workplace Skills OTHM Level 3 Foundation Diploma in People and Organisations OTHM Level 3 Foundation Diploma in Accountancy Progress to year 1 of: BSc (Hons)\n                                                        Business Management",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in People and Organisations,OTHM Level 3 Diploma in Business Management,OTHM Level 3 Diploma in Business Studies,OTHM Level 3 Foundation Diploma in Employability and Workplace Skills,OTHM Level 3 Foundation Diploma in Accountancy"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons)\n                                                        Business Management",
+              "url": "https://www.bolton.ac.uk/course/BAM007-F-UOB-SX"
+            }
+          ]
+        }
+      ],
+      "fit": "希望建立商業基礎、累積管理資歷並按條件銜接大學的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-3-diploma-in-business-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-3-diploma-in-business-management/specification_files/othm_l3_diploma_in_business_management_spec_2024_2024-06-28_10-20.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "The OTHM Level 3 Diploma in Business Management qualification can be offered to learners from age 16. OTHM does not specify entry requirements for these qualifications, but delivery centres are required to ensure that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment.\nOTHM Centres must ensure learners are recruited with integrity onto appropriate qualifications that will:\nmeet their needs\nenable and facilitate learning and achievement\nenable progression\nEnglish requirements:\nIf a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in our website\nwww.othm.org.uk.\nEquivalences\nOTHM qualifications at Level 3 represent practical knowledge, skills, capabilities and competences that are assessed in academic terms as being equivalent to GCE AS/A Levels."
+    },
+    {
+      "id": "level-3-diploma-in-business-studies",
+      "level": 3,
+      "title": "OTHM Level 3 Diploma in Business Studies",
+      "short": "商科基礎",
+      "tab": "商業管理",
+      "subjectEn": "Business Management",
+      "number": "603/2171/4",
+      "credits": 60,
+      "duration": "6 個月",
+      "unitSummary": "4 必修＋2 選修",
+      "units": [
+        {
+          "en": "Introduction to Research and Academic Skills",
+          "zh": "研究與學術技巧導論",
+          "credits": 10
+        },
+        {
+          "en": "Using IT for Business",
+          "zh": "商業資訊科技應用",
+          "credits": 10
+        },
+        {
+          "en": "Introduction to Economics and Accounting",
+          "zh": "經濟與會計導論",
+          "credits": 10
+        },
+        {
+          "en": "Introduction to the Business Environment",
+          "zh": "商業環境導論",
+          "credits": 10
+        },
+        {
+          "en": "Introduction to Customer Service",
+          "zh": "客戶服務導論",
+          "credits": 10
+        },
+        {
+          "en": "Managing Business Events",
+          "zh": "商務活動管理",
+          "credits": 10
+        },
+        {
+          "en": "Introduction to Marketing",
+          "zh": "行銷導論",
+          "credits": 10
+        },
+        {
+          "en": "Introduction to People Management",
+          "zh": "人員管理導論",
+          "credits": 10
+        }
+      ],
+      "entry": "16 歲起；無統一指定學歷，中心須確認具備完成課程與評核的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "A-level 同級程度",
+      "route": "相關 4 級文憑／本科一年級申請",
+      "universities": [
+        {
+          "university": "Anglia Ruskin University",
+          "zh": "安格利亞魯斯金大學",
+          "text": "OTHM Level 3 Diploma in Business Studies Progress to year 1 of: BSc (Hons) Business and Healthcare Management BSc (Hons) Business and Human Resource Management BSc (Hons) Business and Law BSc (Hons) Business and Tourism BSc (Hons) Finance and Accounting BSc (Hons) International Business Management LLB (Hons) Law",
+          "qualifications": [
+            "OTHM Level 3 Diploma in Business Studies"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Business and Healthcare Management",
+              "url": "https://london.aru.ac.uk/courses/bsc-hons-business-and-healthcare-management"
+            },
+            {
+              "name": "BSc (Hons) Business and Human Resource Management",
+              "url": "https://london.aru.ac.uk/courses/bsc-hons-business-and-human-resource-management"
+            },
+            {
+              "name": "BSc (Hons) Business and Law",
+              "url": "https://london.aru.ac.uk/courses/bsc-hons-business-and-law"
+            },
+            {
+              "name": "BSc (Hons) Business and Tourism",
+              "url": "https://london.aru.ac.uk/courses/bsc-hons-business-and-tourism-management"
+            },
+            {
+              "name": "BSc (Hons) Finance and Accounting",
+              "url": "https://london.aru.ac.uk/courses/bsc-hons-finance-and-accounting"
+            },
+            {
+              "name": "BSc (Hons) International Business Management",
+              "url": "https://london.aru.ac.uk/courses/bsc-hons-international-business-management"
+            },
+            {
+              "name": "LLB (Hons) Law",
+              "url": "https://london.aru.ac.uk/courses/llb-hons-law"
+            }
+          ]
+        },
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 3 Diploma in Business Studies OTHM Level 3 Diploma in Business Management OTHM Level 3 Foundation Diploma in Accountancy Progress to year 1 of: BSc Business Management BSc Marketing BSc Accounting and Management BSc Banking and Finance BSc Accounting and Finance BSc Banking with Financial Technology BSc Accounting and Management BSc Economics BSc Economics and Finance",
+          "qualifications": [
+            "OTHM Level 3 Diploma in Business Management,OTHM Level 3 Diploma in Business Studies,OTHM Level 3 Foundation Diploma in Accountancy"
+          ],
+          "degrees": [
+            {
+              "name": "BSc Business Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+            },
+            {
+              "name": "BSc Marketing",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n501-marketing-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            },
+            {
+              "name": "BSc Banking and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n391-banking-and-finance-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/nn4h-accounting-and-finance-bsc-hons"
+            },
+            {
+              "name": "BSc Banking with Financial Technology",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n312-banking-with-financial-technology-fintech-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            },
+            {
+              "name": "BSc Economics BSc Economics and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/l1n3-economics-and-finance-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "University of Greater Manchester",
+          "zh": "大曼徹斯特大學",
+          "text": "OTHM Level 3 Diploma in Business Studies OTHM Level 3 Diploma in Business Management OTHM Level 3 Foundation Diploma in Employability and Workplace Skills OTHM Level 3 Foundation Diploma in People and Organisations OTHM Level 3 Foundation Diploma in Accountancy Progress to year 1 of: BSc (Hons)\n                                                        Business Management",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in People and Organisations,OTHM Level 3 Diploma in Business Management,OTHM Level 3 Diploma in Business Studies,OTHM Level 3 Foundation Diploma in Employability and Workplace Skills,OTHM Level 3 Foundation Diploma in Accountancy"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons)\n                                                        Business Management",
+              "url": "https://www.bolton.ac.uk/course/BAM007-F-UOB-SX"
+            }
+          ]
+        }
+      ],
+      "fit": "希望建立商業基礎、累積管理資歷並按條件銜接大學的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-3-diploma-in-business-studies",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-3-diploma-in-business-studies/specification_files/othm_l3_dip_bs_spec_2025docx_2025-05-20_16-29.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "OTHM Level 3 qualifications can be offered to learners from age 16. OTHM does not specify entry requirements for these qualifications. OTHM ensures that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment criteria.\nOTHM Centre must ensure learners are recruited with integrity onto appropriate qualifications that will meet their needs, enable and facilitate learning and achievement enable progression. The qualification is offered in English.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-3-foundation-diploma-for-higher-education-studies",
+      "level": 3,
+      "title": "OTHM Level 3 Foundation Diploma for Higher Education Studies",
+      "short": "升學預科",
+      "tab": "商業管理",
+      "subjectEn": "Business Management",
+      "number": "603/3896/9",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Academic English and Study Skills",
+          "zh": "學術英語與學習技巧",
+          "credits": 20
+        },
+        {
+          "en": "Foundation Mathematics",
+          "zh": "數學基礎",
+          "credits": 20
+        },
+        {
+          "en": "Foundation Computing",
+          "zh": "電腦基礎",
+          "credits": 20
+        },
+        {
+          "en": "Society and Culture",
+          "zh": "社會與文化",
+          "credits": 20
+        },
+        {
+          "en": "Introduction to Business",
+          "zh": "商業導論",
+          "credits": 20
+        },
+        {
+          "en": "Foundation Accounting and Economics",
+          "zh": "會計與經濟基礎",
+          "credits": 20
+        }
+      ],
+      "entry": "16 歲起；無統一指定學歷，中心須確認具備完成課程與評核的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "A-level 同級程度",
+      "route": "相關 4 級文憑／本科一年級申請",
+      "universities": [
+        {
+          "university": "University of Sunderland",
+          "zh": "桑德蘭大學",
+          "text": "OTHM Level 3 Foundation Diploma for Higher Education Studies Progress to year 1 of: All\n                                                        undergraduate programmes",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma for Higher Education Studies"
+          ],
+          "degrees": [
+            {
+              "name": "All\n                                                        undergraduate programmes",
+              "url": "https://london.sunderland.ac.uk/study/courses/"
+            }
+          ]
+        }
+      ],
+      "fit": "希望建立商業基礎、累積管理資歷並按條件銜接大學的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-3-foundation-diploma-for-higher-education-studies",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-3-foundation-diploma-for-higher-education-studies/specification_files/othm_l3_fdip_hes_spec_2024_2024-06-28_10-20.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "OTHM Level 3 qualifications can be offered to learners from age 16. OTHM does not specify entry requirements for these qualifications. OTHM ensures that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment criteria.\nOTHM Centre must ensure learners are recruited with integrity onto appropriate qualifications that will meet their needs, enable and facilitate learning and achievement enable progression. The qualification is offered in English.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-3-foundation-diploma-in-accountancy",
+      "level": 3,
+      "title": "OTHM Level 3 Foundation Diploma in Accountancy",
+      "short": "會計預科",
+      "tab": "會計金融",
+      "subjectEn": "Accounting & Finance",
+      "number": "603/3811/8",
+      "credits": 60,
+      "duration": "6 個月",
+      "unitSummary": "3 個必修",
+      "units": [
+        {
+          "en": "Recording Financial Transactions",
+          "zh": "財務交易記錄",
+          "credits": 20
+        },
+        {
+          "en": "Management Information",
+          "zh": "管理資訊",
+          "credits": 20
+        },
+        {
+          "en": "Maintaining Financial Records",
+          "zh": "財務紀錄維護",
+          "credits": 20
+        }
+      ],
+      "entry": "16 歲起；無統一指定學歷，中心須確認具備完成課程與評核的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "A-level 同級程度",
+      "route": "相關 4 級文憑／本科一年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 3 Diploma in Business Studies OTHM Level 3 Diploma in Business Management OTHM Level 3 Foundation Diploma in Accountancy Progress to year 1 of: BSc Business Management BSc Marketing BSc Accounting and Management BSc Banking and Finance BSc Accounting and Finance BSc Banking with Financial Technology BSc Accounting and Management BSc Economics BSc Economics and Finance",
+          "qualifications": [
+            "OTHM Level 3 Diploma in Business Management,OTHM Level 3 Diploma in Business Studies,OTHM Level 3 Foundation Diploma in Accountancy"
+          ],
+          "degrees": [
+            {
+              "name": "BSc Business Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+            },
+            {
+              "name": "BSc Marketing",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n501-marketing-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            },
+            {
+              "name": "BSc Banking and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n391-banking-and-finance-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/nn4h-accounting-and-finance-bsc-hons"
+            },
+            {
+              "name": "BSc Banking with Financial Technology",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n312-banking-with-financial-technology-fintech-bsc-hons"
+            },
+            {
+              "name": "BSc Accounting and Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            },
+            {
+              "name": "BSc Economics BSc Economics and Finance",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/l1n3-economics-and-finance-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "University of Greater Manchester",
+          "zh": "大曼徹斯特大學",
+          "text": "OTHM Level 3 Diploma in Business Studies OTHM Level 3 Diploma in Business Management OTHM Level 3 Foundation Diploma in Employability and Workplace Skills OTHM Level 3 Foundation Diploma in People and Organisations OTHM Level 3 Foundation Diploma in Accountancy Progress to year 1 of: BSc (Hons)\n                                                        Business Management",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in People and Organisations,OTHM Level 3 Diploma in Business Management,OTHM Level 3 Diploma in Business Studies,OTHM Level 3 Foundation Diploma in Employability and Workplace Skills,OTHM Level 3 Foundation Diploma in Accountancy"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons)\n                                                        Business Management",
+              "url": "https://www.bolton.ac.uk/course/BAM007-F-UOB-SX"
+            }
+          ]
+        }
+      ],
+      "fit": "想發展會計、財務分析或企業財務管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-3-foundation-diploma-in-accountancy",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-3-foundation-diploma-in-accountancy/specification_files/othm_l3_fdip_acc_acc_spec_april_2024_2025-04-02_09-20.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "OTHM Level 3 qualifications can be offered to learners from age 16. OTHM does not specify entry requirements for these qualifications. OTHM ensures that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment criteria.\nOTHM Centre must ensure learners are recruited with integrity onto appropriate qualifications that will meet their needs, enable and facilitate learning and achievement enable progression. The qualification is offered in English.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-3-foundation-diploma-in-health-and-social-care",
+      "level": 3,
+      "title": "OTHM Level 3 Foundation Diploma in Health and Social Care",
+      "short": "社護預科",
+      "tab": "健康社護",
+      "subjectEn": "Health & Social Care",
+      "number": "603/6776/3",
+      "credits": 60,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Responsibilities of a Health and Social Care worker",
+          "zh": "健康社護工作者職責",
+          "credits": 10
+        },
+        {
+          "en": "Personal and Professional Development in Health and Social Care",
+          "zh": "健康社護個人與專業發展",
+          "credits": 10
+        },
+        {
+          "en": "Effective Communication and Ethical Practice in Health and Social Care",
+          "zh": "健康社護有效溝通與倫理實踐",
+          "credits": 10
+        },
+        {
+          "en": "Health, Safety and Wellbeing in Health and Social Care Settings",
+          "zh": "健康社護場所健康、安全與福祉",
+          "credits": 10
+        },
+        {
+          "en": "Person-centred Approaches in Health and Social Care Settings",
+          "zh": "健康社護以人為本的方法",
+          "credits": 10
+        },
+        {
+          "en": "Effective Handling of Information in Health and Social Care Settings",
+          "zh": "健康社護資訊處理",
+          "credits": 10
+        }
+      ],
+      "entry": "16 歲起；無統一指定學歷，中心須確認具備完成課程與評核的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "A-level 同級程度",
+      "route": "相關 4 級文憑／本科一年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 3 Foundation Diploma in Health and Social Care Progress to year 1 of: BA Sociology and Criminology and Criminal Justice BA Sociology BA Childhood and Youth Studies and Sociology",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in Health and Social Care"
+          ],
+          "degrees": [
+            {
+              "name": "BA Sociology and Criminology and Criminal Justice",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/lm39-sociology-and-criminology-and-criminal-justice-ba-hons"
+            },
+            {
+              "name": "BA Sociology",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/l300-sociology-ba-hons"
+            },
+            {
+              "name": "BA Childhood and Youth Studies and Sociology",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/x315-childhood-and-youth-studies-and-sociology-english-medium-course-ba-hons"
+            }
+          ]
+        },
+        {
+          "university": "University of Greater Manchester",
+          "zh": "大曼徹斯特大學",
+          "text": "OTHM Level 3 Foundation Diploma in Health and Social Care Progress to year 1 of: BSc (Hons) Health and Social Care",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in Health and Social Care"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Health and Social Care",
+              "url": "https://www.bolton.ac.uk/course/HLT029-P-UOB-SX"
+            }
+          ]
+        }
+      ],
+      "fit": "希望投身或提升健康與社會照護管理能力的人；不代替醫護專業註冊。",
+      "url": "https://othm.org.uk/qualification/othm-level-3-foundation-diploma-in-health-and-social-care",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-3-foundation-diploma-in-health-and-social-care/specification_files/othm_l3_foundation_diploma_in_health_and_social_care_spec_april_2024_2025-04-02_09-20.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "OTHM Level 3 qualifications can be offered to learners from age 16. OTHM does not specify entry requirements for these qualifications. OTHM ensures that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment criteria.\nOTHM Centre must ensure learners are recruited with integrity onto appropriate qualifications that will meet their needs, enable and facilitate learning and achievement enable progression. The qualification is offered in English.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-3-foundation-diploma-in-information-technology",
+      "level": 3,
+      "title": "OTHM Level 3 Foundation Diploma in Information Technology",
+      "short": "資訊預科",
+      "tab": "資訊科技",
+      "subjectEn": "Information Technology",
+      "number": "603/7029/4",
+      "credits": 60,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Computer Systems",
+          "zh": "電腦系統",
+          "credits": 10
+        },
+        {
+          "en": "Coding and Website Development",
+          "zh": "編程與網站開發",
+          "credits": 10
+        },
+        {
+          "en": "Networks",
+          "zh": "網絡",
+          "credits": 10
+        },
+        {
+          "en": "Mobile Communications",
+          "zh": "流動通訊",
+          "credits": 10
+        },
+        {
+          "en": "Cyber Security",
+          "zh": "網絡安全",
+          "credits": 10
+        },
+        {
+          "en": "Social Media for Business",
+          "zh": "商業社交媒體",
+          "credits": 10
+        }
+      ],
+      "entry": "16 歲起；無統一指定學歷，中心須確認具備完成課程與評核的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "A-level 同級程度",
+      "route": "相關 4 級文憑／本科一年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 3 Foundation Diploma in Information Technology Progress to year 1 of: BSc Computer Science BSc Computer Science with Game Design BSc Data Science and Artificial Intelligence BSc Data Science and Visualisation BSc Creative Technologies BSc Computer Information Systems BSc Computer Information Systems for Business",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in Information Technology"
+          ],
+          "degrees": [
+            {
+              "name": "BSc Computer Science",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/g400-computer-science-bsc-hons"
+            },
+            {
+              "name": "BSc Computer Science with Game Design",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/i103-computer-science-with-game-design-bsc-hons"
+            },
+            {
+              "name": "BSc Data Science and Artificial Intelligence",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/h118-data-science-and-artificial-intelligence-bsc-hons"
+            },
+            {
+              "name": "BSc Data Science and Visualisation",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/h114-data-science-and-visualisation-bsc-hons"
+            },
+            {
+              "name": "BSc Creative Technologies",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/gw49-creative-technologies-bsc-hons"
+            },
+            {
+              "name": "BSc Computer Information Systems",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/i110-computer-information-systems-bsc-hons"
+            },
+            {
+              "name": "BSc Computer Information Systems for Business",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/in00-computer-information-systems-for-business-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "Coventry University",
+          "zh": "考文垂大學",
+          "text": "OTHM Level 3 Foundation Diploma in Information Technology Progress to year 1 of: Bachelor\n                                                        of Science with Honours in Computing Science Bachelor\n                                                        of Science with Honours in Cyber Security OTHM Level 4 Diploma in Information Technology Progress to year 2 of: Bachelor\n                                                        of Science with Honours in Computing Science Bachelor\n                                                        of Science with Honours in Cyber Security *Accredited by Coventry University through PSB Academy, Singapore",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in Information Technology,OTHM Level 4 Diploma in Information Technology"
+          ],
+          "degrees": [
+            {
+              "name": "Bachelor\n                                                        of Science with Honours in Computing Science",
+              "url": "https://www.psb-academy.edu.sg/coventry-university/bachelor-of-science-with-honours-in-computing-science"
+            },
+            {
+              "name": "Bachelor\n                                                        of Science with Honours in Cyber Security",
+              "url": "https://www.psb-academy.edu.sg/coventry-university/bachelor-of-science-with-honours-in-cyber-security"
+            },
+            {
+              "name": "Bachelor\n                                                        of Science with Honours in Computing Science",
+              "url": "https://www.psb-academy.edu.sg/coventry-university/bachelor-of-science-with-honours-in-computing-science"
+            },
+            {
+              "name": "Bachelor\n                                                        of Science with Honours in Cyber Security",
+              "url": "https://www.psb-academy.edu.sg/coventry-university/bachelor-of-science-with-honours-in-cyber-security"
+            }
+          ]
+        },
+        {
+          "university": "University of Greater Manchester",
+          "zh": "大曼徹斯特大學",
+          "text": "OTHM Level 3 Foundation Diploma in Information Technology Progress to year 1 of: BSc (Hons) Computer Science BSc (Hons) Computing BSc (Hons) Cyber Security",
+          "qualifications": [
+            "OTHM Level 3 Foundation Diploma in Information Technology"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Computer Science",
+              "url": "https://www.bolton.ac.uk/course/COM054-F-UOB-SX"
+            },
+            {
+              "name": "BSc (Hons) Computing",
+              "url": "https://www.bolton.ac.uk/course/COM001-F-UOB-SX"
+            },
+            {
+              "name": "BSc (Hons) Cyber Security",
+              "url": "https://www.bolton.ac.uk/course/COM032-F-UOB-SX"
+            }
+          ]
+        }
+      ],
+      "fit": "想循資訊科技資歷逐級進修，並建立編程、系統或網絡能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-3-foundation-diploma-in-information-technology",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-3-foundation-diploma-in-information-technology/specification_files/2502OTHM_L3_Foundation_Diploma_in_Information_Technology_spec_2023.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "OTHM Level 3 qualifications can be offered to learners from age 16.\nOTHM does not specify entry requirements for these qualifications. OTHM ensures that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment.\nOTHM centres must ensure learners are recruited with integrity onto appropriate qualifications that will meet their needs, enable and facilitate learning and achievement enable progression. The qualification is offered in English.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-4-award-in-internal-quality-assurance-of-assessment-processes-and-practice",
+      "level": 4,
+      "title": "OTHM Level 4 Award in Internal Quality Assurance of Assessment Processes and Practice",
+      "short": "內部品保",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "603/5203/6",
+      "credits": 12,
+      "duration": "彈性安排（未列固定時長）",
+      "unitSummary": "2 個必修",
+      "units": [
+        {
+          "en": "Understanding the Principles and Practices of Internally Assuring the Quality of Assessment",
+          "zh": "評核內部品質保證原則與實踐",
+          "credits": 6
+        },
+        {
+          "en": "Internally Assure the Quality of Assessment",
+          "zh": "評核內部品質保證",
+          "credits": 6
+        }
+      ],
+      "entry": "18 歲起；無指定學歷，須具備完成評核與品質保證實務的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "RQF 4 級；不等於完整學年學分",
+      "route": "相關評核／品質保證資歷或工作發展；不直接代表 Top-up 入學資格。",
+      "universities": [],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-award-in-internal-quality-assurance-of-assessment-processes-and-practice",
+      "pdf": "https://othm.org.uk/docs/qualifications/internal-quality-assurance-of-assessment-processes-and-practice-level-4-award-certificate/specification_files/othm_l4_iqa_app_spec_2023_2023-07-25_16-03.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "OTHM Level 4 qualifications can be offered to learners from age 18. OTHM does not specify entry requirements for these qualifications. OTHM ensures that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment criteria.\nOTHM Centres must ensure learners are recruited with integrity onto appropriate qualifications that will meet their needs, enable and facilitate learning and achievement enable progression. The qualification is offered in English.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations"
+    },
+    {
+      "id": "level-4-certificate-in-leading-the-internal-quality-assurance-of-assessment-processes-and-practice",
+      "level": 4,
+      "title": "OTHM Level 4 Certificate in Leading the Internal Quality Assurance of Assessment Processes and Practice",
+      "short": "品保領導",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "603/5202/4",
+      "credits": 18,
+      "duration": "彈性安排（未列固定時長）",
+      "unitSummary": "3 個必修",
+      "units": [
+        {
+          "en": "Understanding the Principles and Practices of Internally Assuring the Quality of Assessment",
+          "zh": "評核內部品質保證原則與實踐",
+          "credits": 6
+        },
+        {
+          "en": "Internally Assure the Quality of Assessment",
+          "zh": "評核內部品質保證",
+          "credits": 6
+        },
+        {
+          "en": "Plan, allocate and monitor work in own area of responsibility",
+          "zh": "職責範圍內工作規劃、分配與監督",
+          "credits": 6
+        }
+      ],
+      "entry": "18 歲起；無指定學歷，須具備完成評核與品質保證實務的能力。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "RQF 4 級；不等於完整學年學分",
+      "route": "相關評核／品質保證資歷或工作發展；不直接代表 Top-up 入學資格。",
+      "universities": [],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-certificate-in-leading-the-internal-quality-assurance-of-assessment-processes-and-practice",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-certificate-in-leading-the-internal-quality-assurance-of-assessment-processes-and-practice/specification_files/othm_l4_iqa_app_spec_2023_2023-07-25_16-24.pdf",
+      "checked": "2026-12-12",
+      "notes": [
+        "官方頁同時展示 Award 與 Certificate；本卡按規格書的 Certificate 對應編號 603/5202/4、18 學分。"
+      ],
+      "entryOriginal": "OTHM Level 4 qualifications can be offered to learners from age 18. OTHM does not specify entry requirements for these qualifications. OTHM ensures that learners admitted to the programme have sufficient capability at the right level to undertake the learning and assessment criteria.\nOTHM Centres must ensure learners are recruited with integrity onto appropriate qualifications that will meet their needs, enable and facilitate learning and achievement enable progression. The qualification is offered in English.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-4-diploma-in-accounting-and-business",
+      "level": 4,
+      "title": "OTHM Level 4 Diploma in Accounting and Business",
+      "short": "會計商務",
+      "tab": "會計金融",
+      "subjectEn": "Accounting & Finance",
+      "number": "610/0792/4",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Academic Writing and Research Skills",
+          "zh": "學術寫作與研究技巧",
+          "credits": 20
+        },
+        {
+          "en": "Business and the Economic Environment",
+          "zh": "企業與經濟環境",
+          "credits": 20
+        },
+        {
+          "en": "Principles of Financial Accounting",
+          "zh": "財務會計原理",
+          "credits": 20
+        },
+        {
+          "en": "Quantitative Methods in a Business Context",
+          "zh": "商業量化方法",
+          "credits": 20
+        },
+        {
+          "en": "Management Accounting",
+          "zh": "管理會計",
+          "credits": 20
+        },
+        {
+          "en": "Leading and Managing Teams",
+          "zh": "團隊領導與管理",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HNC／本科一年級程度",
+      "route": "相關 5 級文憑／本科二年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 4 Diploma in Accounting and Business Progress to year 2 of: BSc (Hons) Accounting and Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Accounting and Business"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Accounting and Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "Sheffield Hallam University",
+          "zh": "謝菲爾德哈勒姆大學",
+          "text": "OTHM Level 4 Diploma in Accounting and Business Progress to year 2 of: BA Hons Accounting and Finance",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Accounting and Business"
+          ],
+          "degrees": [
+            {
+              "name": "BA Hons Accounting and Finance",
+              "url": "https://www.shu.ac.uk/courses/accounting-banking-and-finance/ba-honours-accounting-and-finance/full-time"
+            }
+          ]
+        }
+      ],
+      "fit": "想發展會計、財務分析或企業財務管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-diploma-in-accounting-and-business",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-diploma-in-accounting-and-business/specification_files/othm_l4_diploma_in_accounting_and_business_spec_2024_2024-06-28_10-21.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements: If a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-4-diploma-in-business-management",
+      "level": 4,
+      "title": "OTHM Level 4 Diploma in Business Management",
+      "short": "商業管理",
+      "tab": "商業管理",
+      "subjectEn": "Business Management",
+      "number": "610/0763/8",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Academic Writing and Research Skills",
+          "zh": "學術寫作與研究技巧",
+          "credits": 20
+        },
+        {
+          "en": "Business Operations",
+          "zh": "企業營運",
+          "credits": 20
+        },
+        {
+          "en": "Communication in Business",
+          "zh": "企業溝通",
+          "credits": 20
+        },
+        {
+          "en": "Finance and Accounting",
+          "zh": "財務與會計",
+          "credits": 20
+        },
+        {
+          "en": "Leading and Managing Teams",
+          "zh": "團隊領導與管理",
+          "credits": 20
+        },
+        {
+          "en": "Operating in a Global Context",
+          "zh": "全球環境中的營運",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HNC／本科一年級程度",
+      "route": "相關 5 級文憑／本科二年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 4 Diploma in Business Management Progress to year 2 of: BSc (Hons) Business Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Business Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "Queen Margaret University Edinburgh",
+          "zh": "愛丁堡瑪格麗特皇后大學",
+          "text": "OTHM Level 4 Diploma in Business Management Progress to year 2 of: BA (Hons) Business Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) Business Management",
+              "url": "https://www.qmu.ac.uk/study-here/undergraduate-study/2024/ba-hons-business-management-2024-entry/"
+            }
+          ]
+        },
+        {
+          "university": "Sheffield Hallam University",
+          "zh": "謝菲爾德哈勒姆大學",
+          "text": "OTHM Level 4 Diploma in Business Management Progress to year 2 of: BA Hons Business and Management BA Hons Business and Enterprise Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA Hons Business and Management",
+              "url": "https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-and-management/full-time"
+            },
+            {
+              "name": "BA Hons Business and Enterprise Management",
+              "url": "https://www.shu.ac.uk/courses/business-and-management/ba-honours-business-and-enterprise-management/full-time"
+            }
+          ]
+        }
+      ],
+      "fit": "希望建立商業基礎、累積管理資歷並按條件銜接大學的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-diploma-in-business-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-diploma-in-business-management/specification_files/othm_l4_diploma_in_business_management_spec_2024_2024-06-28_10-22.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit English Language Expectations page on OTHM website."
+    },
+    {
+      "id": "level-4-diploma-in-education-and-training-management",
+      "level": 4,
+      "title": "OTHM Level 4 Diploma in Education and Training Management",
+      "short": "教育管理",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "610/1377/8",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Principles of Education and Training",
+          "zh": "教育培訓原則",
+          "credits": 20
+        },
+        {
+          "en": "Design Education and Training Provision",
+          "zh": "教育培訓方案設計",
+          "credits": 20
+        },
+        {
+          "en": "Engage Learners in Education and Training",
+          "zh": "教育培訓中的學習者參與",
+          "credits": 20
+        },
+        {
+          "en": "Plan, Allocate and Monitor Work in Own Area of Responsibility",
+          "zh": "職責範圍內工作規劃、分配與監督",
+          "credits": 20
+        },
+        {
+          "en": "Evaluate Education and Training Provision",
+          "zh": "教育培訓方案評估",
+          "credits": 20
+        },
+        {
+          "en": "Professional Development and Reflection in Education and Training",
+          "zh": "教育培訓專業發展與反思",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HNC／本科一年級程度",
+      "route": "相關 5 級文憑／本科二年級申請",
+      "universities": [],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-diploma-in-education-and-training-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-diploma-in-education-and-training-management/specification_files/9814OTHM_L4_Diploma_in_Education_and_Training_Management_spec_2202_08_new.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-4-diploma-in-health-and-social-care-management",
+      "level": 4,
+      "title": "OTHM Level 4 Diploma in Health and Social Care Management",
+      "short": "社護管理",
+      "tab": "健康社護",
+      "subjectEn": "Health & Social Care",
+      "number": "610/0784/5",
+      "credits": 120,
+      "duration": "待確認（官網與規格書不同）",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Promoting Equality, Diversity and Inclusion in Health and Social Care",
+          "zh": "健康社護平等、多元與共融",
+          "credits": 20
+        },
+        {
+          "en": "Professional Development and Academic Writing Skills",
+          "zh": "專業發展與學術寫作技巧",
+          "credits": 20
+        },
+        {
+          "en": "Communication in the Caring Professions",
+          "zh": "照護專業溝通",
+          "credits": 20
+        },
+        {
+          "en": "Principles of Health and Safety for Health Professions",
+          "zh": "健康專業衛生與安全原則",
+          "credits": 20
+        },
+        {
+          "en": "Assessment Processes in Health and Social Care Settings",
+          "zh": "健康社護評核流程",
+          "credits": 20
+        },
+        {
+          "en": "Resource Management in Health and Social Care",
+          "zh": "健康社護資源管理",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HNC／本科一年級程度",
+      "route": "相關 5 級文憑／本科二年級申請",
+      "universities": [],
+      "fit": "希望投身或提升健康與社會照護管理能力的人；不代替醫護專業註冊。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-diploma-in-health-and-social-care-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-diploma-in-health-and-social-care-management/specification_files/othm_l4_diploma_in_health_and_social_care_management_spec_03_2024_2024-06-28_10-22.pdf",
+      "checked": "2026-12-12",
+      "notes": [
+        "官方課程頁寫兩個學年，所連規格書寫 1 年；報讀前須向中心確認，未把任一數字作承諾。"
+      ],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements: If a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-4-diploma-in-information-technology",
+      "level": 4,
+      "title": "OTHM Level 4 Diploma in Information Technology",
+      "short": "資訊科技",
+      "tab": "資訊科技",
+      "subjectEn": "Information Technology",
+      "number": "610/1191/5",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Cyber Security",
+          "zh": "網絡安全",
+          "credits": 20
+        },
+        {
+          "en": "Principles of Computer Programming",
+          "zh": "電腦編程原理",
+          "credits": 20
+        },
+        {
+          "en": "Systems Analysis and Design",
+          "zh": "系統分析與設計",
+          "credits": 20
+        },
+        {
+          "en": "Web and Mobile Applications",
+          "zh": "網頁與流動應用程式",
+          "credits": 20
+        },
+        {
+          "en": "Computer and Network Technology",
+          "zh": "電腦與網絡技術",
+          "credits": 20
+        },
+        {
+          "en": "Managing Digital Information",
+          "zh": "數碼資訊管理",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HNC／本科一年級程度",
+      "route": "相關 5 級文憑／本科二年級申請",
+      "universities": [
+        {
+          "university": "Sheffield Hallam University",
+          "zh": "謝菲爾德哈勒姆大學",
+          "text": "OTHM Level 4 Diploma in Information Technology Progress to year 2 of: BSc Hons Cyber Security",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Information Technology"
+          ],
+          "degrees": [
+            {
+              "name": "BSc Hons Cyber Security",
+              "url": "https://www.shu.ac.uk/courses/computing/bsc-honours-cyber-security/full-time"
+            }
+          ]
+        }
+      ],
+      "fit": "想循資訊科技資歷逐級進修，並建立編程、系統或網絡能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-diploma-in-information-technology",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-diploma-in-information-technology/specification_files/othm_l4_diploma_in_information_technology_specification_april_2024_2024-06-28_10-23.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage on the OTHM website."
+    },
+    {
+      "id": "level-4-diploma-in-project-management",
+      "level": 4,
+      "title": "OTHM Level 4 Diploma in Project Management",
+      "short": "專案管理",
+      "tab": "專案法律",
+      "subjectEn": "Project Management & Law",
+      "number": "610/1780/2",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Principles of Project Management",
+          "zh": "專案管理原則",
+          "credits": 20
+        },
+        {
+          "en": "People Management",
+          "zh": "人員管理",
+          "credits": 20
+        },
+        {
+          "en": "Introduction to Business Finance",
+          "zh": "企業財務導論",
+          "credits": 20
+        },
+        {
+          "en": "Fundamentals of Management in Projects",
+          "zh": "專案管理基礎",
+          "credits": 20
+        },
+        {
+          "en": "Business Marketing",
+          "zh": "商業行銷",
+          "credits": 20
+        },
+        {
+          "en": "Personal and Professional Development",
+          "zh": "個人與專業發展",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HNC／本科一年級程度",
+      "route": "相關 5 級文憑／本科二年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 4 Diploma in Project Management Progress to year 2 of: BSc (Hons) Business Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Project Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Business Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+            }
+          ]
+        }
+      ],
+      "fit": "有意發展專案規劃、營運管理或國際商業法律知識的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-diploma-in-project-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-diploma-in-project-management/specification_files/othm_l5_extended_diploma_in_project_management_spec_2025_2025-05-21_09-42.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-4-diploma-in-tourism-and-hospitality-management",
+      "level": 4,
+      "title": "OTHM Level 4 Diploma in Tourism and Hospitality Management",
+      "short": "旅遊酒店",
+      "tab": "旅遊酒店",
+      "subjectEn": "Tourism & Hospitality",
+      "number": "610/0783/3",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Academic Writing and Research Skills",
+          "zh": "學術寫作與研究技巧",
+          "credits": 20
+        },
+        {
+          "en": "Business Environment for Tourism and Hospitality",
+          "zh": "旅遊酒店商業環境",
+          "credits": 20
+        },
+        {
+          "en": "Services Marketing in Tourism and Hospitality",
+          "zh": "旅遊酒店服務行銷",
+          "credits": 20
+        },
+        {
+          "en": "Sustainability in Tourism and Hospitality",
+          "zh": "旅遊酒店可持續發展",
+          "credits": 20
+        },
+        {
+          "en": "Events Management",
+          "zh": "活動管理",
+          "credits": 20
+        },
+        {
+          "en": "The Development of the Tourism and Hospitality Industry",
+          "zh": "旅遊酒店業發展",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HNC／本科一年級程度",
+      "route": "相關 5 級文憑／本科二年級申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 4 Diploma in Tourism and Hospitality Management Progress to year 2 of: BSc Tourism Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc Tourism Management",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n832-tourism-management-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "De Montfort University",
+          "zh": "德蒙福特大學",
+          "text": "OTHM Level 4 Diploma in Tourism and Hospitality Management Progress to year 2 of: BA (Hons) International Tourism and Hospitality Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) International Tourism and Hospitality Management",
+              "url": "https://www.dmu.ac.uk/study/courses/undergraduate-courses/international-tourism-and-hospitality-management/international-tourism-hospitality-management.aspx"
+            }
+          ]
+        },
+        {
+          "university": "Sheffield Hallam University",
+          "zh": "謝菲爾德哈勒姆大學",
+          "text": "OTHM Level 4 Diploma in Tourism and Hospitality Management Progress to year 2 of: BSc Hons International Tourism and Hospitality Business\n                                                        Management BSc Hons Events Management BSc Hons Airline and Airport Management",
+          "qualifications": [
+            "OTHM Level 4 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc Hons International Tourism and Hospitality Business\n                                                        Management",
+              "url": "https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-international-tourism-and-hospitality-business-management/full-time"
+            },
+            {
+              "name": "BSc Hons Events Management",
+              "url": "https://www.shu.ac.uk/courses/event-management/bsc-honours-events-management/full-time"
+            },
+            {
+              "name": "BSc Hons Airline and Airport Management",
+              "url": "https://www.shu.ac.uk/courses/tourism-and-hospitality/bsc-honours-airline-and-airport-management/full-time"
+            }
+          ]
+        }
+      ],
+      "fit": "想從事旅遊、酒店營運或提升服務業管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-4-diploma-in-tourism-and-hospitality-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-4-diploma-in-tourism-and-hospitality-management/specification_files/othm_l4_diploma_in_tourism_and_hospitality_management_spec_june_2024_2024-06-28_10-24.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-5-diploma-in-accounting-and-business",
+      "level": 5,
+      "title": "OTHM Level 5 Diploma in Accounting and Business",
+      "short": "會計商務",
+      "tab": "會計金融",
+      "subjectEn": "Accounting & Finance",
+      "number": "610/1479/5",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Principles and Concepts of Business Strategy",
+          "zh": "企業策略原則與概念",
+          "credits": 20
+        },
+        {
+          "en": "Financial Management",
+          "zh": "財務管理",
+          "credits": 20
+        },
+        {
+          "en": "Financial Planning and Control",
+          "zh": "財務規劃與控制",
+          "credits": 20
+        },
+        {
+          "en": "Financial Reporting",
+          "zh": "財務報告",
+          "credits": 20
+        },
+        {
+          "en": "The Management of Human Resources",
+          "zh": "人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Business Start-up: Conception to Market",
+          "zh": "創業：構想到市場",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 4 級文憑或同等資歷；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [],
+      "fit": "想發展會計、財務分析或企業財務管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-accounting-and-business",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-diploma-in-accounting-and-business/specification_files/othm_l5_diploma_in_accounting_and_business_spec_2024_2024-06-28_10-28.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 5 Diploma in Accounting and Business qualification, learners must possess:\nRelevant Level 4 diploma or equivalent recognised qualification\nLearner must be 18 years or older at the beginning of the course\nMature learners (over 21) with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-5-diploma-in-business-management",
+      "level": 5,
+      "title": "OTHM Level 5 Diploma in Business Management",
+      "short": "商業管理",
+      "tab": "商業管理",
+      "subjectEn": "Business Management",
+      "number": "610/1527/1",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Principles and Concepts of Strategy",
+          "zh": "策略原則與概念",
+          "credits": 20
+        },
+        {
+          "en": "The Management of Human Resources",
+          "zh": "人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Marketing for Managers",
+          "zh": "管理者行銷",
+          "credits": 20
+        },
+        {
+          "en": "Business Law for Managers",
+          "zh": "管理者商業法律",
+          "credits": 20
+        },
+        {
+          "en": "Management Accounting and Decision Making",
+          "zh": "管理會計與決策",
+          "credits": 20
+        },
+        {
+          "en": "Business Start-up; Conception to Market",
+          "zh": "創業：構想到市場",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 4 級文憑或同等資歷，或三科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "University of Law",
+          "zh": "英國法律大學",
+          "text": "OTHM Level 5 Diploma in Business Management Progress to: BSc (Hons) Business Management (top-up)",
+          "qualifications": [
+            "OTHM Level 5 Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Business Management (top-up)",
+              "url": "https://www.law.ac.uk/study/undergraduate/business/bsc-hons-business-management-top-up/"
+            }
+          ]
+        },
+        {
+          "university": "University of Westminster",
+          "zh": "威斯敏斯特大學",
+          "text": "OTHM Level 5 Diploma in Business Management OTHM Level 4&5 / Level 5 Extended Diploma in Business Management Progress to: BA (Hons) Global Trade and Business (top-up)",
+          "qualifications": [
+            "OTHM Level 5 Diploma in Business Management,OTHM Level 4&5 / Level 5 Extended Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) Global Trade and Business (top-up)",
+              "url": "https://www.westminster.ac.uk/business-and-management-economics-courses/2024-25/september/full-time/global-trade-and-business-ba-honours"
+            }
+          ]
+        }
+      ],
+      "fit": "希望建立商業基礎、累積管理資歷並按條件銜接大學的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-business-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-diploma-in-business-management/specification_files/othm_l5_diploma_in_business_management_spec_2024_2024-06-28_10-29.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 4 Diploma qualification or equivalent qualification\nGCE Advanced level in 3 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage on the\nOTHM website."
+    },
+    {
+      "id": "level-5-diploma-in-education-and-training-management",
+      "level": 5,
+      "title": "OTHM Level 5 Diploma in Education and Training Management",
+      "short": "教育管理",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "610/1419/9",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Applied Theories and Principles of Education and Training",
+          "zh": "教育培訓理論與原則應用",
+          "credits": 20
+        },
+        {
+          "en": "Lifelong Learning - Key Concepts",
+          "zh": "終身學習核心概念",
+          "credits": 20
+        },
+        {
+          "en": "Resource Management in Education",
+          "zh": "教育資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Develop and Evaluate Operational Plans for Own Area of Responsibility",
+          "zh": "職責範圍內營運計劃的制定與評估",
+          "credits": 20
+        },
+        {
+          "en": "Provide Leadership and Direction for Own Area of Responsibility",
+          "zh": "職責範圍內的領導與方向指引",
+          "credits": 20
+        },
+        {
+          "en": "Reflective Practice and Professional Development",
+          "zh": "反思實踐與專業發展",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 4 級文憑或同等資歷；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-education-and-training-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-diploma-in-education-and-training-management/specification_files/othm_l5_diploma_in_education_and_training_management_spec_2202_08_new_2023-07-26_10-12.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 4 Diploma qualification or equivalent recognised qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-5-diploma-in-health-and-social-care-management",
+      "level": 5,
+      "title": "OTHM Level 5 Diploma in Health and Social Care Management",
+      "short": "社護管理",
+      "tab": "健康社護",
+      "subjectEn": "Health & Social Care",
+      "number": "610/1537/4",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Working in Partnership in Health and Social Care",
+          "zh": "健康社護夥伴合作",
+          "credits": 20
+        },
+        {
+          "en": "Managing the Safeguarding and Protection of Vulnerable Individuals",
+          "zh": "弱勢人士保障與保護管理",
+          "credits": 20
+        },
+        {
+          "en": "Health Education and Promoting Wellbeing",
+          "zh": "健康教育與福祉促進",
+          "credits": 20
+        },
+        {
+          "en": "Team Management in Health and Social Care",
+          "zh": "健康社護團隊管理",
+          "credits": 20
+        },
+        {
+          "en": "Professional Supervision Practice in Health and Social Care",
+          "zh": "健康社護專業督導實踐",
+          "credits": 20
+        },
+        {
+          "en": "Research Methods in Health and Social Care",
+          "zh": "健康社護研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 4 級文憑或同等資歷，或三科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [],
+      "fit": "希望投身或提升健康與社會照護管理能力的人；不代替醫護專業註冊。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-health-and-social-care-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-diploma-in-health-and-social-care-management/specification_files/othm_l5_diploma_in_health_and_social_care_management_spec_may_2024_2024-06-28_10-31.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners who wish to study this qualification is likely to include at least one of the following:\nRelevant Level 4 Diploma qualification or equivalent qualification\nGCE Advanced level in 3 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-5-diploma-in-information-technology",
+      "level": 5,
+      "title": "OTHM Level 5 Diploma in Information Technology",
+      "short": "資訊科技",
+      "tab": "資訊科技",
+      "subjectEn": "Information Technology",
+      "number": "603/3614/6",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Software Engineering",
+          "zh": "軟件工程",
+          "credits": 20
+        },
+        {
+          "en": "Database Systems",
+          "zh": "資料庫系統",
+          "credits": 20
+        },
+        {
+          "en": "Advanced Systems Analysis and Design",
+          "zh": "進階系統分析與設計",
+          "credits": 20
+        },
+        {
+          "en": "Management Information Systems",
+          "zh": "管理資訊系統",
+          "credits": 20
+        },
+        {
+          "en": "Network Information Systems",
+          "zh": "網絡資訊系統",
+          "credits": 20
+        },
+        {
+          "en": "IT Project Management",
+          "zh": "資訊科技專案管理",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 4 級文憑或同等資歷。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [],
+      "fit": "想循資訊科技資歷逐級進修，並建立編程、系統或網絡能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-information-technology",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-diploma-in-information-technology/specification_files/othm_l5_dip_it_spec_2024_04_2024-06-28_10-24.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 5 Diploma in Information Technology qualification, learners must possess:\nRelevant NQF/QCF/RQF Level 4 Diploma or equivalent\nLearner must be 18 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-5-diploma-in-project-management",
+      "level": 5,
+      "title": "OTHM Level 5 Diploma in Project Management",
+      "short": "專案管理",
+      "tab": "專案法律",
+      "subjectEn": "Project Management & Law",
+      "number": "610/1781/4",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Operations Management in Projects",
+          "zh": "專案營運管理",
+          "credits": 20
+        },
+        {
+          "en": "Project Quality Management",
+          "zh": "專案品質管理",
+          "credits": 20
+        },
+        {
+          "en": "Business Strategy and Sustainability",
+          "zh": "企業策略與可持續發展",
+          "credits": 20
+        },
+        {
+          "en": "Responsible Business Practices",
+          "zh": "負責任商業實務",
+          "credits": 20
+        },
+        {
+          "en": "Project Planning, Execution and Evaluation",
+          "zh": "專案規劃、執行與評估",
+          "credits": 20
+        },
+        {
+          "en": "Digital Business Practices",
+          "zh": "數碼商業實務",
+          "credits": 20
+        }
+      ],
+      "entry": "入學背景逐案確認：官方網頁未列完整條件，合併規格書涵蓋 4、5 級及延伸文憑，須先確認適用要求。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [],
+      "fit": "有意發展專案規劃、營運管理或國際商業法律知識的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-project-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-diploma-in-project-management/specification_files/othm_l5_extended_diploma_in_project_management_spec_2025_2025-05-21_09-46.pdf",
+      "checked": "2026-12-12",
+      "notes": [
+        "所連規格書同時涵蓋多個專案管理資歷，入學條件不可直接套用延伸文憑。"
+      ],
+      "entryOriginal": "請參閱合併規格書各資歷條件。"
+    },
+    {
+      "id": "level-5-diploma-in-tourism-and-hospitality-management",
+      "level": 5,
+      "title": "OTHM Level 5 Diploma in Tourism and Hospitality Management",
+      "short": "旅遊酒店",
+      "tab": "旅遊酒店",
+      "subjectEn": "Tourism & Hospitality",
+      "number": "610/1522/2",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Digital Marketing Management for Tourism and Hospitality",
+          "zh": "旅遊酒店數碼行銷管理",
+          "credits": 20
+        },
+        {
+          "en": "Operations Management",
+          "zh": "營運管理",
+          "credits": 20
+        },
+        {
+          "en": "Management Accounting",
+          "zh": "管理會計",
+          "credits": 20
+        },
+        {
+          "en": "Management of Human Resources",
+          "zh": "人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Customer Relationship Management",
+          "zh": "客戶關係管理",
+          "credits": 20
+        },
+        {
+          "en": "Contemporary Issues in Tourism and Hospitality",
+          "zh": "當代旅遊酒店議題",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 4 級文憑或同等資歷，或三科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "Queen Margaret University Edinburgh",
+          "zh": "愛丁堡瑪格麗特皇后大學",
+          "text": "OTHM Level 5 Diploma in Tourism and Hospitality Management Progress to year 3 of: BA (Hons) International Hospitality, Tourism and Events\n                                                        Management",
+          "qualifications": [
+            "OTHM Level 5 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) International Hospitality, Tourism and Events\n                                                        Management",
+              "url": "https://www.qmu.ac.uk/study-here/undergraduate-study/2024/ba-hons-international-hospitality-tourism-and-events-management-2024-entry/"
+            }
+          ]
+        }
+      ],
+      "fit": "想從事旅遊、酒店營運或提升服務業管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-diploma-in-tourism-and-hospitality-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-diploma-in-tourism-and-hospitality-management/specification_files/othm_l5_diploma_in_tourism_and_hospitality_management_spec_june_2024_2024-06-28_10-33.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 4 Diploma qualification or equivalent qualification\nGCE Advanced level in 3 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-5-extended-diploma-in-accounting-and-business",
+      "level": 5,
+      "title": "OTHM Level 5 Extended Diploma in Accounting and Business",
+      "short": "會計延伸",
+      "tab": "會計金融",
+      "subjectEn": "Accounting & Finance",
+      "number": "610/0728/6",
+      "credits": 240,
+      "duration": "2 個學年",
+      "unitSummary": "12 個必修",
+      "units": [
+        {
+          "en": "Academic Writing and Research Skills",
+          "zh": "學術寫作與研究技巧",
+          "credits": 20
+        },
+        {
+          "en": "Business and the Economic Environment",
+          "zh": "企業與經濟環境",
+          "credits": 20
+        },
+        {
+          "en": "Principles of Financial Accounting",
+          "zh": "財務會計原理",
+          "credits": 20
+        },
+        {
+          "en": "Quantitative Methods in a Business Context",
+          "zh": "商業量化方法",
+          "credits": 20
+        },
+        {
+          "en": "Management Accounting",
+          "zh": "管理會計",
+          "credits": 20
+        },
+        {
+          "en": "Leading and Managing Teams",
+          "zh": "團隊領導與管理",
+          "credits": 20
+        },
+        {
+          "en": "Principles and Concepts of Business Strategy",
+          "zh": "企業策略原則與概念",
+          "credits": 20
+        },
+        {
+          "en": "Financial Management",
+          "zh": "財務管理",
+          "credits": 20
+        },
+        {
+          "en": "Financial Planning and Control",
+          "zh": "財務規劃與控制",
+          "credits": 20
+        },
+        {
+          "en": "Financial Reporting",
+          "zh": "財務報告",
+          "credits": 20
+        },
+        {
+          "en": "The Management of Human Resources",
+          "zh": "人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Business Start-up; Conception to Market",
+          "zh": "創業：構想到市場",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Accounting and Business Progress to: BSc (Hons) Accounting and Management (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Accounting and Business"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Accounting and Management (top-up)",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n4n2-accounting-and-management-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "De Montfort University",
+          "zh": "德蒙福特大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Accounting and Business Progress to: BSc (Hons) Accounting (top-up) BSc (Hons) Accounting with Business Management (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Accounting and Business"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Accounting (top-up)",
+              "url": "https://www.dmu.ac.uk/study/courses/undergraduate-courses/accounting-bsc-hons/accounting-bsc-hons.aspx"
+            },
+            {
+              "name": "BSc (Hons) Accounting with Business Management (top-up)",
+              "url": "https://www.dmu.ac.uk/study/courses/undergraduate-courses/accounting-business-management-bsc-degree/accounting-with-business-management-bsc-hons.aspx"
+            }
+          ]
+        },
+        {
+          "university": "Northumbria University",
+          "zh": "諾森比亞大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Accounting and Business Progress to: Accounting and Finance BSc (Hons) (top-up) International Banking and Finance BSc (Hons) (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Accounting and Business"
+          ],
+          "degrees": [
+            {
+              "name": "Accounting and Finance BSc (Hons) (top-up)",
+              "url": "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-accounting-and-finance-completion-award-newcastle-uufatf1/"
+            },
+            {
+              "name": "International Banking and Finance BSc (Hons) (top-up)",
+              "url": "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-international-banking-and-finance-completion-award-newcastle-uufikf1/"
+            }
+          ]
+        }
+      ],
+      "fit": "想發展會計、財務分析或企業財務管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-extended-diploma-in-accounting-and-business",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-extended-diploma-in-accounting-and-business/specification_files/othm_l5_extended_diploma_in_accounting_and_business_spec_2024_2024-06-28_10-36.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "=\nThese qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-5-extended-diploma-in-business-management",
+      "level": 5,
+      "title": "OTHM Level 5 Extended Diploma in Business Management",
+      "short": "商管延伸",
+      "tab": "商業管理",
+      "subjectEn": "Business Management",
+      "number": "610/0335/9",
+      "credits": 240,
+      "duration": "2 個學年",
+      "unitSummary": "12 個必修",
+      "units": [
+        {
+          "en": "Academic Writing and Research Skills",
+          "zh": "學術寫作與研究技巧",
+          "credits": 20
+        },
+        {
+          "en": "Business Operations",
+          "zh": "企業營運",
+          "credits": 20
+        },
+        {
+          "en": "Communication in Business",
+          "zh": "企業溝通",
+          "credits": 20
+        },
+        {
+          "en": "Finance and Accounting",
+          "zh": "財務與會計",
+          "credits": 20
+        },
+        {
+          "en": "Leading and Managing Teams",
+          "zh": "團隊領導與管理",
+          "credits": 20
+        },
+        {
+          "en": "Operating in a Global Context",
+          "zh": "全球環境中的營運",
+          "credits": 20
+        },
+        {
+          "en": "Principals and Concepts of Strategy",
+          "zh": "策略原則與概念",
+          "credits": 20
+        },
+        {
+          "en": "The Management of Human Resources",
+          "zh": "人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Marketing for Managers",
+          "zh": "管理者行銷",
+          "credits": 20
+        },
+        {
+          "en": "Business Law for Managers",
+          "zh": "管理者商業法律",
+          "credits": 20
+        },
+        {
+          "en": "Management Accounting for Decision Making",
+          "zh": "決策管理會計",
+          "credits": 20
+        },
+        {
+          "en": "Business Start-up; Conception to Market",
+          "zh": "創業：構想到市場",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "Arden University",
+          "zh": "雅頓大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Business Management Progress to: BA (Hons) Business Management (top-up) BA (Hons) Business Management (HRM) (top-up) BA (Hons) Business Management (Marketing) (top-up) BA (Hons) Business Management (Tourism) (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) Business Management (top-up)",
+              "url": "https://arden.ac.uk/our-courses/undergraduate/business-degree/ba-hons-business-management-top-up"
+            },
+            {
+              "name": "BA (Hons) Business Management (HRM) (top-up)",
+              "url": "https://arden.ac.uk/our-courses/undergraduate/business-degree/ba-hons-business-management-hrm-top-up"
+            },
+            {
+              "name": "BA (Hons) Business Management (Marketing) (top-up)",
+              "url": "https://arden.ac.uk/our-courses/undergraduate/business-degree/ba-hons-business-management-marketing-top-up"
+            },
+            {
+              "name": "BA (Hons) Business Management (Tourism) (top-up)",
+              "url": "https://arden.ac.uk/our-courses/undergraduate/business-degree/ba-hons-business-management-tourism-top-up"
+            }
+          ]
+        },
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Business Management Progress to: BSc (Hons) Business Management (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Business Management (top-up)",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+            }
+          ]
+        },
+        {
+          "university": "Coventry University",
+          "zh": "考文垂大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Business Management Progress to: Bachelor\n                                                        of Arts with Honours in Global Business (top-up) Bachelor\n                                                        of Arts with Honours in Accounting and Finance for International\n                                                        Business (top-up) *Accredited by Coventry University through PSB Academy, Singapore",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Business Management"
+          ],
+          "degrees": [
+            {
+              "name": "Bachelor\n                                                        of Arts with Honours in Global Business (top-up)",
+              "url": "https://www.psb-academy.edu.sg/coventry-university/bachelor-of-arts-with-honours-in-global-business-top-up?__hstc=74748237.538b51a532162da19d26e5d81592c02f.1707868800206.1707868800207.1707868800208.1&__hssc=74748237.1.1707868800209&__hsfp=1753629408"
+            },
+            {
+              "name": "Bachelor\n                                                        of Arts with Honours in Accounting and Finance for International\n                                                        Business (top-up)",
+              "url": "https://www.psb-academy.edu.sg/coventry-university/bachelor-of-arts-with-honours-in-accounting-and-finance-for-international-business-top-up"
+            }
+          ]
+        }
+      ],
+      "fit": "希望建立商業基礎、累積管理資歷並按條件銜接大學的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-extended-diploma-in-business-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-extended-diploma-in-business-management/specification_files/othm_l5_extended_diploma_in_business_management_spec_2024_2024-06-28_10-36.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-5-extended-diploma-in-education-and-training-management",
+      "level": 5,
+      "title": "OTHM Level 5 Extended Diploma in Education and Training Management",
+      "short": "教管延伸",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "610/1376/6",
+      "credits": 240,
+      "duration": "2 個學年",
+      "unitSummary": "12 個必修",
+      "units": [
+        {
+          "en": "Principles of Education and Training",
+          "zh": "教育培訓原則",
+          "credits": 20
+        },
+        {
+          "en": "Design Education and Training Provision",
+          "zh": "教育培訓方案設計",
+          "credits": 20
+        },
+        {
+          "en": "Engage Learners in Education and Training",
+          "zh": "教育培訓中的學習者參與",
+          "credits": 20
+        },
+        {
+          "en": "Plan, Allocate and Monitor Work in Own Area of Responsibility",
+          "zh": "職責範圍內工作規劃、分配與監督",
+          "credits": 20
+        },
+        {
+          "en": "Evaluate Education and Training Provision",
+          "zh": "教育培訓方案評估",
+          "credits": 20
+        },
+        {
+          "en": "Professional Development and Reflection in Education and Training",
+          "zh": "教育培訓專業發展與反思",
+          "credits": 20
+        },
+        {
+          "en": "Applied Theories and Principles of Education and Training",
+          "zh": "教育培訓理論與原則應用",
+          "credits": 20
+        },
+        {
+          "en": "Lifelong Learning - Key Concepts",
+          "zh": "終身學習核心概念",
+          "credits": 20
+        },
+        {
+          "en": "Resource Management in Education",
+          "zh": "教育資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Develop and Evaluate Operational Plans for Own Area of Responsibility",
+          "zh": "職責範圍內營運計劃的制定與評估",
+          "credits": 20
+        },
+        {
+          "en": "Provide Leadership and Direction for Own Area of Responsibility",
+          "zh": "職責範圍內的領導與方向指引",
+          "credits": 20
+        },
+        {
+          "en": "Reflective Practice and Professional Development",
+          "zh": "反思實踐與專業發展",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-extended-diploma-in-education-and-training-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-extended-diploma-in-education-and-training-management/specification_files/othm_l5_extended_diploma_in_education_and_training_management_spec_2202_08_2023-07-26_14-29.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-5-extended-diploma-in-health-and-social-care-management",
+      "level": 5,
+      "title": "OTHM Level 5 Extended Diploma in Health and Social Care Management",
+      "short": "社護延伸",
+      "tab": "健康社護",
+      "subjectEn": "Health & Social Care",
+      "number": "610/0333/5",
+      "credits": 240,
+      "duration": "2 個學年",
+      "unitSummary": "12 個必修",
+      "units": [
+        {
+          "en": "Promoting Equality, Diversity and Inclusion in Health and Social Care",
+          "zh": "健康社護平等、多元與共融",
+          "credits": 20
+        },
+        {
+          "en": "Professional Development and Academic Writing Skills",
+          "zh": "專業發展與學術寫作技巧",
+          "credits": 20
+        },
+        {
+          "en": "Communication in the Caring Professions",
+          "zh": "照護專業溝通",
+          "credits": 20
+        },
+        {
+          "en": "Principles of Health and Safety for Health Professions",
+          "zh": "健康專業衛生與安全原則",
+          "credits": 20
+        },
+        {
+          "en": "Assessment Processes in Health and Social Care Settings",
+          "zh": "健康社護評核流程",
+          "credits": 20
+        },
+        {
+          "en": "Resource Management in Health and Social Care",
+          "zh": "健康社護資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Working in Partnership in Health and Social Care",
+          "zh": "健康社護夥伴合作",
+          "credits": 20
+        },
+        {
+          "en": "Managing the Safeguarding and Protection of Vulnerable Individuals",
+          "zh": "弱勢人士保障與保護管理",
+          "credits": 20
+        },
+        {
+          "en": "Health Education and Promoting Wellbeing",
+          "zh": "健康教育與福祉促進",
+          "credits": 20
+        },
+        {
+          "en": "Team Management in Health and Social Care",
+          "zh": "健康社護團隊管理",
+          "credits": 20
+        },
+        {
+          "en": "Professional Supervision Practice in Health and Social Care",
+          "zh": "健康社護專業督導實踐",
+          "credits": 20
+        },
+        {
+          "en": "Research Methods in Health and Social Care",
+          "zh": "健康社護研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "University College Birmingham",
+          "zh": "伯明翰大學學院",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Health and Social Care Management Progress to: BSc (Hons) Health and Social Care (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Health and Social Care Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Health and Social Care (top-up)",
+              "url": "https://www.ucb.ac.uk/university/undergraduate/courses/health-and-social-care-bsc-hons-top-up/"
+            }
+          ]
+        },
+        {
+          "university": "University of Greater Manchester",
+          "zh": "大曼徹斯特大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Health and Social Care\n                                                Management Progress to: BSc (Hons) Health and Social Care (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Health and Social Care Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Health and Social Care (top-up)",
+              "url": "https://www.bolton.ac.uk/course/HLT029-F-UOB-TX"
+            }
+          ]
+        },
+        {
+          "university": "University of Staffordshire",
+          "zh": "斯塔福德郡大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Health and Social Care Management Progress to year 3 of: Health and Social Care BSc (Hons)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Health and Social Care Management"
+          ],
+          "degrees": [
+            {
+              "name": "Health and Social Care BSc (Hons)",
+              "url": "https://www.staffs.ac.uk/course/health-social-care-bsc"
+            }
+          ]
+        }
+      ],
+      "fit": "希望投身或提升健康與社會照護管理能力的人；不代替醫護專業註冊。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-extended-diploma-in-health-and-social-care-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-extended-diploma-in-health-and-social-care-management/specification_files/othm_l5_extended_diploma_in_health_and_social_care_management_spec_may_2024_2024-06-28_10-42.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-5-extended-diploma-in-information-technology",
+      "level": 5,
+      "title": "OTHM Level 5 Extended Diploma in Information Technology",
+      "short": "資訊延伸",
+      "tab": "資訊科技",
+      "subjectEn": "Information Technology",
+      "number": "610/2571/9",
+      "credits": 240,
+      "duration": "2 個學年",
+      "unitSummary": "12 個必修",
+      "units": [
+        {
+          "en": "Cyber Security",
+          "zh": "網絡安全",
+          "credits": 20
+        },
+        {
+          "en": "Principles of Computer Programming",
+          "zh": "電腦編程原理",
+          "credits": 20
+        },
+        {
+          "en": "Systems Analysis and Design",
+          "zh": "系統分析與設計",
+          "credits": 20
+        },
+        {
+          "en": "Web and Mobile Applications",
+          "zh": "網頁與流動應用程式",
+          "credits": 20
+        },
+        {
+          "en": "Computer and Network Technology",
+          "zh": "電腦與網絡技術",
+          "credits": 20
+        },
+        {
+          "en": "Managing Digital Information",
+          "zh": "數碼資訊管理",
+          "credits": 20
+        },
+        {
+          "en": "Software Engineering",
+          "zh": "軟件工程",
+          "credits": 20
+        },
+        {
+          "en": "Database Systems",
+          "zh": "資料庫系統",
+          "credits": 20
+        },
+        {
+          "en": "Advanced systems Analysis and Design",
+          "zh": "進階系統分析與設計",
+          "credits": 20
+        },
+        {
+          "en": "Management Information Systems",
+          "zh": "管理資訊系統",
+          "credits": 20
+        },
+        {
+          "en": "Network Information Systems",
+          "zh": "網絡資訊系統",
+          "credits": 20
+        },
+        {
+          "en": "IT Project Management",
+          "zh": "資訊科技專案管理",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "Arden University",
+          "zh": "雅頓大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Information Technology Progress to: BSc (Hons) Computing (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Information Technology"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Computing (top-up)",
+              "url": "https://arden.ac.uk/our-courses/undergraduate/degree-top-ups/bsc-computing-top-up"
+            }
+          ]
+        },
+        {
+          "university": "University of Greater Manchester",
+          "zh": "大曼徹斯特大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Information Technology Progress to: BEng (Hons) Software Engineering (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Information Technology"
+          ],
+          "degrees": [
+            {
+              "name": "BEng (Hons) Software Engineering (top-up)",
+              "url": "https://www.bolton.ac.uk/course/COM009-F-UOB-TX"
+            }
+          ]
+        },
+        {
+          "university": "University of the Highlands and Islands",
+          "zh": "高地與群島大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Information Technology Progress to year 3 of: BSc (Hons) Computing",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Information Technology"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Computing",
+              "url": "https://www.uhi.ac.uk/en/courses/bsc-hons-computing/#tabanchor"
+            }
+          ]
+        }
+      ],
+      "fit": "想循資訊科技資歷逐級進修，並建立編程、系統或網絡能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-extended-diploma-in-information-technology",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-extended-diploma-in-information-technology/specification_files/othm_l5_extended_diploma_in_information_technology_specification_2024_04_2024-06-28_10-43.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage on the OTHM website."
+    },
+    {
+      "id": "level-5-extended-diploma-in-project-management",
+      "level": 5,
+      "title": "OTHM Level 5 Extended Diploma in Project Management",
+      "short": "專案延伸",
+      "tab": "專案法律",
+      "subjectEn": "Project Management & Law",
+      "number": "610/1776/0",
+      "credits": 240,
+      "duration": "2 個學年",
+      "unitSummary": "12 個必修",
+      "units": [
+        {
+          "en": "Principles of Project Management",
+          "zh": "專案管理原則",
+          "credits": 20
+        },
+        {
+          "en": "People Management",
+          "zh": "人員管理",
+          "credits": 20
+        },
+        {
+          "en": "Introduction to Business Finance",
+          "zh": "企業財務導論",
+          "credits": 20
+        },
+        {
+          "en": "Fundamentals of Management in Projects",
+          "zh": "專案管理基礎",
+          "credits": 20
+        },
+        {
+          "en": "Business Marketing",
+          "zh": "商業行銷",
+          "credits": 20
+        },
+        {
+          "en": "Personal and Professional Development",
+          "zh": "個人與專業發展",
+          "credits": 20
+        },
+        {
+          "en": "Operations Management in Projects",
+          "zh": "專案營運管理",
+          "credits": 20
+        },
+        {
+          "en": "Project Quality Management",
+          "zh": "專案品質管理",
+          "credits": 20
+        },
+        {
+          "en": "Business Strategy and Sustainability",
+          "zh": "企業策略與可持續發展",
+          "credits": 20
+        },
+        {
+          "en": "Responsible Business Practices",
+          "zh": "負責任商業實務",
+          "credits": 20
+        },
+        {
+          "en": "Project Planning, Execution and Evaluation",
+          "zh": "專案規劃、執行與評估",
+          "credits": 20
+        },
+        {
+          "en": "Digital Business Practices",
+          "zh": "數碼商業實務",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "Arden University",
+          "zh": "雅頓大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Project Management Progress to: BSc (Hons) Project Management (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Project Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Project Management (top-up)",
+              "url": "https://arden.ac.uk/our-courses/undergraduate/business-degree/bsc-project-management"
+            }
+          ]
+        },
+        {
+          "university": "Bangor University",
+          "zh": "班戈大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Project Management Progress to: BSc (Hons) Business Management (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Project Management"
+          ],
+          "degrees": [
+            {
+              "name": "BSc (Hons) Business Management (top-up)",
+              "url": "https://www.bangor.ac.uk/courses/undergraduate/n200-business-management-bsc-hons"
+            }
+          ]
+        }
+      ],
+      "fit": "有意發展專案規劃、營運管理或國際商業法律知識的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-extended-diploma-in-project-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-extended-diploma-in-project-management/specification_files/othm_l5_extended_diploma_in_project_management_spec_2025_2025-05-21_09-48.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)"
+    },
+    {
+      "id": "level-5-extended-diploma-in-tourism-and-hospitality-management",
+      "level": 5,
+      "title": "OTHM Level 5 Extended Diploma in Tourism and Hospitality Management",
+      "short": "旅遊延伸",
+      "tab": "旅遊酒店",
+      "subjectEn": "Tourism & Hospitality",
+      "number": "610/0336/0",
+      "credits": 240,
+      "duration": "2 個學年",
+      "unitSummary": "12 個必修",
+      "units": [
+        {
+          "en": "Academic Writing and Research Skills",
+          "zh": "學術寫作與研究技巧",
+          "credits": 20
+        },
+        {
+          "en": "Business Environment for Tourism and Hospitality",
+          "zh": "旅遊酒店商業環境",
+          "credits": 20
+        },
+        {
+          "en": "Services Marketing in Tourism and Hospitality",
+          "zh": "旅遊酒店服務行銷",
+          "credits": 20
+        },
+        {
+          "en": "Sustainability in Tourism and Hospitality",
+          "zh": "旅遊酒店可持續發展",
+          "credits": 20
+        },
+        {
+          "en": "Events Management",
+          "zh": "活動管理",
+          "credits": 20
+        },
+        {
+          "en": "The Development of the Tourism and Hospitality Industry",
+          "zh": "旅遊酒店業發展",
+          "credits": 20
+        },
+        {
+          "en": "Digital Marketing Management for Tourism and Hospitality",
+          "zh": "旅遊酒店數碼行銷管理",
+          "credits": 20
+        },
+        {
+          "en": "Operations Management",
+          "zh": "營運管理",
+          "credits": 20
+        },
+        {
+          "en": "Management Accounting",
+          "zh": "管理會計",
+          "credits": 20
+        },
+        {
+          "en": "Management of Human Resources",
+          "zh": "人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Customer Relationship Management",
+          "zh": "客戶關係管理",
+          "credits": 20
+        },
+        {
+          "en": "Contemporary Issues in Tourism and Hospitality",
+          "zh": "當代旅遊酒店議題",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 3 級文憑或同等資歷，或兩科 A-level；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "HND／本科二年級程度",
+      "route": "相關 6 級文憑／本科 Top-up 申請",
+      "universities": [
+        {
+          "university": "Arden University",
+          "zh": "雅頓大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Tourism and Hospitality\n                                                Management Progress to: BA (Hons) Business Management (Tourism) (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) Business Management (Tourism) (top-up)",
+              "url": "https://arden.ac.uk/our-courses/undergraduate/business-degree/ba-hons-business-management-tourism-top-up"
+            }
+          ]
+        },
+        {
+          "university": "De Montfort University",
+          "zh": "德蒙福特大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Tourism and Hospitality\n                                                Management Progress to: BA (Hons) International Tourism and Hospitality Management\n                                                        (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "BA (Hons) International Tourism and Hospitality Management\n                                                        (top-up)",
+              "url": "https://www.dmu.ac.uk/study/courses/undergraduate-courses/ithm-top-up/ithm-top-up-degree.aspx"
+            }
+          ]
+        },
+        {
+          "university": "Northumbria University",
+          "zh": "諾森比亞大學",
+          "text": "OTHM Level 4&5 / Level 5 Extended Diploma in Tourism and Hospitality\n                                                Management Progress to: International Tourism, Hospitality and Events BSc (Hons)\n                                                        (top-up)",
+          "qualifications": [
+            "OTHM Level 4&5 / Level 5 Extended Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "International Tourism, Hospitality and Events BSc (Hons)\n                                                        (top-up)",
+              "url": "https://www.northumbria.ac.uk/study-at-northumbria/courses/bsc-hons-international-tourism-hospitality-and-events-completion-award-newcastle-uufith1/"
+            }
+          ]
+        }
+      ],
+      "fit": "想從事旅遊、酒店營運或提升服務業管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-5-extended-diploma-in-tourism-and-hospitality-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-5-extended-diploma-in-tourism-and-hospitality-management/specification_files/othm_l5_extended_diploma_in_tourism_and_hospitality_management_spec_june_2024_2024-06-28_10-35.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nRelevant Level 3 Diploma qualification or equivalent qualification\nGCE Advanced level in 2 subjects or equivalent qualification\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage."
+    },
+    {
+      "id": "level-6-diploma-in-accounting-and-business",
+      "level": 6,
+      "title": "OTHM Level 6 Diploma in Accounting and Business",
+      "short": "會計商務",
+      "tab": "會計金融",
+      "subjectEn": "Accounting & Finance",
+      "number": "603/4018/6",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Corporate and Business Law",
+          "zh": "公司與商業法律",
+          "credits": 20
+        },
+        {
+          "en": "Business Performance Measurement",
+          "zh": "企業績效衡量",
+          "credits": 20
+        },
+        {
+          "en": "Financial Securities Markets",
+          "zh": "金融證券市場",
+          "credits": 20
+        },
+        {
+          "en": "Audit and Assurance",
+          "zh": "審計與鑒證",
+          "credits": 20
+        },
+        {
+          "en": "Business Research Project",
+          "zh": "商業研究專案",
+          "credits": 20
+        },
+        {
+          "en": "Investment and Risk Management",
+          "zh": "投資與風險管理",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 5 級文憑或同等資歷；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "學士同級程度（非學位）",
+      "route": "相關 7 級文憑；學位銜接逐校確認",
+      "universities": [],
+      "fit": "想發展會計、財務分析或企業財務管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-6-diploma-in-accounting-and-business",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-6-diploma-in-accounting-and-business/specification_files/othm_l6_dip_acc_bus_spec_2025_2025-05-21_09-39.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 6 Diploma in Accounting and Business qualification, learners must possess:\nRelevant NQF/QCF/RQF Level 5 diploma or equivalent recognised qualification\nMature learners (over 21) with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearner must be 18 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website"
+    },
+    {
+      "id": "level-6-diploma-in-business-management",
+      "level": 6,
+      "title": "OTHM Level 6 Diploma in Business Management",
+      "short": "商業管理",
+      "tab": "商業管理",
+      "subjectEn": "Business Management",
+      "number": "603/2179/9",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Leadership and People Management",
+          "zh": "領導與人員管理",
+          "credits": 20
+        },
+        {
+          "en": "Business Research Project",
+          "zh": "商業研究專案",
+          "credits": 20
+        },
+        {
+          "en": "Operations Management",
+          "zh": "營運管理",
+          "credits": 20
+        },
+        {
+          "en": "Financial Decision Making",
+          "zh": "財務決策",
+          "credits": 20
+        },
+        {
+          "en": "Sustainable Business Practices",
+          "zh": "可持續商業實務",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Human Resource Management",
+          "zh": "策略人力資源管理",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 5 級文憑或同等資歷；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "學士同級程度（非學位）",
+      "route": "相關 7 級文憑；學位銜接逐校確認",
+      "universities": [],
+      "fit": "希望建立商業基礎、累積管理資歷並按條件銜接大學的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-6-diploma-in-business-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-6-diploma-in-business-management/specification_files/othm_l6_dip_bm_spec_2024docx_1_2026-04-07_15-05.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "These qualifications are designed for learners who are typically aged 18 and above.\nThe entry profile for learners is likely to include at least one of the following:\nA relevant NQF/QCF/RQF Level 5 Diploma qualification.\nMature learners (over 21) with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nEnglish requirements:\nIf a learner is not from a majority English-speaking country, they must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage on the\nOTHM website."
+    },
+    {
+      "id": "level-6-diploma-in-health-and-social-care-management",
+      "level": 6,
+      "title": "OTHM Level 6 Diploma in Health and Social Care Management",
+      "short": "社護管理",
+      "tab": "健康社護",
+      "subjectEn": "Health & Social Care",
+      "number": "603/6820/2",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Personal and Professional Development in Health and Social Care",
+          "zh": "健康社護個人與專業發展",
+          "credits": 20
+        },
+        {
+          "en": "Managing Quality in Health and Social Care Settings",
+          "zh": "健康社護品質管理",
+          "credits": 20
+        },
+        {
+          "en": "Principles of Leadership and Management",
+          "zh": "領導與管理原則",
+          "credits": 20
+        },
+        {
+          "en": "Health and Safety in Health and Social Care Settings",
+          "zh": "健康社護場所衛生與安全",
+          "credits": 20
+        },
+        {
+          "en": "Resource Management in Health and Social Care",
+          "zh": "健康社護資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Research Methods for Healthcare Professionals",
+          "zh": "醫護專業研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 5 級文憑或同等資歷；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "學士同級程度（非學位）",
+      "route": "相關 7 級文憑；學位銜接逐校確認",
+      "universities": [],
+      "fit": "希望投身或提升健康與社會照護管理能力的人；不代替醫護專業註冊。",
+      "url": "https://othm.org.uk/qualification/othm-level-6-diploma-in-health-and-social-care-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-6-diploma-in-health-and-social-care-management/specification_files/4_2023-07-26_10-57.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 6 Diploma in Health and Social Care Management qualification, learners must possess:\nRelevant NQF/QCF/RQF Level 5 diploma or equivalent overseas qualification as recognised by UK NARIC\nMature learners (over 21) with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearner must be 18 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-6-diploma-in-information-technology",
+      "level": 6,
+      "title": "OTHM Level 6 Diploma in Information Technology",
+      "short": "資訊科技",
+      "tab": "資訊科技",
+      "subjectEn": "Information Technology",
+      "number": "603/3789/8",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Advanced Computer Networks",
+          "zh": "進階電腦網絡",
+          "credits": 20
+        },
+        {
+          "en": "Advanced Data Analytics",
+          "zh": "進階數據分析",
+          "credits": 20
+        },
+        {
+          "en": "Advanced Database Management Systems",
+          "zh": "進階資料庫管理系統",
+          "credits": 20
+        },
+        {
+          "en": "Management Information Systems",
+          "zh": "管理資訊系統",
+          "credits": 20
+        },
+        {
+          "en": "Computers, Society and Law",
+          "zh": "電腦、社會與法律",
+          "credits": 20
+        },
+        {
+          "en": "Computing Projects",
+          "zh": "電腦專案",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 5 級文憑或同等資歷。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "學士同級程度（非學位）",
+      "route": "相關 7 級文憑；學位銜接逐校確認",
+      "universities": [],
+      "fit": "想循資訊科技資歷逐級進修，並建立編程、系統或網絡能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-6-diploma-in-information-technology",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-6-diploma-in-information-technology/specification_files/othm_l6_dip_it_spec_2024_04_2024-06-28_10-49.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 6 Diploma in Information Technology qualification, learners must possess:\nRelevant NQF/QCF/RQF Level 5 diploma or equivalent recognised qualification\nLearner must be 18 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website"
+    },
+    {
+      "id": "level-6-diploma-in-teaching-and-learning",
+      "level": 6,
+      "title": "OTHM Level 6 Diploma in Teaching and Learning",
+      "short": "教學實踐",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "603/6695/3",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Lesson Planning",
+          "zh": "教案規劃",
+          "credits": 20
+        },
+        {
+          "en": "Reflective Teaching",
+          "zh": "反思教學",
+          "credits": 20
+        },
+        {
+          "en": "Management of Class Dynamics",
+          "zh": "課堂互動管理",
+          "credits": 20
+        },
+        {
+          "en": "Curriculum Design",
+          "zh": "課程設計",
+          "credits": 20
+        },
+        {
+          "en": "Integrated Education",
+          "zh": "融合教育",
+          "credits": 20
+        },
+        {
+          "en": "Technology in Education",
+          "zh": "教育科技",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 5 級文憑或同等資歷；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "學士同級程度（非學位）",
+      "route": "相關 7 級文憑；學位銜接逐校確認",
+      "universities": [],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-6-diploma-in-teaching-and-learning",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-6-diploma-in-teaching-and-learning/specification_files/7_2023-07-26_12-01.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 6 Diploma in Teaching and Learning qualification, learners must possess:\nRelevant NQF/QCF/RQF Level 5 diploma or equivalent recognised qualification\nMature learners (over 21) with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearner must be 18 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-6-diploma-in-tourism-and-hospitality-management",
+      "level": 6,
+      "title": "OTHM Level 6 Diploma in Tourism and Hospitality Management",
+      "short": "旅遊酒店",
+      "tab": "旅遊酒店",
+      "subjectEn": "Tourism & Hospitality",
+      "number": "603/2315/2",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Strategic Marketing",
+          "zh": "策略行銷",
+          "credits": 20
+        },
+        {
+          "en": "Tourism Policy and Planning",
+          "zh": "旅遊政策與規劃",
+          "credits": 20
+        },
+        {
+          "en": "Organisational Behaviour and Performance",
+          "zh": "組織行為與績效",
+          "credits": 20
+        },
+        {
+          "en": "Technology in the Tourism and Hospitality Industry",
+          "zh": "旅遊酒店科技",
+          "credits": 20
+        },
+        {
+          "en": "Tourism and International Development",
+          "zh": "旅遊與國際發展",
+          "credits": 20
+        },
+        {
+          "en": "Researching Tourism and Hospitality Management",
+          "zh": "旅遊酒店管理研究",
+          "credits": 20
+        }
+      ],
+      "entry": "一般 18 歲起；相關 5 級文憑或同等資歷；21 歲以上具相關經驗者須另經中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "學士同級程度（非學位）",
+      "route": "相關 7 級文憑；學位銜接逐校確認",
+      "universities": [],
+      "fit": "想從事旅遊、酒店營運或提升服務業管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-6-diploma-in-tourism-and-hospitality-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-6-diploma-in-tourism-and-hospitality-management/specification_files/othm_level_6_diploma_tourism_and_hospitality_management_spec_june_2024_2024-06-28_10-55.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto OTHM Level 6 Diploma in Tourism and Hospitality Management qualification, learners must possess:\nRelevant NQF/QCF/RQF Level 5 diploma or equivalent recognised qualification\nMature learners (over 21) with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearner must be 18 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-7-diploma-in-accounting-and-finance",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in Accounting and Finance",
+      "short": "會計金融",
+      "tab": "會計金融",
+      "subjectEn": "Accounting & Finance",
+      "number": "603/5882/8",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Investment Analysis",
+          "zh": "投資分析",
+          "credits": 20
+        },
+        {
+          "en": "Corporate Reporting",
+          "zh": "企業報告",
+          "credits": 20
+        },
+        {
+          "en": "Global Finance and Strategy",
+          "zh": "全球金融與策略",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Financial Management",
+          "zh": "策略財務管理",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Audit",
+          "zh": "策略審計",
+          "credits": 20
+        },
+        {
+          "en": "Business Research Methods",
+          "zh": "商業研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [
+        {
+          "university": "Arden University",
+          "zh": "雅頓大學",
+          "text": "OTHM Level 7 Diploma in Accounting and Finance Progress to: MSc Accounting and Finance (top-up)",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Accounting and Finance"
+          ],
+          "degrees": [
+            {
+              "name": "MSc Accounting and Finance (top-up)",
+              "url": "https://arden.ac.uk/our-courses/postgraduate/masters/msc-accounting-finance-top-up"
+            }
+          ]
+        },
+        {
+          "university": "Aston University",
+          "zh": "阿斯頓大學",
+          "text": "OTHM Level 7 Diploma in Accounting and Finance Progress to: MSc Professional Accounting & Finance (part/time) (top-up)",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Accounting and Finance"
+          ],
+          "degrees": [
+            {
+              "name": "MSc Professional Accounting & Finance (part/time) (top-up)",
+              "url": "https://www.aston.ac.uk/study/courses/professional-accounting-and-finance-msc"
+            }
+          ]
+        },
+        {
+          "university": "Northumbria University",
+          "zh": "諾森比亞大學",
+          "text": "OTHM Level 7 Diploma in Accounting and Finance Progress to: Accounting and Finance MSc",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Accounting and Finance"
+          ],
+          "degrees": [
+            {
+              "name": "Accounting and Finance MSc",
+              "url": "https://www.northumbria.ac.uk/study-at-northumbria/courses/msc-accounting-and-finance-dtfaaf6/"
+            }
+          ]
+        }
+      ],
+      "fit": "想發展會計、財務分析或企業財務管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-accounting-and-finance",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-accounting-and-finance/specification_files/othm_level_7_diploma_in_accounting_and_finance_spec_2020_05_2023-07-26_09-11.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 7 Diploma in Accounting and Finance qualification, learners must possess:\nAn honours degree in related subject or UK level 6 diploma or an equivalent overseas qualification\nMature learners with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearners must be 21 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-7-diploma-in-education-management-and-leadership",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in Education Management and Leadership",
+      "short": "教育領導",
+      "tab": "教學評核",
+      "subjectEn": "Education & Assessment",
+      "number": "603/4248/1",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Contemporary Issues in Education: Theory, Policy and Practice",
+          "zh": "當代教育議題：理論、政策與實踐",
+          "credits": 20
+        },
+        {
+          "en": "The Management of Educational Change",
+          "zh": "教育變革管理",
+          "credits": 20
+        },
+        {
+          "en": "Managing Effective Intercultural Communication and Perspectives",
+          "zh": "跨文化溝通與觀點管理",
+          "credits": 20
+        },
+        {
+          "en": "Pedagogy and Practice in Education",
+          "zh": "教學法與教育實踐",
+          "credits": 20
+        },
+        {
+          "en": "Leading Reflective Practice in Education",
+          "zh": "教育反思實踐領導",
+          "credits": 20
+        },
+        {
+          "en": "Research Methods in Education",
+          "zh": "教育研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [
+        {
+          "university": "University of Chester",
+          "zh": "切斯特大學",
+          "text": "OTHM Level 7 Diploma in Education Management and Leadership Progress to final stage of: MA\n                                                        Educational Leadership",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Education Management and Leadership"
+          ],
+          "degrees": [
+            {
+              "name": "MA\n                                                        Educational Leadership",
+              "url": "https://www.chester.ac.uk/study/course-search/educational-leadership-ma/"
+            }
+          ]
+        }
+      ],
+      "fit": "從事教育、培訓或評核，希望發展教學管理與品質保證能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-education-management-and-leadership",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-education-management-and-leadership/specification_files/othm_level_7_diploma_in_education_management_and_leadership_2023_2023-07-26_10-48.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 7 Diploma in Education Management and Leadership, learners must:\npossess an honours degree in related subject or UK level 6 diploma or an equivalent overseas qualification;\nbe 21 years or older at the beginning of the course; or\nbe mature learners with relevant management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nIf a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-7-diploma-in-health-and-social-care-management",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in Health and Social Care Management",
+      "short": "社護管理",
+      "tab": "健康社護",
+      "subjectEn": "Health & Social Care",
+      "number": "603/6066/5",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Health and Social Care Leadership",
+          "zh": "健康社護領導",
+          "credits": 20
+        },
+        {
+          "en": "Managing People in Health and Social Care",
+          "zh": "健康社護人員管理",
+          "credits": 20
+        },
+        {
+          "en": "Managing Finance in Health and Social Care",
+          "zh": "健康社護財務管理",
+          "credits": 20
+        },
+        {
+          "en": "Health and Social Care Strategies and Policies",
+          "zh": "健康社護策略與政策",
+          "credits": 20
+        },
+        {
+          "en": "Leading Change in Health and Social Care",
+          "zh": "健康社護變革領導",
+          "credits": 20
+        },
+        {
+          "en": "Research Methods for Healthcare Professionals",
+          "zh": "醫護專業研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [
+        {
+          "university": "University of Sunderland",
+          "zh": "桑德蘭大學",
+          "text": "OTHM Level 7 Diploma in Health and Social Care Management OTHM Level 7 Diploma in Logistics and Supply Chain Management Progress to: Master of Business Administration (top-up) MBA",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Health and Social Care Management,OTHM Level 7 Diploma in Logistics and Supply Chain Management"
+          ],
+          "degrees": [
+            {
+              "name": "Master of Business Administration (top-up) MBA",
+              "url": "https://london.sunderland.ac.uk/study/master-business-administration/mba-top-up/"
+            }
+          ]
+        }
+      ],
+      "fit": "希望投身或提升健康與社會照護管理能力的人；不代替醫護專業註冊。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-health-and-social-care-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-health-and-social-care-management/specification_files/othm_level_7_diploma_in_health_and_social_care_management_spec_2023_2023-07-26_10-57.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 7 Diploma in Health and Social Care Management qualification, learners must possess:\nAn honours degree in related subject or UK level 6 diploma or an equivalent overseas qualification\nMature learners with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearner must be 21 years old or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in our website www.othm.org.uk."
+    },
+    {
+      "id": "level-7-diploma-in-human-resource-management",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in Human Resource Management",
+      "short": "人力資源",
+      "tab": "策略領導",
+      "subjectEn": "Strategy & Leadership",
+      "number": "603/5897/X",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Strategic Human Resource Management",
+          "zh": "策略人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Engagement of Employees and Organisational Learning",
+          "zh": "員工參與與組織學習",
+          "credits": 20
+        },
+        {
+          "en": "Leadership Development and Performance Management",
+          "zh": "領導力發展與績效管理",
+          "credits": 20
+        },
+        {
+          "en": "Global Resourcing, Talent and Reward Management",
+          "zh": "全球人才配置與薪酬管理",
+          "credits": 20
+        },
+        {
+          "en": "Managing Employment Relations and Employment Law",
+          "zh": "僱傭關係與勞動法管理",
+          "credits": 20
+        },
+        {
+          "en": "Business Research Methods",
+          "zh": "商業研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [
+        {
+          "university": "Anglia Ruskin University",
+          "zh": "安格利亞魯斯金大學",
+          "text": "OTHM Level 7 Diploma in Human Resource Management Progress to: MA Human Resource Management (top-up)",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Human Resource Management"
+          ],
+          "degrees": [
+            {
+              "name": "MA Human Resource Management (top-up)",
+              "url": "https://www.aru.ac.uk/study/postgraduate/human-resource-management-ma"
+            }
+          ]
+        },
+        {
+          "university": "Northumbria University",
+          "zh": "諾森比亞大學",
+          "text": "OTHM Level 7 Diploma in Human Resource Management Progress to: Global Human Resource Management MSc",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Human Resource Management"
+          ],
+          "degrees": [
+            {
+              "name": "Global Human Resource Management MSc",
+              "url": "https://www.northumbria.ac.uk/study-at-northumbria/courses/msc-global-human-resource-management-dtfghr6/"
+            }
+          ]
+        },
+        {
+          "university": "Ulster University",
+          "zh": "阿爾斯特大學",
+          "text": "OTHM Level 7 Diploma in Accounting and Finance OTHM Level 7 Diploma in Human Resource Management OTHM Level 7 Diploma in Strategic Management and Leadership OTHM Level 7 Diploma in Strategic Marketing OTHM Level 7 Diploma in Tourism and Hospitality Management Progress to: MBA / Executive MBA MSc International Business MSc Marketing",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Accounting and Finance,OTHM Level 7 Diploma in Human Resource Management, OTHM Level 7 Diploma in Strategic Management and Leadership,OTHM Level 7 Diploma in Strategic Marketing,OTHM Level 7 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": []
+        }
+      ],
+      "fit": "具管理背景，希望深化組織策略、領導實踐及研究能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-human-resource-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-human-resource-management/specification_files/othm_level_7_diploma_in_human_resource_management_spec_2025_05_2025-06-03_10-18.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 7 Diploma in Human Resource Management qualification, learners must possess:\nAn honours degree in related subject or UK level 6 diploma or an equivalent overseas qualification\nMature learners with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearners must be 21 years old or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in our website www.othm.org.uk."
+    },
+    {
+      "id": "level-7-diploma-in-international-business-law",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in International Business Law",
+      "short": "商業法律",
+      "tab": "專案法律",
+      "subjectEn": "Project Management & Law",
+      "number": "603/7722/7",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "International Trade Law",
+          "zh": "國際貿易法",
+          "credits": 20
+        },
+        {
+          "en": "Commercial Trust Law",
+          "zh": "商業信託法",
+          "credits": 20
+        },
+        {
+          "en": "Industrial and Intellectual Property Law",
+          "zh": "工業與知識產權法",
+          "credits": 20
+        },
+        {
+          "en": "Law and Financial Crimes",
+          "zh": "法律與金融犯罪",
+          "credits": 20
+        },
+        {
+          "en": "Company Law",
+          "zh": "公司法",
+          "credits": 20
+        },
+        {
+          "en": "Legal Research Methods",
+          "zh": "法律研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [],
+      "fit": "有意發展專案規劃、營運管理或國際商業法律知識的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-international-business-law",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-international-business-law/specification_files/othm_level_7_diploma_in_international_business_law_spec_2024_04_2024-06-28_10-56.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "An honours degree in a related subject or a relevant UK level 6 diploma or an equivalent overseas qualification and/or;\nMature learners with appropriate experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearners must be 21 years old or older at the beginning of the course.\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit the\nEnglish Language Expectations\npage on this website."
+    },
+    {
+      "id": "level-7-diploma-in-project-management",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in Project Management",
+      "short": "專案管理",
+      "tab": "專案法律",
+      "subjectEn": "Project Management & Law",
+      "number": "603/5638/8",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "5 個必修",
+      "units": [
+        {
+          "en": "Planning, Controlling and Leading a Project",
+          "zh": "專案規劃、控制與領導",
+          "credits": 30
+        },
+        {
+          "en": "Procurement Risk and Contract Management",
+          "zh": "採購風險與合約管理",
+          "credits": 30
+        },
+        {
+          "en": "Advanced Project and Logistics Management",
+          "zh": "進階專案與物流管理",
+          "credits": 20
+        },
+        {
+          "en": "Operations and Information Management for Project Managers",
+          "zh": "專案經理營運與資訊管理",
+          "credits": 20
+        },
+        {
+          "en": "Advanced Research Methods",
+          "zh": "進階研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [],
+      "fit": "有意發展專案規劃、營運管理或國際商業法律知識的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-project-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-project-management/specification_files/othm_level_7_diploma_in_project_management_spec_2025_2025-05-20_16-32.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 7 Diploma in Project Management qualification, learners must possess:\nAn honours degree in related subject or UK level 6 diploma or an equivalent overseas qualification\nMature learners with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearners must be 21 years or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-7-diploma-in-strategic-management-and-leadership",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in Strategic Management and Leadership",
+      "short": "策略領導",
+      "tab": "策略領導",
+      "subjectEn": "Strategy & Leadership",
+      "number": "603/2181/7",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "4 必修＋2 選修",
+      "units": [
+        {
+          "en": "Strategic Management",
+          "zh": "策略管理",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Leadership",
+          "zh": "策略領導",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Human Resource Management",
+          "zh": "策略人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Advanced Business Research Methods",
+          "zh": "進階商業研究方法",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Financial Management",
+          "zh": "策略財務管理",
+          "credits": 20
+        },
+        {
+          "en": "Supply Chain and Operations Management",
+          "zh": "供應鏈與營運管理",
+          "credits": 20
+        },
+        {
+          "en": "Entrepreneurship and Innovation",
+          "zh": "創業與創新",
+          "credits": 20
+        },
+        {
+          "en": "Globalisation and Corporate Governance",
+          "zh": "全球化與公司治理",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Change Management",
+          "zh": "策略變革管理",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Marketing",
+          "zh": "策略行銷",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [
+        {
+          "university": "Arden University",
+          "zh": "雅頓大學",
+          "text": "OTHM Level 7 Diploma in Strategic Management and Leadership Progress to: MBA (top-up)",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Strategic Management and Leadership"
+          ],
+          "degrees": [
+            {
+              "name": "MBA (top-up)",
+              "url": "https://arden.ac.uk/our-courses/postgraduate/mba/mba-top-up"
+            }
+          ]
+        },
+        {
+          "university": "Cardiff Metropolitan University",
+          "zh": "卡迪夫城市大學",
+          "text": "OTHM Level 7 Diploma in Strategic Management and Leadership Progress to: MBA\n                                                        Advanced Entry (top-up) *Students must select the following two optional units from the OTHM\n                                                    Level 7 Diploma in Strategic Management and Leadership: Strategic Financial Management (20 credits) Strategic Marketing (20 credits)",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Strategic Management and Leadership"
+          ],
+          "degrees": [
+            {
+              "name": "MBA\n                                                        Advanced Entry (top-up)",
+              "url": "https://www.cardiffmet.ac.uk/management/courses/Pages/MBA-Advanced-Entry-Programme-(MBA-Top-Up)--.aspx"
+            }
+          ]
+        },
+        {
+          "university": "Northumbria University",
+          "zh": "諾森比亞大學",
+          "text": "OTHM Level 7 Diploma in Strategic Management and Leadership Progress to: Strategic Leadership MSc",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Strategic Management and Leadership"
+          ],
+          "degrees": [
+            {
+              "name": "Strategic Leadership MSc",
+              "url": "https://london.northumbria.ac.uk/course/msc-strategic-leadership-part-time/"
+            }
+          ]
+        }
+      ],
+      "fit": "具管理背景，希望深化組織策略、領導實踐及研究能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-strategic-management-and-leadership",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-strategic-management-and-leadership/specification_files/othm_level_7_diploma_in_strategic_management_and_leadership_spec_july_2025docx_2025-07-30_13-40.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 7 Diploma in Strategic Management and Leadership qualification, learners must possess:\nAn honours degree in related subject or UK level 6 diploma or an equivalent overseas qualification\nMature learners with management experience (learners must check with the delivery centre regarding this experience prior to registering for the programme)\nLearners must be 21 years old or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-7-diploma-in-tourism-and-hospitality-management",
+      "level": 7,
+      "title": "OTHM Level 7 Diploma in Tourism and Hospitality Management",
+      "short": "旅遊酒店",
+      "tab": "旅遊酒店",
+      "subjectEn": "Tourism & Hospitality",
+      "number": "603/2316/4",
+      "credits": 120,
+      "duration": "1 個學年",
+      "unitSummary": "6 個必修",
+      "units": [
+        {
+          "en": "Strategic Management and Marketing",
+          "zh": "策略管理與行銷",
+          "credits": 20
+        },
+        {
+          "en": "Destination Management",
+          "zh": "旅遊目的地管理",
+          "credits": 20
+        },
+        {
+          "en": "International Tourism Policy and Development",
+          "zh": "國際旅遊政策與發展",
+          "credits": 20
+        },
+        {
+          "en": "Digital Tourism and Hospitality",
+          "zh": "數碼旅遊與酒店業",
+          "credits": 20
+        },
+        {
+          "en": "Organisational Behaviour in International Contexts",
+          "zh": "國際環境中的組織行為",
+          "credits": 20
+        },
+        {
+          "en": "Advanced Research Methods",
+          "zh": "進階研究方法",
+          "credits": 20
+        }
+      ],
+      "entry": "21 歲起；相關榮譽學士／英國 6 級文憑或海外同等資歷；具管理經驗的成熟申請人由中心評估。",
+      "language": "規格書未列分數，英語授課；另按 OTHM 英語要求審核。",
+      "equivalence": "碩士同級程度（非完整碩士）",
+      "route": "相關碩士／MBA Top-up，校方個別評估",
+      "universities": [
+        {
+          "university": "Northumbria University",
+          "zh": "諾森比亞大學",
+          "text": "OTHM Level 7 Diploma in Tourism and Hospitality Management Progress to: International Hospitality and Tourism Management MSc Business with Hospitality & Tourism Management MSc",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "International Hospitality and Tourism Management MSc",
+              "url": "https://www.northumbria.ac.uk/study-at-northumbria/courses/msc-international-hospitality-and-tourism-management-dtfihy6/"
+            },
+            {
+              "name": "Business with Hospitality & Tourism Management MSc",
+              "url": "https://london.northumbria.ac.uk/course/msc-business-with-hospitality-and-tourism-management/"
+            }
+          ]
+        },
+        {
+          "university": "Ulster University",
+          "zh": "阿爾斯特大學",
+          "text": "OTHM Level 7 Diploma in Accounting and Finance OTHM Level 7 Diploma in Human Resource Management OTHM Level 7 Diploma in Strategic Management and Leadership OTHM Level 7 Diploma in Strategic Marketing OTHM Level 7 Diploma in Tourism and Hospitality Management Progress to: MBA / Executive MBA MSc International Business MSc Marketing",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Accounting and Finance,OTHM Level 7 Diploma in Human Resource Management, OTHM Level 7 Diploma in Strategic Management and Leadership,OTHM Level 7 Diploma in Strategic Marketing,OTHM Level 7 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": []
+        },
+        {
+          "university": "University of Sunderland",
+          "zh": "桑德蘭大學",
+          "text": "OTHM Level 7 Diploma in Tourism and Hospitality Management Progress to: Master\n                                                        of Business Administration (top-up)\n                                                        (MBA) MSc\n                                                        Tourism and Hospitality (Dissertation\n                                                        Only)",
+          "qualifications": [
+            "OTHM Level 7 Diploma in Tourism and Hospitality Management"
+          ],
+          "degrees": [
+            {
+              "name": "Master\n                                                        of Business Administration (top-up)\n                                                        (MBA)",
+              "url": "http://london.sunderland.ac.uk/courses/masterofbusinessadministrationmba/mba-top-up/"
+            },
+            {
+              "name": "MSc\n                                                        Tourism and Hospitality (Dissertation\n                                                        Only)",
+              "url": "https://london.sunderland.ac.uk/study/tourism/msc-tourism-hospitality-dissertation/"
+            }
+          ]
+        }
+      ],
+      "fit": "想從事旅遊、酒店營運或提升服務業管理能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-7-diploma-in-tourism-and-hospitality-management",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-7-diploma-in-tourism-and-hospitality-management/specification_files/othm_level_7_diploma_in_tourism_and_hospitality_management_spec_june_2024_2024-06-28_10-57.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "For entry onto the OTHM Level 7 Diploma in Tourism and Hospitality Management qualification, learners must possess:\nAn honours degree in related subject or UK level 6 diploma or an equivalent overseas qualification\nMature learners with management experience may also be considered. Learners must check with the delivery centre regarding this experience prior to registering for the programme.\nLearners must be 21 years old or older at the beginning of the course\nEnglish requirements: If a learner is not from a majority English-speaking country must provide evidence of English language competency. For more information visit\nEnglish Language Expectations\npage in this website."
+    },
+    {
+      "id": "level-8-diploma-in-strategic-management-and-leadership-practice",
+      "level": 8,
+      "title": "OTHM Level 8 Diploma in Strategic Management and Leadership Practice",
+      "short": "領導實踐",
+      "tab": "策略領導",
+      "subjectEn": "Strategy & Leadership",
+      "number": "603/6996/6",
+      "credits": 180,
+      "duration": "18 個月",
+      "unitSummary": "5 必修＋3 選修",
+      "units": [
+        {
+          "en": "Developing Strategic Management and Leadership Potential",
+          "zh": "策略管理與領導潛能發展",
+          "credits": 20
+        },
+        {
+          "en": "Managing Strategic Change",
+          "zh": "策略變革管理",
+          "credits": 20
+        },
+        {
+          "en": "Project Development, Planning and Management",
+          "zh": "專案開發、規劃與管理",
+          "credits": 20
+        },
+        {
+          "en": "Advanced Research Design and Methodologies",
+          "zh": "進階研究設計與方法",
+          "credits": 40
+        },
+        {
+          "en": "Developing Research Capability",
+          "zh": "研究能力發展",
+          "credits": 20
+        },
+        {
+          "en": "Globalisation and Corporate Governance",
+          "zh": "全球化與公司治理",
+          "credits": 20
+        },
+        {
+          "en": "Entrepreneurship and Innovation",
+          "zh": "創業與創新",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Human Resource Management",
+          "zh": "策略人力資源管理",
+          "credits": 20
+        },
+        {
+          "en": "Supply Chain and Operations Management",
+          "zh": "供應鏈與營運管理",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Financial Management",
+          "zh": "策略財務管理",
+          "credits": 20
+        },
+        {
+          "en": "Strategic Marketing",
+          "zh": "策略行銷",
+          "credits": 20
+        }
+      ],
+      "entry": "商業相關碩士或同等資歷、至少 3 年相關工作經驗，並具現任／曾任高層管理經驗；另審履歷、研究方向與面試。",
+      "language": "雅思 6.5／托福 101；或符合規格書的英語授課碩士證明。",
+      "equivalence": "博士同級程度（非博士學位）",
+      "route": "DBA／DProf／PhD 研究計劃申請，個別評估",
+      "universities": [
+        {
+          "university": "University of Gloucestershire",
+          "zh": "格洛斯特郡大學",
+          "text": "OTHM Level 8 Diploma in Strategic Management and Leadership Practice Progress to: Doctor in Business Administration DBA",
+          "qualifications": [
+            "OTHM Level 8 Diploma in Strategic Management and Leadership Practice"
+          ],
+          "degrees": [
+            {
+              "name": "Doctor in Business Administration DBA",
+              "url": "https://www.glos.ac.uk/courses/course/dba-doctorate-in-business-administration/"
+            }
+          ]
+        }
+      ],
+      "fit": "具管理背景，希望深化組織策略、領導實踐及研究能力的人。",
+      "url": "https://othm.org.uk/qualification/othm-level-8-diploma-in-strategic-management-and-leadership-practice",
+      "pdf": "https://othm.org.uk/docs/qualifications/othm-level-8-diploma-in-strategic-management-and-leadership-practice/specification_files/othm_level_8_diploma_in_strategic_management_and_leadership_practice_spec_2021_02docx_1_2025-04-23_15-25.pdf",
+      "checked": "2026-12-12",
+      "notes": [],
+      "entryOriginal": "To be considered eligible for this qualification, applicants will need to meet all of the following \ncriteria \n●​ provide proof of a relevant postgraduate degree  \n●​ hold a Master’s degree or equivalent qualification in a business-related subject \n●​ have a minimum of 3 years’ relevant work experience \n●​ must hold/have held a position at senior management level which is capable of \nsupporting the achievement of the programme learning outcomes, including the \nprofessional research project.  \n \nEnglish requirements  \nIf English is not your first language, either evidence that the master’s degree was taught \nmainly or entirely in English, a minimum TOEFL score of 101 or a minimum IELTS score of \n6.5, or an equivalent English language qualification. \n \nSelection \nThe OTHM approved Centre must ensure that learners are enrolled with integrity.   \nEntry to the qualification will be considered on the basis of  \n●​ an up-to-date and comprehensive CV \n●​ submission of a personal statement and  \n●​ centre interview to assess suitability and potential to achieve \n●​ details of 2 referees or 2 references, one of which should ideally be an academic \nreference \n●​ ability to demonstrate appropriate links to the practice the proposed research refers \nto."
+    }
+  ]
+}
