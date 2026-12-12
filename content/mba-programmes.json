@@ -1,0 +1,660 @@
+{
+ "slug": "mba-programmes",
+ "path": "/zh/services/mba-programmes/",
+ "name": "MBA留學",
+ "titleZh": "MBA留學｜英國一年制與美國兩年制 MBA 學費、獎學金、畢業簽證比較｜海外督導 OTC",
+ "summaryZh": "英國、美國、歐洲及亞洲 MBA 比較：帝國理工、倫敦商學院、牛津、劍橋、華威、曼徹斯特、愛丁堡、福斯特、泰珀、斯特恩、INSEAD、科大、新加坡國大學費、學制、獎學金，以及英國畢業生簽證和美國理工延長。",
+ "shareImageZh": "/assets/social/mba-programmes-share-20261212.png",
+ "socialImageVersion": "v=20261212-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "MBA留學",
+ "checked": "2026-12-12",
+ "programmes": [
+  {
+   "id": "mba-1v2",
+   "subject": "base",
+   "region": "OTC 整理",
+   "code": "一年兩年",
+   "title": "學制差異",
+   "badge": "先想清楚",
+   "url": "",
+   "internal": "",
+   "intro": "英國、歐洲多是一年制，讀完快、少一年收入損失；美國多是兩年制，中間有暑期實習，留美找工作機會較多。",
+   "duration": "—",
+   "background": "看職涯目標",
+   "language": "—",
+   "deadline": "先定想在哪裡工作",
+   "details": [
+    [
+     "一年制",
+     "學費、生活費少一年，回職場快；但沒有完整暑期實習。"
+    ],
+    [
+     "兩年制",
+     "第一年暑假可實習，很多人靠實習拿到全職聘書；總成本高、多離開職場一年。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "mba-ukgv",
+   "subject": "base",
+   "region": "英國",
+   "code": "畢業簽證",
+   "title": "Graduate",
+   "badge": "18 個月",
+   "url": "https://www.bath.ac.uk/announcements/upcoming-changes-affecting-the-student-visa-and-graduate-visa/",
+   "internal": "",
+   "intro": "2027 年 1 月 1 日起申請的英國畢業生簽證，學士、碩士畢業生由兩年縮為 18 個月，不用雇主擔保；之後要留英須轉技術工作簽證。",
+   "duration": "—",
+   "background": "碩士畢業即可申請",
+   "language": "—",
+   "deadline": "2027 年起 18 個月",
+   "details": [
+    [
+     "改動",
+     "2027 年 1 月 1 日或之後申請者獲 18 個月；之前申請仍為兩年；博士仍為三年。"
+    ],
+    [
+     "之後",
+     "須拿到持擔保執照雇主的聘書，轉技術工作簽證。"
+    ]
+   ],
+   "sources": [
+    [
+     "巴斯大學：學生及畢業生簽證改動",
+     "https://www.bath.ac.uk/announcements/upcoming-changes-affecting-the-student-visa-and-graduate-visa/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "mba-stem",
+   "subject": "base",
+   "region": "美國",
+   "code": "理工延長",
+   "title": "STEM OPT",
+   "badge": "最長 36 個月",
+   "url": "https://www.uwb.edu/international-student-services/f-1-benefits/practical-training/stem-opt-extension",
+   "internal": "",
+   "intro": "美國理工認證學位畢業生，除一般 12 個月實習工作許可外，可再申請 24 個月延長，合共最長 36 個月，多幾次抽工作簽證的機會。",
+   "duration": "—",
+   "background": "須完成理工認證課程",
+   "language": "—",
+   "deadline": "畢業後申請",
+   "details": [
+    [
+     "規則",
+     "理工認證學位可在 12 個月後再延長 24 個月；雇主須參加電子核實系統，每週工作逾 20 小時。"
+    ],
+    [
+     "例子",
+     "華盛頓大學福斯特學院的管理科學選項，完成指定 16 學分即屬理工認證。"
+    ]
+   ],
+   "sources": [
+    [
+     "華盛頓大學：理工延長說明",
+     "https://www.uwb.edu/international-student-services/f-1-benefits/practical-training/stem-opt-extension"
+    ],
+    [
+     "福斯特學院：管理科學選項",
+     "https://foster.uw.edu/academics/degree-programs/full-time-mba/curriculum/stem-designated-mba-management-science-degree-option"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "mba-calc",
+   "subject": "base",
+   "region": "OTC 計算",
+   "code": "帝國對福斯",
+   "title": "獎學金後",
+   "badge": "例子",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/full-time-mba/",
+   "internal": "",
+   "intro": "以帝國理工學費 £78,000 拿兩成獎學金，約付 £62,400；福斯特兩年非本州學費約 US$119,148，拿 45% 獎學金後約 US$65,530。學費接近，但福斯特多一年生活費和收入損失。",
+   "duration": "—",
+   "background": "按官網學費計",
+   "language": "—",
+   "deadline": "2026 入學",
+   "details": [
+    [
+     "帝國",
+     "2026 入學學費 £78,000，八折約 £62,400。"
+    ],
+    [
+     "福斯特",
+     "2025-26 非本州學費及雜費每年 US$59,574，兩年 US$119,148；55% 約 US$65,530。2026-27 學費將另行公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "帝國理工：全日制 MBA",
+     "https://www.imperial.ac.uk/study/courses/postgraduate-taught/full-time-mba/"
+    ],
+    [
+     "福斯特：學費",
+     "https://www.foster.washington.edu/academics/degree-programs/full-time-mba/tuition-and-fees"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-imperial",
+   "subject": "uk",
+   "region": "倫敦",
+   "code": "帝國理工",
+   "title": "Imperial MBA",
+   "badge": "QS 第 2",
+   "url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/full-time-mba/",
+   "internal": "",
+   "intro": "帝國理工學院 Imperial College London，QS 2027 並列第 2。全日制 MBA 12 個月，9 月開課。",
+   "duration": "£78,000（2026）",
+   "background": "2:2 學位＋3 年全職經驗",
+   "language": "須 GMAT／GRE",
+   "deadline": "12 個月",
+   "details": [
+    [
+     "學費",
+     "2026 入學 £78,000；延長實習版 £79,500。"
+    ],
+    [
+     "要求",
+     "2:2 學位或認可專業資格，加三年連續全職相關經驗；須提交 GMAT／GRE。"
+    ]
+   ],
+   "sources": [
+    [
+     "帝國理工：全日制 MBA",
+     "https://www.imperial.ac.uk/study/courses/postgraduate-taught/full-time-mba/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-lbs",
+   "subject": "uk",
+   "region": "倫敦",
+   "code": "倫敦商學",
+   "title": "LBS MBA",
+   "badge": "商學專門",
+   "url": "https://www.london.edu/programmes/mba/feesandfinancing.html",
+   "internal": "",
+   "intro": "倫敦商學院 London Business School（商學院專門，不參加綜合排名）。MBA 15–21 個月，可選畢業時間。",
+   "duration": "£123,950（2026）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "15–21 個月",
+   "details": [
+    [
+     "學費",
+     "2026 入學 £123,950，涵蓋整個課程；另學生會費 £400。"
+    ],
+    [
+     "一年制",
+     "另有一年制 MBA，2026 學費 £77,950，限已有管理碩士者。"
+    ]
+   ],
+   "sources": [
+    [
+     "倫敦商學院：MBA 學費",
+     "https://www.london.edu/programmes/mba/feesandfinancing.html"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-oxford",
+   "subject": "uk",
+   "region": "牛津",
+   "code": "牛津賽德",
+   "title": "Oxford MBA",
+   "badge": "QS 第 4",
+   "url": "https://www.sbs.ox.ac.uk/MBA",
+   "internal": "",
+   "intro": "牛津大學賽德商學院 Saïd Business School, University of Oxford，QS 2027 第 4。一年制，所有學生須加入書院。",
+   "duration": "學費以官網為準",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "一年制",
+   "details": [
+    [
+     "學制",
+     "一年密集課程；申請分多輪，2027 入學第 3 輪截止 2026 年 12 月 11 日。"
+    ]
+   ],
+   "sources": [
+    [
+     "牛津賽德：MBA",
+     "https://www.sbs.ox.ac.uk/MBA"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-cambridge",
+   "subject": "uk",
+   "region": "劍橋",
+   "code": "劍橋賈吉",
+   "title": "Cambridge MBA",
+   "badge": "QS 第 6",
+   "url": "https://www.jbs.cam.ac.uk/programmes/mba/funding-your-mba/scholarships-funding/",
+   "internal": "",
+   "intro": "劍橋大學賈吉商學院 Cambridge Judge Business School，QS 2027 第 6。一年制 MBA。",
+   "duration": "£80,000（2026）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "一年制",
+   "details": [
+    [
+     "學費",
+     "2026 年 9 月入學 £80,000；申請費 £165；2026/27 生活費估計 £19,860。"
+    ],
+    [
+     "就業",
+     "2026 就業報告：平均底薪 £71,216，82% 畢業四個月內獲聘。"
+    ]
+   ],
+   "sources": [
+    [
+     "劍橋賈吉：學費",
+     "https://www.jbs.cam.ac.uk/programmes/mba/funding-your-mba/scholarships-funding/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-warwick",
+   "subject": "uk",
+   "region": "考文垂",
+   "code": "華威商學",
+   "title": "Warwick MBA",
+   "badge": "QS 第 68",
+   "url": "https://www.wbs.ac.uk/courses/mba/full-time/",
+   "internal": "",
+   "intro": "華威大學商學院 Warwick Business School, University of Warwick，QS 2027 並列第 68。12 或 16 個月。",
+   "duration": "£62,500（12 個月）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "12／16 個月",
+   "details": [
+    [
+     "學費",
+     "12 個月 £62,500；16 個月 £63,750。"
+    ],
+    [
+     "獎學金",
+     "可獲學費 10%–50% 獎學金。"
+    ]
+   ],
+   "sources": [
+    [
+     "華威商學院：全日制 MBA",
+     "https://www.wbs.ac.uk/courses/mba/full-time/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-manchester",
+   "subject": "uk",
+   "region": "曼徹斯特",
+   "code": "曼徹商學",
+   "title": "Manchester MBA",
+   "badge": "QS 第 40",
+   "url": "https://alliancembs.manchester.ac.uk/study/mba/full-time-mba/fees-funding",
+   "internal": "",
+   "intro": "曼徹斯特大學聯盟商學院 Alliance Manchester Business School，QS 2027 並列第 40。15 或 18 個月，學費相同。",
+   "duration": "£51,500",
+   "background": "至少 3 年經驗",
+   "language": "GMAT／GRE 或校內測試",
+   "deadline": "15／18 個月",
+   "details": [
+    [
+     "學費",
+     "不論 15 或 18 個月，學費 £51,500。"
+    ],
+    [
+     "獎學金",
+     "只可用一項折扣或獎學金，不可疊加。"
+    ]
+   ],
+   "sources": [
+    [
+     "曼徹斯特聯盟商學院：學費",
+     "https://alliancembs.manchester.ac.uk/study/mba/full-time-mba/fees-funding"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-edinburgh",
+   "subject": "uk",
+   "region": "愛丁堡",
+   "code": "愛丁堡商",
+   "title": "Edinburgh MBA",
+   "badge": "QS 第 35",
+   "url": "https://www.business-school.ed.ac.uk/index.php/mba/full-time/fees-living-expenses",
+   "internal": "",
+   "intro": "愛丁堡大學商學院 University of Edinburgh Business School，QS 2027 第 35。全日制 MBA，英國頂尖大學中學費較低。",
+   "duration": "£45,410（2026）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "一年制",
+   "details": [
+    [
+     "學費",
+     "2026 入學本地及國際生同為 £45,410（含或不含交換）。"
+    ]
+   ],
+   "sources": [
+    [
+     "愛丁堡商學院：學費",
+     "https://www.business-school.ed.ac.uk/index.php/mba/full-time/fees-living-expenses"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-foster",
+   "subject": "us",
+   "region": "西雅圖",
+   "code": "福斯特",
+   "title": "Foster MBA",
+   "badge": "QS 第 92",
+   "url": "https://www.foster.washington.edu/academics/degree-programs/full-time-mba/tuition-and-fees",
+   "internal": "",
+   "intro": "華盛頓大學福斯特商學院 Foster School of Business, University of Washington，QS 2027 並列第 92。兩年制，西雅圖科技業雇主集中。",
+   "duration": "US$59,574／年",
+   "background": "可免 GMAT（另交資格說明）",
+   "language": "見官網",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2025-26 非本州及國際生每年 US$59,574，兩年 US$119,148；入學後兩年學費不變。"
+    ],
+    [
+     "理工",
+     "選讀管理科學選項可得理工認證，實習工作許可最長 36 個月。"
+    ]
+   ],
+   "sources": [
+    [
+     "福斯特：學費",
+     "https://www.foster.washington.edu/academics/degree-programs/full-time-mba/tuition-and-fees"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-tepper",
+   "subject": "us",
+   "region": "匹茲堡",
+   "code": "卡內基梅",
+   "title": "Tepper MBA",
+   "badge": "理工認證",
+   "url": "https://www.cmu.edu/tepper/programs/mba/full-time",
+   "internal": "",
+   "intro": "卡內基梅隆大學泰珀商學院 Tepper School of Business, Carnegie Mellon University。兩年制，整個 MBA 為理工認證。",
+   "duration": "US$84,186（首年）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 首年學費 US$84,186（第三方整理）；連生活費估計約 US$120,798。"
+    ],
+    [
+     "理工",
+     "全課程理工認證，可申請 24 個月延長實習。"
+    ]
+   ],
+   "sources": [
+    [
+     "泰珀：全日制 MBA",
+     "https://www.cmu.edu/tepper/programs/mba/full-time"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-stern",
+   "subject": "us",
+   "region": "紐約",
+   "code": "紐約斯特",
+   "title": "Stern MBA",
+   "badge": "紐約金融",
+   "url": "https://www.stern.nyu.edu/portal-partners/financial-aid/cost-attendance/full-time/mba1.md",
+   "internal": "",
+   "intro": "紐約大學斯特恩商學院 NYU Stern School of Business。兩年制，鄰近華爾街，金融科技求職方便。",
+   "duration": "US$92,658（首年）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 第一年學費 US$92,658，另迎新費 US$2,040。"
+    ],
+    [
+     "獎學金",
+     "全日制錄取者自動考慮部分至全額獎學金。"
+    ]
+   ],
+   "sources": [
+    [
+     "斯特恩：學費及開支",
+     "https://www.stern.nyu.edu/portal-partners/financial-aid/cost-attendance/full-time/mba1.md"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "as-insead",
+   "subject": "asia",
+   "region": "楓丹白露",
+   "code": "歐洲工商",
+   "title": "INSEAD MBA",
+   "badge": "一年制",
+   "url": "https://www.insead.edu/master-programmes/master-business-administration/financing",
+   "internal": "",
+   "intro": "歐洲工商管理學院 INSEAD（商學院專門），法國楓丹白露及新加坡雙校區，約 10 個月。",
+   "duration": "€109,860（2026）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "約 10 個月",
+   "details": [
+    [
+     "學費",
+     "2026 年 8 月入學 €109,860，分期付款；2027 年 8 月入學 €112,603。"
+    ]
+   ],
+   "sources": [
+    [
+     "INSEAD：學費",
+     "https://www.insead.edu/master-programmes/master-business-administration/financing"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "as-hkust",
+   "subject": "asia",
+   "region": "香港",
+   "code": "香港科大",
+   "title": "HKUST MBA",
+   "badge": "QS 第 33",
+   "url": "https://mba.ust.hk/full-time-financing",
+   "internal": "",
+   "intro": "香港科技大學 The Hong Kong University of Science and Technology，QS 2027 第 33。全日制 12 或 16 個月。",
+   "duration": "HK$600,000",
+   "background": "2 年工作經驗＋GMAT／GRE",
+   "language": "見官網",
+   "deadline": "12／16 個月",
+   "details": [
+    [
+     "學費",
+     "2026 入學 HK$600,000；接受錄取時付不退還訂金 HK$65,000。"
+    ],
+    [
+     "要求",
+     "全日制要兩年工作經驗及 GMAT 或 GRE。"
+    ]
+   ],
+   "sources": [
+    [
+     "科大：全日制 MBA 費用",
+     "https://mba.ust.hk/full-time-financing"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "as-nus",
+   "subject": "asia",
+   "region": "新加坡",
+   "code": "新加坡國",
+   "title": "NUS MBA",
+   "badge": "QS 第 10",
+   "url": "https://mba.nus.edu.sg/admissions-and-funding",
+   "internal": "",
+   "intro": "新加坡國立大學 National University of Singapore，QS 2027 第 10。全日制約 17 個月。",
+   "duration": "S$99,953（含稅）",
+   "background": "學士＋2 年經驗",
+   "language": "見官網",
+   "deadline": "約 17 個月",
+   "details": [
+    [
+     "學費",
+     "2026 年 8 月入學 S$91,700（未含消費稅），含稅 S$99,953。"
+    ],
+    [
+     "要求",
+     "學士學位，加最少兩年學士後全職經驗。"
+    ]
+   ],
+   "sources": [
+    [
+     "新加坡國大：MBA 入學及費用",
+     "https://mba.nus.edu.sg/admissions-and-funding"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "svc-assess",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "免費評估",
+   "title": "選校比較",
+   "badge": "免費",
+   "url": "",
+   "internal": "",
+   "intro": "把錄取通知、獎學金、目標行業及想留哪個國家發來，OTC 免費幫你算總成本和簽證時間，比較哪一間划算。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "收到錄取即可",
+   "details": [
+    [
+     "內容",
+     "學費、獎學金、生活費、收入損失及畢業後簽證時間一併計算。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "svc-interview",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "面試輔導",
+   "title": "MBA面試",
+   "badge": "模擬面試",
+   "url": "",
+   "internal": "/zh/services/university-interview-coaching/",
+   "intro": "MBA 面試及錄影面試：按學校題型模擬，逐題改答案結構和英文表達。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "收到面試通知即可",
+   "details": [
+    [
+     "內容",
+     "行為題、職涯目標、為何選本校；錄影面試限時練習。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "svc-apply",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "申請代辦",
+   "title": "簽約免費",
+   "badge": "英澳紐愛",
+   "url": "",
+   "internal": "",
+   "intro": "英國（牛劍及倫敦頂尖名校除外）、澳洲、紐西蘭、愛爾蘭院校及美國簽約學校免代辦費；其他院校申請代辦費 ¥2,800 五所。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "按各校截止",
+   "details": [
+    [
+     "範圍",
+     "簽約院校免代辦費；無佣金院校 ¥2,800（可付等值港幣／台幣）五所，含文書。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  }
+ ],
+ "guide": [
+  {
+   "id": "g-check",
+   "tab": "check",
+   "title": "先問三件事",
+   "desc": "<p><b>想在哪裡工作：</b>留英、留美還是回亞洲，決定一年制或兩年制。</p><p><b>總成本：</b>學費減獎學金，加生活費和離職收入損失。</p><p><b>簽證：</b>英國畢業生簽證 2027 年起 18 個月；美國理工認證可延長實習工作許可。</p>"
+  },
+  {
+   "id": "g-apply",
+   "tab": "apply",
+   "title": "手上有兩個錄取",
+   "desc": "<ol><li>把兩邊獎學金折算成實付學費。</li><li>加上生活費和少賺的薪水。</li><li>確認回覆錄取及付訂金期限。</li><li>可禮貌地用另一間的獎學金向首選學校查詢能否調整，結果以學校為準。</li></ol>"
+  },
+  {
+   "id": "g-fee",
+   "tab": "fee",
+   "title": "費用服務",
+   "desc": "<p>選校比較免費評估；英國（牛劍及倫敦頂尖名校除外）、澳洲、紐西蘭、愛爾蘭及美國簽約院校免代辦費；無佣金院校 ¥2,800 五所。院校申請費、學費、簽證費另付。</p>"
+  }
+ ]
+}

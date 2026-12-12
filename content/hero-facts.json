@@ -2493,6 +2493,38 @@
    "note": "CIP 47.0607 在名單內"
   }
  ],
+ "/zh/services/mba-programmes": [
+  {
+   "label": "先算帳",
+   "value": "4 項",
+   "note": "學制・簽證・獎學金",
+   "href": "#mba-1v2"
+  },
+  {
+   "label": "英國",
+   "value": "7 校",
+   "note": "一年制為主",
+   "href": "#uk-imperial"
+  },
+  {
+   "label": "美國",
+   "value": "3 校",
+   "note": "兩年制・理工延長",
+   "href": "#us-foster"
+  },
+  {
+   "label": "歐亞",
+   "value": "3 校",
+   "note": "INSEAD・科大・國大",
+   "href": "#as-insead"
+  },
+  {
+   "label": "OTC服務",
+   "value": "免費評估",
+   "note": "選校比較・面試",
+   "href": "#svc-assess"
+  }
+ ],
  "/zh/services/hk-dse-pathways": [
   {
    "label": "先搞清",
