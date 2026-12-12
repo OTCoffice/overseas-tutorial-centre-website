@@ -1060,6 +1060,30 @@
    "sources": [],
    "fund": "na",
    "status": "check"
+  },
+  {
+   "id": "svc-interview",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "面試輔導",
+   "title": "模擬面試",
+   "badge": "聯招面試",
+   "url": "",
+   "internal": "/zh/services/university-interview-coaching/",
+   "intro": "聯招及非聯招面試、海外大學面試：按目標課程官網出題，一對一模擬，逐題改答案結構和英文表達。",
+   "duration": "—",
+   "background": "按課程出題",
+   "language": "中英文面試",
+   "deadline": "收到面試通知即可開始",
+   "details": [
+    [
+     "內容",
+     "先讀目標課程官網，按課程內容設計模擬題；模擬後逐題回饋，再做第二輪。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
   }
  ],
  "guide": [
