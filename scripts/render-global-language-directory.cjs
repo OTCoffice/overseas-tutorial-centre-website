@@ -48,6 +48,7 @@ function japanSchoolCards(body) {
 function write(route,title,description,body,slug,share={}){const file=path.join(root,route,'index.html');fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,pageShell({title,current:'services',lang:'zh-Hant',locale:'zh',path:route,image:slug==='alliance'?'/assets/social/language-school-alliance-share-20261208.png':'/assets/language-'+slug+'-20260930.png',imageWidth:1200,imageHeight:slug==='alliance'?600:630,imageAlt:title,description,body:css+body,...share}).replace(/[ \t]+$/gm,''));entries.push({type:'Page',title,url:route,desc:description})}
 for(const c of selectedData){
  if(c.slug==='new-zealand')continue; // card page: content/new-zealand-language-schools.cjs (render-herald)
+ if(c.slug==='singapore')continue; // card page: content/singapore-language-schools.cjs (render-herald)
  if(c.slug==='canada'){entries.push(...require('../content/canada-language-directory.cjs')());continue;}
  if(c.slug==='south-korea'){entries.push(...require('../content/korea-language-directory.cjs')());continue;}
  const regions=[...new Set(c.schools.map(s=>s.region))],types=[...new Set(c.schools.map(s=>s.type))];
