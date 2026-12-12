@@ -3,7 +3,7 @@
  "name": "英國插班",
  "titleZh": "英國插班｜Top-up 本科最後一年、3+1／2+2、專科與 HND 升英國學士｜海外督導 OTC",
  "summaryZh": "英國插班（Top-up）：QS 前 200 基本沒有最後一年插班；按商科、會計金融、計算機、傳媒設計、工程、健康社工、旅遊酒店列出接受 Level 5／6 入學的英國大學，含 QS 排名、學費、學分與雅思要求，申請代辦免費。",
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "shareImageZh": "/assets/social/uk-top-up-share-20261206.png",
  "socialImageVersion": "v=20261206-us-style",
  "socialImageWidth": 1200,
@@ -122,6 +122,26 @@
   [
    "Oxford Brookes：International Hospitality and Tourism Management (Final Year Entry)",
    "https://www.brookes.ac.uk/courses/undergraduate/intl-hospitality-and-tourism-management-top-up"
+  ],
+  [
+   "Huddersfield：Chemistry (Top-up) BSc(Hons)",
+   "https://courses.hud.ac.uk/2026-27/full-time/undergraduate/chemistry-top-up-bsc-hons"
+  ],
+  [
+   "Huddersfield：Pharmaceutical Chemistry (Top-up) BSc(Hons)",
+   "https://courses.hud.ac.uk/2026-27/undergraduate/pharmaceutical-chemistry-top-up-bsc-hons/"
+  ],
+  [
+   "Huddersfield：Biology (Biomedical and Molecular) (Top-up)",
+   "https://courses.hud.ac.uk/2026-27/undergraduate/biology-biomedical-and-molecular-top-up-bsc-hons/"
+  ],
+  [
+   "Keele：Medical Sciences (Top-up degree) BSc",
+   "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/medicalsciencestop-up/"
+  ],
+  [
+   "LSBU：Chemical Engineering (Top Up) BEng",
+   "https://www.lsbu.ac.uk/study/course-finder/beng-hons-chemical-engineering-top-up"
   ]
  ],
  "groups": [
@@ -168,6 +188,13 @@
    "heroNote": "看 HND／均分"
   },
   {
+   "id": "sci",
+   "label": "化學生科",
+   "desc": "化學、藥物化學、生物醫學、化工插班",
+   "anchor": "sec-sci",
+   "heroNote": "雅思 6.0–6.5"
+  },
+  {
    "id": "health",
    "label": "健康社工",
    "desc": "健康與社會照護插班",
@@ -204,6 +231,7 @@
    "電腦資訊",
    "傳媒設計",
    "工程",
+   "化學生科",
    "健康社工",
    "旅遊酒店",
    "語言過渡",
@@ -211,7 +239,7 @@
   ],
   "title": "英國插班",
   "subtitle": "先按學生情況看路線，再按專業看可插班的英國院校。",
-  "search": "搜尋 會計、設計、倫敦",
+  "search": "搜尋 會計、化學、倫敦",
   "tip": "插班錄取看學分對接，不看排名；學費與要求以入學年度官網為準。"
  },
  "cards": [
@@ -681,6 +709,96 @@
      "href": "https://www.northampton.ac.uk/courses/engineering-topup-bsc-hons/"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Northampton：Engineering (Top-Up) BSc</p><p>一年全日制工程插班，涵蓋電子與機械系統設計；國際生全日制學費 £18,500；本科國際生語言要求雅思 6.0（各項 5.5）。</p><p class=\"cd-source\">核對：2026-12-06。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.northampton.ac.uk/courses/engineering-topup-bsc-hons/\" target=\"_blank\" rel=\"noopener\">Northampton：Engineering (Top-Up) BSc</a></li></ul>"
+   }
+  ],
+  [
+   "化學生科",
+   "化學插班",
+   "哈德斯菲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哈德斯菲爾德大學 <i>University of Huddersfield</i></span><span class=\"ap-qs\">QS 2027 #=521</span></p><p class=\"ap-en\">Chemistry (Top-up) BSc (Hons)</p><div class=\"ap-tags\"><span>哈德斯菲爾德</span><span>1 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哈德斯菲爾德（約克郡）</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">約 £17,600／年（同校理科插班 2026/27；本課程頁未列，以官網為準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">化學 HND 或高等教育文憑，平均分至少 60%；或化學學位已修 240 學分（含 Level 5 至少 120 學分），平均 60%</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項不低於 6.0）；托福見官網</dd><dt>核心課</dt><dd>無機、有機、物理化學三</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>大專讀化學、應用化學、分析檢驗類，想一年拿學士的學生。</p>",
+   {
+    "group": "sci",
+    "chips": [
+     "哈德斯菲爾德",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.hud.ac.uk/2026-27/full-time/undergraduate/chemistry-top-up-bsc-hons"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Huddersfield：Chemistry (Top-up) BSc (Hons)</p><p>2026 年 9 月 21 日開學，一年全日制；個別審核。典型要求為化學 HND／DipHE 平均 60%，或化學學位 240 學分（含 Level 5 至少 120 學分）平均 60%。雅思 6.5，各項不低於 6.0。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://courses.hud.ac.uk/2026-27/full-time/undergraduate/chemistry-top-up-bsc-hons\" target=\"_blank\" rel=\"noopener\">University of Huddersfield：Chemistry (Top-up) BSc (Hons)</a></li></ul>"
+   }
+  ],
+  [
+   "化學生科",
+   "藥化插班",
+   "哈德斯菲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哈德斯菲爾德大學 <i>University of Huddersfield</i></span><span class=\"ap-qs\">QS 2027 #=521</span></p><p class=\"ap-en\">Pharmaceutical Chemistry (Top-up) BSc (Hons)</p><div class=\"ap-tags\"><span>分析毒理</span><span>1 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哈德斯菲爾德（約克郡）</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,600／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">藥物化學、藥學或相關 HND／高等教育文憑，平均分至少 60%；或相關學位 240 學分、每科 40% 以上、平均 60%</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項不低於 6.0）；托福見官網</dd><dt>課程</dt><dd>分離科學與毒理分析、光譜與分析技術、藥劑與給藥</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>讀分析檢驗、藥品檢測、藥學類專科，想往藥企、質檢方向走的學生。</p>",
+   {
+    "group": "sci",
+    "chips": [
+     "分析毒理",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.hud.ac.uk/2026-27/undergraduate/pharmaceutical-chemistry-top-up-bsc-hons/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Huddersfield：Pharmaceutical Chemistry (Top-up) BSc (Hons)</p><p>國際生學費 £17,600／年（2026/27），一年全日制，2026 年 9 月 21 日開學。授課內容包括分離科學與毒理分析、光譜與分析技術、藥劑與給藥、合成與反應機理、中樞神經疾病與癌症藥理；非英語母語學生須修英語模組。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://courses.hud.ac.uk/2026-27/undergraduate/pharmaceutical-chemistry-top-up-bsc-hons/\" target=\"_blank\" rel=\"noopener\">University of Huddersfield：Pharmaceutical Chemistry (Top-up) BSc (Hons)</a></li></ul>"
+   }
+  ],
+  [
+   "化學生科",
+   "生醫插班",
+   "哈德斯菲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哈德斯菲爾德大學 <i>University of Huddersfield</i></span><span class=\"ap-qs\">QS 2027 #=521</span></p><p class=\"ap-en\">Biology (Biomedical and Molecular) (Top-up) BSc (Hons)</p><div class=\"ap-tags\"><span>生物醫學</span><span>1 年</span><span>合作院校</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哈德斯菲爾德（約克郡）</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£17,600／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">前段學業達一等水平，學分相當 HND／DipHE；通常經海外合作院校銜接</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項不低於 6.0）；托福見官網</dd><dt>課程</dt><dd>免疫與感染、細胞病理與臨床生化、研究項目</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>生物、生物技術、醫學檢驗類專科，成績好的學生。</p>",
+   {
+    "group": "sci",
+    "chips": [
+     "生物醫學",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.hud.ac.uk/2026-27/undergraduate/biology-biomedical-and-molecular-top-up-bsc-hons/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Huddersfield：Biology (Biomedical and Molecular) (Top-up) BSc (Hons)</p><p>國際生學費 £17,600／年（2026/27）。要求前段學業達一等水平、學分相當 DipHE／HND（各 120 學分），一般透過與海外院校的銜接協議入學；入學年 12 月 31 日前須年滿 18 歲。雅思 6.5，各項不低於 6.0。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://courses.hud.ac.uk/2026-27/undergraduate/biology-biomedical-and-molecular-top-up-bsc-hons/\" target=\"_blank\" rel=\"noopener\">University of Huddersfield：Biology (Biomedical and Molecular) (Top-up) BSc (Hons)</a></li></ul>"
+   }
+  ],
+  [
+   "化學生科",
+   "醫科插班",
+   "基爾大學",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">基爾大學 <i>Keele University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Medical Sciences (Top-up degree) BSc (Hons)</p><div class=\"ap-tags\"><span>臨床病理</span><span>1 年</span><span>9 月開學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐卡斯爾安德萊姆（斯塔福郡）</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">£18,200／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關 HND 達 Merit；或相關基礎學位、本科 Level 5 平均 50% 以上；或國際同等學歷</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（第三方資料；學校本科通用 6.0、各項 5.5）；托福見官網</dd><dt>課程</dt><dd>血液學、臨床生化、醫學免疫</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>生物、醫學檢驗類專科，想讀醫學科學方向的學生。</p>",
+   {
+    "group": "sci",
+    "chips": [
+     "臨床病理",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/medicalsciencestop-up/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Keele University：Medical Sciences (Top-up degree) BSc (Hons)</p><p>課程規格書列國際生學費 2026/27 為 £18,200。為修畢生物科學 HND、FdSc 或同等資歷的本地及國際生而設，涵蓋血液學、臨床生化、醫學免疫等病理學科。入學要求：相關 HND Merit 以上，或相關基礎學位／Level 5 平均 50% 以上，或國際同等學歷。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.keele.ac.uk/study/undergraduate/undergraduatecourses/medicalsciencestop-up/\" target=\"_blank\" rel=\"noopener\">Keele University：Medical Sciences (Top-up degree) BSc (Hons)</a></li></ul>"
+   }
+  ],
+  [
+   "化學生科",
+   "化工插班",
+   "倫敦南岸",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Chemical Engineering (Top Up) BEng (Hons)</p><div class=\"ap-tags\"><span>倫敦</span><span>1 年</span><span>工程方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦（南華克校區）</dd><dt>學制</dt><dd>1 年（Level 6）</dd><dt>國際生學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學過化工本科前兩年同等內容，或相關 HND</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（各項 5.5）；托福 80</dd><dt>銜接</dt><dd>可轉碩士或讀化工類理學碩士</dd></dl></div><p class=\"ap-hl\"><b>適合誰：</b>化工、化學工程技術類專科，想留在倫敦讀工科的學生。</p>",
+   {
+    "group": "sci",
+    "chips": [
+     "倫敦",
+     "1 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lsbu.ac.uk/study/course-finder/beng-hons-chemical-engineering-top-up"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · London South Bank University：Chemical Engineering (Top Up) BEng (Hons)</p><p>2026 年 9 月開學，一年全日制，修讀化學工程學士第三年課程。國際生須具備相當於完成化學工程學士前兩年的知識與能力；英語要求雅思 6.0（各項 5.5）或托福 80。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；學費與要求以入學年度官網為準。</p><ul><li><a href=\"https://www.lsbu.ac.uk/study/course-finder/beng-hons-chemical-engineering-top-up\" target=\"_blank\" rel=\"noopener\">London South Bank University：Chemical Engineering (Top Up) BEng (Hons)</a></li></ul>"
    }
   ],
   [
