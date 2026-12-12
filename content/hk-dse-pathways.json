@@ -1,0 +1,1085 @@
+{
+ "slug": "hk-dse-pathways",
+ "path": "/zh/services/hk-dse-pathways/",
+ "name": "DSE升學",
+ "titleZh": "DSE升學｜文憑試計分、3322 門檻、溫書分配與英國澳洲直入要求｜海外督導 OTC",
+ "summaryZh": "香港文憑試（DSE）考生升學全覽：最佳五科計分、3322 門檻、自資及副學士後備，英國、澳洲、愛爾蘭大學接受文憑試的分數要求，預科路線及溫書時間分配。",
+ "shareImageZh": "/assets/social/hk-dse-pathways-share-20261212.png",
+ "socialImageVersion": "v=20261212-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "DSE升學",
+ "checked": "2026-12-12",
+ "programmes": [
+  {
+   "id": "dse-score",
+   "subject": "base",
+   "region": "香港",
+   "code": "計分方法",
+   "title": "五／六科",
+   "badge": "先讀懂",
+   "url": "https://www.scifac.hku.hk/prospective/ug/admissions",
+   "internal": "",
+   "intro": "港校多用最佳五科或六科計分，各校換算不同：港大把 5、5*、5** 換成 5.5、7、8.5 分，阿德萊德大學則用 5、5.5、6。同一份成績在不同學校分數不一樣。",
+   "duration": "—",
+   "background": "最佳五科／六科",
+   "language": "英文計一科",
+   "deadline": "各課程公式不同",
+   "details": [
+    [
+     "港大換算",
+     "港大理學院頁面列出：第 1 至 4 級為 1–4 分，第 5 級 5.5 分、5* 為 7 分、5** 為 8.5 分。"
+    ],
+    [
+     "城大公式",
+     "城大 2027 聯招表格列出部分課程以「最佳五科（須含數學）」計分。"
+    ],
+    [
+     "提醒",
+     "比較收生分數時，要用該校自己的換算法重新計自己的分數。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大理學院：收生要求",
+     "https://www.scifac.hku.hk/prospective/ug/admissions"
+    ],
+    [
+     "城大：2027 聯招入學要求及計分",
+     "https://www.cityu.edu.hk/admo/sites/default/files/jupas/entrance_requirements_and_scoring"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "dse-3322",
+   "subject": "base",
+   "region": "香港",
+   "code": "入學門檻",
+   "title": "3322",
+   "badge": "底線",
+   "url": "https://join.ust.hk/admissions/jupas",
+   "internal": "",
+   "intro": "八大資助學位的一般入學要求是中英 3 級、數學 2 級、公社科「達標」、兩個選修 3 級。少一科達標，總分再高也進不了聯招學位。",
+   "duration": "—",
+   "background": "中英3 數2 選修33",
+   "language": "英文 3 級",
+   "deadline": "聯招一年級",
+   "details": [
+    [
+     "科大",
+     "科大聯招頁列明一般要求為 332A33，即中英 3、數 2、公社科達標、兩個選修各 3。"
+    ],
+    [
+     "城大",
+     "城大列出一般入學要求：英文 3、中文 3、數學 2、公社科達標、選修 3、3。"
+    ]
+   ],
+   "sources": [
+    [
+     "科大：聯招入學",
+     "https://join.ust.hk/admissions/jupas"
+    ],
+    [
+     "城大：聯招入學要求",
+     "https://www.cityu.edu.hk/admo/admissions/jupas-admission"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "dse-gap",
+   "subject": "base",
+   "region": "OTC 整理",
+   "code": "分數落差",
+   "title": "25 → 37",
+   "badge": "先定目標",
+   "url": "",
+   "internal": "",
+   "intro": "最佳六科 25 分要升到 37 分，平均每科要升兩級。最快的分數來自弱科由 2 級升上去，強科由 5* 推到 5** 比較難。",
+   "duration": "—",
+   "background": "先保 3322",
+   "language": "英文決定海外選擇",
+   "deadline": "先定目標再分配",
+   "details": [
+    [
+     "做法",
+     "先把每科「現實目標」寫出來，加總看是否達到目標分數；差多少，就從升級最容易的科目補。"
+    ],
+    [
+     "海外升學",
+     "英國、澳洲很多大學只看三個選修或最佳五科，未必需要 37 分，可以同時準備。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hk-jupas",
+   "subject": "hk",
+   "region": "香港",
+   "code": "聯招學位",
+   "title": "JUPAS",
+   "badge": "主線",
+   "url": "https://admission.cuhk.edu.hk/application/jupas/programme-specific-requirements-and-score-calculator/",
+   "internal": "",
+   "intro": "本地學生以文憑試成績經聯招申請八大資助學位。每個課程公佈收生分數及計分公式，選科時要按該課程的公式計分。",
+   "duration": "—",
+   "background": "達 3322＋課程要求",
+   "language": "英文多數 3 級",
+   "deadline": "聯招一年級",
+   "details": [
+    [
+     "計分器",
+     "中大、城大等設有課程計分器，輸入文憑試成績即可按課程公式計分。"
+    ],
+    [
+     "提醒",
+     "預計收生分數只作參考，每年隨考生表現變動。"
+    ]
+   ],
+   "sources": [
+    [
+     "中大：課程要求與計分器",
+     "https://admission.cuhk.edu.hk/application/jupas/programme-specific-requirements-and-score-calculator/"
+    ],
+    [
+     "城大：聯招入學",
+     "https://www.cityu.edu.hk/admo/admissions/jupas-admission"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hk-selffin",
+   "subject": "hk",
+   "region": "香港",
+   "code": "自資學位",
+   "title": "最佳五科",
+   "badge": "後備",
+   "url": "https://adsci.hksyu.edu/programme/admission-and-application",
+   "internal": "",
+   "intro": "自資學位課程收生分數一般比聯招低。例如樹仁應用數據科學學士 2024/25 的平均收生分數為最佳五科 16 分（僅供參考）。",
+   "duration": "—",
+   "background": "按課程公佈",
+   "language": "按課程",
+   "deadline": "一年級",
+   "details": [
+    [
+     "例子",
+     "樹仁大學應用數據科學（榮譽）理學士列出 2024/25 平均分 16 分，按最佳五科計，只作參考。"
+    ]
+   ],
+   "sources": [
+    [
+     "樹仁：應用數據科學收生",
+     "https://adsci.hksyu.edu/programme/admission-and-application"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "hk-asso",
+   "subject": "hk",
+   "region": "香港",
+   "code": "副學士",
+   "title": "銜接海外",
+   "badge": "兩步走",
+   "url": "https://www.ed.ac.uk/studying/international/country/asia/east-asia/hong-kong",
+   "internal": "/zh/asso-hd-university-progression/",
+   "intro": "考不到 3322 也可讀副學士或高級文憑，之後再升本地或海外學位。愛丁堡、謝菲爾德等英國大學會考慮副學士或高級文憑入讀二年級。",
+   "duration": "—",
+   "background": "副學士 GPA",
+   "language": "按課程",
+   "deadline": "二年級（部分）",
+   "details": [
+    [
+     "愛丁堡",
+     "持高級文憑或副學士者可考慮直接入讀部分課程二年級，但人文及社科學院不接受以此高年級入學。"
+    ],
+    [
+     "謝菲爾德",
+     "副學士持有人按表現考慮入讀一年級或二年級。"
+    ]
+   ],
+   "sources": [
+    [
+     "愛丁堡大學：香港入學要求",
+     "https://www.ed.ac.uk/studying/international/country/asia/east-asia/hong-kong"
+    ],
+    [
+     "謝菲爾德大學：香港入學要求",
+     "https://sheffield.ac.uk/international/entry-requirements/hong-kong"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-ucl",
+   "subject": "uk",
+   "region": "倫敦",
+   "code": "倫大學院",
+   "title": "UCL",
+   "badge": "QS 第 8",
+   "url": "https://www.ucl.ac.uk/digital-presence-services/webapps/www/international-country-information.php?country=Hong+Kong",
+   "internal": "",
+   "intro": "倫敦大學學院 University College London，QS 2027 第 8 名。最低門檻相當於 A-Level ABB。",
+   "duration": "學費以官網為準",
+   "background": "英文、數學 5；三選修 5",
+   "language": "英文 5 級",
+   "deadline": "一年級（2026 入學）",
+   "details": [
+    [
+     "最低要求",
+     "相當 A-Level ABB：文憑試英文、數學（必修部分）5 級，三個選修 5 級；個別課程更高。"
+    ]
+   ],
+   "sources": [
+    [
+     "UCL：香港入學要求",
+     "https://www.ucl.ac.uk/digital-presence-services/webapps/www/international-country-information.php?country=Hong+Kong"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-man",
+   "subject": "uk",
+   "region": "曼城",
+   "code": "曼徹斯特",
+   "title": "Manchester",
+   "badge": "QS 第 40",
+   "url": "https://socialsciences.manchester.ac.uk/study/international-students/country-specific-information/asia/",
+   "internal": "",
+   "intro": "曼徹斯特大學 The University of Manchester，QS 2027 第 40 名。社會科學學院列出 ABB＝選修 5、4、4。",
+   "duration": "學費以官網為準",
+   "background": "ABB：選修 544",
+   "language": "英文、數學 4 級",
+   "deadline": "一年級",
+   "details": [
+    [
+     "社會科學學院",
+     "A*AA＝選修 5*、5、5，數學 4、英文 5；AAA＝選修 5、5、4，數學英文 4；ABB＝選修 5、4、4，數學英文 4。"
+    ]
+   ],
+   "sources": [
+    [
+     "曼大社科：亞洲入學要求",
+     "https://socialsciences.manchester.ac.uk/study/international-students/country-specific-information/asia/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-bham",
+   "subject": "uk",
+   "region": "伯明翰",
+   "code": "伯明翰",
+   "title": "Birmingham",
+   "badge": "QS 第 68",
+   "url": "https://birmingham.ac.uk/international/students/country/hong-kong/index-old",
+   "internal": "",
+   "intro": "伯明翰大學 University of Birmingham，QS 2027 並列第 68 名。AAA 相當選修 5、5、5（不計中文及通識）。",
+   "duration": "學費以官網為準",
+   "background": "AAA＝555",
+   "language": "文憑試英文可代雅思",
+   "deadline": "一年級",
+   "details": [
+    [
+     "換算",
+     "A*AA＝5*、5、5；AAA＝5、5、5（不計中文及通識）。"
+    ],
+    [
+     "英文",
+     "文憑試英文可代替雅思等考試，分數按課程。"
+    ]
+   ],
+   "sources": [
+    [
+     "伯明翰大學：香港學生",
+     "https://birmingham.ac.uk/international/students/country/hong-kong/index-old"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-leeds",
+   "subject": "uk",
+   "region": "列斯",
+   "code": "列斯大學",
+   "title": "Leeds",
+   "badge": "QS 第 77",
+   "url": "https://www.leeds.ac.uk/dir-record/profiles/21892/hong-kong",
+   "internal": "",
+   "intro": "列斯大學 University of Leeds，QS 2027 並列第 77 名。一般要求由 4、4、4 到 5*、5、5，視乎課程。",
+   "duration": "學費以官網為準",
+   "background": "444 至 5*55",
+   "language": "英文 4 級或雅思 6.5",
+   "deadline": "一年級",
+   "details": [
+    [
+     "一般要求",
+     "文憑試 4、4、4 至 5*、5、5，包括兩科相關科目，不計通識。"
+    ],
+    [
+     "英文",
+     "文憑試英文 4 級或以上，或雅思總分 6.5。"
+    ],
+    [
+     "商學院",
+     "AAB 課程要求 5、5、4（不計公社科）。"
+    ]
+   ],
+   "sources": [
+    [
+     "列斯大學：香港入學要求",
+     "https://www.leeds.ac.uk/dir-record/profiles/21892/hong-kong"
+    ],
+    [
+     "列斯商學院：香港",
+     "https://business.leeds.ac.uk/dir-record/lubs-qualifications/509/hong-kong"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-liv",
+   "subject": "uk",
+   "region": "利物浦",
+   "code": "利物浦",
+   "title": "Liverpool",
+   "badge": "會計 444",
+   "url": "https://www.liverpool.ac.uk/clearing/courses/international/static",
+   "internal": "",
+   "intro": "利物浦大學 University of Liverpool。會計與金融學士列出 444（兩個選修加一個核心，不計公社科），數學最少 3 級。",
+   "duration": "學費以官網為準",
+   "background": "444，數學 3",
+   "language": "英文 4 級（各部分 4）",
+   "deadline": "一年級",
+   "details": [
+    [
+     "會計與金融",
+     "兩個選修加一個核心科共 444（不計公社科），核心數學最少 3 級；英文 4 級，各卷不低於 4。"
+    ]
+   ],
+   "sources": [
+    [
+     "利物浦大學：課程列表",
+     "https://www.liverpool.ac.uk/clearing/courses/international/static"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-qmul",
+   "subject": "uk",
+   "region": "倫敦",
+   "code": "瑪麗皇后",
+   "title": "QMUL",
+   "badge": "QS 第 103",
+   "url": "https://www.qmul.ac.uk/international-students/regions/east-asia/entry-requirements/hong-kong/",
+   "internal": "",
+   "intro": "倫敦瑪麗皇后大學 Queen Mary University of London，QS 2027 第 103 名。以三科最終年成績計：AAA＝5、5、5。",
+   "duration": "學費以官網為準",
+   "background": "AAA＝555",
+   "language": "按課程",
+   "deadline": "一年級",
+   "details": [
+    [
+     "換算",
+     "A*AA＝5*、5、5；AAA＝5、5、5。"
+    ]
+   ],
+   "sources": [
+    [
+     "QMUL：香港入學要求",
+     "https://www.qmul.ac.uk/international-students/regions/east-asia/entry-requirements/hong-kong/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-surrey",
+   "subject": "uk",
+   "region": "吉爾福",
+   "code": "薩里大學",
+   "title": "Surrey",
+   "badge": "333 可申",
+   "url": "https://www.surrey.ac.uk/hong-kong/entry-requirements",
+   "internal": "",
+   "intro": "薩里大學 University of Surrey。只看三科：BCC＝3、3、3，CCC＝3、3、2，是英國門檻較低的選擇之一。",
+   "duration": "£23,700／年",
+   "background": "BCC＝333",
+   "language": "按課程",
+   "deadline": "一年級（2026）",
+   "details": [
+    [
+     "換算",
+     "BCC＝333、CCC＝332；A-Level 科目 A＝選修 5、B＝選修 4。"
+    ],
+    [
+     "學費",
+     "會計與金融學士 2026 入學海外生每年 £23,700。"
+    ]
+   ],
+   "sources": [
+    [
+     "薩里大學：香港入學要求",
+     "https://www.surrey.ac.uk/hong-kong/entry-requirements"
+    ],
+    [
+     "薩里大學：2026 本科學費",
+     "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2019-entry"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-lboro",
+   "subject": "uk",
+   "region": "拉夫堡",
+   "code": "拉夫堡",
+   "title": "Loughborough",
+   "badge": "可直入",
+   "url": "https://lboro.ac.uk/international/country/hong-kong/applicationinformation/entryrequirements/foundation/",
+   "internal": "",
+   "intro": "拉夫堡大學 Loughborough University 接受文憑試直接入讀本科，各課程要求另列。",
+   "duration": "£25,950／年",
+   "background": "按課程",
+   "language": "按課程",
+   "deadline": "一年級（2026-27）",
+   "details": [
+    [
+     "入學",
+     "持文憑試可考慮直接入讀本科，具體要求見各課程頁。"
+    ],
+    [
+     "學費",
+     "會計與金融學士 2026-27 國際生每年 £25,950。"
+    ]
+   ],
+   "sources": [
+    [
+     "拉夫堡：香港入學要求",
+     "https://lboro.ac.uk/international/country/hong-kong/applicationinformation/entryrequirements/foundation/"
+    ],
+    [
+     "拉夫堡：2026-27 國際生學費",
+     "https://lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2026-27/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "uk-standrews",
+   "subject": "uk",
+   "region": "蘇格蘭",
+   "code": "聖安德魯",
+   "title": "St Andrews",
+   "badge": "555 起",
+   "url": "https://st-andrews.ac.uk/subjects/entry/hong-kong",
+   "internal": "",
+   "intro": "聖安德魯斯大學 University of St Andrews。要求 555 至 5*55：三科甲類 5 級，其中最少兩科是選修。",
+   "duration": "學費以官網為準",
+   "background": "555 至 5*55",
+   "language": "按英語要求頁",
+   "deadline": "一年級",
+   "details": [
+    [
+     "要求",
+     "三科甲類科目 5 級（最少兩科選修），指定科目亦須 5 級。"
+    ]
+   ],
+   "sources": [
+    [
+     "聖安德魯斯：香港入學要求",
+     "https://st-andrews.ac.uk/subjects/entry/hong-kong"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "au-melb",
+   "subject": "au",
+   "region": "墨爾本",
+   "code": "墨爾本",
+   "title": "Melbourne",
+   "badge": "QS 第 22",
+   "url": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/entry-requirements/indicative-entry-scores-international-students/qualifications/hong-kong-diploma-of-secondary-education",
+   "internal": "",
+   "intro": "墨爾本大學 The University of Melbourne，QS 2027 第 22 名。以最佳五科總分計，每個課程有保證分數；例如農業學士參考分 18。",
+   "duration": "學費以官網為準",
+   "background": "最佳五科總分",
+   "language": "英文 4 級起",
+   "deadline": "一年級",
+   "details": [
+    [
+     "計分",
+     "入學分數為最佳五科總分。"
+    ],
+    [
+     "先修",
+     "指定先修科目最少 4 級；數學未達要求可補修網上微積分及概率課程。"
+    ]
+   ],
+   "sources": [
+    [
+     "墨大：文憑試入學分數",
+     "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/entry-requirements/indicative-entry-scores-international-students/qualifications/hong-kong-diploma-of-secondary-education"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "au-monash",
+   "subject": "au",
+   "region": "墨爾本",
+   "code": "蒙納殊",
+   "title": "Monash",
+   "badge": "QS 第 31",
+   "url": "https://www.monash.edu/__data/assets/pdf_file/0009/4439115/Entry-requirements-2.pdf",
+   "internal": "",
+   "intro": "蒙納殊大學 Monash University，QS 2027 第 31 名。理學士要求最佳五科 18 分（甲類及丙類），英文 4 級。",
+   "duration": "學費以官網為準",
+   "background": "理學士 18 分",
+   "language": "英文 4 級",
+   "deadline": "一年級",
+   "details": [
+    [
+     "理學院",
+     "最佳五科（甲類及丙類）總分 18 分可入理學士，其他理科學位可能更高；英文 4 級。"
+    ]
+   ],
+   "sources": [
+    [
+     "蒙納殊理學院：入學要求",
+     "https://www.monash.edu/__data/assets/pdf_file/0009/4439115/Entry-requirements-2.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "au-uwa",
+   "subject": "au",
+   "region": "珀斯",
+   "code": "西澳大學",
+   "title": "UWA",
+   "badge": "QS 第 77",
+   "url": "https://uwa.edu.au/study/How-to-apply/International-and-overseas-qualifications/hong-kong-diploma-of-secondary-education",
+   "internal": "",
+   "intro": "西澳大學 The University of Western Australia，QS 2027 並列第 77 名。文憑試 14 分相當 ATAR 75。",
+   "duration": "學費以官網為準",
+   "background": "14 分＝ATAR 75",
+   "language": "英文 4 級",
+   "deadline": "一年級",
+   "details": [
+    [
+     "換算",
+     "文憑試 14 分視作 ATAR 75；英文要求核心英文 4 級或以上。"
+    ]
+   ],
+   "sources": [
+    [
+     "西澳大學：文憑試",
+     "https://uwa.edu.au/study/How-to-apply/International-and-overseas-qualifications/hong-kong-diploma-of-secondary-education"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "au-adl",
+   "subject": "au",
+   "region": "阿德萊德",
+   "code": "阿德萊德",
+   "title": "Adelaide",
+   "badge": "QS 第 79",
+   "url": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf",
+   "internal": "",
+   "intro": "阿德萊德大學 Adelaide University，QS 2027 第 79 名。最佳五科最低 16 分（5**＝6、5*＝5.5、5＝5）。",
+   "duration": "A$52,200／年",
+   "background": "最佳五科 16 分",
+   "language": "按課程",
+   "deadline": "一年級",
+   "details": [
+    [
+     "最低要求",
+     "最佳五科最低 16 分，換算 5**＝6、5*＝5.5、5＝5、4＝4、3＝3。"
+    ],
+    [
+     "學費",
+     "商學士 2026 國際生每年 A$52,200。"
+    ]
+   ],
+   "sources": [
+    [
+     "阿德萊德大學：各國收生要求",
+     "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf"
+    ],
+    [
+     "阿德萊德大學：商學士",
+     "https://adelaideuni.edu.au/study/degrees/bachelor-of-commerce"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "au-rmit",
+   "subject": "au",
+   "region": "墨爾本",
+   "code": "皇家理工",
+   "title": "RMIT",
+   "badge": "可讀預科",
+   "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/hong-kong-sar-of-the-peoples-republic-of-china",
+   "internal": "",
+   "intro": "皇家墨爾本理工大學 RMIT University。成績未夠直入，可讀預科：中五最佳五科平均 50% 起。",
+   "duration": "學費以官網為準",
+   "background": "預科：平均 50%",
+   "language": "按課程",
+   "deadline": "預科一年",
+   "details": [
+    [
+     "預科",
+     "預科要求中五最佳五科平均最少 50%；快速銜接課程要求 65%。"
+    ]
+   ],
+   "sources": [
+    [
+     "RMIT：香港學歷對照",
+     "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/hong-kong-sar-of-the-peoples-republic-of-china"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "ie-ucd",
+   "subject": "au",
+   "region": "都柏林",
+   "code": "都柏林大",
+   "title": "UCD",
+   "badge": "33333 起",
+   "url": "https://www.ucd.ie/global/study-at-ucd/studyatucd-hongkong/entryrequirementshongkong/",
+   "internal": "",
+   "intro": "都柏林大學 University College Dublin（愛爾蘭）。一般要求五科合格，其中兩科 3 級；文科 33333、商科 44333。",
+   "duration": "學費以官網為準",
+   "background": "33333 至 44333",
+   "language": "按課程",
+   "deadline": "一年級（2026）",
+   "details": [
+    [
+     "一般要求",
+     "五個認可科目合格，其中兩科 3 級或以上。"
+    ],
+    [
+     "例子",
+     "現代語言學士、文理學士 33333；商學士 44333。"
+    ]
+   ],
+   "sources": [
+    [
+     "UCD：香港入學要求",
+     "https://www.ucd.ie/global/study-at-ucd/studyatucd-hongkong/entryrequirementshongkong/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "fd-bham",
+   "subject": "fd",
+   "region": "伯明翰",
+   "code": "伯大預科",
+   "title": "Foundation",
+   "badge": "3333",
+   "url": "https://birmingham.ac.uk/international/students/country/hong-kong/index-old",
+   "internal": "",
+   "intro": "伯明翰大學預科：文憑試四科 3、3、3、3（不計中文及通識）即可申請，讀完升本科。",
+   "duration": "學費以官網為準",
+   "background": "四科 3333",
+   "language": "按預科要求",
+   "deadline": "預科一年",
+   "details": [
+    [
+     "要求",
+     "預科課程要求文憑試四科 3、3、3、3，不計中文及通識。"
+    ]
+   ],
+   "sources": [
+    [
+     "伯明翰大學：香港學生",
+     "https://birmingham.ac.uk/international/students/country/hong-kong/index-old"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "fd-liv",
+   "subject": "fd",
+   "region": "利物浦",
+   "code": "利大預科",
+   "title": "ULIC",
+   "badge": "£22,640",
+   "url": "https://downloads.kaplanpathways.com/downloads/university-of-liverpool-international-college-summary-sheet-autumn-2026/",
+   "internal": "",
+   "intro": "利物浦大學國際學院預科（Kaplan 營辦），讀完升利物浦大學一年級，雅思要求 5.5（各項 4.5）。",
+   "duration": "£22,640（2026-27）",
+   "background": "按學院評估",
+   "language": "雅思 5.5",
+   "deadline": "2026 年 9 月開課",
+   "details": [
+    [
+     "預科",
+     "兩學期預科，完成後升讀利物浦大學一年級；2026-27 學費 £22,640，訂金 £5,000。"
+    ]
+   ],
+   "sources": [
+    [
+     "Kaplan：利物浦國際學院概覽",
+     "https://downloads.kaplanpathways.com/downloads/university-of-liverpool-international-college-summary-sheet-autumn-2026/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "fd-surrey",
+   "subject": "fd",
+   "region": "吉爾福",
+   "code": "薩里預科",
+   "title": "Foundation Year",
+   "badge": "4 年制",
+   "url": "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2019-entry",
+   "internal": "",
+   "intro": "薩里大學部分課程有「附預科年」四年制，海外生學費比本科低。",
+   "duration": "£21,800／年",
+   "background": "按課程",
+   "language": "按課程",
+   "deadline": "預科＋三年",
+   "details": [
+    [
+     "學費",
+     "2026 入學附預科年課程海外生每年 £21,800（例：會計與金融）。"
+    ]
+   ],
+   "sources": [
+    [
+     "薩里大學：2026 本科學費",
+     "https://www.surrey.ac.uk/fees-and-funding/tuition-fees/undergraduate-2019-entry"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "fd-edin",
+   "subject": "fd",
+   "region": "愛丁堡",
+   "code": "預科年",
+   "title": "Foundation",
+   "badge": "其他學歷",
+   "url": "https://www.ed.ac.uk/studying/international/country/asia/east-asia/hong-kong",
+   "internal": "",
+   "intro": "愛丁堡大學：未列明接受的學歷通常要先讀預科年；文憑試考生一般可按課程要求直接申請。",
+   "duration": "學費以官網為準",
+   "background": "核心 3 級起",
+   "language": "英文 4 級起",
+   "deadline": "預科一年",
+   "details": [
+    [
+     "要求",
+     "除醫科及獸醫外，文憑試考生須四個核心科 3 級或以上；人文社科及理工課程英文 4 級，各部分 4 級。"
+    ],
+    [
+     "預科",
+     "其他未列學歷通常須先完成預科年。"
+    ]
+   ],
+   "sources": [
+    [
+     "愛丁堡大學：香港入學要求",
+     "https://www.ed.ac.uk/studying/international/country/asia/east-asia/hong-kong"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "st-core",
+   "subject": "study",
+   "region": "OTC 建議",
+   "code": "核心三科",
+   "title": "保 3322",
+   "badge": "先保底",
+   "url": "",
+   "internal": "",
+   "intro": "中、英、數先確保過門檻，再衝高分。少一科 3322，聯招學位就申不到。",
+   "duration": "每日練",
+   "background": "中英 5*→5** 難度高",
+   "language": "英文同時影響海外申請",
+   "deadline": "每週一份卷",
+   "details": [
+    [
+     "做法",
+     "中文、英文做歷屆試題掌握題型；數學必修部分先清錯題簿。"
+    ],
+    [
+     "時間",
+     "核心科每日固定時段，不要因弱科全部停下。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "st-weak",
+   "subject": "study",
+   "region": "OTC 建議",
+   "code": "弱科",
+   "title": "2 → 4/5",
+   "badge": "最大增值",
+   "url": "",
+   "internal": "",
+   "intro": "化學、生物由 2 級升上來，每升一級就多 1 分，比強科由 5* 推到 5** 容易得多，是升分主力。",
+   "duration": "佔一半時間",
+   "background": "先追基礎課題",
+   "language": "—",
+   "deadline": "先課題後卷",
+   "details": [
+    [
+     "化學",
+     "先追基本概念及計算（摩爾、化學方程式、酸鹼、氧化還原），再做歷屆卷短題。"
+    ],
+    [
+     "生物",
+     "以課題為單位溫，一課題做一份題目，再整理答題用詞。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "st-strong",
+   "subject": "study",
+   "region": "OTC 建議",
+   "code": "強科",
+   "title": "5 → 5**",
+   "badge": "維持＋衝刺",
+   "url": "",
+   "internal": "",
+   "intro": "經濟、數學已有 5 級：保持手感，主攻高分題型和答題技巧，不用花最多時間。",
+   "duration": "佔兩成",
+   "background": "練長題",
+   "language": "—",
+   "deadline": "限時做卷",
+   "details": [
+    [
+     "經濟",
+     "長題答題結構和圖表，按評分參考修正寫法。"
+    ],
+    [
+     "數學",
+     "卷二多項選擇限時練習，卷一長題減少粗心失分。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "st-plan",
+   "subject": "study",
+   "region": "OTC 建議",
+   "code": "時間表",
+   "title": "每週分配",
+   "badge": "參考",
+   "url": "",
+   "internal": "",
+   "intro": "參考分配：弱科約一半時間、核心科約三成、強科約兩成；每四星期做一次全卷模擬，再按結果調整。",
+   "duration": "每四週調整",
+   "background": "—",
+   "language": "—",
+   "deadline": "模擬試後調整",
+   "details": [
+    [
+     "提醒",
+     "比例只作起點，模擬試成績出來後把時間撥給升級最多的科目。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "st-papers",
+   "subject": "study",
+   "region": "OTC 建議",
+   "code": "歷屆試題",
+   "title": "Past Paper",
+   "badge": "必做",
+   "url": "https://www.hkeaa.edu.hk/tc/ir/pastpapers/",
+   "internal": "",
+   "intro": "考評局有歷屆試題及評分參考出售，按課題做完，再做整份限時卷。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "考前三個月整卷",
+   "details": [
+    [
+     "做法",
+     "先按課題做，再限時做全卷，對照評分參考改寫答案。"
+    ]
+   ],
+   "sources": [
+    [
+     "香港考評局：歷屆試題",
+     "https://www.hkeaa.edu.hk/tc/ir/pastpapers/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "st-plan-b",
+   "subject": "study",
+   "region": "OTC 建議",
+   "code": "兩手準備",
+   "title": "海外後備",
+   "badge": "同步",
+   "url": "",
+   "internal": "",
+   "intro": "文憑試前就可同步申請英國、澳洲大學，用預計成績拿有條件錄取；放榜後再決定。",
+   "duration": "—",
+   "background": "預計成績",
+   "language": "英文 4 級多數夠用",
+   "deadline": "英國 1 月中截止",
+   "details": [
+    [
+     "英國",
+     "經 UCAS 申請，大部分課程 1 月中截止。"
+    ],
+    [
+     "澳洲",
+     "直接向大學申請，可用最終成績。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "svc-assess",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "免費評估",
+   "title": "選校定位",
+   "badge": "免費",
+   "url": "",
+   "internal": "",
+   "intro": "把目前成績、目標成績和想讀的科目發來，OTC 免費幫你看香港、英國、澳洲能申哪些學校。",
+   "duration": "—",
+   "background": "按成績評估",
+   "language": "按成績評估",
+   "deadline": "先評估後報價",
+   "details": [
+    [
+     "內容",
+     "按目前及預計成績列出可申學校，每國先列 3 所左右。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "svc-uk-au",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "英澳代辦",
+   "title": "免中介費",
+   "badge": "免費",
+   "url": "",
+   "internal": "/zh/insights/otc-free-study-abroad-application-agent-service/",
+   "intro": "英國（G5 除外）、澳洲、紐西蘭、愛爾蘭大學經官方合作渠道申請，免中介費；只需付學費、申請費、簽證費。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "英國 1 月中截止",
+   "details": [
+    [
+     "範圍",
+     "英國除 G5 外、澳洲、紐西蘭及愛爾蘭院校免代辦費。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "svc-hk",
+   "subject": "svc",
+   "region": "OTC",
+   "code": "港校遞交",
+   "title": "非聯招",
+   "badge": "HK$2,800",
+   "url": "",
+   "internal": "",
+   "intro": "香港院校遞交服務 HK$2,800：先付 HK$1,400，取得錄取後付餘下 HK$1,400；建議遞 8–10 所。申請費另付。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "按各校截止",
+   "details": [
+    [
+     "費用",
+     "HK$2,800，分兩期：先付一半，取得錄取後付餘數；院校申請費另付。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  }
+ ],
+ "guide": [
+  {
+   "id": "g-check",
+   "tab": "check",
+   "title": "先問三件事",
+   "desc": "<p><b>身份：</b>有沒有香港身份證？決定走聯招還是非本地生路線。</p><p><b>成績：</b>目前及預計各科等級，先看是否達 3322。</p><p><b>方向：</b>想讀的學科及預算，決定香港、英國或澳洲哪條路優先。</p>"
+  },
+  {
+   "id": "g-apply",
+   "tab": "apply",
+   "title": "申請時間",
+   "desc": "<ol><li>中六上學期：定目標分數及溫書分配。</li><li>英國：經 UCAS 申請，大部分課程 1 月中截止，用預計成績。</li><li>澳洲：直接向大學申請，可用最終成績。</li><li>放榜後：按成績確認聯招或海外錄取。</li></ol>"
+  },
+  {
+   "id": "g-fee",
+   "tab": "fee",
+   "title": "費用服務",
+   "desc": "<p>英國（G5 除外）、澳洲、紐西蘭、愛爾蘭院校免代辦費；香港院校遞交 HK$2,800（先付 HK$1,400，錄取後付餘數）。院校申請費、學費、簽證費另付。</p>"
+  }
+ ]
+}

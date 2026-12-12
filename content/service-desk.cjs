@@ -46,6 +46,7 @@ const groups=[
       ["學分抵免","/insights/credit-alliance/","學分抵免、轉學插班、課程對照、RPL 與修業預算。"],
       ["Asso升學","/zh/asso-hd-university-progression/","8 間資助大學及 6 間自資大學高年級、海外銜接與 2027 截止日期。"],
       ["HND銜接","/zh/services/btec-hnd-progression/","BTEC HND 升讀英國 top-up、港澳台及內地學位路線。"],
+      ["DSE升學","/zh/services/hk-dse-pathways/","文憑試計分、3322 門檻、溫書分配，英國澳洲收文憑試分數。"],
       ["BTEC升港","/zh/services/btec-hong-kong-universities/","BTEC 三級文憑、HND 在香港各大學的接受度與入讀年級。"],
       ["音樂碩士","/zh/services/music-masters-hk-sg/","香港及新加坡音樂碩士：學費、截止日、試奏與英文要求。"],
       ["日本本科","/zh/services/japan-undergraduate-application/","EJU、校內考、國立學費與 JASSO 獎學金。"],
