@@ -1703,28 +1703,46 @@
  "/zh/site-directory": [],
  "/zh/subject-planning/law": [
   {
-   "tab": "cost",
-   "label": "留學申請",
-   "value": "¥2,800",
-   "note": "選校、入學要求及材料準備"
+   "value": "先看定位",
+   "count": "3 項",
+   "note": "選國家、選學位、看雅思",
+   "href": "#sec-route"
   },
   {
-   "tab": "t0",
-   "label": "升學路線",
-   "value": "LLB／LLM",
-   "note": "高中升本或法本升碩"
+   "value": "英國院校",
+   "count": "11 所",
+   "note": "牛劍倫敦與羅素名校",
+   "href": "#sec-uk1"
   },
   {
-   "tab": "ref",
-   "label": "執業資格",
-   "value": "另行核對",
-   "note": "取得學位不等於可執業"
+   "value": "北美院校",
+   "count": "6 所",
+   "note": "美國 LL.M. 與加拿大",
+   "href": "#sec-us"
   },
   {
-   "tab": "apply",
-   "label": "實習",
-   "value": "先核工作權",
-   "note": "期限、語言及在讀身分"
+   "value": "歐洲院校",
+   "count": "4 所",
+   "note": "荷蘭、比利時、愛爾蘭",
+   "href": "#sec-eu"
+  },
+  {
+   "value": "亞洲院校",
+   "count": "4 所",
+   "note": "香港 LLM、JD 與新加坡",
+   "href": "#sec-hk"
+  },
+  {
+   "value": "澳紐院校",
+   "count": "5 所",
+   "note": "澳洲 JD 與紐西蘭 LLM",
+   "href": "#sec-au"
+  },
+  {
+   "value": "執業資格",
+   "count": "4 項",
+   "note": "學位不等於執業",
+   "href": "#sec-qual"
   }
  ],
  "/zh/subject-planning/gender-media-culture": [
