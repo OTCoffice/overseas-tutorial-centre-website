@@ -24,6 +24,6 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-<section class="page-hero services-hero"><div class="band"><div class="eyebrow">海外督導雙語世界 · 招生部</div><h1>大學入學面試與補充申請輔導</h1><p class="hero-sub">整理經歷、練習限時作答，透過模擬與回饋改善表達。</p><div class="actions"><a class="btn btn-primary" href="#interview-contact">查詢輔導</a></div></div></section>
+<section class="page-hero services-hero"><div class="band"><div class="eyebrow">海外督導雙語世界 · 招生部</div><h1>大學入學面試與補充申請輔導</h1><p class="hero-sub">整理經歷、練習限時作答，透過模擬與回饋改善表達。</p><div class="actions"><a class="btn btn-primary" href="#interview-contact">立即諮詢</a></div></div></section>
 <main class="band interview-content">${renderCardDirectory(a.directory)}
 <nav class="interview-related" aria-label="相關服務"><h2>相關服務</h2><a href="/zh/services/personal-statement-support/">個人陳述與申請文書</a><a href="/zh/services/university-application-advisory/">大學申請</a></nav></main>`}).replace('<div class="footer-col footer-contact">','<div class="footer-col footer-contact" id="interview-contact">');
