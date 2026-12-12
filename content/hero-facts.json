@@ -2643,6 +2643,16 @@
    "href": "#svc-assess"
   }
  ],
+ "/zh/services/international-transfer": [
+  {"label": "重點國家", "value": "12 國", "note": "英美加澳紐愛德荷日韓港新", "href": "#destinations"},
+  {"label": "歐洲", "value": "45 項", "note": "西歐北歐南歐中東歐", "href": "#europe"},
+  {"label": "北美", "value": "3 項", "note": "美國、加拿大、墨西哥", "href": "#north-america"},
+  {"label": "大洋洲", "value": "16 項", "note": "澳紐及太平洋島國", "href": "#oceania"},
+  {"label": "亞洲", "value": "35 項", "note": "東亞東南亞南亞中亞", "href": "#asia"},
+  {"label": "中東", "value": "16 項", "note": "海灣及西亞", "href": "#middle-east"},
+  {"label": "中南美", "value": "35 項", "note": "南美、中美、加勒比", "href": "#latin-america"},
+  {"label": "非洲", "value": "54 項", "note": "北西中東南部非洲", "href": "#africa"}
+ ],
  "/zh/services/hong-kong-university-transfer": [
   {"label": "先分清", "value": "身份", "note": "非本地多由一年級讀起", "href": "#who"},
   {"label": "港校三大", "value": "3 校", "note": "港大、中大、科大轉校規則", "href": "#hku"},
