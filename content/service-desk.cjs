@@ -59,7 +59,7 @@ const groups=[
       ["日本讀研","/zh/services/japan-graduate-application/","修士與研究生路線、研究科與導師、研究計畫及出願準備。"],
       ["美研申請","/zh/services/us-masters-application/","美國授課碩士：第二輪截止、雅思 7.0／7.5 門檻、12 所名校英語要求。"],
       ["港碩申請","/zh/services/hong-kong-taught-masters/","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],
-      ["韓國設計","/zh/services/korea-art-design-study/","弘益、國民、首爾大等 16 所設計藝術院校：TOPIK、作品集、本科插班碩士。"],
+      ["韓國設計","韓國設計","弘益、國民、首爾大等 16 所設計藝術院校：TOPIK、作品集、本科插班碩士。"],
       ["韓國碩士","/zh/services/korea-masters-application/","選校、入學要求、學費與獎學金；合作院校免費代辦。"],
       ["中東碩士","/zh/services/middle-east-masters/","沙特、阿聯、卡塔爾、埃及、約旦、摩洛哥碩士：全額獎學金、阿語碩士、學費與要求。"],
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
@@ -69,6 +69,7 @@ const groups=[
       ["史博院校","/zh/services/history-phd-schools/","全球與帝國史、思想史博士院校集錦：英國、北美、歐洲、亞太 47 個項目。"],
       ["藝史轉史","/zh/services/oxford-art-history-phd/","牛津藝術史碩士轉歷史博士：碩士兩條路、博士門檻、補歷史底與時間線。"],
       ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"],
+      ["醫生轉行","/zh/services/doctor-career-change/","醫學背景轉行讀碩士：公共衛生、健康數據、轉碼、管理，英國香港院校。"],
       ["藝術碩士","/zh/services/art-masters-uk-hk/","英國 vs 港澳藝術碩士：皇家藝術學院、中央聖馬丁、斯萊德、港中大、澳大學費與要求。"],
       ["影視碩士","/zh/services/film-directing-masters/","編導、電影導演碩士：英美港韓日澳歐 27 個項目與國內讀研比較。"],
       ["航運碩士","/zh/services/hong-kong-maritime-logistics-masters/","海事航運本科讀港碩：理大航運物流（含獎學金班）、供應鏈與海商法選校。"]
