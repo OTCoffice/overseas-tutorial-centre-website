@@ -2,9 +2,10 @@ const { renderCardDirectory } = require('./card-directory.cjs');
 const a = require('./portfolio-website-support.json');
 module.exports = () => {
   const html = require('./professional-service-page.cjs')(a);
-  const tabs = ['服務內容', '建站平台', '常見問題', '相關頁面'].map(t => ({ id: t, label: t }));
+  const tabs = ['服務內容', '按方向', '建站平台', '常見問題', '相關頁面'].map(t => ({ id: t, label: t }));
   const groups = [
     { id: 'svc', label: '服務內容', desc: '先立框架，再分類、寫介紹、製作與交接', anchor: 'sec-svc' },
+    { id: 'direction', label: '按方向', desc: '營銷、運營、剪輯、設計等作品怎麼放', anchor: 'sec-direction' },
     { id: 'community', label: '作品社群', desc: '放作品、被招聘者搜到', anchor: 'sec-community' },
     { id: 'selfsite', label: '自建網站', desc: '自己的網域與版面', anchor: 'sec-selfsite' },
     { id: 'faq', label: '常見問題', desc: '沒作品、非設計生、中英版本', anchor: 'sec-faq' },
@@ -12,8 +13,8 @@ module.exports = () => {
   ];
   const cards = a.cards.map(c => ({ tab: c[0], title: c[1], region: c[2], desc: c[3], ...(c[4] || {}) }));
   const dir = renderCardDirectory({
-    title: '作品網站', subtitle: '服務內容、建站平台與常見問題；按頁籤篩選，或搜尋關鍵詞。',
-    searchPlaceholder: '搜尋 Framer、實習、中英', groupTitle: '作品網站',
+    title: '作品網站', subtitle: '服務內容、按求職方向整理作品、建站平台與常見問題；按頁籤篩選，或搜尋關鍵詞。',
+    searchPlaceholder: '搜尋 營銷、剪輯、Framer', groupTitle: '作品網站',
     tabs, groups, tipLabel: '先說清楚', tip: 'OTC 協助整理作品網站，不保證面試、錄取或簽證結果；內容以本人提供的作品和資料為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
