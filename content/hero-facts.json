@@ -2508,15 +2508,27 @@
   },
   {
    "label": "美國",
-   "value": "3 校",
+   "value": "11 校",
    "note": "兩年制・理工延長",
    "href": "#us-foster"
   },
   {
-   "label": "歐亞",
-   "value": "3 校",
-   "note": "INSEAD・科大・國大",
+   "label": "歐洲",
+   "value": "5 校",
+   "note": "INSEAD・巴黎高商・西班牙",
    "href": "#as-insead"
+  },
+  {
+   "label": "亞太加澳",
+   "value": "6 校",
+   "note": "科大・中大・中歐・多大",
+   "href": "#as-hkust"
+  },
+  {
+   "label": "獎學金",
+   "value": "5 類",
+   "note": "志奮領・需求型・優秀",
+   "href": "#sc-chevening"
   },
   {
    "label": "OTC服務",

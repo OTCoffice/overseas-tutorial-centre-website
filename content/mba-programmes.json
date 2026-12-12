@@ -2,10 +2,10 @@
  "slug": "mba-programmes",
  "path": "/zh/services/mba-programmes/",
  "name": "MBA留學",
- "titleZh": "MBA留學｜英國一年制與美國兩年制 MBA 學費、獎學金、畢業簽證比較｜海外督導 OTC",
- "summaryZh": "英國、美國、歐洲及亞洲 MBA 比較：帝國理工、倫敦商學院、牛津、劍橋、華威、曼徹斯特、愛丁堡、福斯特、泰珀、斯特恩、INSEAD、科大、新加坡國大學費、學制、獎學金，以及英國畢業生簽證和美國理工延長。",
- "shareImageZh": "/assets/social/mba-programmes-share-20261212.png",
- "socialImageVersion": "v=20261212-us-style",
+ "titleZh": "MBA留學｜哈佛、史丹佛、華頓、倫敦商學院、INSEAD 等 29 所名校 MBA 學費與獎學金比較｜海外督導 OTC",
+ "summaryZh": "英國、美國、歐洲、亞太 29 所名校 MBA：學費、學制、獎學金（需求型、優秀、女性、志奮領）比較，以及英國畢業生簽證、美國理工延長。",
+ "shareImageZh": "/assets/social/mba-programmes-share-20261212b.png",
+ "socialImageVersion": "v=20261212b-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
@@ -470,8 +470,264 @@
    "status": "check"
   },
   {
+   "id": "us-harvard",
+   "subject": "us",
+   "region": "波士頓",
+   "code": "哈佛商學",
+   "title": "HBS MBA",
+   "badge": "QS 第 5",
+   "url": "https://www.harvardmagazine.com/university-news/harvard-business-school-expands-financial-aid",
+   "internal": "",
+   "intro": "哈佛商學院 Harvard Business School，哈佛大學 QS 2027 第 5。兩年制，個案教學。",
+   "duration": "US$84,760（2026-27）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 學年學費 US$84,760（第三方整理官方數字）。"
+    ],
+    [
+     "獎學金",
+     "只設需求型獎學金，約一半學生獲資助；資金需求最大的約一成學生可獲全額學費。"
+    ]
+   ],
+   "sources": [
+    [
+     "哈佛校刊：擴大助學金",
+     "https://www.harvardmagazine.com/university-news/harvard-business-school-expands-financial-aid"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-stanford",
+   "subject": "us",
+   "region": "史丹佛",
+   "code": "史丹佛商",
+   "title": "GSB MBA",
+   "badge": "QS 第 2",
+   "url": "https://www.gsb.stanford.edu/index%2Ephp/node/300556",
+   "internal": "",
+   "intro": "史丹佛大學商學院 Stanford Graduate School of Business，史丹佛大學 QS 2027 並列第 2。兩年制。",
+   "duration": "US$89,187（2026-27）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 第一年學費 US$89,187，單身生總開支約 US$140,940。"
+    ],
+    [
+     "獎學金",
+     "需求型，國際生同樣適用；2026 屆平均每年約 US$50,000，兩年約 US$100,000。"
+    ]
+   ],
+   "sources": [
+    [
+     "史丹佛商學院：費用",
+     "https://www.gsb.stanford.edu/index%2Ephp/node/300556"
+    ],
+    [
+     "史丹佛商學院：助學金",
+     "https://www.gsb.stanford.edu/programs/mba/financial-aid/international-students"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-wharton",
+   "subject": "us",
+   "region": "費城",
+   "code": "華頓商學",
+   "title": "Wharton MBA",
+   "badge": "QS 第 15",
+   "url": "https://srfs.upenn.edu/wharton-school-business-master-business-administration",
+   "internal": "",
+   "intro": "賓夕法尼亞大學華頓商學院 The Wharton School, University of Pennsylvania，賓大 QS 2027 第 15。兩年制。",
+   "duration": "US$87,970（2026-27）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 學費 US$87,970，另大學雜費 US$4,268；連生活費約 US$135,444。"
+    ]
+   ],
+   "sources": [
+    [
+     "賓大：華頓 MBA 開支",
+     "https://srfs.upenn.edu/wharton-school-business-master-business-administration"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-booth",
+   "subject": "us",
+   "region": "芝加哥",
+   "code": "芝大布斯",
+   "title": "Booth MBA",
+   "badge": "QS 第 24",
+   "url": "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2025-26/tuition-and-fees-2025-26-chicago-booth",
+   "internal": "",
+   "intro": "芝加哥大學布斯商學院 Chicago Booth School of Business，芝大 QS 2027 第 24。兩年制，金融強項，課程有理工認證。",
+   "duration": "US$29,118／季（2025）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "約 21 個月",
+   "details": [
+    [
+     "學費",
+     "2025 年入學每季 US$29,118，一年三季；2026-27 數字以官網為準。"
+    ],
+    [
+     "理工",
+     "布斯全日制 MBA 於 2020 年取得理工認證（第三方報道）。"
+    ]
+   ],
+   "sources": [
+    [
+     "芝加哥大學：布斯學費",
+     "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2025-26/tuition-and-fees-2025-26-chicago-booth"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-kellogg",
+   "subject": "us",
+   "region": "芝加哥",
+   "code": "凱洛格",
+   "title": "Kellogg MBA",
+   "badge": "兩年／一年",
+   "url": "https://www.kellogg.northwestern.edu/Programs/FullTimeMBA/Tuition_Financial_Aid_Scholarships.aspx",
+   "internal": "",
+   "intro": "西北大學凱洛格管理學院 Kellogg School of Management, Northwestern University。兩年制，另有一年制。",
+   "duration": "US$88,536（第三方）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "兩年／一年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 兩年制每年 US$88,536，連生活費約 US$130,072（第三方整理）。"
+    ],
+    [
+     "理工",
+     "一年制及兩年制 MBA 已取得理工認證（第三方報道）。"
+    ]
+   ],
+   "sources": [
+    [
+     "凱洛格：學費及資助",
+     "https://www.kellogg.northwestern.edu/Programs/FullTimeMBA/Tuition_Financial_Aid_Scholarships.aspx"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-columbia",
+   "subject": "us",
+   "region": "紐約",
+   "code": "哥大商學",
+   "title": "CBS MBA",
+   "badge": "QS 第 43",
+   "url": "https://isso.columbia.edu/sites/isso.columbia.edu/files/content/rates/cbs.pdf",
+   "internal": "",
+   "intro": "哥倫比亞大學商學院 Columbia Business School，哥大 QS 2027 第 43。紐約曼哈頓，8 月或 1 月入學。",
+   "duration": "US$106,864（學雜費）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "約 16–20 個月",
+   "details": [
+    [
+     "費用",
+     "2026 年 8 月入學一年學雜費 US$106,864，連生活費 US$143,380（國際生預算）。"
+    ]
+   ],
+   "sources": [
+    [
+     "哥大國際生辦公室：商學院費用",
+     "https://isso.columbia.edu/sites/isso.columbia.edu/files/content/rates/cbs.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-sloan",
+   "subject": "us",
+   "region": "劍橋市",
+   "code": "麻省斯隆",
+   "title": "Sloan MBA",
+   "badge": "QS 第 1",
+   "url": "https://mitsloan.mit.edu/mba/admissions/financing-your-education?os=vbkn42tqho",
+   "internal": "",
+   "intro": "麻省理工學院斯隆管理學院 MIT Sloan School of Management，麻省理工 QS 2027 第 1。兩年制，科技創業強。",
+   "duration": "US$91,892（2026-27）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 學費 US$91,892，已含每年 US$2,200 課程費。"
+    ]
+   ],
+   "sources": [
+    [
+     "麻省理工斯隆：學費",
+     "https://mitsloan.mit.edu/mba/admissions/financing-your-education?os=vbkn42tqho"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "us-haas",
+   "subject": "us",
+   "region": "柏克萊",
+   "code": "柏克萊哈",
+   "title": "Haas MBA",
+   "badge": "QS 第 20",
+   "url": "https://haas.berkeley.edu/financial-aid/full-time-mba/faq/",
+   "internal": "",
+   "intro": "加州大學柏克萊分校哈斯商學院 Haas School of Business, UC Berkeley，柏克萊 QS 2027 第 20。兩年制，鄰近矽谷。",
+   "duration": "US$92,675（非本州）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "兩年制",
+   "details": [
+    [
+     "學費",
+     "2026-27 非加州居民 US$92,675（第三方整理）。"
+    ],
+    [
+     "獎學金",
+     "歷年約 50% 新生獲獎學金，大部分國際生可申；2025-26 頒出約 US$1,300 萬。"
+    ]
+   ],
+   "sources": [
+    [
+     "柏克萊哈斯：常見問題",
+     "https://haas.berkeley.edu/financial-aid/full-time-mba/faq/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
    "id": "as-insead",
-   "subject": "asia",
+   "subject": "eu",
    "region": "楓丹白露",
    "code": "歐洲工商",
    "title": "INSEAD MBA",
@@ -493,6 +749,130 @@
     [
      "INSEAD：學費",
      "https://www.insead.edu/master-programmes/master-business-administration/financing"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "eu-hec",
+   "subject": "eu",
+   "region": "巴黎",
+   "code": "巴黎高商",
+   "title": "HEC MBA",
+   "badge": "歐洲名校",
+   "url": "https://www.hec.edu/en/mba/admissions/fees-funding/scholarships",
+   "internal": "",
+   "intro": "巴黎高等商學院 HEC Paris（商學院專門）。約 16 個月，9 月或 1 月入學。",
+   "duration": "€99,000（第三方）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "約 16 個月",
+   "details": [
+    [
+     "學費",
+     "2026 年 9 月入學約 €99,000（第三方整理）。"
+    ],
+    [
+     "獎學金",
+     "錄取者自動考慮優秀及多元獎學金；多項獎學金合計不超過學費 50%。"
+    ]
+   ],
+   "sources": [
+    [
+     "巴黎高商：MBA 獎學金",
+     "https://www.hec.edu/en/mba/admissions/fees-funding/scholarships"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "eu-iese",
+   "subject": "eu",
+   "region": "巴塞隆納",
+   "code": "IESE",
+   "title": "IESE MBA",
+   "badge": "15–19 個月",
+   "url": "https://www.iese.edu/mba/admissions-fees/?menu=3",
+   "internal": "",
+   "intro": "西班牙 IESE 商學院（納瓦拉大學），巴塞隆納。15 至 19 個月，個案教學。",
+   "duration": "€117,000（2027）",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "15–19 個月",
+   "details": [
+    [
+     "學費",
+     "2027 入學第一年 €48,500、第二年 €58,500，合共 €117,000。"
+    ]
+   ],
+   "sources": [
+    [
+     "IESE：入學及學費",
+     "https://www.iese.edu/mba/admissions-fees/?menu=3"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "eu-ie",
+   "subject": "eu",
+   "region": "馬德里",
+   "code": "IE商學院",
+   "title": "IE MBA",
+   "badge": "11–15 個月",
+   "url": "https://www.ie.edu/business-school/programs/mba/international-mba/admissions-fees-funding/",
+   "internal": "",
+   "intro": "西班牙 IE 商學院 IE Business School，馬德里。11、15 或 19 個月，9 月及 1 月入學。",
+   "duration": "€93,900（9 月）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "11–15 個月",
+   "details": [
+    [
+     "學費",
+     "11 及 15 個月版：9 月入學 €93,900、1 月入學 €89,900；每年檢討。"
+    ]
+   ],
+   "sources": [
+    [
+     "IE：國際 MBA 學費",
+     "https://www.ie.edu/business-school/programs/mba/international-mba/admissions-fees-funding/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "eu-esade",
+   "subject": "eu",
+   "region": "巴塞隆納",
+   "code": "ESADE",
+   "title": "ESADE MBA",
+   "badge": "獎學金高",
+   "url": "https://www.esade.edu/en/programmes/mba/full-time-mba/fees-financing/scholarships",
+   "internal": "",
+   "intro": "西班牙 ESADE 商學院，巴塞隆納。全日制 MBA。",
+   "duration": "€82,500（2027）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "全日制",
+   "details": [
+    [
+     "學費",
+     "2027 年 9 月入學 €82,500，另申請費 €150。"
+    ],
+    [
+     "獎學金",
+     "錄取後可申，覆蓋學費 50%–85%，名額有限。"
+    ]
+   ],
+   "sources": [
+    [
+     "ESADE：學費及獎學金",
+     "https://www.esade.edu/en/programmes/mba/full-time-mba/fees-financing/scholarships"
     ]
    ],
    "fund": "na",
@@ -565,6 +945,287 @@
    "status": "check"
   },
   {
+   "id": "ap-ceibs",
+   "subject": "asia",
+   "region": "上海",
+   "code": "中歐國際",
+   "title": "CEIBS MBA",
+   "badge": "亞洲名校",
+   "url": "https://www.ceibs.edu/mba/fees-financial-aid",
+   "internal": "",
+   "intro": "中歐國際工商學院 China Europe International Business School，上海。16 個月，另有 12 個月選項。",
+   "duration": "RMB 488,000",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "16 個月",
+   "details": [
+    [
+     "學費",
+     "2027 入學（MBA 2029）16 個月 RMB 488,000，約 US$72,500。"
+    ],
+    [
+     "獎學金",
+     "錄取者自動考慮優秀及多元獎學金；另有免息貸款。"
+    ]
+   ],
+   "sources": [
+    [
+     "中歐：學費及資助",
+     "https://www.ceibs.edu/mba/fees-financial-aid"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "ap-cuhk",
+   "subject": "asia",
+   "region": "香港",
+   "code": "香港中大",
+   "title": "CUHK MBA",
+   "badge": "QS 第 18",
+   "url": "https://mba.cuhk.edu.hk/?p=10130",
+   "internal": "",
+   "intro": "香港中文大學 The Chinese University of Hong Kong，QS 2027 第 18。全日制 MBA。",
+   "duration": "HK$605,000",
+   "background": "見官網",
+   "language": "GMAT／GRE",
+   "deadline": "12–24 個月",
+   "details": [
+    [
+     "學費",
+     "2026 入學 HK$605,000，另學生活動費 HK$10,000；訂金 HK$90,000。"
+    ]
+   ],
+   "sources": [
+    [
+     "中大：全日制 MBA 學費",
+     "https://mba.cuhk.edu.hk/?p=10130"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "ap-rotman",
+   "subject": "asia",
+   "region": "多倫多",
+   "code": "羅特曼",
+   "title": "Rotman MBA",
+   "badge": "QS 第 32",
+   "url": "https://sgs.calendar.utoronto.ca/node/71997",
+   "internal": "",
+   "intro": "多倫多大學羅特曼管理學院 Rotman School of Management, University of Toronto，多大 QS 2027 第 32。16 個月學習＋4 個月帶薪實習。",
+   "duration": "CA$136,410（第三方）",
+   "background": "建議 2 年經驗",
+   "language": "雅思 7（單項 6.5）",
+   "deadline": "20 個月",
+   "details": [
+    [
+     "學費",
+     "國際生全日制 MBA 約 CA$136,410（第三方整理）。"
+    ],
+    [
+     "要求",
+     "雅思學術 7，各項不低於 6.5；強烈建議兩年全職經驗。"
+    ]
+   ],
+   "sources": [
+    [
+     "多倫多大學：全日制 MBA",
+     "https://sgs.calendar.utoronto.ca/node/71997"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "ap-mbs",
+   "subject": "asia",
+   "region": "墨爾本",
+   "code": "墨爾本商",
+   "title": "MBS MBA",
+   "badge": "澳洲第一",
+   "url": "https://mbs.edu/degree-programs/full-time-mba-master-of-marketing",
+   "internal": "",
+   "intro": "墨爾本商學院 Melbourne Business School（墨爾本大學），墨大 QS 2027 第 22；QS 全球 MBA 排名 2026 澳洲第一。",
+   "duration": "A$92,250（第三方）",
+   "background": "見官網",
+   "language": "見官網",
+   "deadline": "最長兩年",
+   "details": [
+    [
+     "學費",
+     "全日制 MBA 約 A$92,250（第三方整理）。"
+    ],
+    [
+     "排名",
+     "QS 全球 MBA 排名 2026：澳洲第一、全球第 31。"
+    ]
+   ],
+   "sources": [
+    [
+     "墨爾本商學院：全日制 MBA",
+     "https://mbs.edu/degree-programs/full-time-mba-master-of-marketing"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "sc-chevening",
+   "subject": "sch",
+   "region": "英國政府",
+   "code": "志奮領",
+   "title": "Chevening",
+   "badge": "上限 £22,000",
+   "url": "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/chevening-scholarships/",
+   "internal": "",
+   "intro": "英國政府全額獎學金，資助一年制碩士學費及生活費；讀 MBA 學費上限 £22,000，超出部分自付。",
+   "duration": "—",
+   "background": "學士畢業滿兩年",
+   "language": "—",
+   "deadline": "每年 10 月初截止",
+   "details": [
+    [
+     "MBA 上限",
+     "MBA 學費資助上限 £22,000，其餘自付；生活費等津貼照發。"
+    ],
+    [
+     "2027-28",
+     "申請於 2026 年 10 月 6 日截止。"
+    ]
+   ],
+   "sources": [
+    [
+     "帝國理工：志奮領",
+     "https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-taught/grants-scholarships/international-scholarship-collaborations/chevening-scholarships/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "sc-need",
+   "subject": "sch",
+   "region": "美國名校",
+   "code": "需求型",
+   "title": "Need-based",
+   "badge": "看家庭收入",
+   "url": "https://www.gsb.stanford.edu/programs/mba/financial-aid/international-students",
+   "internal": "",
+   "intro": "哈佛、史丹佛等只按經濟需要發獎學金，不看成績；國際生同樣可申，要交家庭財務資料。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "錄取後申請",
+   "details": [
+    [
+     "哈佛",
+     "約一半學生獲需求型資助。"
+    ],
+    [
+     "史丹佛",
+     "2026 屆平均每年約 US$50,000。"
+    ]
+   ],
+   "sources": [
+    [
+     "史丹佛商學院：助學金",
+     "https://www.gsb.stanford.edu/programs/mba/financial-aid/international-students"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "sc-merit",
+   "subject": "sch",
+   "region": "各校",
+   "code": "優秀獎學",
+   "title": "Merit",
+   "badge": "10%–85%",
+   "url": "https://www.wbs.ac.uk/courses/mba/full-time/fees/",
+   "internal": "",
+   "intro": "多數學校錄取時自動考慮：華威 10%–50%、ESADE 50%–85%、巴黎高商多項合計最多 50%。越早一輪申請名額越多。",
+   "duration": "—",
+   "background": "—",
+   "language": "—",
+   "deadline": "早輪申請",
+   "details": [
+    [
+     "例子",
+     "華威 10%–50%；ESADE 50%–85%；巴黎高商合計上限 50%；柏克萊約半數新生獲獎。"
+    ]
+   ],
+   "sources": [
+    [
+     "華威商學院：學費及獎學金",
+     "https://www.wbs.ac.uk/courses/mba/full-time/fees/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "sc-women",
+   "subject": "sch",
+   "region": "女性",
+   "code": "女性獎學",
+   "title": "Forté",
+   "badge": "合作學校",
+   "url": "https://www.wbs.ac.uk/courses/mba/full-time/fees/",
+   "internal": "",
+   "intro": "福特基金會（Forté Foundation）與多間商學院合作設女性獎學金，例如華威、巴黎高商、帝國理工。",
+   "duration": "—",
+   "background": "女性申請人",
+   "language": "—",
+   "deadline": "隨申請提交",
+   "details": [
+    [
+     "例子",
+     "華威設兩個 US$20,000 福特獎學金；巴黎高商、帝國理工亦有合作。"
+    ]
+   ],
+   "sources": [
+    [
+     "華威商學院：獎學金",
+     "https://www.wbs.ac.uk/courses/mba/full-time/fees/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "sc-alumni",
+   "subject": "sch",
+   "region": "校友",
+   "code": "校友優惠",
+   "title": "Alumni",
+   "badge": "10%–20%",
+   "url": "https://www.jbs.cam.ac.uk/masters-degrees/mba/fees-funding/",
+   "internal": "",
+   "intro": "本科或碩士母校讀 MBA 常有折扣：劍橋校友減 £10,000、帝國理工校友 MBA 學費兩成。",
+   "duration": "—",
+   "background": "母校畢業生",
+   "language": "—",
+   "deadline": "入學時申請",
+   "details": [
+    [
+     "例子",
+     "劍橋校友 MBA 學費減 £10,000；帝國理工校友 MBA 獲學費 20% 獎學金。"
+    ]
+   ],
+   "sources": [
+    [
+     "劍橋賈吉：學費",
+     "https://www.jbs.cam.ac.uk/masters-degrees/mba/fees-funding/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
    "id": "svc-assess",
    "subject": "svc",
    "region": "OTC",
@@ -573,7 +1234,7 @@
    "badge": "免費",
    "url": "",
    "internal": "",
-   "intro": "把錄取通知、獎學金、目標行業及想留哪個國家發來，OTC 免費幫你算總成本和簽證時間，比較哪一間划算。",
+   "intro": "把錄取通知、獎學金、目標行業及想留哪個國家發來，OTC 免費幫你算總成本和簽證時間，比較哪一間划算，並整理可申請的獎學金。",
    "duration": "—",
    "background": "—",
    "language": "—",

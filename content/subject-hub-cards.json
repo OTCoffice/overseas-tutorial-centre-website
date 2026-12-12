@@ -133,6 +133,22 @@
   {
    "tab": "商科法學",
    "group": "biz",
+   "title": "MBA留學",
+   "region": "商科",
+   "desc": "哈佛、史丹佛、華頓、倫敦商學院、INSEAD 等 29 所 MBA 學費、獎學金與畢業簽證比較。",
+   "chips": [
+    "MBA",
+    "獎學金"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/mba-programmes/"
+   },
+   "id": "mba"
+  },
+  {
+   "tab": "商科法學",
+   "group": "biz",
    "title": "商科選校",
    "region": "商科",
    "desc": "經濟、金融、管理、市場營銷：數學基礎、案例分析與學術表達。",
