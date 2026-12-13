@@ -42,9 +42,13 @@ async function totalCount(){
 }
 const expected=await totalCount();
 if(!Number.isSafeInteger(expected)||expected<1)throw Error('Invalid source count');
+const expectedTotal=arg('expected-total',expected);
+if(expected!==expectedTotal)throw Error('Source count changed; reconcile checkpoint before importing');
+if(start%size!==0||start>=expected)throw Error('Invalid checkpoint offset');
 const seen=new Set();let received=0,committed=0,pages=0;
 for(let offset=start;offset<expected&&pages<maxPages;offset+=size,pages++){
  const url=pageUrl(offset),{raw,data}=await get(url);
+ if(source==='mon-master'&&Number(data.total_count)!==expected)throw Error('Source count changed during pagination at '+offset);
  const records=source==='cricos'?(data.success&&data.result.records):data.results;
  if(!Array.isArray(records)||records.length!==Math.min(size,expected-offset))throw Error('Unexpected page length at '+offset);
  const unique=new Map();
@@ -63,4 +67,4 @@ for(let offset=start;offset<expected&&pages<maxPages;offset+=size,pages++){
  await sleep(350);
 }
 const endCount=await totalCount();
-console.log(JSON.stringify({source,apply,expectedSourceRows:expected,received,distinctKeys:seen.size,processedWriteRows:committed,sourceCountAfter:endCount,allPagesFetched:start===0&&received===expected&&endCount===expected,coverage:'Source rows may contain duplicate course identifiers; mutable API pagination is not an immutable snapshot. Do not assert complete coverage until reconciled to an official export.'}));
+console.log(JSON.stringify({source,apply,expectedSourceRows:expected,received,distinctKeys:seen.size,processedWriteRows:committed,sourceCountAfter:endCount,allPagesFetched:start===0&&received===expected&&endCount===expected,allDistinct:start===0&&seen.size===expected&&received===expected&&endCount===expected,coverage:'Source rows may contain duplicate course identifiers; mutable API pagination is not an immutable snapshot. Do not assert complete coverage until reconciled to an official export.'}));
