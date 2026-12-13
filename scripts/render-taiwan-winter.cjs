@@ -1,6 +1,8 @@
 const fs=require('fs'),path=require('path'),{execFileSync}=require('child_process');
 const root=path.resolve(__dirname,'..');process.chdir(root);
-const names=['taiwan-winter','fu-jen-winter','soochow-winter'];
+const names = process.argv.includes('--hub-only')
+  ? ['taiwan-winter']
+  : ['taiwan-winter', 'fu-jen-winter', 'soochow-winter'];
 execFileSync(process.execPath,['scripts/render-herald.cjs',...names.flatMap(n=>['--service','content/'+n+'.json'])],{stdio:'inherit'});
 const a=require('../content/taiwan-winter.json');
 const p='zh/summer-school-alliance/index.html';let s=fs.readFileSync(p,'utf8');
