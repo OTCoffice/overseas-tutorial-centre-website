@@ -142,6 +142,8 @@ const groups=[
       ["打工度假","/zh/work-travel-alliance/","按地區查閱各國打工度假、青年流動、暑期工作交流及行前服務。"],
       ["季節工","/zh/services/uk-seasonal-worker/","六家獲批營運商、招募地區、官方申請及聯絡方式。"],
       ["紅白紅卡","/zh/services/austria-red-white-red-card/","奧地利打分制工作居留：緊缺職業、薪資門檻、家屬團聚與 5 年永居。"],
+      ["中文碩士","/zh/services/chinese-major-masters/","漢語言文學留學上集・本專業與漢學研究。"],
+      ["跨科碩士","/zh/services/chinese-major-conversion/","漢語言文學留學下集・跨專業申請。"],
       ["中文出路","/zh/services/chinese-major-abroad/","中文系出國：海外教中文崗位、國際中文教師證書、語言翻譯碩士與第二外語選擇。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
       ["澳洲幼教","/zh/services/australia-early-childhood/","幼教老師及托育員：ACECQA 評估、482／186 擔保、維州 190、加薪與入行獎勵。"],

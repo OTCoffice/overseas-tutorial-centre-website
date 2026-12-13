@@ -181,6 +181,7 @@ require('./scripts/render-hong-kong-taught-masters.cjs');
 require('./scripts/render-chsi-report-guide.cjs');
 require('./scripts/render-austria-red-white-red-card.cjs');
 require('./scripts/render-chinese-major-abroad.cjs');
+require('./scripts/render-chinese-masters.cjs');
 require('./scripts/render-film-directing-masters.cjs');
 require('./scripts/render-canada-us-study-work-compare.cjs');
 require('./scripts/render-hong-kong-maritime-logistics-masters.cjs');

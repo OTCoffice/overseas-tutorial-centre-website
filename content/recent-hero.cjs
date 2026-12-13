@@ -1,7 +1,7 @@
 // Opt-in hero revision for the three approved companion pages; no global redesign.
 const {heroFacts}=require('./hero-facts.cjs');
 const facts=require('./hero-facts.json');
-const routes=new Set(['/zh/services/runxue/','/zh/services/australia-study/','/zh/services/new-zealand-study/']);
+const routes=new Set(['/zh/services/chinese-major-conversion/','/zh/services/chinese-major-masters/','/zh/services/runxue/','/zh/services/australia-study/','/zh/services/new-zealand-study/']);
 module.exports=function refineHero(html,route){
  if(!routes.has(route))return html;
  html=html.replace('class="page-hero services-hero"','class="page-hero services-hero" data-hero-refined="true"');
