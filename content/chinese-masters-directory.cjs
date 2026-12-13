@@ -34,7 +34,9 @@ html:root body.masters .cd .cd-top{min-height:2.8em}
 html:root body.masters .cd .cd-note{overflow-wrap:anywhere}
 html:root body.masters .cd .cd-btns{margin-top:auto!important}
 html:root body.masters .cd .cd-bar{flex-wrap:wrap!important}
-html:root body.masters .services-hero .actions{display:flex;flex-wrap:wrap;gap:6px}
+html:root:root:root body:is(.masters,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout .actions{display:flex!important;align-items:center!important;flex-direction:row!important;flex-wrap:wrap!important;gap:5px!important}
+html:root:root:root body:is(.masters,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout .actions a.btn{flex:0 0 auto!important;min-width:0!important;min-height:32px!important;width:auto!important;padding:6px 9px!important;white-space:nowrap!important;font-size:12px!important}
+@media(max-width:600px){html:root:root body.masters .cd .cd-card h3,html:root:root body.masters .cd .cd-top{min-height:0!important}html:root:root body.masters .cd .cd-desc{height:auto!important;min-height:3.3em}}
 html:root body.masters .services-hero .actions .btn{width:auto!important;padding:6px 12px!important;font-size:12px!important}
 
 html:root body.masters .cd .cd-desc{line-height:1.65!important;height:6.6em!important;flex:none!important;display:-webkit-box!important;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
