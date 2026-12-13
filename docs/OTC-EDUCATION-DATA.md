@@ -15,3 +15,6 @@ This is a reviewable backend foundation, not a deployed service. Existing OTC us
 
 ## Vercel Hobby function budget (2026-12-13)
 The main site already uses 12 API entrypoints. Education operations MUST remain handlers in lib/ and route through api/study-helper.js with explicit otcEducation dispatch and stable rewrites. Never add separate files under api/ for education. Run `node --test tests/education-routing.test.mjs tests/education-engine.test.mjs` and confirm preview READY before release. Do not upgrade billing or change production configuration without approval.
+
+## Profile workflow v2
+Anonymous academic/work/portfolio tags, manually transcribed percentage grades, exclusions, same-currency tuition budget, exam/result dates, employment-country statistics and print output. Extended inputs stay client-side; career lookup sends only country and search term. Pending course records are separate from approved results. No document upload or automated transcript OCR yet. Run node --test tests/education-advisory.test.mjs before release; verify browser form and POST. No student examples or personal information in the repository.
