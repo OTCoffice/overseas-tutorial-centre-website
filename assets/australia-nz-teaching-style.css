@@ -1,0 +1,13 @@
+/* 澳紐教師：2026-12-13 已確認「題圖同色」；保留原有短色條。 */
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero{background:#1b263d!important;border-bottom-color:#b3983c!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero :is(.oah-kicker,.oah-sub){color:#e4c665!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero :is(h1,.oah-desc){color:#faf7ef!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero .oah-primary{background:#74333a!important;border-color:#74333a!important;color:#faf7ef!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a{background:#263650!important;border-left:0!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:hover{background:#304360!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-label,html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-more{color:#e4c665!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-value{color:#faf7ef!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-note{color:#e8e3d8!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a::before{width:2px!important;height:11px!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns{border:1px solid #c8ced6!important;border-radius:2px!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns :is(.cd-p,.cd-s,.cdx-btn){box-sizing:border-box!important;height:24px!important;min-height:24px!important;padding:2px 6px!important;font-size:11px!important;line-height:18px!important}
