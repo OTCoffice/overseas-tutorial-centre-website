@@ -7314,5 +7314,42 @@
   {"tab": "居留申請", "value": "居留申請", "count": "2 項", "note": "五年卡，可工作"},
   {"tab": "文件準備", "value": "文件準備", "count": "2 項", "note": "海牙認證＋西語"},
   {"tab": "入籍", "value": "入籍", "count": "1 項", "note": "結婚滿一年可申請"}
- ]
+ ],
+ "/zh/services/chsi-report-guide/": [
+  {
+    "href": "#topic-0",
+    "value": "適用情況",
+    "note": "港碩與港本"
+  },
+  {
+    "href": "#topic-1",
+    "value": "報告種類",
+    "note": "四類文件"
+  },
+  {
+    "href": "#topic-2",
+    "value": "在線報告",
+    "note": "登入與下載"
+  },
+  {
+    "href": "#topic-3",
+    "value": "成績驗證",
+    "note": "另行申請"
+  },
+  {
+    "href": "#topic-4",
+    "value": "交件核對",
+    "note": "語種與有效期"
+  },
+  {
+    "href": "#topic-5",
+    "value": "常見問題",
+    "note": "找不到怎麼辦"
+  },
+  {
+    "href": "#topic-6",
+    "value": "官方來源",
+    "note": "核對日期"
+  }
+]
 }

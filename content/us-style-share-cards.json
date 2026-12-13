@@ -2963,5 +2963,16 @@
   "開課時間",
   "報名代辦"
  ]
+},
+ {
+  "route": "/zh/services/chsi-report-guide/",
+  "slug": "chsi-report-guide",
+  "head": "學信報告",
+  "en": "CHSI Reports for Hong Kong Study",
+  "items": [
+    "港碩港本適用",
+    "報告種類與步驟",
+    "下載交件核對"
+  ]
 }
 ]
