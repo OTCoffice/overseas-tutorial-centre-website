@@ -52,3 +52,31 @@ html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section th:fir
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) #hero-facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) #hero-facts :is(.hf-note,.hf-more){display:none!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) #hero-facts :is(.hf-label,.hf-value){white-space:nowrap!important;font-size:11px!important;line-height:1.4!important}
+
+/* 2026-12-13 已確認：multicolor-hero-sample */
+
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero{background:linear-gradient(90deg,#081b2c 0%,#0d304c 41.5%,#801e1d 41.5%,#801e1d 57.5%,#c49826 57.5%,#c49826 60.5%,#091625 60.5%,#091625 100%)!important;border-bottom:3px solid #c49826!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero .oah-in.has-facts{grid-template-columns:minmax(0,.95fr) minmax(0,1.65fr)!important;gap:24px!important;padding-top:30px!important;padding-bottom:30px!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a{background:rgba(218,187,119,.20)!important;border:1px solid rgba(249,246,238,.3)!important;border-left:1px solid rgba(249,246,238,.3)!important;border-radius:0!important;padding:10px 9px 10px 18px!important;gap:4px!important;justify-content:center!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:nth-child(2){background:rgba(73,134,110,.20)!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:nth-child(3){background:rgba(144,58,50,.24)!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:nth-child(4){background:rgba(129,151,186,.16)!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts :is(.hf-label,.hf-value){color:#faf7ef!important;letter-spacing:0!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a::before{left:8px!important;top:12px!important;width:2px!important;height:11px!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:nth-child(1)::before{background:#e4bd53!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:nth-child(2)::before{background:#6eac91!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:nth-child(3)::before{background:#e57a45!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:nth-child(4)::before{background:#adb9da!important}
+@media(max-width:1000px){html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero .oah-in.has-facts{grid-template-columns:1fr!important}}
+@media(max-width:600px){html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero{background:linear-gradient(90deg,#081b2c 0%,#0d304c 61%,#801e1d 61%,#801e1d 87%,#c49826 87%,#c49826 92%,#091625 92%)!important}}
+
+
+/* 2026-12-13 已確認：hero-type-sample */
+
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero h1{font-family:"Noto Serif TC","Songti TC",serif!important;font-weight:500!important;font-synthesis:none!important;letter-spacing:.04em!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero .oah-sub{font-family:"Noto Serif TC","Songti TC",serif!important;font-weight:400!important;font-size:15px!important;line-height:1.65!important;letter-spacing:.02em!important;font-synthesis:none!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero :is(.oah-desc,.oah-btn,.oah-links){font-family:Arial,"PingFang TC","Microsoft JhengHei",sans-serif!important;font-weight:400!important;font-synthesis:none!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero .oah-desc{font-size:13px!important;line-height:1.8!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-label{font-family:Arial,"PingFang TC","Microsoft JhengHei",sans-serif!important;font-weight:500!important;font-synthesis:none!important}
+html:root:root:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-value{font-family:Arial,"PingFang TC","Microsoft JhengHei",sans-serif!important;font-weight:400!important;font-synthesis:none!important}

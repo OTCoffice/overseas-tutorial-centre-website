@@ -293,7 +293,7 @@ function reveal(id){const target=document.getElementById(id);if(!target)return;c
 document.addEventListener('click',e=>{const a=e.target.closest('#hero-facts a[href^="#"]');if(!a)return;e.preventDefault();e.stopImmediatePropagation();const id=decodeURIComponent(a.hash.slice(1));reveal(id);history.replaceState(null,'','#'+id)},true);
 if(location.hash)requestAnimationFrame(()=>reveal(decodeURIComponent(location.hash.slice(1))));
 })();</script>
-<link rel="stylesheet" href="/assets/australia-nz-teaching-style.css?v=20261213d">
+<link rel="stylesheet" href="/assets/australia-nz-teaching-style.css?v=20261213e">
 <style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
