@@ -47,3 +47,7 @@ ${renderCardDirectory(a.directory)}
 <section class="phd-contact" id="consultation"><h2>實習諮詢</h2><p>請說明專業與年級、實習方向、目標地點、可投入時間及希望協助的部分。未確定的項目可留空，初次諮詢毋須提供證件或公司機密。</p>${btn}<p class="phd-contact-meta">海外督導 OTC｜海外就業與落地服務部<br>WhatsApp +44 7947 991572 · <a href="${email}">office@overseasuk.com</a></p></section>
 <section class="phd-references"><div><h2>相關服務</h2><p><a href="/zh/services/career-contract-signing-support/">職業簽約陪跑</a> · <a href="/zh/services/business-english-study-support/">商業英語陪跑</a> · <a href="/zh/services/">服務導覽台</a></p><p>海外就業與落地服務部｜Overseas Careers &amp; Settling-in Support<br>WeChat：overseasus · 更新：2026 年 10 月</p></div><figure class="phd-cover"><img src="${cover}" width="1200" height="630" alt="實習陪跑：申請準備、面試與實習復盤" loading="lazy"><figcaption>海外督導 OTC · 實習陪跑</figcaption></figure></section>
 </div>`});};
+
+// Preserve the approved hero when this page is regenerated.
+const renderOriginal=module.exports;
+module.exports=()=>require("./recent-hero.cjs")(renderOriginal(),"/zh/services/internship-coaching/");

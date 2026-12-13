@@ -6199,13 +6199,31 @@
   {"tab": "service", "value": "申請服務", "count": "4 項", "note": "服務內容與收費"}
  ],
  "/zh/services/europe-exchange-support/": [
-  {"tab": "routes", "value": "交換途徑", "count": "7 項", "note": "校際、自費、荷比法北歐"},
-  {"tab": "apply", "value": "申請準備", "count": "4 項", "note": "資格、港大交換、提名、文件"},
-  {"tab": "credits", "value": "選課學分", "count": "4 項", "note": "授課語言、學分轉換"},
-  {"tab": "cost", "value": "費用行前", "count": "4 項", "note": "學費、預算、簽證、住宿"},
-  {"tab": "return", "value": "在外返校", "count": "3 項", "note": "實習、升碩、學分認可"},
-  {"tab": "service", "value": "申請服務", "count": "5 項", "note": "服務內容與收費"}
- ],
+  {
+    "tab": "apply",
+    "label": "申請起點",
+    "value": "先核資格與提名",
+    "note": ""
+  },
+  {
+    "tab": "credits",
+    "label": "選課規劃",
+    "value": "先確認學分認可",
+    "note": ""
+  },
+  {
+    "tab": "cost",
+    "label": "行前預算",
+    "value": "學費生活費分開算",
+    "note": ""
+  },
+  {
+    "tab": "return",
+    "label": "返校安排",
+    "value": "銜接學分與升學",
+    "note": ""
+  }
+],
  "/zh/immigration-alliance/germany": [
   {
    "tab": "otc",
@@ -7296,38 +7314,53 @@
  "/zh/services/chsi-report-guide/": [
   {
     "href": "#topic-0",
-    "value": "適用情況",
-    "note": "港碩與港本"
+    "label": "適用背景",
+    "value": "港碩港本分開看",
+    "note": ""
   },
   {
     "href": "#topic-1",
-    "value": "報告種類",
-    "note": "四類文件"
+    "label": "報告選擇",
+    "value": "按院校清單準備",
+    "note": ""
   },
   {
     "href": "#topic-2",
-    "value": "在線報告",
-    "note": "登入與下載"
-  },
-  {
-    "href": "#topic-3",
-    "value": "成績驗證",
-    "note": "另行申請"
+    "label": "辦理起點",
+    "value": "登入學信網核對",
+    "note": ""
   },
   {
     "href": "#topic-4",
-    "value": "交件核對",
-    "note": "語種與有效期"
+    "label": "交件檢查",
+    "value": "語種有效期及直送",
+    "note": ""
+  }
+],
+ "/zh/services/internship-coaching/": [
+  {
+    "href": "#apply-cv",
+    "label": "申請準備",
+    "value": "履歷求職信與面試",
+    "note": ""
   },
   {
-    "href": "#topic-5",
-    "value": "常見問題",
-    "note": "找不到怎麼辦"
+    "href": "#pick-three-routes",
+    "label": "實習選擇",
+    "value": "先看任務與督導",
+    "note": ""
   },
   {
-    "href": "#topic-6",
-    "value": "官方來源",
-    "note": "核對日期"
+    "href": "#section-4",
+    "label": "在崗復盤",
+    "value": "整理經驗與成果",
+    "note": ""
+  },
+  {
+    "href": "#consultation",
+    "label": "服務安排",
+    "value": "按範圍與期限確認",
+    "note": ""
   }
 ]
 }
