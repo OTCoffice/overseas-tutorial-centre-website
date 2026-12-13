@@ -11,3 +11,8 @@ test('missing language component',()=>assert.equal(assess({...p,englishComponent
 test('conflicting rules',()=>assert.equal(assess(p,c,[r,{...r,min_grade:3.5}],now).status,'review_required'));
 test('stale source',()=>assert.equal(assess(p,c,[r],new Date('2028-01-01')).status,'review_required'));
 test('invalid numeric range',()=>assert.throws(()=>validateProfile({...p,grade:5})));
+
+test('null and blank grade thresholds require review',()=>{for(const min_grade of [null,'',' ',false,'NaN',5])assert.equal(assess(p,c,[{...r,min_grade}],now).status,'review_required');});
+test('missing or malformed English threshold requires review',()=>{for(const english_min of [null,'',' ',false,'NaN',10])assert.equal(assess(p,c,[{...r,english_min}],now).status,'review_required');});
+test('invalid language component threshold requires review',()=>{for(const english_component_min of ['',' ',false,'NaN',10])assert.equal(assess(p,c,[{...r,english_component_min}],now).status,'review_required');});
+test('valid PostgreSQL numeric strings remain comparable',()=>assert.equal(assess(p,c,[{...r,min_grade:'3.0',english_min:'7.0',english_component_min:'6.5'}],now).status,'published_thresholds_met'));
