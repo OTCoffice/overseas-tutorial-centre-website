@@ -12,3 +12,6 @@ This is a reviewable backend foundation, not a deployed service. Existing OTC us
 1. Connect database, run migration and verify grants. Import ROR snapshot and validate counts/status; implement source-specific course and outcome adapters and approved rule ingestion.
 2. Run tests and integration tests with real PostgreSQL. Confirm empty catalogue and missing credentials return honest statuses. Configure rate limiting before public launch. Verify API deployment on preview.
 3. Connect approved OTC frontend to POST /api/education-plan/ with validated profile fields. Do not expose credentials or submit personal details. Consent-based CRM and narrative AI are separate later modules. Use official data citations, verified dates, no implied admission guarantee.
+
+## Vercel Hobby function budget (2026-12-13)
+The main site already uses 12 API entrypoints. Education operations MUST remain handlers in lib/ and route through api/study-helper.js with explicit otcEducation dispatch and stable rewrites. Never add separate files under api/ for education. Run `node --test tests/education-routing.test.mjs tests/education-engine.test.mjs` and confirm preview READY before release. Do not upgrade billing or change production configuration without approval.

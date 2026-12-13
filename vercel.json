@@ -143,6 +143,38 @@
     {
       "source": "/api/client-account/:accountPath*",
       "destination": "/api/client-auth/?path=account"
+    },
+    {
+      "source": "/api/education-plan",
+      "destination": "/api/study-helper?otcEducation=plan"
+    },
+    {
+      "source": "/api/education-plan/",
+      "destination": "/api/study-helper/?otcEducation=plan"
+    },
+    {
+      "source": "/api/education-catalogue",
+      "destination": "/api/study-helper?otcEducation=catalogue"
+    },
+    {
+      "source": "/api/education-catalogue/",
+      "destination": "/api/study-helper/?otcEducation=catalogue"
+    },
+    {
+      "source": "/api/education-equivalences",
+      "destination": "/api/study-helper?otcEducation=equivalences"
+    },
+    {
+      "source": "/api/education-equivalences/",
+      "destination": "/api/study-helper/?otcEducation=equivalences"
+    },
+    {
+      "source": "/api/education-outcomes",
+      "destination": "/api/study-helper?otcEducation=outcomes"
+    },
+    {
+      "source": "/api/education-outcomes/",
+      "destination": "/api/study-helper/?otcEducation=outcomes"
     }
   ]
 }
