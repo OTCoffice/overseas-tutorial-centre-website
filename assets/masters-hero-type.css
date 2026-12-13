@@ -1,0 +1,40 @@
+/* Noto Serif CJK TC Bold, subset of the two hero texts. See masters-serif-OFL.txt. */
+@font-face {
+  font-family: "Masters Serif TC";
+  src: url("masters-serif.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Match the approved type sample without resetting the hero layout or line heights. */
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout {
+  --ma-eyebrow: 26px;
+  --ma-heading: 54px;
+  --ma-subtitle: 30px;
+  --ma-intro: 16px;
+  --ma-action: 15px;
+  --ma-category: 23px;
+  --ma-caption: 16px;
+
+  & :is(.eyebrow,h1,h2,.hero-sub,.actions a.btn,#hero-facts .hf-label,#hero-facts .hf-value) {
+    font-family: "Masters Serif TC","Noto Serif CJK TC","Noto Serif TC","Songti TC",serif !important;
+    font-weight: 700 !important;
+  }
+  & .eyebrow { font-size: var(--ma-eyebrow) !important; }
+  & h1 { font-size: var(--ma-heading) !important; }
+  & h2 { font-size: var(--ma-subtitle) !important; }
+  & .hero-sub { font-size: var(--ma-intro) !important; }
+  & .actions a.btn { font-size: var(--ma-action) !important; }
+  & #hero-facts .hf-label { font-size: var(--ma-category) !important; }
+  & #hero-facts .hf-value { font-size: var(--ma-caption) !important; }
+
+  @media (max-width:600px) {
+    --ma-eyebrow: 17px;
+    --ma-heading: 34px;
+    --ma-subtitle: 21px;
+    --ma-intro: 15px;
+    --ma-action: 13px;
+    --ma-category: 18px;
+    --ma-caption: 14px;
+  }
+}
