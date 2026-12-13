@@ -3,15 +3,15 @@
  "path": "/zh/services/korea-art-design-study/",
  "titleZh": "韓國設計｜弘益、國民、首爾大、中央大等 16 所設計藝術院校：本科、插班、碩士作品集與 TOPIK｜海外督導 OTC",
  "summaryZh": "韓國設計與藝術留學：弘益、國民、首爾大學、梨花、中央、建國等 16 所院校的學費、TOPIK 與作品集要求，本科、插班、碩士、交換四條路線，以及 OTC 申請與作品集輔導收費。",
- "socialImageVersion": "v=20261211-1",
+ "socialImageVersion": "v=20261213-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "shareImageZh": "/assets/social/korea-art-design-study-share-20261211.png",
+ "shareImageZh": "/assets/social/korea-art-design-study-share-20261213.png",
  "socialTitleZh": "韓國設計",
  "socialImageSource": "share-only",
  "bodyFormat": "card-directory",
  "name": "韓國設計",
- "updated": "2026-12-11",
+ "updated": "2026-12-13",
  "directory": {
   "title": "韓國設計",
   "tabs": [
@@ -127,8 +127,8 @@
     "loc": "首爾・麻浦",
     "zh": "弘益大學",
     "en": "Hongik University",
-    "prog": "韓國設計美術第一梯隊：視覺傳達、工業、數碼媒體設計",
-    "fee": "碩士：產業美術大學院設計約 ₩636.4 萬（第三方公示）；本科以官網為準",
+    "prog": "視覺傳達、產業設計、數碼媒體設計。一般大學院與產業美術大學院均設產業設計方向。",
+    "fee": "按學位及大學院查當學期收費",
     "req": "本科 TOPIK 達標＋作品；碩士看作品集與研究計畫",
     "tag": "QS 2027 第 1401+",
     "href": "https://www.hongik.ac.kr"
@@ -462,7 +462,7 @@
       "label": "選校",
       "key": "對好<em>學系與門檻</em>",
       "text": "列 5 所左右，核對實技、TOPIK 和截止日。",
-      "tag": "5 校起"
+      "tag": "確認名單"
      },
      {
       "label": "作品文書",
