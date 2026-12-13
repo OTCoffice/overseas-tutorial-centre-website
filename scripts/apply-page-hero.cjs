@@ -97,7 +97,15 @@ function heroButtons(html, route, lang) {
   let done = false;
   // 標準服務頁 hero
   html = html.replace(/(<section class="page-hero services-hero"[\s\S]*?<div class="actions">)([\s\S]*?)(<\/div>)/, (m, a, inner, c) => {
-    const as = (inner.match(/<a\b[^>]*>[\s\S]*?<\/a>/g) || []).filter(x => !/btn-back/.test(x));
+    const links = inner.match(/<a\b[^>]*>[\s\S]*?<\/a>/g) || [];
+    if (a.includes('data-hero-size="compact"') &&
+        links.some(link => link.includes('btn-primary')) &&
+        links.some(link => link.includes('btn-back') && attr(link, 'href') === parent) &&
+        links.some(link => attr(link, 'href') === '/zh/site-directory/')) {
+      done = true;
+      return m;
+    }
+    const as = links.filter(x => !/btn-back/.test(x));
     const prim = as.find(x => /btn-primary/.test(x)); const dir = as.find(x => /全站目錄|site-directory/.test(x));
     const rest = as.filter(x => x !== prim && x !== dir);
     done = true;
