@@ -1,0 +1,51 @@
+/* Chinese studies directory. Only the page title uses display type. */
+@font-face {
+  font-family: "Masters Serif TC";
+  src: url("masters-serif.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout h1 {
+  font-family: "Masters Serif TC","Noto Serif CJK TC","Noto Serif TC","Songti TC",serif !important;
+  font-size: 22px !important;
+  font-weight: 700 !important;
+}
+
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout :is(.eyebrow,h2,.hero-sub,.actions a.btn,#hero-facts .hf-label,#hero-facts .hf-value) {
+  font-family: inherit !important;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  letter-spacing: normal !important;
+}
+
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout .actions a.btn,
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout #hero-facts.hf-compact > a {
+  box-sizing: border-box !important;
+  min-height: 30px !important;
+  height: auto !important;
+  padding: 4px 6px !important;
+  line-height: 1.4 !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout #hero-facts.hf-compact {
+  grid-template-columns: repeat(4, max-content) !important;
+  justify-content: end !important;
+  gap: 5px !important;
+}
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout #hero-facts.hf-compact > a {
+  flex-direction: row !important;
+  gap: 4px !important;
+  padding-left: 11px !important;
+}
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout #hero-facts.hf-compact > a::before {
+  top: calc(50% - 5px) !important;
+  left: 5px !important;
+}
+@media (max-width: 900px) {
+  html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout #hero-facts.hf-compact { grid-template-columns: repeat(2, max-content) !important; justify-content: start !important; }
+}
+@media (pointer: coarse) {
+  html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout .actions a.btn, html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout #hero-facts.hf-compact > a { min-height: 36px !important; }
+}

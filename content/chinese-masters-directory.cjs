@@ -17,7 +17,7 @@ module.exports=a=>{
  const tabs=a.groups.map(label=>({id:label,label}));
  const select=(key,label)=>`<select aria-label="${label}" id="pick-${key}"><option value="">${label}</option>${[...new Set(a.programmes.map(p=>p[key]))].map(x=>'<option>'+esc(x)+'</option>').join('')}</select>`;
  const footer=`<details><summary>申請資格與年度</summary><p>本頁為精選目錄。研究室和歷年課表供選題參考，申請前請確認該年度是否招收海外碩士生。外文名稱供檢索，研究方向未必是獨立學位。卡片只列已查到的費用和期限，空缺不代表免學費或全年收生。「未限學科」指所查條件未寫明科系限制。英國學位等級須按原學歷所在地換算。</p><p>讀中文相關課程也要查授課、考試及論文語言。日本的「博士前期課程」可對應碩士階段，報名前請核對學位名稱。</p></details><details><summary>學費與獎學金</summary><p>學費按所列年度、身份及修讀方式計算，住宿及生活費另計。未列金額或日期的項目請查院校當季簡章。申請獎學金須另查資格和截止日。</p></details><details><summary>選校與申請服務</summary><p>準備成績單、語言成績、預算和入學年份，透過頁首「立即諮詢」聯絡海外督導。初步選校諮詢免費，正式委託前確認服務及報價。院校申請費、考試及翻譯等費用另計。</p><a href="/zh/application-fees/">服務收費</a></details><p><a href="${parent}">中文出路</a>　<a href="${a.other}">${other}</a></p>`;
- const dir=renderCardDirectory({title:first?'課程與研究方向':'課程與本科要求',subtitle:'精選 30 項 · 2026 年 12 月 13 日核對，收錄不表示現正招生。',searchPlaceholder:'搜尋院校、課程或關鍵詞',groupTitle:'符合條件',tabs,groups:tabs,cards,footer})
+ const dir=renderCardDirectory({title:first?'課程與研究方向':'課程與本科要求',subtitle:(first?new Set(a.programmes.map(p=>p.country)).size+' 個國家和地區 · ':'')+'精選 '+cards.length+' 項 · 2026 年 12 月 13 日核對，收錄不表示現正招生。',searchPlaceholder:'搜尋院校、課程或關鍵詞',groupTitle:'符合條件',tabs,groups:tabs,cards,footer})
  .replace(/<h3>[^<]*<\/h3>\s*<div class="cd-desc">(<div class="ma-names">[\s\S]*?<\/dl>)<\/div>/g,'$1')
  .replace('<div class="cd-head">','<div class="cd-head"><a class="next-part" href="'+a.other+'">'+other+'</a>')
  .replace('<div class="cd-grouphead">','<div class="cd-bar">'+select('country','所有地區')+select('background','所有背景')+'<button type="button" id="clear-all">清除篩選</button></div><div class="cd-grouphead" aria-live="polite">')
@@ -78,5 +78,5 @@ html:root body.masters .cd .cd-search:focus{font-size:16px!important}
 html:root body.masters .cd :is(.cd-card,.cd-sec)[style*="display: none"]{display:none!important}
 @media(max-width:580px){.masters .next-part{display:block;float:none}.masters .cd .cd-search{margin-left:0}.masters .cd{padding-inline:12px}}
 </style>${first?compactStyles:''}`;
- return refine(pageShell({title:a.titleZh,current:'services',bodyClass:'professional-page masters',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+dir}).replace('</head>',css+'<link rel="stylesheet" href="/assets/masters-hero-type.css?v=20261213d"></head>'),a.path);
+ return refine(pageShell({title:a.titleZh,current:'services',bodyClass:'professional-page masters',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+dir}).replace('</head>',css+'<link rel="stylesheet" href="/assets/'+(first?'masters-world-type.css?v=20261213e':'masters-hero-type.css?v=20261213d')+'"></head>'),a.path);
 };
