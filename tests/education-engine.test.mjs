@@ -1,7 +1,7 @@
 import test from 'node:test';import assert from 'node:assert/strict';import {assess,validateProfile} from '../lib/education-engine.mjs';
 const p={qualificationCountry:'TW',grade:3,gradeScale:'gpa4.3',level:'master',intakeYear:2028,countries:['GB'],subjects:['finance'],completedSubjects:['statistics'],englishTest:'IELTS Academic',englishScore:7,englishComponentMin:6.5};
 const c={id:'fixture',intake_year:2028,review_status:'approved',reviewed_on:'2026-12-01',official_url:'https://example.org/course',subjects:['finance']};
-const r={review_status:'approved',intake_year:2028,qualification_country:'TW',institution_scope:'all',grade_scale:'gpa4.3',min_grade:3,english_test:'IELTS Academic',english_min:7,english_component_min:6.5,required_subjects:['statistics'],additional_review:false,reviewed_on:'2026-12-01',source_url:'https://example.org/requirements'};
+const r={programme_id:'fixture',review_status:'approved',intake_year:2028,qualification_country:'TW',institution_scope:'all',grade_scale:'gpa4.3',min_grade:3,english_test:'IELTS Academic',english_min:7,english_component_min:6.5,required_subjects:['statistics'],additional_review:false,reviewed_on:'2026-12-01',source_url:'https://example.org/requirements'};
 const now=new Date('2026-12-13T12:00:00Z');
 test('matching published requirements only',()=>assert.equal(assess(p,c,[r],now).status,'published_thresholds_met'));
 test('no GPA conversion',()=>assert.equal(assess({...p,gradeScale:'gpa4'},c,[r],now).status,'review_required'));
@@ -16,3 +16,10 @@ test('null and blank grade thresholds require review',()=>{for(const min_grade o
 test('missing or malformed English threshold requires review',()=>{for(const english_min of [null,'',' ',false,'NaN',10])assert.equal(assess(p,c,[{...r,english_min}],now).status,'review_required');});
 test('invalid language component threshold requires review',()=>{for(const english_component_min of ['',' ',false,'NaN',10])assert.equal(assess(p,c,[{...r,english_component_min}],now).status,'review_required');});
 test('valid PostgreSQL numeric strings remain comparable',()=>assert.equal(assess(p,c,[{...r,min_grade:'3.0',english_min:'7.0',english_component_min:'6.5'}],now).status,'published_thresholds_met'));
+
+test('rule belongs to exact programme',()=>assert.equal(assess(p,c,[{...r,programme_id:'other'}],now).status,'review_required'));
+test('rule with no programme identity is not applicable',()=>assert.equal(assess(p,c,[{...r,programme_id:undefined}],now).status,'review_required'));
+test('unknown institution scope does not match unknown applicant institution',()=>assert.equal(assess(p,c,[{...r,institution_scope:undefined}],now).status,'review_required'));
+test('unverified programme cannot generate a formal grade gap',()=>{for(const course of [{...c,review_status:'pending'},{...c,intake_year:2027},{...c,reviewed_on:'2024-01-01'}]){const x=assess({...p,grade:2},course,[r],now);assert.equal(x.status,'review_required');assert.equal(x.gaps.length,0);}});
+test('invalid calendar date is not a verified source date',()=>assert.equal(assess(p,c,[{...r,reviewed_on:'2026-11-31'}],now).status,'review_required'));
+test('source remains fresh throughout its 365th UTC calendar day',()=>assert.equal(assess(p,{...c,reviewed_on:'2025-12-13'},[{...r,reviewed_on:'2025-12-13'}],now).status,'published_thresholds_met'));
