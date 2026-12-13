@@ -1,0 +1,562 @@
+{
+  "modules": [
+    {
+      "slug": "hsuhk-fin2001",
+      "module_code": "FIN2001",
+      "name_en": "Financial Management",
+      "name_zh": "財務管理",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=221&shortname=FIN2001"
+    },
+    {
+      "slug": "hsuhk-acy2001",
+      "module_code": "ACY2001",
+      "name_en": "Financial Accounting",
+      "name_zh": "財務會計",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/?cid=659&shortname=ACY2001"
+    },
+    {
+      "slug": "hsuhk-fin3003",
+      "module_code": "FIN3003",
+      "name_en": "Principles of Investments",
+      "name_zh": "投資學原理",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=220&shortname=FIN3003"
+    },
+    {
+      "slug": "hsuhk-fin3004",
+      "module_code": "FIN3004",
+      "name_en": "Corporate Finance",
+      "name_zh": "公司財務學",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=219&shortname=FIN3004"
+    },
+    {
+      "slug": "hsuhk-fin3009",
+      "module_code": "FIN3009",
+      "name_en": "Financial Management for Journalism",
+      "name_zh": "財務管理（新聞）",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/from-2016-17/?cid=2226&shortname=FIN3009"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fin2001-annuity-due",
+      "slug": "hsuhk-fin2001",
+      "topic_en": "Annuity due and present-value comparison",
+      "topic_zh": "先付年金與現值比較",
+      "difficulty": "foundation",
+      "question_en": "A design studio can pay HK$65,000 today for four years of software access or pay HK$18,000 at the start of each of the four years, with the first instalment due today. Both plans provide identical access and have the same risk. Use a 6% effective annual discount rate and ignore tax. Calculate the present value of the instalments and state which plan the studio should choose and by how much in present-value terms.",
+      "question_zh": "一家設計工作室可在今天一次支付 HK$65,000，購買四年的軟件使用權，或在每年年初支付 HK$18,000，分四期付款，第一期今天到期。兩個方案提供相同的使用權，風險亦相同。有效年折現率為 6%，忽略稅項。計算分期付款的現值，指出應選哪個方案，並以現值表示兩者相差多少。",
+      "method_en": "Compare the plans at t = 0. Payments at the beginning of each year form an annuity due, so the first HK$18,000 payment needs no discounting.",
+      "method_zh": "把兩個方案折算到今天（t = 0）再比較。每年年初付款屬於先付年金，首筆 HK$18,000 今天支付，直接計入現值。",
+      "steps": [
+        {
+          "en": "Put the four instalments at t = 0, 1, 2 and 3. The HK$65,000 upfront payment is already at t = 0.",
+          "zh": "四期付款分別在 t = 0、1、2、3。一次付款的 HK$65,000 已在 t = 0。"
+        },
+        {
+          "en": "PV of instalments = 18,000 + 18,000/1.06 + 18,000/1.06² + 18,000/1.06³ = HK$66,114.22.",
+          "zh": "分期現值 = 18,000 + 18,000/1.06 + 18,000/1.06² + 18,000/1.06³ = HK$66,114.22。"
+        },
+        {
+          "en": "PV saving from paying upfront = 66,114.22 − 65,000 = HK$1,114.22. Round the final amounts to cents.",
+          "zh": "一次付清的現值節省額 = 66,114.22 − 65,000 = HK$1,114.22。最後才四捨五入至小數點後兩位。"
+        }
+      ],
+      "answer_en": "Choose the HK$65,000 upfront plan. Its present cost is HK$1,114.22 lower than the instalment plan's present cost of HK$66,114.22.",
+      "answer_zh": "應選擇 HK$65,000 的一次付款方案。分期付款現值為 HK$66,114.22，一次付款按現值可節省 HK$1,114.22。",
+      "error_en": "Placing all four payments at year-end gives a PV of HK$62,371.90 and wrongly makes instalments look cheaper. Put the first instalment at t = 0, then discount the remaining three.",
+      "error_zh": "把四期都當作年末付款會算出 HK$62,371.90，誤以為分期更便宜。應把首期列在 t = 0，再折現其餘三期。",
+      "check_en": "Check with the annuity formula: 18,000 × [1 − (1.06)⁻⁴] ÷ 0.06 × 1.06 = HK$66,114.22. The last factor moves every payment one year earlier.",
+      "check_zh": "用年金公式驗算：18,000 × [1 − (1.06)⁻⁴] ÷ 0.06 × 1.06 = HK$66,114.22。最後乘以 1.06，等於將每筆付款提前一年。",
+      "practice": {
+        "label_en": "PV of instalments",
+        "label_zh": "分期付款現值",
+        "value": 66114.22,
+        "decimals": 2,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "fin2001-dividend-growth",
+      "slug": "hsuhk-fin2001",
+      "topic_en": "Constant-growth dividend valuation",
+      "topic_zh": "固定股息增長估值",
+      "difficulty": "applied",
+      "question_en": "A listed distributor has just paid an annual dividend of HK$2.10 per share. From next year onward, dividends are expected to grow by 4.0% annually in perpetuity. Investors require a 9.5% annual return. The share trades ex-dividend at HK$38.50. Estimate today's value, say whether the share appears undervalued or overvalued under the model, and calculate the expected annual return implied by the market price if the dividend forecast holds.",
+      "question_zh": "一家上市分銷商剛派發每股 HK$2.10 的年度股息。預計從明年起，股息將永久每年增長 4.0%。投資者要求的年回報率為 9.5%，股票除息後市價為 HK$38.50。估算今天的每股價值，根據模型判斷股價偏低或偏高，並計算在股息預測成立時，市價所反映的預期年回報率。",
+      "method_en": "Use the Gordon growth model because dividends grow at a constant rate indefinitely and the required return exceeds growth. Value only the future dividends from the next payment onward.",
+      "method_zh": "股息預計永久按固定比率增長，而且所需回報率高於增長率，因此採用戈登增長模型。估值從下一次股息開始計算。",
+      "steps": [
+        {
+          "en": "The last dividend D₀ was HK$2.10 per share. The next dividend is D₁ = 2.10 × 1.04 = HK$2.184 per share.",
+          "zh": "剛派發的 D₀ 為每股 HK$2.10。下一次股息 D₁ = 2.10 × 1.04 = 每股 HK$2.184。"
+        },
+        {
+          "en": "Model value = D₁ ÷ (r − g) = 2.184 ÷ (0.095 − 0.04) = HK$39.71 per share to the nearest cent.",
+          "zh": "模型估值 = D₁ ÷ (r − g) = 2.184 ÷ (0.095 − 0.04) = 每股 HK$39.71，四捨五入至小數點後兩位。"
+        },
+        {
+          "en": "Return implied by the market price = D₁ ÷ market price + g = 2.184 ÷ 38.50 + 0.04 = 9.67% per year.",
+          "zh": "市價所反映的回報率 = D₁ ÷ 市價 + g = 2.184 ÷ 38.50 + 0.04 = 年率 9.67%。"
+        }
+      ],
+      "answer_en": "The model values the share at HK$39.71, above its HK$38.50 market price, so the share appears undervalued under the stated assumptions. At the market price the implied annual return is 9.67%, above the 9.50% required return.",
+      "answer_zh": "模型估值為每股 HK$39.71，高於市價 HK$38.50，因此在題設假設下，股價偏低。按目前市價計算，預期年回報率為 9.67%，高於所需回報率 9.50%。",
+      "error_en": "Using D₀ in the numerator produces HK$38.18 and reverses the valuation conclusion. D₀ has been paid already, so use the next dividend D₁ and keep all its decimals until the final result.",
+      "error_zh": "把 D₀ 放入分子會得出 HK$38.18，令估值結論反轉。D₀ 已經派發，分子應用下一次股息 D₁，並保留小數至最後一步。",
+      "check_en": "At the unrounded model price of HK$39.70909…, the forward dividend yield is 5.50%. Add 4.0% growth and the total is the required 9.50%.",
+      "check_zh": "用未四捨五入的估值 HK$39.70909… 驗算，下一年股息收益率是 5.50%。加上 4.0% 增長率，合計等於所需回報率 9.50%。",
+      "practice": {
+        "label_en": "Implied annual return",
+        "label_zh": "市價所反映的預期年回報率",
+        "value": 9.67,
+        "decimals": 2,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "fin2001-financing-forecast",
+      "slug": "hsuhk-fin2001",
+      "topic_en": "Sales forecast and external financing needed",
+      "topic_zh": "銷售預測與外部融資需求",
+      "difficulty": "applied",
+      "question_en": "A food wholesaler's current annual sales are HK$2,250,000, with operating assets of HK$1,462,500 and trade payables of HK$337,500. Both balances rise in direct proportion to sales. Next year's projected sales are HK$2,700,000. The net profit margin is 10% and the company pays half of its profit as cash dividends. Assume no other spontaneous liabilities, no new planned funding and no financing effect on profit. Estimate the additional external financing needed next year. Then find the highest sales level and growth rate the company could support without raising additional external funds under these same assumptions.",
+      "question_zh": "一家食品批發商的本年銷售額為 HK$2,250,000，營運資產為 HK$1,462,500，應付賬款為 HK$337,500。兩項結餘均與銷售額按比例增加。預計明年銷售額為 HK$2,700,000。淨利潤率為 10%，公司把一半利潤用於派發現金股息。假設沒有其他隨銷售自動增加的負債，沒有已安排的新資金，融資亦不影響利潤。估算明年須額外籌集的外部融資，再求相同假設下毋須新增外部資金所能支持的最高銷售額及其增長率。",
+      "method_en": "Use a percentage-of-sales forecast. Additional operating assets raise funding needs, while additional trade payables and new retained earnings supply funding. Set the remaining funding requirement to zero to find the sales ceiling.",
+      "method_zh": "採用銷售百分比預測法。營運資產增加會帶來資金需求，應付賬款及留存盈利增加則提供資金。把剩餘資金需求設為零，便可反推銷售額上限。",
+      "steps": [
+        {
+          "en": "Operating assets are 1,462,500 ÷ 2,250,000 = 65% of sales. Trade payables are 337,500 ÷ 2,250,000 = 15%. The forecast sales increase is HK$450,000.",
+          "zh": "營運資產佔銷售額 1,462,500 ÷ 2,250,000 = 65%，應付賬款佔 337,500 ÷ 2,250,000 = 15%。預計銷售額增加 HK$450,000。"
+        },
+        {
+          "en": "Additional assets = 0.65 × 450,000 = HK$292,500. Additional trade payables = 0.15 × 450,000 = HK$67,500. New retained earnings = 2,700,000 × 0.10 × 0.50 = HK$135,000.",
+          "zh": "營運資產增加 = 0.65 × 450,000 = HK$292,500。應付賬款增加 = 0.15 × 450,000 = HK$67,500。新增留存盈利 = 2,700,000 × 0.10 × 0.50 = HK$135,000。"
+        },
+        {
+          "en": "External financing needed = 292,500 − 67,500 − 135,000 = HK$90,000.",
+          "zh": "所需外部融資 = 292,500 − 67,500 − 135,000 = HK$90,000。"
+        },
+        {
+          "en": "Let S be next year's sales. The funding gap is (0.65 − 0.15) × (S − 2,250,000) − 0.05S. At zero, 0.45S = 1,125,000, so S = HK$2,500,000. Growth = 2,500,000 ÷ 2,250,000 − 1 = 11.11%. The gap rises by HK$0.45 per extra HK$1 of sales, so this is the ceiling without new external funds.",
+          "zh": "設明年銷售額為 S。資金缺口為 (0.65 − 0.15) × (S − 2,250,000) − 0.05S。設缺口為零，得 0.45S = 1,125,000，所以 S = HK$2,500,000。增長率 = 2,500,000 ÷ 2,250,000 − 1 = 11.11%。每再多 HK$1 銷售額，缺口就增加 HK$0.45，因此這是毋須新增外部資金的銷售額上限。"
+        }
+      ],
+      "answer_en": "Projected sales of HK$2,700,000 require HK$90,000 in new external funding. Without that funding, the business can support annual sales up to HK$2,500,000, or about 11.11% growth, under the stated assumptions.",
+      "answer_zh": "若按預測達到 HK$2,700,000 銷售額，公司須新增 HK$90,000 外部資金。在題設假設下，毋須新增外部資金的銷售額上限為 HK$2,500,000，約等於 11.11% 增長。",
+      "error_en": "Treating all HK$270,000 of forecast profit as retained earnings ignores dividends and wrongly shows a HK$45,000 funding surplus. Apply the 50% retention rate to forecast profit before deducting internal funds.",
+      "error_zh": "把預計利潤 HK$270,000 全數列為留存盈利，等於漏計已派股息，會誤算為資金盈餘 HK$45,000。先把預計利潤乘以 50% 留存比率，再從資金需求扣除。",
+      "check_en": "At sales of HK$2,500,000, the sales increase is HK$250,000. The extra operating assets net of trade payables require 0.50 × 250,000 = HK$125,000, exactly matched by 0.05 × 2,500,000 = HK$125,000 of new retained earnings.",
+      "check_zh": "當銷售額達 HK$2,500,000，銷售增加 HK$250,000。扣除應付賬款增加後，新增營運資產需要 0.50 × 250,000 = HK$125,000，正好等於新增留存盈利 0.05 × 2,500,000 = HK$125,000。",
+      "practice": {
+        "label_en": "External financing needed",
+        "label_zh": "所需外部融資",
+        "value": 90000,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "acy2001-accruals",
+      "slug": "hsuhk-acy2001",
+      "topic_en": "Accruals and revenue received in advance",
+      "topic_zh": "應計費用及預收收入",
+      "difficulty": "foundation",
+      "question_en": "A photography studio received HK$18,000 on 1 December for three sessions of equal value scheduled for December, January and February. It credited the full receipt to a contract liability. By 31 December it had delivered the first session and incurred HK$2,200 of assistant wages, which will be paid in January and have not been recorded. Prepare the 31 December adjusting entries and give the December profit contribution and closing liabilities from these transactions. Ignore tax and other costs.",
+      "question_zh": "一家攝影工作室於 12 月 1 日收取 HK$18,000，安排在 12 月、1 月及 2 月各提供一次等值的拍攝服務。收款時，該筆金額全數貸記合約負債。截至 12 月 31 日，工作室已完成第一次拍攝，並產生 HK$2,200 助理工資，該工資將於 1 月支付，尚未入賬。編製 12 月 31 日的調整分錄，並列出這些交易帶來的 12 月利潤及期末負債。忽略稅項及其他成本。",
+      "method_en": "Recognise revenue as sessions are delivered and wages when the assistant does the work. Keep undelivered services and unpaid wages as separate liabilities.",
+      "method_zh": "完成拍攝服務時確認收入，助理提供服務時確認工資費用。尚未完成的服務及未支付的工資，分別列為負債。",
+      "steps": [
+        {
+          "en": "December service revenue = 18,000 ÷ 3 = HK$6,000. Debit contract liability HK$6,000 and credit service revenue HK$6,000.",
+          "zh": "12 月服務收入 = 18,000 ÷ 3 = HK$6,000。借記合約負債 HK$6,000，貸記服務收入 HK$6,000。"
+        },
+        {
+          "en": "Debit wages expense HK$2,200 and credit wages payable HK$2,200.",
+          "zh": "借記工資費用 HK$2,200，貸記應付工資 HK$2,200。"
+        },
+        {
+          "en": "December profit contribution = 6,000 − 2,200 = HK$3,800. Closing contract liability = 18,000 − 6,000 = HK$12,000. Add wages payable of HK$2,200 to get total liabilities of HK$14,200.",
+          "zh": "12 月利潤 = 6,000 − 2,200 = HK$3,800。期末合約負債 = 18,000 − 6,000 = HK$12,000，加上應付工資 HK$2,200，負債合計 HK$14,200。"
+        }
+      ],
+      "answer_en": "Recognise HK$6,000 of service revenue and HK$2,200 of wages expense, giving HK$3,800 of December profit. Closing liabilities are HK$12,000 for undelivered sessions and HK$2,200 for unpaid wages.",
+      "answer_zh": "12 月確認服務收入 HK$6,000 及工資費用 HK$2,200，利潤為 HK$3,800。期末有 HK$12,000 尚未提供服務的合約負債及 HK$2,200 應付工資。",
+      "error_en": "Recognising all the cash received as December revenue overstates December profit by HK$12,000. Release only the amount allocated to the completed session.",
+      "error_zh": "若把整筆收款都確認為 12 月收入，當月利潤會高估 HK$12,000。只將已完成一節拍攝所分配的金額轉為收入。",
+      "check_en": "For these transactions alone, December cash rises by HK$18,000, which equals the HK$14,200 rise in liabilities plus HK$3,800 of profit.",
+      "check_zh": "只看這些交易，12 月現金增加 HK$18,000，正好等於新增負債 HK$14,200 加利潤 HK$3,800。",
+      "practice": {
+        "label_en": "December profit contribution",
+        "label_zh": "12 月利潤貢獻",
+        "value": 3800,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "fin3003-portfolio-risk",
+      "slug": "hsuhk-fin3003",
+      "topic_en": "Two-asset portfolio risk and return",
+      "topic_zh": "雙資產投資組合的風險與回報",
+      "difficulty": "applied",
+      "question_en": "An investor holds 60% in fund A and 40% in fund B. Their expected annual returns are 10% and 5%, and their annual return standard deviations are 20% and 10%, respectively. The correlation is −0.25. Calculate the portfolio's expected return and standard deviation. How would its standard deviation change if correlation were +1, with everything else unchanged?",
+      "question_zh": "投資者把 60% 資金投於基金 A，40% 投於基金 B。兩者的預期年回報率分別為 10% 和 5%，年度回報的標準差分別為 20% 和 10%，相關係數為 −0.25。求組合的預期回報率和標準差。若其他條件相同，相關係數改為 +1，組合標準差會如何變化？",
+      "method_en": "Weight expected returns directly. To measure risk, calculate variance with the correlation term and take its square root.",
+      "method_zh": "預期回報率可直接加權平均。衡量風險時，先計入相關係數求方差，再取平方根。",
+      "steps": [
+        {
+          "en": "Expected return = 0.60 × 10% + 0.40 × 5% = 8.00%.",
+          "zh": "預期回報率 = 0.60 × 10% + 0.40 × 5% = 8.00%。"
+        },
+        {
+          "en": "Variance = (0.60 × 0.20)² + (0.40 × 0.10)² + 2 × 0.60 × 0.40 × 0.20 × 0.10 × (−0.25) = 0.0136. Standard deviation = √0.0136 = 11.66%.",
+          "zh": "方差 = (0.60 × 0.20)² + (0.40 × 0.10)² + 2 × 0.60 × 0.40 × 0.20 × 0.10 × (−0.25) = 0.0136。標準差 = √0.0136 = 11.66%。"
+        },
+        {
+          "en": "At correlation +1, standard deviation = 0.60 × 20% + 0.40 × 10% = 16.00%. Expected return stays at 8.00%.",
+          "zh": "相關係數為 +1 時，標準差 = 0.60 × 20% + 0.40 × 10% = 16.00%。預期回報率仍為 8.00%。"
+        }
+      ],
+      "answer_en": "Expected annual return is 8.00%. At correlation +1, standard deviation rises from 11.66% to 16.00%, the weighted average of the two funds' standard deviations.",
+      "answer_zh": "預期年回報率為 8.00%。若相關係數升至 +1，標準差由 11.66% 升至 16.00%，也就是兩隻基金標準差的加權平均值。",
+      "error_en": "Taking the weighted average of the two standard deviations gives 16.00% and overstates risk at −0.25 correlation. Use the covariance term before taking the square root.",
+      "error_zh": "直接加權平均兩個標準差會算出 16.00%，高估相關係數為 −0.25 時的風險。應先把協方差項納入方差，再取平方根。",
+      "check_en": "At zero correlation, variance is 0.0160, giving 12.65%. The −0.25 case should be lower and the +1 case higher.",
+      "check_zh": "相關係數為零時，方差是 0.0160，標準差為 12.65%。相關係數 −0.25 時應較低，+1 時應較高。",
+      "practice": {
+        "label_en": "Standard deviation at correlation −0.25",
+        "label_zh": "相關係數為 −0.25 時的標準差",
+        "value": 11.66,
+        "decimals": 2,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "fin3004-capital-structure",
+      "slug": "hsuhk-fin3004",
+      "topic_en": "Debt versus equity and EBIT–EPS break-even",
+      "topic_zh": "債務與股權融資及 EBIT–EPS 平衡點",
+      "difficulty": "applied",
+      "question_en": "A screen-printing company with 200,000 shares and no existing debt needs HK$4 million. It can borrow at 6% annual interest or issue 100,000 new shares at HK$40 each. Assume a 20% tax rate, no issue costs and full-year financing. Calculate annual EPS under each plan at EBIT of HK$900,000. Find the EBIT at which the plans produce the same EPS and explain one risk of choosing debt.",
+      "question_zh": "一家絲網印刷公司現有 200,000 股，沒有債務，需籌集 HK$4,000,000。公司可按年利率 6% 借款，或以每股 HK$40 發行 100,000 股新股。假設稅率為 20%、沒有發行費用，融資安排適用全年。當息稅前盈利（EBIT）為 HK$900,000 時，求兩種方案的全年每股盈利（EPS）。再求兩者 EPS 相同時的 EBIT，並說明選擇借款的一項風險。",
+      "method_en": "For each plan, deduct interest from EBIT, apply tax, then divide by post-financing shares. Equate the two EPS expressions to locate the break-even EBIT.",
+      "method_zh": "各方案先從 EBIT 扣除利息，再扣稅並除以融資後的股數。把兩個 EPS 算式設為相等，便可反推平衡點。",
+      "steps": [
+        {
+          "en": "Debt interest = HK$4,000,000 × 6% = HK$240,000. Debt EPS = (900,000 − 240,000) × 0.80 ÷ 200,000 = HK$2.64.",
+          "zh": "借款利息 = HK$4,000,000 × 6% = HK$240,000。借款方案 EPS = (900,000 − 240,000) × 0.80 ÷ 200,000 = HK$2.64。"
+        },
+        {
+          "en": "The share issue increases the total to 300,000 shares. Equity EPS = 900,000 × 0.80 ÷ 300,000 = HK$2.40.",
+          "zh": "發行新股後共有 300,000 股。股權融資方案 EPS = 900,000 × 0.80 ÷ 300,000 = HK$2.40。"
+        },
+        {
+          "en": "Let E be break-even EBIT. Set (E − 240,000) × 0.80 ÷ 200,000 = E × 0.80 ÷ 300,000. Cancelling the common tax factor gives 3(E − 240,000) = 2E, so E = HK$720,000.",
+          "zh": "設平衡點 EBIT 為 E。令 (E − 240,000) × 0.80 ÷ 200,000 = E × 0.80 ÷ 300,000。消去相同的稅後因子，得 3(E − 240,000) = 2E，所以 E = HK$720,000。"
+        }
+      ],
+      "answer_en": "At EBIT of HK$900,000, debt yields EPS of HK$2.64 compared with HK$2.40 for equity. Break-even EBIT is HK$720,000. Interest remains due even if EBIT falls, and below the break-even EBIT the debt plan produces lower EPS.",
+      "answer_zh": "EBIT 為 HK$900,000 時，借款的 EPS 為 HK$2.64，高於發股的 HK$2.40。平衡點 EBIT 為 HK$720,000。即使 EBIT 下跌，利息仍須支付。若 EBIT 低於平衡點，借款方案的 EPS 較低。",
+      "error_en": "Leaving the share count at 200,000 after the issue gives equity EPS of HK$3.60 and reverses the comparison. Use a separate share count for each financing plan.",
+      "error_zh": "發行新股後仍用 200,000 股計算，會將股權融資 EPS 誤算為 HK$3.60，令比較結果反轉。應按每個融資方案分別列出股數。",
+      "check_en": "At HK$720,000 EBIT, debt EPS = 480,000 × 0.80 ÷ 200,000 and equity EPS = 720,000 × 0.80 ÷ 300,000. Both give HK$1.92.",
+      "check_zh": "代入 EBIT HK$720,000，借款 EPS = 480,000 × 0.80 ÷ 200,000，發股 EPS = 720,000 × 0.80 ÷ 300,000，兩者均為 HK$1.92。",
+      "practice": {
+        "label_en": "Break-even EBIT",
+        "label_zh": "平衡點 EBIT",
+        "value": 720000,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "fin3009-earnings-news-lead",
+      "slug": "hsuhk-fin3009",
+      "topic_en": "Interpreting earnings for a business news lead",
+      "topic_zh": "解讀盈利數字及撰寫財經新聞導語",
+      "difficulty": "applied",
+      "question_en": "A bicycle retailer's annual release says ‘Profit rises 50%.’ Revenue rose from HK$50 million to HK$60 million and net profit from HK$6 million to HK$9 million. This year's profit includes a HK$4 million after-tax one-off gain from selling a shop. Last year had no comparable item. Operating cash flow fell from HK$7 million to HK$3 million. Calculate the percentage changes in revenue, reported profit, profit excluding the gain and operating cash flow. Write one balanced news lead using the key figures.",
+      "question_zh": "一家單車零售商的年度業績新聞稿宣稱「盈利上升 50%」。營業收入由 HK$50,000,000 增至 HK$60,000,000，淨利潤由 HK$6,000,000 增至 HK$9,000,000。今年淨利潤包括出售一間店舖所得的 HK$4,000,000 一次性稅後收益，去年沒有同類項目。經營活動現金流由 HK$7,000,000 降至 HK$3,000,000。計算營業收入、已公佈淨利潤、剔除一次性收益後的淨利潤及經營活動現金流的變幅，並用主要數字寫一句平衡的新聞導語。",
+      "method_en": "Compare like with like using last year as the base. Keep reported profit, profit excluding the disclosed gain and operating cash flow clearly labelled.",
+      "method_zh": "以去年為基期，在相同口徑下比較。清楚區分已公佈淨利潤、扣除已披露收益後的淨利潤，以及經營活動現金流。",
+      "steps": [
+        {
+          "en": "Revenue change = (60 − 50) ÷ 50 = +20.00%. Reported profit change = (9 − 6) ÷ 6 = +50.00%.",
+          "zh": "營業收入變幅 = (60 − 50) ÷ 50 = +20.00%。已公佈淨利潤變幅 = (9 − 6) ÷ 6 = +50.00%。"
+        },
+        {
+          "en": "Excluding the after-tax gain, profit was HK$9m − HK$4m = HK$5m. Its change against last year's HK$6m is (5 − 6) ÷ 6 = −16.67%.",
+          "zh": "剔除稅後收益的淨利潤 = 900 萬 − 400 萬 = HK$5,000,000。相比去年 HK$6,000,000，變幅為 (5 − 6) ÷ 6 = −16.67%。"
+        },
+        {
+          "en": "Operating cash flow change = (3 − 7) ÷ 7 = −57.14%. State the property gain separately and avoid inferring the cause of the cash-flow fall from these figures alone.",
+          "zh": "經營活動現金流變幅 = (3 − 7) ÷ 7 = −57.14%。應交代出售店舖的收益，並避免單憑這些數字推斷現金流下跌的原因。"
+        }
+      ],
+      "answer_en": "Revenue rose 20.00% and reported profit rose 50.00%. Profit excluding the gain fell 16.67% and operating cash flow fell 57.14%.\n\nThe bicycle retailer's net profit rose 50% to HK$9 million, including a HK$4 million one-off gain on the sale of a shop, but profit fell 16.67% excluding the gain and operating cash flow dropped 57.14%.",
+      "answer_zh": "變幅為營業收入 +20.00%、已公佈淨利潤 +50.00%、剔除收益後的淨利潤 −16.67%、經營活動現金流 −57.14%。\n\n示範導語為「這家單車零售商公布淨利潤上升 50% 至 900 萬港元，當中包括出售店舖所得的 400 萬港元一次性收益，剔除該收益後的淨利潤卻下跌 16.67%，同期經營活動現金流亦減少 57.14%。」",
+      "error_en": "Calling the 50% rise an improvement in recurring trading overstates the earnings picture. Reconcile reported profit to profit excluding the gain and retain the separate cash-flow figure.",
+      "error_zh": "把盈利上升 50% 寫成日常業務盈利改善，會令人高估業績。先把已公佈淨利潤還原為剔除一次性收益後的數字，再另行交代現金流。",
+      "check_en": "The HK$1m decline in profit excluding the gain plus the HK$4m one-off gain equals the reported HK$3m rise in profit.",
+      "check_zh": "核對已公佈淨利潤增加的 300 萬港元。剔除該收益後的淨利潤減少 100 萬港元，加上 400 萬港元一次性收益，合計增加 300 萬港元。",
+      "practice": {
+        "label_en": "Change in profit excluding the gain (include the sign)",
+        "label_zh": "剔除一次性收益後的盈利變幅（須列明正負號）",
+        "value": -16.67,
+        "decimals": 2,
+        "unit": "%"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "acy2001-official-module",
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 ACY2001 財務會計 課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/?cid=659&shortname=ACY2001",
+      "exam_date": null
+    },
+    {
+      "id": "acy2001-2019-summer-timetable",
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季 ACY2001 期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-30"
+    },
+    {
+      "id": "fin2001-library-guide",
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大圖書館歷屆試卷查詢指引",
+      "document_type": "availability_guidance",
+      "source_url": "https://library.hsu.edu.hk/faq/can-i-find-past-papers-course-library/",
+      "exam_date": null
+    },
+    {
+      "id": "fin2001-official-module",
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN2001 官方課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=221&shortname=FIN2001",
+      "exam_date": null
+    },
+    {
+      "id": "fin2001-2019-summer-timetable",
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-31"
+    },
+    {
+      "id": "fin3003-official-module",
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN3003 投資學原理 課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=220&shortname=FIN3003",
+      "exam_date": null
+    },
+    {
+      "id": "fin3004-official-module",
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN3004 公司財務學 課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=219&shortname=FIN3004",
+      "exam_date": null
+    },
+    {
+      "id": "fin3004-2019-summer-timetable",
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季 FIN3004 期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-28"
+    },
+    {
+      "id": "fin3009-official-module",
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN3009 財務管理（新聞） 課程大綱（2016/17 起）",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/from-2016-17/?cid=2226&shortname=FIN3009",
+      "exam_date": null
+    },
+    {
+      "id": "fin3009-2019-summer-timetable",
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季 FIN3009 期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-31"
+    }
+  ],
+  "coverage": [
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2022,
+      "records": 2,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2021,
+      "records": 2,
+      "leads": 2,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2020,
+      "records": 3,
+      "leads": 3,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2020,
+      "records": 2,
+      "leads": 2,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2019,
+      "records": 2,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2019,
+      "records": 3,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2019,
+      "records": 2,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2018,
+      "records": 1,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2018,
+      "records": 1,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2016,
+      "records": 1,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": null,
+      "records": 2,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": null,
+      "records": 8,
+      "leads": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": null,
+      "records": 1,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": null,
+      "records": 1,
+      "leads": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": null,
+      "records": 1,
+      "leads": 0,
+      "papers": 0
+    }
+  ]
+}

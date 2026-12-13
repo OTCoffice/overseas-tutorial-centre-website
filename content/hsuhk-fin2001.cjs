@@ -1,7 +1,7 @@
 const { pageShell } = require('../site');
 const product = require('./hsuhk-fin2001.json');
 
-const parentPath = '/zh/publishing/';
+const parentPath = '/past-papers/';
 const title = 'FIN2001 財務管理溫習包';
 const syllabus = 'https://www.hsu.edu.hk/hk/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=221&amp;shortname=FIN2001';
 
@@ -15,7 +15,7 @@ const body = `
         <p class="finance-subtitle">香港恒生大學 · <span lang="en">Financial Management</span></p>
         <div class="actions">
           <a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a>
-          <a class="btn btn-secondary btn-back" href="${parentPath}" aria-label="返回上級：海外書局">← 返回上級</a>
+          <a class="btn btn-secondary btn-back" href="${parentPath}" aria-label="返回上級：商科題庫">← 商科題庫</a>
           <a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a>
         </div>
       </div>
