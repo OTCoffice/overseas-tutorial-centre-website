@@ -9,7 +9,7 @@
 /* Match the approved type sample without resetting the hero layout or line heights. */
 html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout {
   --ma-eyebrow: 26px;
-  --ma-heading: 54px;
+  --ma-heading: 32px;
   --ma-subtitle: 30px;
   --ma-intro: 16px;
   --ma-action: 15px;
@@ -30,7 +30,7 @@ html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[dat
 
   @media (max-width:600px) {
     --ma-eyebrow: 17px;
-    --ma-heading: 34px;
+    --ma-heading: 28px;
     --ma-subtitle: 21px;
     --ma-intro: 15px;
     --ma-action: 13px;
