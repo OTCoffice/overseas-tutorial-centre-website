@@ -1,0 +1,83 @@
+/* Noto Serif CJK TC Bold, subset of the two hero texts. See masters-serif-OFL.txt. */
+@font-face {
+  font-family: "Australia Serif TC";
+  src: url("aus-pair.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Match the approved type sample without resetting the hero layout or line heights. */
+html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout {
+  --ma-eyebrow: 13px;
+  --ma-heading: 32px;
+  --ma-subtitle: 17px;
+  --ma-intro: 13px;
+  --ma-action: 12px;
+  --ma-category: 15px;
+  --ma-caption: 12px;
+
+  & :is(.eyebrow,h1,h2,.hero-sub,.actions a.btn,#hero-facts .hf-label,#hero-facts .hf-value) {
+    font-family: "Australia Serif TC","Noto Serif CJK TC","Noto Serif TC","Songti TC",serif !important;
+    font-weight: 700 !important;
+  }
+  & .eyebrow { font-size: var(--ma-eyebrow) !important; }
+  & h1 { font-size: var(--ma-heading) !important; }
+  & h2 { font-size: var(--ma-subtitle) !important; }
+  & .hero-sub { font-size: var(--ma-intro) !important; }
+  & .actions a.btn { font-size: var(--ma-action) !important; }
+  & #hero-facts .hf-label { font-size: var(--ma-category) !important; }
+  & #hero-facts .hf-value { font-size: var(--ma-caption) !important; }
+
+  @media (max-width:600px) {
+    --ma-eyebrow: 12px;
+    --ma-heading: 28px;
+    --ma-subtitle: 16px;
+    --ma-intro: 13px;
+    --ma-action: 12px;
+    --ma-category: 14px;
+    --ma-caption: 12px;
+  }
+}
+
+.aus-pair #hero-facts{display:grid!important}
+.aus-pair .service-hero-layout .actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+html body.aus-pair .services-hero .actions a.btn{width:auto!important;padding:6px 12px!important;min-height:0!important}
+html body.aus-pair .services-hero :is(h1,h2,.hero-sub){margin:4px 0!important}
+html body.aus-pair .services-hero .eyebrow{color:white!important;letter-spacing:normal!important}
+#aus-list{width:min(1150px,94%);margin:auto;padding:16px 0 30px;font:14px/1.5 Arial,"PingFang TC","Microsoft JhengHei",sans-serif;color:#19324b;scroll-margin-top:90px}
+#aus-list *{box-sizing:border-box}
+#aus-list :is(.au-tools,.au-meta,.au-row){display:flex;align-items:center;justify-content:space-between;gap:8px}
+#aus-list .au-tools{justify-content:flex-start;flex-wrap:wrap;margin:0 0 12px}
+#aus-list :is(button,input,select){line-height:1.4;font-family:inherit;font-size:12px;color:inherit;border:1px solid #ccd4da;background:white;border-radius:5px;padding:4px 9px;min-height:30px;width:auto;max-width:100%;cursor:pointer}
+#aus-list input{width:220px;height:30px;padding:4px 8px;cursor:text}
+#aus-list input:focus{font-size:16px}
+#aus-list input::placeholder{font-size:12px}
+#aus-list .au-row{margin-bottom:9px}
+#aus-list .au-row:after{content:'';height:1px;background:#d3d9db;flex:1}
+#aus-list .au-row small{order:2}
+#aus-list .au-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;grid-auto-rows:1fr}
+#aus-list article{padding:10px 12px;border:1px solid #d4dadf;border-radius:8px;background:white;display:flex;flex-direction:column;gap:5px;font-size:13px;min-width:0;overflow-wrap:anywhere}
+#aus-list article[hidden]{display:none!important}
+#aus-list :is(.au-meta,small,article p,.au-end){font:12px/1.45 Arial,sans-serif;color:#526378;margin:0}
+#aus-list em{font-style:normal;background:#e8f1ee;color:#276054;padding:1px 6px;border-radius:4px}
+#aus-list h3{font-size:16px;line-height:1.5;margin:0;color:#19324b}
+#aus-list aside{background:#f7f5ed;border-left:2px solid #ab9043;padding:4px 7px;line-height:1.45;font-size:13px;color:#32465b}
+#aus-list dl{margin:auto 0 4px;font-size:12px}
+#aus-list dl div{padding:2px 0;border-bottom:1px solid #e7ebee;display:grid;grid-template-columns:36px 1fr}
+#aus-list dt{color:#676f7c}
+#aus-list dd{margin:0}
+#aus-list .au-links{display:flex;border:1px solid #c8ced6;background:#e1e4e8;border-radius:5px;overflow:hidden}
+#aus-list .au-links>*{flex:1 1 0;padding:4px 1px;font-size:12px;display:grid;place-items:center;min-height:30px;border:0;border-radius:0;color:#364152;text-decoration:none}
+#aus-list .au-links button{background:#4b5563;color:white;border-left:1px solid #c8ced6}
+#aus-list .au-links a:hover{background:#d5dae0}
+#aus-list .au-links button:hover{background:#374151}
+#aus-list .au-links>*:focus-visible{outline:3px solid #cb9822;outline-offset:-3px}
+#aus-list details{border-bottom:1px solid #d8dee4;padding:11px 0;font-size:13px}
+#aus-list summary{font-weight:bold;cursor:pointer}
+#aus-list :is(details,dialog) p{margin:10px 0;line-height:1.85;font-size:14px}
+#aus-list dialog{width:min(460px,92%);border:0;border-radius:9px;color:inherit;padding:18px}
+#aus-list dialog form{float:right}
+#aus-list dialog::backdrop{background:#09162577}
+#aus-list .au-end{margin-top:16px;line-height:2}
+@media(max-width:950px){#aus-list .au-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#aus-list .au-grid{grid-template-columns:1fr;grid-auto-rows:auto}#aus-list .au-links>*{min-height:36px}.aus-pair .service-hero-layout{row-gap:12px!important}.aus-pair .services-hero{text-shadow:0 1px 3px #091625}.aus-pair .actions{text-shadow:none}}
