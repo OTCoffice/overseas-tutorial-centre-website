@@ -908,30 +908,30 @@
   }
  ],
  "/zh/services/australia-study": [
-  {
-   "tab": "簽證費用",
-   "label": "學生簽證",
-   "value": "AUD 2,500",
-   "note": "2026 年 7 月 1 日起申請費"
-  },
-  {
-   "tab": "畢業工作",
-   "label": "畢業工簽",
-   "value": "2–5 年",
-   "note": "學士、授課碩士一般 2 年"
-  },
-  {
-   "tab": "DSE入學",
-   "label": "雅思",
-   "value": "6.0–6.5",
-   "note": "本科直入多數要求"
-  },
-  {
-   "tab": "銜接課程",
-   "label": "文憑銜接",
-   "value": "升大二",
-   "note": "約 8–12 個月"
-  }
+   {
+     "label": "入學定位",
+     "value": "直入或預科文憑",
+     "note": "",
+     "tab": "大學"
+   },
+   {
+     "label": "科目背景",
+     "value": "按課程核對要求",
+     "note": "",
+     "tab": "DSE入學"
+   },
+   {
+     "label": "預算安排",
+     "value": "學費生活費分開算",
+     "note": "",
+     "tab": "簽證費用"
+   },
+   {
+     "label": "畢業規劃",
+     "value": "工簽資格另行核對",
+     "note": "",
+     "tab": "畢業工作"
+   }
  ],
  "/zh/services/business-transfer": [
   {
@@ -1356,30 +1356,30 @@
   }
  ],
  "/zh/services/new-zealand-study": [
-  {
-   "tab": "簽證費用",
-   "label": "公立中學",
-   "value": "NZ$14,000 起",
-   "note": "年學費參考"
-  },
-  {
-   "tab": "中學",
-   "label": "國際生中學",
-   "value": "34 所",
-   "note": "公立，以 NCEA 為主"
-  },
-  {
-   "tab": "常見問題",
-   "label": "本科雅思",
-   "value": "6.0",
-   "note": "或同等成績，按課程而定"
-  },
-  {
-   "tab": "常見問題",
-   "label": "升大學",
-   "value": "Year 11–13",
-   "note": "以 NCEA 成績直接申請"
-  }
+   {
+     "label": "升學起點",
+     "value": "中學或大學路徑",
+     "note": "",
+     "tab": "中學"
+   },
+   {
+     "label": "專業選擇",
+     "value": "先核學分與資格",
+     "note": "",
+     "tab": "專業升學"
+   },
+   {
+     "label": "語言準備",
+     "value": "按課程核對要求",
+     "note": "",
+     "tab": "常見問題"
+   },
+   {
+     "label": "留學預算",
+     "value": "學費生活費分開算",
+     "note": "",
+     "tab": "簽證費用"
+   }
  ],
  "/zh/services/portfolio-website-support": [
   {
@@ -4822,54 +4822,30 @@
   }
  ],
  "/zh/services/runxue": [
-  {
-   "tab": "職業培訓",
-   "value": "職業培訓",
-   "count": "6 項",
-   "note": "德國雙元・日本介護"
-  },
-  {
-   "tab": "技工移民",
-   "value": "技工移民",
-   "count": "14 項",
-   "note": "技工・護工"
-  },
-  {
-   "tab": "移民渠道",
-   "value": "移民渠道",
-   "count": "5 項",
-   "note": "EE・省提名・491"
-  },
-  {
-   "tab": "平價留學",
-   "value": "平價留學",
-   "count": "5 項",
-   "note": "法國・小國・英國中小學"
-  },
-  {
-   "tab": "語言助教",
-   "value": "語言助教",
-   "count": "2 項",
-   "note": "各國助教合集"
-  },
-  {
-   "tab": "打工度假",
-   "value": "打工度假",
-   "count": "6 項",
-   "note": "平替・加拿大・澳洲"
-  },
-  {
-   "tab": "人才簽證",
-   "value": "人才簽證",
-   "count": "4 項",
-   "note": "英國・日本・美國"
-  },
-  {
-   "tab": "學歷轉身",
-   "value": "學歷轉身",
-   "count": "3 項",
-   "note": "專科升本・讀研轉工"
-  }
+   {
+     "label": "先核背景",
+     "value": "學歷職業及語言",
+     "note": "",
+     "href": "#topic-4"
+   },
+   {
+     "label": "選路依據",
+     "value": "技能預算與時間",
+     "note": "",
+     "href": "#directory"
+   },
+   {
+     "label": "留居條件",
+     "value": "逐條核對官方要求",
+     "note": "",
+     "href": "#directory"
+   },
+   {
+     "label": "服務安排",
+     "value": "初評後再確認委託",
+     "note": "",
+     "href": "#topic-4"
+   }
  ],
  "/zh/services/spain-language-assistant": [
   {
