@@ -23,12 +23,13 @@
   if(deadline){if(deadlines.length>1)timeline.push('存在多個截止日，須核對適用輪次');if(deadline<today)timeline.push('已過公布截止日，先向校方查詢');else timeline.push('校方截止：'+deadline+'；建議提早備妥材料。');}
   else timeline.push('本年度適用截止日待核實');
   if(validDate(p.examDate))timeline.push('計劃語言考試：'+p.examDate);
-  if(validDate(p.reportDate))timeline.push('預計出分：'+p.reportDate+(deadline&&p.reportDate>deadline?'（晚於公布截止日，須先核對後補安排）':''));
+  if(validDate(p.reportDate)&&validDate(p.examDate)&&p.reportDate<p.examDate)timeline.push('出分日早於考試日，請修正；不作時間可行性判斷');
+  else if(validDate(p.reportDate))timeline.push('預計出分：'+p.reportDate+(deadline&&p.reportDate>deadline?'（晚於公布截止日，須先核對後補安排）':''));
   else if(validDate(p.examDate))timeline.push('出分日期未確認，不以考試日期代替出分日');
   const numeric=(course.numericComparisons||[]).filter(x=>x.metric==='IELTS Academic');
   if(numeric.some(x=>x.status==='below_numeric_threshold'))timeline.push('語言總分或單項仍需提升；未達標不代表可獲有條件錄取。');
   const excluded=(p.excluded||[]).some(s=>norm(course.institution).includes(norm(s))&&norm(s));
-  return {major,work,portfolio,marks,feeStatus,deadline,timeline,policy,excluded,overlap:major.length+work.length+portfolio.length+marks.length};
+  return {major,work,portfolio,marks,feeStatus,deadline,timeline,policy,excluded,overlap:new Set([...major,...work,...portfolio,...marks.map(m=>m.label)]).size};
  }
  const api={tags,parseMarks,analyse,validDate};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.OTCAdvisory=api;
 })(typeof globalThis!=='undefined'?globalThis:this);
