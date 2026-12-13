@@ -1,0 +1,37 @@
+'use strict';
+const $=id=>document.getElementById(id);
+const statusNames={published_thresholds_met:'已公布條件數值符合',needs_improvement:'需提升／補充',review_required:'待個別核定',numeric_threshold_met:'數值達標',below_numeric_threshold:'數值低於門檻'};
+const display=(v)=>v===null||v===undefined||v===''?'待核實':String(v);
+const el=(tag,value,cls)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=display(value);if(cls)n.className=cls;return n};
+function add(parent,tag,value,cls){const n=el(tag,value,cls);parent.append(n);return n}
+function link(parent,url,label='官方說明'){try{const u=new URL(url);if(u.protocol!=='https:')return;const a=add(parent,'a',label,'source');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer'}catch{}}
+function fee(value,currency){if(value==null||!currency)return '學費：待核實';const n=Number(value);return '學費：'+currency+' '+(Number.isFinite(n)?n.toLocaleString('en-GB'):display(value))}
+function compact(v){if(Array.isArray(v))return v.map(compact).join('；');if(v&&typeof v==='object')return Object.entries(v).map(([k,x])=>k+': '+compact(x)).join('；');return display(v)}
+function details(parent,label,rows,renderer){if(!Array.isArray(rows)||!rows.length)return;const d=add(parent,'details');add(d,'summary',label+'（'+rows.length+'）');for(const r of rows)renderer(d,r)}
+function item(out,title,sub){const c=add(out,'article',undefined,'item');add(c,'h3',title);if(sub)add(c,'p',sub,'meta');return c}
+async function request(path,options={}){const r=await fetch(path,{...options,headers:{Accept:'application/json',...(options.headers||{})},cache:'no-store',credentials:'same-origin',signal:AbortSignal.timeout(25000)});let j;try{j=await r.json()}catch{throw Error('伺服器未回傳有效資料')}if(!r.ok)throw Error(j.error||'查詢失敗');return j}
+const forms={plan:$('plan-form'),catalogue:$('catalogue-form'),equiv:$('equiv-form'),career:$('career-form')};
+$('eq-country').replaceChildren(...Array.from(forms.plan.elements.origin.options,o=>o.cloneNode(true)));
+function val(f,k){return f.elements[k].value.trim()}
+function num(f,k){const v=val(f,k);return v===''?null:Number(v)}
+function getChecks(f,k){return new FormData(f).getAll(k)}
+const pending=new Map();
+async function run(key,work){if(pending.get(key))return;pending.set(key,true);const out=$(key+'-results'),status=$(key+'-status'),form=forms[key];out.replaceChildren();status.textContent='正在查詢 OTC 資料庫…';const buttons=Array.from(form.querySelectorAll('button'));buttons.forEach(b=>b.disabled=true);try{await work(out,status)}catch(e){status.textContent='未能取得結果：'+e.message;out.replaceChildren()}finally{pending.delete(key);buttons.forEach(b=>b.disabled=false)}}
+forms.plan.addEventListener('submit',e=>{e.preventDefault();run('plan',async(out,s)=>{
+ const f=forms.plan;const countries=getChecks(f,'country'),subjects=[...new Set([...getChecks(f,'subject'),...val(f,'extra').toLowerCase().split(',').map(x=>x.trim()).filter(Boolean)])];
+ if(!countries.length||!subjects.length||subjects.length>15||subjects.some(x=>!/^[a-z0-9][a-z0-9 -]{0,49}$/.test(x)))throw Error('請選擇地區和專業；其他專業須使用英文關鍵詞');
+ const scale=val(f,'scale'),grade=num(f,'grade'),max={'gpa4':4,'gpa4.3':4.3,'gpa5':5,percent100:100}[scale];if(grade!=null&&grade>max)throw Error('成績超過所選制度的滿分');
+ const bands=['listening','reading','writing','speaking'].map(k=>num(f,k));if(bands.some(x=>x!==null)&&bands.some(x=>x===null))throw Error('請填齊 IELTS 四項分數或全部留空');
+ const overall=num(f,'ielts'),p={qualificationCountry:val(f,'origin'),grade,gradeScale:scale,level:val(f,'level'),intakeYear:num(f,'year'),countries,subjects,completedSubjects:getChecks(f,'completed')};if(overall!==null||bands.every(x=>x!==null)){p.englishTest='IELTS Academic';p.englishScore=overall;if(bands.every(x=>x!==null))p.englishComponents=bands}
+ const j=await request('/api/education-plan',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(p)});
+ s.textContent='本年度資料匹配 '+j.results.length+' 項。'+(j.truncated?' 僅顯示首批。':'')+' '+j.notice;
+ if(!j.results.length){add(out,'p','未找到已核對本年度及專業的詳細課程。可在下方查閱官方課程目錄或調整條件；不代表不能申請。');return}
+ for(const x of j.results){const c=item(out,x.name,x.institution+' · '+x.country+' · '+p.intakeYear);add(c,'p',fee(x.tuition,x.currency)+(x.feeYear?'（'+x.feeYear+'）':''),'fee');add(c,'p','學制：'+(x.durationMonths==null?'待核實':x.durationMonths+' 個月'));add(c,'p',statusNames[x.status]||'待個別核定','status-text');for(const t of [...(x.gaps||[]),...(x.missing||[])])add(c,'p','• '+t);details(c,'數值核對',x.numericComparisons,(d,a)=>{add(d,'p',a.metric+'｜'+(statusNames[a.status]||a.status)+'｜'+compact(a.required));link(d,a.source,'原始要求')});details(c,'招生證據',x.admissionEvidence,(d,a)=>{add(d,'p',a.criterion+'｜'+compact(a.facts));link(d,a.official_url,'官方要求')});details(c,'學歷指引',x.qualificationGuidance,(d,a)=>{add(d,'p',a.target_standard+'｜'+a.awarding_institution_scope+'｜'+display(a.min_grade)+' '+display(a.grade_scale));link(d,a.official_url,'官方等值')});link(c,x.sources?.[0]?.url); }
+})});
+$('example').addEventListener('click',()=>{const f=forms.plan;f.reset();f.elements.origin.value='TW';f.elements.year.value='2027';f.elements.scale.value='gpa4.3';f.elements.grade.value='3.0';f.elements.ielts.value='7';['listening','reading','writing','speaking'].forEach((k,i)=>f.elements[k].value=[7,7,6.5,7][i]);$('plan-status').textContent='匿名測試資料已載入，請按生成方案。'});
+forms.plan.addEventListener('reset',()=>{$('plan-results').replaceChildren();$('plan-status').textContent=''});
+let catPage=1,catQuery=null;
+async function catalogue(reset){if(pending.get('catalogue'))return;if(reset){catPage=1;const f=forms.catalogue;catQuery={country:val(f,'country'),q:val(f,'q'),history:f.elements.history.checked?'1':'0'}}if(!catQuery)return;$('next').hidden=true;await run('catalogue',async(out,s)=>{const j=await request('/api/education-catalogue?'+new URLSearchParams({...catQuery,page:String(catPage)}));s.textContent='第 '+catPage+' 頁｜'+j.rows.length+' 項。'+j.notice;for(const x of j.rows){const c=item(out,x.programme_name,x.institution_name+' · '+x.award_label);add(c,'p',fee(x.tuition,x.currency),'fee');add(c,'p','學制：'+(x.duration_weeks==null?'待核實':x.duration_weeks+' 週'));add(c,'p',(x.registration_status==='historical_listed'?'歷史招生：':'年度：')+display(x.intake_year)+'｜'+x.source_system,'meta');if(x.fee_basis)add(c,'p',x.fee_basis);link(c,x.official_url);link(c,x.source_url,'資料來源')}$('next').hidden=!j.hasMore})}
+forms.catalogue.addEventListener('submit',e=>{e.preventDefault();catalogue(true)});$('next').addEventListener('click',()=>{catPage++;catalogue(false)});
+forms.equiv.addEventListener('submit',e=>{e.preventDefault();run('equiv',async(out,s)=>{const j=await request('/api/education-equivalences?'+new URLSearchParams({country:val(forms.equiv,'country')}));s.textContent=j.rows.length+' 筆指引。'+j.notice;for(const x of j.rows){const c=item(out,x.receiving_institution,x.receiving_unit+' · '+x.target_standard);add(c,'p',x.awarding_institution_scope);add(c,'p',x.min_grade==null?'依學位等級／個別核對':display(x.min_grade)+(x.max_grade==null?'':'–'+x.max_grade)+' '+display(x.grade_scale));add(c,'p',compact(x.conditions),'meta');link(c,x.official_url)}})});
+forms.career.addEventListener('submit',e=>{e.preventDefault();run('career',async(out,s)=>{const j=await request('/api/education-outcomes?'+new URLSearchParams({country:val(forms.career,'country'),q:val(forms.career,'q')}));s.textContent=j.rows.length+' 筆統計。'+j.notice;for(const x of j.rows){const c=item(out,x.subject_or_occupation,x.geography);add(c,'p',x.metric+'：'+x.value+' '+x.unit,'fee');add(c,'p',x.cohort);link(c,x.source_url)}})});

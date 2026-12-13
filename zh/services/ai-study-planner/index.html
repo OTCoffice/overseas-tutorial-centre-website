@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="same-origin"><title>智能選校｜OTC 內部預覽</title><link rel="stylesheet" href="/assets/education-planner-preview.css"></head>
+<body id="otc-compact-layout"><header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="/">
+          <span class="brand-mark"><span></span></span>
+          <span>海外督導 OTC<small>留學申請 · 專業陪跑 · 雙語學習</small></span>
+        </a>
+        <div class="nav-links">
+
+            <a href="/zh/services/" >留學服務</a>
+            <a href="/zh/services/runxue/">潤學合集</a>
+            <a href="/learning-platform/">學習平台</a>
+            <a href="/zh/summer-school-alliance/">暑校寒校</a>
+            <a href="/zh/publishing/">海外書局</a>            <a href="/client-portal/" >客戶中心</a>
+
+            <a href="/zh/search/" aria-label="搜尋" title="搜尋"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg></a>
+
+            
+
+        </div>
+      </nav>
+    </header>
+<section class="services-hero" aria-label="智能選校"><div class="wrap hero-layout"><div><div class="eyebrow">海外督導 OTC · 留學規劃</div><h1>智能選校</h1><p class="gold">OTC AI Study Planner</p><p>背景評估、課程核對及就業地職涯參考。</p><div class="actions"><a href="https://wa.me/447947991572">立即諮詢</a><a href="/zh/services/">返回上級</a><a href="/zh/site-directory/">全站目錄</a></div></div><nav class="hero-facts" aria-label="功能"><a href="#profile">背景評估</a><a href="#catalogue">課程查詢</a><a href="#equivalences">學歷等值</a><a href="#outcomes">職涯資料</a></nav></div></section>
+<main class="wrap planner"><p class="notice">內部預覽｜直接讀取 OTC 資料庫。現為部分覆蓋，不提供錄取率。請勿填寫姓名、電郵、電話或其他個人識別資料；匿名背景只用於本次查詢，應用程式不保存個案。</p>
+<section id="profile" class="panel"><h2>背景評估</h2><form id="plan-form"><div class="fields">
+<label>學歷來源<select name="origin" required><option value="TW">台灣</option><option value="HK">香港</option><option value="CN">中國內地</option><option value="GB">英國</option><option value="AU">澳洲</option><option value="US">美國</option><option value="CA">加拿大</option><option value="SG">新加坡</option><option value="JP">日本</option><option value="IN">印度</option><option value="KR">韓國</option><option value="MY">馬來西亞</option><option value="TH">泰國</option><option value="ID">印尼</option><option value="TR">土耳其</option></select></label>
+<label>申請年度<input name="year" type="number" min="2026" max="2040" value="2027" required></label>
+<label>學位<select name="level"><option value="master">碩士</option><option value="bachelor">本科</option><option value="doctorate">博士</option><option value="foundation">預科</option><option value="diploma">文憑</option></select></label>
+<label>計分制度<select name="scale"><option value="gpa4.3">GPA / 4.3</option><option value="gpa4">GPA / 4.0</option><option value="gpa5">GPA / 5.0</option><option value="percent100">百分制</option></select></label>
+<label>目前成績<input name="grade" type="number" min="0" step="any" placeholder="未確認可留空"></label>
+<label>IELTS Academic 總分<input name="ielts" type="number" min="0" max="9" step="0.5" placeholder="未考可留空"></label>
+<label>聽力<input name="listening" type="number" min="0" max="9" step="0.5"></label><label>閱讀<input name="reading" type="number" min="0" max="9" step="0.5"></label><label>寫作<input name="writing" type="number" min="0" max="9" step="0.5"></label><label>口語<input name="speaking" type="number" min="0" max="9" step="0.5"></label>
+</div><fieldset><legend>留學地區</legend><div class="checks"><label><input type="checkbox" name="country" value="GB" checked>英國</label><label><input type="checkbox" name="country" value="AU" checked>澳洲</label><label><input type="checkbox" name="country" value="HK" checked>香港</label><label><input type="checkbox" name="country" value="SG">新加坡</label><label><input type="checkbox" name="country" value="FR">法國</label><label><input type="checkbox" name="country" value="US">美國</label></div></fieldset>
+<fieldset><legend>目標專業</legend><div class="checks"><label><input type="checkbox" name="subject" value="finance" checked>金融</label><label><input type="checkbox" name="subject" value="accounting">會計</label><label><input type="checkbox" name="subject" value="business analytics" checked>商業分析</label><label><input type="checkbox" name="subject" value="management">管理</label><label><input type="checkbox" name="subject" value="consulting">管顧</label><label><input type="checkbox" name="subject" value="strategy">策略</label><label><input type="checkbox" name="subject" value="financial technology">金融科技</label><label><input type="checkbox" name="subject" value="artificial intelligence">人工智能</label></div><label>其他專業關鍵詞（英文，以逗號分隔）<input name="extra" placeholder="例如 economics, engineering" maxlength="150"></label></fieldset>
+<fieldset><legend>先修科目（已修讀）</legend><div class="checks"><label><input type="checkbox" name="completed" value="calculus">微積分</label><label><input type="checkbox" name="completed" value="statistics">統計</label><label><input type="checkbox" name="completed" value="algebra">代數</label><label><input type="checkbox" name="completed" value="probability">概率</label></div></fieldset>
+<div class="actions"><button type="submit">生成方案</button><button id="example" type="button" class="secondary">匿名樣本</button><button type="reset" class="secondary">清空</button></div></form><p id="plan-status" role="status" class="status"></p><div id="plan-results" class="cards"></div></section>
+<section class="panel" id="catalogue"><h2>課程查詢</h2><form id="catalogue-form" class="lookup"><label>留學地<select name="country"><option value="AU">澳洲</option><option value="FR">法國</option><option value="HK">香港</option><option value="GB">英國</option><option value="SG">新加坡</option><option value="US">美國</option></select></label><label>院校／課程（英文）<input name="q" maxlength="100" placeholder="finance"></label><label class="check"><input type="checkbox" name="history">包括歷史招生</label><button>查詢</button></form><p id="catalogue-status" role="status" class="status"></p><div id="catalogue-results" class="cards"></div><button id="next" type="button" hidden class="secondary">下一頁</button></section>
+<section class="panel" id="equivalences"><h2>學歷等值</h2><form id="equiv-form" class="lookup"><label>學歷來源<select name="country" id="eq-country"></select></label><button>查詢</button></form><p id="equiv-status" role="status" class="status"></p><div id="equiv-results" class="cards"></div></section>
+<section class="panel" id="outcomes"><h2>職涯資料</h2><form id="career-form" class="lookup"><label>計劃就業地<select name="country"><option value="TW">台灣</option><option value="HK">香港</option><option value="GB">英國</option><option value="AU">澳洲</option><option value="US">美國</option></select></label><label>職業／產業（英文）<input name="q" maxlength="100" placeholder="finance"></label><button>查詢</button></form><p id="career-status" role="status" class="status"></p><div id="career-results" class="cards"></div></section>
+<p class="notice">正式申請前須核對學歷、入學年度及官方要求。學費保留原幣，未確認的資料不自行估算；職涯預測不代表個人就業或薪酬。</p></main><footer class="site-footer">
+        <div class="footer-inner">
+          <div class="footer-col footer-about">
+            <strong>海外督導 OTC</strong>
+            <p>Overseas Tutorial Centre、Overseas Publishing House 與海外教育服務的數字學習及出版平台。</p>
+            <p>教育諮詢 · 課程輔導 · 雙語出版 · 研究項目 · 數字學習工具。</p>
+          </div>
+          <div class="footer-col">
+            <strong>合規提示</strong>
+            <p>除非另有明確說明，OTC 出版物與工具均為獨立教育資源。</p>
+            <p>對資格、考試或機構的引用僅作語境說明；未經書面許可不代表任何官方背書。</p>
+          </div>
+          <div class="footer-col">
+            <strong>學術誠信</strong>
+            <p>資源用於支持理解、詞彙、研究規劃與負責任的學術準備。</p>
+            <p>它們僅作公開資訊與學習路線參考，不構成範文、官方 assessment 文件或學習成果證明。</p>
+          </div>
+          <div class="footer-col footer-contact">
+            <strong>聯絡與出版信息</strong>
+            <p>Overseas Tutorial Centre Ltd<br>3/F Overseas Education, 207 Regent Street, London W1B 3HH<br>Email: <a href="mailto:office@overseasuk.com">office@overseasuk.com</a><br>WhatsApp: <a href="https://wa.me/447947991572">+44 7947 991572</a><br>WeChat: overseasus<br>Website: <a href="https://overseasuk.com">https://overseasuk.com</a></p>
+          </div>
+        </div>
+        <div class="footer-legal">
+          <span>© 2026 Overseas Tutorial Centre Ltd. All rights reserved.</span><span><a href="/zh/confidentiality/">資料保密</a></span>
+          <span>London, United Kingdom · Public Bookshop Editions · Bilingual Digital Learning Resources · Research and Editorial Projects</span>
+        </div>
+      </footer><script src="/assets/education-planner-preview.js" defer></script></body></html>
