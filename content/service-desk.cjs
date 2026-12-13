@@ -165,6 +165,7 @@ const groups=[
       ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
       ["商業英語","/zh/services/business-english-study-support/","每週學習計劃、商業寫作與簡報練習。"],
       ["德語課程","德語課程","AI 語音分級練習，中文講解與德語對話。"],
+      ["內地考研","/zh/services/mainland-kaoyan/","擇校選專業、跨考資格、初試準備、複試材料與調劑。"],
       ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
       ["多益課程","/zh/services/toeic-coaching/","多益聽力閱讀衝分：免費摸底、每日定時陪練、錯題複盤；先摸底，後報價。"],
       ["TOPIK報考","/zh/services/topik-registration/","香港考評局 TOPIK 機考報名、2027 日程、備考方法；可協助報名或代報名。"],
