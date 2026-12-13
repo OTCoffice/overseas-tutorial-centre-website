@@ -7,19 +7,34 @@ module.exports=a=>{
  const other=first?'下集・跨科碩士 →':'← 上集・中文碩士';
  const hero=`<section class="page-hero services-hero" aria-label="${a.name}"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 漢語言文學留學 · ${a.part}</div><h1>${a.name}</h1><h2>${a.sub}</h2><p class="hero-sub">${a.summaryZh}</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572?text=${encodeURIComponent('你好，我想諮詢漢語言文學留學・'+a.name)}">立即諮詢</a><a class="btn btn-secondary btn-back" href="${parent}" title="中文出路">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel"></aside></div></div></section>`;
  const cards=a.programmes.map((p,i)=>{
- const info=[['修讀期',p.duration],['學費',p.fee],['截止日期',p.deadline]].filter(x=>x[1]!=='-');
- const line=info.map(([k,v])=>esc(v)).join(' · ');
- return {id:'course-'+i,tab:p.group,group:p.group,region:p.country+' · '+p.university,badge:p.background,title:p.title,chips:[],desc:esc(p.desc),note:line||'查閱'+p.university+'的'+(p.background==='歷年課表'?'歷年資料':p.background==='研究方向'?'研究方向':'課程資料'),noteLabel:line?'資料':'來源',more:`<p>${esc(p.university)} · ${esc(p.title)}</p><h4>官方說明｜中文摘要</h4><p>${esc(p.detail)}</p>${info.map(([k,v])=>'<p>'+k+'　'+esc(v)+'</p>').join('')}<h4>選校建議</h4><p>${esc(p.desc)}</p><small>來源　${esc(p.university)} · 2026-12-13 核對<br>未列的授課語言、學費、學制、資助與申請輪次請查當屆簡章。</small>`,primary:{label:'官方說明',href:p.url}};
+ const info=[['學制',p.duration],['語言',p.language],['學費',p.fee],['截止',p.deadline]].filter(x=>x[1]!=='-');
+ const consult='https://wa.me/447947991572?text='+encodeURIComponent('你好，想諮詢'+p.university+'的'+p.title+'（'+p.courseEn+'），請問我的本科背景是否合適？');
+ const facts='<dl class="ma-facts">'+info.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>';
+ const heading='<div class="ma-names"><p>'+esc(p.universityEn)+'</p><h3>'+esc(p.title)+'</h3><p>'+esc(p.courseEn)+'</p></div>';
+ const more=`<p>${esc(p.university)} · ${esc(p.universityEn)}<br>${esc(p.courseEn)}</p><h4>官方說明｜中文摘要</h4><p>${esc(p.detail)}</p>${facts}<h4>選校與準備</h4><p>${esc(p.focus)}</p><p>${esc(p.desc)}</p><small>來源　${esc(p.university)} · 2026-12-13 核對<br>未列的學制、費用、截止日期和語言分數須查當屆簡章。</small>`;
+ return {id:'course-'+i,tab:p.group,group:p.group,region:p.country+' · '+p.university,badge:p.background,title:p.title,heading,facts,desc:heading+'<div class="ma-focus">'+esc(p.focus)+'</div>'+facts,more,primary:{label:'官方說明',href:p.url},secondary:{label:'立即諮詢',href:consult}};
  });
  const tabs=a.groups.map(label=>({id:label,label}));
  const select=(key,label)=>`<select aria-label="${label}" id="pick-${key}"><option value="">${label}</option>${[...new Set(a.programmes.map(p=>p[key]))].map(x=>'<option>'+esc(x)+'</option>').join('')}</select>`;
- const footer=`<details><summary>申請資格與年度</summary><p>本頁為精選目錄。研究室和歷年課表供選題參考，申請前請確認該年度是否招收海外碩士生。「未限學科」指所查條件未寫明科系限制。英國學位等級須按原學歷所在地換算。</p><p>讀中文相關課程也要查授課、考試及論文語言。日本的「博士前期課程」可對應碩士階段，報名前請核對學位名稱。</p></details><details><summary>學費與獎學金</summary><p>學費按所列年度、身份及修讀方式計算，住宿及生活費另計。未列金額或日期的項目請查院校當季簡章。申請獎學金須另查資格和截止日。</p></details><details><summary>選校與申請服務</summary><p>準備成績單、語言成績、預算和入學年份，透過頁首「立即諮詢」聯絡海外督導。初步選校諮詢免費，正式委託前確認服務及報價。院校申請費、考試及翻譯等費用另計。</p><a href="/zh/application-fees/">服務收費</a></details><p><a href="${parent}">中文出路</a>　<a href="${a.other}">${other}</a></p>`;
+ const footer=`<details><summary>申請資格與年度</summary><p>本頁為精選目錄。研究室和歷年課表供選題參考，申請前請確認該年度是否招收海外碩士生。外文名稱供檢索，研究方向未必是獨立學位。卡片只列已查到的費用和期限，空缺不代表免學費或全年收生。「未限學科」指所查條件未寫明科系限制。英國學位等級須按原學歷所在地換算。</p><p>讀中文相關課程也要查授課、考試及論文語言。日本的「博士前期課程」可對應碩士階段，報名前請核對學位名稱。</p></details><details><summary>學費與獎學金</summary><p>學費按所列年度、身份及修讀方式計算，住宿及生活費另計。未列金額或日期的項目請查院校當季簡章。申請獎學金須另查資格和截止日。</p></details><details><summary>選校與申請服務</summary><p>準備成績單、語言成績、預算和入學年份，透過頁首「立即諮詢」聯絡海外督導。初步選校諮詢免費，正式委託前確認服務及報價。院校申請費、考試及翻譯等費用另計。</p><a href="/zh/application-fees/">服務收費</a></details><p><a href="${parent}">中文出路</a>　<a href="${a.other}">${other}</a></p>`;
  const dir=renderCardDirectory({title:first?'課程與研究方向':'課程與本科要求',subtitle:'精選 30 項 · 2026 年 12 月 13 日核對，收錄不表示現正招生。',searchPlaceholder:'搜尋院校、課程或關鍵詞',groupTitle:'符合條件',tabs,groups:tabs,cards,footer})
+ .replace(/<h3>[^<]*<\/h3>\s*<div class="cd-desc">(<div class="ma-names">[\s\S]*?<\/dl>)<\/div>/g,'$1')
  .replace('<div class="cd-head">','<div class="cd-head"><a class="next-part" href="'+a.other+'">'+other+'</a>')
  .replace('<div class="cd-grouphead">','<div class="cd-bar">'+select('country','所有地區')+select('background','所有背景')+'<button type="button" id="clear-all">清除篩選</button></div><div class="cd-grouphead" aria-live="polite">')
  .replace("const ok=(t===", "const ok=accept(x)&&(t===")
  .replace('function f(){',`const data=${JSON.stringify(a.programmes.map(p=>[p.country,p.background]))},menus=[...r.querySelectorAll('select')];function accept(x){return menus.every((m,i)=>!m.value||data[cs.indexOf(x)][i]===m.value)}menus.forEach(m=>m.onchange=()=>f());function reset(){q.value='';menus.forEach(m=>m.value='');r.querySelector('.cd-tab').click()}r.querySelector('#clear-all').onclick=reset;document.querySelector('#hero-facts').addEventListener('click',reset,true);function f(){`);
- const css=`<style id="cd-graybar">
+ const css=`<style>
+html:root body.masters .cd .ma-names p{font:12px/1.4 Arial,sans-serif!important;color:#526378;margin:0!important;overflow-wrap:anywhere}
+html:root body.masters .cd .cd-card .ma-names h3{margin:6px 0 2px!important;min-height:0!important;font-size:16px!important}
+.masters .ma-focus{font-size:13px;line-height:1.55;color:#32465b;background:#f7f5ed;border-left:2px solid #ab9043;padding:7px 9px}
+.masters .ma-facts{margin:0 0 6px;font-size:12px;line-height:1.5}
+.masters .ma-facts div{display:grid;grid-template-columns:38px 1fr;border-bottom:1px solid #e7ebee;padding:5px 0}
+.masters .ma-facts dt{color:#676f7c}.masters .ma-facts dd{margin:0;overflow-wrap:anywhere}
+html:root body.masters .cd .cd-card .cd-top{min-height:0!important;align-items:center}
+html:root body.masters .cd .cd-card .cd-region{color:#203854;font-weight:600;font-size:13px}
+html:root body.masters .cd .cd-card .cd-btns>*{padding:7px 2px!important;font-size:12px!important}
+@media(min-width:901px){.masters .ma-names{min-height:106px}.masters .ma-focus{min-height:55px}}
+</style><style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
 html body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}

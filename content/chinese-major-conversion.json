@@ -35,7 +35,11 @@
    "fee": "2027暫定HK$273,800",
    "deadline": "-",
    "url": "https://complit.hku.hk/malcs/admissions.html",
-   "group": "香港"
+   "group": "香港",
+   "universityEn": "The University of Hong Kong",
+   "courseEn": "MA in Literary and Cultural Studies",
+   "focus": "全日制學費分兩期，申請時另查寫作要求",
+   "language": "雅思7.0，單項至少5.5"
   },
   {
    "country": "香港",
@@ -44,11 +48,15 @@
    "background": "須核背景",
    "desc": "文化研究重視問題意識。可從身份、城市或流行文化選一個具體案例。",
    "detail": "研究院列明須交履歷並以英文回答兩題。請從課程網站下載當季題目。",
-   "duration": "-",
-   "fee": "-",
+   "duration": "全日制1年",
+   "fee": "全日制每年HK$190,000（核對屆別）",
    "deadline": "-",
    "url": "https://www.gs.cuhk.edu.hk/programmes/arts/ma-intercultural-studies",
-   "group": "香港"
+   "group": "香港",
+   "universityEn": "The Chinese University of Hong Kong",
+   "courseEn": "MA in Intercultural Studies",
+   "focus": "至少修24學分，申請須交履歷及兩題英文回答",
+   "language": "兩道申請題以英文作答"
   },
   {
    "country": "香港",
@@ -61,7 +69,11 @@
    "fee": "2027全程HK$180,000",
    "deadline": "非本地生2027-06-07",
    "url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-communication",
-   "group": "香港"
+   "group": "香港",
+   "universityEn": "Hong Kong Baptist University",
+   "courseEn": "MA in Communication",
+   "focus": "相關工作經驗有利，可附媒體作品說明",
+   "language": "查非英語本科的證明資格"
   },
   {
    "country": "英國",
@@ -74,7 +86,11 @@
    "fee": "2027海外全日制£31,400",
    "deadline": "-",
    "url": "https://www.manchester.ac.uk/study/masters/courses/list/08815/ma-intercultural-communication/",
-   "group": "教育傳播"
+   "group": "教育傳播",
+   "universityEn": "University of Manchester",
+   "courseEn": "MA Intercultural Communication",
+   "focus": "通常要求人文類一等或二等一級",
+   "language": "雅思7.0，寫作7.0，其餘6.5"
   },
   {
    "country": "英國",
@@ -84,10 +100,14 @@
    "desc": "想研究教育制度或學習經驗，可從自己熟悉的閱讀教育和課程設計入手。",
    "detail": "2026/27頁列二等學士或同等資格，個別選修另有要求。申請新一屆請切換年度。",
    "duration": "全日制1年",
-   "fee": "-",
+   "fee": "2026/27海外£39,200",
    "deadline": "-",
    "url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/education-ma-2026",
-   "group": "教育傳播"
+   "group": "教育傳播",
+   "universityEn": "University College London",
+   "courseEn": "Education MA",
+   "focus": "2026/27參考：二等學位，個別選修另有條件",
+   "language": "查新學年UCL語言等級"
   },
   {
    "country": "英國",
@@ -97,10 +117,14 @@
    "desc": "希望從語文教學轉到教育研究，可比較普通教育學與各專門方向的課程。",
    "detail": "課程設全日制一年及兼讀選項。申請不同分支須逐一查閱該分支的入學要求。",
    "duration": "全日制1年",
-   "fee": "-",
-   "deadline": "-",
+   "fee": "2027海外每年£29,300",
+   "deadline": "海外2027-08-12",
    "url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-education/",
-   "group": "教育傳播"
+   "group": "教育傳播",
+   "universityEn": "University of Bristol",
+   "courseEn": "MSc Education",
+   "focus": "可選八個專門方向，亦可跨方向選課",
+   "language": "校方英語等級Profile C"
   },
   {
    "country": "英國",
@@ -109,11 +133,15 @@
    "background": "相關學科",
    "desc": "讀過文化研究、傳播理論或社會調查，可附課程大綱說明相關程度。",
    "detail": "通常要求社會科學或相關學科二等一級。純文學背景應先向學系確認。",
-   "duration": "-",
-   "fee": "-",
+   "duration": "全日制12個月",
+   "fee": "2027海外£30,400",
    "deadline": "-",
    "url": "https://courses.leeds.ac.uk/i094/society-culture-and-media-ma",
-   "group": "教育傳播"
+   "group": "教育傳播",
+   "universityEn": "University of Leeds",
+   "courseEn": "Society, Culture and Media MA",
+   "focus": "通常要求社科或相關學科二等一級",
+   "language": "雅思6.5，單項6.0"
   },
   {
    "country": "英國",
@@ -126,7 +154,11 @@
    "fee": "2027海外£25,700",
    "deadline": "-",
    "url": "https://www.cardiff.ac.uk/study/postgraduate/taught/courses/course/international-journalism-ma",
-   "group": "教育傳播"
+   "group": "教育傳播",
+   "universityEn": "Cardiff University",
+   "courseEn": "International Journalism MA",
+   "focus": "接受二等二級或同等學位，科系不限",
+   "language": "雅思6.5，單項6.0"
   },
   {
    "country": "英國",
@@ -135,11 +167,15 @@
    "background": "相關學科",
    "desc": "可用影視改編、社交平台和讀者評論說明文本如何在不同媒介流通。",
    "detail": "接受傳媒及相關社科或人文學科，具同等專業資格或經驗者亦可能獲考慮。",
-   "duration": "-",
+   "duration": "全日制1年",
    "fee": "-",
    "deadline": "-",
    "url": "https://www.sussex.ac.uk/study/masters/courses/media-and-cultural-studies-ma",
-   "group": "教育傳播"
+   "group": "教育傳播",
+   "universityEn": "University of Sussex",
+   "courseEn": "Media and Cultural Studies MA",
+   "focus": "人文、社科或傳媒訓練，有關經歷亦可供審核",
+   "language": "按海外學歷查英語標準"
   },
   {
    "country": "英國",
@@ -152,7 +188,11 @@
    "fee": "2027/28海外全日制£36,800",
    "deadline": "需簽證2027-03-22",
    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/publishing-ma",
-   "group": "出版文博"
+   "group": "出版文博",
+   "universityEn": "University College London",
+   "courseEn": "Publishing MA",
+   "focus": "二等二級或同等學位，留意簽證組較早截止",
+   "language": "UCL英語Level 4"
   },
   {
    "country": "英國",
@@ -161,11 +201,15 @@
    "background": "任何學科",
    "desc": "想做出版企劃，可選一本熟悉的書，比較紙本、電子版和有聲版的讀者。",
    "detail": "一般學歷途徑接受任何學科二等二級或同等資格。申請時區分碩士和文憑。",
-   "duration": "-",
-   "fee": "-",
+   "duration": "全日制12個月",
+   "fee": "2027/28海外£19,900",
    "deadline": "-",
    "url": "https://www.brookes.ac.uk/courses/postgraduate/publishing-media",
-   "group": "出版文博"
+   "group": "出版文博",
+   "universityEn": "Oxford Brookes University",
+   "courseEn": "MA Publishing Media",
+   "focus": "碩士、深造文憑和證書的時長及費用不同",
+   "language": "查課程頁的英語證明要求"
   },
   {
    "country": "英國",
@@ -174,11 +218,15 @@
    "background": "未限學科",
    "desc": "對出版社如何選稿、製作和推廣圖書有興趣，可整理編輯或書展經歷。",
    "detail": "通常要求二等榮譽學位或同等資格。沒有標準學歷者須查閱替代經驗條件。",
-   "duration": "-",
+   "duration": "全日制12個月",
    "fee": "-",
    "deadline": "-",
    "url": "https://www.stir.ac.uk/courses/pg-taught/publishing-studies-mlitt/",
-   "group": "出版文博"
+   "group": "出版文博",
+   "universityEn": "University of Stirling",
+   "courseEn": "MLitt Publishing Studies",
+   "focus": "通常要求二等學位或認可同等資格",
+   "language": "雅思6.0，單項5.5"
   },
   {
    "country": "英國",
@@ -191,7 +239,11 @@
    "fee": "-",
    "deadline": "-",
    "url": "https://www.gla.ac.uk/postgraduate/taught/museumstudies/?card=browsedetails&country=253",
-   "group": "出版文博"
+   "group": "出版文博",
+   "universityEn": "University of Glasgow",
+   "courseEn": "Museum Studies",
+   "focus": "二等一級為標準，二等二級也可獲考慮",
+   "language": "另查完整課程語言條件"
   },
   {
    "country": "英國",
@@ -204,7 +256,11 @@
    "fee": "2027海外碩士£23,650",
    "deadline": "-",
    "url": "https://le.ac.uk/courses/museum-studies-ma-msc/2027",
-   "group": "出版文博"
+   "group": "出版文博",
+   "universityEn": "University of Leicester",
+   "courseEn": "Museum Studies MA / MSc",
+   "focus": "任一學科一等或二等學位，可選MA或MSc",
+   "language": "雅思6.5或同等"
   },
   {
    "country": "英國",
@@ -217,7 +273,11 @@
    "fee": "2027海外全日制£31,400",
    "deadline": "-",
    "url": "https://www.manchester.ac.uk/study/masters/courses/list//08035/ma-arts-management-policy-and-practice/",
-   "group": "出版文博"
+   "group": "出版文博",
+   "universityEn": "University of Manchester",
+   "courseEn": "MA Arts Management, Policy and Practice",
+   "focus": "通常要求人文類一等或二等一級",
+   "language": "雅思7.0，寫作7.0，其餘6.5"
   },
   {
    "country": "英國",
@@ -230,7 +290,11 @@
    "fee": "2027/28海外全日制£36,800",
    "deadline": "需簽證2027-07-30",
    "url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/digital-humanities-ma",
-   "group": "數字人文"
+   "group": "數字人文",
+   "universityEn": "University College London",
+   "courseEn": "Digital Humanities MA",
+   "focus": "相關人文或電腦學科二等一級",
+   "language": "UCL英語Level 3"
   },
   {
    "country": "英國",
@@ -243,7 +307,11 @@
    "fee": "-",
    "deadline": "-",
    "url": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/digital-humanities-ma/requirements",
-   "group": "數字人文"
+   "group": "數字人文",
+   "universityEn": "King’s College London",
+   "courseEn": "Digital Humanities MA",
+   "focus": "一般要求二等一級，跨學科者查經驗要求",
+   "language": "按學系英語分級核對"
   },
   {
    "country": "英國",
@@ -256,7 +324,11 @@
    "fee": "-",
    "deadline": "-",
    "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-digital-heritage/",
-   "group": "數字人文"
+   "group": "數字人文",
+   "universityEn": "University of York",
+   "courseEn": "Digital Heritage MSc",
+   "focus": "考古、藝術史、建築史等相關學科二等二級",
+   "language": "核對院系英語要求"
   },
   {
    "country": "英國",
@@ -269,7 +341,11 @@
    "fee": "-",
    "deadline": "-",
    "url": "https://sheffield.ac.uk/postgraduate/taught/courses/2026/information-management-msc",
-   "group": "資訊管理"
+   "group": "資訊管理",
+   "universityEn": "University of Sheffield",
+   "courseEn": "Information Management MSc",
+   "focus": "本科不限科系，通常要求二等一級",
+   "language": "雅思6.5，單項6.0"
   },
   {
    "country": "英國",
@@ -282,7 +358,11 @@
    "fee": "-",
    "deadline": "-",
    "url": "https://www.gla.ac.uk/postgraduate/taught/archives-records-information-management/?card=browsedetails&country=253",
-   "group": "資訊管理"
+   "group": "資訊管理",
+   "universityEn": "University of Glasgow",
+   "courseEn": "Archives, Records and Information Management MSc",
+   "focus": "英制二等一級或同等，另查實務要求",
+   "language": "另查完整課程語言條件"
   },
   {
    "country": "英國",
@@ -295,7 +375,11 @@
    "fee": "-",
    "deadline": "-",
    "url": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/librarianship-ma",
-   "group": "資訊管理"
+   "group": "資訊管理",
+   "universityEn": "University of Sheffield",
+   "courseEn": "Librarianship MA",
+   "focus": "本科不限科系，通常要求二等一級",
+   "language": "雅思6.5，單項6.0"
   },
   {
    "country": "英國",
@@ -304,11 +388,15 @@
    "background": "非商科",
    "desc": "適合第一次系統學習管理的學生。修過商科輔修者要列出相關學分。",
    "detail": "校方接受商業及管理以外的本科學科。成績與數理條件另按學歷及課程頁審核。",
-   "duration": "-",
+   "duration": "全日制1年",
    "fee": "-",
    "deadline": "-",
    "url": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/",
-   "group": "商科"
+   "group": "商科",
+   "universityEn": "University of Bath",
+   "courseEn": "Management MSc",
+   "focus": "適合非商業、非管理本科，輔修者須查學分",
+   "language": "雅思6.5，單項6.0"
   },
   {
    "country": "英國",
@@ -319,9 +407,13 @@
    "detail": "接受藝術、人文、社科等背景，要求二等一級或同等學歷。",
    "duration": "全日制1年",
    "fee": "-",
-   "deadline": "-",
+   "deadline": "常規2027-08-02",
    "url": "https://warwick.ac.uk/study/postgraduate/courses/msc-management/",
-   "group": "商科"
+   "group": "商科",
+   "universityEn": "University of Warwick",
+   "courseEn": "Management MSc",
+   "focus": "二等一級或同等，接受人文、社科等背景",
+   "language": "雅思7.0，另有單項組合要求"
   },
   {
    "country": "英國",
@@ -334,7 +426,11 @@
    "fee": "2027海外£34,500",
    "deadline": "海外2027-08-12",
    "url": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-management-entrepreneurship-and-innovation/",
-   "group": "商科"
+   "group": "商科",
+   "universityEn": "University of Bristol",
+   "courseEn": "MSc Management (Entrepreneurship and Innovation)",
+   "focus": "可由不同本科轉讀，須留意海外批次",
+   "language": "查商學院英語分級"
   },
   {
    "country": "英國",
@@ -343,11 +439,15 @@
    "background": "需要經驗",
    "desc": "即使有文案作品也要查商業經驗條件。適合做過市場調研或品牌項目的學生。",
    "detail": "本科不限科系，但須具適當商業、管理及營銷相關經驗。此為一月入學版本。",
-   "duration": "-",
+   "duration": "全日制1年",
    "fee": "-",
    "deadline": "-",
    "url": "https://www.bath.ac.uk/courses/postgraduate-2026/taught-postgraduate-courses/msc-marketing-january-start/",
-   "group": "商科"
+   "group": "商科",
+   "universityEn": "University of Bath",
+   "courseEn": "Marketing MSc (January start)",
+   "focus": "需商業、管理及市場營銷相關經驗",
+   "language": "雅思6.5，單項6.0"
   },
   {
    "country": "英國",
@@ -356,11 +456,15 @@
    "background": "任何學科",
    "desc": "有多語寫作經驗，可比較同一品牌在兩地如何選擇不同的宣傳內容。",
    "detail": "接受任何學科二等一級。課程面向一般商科和非商科畢業生。",
-   "duration": "-",
-   "fee": "-",
+   "duration": "全日制12個月",
+   "fee": "2027海外£33,500",
    "deadline": "-",
    "url": "https://courses.leeds.ac.uk/7652/international-marketing-management-msc",
-   "group": "商科"
+   "group": "商科",
+   "universityEn": "University of Leeds",
+   "courseEn": "International Marketing Management MSc",
+   "focus": "接受非商科畢業生，要求二等一級",
+   "language": "雅思6.5，單項6.0"
   },
   {
    "country": "英國",
@@ -369,11 +473,15 @@
    "background": "任何學科",
    "desc": "第一次接觸市場營銷，可把讀者研究延伸到消費行為與品牌選擇。",
    "detail": "接受任何學科二等二級。不同入學月份的修讀期可能不同，須按所選批次確認。",
-   "duration": "-",
+   "duration": "9或12個月",
    "fee": "-",
    "deadline": "-",
    "url": "https://www.exeter.ac.uk/masters-degrees/msc-marketing/",
-   "group": "商科"
+   "group": "商科",
+   "universityEn": "University of Exeter",
+   "courseEn": "MSc Marketing",
+   "focus": "接受不同本科二等二級，修讀期按月份區分",
+   "language": "按入學批次核對英語要求"
   },
   {
    "country": "英國",
@@ -382,11 +490,15 @@
    "background": "須核背景",
    "desc": "可從跨文化溝通轉到外交研究，選一項國際事件比較不同語言的公開聲明。",
    "detail": "學校考慮二等二級或國際同等學歷以上的申請，仍會綜合審查材料。",
-   "duration": "-",
-   "fee": "-",
+   "duration": "全日制1年",
+   "fee": "海外£29,990（查入學年度）",
    "deadline": "-",
    "url": "https://www.soas.ac.uk/study/find-course/ma-international-studies-and-diplomacy",
-   "group": "國際研究"
+   "group": "國際研究",
+   "universityEn": "SOAS University of London",
+   "courseEn": "MA International Studies and Diplomacy",
+   "focus": "二等二級或同等可獲考慮",
+   "language": "按學校英語等級核對"
   },
   {
    "country": "英國",
@@ -395,11 +507,15 @@
    "background": "人文背景",
    "desc": "歷史、思想史或近代報刊研究經驗，可用於解釋自己對國際關係的興趣。",
    "detail": "校方偏好社會科學或人文背景。其他背景可按相關工作或實務經驗評估。",
-   "duration": "-",
+   "duration": "全日制1年",
    "fee": "-",
    "deadline": "-",
    "url": "https://www.sussex.ac.uk/study/masters/courses/international-relations-ma",
-   "group": "國際研究"
+   "group": "國際研究",
+   "universityEn": "University of Sussex",
+   "courseEn": "International Relations MA",
+   "focus": "偏好人文社科，亦考慮相關工作經驗",
+   "language": "按學歷所在地查看英語要求"
   },
   {
    "country": "英國",
@@ -412,7 +528,11 @@
    "fee": "-",
    "deadline": "-",
    "url": "https://www.york.ac.uk/study/postgraduate-taught/courses/ma-global-development-politics/",
-   "group": "國際研究"
+   "group": "國際研究",
+   "universityEn": "University of York",
+   "courseEn": "MA Global Development Politics",
+   "focus": "2026版課程，先確認新一屆的學科要求",
+   "language": "核對下一屆語言條件"
   }
  ]
 }
