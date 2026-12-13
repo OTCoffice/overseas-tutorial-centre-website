@@ -31,8 +31,8 @@ const dir=renderCardDirectory({title:'院校比較',tabs:[{id:'design',label:'�
 const css=`<link rel="stylesheet" href="/assets/recent-hero.css?v=20261213a">
 <style id="kad-layout">
 .kad-link{display:inline-block;margin-top:8px;font-size:12px;color:#f3d592!important}
-html:root body.kad .services-hero .actions{display:flex!important;flex-wrap:wrap!important;gap:5px!important}
-html:root body.kad .services-hero .actions .btn{flex:0 0 auto!important;width:auto!important;min-width:0!important;min-height:24px!important;padding:5px 10px!important;font-size:12px!important;line-height:1.3!important}
+html:root body.kad .services-hero .actions{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;flex-wrap:wrap!important;gap:5px!important}
+html:root body.kad .services-hero .actions .btn{flex:0 0 auto!important;width:fit-content!important;min-width:0!important;min-height:24px!important;padding:4px 8px!important;font-size:12px!important;line-height:1.3!important}
 html:root body.kad .cd .cd-search{width:220px!important;max-width:100%!important;min-width:0!important;height:30px!important;padding:4px 8px!important;flex:0 1 220px!important;font-size:12px!important}
 html:root body.kad .cd .cd-search:focus{font-size:16px!important}
 .kad .cd-search::placeholder{font-size:12px}
