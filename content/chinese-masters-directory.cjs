@@ -7,11 +7,11 @@ module.exports=a=>{
  const other=first?'下集・跨科碩士 →':'← 上集・中文碩士';
  const hero=`<section class="page-hero services-hero" aria-label="${a.name}"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 漢語言文學留學 · ${a.part}</div><h1>${a.name}</h1><h2>${a.sub}</h2><p class="hero-sub">${a.summaryZh}</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572?text=${encodeURIComponent('你好，我想諮詢漢語言文學留學・'+a.name)}">立即諮詢</a><a class="btn btn-secondary btn-back" href="${parent}" title="中文出路">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel"></aside></div></div></section>`;
  const cards=a.programmes.map((p,i)=>{
- const info=[['學制',p.duration],['語言',p.language],['學費',p.fee],['截止',p.deadline]].filter(x=>x[1]!=='-');
+ const info=p.rows||[['學制',p.duration],['語言',p.language],['學費',p.fee],['截止',p.deadline]].filter(x=>x[1]!=='-');
  const consult='https://wa.me/447947991572?text='+encodeURIComponent('你好，想諮詢'+p.university+'的'+p.title+'（'+p.courseEn+'），請問我的本科背景是否合適？');
  const facts='<dl class="ma-facts">'+info.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl>';
  const heading='<div class="ma-names"><p>'+esc(p.universityEn)+'</p><h3>'+esc(p.title)+'</h3><p>'+esc(p.courseEn)+'</p></div>';
- const more=`<p>${esc(p.university)} · ${esc(p.universityEn)}<br>${esc(p.courseEn)}</p><h4>官方說明｜中文摘要</h4><p>${esc(p.detail)}</p>${facts}<h4>選校與準備</h4><p>${esc(p.focus)}</p><p>${esc(p.desc)}</p><small>來源　${esc(p.university)} · 2026-12-13 核對<br>未列的學制、費用、截止日期和語言分數須查當屆簡章。</small>`;
+ const more=p.rows ? `<p>${esc(p.university)} · ${esc(p.universityEn)}<br>${esc(p.courseEn)}</p><h4>官方說明｜中文摘要</h4>${facts}<p>${esc(p.detail)}</p>${(p.notes||[]).map(n=>'<p>'+esc(n)+'</p>').join('')}<h4>選校與準備</h4><p>${esc(p.desc)}</p><small>2026-12-13 核對 · ${[p.url,...(p.sources||[])].map((url,j)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+(j?'補充資料 '+j:esc(p.university))+'</a>').join(' · ')}<br>未列的費用、語言要求與招生日期請查當屆簡章。</small>` : `<p>${esc(p.university)} · ${esc(p.universityEn)}<br>${esc(p.courseEn)}</p><h4>官方說明｜中文摘要</h4><p>${esc(p.detail)}</p>${facts}<h4>選校與準備</h4><p>${esc(p.focus)}</p><p>${esc(p.desc)}</p><small>來源　${esc(p.university)} · 2026-12-13 核對<br>未列的學制、費用、截止日期和語言分數須查當屆簡章。</small>`;
  return {id:'course-'+i,tab:p.group,group:p.group,region:p.country+' · '+p.university,badge:p.background,title:p.title,heading,facts,desc:heading+'<div class="ma-focus">'+esc(p.focus)+'</div>'+facts,more,primary:{label:'官方說明',href:p.url},secondary:{label:'立即諮詢',href:consult}};
  });
  const tabs=a.groups.map(label=>({id:label,label}));
@@ -23,6 +23,20 @@ module.exports=a=>{
  .replace('<div class="cd-grouphead">','<div class="cd-bar">'+select('country','所有地區')+select('background','所有背景')+'<button type="button" id="clear-all">清除篩選</button></div><div class="cd-grouphead" aria-live="polite">')
  .replace("const ok=(t===", "const ok=accept(x)&&(t===")
  .replace('function f(){',`const data=${JSON.stringify(a.programmes.map(p=>[p.country,p.background]))},menus=[...r.querySelectorAll('select')];function accept(x){return menus.every((m,i)=>!m.value||data[cs.indexOf(x)][i]===m.value)}menus.forEach(m=>m.onchange=()=>f());function reset(){q.value='';menus.forEach(m=>m.value='');r.querySelector('.cd-tab').click()}r.querySelector('#clear-all').onclick=reset;document.querySelector('#hero-facts').addEventListener('click',reset,true);function f(){`);
+ const compactStyles=`<style id="ma-compact">
+html:root:root body.masters .cd .cd-grid{gap:10px!important}
+html:root:root body.masters .cd .cd-card{padding:10px 12px!important;gap:5px!important;min-height:0!important}
+html:root:root body.masters .cd .cd-card .ma-names{min-height:0;margin:0}
+html:root:root body.masters .cd .cd-card .ma-names h3{margin:0!important;font-size:16px!important}
+html:root:root body.masters .cd .cd-card .ma-names p:first-child{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+html:root:root body.masters .cd .cd-card .ma-names p:last-child{font:12px/1.3 Arial,sans-serif!important;margin-top:1px!important}
+html:root:root body.masters .cd .cd-card .ma-focus{min-height:0;padding:4px 7px;font:inherit;font-size:13px;line-height:1.45}
+html:root:root body.masters .cd .cd-card .ma-facts{margin:0 0 2px;font-size:13px;line-height:1.45}
+html:root:root body.masters .cd .cd-card .ma-facts div{grid-template-columns:36px minmax(0,1fr);padding:2px 0}
+html:root:root body.masters .cd .cd-card .ma-facts div:last-child{border-bottom:0}
+html:root:root body.masters .cd .cd-card .cd-btns>*{min-height:30px!important;padding:4px 1px!important}
+@media(pointer:coarse){html:root:root body.masters .cd .cd-card .cd-btns>*{min-height:36px!important}}
+</style>`;
  const css=`<style>
 html:root body.masters .cd .ma-names p{font:12px/1.4 Arial,sans-serif!important;color:#526378;margin:0!important;overflow-wrap:anywhere}
 html:root body.masters .cd .cd-card .ma-names h3{margin:6px 0 2px!important;min-height:0!important;font-size:16px!important}
@@ -63,6 +77,6 @@ html:root body.masters .cd .cd-search:focus{font-size:16px!important}
 .masters .cd-foot details{padding:12px 0;border-bottom:1px solid #ddd}.masters summary{cursor:pointer}
 html:root body.masters .cd :is(.cd-card,.cd-sec)[style*="display: none"]{display:none!important}
 @media(max-width:580px){.masters .next-part{display:block;float:none}.masters .cd .cd-search{margin-left:0}.masters .cd{padding-inline:12px}}
-</style>`;
+</style>${first?compactStyles:''}`;
  return refine(pageShell({title:a.titleZh,current:'services',bodyClass:'professional-page masters',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+dir}).replace('</head>',css+'</head>'),a.path);
 };

@@ -28,510 +28,841 @@
    "university": "首爾大學",
    "title": "中語中文學",
    "background": "研究方向",
-   "desc": "中國語言與文學並重。想做中韓比較，可從同一篇作品在兩地的譯本入手。",
-   "detail": "系所介紹涵蓋中國語言、文學與文化。另查國際生簡章的招生學位與語言證明。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "可選一篇有兩種韓譯的小說，對讀人名稱謂、典故與刪節，再查兩版出版時的韓文書評。",
+   "detail": "學系強調現代漢語和古典漢語的閱讀能力。文學課程橫跨不同時期及文類。",
    "url": "https://humanities.snu.ac.kr/en/academics/department?deptidx=2",
    "group": "韓國日本",
    "universityEn": "Seoul National University",
    "courseEn": "Chinese Language and Literature",
-   "focus": "中韓比較：同一作品在兩國的接受史",
-   "language": "確認韓語授課比例及論文用語"
+   "focus": "古典與現代漢語並讀，適合做中韓譯本比較",
+   "rows": [
+    [
+     "方向",
+     "語言學、文學、文化"
+    ],
+    [
+     "材料",
+     "原文、韓譯本及書評"
+    ],
+    [
+     "語言",
+     "韓語授課與論文用語待核"
+    ]
+   ]
   },
   {
    "country": "韓國",
    "university": "延世大學",
    "title": "中語中文學",
    "background": "研究方向",
-   "desc": "對方言、語法或語音感興趣，可查研究院的漢語語言學課程。",
-   "detail": "課表列有中國語學專題。把修過的語言學方法課與擬研究的語料列給導師參考。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "想研究韓語母語者的語序偏誤，可準備幾組匿名例句，列出句型、錯誤類別及比較方法。",
+   "detail": "研究院設碩士及博士課程。師資專長包括漢語教學、語法和文字學，課程亦涵蓋跨學科比較方法。",
    "url": "https://economics.yonsei.ac.kr/graduate/department/liberal_arts/chinese.do",
    "group": "韓國日本",
    "universityEn": "Yonsei University",
    "courseEn": "Chinese Language and Literature",
-   "focus": "語言學：方言、語音或語法專題",
-   "language": "核對韓語及中文證明"
+   "focus": "三個碩士方向，語法研究與漢字研究各有師資",
+   "rows": [
+    [
+     "方向",
+     "古典文學、漢語學、中國文化"
+    ],
+    [
+     "方法",
+     "對比語言學、文獻學"
+    ],
+    [
+     "語言",
+     "韓語及中文證明待核"
+    ]
+   ]
   },
   {
    "country": "韓國",
    "university": "高麗大學",
-   "title": "中日語文學",
+   "title": "中日語言文學",
    "background": "研究方向",
-   "desc": "研究院把中國語言學和中國文學分列。寫論文前，先選研究語言還是作品。",
-   "detail": "同一學系另設中日地域及跨文化研究。申請時核對主修名稱、韓語要求及當季招生名額。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "先分清語言學和文學的綜合考試科目，再把已修課程對照先修名單，另核韓語要求。",
+   "detail": "學生修讀一年後與導師商議，選擇研究或專業方向。2026 年人文社科碩士入學費另計 ₩1,142,000，學費不含其他雜費。",
    "url": "https://kuchinese.korea.edu/kuchinese_en/graduate/description.do",
    "group": "韓國日本",
    "universityEn": "Korea University",
    "courseEn": "Chinese Linguistics / Chinese Literature",
-   "focus": "修讀一年後與導師商定研究或專業方向",
-   "language": "核對研究院韓語要求"
+   "focus": "中國語言學與中國文學分設主修",
+   "rows": [
+    [
+     "分流",
+     "修讀一年後與導師商定"
+    ],
+    [
+     "先修",
+     "由導師按專業指定"
+    ],
+    [
+     "學費",
+     "2026 年 ₩5,237,000／學期"
+    ]
+   ],
+   "sources": [
+    "https://graduate2.korea.ac.kr/admission/tuition.html"
+   ]
   },
   {
    "country": "日本",
    "university": "東京大學",
    "title": "中國語中國文學",
    "background": "研究方向",
-   "desc": "可按研究室的師資名單找導師，再對照自己擬研究的時代、文類與文獻。",
-   "detail": "大學院按專門分野列出教師與研究室。名單不表示個別教師當年接收修士生。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "選兩篇擬聯絡教師的近作，寫清楚你要補充的材料和研究問題，再查當年修士募集要項。",
+   "detail": "中國語中國文學專門分野另列付晨晨、市原靖久等教員。名單可查職銜與研究室，未列當屆收生名額。",
    "url": "https://www.l.u-tokyo.ac.jp/teacher/index_b.html",
    "group": "韓國日本",
    "universityEn": "The University of Tokyo",
    "courseEn": "Chinese Language and Literature",
-   "focus": "按研究室查導師的研究時代與著作",
-   "language": "另查日文筆試、口試及外語科目"
+   "focus": "從研究室名單找專長相符的指導教師",
+   "rows": [
+    [
+     "院系",
+     "人文社會系研究科"
+    ],
+    [
+     "師資",
+     "鈴木將久、齋藤希史等"
+    ],
+    [
+     "考試",
+     "日語及外語科目按年度核對"
+    ]
+   ]
   },
   {
    "country": "日本",
    "university": "京都大學",
    "title": "中國語學中國文學",
    "background": "歷年課表",
-   "desc": "文學研究科曾開設中國語學與文學專題。適合比較語言史、古典文獻等選題。",
-   "detail": "連結為令和六年度課表，列出課程類型、學分及任課教師。報考前查最新修士募集要項。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "把感興趣的兩門演習與自己讀過的原典、校注本並列，確認新學年是否續開及日語考試範圍。",
+   "detail": "令和六年度的課表供了解過往開課情況。閱讀時要區分課程類型、任課教師及所屬學年，不能據此判斷今年招生。",
    "url": "https://www.kyoto-u.ac.jp/sites/default/files/inline-files/201bungaku-curriculumR6-bd7c183e0069fd90a5d901eae1333ac3.pdf#page=2",
    "group": "韓國日本",
    "universityEn": "Kyoto University",
    "courseEn": "Chinese Linguistics and Literature",
-   "focus": "課表範例：特殊講義、專題研讀",
-   "language": "查當屆日語及外語考試科目"
+   "focus": "從歷年課表比較語言史和古典文獻的讀法",
+   "rows": [
+    [
+     "資料",
+     "2024 年度文學研究科課表"
+    ],
+    [
+     "查閱",
+     "講義、演習、學分及教師"
+    ],
+    [
+     "報考",
+     "另查當屆修士募集要項"
+    ]
+   ]
   },
   {
    "country": "日本",
    "university": "大阪大學",
    "title": "中國文學",
    "background": "研究方向",
-   "desc": "有興趣讀樂府詩、類書和中古文學，可以先看研究室的研讀課。",
-   "detail": "研究室列出南朝樂府古題詩與類書文本生成等課題。選課須分清本科和研究生課程。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "可選一首古題詩，對照類書引文與詩集版本，試用日語解釋異文如何影響詩意。先分清研究室課和通識課。",
+   "detail": "前期讀南朝樂府古題詩，後期追溯秋胡詩的演變。蘇軾詩詞分夏冬兩期集中授課。校方一般大學院入學費另計日圓 282,000。",
    "url": "https://www.let.osaka-u.ac.jp/chubun/class.html",
    "group": "韓國日本",
    "universityEn": "Osaka University",
    "courseEn": "Chinese Literature",
-   "focus": "研究例子：中古詩歌、類書、文本生成",
-   "language": "確認能否以日文報告中文史料"
+   "focus": "從南朝樂府讀到蘇軾詩詞，另有論文寫作演習",
+   "rows": [
+    [
+     "課表",
+     "2026 年度前期及後期"
+    ],
+    [
+     "研讀",
+     "類書、賦與文本生成"
+    ],
+    [
+     "學費",
+     "大學院年費 ¥535,800"
+    ]
+   ],
+   "sources": [
+    "https://www.osaka-u.ac.jp/ja/campus/tuition/tuition_info"
+   ]
   },
   {
    "country": "香港",
    "university": "香港中文大學",
    "title": "中國語言及文學",
    "background": "中文相關",
-   "desc": "本科讀漢語言，可把主修和選修課分開列出，讓學系看到文學與語言學的比重。",
-   "detail": "認可學士學位須主修或選修中國語言、中國文學或相關科目，並符合研究院基本資格。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "第四輪2027-02-28",
+   "desc": "申請前先確認能否每週到校。希望全日制研究的學生可另看哲學碩士（MPhil）。",
+   "detail": "認可學士須主修或選修中文或相關科目，並符合研究院英語要求。可選文字訓詁、粵語音韻及漢語語法等專題。標準兩年按現行費率合共 HK$160,000。",
    "url": "https://www.chi.cuhk.edu.hk/en/study/ma-in-chinese-language-and-literature/admissions/",
    "group": "香港",
    "universityEn": "The Chinese University of Hong Kong",
    "courseEn": "MA in Chinese Language and Literature",
-   "focus": "2027/28四輪：11月15日、12月15日、1月31日、2月28日",
-   "language": "另核研究院英語資格"
+   "focus": "只設兼讀，每週約兩至三晚，至少修八科",
+   "rows": [
+    [
+     "學制",
+     "兼讀 2–4 年 · 24 學分"
+    ],
+    [
+     "學費",
+     "每年 HK$80,000"
+    ],
+    [
+     "截止",
+     "末輪 2027-02-28"
+    ]
+   ],
+   "sources": [
+    "https://www.chi.cuhk.edu.hk/en/study/ma-in-chinese-language-and-literature/fees-and-funding/",
+    "https://www.chi.cuhk.edu.hk/en/study/ma-in-chinese-language-and-literature/faq/",
+    "https://www.chi.cuhk.edu.hk/en/study/ma-in-chinese-language-and-literature/overview/"
+   ],
+   "notes": [
+    "2027/28 四輪截止日期為 2026 年 11 月 15 日、12 月 15 日，以及 2027 年 1 月 31 日、2 月 28 日。",
+    "另交正式成績單，非英語授課學歷須按研究院規定提交證明。學系可要求面試及千字以內中文自述。非本地生應先查兼讀課程的赴港安排。"
+   ]
   },
   {
    "country": "香港",
    "university": "香港理工大學",
    "title": "中國語言及文學",
    "background": "中文能力",
-   "desc": "適合想繼續讀中國語言、文學，又希望比較不同語文研究方法的學生。",
-   "detail": "入學頁列有學位或同等資格及良好中文能力要求。選擇碩士時留意同頁的深造文憑選項。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "估算總費用前，先按碩士課程查收費學分數。申請材料可附能展示中文分析能力的本科論文摘要。",
+   "detail": "課程同時列出文學碩士及深造文憑。專業倫理及學術誠信科目 CBS5T01 佔一學分，校方不就該科收取學分費。",
    "url": "https://www.polyu.edu.hk/lst/study/taught-postgraduate-programmes/ma-scheme-in-chinese-linguistics-and-translation/chinese-language-and-literature/admission/?sc_lang=en",
    "group": "香港",
    "universityEn": "The Hong Kong Polytechnic University",
    "courseEn": "MA in Chinese Language and Literature",
-   "focus": "核對碩士及深造文憑的不同修讀要求",
-   "language": "須具良好中文能力"
+   "focus": "學士或同等資格，須具良好中文能力",
+   "rows": [
+    [
+     "學制",
+     "全日制 1 或 1.5 年 · 兼讀 3 年"
+    ],
+    [
+     "學費",
+     "每學分 HK$7,900"
+    ],
+    [
+     "截止",
+     "主輪 2027-02-25"
+    ]
+   ],
+   "sources": [
+    "https://www.polyu.edu.hk/lst/study/taught-postgraduate-programmes/ma-scheme-in-chinese-linguistics-and-translation/chinese-language-and-literature/"
+   ]
   },
   {
    "country": "香港",
    "university": "香港浸會大學",
    "title": "中國文學、語言及文化",
    "background": "相關學科",
-   "desc": "文學、語言與文化同屬一個課程，適合暫時不想只選一個方向的學生。",
-   "detail": "一般要求中文或相關學科二等榮譽學士，相關學科包括人文、教育、文化研究和大眾傳媒。",
-   "duration": "全日制1年",
-   "fee": "2027全程HK$173,880",
-   "deadline": "非本地生2027-06-07",
+   "desc": "傳媒背景可附一篇編採作品，解釋用詞、讀者和文化語境如何影響編輯決定。",
+   "detail": "2027 年 9 月入學，以粵語及普通話授課。共 27 學分，必修 15、選修 12。通常要求中文或相關學科二等榮譽或以上，普通學位加相關工作經驗或同等資格亦可獲考慮。",
    "url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-chinese-literature-language-and-culture",
    "group": "香港",
    "universityEn": "Hong Kong Baptist University",
    "courseEn": "MA in Chinese Literature, Language and Culture",
-   "focus": "中文、人文、傳媒、文化或教育背景",
-   "language": "另核非英語授課學歷要求"
+   "focus": "中文、傳媒、人文、文化及教育背景均可考慮",
+   "rows": [
+    [
+     "學制",
+     "全日制 1 年 · 兼讀 2 年"
+    ],
+    [
+     "學費",
+     "全程 HK$173,880 · 自費"
+    ],
+    [
+     "截止",
+     "非本地生 2027-06-07"
+    ]
+   ],
+   "notes": [
+    "2026 年 9 月 1 日起接受申請，本地生截止日期為 2027 年 7 月 30 日。學系可邀請入圍者面試。",
+    "接受錄取時須繳付不可退還的確認費，包括首期學費及相關行政費。"
+   ]
   },
   {
    "country": "香港",
    "university": "香港教育大學",
    "title": "中文研究（語文教育）",
    "background": "語文教育",
-   "desc": "想研究如何教閱讀、寫作或語文知識，可以比較中文研究與課堂教學的比重。",
-   "detail": "課程結合中文學科與語文教育。以取得任教資格為目標的申請人，須另查教師註冊要求。",
-   "duration": "全日制1年",
-   "fee": "-",
-   "deadline": "2027-01-04",
+   "desc": "可帶一篇匿名學生習作，說明你如何判斷問題出在詞義、句式還是篇章結構，並構思教學方法。",
+   "detail": "課程獲香港語常會列為認可語文主修學位課程。這項認可與教師註冊的資格審核分開。",
    "url": "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-chinese-studies-language-education-macsle",
    "group": "香港",
    "universityEn": "The Education University of Hong Kong",
    "courseEn": "MA in Chinese Studies (Language Education)",
-   "focus": "課堂方向：閱讀、寫作與語文教學",
-   "language": "分別查授課和實習語言"
+   "focus": "把中文研究用於閱讀、寫作與課堂教學",
+   "rows": [
+    [
+     "學制",
+     "全日制 1 年 · A1M052"
+    ],
+    [
+     "對象",
+     "語文教師、編輯及行政人員"
+    ],
+    [
+     "截止",
+     "2027-01-04"
+    ]
+   ]
   },
   {
    "country": "香港",
    "university": "香港城市大學",
-   "title": "中文及歷史",
+   "title": "中國語言文學與歷史",
    "background": "文史方向",
-   "desc": "對同一個朝代的文學和歷史都有興趣，可比較中國語言文學及中國歷史兩個方向。",
-   "detail": "校方分列不同修讀方向。中國語言文學與中國歷史方向各須修滿30學分。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "用同一座祠堂試擬兩個題目。研究碑文用字可看語言文學，研究地方宗族與建築保存則比較歷史和文化遺產方向。",
+   "detail": "中國語言文學、中國歷史兩個方向各需 30 學分。中國歷史與文化遺產方向需 45 學分。課堂可安排在平日白天、晚上或週六下午。",
    "url": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-liberal-arts-and-social-sciences/department-of-chinese-and-history/p34",
    "group": "香港",
    "universityEn": "City University of Hong Kong",
    "courseEn": "MA Chinese and History",
-   "focus": "中國語言文學及中國歷史方向各30學分",
-   "language": "核對所選方向的授課語言"
+   "focus": "文學、歷史與文化遺產方向的學制不同",
+   "rows": [
+    [
+     "文史",
+     "全日制 1 年 · 30 學分"
+    ],
+    [
+     "遺產",
+     "全日制 2 年 · 45 學分"
+    ],
+    [
+     "截止",
+     "2027-03-31"
+    ]
+   ]
   },
   {
    "country": "香港",
    "university": "香港大學",
    "title": "中國史",
    "background": "任何學科",
-   "desc": "文學論文用過地方志、報刊或檔案，可從史料的選擇和解讀說明轉讀中國史的理由。",
-   "detail": "接受認可大學任何學科學士或同等資格，仍須符合港大的其他入學條件。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "中文系學生可選一份地方志或報刊，指出作者、年代和讀者如何影響記載，再用另一種史料交叉核對。",
+   "detail": "認可學士或同等資格可申請。本港大學畢業生或在香港以外以英語修讀學士者可按校方規定豁免英語證明，其他申請人須提交證明。",
    "url": "https://machs.chinese.hku.hk/en/admission/requirement/",
    "group": "香港",
    "universityEn": "The University of Hong Kong",
    "courseEn": "MA in Chinese Historical Studies",
-   "focus": "學系可能安排線上面試",
-   "language": "依本科授課語言核對豁免"
+   "focus": "接受任何學科本科，申請時上傳學歷證明",
+   "rows": [
+    [
+     "模式",
+     "全日制或兼讀 · 網上申請"
+    ],
+    [
+     "首輪",
+     "2027-02-02 香港中午"
+    ],
+    [
+     "次輪",
+     "2027-04-30 香港中午"
+    ]
+   ],
+   "sources": [
+    "https://machs.chinese.hku.hk/en/admission/how_to_apply/"
+   ]
   },
   {
    "country": "德國",
    "university": "海德堡大學",
    "title": "漢學",
    "background": "漢學背景",
-   "desc": "可比較語言、文化和歷史研究。想做原典研究，先整理古漢語及文獻閱讀經驗。",
-   "detail": "官方課程頁列明冬季學期入學。海外學歷須按申請規定另核語言與專業資格。 本頁為學系課程資料，請另查最新課名。",
-   "duration": "4學期",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "想研究晚清新聞，可先整理報刊、德文譯介和同時期讀者來信，確認自己能閱讀哪些原始材料。",
+   "detail": "課程把語言、文學、文化與社會史結合，也可跨文化比較。學系列有全日制及兼讀安排，海外學歷仍須經校方審核。",
    "url": "https://www.uni-heidelberg.de/courses/prospective/academicprograms/chinese_studies_ma_en.html",
    "group": "德語地區",
    "universityEn": "Heidelberg University",
    "courseEn": "MA Chinese Studies",
-   "focus": "冬季入學，須先確認海外學歷資格",
-   "language": "德語授課"
+   "focus": "前三學期修課，第四學期集中寫論文",
+   "rows": [
+    [
+     "學制",
+     "標準 4 學期 · 冬季入學"
+    ],
+    [
+     "背景",
+     "漢學或中國研究本科"
+    ],
+    [
+     "語言",
+     "德語授課 · 申請時核英語"
+    ]
+   ]
   },
   {
    "country": "德國",
    "university": "哥廷根大學",
    "title": "東亞研究與現代漢學",
    "background": "學分審核",
-   "desc": "本科名稱寫中文並不足以判斷資格。先把課程按語言、歷史及社會研究分類。",
-   "detail": "校方列出至少120個漢學相關學分，其中至少24個須分布於指定的兩個或以上領域。學分換算由校方審核。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "把成績單加上領域、學分和課綱三欄。古典文學分數再高，也要單獨計算現代中國研究的學分。",
+   "detail": "24 學分可涵蓋現代中國歷史、宗教、政治、社會、哲學、語言學、經濟或法律。非普通話母語者可用 HSK 5、TOCFL B 級第 3 級或校方測驗證明能力。英語證明可用 IELTS 6.5，另有豁免條件。",
    "url": "https://masterbewerbung.phil.uni-goettingen.de/en/master_applications/new?master_programme_id=27",
    "group": "德語地區",
    "universityEn": "University of Göttingen",
    "courseEn": "East Asian Studies / Modern Sinology",
-   "focus": "另外整理24學分跨領域課程對照表",
-   "language": "非普通話母語者查HSK等要求"
+   "focus": "先算漢學學分，再核對現代中國研究的分布",
+   "rows": [
+    [
+     "先修",
+     "漢學至少 120 學分"
+    ],
+    [
+     "分布",
+     "至少兩個指定領域共 24 學分"
+    ],
+    [
+     "語言",
+     "HSK 5、TOCFL 或校測等"
+    ]
+   ]
   },
   {
    "country": "德國",
    "university": "漢堡大學",
    "title": "漢學",
    "background": "漢學背景",
-   "desc": "希望長期研究中國語言和文化，可比較專業課、研究方法與論文的安排。",
-   "detail": "漢學系列明標準修業期四學期。申請時須查看同頁連結的專業入學規章。",
-   "duration": "4學期",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "以「公民」為例，想追蹤詞義演化可看思想史，想研究報紙如何動員讀者可看文化與社會。",
+   "detail": "文化與社會方向用不同時代的中文史料研究社會問題。概念與思想史方向側重概念如何隨歷史語境變化，交流院校可在中國或歐洲。",
    "url": "https://www.aai.uni-hamburg.de/china/studium/studienangebot/ma-china.html",
    "group": "德語地區",
    "universityEn": "University of Hamburg",
    "courseEn": "MA Sinologie",
-   "focus": "申請前對照漢學先修課與研究方法課",
-   "language": "分別查德語及中文證明"
+   "focus": "入學時二選一，另含一學期海外交流",
+   "rows": [
+    [
+     "學制",
+     "4 學期 · 漢學碩士"
+    ],
+    [
+     "方向",
+     "文化與社會／概念與思想史"
+    ],
+    [
+     "語言",
+     "思想史方向英德雙語"
+    ]
+   ]
   },
   {
    "country": "德國",
    "university": "柏林自由大學",
    "title": "中國研究",
    "background": "學分審核",
-   "desc": "語言、文化和社會科學都能成為研究切入點。申請前先看德語證明要求。",
-   "detail": "校方區分本校相關學位及其他學歷。非德語授課或海外學歷申請者須特別核對德語條件。",
-   "duration": "4學期",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "先剔除聽說讀寫課，再計算以大中華地區歷史或當代議題為主的課。保留能說明課程範圍的原文簡介。",
+   "detail": "另須中文達 B1.2，可用 HSK 5 等證明。海外或非德語學位須交 DSH 或同等德語證明。課名未能反映中國研究內容時，可附公開課綱或課程論文。",
    "url": "https://www.fu-berlin.de/en/studium/studienangebot/master/chinastudien/index.html",
    "group": "德語地區",
    "universityEn": "Freie Universität Berlin",
    "courseEn": "MA Chinese Studies",
-   "focus": "核對外校學位及中國研究相關學分",
-   "language": "德語DSH或認可同等證明"
+   "focus": "外校本科須有 30 個中國研究學分，語言課不計",
+   "rows": [
+    [
+     "學制",
+     "4 學期 · 冬夏均可入學"
+    ],
+    [
+     "學費",
+     "免學費 · 另繳學期雜費"
+    ],
+    [
+     "語言",
+     "德語授課 · 英語 B2"
+    ]
+   ]
   },
   {
    "country": "德國",
    "university": "維爾茨堡大學",
    "title": "中國研究",
    "background": "漢學背景",
-   "desc": "適合已有漢學訓練、想繼續做專題研究的學生。可以用本科論文說明研究方法。",
-   "detail": "要求漢學、中國研究或同等背景。英文證明選項包括雅思6.0，另須核對中文能力與先修科目。",
-   "duration": "全日制2年",
-   "fee": "-",
-   "deadline": "每年3月15日，查當屆公告",
+   "desc": "動機信要交代方向偏好。把修課地點、授課語言及學分標在成績單旁，另計赴京一學期的交通及住宿費。",
+   "detail": "接受漢學、中國研究或同等背景。尚未畢業者須有至少 130 ECTS 的成績紀錄。校方另列大中華地區經歷或中文授課學分的證明要求。",
    "url": "https://www.phil.uni-wuerzburg.de/sinologie/studium/master/master-chinese-studies/",
    "group": "德語地區",
    "universityEn": "University of Würzburg",
    "courseEn": "MA Chinese Studies",
-   "focus": "課程共120 ECTS，包含研究方法與學術寫作",
-   "language": "英語B2，可用雅思6.0"
+   "focus": "研究型課程，第三學期到北京大學修讀",
+   "rows": [
+    [
+     "學制",
+     "全日制 2 年 · 120 ECTS"
+    ],
+    [
+     "語言",
+     "英語 B2 · IELTS 6.0 可用"
+    ],
+    [
+     "截止",
+     "每年 3 月 15 日 · 9 月開學"
+    ]
+   ]
   },
   {
    "country": "奧地利",
    "university": "維也納大學",
-   "title": "漢學",
+   "title": "華語社會與文化",
    "background": "漢學背景",
-   "desc": "課程要求閱讀較複雜的中文材料。可準備一份用原始資料寫成的研究作業。",
-   "detail": "校方的入學導讀介紹進階中文能力及修課安排。海外本科須另辦正式入學審核。",
-   "duration": "4學期",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "想研究新加坡華文報紙，可列出報刊年代、取樣方式與分析方法，並對照本科課程中接受過的方法訓練。",
+   "detail": "課程包括必修 94 ECTS、論文 22 ECTS、答辯 4 ECTS。外校同等學歷須具備相關方法及華語社會知識，另交英文動機信和資格說明。",
    "url": "https://spl-ostasien.univie.ac.at/sinologie/master/start-of-studies",
    "group": "德語地區",
    "universityEn": "University of Vienna",
-   "courseEn": "MA Sinology",
-   "focus": "論文佔22 ECTS，另有碩士考試",
-   "language": "英語及現代漢語均須B2"
+   "courseEn": "MA Sinophone Societies and Cultures",
+   "focus": "英語授課，可研究東亞、東南亞及海外華人社群",
+   "rows": [
+    [
+     "學制",
+     "4 學期 · 120 ECTS"
+    ],
+    [
+     "語言",
+     "英語及現代漢語均須 B2"
+    ],
+    [
+     "背景",
+     "同等學歷須核 30 ECTS"
+    ]
+   ]
   },
   {
    "country": "瑞士",
    "university": "蘇黎世大學",
    "title": "漢學",
    "background": "漢學背景",
-   "desc": "可從中國文學及文化研究入手，比較主修和搭配學科如何影響論文選題。",
-   "detail": "課程頁介紹漢學的研究範圍。選擇主修或副修前，核對各自所需的先修學分。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "整理一份原文閱讀清單，標明古代或現代材料、使用版本及研究方法，再核對主副修的入學要求。",
+   "detail": "課程以進階中文閱讀為基礎，涵蓋歷史、社會、性別及文化研究，也重視跨語言和跨文化翻譯。",
    "url": "https://www.uzh.ch/de/studies/programs/master/sinology.html",
    "group": "德語地區",
    "universityEn": "University of Zurich",
    "courseEn": "Sinologie",
-   "focus": "對照主修及副修所需的漢學基礎",
-   "language": "確認進階中文及德語要求"
+   "focus": "已有漢學基礎，可從原文研究延伸至媒體或思想史",
+   "rows": [
+    [
+     "背景",
+     "漢學或中國研究本科"
+    ],
+    [
+     "文史",
+     "語言、文學、媒體與社會史"
+    ],
+    [
+     "思想",
+     "哲學、宗教與科學"
+    ]
+   ]
   },
   {
    "country": "英國",
    "university": "倫敦大學亞非學院",
    "title": "中國研究",
    "background": "區域研究",
-   "desc": "課程重點在近現代中國，也可研究近代以前的課題。適合把文學放回歷史背景閱讀。",
-   "detail": "選課時可按時代和研究問題組合課程，並確認當年實際開設的選修科。",
-   "duration": "全日制1年",
-   "fee": "海外£26,330（查入學年度）",
-   "deadline": "-",
+   "desc": "從本科論文挑一段最能反映史料分析的內容，說清楚到倫敦後想再查哪一批材料。",
+   "detail": "校方同頁列出本地學費 £13,480。推薦信屬選交，成績未達一般門檻或持非傳統學歷時，推薦信可補充學術能力證據。",
    "url": "https://www.soas.ac.uk/study/find-course/ma-chinese-studies",
    "group": "英國",
    "universityEn": "SOAS University of London",
    "courseEn": "MA Chinese Studies",
-   "focus": "英制二等二級或同等可獲考慮",
-   "language": "按學校英語等級核對"
+   "focus": "英制 2:2 或同等可申請，個人陳述亦列入考量",
+   "rows": [
+    [
+     "學制",
+     "全日制 1 年 · 9 月開課"
+    ],
+    [
+     "學費",
+     "海外 £26,330 · 須核入學年"
+    ],
+    [
+     "模式",
+     "校園授課 · 可兼讀"
+    ]
+   ]
   },
   {
    "country": "英國",
    "university": "愛丁堡大學",
    "title": "中文研究碩士",
    "background": "研究型",
-   "desc": "MScR以研究為主。已有明確文本、問題和資料來源，再考慮這類學位。",
-   "detail": "校方把中文列入研究型研究生課程。申請前核對研究計劃、導師方向及寫作樣本要求。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "研究計劃先寫題目、資料範圍與方法。例如比較兩份報紙對同一事件的報道，可先列報名、日期和館藏位置。",
+   "detail": "中國研究列於研究型研究生課程。海外學歷按所在地換算，英語要求適用於需要提交語言成績的申請人。",
    "url": "https://study.ed.ac.uk/programmes/postgraduate-research/249-chinese",
    "group": "英國",
    "universityEn": "University of Edinburgh",
    "courseEn": "Chinese MScR",
-   "focus": "先查導師及研究計劃，再比較授課型碩士",
-   "language": "核對研究型學位英語門檻"
+   "focus": "研究型 MScR，從一個能用原始材料回答的問題入手",
+   "rows": [
+    [
+     "背景",
+     "相關本科 2:1 或同等"
+    ],
+    [
+     "英語",
+     "IELTS 7.0 · 各項 6.5"
+    ],
+    [
+     "限制",
+     "不接受 IELTS 單科重考"
+    ]
+   ]
   },
   {
    "country": "英國",
    "university": "牛津大學",
    "title": "當代中國研究",
    "background": "區域研究",
-   "desc": "想從新聞、政策文本或訪談研究當代中國，可比較社會科學方法和語言訓練。",
-   "detail": "MSc課程按海外及本地身份分列學費。海外年度費用不包括住宿和生活費。",
-   "duration": "9個月",
-   "fee": "2027/28海外每年£40,730",
-   "deadline": "2027-01-26",
+   "desc": "可以用正式語言課紀錄或個人陳述交代中文能力。九個月內要完成研究，宜先確認資料能否取得。",
+   "detail": "通常要求一等或較高 2:1 榮譽學位。IELTS 各項至少 7.0。課程結合研究方法、研討課和個別論文指導，須在牛津修讀。",
    "url": "https://www.ox.ac.uk/admissions/graduate/courses/msc-contemporary-chinese-studies",
    "group": "英國",
    "universityEn": "University of Oxford",
    "courseEn": "MSc in Contemporary Chinese Studies",
-   "focus": "2027年10月入學，申請於英國時間中午截止",
-   "language": "雅思7.5，各項至少7.0"
+   "focus": "不限本科學科，偏好人文社科，須有中文基礎",
+   "rows": [
+    [
+     "學制",
+     "全日制 9 個月 · IELTS 7.5"
+    ],
+    [
+     "學費",
+     "2027/28 海外 £40,730"
+    ],
+    [
+     "截止",
+     "2027-01-26 英國中午"
+    ]
+   ]
   },
   {
    "country": "英國",
    "university": "劍橋大學",
    "title": "亞洲及中東研究（中國研究）",
-   "background": "研究型",
-   "desc": "適合想深入做一個中國研究題目的學生。先看成績門檻，再查研究專長。",
-   "detail": "校方列明英制較高二等一級榮譽學位或海外同等水平。海外成績按所屬教育體系比對。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "background": "授課碩士",
+   "desc": "選一段與擬研究議題相關的現代中文資料，示範如何判讀術語與作者立場，並說明需要哪些研究訓練。",
+   "detail": "雅思聽說讀寫各須 7.0。課程資助截止日為 2026 年 12 月 8 日，早於入學申請期限。海外學位應按校方對應表核算。",
    "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchs/requirements",
    "group": "英國",
    "universityEn": "University of Cambridge",
    "courseEn": "MPhil in Asian and Middle Eastern Studies (Chinese Studies)",
-   "focus": "查所屬學歷體系對應的High II.i標準",
-   "language": "分別確認中文及學術英語要求"
+   "focus": "授課型 MPhil，重視現代漢語閱讀能力",
+   "rows": [
+    [
+     "學制",
+     "全日制 11 個月 · 2027 年 10 月"
+    ],
+    [
+     "門檻",
+     "高段 2:1 · IELTS 7.5"
+    ],
+    [
+     "截止",
+     "2027-05-13 · 可提早額滿"
+    ]
+   ]
   },
   {
    "country": "英國",
    "university": "杜倫大學",
    "title": "翻譯研究",
    "background": "翻譯方向",
-   "desc": "想把中文閱讀和寫作轉到翻譯，可比較筆譯實務與翻譯理論的選課比例。",
-   "detail": "MA課程有跨課程選修安排。擬讀中英翻譯須先確認當年語言組合和翻譯方向。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "各準備一份中譯英與英譯中短稿，記下最難處理的語境，先核實當屆可修語對再選課。",
+   "detail": "校方列有跨課程選修安排，過往學生提及翻譯實務、跨文化項目及電影翻譯研究。每年科目與實習名額可能有變。",
    "url": "https://www.durham.ac.uk/departments/academic/modern-languages-cultures/postgraduate-study/taught-courses/ma-in-translation-studies/",
    "group": "英國",
    "universityEn": "Durham University",
    "courseEn": "MA in Translation Studies",
-   "focus": "先查中文語言組合，再比較實務選修",
-   "language": "確認中譯英及英譯中方向"
+   "focus": "翻譯理論與實踐並讀，可跨課程選修",
+   "rows": [
+    [
+     "學制",
+     "全日制 1 年 · 兼讀 2 年"
+    ],
+    [
+     "學費",
+     "2027 海外全日制 £27,500／年"
+    ],
+    [
+     "語對",
+     "中英翻譯方向須另核"
+    ]
+   ],
+   "sources": [
+    "https://www.durham.ac.uk/study/courses/translation-studies-r9k107/"
+   ]
   },
   {
    "country": "英國",
    "university": "曼徹斯特大學",
    "title": "翻譯及口譯研究",
    "background": "語言能力",
-   "desc": "實務課重視譯入語。英文並非最強語言的學生，通常從英文譯入自己最熟練的語言。",
-   "detail": "實務翻譯的來源語通常須達C1。雅思總分7.0、寫作7.0，其餘單項不低於6.5。",
-   "duration": "全日制1年",
-   "fee": "2027海外全日制£34,200",
-   "deadline": "-",
+   "desc": "把能讀懂的語言和能專業寫作的語言分開列，再按翻譯或口譯方向準備作品及語言證明。",
+   "detail": "雅思其餘單項至少 6.5，實務翻譯的來源語通常須達 C1。2027 年 9 月入學，本地全日制學費為 £15,400。",
    "url": "https://www.manchester.ac.uk/study/masters/courses/list/07006/ma-translation-and-interpreting-studies/",
    "group": "英國",
    "universityEn": "University of Manchester",
    "courseEn": "MA Translation and Interpreting Studies",
-   "focus": "實務翻譯來源語通常須達C1",
-   "language": "雅思7.0，寫作7.0，其餘6.5"
+   "focus": "通常要求人文本科 2:1 或以上，實務翻譯重視來源語",
+   "rows": [
+    [
+     "學制",
+     "全日制 1 年 · 分輪審理"
+    ],
+    [
+     "學費",
+     "2027 海外 £34,200／年"
+    ],
+    [
+     "英語",
+     "IELTS 7.0 · 寫作 7.0"
+    ]
+   ]
   },
   {
    "country": "法國",
    "university": "法國國立東方語言文化學院",
    "title": "中國研究（LLCER）",
    "background": "漢學背景",
-   "desc": "想用法語研究中國，可從課程手冊查不同研究方向、方法課和論文安排。",
-   "detail": "手冊列出兩年合計120個歐洲學分。先核對第一年與第二年各自的申請資格。",
-   "duration": "2年",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "申請 M2 前列明已完成的研究方法課及論文進度。先確認法語要求及先前學分能否獲認可。",
+   "detail": "2025–2030 年課程手冊把 M1 第二學期分為兩條路線。國際路線須以修課證明認定語言與文明課學分，另計論文或實習報告。",
    "url": "https://www.inalco.fr/sites/default/files/2026-06/Brochure%20Master%20LLCER%20Chinois%202025-2030_1%20%28MAJ%20mai%202026%29.pdf#page=7",
    "group": "法荷意",
    "universityEn": "Inalco",
    "courseEn": "Master LLCER – Études chinoises",
-   "focus": "M1及M2共120 ECTS，申請層級有別",
-   "language": "按入學年級核對法語要求"
+   "focus": "第一年下學期可選法國境內或國際路線",
+   "rows": [
+    [
+     "學制",
+     "M1、M2 共 2 年 · 120 ECTS"
+    ],
+    [
+     "國際",
+     "語言與文明課 20 ECTS"
+    ],
+    [
+     "成果",
+     "論文或實習報告 10 ECTS"
+    ]
+   ]
   },
   {
    "country": "荷蘭",
    "university": "萊頓大學",
    "title": "亞洲研究（研究型）",
    "background": "歷年課表",
-   "desc": "可選中國相關研究，結合文學、歷史或哲學方法。這是亞洲研究學位下的方向。",
-   "detail": "2025/26課程指南列明全日制兩年、英語授課，區域與語言選擇包括中文。新一屆須另查。",
-   "duration": "全日制2年",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "若要外出查檔，可先估算館藏開放時間及所需週數，再判斷研究學期是否兼修其他課。",
+   "detail": "按該年指南，研究少於 30 EC 時，可用至少 400 級的課程補足。這是歷年課程結構，下一屆選課安排須重查。",
    "url": "https://studiegids-archief.leidenuniv.nl/studies/10935/asian-studies-research",
    "group": "法荷意",
    "universityEn": "Leiden University",
    "courseEn": "MA Asian Studies (Research)",
-   "focus": "2025/26指南包含中文及東亞研究選項",
-   "language": "英語授課"
+   "focus": "第二年上學期集中研究，可選中文及東亞方向",
+   "rows": [
+    [
+     "學制",
+     "全日制 2 年 · 英語授課"
+    ],
+    [
+     "研究",
+     "20–30 EC · 該學期共 30 EC"
+    ],
+    [
+     "資料",
+     "2025/26 課程指南"
+    ]
+   ]
   },
   {
    "country": "意大利",
    "university": "威尼斯大學",
    "title": "亞洲及地中海非洲語言文明",
    "background": "中國方向",
-   "desc": "對以外語研究中國文學感興趣，可查中國方向的人文中文進階課。",
-   "detail": "官方修課表按年級列出必修及選修，中國方向包含高級人文漢語。須另核對意大利語要求。",
-   "duration": "-",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "想教中文可先看教學法，想做文本研究則對照文學與哲學史選修。另核意大利語及中文入學要求。",
+   "detail": "校方修課表按年級與科目類別列出學分。中國哲學與宗教史、中國現當代文學各列 6 ECTS，須按所屬選課組合修讀。",
    "url": "https://www.unive.it/data/en/16682/china-lmr20-2626",
    "group": "法荷意",
    "universityEn": "Ca’ Foscari University of Venice",
    "courseEn": "Language and Civilisation of Asia and Mediterranean Africa",
-   "focus": "中國方向包括進階人文漢語",
-   "language": "先查意大利語和中文先修水平"
+   "focus": "中國方向可比較語言教學、思想史及現當代文學",
+   "rows": [
+    [
+     "課表",
+     "2026/27 入學 · 中國方向"
+    ],
+    [
+     "語言",
+     "一年級高級人文漢語"
+    ],
+    [
+     "選課",
+     "漢語教學法 6 ECTS"
+    ]
+   ]
   },
   {
    "country": "新加坡",
    "university": "新加坡國立大學",
    "title": "華文文化與語言",
    "background": "授課碩士",
-   "desc": "希望兼讀華語和文化，可查看授課型碩士，並比較東南亞華文材料與本科閱讀範圍。",
-   "detail": "校方把本課程列在授課型碩士下。申請前請核對該類別的入學批次與文件清單。",
-   "duration": "-",
-   "fee": "國際生全程S$44,700（核對屆別）",
-   "deadline": "-",
+   "desc": "先核對學位等級及分班測試條件，再確認英語成績在申請期開始時仍然有效。",
+   "detail": "2027/28 國際生標準費率含 GST，留位費 S$9,000 不退。相關四年制學士平均 B 或同等是其中一條途徑，另一類學士申請人須通過分班測試。",
    "url": "https://fass.nus.edu.sg/cs/masters-coursework/",
    "group": "新加坡",
    "universityEn": "National University of Singapore",
    "courseEn": "MA in Chinese Culture and Language",
-   "focus": "國際生標準費率含GST，留位費S$9,000不可退",
-   "language": "按母語及授課背景查英文證明"
+   "focus": "全中文授課，免寫學位論文，仍可能須交英語成績",
+   "rows": [
+    [
+     "入學",
+     "2027 年 8 月 · 相關本科"
+    ],
+    [
+     "學費",
+     "國際生全程 S$44,700 含稅"
+    ],
+    [
+     "截止",
+     "2027-01-15"
+    ]
+   ],
+   "notes": [
+    "母語和本科授課語言均非英語者須交英語證明，IELTS 6.0 可用。申請期由入學前一年 11 月 1 日至入學年 1 月 15 日。"
+   ]
   },
   {
    "country": "新加坡",
    "university": "南洋理工大學",
    "title": "國際漢語教學",
    "background": "中文授課背景",
-   "desc": "想教非母語學生，可從語言習得與課堂評量入手，整理自己的教學觀察。",
-   "detail": "校方列出的資格包括以中文授課的認可學士學位，或獲認可的中文教學研究生教育資格。",
-   "duration": "全日制1至2年",
-   "fee": "-",
-   "deadline": "-",
+   "desc": "有教學經驗可帶一組課堂例句，說明學生如何誤用量詞。想繼續研究可考慮論文路線。",
+   "detail": "接受以中文授課的認可學士，或校方認可的中文教學研究生教育資格。純修課路線另修一門專業選修及 MTCL910。",
    "url": "https://www.ntu.edu.sg/mse/admissions/programmes/graduate-programmes/detail/master-of-arts-%28teaching-chinese-as-an-international-language%29",
    "group": "新加坡",
    "universityEn": "Nanyang Technological University",
    "courseEn": "MA (Teaching Chinese as an International Language)",
-   "focus": "兼讀2至4年，須核對是否適合海外申請人",
-   "language": "英文證明可參考雅思6.0等"
+   "focus": "六門專業選修後，可寫論文或再修兩門課",
+   "rows": [
+    [
+     "學制",
+     "全日制 1–2 年 · 兼讀 2–4 年"
+    ],
+    [
+     "英語",
+     "IELTS 6.0、六級或專四等"
+    ],
+    [
+     "入學",
+     "通常 1 月 · 5–6 月查公告"
+    ]
+   ]
   }
  ]
 }
