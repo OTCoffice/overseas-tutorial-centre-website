@@ -11,3 +11,22 @@ html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a::before{width:2px!important;height:11px!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns{border:1px solid #c8ced6!important;border-radius:2px!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns :is(.cd-p,.cd-s,.cdx-btn){box-sizing:border-box!important;height:24px!important;min-height:24px!important;padding:2px 6px!important;font-size:11px!important;line-height:18px!important}
+
+/* 中英文成對排版；暖白、海軍藍、磚紅取代灰綠。 */
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-titles{display:block!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-titles :is(h3,p){margin:0!important;padding:0!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-titles h3{color:#1b263d!important;line-height:1.35!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-titles .aunz-en{margin:2px 0 7px!important;color:#74333a!important;font:italic 11px/1.35 Georgia,serif!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-course{font-size:12px!important;line-height:1.4!important;color:#1b263d!important;font-weight:600!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-course-en{margin-top:2px!important;font:11px/1.4 Georgia,serif!important;color:#74333a!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd-card{background:#fffaf0!important;border-color:#e1d3b9!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) :is(.cd-chips span,.cd-badge){background:#f5e8ce!important;border-color:#e5d3af!important;color:#74333a!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .em-tabs button[aria-pressed="true"]{background:#74333a!important;border-color:#74333a!important;color:#fffaf0!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a{background:#223c60!important;border-color:#49658a!important}
+
+/* 暖米白資訊框：2026-12-13 使用者定稿。 */
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a{background:#faf7ef!important;border-color:#d8c99f!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts>a:hover{background:#fffaf0!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts :is(.hf-label,.hf-more){color:#74333a!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-value{color:#1b263d!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-note{color:#5c5143!important}

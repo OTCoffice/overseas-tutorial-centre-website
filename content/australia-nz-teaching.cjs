@@ -4,7 +4,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-status="all">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${esc(p.badge)}</span></div>
-<h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>${p.en?`<p class="aunz-en">${esc(p.en)}</p>`:''}
+${p.en?`<div class="aunz-titles"><h3>${esc(p.code)}</h3><p class="aunz-en">${esc(p.en)}</p><p class="aunz-course">${esc(p.title)}</p><p class="aunz-course-en">${esc(p.courseEn)}</p></div>`:`<h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>`}
 <div class="cd-chips">${p.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
 <p class="cd-desc">${esc(p.intro)}</p>
 <dl class="em-facts">${p.facts.map(([t,v])=>`<div><dt>${esc(t)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
@@ -38,7 +38,7 @@ html:root body:is(body,#otc-compact-layout) .aunz-en{margin:-2px 0 6px!important
 .aunz-teach-page .cd .cd-btns{overflow:hidden}.aunz-teach-page .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff}.aunz-teach-page .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 </style>
 <script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
-<link rel="stylesheet" href="/assets/australia-nz-teaching-style.css?v=20261213a">
+<link rel="stylesheet" href="/assets/australia-nz-teaching-style.css?v=20261213b">
 <style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
