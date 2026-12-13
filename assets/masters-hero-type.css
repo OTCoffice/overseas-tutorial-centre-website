@@ -8,13 +8,13 @@
 
 /* Match the approved type sample without resetting the hero layout or line heights. */
 html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout {
-  --ma-eyebrow: 26px;
+  --ma-eyebrow: 13px;
   --ma-heading: 32px;
   --ma-subtitle: 17px;
-  --ma-intro: 16px;
-  --ma-action: 15px;
-  --ma-category: 23px;
-  --ma-caption: 16px;
+  --ma-intro: 13px;
+  --ma-action: 12px;
+  --ma-category: 15px;
+  --ma-caption: 12px;
 
   & :is(.eyebrow,h1,h2,.hero-sub,.actions a.btn,#hero-facts .hf-label,#hero-facts .hf-value) {
     font-family: "Masters Serif TC","Noto Serif CJK TC","Noto Serif TC","Songti TC",serif !important;
@@ -29,12 +29,12 @@ html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[dat
   & #hero-facts .hf-value { font-size: var(--ma-caption) !important; }
 
   @media (max-width:600px) {
-    --ma-eyebrow: 17px;
+    --ma-eyebrow: 12px;
     --ma-heading: 28px;
     --ma-subtitle: 16px;
-    --ma-intro: 15px;
-    --ma-action: 13px;
-    --ma-category: 18px;
-    --ma-caption: 14px;
+    --ma-intro: 13px;
+    --ma-action: 12px;
+    --ma-category: 14px;
+    --ma-caption: 12px;
   }
 }
