@@ -4,6 +4,10 @@
 
   const main = document.querySelector('.archive-main');
   const query = document.getElementById('archive-query');
+  const institution = document.getElementById('archive-institution');
+  const field = document.getElementById('archive-field');
+  const sourceKind = document.getElementById('archive-kind');
+  const linkCount = document.getElementById('archive-link-count');
   const topicsSelect = document.getElementById('archive-topic');
   const bilingual = document.getElementById('archive-bilingual');
   const allButton = document.getElementById('archive-all');
@@ -84,6 +88,7 @@
     if (accountingNegative) value = value.slice(1, -1);
     if (unit === 'HK$') value = value.replace(/^([+-]?)(?:HK)?\$/i, '$1');
     if (unit === '%') value = value.replace(/%$/, '');
+    if (unit === 'ways') value = value.replace(/(?:ways?|種)$/i, '');
     if (unit === 'x') value = value.replace(/[x×]$/i, '');
     if (!/^[+-]?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)$/.test(value)) return NaN;
     if (accountingNegative && /^[+-]/.test(value)) return NaN;
@@ -92,12 +97,12 @@
 
   function makePractice(practice, id) {
     if (!practice || !Number.isFinite(practice.value) || ![0, 2].includes(practice.decimals)
-      || !['HK$', '%', 'x'].includes(practice.unit)) return null;
+      || !['HK$', '%', 'x', 'ways'].includes(practice.unit)) return null;
 
     const form = element('form', 'archive-practice');
     const heading = element('p', 'archive-practice-heading', '學生試答');
     const label = element('label', 'archive-practice-label');
-    const hint = practice.unit + ' · ' + (practice.decimals === 0 ? '整數' : '小數點後兩位');
+    const hint = (practice.unit === 'ways' ? 'ways（種）' : practice.unit) + ' · ' + (practice.decimals === 0 ? '整數' : '小數點後兩位');
     const unitNote = element('span', 'archive-units', hint + (practice.unit === '%' ? '（如 5% 輸入 5）' : ''));
     const input = document.createElement('input');
     input.type = 'text';
@@ -198,7 +203,7 @@
 
   function makeQuestion(item, module, refresh) {
     const card = element('article', 'archive-question');
-    const metadata = [module?.module_code, difficulties[item.difficulty]].filter(Boolean).join(' · ');
+    const metadata = [module?.institution_zh, module?.module_code, module?.field_zh, difficulties[item.difficulty]].filter(Boolean).join(' · ');
     const head = element('div', 'archive-card-head');
     const bookmark = button('加入清單');
     bookmark.className = 'archive-bookmark';
@@ -260,8 +265,7 @@
     const term = terms[searchText(source.term)] || source.term || '';
     const date = source.exam_date ? '考試日 ' + source.exam_date : '';
     const type = sourceType(source.document_type);
-    const kind = type === '課程大綱' && /\.pdf(?:[?#]|$)/i.test(source.source_url) ? '科目資料' : type;
-    return [module?.module_code, kind, year, term, date].filter(Boolean).join(' · ');
+    return [module?.institution_zh, module?.module_code, type, year, term, date].filter(Boolean).join(' · ');
   }
 
   function sourceRow(source, module) {
@@ -283,7 +287,8 @@
         const module = modules.get(moduleSlug);
         const topicKey = item.topic_en;
         const searchable = [
-          module?.module_code, module?.name_en, module?.name_zh,
+          module?.institution_slug, module?.institution_en, module?.institution_zh,
+          module?.field_en, module?.field_zh, module?.module_code, module?.name_en, module?.name_zh,
           item.topic_en, item.topic_zh, item.question_en, item.question_zh
         ].map(searchText).join(' ');
         const card = makeQuestion(item, module, renderQuestions);
@@ -291,38 +296,58 @@
         return { id: String(item.id), moduleSlug, topicKey, topicLabel: item.topic_zh || item.topic_en, searchable, card };
       });
 
-    for (const module of modules.values()) {
-      addOption(modulesSelect, module.slug, [module.module_code, module.name_zh || module.name_en].filter(Boolean).join(' '));
-    }
-
     const subject = document.getElementById('archive-subject');
     const selectedYear = document.getElementById('archive-year');
     const summary = document.getElementById('archive-summary');
     const table = document.getElementById('archive-years');
-    for (const module of modules.values()) {
-      addOption(subject, module.slug, module.module_code + ' ' + (module.name_zh || module.name_en));
-    }
+    const params = new URLSearchParams(location.search);
     const key = row => String(row.academic_year_start ?? 'undated');
     const yearName = year => year === 'undated' ? '未分學年' : year + '/' + String(Number(year) + 1).slice(-2);
-    for (const year of new Set(data.coverage.map(key))) addOption(selectedYear, year, yearName(year));
-
+    const inSchool = m => !institution.value || m.institution_slug === institution.value;
+    const inScope = m => inSchool(m) && (!field.value || m.field_slug === field.value);
+    function optionsFor(select, blank, choices, preferred) {
+      select.replaceChildren();
+      addOption(select, '', blank);
+      for (const [value, label] of choices) addOption(select, value, label);
+      if (choices.has(preferred)) select.value = preferred;
+    }
+    function renderFields(preferred) {
+      const choices = new Map(data.modules.filter(inSchool).map(m => [m.field_slug, m.field_zh]));
+      optionsFor(field, '全部專業', choices, preferred);
+    }
+    function renderModules(preferred) {
+      const choices = new Map(data.modules.filter(inScope).map(m => [m.slug, m.module_code + ' ' + (m.name_zh || m.name_en)]));
+      optionsFor(modulesSelect, '全部科目', choices, preferred);
+      optionsFor(subject, '全部科目', choices, preferred);
+    }
+    function renderYears(preferred) {
+      const choices = new Map();
+      for (const row of data.coverage) {
+        if (!inScope(modules.get(row.module_slug)) || (subject.value && row.module_slug !== subject.value)) continue;
+        choices.set(key(row), yearName(key(row)));
+      }
+      optionsFor(selectedYear, '全部學年', choices, preferred);
+    }
     function renderArchive() {
       const years = new Map();
-      let count = 0, leads = 0, papers = 0;
+      const totals = [0,0,0,0];
       for (const row of data.coverage) {
+        if (!inScope(modules.get(row.module_slug))) continue;
         if (subject.value && row.module_slug !== subject.value) continue;
         if (selectedYear.value && selectedYear.value !== key(row)) continue;
-        const total = years.get(key(row)) || [0, 0, 0];
-        total[0] += row.records;
-        total[1] += row.leads;
-        total[2] += row.papers;
-        count += row.records;
-        leads += row.leads;
-        papers += row.papers;
+        const total = years.get(key(row)) || [0,0,0,0];
+        [row.records,row.leads,row.restricted,row.papers].forEach((n,i) => {
+          total[i] += n;
+          totals[i] += n;
+        });
         years.set(key(row), total);
       }
-      const label = subject.value ? modules.get(subject.value).module_code : '全部科目';
-      summary.textContent = label + (count ? ' · ' + count + ' 筆資料，當中有 ' + leads + ' 筆試卷線索、' + papers + ' 份公開原卷。' : ' · 暫無這個學年的紀錄。');
+      const [count, leads, restricted, papers] = totals;
+      const label = [institution.value && institution.selectedOptions[0].text,
+        field.value && field.selectedOptions[0].text, subject.value && modules.get(subject.value).module_code]
+        .filter(Boolean).join(' · ') || '全部院校';
+      summary.textContent = label + (count ? ' · ' + count + ' 筆資料，其中 ' + papers + ' 份公開原卷、'
+        + restricted + ' 筆校內書目、' + leads + ' 筆試卷線索。' : ' · 暫無這個學年的紀錄。');
       table.replaceChildren();
       for (const [year, numbers] of years) {
         const tr = element('tr');
@@ -333,21 +358,28 @@
       }
       table.closest('table').hidden = !count;
     }
-    selectedYear.addEventListener('change', renderArchive);
-    subject.addEventListener('change', () => {
+    function refreshArchive() {
       renderArchive();
       renderSources();
+    }
+    selectedYear.addEventListener('change', refreshArchive);
+    sourceKind.addEventListener('change', renderSources);
+    subject.addEventListener('change', () => {
+      renderYears();
+      refreshArchive();
     });
-    const requested = new URLSearchParams(location.search).get('module');
-    if (modules.has(requested)) modulesSelect.value = requested;
-    subject.value = modulesSelect.value;
+    optionsFor(institution, '全部院校', new Map(data.modules.map(m => [m.institution_slug, m.institution_zh])), params.get('institution'));
+    renderFields(params.get('field'));
+    renderModules(params.get('module'));
+    renderYears(params.get('year'));
+    if (['paper','outline','other'].includes(params.get('kind'))) sourceKind.value = params.get('kind');
     renderArchive();
 
     function renderTopics() {
       const current = topicsSelect.value;
       const topics = new Map();
       for (const entry of entries) {
-        if (!modulesSelect.value || entry.moduleSlug === modulesSelect.value) topics.set(entry.topicKey, entry.topicLabel);
+        if (inScope(modules.get(entry.moduleSlug)) && (!modulesSelect.value || entry.moduleSlug === modulesSelect.value)) topics.set(entry.topicKey, entry.topicLabel);
       }
       topicsSelect.replaceChildren();
       addOption(topicsSelect, '', '全部主題');
@@ -359,23 +391,31 @@
       const terms = searchText(query.value).split(/\s+/).filter(Boolean);
       const moduleSlug = modulesSelect.value;
       const topicKey = topicsSelect.value;
+      const shownSchools = new Set();
+      const shownModules = new Set();
       let shown = 0;
       let saved = 0;
       for (const entry of entries) {
         const isSaved = bookmarks.has(entry.id);
         if (isSaved) saved++;
-        const matches = (!savedOnly || isSaved)
+        const matches = inScope(modules.get(entry.moduleSlug)) && (!savedOnly || isSaved)
           && (!moduleSlug || entry.moduleSlug === moduleSlug)
           && (!topicKey || entry.topicKey === topicKey)
           && terms.every(term => entry.searchable.includes(term));
         entry.card.hidden = !matches;
-        if (matches) shown++;
+        if (matches) {
+          shown++;
+          shownSchools.add(modules.get(entry.moduleSlug).institution_slug);
+          shownModules.add(entry.moduleSlug);
+        }
       }
       savedCount.textContent = '(' + saved + ')';
       storageNote.hidden = !savedOnly;
       storageNote.textContent = canPersist ? '溫習清單儲存在此瀏覽器。' : '溫習清單只在本次瀏覽期間保留。';
       status.textContent = shown
-        ? '顯示 ' + shown + ' 題'
+        ? shownSchools.size
+          + ' 所院校 · ' + shownModules.size
+          + ' 科 · 顯示 ' + shown + ' 題'
         : savedOnly && !saved
           ? '溫習清單還沒有習題。可在全部習題加入。'
           : '沒有符合條件的習題。';
@@ -384,25 +424,18 @@
     function renderSources() {
       const moduleSlug = subject.value;
       const rows = [];
-      const seen = new Set();
       for (const source of data.sources) {
-        if (moduleSlug && source.module_slug !== moduleSlug) continue;
-        const row = sourceRow(source, modules.get(source.module_slug));
-        if (!row) continue;
-        seen.add(source.module_slug + '|' + safeSourceLink(source.source_url));
-        rows.push(row);
+        const module = modules.get(source.module_slug);
+        if (!inScope(module) || (moduleSlug && source.module_slug !== moduleSlug)) continue;
+        if (selectedYear.value && key(source) !== selectedYear.value) continue;
+        const kind = ['midterm_paper','final_paper'].includes(source.document_type) ? 'paper'
+          : source.document_type === 'module_outline' ? 'outline' : 'other';
+        if (sourceKind.value && kind !== sourceKind.value) continue;
+        const row = sourceRow(source, module);
+        if (row) rows.push(row);
       }
-      for (const module of modules.values()) {
-        if (moduleSlug && module.slug !== moduleSlug) continue;
-        const url = safeSourceLink(module.syllabus_url);
-        if (!url || seen.has(module.slug + '|' + url)) continue;
-        rows.unshift(sourceRow({
-          source_url: url,
-          document_type: /\.pdf(?:[?#]|$)/i.test(url) ? 'brochure' : 'syllabus',
-          title: (module.name_zh || module.name_en) + (/\.pdf(?:[?#]|$)/i.test(url) ? '科目資料' : '課程大綱')
-        }, module));
-      }
-      sourceList.replaceChildren(...(rows.length ? rows : [element('li', 'archive-source-empty', '這個科目暫無公開來源。')]));
+      linkCount.textContent = sourceKind.selectedOptions[0].text + ' · ' + rows.length + ' 筆';
+      sourceList.replaceChildren(...(rows.length ? rows : [element('li', 'archive-source-empty', '這個範圍暫無公開連結。可改選其他學年或類別。')]));
     }
 
     function setView(nextSavedOnly) {
@@ -412,14 +445,24 @@
       renderQuestions();
     }
 
-    modulesSelect.addEventListener('change', () => {
+    function refreshScope() {
       subject.value = modulesSelect.value;
-      selectedYear.value = '';
-      renderArchive();
+      renderYears();
+      refreshArchive();
+      topicsSelect.value = '';
       renderTopics();
       renderQuestions();
-      renderSources();
+    }
+    institution.addEventListener('change', () => {
+      renderFields();
+      renderModules();
+      refreshScope();
     });
+    field.addEventListener('change', () => {
+      renderModules();
+      refreshScope();
+    });
+    modulesSelect.addEventListener('change', refreshScope);
     topicsSelect.addEventListener('change', renderQuestions);
     query.addEventListener('input', renderQuestions);
     allButton.addEventListener('click', () => setView(false));

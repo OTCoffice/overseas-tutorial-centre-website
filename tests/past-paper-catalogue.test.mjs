@@ -48,3 +48,54 @@ test('the seven numeric answers follow independent calculations and units',()=>{
     assert.equal(key.decimals,precision);
   }
 });
+
+test('campus and field labels match, restricted papers stay in aggregate counts only', () => {
+  assert(new Set(data.modules.map(m => m.institution_slug)).size >= 5);
+  assert(new Set(data.modules.map(m => m.field_slug)).size >= 9);
+  const urls = new Set();
+  for (const row of data.coverage) {
+    const sources = data.sources.filter(s => s.module_slug === row.module_slug &&
+      s.academic_year_start === row.academic_year_start);
+    assert.equal(sources.filter(s => ['final_paper','midterm_paper'].includes(s.document_type)).length, row.papers);
+    assert(sources.length + row.restricted + row.leads <= row.records);
+    for (const s of sources) {
+      const key = s.module_slug + ':' + s.source_url;
+      assert(!urls.has(key));
+      urls.add(key);
+    }
+  }
+  assert.equal(urls.size, data.sources.length);
+  assert(data.sources.some(s=>s.module_slug==='cambridge-discmath' && s.academic_year_start===1992));
+  for (const mutate of [
+    d=>{d.sources[0].source_url='https://www.hsuhk.edu.hk.example.org/'},
+    d=>{d.sources.find(s=>s.module_slug==='cambridge-discmath').source_url='https://www.hsu.edu.hk/'},
+    d=>{d.modules[0].institution_slug='invalid'},
+    d=>{d.modules.find(m=>m.slug==='hsuhk-fin3003').field_zh='錯誤分類'},
+    d=>{d.coverage[0].restricted=d.coverage[0].records+1}
+  ]) {
+    const fixture=structuredClone(data);
+    mutate(fixture);
+    assert.throws(()=>validateCatalogue(fixture));
+  }
+});
+
+test('independent checks on eight additional questions, including count and factor units', () => {
+  let schedules = 0;
+  for(let i=0;i<3**6;i++) if(new Set(i.toString(3).padStart(6,'0')).size===3) schedules++;
+  let x=4, y=2;
+  for(let i=0;i<4;i++) [x,y]=[2*x+y,x+2*y];
+  const expected = {
+    'hkust-econ2103-tax-incidence':[8*(300-3*((300+20+5*8)/8)),0,'HK$'],
+    'hkust-math2411-mean-interval':[208-1.96*Math.sqrt(36**2/64),2,'HK$'],
+    'polyu-lgt3301-safety-stock':[Math.ceil(1.645*Math.sqrt(4*15**2))*12,0,'HK$'],
+    'polyu-eie2110-loaded-divider':[100*(1-(18/2)/(1/2+1/4+1/4)/12),2,'%'],
+    'cambridge-discmath-onto-assignments':[schedules,0,'ways'],
+    'cambridge-introprob-repeat-attempt':[100*(6+36)/(60+120),2,'%'],
+    'durham-math1071-eigenbasis':[(x+y)/6,0,'x'],
+    'durham-math1597-delays':[100*72/(72+8),0,'%']
+  };
+  for(const [id,[answer,decimals,unit]] of Object.entries(expected)){
+    const p=data.questions.find(q=>q.id===id).practice;
+    assert.deepEqual([p.value,p.decimals,p.unit],[Number(answer.toFixed(decimals)),decimals,unit],id);
+  }
+});

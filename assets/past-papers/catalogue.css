@@ -111,12 +111,12 @@ html:root body:is(body,#otc-compact-layout).archive-page .archive-hero .actions 
 
 .archive-filters {
   display: grid;
-  grid-template-columns: minmax(0, 220px) minmax(0, 195px) minmax(0, 210px);
+  grid-template-columns: minmax(0, 220px) repeat(4, minmax(0, 1fr));
   gap: 5px 8px;
 }
 
-.archive-filters label { display: grid; align-content: start; gap: 2px; color: var(--archive-muted); }
-.archive-filters :is(input[type=search], select) { min-width: 0; width: 100%; padding: 3px 6px; }
+.archive-filters label { display: grid; grid-template-columns: minmax(0,1fr); align-content: start; gap: 2px; color: var(--archive-muted); }
+.archive-filters :is(input[type=search], select) { min-width: 0; height: 30px; max-width: 100%; width: 100%; padding: 3px 6px; }
 .archive-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px; }
 .archive-views { display: flex; flex-wrap: wrap; gap: 4px; }
 .archive-language { display: inline-flex; gap: 5px; align-items: center; cursor: pointer; }
@@ -225,7 +225,7 @@ html:root body:is(body,#otc-compact-layout).archive-page .archive-hero .actions 
 .archive-filters input[type=search] { height: 30px; min-height: 30px; width: 220px; max-width: 100%; }
 .archive-filters input[type=search]::placeholder { font-size: 12px; }
 .archive-year-selector, .archive-links { display: flex; flex-wrap: wrap; gap: 6px; }
-.archive-year-selector select { padding: 3px; max-width: 190px; }
+.archive-year-selector select { height:30px; padding: 3px; max-width: 190px; }
 .archive-year-selector label { display: inline-grid; gap: 2px; }
 .archive-table { border-collapse: collapse; width: 100%; max-width: 650px; font-variant-numeric: tabular-nums; }
 .archive-table :is(th,td) { padding: 4px; text-align: right; border-bottom: 1px solid #dde1e3; }

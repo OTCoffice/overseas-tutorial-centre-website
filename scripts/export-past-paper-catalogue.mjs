@@ -9,21 +9,37 @@ const query = new URL('../db/past-paper-snapshot.sql', import.meta.url);
 
 export function validateCatalogue(data) {
   const shape = (object, fields) => assert.deepEqual(Object.keys(object).sort(), fields.split(' ').sort());
-  const url = value => {
+  // Public source hosts must belong to the university of the linked module.
+  const domains = new Map([
+    ['hsuhk',['hsu.edu.hk']], ['hkust',['hkust.edu.hk']], ['polyu',['polyu.edu.hk']],
+    ['cambridge',['cam.ac.uk']], ['durham',['dur.ac.uk','durham.ac.uk']]
+  ]);
+  const url = (value, school) => {
     const link = new URL(value);
-    assert(link.protocol === 'https:' && !link.username && !link.password && /(^|\.)hsu\.edu\.hk$/.test(link.hostname));
+    assert(link.protocol === 'https:' && !link.username && !link.password && !link.port
+      && domains.get(school)?.some(host=>link.hostname===host || link.hostname.endsWith('.'+host)));
   };
   const text = value => assert(typeof value === 'string' && value.trim().length && !/https?:\/\/|[<>]/i.test(value));
   shape(data,'modules sources questions coverage');
   for (const a of Object.values(data)) assert(Array.isArray(a));
-  const subjects = new Set();
+  const subjects = new Map();
+  const fields = new Map();
+  const schools = new Map();
   for (const m of data.modules) {
-    shape(m,'module_code name_en name_zh slug syllabus_url');
-    assert(!subjects.has(m.slug) && m.slug === 'hsuhk-' + m.module_code.toLowerCase());
+    shape(m,'module_code name_en name_zh slug syllabus_url institution_slug institution_en institution_zh field_slug field_en field_zh');
+    assert(!subjects.has(m.slug) && m.slug === m.institution_slug + '-' + m.module_code.toLowerCase() && /^[a-z0-9-]+$/.test(m.slug));
     text(m.name_en);
     if (m.name_zh != null) text(m.name_zh);
-    subjects.add(m.slug);
-    url(m.syllabus_url);
+    for (const [key,map] of [['field',fields],['institution',schools]]) {
+      const slug=m[key+'_slug'];
+      assert(/^[a-z0-9-]+$/.test(slug));
+      const names=[m[key+'_en'],m[key+'_zh']];
+      names.forEach(text);
+      if(map.has(slug)) assert.deepEqual(map.get(slug),names);
+      map.set(slug,names);
+    }
+    subjects.set(m.slug, m.institution_slug);
+    url(m.syllabus_url, m.institution_slug);
   }
   const ids = new Set();
   for (const q of data.questions) {
@@ -41,21 +57,21 @@ export function validateCatalogue(data) {
     shape(q.practice,'label_en label_zh unit decimals value');
     text(q.practice.label_en);
     text(q.practice.label_zh);
-    assert(['HK$', '%', 'x'].includes(q.practice.unit) && [0,2].includes(q.practice.decimals));
+    assert(['HK$', '%', 'x', 'ways'].includes(q.practice.unit) && [0,2].includes(q.practice.decimals));
     assert(Number.isFinite(q.practice.value));
   }
   for (const s of data.sources) {
     shape(s,'id module_slug academic_year_start term title document_type source_url exam_date');
     text(s.title);
-    url(s.source_url);
+    url(s.source_url, subjects.get(s.module_slug));
     assert(subjects.has(s.module_slug) && !ids.has(s.id));
     ids.add(s.id);
   }
   for (const row of data.coverage) {
-    shape(row,'module_slug academic_year_start records leads papers');
+    shape(row,'module_slug academic_year_start records leads papers restricted');
     assert(subjects.has(row.module_slug));
-    for (const n of [row.records, row.leads, row.papers]) assert(Number.isInteger(n) && n >= 0);
-    assert(row.leads + row.papers <= row.records);
+    for (const n of [row.records, row.leads, row.papers, row.restricted]) assert(Number.isInteger(n) && n >= 0);
+    assert(row.leads + row.papers + row.restricted <= row.records);
   }
   return data;
 }

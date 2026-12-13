@@ -15,7 +15,7 @@ const body = `
         <p class="finance-subtitle">香港恒生大學 · <span lang="en">Financial Management</span></p>
         <div class="actions">
           <a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a>
-          <a class="btn btn-secondary btn-back" href="${parentPath}" aria-label="返回上級：商科題庫">← 商科題庫</a>
+          <a class="btn btn-secondary btn-back" href="${parentPath}" aria-label="返回上級：大學題庫">← 大學題庫</a>
           <a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a>
         </div>
       </div>
