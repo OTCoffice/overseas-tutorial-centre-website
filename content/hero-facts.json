@@ -2477,45 +2477,27 @@
  ],
  "/zh/services/australia-nz-teaching": [
    {
-     "label": "澳洲課程",
-     "value": "6 校課程",
-     "note": "任教科目、學費與申請",
+     "label": "課程選擇",
+     "value": "澳洲6校・新西蘭2校",
+     "note": "",
      "href": "#monash"
    },
    {
-     "label": "澳洲門檻",
-     "value": "註冊與評估",
-     "note": "LANTITE、英語及 AITSL",
+     "label": "轉職前提",
+     "value": "先核任教科目學分",
+     "note": "",
+     "href": "#demand"
+   },
+   {
+     "label": "資格審核",
+     "value": "註冊、移民分開辦",
+     "note": "",
      "href": "#au-qual-process"
    },
    {
-     "label": "澳洲移民",
-     "value": "清單與程序",
-     "note": "短缺、EOI、提名分開看",
-     "href": "#au-visa-process"
-   },
-   {
-     "label": "新西蘭課程",
-     "value": "2 校課程",
-     "note": "教師碩士與教學文憑",
-     "href": "#nz-vuw"
-   },
-   {
-     "label": "新西蘭門檻",
-     "value": "資格與註冊",
-     "note": "語言、IQA、執業證書",
-     "href": "#nz-qual-process"
-   },
-   {
-     "label": "新西蘭移民",
-     "value": "綠名單居留",
-     "note": "直接居留與 PR 分兩步",
-     "href": "#nz-visa-process"
-   },
-   {
-     "label": "兩國比較",
-     "value": "先選任教地",
-     "note": "學制、資格及居留起點",
+     "label": "居留起點",
+     "value": "獲邀或聘書後申請",
+     "note": "",
      "href": "#compare"
    }
  ],

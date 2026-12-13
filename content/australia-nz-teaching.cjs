@@ -16,7 +16,7 @@ const sections=a.sections.map(p=>`<section class="aunz-section" id="${p.id}" dat
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
 module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'aunz-teach-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
-<header class="em-heading"><div><p class="em-kicker">OTC · 澳紐留學</p><h1>${a.name}<span>中學教師碩士 · LANTITE · AITSL · 新西蘭直接居留</span></h1></div><a class="em-catalogue" href="https://www.aitsl.edu.au/teacher-migration-services" target="_blank" rel="noopener">AITSL ↗</a></header>
+<header class="em-heading"><div><p class="em-kicker">OTC · 澳紐留學</p><h1>${a.name}<span>中學教師碩士 · LANTITE · AITSL · 新西蘭直接居留</span></h1></div><a class="em-catalogue" href="https://www.aitsl.edu.au/teacher-migration-services" target="_blank" rel="noopener">AITSL ↗</a><a class="aunz-study-link" href="/zh/services/australia-study/">澳洲留學</a><a class="aunz-study-link" href="/zh/services/new-zealand-study/">新西蘭留學</a></header>
 <p class="em-intro">非教育本科也可以讀教學碩士轉當中學老師。按學校查學制、費用和開學日期，再看澳洲的考試、英語、註冊要求和新西蘭的直接居留。</p>
 <div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類">${a.tabs.map(([key,title])=>`<button type="button" data-subject="${key}" aria-pressed="${key==='all'}">${title}</button>`).join('')}</div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="學校、註冊、居留"></div>
 <div class="em-refine"><select id="em-fund" aria-label="資助類型" hidden><option value="all">全部</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
@@ -48,7 +48,7 @@ function reveal(id){const target=document.getElementById(id);if(!target)return;c
 document.addEventListener('click',e=>{const a=e.target.closest('#hero-facts a[href^="#"]');if(!a)return;e.preventDefault();e.stopImmediatePropagation();const id=decodeURIComponent(a.hash.slice(1));reveal(id);history.replaceState(null,'','#'+id)},true);
 if(location.hash)requestAnimationFrame(()=>reveal(decodeURIComponent(location.hash.slice(1))));
 })();</script>
-<link rel="stylesheet" href="/assets/australia-nz-teaching-style.css?v=20261213c">
+<link rel="stylesheet" href="/assets/australia-nz-teaching-style.css?v=20261213d">
 <style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}

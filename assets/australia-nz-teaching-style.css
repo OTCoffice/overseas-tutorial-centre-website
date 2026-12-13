@@ -47,3 +47,8 @@ html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section a{colo
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section table{width:100%!important;table-layout:fixed!important;border-collapse:collapse!important;font-size:12px!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section :is(th,td){padding:6px!important;text-align:left!important;vertical-align:top!important;border:1px solid #dccda9!important;overflow-wrap:anywhere!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section th:first-child{width:18%!important}
+
+/* Hero 負責決策摘要，分類目錄留在正文：四塊、每塊兩行。 */
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) #hero-facts{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) #hero-facts :is(.hf-note,.hf-more){display:none!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) #hero-facts :is(.hf-label,.hf-value){white-space:nowrap!important;font-size:11px!important;line-height:1.4!important}
