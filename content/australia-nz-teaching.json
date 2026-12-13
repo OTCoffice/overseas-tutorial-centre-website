@@ -1,16 +1,16 @@
 {
  "slug": "australia-nz-teaching",
  "path": "/zh/services/australia-nz-teaching/",
- "titleZh": "澳紐教師｜澳洲新西蘭中學教師碩士、LANTITE、AITSL 英語、新西蘭直接永居｜海外督導 OTC",
- "summaryZh": "想在澳洲或新西蘭當中學老師（中教）：蒙納許、昆大、墨大等教學碩士，LANTITE、AITSL 雅思聽說 8 讀寫 7、各州註冊，中學教師在澳洲移民清單，新西蘭中學教師直接永居及惠大、奧大課程。",
- "shareImageZh": "/assets/social/australia-nz-teaching-share-20261203.png",
- "socialImageVersion": "v=20261203-1",
+ "titleZh": "澳紐教師｜澳洲新西蘭教師課程、資格門檻、官方職業清單與移民流程｜海外督導 OTC",
+ "summaryZh": "比較澳洲及新西蘭中學教師課程、學費、入學要求；分國查看教師註冊、語言、官方職業清單與辦理步驟，區分新西蘭直接居留及永久居留。",
+ "shareImageZh": "/assets/social/australia-nz-teaching-share-20261213.png",
+ "socialImageVersion": "v=20261213-2",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "澳紐教師",
  "name": "澳紐教師",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "programmes": [
   {
    "id": "monash",
@@ -482,14 +482,14 @@
    "subject": "mig",
    "region": "澳洲 · 移民",
    "badge": "職業",
-   "code": "中學教師 241411",
-   "title": "在移民清單",
+   "code": "移民清單",
+   "title": "先對職業與簽證",
    "chips": [
     "CSOL 僱主擔保",
     "MLTSSL 獨立技移",
     "AITSL 評估"
    ],
-   "intro": "中學教師在 Core Skills Occupation List（482／186 僱主擔保）和 MLTSSL（189／190／491 打分技移）上；具體以官方清單為準。",
+   "intro": "在 Home Affairs 官方清單查 Secondary School Teacher（241411），再核對所選簽證的清單、評估機關與限制；不能只看「教師缺人」。",
    "facts": [
     [
      "擔保",
@@ -507,241 +507,71 @@
    "url": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list",
    "details": [
     [
-     "清單",
-     "中學教師（241411）列於 CSOL，可由僱主擔保 482 及 186；亦在 MLTSSL，可走打分制技術移民。清單會調整，遞交前以 Home Affairs 官方清單為準。"
+     "怎麼查",
+     "查職業英文名及代碼，對照 CSOL、MLTSSL 等清單及適用簽證，再開啟相應法規。186 的直接入境與臨時居留轉永居類別規則不同。"
+    ],
+    [
+     "清單用途",
+     "移民清單決定職業資格；JSA 短缺調查反映勞動市場，兩者不可互相代替。"
     ]
    ],
    "sources": [
     [
-     "Home Affairs: Skilled occupation list",
+     "Home Affairs：職業清單及法規",
      "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
-    ],
-    [
-     "CSOL 列表（整理）",
-     "https://www.workvisalawyers.com.au/occupation-lists/186-visa-occupation-list-direct-entry-stream/"
-    ]
-   ]
-  },
-  {
-   "id": "demand",
-   "subject": "pick",
-   "region": "澳洲 · 選科",
-   "badge": "缺人",
-   "code": "哪科最缺",
-   "title": "技術、數學最難招",
-   "chips": [
-    "技術 45%",
-    "數學 41%",
-    "英語 31%"
-   ],
-   "intro": "2025 年教師工會調查：有空缺的學校裡，技術科最難招（45%），其次數學 41%、英語 31%、科學 30%。",
-   "facts": [
-    [
-     "最缺",
-     "技術、數學"
-    ],
-    [
-     "其次",
-     "英語、科學"
-    ],
-    [
-     "人文史地",
-     "未列為最難招"
     ]
    ],
-   "url": "https://www.aeufederal.org.au/news-media/news/2025/complex-needs-increase-load",
-   "details": [
-    [
-     "調查",
-     "澳洲教育工會 2025 年州立學校校長調查：學期中 68% 校長有未補空缺；最難招科目為技術 45%、數學 41%、英語 31%、科學 30%。"
-    ]
-   ],
-   "sources": [
-    [
-     "AEU: Complex needs increase the load",
-     "https://www.aeufederal.org.au/news-media/news/2025/complex-needs-increase-load"
-    ]
-   ]
-  },
-  {
-   "id": "arts",
-   "subject": "pick",
-   "region": "澳洲 · 選科",
-   "badge": "文科",
-   "code": "文科老師",
-   "title": "選英語比史地好找",
-   "chips": [
-    "英語缺人",
-    "史地一般",
-    "可加第二科"
-   ],
-   "intro": "文科背景不等於難找工：英語科本身也缺人；只教歷史、地理的競爭較大，最好配一個英語或其他缺人科目做第二任教科目。",
-   "facts": [
-    [
-     "英語",
-     "最難招科目第三"
-    ],
-    [
-     "史地",
-     "競爭較大"
-    ],
-    [
-     "做法",
-     "兩個任教科目配搭"
-    ]
-   ],
-   "url": "https://www.aeufederal.org.au/news-media/news/2025/complex-needs-increase-load",
-   "details": [
-    [
-     "依據",
-     "同上調查英語科 31% 難招；任教科目由本科所學決定，入學時就要選好兩科。"
-    ]
-   ],
-   "sources": [
-    [
-     "AEU: Complex needs increase the load",
-     "https://www.aeufederal.org.au/news-media/news/2025/complex-needs-increase-load"
-    ]
-   ]
-  },
-  {
-   "id": "biz482",
-   "subject": "pick",
-   "region": "澳洲 · 對比",
-   "badge": "擔保",
-   "code": "商科擔保",
-   "title": "要雇主肯辦",
-   "chips": [
-    "482 核心技能",
-    "年薪門檻",
-    "看清單"
-   ],
-   "intro": "商科走 482 要有雇主願意擔保、職業在核心技能清單上，年薪不低於門檻（2026 年 7 月起 A$79,423）；親戚能幫忙是加分，但不是保證。",
-   "facts": [
-    [
-     "門檻",
-     "A$79,423 起（2026-07-01）"
-    ],
-    [
-     "條件",
-     "雇主擔保、職業在清單"
-    ],
-    [
-     "對比",
-     "教師職業本身缺人"
-    ]
-   ],
-   "url": "https://vialtopartners.com/regional-alerts/australia-immigration-increases-to-income-thresholds-and-government-fees-from-1-july-2026",
-   "details": [
-    [
-     "年薪門檻",
-     "2026 年 7 月 1 日起，482 核心技能類年薪門檻由 A$76,515 升至 A$79,423，專才類升至 A$146,576；適用於該日或之後遞交的申請。"
-    ]
-   ],
-   "sources": [
-    [
-     "Vialto: Increases to income thresholds from 1 July 2026",
-     "https://vialtopartners.com/regional-alerts/australia-immigration-increases-to-income-thresholds-and-government-fees-from-1-july-2026"
-    ]
-   ]
-  },
-  {
-   "id": "choose",
-   "subject": "pick",
-   "region": "澳洲 · 對比",
-   "badge": "怎麼選",
-   "code": "兩條路比",
-   "title": "教師還是商科",
-   "chips": [
-    "教師兩年",
-    "商科看雇主",
-    "雅思門檻"
-   ],
-   "intro": "教師碩士兩年、要雅思聽說 8，但畢業後職業本身缺人、在移民清單上；商科讀得快，留下來全靠找到肯擔保的雇主。",
-   "facts": [
-    [
-     "教師",
-     "兩年＋雅思聽說 8"
-    ],
-    [
-     "商科",
-     "看雇主擔保"
-    ],
-    [
-     "建議",
-     "按英文和人脈選"
-    ]
-   ],
-   "url": "https://www.aitsl.edu.au/teacher-migration-services/skills-assessments",
-   "details": [
-    [
-     "教師",
-     "AITSL 職業評估要求雅思聽說 8.0、讀寫 7.0；中學教師在 482／186 及 189／190／491 清單上。"
-    ],
-    [
-     "商科",
-     "須雇主提名、職業在核心技能清單，年薪達門檻。"
-    ]
-   ],
-   "sources": [
-    [
-     "AITSL: Skills assessments",
-     "https://www.aitsl.edu.au/teacher-migration-services/skills-assessments"
-    ]
-   ]
+   "checked": "2026-12-13"
   },
   {
    "id": "nz-str",
    "subject": "nz-mig",
    "region": "新西蘭 · 移民",
-   "badge": "直接永居",
-   "code": "新西蘭綠名單",
-   "title": "中學教師直接永居",
+   "badge": "Tier 1",
+   "code": "直接居留",
+   "title": "Straight to Residence",
    "chips": [
-    "Tier 1",
-    "認可僱主聘書",
+    "55 歲或以下",
+    "認可僱主",
     "教師註冊"
    ],
-   "intro": "新西蘭 2024 年 5 月起把中學教師列入綠名單直接永居；有認可僱主的聘書和教師註冊，不用先工作兩年。",
+   "intro": "中學教師符合綠名單條件，並獲認可僱主的合資格全職工作或聘書後，可申請直接居留；毋須先工作兩年，但仍需接受簽證審核。",
    "facts": [
     [
-     "路徑",
-     "Straight to Residence"
+     "年齡",
+     "申請時 55 歲或以下"
     ],
     [
-     "條件",
-     "認可僱主聘書、教師註冊"
+     "工作",
+     "符合 Tier 1 的全職職位"
     ],
     [
-     "小學",
-     "2025-03-26 起亦加入"
+     "其他",
+     "英語、健康、品行及聘用條件"
     ]
    ],
-   "url": "https://www.immigration.govt.nz/about-us/news-centre/update-to-secondary-school-teachers-moving-to-the-straight-to-residence-pathway/",
+   "url": "https://www.immigration.govt.nz/visas/straight-to-residence-visa/",
    "details": [
     [
-     "直接永居",
-     "中學教師有認可僱主聘用，即可走直接永居，不需要先在新西蘭工作兩年。"
+     "資格核對",
+     "核對年齡、認可僱主、合資格聘書／合約、教師註冊及執業證書、當期薪資與其他簽證條件。"
     ],
     [
-     "小學",
-     "2025 年 3 月 26 日起，小學及初中教師亦加入直接永居路徑。"
+     "遞交",
+     "準備身分、職位、資格、英語、體檢及無犯罪等適用證據，經簽證頁的 Apply online 入口遞交，按要求補件；以 INZ 決定為準。"
     ]
    ],
    "sources": [
     [
-     "INZ: Secondary teachers to Straight to Residence",
-     "https://www.immigration.govt.nz/about-us/news-centre/update-to-secondary-school-teachers-moving-to-the-straight-to-residence-pathway/"
+     "INZ：Straight to Residence Visa",
+     "https://www.immigration.govt.nz/visas/straight-to-residence-visa/"
     ],
     [
-     "INZ: Primary teachers added",
-     "https://www.immigration.govt.nz/about-us/news-centre/government-announces-primary-and-intermediate-teachers-to-be-added-to-the-straight-to-residence-pathway/"
-    ],
-    [
-     "INZ: Straight to Residence Visa",
-     "https://www.immigration.govt.nz/visas/straight-to-residence-visa"
+     "INZ：Green List",
+     "https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/green-list-roles-jobs-we-need-people-for-in-new-zealand/"
     ]
-   ]
+   ],
+   "checked": "2026-12-13"
   },
   {
    "id": "nz-vuw",
@@ -852,15 +682,381 @@
    ],
    "en": "University of Auckland",
    "courseEn": "Graduate Diploma in Teaching (Secondary)"
+  },
+  {
+   "id": "au-shortage",
+   "subject": "mig",
+   "region": "澳洲",
+   "badge": "官方資料",
+   "code": "短缺清單",
+   "title": "JSA 官方查詢",
+   "intro": "查看 JSA 當期 Occupation Shortage List，按職業及州／領地查招聘短缺；短缺評級不是簽證邀請或工作保證。",
+   "facts": [
+    [
+     "官方",
+     "Jobs and Skills Australia"
+    ],
+    [
+     "查詢",
+     "職業名／代碼、州別"
+    ],
+    [
+     "區分",
+     "短缺調查 ≠ 移民清單"
+    ]
+   ],
+   "details": [
+    [
+     "用途",
+     "OSL 是特定時點的職業供需評估。搜尋 Secondary School Teacher，再看所在地區評級與報告；本頁不把全國結果概括為每科、每地都缺人。"
+    ]
+   ],
+   "sources": [
+    [
+     "JSA：Occupation Shortage List",
+     "https://www.jobsandskills.gov.au/data/occupation-shortage/occupation-shortage-list"
+    ]
+   ],
+   "url": "https://www.jobsandskills.gov.au/data/occupation-shortage/occupation-shortage-list",
+   "chips": [
+    "官方調查",
+    "分州查詢"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "au-points",
+   "subject": "mig",
+   "region": "澳洲",
+   "badge": "官方資料",
+   "code": "技術移民",
+   "title": "189／190／491",
+   "intro": "189 需透過 SkillSelect 遞交 EOI 並獲邀；190／491 還需符合州提名或適用親屬擔保條件，另查所在州當期規則。",
+   "facts": [
+    [
+     "起點",
+     "職業、英語、評估及積分"
+    ],
+    [
+     "189",
+     "至少 65 分才具獲邀資格"
+    ],
+    [
+     "注意",
+     "EOI 不是簽證申請"
+    ]
+   ],
+   "details": [
+    [
+     "189 程序",
+     "先取得適用職業評估並備妥英語及積分證據，再遞 EOI；獲邀後按通知期限在 ImmiAccount 申請。65 分只是基本門檻，不能保證獲邀。"
+    ],
+    [
+     "190／491",
+     "查州政府清單、居住／工作等條件及 ROI／提名程序；獲提名／邀請後再辦簽證。491 是臨時簽證，後續永久居留需另符合規則。"
+    ]
+   ],
+   "sources": [
+    [
+     "Home Affairs：189",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+    ],
+    [
+     "Home Affairs：190",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
+    ],
+    [
+     "Home Affairs：491",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491"
+    ]
+   ],
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested",
+   "chips": [
+    "EOI",
+    "州提名"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "biz482",
+   "subject": "mig",
+   "region": "澳洲",
+   "badge": "官方資料",
+   "code": "雇主擔保",
+   "title": "教師與商科均看實際職位",
+   "intro": "482 需要符合資格的雇主與提名職位，並核對相應職業、工作經驗、英語及薪資要求；商科學位本身不是擔保資格。",
+   "facts": [
+    [
+     "雇主",
+     "擔保與職位提名"
+    ],
+    [
+     "職位",
+     "對照職業清單及職責"
+    ],
+    [
+     "薪資",
+     "市場薪資及當期門檻"
+    ]
+   ],
+   "details": [
+    [
+     "辦理次序",
+     "雇主確認擔保資格並辦理職位提名；申請人準備護照、履歷、學歷、工作及英語證據，按相應類別遞交簽證。教師還需符合任教地註冊要求。"
+    ],
+    [
+     "薪資核對",
+     "按提名日期核對 Home Affairs 當期收入門檻及市場薪資。本頁不沿用未能從官方確認的固定年薪數字。"
+    ],
+    [
+     "教師與商科",
+     "教師須願意實際教學並滿足任教資格；商科應先確定具體工作職責能否對應職業。兩者都不能只憑學位推定可留。"
+    ]
+   ],
+   "sources": [
+    [
+     "Home Affairs：482",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-482"
+    ],
+    [
+     "Home Affairs：薪資要求",
+     "https://immi.homeaffairs.gov.au/visas/employing-and-sponsoring-someone/sponsoring-workers/nominating-a-position/salary-requirements"
+    ],
+    [
+     "Home Affairs：職業清單",
+     "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list"
+    ]
+   ],
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-482",
+   "chips": [
+    "482",
+    "職位提名"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "nz-registration",
+   "subject": "nz-req",
+   "region": "新西蘭",
+   "badge": "官方資料",
+   "code": "教師註冊",
+   "title": "註冊與執業證書",
+   "intro": "在新西蘭任教須完成教師註冊，並持有效 practising certificate；讀完課程不代表已自動註冊。",
+   "facts": [
+    [
+     "機關",
+     "Teaching Council"
+    ],
+    [
+     "本地畢業",
+     "認可 ITE → 申請註冊"
+    ],
+    [
+     "海外教師",
+     "學歷、語言及背景審核"
+    ]
+   ],
+   "details": [
+    [
+     "材料",
+     "準備學歷與成績單、英語證據、身分認證、海外無犯罪與專業資格／工作證明；海外學歷按適用情況提交 Teaching IQA。"
+    ],
+    [
+     "入口",
+     "按本人資格路徑進入 My Rawa，完成表格、上傳認證文件並繳費；以教師委員會核發的註冊及執業證書結果為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "Teaching Council：註冊與材料",
+     "https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/register-to-teach-as-an-overseas-teacher"
+    ]
+   ],
+   "url": "https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/register-to-teach-as-an-overseas-teacher",
+   "chips": [
+    "註冊",
+    "執業證書"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "nz-language",
+   "subject": "nz-req",
+   "region": "新西蘭",
+   "badge": "官方資料",
+   "code": "英語要求",
+   "title": "教師語言證明",
+   "intro": "Teaching Council 接受指定學習經歷或測試證據。使用 IELTS Academic 時，一般要求總分及聽說讀寫各 7.0；其他證明按官方政策。",
+   "facts": [
+    [
+     "雅思",
+     "Academic：總分及各項 7"
+    ],
+    [
+     "替代",
+     "合資格學習或其他測試"
+    ],
+    [
+     "區分",
+     "入學、註冊、移民各自審核"
+    ]
+   ],
+   "details": [
+    [
+     "證明選擇",
+     "先確認自己的學習經歷是否符合政策；不符合時，再按認可測試清單準備。學校的普通研究生英語門檻不等於教師註冊要求。"
+    ]
+   ],
+   "sources": [
+    [
+     "Teaching Council：語言政策",
+     "https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/language-competency-requirements"
+    ]
+   ],
+   "url": "https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/language-competency-requirements",
+   "chips": [
+    "IELTS 7",
+    "依證明路徑"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "nz-iqa",
+   "subject": "nz-req",
+   "region": "新西蘭",
+   "badge": "官方資料",
+   "code": "學歷認可",
+   "title": "海外教師看 Teaching IQA",
+   "intro": "持海外教師教育學歷者，先確認 Teaching Council 是否要求 NZQA 的 Teaching IQA；不要把一般學歷評估當成教師資格認可。",
+   "facts": [
+    [
+     "評估",
+     "NZQA Teaching IQA"
+    ],
+    [
+     "適用",
+     "海外教師教育資格"
+    ],
+    [
+     "本地 ITE",
+     "按本地畢業路徑辦理"
+    ]
+   ],
+   "details": [
+    [
+     "程序",
+     "確認需要的評估類型，依 NZQA 清單提交學歷、成績單及所需翻譯／佐證；取得報告後交教師委員會審核。IQA 本身不等於教師註冊，也不授予簽證。"
+    ]
+   ],
+   "sources": [
+    [
+     "NZQA：教師學歷評估",
+     "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/iqa/for-teachers/"
+    ],
+    [
+     "Teaching Council：註冊",
+     "https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/register-to-teach-as-an-overseas-teacher"
+    ]
+   ],
+   "url": "https://www2.nzqa.govt.nz/international/recognise-overseas-qual/iqa/for-teachers/",
+   "chips": [
+    "海外學歷",
+    "依個案要求"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "nz-green",
+   "subject": "nz-mig",
+   "region": "新西蘭",
+   "badge": "官方資料",
+   "code": "綠名單",
+   "title": "官方職業與資格清單",
+   "intro": "在 INZ Green List 查 Secondary School Teacher，核對 Tier、教師註冊／執業證書及聘用條件，再判斷適用的居留路徑。",
+   "facts": [
+    [
+     "職業",
+     "Secondary School Teacher"
+    ],
+    [
+     "路徑",
+     "Tier 1／直接居留"
+    ],
+    [
+     "資格",
+     "教師註冊及有效執業證書"
+    ]
+   ],
+   "details": [
+    [
+     "官方查詢",
+     "綠名單會按職業列明資格、註冊或經驗條件；申請前應以當期職業條目及簽證頁為準。上榜不等於免審核或保證獲聘。"
+    ]
+   ],
+   "sources": [
+    [
+     "INZ：Green List 職業查詢",
+     "https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/green-list-roles-jobs-we-need-people-for-in-new-zealand/"
+    ],
+    [
+     "INZ：直接居留",
+     "https://www.immigration.govt.nz/visas/straight-to-residence-visa/"
+    ]
+   ],
+   "url": "https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/green-list-roles-jobs-we-need-people-for-in-new-zealand/",
+   "chips": [
+    "官方清單",
+    "Tier 1"
+   ],
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "nz-pr",
+   "subject": "nz-mig",
+   "region": "新西蘭",
+   "badge": "官方資料",
+   "code": "永久居留",
+   "title": "Resident 與 PR 分兩步",
+   "intro": "Straight to Residence 核發的是 Resident Visa；之後申請 Permanent Resident Visa，通常須先連續持居留簽證至少兩年並滿足其餘要求。",
+   "facts": [
+    [
+     "第一步",
+     "Resident Visa"
+    ],
+    [
+     "第二步",
+     "Permanent Resident Visa"
+    ],
+    [
+     "常用證明",
+     "前兩年每年在紐 184 天"
+    ]
+   ],
+   "details": [
+    [
+     "兩年不是自動轉換",
+     "除持簽時間外，還須符合原簽證條件、品行及對新西蘭承諾等要求，並另行提出申請。"
+    ],
+    [
+     "居住證明",
+     "前兩年每年居住至少 184 天，是五種承諾證明方式之一，並非所有人的唯一方式。"
+    ]
+   ],
+   "sources": [
+    [
+     "INZ：Permanent Resident Visa",
+     "https://www.immigration.govt.nz/visas/permanent-resident-visa/"
+    ]
+   ],
+   "url": "https://www.immigration.govt.nz/visas/permanent-resident-visa/",
+   "chips": [
+    "另行申請",
+    "至少兩年"
+   ],
+   "checked": "2026-12-13"
   }
  ],
  "guide": [
-  {
-   "id": "compare",
-   "tab": "plan",
-   "title": "澳紐比較",
-   "desc": "<table><thead><tr><th></th><th>澳洲</th><th>新西蘭</th></tr></thead><tbody><tr><td>讀多久</td><td>教學碩士 1.5–2 年</td><td>文憑或碩士約 1 年</td></tr><tr><td>英語</td><td>註冊及評估：聽說 8、讀寫 7</td><td>按教師委員會要求</td></tr><tr><td>留下</td><td>485 後找學校擔保或走技術移民</td><td>有認可僱主聘書可直接永居</td></tr><tr><td>額外</td><td>LANTITE</td><td>教師註冊</td></tr></tbody></table><p>數學、物理、化學等科目一般較好找工作；最難的通常是英語聽說 8 分。</p>"
-  },
   {
    "id": "prep",
    "tab": "apply",
@@ -871,7 +1067,7 @@
    "id": "service",
    "tab": "service",
    "title": "服務內容",
-   "desc": "<p>OTC 協助比較澳洲、新西蘭教師課程，核對本科科目能否對上任教科目，申請學校並準備文書；也可安排雅思備考。OTC 不是澳洲註冊移民代理，簽證及移民個案意見請找註冊移民代理或律師。</p>"
+   "desc": "<p>OTC 協助比較課程、核對任教科目學分、整理入學材料及文書，並安排語言備考。卡片「立即諮詢」會帶上院校與課程名稱，交由招生部了解申請需求。簽證及移民個案由具有當地相應資格的人士提供意見。</p>"
   },
   {
    "id": "fee",
@@ -884,6 +1080,78 @@
    "tab": "service",
    "title": "相關服務",
    "desc": "<p><a href=\"/zh/services/australia-hong-kong-stream/\">香港專線</a> · <a href=\"/zh/services/australia-491-planning/\">澳洲 491</a> · <a href=\"/zh/services/ielts-coaching/\">雅思備考輔導</a></p>"
+  }
+ ],
+ "tabs": [
+  [
+   "all",
+   "全部"
+  ],
+  [
+   "au",
+   "澳洲課程"
+  ],
+  [
+   "req",
+   "澳洲門檻"
+  ],
+  [
+   "mig",
+   "澳洲移民"
+  ],
+  [
+   "nz",
+   "新西蘭課程"
+  ],
+  [
+   "nz-req",
+   "新西蘭門檻"
+  ],
+  [
+   "nz-mig",
+   "新西蘭移民"
+  ],
+  [
+   "compare",
+   "兩國比較"
+  ]
+ ],
+ "sections": [
+  {
+   "id": "demand",
+   "subject": "au",
+   "title": "任教選科",
+   "body": "<p>先把本科修過的科目、學分與年級對照院校的任教科目要求，再選主／副任教科目；不要只按「文科／理科」概括。英語、數學等職缺也受州別與學校影響。</p><p id=\"arts\">文科生可考慮符合學分條件的第二任教科目，但不能由一份短缺調查推定所有英語教師都比史地教師容易就業。</p><p class=\"aunz-official\">官方入口：<a href=\"https://www.jobsandskills.gov.au/data/occupation-shortage/occupation-shortage-list\" target=\"_blank\" rel=\"noopener\">JSA 短缺查詢</a></p>"
+  },
+  {
+   "id": "au-qual-process",
+   "subject": "req",
+   "title": "資格程序",
+   "body": "<ol><li>核對課程是否為認可初始教師教育課程，以及本人任教科目學分。</li><li>完成課程、實習及適用 LANTITE 要求。</li><li>按任教州／領地辦教師註冊、英語及兒童工作／背景檢查。</li><li>若簽證要求職業評估，再依 AITSL 的相應職業清單準備學歷、成績單、實習及英語證據，經 Applicant Portal 遞交。</li></ol><p>教師註冊、AITSL 移民評估及簽證是不同申請，不互相取代。</p><p class=\"aunz-official\">官方入口：<a href=\"https://www.aitsl.edu.au/teacher-migration-services/skills-assessments/application-process\" target=\"_blank\" rel=\"noopener\">AITSL 評估步驟</a></p>"
+  },
+  {
+   "id": "au-visa-process",
+   "subject": "mig",
+   "title": "移民程序",
+   "body": "<ol><li>選職業與簽證：對照官方清單、職責及評估機關。</li><li>整理學歷／實習、職業評估、英語、工作及積分證明；哪些證明必須先完成，按所選簽證規定。</li><li>技術移民：EOI → 適用州提名／親屬擔保 → 獲邀；雇主擔保：確認雇主資格 → 職位提名 → 申請人簽證。</li><li>按清單備妥護照、體檢、無犯罪與家庭證據，經 ImmiAccount 遞交並按通知補件。</li></ol><p>189 獲邀後一般有 60 天申請；EOI 不授予過橋簽證或居留權。州提名、186／491 等各有獨立條件，不能直接套用 189。</p><p class=\"aunz-official\">官方入口：<a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested\" target=\"_blank\" rel=\"noopener\">189 官方步驟</a> · <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190\" target=\"_blank\" rel=\"noopener\">190</a> · <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491\" target=\"_blank\" rel=\"noopener\">491</a> · <a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-482\" target=\"_blank\" rel=\"noopener\">482</a></p>"
+  },
+  {
+   "id": "nz-qual-process",
+   "subject": "nz-req",
+   "title": "資格程序",
+   "body": "<ol><li>本地認可教師課程畢業者按本地路徑；海外受訓教師先確認學歷可比性及是否需要 Teaching IQA。</li><li>按適用清單準備語言證據、學歷、身分、無犯罪及專業／工作材料。</li><li>進入 Teaching Council 的 My Rawa，申請教師註冊及相應 practising certificate。</li><li>取得有效資格後，才按工作及居留路徑核對聘書與簽證條件。</li></ol><p class=\"aunz-official\">官方入口：<a href=\"https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/register-to-teach-as-an-overseas-teacher\" target=\"_blank\" rel=\"noopener\">註冊材料及步驟</a> · <a href=\"https://www2.nzqa.govt.nz/international/recognise-overseas-qual/iqa/for-teachers/\" target=\"_blank\" rel=\"noopener\">教師 IQA</a> · <a href=\"https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/language-competency-requirements\" target=\"_blank\" rel=\"noopener\">語言證據</a></p>"
+  },
+  {
+   "id": "nz-visa-process",
+   "subject": "nz-mig",
+   "title": "居留程序",
+   "body": "<ol><li>在 Green List 核對教師職業條目與資格。</li><li>完成教師註冊／執業證書，取得認可僱主合資格全職聘書，核對薪資、年齡及其他條件。</li><li>依 Straight to Residence 清單準備身分、聘書、資格、英語、健康與品行證據，從官方 Apply online 入口申請。</li><li>獲批 Resident Visa 後履行簽證條件；之後達到 Permanent Resident Visa 要求，另行申請。</li></ol><p>這不是「畢業即永居」；是否先辦工作簽證、何時開始工作，要按本人合法身分與工作權利安排。</p><p class=\"aunz-official\">官方入口：<a href=\"https://www.immigration.govt.nz/work/requirements-for-work-visas/green-list-occupations-qualifications-and-skills/green-list-roles-jobs-we-need-people-for-in-new-zealand/\" target=\"_blank\" rel=\"noopener\">綠名單</a> · <a href=\"https://www.immigration.govt.nz/visas/straight-to-residence-visa/\" target=\"_blank\" rel=\"noopener\">直接居留申請</a> · <a href=\"https://www.immigration.govt.nz/visas/permanent-resident-visa/\" target=\"_blank\" rel=\"noopener\">永久居留申請</a></p>"
+  },
+  {
+   "id": "compare",
+   "subject": "compare",
+   "title": "兩國比較",
+   "body": "<table><thead><tr><th>項目</th><th>澳洲</th><th>新西蘭</th></tr></thead><tbody><tr><th>轉職課程</th><td>本頁教學碩士多為 1.5–2 年</td><td>本頁碩士／文憑約 1 年</td></tr><tr><th>教師資格</th><td>任教州／領地註冊；認可課程及 LANTITE 等</td><td>Teaching Council 註冊及執業證書</td></tr><tr><th>海外學歷</th><td>移民評估與州教師註冊分開</td><td>按適用情況辦 Teaching IQA，再申請註冊</td></tr><tr><th>移民起點</th><td>職業／評估 → EOI 或雇主提名</td><td>綠名單／教師資格 → 合資格聘書 → 居留申請</td></tr><tr><th>就業判斷</th><td colspan=\"2\">按任教科目、地區、職缺及個人資格判斷；清單不保證工作或簽證。</td></tr></tbody></table><p class=\"aunz-official\">官方入口：<a href=\"https://www.aitsl.edu.au/teacher-migration-services/skills-assessments/application-process\" target=\"_blank\" rel=\"noopener\">澳洲評估</a> · <a href=\"https://teachingcouncil.nz/en/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/register-to-teach-as-an-overseas-teacher\" target=\"_blank\" rel=\"noopener\">新西蘭註冊</a> · <a href=\"https://www.immigration.govt.nz/visas/straight-to-residence-visa/\" target=\"_blank\" rel=\"noopener\">新西蘭居留</a></p>"
   }
  ]
 }

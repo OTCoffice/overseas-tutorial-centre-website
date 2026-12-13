@@ -2476,36 +2476,48 @@
   }
  ],
  "/zh/services/australia-nz-teaching": [
-  {
-   "label": "英語門檻",
-   "value": "雅思 8／7",
-   "note": "AITSL 評估：聽說 8.0、讀寫 7.0",
-   "href": "#aitsl-en"
-  },
-  {
-   "label": "畢業考試",
-   "value": "LANTITE",
-   "note": "讀寫、數學兩科，2025 起不限次",
-   "href": "#lantite"
-  },
-  {
-   "label": "澳洲移民",
-   "value": "189／190／491",
-   "note": "中學教師在 MLTSSL，亦可 482 擔保",
-   "href": "#occupation"
-  },
-  {
-   "label": "新西蘭",
-   "value": "直接永居",
-   "note": "綠名單 Tier 1，有聘書即可申請",
-   "href": "#nz-str"
-  },
-  {
-   "label": "選科選路",
-   "value": "技術、數學最缺",
-   "note": "文科配英語好找；商科看雇主擔保",
-   "href": "#demand"
-  }
+   {
+     "label": "澳洲課程",
+     "value": "6 校課程",
+     "note": "任教科目、學費與申請",
+     "href": "#monash"
+   },
+   {
+     "label": "澳洲門檻",
+     "value": "註冊與評估",
+     "note": "LANTITE、英語及 AITSL",
+     "href": "#au-qual-process"
+   },
+   {
+     "label": "澳洲移民",
+     "value": "清單與程序",
+     "note": "短缺、EOI、提名分開看",
+     "href": "#au-visa-process"
+   },
+   {
+     "label": "新西蘭課程",
+     "value": "2 校課程",
+     "note": "教師碩士與教學文憑",
+     "href": "#nz-vuw"
+   },
+   {
+     "label": "新西蘭門檻",
+     "value": "資格與註冊",
+     "note": "語言、IQA、執業證書",
+     "href": "#nz-qual-process"
+   },
+   {
+     "label": "新西蘭移民",
+     "value": "綠名單居留",
+     "note": "直接居留與 PR 分兩步",
+     "href": "#nz-visa-process"
+   },
+   {
+     "label": "兩國比較",
+     "value": "先選任教地",
+     "note": "學制、資格及居留起點",
+     "href": "#compare"
+   }
  ],
  "/zh/services/pte-coaching": [
   {

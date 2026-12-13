@@ -30,3 +30,20 @@ html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts :is(.hf-label,.hf-more){color:#74333a!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-value{color:#1b263d!important}
 html:root body.aunz-teach-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-note{color:#5c5143!important}
+
+/* 對稱分類、程序段落與課程諮詢（2026-12-13）。 */
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .em-controls{flex-wrap:wrap!important;gap:8px!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .em-tabs{flex:1 1 100%!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns .cd-p{order:1!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns .cdx-btn{order:2!important;border-left:1px solid #c8ced6!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns .aunz-consult{order:3!important;display:flex!important;align-items:center!important;justify-content:center!important;flex:1 1 0!important;min-width:0!important;box-sizing:border-box!important;height:24px!important;min-height:24px!important;padding:2px 6px!important;font-size:11px!important;line-height:18px!important;white-space:nowrap!important;background:#74333a!important;color:#fffaf0!important;border:0!important;border-left:1px solid #c8ced6!important;border-radius:0!important;text-decoration:none!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd .cd-btns .aunz-consult:hover{background:#5c252d!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section{padding:14px 0!important;border-top:1px solid #dccda9!important;scroll-margin-top:110px!important;font-size:12px!important;line-height:1.75!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section[hidden],html:root body.aunz-teach-page:is(body,#otc-compact-layout) .cd-card[hidden]{display:none!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section h2{font-size:14px!important;color:#74333a!important;margin:0 0 7px!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section p{margin:6px 0!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section ol{padding-left:22px!important;margin:6px 0!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section a{color:#74333a!important;text-decoration:underline!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section table{width:100%!important;table-layout:fixed!important;border-collapse:collapse!important;font-size:12px!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section :is(th,td){padding:6px!important;text-align:left!important;vertical-align:top!important;border:1px solid #dccda9!important;overflow-wrap:anywhere!important}
+html:root body.aunz-teach-page:is(body,#otc-compact-layout) .aunz-section th:first-child{width:18%!important}
