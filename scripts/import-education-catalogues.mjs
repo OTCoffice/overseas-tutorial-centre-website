@@ -51,9 +51,11 @@ for(let offset=start;offset<expected&&pages<maxPages;offset+=size,pages++){
  if(source==='mon-master'&&Number(data.total_count)!==expected)throw Error('Source count changed during pagination at '+offset);
  const records=source==='cricos'?(data.success&&data.result.records):data.results;
  if(!Array.isArray(records)||records.length!==Math.min(size,expected-offset))throw Error('Unexpected page length at '+offset);
- const unique=new Map();
- for(const record of records){const row=normalize(record);unique.set(row.id,row);seen.add(row.id);}
- const rows=[...unique.values()];received+=records.length;
+ const rows=records.map(normalize);
+ const pageKeys=new Set(rows.map(row=>row.id));
+ if(pageKeys.size!==rows.length||rows.some(row=>seen.has(row.id)))throw Error('Duplicate source key at offset '+offset+'; reconcile before resuming');
+ for(const row of rows)seen.add(row.id);
+ received+=records.length;
  const checksum=createHash('sha256').update(raw).digest('hex');
  const version=date+':'+(source==='mon-master'?year+':':'')+offset+':'+checksum.slice(0,16),release=source+':'+version;
  if(apply){
