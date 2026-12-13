@@ -75,7 +75,9 @@
     "fee": "按課程定價｜例：會計碩士 HK$426,000（2026 入學）",
     "score": "未設統一分數線，要求學士（榮譽）或同等學歷",
     "lang": "雅思 6（單項不低於 5.5）；托福 80"
-   }
+   },
+   "focus": "申請鍵開放後，按全日制或兼讀制分別遞表。",
+   "en": "Taught Postgraduate Admissions"
   },
   {
    "id": "hku-engg",
@@ -116,7 +118,9 @@
      "HKU Engineering MSc Admissions",
      "https://mscadmissions.engg.hku.hk/?p=379"
     ]
-   ]
+   ],
+   "focus": "兩輪都在香港時間中午截止，補錄視剩餘學額而定。",
+   "en": "Engineering MSc Programmes"
   },
   {
    "id": "hku-cds",
@@ -161,7 +165,9 @@
      "HKU CDS: Application Procedures",
      "https://mscftda.cds.hku.hk/Admission/Application"
     ]
-   ]
+   ],
+   "focus": "填表和上載文件分屬兩個系統，繳費後仍要交齊附件。",
+   "en": "Computing and Data Science · Applications"
   },
   {
    "id": "hku-business",
@@ -202,7 +208,9 @@
      "HKU Business School Masters: How to Apply",
      "https://masters.hkubs.hku.hk/?p=13926"
     ]
-   ]
+   ],
+   "focus": "同時申請兩個課程，報名費合計 HK$1,560。",
+   "en": "Business School Masters Programmes"
   },
   {
    "id": "hku-jd",
@@ -220,7 +228,7 @@
    "facts": [
     [
      "學費",
-     "HK$299,000／年（2026 入學）"
+     "2027/28 每年 HK$314,000（待批）"
     ],
     [
      "學制",
@@ -251,7 +259,9 @@
      "HKU JD 學費",
      "https://jd.law.hku.hk/applicants/tuition-fee/"
     ]
-   ]
+   ],
+   "focus": "非法律本科可考慮 JD。畢業後申請 PCLL 須另過甄選。",
+   "en": "Juris Doctor"
   },
   {
    "id": "cuhk-general",
@@ -316,7 +326,9 @@
     "fee": "按課程定價｜例：工程學院一年全日制 HK$210,000（2026-27）",
     "score": "未設統一分數線，要求認可大學學士",
     "lang": "雅思 6.5；托福 79"
-   }
+   },
+   "focus": "先查學系的輪次，推薦信也要預留時間。",
+   "en": "Graduate Admissions"
   },
   {
    "id": "cuhk-chinese",
@@ -333,16 +345,16 @@
    "intro": "中國語言及文學文學碩士分四輪：2026-11-15、12-15、2027-01-31、02-28。",
    "facts": [
     [
+     "學制",
+     "兼讀 2–4 年 · 至少 8 科（24 學分）"
+    ],
+    [
      "前輪",
      "2026-11-15、2026-12-15"
     ],
     [
      "後輪",
      "2027-01-31、2027-02-28"
-    ],
-    [
-     "提示",
-     "越早申請名額越多"
     ]
    ],
    "url": "https://www.gs.cuhk.edu.hk/admissions/application-deadline",
@@ -356,8 +368,15 @@
     [
      "CUHK Graduate School: Application Deadline",
      "https://www.gs.cuhk.edu.hk/admissions/application-deadline"
+    ],
+    [
+     "中大中文系｜課程概覽",
+     "https://www.chi.cuhk.edu.hk/study/ma-in-chinese-language-and-literature/overview/"
     ]
-   ]
+   ],
+   "focus": "只設兼讀制。希望全日制來港的同學要留意。",
+   "en": "MA in Chinese Language and Literature",
+   "checked": "2026-12-13"
   },
   {
    "id": "cuhk-masp",
@@ -398,13 +417,15 @@
      "CUHK Social Work: Application Period",
      "https://web.swk.cuhk.edu.hk/en-gb/admission/taught-postgraduate-programmes/programme-information/programme-information-masp/application-period"
     ]
-   ]
+   ],
+   "focus": "每輪結束才審材料，後續輪次取決於剩餘學額。",
+   "en": "MA in Social Work"
   },
   {
    "id": "cuhk-jd",
    "subject": "cuhk",
    "region": "香港 · 中大法律學院",
-   "badge": "轉讀法律",
+   "badge": "往屆參考",
    "code": "中大法律學院",
    "title": "法律博士 JD",
    "chips": [
@@ -424,7 +445,7 @@
     ],
     [
      "截止",
-     "三輪：1/31、2/28、4/10"
+     "2026 入學 · 1/31、2/28、4/10"
     ]
    ],
    "url": "https://www.gs.cuhk.edu.hk/programmes/law/juris-doctor",
@@ -447,13 +468,15 @@
      "CUHK Graduate School JD",
      "https://www.gs.cuhk.edu.hk/programmes/law/juris-doctor"
     ]
-   ]
+   ],
+   "focus": "轉讀法律可選全日制或兼讀制，以下為往屆參考。",
+   "en": "Juris Doctor"
   },
   {
    "id": "cuhk-llm",
    "subject": "cuhk",
    "region": "香港 · 中大法律學院",
-   "badge": "法學碩士",
+   "badge": "往屆參考",
    "code": "中大法律學院",
    "title": "普通法法學碩士 LLM",
    "chips": [
@@ -488,7 +511,9 @@
      "CUHK LLM in Common Law",
      "https://www.law.cuhk.edu.hk/app/master-of-laws-llm-in-common-law"
     ]
-   ]
+   ],
+   "focus": "已有法律學位，想集中研習普通法，可考慮這個方向。",
+   "en": "LLM in Common Law"
   },
   {
    "id": "hkust-general",
@@ -553,7 +578,9 @@
     "fee": "按課程定價｜例：商業分析理學碩士 HK$395,000（2026-27）",
     "score": "未設統一分數線，要求認可學士或同等學歷",
     "lang": "雅思 6.5（單項不低於 5.5）；托福 80"
-   }
+   },
+   "focus": "各課程滾動審理，收到錄取的時間可以相差數月。",
+   "en": "Postgraduate Admissions"
   },
   {
    "id": "hkust-ism",
@@ -570,16 +597,16 @@
    "intro": "資訊系統管理 MSc 按期滾動招生，每期截止後約一個月發面試通知；報名費 HK$800，須兩封學術推薦信。",
    "facts": [
     [
-     "面試",
-     "每期截止後約 1 個月"
+     "學費",
+     "2027/28 全日制 HK$360,000"
+    ],
+    [
+     "兼讀",
+     "HK$297,000"
     ],
     [
      "報名",
-     "HK$800"
-    ],
-    [
-     "推薦",
-     "2 封學術推薦"
+     "HK$800 · 分 4 期"
     ]
    ],
    "url": "https://mscism.hkust.edu.hk/admissions/application-schedule-procedures",
@@ -597,8 +624,15 @@
     [
      "HKUST MSc ISM: Application Schedule",
      "https://mscism.hkust.edu.hk/admissions/application-schedule-procedures"
+    ],
+    [
+     "科大｜課程費用",
+     "https://mscism.hkust.edu.hk/admissions/program-fee-expenses"
     ]
-   ]
+   ],
+   "focus": "每期截止後約一個月通知面試，先聯絡兩位學術推薦人。",
+   "en": "MSc in Information Systems Management",
+   "checked": "2026-12-13"
   },
   {
    "id": "hkust-priority",
@@ -639,7 +673,9 @@
      "HKUST MSc Priority Round",
      "https://msac.hkust.edu.hk/whats-new/news/288"
     ]
-   ]
+   ],
+   "focus": "優先輪已結束。常規輪另按各碩士課程的時間表遞交。",
+   "en": "Business School MSc · Priority Round"
   },
   {
    "id": "polyu-general",
@@ -704,7 +740,9 @@
     "fee": "按課程定價｜約 HK$256,800–372,000／課程（2026-27 學費表）",
     "score": "未設統一分數線，要求理大認可學士",
     "lang": "雅思 6；托福 80"
-   }
+   },
+   "focus": "可用同一帳戶報多個課程，MBA 報名費另計。",
+   "en": "Taught Postgraduate Admissions"
   },
   {
    "id": "polyu-interview",
@@ -749,13 +787,15 @@
      "PolyU TPg Admission Requirements",
      "https://www.polyu.edu.hk/study/pg/taught-postgraduate/admission-requirements-tpg"
     ]
-   ]
+   ],
+   "focus": "學系先看成績、專業資格和工作經驗，再決定是否加試。",
+   "en": "Admission Requirements"
   },
   {
    "id": "polyu-msw",
    "subject": "polyu",
    "region": "香港 · 理大應用社會科學",
-   "badge": "面試",
+   "badge": "往屆參考",
    "code": "理大",
    "title": "社會工作碩士",
    "chips": [
@@ -767,7 +807,7 @@
    "facts": [
     [
      "面試",
-     "入圍者，兩段面試期之一"
+     "2026/27 分兩段安排"
     ],
     [
      "名額",
@@ -798,7 +838,9 @@
      "PolyU MSW Scholarships",
      "https://www.polyu.edu.hk/apss/Study/Taught-Postgraduate-Programmes/Master-of-Social-Work/Scholarships"
     ]
-   ]
+   ],
+   "focus": "入圍才獲邀面試。往屆分兩段進行，今年以邀請信為準。",
+   "en": "Master of Social Work"
   },
   {
    "id": "polyu-marketing",
@@ -815,19 +857,19 @@
    "intro": "市場管理 MSc 入圍申請人可能獲邀面試；申請手續和費用以 Study@PolyU 為準。",
    "facts": [
     [
-     "面試",
-     "入圍者可能獲邀"
+     "學制",
+     "全日制 1.5 年／兼讀 2.5 年"
     ],
     [
-     "申請",
-     "經 Study@PolyU"
+     "學分",
+     "31 學分 · 自費"
     ],
     [
-     "英語",
-     "按理大授課碩士要求"
+     "主輪",
+     "2027-02-25（本地及非本地）"
     ]
    ],
-   "url": "https://www.polyu.edu.hk/mm/study/backup/taught-postgraduate-programmes/master-of-science-in-marketing-management/admissions/",
+   "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/23090-mkf-mkp",
    "details": [
     [
      "面試",
@@ -838,8 +880,15 @@
     [
      "PolyU MSc Marketing Management Admissions",
      "https://www.polyu.edu.hk/mm/study/backup/taught-postgraduate-programmes/master-of-science-in-marketing-management/admissions/"
+    ],
+    [
+     "理大｜2027 招生",
+     "https://www.polyu.edu.hk/study/pg/tpg/2027/23090-mkf-mkp"
     ]
-   ]
+   ],
+   "focus": "接受非市場學背景，涵蓋消費者分析、市場研究和策略。",
+   "en": "MSc in Marketing Management",
+   "checked": "2026-12-13"
   },
   {
    "id": "cityu-general",
@@ -908,7 +957,9 @@
     "fee": "按學分計｜商科自資約 HK$9,600–11,000／學分（2026-27）",
     "score": "未設統一分數線，要求認可學士",
     "lang": "雅思 6.5；托福 79（部分課程 6 分要加面試）"
-   }
+   },
+   "focus": "每個課程分開收報名費，EMBA 費用較高。",
+   "en": "Taught Postgraduate Admissions"
   },
   {
    "id": "cityu-cs",
@@ -918,30 +969,30 @@
    "code": "城大",
    "title": "計算機科學理學碩士",
    "chips": [
-    "收 250 人",
+    "預計 211 人",
     "截止 2027-05-31",
     "多為晚上上課"
    ],
-   "intro": "計算機科學 MSc（P53）2027 入學申請至 2027 年 5 月 31 日，指示收生 250 人，課堂多在平日晚上。",
+   "intro": "計算機科學 MSc（P53）2027 入學申請至 2027 年 5 月 31 日，指示收生 211 人，課堂多在平日晚上。",
    "facts": [
     [
-     "截止",
-     "2027-05-31"
+     "學制",
+     "全日制 1 年／兼讀 2 年"
     ],
     [
      "收生",
-     "指示 250 人"
+     "預計 211 人 · 30 學分"
     ],
     [
-     "上課",
-     "多為平日晚上"
+     "截止",
+     "2027-05-31"
     ]
    ],
-   "url": "https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53",
+   "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53",
    "details": [
     [
      "項目資料",
-     "P53 MSc Computer Science：2027 入學，申請期 2026 年 9 月 15 日至 2027 年 5 月 31 日，指示收生 250，碩士需 30 學分，課堂多在平日晚上。"
+     "P53 MSc Computer Science：2027 入學，申請期 2026 年 9 月 15 日至 2027 年 5 月 31 日，指示收生 211，碩士需 30 學分，課堂多在平日晚上。"
     ],
     [
      "英語",
@@ -952,14 +1003,21 @@
     [
      "CityU P53 MSc Computer Science",
      "https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53"
+    ],
+    [
+     "城大 P53｜2027 招生",
+     "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53"
     ]
-   ]
+   ],
+   "focus": "多在平日晚上上課。滾動審理，通勤前先看下課時間。",
+   "en": "MSc Computer Science · P53",
+   "checked": "2026-12-13"
   },
   {
    "id": "cityu-jd",
    "subject": "cityu",
    "region": "香港 · 城大法律學院",
-   "badge": "轉讀法律",
+   "badge": "往屆參考",
    "code": "城大法律學院",
    "title": "法律博士 JD",
    "chips": [
@@ -978,8 +1036,8 @@
      "雅思 7（單項 6.5）；托福 100"
     ],
     [
-     "學費",
-     "約 HK$7,600／學分（第三方）"
+     "入學",
+     "2026 年資料 · 非本屆名額"
     ]
    ],
    "url": "https://www.cityu.edu.hk/pg/programme/p43",
@@ -1002,13 +1060,15 @@
      "CityU JD 2027 入學要求",
      "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/school-of-law/school-of-law/p43"
     ]
-   ]
+   ],
+   "focus": "留意英語單項要求。完成 JD 後申請 PCLL 仍須甄選。",
+   "en": "Juris Doctor · P43"
   },
   {
    "id": "cityu-llm",
    "subject": "cityu",
    "region": "香港 · 城大法律學院",
-   "badge": "法學碩士",
+   "badge": "往屆參考",
    "code": "城大法律學院",
    "title": "法學碩士 LLM",
    "chips": [
@@ -1024,7 +1084,7 @@
     ],
     [
      "截止",
-     "非本地 4/30，本地 6/30"
+     "2026 非本地 4/30、本地 6/30"
     ],
     [
      "對象",
@@ -1043,7 +1103,9 @@
      "CityU LLM",
      "https://www.cityu.edu.hk/zh-cn/slw/prospective-students/postgraduate-programmes/master-laws-llm"
     ]
-   ]
+   ],
+   "focus": "已有法律學位可考慮 LLM，以下費用及日期屬往屆。",
+   "en": "Master of Laws"
   },
   {
    "id": "hkbu-general",
@@ -1091,13 +1153,15 @@
     "fee": "按課程定價，以官網為準",
     "score": "未設統一分數線，要求認可學士",
     "lang": "雅思 6.5；托福 79（大學通用）"
-   }
+   },
+   "focus": "傳理、商科及中醫藥各有招生安排，先查所選課程。",
+   "en": "Taught Postgraduate Admissions"
   },
   {
    "id": "hkbu-mhrm",
    "subject": "other",
    "region": "香港 · 浸會大學",
-   "badge": "截止日",
+   "badge": "日期待確認",
    "code": "香港浸會大學",
    "title": "人力資源管理碩士",
    "chips": [
@@ -1105,25 +1169,25 @@
     "非本地末輪 6-07",
     "可提早截止"
    ],
-   "intro": "浸大人力資源管理碩士 2026 年 9 月 1 日開放，三輪截止：2026-12-04、2027-03-05、非本地末輪 2027-06-07；額滿可提早截止。",
+   "intro": "招生處列本地及非本地生均於 2027 年 2 月 28 日截止，課程網站另列分輪日期。全程學費本地 HK$227,000，非本地 HK$285,000。",
    "facts": [
     [
-     "首輪",
-     "2026-12-04"
+     "學制",
+     "全日制 1 年／兼讀 2 年"
     ],
     [
-     "次輪",
-     "2027-03-05"
+     "學費",
+     "非本地 HK$285,000 · 雅思 6.5"
     ],
     [
-     "末輪",
-     "非本地 2027-06-07"
+     "校方",
+     "招生處列 2027-02-28 截止"
     ]
    ],
    "url": "https://mhrm.hkbu.edu.hk/admission/admission-requirements.html",
    "details": [
     [
-     "輪次",
+     "課程網站輪次",
      "全日制及兼讀：2026 年 9 月 1 日開始；第一輪 12 月 4 日，第二輪 2027 年 3 月 5 日，末輪非本地 6 月 7 日、本地 7 月 30 日；額滿可提早截止。"
     ]
    ],
@@ -1131,8 +1195,19 @@
     [
      "HKBU MHRM Admission",
      "https://mhrm.hkbu.edu.hk/admission/admission-requirements.html"
+    ],
+    [
+     "浸大招生處｜入學條件",
+     "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-human-resources-management-mhrm"
+    ],
+    [
+     "課程網站｜分輪日期",
+     "https://mhrm.hkbu.edu.hk/overview/introduction.html"
     ]
-   ]
+   ],
+   "focus": "兩個官網截止日有差異，建議按較早日期準備並向學系確認。",
+   "en": "Master of Human Resources Management",
+   "checked": "2026-12-13"
   },
   {
    "id": "eduhk-general",
@@ -1180,7 +1255,9 @@
     "fee": "按課程定價｜例：「一帶一路」商務傳意文學碩士 HK$165,000（2026-27）",
     "score": "未設統一分數線，要求認可學士",
     "lang": "雅思 6；托福 80"
-   }
+   },
+   "focus": "教育、語言教學及輔導課程的授課語言須逐項確認。",
+   "en": "English Language Requirements"
   },
   {
    "id": "hkmu-tpg",
@@ -1225,7 +1302,9 @@
      "HKMU TPg Online Application",
      "https://admissions.hkmu.edu.hk/tpg/online-application/"
     ]
-   ]
+   ],
+   "focus": "需要學生簽證的申請人，截止日比本地生早兩個月。",
+   "en": "Taught Postgraduate Admissions"
   },
   {
    "id": "rule-interview",
@@ -1274,7 +1353,8 @@
      "HKUST MSc ISM: Application Schedule",
      "https://mscism.hkust.edu.hk/admissions/application-schedule-procedures"
     ]
-   ]
+   ],
+   "focus": "有些課程只審材料，未收到面試邀請仍有機會錄取。"
   },
   {
    "id": "rule-iang",
@@ -1319,15 +1399,16 @@
      "入境處：非本地畢業生留港／回港就業安排",
      "https://www.immd.gov.hk/hkt/services/visas/IANG.html"
     ]
-   ]
+   ],
+   "focus": "符合資格的非本地畢業生，申請時間會影響聘書要求。"
   },
   {
    "id": "rule-iang-extend",
    "subject": "rules",
    "region": "香港 · 畢業簽",
    "badge": "政策",
-   "code": "IANG 續簽",
-   "title": "1+2+2+3 → 2+3+3",
+   "code": "IANG",
+   "title": "續簽與受聘要求",
    "chips": [
     "續簽要在職",
     "學位工作",
@@ -1368,15 +1449,16 @@
      "立法會答問（IANG 續簽）",
      "https://www.info.gov.hk/gia/general/202506/11/P2025061100456.htm"
     ]
-   ]
+   ],
+   "focus": "續簽時要看工作性質及薪酬，預留時間準備僱傭證明。"
   },
   {
    "id": "rule-commute",
-   "subject": "rules",
+   "subject": "commute",
    "region": "香港 · 留服認證",
    "badge": "有風險",
    "code": "港深通勤",
-   "title": "天天回深圳住的認證風險",
+   "title": "跨境上課與學歷認證",
    "chips": [
     "出入境記錄",
     "課程表核對",
@@ -1429,11 +1511,12 @@
      "中國教育新聞網：跨境遠程不予認證提醒",
      "https://m.gmw.cn/2026-05/27/content_1304473049.htm"
     ]
-   ]
+   ],
+   "focus": "跨境上課請保留課表和出入境記錄，認證按個案評估。"
   },
   {
    "id": "rule-border",
-   "subject": "rules",
+   "subject": "commute",
    "region": "香港 · 口岸",
    "badge": "晚課留意",
    "code": "口岸時間",
@@ -1455,7 +1538,7 @@
     ],
     [
      "24 小時",
-     "落馬洲／皇崗、港珠澳大橋"
+     "落馬洲／皇崗"
     ]
    ],
    "url": "https://www.immd.gov.hk/hkt/contactus/control_points.html",
@@ -1478,7 +1561,8 @@
      "元朗區議會文件：保安局回覆（2025）",
      "https://www.districtcouncils.gov.hk/yl/doc/2024_2027/tc/dc_meetings_doc/29266/DC_2025_12th_Meeting_87a.pdf"
     ]
-   ]
+   ],
+   "focus": "晚課後先查末班車，再預留轉車及過關時間。"
   }
  ],
  "guide": [
