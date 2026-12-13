@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {createHmac} from 'node:crypto';
+import {readFileSync, readdirSync} from 'node:fs';
 import {Readable} from 'node:stream';
 import {checkoutConfig, checkoutHandler} from '../lib/past-paper-checkout.mjs';
 import {webhookHandler} from '../lib/past-paper-webhook.mjs';
@@ -53,7 +54,7 @@ function fake({
   const calls = [];
   let now = 1797200000000;
   const handler = checkoutHandler({
-    env: environment, clock: () => now,
+    env: environment, clock: () => now, readBody: (req) => req.body,
     store: {
       async active() { calls.push('active'); return active; },
       async edition() { calls.push('edition'); return edition; },
@@ -189,9 +190,14 @@ function signedEvent({valid = true, timestamp, type = 'checkout.session.complete
   }));
   const unixTime = timestamp ?? Math.floor(now / 1000);
   const mac = createHmac('sha256', 'whsec_example').update(unixTime + '.').update(payload).digest('hex');
-  return Object.assign(Readable.from([payload]), {
-    method: 'POST', headers: {'stripe-signature': 't=' + unixTime + ',v1=' + (valid ? mac : 'bad')}
+  const req = Object.assign(Readable.from([payload]), {
+    method: 'POST', headers: {
+      'content-type': 'application/json',
+      'stripe-signature': 't=' + unixTime + ',v1=' + (valid ? mac : 'bad')
+    }
   });
+  Object.defineProperty(req, 'body', {get() { throw new Error('Premature JSON parsing'); }});
+  return req;
 }
 
 function mockWebhook({unpaid = false, busy = false} = {}) {
@@ -246,4 +252,35 @@ test('concurrent or retryable webhook processing never sends a second email', as
   const webhook = mockWebhook({busy: true});
   assert.equal(await webhook.handle(signedEvent()), 503);
   assert.equal(webhook.receipts.length, 0);
+});
+
+test('checkout reads only bounded JSON bytes from the shared API request', async () => {
+  const handler = checkoutHandler({env: {}, store: {}});
+  const run = async (chunks, headers) => {
+    const req = Object.assign(Readable.from(chunks), {method: 'POST', headers});
+    Object.defineProperty(req, 'body', {get() { throw new Error('Unexpected Vercel body getter'); }});
+    const res = response();
+    await handler(req, res);
+    return res.code;
+  };
+  const json = {'content-type': 'application/json; charset=utf-8'};
+  assert.equal(await run(['{"slug":', '"hsuhk-fin2001"}'], json), 503);
+  assert.equal(await run(['{"slug":'], json), 400);
+  assert.equal(await run(['[]'], json), 400);
+  assert.equal(await run(['{}'], {'content-type': 'text/plain'}), 415);
+  assert.equal(await run(['x'.repeat(4097)], json), 413);
+  assert.equal(await run(['{}'], {...json, 'content-length': '4097'}), 413);
+});
+
+test('both public payment routes reuse the invoice function within the function limit', () => {
+  const config = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url)));
+  const routes = ['past-paper-checkout', 'past-paper-webhook'];
+  for (const route of routes) {
+    assert.equal(config.rewrites.find((entry) => entry.source === '/api/' + route + '/')?.destination,
+      '/api/client-invoices/?_otcPaymentRoute=' + route);
+  }
+  const functions = readdirSync(new URL('../api/', import.meta.url)).filter((name) => name.endsWith('.js'));
+  assert.equal(functions.includes('client-invoices.js'), true);
+  assert.equal(functions.some((name) => routes.includes(name.slice(0, -3))), false);
+  assert.ok(functions.length <= 12);
 });
