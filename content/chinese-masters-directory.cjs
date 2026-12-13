@@ -78,5 +78,5 @@ html:root body.masters .cd .cd-search:focus{font-size:16px!important}
 html:root body.masters .cd :is(.cd-card,.cd-sec)[style*="display: none"]{display:none!important}
 @media(max-width:580px){.masters .next-part{display:block;float:none}.masters .cd .cd-search{margin-left:0}.masters .cd{padding-inline:12px}}
 </style>${first?compactStyles:''}`;
- return refine(pageShell({title:a.titleZh,current:'services',bodyClass:'professional-page masters',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+dir}).replace('</head>',css+'<link rel="stylesheet" href="/assets/masters-hero-type.css?v=20261213b"></head>'),a.path);
+ return refine(pageShell({title:a.titleZh,current:'services',bodyClass:'professional-page masters',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+dir}).replace('</head>',css+'<link rel="stylesheet" href="/assets/masters-hero-type.css?v=20261213c"></head>'),a.path);
 };

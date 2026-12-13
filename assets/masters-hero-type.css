@@ -10,7 +10,7 @@
 html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[data-hero-refined] .service-hero-layout {
   --ma-eyebrow: 26px;
   --ma-heading: 32px;
-  --ma-subtitle: 30px;
+  --ma-subtitle: 17px;
   --ma-intro: 16px;
   --ma-action: 15px;
   --ma-category: 23px;
@@ -31,7 +31,7 @@ html:root:root:root body.masters:is(body,#otc-compact-layout) .services-hero[dat
   @media (max-width:600px) {
     --ma-eyebrow: 17px;
     --ma-heading: 28px;
-    --ma-subtitle: 21px;
+    --ma-subtitle: 16px;
     --ma-intro: 15px;
     --ma-action: 13px;
     --ma-category: 18px;
