@@ -17,3 +17,5 @@ test('unsupported and out-of-range grade thresholds excluded',()=>{for(const fac
 test('out-of-range applicant grade requires review',()=>assert.equal(check({minimum:3,grade_scale:'gpa4'},{...p,grade:5},{criterion:'academic',qualification_country:'TW'})[0].status,'review_required'));
 test('no general academic threshold substituted for country rule',()=>assert.equal(check({minimum:3,grade_scale:'gpa4'},p,{criterion:'academic'}).length,0));
 test('no historical or mismatched country evidence',()=>{assert.equal(check(e.facts,p,{intake_year:2026}).length,0);assert.equal(check(e.facts,p,{qualification_country:'CN'}).length,0)});
+
+test('inconsistent IELTS result cannot satisfy numeric evidence',()=>{const r=check(e.facts,{...p,englishScore:8})[0];assert.equal(r.status,'review_required');assert.ok(r.missing.length);});
