@@ -42,3 +42,7 @@ test('verified awarding institution gate 6',async()=>{assert.throws(()=>validate
 
 import {ieltsScoresConsistent} from '../lib/education-engine.mjs';
 test('IELTS official rounding and inconsistent scores',()=>{assert.equal(ieltsScoresConsistent(6.5,5,[6.5,6.5,5,7]),true);assert.equal(ieltsScoresConsistent(6,null,[6.5,6.5,5.5,6]),true);assert.throws(()=>validateProfile({...p,englishScore:8,englishComponents:[7,7,6.5,6.5]}));assert.throws(()=>validateProfile({...p,englishScore:6,englishComponentMin:7}));assert.equal(validateProfile({...p,englishComponents:[7,7,6.5,6.5]}).englishScore,7);});
+
+import { intakeFee } from '../lib/education-engine.mjs';
+const feeFixture={"intake_year":2027,"fee_year":2027,"tuition":"15000.50","currency":"GBP"};
+for(const [i,[override,year,expected]] of [[{},2027,true],[{"fee_year":2026},2027,false],[{"fee_year":null},2027,false],[{"intake_year":2028},2027,false],[{"tuition":null},2027,false],[{"tuition":""},2027,false],[{"tuition":-1},2027,false],[{"currency":"gbp"},2027,false],[{"tuition":0},2027,true],[{},"2027",false],[{"tuition":"Infinity"},2027,false]].entries())test('intake fee evidence gate '+i,()=>{const result=intakeFee({...feeFixture,...override},year);assert.deepEqual(result,expected?{tuition:override.tuition??feeFixture.tuition,currency:'GBP',feeYear:year}:{tuition:null,currency:null,feeYear:null});});
