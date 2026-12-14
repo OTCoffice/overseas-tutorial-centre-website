@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {parsePscPage as parse} from '../lib/education-psc-coop.mjs';
+const f={"success":true,"result":{"total":7992,"records":[{"_id":1,"academic_level_area_of_study_e":"Bachelor's degree","program_of_study_e":"History","program_length_e":"4Year(s)","duration_of_term_e":null,"institution_name_e":"Example university","program_type_e":"CO-OP","specialization_e":null,"contact_email":"not retained"}]}};
+test('drops contacts',()=>assert.equal(Object.keys(parse(f,0,1)[0]).length,8));
+for(const [i,p] of [{...f,success:false},{success:true,result:{...f.result,total:7993}},{success:true,result:{...f.result,records:[]}},{success:true,result:{...f.result,records:[{...f.result.records[0],_id:2}]}},{success:true,result:{...f.result,records:[{...f.result.records[0],institution_name_e:''}]}}].entries())test('reject invalid '+i,()=>assert.throws(()=>parse(p,0,1)));
