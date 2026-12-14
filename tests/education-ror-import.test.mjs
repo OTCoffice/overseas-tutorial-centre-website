@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseRorEducation,rorBatches} from '../lib/education-ror-import.mjs';
+const fixture=(id,overrides={})=>({id:'https://ror.org/'+id,types:['education'],names:[{types:['ror_display'],value:'Example'}],locations:[{geonames_details:{country_code:'GB'}}],status:'active',...overrides});
+test('preserves active and inactive identities with primary country',()=>{const x=parseRorEducation([fixture('000000001'),fixture('000000002',{status:'inactive'})]);assert.equal(x.rows.length,2);assert.equal(x.rows[1].status,'inactive');});
+test('counts exclusions explicitly',()=>{const x=parseRorEducation([fixture('000000001'),fixture('000000002',{types:['company']}),fixture('000000003',{locations:[]})]);assert.deepEqual(x.excluded,{otherType:1,missingCountry:1});assert.equal(x.sourceCount,3);});
+test('duplicate identities fail before writes',()=>assert.throws(()=>parseRorEducation([fixture('000000001'),fixture('000000001')])));
+test('unknown status fails before writes',()=>assert.throws(()=>parseRorEducation([fixture('000000001',{status:'unknown'})])));
+test('missing display name fails before writes',()=>assert.throws(()=>parseRorEducation([fixture('000000001',{names:[]})])));
+test('batch size and tail',()=>{assert.deepEqual(rorBatches([1,2,3],2),[[1,2],[3]]);assert.throws(()=>rorBatches([1],0));assert.throws(()=>rorBatches([1],501));});
