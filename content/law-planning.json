@@ -2,9 +2,9 @@
  "path": "/zh/subject-planning/law/",
  "name": "法學留學",
  "titleZh": "法學留學｜英美加歐港澳新澳院校清單、LLM／JD 學費與雅思要求｜海外督導 OTC",
- "summaryZh": "法學留學院校清單：牛津、劍橋、LSE、UCL、KCL、哈佛、哥大、紐大、柏克萊、多倫多、萊頓、港大、中大、澳大、澳科大、新國大、墨大等 32 所大學的 LLB、LLM、JD、博士課程，含學費、成績、雅思托福要求與申請截止，另附英國、香港、紐約、新州律師資格官方入口。",
+ "summaryZh": "法學留學院校清單：牛津、劍橋、LSE、UCL、KCL、哈佛、哥大、紐大、柏克萊、多倫多、萊頓、港大、中大、澳大、澳科大、澳城大、新國大、墨大等 35 所大學的 LLB、LLM、JD、博士課程，含學費、成績、雅思托福要求與申請截止，另附英國、香港、紐約、新州律師資格官方入口。",
  "updated": "2026-12-14",
- "intro": "法學留學最要緊的是三件事：去哪個國家、讀哪所學校、讀 LLB、LLM 還是 JD。下面按地區列出 32 所大學，每所分本科、碩士（含 JD）、博士，寫明學費、成績和雅思要求；QS 指 QS 2027 世界大學綜合排名。法本升碩先看英國、香港一年制 LLM；想考美國律師看美國 LL.M.；非法本看香港、澳洲 JD；想中文授課、門檻低一點看澳門。學位不等於執業，「執業資格」頁籤列出各地律師資格的官方入口。以下為一般規劃，非個案錄取評估；核對 2026-12-14，以各校官網為準。",
+ "intro": "法學留學最要緊的是三件事：去哪個國家、讀哪所學校、讀 LLB、LLM 還是 JD。下面按地區列出 35 所大學，每所分本科、碩士（含 JD）、博士，寫明學費、成績和雅思要求；QS 指 QS 2027 世界大學綜合排名。法本升碩先看英國、香港一年制 LLM；想考美國律師看美國 LL.M.；非法本看香港、澳洲 JD；想中文授課、門檻低一點看澳門。學位不等於執業，「執業資格」頁籤列出各地律師資格的官方入口。以下為一般規劃，非個案錄取評估；核對 2026-12-14，以各校官網為準。",
  "sources": [
   [
    "牛津大學｜官方頁面",
@@ -189,14 +189,14 @@
   {
    "id": "hk",
    "label": "香港",
-   "desc": "香港大學、香港中文大學、香港城市大學",
+   "desc": "香港大學、香港中文大學、香港城市大學、香港教育大學、香港都會大學",
    "anchor": "sec-hk",
    "heroNote": "JD 接 PCLL"
   },
   {
    "id": "mo",
    "label": "澳門",
-   "desc": "澳門大學、澳門科技大學",
+   "desc": "澳門大學、澳門科技大學、澳門城市大學",
    "anchor": "sec-mo",
    "heroNote": "中文授課"
   },
@@ -240,7 +240,7 @@
    "執業資格"
   ],
   "title": "法學院校",
-  "subtitle": "按地區看 32 所大學：每所列出本科、碩士（含 JD）、博士課程，碩士寫明學費、成績和語言要求；用下方層級篩選只看某一層。",
+  "subtitle": "按地區看 35 所大學：每所列出本科、碩士（含 JD）、博士課程，碩士寫明學費、成績和語言要求；用下方層級篩選只看某一層。",
   "search": "搜尋 學校、LLM、JD、雅思",
   "tip": "學費、分數和截止日期以入學年度官網為準；註明「第三方」的數字請再核對。"
  },
@@ -661,7 +661,7 @@
    "亞洲院校",
    "香港大學",
    "香港",
-   "<p class=\"ap-en\">The University of Hong Kong (HKU)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB（4 年）</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（1 年）</span><small><b class=\"fee\">學費 HK$240,000（2026-27）</b></small><small>語言：雅思 7.0</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（2 年，非法本讀）</span><small><b class=\"fee\">學費 HK$314,000／年（2027-28）</b></small><small>語言：雅思 7.5（單項 6.5、寫作 7）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>JD 畢業可申 PCLL，走香港律師路線。</p>",
+   "<p class=\"ap-en\">The University of Hong Kong (HKU)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB（4 年）</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（1 年）</span><small><b class=\"fee\">學費 HK$240,000（2026-27）</b></small><small>語言：雅思 7.0</small><small>專修：綜合、普通法 MCL、公司與金融法、合規與監管、仲裁、科技與知識產權、人權法、中國法、海事法、競爭法</small><small>另有社會科學碩士－犯罪學（學費 HK$216,300，2027/28 暫定）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（2 年，非法本讀）</span><small><b class=\"fee\">學費 HK$314,000／年（2027-28）</b></small><small>語言：雅思 7.5（單項 6.5、寫作 7）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>JD 畢業可申 PCLL，走香港律師路線。</p>",
    {
     "group": "hk",
     "chips": [
@@ -679,7 +679,7 @@
    "亞洲院校",
    "香港中文大學",
    "香港",
-   "<p class=\"ap-en\">The Chinese University of Hong Kong (CUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span><small>語言：雅思 7.0；托福 100</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">普通法、中國商法、AI 法等 LLM（1 年）</span><small><b class=\"fee\">學費 HK$192,000（普通法，2026-27）</b></small><small>語言：雅思 6.5（法律史 LLM 頁）</small><small>2027-28 分三輪：1 月 31 日、2 月 28 日、4 月 9 日</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（24 個月）</span><small><b class=\"fee\">學費 HK$7,360／學分 × 72</b></small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span><small><b class=\"fee\">學費 HK$47,000（2026/27）</b></small></div></div></div>",
+   "<p class=\"ap-en\">The Chinese University of Hong Kong (CUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span><small>語言：雅思 7.0；托福 100</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">普通法、中國商法、AI 法等 LLM（1 年）</span><small><b class=\"fee\">學費 HK$192,000（普通法，2026-27）</b></small><small>語言：雅思 6.5（法律史 LLM 頁）</small><small>2027-28 分三輪：1 月 31 日、2 月 28 日、4 月 9 日</small><small>專修：普通法（含刑法原理）、國際經濟法、中國商法、人工智能法、能源與環境法、法律史；2027/28 學費 HK$211,200 全程；雅思 6.5</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（24 個月）</span><small><b class=\"fee\">學費 HK$7,360／學分 × 72</b></small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span><small><b class=\"fee\">學費 HK$47,000（2026/27）</b></small></div></div></div>",
    {
     "group": "hk",
     "chips": [
@@ -697,7 +697,7 @@
    "亞洲院校",
    "香港城市大學",
    "香港",
-   "<p class=\"ap-en\">City University of Hong Kong (CityUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（24 或 30 學分）</span><small><b class=\"fee\">學費 HK$8,600／學分（2027）</b></small><small>非本地截止：2027 年 4 月 30 日</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（72 學分）</span><small>語言：雅思 7（單項 6.5）</small><small>截止：2027 年 5 月 31 日</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>香港首個 JD；不少內地法官在此讀 LLM（學校官網）。</p>",
+   "<p class=\"ap-en\">City University of Hong Kong (CityUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（24 或 30 學分）</span><small><b class=\"fee\">學費 HK$8,600／學分（2027）</b></small><small>非本地截止：2027 年 4 月 30 日</small><small>專修：綜合、普通法、公司與金融法、國際經濟法、知識產權與科技法、海事與運輸法（內地法本不可選中國法與比較法）；雅思 6.5 或六級 520</small><small>另有仲裁及爭議解決法學碩士、應用社會科學文學碩士－犯罪學</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（72 學分）</span><small>語言：雅思 7（單項 6.5）</small><small>截止：2027 年 5 月 31 日</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>香港首個 JD；不少內地法官在此讀 LLM（學校官網）。</p>",
    {
     "group": "hk",
     "chips": [
@@ -713,9 +713,45 @@
   ],
   [
    "亞洲院校",
+   "香港教育大學",
+   "香港",
+   "<p class=\"ap-en\">The Education University of Hong Kong (EdUHK)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">數碼管治法學碩士（1 年，普通話為主）</span><small><b class=\"fee\">學費 HK$219,500 全程（2027/28 暫定）</b></small><small>內容：數據私隱、人工智能、網絡犯罪</small><small>成績：認可學士即可申請，有工作經驗優先</small><small>語言：課程頁未列統一雅思線，須交英文陳述</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士－國家安全法（1 年，英文）</span><small><b class=\"fee\">學費 HK$207,900 全程（2027/28 暫定）</b></small><small>語言：雅思 6／托福 80／六級 430</small></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>國家安全法教研中心開辦兩項法學碩士，須本人申請，或須面試（學校官網）。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "QS 綜合排名未列",
+     "香港"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nslerc.eduhk.hk/zht/study/prospective-students/academic-programmes/llmdg"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>法學碩士（數碼管治）／法學碩士（國家安全法）</b><br>兩項均一年全日制。數碼管治 2027/28 非本地生全程港幣 219,500（可調整），國家安全法 2027/28 暫定港幣 207,900。須兩份推薦報告及中英文個人陳述，入圍或須面試；校方要求申請人本人辦理。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "香港都會大學",
+   "香港",
+   "<p class=\"ap-en\">Hong Kong Metropolitan University (HKMU)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">社會科學碩士－犯罪學及社會政策研究（約 8 個月）</span><small><b class=\"fee\">學費 HK$121,800 全程（2027/28）</b></small><small>成績：認可學士或同等</small><small>語言：雅思 6／托福 79／六級 430</small></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>港澳刑事相關碩士中學費最低之一；授社會科學學位，非法學學位（學校官網）。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "QS 綜合排名未列",
+     "香港"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hkmu.edu.hk/as/programmes-courses/tpg/msscf/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>社會科學碩士（犯罪學及社會政策研究）</b><br>一般修讀期約 8 個月，以英語為主；2026/27 全程港幣 120,150，2027/28 全程港幣 121,800。適合想讀犯罪治理、刑事政策而不限法學學位者。舊中國商法法律碩士已停辦。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
    "澳門大學",
    "澳門",
-   "<p class=\"ap-en\">University of Macau (UM)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士（中文／葡文）</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士（中文授課，2 年）</span><small><b class=\"fee\">學費 以研究生院學費表為準</b></small><small>成績：法學院不設 GPA 2.3 最低線；中文法學碩士 2026/27 優先考慮 211、985 畢業生</small><small>語言：雅思 6（單項 5.5）／托福 80／六級 430</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士－國際商法（英文授課）</span><small>另有歐盟法、國際法及比較法（英文）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>2001 年起開辦中文法學碩士，分憲法與基本法、刑法、民法與知識產權法、國際商法四個專業（學校官網）。</p>",
+   "<p class=\"ap-en\">University of Macau (UM)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士（中文／葡文）</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">中文法學碩士（2 年）</span><small><b class=\"fee\">學費 MOP 174,000 全程（2026/27）</b></small><small>方向：刑法與刑事訴訟法、民法與知識產權法、憲法基本法與行政法、國際商法</small><small>成績：法學院不設 GPA 2.3 最低線；2026/27 優先考慮 211、985 畢業生</small><small>語言：雅思 6（單項 5.5）／托福 80／六級 430</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">英文法學碩士：國際商法；歐盟法、國際法及比較法</span><small><b class=\"fee\">學費 MOP 174,000 全程（2026/27）</b></small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">社會科學碩士－犯罪學與刑事司法（英主中輔）</span><small><b class=\"fee\">學費 MOP 174,000 全程（2026/27）</b></small><small>成績：校級 C+（百分制 70）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>2001 年起開辦中文法學碩士；2027/28 新設法律與科技法學碩士（學校官網）。</p>",
    {
     "group": "mo",
     "chips": [
@@ -726,14 +762,14 @@
      "label": "官方說明",
      "href": "https://grs.um.edu.mo/wp-content/uploads/Mainland-Master-Admission-Guidelines-26_27.pdf"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>法學碩士｜內地生入學章程 2026/2027</b><br>法學院碩士課程招收內地生；一般碩士要求本科 GPA 2.3（C+），法學課程不適用此最低線；法學院 2026/27 章程寫明中文法學碩士優先考慮 211、985 畢業生。英語：六級 430、托福 80、雅思 6（單項 5.5）其一。2026/27 輪次：第一輪至 2026 年 1 月 2 日，第二輪至 3 月 13 日；報名費澳門幣 250。學費見研究生院學費表。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>法學碩士｜內地生入學章程 2026/2027</b><br>中文法學碩士分四個方向，全日制 2 年；2026/27 學費全程澳門幣 174,000，分 4 期。一般碩士要求本科 GPA 2.3（C+），法學課程不適用此線；法學院 2026/27 寫明優先考慮 211、985 畢業生。英語：六級 430、托福 80、雅思 6（單項 5.5）其一。2026/27 輪次：第一輪至 2026 年 1 月 2 日，第二輪至 3 月 13 日；報名費澳門幣 250。另有葡文法學碩士及澳門法實務碩士，須葡語基礎。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
    }
   ],
   [
    "亞洲院校",
    "澳門科技大學",
    "澳門",
-   "<p class=\"ap-en\">Macau University of Science and Technology (MUST)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學學士</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士（2 年）</span><small><b class=\"fee\">首年學費 HK$130,000（2027/28）</b></small><small>成績、語言：官網未列明分數，逐課程確認</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法律碩士（2 年）</span><small><b class=\"fee\">首年學費 HK$130,000（2027/28）</b></small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>澳門最大的綜合大學，在校生逾 24,000 人（學校官網）。</p>",
+   "<p class=\"ap-en\">Macau University of Science and Technology (MUST)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學學士</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士（2 年，須法學學士）</span><small><b class=\"fee\">首年學費 HK$130,000（2027/28）</b></small><small>方向：刑法學、民商法、憲法與行政法、比較法、法理學</small><small>成績：未見固定均分線，內地生按通知筆試、面試</small><small>語言：法學院未列統一英語分數</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">刑事司法碩士、金融犯罪與監管碩士、國際仲裁碩士、國際經濟與商法碩士</span><small><b class=\"fee\">首年學費 HK$120,000（2027/28）</b></small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">人工智能法學碩士；法律碩士（限非法本）</span><small><b class=\"fee\">首年學費 HK$130,000（2027/28）</b></small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>澳門最大的綜合大學，在校生逾 24,000 人；研究生全校只可報一個志願（學校官網）。</p>",
    {
     "group": "mo",
     "chips": [
@@ -742,9 +778,27 @@
     ],
     "primary": {
      "label": "官方說明",
-     "href": "https://www.must.edu.mo/images/pdf/MasterFT_Non_Macao_residents.pdf"
+     "href": "https://fl.must.edu.mo/all/program/view/id-280.html"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>碩士學費表｜非澳門居民 2027/2028</b><br>法學碩士、法律碩士正常修讀 2 年，首年學費港幣 130,000（約澳門幣 134,095），每年分兩期繳交；學費每年約調整 5%。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>法學院碩士課程｜非澳門居民學費表 2027/2028</b><br>法學碩士、法律碩士、人工智能法學碩士首年港幣 130,000；刑事司法、金融犯罪與監管、國際仲裁、國際經濟與商法碩士首年港幣 120,000。均讀 2 年，每年分兩期繳交，學費每年約調 5%；另收港幣 10,000 可退保證金。刑法學方向必修刑法學、犯罪學、刑事政策學。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+   }
+  ],
+  [
+   "亞洲院校",
+   "澳門城市大學",
+   "澳門",
+   "<p class=\"ap-en\">City University of Macau (CityU Macau)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士（2 年，中英授課）</span><small><b class=\"fee\">學費 HK$125,000／年（2027/28）</b></small><small>課程含比較刑事法、比較民事法、憲法基本法、行政法、國際商法</small><small>成績：2027 屆應屆生免考研；往屆生須達當年全國碩士統考國家 A 類總分線</small><small>語言：簡章未列統一雅思線，中英文線上面試</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>法學院課程覆蓋比較刑事法與澳門、內地法比較研究（學校官網）。</p>",
+   {
+    "group": "mo",
+    "chips": [
+     "QS 2027 首次上榜（第三方）",
+     "澳門"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ado.cityu.edu.mo/en/list-26/57"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>2027 年內地研究生招生簡章</b><br>法學碩士正常修讀 2 年，2027/28 學費每年港幣 125,000，另收保證金港幣 10,000。2027 屆應屆本科生免考研申請；往屆生報法學須參加當年全國碩士統考，初試達國家 A 類總分線。綜合院校、成績及面試錄取。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
    }
   ],
   [
@@ -917,6 +971,6 @@
   ]
  ],
  "bodyHtml": "<section><h2>招生部服務</h2><p>OTC 協助選國家選校、核對成績與語言要求、撰寫個人陳述和推薦信、預填申請表、遞交申請及跟進錄取。英國（G5 除外）、澳洲、紐西蘭、愛爾蘭院校免費代辦；G5、香港頂尖院校、美國頂尖法學院等不付傭金的院校，按課程逐一確認收費，先免費評估。院校申請費、學費、LSAC 等第三方費用另計；錄取由院校決定。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"AF_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=法學留學諮詢\">電郵諮詢</a></div></section>",
- "shareImageZh": "/assets/social/law-planning-share-20261214.png",
- "socialImageVersion": "v=20261214-1"
+ "shareImageZh": "/assets/social/law-planning-share-20261214b.png",
+ "socialImageVersion": "v=20261214-2"
 }
