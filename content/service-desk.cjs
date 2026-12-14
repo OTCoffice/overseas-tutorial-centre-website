@@ -251,6 +251,7 @@ const groups=[
       ["學術會議","/services/academic-conferences-roundtables/","主題、講者、會議材料、成果與會後出版。"]
     ]],
     ["institutional-support","機構培訓",[
+      ["政府資助","/zh/services/grant-funding/","企業創新、科研及人才培訓資助官方入口與需求初評。"],
       ["市場進入","/services/institutional-market-entry/","市場定位、合作方梳理與服務資料準備。"],
       ["機構認證","/services/education-institution-accreditation-support/","認證準備、政策文件、師資資源與質量保障資料。"],
       ["高管培訓","/services/executive-education-training/","定制工作坊、雙語培訓與學習材料。"],
