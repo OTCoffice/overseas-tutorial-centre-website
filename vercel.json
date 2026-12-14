@@ -117,6 +117,14 @@
   "outputDirectory": "public",
   "rewrites": [
     {
+      "source": "/api/past-paper-checkout/",
+      "destination": "/api/client-invoices/?_otcPaymentRoute=past-paper-checkout"
+    },
+    {
+      "source": "/api/past-paper-webhook/",
+      "destination": "/api/client-invoices/?_otcPaymentRoute=past-paper-webhook"
+    },
+    {
       "source": "/api/client-account/",
       "destination": "/api/client-auth/?path=account"
     },

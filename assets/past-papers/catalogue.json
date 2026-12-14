@@ -1,0 +1,2375 @@
+{
+  "modules": [
+    {
+      "slug": "hsuhk-fin2001",
+      "module_code": "FIN2001",
+      "name_en": "Financial Management",
+      "name_zh": "財務管理",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=221&shortname=FIN2001",
+      "institution_slug": "hsuhk",
+      "institution_en": "The Hang Seng University of Hong Kong",
+      "institution_zh": "香港恒生大學",
+      "field_slug": "finance",
+      "field_en": "Finance",
+      "field_zh": "金融財務"
+    },
+    {
+      "slug": "hsuhk-acy2001",
+      "module_code": "ACY2001",
+      "name_en": "Financial Accounting",
+      "name_zh": "財務會計",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/?cid=659&shortname=ACY2001",
+      "institution_slug": "hsuhk",
+      "institution_en": "The Hang Seng University of Hong Kong",
+      "institution_zh": "香港恒生大學",
+      "field_slug": "accounting",
+      "field_en": "Accounting",
+      "field_zh": "會計學"
+    },
+    {
+      "slug": "hsuhk-fin3003",
+      "module_code": "FIN3003",
+      "name_en": "Principles of Investments",
+      "name_zh": "投資學原理",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=220&shortname=FIN3003",
+      "institution_slug": "hsuhk",
+      "institution_en": "The Hang Seng University of Hong Kong",
+      "institution_zh": "香港恒生大學",
+      "field_slug": "finance",
+      "field_en": "Finance",
+      "field_zh": "金融財務"
+    },
+    {
+      "slug": "hsuhk-fin3004",
+      "module_code": "FIN3004",
+      "name_en": "Corporate Finance",
+      "name_zh": "公司財務學",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=219&shortname=FIN3004",
+      "institution_slug": "hsuhk",
+      "institution_en": "The Hang Seng University of Hong Kong",
+      "institution_zh": "香港恒生大學",
+      "field_slug": "finance",
+      "field_en": "Finance",
+      "field_zh": "金融財務"
+    },
+    {
+      "slug": "hsuhk-fin3009",
+      "module_code": "FIN3009",
+      "name_en": "Financial Management for Journalism",
+      "name_zh": "財務管理（新聞）",
+      "syllabus_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/from-2016-17/?cid=2226&shortname=FIN3009",
+      "institution_slug": "hsuhk",
+      "institution_en": "The Hang Seng University of Hong Kong",
+      "institution_zh": "香港恒生大學",
+      "field_slug": "financial-journalism",
+      "field_en": "Financial Journalism",
+      "field_zh": "財經新聞"
+    },
+    {
+      "slug": "cambridge-discmath",
+      "module_code": "DiscMath",
+      "name_en": "Discrete Mathematics",
+      "name_zh": "離散數學",
+      "syllabus_url": "https://www.cl.cam.ac.uk/teaching/2627/DiscMath/",
+      "institution_slug": "cambridge",
+      "institution_en": "University of Cambridge",
+      "institution_zh": "劍橋大學",
+      "field_slug": "computer-science",
+      "field_en": "Computer Science",
+      "field_zh": "電腦科學"
+    },
+    {
+      "slug": "cambridge-introprob",
+      "module_code": "IntroProb",
+      "name_en": "Introduction to Probability",
+      "name_zh": "概率入門",
+      "syllabus_url": "https://www.cl.cam.ac.uk/teaching/2627/IntroProb/",
+      "institution_slug": "cambridge",
+      "institution_en": "University of Cambridge",
+      "institution_zh": "劍橋大學",
+      "field_slug": "computer-science",
+      "field_en": "Computer Science",
+      "field_zh": "電腦科學"
+    },
+    {
+      "slug": "durham-math1071",
+      "module_code": "MATH1071",
+      "name_en": "Linear Algebra I",
+      "name_zh": "線性代數 I",
+      "syllabus_url": "https://apps.dur.ac.uk/faculty.handbook/2026/UG/module/MATH1071",
+      "institution_slug": "durham",
+      "institution_en": "Durham University",
+      "institution_zh": "杜倫大學",
+      "field_slug": "mathematics",
+      "field_en": "Mathematics",
+      "field_zh": "數學"
+    },
+    {
+      "slug": "durham-math1597",
+      "module_code": "MATH1597",
+      "name_en": "Probability I",
+      "name_zh": "概率論 I",
+      "syllabus_url": "https://apps.dur.ac.uk/faculty.handbook/2026/UG/module/MATH1597",
+      "institution_slug": "durham",
+      "institution_en": "Durham University",
+      "institution_zh": "杜倫大學",
+      "field_slug": "mathematics",
+      "field_en": "Mathematics",
+      "field_zh": "數學"
+    },
+    {
+      "slug": "hkust-econ2103",
+      "module_code": "ECON2103",
+      "name_en": "Principles of Microeconomics",
+      "name_zh": "微觀經濟學原理",
+      "syllabus_url": "https://prog-crs.hkust.edu.hk/ugcourse/2026-27/ECON",
+      "institution_slug": "hkust",
+      "institution_en": "The Hong Kong University of Science and Technology",
+      "institution_zh": "香港科技大學",
+      "field_slug": "economics",
+      "field_en": "Economics",
+      "field_zh": "經濟學"
+    },
+    {
+      "slug": "hkust-math2411",
+      "module_code": "MATH2411",
+      "name_en": "Applied Statistics",
+      "name_zh": "應用統計學",
+      "syllabus_url": "https://prog-crs.hkust.edu.hk/ugcourse/2026-27/MATH",
+      "institution_slug": "hkust",
+      "institution_en": "The Hong Kong University of Science and Technology",
+      "institution_zh": "香港科技大學",
+      "field_slug": "statistics",
+      "field_en": "Statistics",
+      "field_zh": "統計學"
+    },
+    {
+      "slug": "polyu-eie2110",
+      "module_code": "EIE2110",
+      "name_en": "Basic Circuit Analysis and Electronics",
+      "name_zh": "基礎電路分析與電子學",
+      "syllabus_url": "https://www.polyu.edu.hk/eee/-/media/department/eee/content/study/subject-syllabi/eee-subject-syllabi/2025-11-ee-eie/eie2110_sdf_2025.pdf?hash=D8F3587DA6599038898674175CB14FAF&rev=4b1ece63b9a0470f969b219b72434a8d#page=1",
+      "institution_slug": "polyu",
+      "institution_en": "The Hong Kong Polytechnic University",
+      "institution_zh": "香港理工大學",
+      "field_slug": "electronics",
+      "field_en": "Electronic Engineering",
+      "field_zh": "電子工程"
+    },
+    {
+      "slug": "polyu-lgt3301",
+      "module_code": "LGT3301",
+      "name_en": "Logistics Technologies and Distribution Management",
+      "name_zh": "物流科技與配送管理",
+      "syllabus_url": "https://www.lms.polyu.edu.hk/subject-syllabi/ug/LGT3301.pdf#page=2",
+      "institution_slug": "polyu",
+      "institution_en": "The Hong Kong Polytechnic University",
+      "institution_zh": "香港理工大學",
+      "field_slug": "logistics",
+      "field_en": "Logistics and Supply Chain Management",
+      "field_zh": "物流與供應鏈管理"
+    }
+  ],
+  "questions": [
+    {
+      "id": "fin2001-annuity-due",
+      "slug": "hsuhk-fin2001",
+      "topic_en": "Annuity due and present-value comparison",
+      "topic_zh": "先付年金與現值比較",
+      "difficulty": "foundation",
+      "question_en": "A design studio can pay HK$65,000 today for four years of software access or pay HK$18,000 at the start of each of the four years, with the first instalment due today. Both plans provide identical access and have the same risk. Use a 6% effective annual discount rate and ignore tax. Calculate the present value of the instalments and state which plan the studio should choose and by how much in present-value terms.",
+      "question_zh": "一家設計工作室可在今天一次支付 HK$65,000，購買四年的軟件使用權，或在每年年初支付 HK$18,000，分四期付款，第一期今天到期。兩個方案提供相同的使用權，風險亦相同。有效年折現率為 6%，忽略稅項。計算分期付款的現值，指出應選哪個方案，並以現值表示兩者相差多少。",
+      "method_en": "Compare the plans at t = 0. Payments at the beginning of each year form an annuity due, so the first HK$18,000 payment needs no discounting.",
+      "method_zh": "把兩個方案折算到今天（t = 0）再比較。每年年初付款屬於先付年金，首筆 HK$18,000 今天支付，直接計入現值。",
+      "steps": [
+        {
+          "en": "Put the four instalments at t = 0, 1, 2 and 3. The HK$65,000 upfront payment is already at t = 0.",
+          "zh": "四期付款分別在 t = 0、1、2、3。一次付款的 HK$65,000 已在 t = 0。"
+        },
+        {
+          "en": "PV of instalments = 18,000 + 18,000/1.06 + 18,000/1.06² + 18,000/1.06³ = HK$66,114.22.",
+          "zh": "分期現值 = 18,000 + 18,000/1.06 + 18,000/1.06² + 18,000/1.06³ = HK$66,114.22。"
+        },
+        {
+          "en": "PV saving from paying upfront = 66,114.22 − 65,000 = HK$1,114.22. Round the final amounts to cents.",
+          "zh": "一次付清的現值節省額 = 66,114.22 − 65,000 = HK$1,114.22。最後才四捨五入至小數點後兩位。"
+        }
+      ],
+      "answer_en": "Choose the HK$65,000 upfront plan. Its present cost is HK$1,114.22 lower than the instalment plan's present cost of HK$66,114.22.",
+      "answer_zh": "應選擇 HK$65,000 的一次付款方案。分期付款現值為 HK$66,114.22，一次付款按現值可節省 HK$1,114.22。",
+      "error_en": "Placing all four payments at year-end gives a PV of HK$62,371.90 and wrongly makes instalments look cheaper. Put the first instalment at t = 0, then discount the remaining three.",
+      "error_zh": "把四期都當作年末付款會算出 HK$62,371.90，誤以為分期更便宜。應把首期列在 t = 0，再折現其餘三期。",
+      "check_en": "Check with the annuity formula: 18,000 × [1 − (1.06)⁻⁴] ÷ 0.06 × 1.06 = HK$66,114.22. The last factor moves every payment one year earlier.",
+      "check_zh": "用年金公式驗算：18,000 × [1 − (1.06)⁻⁴] ÷ 0.06 × 1.06 = HK$66,114.22。最後乘以 1.06，等於將每筆付款提前一年。",
+      "practice": {
+        "label_en": "PV of instalments",
+        "label_zh": "分期付款現值",
+        "value": 66114.22,
+        "decimals": 2,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "fin2001-dividend-growth",
+      "slug": "hsuhk-fin2001",
+      "topic_en": "Constant-growth dividend valuation",
+      "topic_zh": "固定股息增長估值",
+      "difficulty": "applied",
+      "question_en": "A listed distributor has just paid an annual dividend of HK$2.10 per share. From next year onward, dividends are expected to grow by 4.0% annually in perpetuity. Investors require a 9.5% annual return. The share trades ex-dividend at HK$38.50. Estimate today's value, say whether the share appears undervalued or overvalued under the model, and calculate the expected annual return implied by the market price if the dividend forecast holds.",
+      "question_zh": "一家上市分銷商剛派發每股 HK$2.10 的年度股息。預計從明年起，股息將永久每年增長 4.0%。投資者要求的年回報率為 9.5%，股票除息後市價為 HK$38.50。估算今天的每股價值，根據模型判斷股價偏低或偏高，並計算在股息預測成立時，市價所反映的預期年回報率。",
+      "method_en": "Use the Gordon growth model because dividends grow at a constant rate indefinitely and the required return exceeds growth. Value only the future dividends from the next payment onward.",
+      "method_zh": "股息預計永久按固定比率增長，而且所需回報率高於增長率，因此採用戈登增長模型。估值從下一次股息開始計算。",
+      "steps": [
+        {
+          "en": "The last dividend D₀ was HK$2.10 per share. The next dividend is D₁ = 2.10 × 1.04 = HK$2.184 per share.",
+          "zh": "剛派發的 D₀ 為每股 HK$2.10。下一次股息 D₁ = 2.10 × 1.04 = 每股 HK$2.184。"
+        },
+        {
+          "en": "Model value = D₁ ÷ (r − g) = 2.184 ÷ (0.095 − 0.04) = HK$39.71 per share to the nearest cent.",
+          "zh": "模型估值 = D₁ ÷ (r − g) = 2.184 ÷ (0.095 − 0.04) = 每股 HK$39.71，四捨五入至小數點後兩位。"
+        },
+        {
+          "en": "Return implied by the market price = D₁ ÷ market price + g = 2.184 ÷ 38.50 + 0.04 = 9.67% per year.",
+          "zh": "市價所反映的回報率 = D₁ ÷ 市價 + g = 2.184 ÷ 38.50 + 0.04 = 年率 9.67%。"
+        }
+      ],
+      "answer_en": "The model values the share at HK$39.71, above its HK$38.50 market price, so the share appears undervalued under the stated assumptions. At the market price the implied annual return is 9.67%, above the 9.50% required return.",
+      "answer_zh": "模型估值為每股 HK$39.71，高於市價 HK$38.50，因此在題設假設下，股價偏低。按目前市價計算，預期年回報率為 9.67%，高於所需回報率 9.50%。",
+      "error_en": "Using D₀ in the numerator produces HK$38.18 and reverses the valuation conclusion. D₀ has been paid already, so use the next dividend D₁ and keep all its decimals until the final result.",
+      "error_zh": "把 D₀ 放入分子會得出 HK$38.18，令估值結論反轉。D₀ 已經派發，分子應用下一次股息 D₁，並保留小數至最後一步。",
+      "check_en": "At the unrounded model price of HK$39.70909…, the forward dividend yield is 5.50%. Add 4.0% growth and the total is the required 9.50%.",
+      "check_zh": "用未四捨五入的估值 HK$39.70909… 驗算，下一年股息收益率是 5.50%。加上 4.0% 增長率，合計等於所需回報率 9.50%。",
+      "practice": {
+        "label_en": "Implied annual return",
+        "label_zh": "市價所反映的預期年回報率",
+        "value": 9.67,
+        "decimals": 2,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "fin2001-financing-forecast",
+      "slug": "hsuhk-fin2001",
+      "topic_en": "Sales forecast and external financing needed",
+      "topic_zh": "銷售預測與外部融資需求",
+      "difficulty": "applied",
+      "question_en": "A food wholesaler's current annual sales are HK$2,250,000, with operating assets of HK$1,462,500 and trade payables of HK$337,500. Both balances rise in direct proportion to sales. Next year's projected sales are HK$2,700,000. The net profit margin is 10% and the company pays half of its profit as cash dividends. Assume no other spontaneous liabilities, no new planned funding and no financing effect on profit. Estimate the additional external financing needed next year. Then find the highest sales level and growth rate the company could support without raising additional external funds under these same assumptions.",
+      "question_zh": "一家食品批發商的本年銷售額為 HK$2,250,000，營運資產為 HK$1,462,500，應付賬款為 HK$337,500。兩項結餘均與銷售額按比例增加。預計明年銷售額為 HK$2,700,000。淨利潤率為 10%，公司把一半利潤用於派發現金股息。假設沒有其他隨銷售自動增加的負債，沒有已安排的新資金，融資亦不影響利潤。估算明年須額外籌集的外部融資，再求相同假設下毋須新增外部資金所能支持的最高銷售額及其增長率。",
+      "method_en": "Use a percentage-of-sales forecast. Additional operating assets raise funding needs, while additional trade payables and new retained earnings supply funding. Set the remaining funding requirement to zero to find the sales ceiling.",
+      "method_zh": "採用銷售百分比預測法。營運資產增加會帶來資金需求，應付賬款及留存盈利增加則提供資金。把剩餘資金需求設為零，便可反推銷售額上限。",
+      "steps": [
+        {
+          "en": "Operating assets are 1,462,500 ÷ 2,250,000 = 65% of sales. Trade payables are 337,500 ÷ 2,250,000 = 15%. The forecast sales increase is HK$450,000.",
+          "zh": "營運資產佔銷售額 1,462,500 ÷ 2,250,000 = 65%，應付賬款佔 337,500 ÷ 2,250,000 = 15%。預計銷售額增加 HK$450,000。"
+        },
+        {
+          "en": "Additional assets = 0.65 × 450,000 = HK$292,500. Additional trade payables = 0.15 × 450,000 = HK$67,500. New retained earnings = 2,700,000 × 0.10 × 0.50 = HK$135,000.",
+          "zh": "營運資產增加 = 0.65 × 450,000 = HK$292,500。應付賬款增加 = 0.15 × 450,000 = HK$67,500。新增留存盈利 = 2,700,000 × 0.10 × 0.50 = HK$135,000。"
+        },
+        {
+          "en": "External financing needed = 292,500 − 67,500 − 135,000 = HK$90,000.",
+          "zh": "所需外部融資 = 292,500 − 67,500 − 135,000 = HK$90,000。"
+        },
+        {
+          "en": "Let S be next year's sales. The funding gap is (0.65 − 0.15) × (S − 2,250,000) − 0.05S. At zero, 0.45S = 1,125,000, so S = HK$2,500,000. Growth = 2,500,000 ÷ 2,250,000 − 1 = 11.11%. The gap rises by HK$0.45 per extra HK$1 of sales, so this is the ceiling without new external funds.",
+          "zh": "設明年銷售額為 S。資金缺口為 (0.65 − 0.15) × (S − 2,250,000) − 0.05S。設缺口為零，得 0.45S = 1,125,000，所以 S = HK$2,500,000。增長率 = 2,500,000 ÷ 2,250,000 − 1 = 11.11%。每再多 HK$1 銷售額，缺口就增加 HK$0.45，因此這是毋須新增外部資金的銷售額上限。"
+        }
+      ],
+      "answer_en": "Projected sales of HK$2,700,000 require HK$90,000 in new external funding. Without that funding, the business can support annual sales up to HK$2,500,000, or about 11.11% growth, under the stated assumptions.",
+      "answer_zh": "若按預測達到 HK$2,700,000 銷售額，公司須新增 HK$90,000 外部資金。在題設假設下，毋須新增外部資金的銷售額上限為 HK$2,500,000，約等於 11.11% 增長。",
+      "error_en": "Treating all HK$270,000 of forecast profit as retained earnings ignores dividends and wrongly shows a HK$45,000 funding surplus. Apply the 50% retention rate to forecast profit before deducting internal funds.",
+      "error_zh": "把預計利潤 HK$270,000 全數列為留存盈利，等於漏計已派股息，會誤算為資金盈餘 HK$45,000。先把預計利潤乘以 50% 留存比率，再從資金需求扣除。",
+      "check_en": "At sales of HK$2,500,000, the sales increase is HK$250,000. The extra operating assets net of trade payables require 0.50 × 250,000 = HK$125,000, exactly matched by 0.05 × 2,500,000 = HK$125,000 of new retained earnings.",
+      "check_zh": "當銷售額達 HK$2,500,000，銷售增加 HK$250,000。扣除應付賬款增加後，新增營運資產需要 0.50 × 250,000 = HK$125,000，正好等於新增留存盈利 0.05 × 2,500,000 = HK$125,000。",
+      "practice": {
+        "label_en": "External financing needed",
+        "label_zh": "所需外部融資",
+        "value": 90000,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "acy2001-accruals",
+      "slug": "hsuhk-acy2001",
+      "topic_en": "Accruals and revenue received in advance",
+      "topic_zh": "應計費用及預收收入",
+      "difficulty": "foundation",
+      "question_en": "A photography studio received HK$18,000 on 1 December for three sessions of equal value scheduled for December, January and February. It credited the full receipt to a contract liability. By 31 December it had delivered the first session and incurred HK$2,200 of assistant wages, which will be paid in January and have not been recorded. Prepare the 31 December adjusting entries and give the December profit contribution and closing liabilities from these transactions. Ignore tax and other costs.",
+      "question_zh": "一家攝影工作室於 12 月 1 日收取 HK$18,000，安排在 12 月、1 月及 2 月各提供一次等值的拍攝服務。收款時，該筆金額全數貸記合約負債。截至 12 月 31 日，工作室已完成第一次拍攝，並產生 HK$2,200 助理工資，該工資將於 1 月支付，尚未入賬。編製 12 月 31 日的調整分錄，並列出這些交易帶來的 12 月利潤及期末負債。忽略稅項及其他成本。",
+      "method_en": "Recognise revenue as sessions are delivered and wages when the assistant does the work. Keep undelivered services and unpaid wages as separate liabilities.",
+      "method_zh": "完成拍攝服務時確認收入，助理提供服務時確認工資費用。尚未完成的服務及未支付的工資，分別列為負債。",
+      "steps": [
+        {
+          "en": "December service revenue = 18,000 ÷ 3 = HK$6,000. Debit contract liability HK$6,000 and credit service revenue HK$6,000.",
+          "zh": "12 月服務收入 = 18,000 ÷ 3 = HK$6,000。借記合約負債 HK$6,000，貸記服務收入 HK$6,000。"
+        },
+        {
+          "en": "Debit wages expense HK$2,200 and credit wages payable HK$2,200.",
+          "zh": "借記工資費用 HK$2,200，貸記應付工資 HK$2,200。"
+        },
+        {
+          "en": "December profit contribution = 6,000 − 2,200 = HK$3,800. Closing contract liability = 18,000 − 6,000 = HK$12,000. Add wages payable of HK$2,200 to get total liabilities of HK$14,200.",
+          "zh": "12 月利潤 = 6,000 − 2,200 = HK$3,800。期末合約負債 = 18,000 − 6,000 = HK$12,000，加上應付工資 HK$2,200，負債合計 HK$14,200。"
+        }
+      ],
+      "answer_en": "Recognise HK$6,000 of service revenue and HK$2,200 of wages expense, giving HK$3,800 of December profit. Closing liabilities are HK$12,000 for undelivered sessions and HK$2,200 for unpaid wages.",
+      "answer_zh": "12 月確認服務收入 HK$6,000 及工資費用 HK$2,200，利潤為 HK$3,800。期末有 HK$12,000 尚未提供服務的合約負債及 HK$2,200 應付工資。",
+      "error_en": "Recognising all the cash received as December revenue overstates December profit by HK$12,000. Release only the amount allocated to the completed session.",
+      "error_zh": "若把整筆收款都確認為 12 月收入，當月利潤會高估 HK$12,000。只將已完成一節拍攝所分配的金額轉為收入。",
+      "check_en": "For these transactions alone, December cash rises by HK$18,000, which equals the HK$14,200 rise in liabilities plus HK$3,800 of profit.",
+      "check_zh": "只看這些交易，12 月現金增加 HK$18,000，正好等於新增負債 HK$14,200 加利潤 HK$3,800。",
+      "practice": {
+        "label_en": "December profit contribution",
+        "label_zh": "12 月利潤貢獻",
+        "value": 3800,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "fin3003-portfolio-risk",
+      "slug": "hsuhk-fin3003",
+      "topic_en": "Two-asset portfolio risk and return",
+      "topic_zh": "雙資產投資組合的風險與回報",
+      "difficulty": "applied",
+      "question_en": "An investor holds 60% in fund A and 40% in fund B. Their expected annual returns are 10% and 5%, and their annual return standard deviations are 20% and 10%, respectively. The correlation is −0.25. Calculate the portfolio's expected return and standard deviation. How would its standard deviation change if correlation were +1, with everything else unchanged?",
+      "question_zh": "投資者把 60% 資金投於基金 A，40% 投於基金 B。兩者的預期年回報率分別為 10% 和 5%，年度回報的標準差分別為 20% 和 10%，相關係數為 −0.25。求組合的預期回報率和標準差。若其他條件相同，相關係數改為 +1，組合標準差會如何變化？",
+      "method_en": "Weight expected returns directly. To measure risk, calculate variance with the correlation term and take its square root.",
+      "method_zh": "預期回報率可直接加權平均。衡量風險時，先計入相關係數求方差，再取平方根。",
+      "steps": [
+        {
+          "en": "Expected return = 0.60 × 10% + 0.40 × 5% = 8.00%.",
+          "zh": "預期回報率 = 0.60 × 10% + 0.40 × 5% = 8.00%。"
+        },
+        {
+          "en": "Variance = (0.60 × 0.20)² + (0.40 × 0.10)² + 2 × 0.60 × 0.40 × 0.20 × 0.10 × (−0.25) = 0.0136. Standard deviation = √0.0136 = 11.66%.",
+          "zh": "方差 = (0.60 × 0.20)² + (0.40 × 0.10)² + 2 × 0.60 × 0.40 × 0.20 × 0.10 × (−0.25) = 0.0136。標準差 = √0.0136 = 11.66%。"
+        },
+        {
+          "en": "At correlation +1, standard deviation = 0.60 × 20% + 0.40 × 10% = 16.00%. Expected return stays at 8.00%.",
+          "zh": "相關係數為 +1 時，標準差 = 0.60 × 20% + 0.40 × 10% = 16.00%。預期回報率仍為 8.00%。"
+        }
+      ],
+      "answer_en": "Expected annual return is 8.00%. At correlation +1, standard deviation rises from 11.66% to 16.00%, the weighted average of the two funds' standard deviations.",
+      "answer_zh": "預期年回報率為 8.00%。若相關係數升至 +1，標準差由 11.66% 升至 16.00%，也就是兩隻基金標準差的加權平均值。",
+      "error_en": "Taking the weighted average of the two standard deviations gives 16.00% and overstates risk at −0.25 correlation. Use the covariance term before taking the square root.",
+      "error_zh": "直接加權平均兩個標準差會算出 16.00%，高估相關係數為 −0.25 時的風險。應先把協方差項納入方差，再取平方根。",
+      "check_en": "At zero correlation, variance is 0.0160, giving 12.65%. The −0.25 case should be lower and the +1 case higher.",
+      "check_zh": "相關係數為零時，方差是 0.0160，標準差為 12.65%。相關係數 −0.25 時應較低，+1 時應較高。",
+      "practice": {
+        "label_en": "Standard deviation at correlation −0.25",
+        "label_zh": "相關係數為 −0.25 時的標準差",
+        "value": 11.66,
+        "decimals": 2,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "fin3004-capital-structure",
+      "slug": "hsuhk-fin3004",
+      "topic_en": "Debt versus equity and EBIT–EPS break-even",
+      "topic_zh": "債務與股權融資及 EBIT–EPS 平衡點",
+      "difficulty": "applied",
+      "question_en": "A screen-printing company with 200,000 shares and no existing debt needs HK$4 million. It can borrow at 6% annual interest or issue 100,000 new shares at HK$40 each. Assume a 20% tax rate, no issue costs and full-year financing. Calculate annual EPS under each plan at EBIT of HK$900,000. Find the EBIT at which the plans produce the same EPS and explain one risk of choosing debt.",
+      "question_zh": "一家絲網印刷公司現有 200,000 股，沒有債務，需籌集 HK$4,000,000。公司可按年利率 6% 借款，或以每股 HK$40 發行 100,000 股新股。假設稅率為 20%、沒有發行費用，融資安排適用全年。當息稅前盈利（EBIT）為 HK$900,000 時，求兩種方案的全年每股盈利（EPS）。再求兩者 EPS 相同時的 EBIT，並說明選擇借款的一項風險。",
+      "method_en": "For each plan, deduct interest from EBIT, apply tax, then divide by post-financing shares. Equate the two EPS expressions to locate the break-even EBIT.",
+      "method_zh": "各方案先從 EBIT 扣除利息，再扣稅並除以融資後的股數。把兩個 EPS 算式設為相等，便可反推平衡點。",
+      "steps": [
+        {
+          "en": "Debt interest = HK$4,000,000 × 6% = HK$240,000. Debt EPS = (900,000 − 240,000) × 0.80 ÷ 200,000 = HK$2.64.",
+          "zh": "借款利息 = HK$4,000,000 × 6% = HK$240,000。借款方案 EPS = (900,000 − 240,000) × 0.80 ÷ 200,000 = HK$2.64。"
+        },
+        {
+          "en": "The share issue increases the total to 300,000 shares. Equity EPS = 900,000 × 0.80 ÷ 300,000 = HK$2.40.",
+          "zh": "發行新股後共有 300,000 股。股權融資方案 EPS = 900,000 × 0.80 ÷ 300,000 = HK$2.40。"
+        },
+        {
+          "en": "Let E be break-even EBIT. Set (E − 240,000) × 0.80 ÷ 200,000 = E × 0.80 ÷ 300,000. Cancelling the common tax factor gives 3(E − 240,000) = 2E, so E = HK$720,000.",
+          "zh": "設平衡點 EBIT 為 E。令 (E − 240,000) × 0.80 ÷ 200,000 = E × 0.80 ÷ 300,000。消去相同的稅後因子，得 3(E − 240,000) = 2E，所以 E = HK$720,000。"
+        }
+      ],
+      "answer_en": "At EBIT of HK$900,000, debt yields EPS of HK$2.64 compared with HK$2.40 for equity. Break-even EBIT is HK$720,000. Interest remains due even if EBIT falls, and below the break-even EBIT the debt plan produces lower EPS.",
+      "answer_zh": "EBIT 為 HK$900,000 時，借款的 EPS 為 HK$2.64，高於發股的 HK$2.40。平衡點 EBIT 為 HK$720,000。即使 EBIT 下跌，利息仍須支付。若 EBIT 低於平衡點，借款方案的 EPS 較低。",
+      "error_en": "Leaving the share count at 200,000 after the issue gives equity EPS of HK$3.60 and reverses the comparison. Use a separate share count for each financing plan.",
+      "error_zh": "發行新股後仍用 200,000 股計算，會將股權融資 EPS 誤算為 HK$3.60，令比較結果反轉。應按每個融資方案分別列出股數。",
+      "check_en": "At HK$720,000 EBIT, debt EPS = 480,000 × 0.80 ÷ 200,000 and equity EPS = 720,000 × 0.80 ÷ 300,000. Both give HK$1.92.",
+      "check_zh": "代入 EBIT HK$720,000，借款 EPS = 480,000 × 0.80 ÷ 200,000，發股 EPS = 720,000 × 0.80 ÷ 300,000，兩者均為 HK$1.92。",
+      "practice": {
+        "label_en": "Break-even EBIT",
+        "label_zh": "平衡點 EBIT",
+        "value": 720000,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "fin3009-earnings-news-lead",
+      "slug": "hsuhk-fin3009",
+      "topic_en": "Interpreting earnings for a business news lead",
+      "topic_zh": "解讀盈利數字及撰寫財經新聞導語",
+      "difficulty": "applied",
+      "question_en": "A bicycle retailer's annual release says ‘Profit rises 50%.’ Revenue rose from HK$50 million to HK$60 million and net profit from HK$6 million to HK$9 million. This year's profit includes a HK$4 million after-tax one-off gain from selling a shop. Last year had no comparable item. Operating cash flow fell from HK$7 million to HK$3 million. Calculate the percentage changes in revenue, reported profit, profit excluding the gain and operating cash flow. Write one balanced news lead using the key figures.",
+      "question_zh": "一家單車零售商的年度業績新聞稿宣稱「盈利上升 50%」。營業收入由 HK$50,000,000 增至 HK$60,000,000，淨利潤由 HK$6,000,000 增至 HK$9,000,000。今年淨利潤包括出售一間店舖所得的 HK$4,000,000 一次性稅後收益，去年沒有同類項目。經營活動現金流由 HK$7,000,000 降至 HK$3,000,000。計算營業收入、已公佈淨利潤、剔除一次性收益後的淨利潤及經營活動現金流的變幅，並用主要數字寫一句平衡的新聞導語。",
+      "method_en": "Compare like with like using last year as the base. Keep reported profit, profit excluding the disclosed gain and operating cash flow clearly labelled.",
+      "method_zh": "以去年為基期，在相同口徑下比較。清楚區分已公佈淨利潤、扣除已披露收益後的淨利潤，以及經營活動現金流。",
+      "steps": [
+        {
+          "en": "Revenue change = (60 − 50) ÷ 50 = +20.00%. Reported profit change = (9 − 6) ÷ 6 = +50.00%.",
+          "zh": "營業收入變幅 = (60 − 50) ÷ 50 = +20.00%。已公佈淨利潤變幅 = (9 − 6) ÷ 6 = +50.00%。"
+        },
+        {
+          "en": "Excluding the after-tax gain, profit was HK$9m − HK$4m = HK$5m. Its change against last year's HK$6m is (5 − 6) ÷ 6 = −16.67%.",
+          "zh": "剔除稅後收益的淨利潤 = 900 萬 − 400 萬 = HK$5,000,000。相比去年 HK$6,000,000，變幅為 (5 − 6) ÷ 6 = −16.67%。"
+        },
+        {
+          "en": "Operating cash flow change = (3 − 7) ÷ 7 = −57.14%. State the property gain separately and avoid inferring the cause of the cash-flow fall from these figures alone.",
+          "zh": "經營活動現金流變幅 = (3 − 7) ÷ 7 = −57.14%。應交代出售店舖的收益，並避免單憑這些數字推斷現金流下跌的原因。"
+        }
+      ],
+      "answer_en": "Revenue rose 20.00% and reported profit rose 50.00%. Profit excluding the gain fell 16.67% and operating cash flow fell 57.14%.\n\nThe bicycle retailer's net profit rose 50% to HK$9 million, including a HK$4 million one-off gain on the sale of a shop, but profit fell 16.67% excluding the gain and operating cash flow dropped 57.14%.",
+      "answer_zh": "變幅為營業收入 +20.00%、已公佈淨利潤 +50.00%、剔除收益後的淨利潤 −16.67%、經營活動現金流 −57.14%。\n\n示範導語為「這家單車零售商公布淨利潤上升 50% 至 900 萬港元，當中包括出售店舖所得的 400 萬港元一次性收益，剔除該收益後的淨利潤卻下跌 16.67%，同期經營活動現金流亦減少 57.14%。」",
+      "error_en": "Calling the 50% rise an improvement in recurring trading overstates the earnings picture. Reconcile reported profit to profit excluding the gain and retain the separate cash-flow figure.",
+      "error_zh": "把盈利上升 50% 寫成日常業務盈利改善，會令人高估業績。先把已公佈淨利潤還原為剔除一次性收益後的數字，再另行交代現金流。",
+      "check_en": "The HK$1m decline in profit excluding the gain plus the HK$4m one-off gain equals the reported HK$3m rise in profit.",
+      "check_zh": "核對已公佈淨利潤增加的 300 萬港元。剔除該收益後的淨利潤減少 100 萬港元，加上 400 萬港元一次性收益，合計增加 300 萬港元。",
+      "practice": {
+        "label_en": "Change in profit excluding the gain (include the sign)",
+        "label_zh": "剔除一次性收益後的盈利變幅（須列明正負號）",
+        "value": -16.67,
+        "decimals": 2,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "cambridge-discmath-onto-assignments",
+      "slug": "cambridge-discmath",
+      "topic_en": "Counting surjections by inclusion–exclusion",
+      "topic_zh": "用容斥原理計算滿射數目",
+      "difficulty": "applied",
+      "question_en": "A scheduler assigns six distinct rendering jobs to three labelled computers. Each job goes to exactly one computer and every computer must receive at least one job. The order of jobs on a computer does not matter. How many assignments are possible? Explain why a correction is needed after subtracting the assignments that leave a computer idle.",
+      "question_zh": "排程程式把六項不同的圖像渲染工作分配給三部有不同編號的電腦。每項工作只交給一部電腦，每部電腦至少要有一項工作。同一部電腦的工作次序不影響分配。有多少種分配方法？解釋為何扣除有電腦閒置的情況後還要修正。",
+      "method_en": "An assignment is a function from the jobs to the computers. Using every computer makes the function surjective. Apply inclusion–exclusion because the sets of assignments that leave particular computers idle overlap.",
+      "method_zh": "每個分配都是從工作集合到電腦集合的函數。每部電腦都有工作，表示這個函數是滿射。由於不同電腦閒置的情況可以重疊，應用容斥原理計算。",
+      "steps": [
+        {
+          "en": "Without the minimum workload, each of the six jobs has three choices. There are 3⁶ = 729 assignments.",
+          "zh": "先不設最低工作量。六項工作各有三個選擇，共有 3⁶ = 729 種分配。"
+        },
+        {
+          "en": "For each specified idle computer, all jobs go to the other two, giving 2⁶ = 64 assignments. Subtracting for all three leaves 729 − 3 × 64 = 537.",
+          "zh": "指定一部電腦閒置時，每項工作可交給其餘兩部中的任一部，共有 2⁶ = 64 種分配。對三部電腦分別扣除，暫得 729 − 3 × 64 = 537。"
+        },
+        {
+          "en": "For each of the three pairs of idle computers, all jobs go to the remaining computer. Add these three assignments back once. All three cannot be idle, so the count is 537 + 3 = 540.",
+          "zh": "兩部電腦同時閒置有三種配對，每種配對都只有一種分配，即所有工作交給餘下一部。把這三種分配各加回一次。三部不可能同時閒置，故共有 537 + 3 = 540 種。"
+        }
+      ],
+      "answer_en": "There are 540 assignments. Each assignment using only one computer was subtracted twice, so adding it back once removes it exactly once overall.",
+      "answer_zh": "共有 540 種分配。只用一部電腦的分配各被扣除了兩次，加回一次後，整體上便剛好扣除一次。",
+      "error_en": "Stopping at 537 undercounts by three. Trace the assignment with all jobs on A. It is subtracted both when B is idle and when C is idle.",
+      "error_zh": "若在 537 停下，便少算三種。試看把所有工作交給 A 的分配。扣除 B 閒置及 C 閒置的情況時，各扣了它一次。",
+      "check_en": "Count by workloads instead. The patterns (4,1,1), (3,2,1) and (2,2,2) give 3 × 30 = 90, 6 × 60 = 360 and 90 assignments respectively. Their sum is 540.",
+      "check_zh": "改按工作量驗算。三種分布 (4,1,1)、(3,2,1) 和 (2,2,2) 分別有 3 × 30 = 90、6 × 60 = 360 和 90 種分配，合共 540 種。",
+      "practice": {
+        "label_en": "Valid assignments",
+        "label_zh": "符合條件的分配方法數目",
+        "value": 540,
+        "decimals": 0,
+        "unit": "ways"
+      }
+    },
+    {
+      "id": "cambridge-introprob-repeat-attempt",
+      "slug": "cambridge-introprob",
+      "topic_en": "Conditional probability on a second attempt",
+      "topic_zh": "第二次嘗試的條件概率",
+      "difficulty": "applied",
+      "question_en": "A print job is routed to printer A with probability 0.60 and to B with probability 0.40. It is printed twice on the same printer. Given the printer, attempts succeed or fail independently. Each attempt fails with probability 0.10 on A or 0.30 on B. Given that the first attempt failed, find the probability that B was selected and the probability that the second attempt fails. Give both as percentages to two decimal places.",
+      "question_zh": "一項列印工作有 0.60 的概率交給 A 機，0.40 的概率交給 B 機。選定後，在同一部機器上列印兩次。給定所選機器後，兩次列印的成敗互相獨立。每次列印的失敗概率在 A 機為 0.10，在 B 機為 0.30。已知第一次失敗，求選中 B 機的概率和第二次失敗的概率。兩個答案均以百分比表示，保留小數點後兩位。",
+      "method_en": "The first failure changes the probabilities of which printer was used. Apply Bayes’ rule to update the printer weights, then use those weights for the second attempt.",
+      "method_zh": "第一次失敗改變了我們對所選機器的判斷。先用貝葉斯定理更新兩部機器的概率權重，再以新權重計算第二次失敗的概率。",
+      "steps": [
+        {
+          "en": "Let F₁ and F₂ denote failure on the first and second attempts. P(F₁) = 0.60 × 0.10 + 0.40 × 0.30 = 0.18.",
+          "zh": "以 F₁ 和 F₂ 分別表示第一次和第二次失敗。P(F₁) = 0.60 × 0.10 + 0.40 × 0.30 = 0.18。"
+        },
+        {
+          "en": "P(B | F₁) = 0.40 × 0.30 ÷ 0.18 = 2/3 ≈ 66.67%. The remaining weight on A is 1/3.",
+          "zh": "P(B | F₁) = 0.40 × 0.30 ÷ 0.18 = 2/3 ≈ 66.67%。A 機的權重為餘下的 1/3。"
+        },
+        {
+          "en": "Given the printer, the failure rate is unchanged. P(F₂ | F₁) = (1/3) × 0.10 + (2/3) × 0.30 = 7/30 ≈ 23.33%.",
+          "zh": "給定機器後，失敗率不變。P(F₂ | F₁) = (1/3) × 0.10 + (2/3) × 0.30 = 7/30 ≈ 23.33%。"
+        }
+      ],
+      "answer_en": "After the first failure, the probability that B was used is 66.67%. The second attempt has a 23.33% chance of failure.",
+      "answer_zh": "已知第一次失敗，選中 B 機的概率為 66.67%，第二次失敗的概率為 23.33%。",
+      "error_en": "Using the original weights gives 18.00% for the second failure, an underestimate of 5.33 percentage points. Independence holds conditional on the printer. Both attempts share the same unknown printer.",
+      "error_zh": "沿用原有權重會得出第二次失敗的概率為 18.00%，低估了 5.33 個百分點。獨立性以給定機器為條件，兩次列印用的是同一部未知的機器。",
+      "check_en": "Compute both failures together. P(F₁ ∩ F₂) = 0.60 × 0.10² + 0.40 × 0.30² = 0.042. Dividing by 0.18 gives 23.33% after rounding.",
+      "check_zh": "先計算兩次均失敗的概率。P(F₁ ∩ F₂) = 0.60 × 0.10² + 0.40 × 0.30² = 0.042。再除以 0.18，四捨五入後得 23.33%。",
+      "practice": {
+        "label_en": "Second failure given first failure",
+        "label_zh": "已知首次失敗時第二次失敗的概率",
+        "value": 23.33,
+        "decimals": 2,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "durham-math1071-eigenbasis",
+      "slug": "durham-math1071",
+      "topic_en": "Repeated transformations in an eigenbasis",
+      "topic_zh": "利用特徵向量基底計算重複變換",
+      "difficulty": "applied",
+      "question_en": "The linear map T sends (x, y) to (2x + y, x + 2y). Starting from v = (4, 2), apply T four times. Use eigenvectors to find T⁴(v). By what factor does the sum of the two coordinates change from its initial value?",
+      "question_zh": "線性映射 T 把 (x, y) 映至 (2x + y, x + 2y)。由 v = (4, 2) 出發，連續施行 T 四次。利用特徵向量求 T⁴(v)，並求兩個坐標之和變為初始值的多少倍。",
+      "method_en": "Choose directions that T simply scales. In this basis, applying T four times raises each eigenvalue to the fourth power.",
+      "method_zh": "選取經 T 變換後只會按比例伸縮的方向作為基底。在這組基底下，連續施行 T 四次，只須把各特徵值取四次方。",
+      "steps": [
+        {
+          "en": "Let u = (1, 1) and w = (1, −1). Then T(u) = (3, 3) = 3u and T(w) = (1, −1) = w. These independent vectors form a basis.",
+          "zh": "設 u = (1, 1)、w = (1, −1)，則 T(u) = (3, 3) = 3u，T(w) = (1, −1) = w。兩向量線性獨立，可組成一組基底。"
+        },
+        {
+          "en": "Write v = au + bw. From a + b = 4 and a − b = 2, obtain a = 3 and b = 1.",
+          "zh": "令 v = au + bw。解 a + b = 4 和 a − b = 2，得 a = 3、b = 1。"
+        },
+        {
+          "en": "T⁴(v) = 3 × 3⁴u + 1⁴w = 243u + w = (244, 242). The factor is (244 + 242) ÷ (4 + 2) = 81.",
+          "zh": "T⁴(v) = 3 × 3⁴u + 1⁴w = 243u + w = (244, 242)。所求倍數為 (244 + 242) ÷ (4 + 2) = 81。"
+        }
+      ],
+      "answer_en": "After four applications the vector is (244, 242). The coordinate sum rises from 6 to 486, a factor of 81.",
+      "answer_zh": "連續變換四次後的向量為 (244, 242)。坐標之和由 6 增至 486，變為原來的 81 倍。",
+      "error_en": "Scaling the original coordinates directly gives (4 × 3⁴, 2 × 1⁴) = (324, 2). The eigenvalues act on the coefficients of u and w. Change basis before taking powers.",
+      "error_zh": "直接把原坐標乘以特徵值的四次方，會誤得 (4 × 3⁴, 2 × 1⁴) = (324, 2)。特徵值作用於 u 和 w 的係數，所以要先轉換基底。",
+      "check_en": "Adding the output coordinates gives 3(x + y), while subtracting them gives x − y. After four applications the sum must be 6 × 3⁴ = 486 and the difference must still be 2.",
+      "check_zh": "把輸出坐標相加得 3(x + y)，相減得 x − y。四次變換後，和應為 6 × 3⁴ = 486，差仍為 2。",
+      "practice": {
+        "label_en": "Factor multiplying the coordinate sum",
+        "label_zh": "坐標之和變為原來的倍數",
+        "value": 81,
+        "decimals": 0,
+        "unit": "x"
+      }
+    },
+    {
+      "id": "durham-math1597-delays",
+      "slug": "durham-math1597",
+      "topic_en": "Bayes’ theorem and conditional independence",
+      "topic_zh": "貝葉斯定理與條件獨立",
+      "difficulty": "applied",
+      "question_en": "A depot has a busy day with probability 20% and a normal day otherwise. Two parcels leave on the same day. Given the day type, their delays are independent. Each parcel has a 60% chance of delay on a busy day and 10% on a normal day. Find the probability that both are delayed. Given both delays, what is the probability that the day was busy? Are the delays independent before the day type is known?",
+      "question_zh": "某貨運站每天有 20% 機會遇上繁忙日，其餘為普通日。兩件包裹在同一天寄出。若已知當天是繁忙日還是普通日，兩件包裹的延誤事件便相互獨立。每件包裹在繁忙日延誤的概率為 60%，在普通日則為 10%。求兩件都延誤的概率。若已知兩件都延誤，當天是繁忙日的概率是多少？在未知當日類型時，兩件包裹的延誤事件是否獨立？",
+      "method_en": "Condition on the shared day type before multiplying the delay probabilities. Add the two possible paths, then use Bayes’ theorem to work backwards from the observed delays.",
+      "method_zh": "先把同一天寄出的兩件包裹按繁忙日和普通日分情況處理，才可把延誤概率相乘。把兩種情況的概率相加，再用貝葉斯定理由已知的延誤反推當日類型。",
+      "steps": [
+        {
+          "en": "Let D mean both parcels are delayed and B mean a busy day. P(D and B) = 0.20 × 0.60² = 0.072. The probability of both delays and a normal day is 0.80 × 0.10² = 0.008.",
+          "zh": "設 D 表示兩件都延誤，B 表示當天繁忙。P(D 與 B 同時發生) = 0.20 × 0.60² = 0.072。兩件都延誤且當天為普通日的聯合概率為 0.80 × 0.10² = 0.008。"
+        },
+        {
+          "en": "P(D) = 0.072 + 0.008 = 0.080. Hence P(B | D) = 0.072 ÷ 0.080 = 0.90.",
+          "zh": "P(D) = 0.072 + 0.008 = 0.080。因此 P(B | D) = 0.072 ÷ 0.080 = 0.90。"
+        },
+        {
+          "en": "Each marginal delay probability is 0.20 × 0.60 + 0.80 × 0.10 = 0.20. Its square is 0.04, different from 0.08, so the delays are dependent overall.",
+          "zh": "每件包裹延誤的邊際概率為 0.20 × 0.60 + 0.80 × 0.10 = 0.20。兩個邊際概率相乘為 0.04，與 0.08 不相等，故兩個延誤事件整體上並不獨立。"
+        }
+      ],
+      "answer_en": "Both parcels are delayed with probability 8%. Given both delays, the probability of a busy day is 90%. The delays are conditionally independent given the day type and dependent overall.",
+      "answer_zh": "兩件都延誤的概率為 8%。已知兩件都延誤，當日為繁忙日的概率為 90%。兩個延誤事件在給定當日類型時條件獨立，整體上則相依。",
+      "error_en": "Using 0.20² gives 4%, half the correct joint probability. Both parcels share one day type. Square the conditional probabilities before taking their weighted average.",
+      "error_zh": "使用 0.20² 會得出 4%，只有正確聯合概率的一半。兩件包裹在同一天寄出，應先將各類日子的條件概率平方，然後取加權平均。",
+      "check_en": "In 1,000 such days, expect both delays on 200 × 0.36 = 72 busy days and 800 × 0.01 = 8 normal days. The busy share is 72 out of 80, or 90%.",
+      "check_zh": "以 1,000 天計，預期兩件都延誤的繁忙日有 200 × 0.36 = 72 天，普通日有 800 × 0.01 = 8 天。80 天中繁忙日佔 72 天，即 90%。",
+      "practice": {
+        "label_en": "Probability of a busy day given both delays",
+        "label_zh": "已知兩件都延誤時為繁忙日的概率",
+        "value": 90,
+        "decimals": 0,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "hkust-econ2103-tax-incidence",
+      "slug": "hkust-econ2103",
+      "topic_en": "Who bears a per-unit tax?",
+      "topic_zh": "買賣雙方如何分擔從量稅？",
+      "difficulty": "applied",
+      "question_en": "In a competitive market for reusable lunch boxes, daily demand is Qd = 300 − 3B and daily supply is Qs = 5S − 20. B is the price buyers pay and S is the amount sellers keep per box, both in HK$. Initially there is no tax. Sellers must then remit HK$8 per box sold. Find the equilibrium prices and daily quantities before and after the tax, each side’s burden per box and daily tax revenue.",
+      "question_zh": "在一個競爭市場中，重用餐盒的每日需求量為 Qd = 300 − 3B，每日供應量為 Qs = 5S − 20。B 是買方每個餐盒支付的價格，S 是賣方每個餐盒實收的金額，均以港元計。起初沒有稅項，其後賣方每售出一個餐盒須繳稅 HK$8。求徵稅前後的均衡價格和每日成交量、雙方每個餐盒各自承擔的稅款，以及每日稅收。",
+      "method_en": "Set demand equal to supply in each equilibrium. After the tax, the buyer’s price exceeds the seller’s net receipt by HK$8. Compare both prices with the original price to measure the burden.",
+      "method_zh": "均衡時需求量等於供應量。徵稅後買方付款比賣方實收多 HK$8。把兩者分別與原價比較，即可計算各方承擔的稅款。",
+      "steps": [
+        {
+          "en": "Initially B = S = P. Solving 300 − 3P = 5P − 20 gives 8P = 320, so P = HK$40 and Q = 300 − 3 × 40 = 180 boxes per day.",
+          "zh": "起初 B = S = P。解 300 − 3P = 5P − 20，得 8P = 320，故 P = HK$40，每日成交量 Q = 300 − 3 × 40 = 180 個。"
+        },
+        {
+          "en": "Substitute B = S + 8 into demand. From 300 − 3(S + 8) = 5S − 20, we get 8S = 296. Thus S = HK$37, B = HK$45 and Q = 5 × 37 − 20 = 165 boxes per day.",
+          "zh": "將 B = S + 8 代入需求式。由 300 − 3(S + 8) = 5S − 20 得 8S = 296，故 S = HK$37，B = HK$45，每日成交量 Q = 5 × 37 − 20 = 165 個。"
+        },
+        {
+          "en": "Buyers pay 45 − 40 = HK$5 more and sellers keep 40 − 37 = HK$3 less per box. Daily tax revenue = 8 × 165 = HK$1,320.",
+          "zh": "每個餐盒買方多付 45 − 40 = HK$5，賣方少收 40 − 37 = HK$3。每日稅收 = 8 × 165 = HK$1,320。"
+        }
+      ],
+      "answer_en": "Before tax, 180 boxes trade daily at HK$40 each. After tax, 165 trade daily. Buyers pay HK$45 and bear HK$5 per box. Sellers keep HK$37 and bear HK$3 per box. The government collects HK$1,320 per day.",
+      "answer_zh": "徵稅前每日成交 180 個，每個 HK$40。徵稅後每日成交 165 個，買方每個支付 HK$45，承擔 HK$5。賣方每個實收 HK$37，承擔 HK$3。政府每日收取 HK$1,320。",
+      "error_en": "Using the original 180 boxes gives HK$1,440 of daily tax, overstating revenue by HK$120. Only the 165 boxes sold after the price change are taxed.",
+      "error_zh": "按原有 180 個計算，會得出每日稅收 HK$1,440，高估 HK$120。應以價格改變後實際售出的 165 個計稅。",
+      "check_en": "At B = 45, demand is 300 − 3 × 45 = 165, matching supply. Total daily payments less sellers’ receipts equal 45 × 165 − 37 × 165 = HK$1,320.",
+      "check_zh": "當 B = 45，需求量為 300 − 3 × 45 = 165，與供應量相同。每日買方付款總額減去賣方實收總額，得 45 × 165 − 37 × 165 = HK$1,320。",
+      "practice": {
+        "label_en": "Daily tax revenue",
+        "label_zh": "每日稅收",
+        "value": 1320,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "hkust-math2411-mean-interval",
+      "slug": "hkust-math2411",
+      "topic_en": "Confidence interval and a two-sided test for a mean",
+      "topic_zh": "平均數的置信區間與雙尾檢定",
+      "difficulty": "applied",
+      "question_en": "A print shop models the cost per order as normally distributed with a known population standard deviation of HK$36. A random sample of 64 independent orders has a mean cost of HK$208. Construct a 95% confidence interval for the population mean μ. At the 5% level, test H₀ that μ = HK$200 against the alternative that μ differs from HK$200. Use critical z values of ±1.96.",
+      "question_zh": "一間印刷店假設每張訂單的成本服從正態分佈，已知母體標準差為 HK$36。隨機抽取 64 張互相獨立的訂單，樣本平均成本為 HK$208。求母體平均成本 μ 的 95% 置信區間。以 5% 顯著水平檢定虛無假設 H₀ 為 μ = HK$200，對立假設為 μ 與 HK$200 不同。雙尾檢定採用的 z 臨界值為 ±1.96。",
+      "method_en": "The population standard deviation is known and the observations are independent and normal. Use a z interval for the mean. The matching two-sided test rejects a proposed mean only if it lies outside this interval.",
+      "method_zh": "已知母體標準差，各觀測值互相獨立且服從正態分佈，可用 z 值建立平均數的置信區間。在相應的雙尾檢定中，只有假設的平均數落在區間外，才拒絕虛無假設。",
+      "steps": [
+        {
+          "en": "The sample mean has standard error σ/√n = 36/√64 = 36/8 = HK$4.50.",
+          "zh": "樣本平均數的標準誤為 σ/√n = 36/√64 = 36/8 = HK$4.50。"
+        },
+        {
+          "en": "The margin of error is 1.96 × 4.50 = HK$8.82. The endpoints are 208 − 8.82 = HK$199.18 and 208 + 8.82 = HK$216.82.",
+          "zh": "誤差幅度為 1.96 × 4.50 = HK$8.82。下限為 208 − 8.82 = HK$199.18，上限為 208 + 8.82 = HK$216.82。"
+        },
+        {
+          "en": "HK$200 lies between HK$199.18 and HK$216.82. The sample therefore does not provide enough evidence to reject H₀ at the 5% level.",
+          "zh": "HK$200 介乎 HK$199.18 與 HK$216.82 之間。在 5% 顯著水平下，樣本未能提供足夠證據拒絕 H₀。"
+        }
+      ],
+      "answer_en": "The 95% confidence interval for the mean cost per order is HK$199.18 to HK$216.82. At the 5% level, there is insufficient evidence that the population mean differs from HK$200. Its exact value remains uncertain.",
+      "answer_zh": "每張訂單的母體平均成本的 95% 置信區間為 HK$199.18 至 HK$216.82。在 5% 顯著水平下，未有足夠證據顯示母體平均成本與 HK$200 不同，確切數值仍未能確定。",
+      "error_en": "Dividing 36 by 64 gives HK$0.5625 and an interval of HK$206.90 to HK$209.10, wrongly excluding HK$200. The variance of the mean is σ²/n, so take its square root to obtain the standard error.",
+      "error_zh": "若用 36 除以 64，會得出 HK$0.5625，算出 HK$206.90 至 HK$209.10 的區間，錯誤排除 HK$200。樣本平均數的方差為 σ²/n，須開平方才得到標準誤。",
+      "check_en": "Calculate z = (208 − 200)/4.50 ≈ 1.78. Its absolute value is below 1.96, confirming that we do not reject H₀.",
+      "check_zh": "直接計算 z = (208 − 200)/4.50 ≈ 1.78。其絕對值低於 1.96，與本次檢定不拒絕 H₀ 的結論一致。",
+      "practice": {
+        "label_en": "Lower limit of the 95% confidence interval",
+        "label_zh": "95% 置信區間下限",
+        "value": 199.18,
+        "decimals": 2,
+        "unit": "HK$"
+      }
+    },
+    {
+      "id": "polyu-eie2110-loaded-divider",
+      "slug": "polyu-eie2110",
+      "topic_en": "Loading a voltage divider",
+      "topic_zh": "分壓電路的負載效應",
+      "difficulty": "applied",
+      "question_en": "An ideal 18 V DC source has its negative terminal grounded. A 2 kΩ resistor connects its positive terminal to node A. A 4 kΩ resistor connects A to ground. Find the Thévenin equivalent seen from A to ground. Then connect a separate 4 kΩ load from A to ground. Find the loaded voltage at A and its percentage decrease from the open-circuit voltage.",
+      "question_zh": "一個理想的 18 V 直流電壓源負極接地，正極經 2 kΩ 電阻連至節點 A。另有一個 4 kΩ 電阻接在 A 與地之間。求由 A 與地兩端看入的戴維寧等效電路。然後在 A 與地之間另接一個 4 kΩ 負載，求接上負載後 A 點的電壓及其相對於開路電壓的下降百分比。",
+      "method_en": "Keep the original divider intact. Its Thévenin equivalent separates the unloaded voltage from the internal resistance that causes a voltage drop when the load draws current.",
+      "method_zh": "保留原來的分壓電路。用戴維寧等效電路把空載電壓與內阻分開，便能計算負載抽取電流時內阻造成的壓降。",
+      "steps": [
+        {
+          "en": "With the extra load disconnected, the divider gives an open-circuit voltage of 18 × 4 ÷ (2 + 4) = 12 V at A.",
+          "zh": "未接額外負載時，按分壓公式，A 點的開路電壓為 18 × 4 ÷ (2 + 4) = 12 V。"
+        },
+        {
+          "en": "To find the equivalent resistance, replace the ideal voltage source with a short circuit. Both resistors now connect A to ground in parallel, giving (2 × 4) ÷ (2 + 4) = 4/3 kΩ.",
+          "zh": "求等效電阻時，用短路代替理想電壓源。此時兩個電阻並聯於 A 與地之間，等效電阻為 (2 × 4) ÷ (2 + 4) = 4/3 kΩ。"
+        },
+        {
+          "en": "Using the 12 V equivalent source, the load voltage is 12 × 4 ÷ (4 + 4/3) = 9 V. The decrease is (12 − 9) ÷ 12 × 100% = 25%.",
+          "zh": "用 12 V 等效電源計算，負載電壓為 12 × 4 ÷ (4 + 4/3) = 9 V。下降百分比為 (12 − 9) ÷ 12 × 100% = 25%。"
+        }
+      ],
+      "answer_en": "The equivalent is a 12 V source, positive towards A, in series with 4/3 kΩ. Connecting the 4 kΩ load lowers the voltage at A to 9 V, a 25% decrease.",
+      "answer_zh": "等效電路由正極朝向 A 的 12 V 電源與 4/3 kΩ 電阻串聯而成。接上 4 kΩ 負載後，A 點電壓降至 9 V，跌幅為 25%。",
+      "error_en": "Dividing the 3 V drop by 9 V gives 33.33%. That uses the final voltage as the base. The question asks for a decrease relative to the original 12 V.",
+      "error_zh": "把 3 V 壓降除以 9 V 會得出 33.33%，這是誤用了接上負載後的電壓作基數。題目要求以原來的 12 V 為基數。",
+      "check_en": "In the original circuit the two 4 kΩ branches in parallel give 2 kΩ. The upper and lower resistances are now equal, so A must be at half of 18 V, or 9 V.",
+      "check_zh": "回到原電路，兩條 4 kΩ 支路並聯後等效為 2 kΩ。上下兩段電阻相同，故 A 點電壓必為 18 V 的一半，即 9 V。",
+      "practice": {
+        "label_en": "Voltage decrease relative to open circuit",
+        "label_zh": "相對於開路電壓的下降百分比",
+        "value": 25,
+        "decimals": 2,
+        "unit": "%"
+      }
+    },
+    {
+      "id": "polyu-lgt3301-safety-stock",
+      "slug": "polyu-lgt3301",
+      "topic_en": "Safety stock and the reorder point",
+      "topic_zh": "安全庫存與再訂貨點",
+      "difficulty": "applied",
+      "question_en": "A warehouse reviews inventory continuously. Daily demand is independent across days and normally distributed with mean 125 units and standard deviation 15 units. Replenishment takes exactly four days. Use z = 1.645 for a 95% cycle service level. Find the minimum whole-unit safety stock, the reorder point and the annual holding cost of the safety stock alone at HK$12 per unit per year.",
+      "question_zh": "某倉庫持續監察庫存。各日需求互相獨立，服從平均數為 125 件、標準差為 15 件的正態分布。補貨需時固定為四天。目標週期服務水平為 95%，取 z = 1.645。求以整件計的最低安全庫存、再訂貨點，以及單計安全庫存的年度持有成本。每件每年持有成本為 HK$12。",
+      "method_en": "The buffer covers demand fluctuations during the four-day lead time. Independent daily variances add, so the standard deviation scales with the square root of the number of days.",
+      "method_zh": "安全庫存用來應付四天補貨期內的需求波動。各日需求互相獨立，可將方差相加，所以標準差按天數的平方根增加。",
+      "steps": [
+        {
+          "en": "Mean lead-time demand = 4 × 125 = 500 units. Its standard deviation is √(4 × 15²) = 30 units.",
+          "zh": "補貨期的平均需求量 = 4 × 125 = 500 件，標準差為 √(4 × 15²) = 30 件。"
+        },
+        {
+          "en": "Required buffer = 1.645 × 30 = 49.35 units. Round up to 50 units to meet the target. Reorder point = 500 + 50 = 550 units.",
+          "zh": "所需緩衝量 = 1.645 × 30 = 49.35 件。為達到目標，向上取整至 50 件。再訂貨點 = 500 + 50 = 550 件。"
+        },
+        {
+          "en": "Only the buffer incurs the cost asked for. Annual safety stock holding cost = 50 × HK$12 = HK$600.",
+          "zh": "題目只要求計算安全庫存的持有成本，全年為 50 × HK$12 = HK$600。"
+        }
+      ],
+      "answer_en": "Hold 50 units of safety stock at an annual cost of HK$600. Place a replenishment order when the inventory position falls to 550 units.",
+      "answer_zh": "保留 50 件安全庫存，每年持有成本為 HK$600。當庫存位置降至 550 件時便應訂貨。",
+      "error_en": "Multiplying 15 by four gives a standard deviation of 60 and a buffer of 99 units after rounding up. That inflates the cost to HK$1,188. Add the four variances before taking the square root.",
+      "error_zh": "直接用 15 乘以四會把標準差算成 60，令安全庫存向上取整後變成 99 件，成本高估至 HK$1,188。應先把四天的方差相加，再開平方根。",
+      "check_en": "The implied z with 49 units is 49 ÷ 30 ≈ 1.633, below 1.645. With 50 units it is about 1.667, confirming the smallest adequate whole-unit buffer.",
+      "check_zh": "保留 49 件時，對應的 z 值為 49 ÷ 30 ≈ 1.633，低於 1.645。保留 50 件時約為 1.667，證實 50 件是剛好達標的最小整數。",
+      "practice": {
+        "label_en": "Annual holding cost of safety stock",
+        "label_zh": "安全庫存年度持有成本",
+        "value": 600,
+        "decimals": 0,
+        "unit": "HK$"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "cambridge-cst-2026-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2025,
+      "term": null,
+      "title": "2026 CST Part IA Paper 2 · Discrete Mathematics Q6, 7, 8, 9",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2026PAPER2.pdf",
+      "exam_date": "2026-06-10"
+    },
+    {
+      "id": "cambridge-cst-2026-paper-1",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2025,
+      "term": null,
+      "title": "2026 CST Part IA Paper 1 · Introduction to Probability Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2026PAPER1.pdf",
+      "exam_date": "2026-06-09"
+    },
+    {
+      "id": "durham-math1071-2026-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2025,
+      "term": null,
+      "title": "2026 年 5 至 6 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2026/MATH1071-2026-Linear%20Algebra%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2026-we01",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2025,
+      "term": null,
+      "title": "2026 年 5 至 6 月 MATH1597-WE01 Probability I 英文試卷（3 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2026/MATH1597-2026-Probability%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2025-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2024,
+      "term": null,
+      "title": "2025 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2025PAPER2.pdf",
+      "exam_date": "2025-06-11"
+    },
+    {
+      "id": "cambridge-cst-2025-paper-1",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2024,
+      "term": null,
+      "title": "2025 CST Part IA Paper 1 · Introduction to Probability Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2025PAPER1.pdf",
+      "exam_date": "2025-06-10"
+    },
+    {
+      "id": "durham-math1071-2025-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2024,
+      "term": null,
+      "title": "2025 年 5 至 6 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2025/MATH1071-2025-Linear%20Algebra%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2025-we01",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2024,
+      "term": null,
+      "title": "2025 年 5 至 6 月 MATH1597-WE01 Probability I 英文試卷（3 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2025/MATH1597-2025-Probability%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2024-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2023,
+      "term": null,
+      "title": "2024 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2024PAPER2.pdf",
+      "exam_date": "2024-06-05"
+    },
+    {
+      "id": "cambridge-cst-2024-paper-1",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2023,
+      "term": null,
+      "title": "2024 CST Part IA Paper 1 · Introduction to Probability Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2024PAPER1.pdf",
+      "exam_date": "2024-06-04"
+    },
+    {
+      "id": "durham-math1071-2024-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2023,
+      "term": null,
+      "title": "2024 年 5 至 6 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2024/MATH1071-2024-Linear%20Algebra%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2024-we01",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2023,
+      "term": null,
+      "title": "2024 年 5 至 6 月 MATH1597-WE01 Probability I 英文試卷（3 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2024/MATH1597-2024-Probability%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2023-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2022,
+      "term": null,
+      "title": "2023 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2023PAPER2.pdf",
+      "exam_date": "2023-06-07"
+    },
+    {
+      "id": "cambridge-cst-2023-paper-1",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2022,
+      "term": null,
+      "title": "2023 CST Part IA Paper 1 · Introduction to Probability Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2023PAPER1.pdf",
+      "exam_date": "2023-06-06"
+    },
+    {
+      "id": "durham-math1071-2023-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2022,
+      "term": null,
+      "title": "2023 年 5 至 6 月 MATH1071-WE01 Linear Algebra I 英文試卷（5 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2023/MATH1071-2023-Linear%20Algebra%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2023-we01",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2022,
+      "term": null,
+      "title": "2023 年 5 至 6 月 MATH1597-WE01 Probability I 英文試卷（3 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2023/MATH1597-2023-Probability%20I-exam.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2022-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2021,
+      "term": null,
+      "title": "2022 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2022PAPER2.pdf",
+      "exam_date": "2022-06-07"
+    },
+    {
+      "id": "cambridge-cst-2022-paper-1",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2021,
+      "term": null,
+      "title": "2022 CST Part IA Paper 1 · Introduction to Probability Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2022PAPER1.pdf",
+      "exam_date": "2022-06-06"
+    },
+    {
+      "id": "durham-math1071-2022-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2021,
+      "term": null,
+      "title": "2022 年 5 至 6 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2022/MATH1071-WE01%20Linear%20Algebra%20I%20May%202022.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2022-we01",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2021,
+      "term": null,
+      "title": "2022 年 5 至 6 月 MATH1597-WE01 Probability I 英文試卷（3 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2022/MATH1597-WE01%20Probability%20I%20May%202022.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2021-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2020,
+      "term": null,
+      "title": "2021 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2021PAPER2.pdf",
+      "exam_date": "2021-06-08"
+    },
+    {
+      "id": "cambridge-cst-2021-paper-1",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2020,
+      "term": null,
+      "title": "2021 CST Part IA Paper 1 · Introduction to Probability Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2021PAPER1.pdf",
+      "exam_date": "2021-06-15"
+    },
+    {
+      "id": "durham-math1071-2021-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2020,
+      "term": null,
+      "title": "2021 年 5 至 6 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2021/MATH1071-WE01%20Linear%20Algebra%20I%20May%202021.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2021-we01",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2020,
+      "term": null,
+      "title": "2021 年 5 至 6 月 MATH1597-WE01 Probability I 英文試卷（3 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2021/MATH1597-WE01%20Probability%20I%20May2021.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2020-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2019,
+      "term": null,
+      "title": "2020 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2020PAPER2.pdf",
+      "exam_date": "2020-06-02"
+    },
+    {
+      "id": "cambridge-cst-2020-paper-1",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2019,
+      "term": null,
+      "title": "2020 CST Part IA Paper 1 · Introduction to Probability Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2020PAPER1.pdf",
+      "exam_date": "2020-06-01"
+    },
+    {
+      "id": "durham-math1071-2020-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2019,
+      "term": null,
+      "title": "2020 年 5 至 6 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2020/MATH1071-WE01%20Linear%20Algebra%20I%20May%202020.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2020-we01",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2019,
+      "term": null,
+      "title": "2020 年 5 至 6 月 MATH1597-WE01 Probability I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2020/MATH1597-WE01%20Probability%20I%20May%202020.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2019-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2018,
+      "term": null,
+      "title": "2019 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2019PAPER2.pdf",
+      "exam_date": "2019-06-04"
+    },
+    {
+      "id": "durham-math1071-2019-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2018,
+      "term": null,
+      "title": "2019 年 5 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2019/MATH1071-WE01%20Linear%20Algebra%20I%20May%2019.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1071-2018-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2017,
+      "term": null,
+      "title": "2018 年 5 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2018/MATH1071%20Linear%20Algebra%20I%20May%2018.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2017-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2016,
+      "term": null,
+      "title": "2017 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2017PAPER2.pdf",
+      "exam_date": "2017-06-08"
+    },
+    {
+      "id": "durham-math1071-2017-we01",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2016,
+      "term": null,
+      "title": "2017 年 5 月 MATH1071-WE01 Linear Algebra I 英文試卷（4 頁）",
+      "document_type": "final_paper",
+      "source_url": "https://www.maths.dur.ac.uk/papers/2017/MATH1071-WE01_LinAlg_May17.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-cst-2016-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2015,
+      "term": null,
+      "title": "2016 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2016PAPER2.pdf",
+      "exam_date": "2016-05-31"
+    },
+    {
+      "id": "cambridge-cst-2015-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2014,
+      "term": null,
+      "title": "2015 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2015PAPER2.pdf",
+      "exam_date": "2015-06-02"
+    },
+    {
+      "id": "cambridge-cst-2014-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2013,
+      "term": null,
+      "title": "2014 CST Part IA Paper 2 · Discrete Mathematics Q7, 8, 9, 10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2014PAPER2.pdf",
+      "exam_date": "2014-06-03"
+    },
+    {
+      "id": "cambridge-cst-2013-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2012,
+      "term": null,
+      "title": "2013 CST Part IA Paper 2 · Discrete Mathematics II Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2013PAPER2.pdf",
+      "exam_date": "2013-06-04"
+    },
+    {
+      "id": "cambridge-cst-2012-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2011,
+      "term": null,
+      "title": "2012 CST Part IA Paper 2 · Discrete Mathematics II Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2012PAPER2.pdf",
+      "exam_date": "2012-06-05"
+    },
+    {
+      "id": "cambridge-cst-2011-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2010,
+      "term": null,
+      "title": "2011 CST Part IA Paper 1 · Discrete Mathematics I Q3, 4",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2011PAPER1.pdf",
+      "exam_date": "2011-06-06"
+    },
+    {
+      "id": "cambridge-cst-2011-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2010,
+      "term": null,
+      "title": "2011 CST Part IA Paper 2 · Discrete Mathematics II Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2011PAPER2.pdf",
+      "exam_date": "2011-06-07"
+    },
+    {
+      "id": "cambridge-cst-2010-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2009,
+      "term": null,
+      "title": "2010 CST Part IA Paper 2 · Discrete Mathematics II Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2010PAPER2.pdf",
+      "exam_date": "2010-06-01"
+    },
+    {
+      "id": "cambridge-cst-2009-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2008,
+      "term": null,
+      "title": "2009 CST Part IA Paper 1 · Discrete Mathematics I Q3, 4",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2009PAPER1.pdf",
+      "exam_date": "2009-06-01"
+    },
+    {
+      "id": "cambridge-cst-2009-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2008,
+      "term": null,
+      "title": "2009 CST Part IA Paper 2 · Discrete Mathematics II Q5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2009PAPER2.pdf",
+      "exam_date": "2009-06-02"
+    },
+    {
+      "id": "cambridge-cst-2007-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2006,
+      "term": null,
+      "title": "2007 CST Part IA Paper 2 · Discrete Mathematics I & II Q3, 4, 5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2007PAPER2.pdf",
+      "exam_date": "2007-06-05"
+    },
+    {
+      "id": "cambridge-cst-2006-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2005,
+      "term": null,
+      "title": "2006 CST Part IA Paper 2 · Discrete Mathematics I & II Q3, 4, 5, 6",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2006PAPER2.pdf",
+      "exam_date": "2006-06-06"
+    },
+    {
+      "id": "cambridge-cst-2005-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2004,
+      "term": null,
+      "title": "2005 CST Part IA Paper 1 · Discrete Mathematics Q2, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2005PAPER1.pdf",
+      "exam_date": "2005-06-06"
+    },
+    {
+      "id": "cambridge-cst-2004-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2003,
+      "term": null,
+      "title": "2004 CST Part IA Paper 1 · Discrete Mathematics Q2, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2004PAPER1.pdf",
+      "exam_date": "2004-05-31"
+    },
+    {
+      "id": "cambridge-cst-2002-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2001,
+      "term": null,
+      "title": "2002 CST Part IA Paper 1 · Discrete Mathematics Q2, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y2002PAPER1.pdf",
+      "exam_date": "2002-06-03"
+    },
+    {
+      "id": "cambridge-cst-1999-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1998,
+      "term": null,
+      "title": "1999 CST Part IA Paper 1 · Discrete Mathematics Q2, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1999PAPER1.pdf",
+      "exam_date": "1999-05-31"
+    },
+    {
+      "id": "cambridge-cst-1998-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1997,
+      "term": null,
+      "title": "1998 CST Part IA Paper 1 · Discrete Mathematics Q2, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1998PAPER1.pdf",
+      "exam_date": "1998-06-01"
+    },
+    {
+      "id": "cambridge-cst-1997-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1996,
+      "term": null,
+      "title": "1997 CST Part IA Paper 1 · Discrete Mathematics Q2, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1997PAPER1.pdf",
+      "exam_date": "1997-06-02"
+    },
+    {
+      "id": "cambridge-cst-1996-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1995,
+      "term": null,
+      "title": "1996 CST Part IA Paper 1 · Discrete Mathematics Q1, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1996PAPER1.pdf",
+      "exam_date": "1996-06-03"
+    },
+    {
+      "id": "cambridge-cst-1995-paper-1",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1994,
+      "term": null,
+      "title": "1995 CST Part IA Paper 1 · Discrete Mathematics Q1, 7, 8",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1995PAPER1.pdf",
+      "exam_date": "1995-06-06"
+    },
+    {
+      "id": "cambridge-cst-1995-paper-10",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1994,
+      "term": null,
+      "title": "1995 CST Part II (General) Paper 10 · Discrete Mathematics Q13",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1995PAPER10.pdf",
+      "exam_date": "1995-06-05"
+    },
+    {
+      "id": "cambridge-cst-1994-paper-10",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1993,
+      "term": null,
+      "title": "1994 CST Part II (General) Paper 10 · Discrete Mathematics Q11",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1994PAPER10.pdf",
+      "exam_date": "1994-05-30"
+    },
+    {
+      "id": "cambridge-cst-1994-paper-11",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1993,
+      "term": null,
+      "title": "1994 CST Part II (General) Paper 11 · Discrete Mathematics Q10",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1994PAPER11.pdf",
+      "exam_date": "1994-05-31"
+    },
+    {
+      "id": "cambridge-cst-1994-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1993,
+      "term": null,
+      "title": "1994 CST Part IA Paper 2 · Discrete Mathematics Q1, 2, 3",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1994PAPER2.pdf",
+      "exam_date": "1994-06-01"
+    },
+    {
+      "id": "cambridge-cst-1993-paper-10",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1992,
+      "term": null,
+      "title": "1993 CST Part II (General) Paper 10 · Discrete Mathematics Q11",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1993PAPER10.pdf",
+      "exam_date": "1993-05-31"
+    },
+    {
+      "id": "cambridge-cst-1993-paper-11",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1992,
+      "term": null,
+      "title": "1993 CST Part II (General) Paper 11 · Discrete Mathematics Q11",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1993PAPER11.pdf",
+      "exam_date": "1993-06-01"
+    },
+    {
+      "id": "cambridge-cst-1993-paper-2",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1992,
+      "term": null,
+      "title": "1993 CST Part IA Paper 2 · Discrete Mathematics Q1, 2, 3",
+      "document_type": "final_paper",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/exams/pastpapers/y1993PAPER2.pdf",
+      "exam_date": "1993-06-02"
+    },
+    {
+      "id": "cambridge-discmath-2026-syllabus",
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2026,
+      "term": null,
+      "title": "劍橋計算機科學 Part IA 2026/27 Discrete Mathematics 課綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/2627/DiscMath/",
+      "exam_date": null
+    },
+    {
+      "id": "cambridge-introprob-2026-syllabus",
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2026,
+      "term": null,
+      "title": "劍橋計算機科學 Part IA 2026/27 Introduction to Probability 課綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.cl.cam.ac.uk/teaching/2627/IntroProb/",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1071-2026-outline",
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2026,
+      "term": null,
+      "title": "杜倫大學 MATH1071 Linear Algebra I 2026/27 本科課綱",
+      "document_type": "module_outline",
+      "source_url": "https://apps.dur.ac.uk/faculty.handbook/2026/UG/module/MATH1071",
+      "exam_date": null
+    },
+    {
+      "id": "durham-math1597-2026-outline",
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2026,
+      "term": null,
+      "title": "杜倫大學 MATH1597 Probability I 2026/27 本科課綱",
+      "document_type": "module_outline",
+      "source_url": "https://apps.dur.ac.uk/faculty.handbook/2026/UG/module/MATH1597",
+      "exam_date": null
+    },
+    {
+      "id": "hkust-econ2103-2026-catalogue",
+      "module_slug": "hkust-econ2103",
+      "academic_year_start": 2026,
+      "term": null,
+      "title": "科大 ECON2103 2026/27 本科課程目錄",
+      "document_type": "module_outline",
+      "source_url": "https://prog-crs.hkust.edu.hk/ugcourse/2026-27/ECON",
+      "exam_date": null
+    },
+    {
+      "id": "hkust-math2411-2026-catalogue",
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2026,
+      "term": null,
+      "title": "科大 MATH2411 2026/27 本科課程目錄",
+      "document_type": "module_outline",
+      "source_url": "https://prog-crs.hkust.edu.hk/ugcourse/2026-27/MATH",
+      "exam_date": null
+    },
+    {
+      "id": "polyu-eie2110-2026-programme",
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": 2026,
+      "term": "semester_1",
+      "title": "理大 EIE2110 2026/27 資訊及人工智能工程本科課綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.polyu.edu.hk/eee/-/media/department/eee/content/study/programme-documents/beng-bsc-scheme-in-information-and-artificial-intelligence-engineering/beng_bsc_46409_prd_2026-27.pdf?hash=EFE8342EAB05FB2D7B7197A2EED48997&rev=20a337e85794480aa999e610fd7fbb12#page=185",
+      "exam_date": null
+    },
+    {
+      "id": "hkust-math2411-2026-summer-outline",
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2025,
+      "term": "summer",
+      "title": "科大 MATH2411 2026 夏季課綱",
+      "document_type": "module_outline",
+      "source_url": "https://summercampus.hkust.edu.hk/sites/default/files/2026-01/MATH%202411.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "polyu-lgt3301-2025-bba",
+      "module_slug": "polyu-lgt3301",
+      "academic_year_start": 2025,
+      "term": "semester_1",
+      "title": "理大 LGT3301 2025/26 供應鏈管理與分析本科課程要求",
+      "document_type": "module_outline",
+      "source_url": "https://www.polyu.edu.hk/lms/-/media/Department/LMS/Content/Study/UG/SCMA/Student-Resources/Programme-Requirement-Documents/2YC-BBA-SCMA_2025-26.pdf?hash=E6492F58312DA27D56116B5194A89FC1&rev=3c35e9e0aa2e4648bb3f601815e377ad#page=8",
+      "exam_date": null
+    },
+    {
+      "id": "hkust-econ2103-2024-fall-outline",
+      "module_slug": "hkust-econ2103",
+      "academic_year_start": 2024,
+      "term": "semester_1",
+      "title": "科大 ECON2103 2024 秋季 L3 課綱",
+      "document_type": "module_outline",
+      "source_url": "https://econ.hkust.edu.hk/sites/economics/files/courses/ugcourses2425/ECON2103-L3.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "hkust-econ2103-2025-summer-outline",
+      "module_slug": "hkust-econ2103",
+      "academic_year_start": 2024,
+      "term": "summer",
+      "title": "科大 ECON2103 2025 夏季 L1 課綱",
+      "document_type": "module_outline",
+      "source_url": "https://summercampus.hkust.edu.hk/sites/default/files/2026-01/ECON%202103_0.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "hkust-math2411-2023-fall-outline",
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2023,
+      "term": "semester_1",
+      "title": "科大 MATH2411 2023 秋季課綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.math.hkust.edu.hk/outline/files/2324fall/2411.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "hkust-math2411-2024-spring-outline",
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2023,
+      "term": "semester_2",
+      "title": "科大 MATH2411 2024 春季課綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.math.hkust.edu.hk/outline/files/2324spring/2411.pdf",
+      "exam_date": null
+    },
+    {
+      "id": "acy2001-2019-summer-timetable",
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季 ACY2001 期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-30"
+    },
+    {
+      "id": "fin2001-2019-summer-timetable",
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-31"
+    },
+    {
+      "id": "fin3004-2019-summer-timetable",
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季 FIN3004 期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-28"
+    },
+    {
+      "id": "fin3009-2019-summer-timetable",
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": 2019,
+      "term": "summer",
+      "title": "2019/20 夏季 FIN3009 期末考試時間表",
+      "document_type": "exam_timetable",
+      "source_url": "https://www.hsu.edu.hk/wp-content/uploads/2020/07/20200715_REG_Online-Final-Examination-for-ALL-Modules-including-modules-postponed-from-Semester-2-in-Summer-Term_with-exam-timeable.pdf#page=3",
+      "exam_date": "2020-07-31"
+    },
+    {
+      "id": "acy2001-official-module",
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 ACY2001 財務會計 課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/?cid=659&shortname=ACY2001",
+      "exam_date": null
+    },
+    {
+      "id": "fin2001-library-guide",
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大圖書館歷屆試卷查詢指引",
+      "document_type": "availability_guidance",
+      "source_url": "https://library.hsu.edu.hk/faq/can-i-find-past-papers-course-library/",
+      "exam_date": null
+    },
+    {
+      "id": "fin2001-official-module",
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN2001 官方課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=221&shortname=FIN2001",
+      "exam_date": null
+    },
+    {
+      "id": "fin3003-official-module",
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN3003 投資學原理 課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=220&shortname=FIN3003",
+      "exam_date": null
+    },
+    {
+      "id": "fin3004-official-module",
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN3004 公司財務學 課程大綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/btb/academic-structure-outline-of-the-programme-core-modules/?cid=219&shortname=FIN3004",
+      "exam_date": null
+    },
+    {
+      "id": "fin3009-official-module",
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": null,
+      "term": null,
+      "title": "恒大 FIN3009 財務管理（新聞） 課程大綱（2016/17 起）",
+      "document_type": "module_outline",
+      "source_url": "https://www.hsu.edu.hk/en/academic-programmes/undergraduate/bjc/academic-structure/from-2016-17/?cid=2226&shortname=FIN3009",
+      "exam_date": null
+    },
+    {
+      "id": "polyu-eie2110-library-access",
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": null,
+      "term": null,
+      "title": "理大 EIE2110 校內試卷資料庫查閱指引",
+      "document_type": "availability_guidance",
+      "source_url": "https://exam.lib.polyu.edu.hk/",
+      "exam_date": null
+    },
+    {
+      "id": "polyu-eie2110-outline",
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": null,
+      "term": null,
+      "title": "理大 EIE2110 基礎電路分析與電子學課綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.polyu.edu.hk/eee/-/media/department/eee/content/study/subject-syllabi/eee-subject-syllabi/2025-11-ee-eie/eie2110_sdf_2025.pdf?hash=D8F3587DA6599038898674175CB14FAF&rev=4b1ece63b9a0470f969b219b72434a8d#page=1",
+      "exam_date": null
+    },
+    {
+      "id": "polyu-lgt3301-library-access",
+      "module_slug": "polyu-lgt3301",
+      "academic_year_start": null,
+      "term": null,
+      "title": "理大 LGT3301 校內試卷資料庫查閱指引",
+      "document_type": "availability_guidance",
+      "source_url": "https://exam.lib.polyu.edu.hk/",
+      "exam_date": null
+    },
+    {
+      "id": "polyu-lgt3301-outline",
+      "module_slug": "polyu-lgt3301",
+      "academic_year_start": null,
+      "term": null,
+      "title": "理大 LGT3301 物流科技與配送管理課綱",
+      "document_type": "module_outline",
+      "source_url": "https://www.lms.polyu.edu.hk/subject-syllabi/ug/LGT3301.pdf#page=2",
+      "exam_date": null
+    }
+  ],
+  "coverage": [
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2026,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2026,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2026,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2026,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hkust-econ2103",
+      "academic_year_start": 2026,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2026,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": 2026,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2025,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2025,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2025,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2025,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2025,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": 2025,
+      "records": 1,
+      "leads": 0,
+      "restricted": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-lgt3301",
+      "academic_year_start": 2025,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2024,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2024,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2024,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2024,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hkust-econ2103",
+      "academic_year_start": 2024,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": 2024,
+      "records": 1,
+      "leads": 0,
+      "restricted": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2023,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2023,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2023,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2023,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2023,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": 2023,
+      "records": 1,
+      "leads": 0,
+      "restricted": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2022,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2022,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2022,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2022,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2022,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": 2022,
+      "records": 1,
+      "leads": 0,
+      "restricted": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2021,
+      "records": 2,
+      "leads": 2,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": 2021,
+      "records": 1,
+      "leads": 0,
+      "restricted": 1,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2020,
+      "records": 3,
+      "leads": 3,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": 2020,
+      "records": 1,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2020,
+      "records": 2,
+      "leads": 2,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-introprob",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1597",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": 2019,
+      "records": 2,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2019,
+      "records": 3,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2019,
+      "records": 2,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": 2019,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2018,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2018,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2018,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": 2018,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2017,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2016,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "durham-math1071",
+      "academic_year_start": 2016,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": 2016,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2015,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2014,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2013,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2012,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "hkust-math2411",
+      "academic_year_start": 2012,
+      "records": 1,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2011,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2010,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 2
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2009,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2008,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 2
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2006,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2005,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2004,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2003,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 2001,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1998,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1997,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1996,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1995,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 1
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1994,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 2
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1993,
+      "records": 3,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 3
+    },
+    {
+      "module_slug": "cambridge-discmath",
+      "academic_year_start": 1992,
+      "records": 3,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 3
+    },
+    {
+      "module_slug": "hkust-econ2103",
+      "academic_year_start": null,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-acy2001",
+      "academic_year_start": null,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin2001",
+      "academic_year_start": null,
+      "records": 8,
+      "leads": 1,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3003",
+      "academic_year_start": null,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3004",
+      "academic_year_start": null,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "hsuhk-fin3009",
+      "academic_year_start": null,
+      "records": 1,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-eie2110",
+      "academic_year_start": null,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    },
+    {
+      "module_slug": "polyu-lgt3301",
+      "academic_year_start": null,
+      "records": 2,
+      "leads": 0,
+      "restricted": 0,
+      "papers": 0
+    }
+  ]
+}
