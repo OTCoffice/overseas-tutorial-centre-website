@@ -88,6 +88,7 @@ const groups=[
       ["護理升學","/zh/nursing/","護理升學、護士註冊、求職與移民；澳洲專頁及服務費用。"],
       ["護理院校","/zh/nursing/courses/","按 AQF 學歷級別及州份查閱澳洲護理課程。"],
       ["神學宗教","/zh/services/theology-religious-studies/","拉丁文入門、牛津網上神學課，英國、魯汶、港台與北美神學及宗教研究課程。"],
+      ["傳播碩士","/zh/services/taiwan-communication-masters/","台灣傳播碩士外國學生申請：9 所學費、台灣獎學金與 TOCFL 門檻。"],
       ["英國藥學","/zh/services/uk-pharmacy-mpharm/","英國藥學碩士：14 所藥學院學費、GCSE、雅思、個人陳述與多站面試。"],
       ["特教留學","/zh/services/special-education-masters/","特殊教育碩士：英港澳美新 16 個課程，學費、雅思與跨專業申請。"],
       ["社工升學","/zh/subject-planning/social-work/","按國家查閱社工升學、院校課程、專業資格、薪資及居留。"],
@@ -251,7 +252,7 @@ const groups=[
       ["學術會議","/services/academic-conferences-roundtables/","主題、講者、會議材料、成果與會後出版。"]
     ]],
     ["institutional-support","機構培訓",[
-      ["政府資助","/zh/services/grant-funding/","企業創新、科研及人才培訓資助官方入口與需求初評。"],
+      ["政府資助","政府資助","企業創新、科研及人才培訓資助官方入口與需求初評。"],
       ["市場進入","/services/institutional-market-entry/","市場定位、合作方梳理與服務資料準備。"],
       ["機構認證","/services/education-institution-accreditation-support/","認證準備、政策文件、師資資源與質量保障資料。"],
       ["高管培訓","/services/executive-education-training/","定制工作坊、雙語培訓與學習材料。"],
