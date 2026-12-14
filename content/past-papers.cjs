@@ -104,7 +104,6 @@ module.exports = () => pageShell({
   imageHeight: product.socialImageHeight,
   imageAlt: '大學題庫',
   bodyClass: 'archive-page',
-  noindex: true,
   body
 })
   .replace('<head>', '<head>\n  <meta name="referrer" content="no-referrer">')

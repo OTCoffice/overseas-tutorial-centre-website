@@ -1,6 +1,7 @@
 [
  {"route":"/past-papers/","slug":"past-papers","head":"大學題庫","en":"University Practice Bank","items":["院校及專業搜尋","歷屆試卷連結","原創雙語題解"]},
  {"route":"/past-papers/hsuhk-fin2001/","slug":"hsuhk-fin2001","head":"FIN2001\n財務管理溫習包","en":"Financial Management","items":["核心公式","三道原創練習","英中雙語詳解"]},
+ {"route":"/zh/subject-planning/stage-design/","slug":"stage-design","head":"舞台設計","en":"Stage Design & Technology","items":["全球 36 所院校","北藝大技術設計","作品集與面試"]},
  {"route":"/zh/services/mainland-kaoyan/","slug":"mainland-kaoyan","head":"內地考研","en":"Postgraduate Entrance Exam","items":["擇校與跨考","初試與複試","調劑申請"]},
  {"route":"/zh/services/taiwan-australia-study/","slug":"taiwan-australia-study","head":"台灣高職生\n赴澳升學","en":"Study in Australia","items":["統測與學測","高職成績採計","預科與學士"]},
  {"route":"/zh/services/australia-health-degrees/","slug":"australia-health-degrees","head":"澳洲醫學與\n醫療科系","en":"Medicine & Health","items":["醫學與牙醫","藥學與護理","物理與職能治療"]},
