@@ -82,6 +82,14 @@
         "label": "模擬面試"
       },
       {
+        "id": "hk",
+        "label": "香港院校"
+      },
+      {
+        "id": "abroad",
+        "label": "海外院校"
+      },
+      {
         "id": "overview",
         "label": "概況與選擇"
       },
@@ -438,6 +446,153 @@
         "noteLabel": "提醒",
         "note": "OTC 為獨立輔導服務，並非院校或 Kira Talent 的招生代表；不提供內部題庫，不保證指定評分或錄取結果。",
         "wide": false
+      },
+      {
+        "id": "hk-polyu-pt",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "例子",
+        "title": "理大物治",
+        "chips": [
+          "JS3636",
+          "非聯招",
+          "3–6 月"
+        ],
+        "desc": "<p>理大物理治療非聯招一年級面試在 3 月至 6 月，個人面試加小組面試；國際生面試用英文，約 1.5 小時。</p><p>只邀請把物治放第一志願的國際申請人。模擬時重點練：為何選物治、對職業的認識、相關課程或經歷、小組討論中的溝通。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.polyu.edu.hk/rs/study/undergraduate-programmes/international-students/bachelor-of-science-honours-in-physiotherapy/interview-arrangement/"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>非聯招一年級：面試在 3 月至 6 月，形式為個人及小組面試。國際生：評估是否適合課程及專業，考動機、能力、溝通及社會觸覺；英語；約 1.5 小時；只邀請以物治為第一志願者；入圍看學業成績是否達標及過往課程與物治的相關程度。</p><p>來源：香港理工大學康復治療科學系；核對日期 2026-12-14，以面試通知為準。</p>"
+      },
+      {
+        "id": "hk-polyu-nj",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "概況",
+        "title": "理大非聯招",
+        "chips": [
+          "約 15 分鐘",
+          "英文",
+          "12 月起"
+        ],
+        "desc": "<p>理大非聯招一年級多數課程面試約 15–20 分鐘、英文、個人面試，部分課程加小組面試或筆試；面試期一般 12 月至 6 月或 8 月。</p><p>先看自己課程的面試安排頁，再按形式練。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://polyu.edu.hk/study/non-jupas-year-1-interview-arrangement?page=1"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>例子：會計及金融面試 12 月至 8 月，約 15 分鐘，英文，Zoom 個人或小組；酒店及旅遊管理 12 月至 6 月，15–20 分鐘，英文個人面試。各課程不同，以學系通知為準。</p><p>來源：香港理工大學非聯招面試安排頁；核對日期 2026-12-14，以面試通知為準。</p>"
+      },
+      {
+        "id": "hk-eduhk-nj",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "日程",
+        "title": "教大非聯招",
+        "chips": [
+          "1/6 截止",
+          "1–3 月面試",
+          "2–8 月放榜"
+        ],
+        "desc": "<p>教大非聯招一年級主輪 2027 年 1 月 6 日截止，主輪面試或科目測試 2027 年 1–3 月，錄取 2–8 月滾動公布。</p><p>未收到面試邀請不等於落選，滾動審批越早遞越好。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.apply.eduhk.hk/ug/nonjupas_dates"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>2026 年 10 月 5 日開始接受申請；2027 年 1 月 6 日主輪截止；1 月至 3 月主輪面試／科目測試；5 月 18 日最終截止；6 月下旬補錄面試；2 月至 8 月滾動發出錄取。只能經聯招或非聯招其中一條途徑申請。</p><p>來源：香港教育大學招生處；核對日期 2026-12-14，以面試通知為準。</p>"
+      },
+      {
+        "id": "hk-hku-nj",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "日程",
+        "title": "港大非聯招",
+        "chips": [
+          "12 月起發 offer",
+          "3–4 週接受",
+          "8/25 截止"
+        ],
+        "desc": "<p>港大國際及非聯招 2027 年入學由 2026 年 12 月起發出錄取，一般須在三至四週內接受；申請可遞至 2027 年 8 月 25 日，但越早越好。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://admissions.hku.hk/sites/default/files/2026-09/HKU_General_Information_NJ_2027.pdf"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>錄取由 2026 年 12 月起發出，收到錄取一般須在三至四週內接受；2027 年 8 月 25 日中午前仍可遞交申請，學額隨評審陸續填滿。</p><p>來源：港大招生處 2027 非聯招總覽；核對日期 2026-12-14，以面試通知為準。</p>"
+      },
+      {
+        "id": "abroad-mpharm",
+        "tab": "abroad",
+        "region": "英國",
+        "badge": "例子",
+        "title": "英國藥學",
+        "chips": [
+          "多站式",
+          "網上面試",
+          "計算題"
+        ],
+        "desc": "<p>英國藥學碩士幾乎都要面試，多數是多站式（MMI），國際生多為網上；部分學校加計算測驗。</p><p>14 所藥學院的學費、成績、面試形式整理在英國藥學頁。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-pharmacy-mpharm/"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>諾丁漢藥學採多站式面試，海外生一般網上；貝爾法斯特女王大學網上六站。</p><p>來源：OTC 英國藥學頁；核對日期 2026-12-14，以面試通知為準。</p>"
+      },
+      {
+        "id": "abroad-vet",
+        "tab": "abroad",
+        "region": "英國",
+        "badge": "例子",
+        "title": "英國獸醫",
+        "chips": [
+          "多站式",
+          "工作經驗",
+          "動物福利"
+        ],
+        "desc": "<p>英國獸醫學位面試看動物相關經驗、動物福利及倫理判斷，多為多站式。</p><p>獸醫面試題型與練習方法見獸醫面試頁。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/vet-school-interview/"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>獸醫面試詳見 OTC 獸醫面試頁。</p><p>來源：OTC 獸醫面試頁；核對日期 2026-12-14，以面試通知為準。</p>"
+      },
+      {
+        "id": "abroad-au-med",
+        "tab": "abroad",
+        "region": "澳洲",
+        "badge": "例子",
+        "title": "澳洲醫療",
+        "chips": [
+          "ISAT／UCAT",
+          "多站面試",
+          "醫牙"
+        ],
+        "desc": "<p>澳洲醫學、牙醫要先考 ISAT 或 UCAT ANZ，達標才有面試，多為多站式。</p><p>各校測驗分數線見澳洲醫療頁。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-health-degrees/"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>蒙納許醫學獲邀後參加多站式面試；新南威爾士醫學須考 UCAT ANZ 或 ISAT 並面試。</p><p>來源：OTC 澳洲醫療頁；核對日期 2026-12-14，以面試通知為準。</p>"
       }
     ],
     "footer": ""
