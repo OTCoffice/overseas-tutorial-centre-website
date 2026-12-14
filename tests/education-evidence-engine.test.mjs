@@ -19,3 +19,5 @@ test('no general academic threshold substituted for country rule',()=>assert.equ
 test('no historical or mismatched country evidence',()=>{assert.equal(check(e.facts,p,{intake_year:2026}).length,0);assert.equal(check(e.facts,p,{qualification_country:'CN'}).length,0)});
 
 test('inconsistent IELTS result cannot satisfy numeric evidence',()=>{const r=check(e.facts,{...p,englishScore:8})[0];assert.equal(r.status,'review_required');assert.ok(r.missing.length);});
+test('unusable source URL never produces independent numeric evidence',()=>{for(const official_url of [null,'','javascript:alert(1)','https://','https://user@example.org/test','https://example.org/a b']){assert.equal(check(e.facts,p,{official_url}).length,0);assert.equal(check({minimum:3,grade_scale:'gpa4'},p,{criterion:'academic',qualification_country:'TW',official_url}).length,0)}});
+test('valid academic evidence source retains numeric comparison',()=>assert.equal(check({minimum:3,grade_scale:'gpa4'},p,{criterion:'academic',qualification_country:'TW'})[0].status,'numeric_threshold_met'));
