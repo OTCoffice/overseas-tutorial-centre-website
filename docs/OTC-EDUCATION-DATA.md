@@ -36,3 +36,6 @@ Catalogue 11154 (CRICOS 3600, Mon Master 7467, HKUST 87), releases 258; CRICOS r
 
 ## Checkpoint 2026-12-14
 CRICOS offset 3600 fetch unavailable after bounded retry; no course writes. Mon Master 7467 complete API pagination, HKUST 87, CRICOS 3600, catalogue total 11154. Scottish Government OGL webpage: 19 recognition evidence rows (18 degree-awarding, 1 validation arrangement) in separate recognition_evidence table; 259 releases. Five SQL readback assertions passed; no canonical identity merge or public API grants. Next: reconcile identities and other UK registers; retry CRICOS only when connectivity improves. Full CI and preview acceptance still outstanding.
+
+## UK recognition checkpoint 2026-12-14 (Wales and Northern Ireland)
+Wales 11 recognised bodies, Northern Ireland 4 recognised plus 17 listed bodies (August 2026 list); 4 explicit NI scope restrictions preserved. 51 recognition records across 3 jurisdictions, 261 releases, course catalogue unchanged at 11154. Five SQL readback assertions passed. Names remain source evidence, not canonical identities; null scope is unknown. No grants or public routes. Next England OfS register and cross-source identity reconciliation. CRICOS unchanged at offset 3600; no retry this round. CI and preview acceptance pending.
