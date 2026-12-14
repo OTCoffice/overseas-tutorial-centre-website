@@ -31,3 +31,11 @@ test('different known institution can use all-institutions rule',()=>assert.equa
 test('pending general or malformed scope blocks formal comparison',()=>{for(const rule of [{...r,review_status:'pending'},{...r,institution_scope:null}])assert.equal(assess(p,c,[r,rule],now).status,'review_required')});
 test('prior intake specific rule does not block current general rule',()=>assert.equal(assess(p,c,[r,{...r,institution_scope:'uni-x',intake_year:2027}],now).status,'published_thresholds_met'));
 test('multiple matching institution rules remain unresolved',()=>assert.equal(assess({...p,institutionId:'uni-x'},c,[r,{...r,institution_scope:'uni-x'},{...r,institution_scope:'uni-x',min_grade:3.5}],now).status,'review_required'));
+
+import { resolveAwardingInstitution } from '../lib/education-engine.mjs';
+test('verified awarding institution gate 1',async()=>{let binds;const q=await resolveAwardingInstitution(async(s,...v)=>{binds=v;return [{id:"uni-x"}]},{...p,institutionId:'uni-x'});assert.equal(q.institutionId,"uni-x");assert.deepEqual(binds,["uni-x","TW"])});
+test('verified awarding institution gate 2',async()=>{const q=await resolveAwardingInstitution(async()=>[],{...p,institutionId:'uni-x'});assert.equal(q.institutionId,undefined);assert.equal(assess(q,c,[r,{...r,institution_scope:"uni-other"}],new Date("2026-12-14")).status,"review_required")});
+test('verified awarding institution gate 3',async()=>{const q=await resolveAwardingInstitution(async()=>[{id:"wrong"}],{...p,institutionId:'uni-x'});assert.equal(q.institutionId,undefined)});
+test('verified awarding institution gate 4',async()=>{const q=await resolveAwardingInstitution(async()=>[{id:"uni-x"},{id:"uni-x"}],{...p,institutionId:'uni-x'});assert.equal(q.institutionId,undefined)});
+test('verified awarding institution gate 5',async()=>{const q=await resolveAwardingInstitution(async()=>{throw Error("unexpected query")},{...p,institutionId:" "});assert.equal(q.institutionId,undefined)});
+test('verified awarding institution gate 6',async()=>{assert.throws(()=>validateProfile({...p,qualificationCountry:["TW"]}));assert.throws(()=>validateProfile({...p,countries:[["GB"]]}))});
