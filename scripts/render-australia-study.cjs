@@ -4,6 +4,7 @@ const line='<a href="https://line.me/ti/p/VSAsRYk6-5" target="_blank" rel="noope
 const routes=['taiwan-australia-study','australia-health-degrees'].map(slug=>'/zh/services/'+slug+'/');
 const esc=x=>x.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
 for(const [i,[name,sub,intro,facts,items,q,a]] of pages.entries()){
+ if(i===1)continue; // 下集已改為卡片頁：content/australia-health-degrees.json
  const path=routes[i],slug=path.split('/')[3],part=i?'下集':'上集';
  const opt=v=>[...new Set(items.map(r=>r[v]))].map(x=>'<option>'+x+'</option>').join('');
  const cats=i?['醫學,牙醫','物理治療,職能治療','藥學','護理']:['高職','學測','預科','學士'];
