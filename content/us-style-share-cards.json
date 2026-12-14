@@ -2984,5 +2984,16 @@
   ]
 },
  {"route":"/zh/summer-school-alliance/taiwan/","slug":"taiwan-winter","head":"台灣冬校","en":"Taiwan Winter School","items":["高中理工營隊","大學冬季研習","日期與報名費用"]},
- {"route":"/zh/services/taiwan-business-graduate-exam/","slug":"taiwan-business-graduate-exam","head":"台灣跨考\n商管研究所","en":"Business Master's Admissions in Taiwan","items":["116 學年度考試入學","各校考科與計分比例","跨科報考與入學補修"]}
+ {"route":"/zh/services/taiwan-business-graduate-exam/","slug":"taiwan-business-graduate-exam","head":"台灣跨考\n商管研究所","en":"Business Master's Admissions in Taiwan","items":["116 學年度考試入學","各校考科與計分比例","跨科報考與入學補修"]},
+ {
+  "route": "/zh/services/au-pair-support/",
+  "slug": "au-pair-support",
+  "head": "互惠生",
+  "en": "Au Pair Programme",
+  "items": [
+   "比利時等 20 國",
+   "家庭已找好 ¥2,800",
+   "合同審核與遞簽"
+  ]
+ }
 ]
