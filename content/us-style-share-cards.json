@@ -218,9 +218,9 @@
   "head": "法國高商留學",
   "en": "France Business Schools",
   "items": [
-   "IÉSEG",
-   "NEOMA",
-   "emlyon"
+   "14 所管理碩士",
+   "FT 2026 排名",
+   "學費與 GMAT"
   ]
  },
  {
@@ -2995,5 +2995,7 @@
    "家庭已找好 ¥2,800",
    "合同審核與遞簽"
   ]
- }
+ },
+ {"route":"/zh/services/special-education-masters/","slug":"special-education-masters","head":"特殊教育留學","en":"Special Education Masters","items":["16 個特教碩士","英港澳美新","跨專業可申"]},
+ {"route":"/zh/services/belgium-working-holiday/","slug":"belgium-working-holiday","head":"比利時打工度假","en":"Belgium Working Holiday","items":["台灣每年 200 名","打工進修各 6 個月","三區找工渠道"]}
 ]
