@@ -39,3 +39,6 @@ test('verified awarding institution gate 3',async()=>{const q=await resolveAward
 test('verified awarding institution gate 4',async()=>{const q=await resolveAwardingInstitution(async()=>[{id:"uni-x"},{id:"uni-x"}],{...p,institutionId:'uni-x'});assert.equal(q.institutionId,undefined)});
 test('verified awarding institution gate 5',async()=>{const q=await resolveAwardingInstitution(async()=>{throw Error("unexpected query")},{...p,institutionId:" "});assert.equal(q.institutionId,undefined)});
 test('verified awarding institution gate 6',async()=>{assert.throws(()=>validateProfile({...p,qualificationCountry:["TW"]}));assert.throws(()=>validateProfile({...p,countries:[["GB"]]}))});
+
+import {ieltsScoresConsistent} from '../lib/education-engine.mjs';
+test('IELTS official rounding and inconsistent scores',()=>{assert.equal(ieltsScoresConsistent(6.5,5,[6.5,6.5,5,7]),true);assert.equal(ieltsScoresConsistent(6,null,[6.5,6.5,5.5,6]),true);assert.throws(()=>validateProfile({...p,englishScore:8,englishComponents:[7,7,6.5,6.5]}));assert.throws(()=>validateProfile({...p,englishScore:6,englishComponentMin:7}));assert.equal(validateProfile({...p,englishComponents:[7,7,6.5,6.5]}).englishScore,7);});
