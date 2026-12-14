@@ -69,6 +69,7 @@ const groups=[
       ["中東碩士","/zh/services/middle-east-masters/","沙特、阿聯、卡塔爾、埃及、約旦、摩洛哥碩士：全額獎學金、阿語碩士、學費與要求。"],
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
       ["傳播研所","/zh/services/taiwan-communication-graduate-exam/","台灣傳播研究所考科拆解、時事申論練習與資料審查準備。"],
+      ["商管研所","/zh/services/taiwan-business-graduate-exam/","台灣 116 學年度商管跨考：7 校 10 組，查考科、書審、面試與補修。"],
       ["藝史院校","/zh/services/art-history-masters-schools/","藝術史與視覺文化碩士院校集錦：英國、北美、歐洲、港新台、澳紐 93 個項目。"],
       ["荷蘭音樂","/zh/services/netherlands-conservatories/","荷蘭音樂學院申請：阿姆斯特丹音樂學院、海牙皇家等 5 所，錄影預選、試音與學費。"],
       ["史博院校","/zh/services/history-phd-schools/","全球與帝國史、思想史博士院校集錦：英國、北美、歐洲、亞太 47 個項目。"],

@@ -194,7 +194,7 @@ require('./scripts/render-immigration-info.cjs');
 require('./scripts/render-confidentiality.cjs');
 require('./scripts/apply-pay-note.cjs');
 require('./scripts/render-othm-qualifications.cjs');
-require('child_process').execFileSync(process.execPath,['scripts/render-herald.cjs','--service','content/mainland-kaoyan.json'],{stdio:'inherit'});
+require('child_process').execFileSync(process.execPath,['scripts/render-herald.cjs','--service','content/mainland-kaoyan.json','--service','content/taiwan-business-graduate-exam.json'],{stdio:'inherit'});
 require('./scripts/render-stage-design.cjs');
 // 全站 hero＋頂部返回條（必須最後執行）
 for (const f of ['apply-page-hero.cjs','apply-hero-facts.cjs','apply-page-hero.cjs']) require('child_process').execFileSync(process.execPath,[require('path').join(__dirname,'scripts',f)],{stdio:'inherit'});
