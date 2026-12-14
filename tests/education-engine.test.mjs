@@ -23,3 +23,11 @@ test('unknown institution scope does not match unknown applicant institution',()
 test('unverified programme cannot generate a formal grade gap',()=>{for(const course of [{...c,review_status:'pending'},{...c,intake_year:2027},{...c,reviewed_on:'2024-01-01'}]){const x=assess({...p,grade:2},course,[r],now);assert.equal(x.status,'review_required');assert.equal(x.gaps.length,0);}});
 test('invalid calendar date is not a verified source date',()=>assert.equal(assess(p,c,[{...r,reviewed_on:'2026-11-31'}],now).status,'review_required'));
 test('source remains fresh throughout its 365th UTC calendar day',()=>assert.equal(assess(p,{...c,reviewed_on:'2025-12-13'},[{...r,reviewed_on:'2025-12-13'}],now).status,'published_thresholds_met'));
+
+test('unknown awarding institution must not bypass institution-specific requirements',()=>assert.equal(assess(p,c,[r,{...r,institution_scope:'uni-x'}],now).status,'review_required'));
+test('exact institution uses its own threshold',()=>assert.equal(assess({...p,institutionId:'uni-x'},c,[r,{...r,institution_scope:'uni-x',min_grade:3.5}],now).status,'needs_improvement'));
+test('pending or stale specific rule blocks general fallback',()=>{for(const rule of [{...r,institution_scope:'uni-x',review_status:'pending'},{...r,institution_scope:'uni-x',reviewed_on:'2024-01-01'}])assert.equal(assess({...p,institutionId:'uni-x'},c,[r,rule],now).status,'review_required')});
+test('different known institution can use all-institutions rule',()=>assert.equal(assess({...p,institutionId:'uni-y'},c,[r,{...r,institution_scope:'uni-x'}],now).status,'published_thresholds_met'));
+test('pending general or malformed scope blocks formal comparison',()=>{for(const rule of [{...r,review_status:'pending'},{...r,institution_scope:null}])assert.equal(assess(p,c,[r,rule],now).status,'review_required')});
+test('prior intake specific rule does not block current general rule',()=>assert.equal(assess(p,c,[r,{...r,institution_scope:'uni-x',intake_year:2027}],now).status,'published_thresholds_met'));
+test('multiple matching institution rules remain unresolved',()=>assert.equal(assess({...p,institutionId:'uni-x'},c,[r,{...r,institution_scope:'uni-x'},{...r,institution_scope:'uni-x',min_grade:3.5}],now).status,'review_required'));
