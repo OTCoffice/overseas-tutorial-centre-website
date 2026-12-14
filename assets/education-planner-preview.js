@@ -10,7 +10,7 @@ function compact(v){if(Array.isArray(v))return v.map(compact).join('；');if(v&&
 function details(parent,label,rows,renderer){if(!Array.isArray(rows)||!rows.length)return;const d=add(parent,'details');add(d,'summary',label+'（'+rows.length+'）');for(const r of rows)renderer(d,r)}
 function item(out,title,sub){const c=add(out,'article',undefined,'item');add(c,'h3',title);if(sub)add(c,'p',sub,'meta');return c}
 async function request(path,options={}){const r=await fetch(path,{...options,headers:{Accept:'application/json',...(options.headers||{})},cache:'no-store',credentials:'same-origin',signal:AbortSignal.timeout(25000)});let j;try{j=await r.json()}catch{throw Error('伺服器未回傳有效資料')}if(!r.ok)throw Error(j.error||'查詢失敗');return j}
-const forms={plan:$('plan-form'),catalogue:$('catalogue-form'),equiv:$('equiv-form'),career:$('career-form')};
+const forms={plan:$('plan-form'),catalogue:$('catalogue-form'),equiv:$('equiv-form'),career:$('career-form'),psc:$('psc-form')};
 $('eq-country').replaceChildren(...Array.from(forms.plan.elements.origin.options,o=>o.cloneNode(true)));
 function val(f,k){return f.elements[k].value.trim()}
 function num(f,k){const v=val(f,k);return v===''?null:Number(v)}
@@ -43,3 +43,11 @@ async function catalogue(reset){if(pending.get('catalogue'))return;if(reset){cat
 forms.catalogue.addEventListener('submit',e=>{e.preventDefault();catalogue(true)});$('next').addEventListener('click',()=>{catPage++;catalogue(false)});
 forms.equiv.addEventListener('submit',e=>{e.preventDefault();run('equiv',async(out,s)=>{const j=await request('/api/education-equivalences?'+new URLSearchParams({country:val(forms.equiv,'country')}));s.textContent=j.rows.length+' 筆指引。'+j.notice;for(const x of j.rows){const c=item(out,x.receiving_institution,x.receiving_unit+' · '+x.target_standard);add(c,'p',x.awarding_institution_scope);add(c,'p',x.min_grade==null?'依學位等級／個別核對':display(x.min_grade)+(x.max_grade==null?'':'–'+x.max_grade)+' '+display(x.grade_scale));add(c,'p',compact(x.conditions),'meta');link(c,x.official_url)}})});
 forms.career.addEventListener('submit',e=>{e.preventDefault();run('career',async(out,s)=>{const j=await request('/api/education-outcomes?'+new URLSearchParams({country:val(forms.career,'country'),q:val(forms.career,'q')}));s.textContent=j.rows.length+' 筆統計。'+j.notice;for(const x of j.rows){const c=item(out,x.subject_or_occupation,x.geography);add(c,'p',x.metric+'：'+x.value+' '+x.unit,'fee');add(c,'p',x.cohort);if(x.licence)add(c,'p',x.licence,'meta');link(c,x.source_url)}})});
+
+forms.psc.addEventListener('submit',e=>{e.preventDefault();run('psc',async(out,s)=>{
+ const institution=val(forms.psc,'institution'),programme=val(forms.psc,'programme');
+ const j=await request('/api/education-outcomes?'+new URLSearchParams({kind:'psc-coop',country:'CA',institution,programme}));
+ if(j.evidence_kind!=='historical_work_experience_listing'||j.admission_decision!==null||j.placement_guarantee!==false||j.identity_scope!=='source_name_only'||!Array.isArray(j.rows))throw Error('資料類別未核實');
+ s.textContent='2026-09-01 歷史名錄：'+j.rows.length+' 筆'+(j.truncated?'（只顯示首50筆，請縮小課程範圍）':'')+'。不代表錄取、認證、移民資格或實習安排；無結果不代表不合資格。';
+ for(const x of j.rows){const c=item(out,x.programme_name,x.institution_name);add(c,'p','學術級別：'+display(x.academic_level)+'｜課程類型：'+display(x.programme_type));add(c,'p','課程長度：'+display(x.programme_length)+'｜實習期：'+display(x.term_duration));if(x.specialization)add(c,'p','方向：'+x.specialization);if(x.licence)add(c,'p',x.licence,'meta');link(c,x.source_url,'加拿大政府名錄')}
+})});
