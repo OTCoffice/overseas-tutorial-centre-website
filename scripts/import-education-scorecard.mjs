@@ -1,17 +1,5 @@
 // Source-scoped historical UNITIDs; not accreditation or current admissions.
-function* csvRows(input){
- let row=[],field='',quoted=false,closed=false;
- for(let i=0;i<input.length;i++){
-  const c=input[i];
-  if(quoted){if(c==='"'){if(input[i+1]==='"'){field+='"';i++;}else{quoted=false;closed=true;}}else field+=c;continue;}
-  if(c===','){row.push(field);field='';closed=false;continue;}
-  if(c==='\r'||c==='\n'){if(c==='\r'&&input[i+1]==='\n')i++;row.push(field);yield row;row=[];field='';closed=false;continue;}
-  if(closed)throw Error('Invalid trailing quoted field');
-  if(c==='"'){if(field!=='')throw Error('Unexpected quote');quoted=true;}else field+=c;
- }
- if(quoted)throw Error('Unterminated CSV quote');
- if(row.length||field!==''||closed){row.push(field);yield row;}
-}
+import {csvRows} from '../lib/education-csv.mjs';
 const states=new Set('AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' '));
 function parseSnapshot(input){
  const iter=csvRows(input.replace(/^\uFEFF/,'')),header=iter.next().value||[];
