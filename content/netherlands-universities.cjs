@@ -1,0 +1,25 @@
+const { renderCardDirectory } = require('./card-directory.cjs');
+const { apcss, rulecss } = require('./card-page-styles.cjs');
+const a = require('./netherlands-universities.json');
+const W = '/zh/universities/netherlands/#topic-4';
+module.exports = () => {
+  let html = require('./professional-service-page.cjs')(a);
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 荷蘭</nav>', '<nav aria-label="麵包屑"><a href="/zh/universities/" class="page-parent-link">院校目錄</a> / 荷蘭</nav>');
+  html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
+  const tabs = a.groups.map(g => ({ id: g.label, label: g.label }));
+  const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
+  const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
+  const dir = renderCardDirectory({
+    title: '院校目錄', subtitle: '共 25 張卡：經濟商科六校，另有綜合、理工農科和應用科技大學；列排名、非歐盟學費和入學要求。',
+    searchPlaceholder: '搜尋 鹿特丹、經濟、學測', groupTitle: '按類瀏覽', groups: a.groups,
+    tabs, tipLabel: '先說清楚', tip: '學費按非歐盟本科生計；標「第三方資料」的數字，報名前請到官網核對。排名為 QS 2027 世界大學綜合排名。',
+    cards
+  }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
+  const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
+  if (start < 0 || end < 0) throw Error('topic markers changed');
+  const intro = `<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`;
+  const css = `<style>.nl-tb{overflow-x:auto}.nl-tb table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.6}.nl-tb th,.nl-tb td{border:1px solid #e4dcc8;padding:8px 10px;text-align:left;vertical-align:top}.nl-tb th{background:#1b263d;color:#fff}.nl-tb td:first-child{white-space:nowrap;font-weight:700;color:#74333a}html body .cd .cd-card .cd-desc{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;min-height:calc(4 * 1.75em)}html body .cd .cd-card .cd-desc p{margin:0}.cd .cd-fee-table{overflow-x:auto}.cd .cd-fee-table .btn{white-space:nowrap!important;padding:8px;min-width:3.5em}.cd .cd-fee-table caption{text-align:left;font-weight:700;margin-bottom:8px}.cd .cd-fee-table td:nth-child(2),.cd .cd-fee-table td:last-child{white-space:nowrap}html body .cd input.cd-search{width:220px!important;min-width:0!important;max-width:100%!important;height:30px;padding:4px 8px!important;font-size:12px!important;margin-left:auto}html body .cd input.cd-search:focus{font-size:16px!important}@media(max-width:700px){html body .cd input.cd-search{margin-left:0;flex:0 0 auto!important}}</style>`;
+  const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
+  const after = `<section class="cv-intro" id="preparation"><h2>學歷對照</h2><p>以經濟系為例，同一份學歷各校要求不同。</p><div class="nl-tb"><table><thead><tr><th>學校</th><th>A-Level 申請</th><th>台灣高中畢業證書</th></tr></thead><tbody><tr><td>鹿特丹</td><td>3 科 A-Level（數學至少 B）＋3 科 GCSE</td><td>可報，另須數學檢定＋英語考試</td></tr><tr><td>馬斯垂克</td><td>3 科 A-Level＋3 科不同科目 GCSE，含數學</td><td>不在名單，個別審核</td></tr><tr><td>蒂爾堡</td><td>3 科 A-Level＋3 科 GCSE；會計個別審核，三科都要 B</td><td>平均 85%＋學測 61 以上，或平均 85%＋AP 4 科</td></tr><tr><td>阿姆斯特丹</td><td>按校方學歷查詢器，數學須達標</td><td>按校方學歷查詢器</td></tr></tbody></table></div><p>高中畢業證書能不能代替 GCSE，鹿特丹、馬斯垂克和蒂爾堡官網都沒有寫可以，報考前先寫信給招生處確認。</p></section><section class="cv-intro" id="official"><details><summary>官方資料</summary><ul><li><a href="https://www.studyinnl.org/" target="_blank" rel="noopener">Study in NL ↗</a>（荷蘭官方留學網站）</li><li><a href="https://www.studielink.nl/" target="_blank" rel="noopener">Studielink ↗</a>（荷蘭大學統一報名系統）</li><li><a href="https://www.topuniversities.com/world-university-rankings?countries=nl" target="_blank" rel="noopener">QS 2027 荷蘭排名 ↗</a></li></ul></details></section><span id="consultation"></span>`;
+  return (html.slice(0, start) + intro + dir + after + html.slice(end)).replace("</head>", css + graybar + apcss + rulecss + "</head>");
+};
