@@ -191,6 +191,20 @@
         "group": "cost"
       },
       {
+        "id": "ex-taiwan-trip",
+        "tab": "cost",
+        "group": "cost",
+        "region": "費用行前",
+        "title": "順遊台灣",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">交換期間去台灣 <i>Mainland students abroad · Taiwan visit</i></span><span class=\"ap-v tbd\">看審核</span></p><p class=\"ap-en\">Category 3 tourism permit · apply online</p><div class=\"ap-tags\"><span>大陸學生</span><span>在韓期間</span><span>線上申請</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>類別</dt><dd>台灣移民署「赴國外留學」第三類觀光</dd><dt>證件</dt><dd>大陸護照（6 個月以上效期）</dd><dt>資格</dt><dd>在韓學生證或 3 個月內在學證明＋韓國簽證</dd><dt>時間</dt><dd class=\"ap-tbd\">至少提前 1 個月送件；交換生能否算留學由移民署審核</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要在韓國讀書期間申請和出發，回國後就不能用這個身分辦了。</p>",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.gov.tw/5382/5385/7244/7250/7257/7266/36084/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 內政部移民署</p><p>大陸地區人民赴國外留學者，可經移民署「境外人士線上申辦系統」申請來台觀光（第三類）。應備大陸所發尚餘 6 個月以上效期之旅行證件，以及目前就讀學校之有效學生證或最近 3 個月內開立之在學證明及再入國簽證。移民署建議至少提前 1 個月送件，獲准取得入境證後再訂機票。一學期交換生是否符合「留學」由移民署個案審核。</p><p class=\"cd-source\">核對：2026-12-15。非官方譯文，以移民署最新公告為準。</p>"
+      },
+      {
         "id": "gks-exchange",
         "tab": "cost",
         "region": "獎學金",
