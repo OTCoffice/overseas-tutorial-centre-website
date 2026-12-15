@@ -3049,5 +3049,8 @@
  {"route":"/zh/services/grant-funding/","slug":"grant-funding","head":"政府資助","en":"Grant & Funding Advisory","items":["官方資助","資格初評","申請規劃"]},
   {"route":"/zh/application-fees/","slug":"application-fees","head":"留學申請收費標準","en":"Application Fees","items":["適用院校免費代辦","同等服務參考價六折","第三方費用另計"]},
  {"route":"/zh/services/course-description/","slug":"course-description","head":"課程描述","en":"Course Description","items":["中英雙語範本","各國要求・學分對照","按科目收費"]},
-  {"route":"/zh/services/australia-family-study/","slug":"australia-family-study","head":"澳洲低齡留學\n與全家移居","en":"Australia: Family Study & Migration","items":["低齡入學・陪讀","僱主擔保・工簽","全家技術移民"]}
+  {"route":"/zh/services/australia-family-study/","slug":"australia-family-study","head":"澳洲低齡留學\n與全家移居","en":"Australia: Family Study & Migration","items":["低齡入學・陪讀","僱主擔保・工簽","全家技術移民"]},
+  {"route":"/zh/australia-visa-refusal/","slug":"australia-visa-refusal","head":"澳洲拒簽\n覆核與重新申請","en":"Australia Visa Refusal","items":["21 天行政覆核","境外補強重遞","虛假資料 3 年禁簽"]},
+  {"route":"/zh/australia-job-search-coaching/","slug":"australia-job-search-coaching","head":"澳洲求職\n履歷・工權・擔保","en":"Australia Job Search","items":["7 個求職網站","最低工資 A$26.44","擔保門檻 A$79,423"]},
+  {"route":"/zh/language-school-alliance/australia/","slug":"australia-language-schools","head":"澳洲語校\n學費比較","en":"Australia Language Schools","items":["悉尼・墨爾本・昆州","每週學費一覽","打工度假讀 4 個月"]}
 ]

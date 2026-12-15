@@ -49,6 +49,7 @@ function write(route,title,description,body,slug,share={}){const file=path.join(
 for(const c of selectedData){
  if(c.slug==='new-zealand')continue; // card page: content/new-zealand-language-schools.cjs (render-herald)
  if(c.slug==='singapore')continue; // card page: content/singapore-language-schools.cjs (render-herald)
+ if(c.slug==='australia')continue; // card page: content/australia-language-schools.cjs (render-herald)
  if(c.slug==='canada'){entries.push(...require('../content/canada-language-directory.cjs')());continue;}
  if(c.slug==='south-korea'){entries.push(...require('../content/korea-language-directory.cjs')());continue;}
  const regions=[...new Set(c.schools.map(s=>s.region))],types=[...new Set(c.schools.map(s=>s.type))];

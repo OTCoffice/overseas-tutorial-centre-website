@@ -1,3 +1,4 @@
+if(!process.env.FORCE_OLD_AU_LIST){console.log('澳洲語校已改為卡片頁：node scripts/render-herald.cjs --service content/australia-language-schools.json');process.exit(0);}
 const fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'..');
 const {pageShell}=require('../site');
