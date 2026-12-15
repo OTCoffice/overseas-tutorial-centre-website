@@ -1,0 +1,3 @@
+const {pageShell}=require('../site');
+const a=require('./course-description.json');
+module.exports=()=>{let html=pageShell({title:a.titleZh,path:a.path,lang:'zh-Hant',locale:'zh',current:'services',description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:'課程描述｜Course Description',body:'<style id="course-description-css">'+a.css+'</style>'+a.heroHtml+a.bodyHtml});return require('./hero-facts.cjs').heroFacts(html,a.heroFacts).replace('<a class="page-parent-link" href="/zh/services/">','<a class="page-parent-link" href="/zh/services/categories/study/">').replace('</head>','<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f"></head>');};

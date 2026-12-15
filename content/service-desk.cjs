@@ -111,7 +111,8 @@ const groups=[
       ["美碩推薦","/zh/services/us-masters-recommendation-letters/","美國文科碩士推薦信要求、選交項目、推薦人與網申提交。"],
       ["推薦信","/zh/services/recommendation-letters/","按推薦人口吻起草，一頁約四五百字；推薦人審閱同意後簽名或自行提交，港碩、英碩、美碩要求。"],
       ["學信報告","/zh/services/chsi-report-guide/","港碩、港本材料：學籍、學歷、學位與成績驗證辦理指南。"],
-      ["學歷認證","/zh/services/credential-evaluation-document-coordination/","WES 等學歷評估文件、原校重送與收件跟進。"]
+      ["學歷認證","/zh/services/credential-evaluation-document-coordination/","WES 等學歷評估文件、原校重送與收件跟進。"],
+      ["課程描述","/zh/services/course-description/","中英雙語課綱、課程描述、各國要求、學分對照及逐科報價。"]
     ]],
     ["study-exchange","短期遊學",[
       ["語校聯盟","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
