@@ -123,6 +123,7 @@ const groups=[
       ["簡報競賽","/zh/services/presentation-engineering-contests/","大學生寒假：英文演講會、全國英語簡報比賽、土木抗震盃與一月工程冬校。"],
       ["研學評估","/zh/services/study-tour-programme-review/","名校參訪、寒暑校及第三方研學的課程、主辦、費用與退款資料比較。"],
       ["藝術駐村","/zh/services/art-study-residency/","14國藝術短課、自費及徵選駐村；按國家查看資格、費用與申請安排。"],
+      ["美國訪學","/zh/services/us-visiting-student/","沒有交換名額也可自費赴美讀一學期至一年：15 校學費、均分與申碩選課。"],
       ["歐洲交換","/zh/services/europe-exchange-support/","交換選校、選課、學分、均分與升碩銜接。"],
       ["韓國交換","/zh/services/korea-exchange-support/","韓國交換選校、課程語言、學分與行前準備。"],
       ["台灣交換","/zh/services/taiwan-exchange-support/","陸港澳學生赴台交換研修：11 校比較、入臺許可、學分與費用。"],
