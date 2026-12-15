@@ -197,6 +197,7 @@ const groups=[
       ["實習申請","/zh/services/internship-coaching/","實習方向、申請面試、在崗復盤與成果整理。"],
       ["新傳實習","/zh/services/media-remote-internship/","新聞與傳播類遠程實踐；項目費 £150，任務及時數報名前確認。"],
       ["農業實習","/zh/services/europe-agriculture-internship/","丹麥、德國接收渠道、農場案例、薪酬食宿與申請支援。"],
+      ["政府交流","/zh/services/uk-government-authorised-exchange/","UKVI 31 項認可計劃：實習、研究、專業培訓、擔保機構與申請步驟。"],
       ["日本實習","/zh/services/japan-internship/","台灣大學生暑期赴日實習：特定活動、打工度假、2027 年 7–8 月項目與截止日。"],
       ["獅城實習","/zh/services/singapore-internship-support/","TEP 資格、履歷面試、雇主條件與行前預算。"],
       ["美國ITP","/zh/services/usa-itp-support/","J-1 Intern、Trainee 資格、培訓安排、申請準備與費用。"]
@@ -306,7 +307,7 @@ const overviewCard=([id,label,desc,rows])=>`<section class="desk-overview-card" 
 const careerRows=byId('learning')[3].filter(r=>['internships','careers'].includes(r[0]));
 const extras=[['publishing','翻譯・出版','翻譯、文件與出版製作。',byId('publishing')[3].filter(r=>r[0]!=='business')],['publishing','商務・支援','採購、商務對接與AI應用。',byId('publishing')[3].filter(r=>r[0]==='business')],['partners','機構・合作','院校合作、活動與機構支援。',byId('partners')[3]]];
 const overview=`<div class="desk-primary-grid">${overviewGroups.map(overviewCard).join('')}</div><section class="desk-career" id="careers"><h2>求職・實習</h2><p>履歷、面試與實習申請。</p><nav aria-label="求職・實習">${overviewLinks('learning',careerRows)}<a href="/zh/services/international-application-support/">海外工作與國際項目專業陪跑</a></nav></section><section class="desk-extra" id="professional"><h2>專業・合作</h2><div class="desk-extra-grid">${extras.map(([id,label,desc,rows])=>`<section><h3>${label}</h3><p>${desc}</p><nav aria-label="${label}">${overviewLinks(id,rows)}</nav></section>`).join('')}</div></section>`;
-const moreGroups=[{group:['careers','求職・實習','履歷、面試與實習申請。',careerRows],ids:['careers'],href:categoryPath('learning'),extra:[{label:'國際項目',href:'/zh/services/international-application-support/'}]},...extras.map((g,i)=>({group:g,ids:[['professional','business','partners'][i]],href:categoryPath(g[0])}))];
+const moreGroups=[{group:['careers','求職・實習','履歷、面試與實習申請。',careerRows],ids:['careers'],href:categoryPath('learning'),extra:[{label:'國際項目',href:'/zh/services/international-application-support/'},{label:'政府交流',href:'/zh/services/uk-government-authorised-exchange/'}]},...extras.map((g,i)=>({group:g,ids:[['professional','business','partners'][i]],href:categoryPath(g[0])}))];
 const overviewButtons=[...overviewGroups.map(([id,label])=>[id,label]),['careers','求職・實習'],['professional','專業・合作']];
 const title=selected?.[1] ?? '服務總台';
 const body=css+`<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout">
