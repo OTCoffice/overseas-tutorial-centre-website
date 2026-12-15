@@ -130,11 +130,11 @@
    "code": "墨爾本大學",
    "title": "中學教學碩士",
    "chips": [
-    "2 年",
+    "2 年或 1.5 年",
     "3 月／7 月入學",
     "國際生獎學金"
    ],
-   "intro": "墨大中學教學碩士全日制 2 年，3 月或 7 月入學；國際生入讀可申請一次性 A$5,000 院長獎學金。",
+   "intro": "墨大中學教學碩士全日制 2 年，可選 1.5 年加速模式（3 個學期，含夏季、冬季課），3 月或 7 月入學；國際生入讀可申請一次性 A$5,000 院長獎學金。",
    "facts": [
     [
      "排名",
@@ -154,11 +154,15 @@
     ],
     [
      "學制",
-     "2 年全日制"
+     "2 年全日制；加速 1.5 年"
     ]
    ],
    "url": "https://study.unimelb.edu.au/find/courses/graduate/master-of-teaching-secondary/fees/",
    "details": [
+    [
+     "加速模式",
+     "Accelerated Mode：共 200 學分，3 個學期全日制約 18 個月完成；CRICOS 代碼 093406G。"
+    ],
     [
      "獎學金",
      "教育學院 Dean’s Global Excellence Scholarship：國際生入讀教學碩士、教育碩士或 TESOL 碩士，一次性 A$5,000。"
@@ -168,6 +172,10 @@
     [
      "Unimelb Master of Teaching (Secondary) fees",
      "https://study.unimelb.edu.au/find/courses/graduate/master-of-teaching-secondary/fees/"
+    ],
+    [
+     "Unimelb course structure",
+     "https://study.unimelb.edu.au/find/courses/graduate/master-of-teaching-secondary/structure/"
     ]
    ],
    "en": "The University of Melbourne",
@@ -723,6 +731,67 @@
     "分州查詢"
    ],
    "checked": "2026-12-13"
+  },
+  {
+   "id": "accel-485",
+   "subject": "mig",
+   "region": "澳洲",
+   "badge": "官方資料",
+   "code": "畢業工簽",
+   "title": "加速讀完能辦 485",
+   "intro": "485 看兩條：課程在 CRICOS 登記滿 92 週（兩學年），且在澳洲境內讀了至少 16 個日曆月。2 年課程加速 1.5 年讀完（約 18 個月），兩條都能過。",
+   "facts": [
+    [
+     "學制",
+     "CRICOS 登記至少 92 週"
+    ],
+    [
+     "時間",
+     "境內至少 16 個日曆月"
+    ],
+    [
+     "遞交",
+     "畢業後 6 個月內"
+    ],
+    [
+     "學簽",
+     "課程結束後多 2 個月；11–12 月結束給到次年 3 月 15 日"
+    ]
+   ],
+   "details": [
+    [
+     "怎麼算",
+     "92 週看的是課程在 CRICOS 的登記時長，不是本人實際讀了多久；16 個日曆月從正式上課起算到完成課程日，須持可讀書的簽證在澳洲境內。"
+    ],
+    [
+     "加速風險",
+     "學校須向移民局報告課程時長改變；如再抵免學分或縮到不足 16 個月，就可能不符合。選課前先跟學校國際學生辦公室確認。"
+    ],
+    [
+     "學簽期限",
+     "10 個月以上課程，學簽一般給到 CoE 結束日後 2 個月；若在 11–12 月結束，通常給到次年 3 月 15 日。提早讀完，學校會報告，簽證可能被縮短，所以畢業後要盡快遞 485。"
+    ]
+   ],
+   "sources": [
+    [
+     "Home Affairs：Australian study requirement",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/australian-study-requirement"
+    ],
+    [
+     "Home Affairs：學簽停留期",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/length-of-stay"
+    ],
+    [
+     "Unimelb：改變課程時長對簽證的影響",
+     "https://students.unimelb.edu.au/student-support/international-student-support/visas/visa-implications-of-changing-your-enrolment"
+    ]
+   ],
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/australian-study-requirement",
+   "chips": [
+    "92 週",
+    "16 個月"
+   ],
+   "checked": "2026-12-15"
   },
   {
    "id": "au-points",
