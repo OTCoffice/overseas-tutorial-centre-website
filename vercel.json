@@ -175,6 +175,14 @@
     {
       "source": "/api/education-outcomes/",
       "destination": "/api/study-helper/?otcEducation=outcomes"
+    },
+    {
+      "source": "/api/education-eju",
+      "destination": "/api/study-helper?otcEducation=eju"
+    },
+    {
+      "source": "/api/education-eju/",
+      "destination": "/api/study-helper/?otcEducation=eju"
     }
   ]
 }
