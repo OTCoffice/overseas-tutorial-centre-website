@@ -1,0 +1,425 @@
+{
+ "slug": "spain-language-schools",
+ "path": "/zh/language-school-alliance/spain/",
+ "name": "西班牙",
+ "sub": "語校聯盟・西班牙語校・零基礎讀到能開口",
+ "summary": "西班牙語校：馬德里、巴塞隆納、馬拉加、薩拉曼卡、瓦倫西亞等地 16 所語校與大學語言中心，列明每週學費、期程與入學要求；附台灣免簽 90 天、學生簽證與零基礎讀多久的說明。",
+ "audience": "西文零基礎或想把西文讀到能日常對話的大學生、上班族，以及想先讀語言再升學的人。",
+ "items": [
+  [
+   "免費比較",
+   "按預算、城市、週數比較語校。"
+  ],
+  [
+   "報名住宿",
+   "報名、寄宿家庭、宿舍與接機安排。"
+  ],
+  [
+   "簽證材料",
+   "免簽入境或學生簽證材料。"
+  ]
+ ],
+ "materials": "護照、預計出發日期與週數、預算、西文程度（零基礎也可）、想去的城市、住宿偏好。",
+ "english": "SPAIN LANGUAGE SCHOOLS",
+ "line": "Estudia · Habla · Vive",
+ "related": "/zh/language-school-alliance/",
+ "relatedName": "語校聯盟",
+ "titleZh": "西班牙語校｜馬德里・巴塞隆納・馬拉加・薩拉曼卡學費比較、台灣免簽 90 天與學生簽證｜海外督導 OTC",
+ "shareImageZh": "/assets/social/spain-language-schools-share-20261215.png",
+ "socialImageVersion": "v=20261215-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-15",
+ "feeScope": "簽約語校申請免費代辦；大學附設語言中心按院校確認。學生簽證或其他委託服務開始前書面列明內容、費用及時間。",
+ "thirdPartyCosts": "學費、報名費、教材費、住宿、接機、保險、簽證費及機票由本人支付。",
+ "outcomes": "錄取、分班由學校決定；簽證由西班牙駐外單位審批，入境由邊境官員決定。",
+ "intro": "西班牙語校幾乎都是全西文授課，零基礎也照樣進班：老師用簡單西文、圖片和動作帶，不靠英文翻譯，所以進步快。一般每週 20 堂（每堂約 50–55 分鐘），每週一開課，可讀 1 週到 1 年。零基礎想讀到能日常對話，大多要 3 個月左右的全日課（估算，看個人投入）。台灣護照讀 90 天內免簽；超過 90 天要先在台灣辦學生簽證。卡上學費標明年份或第三方來源，報名前以學校最新報價為準。",
+ "cards": [
+  [
+   "馬德里",
+   "唐吉訶德",
+   "馬德里",
+   "",
+   {
+    "mini": true,
+    "zh": "唐吉訶德西語學校（馬德里）",
+    "en": "don Quijote Madrid",
+    "loc": "馬德里 Madrid｜馬德里自治區",
+    "prog": "密集西語 20 Intensive Spanish 20",
+    "fee": "€245／週（24 週以上 €180／週）",
+    "len": "1–52 週，每週一開課",
+    "req": "入學分級測試；零基礎可讀",
+    "tag": "連鎖名校",
+    "href": "https://www.donquijote.org/download/prices"
+   }
+  ],
+  [
+   "馬德里",
+   "康普頓斯",
+   "馬德里",
+   "",
+   {
+    "mini": true,
+    "zh": "馬德里康普頓斯大學外國人西語課",
+    "en": "Universidad Complutense de Madrid",
+    "loc": "馬德里 Madrid｜馬德里自治區",
+    "prog": "暑期密集西語 I Intensive Spanish Course I",
+    "fee": "€626／2 週（40 小時）",
+    "len": "7 月 2 週，每天 4 小時",
+    "req": "A1–C2 分班",
+    "tag": "大學附設",
+    "href": "https://www.ucm.es/ccee-en/intensive-spanish-course-i-summer"
+   }
+  ],
+  [
+   "巴塞隆納",
+   "Expanish",
+   "巴塞隆納",
+   "",
+   {
+    "mini": true,
+    "zh": "Expanish 西語學校（巴塞隆納）",
+    "en": "Expanish Barcelona",
+    "loc": "巴塞隆納 Barcelona｜加泰隆尼亞",
+    "prog": "密集西語 Intensive Spanish 20",
+    "fee": "€260／週（40 週以上 €182／週）",
+    "len": "1 週起，每週一開課",
+    "req": "入學分級測試",
+    "tag": "長讀便宜",
+    "href": "https://expanish.com/pt/escola-barcelona/precos"
+   }
+  ],
+  [
+   "巴塞隆納",
+   "唐吉訶德",
+   "巴塞隆納",
+   "",
+   {
+    "mini": true,
+    "zh": "唐吉訶德西語學校（巴塞隆納）",
+    "en": "don Quijote Barcelona",
+    "loc": "巴塞隆納 Barcelona｜加泰隆尼亞",
+    "prog": "密集西語 20 Intensive Spanish 20",
+    "fee": "€245／週（24 週以上 €180／週）",
+    "len": "1–52 週，每週一開課",
+    "req": "入學分級測試；零基礎可讀",
+    "tag": "連鎖名校",
+    "href": "https://www.donquijote.org/download/prices"
+   }
+  ],
+  [
+   "巴塞隆納",
+   "Olé語校",
+   "巴塞隆納",
+   "",
+   {
+    "mini": true,
+    "zh": "Olé 語言學校（巴塞隆納）",
+    "en": "Olé Languages Barcelona",
+    "loc": "巴塞隆納 Barcelona｜加泰隆尼亞",
+    "prog": "密集西語 Intensive 20（每班最多 10 人）",
+    "fee": "€180／週起（第三方）",
+    "len": "1 週起，每週一開課",
+    "req": "入學分級測試",
+    "tag": "小班",
+    "href": "https://www.languagecourse.net/fi/koulu-ole-languages-barcelona"
+   }
+  ],
+  [
+   "南部",
+   "馬拉加院",
+   "馬拉加",
+   "",
+   {
+    "mini": true,
+    "zh": "馬拉加學院",
+    "en": "Malaca Instituto",
+    "loc": "馬拉加 Málaga｜安達魯西亞",
+    "prog": "密集西語 Intensive 20",
+    "fee": "€1,387／2 週起（第三方，2026）",
+    "len": "1 週起；附學生宿舍",
+    "req": "入學分級測試；16 歲起",
+    "tag": "塞萬提斯認證",
+    "href": "https://www.malacainstituto.com/en/"
+   }
+  ],
+  [
+   "南部",
+   "馬拉加大",
+   "馬拉加",
+   "",
+   {
+    "mini": true,
+    "zh": "馬拉加大學外國人課程中心",
+    "en": "Universidad de Málaga · Cursos para Extranjeros",
+    "loc": "馬拉加 Málaga｜安達魯西亞",
+    "prog": "按週西語課 Spanish by weeks（2027）",
+    "fee": "€200／週；€800／月（80 小時）",
+    "len": "1 週起，每天 4 小時",
+    "req": "入學分級測試",
+    "tag": "大學附設",
+    "href": "https://www.uma.es/media/files/Folleto_CIE_2027_ingles.pdf"
+   }
+  ],
+  [
+   "南部",
+   "德布拉",
+   "馬拉加",
+   "",
+   {
+    "mini": true,
+    "zh": "德布拉西語學校",
+    "en": "Debla Spanish Courses",
+    "loc": "馬拉加 Málaga｜安達魯西亞",
+    "prog": "密集西語 Intensive（20 堂／週）",
+    "fee": "€230／週；41 週以上 €132／週（2025 第三方）",
+    "len": "1 週起，每週一開課",
+    "req": "入學分級測試",
+    "tag": "平價",
+    "href": "https://languagecourse.net/pdf/debla_malaga_7683_en_49111.pdf"
+   }
+  ],
+  [
+   "南部",
+   "格拉納達",
+   "格拉納達",
+   "",
+   {
+    "mini": true,
+    "zh": "塞萬提斯西語學校（格拉納達）",
+    "en": "Escuela Cervantes Granada",
+    "loc": "格拉納達 Granada｜安達魯西亞",
+    "prog": "密集西語 Intensive 20",
+    "fee": "€205／週（5 週以上）；24 週以上 €165／週",
+    "len": "1 週起，每週一開課",
+    "req": "入學分級測試",
+    "tag": "古城",
+    "href": "https://www.cervantes.to/granada/pricelist.html"
+   }
+  ],
+  [
+   "南部",
+   "Clic學校",
+   "塞維亞",
+   "",
+   {
+    "mini": true,
+    "zh": "Clic 國際語言學校（塞維亞）",
+    "en": "Clic International House Sevilla",
+    "loc": "塞維亞 Sevilla｜安達魯西亞",
+    "prog": "密集西語 Spanish Intensive",
+    "fee": "以官網為準",
+    "len": "1 週起",
+    "req": "入學分級測試",
+    "tag": "IH 體系",
+    "href": "https://clic.es/"
+   }
+  ],
+  [
+   "其他",
+   "薩拉曼卡",
+   "薩拉曼卡",
+   "",
+   {
+    "mini": true,
+    "zh": "薩拉曼卡大學國際課程部",
+    "en": "Universidad de Salamanca · Cursos Internacionales",
+    "loc": "薩拉曼卡 Salamanca｜卡斯提亞-萊昂",
+    "prog": "西語與文化 Spanish Language and Culture",
+    "fee": "€627／2 週；€1,166／4 週（每天 4 小時，2026）",
+    "len": "2、3、4、10 週一期",
+    "req": "線上分班測試",
+    "tag": "西語之都",
+    "href": "https://cursosinternacionales.usal.es/en/node/5"
+   }
+  ],
+  [
+   "其他",
+   "德利貝斯",
+   "薩拉曼卡",
+   "",
+   {
+    "mini": true,
+    "zh": "德利貝斯學院",
+    "en": "Colegio Delibes",
+    "loc": "薩拉曼卡 Salamanca｜卡斯提亞-萊昂",
+    "prog": "密集西語 Intensive Spanish",
+    "fee": "以官網為準",
+    "len": "1 週起",
+    "req": "入學分級測試",
+    "tag": "標準口音",
+    "href": "https://www.colegiodelibes.com/"
+   }
+  ],
+  [
+   "其他",
+   "瓦倫大學",
+   "瓦倫西亞",
+   "",
+   {
+    "mini": true,
+    "zh": "瓦倫西亞大學語言中心",
+    "en": "Universitat de València · Centre d’Idiomes",
+    "loc": "瓦倫西亞 Valencia｜瓦倫西亞自治區",
+    "prog": "暑期密集西語 ELE 20h",
+    "fee": "€360／2 週；€540／3 週（2026 暑期）",
+    "len": "6–9 月，每天 4 小時",
+    "req": "A1–C1 分班",
+    "tag": "大學附設",
+    "href": "https://www.uv.es/cdiuv/CURSOS/espanyol/SUMMER/2026/Dossier.pdf"
+   }
+  ],
+  [
+   "其他",
+   "西語瓦倫",
+   "瓦倫西亞",
+   "",
+   {
+    "mini": true,
+    "zh": "Españolé 國際語言學校（瓦倫西亞）",
+    "en": "Españolé International House Valencia",
+    "loc": "瓦倫西亞 Valencia｜瓦倫西亞自治區",
+    "prog": "密集西語 Intensive（20 堂／週）",
+    "fee": "€1,008／4 週；€1,515／6 週",
+    "len": "1 週起，每週一開課",
+    "req": "A1–C1 分班",
+    "tag": "IH 體系",
+    "href": "https://espanoleschool.com/dates-and-prices-courses"
+   }
+  ],
+  [
+   "其他",
+   "塔隆哈",
+   "瓦倫西亞",
+   "",
+   {
+    "mini": true,
+    "zh": "塔隆哈西語學校",
+    "en": "Taronja Spanish School",
+    "loc": "瓦倫西亞 Valencia｜瓦倫西亞自治區",
+    "prog": "密集西語 Intensive Spanish",
+    "fee": "以官網為準",
+    "len": "1 週起",
+    "req": "入學分級測試",
+    "tag": "海邊城市",
+    "href": "https://www.spanish-in-spain.es/"
+   }
+  ],
+  [
+   "其他",
+   "拉昆薩",
+   "聖塞巴",
+   "",
+   {
+    "mini": true,
+    "zh": "拉昆薩國際語言學校",
+    "en": "Lacunza International House",
+    "loc": "聖塞巴斯提安 San Sebastián｜巴斯克",
+    "prog": "密集西語 Intensive Spanish",
+    "fee": "以官網為準",
+    "len": "1 週起",
+    "req": "入學分級測試",
+    "tag": "美食之都",
+    "href": "https://lacunza.com/"
+   }
+  ],
+  [
+   "入境簽證",
+   "台灣免簽",
+   "台灣護照",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申根免簽 90 天 <i>Visa-free · 90/180 days</i></span><span class=\"ap-v ok\">90 天內免簽</span></p><p class=\"ap-en\">Short stay · Studies under 90 days</p><div class=\"ap-tags\"><span>台灣護照</span><span>180 天內 90 天</span><span>讀語校可用</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>有身分證字號的台灣護照</dd><dt>停留</dt><dd class=ap-score>任何 180 天內最多 90 天</dd><dt>讀書</dt><dd class=ap-yes>90 天內的課程不用簽證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀 3 個月以內，用免簽入境就可以。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://eeas.europa.eu/taiwan/travel-study_en"
+    },
+    "more": "<p>歐盟駐台辦事處：台灣護照持有人短期停留（任何 180 天內最多 90 天）免簽進入申根區；在歐洲讀書不超過 90 天不需要簽證，超過 90 天須申請學生簽證。</p><p class=\"cd-src\">來源：歐洲經貿辦事處旅遊與留學問答；核對日期 2026-12-15。</p>"
+   }
+  ],
+  [
+   "入境簽證",
+   "學生簽證",
+   "超過 90 天",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">西班牙學生簽證 <i>Visado de estudios · Type D</i></span><span class=\"ap-v tbd\">讀超過 90 天才要</span></p><p class=\"ap-en\">Long stay · Full-time course</p><div class=\"ap-tags\"><span>出發前申請</span><span>全日課程</span><span>保險資金</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>課程</dt><dd class=ap-score>全日制，每週至少 20 小時</dd><dt>申請</dt><dd>在台灣向西班牙駐台單位申請</dd><dt>材料</dt><dd>錄取信、保險、資金證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀半年以上，先確定學校能開每週 20 小時的錄取信。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://exteriores.gob.es/Consulados/losangeles/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+    },
+    "more": "<p>西班牙外交部學生簽證說明：須在獲授權的學校、大學或課程全日學習，每週至少 20 小時，並取得學位、文憑或證書。2025 年 5 月 20 日起新移民條例生效，語言課學生的工作與轉身份條件收緊，以駐外單位最新公告為準。</p><p class=\"cd-src\">來源：西班牙外交部學生簽證頁、西班牙包容、社會保障與移民部 2025-06-24 公告；核對日期 2026-12-15。</p>"
+   }
+  ],
+  [
+   "入境簽證",
+   "語言轉身",
+   "2025 新規",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">語言課不能直接轉工作 <i>Language course · No direct switch</i></span><span class=\"ap-v no\">不能直接轉</span></p><p class=\"ap-en\">RD 1155/2024 · From 20 May 2025</p><div class=\"ap-tags\"><span>2025-05-20 起</span><span>語言課簽證</span><span>升學另申請</span></div><div class=\"ap-g\"><b>留意</b><dl><dt>工作</dt><dd class=ap-no>語言課學生沒有自動打工權</dd><dt>轉換</dt><dd class=ap-no>不能直接轉工作或居留</dd><dt>想留</dt><dd class=ap-tbd>要改讀大學或職業課程</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只想學西文沒問題；想留西班牙工作，路線要另外規劃。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.inclusion.gob.es/w/migraciones-aprueba-nuevas-instrucciones-para-clarificar-las-autorizaciones-de-estancia-por-estudios-previstas-en-el-nuevo-reglamento"
+    },
+    "more": "<p>西班牙新移民條例（RD 1155/2024）自 2025 年 5 月 20 日生效，移民國務秘書處同年 6 月發布學習居留指引。多家第三方整理指出：語言課學生簽證不能直接轉為工作或居留許可，也沒有自動打工權；高等教育學生每週可打工 30 小時。細節以官方指引為準。</p><p class=\"cd-src\">來源：西班牙包容、社會保障與移民部公告及第三方整理；核對日期 2026-12-15。</p>"
+   }
+  ],
+  [
+   "怎麼選",
+   "授課語言",
+   "全西文",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">用西文教西文 <i>Spanish taught in Spanish</i></span><span class=\"ap-v ok\">零基礎也能進</span></p><p class=\"ap-en\">Immersion · All levels</p><div class=\"ap-tags\"><span>全西文上課</span><span>分班測試</span><span>初級慢慢帶</span></div><div class=\"ap-g\"><b>實際情況</b><dl><dt>授課</dt><dd>以西文為主，不是英文課</dd><dt>零基礎</dt><dd>開初級班，老師用簡單西文、圖片、動作</dd><dt>英文</dt><dd>不用英文好，偶爾解釋才用</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不用怕聽不懂，第一週最辛苦，第二週就跟得上。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "怎麼選",
+   "讀多久",
+   "零基礎",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">讀到能日常對話 <i>How long to reach A2–B1</i></span><span class=\"ap-v tbd\">約 3 個月</span></p><p class=\"ap-en\">Intensive 20 · Estimate</p><div class=\"ap-tags\"><span>每週 20 堂</span><span>約 12 週</span><span>看個人投入</span></div><div class=\"ap-g\"><b>估算</b><dl><dt>1 個月</dt><dd>能點餐、問路、自我介紹</dd><dt>3 個月</dt><dd class=ap-score>能日常聊天（約 A2–B1）</dd><dt>6 個月</dt><dd>能應付生活與打工面試</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想學到能口語交流，建議至少讀 3 個月；90 天剛好免簽讀得完。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "怎麼選",
+   "選哪城市",
+   "城市",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">城市怎麼挑 <i>Choose your city</i></span><span class=\"ap-v ok\">按預算選</span></p><p class=\"ap-en\">Madrid · Barcelona · South · Salamanca</p><div class=\"ap-tags\"><span>口音</span><span>物價</span><span>生活</span></div><div class=\"ap-g\"><b>比較</b><dl><dt>薩拉曼卡</dt><dd>學生城，口音標準，物價低</dd><dt>南部</dt><dd>馬拉加、格拉納達陽光好、便宜</dd><dt>巴塞隆納</dt><dd>國際化，但街上也講加泰語</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>零基礎想專心學，薩拉曼卡或南部城市性價比最高。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "怎麼選",
+   "長讀便宜",
+   "長期",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">讀越久每週越便宜 <i>Long-term discount</i></span><span class=\"ap-v ok\">12 週起有折扣</span></p><p class=\"ap-en\">Weekly price drops with length</p><div class=\"ap-tags\"><span>12 週以上</span><span>24 週以上</span><span>40 週以上</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>唐吉訶德</dt><dd class=ap-fee>1 週 €245 → 24 週以上 €180</dd><dt>Expanish</dt><dd class=ap-fee>1 週 €260 → 40 週以上 €182</dd><dt>德布拉</dt><dd class=ap-fee>1 週 €230 → 41 週以上 €132（第三方）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>確定要讀 3 個月以上，一次報名比分段報划算。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務問答",
+   "免費代辦",
+   "服務",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">語校申請免費代辦 <i>Free application service</i></span><span class=\"ap-v ok\">免中介費</span></p><p class=\"ap-en\">Compare · Apply · Visa prep</p><div class=\"ap-tags\"><span>比較學校</span><span>報名住宿</span><span>簽證材料</span></div><div class=\"ap-g\"><b>包含</b><dl><dt>選校</dt><dd class=ap-yes>按預算、城市、週數比較</dd><dt>報名</dt><dd class=ap-yes>報名、住宿、接機安排</dd><dt>收費</dt><dd class=ap-fee>簽約語校 OTC 不收服務費；學費付學校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>把出發日期、預算和想讀幾週發給我們，先幫你比較。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務問答",
+   "先說清楚",
+   "說明",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">先說清楚 <i>Notes</i></span><span class=\"ap-v tbd\">以校方為準</span></p><p class=\"ap-en\">Fees change · School decides</p><div class=\"ap-tags\"><span>學費會調整</span><span>名額由校方</span><span>簽證由駐外單位</span></div><div class=\"ap-g\"><b>說明</b><dl><dt>學費</dt><dd>卡上標了年份或第三方，報名前再核對</dd><dt>簽證</dt><dd>由西班牙駐外單位審批</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>報名前以學校最新報價為準。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ],
+ "summaryZh": "西班牙語校：馬德里、巴塞隆納、馬拉加、薩拉曼卡、瓦倫西亞等地 16 所語校與大學語言中心，列明每週學費、期程與入學要求；附台灣免簽 90 天、學生簽證與零基礎讀多久的說明。"
+}
