@@ -197,6 +197,7 @@ const groups=[
       ["實習申請","/zh/services/internship-coaching/","實習方向、申請面試、在崗復盤與成果整理。"],
       ["新傳實習","/zh/services/media-remote-internship/","新聞與傳播類遠程實踐；項目費 £150，任務及時數報名前確認。"],
       ["農業實習","/zh/services/europe-agriculture-internship/","丹麥、德國接收渠道、農場案例、薪酬食宿與申請支援。"],
+      ["日本實習","/zh/services/japan-internship/","台灣大學生暑期赴日實習：特定活動、打工度假、2027 年 7–8 月項目與截止日。"],
       ["獅城實習","/zh/services/singapore-internship-support/","TEP 資格、履歷面試、雇主條件與行前預算。"],
       ["美國ITP","/zh/services/usa-itp-support/","J-1 Intern、Trainee 資格、培訓安排、申請準備與費用。"]
     ]],
