@@ -981,7 +981,7 @@
    "note": "需求、申請、錄取、行前"
   }
  ],
- "/zh/services/english-cv-interview-support": [{"label": "定位規劃", "value": "3 項", "href": "#group-0"}, {"label": "申請材料", "value": "6 項", "href": "#group-1"}, {"label": "測評面試", "value": "6 項", "href": "#group-2"}, {"label": "實習準備", "value": "3 項", "href": "#group-3"}, {"label": "求職管理", "value": "3 項", "href": "#group-4"}, {"label": "入職轉職", "value": "3 項", "href": "#group-5"}, {"label": "行業方向", "value": "12 項", "href": "#group-6"}],
+ "/zh/services/english-cv-interview-support": [{"label": "定位規劃", "value": "3 項", "href": "#group-0", "note": ""}, {"label": "申請材料", "value": "6 項", "href": "#group-1", "note": ""}, {"label": "測評面試", "value": "6 項", "href": "#group-2", "note": ""}, {"label": "實習準備", "value": "3 項", "href": "#group-3", "note": ""}, {"label": "求職管理", "value": "3 項", "href": "#group-4", "note": ""}, {"label": "入職轉職", "value": "3 項", "href": "#group-5", "note": ""}, {"label": "行業方向", "value": "12 項", "href": "#group-6", "note": ""}],
  "/zh/services/france-business-schools": [
   {
    "tab": "路線總覽",
@@ -8163,7 +8163,7 @@
     "note": ""
   }
 ],
- "/zh/services/internship-coaching/": [{"label": "企業項目", "value": "2 項", "href": "#group-0"}, {"label": "英國入口", "value": "5 項", "href": "#group-1"}, {"label": "海外入口", "value": "1 項", "href": "#group-2"}, {"label": "線上體驗", "value": "2 項", "href": "#group-3"}, {"label": "項目安排", "value": "2 項", "href": "#group-4"}, {"label": "作品練習", "value": "12 項", "href": "#group-5"}, {"label": "法律方向", "value": "3 項", "href": "#group-6"}]
+ "/zh/services/internship-coaching/": [{"label": "企業項目", "value": "2 項", "href": "#group-0", "note": ""}, {"label": "英國入口", "value": "5 項", "href": "#group-1", "note": ""}, {"label": "海外入口", "value": "1 項", "href": "#group-2", "note": ""}, {"label": "線上體驗", "value": "2 項", "href": "#group-3", "note": ""}, {"label": "項目安排", "value": "2 項", "href": "#group-4", "note": ""}, {"label": "作品練習", "value": "12 項", "href": "#group-5", "note": ""}, {"label": "法律方向", "value": "3 項", "href": "#group-6", "note": ""}]
 ,
  "/zh/services/grant-funding/": [{"label":"英國","value":"2 項","note":"","href":"#cards"},{"label":"威爾士","value":"1 項","note":"","href":"#cards"},{"label":"歐盟","value":"1 項","note":"","href":"#cards"},{"label":"台灣","value":"1 項","note":"","href":"#cards"},{"label":"香港","value":"2 項","note":"","href":"#cards"},{"label":"澳洲","value":"1 項","note":"","href":"#cards"}],
   "/zh/services/course-description": [
