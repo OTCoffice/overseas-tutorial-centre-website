@@ -136,6 +136,7 @@ const groups=[
       ["英國學簽","/zh/services/uk-student-visa/","CAS 核對、資金證明 28 天、TB 檢測、網申填表及遞簽陪跑。"],
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
+      ["澳洲陪讀","/zh/services/australia-family-study/","澳洲低齡留學、590陪讀、父母工簽及全家移居路線。"],
       ["英國申根","/zh/services/uk-schengen-visa/","在英國辦法國等申根簽證：材料清單、機票訂位、€90 簽證費。"],
       ["學簽資金","/zh/services/australia-student-visa-funds/","學生簽證 500：資金金額、親屬出資、存款流水與證明材料。"],
       ["轉技人國","/zh/services/japan-gijinkoku-change/","日本留學轉技人國：審查天數、特例期間、文件與手數料。"],

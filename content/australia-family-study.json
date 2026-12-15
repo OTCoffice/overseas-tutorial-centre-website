@@ -1,0 +1,675 @@
+{
+  "slug": "australia-family-study",
+  "path": "/zh/services/australia-family-study/",
+  "name": "澳洲低齡留學與全家移居",
+  "sub": "小學・中學入學｜陪讀、工簽、全家移居",
+  "titleZh": "澳洲低齡留學與全家移居｜海外督導 OTC",
+  "summary": "比較500學簽、590陪讀、601／600探親、482／494僱主擔保及189／190／491／186技術移民，整理2026年新規、2027年公校學費及家庭預算。",
+  "summaryZh": "比較500學簽、590陪讀、601／600探親、482／494僱主擔保及189／190／491／186技術移民，整理2026年新規、2027年公校學費及家庭預算。",
+  "shareImageZh": "/assets/social/australia-family-study-share-20261215.png",
+  "socialImageVersion": "v=20261215-us-style",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-15",
+  "groups": [
+    {
+      "id": "school",
+      "label": "低齡入學",
+      "desc": "小學、中學、監護及選校",
+      "anchor": "sec-school"
+    },
+    {
+      "id": "guardian",
+      "label": "陪讀探親",
+      "desc": "590、601、600及新規",
+      "anchor": "sec-guardian"
+    },
+    {
+      "id": "work",
+      "label": "父母工簽",
+      "desc": "482、494及家庭成員",
+      "anchor": "sec-work"
+    },
+    {
+      "id": "pr",
+      "label": "移民路線",
+      "desc": "189、190、491、186等",
+      "anchor": "sec-pr"
+    },
+    {
+      "id": "cost",
+      "label": "學費預算",
+      "desc": "2027公校及家庭開支",
+      "anchor": "sec-cost"
+    },
+    {
+      "id": "prep",
+      "label": "材料規劃",
+      "desc": "官方核查及入學流程",
+      "anchor": "sec-prep"
+    }
+  ],
+  "cards": [
+    {
+      "tab": "低齡入學",
+      "group": "school",
+      "id": "child-500",
+      "title": "500學簽",
+      "region": "學生",
+      "chips": [
+        "6歲以上",
+        "CoE",
+        "OSHC"
+      ],
+      "desc": "<p>孩子為主申請人；未滿18歲須有適當福利安排，父母不能作為孩子500的附屬申請人。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>須具有效CoE、OSHC或合資格豁免；學生簽證家庭成員定義不包含父母。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "低齡入學",
+      "group": "school",
+      "id": "primary-duration",
+      "title": "小學學簽",
+      "region": "小學",
+      "chips": [
+        "一般最多3年",
+        "續簽另辦"
+      ],
+      "desc": "<p>小學年齡學生一般最多3年；中小學合理銜接的打包課程另有安排。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/length-of-stay"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>小學部分不超過3年的中小學打包課程在符合條件時可獲最長6年；並非自動批准。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "低齡入學",
+      "group": "school",
+      "id": "secondary-duration",
+      "title": "中學學簽",
+      "region": "中學",
+      "chips": [
+        "Year 7–12",
+        "一般最長6年"
+      ],
+      "desc": "<p>按年級、課程長度及福利安排評估；另查各校國際生招生要求。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500/length-of-stay"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>7至12年級學生簽證最長可至6年，實際按個案與保險期限。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "低齡入學",
+      "group": "school",
+      "id": "public-school",
+      "title": "公立學校",
+      "region": "澳洲各州",
+      "chips": [
+        "州教育部",
+        "國際生計劃"
+      ],
+      "desc": "<p>按州教育部門可接受國際生的學校、學區、年級、名額及費用選校。</p>",
+      "primary": {
+        "label": "OTC專頁",
+        "href": "https://overseasuk.com/zh/public-school-alliance/australia/"
+      },
+      "more": "<p class=\"cd-source\">OTC資料入口</p><p>OTC公校資料入口；最終以教育部及校方書面要求為準。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "低齡入學",
+      "group": "school",
+      "id": "private-school",
+      "title": "私立學校",
+      "region": "澳洲各州",
+      "chips": [
+        "獨立招生",
+        "學費另核"
+      ],
+      "desc": "<p>比較私校入學考核、英語支援、住宿與監護，核對是否接受該年級國際生。</p>",
+      "primary": {
+        "label": "OTC專頁",
+        "href": "https://overseasuk.com/zh/private-school-alliance/australia/"
+      },
+      "more": "<p class=\"cd-source\">OTC資料入口</p><p>私校不適用公校統一學費；CoE及福利安排由校方確認。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "低齡入學",
+      "group": "school",
+      "id": "welfare",
+      "title": "未成年監護",
+      "region": "未滿18歲",
+      "chips": [
+        "福利安排",
+        "親權與同意"
+      ],
+      "desc": "<p>先確認監護人或教育機構認可的福利安排，不能只以親友口頭承諾代替。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>按500官方文件要求及學校政策核對監護和住宿。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "guardian-590",
+      "title": "590陪讀",
+      "region": "監護人",
+      "chips": [
+        "不可工作",
+        "臨時簽證"
+      ],
+      "desc": "<p>家長或合資格監護人提供孩子住宿及照顧；通常為一位指定監護人，另一位配偶不能當作590附屬家屬。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>一般照顧未滿18歲學生；親屬須滿21歲且獲書面提名，核對資金及福利條件。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "guardian-work",
+      "title": "陪讀工作",
+      "region": "590",
+      "chips": [
+        "8101",
+        "不得工作"
+      ],
+      "desc": "<p>不能在澳洲工作；家庭預算不得依賴陪讀家長在當地工作收入。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>內政部列明590不能工作；英語課及短期學習另有時數限制，核對批准信。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "guardian-sibling",
+      "title": "幼齡手足",
+      "region": "590",
+      "chips": [
+        "未滿6歲",
+        "特殊例外"
+      ],
+      "desc": "<p>家庭有未滿6歲子女，即使不隨行，也可能影響590資格。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>只在令人信服且具同情理由等指定例外下才可能批准，須另核。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "guardian-travel",
+      "title": "監護人離境",
+      "region": "590",
+      "chips": [
+        "福利不中斷",
+        "校方批准"
+      ],
+      "desc": "<p>不能在沒有適當替代福利安排時獨自離境；父母輪替陪讀須先核合法安排。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>監護人不與孩子一同離境時須符合必要理由、替代福利及校方批准等要求。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "eta-601",
+      "title": "601電簽",
+      "region": "短期探親",
+      "chips": [
+        "12個月多次",
+        "每次最多3個月"
+      ],
+      "desc": "<p>符合護照資格的另一位家長可短期探親；不能工作或依靠反覆入境長住。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>App服務費A$20；每次入境仍須符合訪客要求。沒有普遍適用的183天安全線。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "visitor-600",
+      "title": "600訪客",
+      "region": "短期探親",
+      "chips": [
+        "期限依批准信",
+        "不得工作"
+      ],
+      "desc": "<p>須有真實短期目的及足夠資金；可能獲不同停留期限，不能保證長期同住。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>境外Tourist stream標準申請費A$250起；以個案批准條件為準。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "visitor-8503",
+      "title": "8503新規",
+      "region": "2026-11-28",
+      "chips": [
+        "不准續留",
+        "境內轉簽受限"
+      ],
+      "desc": "<p>2026年11月28日起新訪客簽加入8503，一般不能在澳洲境內申請多數其他簽證。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>不可把訪客入境後轉工簽或學簽作為預設方案；豁免、條件及境外遞交須另核。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "student-family",
+      "title": "500家屬新規",
+      "region": "2026-10-02",
+      "chips": [
+        "有限豁免",
+        "不能後加"
+      ],
+      "desc": "<p>大部分新500申請不得包含配偶或子女；博士、指定政府資助及符合條件的部分國籍等可能豁免；獲批後不得另加家屬。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590/family-members"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>原有家屬在特定續簽情況另有安排。父母一方讀書不再是普遍適用的全家方案。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "陪讀探親",
+      "group": "guardian",
+      "id": "onshore-590",
+      "title": "590境內新規",
+      "region": "2026-10-02",
+      "chips": [
+        "境外規劃",
+        "續簽條件"
+      ],
+      "desc": "<p>訪客、482等指定簽證持有人不能在澳洲境內申請590；現有590持有人可按規定續簽。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>11月28日起部分合資格境內申請另有Onshore Application Charge。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "父母工簽",
+      "group": "work",
+      "id": "sid-482",
+      "title": "482工簽",
+      "region": "僱主擔保",
+      "chips": [
+        "Core Skills",
+        "相關經驗至少1年"
+      ],
+      "desc": "<p>父母一方符合職業、僱主提名、薪酬、工作經驗及英語要求，可評估482。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Core Skills通常最長4年；香港護照可最長5年。須符合CSOL及薪酬門檻。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "父母工簽",
+      "group": "work",
+      "id": "sid-family",
+      "title": "482家庭",
+      "region": "附屬申請",
+      "chips": [
+        "配偶",
+        "受養子女"
+      ],
+      "desc": "<p>合資格配偶和受養子女可作附屬申請人，配偶一般可工作，孩子可入學；查實際條件及州學費。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/Visa-subsite/Pages/work/482-core-skills-stream.aspx"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>家屬須納入提名或獲擔保人書面同意，符合健康及品格等要求；482仍有後續加入家屬的途徑。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "父母工簽",
+      "group": "work",
+      "id": "regional-494",
+      "title": "494工簽",
+      "region": "指定偏遠地區",
+      "chips": [
+        "僱主擔保",
+        "區域限制"
+      ],
+      "desc": "<p>有偏遠地區僱主的家庭可評估494；父母及受養家屬須遵守居住、工作及學習地區條件。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/work-in-australia/Pages/Regional-migration/regional-visas.aspx"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>494屬偏遠地區臨時居留；符合後續條件可另評估191永居。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "父母工簽",
+      "group": "work",
+      "id": "work-check",
+      "title": "工簽核查",
+      "region": "父母職業",
+      "chips": [
+        "職業清單",
+        "合資格僱主"
+      ],
+      "desc": "<p>按兩位家長的履歷、工作證明、英語及資格比較主申請人；不購買職位、不保證擔保。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>職業、薪酬、僱主、經驗及英語需逐項核對，招聘與簽證審批分開。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "移民路線",
+      "group": "pr",
+      "id": "skilled-189",
+      "title": "189獨立移民",
+      "region": "永久居留",
+      "chips": [
+        "積分制",
+        "邀請"
+      ],
+      "desc": "<p>需職業評估、英語、EOI及邀請，一般邀請時未滿45歲；65分只是最低門檻。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>實際獲邀分數可能高於65分；EOI聲明須有證據。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "移民路線",
+      "group": "pr",
+      "id": "skilled-190",
+      "title": "190州擔保",
+      "region": "永久居留",
+      "chips": [
+        "州提名",
+        "積分制"
+      ],
+      "desc": "<p>符合州或領地當期提名要求及聯邦條件者可評估190，配偶子女按家庭成員規則。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-nominated-190"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>各州提名標準、職業及名額不同；提名不等於簽證批准。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "移民路線",
+      "group": "pr",
+      "id": "skilled-491",
+      "title": "491偏遠技術",
+      "region": "臨時居留",
+      "chips": [
+        "州提名／親屬擔保",
+        "區域限制"
+      ],
+      "desc": "<p>適合符合技術條件及願居住指定偏遠地區的家庭，可包括合資格家屬，之後按規定評估191。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-work-regional-provisional-491/application"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>須符合英語、職業、健康及品格等條件；同步規劃子女學校。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "移民路線",
+      "group": "pr",
+      "id": "ens-186",
+      "title": "186僱主永居",
+      "region": "永久居留",
+      "chips": [
+        "僱主提名",
+        "直接／過渡"
+      ],
+      "desc": "<p>適合具合資格僱主提名及相應職業、經驗或過渡途徑的家庭；482不自動轉186。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/employer-nomination-scheme-186/direct-entry-stream"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>Direct Entry為永久簽證；合資格配偶及受養子女可納入，其他stream另核。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "移民路線",
+      "group": "pr",
+      "id": "regional-191",
+      "title": "191偏遠永居",
+      "region": "永久居留",
+      "chips": [
+        "491／494",
+        "須另申請"
+      ],
+      "desc": "<p>持適用偏遠簽證及符合後續規定者可評估191；提前保存居住、工作及報稅記錄。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/work-in-australia/Pages/Regional-migration/regional-visas.aspx"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>191須符合當時的資格，並非自動取得。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "移民路線",
+      "group": "pr",
+      "id": "partner",
+      "title": "配偶移民",
+      "region": "309／100等",
+      "chips": [
+        "真實關係",
+        "合資格擔保人"
+      ],
+      "desc": "<p>只有配偶為澳洲公民、永久居民或合資格紐西蘭公民等時才可評估，並非一般陪讀替代簽證。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/partner-offshore/"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>境外309/100及境內820/801安排不同；須符合真實伴侶關係及擔保資格。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "學費預算",
+      "group": "cost",
+      "id": "nsw-fees",
+      "title": "新州公校",
+      "region": "2027",
+      "chips": [
+        "小學 A$17,500",
+        "申請費 A$300"
+      ],
+      "desc": "<p>國際生標準年費：K–6 A$17,500；7–10 A$18,500；11–12 A$21,000。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.deinternational.nsw.edu.au/study-options/fees"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>按40週學年；部分手足／區域優惠另有條件，校服與保險等另計。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "學費預算",
+      "group": "cost",
+      "id": "vic-fees",
+      "title": "維州公校",
+      "region": "2027",
+      "chips": [
+        "小學 A$17,000",
+        "申請費 A$300"
+      ],
+      "desc": "<p>標準國際生年費：Prep–6 A$17,000；7–10 A$20,580；11–12 A$23,100。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.study.vic.gov.au/en/international-student-program/support-and-payments/school-fees"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>不同簽證類別及特殊課程費用不同；校服、教材等另計。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "學費預算",
+      "group": "cost",
+      "id": "vic-dependent",
+      "title": "維州受養子女",
+      "region": "2027",
+      "chips": [
+        "小學 A$14,450",
+        "按簽證分類"
+      ],
+      "desc": "<p>Dependant類別年費：小學A$14,450；7–10 A$17,493；11–12 A$19,635。工簽子女是否適用或豁免須另核。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.study.vic.gov.au/en/international-student-program/support-and-payments/school-fees"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>不能把所有482或494子女視為免費；州教育部按實際簽證類別判定。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "學費預算",
+      "group": "cost",
+      "id": "visa-fees",
+      "title": "簽證費用",
+      "region": "2026-12",
+      "chips": [
+        "500 A$2,500起",
+        "590 A$2,500起"
+      ],
+      "desc": "<p>一名500學生加一名590監護人標準簽證費合計A$5,000起；未含其他費用或優惠。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-590"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>兩類簽證標準費各由A$2,500起，遞交前按官方估算器核算每人費用。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "學費預算",
+      "group": "cost",
+      "id": "family-budget",
+      "title": "家庭預算",
+      "region": "示例",
+      "chips": [
+        "學費＋簽證",
+        "生活費另計"
+      ],
+      "desc": "<p>新州一名小學生及590家長：學費A$17,500加兩張簽證A$5,000起，即A$22,500起；另付申請費、房租、保險、生活費及機票。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.deinternational.nsw.edu.au/study-options/fees"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>僅為已知成本相加，非全年總預算。不可假設590或訪客簽持有人工作。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "材料規劃",
+      "group": "prep",
+      "id": "visa-conditions",
+      "title": "簽證條件",
+      "region": "VEVO",
+      "chips": [
+        "工作權",
+        "停留期限"
+      ],
+      "desc": "<p>逐一確認家庭成員批准信、工作權及停留期限，不能以主申請人資格推定全家。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>VEVO為官方簽證條件查詢入口。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "材料規劃",
+      "group": "prep",
+      "id": "family-docs",
+      "title": "家庭材料",
+      "region": "入學",
+      "chips": [
+        "出生證明",
+        "親權與同意"
+      ],
+      "desc": "<p>準備孩子年齡、年級、成績單及父母關係、親權或同意證明。初次諮詢可遮去證件號，不需交帳戶密碼。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>按500官方及校方要求核對；特殊監護或離異家庭須適當證明。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "材料規劃",
+      "group": "prep",
+      "id": "parent-profile",
+      "title": "父母背景",
+      "region": "移居",
+      "chips": [
+        "年齡",
+        "職業、英語"
+      ],
+      "desc": "<p>分別提供兩位家長年齡、學歷、職業、工作年限、英語、簽證歷史及目標州；先評估再定主申請人。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-tested"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>職業評估、英語、EOI、州提名及僱主提名是不同程序。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    },
+    {
+      "tab": "材料規劃",
+      "group": "prep",
+      "id": "official-change",
+      "title": "官方新規",
+      "region": "2026",
+      "chips": [
+        "500／590",
+        "先核資格"
+      ],
+      "desc": "<p>支付不可退還學費、租金押金或訂票前，核對新規對境內遞交、家屬資格及簽證獲批地點的影響。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-student-visa-application-rules-500-590"
+      },
+      "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p>內政部列明10月2日新規及相關指引；按申請日期與個人狀況核對。</p><p class=\"cd-source\">核對：2026-12-15。個案以官方及校方最新書面要求為準。</p>"
+    }
+  ],
+  "facts": [
+    {
+      "tab": "低齡入學",
+      "value": "低齡入學",
+      "note": "小學、中學、監護及選校",
+      "count": "6 項"
+    },
+    {
+      "tab": "陪讀探親",
+      "value": "陪讀探親",
+      "note": "590、601、600及新規",
+      "count": "9 項"
+    },
+    {
+      "tab": "父母工簽",
+      "value": "父母工簽",
+      "note": "482、494及家庭成員",
+      "count": "4 項"
+    },
+    {
+      "tab": "移民路線",
+      "value": "移民路線",
+      "note": "189、190、491、186等",
+      "count": "6 項"
+    },
+    {
+      "tab": "學費預算",
+      "value": "學費預算",
+      "note": "2027公校及家庭開支",
+      "count": "5 項"
+    },
+    {
+      "tab": "材料規劃",
+      "value": "材料規劃",
+      "note": "官方核查及入學流程",
+      "count": "4 項"
+    }
+  ],
+  "comparison": "<section class=\"afs-intro\" id=\"family-comparison\"><h2>家庭方案比較</h2><p>全家長期同住與短期陪讀是不同目的。先核對父母的獨立工作或居留資格，再決定孩子使用獨立學簽還是受養子女身份。</p><div class=\"afs-table\"><table><thead><tr><th>路線</th><th>父母</th><th>子女</th><th>主要限制</th></tr></thead><tbody><tr><td>500＋590＋訪客</td><td>一位監護；另一位短期探親；均不可工作</td><td>獨立500</td><td>不能依靠訪客簽長住</td></tr><tr><td>482／494</td><td>合資格一方僱主擔保，另一方作合資格家屬</td><td>合資格受養子女入學</td><td>僱主、職業、簽證條件；494區域限制</td></tr><tr><td>189／190／186</td><td>合資格主申請人及家屬申請永居</td><td>合資格子女一併申請</td><td>邀請／州提名／僱主資格</td></tr><tr><td>491 → 191</td><td>合資格家庭先區域居住</td><td>按區域及州學費規則入學</td><td>191須另滿足資格</td></tr><tr><td>父母500</td><td>有限豁免才可申請時帶家屬</td><td>視家庭資格另行安排</td><td>2026年10月2日起受限，獲批後不可新增</td></tr></tbody></table></div></section>",
+  "ending": "<section class=\"afs-intro\" id=\"application-steps\"><h2>辦理流程</h2><ol><li>確定孩子年級、預算及目標州，同時整理兩位家長職業與簽證背景。</li><li>比較公校、私校及家庭簽證類別，取得學校書面入學、學費及退款條款。</li><li>確認每位家庭成員合法居留與工作安排；專業移民資格按適用規定核定。</li><li>按確認方案安排申請、保險、住宿、入學及後續時間表。</li></ol><h2>服務與費用</h2><p>初步需求了解免費。適用院校可按正式渠道安排免費代辦；獨立規劃、材料整理及其他服務按範圍書面報價。學費、簽證、保險、翻譯及第三方費用另計。不保證錄取、工作、提名及簽證結果。</p><h2>相關服務</h2><p><a href=\"/zh/public-school-alliance/australia/\">澳洲公校</a> · <a href=\"/zh/private-school-alliance/australia/\">澳洲私校</a> · <a href=\"/zh/immigration-alliance/australia/\">澳洲移民</a> · <a href=\"/zh/services/australia-visitor-visa/\">澳洲旅簽</a> · <a href=\"/zh/services/australia-student-visa-funds/\">學簽資金</a></p></section>",
+  "note": "OTC 提供一般教育資訊、選校及材料整理；個案移民資格和正式遞交須遵守澳洲適用規定，必要時由澳洲註冊移民代理或合資格法律專業人士處理。OTC 不保證簽證、工作或永居結果。"
+}
