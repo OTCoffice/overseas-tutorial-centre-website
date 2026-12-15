@@ -16,7 +16,7 @@ function render(){
  const body=`<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`+lvcss+dir.replace('<div class="cd-grouphead">',lvbar+'<div class="cd-grouphead">')+lvjs+a.bodyHtml.replaceAll('AF_CONTACT',wa)+`<section><h2>官方資料</h2><p>資料核查：2026 年 12 月 12 日。院校與課程按現行官方頁整理，第三方資料已在卡上註明；申請時以目標入學年度官網為準。</p><ul>${refs}</ul><p><a href="/zh/subject-planning/">返回學科規劃</a> · <a href="/zh/services/law-for-non-law-graduates/">跨考法律</a> · <a href="/zh/services/ielts-coaching/">雅思輔導</a></p></section>`;
  let content=frame(a.name,body)
   
-  .replace('<h2>教育服務與雙語學習</h2>','<h2>英美加歐港新澳 30 所法學院</h2>')
+  .replace('<h2>教育服務與雙語學習</h2>','<h2>英美加歐港新澳 35 所法學院</h2>')
   .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','先定以後在哪裡工作，再比較各國 LLB、LLM、JD 的學費、成績和雅思要求。')
   
   
