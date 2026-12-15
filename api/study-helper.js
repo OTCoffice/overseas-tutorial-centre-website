@@ -129,6 +129,7 @@ module.exports = async function handler(req, res) {
       case 'plan': return require('../lib/education-plan-handler.cjs')(req,res);
       case 'catalogue': return require('../lib/education-catalogue-handler.cjs')(req,res);
       case 'equivalences': return require('../lib/education-equivalences-handler.cjs')(req,res);
+      case 'eju': return require('../lib/education-eju-handler.cjs')(req,res);
       case 'outcomes': return require('../lib/education-outcomes-handler.cjs')(req,res);
       default: return send(res,404,{error:'Unknown education operation'});
     }
