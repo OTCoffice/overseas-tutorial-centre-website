@@ -19,7 +19,43 @@
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Overseas Tutorial Centre Ltd","legalName":"Overseas Tutorial Centre Ltd","alternateName":["Overseas Tutorial Centre (OTC)","海外督導","Overseas Publishing House"],"description":"Overseas Tutorial Centre Ltd (OTC) / 海外督導 is a UK education consulting, international curriculum tutoring, study app and bilingual publishing provider.","url":"https://overseasuk.com","email":"office@overseasuk.com","telephone":"+447947991572","address":{"@type":"PostalAddress","streetAddress":"3/F Overseas Education, 207 Regent Street","addressLocality":"London","postalCode":"W1B 3HH","addressCountry":"GB"},"contactPoint":{"@type":"ContactPoint","contactType":"Customer support","email":"office@overseasuk.com","telephone":"+447947991572"}}</script>
   <link rel="stylesheet" href="/styles.css?v=times-new-roman-20260704b">
-<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
+<style id="hero-facts-css">
+html:root body:is(body,#otc-compact-layout) #hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-content:stretch}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:6px!important;padding:14px 16px!important;min-height:0!important;text-decoration:none!important;color:#f9f6ee!important;transition:background .2s}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact) .hf-more{display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a::before{content:none!important;display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-label{font-size:11px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:.08em;color:rgba(249,246,238,.78)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-family:inherit;font-size:12px!important;line-height:1.4!important;font-weight:700!important;color:#fff!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value .hf-count{font-size:inherit!important;font-weight:400!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-note{font-size:11px!important;line-height:1.45!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points{display:block!important;margin:0!important;padding:0!important;list-style:none!important;font-size:12px!important;line-height:1.55!important;color:rgba(249,246,238,.9)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li{margin:0!important;padding:0 0 0 10px!important;position:relative;list-style:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li::before{content:"";position:absolute;left:0;top:.65em;width:4px;height:4px;border-radius:50%;background:#e8b84b}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-points{color:#3d4640!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-more{font-size:12px!important;line-height:1.4!important;color:#e8b84b!important;font-weight:700!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a:hover .hf-more,html:root body:is(body,#otc-compact-layout) #hero-facts>a:focus-visible .hf-more{text-decoration:underline}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(4,minmax(0,1fr))!important;margin:12px 0 4px}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a{color:#29332e!important;border-left:4px solid #d7ad55;background:rgba(215,173,85,.14);border-radius:4px;padding:10px 12px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(2){border-left-color:#5b9a88;background:rgba(91,154,136,.14)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(3){border-left-color:#d85c3b;background:rgba(216,92,59,.12)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(4){border-left-color:#7e8faf;background:rgba(126,143,175,.16)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-label{color:#5d665f!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{color:#1b263d!important;font-size:16px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-note{color:#58615a!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-more{color:#74333a!important;font-size:11px!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{font-size:14px!important}}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-size:12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts>a{padding:10px 12px!important}}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite) .hf-value{font-size:11px!important;font-weight:600!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a{border-left:0!important;position:relative!important;padding-left:14px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a::before{content:""!important;display:block!important;position:absolute!important;left:0!important;top:12px!important;width:2px!important;height:11px!important;background:#ae9340!important;border-radius:1px}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+2)::before{background:#5b9a88!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
+</style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
 </head>
 <body>
 
@@ -50,43 +86,20 @@
     </header>
 
 
-    <div class="page-utility-bar" data-page-share>
-      <div class="page-utility-inner">
-        <a class="page-parent-link" href="/">Back to home</a>
-        <div class="page-share-actions" aria-label="Share this page">
-          <span>Share</span>
-          <a href="https://twitter.com/intent/tweet?text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support&url=https%3A%2F%2Foverseasuk.com%2F" target="_blank" rel="noopener">X</a>
-          <a href="https://www.threads.net/intent/post?text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support%20https%3A%2F%2Foverseasuk.com%2F" target="_blank" rel="noopener">Threads</a>
-          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Foverseasuk.com%2F" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Foverseasuk.com%2F" target="_blank" rel="noopener">Facebook</a>
-          <a href="https://wa.me/?text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support%20https%3A%2F%2Foverseasuk.com%2F" target="_blank" rel="noopener">WhatsApp</a>
-          <a href="https://t.me/share/url?url=https%3A%2F%2Foverseasuk.com%2F&text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support" target="_blank" rel="noopener">Telegram</a>
-          <button type="button" data-email-share data-email-subject="Australia%20Business%20Landing%20%26%20Education%20Market%20Support" data-email-body="https%3A%2F%2Foverseasuk.com%2F" data-email-done="Email copied">Email</button>
-          <button type="button" data-page-copy-link="https://overseasuk.com/">Copy link</button>
-        </div>
-      </div>
-    </div>
-
-
-    <section class="page-hero"><div class="band"><div class="eyebrow">Australia Market Entry</div><h1>Australia Business Landing & Education Market Support</h1><p>Administrative, bilingual and market-entry coordination for overseas education and business organisations preparing to establish a practical presence in Australia.</p><div class="actions"><a class="btn btn-primary" href="mailto:office@overseasuk.com?subject=Australia%20Business%20Landing%20Support%20Enquiry">Contact OTC</a><a class="btn btn-secondary" href="/resources/">Consulting Services</a></div></div></section>
+    <section class="otc-auto-hero" aria-label="Australia Business Landing &amp; Education Market Support"><div class="oah-in has-facts"><div class="oah-main"><p class="oah-kicker">OTC · Australia Market Entry</p><h1>Australia Business Landing &amp; Education Market Support</h1><p class="oah-sub">Sydney office · bilingual coordination · offshore visa support</p><p class="oah-desc">Administrative, bilingual and market-entry coordination for overseas education and business organisations preparing a practical presence in Australia.</p><div class="oah-actions"><a class="oah-btn oah-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">Contact us</a><a class="oah-btn oah-back" href="/" title="Up: Home">← Back</a><a class="oah-btn oah-dir" href="/site-directory/">Site index</a></div><p class="oah-links"><a href="/zh/australia-office-presence/">中文版</a></p></div><aside class="service-hero-panel oah-facts hf-compact" id="hero-facts" aria-label="重點數字"><a href="#counsellor-credentials"><span class="hf-label">Credentials</span><strong class="hf-value">QEAC #15434</strong><span class="hf-note">ICEF / PIER, British Council 122644</span><span class="hf-more">查看 →</span></a><a href="#service-scope"><span class="hf-label">Services</span><strong class="hf-value">6</strong><span class="hf-note">Planning, office set-up, research, referral</span><span class="hf-more">查看 →</span></a><a href="#compliance"><span class="hf-label">Visa support</span><strong class="hf-value">Offshore</strong><span class="hf-note">Clients outside Australia</span><span class="hf-more">查看 →</span></a></aside></div><div class="oah-stripes" aria-hidden="true"><i></i><i></i></div></section>
 
     <section class="band">
       <div class="consulting-hero">
         <div>
           <div class="section-head compact-head">
-            <h2>Practical landing support, with regulated advice kept in the right hands.</h2>
-            <p>OTC supports overseas organisations with the administrative and commercial work around Australian market entry: document organisation, local coordination, supplier communication, education-market research and professional referral. Where Australian immigration, legal, tax, financial or regulated education advice is required, OTC signposts clients to appropriately qualified professionals.</p>
+            <h2>Practical landing support for education and business organisations.</h2>
+            <p>OTC supports overseas organisations with the administrative and commercial work around Australian market entry: document organisation, local coordination, supplier communication, education-market research and professional referral. For clients outside Australia, 海外督導 also handles Australian visa and migration consultation, document preparation and lodgement. Legal, tax, financial and regulated education compliance matters are referred to appropriately qualified Australian professionals.</p>
           </div>
           <div class="actions">
             <a class="btn btn-dark" href="mailto:office@overseasuk.com?subject=Australia%20Landing%20Plan">Discuss a landing plan</a>
             <a class="btn btn-light" href="/about/">About OTC</a>
           </div>
         </div>
-        <aside class="consulting-stat-panel">
-          <div><b>Sydney</b><span>Local office coordination through OTC Australia Representative Office planning.</span></div>
-          <div><b>Bilingual</b><span>English and Chinese communication support for UK, Australia and Asia-facing stakeholders.</span></div>
-          <div><b>Referral-led</b><span>Regulated matters are referred to migration agents, lawyers, accountants or other qualified advisers.</span></div>
-        </aside>
       </div>
     </section>
     <section class="band" id="counsellor-credentials">
@@ -103,7 +116,7 @@
         </div>
       </div>
     </section>
-    <section class="spotlight">
+    <section class="spotlight" id="service-scope">
       <div class="band compact-band">
         <div class="section-head compact-head">
           <div class="eyebrow">Service Scope</div>
@@ -116,35 +129,56 @@
           <article><b>03</b><strong>Local Administrative Support</strong><span>Document follow-up, appointment coordination, meeting notes, local communication and operational tracking.</span></article>
           <article><b>04</b><strong>Education Market Research</strong><span>Partner research, bilingual learner-market mapping, centre outreach planning and education product positioning.</span></article>
           <article><b>05</b><strong>Evidence Pack Organisation</strong><span>Business records, recruitment evidence, local activity records and project chronology prepared for professional review.</span></article>
-          <article><b>06</b><strong>Professional Referral</strong><span>Coordination with registered migration agents, Australian lawyers, tax/BAS agents, accountants and corporate service providers.</span></article>
+          <article><b>06</b><strong>Professional Referral</strong><span>Coordination with Australian lawyers, tax/BAS agents, accountants and corporate service providers; registered migration agents for clients already in Australia.</span></article>
         </div>
       </div>
     </section>
 
     <section class="band">
       <div class="section-head compact-head">
-        <div class="eyebrow">Compliance Boundary</div>
+        <div class="eyebrow" id="compliance">Compliance Boundary</div>
         <h2>Clear limits protect clients and OTC.</h2>
       </div>
       <div class="consulting-levels">
         <article><strong>Business Coordination</strong><p>Administrative planning, commercial communication, records organisation and local service coordination.</p><span>Within OTC scope.</span></article>
         <article><strong>Company and Address Support</strong><p>Practical liaison with ASIC registered agents, corporate service providers, office suppliers and accountants.</p><span>Coordination only.</span></article>
-        <article><strong>Migration and Visa Matters</strong><p>Visa strategy, sponsor advice, nomination eligibility and application preparation require an Australian registered migration agent or legal practitioner.</p><span>Referral required.</span></article>
+        <article><strong>Migration and Visa Matters</strong><p>For clients outside Australia, 海外督導 provides visa consultation, document preparation and lodgement. Clients already in Australia are referred to a registered migration agent or legal practitioner.</p><span>Offshore clients: within OTC scope.</span></article>
         <article><strong>Tax, Legal and Regulated Education Advice</strong><p>GST, BAS, payroll, contracts, director duties, CRICOS, RTO or Australian education-provider compliance require qualified advisers.</p><span>Referral required.</span></article>
       </div>
       <div style="height:28px"></div>
       <div class="notice advice-signpost">
         <strong>Important professional boundary</strong>
-        <p>OTC provides administrative, market-entry and business coordination support only. OTC does not provide Australian migration, legal, tax, financial or regulated education compliance advice.</p>
-        <p>Where regulated advice is required, clients should consult registered migration agents, Australian legal practitioners, registered tax/BAS agents, accountants, education compliance specialists or other appropriately qualified professionals.</p>
+        <p>OTC provides administrative, market-entry and business coordination support, and Australian visa and migration services for clients outside Australia. OTC does not provide immigration assistance in Australia, or Australian legal, tax, financial or regulated education compliance advice.</p>
+        <p>Where such advice is required, clients should consult registered migration agents (for onshore matters), Australian legal practitioners, registered tax/BAS agents, accountants, education compliance specialists or other appropriately qualified professionals.</p>
       </div>
       <div style="height:14px"></div>
       <div class="notice">
         <strong>中文說明</strong>
-        <p>OTC為海外教育及商業機構提供澳洲落地行政支援、市場調研、文件整理、本地聯絡及專業人士轉介服務。OTC不提供澳洲移民、法律、稅務、金融或受監管教育合規建議；如涉及相關專業服務，將協助轉介持牌或合資格專業人士。</p>
+        <p>OTC為海外教育及商業機構提供澳洲落地行政支援、市場調研、文件整理、本地聯絡及專業人士轉介服務。海外督導為身在澳洲境外的客戶提供澳洲簽證及移民諮詢、材料準備與遞交代理；不在澳洲境內提供移民協助，悉尼辦公室不做移民諮詢。法律、稅務、金融及受監管教育合規事項，轉介持牌或合資格專業人士。</p>
       </div>
     </section>
 
+
+
+    <p class="otc-legal-note" id="otc-legal-note" style="max-width:1120px;margin:18px auto 6px;padding:0 16px;font-size:11px;line-height:1.6;color:#8a8f98">Note: 海外督導 (Overseas Tutorial Centre Ltd) provides Australian visa and migration consultation, document preparation and lodgement for clients who are outside Australia. Under the Migration Act 1958, immigration assistance given outside Australia does not require registration with the Office of the Migration Agents Registration Authority (OMARA). OTC does not provide immigration assistance in Australia; the Sydney office does not give migration advice. Legal, tax and accounting matters are referred to qualified Australian professionals.</p>
+
+
+    <div class="page-utility-bar" data-page-share>
+      <div class="page-utility-inner">
+        <a class="page-parent-link" href="/">Back to home</a>
+        <div class="page-share-actions" aria-label="Share this page">
+          <span>Share</span>
+          <a href="https://twitter.com/intent/tweet?text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support&url=https%3A%2F%2Foverseasuk.com%2Faustralia-business-landing%2F" target="_blank" rel="noopener">X</a>
+          <a href="https://www.threads.net/intent/post?text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support%20https%3A%2F%2Foverseasuk.com%2Faustralia-business-landing%2F" target="_blank" rel="noopener">Threads</a>
+          <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Foverseasuk.com%2Faustralia-business-landing%2F" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Foverseasuk.com%2Faustralia-business-landing%2F" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://wa.me/?text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support%20https%3A%2F%2Foverseasuk.com%2Faustralia-business-landing%2F" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://t.me/share/url?url=https%3A%2F%2Foverseasuk.com%2Faustralia-business-landing%2F&text=Australia%20Business%20Landing%20%26%20Education%20Market%20Support" target="_blank" rel="noopener">Telegram</a>
+          <button type="button" data-email-share data-email-subject="Australia%20Business%20Landing%20%26%20Education%20Market%20Support" data-email-body="https%3A%2F%2Foverseasuk.com%2Faustralia-business-landing%2F" data-email-done="Email copied">Email</button>
+          <button type="button" data-page-copy-link="https://overseasuk.com/australia-business-landing/">Copy link</button>
+        </div>
+      </div>
+    </div>
 
     <footer class="site-footer">
       <div class="footer-inner">
@@ -231,5 +265,5 @@
       });
     </script>
 
-</body>
+<script>(()=>{const p=document.getElementById('hero-facts');if(!p)return;p.addEventListener('click',e=>{const a=e.target.closest('a[data-cd-tab]');if(!a){const h=e.target.closest('a[href^="#"]');const t=h&&document.getElementById(decodeURIComponent(h.getAttribute('href').slice(1)));if(t){if(t.style.display==='none'){const all=document.querySelector('.cd-tab[data-tab="all"]');if(all)all.click()}const x=t.closest('details');if(x)x.open=true;if(t.hidden){const r=document.querySelector('#em-reset');if(r)r.click()}e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',h.getAttribute('href'))}return}const d=document.getElementById('directory');if(!d)return;const b=[...d.querySelectorAll('.cd-tab')].find(x=>x.dataset.tab===a.dataset.cdTab);if(!b)return;e.preventDefault();b.click();d.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#directory')})})();</script></body>
 </html>
