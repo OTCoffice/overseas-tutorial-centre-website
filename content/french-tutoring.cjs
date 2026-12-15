@@ -4,6 +4,7 @@ module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   const groups = [
     { id: 'lesson', label: '課程項目', desc: '一對一，按目標排課', heroNote: '評估、文法、口說、寫作' },
+    { id: 'major', label: '法語專業', desc: '大二補底、專四與留學混申', heroNote: '專四、B2、混申' },
     { id: 'diploma', label: '文憑考試', desc: '法國教育部文憑，終身有效', heroNote: 'DELF、DALF、DILF' },
     { id: 'test', label: '測驗考試', desc: '成績兩年有效，按用途選版本', heroNote: 'TCF、TEF 各版本' },
     { id: 'use', label: '用途門檻', desc: '升學、居留、入籍、移民', heroNote: '2026 年起新門檻' },
@@ -13,7 +14,7 @@ module.exports = () => {
   const cards = a.cards.map(c => ({ tab: c[0], title: c[1], region: c[2], desc: c[3], ...(c[4] || {}) }));
   const dir = renderCardDirectory({
     title: '法語目錄', subtitle: '課程項目、法語考試、升學與居留入籍門檻及法國語校；按頁籤篩選，或搜尋關鍵詞。',
-    searchPlaceholder: '搜尋 B2、入籍、加拿大', groupTitle: '課程與資料',
+    searchPlaceholder: '搜尋 專四、B2、入籍', groupTitle: '課程與資料',
     tabs, groups, tipLabel: '先說清楚', tip: '先分清考哪一種：入籍、居留要考 TCF IRN 或指定證書；加拿大移民要考 TCF 或 TEF 加拿大版。',
     cards, footer: '精選目錄，非完整名單；考試要求及報名日期以官方公佈為準。'
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
