@@ -1,0 +1,912 @@
+{
+ "slug": "cuhk-university",
+ "name": "香港中大",
+ "sub": "香港中文大學 CUHK｜本科・數據政策・高考・碩士",
+ "summary": "香港中文大學申請資料：2027 年兩輪截止和放榜時間、各學院 IB／A-Level 參考分、數據科學與政策研究（DSPS）專區、內地高考統招、雅思、學費和獎學金。",
+ "summaryZh": "香港中文大學申請：各學院 A-Level／IB 參考分、DSPS 專區、高考統招、雅思、學費與放榜時間。",
+ "audience": "準備報中大本科的 A-Level、IB、AP 學生及內地高考生；想讀數據、政策、社科、商科的同學；申請中大授課碩士的本科生。",
+ "items": [
+  [
+   "選校定位",
+   "對照各課程參考分。"
+  ],
+  [
+   "本科遞交",
+   "材料整理與核對。"
+  ],
+  [
+   "港碩申請",
+   "分輪遞交與文書。"
+  ],
+  [
+   "面試輔導",
+   "模擬面試。"
+  ]
+ ],
+ "materials": "現讀課程及預估成績、目標專業、語言成績（如有）、活動及獎項、計劃入學年份。",
+ "english": "THE CHINESE UNIVERSITY OF HONG KONG",
+ "line": "Undergraduate / DSPS / Taught Masters",
+ "related": "/zh/services/hong-kong-taught-masters/",
+ "relatedName": "港碩申請",
+ "feeScope": "中大屬頂尖港校，不在免費代辦範圍；按申請課程數量和學生背景逐項報價，開始前書面確認服務內容與時間。",
+ "thirdPartyCosts": "中大申請費 HK$500、語言考試、成績寄送、翻譯公證等第三方費用由學生自付。",
+ "outcomes": "OTC 不保證面試邀請或錄取；申請由學生本人帳號遞交，資料由本人確認。",
+ "path": "/zh/universities/hong-kong/chinese-university-of-hong-kong/",
+ "titleZh": "香港中文大學申請｜2027 本科放榜時間、IB／A-Level 參考分、DSPS、高考統招｜海外督導 OTC",
+ "shareImageZh": "/assets/social/cuhk-university-share-20261215.png",
+ "socialImageVersion": "v=20261215-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-15",
+ "intro": "中大 2027 年本科國際生分兩輪：提前輪 2026 年 11 月 12 日已截止，1 月中前通知；常規輪 2027 年 1 月 7 日截止，2 月至 6 月陸續通知。本頁列各學院 IB、A-Level 參考分、內地高考統招、語言和學費，並為數據科學與政策研究（DSPS）單列一區。",
+ "groups": [
+  {
+   "id": "dsps",
+   "label": "數據政策",
+   "desc": "數據科學與政策研究（DSPS）專區",
+   "heroNote": "IB 33–35",
+   "anchor": "sec-dsps"
+  },
+  {
+   "id": "overview",
+   "label": "學校概況",
+   "desc": "排名、申請渠道與身份",
+   "heroNote": "QS 2027 第 18",
+   "anchor": "sec-overview"
+  },
+  {
+   "id": "ug",
+   "label": "本科要求",
+   "desc": "各學院國際學歷最低參考分",
+   "heroNote": "醫科 IB 42–43",
+   "anchor": "sec-ug"
+  },
+  {
+   "id": "gaokao",
+   "label": "高考入學",
+   "desc": "全國統招提前批",
+   "heroNote": "英語 120 分",
+   "anchor": "sec-gaokao"
+  },
+  {
+   "id": "lang",
+   "label": "語言面試",
+   "desc": "雅思、托福與中文要求",
+   "heroNote": "雅思 6.0",
+   "anchor": "sec-lang"
+  },
+  {
+   "id": "fees",
+   "label": "學費資助",
+   "desc": "2027/28 學費、生活費與獎學金",
+   "heroNote": "HK$23 萬／年",
+   "anchor": "sec-fees"
+  },
+  {
+   "id": "tpg",
+   "label": "碩士申請",
+   "desc": "社會科學院授課碩士",
+   "heroNote": "2 月底截止",
+   "anchor": "sec-tpg"
+  },
+  {
+   "id": "dates",
+   "label": "時間節點",
+   "desc": "兩輪截止、通知與接受",
+   "heroNote": "1 月 7 日截止",
+   "anchor": "sec-dates"
+  },
+  {
+   "id": "otc",
+   "label": "OTC服務",
+   "desc": "選校、遞交、文書、面試與費用",
+   "heroNote": "按課程報價",
+   "anchor": "sec-otc"
+  }
+ ],
+ "cards": [
+  [
+   "數據政策",
+   "專業簡介",
+   "DSPS",
+   "<p>數據科學與政策研究 Data Science and Policy Studies，社會科學學士，四年；學統計、程式、機器學習和公共政策。</p>",
+   {
+    "group": "dsps",
+    "chips": [
+     "四年",
+     "社科院"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/programme/dspsn/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>課程把數據科學、科技與政策研究結合，應用於永續、醫療、城市、社會不平等和管治議題；設實習、海外交流和畢業專題。接受聯招、非聯招、內地高考和國際生申請，課程編號 DSPSN。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/programme/dspsn/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-0"
+   }
+  ],
+  [
+   "數據政策",
+   "參考分數",
+   "國際",
+   "<p>中大 2025 年 10 月公布的最低參考分：IB 33–35；A-Level ABB 至 AAB；SAT 1250–1350 加兩科 AP 3–4 分。</p>",
+   {
+    "group": "dsps",
+    "chips": [
+     "IB 33–35",
+     "ABB–AAB"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>參考分根據 2023 至 2025 年錄取統計整理，供 2026 年及以後申請人參考；不只看公開考試成績，也不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-1"
+   }
+  ],
+  [
+   "數據政策",
+   "面試安排",
+   "各渠道",
+   "<p>聯招頁寫明不設面試；內地高考統招不面試。國際生只面試入圍者，不是每個專業都有，官網沒有寫這個專業今年要不要面試。</p>",
+   {
+    "group": "dsps",
+    "chips": [
+     "聯招無",
+     "看通知"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>遞交後可能獲邀面試，只有入圍者才會面試，並非所有課程都要求；入圍者會收到電郵或電話通知。聯招課程頁「面試安排」一欄為「否」。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-2"
+   }
+  ],
+  [
+   "數據政策",
+   "申請人數",
+   "聯招",
+   "<p>本地聯招首選組（Band A）申請由 2025 年 76 人升到 2026 年 160 人。國際生人數和錄取率沒有公布。</p>",
+   {
+    "group": "dsps",
+    "chips": [
+     "76→160",
+     "本地數據"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jupas.edu.hk/en/programme/cuhk/JS4893/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 大學聯招 JS4893</p><p>聯招網頁列出歷年各組別申請人數：2024 年首選組 91 人、2025 年 76 人、2026 年 160 人。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.jupas.edu.hk/en/programme/cuhk/JS4893/\" target=\"_blank\" rel=\"noopener\">大學聯招 JS4893 ↗</a></li></ul>",
+    "id": "cu-3"
+   }
+  ],
+  [
+   "數據政策",
+   "課程內容",
+   "四年",
+   "<p>必修海外交流 9 學分、實習 3 學分；入學不要求會寫程式，基礎課從頭教。</p>",
+   {
+    "group": "dsps",
+    "chips": [
+     "交流 9 分",
+     "實習 3 分"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sgps.cuhk.edu.hk/bssc-in-data-science-and-policy-studies-dsps/programme-overview/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大政府與政策學院</p><p>課程結構列明海外學習 9 學分、實習 3 學分；課程問答說明入學不設程式基礎要求，有經驗較有利。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://sgps.cuhk.edu.hk/bssc-in-data-science-and-policy-studies-dsps/programme-overview/\" target=\"_blank\" rel=\"noopener\">中大政府與政策學院 ↗</a></li></ul>",
+    "id": "cu-4"
+   }
+  ],
+  [
+   "數據政策",
+   "就業方向",
+   "畢業",
+   "<p>政府、顧問公司、智庫、非政府組織、跨國企業和科技公司。</p>",
+   {
+    "group": "dsps",
+    "chips": [
+     "公共政策",
+     "數據分析"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://dsps.ssc.cuhk.edu.hk/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 課程問答</p><p>政府、顧問公司、智庫、非政府組織、跨國企業和科技公司。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://dsps.ssc.cuhk.edu.hk/faq/\" target=\"_blank\" rel=\"noopener\">課程問答 ↗</a></li></ul>",
+    "id": "cu-5"
+   }
+  ],
+  [
+   "學校概況",
+   "世界排名",
+   "全球",
+   "<p>QS 2027 世界大學綜合排名第 18，香港第二。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "QS 第 18"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 香港中文大學</p><p>中大於 QS 2027 世界大學排名列第 18 位。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/\" target=\"_blank\" rel=\"noopener\">香港中文大學 ↗</a></li></ul>",
+    "id": "cu-6"
+   }
+  ],
+  [
+   "學校概況",
+   "申請渠道",
+   "本科",
+   "<p>四條路：本地聯招、本地非聯招、內地高考統招、國際及其他學歷。按身份和學歷選，同一年只能交一份申請。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "四條路",
+     "一份申請"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/programmes/list/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>課程列表逐項標明各課程接受哪些渠道。非本地學生持 A-Level、IB 等學歷走國際學生入學計劃；當屆高考生須走全國統招。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/programmes/list/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-7"
+   }
+  ],
+  [
+   "學校概況",
+   "身份劃分",
+   "非本地",
+   "<p>需要學生簽證、持 IANG，或 18 歲或以上才首次獲批受養人簽證的，算非本地生。</p>",
+   {
+    "group": "overview",
+    "chips": [
+     "學生簽證",
+     "受養人"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國際學生申請指南 2027</p><p>需要學生簽證、持 IANG，或 18 歲或以上才首次獲批受養人簽證的，算非本地生。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf\" target=\"_blank\" rel=\"noopener\">國際學生申請指南 2027 ↗</a></li></ul>",
+    "id": "cu-8"
+   }
+  ],
+  [
+   "本科要求",
+   "最低門檻",
+   "全校",
+   "<p>A-Level 3 科及格，或 2 科 A-Level 加 2 科 AS；IB 30 分；美高須 SAT 1190 或 ACT 24，加兩科 AP 3 分。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 30",
+     "AL 3 科"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/non-jupas/general-requirements/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>A-Level 3 科及格，或 2 科 A-Level 加 2 科 AS；IB 30 分；美高須 SAT 1190 或 ACT 24，加兩科 AP 3 分。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/non-jupas/general-requirements/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-9"
+   }
+  ],
+  [
+   "本科要求",
+   "醫科內外",
+   "國際",
+   "<p>內外全科醫學士：IB 42–43；A-Level 3A*1A 至 4A*。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 42–43"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>內外全科醫學士：IB 42–43；A-Level 3A*1A 至 4A*。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-10"
+   }
+  ],
+  [
+   "本科要求",
+   "環球商業",
+   "國際",
+   "<p>環球商業學：IB 41–42；A-Level 3A*1A 至 4A*。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 41–42"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>環球商業學：IB 41–42；A-Level 3A*1A 至 4A*。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-11"
+   }
+  ],
+  [
+   "本科要求",
+   "計算金融",
+   "國際",
+   "<p>計量金融學：IB 38–40；A-Level AAA 至 A*A*A。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 38–40"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>計量金融學：IB 38–40；A-Level AAA 至 A*A*A。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-12"
+   }
+  ],
+  [
+   "本科要求",
+   "工商管理",
+   "國際",
+   "<p>工商管理綜合課程、專業會計：IB 33–35；A-Level ABB 至 AAB。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 33–35"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>工商管理綜合課程、專業會計：IB 33–35；A-Level ABB 至 AAB。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-13"
+   }
+  ],
+  [
+   "本科要求",
+   "法律學士",
+   "國際",
+   "<p>法學士：IB 36–38；A-Level AAB 至 AAA。工商管理與法律博士雙學位：IB 38–40。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 36–38"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>法學士：IB 36–38；A-Level AAB 至 AAA。工商管理與法律博士雙學位：IB 38–40。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-14"
+   }
+  ],
+  [
+   "本科要求",
+   "計算數據",
+   "國際",
+   "<p>計算數據科學：IB 41–42；A-Level AAA 至 A*A*A，比數據科學與政策研究高很多。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 41–42"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>計算數據科學：IB 41–42；A-Level AAA 至 A*A*A，比數據科學與政策研究高很多。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-15"
+   }
+  ],
+  [
+   "本科要求",
+   "人工智能",
+   "國際",
+   "<p>人工智能：IB 38–40；A-Level AAA 至 A*A*A。計算機科學與工程：IB 33–35；ABB 至 AAB。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 38–40"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>人工智能：IB 38–40；A-Level AAA 至 A*A*A。計算機科學與工程：IB 33–35；ABB 至 AAB。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-16"
+   }
+  ],
+  [
+   "本科要求",
+   "社科熱門",
+   "國際",
+   "<p>心理、新聞與傳播、政治與行政、全球傳播：IB 36–38；A-Level AAB 至 AAA。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 36–38"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>心理、新聞與傳播、政治與行政、全球傳播：IB 36–38；A-Level AAB 至 AAA。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-17"
+   }
+  ],
+  [
+   "本科要求",
+   "社科其他",
+   "國際",
+   "<p>經濟、社會學、社工、城市研究、建築、地理：IB 33–35；A-Level ABB 至 AAB。環球經濟與金融：IB 38–40。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 33–35"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>經濟、社會學、社工、城市研究、建築、地理：IB 33–35；A-Level ABB 至 AAB。環球經濟與金融：IB 38–40。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-18"
+   }
+  ],
+  [
+   "本科要求",
+   "理科各系",
+   "國際",
+   "<p>理學大類：IB 33–35；A-Level ABB 至 AAB。生物醫學：IB 36–38；A-Level AAB 至 AAA。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 33–35"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>理學大類：IB 33–35；A-Level ABB 至 AAB。生物醫學：IB 36–38；A-Level AAB 至 AAA。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-19"
+   }
+  ],
+  [
+   "本科要求",
+   "護理藥劑",
+   "國際",
+   "<p>護理：IB 31–33；藥劑：IB 36–38；兩科 A-Level 均為 BBB 至 ABB。公共衛生：IB 33–35。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 31–38"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>護理：IB 31–33；藥劑：IB 36–38；兩科 A-Level 均為 BBB 至 ABB。公共衛生：IB 33–35。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-20"
+   }
+  ],
+  [
+   "本科要求",
+   "文科教育",
+   "國際",
+   "<p>文學院各課程：IB 31–33；A-Level BBB 至 ABB。教育學院：IB 33–35；A-Level ABB 至 AAB。</p>",
+   {
+    "group": "ug",
+    "chips": [
+     "IB 31–35"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大國際學歷參考分數</p><p>文學院各課程：IB 31–33；A-Level BBB 至 ABB。教育學院：IB 33–35；A-Level ABB 至 AAB。 參考分根據 2023 至 2025 年錄取統計整理，不代表錄取機會。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/nonjupas/docs/Reference_Scores.pdf\" target=\"_blank\" rel=\"noopener\">中大國際學歷參考分數 ↗</a></li></ul>",
+    "id": "cu-21"
+   }
+  ],
+  [
+   "高考入學",
+   "報考方式",
+   "內地",
+   "<p>全國統招提前批，院校代碼 81002；出分後在本省志願系統填報，不用向中大另外申請。</p>",
+   {
+    "group": "gaokao",
+    "chips": [
+     "提前批",
+     "81002"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/sc/application/mainland-gaokao/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>中大自 1998 年起招收內地本科生，列入提前錄取批次；考生出分後填報志願，不設面試，以不含加分的高考成績擇優錄取。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/sc/application/mainland-gaokao/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-22"
+   }
+  ],
+  [
+   "高考入學",
+   "英語要求",
+   "內地",
+   "<p>英語單科 120 分以上（滿分 150）；報獎學金大類要 130 分以上。</p>",
+   {
+    "group": "gaokao",
+    "chips": [
+     "英語 120",
+     "獎金 130"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/sc/application/mainland-gaokao/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>英語單科 120 分以上（滿分 150）；報獎學金大類要 130 分以上。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/sc/application/mainland-gaokao/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-23"
+   }
+  ],
+  [
+   "高考入學",
+   "應屆限制",
+   "內地",
+   "<p>參加 2027 年高考的考生只能走統招，不能同時用國際學歷渠道報名。</p>",
+   {
+    "group": "gaokao",
+    "chips": [
+     "只走統招"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>參加 2027 年高考的考生只能走統招，不能同時用國際學歷渠道報名。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-24"
+   }
+  ],
+  [
+   "語言面試",
+   "雅思要求",
+   "英語",
+   "<p>雅思學術類總分 6.0；不接受單科重考、線上考試。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "雅思 6.0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/language-requirements/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>雅思學術類總分 6.0；不接受單科重考、線上考試。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/language-requirements/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-25"
+   }
+  ],
+  [
+   "語言面試",
+   "托福要求",
+   "英語",
+   "<p>2026 年 1 月 21 日前考的要 80 分；之後考的新制要 4.5 分。不接受家考版和拼分。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "托福 80",
+     "新制 4.5"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/language-requirements/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>2026 年 1 月 21 日前考的要 80 分；之後考的新制要 4.5 分。不接受家考版和拼分。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/language-requirements/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-26"
+   }
+  ],
+  [
+   "語言面試",
+   "中文要求",
+   "第二語言",
+   "<p>另須中文達標，例如 IB 4 分、IGCSE C 級、A-Level E 級；持海外學歷的可由學院酌情豁免。</p>",
+   {
+    "group": "lang",
+    "chips": [
+     "可申豁免"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/language-requirements/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>另須中文達標，例如 IB 4 分、IGCSE C 級、A-Level E 級；持海外學歷的可由學院酌情豁免。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/language-requirements/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-27"
+   }
+  ],
+  [
+   "學費資助",
+   "本科學費",
+   "非本地",
+   "<p>2027/28 學年非本地生 HK$230,000／年；2027 屆之後每年加幅不超過 3%。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "HK$23 萬",
+     "加幅 3%"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>2027/28 學年非本地生 HK$230,000／年；2027 屆之後每年加幅不超過 3%。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-28"
+   }
+  ],
+  [
+   "學費資助",
+   "生活開支",
+   "全年",
+   "<p>宿舍約 HK$17,000／年，其他生活開支約 HK$48,500／年。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "宿舍 1.7 萬"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>宿舍約 HK$17,000／年，其他生活開支約 HK$48,500／年。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-29"
+   }
+  ],
+  [
+   "學費資助",
+   "入學獎金",
+   "國際生",
+   "<p>錄取時自動考慮，不用另外申請；有獲獎會和錄取通知一起發。國際生沒有助學金。</p>",
+   {
+    "group": "fees",
+    "chips": [
+     "自動考慮"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>錄取時自動考慮，不用另外申請；有獲獎會和錄取通知一起發。國際生沒有助學金。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-30"
+   }
+  ],
+  [
+   "碩士申請",
+   "公共政策",
+   "授課碩士",
+   "<p>公共政策社會科學碩士 MSSc in Public Policy：學費 HK$225,000；第二輪 2027 年 2 月 28 日截止。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "HK$22.5 萬",
+     "2/28 截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/programmes/social-science/mssc-public-policy"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大研究院</p><p>一年全日制，24 學分；首輪 2026 年 11 月 28 日、第二輪 2027 年 2 月 28 日；另須提交一至兩頁申請目的陳述，滾動審核至額滿。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/social-science/mssc-public-policy\" target=\"_blank\" rel=\"noopener\">中大研究院 ↗</a></li></ul>",
+    "id": "cu-31"
+   }
+  ],
+  [
+   "碩士申請",
+   "國際政經",
+   "授課碩士",
+   "<p>環球政治經濟 MSSc in Global Political Economy：HK$225,000；雅思 6.5（單項 6.0）；2027 年 1 月 31 日截止。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "雅思 6.5",
+     "1/31 截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/programmes/social-science/mssc-global-political-economy"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大研究院</p><p>環球政治經濟 MSSc in Global Political Economy：HK$225,000；雅思 6.5（單項 6.0）；2027 年 1 月 31 日截止。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/social-science/mssc-global-political-economy\" target=\"_blank\" rel=\"noopener\">中大研究院 ↗</a></li></ul>",
+    "id": "cu-32"
+   }
+  ],
+  [
+   "碩士申請",
+   "社會學碩",
+   "授課碩士",
+   "<p>社會學文學碩士：全程學費 HK$210,000；2027 年 2 月 28 日截止。</p>",
+   {
+    "group": "tpg",
+    "chips": [
+     "HK$21 萬",
+     "2/28 截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.soc.cuhk.edu.hk/postgraduate/ma-programme/admissions/requirements/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大社會學系</p><p>社會學文學碩士：全程學費 HK$210,000；2027 年 2 月 28 日截止。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.soc.cuhk.edu.hk/postgraduate/ma-programme/admissions/requirements/\" target=\"_blank\" rel=\"noopener\">中大社會學系 ↗</a></li></ul>",
+    "id": "cu-33"
+   }
+  ],
+  [
+   "時間節點",
+   "提前輪次",
+   "國際生",
+   "<p>2026 年 11 月 12 日截止；獲選的在 2027 年 1 月中前收到通知。醫科不設提前輪。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "11/12 截止",
+     "1 月中前"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國際學生申請指南 2027</p><p>2026 年 11 月 12 日截止；獲選的在 2027 年 1 月中前收到通知。醫科不設提前輪。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf\" target=\"_blank\" rel=\"noopener\">國際學生申請指南 2027 ↗</a></li></ul>",
+    "id": "cu-34"
+   }
+  ],
+  [
+   "時間節點",
+   "常規輪次",
+   "國際生",
+   "<p>2027 年 1 月 7 日截止；2 月至 6 月陸續通知，7 月補錄。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "1/7 截止",
+     "2–6 月"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國際學生申請指南 2027</p><p>2027 年 1 月 7 日截止；2 月至 6 月陸續通知，7 月補錄。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf\" target=\"_blank\" rel=\"noopener\">國際學生申請指南 2027 ↗</a></li></ul>",
+    "id": "cu-35"
+   }
+  ],
+  [
+   "時間節點",
+   "滾動發放",
+   "國際生",
+   "<p>錄取通知最早 2026 年 12 月、最晚 2027 年 7 月。提前輪沒中，會和常規輪一起平等再審。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "12–7 月",
+     "平等再審"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>申請滾動審核，成功者可能在 2026 年 12 月至 2027 年 7 月間收到通知；未獲提前錄取的申請人在常規輪與其他人同等競爭。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-36"
+   }
+  ],
+  [
+   "時間節點",
+   "補交成績",
+   "國際生",
+   "<p>遞交後仍可更新考試成績和加考科目；新成績公布後 3 天內上傳。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "3 天內傳"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大本科招生處</p><p>遞交後仍可更新考試成績和加考科目；新成績公布後 3 天內上傳。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq/\" target=\"_blank\" rel=\"noopener\">中大本科招生處 ↗</a></li></ul>",
+    "id": "cu-37"
+   }
+  ],
+  [
+   "時間節點",
+   "接受錄取",
+   "國際生",
+   "<p>按期接受並先繳 HK$10,000，過期作廢。同一時間只能持有一個錄取，後來的會取代之前的。</p>",
+   {
+    "group": "dates",
+    "chips": [
+     "繳 1 萬",
+     "只留一個"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 國際學生申請指南 2027</p><p>按期接受並先繳 HK$10,000，過期作廢。同一時間只能持有一個錄取，後來的會取代之前的。</p><p class=\"cd-source\">核對：2026-12-15。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.cuhk.edu.hk/adm/ApplicationGuide/ApplicationGuide_International.pdf\" target=\"_blank\" rel=\"noopener\">國際學生申請指南 2027 ↗</a></li></ul>",
+    "id": "cu-38"
+   }
+  ],
+  [
+   "OTC服務",
+   "選校定位",
+   "OTC",
+   "<p>按預估成績和目標專業，對照中大參考分，再配其他港校和英澳院校。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "對照分數",
+     "多地搭配"
+    ],
+    "id": "cu-39"
+   }
+  ],
+  [
+   "OTC服務",
+   "本科遞交",
+   "OTC",
+   "<p>整理填表、成績、語言證明和推薦資料，核對後由學生本人帳號遞交。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "本人遞交"
+    ],
+    "id": "cu-40"
+   }
+  ],
+  [
+   "OTC服務",
+   "文書推薦",
+   "OTC",
+   "<p>個人陳述按課程重點改寫；推薦信由推薦人本人簽署，OTC 協助起草。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "文書",
+     "推薦信"
+    ],
+    "id": "cu-41"
+   }
+  ],
+  [
+   "OTC服務",
+   "面試輔導",
+   "OTC",
+   "<p>模擬面試：為什麼選這個專業、時事政策題、數據案例和個人經歷。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "模擬面試"
+    ],
+    "id": "cu-42"
+   }
+  ],
+  [
+   "OTC服務",
+   "港碩申請",
+   "OTC",
+   "<p>授課碩士選課、文書和分輪遞交。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "分輪遞交"
+    ],
+    "id": "cu-43"
+   }
+  ],
+  [
+   "OTC服務",
+   "委託費用",
+   "OTC",
+   "<p>中大屬頂尖港校，不在免費代辦範圍；按課程數量和背景報價，開始前書面確認。</p>",
+   {
+    "group": "otc",
+    "chips": [
+     "逐項報價"
+    ],
+    "id": "cu-44"
+   }
+  ]
+ ]
+}
