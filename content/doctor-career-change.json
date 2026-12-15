@@ -2,7 +2,7 @@
  "slug": "doctor-career-change",
  "name": "醫生轉行",
  "sub": "醫學背景轉行讀碩士・公共衛生、臨床研究、醫療科技與管理｜全球院校",
- "summary": "比較國內臨床、非臨床就業與海外執業；整理60個碩士課程，按八個地區比較方向、學制與資格。",
+ "summary": "比較國內臨床、非臨床就業與海外執業；整理115個碩士課程，按12個地區比較方向、學制與資格。",
  "audience": "臨床醫學背景、想轉到非臨床行業（公共衛生、醫療數據、科技、商科）的醫生和醫學生。",
  "items": [
   [
@@ -35,7 +35,7 @@
  "socialImageHeight": 600,
  "updated": "2026-12-15",
  "socialImageSource": "share-only",
- "intro": "醫學背景不必只走醫院臨床，也不必為了轉行立即讀昂貴的海外碩士。先比較臨床執業、非臨床就業和進修，再按興趣、預算與資格選擇。本頁保留五條轉行路線，列出八個地區共60個碩士課程。新增院校以官方課程資料為入口，未確認的學費、截止日、學制及個人資格不作推定。已有課程的費用與 QS 排名沿用原有年度標註。",
+ "intro": "醫學背景不必只走醫院臨床，也不必為了轉行立即讀昂貴的海外碩士。先比較臨床執業、非臨床就業和進修，再按興趣、預算與資格選擇。本頁保留五條轉行路線，列出12個地區共115個碩士課程。北美分美國和加拿大；亞洲分內地、香港、新加坡、日本、韓國、台灣及東南亞。新增課程以官方課程資料為入口，未確認的學費、截止日、學制及個人資格不作推定。已有課程的費用與 QS 排名沿用原有年度標註。",
  "cards": [
   [
    "轉行方向",
@@ -352,6 +352,662 @@
    }
   ],
   [
+   "美國碩士",
+   "哈佛生醫資訊",
+   "美國・波士頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛醫學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master's in Biomedical Informatics</p><div class=\"ap-tags\"><span>健康資訊</span><span>美國・波士頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>數據科學導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>醫療、生物數據與計算方法；須核對先修及項目學位名稱。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "us",
+    "id": "na-harvard-bmi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://dbmi.hms.harvard.edu/education/masters-program"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>哈佛生醫資訊系官方碩士入口，聚焦醫學及生命科學數據。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://dbmi.hms.harvard.edu/education/masters-program\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "美國碩士",
+   "哈佛臨床研究",
+   "美國・波士頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛醫學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Medical Sciences in Clinical Investigation</p><div class=\"ap-tags\"><span>臨床研究</span><span>美國・波士頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>導師研究・核對醫學資格</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>臨床研究設計、數據與導師指導研究；非所有本科應屆生皆適合。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "us",
+    "id": "na-harvard-ci",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hms.harvard.edu/education-admissions/masters-degree-programs/master-medical-sciences-clinical-investigation"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方列有臨床研究途徑及導師指導研究，需核對具體資格。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://hms.harvard.edu/education-admissions/masters-degree-programs/master-medical-sciences-clinical-investigation\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "美國碩士",
+   "哈佛健康數據",
+   "美國・波士頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛大學公共衛生學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">SM in Health Data Science</p><div class=\"ap-tags\"><span>醫學數據</span><span>美國・波士頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>60學分・數理導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>數據科學及公衛研究；先核對數學、統計、程式設計要求。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "us",
+    "id": "na-harvard-hds",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hsph.harvard.edu/health-data-science/program"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方課程要求列出60學分；學費及資助按當屆官方資訊。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://hsph.harvard.edu/health-data-science/program\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "美國碩士",
+   "約翰霍普金斯流病",
+   "美國・巴爾的摩",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">約翰霍普金斯大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MHS in Epidemiology</p><div class=\"ap-tags\"><span>流行病學</span><span>美國・巴爾的摩</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>全日制9個月</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>流病研究方法訓練；核對英語、先修和申請資格。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "us",
+    "id": "na-jhu-mhs",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://publichealth.jhu.edu/departments/epidemiology"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方系所頁列出到校全日制9個月的 MHS。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://publichealth.jhu.edu/departments/epidemiology\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "美國碩士",
+   "約翰霍普金斯臨床研究",
+   "美國・巴爾的摩",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">約翰霍普金斯大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MHS in Clinical Investigation</p><div class=\"ap-tags\"><span>臨床研究</span><span>美國・巴爾的摩</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>10個月・進階醫學學位</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>主要為已具進階醫學學位者設計；普通本科須先核查資格。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "us",
+    "id": "na-jhu-ci",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://publichealth.jhu.edu/academics/mhs-graduate-training-programs-in-clinical-investigation"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方明列進階醫學學位定位及全日制10個月，避免誤薦本科應屆生。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://publichealth.jhu.edu/academics/mhs-graduate-training-programs-in-clinical-investigation\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "美國碩士",
+   "耶魯健康資訊",
+   "美國・紐黑文",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">耶魯大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Health Informatics</p><div class=\"ap-tags\"><span>健康資訊</span><span>美國・紐黑文</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>醫療資訊與生醫研究</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-yale-hi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ysph.yale.edu/school-of-public-health/graduate-programs/master-of-science-in-public-health-msph/health-informatics/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Health Informatics。醫療資訊與生醫研究。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://ysph.yale.edu/school-of-public-health/graduate-programs/master-of-science-in-public-health-msph/health-informatics/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "耶魯生物統計",
+   "美國・紐黑文",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">耶魯大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Biostatistics</p><div class=\"ap-tags\"><span>醫學統計</span><span>美國・紐黑文</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>兩年；臨床試驗、流病方法，須核對數理先修</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-yale-bio",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ysph.yale.edu/school-of-public-health/graduate-programs/master-of-science-in-public-health-msph/biostatistics/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Biostatistics。兩年；臨床試驗、流病方法，須核對數理先修。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://ysph.yale.edu/school-of-public-health/graduate-programs/master-of-science-in-public-health-msph/biostatistics/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "紐大公衛",
+   "美國・紐約",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">紐約大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>美國・紐約</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>面授或線上；選全日制或兼讀，核對國際生資格</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-nyu-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://publichealth.nyu.edu/programs/master-public-health"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。面授或線上；選全日制或兼讀，核對國際生資格。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://publichealth.nyu.edu/programs/master-public-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "紐大生物統計",
+   "美國・紐約",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">紐約大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Biostatistics</p><div class=\"ap-tags\"><span>醫學統計</span><span>美國・紐約</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>STEM；數理先修須核對</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-nyu-bio",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://publichealth.nyu.edu/programs/master-science-biostatistics"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Biostatistics。STEM；數理先修須核對。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://publichealth.nyu.edu/programs/master-science-biostatistics\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "波士頓公衛",
+   "美國・波士頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">波士頓大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>美國・波士頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>可比較流病、生統、健康資訊及政策等方向</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-bu-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bu.edu/sph/education/degrees-and-programs/master-of-public-health-programs/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。可比較流病、生統、健康資訊及政策等方向。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.bu.edu/sph/education/degrees-and-programs/master-of-public-health-programs/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "哥大生物統計",
+   "美國・紐約",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哥倫比亞大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MPH in Biostatistics</p><div class=\"ap-tags\"><span>醫學統計</span><span>美國・紐約</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>量化研究；核對數學及統計背景</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-columbia-bio",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.publichealth.columbia.edu/academics/degrees/master-public-health/columbia-mph/biostatistics"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MPH in Biostatistics。量化研究；核對數學及統計背景。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.publichealth.columbia.edu/academics/degrees/master-public-health/columbia-mph/biostatistics\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "密歇根健康數據",
+   "美國・安娜堡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">密歇根大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Health Data Science</p><div class=\"ap-tags\"><span>健康數據</span><span>美國・安娜堡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>20個月、48學分；須查概率統計及程式先修</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-mich-hds",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sph.umich.edu/biostat/programs/masters-hds.html"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Health Data Science。20個月、48學分；須查概率統計及程式先修。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://sph.umich.edu/biostat/programs/masters-hds.html\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "密歇根生統",
+   "美國・安娜堡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">密歇根大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Biostatistics</p><div class=\"ap-tags\"><span>醫學統計</span><span>美國・安娜堡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>20個月、48學分；偏研究及量化</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-mich-bio",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sph.umich.edu/biostat/programs/masters.html"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Biostatistics。20個月、48學分；偏研究及量化。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://sph.umich.edu/biostat/programs/masters.html\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "西北大學生統",
+   "美國・芝加哥",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">西北大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Biostatistics</p><div class=\"ap-tags\"><span>醫學統計</span><span>美國・芝加哥</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>全日制一年；健康研究與數據分析</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-northwestern-bio",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://northwestern.edu/tgs/admission/academic-programs/explore-programs/biostatistics.html"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Biostatistics。全日制一年；健康研究與數據分析。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://northwestern.edu/tgs/admission/academic-programs/explore-programs/biostatistics.html\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "西北健康資訊",
+   "美國・芝加哥",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">西北大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master's in Health Informatics</p><div class=\"ap-tags\"><span>健康資訊</span><span>美國・芝加哥</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>線上授課；不應視作赴美留學簽證課程</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-northwestern-hi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sps.northwestern.edu/masters/health-informatics/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master's in Health Informatics。線上授課；不應視作赴美留學簽證課程。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://sps.northwestern.edu/masters/health-informatics/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "史丹福生醫數據",
+   "美國・史丹福",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">史丹福大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS Biomedical Data Science</p><div class=\"ap-tags\"><span>健康數據</span><span>美國・史丹福</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>研究及數理導向；核對計算與先修背景</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-stanford-bds",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bulletin.stanford.edu/programs/graduate/biomedical-data-science/master-of-science"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS Biomedical Data Science。研究及數理導向；核對計算與先修背景。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://bulletin.stanford.edu/programs/graduate/biomedical-data-science/master-of-science\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "UCSF健康數據",
+   "美國・三藩市",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">加州大學三藩市分校</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Health Data Science</p><div class=\"ap-tags\"><span>健康數據</span><span>美國・三藩市</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>兩年面授；生統、流病及臨床研究方法</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-ucsf-hds",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://epibiostatlearning.ucsf.edu/master-science-degree-health-data-science"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Health Data Science。兩年面授；生統、流病及臨床研究方法。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://epibiostatlearning.ucsf.edu/master-science-degree-health-data-science\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "范德堡公衛",
+   "美國・納什維爾",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">范德堡大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>美國・納什維爾</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>統計、研究方法與全球健康；核對背景</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-vanderbilt-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://medschool.vanderbilt.edu/mph"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。統計、研究方法與全球健康；核對背景。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://medschool.vanderbilt.edu/mph\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "杜克全球健康",
+   "美國・達勒姆",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">杜克大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Global Health</p><div class=\"ap-tags\"><span>全球健康</span><span>美國・達勒姆</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>跨學科研究、導師指導；查研究經費及資格</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-duke-gh",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://globalhealth.duke.edu/master-science-global-health"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Global Health。跨學科研究、導師指導；查研究經費及資格。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://globalhealth.duke.edu/master-science-global-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "美國碩士",
+   "埃默里全球健康",
+   "美國・亞特蘭大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">埃默里大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MPH in Global Health</p><div class=\"ap-tags\"><span>全球健康</span><span>美國・亞特蘭大</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>量化與質性方法、項目規劃及評估</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "us",
+    "id": "us-emory-gh",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sph.emory.edu/degrees-programs/mph/global-health"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MPH in Global Health。量化與質性方法、項目規劃及評估。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://sph.emory.edu/degrees-programs/mph/global-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "多倫多流病",
+   "加拿大・多倫多",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MPH: Epidemiology</p><div class=\"ap-tags\"><span>流行病學</span><span>加拿大・多倫多</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>應用與實習</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>流行病學方法及實務學習；核對統計先修。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "ca",
+    "id": "na-utor-epi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.dlsph.utoronto.ca/program/mph-epidemiology/"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>Dalla Lana 公衛學院列明流病方法及應用經驗訓練。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://www.dlsph.utoronto.ca/program/mph-epidemiology/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大碩士",
+   "多倫多健康資訊",
+   "加拿大・多倫多",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Health Informatics</p><div class=\"ap-tags\"><span>健康資訊</span><span>加拿大・多倫多</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>查經驗要求</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>面向醫療資訊系統與數位健康政策，適合醫學轉科技者比較。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "ca",
+    "id": "na-utor-hi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ihpme.utoronto.ca/programs/health-informatics"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方課程介紹醫療資訊、系統設計和數位健康政策。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://ihpme.utoronto.ca/programs/health-informatics\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大碩士",
+   "多倫多臨床流病",
+   "加拿大・多倫多",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Clinical Epidemiology and Health Care Research</p><div class=\"ap-tags\"><span>臨床研究</span><span>加拿大・多倫多</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>研究方向・核對資格</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>研究疾病預防、診斷、預後及治療評估；核對導師和研究經驗。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "ca",
+    "id": "na-utor-ce",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ihpme.utoronto.ca/programs/clinical-epidemiology-and-health-care-research"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方列有臨床流行病學與醫療研究培訓；入學方式須按 MSc 路線核對。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://ihpme.utoronto.ca/programs/clinical-epidemiology-and-health-care-research\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大碩士",
+   "麥吉爾公衛",
+   "加拿大・蒙特利爾",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">麥吉爾大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MScPH Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・蒙特利爾</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>研究方法導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>人口健康、研究與實務；核對量化背景及語言。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "ca",
+    "id": "na-mcgill-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mcgill.ca/epi-biostat-occh/education/grad/mscph"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方定位為培訓人口與公衛研究者、教育者及實務人員。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://www.mcgill.ca/epi-biostat-occh/education/grad/mscph\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大碩士",
+   "英屬哥大公衛",
+   "加拿大・溫哥華",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英屬哥倫比亞大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・溫哥華</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>2年・非論文型</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>公衛應用及實習；確認當年招生條件與總預算。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "ca",
+    "id": "na-ubc-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-public-health"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方研究生課程頁列明兩年制、非論文型，五至六個學期。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-public-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "加拿大碩士",
+   "麥馬公衛",
+   "加拿大・漢密爾頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">麥克馬斯特大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・漢密爾頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>公衛、研究方法、流行病學及政策</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-mcmaster-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mph.healthsci.mcmaster.ca/about/our-program"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。公衛、研究方法、流行病學及政策。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://mph.healthsci.mcmaster.ca/about/our-program\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "滑鐵盧健康資訊",
+   "加拿大・滑鐵盧",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">滑鐵盧大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Health Informatics and Analytics</p><div class=\"ap-tags\"><span>健康資訊</span><span>加拿大・滑鐵盧</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>線上；數據分析與資訊技術，不等同境內留學</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-waterloo-hi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://uwaterloo.ca/public-health-sciences/future-graduate-students/professional-programs/master-health-informatics-and-analytics"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Health Informatics and Analytics。線上；數據分析與資訊技術，不等同境內留學。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://uwaterloo.ca/public-health-sciences/future-graduate-students/professional-programs/master-health-informatics-and-analytics\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "阿爾伯塔公衛",
+   "加拿大・愛民頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">阿爾伯塔大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・愛民頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>授課型 General Public Health 專修</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-alberta-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ualberta.ca/en/graduate-programs/public-health.html"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。授課型 General Public Health 專修。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.ualberta.ca/en/graduate-programs/public-health.html\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "阿爾伯塔公衛研究",
+   "加拿大・愛民頓",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">阿爾伯塔大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Public Health</p><div class=\"ap-tags\"><span>公衛研究</span><span>加拿大・愛民頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>論文型，查研究方向、導師及資助</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-alberta-msc",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ualberta.ca/en/public-health/programs/msc-programs"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc Public Health。論文型，查研究方向、導師及資助。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://ualberta.ca/en/public-health/programs/msc-programs\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "渥太華公衛",
+   "加拿大・渥太華",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">渥太華大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・渥太華</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>設公衛政策方向，核對語言及招生要求</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-ottawa-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://uottawa.ca/faculty-medicine/graduate-postdoctoral/our-programs/master-public-health"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。設公衛政策方向，核對語言及招生要求。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://uottawa.ca/faculty-medicine/graduate-postdoctoral/our-programs/master-public-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "滑鐵盧公衛",
+   "加拿大・滑鐵盧",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">滑鐵盧大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・滑鐵盧</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>授課型；核對授課模式與國際生資格</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-waterloo-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://uwaterloo.ca/public-health-sciences/future-graduate-students/professional-programs/master-public-health"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。授課型；核對授課模式與國際生資格。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://uwaterloo.ca/public-health-sciences/future-graduate-students/professional-programs/master-public-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "麥吉爾生醫工程",
+   "加拿大・蒙特利爾",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">麥吉爾大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master's in Translational Biomedical Engineering</p><div class=\"ap-tags\"><span>醫療器械</span><span>加拿大・蒙特利爾</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>醫療技術開發與商業化；工程先修需核對</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-mcgill-bme",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mcgill.ca/bme/studies/translational"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master's in Translational Biomedical Engineering。醫療技術開發與商業化；工程先修需核對。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://mcgill.ca/bme/studies/translational\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "UBC生醫工程",
+   "加拿大・溫哥華",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英屬哥倫比亞大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MEng Biomedical Engineering</p><div class=\"ap-tags\"><span>醫療器械</span><span>加拿大・溫哥華</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>工程專業學位；醫學本科不保證符合工程門檻</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-ubc-meng",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-biomedical-engineering"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MEng Biomedical Engineering。工程專業學位；醫學本科不保證符合工程門檻。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-biomedical-engineering\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "加拿大碩士",
+   "UBC生醫研究",
+   "加拿大・溫哥華",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英屬哥倫比亞大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MASc Biomedical Engineering</p><div class=\"ap-tags\"><span>生醫研究</span><span>加拿大・溫哥華</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>研究型；查工程背景與導師</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "ca",
+    "id": "ca-ubc-masc",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-applied-science-biomedical-engineering"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MASc Biomedical Engineering。研究型；查工程背景與導師。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-applied-science-biomedical-engineering\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "內地考研",
+   "北大公共衛生",
+   "中國內地・北京",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">北京大學醫學部</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">105300 公共衛生（專業學位）</p><div class=\"ap-tags\"><span>公共衛生</span><span>中國內地・北京</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>2027目錄；含非全日制方向，核對具體報考組別</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "cn",
+    "id": "cn-pku-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/index.htm"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>105300 公共衛生（專業學位）。2027目錄；含非全日制方向，核對具體報考組別。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://yjsy.bjmu.edu.cn/zslq/zsjzjml/index.htm\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "內地考研",
+   "北大流病統計",
+   "中國內地・北京",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">北京大學醫學部</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">100401 流行病與衛生統計學</p><div class=\"ap-tags\"><span>流行病學</span><span>中國內地・北京</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>2027目錄；核對實際招生方向、統考與推免名額</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "cn",
+    "id": "cn-pku-epi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://yjsy.bjmu.edu.cn/zslq/zsjzjml/index.htm"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>100401 流行病與衛生統計學。2027目錄；核對實際招生方向、統考與推免名額。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://yjsy.bjmu.edu.cn/zslq/zsjzjml/index.htm\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "內地考研",
+   "首醫流病統計",
+   "中國內地・北京",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">首都醫科大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">100401 流行病與衛生統計學</p><div class=\"ap-tags\"><span>流行病學</span><span>中國內地・北京</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>2027目錄列公共衛生學院及附屬醫院方向；核對考科</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "cn",
+    "id": "cn-ccmu-epi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://yjsh.ccmu.edu.cn/docs/2026-10/131bedbfc5334f9989320efc49008fda.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>100401 流行病與衛生統計學。2027目錄列公共衛生學院及附屬醫院方向；核對考科。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://yjsh.ccmu.edu.cn/docs/2026-10/131bedbfc5334f9989320efc49008fda.pdf\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "內地考研",
+   "中山流病統計",
+   "中國內地・廣州",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中山大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">100401 流行病與衛生統計學</p><div class=\"ap-tags\"><span>流行病學</span><span>中國內地・廣州</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>2027推免目錄已列；統考資格、名額及科目另查</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "cn",
+    "id": "cn-sysu-epi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-09/5.%20%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E6%8B%9B%E6%94%B6%E6%8E%A8%E5%85%8D%E7%94%9F%EF%BC%88%E5%90%AB%E7%9B%B4%E5%8D%9A%E7%94%9F%EF%BC%89%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>100401 流行病與衛生統計學。2027推免目錄已列；統考資格、名額及科目另查。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://graduate.sysu.edu.cn/zsw/sites/default/files/2026-09/5.%20%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E6%8B%9B%E6%94%B6%E6%8E%A8%E5%85%8D%E7%94%9F%EF%BC%88%E5%90%AB%E7%9B%B4%E5%8D%9A%E7%94%9F%EF%BC%89%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95.pdf\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
    "香港碩士",
    "港大公衛",
    "香港",
@@ -478,6 +1134,91 @@
    }
   ],
   [
+   "香港碩士",
+   "理大健康資訊",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc in Health Informatics</p><div class=\"ap-tags\"><span>健康資訊</span><span>香港</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>健康、IT、工程等相關學科；相關工作經驗優先</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "hk",
+    "id": "hk-polyu-hi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://polyu.edu.hk/fhss/study/postgraduate/mschi"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc in Health Informatics。健康、IT、工程等相關學科；相關工作經驗優先。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://polyu.edu.hk/fhss/study/postgraduate/mschi\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "香港碩士",
+   "理大生醫工程",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Biomedical Engineering</p><div class=\"ap-tags\"><span>醫療器械</span><span>香港</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>2027課程；工程及醫學相關背景須逐項核對</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "hk",
+    "id": "hk-polyu-bme",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://polyu.edu.hk/study/pg/tpg/2027/47002-bmf-bmp"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc Biomedical Engineering。2027課程；工程及醫學相關背景須逐項核對。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://polyu.edu.hk/study/pg/tpg/2027/47002-bmf-bmp\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "香港碩士",
+   "理大醫學化驗",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc in Medical Laboratory Science</p><div class=\"ap-tags\"><span>生醫研究</span><span>香港</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>2027課程；專業資格與學位須分開核對</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "hk",
+    "id": "hk-polyu-mls",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://polyu.edu.hk/study/pg/tpg/2027/55005-fmm-pmm"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc in Medical Laboratory Science。2027課程；專業資格與學位須分開核對。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://polyu.edu.hk/study/pg/tpg/2027/55005-fmm-pmm\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "香港碩士",
+   "中大生醫工程",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc in Biomedical Engineering</p><div class=\"ap-tags\"><span>醫療器械</span><span>香港</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>醫學與工程跨領域；核對工程先修及學歷</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "hk",
+    "id": "hk-cuhk-bme",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bme.cuhk.edu.hk/new/msc.php"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc in Biomedical Engineering。醫學與工程跨領域；核對工程先修及學歷。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://bme.cuhk.edu.hk/new/msc.php\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "香港碩士",
+   "中大醫療管理",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc in Health Services Management</p><div class=\"ap-tags\"><span>醫療管理</span><span>香港</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>最好具三年醫療或管理相關經驗</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "hk",
+    "id": "hk-cuhk-hsm",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mschsm.cuhk.edu.hk/admission"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc in Health Services Management。最好具三年醫療或管理相關經驗。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.mschsm.cuhk.edu.hk/admission\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
    "新加坡",
    "國大公衛",
    "新加坡",
@@ -583,6 +1324,524 @@
      "href": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-biomedical-data-science"
     },
     "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>由南洋理工與 A*STAR 合作開設，聚焦生物醫學領域數據科學。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-biomedical-data-science\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "新加坡",
+   "杜克國大生統數據",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">杜克—新加坡國立大學醫學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc in Biostatistics and Biomedical Data Science</p><div class=\"ap-tags\"><span>健康數據</span><span>新加坡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>生統與AI方向；核對量化先修</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sg",
+    "id": "sg-dukenus-bds",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://duke-nus.edu.sg/cbds/Education/master-of-science-in-biostatistics-and-biomedical-data-science"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc in Biostatistics and Biomedical Data Science。生統與AI方向；核對量化先修。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://duke-nus.edu.sg/cbds/Education/master-of-science-in-biostatistics-and-biomedical-data-science\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "新加坡",
+   "杜克國大生醫研究",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">杜克—新加坡國立大學醫學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Science in Research (MRES)</p><div class=\"ap-tags\"><span>生醫研究</span><span>新加坡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>兩年研究型，查導師及研究資助</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sg",
+    "id": "sg-dukenus-mres",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.duke-nus.edu.sg/education/our-programmes/phd/master-of-research-in-biomedical-science"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Science in Research (MRES)。兩年研究型，查導師及研究資助。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.duke-nus.edu.sg/education/our-programmes/phd/master-of-research-in-biomedical-science\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "新加坡",
+   "南大生醫工程",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Biomedical Engineering</p><div class=\"ap-tags\"><span>醫療器械</span><span>新加坡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>工程技術及產業；須核對工程先修</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sg",
+    "id": "sg-ntu-bme",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ntu.edu.sg/education/graduate-programme/master-of-science-in-biomedical-engineering"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc Biomedical Engineering。工程技術及產業；須核對工程先修。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://ntu.edu.sg/education/graduate-programme/master-of-science-in-biomedical-engineering\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "新加坡",
+   "國大精準醫療",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Precision Health and Medicine</p><div class=\"ap-tags\"><span>精準醫療</span><span>新加坡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>醫學與AI方向；核對現行專修名稱和先修</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sg",
+    "id": "sg-nus-phm",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://medicine.nus.edu.sg/bch/msc-phm/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc Precision Health and Medicine。醫學與AI方向；核對現行專修名稱和先修。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://medicine.nus.edu.sg/bch/msc-phm/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "日本碩士",
+   "京都公衛",
+   "日本・京都",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">京都大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health (Professional Degree)</p><div class=\"ap-tags\"><span>公共衛生</span><span>日本・京都</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>專業學位</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>健康、醫療及福祉，先查授課語言、資格及考試。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "jp",
+    "id": "jp-kyoto-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sph.med.kyoto-u.ac.jp/en/info/professional"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>京都大學公衛學院列有專業學位路線；不能由英文網頁推定全英授課。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://sph.med.kyoto-u.ac.jp/en/info/professional\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "日本碩士",
+   "長崎全球公衛",
+   "日本・長崎",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">長崎大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MPH International Health Development</p><div class=\"ap-tags\"><span>全球健康</span><span>日本・長崎</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>2年</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>全球健康及國際實習；醫學與非醫學背景均可按資格評估。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "jp",
+    "id": "jp-naga-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tmgh.nagasaki-u.ac.jp/en/courses/mph"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方列全球健康實務與海外實習安排，須核對當年招生簡章。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://tmgh.nagasaki-u.ac.jp/en/courses/mph\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "日本碩士",
+   "長崎健康創新",
+   "日本・長崎",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">長崎大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Global Health and Medicine (Health Innovation)</p><div class=\"ap-tags\"><span>全球健康</span><span>日本・長崎</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>2年</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>研究與健康創新；核對授課語言、研究題目及面試。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "jp",
+    "id": "jp-naga-msc",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tmgh.nagasaki-u.ac.jp/en/courses/msc"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方列出 Health Innovation 方向及研究研討，兩年制以招生簡章為準。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://tmgh.nagasaki-u.ac.jp/en/courses/msc\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "日本碩士",
+   "名古屋公衛",
+   "日本・名古屋",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">名古屋大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health (Global 30)</p><div class=\"ap-tags\"><span>公共衛生</span><span>日本・名古屋</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>查當屆學制</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>疾病預防及人口健康，核對 G30 招生要求、英語與費用。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "jp",
+    "id": "jp-nagoya-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.g30.nagoya-u.ac.jp/graduate-programs/public_health/"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方 Global 30 研究生課程列出 MPH，申請方式及期限以當期資訊為準。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://admissions.g30.nagoya-u.ac.jp/graduate-programs/public_health/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "日本碩士",
+   "筑波公衛",
+   "日本・筑波",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">筑波大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>日本・筑波</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>英語授課；核對醫學科學學位路線</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "jp",
+    "id": "jp-tsukuba-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://md.tsukuba.ac.jp/mph/en"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。英語授課；核對醫學科學學位路線。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://md.tsukuba.ac.jp/mph/en\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "日本碩士",
+   "慶應公衛",
+   "日本・東京",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">慶應義塾大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Public Health (Graduate School of Health Management)</p><div class=\"ap-tags\"><span>公共衛生</span><span>日本・東京</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>公衛分析及實務；核對學位及授課語言</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "jp",
+    "id": "jp-keio-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.keio.ac.jp/en/gshm/major/ph/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Public Health (Graduate School of Health Management)。公衛分析及實務；核對學位及授課語言。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.keio.ac.jp/en/gshm/major/ph/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "日本碩士",
+   "東京科學大學公衛",
+   "日本・東京",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京科學大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health in Global Health</p><div class=\"ap-tags\"><span>全球健康</span><span>日本・東京</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>兩年制；核對2027招生及語言</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "jp",
+    "id": "jp-isct-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tmd.ac.jp/cmn/mphgh/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health in Global Health。兩年制；核對2027招生及語言。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.tmd.ac.jp/cmn/mphgh/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "日本碩士",
+   "國際醫療福祉公衛",
+   "日本・東京",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國際醫療福祉大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master's Program in Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>日本・東京</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>兩年專業學位，核對授課語言及招生資格</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "jp",
+    "id": "jp-iuhw-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iuhw.ac.jp/ms-phd/health-welfare/professional_degree_program"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master's Program in Public Health。兩年專業學位，核對授課語言及招生資格。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://iuhw.ac.jp/ms-phd/health-welfare/professional_degree_program\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "韓國碩士",
+   "首爾大學公衛",
+   "韓國・首爾",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">首爾大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master's degree in Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>韓國・首爾</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>學士或同等學歷；核對專修及韓語／英語</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "kr",
+    "id": "kr-snu-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://health.snu.ac.kr/en/%EC%84%9D%EC%82%AC%EA%B3%BC%EC%A0%95"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master's degree in Public Health。學士或同等學歷；核對專修及韓語／英語。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://health.snu.ac.kr/en/%EC%84%9D%EC%82%AC%EA%B3%BC%EC%A0%95\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "韓國碩士",
+   "高麗大學公衛",
+   "韓國・首爾",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">高麗大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Graduate School Department of Public Health Master's degree</p><div class=\"ap-tags\"><span>公共衛生</span><span>韓國・首爾</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>碩士及碩博聯讀分開；查研究領域及語言</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "kr",
+    "id": "kr-ku-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://phealth.korea.edu/phealth_en/admission/degree.do"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Graduate School Department of Public Health Master's degree。碩士及碩博聯讀分開；查研究領域及語言。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://phealth.korea.edu/phealth_en/admission/degree.do\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "韓國碩士",
+   "延世大學公衛",
+   "韓國・首爾",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">延世大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Graduate School of Public Health Master's programme</p><div class=\"ap-tags\"><span>公共衛生</span><span>韓國・首爾</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>查專修、授課語言及國際生招生方式</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "kr",
+    "id": "kr-yonsei-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gsph.yonsei.ac.kr/gsph-en/index.do"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Graduate School of Public Health Master's programme。查專修、授課語言及國際生招生方式。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://gsph.yonsei.ac.kr/gsph-en/index.do\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "台灣碩士",
+   "陽明交大生醫資訊",
+   "台灣・台北",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">生物醫學資訊研究所碩士班</p><div class=\"ap-tags\"><span>健康資訊</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>一般碩士班</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>醫療資訊及生物資訊；核對招生身份、考試及先修。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "tw",
+    "id": "tw-nycu-bmi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmi.nycu.edu.tw/"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>系所官方入口列有碩士招生；大陸學生必須另外確認當年陸生招生及可報考資格。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://bmi.nycu.edu.tw/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "台灣碩士",
+   "陽明交大臨床醫學",
+   "台灣・台北",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">臨床醫學研究所碩士班</p><div class=\"ap-tags\"><span>臨床研究</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>研究型・分組</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>核對一般生、醫師或非醫師組別，及導師研究方向。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "tw",
+    "id": "tw-nycu-clin",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://icm.nycu.edu.tw/"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>系所發布116學年度招生消息；身份、組別及招生渠道須逐案核對。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://icm.nycu.edu.tw/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "台灣碩士",
+   "陽明交大公衛",
+   "台灣・台北",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">公共衛生碩士學位學程</p><div class=\"ap-tags\"><span>公共衛生</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>查當屆招生</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>公衛及健康研究；核對身份與學歷，勿假定陸生可自由申請。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "tw",
+    "id": "tw-nycu-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mph.nycu.edu.tw/"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方學程入口可查招生與課程資訊；台灣招生渠道按考生身份區分。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://mph.nycu.edu.tw/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "台灣碩士",
+   "台大公衛",
+   "台灣・台北",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">公共衛生碩士學位學程</p><div class=\"ap-tags\"><span>公共衛生</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>在職導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>涵蓋生統、流病等領域；注意工作經驗、招生類別及身份限制。</dd></dl></div>",
+   {
+    "chips": [],
+    "noteLabel": "提醒",
+    "note": "",
+    "group": "tw",
+    "id": "tw-ntu-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mph.ntu.edu.tw/web/admission/admission.jsp?lang=tw&cp_id=CP1718707022276"
+    },
+    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官網招生頁列有在職名額；不能直接推薦給無經驗的應屆生。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://mph.ntu.edu.tw/web/admission/admission.jsp?lang=tw&amp;cp_id=CP1718707022276\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
+   }
+  ],
+  [
+   "台灣碩士",
+   "成大公衛",
+   "台灣・台南",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立成功大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">公共衛生學系碩士班</p><div class=\"ap-tags\"><span>公共衛生</span><span>台灣・台南</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>116學年度甄試資料；陸生資格另查</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "tw",
+    "id": "tw-ncku-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://publichealth.ncku.edu.tw/news/national-cheng-kung-university-department-of-public-health-admission-by-recommendation-and-screening-for-the-2027-academic-year-masters-and-phd-programs"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>公共衛生學系碩士班。116學年度甄試資料；陸生資格另查。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://publichealth.ncku.edu.tw/news/national-cheng-kung-university-department-of-public-health-admission-by-recommendation-and-screening-for-the-2027-academic-year-masters-and-phd-programs\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "台灣碩士",
+   "北醫公衛",
+   "台灣・台北",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">臺北醫學大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">公共衛生學系碩士班</p><div class=\"ap-tags\"><span>公共衛生</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>116學年度招生；按身份及研究方向查資格</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "tw",
+    "id": "tw-tmu-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ph.tmu.edu.tw/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>公共衛生學系碩士班。116學年度招生；按身份及研究方向查資格。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://ph.tmu.edu.tw/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "馬大公衛",
+   "馬來西亞・吉隆坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">馬來亞大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>馬來西亞・吉隆坡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>醫療專業背景，須核對CGPA及工作經驗</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-um-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://medicine.um.edu.my/master-of-public-health"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health。醫療專業背景，須核對CGPA及工作經驗。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://medicine.um.edu.my/master-of-public-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "馬大醫學研究",
+   "馬來西亞・吉隆坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">馬來亞大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Medical Science (Research)</p><div class=\"ap-tags\"><span>公衛研究</span><span>馬來西亞・吉隆坡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>研究型；查導師與研究方向</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-um-mmedsc",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://spm.um.edu.my/academic/master-of-medical-science-mmedsc-research"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Medical Science (Research)。研究型；查導師與研究方向。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://spm.um.edu.my/academic/master-of-medical-science-mmedsc-research\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "IMU公衛",
+   "馬來西亞・吉隆坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">IMU University</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc in Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>馬來西亞・吉隆坡</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>社區及公共衛生；核對入學與授課方式</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-imu-ph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://imu.edu.my/academics/postgraduates/public-health-msc/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc in Public Health。社區及公共衛生；核對入學與授課方式。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://imu.edu.my/academics/postgraduates/public-health-msc/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "瑪希隆公衛",
+   "泰國・曼谷",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">瑪希隆大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health (International Program)</p><div class=\"ap-tags\"><span>公共衛生</span><span>泰國・曼谷</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>國際課程；研究與健康促進，查當屆招生</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-mahidol-mph",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ph.mahidol.ac.th/phmph/about/curriculum/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>Master of Public Health (International Program)。國際課程；研究與健康促進，查當屆招生。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.ph.mahidol.ac.th/phmph/about/curriculum/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "瑪希隆生醫資訊",
+   "泰國・曼谷",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">瑪希隆大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Biomedical and Health Informatics (International Program)</p><div class=\"ap-tags\"><span>健康資訊</span><span>泰國・曼谷</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>國際課程；核對程式及統計先修</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-mahidol-bhi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://graduate.mahidol.ac.th/inter/prospective-students?id=4806M02G&p=curriculum"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc Biomedical and Health Informatics (International Program)。國際課程；核對程式及統計先修。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://graduate.mahidol.ac.th/inter/prospective-students?id=4806M02G&amp;p=curriculum\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "瑪希隆健康資訊",
+   "泰國・曼谷",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">瑪希隆大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Health Informatics (International Program)</p><div class=\"ap-tags\"><span>健康資訊</span><span>泰國・曼谷</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>2027招生頁；公衛資訊系統方向</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-mahidol-hi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://graduate.mahidol.ac.th/Admission/announce/announce.php?id=2324MG00&lang=en&y=2570"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MSc Health Informatics (International Program)。2027招生頁；公衛資訊系統方向。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://graduate.mahidol.ac.th/Admission/announce/announce.php?id=2324MG00&amp;lang=en&amp;y=2570\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "菲大臨床流病",
+   "菲律賓・馬尼拉",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">菲律賓大學馬尼拉分校</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Epidemiology (Clinical Epidemiology)</p><div class=\"ap-tags\"><span>臨床研究</span><span>菲律賓・馬尼拉</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>臨床流病組；醫學學位與經驗需核對</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-upm-epi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cm.upm.edu.ph/p/ms-epidemiology"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Epidemiology (Clinical Epidemiology)。臨床流病組；醫學學位與經驗需核對。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://cm.upm.edu.ph/p/ms-epidemiology\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "菲大公衛流病",
+   "菲律賓・馬尼拉",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">菲律賓大學馬尼拉分校</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS in Epidemiology (Public Health)</p><div class=\"ap-tags\"><span>流行病學</span><span>菲律賓・馬尼拉</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>公衛流病組；查入學資格與授課語言</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-upm-phi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.upm.edu.ph/academics-programs/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS in Epidemiology (Public Health)。公衛流病組；查入學資格與授課語言。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.upm.edu.ph/academics-programs/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
+   }
+  ],
+  [
+   "東南亞",
+   "菲大健康資訊",
+   "菲律賓・馬尼拉",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">菲律賓大學馬尼拉分校</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MS Health Informatics (Medical Informatics)</p><div class=\"ap-tags\"><span>健康資訊</span><span>菲律賓・馬尼拉</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>準備</dt><dd>醫療資訊方向；核對前置科目</dd><dt>費用</dt><dd>以當屆官方公佈為準</dd></dl></div>",
+   {
+    "group": "sea",
+    "id": "sea-upm-hi",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.upm.edu.ph/admissions-graduate/"
+    },
+    "more": "<p class=\"cd-source\">官方課程資料｜中文摘要</p><p>MS Health Informatics (Medical Informatics)。醫療資訊方向；核對前置科目。本項為課程搜尋入口，未核對的學費、完整入學要求、截止日及授課模式以當屆校方公告為準；不代表醫師或其他受監管職業資格。</p><p class=\"cd-source\">核對：2026-12-15（官方搜尋資料及課程入口，完整簡章待逐項確認）。</p><ul><li><a href=\"https://www.upm.edu.ph/admissions-graduate/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>",
+    "chips": [],
+    "note": ""
    }
   ],
   [
@@ -748,186 +2007,6 @@
    }
   ],
   [
-   "北美碩士",
-   "多倫多流病",
-   "加拿大・多倫多",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MPH: Epidemiology</p><div class=\"ap-tags\"><span>流行病學</span><span>加拿大・多倫多</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>應用與實習</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>流行病學方法及實務學習；核對統計先修。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-utor-epi",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.dlsph.utoronto.ca/program/mph-epidemiology/"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>Dalla Lana 公衛學院列明流病方法及應用經驗訓練。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://www.dlsph.utoronto.ca/program/mph-epidemiology/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "多倫多健康資訊",
-   "加拿大・多倫多",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Health Informatics</p><div class=\"ap-tags\"><span>健康資訊</span><span>加拿大・多倫多</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>查經驗要求</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>面向醫療資訊系統與數位健康政策，適合醫學轉科技者比較。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-utor-hi",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://ihpme.utoronto.ca/programs/health-informatics"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方課程介紹醫療資訊、系統設計和數位健康政策。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://ihpme.utoronto.ca/programs/health-informatics\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "多倫多臨床流病",
-   "加拿大・多倫多",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Clinical Epidemiology and Health Care Research</p><div class=\"ap-tags\"><span>臨床研究</span><span>加拿大・多倫多</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>研究方向・核對資格</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>研究疾病預防、診斷、預後及治療評估；核對導師和研究經驗。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-utor-ce",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://ihpme.utoronto.ca/programs/clinical-epidemiology-and-health-care-research"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方列有臨床流行病學與醫療研究培訓；入學方式須按 MSc 路線核對。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://ihpme.utoronto.ca/programs/clinical-epidemiology-and-health-care-research\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "麥吉爾公衛",
-   "加拿大・蒙特利爾",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">麥吉爾大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MScPH Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・蒙特利爾</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>研究方法導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>人口健康、研究與實務；核對量化背景及語言。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-mcgill-ph",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.mcgill.ca/epi-biostat-occh/education/grad/mscph"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方定位為培訓人口與公衛研究者、教育者及實務人員。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://www.mcgill.ca/epi-biostat-occh/education/grad/mscph\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "英屬哥大公衛",
-   "加拿大・溫哥華",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">英屬哥倫比亞大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health</p><div class=\"ap-tags\"><span>公共衛生</span><span>加拿大・溫哥華</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>2年・非論文型</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>公衛應用及實習；確認當年招生條件與總預算。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-ubc-mph",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-public-health"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方研究生課程頁列明兩年制、非論文型，五至六個學期。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-public-health\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "哈佛生醫資訊",
-   "美國・波士頓",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛醫學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master's in Biomedical Informatics</p><div class=\"ap-tags\"><span>健康資訊</span><span>美國・波士頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>數據科學導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>醫療、生物數據與計算方法；須核對先修及項目學位名稱。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-harvard-bmi",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://dbmi.hms.harvard.edu/education/masters-program"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>哈佛生醫資訊系官方碩士入口，聚焦醫學及生命科學數據。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://dbmi.hms.harvard.edu/education/masters-program\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "哈佛臨床研究",
-   "美國・波士頓",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛醫學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Medical Sciences in Clinical Investigation</p><div class=\"ap-tags\"><span>臨床研究</span><span>美國・波士頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>導師研究・核對醫學資格</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>臨床研究設計、數據與導師指導研究；非所有本科應屆生皆適合。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-harvard-ci",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://hms.harvard.edu/education-admissions/masters-degree-programs/master-medical-sciences-clinical-investigation"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方列有臨床研究途徑及導師指導研究，需核對具體資格。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://hms.harvard.edu/education-admissions/masters-degree-programs/master-medical-sciences-clinical-investigation\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "哈佛健康數據",
-   "美國・波士頓",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛大學公共衛生學院</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">SM in Health Data Science</p><div class=\"ap-tags\"><span>醫學數據</span><span>美國・波士頓</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>60學分・數理導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>數據科學及公衛研究；先核對數學、統計、程式設計要求。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-harvard-hds",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://hsph.harvard.edu/health-data-science/program"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方課程要求列出60學分；學費及資助按當屆官方資訊。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://hsph.harvard.edu/health-data-science/program\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "約翰霍普金斯流病",
-   "美國・巴爾的摩",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">約翰霍普金斯大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MHS in Epidemiology</p><div class=\"ap-tags\"><span>流行病學</span><span>美國・巴爾的摩</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>全日制9個月</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>流病研究方法訓練；核對英語、先修和申請資格。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-jhu-mhs",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://publichealth.jhu.edu/departments/epidemiology"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方系所頁列出到校全日制9個月的 MHS。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://publichealth.jhu.edu/departments/epidemiology\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "北美碩士",
-   "約翰霍普金斯臨床研究",
-   "美國・巴爾的摩",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">約翰霍普金斯大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MHS in Clinical Investigation</p><div class=\"ap-tags\"><span>臨床研究</span><span>美國・巴爾的摩</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>10個月・進階醫學學位</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>主要為已具進階醫學學位者設計；普通本科須先核查資格。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "na",
-    "id": "na-jhu-ci",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://publichealth.jhu.edu/academics/mhs-graduate-training-programs-in-clinical-investigation"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方明列進階醫學學位定位及全日制10個月，避免誤薦本科應屆生。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://publichealth.jhu.edu/academics/mhs-graduate-training-programs-in-clinical-investigation\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
    "歐洲碩士",
    "馬斯垂克流病",
    "荷蘭",
@@ -1054,150 +2133,6 @@
    }
   ],
   [
-   "日本碩士",
-   "京都公衛",
-   "日本・京都",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">京都大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health (Professional Degree)</p><div class=\"ap-tags\"><span>公共衛生</span><span>日本・京都</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>專業學位</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>健康、醫療及福祉，先查授課語言、資格及考試。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "jp",
-    "id": "jp-kyoto-mph",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://sph.med.kyoto-u.ac.jp/en/info/professional"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>京都大學公衛學院列有專業學位路線；不能由英文網頁推定全英授課。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://sph.med.kyoto-u.ac.jp/en/info/professional\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "日本碩士",
-   "長崎全球公衛",
-   "日本・長崎",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">長崎大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MPH International Health Development</p><div class=\"ap-tags\"><span>全球健康</span><span>日本・長崎</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>2年</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>全球健康及國際實習；醫學與非醫學背景均可按資格評估。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "jp",
-    "id": "jp-naga-mph",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://tmgh.nagasaki-u.ac.jp/en/courses/mph"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方列全球健康實務與海外實習安排，須核對當年招生簡章。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://tmgh.nagasaki-u.ac.jp/en/courses/mph\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "日本碩士",
-   "長崎健康創新",
-   "日本・長崎",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">長崎大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">MSc Global Health and Medicine (Health Innovation)</p><div class=\"ap-tags\"><span>全球健康</span><span>日本・長崎</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>2年</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>研究與健康創新；核對授課語言、研究題目及面試。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "jp",
-    "id": "jp-naga-msc",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://tmgh.nagasaki-u.ac.jp/en/courses/msc"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>校方列出 Health Innovation 方向及研究研討，兩年制以招生簡章為準。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://tmgh.nagasaki-u.ac.jp/en/courses/msc\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "日本碩士",
-   "名古屋公衛",
-   "日本・名古屋",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">名古屋大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">Master of Public Health (Global 30)</p><div class=\"ap-tags\"><span>公共衛生</span><span>日本・名古屋</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>查當屆學制</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>疾病預防及人口健康，核對 G30 招生要求、英語與費用。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "jp",
-    "id": "jp-nagoya-mph",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://admissions.g30.nagoya-u.ac.jp/graduate-programs/public_health/"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方 Global 30 研究生課程列出 MPH，申請方式及期限以當期資訊為準。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://admissions.g30.nagoya-u.ac.jp/graduate-programs/public_health/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "台灣碩士",
-   "陽明交大生醫資訊",
-   "台灣・台北",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">生物醫學資訊研究所碩士班</p><div class=\"ap-tags\"><span>健康資訊</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>一般碩士班</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>醫療資訊及生物資訊；核對招生身份、考試及先修。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "tw",
-    "id": "tw-nycu-bmi",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://bmi.nycu.edu.tw/"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>系所官方入口列有碩士招生；大陸學生必須另外確認當年陸生招生及可報考資格。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://bmi.nycu.edu.tw/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "台灣碩士",
-   "陽明交大臨床醫學",
-   "台灣・台北",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">臨床醫學研究所碩士班</p><div class=\"ap-tags\"><span>臨床研究</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>研究型・分組</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>核對一般生、醫師或非醫師組別，及導師研究方向。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "tw",
-    "id": "tw-nycu-clin",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://icm.nycu.edu.tw/"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>系所發布116學年度招生消息；身份、組別及招生渠道須逐案核對。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://icm.nycu.edu.tw/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "台灣碩士",
-   "陽明交大公衛",
-   "台灣・台北",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">公共衛生碩士學位學程</p><div class=\"ap-tags\"><span>公共衛生</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>查當屆招生</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>公衛及健康研究；核對身份與學歷，勿假定陸生可自由申請。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "tw",
-    "id": "tw-nycu-mph",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://mph.nycu.edu.tw/"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官方學程入口可查招生與課程資訊；台灣招生渠道按考生身份區分。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://mph.nycu.edu.tw/\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
-   "台灣碩士",
-   "台大公衛",
-   "台灣・台北",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣大學</span><span class=\"ap-v tbd\">核對資格</span></p><p class=\"ap-en\">公共衛生碩士學位學程</p><div class=\"ap-tags\"><span>公共衛生</span><span>台灣・台北</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學制</dt><dd>在職導向</dd><dt>學費</dt><dd>以當屆官方公佈為準</dd><dt>準備</dt><dd>涵蓋生統、流病等領域；注意工作經驗、招生類別及身份限制。</dd></dl></div>",
-   {
-    "chips": [],
-    "noteLabel": "提醒",
-    "note": "",
-    "group": "tw",
-    "id": "tw-ntu-mph",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://mph.ntu.edu.tw/web/admission/admission.jsp?lang=tw&cp_id=CP1718707022276"
-    },
-    "more": "<p class=\"cd-source\">校方公開課程資料｜中文摘要</p><p>官網招生頁列有在職名額；不能直接推薦給無經驗的應屆生。</p><p>入學要求、開課狀態、學費與截止日依申請年度官網；未逐項確認的數值不填。核對：2026-12-15（課程名稱及官方入口）。</p><ul><li><a href=\"https://mph.ntu.edu.tw/web/admission/admission.jsp?lang=tw&amp;cp_id=CP1718707022276\" target=\"_blank\" rel=\"noopener\">校方課程／招生頁 ↗</a></li></ul>"
-   }
-  ],
-  [
    "服務內容",
    "免費評估",
    "澳洲",
@@ -1224,22 +2159,26 @@
    }
   ]
  ],
- "summaryZh": "麻醉學、臨床醫學等醫學背景的職涯規劃：臨床執業、醫療器械、臨床研究與60個全球碩士課程，涵蓋公衛、健康數據、藥物研發及管理，按地區查詢。",
+ "summaryZh": "麻醉學、臨床醫學等醫學背景的職涯規劃：臨床執業、醫療器械、臨床研究與115個全球碩士課程，北美34項、亞洲52項，按地區查詢。",
  "dir": {
   "tabs": [
    "轉行方向",
    "英國碩士",
+   "美國碩士",
+   "加拿大碩士",
+   "內地考研",
    "香港碩士",
    "新加坡",
-   "澳洲紐西蘭",
-   "北美碩士",
-   "歐洲碩士",
    "日本碩士",
+   "韓國碩士",
    "台灣碩士",
+   "東南亞",
+   "澳洲紐西蘭",
+   "歐洲碩士",
    "服務內容"
   ],
   "title": "轉行目錄",
-  "subtitle": "5 條轉行路線＋60 個碩士課程，按地區篩選或搜尋院校、課程與方向。",
+  "subtitle": "5 條轉行路線＋115 個碩士課程，按地區篩選或搜尋院校、課程與方向。",
   "search": "搜尋 公衛、臨床研究、數據、院校",
   "tip": "新增課程以官方課程入口及已核對的課程定位為主；未逐項核實的學費、截止日及資格以當屆官方公告為準。醫學本科不等於可直接取得海外醫師執照；留意工作經驗、數理先修、授課方式及招生身份。",
   "group": "按方向瀏覽"
@@ -1255,43 +2194,43 @@
   {
    "id": "uk",
    "label": "英國碩士",
-   "desc": "公衛、數據、臨床研究、藥物",
+   "desc": "公衛、數據、臨床研究",
    "anchor": "sec-uk",
+   "heroNote": ""
+  },
+  {
+   "id": "us",
+   "label": "美國碩士",
+   "desc": "公衛、生統、醫學研究",
+   "anchor": "sec-us",
+   "heroNote": ""
+  },
+  {
+   "id": "ca",
+   "label": "加拿大碩士",
+   "desc": "公衛、健康資訊、醫療器械",
+   "anchor": "sec-ca",
+   "heroNote": ""
+  },
+  {
+   "id": "cn",
+   "label": "內地考研",
+   "desc": "2027招生目錄、統考／推免",
+   "anchor": "sec-cn",
    "heroNote": ""
   },
   {
    "id": "hk",
    "label": "香港碩士",
-   "desc": "公衛、臨床研究、藥物研發",
+   "desc": "公衛、醫藥與醫療科技",
    "anchor": "sec-hk",
    "heroNote": ""
   },
   {
    "id": "sg",
    "label": "新加坡",
-   "desc": "公衛、生醫資訊、藥理",
+   "desc": "公衛、精準醫療、生醫資訊",
    "anchor": "sec-sg",
-   "heroNote": ""
-  },
-  {
-   "id": "anz",
-   "label": "澳洲紐西蘭",
-   "desc": "臨床研究、公衛、統計",
-   "anchor": "sec-anz",
-   "heroNote": ""
-  },
-  {
-   "id": "na",
-   "label": "北美碩士",
-   "desc": "加拿大、美國",
-   "anchor": "sec-na",
-   "heroNote": ""
-  },
-  {
-   "id": "eu",
-   "label": "歐洲碩士",
-   "desc": "荷蘭、德國、瑞典、愛爾蘭",
-   "anchor": "sec-eu",
    "heroNote": ""
   },
   {
@@ -1302,10 +2241,38 @@
    "heroNote": ""
   },
   {
+   "id": "kr",
+   "label": "韓國碩士",
+   "desc": "公衛、研究方向",
+   "anchor": "sec-kr",
+   "heroNote": ""
+  },
+  {
    "id": "tw",
    "label": "台灣碩士",
-   "desc": "公衛、生醫資訊、臨床研究",
+   "desc": "公衛、臨床研究",
    "anchor": "sec-tw",
+   "heroNote": ""
+  },
+  {
+   "id": "sea",
+   "label": "東南亞",
+   "desc": "馬來西亞、泰國、菲律賓",
+   "anchor": "sec-sea",
+   "heroNote": ""
+  },
+  {
+   "id": "anz",
+   "label": "澳洲紐西蘭",
+   "desc": "臨床研究、公衛、統計",
+   "anchor": "sec-anz",
+   "heroNote": ""
+  },
+  {
+   "id": "eu",
+   "label": "歐洲碩士",
+   "desc": "荷蘭、德國、瑞典、愛爾蘭",
+   "anchor": "sec-eu",
    "heroNote": ""
   },
   {
