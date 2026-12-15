@@ -5,7 +5,7 @@ const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${e
 const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge ${p.fund==='emjm'?'funded':''}">${esc(p.badge)}</span></div>
 <h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
-<div class="cd-chips"><span>${esc(p.duration)}</span><span>${p.status==='upcoming'?'待開放':'申請中'}</span></div>
+<div class="cd-chips"><span>${esc(p.duration)}</span><span>${p.status==='upcoming'?'資格待核對':'申請中'}</span></div>
 <p class="cd-desc">${esc(p.intro)}</p>
 <dl class="em-facts"><div><dt>背景</dt><dd>${esc(p.background)}</dd></div><div><dt>語言</dt><dd>${esc(p.language)}</dd></div></dl>
 <p class="em-deadline"><b>申請期</b> ${esc(p.deadline)}</p>
@@ -19,11 +19,11 @@ module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'hung
 <header class="em-heading"><div><p class="em-kicker">OTC · 2027 入學</p><h1>${a.name}<span>Stipendium Hungaricum</span></h1></div><a class="em-catalogue" href="https://stipendiumhungaricum.hu/apply/" target="_blank" rel="noopener">官方申請指南 ↗</a></header>
 <p class="em-intro">英授碩士選校參考；可選課程依派出方及 2027/28 官方名單確認。</p>
 <div class="em-controls"><div class="em-tabs" role="group" aria-label="學科篩選"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="environment" aria-pressed="false">環境工程</button><button type="button" data-subject="engineering" aria-pressed="false">電腦與數據</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="項目、國家、專業"></div>
-<div class="em-refine"><select id="em-fund" aria-label="資助類型"><option value="all">SH 資助資格待核對</option></select><select id="em-status" aria-label="申請狀態"><option value="all">全部申請狀態</option><option value="upcoming">待開放</option></select><button type="button" id="em-reset">清除篩選</button></div>
-<p class="em-tip"><strong>2027/28 待開放</strong> 獲獎免學費，另有生活及住宿支援；仍須自備差額。獎學金不是「零開支」，英語要求依課程。</p>
+<div class="em-refine"><select id="em-fund" aria-label="資助類型"><option value="all">SH 資助資格待核對</option></select><select id="em-status" aria-label="申請狀態"><option value="all">全部申請狀態</option><option value="upcoming">派出方資格待核對</option></select><button type="button" id="em-reset">清除篩選</button></div>
+<p class="em-tip"><strong>2027/28 已開放｜1月15日14:00 CET截止</strong> 獲獎免學費，另有生活及住宿支援；仍須自備差額。獎學金不是「零開支」，英語要求依課程。</p>
 <div class="em-count"><h2>項目目錄</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 個精選項目</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">資料核對：2026-11-28 · 以上為院校現有課程參考，並非確認的 2027/28 SH 可申請名單；新屆截止日期及派出方要求待公告。</p>
+<p class="em-checked">資料核對：2026-11-28 · 以上為院校現有課程參考，並非確認的 2027/28 SH 可申請名單；2027/28總截止日已公布；各課程與派出方資格仍須核對。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>

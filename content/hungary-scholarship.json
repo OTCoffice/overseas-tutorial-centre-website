@@ -3,7 +3,7 @@
   "path": "/zh/services/hungary-scholarship/",
   "name": "匈牙利政府獎學金",
   "titleZh": "匈牙利政府獎學金｜英授碩士項目與 DIY 申請｜海外督導 OTC",
-  "summaryZh": "比較 Stipendium Hungaricum 英授碩士、學歷語言要求、免學費與生活補助，核對派出方提名及畢業求職居留。2027/28 申請待開放。",
+  "summaryZh": "比較 Stipendium Hungaricum 英授碩士、學歷語言要求、免學費與生活補助，核對派出方提名及畢業求職居留。2027/28 已開放，2027年1月15日14:00（中歐時間）截止；派出方期限另查。",
   "shareImageZh": "/assets/social/hungary-scholarship-share-20261128.png",
   "socialImageVersion": "v=20261128-1",
   "socialImageWidth": 1200,
@@ -25,7 +25,7 @@
       "fund": "pending",
       "status": "upcoming",
       "badge": "SH 名單待核對",
-      "deadline": "2027/28 SH 截止待公告",
+      "deadline": "2027/28 SH 1月15日14:00 CET（派出方另查）",
       "details": [
         [
           "課程與學制",
@@ -65,7 +65,7 @@
       "fund": "pending",
       "status": "upcoming",
       "badge": "SH 名單待核對",
-      "deadline": "2027/28 SH 截止待公告",
+      "deadline": "2027/28 SH 1月15日14:00 CET（派出方另查）",
       "details": [
         [
           "課程與學制",
@@ -105,7 +105,7 @@
       "fund": "pending",
       "status": "upcoming",
       "badge": "SH 名單待核對",
-      "deadline": "2027/28 SH 截止待公告",
+      "deadline": "2027/28 SH 1月15日14:00 CET（派出方另查）",
       "details": [
         [
           "課程與學制",
@@ -146,11 +146,11 @@
     {
       "id": "timing",
       "tab": "apply",
-      "title": "2027/28 尚待開放",
-      "desc": "<p>截至 2026-11-28，官方 11 月 26 日公告為「即將開放」。過往多在冬季申請，但現階段不能把上一屆 1 月 15 日直接當成 2027 年截止日。先準備成績單、學位／在學證明、語言證明、動機信及證件。</p>",
+      "title": "2027/28 已開放",
+      "desc": "<p>官方2026年12月14日公告已開放；2027年1月15日14:00（中歐時間）截止。派出方材料要求與期限可能不同。先核對本人派出方、可選課程及提名資格，再準備成績單、學位／在學證明、語言證明及動機信。</p>",
       "primary": {
         "label": "官方說明 ↗",
-        "href": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/"
+        "href": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/"
       }
     },
     {
