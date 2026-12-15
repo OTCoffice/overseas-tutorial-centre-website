@@ -124,6 +124,10 @@
         "label": "法律方向"
       },
       {
+        "id": "media",
+        "label": "傳媒方向"
+      },
+      {
         "id": "abroad",
         "label": "海外實習"
       },
@@ -295,6 +299,118 @@
         "noteLabel": "",
         "note": "",
         "wide": false
+      },
+      {
+        "id": "media-campus",
+        "tab": "media",
+        "region": "英國",
+        "badge": "先做",
+        "title": "校園媒體",
+        "chips": [
+          "校報",
+          "電台",
+          "影片"
+        ],
+        "desc": "<p>大一最容易上手：加入學生報、校園電台或影片社，寫稿、剪片、經營帳號，作品能直接放進作品集，比空白履歷有說服力。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "media-careers",
+        "tab": "media",
+        "region": "英國",
+        "badge": "常用",
+        "title": "學校就業",
+        "chips": [
+          "就業中心",
+          "電子報",
+          "兼職"
+        ],
+        "desc": "<p>學校就業服務中心的職缺平台和電子報會推實習、兼職和業界講座；先訂閱，有和興趣方向貼近的就投，不必只盯傳媒崗。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false
+      },
+      {
+        "id": "media-bbc",
+        "tab": "media",
+        "region": "英國",
+        "badge": "名企",
+        "title": "英國廣播",
+        "chips": [
+          "工作體驗",
+          "實習",
+          "早期職涯"
+        ],
+        "desc": "<p>英國廣播公司（BBC）早期職涯頁集中發佈工作體驗、實習和學徒職位，按地區和部門篩選；名額競爭大，要早看開放時間。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://careers.bbc.co.uk/"
+        }
+      },
+      {
+        "id": "media-ch4",
+        "tab": "media",
+        "region": "英國",
+        "badge": "名企",
+        "title": "第四頻道",
+        "chips": [
+          "4Skills",
+          "講座",
+          "實習"
+        ],
+        "desc": "<p>英國第四頻道（Channel 4）的 4Skills 計劃有線上講座、工作體驗和實習，適合想入行電視、數碼內容的學生。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://4skills.channel4.com/"
+        }
+      },
+      {
+        "id": "media-visa",
+        "tab": "media",
+        "region": "英國",
+        "badge": "簽證",
+        "title": "學簽打工",
+        "chips": [
+          "學期 20 小時",
+          "假期全職",
+          "不可自僱"
+        ],
+        "desc": "<p>英國本科學生簽證學期內每週最多打工 20 小時，正式假期可全職；不能自僱或做自由職業，接案前先看清楚。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/student-visa/what-you-can-and-cannot-do"
+        }
+      },
+      {
+        "id": "media-china",
+        "tab": "media",
+        "region": "國內",
+        "badge": "寒暑假",
+        "title": "國內大廠",
+        "chips": [
+          "字節跳動",
+          "騰訊",
+          "新媒體"
+        ],
+        "desc": "<p>寒暑假回國可投大廠日常實習或暑期實習，例如字節跳動、騰訊的內容運營、品牌、新媒體崗，按校招官網開放時間投遞。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://jobs.bytedance.com/campus"
+        }
       },
       {
         "id": "abroad-uk-vac",
