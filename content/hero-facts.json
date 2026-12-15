@@ -981,32 +981,7 @@
    "note": "需求、申請、錄取、行前"
   }
  ],
- "/zh/services/english-cv-interview-support": [
-  {
-   "tab": "服務項目",
-   "label": "英文履歷",
-   "value": "1–2 頁",
-   "note": "按目標職缺整理成果"
-  },
-  {
-   "tab": "出海路徑",
-   "label": "澳洲482",
-   "value": "僱主擔保",
-   "note": "Skills in Demand 簽證"
-  },
-  {
-   "tab": "求職時程",
-   "label": "網申開放",
-   "value": "夏末起",
-   "note": "大企業陸續開放申請"
-  },
-  {
-   "tab": "委託費用",
-   "label": "基本諮詢",
-   "value": "免費",
-   "note": "其餘按英鎊一次性報價"
-  }
- ],
+ "/zh/services/english-cv-interview-support": [{"label": "定位規劃", "value": "3 項", "href": "#group-0"}, {"label": "申請材料", "value": "6 項", "href": "#group-1"}, {"label": "測評面試", "value": "6 項", "href": "#group-2"}, {"label": "實習準備", "value": "3 項", "href": "#group-3"}, {"label": "求職管理", "value": "3 項", "href": "#group-4"}, {"label": "入職轉職", "value": "3 項", "href": "#group-5"}, {"label": "行業方向", "value": "12 項", "href": "#group-6"}],
  "/zh/services/france-business-schools": [
   {
    "tab": "路線總覽",
@@ -8188,32 +8163,7 @@
     "note": ""
   }
 ],
- "/zh/services/internship-coaching/": [
-  {
-    "href": "#apply-cv",
-    "label": "申請準備",
-    "value": "履歷求職信與面試",
-    "note": ""
-  },
-  {
-    "href": "#pick-three-routes",
-    "label": "實習選擇",
-    "value": "先看任務與督導",
-    "note": ""
-  },
-  {
-    "href": "#section-4",
-    "label": "在崗復盤",
-    "value": "整理經驗與成果",
-    "note": ""
-  },
-  {
-    "href": "#consultation",
-    "label": "服務安排",
-    "value": "按範圍與期限確認",
-    "note": ""
-  }
-]
+ "/zh/services/internship-coaching/": [{"label": "企業項目", "value": "2 項", "href": "#group-0"}, {"label": "英國入口", "value": "5 項", "href": "#group-1"}, {"label": "海外入口", "value": "1 項", "href": "#group-2"}, {"label": "線上體驗", "value": "2 項", "href": "#group-3"}, {"label": "項目安排", "value": "2 項", "href": "#group-4"}, {"label": "作品練習", "value": "12 項", "href": "#group-5"}, {"label": "法律方向", "value": "3 項", "href": "#group-6"}]
 ,
  "/zh/services/grant-funding/": [{"label":"英國","value":"2 項","note":"","href":"#cards"},{"label":"威爾士","value":"1 項","note":"","href":"#cards"},{"label":"歐盟","value":"1 項","note":"","href":"#cards"},{"label":"台灣","value":"1 項","note":"","href":"#cards"},{"label":"香港","value":"2 項","note":"","href":"#cards"},{"label":"澳洲","value":"1 項","note":"","href":"#cards"}],
   "/zh/services/course-description": [
