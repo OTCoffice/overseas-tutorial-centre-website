@@ -8,7 +8,7 @@
   "socialImageVersion": "v=20261126-1",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
-  "updated": "2026-11-26",
+  "updated": "2026-12-15",
   "sources": [
     [
       "德國 DAAD｜學費與生活費",
@@ -95,7 +95,18 @@
     "tip": "先看目的、可用資金與資格，不按家庭收入貼標籤；旅行、工作交流與學位課程分別準備。",
     "groupTitle": "全部要點",
     "cards": [
-      {"id": "free-tuition-universities", "tab": "study", "region": "全球 · 免學費", "title": "免費大學", "desc": "<p>國際生可申的免學費或全額資助選項：伯里亞、深泉、柯蒂斯，MIT、哈佛等八所按需全助名校，德國、捷克、奧地利公立，政府獎學金。共 21 項。</p>", "primary": {"label": "查看專頁", "href": "/zh/services/free-tuition-universities/"}}, {
+      {
+        "id": "free-tuition-universities",
+        "tab": "study",
+        "region": "全球 · 免學費",
+        "title": "免費大學",
+        "desc": "<p>國際生可申的免學費或全額資助選項：伯里亞、深泉、柯蒂斯，MIT、哈佛等八所按需全助名校，德國、捷克、奧地利公立，政府獎學金。共 21 項。</p>",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/free-tuition-universities/"
+        }
+      },
+      {
         "id": "japan-care-study",
         "tab": "study",
         "region": "日本 · 介護職業教育",
@@ -122,10 +133,32 @@
         "tab": "fund",
         "region": "匈牙利 · 政府獎學金",
         "title": "英授碩士｜Stipendium Hungaricum",
-        "desc": "<p>獲獎免學費，另有生活津貼及宿舍或住宿補助；仍須自備生活差額。查看具體碩士項目、派出方提名及 DIY 流程。2027/28 申請待開放。</p>",
+        "desc": "<p>獲獎免學費，另有生活津貼及宿舍或住宿補助；仍須自備生活差額。查看具體碩士項目、派出方提名及 DIY 流程。2027/28 已開放，2027年1月15日14:00（中歐時間）截止；派出方期限另查。</p>",
         "primary": {
           "label": "查看項目 →",
           "href": "/zh/services/hungary-scholarship/"
+        }
+      },
+      {
+        "id": "award-profile-match",
+        "tab": "fund",
+        "region": "按背景選獎學金",
+        "title": "全獎路線",
+        "desc": "<p>職場人士查 EPOS，應屆生比較 Erasmus Mundus、MEXT、匈牙利 SH，未滿40歲可查 GKS-G。按背景篩選並核對資格及資助缺口。</p>",
+        "primary": {
+          "label": "按背景選獎學金",
+          "href": "/zh/government-scholarships/#profile-match"
+        }
+      },
+      {
+        "id": "andalusia-low-fees",
+        "tab": "study",
+        "region": "西班牙 · 安達盧西亞",
+        "title": "€820.80 碩士",
+        "desc": "<p>2026/27格拉納達大學非執業資格型官方碩士標準首次註冊€13.68／ECTS，60學分€820.80。非歐盟非居民須核對費率；非全獎，生活費另計。</p>",
+        "primary": {
+          "label": "西班牙詳頁",
+          "href": "/zh/services/affordable-small-country-masters/#andalusia-tuition"
         }
       },
       {
