@@ -61,6 +61,7 @@ const groups=[
       ["博士申請","/zh/services/phd-application-coaching/","研究方向、導師與資助、研究計劃及面試。"],
       ["歐洲讀博","/zh/services/europe-phd/","歐洲 31 國 145 所大學博士：英國全獎、荷蘭北歐受僱、德國免學費、法意西獎學金，按國家分組。"],
       ["受薪博士","/zh/services/europe-funded-phd/","歐洲 13 個全英語受薪博士：ISTA、EMBL、EPFL、荷蘭、挪威等，按國家分組。"],
+      ["日本IT","/zh/services/japan-it/","計算機專業去日本：東大京大修士、英語項目、院試、新卒就活與工作簽證。"],
       ["日本讀研","/zh/services/japan-graduate-application/","修士與研究生路線、研究科與導師、研究計畫及出願準備。"],
       ["美研申請","/zh/services/us-masters-application/","美國授課碩士：第二輪截止、雅思 7.0／7.5 門檻、12 所名校英語要求。"],
       ["港碩申請","/zh/services/hong-kong-taught-masters/","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],

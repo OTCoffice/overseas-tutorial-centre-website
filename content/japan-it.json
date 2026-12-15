@@ -1,0 +1,459 @@
+{
+ "slug": "japan-it",
+ "path": "/zh/services/japan-it/",
+ "name": "日本IT",
+ "sub": "計算機讀修士・就活・工作簽證",
+ "summary": "計算機專業去日本：IT 人才缺口、日語要求、東大京大等修士課程與學費、全英語項目、院試準備、新卒招聘日程、技人國與高度人才簽證。",
+ "summaryZh": "計算機專業去日本：IT 人才缺口、日語要求、東大京大等修士課程與學費、全英語項目、院試準備、新卒招聘日程、技人國與高度人才簽證。",
+ "audience": "計算機、軟件、數據等專業的本科生或畢業生，想去日本讀修士或直接工作的大陸、台灣、香港學生。",
+ "items": [
+  [
+   "免費評估",
+   "看背景、選路線、列學校。"
+  ],
+  [
+   "導師聯繫",
+   "郵件與研究計劃修改。"
+  ],
+  [
+   "出願文件",
+   "申請材料與翻譯。"
+  ],
+  [
+   "就活準備",
+   "履歷與面試練習。"
+  ]
+ ],
+ "materials": "本科成績單與在讀或畢業證明、日語及英語成績（N2／N1、托福）、研究計劃草稿、作品或項目經歷、護照。",
+ "english": "JAPAN IT",
+ "line": "Computer science · Graduate school · Job hunting · Work visa",
+ "related": "/zh/services/japan-graduate-application/",
+ "relatedName": "日本讀研",
+ "titleZh": "日本IT｜計算機專業去日本讀修士、就活與工作簽證、東大京大學費與院試｜海外督導 OTC",
+ "shareImageZh": "/assets/social/japan-it-share-20261215.png",
+ "socialImageVersion": "v=20261215-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-15",
+ "feeScope": "初評免費。日本大學院多數不付佣金，申請代辦費 ¥2,800 起（五所），可付等值港幣或台幣；研究計劃撰寫、就活輔導另按項目報價，開始前書面列明。OTC 不保證錄取或就業。",
+ "thirdPartyCosts": "報名費、學費、入學金、語言考試、翻譯公證、簽證及生活費由本人支付。",
+ "outcomes": "錄取由各大學決定，在留許可由出入國在留管理廳審查；OTC 不作保證。",
+ "intro": "計算機專業去日本，並沒有網上說的那麼難：日本官方試算 IT 人才到 2030 年最多缺約 79 萬人，計算機學歷配 IT 工作，工作簽證也最好辦。真正的門檻是日語（多數日企要 N2 以上）和新卒招聘節奏（畢業前一年 3 月就開始）。本頁列出東大、京大等修士課程、學費、英語項目、院試與求職時間表，數字附官方來源，核對日期 2026-12-15。",
+ "cards": [
+  [
+   "路線總覽",
+   "兩條路",
+   "日本",
+   "<p class=\"ap-hl\"><b>一句話：</b>計算機去日本不算難，難在日語和就活節奏；本科直接找工作，或先讀修士再在日本找，兩條路都走得通。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "先定路",
+      "key": "直接就業或<em>先讀修士</em>",
+      "text": "本科畢業有專業對口學歷，就能申請工作簽證；想進大廠或研究崗，先讀修士。",
+      "tag": "讀研名校"
+     },
+     {
+      "label": "補語言",
+      "key": "日語 <em>N2 起步</em>",
+      "text": "大部分日企要 N2 以上；外企和英語職位少但存在。",
+      "tag": "就活求職"
+     },
+     {
+      "label": "讀修士",
+      "key": "國立學費<em>約 54 萬日圓</em>",
+      "text": "東大、京大等國立大學修士年學費 535,800 日圓，入學金 282,000。",
+      "tag": "學費費用"
+     },
+     {
+      "label": "找工作",
+      "key": "<em>3 月說明會、6 月面試</em>",
+      "text": "日本新卒招聘按政府日程；外國留學生同樣參加。",
+      "tag": "就活求職"
+     },
+     {
+      "label": "拿簽證",
+      "key": "技人國或<em>高度人才</em>",
+      "text": "計算機學歷對口 IT 工作，簽證最順；修士學歷加分。",
+      "tag": "工作簽證"
+     }
+    ]
+   }
+  ],
+  [
+   "路線總覽",
+   "缺不缺人",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">IT 人才缺口 <i>IT talent gap</i></span><span class=\"ap-v ok\">缺人</span></p><p class=\"ap-en\">METI estimate · 2030</p><div class=\"ap-tags\"><span>官方試算</span><span>最多 79 萬</span><span>2030 年</span></div><div class=\"ap-g\"><b>官方試算</b><dl><dt>來源</dt><dd class=ap-score>經濟產業省 IT 人才供需調查</dd><dt>2030 年</dt><dd class=ap-yes>最多缺約 79 萬人</dd><dt>最缺</dt><dd class=ap-yes>後端、基礎架構、AI 工程師</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本 IT 缺人是真的，網上說難多半是日語和求職節奏沒準備好。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.meti.go.jp/policy/it_policy/jinzai/gaiyou.pdf"
+    },
+    "more": "<p>經濟產業省委託的 IT 人才供需調查（2019 年）按需求年增約 2.7% 等前提試算，2030 年 IT 人才缺口可達約 45 萬人；在較高需求情境下最大約 79 萬人。</p><p class=\"cd-src\">來源：經濟產業省《IT 人材需給に関する調査》；核對日期 2026-12-15。據官方資料整理的中文摘要，非官方譯文；以官方最新公告為準。</p>"
+   }
+  ],
+  [
+   "路線總覽",
+   "難在哪",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">真正的門檻 <i>Real barriers</i></span><span class=\"ap-v tbd\">看準備</span></p><p class=\"ap-en\">Language · timing · culture</p><div class=\"ap-tags\"><span>日語</span><span>就活日程</span><span>應屆身份</span></div><div class=\"ap-g\"><b>三個坎</b><dl><dt>日語</dt><dd class=ap-no>多數崗位要 N2，面試用日語</dd><dt>時間</dt><dd class=ap-tbd>錯過新卒招聘要等一年</dd><dt>學歷</dt><dd class=ap-tbd>專業不對口簽證難</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>技術不是最大問題，日語和時間節奏才是。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "路線總覽",
+   "N2夠嗎",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">日語水平 <i>Japanese level</i></span><span class=\"ap-v tbd\">看公司</span></p><p class=\"ap-en\">N2 · N1 · business</p><div class=\"ap-tags\"><span>N2 起步</span><span>N1 加分</span><span>英語職位</span></div><div class=\"ap-g\"><b>大概</b><dl><dt>日企新卒</dt><dd class=ap-score>多數要 N2，大廠看 N1</dd><dt>外資、新創</dt><dd class=ap-yes>英語也可，崗位較少</dd><dt>只考過 N2</dt><dd class=ap-tbd>還要練面試口語</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>考過 N2 只是門票，面試說得出來才算數。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "讀研名校",
+   "東京大學",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京大學 <i>The University of Tokyo</i></span><span class=\"ap-v no\">QS 2027 第 39</span></p><p class=\"ap-en\">Graduate School of Information Science and Technology</p><div class=\"ap-tags\"><span>情報理工</span><span>英語課程</span><span>日本第一</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京 Tokyo</dd><dt>學制</dt><dd>修士 2 年</dd><dt>學費</dt><dd class=ap-fee>535,800 日圓／年；入學金 282,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；未設均分線，院試筆試（數學＋專業）</dd><dt>語言</dt><dd class=ap-score>托福成績代替英語考試，未設分數線；不收雅思</dd><dt>其他</dt><dd>先聯繫導師；有英語課程</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本第一，院試難度最高，托福成績必交。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.i.u-tokyo.ac.jp/ist_en/en-course/register.shtml"
+    },
+    "more": "<p>東大情報理工學系研究科不另設外語筆試，以提交的托福 iBT 成績評核英語；修讀英語課程也須通過一般入學考試。修士入學金 282,000 日圓、年學費 535,800 日圓。</p><p class=\"cd-src\">來源：東京大學情報理工學系研究科；核對日期 2026-12-15。據官方資料整理的中文摘要，非官方譯文；以官方最新公告為準。</p>"
+   }
+  ],
+  [
+   "讀研名校",
+   "京都大學",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">京都大學 <i>Kyoto University</i></span><span class=\"ap-v no\">QS 2027 第 64</span></p><p class=\"ap-en\">Graduate School of Informatics</p><div class=\"ap-tags\"><span>情報學</span><span>研究強</span><span>關西</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>京都 Kyoto</dd><dt>學制</dt><dd>修士 2 年</dd><dt>學費</dt><dd class=ap-fee>535,800 日圓／年（標準額）；入學金 282,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；未設均分線，院試筆試</dd><dt>語言</dt><dd class=ap-score>托福或托業成績，未設分數線，以要項為準</dd><dt>其他</dt><dd>研究型，先找導師</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究氛圍最濃，適合想做研究或讀博的人。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.i.kyoto-u.ac.jp/en/"
+    }
+   }
+  ],
+  [
+   "讀研名校",
+   "大阪大學",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大阪大學 <i>The University of Osaka</i></span><span class=\"ap-v no\">QS 2027 第 95</span></p><p class=\"ap-en\">Graduate School of Information Science and Technology</p><div class=\"ap-tags\"><span>情報科學</span><span>關西</span><span>企業聯繫</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>大阪 Osaka</dd><dt>學制</dt><dd>修士 2 年</dd><dt>學費</dt><dd class=ap-fee>535,800 日圓／年（標準額）；入學金 282,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；未設均分線，院試筆試</dd><dt>語言</dt><dd class=ap-score>托福或托業成績，未設分數線，以要項為準</dd><dt>其他</dt><dd>關西企業就業多</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>關西最強之一，生活費比東京低。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ist.osaka-u.ac.jp/english/"
+    }
+   }
+  ],
+  [
+   "讀研名校",
+   "科學大",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京科學大學 <i>Institute of Science Tokyo</i></span><span class=\"ap-v no\">QS 2027 第 97</span></p><p class=\"ap-en\">School of Computing</p><div class=\"ap-tags\"><span>原東工大</span><span>英語項目</span><span>理工強</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京 Tokyo</dd><dt>學制</dt><dd>修士 2 年</dd><dt>學費</dt><dd class=ap-fee>635,400 日圓／年；入學金 282,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；未設均分線，院試或國際項目審查</dd><dt>語言</dt><dd class=ap-score>國際項目不收外部英語成績，面試評估；日語項目以要項為準</dd><dt>英語項目</dt><dd class=ap-yes>IGP 全英語授課</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>原東京工業大學，理工科名校，有全英語國際項目。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering"
+    },
+    "more": "<p>東京科學大學（原東京工業大學）理工學系修士年學費 635,400 日圓、入學金 282,000 日圓；國際研究生項目（IGP）全英語授課，英語能力以面試、考試及溝通評估，不要求外部英語成績單。</p><p class=\"cd-src\">來源：東京科學大學；核對日期 2026-12-15。據官方資料整理的中文摘要，非官方譯文；以官方最新公告為準。</p>"
+   }
+  ],
+  [
+   "讀研名校",
+   "東北大學",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東北大學 <i>Tohoku University</i></span><span class=\"ap-v no\">QS 2027 第 102</span></p><p class=\"ap-en\">Graduate School of Information Sciences</p><div class=\"ap-tags\"><span>情報科學</span><span>仙台</span><span>生活費低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>仙台 Sendai</dd><dt>學制</dt><dd>修士 2 年</dd><dt>學費</dt><dd class=ap-fee>535,800 日圓／年（標準額）；入學金 282,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；未設均分線，院試筆試</dd><dt>語言</dt><dd class=ap-score>托福或托業成績，未設分數線，以要項為準</dd><dt>其他</dt><dd>有英語國際課程</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>舊帝大，仙台生活便宜，性價比高。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.is.tohoku.ac.jp/en/"
+    }
+   }
+  ],
+  [
+   "讀研名校",
+   "名古屋大",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">名古屋大學 <i>Nagoya University</i></span><span class=\"ap-v no\">QS 2027 第 156</span></p><p class=\"ap-en\">Graduate School of Informatics</p><div class=\"ap-tags\"><span>情報學</span><span>製造業</span><span>豐田圈</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>名古屋 Nagoya</dd><dt>學制</dt><dd>修士 2 年</dd><dt>學費</dt><dd class=ap-fee>535,800 日圓／年（標準額）；入學金 282,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；未設均分線，院試筆試</dd><dt>語言</dt><dd class=ap-score>托福或托業成績，未設分數線，以要項為準</dd><dt>其他</dt><dd>汽車、製造業 IT 崗多</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想做汽車、嵌入式方向，名古屋很合適。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.i.nagoya-u.ac.jp/en/"
+    }
+   }
+  ],
+  [
+   "讀研名校",
+   "早稻田大",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-v no\">QS 2027 第 201</span></p><p class=\"ap-en\">Graduate School of Fundamental Science and Engineering</p><div class=\"ap-tags\"><span>私立第一</span><span>東京</span><span>就業強</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京 Tokyo</dd><dt>學制</dt><dd>修士 2 年</dd><dt>學費</dt><dd class=ap-fee>以官網為準（私立高於國立）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；一般入試，未設均分線</dd><dt>語言</dt><dd class=ap-score>日語學位項目或英語學位項目，以要項為準</dd><dt>其他</dt><dd class=ap-yes>雇主評價世界第 38</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>私立第一，雇主評價高，學費比國立貴。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.waseda.jp/fsci/en/"
+    },
+    "more": "<p>早稻田大學在 QS 2027 排名第 201，日本私立大學第一；雇主聲譽指標排世界第 38。</p><p class=\"cd-src\">來源：早稻田大學；核對日期 2026-12-15。據官方資料整理的中文摘要，非官方譯文；以官方最新公告為準。</p>"
+   }
+  ],
+  [
+   "英語授課",
+   "東大英語",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京大學 <i>UTokyo IST English Program</i></span><span class=\"ap-v ok\">全英語</span></p><p class=\"ap-en\">English Program in IST</p><div class=\"ap-tags\"><span>英語課程</span><span>一般入試</span><span>托福必交</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>入讀</dt><dd class=ap-score>須通過一般修士入試</dd><dt>英語</dt><dd class=ap-score>以托福成績評核</dd><dt>日語</dt><dd class=ap-yes>入學不要求</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>東大情報理工有英語課程，但入學考試照考。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.i.u-tokyo.ac.jp/ist_en/en-course/register.shtml"
+    }
+   }
+  ],
+  [
+   "英語授課",
+   "科學大IGP",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京科學大學 <i>Science Tokyo IGP</i></span><span class=\"ap-v ok\">全英語</span></p><p class=\"ap-en\">International Graduate Program</p><div class=\"ap-tags\"><span>全英語</span><span>先找導師</span><span>不交英語成績</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>授課</dt><dd class=ap-yes>課程全英語</dd><dt>英語</dt><dd class=ap-yes>面試評估，不交外部成績</dd><dt>申請</dt><dd class=ap-score>先聯繫導師</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不會日語也能讀，但畢業找工作還是要補日語。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-faq"
+    }
+   }
+  ],
+  [
+   "英語授課",
+   "英語讀完",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英語學位就業 <i>English degree, then jobs</i></span><span class=\"ap-v tbd\">要補日語</span></p><p class=\"ap-en\">Study in English, work in Japanese?</p><div class=\"ap-tags\"><span>英語讀書</span><span>日語找工</span><span>外企</span></div><div class=\"ap-g\"><b>現實</b><dl><dt>讀書</dt><dd class=ap-yes>英語完全可以</dd><dt>日企求職</dt><dd class=ap-no>多數仍要日語</dd><dt>外企、新創</dt><dd class=ap-tbd>英語崗位存在</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀書用英語，找工作最好在畢業前把日語補到 N2。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "院試申請",
+   "先找導師",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">研究室 <i>Contact a supervisor</i></span><span class=\"ap-v ok\">關鍵</span></p><p class=\"ap-en\">Kenkyushitsu matching</p><div class=\"ap-tags\"><span>研究計劃</span><span>郵件聯繫</span><span>內諾</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>先做</dt><dd class=ap-score>讀導師論文、寫研究計劃</dd><dt>聯繫</dt><dd class=ap-score>郵件附計劃與成績</dd><dt>注意</dt><dd class=ap-tbd>不少學校要先聯繫才可報</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本讀研是跟導師，先聯繫好導師比什麼都重要。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "院試申請",
+   "院試內容",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入學考試 <i>Entrance exam</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Written · oral · English score</p><div class=\"ap-tags\"><span>數學</span><span>專業</span><span>口試</span></div><div class=\"ap-g\"><b>一般</b><dl><dt>筆試</dt><dd class=ap-score>數學＋專業科目</dd><dt>英語</dt><dd class=ap-score>托福等成績代替</dd><dt>口試</dt><dd class=ap-score>研究計劃、專業問答</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>院試考的是數學和專業，要刷過去題。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "院試申請",
+   "研究生",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">研究生（旁聽） <i>Research student</i></span><span class=\"ap-v tbd\">可過渡</span></p><p class=\"ap-en\">Non-degree first</p><div class=\"ap-tags\"><span>非學位</span><span>先跟導師</span><span>再考院試</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>身份</dt><dd class=ap-tbd>非學位研究生</dd><dt>好處</dt><dd class=ap-yes>熟悉研究室、備考</dd><dt>缺點</dt><dd class=ap-no>多花半年到一年學費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>直考沒把握可以先讀研究生，但會多花時間和錢。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "院試申請",
+   "時間表",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請時間 <i>Timeline</i></span><span class=\"ap-v tbd\">提早</span></p><p class=\"ap-en\">Summer and winter exams</p><div class=\"ap-tags\"><span>夏季院試</span><span>冬季院試</span><span>4 月或 9 月入學</span></div><div class=\"ap-g\"><b>一般</b><dl><dt>夏季院試</dt><dd class=ap-score>8 月前後</dd><dt>冬季院試</dt><dd class=ap-score>1–2 月前後</dd><dt>入學</dt><dd class=ap-yes>4 月或 9 月</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>至少提前一年開始準備，各校日程以要項為準。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "學費費用",
+   "國立學費",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立大學院 <i>National university fees</i></span><span class=\"ap-v ok\">最便宜</span></p><p class=\"ap-en\">Standard amount</p><div class=\"ap-tags\"><span>標準額</span><span>入學金</span><span>全國統一</span></div><div class=\"ap-g\"><b>標準額</b><dl><dt>年學費</dt><dd class=ap-fee>535,800 日圓</dd><dt>入學金</dt><dd class=ap-fee>282,000 日圓</dd><dt>例外</dt><dd class=ap-tbd>東京科學大 635,400</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>國立大學院學費全日本差不多，一年約 54 萬日圓。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mext.go.jp/a_menu/koutou/houjin/1293385.htm"
+    },
+    "more": "<p>國立大學學費以文部科學省省令「標準額」為基準，大學院年學費 535,800 日圓、入學金 282,000 日圓；各大學可在一定範圍內調整，例如東京科學大學修士年學費 635,400 日圓。</p><p class=\"cd-src\">來源：文部科學省、東京科學大學；核對日期 2026-12-15。據官方資料整理的中文摘要，非官方譯文；以官方最新公告為準。</p>"
+   }
+  ],
+  [
+   "學費費用",
+   "私立學費",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">私立大學院 <i>Private university fees</i></span><span class=\"ap-v tbd\">較貴</span></p><p class=\"ap-en\">Varies by school</p><div class=\"ap-tags\"><span>私立</span><span>理工較貴</span><span>看學校</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>水平</dt><dd class=ap-tbd>一般高於國立</dd><dt>理工科</dt><dd class=ap-tbd>比文科貴</dd><dt>金額</dt><dd class=ap-score>以各校官網為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>私立名校就業好，但先算清楚學費。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "學費費用",
+   "獎學金",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">獎學金 <i>Scholarships</i></span><span class=\"ap-v ok\">可申請</span></p><p class=\"ap-en\">MEXT · JASSO · school</p><div class=\"ap-tags\"><span>文部科學省</span><span>學費減免</span><span>民間</span></div><div class=\"ap-g\"><b>常見</b><dl><dt>文部科學省</dt><dd class=ap-yes>全額，含生活費，競爭大</dd><dt>學費減免</dt><dd class=ap-yes>各校按成績、經濟情況</dd><dt>民間獎學金</dt><dd class=ap-yes>入學後申請較多</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>國立學費本來就低，再拿減免，總花費可以壓很低。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "學費費用",
+   "打工",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資格外活動 <i>Part-time work</i></span><span class=\"ap-v tbd\">有上限</span></p><p class=\"ap-en\">28 hours a week</p><div class=\"ap-tags\"><span>每週 28 小時</span><span>長假可多</span><span>要許可</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>學期中</dt><dd class=ap-score>每週 28 小時內</dd><dt>長假</dt><dd class=ap-yes>每日 8 小時內</dd><dt>前提</dt><dd class=ap-score>先拿資格外活動許可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工能補生活費，但別超時，會影響簽證。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "就活求職",
+   "求職日程",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新卒招聘 <i>Graduate recruitment schedule</i></span><span class=\"ap-v tbd\">按日程</span></p><p class=\"ap-en\">Government schedule</p><div class=\"ap-tags\"><span>3 月說明會</span><span>6 月選考</span><span>10 月內定</span></div><div class=\"ap-g\"><b>政府要求</b><dl><dt>宣傳</dt><dd class=ap-score>畢業前一年 3 月 1 日起</dd><dt>選考</dt><dd class=ap-score>畢業年 6 月 1 日起</dd><dt>內定</dt><dd class=ap-score>10 月 1 日起</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本找工作要提前一年，修士一年級就要開始。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000184189_00002.html"
+    },
+    "more": "<p>2027 年度畢業生就業日程原則：畢業年度前的 3 月 1 日起宣傳活動，畢業年度 6 月 1 日起選考，10 月 1 日起正式內定；經專門活用型實習判定的學生可提前進入選考。</p><p class=\"cd-src\">來源：厚生勞動省、內閣官房；核對日期 2026-12-15。據官方資料整理的中文摘要，非官方譯文；以官方最新公告為準。</p>"
+   }
+  ],
+  [
+   "就活求職",
+   "實習",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">實習 <i>Internship</i></span><span class=\"ap-v ok\">很重要</span></p><p class=\"ap-en\">Early selection</p><div class=\"ap-tags\"><span>暑期實習</span><span>提前選考</span><span>技術崗</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>時間</dt><dd class=ap-score>修一暑假最關鍵</dd><dt>作用</dt><dd class=ap-yes>技術崗常由實習提前錄用</dd><dt>語言</dt><dd class=ap-tbd>多要日語，外資可英語</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>IT 崗位很多是暑期實習直接提前錄用。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "就活求職",
+   "薪資行情",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">年收 <i>Salary</i></span><span class=\"ap-v tbd\">看公司</span></p><p class=\"ap-en\">Wage Structure Survey</p><div class=\"ap-tags\"><span>軟件開發</span><span>大企業高</span><span>經驗漲</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>軟件開發者</dt><dd class=ap-fee>年收約 578 萬日圓（參考換算）</dd><dt>大公司</dt><dd class=ap-yes>比小公司高</dd><dt>新卒</dt><dd class=ap-tbd>起薪低於平均</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>平均數不等於起薪，新人起薪會低一些。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2025/dl/14.pdf"
+    },
+    "more": "<p>按厚生勞動省 2025 年賃金構造基本統計調查，以月薪乘 12 加年度獎金換算，軟件開發者（ソフトウェア作成者）參考年收約 578.5 萬日圓；此為平均換算值，非起薪。</p><p class=\"cd-src\">來源：厚生勞動省賃金構造基本統計調查；第三方換算；核對日期 2026-12-15。據官方資料整理的中文摘要，非官方譯文；以官方最新公告為準。</p>"
+   }
+  ],
+  [
+   "就活求職",
+   "求職網站",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">求職渠道 <i>Job channels</i></span><span class=\"ap-v ok\">多渠道</span></p><p class=\"ap-en\">Platforms · school · referral</p><div class=\"ap-tags\"><span>學校就職課</span><span>求職網站</span><span>外國人專場</span></div><div class=\"ap-g\"><b>渠道</b><dl><dt>學校</dt><dd class=ap-yes>就職課、校內說明會</dd><dt>網站</dt><dd class=ap-yes>新卒求職網站報名</dd><dt>外國人</dt><dd class=ap-yes>留學生專場招聘會</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在日本讀書，學校就職課是最好用的資源。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "工作簽證",
+   "技人國",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">技術・人文知識・國際業務 <i>Engineer / Specialist</i></span><span class=\"ap-v ok\">對口</span></p><p class=\"ap-en\">Gijinkoku</p><div class=\"ap-tags\"><span>學歷對口</span><span>正職</span><span>最常見</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>學歷</dt><dd class=ap-yes>計算機學位最對口</dd><dt>工作</dt><dd class=ap-yes>開發、IT 工程</dd><dt>轉換</dt><dd class=ap-score>留學轉技人國有專頁</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>計算機學歷找 IT 工作，簽證最好辦。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-gijinkoku-change/"
+    }
+   }
+  ],
+  [
+   "工作簽證",
+   "高度人才",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">高度專門職 <i>Highly Skilled Professional</i></span><span class=\"ap-v ok\">修士加分</span></p><p class=\"ap-en\">Points 70+</p><div class=\"ap-tags\"><span>修士加分</span><span>年薪加分</span><span>永住快</span></div><div class=\"ap-g\"><b>好處</b><dl><dt>條件</dt><dd class=ap-score>積分 70 以上</dd><dt>永住</dt><dd class=ap-yes>70 分 3 年、80 分 1 年</dd><dt>修士</dt><dd class=ap-yes>學歷分比本科高</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>修士＋年薪夠，可以走高度人才，永住快很多。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-highly-skilled-professional/"
+    }
+   }
+  ],
+  [
+   "工作簽證",
+   "未內定",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">特定活動 <i>Job hunting visa</i></span><span class=\"ap-v ok\">可延</span></p><p class=\"ap-en\">After graduation</p><div class=\"ap-tags\"><span>學校推薦</span><span>繼續找</span><span>可打工</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>條件</dt><dd class=ap-score>學校推薦、在找工作</dd><dt>打工</dt><dd class=ap-yes>可申請資格外活動</dd><dt>提醒</dt><dd class=ap-no>別讓留學簽證過期</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>畢業還沒內定，可以轉特定活動繼續找。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-visa/"
+    }
+   }
+  ],
+  [
+   "服務內容",
+   "免費評估",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">初評 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Background · route · schools</p><div class=\"ap-tags\"><span>看背景</span><span>選路線</span><span>列學校</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>背景</dt><dd class=ap-score>學校、成績、日語、英語</dd><dt>路線</dt><dd class=ap-tbd>直接就業或讀修士</dd><dt>學校</dt><dd class=ap-yes>按背景列具體學校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先把成績單和語言成績發來，免費幫你看。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "申請代辦",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">代辦 <i>Application support</i></span><span class=\"ap-v ok\">按校報價</span></p><p class=\"ap-en\">Supervisor contact · documents</p><div class=\"ap-tags\"><span>聯繫導師</span><span>研究計劃</span><span>出願文件</span></div><div class=\"ap-g\"><b>內容</b><dl><dt>導師</dt><dd class=ap-yes>郵件與研究計劃修改</dd><dt>文件</dt><dd class=ap-yes>出願文件與翻譯</dd><dt>費用</dt><dd class=ap-fee>無佣金院校 ¥2,800 起</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本大學院多數無佣金，申請代辦按校報價。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-graduate-application/"
+    }
+   }
+  ],
+  [
+   "常見問題",
+   "本科就業",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">本科就業 <i>Work right after BSc</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Direct hire</p><div class=\"ap-tags\"><span>本科學位</span><span>日語 N2</span><span>新卒</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>學歷</dt><dd class=ap-yes>本科計算機即可對口</dd><dt>日語</dt><dd class=ap-tbd>N2 以上較好找</dd><dt>時間</dt><dd class=ap-tbd>趕上日本新卒招聘</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>本科畢業直接去也行，關鍵是日語和招聘時間。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "只會英語",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英語求職 <i>English only</i></span><span class=\"ap-v tbd\">機會少</span></p><p class=\"ap-en\">Limited</p><div class=\"ap-tags\"><span>外資</span><span>新創</span><span>研究崗</span></div><div class=\"ap-g\"><b>現實</b><dl><dt>外資、新創</dt><dd class=ap-yes>有英語職位</dd><dt>日企</dt><dd class=ap-no>多數要日語</dd><dt>建議</dt><dd class=ap-tbd>邊讀邊補日語</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只靠英語機會少，最好補日語。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "年紀大了",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">轉職 <i>Career changers</i></span><span class=\"ap-v tbd\">看經驗</span></p><p class=\"ap-en\">Experienced hire</p><div class=\"ap-tags\"><span>有工作經驗</span><span>中途採用</span><span>不走新卒</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>有經驗</dt><dd class=ap-yes>走中途採用，不受新卒日程限制</dd><dt>沒經驗</dt><dd class=ap-tbd>讀修士轉應屆</dd><dt>日語</dt><dd class=ap-tbd>同樣要 N2 以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有經驗直接跳槽，沒經驗可先讀修士轉身份。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ]
+}
