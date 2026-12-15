@@ -14,7 +14,8 @@ function sectionRange(s, start) {
   while ((m = re.exec(s))) { depth += m[0] === '</section>' ? -1 : 1; if (!depth) return [start, re.lastIndex]; }
   throw Error('unbalanced section');
 }
-const dir = '<section id="countries">' + renderCardDirectory(data.directory) + '</section>';
+const { apcss, rulecss } = require('../content/card-page-styles.cjs');
+const dir = '<section id="countries">' + renderCardDirectory(data.directory).replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (m, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`) + '</section>';
 let s = html.indexOf('<section id="countries">');
 if (s < 0) throw Error('countries section not found');
 const [a, b] = sectionRange(html, s);
@@ -36,10 +37,12 @@ html = html.replace('上一層：<a href="/zh/">中文首頁</a>', `上一層：
 
 const GRAY = fs.readFileSync(path.join(root, 'content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
+if (!html.includes('id="ap-facts"')) html = html.replace('</head>', apcss + rulecss + '</head>');
 
 const counts = {};
 for (const c of data.directory.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;
-const hf = data.directory.groups.map(g => ({ count: `${data.directory.cards.filter(c => c.group === g.id).length} 項`, value: g.label, note: g.heroNote, href: '#' + g.anchor }));
+const NOTE = {"euen": "英國、愛爾蘭、馬耳他", "na": "美國、加拿大、大學班", "oc": "澳洲、新西蘭", "asiaen": "菲律賓、馬來、新加坡", "ea": "日本語校、韓國語學堂", "frde": "法國、德國", "seu": "西班牙、意大利、葡萄牙", "short": "2 週到 1 個月須知"};
+const hf = data.directory.tabs.map(t => { const g = data.directory.groups.find(g => data.directory.cards.some(c => c.tab === t.id && c.group === g.id)); return { count: `${data.directory.cards.filter(c => c.tab === t.id).length} 項`, value: t.label, note: NOTE[t.id], href: '#' + g.anchor }; });
 try { html = heroFacts(html, hf, counts); } catch (e) { console.warn('hero facts skipped:', e.message); }
 fs.writeFileSync(file, html);
 console.log('ok', data.route, data.directory.cards.length, 'cards');
