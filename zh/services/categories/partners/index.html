@@ -90,6 +90,11 @@
 .cd .cd-grouphead{display:flex;justify-content:space-between;font-weight:700;font-size:13px;margin:6px 0 10px}
 .cd .cd-grouphead span{font-weight:400;color:#6b6b6b}
 .cd .cd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec{grid-column:1/-1;position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:16px 0 0!important;padding:0 0 7px!important;border:0!important;box-shadow:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:1px;background:#ae9340}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec strong{font-size:14px!important;font-weight:700;color:#1b263d;padding:0;border:0;line-height:1.3;font-family:inherit;letter-spacing:.04em}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec span{font-size:12px!important;color:#7a808a}
+html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font-style:normal;font-size:12px!important;font-weight:400;color:#8a8f98}
 .cd .cd-card{border:1px solid #e4dcc8;border-top:3px solid #1b263d;border-radius:10px;background:#fff;padding:14px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:90px}
 .cd .cd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .cd .cd-region{font-size:11px;color:#7a7a7a}
@@ -116,12 +121,13 @@
 <div class="cd-head"><h2>機構合作</h2><p>院校合作、教育活動及機構支援。</p></div>
 <div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="education-partnerships">教育活動</button><button type="button" class="cd-tab" data-tab="institutional-support">機構培訓</button><input class="cd-search" type="search" placeholder="搜尋服務（如 簽證／作品集／實習）" aria-label="搜尋"></div>
 
-<div class="cd-grouphead">全部要點<span><span class="cd-count">7</span> 項</span></div>
+<div class="cd-grouphead">全部要點<span><span class="cd-count">8</span> 項</span></div>
 <div class="cd-grid"><article class="cd-card" data-tab="education-partnerships">
 <div class="cd-top"><span class="cd-region">教育活動</span></div>
 <h3>機構合作</h3>
 
 <div class="cd-desc"><span id="education-partnerships"></span>院校合作、項目對接與服務範圍洽談。</div>
+
 
 <div class="cd-btns"><a class="cd-p" href="/zh/education-partners/">查看服務 →</a></div>
 </article>
@@ -131,6 +137,7 @@
 
 <div class="cd-desc">活動規劃、參展協調、宣傳與會後跟進。</div>
 
+
 <div class="cd-btns"><a class="cd-p" href="https://translate.google.com/translate?sl=auto&amp;tl=zh-TW&amp;u=https%3A%2F%2Foverseasuk.com%2Fservices%2Feducation-fairs-institutional-delegations%2F">查看服務 →</a></div>
 </article>
 <article class="cd-card" data-tab="education-partnerships">
@@ -139,17 +146,24 @@
 
 <div class="cd-desc">主題、講者、會議材料、成果與會後出版。</div>
 
+
 <div class="cd-btns"><a class="cd-p" href="https://translate.google.com/translate?sl=auto&amp;tl=zh-TW&amp;u=https%3A%2F%2Foverseasuk.com%2Fservices%2Facademic-conferences-roundtables%2F">查看服務 →</a></div>
 </article>
 <article class="cd-card" data-tab="institutional-support">
 <div class="cd-top"><span class="cd-region">機構培訓</span></div>
-<h3>政府資助</h3><div class="cd-desc">企業創新、科研、人才培訓資助官方資訊及需求初評。</div>
-<div class="cd-btns"><a class="cd-p" href="/zh/services/grant-funding/">查看服務 →</a></div></article>
+<h3>政府資助</h3>
+
+<div class="cd-desc"><span id="institutional-support"></span>企業創新、科研及人才培訓資助官方入口與需求初評。</div>
+
+
+<div class="cd-btns"><a class="cd-p" href="/zh/services/grant-funding/">查看服務 →</a></div>
+</article>
 <article class="cd-card" data-tab="institutional-support">
 <div class="cd-top"><span class="cd-region">機構培訓</span><span class="cd-badge">自動翻譯</span></div>
 <h3>市場進入</h3>
 
-<div class="cd-desc"><span id="institutional-support"></span>市場定位、合作方梳理與服務資料準備。</div>
+<div class="cd-desc">市場定位、合作方梳理與服務資料準備。</div>
+
 
 <div class="cd-btns"><a class="cd-p" href="https://translate.google.com/translate?sl=auto&amp;tl=zh-TW&amp;u=https%3A%2F%2Foverseasuk.com%2Fservices%2Finstitutional-market-entry%2F">查看服務 →</a></div>
 </article>
@@ -159,6 +173,7 @@
 
 <div class="cd-desc">認證準備、政策文件、師資資源與質量保障資料。</div>
 
+
 <div class="cd-btns"><a class="cd-p" href="https://translate.google.com/translate?sl=auto&amp;tl=zh-TW&amp;u=https%3A%2F%2Foverseasuk.com%2Fservices%2Feducation-institution-accreditation-support%2F">查看服務 →</a></div>
 </article>
 <article class="cd-card" data-tab="institutional-support">
@@ -167,6 +182,7 @@
 
 <div class="cd-desc">定制工作坊、雙語培訓與學習材料。</div>
 
+
 <div class="cd-btns"><a class="cd-p" href="https://translate.google.com/translate?sl=auto&amp;tl=zh-TW&amp;u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fexecutive-education-training%2F">查看服務 →</a></div>
 </article>
 <article class="cd-card" data-tab="institutional-support">
@@ -174,6 +190,7 @@
 <h3>測評工具</h3>
 
 <div class="cd-desc">學習應用、題庫、分級工具與雙語練習系統。</div>
+
 
 <div class="cd-btns"><a class="cd-p" href="https://translate.google.com/translate?sl=auto&amp;tl=zh-TW&amp;u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fdigital-learning-assessment-tools%2F">查看服務 →</a></div>
 </article></div>
