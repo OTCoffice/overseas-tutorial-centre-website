@@ -3,7 +3,7 @@
  "route": "/zh/language-school-alliance/",
  "directory": {
   "title": "語校聯盟",
-  "subtitle": "17 國、120 所語校小卡＋國家簽證卡：每校寫明中英校名、城市、每週學費、課時與入學要求；另附短期遊學預算與簽證。",
+  "subtitle": "17 國、180 所語校（英國 68 所）小卡＋國家簽證卡：每校寫明中英校名、城市、每週學費、課時與入學要求；另附短期遊學預算與簽證。",
   "searchPlaceholder": "學校、城市、語言",
   "tipLabel": "先看這裡",
   "tip": "學費為一週團體課價（菲律賓為 4 週含食宿；日本長期校為兩年總額），標「第三方」者取自 languagecourse.net 2026 年 11–12 月公開優惠價，以學校最新報價為準。語校錄取不等於簽證核准，語言課程不一定可以打工。合作學校免代辦費，學費、住宿、保險及簽證費另付。未滿 18 歲看<a href=\"/zh/summer-school-alliance/\">寒暑校</a>。",
@@ -45,11 +45,32 @@
   "footer": "<p>官方入口整理：2026-10-05；學校資料的核對日期見各國目錄頁。</p>",
   "groups": [
    {
-    "id": "uk",
-    "label": "英國",
-    "desc": "倫敦等城市成人英語，短期免簽可讀 6 個月",
-    "heroNote": "倫敦等城市成人英語，短期",
-    "anchor": "sec-uk"
+    "id": "uklon",
+    "label": "英國倫敦",
+    "desc": "倫敦語校；短期免簽可讀 6 個月",
+    "heroNote": "倫敦語校；短期免簽可讀 ",
+    "anchor": "sec-uklon"
+   },
+   {
+    "id": "ukoxb",
+    "label": "牛津劍橋",
+    "desc": "大學城語校",
+    "heroNote": "大學城語校",
+    "anchor": "sec-ukoxb"
+   },
+   {
+    "id": "uksouth",
+    "label": "英國南岸",
+    "desc": "布萊頓、伯恩茅斯海邊語校",
+    "heroNote": "布萊頓、伯恩茅斯海邊語校",
+    "anchor": "sec-uksouth"
+   },
+   {
+    "id": "ukother",
+    "label": "英國其他",
+    "desc": "曼徹斯特、愛丁堡、布里斯托",
+    "heroNote": "曼徹斯特、愛丁堡、布里斯",
+    "anchor": "sec-ukother"
    },
    {
     "id": "ie",
@@ -200,11 +221,11 @@
      "href": "/zh/language-school-alliance/united-kingdom/"
     },
     "more": "<p><b>GOV.UK｜英語短期學生簽證</b></p><p>依課程長度區分訪客、短期學生及學生簽證；英語短期學生簽證不允許工作。</p><p><small>來源：GOV.UK｜英語短期學生簽證（官方網站）。OTC 整理，核對：2026-10-05。申請前以主管機關及所屬使領館最新公布為準。</small></p>",
-    "group": "uk"
+    "group": "uklon"
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "title": "IH 倫敦",
     "region": "",
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">IH 倫敦 <i>International House London</i></span><span class=\"ap-qs\">英國｜英語</span></p><p class=\"ap-en\">General English 25</p><div class=\"ap-tags\"><span>倫敦市中心</span><span>IH 總部</span><span>偏貴</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London（柯芬園）</dd><dt>學費</dt><dd class=ap-fee>約 £534／週（2025，1–5 週）；40 歲以上班 £487／週（2026）</dd><dt>課時</dt><dd>每週 25 堂（每堂 55 分鐘）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>程度</dt><dd class=ap-score>A2 以上</dd><dt>年齡</dt><dd class=ap-score>16 歲起</dd><dt>旺季</dt><dd>暑假每週加價</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>倫敦最貴但資源最多；40 歲以上可選熟齡班。</p>",
@@ -218,7 +239,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "Kings",
@@ -235,7 +256,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "CES",
@@ -252,7 +273,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "Bayswater",
@@ -269,7 +290,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "牛津國際",
@@ -286,7 +307,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "LSI",
@@ -303,7 +324,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "St Giles",
@@ -320,7 +341,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "Stafford",
@@ -337,7 +358,7 @@
    },
    {
     "tab": "euen",
-    "group": "uk",
+    "group": "uklon",
     "mini": true,
     "region": "倫敦",
     "title": "Rose York",
@@ -350,6 +371,966 @@
     "req": "入學分級測試",
     "tag": "倫敦",
     "id": "lsa-10"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Speak Up",
+    "zh": "Speak Up 倫敦",
+    "en": "Speak Up London",
+    "loc": "倫敦 London",
+    "prog": "General English 9 Morning｜每週 9 堂",
+    "fee": "£277／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-11"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "English Studio",
+    "zh": "The English Studio",
+    "en": "The English Studio",
+    "loc": "倫敦 London",
+    "prog": "General English 15 Afternoon｜每週 15 堂",
+    "fee": "£323／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-12"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Nacel",
+    "zh": "Nacel 英語學校",
+    "en": "Nacel English School",
+    "loc": "倫敦 London",
+    "prog": "General English Morning｜每週 15 堂",
+    "fee": "£351／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-13"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Frances King",
+    "zh": "Frances King 英語學校",
+    "en": "Frances King School of English",
+    "loc": "倫敦 London",
+    "prog": "Standard General English Morning｜每週 20 堂",
+    "fee": "£552／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-14"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "West London",
+    "zh": "西倫敦英語學校",
+    "en": "West London English School",
+    "loc": "倫敦 London",
+    "prog": "General English Morning｜每週 15 堂",
+    "fee": "£171／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-15"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "UKCE",
+    "zh": "英國英語學院",
+    "en": "UK College of English",
+    "loc": "倫敦 London",
+    "prog": "General English 15 Morning｜每週 15 堂",
+    "fee": "£389／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-16"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "OHC",
+    "zh": "OHC 英語（牛津街）",
+    "en": "OHC English Oxford Street",
+    "loc": "倫敦 London",
+    "prog": "General English Core AM｜每週 15 堂",
+    "fee": "£317／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-17"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "St Giles",
+    "zh": "St Giles 海格特",
+    "en": "St Giles International Highgate",
+    "loc": "倫敦 London",
+    "prog": "General English Course 20 Morning｜每週 20 堂",
+    "fee": "£475／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-18"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "ES",
+    "zh": "ES 倫敦",
+    "en": "ES London",
+    "loc": "倫敦 London",
+    "prog": "General English Semi Intensive｜每週 20 堂",
+    "fee": "£416／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-19"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Berlitz",
+    "zh": "Berlitz 倫敦",
+    "en": "Berlitz London",
+    "loc": "倫敦 London",
+    "prog": "General Course｜每週 15 堂",
+    "fee": "£370／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-20"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "LSI 30+",
+    "zh": "LSI 30 歲以上中心",
+    "en": "LSI 30+ Centre London",
+    "loc": "倫敦 London",
+    "prog": "Standard 20｜每週 20 堂",
+    "fee": "£442／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-21"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "LanguageVision",
+    "zh": "LanguageVision",
+    "en": "LanguageVision London",
+    "loc": "倫敦 London",
+    "prog": "General English 15｜每週 15 堂",
+    "fee": "£238／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-22"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Tti",
+    "zh": "Tti 英語學校",
+    "en": "Tti School of English",
+    "loc": "倫敦 London",
+    "prog": "General English 20｜每週 20 堂",
+    "fee": "£414／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-23"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Lexis",
+    "zh": "Lexis 英語學校",
+    "en": "Lexis School of English London",
+    "loc": "倫敦 London",
+    "prog": "Standard English Morning｜每週 15 堂",
+    "fee": "£260／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-24"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Sterling",
+    "zh": "Sterling 學院",
+    "en": "Sterling College London",
+    "loc": "倫敦 London",
+    "prog": "Semi-Intensive English 20｜每週 20 堂",
+    "fee": "£278／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-25"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Influential",
+    "zh": "Influential English",
+    "en": "Influential English",
+    "loc": "倫敦 London",
+    "prog": "General English 15｜每週 15 堂",
+    "fee": "£190／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-26"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "SCL",
+    "zh": "SCL 國際學院",
+    "en": "SCL International College Kentish Town",
+    "loc": "倫敦 London",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£410／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-27"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "Global",
+    "zh": "倫敦環球學院",
+    "en": "Global London College",
+    "loc": "倫敦 London",
+    "prog": "General English AM｜每週 20 堂",
+    "fee": "£269／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-28"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "LVC",
+    "zh": "LVC 倫敦英語學校",
+    "en": "LVC London School of English",
+    "loc": "倫敦 London",
+    "prog": "General English 15｜每週 15 堂",
+    "fee": "£287／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-29"
+   },
+   {
+    "tab": "euen",
+    "group": "uklon",
+    "mini": true,
+    "region": "倫敦",
+    "title": "BSMS",
+    "zh": "英國管理科學學院",
+    "en": "British School of Management and Science",
+    "loc": "倫敦 London",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£380／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "倫敦",
+    "id": "lsa-30"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "牛津",
+    "title": "OSE",
+    "zh": "牛津英語學校",
+    "en": "Oxford School of English",
+    "loc": "牛津 Oxford",
+    "prog": "General English Morning 20｜每週 20 堂",
+    "fee": "£485／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "牛津",
+    "id": "lsa-31"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "牛津",
+    "title": "牛津國際",
+    "zh": "牛津國際教育（牛津）",
+    "en": "Oxford International Education Oxford",
+    "loc": "牛津 Oxford",
+    "prog": "General English Morning 20｜每週 20 堂",
+    "fee": "£332／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "牛津",
+    "id": "lsa-32"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "牛津",
+    "title": "OEC",
+    "zh": "牛津英語中心",
+    "en": "The Oxford English Centre",
+    "loc": "牛津 Oxford",
+    "prog": "Standard General English｜每週 20 堂",
+    "fee": "£453／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "牛津",
+    "id": "lsa-33"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "牛津",
+    "title": "Kings",
+    "zh": "Kings 牛津",
+    "en": "Kings Oxford St Michaels",
+    "loc": "牛津 Oxford",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£338／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "牛津",
+    "id": "lsa-34"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "牛津",
+    "title": "OILS",
+    "zh": "牛津國際語言學校",
+    "en": "Oxford International Language School",
+    "loc": "牛津 Oxford",
+    "prog": "General English Standard｜每週 15 堂",
+    "fee": "£347／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "牛津",
+    "id": "lsa-35"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "劍橋",
+    "title": "ILC",
+    "zh": "ILC 國際語言中心",
+    "en": "ILC International Language Centres Cambridge",
+    "loc": "劍橋 Cambridge",
+    "prog": "Main Course｜每週 20 堂",
+    "fee": "£337／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "劍橋",
+    "id": "lsa-36"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "劍橋",
+    "title": "Select",
+    "zh": "Select English",
+    "en": "Select English Cambridge",
+    "loc": "劍橋 Cambridge",
+    "prog": "General English 15｜每週 15 堂",
+    "fee": "£319／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "劍橋",
+    "id": "lsa-37"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "劍橋",
+    "title": "Central",
+    "zh": "中央語言學校",
+    "en": "Central Language School Cambridge",
+    "loc": "劍橋 Cambridge",
+    "prog": "General English｜每週 15 堂",
+    "fee": "£219／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "劍橋",
+    "id": "lsa-38"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "劍橋",
+    "title": "Stafford",
+    "zh": "Stafford House 劍橋",
+    "en": "Stafford House Cambridge",
+    "loc": "劍橋 Cambridge",
+    "prog": "General English 20｜每週 20 堂",
+    "fee": "£425／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "劍橋",
+    "id": "lsa-39"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "劍橋",
+    "title": "LSI",
+    "zh": "LSI 劍橋",
+    "en": "LSI Cambridge",
+    "loc": "劍橋 Cambridge",
+    "prog": "General 20｜每週 20 堂",
+    "fee": "£442／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "劍橋",
+    "id": "lsa-40"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "劍橋",
+    "title": "Studio",
+    "zh": "Studio 劍橋",
+    "en": "Studio Cambridge",
+    "loc": "劍橋 Cambridge",
+    "prog": "EFL-20 Standard English｜每週 20 堂",
+    "fee": "£328／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "劍橋",
+    "id": "lsa-41"
+   },
+   {
+    "tab": "euen",
+    "group": "ukoxb",
+    "mini": true,
+    "region": "劍橋",
+    "title": "St Giles",
+    "zh": "St Giles 劍橋",
+    "en": "St Giles International Cambridge",
+    "loc": "劍橋 Cambridge",
+    "prog": "General English Course 20 Morning｜每週 20 堂",
+    "fee": "£467／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "劍橋",
+    "id": "lsa-42"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "Kings",
+    "zh": "Kings 布萊頓",
+    "en": "Kings Brighton",
+    "loc": "布萊頓 Brighton",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£281／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-43"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "牛津國際",
+    "zh": "牛津國際教育（布萊頓）",
+    "en": "Oxford International Education Brighton",
+    "loc": "布萊頓 Brighton",
+    "prog": "General English Morning 20｜每週 20 堂",
+    "fee": "£328／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-44"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "St Giles",
+    "zh": "St Giles 布萊頓",
+    "en": "St Giles International Brighton",
+    "loc": "布萊頓 Brighton",
+    "prog": "General English 20 Afternoon｜每週 20 堂",
+    "fee": "£415／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-45"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "Bayswater",
+    "zh": "Bayswater 布萊頓",
+    "en": "Bayswater Brighton",
+    "loc": "布萊頓 Brighton",
+    "prog": "Standard General English｜每週 20 堂",
+    "fee": "£338／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-46"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "BLC",
+    "zh": "BLC 國際",
+    "en": "BLC International Brighton",
+    "loc": "布萊頓 Brighton",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£274／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-47"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "Loxdale",
+    "zh": "Loxdale 英語中心",
+    "en": "Loxdale English Centre",
+    "loc": "布萊頓 Brighton",
+    "prog": "General Course｜每週 20 堂",
+    "fee": "£323／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-48"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "LSI",
+    "zh": "LSI 布萊頓",
+    "en": "LSI Brighton",
+    "loc": "布萊頓 Brighton",
+    "prog": "General 20｜每週 20 堂",
+    "fee": "£442／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-49"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "Castle",
+    "zh": "Castle 英語學校",
+    "en": "Castle School of English",
+    "loc": "布萊頓 Brighton",
+    "prog": "General English 20｜每週 20 堂",
+    "fee": "£251／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-50"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "布萊頓",
+    "title": "ISE",
+    "zh": "ISE 密集英語學校",
+    "en": "ISE Intensive School of English",
+    "loc": "布萊頓 Brighton",
+    "prog": "General English 21｜每週 21 堂",
+    "fee": "£400／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布萊頓",
+    "id": "lsa-51"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "Europa",
+    "zh": "Europa 英語學校",
+    "en": "Europa School of English",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£176／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-52"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "ETC",
+    "zh": "ETC 國際學院",
+    "en": "ETC International College",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "General English Standard｜每週 20 堂",
+    "fee": "£281／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-53"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "Westbourne",
+    "zh": "Westbourne 學院",
+    "en": "Westbourne Academy",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "General Main Course｜每週 20 堂",
+    "fee": "£313／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-54"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "BEET",
+    "zh": "BEET 語言中心",
+    "en": "BEET Language Centre",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£456／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-55"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "TBSE",
+    "zh": "伯恩茅斯英語學校",
+    "en": "The Bournemouth School of English",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "General English 15｜每週 15 堂",
+    "fee": "£328／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-56"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "Kings",
+    "zh": "Kings 伯恩茅斯",
+    "en": "Kings Bournemouth",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£285／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-57"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "Cavendish",
+    "zh": "Cavendish 英語學校",
+    "en": "Cavendish School of English",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "Standard General Course｜每週 24 堂",
+    "fee": "£307／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-58"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "Anglo",
+    "zh": "Anglo-Continental",
+    "en": "Anglo-Continental",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "Standard G-1.20｜每週 20 堂",
+    "fee": "£371／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-59"
+   },
+   {
+    "tab": "euen",
+    "group": "uksouth",
+    "mini": true,
+    "region": "伯恩茅斯",
+    "title": "Bayswater",
+    "zh": "Bayswater 伯恩茅斯",
+    "en": "Bayswater Bournemouth",
+    "loc": "伯恩茅斯 Bournemouth",
+    "prog": "Standard General English｜每週 20 堂",
+    "fee": "£299／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "伯恩茅斯",
+    "id": "lsa-60"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "曼徹斯特",
+    "title": "EEC",
+    "zh": "Essential 英語中心",
+    "en": "The Essential English Centre",
+    "loc": "曼徹斯特 Manchester",
+    "prog": "General Course｜每週 20 堂",
+    "fee": "£321／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "曼徹斯特",
+    "id": "lsa-61"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "曼徹斯特",
+    "title": "Express",
+    "zh": "Express 英語學院",
+    "en": "Express English College",
+    "loc": "曼徹斯特 Manchester",
+    "prog": "General English 20｜每週 20 堂",
+    "fee": "£404／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "曼徹斯特",
+    "id": "lsa-62"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "曼徹斯特",
+    "title": "Berlitz",
+    "zh": "Berlitz 曼徹斯特",
+    "en": "Berlitz Manchester",
+    "loc": "曼徹斯特 Manchester",
+    "prog": "General English Standard｜每週 15 堂",
+    "fee": "£322／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "曼徹斯特",
+    "id": "lsa-63"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "曼徹斯特",
+    "title": "NCG",
+    "zh": "NCG 新學院集團",
+    "en": "NCG New College Group",
+    "loc": "曼徹斯特 Manchester",
+    "prog": "General English｜每週 15 堂",
+    "fee": "£346／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "曼徹斯特",
+    "id": "lsa-64"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "曼徹斯特",
+    "title": "Kings",
+    "zh": "Kings 曼徹斯特",
+    "en": "Kings Manchester",
+    "loc": "曼徹斯特 Manchester",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£295／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "曼徹斯特",
+    "id": "lsa-65"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "愛丁堡",
+    "title": "CES",
+    "zh": "CES 愛丁堡",
+    "en": "CES Edinburgh",
+    "loc": "愛丁堡 Edinburgh",
+    "prog": "Standard General English｜每週 20 堂",
+    "fee": "£337／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "愛丁堡",
+    "id": "lsa-66"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "愛丁堡",
+    "title": "TLI",
+    "zh": "TLI 英語學校",
+    "en": "TLI English School Edinburgh",
+    "loc": "愛丁堡 Edinburgh",
+    "prog": "General English Course 20｜每週 20 堂",
+    "fee": "£186／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "愛丁堡",
+    "id": "lsa-67"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "愛丁堡",
+    "title": "牛津國際",
+    "zh": "牛津國際教育（愛丁堡）",
+    "en": "Oxford International Education Edinburgh",
+    "loc": "愛丁堡 Edinburgh",
+    "prog": "General English Morning 20｜每週 20 堂",
+    "fee": "£324／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "愛丁堡",
+    "id": "lsa-68"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "布里斯托",
+    "title": "IH",
+    "zh": "IH 布里斯托",
+    "en": "International House Bristol",
+    "loc": "布里斯托 Bristol",
+    "prog": "General English｜每週 20 堂",
+    "fee": "£354／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布里斯托",
+    "id": "lsa-69"
+   },
+   {
+    "tab": "euen",
+    "group": "ukother",
+    "mini": true,
+    "region": "布里斯托",
+    "title": "ILC",
+    "zh": "ILC 布里斯托",
+    "en": "ILC International Language Centres Bristol",
+    "loc": "布里斯托 Bristol",
+    "prog": "Main Course｜每週 20 堂",
+    "fee": "£337／週（第三方）",
+    "len": "1 週起，多數每週一開課",
+    "req": "入學分級測試",
+    "tag": "布里斯托",
+    "id": "lsa-70"
    },
    {
     "tab": "euen",
@@ -386,7 +1367,7 @@
      "href": "https://atlaslanguageschool.com/course-fees/"
     },
     "more": "<p>Atlas 語言學校 2026 價目：General English Fluency（GE20，20 堂團體課＋4 堂選修）每週 €300 起，按週數遞減至 €270、€240；上午、下午班同價。</p><p class=\"cd-src\">來源：Atlas Language School 2026 價目表；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-12"
+    "id": "lsa-72"
    },
    {
     "tab": "euen",
@@ -403,7 +1384,7 @@
     "req": "入學分級測試",
     "tag": "ILEP",
     "href": "https://www.ces-schools.com/",
-    "id": "lsa-13"
+    "id": "lsa-73"
    },
    {
     "tab": "euen",
@@ -420,7 +1401,7 @@
     "req": "入學分級測試",
     "tag": "ILEP",
     "href": "https://www.atclanguageschools.com/",
-    "id": "lsa-14"
+    "id": "lsa-74"
    },
    {
     "tab": "euen",
@@ -437,7 +1418,7 @@
     "req": "入學分級測試",
     "tag": "ILEP",
     "href": "https://www.eci.ie/",
-    "id": "lsa-15"
+    "id": "lsa-75"
    },
    {
     "tab": "euen",
@@ -453,7 +1434,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "ILEP",
-    "id": "lsa-16"
+    "id": "lsa-76"
    },
    {
     "tab": "euen",
@@ -469,7 +1450,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "ILEP",
-    "id": "lsa-17"
+    "id": "lsa-77"
    },
    {
     "tab": "euen",
@@ -486,7 +1467,7 @@
     "req": "入學分級測試",
     "tag": "ILEP",
     "href": "https://www.ilsc.com/",
-    "id": "lsa-18"
+    "id": "lsa-78"
    },
    {
     "tab": "euen",
@@ -502,7 +1483,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "ILEP",
-    "id": "lsa-19"
+    "id": "lsa-79"
    },
    {
     "tab": "euen",
@@ -518,7 +1499,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "ILEP",
-    "id": "lsa-20"
+    "id": "lsa-80"
    },
    {
     "tab": "euen",
@@ -555,7 +1536,7 @@
      "href": "https://www.ecenglish.com/en/schools/malta/"
     },
     "more": "<p>EC 馬爾他 General English 30：每週 20 堂通用英語＋10 堂專題，校方價每週 €255；2026 年 6 月 29 日至 8 月 28 日旺季每週加 €25（第三方 languagecourse.net 報價）。</p><p class=\"cd-src\">來源：languagecourse.net 2026 報價；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-22"
+    "id": "lsa-82"
    },
    {
     "tab": "euen",
@@ -569,7 +1550,7 @@
      "href": "https://www.ihmalta.com/"
     },
     "more": "<p>IH 馬爾他 2026：Lite English 每週 10 堂，淡季 €120、旺季 €185，第 13 週起每週 €100；行政費 €75（回頭生免）；旺季為 6 月 1 日至 8 月 31 日。課程可任何一天開始。</p><p class=\"cd-src\">來源：IH Malta 2026 價目；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-23"
+    "id": "lsa-83"
    },
    {
     "tab": "euen",
@@ -585,7 +1566,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-24"
+    "id": "lsa-84"
    },
    {
     "tab": "euen",
@@ -601,7 +1582,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-25"
+    "id": "lsa-85"
    },
    {
     "tab": "euen",
@@ -617,7 +1598,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-26"
+    "id": "lsa-86"
    },
    {
     "tab": "euen",
@@ -633,7 +1614,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-27"
+    "id": "lsa-87"
    },
    {
     "tab": "euen",
@@ -649,7 +1630,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-28"
+    "id": "lsa-88"
    },
    {
     "tab": "euen",
@@ -665,7 +1646,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-29"
+    "id": "lsa-89"
    },
    {
     "tab": "euen",
@@ -681,7 +1662,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-30"
+    "id": "lsa-90"
    },
    {
     "tab": "euen",
@@ -697,7 +1678,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-31"
+    "id": "lsa-91"
    },
    {
     "tab": "euen",
@@ -713,7 +1694,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "海島",
-    "id": "lsa-32"
+    "id": "lsa-92"
    },
    {
     "tab": "na",
@@ -753,7 +1734,7 @@
     "req": "入學分級測試",
     "tag": "長讀要 I-20",
     "href": "https://www.kingseducation.com/",
-    "id": "lsa-34"
+    "id": "lsa-94"
    },
    {
     "tab": "na",
@@ -770,7 +1751,7 @@
     "req": "入學分級測試",
     "tag": "長讀要 I-20",
     "href": "https://www.lsi.edu/",
-    "id": "lsa-35"
+    "id": "lsa-95"
    },
    {
     "tab": "na",
@@ -786,7 +1767,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "長讀要 I-20",
-    "id": "lsa-36"
+    "id": "lsa-96"
    },
    {
     "tab": "na",
@@ -802,7 +1783,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "長讀要 I-20",
-    "id": "lsa-37"
+    "id": "lsa-97"
    },
    {
     "tab": "na",
@@ -819,7 +1800,7 @@
     "req": "入學分級測試",
     "tag": "長讀要 I-20",
     "href": "https://www.oxfordinternational.com/",
-    "id": "lsa-38"
+    "id": "lsa-98"
    },
    {
     "tab": "na",
@@ -858,7 +1839,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-40"
+    "id": "lsa-100"
    },
    {
     "tab": "na",
@@ -874,7 +1855,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-41"
+    "id": "lsa-101"
    },
    {
     "tab": "na",
@@ -890,7 +1871,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-42"
+    "id": "lsa-102"
    },
    {
     "tab": "na",
@@ -906,7 +1887,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-43"
+    "id": "lsa-103"
    },
    {
     "tab": "na",
@@ -922,7 +1903,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-44"
+    "id": "lsa-104"
    },
    {
     "tab": "na",
@@ -938,7 +1919,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-45"
+    "id": "lsa-105"
    },
    {
     "tab": "na",
@@ -954,7 +1935,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-46"
+    "id": "lsa-106"
    },
    {
     "tab": "na",
@@ -970,7 +1951,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "英法雙語",
-    "id": "lsa-47"
+    "id": "lsa-107"
    },
    {
     "tab": "na",
@@ -1027,7 +2008,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "CRICOS",
-    "id": "lsa-50"
+    "id": "lsa-110"
    },
    {
     "tab": "oc",
@@ -1043,7 +2024,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "CRICOS",
-    "id": "lsa-51"
+    "id": "lsa-111"
    },
    {
     "tab": "oc",
@@ -1059,7 +2040,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "CRICOS",
-    "id": "lsa-52"
+    "id": "lsa-112"
    },
    {
     "tab": "oc",
@@ -1075,7 +2056,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "CRICOS",
-    "id": "lsa-53"
+    "id": "lsa-113"
    },
    {
     "tab": "oc",
@@ -1091,7 +2072,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "CRICOS",
-    "id": "lsa-54"
+    "id": "lsa-114"
    },
    {
     "tab": "oc",
@@ -1107,7 +2088,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "CRICOS",
-    "id": "lsa-55"
+    "id": "lsa-115"
    },
    {
     "tab": "oc",
@@ -1164,7 +2145,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "打工平替",
-    "id": "lsa-58"
+    "id": "lsa-118"
    },
    {
     "tab": "oc",
@@ -1180,7 +2161,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "打工平替",
-    "id": "lsa-59"
+    "id": "lsa-119"
    },
    {
     "tab": "oc",
@@ -1196,7 +2177,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "打工平替",
-    "id": "lsa-60"
+    "id": "lsa-120"
    },
    {
     "tab": "asiaen",
@@ -1236,7 +2217,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://qqeng.net/",
-    "id": "lsa-62"
+    "id": "lsa-122"
    },
    {
     "tab": "asiaen",
@@ -1253,7 +2234,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://www.cebucia.com/en/",
-    "id": "lsa-63"
+    "id": "lsa-123"
    },
    {
     "tab": "asiaen",
@@ -1270,7 +2251,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://www.smeag.com/",
-    "id": "lsa-64"
+    "id": "lsa-124"
    },
    {
     "tab": "asiaen",
@@ -1287,7 +2268,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://3d-universal.com/en/schoolintro.html",
-    "id": "lsa-65"
+    "id": "lsa-125"
    },
    {
     "tab": "asiaen",
@@ -1304,7 +2285,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://www.philinter.com",
-    "id": "lsa-66"
+    "id": "lsa-126"
    },
    {
     "tab": "asiaen",
@@ -1320,7 +2301,7 @@
     "len": "4 週起，多數週日入住",
     "req": "入學分級測試",
     "tag": "一對一",
-    "id": "lsa-67"
+    "id": "lsa-127"
    },
    {
     "tab": "asiaen",
@@ -1337,7 +2318,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://pinesacademy.com/",
-    "id": "lsa-68"
+    "id": "lsa-128"
    },
    {
     "tab": "asiaen",
@@ -1354,7 +2335,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://baguio-jic.com/",
-    "id": "lsa-69"
+    "id": "lsa-129"
    },
    {
     "tab": "asiaen",
@@ -1371,7 +2352,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://mymonol.com/",
-    "id": "lsa-70"
+    "id": "lsa-130"
    },
    {
     "tab": "asiaen",
@@ -1388,7 +2369,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://www.helpenglish.org/p/clark-campus.html",
-    "id": "lsa-71"
+    "id": "lsa-131"
    },
    {
     "tab": "asiaen",
@@ -1405,7 +2386,7 @@
     "req": "入學分級測試",
     "tag": "一對一",
     "href": "https://cipenglish.com/",
-    "id": "lsa-72"
+    "id": "lsa-132"
    },
    {
     "tab": "asiaen",
@@ -1421,7 +2402,7 @@
     "len": "4 週起，多數週日入住",
     "req": "入學分級測試",
     "tag": "一對一",
-    "id": "lsa-73"
+    "id": "lsa-133"
    },
    {
     "tab": "asiaen",
@@ -1460,7 +2441,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "平價",
-    "id": "lsa-75"
+    "id": "lsa-135"
    },
    {
     "tab": "asiaen",
@@ -1476,7 +2457,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "平價",
-    "id": "lsa-76"
+    "id": "lsa-136"
    },
    {
     "tab": "asiaen",
@@ -1492,7 +2473,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "平價",
-    "id": "lsa-77"
+    "id": "lsa-137"
    },
    {
     "tab": "asiaen",
@@ -1508,7 +2489,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "平價",
-    "id": "lsa-78"
+    "id": "lsa-138"
    },
    {
     "tab": "asiaen",
@@ -1524,7 +2505,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "平價",
-    "id": "lsa-79"
+    "id": "lsa-139"
    },
    {
     "tab": "asiaen",
@@ -1564,7 +2545,7 @@
     "req": "入學分級測試",
     "tag": "兩週起",
     "href": "https://www.lsbf.edu.sg/programmes/english-courses/weekly-general-english/",
-    "id": "lsa-81"
+    "id": "lsa-141"
    },
    {
     "tab": "asiaen",
@@ -1581,7 +2562,7 @@
     "req": "入學分級測試",
     "tag": "官方",
     "href": "https://www.britishcouncil.sg/english-courses/adults/general-english/term-5",
-    "id": "lsa-82"
+    "id": "lsa-142"
    },
    {
     "tab": "asiaen",
@@ -1598,7 +2579,7 @@
     "req": "入學分級測試",
     "tag": "含住宿",
     "href": "https://www.ef.com/wwen/campaign/ilsd/singapore/our-courses/",
-    "id": "lsa-83"
+    "id": "lsa-143"
    },
    {
     "tab": "ea",
@@ -1638,7 +2619,7 @@
     "req": "高中畢業（12年學歷）",
     "tag": "台生8人",
     "href": "https://www.kaij.jp/",
-    "id": "lsa-85"
+    "id": "lsa-145"
    },
    {
     "tab": "ea",
@@ -1655,7 +2636,7 @@
     "req": "高中畢業（12年學歷）",
     "tag": "1985年創校",
     "href": "https://www.akamonkai.ac.jp/english/",
-    "id": "lsa-86"
+    "id": "lsa-146"
    },
    {
     "tab": "ea",
@@ -1672,7 +2653,7 @@
     "req": "高中畢業（12年學歷）",
     "tag": "台生52人",
     "href": "https://www.sng.ac.jp/en/",
-    "id": "lsa-87"
+    "id": "lsa-147"
    },
    {
     "tab": "ea",
@@ -1689,7 +2670,7 @@
     "req": "高中畢業（12年學歷）",
     "tag": "1986年創校",
     "href": "https://www.arc.ac.jp/Tokyo/",
-    "id": "lsa-88"
+    "id": "lsa-148"
    },
    {
     "tab": "ea",
@@ -1706,7 +2687,7 @@
     "req": "高中畢業＋150小時",
     "tag": "1971年創校",
     "href": "https://www.technos-jpschool.com/",
-    "id": "lsa-89"
+    "id": "lsa-149"
    },
    {
     "tab": "ea",
@@ -1723,7 +2704,7 @@
     "req": "高中畢業（12年學歷）",
     "tag": "1988年創校",
     "href": "https://www.aoyama-international.com/en/institute-outline.html",
-    "id": "lsa-90"
+    "id": "lsa-150"
    },
    {
     "tab": "ea",
@@ -1739,7 +2720,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-91"
+    "id": "lsa-151"
    },
    {
     "tab": "ea",
@@ -1755,7 +2736,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-92"
+    "id": "lsa-152"
    },
    {
     "tab": "ea",
@@ -1771,7 +2752,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-93"
+    "id": "lsa-153"
    },
    {
     "tab": "ea",
@@ -1787,7 +2768,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-94"
+    "id": "lsa-154"
    },
    {
     "tab": "ea",
@@ -1827,7 +2808,7 @@
     "req": "高中畢業；D-4 簽證",
     "tag": "語學堂",
     "href": "https://www.yskli.com/",
-    "id": "lsa-96"
+    "id": "lsa-156"
    },
    {
     "tab": "ea",
@@ -1844,7 +2825,7 @@
     "req": "高中畢業；D-4 簽證",
     "tag": "語學堂",
     "href": "https://klec.sogang.ac.kr/",
-    "id": "lsa-97"
+    "id": "lsa-157"
    },
    {
     "tab": "ea",
@@ -1861,7 +2842,7 @@
     "req": "高中畢業；D-4 簽證",
     "tag": "語學堂",
     "href": "https://klc.korea.ac.kr/klckor/index.do",
-    "id": "lsa-98"
+    "id": "lsa-158"
    },
    {
     "tab": "ea",
@@ -1878,7 +2859,7 @@
     "req": "高中畢業；D-4 簽證",
     "tag": "語學堂",
     "href": "https://myr.ewha.ac.kr/elc_en/intensive/curriculum.do",
-    "id": "lsa-99"
+    "id": "lsa-159"
    },
    {
     "tab": "ea",
@@ -1895,7 +2876,7 @@
     "req": "高中畢業；D-4 簽證",
     "tag": "語學堂",
     "href": "https://iie.hanyang.ac.kr/",
-    "id": "lsa-100"
+    "id": "lsa-160"
    },
    {
     "tab": "ea",
@@ -1911,7 +2892,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-101"
+    "id": "lsa-161"
    },
    {
     "tab": "ea",
@@ -1927,7 +2908,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-102"
+    "id": "lsa-162"
    },
    {
     "tab": "ea",
@@ -1943,7 +2924,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-103"
+    "id": "lsa-163"
    },
    {
     "tab": "ea",
@@ -1959,7 +2940,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "短期可讀",
-    "id": "lsa-104"
+    "id": "lsa-164"
    },
    {
     "tab": "frde",
@@ -1996,7 +2977,7 @@
      "href": "https://www.accord-langues.com/"
     },
     "more": "<p>Accord 法語學校密集課程 A：每週 26 堂（20 小時），1–4 週每週 €445；下午半密集班每週 15 小時 €290（第三方 languagecourse.net 價目文件）。</p><p class=\"cd-src\">來源：languagecourse.net 價目文件（第三方）；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-106"
+    "id": "lsa-166"
    },
    {
     "tab": "frde",
@@ -2010,7 +2991,7 @@
      "href": "https://www.cavilam.com/"
     },
     "more": "<p>CAVILAM 法語聯盟 2026：每週一開課（零基礎另有指定日期）；暑期 6 月 29 日至 8 月 28 日每週 23 小時 €431；所有課程註冊費 €98；合作學生公寓單人套房少於 7 晚每晚 €36 起。</p><p class=\"cd-src\">來源：CAVILAM 2026 價目表；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-107"
+    "id": "lsa-167"
    },
    {
     "tab": "frde",
@@ -2024,7 +3005,7 @@
      "href": "https://www.ila-france.com/"
     },
     "more": "<p>ILA 2026 價目：Standard + Professional French（每週 20 堂＋8 堂、每班最多 5 人的專業法語）每週 €350；French Course 50+ 每週 €480，最長 2 週。</p><p class=\"cd-src\">來源：ILA 2026 價目表；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-108"
+    "id": "lsa-168"
    },
    {
     "tab": "frde",
@@ -2040,7 +3021,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-109"
+    "id": "lsa-169"
    },
    {
     "tab": "frde",
@@ -2056,7 +3037,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-110"
+    "id": "lsa-170"
    },
    {
     "tab": "frde",
@@ -2072,7 +3053,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-111"
+    "id": "lsa-171"
    },
    {
     "tab": "frde",
@@ -2088,7 +3069,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-112"
+    "id": "lsa-172"
    },
    {
     "tab": "frde",
@@ -2104,7 +3085,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-113"
+    "id": "lsa-173"
    },
    {
     "tab": "frde",
@@ -2120,7 +3101,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-114"
+    "id": "lsa-174"
    },
    {
     "tab": "frde",
@@ -2136,7 +3117,7 @@
     "len": "1 週起（Actilangue 最少 2 週）",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-115"
+    "id": "lsa-175"
    },
    {
     "tab": "frde",
@@ -2152,7 +3133,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-116"
+    "id": "lsa-176"
    },
    {
     "tab": "frde",
@@ -2168,7 +3149,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "零基礎看開班日",
-    "id": "lsa-117"
+    "id": "lsa-177"
    },
    {
     "tab": "frde",
@@ -2205,7 +3186,7 @@
      "href": "https://www.goethe.de/ins/de/en/ort/ber/ikl.html"
     },
     "more": "<p>柏林歌德學院兩週密集課：每週 25 堂（每堂 45 分鐘），每班最多 16 人，€699 起，第二期起減 €50；夏季每期加價 €50–80。</p><p class=\"cd-src\">來源：歌德學院柏林官網；2026 課程日曆；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-119"
+    "id": "lsa-179"
    },
    {
     "tab": "frde",
@@ -2219,7 +3200,7 @@
      "href": "https://goethe.de/ins/de/en/ort/mue/ikm.html"
     },
     "more": "<p>慕尼黑歌德學院密集德語：1 期 €699 起、2 期 €1,348 起、3 期 €1,997 起；18–23 歲「Intensive German Course Plus」兩週含住宿、早午餐與文化活動 €2,789。</p><p class=\"cd-src\">來源：歌德學院慕尼黑官網；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-120"
+    "id": "lsa-180"
    },
    {
     "tab": "frde",
@@ -2236,7 +3217,7 @@
     "req": "入學分級測試",
     "tag": "每週開班",
     "href": "https://www.gls-german-courses.de/",
-    "id": "lsa-121"
+    "id": "lsa-181"
    },
    {
     "tab": "frde",
@@ -2253,7 +3234,7 @@
     "req": "入學分級測試",
     "tag": "每週開班",
     "href": "https://www.did.de/",
-    "id": "lsa-122"
+    "id": "lsa-182"
    },
    {
     "tab": "frde",
@@ -2270,7 +3251,7 @@
     "req": "入學分級測試",
     "tag": "每週開班",
     "href": "https://www.alpadia.com/",
-    "id": "lsa-123"
+    "id": "lsa-183"
    },
    {
     "tab": "frde",
@@ -2286,7 +3267,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "每週開班",
-    "id": "lsa-124"
+    "id": "lsa-184"
    },
    {
     "tab": "frde",
@@ -2302,7 +3283,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "每週開班",
-    "id": "lsa-125"
+    "id": "lsa-185"
    },
    {
     "tab": "frde",
@@ -2318,7 +3299,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "每週開班",
-    "id": "lsa-126"
+    "id": "lsa-186"
    },
    {
     "tab": "seu",
@@ -2355,7 +3336,7 @@
      "href": "https://www.donquijote.org/"
     },
     "more": "<p>唐吉訶德西語學校價目：Intensive Spanish 20（每週 20 堂團體課）1 週起每週 €245；可在西班牙 11 個校區之間組合就讀。</p><p class=\"cd-src\">來源：don Quijote 價目表；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-128"
+    "id": "lsa-188"
    },
    {
     "tab": "seu",
@@ -2371,7 +3352,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-129"
+    "id": "lsa-189"
    },
    {
     "tab": "seu",
@@ -2387,7 +3368,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-130"
+    "id": "lsa-190"
    },
    {
     "tab": "seu",
@@ -2403,7 +3384,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-131"
+    "id": "lsa-191"
    },
    {
     "tab": "seu",
@@ -2419,7 +3400,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-132"
+    "id": "lsa-192"
    },
    {
     "tab": "seu",
@@ -2435,7 +3416,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-133"
+    "id": "lsa-193"
    },
    {
     "tab": "seu",
@@ -2451,7 +3432,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-134"
+    "id": "lsa-194"
    },
    {
     "tab": "seu",
@@ -2467,7 +3448,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-135"
+    "id": "lsa-195"
    },
    {
     "tab": "seu",
@@ -2483,7 +3464,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "西語",
-    "id": "lsa-136"
+    "id": "lsa-196"
    },
    {
     "tab": "seu",
@@ -2520,7 +3501,7 @@
      "href": "https://www.scuolaleonardo.com/Italian-language-prices.html"
     },
     "more": "<p>達文西語言學校密集課程每週 20 堂：1 週 €250、2 週 €440、4 週 €880；「義大利遊學」可在佛羅倫斯、米蘭、羅馬、杜林、維亞雷焦各讀至少一週；註冊費 €80。</p><p class=\"cd-src\">來源：Scuola Leonardo da Vinci 價目頁；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-138"
+    "id": "lsa-198"
    },
    {
     "tab": "seu",
@@ -2536,7 +3517,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "義語",
-    "id": "lsa-139"
+    "id": "lsa-199"
    },
    {
     "tab": "seu",
@@ -2552,7 +3533,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "義語",
-    "id": "lsa-140"
+    "id": "lsa-200"
    },
    {
     "tab": "seu",
@@ -2568,7 +3549,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "義語",
-    "id": "lsa-141"
+    "id": "lsa-201"
    },
    {
     "tab": "seu",
@@ -2584,7 +3565,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "義語",
-    "id": "lsa-142"
+    "id": "lsa-202"
    },
    {
     "tab": "seu",
@@ -2600,7 +3581,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "義語",
-    "id": "lsa-143"
+    "id": "lsa-203"
    },
    {
     "tab": "seu",
@@ -2616,7 +3597,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "義語",
-    "id": "lsa-144"
+    "id": "lsa-204"
    },
    {
     "tab": "seu",
@@ -2632,7 +3613,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "義語",
-    "id": "lsa-145"
+    "id": "lsa-205"
    },
    {
     "tab": "seu",
@@ -2671,7 +3652,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "葡語",
-    "id": "lsa-147"
+    "id": "lsa-207"
    },
    {
     "tab": "seu",
@@ -2687,7 +3668,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "葡語",
-    "id": "lsa-148"
+    "id": "lsa-208"
    },
    {
     "tab": "seu",
@@ -2703,7 +3684,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "葡語",
-    "id": "lsa-149"
+    "id": "lsa-209"
    },
    {
     "tab": "seu",
@@ -2719,7 +3700,7 @@
     "len": "1 週起，多數每週一開課",
     "req": "入學分級測試",
     "tag": "葡語",
-    "id": "lsa-150"
+    "id": "lsa-210"
    },
    {
     "tab": "short",
@@ -2761,7 +3742,7 @@
       "tag": "遊學須知"
      }
     ],
-    "id": "lsa-151"
+    "id": "lsa-211"
    },
    {
     "tab": "short",
@@ -2771,7 +3752,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩週到一個月值不值得 <i>Is 2–4 weeks worth it</i></span><span class=\"ap-v tbd\">看目標</span></p><p class=\"ap-en\">Short-term language trip</p><div class=\"ap-tags\"><span>口說變敢講</span><span>結交朋友</span><span>不會突飛猛進</span></div><div class=\"ap-g\"><b>老實說</b><dl><dt>能得到</dt><dd class=ap-yes>敢開口、聽力適應、國際朋友</dd><dt>別期待</dt><dd class=ap-no>程度跳一級、考出證照</dd><dt>最划算</dt><dd class=ap-tbd>3–4 週，第一週適應、後面才進步</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>當成「有上課的深度旅行」就很值；想拚檢定分數，一個月不夠。</p>",
     "chips": [],
     "more": "<p>多數語校以每週 20–30 堂、每週一開班計；兩週至一個月的短期課程以口說與生活應用為主，語言等級的提升通常需更長時間。例如歌德學院建議，每個語言等級需修讀多期兩週或三週密集課程。</p><p class=\"cd-src\">來源：歌德學院德國課程說明；各校課程頁；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-152"
+    "id": "lsa-212"
    },
    {
     "tab": "short",
@@ -2781,7 +3762,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一個月總預算 <i>Budget for one month</i></span><span class=\"ap-v tbd\">抓 15 萬內</span></p><p class=\"ap-en\">Course + stay + flight</p><div class=\"ap-tags\"><span>學費</span><span>住宿</span><span>機票</span></div><div class=\"ap-g\"><b>估算（一個月）</b><dl><dt>學費</dt><dd class=ap-fee>€880–1,800 起（看國家城市）</dd><dt>住宿</dt><dd class=ap-fee>€1,000–1,800（寄宿或公寓）</dd><dt>另計</dt><dd>機票、生活費、保險</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>馬爾他、西班牙、義大利最省；倫敦、巴黎、都柏林最貴。</p>",
     "chips": [],
     "more": "<p>學費參考本頁各校 2026 價目：如義大利達文西語言學校 4 週 €880、唐吉訶德西語 Intensive 20 每週 €245；住宿以各校住宿價目為準，暑假多有旺季加價。以上為估算，看城市與生活方式。</p><p class=\"cd-src\">來源：各校 2026 價目表（估算）；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-153"
+    "id": "lsa-213"
    },
    {
     "tab": "short",
@@ -2795,7 +3776,7 @@
      "href": "https://www.gov.uk/eta"
     },
     "more": "<p>英國電子旅行許可（ETA）：持載有身分證字號之台灣護照者可申請，費用 £20（2026 年 4 月 8 日起，原 £16），有效 2 年或至護照到期，每次最長停留 6 個月，建議出發前至少 3 個工作天申請。</p><p class=\"cd-src\">來源：英國政府 ETA 說明；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-154"
+    "id": "lsa-214"
    },
    {
     "tab": "short",
@@ -2809,7 +3790,7 @@
      "href": "https://travel-europe.europa.eu/etias_en"
     },
     "more": "<p>歐盟官方表示 ETIAS 目前尚未運作，不收申請；啟用日期將提前數月公布，啟用後有至少六個月過渡期。費用為 €20（18–70 歲）。</p><p class=\"cd-src\">來源：歐盟 ETIAS 官網；馬爾他資料保護局 2026 資訊包；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-155"
+    "id": "lsa-215"
    },
    {
     "tab": "short",
@@ -2819,7 +3800,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大陸護照與港澳 <i>Mainland / HK passport</i></span><span class=\"ap-v tbd\">看護照</span></p><p class=\"ap-en\">Visa rules differ</p><div class=\"ap-tags\"><span>大陸要申根簽</span><span>香港特區護照免簽</span><span>英國另辦</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>大陸護照</dt><dd class=ap-tbd>須辦申根短期簽證、英國訪客簽證</dd><dt>香港特區護照</dt><dd class=ap-yes>申根、英國短期免簽（英國須電子許可）</dd><dt>提醒</dt><dd>以各國使館最新公布為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>大陸同學至少提前兩個月辦簽證，學校錄取信和住宿證明都要準備。</p>",
     "chips": [],
     "more": "<p>持中國大陸護照前往申根區或英國短期遊學須事先申請簽證；香港特區護照持有人可免簽短期入境申根區，前往英國須電子旅行許可。各國規定以使領館最新公布為準。</p><p class=\"cd-src\">來源：各國使領館（以官方為準）；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-156"
+    "id": "lsa-216"
    },
    {
     "tab": "short",
@@ -2829,7 +3810,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寄宿家庭還是公寓 <i>Homestay or residence</i></span><span class=\"ap-v tbd\">看目的</span></p><p class=\"ap-en\">Accommodation</p><div class=\"ap-tags\"><span>寄宿練口說</span><span>公寓自由</span><span>旺季加價</span></div><div class=\"ap-g\"><b>比較</b><dl><dt>寄宿家庭</dt><dd class=ap-yes>多練口說、含早晚餐</dd><dt>學生公寓</dt><dd class=ap-yes>自由、交朋友</dd><dt>注意</dt><dd>暑假旺季加價，提早訂</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想練口說住寄宿家庭；想自由自在住公寓。</p>",
     "chips": [],
     "more": "<p>多數語校提供寄宿家庭與學生公寓兩類住宿；暑假多有旺季附加費。例如 Atlas 都柏林 12 週以上課程及住宿不收夏季附加費。</p><p class=\"cd-src\">來源：各校住宿價目；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-157"
+    "id": "lsa-217"
    },
    {
     "tab": "short",
@@ -2839,7 +3820,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">零基礎可以去嗎 <i>Total beginner</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Beginners</p><div class=\"ap-tags\"><span>英語沒問題</span><span>小語種看開班日</span><span>先學一點</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>英語</dt><dd class=ap-yes>各程度都有班</dd><dt>法德西義</dt><dd class=ap-tbd>零基礎多有指定開班日</dd><dt>建議</dt><dd>出發前先學一兩個月基礎</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>小語種零基礎要配合學校的開班日期，別隨便挑一週就訂機票。</p>",
     "chips": [],
     "more": "<p>CAVILAM、達文西語言學校等對零基礎學生設有指定開班日，其他程度每週一開課。</p><p class=\"cd-src\">來源：各校課程頁；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-158"
+    "id": "lsa-218"
    },
    {
     "tab": "short",
@@ -2849,7 +3830,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">什麼時候去最好 <i>Best time</i></span><span class=\"ap-v tbd\">避開暑假</span></p><p class=\"ap-en\">Season</p><div class=\"ap-tags\"><span>暑假最貴</span><span>春秋最划算</span><span>寒假可考慮</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>6–8 月</dt><dd class=ap-tbd>最熱鬧但最貴，學費住宿都加價</dd><dt>4–5、9–10 月</dt><dd class=ap-yes>天氣好、價格回落</dd><dt>12 月</dt><dd>部分學校有聖誕節特別課程</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>時間彈性就選春秋，同樣預算能多讀一週。</p>",
     "chips": [],
     "more": "<p>多數語校 6 月至 8 月為旺季並加收附加費，例如 EC 馬爾他旺季每週加 €25、IH 馬爾他旺季價明顯較高；唐吉訶德 2026 年 12 月另開聖誕課程。</p><p class=\"cd-src\">來源：各校價目；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-159"
+    "id": "lsa-219"
    },
    {
     "tab": "short",
@@ -2859,7 +3840,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費選校評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free</p><div class=\"ap-tags\"><span>定語言</span><span>排城市</span><span>算預算</span></div><div class=\"ap-g\"><b>內容</b><dl><dt>評估</dt><dd>目標、程度、預算、時間</dd><dt>交付</dt><dd>3 所語校＋住宿建議＋總預算</dd><dt>費用</dt><dd class=ap-yes>免費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>把想去的時間、語言和預算私訊給我們，先免費排一份方案。</p>",
     "chips": [],
     "more": "<p>OTC 依目標、語言程度、預算與出發時間列出建議語校與住宿，不收費。</p><p class=\"cd-src\">來源：OTC 服務說明；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-160"
+    "id": "lsa-220"
    },
    {
     "tab": "short",
@@ -2869,7 +3850,7 @@
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">語校代辦報名 <i>Enrolment service</i></span><span class=\"ap-v ok\">多數免費</span></p><p class=\"ap-en\">Commission schools free</p><div class=\"ap-tags\"><span>報名</span><span>住宿</span><span>接機</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>合作語校</dt><dd class=ap-yes>免代辦費（學校付佣金）</dd><dt>包含</dt><dd>選課、報名、住宿、接機、行前</dd><dt>不含</dt><dd>學費、住宿費、機票、保險</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>合作語校不收你代辦費，價格跟自己報一樣甚至更省。</p>",
     "chips": [],
     "more": "<p>OTC 經官方合作渠道代辦語校報名，合作院校由學校支付佣金，學生不需付代辦費；非合作學校逐校確認。</p><p class=\"cd-src\">來源：OTC 服務說明；核對日期 2026-12-15。以官方最新公布為準。</p>",
-    "id": "lsa-161"
+    "id": "lsa-221"
    }
   ],
   "heroTabs": [
