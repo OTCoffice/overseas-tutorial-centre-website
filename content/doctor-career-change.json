@@ -2,7 +2,7 @@
  "slug": "doctor-career-change",
  "name": "醫生轉行",
  "sub": "醫學背景轉行讀碩士・公共衛生、健康數據、轉碼、商科｜英國、香港院校",
- "summary": "醫生想轉行，沒有相關經歷和學歷怎麼辦？本頁整理五條轉行碩士路線，以及倫衛、帝國理工、港大等 10 個課程的學費和入學要求。",
+ "summary": "醫學背景的國內臨床、醫療器械、臨床研究、海外執業及轉行碩士路線。比較十個英港碩士課程的要求和學費。",
  "audience": "臨床醫學背景、想轉到非臨床行業（公共衛生、醫療數據、科技、商科）的醫生和醫學生。",
  "items": [
   [
@@ -33,9 +33,9 @@
  "socialImageVersion": "v=20261212-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "socialImageSource": "share-only",
- "intro": "醫生轉行最難的是「沒相關經歷、沒相關學歷」。最省力的做法是讀一個一年制碩士換賽道：公共衛生和健康數據能把醫學背景變成優勢；英國的轉碼碩士和管理碩士則專門收「完全不相關」的本科。本頁先比五條路線，再列英國、香港具體課程，右上角為 QS 2027 世界大學綜合排名，學費取自官網並註明年份，第三方數字另行註明。",
+ "intro": "醫學背景不必只走醫院臨床，也不必為了轉行立即讀昂貴的海外碩士。先比較臨床執業、非臨床就業和進修三類選擇，再按個人興趣、經濟條件與資格決定。本頁列出五條轉行碩士路線及英港十個課程，學費標明年份，第三方數字另行註明；QS 為 2027 世界大學綜合排名。",
  "cards": [
   [
    "轉行方向",
@@ -324,7 +324,7 @@
    }
   ]
  ],
- "summaryZh": "雅思不夠想去澳洲讀大學？本頁收錄悉尼大學、昆士蘭大學、墨爾本大學等 14 所澳洲大學直升語言班，比較週數、學費和入學分數，並講清 36 週長班值不值得讀。",
+ "summaryZh": "麻醉學、臨床醫學等醫學背景的職涯規劃：比較國內臨床、醫療器械、臨床研究、海外醫師註冊與公衛、健康數據、管理等碩士路線，列英港院校要求及學費。",
  "dir": {
   "tabs": [
    "轉行方向",
@@ -377,5 +377,6 @@
    "/zh/services/categories/study/",
    "留學申請"
   ]
- ]
+ ],
+ "anaesthesiaHtml": "<section class=\"cv-intro\" id=\"anaesthesia-careers\"><h2>麻醉學本科出路</h2><p>若希望儘早經濟獨立，先了解本科畢業即可申請的職位，再決定是否投入規培、考研或海外進修。以下為職涯方向，不是錄取、執業或就業保證。</p><h3>國內臨床</h3><p>按《醫師資格考試報名資格規定（2014版）》，五年及以上學制的麻醉學本科可作為報考臨床類別執業醫師資格考試的學歷依據。另須符合當年試用期、報名及註冊要求。麻醉科、疼痛科等崗位的規培、學歷及招聘條件因醫院而異，不能只用本科專業推定可獨立執業。<a href=\"https://www.gov.cn/gongbao/content/2014/content_2717376.htm\">官方報考資格 ↗</a></p><h3>醫療器械與臨床研究</h3><ul><li>醫療器械：查麻醉機、監護儀、呼吸設備的臨床應用專員、產品專員、培訓或技術支持崗位。準備設備原理、臨床流程、英語及溝通能力。<a href=\"https://www.mindray.com/cn/contact/join-us\">邁瑞官方招聘入口 ↗</a></li><li>臨床研究：比較臨床試驗助理（CTA）、研究協調員（CRC）及監查員（CRA）等崗位。熟悉 GCP、研究文件、數據整理與英語；CRA 常要求相關經驗，可先查初級職位。<a href=\"https://jobs.iqvia.com/\">IQVIA 官方職位入口 ↗</a></li></ul><p>上述為可搜尋的職位名稱及準備方向，並非確認有空缺、接受所有麻醉學本科或保證薪資。實際要求以每份招聘公告為準。</p><h3>海外醫師執業</h3><ul><li>英國：先由 GMC 確認具體院校及醫學學位是否可接受，再查英語、PLAB 或其他適用註冊途徑及實習要求；專科麻醉訓練及專科註冊另計。<a href=\"https://gmc-uk.org/registration-and-licensing/join-our-registers/before-you-apply-guide-for-doctors/acceptable-overseas-qualifications-for-doctors/when-and-how-to-check-your-pmq-is-acceptable\">GMC 學歷核查 ↗</a></li><li>澳洲：比較 Standard、Competent Authority、Specialist 等適用註冊途徑；未完成專科訓練者不能僅憑麻醉學本科走專科醫師路線。<a href=\"https://www.medicalboard.gov.au/Registration/International-Medical-Graduates\">Medical Board 官方途徑 ↗</a></li><li>美國：先核查醫學院及學位是否符合 ECFMG 認證要求，再查 USMLE、認證、住院醫師培訓申請及州執照要求。<a href=\"https://www.ecfmg.org/certification/\">ECFMG 官方認證說明 ↗</a></li></ul><p>海外臨床執業須按個人學歷、實習、語言、考試及當地註冊要求另行評估；一般公衛或管理碩士不能替代醫師註冊。核對日期：2026-12-15。</p><h3>低成本準備</h3><p>在讀期間可先完成學業、保留臨床資格路線，利用假期接觸醫療器械或臨床研究實習，練習英文、Excel、基礎統計和研究文獻閱讀。已有收入或獎學金方案後，再評估下方公衛、健康數據或管理碩士的學費與機會成本。</p></section>"
 }
