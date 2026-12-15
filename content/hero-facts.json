@@ -4173,11 +4173,77 @@
   {"tab": "服務內容", "label": "", "value": "服務內容", "note": "免費評估、代辦費", "count": "2 項"}
  ],
  "/zh/services/doctor-career-change": [
-  {"tab": "轉行方向", "label": "", "value": "轉行方向", "note": "公衛、數據、轉碼、商科", "count": "5 項"},
-  {"tab": "英國碩士", "label": "", "value": "英國碩士", "note": "倫衛、帝國、UCL、華威", "count": "7 項"},
-  {"tab": "香港碩士", "label": "", "value": "香港碩士", "note": "港大、中大、城大", "count": "3 項"},
-  {"tab": "服務內容", "label": "", "value": "服務內容", "note": "免費評估、代辦費", "count": "2 項"}
- ],
+    {
+      "tab": "轉行方向",
+      "label": "",
+      "value": "轉行方向",
+      "note": "五條路先選",
+      "count": "5 項"
+    },
+    {
+      "tab": "英國碩士",
+      "label": "",
+      "value": "英國碩士",
+      "note": "公衛、數據、臨床研究、藥物",
+      "count": "13 項"
+    },
+    {
+      "tab": "香港碩士",
+      "label": "",
+      "value": "香港碩士",
+      "note": "公衛、臨床研究、藥物研發",
+      "count": "7 項"
+    },
+    {
+      "tab": "新加坡",
+      "label": "",
+      "value": "新加坡",
+      "note": "公衛、生醫資訊、藥理",
+      "count": "6 項"
+    },
+    {
+      "tab": "澳洲紐西蘭",
+      "label": "",
+      "value": "澳洲紐西蘭",
+      "note": "臨床研究、公衛、統計",
+      "count": "9 項"
+    },
+    {
+      "tab": "北美碩士",
+      "label": "",
+      "value": "北美碩士",
+      "note": "加拿大、美國",
+      "count": "10 項"
+    },
+    {
+      "tab": "歐洲碩士",
+      "label": "",
+      "value": "歐洲碩士",
+      "note": "荷蘭、德國、瑞典、愛爾蘭",
+      "count": "7 項"
+    },
+    {
+      "tab": "日本碩士",
+      "label": "",
+      "value": "日本碩士",
+      "note": "公衛、全球健康",
+      "count": "4 項"
+    },
+    {
+      "tab": "台灣碩士",
+      "label": "",
+      "value": "台灣碩士",
+      "note": "公衛、生醫資訊、臨床研究",
+      "count": "4 項"
+    },
+    {
+      "tab": "服務內容",
+      "label": "",
+      "value": "服務內容",
+      "note": "免費評估、代辦費",
+      "count": "2 項"
+    }
+  ],
  "/zh/services/australia-university-english": [
   {"tab": "悉尼院校", "label": "", "value": "悉尼院校", "note": "悉大、新大、科大、麥大", "count": "4 項"},
   {"tab": "墨爾本校", "label": "", "value": "墨爾本校", "note": "墨大、莫大、皇理、迪肯", "count": "4 項"},
