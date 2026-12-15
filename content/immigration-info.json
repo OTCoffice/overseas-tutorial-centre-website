@@ -809,6 +809,27 @@
       {
         "tab": "asia",
         "region": "日本",
+        "badge": "在留手續",
+        "title": "日本簽證",
+        "chips": [
+          "申請取次",
+          "永住歸化",
+          "新規費"
+        ],
+        "desc": "在日更新、變更、家屬、經管與永住歸化；2026 年 10 月起規費按許可年限收，永住 20 萬日圓。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/01_00644.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-visa/"
+        },
+        "group": "east-asia"
+      },
+      {
+        "tab": "asia",
+        "region": "日本",
         "badge": "留學轉工",
         "title": "轉技人國",
         "chips": [

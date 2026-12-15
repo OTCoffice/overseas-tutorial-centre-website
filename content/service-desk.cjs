@@ -112,7 +112,7 @@ const groups=[
       ["推薦信","/zh/services/recommendation-letters/","按推薦人口吻起草，一頁約四五百字；推薦人審閱同意後簽名或自行提交，港碩、英碩、美碩要求。"],
       ["學信報告","/zh/services/chsi-report-guide/","港碩、港本材料：學籍、學歷、學位與成績驗證辦理指南。"],
       ["學歷認證","/zh/services/credential-evaluation-document-coordination/","WES 等學歷評估文件、原校重送與收件跟進。"],
-      ["課程描述","/zh/services/course-description/","中英雙語課綱、課程描述、各國要求、學分對照及逐科報價。"]
+      ["課程描述","課程描述","中英雙語課綱、課程描述、各國要求、學分對照及逐科報價。"]
     ]],
     ["study-exchange","短期遊學",[
       ["語校聯盟","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
@@ -136,9 +136,10 @@ const groups=[
       ["英國學簽","/zh/services/uk-student-visa/","CAS 核對、資金證明 28 天、TB 檢測、網申填表及遞簽陪跑。"],
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
-      ["澳洲陪讀","/zh/services/australia-family-study/","澳洲低齡留學、590陪讀、父母工簽及全家移居路線。"],
+      ["澳洲陪讀","澳洲陪讀","澳洲低齡留學、590陪讀、父母工簽及全家移居路線。"],
       ["英國申根","/zh/services/uk-schengen-visa/","在英國辦法國等申根簽證：材料清單、機票訂位、€90 簽證費。"],
       ["學簽資金","/zh/services/australia-student-visa-funds/","學生簽證 500：資金金額、親屬出資、存款流水與證明材料。"],
+      ["日本簽證","/zh/services/japan-visa/","在日更新、變更、家屬、經管、永住歸化；申請取次行政書士與 2026 新規費。"],
       ["轉技人國","/zh/services/japan-gijinkoku-change/","日本留學轉技人國：審查天數、特例期間、文件與手數料。"],
       ["求職簽證","/zh/services/graduate-job-search-visas/","英國 HPI、荷蘭求職年與日本 J-Find：學歷資格、期限及申請準備。"],
       ["獅城工簽","/zh/services/singapore-work-pass-support/","EP、S Pass、雇主條件、薪資門檻及申請流程。"],
