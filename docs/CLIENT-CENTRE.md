@@ -43,3 +43,7 @@
 ## 八步學生申請工作台
 
 2026-11-17 擴充至八步流程與 11 組申請資料。詳細參考、收費來源、六幣匯率及驗收範圍見 [CLIENT-WORKFLOW-REFERENCE.md](CLIENT-WORKFLOW-REFERENCE.md)。提交 OTC 核對只建立內部審核待辦，不能視為對外遞交。收費表保留個別報價及免費適用條件，沒有直接收款功能。
+
+## 作品集輔導（2026-12-16）
+
+頁面 `/client-portal/portfolio/`，後端 `lib/portfolio-coach.cjs`，接口 `/api/client-portfolio/`（經 `api/study-helper.js`）。選題助手每人每日 3 次，結果即時可見；作品點評每人共 3 次、每次最多 6 張圖，系統初評後須由管理員在同頁「老師後台」發布，客戶才看得到。密鑰沿用 `OTC_TRAINING_OPENAI_KEY`／`OPENAI_API_KEY`，模型可用 `OTC_PORTFOLIO_MODEL` 指定（須支援圖片）。資料表 `otc_portfolio_items` 首次使用時自動建立；客戶刪除記錄會清除內容與圖片。測試：`PGLITE=<pglite 路徑> node --test tests/portfolio-coach.test.mjs`。

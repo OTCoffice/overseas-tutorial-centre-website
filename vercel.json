@@ -137,6 +137,14 @@
       "destination": "/api/study-helper?diagnostic=1"
     },
     {
+      "source": "/api/client-portfolio/",
+      "destination": "/api/study-helper/?portfolio=1"
+    },
+    {
+      "source": "/api/client-portfolio",
+      "destination": "/api/study-helper?portfolio=1"
+    },
+    {
       "source": "/api/client-training/",
       "destination": "/api/study-helper/?training=1"
     },

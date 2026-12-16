@@ -1,0 +1,11 @@
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:12px 0}
+input:not([type=checkbox]):not([type=file]){font:inherit;width:100%;padding:8px;border:1px solid #9ca7b3;border-radius:4px;background:#fff;color:inherit}
+input:focus-visible,summary:focus-visible{outline:3px solid #ad7641;outline-offset:2px}
+section>label{margin:12px 0}select{width:100%}
+label.check{display:flex;gap:8px;align-items:flex-start;margin:12px 0}label.check input{margin-top:.3em}
+.topic{border:1px solid #dedacf;border-left:3px solid #bf9a54;padding:12px 14px;margin:12px 0}
+.topic h3{margin:0 0 4px;font-size:1.05rem}.topic .q{margin:0 0 8px;color:#74333a;font-weight:600}
+dl.facts{display:grid;grid-template-columns:5.5em 1fr;gap:6px 10px;margin:8px 0}dl.facts dt{color:#5b6675;font-size:.9rem}dl.facts dd{margin:0;overflow-wrap:anywhere}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.thumbs figure{margin:0;width:104px;font-size:.8rem;text-align:center}
+.thumbs img{width:104px;height:104px;object-fit:cover;border:1px solid #dedacf;display:block}.thumbs button{font-size:.8rem;padding:3px 8px;margin-top:4px}
+.item h3{margin:12px 0 4px;font-size:1rem}.item p{overflow-wrap:anywhere}.item ol,.item ul{padding-left:1.3em;margin:4px 0}
