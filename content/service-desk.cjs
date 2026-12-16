@@ -209,7 +209,7 @@ const groups=[
       ["國際項目","/zh/services/international-application-support/","CV、PS、資格認證資料、填表及申請跟進；人民幣 ¥2,800 起。"],
       ["求職輔導","/zh/services/english-cv-interview-support/","英文CV、面試準備，及留學轉職、英國工簽、澳洲482等出海路徑；先報價，後付款。"],
       ["研究助理","/zh/services/research-assistant-interview/","本科生研究助理面試：找機會、套磁郵件、讀論文準備、常見問題與反問老師。"],
-      ["日本暑研","/zh/services/japan-summer-research/","本科生暑假到日本實驗室：東大理學院暑期研究（12 月 25 日截止，有獎學金、免住宿）、柏校區暑期實習、沖繩科技大學研究實習、自費選擇。"],
+      ["日本暑研","/zh/services/japan-summer-research/","40 個暑期研究項目：東大、京大、慶應、遺傳所、理研、沖繩及歐洲同類，逐項列截止日、資助與報名費。"],
       ["英國管培","/zh/services/uk-graduate-schemes/","英國畢業生計劃：招人標準、網申測評、評估中心與工簽擔保。"],
       ["澳洲求職","/zh/australia-job-search-coaching/","求職方向、履歷、面試與入職準備。"],
       ["日本就業","/zh/services/japan-employment-preparation/","特定技能方向、日語、考試、預算與面試。"],
