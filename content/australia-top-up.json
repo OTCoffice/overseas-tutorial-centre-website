@@ -1,23 +1,27 @@
 {
   "path": "/zh/services/australia-top-up/",
-  "titleZh": "澳洲升本｜大專插讀學士、學分減免與私立學院",
-  "summaryZh": "三年制大專到澳洲讀本科：悉尼、麥覺理、RMIT、迪肯、格里菲斯等大學及卡普蘭、霍姆斯等私立學院可減多少學分，按商科、IT、設計等專業比較；OTC 免費代辦。",
-  "shareImageZh": "/assets/social/australia-top-up-share-20261204.png",
-  "socialImageVersion": "v=20261204",
+  "titleZh": "澳洲升本｜內地本科轉澳洲、大專插讀學士、學分減免與兩年預算",
+  "summaryZh": "內地本科大一、大二轉澳洲，或三年制大專升讀澳洲學士：能減多少學分、前 100 院校學費、兩年預算與畢業工簽；OTC 免費代辦。",
+  "shareImageZh": "/assets/social/australia-top-up-share-20261216.png",
+  "socialImageVersion": "v=20261216-us-style",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "updated": "2026-12-04",
+  "updated": "2026-12-16",
   "route": "/zh/services/australia-top-up",
   "file": "zh/services/australia-top-up/index.html",
   "directory": {
     "title": "澳洲升本",
-    "subtitle": "三年制大專到澳洲讀本科：大學及私立學院可減多少學分、插大二或大三、校方上限與設計類實例；附官方說明與中文詳情。",
+    "subtitle": "內地本科在讀轉澳洲、三年制大專升本：能減多少學分、兩年要多少錢、前 100 院校學費；附官方說明與中文詳情。",
     "searchPlaceholder": "大學、專業、學分",
     "tipLabel": "先看這裡",
-    "tip": "澳洲沒有統一的「專升本」，各校按成績單和課程大綱評估學分（advanced standing）。卡上數字取自各校官方政策或先例，核對日期 2026-12-04；實際減免以錄取通知為準。",
+    "tip": "澳洲沒有統一的「專升本」，各校按成績單和課程大綱評估學分（advanced standing）。卡上數字取自各校官方政策或先例，核對日期 2026-12-04（本科轉入為 2026-12-16）；實際減免以錄取通知為準。",
     "groupTitle": "全部大學與資料",
     "tabs": [
+      {
+        "id": "degree",
+        "label": "本科轉入"
+      },
       {
         "id": "major",
         "label": "專業"
@@ -44,6 +48,330 @@
       }
     ],
     "cards": [
+      {
+        "tab": "degree",
+        "id": "bt-can",
+        "region": "轉學",
+        "badge": "可以",
+        "title": "能不能轉",
+        "chips": [
+          "大一讀完",
+          "大學成績"
+        ],
+        "desc": "<p>澳洲大學收在讀本科生，看大學成績，不必重考高考。悉尼科大要讀滿一年本科，阿德萊德要讀滿 6 個月，悉尼大學要讀滿一年。</p>",
+        "group": "bt-rule",
+        "note": "民辦本科也是本科，學信網查得到就能報，收不收看各校評估。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants/academic-entry-requirements"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>悉尼科技大學：中國學生可用高考成績，或在認可大學讀滿至少一年全日制本科。</li><li>悉尼大學：讀滿一年全日制大學課程，才會看大學成績。</li></ul><p><small>核對：2026-12-16。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "degree",
+        "id": "bt-credit",
+        "region": "轉學",
+        "badge": "重點",
+        "title": "能減多少",
+        "chips": [
+          "半年到一年",
+          "上限 50%"
+        ],
+        "desc": "<p>按課程逐門對，同專業一般減半年到一年。新南威爾斯大學寫明最多減 50%。大二轉過去，多數還要讀 2 到 2.5 年，別指望直接讀最後一年。</p>",
+        "group": "bt-rule",
+        "note": "課程大綱越詳細，減得越多。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://portal.insight.unsw.edu.au/knowledgebase/article/KA-02766/en-us"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>新南威爾斯大學：先修學分最多可抵學位要求的 50%，逐案評估。</li><li>超過 10 年前修的課不計。</li></ul><p>「半年到一年」為升學機構整理的常見情況，不是校方承諾。</p><p><small>核對：2026-12-16。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "degree",
+        "id": "bt-budget",
+        "region": "轉學",
+        "badge": "先算錢",
+        "title": "兩年預算",
+        "chips": [
+          "學費",
+          "生活費"
+        ],
+        "desc": "<p>前 100 的學校，計算機和資訊科技讀兩年，學費加生活費多在 71–81 萬人民幣。想壓到 70 萬以內，要靠獎學金，或選學費低一些的學校。多讀半年，再加約 16 萬起。</p>",
+        "group": "bt-rule",
+        "note": "匯率和學費會變，只供估算。"
+      },
+      {
+        "tab": "degree",
+        "id": "bt-award",
+        "region": "轉學",
+        "badge": "省得多",
+        "title": "獎學金",
+        "chips": [
+          "減 25%",
+          "自動評"
+        ],
+        "desc": "<p>阿德萊德大學有學費減 25% 的獎學金，申請時自動評，不用另交材料；減完學分後還要讀滿至少 1.5 年。拿到的話，兩年總花費約 60 萬。</p>",
+        "group": "bt-rule",
+        "note": "成績怎麼換算由校方決定，不保證拿到。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>Adelaide Emerging Leaders Award：學士課程扣除學分後仍須至少 72 units（約 1.5 年）。</li><li>以大學成績申請，頁面列出 GPA 5.5／7 和 6.0／7 兩種標準，視來源院校而定。</li><li>入學後每期 GPA 要保持 5.0／7 以上。</li></ul><p><small>核對：2026-12-16。中文摘要，非官方譯文；以官方最新公佈為準。</small></p>"
+      },
+      {
+        "tab": "degree",
+        "id": "bt-visa",
+        "region": "轉學",
+        "badge": "留意",
+        "title": "別減太多",
+        "chips": [
+          "讀滿兩年",
+          "485 工簽"
+        ],
+        "desc": "<p>想畢業後留澳工作，485 工簽要求在澳讀滿兩個學年（92 週）。減一年、讀兩年剛好；再多減，工簽可能就沒了。減免學分怎麼計週數，送簽前要先問清楚。</p>",
+        "group": "bt-rule",
+        "note": "先定要不要留澳，再決定申請多少學分。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485"
+        }
+      },
+      {
+        "tab": "degree",
+        "id": "bt-choose",
+        "region": "轉學",
+        "badge": "比一比",
+        "title": "轉還是讀完",
+        "chips": [
+          "本科轉學",
+          "讀完再讀碩"
+        ],
+        "desc": "<p>轉學：學歷換成澳洲本科，碩士也好申一些，但一次要拿出六七十萬以上。讀完再讀碩：國內兩年便宜，只付一到兩年留學費，但申名校碩士會卡本科學校。想進外企，實習和英文比學校名字更常被問到。</p>",
+        "group": "bt-rule",
+        "note": "拿到錄取和簽證之前，不要先退學。"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u1",
+        "region": "阿德萊",
+        "title": "阿德萊德",
+        "zh": "阿德萊德大學",
+        "en": "Adelaide University",
+        "loc": "阿德萊德 Adelaide｜南澳",
+        "prog": "Bachelor of Information Technology",
+        "fee": "A$52,500／年（2027）",
+        "len": "約 71 萬；有 25% 獎學金約 60 萬",
+        "req": "本科讀滿 6 個月；雅思 6.5（單項 6.0）／托福約 79",
+        "tag": "QS 79",
+        "href": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-information-technology/int/",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u2",
+        "region": "珀斯 ",
+        "title": "西澳大學",
+        "zh": "西澳大學",
+        "en": "University of Western Australia",
+        "loc": "珀斯 Perth｜西澳",
+        "prog": "Bachelor of Science（計算機、網絡安全、數據）",
+        "fee": "A$54,400／年（2027，第三方）",
+        "len": "約 73 萬",
+        "req": "按大學成績評估；語言以官網為準",
+        "tag": "QS 77",
+        "href": "https://www.assethub.uwa.edu.au/api/public/content/6c9d60476b3d4e75afe43f5efb9b9373?v=0781fb37",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u3",
+        "region": "悉尼 ",
+        "title": "悉尼科技",
+        "zh": "悉尼科技大學",
+        "en": "University of Technology Sydney",
+        "loc": "悉尼 Sydney｜新州",
+        "prog": "Bachelor of Information Technology",
+        "fee": "A$57,240／年（2027，第三方）",
+        "len": "約 75 萬",
+        "req": "本科讀滿 1 年；雅思 6.5（寫作 6.0）／托福約 79",
+        "tag": "QS 87",
+        "href": "https://www.uts.edu.au/study/find-a-course/bachelor-information-technology",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u4",
+        "region": "墨爾本",
+        "title": "蒙納士大",
+        "zh": "蒙納士大學",
+        "en": "Monash University",
+        "loc": "墨爾本 Melbourne｜維州",
+        "prog": "Bachelor of Computer Science",
+        "fee": "A$58,940／年（2027，第三方）",
+        "len": "約 76 萬",
+        "req": "按大學成績評估；雅思 6.5（單項 6.0）／托福約 79",
+        "tag": "QS 31",
+        "href": "https://www.monash.edu/study/why-choose-monash/events/graduate-events/faq-content/can-i-transfer-from-another-university",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u5",
+        "region": "布里斯",
+        "title": "昆士蘭大",
+        "zh": "昆士蘭大學",
+        "en": "University of Queensland",
+        "loc": "布里斯班 Brisbane｜昆州",
+        "prog": "Bachelor of Computer Science",
+        "fee": "A$60,952／年（2027，第三方）",
+        "len": "約 78 萬",
+        "req": "按大學成績評估；語言以官網為準",
+        "tag": "QS 40",
+        "href": "https://study.uq.edu.au/",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u6",
+        "region": "悉尼 ",
+        "title": "悉尼大學",
+        "zh": "悉尼大學",
+        "en": "University of Sydney",
+        "loc": "悉尼 Sydney｜新州",
+        "prog": "工程與計算機類學士",
+        "fee": "A$63,600／年（2027，第三方）",
+        "len": "約 80 萬",
+        "req": "本科讀滿 1 年；語言以官網為準",
+        "tag": "QS 28",
+        "href": "https://www.sydney.edu.au/study/applying/admission-pathways/transferring.html",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u7",
+        "region": "悉尼 ",
+        "title": "新南威爾",
+        "zh": "新南威爾斯大學",
+        "en": "UNSW Sydney",
+        "loc": "悉尼 Sydney｜新州",
+        "prog": "Bachelor of Science (Computer Science)",
+        "fee": "約 A$63,840／年（2027，第三方估）",
+        "len": "約 81 萬",
+        "req": "大學 GPA 5.5／7；雅思 6.5（單項 6.0）／托福約 79",
+        "tag": "QS 19",
+        "href": "https://www.unsw.edu.au/study/how-to-apply/accepted-qualifications",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u8",
+        "region": "墨爾本",
+        "title": "墨爾本大",
+        "zh": "墨爾本大學",
+        "en": "University of Melbourne",
+        "loc": "墨爾本 Melbourne｜維州",
+        "prog": "Bachelor of Science（計算與軟件系統）",
+        "fee": "以官網為準",
+        "len": "以官網為準",
+        "req": "轉學要求以官網為準",
+        "tag": "QS 22",
+        "href": "https://study.unimelb.edu.au/",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u9",
+        "region": "坎培拉",
+        "title": "澳洲國立",
+        "zh": "澳洲國立大學",
+        "en": "Australian National University",
+        "loc": "坎培拉 Canberra｜首都領地",
+        "prog": "計算機類學士",
+        "fee": "以官網為準",
+        "len": "以官網為準",
+        "req": "轉學要求以官網為準",
+        "tag": "QS 29",
+        "href": "https://study.anu.edu.au/",
+        "group": "bt-top"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u10",
+        "region": "墨爾本",
+        "title": "皇家墨爾",
+        "zh": "皇家墨爾本理工大學",
+        "en": "RMIT University",
+        "loc": "墨爾本 Melbourne｜維州",
+        "prog": "Bachelor of Information Technology",
+        "fee": "A$45,120／年（2027）",
+        "len": "約 65 萬",
+        "req": "按大學成績評估；雅思 6.5（單項 6.0）／托福約 79",
+        "tag": "QS 119",
+        "href": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-information-technology-bp162",
+        "group": "bt-next"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u11",
+        "region": "臥龍崗",
+        "title": "臥龍崗大",
+        "zh": "臥龍崗大學",
+        "en": "University of Wollongong",
+        "loc": "臥龍崗 Wollongong｜新州",
+        "prog": "Bachelor of Computer Science",
+        "fee": "A$44,832／年（2027，第三方）",
+        "len": "約 64 萬",
+        "req": "按大學成績評估；語言以官網為準",
+        "tag": "QS 195",
+        "href": "https://www.uow.edu.au/study/",
+        "group": "bt-next"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u12",
+        "region": "悉尼 ",
+        "title": "麥覺理大",
+        "zh": "麥覺理大學",
+        "en": "Macquarie University",
+        "loc": "悉尼 Sydney｜新州",
+        "prog": "Bachelor of Information Technology",
+        "fee": "以官網為準",
+        "len": "以官網為準",
+        "req": "按大學成績評估；語言以官網為準",
+        "tag": "QS 126",
+        "href": "https://www.mq.edu.au/study",
+        "group": "bt-next"
+      },
+      {
+        "mini": true,
+        "tab": "degree",
+        "id": "bt-u13",
+        "region": "珀斯 ",
+        "title": "科廷大學",
+        "zh": "科廷大學",
+        "en": "Curtin University",
+        "loc": "珀斯 Perth｜西澳",
+        "prog": "Bachelor of Computing",
+        "fee": "以官網為準",
+        "len": "以官網為準",
+        "req": "按大學成績評估；語言以官網為準",
+        "tag": "QS 189",
+        "href": "https://www.curtin.edu.au/study/",
+        "group": "bt-next"
+      },
       {
         "tab": "major",
         "id": "m-business",
@@ -787,6 +1115,27 @@
     ],
     "groups": [
       {
+        "id": "bt-rule",
+        "label": "轉學要點",
+        "desc": "內地本科在讀（大一、大二）轉到澳洲讀完學士",
+        "heroNote": "一般減半年到一年",
+        "anchor": "sec-degree"
+      },
+      {
+        "id": "bt-top",
+        "label": "前百院校",
+        "desc": "QS 2027 前 100；兩年預算＝兩年學費＋移民局生活費標準 A$29,710／年，按 1 澳元約 4.31 人民幣，不含簽證、機票、保險",
+        "heroNote": "兩年約 60–81 萬",
+        "anchor": "sec-top100"
+      },
+      {
+        "id": "bt-next",
+        "label": "備選院校",
+        "desc": "QS 2027 第 101–200，學費低一些，算法同上",
+        "heroNote": "兩年約 64 萬起",
+        "anchor": "sec-next"
+      },
+      {
         "id": "major",
         "label": "專業路線",
         "desc": "按專業看哪些學校好減、能減多少",
@@ -843,6 +1192,7 @@
         "anchor": "sec-svc"
       }
     ],
-    "footer": "<p>OTC 免費代辦所有國家的專升本申請，不收中介費；學分多少、錄取與簽證由院校及澳洲移民局決定。</p>"
-  }
+    "footer": "<p>OTC 免費代辦澳洲本科轉學及各國專升本申請，不收中介費；學分多少、錄取與簽證由院校及澳洲移民局決定。</p>"
+  },
+  "sub": "本科轉學 · 大專插讀 · 學分減免"
 }
