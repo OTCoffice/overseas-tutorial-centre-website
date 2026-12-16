@@ -66,6 +66,7 @@ const groups=[
       ["美研申請","/zh/services/us-masters-application/","美國授課碩士：第二輪截止、雅思 7.0／7.5 門檻、12 所名校英語要求。"],
       ["美國合作","/zh/services/us-partner-schools/","美國簽約院校免代辦費：本特利大學本科及碩士學費、截止與語言要求，持續更新。"],
       ["港碩申請","/zh/services/hong-kong-taught-masters/","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],
+      ["愛爾蘭碩士","/zh/services/ireland-masters/","聖三一、都柏林大學等八校授課碩士：學費、中國學生均分、雅思與畢業留愛。"],
       ["韓國設計","/zh/services/korea-art-design-study/","弘益、國民、首爾大等 16 所設計藝術院校：TOPIK、作品集、本科插班碩士。"],
       ["韓國聲樂","/zh/services/korea-vocal-music/","首爾大學、延世、梨花、韓藝綜等 13 所聲樂院校：實技曲目、韓語門檻與學費。"],
       ["韓國碩士","/zh/services/korea-masters-application/","選校、入學要求、學費與獎學金；合作院校免費代辦。"],

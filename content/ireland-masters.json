@@ -1,0 +1,1275 @@
+{
+ "slug": "ireland-masters",
+ "path": "/zh/services/ireland-masters/",
+ "titleZh": "愛爾蘭碩士｜聖三一、都柏林大學等八校學費、均分與雅思要求｜海外督導 OTC",
+ "summaryZh": "愛爾蘭八所大學授課碩士目錄：36 項，列學費、中國學生均分要求、雅思和畢業留愛政策。",
+ "shareImageZh": "/assets/social/ireland-masters-share-20261216.png",
+ "socialImageVersion": "v=20261216-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "愛爾蘭碩士",
+ "name": "愛爾蘭碩士",
+ "updated": "2026-12-16",
+ "programmes": [
+  {
+   "id": "tcd-1",
+   "subject": "tcd",
+   "region": "都柏林聖三一大學",
+   "regionEn": "Trinity College Dublin",
+   "badge": "QS 2027 第 75",
+   "title": "商業分析",
+   "en": "MSc Business Analytics and AI for Management",
+   "facts": [
+    [
+     "學費",
+     "€24,780（2027/28）"
+    ],
+    [
+     "成績",
+     "均分約 82 起（中國學歷參考線）"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "2026 年起課程改名，加了人工智能內容。一年制，滾動審理。",
+   "url": "https://www.tcd.ie/courses/postgraduate/fees/",
+   "details": [],
+   "sources": [
+    [
+     "聖三一碩士學費表",
+     "https://www.tcd.ie/courses/postgraduate/fees/"
+    ],
+    [
+     "聖三一商學院常見問題",
+     "https://www.tcd.ie/business/programmes/masters-programmes/faqs/"
+    ]
+   ]
+  },
+  {
+   "id": "tcd-2",
+   "subject": "tcd",
+   "region": "都柏林聖三一大學",
+   "regionEn": "Trinity College Dublin",
+   "badge": "QS 2027 第 75",
+   "title": "數字營銷",
+   "en": "MSc Digital Marketing Strategy",
+   "facts": [
+    [
+     "學費",
+     "€24,600（2027/28）"
+    ],
+    [
+     "成績",
+     "均分約 82 起（中國學歷參考線）"
+    ],
+    [
+     "語言",
+     "雅思 7.0（單項 6.5）"
+    ]
+   ],
+   "focus": "收非商科背景，想轉營銷可以看。雅思比其他課高半分。",
+   "url": "https://www.tcd.ie/courses/postgraduate/courses/digital-marketing-strategy-msc/",
+   "details": [
+    [
+     "學額",
+     "約 80 人（官網課程頁），2027-07-31 截止。"
+    ]
+   ],
+   "sources": [
+    [
+     "聖三一商學院常見問題",
+     "https://www.tcd.ie/business/programmes/masters-programmes/faqs/"
+    ]
+   ]
+  },
+  {
+   "id": "tcd-3",
+   "subject": "tcd",
+   "region": "都柏林聖三一大學",
+   "regionEn": "Trinity College Dublin",
+   "badge": "QS 2027 第 75",
+   "title": "市場營銷",
+   "en": "MSc Marketing",
+   "facts": [
+    [
+     "學費",
+     "€24,600（2027/28）"
+    ],
+    [
+     "成績",
+     "均分約 82 起（中國學歷參考線）"
+    ],
+    [
+     "語言",
+     "雅思 7.0（單項 6.5）"
+    ]
+   ],
+   "focus": "品牌、策略和數據都學，雅思同樣要 7.0。",
+   "url": "https://www.tcd.ie/business/programmes/masters-programmes/faqs/",
+   "details": [],
+   "sources": [
+    [
+     "聖三一商學院常見問題",
+     "https://www.tcd.ie/business/programmes/masters-programmes/faqs/"
+    ]
+   ]
+  },
+  {
+   "id": "tcd-4",
+   "subject": "tcd",
+   "region": "都柏林聖三一大學",
+   "regionEn": "Trinity College Dublin",
+   "badge": "QS 2027 第 75",
+   "title": "金融碩士",
+   "en": "MSc Finance",
+   "facts": [
+    [
+     "學費",
+     "€27,300（2027/28）"
+    ],
+    [
+     "成績",
+     "均分約 82 起（中國學歷參考線）"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "聖三一商科裡學費偏高，適合金融、經濟或數學本科。",
+   "url": "https://www.tcd.ie/business/programmes/masters-programmes/faqs/",
+   "details": [],
+   "sources": [
+    [
+     "聖三一商學院常見問題",
+     "https://www.tcd.ie/business/programmes/masters-programmes/faqs/"
+    ],
+    [
+     "聖三一碩士學費表",
+     "https://www.tcd.ie/courses/postgraduate/fees/"
+    ]
+   ]
+  },
+  {
+   "id": "tcd-5",
+   "subject": "tcd",
+   "region": "都柏林聖三一大學",
+   "regionEn": "Trinity College Dublin",
+   "badge": "QS 2027 第 75",
+   "title": "計算機碩士",
+   "en": "MSc Computer Science",
+   "facts": [
+    [
+     "學費",
+     "€28,760（2027/28）"
+    ],
+    [
+     "成績",
+     "二等一（2:1），計算機相關本科"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "要過網上編程測試。分數據科學、人工智能等四個方向。",
+   "url": "https://www.tcd.ie/scss/courses/postgraduate/computer-science/application-requirements/",
+   "details": [
+    [
+     "審理時間",
+     "材料齊全後，多數申請人五週內收到結果；缺件會拖慢。"
+    ]
+   ],
+   "sources": [
+    [
+     "聖三一碩士學費表",
+     "https://www.tcd.ie/courses/postgraduate/fees/"
+    ]
+   ]
+  },
+  {
+   "id": "ucd-6",
+   "subject": "ucd",
+   "region": "都柏林大學",
+   "regionEn": "University College Dublin",
+   "badge": "QS 2027 第 100",
+   "title": "管理碩士",
+   "en": "MSc Management",
+   "facts": [
+    [
+     "學費",
+     "€24,355（官網課程頁）"
+    ],
+    [
+     "成績",
+     "二等一（2:1）或同等，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "雅思 6.5 起，單項看課程頁"
+    ]
+   ],
+   "focus": "一年讀完，9 月入學。想走管理、本科不限一個方向的可以先問。",
+   "url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=B429",
+   "details": [],
+   "sources": [
+    [
+     "官方頁面",
+     "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=COURSE&MAJR=B429"
+    ]
+   ]
+  },
+  {
+   "id": "ucd-7",
+   "subject": "ucd",
+   "region": "都柏林大學",
+   "regionEn": "University College Dublin",
+   "badge": "QS 2027 第 100",
+   "title": "營銷實務",
+   "en": "MSc Marketing Practice",
+   "facts": [
+    [
+     "學費",
+     "€24,355（官網課程頁）"
+    ],
+    [
+     "成績",
+     "二等一（2:1）或同等，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "雅思 6.5 起，單項看課程頁"
+    ]
+   ],
+   "focus": "一邊上課一邊替企業客戶做真實項目，重實戰。",
+   "url": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=PROG&MAJR=B025",
+   "details": [],
+   "sources": [
+    [
+     "官方頁面",
+     "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=PROG&MAJR=B025"
+    ]
+   ]
+  },
+  {
+   "id": "ucd-8",
+   "subject": "ucd",
+   "region": "都柏林大學",
+   "regionEn": "University College Dublin",
+   "badge": "QS 2027 第 100",
+   "title": "商業分析",
+   "en": "MSc Business Analytics",
+   "facts": [
+    [
+     "學費",
+     "€26,180（2026/27，第三方）"
+    ],
+    [
+     "成績",
+     "二等一（2:1）或同等，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "雅思 6.5 起，單項看課程頁"
+    ]
+   ],
+   "focus": "偏量化，要有數學、統計或編程課。",
+   "url": "https://www.ucd.ie/courses/",
+   "details": [],
+   "sources": [
+    [
+     "官方頁面",
+     "https://www.ucd.ie/courses/"
+    ]
+   ]
+  },
+  {
+   "id": "ucd-9",
+   "subject": "ucd",
+   "region": "都柏林大學",
+   "regionEn": "University College Dublin",
+   "badge": "QS 2027 第 100",
+   "title": "金融碩士",
+   "en": "MSc Finance",
+   "facts": [
+    [
+     "學費",
+     "€28,980（2026/27，第三方）"
+    ],
+    [
+     "成績",
+     "二等一（2:1）或同等，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "雅思 6.5 起，單項看課程頁"
+    ]
+   ],
+   "focus": "適合金融、經濟或理工本科，競爭大，早點交。",
+   "url": "https://www.ucd.ie/courses/",
+   "details": [],
+   "sources": [
+    [
+     "官方頁面",
+     "https://www.ucd.ie/courses/"
+    ]
+   ]
+  },
+  {
+   "id": "ucd-10",
+   "subject": "ucd",
+   "region": "都柏林大學",
+   "regionEn": "University College Dublin",
+   "badge": "QS 2027 第 100",
+   "title": "計算機碩士",
+   "en": "MSc Computer Science (Negotiated Learning)",
+   "facts": [
+    [
+     "學費",
+     "€33,055（官網課程頁）"
+    ],
+    [
+     "成績",
+     "二等一（2:1）或同等，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "雅思 6.5 起，單項看課程頁"
+    ]
+   ],
+   "focus": "選課自由，要計算機本科。是本頁學費最高的一項。",
+   "url": "https://www.ucd.ie/courses/msc-computer-science-negotiated-learning",
+   "details": [],
+   "sources": [
+    [
+     "官方頁面",
+     "https://www.ucd.ie/courses/msc-computer-science-negotiated-learning"
+    ]
+   ]
+  },
+  {
+   "id": "ucc-11",
+   "subject": "ucc",
+   "region": "科克大學",
+   "regionEn": "University College Cork",
+   "badge": "QS 2027 第 220",
+   "title": "商業分析",
+   "en": "MSc Business Analytics",
+   "facts": [
+    [
+     "學費",
+     "€22,300（2026/27）＋€210 雜費"
+    ],
+    [
+     "成績",
+     "雙一流 75／其他 80（二等一）"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "數據、雲端和項目管理一起學，出來多做分析師。",
+   "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
+   "details": [],
+   "sources": [
+    [
+     "科克大學 2026/27 碩士學費",
+     "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/"
+    ],
+    [
+     "科克大學 中國學歷對照",
+     "https://www.ucc.ie/en/study/comparison/postgrad/asia-pacific/china/"
+    ]
+   ]
+  },
+  {
+   "id": "ucc-12",
+   "subject": "ucc",
+   "region": "科克大學",
+   "regionEn": "University College Cork",
+   "badge": "QS 2027 第 220",
+   "title": "企業金融",
+   "en": "MSc Finance (Corporate Finance)",
+   "facts": [
+    [
+     "學費",
+     "€19,700（2026/27）＋€210 雜費"
+    ],
+    [
+     "成績",
+     "雙一流 75／其他 80（二等一）"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "比都柏林同類課便宜幾千歐，科克生活費也低一點。",
+   "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
+   "details": [],
+   "sources": [
+    [
+     "科克大學 2026/27 碩士學費",
+     "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/"
+    ],
+    [
+     "科克大學 中國學歷對照",
+     "https://www.ucc.ie/en/study/comparison/postgrad/asia-pacific/china/"
+    ]
+   ]
+  },
+  {
+   "id": "ucc-13",
+   "subject": "ucc",
+   "region": "科克大學",
+   "regionEn": "University College Cork",
+   "badge": "QS 2027 第 220",
+   "title": "管理營銷",
+   "en": "MSc Management and Marketing",
+   "facts": [
+    [
+     "學費",
+     "€22,300（2026/27）＋€210 雜費"
+    ],
+    [
+     "成績",
+     "雙一流 75／其他 80（二等一）"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "管理和營銷合在一起，想法還沒定的可以先看。",
+   "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/",
+   "details": [],
+   "sources": [
+    [
+     "科克大學 2026/27 碩士學費",
+     "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/"
+    ],
+    [
+     "科克大學 中國學歷對照",
+     "https://www.ucc.ie/en/study/comparison/postgrad/asia-pacific/china/"
+    ]
+   ]
+  },
+  {
+   "id": "ucc-14",
+   "subject": "ucc",
+   "region": "科克大學",
+   "regionEn": "University College Cork",
+   "badge": "QS 2027 第 220",
+   "title": "數據科學",
+   "en": "MSc Data Science and Analytics",
+   "facts": [
+    [
+     "學費",
+     "€28,000（2026/27）＋€210 雜費"
+    ],
+    [
+     "成績",
+     "雙一流 75／其他 80（二等一）"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "學校寫明要二等一。學費比科克的商科高不少，先算預算。",
+   "url": "https://www.ucc.ie/en/compsci/intnl_studs/asia/",
+   "details": [],
+   "sources": [
+    [
+     "科克大學 2026/27 碩士學費",
+     "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202627/"
+    ],
+    [
+     "科克大學 中國學歷對照",
+     "https://www.ucc.ie/en/study/comparison/postgrad/asia-pacific/china/"
+    ]
+   ]
+  },
+  {
+   "id": "ucc-15",
+   "subject": "ucc",
+   "region": "科克大學",
+   "regionEn": "University College Cork",
+   "badge": "QS 2027 第 220",
+   "title": "應用語言",
+   "en": "MA Applied Linguistics",
+   "facts": [
+    [
+     "學費",
+     "€19,714（2027/28，含雜費）"
+    ],
+    [
+     "成績",
+     "按課程二等一或二等二；雙一流 75／70，其他 80／75"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項 6.0）"
+    ]
+   ],
+   "focus": "英語、漢教本科想走教學和語言研究的可以看。",
+   "url": "https://www.ucc.ie/en/financeoffice/fees/schedules/postgraduateeuandinternationalfees202728/",
+   "details": [],
+   "sources": [
+    [
+     "科克大學 中國學歷對照",
+     "https://www.ucc.ie/en/study/comparison/postgrad/asia-pacific/china/"
+    ]
+   ]
+  },
+  {
+   "id": "galway-16",
+   "subject": "galway",
+   "region": "高威大學",
+   "regionEn": "University of Galway",
+   "badge": "QS 2027 第 275",
+   "title": "商業分析",
+   "en": "MSc Business Analytics",
+   "facts": [
+    [
+     "學費",
+     "€22,250（2027/28）"
+    ],
+    [
+     "成績",
+     "二等一：雙一流 75／其他 80；二等二：70／75"
+    ],
+    [
+     "語言",
+     "雅思 6.5"
+    ]
+   ],
+   "focus": "學費已公布到 2027/28，做預算最踏實。",
+   "url": "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html",
+   "details": [],
+   "sources": [
+    [
+     "高威大學學費表",
+     "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html"
+    ],
+    [
+     "高威大學 中國入學要求",
+     "https://www.universityofgalway.ie/global-galway/studyinireland/yourcountry/china/"
+    ]
+   ]
+  },
+  {
+   "id": "galway-17",
+   "subject": "galway",
+   "region": "高威大學",
+   "regionEn": "University of Galway",
+   "badge": "QS 2027 第 275",
+   "title": "數字營銷",
+   "en": "MSc Digital Marketing",
+   "facts": [
+    [
+     "學費",
+     "€21,450（2027/28）"
+    ],
+    [
+     "成績",
+     "二等一：雙一流 75／其他 80；二等二：70／75"
+    ],
+    [
+     "語言",
+     "雅思 6.5"
+    ]
+   ],
+   "focus": "偏實務，適合想做線上推廣的文科或商科生。",
+   "url": "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html",
+   "details": [],
+   "sources": [
+    [
+     "高威大學學費表",
+     "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html"
+    ],
+    [
+     "高威大學 中國入學要求",
+     "https://www.universityofgalway.ie/global-galway/studyinireland/yourcountry/china/"
+    ]
+   ]
+  },
+  {
+   "id": "galway-18",
+   "subject": "galway",
+   "region": "高威大學",
+   "regionEn": "University of Galway",
+   "badge": "QS 2027 第 275",
+   "title": "國際金融",
+   "en": "MEconSc International Finance",
+   "facts": [
+    [
+     "學費",
+     "€21,450（2027/28）"
+    ],
+    [
+     "成績",
+     "二等一：雙一流 75／其他 80；二等二：70／75"
+    ],
+    [
+     "語言",
+     "雅思 6.5"
+    ]
+   ],
+   "focus": "經濟味道重，數學和經濟課要有底子。",
+   "url": "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html",
+   "details": [],
+   "sources": [
+    [
+     "高威大學學費表",
+     "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html"
+    ],
+    [
+     "高威大學 中國入學要求",
+     "https://www.universityofgalway.ie/global-galway/studyinireland/yourcountry/china/"
+    ]
+   ]
+  },
+  {
+   "id": "galway-19",
+   "subject": "galway",
+   "region": "高威大學",
+   "regionEn": "University of Galway",
+   "badge": "QS 2027 第 275",
+   "title": "人工智能",
+   "en": "MSc Computer Science – Artificial Intelligence",
+   "facts": [
+    [
+     "學費",
+     "€28,500（第三方）"
+    ],
+    [
+     "成績",
+     "一等：雙一流 80／其他 85"
+    ],
+    [
+     "語言",
+     "雅思 6.5（寫作 6.5）"
+    ]
+   ],
+   "focus": "每屆約 40 人，原則上要一等學位；良好二等一要課程主任推薦。",
+   "url": "https://cs.universityofgalway.ie/programmes/postgraduate-courses/computer-science-artificial-intelligence.html",
+   "details": [],
+   "sources": [
+    [
+     "高威大學學費表",
+     "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html"
+    ],
+    [
+     "高威大學 中國入學要求",
+     "https://www.universityofgalway.ie/global-galway/studyinireland/yourcountry/china/"
+    ]
+   ]
+  },
+  {
+   "id": "ul-20",
+   "subject": "ul",
+   "region": "利默里克大學",
+   "regionEn": "University of Limerick",
+   "badge": "QS 2027 第 388",
+   "title": "金融碩士",
+   "en": "MSc Finance",
+   "facts": [
+    [
+     "學費",
+     "€18,400（2026/27）"
+    ],
+    [
+     "成績",
+     "二等二（2:2）商科學位起"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "分數線寫到二等二，均分一般的商科生可以重點看。",
+   "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+   "details": [],
+   "sources": [
+    [
+     "利默里克 2026/27 碩士學費",
+     "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027"
+    ]
+   ]
+  },
+  {
+   "id": "ul-21",
+   "subject": "ul",
+   "region": "利默里克大學",
+   "regionEn": "University of Limerick",
+   "badge": "QS 2027 第 388",
+   "title": "商業分析",
+   "en": "MSc Business Analytics",
+   "facts": [
+    [
+     "學費",
+     "€20,400（2026/27）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "凱米商學院開設，學費比都柏林低。",
+   "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+   "details": [],
+   "sources": [
+    [
+     "利默里克 2026/27 碩士學費",
+     "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027"
+    ]
+   ]
+  },
+  {
+   "id": "ul-22",
+   "subject": "ul",
+   "region": "利默里克大學",
+   "regionEn": "University of Limerick",
+   "badge": "QS 2027 第 388",
+   "title": "人工智能",
+   "en": "MSc Artificial Intelligence and Machine Learning",
+   "facts": [
+    [
+     "學費",
+     "€20,800（2026/27）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "人工智能類裡學費算低的。",
+   "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+   "details": [],
+   "sources": [
+    [
+     "利默里克 2026/27 碩士學費",
+     "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027"
+    ]
+   ]
+  },
+  {
+   "id": "ul-23",
+   "subject": "ul",
+   "region": "利默里克大學",
+   "regionEn": "University of Limerick",
+   "badge": "QS 2027 第 388",
+   "title": "英語教學",
+   "en": "MA TESOL",
+   "facts": [
+    [
+     "學費",
+     "€18,600（2026/27）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "英專、師範想讀對外英語教學的可以看。",
+   "url": "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027",
+   "details": [],
+   "sources": [
+    [
+     "利默里克 2026/27 碩士學費",
+     "https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027"
+    ]
+   ]
+  },
+  {
+   "id": "dcu-24",
+   "subject": "dcu",
+   "region": "都柏林城市大學",
+   "regionEn": "Dublin City University",
+   "badge": "QS 2027 第 408",
+   "title": "數字營銷",
+   "en": "MSc Digital Marketing",
+   "facts": [
+    [
+     "學費",
+     "€23,500（2027/28）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "都柏林上課，學費已公布到 2027/28。",
+   "url": "https://www.dcu.ie/fees/postgraduate-fees-2021-2022",
+   "details": [],
+   "sources": [
+    [
+     "都柏林城市大學 2027/28 碩士學費",
+     "https://www.dcu.ie/fees/postgraduate-fees-2021-2022"
+    ]
+   ]
+  },
+  {
+   "id": "dcu-25",
+   "subject": "dcu",
+   "region": "都柏林城市大學",
+   "regionEn": "Dublin City University",
+   "badge": "QS 2027 第 408",
+   "title": "商業分析",
+   "en": "MSc Business Analytics",
+   "facts": [
+    [
+     "學費",
+     "€23,500（2027/28）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "都柏林科技公司多，找實習方便。",
+   "url": "https://www.dcu.ie/fees/postgraduate-fees-2021-2022",
+   "details": [],
+   "sources": [
+    [
+     "都柏林城市大學 2027/28 碩士學費",
+     "https://www.dcu.ie/fees/postgraduate-fees-2021-2022"
+    ]
+   ]
+  },
+  {
+   "id": "dcu-26",
+   "subject": "dcu",
+   "region": "都柏林城市大學",
+   "regionEn": "Dublin City University",
+   "badge": "QS 2027 第 408",
+   "title": "計算機碩士",
+   "en": "MSc in Computing",
+   "facts": [
+    [
+     "學費",
+     "€25,000（2027/28）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "工程學院有國際生獎學金，拿到可減 €4,400。",
+   "url": "https://www.dcu.ie/fees/postgraduate-fees-2021-2022",
+   "details": [
+    [
+     "獎學金",
+     "2027/28 工程與計算學院非歐盟獎學金減免 €4,400，是否發放由學校決定。"
+    ]
+   ],
+   "sources": [
+    [
+     "都柏林城市大學 2027/28 碩士學費",
+     "https://www.dcu.ie/fees/postgraduate-fees-2021-2022"
+    ]
+   ]
+  },
+  {
+   "id": "dcu-27",
+   "subject": "dcu",
+   "region": "都柏林城市大學",
+   "regionEn": "Dublin City University",
+   "badge": "QS 2027 第 408",
+   "title": "翻譯研究",
+   "en": "MA in Translation Studies",
+   "facts": [
+    [
+     "學費",
+     "€17,700（2027/28）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "英專、外語本科對口，學費比商科低。",
+   "url": "https://www.dcu.ie/fees/postgraduate-fees-2021-2022",
+   "details": [],
+   "sources": [
+    [
+     "都柏林城市大學 2027/28 碩士學費",
+     "https://www.dcu.ie/fees/postgraduate-fees-2021-2022"
+    ]
+   ]
+  },
+  {
+   "id": "mu-28",
+   "subject": "other",
+   "region": "梅努斯大學",
+   "regionEn": "Maynooth University",
+   "badge": "QS 2027 第 721–730",
+   "title": "數據科學",
+   "en": "MSc Data Science and Analytics",
+   "facts": [
+    [
+     "學費",
+     "€17,000（2026/27）"
+    ],
+    [
+     "成績",
+     "按課程頁，需有數學課"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "學費在傳統大學裡最低一檔，離都柏林約 25 公里。",
+   "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2026.27%20Postgraduate%20EU%20&%20International%20Fees%20List%20(13.02.26)%20V.2%20CHR.pdf",
+   "details": [],
+   "sources": [
+    [
+     "梅努斯 2026/27 碩士學費",
+     "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2026.27%20Postgraduate%20EU%20&%20International%20Fees%20List%20(13.02.26)%20V.2%20CHR.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "mu-29",
+   "subject": "other",
+   "region": "梅努斯大學",
+   "regionEn": "Maynooth University",
+   "badge": "QS 2027 第 721–730",
+   "title": "商業分析",
+   "en": "MSc Business Analytics",
+   "facts": [
+    [
+     "學費",
+     "€18,000（2026/27）"
+    ],
+    [
+     "成績",
+     "按課程頁，中國均分由學校評核"
+    ],
+    [
+     "語言",
+     "以課程頁為準"
+    ]
+   ],
+   "focus": "9 月入學為主，另列有 1 月班，開班年份先向學校確認。",
+   "url": "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2026.27%20Postgraduate%20EU%20&%20International%20Fees%20List%20(13.02.26)%20V.2%20CHR.pdf",
+   "details": [],
+   "sources": [
+    [
+     "梅努斯 2026/27 碩士學費",
+     "https://www.maynoothuniversity.ie/sites/default/files/assets/document/2026.27%20Postgraduate%20EU%20&%20International%20Fees%20List%20(13.02.26)%20V.2%20CHR.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "tud-30",
+   "subject": "other",
+   "region": "都柏林理工大學",
+   "regionEn": "Technological University Dublin",
+   "badge": "QS 2027 第 791–800",
+   "title": "會計碩士",
+   "en": "MSc Accounting",
+   "facts": [
+    [
+     "學費",
+     "€13,500（2026/27）"
+    ],
+    [
+     "成績",
+     "二等二：均分 75／GPA 2.8；二等一：80／3.3"
+    ],
+    [
+     "語言",
+     "須交英語證明，分數看課程頁"
+    ]
+   ],
+   "focus": "學費比都柏林其他大學的商科便宜約一萬歐。",
+   "url": "https://www.tudublin.ie/media/website/for-students/student-services-and-support/registration-and-fees/documents/postgraduate_fees_26-27_Updated_310826.pdf",
+   "details": [],
+   "sources": [
+    [
+     "都柏林理工 2026/27 碩士學費",
+     "https://www.tudublin.ie/media/website/for-students/student-services-and-support/registration-and-fees/documents/postgraduate_fees_26-27_Updated_310826.pdf"
+    ],
+    [
+     "都柏林理工 中國學歷要求",
+     "https://www.tudublin.ie/study/international/how-to-apply/entry-requirements/postgraduate-entry-requirements/asia-pacific/"
+    ]
+   ]
+  },
+  {
+   "id": "tud-31",
+   "subject": "other",
+   "region": "都柏林理工大學",
+   "regionEn": "Technological University Dublin",
+   "badge": "QS 2027 第 791–800",
+   "title": "內容營銷",
+   "en": "MSc in Digital and Content Marketing",
+   "facts": [
+    [
+     "學費",
+     "€13,500（2026/27）"
+    ],
+    [
+     "成績",
+     "二等二：均分 75／GPA 2.8；二等一：80／3.3"
+    ],
+    [
+     "語言",
+     "須交英語證明，分數看課程頁"
+    ]
+   ],
+   "focus": "預算緊又想留在都柏林，可以先看這裡。",
+   "url": "https://www.tudublin.ie/media/website/for-students/student-services-and-support/registration-and-fees/documents/postgraduate_fees_26-27_Updated_310826.pdf",
+   "details": [],
+   "sources": [
+    [
+     "都柏林理工 2026/27 碩士學費",
+     "https://www.tudublin.ie/media/website/for-students/student-services-and-support/registration-and-fees/documents/postgraduate_fees_26-27_Updated_310826.pdf"
+    ],
+    [
+     "都柏林理工 中國學歷要求",
+     "https://www.tudublin.ie/study/international/how-to-apply/entry-requirements/postgraduate-entry-requirements/asia-pacific/"
+    ]
+   ]
+  },
+  {
+   "id": "tud-32",
+   "subject": "other",
+   "region": "都柏林理工大學",
+   "regionEn": "Technological University Dublin",
+   "badge": "QS 2027 第 791–800",
+   "title": "酒店管理",
+   "en": "MSc in Hospitality Management",
+   "facts": [
+    [
+     "學費",
+     "€13,500（2026/27）"
+    ],
+    [
+     "成績",
+     "二等二：均分 75／GPA 2.8；二等一：80／3.3"
+    ],
+    [
+     "語言",
+     "須交英語證明，分數看課程頁"
+    ]
+   ],
+   "focus": "9 月和 1 月都有班，酒店旅遊是這所的強項。",
+   "url": "https://www.tudublin.ie/media/website/for-students/student-services-and-support/registration-and-fees/documents/postgraduate_fees_26-27_Updated_310826.pdf",
+   "details": [],
+   "sources": [
+    [
+     "都柏林理工 2026/27 碩士學費",
+     "https://www.tudublin.ie/media/website/for-students/student-services-and-support/registration-and-fees/documents/postgraduate_fees_26-27_Updated_310826.pdf"
+    ],
+    [
+     "都柏林理工 中國學歷要求",
+     "https://www.tudublin.ie/study/international/how-to-apply/entry-requirements/postgraduate-entry-requirements/asia-pacific/"
+    ]
+   ]
+  },
+  {
+   "id": "rule-33",
+   "subject": "rules",
+   "region": "愛爾蘭",
+   "regionEn": "Ireland",
+   "badge": "分數線",
+   "title": "均分怎算",
+   "en": "Chinese grades at Irish universities",
+   "facts": [
+    [
+     "科克",
+     "雙一流 75，其他 80＝二等一"
+    ],
+    [
+     "高威",
+     "雙一流 75，其他 80＝二等一"
+    ],
+    [
+     "理工",
+     "均分 80 或 GPA 3.3＝二等一"
+    ]
+   ],
+   "focus": "雙非要比雙一流多 5 分。先看課程要二等一還是二等二。",
+   "url": "https://www.ucc.ie/en/study/comparison/postgrad/asia-pacific/china/",
+   "details": [],
+   "sources": [
+    [
+     "科克大學 中國學歷對照",
+     "https://www.ucc.ie/en/study/comparison/postgrad/asia-pacific/china/"
+    ],
+    [
+     "高威大學 中國入學要求",
+     "https://www.universityofgalway.ie/global-galway/studyinireland/yourcountry/china/"
+    ],
+    [
+     "都柏林理工 中國學歷要求",
+     "https://www.tudublin.ie/study/international/how-to-apply/entry-requirements/postgraduate-entry-requirements/asia-pacific/"
+    ]
+   ]
+  },
+  {
+   "id": "rule-34",
+   "subject": "rules",
+   "region": "愛爾蘭",
+   "regionEn": "Ireland",
+   "badge": "政策",
+   "title": "畢業留愛",
+   "en": "Third Level Graduate Programme (Stamp 1G)",
+   "facts": [
+    [
+     "時長",
+     "碩士先給 12 個月，可再續 12 個月"
+    ],
+    [
+     "申請",
+     "收到畢業通知後 6 個月內"
+    ],
+    [
+     "費用",
+     "登記費 €300"
+    ]
+   ],
+   "focus": "續第二年要證明在認真找對口工作，不是自動續。",
+   "url": "https://www.irishimmigration.ie/third-level-graduate-programme/",
+   "details": [],
+   "sources": [
+    [
+     "愛爾蘭移民局 畢業生計劃",
+     "https://www.irishimmigration.ie/third-level-graduate-programme/"
+    ]
+   ]
+  },
+  {
+   "id": "rule-35",
+   "subject": "rules",
+   "region": "愛爾蘭",
+   "regionEn": "Ireland",
+   "badge": "簽證",
+   "title": "資金證明",
+   "en": "Proof of funds",
+   "facts": [
+    [
+     "生活費",
+     "每學年 €10,000（第三方整理）"
+    ],
+    [
+     "適用",
+     "超過 8 個月的課程"
+    ],
+    [
+     "學費",
+     "另外準備"
+    ]
+   ],
+   "focus": "這是最低線。都柏林租房貴，實際要多備。",
+   "url": "https://www.irishimmigration.ie/",
+   "details": [],
+   "sources": [
+    [
+     "官方頁面",
+     "https://www.irishimmigration.ie/"
+    ]
+   ]
+  },
+  {
+   "id": "rule-36",
+   "subject": "rules",
+   "region": "愛爾蘭",
+   "regionEn": "Ireland",
+   "badge": "時間",
+   "title": "申請時間",
+   "en": "Application timing",
+   "facts": [
+    [
+     "開放",
+     "聖三一商學院 2026 年 11 月"
+    ],
+    [
+     "截止",
+     "2027-07-31，滾動審理"
+    ],
+    [
+     "報名費",
+     "€55／課程"
+    ]
+   ],
+   "focus": "熱門課常常提早收滿，簽證也要時間，別拖到夏天。",
+   "url": "https://www.tcd.ie/business/programmes/masters-programmes/faqs/",
+   "details": [],
+   "sources": [
+    [
+     "聖三一商學院常見問題",
+     "https://www.tcd.ie/business/programmes/masters-programmes/faqs/"
+    ]
+   ]
+  }
+ ],
+ "guide": [
+  {
+   "id": "rounds",
+   "tab": "plan",
+   "title": "怎麼選校",
+   "desc": "<p>先看均分：80 分以上（雙一流 75 以上）可以投二等一的課程；75 到 79 先找寫明收二等二的課程。再看預算：都柏林的商科多在兩萬四歐上下，科克、高威、利默里克低一些，都柏林理工最低。</p>"
+  },
+  {
+   "id": "docs",
+   "tab": "apply",
+   "title": "申請材料",
+   "desc": "<ul><li>學位證或在讀證明、成績單（中英文）</li><li>雅思或托福等英語成績</li><li>個人陳述、簡歷</li><li>推薦信：推薦人由你找，我們起草，對方簽署</li><li>護照首頁</li></ul>"
+  },
+  {
+   "id": "service",
+   "tab": "service",
+   "title": "服務內容",
+   "desc": "<p>愛爾蘭院校免代辦費。OTC 按背景選校，整理文書和材料，遞交後跟進補件和錄取條件。錄取由學校決定，簽證由愛爾蘭移民局審批，不作保證。</p>"
+  },
+  {
+   "id": "fee",
+   "tab": "service",
+   "title": "第三方費用",
+   "desc": "<p>學校報名費、語言考試、翻譯公證、學費訂金、簽證、保險和生活費由學生自付。</p>"
+  },
+  {
+   "id": "related",
+   "tab": "service",
+   "title": "相關服務",
+   "desc": "<p><a href=\"/zh/services/hong-kong-taught-masters/\">港碩申請</a> · <a href=\"/zh/services/affordable-study-abroad/\">平價留學</a> · <a href=\"/zh/universities/ireland/\">愛爾蘭大學</a></p>"
+  }
+ ]
+}

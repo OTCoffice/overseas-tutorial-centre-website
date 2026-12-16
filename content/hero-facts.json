@@ -58,6 +58,16 @@
   }
 ],
  "/zh/services/korea-art-design-study": [{"label": "院校比較", "value": "16 所設計院校", "note": "", "href": "#directory"}, {"label": "作品準備", "value": "作品集與韓語", "note": "", "href": "#portfolio"}, {"label": "留學預算", "value": "學費與減免", "note": "", "href": "#cost"}, {"label": "申請服務", "value": "流程與報價", "note": "", "href": "#service"}],
+ "/zh/services/ireland-masters/": [
+  {"href": "#section-tcd", "label": "都柏林聖三一大學（5 項）", "value": "商科・計算機", "note": "商科・計算機"},
+  {"href": "#section-ucd", "label": "都柏林大學（5 項）", "value": "商科・計算機", "note": "商科・計算機"},
+  {"href": "#section-ucc", "label": "科克大學（5 項）", "value": "商科・語言", "note": "商科・語言"},
+  {"href": "#section-galway", "label": "高威大學（4 項）", "value": "人工智能・金融", "note": "人工智能・金融"},
+  {"href": "#section-ul", "label": "利默里克大學（4 項）", "value": "金融・英語教學", "note": "金融・英語教學"},
+  {"href": "#section-dcu", "label": "都柏林城市大學（4 項）", "value": "計算機・翻譯", "note": "計算機・翻譯"},
+  {"href": "#section-other", "label": "其他大學（5 項）", "value": "梅努斯・都柏林理工", "note": "梅努斯・都柏林理工"},
+  {"href": "#section-rules", "label": "留學須知（4 項）", "value": "均分・留愛・資金", "note": "均分・留愛・資金"}
+ ],
  "/zh/services/hong-kong-taught-masters/": [
   {"href": "#section-hku", "label": "香港大學（5 項）", "value": "工程・商科・JD", "note": "工程・商科・JD"},
   {"href": "#section-cuhk", "label": "香港中文大學（5 項）", "value": "中文・社工・法律", "note": "中文・社工・法律"},
