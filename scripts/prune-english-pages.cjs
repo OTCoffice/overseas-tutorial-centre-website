@@ -30,4 +30,18 @@ for(const f of new Set(files)){
   }
   save(f,a,b);
 }
+// 中文搜尋頁：由 search/index.html 同步所有中文頁記錄，並移除退役英文頁。
+{
+  const re=/(<script type="application\/json" id="search-data">)([\s\S]*?)(<\/script>)/,f='zh/search/index.html',a=fs.readFileSync(f,'utf8');
+  const src=JSON.parse(fs.readFileSync('search/index.html','utf8').match(re)[2]),old=JSON.parse(a.match(re)[2]);
+  const live=u=>fs.existsSync(u.split(/[?#]/)[0].slice(1)+'index.html');
+  const out=new Map();
+  for(const x of src)if(x.url.startsWith('/zh/')&&live(x.url)&&!out.has(x.url))out.set(x.url,{...x,type:'中文資料'});
+  for(const x of old){
+    const t=x.url.startsWith('https://translate.google.com/')?new URL(x.url).searchParams.get('u').replace('https://overseasuk.com',''):x.url;
+    if(retired.has(t)||out.has(x.url)||(x.url.startsWith('/')&&x.url!=='/'&&!live(x.url)&&!x.url.startsWith('/en/')))continue;
+    out.set(x.url,x);
+  }
+  save(f,a,a.replace(re,(m,o,d,c)=>o+JSON.stringify([...out.values()]).replace(/</g,'\\u003c')+c));
+}
 console.log(`退役英文頁 ${retired.size}；本次刪檔 ${removed}；更新檔案 ${changed}`);
