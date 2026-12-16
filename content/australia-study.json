@@ -43,7 +43,7 @@
  "socialImageVersion": "v=20261202-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-12-02",
+ "updated": "2026-12-16",
  "socialImageSource": "share-only",
  "intro": "澳洲留學可以直入本科，也可以先讀預科或文憑再升學。本頁按階段整理：16 所大學、預科及文憑銜接、HKDSE 入學與英語、學生簽證費用，以及畢業後的 485 工簽。點頁籤篩選，或搜尋城市、專業。核對日期 2026-12-02。",
  "cards": [
@@ -499,13 +499,13 @@
    "DSE入學",
    "轉校安排",
    "在讀生",
-   "<p>已在澳洲讀書想轉校或轉專業：先處理原校釋放、課程學分及簽證條件。</p>",
+   "<p>2026 年 10 月 2 日至 2027 年 6 月 30 日，主課程讀滿 12 個月前一般不能轉到別的學校，除非原校釋放。2027 年 7 月起換學校要重新申請簽證。</p>",
    {
     "chips": [
      "轉校",
      "轉專業"
     ],
-    "secondary": {
+    "primary": {"label": "官方說明", "href": "https://www.education.gov.au/download/20733/extension-overseas-student-transfer-restriction-period-12-months-students/45974/document/pdf"}, "secondary": {
      "label": "查看頁面",
      "href": "/zh/services/australia-transfer-release-support/"
     }
@@ -562,6 +562,24 @@
      "href": "/zh/services/australia-student-visa-funds/"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · Home Affairs 學生簽證資金要求</p><p>財力證明一般包括第一年學費、12 個月生活費及旅費；主申請人 12 個月生活費基準為 AUD 29,710。</p><p>家屬同行另加金額；具體可接受的資金形式以簽證頁面清單為準。</p><p class=\"cd-source\">核對：2026-12-02。以上為官方頁面相關內容的中文整理，非官方譯文；遞交前以官方最新公佈為準。</p>"
+   }
+  ],
+  [
+   "簽證費用",
+   "讀書打工",
+   "學生簽證",
+   "<p>上課期間每兩週最多打工 48 小時，學校放假期間不限。開課後才能開始工作。零售、餐飲、客服最常見。</p>",
+   {
+    "chips": [
+     "兩週 48 小時",
+     "假期不限"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studymelbourne.vic.gov.au/working/your-rights-at-work"
+    },
+    "note": "打工收入只宜補生活費，不要算進學費預算。",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 維州政府 Study Melbourne</p><p>學生簽證（500）持有人在學期中每兩週最多工作 48 小時，假期不限時數。所有僱員至少按法定最低工資支薪；散工不保證時數。</p><p class=\"cd-source\">核對：2026-12-16。中文整理，非官方譯文；以官方最新公佈為準。</p>"
    }
   ],
   [
