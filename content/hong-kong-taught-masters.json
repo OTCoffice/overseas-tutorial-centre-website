@@ -10,7 +10,7 @@
  "socialImageSource": "share-only",
  "socialTitleZh": "港碩申請",
  "name": "港碩申請",
- "updated": "2026-12-04",
+ "updated": "2026-12-16",
  "programmes": [
   {
    "id": "hku-general",
@@ -1305,6 +1305,509 @@
    ],
    "focus": "需要學生簽證的申請人，截止日比本地生早兩個月。",
    "en": "Taught Postgraduate Admissions"
+  },
+  {
+   "id": "ai-hku",
+   "subject": "ai",
+   "region": "香港 · 港大理學院",
+   "badge": "往屆參考",
+   "code": "港大",
+   "title": "人工智能理學碩士",
+   "en": "Master of Science in Artificial Intelligence",
+   "focus": "數學底子要好。線性代數、微積分、概率、統計和編程都要學過。",
+   "intro": "由數學系主辦，與計算與數據科學學院合辦。列明適合數學、統計、計算機及工程等學士申請，沒有限定只收這些專業。",
+   "chips": [
+    "HK$390,000（2026 入學）",
+    "上屆主輪 2025-12-31，本屆見官網"
+   ],
+   "facts": [
+    [
+     "學費",
+     "HK$390,000（2026 入學）"
+    ],
+    [
+     "背景",
+     "學士，修過數學、統計及編程"
+    ],
+    [
+     "語言",
+     "雅思 6（單項不低於 5.5）；托福 80"
+    ],
+    [
+     "截止",
+     "上屆主輪 2025-12-31，本屆見官網"
+    ]
+   ],
+   "url": "https://www.scifac.hku.hk/prospective/tpg/ArtificialIntelligence",
+   "details": [
+    [
+     "先修知識",
+     "線性代數、微積分、概率論、基礎統計、電腦編程。未列最低均分。"
+    ],
+    [
+     "學費",
+     "2026-27 入學 HK$390,000，分三期在 1.5 年內繳付。"
+    ],
+    [
+     "輪次",
+     "2026-27 入學主輪 2025-12-31、補錄輪 2026-02-09（香港時間中午）。2027-28 日期以官網公佈為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKU MSc in Artificial Intelligence",
+     "https://www.scifac.hku.hk/prospective/tpg/ArtificialIntelligence"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-cuhk",
+   "subject": "ai",
+   "region": "香港 · 中大工程學院",
+   "badge": "2027 入學",
+   "code": "中大",
+   "title": "人工智能理學碩士",
+   "en": "MSc in Artificial Intelligence",
+   "focus": "理工科學士優先。其他專業要有兩年工作經驗。",
+   "intro": "工程或理學學士、同等專業資格優先；其他專業的學士須有至少兩年畢業後工作經驗。",
+   "chips": [
+    "HK$395,000",
+    "2026-12-31；末輪 2027-02-28"
+   ],
+   "facts": [
+    [
+     "學費",
+     "HK$395,000"
+    ],
+    [
+     "背景",
+     "工程或理學學士；其他專業加 2 年工作經驗"
+    ],
+    [
+     "語言",
+     "雅思 6.5；托福 79"
+    ],
+    [
+     "截止",
+     "2026-12-31；末輪 2027-02-28"
+    ]
+   ],
+   "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence",
+   "details": [
+    [
+     "入學背景",
+     "須符合研究院一般要求。課程頁未列最低均分。"
+    ],
+    [
+     "輪次",
+     "第三輪 2026-12-31，最後一輪 2027-02-28。滾動審理，額滿即止。"
+    ],
+    [
+     "學制",
+     "全日制 1.5 年，兼讀 3 年，至少 27 學分。"
+    ]
+   ],
+   "sources": [
+    [
+     "CUHK MSc in Artificial Intelligence",
+     "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-hkust",
+   "subject": "ai",
+   "region": "香港 · 科大工學院",
+   "badge": "2027 入學",
+   "code": "科大",
+   "title": "人工智能理學碩士",
+   "en": "MSc in Artificial Intelligence",
+   "focus": "計算機相關專業可直接申請。其他專業要有兩年相關工作經驗。",
+   "intro": "收計算機工程、計算機科學或相關專業學士；其他專業須有至少兩年畢業後相關工作經驗。",
+   "chips": [
+    "HK$400,000（2027/28）",
+    "2027-03-01（第二輪）"
+   ],
+   "facts": [
+    [
+     "學費",
+     "HK$400,000（2027/28）"
+    ],
+    [
+     "背景",
+     "計算機相關學士；其他專業加 2 年相關經驗"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項不低於 5.5）；托福 80"
+    ],
+    [
+     "截止",
+     "2027-03-01（第二輪）"
+    ]
+   ],
+   "url": "https://seng.hkust.edu.hk/msc/ai",
+   "details": [
+    [
+     "入學背景",
+     "課程頁未列最低均分。擇優錄取，滾動審理。"
+    ],
+    [
+     "輪次",
+     "第一輪 2026-12-01 已截止，第二輪 2027-03-01。"
+    ],
+    [
+     "上課",
+     "共 30 學分，多在平日晚上及星期六。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKUST MSc in Artificial Intelligence",
+     "https://seng.hkust.edu.hk/msc/ai"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-polyu-bd",
+   "subject": "ai",
+   "region": "香港 · 理大數據科學及人工智能",
+   "badge": "2027 入學",
+   "code": "理大",
+   "title": "人工智能及大數據計算理學碩士",
+   "en": "MSc in Artificial Intelligence and Big Data Computing",
+   "focus": "理工科學士可申請。其他專業要有三年資訊科技工作經驗。",
+   "intro": "收計算機、工程、資訊系統、數學或相關專業學士；其他專業須有至少三年相關資訊科技工作經驗。",
+   "chips": [
+    "約 HK$405,000（HK$13,500／學分）",
+    "2027-02-25（主輪）"
+   ],
+   "facts": [
+    [
+     "學費",
+     "約 HK$405,000（HK$13,500／學分）"
+    ],
+    [
+     "背景",
+     "計算機、工程、數學等；其他專業加 3 年經驗"
+    ],
+    [
+     "語言",
+     "雅思 6；托福 80"
+    ],
+    [
+     "截止",
+     "2027-02-25（主輪）"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai",
+   "details": [
+    [
+     "學費",
+     "每學分 HK$13,500。畢業須修 31 學分，其中 1 學分免費，按 30 學分計約 HK$405,000。"
+    ],
+    [
+     "入學背景",
+     "課程頁未列最低均分。"
+    ],
+    [
+     "學制",
+     "全日制 1 年，兼讀 2 年。非本地生須讀全日制。"
+    ]
+   ],
+   "sources": [
+    [
+     "PolyU 62037",
+     "https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-polyu-gen",
+   "subject": "ai",
+   "region": "香港 · 理大數據科學及人工智能",
+   "badge": "2027 入學",
+   "code": "理大",
+   "title": "生成式人工智能理學碩士",
+   "en": "MSc in Generative Artificial Intelligence",
+   "focus": "專攻生成式人工智能。背景要求和理大大數據課程相近。",
+   "intro": "收計算機、工程、數據科學、資訊系統、數學或相關專業學士；其他專業須有至少三年相關資訊科技工作經驗。",
+   "chips": [
+    "約 HK$426,000（HK$14,200／學分）",
+    "2027-02-25"
+   ],
+   "facts": [
+    [
+     "學費",
+     "約 HK$426,000（HK$14,200／學分）"
+    ],
+    [
+     "背景",
+     "計算機、工程、數學等；其他專業加 3 年經驗"
+    ],
+    [
+     "語言",
+     "雅思 6；托福 80"
+    ],
+    [
+     "截止",
+     "2027-02-25"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62002-gfm-gpm",
+   "details": [
+    [
+     "學費",
+     "每學分 HK$14,200。畢業須修 31 學分，其中 1 學分免費，按 30 學分計約 HK$426,000。"
+    ],
+    [
+     "入學背景",
+     "課程頁未列最低均分。"
+    ],
+    [
+     "學制",
+     "全日制 1 年，兼讀 2 年。"
+    ]
+   ],
+   "sources": [
+    [
+     "PolyU 62002",
+     "https://www.polyu.edu.hk/study/pg/tpg/2027/62002-gfm-gpm"
+    ],
+    [
+     "PolyU DSAI",
+     "https://www.polyu.edu.hk/dsai/study/tpg/mscgai/"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-cityu",
+   "subject": "ai",
+   "region": "香港 · 城大計算機系",
+   "badge": "2027 入學",
+   "code": "城大",
+   "title": "人工智能理學碩士",
+   "en": "MSc Artificial Intelligence · P75",
+   "focus": "計算機專業可直接申請。相近理工專業要配合相關工作經驗。",
+   "intro": "收計算機類學士；電子工程、應用數學等相關專業須有相關資訊科技工作經驗；具備相當資訊科技知識的其他學士也可申請。",
+   "chips": [
+    "以城大學費頁為準",
+    "2027-05-31"
+   ],
+   "facts": [
+    [
+     "學費",
+     "以城大學費頁為準"
+    ],
+    [
+     "背景",
+     "計算機類學士，或具備相當資訊科技基礎"
+    ],
+    [
+     "語言",
+     "雅思 6 加英語面試；托福 79；六級 450"
+    ],
+    [
+     "截止",
+     "2027-05-31"
+    ]
+   ],
+   "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p75",
+   "details": [
+    [
+     "入學背景",
+     "符合三項之一：計算機類學士；相關專業學士加資訊科技工作經驗；有相當資訊科技知識或背景的學士。未列最低均分。"
+    ],
+    [
+     "英語",
+     "雅思 6 分須通過英語面試。成績兩年內有效，不收多鄰國及托福家考。"
+    ],
+    [
+     "方向",
+     "可選自動駕駛、生成式人工智能或可信人工智能。"
+    ]
+   ],
+   "sources": [
+    [
+     "CityU P75",
+     "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p75"
+    ],
+    [
+     "CityU CS Admissions",
+     "https://www.cs.cityu.edu.hk/academic-programmes/msc-artificial-intelligence/admissions"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-cityu-biz",
+   "subject": "ai",
+   "region": "香港 · 城大商學院",
+   "badge": "商科可申",
+   "code": "城大",
+   "title": "商業人工智能理學碩士",
+   "en": "MSc Artificial Intelligence in Business · P85",
+   "focus": "商科背景也可申請。要有資訊系統或商科的中級知識。",
+   "intro": "學士學位，並具備資訊科技、資訊系統或商科的中級知識，可用本科課程或相關工作經驗證明。",
+   "chips": [
+    "HK$393,000",
+    "2027-05-31"
+   ],
+   "facts": [
+    [
+     "學費",
+     "HK$393,000"
+    ],
+    [
+     "背景",
+     "學士，有商科或資訊系統基礎"
+    ],
+    [
+     "語言",
+     "雅思 6 加英語面試；托福 79；六級 450"
+    ],
+    [
+     "截止",
+     "2027-05-31"
+    ]
+   ],
+   "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p85",
+   "details": [
+    [
+     "入學背景",
+     "課程頁未列最低均分。"
+    ],
+    [
+     "收生",
+     "2027 入學預計 150 人，共 30 學分。"
+    ],
+    [
+     "學制",
+     "全日制 1 年，兼讀 2 年。滾動審理。"
+    ]
+   ],
+   "sources": [
+    [
+     "CityU P85",
+     "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p85"
+    ],
+    [
+     "CityU College of Business",
+     "https://www.cb.cityu.edu.hk/masters/our-programmes/department-of-information-systems/msc-artificial-intelligence-in-business"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-cityu-inno",
+   "subject": "ai",
+   "region": "香港 · 城大系統工程",
+   "badge": "不限專業",
+   "code": "城大",
+   "title": "人工智能驅動創新理學碩士",
+   "en": "MSc AI-Driven Innovation · P89",
+   "focus": "所有專業的學士都可申請，適合轉專業的同學。",
+   "intro": "校方列明歡迎所有專業的學士學位持有人申請。",
+   "chips": [
+    "以城大學費頁為準",
+    "2027-01-31"
+   ],
+   "facts": [
+    [
+     "學費",
+     "以城大學費頁為準"
+    ],
+    [
+     "背景",
+     "學士，專業不限"
+    ],
+    [
+     "語言",
+     "雅思 6 加英語面試；托福 79；六級 450"
+    ],
+    [
+     "截止",
+     "2027-01-31"
+    ]
+   ],
+   "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-systems-engineering/p89",
+   "details": [
+    [
+     "入學背景",
+     "課程頁未列最低均分。"
+    ],
+    [
+     "課程",
+     "以人工智能應用和創新管理為主，共 30 學分。"
+    ],
+    [
+     "學制",
+     "全日制 1 年，兼讀 2 年。滾動審理。"
+    ]
+   ],
+   "sources": [
+    [
+     "CityU P89",
+     "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-systems-engineering/p89"
+    ]
+   ],
+   "checked": "2026-12-16"
+  },
+  {
+   "id": "ai-hkbu",
+   "subject": "ai",
+   "region": "香港 · 浸大",
+   "badge": "作品集",
+   "code": "浸大",
+   "title": "人工智能與數碼媒體理學碩士",
+   "en": "MSc in AI and Digital Media",
+   "focus": "偏媒體方向，要交作品集。學費在這組課程中較低。",
+   "intro": "須持榮譽學士學位，另交 500 字英文申請信、作品集及兩封推薦信，入圍者或須面試。",
+   "chips": [
+    "HK$180,000",
+    "非本地 2027-06-07；本地 07-23"
+   ],
+   "facts": [
+    [
+     "學費",
+     "HK$180,000"
+    ],
+    [
+     "背景",
+     "榮譽學士，另交作品集"
+    ],
+    [
+     "語言",
+     "雅思 6；托福 74；六級 450"
+    ],
+    [
+     "截止",
+     "非本地 2027-06-07；本地 07-23"
+    ]
+   ],
+   "url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-ai-and-digital-media",
+   "details": [
+    [
+     "申請材料",
+     "500 字英文申請信、作品集、兩封推薦信。課程頁未列最低均分。"
+    ],
+    [
+     "學制",
+     "全日制 1 年，兼讀 2 年，共 30 學分。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKBU MSc in AI and Digital Media",
+     "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-ai-and-digital-media"
+    ]
+   ],
+   "checked": "2026-12-16"
   },
   {
    "id": "rule-interview",
