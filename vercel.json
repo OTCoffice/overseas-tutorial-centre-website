@@ -14,17 +14,17 @@
     },
     {
       "source": "/countries/canada/finance/",
-      "destination": "/countries/canada/costs/",
+      "destination": "/zh/countries/canada/costs/",
       "permanent": true
     },
     {
       "source": "/countries/canada/living/",
-      "destination": "/countries/canada/costs/",
+      "destination": "/zh/countries/canada/costs/",
       "permanent": true
     },
     {
       "source": "/countries/canada/immigration/",
-      "destination": "/countries/canada/pgwp/",
+      "destination": "/zh/countries/canada/pgwp/",
       "permanent": true
     },
     {
@@ -63,6 +63,741 @@
         }
       ],
       "destination": "https://overseasuk.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/zh/about/",
+      "permanent": true
+    },
+    {
+      "source": "/application-service-standards/",
+      "destination": "/zh/application-service-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/australia-job-search-coaching/",
+      "destination": "/zh/australia-job-search-coaching/",
+      "permanent": true
+    },
+    {
+      "source": "/australia-office-presence/",
+      "destination": "/zh/australia-office-presence/",
+      "permanent": true
+    },
+    {
+      "source": "/australia-universities/charles-darwin-university/",
+      "destination": "/zh/australia-universities/charles-darwin-university/",
+      "permanent": true
+    },
+    {
+      "source": "/australia-vet-tafe-pathways/",
+      "destination": "/zh/australia-vet-tafe-pathways/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/canada/application/",
+      "destination": "/zh/countries/canada/application/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/canada/costs/",
+      "destination": "/zh/countries/canada/costs/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/canada/",
+      "destination": "/zh/countries/canada/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/canada/pgwp/",
+      "destination": "/zh/countries/canada/pgwp/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/canada/programmes/",
+      "destination": "/zh/countries/canada/programmes/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/canada/study-permit/",
+      "destination": "/zh/countries/canada/study-permit/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/canada/work/",
+      "destination": "/zh/countries/canada/work/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/hong-kong/",
+      "destination": "/zh/countries/hong-kong/",
+      "permanent": true
+    },
+    {
+      "source": "/countries/iceland/",
+      "destination": "/zh/countries/iceland/",
+      "permanent": true
+    },
+    {
+      "source": "/education-partners/",
+      "destination": "/zh/education-partners/",
+      "permanent": true
+    },
+    {
+      "source": "/english-foundation-pathway/",
+      "destination": "/zh/english-foundation-pathway/",
+      "permanent": true
+    },
+    {
+      "source": "/france-study-work-settlement-support/",
+      "destination": "/zh/france-study-work-settlement-support/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/admissions-email-clarification-pack-uk-aus/",
+      "destination": "/zh/insights/admissions-email-clarification-pack-uk-aus/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/ai-ppt-prompt-engineering-7-templates/",
+      "destination": "/zh/insights/ai-ppt-prompt-engineering-7-templates/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/anonymous-europe-business-planning/",
+      "destination": "/zh/insights/anonymous-europe-business-planning/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-482-skills-in-demand-employer-sponsorship-checklist/",
+      "destination": "/zh/insights/australia-482-skills-in-demand-employer-sponsorship-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-482-subsequent-entrant-de-facto-partner-guide-2026/",
+      "destination": "/zh/insights/australia-482-subsequent-entrant-de-facto-partner-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-acila-aged-care-visa-2026/",
+      "destination": "/zh/insights/australia-acila-aged-care-visa-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-aged-care-disability-allied-health-pr-routes-2026/",
+      "destination": "/zh/insights/australia-aged-care-disability-allied-health-pr-routes-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-agent-training-map-2026/",
+      "destination": "/zh/insights/australia-agent-training-map-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-ahpra-english-2026/",
+      "destination": "/zh/insights/australia-ahpra-english-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-early-childhood-register-2026/",
+      "destination": "/zh/insights/australia-early-childhood-register-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-electrician-otsr-2026/",
+      "destination": "/zh/insights/australia-electrician-otsr-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-employer-sponsorship-standard-business-sponsor-checklist/",
+      "destination": "/zh/insights/australia-employer-sponsorship-standard-business-sponsor-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-engineer-registration-2026/",
+      "destination": "/zh/insights/australia-engineer-registration-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-entrepreneur-visa-after-biip-closure-national-innovation-route/",
+      "destination": "/zh/insights/australia-entrepreneur-visa-after-biip-closure-national-innovation-route/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-hairdresser-rpl-certificate-employer-sponsorship-guide/",
+      "destination": "/zh/insights/australia-hairdresser-rpl-certificate-employer-sponsorship-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-health-vocation-pathway/",
+      "destination": "/zh/insights/australia-health-vocation-pathway/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-img-fast-pathways-2026/",
+      "destination": "/zh/insights/australia-img-fast-pathways-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-locum-pharmacist-fifo-career-guide/",
+      "destination": "/zh/insights/australia-locum-pharmacist-fifo-career-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-migration-program-2026-27-onshore-prioritisation-what-it-means/",
+      "destination": "/zh/insights/australia-migration-program-2026-27-onshore-prioritisation-what-it-means/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-new-zealand-provider-pathway-updates-2026/",
+      "destination": "/zh/insights/australia-new-zealand-provider-pathway-updates-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-nursing-anmac-2026/",
+      "destination": "/zh/insights/australia-nursing-anmac-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-occupational-therapy-2026/",
+      "destination": "/zh/insights/australia-occupational-therapy-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-online-safety-cyberbullying-legal-guide/",
+      "destination": "/zh/insights/australia-online-safety-cyberbullying-legal-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-pharmacist-opra-2026/",
+      "destination": "/zh/insights/australia-pharmacist-opra-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-physio-apep-2026/",
+      "destination": "/zh/insights/australia-physio-apep-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-self-sponsorship-company-sponsor-risk-check/",
+      "destination": "/zh/insights/australia-self-sponsorship-company-sponsor-risk-check/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-small-business-budget-2026-instant-asset-writeoff-startup-losses/",
+      "destination": "/zh/insights/australia-small-business-budget-2026-instant-asset-writeoff-startup-losses/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-small-business-fair-work-2026-casual-right-to-disconnect/",
+      "destination": "/zh/insights/australia-small-business-fair-work-2026-casual-right-to-disconnect/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-social-work-registration-2026/",
+      "destination": "/zh/insights/australia-social-work-registration-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-sole-trader-cyber-resilience-mental-health-2026/",
+      "destination": "/zh/insights/australia-sole-trader-cyber-resilience-mental-health-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-student-visa-2026-npl-md115-priority-processing/",
+      "destination": "/zh/insights/australia-student-visa-2026-npl-md115-priority-processing/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-training-visa-407-sponsorship-nomination-sequence-update/",
+      "destination": "/zh/insights/australia-training-visa-407-sponsorship-nomination-sequence-update/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-trust-guide/",
+      "destination": "/zh/insights/australia-trust-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/australia-vet-tafe-aqf-cost-duration-xian-landing-guide-2026/",
+      "destination": "/zh/insights/australia-vet-tafe-aqf-cost-duration-xian-landing-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/btec-business-dstar-dd-clearing-russell-group-strategy/",
+      "destination": "/zh/insights/btec-business-dstar-dd-clearing-russell-group-strategy/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/btec-othm-assignment-evidence-log-checklist/",
+      "destination": "/zh/insights/btec-othm-assignment-evidence-log-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/business-marketing-media-course-fit-portfolio-evidence-pack/",
+      "destination": "/zh/insights/business-marketing-media-course-fit-portfolio-evidence-pack/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/bytedance-scholarship-2026-ai-students-application-briefing/",
+      "destination": "/zh/insights/bytedance-scholarship-2026-ai-students-application-briefing/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/cambridge-ai-mphil-programmes-guide/",
+      "destination": "/zh/insights/cambridge-ai-mphil-programmes-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/cambridge-judge-chro-executive-education-adult-learners-guide-2026/",
+      "destination": "/zh/insights/cambridge-judge-chro-executive-education-adult-learners-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/canada-routes-panorama-study-immigration-work-finance-guide/",
+      "destination": "/zh/insights/canada-routes-panorama-study-immigration-work-finance-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/career-contract-signing-checklist/",
+      "destination": "/zh/insights/career-contract-signing-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/china-fine-art-sino-foreign-cooperation-programmes-2026/",
+      "destination": "/zh/insights/china-fine-art-sino-foreign-cooperation-programmes-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/china-university-official-admission-channels-2026/",
+      "destination": "/zh/insights/china-university-official-admission-channels-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/chinese-students-poland-nursing-study-employment-report-2026/",
+      "destination": "/zh/insights/chinese-students-poland-nursing-study-employment-report-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/czech-nursing-english-pathway-reality-check/",
+      "destination": "/zh/insights/czech-nursing-english-pathway-reality-check/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/east-asian-women-australia-migration-whv-citizenship/",
+      "destination": "/zh/insights/east-asian-women-australia-migration-whv-citizenship/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/english-test-choice-uk-aus-ielts-pte-det-checklist/",
+      "destination": "/zh/insights/english-test-choice-uk-aus-ielts-pte-det-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/foundation-vs-international-year-one-vs-direct-entry-uk-aus/",
+      "destination": "/zh/insights/foundation-vs-international-year-one-vs-direct-entry-uk-aus/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/hong-kong-ttps-us-universities-2026/",
+      "destination": "/zh/insights/hong-kong-ttps-us-universities-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/illawarra-grammar-training-questions-aeas-guide-2026/",
+      "destination": "/zh/insights/illawarra-grammar-training-questions-aeas-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/",
+      "destination": "/zh/insights/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/kcl-offer-holder-timeline-course-decisions/",
+      "destination": "/zh/insights/kcl-offer-holder-timeline-course-decisions/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/mainland-students-taiwan-postgraduate-degree-vs-exchange/",
+      "destination": "/zh/insights/mainland-students-taiwan-postgraduate-degree-vs-exchange/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/material-culture-book-history-collecting-chinese-translation-review/",
+      "destination": "/zh/insights/material-culture-book-history-collecting-chinese-translation-review/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/nclex-rn-2026-stream-b-taiwan-nursing-prep/",
+      "destination": "/zh/insights/nclex-rn-2026-stream-b-taiwan-nursing-prep/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/nclex-rn-bilingual-clinical-judgment-demo-launch/",
+      "destination": "/zh/insights/nclex-rn-bilingual-clinical-judgment-demo-launch/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/new-zealand-aewv-skill-level-3-english-requirement-2026/",
+      "destination": "/zh/insights/new-zealand-aewv-skill-level-3-english-requirement-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/nine-volume-editorial-system-textbook-as-edition/",
+      "destination": "/zh/insights/nine-volume-editorial-system-textbook-as-edition/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/nordic-power-electronics-phd-18-month-application-plan/",
+      "destination": "/zh/insights/nordic-power-electronics-phd-18-month-application-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/north-china-herald-leading-articles-research-significance/",
+      "destination": "/zh/insights/north-china-herald-leading-articles-research-significance/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/north-china-herald-war-diplomacy-editorial-corpus/",
+      "destination": "/zh/insights/north-china-herald-war-diplomacy-editorial-corpus/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/otc-free-english-check-tutor-student-matching/",
+      "destination": "/zh/insights/otc-free-english-check-tutor-student-matching/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/otc-free-study-abroad-application-agent-service/",
+      "destination": "/zh/insights/otc-free-study-abroad-application-agent-service/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/otc-othm-centre-renewal-2026/",
+      "destination": "/zh/insights/otc-othm-centre-renewal-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/othm-credits-australia-advanced-entry/",
+      "destination": "/zh/insights/othm-credits-australia-advanced-entry/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/othm-health-social-care-australia-vet-comparison/",
+      "destination": "/zh/insights/othm-health-social-care-australia-vet-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/othm-health-social-care-bilingual-study-series-plan/",
+      "destination": "/zh/insights/othm-health-social-care-bilingual-study-series-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/othm-social-care-aged-care-career-progression-route/",
+      "destination": "/zh/insights/othm-social-care-aged-care-career-progression-route/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/othm-uk-qualifications-global-career-pathways/",
+      "destination": "/zh/insights/othm-uk-qualifications-global-career-pathways/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/overseas-chinese-media-interview-guide/",
+      "destination": "/zh/insights/overseas-chinese-media-interview-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/overseas-supervision-nclex-rn-bilingual-study-companion-preview/",
+      "destination": "/zh/insights/overseas-supervision-nclex-rn-bilingual-study-companion-preview/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/poland-nursing-pwz-exam-language-details-2026/",
+      "destination": "/zh/insights/poland-nursing-pwz-exam-language-details-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/poland-nursing-pwz-licensing-2026/",
+      "destination": "/zh/insights/poland-nursing-pwz-licensing-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/portfolio-evidence-pack-marketing-media-business/",
+      "destination": "/zh/insights/portfolio-evidence-pack-marketing-media-business/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/reference-letter-briefing-pack-uk-aus/",
+      "destination": "/zh/insights/reference-letter-briefing-pack-uk-aus/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/segi-othm-level-6-diploma-to-master-malaysia/",
+      "destination": "/zh/insights/segi-othm-level-6-diploma-to-master-malaysia/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/soas-nstc-taiwan-scholarships-2026-27-application-guide/",
+      "destination": "/zh/insights/soas-nstc-taiwan-scholarships-2026-27-application-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/social-life-of-things-kopytoff-chinese-citation-mediated-translation/",
+      "destination": "/zh/insights/social-life-of-things-kopytoff-chinese-citation-mediated-translation/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/st-pauls-school-group-13-plus-pathways-durston-shrewsbury-house-2026/",
+      "destination": "/zh/insights/st-pauls-school-group-13-plus-pathways-durston-shrewsbury-house-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/stevens-i-983-section-5-stem-opt-training-plan-examples-2026/",
+      "destination": "/zh/insights/stevens-i-983-section-5-stem-opt-training-plan-examples-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/study-melbourne-hub-victoria-student-support-official-resource/",
+      "destination": "/zh/insights/study-melbourne-hub-victoria-student-support-official-resource/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/study-nsw-illawarra-grammar-school-briefing-2026/",
+      "destination": "/zh/insights/study-nsw-illawarra-grammar-school-briefing-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/study-nt-agent-training-certificate-otc-australia-meaning/",
+      "destination": "/zh/insights/study-nt-agent-training-certificate-otc-australia-meaning/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/summer-school-vaccine-medical-consent-parent-checklist/",
+      "destination": "/zh/insights/summer-school-vaccine-medical-consent-parent-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/tafe-sa-offshore-china-application-guide-2026/",
+      "destination": "/zh/insights/tafe-sa-offshore-china-application-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/taiwan-entry-permit-work-right-mainland-foreigners/",
+      "destination": "/zh/insights/taiwan-entry-permit-work-right-mainland-foreigners/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/taiwan-nursing-ahpra-stream-b-gcan-rn-pathway/",
+      "destination": "/zh/insights/taiwan-nursing-ahpra-stream-b-gcan-rn-pathway/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/taiwan-travelogue-critical-collection-methodology/",
+      "destination": "/zh/insights/taiwan-travelogue-critical-collection-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/taiwan-travelogue-multidimensional-literary-politics/",
+      "destination": "/zh/insights/taiwan-travelogue-multidimensional-literary-politics/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/taiwan-travelogue-pseudo-translation-comparative-literature/",
+      "destination": "/zh/insights/taiwan-travelogue-pseudo-translation-comparative-literature/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/taiwan-travelogue-reception-aesthetics-global-acceptance/",
+      "destination": "/zh/insights/taiwan-travelogue-reception-aesthetics-global-acceptance/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/transcript-grading-context-note-uk-aus-applications/",
+      "destination": "/zh/insights/transcript-grading-context-note-uk-aus-applications/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/ucas-offers-conditions-firm-insurance-checklist/",
+      "destination": "/zh/insights/ucas-offers-conditions-firm-insurance-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/ucsb-step-upp-gaokao-us-pathway-2026/",
+      "destination": "/zh/insights/ucsb-step-upp-gaokao-us-pathway-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/ucsb-tag-major-restrictions-2026/",
+      "destination": "/zh/insights/ucsb-tag-major-restrictions-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-aus-application-documents-checklist/",
+      "destination": "/zh/insights/uk-aus-application-documents-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-australia-marketing-media-master-application-portfolio/",
+      "destination": "/zh/insights/uk-australia-marketing-media-master-application-portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-chinese-local-business-website-refresh-market-report-2026/",
+      "destination": "/zh/insights/uk-chinese-local-business-website-refresh-market-report-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-company-australia-482-work-experience-ma-education-timeline-2026/",
+      "destination": "/zh/insights/uk-company-australia-482-work-experience-ma-education-timeline-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-entry-requirements-course-page-checklist/",
+      "destination": "/zh/insights/uk-entry-requirements-course-page-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-legal-english-intensive-course-summer-school-textbook-report/",
+      "destination": "/zh/insights/uk-legal-english-intensive-course-summer-school-textbook-report/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-online-safety-cyberbullying-legal-guide/",
+      "destination": "/zh/insights/uk-online-safety-cyberbullying-legal-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-personal-statement-evidence-first-checklist/",
+      "destination": "/zh/insights/uk-personal-statement-evidence-first-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-second-masters-scholarship-funding-guide-2026/",
+      "destination": "/zh/insights/uk-second-masters-scholarship-funding-guide-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-skilled-worker-sponsor-company-name-change-otc-case-study/",
+      "destination": "/zh/insights/uk-skilled-worker-sponsor-company-name-change-otc-case-study/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-skilled-worker-to-ilr-5-year-checklist-2026/",
+      "destination": "/zh/insights/uk-skilled-worker-to-ilr-5-year-checklist-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-summer-school-programme-awards-2026/",
+      "destination": "/zh/insights/uk-summer-school-programme-awards-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/uk-ucas-clearing-prep-evidence-pack-decision-matrix/",
+      "destination": "/zh/insights/uk-ucas-clearing-prep-evidence-pack-decision-matrix/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/university-of-windsor-msml-sport-management-internship-2026/",
+      "destination": "/zh/insights/university-of-windsor-msml-sport-management-internship-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/us-adjustment-of-status-viral-policy-claim-check/",
+      "destination": "/zh/insights/us-adjustment-of-status-viral-policy-claim-check/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/vietnam-the-dewey-schools-private-school-alliance-2026/",
+      "destination": "/zh/insights/vietnam-the-dewey-schools-private-school-alliance-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/othm-qualifications/",
+      "destination": "/zh/othm-qualifications/",
+      "permanent": true
+    },
+    {
+      "source": "/private-school-alliance/united-states/apis-hawaii/",
+      "destination": "/zh/private-school-alliance/united-states/apis-hawaii/",
+      "permanent": true
+    },
+    {
+      "source": "/private-school-alliance/united-states/",
+      "destination": "/zh/private-school-alliance/united-states/",
+      "permanent": true
+    },
+    {
+      "source": "/publishing/bilingual-study-support-market-report/",
+      "destination": "/zh/publishing/bilingual-study-support-market-report/",
+      "permanent": true
+    },
+    {
+      "source": "/publishing/btec-level-3-business-assignment-writing-toolkit/",
+      "destination": "/zh/publishing/btec-level-3-business-assignment-writing-toolkit/",
+      "permanent": true
+    },
+    {
+      "source": "/publishing/",
+      "destination": "/zh/publishing/",
+      "permanent": true
+    },
+    {
+      "source": "/reports/othm-australia-expansion/",
+      "destination": "/zh/reports/othm-australia-expansion/",
+      "permanent": true
+    },
+    {
+      "source": "/search/",
+      "destination": "/zh/search/",
+      "permanent": true
+    },
+    {
+      "source": "/services/career-contract-signing-support/",
+      "destination": "/zh/services/career-contract-signing-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/zh/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/language-context-studio/",
+      "destination": "/zh/services/language-context-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/services/malaysia-study/",
+      "destination": "/zh/services/malaysia-study/",
+      "permanent": true
+    },
+    {
+      "source": "/services/personal-statement-support/",
+      "destination": "/zh/services/personal-statement-support/",
+      "permanent": true
+    },
+    {
+      "source": "/services/university-application-advisory/",
+      "destination": "/zh/services/university-application-advisory/",
+      "permanent": true
+    },
+    {
+      "source": "/services/visa-application-support/",
+      "destination": "/zh/services/visa-application-support/",
+      "permanent": true
+    },
+    {
+      "source": "/study-group-2026-applications/",
+      "destination": "/zh/study-group-2026-applications/",
+      "permanent": true
+    },
+    {
+      "source": "/usa-summer-work-travel/",
+      "destination": "/zh/usa-summer-work-travel/",
       "permanent": true
     }
   ],
