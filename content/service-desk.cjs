@@ -64,6 +64,7 @@ const groups=[
       ["日本IT","/zh/services/japan-it/","計算機專業去日本：東大京大修士、英語項目、院試、新卒就活與工作簽證。"],
       ["日本讀研","/zh/services/japan-graduate-application/","修士與研究生路線、研究科與導師、研究計畫及出願準備。"],
       ["美研申請","/zh/services/us-masters-application/","美國授課碩士：第二輪截止、雅思 7.0／7.5 門檻、12 所名校英語要求。"],
+      ["美國合作","/zh/services/us-partner-schools/","美國簽約院校免代辦費：本特利大學本科及碩士學費、截止與語言要求，持續更新。"],
       ["港碩申請","/zh/services/hong-kong-taught-masters/","港大、中大、科大、理大、城大授課碩士截止輪次、面試通知與 IANG。"],
       ["韓國設計","/zh/services/korea-art-design-study/","弘益、國民、首爾大等 16 所設計藝術院校：TOPIK、作品集、本科插班碩士。"],
       ["韓國聲樂","/zh/services/korea-vocal-music/","首爾大學、延世、梨花、韓藝綜等 13 所聲樂院校：實技曲目、韓語門檻與學費。"],
