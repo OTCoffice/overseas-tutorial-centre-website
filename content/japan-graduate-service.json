@@ -2,7 +2,7 @@
  "slug": "japan-graduate-application",
  "path": "/zh/services/japan-graduate-application/",
  "titleZh": "日本大學院選校與申請規劃",
- "summaryZh": "日本修士與研究生路線、研究科與導師選擇、研究計畫、出願材料、面試及申請時間安排。",
+ "summaryZh": "日本修士與研究生路線、研究科與導師選擇、設計修士院校、私塾挑選與退費規則、研究計畫、出願材料及時間安排。",
  "sections": [
   {
    "heading": "申請路線",
@@ -73,7 +73,7 @@
  "socialImageSource": "share-only",
  "directory": {
   "title": "日本大學院申請全攻略 / JAPAN GRADUATE SCHOOL GUIDE",
-  "subtitle": "路線、選校、材料、時間與費用一頁看清；點卡片按鈕直達官方資料或諮詢。",
+  "subtitle": "路線、選校、設計修士、私塾挑選、材料與費用一頁看清；點卡片按鈕直達官方資料或諮詢。",
   "searchPlaceholder": "搜尋關鍵詞（如 研究生／COE／研究計畫）",
   "tabs": [
    {
@@ -83,6 +83,14 @@
    {
     "id": "select",
     "label": "選校與要求"
+   },
+   {
+    "id": "design",
+    "label": "設計修士"
+   },
+   {
+    "id": "juku",
+    "label": "私塾挑選"
    },
    {
     "id": "schools",
@@ -234,6 +242,192 @@
      "label": "早稻田日語授課招生 ↗",
      "href": "https://www.waseda.jp/inst/admission/en/graduate/japanese/"
     }
+   },
+   {
+    "tab": "design",
+    "mini": true,
+    "region": "東京",
+    "title": "東京藝大",
+    "zh": "東京藝術大學",
+    "en": "Tokyo University of the Arts",
+    "loc": "東京 Tokyo",
+    "prog": "設計專攻 Design（修士）",
+    "fee": "¥642,960／年；入學料 ¥338,400",
+    "len": "2 年；2026 年度第 2 期為 11 月出願、2 月考試",
+    "req": "作品集＋約 2,000 字研究計畫，過了再交作品原件及面試；日語要求以當期簡章為準",
+    "tag": "國立",
+    "href": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2025/07/2026finearts_master_guideline.pdf"
+   },
+   {
+    "tab": "design",
+    "mini": true,
+    "region": "東京",
+    "title": "武藏野美",
+    "zh": "武藏野美術大學",
+    "en": "Musashino Art University",
+    "loc": "東京 Tokyo",
+    "prog": "設計專攻：視覺傳達、工藝工業、空間演出、基礎設計學、設計情報學、建築",
+    "fee": "¥1,270,000／年；留學生另收環境整備費 ¥363,000／年",
+    "len": "2 年；2027 年度 8 月及 11 月底兩批出願",
+    "req": "日語 N2 或留考日語 200 分以上；視覺傳達、空間演出等建議 N1 或 280 分",
+    "tag": "私立",
+    "href": "https://www.musabi.ac.jp/wp-content/uploads/2026/07/2027_master_guideline_1.pdf"
+   },
+   {
+    "tab": "design",
+    "mini": true,
+    "region": "東京",
+    "title": "多摩美術",
+    "zh": "多摩美術大學",
+    "en": "Tama Art University",
+    "loc": "東京 Tokyo",
+    "prog": "設計專攻：平面、產品、織品、環境、情報設計；另有統合設計專攻",
+    "fee": "¥1,237,000／年（2026）；設施費 ¥240,000",
+    "len": "2 年；2027 年度 12 月 1–8 日出願、1 月底考試",
+    "req": "日語 N1，或留考日語 260 分＋記述 35 分；提交作品、小論文、日語面試",
+    "tag": "私立",
+    "href": "https://www.tamabi.ac.jp/wp-content/uploads/2026/07/2027master.pdf"
+   },
+   {
+    "tab": "design",
+    "mini": true,
+    "region": "京都",
+    "title": "京都工纖",
+    "zh": "京都工藝纖維大學",
+    "en": "Kyoto Institute of Technology",
+    "loc": "京都 Kyoto",
+    "prog": "設計學專攻 Design（留學生特別入試）",
+    "fee": "¥535,800／年；入學料 ¥282,000",
+    "len": "2 年；2027 年 4 月入學為 11 月上旬出願、12 月考試",
+    "req": "要交 TOEIC 成績；專門科目（實技或筆試）＋口試；須有修讀所需日語",
+    "tag": "國立",
+    "href": "https://ac.web.kit.ac.jp/02/nyushi/yoko/in/R09syushi_syakaijin_gaikokujin.pdf"
+   },
+   {
+    "tab": "design",
+    "mini": true,
+    "region": "福岡",
+    "title": "九大設計",
+    "zh": "九州大學藝術工學府",
+    "en": "Kyushu University, Graduate School of Design",
+    "loc": "福岡 Fukuoka",
+    "prog": "藝術工學專攻：策略設計、環境設計、人間生活設計、媒體設計等",
+    "fee": "¥535,800／年；入學料 ¥282,000",
+    "len": "2 年；4 月／10 月入學",
+    "req": "托福 44 或雅思 4.0 以上；自薦入試面試可選日語或英語",
+    "tag": "國立",
+    "href": "https://www.design.kyushu-u.ac.jp/_cms_dir/wp-content/uploads/2026/03/367089ed8ab8b465afe378057cf6b032.pdf"
+   },
+   {
+    "tab": "design",
+    "mini": true,
+    "region": "京都",
+    "title": "京都市藝",
+    "zh": "京都市立藝術大學",
+    "en": "Kyoto City University of Arts",
+    "loc": "京都 Kyoto",
+    "prog": "美術研究科設計專攻 Design",
+    "fee": "¥535,800／年；入學金 ¥482,000（2025，日本留學網 JPSS）",
+    "len": "2 年；日期以簡章為準",
+    "req": "日語 N2 以上；與日本考生同一選拔",
+    "tag": "公立",
+    "href": "https://www.jpss.jp/ja/grad/124/457/"
+   },
+   {
+    "id": "juku-first",
+    "tab": "juku",
+    "region": "第一步",
+    "title": "先定學校",
+    "chips": [
+     "先看簡章",
+     "再找私塾"
+    ],
+    "desc": "同是設計修士，各校考法不同：藝大看作品集和研究計畫，武藏野美各課程有自己的題型，京都工纖有專門科目考試。先定 3 所目標校和專攻，再拿簡章去問私塾哪位老師教這一科。",
+    "noteLabel": "一句話",
+    "note": "說不清你目標校考什麼的私塾，先不要付錢。"
+   },
+   {
+    "id": "juku-teacher",
+    "tab": "juku",
+    "region": "試聽時問",
+    "title": "看老師",
+    "chips": [
+     "誰來上課",
+     "同專攻案例",
+     "改幾次"
+    ],
+    "desc": "問清四件事：任課老師讀的是哪所學校哪個專攻；近兩年考上同一專攻的有幾人，同一個人考上幾所是否重複計算；作品集和研究計畫各改幾次；老師中途離職怎麼換。",
+    "noteLabel": "一句話",
+    "note": "合格榜看同專攻人數，不看總數。"
+   },
+   {
+    "id": "juku-contract",
+    "tab": "juku",
+    "region": "簽約之前",
+    "title": "看合約",
+    "chips": [
+     "總額",
+     "課時",
+     "退費條款"
+    ],
+    "desc": "要書面合約，不只看聊天記錄。上面應有總金額（入學金、教材費分列）、總課時與單價、有效期、退費算法、換老師和停課的處理。口頭答應的「考不上退款」也要寫進去，並寫明條件。",
+    "noteLabel": "一句話",
+    "note": "分期付比一次付清穩妥。"
+   },
+   {
+    "id": "juku-refund",
+    "tab": "juku",
+    "region": "中途不讀",
+    "title": "退費規則",
+    "chips": [
+     "滿 2 個月",
+     "超 5 萬日圓",
+     "上限 2 萬"
+    ],
+    "desc": "在日本，法律規定的「學習塾」合約，期間超過 2 個月且總額超過 ¥50,000，可以中途解約。開課前最多扣 ¥11,000；開課後扣已上課的費用，另加 ¥20,000 或一個月學費中較低的一個，多收的要退。大學院美術私塾是否屬於這一類，要看課程內容。",
+    "noteLabel": "一句話",
+    "note": "先問私塾：你們的合約適用特定商取引法嗎？",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.no-trouble.caa.go.jp/what/continuousservices/"
+    },
+    "more": "<p>中文摘要。日本消費者廳《特定商取引法指南》「特定繼續的役務提供」：學習塾指為準備入學考試（幼稚園、小學除外）或補習學校課程而提供的學力教學，須在業者指定場所進行；只收重考生的課程不在範圍內。條件為期間超過 2 個月、總額超過 5 萬日圓。解約賠償上限：開課前 11,000 日圓；開課後為已提供服務的對價，加 2 萬日圓或一個月授課費中較低者。該頁沒有寫明大學院入試及美術實技課，個案請向消費生活中心確認。核對日期 2026-12-16。</p>"
+   },
+   {
+    "id": "juku-cooling",
+    "tab": "juku",
+    "region": "剛簽約",
+    "title": "八日解約",
+    "chips": [
+     "8 日內",
+     "書面通知"
+    ],
+    "desc": "適用上述法律的合約，從收到法定書面那天起 8 日內，可以用書面或電子方式無條件解約。業者說謊或施壓令你沒有行使，過了 8 日仍可解約。不適用的合約，就按合約條款和消費者契約法處理。",
+    "noteLabel": "一句話",
+    "note": "解約通知要留底，寫明日期。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.no-trouble.caa.go.jp/what/continuousservices/"
+    },
+    "more": "<p>中文摘要。日本消費者廳《特定商取引法指南》「特定繼續的役務提供」：自收到法定書面之日起 8 日內，可以書面或電磁記錄解除合約；因業者不實告知或威迫而未行使的，期限過後仍可解除。核對日期 2026-12-16。</p>"
+   },
+   {
+    "id": "juku-help",
+    "tab": "juku",
+    "region": "談不攏時",
+    "title": "打 188",
+    "chips": [
+     "消費者熱線",
+     "留好單據"
+    ],
+    "desc": "在日本撥 188，會轉到就近的消費生活中心。帶上合約、付款記錄、已上課時和聊天記錄。東京都 2020 年處理過留學生中途退學不獲退費的個案，委員會認為「一律不退」的條款可能超出法律容許的範圍，但該案沒有作出最後裁決。",
+    "noteLabel": "一句話",
+    "note": "寫著「概不退款」也可以先去問，不要自己認賠。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.shouhiseikatu.metro.tokyo.lg.jp/sodan/kyusai/documents/88funsou201020.pdf"
+    },
+    "more": "<p>中文摘要。東京都消費者被害救濟委員會 2020 年 10 月 20 日報告「日本語教育服務中途解約糾紛」：申請人為準備考大學院的留學生。委員會指出，中途解約後一律不退對應期間學費的特約，可能超出消費者契約法第 9 條所指的平均損害；升學課程是否屬特定商取引法的「語學教授」須看實際內容。因業者改由法院處理，委員會沒有作出解決方案。核對日期 2026-12-16。</p>"
    },
    {
     "tab": "schools",
@@ -564,7 +758,7 @@
     }
    }
   ],
-  "footer": "<span id=\"section-8\">資料核查：2026年12月9日（院校學費、生活費）；其餘 2026年10月28日。具體資格、日期、費用及選拔方式以申請研究科當期簡章為準。</span>"
+  "footer": "<span id=\"section-8\">資料核查：2026年12月16日（設計修士、私塾退費）；2026年12月9日（院校學費、生活費）；其餘 2026年10月28日。具體資格、日期、費用及選拔方式以申請研究科當期簡章為準。</span>"
  },
  "bodyFormat": "card-directory"
 }
