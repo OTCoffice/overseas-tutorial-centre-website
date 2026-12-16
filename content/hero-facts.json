@@ -324,9 +324,15 @@
  ],
  "/zh/countries/germany": [
   {
+   "tab": "costs",
+   "value": "花費就業",
+   "count": "6 項",
+   "note": "月花費、房租、藍卡"
+  },
+  {
    "tab": "overview",
    "value": "留學概覽",
-   "count": "4 項",
+   "count": "5 項",
    "note": "學費、收費院校、授課語言"
   },
   {
@@ -339,7 +345,7 @@
    "tab": "masters",
    "value": "碩士申請",
    "count": "3 項",
-   "note": "APS 審核、遞交途徑、轉專業"
+   "note": "APS、遞交、轉專業"
   },
   {
    "tab": "phd",

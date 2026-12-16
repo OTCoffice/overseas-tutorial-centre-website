@@ -2,18 +2,22 @@
  "slug": "germany-study",
  "path": "/zh/countries/germany/",
  "name": "德國留學",
- "titleZh": "德國留學｜碩士申請、博士套磁、APS 審核、限制提款帳戶｜海外督導 OTC",
- "summaryZh": "德國公立大學碩博申請規劃：APS 審核、uni-assist 遞交、德語／英語授課課程、博士職位套磁與研究所崗位、限制提款帳戶與簽證、畢業找工。",
- "hero": "公立大學多數免學費，碩博銜接順，理工科研究職位多。",
+ "titleZh": "德國留學｜每月花費、免學費大學、APS 審核與畢業找工作｜海外督導 OTC",
+ "summaryZh": "德國留學一個月要花多少錢、各城市房租、學生打工收入、畢業找工作和歐盟藍卡年薪門檻；另有本科、碩士、博士申請、APS 審核及限制提款帳戶說明。",
+ "hero": "公立大學多數免學費，花費主要在房租；畢業後有最長 18 個月找工作。",
  "shareImageZh": "/assets/social/germany-og.png",
  "socialImageVersion": "v=20261126-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "directory": {
   "title": "德國留學",
   "tabs": [
+   {
+    "id": "costs",
+    "label": "花費就業"
+   },
    {
     "id": "overview",
     "label": "留學概覽"
@@ -48,6 +52,84 @@
   "tip": "先確認課程學分、授課語言與申請截止，再安排 APS、材料及資金。",
   "groupTitle": "全部要點",
   "cards": [
+   {
+    "id": "germany-cost",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "每月花費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一個月要花多少 <i>Monthly budget</i></span><span class=\"ap-v tbd\">€1,000 起</span></p><p class=\"ap-en\">Monthly budget（估算）</p><div class=\"ap-tags\"><span>看城市</span><span>自己煮飯</span><span>含保險</span></div><div class=\"ap-g\"><b>三種城市</b><dl><dt>萊比錫等</dt><dd class=\"ap-fee\">約 €1,000</dd><dt>柏林漢堡</dt><dd class=\"ap-fee\">約 €1,270</dd><dt>慕尼黑</dt><dd class=\"ap-fee\">約 €1,500</dd></dl></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>房租</dt><dd class=\"ap-fee\">€450／650／850</dd><dt>保險</dt><dd class=\"ap-fee\">約 €145</dd><dt>吃飯雜費</dt><dd class=\"ap-fee\">約 €350–450</dd><dt>學期費</dt><dd class=\"ap-fee\">分攤約 €65</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>差距主要在房租，選對城市一年能省好幾萬人民幣。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/"
+    },
+    "more": "<p>估算方法：合租房租（萊比錫一類城市取 €450，柏林、漢堡取中位數 €650，慕尼黑取 €850）＋學生健保及護理保險約 €145＋伙食、電話及雜費＋學期費每月分攤。伙食及雜費為 OTC 估算。來源：德國學術交流中心財務頁；房租見「各城房租」卡；保險據技術人員健保公司 2026 年學生保費 €141.16–146.29／月。</p><p><small>核對：2026-12-16，以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-rent",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "各城房租",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">合租單間房租 <i>Shared-flat rents</i></span><span class=\"ap-v ok\">均價 €510</span></p><p class=\"ap-en\">WG room · Winter 2026/27</p><div class=\"ap-tags\"><span>合租單間</span><span>中位數</span><span>多為含暖氣</span></div><div class=\"ap-g\"><b>每月房租</b><dl><dt>慕尼黑</dt><dd class=\"ap-fee\">€850</dd><dt>柏林、漢堡</dt><dd class=\"ap-fee\">€650</dd><dt>科隆</dt><dd class=\"ap-fee\">€640</dd><dt>法蘭克福</dt><dd class=\"ap-fee\">€630</dd><dt>較便宜</dt><dd class=\"ap-yes\">特里爾、耶拿、馬格德堡、哈勒、開姆尼茨</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學生宿舍更省，但要排隊，拿到錄取就馬上申請。</p>",
+    "primary": {
+     "label": "數據來源",
+     "href": "https://www.wg-gesucht.de/presse/studentische-wohnkosten/wintersemester-2026-2027-wg-zimmer-mieten"
+    },
+    "more": "<p>摩西・孟德爾頌研究所與合租平台分析 90 個大學城市：2026/27 冬季學期合租單間平均約 €510／月，與上一年相若；慕尼黑中位數 €850，柏林、漢堡各 €650，科隆 €640，法蘭克福 €630。</p><p><small>核對：2026-12-16，以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-income",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "打工收入",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生打工能賺多少 <i>Student jobs</i></span><span class=\"ap-v ok\">時薪 €13.90</span></p><p class=\"ap-en\">Minimum wage 2026</p><div class=\"ap-tags\"><span>每週 20 小時</span><span>小時工</span><span>學期假全職</span></div><div class=\"ap-g\"><b>算一算</b><dl><dt>最低時薪</dt><dd class=\"ap-fee\">2026 年 €13.90；2027 年 €14.60</dd><dt>小時工</dt><dd class=\"ap-fee\">每月上限 €603，約 43 小時</dd><dt>一年上限</dt><dd class=\"ap-score\">140 個全日或 280 個半日</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>簽證</dt><dd class=\"ap-no\">打工收入一般不能代替存款證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工可以補伙食和房租，不要指望靠它付全部開銷。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mindestlohn-kommission.de/"
+    },
+    "more": "<p>德國最低時薪自 2026 年 1 月 1 日起為 €13.90，2027 年 1 月 1 日起為 €14.60；小時工每月收入上限 2026 年為 €603。工作日數規定見「讀書打工」卡。</p><p><small>核對：2026-12-16，以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-jobs",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "就業行情",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業好不好找工作 <i>Graduate job market</i></span><span class=\"ap-v tbd\">看專業德語</span></p><p class=\"ap-en\">After graduation</p><div class=\"ap-tags\"><span>近年較難</span><span>德語加分</span><span>實習加分</span></div><div class=\"ap-g\"><b>留德比例</b><dl><dt>進入職場</dt><dd class=\"ap-yes\">約 45% 的新生日後以專業人才身份在德國就業</dd><dt>長期留下</dt><dd class=\"ap-yes\">約 34% 留到退休</dd><dt>想留下</dt><dd class=\"ap-score\">約三分之二的國際生</dd></dl></div><div class=\"ap-g\"><b>現實</b><dl><dt>純英語職位</dt><dd class=\"ap-no\">少，競爭大</dd><dt>德語</dt><dd class=\"ap-score\">多數崗位要 B2 以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>能留，但不是自動留；讀書時就要學德語、做實習。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.daad.de/en/the-daad/communication-publications/press/press_releases/internationale-studierende-wollen-bleiben-grosse-chancen-fuer-den-deutschen-arbeitsmarkt/"
+    },
+    "more": "<p>德國經濟研究所受德國學術交流中心委託的研究（2026 年 9 月公布）指，每屆國際新生約 45% 畢業後成為德國的專業人才，約 34% 會留到退休。另一項兩萬多名學生的調查中，三分之二打算畢業後留下。職位難度及德語要求為 OTC 的一般經驗，各專業差別大。</p><p><small>核對：2026-12-16，以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-bluecard",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "歐盟藍卡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業後的工作居留 <i>EU Blue Card</i></span><span class=\"ap-v ok\">有優惠線</span></p><p class=\"ap-en\">Salary threshold 2026–27</p><div class=\"ap-tags\"><span>看年薪</span><span>三年內畢業</span><span>看專業</span></div><div class=\"ap-g\"><b>最低年薪（稅前）</b><dl><dt>2026 年</dt><dd class=\"ap-fee\">€50,700；畢業三年內 €45,934.20</dd><dt>2027 年</dt><dd class=\"ap-fee\">€53,100；畢業三年內 €48,108.60</dd></dl></div><div class=\"ap-g\"><b>先拿到</b><dl><dt>工作合同</dt><dd class=\"ap-score\">與學歷相關的合資格工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>剛畢業的人走較低的年薪線，三年內要用掉這個優惠。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card"
+    },
+    "more": "<p>德國官方門戶列明，2026 年歐盟藍卡年薪門檻為 €50,700，緊缺職業及畢業三年內的高校畢業生為 €45,934.20，後者須經聯邦勞工局批准。2027 年 1 月 1 日起分別調至 €53,100 及 €48,108.60（據移民律師行公告）。</p><p><small>核對：2026-12-16，以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-plan",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "留德節奏",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">從入學到找工作 <i>Study-to-work plan</i></span><span class=\"ap-v ok\">提前兩年</span></p><p class=\"ap-en\">Timeline</p><div class=\"ap-tags\"><span>先學德語</span><span>再做實習</span><span>最後求職</span></div><div class=\"ap-g\"><b>按時間做</b><dl><dt>出國前</dt><dd class=\"ap-score\">德語學到 A2–B1</dd><dt>第一年</dt><dd class=\"ap-score\">德語 B2；找校內或專業兼職</dd><dt>第二年</dt><dd class=\"ap-score\">到企業實習或寫畢業論文</dd><dt>畢業後</dt><dd class=\"ap-yes\">最長 18 個月求職居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>論文和實習做過的公司，往往是第一份工作的來源。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-residence/types/studying"
+    },
+    "more": "<p>德國學位畢業生可申請最長 18 個月的求職居留，期間可從事任何工作；找到合資格工作後轉工作居留或歐盟藍卡。時間安排為 OTC 建議。</p><p><small>核對：2026-12-16，以官方最新公布為準。</small></p>"
+   },
    {
     "id": "germany-1",
     "tab": "overview",
