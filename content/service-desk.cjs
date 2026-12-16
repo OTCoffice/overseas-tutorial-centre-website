@@ -70,6 +70,7 @@ const groups=[
       ["韓國設計","/zh/services/korea-art-design-study/","弘益、國民、首爾大等 16 所設計藝術院校：TOPIK、作品集、本科插班碩士。"],
       ["韓國藝管","/zh/services/korea-arts-management/","文化藝術經營碩士：25 所大學逐校列明學費、韓語、上課時間，附慶熙中央對比。"],
       ["韓國聲樂","/zh/services/korea-vocal-music/","首爾大學、延世、梨花、韓藝綜等 13 所聲樂院校：實技曲目、韓語門檻與學費。"],
+      ["音樂劇","/zh/services/korea-musical-theatre/","韓國音樂劇演員路線：韓藝綜、西京、首爾藝大、檀國等外國人招生、韓語門檻、實技與補習班簽證。"],
       ["韓國碩士","/zh/services/korea-masters-application/","選校、入學要求、學費與獎學金；合作院校免費代辦。"],
       ["中東碩士","/zh/services/middle-east-masters/","沙特、阿聯、卡塔爾、埃及、約旦、摩洛哥碩士：全額獎學金、阿語碩士、學費與要求。"],
       ["香港研博","/zh/services/hong-kong-research-degree-application/","MPhil、PhD、研究計劃、導師與 PGS 資助。"],
