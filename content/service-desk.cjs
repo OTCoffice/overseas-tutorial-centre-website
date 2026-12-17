@@ -39,6 +39,7 @@ const groups=[
       ["高中升本","/zh/services/high-school-to-degree/","高中畢業拿大專或本科：成考、自考、國家開放大學，OTHM 銜接英國 Top-up。"],
       ["韓國插班","/zh/services/korea-transfer-application/","可插年級、學士編入、學分轉換、TOPIK 與語學堂銜接，比較插班與讀碩。"],
       ["大學申請","/zh/services/university-application-advisory/","選校、材料規劃、申請進度與院校溝通。"],
+      ["UCL本科","/zh/services/ucl-undergraduate/","UCL 51 個本科專業的發錄取比例、分數線、雅思與學費對照。"],
       ["入學面試","/zh/services/university-interview-coaching/","Kira 限時錄影、書面補充申請、經歷整理及模擬回饋。"],
       ["獸醫面試","/zh/services/vet-school-interview/","英國獸醫學院 MMI 題庫、全真模擬與書面回饋。"],
       ["申請流程","/zh/study-planning/#apply","查看申請材料、提交方式及錄取後安排。"],

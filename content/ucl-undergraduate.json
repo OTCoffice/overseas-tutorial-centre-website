@@ -1,0 +1,863 @@
+{
+ "slug": "ucl-undergraduate",
+ "name": "UCL本科",
+ "sub": "按學系發錄取比例選專業",
+ "summary": "UCL 哪些本科專業較好進？按官方申請數據列出 51 個課程：各學系發錄取比例、A-level 與 IB 分數線、雅思托福、指定科目及 2027 年國際生學費。",
+ "audience": "想申請 UCL 本科、正在比較專業難度的學生和家長。",
+ "items": [
+  [
+   "專業比較",
+   "按成績、科目和興趣比較 UCL 各系。"
+  ],
+  [
+   "選校組合",
+   "搭配其他英國大學，填滿 UCAS 志願。"
+  ],
+  [
+   "文書準備",
+   "個人陳述、推薦信材料。"
+  ],
+  [
+   "申請跟進",
+   "UCAS 遞交、補件與錄取條件。"
+  ]
+ ],
+ "materials": "現讀課程與年級、已有或預估成績、修讀科目、雅思或托福成績、想讀的方向、入學年份及預算。",
+ "english": "UCL UNDERGRADUATE",
+ "line": "Courses · Offer Rates · Entry Requirements",
+ "related": "/zh/universities/united-kingdom/university-college-london/",
+ "relatedName": "倫敦大學學院",
+ "path": "/zh/services/ucl-undergraduate/",
+ "titleZh": "UCL 本科哪個專業好進｜各系發錄取比例、分數線、雅思與學費｜海外督導 OTC",
+ "shareImageZh": "/assets/social/ucl-undergraduate-share-20261217.png",
+ "socialImageVersion": "v=20261217-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-17",
+ "feeScope": "首次選校評估免費。UCL 屬於收費代辦的院校，申請代辦費按課程數目和服務內容確認，開始前書面列明。",
+ "thirdPartyCosts": "UCAS 報名費、語言考試、LNAT 等入學考試、翻譯公證及簽證費由申請人支付。",
+ "outcomes": "錄取由 UCL 決定，OTC 不保證錄取。",
+ "intro": "倫敦大學學院（UCL，QS 2027 綜合排名第 8）整體約每 10 份申請發出 4 份錄取，但學系之間差距很大：美洲研究所超過九成，統計系只有一成。卡片右上角是該學系 2026–27 申請季「發出錄取 ÷ 收到申請」的比例，由 UCL 公布的人數算出，包含英國和國際申請人，不等於個人的錄取機會。比例高，多半是因為報的人少，分數線並沒有降低：UCL 本科最低一檔是 ABB。好進也不等於好畢業，選專業仍要看自己能不能讀下去。",
+ "china": "中國高考成績：UCL 中國學生頁面列出的本科入學資格是 A-level 或 IB；另可用認可大學讀滿兩年本科、均分 90% 申請，頁面沒有列出高考。普高學生可先讀 UCL 的國際預科（UPC）。",
+ "summaryZh": "UCL 哪些本科專業較好進？按官方申請數據列出 51 個課程：各學系發錄取比例、A-level 與 IB 分數線、雅思托福、指定科目及 2027 年國際生學費。",
+ "dir": {
+  "tabs": [
+   "低分門檻",
+   "社科",
+   "人文",
+   "理科醫學",
+   "熱門難進"
+  ],
+  "title": "課程目錄",
+  "subtitle": "精選 51 個 UCL 本科，各組按學系發錄取比例由高到低排列。完整課程見 UCL 官網。",
+  "search": "搜尋 地理、ABB、數學",
+  "tip": "發錄取比例以學系為單位，同系不同課程會有差別。分數線、學費為 2027 年入學，核對 2026-12-17。",
+  "group": "按類瀏覽"
+ },
+ "groups": [
+  {
+   "id": "low",
+   "label": "低分門檻",
+   "desc": "ABB 起，UCL 本科最低一檔分數線",
+   "anchor": "sec-low",
+   "heroNote": "發錄取 41–85%"
+  },
+  {
+   "id": "soc",
+   "label": "社科",
+   "desc": "人類、地理、社會、經濟等",
+   "anchor": "sec-soc",
+   "heroNote": "發錄取 52–94%"
+  },
+  {
+   "id": "hum",
+   "label": "人文",
+   "desc": "歷史、文學、哲學、藝術史",
+   "anchor": "sec-hum",
+   "heroNote": "發錄取 52–79%"
+  },
+  {
+   "id": "sci",
+   "label": "理科醫學",
+   "desc": "生物醫學、物理、環境與工程",
+   "anchor": "sec-sci",
+   "heroNote": "發錄取 53–90%"
+  },
+  {
+   "id": "hot",
+   "label": "熱門難進",
+   "desc": "申請人數多，分數達標也不一定錄取",
+   "anchor": "sec-hot",
+   "heroNote": "發錄取 10–34%"
+  }
+ ],
+ "cards": [
+  [
+   "低分門檻",
+   "人道研究",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">風險與減災學系 <i>Risk and Disaster Reduction</i></span><span class=\"ap-v ok\">發錄取 85%</span></p><p class=\"ap-en\">Global Humanitarian Studies BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS LL80</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£30,700／年（2027 入學）</dd><dt>錄取數據</dt><dd>602 人申請，513 人獲錄取，69 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不限科目、學費在本頁最低，文理背景都能報。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/global-humanitarian-studies-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Global Humanitarian Studies BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 LL80，所屬 Risk and Disaster Reduction。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 2 級。國際生學費 £30,700／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 602 份申請，發出 513 份錄取，69 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/global-humanitarian-studies-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Global Humanitarian Studies BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low",
+    "id": "topic-0"
+   }
+  ],
+  [
+   "低分門檻",
+   "語言文化",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲語言文化社會學院 <i>School of European Languages, Culture and Society</i></span><span class=\"ap-v ok\">發錄取 79%</span></p><p class=\"ap-en\">Language and Culture BA</p><div class=\"ap-tags\"><span>4 年</span><span>UCAS R991</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,345 人申請，1,062 人獲錄取，255 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>外語優先，非必須；主修西語須西語 B</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數線低，但雅思要 7.5；含海外學年，共四年。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/language-and-culture-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Language and Culture BA</p><p>2027 年 9 月入學，全日制 4 學年，UCAS 代碼 R991，所屬 School of European Languages, Culture and Society。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,345 份申請，發出 1,062 份錄取，255 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/language-and-culture-ba\" target=\"_blank\" rel=\"noopener\">UCL：Language and Culture BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "低分門檻",
+   "教育社會",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">教育、實踐與社會學系 <i>Education, Practice and Society</i></span><span class=\"ap-v ok\">發錄取 78%</span></p><p class=\"ap-en\">Education, Society and Culture BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS X300</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>889 人申請，697 人獲錄取，135 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>社科、英文、商科優先，非必須</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀社科又不想考數學，可以先看這門。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/education-society-and-culture-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Education, Society and Culture BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 X300，所屬 Education, Practice and Society。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 3 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 889 份申請，發出 697 份錄取，135 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/education-society-and-culture-ba\" target=\"_blank\" rel=\"noopener\">UCL：Education, Society and Culture BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "低分門檻",
+   "人口健康",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">流行病學與衛生保健研究所 <i>Institute of Epidemiology and Health Care</i></span><span class=\"ap-v ok\">發錄取 76%</span></p><p class=\"ap-en\">Population Health Sciences BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS 170C</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>750 人申請，567 人獲錄取，80 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想走公共衛生又沒有修齊生化，可以考慮。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/population-health-sciences-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Population Health Sciences BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 170C，所屬 Institute of Epidemiology and Health Care。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 2 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 750 份申請，發出 567 份錄取，80 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/population-health-sciences-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Population Health Sciences BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "低分門檻",
+   "考古",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考古研究所 <i>Institute of Archaeology</i></span><span class=\"ap-v ok\">發錄取 71%</span></p><p class=\"ap-en\">Archaeology BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS F400</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>478 人申請，340 人獲錄取，87 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不限科目，課程含田野考古。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/archaeology-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Archaeology BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 F400，所屬 Institute of Archaeology。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 2 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 478 份申請，發出 340 份錄取，87 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/archaeology-ba\" target=\"_blank\" rel=\"noopener\">UCL：Archaeology BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "低分門檻",
+   "幼兒教育",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學習與領導學系 <i>Learning and Leadership</i></span><span class=\"ap-v tbd\">發錄取 69%</span></p><p class=\"ap-en\">Early Childhood Education BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS X302</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>483 人申請，333 人獲錄取，75 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>教育學院課程，適合確定想做幼教的學生。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/early-childhood-education-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Early Childhood Education BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 X302，所屬 Learning and Leadership。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 2 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 483 份申請，發出 333 份錄取，75 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/early-childhood-education-ba\" target=\"_blank\" rel=\"noopener\">UCL：Early Childhood Education BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "低分門檻",
+   "青年社會",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">課程、教學與評估學系 <i>Curriculum, Pedagogy and Assessment</i></span><span class=\"ap-v tbd\">發錄取 65%</span></p><p class=\"ap-en\">Youth, Society and Sustainable Futures BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS X313</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>482 人申請，312 人獲錄取，71 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>教育加社會議題，不限科目。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/youth-society-and-sustainable-futures-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Youth, Society and Sustainable Futures BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 X313，所屬 Curriculum, Pedagogy and Assessment。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 2 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 482 份申請，發出 312 份錄取，71 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/youth-society-and-sustainable-futures-ba\" target=\"_blank\" rel=\"noopener\">UCL：Youth, Society and Sustainable Futures BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "低分門檻",
+   "猶太研究",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">希伯來與猶太研究學系 <i>Hebrew and Jewish Studies</i></span><span class=\"ap-v tbd\">發錄取 60%</span></p><p class=\"ap-en\">Hebrew and Jewish Studies BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS Q481</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>53 人申請，32 人獲錄取，9 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>外語優先，非必須</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每年只收十人左右，冷門但人數太少，比例波動大。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/hebrew-and-jewish-studies-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Hebrew and Jewish Studies BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 Q481，所屬 Hebrew and Jewish Studies。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 2 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 53 份申請，發出 32 份錄取，9 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/hebrew-and-jewish-studies-ba\" target=\"_blank\" rel=\"noopener\">UCL：Hebrew and Jewish Studies BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "低分門檻",
+   "資訊社會",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資訊研究學系 <i>Information Studies</i></span><span class=\"ap-v tbd\">發錄取 41%</span></p><p class=\"ap-en\">Information, Data and Society BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS GL00</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>802 人申請，326 人獲錄取，40 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數線低但申請的人多，20 人爭一個學位，不算好進。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/information-data-and-society-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Information, Data and Society BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 GL00，所屬 Information Studies。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 2 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 802 份申請，發出 326 份錄取，40 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/information-data-and-society-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Information, Data and Society BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "low"
+   }
+  ],
+  [
+   "社科",
+   "美洲史政",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">美洲研究所 <i>Institute of the Americas</i></span><span class=\"ap-v ok\">發錄取 94%</span></p><p class=\"ap-en\">History and Politics of the Americas BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS T7V1</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>647 人申請，609 人獲錄取，95 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>發錄取比例全校最高之一；雅思要 7.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-and-politics-americas-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：History and Politics of the Americas BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 T7V1，所屬 Institute of the Americas。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 647 份申請，發出 609 份錄取，95 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-and-politics-americas-ba\" target=\"_blank\" rel=\"noopener\">UCL：History and Politics of the Americas BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "地理",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">地理學系 <i>Geography</i></span><span class=\"ap-v ok\">發錄取 84%</span></p><p class=\"ap-en\">Geography BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS L700</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,244 人申請，1,039 人獲錄取，197 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不限科目，收生人數多，是大系裡較好進的。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/geography-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Geography BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 L700，所屬 Geography。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 2 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,244 份申請，發出 1,039 份錄取，197 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/geography-ba\" target=\"_blank\" rel=\"noopener\">UCL：Geography BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "科技政策",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">科學、技術、工程與公共政策學系 <i>Science, Technology, Engineering and Public Policy</i></span><span class=\"ap-v ok\">發錄取 83%</span></p><p class=\"ap-en\">Science and Engineering for Social Change BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS B191</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>415 人申請，344 人獲錄取，35 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>名字像工科，其實偏政策，不要求數理科。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/science-and-engineering-social-change-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Science and Engineering for Social Change BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 B191，所屬 Science, Technology, Engineering and Public Policy。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 415 份申請，發出 344 份錄取，35 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/science-and-engineering-social-change-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Science and Engineering for Social Change BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "社會文理",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">文理學院 <i>UCL Arts and Sciences</i></span><span class=\"ap-v ok\">發錄取 82%</span></p><p class=\"ap-en\">Arts and Sciences (Societies) BASc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS Y005</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,568 人申請，1,290 人獲錄取，205 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>須有一科社會科學</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>發錄取比例高，但分數線 A*AA，是給高分學生的。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/arts-and-sciences-societies-basc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Arts and Sciences (Societies) BASc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 Y005，所屬 UCL Arts and Sciences。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 4 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,568 份申請，發出 1,290 份錄取，205 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/arts-and-sciences-societies-basc\" target=\"_blank\" rel=\"noopener\">UCL：Arts and Sciences (Societies) BASc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "人類學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">人類學系 <i>Anthropology</i></span><span class=\"ap-v ok\">發錄取 82%</span></p><p class=\"ap-en\">Anthropology BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS L602</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>455 人申請，374 人獲錄取，87 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目；中學會考須有理科</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不限科目，雅思 7.0 就可以。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/anthropology-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Anthropology BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 L602，所屬 Anthropology。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 2 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 455 份申請，發出 374 份錄取，87 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/anthropology-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Anthropology BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "社會科學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">社會研究所 <i>Social Research Institute</i></span><span class=\"ap-v ok\">發錄取 79%</span></p><p class=\"ap-en\">Social Sciences BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS L300</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,297 人申請，1,024 人獲錄取，148 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>方向寬，還沒定專業可以先讀這門。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/social-sciences-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Social Sciences BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 L300，所屬 Social Research Institute。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,297 份申請，發出 1,024 份錄取，148 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/social-sciences-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Social Sciences BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "社會學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">社會研究所 <i>Social Research Institute</i></span><span class=\"ap-v ok\">發錄取 79%</span></p><p class=\"ap-en\">Sociology BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS L301</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,297 人申請，1,024 人獲錄取，148 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>傳統社科專業，不限科目。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/sociology-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Sociology BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 L301，所屬 Social Research Institute。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,297 份申請，發出 1,024 份錄取，148 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/sociology-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Sociology BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "科學史哲",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">科學與技術研究學系 <i>Science and Technology Studies</i></span><span class=\"ap-v ok\">發錄取 79%</span></p><p class=\"ap-en\">History and Philosophy of Science BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS V550</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>575 人申請，453 人獲錄取，99 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>文理都收，雅思 7.0。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-and-philosophy-science-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：History and Philosophy of Science BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 V550，所屬 Science and Technology Studies。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 2 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 575 份申請，發出 453 份錄取，99 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-and-philosophy-science-bsc\" target=\"_blank\" rel=\"noopener\">UCL：History and Philosophy of Science BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "犯罪安全",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">安全與犯罪科學學系 <i>Security and Crime Science</i></span><span class=\"ap-v ok\">發錄取 71%</span></p><p class=\"ap-en\">Crime and Security Science BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS L311</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>403 人申請，286 人獲錄取，73 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工程學院裡少數不要求數學的專業。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/crime-and-security-science-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Crime and Security Science BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 L311，所屬 Security and Crime Science。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 3 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 403 份申請，發出 286 份錄取，73 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/crime-and-security-science-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Crime and Security Science BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "教育心理",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">心理與人類發展學系 <i>Psychology and Human Development</i></span><span class=\"ap-v tbd\">發錄取 63%</span></p><p class=\"ap-en\">Psychology with Education BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS C801</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>772 人申請，490 人獲錄取，105 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>心理、社會、數學或生物優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀心理，這門比心理學系容易拿錄取。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/psychology-education-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Psychology with Education BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 C801，所屬 Psychology and Human Development。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 772 份申請，發出 490 份錄取，105 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/psychology-education-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Psychology with Education BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "經濟學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">經濟學系 <i>Economics</i></span><span class=\"ap-v tbd\">發錄取 58%</span></p><p class=\"ap-en\">Economics BSc (Econ)</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS L100</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>3,210 人申請，1,874 人獲錄取，488 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>數學須 A*</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>招生人數全校最多，數學 A* 是硬門檻。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/economics-bsc-econ"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Economics BSc (Econ)</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 L100，所屬 Economics。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 2 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 3,210 份申請，發出 1,874 份錄取，488 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/economics-bsc-econ\" target=\"_blank\" rel=\"noopener\">UCL：Economics BSc (Econ)</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "社科",
+   "東歐經商",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">斯拉夫與東歐研究學院 <i>School of Slavonic and East European Studies</i></span><span class=\"ap-v tbd\">發錄取 52%</span></p><p class=\"ap-en\">Economics and Business with East European Studies BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS L1R7</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>2,695 人申請，1,402 人獲錄取，281 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>數學必修</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀經濟商科但數學沒有 A*，可以看這門。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/economics-and-business-east-european-studies-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Economics and Business with East European Studies BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 L1R7，所屬 School of Slavonic and East European Studies。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 2,695 份申請，發出 1,402 份錄取，281 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/economics-and-business-east-european-studies-ba\" target=\"_blank\" rel=\"noopener\">UCL：Economics and Business with East European Studies BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "soc"
+   }
+  ],
+  [
+   "人文",
+   "比較文學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲語言文化社會學院 <i>School of European Languages, Culture and Society</i></span><span class=\"ap-v ok\">發錄取 79%</span></p><p class=\"ap-en\">Comparative Literature BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS Q200</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,345 人申請，1,062 人獲錄取，255 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>須有一科人文科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不要求歐洲語言，但閱讀量大。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/comparative-literature-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Comparative Literature BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 Q200，所屬 School of European Languages, Culture and Society。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,345 份申請，發出 1,062 份錄取，255 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/comparative-literature-ba\" target=\"_blank\" rel=\"noopener\">UCL：Comparative Literature BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "法語",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲語言文化社會學院 <i>School of European Languages, Culture and Society</i></span><span class=\"ap-v ok\">發錄取 79%</span></p><p class=\"ap-en\">French BA</p><div class=\"ap-tags\"><span>4 年</span><span>UCAS R100</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,345 人申請，1,062 人獲錄取，255 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>法語須 A</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>法語要 A，零基礎不收；分數線比比較文學低。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/french-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：French BA</p><p>2027 年 9 月入學，全日制 4 學年，UCAS 代碼 R100，所屬 School of European Languages, Culture and Society。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,345 份申請，發出 1,062 份錄取，255 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/french-ba\" target=\"_blank\" rel=\"noopener\">UCL：French BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "歷史",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歷史學系 <i>History</i></span><span class=\"ap-v ok\">發錄取 78%</span></p><p class=\"ap-en\">History BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS V100</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,348 人申請，1,053 人獲錄取，218 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>歷史必修</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>必修歷史，雅思 7.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：History BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 V100，所屬 History。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,348 份申請，發出 1,053 份錄取，218 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-ba\" target=\"_blank\" rel=\"noopener\">UCL：History BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "古代史",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歷史學系 <i>History</i></span><span class=\"ap-v ok\">發錄取 78%</span></p><p class=\"ap-en\">Ancient History BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS V110</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,348 人申請，1,053 人獲錄取，218 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>歷史、古代史或古典文明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>跟歷史系一起招生，科目選擇稍寬。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/ancient-history-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Ancient History BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 V110，所屬 History。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,348 份申請，發出 1,053 份錄取，218 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/ancient-history-ba\" target=\"_blank\" rel=\"noopener\">UCL：Ancient History BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "藝術史",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">藝術史學系 <i>History of Art</i></span><span class=\"ap-v ok\">發錄取 70%</span></p><p class=\"ap-en\">History of Art BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS V350</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>370 人申請，258 人獲錄取，66 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>論文型科目優先，非必須</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不用作品集，雅思 7.0，適合喜歡看展的文科生。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-art-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：History of Art BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 V350，所屬 History of Art。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 2 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 370 份申請，發出 258 份錄取，66 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-art-ba\" target=\"_blank\" rel=\"noopener\">UCL：History of Art BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "英文",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英國語言文學系 <i>English Language and Literature</i></span><span class=\"ap-v tbd\">發錄取 66%</span></p><p class=\"ap-en\">English BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS Q300</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>773 人申請，508 人獲錄取，121 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>英國文學必修</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>對英文寫作要求高，國際生要想清楚。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/english-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：English BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 Q300，所屬 English Language and Literature。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 773 份申請，發出 508 份錄取，121 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/english-ba\" target=\"_blank\" rel=\"noopener\">UCL：English BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "語言學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">心理與語言科學部 <i>Division of Psychology and Language Sciences</i></span><span class=\"ap-v tbd\">發錄取 62%</span></p><p class=\"ap-en\">Linguistics BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS Q100</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>319 人申請，197 人獲錄取，42 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>英國語言優先，非必須</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>偏分析，不是學外語；無硬性科目。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/linguistics-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Linguistics BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 Q100，所屬 Division of Psychology and Language Sciences。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 3 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 319 份申請，發出 197 份錄取，42 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/linguistics-ba\" target=\"_blank\" rel=\"noopener\">UCL：Linguistics BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "哲學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">哲學系 <i>Philosophy</i></span><span class=\"ap-v tbd\">發錄取 54%</span></p><p class=\"ap-en\">Philosophy BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS V500</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,072 人申請，583 人獲錄取，121 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>無指定科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不限科目，但邏輯和論文要求高。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/philosophy-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Philosophy BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 V500，所屬 Philosophy。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,072 份申請，發出 583 份錄取，121 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/philosophy-ba\" target=\"_blank\" rel=\"noopener\">UCL：Philosophy BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "人文",
+   "史政經",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">斯拉夫與東歐研究學院 <i>School of Slavonic and East European Studies</i></span><span class=\"ap-v tbd\">發錄取 52%</span></p><p class=\"ap-en\">History, Politics and Economics BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS 4P47</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>2,695 人申請，1,402 人獲錄取，281 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>歷史、政治、經濟、數學優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>比政治系好進，三科一起讀。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-politics-and-economics-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：History, Politics and Economics BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 4P47，所屬 School of Slavonic and East European Studies。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 2,695 份申請，發出 1,402 份錄取，281 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/history-politics-and-economics-ba\" target=\"_blank\" rel=\"noopener\">UCL：History, Politics and Economics BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hum"
+   }
+  ],
+  [
+   "理科醫學",
+   "醫學物理",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">醫學物理與生物醫學工程系 <i>Medical Physics and Biomedical Engineering</i></span><span class=\"ap-v ok\">發錄取 90%</span></p><p class=\"ap-en\">Medical Physics MSci</p><div class=\"ap-tags\"><span>4 年</span><span>UCAS F350</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>422 人申請，379 人獲錄取，33 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>數學、物理須 A*A</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請的人少，但數學、物理是硬門檻；雅思 6.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/medical-physics-msci"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Medical Physics MSci</p><p>2027 年 9 月入學，全日制 4 學年，UCAS 代碼 F350，所屬 Medical Physics and Biomedical Engineering。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 1 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 422 份申請，發出 379 份錄取，33 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/medical-physics-msci\" target=\"_blank\" rel=\"noopener\">UCL：Medical Physics MSci</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "應用醫學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">醫學部 <i>Division of Medicine</i></span><span class=\"ap-v ok\">發錄取 88%</span></p><p class=\"ap-en\">Applied Medical Sciences BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS 9N53</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>2,003 人申請，1,767 人獲錄取，178 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>生物 A，另加一門理科</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不是臨床醫學，畢業不能直接當醫生。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/applied-medical-sciences-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Applied Medical Sciences BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 9N53，所屬 Division of Medicine。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 2,003 份申請，發出 1,767 份錄取，178 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/applied-medical-sciences-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Applied Medical Sciences BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "營養醫學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">醫學部 <i>Division of Medicine</i></span><span class=\"ap-v ok\">發錄取 88%</span></p><p class=\"ap-en\">Nutrition and Medical Sciences BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS B400</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>2,003 人申請，1,767 人獲錄取，178 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>生物 A，另加一門理科</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>生物加一門理科就能報。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/nutrition-and-medical-sciences-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Nutrition and Medical Sciences BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 B400，所屬 Division of Medicine。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 2,003 份申請，發出 1,767 份錄取，178 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/nutrition-and-medical-sciences-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Nutrition and Medical Sciences BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "人類科學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">生物科學部 <i>Division of Biosciences</i></span><span class=\"ap-v ok\">發錄取 80%</span></p><p class=\"ap-en\">Human Sciences BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS BCL0</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>314 人申請，250 人獲錄取，48 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>須有一門理科，生物優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>生物加社科混合，雅思 7.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/human-sciences-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Human Sciences BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 BCL0，所屬 Division of Biosciences。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 4 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 314 份申請，發出 250 份錄取，48 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/human-sciences-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Human Sciences BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "感染免疫",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">感染與免疫學部 <i>Division of Infection and Immunity</i></span><span class=\"ap-v ok\">發錄取 79%</span></p><p class=\"ap-en\">Infection and Immunity BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS C550</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>89 人申請，70 人獲錄取，11 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>生物、化學必修</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每年只收十人左右，比例僅供參考。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/infection-and-immunity-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Infection and Immunity BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 C550，所屬 Division of Infection and Immunity。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 89 份申請，發出 70 份錄取，11 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/infection-and-immunity-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Infection and Immunity BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "癌症醫學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">癌症研究所 <i>Cancer Institute</i></span><span class=\"ap-v ok\">發錄取 70%</span></p><p class=\"ap-en\">Cancer Biomedicine BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS B800</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>387 人申請，272 人獲錄取，40 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>生物、化學必修</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>生物醫學方向裡較好拿錄取的一門。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/cancer-biomedicine-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Cancer Biomedicine BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 B800，所屬 Cancer Institute。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 387 份申請，發出 272 份錄取，40 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/cancer-biomedicine-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Cancer Biomedicine BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "土木工程",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">土木環境與測量工程系 <i>Civil, Environmental and Geomatic Engineering</i></span><span class=\"ap-v tbd\">發錄取 68%</span></p><p class=\"ap-en\">Civil Engineering BEng</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS H200</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>937 人申請，641 人獲錄取，94 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>數學、物理（沒修須會考 A）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工科裡發錄取比例較高，雅思只要 6.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/civil-engineering-beng"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Civil Engineering BEng</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 H200，所屬 Civil, Environmental and Geomatic Engineering。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 1 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 937 份申請，發出 641 份錄取，94 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/civil-engineering-beng\" target=\"_blank\" rel=\"noopener\">UCL：Civil Engineering BEng</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "聽力學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">耳科研究所 <i>Ear Institute</i></span><span class=\"ap-v tbd\">發錄取 60%</span></p><p class=\"ap-en\">Audiology BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS B610</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£33,300／年（2027 入學）</dd><dt>錄取數據</dt><dd>158 人申請，95 人獲錄取，20 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>兩門理科（心理學也算）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>職業導向強，雅思 7.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/audiology-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Audiology BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 B610，所屬 Ear Institute。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 4 級。國際生學費 £33,300／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 158 份申請，發出 95 份錄取，20 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/audiology-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Audiology BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "運動醫學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">外科與介入科學部 <i>Division of Surgery and Interventional Science</i></span><span class=\"ap-v tbd\">發錄取 58%</span></p><p class=\"ap-en\">Sport and Exercise Medical Sciences BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS BC16</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>424 人申請，248 人獲錄取，47 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>生物 A，另加一門理科</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>運動和醫學結合，生物必修。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/sport-and-exercise-medical-sciences-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Sport and Exercise Medical Sciences BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 BC16，所屬 Division of Surgery and Interventional Science。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 424 份申請，發出 248 份錄取，47 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/sport-and-exercise-medical-sciences-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Sport and Exercise Medical Sciences BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "永續建築",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">巴特萊特環境能源資源學院 <i>Bartlett School of Environment, Energy and Resources</i></span><span class=\"ap-v tbd\">發錄取 57%</span></p><p class=\"ap-en\">Sustainable Built Environments, Energy and Resources BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS K300</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>565 人申請，322 人獲錄取，67 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA；IB 38</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>數理、經濟、地理優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>同屬巴特萊特，不用作品集，比建築系好進。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/sustainable-built-environments-energy-and-resources-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Sustainable Built Environments, Energy and Resources BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 K300，所屬 Bartlett School of Environment, Energy and Resources。標準錄取條件 A-level AAA，IB 總分 38。英語要求為 UCL 第 1 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 565 份申請，發出 322 份錄取，67 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/sustainable-built-environments-energy-and-resources-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Sustainable Built Environments, Energy and Resources BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "地球科學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">地球科學系 <i>Earth Sciences</i></span><span class=\"ap-v tbd\">發錄取 55%</span></p><p class=\"ap-en\">Earth Sciences BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS F603</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,131 人申請，619 人獲錄取，98 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>理科或地理優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理科裡分數線較低，雅思 6.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/earth-sciences-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Earth Sciences BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 F603，所屬 Earth Sciences。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 1 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,131 份申請，發出 619 份錄取，98 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/earth-sciences-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Earth Sciences BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "理科醫學",
+   "工程管理",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">巴特萊特永續建造學院 <i>Bartlett School of Sustainable Construction</i></span><span class=\"ap-v tbd\">發錄取 53%</span></p><p class=\"ap-en\">Construction Project Management MSci</p><div class=\"ap-tags\"><span>4 年</span><span>UCAS K223</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>557 人申請，295 人獲錄取，80 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>商科、經濟、地理、數學優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>四年拿碩士，分數線只要 ABB。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/construction-project-management-msci"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Construction Project Management MSci</p><p>2027 年 9 月入學，全日制 4 學年，UCAS 代碼 K223，所屬 Bartlett School of Sustainable Construction。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 3 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 557 份申請，發出 295 份錄取，80 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/construction-project-management-msci\" target=\"_blank\" rel=\"noopener\">UCL：Construction Project Management MSci</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "sci"
+   }
+  ],
+  [
+   "熱門難進",
+   "媒體",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">文化傳播媒體學系 <i>Culture, Communication and Media</i></span><span class=\"ap-v no\">發錄取 34%</span></p><p class=\"ap-en\">Media BA</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS P300</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,789 人申請，602 人獲錄取，155 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>人文或電腦優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數線不高，但三個人裡只有一個拿到錄取。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/media-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Media BA</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 P300，所屬 Culture, Communication and Media。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 2 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,789 份申請，發出 602 份錄取，155 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/media-ba\" target=\"_blank\" rel=\"noopener\">UCL：Media BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "電腦",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">電腦科學系 <i>Computer Science</i></span><span class=\"ap-v no\">發錄取 28%</span></p><p class=\"ap-en\">Computer Science BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS G400</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£48,600／年（2027 入學）</dd><dt>錄取數據</dt><dd>3,074 人申請，867 人獲錄取，216 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*A*A；IB 40</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>數學或高數須 A*</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數線和學費都是本頁最高。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/computer-science-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Computer Science BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 G400，所屬 Computer Science。標準錄取條件 A-level A*A*A，IB 總分 40。英語要求為 UCL 第 1 級。國際生學費 £48,600／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 3,074 份申請，發出 867 份錄取，216 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/computer-science-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Computer Science BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "心理學",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">心理與語言科學部 <i>Division of Psychology and Language Sciences</i></span><span class=\"ap-v no\">發錄取 21%</span></p><p class=\"ap-en\">Psychology BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS C800</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>2,126 人申請，456 人獲錄取，134 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（讀寫 6.5、聽說 7.0）；托福新制 5.0（舊制 100）</dd><dt>科目</dt><dd>兩門理科或心理學達 A*A</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>競爭大，可同時看教育心理。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/psychology-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Psychology BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 C800，所屬 Division of Psychology and Language Sciences。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 3 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 2,126 份申請，發出 456 份錄取，134 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/psychology-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Psychology BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "建築",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">巴特萊特建築學院 <i>Bartlett School of Architecture</i></span><span class=\"ap-v no\">發錄取 18%</span></p><p class=\"ap-en\">Architecture BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS K100</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£40,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>3,363 人申請，596 人獲錄取，256 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB；IB 36</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>無指定科目；受邀後交作品集</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>看作品集，分數反而不是關鍵。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/architecture-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Architecture BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 K100，所屬 Bartlett School of Architecture。標準錄取條件 A-level AAB，IB 總分 36。英語要求為 UCL 第 1 級。國際生學費 £40,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 3,363 份申請，發出 596 份錄取，256 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/architecture-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Architecture BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "國際管理",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">管理學院 <i>UCL School of Management</i></span><span class=\"ap-v no\">發錄取 15%</span></p><p class=\"ap-en\">International Management BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS N290</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>4,226 人申請，644 人獲錄取，180 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>社會科學優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>商科大熱門，23 人爭一個學位。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/international-management-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：International Management BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 N290，所屬 UCL School of Management。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 4 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 4,226 份申請，發出 644 份錄取，180 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/international-management-bsc\" target=\"_blank\" rel=\"noopener\">UCL：International Management BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "機械工程",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">機械工程系 <i>Mechanical Engineering</i></span><span class=\"ap-v no\">發錄取 14%</span></p><p class=\"ap-en\">Mechanical Engineering BEng</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS H300</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>5,906 人申請，845 人獲錄取，202 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>數學、物理，其一須 A*</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請人數近六千，同樣分數可比較土木。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/mechanical-engineering-beng"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Mechanical Engineering BEng</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 H300，所屬 Mechanical Engineering。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 1 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 5,906 份申請，發出 845 份錄取，202 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/mechanical-engineering-beng\" target=\"_blank\" rel=\"noopener\">UCL：Mechanical Engineering BEng</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "純藝術",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">斯萊德美術學院 <i>Slade School of Fine Art</i></span><span class=\"ap-v no\">發錄取 14%</span></p><p class=\"ap-en\">Fine Art BA</p><div class=\"ap-tags\"><span>4 年</span><span>UCAS W100</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>1,402 人申請，199 人獲錄取，86 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB；IB 34</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）；托福新制 4.5（舊制 92）</dd><dt>科目</dt><dd>須交作品集</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數線最低，卻是最難進的之一，全看作品。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/fine-art-ba"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Fine Art BA</p><p>2027 年 9 月入學，全日制 4 學年，UCAS 代碼 W100，所屬 Slade School of Fine Art。標準錄取條件 A-level ABB，IB 總分 34。英語要求為 UCL 第 1 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 1,402 份申請，發出 199 份錄取，86 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/fine-art-ba\" target=\"_blank\" rel=\"noopener\">UCL：Fine Art BA</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "法律",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">法學院 <i>Faculty of Laws</i></span><span class=\"ap-v no\">發錄取 12%</span></p><p class=\"ap-en\">Law LLB</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS M100</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£36,800／年（2027 入學）</dd><dt>錄取數據</dt><dd>5,179 人申請，614 人獲錄取，187 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.5（各項 7.0）；托福新制 5.5（舊制 109）</dd><dt>科目</dt><dd>無指定科目；另考 LNAT</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要考 LNAT，雅思 7.5。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/law-llb"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Law LLB</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 M100，所屬 Faculty of Laws。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 4 級。國際生學費 £36,800／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 5,179 份申請，發出 614 份錄取，187 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/law-llb\" target=\"_blank\" rel=\"noopener\">UCL：Law LLB</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ],
+  [
+   "熱門難進",
+   "統計金融",
+   "UCL",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">統計科學系 <i>Statistical Science</i></span><span class=\"ap-v no\">發錄取 10%</span></p><p class=\"ap-en\">Statistics, Economics and Finance BSc</p><div class=\"ap-tags\"><span>3 年</span><span>UCAS GLN0</span><span>1 月 13 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>國際生學費</dt><dd class=\"ap-fee\">£44,400／年（2027 入學）</dd><dt>錄取數據</dt><dd>7,085 人申請，743 人獲錄取，190 人入讀（按學系）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level A*AA；IB 39</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（各項 6.5）；托福新制 5.0（舊制 96）</dd><dt>科目</dt><dd>數學須 A*，高數優先</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請最多，比例也是本頁最低，37 人爭一個學位。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/statistics-economics-and-finance-bsc"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · UCL：Statistics, Economics and Finance BSc</p><p>2027 年 9 月入學，全日制 3 學年，UCAS 代碼 GLN0，所屬 Statistical Science。標準錄取條件 A-level A*AA，IB 總分 39。英語要求為 UCL 第 2 級。國際生學費 £44,400／年。報名截止 2027 年 1 月 13 日 18:00（英國時間）。</p><p>UCL 公布的 2026–27 申請季數據：學系共收到 7,085 份申請，發出 743 份錄取，190 人入讀。數據以學系為單位，包含英國及國際申請人，不是單一課程的錄取率。</p><p class=\"cd-source\">核對：2026-12-17。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/statistics-economics-and-finance-bsc\" target=\"_blank\" rel=\"noopener\">UCL：Statistics, Economics and Finance BSc</a></li><li><a href=\"https://www.ucl.ac.uk/study/media/13784/download\" target=\"_blank\" rel=\"noopener\">UCL：本科申請數據</a></li></ul>",
+    "group": "hot"
+   }
+  ]
+ ]
+}
