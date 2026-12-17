@@ -1,111 +1,170 @@
 {
-  "path": "/zh/services/animation-portfolio-support/",
-  "titleZh": "動畫與原作作品集支援",
-  "summaryZh": "北藝大等動畫升學方向初評、作品規劃、導師匹配、面談與報考進度支援；專業輔導及費用先行確認。",
-  "socialImageVersion": "v=20261124-us-style",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "shareImageZh": "/assets/social/animation-portfolio-support-share-20261124.png",
-  "sections": [
-    {
-      "heading": "十、建議準備節奏：依正式截止日倒排",
-      "paragraphs": [
-        "<strong>起步兩週：</strong>核對身分與管道、盤點作品、完成一次敘事和手繪診斷，決定要補的是繪畫基礎、作品完成度還是表達能力。",
-        "<strong>接下來一至兩個月：</strong>集中完成一個可展示的敘事案例，穿插持續速寫與圖像訓練；每週保留修改紀錄，同時顧及國文、英文與社會等採計科目。",
-        "<strong>提交前一至兩個月：</strong>完成作品選擇、拍攝或掃描、分工註記與自述，再依當期規格壓縮、輸出和校對。最後階段留給檔案檢查與面談練習，不把所有新作品堆在截止前。",
-        "這是一份可調整的學習節奏，不是固定課程時數或錄取保證。若剩餘時間短，应先處理資格、截止日與必交材料，再決定哪些能力能在現實時間內改善。"
-      ]
-    },
-    {
-      "heading": "十一、海外督導能怎樣協助：把報考和創作準備接起來",
-      "paragraphs": [
-        "海外督導 OTC 的支援可從免費初步背景梳理開始：了解申請年份、身分、現有作品、學科狀況與目標，再整理適用的官方入口和待確認事項。後續工作按個案確認，讓學生知道每一步要交甚麼、誰負責、何時完成。",
-        "<strong>報考規劃：</strong>整理管道比較、學年度時間表、材料清單和校方問題；協助核對上傳規格、報名狀態與補件訊息。學生保留帳號與最終提交控制權，校方决定資格、考核與錄取。",
-        "<strong>作品與敘事：</strong>按需要安排作品方向評估、案例結構、過程紀錄、合作分工說明與作品講解練習；把「我有故事想法」變成可逐步完成的創作任務。",
-        "<strong>語言與表達：</strong>針對自述、作品說明及面談，協助學生用清楚的語言解釋真實動機與創作選擇；如另行比較海外課程，可依具體要求討論雙語材料。",
-        "<strong>進度跟進：</strong>用階段成果和回饋紀錄追蹤修改，而非只安排課時。每輪可確認一個作品問題、一項可見改動與下一次提交內容，讓學生及家長理解進展。"
-      ]
-    },
-    {
-      "heading": "十二、相關師資如何發揮作用：按專長配師，比泛稱名師更重要",
-      "paragraphs": [
-        "動畫升學牽涉故事、畫面、製作與表達，配師應以學生的具體缺口為準。OTC 可先整理需求，再確認相關導師的專長、作品經驗、可授課時間與服務範圍。專業導師是否可安排、能否覆蓋北藝大特定考試，須在個案開始前確認。",
-        "<strong>敘事與分鏡方向：</strong>適合協助角色動機、劇情節奏、鏡頭連續性，以及從原作到畫面的轉換。選擇時應看導師是否能針對學生自己的分鏡提出具體修改理由，而不只是評論畫面好不好看。",
-        "<strong>視覺基礎與作品集方向：</strong>重點是觀察、構圖、動作表達、視覺發展和過程呈現。對原作優勢明顯但繪畫較弱者，應先制定可負擔的基礎訓練，再決定成品規模。",
-        "<strong>影像與數位製作方向：</strong>如需動畫節奏、剪接、聲音、3D 或互動原型指導，先按作品需求確認工具與導師實際專長。會使用某軟體不等於熟悉動畫招生；有產業作品也不自動等於具備高中生教學經驗。",
-        "<strong>申請與面談方向：</strong>把創作經驗、個人動機、課程理解與正式材料連成一致的敘述，並核對分工和來源。這類支援可與專業作品指導配合，但不能替代手繪、創作或校方考試。",
-        "海外督導重視的是可執行的師資組合：需求評估、專長核對、階段回饋、進度跟進。本文不以未完成核實或尚待合作確認的候選人履歷宣稱已聘師資，也不把其他院校教師寫成 OTC 任課老師。個案可在確認服務前了解擬配導師背景及具體輔導內容。"
-      ]
-    }
+ "slug": "animation-portfolio-support",
+ "path": "/zh/services/animation-portfolio-support/",
+ "name": "動畫作品",
+ "sub": "動畫升學初評｜作品規劃・導師配對・面談準備",
+ "summary": "動畫與原作作品集支援：北藝大等動畫升學方向初評、作品準備節奏、敘事分鏡與視覺基礎導師配對、自述與面談準備；初評免費，輔導逐案確認。",
+ "summaryZh": "北藝大等動畫升學方向初評、作品規劃、導師配對、面談與報考進度支援；初評免費，輔導逐案確認。",
+ "audience": "準備報考動畫、原作或分鏡相關科系的高中生、轉系生與海外申請者。",
+ "items": [
+  [
+   "免費初評",
+   "盤點作品與管道。"
   ],
-  "socialImageSource": "share-only",
-  "directory": {
-    "title": "動畫與原作作品集支援",
-    "subtitle": "北藝大等動畫升學方向初評、作品規劃、導師匹配、面談與報考進度支援；專業輔導及費用先行確認。",
-    "searchPlaceholder": "搜尋關鍵詞",
-    "tabs": [
-      {
-        "id": "overview",
-        "label": "概況與選擇"
-      },
-      {
-        "id": "apply",
-        "label": "申請與材料"
-      }
-    ],
-    "tip": "",
-    "groupTitle": "動畫與原作作品集支援要點",
-    "cards": [
-      {
-        "id": "section-1",
-        "tab": "apply",
-        "region": "動畫與原作作品集支援",
-        "badge": "01",
-        "title": "準備節奏",
-        "chips": [
-          "起步兩週",
-          "接下來一至兩個月",
-          "提交前一至兩個月"
-        ],
-        "desc": "<p><strong>起步兩週：</strong>核對身分與管道、盤點作品、完成一次敘事和手繪診斷，決定要補的是繪畫基礎、作品完成度還是表達能力。</p><p><strong>接下來一至兩個月：</strong>集中完成一個可展示的敘事案例，穿插持續速寫與圖像訓練；每週保留修改紀錄，同時顧及國文、英文與社會等採計科目。</p><p><strong>提交前一至兩個月：</strong>完成作品選擇、拍攝或掃描、分工註記與自述，再依當期規格壓縮、輸出和校對。最後階段留給檔案檢查與面談練習，不把所有新作品堆在截止前。</p>",
-        "noteLabel": "提醒",
-        "note": "這是一份可調整的學習節奏，不是固定課程時數或錄取保證。若剩餘時間短，应先處理資格、截止日與必交材料，再決定哪些能力能在現實時間內改善。",
-        "wide": false
-      },
-      {
-        "id": "section-2",
-        "tab": "apply",
-        "region": "動畫與原作作品集支援",
-        "badge": "02",
-        "title": "協助範圍",
-        "chips": [
-          "報考規劃",
-          "作品與敘事",
-          "語言與表達"
-        ],
-        "desc": "<p>海外督導 OTC 的支援可從免費初步背景梳理開始：了解申請年份、身分、現有作品、學科狀況與目標，再整理適用的官方入口和待確認事項。後續工作按個案確認，讓學生知道每一步要交甚麼、誰負責、何時完成。</p><p><strong>報考規劃：</strong>整理管道比較、學年度時間表、材料清單和校方問題；協助核對上傳規格、報名狀態與補件訊息。學生保留帳號與最終提交控制權，校方决定資格、考核與錄取。</p><p><strong>作品與敘事：</strong>按需要安排作品方向評估、案例結構、過程紀錄、合作分工說明與作品講解練習；把「我有故事想法」變成可逐步完成的創作任務。</p><p><strong>語言與表達：</strong>針對自述、作品說明及面談，協助學生用清楚的語言解釋真實動機與創作選擇；如另行比較海外課程，可依具體要求討論雙語材料。</p><p><strong>進度跟進：</strong>用階段成果和回饋紀錄追蹤修改，而非只安排課時。每輪可確認一個作品問題、一項可見改動與下一次提交內容，讓學生及家長理解進展。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-3",
-        "tab": "overview",
-        "region": "動畫與原作作品集支援",
-        "badge": "03",
-        "title": "師資配對",
-        "chips": [
-          "敘事與分鏡方向",
-          "視覺基礎與作品集方向",
-          "影像與數位製作方向"
-        ],
-        "desc": "<p>動畫升學牽涉故事、畫面、製作與表達，配師應以學生的具體缺口為準。OTC 可先整理需求，再確認相關導師的專長、作品經驗、可授課時間與服務範圍。專業導師是否可安排、能否覆蓋北藝大特定考試，須在個案開始前確認。</p><p><strong>敘事與分鏡方向：</strong>適合協助角色動機、劇情節奏、鏡頭連續性，以及從原作到畫面的轉換。選擇時應看導師是否能針對學生自己的分鏡提出具體修改理由，而不只是評論畫面好不好看。</p><p><strong>視覺基礎與作品集方向：</strong>重點是觀察、構圖、動作表達、視覺發展和過程呈現。對原作優勢明顯但繪畫較弱者，應先制定可負擔的基礎訓練，再決定成品規模。</p><p><strong>影像與數位製作方向：</strong>如需動畫節奏、剪接、聲音、3D 或互動原型指導，先按作品需求確認工具與導師實際專長。會使用某軟體不等於熟悉動畫招生；有產業作品也不自動等於具備高中生教學經驗。</p><p><strong>申請與面談方向：</strong>把創作經驗、個人動機、課程理解與正式材料連成一致的敘述，並核對分工和來源。這類支援可與專業作品指導配合，但不能替代手繪、創作或校方考試。</p><p>海外督導重視的是可執行的師資組合：需求評估、專長核對、階段回饋、進度跟進。本文不以未完成核實或尚待合作確認的候選人履歷宣稱已聘師資，也不把其他院校教師寫成 OTC 任課老師。個案可在確認服務前了解擬配導師背景及具體輔導內容。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": true
-      }
-    ],
-    "footer": ""
-  },
-  "bodyFormat": "card-directory"
+  [
+   "作品節奏",
+   "依截止日倒排。"
+  ],
+  [
+   "導師配對",
+   "專長檔期先確認。"
+  ],
+  [
+   "面談準備",
+   "自述與作品講解。"
+  ]
+ ],
+ "materials": "現有作品（原檔或照片）、速寫本、學科成績、報考身分與年份。",
+ "english": "ANIMATION PORTFOLIO",
+ "line": "Review · Plan · Mentor · Interview",
+ "related": "/zh/services/film-directing-masters/",
+ "relatedName": "影視碩士",
+ "titleZh": "動畫作品集支援｜北藝大動畫系與海外動畫碩士作品規劃、導師配對、面談準備｜海外督導 OTC",
+ "shareImageZh": "/assets/social/animation-portfolio-support-share-20261124.png",
+ "socialImageVersion": "v=20261124-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-17",
+ "feeScope": "初評免費。專業輔導按需求與導師逐案報價；海外院校申請代辦 ¥2,800 五所（可付等值港幣或台幣）。",
+ "thirdPartyCosts": "報名費、材料輸出及郵寄費由本人支付。",
+ "outcomes": "錄取由校方決定，OTC 不作保證。",
+ "intro": "動畫升學牽涉故事、畫面、製作與表達。我們先免費看你的申請年份、身分、現有作品和學科狀況，再決定要補的是繪畫基礎、作品完成度還是表達能力，然後按截止日倒排節奏、配對合適的導師。學生保留帳號與最終提交權，錄取由校方決定。",
+ "cards": [
+  [
+   "路線總覽",
+   "先做初評",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">初步背景梳理 <i>Free first review</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Profile check</p><div class=\"ap-tags\"><span>申請年份</span><span>身分管道</span><span>現有作品</span></div><div class=\"ap-g\"><b>會先看</b><dl><dt>背景</dt><dd>申請年份、報考身分、學科狀況</dd><dt>作品</dt><dd>現有作品與完成度</dd><dt>結論</dt><dd class=ap-yes>要補繪畫、完成度還是表達</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先盤點再安排，不一開始就排一堆課。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "路線總覽",
+   "北藝大路",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">台北藝術大學動畫學系 <i>TNUA Animation</i></span><span class=\"ap-v tbd\">以簡章為準</span></p><p class=\"ap-en\">Taipei National University of the Arts</p><div class=\"ap-tags\"><span>報考管道</span><span>作品審查</span><span>面談</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>資格</dt><dd class=ap-score>身分與管道先核對</dd><dt>材料</dt><dd class=ap-score>作品、自述、分工註記</dd><dt>日期</dt><dd class=ap-tbd>以當年簡章為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想考北藝大動畫，先看我們整理的招生與作品集指南。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/insights/tnua-animation-admissions-portfolio-guide/"
+    }
+   }
+  ],
+  [
+   "路線總覽",
+   "海外動畫",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">海外動畫院校 <i>Overseas animation schools</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">UK · US · Japan · Korea</p><div class=\"ap-tags\"><span>英國</span><span>美國</span><span>日韓</span></div><div class=\"ap-g\"><b>方向</b><dl><dt>英國</dt><dd>皇家藝術學院、國家電影電視學院等碩士</dd><dt>美國</dt><dd>南加大等動畫碩士</dd><dt>要求</dt><dd class=ap-tbd>以作品集和面試為主</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>海外課程要求各校不同，報考前逐校核對。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/film-directing-masters/"
+    }
+   }
+  ],
+  [
+   "作品準備",
+   "起步兩週",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">起步兩週 <i>Weeks 1–2</i></span><span class=\"ap-v ok\">先做</span></p><p class=\"ap-en\">Audit & diagnosis</p><div class=\"ap-tags\"><span>核對管道</span><span>盤點作品</span><span>手繪診斷</span></div><div class=\"ap-g\"><b>任務</b><dl><dt>資格</dt><dd>核對身分與管道</dd><dt>診斷</dt><dd>完成一次敘事和手繪診斷</dd><dt>決定</dt><dd class=ap-yes>先補哪一項能力</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先搞清楚缺什麼，再決定時間花在哪。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "作品準備",
+   "一到兩月",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">接下來一至兩個月 <i>Months 1–2</i></span><span class=\"ap-v ok\">主力期</span></p><p class=\"ap-en\">Build one case</p><div class=\"ap-tags\"><span>敘事案例</span><span>持續速寫</span><span>修改紀錄</span></div><div class=\"ap-g\"><b>任務</b><dl><dt>作品</dt><dd>集中完成一個可展示的敘事案例</dd><dt>基礎</dt><dd>穿插速寫與圖像訓練</dd><dt>學科</dt><dd class=ap-tbd>顧及國文、英文、社會等採計科目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>一個完整案例，勝過十張半成品。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "作品準備",
+   "提交前",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">提交前一至兩個月 <i>Before submission</i></span><span class=\"ap-v tbd\">留時間</span></p><p class=\"ap-en\">Select · export · rehearse</p><div class=\"ap-tags\"><span>選作品</span><span>輸出校對</span><span>面談練習</span></div><div class=\"ap-g\"><b>任務</b><dl><dt>整理</dt><dd>作品選擇、拍攝或掃描、分工註記</dd><dt>規格</dt><dd>依當期規格壓縮輸出</dd><dt>面談</dt><dd class=ap-yes>最後階段練講解</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>別把新作品全堆到截止前，最後要留給檢查。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "師資配對",
+   "敘事分鏡",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">敘事與分鏡方向 <i>Story & storyboard</i></span><span class=\"ap-v ok\">可配對</span></p><p class=\"ap-en\">Story · shots</p><div class=\"ap-tags\"><span>角色動機</span><span>劇情節奏</span><span>鏡頭連續</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>看重</dt><dd class=ap-yes>能針對學生分鏡給具體修改理由</dd><dt>避開</dt><dd class=ap-no>只評好不好看的老師</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分鏡老師要會講「為什麼改」，不只講「好不好看」。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "師資配對",
+   "視覺基礎",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">視覺基礎與作品集方向 <i>Visual foundation</i></span><span class=\"ap-v ok\">可配對</span></p><p class=\"ap-en\">Drawing & portfolio</p><div class=\"ap-tags\"><span>觀察構圖</span><span>動作表達</span><span>過程呈現</span></div><div class=\"ap-g\"><b>適合</b><dl><dt>對象</dt><dd>原作強、繪畫弱的學生</dd><dt>做法</dt><dd class=ap-yes>先排可負擔的基礎訓練，再定成品規模</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>基礎補起來，作品才撐得住。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "師資配對",
+   "數位製作",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">影像與數位製作方向 <i>Digital production</i></span><span class=\"ap-v tbd\">按需求</span></p><p class=\"ap-en\">Timing · edit · 3D</p><div class=\"ap-tags\"><span>節奏剪接</span><span>聲音</span><span>3D互動</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>核對</dt><dd class=ap-tbd>按作品需求確認工具與導師專長</dd><dt>提醒</dt><dd class=ap-no>會軟體不等於熟悉動畫招生</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工具老師要看實際作品和教學經驗。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "師資配對",
+   "面談表達",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請與面談方向 <i>Statement & interview</i></span><span class=\"ap-v ok\">可配對</span></p><p class=\"ap-en\">Story of you</p><div class=\"ap-tags\"><span>自述</span><span>作品說明</span><span>面談</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>連貫</dt><dd>創作經驗、動機、課程理解串成一致敘述</dd><dt>界線</dt><dd class=ap-no>不能替代手繪、創作或校方考試</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>講清楚自己為什麼做這件作品。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務費用",
+   "費用說明",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">費用說明 <i>Fees</i></span><span class=\"ap-v tbd\">逐案報價</span></p><p class=\"ap-en\">Pricing</p><div class=\"ap-tags\"><span>初評免費</span><span>輔導另議</span><span>代辦五所</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>初評</dt><dd class=ap-yes>免費</dd><dt>專業輔導</dt><dd class=ap-fee>按需求與導師逐案確認</dd><dt>海外申請</dt><dd class=ap-fee>¥2,800 五所（可付等值台幣或港幣）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先確認導師和內容，再談費用；不保證錄取。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "誰交作品",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">誰負責提交 <i>Who submits</i></span><span class=\"ap-v ok\">學生本人</span></p><p class=\"ap-en\">Account control</p><div class=\"ap-tags\"><span>學生帳號</span><span>最終提交</span><span>校方決定</span></div><div class=\"ap-g\"><b>分工</b><dl><dt>學生</dt><dd class=ap-yes>保留帳號與最終提交控制權</dd><dt>校方</dt><dd class=ap-tbd>決定資格、考核與錄取</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>我們協助整理，但送出按鈕永遠在學生手上。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "時間不夠",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">剩下時間很短怎麼辦 <i>Short on time</i></span><span class=\"ap-v tbd\">先排優先</span></p><p class=\"ap-en\">Triage</p><div class=\"ap-tags\"><span>資格</span><span>截止日</span><span>必交材料</span></div><div class=\"ap-g\"><b>順序</b><dl><dt>先</dt><dd>資格、截止日、必交材料</dd><dt>再</dt><dd class=ap-tbd>決定哪些能力來得及改善</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>時間短就先保住能交的，不硬拼新作品。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ]
 }

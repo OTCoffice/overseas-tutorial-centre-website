@@ -54,4 +54,4 @@ html:root:root body:is(body,#otc-compact-layout).kad .cd :is(.cd-card,.cd-sec)[s
 .kad .kad-info :is(th,td){padding:6px;border:1px solid #dfd9cb;text-align:left}
 @media(max-width:600px){.kad .cd{padding-inline:12px}.kad .cd .cd-bar{gap:5px}.kad .cd .cd-tab{font-size:12px;padding:5px 10px}.kad .cd .cd-grid{gap:10px}}
 </style>`;
-module.exports=()=>heroFacts(pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',bodyClass:'professional-page kad',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+STEP_CSS+dir}).replace('</head>',css+'</head>'),facts);
+module.exports=()=>heroFacts(pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',bodyClass:'professional-page kad',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+STEP_CSS+dir}).replace('</head>',css+require('./card-page-styles.cjs').graybar+'</head>'),facts);

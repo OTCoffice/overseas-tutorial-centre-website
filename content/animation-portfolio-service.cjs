@@ -1,11 +1,26 @@
-const {pageShell}=require('../site');
-const a=require('./animation-portfolio-service.json');
-const {renderCardDirectory}=require('./card-directory.cjs');
-module.exports=()=>{
-const article='/zh/insights/tnua-animation-admissions-portfolio-guide/',cover=a.shareImageZh+'?'+a.socialImageVersion;
-const wa='https://wa.me/447947991572?text='+encodeURIComponent('你好，我想了解動畫作品集支援。年級：\n申請年份：\n報考身分：\n作品類型及進度：\n截止日：');
-return pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:630,imageAlt:a.titleZh,body:`${require("./art-portfolio-service.cjs").card}
-<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 動畫升學服務台</div><h1>${a.titleZh}</h1><h2>作品規劃 · 導師匹配 · 報考準備</h2><p class="hero-sub">從故事與分鏡出發，確認要補的能力、作品任務與報名程序。</p></div><aside class="service-hero-panel"><a href="#section-1"><strong>作品起步</strong><span>先盤點，再安排</span></a><a href="#section-2"><strong>升學支援</strong><span>材料、日期與面談</span></a><a href="#section-3"><strong>導師匹配</strong><span>專長與檔期先確認</span></a><a href="#scope"><strong>費用範圍</strong><span>初評免費，輔導另議</span></a></aside></div></div></section>
-
-<section class="band compact-band service-review-body"><div class="service-herald-grid"><main class="service-herald-main" style="min-width:0"><figure class="zh-herald-share-cover"><img src="${cover}" width="1200" height="630" alt="${a.titleZh}" style="display:block;width:100%;height:auto"></figure>${renderCardDirectory(a.directory)}
-<section id="scope"><h2>免費與另付費範圍</h2><p>初步背景評估免費。專業作品指導、持續課程、導師評閱與模擬面談先確認可安排情況、時數、費用和取消規則。學校報名、考試、交通、學費及第三方費用另付。本服務不表示北藝大官方代理關係，亦不保證錄取。</p></section><section><h2>開始流程</h2><p>私訊五項背景 → 免費初評 → 核對報考管道與作品缺口 → 確認導師、服務和費用 → 按階段完成作品及材料 → 檢查提交與準備面談。</p><p>學生自行創作、應試並保留最終提交控制權。更新：2026-09-15。</p></section></main><aside class="service-guide-side service-herald-side" id="start"><div class="service-guide-card is-urgent"><span>開始評估</span><strong>先提供五項背景</strong><p>目前年級、申請年份、報考身分、作品類型與進度、最急截止日。</p><a href="${wa}">WhatsApp 免費初步評估</a></div><div class="service-guide-card"><strong>保護你的作品與資料</strong><p>請用私訊提供資料，避免公開個人資料或未公開作品。初次只需文字說明，不必傳證件。</p><a href="mailto:office@overseasuk.com?subject=動畫作品集初步評估">office@overseasuk.com</a></div><div class="service-side-links"><a href="${article}">北藝大動畫系完整指南</a><a href="/zh/application-service-standards/">申請服務準則</a><p>微信：overseasus</p></div></aside></div></section>`});};
+const { renderCardDirectory } = require('./card-directory.cjs');
+const a = require('./animation-portfolio-service.json');
+const W = '/zh/services/animation-portfolio-support/#topic-4';
+module.exports = () => {
+  let html = require('./professional-service-page.cjs')(a);
+  html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
+  html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
+      html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
+  const tabs = ['路線總覽',  '作品準備',  '師資配對',  '服務費用',  '常見問題'].map(t => ({ id: t, label: t }));
+  const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
+  const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
+  const dir = renderCardDirectory({
+    title: '動畫作品', subtitle: '初評、作品節奏、導師配對與面談準備。',
+    searchPlaceholder: '搜尋 分鏡、北藝大、面談', groupTitle: '動畫作品',
+    tabs, tipLabel: '先說清楚', tip: '節奏可依截止日調整；導師專長與檔期在個案開始前確認。',
+    cards
+  }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
+  const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
+  if (start < 0 || end < 0) throw Error('topic markers changed');
+  const intro = `<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`;
+  const css = `<style>html body .cd input.cd-search{width:220px!important;max-width:100%;flex:0 0 auto!important;height:30px;padding:4px 8px;font-size:12px}html body .cd input.cd-search:focus{font-size:16px}html body .cd input.cd-search::placeholder{font-size:12px}.cd .cd-fee-table{overflow-x:auto}.cd .cd-fee-table .btn{white-space:nowrap!important;padding:8px;min-width:3.5em}.cd .cd-fee-table caption{text-align:left;font-weight:700;margin-bottom:8px}.cd .cd-fee-table td:nth-child(2),.cd .cd-fee-table td:last-child{white-space:nowrap}</style>`;
+  const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
+  const dir2 = dir.replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (m, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`);
+  const S = require('./card-page-styles.cjs');
+  return (html.slice(0, start) + intro + dir2 + html.slice(end)).replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>");
+};
