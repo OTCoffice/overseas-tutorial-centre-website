@@ -206,6 +206,7 @@ const groups=[
       ["政府交流","/zh/services/uk-government-authorised-exchange/","UKVI 31 項認可計劃：實習、研究、專業培訓、擔保機構與申請步驟。"],
       ["藝文實習","/zh/services/museum-gallery-internship/","博物館、美術館、畫廊、拍賣行實習和義工導賞：香港為主，附待遇、資格與截止日。"],
       ["日本實習","/zh/services/japan-internship/","台灣大學生暑期赴日實習：特定活動、打工度假、2027 年 7–8 月項目與截止日。"],
+      ["日本打工","/zh/services/japan-working-holiday/","日本打工度假：台灣 18–30 歲、每年一萬名額、一生兩次；兩人同行可找度假村、雪場、溫泉旅館工作。"],
       ["獅城實習","/zh/services/singapore-internship-support/","TEP 資格、履歷面試、雇主條件與行前預算。"],
       ["美國ITP","/zh/services/usa-itp-support/","J-1 Intern、Trainee 資格、培訓安排、申請準備與費用。"]
     ]],
