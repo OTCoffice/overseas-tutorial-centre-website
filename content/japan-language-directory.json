@@ -113,12 +113,12 @@
         "region": "多城",
         "title": "Genki",
         "chips": [],
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">Genki日語文化學校<i>Genki Japanese and Culture School (GenkiJACS)</i></span><span class=\"ap-qs\">短期首選</span></p><p class=\"ap-en\">Standard Japanese Course</p><div class=\"ap-tags\"><span>1 週起讀</span><span>每班最多 8 人</span><span>四城可選</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>東京・京都・福岡・名古屋</dd><dt>學制</dt><dd>短期 1 週起；20 週、1 年課程</dd><dt>學費</dt><dd class=\"ap-fee\">¥36,000／週；1年 ¥1,070,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">不限</dd><dt>日語</dt><dd class=\"ap-score\">不限程度；零基礎每月首週開班</dd><dt>入學</dt><dd>每週一開課</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>不辦留學簽也能先去讀幾週體驗；每班最多 8 人、課程重會話，想確認自己適不適合長讀，可以先從這裡開始。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">Genki日語文化學校<i>Genki Japanese and Culture School (GenkiJACS)</i></span><span class=\"ap-qs\">短期首選</span></p><p class=\"ap-en\">Standard Japanese Course</p><div class=\"ap-tags\"><span>1 週起讀</span><span>每班最多 8 人</span><span>四城可選</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>東京・京都・福岡・名古屋</dd><dt>學制</dt><dd>短期 1 週起；20 週、1 年課程</dd><dt>學費</dt><dd class=\"ap-fee\">¥40,000／週；1年 ¥1,380,000（2027）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">不限</dd><dt>日語</dt><dd class=\"ap-score\">不限程度；零基礎每月首週開班</dd><dt>入學</dt><dd>每週一開課</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>不辦留學簽也能先去讀幾週體驗；每班最多 8 人、課程重會話，想確認自己適不適合長讀，可以先從這裡開始。</p>",
         "primary": {
           "label": "官方說明",
           "href": "https://www.genkijacs.com/"
         },
-        "more": "<p><strong>中文摘要</strong></p><ul><li>標準日語課程每週 ¥36,000（含教材）；報名費 ¥16,000。</li><li>1 年課程學費 ¥1,070,000，18 個月 ¥1,520,000。</li></ul><p><small>來源：GenkiJACS 官網條款頁。核對：2026-12-07。</small></p>"
+        "more": "<p><strong>中文摘要</strong></p><ul><li>2027 年標準日語課程每週 ¥40,000；報名費 ¥18,000；代訂住宿手續費 ¥20,000。</li><li>1 年課程學費 ¥1,380,000，18 個月 ¥1,980,000（福岡等校）。</li></ul><p><small>來源：GenkiJACS 官網 2027 價目頁。核對：2026-12-17。</small></p>"
       },
       {
         "tab": "kanto",
@@ -2477,7 +2477,7 @@
         "en": "Genki Japanese and Culture School (GenkiJACS)",
         "loc": "東京・京都・福岡・名古屋｜Tokyo, Kyoto, Fukuoka, Nagoya",
         "prog": "在東京、京都、福岡及名古屋提供日語與文化學習選項。課程供應按校區確認，適合比較短",
-        "fee": "¥36,000／週（官網）",
+        "fee": "¥40,000／週（2027）",
         "len": "短期1週起；1年課程",
         "req": "不限程度",
         "tag": "小班8人",
