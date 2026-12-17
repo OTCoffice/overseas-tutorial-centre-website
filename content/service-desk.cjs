@@ -34,6 +34,7 @@ const groups=[
       ["英國插班","/zh/services/uk-top-up/","讀英國本科大二或最後一年：3+1／2+2、專科、HND 升英國學士，按商科、會計、計算機比較。"],
       ["澳洲升本","/zh/services/australia-top-up/","內地本科轉澳洲、大專插讀學士：學分減免、前 100 院校學費與兩年預算。"],
       ["愛蘭升本","/zh/services/ireland-top-up/","愛爾蘭專升本：七級加讀一年拿八級榮譽學士，公立理大學費每年 €12,500 起，畢業可留 12 個月找工；免代辦費。"],
+      ["泰國語校","/zh/services/thailand-language-school/","曼谷英語語校與學生簽證：語校 90 天一續、最長一年；讀大學學位可一年一延。"],
       ["專科出國","/zh/services/diploma-to-degree-abroad/","專科在讀或畢業：英國 Top-up、韓國插班、澳洲學分減免，打工上限與畢業簽證。"],
       ["高中升本","/zh/services/high-school-to-degree/","高中畢業拿大專或本科：成考、自考、國家開放大學，OTHM 銜接英國 Top-up。"],
       ["韓國插班","/zh/services/korea-transfer-application/","可插年級、學士編入、學分轉換、TOPIK 與語學堂銜接，比較插班與讀碩。"],
