@@ -205,6 +205,7 @@ const groups=[
     ]],
     ["internships","實習培訓",[
       ["實習申請","/zh/services/internship-coaching/","實習方向、申請面試、在崗復盤與成果整理。"],
+      ["港碩實習","/zh/services/hong-kong-internship/","非本地生兼職豁免、課程實習、暑期工、不卡粵語崗位與畢業留港。"],
       ["新傳實習","/zh/services/media-remote-internship/","新聞與傳播類遠程實踐；項目費 £150，任務及時數報名前確認。"],
       ["農業實習","/zh/services/europe-agriculture-internship/","丹麥、德國接收渠道、農場案例、薪酬食宿與申請支援。"],
       ["政府交流","/zh/services/uk-government-authorised-exchange/","UKVI 31 項認可計劃：實習、研究、專業培訓、擔保機構與申請步驟。"],
