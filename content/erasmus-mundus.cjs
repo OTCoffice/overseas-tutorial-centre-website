@@ -9,7 +9,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 <p class="cd-desc">${esc(p.intro)}</p>
 <dl class="em-facts"><div><dt>背景</dt><dd>${esc(p.background)}</dd></div><div><dt>語言</dt><dd>${esc(p.language)}</dd></div></dl>
 <p class="em-deadline"><b>申請期</b> ${esc(p.deadline)}</p>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 2027–2029 屆</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：2026-11-28。以下官方頁面相關內容的中文整理，非官方譯文。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 2027–2029 屆</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${esc(p.checked||'2026-11-28')}。以下官方頁面相關內容的中文整理，非官方譯文。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
 <div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a></div>
 </article>`;
 const groups=[['fund','獎學金與預算'],['apply','資格與 DIY 申請'],['work','畢業求職'],['service','OTC 服務與費用']];
@@ -18,12 +18,12 @@ module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'eras
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 2027 入學</p><h1>${a.name}<span>Erasmus Mundus Joint Masters</span></h1></div><a class="em-catalogue" href="https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en" target="_blank" rel="noopener">完整官方目錄 ↗</a></header>
 <p class="em-intro">按學科與資助找項目，查看官方說明及中文詳情。</p>
-<div class="em-controls"><div class="em-tabs" role="group" aria-label="學科篩選"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="environment" aria-pressed="false">環境與生態</button><button type="button" data-subject="engineering" aria-pressed="false">工程與科技</button><button type="button" data-subject="social" aria-pressed="false">教育與傳媒</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="項目、國家、專業"></div>
+<div class="em-controls"><div class="em-tabs" role="group" aria-label="學科篩選"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="environment" aria-pressed="false">環境與生態</button><button type="button" data-subject="engineering" aria-pressed="false">工程與科技</button><button type="button" data-subject="social" aria-pressed="false">教育與傳媒</button><button type="button" data-subject="health" aria-pressed="false">人道與健康</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="項目、國家、專業"></div>
 <div class="em-refine"><select id="em-fund" aria-label="資助類型"><option value="all">全部資助類型</option><option value="emjm">EMJM 獎學金</option><option value="waiver">學費減免</option><option value="self">自費</option></select><select id="em-status" aria-label="申請狀態"><option value="all">全部申請狀態</option><option value="open">申請中</option><option value="upcoming">待開放</option></select><button type="button" id="em-reset">清除篩選</button></div>
 <p class="em-tip"><strong>獎學金</strong> 獲 EMJM 全獎者可免學費並獲每月 €1,400；是否提供全獎依項目與屆別。學費減免不等於生活補助。</p>
 <div class="em-count"><h2>項目目錄</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 個精選項目</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">資料核對：2026-11-28 · 收錄部分項目，非完整名單。國家按聯盟／路線列示，實際行程以項目安排為準；截止時間採項目當地時區。</p>
+<p class="em-checked">各項核對日期見詳情（Human Response：2026-12-18） · 收錄部分項目，非完整名單。國家按聯盟／路線列示，實際行程以項目安排為準；截止時間採項目當地時區。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
