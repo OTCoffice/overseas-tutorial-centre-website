@@ -29,6 +29,7 @@ const groups=[
       ["美國陪讀","/zh/services/us-k12-accompany/","帶孩子去美國讀中小學：家長讀書或工作、孩子家屬簽讀公校免學費；學生簽只限私校；逾期居留後果；回台銜接。"],
     ]],
     ["university-admissions","本科轉學",[
+      ["高文升學","/zh/services/hong-kong-higher-diploma-degree/","香港高級文憑升學位：資助學額、THEi、SHAPE 合辦、英國插班。"],
       ["美國本科","/zh/services/us-undergraduate-application/","SAT 分數夠不夠、2027 交分政策、前三十名校中間 50%、提前輪與文書。"],
       ["韓國本科","/zh/services/korea-undergraduate-application/","TOPIK、免語言學部與預錄取，選校與申請材料。"],
       ["英國申請","/zh/services/uk-university-application/","英國本科、碩士申請：除 G5 外免代辦費，26 所大學學費、均分與雅思一覽。"],
