@@ -193,6 +193,21 @@
    "id": "law"
   },
   {
+   "tab": "商科法學",
+   "group": "biz",
+   "title": "商科博士",
+   "region": "商科",
+   "desc": "港大、中大、科大全獎商科博士及 HKPFS；倫商、華威、沃頓資助；香港及英國在職 DBA 學費。",
+   "chips": [
+    "全獎",
+    "DBA"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/business-phd/"
+   }
+  },
+  {
    "tab": "理工電腦",
    "group": "stem",
    "title": "理科選校",

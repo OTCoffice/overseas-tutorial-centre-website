@@ -1,0 +1,511 @@
+{
+ "route": "/zh/subject-planning/business-phd/",
+ "file": "zh/subject-planning/business-phd/index.html",
+ "slug": "business-phd",
+ "titleZh": "商科博士｜香港、英國、美國全獎 PhD 與在職 DBA 學費、GMAT 及申請時間｜海外督導 OTC",
+ "summaryZh": "商科博士怎麼讀：港大、中大、科大、理大、城大全獎博士及 HKPFS；倫敦商學院、帝國理工、華威、曼大、沃頓、史丹福資助；理大、城大、中大、浸大、都大、華威 DBA 在職學費。",
+ "shareImageZh": "/assets/social/business-phd-share-20261218.png",
+ "socialImageVersion": "v=20261218-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "商科博士",
+ "checked": "2026-12-18",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "商科博士精選 19 個項目（非完整名單）：全日制全獎博士與在職 DBA；每張卡附官方說明及中文摘要。QS 為 QS 2027 世界大學綜合排名。",
+  "searchPlaceholder": "院校、項目、城市",
+  "tipLabel": "先分清楚",
+  "tip": "全獎 PhD 是全日制、免學費再發月津貼；在職 DBA 是自費專業博士，香港約 HK$78 萬–180 萬。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "hk",
+    "label": "香港全獎"
+   },
+   {
+    "id": "ukus",
+    "label": "英美全獎"
+   },
+   {
+    "id": "part",
+    "label": "在職讀博"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "hk",
+    "label": "香港院校",
+    "desc": "港大、中大、科大、理大、城大商學院博士及 HKPFS",
+    "heroNote": "HKPFS 月津貼",
+    "anchor": "sec-hk"
+   },
+   {
+    "id": "uk",
+    "label": "英國院校",
+    "desc": "倫敦商學院、帝國理工、華威、曼徹斯特",
+    "heroNote": "全額資助",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "us",
+    "label": "美國院校",
+    "desc": "沃頓、史丹福商學院",
+    "heroNote": "錄取即全獎",
+    "anchor": "sec-us"
+   },
+   {
+    "id": "dhk",
+    "label": "香港DBA",
+    "desc": "理大、城大、中大、浸大、都大工商管理博士",
+    "heroNote": "在職自費",
+    "anchor": "sec-dhk"
+   },
+   {
+    "id": "duk",
+    "label": "英國DBA",
+    "desc": "華威商學院 DBA",
+    "heroNote": "兼讀 4 年",
+    "anchor": "sec-duk"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點",
+    "desc": "工作年資、GMAT、全獎與 DBA、截止日、研究計劃",
+    "heroNote": "工作後申請",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "OTC 相關服務",
+    "heroNote": "博士、GMAT",
+    "anchor": "sec-svc"
+   }
+  ],
+  "footer": "<p>學費、津貼及截止日以各校官方最新公布為準；標「第三方資料」或「估算」的數字未在官網直接核實。核對：2026-12-18。OTC 不保證錄取或獎學金結果。</p>",
+  "cards": [
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "hku-phd",
+    "region": "香港",
+    "title": "港大商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">HKU Business School PhD</p><div class=\"ap-tags\"><span>全日制</span><span>3 或 4 年</span><span>只收博士</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 薄扶林</dd><dt>學費</dt><dd class=\"ap-fee\">HK$44,500／年（2025-26）；HKPFS 得主全免</dd><dt>資助</dt><dd>研究生獎學金（PGS）一般全日制博士都有；另有入學獎學金</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">4 年制：一等學士；或二等學士＋碩士。有研究碩士可讀 3 年制</dd><dt>語言</dt><dd class=\"ap-score\">非英語授課學位須交雅思／托福（兩年內）；分數以研究生院公布為準</dd><dt>考試</dt><dd>必交 GMAT 或 GRE（五年內），不設最低分</dd><dt>文件</dt><dd>研究計劃 6–8 頁、兩封學術推薦信</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>港大商學院設六個博士研究方向；官網說明也收文理工等非商科背景學生。</p>",
+    "more": "<h4>入學</h4><p>只招全日制博士，不招研究碩士。四年制要一等榮譽學士，或二等榮譽學士加碩士；已有研究型碩士可入讀三年制。</p><h4>港碩畢業生</h4><p>學院的博士入學獎學金（FBE PhD Entrance Scholarship）金額相當於得獎人先前就讀合資格授課碩士所付學費。</p><h4>學費</h4><p>2025-26 全日制博士 HK$44,500／年。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://phd.hkubs.hku.hk/admissions/admission-application-and-tuition-fee\" target=\"_blank\" rel=\"noopener\">港大商學院博士入學及學費</a></li><li><a href=\"https://phd.hkubs.hku.hk/admissions/faq\" target=\"_blank\" rel=\"noopener\">港大商學院博士常見問題</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://phd.hkubs.hku.hk/admissions/admission-application-and-tuition-fee"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "cuhk-phd",
+    "region": "香港",
+    "title": "中大商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">CUHK Business School MPhil-PhD</p><div class=\"ap-tags\"><span>全日制</span><span>可申 HKPFS</span><span>GMAT 必交</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 沙田</dd><dt>學制</dt><dd>MPhil-PhD 研究課程</dd><dt>資助</dt><dd>可經 HKPFS 申請全獎；未獲選者另按學系資助</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以研究院及學系要求為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79（網考）</dd><dt>考試</dt><dd>GMAT 或 GRE 必交，五年內有效</dd><dt>注意</dt><dd>不收 TOEFL MyBest、雅思單科重考</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>中大商學院開設會計、財務、決策科學、管理、市場等研究課程。</p>",
+    "more": "<h4>入學</h4><p>研究院最低英語要求：雅思 6.5 或托福 79；商學院研究課程另須 GMAT／GRE。</p><h4>申請</h4><p>逾期不收；HKPFS 申請人只接受雅思或托福成績。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://grad.bschool.cuhk.edu.hk/admissions\" target=\"_blank\" rel=\"noopener\">中大商學院研究課程申請</a></li><li><a href=\"https://www.gs.cuhk.edu.hk/requirements\" target=\"_blank\" rel=\"noopener\">中大研究院英語要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://grad.bschool.cuhk.edu.hk/admissions"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "hkust-phd",
+    "region": "香港",
+    "title": "科大商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>The Hong Kong University of Science and Technology</i></span><span class=\"ap-qs\">QS 2027 第 33</span></p><p class=\"ap-en\">HKUST Business School PhD</p><div class=\"ap-tags\"><span>7 個方向</span><span>4 年</span><span>有月津貼</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 清水灣</dd><dt>津貼</dt><dd class=\"ap-fee\">研究生助學金 HK$19,135／月（2025-26）</dd><dt>HKPFS</dt><dd>HK$340,800／年 ×4 年，免學費</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以學院要求為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 80（以官網為準）</dd><dt>考試</dt><dd>GMAT 或 GRE 必交</dd><dt>方向</dt><dd>會計、經濟、財務、資訊系統、營運、市場、管理</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>科大商學院七個博士方向，可讀 MPhil-PhD 一體化或直接讀博。</p>",
+    "more": "<h4>資助</h4><p>全日制研究生可獲研究生助學金（2025-26 每月 HK$19,135）；表現突出者另有加碼津貼。未獲 HKPFS 的合資格申請人，仍可獲助學金及首年學費減免。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://bmphd.hkust.edu.hk/admissions/financial-assistance-scholarships\" target=\"_blank\" rel=\"noopener\">科大商學院博士資助</a></li><li><a href=\"https://bmphd.hkust.edu.hk/admissions/admission-requirements\" target=\"_blank\" rel=\"noopener\">科大商學院入學要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmphd.hkust.edu.hk/admissions/financial-assistance-scholarships"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "polyu-phd",
+    "region": "香港",
+    "title": "理大商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">PolyU Faculty of Business PhD</p><div class=\"ap-tags\"><span>全日制</span><span>有分數線</span><span>有月津貼</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 紅磡</dd><dt>津貼</dt><dd class=\"ap-fee\">HK$18,470／月（物流及航運學系例，按成績）</dd><dt>HKPFS</dt><dd>年津貼 HK$344,400，整個正常修業期</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GMAT 600／GMAT Focus 575，或 GRE 語文 150、數學 162</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 80</dd><dt>彈性</dt><dd>分數未達者須有強學業紀錄或豐富相關經驗</dd><dt>會議</dt><dd>研究期內會議資助 HK$25,000</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>理大商學院（含物流及航運學系等）研究課程，GMAT／GRE 有明確參考分數線。</p>",
+    "more": "<h4>要求</h4><p>GMAT 600 或 GMAT Focus 575，或 GRE 語文 150 及數學 162；分數較低者須以學業或豐富相關經驗證明研究潛質。申請時可暫不交分數，但入學前須符合。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://polyu.edu.hk/lms/study/rpg/research-programmes\" target=\"_blank\" rel=\"noopener\">理大物流及航運學系研究課程</a></li><li><a href=\"https://www.polyu.edu.hk/gs/prospective-students/hkpfs/\" target=\"_blank\" rel=\"noopener\">理大 HKPFS</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://polyu.edu.hk/lms/study/rpg/research-programmes"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "cityu-phd",
+    "region": "香港",
+    "title": "城大商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">CityUHK College of Business PhD</p><div class=\"ap-tags\"><span>全日制</span><span>HKPFS</span><span>第 4 年續資助</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 九龍塘</dd><dt>HKPFS</dt><dd class=\"ap-fee\">HK$28,700／月＋差旅 HK$14,400／年</dd><dt>加碼</dt><dd>城大另資助第 4 年全額津貼 HK$344,400</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以研究院及學院要求為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79（部分學院要求更高）</dd><dt>學歷</dt><dd>碩士或研究型學位等，以研究院為準</dd><dt>提示</dt><dd>個別學院可能採用更高英語標準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>城大引用率指標全球第二（QS 2027 單項）；商學院為 AACSB 及 EQUIS 認證。</p>",
+    "more": "<h4>資助</h4><p>HKPFS 得主每月 HK$28,700、每年會議差旅 HK$14,400，最多三年；城大另給第四年全額津貼。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements\" target=\"_blank\" rel=\"noopener\">城大研究課程入學要求</a></li><li><a href=\"https://www.cityu.edu.hk/cc/programmes/research-degree-programmes/hong-kong-phd-fellowship-scheme\" target=\"_blank\" rel=\"noopener\">城大 HKPFS 2027/28</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/pg/research-degree-programmes/entrance-requirements"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "hkpfs",
+    "region": "香港",
+    "title": "香港博獎",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港研究資助局 <i>Research Grants Council</i></span></p><p class=\"ap-en\">Hong Kong PhD Fellowship Scheme (HKPFS)</p><div class=\"ap-tags\"><span>每年 400 名</span><span>3 年</span><span>12 月 1 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>月津貼</dt><dd class=\"ap-fee\">HK$28,700（2027/28）</dd><dt>差旅</dt><dd>HK$14,400／年</dd><dt>名額</dt><dd>400 個，八所資助大學</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以所選大學及課程要求為準</dd><dt>語言</dt><dd class=\"ap-score\">以大學要求為準；中大只收雅思或托福</dd><dt>截止</dt><dd>2027/28 已於 2026 年 12 月 1 日截止；下一輪約明年 9 月開放</dd><dt>選擇</dt><dd>最多選兩個課程（一或兩所大學）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>香港政府研究資助局 2009 年設立，吸引全球學生來港讀全日制博士。</p>",
+    "more": "<h4>內容</h4><p>2027/28 每月 HK$28,700、每年會議及研究差旅 HK$14,400，最多三年；各大學通常另加免學費或第四年津貼。</p><h4>時間</h4><p>2027/28 輪大學申請截止 2026 年 12 月 1 日。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.cityu.edu.hk/cc/programmes/research-degree-programmes/hong-kong-phd-fellowship-scheme\" target=\"_blank\" rel=\"noopener\">城大 HKPFS 2027/28 說明</a></li><li><a href=\"https://www.polyu.edu.hk/gs/prospective-students/hkpfs/\" target=\"_blank\" rel=\"noopener\">理大 HKPFS</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cerg1.ugc.edu.hk/hkpfs/index.html"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "ukus",
+    "id": "lbs-phd",
+    "region": "倫敦",
+    "title": "倫商博士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦商學院 <i>London Business School</i></span><span class=\"ap-qs\">商學院專門院校</span></p><p class=\"ap-en\">LBS PhD Programme</p><div class=\"ap-tags\"><span>全額資助</span><span>5 年</span><span>免稅津貼</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學費</dt><dd class=\"ap-fee\">全免</dd><dt>津貼</dt><dd class=\"ap-fee\">£32,154／年（2026）、£33,762／年（2027），免稅</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準；全日制，競爭激烈</dd><dt>語言</dt><dd class=\"ap-score\">雅思、托福或多鄰國（兩年內）</dd><dt>考試</dt><dd>GMAT 或 GRE（五年內）必交</dd><dt>截止</dt><dd>2027 年入學：2026 年 9 月 1 日至 2027 年 1 月 6 日，不收遲交</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>倫敦商學院全部博士生都有全額資助；方向包括會計、經濟、財務、市場等。</p>",
+    "more": "<h4>資助</h4><p>學費全免，加免稅生活津貼，進度合格可領五年；多數第六年學生亦獲學院資助。</p><h4>申請</h4><p>網上申請表含研究目的陳述、兩封學術推薦信、GMAT／GRE 成績。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.london.edu/phd\" target=\"_blank\" rel=\"noopener\">LBS PhD</a></li><li><a href=\"https://www.london.edu/phd/faqs\" target=\"_blank\" rel=\"noopener\">LBS PhD 常見問題</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.london.edu/phd"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "ukus",
+    "id": "imp-phd",
+    "region": "倫敦",
+    "title": "帝國商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">帝國理工學院 <i>Imperial College London</i></span><span class=\"ap-qs\">QS 2027 第 2</span></p><p class=\"ap-en\">Imperial Business School PhD</p><div class=\"ap-tags\"><span>全額資助</span><span>先讀 MRes</span><span>5–6 年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學費</dt><dd class=\"ap-fee\">全免（本地或海外）</dd><dt>津貼</dt><dd class=\"ap-fee\">£29,580／年（2026/27），最多 5 年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以帝國理工英語要求為準；商學院不收語言班代替</dd><dt>結構</dt><dd>先讀 MRes（財務、經濟、管理研究方法）再進博士</dd><dt>強項</dt><dd>財務、創業、醫療、可持續商業</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學院稱其研究環境英國第一；博士生以教學助理獎學金形式獲全額資助。</p>",
+    "more": "<h4>資助</h4><p>透過商學院教學助理獎學金，免全部學費並發生活津貼，最多五年；第六年按個別情況考慮。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.imperial.ac.uk/business-school/programmes/doctoral-degree/fees-and-funding/\" target=\"_blank\" rel=\"noopener\">帝國理工商學院博士資助</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.imperial.ac.uk/business-school/programmes/doctoral-degree/fees-and-funding/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "ukus",
+    "id": "wbs-bm",
+    "region": "考文垂",
+    "title": "華威商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">華威大學 <i>University of Warwick</i></span><span class=\"ap-qs\">QS 2027 第 68</span></p><p class=\"ap-en\">MRes/PhD Business & Management</p><div class=\"ap-tags\"><span>全額資助</span><span>2＋3 年</span><span>先不交計劃</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>考文垂 Coventry</dd><dt>學費</dt><dd class=\"ap-fee\">全額資助</dd><dt>津貼</dt><dd class=\"ap-fee\">約 £24,500／年（2027 入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（兩項 6.0／6.5，其餘 7.0）</dd><dt>文件</dt><dd>首輪申請不用交研究計劃</dd><dt>截止</dt><dd>2027 入學：2027 年 1 月 31 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>華威商學院博士分 MRes 兩年加博士三年，第二年末獲 MRes 學位再升讀博士。</p>",
+    "more": "<h4>課程</h4><p>全日制 2＋3 年：先讀兩年 MRes，表現合格再讀三年博士。</p><h4>英語</h4><p>雅思總分 7.0，兩個單項可為 6.0／6.5，其餘 7.0 以上；或 PTE 70（每項 51+）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://warwick.ac.uk/study/postgraduate/courses/mres-phd-business-management\" target=\"_blank\" rel=\"noopener\">華威 MRes/PhD 商業與管理</a></li><li><a href=\"https://www.wbs.ac.uk/courses/doctoral/mphil-phd-business-management/requirements\" target=\"_blank\" rel=\"noopener\">華威商學院英語要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://warwick.ac.uk/study/postgraduate/courses/mres-phd-business-management"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "ukus",
+    "id": "wbs-fe",
+    "region": "考文垂",
+    "title": "華威金經",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">華威大學 <i>University of Warwick</i></span><span class=\"ap-qs\">QS 2027 第 68</span></p><p class=\"ap-en\">MRes/PhD Finance & Economics</p><div class=\"ap-tags\"><span>全額資助</span><span>6 年</span><span>量化方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>考文垂 Coventry</dd><dt>學費</dt><dd class=\"ap-fee\">全額資助</dd><dt>津貼</dt><dd class=\"ap-fee\">約 £24,500／年（2027 入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項 6.0–6.5）；托福 100（第三方資料）</dd><dt>學制</dt><dd>MRes＋PhD 共 6 年（UCAS）</dd><dt>截止</dt><dd>2027 入學：2027 年 1 月 31 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>華威商學院財務與經濟博士，適合數理底子好、想做量化金融研究的學生。</p>",
+    "more": "<h4>資助</h4><p>學費全免，生活津貼約每年 £24,500，進度合格即持續發放。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.jobs.ac.uk/job/DTB803/mres-phd-finance-and-economics-at-warwick-business-school\" target=\"_blank\" rel=\"noopener\">華威 MRes/PhD 財務與經濟招生</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jobs.ac.uk/job/DTB803/mres-phd-finance-and-economics-at-warwick-business-school"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "ukus",
+    "id": "ambs-phd",
+    "region": "曼徹斯特",
+    "title": "曼大商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特大學 <i>The University of Manchester</i></span><span class=\"ap-qs\">QS 2027 第 40</span></p><p class=\"ap-en\">Alliance MBS PhD</p><div class=\"ap-tags\"><span>4 年</span><span>學院獎學金</span><span>可兼讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特 Manchester</dd><dt>學費</dt><dd class=\"ap-fee\">國際生 £22,500／年（2027，會計與財務）</dd><dt>獎學金</dt><dd>AMBS 博士獎學金：全額學費＋津貼，各國籍可申</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準；須交研究計劃並找導師</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>學制</dt><dd>全日制 4 年／兼讀 8 年</dd><dt>另有</dt><dd>中國留學基金委聯合獎學金（CSC-UoM）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>曼徹斯特商學院 1965 年成立，是英國最早的兩所商學院之一。</p>",
+    "more": "<h4>申請</h4><p>選定博士課程、寫研究計劃、找導師，再申學院獎學金；大部分內部獎學金約 12 月初截止（以當年公布為準）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/19378/phd-accounting-and-finance/\" target=\"_blank\" rel=\"noopener\">曼大會計與財務博士學費</a></li><li><a href=\"https://www.humanities.manchester.ac.uk/study/postgraduate-research/funding/list-of-awards/\" target=\"_blank\" rel=\"noopener\">曼大人文學院獎學金列表</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/19379/phd-business-and-management"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "ukus",
+    "id": "wharton-phd",
+    "region": "費城",
+    "title": "沃頓博士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">賓夕法尼亞大學 <i>University of Pennsylvania</i></span><span class=\"ap-qs\">QS 2027 第 15</span></p><p class=\"ap-en\">Wharton Doctoral Programs</p><div class=\"ap-tags\"><span>全額獎學金</span><span>5 年</span><span>12 月 15 日截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>費城 Philadelphia｜賓夕法尼亞州 Pennsylvania</dd><dt>學費</dt><dd class=\"ap-fee\">錄取即全額獎學金（學費、醫保）</dd><dt>津貼</dt><dd class=\"ap-fee\">賓大博士最低津貼 $39,425（2025-26）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>入學</dt><dd>只收全日制，每年 9 月入學</dd><dt>截止</dt><dd>每年 12 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>沃頓有十個博士學系，所有錄取學生都獲全額獎學金。</p>",
+    "more": "<h4>資助</h4><p>獎學金包括學費、雜費、醫療保險及生活津貼。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://doctoral.wharton.upenn.edu/overview/facts-and-dates/\" target=\"_blank\" rel=\"noopener\">沃頓博士重要日期</a></li><li><a href=\"https://srfs.upenn.edu/costs-budgeting/phd\" target=\"_blank\" rel=\"noopener\">賓大博士費用</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://doctoral.wharton.upenn.edu/overview/facts-and-dates/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "ukus",
+    "id": "gsb-phd",
+    "region": "史丹福",
+    "title": "史丹福博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">史丹福大學 <i>Stanford University</i></span><span class=\"ap-qs\">QS 2027 第 2</span></p><p class=\"ap-en\">Stanford GSB PhD</p><div class=\"ap-tags\"><span>全額獎學金</span><span>高津貼</span><span>全日制</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>史丹福 Stanford｜加州 California</dd><dt>學費</dt><dd class=\"ap-fee\">獎學金包學費及醫療費</dd><dt>津貼</dt><dd class=\"ap-fee\">$59,500／年（2026-27 新生）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>另有</dt><dd>研究助理、教學助理機會；開會差旅有資助</dd><dt>提示</dt><dd>官方要求全職讀，不應靠兼職補貼</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>史丹福商學院博士津貼是美國商學博士中最高之列。</p>",
+    "more": "<h4>資助</h4><p>獎學金含學費、生活津貼、醫療費，並資助參加學術會議。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.gsb.stanford.edu/programs/phd/financial-aid\" target=\"_blank\" rel=\"noopener\">史丹福商學院博士資助</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gsb.stanford.edu/programs/phd/financial-aid"
+    }
+   },
+   {
+    "group": "dhk",
+    "tab": "part",
+    "id": "polyu-dba",
+    "region": "香港",
+    "title": "理大DBA",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">Doctor of Business Administration (DBA)</p><div class=\"ap-tags\"><span>工商管理博士</span><span>全日 2 年</span><span>兼讀 3 年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 紅磡</dd><dt>總學費</dt><dd class=\"ap-fee\">HK$1,320,900（2026/27，52 學分）</dd><dt>付款</dt><dd>按學分及階段分期</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">碩士學位，商科相關優先</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>學制</dt><dd>全日制 2 年／兼讀 3 年（混合模式）</dd><dt>認證</dt><dd>AACSB</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>理大 DBA 為混合模式，可按每學期修讀學分多少選全日或兼讀進度。</p>",
+    "more": "<h4>學費</h4><p>2026/27 入學整個課程 HK$1,320,900（52 學分），按學期所修學分付款。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.polyu.edu.hk/fb/Study/TPG-Landing/TPG/DBA/Admissions\" target=\"_blank\" rel=\"noopener\">理大 DBA 入學及學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/fb/Study/TPG-Landing/TPG/DBA/Admissions"
+    }
+   },
+   {
+    "group": "dhk",
+    "tab": "part",
+    "id": "cityu-dba",
+    "region": "香港",
+    "title": "城大DBA",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">Doctor of Business Administration (DBA)</p><div class=\"ap-tags\"><span>工商管理博士</span><span>兼讀</span><span>按學分收費</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 九龍塘</dd><dt>學費</dt><dd class=\"ap-fee\">HK$15,600／學分；57 學分約 HK$889,200（估算）</dd><dt>另付</dt><dd>兩次住宿工作坊 HK$60,000；論文考試費</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">認可碩士學位，並有相當工作經驗</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>名額</dt><dd>每屆約 15 人</dd><dt>截止</dt><dd>2026 入學：2026 年 4 月 30 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>城大 DBA 為兼讀專業博士，AACSB 及 EQUIS 認證。</p>",
+    "more": "<h4>學費</h4><p>2026/27 起每學分 HK$15,600，讀到畢業不變；另有兩次住宿工作坊 HK$60,000。總學分 57。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.cb.cityu.edu.hk/dba/programme/glance\" target=\"_blank\" rel=\"noopener\">城大 DBA 概覽</a></li><li><a href=\"https://www.cityu.edu.hk/sgs/tuitionfee/sf_dba.htm\" target=\"_blank\" rel=\"noopener\">城大 DBA 學費表</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cb.cityu.edu.hk/dba/programme/glance"
+    }
+   },
+   {
+    "group": "dhk",
+    "tab": "part",
+    "id": "cuhk-dba",
+    "region": "香港",
+    "title": "中大DBA",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">Doctor of Business Administration (Chinese)</p><div class=\"ap-tags\"><span>中文授課</span><span>兼讀 4 年</span><span>57 學分</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 沙田</dd><dt>總學費</dt><dd class=\"ap-fee\">HK$1,800,000</dd><dt>學制</dt><dd>兼讀 4 年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準；須通過面試</dd><dt>語言</dt><dd class=\"ap-score\">中文授課</dd><dt>截止</dt><dd>2026 入學：2026 年 5 月 31 日</dd><dt>學分</dt><dd>57</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>中大工商管理學院開辦的中文授課 DBA。</p>",
+    "more": "<h4>學費</h4><p>整個課程 HK$1,800,000；兼讀，正常修業期 4 年。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/business-administration/doctor-business-administration-chinese-1\" target=\"_blank\" rel=\"noopener\">中大中文 DBA</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/programmes/business-administration/doctor-business-administration-chinese-1"
+    }
+   },
+   {
+    "group": "dhk",
+    "tab": "part",
+    "id": "hkbu-dba",
+    "region": "香港",
+    "title": "浸大DBA",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港浸會大學 <i>Hong Kong Baptist University</i></span><span class=\"ap-qs\">QS 2027 第 216</span></p><p class=\"ap-en\">Doctor of Business Administration (DBA)</p><div class=\"ap-tags\"><span>3–6 年</span><span>港深兩地</span><span>有獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港及內地</dd><dt>總學費</dt><dd class=\"ap-fee\">HK$1,500,000</dd><dt>獎學金</dt><dd>HK$300,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">MBA 或商科相關碩士</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>甄選</dt><dd>須參加面試</dd><dt>學制</dt><dd>3–6 年</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>浸大 DBA 結合授課與研究，面向在職管理者。</p>",
+    "more": "<h4>學費</h4><p>整個課程 HK$1,500,000；設 HK$300,000 獎學金。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://dba.hkbu.edu.hk/\" target=\"_blank\" rel=\"noopener\">浸大 DBA</a></li><li><a href=\"https://ar.hkbu.edu.hk/tpg-admissions/programmes/doctor-of-business-administration-dba\" target=\"_blank\" rel=\"noopener\">浸大 DBA 招生</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://dba.hkbu.edu.hk/"
+    }
+   },
+   {
+    "group": "dhk",
+    "tab": "part",
+    "id": "hkmu-dba",
+    "region": "香港",
+    "title": "都大DBA",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港都會大學 <i>Hong Kong Metropolitan University</i></span></p><p class=\"ap-en\">Doctor of Business Administration (DBA)</p><div class=\"ap-tags\"><span>中英文班</span><span>兼讀最長 8 年</span><span>晚上週末</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 何文田</dd><dt>學費</dt><dd class=\"ap-fee\">授課 HK$778,500＋論文 HK$61,415／年（1–3 年）</dd><dt>上課</dt><dd>兼讀生平日晚上及週末</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">商科碩士，並有高級管理層工作經驗</dd><dt>語言</dt><dd class=\"ap-score\">中文或英文班可選</dd><dt>截止</dt><dd>2026 秋季：兼讀 6 月 30 日</dd><dt>學制</dt><dd>全日最長 4 年／兼讀最長 8 年</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>都大 DBA 屬應用型專業博士，授課加論文。</p>",
+    "more": "<h4>學費</h4><p>2026/27：授課部分 HK$778,500；論文指導第 1–3 年每年 HK$61,415，第 4 年起每年 HK$30,715。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.hkmu.edu.hk/ba/dba/\" target=\"_blank\" rel=\"noopener\">都大 DBA</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hkmu.edu.hk/ba/dba/"
+    }
+   },
+   {
+    "group": "duk",
+    "tab": "part",
+    "id": "wbs-dba",
+    "region": "倫敦",
+    "title": "華威DBA",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">華威大學 <i>University of Warwick</i></span><span class=\"ap-qs\">QS 2027 第 68</span></p><p class=\"ap-en\">Doctor of Business Administration (DBA)</p><div class=\"ap-tags\"><span>兼讀 4 年</span><span>倫敦碎片大廈</span><span>校友 85 折</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>考文垂及倫敦 The Shard</dd><dt>總學費</dt><dd class=\"ap-fee\">£93,000（2026 年 10 月入學，本地及國際相同）</dd><dt>優惠</dt><dd>華威校友 15% 折扣</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準；面向資深管理者</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>學制</dt><dd>兼讀最少 4 年，最長 7 年</dd><dt>截止</dt><dd>2026 入學：2026 年 4 月 30 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>華威商學院 2000 年成為英國首間三重認證商學院。</p>",
+    "more": "<h4>學費</h4><p>2026 年 10 月入學 £93,000；女性領導力獎學金可減 15%–50%。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-18。</p><ul><li><a href=\"https://www.wbs.ac.uk/courses/doctoral/doctor-of-business-administration/fees/\" target=\"_blank\" rel=\"noopener\">華威 DBA 學費</a></li><li><a href=\"https://online.flippingbook.com/view/343330233\" target=\"_blank\" rel=\"noopener\">華威 DBA 2026 簡章</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.wbs.ac.uk/courses/doctoral/doctor-of-business-administration/fees/"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-work",
+    "region": "規劃",
+    "badge": "工作經驗",
+    "title": "工作幾年",
+    "chips": [
+     "研究能力",
+     "推薦信"
+    ],
+    "desc": "全獎博士看的是研究潛質：GMAT／GRE、研究計劃、論文或研究經歷、學術推薦信。工作年資本身不加分，但相關行業經驗可變成研究題目。",
+    "more": "<h4>建議</h4><p>港碩畢業工作期間，保持和碩士導師聯絡、留住學術推薦人；有機會參與研究項目或發表報告更好。工作越久，越要證明自己仍有研究能力。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-gmat",
+    "region": "考試",
+    "badge": "GMAT",
+    "title": "先考GMAT",
+    "chips": [
+     "五年有效",
+     "分數線"
+    ],
+    "desc": "港大、中大、科大、倫商博士都要 GMAT 或 GRE，成績五年有效；理大參考線 GMAT 600（Focus 575）或 GRE 語文 150、數學 162。",
+    "more": "<h4>做法</h4><p>碩士期間或剛畢業時先考好，工作幾年再申也還在有效期內。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18；以各校官方公布為準。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/gmat-coaching/"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-cost",
+    "region": "比較",
+    "badge": "學費對比",
+    "title": "PhD或DBA",
+    "chips": [
+     "PhD 有津貼",
+     "DBA 自費"
+    ],
+    "desc": "全日制博士學費全免還有月津貼（香港 HKPFS 每月 HK$28,700）；在職 DBA 全自費，香港約 HK$78 萬–180 萬，華威 £93,000。",
+    "more": "<h4>怎麼選</h4><p>想進大學教書做研究：讀全日制 PhD。想邊工作邊拿博士頭銜、做應用研究：讀 DBA，但入學多要求資深管理經驗（如都大要求高級管理層經驗）。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-hku",
+    "region": "香港",
+    "badge": "港碩優勢",
+    "title": "港碩優勢",
+    "chips": [
+     "入學獎學金",
+     "導師人脈"
+    ],
+    "desc": "港大商學院的博士入學獎學金，金額相當於你之前讀合資格授課碩士所付學費，對港碩畢業生最有吸引力。",
+    "more": "<h4>提醒</h4><p>是否合資格及金額以港大商學院當年公布為準。碩士期間主動找教授做研究助理，是轉讀博士最直接的路。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-time",
+    "region": "時間",
+    "badge": "截止日",
+    "title": "截止日期",
+    "chips": [
+     "12 月",
+     "1 月"
+    ],
+    "desc": "HKPFS 每年 12 月 1 日截止；沃頓 12 月 15 日；倫商 1 月 6 日；華威商學院 1 月 31 日。都是入學前一年冬天申請。",
+    "more": "<h4>時間線</h4><p>建議入學前一年夏天考好 GMAT／GRE、寫研究計劃，9 月開始聯絡導師。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-rp",
+    "region": "文件",
+    "badge": "研究計劃",
+    "title": "研究計劃",
+    "chips": [
+     "6–8 頁",
+     "選題"
+    ],
+    "desc": "港大商學院要 6–8 頁研究計劃；華威首輪不用交；曼大要先寫計劃並找導師。題目最好連接你的工作經驗。",
+    "more": "<h4>建議</h4><p>先讀目標導師近三年論文，題目落在導師研究範圍內，錄取機會高很多。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18；以各校官方公布為準。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/phd-application-coaching/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-phd",
+    "region": "OTC 服務",
+    "badge": "博士申請",
+    "title": "博士申請",
+    "chips": [
+     "找導師",
+     "研究計劃"
+    ],
+    "desc": "商科博士選校、聯絡導師、研究計劃、HKPFS 與獎學金申請。先免費評估背景再報價；研究計劃書撰寫另計。",
+    "more": "<h4>內容</h4><p>按研究方向篩選導師及資助項目，準備研究計劃、個人陳述與推薦信。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/phd-application-coaching/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-hk",
+    "region": "OTC 服務",
+    "badge": "香港",
+    "title": "港研申請",
+    "chips": [
+     "HKPFS",
+     "研究型"
+    ],
+    "desc": "香港研究型碩士及博士申請，含 HKPFS 時間規劃。",
+    "more": "<h4>內容</h4><p>香港八大研究課程申請流程與時間表。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/hong-kong-research-degree-application/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-gmat",
+    "region": "OTC 服務",
+    "badge": "考試",
+    "title": "GMAT輔導",
+    "chips": [
+     "Focus",
+     "GRE"
+    ],
+    "desc": "商科博士必備 GMAT／GRE 的備考輔導。",
+    "more": "<h4>內容</h4><p>按目標分數安排備考。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/gmat-coaching/"
+    }
+   }
+  ]
+ },
+ "path": "/zh/subject-planning/business-phd/"
+}

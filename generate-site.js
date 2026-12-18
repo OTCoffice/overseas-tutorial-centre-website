@@ -170,6 +170,7 @@ require('./scripts/render-btec-hnd-progression.cjs');
 require('./scripts/render-japan-gijinkoku-change.cjs');
 require('./scripts/render-music-masters-hk-sg.cjs');
 require('./scripts/render-uk-cancer-masters.cjs');
+require('./scripts/render-business-phd.cjs');
 require('./scripts/render-italy-media-masters.cjs');
 require('./scripts/render-art-masters-uk-hk.cjs');
 require('./scripts/render-spain-study.cjs');
