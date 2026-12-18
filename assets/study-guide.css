@@ -1,0 +1,53 @@
+/* Loaded by the three admissions guides only. Keep the directory filters usable on small screens. */
+body.professional-page {
+  --guide-text: 400 12px/1.65 "Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+html:root body.professional-page:is(body,#otc-compact-layout) .services-hero h1 {
+  font:700 22px/1.35 "Noto Serif TC","Noto Serif CJK TC","Songti TC",serif!important;
+  margin:4px 0!important;
+}
+html:root body.professional-page:is(body,#otc-compact-layout) .services-hero :is(.eyebrow,h2,.hero-sub,.actions .btn),
+html:root body.professional-page:is(body,#otc-compact-layout) #hero-facts.hf-compact a :is(.hf-value,.hf-note,.hf-count),
+html:root body.professional-page:is(body,#otc-compact-layout) #directory .cd-card .guide-text,
+html:root body.professional-page:is(body,#otc-compact-layout) .cv-intro p {
+  font:var(--guide-text)!important;
+  letter-spacing:normal!important;
+}
+body.professional-page .services-hero .service-hero-layout > div,
+body.professional-page .service-hero-panel,
+body.professional-page #directory .cd-card {min-width:0;overflow-wrap:anywhere}
+body.professional-page .services-hero .service-hero-layout .hero-sub {margin:5px 0 10px;max-width:40em}
+body.professional-page .consolidated-page .cv-intro {margin:12px 0;padding:0}
+body.professional-page .consolidated-page .cv-intro h2 {margin:0 0 5px;font-size:16px}
+body.professional-page .consolidated-page #directory {padding:0 0 16px;scroll-margin-top:90px}
+body.professional-page .consolidated-page #directory .cd-head h2 {margin:14px 0 10px;font-size:16px}
+body.professional-page #directory .cd-card[id] {scroll-margin-top:100px}
+body.professional-page #directory .cd-card:target {outline:2px solid #b39740;outline-offset:2px}
+body.professional-page #directory .cd-card .guide-text {margin:0;overflow-wrap:anywhere}
+body.professional-page #directory .cd-tab:focus-visible,
+body.professional-page #directory .cd-search:focus-visible {outline:2px solid #74333a;outline-offset:2px}
+body.professional-page .services-hero a:focus-visible {outline:2px solid #ffe4a5;outline-offset:2px}
+body.professional-page #directory input.cd-search {min-width:0;box-sizing:border-box}
+body.professional-page #directory .cd-tab {font-size:12px;padding:5px 10px}
+@media(max-width:700px) {
+  body.professional-page .services-hero .band .service-hero-layout {display:block!important}
+  html:root body.professional-page:is(body,#otc-compact-layout) .services-hero .band {padding-block:14px!important}
+  html:root body.professional-page:is(body,#otc-compact-layout) .services-hero .actions,
+  html:root body.professional-page:is(body,#otc-compact-layout) #hero-facts.hf-compact {
+    display:flex!important;align-items:center!important;flex-flow:row wrap!important;
+    gap:4px!important;margin:8px 0 0!important;min-height:0!important;padding:0!important;
+  }
+  html:root body.professional-page:is(body,#otc-compact-layout) .services-hero .actions a.btn,
+  html:root body.professional-page:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact > a {
+    display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;
+    box-sizing:border-box!important;width:max-content!important;min-width:0!important;
+    height:22px!important;min-height:22px!important;max-height:22px!important;white-space:nowrap!important;
+    padding:0 5px!important;margin:0!important;
+  }
+  html:root body.professional-page:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact > a {padding-left:7px!important}
+  html:root body.professional-page:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact > a::before {top:50%!important;transform:translateY(-50%);height:11px!important}
+  body.professional-page .services-hero #hero-facts.hf-compact .hf-note {display:none!important}
+  body.professional-page .services-hero #hero-facts.hf-compact .hf-value {white-space:nowrap!important}
+  body.professional-page #directory .cd-bar {gap:5px}
+  body.professional-page #directory .cd-grid {grid-template-columns:minmax(0,1fr)}
+}

@@ -2,9 +2,9 @@
   "slug": "us-undergraduate-application",
   "path": "/zh/services/us-undergraduate-application/",
   "name": "美國本科",
-  "sub": "SAT分數・交分政策・前三十名校",
-  "summary": "美國本科申請：2027 秋哪些名校必須交 SAT、哥大普林斯頓 2028 起必交、前三十名校 SAT 中間 50%、提前／常規輪時間、文書活動與代辦費。",
-  "summaryZh": "美國本科申請：2027 秋哪些名校必須交 SAT、哥大普林斯頓 2028 起必交、前三十名校 SAT 中間 50%、提前／常規輪時間、文書活動與代辦費。",
+  "sub": "SAT、文書、費用與獎學金",
+  "summary": "查閱美國本科申請時程、各校標化考試政策和費用。以 Hofstra 大學三項獎學金為例，比較學業、社群參與和經濟需要如何影響評選。",
+  "summaryZh": "查閱美國本科申請時程、各校標化考試政策和費用。以 Hofstra 大學三項獎學金為例，比較學業、社群參與和經濟需要如何影響評選。",
   "audience": "準備申請美國本科、想知道 SAT 夠不夠、要不要重考和怎麼選校的高中生及家長。",
   "items": [
     [
@@ -24,23 +24,77 @@
       "通用申請填表與送分。"
     ]
   ],
-  "materials": "高中成績單、SAT／ACT、托福或雅思成績、活動及獲獎證明、推薦人資料、護照。",
+  "materials": "獎學金諮詢只需先提供獎項連結、入學學年及主修。涉及個人身分或財務的文件，請按校方要求透過指定渠道遞交。一般選校可另提供高中課程、成績及考試計劃。",
   "english": "U.S. UNDERGRADUATE ADMISSIONS",
   "line": "SAT · Test policy · Top 30",
   "related": "/zh/services/us-masters-application/",
   "relatedName": "美研申請",
-  "titleZh": "美國本科申請｜SAT 分數夠不夠、2027 交分政策、前三十名校中間 50%、提前輪與文書｜海外督導 OTC",
-  "shareImageZh": "/assets/social/us-undergraduate-application-share-20261218.png",
-  "socialImageVersion": "v=20261218-1",
+  "titleZh": "美國本科申請｜SAT、申請時間、文書與多元獎學金｜海外督導 OTC",
+  "shareImageZh": "/assets/social/us-undergraduate-application-share-20261218-v2.png",
+  "socialImageVersion": "v=20261218-2",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "updated": "2026-12-18",
-  "feeScope": "免費評估。合作學校免代辦費；頂尖名校等無佣金學校按 ¥2,800 五所收費（可付等值港幣或台幣），含文書修改及網申。開始前書面列明內容和費用。",
+  "feeScope": "專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。經核實適用免費合作安排的院校及課程免代辦費。學校及第三方費用另計。",
   "thirdPartyCosts": "學校申請費、標化送分費、英語考試費、成績單認證等按實際收取。",
   "outcomes": "錄取由各大學決定，OTC 不保證錄取。",
-  "intro": "2027 年秋季入學，哈佛、耶魯、賓大、布朗、康乃爾、達特茅斯、麻省理工、史丹佛等要求 SAT／ACT；哥倫比亞、普林斯頓仍可選交，2028 年秋季起必交。前三十名校錄取者 SAT 中間 50% 多在 1500–1570 之間，1510–1520 已在大多數學校的中間段，再往上拼的是文書、活動和選校策略。數字標明來源，核對日期 2026-12-18。",
+  "intro": "同一所大學的多元獎學金，評選方式也有差別。以紐約州 Hofstra University 為例，有的看社群參與，有的限定主修和成績，還有一項由校方自動評選。先看自己是否符合資格，再決定要準備哪些材料。",
   "cards": [
+    [
+      "多元獎學金",
+      "LGBTQ+ Activism Scholarship",
+      "Hofstra University",
+      "<p class=\"guide-text\">支持 LGBTQ+ 社群的盟友也可以申請。評審看學業能力、過往參與和倡議潛力。</p>",
+      {
+        "id": "hofstra-scholarships",
+        "chips": [
+          "不限性傾向與性別認同",
+          "社群參與"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hofstra.edu/lgbtq-studies/scholarships.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>學校鼓勵有相關經歷或展現倡議潛力的學生申請。資助額視學業能力而定，成績優異者有機會獲全額學費和暑期津貼。</p><p>材料示例：若曾籌辦校園活動，可說明由誰提出需求、你負責甚麼，以及活動後有何具體改變。只寫親身參與的事，保護其他參加者的私隱。</p><p class=\"cd-src\">來源　Hofstra University · LGBTQ+ Activism Scholarship<br>核對日期　2026-12-18</p>"
+      }
+    ],
+    [
+      "多元獎學金",
+      "McGinnis Endowed Scholarship",
+      "Hofstra University",
+      "<p class=\"guide-text\">主要對象是有經濟需要的 LGBTQ+ 人文學科本科生，GPA 至少 3.0。校方另列候選人不足時的處理方式。</p>",
+      {
+        "id": "hofstra-scholarships-2",
+        "chips": [
+          "人文學科本科生",
+          "GPA ≥ 3.0"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hofstra.edu/lgbtq-studies/scholarships.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>只有在找不到合適的 LGBTQ+ 學生時，校方才會考慮能證明曾協助該社群，且符合其餘全部條件的學生。</p><p>先確認自己的主修是否屬人文學科，再向資助辦公室查詢該學年接受哪些經濟需要證明。校方這一頁沒有列出特定的身分查核程序。</p><p class=\"cd-src\">來源　Hofstra University · The Mildred Elizabeth McGinnis Endowed Scholarship<br>核對日期　2026-12-18</p>"
+      }
+    ],
+    [
+      "多元獎學金",
+      "Robert P. Sulcer Endowed Scholarship",
+      "Hofstra University",
+      "<p class=\"guide-text\">適用於主修英文的一年級學生，要有支持社群權益的實際投入。由校方資助辦公室評選，毋須另交這項獎學金的申請。</p>",
+      {
+        "id": "hofstra-scholarships-3",
+        "chips": [
+          "英文系一年級",
+          "自動評選"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.hofstra.edu/lgbtq-studies/scholarships.html"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>校方考慮學業表現或潛力，亦可考慮經濟需要。申請人要能展現對相關倡議的投入。</p><p>「毋須另行申請」僅適用於這項獎學金，入學及其他資助程序仍須照辦。名列合資格範圍並不保證獲獎。</p><p class=\"cd-src\">來源　Hofstra University · Robert P. Sulcer Endowed Scholarship<br>核對日期　2026-12-18</p>"
+      }
+    ],
     [
       "路線總覽",
       "五步路線",
@@ -409,7 +463,7 @@
       "服務內容",
       "委託申請",
       "美國",
-      "<p class=\"ap-top\"><span class=\"ap-uni\">委託申請 <i>Application service</i></span><span class=\"ap-v ok\">按校報價</span></p><p class=\"ap-en\">Full application support</p><div class=\"ap-tags\"><span>選校</span><span>文書</span><span>網申</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>合作學校</dt><dd class=ap-yes>免代辦費</dd><dt>無佣金名校</dt><dd class=ap-fee>¥2,800 五所（可付等值港幣／台幣）</dd><dt>另付</dt><dd class=ap-tbd>學校申請費、送分費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>頂尖名校多不付佣金，按五所 ¥2,800 收，文書修改包在內。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">委託申請 <i>Application service</i></span><span class=\"ap-v ok\">按校報價</span></p><p class=\"ap-en\">Full application support</p><div class=\"ap-tags\"><span>選校</span><span>文書</span><span>網申</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>已核實合作項目</dt><dd class=ap-yes>免代辦費</dd><dt>專業代辦</dt><dd class=ap-fee>人民幣 2,800 元／5 所非佣金院校</dd><dt>另付</dt><dd class=ap-tbd>學校申請費、送分費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>開始前書面確認文書修改及網申範圍。</p>",
       {
         "chips": []
       }

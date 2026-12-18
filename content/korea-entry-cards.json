@@ -1,23 +1,227 @@
 {
-  "title": "韓國留學",
-  "subtitle": "按學段與目的選擇：本科新生與插班、碩士、交換、護理、語學院、冬校及中小學。",
+  "title": "課程與申請",
+  "subtitle": "想先試讀一季、到韓國交換，還是取得學位？以下用首爾西江大學的課程比較。",
   "tabs": [
-    {"id": "degree", "label": "大學學位"},
-    {"id": "short", "label": "語言短期"},
-    {"id": "school", "label": "中小學"}
+    {
+      "id": "routes",
+      "label": "留學選擇"
+    },
+    {
+      "id": "degree",
+      "label": "大學學位"
+    },
+    {
+      "id": "short",
+      "label": "語言短期"
+    },
+    {
+      "id": "school",
+      "label": "中小學"
+    }
   ],
-  "searchPlaceholder": "搜尋插班、碩士、語學院",
-  "tipLabel": "插班",
-  "tip": "專科畢業或大學在讀，可查插班入讀大二至大四；年級、學分與 TOPIK 要求見<a href=\"/zh/services/korea-transfer-application/\">韓國插班</a>。",
-  "groupTitle": "全部入口",
+  "searchPlaceholder": "搜尋語學堂、交換、TOPIK",
+  "groupTitle": "符合條件",
   "cards": [
-    {"id": "entry-undergraduate", "tab": "degree", "region": "大學學位", "badge": "本科", "title": "韓國本科", "chips": ["新生", "插班", "TOPIK"], "desc": "<p>新生入學與插班（學士編入）：可插年級、學分轉換、語言要求、申請材料、學費及獎學金。</p>", "primary": {"label": "韓國本科 →", "href": "/zh/services/korea-undergraduate-application/"}, "secondary": {"label": "韓國插班", "href": "/zh/services/korea-transfer-application/"}},
-    {"id": "entry-masters", "tab": "degree", "region": "大學學位", "badge": "碩士", "title": "韓國碩士", "desc": "<p>選校、研究計劃、韓語或英語授課要求、申請時程與費用。</p>", "primary": {"label": "韓國碩士 →", "href": "/zh/services/korea-masters-application/"}},
-    {"id": "entry-exchange", "tab": "degree", "region": "大學學位", "badge": "交換", "title": "韓國交換", "desc": "<p>經母校提名的交換生及自費訪問學生：選課、學分與申請安排。</p>", "primary": {"label": "韓國交換 →", "href": "/zh/services/korea-exchange-support/"}},
-    {"id": "entry-nursing", "tab": "degree", "region": "大學學位", "badge": "護理", "title": "韓國護理", "desc": "<p>護理學系入學要求、韓語門檻、實習與執照考試資料。</p>", "primary": {"label": "韓國護理 →", "href": "/zh/nursing/south-korea/"}},
-    {"id": "entry-language", "tab": "short", "region": "語言短期", "badge": "語言", "title": "韓國語校", "desc": "<p>大學附設語學院：學期、學費、入學材料與升讀學位的銜接。</p>", "primary": {"label": "韓國語校 →", "href": "/zh/language-school-alliance/south-korea/"}},
-    {"id": "entry-winter", "tab": "short", "region": "語言短期", "badge": "短期", "title": "韓國冬校", "desc": "<p>寒假短期課程與營隊：日期、費用與報名條件。</p>", "primary": {"label": "韓國冬校 →", "href": "/zh/summer-school-alliance/south-korea/"}},
-    {"id": "entry-schools", "tab": "school", "region": "中小學", "badge": "K-12", "title": "中小學", "desc": "<p>按地區查閱小學、初中及高中：入學資格、插班年級與校方招生資料。</p>", "primary": {"label": "學校名單", "href": "#korea-schools"}, "secondary": {"label": "服務費用", "href": "#korea-apply"}},
-    {"id": "entry-universities", "tab": "degree", "region": "大學學位", "badge": "院校", "title": "大專院校", "desc": "<p>按地區查閱韓國大學簡介，配合本科、碩士頁面選校。</p>", "primary": {"label": "院校名單", "href": "#korea-universities"}}
-  ]
+    {
+      "id": "sogang-korean",
+      "tab": "routes",
+      "group": "routes",
+      "region": "首爾 · 韓國語教育院",
+      "badge": "語學堂",
+      "title": "韓語正規班",
+      "chips": [
+        "10 週",
+        "200 小時",
+        "高中畢業起"
+      ],
+      "desc": "<p>2027 春季班 3 月 9 日至 5 月 25 日，1 月 15 日截止申請。新生含報名費，上午班 196 萬、下午班 190 萬韓元。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://klec.sogang.ac.kr/?url=%2Fdep_03%2F3100.php"
+      },
+      "more": "<p><strong>春季班</strong>　2026 年 12 月 14 日至 2027 年 1 月 15 日受理申請，1 月 22 日前繳費。分班筆試在 2 月 25 日，口試在 3 月 3 日，訂機票前先確認考試方式。</p><p><strong>夏季班</strong>　2027 年 6 月 8 日至 8 月 25 日上課，3 月 15 日至 4 月 16 日申請，4 月 23 日前繳費。名額及日程以教育院通知為準。</p><p><strong>每週一至五上課</strong>　KGP200 上午班 09:00–13:00，每期學費 186 萬韓元。KAP200 下午班 13:30–17:30，每期 180 萬韓元。新生另繳一次報名費 10 萬韓元，教材和食宿另計。</p><p><strong>只讀一期</strong>　需要學校提供 D-4 簽證文件的學生，按教育院規定至少註冊兩期。上午班兩期連報名費共 382 萬韓元，報名前須按國籍和居住地確認文件要求。</p><p><small>中文摘要 · 西江大學韓國語教育院《註冊指引》及<a href=\"https://klec.sogang.ac.kr/fro_end_eng/img/brochure_ZH-TW_2026.pdf#page=3\" target=\"_blank\" rel=\"noopener\">繁體中文簡章</a> · 2026 年 12 月 18 日核對</small></p>"
+    },
+    {
+      "id": "sogang-exchange",
+      "tab": "routes",
+      "group": "routes",
+      "region": "首爾 · 西江大學國際處",
+      "badge": "交換生",
+      "title": "大學交換",
+      "chips": [
+        "一學期",
+        "母校提名",
+        "大學在讀"
+      ],
+      "desc": "<p>2027 秋季由母校在 5 月 15 日前提名，學生 5 月 30 日前網申。選課前請系上確認能抵哪些學分。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://carlsonschool.umn.edu/sites/carlsonschool.umn.edu/files/2026-11/Sogang%20University%20Information%20Sheet%20AY%2027-28.pdf#page=2"
+      },
+      "more": "<p><strong>校內甄選</strong>　向國際處確認合作協議是否涵蓋你的學位及入學學期。母校的甄選和成績要求另訂，校內截止日可能早幾個月。校方完成網上提名後，學生才會收到申請說明。</p><p><strong>選課語言</strong>　交換申請一般毋須提交語言成績。校方建議非英語國家學生選英授課時具備相當於 IELTS 6.5 或 TOEFL iBT 79 的程度，選韓授課則建議達 TOPIK 4 級。</p><p><strong>學分認抵</strong>　大學部通常每學期修 9 至 15 學分。部分英語課程不開放給交換生，正式課表通常在開學前約一個月公布，選課依先後順序辦理。</p><p><strong>選課建議</strong>　先挑三門想修的課和兩門備選課，把歷年課綱、授課時數和評分方式交給母校，請系上逐科確認能抵必修還是選修。</p><p><small>中文摘要 · 西江大學國際處 2027–28 交換資料表（明尼蘇達大學轉載）· 2026 年 12 月 18 日核對</small></p>"
+    },
+    {
+      "id": "sogang-masters",
+      "tab": "routes",
+      "group": "routes",
+      "region": "首爾 · 西江大學一般大學院",
+      "badge": "碩士",
+      "title": "韓國研究與韓語教育",
+      "chips": [
+        "學士學位",
+        "英授／韓授",
+        "春季已截止"
+      ],
+      "desc": "<p>全球韓國研究以英語授課，IELTS 5.5 或 TOEFL 71，可按條件豁免。韓語教育以韓語授課，須 TOPIK 4 級。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://new-cms.sogang.ac.kr/sites/gradsch/2027%EC%A0%84%EA%B8%B0%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95/2027_Spring_Semester_Admission_Guidebook.pdf#page=6"
+      },
+      "more": "<p><strong>選擇專業</strong>　西江大學一般大學院的 Global Korean Studies 系有兩個方向。想用英語研究韓國，查 Global Korean Studies。想研究韓語教學，查 Korean Language Education。入學後轉換方向可能受限。</p><p><strong>英語證明</strong>　英語授課方向接受符合條件的英語成績豁免。曾完成全英語學位者，可備妥校方出具的全英語授課證明。部分課程用英語上課的學歷不符合這項條件。</p><p><strong>申請時間</strong>　2027 年春季網申於 2026 年 12 月 8 日截止，文件截止日為 12 月 9 日。準備下一季申請時，須重查當季名額、語言要求和期限。本科有獨立簡章。</p><p><small>中文摘要 · 西江大學一般大學院 2027 年春季國際學生招生簡章，第 3 至 6 頁 · 2026 年 12 月 18 日核對</small></p>"
+    },
+    {
+      "id": "entry-undergraduate",
+      "tab": "degree",
+      "region": "大學學位",
+      "badge": "本科",
+      "title": "韓國本科",
+      "chips": [
+        "新生",
+        "插班",
+        "TOPIK"
+      ],
+      "desc": "<p>高中畢業可查本科新生要求。已有大專學分，先比較可插班年級、學分認抵及預計畢業時間。</p>",
+      "primary": {
+        "label": "韓國本科 →",
+        "href": "/zh/services/korea-undergraduate-application/"
+      },
+      "secondary": {
+        "label": "韓國插班",
+        "href": "/zh/services/korea-transfer-application/"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-masters",
+      "tab": "degree",
+      "region": "大學學位",
+      "badge": "碩士",
+      "title": "韓國碩士",
+      "desc": "<p>選校、研究計劃、韓語或英語授課要求、申請時程與費用。</p>",
+      "primary": {
+        "label": "韓國碩士 →",
+        "href": "/zh/services/korea-masters-application/"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-exchange",
+      "tab": "degree",
+      "region": "大學學位",
+      "badge": "交換",
+      "title": "韓國交換",
+      "desc": "<p>想回原校完成學位，先問國際處有沒有交換名額。沒有校際協議，可再查自費訪問生資格和抵免辦法。</p>",
+      "primary": {
+        "label": "韓國交換 →",
+        "href": "/zh/services/korea-exchange-support/"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-design",
+      "tab": "degree",
+      "region": "大學學位",
+      "badge": "設計",
+      "title": "韓國設計",
+      "desc": "<p>弘益、國民、首爾大等設計藝術院校的作品集、TOPIK 與本科、插班、碩士申請。</p>",
+      "primary": {
+        "label": "韓國設計 →",
+        "href": "/zh/services/korea-art-design-study/"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-nursing",
+      "tab": "degree",
+      "region": "大學學位",
+      "badge": "護理",
+      "title": "韓國護理",
+      "desc": "<p>護理學系入學要求、韓語門檻、實習與執照考試資料。</p>",
+      "primary": {
+        "label": "韓國護理 →",
+        "href": "/zh/nursing/south-korea/"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-language",
+      "tab": "short",
+      "region": "語言短期",
+      "badge": "語言",
+      "title": "韓國語校",
+      "desc": "<p>比較各大學附設語學院的開課日期、學費和申請材料。計劃升讀本科，先查目標學系接受哪種韓語證明。</p>",
+      "primary": {
+        "label": "韓國語校 →",
+        "href": "/zh/language-school-alliance/south-korea/"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-winter",
+      "tab": "short",
+      "region": "語言短期",
+      "badge": "短期",
+      "title": "韓國冬校",
+      "desc": "<p>寒假短期課程與營隊：日期、費用與報名條件。</p>",
+      "primary": {
+        "label": "韓國冬校 →",
+        "href": "/zh/summer-school-alliance/south-korea/"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-schools",
+      "tab": "school",
+      "region": "中小學",
+      "badge": "K-12",
+      "title": "中小學",
+      "desc": "<p>按地區查閱小學、初中及高中：入學資格、插班年級與校方招生資料。</p>",
+      "primary": {
+        "label": "學校名單",
+        "href": "#korea-schools"
+      },
+      "secondary": {
+        "label": "服務費用",
+        "href": "#korea-apply"
+      },
+      "group": "services"
+    },
+    {
+      "id": "entry-universities",
+      "tab": "degree",
+      "region": "大學學位",
+      "badge": "院校",
+      "title": "大專院校",
+      "desc": "<p>按地區查閱韓國大學簡介，配合本科、碩士頁面選校。</p>",
+      "primary": {
+        "label": "院校名單",
+        "href": "#korea-universities"
+      },
+      "group": "services"
+    }
+  ],
+  "groups": [
+    {
+      "id": "routes",
+      "label": "西江大學",
+      "desc": "Sogang University · 2027 年課程"
+    },
+    {
+      "id": "services",
+      "label": "其他選擇",
+      "desc": "各校申請、語言課程與學校名單",
+      "anchor": "korea-programmes"
+    }
+  ],
+  "footer": "<strong>本科新生與插班</strong>　高中應屆生先看目標學系的外國學生招生簡章，核對學歷、國籍、授課語言和語言證明。專科畢業或已在四年制大學修滿兩年，可帶成績單及課綱，向學系確認<a href=\"/zh/services/korea-undergraduate-application/#undergrad-2\">插班資格</a>與可抵學分。<a href=\"https://www.studyinkorea.go.kr/en/plan/schoolType.do\" rel=\"noopener\" target=\"_blank\">韓國政府 Study in Korea 入學說明</a>"
 }

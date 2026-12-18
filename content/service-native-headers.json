@@ -1,4 +1,5 @@
 {
+ "/zh/countries/canada/costs/": {"title":"加拿大留學費用與城市預算","image":"/assets/social/canada-study-costs-share-20261218.png","version":"v=20261218-1","width":1200,"height":600,"file":"zh/countries/canada/costs/index.html"},
  "/zh/services/korea-work-visa/": {"title":"韓國工簽","image":"/assets/social/korea-work-visa-share-20261218.png","version":"v=20261218-1","width":1200,"height":600,"file":"zh/services/korea-work-visa/index.html"},
  "/zh/services/taiwan-entry-permit/": {"title":"赴臺證件","image":"/assets/social/taiwan-entry-permit-share-20261218.png","version":"v=20261218-1","width":1200,"height":600,"file":"zh/services/taiwan-entry-permit/index.html"},
  "/zh/subject-planning/business-phd/": {"title":"商科博士","image":"/assets/social/business-phd-share-20261218.png","version":"v=20261218-1","width":1200,"height":600,"file":"zh/subject-planning/business-phd/index.html"},
@@ -619,8 +620,9 @@
   },
   "/zh/services/us-undergraduate-application/": {
     "title": "美國本科",
-    "image": "/assets/social/us-undergraduate-application-share-20261218.png",
-    "version": "v=20261218-1",
+    "image": "/assets/social/us-undergraduate-application-share-20261218-v2.png",
+    "previousImage": "/assets/social/us-undergraduate-application-share-20261218.png",
+    "version": "v=20261218-2",
     "width": 1200,
     "height": 600,
     "file": "zh/services/us-undergraduate-application/index.html"

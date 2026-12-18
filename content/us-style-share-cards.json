@@ -1,4 +1,5 @@
 [
+ {"route":"/zh/countries/canada/costs/","slug":"canada-study-costs","head":"加拿大留學費用\n與城市預算","en":"Study Costs in Canada","items":["高中與大學學費","家庭預算試算","學簽財力證明"]},
  {"route": "/zh/australia-vet-tafe-pathways/", "slug": "australia-vet-tafe-pathways", "head": "澳洲技校\n學費與雅思", "en": "Australia TAFE and VET", "items": ["各州公立技校", "2027 學費比價", "報名核對清單"]},
  {"route": "/zh/academic-tutoring/", "slug": "academic-tutoring", "head": "學科輔導\n中英雙語", "en": "Academic Tutoring", "items": ["A-Level・IB・AP", "寫作與研究方法", "先評估後報價"]},
  {"route":"/past-papers/","slug":"past-papers","head":"大學題庫","en":"University Practice Bank","items":["院校及專業搜尋","歷屆試卷連結","原創雙語題解"]},
@@ -1988,12 +1989,12 @@
  {
   "route": "/zh/services/us-undergraduate-application/",
   "slug": "us-undergraduate-application",
-  "head": "美國本科申請\nSAT 夠不夠一看就懂",
+  "head": "美國本科申請\n與獎學金",
   "en": "US Undergraduate Admissions",
   "items": [
    "2027 交分政策",
-   "名校 SAT 中間 50%",
-   "提前輪與文書"
+   "申請時間與文書",
+   "多元獎學金評選"
   ]
  },
  {

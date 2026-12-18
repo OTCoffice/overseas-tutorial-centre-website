@@ -2,9 +2,9 @@
  "slug": "animation-portfolio-support",
  "path": "/zh/services/animation-portfolio-support/",
  "name": "動畫作品",
- "sub": "動畫升學初評｜作品規劃・導師配對・面談準備",
- "summary": "動畫與原作作品集支援：北藝大等動畫升學方向初評、作品準備節奏、敘事分鏡與視覺基礎導師配對、自述與面談準備；初評免費，輔導逐案確認。",
- "summaryZh": "北藝大等動畫升學方向初評、作品規劃、導師配對、面談與報考進度支援；初評免費，輔導逐案確認。",
+ "sub": "大一選課、角色動畫與作品集",
+ "summary": "從大二專題的檔案要求選 Maya 或 Blender。比較兩組課綱、講評方式與期末作品，再安排分鏡、動畫練習及面談準備。",
+ "summaryZh": "從大二專題的檔案要求選 Maya 或 Blender。比較兩組課綱、講評方式與期末作品，再安排分鏡、動畫練習及面談準備。",
  "audience": "準備報考動畫、原作或分鏡相關科系的高中生、轉系生與海外申請者。",
  "items": [
   [
@@ -24,23 +24,77 @@
    "自述與作品講解。"
   ]
  ],
- "materials": "現有作品（原檔或照片）、速寫本、學科成績、報考身分與年份。",
+ "materials": "選課比較可先提供兩組課綱、期末作業規格和下一年的專題要求。規劃作品集時，另附現有作品、分工、報考年份和目標校系。",
  "english": "ANIMATION PORTFOLIO",
  "line": "Review · Plan · Mentor · Interview",
  "related": "/zh/services/film-directing-masters/",
  "relatedName": "影視碩士",
- "titleZh": "動畫作品集支援｜北藝大動畫系與海外動畫碩士作品規劃、導師配對、面談準備｜海外督導 OTC",
+ "titleZh": "動畫作品集｜Maya 與 Blender 選課、北藝大及海外動畫升學｜海外督導 OTC",
  "shareImageZh": "/assets/social/animation-portfolio-support-share-20261124.png",
  "socialImageVersion": "v=20261124-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-17",
- "feeScope": "初評免費。專業輔導按需求與導師逐案報價；海外院校申請代辦 ¥2,800 五所（可付等值港幣或台幣）。",
+ "updated": "2026-12-18",
+ "feeScope": "專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。經核實適用免費合作安排的院校及課程免代辦費。學校及第三方費用另計。作品集輔導按需求和導師另行報價。",
  "thirdPartyCosts": "報名費、材料輸出及郵寄費由本人支付。",
  "outcomes": "錄取由校方決定，OTC 不作保證。",
- "intro": "動畫升學牽涉故事、畫面、製作與表達。我們先免費看你的申請年份、身分、現有作品和學科狀況，再決定要補的是繪畫基礎、作品完成度還是表達能力，然後按截止日倒排節奏、配對合適的導師。學生保留帳號與最終提交權，錄取由校方決定。",
+ "intro": "先借看兩組學長姐的期末作品。大二要一起改 Maya 的角色綁定檔，選 Maya 能省去重新適應的時間。兩組都接受影片時，優先選老師能逐週看動作、讓你改完再交的班。",
  "cards": [
+  [
+   "軟體選課",
+   "Maya｜接手分組專題",
+   "Autodesk",
+   "<p class=\"guide-text\">後續課程提供 Maya 角色檔，且同學會共用控制器和場景時，先學如何打開檔案、調姿勢和修改動作曲線。</p>",
+   {
+    "id": "maya-blender",
+    "chips": [
+     "角色綁定",
+     "教育授權"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.autodesk.com/solutions/media-entertainment/character-rigging-software"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>Maya 可用來建立骨架和控制器。符合條件的學生可取得一年教育使用權，持續符合資格可按年續用。教育授權限教育用途，不能用來接商業案。</p><p>試課時拿一份老師提供的練習檔，確認家用電腦能開啟同一版本、讀取貼圖、播放動作，也能把修改交回學校電腦。</p><p class=\"cd-src\">來源　Autodesk 角色綁定及教育授權說明<br>核對日期　2026-12-18</p>"
+   }
+  ],
+  [
+   "軟體選課",
+   "Blender｜獨立完成短片",
+   "Blender Foundation",
+   "<p class=\"guide-text\">作業接受影片、自己在家做短片時，可以用 Blender 從建模做到動畫和剪輯。選課前先問老師會否直接講評你的原檔。</p>",
+   {
+    "id": "maya-blender-2",
+    "chips": [
+     "建模到剪輯",
+     "免費開源"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.blender.org/features/"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>Blender 支援建模、骨架綁定、角色動畫、渲染、合成及剪輯。軟體開源免費，使用他人的模型、音樂與貼圖仍要查各自授權。</p><p>試做一個簡單道具，設定燈光和鏡頭，再交一段影片及可編輯檔。需要跨軟體協作時，先測試交換檔案能否保留課堂要求的動作與材質。<a href=\"https://www.blender.org/about/license/\" target=\"_blank\" rel=\"noopener\">授權說明</a>。</p><p class=\"cd-src\">來源　Blender 官方功能與授權說明<br>核對日期　2026-12-18</p>"
+   }
+  ],
+  [
+   "軟體選課",
+   "課堂練習如何放進作品集",
+   "Animation Mentor",
+   "<p class=\"guide-text\">用同一角色做一段「走兩步、停下、回頭」。保留初稿和修正版，讓看作品的人知道你怎樣處理重心、腳底滑動和停頓。</p>",
+   {
+    "id": "maya-blender-3",
+    "chips": [
+     "走路練習",
+     "講評前後"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.animationmentor.com/blog/6-animation-demo-reel-dos-and-donts/"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>導師建議挑最能顯示能力的鏡頭。該文談求職作品帶，報考學校時仍須按各系的片長和檔案規定準備。</p><p>OTC 練習示例：第一版只排關鍵姿勢。第二版從側面檢查腳掌着地時是否滑動，再從正面看身體重心有沒有移到支撐腳。標出修改的影格，列明模型、綁定和動畫各由誰負責。</p><p class=\"cd-src\">來源　Animation Mentor，6 Animation Demo Reel Dos and Don’ts<br>核對日期　2026-12-18</p>"
+   }
+  ],
   [
    "路線總覽",
    "先做初評",
@@ -143,7 +197,7 @@
    "服務費用",
    "費用說明",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">費用說明 <i>Fees</i></span><span class=\"ap-v tbd\">逐案報價</span></p><p class=\"ap-en\">Pricing</p><div class=\"ap-tags\"><span>初評免費</span><span>輔導另議</span><span>代辦五所</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>初評</dt><dd class=ap-yes>免費</dd><dt>專業輔導</dt><dd class=ap-fee>按需求與導師逐案確認</dd><dt>海外申請</dt><dd class=ap-fee>¥2,800 五所（可付等值台幣或港幣）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先確認導師和內容，再談費用；不保證錄取。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">費用說明 <i>Fees</i></span><span class=\"ap-v tbd\">逐案報價</span></p><p class=\"ap-en\">Pricing</p><div class=\"ap-tags\"><span>初評免費</span><span>輔導另議</span><span>代辦五所</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>初評</dt><dd class=ap-yes>免費</dd><dt>專業輔導</dt><dd class=ap-fee>按需求與導師逐案確認</dd><dt>專業代辦</dt><dd class=ap-fee>人民幣 2,800 元／5 所非佣金院校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>已核實的合作院校及課程免代辦費。校方及第三方費用另計。</p>",
    {
     "chips": []
    }

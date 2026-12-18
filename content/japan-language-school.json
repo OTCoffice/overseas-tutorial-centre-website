@@ -2,9 +2,9 @@
  "slug": "japan-language-school",
  "path": "/zh/services/japan-language-school/",
  "name": "日本語校",
- "sub": "日本語言學校｜留學簽證・入學時期・學費・升學",
- "summary": "日本語言學校：須讀法務省告示或認定的日本語教育機關，在籍最長一般 2 年；4 月、10 月或一年四期入學；常見門檻 N5 或 150 小時；新宿日本語學校、大阪YMCA學院、京都民際日本語學校、日本學生支援機構大阪日本語教育中心學費參考。",
- "summaryZh": "日本語言學校：認可語校、入學時期、N5 門檻、各校學費，語校後升大學或專門學校。",
+ "sub": "認可語校、學費與畢業出路",
+ "summary": "比較東京、大阪和京都的語校。想在日本做美甲，可查招聘月薪、留學生打工時數和畢業後的在留資格。",
+ "summaryZh": "比較東京、大阪和京都的語校。想在日本做美甲，可查招聘月薪、留學生打工時數和畢業後的在留資格。",
  "audience": "想到日本讀語言學校、之後升學或找工作的人。",
  "items": [
   [
@@ -24,23 +24,77 @@
    "大學或專門學校。"
   ]
  ],
- "materials": "護照、畢業證書與成績單、日語學習證明、經費支付人資料與存款證明、照片。",
+ "materials": "查詢語校可先提供入學月份、學歷、日語程度及預算。想了解美甲工作，可附目標城市、相關經驗與招聘條件。正式申請再按學校要求準備護照、學歷與經費證明。",
  "english": "JAPANESE LANGUAGE SCHOOLS",
  "line": "Student visa · Intakes · Fees",
  "related": "/zh/services/japan-undergraduate-application/",
  "relatedName": "日本本科",
- "titleZh": "日本語言學校｜留學簽證、入學時期、學費與升學｜海外督導 OTC",
+ "titleZh": "日本語言學校｜入學、學費、升學與美甲就業｜海外督導 OTC",
  "shareImageZh": "/assets/social/japan-language-school-share-20261217.png",
  "socialImageVersion": "v=20261217-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-17",
- "feeScope": "申請代辦費 ¥2,800 五所。",
+ "updated": "2026-12-18",
+ "feeScope": "專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。經核實適用免費合作安排的院校及課程免代辦費。學校及第三方費用另計。",
  "thirdPartyCosts": "選考料、學費、簽證費、生活費由本人支付。",
  "outcomes": "錄取及簽證由學校與日本入管決定，OTC 不作保證。",
- "intro": "去日本讀語言學校要選法務省告示或認定的學校，才能辦留學簽證，在籍一般最長 2 年。入學多數是 4 月、10 月，或一年四期，申請要提早半年以上。常見門檻是 N5 或 150 小時學習證明。語校一年學費大概 80 萬到 100 萬日圓，之後多數升大學或專門學校，升學要 N2 左右。",
+ "intro": "打算讀完語校留在日本做美甲，先向店家索取招聘條件和職務說明。把每月固定收入、提成和實際工作內容分開看，再決定是否繳語校學費。",
  "cards": [
+  [
+   "美甲就業",
+   "日本美甲師招聘月薪",
+   "厚生勞動省 · 全國",
+   "<p class=\"guide-text\">Hello Work 美甲相關職類的招聘月薪平均為 24.2 萬日圓。這個數字涵蓋不同年資和相關職位，新人應另查試用期底薪。</p>",
+   {
+    "id": "nail-career",
+    "chips": [
+     "2026 年 9 月",
+     "24.2 萬日圓"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/128"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>招聘統計採用職缺薪資上下限的中間值，可能包括定期津貼及固定加班費。個人到手金額還受稅費和保險影響。</p><p>面試時請店家寫清試用期多久、基本工資、固定加班費對應幾小時，以及提成從多少營業額起算。<a href=\"https://www.mhlw.go.jp/roudou-navi/data/01/\" target=\"_blank\" rel=\"noopener\">查看厚勞省計算方法</a>。</p><p class=\"cd-src\">來源　厚生勞動省 job tag「ネイリスト」及招聘統計口徑<br>核對日期　2026-12-18</p>"
+   }
+  ],
+  [
+   "美甲就業",
+   "在學期間做兼職",
+   "日本學生支援機構",
+   "<p class=\"guide-text\">持「留學」在留資格，取得一般資格外活動許可後，上課期間所有兼職合計每週最多 28 小時。排班前先核對工作場所及職務。</p>",
+   {
+    "id": "nail-career-2",
+    "chips": [
+     "資格外活動許可",
+     "每週合計 28 小時"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinjapan.go.jp/tc/work-in-japan/part-time-jobs/"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>工作不得影響學業，亦不得在風俗營業等禁止場所工作。校方規定的長期休假期間，每天最多 8 小時。</p><p>排班示例：本週已在餐廳排了 16 小時，美甲店最多再排 12 小時，兩份工作共用同一上限。<a href=\"https://www.moj.go.jp/isa/content/001349112.pdf#page=2\" target=\"_blank\" rel=\"noopener\">入管說明</a>。</p><p class=\"cd-src\">來源　Study in Japan「打工」及出入國在留管理廳<br>核對日期　2026-12-18</p>"
+   }
+  ],
+  [
+   "美甲就業",
+   "畢業後全職做美甲",
+   "日本學生支援機構",
+   "<p class=\"guide-text\">語校結業、美甲證書或錄用通知本身都不賦予全職工作權。畢業後不能沿用在學期間的打工許可。</p>",
+   {
+    "id": "nail-career-3",
+    "chips": [
+     "實際職務",
+     "變更在留資格"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinjapan.go.jp/tc/work-in-japan/immigration-procedures/"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>從留學轉為就業，須按工作內容及本人條件確認適用的在留資格。需要變更時，應在獲准後才開始相應工作。</p><p>把店方的書面職務說明、僱用條件、現有在留資格和學歷帶到入管諮詢。列出實際提供美甲服務、接待及翻譯的工作比例，不能只靠職稱判斷。</p><p class=\"cd-src\">來源　Study in Japan「變更在留資格」<br>核對日期　2026-12-18</p>"
+   }
+  ],
   [
    "簽證規則",
    "認可語校",
@@ -163,7 +217,7 @@
    "學費預算",
    "讀書打工",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">可以打工 <i>Part-time work</i></span><span class=\"ap-v tbd\">要先申請</span></p><p class=\"ap-en\">Permission for activity</p><div class=\"ap-tags\"><span>資格外活動</span><span>每週上限</span><span>長假放寬</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>許可</dt><dd class=ap-score>要申請資格外活動許可才能打工</dd><dt>工時</dt><dd class=ap-tbd>每週有上限，長假可放寬，以入管規定為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工能補生活費，但不能拿來當主要收入。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">可以打工 <i>Part-time work</i></span><span class=\"ap-v tbd\">要先申請</span></p><p class=\"ap-en\">Permission for activity</p><div class=\"ap-tags\"><span>資格外活動</span><span>每週上限</span><span>長假放寬</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>許可</dt><dd class=ap-score>要申請資格外活動許可才能打工</dd><dt>工時</dt><dd class=ap-tbd>上課期間合計每週最多 28 小時，學校規定長假每天最多 8 小時</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工能補生活費，但不能拿來當主要收入。</p>",
    {
     "chips": []
    }
@@ -194,7 +248,7 @@
    "服務費用",
    "申請代辦",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v ok\">¥2,800</span></p><p class=\"ap-en\">Application</p><div class=\"ap-tags\"><span>報名語校</span><span>認定證明</span><span>簽證文件</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>代辦費</dt><dd class=ap-fee>¥2,800 五所（可付等值港幣／台幣）</dd><dt>自付</dt><dd class=ap-fee>選考料、學費、簽證及生活費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>OTC 不保證錄取或簽證核發。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v ok\">專業代辦</span></p><p class=\"ap-en\">Application</p><div class=\"ap-tags\"><span>報名語校</span><span>認定證明</span><span>簽證文件</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>專業代辦</dt><dd class=ap-fee>人民幣 2,800 元／5 所非佣金院校</dd><dt>自付</dt><dd class=ap-fee>選考料、學費、簽證及生活費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>已核實的合作院校及課程免代辦費。錄取和簽證由相關機構決定。</p>",
    {
     "chips": []
    }
