@@ -1,14 +1,42 @@
 {
   "path": "/zh/subject-planning/music/",
   "name": "音樂留學",
-  "titleZh": "音樂留學｜荷蘭、德國、西班牙、香港新加坡音樂院校與申請路線｜海外督導雙語世界",
-  "summaryZh": "音樂留學總覽：按地區查看荷蘭、德國、西班牙、香港及新加坡音樂院校，並整理交換、轉學、升碩路線、專業方向、準備時間、申請材料與費用預算。",
-  "updated": "2026-12-06",
-  "shareImageZh": "/assets/social/music-study-planning-share-20261209.png",
-  "socialImageVersion": "v=20261209-us-style",
+  "titleZh": "音樂留學｜英國音樂製作、荷蘭、德國、西班牙、香港新加坡音樂院校與申請路線｜海外督導雙語世界",
+  "summaryZh": "音樂留學總覽：英國音樂製作、錄音與電子音樂院校（利茲、約克、薩里、金史密斯、哈德斯菲爾德、利茲音樂學院），以及荷蘭、德國、西班牙、香港新加坡音樂院校，附學費、成績與雅思要求。",
+  "updated": "2026-12-18",
+  "shareImageZh": "/assets/social/music-study-planning-share-20261218.png",
+  "socialImageVersion": "v=20261218-us-style",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "sources": [
+    [
+      "利茲大學：Music and Music Technology BA",
+      "https://courses.leeds.ac.uk/33846/Music_and_Music_Technology_BA"
+    ],
+    [
+      "約克大學：BA Music and Sound Recording",
+      "https://www.york.ac.uk/study/undergraduate/courses/ba-music-sound-recording/"
+    ],
+    [
+      "薩里大學：Music and Sound Recording (Tonmeister) 2027",
+      "https://www.surrey.ac.uk/undergraduate/music-and-sound-recording-tonmeister/2027"
+    ],
+    [
+      "金史密斯學院：Electronic Music, Computing & Technology",
+      "https://gold.ac.uk/ug/bmus-bsc-electronic-music-computing"
+    ],
+    [
+      "金史密斯學院：電子音樂國際預科",
+      "https://gold.ac.uk/preparation/foundation-electronic-music-computing-technology"
+    ],
+    [
+      "哈德斯菲爾德大學：Creative Music Production BA",
+      "https://courses.hud.ac.uk/2027-28/undergraduate/creative-music-production-ba-hons/"
+    ],
+    [
+      "利茲音樂學院：國際生入學要求",
+      "https://www.leedsconservatoire.ac.uk/courses/apply-audition-fees/international-applicants/entry-requirements/"
+    ],
     [
       "ESMUC：本科入學及境外資格",
       "https://www.esmuc.cat/es/estudios/grau/acces-i-admissio/perfils-dingres/"
@@ -28,6 +56,20 @@
   ],
   "bodyHtml": "<section><h2>招生部服務</h2>\n<p><strong>海外督導雙語世界｜招生部</strong>協助比較留學路線、院校及專業要求，整理學歷與申請材料、建立截止日期表，並跟進申請與補件。音樂專業能力與作品取捨可配合主科教師評估；如需額外專業輔導，於安排前確認師資與授課範圍。</p>\n<ol><li><strong>提供基本資料：</strong>目前學制與年級、主修、目標入學時間、語言程度、預算，以及可供評估的曲目或作品概要。</li><li><strong>確認選校：</strong>逐校比較學位資格、課程、教師、考核、費用及語言，列出需要補足的材料。</li><li><strong>安排申請：</strong>確認可承接院校與服務範圍，按院校流程跟進提交、考核及補件。</li></ol>\n<p>西班牙留學諮詢與申請代辦免費，具體院校及可辦範圍於受理前確認。學費、院校申請／考試費、簽證、翻譯認證、錄製、伴奏及其他第三方費用另計；另需專業授課、語言或專項輔導時，先確認師資與另行報價。錄取、獎學金及簽證由相應機構決定。</p>\n<div class=\"actions\"><a class=\"btn btn-primary\" href=\"MUSIC_CONTACT\">聯絡招生部</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=音樂留學諮詢\">電郵諮詢</a></div>\n<p>WhatsApp：+44 7947 991572<br>電郵：<a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a><br>微信：overseasus</p>\n</section>",
   "groups": [
+    {
+      "id": "uk",
+      "label": "英國名校",
+      "desc": "利茲、約克、薩里：製作與錄音",
+      "anchor": "sec-uk",
+      "heroNote": "院校"
+    },
+    {
+      "id": "ukprod",
+      "label": "製作強校",
+      "desc": "金史密斯、哈德斯菲爾德、利茲音樂學院",
+      "anchor": "sec-ukprod",
+      "heroNote": "院校"
+    },
     {
       "id": "eu",
       "label": "歐洲國家",
@@ -86,6 +128,111 @@
     }
   ],
   "cards": [
+    [
+      "英國院校",
+      "音樂科技",
+      "英國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">利茲大學 <i>University of Leeds</i></span><span class=\"ap-qs\">QS 2027 第 77</span></p><p class=\"ap-en\">Music and Music Technology BA</p><div class=\"ap-tags\"><span>3 年本科</span><span>免音樂 A-level</span><span>1 月中截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>利茲 Leeds｜英格蘭西約克郡</dd><dt>學制</dt><dd>3 年全日制</dd><dt>學費</dt><dd class=\"ap-fee\">£29,600／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level ABB（BTEC DDM）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項不低於 6.0）；托福約 88（常見對照，以校方換算為準）</dd><dt>背景</dt><dd>不要求 A-level 音樂；通常要一門論述或長篇寫作類科目</dd><dt>面試</dt><dd>不設試音、不交作品集；可能約線上面試</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>音樂學院設 Clothworkers 音樂廳，國際音樂會系列學生免費入場；音樂與音樂科技並修，適合自學出身、沒考過音樂級的學生。</p>",
+      {
+        "group": "uk",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://courses.leeds.ac.uk/33846/Music_and_Music_Technology_BA"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 利茲大學：Music and Music Technology BA</p><p>2027 入學國際生學費每年 £29,600；一般要求 A-level ABB 或 BTEC DDM，不需要 A-level 音樂，但通常希望有一門需要論述或寫作的科目；雅思 6.5、單項不低於 6.0。不設試音及作品集，可能邀請線上面試；選修獨奏表演模組須在入學前達到 ABRSM、Trinity 或 Rockschool 七級或同等程度。</p><p class=\"cd-source\">核對：2026-12-18。官方公開資料的中文摘要，非官方譯文；以目標入學年度招生簡章為準。</p><ul><li><a href=\"https://courses.leeds.ac.uk/33846/Music_and_Music_Technology_BA\" target=\"_blank\" rel=\"noopener\">利茲大學：Music and Music Technology BA</a></li></ul>"
+      }
+    ],
+    [
+      "英國院校",
+      "錄音製作",
+      "英國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">約克大學 <i>University of York</i></span><span class=\"ap-qs\">QS 2027 第 158</span></p><p class=\"ap-en\">Music and Sound Recording BA (Hons)</p><div class=\"ap-tags\"><span>3 年本科</span><span>錄音棚實作</span><span>1 月中截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>約克 York｜英格蘭北約克郡</dd><dt>學制</dt><dd>3 年全日制（可加實習年）</dd><dt>學費</dt><dd class=\"ap-fee\">£27,800／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAB，音樂或音樂科技須 A；沒讀這兩科可用 AAB＋樂理五級＋演奏七級（ABRSM／Trinity）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項不低於 6.0）；托福約 88（常見對照，以校方換算為準）</dd><dt>面試</dt><dd>可能面試及試奏</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>校方把創作與錄音技術放在同一個學位裡，畢業去向包括演出、製作、音樂教育及作曲。</p>",
+      {
+        "group": "uk",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.york.ac.uk/study/undergraduate/courses/ba-music-sound-recording/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 約克大學：BA Music and Sound Recording</p><p>2027/28 國際生學費每年 £27,800；典型錄取 AAB，須含 A-level 音樂或音樂科技 A；沒有這兩科的，AAB 加 ABRSM 或 Trinity 樂理五級及演奏七級亦可考慮。雅思 6.5、單項不低於 6.0；申請人可能被邀面試及試奏。</p><p class=\"cd-source\">核對：2026-12-18。官方公開資料的中文摘要，非官方譯文；以目標入學年度招生簡章為準。</p><ul><li><a href=\"https://www.york.ac.uk/study/undergraduate/courses/ba-music-sound-recording/\" target=\"_blank\" rel=\"noopener\">約克大學：BA Music and Sound Recording</a></li></ul>"
+      }
+    ],
+    [
+      "英國院校",
+      "錄音大師",
+      "英國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">薩里大學 <i>University of Surrey</i></span><span class=\"ap-qs\">QS 2027 第 246</span></p><p class=\"ap-en\">Music and Sound Recording (Tonmeister) BMus (Hons) / BSc (Hons)</p><div class=\"ap-tags\"><span>4 年含實習</span><span>錄音工程</span><span>1 月中截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>吉爾福德 Guildford｜英格蘭薩里郡</dd><dt>學制</dt><dd>4 年全日制（含專業實習年）</dd><dt>學費</dt><dd class=\"ap-fee\">£24,600／年（2027/28）；實習年 £2,010</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level AAA，須含數學、音樂、物理（音樂科技 A-level＋樂理五級可代音樂）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（寫作 6.0，其他單項 5.5）；托福約 88（常見對照，以校方換算為準）</dd><dt>面試</dt><dd>先參加面試日，通過後按成績發錄取</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>校方稱 Tonmeister 是英國獨有的音樂＋音響工程學位，畢業生曾獲奧斯卡、BAFTA、格林美、艾美獎及提名。理科要求高，適合數理好的學生。</p>",
+      {
+        "group": "uk",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.surrey.ac.uk/undergraduate/music-and-sound-recording-tonmeister/2027"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 薩里大學：Music and Sound Recording (Tonmeister) 2027</p><p>2027 入學國際生學費每年 £24,600，專業實習年 £2,010；典型錄取 AAA，須含數學、音樂及物理，A-level 音樂科技加 ABRSM 樂理五級可代替音樂。雅思 6.5（寫作 6.0、其餘單項 5.5）。合適申請人獲邀面試日，通過後按成績發錄取。</p><p class=\"cd-source\">核對：2026-12-18。官方公開資料的中文摘要，非官方譯文；以目標入學年度招生簡章為準。</p><ul><li><a href=\"https://www.surrey.ac.uk/undergraduate/music-and-sound-recording-tonmeister/2027\" target=\"_blank\" rel=\"noopener\">薩里大學：Music and Sound Recording (Tonmeister) 2027</a></li></ul>"
+      }
+    ],
+    [
+      "英國院校",
+      "電子音樂",
+      "英國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學金史密斯學院 <i>Goldsmiths, University of London</i></span><span class=\"ap-qs\">QS 2027 第 701–710</span></p><p class=\"ap-en\">Electronic Music, Computing &amp; Technology BMus/BSc (Hons)</p><div class=\"ap-tags\"><span>電子音樂</span><span>編程合修</span><span>交兩首作品</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London｜新十字 New Cross</dd><dt>學制</dt><dd>3 年全日制（可加實習年）</dd><dt>學費</dt><dd class=\"ap-fee\">£20,160／年（2024/25，最新年度以官網為準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level BBB</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（寫作 6.0，單項不低於 5.5）；托福約 80（常見對照，以校方換算為準）</dd><dt>作品集</dt><dd>兩首原創音樂，展示製作及作曲能力；按面試或作品集錄取</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>音樂系有專用電子音樂工作室（Electronic Music Studios），與電腦系合辦；QS 表演藝術學科屬全球前 50 區間（2026）。</p>",
+      {
+        "group": "ukprod",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://gold.ac.uk/ug/bmus-bsc-electronic-music-computing"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 金史密斯學院：Electronic Music, Computing & Technology</p><p>一個學位兩條路徑（BMus 或 BSc），所有學生都修電子音樂、音頻技術、程式設計及音樂科技基礎。一般要求 A-level BBB，雅思 6.0（寫作 6.0、單項不低於 5.5）；需交兩首原創作品，按面試或作品集錄取。官網學費顯示為 2024/25 年度每年 £20,160，2027/28 收費表未列本課程，申請前以官網為準。</p><p class=\"cd-source\">核對：2026-12-18。官方公開資料的中文摘要，非官方譯文；以目標入學年度招生簡章為準。</p><ul><li><a href=\"https://gold.ac.uk/ug/bmus-bsc-electronic-music-computing\" target=\"_blank\" rel=\"noopener\">金史密斯學院：Electronic Music, Computing & Technology</a></li></ul>"
+      }
+    ],
+    [
+      "英國院校",
+      "預科直升",
+      "英國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦大學金史密斯學院 <i>Goldsmiths, University of London</i></span><span class=\"ap-qs\">QS 2027 第 701–710</span></p><p class=\"ap-en\">International Foundation Certificate in Electronic Music, Computing &amp; Technology</p><div class=\"ap-tags\"><span>1 年國際預科</span><span>過關直升</span><span>零基礎可讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London｜新十字 New Cross</dd><dt>學制</dt><dd>1 年預科，再讀 3 年本科</dd><dt>學費</dt><dd class=\"ap-fee\">£19,300（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">高中畢業成績良好，有相關科目學習證明；全部模組及格且總分 50% 以上，保證升讀電子音樂本科</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準（預科同時補英語）</dd><dt>適合</dt><dd>高中畢業、沒有 A-level 的國際生</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>預科專為升讀上一張卡的電子音樂本科而設，同時補英語和英國學術習慣，是自學製作的新手最穩的入口。</p>",
+      {
+        "group": "ukprod",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://gold.ac.uk/preparation/foundation-electronic-music-computing-technology"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 金史密斯學院：電子音樂國際預科</p><p>國際預科幫學生提升英語、熟悉英國學術文化，為升讀 BMus/BSc Electronic Music, Computing and Technology 作準備；全部模組及格且總分 50% 或以上，保證獲本科學位。入學要求為良好的高中畢業證書或同等學歷，並有相關科目學習證明。2027-28 學費 £19,300（見官方本科收費表）。</p><p class=\"cd-source\">核對：2026-12-18。官方公開資料的中文摘要，非官方譯文；以目標入學年度招生簡章為準。</p><ul><li><a href=\"https://gold.ac.uk/preparation/foundation-electronic-music-computing-technology\" target=\"_blank\" rel=\"noopener\">金史密斯學院：電子音樂國際預科</a></li></ul>"
+      }
+    ],
+    [
+      "英國院校",
+      "創意製作",
+      "英國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">哈德斯菲爾德大學 <i>University of Huddersfield</i></span><span class=\"ap-qs\">QS 表演藝術第 37（2025）</span></p><p class=\"ap-en\">Creative Music Production BA (Hons)</p><div class=\"ap-tags\"><span>3 年本科</span><span>可加實習年</span><span>作品集可代</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哈德斯菲爾德 Huddersfield｜西約克郡</dd><dt>學制</dt><dd>3 年全日制（含實習年 4 年）</dd><dt>學費</dt><dd class=\"ap-fee\">£17,600／年（2027/28）；實習年 £3,300</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">A-level BBC–BCC（UCAS 112–104 分）；樂理、演奏 6–8 級可計分</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（單項不低於 5.5）；托福約 80（常見對照，以校方換算為準）</dd><dt>作品集</dt><dd>非英國學歷可交製作或錄音作品連結</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>校方稱音樂科英國第 8（Daily Mail 2026），學院有 21 間錄音室，主辦哈德斯菲爾德當代音樂節；學費是這組最低。</p>",
+      {
+        "group": "ukprod",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://courses.hud.ac.uk/2027-28/undergraduate/creative-music-production-ba-hons/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 哈德斯菲爾德大學：Creative Music Production BA</p><p>2027/28 國際生學費每年 £17,600，實習年另加 £3,300；A-level BBC–BCC 或 UCAS 112–104 分，樂理及演奏 6–8 級可計入分數；沒有英國標準學歷的國際生可交製作或錄音作品連結作作品集。雅思 6.0、單項不低於 5.5。課程涵蓋 DAW 編曲、取樣、合成器和聲音設計。</p><p class=\"cd-source\">核對：2026-12-18。官方公開資料的中文摘要，非官方譯文；以目標入學年度招生簡章為準。</p><ul><li><a href=\"https://courses.hud.ac.uk/2027-28/undergraduate/creative-music-production-ba-hons/\" target=\"_blank\" rel=\"noopener\">哈德斯菲爾德大學：Creative Music Production BA</a></li></ul>"
+      }
+    ],
+    [
+      "英國院校",
+      "音樂製作",
+      "英國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">利茲音樂學院 <i>Leeds Conservatoire</i></span><span class=\"ap-qs\">音樂專門院校</span></p><p class=\"ap-en\">Music Production BA (Hons)</p><div class=\"ap-tags\"><span>3 年本科</span><span>作品集面試</span><span>國際獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>利茲 Leeds｜英格蘭西約克郡</dd><dt>學制</dt><dd>3 年全日制（另有含預科 4 年）</dd><dt>學費</dt><dd class=\"ap-fee\">£20,900／年（2026/27；2027/28 待公布）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">逐份審核，約相當 UCAS 96 分（A-level CCC）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0（單項不低於 5.5）；托福約 80（常見對照，以校方換算為準）</dd><dt>作品集</dt><dd>看申請表、個人陳述、面試及作品集</dd><dt>獎學金</dt><dd>2027 入學設 8 個 £5,000 國際本科獎學金</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>專門音樂學院，流行與製作學院另設電子音樂製作本科（Electronic Music Production）；成績門檻是這組最低，重作品。</p>",
+      {
+        "group": "ukprod",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.leedsconservatoire.ac.uk/courses/apply-audition-fees/international-applicants/entry-requirements/"
+        },
+        "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 利茲音樂學院：國際生入學要求</p><p>音樂製作本科逐份審核學歷，約相當 UCAS 96 分（A-level CCC）；以申請表、個人陳述、面試及作品集評估是否適合製作方向。學生簽證申請人雅思標準為 6.0、單項不低於 5.5（UCAS 課程頁）。國際生 2026/27 學費每年 £20,900，2027/28 待公布；2027 年 9 月入學設 8 個 £5,000 國際本科獎學金。</p><p class=\"cd-source\">核對：2026-12-18。官方公開資料的中文摘要，非官方譯文；以目標入學年度招生簡章為準。</p><ul><li><a href=\"https://www.leedsconservatoire.ac.uk/courses/apply-audition-fees/international-applicants/entry-requirements/\" target=\"_blank\" rel=\"noopener\">利茲音樂學院：國際生入學要求</a></li></ul>"
+      }
+    ],
     [
       "歐洲院校",
       "荷蘭音樂",
@@ -436,6 +583,7 @@
   ],
   "dir": {
     "tabs": [
+      "英國院校",
       "歐洲院校",
       "亞洲院校",
       "申請路線",
@@ -445,10 +593,10 @@
       "費用預算"
     ],
     "title": "音樂留學",
-    "subtitle": "按地區看院校，按階段看準備；點「查看專頁」進入國家或地區的院校對照。",
-    "search": "搜尋 荷蘭、試音、作曲",
-    "tip": "院校卡寫明授課語言；具體曲目、截止日與學費以目標入學年度官網為準。"
+    "subtitle": "按地區看院校，按階段看準備；英國收 7 張音樂製作院校卡，點「查看專頁」進入其他國家或地區的院校對照。",
+    "search": "搜尋 英國、製作、荷蘭、試音",
+    "tip": "英國院校卡寫國際生每年學費及成績、雅思要求；QS 為 2027 世界大學綜合排名。具體曲目、截止日與學費以目標入學年度官網為準。"
   },
-  "intro": "音樂留學先看兩件事：去哪個國家或地區，以及現在讀到哪個階段。下面按地區列出站內的國家專頁（荷蘭、德國、香港新加坡）和西班牙院校實例，每張院校卡寫明授課語言；再按申請路線、專業方向、準備時間、申請材料和費用預算整理準備重點。以下為一般規劃，並非個案錄取評估；核對 2026-12-06，以各校官網為準。",
+  "intro": "音樂留學先看兩件事：去哪個國家或地區，以及現在讀到哪個階段。英國按音樂製作、錄音及電子音樂列出 7 張院校卡（含金史密斯電子音樂國際預科，適合自學製作、沒有 A-level 的新手）；其餘按地區列出站內的國家專頁（荷蘭、德國、香港新加坡）和西班牙院校實例，每張院校卡寫明授課語言；再按申請路線、專業方向、準備時間、申請材料和費用預算整理準備重點。以下為一般規劃，並非個案錄取評估；英國核對 2026-12-18，其他核對 2026-12-06，以各校官網為準。",
   "socialImageSource": "share-only"
 }

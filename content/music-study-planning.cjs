@@ -13,11 +13,11 @@ module.exports=function(){
  const body=`<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`+dir+a.bodyHtml.replaceAll('MUSIC_CONTACT',wa)+`<section><h2>官方資料</h2><p>資料核查：2026 年 12 月 6 日。院校示例按現行官方頁整理，申請時請以目標入學年度的招生簡章為準。</p><ul>${refs}</ul><p><a href="/zh/subject-planning/">返回學科選擇</a> · <a href="/zh/countries/">國別留學</a> · <a href="/zh/services/europe-exchange-support/">歐洲交換</a></p></section>`;
  let content=frame(a.name,body)
   .replace('OTC · 海外督導','海外督導雙語世界')
-  .replace('<h2>教育服務與雙語學習</h2>','<h2>荷蘭・德國・西班牙・港新</h2>')
-  .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','按地區看音樂院校，按階段看申請準備；國家專頁逐校列授課語言、學費與試音。')
+  .replace('<h2>教育服務與雙語學習</h2>','<h2>英國・荷蘭・德國・西班牙・港新</h2>')
+  .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','按地區看音樂院校，按階段看申請準備；英國音樂製作院校逐校列學費、成績與雅思。')
   
   .replace('海外督導 OTC｜海圖規劃・留學諮詢','海外督導雙語世界｜招生部')
-  .replace('href="https://wa.me/447947991572">立即諮詢','href="'+wa+'">聯絡招生部')
+  .replace('href="https://wa.me/447947991572">立即諮詢','href="'+wa+'">立即諮詢')
   .replace(/<section class="band service-review-strip">[\s\S]*?<\/section>/,'');
  const css=`<style>
  .music-page .consolidated-page{max-width:1100px;margin:auto;padding:8px 28px 36px;font-size:16px;line-height:1.85;color:#283c4a}
