@@ -37,7 +37,7 @@ const groups=[
       ["泰國語校","/zh/services/thailand-language-school/","曼谷英語語校與學生簽證：語校 90 天一續、最長一年；讀大學學位可一年一延。"],
       ["西語語校","/zh/services/spain-language-school/","西班牙語校長期學生簽證：台北送件、每週約 20 小時面授、語言課只能延期一次。"],
       ["日本語校","/zh/services/japan-language-school/","日本語言學校：認可語校、入學時期、N5 門檻、各校學費，語校後升大學或專門學校。"],
-      ["日本專門","/zh/services/japan-senmon/","日本專門學校：日語 N2 或語校一年，東放學園四校與影視音樂類學費，畢業工作簽證。"],
+      ["日本專門","/zh/services/japan-senmon/","日本專門學校：日語 N2 或語校一年，影視、動畫遊戲、時尚、料理、IT、酒店 27 所東京大阪學校學費。"],
       ["專科出國","/zh/services/diploma-to-degree-abroad/","專科在讀或畢業：英國 Top-up、韓國插班、澳洲學分減免，打工上限與畢業簽證。"],
       ["高中升本","/zh/services/high-school-to-degree/","高中畢業拿大專或本科：成考、自考、國家開放大學，OTHM 銜接英國 Top-up。"],
       ["韓國插班","/zh/services/korea-transfer-application/","可插年級、學士編入、學分轉換、TOPIK 與語學堂銜接，比較插班與讀碩。"],

@@ -6,12 +6,12 @@ module.exports = () => {
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
       html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['入學規則', '東放學園', '影視音樂', '服務費用'].map(t => ({ id: t, label: t }));
+  const tabs = ['入學規則', '東放學園', '影視音樂', '動畫遊戲', '設計時尚', '料理製菓', 'IT資訊', '酒店觀光', '服務費用'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '日本專門', subtitle: '日語門檻、東放學園、影視音樂學費。',
-    searchPlaceholder: '搜尋 東放、音響、學費', groupTitle: '日本專門',
+    title: '日本專門', subtitle: '日語門檻、七類 27 所學校學費。',
+    searchPlaceholder: '搜尋 大阪、料理、HAL', groupTitle: '日本專門',
     tabs, tipLabel: '先說清楚', tip: '學費以各校最新募集要項為準；簽證規則以日本入管為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
