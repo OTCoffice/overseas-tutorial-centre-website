@@ -3,8 +3,8 @@
  "path": "/zh/services/japan-sgu-planning/",
  "name": "英授目錄",
  "sub": "日本英語授課學位｜早慶、東大、京大、阪大、名大英授本科與碩士",
- "summary": "日本英語授課學位目錄：東大設計學部、東京科學大 GSEP、早稻田 SILS、慶應 PEARL、上智、ICU、京大 iUP、阪大、東北 FGL、名大 G30、九大、APU，以及東大、早大、一橋、GRIPS、IUJ 碩士，附 QS 排名、學費、語言分數與截止。",
- "summaryZh": "日本英語授課學位目錄：東大設計學部、東京科學大 GSEP、早稻田 SILS、慶應 PEARL、上智、ICU、京大 iUP、阪大、東北 FGL、名大 G30、九大、APU，以及東大、早大、一橋、GRIPS、IUJ 碩士，附 QS 排名、學費、語言分數與截止。",
+ "summary": "日本英語授課學位目錄：東大設計學部、東京科學大 GSEP、早稻田 SILS、慶應 PEARL、上智、ICU、京大 iUP、阪大、東北 FGL、名大 G30、九大、APU，以及東大、京大、阪大、東京科學大資訊類碩士和早大、一橋、GRIPS、IUJ 碩士，附 QS 排名、學費、語言分數與截止。",
+ "summaryZh": "日本英語授課學位目錄：東大設計學部、東京科學大 GSEP、早稻田 SILS、慶應 PEARL、上智、ICU、京大 iUP、阪大、東北 FGL、名大 G30、九大、APU，以及東大、京大、阪大、東京科學大資訊類碩士和早大、一橋、GRIPS、IUJ 碩士，附 QS 排名、學費、語言分數與截止。",
  "audience": "想用英語在日本讀本科或碩士的大陸、香港、台灣學生，以及只有雅思托福、還沒有日語的人。",
  "items": [
   [
@@ -361,6 +361,76 @@
      "href": "https://www.iuj.ac.jp/admissions/"
     },
     "more": "<p>國際大學（IUJ）為全英語授課的研究生院，設國際關係研究科與國際經營學研究科，課程包括國際關係、國際發展、公共管理與政策分析、一年或兩年制 MBA、數位轉型等。</p><p class=\"cd-src\">來源：國際大學招生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "東大IME",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京大學 <i>The University of Tokyo</i></span><span class=\"ap-qs\">QS 2027 第 39</span></p><p class=\"ap-en\">Graduate School of Engineering – Special English Program（IME）</p><div class=\"ap-tags\"><span>英語授課</span><span>電機資訊</span><span>須交GRE</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>研究科</dt><dd>工學系研究科，含電氣工程與資訊系統等</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥282,000；學費 ¥535,800／年（東大研究生標準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線</dd><dt>語言</dt><dd class=ap-score>托福或雅思必交其一</dd><dt>截止</dt><dd class=ap-tbd>2027 秋季入學：1 月輪截止 2027/2/17；GRE 必交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>東大理工類英授碩士現在還趕得上的一條，GRE 要提早考。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ime.t.u-tokyo.ac.jp/Prospectus-2027.html"
+    },
+    "more": "<p>東京大學工學系研究科特別英語項目（IME）接受 2027 年春季及秋季入學申請，含電氣工程與資訊系統等專攻。托福或雅思至少交一項，GRE General 必須提交。成績提交截止：9 月輪 2026 年 10 月 14 日，1 月輪 2027 年 2 月 17 日。學費參考東大研究生標準：入學金 282,000 日圓，碩士學費每年 535,800 日圓。</p><p class=\"cd-src\">來源：東大 IME 2027 遞交清單；學費取自東大情報學環 ITASIA 招生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "東大資訊",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京大學 <i>The University of Tokyo</i></span><span class=\"ap-qs\">QS 2027 第 39</span></p><p class=\"ap-en\">Graduate School of Information Science and Technology – Master's Program（Computer Science 等）</p><div class=\"ap-tags\"><span>十月入學</span><span>電腦科學</span><span>只收托福</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>研究科</dt><dd>資訊理工學系研究科</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥282,000；學費 ¥535,800／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，看筆試與面試</dd><dt>語言</dt><dd class=ap-no>只收托福 iBT，母語者也要交；雅思不行</dd><dt>截止</dt><dd class=ap-tbd>2027 年 10 月入學的考試在 2026 學年度舉辦，夏季考試已過，以簡章為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀東大電腦科學正科，只有雅思不夠，要考托福。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.i.u-tokyo.ac.jp/edu/course/cs/cs_admission_guide2027_en.pdf"
+    },
+    "more": "<p>東京大學資訊理工學系研究科碩士入學考試（2026 學年度舉辦）涵蓋 2027 年 4 月及 10 月入學。研究科 2027 年度考試須提交托福 iBT 成績，母語為英語的申請人亦須提交。另一途徑是先以研究生（非學位）入學，通常用一年準備正式考試。</p><p class=\"cd-src\">來源：東大資訊理工學系研究科 2027 年招生指南、托福提交指引及研究生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "京大情報",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">京都大學 <i>Kyoto University</i></span><span class=\"ap-qs\">QS 2027 第 64</span></p><p class=\"ap-en\">Graduate School of Informatics – International Program（智能資訊、社會資訊、通訊與計算機工程）</p><div class=\"ap-tags\"><span>十月四月</span><span>英語授課</span><span>先找教授</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>京都</dd><dt>學費</dt><dd class=ap-fee>國立研究生標準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，書審加面試</dd><dt>語言</dt><dd class=ap-score>須交英語成績，分數見簡章</dd><dt>先做</dt><dd class=ap-tbd>遞件前須取得研究科教授同意</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>京大三個資訊方向能全英讀完碩士，關鍵是先聯繫上教授。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.i.kyoto-u.ac.jp/en/admission/application"
+    },
+    "more": "<p>京都大學情報學研究科在智能資訊、社會資訊、通訊與計算機工程三個課程設國際項目，課程與研究均可用英語完成碩士。海外申請可走書審加面試（AO）。申請人遞交材料前，須先取得研究科教授或副教授同意。</p><p class=\"cd-src\">來源：京都大學情報學研究科招生頁及常見問題。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "阪大資訊",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大阪大學 <i>The University of Osaka</i></span><span class=\"ap-qs\">QS 2027 第 95</span></p><p class=\"ap-en\">Graduate School of Information Science and Technology – Information Technology Special Course in English（ITSCE）</p><div class=\"ap-tags\"><span>十月入學</span><span>碩博連讀</span><span>名額少</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>大阪吹田</dd><dt>學制</dt><dd>碩士 2 年＋博士 3 年連讀</dd><dt>學費</dt><dd class=ap-fee>國立研究生標準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線</dd><dt>語言</dt><dd class=ap-score>英語授課，分數見簡章</dd><dt>先做</dt><dd class=ap-tbd>須先聯繫導師；2027 年 4 月研究科改組</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>適合打算讀到博士的人，只讀碩士要另看一般考試。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ist.osaka-u.ac.jp/english/examinees/admission/guidelines2027.php"
+    },
+    "more": "<p>大阪大學資訊科學研究科 ITSCE 為英語教學研究課程，碩士 2 年與博士 3 年連讀，取得碩士與博士學位；每年只招少數。2027 年 10 月入學設 ITSCE 選拔，申請前須聯繫導師。研究科 2027 年 4 月 1 日起改組學系。</p><p class=\"cd-src\">來源：大阪大學資訊科學研究科 2027 年申請指南頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "情報理工",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京科學大學 <i>Institute of Science Tokyo</i></span><span class=\"ap-qs\">QS 2027 第 97</span></p><p class=\"ap-en\">School of Computing – International Graduate Program（IGP C）Master's</p><div class=\"ap-tags\"><span>春秋入學</span><span>數理計算</span><span>導師同意</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京大岡山</dd><dt>專業</dt><dd>數理計算科學、資訊工學、人工智慧等</dd><dt>學費</dt><dd class=ap-fee>國立研究生標準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線</dd><dt>語言</dt><dd class=ap-score>英語成績見簡章；入學不要求日語</dd><dt>先做</dt><dd class=ap-tbd>須附導師同意信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>原東京工大的電腦學院，人工智慧方向多，先找到導師最重要。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"
+    },
+    "more": "<p>東京科學大學國際研究生項目 IGP（C）讓不懂日語的國際生攻讀碩士或博士，春季或秋季入學；情報理工學院（School of Computing）設碩士項目，包括數理計算科學、資訊工學、人工智慧等專攻。申請須附教員同意擔任導師的同意書，不可同時申請校內其他項目。</p><p class=\"cd-src\">來源：東京科學大學 IGP（C）頁及研究生招生常見問題。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
    }
   ],
   [
