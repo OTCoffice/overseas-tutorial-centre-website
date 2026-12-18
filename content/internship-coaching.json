@@ -15,6 +15,91 @@
   "updated": "2026-12-15",
   "catalogue": [
     {
+      "id": "art-1",
+      "title": "法國實習簽",
+      "group": "藝術實習",
+      "tab": "藝術實習",
+      "region": "法國",
+      "chips": [
+        "90 天內",
+        "短期簽"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>三個月內</dt><dd>申根短期簽證，註明實習</dd><dt>超過三個月</dt><dd>長期「實習生」簽證</dd><dt>必交</dt><dd>三方實習協議</dd></dl>",
+      "more": "<h4>法國簽證官網</h4><p>學生到法國企業實習：不超過 90 天辦短期簽證，超過 90 天辦長期居留簽證；申請時須附學生、學校與接收單位三方簽訂的實習協議（convention de stage）。</p><p>核對日期 2026-12-18；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://france-visas.gouv.fr/stagiaire-etudiant"
+      }
+    },
+    {
+      "id": "art-2",
+      "title": "實習協議",
+      "group": "藝術實習",
+      "tab": "藝術實習",
+      "region": "法國",
+      "chips": [
+        "學校簽字",
+        "先問學校"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>簽約方</dt><dd>你、你的學校、接收單位</dd><dt>超過三個月</dt><dd>接收單位提前 2 個月報政府審核</dd><dt>生活費</dt><dd>長期實習每月至少 €615</dd></dl>",
+      "more": "<h4>法國公共服務網</h4><p>外國學生在法國實習，接收單位須在實習開始前至少 2 個月把協議交行政部門審核（超過三個月的實習）；實習最長 6 個月；須證明每月至少 €615 生活費。</p><p>核對日期 2026-12-18；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.justice.fr/fiche/stagiaire-etranger-france-visa-long-sejour-carte-sejour"
+      }
+    },
+    {
+      "id": "art-3",
+      "title": "實習津貼",
+      "group": "藝術實習",
+      "tab": "藝術實習",
+      "region": "法國",
+      "chips": [
+        "兩個月以上",
+        "€4.50／時"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>兩個月內</dt><dd>可不給津貼</dd><dt>超過兩個月</dt><dd>每小時至少 €4.50（2026）</dd><dt>全職一月</dt><dd>約 €680</dd></dl>",
+      "more": "<h4>法國公共服務網（企業版）</h4><p>實習超過兩個月（連續或累計）必須支付津貼，2026 年最低為每小時 €4.50（社保時薪上限 €30 的 15%），金額須寫入實習協議。</p><p>核對日期 2026-12-18；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://entreprendre.service-public.gouv.fr/vosdroits/F32131"
+      }
+    },
+    {
+      "id": "art-4",
+      "title": "龐畢度自薦",
+      "group": "藝術實習",
+      "tab": "藝術實習",
+      "region": "法國",
+      "chips": [
+        "巴黎",
+        "自薦申請"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>入口</dt><dd>官網「自薦申請」選實習</dd><dt>方向</dt><dd>策展、典藏、文化推廣、建築佈展等</dd><dt>要求</dt><dd>常見要求碩士在讀、法語或英語流利</dd></dl>",
+      "more": "<h4>龐畢度中心官網</h4><p>龐畢度中心官網設有自薦申請表，可選「實習」並按部門投遞（如建築佈展、典藏修復、文化推廣）。過往典藏部門實習多要求碩士一年級以上，短期實習才接受本科生。</p><p>核對日期 2026-12-18；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.centrepompidou.fr/en/le-centre-pompidou/emplois-stages/candidature-spontanee"
+      }
+    },
+    {
+      "id": "art-5",
+      "title": "先看學分",
+      "group": "藝術實習",
+      "tab": "藝術實習",
+      "region": "美國",
+      "chips": [
+        "F-1 學生",
+        "暑期出境"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>學校</dt><dd>問清能否出實習協議、算不算學分</dd><dt>返美</dt><dd>出境前核對簽證和 I-20 旅行簽字</dd><dt>交換</dt><dd>明年巴黎交換可同步準備法語</dd></dl>",
+      "more": "<h4>出發前要問學校的事</h4><p>法國實習必須有學校參與簽署協議，所以第一步是問自己學校的實習或國際學生辦公室：能否出協議、是否計學分、暑期出境返美要準備什麼。以學校國際學生辦公室答覆為準。</p><p>核對日期 2026-12-18；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "法國留學署",
+        "href": "https://www.usa.campusfrance.org/node/2597"
+      }
+    },
+    {
       "id": "job-744000153436493",
       "title": "版權內容銷售策略",
       "group": "英國",
