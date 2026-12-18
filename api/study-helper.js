@@ -119,6 +119,21 @@ function chooseProvider() {
 }
 
 module.exports = async function handler(req, res) {
+  // Public education routes share this existing Vercel function (Hobby limit: 12).
+  if (Object.prototype.hasOwnProperty.call(req.query || {}, 'otcEducation')) {
+    res.setHeader('Cache-Control', 'no-store');
+    // Never mix public education dispatch with client portal operations.
+    if (Object.prototype.hasOwnProperty.call(req.query, 'training') || Object.prototype.hasOwnProperty.call(req.query, 'diagnostic'))
+      return send(res, 400, { error: 'Conflicting operation' });
+    switch(req.query.otcEducation) {
+      case 'plan': return require('../lib/education-plan-handler.cjs')(req,res);
+      case 'catalogue': return require('../lib/education-catalogue-handler.cjs')(req,res);
+      case 'equivalences': return require('../lib/education-equivalences-handler.cjs')(req,res);
+      case 'eju': return require('../lib/education-eju-handler.cjs')(req,res);
+      case 'outcomes': return require('../lib/education-outcomes-handler.cjs')(req,res);
+      default: return send(res,404,{error:'Unknown education operation'});
+    }
+  }
   if(req.query?.training==='1')return require('../lib/client-training.cjs')(req,res);
   if(req.query?.diagnostic==='1')return require('../lib/english-check-portal.cjs')(req,res);
   if(req.query?.portfolio==='1')return require('../lib/portfolio-coach.cjs')(req,res);

@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import advisory from '../assets/education-plan-advisory.js';
+const course={institution:'Example University',tuition:20000,currency:'GBP',feeYear:2027,programmeSubjects:['media','film'],admissionEvidence:[{criterion:'selection',facts:{non_local_deadline:'2027-01-20'}}],numericComparisons:[{metric:'IELTS Academic',status:'below_numeric_threshold'}]};
+test('same currency only; other currency and provisional fee do not pass budget',()=>{assert.equal(advisory.analyse(course,{budget:21000,currency:'GBP',year:2027},'2026-12-13').feeStatus,'已知學費在預算內');assert.equal(advisory.analyse(course,{budget:21000,currency:'HKD',year:2027},'2026-12-13').feeStatus,'幣種不同，未換算');assert.equal(advisory.analyse({...course,tuition:null},{budget:21000,currency:'GBP',year:2027},'2026-12-13').feeStatus,'學費／年度待核實');});
+test('background tags and course scores do not generate probability',()=>{const x=advisory.analyse(course,{major:['film'],marks:advisory.parseMarks('media,82\nmath,90')},'2026-12-13');assert.deepEqual(x.major,['film']);assert.equal(x.marks.length,1);assert.equal(x.overlap,2);assert.throws(()=>advisory.parseMarks('media,120'));});
+test('exclusion, report date, and missing policy remain explicit',()=>{const x=advisory.analyse(course,{excluded:['example university'],examDate:'2027-01-15',reportDate:'2027-01-25'},'2026-12-13');assert.equal(x.excluded,true);assert.ok(x.timeline.some(t=>t.includes('晚於公布截止日')));assert.deepEqual(x.policy,[]);});
+
+test('impossible report date is not assessed as feasible',()=>{const x=advisory.analyse(course,{examDate:'2027-01-15',reportDate:'2027-01-10'},'2026-12-13');assert.ok(x.timeline.some(t=>t.includes('早於考試日')));assert.ok(!x.timeline.some(t=>t.startsWith('預計出分：')));});
+test('duplicate tags and marks do not inflate overlap',()=>{const x=advisory.analyse(course,{major:['media'],work:['media'],portfolio:['media'],marks:advisory.parseMarks('media,82\nmedia,88')},'2026-12-13');assert.equal(x.overlap,1);});

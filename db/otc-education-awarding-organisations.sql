@@ -1,0 +1,2 @@
+-- Register evidence only; not degree-awarding powers or admission eligibility. No grants.
+CREATE TABLE IF NOT EXISTS otc_education.awarding_organisation_evidence (release_id text NOT NULL REFERENCES otc_education.releases(id), recognition_number text NOT NULL, name text NOT NULL, ofqual_status text, ofqual_from text, ofqual_to text, ccea_status text, ccea_from text, ccea_to text, PRIMARY KEY(release_id,recognition_number));

@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {parseOfqualOrganisations as parse} from '../lib/education-ofqual-parser.mjs';
+const h="Recognition Number,Name,Ofqual Status,Ofqual Recognised From,Ofqual Recognised To,CCEA Regulation Status,CCEA Regulation Recognised From,CCEA Regulation Recognised To,Email";
+test('quoted fields, no contact data',()=>{const x=parse("Recognition Number,Name,Ofqual Status,Ofqual Recognised From,Ofqual Recognised To,CCEA Regulation Status,CCEA Regulation Recognised From,CCEA Regulation Recognised To,Email\r\nRN1,\"Example, \"\"Ltd\"\"\",Recognised,2020-01-01,,,,,someone@example.org\r\n");assert.equal(x.length,1);assert.equal(x[0].name,'Example, "Ltd"');assert.equal(Object.keys(x[0]).length,8);});
+for(const [i,csv] of [h+'\nRN1,A,,,,,,,\nRN1,B,,,,,,,',h+'\nRN1,A',h+'\nRN1,"Unclosed','bad\nx'].entries())test('reject malformed '+i,()=>assert.throws(()=>parse(csv)));

@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {programmeAwards} from '../lib/education-awards.mjs';
+const a={id:'a',programme_id:'p',intake_year:2027,name:'Example award',eligibility:'Competitive',amount:null,currency:null,source_url:'https://example.org/funding',reviewed_on:'2026-12-13'};
+const today=new Date('2026-12-13T22:00:00Z');
+test('exact year and programme',()=>assert.equal(programmeAwards([a,{...a,id:'b',intake_year:2026},{...a,id:'c',programme_id:null},{...a,id:'d',intake_year:null}], 'p',2027,today).length,1));
+test('unknown funding amount remains null',()=>assert.equal(programmeAwards([a],'p',2027,today)[0].amount,null));
+test('numeric string with known currency',()=>assert.equal(programmeAwards([{...a,amount:'5000.00',currency:'GBP'}],'p',2027,today)[0].amount,5000));
+test('no false zero for malformed amounts',()=>{for(const amount of ['',false,'NaN',-1])assert.equal(programmeAwards([{...a,amount,currency:'GBP'}],'p',2027,today)[0].amount,null)});
+test('reject stale, future and unsafe URL records',()=>assert.equal(programmeAwards([{...a,reviewed_on:'2025-12-01'},{...a,reviewed_on:'2026-12-14'},{...a,source_url:'javascript:alert(1)'}],'p',2027,today).length,0));
+test('deduplicate award identifiers',()=>assert.equal(programmeAwards([a,a],'p',2027,today).length,1));
