@@ -1,8 +1,8 @@
 {
   "path": "/zh/services/graduate-job-search-visas/",
-  "titleZh": "高學歷求職簽證｜英國 HPI・荷蘭 Zoekjaar・日本 J-Find｜海外督導 OTC",
-  "summaryZh": "比較英國 HPI、荷蘭求職年及日本 J-Find 的學歷資格、停留期限、工作權利與申請準備。",
-  "updated": "2026-10-05",
+  "titleZh": "高學歷求職簽證｜英國 HPI・荷蘭 Zoekjaar・日本 J-Find・韓國 D-10｜海外督導 OTC",
+  "summaryZh": "比較英國 HPI、荷蘭求職年、日本 J-Find 及韓國 D-10 的學歷資格、停留期限、工作權利與申請準備。",
+  "updated": "2026-12-18",
   "routes": [
     [
       "英國 HPI",
@@ -24,6 +24,13 @@
       "年滿18歲，五年內取得指定大學的學士、碩士或博士等合資格學位；院校以官方清單為準。另須提供約20萬日圓存款及活動計劃等文件。",
       "可赴日求職或準備創業，並在指定活動範圍內從事有報酬活動。工作安排應按獲批活動及在留條件確認。",
       "通常先批六個月或一年，符合條件可在到期前申請延長，合計不超過兩年。長期受僱或創業須按實際活動安排適合的在留資格。"
+    ],
+    [
+      "韓國 D-10",
+      "每次最長一年，合計最長三年",
+      "29歲或以下、THE 或 QS 世界前200名大學學士以上畢業者，免 D-10-1 點數制及資金證明（2025年10月起）。其他海外畢業生按點數制：190分須達60分，三年內畢業於 THE 前200或 QS 前500可加20分，韓語能力（TOPIK）另可加分。",
+      "可在韓國求職，並按規定在同一公司實習最長一年；兼職須另申請許可。獲聘後須在上班前轉為 E-7 等工作簽證；前200名校29歲或以下畢業生申請 E-7 時，可免專業及經驗要求。",
+      "D-10 是過渡身份，不能直接轉永居。長期居留取決於 E-7 等工作簽證及之後的點數制 F-2 等路線；韓語程度對求職影響很大。"
     ]
   ],
   "sources": [
@@ -50,10 +57,18 @@
     [
       "日本出入國在留管理廳｜J-Find 指定大學與活動",
       "https://www.moj.go.jp/isa/applications/status/designatedactivities51.html"
+    ],
+    [
+      "韓國法務部出入國外國人政策本部｜2025年10月 D-10 及 E-7 優秀人才特例",
+      "https://www.immigration.go.kr/bbs/immigration/214/486421/download.do"
+    ],
+    [
+      "Study in Korea（韓國政府）｜外國留學生就業與 D-10 規定",
+      "https://www.studyinkorea.go.kr/popup/employment_regulations_full.jsp"
     ]
   ],
-  "shareImageZh": "/assets/social/graduate-job-search-visas-share-20261124.png",
-  "socialImageVersion": "v=20261124-us-style",
+  "shareImageZh": "/assets/social/graduate-job-search-visas-share-20261218.png",
+  "socialImageVersion": "v=20261218-us-style",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only"
