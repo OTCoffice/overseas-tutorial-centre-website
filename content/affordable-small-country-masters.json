@@ -34,11 +34,11 @@
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "updated": "2026-12-15",
-  "feeScope": "初評免費。西班牙公立大學一站式申請 ¥2,800；其他國家選校、材料、投遞及簽證材料如需委託，開始前書面列明內容、費用及時間。OTC 不包錄取、不保證簽證或居留。",
+  "updated": "2026-12-18",
+  "feeScope": "初步諮詢免費。專業申請代辦費為人民幣 2,800 元／5 所非佣金院校，已核實合作院校免代辦費。院校及第三方費用另計。",
   "thirdPartyCosts": "學費、申請費、語言考試、翻譯公證、簽證及居留費、保險、機票、房租押金及生活費由本人支付。",
   "outcomes": "錄取由各大學審核；簽證及居留由各國使館和移民局審批；畢業後居留按各國當時規定。",
-  "intro": "這是一個常見情況的案例：22 歲國內二本畢業，均分一般，雅思 6，不會小語種，也不指望獎學金，手上有 30 萬人民幣，想出國讀個碩士。英國、澳洲一年就要三四十萬，不現實；但歐洲公立大學學費很低，錢主要花在生活費上。奧地利公立大學非歐盟學生每學期學費約 €753，兩年連生活費約 25–27 萬；西班牙官方碩士一年制，一年約 13–16 萬，不會西語可以先讀一年語言；捷克用捷克語讀免學費，英語課程每年幾千歐，住小城兩年約 22–30 萬。三國讀書期間都能打工，畢業後都有求職居留。學費和資金門檻取自官方，生活費和總賬為估算，實際以學校報價和租房為準。",
+  "intro": "以本科畢業、雅思 6 分、沒有獎學金、總預算人民幣 30 萬元為例，奧地利和捷克按兩年估算，西班牙按一年估算。馬德里及瓦倫西亞的示例預算約 13–16 萬元。選擇安達盧西亞的公立碩士，科爾多瓦和格拉納達一年的學費與生活費合計約 7.38–8.34 萬元，另須預留雜費和旅費。",
   "cards": [
     [
       "路線總覽",
@@ -95,7 +95,7 @@
       "路線總覽",
       "三國對比",
       "三國",
-      "<p class=\"ap-top\"><span class=\"ap-uni\">三國對比 <i>Comparison</i></span><span class=\"ap-v tbd\">看語言</span></p><p class=\"ap-en\">Austria · Spain · Czechia</p><div class=\"ap-tags\"><span>奧地利 2 年</span><span>西班牙 1 年</span><span>捷克 2 年</span></div><div class=\"ap-g\"><b>總花費（估算）</b><dl><dt>奧地利</dt><dd class=ap-fee>約 25–28 萬／2 年</dd><dt>西班牙</dt><dd class=ap-fee>約 13–16 萬／1 年</dd><dt>捷克</dt><dd class=ap-fee>約 22–30 萬／2 年</dd></dl></div><div class=\"ap-g\"><b>授課</b><dl><dt>奧地利</dt><dd>英語碩士可選</dd><dt>西班牙</dt><dd class=ap-tbd>多為西語</dd><dt>捷克</dt><dd>英語收費、捷語免費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只會英語選奧地利或捷克；願意學西語，西班牙最省。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">三國對比 <i>Comparison</i></span><span class=\"ap-v tbd\">看語言</span></p><p class=\"ap-en\">Austria · Spain · Czechia</p><div class=\"ap-tags\"><span>奧地利 2 年</span><span>西班牙 1 年</span><span>捷克 2 年</span></div><div class=\"ap-g\"><b>總花費（估算）</b><dl><dt>奧地利</dt><dd class=ap-fee>約 25–28 萬／2 年</dd><dt>西班牙</dt><dd class=ap-fee>安達盧西亞約 7.38–8.34 萬／1 年</dd><dt>捷克</dt><dd class=ap-fee>約 22–30 萬／2 年</dd></dl></div><div class=\"ap-g\"><b>授課</b><dl><dt>奧地利</dt><dd>英語碩士可選</dd><dt>西班牙</dt><dd class=ap-tbd>多為西語</dd><dt>捷克</dt><dd>英語收費、捷語免費</dd></dl></div><p class=\"ap-hl\"><a href=\"#andalusia-tuition\">西班牙一年預算試算</a>（學費及生活費）</p>",
       {
         "chips": []
       }
@@ -211,14 +211,14 @@
       "西班牙",
       "學費",
       "西班牙",
-      "<p class=\"ap-top\"><span class=\"ap-uni\">公立碩士學費 <i>Tuition</i></span><span class=\"ap-v tbd\">按學分</span></p><p class=\"ap-en\">Official master · 60 ECTS</p><div class=\"ap-tags\"><span>一年 60 學分</span><span>按自治區定價</span><span>非歐盟另價</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>學制</dt><dd>官方碩士多為 1 年 60 學分</dd><dt>單價</dt><dd class=ap-tbd>各自治區公布，非歐盟常較高</dd></dl></div><div class=\"ap-g\"><b>估算</b><dl><dt>一年學費</dt><dd class=ap-fee>約 €3,000–7,000（估算）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學費按學分收，選定學校後按學校公布的單價算準確數字。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">公立碩士學費 <i>Tuition</i></span><span class=\"ap-v tbd\">按學分</span></p><p class=\"ap-en\">Official master · 60 ECTS</p><div class=\"ap-tags\"><span>一年 60 學分</span><span>按自治區定價</span><span>核對居民身分</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>學制</dt><dd>官方碩士多為 1 年 60 學分</dd><dt>單價</dt><dd class=ap-tbd>安達盧西亞首次註冊每學分 €13.68</dd></dl></div><div class=\"ap-g\"><b>估算</b><dl><dt>一年學費</dt><dd class=ap-fee>€820.80（2026/27 非執業資格類）</dd></dl></div><p class=\"ap-hl\"><a href=\"#andalusia-tuition\">兩座城市的生活費與學費試算</a></p>",
       {
         "chips": [],
         "primary": {
           "label": "官方說明",
-          "href": "https://www.uab.cat/web/enrolment/official-master-s-degrees-prices-1345747162186.html"
+          "href": "https://escuelaposgrado.ugr.es/masteres-oficiales/estudiantes/matricula/tasas-precios-publicos"
         },
-        "more": "<p>西班牙公立大學官方碩士按學分收費，單價由各自治區每年公布，非歐盟非居民學生在部分自治區單價較高；此處一年學費為按常見單價估算，以學校報價為準。</p><p class=\"cd-src\">來源：巴塞羅那自治大學官方碩士學費頁；核對日期 2026-12-07。以官方最新公布為準。</p>"
+        "more": "<p>格拉納達大學的非執業資格類官方碩士，首次註冊每學分 €13.68，第二次註冊同一學分則為 €27.35。另有學籍、學生證及發證費。其他自治區另訂收費。</p><p class=\"cd-src\">格拉納達大學收費表中文摘要，核對於 2026 年 12 月 18 日。</p>"
       }
     ],
     [
@@ -365,7 +365,7 @@
       "預算拆分",
       "西班牙賬",
       "西班牙",
-      "<p class=\"ap-top\"><span class=\"ap-uni\">一年總賬 <i>1-year budget</i></span><span class=\"ap-v ok\">約 15 萬</span></p><p class=\"ap-en\">Valencia / Madrid</p><div class=\"ap-tags\"><span>1 年</span><span>官方碩士</span><span>估算</span></div><div class=\"ap-g\"><b>學費</b><dl><dt>60 學分</dt><dd class=ap-fee>約 €3,000–7,000（估算）</dd></dl></div><div class=\"ap-g\"><b>生活</b><dl><dt>房租＋吃住</dt><dd>約 €900–1,100／月</dd><dt>合計</dt><dd class=ap-fee>約 €14,000–20,000（約 12–16 萬元）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀一年碩士很寬裕；加一年西語也大致在 30 萬內。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">馬德里及瓦倫西亞 <i>1-year budget</i></span><span class=\"ap-v ok\">約 15 萬</span></p><p class=\"ap-en\">Valencia / Madrid</p><div class=\"ap-tags\"><span>1 年</span><span>官方碩士</span><span>估算</span></div><div class=\"ap-g\"><b>學費</b><dl><dt>60 學分</dt><dd class=ap-fee>約 €3,000–7,000（估算）</dd></dl></div><div class=\"ap-g\"><b>生活</b><dl><dt>房租＋吃住</dt><dd>約 €900–1,100／月</dd><dt>合計</dt><dd class=ap-fee>約 €14,000–20,000（約 12–16 萬元）</dd></dl></div><p class=\"ap-hl\">需先修語言班，請另計學費和住宿。<a href=\"#andalusia-tuition\">比較安達盧西亞</a></p>",
       {
         "chips": [],
         "primary": {
@@ -531,7 +531,7 @@
       "服務問答",
       "OTC 幫啥",
       "三國",
-      "<p class=\"ap-top\"><span class=\"ap-uni\">服務範圍 <i>Services</i></span><span class=\"ap-v tbd\">先免費評估</span></p><p class=\"ap-en\">Planning · Documents · Applications</p><div class=\"ap-tags\"><span>免費初評</span><span>選校</span><span>材料投遞</span></div><div class=\"ap-g\"><b>可委託</b><dl><dt>初評</dt><dd class=ap-yes>免費</dd><dt>選校</dt><dd>三國對比、按預算排校</dd><dt>材料</dt><dd>簡歷、動機信、推薦信</dd><dt>申請</dt><dd>網申投遞、簽證材料</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>西班牙公立</dt><dd class=ap-fee>一站式申請 ¥2,800</dd><dt>其他</dt><dd class=ap-fee>開始前書面報價</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>把本科專業、成績和雅思發來，先免費看能投哪幾所。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">服務範圍 <i>Services</i></span><span class=\"ap-v tbd\">先免費評估</span></p><p class=\"ap-en\">Planning · Documents · Applications</p><div class=\"ap-tags\"><span>免費初評</span><span>選校</span><span>材料投遞</span></div><div class=\"ap-g\"><b>可委託</b><dl><dt>初評</dt><dd class=ap-yes>免費</dd><dt>選校</dt><dd>三國對比、按預算排校</dd><dt>材料</dt><dd>簡歷、動機信、推薦信</dd><dt>申請</dt><dd>網申投遞、簽證材料</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>專業代辦</dt><dd class=ap-fee>人民幣 2,800 元／5 所非佣金院校</dd><dt>已核實合作院校</dt><dd>免代辦費，第三方費用另計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>把本科專業、成績和雅思發來，先免費看能投哪幾所。</p>",
       {
         "chips": [],
         "primary": {
@@ -551,5 +551,5 @@
     ]
   ],
   "summaryZh": "留學案例：22 歲國內二本畢業，成績一般、雅思 6、沒有獎學金，預算 30 萬人民幣，對比奧地利兩年、西班牙一年、捷克兩年公立大學碩士的學費、資金證明、打工和畢業留下的條件。",
-  "andalusiaHtml": "<section id=\"andalusia-tuition\"><h2>安達盧西亞低學費</h2><p>2026/27格拉納達大學非執業資格型官方碩士首次註冊標準為每ECTS €13.68，60學分即€820.80，行政費、生活、保險及重修另計。非歐盟非居民須書面核對適用費率；並非西班牙全國統一價格，也非免試、保錄取或全獎。2027/28以新公告為準。</p><p><a href=\"https://escuelaposgrado.ugr.es/masteres-oficiales/estudiantes/titulos-certificados/solicitud/calendarios-precios-publicos\">格拉納達大學2026/27官方收費表</a> · <a href=\"https://www.juntadeandalucia.es/organismos/universidadindustriaenergiaeinnovacion/servicios/actualidad/noticias/detalle/681133.html\">安達盧西亞政府費率公告</a></p><p>行政費另計，例如開立學籍€59.10、學生證€5.70、學位證€176；以實際帳單為準。核對：2026-12-15。</p></section>"
+  "andalusiaHtml": "<section id=\"andalusia-tuition\" aria-labelledby=\"an-heading\">\n<h2 id=\"an-heading\">西班牙安達盧西亞｜一年制公立碩士</h2>\n<p><strong>人民幣 8 萬元讀一年，生活費每月要控制在約 €765 以內。</strong>按 €1 兌人民幣 8 元試算，這筆錢只計學費和 12 個月的生活費。若每月花 €750，全年約 78,566 元，餘下約 1,434 元還要應付其他開支。</p>\n<p>2026/27 學年，安達盧西亞公立大學的非執業資格類官方碩士（Máster Universitario no habilitante）首次註冊每學分 €13.68。修讀 60 ECTS 的學費為 <strong>€820.80</strong>，按 7.8 匯率約為人民幣 6,400 元，按 8.0 則約為 6,566 元。若你並非歐洲經濟區或瑞士公民，也沒有西班牙居民身分，校方可按<a href=\"https://www.juntadeandalucia.es/boja/2023/84/74\">自治區規定</a>調整學分費，申請前請向校方確認，2027/28 學費以新學年公告為準。</p>\n<table aria-label=\"學費及十二個月生活費，以一歐元兌人民幣八元試算\">\n<thead><tr><th scope=\"col\">城市</th><th scope=\"col\">每月生活費<br>含房租</th><th scope=\"col\">學費及生活費<br>全年人民幣</th></tr></thead>\n<tbody><tr><th scope=\"row\">科爾多瓦</th><td>€700–800</td><td>約 7.38–8.34 萬元</td></tr><tr><th scope=\"row\">格拉納達</th><td>約 €800</td><td>約 8.34 萬元</td></tr></tbody>\n</table>\n<p>科爾多瓦大學的估算包括住宿、餐飲、書本及交通。格拉納達大學列出的合租房租每月約 €300–400，水電另付。用上表估算時，房租只算一次。</p>\n<p>以格拉納達大學為例，另有開立學籍 €59.10、學生證 €5.70 及申領學位證 €176。機票、簽證、保險、文件翻譯與認證、語言班及重修費另計。租屋押金也要預留。若預算為人民幣 10 萬元，每月花 €800，扣除學費和生活費後約餘 16,634 元。</p>\n<details class=\"an-calc\"><summary>按自己的房租、生活費和匯率試算</summary>\n<div class=\"an-fields\">\n<label>每月房租（€）<input type=\"number\" inputmode=\"decimal\" min=\"0\" step=\"any\" value=\"350\" required></label>\n<label>每月其他生活費（€）<input type=\"number\" inputmode=\"decimal\" min=\"0\" step=\"any\" value=\"400\" required></label>\n<label>全年其他費用，如機票、雜費（€）<input type=\"number\" inputmode=\"decimal\" min=\"0\" step=\"any\" value=\"0\" required></label>\n<label>每歐元兌人民幣<input type=\"number\" inputmode=\"decimal\" min=\"0.0001\" step=\"any\" value=\"8\" required></label>\n</div>\n<output aria-live=\"polite\"></output>\n<small>學費固定為 €820.80，生活費按 12 個月計。其他費用預設為零，請自行填入。</small>\n</details>\n<h3>課程與申請</h3>\n<p>先在<a href=\"https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/?q=masteres&amp;d=mo_catalogo_top.php\">安達盧西亞官方碩士目錄</a>查學位全名、學分和本科背景要求。公私立是辦學性質，學位類別要另查。私立大學也可開辦官方碩士，校方自設的進修課程則另行定價。</p>\n<p>不會西語，可看<a href=\"/zh/countries/spain/#ugr-economics\">格拉納達大學全英語經濟學</a>。有西語 B2 和英語 B1，可按本科背景比較<a href=\"/zh/countries/spain/#uco-health\">科爾多瓦大學健康科學研究</a>與<a href=\"/zh/countries/spain/#ugr-east-asia\">格拉納達大學東亞研究</a>。三項均為一年面授、60 ECTS。</p>\n<p><strong>2027/28 學年外籍生首輪申請為 2027 年 1 月 13 至 29 日。</strong>先查目標課程是否提供首輪名額，並確認能否在 1 月 29 日前符合原學位證書申領或同等手續的要求。2 月 19 日公布首批結果，2 月 19 至 23 日按結果辦理留位、預繳或確認候補。</p>\n<p class=\"an-links\"><a href=\"https://www.juntadeandalucia.es/transformacioneconomicaindustriaconocimientoyuniversidades/sguit/?d=mo_calendario.php&amp;q=masteres\">招生時間表</a> · <a href=\"https://www.juntadeandalucia.es/economiaconocimientoempresasyuniversidad/sguit/PresentacionSolicitudesMaster/public/\">統一申請平台</a> · <a href=\"/zh/countries/spain/#ugr-economics\">三項碩士的入學要求</a></p>\n<p class=\"an-links\">費用資料核對於 2026 年 12 月 18 日　<a href=\"https://www.juntadeandalucia.es/presidencia/portavoz/educacion/218031/Tasas/matriculauniversitaria/precios/bonificacion/estudio/consejeriadeuniversidad/industria/energiaeinnovacion\">自治區費率</a> · <a href=\"https://escuelaposgrado.ugr.es/masteres-oficiales/estudiantes/matricula/tasas-precios-publicos\">格拉納達大學收費表</a> · <a href=\"https://www.uco.es/internacional/extranjeros/images/documentos/2026/FactsheetErasmusKA131-171-2026EN.pdf#page=3\">科爾多瓦生活費（第 3 頁）</a> · <a href=\"https://internacional.ugr.es/sites/vicerrectorados_files/vic_internacionalizacion2/public/inline-files/International%20STS%20guide_ENG_1.pdf#page=8\">格拉納達生活費（第 8 頁）</a></p>\n</section>"
 }
