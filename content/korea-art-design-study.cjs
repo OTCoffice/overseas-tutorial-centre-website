@@ -14,7 +14,7 @@ const hero=`<section class="page-hero services-hero" data-hero-refined="true" ar
 const hongik=`<h4>產業設計碩士</h4><p>弘益大學的一般大學院和產業美術大學院都有產業設計方向。查簡章時先對照大學院的韓文名稱，再查該學期外國人招生名額與作品集格式。</p><p><a href="https://www.hongik.ac.kr/kr/education/notice-grad-department.do?articleNo=155999&amp;mode=view">一般大學院專業公告</a> · <a href="https://g-industrialarts.hongik.ac.kr/g-industrialarts/0102.do">產業美術大學院介紹</a></p><small>弘益大學官網 · 2026 年 12 月 13 日核對</small>`;
 const cards=d.cards.filter(c=>c.mini).map(c=>({
  id:c.id,tab:c.tab,group:c.group,region:c.loc,title:c.zh,badge:c.tab==='arts'?'藝術與實務':'設計學系',
- desc:c.prog+'<br>'+c.req,noteLabel:'學費',note:c.fee,
+ desc:`<p class="kad-en">${c.en}</p>${/^QS/.test(c.tag||'')?`<p class="kad-qs">${c.tag}</p>`:`<p class="kad-qs kad-qs-alt">${c.tag}</p>`}`+c.prog+'<br>'+c.req,noteLabel:'學費',note:c.fee,
  more:`<p>${c.en} · ${c.loc}</p><p>${c.prog}</p>${c.id==='kad-hongik'?hongik:''}<h4>申請參考</h4><p>${c.req}</p><p>學費　${c.fee}</p><p>${c.tag||''}</p><small>資料整理於 2026 年 12 月 11 日。請按學位、校區和入學學期查閱該校最新簡章，第三方估算只供預算參考。</small>`,
  primary:{label:'官方說明',href:c.href},secondary:{label:'立即諮詢',href:wa+encodeURIComponent('你好，我想諮詢韓國設計留學・'+c.zh)}
 }));
@@ -54,4 +54,4 @@ html:root:root body:is(body,#otc-compact-layout).kad .cd :is(.cd-card,.cd-sec)[s
 .kad .kad-info :is(th,td){padding:6px;border:1px solid #dfd9cb;text-align:left}
 @media(max-width:600px){.kad .cd{padding-inline:12px}.kad .cd .cd-bar{gap:5px}.kad .cd .cd-tab{font-size:12px;padding:5px 10px}.kad .cd .cd-grid{gap:10px}}
 </style>`;
-module.exports=()=>heroFacts(pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',bodyClass:'professional-page kad',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+STEP_CSS+dir}).replace('</head>',css+require('./card-page-styles.cjs').graybar+'</head>'),facts);
+module.exports=()=>heroFacts(pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',bodyClass:'professional-page kad',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:1200,imageHeight:600,imageAlt:a.name,body:hero+STEP_CSS+dir}).replace('</head>',css+require('./card-page-styles.cjs').graybar+'<style id="kad-en-qs">html:root body.kad:is(body,#otc-compact-layout) .cd .kad-en{font-family:Georgia,serif!important;font-size:11px!important;color:#74333a!important;margin:0 0 3px!important;line-height:1.35!important}html:root body.kad:is(body,#otc-compact-layout) .cd .kad-qs{display:table!important;background:#74333a!important;color:#fff!important;font-size:10.5px!important;font-weight:600!important;padding:1px 6px!important;border-radius:3px!important;margin:0 0 5px!important}html:root body.kad:is(body,#otc-compact-layout) .cd .kad-qs-alt{background:#ae9340!important}</style></head>'),facts);
