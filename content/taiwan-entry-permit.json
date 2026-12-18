@@ -1,0 +1,377 @@
+{
+ "route": "/zh/services/taiwan-entry-permit/",
+ "file": "zh/services/taiwan-entry-permit/index.html",
+ "slug": "taiwan-entry-permit",
+ "titleZh": "赴臺證件｜海外陸生（美國 F1 等）申請入臺證觀光：資格、文件、規費、審核時間｜海外督導 OTC",
+ "summaryZh": "在國外讀書的大陸學生怎樣申請赴臺觀光入出境許可證：誰可以辦、要交什麼、規費新臺幣 600／1,000 元、5 個工作天、每次停留 15 天，附移民署官方須知。",
+ "shareImageZh": "/assets/social/taiwan-entry-permit-share-20261218.png",
+ "socialImageVersion": "v=20261218-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "赴臺證件",
+ "checked": "2026-12-18",
+ "directory": {
+  "title": "申請須知",
+  "subtitle": "旅居國外或港澳的大陸地區人民線上申請來臺觀光：資格、文件、費用、時間與步驟；每張卡附移民署官方須知及中文摘要。",
+  "searchPlaceholder": "資格、文件、費用",
+  "tipLabel": "先看資格",
+  "tip": "在國外讀書的陸生（如美國 F1）屬可申請類別：學生證或 3 個月內在學證明＋F1 簽證，網上申請，5 個工作天。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "who",
+    "label": "誰可申請"
+   },
+   {
+    "id": "docs",
+    "label": "文件費用"
+   },
+   {
+    "id": "steps",
+    "label": "申請步驟"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "who",
+    "label": "申請資格",
+    "desc": "留學生、永居、依親、旅居工作、隨行家屬、未成年",
+    "heroNote": "留學生可辦",
+    "anchor": "sec-who"
+   },
+   {
+    "id": "docs",
+    "label": "文件費用",
+    "desc": "護照、照片、在學證明、規費、時間、停留、效期、機票",
+    "heroNote": "NT$600 起",
+    "anchor": "sec-docs"
+   },
+   {
+    "id": "steps",
+    "label": "申請步驟",
+    "desc": "線上登錄、核准付款、紙本申請、入國登記",
+    "heroNote": "全程網上",
+    "anchor": "sec-steps"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "OTC 臺灣相關服務",
+    "heroNote": "碩士、交換、冬校",
+    "anchor": "sec-svc"
+   }
+  ],
+  "footer": "<p>以上整理自內政部移民署「大陸地區人民旅居國外或香港澳門申請來臺從事觀光活動須知」，以官方最新公布為準。核對：2026-12-18。申請由本人在移民署系統提交；OTC 可免費幫忙核對材料。</p>",
+  "cards": [
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "who-stu",
+    "region": "臺灣",
+    "title": "留學生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請資格 <i>Students abroad</i></span><span class=\"ap-v ok\">可申請</span></p><p class=\"ap-en\">Mainland students studying abroad</p><div class=\"ap-tags\"><span>在國外讀書</span><span>美國 F1 可</span><span>香港澳門亦可</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>身分</dt><dd class=\"ap-yes\">赴國外或港澳留學的大陸地區人民</dd><dt>證明</dt><dd class=\"ap-fee\">有效學生證或 3 個月內在學證明</dd><dt>簽證</dt><dd>當地再入國簽證（如美國 F1）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在美國讀書拿 F1 的大陸學生，屬第一類，可以自己網上申請。</p>",
+    "more": "<h4>資格</h4><p>須知列明第一類申請人是「赴國外或香港、澳門留學者」。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "who-pr",
+    "region": "臺灣",
+    "title": "永居者",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請資格 <i>Permanent residents</i></span><span class=\"ap-v ok\">可申請</span></p><p class=\"ap-en\">Mainland citizens with PR abroad</p><div class=\"ap-tags\"><span>綠卡</span><span>港澳永居</span><span>當地永居</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>身分</dt><dd class=\"ap-yes\">在國外或港澳取得當地永久居留權</dd><dt>證明</dt><dd>當地永久居留權證明；港澳交永久性居民身分證或效期 6 個月以上護照</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>拿到外國綠卡或港澳永居的，也屬可申請類別。</p>",
+    "more": "<h4>文件</h4><p>國外永居交永居證明；港澳永居交永久性居民身分證，或尚餘 6 個月以上效期的港澳護照。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "who-dep",
+    "region": "臺灣",
+    "title": "依親居留",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請資格 <i>Dependant residence</i></span><span class=\"ap-v tbd\">要存款</span></p><p class=\"ap-en\">Dependant residence abroad + deposit</p><div class=\"ap-tags\"><span>依親身分</span><span>NT$10 萬存款</span><span>存滿一個月</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>身分</dt><dd class=\"ap-tbd\">在國外或港澳取得依親居留權</dd><dt>存款</dt><dd class=\"ap-fee\">等值新臺幣 10 萬元以上，存款期間一個月以上</dd><dt>證明</dt><dd>一個月內開立的存款證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>靠家人依親居留的，要多交一份存滿一個月的存款證明。</p>",
+    "more": "<h4>文件</h4><p>現住地依親居留權證明，加最近一個月內金融機構開立的等值新臺幣 10 萬元以上存款證明，存款須滿一個月。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36086\" target=\"_blank\" rel=\"noopener\">移民署：紙本申請須知（列明存款要求）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36086"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "who-work",
+    "region": "臺灣",
+    "title": "旅居工作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請資格 <i>Working abroad 1 year+</i></span><span class=\"ap-v ok\">可申請</span></p><p class=\"ap-en\">Living abroad 1+ year with work proof</p><div class=\"ap-tags\"><span>旅居一年</span><span>工作證明</span><span>港澳亦可</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>身分</dt><dd class=\"ap-yes\">在國外或港澳旅居一年以上</dd><dt>證明</dt><dd>當地工作證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在國外工作滿一年、有工作證明的，也可以申請。</p>",
+    "more": "<h4>資格</h4><p>須知第四類：旅居國外或港澳一年以上，且領有工作證明者。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "who-fam",
+    "region": "臺灣",
+    "title": "隨行家屬",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請資格 <i>Accompanying family</i></span><span class=\"ap-v ok\">可申請</span></p><p class=\"ap-en\">Spouse or relatives accompanying</p><div class=\"ap-tags\"><span>配偶</span><span>二親等</span><span>須隨行旅居</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>身分</dt><dd class=\"ap-yes\">上述四類人員的大陸配偶或二親等內血親</dd><dt>條件</dt><dd>須隨行旅居國外或港澳</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>留學生的配偶或父母，如果一起旅居國外，也可以一起申請。</p>",
+    "more": "<h4>資格</h4><p>須知第五類：前四款人員的大陸地區配偶或二親等內血親，隨行旅居國外或港澳者。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "who-minor",
+    "region": "臺灣",
+    "title": "未成年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請資格 <i>Minors</i></span><span class=\"ap-v tbd\">加交文件</span></p><p class=\"ap-en\">Minors without guardian</p><div class=\"ap-tags\"><span>未滿 18</span><span>家長同意書</span><span>關係證明</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>情況</dt><dd class=\"ap-tbd\">未成年且無法定代理人或監護人陪同來臺</dd><dt>文件</dt><dd>法定代理人同意書＋親屬關係證明（如出生證明、親屬關係公證書）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>未成年自己去，要多交家長同意書和親屬關係證明。</p>",
+    "more": "<h4>文件</h4><p>法定代理人同意書及親屬關係證明，或監護人同意書及監護證明文件。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-pp",
+    "region": "臺灣",
+    "title": "旅行證件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">文件 <i>Travel document</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Passport 6 months+</p><div class=\"ap-tags\"><span>大陸護照</span><span>6 個月以上</span><span>外籍另附證明</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>證件</dt><dd class=\"ap-yes\">大陸護照效期 6 個月以上，或港澳非永久性旅行證件</dd><dt>外籍</dt><dd>另有外國籍但仍具大陸身分者，附外國籍證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>護照剩不到半年先換護照再申請。</p>",
+    "more": "<h4>證件</h4><p>效期 6 個月以上的大陸地區旅行證件或港澳非永久性旅行證件。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-photo",
+    "region": "臺灣",
+    "title": "證件照片",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">文件 <i>Photo</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">2-inch colour photo</p><div class=\"ap-tags\"><span>2 吋彩色</span><span>白底</span><span>2 年內</span></div><div class=\"ap-g\"><b>規格</b><dl><dt>尺寸</dt><dd class=\"ap-fee\">4.5 × 3.5 公分，頭頂到下巴 3.2–3.6 公分</dd><dt>要求</dt><dd>2 年內、白底、脫帽、不戴有色眼鏡、不可修圖或合成</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>美國證件照尺寸不同，要另照臺灣規格。</p>",
+    "more": "<h4>規格</h4><p>最近 2 年內 2 吋彩色照，白色背景、脫帽、不戴有色眼鏡，不得修改或合成。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-stu",
+    "region": "臺灣",
+    "title": "在學證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">文件 <i>Enrolment proof</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Student status + re-entry visa</p><div class=\"ap-tags\"><span>學生證</span><span>在學證明</span><span>F1 簽證頁</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>學籍</dt><dd class=\"ap-yes\">有效學生證，或最近 3 個月內開立的在學證明</dd><dt>簽證</dt><dd>再入國簽證（美國讀書即 F1 簽證）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學生證過期就向學校開在學證明，要 3 個月內的。</p>",
+    "more": "<h4>要求</h4><p>大陸地區人民赴國外留學者：目前就讀學校的有效學生證或最近三個月內開立的在學證明，及再入國簽證。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-fee",
+    "region": "臺灣",
+    "title": "規費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Fees</i></span><span class=\"ap-v ok\">網上刷卡</span></p><p class=\"ap-en\">Permit fees (NT$)</p><div class=\"ap-tags\"><span>單次 600</span><span>多次 1,000</span><span>核准後付</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>單次證</dt><dd class=\"ap-fee\">新臺幣 600 元</dd><dt>逐次加簽</dt><dd class=\"ap-fee\">新臺幣 600 元</dd><dt>一年多次證</dt><dd class=\"ap-fee\">新臺幣 1,000 元</dd><dt>付款</dt><dd>核准後在線上系統刷信用卡</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>一年多次證只比單次貴 400 元台幣，常去的話劃算。</p>",
+    "more": "<h4>規費</h4><p>單次入出境許可證 NT$600；逐次加簽 NT$600；一年多次入出境許可證 NT$1,000。核准後於線上系統以信用卡繳費。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-time",
+    "region": "臺灣",
+    "title": "審核時間",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">時間 <i>Processing time</i></span><span class=\"ap-v ok\">5 個工作天</span></p><p class=\"ap-en\">Processing time</p><div class=\"ap-tags\"><span>5 個工作天</span><span>不含補件</span><span>提早申請</span></div><div class=\"ap-g\"><b>說明</b><dl><dt>時間</dt><dd class=\"ap-fee\">受理翌日起 5 個工作天</dd><dt>不計</dt><dd>其他機關審查及補件時間</dd><dt>補件</dt><dd class=\"ap-no\">通知後一個月內補齊，否則駁回</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>至少提前兩三個星期申請，留時間補件。</p>",
+    "more": "<h4>時間</h4><p>自受理翌日起 5 個工作天，不含會同其他機關審查及補件時間；須補件者，應於通知後一個月內補正，逾期駁回。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-stay",
+    "region": "臺灣",
+    "title": "停留天數",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">時間 <i>Length of stay</i></span><span class=\"ap-v ok\">每次 15 天</span></p><p class=\"ap-en\">Stay per entry</p><div class=\"ap-tags\"><span>每次 15 天</span><span>每年 120 天</span><span>不可延期</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>每次</dt><dd class=\"ap-fee\">最多 15 天</dd><dt>全年</dt><dd class=\"ap-fee\">合計不超過 120 天</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>觀光每次最多玩 15 天，排行程別超過。</p>",
+    "more": "<h4>停留</h4><p>每次停留期間最長 15 天，每年總停留不得逾 120 天。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-valid",
+    "region": "臺灣",
+    "title": "證件效期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">時間 <i>Permit validity</i></span><span class=\"ap-v tbd\">分單次多次</span></p><p class=\"ap-en\">Permit validity</p><div class=\"ap-tags\"><span>單次 3 個月</span><span>多次 1 年</span><span>不得延期</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>單次證</dt><dd class=\"ap-fee\">核發後 3 個月內有效</dd><dt>一年多次</dt><dd class=\"ap-fee\">效期 1 年</dd><dt>限制</dt><dd class=\"ap-tbd\">居留證明剩不到一年，只發單次證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>F1 剩不到一年的話，只能拿單次證。</p>",
+    "more": "<h4>效期</h4><p>單次證自核發日起 3 個月；一年多次證 1 年；均不得延期。逐次加簽 3 個月內有效，但不超過許可證效期。居住地證明效期不足一年者，核發單次證。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "doc-ticket",
+    "region": "臺灣",
+    "title": "回程機票",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">文件 <i>Return ticket</i></span><span class=\"ap-v ok\">入境要有</span></p><p class=\"ap-en\">Return or onward ticket</p><div class=\"ap-tags\"><span>確認機票</span><span>回美國</span><span>或續程</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>機票</dt><dd class=\"ap-yes\">出境日期已確認的回程或續程機票</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>訂好從臺灣回美國（或去下一站）的機票再出發。</p>",
+    "more": "<h4>要求</h4><p>須持有確定出境日期的回程或續程機票。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "steps",
+    "tab": "steps",
+    "id": "st-online",
+    "region": "臺灣",
+    "title": "線上登錄",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">步驟一 <i>Online system</i></span><span class=\"ap-v ok\">免列印</span></p><p class=\"ap-en\">Register in NIA online system</p><div class=\"ap-tags\"><span>境外人士系統</span><span>登錄資料</span><span>上傳文件</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>平台</dt><dd class=\"ap-yes\">移民署「境外人士線上申辦系統」</dd><dt>申請書</dt><dd>線上登錄，免列印紙本</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>美國有移民署駐外據點，用網上申請就行。</p>",
+    "more": "<h4>適用</h4><p>旅居地屬移民署設有駐外服務據點的領務轄區，以線上方式向駐外館處申請。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://coa.immigration.gov.tw/coa-frontend/overseas-foreign-china\" target=\"_blank\" rel=\"noopener\">境外人士線上申辦系統</a></li><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">線上申請須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://coa.immigration.gov.tw/coa-frontend/overseas-foreign-china"
+    }
+   },
+   {
+    "group": "steps",
+    "tab": "steps",
+    "id": "st-pay",
+    "region": "臺灣",
+    "title": "核准付款",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">步驟二 <i>Pay after approval</i></span><span class=\"ap-v ok\">信用卡</span></p><p class=\"ap-en\">Pay online after approval</p><div class=\"ap-tags\"><span>等審核</span><span>刷卡</span><span>取證</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>審核</dt><dd>5 個工作天，可能要補件</dd><dt>付款</dt><dd class=\"ap-fee\">核准後線上刷信用卡繳規費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>批了再付錢，被駁回不用付。</p>",
+    "more": "<h4>流程</h4><p>線上提交 → 審核（可能通知補件）→ 核准後線上刷卡繳費。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/\" target=\"_blank\" rel=\"noopener\">移民署：旅居國外線上申請來臺觀光須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36084/"
+    }
+   },
+   {
+    "group": "steps",
+    "tab": "steps",
+    "id": "st-paper",
+    "region": "臺灣",
+    "title": "紙本申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">另一方式 <i>Paper application</i></span><span class=\"ap-v tbd\">無據點地區</span></p><p class=\"ap-en\">Paper application at counter</p><div class=\"ap-tags\"><span>臨櫃</span><span>駐外館處</span><span>核轉審核</span></div><div class=\"ap-g\"><b>適用</b><dl><dt>地區</dt><dd class=\"ap-tbd\">移民署未設駐外服務據點的領務轄區</dd><dt>方式</dt><dd>到駐外使領館、代表處臨櫃，由館處核轉移民署</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>住在沒有駐外據點的國家才用紙本。</p>",
+    "more": "<h4>適用</h4><p>旅居地屬移民署未設駐外服務據點的領務轄區者，以紙本方式至駐外館處臨櫃申請。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36086\" target=\"_blank\" rel=\"noopener\">紙本申請須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36086"
+    }
+   },
+   {
+    "group": "steps",
+    "tab": "steps",
+    "id": "st-twac",
+    "region": "臺灣",
+    "title": "入境登記",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">步驟三 <i>Arrival card</i></span><span class=\"ap-v ok\">落地前填</span></p><p class=\"ap-en\">Taiwan Arrival Card</p><div class=\"ap-tags\"><span>入國登記表</span><span>網上填</span><span>入境用</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>表格</dt><dd>入國登記表（TWAC），可網上填寫</dd><dt>時間</dt><dd>入境前填好，節省排隊</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>出發前在網上把入國登記表填好。</p>",
+    "more": "<h4>說明</h4><p>移民署網站設有 TWAC 入國登記表專區。</p><p class=\"cd-source\">移民署官方須知的中文整理，核對：2026-12-18。</p><ul><li><a href=\"https://www.immigration.gov.tw/\" target=\"_blank\" rel=\"noopener\">移民署首頁（TWAC 專區）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.gov.tw/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-ma",
+    "region": "OTC 服務",
+    "badge": "臺灣",
+    "title": "臺灣碩士",
+    "chips": [
+     "臺灣"
+    ],
+    "desc": "陸生在國外讀完本科，申請臺灣碩士的路線與院校。",
+    "more": "<h4>內容</h4><p>陸生在國外讀完本科，申請臺灣碩士的路線與院校。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/taiwan-masters/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-ex",
+    "region": "OTC 服務",
+    "badge": "臺灣",
+    "title": "臺灣交換",
+    "chips": [
+     "臺灣"
+    ],
+    "desc": "海外大學生到臺灣交換一學期的申請協助。",
+    "more": "<h4>內容</h4><p>海外大學生到臺灣交換一學期的申請協助。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/taiwan-exchange-support/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-ws",
+    "region": "OTC 服務",
+    "badge": "臺灣",
+    "title": "臺灣冬校",
+    "chips": [
+     "臺灣"
+    ],
+    "desc": "臺灣大學寒暑期課程，短期遊學。",
+    "more": "<h4>內容</h4><p>臺灣大學寒暑期課程，短期遊學。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/summer-school-alliance/taiwan/"
+    }
+   }
+  ]
+ },
+ "path": "/zh/services/taiwan-entry-permit/"
+}
