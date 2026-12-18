@@ -1,0 +1,683 @@
+{
+ "route": "/zh/services/visiting-fellowships/",
+ "file": "zh/services/visiting-fellowships/index.html",
+ "slug": "visiting-fellowships",
+ "titleZh": "訪學資助｜2027 牛津、劍橋、哈佛、史丹福等國際訪學計劃：津貼、對象與截止日｜海外督導 OTC",
+ "summaryZh": "34 個 2027/28 國際訪學及研究資助計劃：牛津、劍橋、LSE、哈佛、史丹福、紐大、洪堡、JSPS 等，列明津貼、期間、申請對象與截止日。",
+ "shareImageZh": "/assets/social/visiting-fellowships-share-20261218.png",
+ "socialImageVersion": "v=20261218-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "訪學資助",
+ "checked": "2026-12-18",
+ "directory": {
+  "title": "訪學計劃",
+  "subtitle": "精選 34 個國際訪學及研究資助計劃（非完整名單），按截止日整理；資料整理自學術資訊帳號 Every Author 的帖子並附官方連結，以官方最新公告為準。",
+  "searchPlaceholder": "院校、學科、資助",
+  "tipLabel": "先看截止",
+  "tip": "1 月截止最多：哈佛國際 1 月 6 日、牛津聖約翰 1 月 15 日、紐大法學 1 月 15 日；博士生可看伯明翰 CHASM、利瑪竇所、費城圖書。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "uk",
+    "label": "英國訪學"
+   },
+   {
+    "id": "us",
+    "label": "美國訪學"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲日本"
+   },
+   {
+    "id": "closed",
+    "label": "已截止"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "uk",
+    "label": "英國",
+    "desc": "牛津、劍橋、LSE、伯明翰、約克、愛丁堡、格拉斯哥、皇家學會",
+    "heroNote": "牛劍食宿全包",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "us",
+    "label": "美國",
+    "desc": "哈佛、史丹福、紐大、芝大、密大、愛荷華、博物館及圖書館",
+    "heroNote": "最高 US$75,000",
+    "anchor": "sec-us"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲日本",
+    "desc": "洪堡、IIASA、NIAS、JSPS",
+    "heroNote": "洪堡每月 €3,000 起",
+    "anchor": "sec-eu"
+   },
+   {
+    "id": "closed",
+    "label": "已截止",
+    "desc": "本輪已截止，明年同期留意",
+    "heroNote": "明年再申",
+    "anchor": "sec-closed"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點",
+    "desc": "資助類型、導師、材料、時間",
+    "heroNote": "先找導師",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "OTC 訪學及博士服務",
+    "heroNote": "訪學、博士",
+    "anchor": "sec-svc"
+   }
+  ],
+  "footer": "<p>資料整理自學術資訊帳號 Every Author（@everyauthorpub）的 Threads 帖子，每項附官方連結；金額、資格及截止時間以各機構最新公告為準。核對：2026-12-18。</p>",
+  "cards": [
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "ox-sjc",
+    "region": "英國",
+    "title": "牛津暑訪",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">牛津大學聖約翰學院 <i>St John's College, Oxford</i></span><span class=\"ap-v tbd\">食宿全包</span></p><p class=\"ap-en\">Visiting Scholars 2027</p><div class=\"ap-tags\"><span>最多 6 名</span><span>最長 6 週</span><span>博德利圖書館</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">提供住宿及膳食</dd><dt>期間</dt><dd>2027 年 7 月 15 日至 9 月 15 日內，最長 6 週</dd><dt>對象</dt><dd>其他大學及研究機構的資深學者</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 15 日 17:00（英國）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>暑假去牛津用圖書館，食宿全包，適合資深學者。</p>",
+    "more": "<h4>要點</h4><p>資助：提供住宿及膳食。期間：2027 年 7 月 15 日至 9 月 15 日內，最長 6 週。對象：其他大學及研究機構的資深學者。截止：2027 年 1 月 15 日 17:00（英國）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.sjc.ox.ac.uk/discover/vacancies/visiting-scholars-2027/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sjc.ox.ac.uk/discover/vacancies/visiting-scholars-2027/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "ox-bal",
+    "region": "英國",
+    "title": "牛津貝里",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">牛津大學貝里奧爾學院 <i>Balliol College, Oxford</i></span><span class=\"ap-v tbd\">補助 £1,000</span></p><p class=\"ap-en\">Oliver Smithies Visiting Research Fellowships 2027/28</p><div class=\"ap-tags\"><span>英國以外</span><span>兩場講座</span><span>學期駐校</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">開支補助 £1,000（非全額生活津貼）</dd><dt>期間</dt><dd>學期期間居於牛津</dd><dt>對象</dt><dd>具國際學術聲譽的成熟研究人員（英國以外）</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 15 日 17:00（英國）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要辦兩場公開講座，適合有學術休假的資深學者。</p>",
+    "more": "<h4>要點</h4><p>資助：開支補助 £1,000（非全額生活津貼）。期間：學期期間居於牛津。對象：具國際學術聲譽的成熟研究人員（英國以外）。截止：2027 年 1 月 15 日 17:00（英國）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.balliol.ox.ac.uk/balliol-people/vacancies/2026/november/oliver-smithies-visiting-research-fellowships-2027-2028\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.balliol.ox.ac.uk/balliol-people/vacancies/2026/november/oliver-smithies-visiting-research-fellowships-2027-2028"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "ox-cis",
+    "region": "英國",
+    "title": "牛津伊研",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">牛津伊斯蘭研究中心 <i>Oxford Centre for Islamic Studies</i></span><span class=\"ap-v ok\">£7,500 起</span></p><p class=\"ap-en\">Visiting (Research) Fellowships 2027/28</p><div class=\"ap-tags\"><span>5 個名額</span><span>亞非博後</span><span>不限宗教</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">資深 3 名 £10,000；博後 2 名 £7,500（亞洲、非洲）</dd><dt>期間</dt><dd>2027 年 10 月至 2028 年 6 月</dd><dt>對象</dt><dd>資深學者；亞非國家博士後或同等資歷</dd><dt>截止</dt><dd class=\"ap-tbd\">資深 2027 年 1 月 11 日；博後 1 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究歷史、法律、伊斯蘭金融的，不一定要做宗教研究。</p>",
+    "more": "<h4>要點</h4><p>資助：資深 3 名 £10,000；博後 2 名 £7,500（亞洲、非洲）。期間：2027 年 10 月至 2028 年 6 月。對象：資深學者；亞非國家博士後或同等資歷。截止：資深 2027 年 1 月 11 日；博後 1 月 15 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.oxcis.ac.uk/visiting-fellowships\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.oxcis.ac.uk/visiting-fellowships"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "ox-ai",
+    "region": "英國",
+    "title": "AI倫理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">牛津大學人工智能倫理研究所 <i>Institute for Ethics in AI, Oxford</i></span><span class=\"ap-v ok\">機票住宿</span></p><p class=\"ap-en\">Visiting Fellowships 2027–28</p><div class=\"ap-tags\"><span>8 週</span><span>經濟艙機票</span><span>£500 津貼</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">最多 9 週住宿、經濟艙機票、£500 學術交流津貼</dd><dt>期間</dt><dd>8 週</dd><dt>對象</dt><dd>博士學位滿 5 年、研究人工智能倫理的資深學者</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 26 日 01:00（香港）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>做 AI 倫理的資深學者，機票住宿都包。</p>",
+    "more": "<h4>要點</h4><p>資助：最多 9 週住宿、經濟艙機票、£500 學術交流津貼。期間：8 週。對象：博士學位滿 5 年、研究人工智能倫理的資深學者。截止：2027 年 1 月 26 日 01:00（香港）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.oxford-aiethics.ox.ac.uk/news/applications-open-visiting-fellowships-2027-28\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.oxford-aiethics.ox.ac.uk/news/applications-open-visiting-fellowships-2027-28"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "cam-ccc",
+    "region": "英國",
+    "title": "劍橋聖體",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">劍橋大學聖體學院 <i>Corpus Christi College, Cambridge</i></span><span class=\"ap-v tbd\">食宿</span></p><p class=\"ap-en\">Visiting Fellowships for early-career academics 2027/28</p><div class=\"ap-tags\"><span>2 個名額</span><span>青年學者</span><span>一個學期</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">不設現金，提供住宿及指定膳食</dd><dt>期間</dt><dd>2027 年 10–12 月或 2028 年 1–3 月</dd><dt>對象</dt><dd>有永久教職並獲准休假；博士 12 年內或獲永久任命 6 年內</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 4 日當週開放；2 月 10 日 20:00（香港）截止</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>優先沒在牛劍待過的青年學者。</p>",
+    "more": "<h4>要點</h4><p>資助：不設現金，提供住宿及指定膳食。期間：2027 年 10–12 月或 2028 年 1–3 月。對象：有永久教職並獲准休假；博士 12 年內或獲永久任命 6 年內。截止：2027 年 1 月 4 日當週開放；2 月 10 日 20:00（香港）截止。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.corpus.cam.ac.uk/node/3996/latest\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.corpus.cam.ac.uk/node/3996/latest"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "cam-gr",
+    "region": "英國",
+    "title": "希臘研究",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">劍橋大學希臘研究中心 <i>Centre for Greek Studies, Cambridge</i></span><span class=\"ap-v ok\">每週 £300</span></p><p class=\"ap-en\">Lewis-Gibson Visiting Fellowship 2027/28</p><div class=\"ap-tags\"><span>4–10 週</span><span>交通費</span><span>人文研究</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">每週 £300（最多 10 週），另有交通費支持</dd><dt>期間</dt><dd>4–10 週</dd><dt>對象</dt><dd>博士學位滿 5 年，有高校職位或相若資歷</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 31 日（時間待確認）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究希臘語言、歷史、離散社群的可以申。</p>",
+    "more": "<h4>要點</h4><p>資助：每週 £300（最多 10 週），另有交通費支持。期間：4–10 週。對象：博士學位滿 5 年，有高校職位或相若資歷。截止：2027 年 1 月 31 日（時間待確認）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.ccgs.csah.cam.ac.uk/lewis-gibson-visiting-fellowships-0/how-apply-lewis-gibson-visiting-fellowship\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ccgs.csah.cam.ac.uk/lewis-gibson-visiting-fellowships-0/how-apply-lewis-gibson-visiting-fellowship"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "lse-an",
+    "region": "英國",
+    "title": "LSE人類",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦政治經濟學院人類學系 <i>LSE Department of Anthropology</i></span><span class=\"ap-v no\">不設津貼</span></p><p class=\"ap-en\">Visitors to the Department 2027</p><div class=\"ap-tags\"><span>要教員提名</span><span>1–3 年</span><span>自備經費</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">不提供津貼或住宿</dd><dt>期間</dt><dd>一般 1–3 年，可短期</dd><dt>對象</dt><dd>須先獲方向相近的常任教員支持及提名</dd><dt>截止</dt><dd class=\"ap-no\">2027 年 2 月 19 日（5 月起）；5 月 28 日（9 月起）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有外部資助的學者，用它掛靠 LSE。</p>",
+    "more": "<h4>要點</h4><p>資助：不提供津貼或住宿。期間：一般 1–3 年，可短期。對象：須先獲方向相近的常任教員支持及提名。截止：2027 年 2 月 19 日（5 月起）；5 月 28 日（9 月起）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.lse.ac.uk/anthropology/Research/Join-Us\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lse.ac.uk/anthropology/Research/Join-Us"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "bham",
+    "region": "英國",
+    "title": "伯明翰CHASM",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">伯明翰大學 CHASM 中心 <i>CHASM, University of Birmingham</i></span><span class=\"ap-v ok\">最高 £5,000</span></p><p class=\"ap-en\">CHASM International Visiting Fellowship 2027</p><div class=\"ap-tags\"><span>博士生可申</span><span>至少 2 週</span><span>社會政策</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">最高 £5,000（機票、住宿、研究費；不含膳食及本地交通）</dd><dt>期間</dt><dd>2027 年底前，至少 2 週</dd><dt>對象</dt><dd>英國以外大學的博士（含最後一年博士生）及研究人員</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 26 日；電郵索取申請表</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>博士最後一年就能申，做貧窮、債務、不平等的看這個。</p>",
+    "more": "<h4>要點</h4><p>資助：最高 £5,000（機票、住宿、研究費；不含膳食及本地交通）。期間：2027 年底前，至少 2 週。對象：英國以外大學的博士（含最後一年博士生）及研究人員。截止：2027 年 2 月 26 日；電郵索取申請表。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.birmingham.ac.uk/news/2026/chasm-international-visiting-fellowship-scheme-2027\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.birmingham.ac.uk/news/2026/chasm-international-visiting-fellowship-scheme-2027"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "york",
+    "region": "英國",
+    "title": "約克健經",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">約克大學健康經濟學中心 <i>Centre for Health Economics, York</i></span><span class=\"ap-v ok\">最高 £10,000</span></p><p class=\"ap-en\">CHE Research Fellowship 2027</p><div class=\"ap-tags\"><span>醫療政策</span><span>合作研究</span><span>兩階段</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">每項最高 £10,000（主要交通住宿）</dd><dt>期間</dt><dd>2027 年 9 月至 2028 年 7 月</dd><dt>對象</dt><dd>健康經濟、醫療政策、公共衞生研究人員</dd><dt>截止</dt><dd class=\"ap-tbd\">首階段意向書 2027 年 2 月 26 日 20:00（香港）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>做健康經濟的，金額是這批裡最高之一。</p>",
+    "more": "<h4>要點</h4><p>資助：每項最高 £10,000（主要交通住宿）。期間：2027 年 9 月至 2028 年 7 月。對象：健康經濟、醫療政策、公共衞生研究人員。截止：首階段意向書 2027 年 2 月 26 日 20:00（香港）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.york.ac.uk/che/news/news-2026/research-fellowship-2027/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.york.ac.uk/che/news/news-2026/research-fellowship-2027/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "iash",
+    "region": "英國",
+    "title": "愛丁堡IASH",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛丁堡大學人文高等研究院 <i>IASH, University of Edinburgh</i></span><span class=\"ap-v no\">不設津貼</span></p><p class=\"ap-en\">Visiting Research Fellowships 2027/28</p><div class=\"ap-tags\"><span>2–6 個月</span><span>辦公空間</span><span>要校內支持</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">不設津貼，提供辦公空間及圖書館</dd><dt>期間</dt><dd>2–6 個月</dd><dt>對象</dt><dd>博士或同等專業資格，須先取得校內支持</dd><dt>截止</dt><dd class=\"ap-no\">2027 年 2 月 27 日 01:00（香港）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>已有經費的人文社科學者，可借它掛靠愛丁堡。</p>",
+    "more": "<h4>要點</h4><p>資助：不設津貼，提供辦公空間及圖書館。期間：2–6 個月。對象：博士或同等專業資格，須先取得校內支持。截止：2027 年 2 月 27 日 01:00（香港）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://iash.ed.ac.uk/visiting-research-fellowships\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iash.ed.ac.uk/visiting-research-fellowships"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "gla",
+    "region": "英國",
+    "title": "格大館藏",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">格拉斯哥大學圖書館 <i>University of Glasgow Library</i></span><span class=\"ap-v ok\">最高 £2,500</span></p><p class=\"ap-en\">Visiting Research Fellowship 2027</p><div class=\"ap-tags\"><span>2–4 週</span><span>手稿古籍</span><span>獨立學者可</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">最高 £2,500（差旅、生活、研究）</dd><dt>期間</dt><dd>2–4 週</dd><dt>對象</dt><dd>各學科研究人員，含獨立學者及榮休學者</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 5 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究出版史、藝術史、蘇格蘭商業檔案的值得申。</p>",
+    "more": "<h4>要點</h4><p>資助：最高 £2,500（差旅、生活、研究）。期間：2–4 週。對象：各學科研究人員，含獨立學者及榮休學者。截止：2027 年 1 月 5 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.gla.ac.uk/myglasgow/library/researchfellows/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gla.ac.uk/myglasgow/library/researchfellows/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "rat",
+    "region": "英國",
+    "title": "安德森",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">羅伯特安德森信託 <i>Robert Anderson Trust</i></span><span class=\"ap-v ok\">住宿＋£500</span></p><p class=\"ap-en\">Visitors' Programme 2027</p><div class=\"ap-tags\"><span>碩博生可申</span><span>約一個月</span><span>倫敦</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">提供住宿及 £500 旅費生活補助</dd><dt>期間</dt><dd>2027 年 4–11 月，約一個月</dd><dt>對象</dt><dd>在讀碩博生，或取得學位未滿 5 年</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 5 日 01:00（香港）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>碩士生也能申的少數訪學，適合用大英博物館等資源。</p>",
+    "more": "<h4>要點</h4><p>資助：提供住宿及 £500 旅費生活補助。期間：2027 年 4–11 月，約一個月。對象：在讀碩博生，或取得學位未滿 5 年。截止：2027 年 1 月 5 日 01:00（香港）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://robertandersontrust.org/apply/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://robertandersontrust.org/apply/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "rs",
+    "region": "英國",
+    "title": "皇家學會",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英國皇家學會 <i>The Royal Society</i></span><span class=\"ap-v tbd\">按官方</span></p><p class=\"ap-en\">Royal Society Wolfson Visiting Fellowship</p><div class=\"ap-tags\"><span>12 個月</span><span>海外領袖</span><span>要提名</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>12 個月彈性學術休假</dd><dt>對象</dt><dd>具卓越科研表現的海外研究領袖</dd><dt>截止</dt><dd class=\"ap-tbd\">提名 2027 年 1 月 22 日；正式 2 月 10 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工科資深學者到英國合作一年的頂級計劃。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：12 個月彈性學術休假。對象：具卓越科研表現的海外研究領袖。截止：提名 2027 年 1 月 22 日；正式 2 月 10 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.royalsociety.org/grants/royal-society-wolfson-visiting-fellowship/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.royalsociety.org/grants/royal-society-wolfson-visiting-fellowship/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "wcfia",
+    "region": "美國",
+    "title": "哈佛國際",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛大學韋瑟黑德國際事務中心 <i>Weatherhead Center, Harvard</i></span><span class=\"ap-v ok\">US$75,000</span></p><p class=\"ap-en\">Celia Weatherhead Visiting Scholar 2027/28</p><div class=\"ap-tags\"><span>1–2 名</span><span>一學年</span><span>長聘教職</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">全學年 US$75,000；一學期 US$37,500</dd><dt>期間</dt><dd>2027/28 學年或一學期</dd><dt>對象</dt><dd>博士＋大學長聘、長聘軌或同等教職</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 6 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>國關、公共政策、移民、氣候研究的資深學者。</p>",
+    "more": "<h4>要點</h4><p>資助：全學年 US$75,000；一學期 US$37,500。期間：2027/28 學年或一學期。對象：博士＋大學長聘、長聘軌或同等教職。截止：2027 年 1 月 6 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.wcfia.harvard.edu/news/2026/11/new-celia-weatherhead-visiting-scholar-opportunity-2027-2028\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.wcfia.harvard.edu/news/2026/11/new-celia-weatherhead-visiting-scholar-opportunity-2027-2028"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "hyi",
+    "region": "美國",
+    "title": "燕京聯訪",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛燕京學社＋波士頓學院利瑪竇研究所 <i>Harvard-Yenching Institute & BC Ricci Institute</i></span><span class=\"ap-v tbd\">按官方</span></p><p class=\"ap-en\">Joint Visiting Researcher Fellowship 2027/28</p><div class=\"ap-tags\"><span>9 個月</span><span>亞洲教研人員</span><span>東亞研究</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>9 個月</dd><dt>對象</dt><dd>亞洲院校全職教研人員（不限國籍）</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 3 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>中日韓越歷史文化研究，香港台灣院校老師可申。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：9 個月。對象：亞洲院校全職教研人員（不限國籍）。截止：2027 年 1 月 3 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.harvard-yenching.org/news/bc-ricci-institute-hyi-joint-visiting-researcher-fellowship-program-5/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.harvard-yenching.org/news/bc-ricci-institute-hyi-joint-visiting-researcher-fellowship-program-5/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "ricci",
+    "region": "美國",
+    "title": "利瑪竇所",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">波士頓學院利瑪竇研究所 <i>Ricci Institute, Boston College</i></span><span class=\"ap-v ok\">US$4,000＋住宿</span></p><p class=\"ap-en\">Doctoral Fellowship 2027</p><div class=\"ap-tags\"><span>博士生</span><span>免費住宿</span><span>中西交流</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">免費住宿＋US$4,000 津貼</dd><dt>期間</dt><dd>2027 年 8 月 22 日至 10 月 15 日</dd><dt>對象</dt><dd>在讀博士生</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 22 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>做中西交流、宗教史、東亞史的博士生。</p>",
+    "more": "<h4>要點</h4><p>資助：免費住宿＋US$4,000 津貼。期間：2027 年 8 月 22 日至 10 月 15 日。對象：在讀博士生。截止：2027 年 1 月 22 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.bc.edu/bc-web/centers/ricci/fellowships.html\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bc.edu/bc-web/centers/ricci/fellowships.html"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "fair",
+    "region": "美國",
+    "title": "費正清",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛大學費正清中國研究中心 <i>Fairbank Center, Harvard</i></span><span class=\"ap-v no\">不設津貼</span></p><p class=\"ap-en\">Visiting Scholars Program 2027/28</p><div class=\"ap-tags\"><span>6–12 個月</span><span>中國研究</span><span>自備經費</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">哈佛不提供薪酬或研究津貼</dd><dt>期間</dt><dd>6–12 個月</dd><dt>對象</dt><dd>其他大學教研人員及相關實務工作者</dd><dt>截止</dt><dd class=\"ap-no\">2027 年 1 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有自己經費做中國研究的，掛靠哈佛首選。</p>",
+    "more": "<h4>要點</h4><p>資助：哈佛不提供薪酬或研究津貼。期間：6–12 個月。對象：其他大學教研人員及相關實務工作者。截止：2027 年 1 月 15 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://academicpositions.harvard.edu/postings/16871\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://academicpositions.harvard.edu/postings/16871"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "huri",
+    "region": "美國",
+    "title": "哈佛烏研",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哈佛大學烏克蘭研究所 <i>Ukrainian Research Institute, Harvard</i></span><span class=\"ap-v tbd\">按官方</span></p><p class=\"ap-en\">Visiting Research Fellowships 2027/28</p><div class=\"ap-tags\"><span>4–9 個月</span><span>人文社科</span><span>博士</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>4–9 個月</dd><dt>對象</dt><dd>博士或同等資格</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 4 日 23:59（美東）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究烏克蘭及東歐的人文社科學者。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：4–9 個月。對象：博士或同等資格。截止：2027 年 2 月 4 日 23:59（美東）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.huri.harvard.edu/news/2026/12/call-applications-visiting-research-fellowships\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.huri.harvard.edu/news/2026/12/call-applications-visiting-research-fellowships"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "aparc",
+    "region": "美國",
+    "title": "亞太中心",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">史丹福大學亞太研究中心 <i>Shorenstein APARC, Stanford</i></span><span class=\"ap-v tbd\">按官方</span></p><p class=\"ap-en\">Next Asia Policy Lab Visiting Researcher 2027/28</p><div class=\"ap-tags\"><span>2 個名額</span><span>經濟安全</span><span>一學年</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>2027 年秋季起一學年</dd><dt>對象</dt><dd>亞太地區博士或有突出專業成就者</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 3 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>做亞洲政策、經濟安全的，業界人士也可申。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：2027 年秋季起一學年。對象：亞太地區博士或有突出專業成就者。截止：2027 年 3 月 1 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://aparc.fsi.stanford.edu/news/stanfords-asia-pacific-research-center-invites-applications-2027-2029-postdoctoral-and\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://aparc.fsi.stanford.edu/news/stanfords-asia-pacific-research-center-invites-applications-2027-2029-postdoctoral-and"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "nyu",
+    "region": "美國",
+    "title": "紐大法學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">紐約大學法學院 <i>NYU School of Law</i></span><span class=\"ap-v ok\">US$70,000</span></p><p class=\"ap-en\">Hauser/Remarque Global Fellowship 2027/28</p><div class=\"ap-tags\"><span>2 個名額</span><span>歐洲法律</span><span>不含住宿</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">US$70,000（須繳稅），不含住宿</dd><dt>期間</dt><dd>2027 年 9 月 1 日至 2028 年 5 月 31 日</dd><dt>對象</dt><dd>研究須涉及歐洲；入學前須完成博士答辯</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>即將畢業的法律博士生也能申，金額很高。</p>",
+    "more": "<h4>要點</h4><p>資助：US$70,000（須繳稅），不含住宿。期間：2027 年 9 月 1 日至 2028 年 5 月 31 日。對象：研究須涉及歐洲；入學前須完成博士答辯。截止：2027 年 1 月 15 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.law.nyu.edu/global/globalvisitorsprogram/hauserremarquefellows\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.nyu.edu/global/globalvisitorsprogram/hauserremarquefellows"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "uchi",
+    "region": "美國",
+    "title": "芝大館藏",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">芝加哥大學圖書館 <i>University of Chicago Library</i></span><span class=\"ap-v ok\">最高 US$3,500</span></p><p class=\"ap-en\">Platzman Memorial Fellowship 2027</p><div class=\"ap-tags\"><span>特藏研究</span><span>暑期</span><span>作家藝術家可</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">最高 US$3,500（旅費、生活、研究）</dd><dt>期間</dt><dd>2027 年 6 月 7 日至 9 月 17 日內</dd><dt>對象</dt><dd>需親身查閱特藏的研究人員、作家、藝術工作者（住芝加哥 100 英里外）</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 26 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>書籍史、文學、文化史研究的看這個。</p>",
+    "more": "<h4>要點</h4><p>資助：最高 US$3,500（旅費、生活、研究）。期間：2027 年 6 月 7 日至 9 月 17 日內。對象：需親身查閱特藏的研究人員、作家、藝術工作者（住芝加哥 100 英里外）。截止：2027 年 2 月 26 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.lib.uchicago.edu/about/news/applications-open-2027-platzman-memorial-fellowships/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lib.uchicago.edu/about/news/applications-open-2027-platzman-memorial-fellowships/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "umlib",
+    "region": "美國",
+    "title": "密大特藏",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">密歇根大學圖書館 <i>University of Michigan Library</i></span><span class=\"ap-v ok\">US$3,000</span></p><p class=\"ap-en\">Special Collections Research Fellowships</p><div class=\"ap-tags\"><span>國際 3,000</span><span>國內 2,000</span><span>電影檔案</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">國際差旅 US$3,000；美國境內 US$2,000</dd><dt>期間</dt><dd>2027 年 5 月 3 日至 2028 年 8 月 11 日內</dd><dt>對象</dt><dd>需查閱特藏的研究人員</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 29 日（3 月 12 日公布）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>電影研究、文化史的研究者特別合適。</p>",
+    "more": "<h4>要點</h4><p>資助：國際差旅 US$3,000；美國境內 US$2,000。期間：2027 年 5 月 3 日至 2028 年 8 月 11 日內。對象：需查閱特藏的研究人員。截止：2027 年 1 月 29 日（3 月 12 日公布）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.lib.umich.edu/research-and-scholarship/awards-and-grants/special-collections-research-fellowships/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lib.umich.edu/research-and-scholarship/awards-and-grants/special-collections-research-fellowships/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "clem",
+    "region": "美國",
+    "title": "克萊門斯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">密歇根大學克萊門斯圖書館 <i>William L. Clements Library</i></span><span class=\"ap-v tbd\">四類資助</span></p><p class=\"ap-en\">Clements Library Fellowships 2027</p><div class=\"ap-tags\"><span>長期短期</span><span>一星期</span><span>數碼研究</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">長期、短期、一星期、數碼四類</dd><dt>期間</dt><dd>2027 年 6 月 1 日至 2028 年 5 月 31 日</dd><dt>對象</dt><dd>利用館藏原始文獻的研究人員</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>美國早期歷史研究；四類要分開遞交。</p>",
+    "more": "<h4>要點</h4><p>資助：長期、短期、一星期、數碼四類。期間：2027 年 6 月 1 日至 2028 年 5 月 31 日。對象：利用館藏原始文獻的研究人員。截止：2027 年 1 月 15 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://clements.umich.edu/research/fellowships/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://clements.umich.edu/research/fellowships/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "iowa",
+    "region": "美國",
+    "title": "愛荷華",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛荷華大學奧伯曼高等研究中心 <i>Obermann Center, University of Iowa</i></span><span class=\"ap-v ok\">US$3,000 起</span></p><p class=\"ap-en\">Obermann International Fellowships</p><div class=\"ap-tags\"><span>東亞加 2,000</span><span>醫療保險</span><span>藝術工作者可</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">US$3,000＋醫療保險；東亞、東南亞學者另 US$2,000</dd><dt>期間</dt><dd>2027 年秋季</dd><dt>對象</dt><dd>海外研究人員及藝術工作者</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 13 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>東亞學者有額外津貼，台港學者可留意。</p>",
+    "more": "<h4>要點</h4><p>資助：US$3,000＋醫療保險；東亞、東南亞學者另 US$2,000。期間：2027 年秋季。對象：海外研究人員及藝術工作者。截止：2027 年 2 月 13 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://obermann.uiowa.edu/obermann-international-fellowships\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://obermann.uiowa.edu/obermann-international-fellowships"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "field",
+    "region": "美國",
+    "title": "菲爾德",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">芝加哥菲爾德博物館 <i>Field Museum</i></span><span class=\"ap-v ok\">最高 US$4,000</span></p><p class=\"ap-en\">Science Visiting Scholarships 2027</p><div class=\"ap-tags\"><span>自然史</span><span>標本研究</span><span>博後可</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">國際申請人最高 US$4,000</dd><dt>期間</dt><dd>2027 年 1 月底起</dd><dt>對象</dt><dd>學術機構研究學者、教授、博士後</dd><dt>截止</dt><dd class=\"ap-tbd\">2026 年 12 月 30 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>生物多樣性、自然史研究人員，馬上截止。</p>",
+    "more": "<h4>要點</h4><p>資助：國際申請人最高 US$4,000。期間：2027 年 1 月底起。對象：學術機構研究學者、教授、博士後。截止：2026 年 12 月 30 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.fieldmuseum.org/page/about/science-visiting-scholarships\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.fieldmuseum.org/page/about/science-visiting-scholarships"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "lcp",
+    "region": "美國",
+    "title": "費城圖書",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">費城圖書館公司 <i>Library Company of Philadelphia</i></span><span class=\"ap-v ok\">US$32,000</span></p><p class=\"ap-en\">Dissertation Fellowships 2027/28</p><div class=\"ap-tags\"><span>博士論文</span><span>一學年</span><span>美國史</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">全學年 US$32,000；一學期 US$16,000</dd><dt>期間</dt><dd>2027/28 學年或一學期</dd><dt>對象</dt><dd>寫博士論文的博士生</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 17 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>做美國史、女性研究的博士生，金額很高。</p>",
+    "more": "<h4>要點</h4><p>資助：全學年 US$32,000；一學期 US$16,000。期間：2027/28 學年或一學期。對象：寫博士論文的博士生。截止：2027 年 1 月 17 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://librarycompany.org/academic-programs/fellowships-2-2/dissertation/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://librarycompany.org/academic-programs/fellowships-2-2/dissertation/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "us",
+    "id": "saam",
+    "region": "美國",
+    "title": "史密森尼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">史密森尼美國藝術博物館 <i>Smithsonian American Art Museum</i></span><span class=\"ap-v ok\">US$5,000</span></p><p class=\"ap-en\">Audrey Flack Short-Term Fellowship</p><div class=\"ap-tags\"><span>一個月</span><span>旅費補助</span><span>美國藝術</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">US$5,000＋旅費 US$100–1,000</dd><dt>期間</dt><dd>一個月</dd><dt>對象</dt><dd>博士候選人、博士後、資深學者（美國藝術、工藝、視覺文化）</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒法長期離開的研究者，一個月短訪。</p>",
+    "more": "<h4>要點</h4><p>資助：US$5,000＋旅費 US$100–1,000。期間：一個月。對象：博士候選人、博士後、資深學者（美國藝術、工藝、視覺文化）。截止：2027 年 2 月 1 日。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://americanart.si.edu/research/fellowships/apply\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://americanart.si.edu/research/fellowships/apply"
+    }
+   },
+   {
+    "group": "eu",
+    "tab": "eu",
+    "id": "humb",
+    "region": "德國",
+    "title": "洪堡學者",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國洪堡基金會 <i>Alexander von Humboldt Foundation</i></span><span class=\"ap-v ok\">每月 €3,000 起</span></p><p class=\"ap-en\">Humboldt Research Fellowship</p><div class=\"ap-tags\"><span>全學科</span><span>6–24 個月</span><span>全年三輪</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">博士後每月 €3,000；資深每月 €3,600；另有旅費家庭補助</dd><dt>期間</dt><dd>博士後 6–24 個月；資深 6–18 個月</dd><dt>對象</dt><dd>博士後：博士 4 年內；資深：12 年內</dd><dt>截止</dt><dd class=\"ap-tbd\">全年三輪，每輪滿 800 份即截止</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>全學科都能申的長期資助，最穩定的選擇之一。</p>",
+    "more": "<h4>要點</h4><p>資助：博士後每月 €3,000；資深每月 €3,600；另有旅費家庭補助。期間：博士後 6–24 個月；資深 6–18 個月。對象：博士後：博士 4 年內；資深：12 年內。截止：全年三輪，每輪滿 800 份即截止。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship"
+    }
+   },
+   {
+    "group": "eu",
+    "tab": "eu",
+    "id": "iiasa",
+    "region": "奧地利",
+    "title": "IIASA",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國際應用系統分析研究所 <i>IIASA</i></span><span class=\"ap-v tbd\">按個人資格</span></p><p class=\"ap-en\">Young Scientists Summer Program 2027</p><div class=\"ap-tags\"><span>博士生</span><span>約 50 名</span><span>三個月</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">資助按個人資格確認</dd><dt>期間</dt><dd>暑期三個月，奧地利</dd><dt>對象</dt><dd>在讀博士生（離畢業一兩年最合適）</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 1 月 11 日 06:00（香港）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>做能源氣候、人口、系統分析的博士生。</p>",
+    "more": "<h4>要點</h4><p>資助：資助按個人資格確認。期間：暑期三個月，奧地利。對象：在讀博士生（離畢業一兩年最合適）。截止：2027 年 1 月 11 日 06:00（香港）。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://iiasa.ac.at/early-career/yssp\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iiasa.ac.at/early-career/yssp"
+    }
+   },
+   {
+    "group": "eu",
+    "tab": "eu",
+    "id": "nias",
+    "region": "荷蘭",
+    "title": "荷蘭NIAS",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">荷蘭高等研究院 <i>NIAS-KNAW</i></span><span class=\"ap-v tbd\">按官方</span></p><p class=\"ap-en\">Individual Fellowships 2028/29</p><div class=\"ap-tags\"><span>人文社科</span><span>早申請</span><span>有名額上限</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>2028/29 學年</dd><dt>對象</dt><dd>各國合資格人文社科研究人員</dd><dt>截止</dt><dd class=\"ap-tbd\">申請期 2027 年 1 月 15 日至 3 月 15 日，額滿提前停收</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有申請數量上限，一開就要交。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：2028/29 學年。對象：各國合資格人文社科研究人員。截止：申請期 2027 年 1 月 15 日至 3 月 15 日，額滿提前停收。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://nias.knaw.nl/news/apply-early-for-the-2027-nias-open-call/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nias.knaw.nl/news/apply-early-for-the-2027-nias-open-call/"
+    }
+   },
+   {
+    "group": "eu",
+    "tab": "eu",
+    "id": "jsps",
+    "region": "日本",
+    "title": "日本JSPS",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日本學術振興會 <i>JSPS</i></span><span class=\"ap-v tbd\">日方申請</span></p><p class=\"ap-en\">Invitational Fellowships for Research in Japan</p><div class=\"ap-tags\"><span>日方提名</span><span>全學科</span><span>短期長期</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>按計劃類別</dd><dt>對象</dt><dd>具獨立研究經驗的海外學者</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 4 月 23 日 16:00（香港）；日方院校內部截止更早</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要由日本合作導師和接收機構代為申請，先找好日方教授。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：按計劃類別。對象：具獨立研究經驗的海外學者。截止：2027 年 4 月 23 日 16:00（香港）；日方院校內部截止更早。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.jsps.go.jp/english/e-inv/\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jsps.go.jp/english/e-inv/"
+    }
+   },
+   {
+    "group": "closed",
+    "tab": "closed",
+    "id": "bl",
+    "region": "英國",
+    "title": "大英圖書",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大英圖書館埃克爾斯研究所 <i>British Library Eccles Institute</i></span><span class=\"ap-v no\">已截止</span></p><p class=\"ap-en\">Eccles Institute Visiting Fellowships 2027/28</p><div class=\"ap-tags\"><span>不限學歷</span><span>美洲研究</span><span>明年再申</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">英國以外 £3,000；歐洲 £2,500；英國 £1,000–2,000</dd><dt>期間</dt><dd>18 個月計劃，含 3–4 週倫敦駐館</dd><dt>對象</dt><dd>年滿 18 歲，不限學歷，獨立研究者及創作者可申</dd><dt>截止</dt><dd class=\"ap-no\">已於 2026 年 12 月 19 日 00:00（香港）截止</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不限學歷，明年同期留意。</p>",
+    "more": "<h4>要點</h4><p>資助：英國以外 £3,000；歐洲 £2,500；英國 £1,000–2,000。期間：18 個月計劃，含 3–4 週倫敦駐館。對象：年滿 18 歲，不限學歷，獨立研究者及創作者可申。截止：已於 2026 年 12 月 19 日 00:00（香港）截止。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.bl.uk/services/research-collaboration/the-2027-28-eccles-institute-visiting-fellowships\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bl.uk/services/research-collaboration/the-2027-28-eccles-institute-visiting-fellowships"
+    }
+   },
+   {
+    "group": "closed",
+    "tab": "closed",
+    "id": "city",
+    "region": "英國",
+    "title": "現代希臘",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦城市聖喬治大學 <i>City St George's, University of London</i></span><span class=\"ap-v no\">已截止</span></p><p class=\"ap-en\">Visiting Fellowships on Modern Greece & Eastern Mediterranean</p><div class=\"ap-tags\"><span>3–8 週</span><span>青年及資深</span><span>明年再申</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>2027 年 2–6 月，3–8 週</dd><dt>對象</dt><dd>國際學者，按取得博士年期分青年及資深</dd><dt>截止</dt><dd class=\"ap-no\">已於 2026 年 12 月 15 日截止</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究現代希臘及東地中海的，明年留意。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：2027 年 2–6 月，3–8 週。對象：國際學者，按取得博士年期分青年及資深。截止：已於 2026 年 12 月 15 日截止。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://researchcentres.citystgeorges.ac.uk/modern-history/visiting-fellowships-on-modern-greece-and-the-eastern-mediterranean\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://researchcentres.citystgeorges.ac.uk/modern-history/visiting-fellowships-on-modern-greece-and-the-eastern-mediterranean"
+    }
+   },
+   {
+    "group": "closed",
+    "tab": "closed",
+    "id": "ias",
+    "region": "美國",
+    "title": "普林IAS",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">普林斯頓高等研究院社會科學學院 <i>Institute for Advanced Study</i></span><span class=\"ap-v no\">本輪已截止</span></p><p class=\"ap-en\">School of Social Science Fellowships</p><div class=\"ap-tags\"><span>約 20 名</span><span>人工智能主題</span><span>下輪 8 月</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>資助</dt><dd class=\"ap-fee\">按官方公告</dd><dt>期間</dt><dd>一學年駐院</dd><dt>對象</dt><dd>截止時已取得博士或同等資格</dd><dt>截止</dt><dd class=\"ap-no\">2026 年 10 月 15 日已截止；下一輪預計 2027 年 8 月開放</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>頂級駐院研究，提前一年準備。</p>",
+    "more": "<h4>要點</h4><p>資助：按官方公告。期間：一學年駐院。對象：截止時已取得博士或同等資格。截止：2026 年 10 月 15 日已截止；下一輪預計 2027 年 8 月開放。</p><p class=\"cd-source\">資料整理自學術資訊帳號 Every Author 的 Threads 帖子，並連官方頁；以官方最新公告為準，核對：2026-12-18。</p><ul><li><a href=\"https://www.ias.edu/sss/sss-fellowships\" target=\"_blank\" rel=\"noopener\">官方頁面</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ias.edu/sss/sss-fellowships"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-type",
+    "region": "申請",
+    "badge": "類型",
+    "title": "看清資助",
+    "chips": [
+     "有津貼",
+     "只包食宿",
+     "自備經費"
+    ],
+    "desc": "訪學分三種：有現金津貼（如哈佛國際 US$75,000）、只包食宿（如牛津聖約翰）、不設津貼只給掛靠（如費正清、LSE）。先算清自己要多少錢。",
+    "more": "<h4>建議</h4><p>不設津貼的計劃，要配合單位或國家留學基金等外部經費一起用。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-host",
+    "region": "申請",
+    "badge": "關鍵",
+    "title": "先找導師",
+    "chips": [
+     "合作導師",
+     "邀請信",
+     "提名"
+    ],
+    "desc": "LSE 要教員提名、愛丁堡要校內支持、JSPS 由日方代申，很多計劃先要有對方教授點頭。",
+    "more": "<h4>建議</h4><p>先讀對方近年論文，寫一封具體的合作郵件，附研究計劃摘要。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-docs",
+    "region": "申請",
+    "badge": "文件",
+    "title": "申請材料",
+    "chips": [
+     "研究計劃",
+     "推薦信",
+     "預算"
+    ],
+    "desc": "常見要求：研究計劃、履歷、兩封推薦信、預算，部分要說明為何必須親身到訪（如館藏類）。",
+    "more": "<h4>建議</h4><p>館藏類要寫清楚要看哪些檔案、為何不能遠程。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-time",
+    "region": "申請",
+    "badge": "時間",
+    "title": "時間規劃",
+    "chips": [
+     "提前一年",
+     "冬季截止",
+     "時差"
+    ],
+    "desc": "大部分 2027/28 訪學在 2026 年 12 月至 2027 年 3 月截止，截止時間常用英國或美東時間，換算成香港時間常是凌晨。",
+    "more": "<h4>建議</h4><p>按本頁截止日排優先次序，先交 1 月截止的。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-18。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-vs",
+    "region": "OTC 服務",
+    "badge": "訪學",
+    "title": "訪問學者",
+    "chips": [
+     "訪學"
+    ],
+    "desc": "聯絡導師、邀請信、研究計劃與簽證文件準備。",
+    "more": "<h4>內容</h4><p>聯絡導師、邀請信、研究計劃與簽證文件準備。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/visiting-scholar-support/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-phd",
+    "region": "OTC 服務",
+    "badge": "訪學",
+    "title": "博士申請",
+    "chips": [
+     "訪學"
+    ],
+    "desc": "研究計劃、導師聯絡與全獎申請。",
+    "more": "<h4>內容</h4><p>研究計劃、導師聯絡與全獎申請。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/phd-application-coaching/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-bphd",
+    "region": "OTC 服務",
+    "badge": "訪學",
+    "title": "商科博士",
+    "chips": [
+     "訪學"
+    ],
+    "desc": "香港、英美全獎商科博士及在職 DBA。",
+    "more": "<h4>內容</h4><p>香港、英美全獎商科博士及在職 DBA。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/subject-planning/business-phd/"
+    }
+   }
+  ]
+ },
+ "path": "/zh/services/visiting-fellowships/"
+}
