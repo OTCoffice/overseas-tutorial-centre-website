@@ -1,0 +1,13 @@
+-- New Zealand government evidence, checked 2026-12-18.
+-- SMC changes effective 2026-08-24: https://www.immigration.govt.nz/about-us/news-centre/final-details-about-changes-to-the-skilled-migrant-category-resident-visa-and-work-to-residence-visa/
+-- Unknown effective dates retained as NULL; branch-dependent conditions manual.
+INSERT INTO otc_education.relocation_route_verifications(release_id,route_id,requirement_key,official_url,checked_on,verified_value,effective_from,effective_to) VALUES ('run-2026-12-04','run:nz-smc','max_age','https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/','2026-12-18','{"kind":"max","field":"age","threshold":55,"unit":"歲","label":"申請年齡不超過55歲","note":"適用三個SMC分支。"}'::jsonb,'2026-08-24',NULL),
+('run-2026-12-04','run:nz-smc','offer','https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/','2026-12-18','{"kind":"manual","label":"認可僱主的全職技術工作或聘約","note":"至少每週30小時；工作期限、職業與薪資另核。"}'::jsonb,'2026-08-24',NULL),
+('run-2026-12-04','run:nz-smc','pathways','https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/','2026-12-18','{"kind":"manual","label":"三個分支擇一","note":"積分制需6分；技術工作經驗分支需5年相關經驗含2年紐西蘭技術工作；技工及技術員分支需相關資格及4年資格後經驗含18個月紐西蘭技術工作。各分支職業清單、薪資及例外另核，不可同時套用。"}'::jsonb,'2026-08-24',NULL),
+('run-2026-12-04','run:nz-smc','english','https://www.immigration.govt.nz/visas/skilled-migrant-category-resident-visa/','2026-12-18','{"kind":"manual","label":"英語能力","note":"按官方認可證明及適用有效期另核。"}'::jsonb,'2026-08-24',NULL),
+('run-2026-12-04','run:nz-aip','investment','https://www.immigration.govt.nz/visas/active-investor-plus-visa/','2026-12-18','{"kind":"manual","label":"投資類別擇一","note":"Growth：至少500萬紐西蘭元合資格投資；Balanced：至少1000萬。不得把兩個門檻同時套用。"}'::jsonb,NULL,NULL),
+('run-2026-12-04','run:nz-aip','holding_period','https://www.immigration.govt.nz/visas/active-investor-plus-visa/','2026-12-18','{"kind":"manual","label":"維持合資格投資","note":"Growth至少36個月；Balanced至少60個月；居留條件及永居申請須另核。"}'::jsonb,NULL,NULL),
+('run-2026-12-04','run:nz-aip','lawful_funds','https://www.immigration.govt.nz/visas/active-investor-plus-visa/','2026-12-18','{"kind":"manual","label":"投資資金合法取得及匯入","note":"核實資金來源、所有權、轉移及合資格投資。"}'::jsonb,NULL,NULL),
+('run-2026-12-04','run:nz-aip','family','https://www.immigration.govt.nz/visas/active-investor-plus-visa/','2026-12-18','{"kind":"manual","label":"家屬","note":"可包含伴侶及24歲或以下的受養子女；受養及其他條件另核。"}'::jsonb,NULL,NULL) ON CONFLICT DO NOTHING;
+-- Checkpoint: NP 10/41; CRICOS 3600; ROR 1744; EJU Kyushu pending; NZ short-term graduate work pending.
+-- Batch download and public API could not be reached from execution environment; production deployment metadata READY, actual rendering not verified.
