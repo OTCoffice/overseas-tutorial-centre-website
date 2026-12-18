@@ -1,52 +1,500 @@
 {
-  "path": "/zh/services/japan-sgu-planning/",
-  "name": "日本英語授課學位",
-  "titleZh": "日本英語授課學位｜本科、碩士與博士選校｜海外督導 OTC",
-  "summaryZh": "按本科、碩士及博士查找日本英語授課學位，比較國公立與私立學費、生活費、打工與獎學金，逐項查看招生資料和校方申請入口。",
-  "shareImageZh": "/assets/social/japan-sgu-planning-share-20261127.png",
-  "socialImageVersion": "v=20261127-us-style",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "sections": [
-    {
-      "heading": "查詢範圍",
-      "html": "<p>本目錄按學位層級列出已核對校方資料的項目。收錄以可核實的招生資料為準。可用 JASSO 查找其他院校，再逐校核對當年簡章。</p><ol><li>先查 <a href=\"https://www.studyinjapan.go.jp/en/search-for-schools/school_search.php?lang=en&amp;offset=0&amp;go=go&amp;narabikae=2&amp;limit=25&amp;course=0&amp;school_name=&amp;medium_inst-2=1&amp;medium_inst-5=1\">JASSO 院校與課程搜尋</a>，按本科、碩士或博士及授課語言篩選。</li><li>對照 <a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/english-programs/\">JASSO 英語授課學位指引</a>，確認能否以英語完成學位，以及是否另有日語必修。</li><li>以院校當年簡章核對招生狀態、入學月份、資格、語言成績及截止日。短期交換、個別英語科目與非學位研究生另行查詢。</li></ol><p>SGU 是日本大學國際化政策。<a href=\"https://www.mext.go.jp/en/policy/education/highered/title02/detail02/sdetail02/20200305_1395420-2.pdf\">文部科學省的 SGU 歷史名單</a>列出 37 所獲選院校。找英授學位時應按課程查詢，範圍也包括 SGU 名單以外的院校。</p>"
-    },
-    {
-      "heading": "本科項目",
-      "degreeLevel": "本科",
-      "html": "<p>全英語授課依校方對該學位途徑的說明標示。英語學位途徑的必修日語、語言科目及畢業條件請另查簡章。</p>"
-    },
-    {
-      "heading": "碩士項目",
-      "degreeLevel": "碩士",
-      "html": ""
-    },
-    {
-      "heading": "博士項目",
-      "degreeLevel": "博士",
-      "html": ""
-    },
-    {
-      "heading": "語言就業",
-      "html": "<p>日本英授與歐美、日授課程沒有統一的難度排序。應比較同一學位及專業的入學標準、課程內容、整體費用和畢業去向。語言能力也不能僅由授課地點判定。</p><p><strong>希望留日：</strong>把日語課、職場溝通、實習和求職準備放進在學計畫。詢問英授國際生的實際就業人數、公司、職位及資料年度，不用全校就業率代替項目結果。JLPT 成績與面試、寫作能力分開準備，企業要求各異。</p><p><strong>希望赴英語國家升學：</strong>比較專業先修課、學術寫作、研究訓練和推薦信資源；日本學位不會自動取得其他國家的就業權利。</p><p>JASSO 提醒，即使修讀英授學位，日語會話與讀寫仍有助於在日本生活及找工作。<a href=\"https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/\">官方說明</a>。</p>"
-    },
-    {
-      "heading": "申請流程",
-      "html": "<ol><li><strong>背景與目標：</strong>現就讀學校、課程體系、成績、專業、入學年份、預算及畢業後想去的地方。</li><li><strong>課程比較：</strong>建立院校清單，逐校列資格、先修科目、IELTS／TOEFL 等認可成績及有效期、標準化考試、面試和截止時間。</li><li><strong>材料準備：</strong>在讀／畢業證明、成績單、語言與考試成績、申請文書、推薦信；研究型申請另按要求準備履歷、研究計畫和研究成果。</li><li><strong>遞交與補件：</strong>按照校方允許的渠道辦理，保留遞交及付款紀錄，安排面試與補件。</li><li><strong>錄取後：</strong>核對條件、押金與退款、獎學金、住宿及校方在留資格認定證明書（COE）協助程序，再按護照及居住地辦理赴日手續。</li></ol><p>中國大陸、香港、台灣及其他教育背景逐一核對，不把高考、HKDSE、台灣高中、IB 或 A Level 的要求混用。未有語言成績能否遞交、是否須 SAT／ACT／EJU，均以具體課程簡章為準。</p>"
-    },
-    {
-      "heading": "費用預算",
-      "html": "<p>同一學位，國公立與私立、東京與地方城市的總費用相差很大。預算分三部分編列：第一年一次性費用、每年費用、整個學位的費用。</p><div class=\"table-wrap\"><table><thead><tr><th>項目</th><th>參考</th><th>說明</th></tr></thead><tbody><tr><td>國立大學學費</td><td>標準額每年 535,800 日圓；入學金 282,000 日圓</td><td>各校可調高至標準額的 1.2 倍。東京大學 2025 年起本科學費為每年 642,960 日圓。以各校當年公告為準。</td></tr><tr><td>私立大學學費</td><td>按學校及專業</td><td>理工、藝術、醫學類一般較高；英語授課課程另查專項收費。</td></tr><tr><td>生活與住宿</td><td>按城市及住宿方式</td><td>東京房租明顯高於地方城市；租屋常有禮金、押金等初期費用，學校宿舍名額有限，需提早申請。</td></tr><tr><td>打工收入</td><td>學期中每週最多 28 小時；長假期間每日最多 8 小時</td><td>須先取得「資格外活動許可」，不得在風俗營業場所工作；超時可影響續簽。</td></tr><tr><td>獎學金與減免</td><td>JASSO、文部科學省及各校</td><td>國公立大學多有學費減免；未確認的獎學金不要計入基本預算。</td></tr></tbody></table></div><p>資料來源：<a href=\"https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html\">出入國在留管理廳：留學生打工規定</a> · <a href=\"https://www.studyinjapan.go.jp/en/planning/scholarship/\">JASSO 獎學金</a>。</p>"
-    },
-    {
-      "heading": "服務費用",
-      "html": "<div class=\"table-wrap\"><table><thead><tr><th>項目</th><th>服務及費用安排</th></tr></thead><tbody><tr><td>基本需求梳理</td><td>免費了解背景、目標及申請方向。</td></tr><tr><td>獨立選校諮詢</td><td>提供課程比較、資格與材料缺項、費用及時間安排；按院校數量和交付範圍書面報價。</td></tr><tr><td>申請陪跑</td><td>文書回饋、材料整理、面試準備、補件與進度跟進；約定申請數量、修改次數及服務期限後報價。</td></tr><tr><td>學校及第三方費用</td><td>申請費、學費、入學金、考試、翻譯認證、簽證、保險、交通與住宿另計，按學校或提供方標準支付。</td></tr></tbody></table></div><p>比較預算時列明首年一次性費用、每年支出與全學程費用；獎學金未獲正式確認前不從基本預算扣除。委託前列明付款、交付和取消退款條款。課程收錄不表示 OTC 是校方授權代理，錄取、獎學金及就業由相關機構決定。</p>"
-    },
-    {
-      "heading": "聯絡海外督導",
-      "html": "<p>請提供：目前學校與年級、課程體系及成績、英文／日文程度、申請本科或碩博、專業方向、入學年份、年度預算，以及是否希望留日工作。首次聯絡不需要完整護照或銀行資料。</p><div class=\"actions\"><a class=\"btn btn-primary\" href=\"https://wa.me/447947991572?text=我想了解日本SGU英語授課學位選校規劃\">WhatsApp 諮詢</a><a class=\"btn btn-secondary\" href=\"mailto:office@overseasuk.com?subject=日本SGU選校規劃\">電郵諮詢</a></div><p>微信：overseasus · WhatsApp：+44 7947 991572 · 電郵：office@overseasuk.com</p><p>資料核查：2026年11月1日。各項官方連結列於相應課程及說明旁；申請以當期簡章為準。</p>"
-    }
+ "slug": "japan-sgu-planning",
+ "path": "/zh/services/japan-sgu-planning/",
+ "name": "英授目錄",
+ "sub": "日本英語授課學位｜早慶、東大、京大、阪大、名大英授本科與碩士",
+ "summary": "日本英語授課學位目錄：東大設計學部、東京科學大 GSEP、早稻田 SILS、慶應 PEARL、上智、ICU、京大 iUP、阪大、東北 FGL、名大 G30、九大、APU，以及東大、早大、一橋、GRIPS、IUJ 碩士，附 QS 排名、學費、語言分數與截止。",
+ "summaryZh": "日本英語授課學位目錄：東大設計學部、東京科學大 GSEP、早稻田 SILS、慶應 PEARL、上智、ICU、京大 iUP、阪大、東北 FGL、名大 G30、九大、APU，以及東大、早大、一橋、GRIPS、IUJ 碩士，附 QS 排名、學費、語言分數與截止。",
+ "audience": "想用英語在日本讀本科或碩士的大陸、香港、台灣學生，以及只有雅思托福、還沒有日語的人。",
+ "items": [
+  [
+   "選校評估",
+   "按成績和預算列 5 所以上。"
   ],
-  "socialImageSource": "share-only"
+  [
+   "文書網申",
+   "陳述、推薦信、研究計畫。"
+  ],
+  [
+   "考試規劃",
+   "雅思托福、SAT、EJU。"
+  ],
+  [
+   "簽證入學",
+   "COE、宿舍、繳費。"
+  ]
+ ],
+ "materials": "學歷證明、成績單、雅思或托福、SAT／IB／A Level／EJU（按學校）、個人陳述、推薦信、護照。",
+ "english": "JAPAN ENGLISH-TAUGHT DEGREES",
+ "line": "SGU · G30 · Bachelor · Master",
+ "related": "/zh/services/japan-sgu/",
+ "relatedName": "日本SGU",
+ "titleZh": "日本英語授課學位｜東大、早稻田、慶應、京大、阪大、名大英授本科與碩士，學費、雅思托福分數與截止｜海外督導 OTC",
+ "shareImageZh": "/assets/social/japan-sgu-planning-share-20261218.png",
+ "socialImageVersion": "v=20261218-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-18",
+ "feeScope": "選校評估免費。申請代辦 ¥2,800 五所（可付等值港幣或台幣），含文書、翻譯與網申。OTC 不保證錄取。",
+ "thirdPartyCosts": "申請費、考試費、學歷認證、簽證、學費及生活費由本人支付。",
+ "outcomes": "錄取及獎學金由學校決定，OTC 不作保證。",
+ "intro": "日本有一批大學可以全程用英語讀完本科或碩士，不用先考日語 N1。國立大學學費一年 ¥535,800 起，比英美便宜很多；早稻田、慶應、上智、ICU 等私立學費約一年一百多萬日圓。本頁按地區列出主要英授項目，右上角是 QS 2027 世界大學綜合排名（沒有排名的寫學校類別），學費、語言分數、截止日都附官方連結；查不到官方數字的寫「以官網為準」或註明第三方。東大的 PEAK 已停招，改為 2027 年 9 月開課的東大設計學部。頁底附全部已核對項目一覽。",
+ "cards": [
+  [
+   "本科東京",
+   "東大設計",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京大學 <i>The University of Tokyo</i></span><span class=\"ap-qs\">QS 2027 第 39</span></p><p class=\"ap-en\">UTokyo College of Design（BA/MA 五年一貫）</p><div class=\"ap-tags\"><span>全英授課</span><span>五年本碩</span><span>招100人</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京</dd><dt>入學</dt><dd>2027 年 9 月首屆</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥282,000（現行）；學費見簡章</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線；須交 IB、A Level、SAT 等至少一項</dd><dt>語言</dt><dd class=ap-score>須交校方指定英語考試，預期分數見簡章</dd><dt>面試</dt><dd>英語面試，海外考生不必赴日</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>東大唯一新開的全英本科；原來的 PEAK 已在 2026 年秋季停招。申請東大設計就不能同時報東大其他 2027 年 4 月入學項目。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://design.adm.u-tokyo.ac.jp/"
+    },
+    "more": "<p>東京大學新設學部 UTokyo College of Design，2027 年 9 月開課，學士＋修士五年一貫，全程英語授課，計劃每屆 100 人（Route A、B 各 50 人）。英語成績必交，Route B 可按英語教育背景申請豁免；須提交至少一項統一考試或資格（IB、國際 A Level、SAT、ACT、各國統一考試等），面試以英語進行。入學金現行 282,000 日圓，2027 年學費以簡章為準。東大本科英語項目 PEAK 已於 2026 年秋季最後一次招生。</p><p class=\"cd-src\">來源：東京大學 UTokyo College of Design 招生概要及常見問題。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科東京",
+   "融合理工",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京科學大學 <i>Institute of Science Tokyo</i></span><span class=\"ap-qs\">QS 2027 第 97</span></p><p class=\"ap-en\">Global Scientists and Engineers Program（GSEP）B.Eng.</p><div class=\"ap-tags\"><span>四月入學</span><span>原東京工大</span><span>多為公費</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京大岡山</dd><dt>入學</dt><dd>每年 4 月</dd><dt>學費</dt><dd class=ap-fee>約 ¥635,400／年（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，看高中數理成績</dd><dt>語言</dt><dd class=ap-score>須交托福、雅思或托業；第三方列托福 80／雅思 6</dd><dt>提醒</dt><dd class=ap-tbd>名額以文部科學省獎學金生為主，自費生少</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工底子好、想拿日本政府獎學金的可以衝；2028 屆起選拔方式會改。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.isct.ac.jp/en/013/undergraduate/programs/gsep"
+    },
+    "more": "<p>GSEP 是東京科學大學（原東京工業大學）第一個英語授課工學士項目，屬融合理工學系，4 月入學。錄取者多為文部科學省獎學金生，免申請費、入學金及學費；少量自費生也可錄取。英語成績可交托福 iBT、托業或雅思；校方表示 2028 學年入學起選拔方式將調整。</p><p class=\"cd-src\">來源：東京科學大學 GSEP 招生頁；學費為第三方資料。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科東京",
+   "國際教養",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">School of International Liberal Studies（SILS）BA</p><div class=\"ap-tags\"><span>九月入學</span><span>英語授課</span><span>書面審查</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京早稻田</dd><dt>入學</dt><dd>9 月（另有 4 月）</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥200,000；2027 起每學期約 ¥845,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，看 IB、A Level、SAT 等</dd><dt>語言</dt><dd class=ap-score>須交托福或雅思，分數見簡章</dd><dt>截止</dt><dd class=ap-tbd>2027 年 9 月入學見簡章</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>早大最熱門的英授本科，文科生首選之一；學費比國立貴三倍左右。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.waseda.jp/fire/sils/assets/uploads/2026/09/2027_September_Guide.pdf"
+    },
+    "more": "<p>早稻田大學國際教養學部（SILS）英語學位可 9 月入學，採書面審查（AO），接受多種標準化考試。學費按台灣推薦入學簡章整理：入學金 200,000 日圓，2027 年起每學期約 845,000 日圓。申請時程、成績要求以 2027 年 9 月入學簡章為準。</p><p class=\"cd-src\">來源：早稻田大學 SILS 2027 年 9 月入學申請指南；學費取自早大推薦入學簡章。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科東京",
+   "早大英授",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">English-based Undergraduate Programs（政經、社科 TAISI、文構、理工）</p><div class=\"ap-tags\"><span>六個學部</span><span>九月入學</span><span>AO書審</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學部</dt><dd>政治經濟、社會科學（TAISI）、文化構想、基幹／創造／先進理工</dd><dt>學費</dt><dd class=ap-fee>按學部，見早大學費表</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設統一分數線，看標準化考試</dd><dt>語言</dt><dd class=ap-score>英語成績必交，各學部分數見簡章</dd><dt>理工</dt><dd>基幹理工每屆約 30 人</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>除了國際教養，早大還有五個學部能用英語讀本科，理工也有。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.waseda.jp/inst/admission/en/undergraduate/english/"
+    },
+    "more": "<p>早稻田大學共有六個本科學部設英語學位項目，9 月入學，採 AO 書面審查；學費每年分兩期繳交，首年在入學手續時繳入學金及第一學期學費。基幹理工學部英語項目每屆約 30 人。</p><p class=\"cd-src\">來源：早稻田大學國際招生辦公室英語本科項目頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科東京",
+   "慶應經濟",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">慶應義塾大學 <i>Keio University</i></span><span class=\"ap-qs\">QS 2027 第 213</span></p><p class=\"ap-en\">PEARL – Program in Economics for Alliances, Research and Leadership（BA Economics）</p><div class=\"ap-tags\"><span>九月入學</span><span>每年約100人</span><span>須IB或SAT</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京三田、橫濱日吉</dd><dt>入學</dt><dd>每年 9 月</dd><dt>學費</dt><dd class=ap-fee>¥1,300,000／年＋雜費 ¥8,350；入學金 ¥200,000（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>須交 IB 或 SAT（2027 起不收 ACT）</dd><dt>語言</dt><dd class=ap-score>須交托福或雅思，不設最低分</dd><dt>材料</dt><dd>書面陳述、兩分鐘影片、推薦信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>慶應唯一全英經濟本科，名額少；沒有 IB 或 SAT 就報不了。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.keio.ac.jp/en/admissions/faculty/examinations/pearl/"
+    },
+    "more": "<p>慶應義塾大學經濟學部 PEARL 為全英語四年制經濟學士，9 月入學，每年約錄取 100 人。申請人須提交托福 iBT 或雅思（不設最低分，不可用其他考試代替），並提交 IB 或 SAT；2027 年 9 月入學起不再接受 ACT。2026 學年費用：學費 1,300,000 日圓、其他 8,350 日圓、入學金 200,000 日圓。分多期申請，第一期 2026 年 10 月下旬開始。</p><p class=\"cd-src\">來源：慶應義塾大學 PEARL 招生頁及常見問題；費用取自 JPSS 校方資料。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科東京",
+   "慶應GIGA",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">慶應義塾大學 <i>Keio University</i></span><span class=\"ap-qs\">QS 2027 第 213</span></p><p class=\"ap-en\">GIGA Program – Policy Management / Environment and Information Studies</p><div class=\"ap-tags\"><span>九月四月</span><span>湘南藤澤</span><span>冬季AO</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>校區</dt><dd>湘南藤澤（SFC）</dd><dt>入學</dt><dd>2027 年 9 月或 2028 年 4 月</dd><dt>學費</dt><dd class=ap-fee>以慶應學費表為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，書面＋面談</dd><dt>語言</dt><dd class=ap-score>英語能力證明見簡章</dd><dt>申請</dt><dd class=ap-tbd>冬季 AO 2026 已發簡章</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀政策、資訊、跨學科，又想在慶應用英語讀，看 GIGA。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.keio.ac.jp/files/31a8871c19a7ab6b3e2cd1a273809b240e2d7915fddf2672a6ae6b6c7a43fb7e"
+    },
+    "more": "<p>慶應 SFC 綜合政策學部與環境資訊學部的 GIGA 項目以英語授課，冬季 AO 2026 簡章適用 2027 年 9 月及 2028 年 4 月入學，2026 年 12 月 1 日更新。</p><p class=\"cd-src\">來源：慶應義塾大學 GIGA 冬季 AO 2026 申請指南。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科東京",
+   "上智國際",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">上智大學 <i>Sophia University</i></span><span class=\"ap-qs\">東京私立</span></p><p class=\"ap-en\">Faculty of Liberal Arts（BA Liberal Arts）</p><div class=\"ap-tags\"><span>春秋入學</span><span>英語授課</span><span>學費減免</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京四谷</dd><dt>入學</dt><dd>4 月或 9 月</dd><dt>學費</dt><dd class=ap-fee>每學期約 ¥531,000–571,000＋設施費 ¥30,000（2025）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，看高中成績與考試</dd><dt>語言</dt><dd class=ap-score>英語分數以 2027 簡章為準</dd><dt>獎學</dt><dd class=ap-yes>可申請三分之一、一半或全額學費減免</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>市中心位置好、文科選擇多，學費在私立裡不算最貴。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://adm.sophia.ac.jp/eng/admissions/"
+    },
+    "more": "<p>上智大學國際教養學部（FLA）全英語授課，春秋兩季入學。2025 年費用表按學期收費，約 531,000–571,000 日圓，另加每學期設施費 30,000 日圓；校方設三分之一、一半及全額學費減免。英語分數要求以 2027 年簡章為準。</p><p class=\"cd-src\">來源：上智大學國際教養學部招生資料（2025 年費用表）。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科東京",
+   "基督教大",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國際基督教大學 <i>International Christian University (ICU)</i></span><span class=\"ap-qs\">文理學院</span></p><p class=\"ap-en\">College of Liberal Arts – English Language Based Admissions（ELBA）</p><div class=\"ap-tags\"><span>四月九月</span><span>通識文理</span><span>雙語校園</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京三鷹</dd><dt>入學</dt><dd>4 月或 9 月</dd><dt>學費</dt><dd class=ap-fee>一年約 ¥1,521,000（2026，按校方分期推算）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，看高中成績與考試</dd><dt>語言</dt><dd class=ap-score>推薦入學雅思 6.5 起；一般申請見簡章</dd><dt>申請</dt><dd class=ap-tbd>2027 年 9 月入學 2027 年 1 月開放</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>小班通識、日英雙語，適合還沒定專業的學生。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.icu.ac.jp/en/admissions/"
+    },
+    "more": "<p>ICU 以英語為主的申請（ELBA）可 4 月或 9 月入學，2027 年 9 月入學於 2027 年 1 月開放申請；推薦入學路線雅思最低 6.5。2026 學年三分之二學年費加設施費為 1,014,000 日圓，推算全年約 1,521,000 日圓。</p><p class=\"cd-src\">來源：國際基督教大學招生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "京大iUP",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">京都大學 <i>Kyoto University</i></span><span class=\"ap-qs\">QS 2027 第 64</span></p><p class=\"ap-en\">Kyoto University International Undergraduate Program（Kyoto iUP）</p><div class=\"ap-tags\"><span>4.5年</span><span>半年預科</span><span>學費全免</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>京都</dd><dt>入學</dt><dd>10 月預科，之後 4 年本科</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥282,000 全免；學費 ¥535,800／年 全免或部分減免</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>高中畢業或 IB、A Level 等</dd><dt>語言</dt><dd class=ap-score>托福或雅思（2024 年 11 月後考），分數見簡章；申請時不要求日語</dd><dt>截止</dt><dd class=ap-no>2027 年 10 月屆 2026/12/3（已過）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不會日語也能報，先讀半年日語預科，本科課程主要用日語上；獎學金每月最高 ¥120,000。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.iup.kyoto-u.ac.jp/student-support"
+    },
+    "more": "<p>京都大學 iUP 為 4.5 年項目：半年預科加四年本科。所有學生免入學金，四年半學費全免或部分減免；預科期間每月最高 120,000 日圓獎學金。費用：申請費 9,800（預科）／17,000（本科），入學金 282,000，學費每年 535,800 日圓。2027 年 10 月屆申請截止為 2026 年 12 月 3 日。</p><p class=\"cd-src\">來源：Kyoto iUP 財務支援頁；截止日為第三方整理。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "阪大人科",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大阪大學 <i>The University of Osaka</i></span><span class=\"ap-qs\">QS 2027 第 95</span></p><p class=\"ap-en\">Human Sciences International Undergraduate Degree Program（HUS）</p><div class=\"ap-tags\"><span>十月入學</span><span>全英授課</span><span>人間科學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>大阪吹田</dd><dt>入學</dt><dd>每年 10 月</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥282,000；學費 ¥535,800／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>看 IB、SAT、ACT、AP 等</dd><dt>語言</dt><dd class=ap-score>雅思 6.5（單項不低於 6.0）；托福 85</dd><dt>申請</dt><dd class=ap-tbd>2028 屆提前到 11 月起</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想在關西讀社科、日本研究，國立學費，性價比高。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iudp.hus.osaka-u.ac.jp/wp-content/uploads/2026/07/2027-HUS-Application-Guidelines.pdf"
+    },
+    "more": "<p>大阪大學人間科學部國際本科項目全英語授課，10 月入學，方向包括多元共融、日本研究、政治與全球研究。語言要求雅思 6.5（各單項不低於 6.0）或托福 iBT 85。2028 年入學的申請期提前一個月，為 2027 年 11 月 1 日至 12 月 5 日。</p><p class=\"cd-src\">來源：大阪大學 HUS 2027 年申請指南及時程變更通知；分數取自日本大使館整理表。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "阪大理學",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大阪大學 <i>The University of Osaka</i></span><span class=\"ap-qs\">QS 2027 第 95</span></p><p class=\"ap-en\">International Undergraduate Program in Science（IUPS）</p><div class=\"ap-tags\"><span>四月入學</span><span>含日語預科</span><span>化數物生</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>大阪豐中</dd><dt>學制</dt><dd>1 年預備教育＋4 年本科</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥282,000；學費 ¥535,800／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>須交 IB 數理 HL、A Level 或 EJU</dd><dt>語言</dt><dd class=ap-score>托福 80；雅思 6.0</dd><dt>日語</dt><dd class=ap-tbd>入學後讀日語預備課程</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理科生想進阪大，這條路有日語預科，適合零日語。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sci.osaka-u.ac.jp/en/iups/pdf/Application-Guidelines-for-the-Special%20Entrance-Examination-for-the-IUPS_April-2027-Enrollment.pdf"
+    },
+    "more": "<p>大阪大學國際科學特別入試（IUPS）設化學、數學、物理、生物，先讀一年日語研修及預備教育，再讀四年本科，2027 年 4 月入學。英語要求托福 iBT 80 或雅思 6.0；學科須提交 IB（數學、物理、化學 HL）、A Level 或 EJU 成績。</p><p class=\"cd-src\">來源：大阪大學 IUPS 2027 年 4 月入學申請指南；分數取自日本大使館整理表。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "東北FGL",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東北大學 <i>Tohoku University</i></span><span class=\"ap-qs\">QS 2027 第 102</span></p><p class=\"ap-en\">Future Global Leadership（FGL）Undergraduate Courses</p><div class=\"ap-tags\"><span>十月入學</span><span>化學機械</span><span>海洋生物</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>宮城仙台</dd><dt>入學</dt><dd>每年 10 月</dd><dt>學費</dt><dd class=ap-fee>申請費 ¥5,000；入學金 ¥282,000；學費見簡章</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>須交數學、物理、化學標準化考試（EJU、ACT、AP、A Level、IB 等）</dd><dt>語言</dt><dd class=ap-score>托福 79；雅思 6.0</dd><dt>申請</dt><dd class=ap-tbd>每年 1 月（2026 屆 1/6–1/15）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>仙台生活費低，理科生、想讀機械航太或海洋生物可以看。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.insc.tohoku.ac.jp/english/?p=13695"
+    },
+    "more": "<p>東北大學 FGL 本科以英語授課，10 月入學，每年 1 月申請，設先進分子化學（AMC）、國際機械航太工程（IMAC-U）、應用海洋生物（AMB）。英語要求托福 iBT 79 或雅思 6.0；須提交數理標準化考試成績。申請費 5,000 日圓，入學金 282,000 日圓。另外東北大學 2027 年 4 月新設 Gateway College。</p><p class=\"cd-src\">來源：東北大學 FGL 招生頁與 2026 年申請指南。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "名大G30",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">名古屋大學 <i>Nagoya University</i></span><span class=\"ap-qs\">QS 2027 第 156</span></p><p class=\"ap-en\">Global 30 International Programs（10 個本科項目）</p><div class=\"ap-tags\"><span>十月入學</span><span>十個本科</span><span>兩輪申請</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>愛知名古屋</dd><dt>專業</dt><dd>汽車工程、物理、化學、生物、法學、經濟、日本與亞洲文化</dd><dt>學費</dt><dd class=ap-fee>國立標準，見簡章</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>高中 12 年學歷或 IB、A Level 等</dd><dt>語言</dt><dd class=ap-score>托福、雅思或多鄰國，最低分見簡章附錄一</dd><dt>申請</dt><dd class=ap-tbd>第一輪 2026/11/19 截止；第二輪 2027/1/5–1/21（部分項目）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀汽車工程就看名大，全英授課，入學不要求日語。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf"
+    },
+    "more": "<p>名古屋大學 G30 共有 10 個本科、19 個研究生英語學位項目，入學不要求日語。2027 年 10 月入學：第一輪 2026 年 11 月 2 日至 19 日；第二輪（僅部分項目）2027 年 1 月 5 日至 21 日。英語成績可交托福、雅思或多鄰國；在英語授課中學讀滿四年可豁免。</p><p class=\"cd-src\">來源：名古屋大學 G30 2027 年招生要求及新聞稿。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "九大工學",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">九州大學 <i>Kyushu University</i></span><span class=\"ap-qs\">QS 2027 第 171</span></p><p class=\"ap-en\">International Undergraduate Programs in Engineering（EECS、應用化學、機械、土木）</p><div class=\"ap-tags\"><span>十月入學</span><span>工學四科</span><span>半額減免</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>福岡</dd><dt>入學</dt><dd>2027 年 10 月 1 日開學</dd><dt>學費</dt><dd class=ap-fee>國立標準，可申請學費半免</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>見 2027 年申請說明</dd><dt>語言</dt><dd class=ap-score>英語成績分數見簡章</dd><dt>獎學</dt><dd class=ap-yes>學費半免、文部科學省獎學金、九大國際本科獎學金</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>九州生活費更低，工科四個方向都是英語授課。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kyushu-u.ac.jp/f/66827/ENG_2027_Application%20Instruction.pdf"
+    },
+    "more": "<p>九州大學工學國際本科項目為四年制，除日語課外全部英語授課，設電氣電子與資訊、應用化學、機械工程、土木工程，2027 年 10 月 1 日開學。設學費半免、文部科學省獎學金及九州大學國際本科獎學金。</p><p class=\"cd-src\">來源：九州大學 2027 年 10 月入學申請說明。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "APU",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">立命館亞洲太平洋大學 <i>Ritsumeikan Asia Pacific University (APU)</i></span><span class=\"ap-qs\">別府私立</span></p><p class=\"ap-en\">Asia Pacific Studies / International Management / Sustainability and Tourism</p><div class=\"ap-tags\"><span>四月九月</span><span>國際學生多</span><span>學費減免</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>大分別府</dd><dt>入學</dt><dd>4 月或 9 月</dd><dt>學費</dt><dd class=ap-fee>入學金 ¥200,000；2027 首年學費 ¥1,455,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，看高中成績</dd><dt>語言</dt><dd class=ap-score>雅思 6.0；托福 75</dd><dt>減免</dt><dd class=ap-yes>學費減免 30%–100%</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>約一半學生來自海外，門檻相對友善，減免名額多。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.apu.ac.jp/my/admissions/how_to_apply?lang=en"
+    },
+    "more": "<p>APU 本科設亞洲太平洋學、國際經營、永續觀光三個學部，英語基準入學可 4 月或 9 月入學。英語要求雅思 6.0 或托福 iBT 75。入學金 200,000 日圓，2027 學年首年學費合計 1,455,000 日圓；校方設 30%–100% 學費減免。</p><p class=\"cd-src\">來源：APU 國際招生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "本科地方",
+   "立命國際",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">立命館大學 <i>Ritsumeikan University</i></span><span class=\"ap-qs\">關西私立</span></p><p class=\"ap-en\">Global Studies Major（College of International Relations）</p><div class=\"ap-tags\"><span>九月入學</span><span>京都校區</span><span>國際關係</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>京都</dd><dt>入學</dt><dd>9 月</dd><dt>學費</dt><dd class=ap-fee>以立命館學費表為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線，看高中成績</dd><dt>語言</dt><dd class=ap-score>雅思 6.0；托福 76</dd><dt>截止</dt><dd class=ap-tbd>見當年簡章</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想在京都讀國際關係，又想學費低於東京私立，可以比較。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://en.ritsumei.ac.jp/e-ug/apply/howto.html/"
+    },
+    "more": "<p>立命館大學國際關係學部 Global Studies 專業以英語授課。英語要求雅思 6.0 或托福 iBT 76。學費及截止日以當年簡章為準。</p><p class=\"cd-src\">來源：立命館大學國際招生資料。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "東大公策",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東京大學 <i>The University of Tokyo</i></span><span class=\"ap-qs\">QS 2027 第 39</span></p><p class=\"ap-en\">Master of Public Policy, International Program（MPP/IP）</p><div class=\"ap-tags\"><span>兩年碩士</span><span>九月四月</span><span>強烈建議GRE</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>研究科</dt><dd>公共政策大學院 GraSPP</dd><dt>學費</dt><dd class=ap-fee>國立研究生標準，見簡章；申請費 ¥30,000（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設分數線</dd><dt>語言</dt><dd class=ap-score>須交雅思（學術類）或托福，分數見簡章附錄</dd><dt>時程</dt><dd class=ap-tbd>2026 屆 11/1–12/3 網申；2027 屆簡章 2026 年 8 月發</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>東大最成熟的英授碩士之一，政策、國際關係背景都能報。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.pp.u-tokyo.ac.jp/en/mppip/admissions/apply-now"
+    },
+    "more": "<p>東京大學公共政策大學院國際項目（MPP/IP）兩年制。2026 屆網申期為 2025 年 11 月 1 日至 12 月 3 日，雅思／托福須在申請截止前兩年內考取，並由考試機構直接寄送；GRE 強烈建議提交。2027 屆申請指南 2026 年 8 月公布。</p><p class=\"cd-src\">來源：東京大學 GraSPP 招生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "早大亞太",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">Graduate School of Asia-Pacific Studies（GSAPS）MA in International Relations</p><div class=\"ap-tags\"><span>四月九月</span><span>英語授課</span><span>國際關係</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京早稻田</dd><dt>學費</dt><dd class=ap-fee>首期繳 ¥1,004,500（含註冊費、學費及雜費）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設 GPA 要求</dd><dt>語言</dt><dd class=ap-score>英授研究科常見雅思 6.5；托福 90，以簡章為準</dd><dt>提醒</dt><dd class=ap-tbd>2027 年起招生方式有調整</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想讀亞太國際關係，早大 GSAPS 的英語課程最多。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.waseda.jp/fire/gsaps/en/admissions/maadmissions"
+    },
+    "more": "<p>早稻田大學亞洲太平洋研究科（GSAPS）英語項目可 4 月或 9 月入學。入學手續首期繳費 1,004,500 日圓（含註冊費、學費及雜費），早大畢業生 704,500 日圓。2027 年起招生方式有變動，詳見研究科公告。</p><p class=\"cd-src\">來源：早稻田大學 GSAPS 入學手續指南（2027 年 4 月入學）。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "早大政治",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">Graduate School of Political Science – Master of Arts in Political Science</p><div class=\"ap-tags\"><span>九月入學</span><span>英語授課</span><span>政治新聞</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京早稻田</dd><dt>學費</dt><dd class=ap-fee>見早大研究生學費表</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>未設 GPA 要求</dd><dt>語言</dt><dd class=ap-score>托福 90（新制 4.5）；雅思 6.5；托業 900</dd><dt>申請</dt><dd class=ap-tbd>2027/1/29–2/17（2027 年 9 月入學）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>分數線寫得清楚，現在準備 2027 年 9 月入學還來得及。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.waseda.jp/fpse/gsps/?page_id=5432"
+    },
+    "more": "<p>早稻田大學政治學研究科英語碩士，2027 年 9 月入學一般申請期為 2027 年 1 月 29 日至 2 月 17 日。語言最低分：托福 iBT 90（2026 年 1 月 21 日後考取者為新制 4.5）、雅思 6.5、托業 900；不設 GPA 要求。</p><p class=\"cd-src\">來源：早稻田大學政治學研究科招生頁；早大 2027 學年英語研究所要求一覽。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "一橋MBA",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一橋大學 <i>Hitotsubashi University</i></span><span class=\"ap-qs\">一橋ICS</span></p><p class=\"ap-en\">Hitotsubashi ICS – Master of Business Administration（MBA）</p><div class=\"ap-tags\"><span>九月入學</span><span>須工作經驗</span><span>AACSB認證</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京神保町</dd><dt>學費</dt><dd class=ap-fee>見一橋 ICS 學費頁</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>須有學士學位、16 年教育</dd><dt>語言</dt><dd class=ap-score>托福或雅思，由考試機構直接寄送</dd><dt>申請</dt><dd class=ap-tbd>第二輪約至 2027/2/4（第三方）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有工作經驗、想在東京讀英授 MBA，一橋 ICS 是首選之一。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ics.hub.hit-u.ac.jp/mba/apply/"
+    },
+    "more": "<p>一橋大學商學研究科國際企業戰略專攻（ICS）MBA 全英語授課，要求至少 16 年教育及學士學位，托福／雅思成績須由考試機構直接寄送。2027 年 9 月入學第二輪申請期約 2026 年 11 月 9 日至 2027 年 2 月 4 日（第三方整理）。</p><p class=\"cd-src\">來源：一橋 ICS 申請頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "政策研究",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">政策研究大學院大學 <i>National Graduate Institute for Policy Studies (GRIPS)</i></span><span class=\"ap-qs\">國立研究院</span></p><p class=\"ap-en\">Master's Programs in Public Policy（MP1 一年制／MP2 兩年制）</p><div class=\"ap-tags\"><span>十月入學</span><span>公務員為主</span><span>多有獎學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京六本木</dd><dt>學費</dt><dd class=ap-fee>視獎學金，可免學費及入學金</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位，成績優良</dd><dt>語言</dt><dd class=ap-score>須交托福 iBT 或雅思學術類</dd><dt>背景</dt><dd class=ap-tbd>多數項目要求公共部門工作經驗</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在政府、公營機構工作的人最適合，拿獎學金的比例高。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.grips.ac.jp/en/admissions/apply/"
+    },
+    "more": "<p>GRIPS 為日本政府設立的國立政策研究生院，碩士項目全英語授課，主要招收政府官員及公共部門專業人士，2027 年 10 月入學。按獎學金方案可涵蓋學費、入學金、每月生活費及往返機票。</p><p class=\"cd-src\">來源：GRIPS 2027–2028 碩士項目資料。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "名大研究",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">名古屋大學 <i>Nagoya University</i></span><span class=\"ap-qs\">QS 2027 第 156</span></p><p class=\"ap-en\">Global 30 Graduate Programs（19 個碩博項目）</p><div class=\"ap-tags\"><span>十月入學</span><span>理工醫經</span><span>逐項申請</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>愛知名古屋</dd><dt>項目</dt><dd>汽車、土木環境、物理數學、化學、生物、公共衛生、經濟、語言學等</dd><dt>學費</dt><dd class=ap-fee>國立研究生標準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位；先過資格審查</dd><dt>語言</dt><dd class=ap-score>托福、雅思或多鄰國，最低分按項目</dd><dt>提醒</dt><dd class=ap-tbd>部分項目滾動招生</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工、公共衛生想用英語讀研，名大可選項目最多。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.g30.nagoya-u.ac.jp/?p=1438"
+    },
+    "more": "<p>名古屋大學 G30 共有 19 個研究生英語學位項目，入學不要求日語。各項目分別公布招生要求，資格審查材料須在截止前一個月寄達；部分項目採滾動招生。</p><p class=\"cd-src\">來源：名古屋大學 G30 招生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "碩博課程",
+   "國際大學",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國際大學 <i>International University of Japan (IUJ)</i></span><span class=\"ap-qs\">新潟私立</span></p><p class=\"ap-en\">International Relations / International Development / MBA</p><div class=\"ap-tags\"><span>全英校園</span><span>碩士為主</span><span>九月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>新潟南魚沼</dd><dt>項目</dt><dd>國際關係、國際發展、公共管理、MBA（一年或兩年）、數位轉型</dd><dt>學費</dt><dd class=ap-fee>見 IUJ 學費頁</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>學士學位</dd><dt>語言</dt><dd class=ap-score>英語成績見簡章</dd><dt>特色</dt><dd class=ap-yes>全校英語授課、住宿制</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>全日本少有的全英語研究生院，政府獎學金生多。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.iuj.ac.jp/admissions/"
+    },
+    "more": "<p>國際大學（IUJ）為全英語授課的研究生院，設國際關係研究科與國際經營學研究科，課程包括國際關係、國際發展、公共管理與政策分析、一年或兩年制 MBA、數位轉型等。</p><p class=\"cd-src\">來源：國際大學招生頁。</p><p class=\"cd-src\">核對日期 2026-12-18。</p>"
+   }
+  ],
+  [
+   "申請流程",
+   "先做評估",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">背景與目標 <i>Profile check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free first review</p><div class=\"ap-tags\"><span>學歷體系</span><span>語言成績</span><span>預算</span></div><div class=\"ap-g\"><b>會先看</b><dl><dt>背景</dt><dd>學校、課程體系、成績、專業</dd><dt>語言</dt><dd>雅思／托福，有沒有日語</dd><dt>目標</dt><dd class=ap-yes>留日工作還是轉去英語國家</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先講清楚預算和畢業想去哪，選校才不會亂。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "申請流程",
+   "選校比較",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">建清單比條件 <i>Shortlist</i></span><span class=\"ap-v tbd\">逐校核對</span></p><p class=\"ap-en\">Compare programmes</p><div class=\"ap-tags\"><span>資格</span><span>考試</span><span>截止</span></div><div class=\"ap-g\"><b>逐校列</b><dl><dt>資格</dt><dd class=ap-score>學歷是否符合、要不要 SAT／IB／A Level／EJU</dd><dt>語言</dt><dd class=ap-score>雅思／托福分數與有效期</dd><dt>時間</dt><dd class=ap-tbd>多數 9–10 月入學，前一年秋冬截止</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>高考、香港文憑、台灣高中、IB 的要求不能混用，一校一校看。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "申請流程",
+   "材料遞交",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">文書與網申 <i>Documents</i></span><span class=\"ap-v ok\">代辦</span></p><p class=\"ap-en\">Apply online</p><div class=\"ap-tags\"><span>陳述</span><span>推薦信</span><span>成績單</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>文書</dt><dd>個人陳述、研究計畫（碩博）</dd><dt>推薦</dt><dd>本人找推薦人，OTC 起草，推薦人簽名</dd><dt>網申</dt><dd class=ap-yes>OTC 預填，本人核對簽名</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>文書、翻譯和網申我們做，你只要核對。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "申請流程",
+   "錄取赴日",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽證與入學 <i>After offer</i></span><span class=\"ap-v tbd\">按學校</span></p><p class=\"ap-en\">COE · visa</p><div class=\"ap-tags\"><span>在留資格</span><span>住宿</span><span>繳費</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>簽證</dt><dd class=ap-score>學校代辦在留資格認定證明書（COE），再辦留學簽證</dd><dt>繳費</dt><dd class=ap-tbd>按通知期限繳入學金和首期學費</dd><dt>住宿</dt><dd>宿舍名額少，錄取後立刻申請</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錄取後別拖，宿舍和繳費都有期限。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
+    }
+   }
+  ],
+  [
+   "費用預算",
+   "國立學費",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立大學 <i>National universities</i></span><span class=\"ap-v ok\">最便宜</span></p><p class=\"ap-en\">Standard fee</p><div class=\"ap-tags\"><span>入學金</span><span>學費</span><span>1.2倍上限</span></div><div class=\"ap-g\"><b>標準額</b><dl><dt>學費</dt><dd class=ap-fee>每年 ¥535,800</dd><dt>入學金</dt><dd class=ap-fee>¥282,000</dd><dt>上限</dt><dd class=ap-tbd>各校可調高至 1.2 倍；東大 2025 起 ¥642,960</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>國立學費一年約人民幣兩萬多，是英國的零頭。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "費用預算",
+   "私立學費",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">私立大學 <i>Private universities</i></span><span class=\"ap-v tbd\">貴一截</span></p><p class=\"ap-en\">Varies</p><div class=\"ap-tags\"><span>早慶</span><span>上智ICU</span><span>APU</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>慶應 PEARL</dt><dd class=ap-fee>¥1,300,000／年（2026）</dd><dt>ICU</dt><dd class=ap-fee>約 ¥1,521,000／年（2026）</dd><dt>APU</dt><dd class=ap-fee>首年 ¥1,455,000（2027）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>私立英授一年一百多萬日圓，但減免和獎學金也多。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "費用預算",
+   "打工上限",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">留學生打工 <i>Part-time work</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Permission required</p><div class=\"ap-tags\"><span>資格外活動</span><span>每週28小時</span><span>長假8小時</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>學期中</dt><dd class=ap-score>每週最多 28 小時</dd><dt>長假</dt><dd class=ap-score>每天最多 8 小時</dd><dt>先辦</dt><dd class=ap-no>資格外活動許可；不可在風俗場所打工</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工能補生活費，但不能指望付學費。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
+    }
+   }
+  ],
+  [
+   "費用預算",
+   "獎學減免",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">獎學金與減免 <i>Scholarships</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">JASSO · MEXT · 校內</p><div class=\"ap-tags\"><span>文科省</span><span>JASSO</span><span>校內減免</span></div><div class=\"ap-g\"><b>來源</b><dl><dt>政府</dt><dd>文部科學省（大使館或大學推薦）</dd><dt>JASSO</dt><dd>學習獎勵費等</dd><dt>校內</dt><dd class=ap-yes>京大 iUP、APU、上智等學費減免</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒確定拿到的獎學金，不要算進預算。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinjapan.go.jp/en/planning/scholarship/"
+    }
+   }
+  ],
+  [
+   "服務費用",
+   "免費評估",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">背景評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">First review</p><div class=\"ap-tags\"><span>定位</span><span>選校</span><span>預算</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>評估</dt><dd>背景、語言、預算、目標</dd><dt>結果</dt><dd class=ap-yes>列出可申請的英授項目</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先免費評估，覺得合適再委託。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務費用",
+   "申請代辦",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v ok\">¥2,800 五所</span></p><p class=\"ap-en\">5 schools</p><div class=\"ap-tags\"><span>文書</span><span>翻譯</span><span>網申</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>代辦費</dt><dd class=ap-fee>¥2,800 五所（可付等值港幣或台幣）</dd><dt>包括</dt><dd class=ap-yes>文書、翻譯、推薦信起草、網申</dd><dt>另付</dt><dd class=ap-tbd>申請費、考試、學費、簽證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>五所起做，多加的學校免費幫你加。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "不會日語",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">不會日語能讀嗎 <i>No Japanese?</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">English-taught degrees</p><div class=\"ap-tags\"><span>英授學位</span><span>日語選修</span><span>求職</span></div><div class=\"ap-g\"><b>答</b><dl><dt>入學</dt><dd class=ap-yes>英授學位多數不要求日語</dd><dt>例外</dt><dd class=ap-tbd>京大 iUP、阪大理學先讀日語預科</dd><dt>就業</dt><dd class=ap-tbd>想留日工作，在學期間要把日語讀上去</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>能入學不等於好找工作，日語最好同步學。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "東大PEAK",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東大 PEAK 還招嗎 <i>UTokyo PEAK</i></span><span class=\"ap-v no\">已停招</span></p><p class=\"ap-en\">Replaced by College of Design</p><div class=\"ap-tags\"><span>2026停招</span><span>新設學部</span><span>2027開課</span></div><div class=\"ap-g\"><b>答</b><dl><dt>PEAK</dt><dd class=ap-no>2026 年秋季入學為最後一屆</dd><dt>替代</dt><dd class=ap-yes>UTokyo College of Design，2027 年 9 月開課</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想進東大用英語讀本科，現在只能看東大設計學部。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://design.adm.u-tokyo.ac.jp/"
+    }
+   }
+  ],
+  [
+   "常見問題",
+   "高考可用",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">高考成績能用嗎 <i>Gaokao accepted?</i></span><span class=\"ap-v tbd\">逐校看</span></p><p class=\"ap-en\">Check each school</p><div class=\"ap-tags\"><span>高考</span><span>SAT</span><span>IB</span></div><div class=\"ap-g\"><b>答</b><dl><dt>情況</dt><dd class=ap-tbd>有的學校接受各國統一考試，有的指定 IB、SAT</dd><dt>例子</dt><dd class=ap-no>慶應 PEARL 只收 IB 或 SAT</dd><dt>東大</dt><dd class=ap-yes>東大設計接受各國統一考試之一</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先說你手上有什麼成績，我們按學校條文對。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ]
 }
