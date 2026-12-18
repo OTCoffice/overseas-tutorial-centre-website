@@ -108,6 +108,7 @@ const groups=[
       ["法國高商","/zh/services/france-business-schools/","IÉSEG、NEOMA、emlyon、EDHEC、SKEMA；選校、GMAT 與申請規劃。"],
       ["香水院校","/zh/services/france-perfume-schools/","法國香水、香妝、奢侈品營銷課程 26 個：格拉斯、尼斯、巴黎、凡爾賽，附學費與入學要求。"],
       ["設計申請","/zh/services/design-application-coaching/","選校、作品集、語言與文件的申請計畫。"],
+      ["科學插畫","/zh/services/scientific-illustration/","設計＋生物：醫學插畫、科學插畫本科直讀與美加英荷碩士學費、要求與作品集。"],
       ["動畫作品","/zh/services/animation-portfolio-support/","動畫升學初評、作品規劃、導師匹配與面談準備。"],
       ["德國雙元","/zh/services/germany-ausbildung/","職業培訓、德語、申請材料及中介合約查核。"],
       ["動物護理","/zh/services/germany-animal-care-ausbildung/","德國動物護理員雙元制：動物園、收容寄養、實驗臨床三方向，培訓位與簽證。"],

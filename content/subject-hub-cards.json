@@ -485,6 +485,21 @@
   },
   {
    "tab": "藝術音樂",
+   "group": "art",
+   "title": "科學插畫",
+   "region": "插畫",
+   "desc": "設計加生物：醫學插畫本科直讀與美加英荷碩士。",
+   "chips": [
+    "醫學插畫",
+    "生物"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/scientific-illustration/"
+   }
+  },
+  {
+   "tab": "藝術音樂",
    "group": "fm",
    "title": "影視留學",
    "region": "影視",
