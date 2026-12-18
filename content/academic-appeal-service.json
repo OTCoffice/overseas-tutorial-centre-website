@@ -1,20 +1,24 @@
 {
   "slug": "academic-appeal-support",
   "path": "/zh/services/academic-appeal-support/",
-  "name": "掛科申訴",
-  "titleZh": "掛科申訴｜成績覆核、學業申訴、材料與流程｜海外督導雙語世界",
-  "summaryZh": "掛科與學業申訴支援：核對院校規則、期限及證據，整理陳述、覆核與學籍通知；了解服務流程、書面報價及結果限制。",
-  "shareImageZh": "/assets/social/academic-appeal-support-share-20261127.png",
-  "socialImageVersion": "v=20261127-1",
+  "name": "作業遲交與學業申訴",
+  "titleZh": "作業遲交與學業申訴｜補交方式、英文信範本與成績覆核｜海外督導 OTC",
+  "summaryZh": "期末作業錯過期限，老師還沒回信，現在能做甚麼？查看交件入口、確認提交紀錄，按課程規定詢問補交。附英文信範本、成績覆核與掛科申訴程序。",
+  "shareImageZh": "/assets/social/academic-appeal-support-share-20261218.png",
+  "socialImageVersion": "v=20261218-1",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "socialTitleZh": "掛科申訴",
+  "socialTitleZh": "作業遲交與學業申訴",
   "bodyFormat": "card-directory",
-  "updated": "2026-11-30",
+  "updated": "2026-12-18",
   "directory": {
-    "title": "掛科申訴",
+    "title": "交件紀錄與申訴程序",
     "tabs": [
+      {
+        "id": "late",
+        "label": "作業遲交"
+      },
       {
         "id": "scope",
         "label": "申訴範圍"
@@ -36,11 +40,59 @@
         "label": "常見問題"
       }
     ],
-    "searchPlaceholder": "搜尋改分、作弊、韓國、補考",
-    "tipLabel": "先看期限",
-    "tip": "按院校通知確認是成績處理還是紀律處分，再查適用程序及截止時間。",
-    "groupTitle": "服務要點",
+    "searchPlaceholder": "搜尋遲交、Canvas、補考",
+    "tipLabel": "交件示例",
+    "tip": "以下用 Canvas 示範。其他平台的按鈕名稱會有差異，是否收件及扣分方式由校方或課程規定。",
+    "groupTitle": "學生服務",
     "cards": [
+      {
+        "id": "due-until",
+        "tab": "late",
+        "region": "Canvas · 日期",
+        "title": "哪一天才關閉入口？",
+        "chips": [
+          "Due",
+          "Available until"
+        ],
+        "desc": "<p class=\"guide-text\">例如週二到期，週五才關閉入口。週三仍可能上傳，系統會標示遲交，是否計分另看課綱。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://community.instructure.com/en/instructure/kb/articles/661207-how-do-i-view-assignments-as-a-student"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>打開該份作業，對照 Due 和 Available until。前者是交件期限，後者是最後開放時間。兩個時間可以相同，亦可能只列出期限。</p><p>資料來源為 Instructure 的 Canvas 指南，2026 年 12 月 18 日核對。</p>"
+      },
+      {
+        "id": "time-zone",
+        "tab": "late",
+        "region": "Canvas · 時間",
+        "title": "兩個日期對不上",
+        "chips": [
+          "公告",
+          "時區"
+        ],
+        "desc": "<p class=\"guide-text\">把作業頁、課綱和老師的更改通知放在一起看。保留顯示完整日期、時間和時區的原始紀錄。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://community.instructure.com/en/instructure/kb/articles/660663-unknown"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>課程與個人設定可能使用不同時區。若同一份作業顯示的日期不一致，先對照時區及適用班別，再請老師核對。沒有書面通知時，如實說明自己記得的日期。</p><p>資料來源為 Instructure 的 Canvas 指南，2026 年 12 月 18 日核對。</p>"
+      },
+      {
+        "id": "submission-receipt",
+        "tab": "late",
+        "region": "Canvas · 收件",
+        "title": "檔案傳完了，算交了嗎？",
+        "chips": [
+          "提交時間",
+          "檔名"
+        ],
+        "desc": "<p class=\"guide-text\">重新開啟該份作業，找提交確認及時間。若有多個版本，核對本次交的是哪一份，保存收件畫面。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://community.instructure.com/en/instructure/kb/articles/661226-how-do-i-know-when-my-assignment-has-been-submitted"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>Canvas 的提交詳情可以用來確認系統是否收件。只看到自己電腦裡的檔案或寄件備份，仍要到指定平台檢查。若沒有確認紀錄，保留錯誤畫面並按校方指引求助。</p><p>資料來源為 Instructure 的 Canvas 指南，2026 年 12 月 18 日核對。</p>"
+      },
       {
         "tab": "scope",
         "title": "申訴依據",
@@ -299,6 +351,6 @@
         }
       }
     ],
-    "footer": "資料核對：2026 年 11 月 30 日。英國、澳洲及韓國例子只作程序說明；其他國家及院校須另查當期規則。"
+    "footer": "Canvas 操作說明核對於 2026 年 12 月 18 日。英國、澳洲及韓國的申訴例子核對於 2026 年 11 月 30 日。辦理前請查所屬院校當期規則。"
   }
 }
