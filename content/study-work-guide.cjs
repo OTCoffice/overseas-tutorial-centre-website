@@ -17,7 +17,7 @@ function section(route) {
 }
 function addGuide(html,route){
   if(!html.includes('<main '))throw Error('Missing main for '+route);
-  const marker='<link rel="stylesheet" href="/assets/study-work-guide.css?v=20261219">';
+  const marker='<link rel="stylesheet" href="/assets/study-work-guide.css?v=20261219b">';
   html=html.replace('留學申請 · 專業陪跑 · 雙語學習','留學申請 · 專業代辦 · 雙語學習');
   if(!html.includes('class="swg"'))html=html.replace(/<main [^>]+>/,m=>m+'\n'+section(route)+'\n');
   if(!html.includes('study-work-guide.css'))html=html.replace('</head>',marker+'\n</head>');

@@ -47,5 +47,13 @@ html:root body.hsp-page #calculator .cd-desc {display:block!important;height:aut
  html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) :is(.actions,.oah-actions) a:is(.btn,.oah-btn) {box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;width:max-content!important;min-width:0!important;min-height:22px!important;max-height:22px!important;height:22px!important;margin:0!important;padding:0 4px!important;font:var(--swg-font)!important;white-space:nowrap!important;gap:0!important}
  html:root body:is(body,#otc-compact-layout) #hero-facts.service-hero-panel a .hf-value{display:inline-flex!important;align-items:center!important;padding:0!important;margin:0!important}
  html:root body:is(body,#otc-compact-layout) #hero-facts.service-hero-panel a :is(.hf-note,.hf-more,.hf-label){display:none!important}
- html:root body:is(body,#otc-compact-layout) #hero-facts.service-hero-panel a::before{position:static!important;display:block!important;content:""!important;width:2px!important;height:11px!important;margin-right:4px!important}
+}
+/* Keep the colour key within the 22px control, clear of its text. */
+html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) #hero-facts.service-hero-panel.hf-compact > a :is(.hf-value,.hf-count,.hf-note) {
+ font:var(--swg-font)!important;
+}
+@media(max-width:760px) {
+ html:root body:is(body,#otc-compact-layout) .page-hero.services-hero{background:linear-gradient(90deg,#74333a 0 5px,#ae9340 5px 8px,#10243a 8px,#13324e 100%)!important;border-left:0!important}
+ html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) #hero-facts.service-hero-panel.hf-compact > a {flex-direction:row!important}
+ html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) #hero-facts.service-hero-panel.hf-compact > a::before {position:static!important;top:auto!important;left:auto!important;align-self:center!important;transform:none!important;flex:0 0 2px!important;margin:0 3px 0 0!important}
 }
