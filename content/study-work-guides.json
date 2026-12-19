@@ -1,0 +1,364 @@
+{
+  "/zh/services/japan-highly-skilled-professional/": {
+    "id": "masters-points",
+    "title": "日本修士畢業後，多久可以申請永住？",
+    "intro": "選研究所前，先查畢業生常去的職位、起薪和日語要求。高才永住特例要看你從何時起持續符合條件，入學日不會自動成為起算日。 例如同為 25 歲的日本修士畢業生，日語達 N1，年薪 400 萬與 600 萬日圓的聘書可相差 10 分。",
+    "rows": [
+      {
+        "title": "在學期間開始找工作",
+        "text": "拿到錄用通知後，請僱主列明職務、合約期和預計年薪。按工作內容申請由「留學」轉為「技術・人文知識・國際業務」等就業資格，符合高才條件亦可申請「高度專門職１號ロ」。獲准後才按新資格上班。",
+        "links": [
+          [
+            "留學轉就業",
+            "https://www.moj.go.jp/isa/immigration/faq/kanri_qa.html"
+          ],
+          [
+            "高才申請",
+            "https://www.moj.go.jp/isa/applications/status/designatedactivities02_00004.html"
+          ]
+        ]
+      },
+      {
+        "title": "25 歲畢業，兩份聘書差多少分？",
+        "text": "假設從事合資格的專業技術工作，修士 20 分、日本學位 10 分、未滿 30 歲 15 分、日語 N1 加 15 分，共 60 分。只計這些項目和薪酬，年薪 400 萬日圓加 10 分，合計 70 分。年薪 600 萬日圓加 20 分，合計 80 分。",
+        "links": [
+          [
+            "官方積分表",
+            "https://www.moj.go.jp/isa/content/930001657.pdf"
+          ],
+          [
+            "加分證明",
+            "https://www.moj.go.jp/isa/content/001419077.pdf"
+          ]
+        ]
+      },
+      {
+        "title": "遞交永住申請前，回看一至三年",
+        "text": "連續在日並維持至少 70 分滿 3 年，或至少 80 分滿 1 年，申請當日亦要達標。持其他合資格在留身分者，可用當日及往前 3 年或 1 年的積分表與證明申請。期間滿 30 歲，年齡分和年薪加分門檻都會變。",
+        "links": [
+          [
+            "永住特例",
+            "https://www.moj.go.jp/isa/applications/procedures/nyuukokukanri07_00131.html"
+          ],
+          [
+            "永住指引",
+            "https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan50.html"
+          ]
+        ]
+      },
+      {
+        "title": "積分以外的永住審查",
+        "text": "上述薪資只作計分示範。永住另按家庭人數審視收入，並查品行、在留期限、納稅、年金及醫保繳納紀錄。新版收入規則已先行適用，2027 年 4 月 1 日起申請全面採用新指引，亦會考慮預計可領取的年金。",
+        "links": [
+          [
+            "適用日期",
+            "https://www.moj.go.jp/isa/applications/procedures/eizyuu_00001.html"
+          ],
+          [
+            "新版指引",
+            "https://www.moj.go.jp/isa/10_00279.html"
+          ],
+          [
+            "法務省說明",
+            "https://www.moj.go.jp/hisho/kouhou/hisho08_01198.html"
+          ]
+        ]
+      }
+    ],
+    "note": "2026 年 12 月 19 日核對。日本法務省 12 月 8 日表示，高才年薪要求及加分項目仍在檢討，調整內容和日期未定。拿到聘書及申請永住前，請按當時規則重算。",
+    "target": "calculator",
+    "jump": "試算自己的積分"
+  },
+  "/zh/subject-planning/": {
+    "id": "humanities-careers",
+    "title": "文科生想在海外工作，法學、社工和幼教怎麼選？",
+    "intro": "先想像一個工作日。你比較想整理案卷、到家庭訪談，還是帶幼兒活動？三種工作都要用當地語言和人溝通，取得資格的方式卻很不同。以下以英格蘭為例，其他地方要另查。",
+    "rows": [
+      {
+        "title": "法學｜先試讀一份判決",
+        "text": "試著用英文寫半頁，說清楚雙方爭甚麼、法官憑甚麼作決定。想在英格蘭及威爾斯做事務律師，常規 SQE 途徑接受任何學科學位或同等資歷，另須通過 SQE1 和 SQE2、累積兩年全職等值合資格工作經驗，並符合品格及適任要求。",
+        "links": [
+          [
+            "SRA 資格要求",
+            "https://sqe.sra.org.uk/about/what-is-sqe/what-sqe-involves"
+          ],
+          [
+            "學位及同等資歷",
+            "https://www.sra.org.uk/become-solicitor/sqe/check-validate-qualification/degree-equivalent"
+          ]
+        ]
+      },
+      {
+        "title": "社工｜查課程認可和實習安排",
+        "text": "有興趣做家庭訪談、寫個案紀錄，可以先查 Social Work England 認可課程名單。核對學校、學位全名及就讀年份，向學校確認實習安排。完成認可課程後可申請註冊。普通社會學學位與註冊社工所需的訓練有別。",
+        "links": [
+          [
+            "認可課程查詢",
+            "https://www.socialworkengland.org.uk/education-training/search-approved-courses/"
+          ],
+          [
+            "專業訓練標準",
+            "https://www.socialworkengland.org.uk/standards/education-and-training-standards/"
+          ]
+        ]
+      },
+      {
+        "title": "幼教｜先選年齡和教學場所",
+        "text": "喜歡設計遊戲、觀察幼兒發展及與家長溝通，可以看取得幼兒教師資格 EYTS 的培訓。若想教小學的 Reception 班，應查合資格教師資格 QTS。選校時先問課程畢業後能取得哪一項資格，單看「教育學」名稱很容易選錯。",
+        "links": [
+          [
+            "英國教育部幼教途徑",
+            "https://getintoteaching.education.gov.uk/life-as-a-teacher/age-groups-and-specialisms/early-years-teachers/"
+          ],
+          [
+            "教師資格",
+            "https://getintoteaching.education.gov.uk/train-to-be-a-teacher/qualifications-you-need-to-teach"
+          ]
+        ]
+      },
+      {
+        "title": "畢業後能否留下工作？",
+        "text": "例如英國社工列入醫療及照護工作簽證的職業代碼 2461。需要擔保的人仍要取得認可僱主的聘書，並符合職責、薪酬和其他簽證條件。先找三則願意聘用應屆畢業生的職缺，逐一查註冊、經驗與擔保要求，再決定學費是否值得。",
+        "links": [
+          [
+            "英國醫療及照護職業名單",
+            "https://www.gov.uk/health-care-worker-visa/your-job"
+          ],
+          [
+            "技術工作簽證條件",
+            "https://www.gov.uk/skilled-worker-visa/your-job"
+          ]
+        ]
+      }
+    ],
+    "note": "2026 年 12 月 19 日核對。以上適用於相應地區的專業資格及求職規劃。僱主擔保和日後申請長期居留須分別符合當時規定。",
+    "target": "directory",
+    "jump": "查看各學科專頁"
+  },
+  "/zh/services/nurse-abroad/": {
+    "id": "rn-four",
+    "title": "海外註冊護士可以直接應徵醫院嗎？",
+    "intro": "可以。部分醫院直接招聘海外註冊護士（RN），毋須先到診所或安老院工作。先核對職位所需的病房經驗、接受哪個註冊階段的申請人，以及院方能否提供簽證擔保。長期居留另有條件。 以英格蘭 Sheffield 為例，全職 Band 5 起薪扣稅、退休供款、國民保險及平均一房租金後，估計每月餘 £1,343。",
+    "rows": [
+      {
+        "title": "英國｜醫院直接招聘實例",
+        "text": "Frimley Health 的海外護士計劃要求有急症醫院經驗、IELTS 或 OET 達標、已向 NMC 申請註冊，並已預約或完成 CBT 電腦試。有專屬職缺時可直接應徵。獲聘後先按 Band 3 支薪，通過 OSCE 臨床試並完成註冊後才升至 Band 5。",
+        "links": [
+          [
+            "醫院招聘條件",
+            "https://careers.fhft.nhs.uk/our-international/nursing-and-midwifery/"
+          ],
+          [
+            "NMC 英語證明",
+            "https://www.nmc.org.uk/registration/joining-the-register/register-nurse-midwife/trained-outside-uk/how-to-guide/registration-application/language/"
+          ],
+          [
+            "NMC 能力試",
+            "https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/cbt/"
+          ]
+        ]
+      },
+      {
+        "title": "英格蘭｜在 Sheffield 獨居",
+        "text": "另以 Sheffield 為例。2026/27 年度英格蘭 NHS 全職 Band 5 起薪每年 £32,073，稅前每月約 £2,673，估計實收 £2,040。按 2026 年 11 月當地一房住宅平均私租 £697 計，餘約 £1,343 支付市政稅、水電、交通及膳食。",
+        "links": [
+          [
+            "NHS 薪級表",
+            "https://www.nhsemployers.org/system/files/2026-02/afc-pay-scales-2026.pdf"
+          ],
+          [
+            "ONS 當地租金",
+            "https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000039/"
+          ],
+          [
+            "稅率及國民保險",
+            "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027"
+          ],
+          [
+            "NHS 退休供款",
+            "https://www.nhsbsa.nhs.uk/member-hub/cost-being-scheme"
+          ]
+        ]
+      },
+      {
+        "title": "英國｜赴任前要預留多少？",
+        "text": "需要 Health and Care Worker 簽證的人，須先獲認可僱主擔保，職位及薪金均須達標。每人簽證費為期三年或以下 £324，超過三年 £628。另計 NMC 評估、兩項能力試及註冊費，兩試首次合格共 £1,226。日後申請永居仍須符合當時的居留及其他要求。",
+        "links": [
+          [
+            "工作與擔保",
+            "https://www.gov.uk/health-care-worker-visa/your-job"
+          ],
+          [
+            "簽證費",
+            "https://www.gov.uk/health-care-worker-visa/how-much-it-costs"
+          ],
+          [
+            "NMC 費用",
+            "https://www.nmc.org.uk/registration/joining-the-register/register-nurse-midwife/trained-outside-uk/how-to-guide/check-ready/costs/"
+          ],
+          [
+            "永居要求",
+            "https://www.gov.uk/indefinite-leave-to-remain-tier-2-t2-skilled-worker-visa/overview"
+          ]
+        ]
+      },
+      {
+        "title": "澳洲｜先確認註冊途徑",
+        "text": "先用 Ahpra 自評，按受訓地、註冊及執業紀錄確認途徑。簡化途徑要查在認可地區執業滿 1,800 小時等條件。獲評為 Stream B 的 RN 須先通過 NCLEX-RN，再考 OSCE。確認註冊資格後才宜求職，執業前須完成 NMBA 註冊，工作簽證及移民資格另審。",
+        "links": [
+          [
+            "海外護士自評",
+            "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Self-check-and-Portfolio"
+          ],
+          [
+            "簡化途徑",
+            "https://www.ahpra.gov.au/documents/default.aspx?chksum=0zocZYfzwPXQflfwMp6vGA%3D%3D&dbid=AP&record=WD25%2F34540"
+          ],
+          [
+            "筆試與臨床試",
+            "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Examination/Multiple-choice-question-exam.aspx"
+          ],
+          [
+            "求職與簽證",
+            "https://www.nursingmidwiferyboard.gov.au/Accreditation/IQNM/Before-you-apply/Immigration-and-employment.aspx"
+          ]
+        ]
+      },
+      {
+        "title": "加拿大｜安省註冊與永居邀請",
+        "text": "安省 CNO 核對學歷、近三年執業紀錄、英語或法語及工作權，另有 NCLEX-RN、法規試和執業過渡要求。RN 屬聯邦快速通道醫護類別，近三年同一合資格職業滿一年全職等值經驗可計海外工作。仍須符合一項快速通道計劃及當輪條件，按分數排名獲邀。",
+        "links": [
+          [
+            "安省境外申請",
+            "https://cno.org/become-a-nurse/registration-guides/outside-canada?l=en-ca"
+          ],
+          [
+            "學歷評估機構",
+            "https://cno.org/become-a-nurse/approved-educational-credential-assessment-service-providers?l=en-ca"
+          ],
+          [
+            "聯邦類別邀請",
+            "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html"
+          ]
+        ]
+      },
+      {
+        "title": "美國｜先選執業州",
+        "text": "先向目標州護理局查明境外學歷審核、成績單寄送及語言證明要求。各州首次 RN 發牌均採用 NCLEX-RN。通過考試後，仍要符合該州其他發牌條件。另向醫院確認工作許可或擔保安排，按移民身份核對是否須取得醫護人員資格證明。",
+        "links": [
+          [
+            "NCSBN 各州發牌",
+            "https://www.ncsbn.org/nursing-regulation/licensure/internationally-educated-nurses.page"
+          ],
+          [
+            "USCIS 醫護證明",
+            "https://www.uscis.gov/working-united-states/temporary-workers/health-care-worker-certification"
+          ]
+        ]
+      }
+    ],
+    "note": "2026 年 12 月 19 日核對。Sheffield 算例按全年標準免稅額 £12,570、基本稅率 20%、僱員國民保險 A 類 8%（每月門檻 £1,048）及 NHS 稅前退休供款 8.3% 估算，不計輪班津貼、學生貸款及其他扣款。初到埗另備按金和首月生活費，註冊前按實際合約薪金編預算。",
+    "target": "directory",
+    "jump": "查看各地註冊和升本資料"
+  },
+  "/zh/services/diploma-to-degree-abroad/": {
+    "id": "one-year-budget",
+    "title": "一年制專升本，人民幣 15 至 20 萬夠嗎？",
+    "intro": "若人民幣 15 至 20 萬要包食宿，以下例子都超出預算。以普利茅斯大學 2026/27 學年物流課程為例，光是學費加 41 週學校住宿已約 21.54 萬元。申請 2027/28 學年可先比較下面三個英國課程和一個新加坡課程，能否直入最後一年要由校方審核專科成績單及課綱。",
+    "rows": [
+      {
+        "title": "普利茅斯大學｜國際物流與供應鏈管理",
+        "text": "一年制理學士國際學費 £18,700。校方評估中國大專一般看均分 70% 以上，依院校而異。須有商管背景，相當於英國 Level 4、5 各 120 學分。雅思 6.0，單項至少 5.5。想做採購，可用供應商比價和交期分析做求職作品。",
+        "links": [
+          [
+            "物流課程",
+            "https://www.plymouth.ac.uk/courses/undergraduate/bsc-international-logistics-and-supply-chain-management"
+          ],
+          [
+            "中國大專要求",
+            "https://www.plymouth.ac.uk/international/study/international-students-country-guides/china"
+          ]
+        ]
+      },
+      {
+        "title": "普利茅斯大學｜機械工程",
+        "text": "一年制工程學士國際學費 £19,800。須有工程或相關 Level 5 同等學歷，校方本科雅思一般為 6.0，單項至少 5.5。專科讀過機械設計、材料或力學，可附課綱申請評估。回國應徵設計或製造崗位，可展示工程專題的模型與測試結果。",
+        "links": [
+          [
+            "機械工程課程",
+            "https://www.plymouth.ac.uk/courses/undergraduate/beng-mechanical-engineering-top-up"
+          ],
+          [
+            "本科英語要求",
+            "https://www.plymouth.ac.uk/international/how-to-apply/english-language-requirements/ielts"
+          ]
+        ]
+      },
+      {
+        "title": "北安普頓大學｜國際銀行與金融",
+        "text": "一年制理學士國際學費 £19,000。校方明列中國大專可審，適合商科、經濟、會計或金融背景，須核對已修科目。雅思 6.0，單項至少 5.5。想做信貸分析，可以一家公司為例，用年報解釋現金流和還款風險。",
+        "links": [
+          [
+            "銀行與金融課程",
+            "https://www.northampton.ac.uk/courses/international-banking-and-finance-top-up-bsc-hons/"
+          ]
+        ]
+      },
+      {
+        "title": "實際開支怎麼算？先看住宿",
+        "text": "以普利茅斯 2026/27 學年為例，Gilwell Hall 共用衛浴房每週 £141，41 週 £5,781。加上同年物流學費 £18,150，兩項合計 £23,931。假設 £1 兌人民幣 9 元，已約 21.54 萬元，還要另計餐費、交通及假期住宿。",
+        "links": [
+          [
+            "校舍房租",
+            "https://www.plymouth.ac.uk/services/accommodation/halls/gilwell-hall"
+          ],
+          [
+            "物流學費",
+            "https://www.plymouth.ac.uk/courses/undergraduate/bsc-international-logistics-and-supply-chain-management"
+          ]
+        ]
+      },
+      {
+        "title": "英國學生簽證要準備多少資金？",
+        "text": "按現行標準，倫敦外每月 £1,203，最多 9 個月。以 2027/28 物流學費全未付計，£18,700 加 £10,827 共 £29,527。一般自存款須連續持有 28 天，結算日距遞簽不超過 31 天。生活資金已涵蓋住宿，別把房租再加一次。",
+        "links": [
+          [
+            "英國簽證資金",
+            "https://www.gov.uk/student-visa/money"
+          ]
+        ]
+      },
+      {
+        "title": "加上簽證費及醫療附加費",
+        "text": "境外學生簽證費 £558，學生醫療附加費每年 £776。假設簽證超過 12 個月且不超過 18 個月，附加費為 £1,164。連同上例共 £31,249，按同一假設匯率約人民幣 28.12 萬元。這是資金準備示例，實際食宿按租約和生活習慣另算。",
+        "links": [
+          [
+            "學生簽證費",
+            "https://www.gov.uk/student-visa"
+          ],
+          [
+            "醫療附加費",
+            "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
+          ]
+        ]
+      },
+      {
+        "title": "新加坡｜TMC Academy 供應鏈管理",
+        "text": "2027 年面授，英國 Anglia Ruskin University 頒授理學士。雅思 6.0 或同等，須獲批豁免 240 學分才可直入大三讀 12 個月。校方把二、三年級入學的國際生課程費合列為 S$21,238.10，另計申請費 S$400 及 9% 消費稅。",
+        "links": [
+          [
+            "課程及豁免",
+            "https://www.tmc.edu.sg/programmes/bsc-hons-supply-chain-management-aru"
+          ],
+          [
+            "生活開支",
+            "https://www.tmc.edu.sg/admissions/international-students"
+          ]
+        ]
+      }
+    ],
+    "note": "2026 年 12 月 19 日核對。新加坡校方估算每月生活費約 S$1,350 至 S$1,500。按月費 S$1,350 計 12 個月，連課程費及申請費含稅約 S$39,786。假設每新元兌人民幣 5.5 元，約 21.88 萬元。兩地試算均未含機票，匯率只供示例。繳訂金前先索取書面學分豁免、授課地點及費用明細，再對照回國目標職位對學歷、專業和技能的要求。",
+    "target": "uk-ugm-business",
+    "jump": "比較更多銜接課程"
+  }
+}

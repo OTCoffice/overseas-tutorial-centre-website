@@ -1,4 +1,6 @@
 {
+ "/zh/services/japan-highly-skilled-professional": [{"value":"修士畢業","count":"2 例","note":"年薪與永住年限","href":"#masters-points"},{"value":"計算積分","count":"試算","note":"填入年齡及薪金","href":"#calculator"},{"value":"申請條件","count":"3 類","note":"按工作內容選擇","href":"#requirements"}],
+ "/zh/services/diploma-to-degree-abroad": [{"value":"一年預算","count":"4 例","note":"學費與食宿","href":"#one-year-budget"},{"value":"院校","count":"銜接","note":"按國家查課程","href":"#uk-ugm-business"},{"value":"工作","count":"規定","note":"簽證與打工","href":"#work-study"},{"value":"申請","count":"文件","note":"成績單和課綱","href":"#docs"}],
  "/zh/services/gaokao-english": [{"value":"錯因","count":"3 類","note":"選哪段課文","href":"#check"},{"value":"教案","count":"5 步","note":"60 分鐘課程","href":"#lesson"},{"value":"練習","count":"4 題","note":"原創短文及講解","href":"#practice"},{"value":"參考","count":"3 篇","note":"教研建議及試題評析","href":"#directory"}],
  "/zh/services/japan-coe": [{"value":"補交","count":"3 步","note":"寄信、致電與跟進","href":"#late"},{"value":"日文","count":"2 例","note":"電郵及電話範例","href":"#mail"},{"value":"校規","count":"3 校","note":"校內期限及批次","tab":"cases"},{"value":"手續","count":"3 項","note":"入管與簽證","tab":"process"}],
  "/zh/subject-planning/linguistics": [{"value":"小題","count":"3 題","note":"","href":"#try"},{"value":"臺大","count":"3 講","note":"","href":"#courses"},{"value":"自學","count":"3 項","note":"","href":"#practice"},{"value":"選課","count":"3 類","note":"","href":"#plan"}],
@@ -2045,6 +2047,12 @@
  ],
  "/zh/subject-planning": [
   {
+   "value": "文科就業",
+   "count": "3 路",
+   "note": "法學、社工與幼教",
+   "href": "#humanities-careers"
+  },
+  {
    "value": "人文社科",
    "count": "6 項",
    "note": "語言學、跨文化、社工",
@@ -2058,7 +2066,7 @@
   },
   {
    "value": "理工電腦",
-   "count": "3 項",
+   "count": "4 項",
    "note": "理科、工科、AI",
    "href": "#sec-stem"
   },
@@ -7320,10 +7328,16 @@
  ],
  "/zh/services/nurse-abroad": [
   {
+   "value": "海外執業",
+   "count": "4 地",
+   "note": "醫院職位與租金",
+   "href": "#rn-four"
+  },
+  {
    "tab": "怎麼選",
    "value": "怎麼選",
    "count": "3 項",
-   "note": "英愛紐優先"
+   "note": "學歷與經驗"
   },
   {
    "tab": "雅思用途",
@@ -7341,25 +7355,25 @@
    "tab": "英國",
    "value": "英國",
    "count": "2 項",
-   "note": "5 年永居"
+   "note": "NMC 及薪級"
   },
   {
    "tab": "愛爾蘭",
    "value": "愛爾蘭",
    "count": "2 項",
-   "note": "約兩年長居"
+   "note": "工作許可"
   },
   {
    "tab": "紐西蘭",
    "value": "紐西蘭",
    "count": "2 項",
-   "note": "直接居留"
+   "note": "綠名單條件"
   },
   {
    "tab": "澳洲",
    "value": "澳洲",
    "count": "2 項",
-   "note": "工資高、考試貴"
+   "note": "註冊途徑"
   },
   {
    "tab": "其他國家",

@@ -1,3 +1,4 @@
+const { addGuide } = require('./study-work-guide.cjs');
 const {pageShell}=require('../site');
 const a=require('./diploma-to-degree-abroad.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -13,7 +14,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 </article>`;
 const groups=[['plan','路線比較'],['apply','材料時程'],['service','申請服務']];
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
-module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'diploma-degree-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
+module.exports=()=>addGuide(pageShell({title:a.titleZh,current:'services',bodyClass:'diploma-degree-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 本科轉學</p><h1>${a.name}<span>英國 Top-up · 韓國插班 · 澳洲學分減免</span></h1></div><a class="em-catalogue" href="#routes">路線比較 ↓</a></header>
 <p class="em-intro">專科在讀或畢業，按專業、成績和預算選路：英國最快一年拿學士，韓國多插大三，澳洲多減一年；另列三地學生打工上限與畢業簽證。</p>
@@ -47,4 +48,4 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-<script src="/assets/cd-detail.js?v=20261130b" defer></script>`});
+<script src="/assets/cd-detail.js?v=20261130b" defer></script>`}),a.path);

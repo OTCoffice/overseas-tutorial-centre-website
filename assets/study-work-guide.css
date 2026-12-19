@@ -1,0 +1,51 @@
+/* Loaded only by the study and work guides. */
+html:root body:is(body,#otc-compact-layout) {
+ --swg-font: 400 12px/1.65 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+html:root body:is(body,#otc-compact-layout) .swg {
+ box-sizing:border-box!important; width:calc(100% - 32px)!important;max-width:1080px!important;
+ margin:14px auto!important; padding:0!important; background:#fffefa!important;
+ border:1px solid #c8ced6!important; border-radius:6px!important; color:#1b263d!important;
+ scroll-margin-top:92px;overflow-wrap:anywhere; box-shadow:none!important;
+}
+html:root body:is(body,#otc-compact-layout) .swg :is(p,dd,dt,a),
+html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) :is(.eyebrow,h2,p,a,span,strong),
+html:root body:is(body,#otc-compact-layout) #hero-facts a :is(.hf-value,.hf-count,.hf-note),
+html:root body:is(body,#otc-compact-layout) .cd .cd-card .cd-desc p:not(.ap-top,.ap-en){
+ font:var(--swg-font)!important;letter-spacing:normal!important
+}
+html:root body:is(body,#otc-compact-layout) .swg summary {display:flex!important;gap:8px;justify-content:space-between;align-items:center;cursor:pointer;list-style:none; color:#162c45!important;background:#f5f1e6!important;padding:10px 14px!important;font:700 15px/1.5 "Noto Serif CJK TC","Noto Serif TC",serif!important}
+.swg summary::-webkit-details-marker{display:none}
+html:root body:is(body,#otc-compact-layout) .swg summary::after{content:'＋';font:500 18px/1 sans-serif;flex-shrink:0}
+html:root body:is(body,#otc-compact-layout) .swg[open] summary::after{content:'－'}
+.swg-content {padding:0 16px 12px}
+html:root body:is(body,#otc-compact-layout) .swg :is(dl,p,dt,dd){margin:0!important;padding:0!important;text-align:left;color:#27384c}
+html:root body:is(body,#otc-compact-layout) .swg .swg-intro{padding:12px 0!important}
+.swg-row {display:grid;grid-template-columns:minmax(170px,24%) 1fr;gap:16px;border-top:1px solid #dce1e4;padding:11px 0 8px}
+html:root body:is(body,#otc-compact-layout) .swg .swg-row dt{font-weight:700!important;color:#71353b}
+.swg-links{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:4px}
+html:root body:is(body,#otc-compact-layout) .swg a{color:#1a5265!important;display:inline-block;text-decoration:underline!important;text-underline-offset:3px;padding:3px 0!important}
+html:root body:is(body,#otc-compact-layout) .swg .swg-note{padding:9px 0!important;border-top:1px solid #dce1e4;color:#46566a}
+html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) h1 {font:700 22px/1.36 "Noto Serif CJK TC","Noto Serif TC","Songti TC",serif!important}
+html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) :is(.actions,.oah-actions){display:flex!important;gap:4px!important;flex-wrap:wrap!important;align-items:center!important}
+html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) :is(.actions,.oah-actions) a {display:inline-flex!important;width:max-content!important;min-width:0!important;flex:none!important;padding:2px 7px!important;align-items:center!important;justify-content:center!important}
+html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero,.swg) :focus-visible{outline:2px solid #ba932e!important;outline-offset:2px!important}
+html:root body:is(body,#otc-compact-layout) :is(#calculator,#requirements,#directory,.em-controls,.cd-sec,.cd-card){scroll-margin-top:96px}
+html:root body:is(body,#otc-compact-layout) :is(.em-controls input[type=search],.cd-search){box-sizing:border-box!important;width:220px!important;max-width:100%!important;height:30px!important;flex:0 1 220px!important;padding:4px 8px!important;font-size:12px!important}
+html:root body:is(body,#otc-compact-layout) :is(.em-controls input[type=search],.cd-search):focus{font-size:16px!important}
+html:root body:is(body,#otc-compact-layout) :is(.em-controls input[type=search],.cd-search)::placeholder{font-size:12px!important}
+html:root body.hsp-page #calculator,html:root body.hsp-page #requirements {grid-column:1/-1!important;max-height:none!important}
+html:root body.hsp-page #calculator .cd-desc {display:block!important;height:auto!important;max-height:none!important;overflow:visible!important;-webkit-line-clamp:unset!important}
+@media(max-width:760px){
+ .swg-content{padding:0 11px 10px}.swg-row{display:block;padding:10px 0 7px}
+ html:root body:is(body,#otc-compact-layout) .swg .swg-row dt{margin-bottom:4px!important}
+ html:root body:is(body,#otc-compact-layout) :is(.hsp-main,.em-directory) .swg{width:100%!important}
+ html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) :is(.band,.oah-in.has-facts) {padding:14px 14px 14px 17px!important;width:100%!important;box-sizing:border-box!important}
+ html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) :is(.service-hero-layout,.oah-in.has-facts){display:block!important}
+ html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) #hero-facts.service-hero-panel {display:flex!important;flex-flow:row wrap!important;justify-content:flex-start!important;align-content:flex-start!important;gap:4px!important;width:100%!important;margin:8px 0 0!important;padding:0!important;min-height:0!important;height:auto!important}
+ html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) #hero-facts.service-hero-panel a,
+ html:root body:is(body,#otc-compact-layout) :is(.page-hero.services-hero,.otc-auto-hero) :is(.actions,.oah-actions) a:is(.btn,.oah-btn) {box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;width:max-content!important;min-width:0!important;min-height:22px!important;max-height:22px!important;height:22px!important;margin:0!important;padding:0 4px!important;font:var(--swg-font)!important;white-space:nowrap!important;gap:0!important}
+ html:root body:is(body,#otc-compact-layout) #hero-facts.service-hero-panel a .hf-value{display:inline-flex!important;align-items:center!important;padding:0!important;margin:0!important}
+ html:root body:is(body,#otc-compact-layout) #hero-facts.service-hero-panel a :is(.hf-note,.hf-more,.hf-label){display:none!important}
+ html:root body:is(body,#otc-compact-layout) #hero-facts.service-hero-panel a::before{position:static!important;display:block!important;content:""!important;width:2px!important;height:11px!important;margin-right:4px!important}
+}

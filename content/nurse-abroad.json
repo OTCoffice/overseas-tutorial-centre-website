@@ -2,9 +2,9 @@
  "slug": "nurse-abroad",
  "path": "/zh/services/nurse-abroad/",
  "name": "護士出國",
- "sub": "英國・愛爾蘭・紐西蘭・澳洲・加拿大・中東・德國",
- "summary": "大專護士考雅思能做什麼、11 所英國大學一年護理升本科，以及英國、愛爾蘭、紐西蘭、澳洲、加拿大護士註冊怎麼選。",
- "summaryZh": "大專護士考雅思的用途、11 所英國大學一年護理升本科；國內護士出國怎麼選：英國（無經驗要求、5 年永居）、愛爾蘭（約兩年長居）、紐西蘭（綠名單直接居留）三國英文標準相近，一份雅思 7 或 OET B 成績通用；澳洲、加拿大要考美國護士執照考試，中東不給永居，德國要德語 B2。",
+ "sub": "英國・愛爾蘭・紐西蘭・澳洲・加拿大・美國・中東・德國",
+ "summary": "查各地註冊要求、醫院招聘條件及英國單人生活預算。持護理大專學歷者可另比較 11 所英國大學的升本課程。",
+ "summaryZh": "海外註冊護士可否直接應徵醫院？比較英國、澳洲、加拿大和美國的註冊、考試及工作權，以英格蘭 NHS 薪金和 Sheffield 一房租金試算每月預算。另列 11 所英國大學護理升本課程及其他地區的執業途徑。",
  "audience": "國內在職或剛畢業的護士，想出國當註冊護士並長期留下，還沒決定去哪個國家的人。",
  "items": [
   [
@@ -26,34 +26,34 @@
  ],
  "materials": "護照、護理學歷與成績單、護士執業證書、工作證明、英文成績（如有）。",
  "english": "NURSES ABROAD",
- "line": "UK · Ireland · New Zealand · Australia · Canada · Gulf · Germany",
+ "line": "UK · Ireland · New Zealand · Australia · Canada · USA · Gulf · Germany",
  "related": "/zh/services/uk-nurse/",
  "relatedName": "英國護士",
- "titleZh": "護士出國｜大專護士考雅思有什麼用、英國一年護理升本、英愛紐澳加護士怎麼選｜海外督導 OTC",
- "shareImageZh": "/assets/social/nurse-abroad-share-20261216.png",
- "socialImageVersion": "v=20261216-us-style",
+ "titleZh": "護士出國｜英澳加美註冊、醫院招聘、英國薪金、租金與護理升本｜海外督導 OTC",
+ "shareImageZh": "/assets/social/nurse-abroad-share-20261219.png",
+ "socialImageVersion": "v=20261219-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-16",
+ "updated": "2026-12-19",
  "feeScope": "初步評估免費。材料整理、求職投遞等委託項目，開始前書面列明內容、費用及時間。正式簽證申請由專職執業律師或持牌移民顧問處理，OTC 只做前期準備，不擔任法律代理。OTC 不包工作、不保證註冊、簽證或居留。",
  "thirdPartyCosts": "各國護理局申請費、考試費、簽證費、英文考試報名費、無犯罪證明、翻譯公證、機票由本人支付（部分雇主會報銷）。",
  "outcomes": "註冊由各國護理監管機構決定；錄用由雇主決定；簽證和居留由各國移民部門審批，OTC 不作保證。",
- "intro": "大專護士學英文有三種用法：雅思 6 分可以申請英國一年護理升本科，7 分（寫作 6.5）可以走英國、愛爾蘭註冊（學歷逐案評估），國內的國際診所和國際學校也看英文。國內護士出國，性價比最高的是英語國家：英國、愛爾蘭、紐西蘭三國的英文分數線幾乎一樣（雅思學術寫作 6.5、其他 7，或 OET 寫作 C+、其他 B），一份成績三國通用。英國崗位最多、不要求經驗、註冊護士 5 年永居；愛爾蘭約兩年轉長居、家屬即時團聚；紐西蘭要本科和 1,800 小時經驗，但拿到工作可直接申請居留。澳洲、加拿大工資高但要考美國護士執照考試、時間長；中東免稅高薪但不給永居；德國要德語 B2，不建議為移民專門學小語種。數字均附官方來源，核對日期 2026-12-11（升本和雅思用途為 2026-12-16）。",
+ "intro": "先確定想讀護理學士，還是直接申請護士註冊。部分英國大學接受已在原居地註冊的護理大專畢業生申請一年升本課程，畢業後仍須另辦英國護士註冊。已有病房經驗的人，可以先找與原有專科相符的醫院職位，再核對英語、考試和工作許可要求。",
  "cards": [
   [
    "怎麼選",
    "五步路線",
    "全球",
-   "<p class=\"ap-hl\"><b>一句話：</b>國內護士出國，先把英文考到雅思 7 或 OET B，英國、愛爾蘭、紐西蘭三國都能用；再按學歷、經驗和預算選國家。</p>",
+   "<p class=\"ap-hl\"><b>一句話：</b>先整理護理學歷、註冊地、執業時數及專科經驗，再比較各地的考試與求職要求。</p>",
    {
     "chips": [],
     "wide": true,
     "steps": [
      {
       "label": "先定英文",
-      "key": "雅思 7 或 <em>OET B</em>",
-      "text": "英愛紐三國分數線幾乎一樣，考點考最通用。",
+      "key": "雅思或 <em>OET</em>",
+      "text": "各地採用的單項門檻和合併成績規則有別。",
       "tag": "英國"
      },
      {
@@ -64,20 +64,20 @@
      },
      {
       "label": "看經驗",
-      "key": "沒經驗也可<em>英國</em>",
-      "text": "英國不要求經驗；紐西蘭要 1,800 小時。",
+      "key": "核對<em>招聘條件</em>",
+      "text": "英國部分醫院要求急症醫院工作經驗。",
       "tag": "英國"
      },
      {
       "label": "看預算",
-      "key": "雇主<em>多會報銷</em>",
-      "text": "英愛醫院常付考試費；紐西蘭實操要自費飛。",
+      "key": "先問<em>報銷範圍</em>",
+      "text": "查明僱主會否支付考試、機票及首月住宿費。",
       "tag": "愛爾蘭"
      },
      {
       "label": "看身份",
-      "key": "最快<em>直接居留</em>",
-      "text": "紐西蘭直接居留；愛爾蘭約兩年長居；英國 5 年永居。",
+      "key": "核對<em>居留資格</em>",
+      "text": "逐項查明合資格職位、工作許可及居留年期。",
       "tag": "紐西蘭"
      }
     ]
@@ -87,7 +87,7 @@
    "怎麼選",
    "推薦順序",
    "全球",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 建議 <i>Our pick</i> <i>Best value for Chinese nurses</i></span><span class=\"ap-v ok\">英愛紐</span></p><p class=\"ap-en\">English-speaking first</p><div class=\"ap-tags\"><span>英語國家</span><span>一考多用</span><span>雇主報銷</span></div><div class=\"ap-g\"><b>性價比排序</b><dl><dt>第一</dt><dd class=ap-yes>英國：崗位多、無經驗要求</dd><dt>第二</dt><dd class=ap-yes>愛爾蘭：兩年長居</dd><dt>第三</dt><dd class=ap-yes>紐西蘭：直接居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>三國一起準備，一份英文成績投三個市場。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 建議 <i>Our pick</i> <i>Best value for Chinese nurses</i></span><span class=\"ap-v ok\">英愛紐</span></p><p class=\"ap-en\">English-speaking first</p><div class=\"ap-tags\"><span>英語國家</span><span>一考多用</span><span>核對合約</span></div><div class=\"ap-g\"><b>性價比排序</b><dl><dt>第一</dt><dd class=ap-yes>英國按職位查臨床經驗</dd><dt>第二</dt><dd class=ap-yes>愛爾蘭按工簽類別查續期</dd><dt>第三</dt><dd class=ap-yes>紐西蘭查綠名單職位條件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先核對三地認可的考試形式及各項分數。</p>",
    {
     "chips": []
    }
@@ -96,7 +96,7 @@
    "怎麼選",
    "不推薦",
    "全球",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">慎選 <i>Think twice</i> <i>Higher cost or language barrier</i></span><span class=\"ap-v no\">要慎重</span></p><p class=\"ap-en\">Small-language countries</p><div class=\"ap-tags\"><span>小語種</span><span>長時間</span><span>高成本</span></div><div class=\"ap-g\"><b>原因</b><dl><dt>德國、日本</dt><dd class=ap-no>要學到 B2／N1</dd><dt>澳加</dt><dd class=ap-tbd>要考美國護士執照考試</dd><dt>中東</dt><dd class=ap-tbd>高薪但不給永居</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>為移民去學小語種很難，先走英語國家。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">慎選 <i>Think twice</i> <i>Higher cost or language barrier</i></span><span class=\"ap-v no\">要慎重</span></p><p class=\"ap-en\">Small-language countries</p><div class=\"ap-tags\"><span>小語種</span><span>長時間</span><span>高成本</span></div><div class=\"ap-g\"><b>原因</b><dl><dt>德國、日本</dt><dd class=ap-no>要學到 B2／N1</dd><dt>澳加</dt><dd class=ap-tbd>按註冊途徑及省份查考試</dd><dt>中東</dt><dd class=ap-tbd>另查各地居留規定</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>為移民去學小語種很難，先走英語國家。</p>",
    {
     "chips": []
    }
@@ -105,7 +105,7 @@
    "雅思用途",
    "幾分夠用",
    "大專護士",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">分數對照 <i>IELTS Academic</i></span><span class=\"ap-v ok\">先看這張</span></p><p class=\"ap-en\">What each score opens</p><div class=\"ap-tags\"><span>學術類</span><span>兩年有效</span><span>先定目標</span></div><div class=\"ap-g\"><b>考到幾分能做什麼</b><dl><dt>6.0 分</dt><dd class=ap-yes>申請英國一年護理升本科</dd><dt>6.5 分</dt><dd class=ap-yes>選校更多，如倫敦國王學院</dd><dt>7.0 分</dt><dd class=ap-yes>英愛紐澳護士註冊，寫作可 6.5</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每天下班學，先以 6 分為目標，再決定衝不衝 7 分。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">分數對照 <i>IELTS Academic</i></span><span class=\"ap-v ok\">先看這張</span></p><p class=\"ap-en\">What each score opens</p><div class=\"ap-tags\"><span>學術類</span><span>兩年有效</span><span>先定目標</span></div><div class=\"ap-g\"><b>考到幾分能做什麼</b><dl><dt>6.0 分</dt><dd class=ap-yes>申請英國一年護理升本科</dd><dt>6.5 分</dt><dd class=ap-yes>選校更多，如倫敦國王學院</dd><dt>7.0 分</dt><dd class=ap-yes>英國 NMC 聽讀說各 7、寫作 6.5</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每天下班學，先以 6 分為目標，再決定衝不衝 7 分。</p>",
    {
     "chips": [],
     "primary": {
@@ -147,7 +147,7 @@
    "雅思用途",
    "海外註冊",
    "大專護士",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">直接當護士 <i>Nurse registration</i></span><span class=\"ap-v tbd\">看學歷</span></p><p class=\"ap-en\">Register as a nurse overseas</p><div class=\"ap-tags\"><span>雅思 7</span><span>寫作 6.5</span><span>逐案評估</span></div><div class=\"ap-g\"><b>大專怎麼選</b><dl><dt>英國</dt><dd class=ap-yes>逐案評估，不要求先有經驗</dd><dt>愛爾蘭</dt><dd class=ap-yes>逐案評估</dd><dt>紐西蘭</dt><dd class=ap-no>要等同本科，較難</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不想再讀書，就衝 7 分，先試英國。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">直接當護士 <i>Nurse registration</i></span><span class=\"ap-v tbd\">看學歷</span></p><p class=\"ap-en\">Register as a nurse overseas</p><div class=\"ap-tags\"><span>雅思 7</span><span>寫作 6.5</span><span>逐案評估</span></div><div class=\"ap-g\"><b>大專怎麼選</b><dl><dt>英國</dt><dd class=ap-yes>註冊逐案評估，職位另看經驗</dd><dt>愛爾蘭</dt><dd class=ap-yes>逐案評估</dd><dt>紐西蘭</dt><dd class=ap-no>要等同本科，較難</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不想再讀書，就衝 7 分，先試英國。</p>",
    {
     "chips": [],
     "primary": {
@@ -385,39 +385,42 @@
    "英國",
    "英國護士",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">首選 <i>United Kingdom</i> <i>NMC · Health and Care Worker visa</i></span><span class=\"ap-v ok\">推薦</span></p><p class=\"ap-en\">Most jobs, no experience needed</p><div class=\"ap-tags\"><span>雅思 7／OET B</span><span>NMC £1,170</span><span>5 年永居</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-score>雅思寫作 6.5、其他 7</dd><dt>官方費用</dt><dd class=ap-fee>NMC £1,170＋工簽 £324</dd><dt>永居</dt><dd class=ap-yes>註冊護士 5 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>崗位最多、流程最成熟，大專也可以先評估。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">首選 <i>United Kingdom</i> <i>NMC · Health and Care Worker visa</i></span><span class=\"ap-v ok\">推薦</span></p><p class=\"ap-en\">Overseas registration and recruitment</p><div class=\"ap-tags\"><span>雅思 7／OET B</span><span>NMC 及兩試</span><span>僱主擔保</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-score>雅思寫作 6.5、其他 7</dd><dt>官方費用</dt><dd class=ap-fee>兩試首考合格連註冊 £1,226，醫護工簽三年或以下 £324、逾三年 £628</dd><dt>永居</dt><dd class=ap-yes>須符合申請時的居留及其他要求</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有些醫院接受海外申請，面試前可能要求急症醫院工作經驗。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/uk-nurse/"
-    }
+     "label": "官方說明",
+     "href": "https://www.nmc.org.uk/registration/joining-the-register/register-nurse-midwife/trained-outside-uk/how-to-guide/check-ready/costs/"
+    },
+    "more": "<p>2026 年 10 月 1 日起，資格評估 £167、CBT 首考 £83、OSCE 首考 £794、首次註冊 £182。需要重考須另付費，機票和住宿亦要另計。</p><p class=\"cd-source\">中文摘要取自 NMC，2026 年 12 月 19 日核對。<a href=\"/zh/services/uk-nurse/\">延伸閱讀</a></p>"
    }
   ],
   [
    "英國",
    "英國起薪",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>NHS Band 5</i> <i>2026/27 England</i></span><span class=\"ap-v ok\">£32,073</span></p><p class=\"ap-en\">Entry point</p><div class=\"ap-tags\"><span>5 級</span><span>倫敦另加</span><span>每年升級</span></div><div class=\"ap-g\"><b>年薪</b><dl><dt>起點</dt><dd class=ap-fee>£32,073</dd><dt>頂點</dt><dd class=ap-fee>£39,043</dd><dt>倫敦含津貼</dt><dd class=ap-fee>£38,488 起</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>起薪不算高，但工簽便宜、永居快。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>NHS Band 5</i> <i>2026/27 England</i></span><span class=\"ap-v ok\">£32,073</span></p><p class=\"ap-en\">Entry point</p><div class=\"ap-tags\"><span>5 級</span><span>倫敦另加</span><span>按條件晉級</span></div><div class=\"ap-g\"><b>年薪</b><dl><dt>起點</dt><dd class=ap-fee>£32,073</dd><dt>中間薪點</dt><dd class=ap-fee>£34,592</dd><dt>頂點</dt><dd class=ap-fee>£39,043</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>由起點到中間薪點、再到頂點，各須兩年並符合晉級要求。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/uk-nurse/"
-    }
+     "label": "官方說明",
+     "href": "https://www.nhsemployers.org/system/files/2026-02/afc-pay-scales-2026.pdf"
+    },
+    "more": "<p>英格蘭 2026/27 年度新薪級自 4 月 1 日起適用。表列年薪為全職基本薪金。比較不同醫院的聘書時，另查工時、地區津貼和註冊前薪級。</p><p class=\"cd-source\">中文摘要取自 NHS Employers，2026 年 12 月 19 日核對。<a href=\"/zh/services/uk-nurse/\">延伸閱讀</a></p>"
    }
   ],
   [
    "愛爾蘭",
    "愛爾蘭護士",
    "愛爾蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">次選 <i>Ireland</i> <i>NMBI · Critical Skills permit</i></span><span class=\"ap-v ok\">推薦</span></p><p class=\"ap-en\">Fastest long-term residence in Europe</p><div class=\"ap-tags\"><span>雅思 7</span><span>適應考試</span><span>兩年長居</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-score>雅思 7、一項 6.5</dd><dt>官方費用</dt><dd class=ap-fee>認證 €350＋考試 €2,800</dd><dt>長居</dt><dd class=ap-yes>約兩年 Stamp 4</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>英文同英國，轉長居更快，家屬可即時團聚。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">次選 <i>Ireland</i> <i>NMBI · Critical Skills permit</i></span><span class=\"ap-v ok\">推薦</span></p><p class=\"ap-en\">Critical Skills and Stamp 4</p><div class=\"ap-tags\"><span>雅思 7</span><span>適應考試</span><span>Stamp 4</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-score>雅思 7、一項 6.5</dd><dt>官方費用</dt><dd class=ap-fee>認證 €350＋考試 €2,800</dd><dt>續期</dt><dd class=ap-yes>持關鍵技能工作許可在當地受聘滿 21 個月，可按條件申請 Stamp 4</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>Stamp 4 須續期，長期居留另有申請條件。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/ireland-nurse/"
-    }
+     "label": "官方說明",
+     "href": "https://www.irishimmigration.ie/registering-your-immigration-permission/how-to-renew-your-current-permission/information-on-stamp-4-upgrades/"
+    },
+    "more": "<p>關鍵技能工作許可持有人由在愛爾蘭開始合資格工作起計 21 個月，符合要求才可申請改以 Stamp 4 續期。一般工作許可另有年期規定。</p><p class=\"cd-source\">中文摘要取自 愛爾蘭移民局，2026 年 12 月 19 日核對。<a href=\"/zh/services/ireland-nurse/\">延伸閱讀</a></p>"
    }
   ],
   [
@@ -437,13 +440,14 @@
    "紐西蘭",
    "紐西蘭護士",
    "紐西蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">可選 <i>New Zealand</i> <i>NCNZ · Straight to Residence</i></span><span class=\"ap-v ok\">推薦</span></p><p class=\"ap-en\">Residence on arrival</p><div class=\"ap-tags\"><span>本科</span><span>1,800 小時</span><span>直接居留</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-score>同英國，不收網考</dd><dt>官方費用</dt><dd class=ap-fee>NZ$485＋理論 NZ$140＋實操</dd><dt>居留</dt><dd class=ap-yes>綠名單直接居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>本科有經驗的最划算，拿到工作就能申居留。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">可選 <i>New Zealand</i> <i>NCNZ · Straight to Residence</i></span><span class=\"ap-v ok\">推薦</span></p><p class=\"ap-en\">Straight to Residence criteria</p><div class=\"ap-tags\"><span>本科</span><span>1,800 小時</span><span>直接居留</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-score>同英國，不收網考</dd><dt>官方費用</dt><dd class=ap-fee>NZ$485＋理論 NZ$140＋實操</dd><dt>居留</dt><dd class=ap-yes>綠名單直接居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>申請人須為 55 歲或以下，並持認可僱主的綠名單第一級合資格職位或聘書。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/nz-nurse/"
-    }
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/visas/straight-to-residence-visa/"
+    },
+    "more": "<p>申請 Straight to Residence 須核對認可僱主、綠名單第一級職位、年齡及個人資格。面試前先查聘書上的職稱與註冊類別是否相符。</p><p class=\"cd-source\">中文摘要取自 紐西蘭移民局，2026 年 12 月 19 日核對。<a href=\"/zh/services/nz-nurse/\">延伸閱讀</a></p>"
    }
   ],
   [
@@ -463,13 +467,14 @@
    "澳洲",
    "澳洲護士",
    "澳洲",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">工資高 <i>Australia</i> <i>Ahpra · Outcome-based assessment</i></span><span class=\"ap-v tbd\">貴而慢</span></p><p class=\"ap-en\">NCLEX + OSCE</p><div class=\"ap-tags\"><span>美國執照考</span><span>澳洲實操</span><span>雇主擔保</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-tbd>2026 年 4 月新分數表</dd><dt>考試</dt><dd class=ap-tbd>先考美國護士執照考試，再到澳洲考實操</dd><dt>身份</dt><dd>雇主擔保或技術移民</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工資最高，但考試成本和時間都最多。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">註冊 <i>Australia</i> <i>Ahpra · Outcome-based assessment</i></span><span class=\"ap-v tbd\">先自評</span></p><p class=\"ap-en\">Registration pathways</p><div class=\"ap-tags\"><span>資格自評</span><span>按途徑考試</span><span>雇主擔保</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>英文</dt><dd class=ap-tbd>2026 年 4 月新分數表</dd><dt>考試</dt><dd class=ap-tbd>Stream B 的 RN 先考 NCLEX-RN，合格再考 OSCE</dd><dt>身份</dt><dd>雇主擔保或技術移民</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先查學歷、註冊地及執業時數能否符合簡化途徑。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/nursing/australia/"
-    }
+     "label": "官方說明",
+     "href": "https://www.ahpra.gov.au/documents/default.aspx?chksum=0zocZYfzwPXQflfwMp6vGA%3D%3D&dbid=AP&record=WD25%2F34540"
+    },
+    "more": "<p>簡化途徑要核對 2017 年 1 月 1 日起在獲認可地區的執業時數。在其他地區受訓者，還要查是否已通過指定地區的海外護士考試並取得相應註冊。</p><p class=\"cd-source\">中文摘要取自 NMBA，2026 年 12 月 19 日核對。<a href=\"/zh/nursing/australia/\">延伸閱讀</a></p>"
    }
   ],
   [
@@ -489,33 +494,35 @@
    "其他國家",
    "加拿大護士",
    "加拿大",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">慢 <i>Canada</i> <i>NNAS · NCLEX · provinces</i></span><span class=\"ap-v tbd\">流程長</span></p><p class=\"ap-en\">Province by province</p><div class=\"ap-tags\"><span>學歷評估</span><span>美國執照考</span><span>各省不同</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>評估</dt><dd class=ap-tbd>先經國家護士評估服務</dd><dt>考試</dt><dd class=ap-tbd>美國護士執照考試</dd><dt>移民</dt><dd class=ap-yes>快速移民有醫護類別</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>各省規則不同、流程長，適合不急的人。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">註冊 <i>Canada</i> <i>CNO · NCLEX-RN · Ontario</i></span><span class=\"ap-v tbd\">以安省為例</span></p><p class=\"ap-en\">Province by province</p><div class=\"ap-tags\"><span>學歷評估</span><span>NCLEX-RN</span><span>各省不同</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>評估</dt><dd class=ap-tbd>安省接受多家指定學歷評估機構</dd><dt>考試</dt><dd class=ap-tbd>安省 RN 須考 NCLEX-RN 及法規試</dd><dt>移民</dt><dd class=ap-yes>快速移民有醫護類別</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先選執業省份，再按當地規定提交學歷及執業紀錄。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/nursing/canada/"
-    }
+     "label": "官方說明",
+     "href": "https://cno.org/become-a-nurse/registration-guides/outside-canada?l=en-ca"
+    },
+    "more": "<p>海外受訓者先經指定機構核實學歷。醫院發出的工作證明、原註冊機關的證明和學校文件各有用途，請按安省要求安排寄送。</p><p class=\"cd-source\">中文摘要取自 安省 CNO，2026 年 12 月 19 日核對。<a href=\"/zh/nursing/canada/\">延伸閱讀</a></p>"
    }
   ],
   [
    "其他國家",
-   "醫護抽籤",
+   "醫護類別邀請",
    "加拿大",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">移民 <i>Express Entry</i> <i>Healthcare category draws</i></span><span class=\"ap-v tbd\">有機會</span></p><p class=\"ap-en\">Needs Canadian or foreign experience</p><div class=\"ap-tags\"><span>快速移民</span><span>醫護類別</span><span>CLB 分數</span></div><div class=\"ap-g\"><b>答</b><dl><dt>類別</dt><dd class=ap-yes>醫護職業有專場抽籤</dd><dt>分數</dt><dd class=ap-tbd>英文、年齡、經驗算分</dd><dt>35 歲</dt><dd class=ap-no>年齡分開始下降</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>年齡分每年遞減，35 歲要算清分數再決定。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">移民 <i>Express Entry</i> <i>Healthcare category draws</i></span><span class=\"ap-v tbd\">有機會</span></p><p class=\"ap-en\">Needs Canadian or foreign experience</p><div class=\"ap-tags\"><span>快速移民</span><span>醫護類別</span><span>CLB 分數</span></div><div class=\"ap-g\"><b>答</b><dl><dt>類別</dt><dd class=ap-yes>註冊護士（NOC 31301）在列</dd><dt>分數</dt><dd class=ap-tbd>按語言、年齡、學歷及經驗等排名</dd><dt>30 歲</dt><dd class=ap-no>CRS 年齡分開始下降</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>須先符合快速通道計劃及當輪條件，再按分數排名獲邀。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/canada-express-entry/"
-    }
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    },
+    "more": "<p>快速通道的綜合排名系統（CRS）按申請人有沒有隨行配偶採用不同分表。兩表的年齡最高分均適用於 20 至 29 歲，30 歲起下降。</p><p class=\"cd-source\">中文摘要取自 加拿大移民部，2026 年 12 月 19 日核對。<a href=\"/zh/services/canada-express-entry/\">延伸閱讀</a></p>"
    }
   ],
   [
    "其他國家",
    "中東護士",
    "中東",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">跳板 <i>Gulf states</i> <i>Tax-free salary, no permanent residence</i></span><span class=\"ap-v tbd\">過渡</span></p><p class=\"ap-en\">Stepping stone</p><div class=\"ap-tags\"><span>免稅高薪</span><span>合約制</span><span>不給永居</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>收入</dt><dd class=ap-yes>免個人所得稅</dd><dt>身份</dt><dd class=ap-no>合約到期要走</dd><dt>用途</dt><dd class=ap-tbd>攢英語環境經驗</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>可以當跳板攢錢攢經驗，但不是移民。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">跳板 <i>Gulf states</i> <i>Employment and residence terms</i></span><span class=\"ap-v tbd\">過渡</span></p><p class=\"ap-en\">Stepping stone</p><div class=\"ap-tags\"><span>核對稅項</span><span>合約制</span><span>查居留</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>收入</dt><dd class=ap-yes>按工作地核對稅後薪金</dd><dt>身份</dt><dd class=ap-no>查清合約結束後的居留安排</dd><dt>用途</dt><dd class=ap-tbd>攢英語環境經驗</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>簽約前查清住宿、津貼及工作許可的期限。</p>",
    {
     "chips": []
    }

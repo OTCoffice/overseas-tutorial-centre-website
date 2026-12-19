@@ -1,3 +1,4 @@
+const { addGuide } = require('./study-work-guide.cjs');
 const { renderCardDirectory } = require('./card-directory.cjs');
 const a = require('./nurse-abroad.json');
 const W = '/zh/services/nurse-abroad/#topic-4';
@@ -11,11 +12,11 @@ module.exports = () => {
   const tabs = ['怎麼選', '雅思用途', '護理升本', '英國', '愛爾蘭', '紐西蘭', '澳洲', '其他國家', '服務內容'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], { group: c[0], ...(c[4] || {}) }));
-  const groups = [['怎麼選','先定英文，再按學歷和經驗選國家','pick'],['雅思用途','大專護士考了雅思能做什麼','ielts'],['護理升本','英國一年讀完本科，收海外護理大專','topup'],['英國','崗位最多，5 年永居','uk'],['愛爾蘭','英文同英國，約兩年長居','ie'],['紐西蘭','要等同本科，直接居留','nz'],['澳洲','工資高，考試成本也高','au'],['其他國家','加拿大、中東、德國','more'],['服務內容','初評免費','otc']].map(([id, desc, x]) => ({ id, label: id, desc, anchor: 'sec-' + x }));
+  const groups = [['怎麼選','先定英文，再按學歷和經驗選國家','pick'],['雅思用途','大專護士考了雅思能做什麼','ielts'],['護理升本','英國一年讀完本科，收海外護理大專','topup'],['英國','NMC 註冊及 NHS 薪級','uk'],['愛爾蘭','NMBI 註冊及工作許可','ie'],['紐西蘭','學歷、經驗及綠名單條件','nz'],['澳洲','先確認註冊途徑及考試','au'],['其他國家','加拿大、中東、德國','more'],['服務內容','初評免費','otc']].map(([id, desc, x]) => ({ id, label: id, desc, anchor: 'sec-' + x }));
   const dir = renderCardDirectory({
     title: '各國對比', subtitle: '雅思用途、大專護理升本，以及英國、愛爾蘭、紐西蘭、澳洲、加拿大、中東、德國；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋 雅思、升本、永居', groupTitle: '各國對比',
-    tabs, groups, tipLabel: '先說清楚', tip: '雅思 6.0 約等於托福 60–78 分，7.0 約等於 94–101 分；升本課程和護士註冊是兩回事，報名前先問清能不能銜接；交錢包 offer 的千萬別信。',
+    tabs, groups, tipLabel: '先說清楚', tip: '入學和護士註冊各有英語要求。報考前核對認可考試、單項分數及成績有效期。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
@@ -25,5 +26,5 @@ module.exports = () => {
   const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
   const dir2 = dir.replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (m, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`);
   const S = require('./card-page-styles.cjs');
-  return (html.slice(0, start) + intro + dir2 + html.slice(end)).replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>");
+  return addGuide((html.slice(0, start) + intro + dir2 + html.slice(end)).replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>"),a.path);
 };
