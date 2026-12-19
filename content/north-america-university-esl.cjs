@@ -97,7 +97,11 @@ function summerDirectory(){
   window.addEventListener('hashchange',reveal);
   // Hero links call the matching tab, so begin a new regional search.
   document.getElementById('hero-facts')?.addEventListener('click', e => {
-    if (e.target.closest('a[data-cd-tab]')) reset();
+    const link = e.target.closest('a[data-cd-tab]');
+    if (!link) return;
+    reset();
+    // The regional hero totals include closed programs. The directory initially omits them.
+    if (link.dataset.cdTab !== tabName) status.value = 'all';
   },true);
   reveal();
 }
@@ -153,6 +157,8 @@ module.exports = () => {
 #directory [data-summer="closed"] .cd-badge{background:#f3e5e6;color:#74333a}
 #directory [data-summer="closed"]{border-top-color:#74333a}
 #directory .cd-region{color:#5a6272;line-height:1.5}
+.cdx-dlg .cdx-in .cdx-r{display:block;margin-right:34px;overflow-wrap:anywhere;line-height:1.5}
+html:root body:is(body,#otc-compact-layout) #directory .cd-card[data-summer] h3{margin:0!important;line-height:1.45!important}
 #directory .esl-names,#directory .esl-program,.cdx-dlg .esl-names,.cdx-dlg .esl-program{font:400 12px/1.45 Georgia,serif!important;margin:0 0 2px!important;color:#505a6d}
 #directory .esl-program,.cdx-dlg .esl-program{font-weight:700!important;color:#74333a}
 #directory .ap-g dl{grid-template-columns:auto minmax(0,1fr);row-gap:5px}
