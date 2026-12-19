@@ -1,0 +1,577 @@
+{
+ "route": "/zh/subject-planning/operations-research-phd/",
+ "file": "zh/subject-planning/operations-research-phd/index.html",
+ "slug": "operations-research-phd",
+ "titleZh": "運籌博士｜美國、加拿大、英國、歐洲、香港、新加坡運籌學 PhD 院校、資助及截止日｜海外督導 OTC",
+ "summaryZh": "運籌學博士怎麼申：麻省理工、史丹福、柏克萊、康奈爾、普林斯頓；蘭卡斯特 STOR-i、帝國理工、愛丁堡；蘇黎世聯邦理工、魯汶；科大、中大、新加坡國立等 24 個項目，統計背景轉運籌要點。",
+ "shareImageZh": "/assets/social/operations-research-phd-share-20261219.png",
+ "socialImageVersion": "v=20261219-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "運籌博士",
+ "checked": "2026-12-19",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "運籌學博士精選 24 個項目（非完整名單）：每張卡附官方說明及中文摘要。QS 為 QS 2027 世界大學綜合排名。",
+  "searchPlaceholder": "院校、項目、城市",
+  "tipLabel": "先分清楚",
+  "tip": "美加博士多是免學費＋津貼；荷蘭瑞士是受僱發薪；英國要拿全額資助名額。統計背景轉運籌很對口，主要補優化。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "na",
+    "label": "北美院校"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲院校"
+   },
+   {
+    "id": "asia",
+    "label": "亞洲院校"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "us",
+    "label": "美國院校",
+    "desc": "麻省理工、史丹福、柏克萊、康奈爾、普林斯頓、哥大",
+    "heroNote": "多數全額資助",
+    "anchor": "sec-us"
+   },
+   {
+    "id": "ca",
+    "label": "加拿大",
+    "desc": "多倫多、英屬哥倫比亞、滑鐵盧",
+    "heroNote": "錄取附資助",
+    "anchor": "sec-ca"
+   },
+   {
+    "id": "uk",
+    "label": "英國院校",
+    "desc": "蘭卡斯特 STOR-i、帝國理工、愛丁堡、華威",
+    "heroNote": "全額資助名額",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "ce",
+    "label": "歐陸院校",
+    "desc": "蘇黎世聯邦理工、埃因霍溫、代爾夫特、魯汶",
+    "heroNote": "受僱發薪",
+    "anchor": "sec-ce"
+   },
+   {
+    "id": "asia",
+    "label": "港新院校",
+    "desc": "科大、中大、理大、城大、新加坡國立",
+    "heroNote": "HKPFS 月津貼",
+    "anchor": "sec-asia"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點",
+    "desc": "統計轉運籌、數學先修、資助、截止日、材料、考試",
+    "heroNote": "統計背景對口",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "OTC 相關服務",
+    "heroNote": "博士、歐洲讀博",
+    "anchor": "sec-svc"
+   }
+  ],
+  "footer": "<p>學費、津貼及截止日以各校官方最新公布為準；標「第三方資料」的數字未在官網直接核實。核對：2026-12-19。OTC 不保證錄取或獎學金結果。</p>",
+  "cards": [
+   {
+    "group": "us",
+    "tab": "na",
+    "id": "mit-orc",
+    "region": "波士頓",
+    "title": "麻省運籌",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">麻省理工學院 <i>Massachusetts Institute of Technology</i></span><span class=\"ap-qs\">QS 2027 第 1</span></p><p class=\"ap-en\">PhD in Operations Research (Operations Research Center)</p><div class=\"ap-tags\"><span>跨系中心</span><span>三個選修方向</span><span>GRE 不加分</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>美國 劍橋市（波士頓）</dd><dt>資助</dt><dd class=\"ap-fee\">多數博士生以研究助理（RA）形式獲資助</dd><dt>方向</dt><dd>一般方向，另可選運營管理、網絡系統、分析</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準；數學與優化基礎要強</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>考試</dt><dd>官網說明：有沒有交 GRE 不影響評審</dd><dt>文件</dt><dd>目標陳述、成績單、推薦信</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>1953 年成立的跨系研究生項目，教師來自九個院系，官網自稱全球首屈一指的運籌研究生項目。</p>",
+    "more": "<h4>申請</h4><p>經 MIT 研究生招生系統申請，院系選「Operations Research Center」。</p><h4>資助</h4><p>多數博士生在讀期間以研究助理形式獲資助；碩士不保證資助。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://orc.mit.edu/admissions\" target=\"_blank\" rel=\"noopener\">MIT ORC 招生</a></li><li><a href=\"https://orc.mit.edu/admissions/faq\" target=\"_blank\" rel=\"noopener\">MIT ORC 常見問題</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://orc.mit.edu/admissions"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "na",
+    "id": "stanford-mse",
+    "region": "灣區",
+    "title": "史丹管工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">史丹福大學 <i>Stanford University</i></span><span class=\"ap-qs\">QS 2027 第 2</span></p><p class=\"ap-en\">PhD in Management Science and Engineering (Operations Research)</p><div class=\"ap-tags\"><span>MS&E 系</span><span>運籌方向</span><span>2 月中出結果</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>美國 加州 史丹福</dd><dt>資助</dt><dd class=\"ap-fee\">系內設首年博士獎學金；其餘按錄取通知</dd><dt>方向</dt><dd>運籌、金融工程、政策與策略等</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>考試</dt><dd>GRE 要求以當年招生頁為準</dd><dt>放榜</dt><dd>博士一般 2 月中出結果</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>運籌方向結合「系統建模與優化」及「概率與隨機系統」兩大領域，設於管理科學與工程系。</p>",
+    "more": "<h4>方向</h4><p>運籌是 MS&E 博士的研究方向之一，首年須修 MS&E 302 方向介紹課。</p><h4>資助</h4><p>系方有少量首年博士獎學金，優先給新到史丹福的學生。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://msande.stanford.edu/academics-admissions/graduate/admission/phd-admission\" target=\"_blank\" rel=\"noopener\">MS&E 博士招生</a></li><li><a href=\"https://or.stanford.edu/oras_program.html\" target=\"_blank\" rel=\"noopener\">史丹福運籌博士</a></li><li><a href=\"https://msande.stanford.edu/academics-admissions/financial-aid/graduate-financial-aid\" target=\"_blank\" rel=\"noopener\">MS&E 研究生資助</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://msande.stanford.edu/academics-admissions/graduate/admission/phd-admission"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "na",
+    "id": "berkeley-ieor",
+    "region": "灣區",
+    "title": "柏克工運",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">加州大學柏克萊分校 <i>University of California, Berkeley</i></span><span class=\"ap-qs\">QS 2027 第 20</span></p><p class=\"ap-en\">PhD in Industrial Engineering and Operations Research</p><div class=\"ap-tags\"><span>全額資助</span><span>首年不用工作</span><span>12 月中截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>美國 加州 柏克萊</dd><dt>資助</dt><dd class=\"ap-fee\">博士生全額資助：首年無工作要求，第 2–5 年保證助教職位</dd><dt>截止</dt><dd>2026 秋季入學截止 2025 年 12 月 15 日；下一輪約同期</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>提示</dt><dd>每屆只能申請柏克萊一個學位</dd><dt>放榜</dt><dd>約 3 月中</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>IEOR 系官網稱其博士項目全美排名第 3。</p>",
+    "more": "<h4>資助</h4><p>博士生目前全額資助：一年級無工作要求，二至五年級保證教學助理職位。</p><h4>申請</h4><p>不設春季入學；想讀博士即使沒有碩士也直接申請博士。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://ieor.berkeley.edu/academics/phd/faq/\" target=\"_blank\" rel=\"noopener\">Berkeley IEOR 博士常見問題</a></li><li><a href=\"https://ieor.berkeley.edu/academics/phd/how-to-apply/\" target=\"_blank\" rel=\"noopener\">Berkeley IEOR 申請方法</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ieor.berkeley.edu/academics/phd/faq/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "na",
+    "id": "cornell-orie",
+    "region": "紐約州",
+    "title": "康奈運籌",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">康奈爾大學 <i>Cornell University</i></span><span class=\"ap-qs\">QS 2027 第 16</span></p><p class=\"ap-en\">Ph.D. in Operations Research (ORIE)</p><div class=\"ap-tags\"><span>免學費</span><span>有津貼</span><span>核心含統計</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>美國 紐約州 綺色佳</dd><dt>資助</dt><dd class=\"ap-fee\">幾乎所有錄取博士生都有全額學費減免、津貼及醫保</dd><dt>核心課</dt><dd>數學規劃、隨機過程、統計原理</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>背景</dt><dd>數學分析及證明型線性代數要過關</dd><dt>文件</dt><dd>網上提交，不收紙本</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>ORIE 博士核心課包括統計原理（ORIE 6700），統計背景學生容易銜接。</p>",
+    "more": "<h4>資助</h4><p>幾乎所有錄取博士生都獲全額學費減免、生活津貼及醫保，來源可能是獎學金、研究助理或教學助理。</p><h4>課程</h4><p>核心課：數學規劃 I、應用隨機過程、統計原理，另加分析與代數。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.duffield.cornell.edu/orie/phd-operations-research/phd-admission-requirements/\" target=\"_blank\" rel=\"noopener\">Cornell ORIE 博士入學要求</a></li><li><a href=\"https://www.duffield.cornell.edu/orie/phd-operations-research/ph-d-student-handbook-operations-research/\" target=\"_blank\" rel=\"noopener\">Cornell ORIE 博士學生手冊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.duffield.cornell.edu/orie/phd-operations-research/phd-admission-requirements/"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "na",
+    "id": "princeton-orfe",
+    "region": "新澤西",
+    "title": "普林運金",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">普林斯頓大學 <i>Princeton University</i></span><span class=\"ap-qs\">QS 2027 第 27</span></p><p class=\"ap-en\">Ph.D. in Operations Research and Financial Engineering (ORFE)</p><div class=\"ap-tags\"><span>保證資助</span><span>統計＋優化</span><span>4–5 年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>美國 新澤西州 普林斯頓</dd><dt>津貼</dt><dd class=\"ap-fee\">2026-27 年 12 個月津貼 US$52,680–55,440</dd><dt>資助</dt><dd class=\"ap-fee\">所有博士生在讀期間免學費、醫保及基本津貼</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">非英語母語須交托福或雅思；托福口語低於 27 或雅思口語低於 8 須另考英語</dd><dt>導師</dt><dd>須在 ORFE 系找導師</dd><dt>考核</dt><dd>第二年 4–5 月綜合考試</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>ORFE 系以統計、概率與優化為核心，統計背景與此最接近。</p>",
+    "more": "<h4>資助</h4><p>普林斯頓為所有博士生提供正常學制內的全額學費、醫保及基本生活津貼。2026-27 年 12 個月津貼 US$52,680–55,440。</p><h4>英語</h4><p>口語分數未達托福 27 或雅思 8 的非英語母語學生，入學後須參加英語評估。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/operations-research-and-financial-engineering\" target=\"_blank\" rel=\"noopener\">Princeton ORFE 研究生院介紹</a></li><li><a href=\"https://gradschool.princeton.edu/about/information-about-graduate-student-unionization/student-support-and-benefit-highlights\" target=\"_blank\" rel=\"noopener\">Princeton 研究生支援一覽</a></li><li><a href=\"https://www.cs.princeton.edu/grad/faq\" target=\"_blank\" rel=\"noopener\">Princeton CS 英語要求說明</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/operations-research-and-financial-engineering"
+    }
+   },
+   {
+    "group": "us",
+    "tab": "na",
+    "id": "columbia-ieor",
+    "region": "紐約",
+    "title": "哥大工運",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哥倫比亞大學 <i>Columbia University</i></span><span class=\"ap-qs\">QS 2027 第 43</span></p><p class=\"ap-en\">Ph.D. in Operations Research (IEOR)</p><div class=\"ap-tags\"><span>紐約市</span><span>12 月 15 日</span><span>收統計背景</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>美國 紐約市</dd><dt>資助</dt><dd class=\"ap-fee\">以錄取通知為準</dd><dt>截止</dt><dd>每年 12 月 15 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>背景</dt><dd>系方歡迎工程、數學、電腦、統計、經濟等量化背景</dd><dt>學制</dt><dd>沒有相關碩士可申 MS/PhD 路線</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>哥大 1952 年起開設運籌課程，博士方向涵蓋優化、隨機模型、金融工程及機器學習。</p>",
+    "more": "<h4>截止</h4><p>工程學院所有博士項目（含運籌）每年 12 月 15 日截止。</p><h4>路線</h4><p>沒有相關工程碩士的申請人應申請 MS/PhD 路線。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.engineering.columbia.edu/academics/programs/doctoral-programs/operations-research-phd\" target=\"_blank\" rel=\"noopener\">Columbia 運籌博士</a></li><li><a href=\"https://www.engineering.columbia.edu/graduate-admissions/application-requirements\" target=\"_blank\" rel=\"noopener\">Columbia 工程學院申請要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.engineering.columbia.edu/academics/programs/doctoral-programs/operations-research-phd"
+    }
+   },
+   {
+    "group": "ca",
+    "tab": "na",
+    "id": "toronto-mie",
+    "region": "多倫多",
+    "title": "多大工運",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學 <i>University of Toronto</i></span><span class=\"ap-qs\">QS 2027 第 32</span></p><p class=\"ap-en\">PhD in Mechanical and Industrial Engineering (Operations Research)</p><div class=\"ap-tags\"><span>全額資助</span><span>錄取即附資助</span><span>運籌方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>加拿大 多倫多</dd><dt>資助</dt><dd class=\"ap-fee\">全日制博士全額資助，資助隨錄取信發出（彈性學制除外）</dd><dt>方向</dt><dd>運籌、資訊工程、人因、應用機器學習</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">一般要求相關碩士 B+ 以上（第三方資料）</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>背景</dt><dd>官網說明有數學背景可考慮運籌</dd><dt>文件</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>MIE 系工業工程分運籌、資訊工程、人因三大研究領域。</p>",
+    "more": "<h4>資助</h4><p>MASc 及 PhD 全額資助，錄取時隨錄取信發出（flex-time PhD 除外）。</p><h4>方向</h4><p>運籌結合數學、統計、電腦及機器學習。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.mie.utoronto.ca/programs/graduate-studies/prospective-graduate-students/\" target=\"_blank\" rel=\"noopener\">多大 MIE 研究生</a></li><li><a href=\"https://www.mie.utoronto.ca/?p=5153\" target=\"_blank\" rel=\"noopener\">多大 MIE 工業工程方向</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mie.utoronto.ca/programs/graduate-studies/prospective-graduate-students/"
+    }
+   },
+   {
+    "group": "ca",
+    "tab": "na",
+    "id": "ubc-sauder-ms",
+    "region": "溫哥華",
+    "title": "英屬管科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英屬哥倫比亞大學 <i>The University of British Columbia</i></span><span class=\"ap-qs\">QS 2027 第 45</span></p><p class=\"ap-en\">PhD in Business Administration (Management Science)</p><div class=\"ap-tags\"><span>商學院</span><span>管理科學</span><span>五年資助</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>加拿大 溫哥華</dd><dt>資助</dt><dd class=\"ap-fee\">學費＋每年 C$30,000，首五年</dd><dt>學系</dt><dd>運營與物流系（Operations and Logistics）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>課程</dt><dd>管理科學、運籌、運營管理</dd><dt>文件</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>UBC Sauder 運營與物流系開設管理科學博士，課程覆蓋運籌及運營管理。</p>",
+    "more": "<h4>資助</h4><p>官方資料列明資助包括學費及首五年每年 C$30,000。</p><p>注意：交通與物流方向 2026 年 9 月不招生。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-business-administration-management-science\" target=\"_blank\" rel=\"noopener\">UBC 管理科學博士</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-business-administration-management-science"
+    }
+   },
+   {
+    "group": "ca",
+    "tab": "na",
+    "id": "waterloo-ms",
+    "region": "安大略",
+    "title": "滑大管科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">滑鐵盧大學 <i>University of Waterloo</i></span><span class=\"ap-qs\">QS 2027 第 113</span></p><p class=\"ap-en\">PhD in Management Science and Engineering (Applied Operations Research)</p><div class=\"ap-tags\"><span>4 年</span><span>2 月 1 日截止</span><span>最低資助</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>加拿大 安大略省 滑鐵盧</dd><dt>資助</dt><dd class=\"ap-fee\">全日制博士有最低資助，另可申助教、研究助理</dd><dt>截止</dt><dd>每年 2 月 1 日（9 月入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">碩士 A 均分並有獨立研究能力證明（官網舊版校曆）</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>背景</dt><dd>微積分、線性代數、概率統計</dd><dt>文件</dt><dd>一頁研究目的陳述、三封推薦信</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>三個研究方向之一為應用運籌；拿到錄取前須有導師接收。</p>",
+    "more": "<h4>要求</h4><p>須具量化背景（微積分、線性代數、概率與統計），交一頁陳述說明研究興趣。申請時不用先有導師，但發錄取前要有導師。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/programs/management-sciences-phd-waterloo\" target=\"_blank\" rel=\"noopener\">滑鐵盧管理科學博士</a></li><li><a href=\"https://uwaterloo.ca/management-science-engineering/applying-graduate-studies-management-sciences\" target=\"_blank\" rel=\"noopener\">滑鐵盧申請說明</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://uwaterloo.ca/graduate-studies-postdoctoral-affairs/future-students/programs/management-sciences-phd-waterloo"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "eu",
+    "id": "lancaster-stori",
+    "region": "蘭卡斯特",
+    "title": "蘭卡統運",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蘭卡斯特大學 <i>Lancaster University</i></span><span class=\"ap-qs\">QS 2027 第 164</span></p><p class=\"ap-en\">PhD in Statistics and Operational Research (STOR-i CDT)</p><div class=\"ap-tags\"><span>統計＋運籌</span><span>4 年全資</span><span>含碩士</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>英國 蘭卡斯特</dd><dt>資助</dt><dd class=\"ap-fee\">4 年全額資助，每年十多個名額；英國本地生 2027 年入學津貼約 £30,000</dd><dt>學制</dt><dd>首年 MRes，畢業拿碩士＋博士</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>背景</dt><dd>官網：統計和運籌不必兩樣都精，量化能力強即可</dd><dt>國際生</dt><dd>往年有非英國名額，以當年公告為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>英國工程與自然科學研究委員會（EPSRC）資助的統計與運籌博士培訓中心，與業界合作做課題，最適合統計背景。</p>",
+    "more": "<h4>結構</h4><p>先讀一年研究型碩士（MRes），再定題目做博士，項目多與業界夥伴合作。</p><h4>資助</h4><p>每年通常超過十個全額資助名額。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.lancaster.ac.uk/stor-i/\" target=\"_blank\" rel=\"noopener\">STOR-i 博士培訓中心</a></li><li><a href=\"https://lancaster.ac.uk/study/postgraduate/postgraduate-courses/statistics-and-operational-research-stori-phd/2025\" target=\"_blank\" rel=\"noopener\">STOR-i 課程頁</a></li><li><a href=\"https://www.jobs.ac.uk/job/DTE714/fully-funded-phd-studentships-at-the-epsrc-centre-for-doctoral-training-in\" target=\"_blank\" rel=\"noopener\">STOR-i 招生公告</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lancaster.ac.uk/stor-i/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "eu",
+    "id": "lancaster-lums",
+    "region": "蘭卡斯特",
+    "title": "蘭卡管科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蘭卡斯特大學管理學院 <i>Lancaster University Management School</i></span><span class=\"ap-qs\">QS 2027 第 164</span></p><p class=\"ap-en\">PhD in Management Science</p><div class=\"ap-tags\"><span>商學院</span><span>免申請費</span><span>運籌方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>英國 蘭卡斯特</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>申請費</dt><dd>研究型學位不收申請費</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">分數不夠可讀學前英語</dd><dt>方向</dt><dd>運籌、管理科學、商業分析、運營管理</dd><dt>文件</dt><dd>研究計劃及推薦信</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>管理科學系研究覆蓋運籌、商業分析、運營管理、信息系統及項目管理。</p>",
+    "more": "<h4>方向</h4><p>管理科學系的研究重點包括運籌、管理科學、商業分析、運營管理等。</p><h4>費用</h4><p>研究型學位申請不收申請費。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.lancaster.ac.uk/lums/management-science/research/phd/\" target=\"_blank\" rel=\"noopener\">LUMS 管理科學博士</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lancaster.ac.uk/lums/management-science/research/phd/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "eu",
+    "id": "imperial-ao",
+    "region": "倫敦",
+    "title": "帝國分析",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">帝國理工學院 <i>Imperial College London</i></span><span class=\"ap-qs\">QS 2027 第 2</span></p><p class=\"ap-en\">PhD in Analytics & Operations (Imperial Business School)</p><div class=\"ap-tags\"><span>全額資助</span><span>5–6 年</span><span>須交 GMAT／GRE</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>英國 倫敦</dd><dt>資助</dt><dd class=\"ap-fee\">全額資助</dd><dt>學制</dt><dd>5–6 年，首年 MRes</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（博士一般要求雅思約 7.0／托福約 100）</dd><dt>考試</dt><dd>GMAT 或 GRE 必交</dd><dt>截止</dt><dd>系統約 12 月初截止</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>研究題目包括機制設計、收益管理、數據驅動優化及人工智能。</p>",
+    "more": "<h4>結構</h4><p>MRes 是博士的一部分，申請時選 Business (MRes 1YFT)。</p><h4>考試</h4><p>必須先交 GMAT 或 GRE 成績才會審理申請。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.imperial.ac.uk/business-school/phd/analytics/\" target=\"_blank\" rel=\"noopener\">Imperial 分析與運營博士</a></li><li><a href=\"https://www.imperial.ac.uk/business-school/programmes/doctoral-degree/admissions/how-to-apply/\" target=\"_blank\" rel=\"noopener\">Imperial 博士申請方法</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.imperial.ac.uk/business-school/phd/analytics/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "eu",
+    "id": "edinburgh-oor",
+    "region": "愛丁堡",
+    "title": "愛丁優化",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛丁堡大學 <i>The University of Edinburgh</i></span><span class=\"ap-qs\">QS 2027 第 35</span></p><p class=\"ap-en\">PhD in Optimization and Operational Research</p><div class=\"ap-tags\"><span>數學學院</span><span>4 年</span><span>全資名額</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>英國 愛丁堡</dd><dt>資助</dt><dd class=\"ap-fee\">每年數個全額資助名額，按英國研究理事會標準發 4 年津貼並付學費</dd><dt>截止</dt><dd>上一輪 1 月 19 日前申請優先考慮資助</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>背景</dt><dd>不要求數學或運籌學位，工程、電腦、商科皆有</dd><dt>學制</dt><dd>全日制 4 年／兼讀 8 年</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>優化與運籌研究組專長大規模連續及混合整數規劃、組合優化及能源系統。</p>",
+    "more": "<h4>資助</h4><p>數學學院每年有數個全額資助名額，津貼按英國研究理事會標準，資助 4 年並付學費。</p><h4>背景</h4><p>現有博士生來自工程、數學、電腦、商科等。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://study.ed.ac.uk/programmes/postgraduate-research/514-optimization-and-operational-research\" target=\"_blank\" rel=\"noopener\">愛丁堡優化與運籌博士</a></li><li><a href=\"https://maths.ed.ac.uk/research/data-decisions/optimization-and-operational-research/phd-opportunities\" target=\"_blank\" rel=\"noopener\">愛丁堡數學學院博士機會</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.ed.ac.uk/programmes/postgraduate-research/514-optimization-and-operational-research"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "eu",
+    "id": "warwick-wbs",
+    "region": "考文垂",
+    "title": "華威商博",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">華威大學 <i>University of Warwick</i></span><span class=\"ap-qs\">QS 2027 第 68</span></p><p class=\"ap-en\">MRes/PhD Business & Management（運營管理等方向）</p><div class=\"ap-tags\"><span>全額資助</span><span>2+3 年</span><span>免研究計劃</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>英國 考文垂</dd><dt>資助</dt><dd class=\"ap-fee\">本地及國際生全額資助</dd><dt>截止</dt><dd>2026 入學截止 2026 年 1 月 11 日；下一輪以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>文件</dt><dd>首輪不用交研究計劃</dd><dt>導師</dt><dd>入學第一年再選導師</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>華威商學院運營組研究模擬、優化與決策分析；博士項目為歐洲規模最大之一。</p>",
+    "more": "<h4>結構</h4><p>2 年 MRes＋3 年 PhD，共 5 年；方向包括運營管理、信息系統與分析等。</p><h4>申請</h4><p>不用先聯絡導師，第一年內選定。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.wbs.ac.uk/courses/doctoral/mphil-phd-business-management\" target=\"_blank\" rel=\"noopener\">華威 MRes/PhD 商業與管理</a></li><li><a href=\"https://warwick.ac.uk/fac/soc/wbs/subjects/operationsmanagement/students/phd\" target=\"_blank\" rel=\"noopener\">華威運營組博士</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.wbs.ac.uk/courses/doctoral/mphil-phd-business-management"
+    }
+   },
+   {
+    "group": "ce",
+    "tab": "eu",
+    "id": "eth-or",
+    "region": "蘇黎世",
+    "title": "瑞士聯邦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蘇黎世聯邦理工學院 <i>ETH Zurich</i></span><span class=\"ap-qs\">QS 2027 第 8</span></p><p class=\"ap-en\">Doctoral Positions（運籌、優化相關教席）</p><div class=\"ap-tags\"><span>受僱制</span><span>按職位申請</span><span>收統計碩士</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>瑞士 蘇黎世</dd><dt>薪資</dt><dd class=\"ap-fee\">受僱發薪，金額以職位公告為準</dd><dt>學制</dt><dd>一般約 4 年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須有碩士</dd><dt>語言</dt><dd class=\"ap-score\">英語；部分職位要德語</dd><dt>例子</dt><dd>2026 年有「數據科學輔助營運決策」博士職位，收統計、營運、經濟碩士</dd><dt>申請</dt><dd>直接應徵教席職位</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>瑞士沒有統一招生，博士以研究職位招聘；2026 年也招鐵路時刻表優化等運籌職位。</p>",
+    "more": "<h4>怎麼申</h4><p>關注各教席發布的 doctoral position，直接投遞。2026 年職位例子：鐵路時刻表穩健優化、不確定條件下鐵路維修規劃、數據科學輔助營運決策（收統計碩士）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://academicpositions.com/ad/eth-zurich/2026/doctoral-student-in-operational-decision-making-with-data-science/251819\" target=\"_blank\" rel=\"noopener\">ETH 職位：數據科學輔助營運決策</a></li><li><a href=\"https://academicpositions.com/ad/eth-zurich/2026/doctoral-researcher-in-optimization-for-robust-railway-timetables/248733\" target=\"_blank\" rel=\"noopener\">ETH 職位：鐵路時刻表優化</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://academicpositions.com/ad/eth-zurich/2026/doctoral-student-in-operational-decision-making-with-data-science/251819"
+    }
+   },
+   {
+    "group": "ce",
+    "tab": "eu",
+    "id": "tue-opac",
+    "region": "埃因霍溫",
+    "title": "埃因運籌",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">埃因霍溫理工大學 <i>Eindhoven University of Technology</i></span><span class=\"ap-qs\">QS 2027 第 152</span></p><p class=\"ap-en\">PhD Positions in OPAC / SPOR（運營與運籌）</p><div class=\"ap-tags\"><span>受僱制</span><span>月薪</span><span>約 50 名博士生</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>荷蘭 埃因霍溫</dd><dt>薪資</dt><dd class=\"ap-fee\">2025 年職位月薪 €3,059–3,881（以當期公告為準）</dd><dt>組別</dt><dd>工業工程系 OPAC 組；數學系統計、概率與運籌組</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">工業工程、運籌、計量經濟、應用數學等碩士</dd><dt>語言</dt><dd class=\"ap-score\">英語</dd><dt>技能</dt><dd>數學建模、優化；常要求編程</dd><dt>申請</dt><dd>按職位逐個申請</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>OPAC 組約 50 名博士生，數學系另有統計、概率與運籌（SPOR）組，統計背景兩邊都可投。</p>",
+    "more": "<h4>制度</h4><p>荷蘭博士是大學僱員，按集體勞動協議發薪。</p><h4>組別</h4><p>OPAC 做製造、維修、物流、供應鏈；SPOR 做隨機運籌與統計。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.academictransfer.com/en/jobs/354656/phd-in-operations-management-on-sustainable-spare-parts-management-using-additive-manufacturing\" target=\"_blank\" rel=\"noopener\">TU/e 職位：運營管理博士</a></li><li><a href=\"https://academictransfer.com/nl/jobs/350912\" target=\"_blank\" rel=\"noopener\">TU/e 職位：隨機運籌博士</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.academictransfer.com/en/jobs/354656/phd-in-operations-management-on-sustainable-spare-parts-management-using-additive-manufacturing"
+    }
+   },
+   {
+    "group": "ce",
+    "tab": "eu",
+    "id": "delft-or",
+    "region": "代爾夫特",
+    "title": "代爾運籌",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">代爾夫特理工大學 <i>Delft University of Technology</i></span><span class=\"ap-qs\">QS 2027 第 48</span></p><p class=\"ap-en\">PhD Positions in Optimization / Operations Research</p><div class=\"ap-tags\"><span>受僱制</span><span>按職位申請</span><span>荷蘭</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>荷蘭 代爾夫特</dd><dt>薪資</dt><dd class=\"ap-fee\">大學僱員，按荷蘭大學集體勞動協議發薪</dd><dt>學制</dt><dd>一般 4 年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關碩士</dd><dt>語言</dt><dd class=\"ap-score\">英語</dd><dt>申請</dt><dd>按職位逐個申請</dd><dt>來源</dt><dd>以職位公告為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>荷蘭博士按職位招聘，代爾夫特優化及交通物流相關組別不時招運籌博士。</p>",
+    "more": "<h4>怎麼申</h4><p>在荷蘭學術職位平台搜索「operations research」或「optimization」，按職位要求投遞。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.academictransfer.com/en/jobs/\" target=\"_blank\" rel=\"noopener\">AcademicTransfer 荷蘭學術職位</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.academictransfer.com/en/jobs/"
+    }
+   },
+   {
+    "group": "ce",
+    "tab": "eu",
+    "id": "kuleuven-orstat",
+    "region": "魯汶",
+    "title": "魯汶統運",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">魯汶大學 <i>KU Leuven</i></span><span class=\"ap-qs\">QS 2027 第 59</span></p><p class=\"ap-en\">PhD at ORSTAT（Operations Research and Statistics）</p><div class=\"ap-tags\"><span>運籌＋統計</span><span>獎學金制</span><span>最長 4 年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>比利時 魯汶</dd><dt>資助</dt><dd class=\"ap-fee\">全職博士獎學金，一年一續，最長 4 年</dd><dt>課程</dt><dd>經濟與商學院博士須修 21 ECTS</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">成績優異（一般要求 cum laude 以上）</dd><dt>語言</dt><dd class=\"ap-score\">英語</dd><dt>背景</dt><dd>統計、數學、商業工程、經濟等碩士</dd><dt>申請</dt><dd>按職位逐個申請</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>魯汶運籌與統計研究中心，研究組合優化、排程、車輛路線及高維統計，統計和運籌同一組。</p>",
+    "more": "<h4>資助</h4><p>以全職博士獎學金聘用，先一年，評估通過續至最長 4 年。</p><h4>職位例子</h4><p>2026 年招統計與數據科學博士，要求成績達 cum laude 以上。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://researchportal.be/en/organisation/research-centre-operations-research-and-statistics-orstat-leuven\" target=\"_blank\" rel=\"noopener\">ORSTAT 研究中心</a></li><li><a href=\"https://academicpositions.com/ad/ku-leuven/2026/phd-student-position-in-statistics-and-data-science-ku-leuven/250566?locale=nl\" target=\"_blank\" rel=\"noopener\">ORSTAT 2026 博士職位</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://researchportal.be/en/organisation/research-centre-operations-research-and-statistics-orstat-leuven"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "hkust-ieda",
+    "region": "香港",
+    "title": "科大工決",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>The Hong Kong University of Science and Technology</i></span><span class=\"ap-qs\">QS 2027 第 33</span></p><p class=\"ap-en\">PhD in Industrial Engineering and Decision Analytics (IEDA)</p><div class=\"ap-tags\"><span>工業工程</span><span>決策分析</span><span>可申 HKPFS</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 清水灣</dd><dt>資助</dt><dd class=\"ap-fee\">研究生獎學金；可申香港博士研究生獎學金（HKPFS）每月 HK$28,700</dd><dt>課程</dt><dd>博士至少 24 學分，含三門必修</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以研究生院要求為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準</dd><dt>考核</dt><dd>全日制 18 個月內通過資格考</dd><dt>截止</dt><dd>HKPFS 每年 12 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>工業工程及決策分析學系，研究涵蓋優化、隨機模型及數據分析。</p>",
+    "more": "<h4>課程</h4><p>博士最少 24 學分，含 IEDA 5230、5250、5270 三門必修，18 個月內通過資格考試（最多兩次）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://prog-crs.hkust.edu.hk/pgprog/2026-27/mphil-phd-ieda/\" target=\"_blank\" rel=\"noopener\">科大 IEDA 博士 2026/27</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://prog-crs.hkust.edu.hk/pgprog/2026-27/mphil-phd-ieda/"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "cuhk-seem",
+    "region": "香港",
+    "title": "中大系統",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">MPhil-PhD in Systems Engineering and Engineering Management</p><div class=\"ap-tags\"><span>運籌方向</span><span>金融工程</span><span>面試</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 沙田</dd><dt>資助</dt><dd class=\"ap-fee\">研究生獎學金；可申 HKPFS</dd><dt>方向</dt><dd>運籌／管理科學、金融工程、物流供應鏈</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">博士一般要研究型碩士；本科生可走碩博連讀</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準（中大只收雅思或托福）</dd><dt>甄選</dt><dd>面試</dd><dt>考核</dt><dd>候選資格考含運籌、隨機模型</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>系統工程與工程管理學系，博士資格考閱讀範圍包括隨機建模、隨機微積分及運籌。</p>",
+    "more": "<h4>入學</h4><p>博士一般要研究型碩士（工程、應用數學、電腦等）；本科背景可申碩博連讀。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission\" target=\"_blank\" rel=\"noopener\">中大 SEEM 入學要求</a></li><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/engineering/mphil-phd-systems-engineering-and-engineering-management\" target=\"_blank\" rel=\"noopener\">中大研究院 SEEM 課程</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.se.cuhk.edu.hk/programmes/postgraduate-programmes/research-postgraduate-programmes/qualifications-for-admission"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "polyu-lms",
+    "region": "香港",
+    "title": "理大物流",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">PhD – Department of Logistics and Maritime Studies</p><div class=\"ap-tags\"><span>管理科學</span><span>須交 GMAT／GRE</span><span>3 或 4 年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 紅磡</dd><dt>資助</dt><dd class=\"ap-fee\">研究生獎學金；可申 HKPFS</dd><dt>截止</dt><dd>2027 年 9 月入學建議 2026 年 12 月 1 日前申請</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">3 年制要研究型碩士；4 年制收學士</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準</dd><dt>考試</dt><dd>商學院要求 GMAT 或 GRE</dd><dt>方向</dt><dd>運營管理、供應鏈、運籌、航運</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>物流及航運學系研究運營管理、管理科學、運籌及航運，系方稱研究排名領先全球。</p>",
+    "more": "<h4>截止</h4><p>名額有限，系方鼓勵 2027 年入學者在 2026 年 12 月 1 日前申請。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/rpg/2027/lms\" target=\"_blank\" rel=\"noopener\">理大 LMS 博士 2027</a></li><li><a href=\"https://www.polyu.edu.hk/fb/study/rpg/research-programmes/\" target=\"_blank\" rel=\"noopener\">理大商學院研究課程</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/rpg/2027/lms"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "cityu-sye",
+    "region": "香港",
+    "title": "城大系統",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">PhD – Department of Systems Engineering</p><div class=\"ap-tags\"><span>應用優化</span><span>數據與統計</span><span>可申 HKPFS</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>香港 九龍塘</dd><dt>資助</dt><dd class=\"ap-fee\">研究生獎學金；可申 HKPFS</dd><dt>截止</dt><dd>HKPFS 輪 2026 年 12 月 1 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以研究生院要求為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準</dd><dt>方向</dt><dd>應用優化、數據分析與統計、可靠性</dd><dt>提示</dt><dd>鼓勵先聯絡導師</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>系統工程學系研究方向包括應用優化、數據分析與統計、運營管理，統計背景對口。</p>",
+    "more": "<h4>方向</h4><p>智能製造、系統工程、運營管理、可靠性工程、應用優化、數據分析與統計等。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.cityu.edu.hk/sye/phdmphil.htm\" target=\"_blank\" rel=\"noopener\">城大系統工程博士</a></li><li><a href=\"https://www.cityu.edu.hk/sye/pdf/SYE-HKPFS_2026.pdf\" target=\"_blank\" rel=\"noopener\">城大 SYE HKPFS 2026</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/sye/phdmphil.htm"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "nus-iora",
+    "region": "新加坡",
+    "title": "國大運籌",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>National University of Singapore</i></span><span class=\"ap-qs\">QS 2027 第 10</span></p><p class=\"ap-en\">PhD in Operations Research and Analytics (IORA)</p><div class=\"ap-tags\"><span>運籌分析</span><span>1 月中截止</span><span>8 月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>新加坡</dd><dt>資助</dt><dd class=\"ap-fee\">可申 NUS 研究獎學金</dd><dt>截止</dt><dd>2026 年 8 月入學截止 2026 年 1 月 15 日；下一輪以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以研究生院要求為準</dd><dt>語言</dt><dd class=\"ap-score\">以研究生院公布為準</dd><dt>文件</dt><dd>兩封推薦信，可來自學界或業界</dd><dt>申請</dt><dd>網上申請，選 Operations Research and Analytics</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>運籌與分析研究所的博士項目，與商學院分析與運營系課程對接。</p>",
+    "more": "<h4>申請</h4><p>網上申請，選「Doctor of Philosophy in Operations Research and Analytics」。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://iora.nus.edu.sg/phd-program-ajhdbc64qf78g3gy/application-information\" target=\"_blank\" rel=\"noopener\">NUS IORA 申請資料</a></li><li><a href=\"https://bschool.nus.edu.sg/analytics-operations/phd/curriculum\" target=\"_blank\" rel=\"noopener\">NUS 分析與運營系博士課程</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iora.nus.edu.sg/phd-program-ajhdbc64qf78g3gy/application-information"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "nus-isem",
+    "region": "新加坡",
+    "title": "國大工系",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>National University of Singapore</i></span><span class=\"ap-qs\">QS 2027 第 10</span></p><p class=\"ap-en\">PhD (Industrial Systems Engineering and Management)</p><div class=\"ap-tags\"><span>工業系統</span><span>兩輪截止</span><span>8 月／1 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>新加坡</dd><dt>資助</dt><dd class=\"ap-fee\">NUS 研究獎學金等</dd><dt>截止</dt><dd>國際生 8 月入學約 1 月 15 日；1 月入學約 7 月 1 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">一般要二等一以上學士（第三方資料）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6／托福 85（第三方資料）</dd><dt>考試</dt><dd>GRE（第三方資料）</dd><dt>方向</dt><dd>工業與系統工程、工程與科技管理</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>工業系統工程與管理學系，分工業與系統工程及工程與科技管理兩個方向。</p>",
+    "more": "<h4>截止</h4><p>國際生（申請或不申請獎學金）8 月入學截止約 1 月 15 日，1 月入學截止約 7 月 1 日（以 2025 年公布為例）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://nusgs.nus.edu.sg/programmes/phd-industrial-systems-engineering-and-management\" target=\"_blank\" rel=\"noopener\">NUS ISEM 博士</a></li><li><a href=\"https://cde.nus.edu.sg/isem/graduate/research-degrees\" target=\"_blank\" rel=\"noopener\">NUS ISEM 研究學位</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nusgs.nus.edu.sg/programmes/phd-industrial-systems-engineering-and-management"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-stat",
+    "region": "背景",
+    "badge": "統計轉運籌",
+    "title": "統計轉運",
+    "chips": [
+     "對口",
+     "加分"
+    ],
+    "desc": "統計轉運籌很順：康奈爾核心課含統計原理，普林斯頓 ORFE 以統計、概率、優化為核心，蘭卡斯特 STOR-i 與魯汶 ORSTAT 統計和運籌同一組。",
+    "more": "<h4>補什麼</h4><p>統計生通常缺優化：建議補線性規劃、凸優化、整數規劃，再加隨機過程。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-math",
+    "region": "先修",
+    "badge": "數學基礎",
+    "title": "數學先修",
+    "chips": [
+     "分析",
+     "線代"
+    ],
+    "desc": "美國頂尖運籌博士看數學：實分析、證明型線性代數、概率論、優化。康奈爾要求分析與代數過關。",
+    "more": "<h4>建議</h4><p>成績單上有實分析或測度論，比多一份實習更有用。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-fund",
+    "region": "資助",
+    "badge": "錢的分別",
+    "title": "資助差別",
+    "chips": [
+     "美加全資",
+     "歐洲受僱"
+    ],
+    "desc": "美國、加拿大博士多是免學費加津貼；荷蘭、瑞士是受僱發薪；英國靠全額資助名額；香港可申 HKPFS 每月 HK$28,700。",
+    "more": "<h4>提醒</h4><p>英國博士自費很貴，沒有資助名額不建議讀。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-time",
+    "region": "時間",
+    "badge": "截止日",
+    "title": "截止日期",
+    "chips": [
+     "12 月",
+     "1 月"
+    ],
+    "desc": "HKPFS 12 月 1 日；柏克萊、哥大 12 月 15 日；NUS 約 1 月 15 日；愛丁堡約 1 月中；滑鐵盧 2 月 1 日。歐陸職位全年滾動。",
+    "more": "<h4>時間線</h4><p>入學前一年夏天考好語言／GRE，9–10 月聯絡導師，11–12 月遞交。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-docs",
+    "region": "文件",
+    "badge": "申請材料",
+    "title": "申請材料",
+    "chips": [
+     "研究陳述",
+     "推薦信"
+    ],
+    "desc": "美國交目標陳述，不用正式研究計劃；英國、香港多要研究計劃；歐陸職位交求職信和簡歷。三封學術推薦信最重要。",
+    "more": "<h4>建議</h4><p>研究陳述寫清楚想做的方向（如隨機優化、收益管理），點名二三位導師。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/phd-application-coaching/"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "prep-tests",
+    "region": "考試",
+    "badge": "語言與 GRE",
+    "title": "考試成績",
+    "chips": [
+     "雅思",
+     "GRE"
+    ],
+    "desc": "博士語言一般要雅思 7.0／托福 100 左右；MIT 運籌說 GRE 不加分；帝國商學院、理大商學院要 GMAT 或 GRE。",
+    "more": "<h4>建議</h4><p>每校逐個核對，不要一刀切。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-phd",
+    "region": "OTC 服務",
+    "badge": "博士申請",
+    "title": "博士申請",
+    "chips": [
+     "選校",
+     "導師"
+    ],
+    "desc": "運籌博士選校、聯絡導師、研究陳述、推薦信與獎學金申請。先免費評估背景再報價。",
+    "more": "<h4>內容</h4><p>運籌博士選校、聯絡導師、研究陳述、推薦信與獎學金申請。先免費評估背景再報價。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/phd-application-coaching/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-eu",
+    "region": "OTC 服務",
+    "badge": "歐洲讀博",
+    "title": "歐洲讀博",
+    "chips": [
+     "31 國",
+     "145 所"
+    ],
+    "desc": "英國全獎、荷蘭北歐受僱、德國免學費，歐洲博士院校總覽。",
+    "more": "<h4>內容</h4><p>英國全獎、荷蘭北歐受僱、德國免學費，歐洲博士院校總覽。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/europe-phd/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-paid",
+    "region": "OTC 服務",
+    "badge": "受薪博士",
+    "title": "受薪博士",
+    "chips": [
+     "ISTA",
+     "EPFL"
+    ],
+    "desc": "歐洲全英語受薪博士項目，讀博同時領工資。",
+    "more": "<h4>內容</h4><p>歐洲全英語受薪博士項目，讀博同時領工資。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/europe-funded-phd/"
+    }
+   }
+  ]
+ },
+ "path": "/zh/subject-planning/operations-research-phd/"
+}
