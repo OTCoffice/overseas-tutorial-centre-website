@@ -158,6 +158,7 @@ const groups=[
       ["澳洲陪讀","/zh/services/australia-family-study/","澳洲低齡留學、590陪讀、父母工簽及全家移居路線。"],
       ["英國申根","/zh/services/uk-schengen-visa/","在英國辦法國等申根簽證：材料清單、機票訂位、€90 簽證費。"],
       ["學簽資金","/zh/services/australia-student-visa-funds/","學生簽證 500：資金金額、親屬出資、存款流水與證明材料。"],
+      ["日本留學 COE 代理申請逾期","/zh/services/japan-coe/","留學 COE 代理申請錯過校內期限，如何補交、確認送件批次及聯絡學校。附日文信和電話範例。"],
       ["日本簽證","/zh/services/japan-visa/","在日更新、變更、家屬、經管、永住歸化；申請取次行政書士與 2026 新規費。"],
       ["轉技人國","/zh/services/japan-gijinkoku-change/","日本留學轉技人國：審查天數、特例期間、文件與手數料。"],
       ["求職簽證","/zh/services/graduate-job-search-visas/","英國 HPI、荷蘭求職年與日本 J-Find：學歷資格、期限及申請準備。"],
