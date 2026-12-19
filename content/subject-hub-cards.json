@@ -10,7 +10,7 @@
   {
    "id": "hum",
    "label": "人文社科",
-   "desc": "跨文化、性別、社工、社會科學",
+   "desc": "語言學、跨文化、性別、社工、社會科學",
    "anchor": "sec-hum",
    "heroNote": ""
   },
@@ -51,6 +51,7 @@
   }
  ],
  "cards": [
+  {"tab":"人文社科","group":"hum","title":"語言學","region":"人文","desc":"從把字句、臺語變調和詞尾解謎試學語言學。附臺大公開課、MIT 講義和臺灣語奧試題。","chips":["入門練習","免費教材"],"primary":{"label":"查看專頁","href":"/zh/subject-planning/linguistics/"},"id":"linguistics"},
   {
    "tab": "人文社科",
    "group": "hum",

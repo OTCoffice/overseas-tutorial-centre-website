@@ -1,0 +1,61 @@
+{
+  "path": "/zh/subject-planning/linguistics/",
+  "slug": "linguistics",
+  "name": "語言學",
+  "titleZh": "語言學入門｜三道小題、臺大公開課與語言學奧林匹亞｜海外督導 OTC",
+  "summaryZh": "「我把門關」聽起來少了什麼？從一句華語、一組臺語錄音和一道解謎題認識語言學。附臺大、MIT 公開教材和臺灣語奧試題。",
+  "shareImageZh": "/assets/social/linguistics-share-20261219.png",
+  "socialImageVersion": "20261219-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-19",
+  "groups": [
+    {"id":"ntu","anchor":"courses","label":"臺大選讀","desc":"直接看單元影片或講義"},
+    {"id":"practice","anchor":"practice","label":"延伸練習","desc":"辭典音檔、語奧考題與英文講義"}
+  ],
+  "resources": [
+    {
+      "id":"ba","group":"ntu","region":"國立臺灣大學 · 漢語語法學","title":"處置式：把字句","chips":["臺大第 7 講","華語","PDF"],
+      "desc":"先讀講義第 2 頁。把「我把門關上了」改成「我把門關了一半」，兩句都順口，門最後的狀態卻不同。",
+      "href":"https://ocw.aca.ntu.edu.tw/courses/112S102/7",
+      "summary":"邱力璟老師在這一講討論動作對人或物造成的影響。講義第 2 頁還談到兩個限制，包括聽者能否辨認「把」後面的對象，以及事件有沒有明確的終點。",
+      "extra":"<a href='https://ocw.aca.ntu.edu.tw/course_item_files/14#page=2' target='_blank' rel='noopener'>直接讀第 2 頁（PDF）</a>。這門課由華語教學碩士學位學程開設。初讀時可先看例句，遇到術語再回第 3 講。"
+    },
+    {
+      "id":"tones","group":"ntu","region":"國立臺灣大學 · 臺灣語言概論","title":"聲調系統","chips":["臺大第 2 講","臺語","簡報"],
+      "desc":"聽過「火」和「火車」再來看。用手指在空中畫出聲音的高低，記下哪一段跟你預期不同。",
+      "href":"https://ocw.aca.ntu.edu.tw/courses/102S108/2",
+      "summary":"這一講位於閩南語單元，附影片與簡報。課程接下來分別討論聲母、韻母及音韻變化，客語另有單元。",
+      "extra":"聽兩遍同一組錄音。第一遍只聽聲音往上還是往下，第二遍再聽起點有多高。比較時選同一種腔調。"
+    },
+    {
+      "id":"words","group":"ntu","region":"國立臺灣大學 · 漢語語法學","title":"華語的構詞學","chips":["臺大第 2 講","華語","講義"],
+      "desc":"「洗衣機」會洗衣服，「咖啡機」會做咖啡。再加一個「果汁機」，你會怎麼解釋前面的字和「機」的關係？",
+      "href":"https://ocw.aca.ntu.edu.tw/courses/112S102/2",
+      "summary":"這一講從詞的內部結構入手。第 1 講談詞類，第 3 講進入句法。想弄清楚一個詞怎麼組成，可以從中間這一講開始。",
+      "extra":"自己再補「印表機」和「販賣機」，試著把名稱改寫成「用來……的機器」。留意哪些意思要靠生活經驗才能補全。"
+    },
+    {
+      "id":"dictionary","group":"practice","region":"教育部 · 臺灣台語常用詞辭典","title":"「火」的兩種位置","chips":["臺語","辭典音檔"],
+      "desc":"在「火」和「火車」兩個詞目按喇叭。先比主音讀，再看各地音讀，分辨連讀變調和腔調差異。",
+      "href":"https://sutian.moe.edu.tw/zh-hant/piantsip/imtong-suatbing/",
+      "summary":"辭典單音詞錄本調，複音詞按連讀時的讀法錄製。主音讀拼作 hué 和 hué-tshia，拼寫相同的部分在錄音裡未必有一樣的音高走向。",
+      "extra":"分別播放 <a target='_blank' rel='noopener' href='https://sutian.moe.edu.tw/zh-hant/su/1211/'>火</a> 和 <a target='_blank' rel='noopener' href='https://sutian.moe.edu.tw/zh-hant/su/1242/'>火車</a>。音檔要開啟 JavaScript 才能播放。"
+    },
+    {
+      "id":"tol","group":"practice","region":"臺灣語言學奧林匹亞 · 2026 初賽","title":"東亞倫特語解謎","chips":["語奧第一題","正體中文","附解答"],
+      "desc":"翻到試題第 2 頁，圈出第 3、7 句共同的詞尾，再對照第 4、1 句。哪一段最可能表示「將會」？",
+      "href":"https://ioltw.github.io/zh/student/previous-problems",
+      "summary":"臺大語言學研究所主辦的臺灣語奧提供歷年題目和解答。這題先給八組句子與翻譯，接著請你雙向翻譯。先做時態這一小步，再嘗試整題。",
+      "extra":"<a href='https://ioltw.github.io/problems/TOL2026_1st_round_zh.pdf#page=2' target='_blank' rel='noopener'>中文試題第 2 頁</a>　<a href='https://ioltw.github.io/problems/TOL2026_1st_round_solutions_zh.pdf#page=1' target='_blank' rel='noopener'>中文解答第 1 頁</a>"
+    },
+    {
+      "id":"mit","group":"practice","region":"麻省理工學院 · MIT OpenCourseWare","title":"Introduction to Linguistics","chips":["24.900","英文","2022 春季"],
+      "desc":"讀第 1 講認識語言學。喜歡聲音的話，接著看第 5 至 7 講的語音學，留意發音時舌頭和嘴唇的位置。",
+      "href":"https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/lecture-notes/",
+      "summary":"課綱沒有列先修課。除了分析語言結構，課程也討論人如何習得語言、語言如何隨時間改變，以及語言瀕危等問題。",
+      "extra":"<a target='_blank' rel='noopener' href='https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/syllabus/'>查看英文課綱</a>。公開頁面提供原課程教材，這裡使用的是講義。"
+    }
+  ]
+}
