@@ -1,0 +1,377 @@
+{
+ "route": "/zh/subject-planning/psychology-bachelor/",
+ "file": "zh/subject-planning/psychology-bachelor/index.html",
+ "slug": "psychology-bachelor",
+ "titleZh": "心理學士｜臺灣學測申請澳洲、荷蘭、馬來西亞心理系，臨床心理師碩士路線｜海外督導 OTC",
+ "summaryZh": "學測可直申的海外心理學士：昆士蘭、墨爾本、澳洲國立、阿德萊德；格羅寧根、馬斯垂克、特溫特；蒙納許馬來西亞。附臨床心理師考照規定、英國預科及學費。",
+ "shareImageZh": "/assets/social/psychology-bachelor-share-20261219.png",
+ "socialImageVersion": "v=20261219-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "心理學士",
+ "checked": "2026-12-19",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "海外心理學士精選 8 所（非完整名單）：澳洲學測直申、荷蘭英語授課、馬來西亞分校；每張卡附官方說明及中文摘要。",
+  "searchPlaceholder": "院校、城市、學測",
+  "tipLabel": "先說結論",
+  "tip": "在臺灣當臨床心理師一定要讀臨床碩士；大學讀輔大或出國都可以，海外學士畢業可回臺考碩士。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "route",
+    "label": "先看路線"
+   },
+   {
+    "id": "au",
+    "label": "澳洲院校"
+   },
+   {
+    "id": "nl",
+    "label": "荷蘭院校"
+   },
+   {
+    "id": "asia",
+    "label": "亞洲院校"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "route",
+    "label": "四條路線",
+    "desc": "臨床考照、學測直申、英國預科、荷蘭抽籤",
+    "heroNote": "臨床要讀碩士",
+    "anchor": "sec-route"
+   },
+   {
+    "id": "au",
+    "label": "澳洲院校",
+    "desc": "昆士蘭、墨爾本、澳洲國立、阿德萊德",
+    "heroNote": "學測可直申",
+    "anchor": "sec-au"
+   },
+   {
+    "id": "nl",
+    "label": "荷蘭院校",
+    "desc": "格羅寧根、馬斯垂克、特溫特英語授課",
+    "heroNote": "1 月 15 日截止",
+    "anchor": "sec-nl"
+   },
+   {
+    "id": "asia",
+    "label": "亞洲院校",
+    "desc": "蒙納許大學馬來西亞分校",
+    "heroNote": "APAC 認證",
+    "anchor": "sec-asia"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點",
+    "desc": "時間、英文、國內外怎麼排",
+    "heroNote": "雅思 6.5",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "OTC 相關服務",
+    "heroNote": "澳洲、馬來、雅思",
+    "anchor": "sec-svc"
+   }
+  ],
+  "footer": "<p>學費、入學分數及截止日以各校官方最新公布為準；標「第三方」的數字未在官網直接核實。核對：2026-12-19。OTC 不保證錄取。</p>",
+  "cards": [
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-tw",
+    "region": "臺灣",
+    "title": "臨床資格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺灣臨床心理師 <i>Clinical psychologist, Taiwan</i></span><span class=\"ap-v tbd\">要讀碩士</span></p><p class=\"ap-en\">Licensing route in Taiwan</p><div class=\"ap-tags\"><span>臨床碩士</span><span>實習一年</span><span>國考</span></div><div class=\"ap-g\"><b>心理師法第 2 條</b><dl><dt>應考</dt><dd class=\"ap-tbd\">臨床心理所、系、組或相關研究所主修臨床心理，實習至少一年，取得碩士以上</dd><dt>外國學歷</dt><dd class=\"ap-yes\">須符合教育部採認規定的國外大學</dd><dt>之後</dt><dd>考試及格，再於指定機構執業訓練二年以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不管大學讀輔大還是出國，想當臨床心理師都要再讀臨床碩士。</p>",
+    "more": "<h4>規定</h4><p>心理師法第 2 條：公立或立案私立大學，或符合教育部採認規定之國外大學臨床心理所、系、組或相關心理研究所主修臨床心理，經實習至少一年成績及格、得有碩士以上學位者，得應臨床心理師考試。第 7 條：心理師應先於指定機構接受二年以上臨床實務訓練。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，核對：2026-12-19。</p><ul><li><a href=\"https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020098\" target=\"_blank\" rel=\"noopener\">全國法規資料庫：心理師法</a></li><li><a href=\"https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=R0040037\" target=\"_blank\" rel=\"noopener\">專技高考心理師考試規則</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020098"
+    }
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-gsat",
+    "region": "澳洲",
+    "title": "學測直申",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學測直接申請 <i>GSAT direct entry</i></span><span class=\"ap-v ok\">可以直申</span></p><p class=\"ap-en\">Taiwan GSAT accepted</p><div class=\"ap-tags\"><span>不用預科</span><span>高中畢業</span><span>看學測</span></div><div class=\"ap-g\"><b>各校做法</b><dl><dt>昆士蘭</dt><dd class=\"ap-yes\">可用學測直接入學，或讀預科</dd><dt>墨爾本</dt><dd class=\"ap-yes\">高中畢業＋GPA＋學測（最好四科，須含英文）</dd><dt>澳洲國立</dt><dd class=\"ap-yes\">學測至少四科，按組合對應入學分數</dd><dt>阿德萊德</dt><dd class=\"ap-yes\">學測平均 60% 以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學測考完就能拿成績申澳洲，不用等指考。</p>",
+    "more": "<h4>說明</h4><p>昆士蘭大學臺灣頁：可用學測成績直接入學，或選擇預科及語言課程。墨爾本大學：高中畢業、達到參考 GPA 及學測分數即可直接入學，學測取最好四科且必須含英文。澳洲國立大學：學測須有四科以上，按科目組合對應入學排名。阿德萊德大學：學測平均 60% 以上。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，核對：2026-12-19。</p><ul><li><a href=\"https://study.uq.edu.au/taiwan\" target=\"_blank\" rel=\"noopener\">昆士蘭大學：臺灣學生</a></li><li><a href=\"https://study.unimelb.edu.au/how-to-apply/undergraduate-study/recognised-vce-equivalent-qualifications/taiwan-entry-requirements\" target=\"_blank\" rel=\"noopener\">墨爾本大學：臺灣入學分數</a></li><li><a href=\"https://study.anu.edu.au/apply/indicative-entry-requirement/taiwan-general-scholastic-ability-test-gsat\" target=\"_blank\" rel=\"noopener\">澳洲國立大學：學測參考分數</a></li><li><a href=\"https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf\" target=\"_blank\" rel=\"noopener\">阿德萊德大學：各國入學要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.uq.edu.au/taiwan"
+    }
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-uk",
+    "region": "英國",
+    "title": "英國預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英國大學 <i>UK universities</i></span><span class=\"ap-v no\">要先讀預科</span></p><p class=\"ap-en\">Foundation year first</p><div class=\"ap-tags\"><span>高中畢業</span><span>不能直申</span><span>預科一年</span></div><div class=\"ap-g\"><b>各校做法</b><dl><dt>曼徹斯特</dt><dd class=\"ap-no\">臺灣高中畢業須先完成認可預科</dd><dt>謝菲爾德</dt><dd class=\"ap-no\">同上，或高中加二年制專科</dd><dt>利物浦</dt><dd class=\"ap-no\">建議先讀預科證書</dd><dt>伯明翰</dt><dd class=\"ap-tbd\">學測三科頂標只限工程類直申</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想去英國讀心理，多一年預科，總共四年。</p>",
+    "more": "<h4>說明</h4><p>曼徹斯特、謝菲爾德、利物浦官網都寫明：臺灣高中畢業證書須先完成認可的預科課程，才能入讀本科一年級。伯明翰大學接受學測直接入學，但只限工程及物理科學院，且要三科以上頂標。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，核對：2026-12-19。</p><ul><li><a href=\"https://manchester.ac.uk/study/international/country-specific-information/taiwan/entry-requirements/\" target=\"_blank\" rel=\"noopener\">曼徹斯特大學：臺灣入學要求</a></li><li><a href=\"https://www.shef.ac.uk/international/entry-requirements/taiwan\" target=\"_blank\" rel=\"noopener\">謝菲爾德大學：臺灣入學要求</a></li><li><a href=\"https://www.liverpool.ac.uk/international/countries/taiwan.php\" target=\"_blank\" rel=\"noopener\">利物浦大學：臺灣</a></li><li><a href=\"https://www.birmingham.ac.uk/study/international/country/taiwan\" target=\"_blank\" rel=\"noopener\">伯明翰大學：臺灣</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://manchester.ac.uk/study/international/country-specific-information/taiwan/entry-requirements/"
+    }
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-nl",
+    "region": "荷蘭",
+    "title": "荷蘭抽籤",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">荷蘭心理學士 <i>Dutch numerus fixus</i></span><span class=\"ap-v tbd\">1 月截止</span></p><p class=\"ap-en\">Selection test and lottery</p><div class=\"ap-tags\"><span>名額限制</span><span>選拔測驗</span><span>抽籤</span></div><div class=\"ap-g\"><b>格羅寧根例</b><dl><dt>截止</dt><dd class=\"ap-fee\">2027 年 1 月 15 日</dd><dt>選拔</dt><dd class=\"ap-tbd\">選拔測驗分數加抽籤</dd><dt>申請費</dt><dd>非荷蘭學歷 €100</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>荷蘭心理系名額有限，1 月中就截止，比學測放榜還早。</p>",
+    "more": "<h4>說明</h4><p>格羅寧根大學英語授課心理學士實行名額限制，2027/28 以選拔測驗分數結合抽籤決定；申請截止 2027 年 1 月 15 日，可先報名、7 月 15 日前補齊所有要求。非荷蘭學歷申請費 €100。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，核對：2026-12-19。</p><ul><li><a href=\"https://www.rug.nl/gmw/bachelors/psychology/selectieprocedure-bachelor-psychology-en?lang=en\" target=\"_blank\" rel=\"noopener\">格羅寧根：心理學士選拔 2027/28</a></li><li><a href=\"https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/fixus-non-dutch-qualification?lang=en\" target=\"_blank\" rel=\"noopener\">格羅寧根：名額限制課程報名</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rug.nl/gmw/bachelors/psychology/selectieprocedure-bachelor-psychology-en?lang=en"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "uq",
+    "region": "布里斯本",
+    "title": "心理科學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">昆士蘭大學 <i>The University of Queensland</i></span><span class=\"ap-qs\">QS 2027 第 40</span></p><p class=\"ap-en\">Bachelor of Psychological Science (Honours)</p><div class=\"ap-tags\"><span>4 年含榮譽</span><span>APAC 認證</span><span>2 月或 7 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布里斯本 Brisbane｜昆士蘭州</dd><dt>學制</dt><dd>四年（含榮譽年）</dd><dt>學費</dt><dd class=\"ap-fee\">A$52,528／年（2027）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">臺灣學生可用學測直接入學；分數以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6）；托福以官網為準</dd><dt>認證</dt><dd>澳洲心理認證委員會（APAC）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱昆州心理學第一（QS 2026）；昆州擁有澳洲最大的臺灣人社群。</p>",
+    "more": "<h4>課程</h4><p>四年制，含神經發展、社會、認知、生理及變態心理學；畢業加兩年督導經驗可符合澳洲心理師註冊的大學部要求。</p><h4>費用</h4><p>2027 年參考學費 A$52,528／年。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://study.uq.edu.au/study-options/programs/bachelor-psychological-science-honours-2379?year=2027\" target=\"_blank\" rel=\"noopener\">昆士蘭大學：心理科學學士</a></li><li><a href=\"https://study.uq.edu.au/taiwan\" target=\"_blank\" rel=\"noopener\">昆士蘭大學：臺灣學生</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.uq.edu.au/study-options/programs/bachelor-psychological-science-honours-2379?year=2027"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "unimelb",
+    "region": "墨爾本",
+    "title": "心理主修",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">墨爾本大學 <i>The University of Melbourne</i></span><span class=\"ap-qs\">澳洲八大</span></p><p class=\"ap-en\">Bachelor of Arts / Science — Psychology major</p><div class=\"ap-tags\"><span>文科或理科</span><span>主修心理</span><span>接榮譽年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>墨爾本 Melbourne｜維多利亞州</dd><dt>學制</dt><dd>三年學士主修心理，再讀榮譽或碩士</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">高中畢業＋參考 GPA＋學測（最好四科，須含英文）</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>理科</dt><dd>讀理學士須數學</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>澳洲八大之一；心理學放在文學士或理學士底下當主修。</p>",
+    "more": "<h4>入學</h4><p>臺灣高中畢業生達到參考 GPA 及學測分數可直接入學；學測取最好四科，須含英文；理學士總分須含數學。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://study.unimelb.edu.au/how-to-apply/undergraduate-study/recognised-vce-equivalent-qualifications/taiwan-entry-requirements\" target=\"_blank\" rel=\"noopener\">墨爾本大學：臺灣入學分數</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/recognised-vce-equivalent-qualifications/taiwan-entry-requirements"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "anu",
+    "region": "坎培拉",
+    "title": "心理學士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲國立大學 <i>The Australian National University</i></span><span class=\"ap-qs\">澳洲八大</span></p><p class=\"ap-en\">Psychology (undergraduate)</p><div class=\"ap-tags\"><span>坎培拉</span><span>學測四科</span><span>按組合</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>坎培拉 Canberra｜首都領地</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學測至少四科；入學排名 80 約對應 38–42 分（滿分 60，按科目組合）</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>提醒</dt><dd>達到最低分不保證錄取</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>澳洲首都的國立大學；官網公布學測對照表。</p>",
+    "more": "<h4>入學</h4><p>學測證書須有四科以上成績；入學排名 80 對應學測約 38–42 分，入學排名 90 約 45–48 分，視科目組合而定。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://study.anu.edu.au/apply/indicative-entry-requirement/taiwan-general-scholastic-ability-test-gsat\" target=\"_blank\" rel=\"noopener\">澳洲國立大學：學測參考分數</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.anu.edu.au/apply/indicative-entry-requirement/taiwan-general-scholastic-ability-test-gsat"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "adelaide",
+    "region": "阿德萊德",
+    "title": "心理科學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿德萊德大學 <i>Adelaide University</i></span></p><p class=\"ap-en\">Psychological Science (undergraduate)</p><div class=\"ap-tags\"><span>阿德萊德</span><span>學測 60%</span><span>門檻較低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿德萊德 Adelaide｜南澳州</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學測平均 60% 以上</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>提醒</dt><dd>個別課程可能另有要求</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>學測門檻在這幾所裡最友善，生活費也比雪梨、墨爾本低。</p>",
+    "more": "<h4>入學</h4><p>學校各國入學要求表：臺灣學測最低平均 60%。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf\" target=\"_blank\" rel=\"noopener\">阿德萊德大學：各國入學要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "monash-my",
+    "region": "吉隆坡",
+    "title": "心理學士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蒙納許大學馬來西亞分校 <i>Monash University Malaysia</i></span><span class=\"ap-qs\">QS 心理學第 45</span></p><p class=\"ap-en\">Bachelor of Psychology</p><div class=\"ap-tags\"><span>3 年</span><span>APAC 認證</span><span>2/7/10 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>雪蘭莪 雙溪威 Bandar Sunway</dd><dt>學制</dt><dd>三年，可接一年榮譽</dd><dt>學費</dt><dd class=\"ap-fee\">約 RM133,920 全程（第三方）；榮譽年國際生 RM51,360（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網各國入學分數為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>入學</dt><dd>每年 2、7、10 月三次</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>澳洲心理認證委員會（APAC）認證，畢業可在澳洲繼續讀心理；QS 2026 心理學全球第 45。</p>",
+    "more": "<h4>重點</h4><p>APAC 認證，畢業可在澳洲繼續修讀心理；三年制，2、7、10 月入學。2026 年榮譽年學費國際生 RM51,360。三年學費約 RM133,920 為第三方資料。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-of-psychology\" target=\"_blank\" rel=\"noopener\">蒙納許馬來西亞：心理學士</a></li><li><a href=\"https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-psychological-science-honours\" target=\"_blank\" rel=\"noopener\">蒙納許馬來西亞：榮譽年學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.monash.edu.my/study/undergraduate/jeffrey-cheah-school-medicine-health-sciences/bachelor-of-psychology"
+    }
+   },
+   {
+    "group": "nl",
+    "tab": "nl",
+    "id": "rug",
+    "region": "格羅寧根",
+    "title": "心理學士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">格羅寧根大學 <i>University of Groningen</i></span><span class=\"ap-qs\">THE 心理學第 28</span></p><p class=\"ap-en\">BSc Psychology (English track)</p><div class=\"ap-tags\"><span>英語授課</span><span>3 年</span><span>名額限制</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>格羅寧根 Groningen</dd><dt>學費</dt><dd class=\"ap-fee\">非歐盟 €14,000／年（2026-27）</dd><dt>截止</dt><dd>2027 年 1 月 15 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">臺灣高中學歷須個別審核</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 6.0）</dd><dt>選拔</dt><dd>選拔測驗＋抽籤</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>官網稱心理學系在 THE 2026 排名全球第 28。</p>",
+    "more": "<h4>重點</h4><p>英語授課三年制，2027/28 以選拔測驗結合抽籤錄取；1 月 15 日截止，7 月 15 日前補齊要求。非歐盟學費 2026-27 為 €14,000。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.rug.nl/bachelors/psychology-en/admission-and-application\" target=\"_blank\" rel=\"noopener\">格羅寧根：心理學士入學</a></li><li><a href=\"https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor\" target=\"_blank\" rel=\"noopener\">格羅寧根：學士學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rug.nl/bachelors/psychology-en/admission-and-application"
+    }
+   },
+   {
+    "group": "nl",
+    "tab": "nl",
+    "id": "um",
+    "region": "馬斯垂克",
+    "title": "心理學士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">馬斯垂克大學 <i>Maastricht University</i></span></p><p class=\"ap-en\">Bachelor Psychology (English)</p><div class=\"ap-tags\"><span>英語授課</span><span>問題導向</span><span>名額限制</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>馬斯垂克 Maastricht</dd><dt>學費</dt><dd class=\"ap-fee\">非歐盟 €13,200／年（2026-27）</dd><dt>名額</dt><dd>英語、荷語班各約 300 名</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">等同荷蘭 VWO 的外國學歷；臺灣學歷個別審核</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（第三方）</dd><dt>選拔</dt><dd>全部名額經選拔分配</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>以小組問題導向學習（PBL）聞名。</p>",
+    "more": "<h4>重點</h4><p>2026-27 英語班、荷語班各約 300 名，全部經選拔分配；非歐盟學費 2026-27 為 €13,200。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.maastrichtuniversity.nl/education/bachelor/programmes/psychology/admission-requirements\" target=\"_blank\" rel=\"noopener\">馬斯垂克：心理學士入學</a></li><li><a href=\"https://www.maastrichtuniversity.nl/education/bachelor/programmes/psychology/tuition-fees\" target=\"_blank\" rel=\"noopener\">馬斯垂克：心理學士學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/psychology/admission-requirements"
+    }
+   },
+   {
+    "group": "nl",
+    "tab": "nl",
+    "id": "utwente",
+    "region": "恩斯赫德",
+    "title": "心理學士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特溫特大學 <i>University of Twente</i></span></p><p class=\"ap-en\">Bachelor Psychology (English)</p><div class=\"ap-tags\"><span>英語授課</span><span>3 年</span><span>學費最低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>恩斯赫德 Enschede</dd><dt>學費</dt><dd class=\"ap-fee\">非歐盟 €12,652／年（2027-28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網為準</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>特色</dt><dd>偏科技與心理結合</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>荷蘭三所裡學費最低。</p>",
+    "more": "<h4>學費</h4><p>非歐盟 2026-27 €12,300、2027-28 €12,652。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-19。</p><ul><li><a href=\"https://www.utwente.nl/en/education/bachelor/programmes/psychology/enrolment/tuition-fees-interational/\" target=\"_blank\" rel=\"noopener\">特溫特：心理學士學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.utwente.nl/en/education/bachelor/programmes/psychology/enrolment/tuition-fees-interational/"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-time",
+    "region": "時間",
+    "badge": "申請要點",
+    "title": "時間安排",
+    "chips": [
+     "學測",
+     "1 月",
+     "2 月"
+    ],
+    "desc": "荷蘭心理 1 月 15 日截止；學測 1 月考、約 2 月放榜後，澳洲（2 月、7 月開學）和馬來西亞（2、7、10 月）都還來得及。",
+    "more": "<h4>建議</h4><p>學測後先看放榜成績：分數夠就同時走國內申請和澳洲直申；荷蘭要在 1 月中前先報名選拔。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-eng",
+    "region": "英文",
+    "badge": "申請要點",
+    "title": "英文門檻",
+    "chips": [
+     "雅思 6.5",
+     "單項 6",
+     "早點考"
+    ],
+    "desc": "心理學士多數要雅思 6.5、單項 6（昆士蘭、格羅寧根）；建議高三下學期就考。",
+    "more": "<h4>要求</h4><p>昆士蘭：雅思 6.5，各項 6。格羅寧根：雅思 6.5，各項 6.0。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-path",
+    "region": "規劃",
+    "badge": "申請要點",
+    "title": "國內國外",
+    "chips": [
+     "輔大照拼",
+     "國外備案",
+     "碩士回臺"
+    ],
+    "desc": "國內申請照拼；國外學士讀完可回臺考臨床碩士（外國學歷須教育部採認），或在澳洲讀臨床碩士。",
+    "more": "<h4>建議</h4><p>臨床心理在臺灣要碩士才能考照，大學在哪裡讀影響不大，重點是大學成績和研究經驗。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-19；以各校官方公布為準。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-au",
+    "region": "OTC 服務",
+    "badge": "OTC",
+    "title": "澳洲留學",
+    "chips": [
+     "心理"
+    ],
+    "desc": "澳洲本科用學測直申：選校、文書、簽證。",
+    "more": "<h4>內容</h4><p>澳洲本科用學測直申：選校、文書、簽證。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/taiwan-australia-study/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-my",
+    "region": "OTC 服務",
+    "badge": "OTC",
+    "title": "馬來留學",
+    "chips": [
+     "心理"
+    ],
+    "desc": "馬來西亞分校，學費約澳洲本校三分之一。",
+    "more": "<h4>內容</h4><p>馬來西亞分校，學費約澳洲本校三分之一。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/malaysia-study/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-nl",
+    "region": "OTC 服務",
+    "badge": "OTC",
+    "title": "荷蘭心理",
+    "chips": [
+     "心理"
+    ],
+    "desc": "荷蘭心理碩士：工作與組織心理等方向。",
+    "more": "<h4>內容</h4><p>荷蘭心理碩士：工作與組織心理等方向。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/subject-planning/netherlands-psychology/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "svc-ielts",
+    "region": "OTC 服務",
+    "badge": "OTC",
+    "title": "雅思輔導",
+    "chips": [
+     "心理"
+    ],
+    "desc": "每日定時課程，衝 6.5。",
+    "more": "<h4>內容</h4><p>每日定時課程，衝 6.5。</p><p class=\"cd-source\">OTC 服務說明。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/ielts-coaching/"
+    }
+   }
+  ]
+ },
+ "path": "/zh/subject-planning/psychology-bachelor/"
+}
