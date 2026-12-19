@@ -188,6 +188,7 @@ const groups=[
     ["tuition","學術輔導",[
       ["AI率輔導","/zh/services/ai-writing-integrity/","Turnitin AI 偵測、Grammarly 使用界線、保留寫作證據及真人改稿輔導。"],
       ["掛科申訴","/zh/services/academic-appeal-support/","校規與期限、申訴材料、事實陳述及學籍通知支援。"],
+      ["高三英語家教備課","/zh/services/gaokao-english/","用一段課文教學生找主語和謂語。附高三英語家教 60 分鐘教案、錯題分析、短文練習和答案。"],
       ["學科輔導","/zh/academic-tutoring/","A-Level、IB、AP、BTEC、預科及大學課程雙語輔導；寫作、商科、研究方法，先評估後報價。"],
       ["課程教學","/zh/teaching/","按課程體系與學習需要查閱教學服務。"],
       ["攝影選科","/zh/services/a-level-photography-uk-degrees/","保留 A-level 攝影：五大洲名校與藝術院校的藝術、設計、傳媒、影視本科要求與選科組合。"],

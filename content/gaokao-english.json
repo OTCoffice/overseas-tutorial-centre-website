@@ -1,0 +1,129 @@
+{
+  "slug": "gaokao-english",
+  "name": "高三英語家教",
+  "label": "高三英語家教備課",
+  "titleZh": "高三英語家教｜用一段課文補基礎語法，60 分鐘教案及練習｜海外督導 OTC",
+  "summaryZh": "從兩道錯題選一段課文。用一句「誰做了甚麼」找出主語和謂語，再換一句試試。附 60 分鐘教案、課堂練習和答案。",
+  "path": "/zh/services/gaokao-english/",
+  "head": "高三英語家教\n一段課文怎麼教",
+  "en": "English · Lesson Plan",
+  "items": [
+    "從錯題選課文",
+    "60 分鐘示範教案",
+    "隨堂練習與講解"
+  ],
+  "shareImageZh": "/assets/social/gaokao-english-share-20261219.png",
+  "socialImageVersion": "v=20261219-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-19",
+  "checks": [
+    [
+      "給了詞義就讀得懂",
+      "先挑一段情節熟悉的課文，圈出影響理解的兩三個詞。放回原句讀，再讓學生換個主語說一次。"
+    ],
+    [
+      "每個詞都懂，卻說反了誰幫誰",
+      "挑兩句有明確人物和動作的句子，問「誰做了甚麼？對誰做？」先用短句答得出來，再加上修飾語。"
+    ],
+    [
+      "句子讀得懂，選項仍選錯",
+      "請學生指著原文說出根據。把錯選項裏改動的人物、時間或原因圈出來，改成符合原文的一句話。"
+    ]
+  ],
+  "plan": [
+    [
+      "0–10",
+      "重做兩道錯題",
+      "從最近一份卷子選一道閱讀題和一道填空題，先遮住答案。問「你從哪個詞開始看不懂？這個答案是哪一句告訴你的？」記下第一個卡住的地方。"
+    ],
+    [
+      "10–20",
+      "用一段熟悉的課文",
+      "從本週單元挑三至五句，選有兩個人物、動作清楚的一段。先讀一遍，用中文講一件事。若生詞太多，就退到學過的單元。下方短文可直接代用。"
+    ],
+    [
+      "20–35",
+      "只找主句的動作",
+      "寫下 The boy helps me. 問「誰幫誰？」把 by the window 放到 boy 後面，再問一遍。即使學生只會說「男孩幫我」，也請他指出表示「幫」的英文。"
+    ],
+    [
+      "35–50",
+      "把課文改成填空題",
+      "擦掉 helps，留下 The boy by the window ___ (help) me every day. 讓學生指出動作是誰做的，再把 boy 換成 boys。若短句還不穩，這節就停在這一對。"
+    ],
+    [
+      "50–60",
+      "換句子獨立做",
+      "合上課本，用下面的新句子練習。先聽學生說理由，再開答案。最後回到第一道錯題，讓學生自己改一次，講清楚原先錯在哪裏。"
+    ]
+  ],
+  "passage": "I am new at this school. The boy by the window helps me every day. He draws a map of the school for me. Now I can find the library on my own.",
+  "questions": [
+    [
+      "閱讀",
+      "What does the boy draw for the new student?",
+      "A map of the school. 請學生指出第三句，並說明 He 指第二句的男孩。若答 library，請他找出 draw 後面畫的是甚麼。"
+    ],
+    [
+      "填空",
+      "The girl with two dogs ___ (walk) past our house every morning.",
+      "walks。先遮住 with two dogs，就能看見 The girl walks。每天發生的事用一般現在時，主語是單數的 girl，動詞加 s。"
+    ],
+    [
+      "改寫",
+      "把上一題的 The girl 改成 The girls，寫出完整句子。",
+      "The girls with two dogs walk past our house every morning. 主語改為複數，walk 不加 s。請學生解釋為甚麼兩次都出現 dogs，答案卻不同。"
+    ],
+    [
+      "進階選做",
+      "The boy who sits by the window helps me. 哪個動詞說出這個男孩為我做的事？",
+      "helps。who sits by the window 說明是哪個男孩。遮住這部分，餘下 The boy helps me. 若改為多個男孩，整句是 The boys who sit by the window help me. 兩處動詞都要改。"
+    ]
+  ],
+  "cards": [
+    [
+      "corpus",
+      "teaching",
+      "通遼市教育局",
+      "語法填空怎樣練",
+      "2025 全國二卷",
+      [
+        "篇章理解",
+        "換情境練習"
+      ],
+      "內蒙古自治區教研室結合全國二卷，建議先理解短文，再看詞語搭配、句子之間的聯繫和語法。",
+      "https://jyj.tongliao.gov.cn/xwzx/tpxw/202510/t20251013_1004915.html?slb=true",
+      "教研室以一篇描寫日常生活的語法填空為例，說明作答要兼顧文章大意、邏輯和情感。教學建議包括在不同情境中反覆遇到同一知識點，並給學生口頭和書面運用的機會。這是地區教研建議。"
+    ],
+    [
+      "reading",
+      "exam",
+      "中國教育報",
+      "閱讀要找哪些線索",
+      "2026 全國卷",
+      [
+        "閱讀理解",
+        "上下文"
+      ],
+      "教育部教育考試院英語科專家以全國二卷閱讀 B 篇為例，說明如何根據上下文推斷人物的感受和動機。",
+      "https://paper.jyb.cn/zgjyb/h5/html5/2026-06/09/content_144741_19604051.htm",
+      "2026 年 6 月 9 日的全國卷評析提到，閱讀 B 篇寫一位百歲老人守護房屋的故事。題目涉及辨識關鍵特徵、推斷人物態度及概括資訊。全國一卷則以傳統集市為語法填空的背景。"
+    ],
+    [
+      "writing",
+      "exam",
+      "中國教育考試網",
+      "讀完怎樣接着寫",
+      "2024 適應性測試",
+      [
+        "文章邏輯",
+        "讀後續寫"
+      ],
+      "林敦來教授在英語科解讀中指出，閱讀要求理解細節、梳理邏輯，續寫則要從原文尋找線索。",
+      "https://www.neea.edu.cn/html1/report/2401/499-1.htm",
+      "這份新課標適應性測試考查概括段意、推斷生詞含義及理解作者意圖。續寫部分要求沿着文章線索合理發揮，用恰當的詞彙和句型連貫表達。解讀僅針對這份試卷。"
+    ]
+  ]
+}
