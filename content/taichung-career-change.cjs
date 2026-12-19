@@ -25,12 +25,12 @@ const style = `<style>
 .tw-main .tw-block :focus-visible{outline:2px solid #74333a;outline-offset:2px}
 @media(max-width:780px){.tw-main .tw-split{grid-template-columns:minmax(0,1fr)}.tw-main{padding:10px 12px 22px}.tw-main .tw-block{padding:12px}.tw-main .tw-pair{gap:6px}.tw-main #directory .cd-search{min-width:0;width:220px;max-width:100%}}
 @media(max-width:700px){
-  html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero .band{padding-inline:12px!important}
+  html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero .band{padding-inline:6px!important}
   html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero .service-hero-layout{padding-inline:0!important}
   html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero{background:linear-gradient(90deg,#10263b 94%,#74333a 94% 97%,#ae9340 97% 98%,#10263b 98%)!important}
   html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero .hero-sub{padding-right:5%}
 }
-@media(max-width:360px){
+@media(max-width:365px){
   html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact{max-width:210px!important}
 }
 </style>`;
