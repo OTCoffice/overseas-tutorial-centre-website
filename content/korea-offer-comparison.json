@@ -1,0 +1,48 @@
+{
+  "path": "/zh/countries/south-korea/offer-comparison/",
+  "titleZh": "韓國三校錄取比較｜慶熙國際經營、漢陽大眾文化與劇本、梨花消費者學｜海外督導 OTC",
+  "summaryZh": "想畢業後留韓工作，慶熙、漢陽、梨花怎麼選？對照三個研究所方向、韓文職缺與作品示例，試算首學期減免 30% 能省多少，附補件和租屋前可用的韓文問句。",
+  "shareImageZh": "/assets/social/korea-offer-comparison-share-20261219.png",
+  "socialImageVersion": "v=20261219-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "checked": "2026-12-19",
+  "cards": [
+    {
+      "school": "慶熙大學", "program": "國際經營", "en": "Kyung Hee University",
+      "field": "海外業務", "jobs": "해외영업 · 해외마케팅",
+      "intro": "想替韓國品牌找海外通路、談合作，可先看慶熙。貿易學系列有國際行銷與海外市場調查，適合練習選市場、比較競品。",
+      "example": "挑一個韓國品牌，用韓文比較兩家海外經銷商的客群、售價和成本，說明你會先找哪一家。",
+      "url": "https://gskh.khu.ac.kr/gskh_eng/user/contents/view.do?menuNo=13200127",
+      "detail": "一般大學院貿易學系（무역학과）設國際經營方向。課程表中的國際行銷（국제마케팅）與海外市場調查（해외시장조사론）各列 3 學分。國際大學院 GSP 另設 International Business 碩士與博士，兩院的課表須分開看。實際開課以入學學期為準。",
+      "source": "慶熙大學一般大學院課程目錄及國際大學院學位表",
+      "links": [["貿易學系學位名稱","https://com.khu.ac.kr/gskh_kor/user/contents/view.do?menuNo=13100508"],["GSP 國際經營","https://gsp.khu.ac.kr/gsp/user/contents/view.do?menuNo=1500021"]]
+    },
+    {
+      "school": "漢陽大學", "program": "大眾文化・劇本學", "en": "Hanyang University",
+      "field": "影視企劃", "jobs": "콘텐츠 기획 · 시나리오 작가",
+      "intro": "已有韓文作品，想做編劇或內容企劃，可優先看漢陽。先確認自己修讀大眾文化批評還是影視劇本創作，兩者的作品準備不同。",
+      "example": "創作方向可寫一頁韓文企劃和一場對手戲。批評方向可比較同一故事改編前後，說明受眾為何改變。",
+      "url": "https://site.hanyang.ac.kr/en/web/mass-culture/-1",
+      "detail": "系方列出大眾文化批評與影視劇本創作兩個方向。前者討論媒體與文化現象，後者涉及電視、電影和廣播劇等創作。2027 年春季招生簡章把大眾文化・劇本學列在首爾校區人文科學學院，申請時可選交論文或創作作品。",
+      "source": "漢陽大學大眾文化・劇本學系及 2027 年春季招生簡章",
+      "links": [["中文招生簡章","https://oia.hanyang.ac.kr/files/attach/filebox/2026/08/24/1f0dcc4b5939467d30e15e033980d01a.pdf"]]
+    },
+    {
+      "school": "梨花女子大學", "program": "消費者學", "en": "Ewha Womans University",
+      "field": "市場研究", "jobs": "시장조사 · 상품기획",
+      "intro": "想做消費者訪談、研究購買行為或參與商品企劃，可優先看梨花。系方列出的畢業生工作包括企劃、行銷和調查研究。",
+      "example": "找出一款送禮應用程式的使用難題。把訪談摘錄、你的解釋與產品改進建議分開寫，保留不同意見。",
+      "url": "https://consume.ewha.ac.kr/consume/intro/career.do",
+      "detail": "梨花系網收錄一篇研究，訪談 16 位 20 至 29 歲、有手機送禮經驗的消費者。研究發現，送禮愈方便，有時反而愈容易讓收禮人覺得對方沒花心思。這是用訪談理解消費動機的例子，不能用來估算整體消費者比例或畢業生就業率。",
+      "source": "梨花女子大學消費者學系職涯介紹及研究所論文",
+      "links": [["手機送禮研究摘要","https://consume.ewha.ac.kr/consume/grad/paper.do?article.offset=0&articleLimit=50&articleNo=775680&mode=view"]]
+    }
+  ],
+  "questions": [
+    ["補件期限","確認文件到達日、寄送方式及是否須交正本。","추가 서류는 언제까지 도착해야 하나요? 원본을 우편으로 보내야 하나요, 아니면 이메일로 사본을 먼저 제출해도 될까요?"],
+    ["授課校區","請系辦確認第一學期必修課的校區和大樓，再估通勤時間。","첫 학기 전공 필수 수업은 주로 어느 캠퍼스, 어느 건물에서 진행되나요?"],
+    ["減免期限","確認 30% 適用幾學期、是否包含入學金，續領有何條件。","등록금 30% 감면은 몇 학기 동안 적용되나요? 입학금도 포함되나요? 계속 받으려면 어떤 조건을 충족해야 하나요?"]
+  ]
+}

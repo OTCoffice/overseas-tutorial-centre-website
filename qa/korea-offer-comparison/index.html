@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>韓國三校錄取比較 · 顯示測試</title>
+<style>body{margin:10px;background:#dedede;color:#1e293b;font:13px system-ui}main{display:flex;gap:10px;flex-wrap:wrap;align-items:start}iframe{border:0;background:white}section{display:grid;gap:2px}output{white-space:pre-wrap}</style>
+<main></main><script>
+const url='/zh/countries/south-korea/offer-comparison/', production=location.search==='?live';
+for(let w of [320,375,390,1280]){
+const el=document.createElement('section'),o=document.createElement('output'),f=document.createElement('iframe');f.width=w;f.height=850;f.title=w+'px';f.src=(production?'https://overseasuk.com':'')+url;el.append(o,f);document.querySelector('main').append(el);o.innerText=w+'px';
+if(!production)f.addEventListener('load',async()=>{
+try{const d=f.contentDocument,g=f.contentWindow,sel=q=>d.querySelector(q),all=q=>Array.from(d.querySelectorAll(q)),style=e=>g.getComputedStyle(e),box=e=>e.getBoundingClientRect(),font=e=>['fontFamily','fontSize','fontWeight','lineHeight'].map(k=>style(e)[k]).join(' ');await d.fonts.ready;
+let keys=all('.services-hero .actions a,#hero-facts>a'),sample=font(sel('.cd-desc')), controls=all('.services-hero .eyebrow,.services-hero h2,.hero-sub,.actions a,#hero-facts .hf-value,#hero-facts .hf-count');
+let lines=['Width '+w+' / scroll '+d.documentElement.scrollWidth,'Hero '+keys.map(e=>Math.round(box(e).width)+'×'+box(e).height).join(', '),'font mismatches '+controls.filter(e=>font(e)!==sample).length+' / '+style(sel('h1')).fontSize+' '+style(sel('h1')).fontWeight+' / '+style(sel('.cd-desc')).fontSize,'Details '+all('.cdx-btn').length+' / clipped '+all('.cd-desc').filter(e=>e.scrollHeight>e.clientHeight+1).length+' / '+style(sel('.cd-btns')).backgroundColor+' / '+style(sel('.cdx-btn')).backgroundColor,'Broken anchors '+all('a[href^="#"]').filter(e=>!d.getElementById(e.hash.substr(1))).length];o.innerText=lines.join('\n')
+}catch(err){o.innerText=String(err)}
+});
+}
+</script></html>
