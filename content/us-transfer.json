@@ -516,6 +516,23 @@
    }
   ],
   [
+   "選校難度",
+   "俄勒岡大學",
+   "University of Oregon",
+   "<p>國際轉學生要修滿 36 個學季學分（約 24 個學期學分），GPA 2.5 以上；學分不夠的，還要同時符合新生入學要求。秋季入學提早截止 3 月 15 日，常規截止 5 月 15 日；申請費 75 美元。</p>",
+   {
+    "chips": [
+     "GPA 2.5",
+     "36 學季學分"
+    ],
+    "group": "select",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.uoregon.edu/international-transfer-applicants"
+    }
+   }
+  ],
+  [
    "去留判斷",
    "計算機名額",
    "密西根大學安娜堡",
