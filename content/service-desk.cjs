@@ -222,6 +222,7 @@ const groups=[
     ["careers","海外求職",[
       ["國際項目","/zh/services/international-application-support/","CV、PS、資格認證資料、填表及申請跟進；人民幣 ¥2,800 起。"],
       ["求職輔導","/zh/services/english-cv-interview-support/","英文CV、面試準備，及留學轉職、英國工簽、澳洲482等出海路徑；先報價，後付款。"],
+      ["台中轉職","/zh/services/taichung-career-change/","澳洲工地經驗回台怎麼用？比較台中駐廠、監造、組裝等六個職缺的條件、出勤與通勤。"],
       ["研究助理","/zh/services/research-assistant-interview/","本科生研究助理面試：找機會、套磁郵件、讀論文準備、常見問題與反問老師。"],
       ["日本暑研","/zh/services/japan-summer-research/","40 個暑期研究項目：東大、京大、慶應、遺傳所、理研、沖繩及歐洲同類，逐項列截止日、資助與報名費。"],
       ["韓國研究實習","/zh/services/korea-lab-internship/","韓國理工實驗室實習：教授叫先實習怎樣回，8 個官方項目的津貼與日期、研究簽證、英文回信範例。"],
