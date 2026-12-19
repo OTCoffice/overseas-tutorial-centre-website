@@ -1,0 +1,14 @@
+-- 2026-12-19: Swedish government evidence; manual review only, not complete eligibility.
+-- Checkpoint: TP 2025 d_b81b0c14a78f68f0e0cdee56b88d28f0 open licence verified; download DNS failure. CRICOS 3600, Mon Master 7467, ROR 1744/2996 unchanged.
+-- Production READY; API HTTP 200/live before insert (49 destinations, 144 routes, 125 verifications); hero PNG HTTP 200 and OG metadata present; actual mobile rendering not tested.
+-- Readback: {"evidence":"133","covered":"34","without_evidence":"110","sweden":"8","dated_manual":"2"}
+INSERT INTO otc_education.relocation_route_verifications (release_id,route_id,requirement_key,official_url,checked_on,verified_value,effective_from,effective_to) VALUES
+('run-2026-12-04','run:sweden-eu-blue-card','qualification_or_experience','https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/eu-blue-cards.html','2026-12-19','{"kind":"manual","label":"學歷或經驗","note":"高等教育至少180學分，或至少5年相關專業經驗。"}',NULL,NULL),
+('run-2026-12-04','run:sweden-eu-blue-card','contract','https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/eu-blue-cards.html','2026-12-19','{"kind":"manual","label":"高技術工作合約","note":"雙方簽署；至少6個月。"}',NULL,NULL),
+('run-2026-12-04','run:sweden-eu-blue-card','salary_checked_20261219','https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/eu-blue-cards.html','2026-12-19','{"kind":"manual","label":"藍卡月薪","note":"2026-07-15起每月SEK 53,625；平均薪資1.25倍；下次調整日未知，人工覆核。"}','2026-07-15',NULL),
+('run-2026-12-04','run:sweden-eu-blue-card','insurance','https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/eu-blue-cards.html','2026-12-19','{"kind":"manual","label":"全面醫療保險","note":"須已購買或已申請；不足一年居留另加3個月保障。"}',NULL,NULL),
+('run-2026-12-04','run:sweden-work-permit','contract_conditions','https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/employees.html','2026-12-19','{"kind":"manual","label":"工作合約及待遇","note":"雙方簽署；待遇符合當地集體協議或業界慣例，不得合併多份工作達標。"}',NULL,NULL),
+('run-2026-12-04','run:sweden-work-permit','salary_checked_20261219','https://www.migrationsverket.se/en/word-explanations/salary-requirements-for-a-work-permit.html','2026-12-19','{"kind":"manual","label":"一般工作許可月薪","note":"2026-06-16起一般門檻SEK 34,470（申請時全國薪資中位數90%）；首辦決定日期、續期及豁免另核。"}','2026-06-16',NULL),
+('run-2026-12-04','run:sweden-work-permit','salary_exemptions','https://www.migrationsverket.se/en/word-explanations/salary-requirements-for-a-work-permit.html','2026-12-19','{"kind":"manual","label":"薪資豁免","note":"部分職業、瑞典學生或研究人員首次申請、特定醫護及初創企業等有例外，須個別核對。"}',NULL,NULL),
+('run-2026-12-04','run:sweden-work-permit','employer_insurance','https://www.migrationsverket.se/en/you-want-to-apply/work/employee-or-self-employed/employees.html','2026-12-19','{"kind":"manual","label":"僱主保險","note":"開工時須有健康、人壽、工傷及職業退休金保險；短期工作另核全面醫保。"}',NULL,NULL)
+ON CONFLICT DO NOTHING;
