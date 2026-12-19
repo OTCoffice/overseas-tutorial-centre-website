@@ -38,7 +38,7 @@ const style=`<style>
 .gr-main .gr-plan dt{font-size:14px;font-weight:700;color:#74333a}
 .gr-main .gr-plan dt span{color:#6d5928;display:block;font-size:12px;font-variant-numeric:tabular-nums}
 .gr-main .gr-plan dd{margin:0}
-.gr-main .gr-example{padding:12px 14px;background:#f9f6ee;border-left:3px solid #ae9340;margin:10px 0;font-size:16px;line-height:1.65}
+.gr-main .gr-example{scroll-margin-top:95px;padding:12px 14px;background:#f9f6ee;border-left:3px solid #ae9340;margin:10px 0;font-size:16px;line-height:1.65}
 .gr-main .gr-q{padding:12px 0;border-bottom:1px solid #e5dcc5;break-inside:avoid}
 .gr-main .gr-q h3{margin:0 0 6px}
 .gr-main .gr-q p[lang=en]{font-size:15px;line-height:1.65}
@@ -47,7 +47,7 @@ const style=`<style>
 .gr-main .gr-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
 .gr-main .gr-tools button{cursor:pointer;color:white;background:#74333a;border:0;border-radius:5px;font-size:13px;padding:8px 12px}
 .gr-main .gr-tools span{font:var(--guide-text)}
-.gr-main #practice,.gr-main #next{margin:12px 0}
+.gr-main #practice,.gr-main #game,.gr-main #next{margin:12px 0}
 @media(max-width:560px){.gr-main .gr-plan>div{display:block}.gr-main .gr-plan dt span{display:inline-block;min-width:72px}.gr-main .gr-plan dt{margin-bottom:4px}}
 .gr-main #directory input.cd-search{height:30px!important}
 .gr-main #directory :focus-visible{outline:2px solid #ae9340;outline-offset:-3px}
@@ -69,11 +69,16 @@ module.exports = function gaokaoEnglish(){
     <dl class="gr-plan">${a.plan.map(([time,title,body])=>`<div><dt><span>${esc(time)} 分鐘</span>${esc(title)}</dt><dd>${esc(body)}</dd></div>`).join('')}</dl>
     <div class="gr-example" lang="en">The <strong>boy</strong> by the window <strong>helps</strong> me every day.<br>The <strong>boys</strong> by the window <strong>help</strong> me every day.</div>
     <p>板書時把 by the window 括起來。它說的是男孩在哪裏。讓學生指着 boy 或 boys，再解釋每一天都發生的動作為甚麼寫 helps 或 help。</p>
-    <p><a href="#practice">用新短文試一次 ↓</a></p></section>`;
+    <p><a href="#game">試玩五分鐘角色互換 ↓</a>　<a href="#practice">做隨堂練習 ↓</a></p></section>
+    <section id="game" class="gr-block"><h2>五分鐘，讓學生當老師</h2>
+    <p>先給學生一分鐘讀短文。家教扮演剛轉學的「我」，逐句讀下面三句話，裏面有真有假。學生每次都要用短文中的詞句說明理由。最後互換角色，請學生故意改錯一個地方，看老師能不能抓到。</p>
+    <div lang="en" class="gr-example" id="reading-text">${esc(a.passage)}</div>
+    ${a.game.map(([q,zh,note],i)=>`<div class="gr-q"><h3>第 ${i+1} 回合</h3><p lang="en">${esc(q)}</p><details><summary>看中文提示</summary><p>${esc(zh)}</p></details><details><summary>核對原文和追問</summary><p>${esc(note)}</p></details></div>`).join('')}
+    <p>若用自己班上的課文，挑一個人物、一個動作、一個時間詞，改動其中一處就能再玩一輪。</p></section>`;
   const practice=`<section class="gr-block" id="practice"><h2>隨堂練習</h2>
     <p>OTC 原創短文，適合手邊沒有課本時使用。先做前三題，能說出理由再做第四題。</p>
     <div class="gr-tools"><button id="copy-exercises" type="button">複製學生版（不含答案）</button><span role="status" id="copy-state"></span></div>
-    <div lang="en" class="gr-example" id="reading-text">${esc(a.passage)}</div>
+    <p><a href="#reading-text">重看短文 ↑</a></p>
     ${a.questions.map(([title,q,answer],i)=>`<div class="gr-q"><h3>${i+1} · ${esc(title)}</h3><p class="gr-prompt"${i<2?' lang="en"':''}>${esc(q)}</p><details><summary>第 ${i+1} 題答案與講解</summary><p>${esc(answer)}</p></details></div>`).join('')}
     </section>
     <section class="gr-block" id="next"><h2>下節課怎麼接？</h2>

@@ -106,7 +106,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .gr-main .gr-plan dt{font-size:14px;font-weight:700;color:#74333a}
 .gr-main .gr-plan dt span{color:#6d5928;display:block;font-size:12px;font-variant-numeric:tabular-nums}
 .gr-main .gr-plan dd{margin:0}
-.gr-main .gr-example{padding:12px 14px;background:#f9f6ee;border-left:3px solid #ae9340;margin:10px 0;font-size:16px;line-height:1.65}
+.gr-main .gr-example{scroll-margin-top:95px;padding:12px 14px;background:#f9f6ee;border-left:3px solid #ae9340;margin:10px 0;font-size:16px;line-height:1.65}
 .gr-main .gr-q{padding:12px 0;border-bottom:1px solid #e5dcc5;break-inside:avoid}
 .gr-main .gr-q h3{margin:0 0 6px}
 .gr-main .gr-q p[lang=en]{font-size:15px;line-height:1.65}
@@ -115,7 +115,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .gr-main .gr-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}
 .gr-main .gr-tools button{cursor:pointer;color:white;background:#74333a;border:0;border-radius:5px;font-size:13px;padding:8px 12px}
 .gr-main .gr-tools span{font:var(--guide-text)}
-.gr-main #practice,.gr-main #next{margin:12px 0}
+.gr-main #practice,.gr-main #game,.gr-main #next{margin:12px 0}
 @media(max-width:560px){.gr-main .gr-plan>div{display:block}.gr-main .gr-plan dt span{display:inline-block;min-width:72px}.gr-main .gr-plan dt{margin-bottom:4px}}
 .gr-main #directory input.cd-search{height:30px!important}
 .gr-main #directory :focus-visible{outline:2px solid #ae9340;outline-offset:-3px}
@@ -155,13 +155,18 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
     </section>
     <div class="gr-split"><section class="gr-block gr-step"><h3><span>01</span>給了詞義就讀得懂</h3><p>先挑一段情節熟悉的課文，圈出影響理解的兩三個詞。放回原句讀，再讓學生換個主語說一次。</p></section><section class="gr-block gr-step"><h3><span>02</span>每個詞都懂，卻說反了誰幫誰</h3><p>挑兩句有明確人物和動作的句子，問「誰做了甚麼？對誰做？」先用短句答得出來，再加上修飾語。</p></section><section class="gr-block gr-step"><h3><span>03</span>句子讀得懂，選項仍選錯</h3><p>請學生指著原文說出根據。把錯選項裏改動的人物、時間或原因圈出來，改成符合原文的一句話。</p></section></div><section class="gr-block" id="lesson"><h2>一段課文，60 分鐘怎麼教？</h2>
     <p>這節課假設學生能認出常用詞，卻容易把動作和人物配錯。下課前要能指出誰做了甚麼，再獨立寫對一個新句子。若學生一開始就看不懂關鍵詞，先回到<a href="#check">錯題診斷</a>選材料。</p>
-    <dl class="gr-plan"><div><dt><span>0–10 分鐘</span>重做兩道錯題</dt><dd>從最近一份卷子選一道閱讀題和一道填空題，先遮住答案。問「你從哪個詞開始看不懂？這個答案是哪一句告訴你的？」記下第一個卡住的地方。</dd></div><div><dt><span>10–20 分鐘</span>用一段熟悉的課文</dt><dd>從本週單元挑三至五句，選有兩個人物、動作清楚的一段。先讀一遍，用中文講一件事。若生詞太多，就退到學過的單元。下方短文可直接代用。</dd></div><div><dt><span>20–35 分鐘</span>只找主句的動作</dt><dd>寫下 The boy helps me. 問「誰幫誰？」把 by the window 放到 boy 後面，再問一遍。即使學生只會說「男孩幫我」，也請他指出表示「幫」的英文。</dd></div><div><dt><span>35–50 分鐘</span>把課文改成填空題</dt><dd>擦掉 helps，留下 The boy by the window ___ (help) me every day. 讓學生指出動作是誰做的，再把 boy 換成 boys。若短句還不穩，這節就停在這一對。</dd></div><div><dt><span>50–60 分鐘</span>換句子獨立做</dt><dd>合上課本，用下面的新句子練習。先聽學生說理由，再開答案。最後回到第一道錯題，讓學生自己改一次，講清楚原先錯在哪裏。</dd></div></dl>
+    <dl class="gr-plan"><div><dt><span>0–10 分鐘</span>重做兩道錯題</dt><dd>從最近一份卷子選一道閱讀題和一道填空題，先遮住答案。問「你從哪個詞開始看不懂？這個答案是哪一句告訴你的？」記下第一個卡住的地方。</dd></div><div><dt><span>10–20 分鐘</span>用一段熟悉的課文</dt><dd>從本週單元挑三至五句，選有兩個人物、動作清楚的一段。先讀一遍，用中文講一件事。若生詞太多，就退到學過的單元。下方短文可直接代用。</dd></div><div><dt><span>20–35 分鐘</span>只找主句的動作</dt><dd>寫下 The boy helps me. 問「誰幫誰？」把 by the window 放到 boy 後面，再問一遍。即使學生只會說「男孩幫我」，也請他指出表示「幫」的英文。</dd></div><div><dt><span>35–50 分鐘</span>換角色，再改寫</dt><dd>前五分鐘玩下方的「學生當老師」，請學生抓出老師說錯的地方。餘下十分鐘換學生出題，從課文挑一句，擦掉動詞讓老師填。再把主語從一人改成兩人，請學生講解答案。</dd></div><div><dt><span>50–60 分鐘</span>換句子獨立做</dt><dd>合上課本，用下面的新句子練習。先聽學生說理由，再開答案。最後回到第一道錯題，讓學生自己改一次，講清楚原先錯在哪裏。</dd></div></dl>
     <div class="gr-example" lang="en">The <strong>boy</strong> by the window <strong>helps</strong> me every day.<br>The <strong>boys</strong> by the window <strong>help</strong> me every day.</div>
     <p>板書時把 by the window 括起來。它說的是男孩在哪裏。讓學生指着 boy 或 boys，再解釋每一天都發生的動作為甚麼寫 helps 或 help。</p>
-    <p><a href="#practice">用新短文試一次 ↓</a></p></section><section class="gr-block" id="practice"><h2>隨堂練習</h2>
+    <p><a href="#game">試玩五分鐘角色互換 ↓</a>　<a href="#practice">做隨堂練習 ↓</a></p></section>
+    <section id="game" class="gr-block"><h2>五分鐘，讓學生當老師</h2>
+    <p>先給學生一分鐘讀短文。家教扮演剛轉學的「我」，逐句讀下面三句話，裏面有真有假。學生每次都要用短文中的詞句說明理由。最後互換角色，請學生故意改錯一個地方，看老師能不能抓到。</p>
+    <div lang="en" class="gr-example" id="reading-text">I am new at this school. The boy by the window helps me every day. He draws a map of the school for me. Now I can find the library on my own.</div>
+    <div class="gr-q"><h3>第 1 回合</h3><p lang="en">I draw a map for the boy.</p><details><summary>看中文提示</summary><p>我替男孩畫地圖。</p></details><details><summary>核對原文和追問</summary><p>錯。第三句的 He 指男孩，畫地圖的是他。請學生說 He draws a map for me. 再問「如果真是我畫，動詞要怎麼改？」</p></details></div><div class="gr-q"><h3>第 2 回合</h3><p lang="en">The boy helps me every day.</p><details><summary>看中文提示</summary><p>男孩每天幫我。</p></details><details><summary>核對原文和追問</summary><p>對。第二句說明他在甚麼位置，拿掉 by the window 後，誰幫誰沒有改變。請學生把主語改成 The boys，再讀整句。</p></details></div><div class="gr-q"><h3>第 3 回合</h3><p lang="en">I still need help to find the library.</p><details><summary>看中文提示</summary><p>我現在還要人帶路才找得到圖書館。</p></details><details><summary>核對原文和追問</summary><p>錯。末句的 on my own 表示自己能做到。可以直接用 Now I can find the library on my own. 糾正老師。</p></details></div>
+    <p>若用自己班上的課文，挑一個人物、一個動作、一個時間詞，改動其中一處就能再玩一輪。</p></section><section class="gr-block" id="practice"><h2>隨堂練習</h2>
     <p>OTC 原創短文，適合手邊沒有課本時使用。先做前三題，能說出理由再做第四題。</p>
     <div class="gr-tools"><button id="copy-exercises" type="button">複製學生版（不含答案）</button><span role="status" id="copy-state"></span></div>
-    <div lang="en" class="gr-example" id="reading-text">I am new at this school. The boy by the window helps me every day. He draws a map of the school for me. Now I can find the library on my own.</div>
+    <p><a href="#reading-text">重看短文 ↑</a></p>
     <div class="gr-q"><h3>1 · 閱讀</h3><p class="gr-prompt" lang="en">What does the boy draw for the new student?</p><details><summary>第 1 題答案與講解</summary><p>A map of the school. 請學生指出第三句，並說明 He 指第二句的男孩。若答 library，請他找出 draw 後面畫的是甚麼。</p></details></div><div class="gr-q"><h3>2 · 填空</h3><p class="gr-prompt" lang="en">The girl with two dogs ___ (walk) past our house every morning.</p><details><summary>第 2 題答案與講解</summary><p>walks。先遮住 with two dogs，就能看見 The girl walks。每天發生的事用一般現在時，主語是單數的 girl，動詞加 s。</p></details></div><div class="gr-q"><h3>3 · 改寫</h3><p class="gr-prompt">把上一題的 The girl 改成 The girls，寫出完整句子。</p><details><summary>第 3 題答案與講解</summary><p>The girls with two dogs walk past our house every morning. 主語改為複數，walk 不加 s。請學生解釋為甚麼兩次都出現 dogs，答案卻不同。</p></details></div><div class="gr-q"><h3>4 · 進階選做</h3><p class="gr-prompt">The boy who sits by the window helps me. 哪個動詞說出這個男孩為我做的事？</p><details><summary>第 4 題答案與講解</summary><p>helps。who sits by the window 說明是哪個男孩。遮住這部分，餘下 The boy helps me. 若改為多個男孩，整句是 The boys who sit by the window help me. 兩處動詞都要改。</p></details></div>
     </section>
     <section class="gr-block" id="next"><h2>下節課怎麼接？</h2>
