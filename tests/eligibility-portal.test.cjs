@@ -1,0 +1,21 @@
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {cleanDraft,scopeFor,validateReview}=require('../lib/eligibility-model.cjs');
+const {createEligibilityHandler}=require('../lib/eligibility-portal.cjs');
+function mock(role,opts={}){
+ const queries=[],user={id:'client-A',emailVerified:true,email:'a@example.test'};
+ const sql=async(parts,...args)=>{queries.push({text:parts.join('?'),args});return opts.rows||[]};
+ const h=createEligibilityHandler({auth:{assertSameOrigin(req){if(req.method!=='GET'&&req.headers.origin!=='https://overseasuk.com')throw Object.assign(new Error('origin'),{status:403})},identity:async()=>{if(opts.anonymous)throw Object.assign(new Error('登入'),{status:401});return user},fail(res,e){res.status(e.status||500).json({error:e.message})}},portal:{sql:()=>sql,role:async()=>role,requireAdmin:async()=>{if(role!=='admin')throw Object.assign(new Error('denied'),{status:403})},workspace:async()=>({payload:[{id:'case-A',clientId:'client-A',internal:'private'},{id:'case-B',clientId:'client-B'}]}),clientCase:c=>({id:c.id})}});
+ async function call(action,method='GET',body={},query={},origin='https://overseasuk.com'){const res={code:200,status(n){this.code=n;return this},setHeader(){},json(x){this.body=x;return this}};await h({query:{action,...query},method,body,headers:{origin}},res);return res}
+ return {queries,call};
+}
+test('customer payload cannot grant roles or inject official status',()=>{
+ const b=cleanDraft({role:'admin',userId:'other-account',review_status:'已核對初步方案',profile:{education:'本科',role:'admin'},compare:['course:foo','javascript:alert(1)'],projects:[{id:'1',title:'draft',stage:'已獲簽證',tasks:[{name:'document',done:true,shared:true}]}]});assert.deepEqual(Object.keys(b).sort(),['compare','eju','profile','projects']);assert.equal(b.profile.role,undefined);assert.equal(b.projects[0].stage,'資格預審');assert.deepEqual(b.compare,['course:foo']);assert.equal(b.projects[0].tasks[0].shared,undefined)
+});
+test('unauthenticated requests do not reach database',async()=>{const m=mock('client',{anonymous:true});const r=await m.call('draft');assert.equal(r.code,401);assert.equal(m.queries.length,0)});
+test('client cannot request admin scope, list, or review',async()=>{const m=mock('client');for(const [a,method,q] of [['draft','GET',{scope:'admin'}],['reviewList','GET',{}],['review','PATCH',{}]])assert.equal((await m.call(a,method,{},q)).code,403);assert.equal(m.queries.length,0)});
+test('read filters by verified account, not caller supplied account ID',async()=>{const m=mock('client');const r=await m.call('draft','GET',{}, {userId:'client-B'});assert.equal(r.code,200);assert.match(m.queries[0].text,/WHERE user_id=/);assert.deepEqual(m.queries[0].args,['client-A'])});
+test('cross-site write denied before queries',async()=>{const m=mock('client');let r=await m.call('draft','PUT',{data:{},revision:0},{},'https://evil.example');assert.equal(r.code,403);assert.equal(m.queries.length,0)});
+test('draft writes bind authenticated owner and revision',async()=>{const m=mock('client',{rows:[{revision:1}]});let r=await m.call('draft','PUT',{data:{profile:{education:'本科'},userId:'client-B'},revision:0,userId:'client-B'});assert.equal(r.code,200);assert.equal(m.queries[0].args[0],'client-A');assert.ok(!JSON.stringify(m.queries[0].args).includes('client-B'));assert.match(m.queries[0].text,/WHERE otc_portal_eligibility_plans.revision=/)});
+test('stale draft fails closed with 409',async()=>{const m=mock('client');assert.equal((await m.call('draft','PUT',{data:{},revision:4})).code,409);assert.match(m.queries[1].text,/WHERE user_id=\? AND revision=\?/);assert.equal(m.queries[1].args[1],'client-A')});
+test('formal cases expose only existing authorized projection',async()=>{let m=mock('client');let r=await m.call('cases');assert.deepEqual(r.body.cases,[{id:'case-A'}])});
+test('admin review allowed only for known valid status and revision',async()=>{let m=mock('admin',{rows:[{revision:2}]});assert.equal((await m.call('review','PATCH',{userId:'client-B',status:'已核對初步方案',note:'核對',revision:1},{scope:'admin'})).code,200);assert.match(m.queries[0].text,/WHERE user_id=\?/);assert.equal(m.queries[0].args[2],'client-B');assert.throws(()=>validateReview({userId:'b',status:'已錄取',note:'',revision:0}),{status:400})});

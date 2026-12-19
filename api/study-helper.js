@@ -119,6 +119,7 @@ function chooseProvider() {
 }
 
 module.exports = async function handler(req, res) {
+  if(req.query?.eligibility==='1')return require('../lib/eligibility-portal.cjs')(req,res);
   if(req.query?.relocation==='1')return require('../lib/relocation-catalogue.cjs')(req,res);
   if(req.query?.training==='1')return require('../lib/client-training.cjs')(req,res);
   if(req.query?.diagnostic==='1')return require('../lib/english-check-portal.cjs')(req,res);
