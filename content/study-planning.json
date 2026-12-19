@@ -1,0 +1,730 @@
+{
+"title": "選校目錄",
+"subtitle": "申請時間、選校清單、官方選校庫與站內專頁，共 45 項。",
+"tabs": [
+{
+"id": "time",
+"label": "申請時間"
+},
+{
+"id": "list",
+"label": "選校清單"
+},
+{
+"id": "tools",
+"label": "選校工具"
+},
+{
+"id": "links",
+"label": "規劃入口"
+},
+{
+"id": "fee",
+"label": "服務收費"
+}
+],
+"groups": [
+{
+"id": "flow",
+"label": "時間線",
+"desc": "28fall 倒推",
+"anchor": "timeline"
+},
+{
+"id": "window",
+"label": "各國窗口",
+"desc": "常見申請時間",
+"anchor": "deadlines"
+},
+{
+"id": "struct",
+"label": "清單結構",
+"desc": "衝刺・匹配・保底",
+"anchor": "school-list"
+},
+{
+"id": "data",
+"label": "定位資料",
+"desc": "評估前先準備"
+},
+{
+"id": "db",
+"label": "官方選校",
+"desc": "政府或統一平台",
+"anchor": "official-school-search"
+},
+{
+"id": "direct",
+"label": "直申示例",
+"desc": "院校官網申請"
+},
+{
+"id": "dir",
+"label": "定方向",
+"desc": "國家、學科、中小學",
+"anchor": "choose"
+},
+{
+"id": "fee",
+"label": "算費用",
+"desc": "獎學金與收費",
+"anchor": "funding"
+},
+{
+"id": "apply",
+"label": "備申請",
+"desc": "申請與文書",
+"anchor": "apply"
+},
+{
+"id": "after",
+"label": "錄取後",
+"desc": "簽證與生活",
+"anchor": "enrol"
+},
+{
+"id": "short",
+"label": "短期遊學",
+"desc": "語校、寒暑校、交換",
+"anchor": "short-study"
+},
+{
+"id": "svc",
+"label": "服務",
+"desc": "初評免費",
+"anchor": "service-fees"
+}
+],
+"cards": [
+{
+"tab": "time",
+"region": "時間線",
+"title": "提前規劃",
+"chips": [],
+"desc": "<p>以 2028 年秋季入學（28fall）為例，按入學前約一年半倒推。各校截止不同，以官網為準。</p>",
+"group": "flow",
+"wide": true,
+"steps": [
+{
+"label": "定方向",
+"key": "<em>現在</em>就可開始",
+"text": "選國家、專業方向，摸底成績和語言。",
+"tag": "2026 冬"
+},
+{
+"label": "出初版",
+"key": "初版<em>選校清單</em>",
+"text": "按衝刺、匹配、保底排十所左右。",
+"tag": "2027 春"
+},
+{
+"label": "考語言",
+"key": "雅思托福<em>出分</em>",
+"text": "補實習、科研或作品，成績單定稿。",
+"tag": "2027 夏"
+},
+{
+"label": "定終版",
+"key": "終版清單＋文書",
+"text": "按最新分數收窄到五至八所。",
+"tag": "2027 秋"
+},
+{
+"label": "遞申請",
+"key": "按輪次<em>遞交</em>",
+"text": "早輪先投，網申、推薦信、面試。",
+"tag": "2027 秋–28 春"
+},
+{
+"label": "錄取後",
+"key": "選錄取・辦簽證",
+"text": "交留位費、辦簽證、訂住宿。",
+"tag": "2028 春夏"
+}
+]
+},
+{
+"tab": "time",
+"region": "英國",
+"title": "英國碩士",
+"chips": [
+"滾動錄取",
+"早投早審"
+],
+"desc": "<p>多數院校在入學前一年秋季開放碩士申請，滾動審核，熱門課程滿額即停；少數名校有固定輪次截止。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.ucas.com/postgraduate"
+},
+"more": "<p><b>中文摘要</b>：多數院校在入學前一年秋季開放碩士申請，滾動審核，熱門課程滿額即停；少數名校有固定輪次截止。具體截止日期按每所學校、每個課程的官網為準。</p><p>來源：https://www.ucas.com/postgraduate<br>核對日期：2026-12-19</p>",
+"group": "window"
+},
+{
+"tab": "time",
+"region": "美國",
+"title": "美國碩士",
+"chips": [
+"截止較早",
+"冬季截止"
+],
+"desc": "<p>秋季入學的碩士截止多在前一年冬季至當年初春，部分課程設提前輪。官方建議提前一年以上開始準備。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://educationusa.state.gov/"
+},
+"more": "<p><b>中文摘要</b>：秋季入學的碩士截止多在前一年冬季至當年初春，部分課程設提前輪。官方建議提前一年以上開始準備。具體截止日期按每所學校、每個課程的官網為準。</p><p>來源：https://educationusa.state.gov/<br>核對日期：2026-12-19</p>",
+"group": "window"
+},
+{
+"tab": "time",
+"region": "香港",
+"title": "香港碩士",
+"chips": [
+"分輪截止",
+"秋季開放"
+],
+"desc": "<p>授課型碩士多在前一年秋季開放，分幾輪截止至春季；越早一輪名額越多。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.studyinhongkong.edu.hk/"
+},
+"more": "<p><b>中文摘要</b>：授課型碩士多在前一年秋季開放，分幾輪截止至春季；越早一輪名額越多。具體截止日期按每所學校、每個課程的官網為準。</p><p>來源：https://www.studyinhongkong.edu.hk/<br>核對日期：2026-12-19</p>",
+"group": "window"
+},
+{
+"tab": "time",
+"region": "澳洲",
+"title": "澳洲碩士",
+"chips": [
+"二月七月",
+"滾動錄取"
+],
+"desc": "<p>每年二月、七月兩次開學，多數課程滾動錄取，一般提前半年左右遞交。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.studyaustralia.gov.au/en/plan-your-studies/find-a-course"
+},
+"more": "<p><b>中文摘要</b>：每年二月、七月兩次開學，多數課程滾動錄取，一般提前半年左右遞交。具體截止日期按每所學校、每個課程的官網為準。</p><p>來源：https://www.studyaustralia.gov.au/en/plan-your-studies/find-a-course<br>核對日期：2026-12-19</p>",
+"group": "window"
+},
+{
+"tab": "time",
+"region": "加拿大",
+"title": "加國碩士",
+"chips": [
+"冬季截止",
+"名額有限"
+],
+"desc": "<p>秋季入學的碩士截止多在前一年冬季至初春，各校各課程不同。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.educanada.ca/programs-programmes/index.aspx?lang=eng"
+},
+"more": "<p><b>中文摘要</b>：秋季入學的碩士截止多在前一年冬季至初春，各校各課程不同。具體截止日期按每所學校、每個課程的官網為準。</p><p>來源：https://www.educanada.ca/programs-programmes/index.aspx?lang=eng<br>核對日期：2026-12-19</p>",
+"group": "window"
+},
+{
+"tab": "time",
+"region": "德國",
+"title": "德國碩士",
+"chips": [
+"冬季學期",
+"公立低費"
+],
+"desc": "<p>冬季學期的國際生截止常見在當年夏季，部分課程更早；不少課程經 uni-assist 遞交。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/"
+},
+"more": "<p><b>中文摘要</b>：冬季學期的國際生截止常見在當年夏季，部分課程更早；不少課程經 uni-assist 遞交。具體截止日期按每所學校、每個課程的官網為準。</p><p>來源：https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/<br>核對日期：2026-12-19</p>",
+"group": "window"
+},
+{
+"tab": "list",
+"region": "清單結構",
+"title": "衝刺校",
+"chips": [
+"一至兩所",
+"略高"
+],
+"desc": "<p>排名或要求略高於目前背景，錄取有機會但不穩。</p>",
+"group": "struct"
+},
+{
+"tab": "list",
+"region": "清單結構",
+"title": "匹配校",
+"chips": [
+"兩至三所",
+"主力"
+],
+"desc": "<p>成績、語言與往年錄取相近，是清單主力。</p>",
+"group": "struct"
+},
+{
+"tab": "list",
+"region": "清單結構",
+"title": "保底校",
+"chips": [
+"一至兩所",
+"穩拿"
+],
+"desc": "<p>要求明顯低於目前背景，確保有學上。</p>",
+"group": "struct"
+},
+{
+"tab": "list",
+"region": "定位資料",
+"title": "成績",
+"chips": [
+"均分",
+"滿分制"
+],
+"desc": "<p>寫清均分或績點，以及是百分制、4.0 還是 4.3 制；不同制度換算差很遠。</p>",
+"group": "data"
+},
+{
+"tab": "list",
+"region": "定位資料",
+"title": "語言",
+"chips": [
+"雅思",
+"托福"
+],
+"desc": "<p>有分寫分，沒分寫預計考試時間和目標分；名校多要求雅思 6.5–7 以上。</p>",
+"group": "data"
+},
+{
+"tab": "list",
+"region": "定位資料",
+"title": "預算",
+"chips": [
+"學費",
+"生活費"
+],
+"desc": "<p>一年學費加生活費總共能拿出多少，直接決定國家和學校範圍。</p>",
+"group": "data"
+},
+{
+"tab": "tools",
+"region": "英國",
+"title": "UCAS",
+"chips": [
+"選校庫"
+],
+"desc": "<p><b>UCAS 課程與院校搜尋</b></p><p><b>官方選校／統一申請</b>｜本科及其他課程</p><p>從課程結果進入院校官網；本科通常經 UCAS 申請，個別課程另有安排。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.ucas.com/explore/search/courses"
+},
+"more": "<p><b>中文摘要</b>：從課程結果進入院校官網；本科通常經 UCAS 申請，個別課程另有安排。</p><p>來源：https://www.ucas.com/explore/search/courses<br>核對日期：2026-11-17</p>",
+"group": "db"
+},
+{
+"tab": "tools",
+"region": "美國",
+"title": "CommonApp",
+"chips": [
+"選校庫"
+],
+"desc": "<p><b>Common App 院校搜尋</b></p><p><b>申請平台選校庫</b>｜本科</p><p>查找參與 Common App 的院校及要求；未參與的院校須查其招生官網。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.commonapp.org/explore/"
+},
+"more": "<p><b>中文摘要</b>：查找參與 Common App 的院校及要求；未參與的院校須查其招生官網。</p><p>來源：https://www.commonapp.org/explore/<br>核對日期：2026-11-17</p>",
+"group": "db"
+},
+{
+"tab": "tools",
+"region": "加拿大",
+"title": "EduCanada",
+"chips": [
+"選校庫"
+],
+"desc": "<p><b>EduCanada 課程與費用搜尋</b></p><p><b>政府選校庫</b>｜高等教育</p><p>查院校、課程與費用，再到院校官網查申請方式。其資料庫目前提示部分課程／學費暫停更新，須以校方資料確認。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.educanada.ca/programs-programmes/index.aspx?lang=eng"
+},
+"more": "<p><b>中文摘要</b>：查院校、課程與費用，再到院校官網查申請方式。其資料庫目前提示部分課程／學費暫停更新，須以校方資料確認。</p><p>來源：https://www.educanada.ca/programs-programmes/index.aspx?lang=eng<br>核對日期：2026-11-17</p>",
+"group": "db"
+},
+{
+"tab": "tools",
+"region": "澳洲",
+"title": "澳洲選課",
+"chips": [
+"選校庫"
+],
+"desc": "<p><b>Study Australia 課程搜尋</b></p><p><b>政府選校庫</b>｜各類課程</p><p>搜尋 CRICOS 註冊教育機構的課程；由結果進入校方網站核對入學及申請要求。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.studyaustralia.gov.au/en/plan-your-studies/find-a-course"
+},
+"more": "<p><b>中文摘要</b>：搜尋 CRICOS 註冊教育機構的課程；由結果進入校方網站核對入學及申請要求。</p><p>來源：https://www.studyaustralia.gov.au/en/plan-your-studies/find-a-course<br>核對日期：2026-11-17</p>",
+"group": "db"
+},
+{
+"tab": "tools",
+"region": "德國",
+"title": "DAAD",
+"chips": [
+"選校庫"
+],
+"desc": "<p><b>DAAD 學位課程庫</b></p><p><b>官方選校庫</b>｜本科／碩士及其他</p><p>先查課程與院校，再按校方要求直申或使用指定平台；此資料庫本身不是申請系統。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/"
+},
+"more": "<p><b>中文摘要</b>：先查課程與院校，再按校方要求直申或使用指定平台；此資料庫本身不是申請系統。</p><p>來源：https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/<br>核對日期：2026-11-17</p>",
+"group": "db"
+},
+{
+"tab": "tools",
+"region": "瑞典",
+"title": "瑞典統申",
+"chips": [
+"選校庫"
+],
+"desc": "<p><b>University Admissions</b></p><p><b>官方選校／統一申請</b>｜本科／碩士</p><p>搜尋課程、建立選擇並查看申請輪次、材料和期限；屬統一申請平台。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.universityadmissions.se/intl/start"
+},
+"more": "<p><b>中文摘要</b>：搜尋課程、建立選擇並查看申請輪次、材料和期限；屬統一申請平台。</p><p>來源：https://www.universityadmissions.se/intl/start<br>核對日期：2026-11-17</p>",
+"group": "db"
+},
+{
+"tab": "tools",
+"region": "英國",
+"title": "曼大直申",
+"chips": [
+"直申"
+],
+"desc": "<p><b>曼徹斯特大學 University of Manchester</b></p><p><b>院校直申</b>｜碩士</p><p>由官方碩士招生頁選 How to apply，按所選課程要求進入線上申請。此入口不代表本科也採同一方式。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://www.manchester.ac.uk/study/masters/admissions/"
+},
+"more": "<p><b>中文摘要</b>：由官方碩士招生頁選 How to apply，按所選課程要求進入線上申請。此入口不代表本科也採同一方式。</p><p>來源：https://www.manchester.ac.uk/study/masters/admissions/<br>核對日期：2026-11-17</p>",
+"group": "direct"
+},
+{
+"tab": "tools",
+"region": "美國",
+"title": "亞利桑那",
+"chips": [
+"直申"
+],
+"desc": "<p><b>亞利桑那州立大學 Arizona State University</b></p><p><b>院校直申／Common App</b>｜國際本科新生</p><p>官方提供 ASU 自有申請系統或 Common App；按新生身分與課程要求擇一申請。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://admission.asu.edu/apply/international/first-year"
+},
+"more": "<p><b>中文摘要</b>：官方提供 ASU 自有申請系統或 Common App；按新生身分與課程要求擇一申請。</p><p>來源：https://admission.asu.edu/apply/international/first-year<br>核對日期：2026-11-17</p>",
+"group": "direct"
+},
+{
+"tab": "tools",
+"region": "澳洲",
+"title": "墨大直申",
+"chips": [
+"直申"
+],
+"desc": "<p><b>墨爾本大學 University of Melbourne</b></p><p><b>院校直申</b>｜授課型研究生</p><p>國際授課型研究生由大學線上系統申請；先查看課程頁的入學要求與補充材料。</p>",
+"primary": {
+"label": "官方說明",
+"href": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/applications"
+},
+"more": "<p><b>中文摘要</b>：國際授課型研究生由大學線上系統申請；先查看課程頁的入學要求與補充材料。</p><p>來源：https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/applications<br>核對日期：2026-11-17</p>",
+"group": "direct"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "國家院校",
+"chips": [],
+"desc": "<p>各國院校與課程入口。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/countries/"
+},
+"group": "dir"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "學科規劃",
+"chips": [],
+"desc": "<p>按學科找國家、學校、課程。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/subject-planning/"
+},
+"group": "dir"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "職業規劃",
+"chips": [],
+"desc": "<p>從就業方向倒推專業。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/subject-planning/#curating-career"
+},
+"group": "dir"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "公立中小",
+"chips": [],
+"desc": "<p>海外公立中小學入學。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/public-school-alliance/"
+},
+"group": "dir"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "私立中小",
+"chips": [],
+"desc": "<p>海外私立中小學入學。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/private-school-alliance/"
+},
+"group": "dir"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "入學考試",
+"chips": [],
+"desc": "<p>國際中小學入學考試輔導。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/school-entrance-exams/"
+},
+"group": "dir"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "政府全獎",
+"chips": [],
+"desc": "<p>各國政府全額獎學金。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/government-scholarships/"
+},
+"group": "fee"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "平價留學",
+"chips": [],
+"desc": "<p>低學費國家與其他資助。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/affordable-study-abroad/"
+},
+"group": "fee"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "收費標準",
+"chips": [],
+"desc": "<p>OTC 服務收費。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/application-fees/"
+},
+"group": "fee"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "大學申請",
+"chips": [],
+"desc": "<p>本科與碩士申請。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/university-application-advisory/"
+},
+"group": "apply"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "博士申請",
+"chips": [],
+"desc": "<p>博士申請輔導。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/phd-application-coaching/"
+},
+"group": "apply"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "申請文書",
+"chips": [],
+"desc": "<p>個人陳述與文書。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/personal-statement-support/"
+},
+"group": "apply"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "國際轉學",
+"chips": [],
+"desc": "<p>國際大學轉學。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/international-transfer/"
+},
+"group": "apply"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "港碩申請",
+"chips": [],
+"desc": "<p>香港授課型碩士。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/hong-kong-taught-masters/"
+},
+"group": "apply"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "韓國碩士",
+"chips": [],
+"desc": "<p>韓國碩士申請。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/korea-masters-application/"
+},
+"group": "apply"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "簽證服務",
+"chips": [],
+"desc": "<p>錄取後辦學簽。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/categories/visa/#visa-applications"
+},
+"group": "after"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "海外生活",
+"chips": [],
+"desc": "<p>住宿、接機與家庭服務。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/categories/living/"
+},
+"group": "after"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "美國簽約",
+"chips": [],
+"desc": "<p>美國簽約院校免代辦費。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/us-partner-schools/"
+},
+"group": "after"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "語校聯盟",
+"chips": [],
+"desc": "<p>海外語言學校。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/language-school-alliance/"
+},
+"group": "short"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "寒暑校",
+"chips": [],
+"desc": "<p>寒假、暑假課程與營隊。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/summer-school-alliance/"
+},
+"group": "short"
+},
+{
+"tab": "links",
+"region": "站內專頁",
+"title": "交換申請",
+"chips": [],
+"desc": "<p>交換生申請。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/services/europe-exchange-support/"
+},
+"group": "short"
+},
+{
+"tab": "fee",
+"region": "服務",
+"title": "免費初評",
+"chips": [
+"免費",
+"先定位"
+],
+"desc": "<p>發來學校、專業、成績（註明滿分制）、語言和預算，先免費評估能衝哪些學校，出一份初版選校方向。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/application-fees/"
+},
+"group": "svc"
+},
+{
+"tab": "fee",
+"region": "服務",
+"title": "申請代辦",
+"chips": [
+"簽約免費",
+"先報價"
+],
+"desc": "<p>簽約院校免代辦費；不給佣金的學校五所一包，含文書、翻譯、推薦信，逐課程確認後先報價。學校申請費、簽證費自付。</p>",
+"primary": {
+"label": "查看專頁",
+"href": "/zh/application-fees/"
+},
+"group": "svc"
+}
+],
+"searchPlaceholder": "搜尋國家或關鍵詞",
+"tip": "28fall 現在就可以先出初版選校清單，明年有了成績和語言分再調整。",
+"tipLabel": "提示",
+"footer": "各國申請時間為常見安排，截止日期以各校官網為準。官方選校庫為精選入口，並非完整名單。"
+}
