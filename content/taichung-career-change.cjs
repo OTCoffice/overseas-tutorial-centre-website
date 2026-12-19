@@ -23,7 +23,16 @@ const style = `<style>
 .tw-main output{font-weight:700;color:#74333a}
 .tw-main .tw-block h3{margin:16px 0 4px;font-size:15px}
 .tw-main .tw-block :focus-visible{outline:2px solid #74333a;outline-offset:2px}
-@media(max-width:780px){.tw-main .tw-split{grid-template-columns:minmax(0,1fr)}.tw-main{padding:10px 12px 22px}.tw-main .tw-block{padding:12px}.tw-main .tw-pair{gap:6px}.tw-main #directory .cd-search{min-width:0;width:100%}}
+@media(max-width:780px){.tw-main .tw-split{grid-template-columns:minmax(0,1fr)}.tw-main{padding:10px 12px 22px}.tw-main .tw-block{padding:12px}.tw-main .tw-pair{gap:6px}.tw-main #directory .cd-search{min-width:0;width:220px;max-width:100%}}
+@media(max-width:700px){
+  html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero .band{padding-inline:12px!important}
+  html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero .service-hero-layout{padding-inline:0!important}
+  html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero{background:linear-gradient(90deg,#10263b 94%,#74333a 94% 97%,#ae9340 97% 98%,#10263b 98%)!important}
+  html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero .hero-sub{padding-right:5%}
+}
+@media(max-width:360px){
+  html:root body.professional-page.tw-return:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact{max-width:210px!important}
+}
 </style>`;
 
 function schedule(label,days,minutes,extra) {
@@ -50,7 +59,7 @@ const script = `<script>
     const x=d*8+d*m/60+h, y=e*8+e*n/60+k;
     const fmt=t=>Number(t.toFixed(1));
     const delta=fmt(Math.abs(x-y));
-    out.textContent='甲約 '+fmt(x)+' 小時，乙約 '+fmt(y)+' 小時。'+(delta ? (x>y?'乙':'甲')+' 每月少花約 '+delta+' 小時。':'兩者花的時間相同。');
+    out.textContent='甲約 '+fmt(x)+' 小時，乙約 '+fmt(y)+' 小時。'+(delta ? (x>y?'乙':'甲')+'每月少花約 '+delta+' 小時。':'兩者花的時間相同。');
   }
   box.addEventListener('input',refresh);refresh();
 })();
@@ -67,7 +76,7 @@ module.exports = function render(){
   const cards = a.jobs.map(j=>({
     id:j.id,tab:j.tab,region:j.area+' · '+j.company,title:j.title,
     badge:'至 '+j.end,chips:j.requirements,
-    desc:`<p class="guide-text"><strong>${j.pay} 元</strong>　${j.work}</p>`,
+    desc:`<p class="guide-text"><strong>${j.pay.endsWith(' 起') ? j.pay.slice(0,-2)+' 元起' : j.pay+' 元'}</strong>　${j.work}</p>`,
     primary:{label:'官方說明',href:j.href},
     more:`<p><strong>中文摘要</strong></p><p>${j.detail}</p><p><strong>面試時可以這樣問</strong></p><p>「${j.ask}」</p><p>台灣就業通職缺編號 ${j.code}，刊登至 ${j.end}。${a.updated} 核對，薪資以新台幣按月列示。</p>`
   }));
@@ -104,6 +113,7 @@ module.exports = function render(){
     imageWidth:1200,imageHeight:600,imageAlt:a.name,shareAtBottom:true,
     body:hero+'<main class="tw-main">'+event+dir+extra+'</main>'+script});
   return heroFacts(html,require('./hero-facts.json')[a.path.slice(0,-1)],{plant:3,team:3})
+    .replace(/<span class="hf-count">（(.*?)）<\/span>/g,'<span class="hf-count"> $1</span>')
     .replace('</head>',css+graybar+'<link rel="stylesheet" href="/assets/study-guide.css?v=20261218a">'+style+'</head>')
     .replace('留學申請 · 專業陪跑','留學申請 · 專業代辦');
 };
