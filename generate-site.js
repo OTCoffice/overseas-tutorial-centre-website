@@ -174,6 +174,7 @@ require('./scripts/render-business-phd.cjs');
 require('./scripts/render-operations-research-phd.cjs');
 require('./scripts/render-taiwan-entry-permit.cjs');
 require('./scripts/render-korea-work-visa.cjs');
+require('./scripts/render-korea-offer-comparison.cjs');
 require('./scripts/render-visiting-fellowships.cjs');
 require('./scripts/render-italy-media-masters.cjs');
 require('./scripts/render-art-masters-uk-hk.cjs');
