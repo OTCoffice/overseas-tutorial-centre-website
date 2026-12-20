@@ -4,26 +4,36 @@ const {government}=require('./language-school-government.cjs');
 const C=require('./korea-language-courses.json');
 const tabOf=r=>/首爾/.test(r)?'seoul':/京畿|仁川/.test(r)?'capital':/釜山/.test(r)?'busan':'regional';
 const a={path:'/zh/language-school-alliance/south-korea/',name:'韓國語校',titleZh:'韓國語言學校｜學校目錄・申請代辦｜海外督導 OTC',
- summaryZh:`按地區比較韓國${g.schools.length}筆大學語學院與語言學校資料。附官方網站、中文介紹、申請流程及代辦收費說明：簽約語學堂免代辦費，未簽約的只收少量代辦費。`,
- shareImageZh:'/assets/social/south-korea-language-schools-share-20261211.png',socialImageVersion:'v=20261211-us-style',socialImageWidth:1200,socialImageHeight:600,
+ summaryZh:`按地區比較韓國 ${g.schools.length} 筆語學堂與校區資料、學費及開課日。附高麗大學韓國語中心海外碩士學歷認證、海牙認證與 D-4-1 簽證文件說明。`,
+ shareImageZh:'/assets/social/south-korea-language-schools-share-20261211.png',socialImageVersion:'v=20261211-us-style',socialImageWidth:1200,socialImageHeight:600,socialImageSource:'share-only',
  programmes:g.schools.map((s,i)=>{const c=C[s.url];const facts=c?[['上課時間',c.time],['費用',c.fee],['簽證',c.visa]].filter(x=>x[1]).map(([h,t])=>h+'：'+t).join('；')+'。':'';
   let fee=c&&c.fee?c.fee.replace(/^費用：/,'').split('；')[0].replace(/學費\s*/g,''):'';if(!fee||/未列/.test(fee))fee='以官網為準';
   return {fee,id:'ks-'+(i+1),subject:tabOf(s.region),status:'check',region:s.city,badge:s.type==='語言學校'?'語言學校':'大學附設',code:s.nameZh||s.name,title:s.nameZh?s.name:'',
-  duration:s.region,intro:s.summary.split('。')[0]+'。',background:s.type,language:(c&&c.term)||'程度按分班測試',deadline:(c&&c.intake)||'開課日、週數與截止按官方當期公告',url:s.url,
+  duration:s.region,intro:c?.intro||s.summary.split('。')[0]+'。',background:s.type,language:(c&&c.term)||'程度按分班測試',deadline:(c&&c.intake)||'開課日、週數與截止按官方當期公告',url:c?.guide?c.src:s.url,guide:c?.guide,
   details:[c?['官方課程資料',facts]:['官方課程資料','學期、上課時間與學費未在官網公開頁核到，以校方當期招生公告為準。'],['申請前確認','名額、宿舍、分班及 D-4 簽證材料按校方當期公告核對；語學堂錄取不等於簽證核准。']],
-  sources:[...(c?[['課程／學費官方頁',c.src]]:[]),['學校官方網站',s.url]],checked:c?'2026-11-29':s.checkedAt};}),
+  sources:[...(c?.guide?.sources||(c?[['課程／學費官方頁',c.src]]:[])),['學校官方網站',s.url]],checked:c?.checked||(c?'2026-11-29':s.checkedAt)};}),
  guide:[]};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+const notes=guide=>guide.sections.map(([title,body])=>`<div><h4>${esc(title)}</h4><p>${esc(body)}</p></div>`).join('');
+const schoolGuide=({guide:g,checked,id})=>`
+<details class="school-guide" id="${g.id}" data-school="${id}">
+<summary>${esc(g.title)}</summary>
+<div class="kg-body">
+<div class="kg-notes">${notes(g)}</div>
+<p class="kg-example"><b>詢問範例 · <a href="mailto:korean@korea.ac.kr">korean@korea.ac.kr</a></b>「${esc(g.example)}」</p>
+<p class="kg-date">${esc(g.deadline)}</p>
+<div class="kg-sources"><span>核對 ${checked}</span>${g.sources.map(([t,u])=>link(u,t)).join('')}<a href="#${id}">查看課程與學費 ↓</a></div>
+</div></details>`;
 const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-status="${p.status}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${esc(p.badge)}</span></div>
 <h3>${esc(p.code)}${p.title?` <span>${esc(p.title)}</span>`:''}</h3>
 <div class="cd-chips"><span>${esc(p.duration)}</span><span>核對 ${esc(p.checked)}</span></div>
-<p class="cd-desc">${esc(p.intro)}</p>
+<p class="cd-desc">${esc(p.intro)}${p.guide?` <a href="#${p.guide.id}">學歷認證及詢問範例</a>`:''}</p>
 <dl class="em-facts"><div><dt>類別</dt><dd>${esc(p.background)}</dd></div><div><dt>課程</dt><dd>${esc(p.language)}</dd></div></dl>
 <p class="em-fee"><b>學費</b> ${esc(p.fee)}</p>
 <p class="em-deadline"><b>開課</b> ${esc(p.deadline)}</p>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 學校資料</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${esc(p.checked)}。以下為學校官方資料的中文摘要，非官方譯文；當期課程以校方公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要 · 學校資料</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}${p.guide?notes(p.guide):''}<p class="cd-source">核對：${esc(p.checked)}。${p.guide?'依官方資料整理，當期課程以校方公告為準。':'以下為學校官方資料的中文摘要，非官方譯文；當期課程以校方公告為準。'}</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
 <div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a></div>
 </article>`;
 const guides=[['申請流程','<ol><li>提供學習目標、開課月份、週數、韓語程度與預算。</li><li>比較課程、確認名額、完整報價及取消條款。</li><li>按校方程序準備及遞交申請。</li><li>確認入學，準備 D-4 簽證材料與行前安排。</li></ol>'],
@@ -35,9 +45,10 @@ const render=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'korea-
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 語校聯盟</p><h1>${a.name}<span>大學語學院 · 城市與校區</span></h1></div><a class="em-catalogue" href="https://www.studyinkorea.go.kr/in/plan/schoolType.do?tab=korean-language-institute" target="_blank" rel="noopener">官方目錄 ↗</a></header>
 <p class="em-intro">按城市比較大學附設語學院與語言學校；先查官方課程，再確認名額與費用。</p>
-<div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="seoul" aria-pressed="false">首爾</button><button type="button" data-subject="capital" aria-pressed="false">京仁</button><button type="button" data-subject="busan" aria-pressed="false">釜山</button><button type="button" data-subject="regional" aria-pressed="false">地方</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="學校、城市、校區"></div>
+<div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="seoul" aria-pressed="false">首爾</button><button type="button" data-subject="capital" aria-pressed="false">京仁</button><button type="button" data-subject="busan" aria-pressed="false">釜山</button><button type="button" data-subject="regional" aria-pressed="false">地方</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="學校、城市、校區或簽證"></div>
 <div class="em-refine"><select id="em-fund" aria-label="資助類型" hidden><option value="all">全部</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
 <p class="em-tip"><strong>想讀完語學堂再升學？</strong>插班或本科另看 <a href="/zh/services/korea-transfer-application/">韓國插班</a>；語學堂錄取不等於學位錄取。</p>
+${a.programmes.filter(p=>p.guide).map(schoolGuide).join('')}
 <div class="em-count"><h2>學校目錄</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 筆學校／校區</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
 <p class="em-checked">名單擴充：${esc(g.updatedAt)} · 按政府目錄及校方資料整理，不代表當期仍有名額。完整名單見 <a href="https://www.studyinkorea.go.kr/in/plan/schoolType.do?tab=korean-language-institute" target="_blank" rel="noopener">Study in Korea</a>。</p>
@@ -55,8 +66,48 @@ const render=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'korea-
 @media(max-width:900px){.em-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.em-controls{flex-wrap:wrap}#em-search{flex:0 1 220px}}
 @media(max-width:600px){.korea-language-page .em-directory{padding:16px 12px 24px}.em-heading{gap:8px;padding-left:9px}.em-heading h1{font-size:21px}.em-heading h1 span{font-size:10px}.em-catalogue{font-size:10px;white-space:normal;max-width:65px}.em-intro{font-size:11px}.em-controls{gap:8px;padding-top:9px}.em-tabs{width:100%;gap:4px}.em-tabs button{padding:6px 9px;font-size:11px}#em-search{width:220px;max-width:100%;min-width:0;flex:0 1 220px;margin-left:0;font-size:12px}#em-search:focus{font-size:16px}.em-refine{flex-wrap:wrap;gap:4px}.em-refine select,.em-refine button{font-size:11px;padding:6px}.em-grid,.em-guide-body{grid-template-columns:1fr}.korea-language-page .cd .cd-btns .cd-p,.korea-language-page .cd .cd-btns .cdx-btn{min-height:40px}.korea-language-page .site-header .nav{padding-top:8px;padding-bottom:8px;gap:8px}.korea-language-page .site-header .brand small{display:none}.korea-language-page .site-header .brand-mark{width:30px;height:30px}.korea-language-page .site-header .nav-links{gap:2px}.korea-language-page .site-header .nav-links a{font-size:11px;padding:5px 6px}}
 .korea-language-page .cd .cd-btns{overflow:hidden}.korea-language-page .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff}.korea-language-page .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
+.korea-language-page .school-guide{scroll-margin-top:86px;border:1px solid #d9d6ca;border-left:3px solid #aa8c42;border-radius:5px;background:#fffdf8;margin:10px 0 12px;overflow-wrap:anywhere}
+.korea-language-page .school-guide summary{padding:9px 12px;cursor:pointer;font:700 14px/1.55 "Noto Serif TC","Noto Serif CJK TC",serif;color:#203452}
+.korea-language-page .school-guide[open] summary{border-bottom:1px solid #e5dfd0;background:#f8f4ea}
+.korea-language-page .kg-body{padding:14px;font-size:13px;line-height:1.7}
+.korea-language-page .kg-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 26px}
+.korea-language-page .kg-notes h4{margin:0 0 3px;font-size:14px;color:#783938}
+.korea-language-page .kg-notes p{margin:0}
+.korea-language-page .kg-example{margin:14px 0 9px;padding:10px 12px;border-radius:4px;background:#edf2ee;color:#253d34}
+.korea-language-page .kg-example b{display:block;margin-bottom:4px}
+.korea-language-page .kg-date{margin:0 0 10px}
+.korea-language-page .kg-sources{display:flex;align-items:baseline;gap:4px 15px;flex-wrap:wrap;padding-top:8px;border-top:1px solid #e5dfd0;font-size:12px;color:#525f6c}
+.korea-language-page :is(.school-guide,.cd-desc) a{text-decoration:underline;text-underline-offset:3px;color:#753136}
+html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero a:focus-visible{outline:2px solid #ffdc83!important;outline-offset:2px}
+@media(max-width:760px){
+ .korea-language-page .kg-notes{grid-template-columns:minmax(0,1fr)}
+ .korea-language-page .kg-body{padding:12px}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero .oah-in.has-facts{padding:15px 12px!important;gap:9px!important;grid-template-columns:minmax(0,1fr)!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero h1{font:700 22px/1.35 "Noto Serif TC","Noto Serif CJK TC",serif!important;margin:4px 0!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero :is(p,.oah-actions a,.oah-links a,#hero-facts>a,#hero-facts>a *),body.korea-language-page #directory .cd-desc{font:400 12px/1.65 Arial,"Noto Sans TC",sans-serif!important;letter-spacing:normal!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero p{margin:0!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero :is(.oah-actions,#hero-facts.hf-compact){display:flex!important;flex-wrap:wrap!important;gap:5px!important;justify-content:flex-start!important;margin:0!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero .oah-actions{margin:8px 0 5px!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero :is(.oah-actions,#hero-facts.hf-compact)>a{box-sizing:border-box!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;min-width:0!important;width:max-content!important;min-height:0!important;height:22px!important;white-space:nowrap!important;padding:0 4px!important;gap:0!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts.hf-compact>a::before{top:calc(50% - 5.5px)!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts .hf-value{display:inline!important;margin:0!important;white-space:nowrap!important}
+ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts :is(.hf-note,.hf-more){display:none!important}
+}
 </style>
-<script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
+<script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const guides=[...r.querySelectorAll('.school-guide')];
+const searchable=new Map(cards.map(c=>[c,(c.innerText+' '+(guides.find(n=>n.dataset.school===c.id)?.textContent||'')).toLowerCase()]));
+function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});guides.forEach(g=>g.hidden=document.getElementById(g.dataset.school).hidden);r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});
+function reveal(){
+  const target=document.getElementById(location.hash.slice(1));
+  if(!target||!r.contains(target))return;
+  if(target.hidden)r.querySelector('#em-reset').click();
+  const details=target.closest('details');
+  if(details)details.open=true;
+  target.scrollIntoView();
+}
+addEventListener('hashchange',reveal);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)reveal()}));
+reveal();})();</script>
 <script src="/assets/cd-detail.js?v=20261130b" defer></script>`});
 
 module.exports=()=>{const file=require('path').join(__dirname,'..',a.path,'index.html');require('fs').writeFileSync(file,render().replace(/[ \t]+$/gm,''));return [{type:'Page',title:a.titleZh,url:a.path,desc:a.summaryZh}];};

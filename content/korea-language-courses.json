@@ -22,9 +22,31 @@
   "src": "https://lei.snu.ac.kr/mobile/en/klec/regular/regular.jsp"
  },
  "https://klc.korea.ac.kr/klckor/index.do": {
-  "term": "10 週（50 個上課日）",
+  "term": "正規課程每學期 10 週，共 200 小時",
+  "intro": "申請 D-4-1 的海外碩士畢業生，請先核對最終學歷的認證要求。",
+  "intake": "2027 春季 3 月 18 日開課，D-4 申請文件須於 1 月 8 日前送達（含當日）",
   "fee": "學費 1,800,000 韓元／學期；報名費 120,000（不退），教材另購",
-  "src": "https://klc.korea.ac.kr/klckor/course/regular_guide.do"
+  "src": "https://klcchn.korea.ac.kr/klcchn/course/regular_guide.do",
+  "checked": "2026-12-20",
+  "guide": {
+   "id": "ku-d4",
+   "title": "高麗大學語學堂｜海外碩士與 D-4-1 學歷認證",
+   "sections": [
+    ["已取得海外碩士學位", "高麗大學韓國語中心要求最終畢業學校的學歷證明。中國籍申請人在海外取得碩士學位，校方未列明可只交內地本科的學信網資料代替碩士認證。讀碩士的時間應如實填為就學，虛報經歷可能導致入學資格被取消。"],
+    ["海牙認證與畢業證", "先按頒證國確認海牙認證（Apostille）的辦法。非公約國或有特殊情況，先向中心確認領事認證的適用範圍和可用文件。中國籍清單要求畢業證交副本，請保留畢業證正本。校方建議學歷認證文件備兩份，另一份留作遞簽之用。"],
+    ["碩士在讀或等待授位", "把本科畢業日期、碩士修讀起訖及預計授位日期列清楚。先問校方能否以本科學歷文件配合在讀或修畢證明申請，待授位後補認證。取得書面答覆再安排寄件。"],
+    ["D-4-1 簽證", "簽證申請表會問已完成的最高學歷。韓國政府的 D-4 清單列有在學證明或最高學歷證明。學校收件後，簽證仍由韓國駐外使領館審核。請向受理遞簽的使領館確認文件及認證要求，兩邊的就學經歷須一致。"]
+   ],
+   "example": "我在中國內地取得學士學位，已於［年月］在［國家］取得碩士學位，擬申請［學期］正規課程及 D-4-1。請問應為學位證還是畢業證明辦認證？如校方只發一份正本，能否用公證副本辦理認證？",
+   "deadline": "以 2027 春季為例，申請 D-4 的學生最遲須在 1 月 8 日讓中心收到指定申請文件原件。1 月 22 日是一般截止日，切勿等到當天才寄件。",
+   "sources": [
+    ["高麗大學註冊指南（中國籍清單第 4、7 項）", "https://klcchn.korea.ac.kr/klcchn/course/regular_guide.do"],
+    ["春季收件日期", "https://klcchn.korea.ac.kr/klcchn/course/2025_online_application_cn.do"],
+    ["校方簽證說明", "https://klcchn.korea.ac.kr/klcchn/course/regular_visa.do"],
+    ["韓國政府 D-4 清單", "https://www.studyinkorea.go.kr/en/plan/visaAndStay.do"],
+    ["簽證表第 6.1 欄（樣本）", "https://shanghai.mofa.go.kr/upload/cntnts/cn-guangzhou-zh/visa_gw.pdf#page=2"]
+   ]
+  }
  },
  "https://myr.ewha.ac.kr/elc_en/intensive/curriculum.do": {
   "term": "集中課程",
