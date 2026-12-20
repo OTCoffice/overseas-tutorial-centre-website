@@ -1409,11 +1409,11 @@
   {
    "id": "six",
    "code": "6 月",
-   "title": "僱主限制",
+   "title": "西澳州提名與僱主限制",
    "region": "全部",
    "badge": "官方",
-   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation",
-   "intro": "同一僱主一般最多做 6 個月（簽證條件 8547）。",
+   "url": "https://migration.wa.gov.au/our-services-support/state-nominated-migration-program",
+   "intro": "WHV 同一僱主通常最多工作 6 個月。西澳一般通道 190 的合約期限另由遞交州提名申請日起計。",
    "subject": "tax",
    "fund": "all",
    "status": "all",
@@ -1426,6 +1426,18 @@
    "deadline": "—",
    "details": [
     [
+     "西澳一般通道（2026–27）",
+     "WASMOL Schedule 1 和 2 的 491 申請人毋須提供這項僱用合約。190 通常要求西澳境內提名職業或密切相關職業的合約，自遞交州提名申請起至少涵蓋六個月。按西澳職業清單列為建築業並循該職業獲邀者，可豁免合約。職業評估、工作經驗及各分支要求仍要逐項核對。"
+    ],
+    [
+     "兩份兼職怎麼算",
+     "例如兩份符合職業和期限要求的兼職合約，平均每週 20 小時加 15 小時，可合計達到 35 小時。Casual 合約不計。已經在職也要查看合約餘期。尚未開工的境內申請人，開工日須在遞交州提名申請後三個月內。"
+    ],
+    [
+     "WHV 的六個月從哪天算",
+     "例如已在同一僱主工作兩個月，即使新合約尚有六個月，未獲豁免或許可時，8547 一般只餘約四個月。核對工作地點、行業及實際到職日，再核對簽證效期。"
+    ],
+    [
      "同一僱主",
      "8547 適用於全職、兼職及臨時工作。同一僱主一般最多工作六個月，按開始工作的日期計算。"
     ],
@@ -1435,6 +1447,10 @@
     ]
    ],
    "sources": [
+    [
+     "西澳政府｜州提名一般通道 Schedule 1 及 2",
+     "https://migration.wa.gov.au/our-services-support/state-nominated-migration-program"
+    ],
     [
      "內政部｜8547 豁免",
      "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation"
@@ -1470,7 +1486,7 @@
       ]
      ]
     ],
-    "hl": "先核對豁免範圍，再決定是否申請延長。"
+    "hl": "一般通道 491 免合約。190 可合併兩份合規兼職，平均每週至少 35 小時。"
    },
    "checked": "2026-12-20"
   },
