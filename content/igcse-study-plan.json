@@ -1,0 +1,135 @@
+{
+  "slug": "igcse-study-plan",
+  "name": "IGCSE 五科備考與升學",
+  "label": "IGCSE 五科備考與升學",
+  "path": "/zh/services/igcse-study-plan/",
+  "titleZh": "IGCSE 五科備考｜歷屆試題、溫習表、Pre-A Level 與 OTHM 大一銜接｜海外督導 OTC",
+  "summaryZh": "準備六月考試，先找對試卷，再用五天把每科練兩次。附 Cambridge、Pearson 歷屆試題及 Pre-A Level、OTHM Level 3 升學條件。",
+  "head": "IGCSE 五科備考\n與升學選擇",
+  "en": "IGCSE Revision & Pathways",
+  "items": [
+    "官方試題與評分",
+    "五科溫習時間表",
+    "兩種升學選擇"
+  ],
+  "shareImageZh": "/assets/social/igcse-study-plan-share-20261220.png",
+  "socialImageVersion": "v=20261220-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-20",
+  "cards": [
+    [
+      "cambridge",
+      "exam",
+      "Cambridge International",
+      "劍橋 IGCSE 歷屆試題",
+      "考試局",
+      [
+        "科目代碼",
+        "Past papers"
+      ],
+      "在科目表找到報考代碼，點入 Past papers。下載同一考季、同一卷號的 Question Paper 和 Mark Scheme。",
+      "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-upper-secondary/cambridge-igcse/subjects/",
+      "劍橋公開部分歷屆卷、樣卷和評分標準。若課綱曾改版，先看應考年份的 syllabus 和 specimen paper，再請老師挑仍適用的舊題。"
+    ],
+    [
+      "pearson",
+      "exam",
+      "Pearson Edexcel",
+      "International GCSE 試題",
+      "考試局",
+      [
+        "International GCSE",
+        "Mark Scheme"
+      ],
+      "先選 International GCSE，再按科目和考季配對試題與評分標準。鎖住的近期試卷可改用較早公開卷。",
+      "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html",
+      "確認試卷封面上的資格、科目代碼、組別和卷號都對得上。Pearson 的部分近期試卷限教師查閱，公開卷足夠做第一輪診斷。"
+    ],
+    [
+      "maths",
+      "exam",
+      "Cambridge International",
+      "數學卷號示範",
+      "示範",
+      [
+        "Mathematics 0580",
+        "卷號配對"
+      ],
+      "只適用報考 0580 的同學。先查校方安排的組別，在同一考季找相同卷號的試題和評分標準。",
+      "https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-mathematics-0580/past-papers/",
+      "假設錯在百分比變化，把原值圈起來，再寫出變化量除以原值的算式。隔兩天用另一題測試能否自己找出分母。這是 OTC 示範，沒有假設你選了數學。"
+    ],
+    [
+      "cats",
+      "bridge",
+      "CATS Cambridge",
+      "Pre-A Level 入學",
+      "英國",
+      [
+        "15 歲起",
+        "9 月入讀 3 學期"
+      ],
+      "校方列明須受過至少九年學校教育、在校紀錄良好，英語要求 IELTS 4.0 或以上。先請校方評估現有成績。",
+      "https://www.catscambridge.com/curriculum/pre-a-level/",
+      "九月入讀三學期，一月入讀兩學期。先確認所選 A Level 科目要求、英語及數學評核和外部考試安排。達到入讀準備班的要求後，仍要另看升讀條件。"
+    ],
+    [
+      "standrews",
+      "bridge",
+      "St Andrew’s College Cambridge",
+      "Pre-A Level 升班條件",
+      "英國",
+      [
+        "英語及數學",
+        "校內學分"
+      ],
+      "校方列出的升讀學分為數學 70、英語 60、方向科目 60。這些是校內累積學分，與試卷百分比不同。",
+      "https://www.standrewscambridge.co.uk/academic/subjects/pre-a-level/",
+      "九月入讀三學期，英語要求 IELTS 4.0，一月兩學期為 4.5。校方的入學資料與問答對最低年齡說明有差異，未滿 16 歲請先書面確認。升讀指定科目還要看校方評核。"
+    ],
+    [
+      "othm",
+      "degree",
+      "OTHM Qualifications",
+      "商科 Level 3 文憑",
+      "英國",
+      [
+        "16 歲起",
+        "60 學分"
+      ],
+      "OTHM Level 3 Diploma in Business Studies（603/2171/4）。教學中心須先評估學生能否應付學習與考核。",
+      "https://othm.org.uk/docs/qualifications/othm-level-3-diploma-in-business-studies/specification_files/othm_l3_dip_bs_spec_2025docx_2025-05-20_16-29.pdf#page=5",
+      "資格規格列明四個必修和兩個選修單元。OTHM 未統一指定前置學歷，各中心仍須審核能力與英語條件。完成後才可按銜接安排申請相關學士課程一年級。"
+    ],
+    [
+      "progress",
+      "degree",
+      "OTHM Qualifications",
+      "大學銜接名單",
+      "升學表",
+      [
+        "Year 1",
+        "逐課程核對"
+      ],
+      "在 University Progressions 找 Bangor University，核對文憑全名及 BSc Business Management 對應的入學年級。",
+      "https://othm.org.uk/university-progression",
+      "銜接名單按文憑和大學課程列出，並註明大學仍會個別審核。先確認申請年度、最低年齡、英文和數學資格，再決定報讀哪張文憑。"
+    ],
+    [
+      "bangor",
+      "degree",
+      "Bangor University",
+      "班戈大學商業管理",
+      "本科例子",
+      [
+        "BSc (Hons)",
+        "一年級申請"
+      ],
+      "班戈大學設有 Business Management 本科。指定文憑與大一的配對依據來自 OTHM 升學表，錄取由大學決定。",
+      "https://www.bangor.ac.uk/business-management",
+      "可把文憑全名和編號寄給招生處，詢問目標入學年是否可直接申請 Year 1，另需哪些英文、數學及中學成績。若入學時未滿 18 歲，一併確認年齡、監護和住宿條件。"
+    ]
+  ]
+}
