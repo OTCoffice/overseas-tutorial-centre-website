@@ -73,7 +73,43 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
 @media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
 </style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
-</head>
+<style id="sh-portfolio-css">
+#sheridan{scroll-margin-top:86px;max-width:1120px;margin:12px auto 18px;padding:0 20px;color:#1b263d}
+#sheridan h2{margin:0 0 6px;padding-left:10px;border-left:4px solid #74333a;font-size:20px}
+#sheridan .sh-source{color:#665944;font-size:12px;margin:0 0 10px}
+#sheridan .sh-case{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;align-items:center;border:1px solid #ded3c4;background:#fff;border-radius:6px;padding:12px}
+#sheridan figure{padding:0;margin:0;max-width:none}
+#sheridan svg{display:block;width:100%;height:auto}
+#sheridan figcaption{display:grid;grid-template-columns:repeat(3,1fr);margin:6px 0 0;color:#74333a;text-align:center;font-weight:700;font-size:12px}
+#sheridan h3{font-size:16px;color:#142033;margin:0 0 4px;line-height:1.4}
+#sheridan p{margin:0;font-size:14px;line-height:1.65}
+#sheridan .sh-programs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:10px 0}
+#sheridan .sh-item{background:#fdfbf7;display:flex;flex-direction:column;padding:12px;border-radius:6px;border:1px solid #e4dcc8}
+#sheridan .sh-item h3 span{font-family:Georgia,serif;color:#765527;font-size:14px}
+#sheridan .sh-item>p{margin-bottom:10px}
+#sheridan .sh-more{position:relative;margin-top:auto}
+#sheridan .sh-more a,#sheridan .sh-more summary{font:inherit;font-size:12px;font-weight:600;line-height:1.3;box-sizing:border-box;white-space:nowrap;display:flex;justify-content:center;align-items:center;width:50%;height:36px;min-height:36px;padding:0;border:1px solid #c8ced6;cursor:pointer;list-style:none;text-decoration:none}
+#sheridan .sh-more a{position:absolute;left:0;top:0;background:#e1e4e8;color:#364152;border-radius:5px 0 0 5px}
+#sheridan .sh-more a:hover{background:#d5dae0}
+#sheridan .sh-more summary{background:#4b5563;color:white;border-left:0;margin-left:50%;border-radius:0 5px 5px 0}
+#sheridan .sh-more summary::-webkit-details-marker{display:none}
+#sheridan .sh-more summary:hover{background:#374151}
+#sheridan .sh-more summary::after{content:"＋";margin-left:5px}
+#sheridan .sh-more details[open] summary::after{content:"−"}
+#sheridan details{margin:0;border:0;padding:0;background:transparent;box-shadow:none}
+#sheridan details p{font-size:13px;margin-top:8px}
+#sheridan a:focus-visible,#sheridan summary:focus-visible{outline:3px solid #b88a3b;outline-offset:1px}
+@media(max-width:960px){#sheridan .sh-case{grid-template-columns:1fr;gap:10px}#sheridan .sh-programs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){#sheridan{padding:0 12px}#sheridan h2{font-size:17px}#sheridan h3{font-size:15px}#sheridan .sh-case,#sheridan .sh-item{padding:10px}#sheridan .sh-programs{grid-template-columns:1fr;gap:8px}
+html:root body:is(body,#otc-compact-layout) .services-hero .service-hero-layout>div :is(p,h2,.eyebrow,.btn),html:root body:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact>a :is(.hf-value,.hf-count),html:root body:is(body,#otc-compact-layout) #sheridan p,html:root body:is(body,#otc-compact-layout) .cd .cd-card .cd-desc p.ap-hl{font-family:"Noto Sans TC",sans-serif!important;font-size:12px!important;font-weight:400!important;line-height:1.5!important;letter-spacing:0!important}
+html:root body:is(body,#otc-compact-layout) .services-hero .service-hero-layout h1{font:700 22px/1.28 "Noto Serif TC","Noto Serif CJK TC",serif!important}
+html:root body:is(body,#otc-compact-layout) .services-hero .service-hero-layout .actions,html:root body:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact:has(>a:nth-child(5)){display:flex!important;flex-flow:row wrap!important;gap:4px!important;align-items:center!important;justify-content:flex-start!important}
+html:root body:is(body,#otc-compact-layout) .services-hero .service-hero-layout .actions a.btn,html:root body:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact:has(>a:nth-child(5))>a{display:inline-flex!important;box-sizing:border-box!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important;white-space:nowrap!important;width:max-content!important;min-width:0!important;height:22px!important;min-height:22px!important;max-height:22px!important;padding:0 5px!important;margin:0!important;gap:0!important}
+html:root body:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact>a :is(.hf-value,.hf-count){display:inline!important;margin:0!important;padding:0!important}
+html:root body:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact>a :is(.hf-note,.hf-more),html:root body:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact>a::before{display:none!important}
+html:root body:is(body,#otc-compact-layout) .cd .cd-bar .cd-search{min-width:0!important}
+}
+</style></head>
 <body class="professional-page">
 
     <header class="site-header">
@@ -100,7 +136,29 @@ html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-chil
 
 
   <style>.professional-page .services-hero h1{font-size:36px}.professional-page .services-hero h2{font-size:20px}.professional-page .service-hero-panel a{min-height:95px}.professional-page .consolidated-page{max-width:1120px;margin:auto;padding:24px;line-height:1.85;font-size:16px}.professional-page .consolidated-page section{padding:24px 0;border-bottom:1px solid #d8d6cc;scroll-margin-top:110px}.professional-page .consolidated-page h2{font-size:25px;color:#19394d;border-top:3px solid #b7892c;padding-top:12px}.professional-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 32px}.professional-columns h3{font-size:19px;color:#19394d}.professional-columns small{color:#b7892c}.professional-page figure{margin:28px 0;max-width:560px}.professional-page figure img{width:100%;height:auto}.professional-page figcaption{font-size:14px}.professional-page li{padding-bottom:10px}@media(max-width:700px){.professional-columns{grid-template-columns:1fr;gap:0}.professional-page .services-hero h1{font-size:29px}.professional-page .consolidated-page{padding:20px 16px}.professional-page .service-hero-panel,.professional-page .service-review-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}</style><section class="page-hero services-hero" data-share-image="/assets/social/art-portfolio-coaching-share-20261209.png?v=20261209-us-style" data-share-width="1200" data-share-height="600" aria-label="作品輔導"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外督導</div><h1>作品輔導</h1><h2>選題・視覺表達・作品集編排・總審</h2><p class="hero-sub">藝術與設計作品集輔導：不知道怎樣把想法做成畫面？從拆關鍵詞、情緒板、縮圖草稿、媒材實驗到過程頁，八大門類導師逐輪回饋，整本總審並按各校分版本。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%E4%BD%9C%E5%93%81%E8%BC%94%E5%B0%8E%E3%80%82%0A%E7%9B%AE%E5%89%8D%E9%9C%80%E6%B1%82%EF%BC%9A%0A%E7%9B%AE%E6%A8%99%E6%88%96%E5%8F%83%E8%80%83%E9%80%A3%E7%B5%90%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E5%AE%8C%E6%88%90%E6%99%82%E9%96%93%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/services/" title="返回上級：服務總台">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"><a href="#directory" data-cd-tab="路線總覽"><strong class="hf-value">路線總覽<span class="hf-count">（3 項）</span></strong><span class="hf-note">五步：評估到整本總審</span><span class="hf-more">看 3 項 →</span></a><a href="#directory" data-cd-tab="視覺表達"><strong class="hf-value">視覺表達<span class="hf-count">（8 項）</span></strong><span class="hf-note">想法變畫面的八個方法</span><span class="hf-more">看 8 項 →</span></a><a href="#directory" data-cd-tab="八大門類"><strong class="hf-value">八大門類<span class="hf-count">（8 項）</span></strong><span class="hf-note">插畫、平面到攝影影像</span><span class="hf-more">看 8 項 →</span></a><a href="#directory" data-cd-tab="申請階段"><strong class="hf-value">申請階段<span class="hf-count">（3 項）</span></strong><span class="hf-note">預科本科、碩士、交換</span><span class="hf-more">看 3 項 →</span></a><a href="#directory" data-cd-tab="院校要求"><strong class="hf-value">院校要求<span class="hf-count">（4 項）</span></strong><span class="hf-note">按官網當年要求核對</span><span class="hf-more">看 4 項 →</span></a><a href="#directory" data-cd-tab="導師安排"><strong class="hf-value">導師安排<span class="hf-count">（5 項）</span></strong><span class="hf-note">開始前書面列明</span><span class="hf-more">看 5 項 →</span></a><a href="#directory" data-cd-tab="服務費用"><strong class="hf-value">服務費用<span class="hf-count">（2 項）</span></strong><span class="hf-note">免費評估・整套書面報價</span><span class="hf-more">看 2 項 →</span></a><a href="#directory" data-cd-tab="常見問題"><strong class="hf-value">常見問題<span class="hf-count">（5 項）</span></strong><span class="hf-note">沒作品、只做總審等</span><span class="hf-more">看 5 項 →</span></a></aside></div></div></section><main class="consolidated-page"><nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 作品輔導</nav>
- <section class="cv-intro"><h2>先看定位</h2><p>很多學生不是不會畫，而是不知道怎樣把一個想法變成畫面。這頁先教方法：拆關鍵詞、做情緒板、出門速寫、畫縮圖小稿、試不同媒材、定視覺規則、做過程頁；再按插畫、平面、產品、動畫、服裝、空間、純藝術、攝影八大門類安排導師逐輪回饋，最後整本總審、逐校分版本。作品由你自己完成，我們不代畫。</p></section><style>
+ <section class="cv-intro"><h2>先看定位</h2><p>很多學生不是不會畫，而是不知道怎樣把一個想法變成畫面。這頁先教方法：拆關鍵詞、做情緒板、出門速寫、畫縮圖小稿、試不同媒材、定視覺規則、做過程頁；再按插畫、平面、產品、動畫、服裝、空間、純藝術、攝影八大門類安排導師逐輪回饋，最後整本總審、逐校分版本。作品由你自己完成，我們不代畫。</p></section><section id="sheridan" aria-labelledby="sh-heading">
+<h2 id="sh-heading">謝爾丹學院 Sheridan College｜作品集</h2>
+<p class="sh-source">加拿大學士班 · 動畫與插畫 2027–28 參考指南 · 核對日期 2026-12-20</p>
+<div class="sh-case">
+<figure><svg viewBox="0 0 660 148" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三幅構圖示意。左圖觀察傘骨，中圖雨傘與站牌重疊，右圖錯開兩者，讓傘面傾斜表達風向。">
+<defs>
+ <g id="sh-umbrella" stroke="#263D51" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -4V88q0 18-13 13-5-2-5-8"/><path d="M-65 45 Q-58 2 0 0 Q52 -2 65 45 Q43 33 29 45 Q0 32 -28 45 Q-47 34 -65 45Z" fill="currentColor"/><path d="M-28 45Q-25 9 0 0Q26 11 29 45M0 0V39"/></g>
+ <g id="sh-stop" stroke="#354E64" stroke-width="2"><path d="M0 0V92"/><rect x="-13" y="0" width="26" height="34" rx="3" fill="#f7f1df"/><path d="M-8 16H8M-8 21H8M-8 26H3"/><path d="M-9 8H9" stroke-width="6" stroke="#a44c3a"/></g>
+ <g id="sh-rain" fill="none" stroke="#678299" stroke-width="1.4" opacity=".7"><path d="M20 20l-5 9M42 12l-7 12M33 42l-8 12M123 16l-5 9M117 35l-7 12M82 11l-9 15M163 12l-5 8M190 13l-11 18M197 47l-8 12M168 47l-14 22M179 85l-7 10M200 91l-10 14M32 84l-7 13M59 96l-7 10M134 84l-8 13M95 82l-5 9"/><path d="M13 116H198M20 122h66M93 127h37M150 122h40M44 132h33"/></g>
+</defs>
+<rect width="212" height="148" rx="3" fill="#f6f2e9"/><g stroke="#b5ac9a" fill="none" stroke-dasharray="4 4"><ellipse cx="105" cy="66" rx="85" ry="22"/><path d="M13 64H201M106 11V139M47 17L164 91M58 95L143 18"/></g><use href="#sh-umbrella" transform="translate(105 21) scale(1.13)" color="none"/>
+<g transform="translate(224)"><rect width="212" height="148" rx="3" fill="#e6e9e6"/><use href="#sh-rain"/><use href="#sh-stop" transform="translate(109 24)"/><use href="#sh-umbrella" transform="translate(103 25) scale(.9)" color="#f0e7ce"/></g>
+<g transform="translate(448)"><rect width="212" height="148" rx="3" fill="#dce8ec"/><use href="#sh-rain"/><use href="#sh-stop" transform="translate(166 24)"/><use href="#sh-umbrella" transform="translate(87 24) rotate(19) scale(.92)" color="#b75039"/></g>
+</svg>
+<figcaption><span>01 觀察傘骨</span><span>02 試排構圖</span><span>03 調整視角</span></figcaption>
+</figure>
+<div><h3>過程頁練習｜雨天等公車</h3>
+<p>怎麼畫出風有多大？先畫傘骨和弧線，再試兩張小稿。第一版的雨傘擋住站牌。第二版把傘移向左邊，讓傘面傾斜，雨絲也跟著偏。遮住文字，請朋友猜猜風從哪邊吹。</p>
+</div></div>
+<p class="sh-source">OTC 練習示意，僅供理解構圖和修改過程。這是自擬練習，請勿當成校方考題、錄取範本或繳交素材。</p>
+<div class="sh-programs"><div class="sh-item"><h3>動畫 <span lang="en">Animation</span></h3><p>短動畫交 1 段。2D、3D、定格動畫可擇一，另須用指定角色畫 10–12 格分鏡。</p><div class="sh-more"><a href="https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/files/programs/admission-requirements/faad/app-pbaaa.pdf" target="_blank" rel="noopener noreferrer" aria-label="動畫官方說明（新視窗）">官方說明</a><details><summary aria-label="動畫詳情">詳情</summary><p>2027–28 參考指南分五部分。現場手繪 4 張人體速寫，包含 2 張坐姿或站姿、2 張動態。另有角色轉面與指定角色短動畫、分鏡、室內與戶外透視線稿各 1 張，以及個人創作。個人創作須從平日速寫本取連續 15 頁合成一份 PDF，再依清單選 5–7 類作品，每一類的件數另有規定。</p></details></div></div><div class="sh-item"><h3>插畫 <span lang="en">Illustration</span></h3><p>速寫本 PDF 共 26 頁，占評分 80%。另交 10–15 件原創作品及說明，作品占 20%。</p><div class="sh-more"><a href="https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/files/programs/admission-requirements/faad/app-pbaai.pdf" target="_blank" rel="noopener noreferrer" aria-label="插畫官方說明（新視窗）">官方說明</a><details><summary aria-label="插畫詳情">詳情</summary><p>2027–28 參考指南允許同一 PDF 頁面放多頁速寫。前三項速寫評分標準要求直接觀察實物或真人、徒手繪製，不能對著照片畫。原創作品另附一份清單，寫出檔名，並為每件作品寫一句說明。</p></details></div></div><div class="sh-item"><h3>互動設計 <span lang="en">Interaction Design</span></h3><p>目前學士班招生頁列出學業成績甄選，未列作品集。先確認修課條件。</p><div class="sh-more"><a href="https://www.sheridancollege.ca/programs/bachelor-of-interaction-design" target="_blank" rel="noopener noreferrer" aria-label="互動設計官方說明（新視窗）">官方說明</a><details><summary aria-label="互動設計詳情">詳情</summary><p>以安大略省高中學歷為例，校方看包含指定科目的六門高年級課程平均分數。指定科目含高三英文及符合要求的視覺藝術或傳播科技課程。持其他學制成績單，需再向校方核對同等資格。</p></details></div></div></div>
+<p>動畫與插畫申請作品須由本人創作，文字和圖像都不可使用生成式 AI。當年度指定角色、題目、檔案規格與期限請查 Sheridan Applicant Portal。</p>
+</section><style>
 .cd{max-width:1120px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:#1b263d}
 .cd .cd-head h2{font-size:20px;margin:18px 0 4px;padding-left:10px;border-left:4px solid #74333a}
 .cd .cd-head p{margin:0 0 14px;color:#6b6b6b;font-size:13px}
@@ -244,7 +302,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-top ap-head"><span class="ap-uni">Process pages <i>Development pages</i></span><span class="ap-v ok">方法</span></div>
 <h3>過程頁 <span class="ap-en">Show research, tests and decisions</span></h3>
 
-<div class="cd-desc"><div class="ap-tags"><span>草圖</span><span>失敗稿</span><span>反思</span></div><div class="ap-g"><b>放甚麼</b><dl><dt>研究</dt><dd>調研、速寫、情緒板</dd><dt>嘗試</dt><dd>不同版本和改動原因</dd><dt>取捨</dt><dd class=ap-yes>為甚麼選最後這一版</dd></dl></div><p class="ap-hl"><b>一句話：</b>很多學校看過程比看成品更重。</p></div>
+<div class="cd-desc"><div class="ap-tags"><span>草圖</span><span>失敗稿</span><span>反思</span></div><div class="ap-g"><b>放甚麼</b><dl><dt>研究</dt><dd>調研、速寫、情緒板</dd><dt>嘗試</dt><dd>不同版本和改動原因</dd><dt>取捨</dt><dd class=ap-yes>為甚麼選最後這一版</dd></dl></div><p class="ap-hl"><a href="#sheridan">謝爾丹學院 Sheridan College｜雨天等公車構圖練習，動畫、插畫與互動設計申請要求</a></p></div>
 
 
 

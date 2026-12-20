@@ -35,7 +35,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-09",
+ "updated": "2026-12-20",
  "feeScope": "初步評估免費。整套陪跑預算約人民幣 7,500–25,000 元，按專業、項目數、院校數及輔導期書面報價；單階段另報價。作品由學生本人完成，OTC 不代畫、代做，不保證錄取。",
  "thirdPartyCosts": "院校申請費、學費、語言考試、翻譯認證、作品印製、材料及軟件費用由本人支付。",
  "outcomes": "錄取由院校決定，OTC 不作保證。",
@@ -159,7 +159,7 @@
    "視覺表達",
    "過程頁",
    "作品集",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">Process pages <i>Development pages</i></span><span class=\"ap-v ok\">方法</span></p><p class=\"ap-en\">Show research, tests and decisions</p><div class=\"ap-tags\"><span>草圖</span><span>失敗稿</span><span>反思</span></div><div class=\"ap-g\"><b>放甚麼</b><dl><dt>研究</dt><dd>調研、速寫、情緒板</dd><dt>嘗試</dt><dd>不同版本和改動原因</dd><dt>取捨</dt><dd class=ap-yes>為甚麼選最後這一版</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>很多學校看過程比看成品更重。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">Process pages <i>Development pages</i></span><span class=\"ap-v ok\">方法</span></p><p class=\"ap-en\">Show research, tests and decisions</p><div class=\"ap-tags\"><span>草圖</span><span>失敗稿</span><span>反思</span></div><div class=\"ap-g\"><b>放甚麼</b><dl><dt>研究</dt><dd>調研、速寫、情緒板</dd><dt>嘗試</dt><dd>不同版本和改動原因</dd><dt>取捨</dt><dd class=ap-yes>為甚麼選最後這一版</dd></dl></div><p class=\"ap-hl\"><a href=\"#sheridan\">謝爾丹學院 Sheridan College｜雨天等公車構圖練習，動畫、插畫與互動設計申請要求</a></p>",
    {
     "chips": []
    }
@@ -446,5 +446,31 @@
   ]
  ],
  "sharePageVersion": "20261209-us-style",
- "twitterCard": "summary_large_image"
+ "twitterCard": "summary_large_image",
+ "sheridan": {
+  "date": "2026-12-20",
+  "schools": [
+   {
+    "title": "動畫",
+    "name": "Animation",
+    "summary": "短動畫交 1 段。2D、3D、定格動畫可擇一，另須用指定角色畫 10–12 格分鏡。",
+    "details": "2027–28 參考指南分五部分。現場手繪 4 張人體速寫，包含 2 張坐姿或站姿、2 張動態。另有角色轉面與指定角色短動畫、分鏡、室內與戶外透視線稿各 1 張，以及個人創作。個人創作須從平日速寫本取連續 15 頁合成一份 PDF，再依清單選 5–7 類作品，每一類的件數另有規定。",
+    "url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/files/programs/admission-requirements/faad/app-pbaaa.pdf"
+   },
+   {
+    "title": "插畫",
+    "name": "Illustration",
+    "summary": "速寫本 PDF 共 26 頁，占評分 80%。另交 10–15 件原創作品及說明，作品占 20%。",
+    "details": "2027–28 參考指南允許同一 PDF 頁面放多頁速寫。前三項速寫評分標準要求直接觀察實物或真人、徒手繪製，不能對著照片畫。原創作品另附一份清單，寫出檔名，並為每件作品寫一句說明。",
+    "url": "https://media-www.sheridancollege.ca/-/media/project/sheridan/shared/files/programs/admission-requirements/faad/app-pbaai.pdf"
+   },
+   {
+    "title": "互動設計",
+    "name": "Interaction Design",
+    "summary": "目前學士班招生頁列出學業成績甄選，未列作品集。先確認修課條件。",
+    "details": "以安大略省高中學歷為例，校方看包含指定科目的六門高年級課程平均分數。指定科目含高三英文及符合要求的視覺藝術或傳播科技課程。持其他學制成績單，需再向校方核對同等資格。",
+    "url": "https://www.sheridancollege.ca/programs/bachelor-of-interaction-design"
+   }
+  ]
+ }
 }
