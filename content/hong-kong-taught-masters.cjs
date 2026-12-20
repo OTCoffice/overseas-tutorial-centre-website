@@ -33,6 +33,7 @@ module.exports = () => renderProgrammePage(a, {
       topic('media-marketing', '整合行銷傳播', '偏好廣告、公關或品牌策劃，可整理一項跨媒體活動，說明目標受眾、渠道選擇和成效。', 'cityu-imc', '城大整合營銷傳播'),
       topic('media-digital', '傳播與新媒體', '想研究社群平台或內容製作，可用一份作品或研究報告，分析不同平台如何影響觀眾參與。', 'cityu-cnm', '城大傳播與新媒體'),
     ]],
+    ['學科規劃', 'gba-cs', '計算機', '大灣區就業與港新碩士比較', a.programmes.filter(p => p.subject === 'gba-cs').map(p => p.id), 'section-gba-cs'],
     ['學科規劃', 'ai', '人工智能', '本科背景、學費與截止日', a.programmes.filter(p => p.subject === 'ai').map(p => p.id), 'section-ai'],
     ['學科規劃', 'law', '法律課程', '跨科與進階法律研習', [
       topic('law-conversion', '跨科讀法律', '非法學背景可比較各校法律博士（JD）的入學條件、修業年期和後續專業訓練。以執業為目標時，應另查專業資格要求。', 'hku-jd', '港大法律博士'),

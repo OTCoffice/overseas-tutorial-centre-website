@@ -10,8 +10,188 @@
  "socialImageSource": "share-only",
  "socialTitleZh": "港碩申請",
  "name": "港碩申請",
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "programmes": [
+  {
+   "id": "gba-cs-hku",
+   "subject": "gba-cs",
+   "region": "香港大學 · HKU",
+   "badge": "金融計算",
+   "code": "港大",
+   "title": "計算機科學",
+   "en": "MSc in Computer Science",
+   "focus": "想在香港做金融科技，可比較量化軟件開發、金融交易與機器學習課程。",
+   "intro": "港大金融計算方向的科目表列有 FITE7406 量化金融軟件開發，以及 COMP7409 機器學習在交易與金融的應用。另設網絡安全等方向，實際開課按學年而定。",
+   "chips": [
+    "金融計算"
+   ],
+   "facts": [
+    [
+     "方向",
+     "Financial Computing"
+    ],
+    [
+     "選修",
+     "量化金融軟件開發、金融欺詐分析"
+    ],
+    [
+     "課表",
+     "先核對當年開課與先修要求"
+    ]
+   ],
+   "url": "https://www.msc-cs.hku.hk/prj_streamcourses",
+   "details": [
+    [
+     "大灣區求職例子",
+     "假設本科已學過機器學習，想做銀行風控系統，可把目標職位要求與 FITE7410 金融欺詐分析對照。可用公開資料做一份模型報告，交代誤報與漏報的代價。這是作品準備建議。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKU 各方向科目表",
+     "https://www.msc-cs.hku.hk/prj_streamcourses"
+    ],
+    [
+     "HKU 金融計算科目說明",
+     "https://www.msc-cs.hku.hk/course-stream/financial-computing"
+    ]
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "gba-cs-hkust",
+   "subject": "gba-cs",
+   "region": "香港科技大學 · HKUST",
+   "badge": "軟件系統",
+   "code": "科大",
+   "title": "資訊科技",
+   "en": "MSc in Information Technology",
+   "focus": "想做深圳或香港的後端開發，可看可靠軟件系統與企業軟件工程。",
+   "intro": "科大資訊科技碩士接受計算機工程、計算機科學或相關學科學士申請。通常於平日晚間和週六上課。",
+   "chips": [
+    "軟件系統"
+   ],
+   "facts": [
+    [
+     "課程",
+     "30 學分"
+    ],
+    [
+     "選修",
+     "可靠軟件系統、企業軟件工程"
+    ],
+    [
+     "學費",
+     "2027/28 秋季全日制 HK$320,000"
+    ]
+   ],
+   "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it/course-schedule",
+   "details": [
+    [
+     "課表示例",
+     "2026/27 秋季課表列出 CSIT 5100 可靠軟件系統工程及 CSIT 6000U 企業軟件工程。下一屆是否開設須查當期課表。"
+    ],
+    [
+     "大灣區求職例子",
+     "已有 CS 本科背景，可把一個後端服務做負載測試，紀錄出錯時的復原過程，再與目標公司的職位要求對照。留港讀書也可減少來回參加現場面試的交通安排。"
+    ]
+   ],
+   "sources": [
+    [
+     "HKUST 2026/27 課表",
+     "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it/course-schedule"
+    ],
+    [
+     "HKUST 學費、入學要求及課程",
+     "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it"
+    ]
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "gba-cs-nus",
+   "subject": "gba-cs",
+   "region": "新加坡國立大學 · NUS",
+   "badge": "專題與論文",
+   "code": "新國大",
+   "title": "計算機科學方向",
+   "en": "Master of Computing (Computer Science Specialisation)",
+   "focus": "本科已讀 CS，想做一個完整的計算機專題，可比較修課、專題及論文三種選擇。",
+   "intro": "課程共 40 個學分。純修課選項須修十門課，專題選項須修八門課並完成專題，論文選項的論文佔 16 個學分。專題與論文均由教師指導。",
+   "chips": [
+    "專題與論文"
+   ],
+   "facts": [
+    [
+     "學制",
+     "全日制通常 1.5 年"
+    ],
+    [
+     "學位",
+     "MComp，計算機科學方向"
+    ],
+    [
+     "選擇",
+     "修課、專題或論文"
+    ]
+   ],
+   "url": "https://www.comp.nus.edu.sg/programmes/pg/mcs/",
+   "details": [
+    [
+     "回大灣區求職",
+     "先把意向公司的校園招聘月份、現場面試日期與學期安排並排。若希望利用專題展示系統設計能力，應先了解指導安排，再決定是否赴新加坡。"
+    ]
+   ],
+   "sources": [
+    [
+     "NUS MComp 計算機科學方向",
+     "https://www.comp.nus.edu.sg/programmes/pg/mcs/"
+    ]
+   ],
+   "checked": "2026-12-20"
+  },
+  {
+   "id": "gba-cs-ntu",
+   "subject": "gba-cs",
+   "region": "南洋理工大學 · NTU",
+   "badge": "機器學習",
+   "code": "南洋理工",
+   "title": "人工智能",
+   "en": "MSc in Artificial Intelligence",
+   "focus": "目標是 AI 工程，可比較機器學習、深度學習和專題安排。",
+   "intro": "全日制密集課程為期一年，共 30 個學術單位，包括 12 個核心單位。AI 碩士專題為期一年，佔 6 個單位，屬選修。",
+   "chips": [
+    "機器學習"
+   ],
+   "facts": [
+    [
+     "學制",
+     "全日制一年"
+    ],
+    [
+     "核心",
+     "機器學習、深度學習等"
+    ],
+    [
+     "專題",
+     "自選，佔 6 個學術單位"
+    ]
+   ],
+   "url": "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-artificial-intelligence",
+   "details": [
+    [
+     "回大灣區求職",
+     "如想做視覺辨識，可用同一批測試資料比較兩個模型的準確率和推理時間。選校時同時核對專題選修、實習申請和秋季招聘的時間。"
+    ]
+   ],
+   "sources": [
+    [
+     "NTU 人工智能碩士課程結構",
+     "https://www.ntu.edu.sg/engineering/coe-programmes/graduate/coe-programme-detail/master-of-science-in-artificial-intelligence"
+    ]
+   ],
+   "checked": "2026-12-20"
+  },
   {
    "id": "hku-general",
    "subject": "hku",
