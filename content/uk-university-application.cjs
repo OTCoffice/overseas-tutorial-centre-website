@@ -1,4 +1,5 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-destinations.cjs')('uk-university-application', directory));
 const a = require('./uk-university-application.json');
 const W = '/zh/services/uk-university-application/#topic-4';
 module.exports = () => {
@@ -6,13 +7,12 @@ module.exports = () => {
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/study/">');
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 英國申請</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/" class="page-parent-link">留學申請</a> / 英國申請</nav>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['收費說明','G5名校','倫敦院校','英格蘭','蘇威北愛','申請流程','常見問題'].map(x => ({ id: x, label: x }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '英國院校', subtitle: '26 所英國大學，按地區篩選或搜尋校名。',
     searchPlaceholder: '搜尋 曼徹斯特、倫敦、均分', groupTitle: '按類瀏覽', groups: a.groups,
-    tabs, tipLabel: '先說清楚', tip: '學費為第三方整理的碩士起價，均分、雅思每年更新，以各校當年官網為準。',
+    tipLabel: '先說清楚', tip: '學費為第三方整理的碩士起價，均分、雅思每年更新，以各校當年官網為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

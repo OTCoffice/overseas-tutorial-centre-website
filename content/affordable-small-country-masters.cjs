@@ -1,4 +1,5 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-regions.cjs')('affordable-small-country-masters', directory));
 const a = require('./affordable-small-country-masters.json');
 const W = '/zh/services/affordable-small-country-masters/#topic-4';
 const budgetTools = `<style id="andalusia-budget-style">
@@ -48,13 +49,12 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/affordable-study-abroad/">平價留學</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/affordable-study-abroad/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['路線總覽', '奧地利', '西班牙', '捷克', '預算拆分', '申請材料', '打工生活', '畢業留下', '服務問答'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '留學案例', subtitle: '三國學費、資金證明、選校、總賬、打工與畢業留下；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋學費、打工、雅思', groupTitle: '留學案例',
-    tabs, tipLabel: '先說清楚', tip: '歐洲公立大學是去讀書的，不是去鍍金的；生活費和總賬是估算，以學校報價和實際租房為準。不包錄取、不包簽證和居留。',
+    tipLabel: '先說清楚', tip: '歐洲公立大學是去讀書的，不是去鍍金的；生活費和總賬是估算，以學校報價和實際租房為準。不包錄取、不包簽證和居留。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

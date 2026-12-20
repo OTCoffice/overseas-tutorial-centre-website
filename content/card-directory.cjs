@@ -89,24 +89,24 @@ ${c.note ? `<div class="cd-note"><b>${esc(c.noteLabel || '提醒')}：</b>${c.no
 ${c.primary || c.secondary ? `<div class="cd-btns">${btn(c.primary, 'cd-p')}${btn(c.secondary, 'cd-s')}</div>` : ''}
 </article>`;
 }
-function gridHtml(d) {
-  if (!d.groups || !d.groups.length) return d.cards.map(card).join('\n');
+function gridHtml(d, render = card) {
+  if (!d.groups || !d.groups.length) return d.cards.map(render).join('\n');
   return d.groups.map(g => {
     const cs = d.cards.filter(c => c.group === g.id);
     if (!cs.length) return '';
-    return `<div class="cd-sec" data-sec="${esc(g.id)}" role="heading" aria-level="3"${g.anchor ? ` id="${esc(g.anchor)}"` : ''}><strong>${esc(g.label)}</strong>${g.desc ? `<span>${esc(g.desc)}</span>` : ''}<em>${cs.length} 項</em></div>\n` + cs.map(card).join('\n');
+    return `<div class="cd-sec" data-sec="${esc(g.id)}" role="heading" aria-level="3"${g.anchor ? ` id="${esc(g.anchor)}"` : ''}><strong>${esc(g.label)}</strong>${g.desc ? `<span>${esc(g.desc)}</span>` : ''}<em>${cs.length} 項</em></div>\n` + cs.map(render).join('\n');
   }).join('\n');
 }
-function renderCardDirectory(d) {
+function renderCardDirectory(d, { afterBar = '', script = JS, render } = {}) {
   const tabs = [{ id: 'all', label: '全部' }, ...(d.tabs || [])];
   return `${CSS}${d.cards.some(c => c.steps?.length) ? require('./step-flow.cjs').STEP_CSS : ''}${d.cards.some(c => c.mini) ? MINI_CSS : ''}<main class="cd" id="directory">
 <div class="cd-head"><h2>${esc(d.title)}</h2>${d.subtitle ? `<p>${esc(d.subtitle)}</p>` : ''}</div>
 <div class="cd-bar">${tabs.map((t, i) => `<button type="button" class="cd-tab${i ? '' : ' on'}" data-tab="${esc(t.id)}">${esc(t.label)}</button>`).join('')}<input class="cd-search" type="search" placeholder="${esc(d.searchPlaceholder || '搜尋關鍵詞')}" aria-label="搜尋"></div>
-${d.tip ? `<div class="cd-tip"><b>${esc(d.tipLabel || '小貼士')}：</b>${d.tip}</div>` : ''}
+${afterBar}${d.tip ? `<div class="cd-tip"><b>${esc(d.tipLabel || '小貼士')}：</b>${d.tip}</div>` : ''}
 <div class="cd-grouphead">${esc(d.groupTitle || '')}<span><span class="cd-count">${d.cards.length}</span> 項</span></div>
-<div class="cd-grid">${gridHtml(d)}</div>
+<div class="cd-grid">${gridHtml(d, render)}</div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 ${d.footer ? `<div class="cd-foot">${d.footer}</div>` : ''}
-</main>${JS}`;
+</main>${script}`;
 }
-module.exports = { renderCardDirectory };
+module.exports = { renderCardDirectory, renderCard: card };

@@ -1,16 +1,16 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-specialties.cjs')('hong-kong-maritime-logistics-masters', directory));
 const a = require('./hong-kong-maritime-logistics-masters.json');
 const W = '/zh/services/hong-kong-maritime-logistics-masters/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['航運物流', '供應鏈', '海商法', '怎麼選', '申請材料', '委託費用'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '學校與課程', subtitle: '理大、港大、城大、科大航運、物流、供應鏈及海商法碩士；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋 理大、供應鏈、LLM', groupTitle: '課程與資料',
-    tabs, tipLabel: '先說清楚', tip: '精選目錄，非完整名單；學費與截止日每年更新，以官方為準。',
+    tipLabel: '先說清楚', tip: '精選目錄，非完整名單；學費與截止日每年更新，以官方為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

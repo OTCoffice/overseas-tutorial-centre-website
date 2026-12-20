@@ -1,4 +1,5 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-specialties.cjs')('japan-it', directory));
 const a = require('./japan-it.json');
 const W = '/zh/services/japan-it/#topic-4';
 module.exports = () => {
@@ -8,13 +9,12 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/runxue/">潤學合集</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/runxue/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['路線總覽', '讀研名校', '英語授課', '院試申請', '學費費用', '就活求職', '工作簽證', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: 'IT路線', subtitle: '讀研名校、英語項目、院試、學費、就活與簽證；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋 東大、院試、N2', groupTitle: 'IT路線',
-    tabs, tipLabel: '先說清楚', tip: '錄取看院試和導師，就業看日語和時機；說包錄取、包內定的千萬別信。',
+    tipLabel: '先說清楚', tip: '錄取看院試和導師，就業看日語和時機；說包錄取、包內定的千萬別信。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

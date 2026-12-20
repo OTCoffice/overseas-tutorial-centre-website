@@ -1,16 +1,16 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-regions.cjs')('masters-country-planning', directory));
 const a = require('./masters-country-planning.json');
 const W = '/zh/services/masters-country-planning/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['國別比較', '英澳對比', '均分選校', '費用預算', '留服認證', '申請時程', '交換實習', '服務項目', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '選國目錄', subtitle: '各地學制與工簽、均分選校、預算與認證；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋 英國、均分、認證', groupTitle: '課程與資料',
-    tabs, tipLabel: '先說清楚', tip: '院校例子為精選，非完整名單；均分線按課程及年度變動，以學校官網為準。OTC 不保證錄取。',
+    tipLabel: '先說清楚', tip: '院校例子為精選，非完整名單；均分線按課程及年度變動，以學校官網為準。OTC 不保證錄取。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

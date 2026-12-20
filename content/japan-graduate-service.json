@@ -72,103 +72,166 @@
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "directory": {
-  "title": "日本大學院申請全攻略 / JAPAN GRADUATE SCHOOL GUIDE",
-  "subtitle": "路線、選校、設計修士、私塾挑選、材料與費用一頁看清；點卡片按鈕直達官方資料或諮詢。",
+  "title": "日本讀研",
+  "subtitle": "按學科比較日本修士（碩士）與博士課程，查看研究科、導師、申請材料及費用。",
   "searchPlaceholder": "搜尋關鍵詞（如 研究生／COE／研究計畫）",
   "tabs": [
    {
-    "id": "route",
-    "label": "申請路線"
+    "id": "申請概覽",
+    "label": "申請概覽"
    },
    {
-    "id": "select",
-    "label": "選校與要求"
+    "id": "學科規劃",
+    "label": "學科規劃"
+   },
+   {
+    "id": "院校比較",
+    "label": "院校比較"
+   },
+   {
+    "id": "入學要求",
+    "label": "入學要求"
+   },
+   {
+    "id": "材料時程",
+    "label": "材料時程"
+   },
+   {
+    "id": "費用資助",
+    "label": "費用資助"
+   },
+   {
+    "id": "簽證行前",
+    "label": "簽證行前"
+   },
+   {
+    "id": "申請服務",
+    "label": "申請服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "route",
+    "label": "學位選擇",
+    "desc": "修士、非學位研究生、在職進修與學歷認證"
    },
    {
     "id": "design",
-    "label": "設計修士"
+    "label": "設計碩士",
+    "desc": "設計、藝術工學與媒體設計"
    },
    {
-    "id": "juku",
-    "label": "私塾挑選"
+    "id": "medical",
+    "label": "醫學研究",
+    "desc": "醫科學修士、醫學博士與行醫資格"
+   },
+   {
+    "id": "phd",
+    "label": "工學博士",
+    "desc": "研究室、招生、津貼及畢業出路"
+   },
+   {
+    "id": "business",
+    "label": "商管碩士",
+    "desc": "經營分析、經營學與商學"
+   },
+   {
+    "id": "sports",
+    "label": "體育碩士",
+    "desc": "運動科學與運動健康"
    },
    {
     "id": "schools",
-    "label": "地方國立"
+    "label": "地方國立",
+    "desc": "比較研究科、學費及入學季"
+   },
+   {
+    "id": "select",
+    "label": "報考資格",
+    "desc": "導師、語言、學歷與選拔方式"
    },
    {
     "id": "docs",
-    "label": "材料與時間"
+    "label": "申請準備",
+    "desc": "研究計畫、出願文件與申請時間表"
    },
    {
     "id": "budget",
-    "label": "預算估算"
+    "label": "留學預算",
+    "desc": "學費、住宿及生活費"
+   },
+   {
+    "id": "visa",
+    "label": "在留資格",
+    "desc": "遠程與混合授課、在留手續及打工許可"
    },
    {
     "id": "service",
-    "label": "費用與服務"
+    "label": "專業代辦",
+    "desc": "選校、申請、收費與聯絡方式"
+   },
+   {
+    "id": "juku",
+    "label": "私塾挑選",
+    "desc": "課程、師資、合約及退費規則"
    }
   ],
   "tip": "2027 年 4 月起部分國立大學留學生學費單獨收費（東北 ¥90 萬、岡山 ¥134 萬），選校先查當年學費；多數地方國立仍為 ¥535,800。日本大學院以研究科當期簡章為準；先定研究方向，再比較導師與入學要求。修士通常兩年，常見 4 月入學，部分課程另有 9／10 月入學。",
-  "groupTitle": "日本大學院申請要點（點按鈕直達官方資料）",
+  "groupTitle": "全部要點",
   "cards": [
    {
     "id": "section-1",
-    "tab": "route",
-    "region": "日本／修士",
+    "tab": "申請概覽",
+    "region": "日本讀研",
     "badge": "主要路線",
     "title": "修士學位",
     "chips": [
-     "兩年制",
-     "日語／英語授課",
-     "按研究科招生"
+     "兩年制"
     ],
     "desc": "日本大學院包括修士、博士及專門職學位。本頁以修士為主，可比較直接報考正式學位、英語授課學位及先讀研究生的安排。",
     "noteLabel": "選擇建議",
     "note": "先按背景確認適合直接報考還是先讀研究生。",
     "primary": {
-     "label": "看 JASSO 官方說明 ↗",
+     "label": "官方頁 ↗",
      "href": "https://www.studyinjapan.go.jp/en/planning/learn-about-schools/graduate-schools/"
     },
     "secondary": {
      "label": "諮詢",
      "href": "https://wa.me/447947991572"
-    }
+    },
+    "group": "route"
    },
    {
-    "tab": "route",
-    "region": "日本／非學位",
+    "tab": "申請概覽",
+    "region": "日本讀研",
     "badge": "易混淆",
     "title": "研究生（kenkyusei）",
-    "chips": [
-     "非學位身分",
-     "需另行考修士"
-    ],
     "desc": "日本的「研究生」通常是非學位身分，與中文所稱的碩博士研究生不同；讀完研究生不會自動升讀修士，仍須通過選拔。",
     "noteLabel": "注意",
     "note": "不要把研究生錄取當成修士錄取。",
     "primary": {
-     "label": "東大非學位研究生示例 ↗",
+     "label": "官方頁 ↗",
      "href": "https://www.i.u-tokyo.ac.jp/edu/entra/research_students_e.shtml"
-    }
+    },
+    "group": "route"
    },
    {
-    "tab": "route",
-    "region": "日本／特別選拔",
+    "tab": "申請概覽",
+    "region": "日本讀研",
     "badge": "在職人士",
     "title": "社會人選",
     "chips": [
      "修業年限",
-     "招生方式",
-     "專門職學位"
+     "招生方式"
     ],
     "desc": "一年制是修業年限，社會人選拔是招生方式，專門職是學位類別。先確認頒授學位及年限，再查簡章是否要求工作年資、相關職務或在職證明。",
     "noteLabel": "語言",
-    "note": "日語授課課程須另核語言證明及面試語言。"
+    "note": "日語授課課程須另核語言證明及面試語言。",
+    "group": "route"
    },
    {
-    "tab": "route",
-    "region": "日本／遠程",
+    "tab": "簽證行前",
+    "region": "日本讀研",
     "badge": "簽證相關",
     "title": "遠程授課",
     "chips": [
@@ -180,30 +243,28 @@
     "noteLabel": "簽證銜接",
     "note": "赴日面授課程由校方協助申請 COE 後再辦簽證。",
     "primary": {
-     "label": "出入國在留管理廳 ↗",
+     "label": "官方頁 ↗",
      "href": "https://www.moj.go.jp/isa/applications/status/student"
-    }
+    },
+    "group": "visa"
    },
    {
-    "tab": "route",
+    "tab": "申請概覽",
     "region": "中國內地",
     "badge": "學歷認證",
     "title": "留服認證",
-    "chips": [
-     "跨境遠程不認證",
-     "優先赴日面授"
-    ],
     "desc": "教育部留學服務中心說明，跨境遠程學習取得的境外學歷學位不在認證範圍。日後需要認證的，選課前應確認實際授課方式。",
     "noteLabel": "建議",
     "note": "混合授課按具體安排向留服中心查詢。",
     "primary": {
-     "label": "留服中心官方提醒 ↗",
+     "label": "官方頁 ↗",
      "href": "https://zwfw.cscse.edu.cn/zwfw/lxfwzxwsfwdt2020/xlxwrz32/tzgg61/2026051815272573928/index.html"
-    }
+    },
+    "group": "route"
    },
    {
     "id": "section-2",
-    "tab": "select",
+    "tab": "入學要求",
     "region": "選校",
     "badge": "核心步驟",
     "title": "導師匹配",
@@ -216,35 +277,36 @@
     "noteLabel": "OTC 協助",
     "note": "整理候選院校表：研究科、導師、語言證明、事前聯絡要求及考試日期。",
     "primary": {
-     "label": "日本大學清單（中文）",
+     "label": "查看 →",
      "href": "/zh/universities/japan/"
     },
     "secondary": {
      "label": "全部院校",
      "href": "/zh/universities/"
-    }
+    },
+    "group": "select"
    },
    {
     "id": "section-3",
-    "tab": "select",
+    "tab": "入學要求",
     "region": "入學要求",
     "badge": "按研究科",
     "title": "入學要求",
     "chips": [
      "資格審查",
-     "JLPT／IELTS／TOEFL",
      "筆試面試"
     ],
     "desc": "學歷與語言要求由各研究科訂定；海外學位或跨專業背景可能需提前資格審查。選拔可能包括材料審查、筆試、小論文、面試及口試。",
     "noteLabel": "注意",
     "note": "沒有全日本通用的分數門檻；教授回覆不等於正式錄取。",
     "primary": {
-     "label": "早稻田日語授課招生 ↗",
+     "label": "官方頁 ↗",
      "href": "https://www.waseda.jp/inst/admission/en/graduate/japanese/"
-    }
+    },
+    "group": "select"
    },
    {
-    "tab": "design",
+    "tab": "學科規劃",
     "mini": true,
     "region": "東京",
     "title": "東京藝大",
@@ -256,10 +318,11 @@
     "len": "2 年；2026 年度第 2 期為 11 月出願、2 月考試",
     "req": "作品集＋約 2,000 字研究計畫，過了再交作品原件及面試；日語要求以當期簡章為準",
     "tag": "國立",
-    "href": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2025/07/2026finearts_master_guideline.pdf"
+    "href": "https://admissions.geidai.ac.jp/wp/wp-content/uploads/2025/07/2026finearts_master_guideline.pdf",
+    "group": "design"
    },
    {
-    "tab": "design",
+    "tab": "學科規劃",
     "mini": true,
     "region": "東京",
     "title": "武藏野美",
@@ -271,10 +334,11 @@
     "len": "2 年；2027 年度 8 月及 11 月底兩批出願",
     "req": "日語 N2 或留考日語 200 分以上；視覺傳達、空間演出等建議 N1 或 280 分",
     "tag": "私立",
-    "href": "https://www.musabi.ac.jp/wp-content/uploads/2026/07/2027_master_guideline_1.pdf"
+    "href": "https://www.musabi.ac.jp/wp-content/uploads/2026/07/2027_master_guideline_1.pdf",
+    "group": "design"
    },
    {
-    "tab": "design",
+    "tab": "學科規劃",
     "mini": true,
     "region": "東京",
     "title": "多摩美術",
@@ -286,10 +350,11 @@
     "len": "2 年；2027 年度 12 月 1–8 日出願、1 月底考試",
     "req": "日語 N1，或留考日語 260 分＋記述 35 分；提交作品、小論文、日語面試",
     "tag": "私立",
-    "href": "https://www.tamabi.ac.jp/wp-content/uploads/2026/07/2027master.pdf"
+    "href": "https://www.tamabi.ac.jp/wp-content/uploads/2026/07/2027master.pdf",
+    "group": "design"
    },
    {
-    "tab": "design",
+    "tab": "學科規劃",
     "mini": true,
     "region": "京都",
     "title": "京都工纖",
@@ -301,10 +366,11 @@
     "len": "2 年；2027 年 4 月入學為 11 月上旬出願、12 月考試",
     "req": "要交 TOEIC 成績；專門科目（實技或筆試）＋口試；須有修讀所需日語",
     "tag": "國立",
-    "href": "https://ac.web.kit.ac.jp/02/nyushi/yoko/in/R09syushi_syakaijin_gaikokujin.pdf"
+    "href": "https://ac.web.kit.ac.jp/02/nyushi/yoko/in/R09syushi_syakaijin_gaikokujin.pdf",
+    "group": "design"
    },
    {
-    "tab": "design",
+    "tab": "學科規劃",
     "mini": true,
     "region": "福岡",
     "title": "九大設計",
@@ -316,14 +382,15 @@
     "len": "2 年；4 月／10 月入學",
     "req": "托福 44 或雅思 4.0 以上；自薦入試面試可選日語或英語",
     "tag": "國立",
-    "href": "https://www.design.kyushu-u.ac.jp/_cms_dir/wp-content/uploads/2026/03/367089ed8ab8b465afe378057cf6b032.pdf"
+    "href": "https://www.design.kyushu-u.ac.jp/_cms_dir/wp-content/uploads/2026/03/367089ed8ab8b465afe378057cf6b032.pdf",
+    "group": "design"
    },
    {
-    "tab": "design",
+    "tab": "學科規劃",
     "mini": true,
     "region": "橫濱",
     "title": "慶應KMD",
-    "zh": "慶應義塾大學",
+    "zh": "慶應義塾大學媒體設計研究科",
     "en": "Keio University Graduate School of Media Design (KMD)",
     "loc": "橫濱日吉 Yokohama",
     "prog": "媒體設計 Media Design（修士，英語或日語）",
@@ -331,10 +398,11 @@
     "len": "2 年；每年三期出願，4 月或 9 月入學",
     "req": "不設 GPA 和英語最低分；看志望理由書、成果、創意課題和面試",
     "tag": "私立",
-    "href": "https://www.kmd.keio.ac.jp/admissions"
+    "href": "https://www.kmd.keio.ac.jp/admissions",
+    "group": "design"
    },
    {
-    "tab": "design",
+    "tab": "學科規劃",
     "mini": true,
     "region": "京都",
     "title": "京都市藝",
@@ -346,11 +414,262 @@
     "len": "2 年；日期以簡章為準",
     "req": "日語 N2 以上；與日本考生同一選拔",
     "tag": "公立",
-    "href": "https://www.jpss.jp/ja/grad/124/457/"
+    "href": "https://www.jpss.jp/ja/grad/124/457/",
+    "group": "design"
+   },
+   {
+    "id": "med-entry",
+    "tab": "學科規劃",
+    "region": "臨床本科",
+    "title": "五年制可報",
+    "chips": [
+     "醫學博士"
+    ],
+    "desc": "在內地讀完五年制臨床醫學、取得學士學位，可以直接報日本的醫學博士課程。東京大學和大阪大學的簡章都收外國五年以上課程的學士。也可以先讀兩年醫科學修士。",
+    "noteLabel": "一句話",
+    "note": "能報不等於容易考上，先找到肯收你的教授。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.m.u-tokyo.ac.jp/daigakuin/apply/file/doctor2027.pdf"
+    },
+    "more": "<p>中文摘要。東京大學醫學博士課程 2027 年度簡章出願資格（4）：在外國大學修畢五年以上的醫學、牙醫學、藥學或獸醫學課程，並取得相當於學士的學位，學校須經該國政府或認可機構評鑑。大阪大學 2026 年度簡章出願資格⑤亦收修業五年以上、取得相當於學士學位者。個人資格以當屆審查為準。核對日期 2026-12-16。</p>",
+    "group": "medical"
+   },
+   {
+    "id": "med-licence",
+    "tab": "學科規劃",
+    "region": "日本讀研",
+    "title": "博士不是牌照",
+    "chips": [
+     "國家試驗",
+     "日語 N1"
+    ],
+    "desc": "日本的醫學博士是研究學位，讀完不會自動取得行醫資格。想在日本做醫生，要先由厚生勞動省審核應考資格，再考醫師國家試驗。審核要求日語 N1，五年制畢業生按學時和年限逐人審查。",
+    "noteLabel": "一句話",
+    "note": "想做研究就讀博，想做醫生就先準備 N1 和國考。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mhlw.go.jp/content/10803000/001251544.pdf"
+    },
+    "more": "<p>中文摘要。厚生勞動省書面審查基準：本試驗認定一般要求醫學院六年以上、累計修業 18 年以上、專業課 4,500 小時以上，並已取得當地醫師執照；教育年限五年但有 5,500 小時以上一貫專業教育者，該項視為符合。預備試驗認定要求五年以上、累計 17 年以上、專業課 3,500 小時以上，考過預備試驗後另須實地修練一年以上。兩者均要求日語能力試驗 N1。中醫專業不屬認定範圍。研究生學歷不計入教育年限。核對日期 2026-12-16。</p>",
+    "group": "medical"
+   },
+   {
+    "id": "med-professor",
+    "tab": "學科規劃",
+    "region": "第一步",
+    "title": "先找教授",
+    "chips": [
+     "出願之前",
+     "研究計畫"
+    ],
+    "desc": "醫學研究科按教室招生，出願前要先聯絡想跟的教授。大阪大學規定留學生經所屬教室出願。準備一頁研究計畫、成績單和英語成績，有論文更好，再寫信給教授。",
+    "noteLabel": "一句話",
+    "note": "教授點頭再出願，比海投有用。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.med.osaka-u.ac.jp/wp-content/uploads/2025/04/2026DC_application_guideline_J.pdf"
+    },
+    "more": "<p>中文摘要。大阪大學醫學系研究科博士課程 2026 年度簡章：出願前須與志望專業的教員商談；留學生透過志望的教室出願。托福網考 80 分以上或雅思學術類 6.5 分以上，可申請免考英語，另須教授級推薦信。核對日期 2026-12-16。</p>",
+    "group": "medical"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "東京",
+    "title": "東京大學",
+    "zh": "東京大學",
+    "en": "The University of Tokyo",
+    "loc": "東京 Tokyo",
+    "prog": "醫學博士課程 Doctoral Programme in Medicine",
+    "fee": "¥520,800／年；入學料 ¥282,000",
+    "len": "2027 年度：2026 年 7 月 3–14 日出願，10 月 15–16 日考試",
+    "req": "外國五年以上醫學學士；交托福成績及日語能力證明；未列最低均分",
+    "tag": "QS39・國立",
+    "href": "https://www.m.u-tokyo.ac.jp/daigakuin/apply/file/doctor2027.pdf",
+    "group": "medical"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "東京",
+    "title": "東京大學",
+    "zh": "東京大學",
+    "en": "The University of Tokyo",
+    "loc": "東京 Tokyo",
+    "prog": "醫科學專攻修士 Master’s in Medical Science",
+    "fee": "¥535,800／年；入學料 ¥282,000",
+    "len": "2027 年度：2026 年 6 月 19–29 日出願，8 月 17–18 日考試；收 20 人",
+    "req": "滿 16 年學歷；交托福或雅思成績；外國人另交日語能力證明；未列最低均分",
+    "tag": "QS39・國立",
+    "href": "https://www.m.u-tokyo.ac.jp/daigakuin/apply/file/master2027.pdf",
+    "group": "medical"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "大阪",
+    "title": "大阪大學",
+    "zh": "大阪大學",
+    "en": "The University of Osaka",
+    "loc": "大阪 Osaka",
+    "prog": "醫學博士課程 Doctoral Programme in Medicine",
+    "fee": "¥535,800／年；入學料 ¥282,000（2026）",
+    "len": "4 年；2026 年度分 8 月及 11 月兩輪出願",
+    "req": "外國五年以上課程學士；托福 80 或雅思 6.5 可申請免考英語；未列最低均分",
+    "tag": "國立",
+    "href": "https://www.med.osaka-u.ac.jp/wp-content/uploads/2025/04/2026DC_application_guideline_J.pdf",
+    "group": "medical"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "京都",
+    "title": "京都大學",
+    "zh": "京都大學",
+    "en": "Kyoto University",
+    "loc": "京都 Kyoto",
+    "prog": "醫學專攻博士 Doctoral Programme in Medicine",
+    "fee": "以當屆簡章為準",
+    "len": "2027 年度：2026 年 9 月 1–7 日出願",
+    "req": "外國學歷先交資格確認表；語言及成績要求見當屆簡章",
+    "tag": "QS64・國立",
+    "href": "https://www.med.kyoto-u.ac.jp/apply/exam/requirements_mmg/medicine/",
+    "group": "medical"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "豐明",
+    "title": "藤田醫科大學",
+    "zh": "藤田醫科大學",
+    "en": "Fujita Health University",
+    "loc": "豐明 Toyoake｜愛知縣 Aichi",
+    "prog": "醫學研究科修士 Master’s Programme",
+    "fee": "以當屆簡章為準",
+    "len": "2027 年度招生；日期見簡章",
+    "req": "滿 16 年學歷；托福 63 或雅思 5.5 可申請免考英語；另考專業及面試；未列最低均分",
+    "tag": "私立",
+    "href": "https://www.fujita-hu.ac.jp/graduate/medical/master-exam/j93sdv00000043lo-att/j93sdv00000105gh.pdf",
+    "group": "medical"
+   },
+   {
+    "id": "phd-isct",
+    "tab": "學科規劃",
+    "region": "東京科學",
+    "title": "科大博士",
+    "chips": [
+     "學費 63.5 萬",
+     "一月出願"
+    ],
+    "desc": "東京科學大學（Institute of Science Tokyo，前東京工業大學）理工學系博士後期課程。學費每年 ¥635,400，入學料 ¥282,000，檢定料 ¥30,000。2027 年 4 月入學的校外出願是 1 月 5 日至 7 日；9 月入學看春天公布的簡章。",
+    "noteLabel": "一句話",
+    "note": "先找到肯收你的教授，再談出願。想趕 4 月入學的，現在就要寫信。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.isct.ac.jp/ja/013/graduate/guideline"
+    },
+    "more": "<p>中文摘要。校內通知列明：2027 年 4 月入學博士後期課程（校外考生用簡章）出願期為 1 月 5 日至 7 日，本校修士生走校內升學，不用這份簡章。2026 年 9 月入學的簡章在 2026 年 4 月 7 日公布；2027 年 9 月入學的日期尚未公布，以當屆簡章為準。學費見招生網「検定料・学費・入学金」。核對日期 2026-12-17。</p>",
+    "group": "phd"
+   },
+   {
+    "id": "phd-fund",
+    "tab": "學科規劃",
+    "region": "東京科學",
+    "title": "科大津貼",
+    "chips": [
+     "月領 18 萬",
+     "要選拔"
+    ],
+    "desc": "校方的博士支援計畫：生活費每月 ¥180,000，另有研究費每年 ¥300,000，最長三年，留學生也可以報。人工智能方向另有每月 ¥300,000 的計畫，名額很少。",
+    "noteLabel": "一句話",
+    "note": "津貼要另外申請，不是錄取就有。2026 年秋季一般計畫只收約 37 人。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.spring-boost.i.isct.ac.jp/topics/135400/"
+    },
+    "more": "<p>中文摘要。校方公告：2027 年度預定按 2026 年度相同規模支援，細節仍在研究；2028 年度起改用新制度，內容未定。2026 年秋季簡章要求人在日本居住，已領國費等限制併領的獎學金者不能報，另有每年 240 萬日圓以上固定收入的限制。核對日期 2026-12-17。</p>",
+    "group": "phd"
+   },
+   {
+    "id": "phd-utokyo",
+    "tab": "學科規劃",
+    "region": "東京大學",
+    "title": "東大情報",
+    "chips": [
+     "學費 52 萬",
+     "冬夏兩考"
+    ],
+    "desc": "東京大學（The University of Tokyo）情報理工學系研究科博士後期課程，設六個專攻。學費每年 ¥520,800，入學料 ¥282,000，檢定料 ¥30,000。夏季考試主要收 4 月入學，冬季考試主要收 10 月入學。",
+    "noteLabel": "一句話",
+    "note": "情報背景最對口。2027 年 10 月入學的冬季出願已在 11 月截止，下一輪看新簡章。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_d_j.pdf"
+    },
+    "more": "<p>中文摘要。2027 年度簡章：夏季出願 2026 年 5 月 29 日至 6 月 4 日，冬季出願 11 月 11 日至 17 日。專攻為電腦科學、數理情報學、系統情報學、電子情報學、知能機械情報學、創造情報學。東大另公告：2027 年度起國家 SPRING 計畫不再發生活費給留學生，東大改以校內制度每月支援 ¥90,000（適用對象以校方公告為準）。核對日期 2026-12-17。</p>",
+    "group": "phd"
+   },
+   {
+    "id": "phd-tuat",
+    "tab": "學科規劃",
+    "region": "東京農工",
+    "title": "農工博士",
+    "chips": [
+     "學費 64 萬",
+     "教授蓋章"
+    ],
+    "desc": "東京農工大學（Tokyo University of Agriculture and Technology）工學府博士後期課程，設知能情報、機械、應用化學等專攻，並有英語授課的國際專修。學費每年 ¥642,960，檢定料 ¥30,000。",
+    "noteLabel": "一句話",
+    "note": "報名表要有指導教授的認可章，沒有就不受理。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_daigakuin/youkou/2027_4_t_dc_gideline_jp.pdf"
+    },
+    "more": "<p>中文摘要。2027 年度簡章：2026 年 10 月入學於 6 月 8 日至 11 日出願；2027 年 4 月入學第 2 期於 11 月 9 日至 11 日出願，第 3 期為 1 月 28 日至 29 日，第 3 期的適用對象請先向校方確認。核對日期 2026-12-17。</p>",
+    "group": "phd"
+   },
+   {
+    "id": "phd-career",
+    "tab": "學科規劃",
+    "region": "畢業去向",
+    "title": "進企業嗎",
+    "chips": [
+     "工科較多",
+     "看研究室"
+    ],
+    "desc": "工學、理學博士進民間企業的比例比其他學科高，和進大學的比例差不多。東京科學大學部分研究室的博士畢業生進了東芝、富士通、TDK 等企業。",
+    "noteLabel": "一句話",
+    "note": "選研究室時直接問教授：近幾年博士畢業生去了哪些公司，有沒有企業共同研究。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.meti.go.jp/shingikai/economy/doctoral_talent/pdf/002_s02_00.pdf"
+    },
+    "more": "<p>中文摘要。日本經濟產業省博士人才資料集：理學、工學博士進民間企業的比例相對較高，與進大學等機構的比例相若。企業例子取自東京科學大學小寺研究室公開的畢業去向，只代表該研究室，不代表全校。核對日期 2026-12-17。</p>",
+    "group": "phd"
+   },
+   {
+    "id": "phd-points",
+    "tab": "學科規劃",
+    "region": "留日簽證",
+    "title": "高才加分",
+    "chips": [
+     "博士 30 分",
+     "修士 20 分"
+    ],
+    "desc": "高度專門職按積分計算，滿 70 分可申請。技術類中，博士學位 30 分，修士 20 分；年齡 29 歲以下 15 分，30 至 34 歲 10 分，35 至 39 歲 5 分。年收入須達 300 萬日圓。",
+    "noteLabel": "一句話",
+    "note": "讀博多 10 分，但年紀過了 30 歲會少 5 分。修士畢業直接就職也可以算分。",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/resources/newimmiact_3_evaluate_index.html"
+    },
+    "more": "<p>中文摘要。出入國在留管理廳積分表「高度專門・技術」類。專門職學位的計分不同，年收入、職歷、日語能力等另計。詳細試算見本站「日本高才」頁。核對日期 2026-12-17。</p>",
+    "group": "phd"
    },
    {
     "id": "juku-first",
-    "tab": "juku",
+    "tab": "申請服務",
     "region": "第一步",
     "title": "先定學校",
     "chips": [
@@ -359,25 +678,26 @@
     ],
     "desc": "同是設計修士，各校考法不同：藝大看作品集和研究計畫，武藏野美各課程有自己的題型，京都工纖有專門科目考試。先定 3 所目標校和專攻，再拿簡章去問私塾哪位老師教這一科。",
     "noteLabel": "一句話",
-    "note": "說不清你目標校考什麼的私塾，先不要付錢。"
+    "note": "說不清你目標校考什麼的私塾，先不要付錢。",
+    "group": "juku"
    },
    {
     "id": "juku-teacher",
-    "tab": "juku",
+    "tab": "申請服務",
     "region": "試聽時問",
     "title": "看老師",
     "chips": [
      "誰來上課",
-     "同專攻案例",
      "改幾次"
     ],
     "desc": "問清四件事：任課老師讀的是哪所學校哪個專攻；近兩年考上同一專攻的有幾人，同一個人考上幾所是否重複計算；作品集和研究計畫各改幾次；老師中途離職怎麼換。",
     "noteLabel": "一句話",
-    "note": "合格榜看同專攻人數，不看總數。"
+    "note": "合格榜看同專攻人數，不看總數。",
+    "group": "juku"
    },
    {
     "id": "juku-contract",
-    "tab": "juku",
+    "tab": "申請服務",
     "region": "簽約之前",
     "title": "看合約",
     "chips": [
@@ -387,16 +707,16 @@
     ],
     "desc": "要書面合約，不只看聊天記錄。上面應有總金額（入學金、教材費分列）、總課時與單價、有效期、退費算法、換老師和停課的處理。口頭答應的「考不上退款」也要寫進去，並寫明條件。",
     "noteLabel": "一句話",
-    "note": "分期付比一次付清穩妥。"
+    "note": "分期付比一次付清穩妥。",
+    "group": "juku"
    },
    {
     "id": "juku-refund",
-    "tab": "juku",
+    "tab": "申請服務",
     "region": "中途不讀",
     "title": "退費規則",
     "chips": [
      "滿 2 個月",
-     "超 5 萬日圓",
      "上限 2 萬"
     ],
     "desc": "在日本，法律規定的「學習塾」合約，期間超過 2 個月且總額超過 ¥50,000，可以中途解約。開課前最多扣 ¥11,000；開課後扣已上課的費用，另加 ¥20,000 或一個月學費中較低的一個，多收的要退。大學院美術私塾是否屬於這一類，要看課程內容。",
@@ -406,11 +726,12 @@
      "label": "官方說明",
      "href": "https://www.no-trouble.caa.go.jp/what/continuousservices/"
     },
-    "more": "<p>中文摘要。日本消費者廳《特定商取引法指南》「特定繼續的役務提供」：學習塾指為準備入學考試（幼稚園、小學除外）或補習學校課程而提供的學力教學，須在業者指定場所進行；只收重考生的課程不在範圍內。條件為期間超過 2 個月、總額超過 5 萬日圓。解約賠償上限：開課前 11,000 日圓；開課後為已提供服務的對價，加 2 萬日圓或一個月授課費中較低者。該頁沒有寫明大學院入試及美術實技課，個案請向消費生活中心確認。核對日期 2026-12-16。</p>"
+    "more": "<p>中文摘要。日本消費者廳《特定商取引法指南》「特定繼續的役務提供」：學習塾指為準備入學考試（幼稚園、小學除外）或補習學校課程而提供的學力教學，須在業者指定場所進行；只收重考生的課程不在範圍內。條件為期間超過 2 個月、總額超過 5 萬日圓。解約賠償上限：開課前 11,000 日圓；開課後為已提供服務的對價，加 2 萬日圓或一個月授課費中較低者。該頁沒有寫明大學院入試及美術實技課，個案請向消費生活中心確認。核對日期 2026-12-16。</p>",
+    "group": "juku"
    },
    {
     "id": "juku-cooling",
-    "tab": "juku",
+    "tab": "申請服務",
     "region": "剛簽約",
     "title": "八日解約",
     "chips": [
@@ -424,15 +745,15 @@
      "label": "官方說明",
      "href": "https://www.no-trouble.caa.go.jp/what/continuousservices/"
     },
-    "more": "<p>中文摘要。日本消費者廳《特定商取引法指南》「特定繼續的役務提供」：自收到法定書面之日起 8 日內，可以書面或電磁記錄解除合約；因業者不實告知或威迫而未行使的，期限過後仍可解除。核對日期 2026-12-16。</p>"
+    "more": "<p>中文摘要。日本消費者廳《特定商取引法指南》「特定繼續的役務提供」：自收到法定書面之日起 8 日內，可以書面或電磁記錄解除合約；因業者不實告知或威迫而未行使的，期限過後仍可解除。核對日期 2026-12-16。</p>",
+    "group": "juku"
    },
    {
     "id": "juku-help",
-    "tab": "juku",
+    "tab": "申請服務",
     "region": "談不攏時",
     "title": "打 188",
     "chips": [
-     "消費者熱線",
      "留好單據"
     ],
     "desc": "在日本撥 188，會轉到就近的消費生活中心。帶上合約、付款記錄、已上課時和聊天記錄。東京都 2020 年處理過留學生中途退學不獲退費的個案，委員會認為「一律不退」的條款可能超出法律容許的範圍，但該案沒有作出最後裁決。",
@@ -442,10 +763,11 @@
      "label": "官方說明",
      "href": "https://www.shouhiseikatu.metro.tokyo.lg.jp/sodan/kyusai/documents/88funsou201020.pdf"
     },
-    "more": "<p>中文摘要。東京都消費者被害救濟委員會 2020 年 10 月 20 日報告「日本語教育服務中途解約糾紛」：申請人為準備考大學院的留學生。委員會指出，中途解約後一律不退對應期間學費的特約，可能超出消費者契約法第 9 條所指的平均損害；升學課程是否屬特定商取引法的「語學教授」須看實際內容。因業者改由法院處理，委員會沒有作出解決方案。核對日期 2026-12-16。</p>"
+    "more": "<p>中文摘要。東京都消費者被害救濟委員會 2020 年 10 月 20 日報告「日本語教育服務中途解約糾紛」：申請人為準備考大學院的留學生。委員會指出，中途解約後一律不退對應期間學費的特約，可能超出消費者契約法第 9 條所指的平均損害；升學課程是否屬特定商取引法的「語學教授」須看實際內容。因業者改由法院處理，委員會沒有作出解決方案。核對日期 2026-12-16。</p>",
+    "group": "juku"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "仙台",
     "title": "東北大學",
@@ -457,10 +779,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "QS102",
-    "href": "https://www.tohoku.ac.jp/en/"
+    "href": "https://www.tohoku.ac.jp/en/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "名古屋",
     "title": "名古屋大",
@@ -472,10 +795,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "QS156",
-    "href": "https://en.nagoya-u.ac.jp/"
+    "href": "https://en.nagoya-u.ac.jp/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "福岡",
     "title": "九州大學",
@@ -487,10 +811,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "QS171",
-    "href": "https://www.kyushu-u.ac.jp/en/"
+    "href": "https://www.kyushu-u.ac.jp/en/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "札幌",
     "title": "北海道大",
@@ -502,10 +827,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "QS179",
-    "href": "https://www.global.hokudai.ac.jp/"
+    "href": "https://www.global.hokudai.ac.jp/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "筑波",
     "title": "筑波大學",
@@ -517,10 +843,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "QS351",
-    "href": "https://www.tsukuba.ac.jp/en/"
+    "href": "https://www.tsukuba.ac.jp/en/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "廣島",
     "title": "廣島大學",
@@ -532,10 +859,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "國立前十",
-    "href": "https://www.hiroshima-u.ac.jp/en"
+    "href": "https://www.hiroshima-u.ac.jp/en",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "神戶",
     "title": "神戶大學",
@@ -547,10 +875,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "地方國立",
-    "href": "https://www.kobe-u.ac.jp/en/"
+    "href": "https://www.kobe-u.ac.jp/en/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "金澤",
     "title": "金澤大學",
@@ -562,10 +891,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "地方國立",
-    "href": "https://www.kanazawa-u.ac.jp/"
+    "href": "https://www.kanazawa-u.ac.jp/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "新潟",
     "title": "新潟大學",
@@ -577,10 +907,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "地方國立",
-    "href": "https://www.niigata-u.ac.jp/"
+    "href": "https://www.niigata-u.ac.jp/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "熊本",
     "title": "熊本大學",
@@ -592,10 +923,11 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "地方國立",
-    "href": "https://www.kumamoto-u.ac.jp/"
+    "href": "https://www.kumamoto-u.ac.jp/",
+    "group": "schools"
    },
    {
-    "tab": "schools",
+    "tab": "院校比較",
     "mini": true,
     "region": "岡山",
     "title": "岡山大學",
@@ -607,11 +939,12 @@
     "len": "2 年；4 月／10 月入學",
     "req": "學士；日語授課多要 N1，英語項目交托福／雅思",
     "tag": "學費最高",
-    "href": "https://www.okayama-u.ac.jp/"
+    "href": "https://www.okayama-u.ac.jp/",
+    "group": "schools"
    },
    {
     "id": "section-4",
-    "tab": "docs",
+    "tab": "材料時程",
     "region": "申請材料",
     "badge": "重點文件",
     "title": "研究計畫",
@@ -626,10 +959,107 @@
     "primary": {
      "label": "WhatsApp 諮詢",
      "href": "https://wa.me/447947991572"
-    }
+    },
+    "group": "docs"
    },
    {
-    "tab": "docs",
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "東京",
+    "title": "早稻田大學",
+    "zh": "早稻田大學",
+    "en": "Waseda University",
+    "loc": "東京 Tokyo",
+    "prog": "運動科學研究科 Graduate School of Sport Sciences（修士 2 年）",
+    "fee": "以官網為準",
+    "len": "2027 年 4 月入學春期：12/15–1/6 出願，1/23 考試",
+    "req": "出願前先看研究指導一覽、聯絡導師；日語授課，另有英語授課項目",
+    "tag": "私立・體育",
+    "href": "https://www.waseda.jp/fsps/gsps/applicants/admissions/",
+    "group": "sports"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "東京",
+    "title": "筑波大學",
+    "zh": "筑波大學",
+    "en": "University of Tsukuba",
+    "loc": "東京 Tokyo",
+    "prog": "運動健康學位項目 Sport Wellness（博士前期）",
+    "fee": "以官網為準",
+    "len": "2027 年 4 月入學：2026 年 6 月出願、7 月考試，每年約同期",
+    "req": "東京茗荷谷校區上課；先看教員研究領域再報",
+    "tag": "國立・體育",
+    "href": "https://www.shp.taiiku.otsuka.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/sport-wellness_master_brochure2026.pdf",
+    "group": "sports"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "千葉",
+    "title": "順天堂大學",
+    "zh": "順天堂大學",
+    "en": "Juntendo University",
+    "loc": "千葉 Chiba",
+    "prog": "運動健康科學研究科 Health and Sports Science（博士前期 2 年）",
+    "fee": "首年 ¥825,000（2025 年度簡章）",
+    "len": "C 日程：2027/1/20–2/3 出願，2/20 考試",
+    "req": "日語 N1，或 N2 總分 112 以上（或留考日語 200 以上）",
+    "tag": "私立・體育",
+    "href": "https://www.juntendo.ac.jp/academics/graduate/hss/",
+    "group": "sports"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "東京",
+    "title": "一橋大學",
+    "zh": "一橋大學",
+    "en": "Hitotsubashi University",
+    "loc": "東京 Tokyo",
+    "prog": "經營管理研究科 經營分析項目 Business Administration（修士）",
+    "fee": "以官網為準",
+    "len": "2027 年度分第 1、2 期招生，看當期簡章",
+    "req": "有外國人特別選考；入學首半年集中學日語，另設留學生專用研討課",
+    "tag": "國立・經營",
+    "href": "https://www.sba.hub.hit-u.ac.jp/admission/guidebook/asset/6-1_2027.pdf",
+    "group": "business"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "兵庫",
+    "title": "神戶大學",
+    "zh": "神戶大學",
+    "en": "Kobe University",
+    "loc": "兵庫 Hyogo",
+    "prog": "經營學研究科 博士前期 Business Administration",
+    "fee": "以官網為準",
+    "len": "外國人特別學生選考，時間看當期簡章",
+    "req": "學力考試＋面試＋書面審查",
+    "tag": "國立・經營",
+    "href": "https://b.kobe-u.ac.jp/admission/phd/",
+    "group": "business"
+   },
+   {
+    "tab": "學科規劃",
+    "mini": true,
+    "region": "東京",
+    "title": "早稻田大學",
+    "zh": "早稻田大學",
+    "en": "Waseda University",
+    "loc": "東京 Tokyo",
+    "prog": "商學研究科 Graduate School of Commerce（修士）",
+    "fee": "以官網為準",
+    "len": "2027 年 4 月／9 月入學，一般入試分期招生",
+    "req": "筆試範圍和參考書看簡章；2028 年起專修重新編排",
+    "tag": "私立・經營",
+    "href": "https://www.waseda.jp/fcom/gsc/applicants",
+    "group": "business"
+   },
+   {
+    "tab": "材料時程",
     "region": "申請材料",
     "badge": "清單",
     "title": "出願材料",
@@ -641,26 +1071,25 @@
     ],
     "desc": "學歷或預畢業證明、成績單、履歷、語言成績、推薦信、研究計畫及畢業論文摘要；藝術設計方向可能另需作品集。",
     "noteLabel": "格式",
-    "note": "翻譯、認證與寄送規格按校方要求準備。"
+    "note": "翻譯、認證與寄送規格按校方要求準備。",
+    "group": "docs"
    },
    {
     "id": "section-5",
-    "tab": "docs",
+    "tab": "材料時程",
     "region": "時間安排",
-    "badge": "12–18 個月",
     "title": "時間線",
     "chips": [
-     "4 月入學",
-     "9／10 月入學",
-     "各校日期不同"
+     "4 月入學"
     ],
     "desc": "① 確認專業、語言、預算與入學季 → ② 比較研究科與導師 → ③ 準備研究計畫與語言考試 → ④ 依簡章出願、筆試面試 → ⑤ 辦理入學、住宿與在留手續。",
     "noteLabel": "說明",
-    "note": "12–18 個月是準備建議，不是統一申請期限。"
+    "note": "12–18 個月是準備建議，不是統一申請期限。",
+    "group": "docs"
    },
    {
     "id": "budget-20w",
-    "tab": "budget",
+    "tab": "費用資助",
     "region": "預算估算",
     "title": "二十萬夠",
     "chips": [
@@ -675,18 +1104,14 @@
      "label": "官方說明",
      "href": "https://www.studyinjapan.go.jp/ja/life/cost-of-living/"
     },
-    "more": "<p>國立大學標準額：入學金 282,000 日圓、大學院授業料年額 535,800 日圓（文部科學省省令）。JASSO 令和 5 年度私費留學生生活實態調查：全國平均每月生活費約 105,000 日圓，住居費全國 41,000、東京 57,000、九州 29,000、東北 26,000、北海道 34,000 日圓。地方每月 8.5 萬為 OTC 按住居費差額估算。匯率：中國外匯交易中心 2026-12-07 中間價 100 日圓＝4.1609 元。核對日期 2026-12-09。</p>"
+    "more": "<p>國立大學標準額：入學金 282,000 日圓、大學院授業料年額 535,800 日圓（文部科學省省令）。JASSO 令和 5 年度私費留學生生活實態調查：全國平均每月生活費約 105,000 日圓，住居費全國 41,000、東京 57,000、九州 29,000、東北 26,000、北海道 34,000 日圓。地方每月 8.5 萬為 OTC 按住居費差額估算。匯率：中國外匯交易中心 2026-12-07 中間價 100 日圓＝4.1609 元。核對日期 2026-12-09。</p>",
+    "group": "budget"
    },
    {
     "id": "budget-rise",
-    "tab": "budget",
+    "tab": "費用資助",
     "region": "2027 起",
     "title": "學費分檔",
-    "chips": [
-     "東北 ¥90 萬",
-     "岡山 ¥134 萬",
-     "標準 ¥53.6 萬"
-    ],
     "desc": "2027 年 4 月起，部分國立大學對留學生單獨收費：東北大學修士留學生 ¥900,000／年，岡山大學 ¥1,339,500／年；廣島大學只對 2028 年起入學的本科留學生加 15%，研究生不變。多數國立仍按標準額 ¥535,800。",
     "noteLabel": "一句話",
     "note": "「國立都一樣便宜」已經不成立，報名前逐校查當年留學生學費。",
@@ -694,18 +1119,14 @@
      "label": "官方說明",
      "href": "https://www.tohoku.ac.jp/japanese/newimg/newsimg/news20251201_info.pdf"
     },
-    "more": "<p>東北大學 2025-12-01 公布：2027 年 4 月以後入學的學士及修士外國人留學生授業料由 535,800 日圓改為 900,000 日圓，在讀生不變，博士課程不改。岡山大學 2026-06-25 公布：2027 年 4 月入學留學生授業料年額 1,339,500 日圓。廣島大學 2026-11-25 公布：2028 年 4 月起入學的學部留學生授業料 616,170 日圓，大學院生不適用。核對日期 2026-12-09。</p>"
+    "more": "<p>東北大學 2025-12-01 公布：2027 年 4 月以後入學的學士及修士外國人留學生授業料由 535,800 日圓改為 900,000 日圓，在讀生不變，博士課程不改。岡山大學 2026-06-25 公布：2027 年 4 月入學留學生授業料年額 1,339,500 日圓。廣島大學 2026-11-25 公布：2028 年 4 月起入學的學部留學生授業料 616,170 日圓，大學院生不適用。核對日期 2026-12-09。</p>",
+    "group": "budget"
    },
    {
     "id": "budget-city",
-    "tab": "budget",
+    "tab": "費用資助",
     "region": "按地區",
     "title": "生活費",
-    "chips": [
-     "東京 ¥5.7 萬房租",
-     "九州 ¥2.9 萬",
-     "東北 ¥2.6 萬"
-    ],
     "desc": "JASSO 統計留學生每月房租：東京約 ¥57,000，北海道 ¥34,000，九州 ¥29,000，中國地方 ¥26,000，東北 ¥26,000。不去東京大阪，單房租一年就能省 ¥30 萬左右。",
     "noteLabel": "一句話",
     "note": "預算有限就選福岡、仙台、札幌、廣島這類地方大城市。",
@@ -713,18 +1134,14 @@
      "label": "官方說明",
      "href": "https://www.studyinjapan.go.jp/ja/life/accomodation/"
     },
-    "more": "<p>JASSO 令和 5 年度私費外國人留學生生活實態調查「居住地域別住居費」：全國平均 41,000 日圓，東京 57,000，北海道 34,000，東北 26,000，關東 51,000，中部 30,000，近畿 40,000，中國 26,000，四國 27,000，九州 29,000。核對日期 2026-12-09。</p>"
+    "more": "<p>JASSO 令和 5 年度私費外國人留學生生活實態調查「居住地域別住居費」：全國平均 41,000 日圓，東京 57,000，北海道 34,000，東北 26,000，關東 51,000，中部 30,000，近畿 40,000，中國 26,000，四國 27,000，九州 29,000。核對日期 2026-12-09。</p>",
+    "group": "budget"
    },
    {
     "id": "budget-work",
-    "tab": "budget",
-    "region": "資格外活動",
+    "tab": "簽證行前",
+    "region": "日本讀研",
     "title": "打工",
-    "chips": [
-     "每週 28 小時",
-     "長假可全職",
-     "先申請許可"
-    ],
     "desc": "留學簽證要先申請「資格外活動許可」才能打工，上課期間每週最多 28 小時，學校長假期間每天最多 8 小時。打工能補生活費，但不要把學費算在打工收入上。",
     "noteLabel": "一句話",
     "note": "打工是補貼，不是學費來源；修士課程忙，按每週 15–20 小時算比較實際。",
@@ -732,26 +1149,23 @@
      "label": "官方說明",
      "href": "https://www.moj.go.jp/isa/applications/procedures/16-8.html"
     },
-    "more": "<p>出入國在留管理廳：持「留學」在留資格者經資格外活動許可，可每週 28 小時以內從事兼職；所屬教育機關長期休業期間每日 8 小時以內。核對日期 2026-12-09。</p>"
+    "more": "<p>出入國在留管理廳：持「留學」在留資格者經資格外活動許可，可每週 28 小時以內從事兼職；所屬教育機關長期休業期間每日 8 小時以內。核對日期 2026-12-09。</p>",
+    "group": "visa"
    },
    {
     "id": "section-6",
-    "tab": "service",
+    "tab": "申請服務",
     "region": "費用",
     "badge": "書面報價",
     "title": "費用",
-    "chips": [
-     "需求諮詢免費",
-     "按院校數報價",
-     "第三方另計"
-    ],
     "desc": "選校與申請規劃按院校數、研究方向、文件修改輪次及面試支援報價。學費生活費按院校及城市計算；出願、考試、翻譯、簽證、住宿與保險另計。",
     "noteLabel": "注意",
-    "note": "不一概視為免費代辦；錄取、獎學金及在留許可由相關機構決定。"
+    "note": "不一概視為免費代辦；錄取、獎學金及在留許可由相關機構決定。",
+    "group": "service"
    },
    {
     "id": "section-7",
-    "tab": "service",
+    "tab": "申請服務",
     "region": "OTC 服務",
     "badge": "立即諮詢",
     "title": "服務聯絡",
@@ -770,7 +1184,8 @@
     "secondary": {
      "label": "電郵",
      "href": "mailto:office@overseasuk.com"
-    }
+    },
+    "group": "service"
    }
   ],
   "footer": "<span id=\"section-8\">資料核查：2026年12月16日（設計修士、私塾退費）；2026年12月9日（院校學費、生活費）；其餘 2026年10月28日。具體資格、日期、費用及選拔方式以申請研究科當期簡章為準。</span>"

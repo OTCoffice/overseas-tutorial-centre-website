@@ -1,4 +1,5 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-regions.cjs')('affordable-france-public-masters', directory));
 const a = require('./affordable-france-public-masters.json');
 const W = '/zh/services/affordable-france-public-masters/#topic-4';
 module.exports = () => {
@@ -8,13 +9,12 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/affordable-study-abroad/">平價留學</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/affordable-study-abroad/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ["路線總覽", "選校申請", "學費簽證", "住房補貼", "預算拆分", "求職居留", "轉工作簽", "入籍條件", "服務問答"].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '潤學案例', subtitle: '法國公立碩士學費、簽證資金、住房補貼、求職居留、轉工作和入籍條件，共 33 項；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋學費、房補、入籍', groupTitle: '潤學案例',
-    tabs, tipLabel: '先說清楚', tip: '法國公立碩士便宜在學費，難在法語：找工作和入籍都要 B2，兩年從零學到 B2 很吃力。預算和時間是估算。不包錄取、不包工作、不包居留和入籍，交錢包身份的千萬別信。',
+    tipLabel: '先說清楚', tip: '法國公立碩士便宜在學費，難在法語：找工作和入籍都要 B2，兩年從零學到 B2 很吃力。預算和時間是估算。不包錄取、不包工作、不包居留和入籍，交錢包身份的千萬別信。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

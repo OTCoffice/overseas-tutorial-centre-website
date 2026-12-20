@@ -1,16 +1,16 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-destinations.cjs')('hong-kong-research-degree-application', directory));
 const a = require('./hong-kong-research-degree-application.json');
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/phd-application-coaching/">');
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 香港研博</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/phd-application-coaching/">博士申請</a> / 香港研博</nav>');
-    const tabs = a.dir.tabs.map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: a.dir.title, subtitle: a.dir.subtitle,
     searchPlaceholder: a.dir.search, groupTitle: a.dir.group || '專業與要點', groups: a.groups,
-    tabs, tipLabel: '先說清楚', tip: a.dir.tip,
+    tipLabel: '先說清楚', tip: a.dir.tip,
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

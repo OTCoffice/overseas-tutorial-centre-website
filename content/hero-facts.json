@@ -1,4 +1,5 @@
 {
+ "/zh/services/italy-media-masters/": [{"tab":"申請概覽","value":"申請概覽","count":"1 項","note":"學位類型"},{"tab":"學科規劃","value":"學科規劃","count":"4 項","note":"傳媒方向、博士規劃"},{"tab":"院校比較","value":"院校比較","count":"10 項","note":"博洛尼亞、帕多瓦、米蘭大學等"},{"tab":"入學要求","value":"入學要求","count":"1 項","note":"授課語言"},{"tab":"材料時程","value":"材料時程","count":"1 項","note":"申請時程"},{"tab":"費用資助","value":"費用資助","count":"7 項","note":"學費預算、地區助學"},{"tab":"簽證行前","value":"簽證行前","count":"4 項","note":"行前準備、畢業留居"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/japan-highly-skilled-professional": [{"value":"修士畢業","count":"2 例","note":"年薪與永住年限","href":"#masters-points"},{"value":"計算積分","count":"試算","note":"填入年齡及薪金","href":"#calculator"},{"value":"申請條件","count":"3 類","note":"按工作內容選擇","href":"#requirements"}],
  "/zh/services/diploma-to-degree-abroad": [{"value":"一年預算","count":"4 例","note":"學費與食宿","href":"#one-year-budget"},{"value":"院校","count":"銜接","note":"按國家查課程","href":"#uk-ugm-business"},{"value":"工作","count":"規定","note":"簽證與打工","href":"#work-study"},{"value":"申請","count":"文件","note":"成績單和課綱","href":"#docs"}],
  "/zh/services/gaokao-english": [{"value":"錯因","count":"3 類","note":"選哪段課文","href":"#check"},{"value":"教案","count":"5 步","note":"60 分鐘課程","href":"#lesson"},{"value":"練習","count":"4 題","note":"原創短文及講解","href":"#practice"},{"value":"參考","count":"3 篇","note":"教研建議及試題評析","href":"#directory"}],
@@ -70,27 +71,8 @@
   }
 ],
  "/zh/services/korea-art-design-study": [{"label": "院校比較", "value": "16 所設計院校", "note": "", "href": "#directory"}, {"label": "作品準備", "value": "作品集與韓語", "note": "", "href": "#portfolio"}, {"label": "留學預算", "value": "學費與減免", "note": "", "href": "#cost"}, {"label": "申請服務", "value": "流程與報價", "note": "", "href": "#service"}],
- "/zh/services/ireland-masters/": [
-  {"href": "#section-tcd", "label": "都柏林聖三一大學（5 項）", "value": "商科・計算機", "note": "商科・計算機"},
-  {"href": "#section-ucd", "label": "都柏林大學（5 項）", "value": "商科・計算機", "note": "商科・計算機"},
-  {"href": "#section-ucc", "label": "科克大學（5 項）", "value": "商科・語言", "note": "商科・語言"},
-  {"href": "#section-galway", "label": "高威大學（4 項）", "value": "人工智能・金融", "note": "人工智能・金融"},
-  {"href": "#section-ul", "label": "利默里克大學（4 項）", "value": "金融・英語教學", "note": "金融・英語教學"},
-  {"href": "#section-dcu", "label": "都柏林城市大學（4 項）", "value": "計算機・翻譯", "note": "計算機・翻譯"},
-  {"href": "#section-other", "label": "其他大學（5 項）", "value": "梅努斯・都柏林理工", "note": "梅努斯・都柏林理工"},
-  {"href": "#section-rules", "label": "留學須知（4 項）", "value": "均分・留愛・資金", "note": "均分・留愛・資金"}
- ],
- "/zh/services/hong-kong-taught-masters/": [
-  {"href": "#section-hku", "label": "香港大學（5 項）", "value": "工程・商科・JD", "note": "工程・商科・JD"},
-  {"href": "#section-cuhk", "label": "香港中文大學（5 項）", "value": "中文・社工・法律", "note": "中文・社工・法律"},
-  {"href": "#section-hkust", "label": "香港科技大學（3 項）", "value": "資訊系統・商科", "note": "資訊系統・商科"},
-  {"href": "#section-polyu", "label": "香港理工大學（4 項）", "value": "社工・市場管理", "note": "社工・市場管理"},
-  {"href": "#section-cityu", "label": "香港城市大學（4 項）", "value": "計算機・法律", "note": "計算機・法律"},
-  {"href": "#section-other", "label": "其他院校（4 項）", "value": "浸大・教大・都大", "note": "浸大・教大・都大"},
-  {"href": "#section-ai", "label": "人工智能（9 項）", "value": "背景・學費・截止", "note": "背景・學費・截止"},
-  {"href": "#section-rules", "label": "面試留港（3 項）", "value": "面試・IANG", "note": "面試・IANG"},
-  {"href": "#section-commute", "label": "跨境通勤（2 項）", "value": "認證・口岸時間", "note": "認證・口岸時間"}
- ],
+ "/zh/services/ireland-masters/": [{"tab":"申請概覽","value":"申請概覽","count":"2 項","note":"選校方向"},{"tab":"學科規劃","value":"學科規劃","count":"9 項","note":"行銷碩士、商管碩士、理工碩士等"},{"tab":"院校比較","value":"院校比較","count":"32 項","note":"都柏林聖三一大學、都柏林大學、科克大學等"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"成績要求"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"申請準備"},{"tab":"費用資助","value":"費用資助","count":"2 項","note":"學費預算"},{"tab":"簽證行前","value":"簽證行前","count":"2 項","note":"簽證居留"},{"tab":"申請服務","value":"申請服務","count":"3 項","note":"專業代辦"}],
+ "/zh/services/hong-kong-taught-masters/": [{"tab":"申請概覽","value":"申請概覽","count":"2 項","note":"申請安排"},{"tab":"學科規劃","value":"學科規劃","count":"17 項","note":"商管碩士、傳媒碩士、人工智能等"},{"tab":"院校比較","value":"院校比較","count":"27 項","note":"香港大學、香港中文大學、香港科技大學等"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"學歷語言"},{"tab":"材料時程","value":"材料時程","count":"3 項","note":"材料面試"},{"tab":"費用資助","value":"費用資助","count":"2 項","note":"費用預算"},{"tab":"簽證行前","value":"簽證行前","count":"4 項","note":"跨境通勤、畢業留港"},{"tab":"申請服務","value":"申請服務","count":"3 項","note":"專業代辦"}],
  "/zh/publishing": [
   {"tab": "far", "value": "遠東文庫", "count": "10 種", "note": "博德亞洲、美洲旅行文獻"},
   {"tab": "lit", "value": "文學譯本", "count": "10 種", "note": "威爾斯、康拉德、吉爾曼等"},
@@ -284,62 +266,7 @@
    "note": "代辦與評估"
   }
  ],
- "/zh/services/korea-masters-application": [
-  {
-   "tab": "overview",
-   "value": "選校方向",
-   "count": "6 項",
-   "note": "流程、學制、授課語言、傳媒"
-  },
-  {
-   "tab": "sky",
-   "value": "SKY 行銷",
-   "count": "3 項",
-   "note": "延世、首爾大、高麗"
-  },
-  {
-   "tab": "seoul",
-   "value": "首爾院校",
-   "count": "8 項",
-   "note": "首爾大、高麗、延世、弘益等"
-  },
-  {
-   "tab": "national",
-   "value": "地方國立",
-   "count": "9 項",
-   "note": "釜山、慶北、全南等"
-  },
-  {
-   "tab": "requirements",
-   "value": "入學要求",
-   "count": "4 項",
-   "note": "學歷、語言門檻、跨科"
-  },
-  {
-   "tab": "apply",
-   "value": "材料時程",
-   "count": "5 項",
-   "note": "時程、文件、文書、面試"
-  },
-  {
-   "tab": "cost",
-   "value": "費用資助",
-   "count": "4 項",
-   "note": "學費、生活、獎學金"
-  },
-  {
-   "tab": "visa",
-   "value": "簽證行前",
-   "count": "7 項",
-   "note": "資金證明、打工、求職"
-  },
-  {
-   "tab": "service",
-   "value": "申請服務",
-   "count": "4 項",
-   "note": "服務內容與費用"
-  }
- ],
+ "/zh/services/korea-masters-application": [{"tab":"申請概覽","value":"申請概覽","count":"3 項","note":"申請流程"},{"tab":"學科規劃","value":"學科規劃","count":"10 項","note":"行銷碩士、傳媒碩士、商管碩士等"},{"tab":"院校比較","value":"院校比較","count":"18 項","note":"首爾院校、地方國立、選校方法"},{"tab":"入學要求","value":"入學要求","count":"4 項","note":"申請資格"},{"tab":"材料時程","value":"材料時程","count":"5 項","note":"申請準備"},{"tab":"費用資助","value":"費用資助","count":"4 項","note":"留學預算"},{"tab":"簽證行前","value":"簽證行前","count":"7 項","note":"文件、住宿與行前安排"},{"tab":"申請服務","value":"申請服務","count":"4 項","note":"專業代辦與費用"}],
  "/zh/countries/germany": [
   {
    "tab": "costs",
@@ -1365,44 +1292,7 @@
    "note": "查課程全名、院校及授課地點"
   }
  ],
- "/zh/services/masters-country-planning": [
-  {
-   "tab": "英澳對比",
-   "label": "英澳對比",
-   "value": "9 項",
-   "note": "工簽、費用、選校、分數線"
-  },
-  {
-   "tab": "費用預算",
-   "label": "英國簽證",
-   "value": "£558",
-   "note": "申請費；醫療附加費每年 £776"
-  },
-  {
-   "tab": "費用預算",
-   "label": "資金證明",
-   "value": "£1,570／月",
-   "note": "倫敦生活費，最多 9 個月"
-  },
-  {
-   "tab": "留服認證",
-   "label": "留服認證",
-   "value": "360 元",
-   "note": "每份，網上申請"
-  },
-  {
-   "tab": "國別比較",
-   "label": "香港 IANG",
-   "value": "24 個月",
-   "note": "畢業 6 個月內申請"
-  },
-  {
-   "tab": "交換實習",
-   "label": "交換實習",
-   "value": "6 項",
-   "note": "大三下交換還是實習"
-  }
- ],
+ "/zh/services/masters-country-planning": [{"tab":"申請概覽","value":"申請概覽","count":"12 項","note":"國別比較、英澳學制、升學選擇"},{"tab":"學科規劃","value":"學科規劃","count":"14 項","note":"文社跨科、學科認證、交換實習"},{"tab":"院校比較","value":"院校比較","count":"4 項","note":"英澳選校"},{"tab":"入學要求","value":"入學要求","count":"10 項","note":"均分選校、語言成績"},{"tab":"材料時程","value":"材料時程","count":"8 項","note":"申請時程、交換材料"},{"tab":"費用資助","value":"費用資助","count":"5 項","note":"留學預算、公派留學"},{"tab":"簽證行前","value":"簽證行前","count":"2 項","note":"資金證明、畢業工簽"},{"tab":"申請服務","value":"申請服務","count":"6 項","note":"專業代辦"}],
  "/zh/services/new-zealand-aewv": [
   {
    "tab": "英語要求",
@@ -2681,32 +2571,7 @@
    "note": "模考、試堂、班型、時間"
   }
  ],
- "/zh/services/hong-kong-maritime-logistics-masters": [
-  {
-   "tab": "航運物流",
-   "label": "航運獎學",
-   "value": "學費全免",
-   "note": "理大全日制班，畢業留港 36 個月"
-  },
-  {
-   "tab": "航運物流",
-   "label": "理大截止",
-   "value": "2月25日",
-   "note": "2027 入學主輪"
-  },
-  {
-   "tab": "供應鏈",
-   "label": "供應鏈碩",
-   "value": "6 個",
-   "note": "理大、城大、科大、港大"
-  },
-  {
-   "tab": "海商法",
-   "label": "海商法",
-   "value": "須法學",
-   "note": "城大、港大 LLM 一般要法律學位"
-  }
- ],
+ "/zh/services/hong-kong-maritime-logistics-masters": [{"tab":"申請概覽","value":"申請概覽","count":"1 項","note":"選科重點"},{"tab":"學科規劃","value":"學科規劃","count":"3 項","note":"職涯方向"},{"tab":"院校比較","value":"院校比較","count":"10 項","note":"航運物流、供應鏈、海商法"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"學歷背景"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"材料輪次"},{"tab":"費用資助","value":"費用資助","count":"1 項","note":"獎學金"},{"tab":"簽證行前","value":"簽證行前","count":"1 項","note":"入學準備"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/canada-us-study-work-compare": [
   {
    "tab": "加拿大",
@@ -3781,64 +3646,7 @@
    "note": "證書、文憑、學士"
   }
  ],
- "/zh/services/us-masters-school-selection": [
-  {
-   "tab": "名校項目",
-   "label": "",
-   "value": "名校項目",
-   "note": "雅思不到 7 才算衝刺",
-   "count": "5 項"
-  },
-  {
-   "tab": "主申院校",
-   "label": "",
-   "value": "主申院校",
-   "note": "東北、羅徹斯特、福特漢姆",
-   "count": "5 項"
-  },
-  {
-   "tab": "保底院校",
-   "label": "",
-   "value": "保底院校",
-   "note": "語言已達標、有錄取先例",
-   "count": "5 項"
-  },
-  {
-   "tab": "語言門檻",
-   "label": "",
-   "value": "語言門檻",
-   "note": "6.5 要刷到 7",
-   "count": "4 項"
-  },
-  {
-   "tab": "申請材料",
-   "label": "",
-   "value": "申請材料",
-   "note": "文書、推薦信、影片",
-   "count": "4 項"
-  },
-  {
-   "tab": "時間節點",
-   "label": "",
-   "value": "時間節點",
-   "note": "27 秋季：1–2 月第二輪",
-   "count": "3 項"
-  },
-  {
-   "tab": "委託費用",
-   "label": "",
-   "value": "委託費用",
-   "note": "合作院校免代辦費",
-   "count": "2 項"
-  },
-  {
-   "tab": "常見問題",
-   "label": "",
-   "value": "常見問題",
-   "note": "中介全衝怎麼辦",
-   "count": "4 項"
-  }
- ],
+ "/zh/services/us-masters-school-selection": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"選校策略"},{"tab":"學科規劃","value":"學科規劃","count":"3 項","note":"商科方向"},{"tab":"院校比較","value":"院校比較","count":"12 項","note":"衝刺院校、主申院校、備選院校"},{"tab":"入學要求","value":"入學要求","count":"3 項","note":"成績要求"},{"tab":"材料時程","value":"材料時程","count":"8 項","note":"申請材料、申請時程"},{"tab":"費用資助","value":"費用資助","count":"2 項","note":"就讀預算"},{"tab":"簽證行前","value":"簽證行前","count":"1 項","note":"赴美準備"},{"tab":"申請服務","value":"申請服務","count":"4 項","note":"專業代辦、語言輔導"}],
  "/zh/universities/italy/sapienza-university-of-rome": [
   {
    "value": "學校概況",
@@ -4177,50 +3985,7 @@
    "href": "#directory"
   }
  ],
- "/zh/services/uk-university-application": [
-  {
-   "value": "收費",
-   "count": "4 項",
-   "note": "除 G5 全免",
-   "href": "#sec-fee"
-  },
-  {
-   "value": "G5名校",
-   "count": "5 項",
-   "note": "另行報價",
-   "href": "#sec-g5"
-  },
-  {
-   "value": "倫敦",
-   "count": "2 項",
-   "note": "國王、瑪麗女王",
-   "href": "#sec-ldn"
-  },
-  {
-   "value": "英格蘭",
-   "count": "14 項",
-   "note": "羅素集團為主",
-   "href": "#sec-eng"
-  },
-  {
-   "value": "蘇威北愛",
-   "count": "5 項",
-   "note": "愛丁堡等",
-   "href": "#sec-sco"
-  },
-  {
-   "value": "流程",
-   "count": "3 項",
-   "note": "評估到簽證",
-   "href": "#sec-flow"
-  },
-  {
-   "value": "常見問題",
-   "count": "3 項",
-   "note": "費用與雅思",
-   "href": "#sec-faq"
-  }
- ],
+ "/zh/services/uk-university-application": [{"tab":"申請概覽","value":"申請概覽","count":"2 項","note":"申請流程"},{"tab":"學科規劃","value":"學科規劃","count":"3 項","note":"商管碩士、藝術設計、理工碩士"},{"tab":"院校比較","value":"院校比較","count":"26 項","note":"五所名校、倫敦其他院校、英格蘭其他院校等"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"成績與語言"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"碩士申請、文書準備"},{"tab":"費用資助","value":"費用資助","count":"2 項","note":"留學預算、獎學金"},{"tab":"簽證行前","value":"簽證行前","count":"1 項","note":"行前準備"},{"tab":"申請服務","value":"申請服務","count":"4 項","note":"代辦收費"}],
  "/zh/services/art-history-masters-schools": [
   {
    "value": "精選",
@@ -4340,74 +4105,7 @@
    "note": "旗下出版社：譯叢、文學、教輔"
   }
  ],
- "/zh/services/japan-graduate-application": [
-  {
-   "tab": "route",
-   "value": "申請路線",
-   "count": "5 項",
-   "note": "修士、研究生、社會人"
-  },
-  {
-   "tab": "select",
-   "value": "選校與要求",
-   "count": "2 項",
-   "note": "導師、入學要求"
-  },
-  {
-   "tab": "design",
-   "value": "設計修士",
-   "count": "7 項",
-   "note": "藝大、武藏野美、多摩美"
-  },
-  {
-   "tab": "medical",
-   "value": "醫學讀研",
-   "count": "8 項",
-   "note": "博士、修士、國考"
-  },
-  {
-   "tab": "phd",
-   "value": "工學博士",
-   "count": "6 項",
-   "note": "科大、東大、津貼、就業"
-  },
-  {
-   "tab": "juku",
-   "value": "私塾挑選",
-   "count": "6 項",
-   "note": "合約、退費、188"
-  },
-  {
-   "tab": "schools",
-   "value": "地方國立",
-   "count": "11 項",
-   "note": "東北・九大・北大等"
-  },
-  {
-   "tab": "bizsport",
-   "value": "商科體育",
-   "count": "6 項",
-   "note": "早大、筑波、一橋等"
-  },
-  {
-   "tab": "docs",
-   "value": "材料與時間",
-   "count": "3 項",
-   "note": "研究計畫、出願"
-  },
-  {
-   "tab": "budget",
-   "value": "預算估算",
-   "count": "4 項",
-   "note": "20 萬夠不夠、漲價"
-  },
-  {
-   "tab": "service",
-   "value": "費用與服務",
-   "count": "2 項",
-   "note": "OTC 服務與聯絡"
-  }
- ],
+ "/zh/services/japan-graduate-application": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"學位選擇"},{"tab":"學科規劃","value":"學科規劃","count":"27 項","note":"設計碩士、醫學研究、工學博士等"},{"tab":"院校比較","value":"院校比較","count":"11 項","note":"地方國立"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"報考資格"},{"tab":"材料時程","value":"材料時程","count":"3 項","note":"申請準備"},{"tab":"費用資助","value":"費用資助","count":"3 項","note":"留學預算"},{"tab":"簽證行前","value":"簽證行前","count":"2 項","note":"在留資格"},{"tab":"申請服務","value":"申請服務","count":"8 項","note":"專業代辦、私塾挑選"}],
  "/zh/": [
   {
    "tab": "g0",
@@ -4439,12 +4137,7 @@
    "note": "旗下出版社：譯叢、文學、教輔"
   }
  ],
- "/zh/services/hong-kong-research-degree-application": [
-  {"tab": "獎學資助", "label": "", "value": "獎學資助", "note": "博士獎學金、助學金、學費", "count": "4 項"},
-  {"tab": "八校研博", "label": "", "value": "八校研博", "note": "港大、中大、科大等", "count": "8 項"},
-  {"tab": "申請要點", "label": "", "value": "申請要點", "note": "時間線、導師、計劃書", "count": "3 項"},
-  {"tab": "服務內容", "label": "", "value": "服務內容", "note": "免費評估、代辦費", "count": "2 項"}
- ],
+ "/zh/services/hong-kong-research-degree-application": [{"tab":"申請概覽","value":"申請概覽","count":"1 項","note":"學位選擇"},{"tab":"學科規劃","value":"學科規劃","count":"2 項","note":"研究方向、研究方法"},{"tab":"院校比較","value":"院校比較","count":"8 項","note":"八校研博"},{"tab":"入學要求","value":"入學要求","count":"1 項","note":"申請資格"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"研究計畫與時程"},{"tab":"費用資助","value":"費用資助","count":"4 項","note":"獎學資助"},{"tab":"簽證行前","value":"簽證行前","count":"1 項","note":"入學準備"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/doctor-career-change": [
     {
       "tab": "轉行方向",
@@ -4869,118 +4562,8 @@
    "note": "能做與不包"
   }
  ],
- "/zh/services/affordable-france-public-masters": [
-  {
-   "tab": "路線總覽",
-   "value": "路線總覽",
-   "count": "4 項",
-   "note": "五步：讀碩到入籍"
-  },
-  {
-   "tab": "選校申請",
-   "value": "選校申請",
-   "count": "4 項",
-   "note": "英授雅思 6.5／法授 B2"
-  },
-  {
-   "tab": "學費簽證",
-   "value": "學費簽證",
-   "count": "4 項",
-   "note": "差異費 €3,950／年"
-  },
-  {
-   "tab": "住房補貼",
-   "value": "住房補貼",
-   "count": "3 項",
-   "note": "自費生基本拿不到"
-  },
-  {
-   "tab": "預算拆分",
-   "value": "預算拆分",
-   "count": "3 項",
-   "note": "12–15 萬起步"
-  },
-  {
-   "tab": "求職居留",
-   "value": "求職居留",
-   "count": "3 項",
-   "note": "畢業一年求職居留"
-  },
-  {
-   "tab": "轉工作簽",
-   "value": "轉工作簽",
-   "count": "3 項",
-   "note": "受薪或人才護照"
-  },
-  {
-   "tab": "入籍條件",
-   "value": "入籍條件",
-   "count": "5 項",
-   "note": "2 年＋B2＋公民考試"
-  },
-  {
-   "tab": "服務問答",
-   "value": "服務問答",
-   "count": "4 項",
-   "note": "申請費 ¥2,800"
-  }
- ],
- "/zh/services/affordable-small-country-masters": [
-  {
-   "tab": "路線總覽",
-   "value": "路線總覽",
-   "count": "4 項",
-   "note": "五步：算賬到入學"
-  },
-  {
-   "tab": "奧地利",
-   "value": "奧地利",
-   "count": "6 項",
-   "note": "學費 €753／學期"
-  },
-  {
-   "tab": "西班牙",
-   "value": "西班牙",
-   "count": "6 項",
-   "note": "資金 €600／月"
-  },
-  {
-   "tab": "捷克",
-   "value": "捷克",
-   "count": "5 項",
-   "note": "捷語授課免學費"
-  },
-  {
-   "tab": "預算拆分",
-   "value": "預算拆分",
-   "count": "4 項",
-   "note": "三國總賬估算"
-  },
-  {
-   "tab": "申請材料",
-   "value": "申請材料",
-   "count": "3 項",
-   "note": "雅思 6 起投"
-  },
-  {
-   "tab": "打工生活",
-   "value": "打工生活",
-   "count": "3 項",
-   "note": "每週 20–30 小時"
-  },
-  {
-   "tab": "畢業留下",
-   "value": "畢業留下",
-   "count": "3 項",
-   "note": "三國都有求職居留"
-  },
-  {
-   "tab": "服務問答",
-   "value": "服務問答",
-   "count": "4 項",
-   "note": "不包錄取"
-  }
- ],
+ "/zh/services/affordable-france-public-masters": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"留學案例"},{"tab":"學科規劃","value":"學科規劃","count":"2 項","note":"課程方向、學徒碩士"},{"tab":"院校比較","value":"院校比較","count":"2 項","note":"公立大學"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"語言門檻"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"申請文件"},{"tab":"費用資助","value":"費用資助","count":"8 項","note":"學費減免、住房補貼、生活預算"},{"tab":"簽證行前","value":"簽證行前","count":"13 項","note":"學生簽證、求職居留、工作居留等"},{"tab":"申請服務","value":"申請服務","count":"3 項","note":"專業代辦"}],
+ "/zh/services/affordable-small-country-masters": [{"tab":"申請概覽","value":"申請概覽","count":"5 項","note":"三國比較"},{"tab":"學科規劃","value":"學科規劃","count":"2 項","note":"理工碩士、人文社科"},{"tab":"院校比較","value":"院校比較","count":"9 項","note":"奧地利、西班牙、捷克"},{"tab":"入學要求","value":"入學要求","count":"3 項","note":"成績語言"},{"tab":"材料時程","value":"材料時程","count":"1 項","note":"文件準備"},{"tab":"費用資助","value":"費用資助","count":"7 項","note":"公立學費、全程預算"},{"tab":"簽證行前","value":"簽證行前","count":"10 項","note":"居留資金、在學打工、畢業求職"},{"tab":"申請服務","value":"申請服務","count":"3 項","note":"專業代辦"}],
  "/zh/services/research-assistant-interview": [
   {
    "tab": "路線總覽",
@@ -5931,62 +5514,7 @@
    "note": "雅思、資金、居留"
   }
  ],
- "/zh/services/taiwan-masters": [
-  {
-   "tab": "路線總覽",
-   "value": "路線總覽",
-   "count": "2 項",
-   "note": "免考試、書審為主"
-  },
-  {
-   "tab": "身分管道",
-   "value": "身分管道",
-   "count": "4 項",
-   "note": "外國、港澳、僑生"
-  },
-  {
-   "tab": "北部院校",
-   "value": "北部院校",
-   "count": "6 項",
-   "note": "台大、世新、文化等"
-  },
-  {
-   "tab": "中部院校",
-   "value": "中部院校",
-   "count": "5 項",
-   "note": "中興、東海、暨南"
-  },
-  {
-   "tab": "南部院校",
-   "value": "南部院校",
-   "count": "5 項",
-   "note": "成大、中山、義守"
-  },
-  {
-   "tab": "學費獎學",
-   "value": "學費獎學",
-   "count": "3 項",
-   "note": "港澳僑生學費同本地"
-  },
-  {
-   "tab": "申請步驟",
-   "value": "申請步驟",
-   "count": "2 項",
-   "note": "驗證、時間表"
-  },
-  {
-   "tab": "服務內容",
-   "value": "服務內容",
-   "count": "2 項",
-   "note": "評估免費"
-  },
-  {
-   "tab": "常見問題",
-   "value": "常見問題",
-   "count": "3 項",
-   "note": "壓力、打工、留台"
-  }
- ],
+ "/zh/services/taiwan-masters": [{"tab":"申請概覽","value":"申請概覽","count":"3 項","note":"就讀安排"},{"tab":"學科規劃","value":"學科規劃","count":"3 項","note":"商管碩士、傳播碩士、藝術設計"},{"tab":"院校比較","value":"院校比較","count":"16 項","note":"北部院校、中部院校、南部院校"},{"tab":"入學要求","value":"入學要求","count":"4 項","note":"身分與管道"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"申請步驟"},{"tab":"費用資助","value":"費用資助","count":"3 項","note":"學費與獎學金"},{"tab":"簽證行前","value":"簽證行前","count":"3 項","note":"入境報到、打工與就業"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/animation-portfolio-support": [
   {"tab":"軟體選課","value":"軟體選課","count":"3 項","note":"Maya 與 Blender"},
   {
@@ -6309,62 +5837,7 @@
    "note": "值得、韓語、回國"
   }
  ],
- "/zh/services/taiwan-communication-masters": [
-  {
-   "tab": "路線總覽",
-   "value": "路線總覽",
-   "count": "2 項",
-   "note": "免筆試、書審為主"
-  },
-  {
-   "tab": "南部院校",
-   "value": "南部院校",
-   "count": "3 項",
-   "note": "中正、中山、義守"
-  },
-  {
-   "tab": "中部院校",
-   "value": "中部院校",
-   "count": "2 項",
-   "note": "台中選擇少"
-  },
-  {
-   "tab": "北部院校",
-   "value": "北部院校",
-   "count": "5 項",
-   "note": "政大、世新、銘傳等"
-  },
-  {
-   "tab": "學費獎學",
-   "value": "學費獎學",
-   "count": "4 項",
-   "note": "每月 2 萬＋學雜 4 萬"
-  },
-  {
-   "tab": "中文門檻",
-   "value": "中文門檻",
-   "count": "3 項",
-   "note": "TOCFL A2 起跳"
-  },
-  {
-   "tab": "申請步驟",
-   "value": "申請步驟",
-   "count": "3 項",
-   "note": "驗證、計畫、時間"
-  },
-  {
-   "tab": "服務內容",
-   "value": "服務內容",
-   "count": "2 項",
-   "note": "評估免費"
-  },
-  {
-   "tab": "常見問題",
-   "value": "常見問題",
-   "count": "3 項",
-   "note": "打工、私校、留台"
-  }
- ],
+ "/zh/services/taiwan-communication-masters": [{"tab":"申請概覽","value":"申請概覽","count":"2 項","note":"申請途徑"},{"tab":"學科規劃","value":"學科規劃","count":"3 項","note":"傳播方向"},{"tab":"院校比較","value":"院校比較","count":"10 項","note":"北部院校、中部院校、南部院校"},{"tab":"入學要求","value":"入學要求","count":"3 項","note":"華語要求"},{"tab":"材料時程","value":"材料時程","count":"3 項","note":"申請步驟"},{"tab":"費用資助","value":"費用資助","count":"5 項","note":"學費比較、獎學金"},{"tab":"簽證行前","value":"簽證行前","count":"3 項","note":"入學準備、打工留台"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/uk-pharmacy-mpharm": [
   {
    "tab": "路線總覽",
@@ -7417,15 +6890,7 @@
   {"tab": "visa", "value": "經管簽證", "count": "4 項", "note": "2025 新規 3,000 萬"},
   {"tab": "service", "value": "服務內容", "count": "4 項", "note": "中文協調、對接專業人士"}
  ],
- "/zh/services/middle-east-masters/": [
-  {"tab": "routes", "value": "路線總覽", "count": "3 項", "note": "全獎理工、阿語碩士、自費"},
-  {"tab": "saudi", "value": "沙特院校", "count": "4 項", "note": "獎學金最多，留意年齡"},
-  {"tab": "uae", "value": "阿聯院校", "count": "3 項", "note": "哈利法全獎、沙迦自費"},
-  {"tab": "qatar", "value": "卡塔爾", "count": "2 項", "note": "海灣研究、伊斯蘭研究"},
-  {"tab": "naf", "value": "北非埃約", "count": "3 項", "note": "開羅、安曼、伊夫蘭"},
-  {"tab": "apply", "value": "申請要點", "count": "4 項", "note": "年齡、英語、時程、簽證"},
-  {"tab": "service", "value": "申請服務", "count": "4 項", "note": "服務內容與收費"}
- ],
+ "/zh/services/middle-east-masters/": [{"tab":"申請概覽","value":"申請概覽","count":"1 項","note":"選校步驟"},{"tab":"學科規劃","value":"學科規劃","count":"3 項","note":"理工碩士、阿語研究、區域研究"},{"tab":"院校比較","value":"院校比較","count":"12 項","note":"沙特院校、阿聯院校、卡塔爾等"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"申請資格"},{"tab":"材料時程","value":"材料時程","count":"1 項","note":"入學申請"},{"tab":"費用資助","value":"費用資助","count":"2 項","note":"獎學金、自費預算"},{"tab":"簽證行前","value":"簽證行前","count":"1 項","note":"學生居留"},{"tab":"申請服務","value":"申請服務","count":"4 項","note":"專業代辦"}],
  "/zh/services/us-visiting-student/": [
   {"tab": "加州院校", "value": "加州院校", "count": "6 項", "note": "柏克萊、洛杉磯等六所"},
   {"tab": "東部名校", "value": "東部名校", "count": "6 項", "note": "哈佛、賓大、康奈爾等"},
@@ -8355,50 +7820,7 @@
    "note": "交分・托福"
   }
  ],
- "/zh/services/us-masters-application": [
-  {
-   "tab": "路線總覽",
-   "value": "路線總覽",
-   "count": "3 項",
-   "note": "五步・倒排時間"
-  },
-  {
-   "tab": "申請輪次",
-   "value": "申請輪次",
-   "count": "6 項",
-   "note": "第二輪是主力輪"
-  },
-  {
-   "tab": "雅思差分",
-   "value": "雅思差分",
-   "count": "6 項",
-   "note": "最低分≠建議分"
-  },
-  {
-   "tab": "院校要求",
-   "value": "院校要求",
-   "count": "12 項",
-   "note": "7.5／7.0／6.5 三層"
-  },
-  {
-   "tab": "文書準備",
-   "value": "文書準備",
-   "count": "3 項",
-   "note": "目的陳述最關鍵"
-  },
-  {
-   "tab": "服務內容",
-   "value": "服務內容",
-   "count": "2 項",
-   "note": "評估免費・US$1,400 起"
-  },
-  {
-   "tab": "常見問題",
-   "value": "常見問題",
-   "count": "3 項",
-   "note": "7.0 申 7.5 項目"
-  }
- ],
+ "/zh/services/us-masters-application": [{"tab":"申請概覽","value":"申請概覽","count":"3 項","note":"申請步驟"},{"tab":"學科規劃","value":"學科規劃","count":"3 項","note":"商管碩士、人文社科、理工碩士"},{"tab":"院校比較","value":"院校比較","count":"12 項","note":"雅思 7.5、雅思 7.0、其他要求"},{"tab":"入學要求","value":"入學要求","count":"7 項","note":"語言門檻"},{"tab":"材料時程","value":"材料時程","count":"10 項","note":"申請輪次、文書準備"},{"tab":"費用資助","value":"費用資助","count":"2 項","note":"獎學金、就讀預算"},{"tab":"簽證行前","value":"簽證行前","count":"1 項","note":"入學準備"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/toeic-coaching": [
   {"tab": "路線總覽", "value": "路線總覽", "count": "3 項", "note": "五步：模考到再模考"},
   {"tab": "考試結構", "value": "考試結構", "count": "3 項", "note": "聽讀各 100 題"},
@@ -8615,62 +8037,7 @@
    "note": "學簽轉・帶家人"
   }
  ],
- "/zh/services/japan-it": [
-  {
-   "tab": "路線總覽",
-   "value": "路線總覽",
-   "count": "4 項",
-   "note": "兩條路・缺口 79 萬"
-  },
-  {
-   "tab": "讀研名校",
-   "value": "讀研名校",
-   "count": "7 項",
-   "note": "東大・京大・阪大等"
-  },
-  {
-   "tab": "英語授課",
-   "value": "英語授課",
-   "count": "3 項",
-   "note": "東大・科學大 IGP"
-  },
-  {
-   "tab": "院試申請",
-   "value": "院試申請",
-   "count": "4 項",
-   "note": "導師・筆試・時間"
-  },
-  {
-   "tab": "學費費用",
-   "value": "學費費用",
-   "count": "4 項",
-   "note": "國立 53.58 萬日圓"
-  },
-  {
-   "tab": "就活求職",
-   "value": "就活求職",
-   "count": "4 項",
-   "note": "3 月・6 月・10 月"
-  },
-  {
-   "tab": "工作簽證",
-   "value": "工作簽證",
-   "count": "3 項",
-   "note": "技人國・高度人才"
-  },
-  {
-   "tab": "服務內容",
-   "value": "服務內容",
-   "count": "2 項",
-   "note": "評估・代辦"
-  },
-  {
-   "tab": "常見問題",
-   "value": "常見問題",
-   "count": "3 項",
-   "note": "本科・英語・轉職"
-  }
- ],
+ "/zh/services/japan-it": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"升學就業"},{"tab":"學科規劃","value":"學科規劃","count":"5 項","note":"研究方向、職涯規劃"},{"tab":"院校比較","value":"院校比較","count":"9 項","note":"修士課程、英語課程"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"入學考試"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"申請時程"},{"tab":"費用資助","value":"費用資助","count":"3 項","note":"學費獎助"},{"tab":"簽證行前","value":"簽證行前","count":"10 項","note":"赴日準備、在日求職、工作簽證"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/japan-visa": [
   {"tab":"新加坡","value":"新加坡","count":"3 項","note":"銀行流水、IRAS 稅單"},
   {
@@ -8990,7 +8357,7 @@
  "/zh/services/recommendation-letters": [{"tab": "服務流程", "value": "服務流程", "count": "3 項", "note": "推薦人審閱後簽名"}, {"tab": "寫什麼", "value": "寫什麼", "count": "4 項", "note": "一頁、四五百字"}, {"tab": "英國院校", "value": "英國院校", "count": "4 項", "note": "政經兩封、華威一封"}, {"tab": "香港院校", "value": "香港院校", "count": "3 項", "note": "港中大兩位推薦人"}, {"tab": "其他地區", "value": "其他地區", "count": "3 項", "note": "美國多三封、澳洲多不用"}, {"tab": "推薦人", "value": "推薦人", "count": "3 項", "note": "離校多年可用主管"}, {"tab": "服務內容", "value": "服務內容", "count": "3 項", "note": "套餐已含起草"}, {"tab": "常見問題", "value": "常見問題", "count": "4 項", "note": "遲交、自行上傳"}],
  "/zh/services/museum-gallery-internship": [{"value": "現正收人", "count": "6 項", "note": "12/17 起截止", "href": "#sec-now"}, {"value": "香港館所", "count": "6 項", "note": "有津貼有學分", "href": "#sec-hkm"}, {"value": "畫廊機構", "count": "6 項", "note": "逐間查空缺", "href": "#sec-hkg"}, {"value": "義工導賞", "count": "6 項", "note": "大學生可報", "href": "#sec-vol"}, {"value": "台灣星洲", "count": "6 項", "note": "海外生可報", "href": "#sec-asia"}, {"value": "歐美館所", "count": "6 項", "note": "1–2 月截止", "href": "#sec-west"}, {"value": "申請準備", "count": "3 項", "note": "先儲經驗", "href": "#sec-prep"}],
  "/zh/services/japan-internship": [{"value": "合法路線", "count": "6 項", "note": "先分清簽證", "href": "#sec-route"}, {"value": "公開招募", "count": "15 項", "note": "12/23 起截止", "href": "#sec-open"}, {"value": "學校項目", "count": "22 項", "note": "先問系辦", "href": "#sec-school"}, {"value": "合作企業", "count": "56 項", "note": "收過台灣學生", "href": "#sec-east"}, {"value": "研究實習", "count": "13 項", "note": "東大 12/25 截止", "href": "#sec-lab"}, {"value": "打度職缺", "count": "18 項", "note": "時薪 ¥1,000 起", "href": "#sec-wh"}, {"value": "找工平台", "count": "8 項", "note": "中日英文", "href": "#sec-site"}, {"value": "時間準備", "count": "10 項", "note": "1–2 月收件", "href": "#sec-dates"}, {"value": "OTC服務", "count": "3 項", "note": "先免費評估", "href": "#sec-otc"}],
- "/zh/services/korea-arts-management": [{"tab": "先看答案", "value": "先看答案", "count": "5 項", "note": "值不值得、總表"}, {"tab": "兩校對比", "value": "兩校對比", "count": "5 項", "note": "慶熙、中央"}, {"tab": "首爾名校", "value": "首爾名校", "count": "9 項", "note": "首爾大、漢陽等"}, {"tab": "藝術強校", "value": "藝術強校", "count": "13 項", "note": "東國、弘益等"}, {"tab": "外地院校", "value": "外地院校", "count": "10 項", "note": "學費低一半"}, {"tab": "申請條件", "value": "申請條件", "count": "4 項", "note": "三級可報"}, {"tab": "學費獎金", "value": "學費獎金", "count": "3 項", "note": "五級減七成"}, {"tab": "簽證出路", "value": "簽證出路", "count": "5 項", "note": "存款、去向"}, {"tab": "服務問答", "value": "服務問答", "count": "5 項", "note": "評估免費"}],
+ "/zh/services/korea-arts-management": [{"tab":"申請概覽","value":"申請概覽","count":"5 項","note":"選校重點"},{"tab":"學科規劃","value":"學科規劃","count":"8 項","note":"課程比較、職涯方向"},{"tab":"院校比較","value":"院校比較","count":"34 項","note":"慶熙中央、首爾院校、藝術院校等"},{"tab":"入學要求","value":"入學要求","count":"4 項","note":"韓語要求、跨科申請"},{"tab":"材料時程","value":"材料時程","count":"3 項","note":"申請準備"},{"tab":"費用資助","value":"費用資助","count":"2 項","note":"學費獎助"},{"tab":"簽證行前","value":"簽證行前","count":"1 項","note":"學生簽證"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/korea-lab-internship": [{"tab": "先看答案", "value": "先看答案", "count": "4 項", "note": "先問清再答應"}, {"tab": "官方項目", "value": "官方項目", "count": "8 項", "note": "8 個項目"}, {"tab": "實驗室規", "value": "實驗室規", "count": "5 項", "note": "看五校實驗室"}, {"tab": "簽證身份", "value": "簽證身份", "count": "4 項", "note": "理工本科可辦"}, {"tab": "費用津貼", "value": "費用津貼", "count": "2 項", "note": "零至 120 萬／月"}, {"tab": "回覆教授", "value": "回覆教授", "count": "3 項", "note": "附英文範例"}, {"tab": "實習表現", "value": "實習表現", "count": "3 項", "note": "怎樣留好印象"}, {"tab": "服務內容", "value": "服務內容", "count": "2 項", "note": "評估免費"}, {"tab": "常見問題", "value": "常見問題", "count": "3 項", "note": "語言、學籍"}],
  "/zh/services/japan-summer-research": [{"tab": "路線總覽", "value": "路線總覽", "count": "3 項", "note": "按專業選兩三個同時申"}, {"tab": "大學項目", "value": "大學項目", "count": "21 項", "note": "東大、京大、慶應、沖繩"}, {"tab": "研究機構", "value": "研究機構", "count": "10 項", "note": "遺傳所、理研、物材機構"}, {"tab": "海外暑研", "value": "海外暑研", "count": "9 項", "note": "歐洲、韓國、新加坡"}, {"tab": "費用說明", "value": "費用說明", "count": "8 項", "note": "代辦費與報名費分開"}, {"tab": "申請材料", "value": "申請材料", "count": "5 項", "note": "文書、推薦信、英語"}, {"tab": "時間表", "value": "時間表", "count": "4 項", "note": "12 月至 4 月截止總表"}, {"tab": "服務內容", "value": "服務內容", "count": "3 項", "note": "初評免費"}, {"tab": "常見問題", "value": "常見問題", "count": "4 項", "note": "成績、年級、日文"}],
  "/zh/services/vet-school-interview": [

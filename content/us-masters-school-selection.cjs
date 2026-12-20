@@ -1,15 +1,15 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-specialties.cjs')('us-masters-school-selection', directory));
 const a = require('./us-masters-school-selection.json');
 const W = '/zh/services/us-masters-school-selection/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
-    const tabs = ['名校項目', '主申院校', '保底院校', '語言門檻', '申請材料', '時間節點', '委託費用', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '定校目錄', subtitle: '衝刺、主申、保底院校，語言門檻、申請材料與時間節點；按頁籤篩選，或搜尋校名。',
     searchPlaceholder: '搜尋 南加、商分、雅思', groupTitle: '院校與要點',
-    tabs, tipLabel: '先說清楚', tip: 'OTC 不保證錄取；院校要求以各校官網最新公佈為準。',
+    tipLabel: '先說清楚', tip: 'OTC 不保證錄取；院校要求以各校官網最新公佈為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

@@ -1,4 +1,5 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-destinations.cjs')('taiwan-masters', directory));
 const a = require('./taiwan-masters.json');
 const W = '/zh/services/taiwan-masters/#topic-4';
 module.exports = () => {
@@ -6,13 +7,12 @@ module.exports = () => {
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
       html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['路線總覽', '身分管道', '北部院校', '中部院校', '南部院校', '學費獎學', '申請步驟', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '台灣碩士', subtitle: '北中南 16 所學校，附外國生、港澳生、僑生管道與學費。',
     searchPlaceholder: '搜尋 台中、僑生、學費', groupTitle: '台灣碩士',
-    tabs, tipLabel: '先說清楚', tip: '右上角為 QS 2027 世界排名，未進前 500 者標國立／私立與城市；學費查不到官方數字者註明以校方公告為準。',
+    tipLabel: '先說清楚', tip: '右上角為 QS 2027 世界排名，未進前 500 者標國立／私立與城市；學費查不到官方數字者註明以校方公告為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

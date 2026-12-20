@@ -44,6 +44,10 @@ const JS = `<script>(()=>{const p=document.getElementById('hero-facts');if(!p)re
 
 const pts = f => (f.points && f.points.length) ? `<ul class="hf-points">${f.points.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '';
 function heroFacts(html, facts, counts = {}) {
+  if (html.includes('id="masters-filter"')) {
+    html = html.replace('留學申請 · 專業陪跑', '留學申請 · 專業代辦');
+    facts = facts.map(f => counts[f.tab] ? { ...f, count: counts[f.tab] + ' 項' } : f);
+  }
   if (!facts.length) return html.replace(/<aside class="service-hero-panel(?: hf-compact)?"[^>]*>[\s\S]*?<\/aside>/, '');
   const items = facts.map(f => {
     const n = counts[f.tab];

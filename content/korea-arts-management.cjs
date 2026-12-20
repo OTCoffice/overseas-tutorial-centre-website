@@ -1,17 +1,17 @@
-const { renderCardDirectory } = require('./card-directory.cjs');
+const { renderMastersDirectory } = require('./masters-directory.cjs');
+const renderCardDirectory = directory => renderMastersDirectory(require('./masters-specialties.cjs')('korea-arts-management', directory));
 const a = require('./korea-arts-management.json');
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ["先看答案", "兩校對比", "首爾名校", "藝術強校", "外地院校", "申請條件", "學費獎金", "簽證出路", "服務問答"].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '韓國藝管', subtitle: '59 張卡，25 所大學、34 個課程；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋 東國、白天、不寫論文', groupTitle: '韓國藝管',
-    tabs, tipLabel: '先說清楚', tip: '同一所大學可能有幾個相近的專業，學院不同，上課時間、論文和簽證都不同；報名前以學校當屆簡章為準。',
+    tipLabel: '先說清楚', tip: '同一所大學可能有幾個相近的專業，學院不同，上課時間、論文和簽證都不同；報名前以學校當屆簡章為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
