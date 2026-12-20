@@ -4234,21 +4234,23 @@
     "href": "https://gradschool.cornell.edu/"
    },
    {
-    "mini": true,
     "tab": "北美院校",
     "group": "p-use",
     "id": "phd-yale",
-    "region": "美國",
-    "title": "耶魯",
-    "zh": "耶魯大學",
-    "en": "Yale University",
-    "loc": "紐黑文 New Haven｜康涅狄格州 Connecticut",
-    "prog": "按學系招生；多為碩博連讀，可本科直博",
-    "fee": "最低津貼 US$50,777／年＋全免學費（2025-26）",
-    "len": "5–6 年",
-    "req": "成績：未列統一分數線｜語言：按學系（生醫要求托福 100 以上）｜GRE 按學系，部分學系不收",
-    "tag": "QS 第 16",
-    "href": "https://gsas.yale.edu/"
+    "region": "美國紐黑文 · Yale University",
+    "badge": "QS 第 16",
+    "title": "耶魯大學｜生物醫學博士",
+    "chips": [
+     "BBS",
+     "首年輪轉",
+     "2026/27 資助"
+    ],
+    "desc": "<p>第一年一邊上課，一邊到 3–4 個實驗室輪轉，學年末才定導師。年津貼 US$53,629，另包學費與醫療保險。詳情附中美選組比較。</p>",
+    "more": "<p><strong>耶魯大學 Biological and Biomedical Sciences（BBS）</strong></p><p>第一年每學期修讀幾門課，同時輪轉，接近學年末加入論文研究室和授予博士學位的課程。博士期間另有兩學期或同等的教學要求，通常從第二年起安排。生物醫學工程的培養方式須另查。</p><p><strong>美國與中國內地怎樣比較？</strong></p><p>清華大學生命科學學院的 <a href=\"https://life.tsinghua.edu.cn/info/1120/6038.htm\" target=\"_blank\" rel=\"noopener\">2025 年博士招生簡章</a>也列明首年上課、輪轉，再由師生雙向選擇。這是該屆例子。比較兩份錄取時，先問心儀的實驗室今年是否收人，再問在讀生「上一次研究卡住時，多久能和導師單獨討論？」「輪轉後若首選組沒有名額，還能選哪一組？」</p><p><strong>資助與生活費</strong></p><p>耶魯 BBS 的 <a href=\"https://medicine.yale.edu/bbs/apply/support/\" target=\"_blank\" rel=\"noopener\">2026/27 資助</a>涵蓋所有入讀學生，包括國際生。年津貼折合每月約 US$4,469（按 12 個月平均，未扣稅）。另付全額學費，學生和家人的醫療保險免費，牙科保險有折扣。比較時先扣除兩地的房租、稅款和自付費用，再核對換組後是否續發資助。</p><p><strong>入學條件</strong></p><p>BBS 不設最低 GPA，不審 GRE。須交英語成績者可用托福 5.0 以上（舊制 100）或雅思。雅思不設最低分，7.5 或以下須參加入學前英語課。國際生錄取名額有限。其他博士課程請按<a href=\"https://gsas.yale.edu/\" target=\"_blank\" rel=\"noopener\">耶魯研究院</a>及各系規定核對學制與入學條件。</p><p class=\"cd-src\">校方資料中文摘要 · <a href=\"https://medicine.yale.edu/bbs/training/\" target=\"_blank\" rel=\"noopener\">BBS 教學與輪轉</a> · <a href=\"https://medicine.yale.edu/bbs/apply/faq/\" target=\"_blank\" rel=\"noopener\">申請及國際生資助</a><br>核對日期　2026-12-20</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://medicine.yale.edu/bbs/training/"
+    }
    },
    {
     "mini": true,
