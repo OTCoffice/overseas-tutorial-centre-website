@@ -110,6 +110,7 @@ const groups=[
       ["英國藥學","/zh/services/uk-pharmacy-mpharm/","英國藥學碩士：14 所藥學院學費、GCSE、雅思、個人陳述與多站面試。"],
       ["特教留學","/zh/services/special-education-masters/","特殊教育碩士：英港澳美新 16 個課程，學費、雅思與跨專業申請。"],
       ["社工升學","/zh/subject-planning/social-work/","按國家查閱社工升學、院校課程、專業資格、薪資及居留。"],
+      ["法國商貿碩士","/zh/services/france-international-trade-masters/","五所公立大學 M1 入學背景、英法語要求、實習與學分加權 GPA 試算。"],
       ["法國高商","/zh/services/france-business-schools/","IÉSEG、NEOMA、emlyon、EDHEC、SKEMA；選校、GMAT 與申請規劃。"],
       ["香水院校","/zh/services/france-perfume-schools/","法國香水、香妝、奢侈品營銷課程 26 個：格拉斯、尼斯、巴黎、凡爾賽，附學費與入學要求。"],
       ["設計申請","/zh/services/design-application-coaching/","選校、作品集、語言與文件的申請計畫。"],
