@@ -1,0 +1,165 @@
+/* Scoped overrides for the shared OTC compact typography. */
+html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero h1{
+  font-family:"Noto Serif TC","Songti TC",serif!important;font-size:clamp(22px,2.5vw,30px)!important;font-weight:700!important;
+}
+html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero :is(h2,.eyebrow,.hero-sub,.btn,.service-hero-panel a strong,.service-hero-panel a span){
+  font-size:12px!important;font-weight:400!important;line-height:1.6!important;
+}
+html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero .actions{margin-top:10px!important}
+html:root body #destinations.country-study-main{
+  --ink:#192e48;--gold:#b79452;--muted:#556479;--line:#dddcd4;--paper:#fffefa;
+  padding-block:18px 32px!important;color:var(--ink);scroll-margin-top:90px;
+}
+#destinations [hidden]{display:none!important}
+#destinations *{box-sizing:border-box}
+#destinations :is(button,input){font:inherit;color:inherit}
+#destinations :is(button,a){cursor:pointer;text-decoration:none;transition:background .14s,color .14s,border-color .14s,box-shadow .14s}
+#destinations :is(a,button,input):focus-visible{outline:3px solid #bd7626;outline-offset:2px}
+#destinations .country-study-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+#destinations [data-region="asia"]{--tone:#903e2e;--tint:#faefe9}
+#destinations [data-region="europe"]{--tone:#375779;--tint:#edf2f8}
+#destinations [data-region="americas"]{--tone:#19645e;--tint:#e9f4ef}
+#destinations [data-region="oceania"]{--tone:#89541e;--tint:#fff4dc}
+#destinations [data-region="africa"]{--tone:#664867;--tint:#f4eef4}
+#destinations .country-study-nav a{
+  position:relative;isolation:isolate;display:flex;align-items:center;overflow:hidden;min-height:90px;
+  padding:14px 16px;background:var(--tint);border:1px solid var(--line);border-radius:9px;color:var(--tone);
+}
+#destinations .country-study-nav a::after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--tone)}
+#destinations .country-study-nav svg{position:absolute;right:-6px;bottom:-8px;z-index:-1;width:clamp(62px,6.2vw,84px);opacity:.83;pointer-events:none}
+html:root body #destinations .country-study-nav strong{display:block;font:700 19px/1.3 "Noto Serif TC","Songti TC",serif!important;letter-spacing:.06em;color:inherit}
+html:root body #destinations .country-study-nav small{display:block;margin-top:6px;color:inherit;font-size:12px!important}
+#destinations .country-study-nav a:hover{border-color:var(--tone);box-shadow:0 4px 12px #172e4714}
+#destinations .country-study-nav a[aria-current]{background:var(--tone);color:white;border-color:var(--tone)}
+#destinations .country-study-nav a[aria-current] svg{opacity:.6}
+#destinations .dest-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:16px 0 14px;border-bottom:1px solid var(--line)}
+#destinations .dest-search{position:relative;display:block;flex:none;width:220px;max-width:100%;margin:0}
+#destinations .dest-search svg{position:absolute;left:9px;top:7px;color:#627185;pointer-events:none}
+html:root body #destinations .dest-search input{
+  display:block;width:100%;height:30px;padding:4px 8px 4px 31px;font:inherit;font-size:12px!important;
+  background:white;border:1px solid #bfc6cb;border-radius:6px;
+}
+#destinations .dest-search input::placeholder{font-size:12px;color:#647286}
+#destinations .dest-options{display:flex;flex-wrap:wrap;gap:5px}
+#destinations .dest-options button,#destinations .dest-empty button{
+  padding:4px 10px;min-height:30px;background:var(--paper);border:1px solid #d7d9d9;border-radius:6px;
+  color:#36475c;line-height:1.4;white-space:nowrap;
+}
+#destinations .dest-options button:hover,#destinations .dest-empty button:hover{border-color:var(--ink)}
+#destinations .dest-options button[aria-pressed=true]{color:#fff;background:var(--ink);border-color:var(--ink)}
+#destinations .dest-options b{font-variant-numeric:tabular-nums}
+#destinations .dest-count{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+#destinations .dest-empty{text-align:center;padding:40px 12px;background:var(--paper)}
+#destinations .country-study-region,#destinations article{scroll-margin-top:100px}
+#destinations .dest-heading{display:flex;gap:10px;align-items:baseline;color:var(--muted);margin:21px 0 12px;position:relative;padding-bottom:8px}
+#destinations .dest-heading::after{content:"";position:absolute;height:1px;width:36px;bottom:0;left:0;background:var(--gold)}
+html:root body #destinations .dest-heading h2{margin:0!important;font-size:14px!important;font-weight:700;color:var(--ink)}
+#destinations .dest-heading small{margin-left:auto}
+#destinations .dest-heading a{color:var(--muted);border-left:1px solid #d7d1c7;padding-left:10px}
+#destinations .dest-heading a:hover{color:var(--ink);text-decoration:underline}
+#destinations .country-study-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#destinations .country-study-grid article{
+  --tone:#87412c;--tint:#f9eee8;display:flex;flex-direction:column;min-width:0;padding:0 15px 14px;
+  border:1px solid #dedbd1;border-radius:10px;box-shadow:0 2px 6px rgba(24,39,57,.045);background:var(--paper);
+  transition:box-shadow .16s,border-color .16s;
+}
+#destinations article:nth-child(4n+2){--tone:#355582;--tint:#edf2f9}
+#destinations article:nth-child(4n+3){--tone:#22655b;--tint:#e9f4f0}
+#destinations article:nth-child(4n){--tone:#86591e;--tint:#fcf3de}
+#destinations .country-study-grid article:target{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+#destinations article:hover,#destinations article:focus-within{border-color:#afae9d;box-shadow:0 5px 15px #192e4814}
+#destinations .dest-title{
+  display:flex;align-items:center;gap:12px;padding:13px 14px;margin:0 -15px;
+  border-radius:9px 9px 0 0;background:linear-gradient(110deg,var(--tint) 7%,#fffefa80 130%);border-bottom:1px solid #1827420c;
+}
+html:root body #destinations .dest-title h3{font:700 18px/1.32 "Noto Serif TC","Songti TC",serif!important;letter-spacing:.035em!important;margin:0!important;color:var(--ink)}
+html:root body #destinations .dest-title small{display:block;font:normal 13px/1.35 Georgia,serif!important;letter-spacing:.025em;margin-top:2px;color:var(--tone);overflow-wrap:anywhere}
+html:root body #destinations .dest-title .dest-flag{
+  display:grid;place-items:center;flex:0 0 43px;height:43px;color:var(--tone);
+  font:normal 29px/1 "Apple Color Emoji","Noto Color Emoji","Segoe UI Emoji",sans-serif!important;
+}
+#destinations .dest-save{
+  flex:0 0 32px;width:32px;height:32px;display:grid;place-items:center;padding:0;
+  margin-left:auto;color:#5c6876;border:1px solid #16294024;border-radius:50%;background:#ffffff94;
+}
+#destinations .dest-save svg{stroke-width:1.6;stroke:currentColor;fill:none;stroke-linejoin:round}
+#destinations .dest-save:hover{background:var(--paper);border-color:var(--gold);color:#835210}
+#destinations .dest-save[aria-pressed=true]{color:#845415;background:#ffefc6;border-color:#ccab61}
+#destinations .dest-save[aria-pressed=true] svg{fill:currentColor}
+#destinations .dest-meta{display:flex;align-items:center;gap:5px;min-height:20px;margin-top:10px;color:var(--muted)}
+#destinations .dest-meta span:last-child{margin-left:auto;white-space:nowrap;color:var(--tone)}
+#destinations .dest-clock{display:inline-flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+#destinations .dest-clock::before{content:"";width:13px;height:13px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' stroke='%23556479' fill='none' stroke-width='1.35'%3E%3Ccircle cx='8' cy='8' r='6.7'/%3E%3Cpath d='M8 3.8V8l3 1.8'/%3E%3C/svg%3E")}
+#destinations .dest-clock time{font-family:system-ui,sans-serif;letter-spacing:.02em;color:var(--ink)}
+html:root body #destinations .country-study-grid article p{color:#36455a;margin:6px 0 10px!important;font-size:12px!important;line-height:1.7!important;text-wrap:pretty}
+#destinations .country-study-links{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+#destinations .country-study-links:not(:empty){margin:0 0 13px}
+#destinations .country-study-links a{
+  padding:4px 8px;background:#f0f3f7;color:#314b69;line-height:1.4;border-radius:4px;border:1px solid #dfe5ed;overflow-wrap:anywhere;
+}
+#destinations .country-study-links a.dest-work{background:#eef6f3;border-color:#d6e8e0;color:#145d50}
+#destinations .country-study-links a.dest-source{color:#734d1b;background:#fbf5e9;border-color:#ebdfc6}
+#destinations .country-study-links a:hover{color:white;background:var(--ink);border-color:var(--ink)}
+#destinations .dest-actions{display:flex;border:1px solid #c8ced6;border-radius:5px;overflow:hidden;background:#e1e4e8;margin-top:auto}
+#destinations .dest-actions a{display:flex;align-items:center;justify-content:center;flex:1 1 50%;min-width:0;text-align:center;color:#364152;line-height:1.4;min-height:36px;padding:5px 3px;overflow-wrap:anywhere}
+#destinations .dest-actions a:hover{background:#d5dae0}
+#destinations .dest-actions a+a{color:white;background:#4b5563;border-left:1px solid #c8ced6}
+#destinations .dest-actions a+a:hover{background:#374151}
+#destinations .dest-actions a:focus-visible{outline-offset:-3px}
+#destinations .dest-end{display:flex;justify-content:space-between;margin-top:25px;border-top:1px solid var(--line);padding:15px 0}
+@media (max-width:960px){
+  #destinations .country-study-nav{gap:8px}
+  #destinations .country-study-nav a{padding:12px;min-height:80px}
+  #destinations .country-study-nav svg{width:57px}
+  #destinations .country-study-grid{gap:10px}
+}
+@media (max-width:890px){
+  #destinations .country-study-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #destinations .country-study-nav svg{width:50px;right:-8px;bottom:-5px}
+  #destinations .country-study-nav a{padding:10px;min-height:76px}
+}
+@media (max-width:700px){
+  html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero :is(.actions,.service-hero-panel:not(#hero-facts)){
+    display:flex!important;flex-wrap:wrap!important;gap:4px!important;justify-content:flex-start!important;
+  }
+  html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero :is(.actions .btn,.service-hero-panel:not(#hero-facts)>a){
+    box-sizing:border-box!important;min-height:0!important;height:22px!important;padding:0 6px!important;
+    width:auto!important;flex:0 0 auto!important;justify-content:center!important;align-items:center!important;white-space:nowrap!important;
+  }
+  html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero .service-hero-panel:not(#hero-facts)>a::before{top:5px!important}
+  html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero .service-hero-panel:not(#hero-facts)>a>span{display:none!important}
+  html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero .service-hero-panel:not(#hero-facts)>a>strong{font-size:12px!important;font-weight:400!important}
+  html:root body #destinations.country-study-main{padding:12px!important;width:100%!important}
+  #destinations .dest-controls{gap:8px;padding:12px 0}
+  #destinations .dest-count{order:1}
+  #destinations .dest-options{order:2;width:100%}
+  #destinations .dest-options button{padding-inline:8px}
+  html:root body #destinations .dest-search input:focus{font-size:16px!important}
+  #destinations .country-study-nav{gap:5px}
+  #destinations .country-study-nav a{flex-direction:column;justify-content:center;text-align:center;gap:4px;padding:8px 1px}
+  #destinations .country-study-nav svg{width:36px;height:36px;position:static;flex:none;z-index:auto}
+  html:root body #destinations .country-study-nav strong{font-size:14px!important;letter-spacing:0}
+  html:root body #destinations .country-study-nav small{font-size:12px!important;line-height:1.25!important;margin:3px 0 2px}
+  #destinations .dest-heading{margin:15px 0 10px}
+  #destinations .dest-title{padding-block:11px}
+  #destinations .dest-save{flex-basis:36px;height:36px}
+  #destinations .country-study-links a{padding-block:6px}
+}
+@media (max-width:620px){
+  #destinations .country-study-grid{grid-template-columns:1fr}
+}
+@media (max-width:490px){
+  #destinations .country-study-nav small{font-variant-numeric:tabular-nums}
+  #destinations .country-study-nav small span{display:none}
+  #destinations .dest-options{gap:4px}
+}
+@media (max-width:365px){
+  #destinations .dest-options button{padding-inline:6px}
+  #destinations .dest-heading{gap:5px}
+  #destinations .dest-heading a{padding-left:5px}
+  html:root body.study-atlas:is(body,#otc-compact-layout) .services-hero .service-hero-panel:not(#hero-facts)>a{padding:0 5px!important}
+  #destinations .dest-search{max-width:calc(100% - 119px)}
+}
+@media (prefers-reduced-motion:reduce){
+  #destinations :is(a,button,article){transition:none!important}
+}
