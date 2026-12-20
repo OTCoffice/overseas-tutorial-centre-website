@@ -99,6 +99,8 @@ html:root body:is(body,#otc-compact-layout) #ca-hero .service-hero-panel:not(#he
 #rotman-sauder .ca-meta{color:var(--accent);padding-left:8px;border-left:2px solid currentColor}
 #rotman-sauder .ca-programme h3::after{display:block;content:"";width:36px;height:1px;background:#bc9544;margin-top:6px}
 html:root body:is(body,#otc-compact-layout) #rotman-sauder .ca-programme p.ca-date{margin-top:auto!important;padding-top:6px;border-top:1px solid #e6e2dc;min-height:calc(4 * 1.65em + 7px)}
+#rotman-sauder .ca-action details{padding:0!important;margin:0!important;border:none!important;background:none!important}
+@media(max-width:760px){html body .uni-main #rotman-sauder{scroll-margin-top:174px!important}}
 #rotman-sauder .ca-action{position:relative;background:#e1e4e8;border:1px solid #c8ced6;overflow:hidden;border-radius:5px}
 #rotman-sauder .ca-action>a,#rotman-sauder .ca-action summary{display:flex;align-items:center;justify-content:center;height:36px;width:50%;min-width:0;text-decoration:none;white-space:nowrap;cursor:pointer;outline-offset:-3px}
 #rotman-sauder .ca-action>a{position:absolute;left:0;top:0;color:#364152}
