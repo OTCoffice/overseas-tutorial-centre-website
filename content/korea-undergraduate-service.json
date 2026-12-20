@@ -458,6 +458,40 @@
     "group": "g-cost"
    },
    {
+    "id": "regional-media-budget",
+    "tab": "cost",
+    "group": "g-cost",
+    "title": "釜山大學傳媒",
+    "region": "地方國立 · 釜山",
+    "desc": "2026 年秋季傳媒與傳播學系每學期學費 ₩2,196,000；按八學期不加價，四年約 ₩17,568,000。",
+    "chips": [
+     "2026 秋季",
+     "四年預算"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://his.pusan.ac.kr/bbs/international/2622/980277/download.do#page=16"
+    },
+    "more": "<p>釜山大學 Pusan National University，Department of Media &amp; Communication。2026 秋季國際本科招生簡章附件 1：每學期學費 I ₩378,000、II ₩1,818,000，合計 ₩2,196,000。學費可能調整；2027 年及以後須核當屆簡章。若生活費按每月 ₩750,000–1,000,000、48 個月，四年學費及生活費合計約 ₩53,568,000–65,568,000，未含往返機票、保險、押金、語言班及其他費用；未扣獎學金或打工收入。</p><p><a href=\"https://www.studyinkorea.go.kr/ko/life/livingExpense.do\">韓國政府留學生活費參考</a>。獎學金須確認申請、減免額及續領要求。</p><p>官方資料中文摘要；核對日期：2026-12-20。</p>"
+   },
+   {
+    "id": "korea-work-budget",
+    "tab": "cost",
+    "group": "g-cost",
+    "title": "打工與預算",
+    "region": "D-2 本科",
+    "desc": "在讀打工須符合語言、學校與出入境許可條件，不能假定每週皆有固定工作或收入。",
+    "chips": [
+     "需許可",
+     "收入不保證"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studyinkorea.go.kr/en/work/aboutForeignerEmploymentSystem.do"
+    },
+    "more": "<p>韓國政府說明：D-2／D-4 持有人須具備相應韓語能力，並向出入境機關取得兼職許可；本科一般上限受年級、語言能力、院校及假期等限制，具體依個人許可。家庭預算應先按無打工收入計算，獎學金確認後才扣除。</p><p>官方資料中文摘要；核對日期：2026-12-20。</p>"
+   },
+   {
     "id": "undergrad-15",
     "tab": "visa",
     "region": "簽證行前",

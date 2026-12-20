@@ -40,10 +40,10 @@
   "path": "/zh/services/new-zealand-study/",
   "titleZh": "紐西蘭留學｜中學、大學、專業升學與學生簽證｜海外督導 OTC",
   "shareImageZh": "/assets/social/new-zealand-study-share-20261130.png",
-  "socialImageVersion": "v=20261130-us-style",
+  "socialImageVersion": "v=20261220-budget",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
-  "updated": "2026-11-30",
+  "updated": "2026-12-20",
   "socialImageSource": "share-only",
   "intro": "紐西蘭留學可以從中學讀起，也可以直接讀本科、碩士或短期課程。本頁按階段整理：中學分公立、教會整合和私立三類（完整學校目錄另頁）；大學共 8 所公立大學；另有護理、社工等專業升學，以及語言學校、暑校、義工和打工度假。點頁籤篩選，或搜尋城市、專業。核對日期 2026-11-30。",
   "cards": [
@@ -351,6 +351,42 @@
           "href": "https://www.waikato.ac.nz/study/fees-costs/international-tuition-costs/"
         },
         "more": "<p><strong>2027 年入學試算</strong></p><p>懷卡托大學 Master of Business and Management 全日制 12 個月，180 學分。國際生全程估算學費 NZ$62,748。假設在漢密爾頓每週房租 NZ$300、餐食交通及日常開銷 NZ$200，一年生活費為 NZ$26,000。再留 NZ$5,000 支付保險、簽證、學生服務費、教材及機票，合計 NZ$93,748。</p><p>以試算匯率 NZ$1 兌人民幣 4.2 元計，約人民幣 39.4 萬元。若預算為人民幣 60 萬元，餘額約 20.6 萬元。房租、生活開銷、雜費和匯率均為假設，另備租屋押金及畢業後求職費用。不同學制須重新計算。</p><p><strong>生活費證明與畢業工作</strong></p><p>一年制高等教育學生簽證通常須證明至少 NZ$20,000 生活費，另備學費及離境旅費。這是資金要求，已計入預算的生活費無須重複相加。完成紐西蘭碩士並在當地全日制就讀至少 30 週，符合其餘條件可申請最長 3 年畢業工簽。找工作及申請居留仍須另看職業、註冊與當時政策。</p><p class=\"cd-src\">中文摘要及試算　2026-12-20<br><a href=\"https://www.waikato.ac.nz/study/qualifications/master-of-business-and-management/\" rel=\"noopener\" target=\"_blank\">課程及學制</a> · <a href=\"https://www.waikato.ac.nz/study/fees-costs/international-tuition-costs/\" rel=\"noopener\" target=\"_blank\">國際生學費</a> · <a href=\"https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/student-fund-requirements/\" rel=\"noopener\" target=\"_blank\">移民局生活費證明</a> · <a href=\"https://www.immigration.govt.nz/visas/post-study-work-visa/\" rel=\"noopener\" target=\"_blank\">畢業工簽</a><br><a href=\"/zh/insights/canada-nz-ireland-masters-comparison/\">加拿大、紐西蘭與愛爾蘭授課碩士比較</a></p>"
+      }
+    ],
+    [
+      "專業升學",
+      "兩年制 IT 碩士預算",
+      "懷卡托大學 · 2027",
+      "<p>Master of Information Technology 240 學分，2027 全程估算學費 NZ$97,020。兩年不含房租的預算約 NZ$127,820；按下方假設另加房租則約 NZ$159,020。</p>",
+      {
+        "id": "masters-two-year-budget",
+        "chips": [
+          "240 學分",
+          "2027 費用"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.waikato.ac.nz/study/fees-costs/international-tuition-costs/"
+        },
+        "more": "<p>以 104 週試算：學費 NZ$97,020；膳食、交通和日用假設每週 NZ$200，共 NZ$20,800；保險、教材、簽證、機票等預留兩年 NZ$10,000。不含房租共 NZ$127,820。若房租每週 NZ$300，另加 NZ$31,200，全程 NZ$159,020。這是預算假設，並非校方帳單；學費可能上調，另備押金。</p><p>同校 180 學分 Master of Artificial Intelligence 2027 學費估算 NZ$71,789；學制及入學要求依既有學歷，不宜為打工選擇較長學制。</p><p><a href=\"https://www.naumainz.studywithnewzealand.govt.nz/studying-in-nz/before-your-arrival/cost-of-living\">官方生活費參考</a>；核對 2026-12-20。</p>"
+      }
+    ],
+    [
+      "簽證費用",
+      "碩士兼職新規",
+      "2026-10-27 起",
+      "<p>新申請的碩士學簽（含研究型碩士）具相同工時條件：每週 25 小時及假期全職；按個人簽證條件，不保證工作收入。</p>",
+      {
+        "id": "masters-work-rights",
+        "chips": [
+          "25 小時／週",
+          "新學簽"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.govt.nz/about-us/news-centre/changes-to-student-visas/"
+        },
+        "more": "<p>INZ 2026-10-27 公告：該日或其後新遞交的碩士學生簽證，研究型碩士不再有無上限在讀工作權，適用與其他碩士一致的工時。此前簽證按原核准條件。不可在預算中預先扣除尚未取得的工作收入。核對 2026-12-20。</p>"
       }
     ],
     [

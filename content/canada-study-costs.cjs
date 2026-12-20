@@ -7,7 +7,7 @@ const { pageShell } = require('../site.js');
 const route = '/zh/countries/canada/costs/';
 const heading = '加拿大留學費用與城市預算';
 const title = heading + '｜海外督導 OTC';
-const today = '2026 年 12 月 18 日';
+const today = '2026 年 12 月 20 日';
 const sources = {
   tdsb: 'https://www.tdsb.on.ca/internationalstudents/Home/Fee-Schedules',
   tuition: 'https://umanitoba.ca/explore/student-experience/tuition-and-financial-supports',
@@ -134,7 +134,7 @@ const body = `
     <nav class="otc-topic-nav" aria-label="頁內導覽">
       <a href="#canada-budget">預算試算</a>
       <a href="#canada-examples">學費食宿</a>
-      <a href="#canada-proof">財力證明</a>
+      <a href="#canada-proof">財力證明</a><a href="#canada-masters">碩士預算</a>
     </nav>
   </div>
 </section>
@@ -174,6 +174,16 @@ const body = `
     <p>自 2026 年 9 月 1 日起遞交學簽申請，前往魁北克省以外地區就讀，單人首年生活費須證明有 <strong>23,448 加元</strong>，連一名隨行家屬共需 29,192 加元。學費及往返加拿大的交通費另計。魁北克省另有規定。</p>
     <p>這筆生活費用來核對資金是否足夠。試算已計房租、膳食等開支，毋須再加 23,448 加元。即使預計能節省開支，申請時仍須按官方金額證明財力，並能在加拿大不工作的情況下支付費用。課程超過一年，還要說明餘下學年的資金來源。</p>
     <a href="${sources.ircc}" target="_blank" rel="noopener">加拿大移民部（IRCC）財力證明及家庭人數表</a>
+  </section>
+  <section id="canada-masters">
+    <h2>文科與工程碩士預算</h2>
+    <p>EduCanada 2026 年全國國際研究生平均年學費為 CAD 24,028；加上現行單人財力證明 CAD 23,448（魁北克以外），首年約 CAD 47,476，另計往返旅費。平均值不是個別課程報價。</p>
+    <div class="cd ca-prices">
+      <article class="cd-card"><h3>紀念大學 · 英語文學 MA</h3><p><strong>授課型一年、研究型兩年</strong>。國際生一般碩士學費表：一年制符合 Plan C 的課程全程 CAD 6,654；兩年制一般全程 CAD 9,666。須向校方確認該途徑的付款計劃及額外費用。</p><p>一年制若適用一般一年學費，連首年資金證明約 CAD 30,102，未含機票、其他學雜費及保險。</p><div class="cd-btns"><a class="cd-p" href="https://www.mun.ca/become/graduate/programs-and-courses/english/">官方課程</a></div><template class="cd-more"><p>校方英語 MA 有授課與論文兩種路線；申請通常須相關榮譽學位及英語課程成績。費用按付款計劃及課程認定。</p><a href="https://www.mun.ca/become/graduate/tuition-fees-and-funding/">校方學費表</a></template></article>
+      <article class="cd-card"><h3>紀念大學 · 機械工程 MEng</h3><p><strong>研究型通常兩年</strong>，包括課程、研討及論文；研究涉及控制、機電整合及機械人。一般兩年碩士國際生全程學費 CAD 9,666，另查個別附加費。若兩年生活費均按現行 CAD 23,448 預留，合計 CAD 56,562，另計機票、保險及雜費；不是兩年簽證固定門檻。</p><div class="cd-btns"><a class="cd-p" href="https://www.mun.ca/engineering/graduate/programs/mechanical-engineering/">官方課程</a></div><template class="cd-more"><p>校方要求通常為相關學科二等學位，研究時程及資助須與院系核實，不預設有獎學金。未來入學請重新確認當年收費及學簽要求。</p><a href="https://www.mun.ca/become/graduate/tuition-fees-and-funding/">校方學費表</a></template></article>
+      <article class="cd-card"><h3>在讀工作與資金</h3><p>符合條件的留學生現時上課期間可校外工作每週最多 24 小時；有校方正式假期的情況下按規定可全職。研究型課程未必有正式假期。收入不保證，不可用預期工資替代學簽財力證明。2030 年入學須重新查當年規則。</p><div class="cd-btns"><a class="cd-p" href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html">官方說明</a></div><template class="cd-more"><p>須符合 IRCC 校外工作資格及學簽條件。沒有正式假期仍受每週時數限制。資料核對：2026-12-20。</p></template></article>
+    </div>
+    <p><a href="https://www.educanada.ca/programs-programmes/education_cost-cout_education.aspx?lang=eng">EduCanada 費用</a> · <a href="https://www.mun.ca/become/graduate/tuition-fees-and-funding/cost-of-living/">紀念大學生活費參考</a>。以上為 2026 年 12 月核對的參考，無打工收入及獎學金假設。</p>
   </section>
   <nav class="ca-related" aria-label="加拿大留學相關頁面">
     <a href="/zh/countries/canada/study-permit/">學簽與 PAL/TAL</a>
