@@ -53,7 +53,7 @@
       "tab": "apply",
       "region": "申請",
       "title": "本科與語言",
-      "desc": "<p>普通本科生可以按項目要求申請；歐盟沒有統一的 985／211 門檻，但課程會審查學歷認可、專業先修課、成績及相關經歷。應屆生須在碩士開課前畢業。</p><p>雅思 6.5 並非所有項目的共同門檻。逐項核對總分、單項、有效期及英語授課證明是否可替代；不能用「不卡背景」理解為不看學術表現。</p>",
+      "desc": "<p>普通本科生可以按項目要求申請；歐盟沒有統一的 985／211 門檻，但課程會審查學歷認可、專業先修課、成績及相關經歷。部分項目接受大四在讀生於開課前取得學位，<a href=\"#europubhealth\">Europubhealth+</a> 則要求申請時已取得學位。</p><p>雅思 6.5 並非所有項目的共同門檻。逐項核對總分、單項、有效期及英語授課證明是否可替代；不能用「不卡背景」理解為不看學術表現。</p><p>如想保留母校學籍到海外交換，請先問母校國際處有哪些 <a href=\"https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/studying-abroad\" target=\"_blank\" rel=\"noopener\">Erasmus+ 校際交換</a>名額可選，以及交換學分能否計入畢業要求。</p>",
       "primary": {
         "label": "官方說明",
         "href": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
@@ -206,6 +206,71 @@
         [
           "歐盟 EMJM 資助規則",
           "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action"
+        ]
+      ]
+    },
+    {
+      "id": "europubhealth",
+      "subject": "health",
+      "fund": "emjm",
+      "status": "open",
+      "code": "Europubhealth+",
+      "title": "歐洲公共衛生碩士",
+      "region": "愛爾蘭、英國等 · 跨國選校",
+      "duration": "2 年 · 全日制",
+      "language": "都柏林或雪菲爾首年 IELTS 6.5，單項 ≥6.0",
+      "background": "不限科系，申請時須已取得學士或同等資格",
+      "deadline": "2027-01-08 獎學金｜03-24 自費，均須於中歐時間 13:00 前提交",
+      "badge": "可競逐全獎",
+      "intro": "想從醫院轉向健康政策，可選公衛領導或醫療體系治理與經濟。醫療實習列入評選，未列實驗室經歷為必要條件。",
+      "url": "https://www.europubhealth.org/application-procedure/",
+      "checked": "2026-12-20",
+      "details": [
+        [
+          "校際交換與聯合碩士",
+          "想趁大四出國交換，先向母校國際處查 Erasmus+ 合作校、名額及學分採認，交換須納入在讀課程。想畢業後攻讀學位，可直接向 Europubhealth+ 聯盟申請。"
+        ],
+        [
+          "大四可否申請？",
+          "本課程要求遞件時已取得學士學位（180 ECTS）或經認可的同等資格。證書尚未印發，可交校方明確確認已獲學位的臨時文件，單憑預計畢業證明不足。例如 2027 年 6 月才取得第一個學士且沒有同等資格，便趕不上本屆兩輪，宜準備下一屆或挑選接受應屆生的課程。"
+        ],
+        [
+          "健康政策與公衛實習",
+          "首年可在都柏林或雪菲爾用英語修讀公衛基礎，次年赴荷蘭馬斯垂克大學讀歐洲公共衛生領導，或赴波蘭克拉科夫雅蓋隆大學讀醫療體系治理與經濟。兩年須分別在不同國家就讀，兩國均不得是入學時的居住國。第二年有 3 至 6 個月實習和論文。"
+        ],
+        [
+          "如何寫醫院實習",
+          "評選考慮醫療、公衛或社會服務實習。可從實際接觸過的問題切入，例如病人出院後為何難以銜接社區照護，再說明想從政策或資源分配研究甚麼。課程仍包含流行病學與生物統計。"
+        ],
+        [
+          "2027 年英語證明",
+          "首年選都柏林或雪菲爾，IELTS Academic 總分至少 6.5、每項至少 6.0，不接受單科重考。可選 TOEFL iBT 新制總分及各項至少 4.5，舊制總分 90、各項至少 22。考試日期不得早於 2025 年 9 月 28 日。申請時須提交合格證明，豁免按國籍、已完成學位的授課地點、語言及年期等條件核對。其他路線另查法語、西語及英語要求。"
+        ],
+        [
+          "申請時間",
+          "獎學金輪須於 2027 年 1 月 8 日、自費輪須於 3 月 24 日中歐時間 13:00 前，在 eMundus 提交完整英文申請。兩輪均需備妥學位和語言文件。"
+        ]
+      ],
+      "sources": [
+        [
+          "2027–29 申請指南第 5、9 頁",
+          "https://www.europubhealth.org/wp-content/uploads/2026/09/Instructions-for-applicants-2027-29.pdf"
+        ],
+        [
+          "學歷、語言與文件",
+          "https://www.europubhealth.org/admission-requirements/"
+        ],
+        [
+          "申請期限及評選準則",
+          "https://www.europubhealth.org/application-procedure/"
+        ],
+        [
+          "第二年專業及實習",
+          "https://www.europubhealth.org/second-year-specialisations/"
+        ],
+        [
+          "歐盟 Erasmus+ 在學交換",
+          "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/studying-abroad"
         ]
       ]
     },
