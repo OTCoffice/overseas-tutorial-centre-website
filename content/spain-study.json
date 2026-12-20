@@ -934,6 +934,67 @@
    ]
   },
   {
+   "id": "schengen-student",
+   "code": "申根旅遊",
+   "title": "大學生的銀行流水",
+   "region": "西班牙 · 北京領區示例",
+   "badge": "短期旅遊",
+   "url": "https://web.blscn.cn/beijing/assets/pdf/chinese/Tourism.pdf#page=2",
+   "intro": "北京領區旅遊清單第 5 項列明，申請人須備近 3 至 6 個月銀行對帳單，無需另交存款證明。父母資助時，先向受理中心確認補充文件。",
+   "subject": "visa",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "自行申請",
+    "父母資助",
+    "按領區核對"
+   ],
+   "background": "需申根簽證、以西班牙為主要旅遊目的地",
+   "language": "北京申請表用英文或西班牙文",
+   "deadline": "先確認合法居住地所屬領區，再預約",
+   "details": [
+    [
+     "向哪裡申請",
+     "依護照及居留身分確認是否要辦簽證。多國純旅遊可比較停留天數，例如西班牙 6 天、法國 3 天，一般向西班牙申請。若各國天數相同且無其他主要目的，按第一個入境的申根國選擇。通常在合法居住地所屬領區遞交。"
+    ],
+    [
+     "北京領區的旅遊申請",
+     "從西班牙駐華領事處網頁進入 BLS 預約，下載旅遊清單。備好簽妥的申請表、護照、相片、居住證明、行程、往返交通預訂、全程住宿、旅遊醫療保險及經濟證明，依預約親自遞交。短期旅遊和長期留學的清單不同。"
+    ],
+    [
+     "沒有工資流水怎麼辦",
+     "整理本人平日收生活費和支付開支的銀行帳戶對帳單。舉例說，父母每月匯生活費，可把對應入帳和匯款紀錄配對，說明旅費由誰承擔。臨時轉入一筆錢或只附餘額截圖，無法展示平日收支。"
+    ],
+    [
+     "父母負擔旅費",
+     "建議向受理中心問清楚「我是成年在讀學生，父母負擔機票和住宿。除了本人流水，還要交在讀證明、父母的資助信及流水、親屬關係證明嗎？是否需要翻譯或公證？」這些是查詢項目。北京清單未寫明成年學生能用父母流水取代本人對帳單，其他領區也要另查。"
+    ]
+   ],
+   "sources": [
+    [
+     "歐盟委員會 · 申請地點及流程",
+     "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en"
+    ],
+    [
+     "西班牙駐華領事處 · 申根簽證",
+     "https://www.exteriores.gob.es/Consulados/pekin/zh/ServiciosConsulares/Paginas/Consular/Visados-Schengen.aspx"
+    ],
+    [
+     "北京 BLS · 旅遊清單第 5 項",
+     "https://web.blscn.cn/beijing/assets/pdf/chinese/Tourism.pdf#page=2"
+    ],
+    [
+     "北京 BLS · 旅遊簽證及申請表",
+     "https://web.blscn.cn/beijing/short_term_visa_tourism.php"
+    ],
+    [
+     "北京 BLS · 聯絡受理中心",
+     "https://web.blscn.cn/beijing/chinese/contact.php"
+    ]
+   ],
+   "checked": "2026-12-20"
+  },
+  {
    "id": "visa",
    "code": "SLU",
    "title": "留學簽證",
