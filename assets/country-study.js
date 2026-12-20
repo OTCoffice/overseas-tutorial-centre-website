@@ -27,6 +27,13 @@
     };
   });
   const byCode = new Map(cards.map(c=>[c.code,c]));
+  // Full names take precedence over partial matches in headings like 英國與愛爾蘭.
+  const exact = new Map([['uk','GB'],['usa','US']]);
+  for (const c of cards) {
+    for (const label of [c.code, c.name, c.el.querySelector('.dest-title small').textContent]) {
+      exact.set(fold(label),c.code);
+    }
+  }
   const saved = new Set();
   try {
     const list = JSON.parse(localStorage.getItem(storageKey));
@@ -39,15 +46,12 @@
     c.save.title = (on ? '取消收藏' : '收藏') + c.name;
   }
   function apply() {
-    let term = fold(query.value.trim());
-    if (term==='uk') term='gb';
-    if (term==='usa') term='us';
-    const words = term.split(/\s+/).filter(Boolean);
+    const term = fold(query.value.trim()).replace(/\s+/g,' ');
+    const words = exact.has(term) ? [term] : term.split(' ').filter(Boolean);
     let n = 0;
     for (const c of cards) {
       const show = (!area || c.area === area) && (!kind || (kind==='saved' ? saved.has(c.code) : c[kind]))
-        && words.every(word => byCode.has(word.toUpperCase()) && words.length===1
-          ? c.code===word.toUpperCase() : c.index.includes(word));
+        && words.every(word => exact.has(word) ? c.code===exact.get(word) : c.index.includes(word));
       c.el.hidden = !show;
       if (show) n++;
     }
