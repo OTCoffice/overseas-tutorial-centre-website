@@ -239,7 +239,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <div class="cd-top"><span class="cd-region">選刊收錄</span><span class="cd-badge">服務</span></div>
 <h3>期刊選擇</h3>
 <div class="cd-chips"><span>SSCI</span><span>AHCI</span><span>收錄核對</span></div>
-<div class="cd-desc"><p>按主題、方法與文章類型比較期刊，列出字數、投稿要求、費用及已公布的審稿資訊。</p><p>SSCI 是社會科學引文索引；人文與藝術題目也可能適合 AHCI 或其他相關期刊。透過 <a href="https://mjl.clarivate.com/" target="_blank" rel="noopener">Clarivate Master Journal List</a> 按刊名或 ISSN 核對當期收錄，再確認學校對索引、年份與分區的要求。影響因子與 SSCI 收錄不能互相替代。</p></div>
+<div class="cd-desc"><p>按主題、方法與文章類型比較期刊，列出字數、投稿要求、費用及已公布的審稿資訊。</p><p>SSCI 是社會科學引文索引；人文與藝術題目也可能適合 AHCI 或其他相關期刊。透過 <a href="https://mjl.clarivate.com/" target="_blank" rel="noopener">Clarivate Master Journal List</a> 按刊名或 ISSN 核對當期收錄，再確認學校對索引、年份與分區的要求。影響因子與 SSCI 收錄不能互相替代。</p><p><a href="#cep-pi">化工期刊投稿實例｜CEP:PI 審稿天數與接收率 →</a></p></div>
 
 <div class="cd-btns"><a class="cd-p" href="https://mjl.clarivate.com/" rel="noopener" target="_blank">查看資料 ↗</a></div>
 </article>
@@ -381,6 +381,47 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-flow{background:#fbf9f4}
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 
 </main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script>{for(const l of document.querySelectorAll('a[href^="#"]'))l.addEventListener('click',()=>{const t=document.querySelector(l.getAttribute('href'));if(t&&t.closest('.cd')&&t.offsetParent===null){const all=document.querySelector('.cd-tab[data-tab="all"]');if(all)all.click()}})}</script>
+<style>
+#cep-pi{max-width:1080px;box-sizing:border-box;margin:0 auto 24px;padding:clamp(15px,3vw,30px);scroll-margin-top:90px;background:#fffdf8;border:1px solid #dcd5c4;border-radius:10px;overflow-wrap:anywhere;color:#1b263d}
+#cep-pi h2{margin:5px 0 10px;font-size:clamp(20px,2vw,26px);line-height:1.35;color:#1b263d}
+#cep-pi p{margin:8px 0 12px;line-height:1.75}
+#cep-pi .cep-label{color:#74333a;font-size:12px;letter-spacing:.04em}
+#cep-pi .cep-source{display:flex;flex-wrap:wrap;gap:7px 20px;padding-top:12px;border-top:1px solid #d9cfb4;font-size:13px}
+#cep-pi a,.ssci-page .cd-desc a[href="#cep-pi"]{color:#74333a;text-decoration:underline;text-underline-offset:3px}
+#cep-pi dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:15px 0;gap:1px;background:#e4dcc8;border:1px solid #e4dcc8}
+#cep-pi dl div{background:#fff;padding:12px;display:flex;flex-direction:column}
+#cep-pi dt{font-size:13px;line-height:1.5}
+#cep-pi#cep-pi#cep-pi dl dd{order:-1;margin:0;color:#74333a;font:700 23px/1.45 Georgia,serif!important}
+#cep-pi details{margin:14px 0;background:white;border:1px solid #dcd5c4;border-radius:6px;padding:11px 14px}
+#cep-pi summary{cursor:pointer;font-weight:600}
+@media(max-width:700px){
+#cep-pi dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+#cep-pi dl div{padding:9px}
+#cep-pi{margin-inline:10px}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout{display:block!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout :is(.actions,.service-hero-panel){display:flex!important;flex-wrap:wrap!important;gap:5px!important;min-height:0!important;padding:0!important;margin:7px 0 0!important;background:none!important;box-shadow:none!important;border:0!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout :is(.actions,.service-hero-panel) a{width:max-content!important;min-width:0!important;min-height:22px!important;max-height:22px!important;height:22px!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;box-sizing:border-box!important;padding:0 6px!important;white-space:nowrap!important;margin:0!important;border-radius:4px!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout .service-hero-panel a{color:#fff!important;background:#74333a!important;border:1px solid #8a5960!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout .service-hero-panel a:nth-child(even){background:#24395b!important;border-color:#40516d!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout :is(.service-hero-panel a span,.actions a[href^="mailto:"]){display:none!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout h1{font-family:"Noto Serif TC","Noto Serif CJK TC",serif!important;font-weight:700!important;font-size:22px!important;line-height:1.3!important;margin:0!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) :is(.services-hero .service-hero-layout :is(.actions a,.service-hero-panel a,.service-hero-panel a strong,p,.eyebrow,h2),.cd .cd-card .cd-desc p,#cep-pi p){font-family:var(--font-claude-serif)!important;font-size:12px!important;line-height:18px!important;font-weight:400!important;letter-spacing:0!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout .service-hero-panel a strong{color:inherit!important}
+}
+</style>
+<section id="cep-pi" aria-labelledby="cep-guide-title">
+<div class="cep-label">跨領域選刊實例　／　化學工程　·　2026 年 12 月 20 日核對</div>
+<h2 id="cep-guide-title">投稿後要等多久才有外審結果？</h2>
+<p>以 <strong>Chemical Engineering and Processing: Process Intensification</strong>（CEP:PI）為例。準備畢業時程時，若你需要的是外審後的決定，請參考 <strong>38 天</strong>。編輯會先判斷稿件是否適合送審，首次決定可能在送外審前就已做出。</p>
+<dl aria-label="Elsevier 公布的期刊統計"><div><dt>投稿至首次決定</dt><dd>6 天</dd></div><div><dt>投稿至外審後決定</dt><dd>38 天</dd></div><div><dt>投稿至接受刊登</dt><dd>88 天</dd></div><div><dt>全刊接收率</dt><dd>24%</dd></div></dl>
+<p>三段時間都從投稿日算起，不要相加。期刊公布的是整體接收率，從中看不出有多少稿件在編輯初審時被退回，也無法推算某一篇稿件的錄取機會。若學校要求接受函，還要預留修改及再審時間。</p>
+<p><strong>你的摘要說清楚製程如何改善了嗎？</strong>　先寫出拿哪個製程作比較、改善了哪項指標，再交代代價。例如改善混合效果時，壓降和能耗如何變化？這些數據有助於讀者判斷製程強化的價值。</p>
+<details><summary>看一篇已刊論文的時間線和實驗設計</summary>
+<p>Murillo-Rincon 等人研究管式反應器內靜態混合元件的排列方向，用影像和斷層量測觀察氣泡分布，也量測壓降，評估氣體分散效果與耗能的取捨。</p>
+<p>這篇文章於 2025 年 7 月 21 日投稿，9 月 19 日交回修訂稿，9 月 30 日獲接受，共 71 天。論文首頁沒有列出第一輪審稿意見送達日期。修訂稿收件日已包含作者修改的時間。</p>
+<a href="https://doi.org/10.1016/j.cep.2025.110570" target="_blank" rel="noopener">論文與 DOI</a>　<a href="https://cris.unibo.it/retrieve/35e64a1e-d18d-4b8b-b779-6acb7174100c/Alberini_1-s2.0-S0255270125004167-main.pdf" target="_blank" rel="noopener">波隆那大學典藏全文（PDF）</a></details>
+<div class="cep-source"><a href="https://www.sciencedirect.com/journal/chemical-engineering-and-processing-process-intensification" target="_blank" rel="noopener">期刊範圍與最新審稿時間 ↗</a><a href="https://www.sciencedirect.com/journal/chemical-engineering-and-processing-process-intensification/about/insights" target="_blank" rel="noopener">Elsevier 接收率 ↗</a><a href="https://www.sciencedirect.com/journal/chemical-engineering-and-processing-process-intensification/publish/guide-for-authors" target="_blank" rel="noopener">作者指南與審稿流程 ↗</a><a href="#section-3">返回期刊選擇</a></div>
+</section>
 <section class="phd-contact" id="consultation"><h2>學術諮詢</h2><p>請提供學科、摘要、字數及希望交稿的日期，並說明需要選刊、編修或返修協助。</p><div class="phd-actions"><a class="phd-button" href="https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%20SSCI%20%E5%AD%B8%E8%A1%93%E7%9D%A3%E5%B0%8E%E3%80%82%0A%E5%AD%B8%E7%A7%91%E8%88%87%E7%A0%94%E7%A9%B6%E9%A1%8C%E7%9B%AE%EF%BC%9A%0A%E7%A8%BF%E4%BB%B6%E9%9A%8E%E6%AE%B5%E8%88%87%E5%AD%97%E6%95%B8%EF%BC%9A%0A%E6%8A%95%E7%A8%BF%E7%9B%AE%E7%9A%84%E8%88%87%E7%9B%AE%E6%A8%99%E6%9C%9F%E5%88%8A%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E5%8D%94%E5%8A%A9%E7%9A%84%E9%83%A8%E5%88%86%E5%8F%8A%E6%9C%9F%E9%99%90%EF%BC%9A">立即諮詢 <span aria-hidden="true">↗</span></a><a class="phd-email" href="mailto:office@overseasuk.com?subject=SSCI%20%E5%AD%B8%E8%A1%93%E7%9D%A3%E5%B0%8E%EF%BD%9C%E8%AB%AE%E8%A9%A2&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%20SSCI%20%E5%AD%B8%E8%A1%93%E7%9D%A3%E5%B0%8E%E3%80%82%0A%E5%AD%B8%E7%A7%91%E8%88%87%E7%A0%94%E7%A9%B6%E9%A1%8C%E7%9B%AE%EF%BC%9A%0A%E7%A8%BF%E4%BB%B6%E9%9A%8E%E6%AE%B5%E8%88%87%E5%AD%97%E6%95%B8%EF%BC%9A%0A%E6%8A%95%E7%A8%BF%E7%9B%AE%E7%9A%84%E8%88%87%E7%9B%AE%E6%A8%99%E6%9C%9F%E5%88%8A%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E5%8D%94%E5%8A%A9%E7%9A%84%E9%83%A8%E5%88%86%E5%8F%8A%E6%9C%9F%E9%99%90%EF%BC%9A">電郵諮詢 →</a></div><p class="phd-contact-meta">海外督導 OTC｜學術督導與編譯服務<br>WhatsApp +44 7947 991572 · <a href="mailto:office@overseasuk.com?subject=SSCI%20%E5%AD%B8%E8%A1%93%E7%9D%A3%E5%B0%8E%EF%BD%9C%E8%AB%AE%E8%A9%A2&body=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%20SSCI%20%E5%AD%B8%E8%A1%93%E7%9D%A3%E5%B0%8E%E3%80%82%0A%E5%AD%B8%E7%A7%91%E8%88%87%E7%A0%94%E7%A9%B6%E9%A1%8C%E7%9B%AE%EF%BC%9A%0A%E7%A8%BF%E4%BB%B6%E9%9A%8E%E6%AE%B5%E8%88%87%E5%AD%97%E6%95%B8%EF%BC%9A%0A%E6%8A%95%E7%A8%BF%E7%9B%AE%E7%9A%84%E8%88%87%E7%9B%AE%E6%A8%99%E6%9C%9F%E5%88%8A%EF%BC%9A%0A%E5%B8%8C%E6%9C%9B%E5%8D%94%E5%8A%A9%E7%9A%84%E9%83%A8%E5%88%86%E5%8F%8A%E6%9C%9F%E9%99%90%EF%BC%9A">office@overseasuk.com</a></p></section>
 <section class="phd-references"><div><h2>官方資料與相關服務</h2><ul><li><a href="https://mjl.clarivate.com/">Clarivate：期刊收錄查詢</a></li><li><a href="https://authorservices.taylorandfrancis.com/editorial-policies/">Taylor &amp; Francis：作者與編輯政策</a></li><li><a href="https://authorservices.taylorandfrancis.com/publishing-your-research/making-your-submission/">Taylor &amp; Francis：投稿準備</a></li></ul><p><a href="/zh/services/phd-application-coaching/">博士申請陪跑</a> · <a href="/zh/subject-planning/">學科規劃</a> · <a href="/zh/services/">服務導覽台</a></p><p>WeChat：overseasus · 資料核對：2026 年 10 月 1 日<br>期刊收錄與投稿要求以當期官方資訊為準。</p></div></section>
 </div>

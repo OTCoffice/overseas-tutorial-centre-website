@@ -8,7 +8,7 @@ const email='mailto:office@overseasuk.com?subject='+encodeURIComponent('SSCI 學
 const cover=a.shareImageZh+'?'+a.socialImageVersion;
 const btn=`<div class="phd-actions"><a class="phd-button" href="${wa}">立即諮詢 <span aria-hidden="true">↗</span></a><a class="phd-email" href="${email}">電郵諮詢 →</a></div>`;
 const heroBtn=`<div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary" href="${email}">電郵諮詢</a></div>`;
-return pageShell({title:a.titleZh,current:'services',bodyClass:'ssci-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:630,imageAlt:'SSCI 學術督導：選題、選刊、修改與返修',body:`
+return pageShell({title:a.titleZh,current:'services',bodyClass:'ssci-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:600,imageAlt:'SSCI 學術督導：選題、選刊、修改與返修',body:`
 <style>
 .ssci-page .service-hero-panel a::before,.ssci-page .service-review-strip a::before{display:none}
 .ssci-page .services-hero .service-hero-layout>div>p:last-child{font-size:14px;line-height:1.7}
@@ -119,6 +119,35 @@ return pageShell({title:a.titleZh,current:'services',bodyClass:'ssci-page',lang:
 
 <div class="phd-layout">
 ${renderCardDirectory(a.directory)}<script>{for(const l of document.querySelectorAll('a[href^="#"]'))l.addEventListener('click',()=>{const t=document.querySelector(l.getAttribute('href'));if(t&&t.closest('.cd')&&t.offsetParent===null){const all=document.querySelector('.cd-tab[data-tab="all"]');if(all)all.click()}})}</script>
+<style>
+#cep-pi{max-width:1080px;box-sizing:border-box;margin:0 auto 24px;padding:clamp(15px,3vw,30px);scroll-margin-top:90px;background:#fffdf8;border:1px solid #dcd5c4;border-radius:10px;overflow-wrap:anywhere;color:#1b263d}
+#cep-pi h2{margin:5px 0 10px;font-size:clamp(20px,2vw,26px);line-height:1.35;color:#1b263d}
+#cep-pi p{margin:8px 0 12px;line-height:1.75}
+#cep-pi .cep-label{color:#74333a;font-size:12px;letter-spacing:.04em}
+#cep-pi .cep-source{display:flex;flex-wrap:wrap;gap:7px 20px;padding-top:12px;border-top:1px solid #d9cfb4;font-size:13px}
+#cep-pi a,.ssci-page .cd-desc a[href="#cep-pi"]{color:#74333a;text-decoration:underline;text-underline-offset:3px}
+#cep-pi dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:15px 0;gap:1px;background:#e4dcc8;border:1px solid #e4dcc8}
+#cep-pi dl div{background:#fff;padding:12px;display:flex;flex-direction:column}
+#cep-pi dt{font-size:13px;line-height:1.5}
+#cep-pi#cep-pi#cep-pi dl dd{order:-1;margin:0;color:#74333a;font:700 23px/1.45 Georgia,serif!important}
+#cep-pi details{margin:14px 0;background:white;border:1px solid #dcd5c4;border-radius:6px;padding:11px 14px}
+#cep-pi summary{cursor:pointer;font-weight:600}
+@media(max-width:700px){
+#cep-pi dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+#cep-pi dl div{padding:9px}
+#cep-pi{margin-inline:10px}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout{display:block!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout :is(.actions,.service-hero-panel){display:flex!important;flex-wrap:wrap!important;gap:5px!important;min-height:0!important;padding:0!important;margin:7px 0 0!important;background:none!important;box-shadow:none!important;border:0!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout :is(.actions,.service-hero-panel) a{width:max-content!important;min-width:0!important;min-height:22px!important;max-height:22px!important;height:22px!important;display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;box-sizing:border-box!important;padding:0 6px!important;white-space:nowrap!important;margin:0!important;border-radius:4px!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout .service-hero-panel a{color:#fff!important;background:#74333a!important;border:1px solid #8a5960!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout .service-hero-panel a:nth-child(even){background:#24395b!important;border-color:#40516d!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout :is(.service-hero-panel a span,.actions a[href^="mailto:"]){display:none!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout h1{font-family:"Noto Serif TC","Noto Serif CJK TC",serif!important;font-weight:700!important;font-size:22px!important;line-height:1.3!important;margin:0!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) :is(.services-hero .service-hero-layout :is(.actions a,.service-hero-panel a,.service-hero-panel a strong,p,.eyebrow,h2),.cd .cd-card .cd-desc p,#cep-pi p){font-family:var(--font-claude-serif)!important;font-size:12px!important;line-height:18px!important;font-weight:400!important;letter-spacing:0!important}
+html:root body.ssci-page:is(body,#otc-compact-layout):is(body,#otc-mobile):is(body,#otc-hero) .services-hero .service-hero-layout .service-hero-panel a strong{color:inherit!important}
+}
+</style>
+${a.journalExample}
 <section class="phd-contact" id="consultation"><h2>學術諮詢</h2><p>請提供學科、摘要、字數及希望交稿的日期，並說明需要選刊、編修或返修協助。</p>${btn}<p class="phd-contact-meta">海外督導 OTC｜學術督導與編譯服務<br>WhatsApp +44 7947 991572 · <a href="${email}">office@overseasuk.com</a></p></section>
-<section class="phd-references"><div><h2>官方資料與相關服務</h2><ul><li><a href="https://mjl.clarivate.com/">Clarivate：期刊收錄查詢</a></li><li><a href="https://authorservices.taylorandfrancis.com/editorial-policies/">Taylor &amp; Francis：作者與編輯政策</a></li><li><a href="https://authorservices.taylorandfrancis.com/publishing-your-research/making-your-submission/">Taylor &amp; Francis：投稿準備</a></li></ul><p><a href="/zh/services/phd-application-coaching/">博士申請陪跑</a> · <a href="/zh/subject-planning/">學科規劃</a> · <a href="/zh/services/">服務導覽台</a></p><p>WeChat：overseasus · 資料核對：2026 年 10 月 1 日<br>期刊收錄與投稿要求以當期官方資訊為準。</p></div><figure class="phd-cover"><img src="${cover}" width="1200" height="630" alt="SSCI 學術督導：選題、選刊、修改與返修" loading="lazy"><figcaption>海外督導 OTC · 學術督導</figcaption></figure></section>
+<section class="phd-references"><div><h2>官方資料與相關服務</h2><ul><li><a href="https://mjl.clarivate.com/">Clarivate：期刊收錄查詢</a></li><li><a href="https://authorservices.taylorandfrancis.com/editorial-policies/">Taylor &amp; Francis：作者與編輯政策</a></li><li><a href="https://authorservices.taylorandfrancis.com/publishing-your-research/making-your-submission/">Taylor &amp; Francis：投稿準備</a></li></ul><p><a href="/zh/services/phd-application-coaching/">博士申請陪跑</a> · <a href="/zh/subject-planning/">學科規劃</a> · <a href="/zh/services/">服務導覽台</a></p><p>WeChat：overseasus · 資料核對：2026 年 10 月 1 日<br>期刊收錄與投稿要求以當期官方資訊為準。</p></div><figure class="phd-cover"><img src="${cover}" width="1200" height="600" alt="SSCI 學術督導：選題、選刊、修改與返修" loading="lazy"><figcaption>海外督導 OTC · 學術督導</figcaption></figure></section>
 </div>`});};

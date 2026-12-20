@@ -26,7 +26,8 @@
       "heading": "期刊選擇",
       "paragraphs": [
         "按主題、方法與文章類型比較期刊，列出字數、投稿要求、費用及已公布的審稿資訊。",
-        "SSCI 是社會科學引文索引；人文與藝術題目也可能適合 AHCI 或其他相關期刊。透過 <a href=\"https://mjl.clarivate.com/\" target=\"_blank\" rel=\"noopener\">Clarivate Master Journal List</a> 按刊名或 ISSN 核對當期收錄，再確認學校對索引、年份與分區的要求。影響因子與 SSCI 收錄不能互相替代。"
+        "SSCI 是社會科學引文索引；人文與藝術題目也可能適合 AHCI 或其他相關期刊。透過 <a href=\"https://mjl.clarivate.com/\" target=\"_blank\" rel=\"noopener\">Clarivate Master Journal List</a> 按刊名或 ISSN 核對當期收錄，再確認學校對索引、年份與分區的要求。影響因子與 SSCI 收錄不能互相替代。",
+        "<a href=\"#cep-pi\">化工期刊投稿實例｜CEP:PI 審稿天數與接收率 →</a>"
       ]
     },
     {
@@ -192,7 +193,7 @@
           "AHCI",
           "收錄核對"
         ],
-        "desc": "<p>按主題、方法與文章類型比較期刊，列出字數、投稿要求、費用及已公布的審稿資訊。</p><p>SSCI 是社會科學引文索引；人文與藝術題目也可能適合 AHCI 或其他相關期刊。透過 <a href=\"https://mjl.clarivate.com/\" target=\"_blank\" rel=\"noopener\">Clarivate Master Journal List</a> 按刊名或 ISSN 核對當期收錄，再確認學校對索引、年份與分區的要求。影響因子與 SSCI 收錄不能互相替代。</p>",
+        "desc": "<p>按主題、方法與文章類型比較期刊，列出字數、投稿要求、費用及已公布的審稿資訊。</p><p>SSCI 是社會科學引文索引；人文與藝術題目也可能適合 AHCI 或其他相關期刊。透過 <a href=\"https://mjl.clarivate.com/\" target=\"_blank\" rel=\"noopener\">Clarivate Master Journal List</a> 按刊名或 ISSN 核對當期收錄，再確認學校對索引、年份與分區的要求。影響因子與 SSCI 收錄不能互相替代。</p><p><a href=\"#cep-pi\">化工期刊投稿實例｜CEP:PI 審稿天數與接收率 →</a></p>",
         "noteLabel": "",
         "note": "",
         "wide": false,
@@ -580,5 +581,6 @@
     "footer": "",
     "tipLabel": "報價小貼士"
   },
-  "bodyFormat": "card-directory"
+  "bodyFormat": "card-directory",
+  "journalExample": "<section id=\"cep-pi\" aria-labelledby=\"cep-guide-title\">\n<div class=\"cep-label\">跨領域選刊實例　／　化學工程　·　2026 年 12 月 20 日核對</div>\n<h2 id=\"cep-guide-title\">投稿後要等多久才有外審結果？</h2>\n<p>以 <strong>Chemical Engineering and Processing: Process Intensification</strong>（CEP:PI）為例。準備畢業時程時，若你需要的是外審後的決定，請參考 <strong>38 天</strong>。編輯會先判斷稿件是否適合送審，首次決定可能在送外審前就已做出。</p>\n<dl aria-label=\"Elsevier 公布的期刊統計\"><div><dt>投稿至首次決定</dt><dd>6 天</dd></div><div><dt>投稿至外審後決定</dt><dd>38 天</dd></div><div><dt>投稿至接受刊登</dt><dd>88 天</dd></div><div><dt>全刊接收率</dt><dd>24%</dd></div></dl>\n<p>三段時間都從投稿日算起，不要相加。期刊公布的是整體接收率，從中看不出有多少稿件在編輯初審時被退回，也無法推算某一篇稿件的錄取機會。若學校要求接受函，還要預留修改及再審時間。</p>\n<p><strong>你的摘要說清楚製程如何改善了嗎？</strong>　先寫出拿哪個製程作比較、改善了哪項指標，再交代代價。例如改善混合效果時，壓降和能耗如何變化？這些數據有助於讀者判斷製程強化的價值。</p>\n<details><summary>看一篇已刊論文的時間線和實驗設計</summary>\n<p>Murillo-Rincon 等人研究管式反應器內靜態混合元件的排列方向，用影像和斷層量測觀察氣泡分布，也量測壓降，評估氣體分散效果與耗能的取捨。</p>\n<p>這篇文章於 2025 年 7 月 21 日投稿，9 月 19 日交回修訂稿，9 月 30 日獲接受，共 71 天。論文首頁沒有列出第一輪審稿意見送達日期。修訂稿收件日已包含作者修改的時間。</p>\n<a href=\"https://doi.org/10.1016/j.cep.2025.110570\" target=\"_blank\" rel=\"noopener\">論文與 DOI</a>　<a href=\"https://cris.unibo.it/retrieve/35e64a1e-d18d-4b8b-b779-6acb7174100c/Alberini_1-s2.0-S0255270125004167-main.pdf\" target=\"_blank\" rel=\"noopener\">波隆那大學典藏全文（PDF）</a></details>\n<div class=\"cep-source\"><a href=\"https://www.sciencedirect.com/journal/chemical-engineering-and-processing-process-intensification\" target=\"_blank\" rel=\"noopener\">期刊範圍與最新審稿時間 ↗</a><a href=\"https://www.sciencedirect.com/journal/chemical-engineering-and-processing-process-intensification/about/insights\" target=\"_blank\" rel=\"noopener\">Elsevier 接收率 ↗</a><a href=\"https://www.sciencedirect.com/journal/chemical-engineering-and-processing-process-intensification/publish/guide-for-authors\" target=\"_blank\" rel=\"noopener\">作者指南與審稿流程 ↗</a><a href=\"#section-3\">返回期刊選擇</a></div>\n</section>"
 }
