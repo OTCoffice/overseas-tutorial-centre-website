@@ -89,8 +89,8 @@
  "socialImageSource": "share-only",
  "directory": {
   "title": "博士申請｜研究方向、導師與資助、申請及面試｜海外督導 OTC",
-  "subtitle": "選校、文書、面試，計劃書官方樣本與各校字數，以及英國、北美、歐洲與澳洲 194 所大學博士院校，另設社會學博士專區（英國、歐洲名系與全獎渠道）；按頁籤切換，或搜尋校名、國家。",
-  "searchPlaceholder": "搜尋 校名、國家、城市",
+  "subtitle": "選校、文書、面試，計劃書官方樣本與各校字數，以及英國、北美、歐洲與澳洲 194 所大學博士院校，學科規劃另收遙感與地球科學、社會學、運動教練及藝術史與歷史博士專題；按頁籤切換，或搜尋校名、國家。",
+  "searchPlaceholder": "搜尋 學科、校名、國家",
   "tabs": [
    {
     "id": "overview",
@@ -103,6 +103,10 @@
    {
     "id": "apply",
     "label": "申請與材料"
+   },
+   {
+    "id": "學科規劃",
+    "label": "學科規劃"
    },
    {
     "id": "計劃書",
@@ -132,6 +136,42 @@
   "tip": "",
   "groupTitle": "博士申請要點",
   "cards": [
+   {
+    "id": "topic-insar",
+    "tab": "學科規劃",
+    "group": "p-subject",
+    "region": "地球科學與遙感",
+    "title": "InSAR 全獎博士與簽證",
+    "desc": "<p>英國、美國、荷蘭、澳洲的研究安全與簽證審查、資助渠道及相關研究團隊；區分博士名額、全獎與簽證。</p>",
+    "primary": {
+     "label": "查看專題",
+     "href": "#insar-phd"
+    }
+   },
+   {
+    "id": "topic-sociology",
+    "tab": "學科規劃",
+    "group": "p-subject",
+    "region": "社會科學",
+    "title": "社會學博士",
+    "desc": "<p>英國與歐洲社會學博士院校、研究方向及全額資助渠道。</p>",
+    "primary": {
+     "label": "查看專題",
+     "href": "#sec-so-uk"
+    }
+   },
+   {
+    "id": "topic-sport",
+    "tab": "學科規劃",
+    "group": "p-subject",
+    "region": "運動科學",
+    "title": "運動教練博士",
+    "desc": "<p>澳洲運動教練與運動科學博士三所院校比較，了解導師、學費及申請要求。</p>",
+    "primary": {
+     "label": "查看專題",
+     "href": "#sec-p-ausc"
+    }
+   },
    {
     "id": "section-1",
     "tab": "overview",
@@ -247,10 +287,9 @@
    },
    {
     "id": "section-7",
-    "tab": "overview",
-    "region": "專題路線",
-    "badge": "07",
-    "title": "藝史轉史",
+    "tab": "學科規劃",
+    "region": "人文學科",
+    "title": "藝術史轉歷史博士",
     "chips": [],
     "desc": "<p>本科偏藝術、媒體，想讀牛津藝術史碩士再申歷史博士（全球與帝國史、思想史）：學科關係、碩士三選、博士門檻、補歷史底子與時間線。</p>",
     "noteLabel": "",
@@ -260,7 +299,7 @@
      "label": "查看專題 →",
      "href": "/zh/services/oxford-art-history-phd/"
     },
-    "group": "p-svc"
+    "group": "p-subject"
    },
    {
     "mini": true,
@@ -5147,6 +5186,12 @@
   ],
   "footer": "",
   "groups": [
+   {
+    "id": "p-subject",
+    "label": "學科規劃",
+    "desc": "按研究方向比較導師、申請與資助",
+    "anchor": "sec-p-subject"
+   },
    {
     "id": "p-svc",
     "label": "服務內容",
