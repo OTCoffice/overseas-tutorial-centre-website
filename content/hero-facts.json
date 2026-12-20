@@ -292,6 +292,12 @@
    "note": "流程、學制、授課語言、傳媒"
   },
   {
+   "tab": "sky",
+   "value": "SKY 行銷",
+   "count": "3 項",
+   "note": "延世、首爾大、高麗"
+  },
+  {
    "tab": "seoul",
    "value": "首爾院校",
    "count": "8 項",
@@ -338,8 +344,8 @@
   {
    "tab": "costs",
    "value": "花費就業",
-   "count": "6 項",
-   "note": "月花費、房租、藍卡"
+   "count": "9 項",
+   "note": "公私校預算、房租、就業"
   },
   {
    "tab": "overview",
@@ -6054,6 +6060,7 @@
  ],
  "/zh/services/japan-senmon": [{"tab": "入學規則", "value": "入學規則", "count": "3 項", "note": "N2、語校、工作簽"}, {"tab": "東放學園", "value": "東放學園", "count": "4 項", "note": "電視、動畫、音響"}, {"tab": "影視音樂", "value": "影視音樂", "count": "4 項", "note": "錄音、攝影、舞蹈"}, {"tab": "動畫遊戲", "value": "動畫遊戲", "count": "3 項", "note": "HAL、日本電子"}, {"tab": "設計時尚", "value": "設計時尚", "count": "5 項", "note": "時裝、設計、美容"}, {"tab": "料理製菓", "value": "料理製菓", "count": "4 項", "note": "服部、辻調"}, {"tab": "IT資訊", "value": "IT資訊", "count": "3 項", "note": "東京、大阪、千葉"}, {"tab": "酒店觀光", "value": "酒店觀光", "count": "4 項", "note": "酒店、婚禮"}, {"tab": "服務費用", "value": "服務費用", "count": "2 項", "note": "評估、代辦"}],
  "/zh/services/japan-language-school": [
+  {"tab":"課時考試","value":"課時考試","count":"3 項","note":"早午班、短期課、升班"},
   {"tab":"美甲就業","value":"美甲就業","count":"3 項","note":"招聘薪資與在留資格"},
   {
    "tab": "簽證規則",
@@ -8395,7 +8402,7 @@
  "/zh/services/toeic-coaching": [
   {"tab": "路線總覽", "value": "路線總覽", "count": "3 項", "note": "五步：模考到再模考"},
   {"tab": "考試結構", "value": "考試結構", "count": "3 項", "note": "聽讀各 100 題"},
-  {"tab": "分數證書", "value": "分數證書", "count": "3 項", "note": "金色 860 起"},
+  {"tab": "分數證書", "value": "分數證書", "count": "6 項", "note": "金色 860 起"},
   {"tab": "聽力衝分", "value": "聽力衝分", "count": "3 項", "note": "先看題、跟讀"},
   {"tab": "閱讀衝分", "value": "閱讀衝分", "count": "3 項", "note": "第七大題求快"},
   {"tab": "書單資源", "value": "書單資源", "count": "4 項", "note": "官方題先做透"},
@@ -8665,6 +8672,7 @@
   }
  ],
  "/zh/services/japan-visa": [
+  {"tab":"新加坡","value":"新加坡","count":"3 項","note":"銀行流水、IRAS 稅單"},
   {
    "tab": "旅遊簽證",
    "value": "旅遊簽證",
@@ -9159,8 +9167,8 @@
   {
    "tab": "行業方向",
    "value": "行業方向",
-   "count": "3 項",
-   "note": "醫護、技工、教育"
+   "count": "4 項",
+   "note": "工程、醫護、技工、教育"
   },
   {
    "tab": "厲害工作",

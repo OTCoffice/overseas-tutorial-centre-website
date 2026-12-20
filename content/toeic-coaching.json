@@ -35,11 +35,11 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-12",
+ "updated": "2026-12-20",
  "feeScope": "初步摸底免費。每日陪練課程按程度、目標分數和考試日期，摸底後書面報價。OTC 不保證考試分數。",
  "thirdPartyCosts": "多益報名費、書籍及官方模擬試題費用由考生自付。",
  "outcomes": "分數取決於考生練習投入及考試表現，OTC 不作保證。",
- "intro": "多益聽力閱讀滿分 990，聽力、閱讀各 100 題各 495 分；860 分起是金色證書。從 660 衝到 850，關鍵不是多買書，而是先用官方題整套模考，找出丟分的大題，再每天定時練：聽力先看題、精聽跟讀，閱讀第五大題求快、留時間給第七大題。考試結構以 ETS 官網為準，臺灣費用及出分時間以多益臺灣區官網為準，核對日期 2026-12-12。",
+ "intro": "多益聽力與閱讀各 100 題，各占 495 分，總分 990。先用一份完整試題計時，對照聽力和閱讀的錯題，再決定每天練哪一部分。",
  "cards": [
   [
    "路線總覽",
@@ -150,44 +150,92 @@
   ],
   [
    "分數證書",
-   "證書顏色",
+   "多益金證或托福",
    "多益",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">證書 <i>Certificate colours</i></span><span class=\"ap-v tbd\">看分數</span></p><p class=\"ap-en\">Gold from 860</p><div class=\"ap-tags\"><span>金色 860</span><span>藍色 730</span><span>綠色 470</span></div><div class=\"ap-g\"><b>分級</b><dl><dt>金色</dt><dd class=ap-yes>860–990</dd><dt>藍色</dt><dd class=ap-score>730–855</dd><dt>綠色</dt><dd class=ap-score>470–725</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>850 拿到的是藍色證書，差 10 分才到金色。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">二技與轉學考</span><span class=\"ap-v ok\">選考</span></p><p class=\"ap-en\">TOEIC / TOEFL</p><div class=\"ap-g\"><b>托福 iBT 舊制分數示例</b><dl><dt>81 分</dt><dd class=ap-score>先查是否已達標</dd><dt>90–95 分</dt><dd class=ap-score>查能否升一級</dd><dt>多益 860</dt><dd class=ap-score>查有沒有額外加分</dd></dl></div><p class=\"ap-hl\">81 分仍有效、校系採認，換考又沒多拿分，就先用原成績。另有交換或留學需求，再看對方指定哪一種考試。</p>",
+   {
+    "chips": [],
+    "group": "tw",
+    "id": "tw-choice",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ets.org/toefl/institutions/ibt/score-scale-update.html"
+    },
+    "more": "<p>ETS 自 2026 年 1 月 21 日起採 1–6 分制。按舊制總分比較，81 落在 4、90 落在 4.5、95 落在 5。兩年過渡期另列 0–120 可比較總分。這張表只比較新舊托福，無法據此推算多益分數。</p><p>先向招生組確認採用哪一欄、有效期限及是否看單科。若多益可升級，先計時做一回聽讀模考，再評估能否趕上繳件。</p><p class=\"cd-src\">中文摘要｜ETS 托福新舊量尺對照，選考建議由 OTC 整理｜2026-12-20 核對</p>"
+   }
+  ],
+  [
+   "分數證書",
+   "北商大應用外語系",
+   "多益",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">二技申請入學</span><span class=\"ap-v ok\">115 學年度</span></p><p class=\"ap-en\">NTUB</p><div class=\"ap-g\"><b>一般生總成績</b><dl><dt>二技統測</dt><dd class=ap-score>50%</dd><dt>書面審查</dt><dd class=ap-score>20%</dd><dt>面試</dt><dd class=ap-score>30%</dd></dl></div><p class=\"ap-hl\">語檢證明必繳，多益、托福都可。簡章沒有列金證固定加幾分，別漏了必交的專題成果。</p>",
+   {
+    "chips": [],
+    "group": "tw",
+    "id": "tw-ntub",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www2.nou.edu.tw/taipei/Document/DownloadFile?id=46840#page=32"
+    },
+    "more": "<p>語檢證明列在書審資料中，錄取後驗正本。統測英文加權 2.5、國文加權 1。其他成績相同時，統測英文多 7 分，總成績多 2.5 分（7 × 2.5 ÷ 3.5 × 50%）。這是統測加權試算，不能套在英檢成績。</p><p class=\"cd-src\">中文摘要｜國立臺北商業大學 115 學年度二技申請入學簡章第 23 頁，試算由 OTC 整理｜2026-12-20 核對</p>"
+   }
+  ],
+  [
+   "分數證書",
+   "文藻英國語文系",
+   "多益",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">二技轉學考</span><span class=\"ap-v ok\">115 學年度下學期</span></p><p class=\"ap-en\">WZU</p><div class=\"ap-g\"><b>書面審查</b><dl><dt>歷年成績</dt><dd class=ap-score>50%</dd><dt>英文讀書計畫</dt><dd class=ap-score>50%</dd><dt>英檢加分</dt><dd class=ap-score>取最高級數</dd></dl></div><p class=\"ap-hl\">按文藻校內對照表，托福 iBT 81 和多益 860 都在 B2。要到該表的 C1，對應起點為 iBT 83 或多益 880。</p>",
+   {
+    "chips": [],
+    "group": "tw",
+    "id": "tw-wzu",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://c057.wzu.edu.tw/datas/upload/Pictures/525379-115%E5%AD%B8%E5%B9%B4%E5%BA%A6%E7%AC%AC2%E5%AD%B8%E6%9C%9F%E5%A4%A7%E5%AD%B8%E9%83%A8%E5%8F%8A%E5%B0%88%E7%A7%91%E9%83%A8%E8%BD%89%E5%AD%B8%E8%80%83%E8%A9%A6%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0-%E5%AE%9A%E7%A8%BF.pdf#page=24"
+    },
+    "more": "<p>二技英國語文系接受 TOEFL、TOEIC 等成績換算，英檢可另加分。英文讀書計畫限電腦繕打、A4 一頁。不同級數只取最高級。</p><p>依<a href=\"https://d001.wzu.edu.tw/datas/upload/files/Documents/%E8%AA%9E%E6%AA%A2%E8%B3%87%E6%96%99/L4%28C%29.pdf\" target=\"_blank\" rel=\"noopener\">文藻英語語檢成績比較參考表</a>（114 年 3 月 17 日核定），多益 860 雖有金證，仍低於表內 C1 的 880 分。托福舊制 90 和 95 都落在該校 C1 範圍。此例僅適用文藻表內級距，新制成績採認及實際加分須向校方確認。</p><p class=\"cd-src\">中文摘要｜文藻外語大學 115 學年度第 2 學期轉學考試簡章第 22 頁｜2026-12-20 核對</p>"
+   }
+  ],
+  [
+   "分數證書",
+   "成績時程",
+   "多益",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">臺灣多益聽讀</span><span class=\"ap-v ok\">2027 年</span></p><p class=\"ap-en\">TOEIC L&R</p><div class=\"ap-g\"><b>測驗日 → 網路查分日</b><dl><dt>3 月 7 日</dt><dd class=ap-score>3 月 19 日</dd><dt>3 月 28 日</dt><dd class=ap-score>4 月 13 日</dd><dt>4 月 18 日</dt><dd class=ap-score>5 月 3 日</dd></dl></div><p class=\"ap-hl\">5 月前就要交成績，宜選 3 月或更早場次。3 月 28 日場預計 4 月 15 日寄出紙本。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
-     "href": "https://www.toeic.com.tw/"
+     "href": "https://www.toeic.com.tw/toeic/listening-reading/registration/test-dates/"
     },
-    "more": "<p>多益證書依分數分五色：金色 860–990、藍色 730–855、綠色 470–725、棕色 220–465、橘色 10–215（整理自第三方彙整，以臺灣區官網為準）。</p><p class=\"cd-src\">來源：ETS 及多益臺灣區官網等；核對日期 2026-12-12。以官方最新公布為準。</p>"
+    "more": "<p>3 月 7 日場一般報名至 2 月 19 日，3 月 23 日預寄成績單。3 月 28 日場一般報名至 3 月 12 日。4 月 18 日場預寄日為 5 月 5 日。</p><p>預寄日是寄出日期。<a href=\"https://www.toeic.com.tw/quick-links/faq/toeic-listening-reading/score-certificate-apply/score-certificate\" rel=\"noopener\" target=\"_blank\">一般平信另需約 3–5 個工作天</a>，成績單和另付費申請的證書分開處理。請確認校系接受的文件及最後收件時間。</p><p class=\"cd-src\">中文摘要｜多益臺灣區測驗日期與成績單寄送說明｜2026-12-20 核對</p>"
+   }
+  ],
+  [
+   "分數證書",
+   "證書顏色",
+   "多益",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多益聽力與閱讀</span><span class=\"ap-v ok\">860 起</span></p><p class=\"ap-en\">TOEIC L&R</p><div class=\"ap-g\"><b>前三個分數級距</b><dl><dt>金色</dt><dd class=ap-score>860–990</dd><dt>藍色</dt><dd class=ap-score>730–855</dd><dt>綠色</dt><dd class=ap-score>470–725</dd></dl></div><p class=\"ap-hl\">850 分可申請藍色證書，離金色還差 10 分。學校如果只收成績單，就不用另花錢申請證書。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.toeic.com.tw/toeic/listening-reading/about/score-certificate-description/"
+    },
+    "more": "<p>另兩個級距為棕色 220–465、橘色 10–215。證書列出分項分數及總分，可在測驗日起兩年內另行申請。校系採計方式請查當年度招生簡章。</p><p class=\"cd-src\">中文摘要｜多益臺灣區成績單與證書說明｜2026-12-20 核對</p>"
    }
   ],
   [
    "分數證書",
    "報名費用",
    "多益",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Fees</i></span><span class=\"ap-v tbd\">以官網為準</span></p><p class=\"ap-en\">Taiwan L&R fee</p><div class=\"ap-tags\"><span>一般考生</span><span>追加報名</span><span>改期退費</span></div><div class=\"ap-g\"><b>臺灣（第三方整理）</b><dl><dt>一般報名</dt><dd class=ap-fee>NT$1,800（2025 年 10 月起）</dd><dt>追加報名</dt><dd class=ap-fee>NT$2,000</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>報名費不便宜，別裸考試水溫，先模考有把握再報。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">臺灣多益聽讀</span><span class=\"ap-v ok\">一般考生</span></p><p class=\"ap-en\">TWD</p><div class=\"ap-g\"><b>公開測驗費用</b><dl><dt>一般報名</dt><dd class=ap-score>NT$1,800</dd><dt>追加報名</dt><dd class=ap-score>NT$2,100</dd><dt>差額</dt><dd class=ap-score>NT$300</dd></dl></div><p class=\"ap-hl\">一般考生在正常報名期內報名，可省新臺幣 300 元。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
-     "href": "https://www.toeic.com.tw/"
+     "href": "https://www.toeic.com.tw/toeic/listening-reading/registration/info/"
     },
-    "more": "<p>第三方整理臺灣區官網公告：聽力閱讀測驗一般考生報名費 2025 年 10 月起 NT$1,800，追加報名 NT$2,000；最新費用以多益臺灣區官網為準。</p><p class=\"cd-src\">來源：ETS 及多益臺灣區官網等；核對日期 2026-12-12。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "分數證書",
-   "出分時間",
-   "多益",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">成績 <i>Score release</i></span><span class=\"ap-v tbd\">約 16 工作天</span></p><p class=\"ap-en\">Online results</p><div class=\"ap-tags\"><span>線上查詢</span><span>成績單</span><span>證書</span></div><div class=\"ap-g\"><b>時間（第三方）</b><dl><dt>線上查分</dt><dd class=ap-tbd>考後約 16 個工作天</dd><dt>紙本</dt><dd class=ap-score>另寄</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要交給公司或學校的，至少預留一個月出分時間。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.toeic.com.tw/"
-    },
-    "more": "<p>第三方整理：測驗後約 16 個工作天可線上查詢成績；實際日期以臺灣區官網各場次公告為準。</p><p class=\"cd-src\">來源：ETS 及多益臺灣區官網等；核對日期 2026-12-12。以官方最新公布為準。</p>"
+    "more": "<p>臺灣區一般考生可用網路或 App 報名。須完成繳費及照片上傳，請登入測驗服務專區查看訂單是否成立。特殊身分另有規定。</p><p class=\"cd-src\">中文摘要｜多益臺灣區報名方式與費用｜2026-12-20 核對</p>"
    }
   ],
   [

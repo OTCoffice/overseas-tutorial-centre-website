@@ -673,28 +673,28 @@
    "title": "過渡期",
    "region": "全部",
    "badge": "重要",
-   "url": "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf",
-   "intro": "2027 年 2 月 28 日前完成指定工作並遞交，可照舊直接申請。",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462",
+   "intro": "最遲於 2027 年 2 月 28 日完成指定工作並遞交有效申請，才可用過渡安排。",
    "subject": "further",
    "fund": "all",
    "status": "all",
    "chips": [
-    "不用邀請",
-    "2/28 前遞交"
+    "免邀請",
+    "含 2 月 28 日"
    ],
    "background": "已完成指定工作",
    "language": "—",
    "deadline": "2027-02-28",
    "details": [
     [
-     "規則",
-     "過渡期內，在 2027 年 2 月 28 日前完成指定工作並符合全部條件者，可直接申請二簽或三簽，毋須邀請。"
+     "過渡安排",
+     "申請人須在 2027 年 2 月 28 日或以前完成指定工作、符合其他條件並遞交有效申請。只完成工作或完成登記都不足以適用過渡安排。"
     ]
    ],
    "sources": [
     [
-     "官方流程圖",
-     "https://immi.homeaffairs.gov.au/programs-subsite/files/whm-upcoming-changes-flow-chart.pdf"
+     "內政部｜過渡日期及申請條件",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462"
     ]
    ],
    "rich": {
@@ -707,7 +707,7 @@
       [
        [
         "截止",
-        "2027-02-28 前遞交",
+        "最遲 2027-02-28 遞交",
         "ap-fee"
        ],
        [
@@ -723,8 +723,9 @@
       ]
      ]
     ],
-    "hl": "能在 2 月底前搞定的，抓緊。"
-   }
+    "hl": "二簽過渡期沿用 88 天指定工作。"
+   },
+   "checked": "2026-12-20"
   },
   {
    "id": "invite",
@@ -1183,6 +1184,99 @@
    }
   },
   {
+   "id": "office-jobs",
+   "code": "WHV",
+   "title": "辦公室工作",
+   "region": "澳洲 462／417",
+   "badge": "工作權",
+   "url": "https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/permission-to-work-longer-than-6-months-with-one-employer.aspx",
+   "intro": "持有效打工度假簽證可應徵行政、客服等職位。海外學歷可列入履歷，錄用條件由僱主決定。",
+   "subject": "work",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "行政助理",
+    "雙語客服",
+    "短期合約"
+   ],
+   "background": "抽中 462 首簽只取得申請資格",
+   "language": "按職位要求",
+   "deadline": "同一僱主一般最長 6 個月",
+   "checked": "2026-12-20",
+   "details": [
+    [
+     "抽中後先辦簽證",
+     "抽中 462 首簽只取得申請機會。先等簽證獲批，赴澳後按簽證條件工作。普通行政職位沒有澳洲學歷這項統一簽證要求。"
+    ],
+    [
+     "求職示例",
+     "試搜 temp admin、customer service 或 data entry，先看三至六個月的合約。履歷寫明可到職日期、工權期限，並用實例說明如何用 Excel 核對訂單或以英文處理客訴。"
+    ],
+    [
+     "哪些工作可以集簽",
+     "例如在悉尼市中心替一般零售公司做訂單文員，可以累積履歷，通常無法計入 462 二簽。先問工作地點郵編、僱主行業和日常職責，再逐項比對所持簽證的指定工作清單。即使職位享有六個月限制豁免，仍須另查指定工作。"
+    ],
+    [
+     "二簽時間",
+     "除英國護照持有人外，最遲於 2027 年 2 月 28 日完成指定工作並遞交有效二簽申請，才可按過渡規則採用 88 天。3 月 1 日起須登記、獲邀，指定工作增至四個月（120 天），兼職可能需要更長時間。"
+    ]
+   ],
+   "sources": [
+    [
+     "內政部｜462 首簽抽籤",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/first-work-holiday-462"
+    ],
+    [
+     "內政部｜工作權及同一僱主限制",
+     "https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/permission-to-work-longer-than-6-months-with-one-employer.aspx"
+    ],
+    [
+     "內政部｜8547 豁免",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation"
+    ],
+    [
+     "內政部｜462 指定工作",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/specified-462-work"
+    ],
+    [
+     "內政部｜417 指定工作",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/specified-work"
+    ],
+    [
+     "內政部｜二簽、三簽過渡安排",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/changes-to-whm-visa-application-rules-subclasses-417-462"
+    ]
+   ],
+   "rich": {
+    "v": "ok",
+    "vt": "可應徵",
+    "en": "Office jobs",
+    "groups": [
+     [
+      "接工作前先查",
+      [
+       [
+        "抽中首簽",
+        "獲邀申請，仍須等批簽",
+        "ap-tbd"
+       ],
+       [
+        "同一僱主",
+        "一般最長 6 個月，有豁免",
+        "ap-score"
+       ],
+       [
+        "二簽集簽",
+        "核對行業、郵編和實際職責",
+        "ap-yes"
+       ]
+      ]
+     ]
+    ],
+    "hl": "一般市區文職通常不能集簽。"
+   }
+  },
+  {
    "id": "mining",
    "code": "礦業",
    "title": "礦場工作",
@@ -1318,7 +1412,7 @@
    "title": "僱主限制",
    "region": "全部",
    "badge": "官方",
-   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation",
    "intro": "同一僱主一般最多做 6 個月（簽證條件 8547）。",
    "subject": "tax",
    "fund": "all",
@@ -1332,14 +1426,22 @@
    "deadline": "—",
    "details": [
     [
-     "規則",
-     "一般同一僱主最長 6 個月，部分行業或地區有例外；用 VEVO 查自己的工作條件。"
+     "同一僱主",
+     "8547 適用於全職、兼職及臨時工作。同一僱主一般最多工作六個月，按開始工作的日期計算。"
+    ],
+    [
+     "豁免與許可",
+     "例如同一僱主派到不同地點，每處不超過六個月，或在符合規定的醫療、旅遊及餐飲服務等領域工作，可能適用豁免。未獲豁免且需要延長時，應在期限屆滿前申請許可。"
     ]
    ],
    "sources": [
     [
-     "417 簽證頁",
-     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417"
+     "內政部｜8547 豁免",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-462/6-month-work-limitation"
+    ],
+    [
+     "內政部｜延長工作許可",
+     "https://immi.homeaffairs.gov.au/visa-conditions-subsite/Pages/permission-to-work-longer-than-6-months-with-one-employer.aspx"
     ]
    ],
    "rich": {
@@ -1368,8 +1470,9 @@
       ]
      ]
     ],
-    "hl": "做滿 6 個月要換僱主。"
-   }
+    "hl": "先核對豁免範圍，再決定是否申請延長。"
+   },
+   "checked": "2026-12-20"
   },
   {
    "id": "study",

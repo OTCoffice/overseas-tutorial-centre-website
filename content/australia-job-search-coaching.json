@@ -35,7 +35,7 @@
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "feeScope": "求職初評免費。履歷、面試輔導、批量投遞及作品集網站按項目逐項報價，開始前書面列明內容、費用及時間。OTC 不包工作、不包擔保。",
   "thirdPartyCosts": "簽證費、技能評估、英語考試、職業牌照及培訓費用由本人支付。",
   "outcomes": "錄用由雇主決定，擔保及簽證由雇主和澳洲內政部決定，OTC 不作保證。",
@@ -361,6 +361,21 @@
       "<p class=\"ap-top\"><span class=\"ap-uni\">付費買擔保 <i>Paying for sponsorship</i></span><span class=\"ap-v no\">違法</span></p><p class=\"ap-en\">Payment for visa sponsorship is illegal</p><div class=\"ap-tags\"><span>雇主</span><span>中介</span><span>申請人</span></div><div class=\"ap-g\"><b>後果</b><dl><dt>付錢的人</dt><dd class=ap-no>可被罰款、簽證取消</dd><dt>收錢的雇主</dt><dd class=ap-no>可被罰款</dd><dt>正路</dt><dd class=ap-yes>做出表現，雇主自願擔保</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>開價幾十萬「包擔保」的，不管說得多好聽都是違法的。</p>",
       {
         "chips": []
+      }
+    ],
+    [
+      "行業方向",
+      "機械工程師",
+      "澳洲",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲 <i>ANZSCO 233512</i></span><span class=\"ap-v ok\">列入 CSOL</span></p><p class=\"ap-en\">Mechanical Engineer</p><div class=\"ap-tags\"><span>職業短缺</span><span>482 雇主擔保</span></div><div class=\"ap-g\"><b>招聘與簽證</b><dl><dt>全澳評級</dt><dd>2025 無短缺，2026 短缺</dd><dt>擔保資格</dt><dd class=\"ap-yes\">可走 482 Core Skills</dd><dt>核發紀錄</dt><dd>另一類別 Specialist Skills 有 96 宗主申請獲批（2024 年 12 月 7 日至 2025 年 9 月 30 日）</dd></dl></div><p class=\"ap-hl\">職缺是否增加、該職位是否願意擔保，須分開查。</p>",
+      {
+        "id": "mechanical-engineer",
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list?srckeyword=233512"
+        },
+        "more": "<p class=\"cd-source\">官方資料中文摘要｜2026 年 12 月 20 日核對</p><h4>職缺多了嗎？</h4><p>Jobs and Skills Australia（JSA）將機械工程師的全澳評級從 2025 年的 NS（無短缺）改為 2026 年的 S（短缺）。評級反映僱主填補職缺的難度，單靠這個變化無法判斷某州的招聘量。比較職缺時，可固定州別、行業和年資，剔除重複廣告後，再看每月新增職位。</p><h4>有實際核發紀錄嗎？</h4><p>JSA 的 2025 年 Skills in Demand 報告表 3 顯示，2024 年 12 月 7 日至 2025 年 9 月 30 日，機械工程師獲批的 482 Specialist Skills 主申請有 96 宗。這項數字只涵蓋該類別，沒有計入 Core Skills，也無法推算願意擔保的僱主比例或個人獲批率。</p><h4>投履歷前問甚麼？</h4><p>另一路線是 482 Core Skills。內政部把 233512 列入核心技能職業清單，但要有合資格僱主提名，並符合職責、薪資、相關經驗和英語等條件。可直接問招聘方「Would you consider subclass 482 sponsorship for this particular role?」再確認能否接受目前人在海外的申請者。</p><ul><li><a href=\"https://www.jobsandskills.gov.au/data/occupation-shortage/occupation-shortage-list\" target=\"_blank\" rel=\"noopener\">JSA｜職業短缺評級（選 ANZSCO 2022，查 233512）</a></li><li><a href=\"https://www.jobsandskills.gov.au/sites/default/files/2026-10/2026_osl_key_findings_report.pdf\" target=\"_blank\" rel=\"noopener\">JSA｜2026 年招聘難度與職缺填補率</a></li><li><a href=\"https://www.jobsandskills.gov.au/download/19955/2025-skills-demand-sid-report/4016/2025-skills-demand-sid-report/pdf#page=18\" target=\"_blank\" rel=\"noopener\">JSA｜2025 年 SID 報告表 3</a></li><li><a href=\"https://immi.homeaffairs.gov.au/visas/working-in-australia/skill-occupation-list?srckeyword=233512\" target=\"_blank\" rel=\"noopener\">內政部｜機械工程師及適用簽證</a></li><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-visa-subclass-482/core-skills-stream\" target=\"_blank\" rel=\"noopener\">內政部｜482 Core Skills 要求</a></li></ul>"
       }
     ],
     [

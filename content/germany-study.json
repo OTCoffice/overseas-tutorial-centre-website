@@ -10,7 +10,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "directory": {
   "title": "德國留學",
   "tabs": [
@@ -49,9 +49,48 @@
   ],
   "searchPlaceholder": "搜尋專業、APS、簽證",
   "tipLabel": "申請準備",
-  "tip": "先確認課程學分、授課語言與申請截止，再安排 APS、材料及資金。",
+  "tip": "每年預算人民幣 20 萬元，可比較公立碩士和私立本科的花費。先查原專業的先修學分，再決定是否重讀本科。",
   "groupTitle": "全部要點",
   "cards": [
+   {
+    "id": "germany-budget",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "私立本科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">每年人民幣 20 萬</span><span class=\"ap-v tbd\">首年試算</span></p><p class=\"ap-en\">SRH University · International Business Administration</p><div class=\"ap-tags\"><span>非歐盟／歐經區</span><span>Fast Track</span><span>6 學期</span></div><div class=\"ap-g\"><b>萊比錫</b><dl><dt>學費</dt><dd class=\"ap-fee\">€4,900 × 2</dd><dt>註冊費</dt><dd class=\"ap-fee\">一次 €1,000</dd><dt>每月開支</dt><dd class=\"ap-fee\">€1,000，含租金 €450</dd><dt>首年合計</dt><dd class=\"ap-fee\">€22,800，約 18.24 萬元</dd></dl></div><div class=\"ap-g\"><b>柏林</b><dl><dt>學費</dt><dd class=\"ap-fee\">€5,500 × 2</dd><dt>每月開支</dt><dd class=\"ap-fee\">€1,270，含租金 €650</dd><dt>含註冊費</dt><dd class=\"ap-fee\">€27,240，約 21.79 萬元</dd></dl></div><p class=\"ap-hl\">假設 €1 兌人民幣 8 元。萊比錫尚餘 1.76 萬元付機票、押金等，柏林已超支。績點偏低也可以先查公立碩士。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.srh-university.de/en/bachelor/international-business-administration/b/"
+    },
+    "more": "<p><b>中文摘要</b></p><p>SRH 大學國際工商管理學士有 6 及 7 學期兩種學制。此處只用 6 學期的非歐盟／歐經區學費，兩校區都收一次性註冊費 €1,000。</p><p>OTC 以合租估算。<a href=\"https://www.srh-university.de/en/our-campuses/leipzig/accommodation/\" target=\"_blank\" rel=\"noopener\">萊比錫住宿頁</a>所列包雜費房間由每月 €450 起。柏林假設租金 €650。兩地每月另預留保險 €145、學期雜費及交通 €65，伙食和其他開支分別 €340、€410。</p><p>兩學期學費加註冊費及 12 個月開支。未計機票、住宿押金、簽證、APS 及匯款費。若萊比錫的月租多 €200，首年便需 €25,200，折合人民幣 20.16 萬元。住宿供應、保費和匯率都會變動。</p><p><small>SRH University 課程及住宿資料，預算為 OTC 試算 · 2026 年 12 月 20 日核對</small></p>"
+   },
+   {
+    "id": "germany-bonn",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "公立碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">本科績點偏低</span><span class=\"ap-v tbd\">2027 夏季起</span></p><p class=\"ap-en\">University of Bonn</p><div class=\"ap-tags\"><span>波恩大學</span><span>相關本科</span><span>限額甄選</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-\">取消首個學位最低成績要求</dd><dt>仍要查</dt><dd class=\"ap-\">先修學分、語言和名額</dd></dl></div><div class=\"ap-g\"><b>一年試算</b><dl><dt>一般學費</dt><dd class=\"ap-fee\">€0</dd><dt>學期費</dt><dd class=\"ap-fee\">暫按 €363.07 × 2</dd><dt>每月開支</dt><dd class=\"ap-fee\">€1,100，含租金 €550</dd><dt>全年合計</dt><dd class=\"ap-fee\">約 €13,926，人民幣 11.14 萬元</dd></dl></div><p class=\"ap-hl\">先把成績單和課程大綱對照目標科系。即使沒有最低分限制，限額課程仍會篩選。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uni-bonn.de/en/studying/during-your-studies/regulations_overview"
+    },
+    "more": "<p><b>中文摘要</b></p><p>波恩大學公告，從 2027 夏季學期招生起，申請碩士毋須再證明首個學位達最低成績，即使舊考試章程仍列該門檻。此規定適用於波恩大學，各系開課學期另查。</p><p>例如<a href=\"https://www.neurosciences.uni-bonn.de/frequently-asked-questions\" target=\"_blank\" rel=\"noopener\">神經科學碩士</a>已確認 2027／28 冬季入學取消最低成績要求。仍看相關背景、實驗室經驗和英語能力，並有候補安排。這是查條件的例子，選科要按原本科所學決定。</p><p>按<a href=\"https://www.uni-bonn.de/en/studying/application-admission-and-enrollment/costs?set_language=en\" target=\"_blank\" rel=\"noopener\">校方費用表</a>，一般學位課程免學費，2026／27 冬季學期費 €363.07。暫按同額估兩學期。OTC 每月預算為房租 €550、保險 €145、伙食及其他 €405。全年約 €13,926，按 €1 兌人民幣 8 元估算，另留機票、押金及申請開支。</p><p><small>波恩大學考試章程、費用表及神經科學碩士問答 · 2026 年 12 月 20 日核對</small></p>"
+   },
+   {
+    "id": "germany-second-degree",
+    "tab": "costs",
+    "region": "花費就業",
+    "title": "重讀成本",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">本科重讀或直申碩士</span><span class=\"ap-v tbd\">全程試算</span></p><p class=\"ap-en\">Degree costs and residence</p><div class=\"ap-tags\"><span>學制</span><span>生活費證明</span><span>畢業求職</span></div><div class=\"ap-g\"><b>三年本科</b><dl><dt>萊比錫</dt><dd class=\"ap-fee\">€66,400，人民幣 53.12 萬元</dd><dt>柏林</dt><dd class=\"ap-fee\">€79,720，人民幣 63.78 萬元</dd></dl></div><div class=\"ap-g\"><b>留學簽證</b><dl><dt>生活費證明</dt><dd class=\"ap-fee\">2026 年限提帳戶 €11,904／年</dd><dt>畢業後</dt><dd class=\"ap-\">可申請最長 18 個月求職居留</dd></dl></div><p class=\"ap-hl\">本科三年合計還未計碩士。若只為留德，先查能否直接申請相關碩士，再考慮多讀一個學位。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying"
+    },
+    "more": "<p><b>中文摘要</b></p><p>按<a href=\"https://www.srh-university.de/en/bachelor/international-business-administration/b/\" target=\"_blank\" rel=\"noopener\">SRH 大學 6 學期課程</a>試算。萊比錫 €4,900 × 6 ＋ €1,000 註冊費 ＋ €1,000 × 36 個月。柏林 €5,500 × 6 ＋ €1,000 註冊費 ＋ €1,270 × 36 個月。假設生活費和匯率不變，€1 兌人民幣 8 元，未計押金、機票、申請費和後續碩士。</p><p>已獲錄取、需要辦理德國留學簽證者，2026 年可用至少 €11,904 的限制提款帳戶、獎學金或擔保聲明等證明生活費。帳戶資金可逐月用於生活，年度預算已含生活費，不必重複加一次。私校學費仍須另外備妥。</p><p>在德國完成學位後可申請最長 18 個月的求職居留，期間可工作。找到合資格工作後，按條件申請技術人員居留或歐盟藍卡。入讀本科或碩士均不保證就業或永居。</p><p><small>德國聯邦政府 Make it in Germany，費用為 OTC 試算 · 2026 年 12 月 20 日核對</small></p>"
+   },
    {
     "id": "germany-cost",
     "tab": "costs",
@@ -417,6 +456,6 @@
     "more": "<p><strong>來源：</strong>TUM 官方收費頁；各州議會紀錄。核對日期：2026 年 11 月 30 日。</p><ul><li>TUM 調價只適用 2027/28 冬季學期起入學的新生。</li><li>FAU 新收費不影響已入學學生。</li><li>薩克森 AfD 收費草案（至少 €1,500）仍在委員會；梅克倫堡－前波美拉尼亞（2026 年 6 月 3 日）及圖林根（2026 年 6 月 25 日）已否決類似草案；北威州 2026 年 7 月新高教法未加學費。</li><li>選校前應查該校當期收費章程，並把學費寫入資金預算。</li></ul>"
    }
   ],
-  "footer": "資料核對：2026 年 11 月 30 日。<a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/\">學費資料</a> · <a href=\"https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying\">簽證資料</a>。入學、聘用與居留以當期官方公告及書面通知為準。"
+  "footer": "公私校預算及波恩大學入學規定於 2026 年 12 月 20 日核對。其餘資料見各項詳情。<a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/\">學費資料</a> · <a href=\"https://www.make-it-in-germany.com/en/visa-recognition/visa-types/studying\">簽證資料</a>。入學、聘用與居留以當期官方公告及書面通知為準。"
  }
 }

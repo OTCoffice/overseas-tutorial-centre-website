@@ -11,13 +11,17 @@
  "socialImageSource": "share-only",
  "bodyFormat": "card-directory",
  "name": "韓國碩士",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "directory": {
   "title": "韓國碩士",
   "tabs": [
    {
     "id": "overview",
     "label": "選校方向"
+   },
+   {
+    "id": "sky",
+    "label": "SKY 行銷"
    },
    {
     "id": "seoul",
@@ -48,7 +52,7 @@
     "label": "申請服務"
    }
   ],
-  "searchPlaceholder": "搜尋釜山、TOPIK、費用",
+  "searchPlaceholder": "搜尋 SKY、行銷、TOPIK",
   "tipLabel": "申請準備",
   "tip": "先確定課程與授課語言，再比對資格、文件和截止日；語學堂結業不等於碩士錄取。",
   "groupTitle": "全部要點",
@@ -110,6 +114,57 @@
       "tag": "入境後 90 天內"
      }
     ]
+   },
+   {
+    "id": "sky-marketing",
+    "tab": "sky",
+    "region": "SKY · Marketing 研究型碩士",
+    "title": "延世大學｜行銷碩士",
+    "chips": [
+     "2027 春季簡章",
+     "全日制",
+     "TOPIK 6 級"
+    ],
+    "desc": "<p>延世仍招國際生。經營學系的行銷方向要求韓語六級，雅思不能替代。大一先顧好成績，選修統計、消費者行為和市場調查。</p>",
+    "more": "<p><strong>國際生招生</strong>　首爾校區一般大學院的經營學碩士可選 Marketing。<a href=\"https://ysb.yonsei.ac.kr/ysb/ms-phd/faq.do?article.offset=0&amp;mode=list\" target=\"_blank\" rel=\"noopener\">商學院常見問題第 5 題</a>說明外國人專項春秋兩季均招生。簡章列出可申請的方向，未公布該方向錄取率。</p><p><strong>書面審查</strong>　校方考慮學業成績、學習計畫、推薦信和系所要求的資料，未列各項比重。本人及父母均非韓籍者按 Track 1 申請，行銷方向推薦信可選交，校方建議由熟悉申請人學術能力的教授撰寫，最多兩封。工作或研究經驗證明也可選交。</p><p><strong>大一至大二建議</strong>　<a href=\"https://ysb.yonsei.ac.kr/ysb/ms-phd/major.do\" target=\"_blank\" rel=\"noopener\">行銷組</a>建議學習統計、消費者行為、市場調查與統計軟體。可請授課老師指導一份調查報告，保留問卷、分析結果和老師的評語。正式考試日期要配合申請當年的成績有效期。</p><p class=\"cd-src\"><small>中文摘要 · 延世大學 2027 春季國際生簡章第 4、9、12、14、24 頁及商學院專業介紹 · 2026 年 12 月 20 日核對</small></p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2027-1_e.pdf#page=8"
+    }
+   },
+   {
+    "id": "sky-snu",
+    "tab": "sky",
+    "region": "SKY · Marketing 研究型碩士",
+    "title": "首爾大學｜行銷碩士",
+    "chips": [
+     "2027 春季簡章",
+     "TOPIK 6 級",
+     "韓文計畫"
+    ],
+    "desc": "<p>經營學系要求以韓文撰寫自我介紹和學習計畫，另交兩封推薦信。可以從一份課堂報告開始，練習用韓文解釋研究方法。</p>",
+    "more": "<p><strong>報考方向</strong>　2027 春季國際生簡章列出 Business Administration 下的 Marketing。經營學院主要用韓語授課，申請人須交 TOPIK 6 級，不能直接套用全校一般語言要求。兩封推薦信須由不同推薦人撰寫。</p><p><strong>研究訓練</strong>　<a href=\"https://marketingcba.snu.ac.kr/courses/\" target=\"_blank\" rel=\"noopener\">行銷組必修課</a>包括 Marketing Research 和 Studies in Consumer Behavior，涵蓋實驗設計、假設檢驗、個案和深度訪談。</p><p><strong>課堂研究示例</strong>　同一件 100 元的商品，標「八折」或「省 20 元」，哪一種更能吸引人？隨機讓兩組同學各看一種標示，保持圖片和售價相同，比較兩組購買意願。寫清樣本限制，區分購買意願和實際成交。</p><p class=\"cd-src\"><small>中文摘要 · 首爾大學 2027 春季國際生簡章英文版第 7–8、23–24 頁及行銷組課程表 · 2026 年 12 月 20 日核對</small></p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf#page=39"
+    }
+   },
+   {
+    "id": "sky-korea",
+    "tab": "sky",
+    "region": "SKY · Marketing 研究型碩士",
+    "title": "高麗大學｜行銷碩士",
+    "chips": [
+     "只收春季入學",
+     "英語證明",
+     "雅思學術類 5.5 起"
+    ],
+    "desc": "<p>行銷碩士只收 3 月入學，須符合英語要求。校方綜合審查學業能力、專業適合度、語言及申請材料，學系可另安排面試。</p>",
+    "more": "<p><strong>國際生英語要求</strong>　可用 IELTS Academic 5.5、TOEFL iBT 71（2026 年 1 月 21 日起應考為 3.5）、New TEPS 326 或 CEFR B2 以上。只交 TOPIK 不足以符合行銷方向的英語要求。曾全英語修讀學位等情況，可查<a href=\"https://graduate2.korea.ac.kr/admission/eligibility.html\" target=\"_blank\" rel=\"noopener\">研究生院資格說明</a>及當期替代證明規定。</p><p><strong>學習計畫與履歷</strong>　校方要求提交成績單、學習計畫及履歷等，行銷方向的學術推薦信可選交。準備申請時可選一項市場調查，寫清自己的工作、資料收集方法和結論，再提出碩士階段要繼續研究的問題。</p><p><strong>入學安排</strong>　只收春季是行銷碩士的規定。計畫 9 月入學的學生，應先查<a href=\"https://graduate2.korea.ac.kr/admission/guide.html\" target=\"_blank\" rel=\"noopener\">目標學期招生專業表</a>，不要套用博士或碩博連讀的時程。</p><p class=\"cd-src\"><small>中文摘要 · 高麗大學商學院 MS/PhD 常見問題第 1 題及研究生院招生說明 · 2026 年 12 月 20 日核對</small></p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://biz.korea.ac.kr/eng/msphd/faq.html"
+    }
    },
    {
     "id": "nat-1",
@@ -297,7 +352,7 @@
     "en": "Seoul National University",
     "prog": "國立第一；春季入學 7 月就截止",
     "fee": "設計學部碩士約 ₩468.6 萬／年＋入學金 ₩16.9 萬（大學資訊公示）",
-    "req": "學士；韓語 TOPIK 3 級或韓國大學語學堂 4 級結業；英語托福 iBT 80／雅思 6.0",
+    "req": "學士。一般可用 TOPIK 3 級、韓國大學語學堂 4 級或雅思 6.0 等。2027 春經營學系須 TOPIK 6 級。",
     "tag": "QS 2027 第 38",
     "href": "https://admission.snu.ac.kr/"
    },
@@ -310,7 +365,7 @@
     "en": "Korea University",
     "prog": "SKY 之一；學系另有更高要求",
     "fee": "以當期研究生簡章為準",
-    "req": "學士；TOPIK 3 級或雅思 5.5 等；2027 春起須交達標正式成績",
+    "req": "學士。一般可用 TOPIK 3 級或雅思學術類 5.5 等。行銷方向須英語證明，碩士只收春季。",
     "tag": "QS 2027 第 52",
     "href": "https://oia.korea.ac.kr/"
    },
@@ -375,7 +430,7 @@
     "en": "Yonsei University",
     "prog": "SKY 之一；春季 10 月截止",
     "fee": "人文社科 ₩547.9 萬／學期＋入學金 ₩102.8 萬（2026 國際生，理工更高）",
-    "req": "學士；語言門檻按學系定，熱門學系常要求更高（第三方整理）",
+    "req": "學士。按學系和方向審核，2027 春經營學系行銷方向須 TOPIK 6 級。",
     "tag": "QS 2027 第 42",
     "href": "https://graduate.yonsei.ac.kr/"
    },
@@ -645,6 +700,6 @@
     "desc": "<p><a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/services/korea-exchange-support/\">韓國交換</a> · <a href=\"/zh/services/art-portfolio-coaching/\">作品輔導</a> · <a href=\"/zh/services/phd-application-coaching/\">博士輔導</a></p>"
    }
   ],
-  "footer": "<span id=\"section-13\"></span>資料核對：2026 年 12 月 6 日。費用、招生與簽證依當期官方公告；錄取、獎學金及居留由院校與主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a>。"
+  "footer": "<span id=\"section-13\"></span>SKY 行銷碩士於 2026 年 12 月 20 日核對，2027 春季僅作參考，請按目標學期重查。其餘資料於 2026 年 12 月 6 日核對，個別更新日期見詳情。費用、招生與簽證依當期官方公告；錄取、獎學金及居留由院校與主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a>。"
  }
 }

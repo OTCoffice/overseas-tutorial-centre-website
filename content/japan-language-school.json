@@ -35,12 +35,66 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "feeScope": "專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。經核實適用免費合作安排的院校及課程免代辦費。學校及第三方費用另計。",
  "thirdPartyCosts": "選考料、學費、簽證費、生活費由本人支付。",
  "outcomes": "錄取及簽證由學校與日本入管決定，OTC 不作保證。",
- "intro": "打算讀完語校留在日本做美甲，先向店家索取招聘條件和職務說明。把每月固定收入、提成和實際工作內容分開看，再決定是否繳語校學費。",
+ "intro": "畢業後想留半天逛街或參觀展覽，可先看短期課的分班安排和每週課時。考慮在日本做美甲的話，請店家列出底薪、提成和實際工作內容，再評估是否報讀長期課程。",
  "cards": [
+  [
+   "課時考試",
+   "上午班能自己選嗎？",
+   "ISI 日本語學校",
+   "<p class=\"guide-text\">ISI 按分班結果安排上課時段，不能自選。初級班通常在下午，新宿本校及新宿 Prime 校各級都有早、午班，仍由學校分班。</p>",
+   {
+    "id": "gap-study",
+    "chips": [
+     "分班測驗",
+     "短期體驗"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.isi-education.com/application/faq/"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>以池袋校為例，上午班 8:50 至 12:00，下午班 13:00 至 16:10。一般初級至中級 I 排在下午，中級 II 以上排在上午，實際安排視校區及當期開班情況而定。</p><p>畢業後想用幾週體驗日本生活，可先看 <a href=\"https://www.isi-education.com/course/short-term-general-japanese/\" target=\"_blank\" rel=\"noopener\">ISI 短期綜合日語課</a>。最短兩週，初學者也可報讀。有固定下午行程的話，繳費前應確認學校能否事先確定時段。</p><p class=\"cd-src\">來源　ISI 入學常見問題、短期綜合日語課<br>核對日期　2026-12-20</p>"
+   }
+  ],
+  [
+   "課時考試",
+   "升班看哪些成績？",
+   "ISI 升學日語課程",
+   "<p class=\"guide-text\">每天兩節各 90 分鐘。分班測驗用來安排程度，入學後的作業、小測、教材測驗及期末考都計入成績，總評 C 以上可升班。</p>",
+   {
+    "id": "isi-evaluation",
+    "chips": [
+     "週一至週五",
+     "每天兩節"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.isi-education.com/course/academic-japanese-course/curriculum/"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>平常一週有 15 小時課堂時間，另須預留做作業和溫習的時間。按科目安排筆試、線上測驗或口試。總評 60 至 69 分為 C，若得 D，須完成額外課業，再由學校審議能否升班。</p><p>這是 ISI 升學日語課的規定。短期課考核要另問所選校區，不能只憑半天課表判斷考試難度。</p><p class=\"cd-src\">來源　ISI Academic Japanese Course 課程表及評分標準<br>核對日期　2026-12-20</p>"
+   }
+  ],
+  [
+   "課時考試",
+   "每週留幾天自由活動",
+   "Coto Academy · 東京及橫濱",
+   "<p class=\"guide-text\">Coto 的 Lite-Intensive 每週上兩天，每天 100 分鐘。密集班每週上五天，每天 150 分鐘。想安排平日出遊，可先問兩天班有沒有合適的級別。</p>",
+   {
+    "id": "coto-lite",
+    "chips": [
+     "短期日語",
+     "每週 2 天或 5 天"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cotoacademy.com/course/intensive-japanese-courses-tokyo-yokohama/"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>以沒有假日的一週計算，兩天班合共 3 小時 20 分，五天班合共 12 小時 30 分，兩者相差 9 小時 10 分。計算只包括課堂時間。</p><p>報名前提供程度、出發月份和可上課日期，確認校區、名額與班次。短期課程和長期留學的入境及在留條件須分別確認。</p><p class=\"cd-src\">來源　Coto Academy 密集日語課程比較表<br>核對日期　2026-12-20</p>"
+   }
+  ],
   [
    "美甲就業",
    "日本美甲師招聘月薪",

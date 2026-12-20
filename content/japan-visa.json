@@ -35,12 +35,66 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-18",
+ "updated": "2026-12-20",
  "feeScope": "日本旅遊簽證專業代辦費人民幣 300 元或等值貨幣（簽證規費及第三方費用另計）；按當地要求由本人或獲認可機構遞件。日本在留業務另行報價。初評免費。文件整理、翻譯如需委託，開始前書面列明內容、費用及時間。向出入國在留管理局遞交申請由本人或合作的申請取次行政書士辦理；OTC 不代表本人向入管申請，不保證許可。",
  "thirdPartyCosts": "旅遊簽證規費及指定代辦機構費用另計。入管手數料（2026 年 10 月起按許可在留期間 10,000–75,000 日圓，永住 200,000 日圓）、行政書士報酬、公證翻譯、各類證明書費用由本人支付。",
  "outcomes": "旅遊簽證由主管日本使領館審查。在留許可由出入國在留管理廳審查決定，歸化由法務大臣許可；OTC 不作保證。",
  "intro": "赴日旅遊先看護照與合法居留地，再核對單次、三年或五年多次簽證能否申請。OTC 日本旅遊簽證專業代辦費為人民幣 300 元或等值貨幣，簽證規費及第三方費用另計。旅遊簽證資料核對日期 2026-12-18。在日本遇到簽證問題，先看在留卡上的資格和期限。續簽、換工作、帶家人一般可以本人到入管辦；情況複雜的，交給有「申請取次」資格的行政書士，本人可以不用到場。2026 年 10 月 1 日起續簽、換資格規費改按許可年限收（1 年 33,000 日圓起），永住規費 200,000 日圓，遞件前先評估更划算。數字均附官方來源，核對日期 2026-12-15。",
  "cards": [
+  [
+   "新加坡",
+   "中國內地銀行流水",
+   "新加坡 · 紙本旅遊簽證",
+   "<p class=\"guide-text\">可交最新年度 IRAS 稅單，或近兩個月個人儲蓄帳戶的完整月結單。清單未限定開戶地，只有中國內地帳戶時，先向簽證中心確認是否接受。</p>",
+   {
+    "id": "singapore-bank",
+    "chips": [
+     "自費",
+     "單次或兩次入境"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.vfsglobal.com/one-pager/japan/singapore/english/pdf/sight-seeing-Single-or-Double-entry-apr-2026.pdf#page=2"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>自費申請看清單第 9 項。稅單須列出全年總收入。用銀行月結單時，須交齊所有頁面，顯示戶名、目前餘額及交易明細。只有餘額的存款證明或信用卡帳單均不符合這項對儲蓄帳戶明細的描述。</p><p>清單未明確確認接受中國內地銀行的月結單。可先向簽證中心詢問能否單獨使用、是否須附英文譯本。親屬全額資助另看第 10 至 15 項。</p><p class=\"cd-src\">來源　新加坡日本簽證申請中心（JVAC）旅遊簽證清單，2026-04-22 版<br>核對日期　2026-12-20</p>"
+   }
+  ],
+  [
+   "新加坡",
+   "中國護照多次入境",
+   "新加坡 · 中國普通護照",
+   "<p class=\"guide-text\">多次入境清單第 7 項列明最新年度的新加坡所得稅評稅通知書（NOA），須交齊所有頁面，未列銀行流水作替代。</p>",
+   {
+    "id": "singapore-multiple",
+    "chips": [
+     "A 類主申請人",
+     "IRAS 稅單"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.vfsglobal.com/one-pager/japan/singapore/english/pdf/China_Multiple_apr_2026.pdf#page=2"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>以較高收入或足夠經濟能力申請的 A 類人士，應備妥新加坡稅務局（IRAS）簽發、顯示全年總收入的評稅通知書，另附申請多次簽證的理由信。配偶及子女視乎一同或分開申請，另看 B 或 C 類要求。</p><p>若剛到新加坡，尚無當地稅單，應先向 JVAC 查詢此類別可接受的補充材料。</p><p class=\"cd-src\">來源　JVAC 中國公民多次入境清單，2026-04-22 版<br>核對日期　2026-12-20</p>"
+   }
+  ],
+  [
+   "新加坡",
+   "電子簽證與文件查詢",
+   "日本駐新加坡大使館",
+   "<p class=\"guide-text\">在新加坡申請須符合當地長期居留條件。旅遊電子簽證按 JVAC 線上系統的清單準備，紙本清單的銀行文件要求不能直接套用。</p>",
+   {
+    "id": "singapore-enquiry",
+    "chips": [
+     "新加坡長期居民",
+     "eVISA"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sg.emb-japan.go.jp/itpr_en/visit.html"
+    },
+    "more": "<p><strong>中文摘要</strong></p><p>申請人須實際住在新加坡並持有有效的長期居留證件，短期訪客不適用。可查看<a href=\"https://visa.vfsglobal.com/sgp/en/jpn/apply-e-visa\" target=\"_blank\" rel=\"noopener\">電子簽證申請入口</a>或<a href=\"https://www.vfsglobal.com/one-pager/japan/singapore/english/index.html\" target=\"_blank\" rel=\"noopener\">紙本申請清單</a>。</p><p>查詢電郵為 <a href=\"mailto:info.jpsg@vfsglobal.com\">info.jpsg@vfsglobal.com</a>。註明申請類別、護照簽發地及當地居留類別即可，初次查詢毋須附帳號或流水。英文問法可用「Can I use personal savings account statements issued by a bank in mainland China as my only financial proof? Do I need an English translation?」</p><p class=\"cd-src\">來源　日本駐新加坡大使館 Visa to Japan 及<a href=\"https://www.sg.emb-japan.go.jp/itpr_en/visa_faq.html\" target=\"_blank\" rel=\"noopener\">常見問題</a><br>核對日期　2026-12-20</p>"
+   }
+  ],
   [
    "旅遊簽證",
    "海外居留與受理地",
