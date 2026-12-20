@@ -4039,10 +4039,10 @@
    "href": "#visa"
   },
   {
-   "value": "課程・教學",
-   "count": "15 項",
-   "note": "學科輔導、職業資格",
-   "href": "#learning"
+   "value": "課程教學",
+   "count": "3 類",
+   "note": "學術、語言與資格課程",
+   "href": "/zh/services/categories/learning/"
   },
   {
    "value": "生活・監護",
@@ -4051,10 +4051,10 @@
    "href": "#living"
   },
   {
-   "value": "求職・實習",
-   "count": "14 項",
-   "note": "履歷面試、海外求職",
-   "href": "#careers"
+   "value": "求職與實習",
+   "count": "4 類",
+   "note": "按國家或需求查找",
+   "href": "/zh/services/categories/careers/"
   },
   {
    "value": "翻譯・出版",
@@ -4089,10 +4089,25 @@
    "note": "潤學路線、打工度假、助教"
   },
   {
+   "href": "/zh/services/categories/careers/",
+   "value": "求職與實習",
+   "note": "海外實習、履歷面試、職業資格"
+  },
+  {
+   "href": "/zh/services/categories/careers/jobs/",
+   "value": "按國家找工作",
+   "note": "各地招聘網站與就業資訊"
+  },
+  {
+   "href": "/zh/services/categories/learning/",
+   "value": "課程教學",
+   "note": "學科輔導、語言考試、學術寫作"
+  },
+  {
    "tab": "g2",
    "value": "我要辦事",
-   "count": "6 項",
-   "note": "簽證、翻譯、求職、出版"
+   "count": "5 項",
+   "note": "簽證、翻譯、出版、合作"
   },
   {
    "tab": "g3",
@@ -4121,10 +4136,25 @@
    "note": "潤學路線、打工度假、助教"
   },
   {
+   "href": "/zh/services/categories/careers/",
+   "value": "求職與實習",
+   "note": "海外實習、履歷面試、職業資格"
+  },
+  {
+   "href": "/zh/services/categories/careers/jobs/",
+   "value": "按國家找工作",
+   "note": "各地招聘網站與就業資訊"
+  },
+  {
+   "href": "/zh/services/categories/learning/",
+   "value": "課程教學",
+   "note": "學科輔導、語言考試、學術寫作"
+  },
+  {
    "tab": "g2",
    "value": "我要辦事",
-   "count": "6 項",
-   "note": "簽證、翻譯、求職、出版"
+   "count": "5 項",
+   "note": "簽證、翻譯、出版、合作"
   },
   {
    "tab": "g3",

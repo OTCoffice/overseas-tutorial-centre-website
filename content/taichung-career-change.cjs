@@ -69,7 +69,7 @@ module.exports = function render(){
   const hero = `<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout">
     <div><div class="eyebrow">海外督導 OTC · 澳洲回台求職</div><h1>${a.name}</h1>
     <p class="hero-sub">${a.summaryZh}</p><div class="actions">
-    <a class="btn btn-primary" href="https://wa.me/447947991572?text=${encodeURIComponent('我想核對台中職缺和履歷')}">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/services/categories/learning/#careers">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div>
+    <a class="btn btn-primary" href="https://wa.me/447947991572?text=${encodeURIComponent('我想核對台中職缺和履歷')}">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/services/categories/careers/jobs/">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div>
     <aside class="service-hero-panel"></aside></div></div></section>`;
   const event = `<section id="interview" class="tw-block" aria-label="現場徵才"><p><strong>2026 年 12 月 22 日（二）14:00–16:00</strong>　<a href="${esc(a.jobs.find(j=>j.code==='14857939').href)}">振鋒企業現場徵才</a>。二廠組裝職缺月薪新台幣 35,000 元起，須配合產線加班。</p>
     <p>帶履歷到台中市府就業服務台（西屯區臺灣大道三段 99 號文心樓 1 樓）面試。上班地點在西屯工業區。出發前可致電 04-2228-9111 轉 35650 確認名額。</p></section>`;

@@ -3,6 +3,6 @@ const fs=require('fs'),path=require('path'),{execFileSync}=require('child_proces
 const root=path.resolve(__dirname,'..');
 execFileSync(process.execPath,[path.join(__dirname,'render-herald.cjs'),'--service','content/international-application-support.json'],{cwd:root,stdio:'inherit'});
 const desk=require('../content/service-desk.cjs');
-for(const [category,file] of [[undefined,'zh/services/index.html'],['learning','zh/services/categories/learning/index.html']]){
+for(const [category,file] of [[undefined,'zh/services/index.html'],['careers','zh/services/categories/careers/index.html']]){
   fs.writeFileSync(path.join(root,file),desk(category).replace(/[ \t]+$/gm,''));
 }

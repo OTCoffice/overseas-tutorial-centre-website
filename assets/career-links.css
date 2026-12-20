@@ -1,0 +1,8 @@
+html body nav.otc-career-nav{display:block;max-width:1120px;box-sizing:border-box;margin:0 auto;padding:10px 0;color:#495766;font-size:12px;line-height:1.8;overflow-wrap:anywhere}
+html body nav.otc-career-nav a{display:inline-block;color:#164c68;font-size:inherit;line-height:inherit;text-decoration:underline;text-underline-offset:3px}
+html body nav.otc-career-nav a:focus-visible{outline:2px solid #996c25;outline-offset:2px}
+html body nav.otc-career-nav .otc-location{display:inline-block}
+html body nav.otc-career-nav [aria-current]+.otc-location{margin-left:12px;padding-left:12px;border-left:1px solid #b39740}
+html body nav.otc-career-nav .otc-location a{font-weight:600}
+html body nav.otc-career-nav .otc-location:only-child{padding-left:9px;border-left:2px solid #b39740}
+@media(max-width:1150px){html body>nav.otc-career-nav,html body>section>nav.otc-career-nav{padding-inline:15px}}

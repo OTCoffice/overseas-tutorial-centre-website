@@ -1,5 +1,5 @@
 const {pageShell}=require('../site');
-module.exports=()=>pageShell({title:'海外督導｜雙語世界',path:'/',alternatePath:'/en/',current:'home',locale:'zh',lang:'zh-Hant',description:'海外督導 OTC 中文官網。查閱留學規劃與申請、移民與簽證、課程與教學，以及翻譯、出版和機構合作，了解服務流程與費用。',body:`
+module.exports=()=>pageShell({title:'海外督導｜雙語世界',path:'/',alternatePath:'/en/',current:'home',locale:'zh',lang:'zh-Hant',description:'海外督導 OTC 中文官網。查閱留學規劃與申請、移民與簽證、課程教學、求職與實習，以及翻譯、出版和機構合作，了解服務流程與費用。',body:`
 <style>.otc-home{--ink:#173447;--muted:#53686e;color:var(--ink)}.otc-home .home-wrap{width:min(1120px,calc(100% - 40px));margin:auto}.otc-home .home-intro{background:#163347;color:#fff;padding:54px 0 42px}.otc-home h1{font-size:44px;line-height:1.25;margin:10px 0 18px;letter-spacing:.03em}.otc-home .home-intro p{max-width:650px;line-height:1.9;color:#e6eeeb}.otc-home .home-kicker{font-size:14px;letter-spacing:.08em}.otc-home .home-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.otc-home .home-actions a{padding:11px 18px;background:#eff3ec;color:#173447;text-decoration:none;border-radius:2px}.otc-home .home-actions a+ a{background:transparent;border:1px solid #9cb2b9;color:#fff}.otc-home .home-section{padding:36px 0}.otc-home h2{font-size:26px;margin:0 0 18px}.otc-home h3{font-size:21px;margin:0 0 10px}.otc-home p{line-height:1.85}.otc-home .home-groups{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}.otc-home .home-group{border-top:1px solid #bac8c8;padding:25px 0}.otc-home .home-group p{color:var(--muted);margin:0 0 12px}.otc-home .home-links{display:flex;flex-wrap:wrap;gap:8px 20px}.otc-home a{color:var(--ink);text-underline-offset:4px}.otc-home .home-feature{background:#eaf0ed;padding:28px;border-left:4px solid #557e75}.otc-home .home-category{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.otc-home .home-category a{padding:12px 0;border-bottom:1px solid #b9cac5}.otc-home .home-country{display:flex;flex-wrap:wrap;gap:12px 24px}.otc-home .home-contacts{border-top:1px solid #bac8c8;padding:30px 0;display:grid;grid-template-columns:1.4fr 1fr;gap:24px}.otc-home .home-institutional{font-size:14px;color:var(--muted);padding:18px 0;border-top:1px solid #d3dcda}.otc-home .home-institutional a{margin-right:20px}.site-header .nav .brand small{letter-spacing:.05em}.site-header .nav-links .language-link{font-size:12px;font-weight:400;opacity:.8}.site-header .nav{max-width:1200px}.site-header .nav-links{flex-wrap:wrap}@media(max-width:680px){.otc-home h1{font-size:34px}.otc-home .home-intro{padding:32px 0}.otc-home .home-groups,.otc-home .home-contacts{grid-template-columns:1fr}.otc-home .home-category{grid-template-columns:1fr 1fr}.otc-home .home-feature{padding:20px}.otc-home .home-wrap{width:calc(100% - 32px)}}
 
 /* Preserve the approved original bilingual-world masthead. */
@@ -127,27 +127,63 @@ module.exports=()=>pageShell({title:'海外督導｜雙語世界',path:'/',alter
 /* 2026-11-19: homepage hero display headline only */
 .otc-home .home-brand-title h1{font-size:clamp(112px,15vw,240px)!important;line-height:1.05!important;letter-spacing:-.035em!important;max-width:100%!important;overflow-wrap:normal!important}
 @media(max-width:680px){.otc-home .home-brand-title h1{font-size:clamp(64px,15vw,105px)!important;line-height:1.1!important;letter-spacing:-.025em!important}}
-.otc-home .home-masthead{position:relative;overflow:hidden}.otc-home .home-masthead::after{content:"";position:absolute;top:0;bottom:0;right:4%;width:11%;background:linear-gradient(90deg,#74333a 0 74%,#ae9340 74% 100%);pointer-events:none}.otc-home .home-masthead>.home-wrap{position:relative;z-index:1}@media(max-width:680px){.otc-home .home-masthead::after{right:0;width:8px;background:linear-gradient(180deg,#74333a 0 72%,#ae9340 72% 100%)}}</style><link rel="stylesheet" href="/assets/otc-page-hero.css?v=20261204f" id="otc-home-hero-css"><style id="home-hero-css">html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact{grid-template-columns:1fr!important;align-self:center!important;max-width:360px;justify-self:end;width:100%}html:root body:is(body,#otc-compact-layout) .home-hero .service-hero-layout{grid-template-columns:minmax(0,1fr) 360px!important}@media(max-width:700px){html:root body:is(body,#otc-compact-layout) .home-hero .service-hero-layout{grid-template-columns:1fr!important}html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact{max-width:none}}</style><section class="page-hero services-hero home-hero" aria-label="海外督導 OTC"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · Overseas Tutorial Centre</div><h1 id="home-title">海外督導</h1><h2>留學・移民・課程・生活</h2><p class="hero-sub">倫敦註冊教育機構，提供選校申請、簽證居留協調、國際課程與語言輔導，以及海外生活與監護支援；按需要查看服務、要求及費用。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="btn btn-secondary" href="/zh/services/">服務總台</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel hf-compact" aria-label="重點數字"></aside></div></div></section><main class="otc-home">
+.otc-home .home-masthead{position:relative;overflow:hidden}.otc-home .home-masthead::after{content:"";position:absolute;top:0;bottom:0;right:4%;width:11%;background:linear-gradient(90deg,#74333a 0 74%,#ae9340 74% 100%);pointer-events:none}.otc-home .home-masthead>.home-wrap{position:relative;z-index:1}@media(max-width:680px){.otc-home .home-masthead::after{right:0;width:8px;background:linear-gradient(180deg,#74333a 0 72%,#ae9340 72% 100%)}}</style><link rel="stylesheet" href="/assets/otc-page-hero.css?v=20261204f" id="otc-home-hero-css"><style id="home-hero-css">
+.services-hero.home-hero{background:linear-gradient(90deg,#081525,#0b3153 42%,#7f1d1d 42% 49%,#c8952a 49% 51%,#081525 51%)}
+html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-self:center!important;width:100%}
+html:root body:is(body,#otc-compact-layout) .home-hero .service-hero-layout{grid-template-columns:minmax(0,40%) minmax(0,47%)!important;justify-content:space-between!important}
+html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact>a:focus-visible,.home-hero .actions .btn:focus-visible{outline:2px solid #e3c97f!important;outline-offset:1px}
+@media(max-width:700px){
+.services-hero.home-hero{background:linear-gradient(90deg,#081525,#0b3153 calc(100% - 12px),#7f1d1d calc(100% - 12px) calc(100% - 3px),#c8952a calc(100% - 3px))}
+html:root body:is(body,#otc-compact-layout) .home-hero .service-hero-layout{grid-template-columns:1fr!important}
+html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact,.home-hero .service-hero-layout .actions{display:flex!important;flex-wrap:wrap!important;gap:4px!important}
+html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact>a,html:root body:is(body,#otc-compact-layout) .home-hero .service-hero-layout .actions>a.btn{display:inline-flex!important;flex:0 0 auto!important;box-sizing:border-box!important;width:auto!important;height:22px!important;min-height:22px!important;justify-content:center!important;padding:0 6px 0 8px!important;font-size:12px!important;line-height:1.3!important;white-space:nowrap}
+html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact>a::before{top:5px!important}
+html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact .hf-note{display:none!important}
+html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf-compact .hf-value{font-size:12px!important;font-weight:400!important}
+}</style><section class="page-hero services-hero home-hero" aria-label="海外督導 OTC"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · Overseas Tutorial Centre</div><h1 id="home-title">海外督導</h1><h2>留學・潤學・求職・辦事・學習</h2><p class="hero-sub">倫敦註冊教育機構，提供選校申請、簽證居留協調、課程輔導、海外求職與實習，以及生活與監護支援。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a><a class="btn btn-secondary" href="/zh/services/">服務總台</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel hf-compact" aria-label="重點數字"></aside></div></div></section><main class="otc-home">
 
-<section id="services" class="home-section"><div class="home-wrap"><h2>主要業務</h2><div class="home-groups home-primary-grid">
-<section class="home-group"><div class="home-card-heading"><h3>留學申請</h3></div><p>按留學國家、學歷階段和學科選擇院校，準備申請材料並跟進錄取。涵蓋中小學、大學、研究生及短期留學。</p><div class="home-links"><a href="/zh/study-planning/">留學規劃</a><a href="/zh/countries/">留學國家</a><a href="/zh/subject-planning/">學科選擇</a><a href="/zh/services/#study">申請服務</a></div></section>
-<section class="home-group"><div class="home-card-heading"><h3>移民簽證</h3></div><p>按目的地和申請類別了解要求，安排文件準備、翻譯及申請進度跟進。具體移民建議及受規管申請由相應合資格人士處理。</p><div class="home-links"><a href="/zh/services/#visa">簽證服務</a><a href="/zh/immigration-info/">移民資訊</a><a href="/zh/services/graduate-job-search-visas/">求職簽證</a><a href="/zh/nursing/">護理升學</a></div></section>
-<section class="home-group"><div class="home-card-heading"><h3>課程教學</h3></div><p>國際課程輔導、英語及學術寫作、職業資格課程與學習進度管理。按課程體系、科目和目前程度安排學習。</p><div class="home-links"><a href="/zh/teaching/">課程教學</a><a href="/zh/othm-qualifications/">OTHM課程</a></div></section>
-<section class="home-group"><div class="home-card-heading"><h3>生活監護</h3></div><p>住宿接送、抵埗安排、學校與家長聯絡，以及海外房產管理。按家庭需要協調學業跟進和監護服務。</p><div class="home-links"><a href="/zh/services/#living">監護服務</a><a href="/zh/cross-border-property-management/">房產管理</a></div></section>
+<section class="home-section" data-home-tab="g0"><div class="home-wrap"><h2>我要留學</h2><div class="home-groups">
+<section class="home-group" id="services"><h3>留學申請</h3><p>按留學國家、學歷階段和學科選擇院校，準備申請材料並跟進錄取。涵蓋中小學、大學、研究生及短期留學。</p><div class="home-links"><a href="/zh/study-planning/">留學規劃</a><a href="/zh/countries/">留學國家</a><a href="/zh/subject-planning/">學科選擇</a><a href="/zh/services/#study">申請服務</a></div></section>
+<section class="home-group"><h3>短期遊學</h3><p>語言學校、寒暑校與遊學交流：按年齡、地點和預算選課程，代辦報名、住宿與行前安排。</p><div class="home-links"><a href="/zh/language-school-alliance/">語校聯盟</a><a href="/zh/summer-school-alliance/">寒暑校</a></div></section>
+<section class="home-group" id="curriculum"><h3>課程教學</h3><p>按科目選擇國際課程輔導、語言考試、學術寫作或 OTHM 課程。</p><div class="home-links"><a href="/zh/services/categories/learning/">課程教學</a><a href="/zh/othm-qualifications/">OTHM課程</a><a href="/zh/teaching/">國際課程輔導</a></div></section>
+<section class="home-group"><h3>生活監護</h3><p>住宿接送、抵埗安排、學校與家長聯絡，以及海外房產管理。按家庭需要協調學業跟進和監護服務。</p><div class="home-links"><a href="/zh/services/#living">監護服務</a><a href="/zh/cross-border-property-management/">房產管理</a></div></section>
 </div></div></section>
-<section class="home-section home-secondary"><div class="home-wrap"><h2>其他服務</h2><div class="home-groups">
-<section class="home-group"><h3>AI小舖</h3><p>ChatGPT、Claude 訂閱操作協助、入門教學與個別輔導。</p><a href="/zh/services/ai-tool-shop/">預約服務 →</a></section>
-<section class="home-group" id="translation"><h3>中英翻譯</h3><p>中英文件翻譯、英文電郵、海外公司聯絡、詢價跟進與雙語資料整理。</p><a href="/zh/services/language-context-studio/">中英翻譯 →</a></section>
-<section class="home-group" id="publishing-programme"><h3>編輯出版</h3><p>書稿編輯、雙語排版、出版準備及數字出版。</p><a href="/zh/services/categories/publishing/">出版服務 →</a></section>
-<section class="home-group"><h3>求職實習</h3><p>求職方向、履歷修改、面試準備，以及實習申請指導。</p><a href="/zh/services/#careers">查看服務 →</a></section>
-<section class="home-group" id="institutional-services"><h3>機構合作</h3><p>招生合作、院校訪問、教育展、培訓及項目合作。</p><a href="/zh/education-partners/">合作查詢 →</a></section>
+<section class="home-section" data-home-tab="g1"><div class="home-wrap"><h2>我要潤學</h2><div class="home-groups">
+<section class="home-group"><h3>潤學合集</h3><p>按背景找出國路線：職業培訓、技工移民、移民渠道、平價留學、語言助教、打工度假、人才簽證、學歷轉身，每條路線一個專頁。</p><div class="home-links"><a href="/zh/services/runxue/">潤學合集</a><a href="/zh/immigration-alliance/">移民聯盟</a></div></section>
+<section class="home-group"><h3>打工度假</h3><p>各國打工度假簽證：名額、年齡、資金和申請時間，到了當地怎麼找工作。</p><div class="home-links"><a href="/zh/work-travel-alliance/">打工度假</a></div></section>
+<section class="home-group"><h3>助教合集</h3><p>各國政府語言助教項目：西班牙、英國、法國、德國、日本、韓國、美國，按護照看能報哪些。</p><div class="home-links"><a href="/zh/services/language-assistant-programmes/">助教合集</a></div></section>
+<section class="home-group"><h3>平價留學</h3><p>學費低、生活費可控的國家和學校：法國公立、歐洲小國、英國平價中小學。</p><div class="home-links"><a href="/zh/services/affordable-study-abroad/">平價留學</a></div></section>
 </div></div></section>
-<section class="home-section"><div class="home-wrap"><h2>學習資源</h2><div class="home-groups">
-<section class="home-group"><h3>留學導報</h3><p>院校、申請、留學生活及政策資訊。</p><a href="/zh/insights/">閱讀導報 →</a></section>
-<section class="home-group" id="learning-tools"><h3>學習工具</h3><p>英語練習、口語模擬、詞彙及學習記錄。</p><a href="/zh/global-guide/">全球出國指南 →</a> · <a href="/zh/site-directory/#tools">學習工具 →</a></section>
-<section class="home-group" id="othm-books"><h3>書籍教輔</h3><p>雙語教輔、課程伴讀、書籍與樣章。</p><a href="/zh/publishing/">海外書局 →</a></section>
-<section class="home-group" id="curriculum"><h3>課程資料</h3><p>國際課程、語言學習及資格課程介紹。</p><a href="/zh/teaching/">課程教學 →</a></section>
+<section class="home-section" data-home-tab="careers"><div class="home-wrap"><h2>求職與實習</h2><div class="home-groups">
+<section class="home-group" id="careers"><h3>按需求選服務</h3><p>找實習、改履歷、準備面試，或確認工作所需的專業資格。</p><div class="home-links"><a href="/zh/services/categories/careers/">求職與實習</a><a href="/zh/services/categories/careers/#internships">海外實習</a><a href="/zh/services/categories/careers/#coaching">求職輔導</a><a href="/zh/services/categories/careers/#qualifications">職業資格</a></div></section>
+<section class="home-group"><h3>海外求職</h3><p>按目的地查招聘網站、工作權與就業機會。</p><div class="home-links"><a href="/zh/services/categories/careers/jobs/">按國家找工作</a><a href="/zh/australia-job-search-coaching/">澳洲求職</a><a href="/zh/services/categories/careers/jobs/#asia">亞洲</a><a href="/zh/services/categories/careers/jobs/#europe">歐洲</a><a href="/zh/services/categories/careers/jobs/#americas">美洲</a><a href="/zh/services/categories/careers/jobs/#oceania">大洋洲</a><a href="/zh/services/categories/careers/jobs/#africa">非洲</a></div></section>
+</div></div></section>
+<section class="home-section" data-home-tab="g2"><div class="home-wrap"><h2>我要辦事</h2><div class="home-groups">
+<section class="home-group"><h3>簽證居留</h3><p>各國簽證、學簽資金、求職簽證與工簽：文件清單、準備時間表和進度跟進。具體移民建議及受規管申請由相應合資格人士處理。</p><div class="home-links"><a href="/zh/services/categories/visa/">簽證服務</a><a href="/immigration/diy-visa/">簽證指南</a><a href="/zh/immigration-info/">移民資訊</a><a href="/zh/services/graduate-job-search-visas/">求職簽證</a></div></section>
+<section class="home-group" id="translation"><h3>中英翻譯</h3><p>中英文件翻譯、英文電郵、海外公司聯絡、詢價跟進與雙語資料整理。</p><div class="home-links"><a href="/zh/services/language-context-studio/">中英翻譯</a></div></section>
+<section class="home-group"><h3>AI小舖</h3><p>ChatGPT、Claude 訂閱操作協助、入門教學與個別輔導。</p><div class="home-links"><a href="/zh/services/ai-tool-shop/">預約服務</a></div></section>
+<section class="home-group" id="publishing-programme"><h3>編輯出版</h3><p>書稿編輯、雙語排版、出版準備及數字出版。</p><div class="home-links"><a href="/zh/services/categories/publishing/">出版服務</a></div></section>
+<section class="home-group" id="institutional-services"><h3>機構合作</h3><p>招生合作、院校訪問、教育展、培訓及項目合作。</p><div class="home-links"><a href="/zh/education-partners/">合作查詢</a></div></section>
+</div></div></section>
+<section class="home-section" data-home-tab="g3"><div class="home-wrap"><h2>學習資源</h2><div class="home-groups">
+<section class="home-group"><h3>留學導報</h3><p>院校、申請、留學生活及政策資訊。<span class="cd-links">海外書局出品</span></p><div class="home-links"><a href="/zh/insights/">閱讀導報</a></div></section>
+<section class="home-group"><h3>出國指南</h3><p>各國留學、工作與生活的基本資訊，出發前先查一遍。</p><div class="home-links"><a href="/zh/global-guide/">出國指南</a></div></section>
+<section class="home-group" id="learning-tools"><h3>學習工具</h3><p>英語練習、口語模擬、詞彙及學習記錄，免費使用。</p><div class="home-links"><a href="/zh/site-directory/#tools">學習工具</a><a href="/learning-platform/">學習平台</a></div></section>
 </div></div></section>
 </main>`});
 
-;(()=>{const o=module.exports,{homeDirectory:d}=require("./hub-cards.cjs");module.exports=(...a)=>{const h=o(...a);if(typeof h!=="string"||/class="cd-card/.test(h))return h;const r=d(h);return r?h.slice(0,r.start)+r.dir+h.slice(r.end):h}})(); // 主頁卡片目錄（hub-cards）
+// 首頁分類與題頭使用相同的頁籤識別碼。
+const shell = module.exports;
+const { homeDirectory } = require('./hub-cards.cjs');
+const { heroFacts } = require('./hero-facts.cjs');
+module.exports = () => {
+  const home = shell();
+  const { start, end, dir } = homeDirectory(home);
+  const page = home.slice(0, start) + dir + home.slice(end);
+  const facts = require('./hero-facts.json')['/'].map(f =>
+    f.href === '#publishing-house' && !page.includes('id="publishing-house"') ? { ...f, href: '/zh/publishing/' } : f
+  );
+  const counts = {};
+  for (const [, tab] of dir.matchAll(/<article class="cd-card[^"]*" data-tab="([^"]+)"/g)) counts[tab] = (counts[tab] || 0) + 1;
+  return heroFacts(page, facts, counts);
+};

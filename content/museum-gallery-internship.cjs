@@ -3,7 +3,6 @@ const a = require('./museum-gallery-internship.json');
 const W = '/zh/services/museum-gallery-internship/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
-  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 藝文實習</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/learning/" class="page-parent-link">實習培訓</a> / 藝文實習</nav>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = [...new Set(a.cards.map(c => c[0]))].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });

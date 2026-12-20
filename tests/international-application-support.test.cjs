@@ -9,7 +9,7 @@ const desk=require('../content/service-desk.cjs');
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
 
 test('source render retains both service entry points and matches checked-in output',()=>{
-  for(const [category,file] of [[undefined,'zh/services/index.html'],['learning','zh/services/categories/learning/index.html']]){
+  for(const [category,file] of [[undefined,'zh/services/index.html'],['careers','zh/services/categories/careers/index.html']]){
     const html=desk(category).replace(/[ \t]+$/gm,'');
     assert.ok(html.includes(`href="${a.path}"`));
     assert.equal(html,read(file));

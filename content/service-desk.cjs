@@ -1,5 +1,6 @@
 const {pageShell}=require('../site');
 const {categoryDirectory,overviewDirectory}=require('./hub-cards.cjs');
+const {learningRows,careerRows,careers,jobs}=require('./career-navigation.cjs');
 const groups=[
   ["study","留學申請","長期留學（本科、碩士、博士、升本）與短期遊學（寒暑校、語言學校、研學）。",[
     ["study-planning","選校預算",[
@@ -184,61 +185,8 @@ const groups=[
       ["打工換宿","/zh/services/work-exchange-support/","換宿與雪季短工、履歷聯絡信、食宿條件及行前準備。"]
     ]]
   ]],
-  ["learning","課程求職","課程輔導、職業資格、實習及海外求職。",[
-    ["tuition","學術輔導",[
-      ["AI率輔導","/zh/services/ai-writing-integrity/","Turnitin AI 偵測、Grammarly 使用界線、保留寫作證據及真人改稿輔導。"],
-      ["掛科申訴","/zh/services/academic-appeal-support/","校規與期限、申訴材料、事實陳述及學籍通知支援。"],
-      ["高三英語家教備課","/zh/services/gaokao-english/","用一段課文教學生找主語和謂語。附高三英語家教 60 分鐘教案、錯題分析、短文練習和答案。"],
-      ["學科輔導","/zh/academic-tutoring/","A-Level、IB、AP、BTEC、預科及大學課程雙語輔導；寫作、商科、研究方法，先評估後報價。"],
-      ["課程教學","/zh/teaching/","按課程體系與學習需要查閱教學服務。"],
-      ["攝影選科","/zh/services/a-level-photography-uk-degrees/","保留 A-level 攝影：五大洲名校與藝術院校的藝術、設計、傳媒、影視本科要求與選科組合。"],
-      ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
-      ["商業英語","/zh/services/business-english-study-support/","每週學習計劃、商業寫作與簡報練習。"],
-      ["德語課程","/zh/services/german-course/","AI 語音分級練習，中文講解與德語對話。"],
-      ["內地考研","/zh/services/mainland-kaoyan/","擇校選專業、跨考資格、初試準備、複試材料與調劑。"],
-      ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
-      ["多益課程","/zh/services/toeic-coaching/","多益聽力閱讀衝分：免費摸底、每日定時陪練、錯題複盤；先摸底，後報價。"],
-      ["TOPIK報考","/zh/services/topik-registration/","香港考評局 TOPIK 機考報名、2027 日程、備考方法；可協助報名或代報名。"],
-      ["法語輔導","/zh/services/french-tutoring/","DELF、DALF、TCF、TEF 備考，文法、口說、寫作一對一；先評估，後報價。"],
-      ["GMAT課程","/zh/services/gmat-coaching/","分科診斷、CR 推理、Data Insights 題型及模考複盤；先報價，後上課。"],
-      ["PTE課程","/zh/services/pte-coaching/","計分模考、口語寫作訓練、澳洲簽證分數及悉尼考場；網上一對一，先報價。"],
-      ["SSCI督導","/zh/services/ssci-academic-supervision/","研究選題、期刊選擇、論文修改與投稿返修。"]
-    ]],
-    ["qualifications","職業資格",[
-      ["OTHM課程","/zh/othm-qualifications/","資格課程、中心資料與升學資訊。"],
-      ["ECFVG","/zh/vocational-training/ecfvg/","BCSE、CPE 備考規劃與北美獸醫實習申請。"],
-      ["PAVE","/zh/vocational-training/pave/","QSE 備考、ECE 臨床輪轉及申請準備。"],
-      ["測量資格","/zh/vocational-training/hk-surveyor/","HKIS 組別、RICS 路線與認可土地測量師；學位認證核對。"],
-      ["資歷認可","/zh/services/qualification-recognition/","出國工作要不要認可、職業資格與工作證明準備、評估遞交及補資歷規劃。"]
-    ]],
-    ["internships","實習培訓",[
-      ["實習申請","/zh/services/internship-coaching/","實習方向、申請面試、在崗復盤與成果整理。"],
-      ["港碩實習","/zh/services/hong-kong-internship/","非本地生兼職豁免、課程實習、暑期工、不卡粵語崗位與畢業留港。"],
-      ["新傳實習","/zh/services/media-remote-internship/","新聞與傳播類遠程實踐；項目費 £150，任務及時數報名前確認。"],
-      ["農業實習","/zh/services/europe-agriculture-internship/","丹麥、德國接收渠道、農場案例、薪酬食宿與申請支援。"],
-      ["政府交流","/zh/services/uk-government-authorised-exchange/","UKVI 31 項認可計劃：實習、研究、專業培訓、擔保機構與申請步驟。"],
-      ["藝文實習","/zh/services/museum-gallery-internship/","博物館、美術館、畫廊、拍賣行實習和義工導賞：香港為主，附待遇、資格與截止日。"],
-      ["日本實習","/zh/services/japan-internship/","台灣大學生暑期赴日實習：特定活動、打工度假、2027 年 7–8 月項目與截止日。"],
-      ["日本打工","/zh/services/japan-working-holiday/","日本打工度假：台灣 18–30 歲、每年一萬名額、一生兩次；兩人同行可找度假村、雪場、溫泉旅館工作。"],
-      ["獅城實習","/zh/services/singapore-internship-support/","TEP 資格、履歷面試、雇主條件與行前預算。"],
-      ["美國ITP","/zh/services/usa-itp-support/","J-1 Intern、Trainee 資格、培訓安排、申請準備與費用。"]
-    ]],
-    ["careers","海外求職",[
-      ["國際項目","/zh/services/international-application-support/","CV、PS、資格認證資料、填表及申請跟進；人民幣 ¥2,800 起。"],
-      ["求職輔導","/zh/services/english-cv-interview-support/","英文CV、面試準備，及留學轉職、英國工簽、澳洲482等出海路徑；先報價，後付款。"],
-      ["台中轉職","/zh/services/taichung-career-change/","澳洲工地經驗回台怎麼用？比較台中駐廠、監造、組裝等六個職缺的條件、出勤與通勤。"],
-      ["研究助理","/zh/services/research-assistant-interview/","本科生研究助理面試：找機會、套磁郵件、讀論文準備、常見問題與反問老師。"],
-      ["日本暑研","/zh/services/japan-summer-research/","40 個暑期研究項目：東大、京大、慶應、遺傳所、理研、沖繩及歐洲同類，逐項列截止日、資助與報名費。"],
-      ["韓國研究實習","/zh/services/korea-lab-internship/","韓國理工實驗室實習：教授叫先實習怎樣回，8 個官方項目的津貼與日期、研究簽證、英文回信範例。"],
-      ["英國管培","/zh/services/uk-graduate-schemes/","英國畢業生計劃：招人標準、網申測評、評估中心與工簽擔保。"],
-      ["澳洲求職","/zh/australia-job-search-coaching/","求職方向、履歷、面試與入職準備。"],
-      ["日本就業","/zh/services/japan-employment-preparation/","特定技能方向、日語、考試、預算與面試。"],
-      ["美國OPT","/zh/services/us-opt-job-search-support/","OPT、STEM OPT、申請表與雇主英文溝通。"],
-      ["美國CPT","/zh/services/us-cpt-internship/","F-1 課程實習：資格、流程、暑假全職、對 OPT 的影響與 2026 收緊。"],
-      ["設計求職","/zh/services/london-design-jobs/","倫敦設計求職網站、展會人脈、求職做法與畢業工簽、技術工簽要點。"],
-      ["法國留學","/zh/france-study-work-settlement-support/","法國留學、學徒制、申請資格、薪資與求職準備。"]
-    ]]
-  ]],
+  ["learning","課程教學","學術輔導、語言考試與資格課程。",learningRows],
+  ["careers","求職與實習","按國家查找工作、實習機會、求職輔導與職業資格。",careerRows],
   ["living","海外生活","住宿、家校聯絡、旅行及房產管理。",[
     ["family-support","住宿監護",[
       ["寄宿家庭","/zh/services/homestay/","歐洲、澳紐、北美與亞洲；地區服務、合作進度及住宿詢問。"],
@@ -294,8 +242,8 @@ const groups=[
 ];
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;');
 function link(url){return url.startsWith('/services/')?'https://translate.google.com/translate?sl=auto&tl=zh-TW&u='+encodeURIComponent('https://overseasuk.com'+url):url;}
-const renderRows=rows=>`<div class="desk-rows">${rows.map(([name,url,detail])=>`<a class="desk-row" href="${esc(link(url))}"><strong>${name}${url.startsWith('/services/')?'<small>中文自動翻譯</small>':''}</strong><span>${detail}</span><i aria-hidden="true">↗</i></a>`).join('')}</div>`;
 module.exports=function(category){
+if (['learning','careers','careers/jobs'].includes(category)) return require('./career-hubs.cjs')(category);
 const selected = groups.find(([id]) => id === category);
 const categoryPath = id => `/zh/services/categories/${id}/`;
 const css=`<style>
@@ -322,24 +270,24 @@ const byId=id=>groups.find(g=>g[0]===id);
 const overviewGroups=[
  ['study','留學・規劃','選國、選校、申請與轉學。',byId('study')[3]],
  ['visa','簽證・居留','簽證、移民與居留申請。',byId('visa')[3]],
- ['learning','課程・教學','語言、學科、考試與資格課程。',byId('learning')[3].filter(r=>['tuition','qualifications'].includes(r[0]))],
+ byId('learning'),
  ['living','生活・監護','住宿、監護與生活支援。',byId('living')[3]]
 ];
-const overviewLinks=(id,rows)=>rows.map(([key,heading])=>`<a href="${categoryPath(id)}#${key}">${heading}</a>`).join('');
-const overviewCard=([id,label,desc,rows])=>`<section class="desk-overview-card" id="${id}"><h2><a href="${categoryPath(id)}">${label}</a></h2><p>${desc}</p><nav aria-label="${label}">${overviewLinks(id,rows)}</nav></section>`;
-const careerRows=byId('learning')[3].filter(r=>['internships','careers'].includes(r[0]));
 const extras=[['publishing','翻譯・出版','翻譯、文件與出版製作。',byId('publishing')[3].filter(r=>r[0]!=='business')],['publishing','商務・支援','採購、商務對接與AI應用。',byId('publishing')[3].filter(r=>r[0]==='business')],['partners','機構・合作','院校合作、活動與機構支援。',byId('partners')[3]]];
-const overview=`<div class="desk-primary-grid">${overviewGroups.map(overviewCard).join('')}</div><section class="desk-career" id="careers"><h2>求職・實習</h2><p>履歷、面試與實習申請。</p><nav aria-label="求職・實習">${overviewLinks('learning',careerRows)}<a href="/zh/services/international-application-support/">海外工作與國際項目專業陪跑</a></nav></section><section class="desk-extra" id="professional"><h2>專業・合作</h2><div class="desk-extra-grid">${extras.map(([id,label,desc,rows])=>`<section><h3>${label}</h3><p>${desc}</p><nav aria-label="${label}">${overviewLinks(id,rows)}</nav></section>`).join('')}</div></section>`;
-const moreGroups=[{group:['careers','求職・實習','履歷、面試與實習申請。',careerRows],ids:['careers'],href:categoryPath('learning'),extra:[{label:'國際項目',href:'/zh/services/international-application-support/'},{label:'政府交流',href:'/zh/services/uk-government-authorised-exchange/'}]},...extras.map((g,i)=>({group:g,ids:[['professional','business','partners'][i]],href:categoryPath(g[0])}))];
-const overviewButtons=[...overviewGroups.map(([id,label])=>[id,label]),['careers','求職・實習'],['professional','專業・合作']];
+const moreGroups=[{group:byId('careers'),ids:['careers'],href:careers,extra:[{label:'海外求職',href:jobs},{label:'國際項目',href:'/zh/services/international-application-support/'}]},...extras.map((g,i)=>({group:g,ids:[['professional','business','partners'][i]],href:categoryPath(g[0])}))];
 const title=selected?.[1] ?? '服務總台';
 const body=css+`<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout">
-<div><div class="eyebrow">${selected?'OTC 服務':'OTC · 海外督導'}</div><h1>${title}</h1>${selected?`<p class="hero-sub">${selected[2]}</p>`:'<h2>八大類服務｜一站直達</h2>'}${selected?'<a class="btn btn-secondary" href="/zh/services/">返回服務總覽</a>':'<p class="hero-sub">留學、簽證、課程、生活、求職、翻譯、商務及機構合作；點右側類別跳到對應卡片，或直接查看全部服務。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a></div>'}</div>
+<div><div class="eyebrow">${selected?'OTC 服務':'OTC · 海外督導'}</div><h1>${title}</h1>${selected?`<p class="hero-sub">${selected[2]}</p>`:'<h2>八大類服務｜一站直達</h2>'}${selected?'<a class="btn btn-secondary" href="/zh/services/">返回服務總覽</a>':'<p class="hero-sub">留學、簽證、課程、生活、求職、翻譯、商務及機構合作。按類別查看各項服務。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572" target="_blank" rel="noopener">立即諮詢</a></div>'}</div>
 ${selected?`<nav class="service-hero-panel" aria-label="服務分類">${groups.map(([id,label])=>`<a href="${selected?categoryPath(id):'#'+id}"><strong>${label}</strong></a>`).join('')}</nav>`:''}
 ${!selected?'<aside class="service-hero-panel hf-compact" aria-label="服務分類"></aside>':''}
 </div></div></section>
 <main class="band desk-index">${selected?categoryDirectory(selected,link):overviewDirectory(overviewGroups,moreGroups,categoryPath)}</main>`;
-return pageShell({title:title+'｜海外督導 OTC',path:selected?categoryPath(category):'/zh/services/',lang:'zh-Hant',locale:'zh',current:'services',bodyClass:selected?'service-desk-page':'service-desk-page desk-overview',description:selected?.[2] ?? '留學規劃、簽證居留、課程教學、生活監護；求職實習與專業合作。',image:selected?'':'/assets/social/service-desk-us-style-20261122.png?v=20261122-gold-red',imageWidth:1200,imageHeight:440,imageAlt:'服務總台｜海外督導・雙語世界',body}).replace(/[ \t]+$/gm,'').replace('>English</a>',selected?'>English</a>':'>English</a>');
+let html=pageShell({title:title+'｜海外督導 OTC',path:selected?categoryPath(category):'/zh/services/',lang:'zh-Hant',locale:'zh',current:'services',bodyClass:selected?'service-desk-page':'service-desk-page desk-overview',description:selected?.[2] ?? '留學規劃、簽證居留、課程教學、生活監護；求職實習與專業合作。',image:selected?'':'/assets/social/service-desk-us-style-20261122.png?v=20261122-gold-red',imageWidth:1200,imageHeight:440,imageAlt:'服務總台｜海外督導・雙語世界',body}).replace(/[ \t]+$/gm,'');
+if (!selected) {
+  html = require('./hero-facts.cjs').heroFacts(html,require('./hero-facts.json')['/zh/services']);
+  html = html.replace('>立即諮詢</a></div>', '>立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/" title="返回上級：中文首頁">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div>')
+    .replace('</head>','<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f"><link rel="stylesheet" href="/assets/career-hubs.css?v=20261220"></head>');
+}
+return html;
 };
 module.exports.categories=groups.map(([id])=>id);
-

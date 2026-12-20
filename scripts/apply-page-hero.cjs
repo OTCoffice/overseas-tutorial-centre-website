@@ -55,6 +55,8 @@ const JS = `<script id="otc-back-js">document.addEventListener('click',function(
 // ---- 上級頁面 ----
 const h1Cache = new Map();
 function pageTitle(route, lang) {
+  const label = require('../content/career-links.cjs').labels[route];
+  if (label) return label;
   if (route === '/zh/') return '中文首頁';
   if (route === '/') return lang === 'en' ? 'Home' : '首頁';
   if (route === '/en/') return 'Home';
@@ -71,6 +73,8 @@ function pageTitle(route, lang) {
   return h1Cache.get(route);
 }
 function parentRoute(route, html) {
+  const owner = require('../content/career-navigation.cjs').parents[route];
+  if (owner) return owner;
   const m = html.match(/class="page-parent-link"[^>]*href="([^"#?]+)"/) || html.match(/href="([^"#?]+)"[^>]*class="page-parent-link"/);
   if (m && m[1].startsWith('/') && m[1] !== route) return m[1];
   const parts = route.split('/').filter(Boolean);
@@ -218,6 +222,7 @@ for (const f of walk(ROOT, [])) {
     html = html.replace('</head>', CSS + '\n</head>');
     if (needsBack) html = html.replace(/<\/body>/, JS + '\n</body>');
   }
+  html = require('../content/career-links.cjs').apply(html, route);
   if (html !== orig) { stats.files++; if (!DRY) fs.writeFileSync(f, html); }
 }
 console.log(JSON.stringify({ ...stats, heroFail: stats.heroFail }, null, 1));
