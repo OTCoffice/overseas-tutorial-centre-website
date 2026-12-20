@@ -41,6 +41,27 @@ return pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',
 <section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · PHD APPLICATION COACHING</div><h1>博士申請</h1><h2>博士申請與研究規劃</h2><p class="hero-sub">提供選校與導師、研究計劃、申請文書及面試輔導。可選單項服務或全程申請。</p>${heroBtn}<p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"><a href="#sec-svc"><strong>服務內容</strong><span>選校、文書與面試</span></a><a href="#sec-p-ldn"><strong>英國院校</strong><span>倫敦、英格蘭、蘇威北愛</span></a><a href="#sec-p-use"><strong>北美院校</strong><span>美國東岸、中南、西岸、加拿大</span></a><a href="#sec-p-west"><strong>歐洲院校</strong><span>西歐、德語區、北歐、南歐、中東歐</span></a><a href="#sec-p-au8"><strong>澳洲院校</strong><span>八大名校與政府全獎</span></a><a href="#sec-so-uk"><strong>社會學博</strong><span>英國、歐洲名系與全獎渠道</span></a><a href="/zh/services/europe-phd/"><strong>歐洲讀博</strong><span>各國制度與職缺</span></a></aside></div></div></section>
 
 <div class="phd-layout">
+<section id="insar-phd" class="phd-row" style="scroll-margin-top:92px">
+<div class="phd-label"><h2>InSAR 全獎博士與簽證</h2></div>
+<div class="phd-text">
+<p><strong>干涉合成孔徑雷達（InSAR）並非一律禁止海外讀博。</strong> 研究題目、實際用途、資料及資助來源、申請人國籍與學術經歷均可能影響審查。博士錄取、學費及生活費資助、簽證是三項不同的審核，不可互相替代。</p>
+<h3>四地審查與資助</h3>
+<ul>
+<li><strong>英國：</strong> 由院校確認學科代碼和申請者是否需要 ATAS；如適用，應在簽證申請前取得證書。UKRI 博士資助通常可收國際生，但名額有限，須確認是否補足國際學費。<a href="https://www.gov.uk/guidance/academic-technology-approval-scheme">ATAS 官方說明</a> · <a href="https://www.ukri.org/apply-for-funding/ukri-funded-studentships/">UKRI 資助</a></li>
+<li><strong>美國：</strong> F／J 簽證與資助分開。2020 年第 10043 號公告涉及與特定實體有關的部分中國籍研究生及研究者，須按個人真實經歷及申請時最新規則核對；不能單憑 InSAR 名稱推定拒簽。<a href="https://public-inspection.federalregister.gov/2020-12217.pdf">公告原文</a> · <a href="https://fam.state.gov/fam/09fam/09fam040205.html">F／J 簽證指引</a></li>
+<li><strong>荷蘭等歐洲國家：</strong> 受薪博士可按研究職位招聘。荷蘭由認可擔保研究機構依研究合約或接待協議等條件申請研究人員居留；其他國家制度各異，亦須遵守研究安全與出口管制。<a href="https://ind.nl/en/residence-permits/work/residence-permit-researcher-directive-eu-2016801">荷蘭 IND</a> · <a href="/zh/services/europe-funded-phd/">歐洲受薪博士</a></li>
+<li><strong>澳洲：</strong> 學生簽證有關鍵技術風險審查 PIC 4003B；適用 8208 條件的持有人如改讀新的關鍵技術研究，須先獲批准。RTP 國際生可競爭學費減免、津貼及其他補助，各校遴選。<a href="https://www.homeaffairs.gov.au/about-us/our-portfolios/national-security/technology-and-data-security/critical-technology">內政部官方說明</a> · <a href="https://www.education.gov.au/research-block-grants/research-training-program/research-training-program-frequently-asked-questions-students">RTP 官方說明</a></li>
+</ul>
+<h3>研究團隊參考</h3>
+<ul>
+<li><strong>英國利茲大學 COMET：</strong> InSAR 用於地震與火山形變研究。<a href="https://cometarchive.leeds.ac.uk/earth-observation/insar/">研究組官方頁</a></li>
+<li><strong>荷蘭代爾夫特理工大學 TU Delft：</strong> 衛星雷達干涉與地表形變監測。<a href="https://www.tudelft.nl/en/ceg/about-faculty/departments/geoscience-remote-sensing/research/remote-sensing/synthetic-aperture-radar-interferometry">研究組官方頁</a></li>
+<li><strong>澳洲科廷大學 Curtin：</strong> 大地測量及地表沉降等研究。<a href="https://geodesy.curtin.edu.au/research/insar/">研究組官方頁</a></li>
+</ul>
+<p>以上為已核對研究方向的團隊示例，非目前已確認開放或保證全獎的職缺。聯絡研究組時須確認具體博士名額、國際生資格、資助是否覆蓋全額學費及生活費、研究安全要求和申請截止日。</p>
+<p><strong>申請準備：</strong> 學歷及成績單、研究履歷、論文及本人貢獻、實際研究題目、研究用途、資助與合作機構、預計入學期。向院校和主管機關完整如實披露資料；不要為取得簽證而隱瞞或改寫研究經歷。</p>
+<p><small>官方資料核對：2026-12-20。以上為公開資料整理，不是法律意見或個人簽證核定；申請時以主管機關與院校書面要求為準。</small> <a href="#consultation">博士申請諮詢</a></p>
+</div></section>
 <section class="phd-intro"><div><p class="phd-kicker">博士申請輔導</p><h2>服務內容</h2><p>選校、文書、面試及錄取跟進，按申請進度安排輔導。</p></div><a class="phd-button" href="${wa}">立即諮詢 <span aria-hidden="true">↗</span></a></section>
 ${ppLabels(renderCardDirectory(a.directory))}
 <section class="phd-contact" id="consultation"><h2>申博諮詢</h2><p>請提供學歷與專業、研究方向、目標國家、入學時間及資助需要。未確定的項目可留空。</p>${btn}<p class="phd-contact-meta">海外督導 OTC｜海圖規劃・留學諮詢<br>WhatsApp +44 7947 991572 · <a href="${email}">office@overseasuk.com</a></p></section>
