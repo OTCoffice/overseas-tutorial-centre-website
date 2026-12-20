@@ -392,6 +392,27 @@
       {
         "tab": "eu",
         "region": "英國",
+        "badge": "青年流動",
+        "title": "英國 YMS",
+        "chips": [
+          "日本護照",
+          "18–30 歲",
+          "最長 24 個月"
+        ],
+        "desc": "日本籍青年可直接申請，毋須先找英國僱主擔保。分開核對簽證費、醫療附加費和存款證明。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/youth-mobility"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/work-travel-alliance/uk/"
+        },
+        "group": "west-europe"
+      },
+      {
+        "tab": "eu",
+        "region": "英國",
         "badge": "短期工作",
         "title": "季節工",
         "chips": [

@@ -3,8 +3,8 @@
   "path": "/zh/australia-job-search-coaching/",
   "name": "澳洲求職",
   "sub": "求職網站・工權・薪資・履歷・擔保",
-  "summary": "澳洲求職：SEEK、Indeed、LinkedIn、政府平台等 7 個求職網站，學簽每兩週 48 小時與畢業工簽工權，2026 年最低工資 A$26.44／時、擔保收入門檻 A$79,423，澳式履歷、行為面試與雇主擔保路線。",
-  "summaryZh": "澳洲求職：SEEK、Indeed、LinkedIn、政府平台等 7 個求職網站，學簽每兩週 48 小時與畢業工簽工權，2026 年最低工資 A$26.44／時、擔保收入門檻 A$79,423，澳式履歷、行為面試與雇主擔保路線。",
+  "summary": "澳洲求職網站、履歷與面試。持 500 學簽結課後，怎樣向雇主提供 VEVO 工作權證明、核對 8105 工時限制與 485 畢業工簽申請期限。",
+  "summaryZh": "澳洲求職網站、履歷與面試。持 500 學簽結課後，怎樣向雇主提供 VEVO 工作權證明、核對 8105 工時限制與 485 畢業工簽申請期限。",
   "audience": "在澳洲讀書、持畢業工簽或打工度假，想找兼職、專業工作或雇主擔保的人。",
   "items": [
     [
@@ -39,7 +39,29 @@
   "feeScope": "求職初評免費。履歷、面試輔導、批量投遞及作品集網站按項目逐項報價，開始前書面列明內容、費用及時間。OTC 不包工作、不包擔保。",
   "thirdPartyCosts": "簽證費、技能評估、英語考試、職業牌照及培訓費用由本人支付。",
   "outcomes": "錄用由雇主決定，擔保及簽證由雇主和澳洲內政部決定，OTC 不作保證。",
-  "intro": "在澳洲找工作，先確認簽證能做多少工：學生簽證上課期間每兩週最多 48 小時，畢業工簽不限工時，打工度假同一雇主一般最多 6 個月。2026 年 7 月 1 日起全國最低工資為每小時 A$26.44；想走雇主擔保，職位年薪一般要達到核心技能收入門檻 A$79,423，並有至少 1 年相關經驗。履歷要改成澳式格式，面試多用行為題。付錢買擔保在澳洲違法。數字均附官方來源，核對日期 2026-12-15。",
+  "intro": "打工度假簽證一般只可為同一雇主工作 6 個月。2026 年 7 月 1 日起全國最低工資為每小時 A$26.44；想走雇主擔保，職位年薪一般要達到核心技能收入門檻 A$79,423，並有至少 1 年相關經驗。履歷要改成澳式格式，面試多用行為題。付錢買擔保在澳洲違法。本段核對日期 2026-12-15。",
+  "workRights": {
+    "heading": "結課後的工作權證明",
+    "lead": "雇主要求 Evidence of Working Rights，先交目前生效的 500 學簽 VEVO 查詢結果。學校已確認結課的話，建議附上結課信（Course Completion Letter），方便人事部核實工時。",
+    "steps": [
+      [
+        "取得證明",
+        "在<a href=\"https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online/visa-holders\" target=\"_blank\" rel=\"noopener\">澳洲內政部 VEVO</a> 查看到期日及 Work entitlements。核對收件人後，按 Send Email 直接寄給人事部。若招聘系統只收一份文件，可先上傳 VEVO 結果，再問結課信要寄到哪裡。"
+      ],
+      [
+        "確認工時",
+        "按<a href=\"https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105&amp;product=500\" target=\"_blank\" rel=\"noopener\">學簽條件 8105</a>，簽證有效且已完成入學確認書（CoE）所列課程，通常不受上課期間每兩週 48 小時的限制。考試期仍屬上課期間。剛上完最後一堂課或仍待成績，先向學校核實課程狀態。"
+      ],
+      [
+        "核對日期",
+        "未遞交 485 就如實說明，申請計劃不能證明現有工作權。首次申請一般要在<a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/meeting-the-temporary-graduate-visa-subclass-485-study-requirement\" target=\"_blank\" rel=\"noopener\">課程完成日起 6 個月內</a>遞交，依首次達到畢業要求並獲校方書面通知的日期計算。畢業禮和學簽到期日另計，這段期限不會延長 500 的效期。"
+      ]
+    ],
+    "exampleTitle": "英文回信範例（已取得結課信、尚未申請 485）",
+    "example": "I’ve sent my current subclass 500 visa details via VEVO. My visa is valid until [date]. I’ve attached my course completion letter. I haven’t applied for a subclass 485 visa yet. Could you confirm whether you also need evidence covering a specific period after [date]?",
+    "extra": "例如 La Trobe University 可在正式畢業文件發出前提供<a href=\"https://www.latrobe.edu.au/students/my-course/documents/letters\" target=\"_blank\" rel=\"noopener\">結課信</a>。各校申領方式不同。<a href=\"https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions\" target=\"_blank\" rel=\"noopener\">VEVO 只顯示生效中的簽證</a>，簽證改變時請重新查詢。",
+    "verified": "2026-12-20"
+  },
   "cards": [
     [
       "路線總覽",
@@ -202,22 +224,28 @@
       "簽證工權",
       "學簽打工",
       "澳洲",
-      "<p class=\"ap-top\"><span class=\"ap-uni\">學生簽證 <i>Student visa</i></span><span class=\"ap-v tbd\">每兩週 48 小時</span></p><p class=\"ap-en\">Work limits on student visas</p><div class=\"ap-tags\"><span>上課期間</span><span>假期</span><span>課程相關實習</span></div><div class=\"ap-g\"><b>工時</b><dl><dt>上課期間</dt><dd class=ap-tbd>每兩週最多 48 小時</dd><dt>學校假期</dt><dd class=ap-yes>不限</dd><dt>超時</dt><dd class=ap-no>可被取消簽證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工要算好兩週工時，別為了多賺錢丟了學簽。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">500 學生簽證 <i>Student visa</i></span><span class=\"ap-v tbd\">條件 8105</span></p><p class=\"ap-en\">Evidence of Working Rights</p><div class=\"ap-tags\"><span>VEVO</span><span>工作權證明</span><span>結課信</span></div><div class=\"ap-g\"><b>工時</b><dl><dt>上課期間</dt><dd class=ap-tbd>一般每兩週最多 48 小時</dd><dt>考試期間</dt><dd>仍屬上課期</dd><dt>已完成課程</dt><dd>核對簽證及 CoE</dd></dl></div><p class=\"ap-hl\"><a href=\"#vevo\">結課後交給雇主的文件與英文回信</a></p>",
       {
-        "chips": []
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/see-your-visa-conditions?cno=8105&product=500"
+        },
+        "more": "<p>澳洲內政部 8105 條件中文摘要 · 2026-12-20 核對</p><p>每兩週由星期一開始計算連續 14 天。假期修讀計入主課程的課程也屬上課期。研究型碩士及博士生在相關課程開始後，另有工時規定。</p><p>持有效簽證並完成 CoE 上的課程，按此條件屬非上課期。核對個人條件可用 <a href=\"https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions/check-conditions-online/visa-holders\" target=\"_blank\" rel=\"noopener\">VEVO</a>，證明完成課程可向學校索取結課信。</p>"
       }
     ],
     [
       "簽證工權",
       "畢業工簽",
       "澳洲",
-      "<p class=\"ap-top\"><span class=\"ap-uni\">畢業工作簽證 <i>Temporary Graduate 485</i></span><span class=\"ap-v ok\">不限工時</span></p><p class=\"ap-en\">Full work rights after graduation</p><div class=\"ap-tags\"><span>全職</span><span>任何雇主</span><span>攢經驗</span></div><div class=\"ap-g\"><b>優勢</b><dl><dt>工時</dt><dd class=ap-yes>不限</dd><dt>雇主</dt><dd class=ap-yes>不綁定</dd><dt>用途</dt><dd>攢本地經驗、等擔保</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>畢業工簽是找專業工作最好的窗口，時間有限要早規劃。</p>",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">畢業工簽 <i>Temporary Graduate 485</i></span><span class=\"ap-v tbd\">首次申請</span></p><p class=\"ap-en\">Course completion and timing</p><div class=\"ap-tags\"><span>課程完成日</span><span>6 個月</span><span>書面通知</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>起算</dt><dd>符合畢業要求並獲書面通知</dd><dt>期限</dt><dd>一般在完成後 6 個月內</dd><dt>現有工作權</dt><dd>查生效中的簽證</dd></dl></div><p class=\"ap-hl\">申請期限與學簽有效期須分別核對。</p>",
       {
         "chips": [],
         "primary": {
-          "label": "查看專頁",
-          "href": "/zh/immigration-alliance/australia/"
-        }
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/meeting-the-temporary-graduate-visa-subclass-485-study-requirement"
+        },
+        "more": "<p>澳洲內政部 485 學習要求中文摘要 · 2026-12-20 核對</p><p>課程完成日須至少早於申請日一天。校方首次通知可經電郵、信函或網上公布，毋須等到畢業典禮。另須核實學歷、修業長度及所選類別的其他要求。</p><p>計劃申請或已遞交 485 均不能據此認定新工權，請查 <a href=\"https://immi.homeaffairs.gov.au/visas/already-have-a-visa/check-visa-details-and-conditions\" target=\"_blank\" rel=\"noopener\">目前生效的簽證</a>。</p><p><a href=\"/zh/immigration-alliance/australia/\">澳洲移民專頁</a></p>"
       }
     ],
     [

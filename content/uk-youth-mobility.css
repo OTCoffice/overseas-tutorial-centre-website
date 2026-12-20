@@ -1,0 +1,103 @@
+/* Follow the compact winter-school header and keep the reading column narrow. */
+html:root body#otc-compact-layout.uk-yms {
+  --ym-font:400 12px/1.65 Arial,"PingFang TC","Microsoft JhengHei",sans-serif;
+  --ym-navy:#112d44;
+}
+html:root body#otc-compact-layout.uk-yms .services-hero[data-hero-refined] {
+  background:linear-gradient(90deg,#081b2c 0%,#0d304c 43%,#801e1d 43%,#801e1d 52%,#c49826 52%,#c49826 54%,#091625 54%)!important;
+  border-bottom:3px solid #c49826!important;
+}
+html:root body#otc-compact-layout.uk-yms .services-hero .band {
+  max-width:1060px!important;
+  padding:18px 20px!important;
+  background:none!important;
+}
+html:root body#otc-compact-layout.uk-yms .services-hero .service-hero-layout {
+  display:grid!important;
+  grid-template-columns:minmax(0,40%) minmax(0,44%)!important;
+  justify-content:space-between!important;
+  align-items:center!important;
+  gap:10px!important;
+}
+html:root body#otc-compact-layout.uk-yms .services-hero h1 {
+  font:700 22px/1.3 "Noto Serif CJK TC","Noto Serif TC","Songti TC",serif!important;
+  color:#fff!important;
+  margin:3px 0!important;
+}
+html:root body#otc-compact-layout.uk-yms :is(.services-hero .eyebrow,.services-hero h2,.services-hero .hero-sub,.services-hero .btn,#hero-facts>a,#hero-facts .hf-label,.ym-main p,.ym-main li,.ym-main table,.ym-main a,.ym-main button) {
+  font:var(--ym-font)!important;
+  letter-spacing:normal!important;
+}
+html:root body#otc-compact-layout.uk-yms .services-hero :is(h2,.eyebrow) {color:#edcf80!important;margin:0!important}
+html:root body#otc-compact-layout.uk-yms .services-hero .hero-sub {color:#fff!important;margin:3px 0 6px!important}
+html:root body#otc-compact-layout.uk-yms .services-hero :is(.actions,#hero-facts.hf-compact) {
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:4px!important;
+  padding:0!important;
+  margin:0!important;
+  width:auto!important;
+  align-items:center!important;
+}
+html:root body#otc-compact-layout.uk-yms .services-hero :is(.actions .btn,#hero-facts.hf-compact>a) {
+  display:inline-flex!important;
+  justify-content:center!important;
+  align-items:center!important;
+  box-sizing:border-box!important;
+  flex:0 0 auto!important;
+  width:max-content!important;
+  min-width:0!important;
+  min-height:0!important;
+  height:28px!important;
+  padding:0 6px!important;
+  white-space:nowrap!important;
+  border:1px solid #98a6b1!important;
+  border-radius:3px!important;
+  text-decoration:none!important;
+}
+html:root body#otc-compact-layout.uk-yms .services-hero .actions .btn {color:#10243a!important;background:#fbf7ed!important}
+html:root body#otc-compact-layout.uk-yms .services-hero .actions .btn-primary {background:#edcf80!important;border-color:#edcf80!important}
+html:root body#otc-compact-layout.uk-yms .services-hero #hero-facts.hf-compact>a {background:#2a3443!important;color:#fff!important;gap:4px!important}
+html:root body#otc-compact-layout.uk-yms .services-hero #hero-facts .hf-label {color:inherit!important}
+html:root body#otc-compact-layout.uk-yms .services-hero #hero-facts.hf-compact>a::before {display:block!important;position:static!important;content:""!important;width:2px!important;height:11px!important;background:var(--ym-color,#ebc774)!important}
+.uk-yms #hero-facts>a:nth-child(2){--ym-color:#89c4a6}
+.uk-yms #hero-facts>a:nth-child(3){--ym-color:#ee9160}
+.uk-yms #hero-facts>a:nth-child(4){--ym-color:#b8cbe6}
+.uk-yms .services-hero a:focus-visible {outline:2px solid #ffda7a!important;outline-offset:1px!important}
+.uk-yms :is(.ym-main,.otc-legal-note){max-width:940px;margin:auto;padding:0 20px;box-sizing:border-box;color:#263e4f}
+.uk-yms .ym-main section {padding:14px 0;border-bottom:1px solid #d9d7cc;scroll-margin-top:96px}
+.uk-yms .ym-main [id] {scroll-margin-top:96px}
+.uk-yms .ym-main h2 {font-size:16px;line-height:1.45;color:var(--ym-navy);margin:0 0 6px}
+.uk-yms .ym-main h2::before {content:"";display:inline-block;width:2px;height:13px;margin-right:7px;background:#ba963d}
+.uk-yms .ym-main :is(p,ol){margin:5px 0}
+.uk-yms .ym-main ol {padding-left:20px}
+.uk-yms .ym-main li {margin:0 0 3px}
+.uk-yms .ym-main a {color:#164d6b;text-decoration:underline;text-underline-offset:2px}
+.uk-yms .ym-main table {width:100%;border-collapse:collapse;table-layout:fixed}
+.uk-yms .ym-main caption {text-align:left;padding:0 0 6px}
+.uk-yms .ym-main :is(th,td){padding:6px;text-align:left;overflow-wrap:anywhere;border-bottom:1px solid #d9d7cc}
+.uk-yms .ym-main thead {background:#f0eee7}
+.uk-yms .ym-main th:first-child {width:33%}
+.uk-yms .ym-main th:nth-child(2) {width:22%}
+.uk-yms .ym-main td:nth-child(2) {white-space:nowrap}
+.uk-yms .ym-total {background:#edf3ee;font-weight:700}
+.uk-yms .ym-source {display:flex;gap:0;margin-top:9px;max-width:360px;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
+.uk-yms .ym-source :is(a,button) {flex:1 1 0;display:flex;align-items:center;justify-content:center;border:0;border-radius:0;min-height:36px;margin:0;padding:0 5px;cursor:pointer;white-space:nowrap;text-decoration:none;color:#364152}
+.uk-yms .ym-source a:hover {background:#d5dae0}
+.uk-yms .ym-source button {border-left:1px solid #c8ced6;background:#4b5563;color:#fff}
+.uk-yms .ym-source button:hover {background:#374151}
+.uk-yms .ym-source :focus-visible {outline:2px solid #c49826;outline-offset:-3px}
+.uk-yms .ym-note {background:#f1f3f5;padding:7px 10px;margin-top:6px}
+.uk-yms .ym-main small,.uk-yms .otc-legal-note {font-size:11px;line-height:1.65;color:#606d76}
+.uk-yms .otc-legal-note {margin:14px auto}
+@media(max-width:940px){
+  html:root body#otc-compact-layout.uk-yms .services-hero[data-hero-refined] {background:linear-gradient(105deg,#081b2c,#0d304c 92%,#801e1d 92%,#801e1d 98%,#c49826 98%)!important}
+  html:root body#otc-compact-layout.uk-yms .services-hero .service-hero-layout {grid-template-columns:minmax(0,1fr)!important}
+  html:root body#otc-compact-layout.uk-yms .services-hero .band {padding:12px 12px!important}
+  html:root body#otc-compact-layout.uk-yms .services-hero .hero-sub {max-width:90%!important}
+  html:root body#otc-compact-layout.uk-yms .services-hero :is(.actions .btn,#hero-facts.hf-compact>a) {height:22px!important;padding:0 4px!important}
+  .uk-yms :is(.ym-main,.otc-legal-note) {padding:0 12px}
+}
+@media(max-width:354px){
+  html:root body#otc-compact-layout.uk-yms .services-hero #hero-facts.hf-compact {display:grid!important;grid-template-columns:repeat(2,max-content)!important}
+}

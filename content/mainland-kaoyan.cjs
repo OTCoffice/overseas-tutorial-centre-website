@@ -28,7 +28,34 @@ const groups=[["choice", "擇校選專", "", [["院校比較", "研招網", "專
  ["志願鎖定", "調劑系統", "最長 36 小時", "把系統關閉和志願解鎖分開記。若上午 9 時提交並鎖定 24 小時，預計翌日上午 9 時才可修改。", "開放 每次至少 12 小時", "鎖定 最長 36 小時", "設定 院校自行公布具體時長", "操作 以系統顯示的解鎖時間為準", "61", "鎖定期滿且院校未明確受理意見時，考生可改填其他志願。各校開放時段可不同，記下每所學校的截止時間。"],
  ["通知確認", "調劑系統", "逐校核對", "收到複試通知與待錄取通知時，分別記下回覆期限。完成操作後保存確認頁面，並檢查系統狀態。", "入口 研招網調劑服務系統", "複試 確認是否參加並核對場次", "待錄取 核對學校、院系和專業", "聯絡 保持報名手機與電郵暢通", "61", "院校須預留合理的確認時間。未按時確認時，院校應逐一聯絡核實。遇到系統故障應立即聯絡招生辦。"]]]];
 groups.splice(1,0,["english-cross","英語本科跨考","",[["外國語言學及應用語言學","中國傳媒大學","050211 · 學碩","適合喜歡語言研究、跨文化交際及媒體話語的英語本科生。可延伸至語言研究、國際內容與跨文化溝通。","方向 跨文化交際與語言傳播、媒體話語研究","初試 101 政治、201 英語一或指定外語","業務 790 外國語言文化綜合能力、883 人文社科基礎","準備 語言學、語篇分析、學術寫作","中傳","2027 級三年制，擬招 7 人（含推免 3 人）；外語另可選俄語、日語、二外法語或二外德語。備考建議：用英語新聞文本練習語篇分析，核對 790 作答要求及當年跨考備註。"],["新聞與傳播","中國傳媒大學","055200 · 專碩","想做國際新聞、新媒體或傳播策劃，可從跨文化傳播實踐及國際新聞實務等方向切入。","方向 跨文化傳播實踐、國際新聞實務等","初試 101 政治、204 英語二","業務 334 新傳專業綜合能力、440 新傳專業基礎","準備 新聞寫作、傳播理論、媒體案例","中傳","2027 級兩年制；跨文化傳播實踐擬招 18 人（含推免 9 人）。備考可製作雙語新聞稿、採訪方案和媒體分析；作品不是統一硬性報考條件，按院系複試通知辦理。"],["廣告學","中國傳媒大學","0503Z2 · 學碩","適合對廣告效果、媒介產業、用戶行為感興趣者。計算廣告涉及數據與研究方法，英語本科應提前補足。","方向 計算廣告、媒介產業","初試 101 政治、201 英語一","業務 783 主題寫作、883 人文社科基礎","準備 廣告理論、媒介分析、基礎統計","中傳","2027 級三年制，擬招 14 人（含推免 7 人）。廣告學與品牌學在該年度分為不同專業代碼；不能把歷年廣告學研究方向直接當成當年招生方向。"],["品牌策劃與傳播","中國傳媒大學","學碩／專碩","偏品牌出海、策略、公關或營銷內容者，可比較品牌學與新聞與傳播的品牌傳播實務方向。","學碩 0503Z6 品牌學（3 年）","專碩 055200 品牌傳播實務（2 年）","考科 學碩 101／201／783／883；專碩 101／204／334／440","準備 競品分析、雙語品牌方案、效果指標","中傳","2027 級品牌學設品牌史論、品牌傳播、戰略品牌管理，擬招 30 人（含推免 15 人）；品牌傳播實務擬招 45 人（含推免 22 人）。品牌策劃是職業方向，不是統一的全國專業名稱。"],["數字營銷傳播","暨南大學","055200 · 2026 參考","適合希望將英語能力用於品牌內容、跨境營銷與社交媒體運營者；可用過往官方目錄做選校比較。","方向 數字營銷傳播、國際傳播","初試 101 政治、204 英語二","業務 334 新傳專業綜合能力、440 新傳專業基礎","複試 2026 年目錄：新聞傳播學實務綜合","暨大","本卡為 2026 級已公開歷史例子，不代表 2027 或 2028 級仍採同一方向、科目或名額。新年度必須重新核對；補充營銷案例、用戶洞察及數據分析練習。"],["外語院校的跨考路線","北京外國語大學","2027 · 選校比較","也可比較外國語言文學、新聞傳播學與新聞與傳播專碩，依研究興趣、職業規劃及初試科目決定。","學碩 外國語言文學、新聞傳播學","專碩 新聞與傳播","查詢 北外研究生招生管理平台","注意 具體方向、考科及跨考限制逐項核對","北外","2027 年招生章程確認上述學位授權類別，具體統考方向、初試代碼和名額須在校方招生管理平台查詢；本卡不將未逐項核實的方向或科目寫成確定要求。"]]]);
+const majorSources={
+  天師大:['https://yjsy.tjnu.edu.cn/info/1096/4082.htm','天津師範大學 2027 年專業目錄','https://yjsy.tjnu.edu.cn/info/1118/4080.htm'],
+  上師大:['https://gr.shnu.edu.cn/zsgl/zsmlgl/zsmlbzcx_ss_wz1.aspx?id=108055200','上海師範大學 2027 年新聞與傳播招生目錄','https://yjsc.shnu.edu.cn/17/9e/c17206a858014/page.htm'],
+  上電機:['https://yjs.sdju.edu.cn/2026/1004/c514a155256/page.htm','上海電機學院 2027 年專業目錄','https://yjs.sdju.edu.cn/2026/1004/c514a155255/page.htm']
+};
+groups.splice(1,0,['english-majors','英專考研','',[
+  ['英語筆譯','天津師範大學','055101 · 翻碩',
+   '喜歡查術語、改譯文，可以從熟悉的理科題材試起。把一頁科學玩具說明書譯成英文，請同學照著組裝，看看哪些地方還要改。',
+   '學費 每年 1.4 萬元，兩年共 2.8 萬元','初試 101 思想政治理論、211 翻譯碩士（英語）','專業 357 翻譯基礎（英語）、448 漢語寫作與百科知識','練習 另限時寫一篇中文說明文',
+   '天師大','外國語學院的英語筆譯不分研究方向。該校英語國家文學方向考二外日語或法語，英語筆譯沒有這一科，但要準備中文寫作和百科知識。簡章所列學費以報到日財務處公布的標準為準。'],
+  ['新聞與傳播','上海師範大學','055200 · 專碩',
+   '喜歡替產品想文案，可以看品牌與廣告傳播戰略方向。用同一套科學玩具，分別寫給家長和學生，說明兩版文案為何不同。',
+   '學費 每年 3.5 萬元，兩年共 7 萬元','初試 101 思想政治理論、204 英語（二）','專業 334 新聞與傳播專業綜合能力、440 新聞與傳播專業基礎','複試 英語口試及面試',
+   '上師大','影視傳媒學院另設數字媒體廣告創意、數字媒體與智能視聽兩個方向，三個方向的初試科目相同。440 參考書包括《傳播學教程》和《廣告創意學》。'],
+  ['國際商務','上海電機學院','025400 · 專碩',
+   '想做外貿、海外銷售或跨境電商，可以試算一批科學玩具出口的運費、成本和毛利。再做一組經濟類綜合能力題，看看需要補多少數學。',
+   '學費 每年 4 萬元，兩年共 8 萬元','初試 101 思想政治理論、204 英語（二）','專業 396 經濟類綜合能力、810 經濟學基礎','練習 解釋匯率變動怎樣影響報價',
+   '上電機','商學院國際商務在這一屆不分研究方向。第四科為該校的 810 經濟學基礎，選教材時請核對科目代碼。其他院校的國際商務考科可能不同。']
+]]);
+const cityNotes=`<div class="ky-city">
+ <h3>專升本報考資格</h3>
+ <p>已取得國家承認的本科畢業學歷，或屬當屆本科畢業生且能在校方規定期限前取得畢業證，可按相應的本科條件核對資格。用專科學歷按同等學力報考，才需另查畢業滿兩年及校方學業要求。跨學科複試是否加試，由招生單位決定。<a href="https://hudong.moe.gov.cn/srcsite/A15/moe_778/s3261/202609/t20260923_1451734.html">教育部招生規定第 15、53 條 ↗</a></p>
+ <h3>天津、上海的實習與赴韓交通</h3>
+ <p><a href="https://www.tj.gov.cn/sy/tjxw/202610/t20261029_7644561.html">天津的跨境電商企業</a>有製造業出口案例，可查英文產品編輯、外貿助理等實習。想做品牌內容，可從<a href="https://www.shanghai.gov.cn/nw4411/20261203/e3db810b408745158faef5e08e4a9a1d.html">上海廣告業</a>找策劃、雙語文案崗位。各找五份近期招聘，對比工作內容、作品要求及通勤時間。</p>
+ <p>去韓國首爾，可查大韓航空的<a href="https://www.koreanair.com/flights/zh/flights-from-tianjin-to-seoul">天津濱海（TSN）至仁川</a>及<a href="https://www.koreanair.com/flights/sc-cn/flights-from-shanghai-to-seoul">上海浦東（PVG）至仁川</a>。選同一組往返日期，查直飛班次、行李額及兩地機場接駁費。假設每趟省 300 元，一年飛兩次可省 600 元。若每月多付 200 元租金，住十個月就要多付 2,000 元。</p>
+ </div>`;
 const support={
+ 'english-majors':'英語師範生想做翻譯、品牌策劃或外貿，可以拿同一套科學玩具試試下面三種工作。翻碩也考中文寫作，單憑英語成績很難判斷哪個專業更好考。下列為 2027 級全日制兩年制例子，學費以人民幣計。該屆報名已截止，下一屆請查新目錄。核對於 2026 年 12 月 20 日。',
  "english-cross":"英語本科可比較語言研究、新聞傳播、廣告及品牌策劃四條路線。以下院校例子標明招生年份；2027 級報名已截止，準備 2028 級或以後須重查當年目錄。初試科目以招生單位公告為準，複試另核跨考限制、加試及材料要求。",
  choice:'OTC 可協助製作院校對照表，並列近年複試分數線、統考名額和考試科目，標出跨考限制。',
  exam:'帶上最近一次限時練習的答卷和各科用時，與導師按失分原因編排每週複習任務和下次測驗。',
@@ -37,29 +64,29 @@ const support={
 };
 const card=([name,tag,badge,desc,...data])=>{
  const [ref,more]=data.splice(4);
- const [url,source]=({"中傳":["https://yz.cuc.edu.cn/2026/0930/c8549a274497/page.htm","中國傳媒大學 2027 年碩士招生專業目錄"],"暨大":["https://yz.jnu.edu.cn/2026nssyjszszyml/list.psp","暨南大學 2026 年碩士招生專業目錄"],"北外":["https://graduate.bfsu.edu.cn/info/1048/4586.htm","北京外國語大學 2027 年碩士招生章程"],民大:[muc,'中央民族大學新聞與傳播學院 2026 年複試方案'],公告:[notice,'研招網 2027 年統考公告'],目錄:['https://yz.chsi.com.cn/zsml/','研招網碩士專業目錄']})[ref]||[rule,'教育部 2027 年碩士招生管理規定第 '+ref+' 條'];
+ const [url,source,fees]=majorSources[ref]||({"中傳":["https://yz.cuc.edu.cn/2026/0930/c8549a274497/page.htm","中國傳媒大學 2027 年碩士招生專業目錄"],"暨大":["https://yz.jnu.edu.cn/2026nssyjszszyml/list.psp","暨南大學 2026 年碩士招生專業目錄"],"北外":["https://graduate.bfsu.edu.cn/info/1048/4586.htm","北京外國語大學 2027 年碩士招生章程"],民大:[muc,'中央民族大學新聞與傳播學院 2026 年複試方案'],公告:[notice,'研招網 2027 年統考公告'],目錄:['https://yz.chsi.com.cn/zsml/','研招網碩士專業目錄']})[ref]||[rule,'教育部 2027 年碩士招生管理規定第 '+ref+' 條'];
  const facts='<dl>'+data.map(line=>{const i=line.indexOf(' ');return '<div><dt>'+line.slice(0,i)+'</dt><dd>'+line.slice(i+1)+'</dd></div>'}).join('')+'</dl>';
  return `<article class="cd-card"><div class="ky-meta"><span>${tag}</span><b>${badge}</b></div><h3>${name}</h3><p>${desc}</p>${facts}
- <template class="cd-more"><h2 id="ky-title">${name}</h2><p>${desc}</p>${facts}<h3>官方資料中文摘要</h3><p>${more}</p><a target="_blank" rel="noopener" href="${url}">${source} ↗</a><p>核對日期　${["中傳","暨大","北外"].includes(ref)?"2026 年 12 月 15 日":"2026 年 12 月 13 日"}</p></template>
+ <template class="cd-more"><h2 id="ky-title">${name}</h2><p>${desc}</p>${facts}<h3>官方資料中文摘要</h3><p>${more}</p><a target="_blank" rel="noopener" href="${url}">${source} ↗</a>${fees?` · <a target="_blank" rel="noopener" href="${fees}">校方學費標準 ↗</a>`:""}<p>核對日期　${fees?"2026 年 12 月 20 日":["中傳","暨大","北外"].includes(ref)?"2026 年 12 月 15 日":"2026 年 12 月 13 日"}</p></template>
  <div class="cd-btns"><a href="${url}" target="_blank" rel="noopener" aria-label="${name}官方說明">官方說明</a><button class="cdx-btn" type="button" aria-label="${name}詳情" aria-haspopup="dialog">詳情</button></div></article>`;
 };
 module.exports=()=>{
  const body=`<main id="ky"><section class="page-hero services-hero"><div class="ky-in"><div>海外督導 OTC · 升學輔導<h1>內地考研</h1><p>全國碩士研究生招生考試</p><div>2027 級初試 · 2026 年 12 月 19 至 20 日</div><div class="actions"><a href="#ask" class="btn-primary">立即諮詢</a><a class="btn-back" href="/zh/services/">返回上級</a><a href="/zh/site-directory/">全站目錄</a></div></div>
  <nav aria-label="考研分類">${groups.map(([id,label,note,cards])=>`<a href="#${id}"><span>${label}</span>${cards.length} 項</a>`).join('')}</nav></div></section>
  <div class="ky-inner"><div class="ky-tools"><label>查找項目 <input type="search" placeholder="英語、廣告、跨考…" aria-label="查找項目"></label><output aria-live="polite">${groups.reduce((n,g)=>n+g[3].length,0)} 項</output><a href="https://yz.chsi.com.cn/kyzx/jybzc/202609/20260924/2293971512.html">2027 級統考日程 ↗</a></div>
- ${groups.map(([id,label,note,cards])=>`<section id="${id}" class="ky-group"><h2>${label}</h2><p class="ky-help">${support[id]}</p><div class="ky-grid">${cards.map(card).join('')}</div></section>`).join('')}
+ ${groups.map(([id,label,note,cards])=>`<section id="${id}" class="ky-group"><h2>${label}</h2><p class="ky-help">${support[id]}</p><div class="ky-grid">${cards.map(card).join('')}</div>${id==='english-majors'?cityNotes:''}</section>`).join('')}
  <aside id="case"><h2>跨考實例</h2><h3>廣播電視編導跨考新聞與傳播，沒有比賽證書怎麼辦？</h3>
  <p>先看報考專業的複試細則。以<a href="${muc}">中央民族大學 2026 年方案</a>為例，新聞與傳播列明要準備個人簡歷和外文演講稿，沒有把比賽獲獎列作這項考核的條件。同一學院要求講解代表作的是戲劇與影視專業。</p>
  <p>做過校園採訪的同學，可以選一段訪問，說明為何選這位受訪者、怎樣核實說法，以及剪輯時刪掉了哪段材料。團隊作品列明自己的職責。是否提交影片，按報考當年的院系通知辦理。</p></aside>
  <section id="ask"><h2>考研諮詢</h2><p>請提供報考年份、學歷、本科或專科專業、目標院校及專業代碼。未定校可先提供意向城市、學科和每週可用的備考時間。已出分的考生請附各科成績。</p>
  <p>需要比較院校、制定分科計劃、修改複試簡歷或練習面試，可單項詢價。委託前先確認服務內容、輔導形式、師資時段及費用，付款前請簽回<a href="/zh/confidentiality/">資料保密承諾</a>。</p>
- <a class="ky-contact" href="mailto:office@overseasuk.com?subject=內地考研諮詢">電郵諮詢</a> <a class="ky-contact" href="https://wa.me/447947991572?text=內地考研諮詢">WhatsApp</a> <small>資料核對日期　2026 年 12 月 13 日</small></section></div><dialog aria-labelledby="ky-title"><div></div><form method="dialog"><button>關閉</button></form></dialog></main>
+ <a class="ky-contact" href="mailto:office@overseasuk.com?subject=內地考研諮詢">電郵諮詢</a> <a class="ky-contact" href="https://wa.me/447947991572?text=內地考研諮詢">WhatsApp</a> <small>各項核對日期見詳情</small></section></div><dialog aria-labelledby="ky-title"><div></div><form method="dialog"><button>關閉</button></form></dialog></main>
  <script>(()=>{const root=document.querySelector('#ky'),input=root.querySelector('input');
  const back=root.querySelector('.btn-back');if(back)back.textContent='返回上級';
  const modal=root.querySelector('dialog');
  root.querySelectorAll('.cdx-btn').forEach(b=>b.onclick=()=>{modal.firstElementChild.replaceChildren(b.closest('article').querySelector('template').content.cloneNode(true));modal.showModal()});
- const filter=()=>{let n=0;const q=input.value.trim().replaceAll('简历','簡歷').replaceAll('管理联考','管理聯考').replaceAll('学费','學費').replaceAll('专硕','專碩').replaceAll('分数线','分數線').replaceAll('简历','簡歷').replaceAll('跨专业','跨考').replaceAll('调剂','調劑').replaceAll('复试','複試').replaceAll('初试','初試').replaceAll('报名','報名').replaceAll('择校','擇校').replaceAll('面试','面試').replaceAll('专科','專科').replaceAll('新闻','新聞').replaceAll('英语','英語').replaceAll('语言','語言').replaceAll('传播','傳播').replaceAll('广告','廣告').replaceAll('品牌策划','品牌策劃').replaceAll('营销','營銷');
- root.querySelectorAll('.ky-group').forEach(g=>{let count=0;g.querySelectorAll('article').forEach(c=>{c.hidden=!(g.querySelector('h2').textContent+c.textContent+c.querySelector('template').content.textContent).includes(q);if(!c.hidden)count++});g.hidden=!count;n+=count});root.querySelector('output').textContent=n?n+' 項':'沒有相符項目，請換個關鍵詞'};
+ const filter=()=>{let n=0;const q=input.value.trim().replaceAll('简历','簡歷').replaceAll('管理联考','管理聯考').replaceAll('学费','學費').replaceAll('专硕','專碩').replaceAll('分数线','分數線').replaceAll('跨专业','跨考').replaceAll('调剂','調劑').replaceAll('复试','複試').replaceAll('初试','初試').replaceAll('报名','報名').replaceAll('择校','擇校').replaceAll('面试','面試').replaceAll('专科','專科').replaceAll('新闻','新聞').replaceAll('英语','英語').replaceAll('语言','語言').replaceAll('传播','傳播').replaceAll('广告','廣告').replaceAll('品牌策划','品牌策劃').replaceAll('营销','營銷').replaceAll('英专','英專').replaceAll('笔译','筆譯').replaceAll('翻硕','翻碩').replaceAll('翻译','翻譯').replaceAll('专升本','專升本').replaceAll('国际商务','國際商務').replaceAll('韩国','韓國').replaceAll('师范','師範').replaceAll('电机','電機');
+ root.querySelectorAll('.ky-group').forEach(g=>{let count=0;g.querySelectorAll('article').forEach(c=>{c.hidden=!(g.querySelector('h2').textContent+(g.id==='english-majors'?'專升本 韓國 首爾 仁川 赴韓交通':'')+c.textContent+c.querySelector('template').content.textContent).includes(q);if(!c.hidden)count++});g.hidden=!count;n+=count});root.querySelector('output').textContent=n?n+' 項':'沒有相符項目，請換個關鍵詞'};
  input.oninput=filter;root.querySelectorAll('nav a').forEach(a=>a.onclick=()=>{input.value='';filter()})})();</script>`;
  return pageShell({title:a.titleZh,description:a.summaryZh,current:'services',lang:'zh-Hant',locale:'zh',bodyClass:'ky-page',path:a.path,image:a.shareImageZh,imageWidth:1200,imageHeight:600,imageAlt:a.name,body}).replace('</head>','<style>'+require('fs').readFileSync(__dirname+'/mainland-kaoyan.css','utf8')+'</style></head>');
 };

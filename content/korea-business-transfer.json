@@ -1,0 +1,43 @@
+{
+  "path": "/zh/countries/south-korea/business-transfer/",
+  "titleZh": "韓國經營學插班｜中央大學首爾與漢陽大學 ERICA 安山｜海外督導 OTC",
+  "summaryZh": "比較中央大學首爾校區和漢陽大學 ERICA 安山校區的本科經營學。從插班年級、抵免學分、先修課和企業專題選校，附學分試算與給系辦的韓文問句。",
+  "shareImageZh": "/assets/social/korea-business-transfer-share-20261220.png",
+  "socialImageVersion": "v=20261220-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "checked": "2026-12-20",
+  "heading":"韓國經營學插班",
+  "cards": [
+    {
+      "campus":"首爾 · 銅雀區",
+      "area":"消費者研究",
+      "school":"中央大學｜經營學部",
+      "en":"Chung-Ang University · Seoul",
+      "intro":"想做品牌企劃或市場調查，可從經營學部的行銷課程入手。先學行銷基礎，再選消費者行為、行銷調查，最後用企業案例練習擬定策略。",
+      "check":"曾修過市場營銷學，帶上原校課綱，問系辦能否抵行銷基礎，以及何時能選進階課。",
+      "detail":"中央大學 2027 年 3 月第二輪外國生簡章列出首爾校區經營經濟學院的經營學部（經營學），有二、三年級插班。本人及父母須符合外國籍規定。以正規四年制大學為例，插大二和大三分別要求修畢或預計修畢至少 2 和 4 學期，正規專科畢業或應屆畢業者另有相應資格。TOPIK 4 級為升讀本科的認可證明之一。若收到預錄取，請先查明補足語言要求和重新申請的期限。",
+      "source":"中央大學國際處 2027 春季第二輪簡章第 8、9、19 頁及經營學部課程說明",
+      "url":"https://biz.cau.ac.kr/2016/sub02/sub02_02.php",
+      "links":[["外國生招生簡章","https://oia.cau.ac.kr/cauoie/under/recruitment-guidelines.do?articleNo=51303&attachNo=63330&mode=download#page=16"],["經營學部畢業要求","https://biz.cau.ac.kr/2016/sub02/sub02_03.php"]]
+    },
+    {
+      "campus":"京畿道 · 安山市",
+      "area":"企業專題",
+      "school":"漢陽大學 ERICA｜經營學部",
+      "en":"Hanyang University · ERICA",
+      "intro":"喜歡分析數據、分組解決企業問題，可看 ERICA 的產學合作課（IC-PBL）及專題設計。經營學部曾列出商業分析程式設計與行銷分析。",
+      "check":"想帶著專題作品找工作，先問插班生能否選到目標課、用哪種語言報告，以及成果能否公開。",
+      "detail":"漢陽大學 ERICA 國際處的經商學院介紹列出與企業合作的小組課程及學生自訂題目的專題設計。2025 年院系手冊的三年級經營學課程包括商業分析程式設計和經營專題設計。這些是課程例子，實際開課、授課語言與名額由該學期課表決定。企業參與課堂不等於有薪實習或錄用。",
+      "source":"漢陽大學 ERICA 國際處經商學院介紹、經營學部手冊及教務處插班生規則",
+      "url":"https://studyerica.hanyang.ac.kr/s2/s2_1_1_list.php?ca1=60",
+      "links":[["經營學部課程例子","https://goerica.hanyang.ac.kr/upload/GUIDES/2025/2025_%EA%B2%BD%EC%83%81%EB%8C%80%ED%95%99.pdf#page=3"],["2027 春季外國生簡章（中文版）","https://studyerica.hanyang.ac.kr/bbs/board.php?bo_table=s2_3_1&wr_id=21"],["插班生畢業要求","https://ehaksa.hanyang.ac.kr/g-transfer"]]
+    }
+  ],
+  "questions": [
+    ["插班年級","外國生插班可入讀哪個年級？何時能知道專業與選修各抵多少學分？","외국인 편입생은 몇 학년으로 입학할 수 있나요? 전공과 일반선택으로 각각 몇 학점이 인정되는지 언제 확인할 수 있나요?"],
+    ["先修課程","要補哪些必修或先修課？有沒有一年只開一次的課？","편입 후 추가로 이수해야 하는 필수 과목이나 선수 과목이 있나요? 1년에 한 번만 개설되는 과목이 있나요?"],
+    ["畢業時間","按我的修課紀錄，最早哪一學期能畢業？另有語言或考試要求嗎？","제 이수 내역을 기준으로 가장 빨리 졸업할 수 있는 학기는 언제인가요? 별도의 어학 요건이나 졸업시험이 있나요?"]
+  ]
+}

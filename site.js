@@ -57,7 +57,7 @@ function nav(current = "", locale = "en", pagePath = "/") {
       <nav class="nav">
         <a class="brand" href="${isZh ? "/" : "/en/"}">
           <span class="brand-mark"><span></span></span>
-          <span>${isZh ? "海外督導 OTC" : SHORT_BRAND_NAME}<small>${isZh ? "留學申請 · 專業陪跑 · 雙語學習" : "Overseas Publishing House"}</small></span>
+          <span>${isZh ? "海外督導 OTC" : SHORT_BRAND_NAME}<small>${isZh ? "留學申請 · 專業代辦 · 雙語學習" : "Overseas Publishing House"}</small></span>
         </a>
         <div class="nav-links">
           ${isZh ? `
