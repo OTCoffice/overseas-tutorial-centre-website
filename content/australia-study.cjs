@@ -3,9 +3,9 @@ const { renderCardDirectory } = require('./card-directory.cjs');
 const { apcss, rulecss } = require("./card-page-styles.cjs");
 const a = require('./australia-study.json');
 module.exports = () => {
-  let html = require('./professional-service-page.cjs')(a);
+  let html = require('./professional-service-page.cjs')(a).replace('留學申請 · 專業陪跑', '留學申請 · 專業代辦');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['大學','銜接課程','DSE入學','簽證費用','畢業工作','OTC服務','常見問題'].map(t => ({ id: t, label: t }));
+  const tabs = ['七月迎新', '大學','銜接課程','DSE入學','簽證費用','畢業工作','OTC服務','常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
@@ -19,5 +19,5 @@ module.exports = () => {
   const intro = `<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`;
   const css = `<style>html body .cd .cd-search{width:220px;max-width:100%;flex:0 1 220px;height:30px;padding:4px 8px;font-size:12px}html body .cd .cd-search::placeholder{font-size:12px}@media(max-width:600px){html body .cd .cd-search{width:220px;flex:0 1 220px}html body .cd .cd-search:focus{font-size:16px}}.cd .cd-fee-table{overflow-x:auto}.cd .cd-fee-table .btn{white-space:nowrap!important;padding:8px;min-width:3.5em}.cd .cd-fee-table caption{text-align:left;font-weight:700;margin-bottom:8px}.cd .cd-fee-table td:nth-child(2),.cd .cd-fee-table td:last-child{white-space:nowrap}</style>`;
   const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
-  return refineHero((html.slice(0, start) + intro + dir + html.slice(end)).replace("</head>", css + graybar + apcss + rulecss + "</head>"), a.path);
+  return refineHero((html.slice(0, start) + intro + dir + html.slice(end)).replace("</head>", css + graybar + require("./study-choice-style.cjs") + apcss + rulecss + "</head>"), a.path);
 };

@@ -2,7 +2,7 @@
  "slug": "australia-study",
  "name": "澳洲留學",
  "sub": "留學總覽｜大學・預科文憑・DSE 入學・簽證與畢業工簽",
- "summary": "澳洲留學總覽：16 所大學、預科與文憑銜接、HKDSE 入學、學生簽證費用與資金、2027 招生總額及 485 畢業工簽；大多數合適大學課程免費代辦。",
+ "summary": "比較 16 所澳洲大學、預科文憑、DSE 入學和學生簽證要求。2027 年七月迎新及跨文化交友可比較 Study Melbourne、Monash 和 UTS。",
  "audience": "考慮到澳洲讀本科、預科、文憑或碩士的學生及家長，包括 HKDSE 考生。",
  "items": [
   [
@@ -43,10 +43,64 @@
  "socialImageVersion": "v=20261202-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "socialImageSource": "share-only",
- "intro": "澳洲留學可以直入本科，也可以先讀預科或文憑再升學。本頁按階段整理：16 所大學、預科及文憑銜接、HKDSE 入學與英語、學生簽證費用，以及畢業後的 485 工簽。點頁籤篩選，或搜尋城市、專業。核對日期 2026-12-02。",
+ "intro": "先確認課程接受哪個入學月份，再比較學費、校區和住宿。想在年中入學後認識不同文化背景的同學，可查看「七月迎新」。活動及校曆於 2026 年 12 月 20 日核對。",
  "cards": [
+  [
+   "七月迎新",
+   "墨爾本跨校活動",
+   "維多利亞州 · 墨爾本",
+   "<p>希望認識不同學校、文化背景的朋友，可先看維州。住在維州的國際學生可到墨爾本市中心的 Study Melbourne Hub，參加免費交流活動。</p><p>選一項能定期參加的活動，再配合同一個校內社團，比只參加一次迎新更容易跟同學熟絡。</p>",
+   {
+    "id": "july-friends",
+    "chips": [
+     "Study Melbourne Hub",
+     "跨校交友"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studymelbourne.vic.gov.au/living-here/social-life/groups-and-communities/study-melbourne-programs-and-events"
+    },
+    "more": "<p class=\"cd-src\">中文摘要 · 維州政府 Study Melbourne · 2026-12-20 核對</p><p>維州政府的活動包括社交、技能學習和職涯交流。可在<a href=\"https://studymelbourne.vic.gov.au/events\" target=\"_blank\" rel=\"noopener noreferrer\">活動日曆</a>按日期查地點及報名要求，無須把選擇限於自己學校。</p><p>2027 年 7 月場次、名額及參加條件以當期公告為準，活動不保證特定國籍比例。</p>"
+   }
+  ],
+  [
+   "七月迎新",
+   "每週見面的英語小組",
+   "維多利亞州 · 蒙納士大學",
+   "<p>Monash 全校學生均可參加。Culture 和 Friendship 系列由同學帶領，每節 1 小時，適合想練口語、又希望有固定話題的人。</p><p>第二學期列出 Clayton、Caulfield、Peninsula 校區和線上組別，選校前先看通勤時間。</p>",
+   {
+    "id": "monash-chat",
+    "chips": [
+     "Monash Let’s Chat",
+     "每期 8 週"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.monash.edu/english-connect/lets-chat"
+    },
+    "more": "<p class=\"cd-src\">中文摘要 · Monash English Connect 及校曆 · 2026-12-20 核對</p><p>活動由教學第一週開始，每週有多個時段。Culture 討論文化差異，Friendship 練習開展對話和維持友誼。</p><p><a href=\"https://www.monash.edu/students/admin/dates/summary-dates\" target=\"_blank\" rel=\"noopener noreferrer\">Monash 2027 校曆</a>列年中迎新為 7 月 19 至 23 日，主要教學期 7 月 26 日開始。校曆不等於所有課程都招收七月新生，活動時段也須另查。</p>"
+   }
+  ],
+  [
+   "七月迎新",
+   "有學長姐帶領的咖啡聚會",
+   "新南威爾斯州 · 悉尼科技大學",
+   "<p>想認識其他學院的朋友，又不習慣主動搭話，可考慮悉尼 UTS。秋季和春季學期首五週，學長姐會在咖啡聚會協助新生彼此認識。</p><p>限 UTS 新生參加。2027 年主校曆列春季迎新為 7 月 19 至 23 日，7 月 26 日開課。</p>",
+   {
+    "id": "uts-cafe",
+    "chips": [
+     "UTS Peer Network Café",
+     "開學首 5 週"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uts.edu.au/for-students/current-students/support/campus-life/ways-meet-people"
+    },
+    "more": "<p class=\"cd-src\">中文摘要 · UTS Peer Network Café 及校曆 · 2026-12-20 核對</p><p>Peer Networkers 是至少完成一學期的 UTS 在校生。新生可以在聚會練習英語或詢問校園生活，並按當期安排到場簽到。</p><p>見<a href=\"https://www.uts.edu.au/for-students/current-students/managing-your-course/important-dates/academic-year-dates/2027-academic-year-dates\" target=\"_blank\" rel=\"noopener noreferrer\">UTS 2027 校曆</a>的主校曆。特定學院有獨立校曆，請另查課程入學月份及當期聚會場次。</p>"
+   }
+  ],
   [
    "大學",
    "墨大",
@@ -505,7 +559,11 @@
      "轉校",
      "轉專業"
     ],
-    "primary": {"label": "官方說明", "href": "https://www.education.gov.au/download/20733/extension-overseas-student-transfer-restriction-period-12-months-students/45974/document/pdf"}, "secondary": {
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.education.gov.au/download/20733/extension-overseas-student-transfer-restriction-period-12-months-students/45974/document/pdf"
+    },
+    "secondary": {
      "label": "查看頁面",
      "href": "/zh/services/australia-transfer-release-support/"
     }
@@ -667,9 +725,9 @@
   ],
   [
    "OTC服務",
-   "免費代辦",
+   "專業代辦",
    "服務費用",
-   "<p>大多數合適的澳洲大學課程可免費代辦，逐校確認合作及服務範圍；不適用的課程先報價後服務。申請費（如院校收取）、簽證費、海外學生醫保、學費、翻譯公證等第三方費用按實際自付。</p>",
+   "<p>專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。已核實合作院校的適用課程免代辦費。 學費、院校申請費、簽證費和醫療保險等第三方費用另計。</p>",
    {
     "chips": [
      "先確認後服務"
@@ -678,7 +736,8 @@
      "label": "收費標準",
      "href": "/zh/application-fees/"
     },
-    "id": "topic-7"
+    "id": "topic-7",
+    "more": "<p>委託前先按學校、課程及申請渠道確認合作範圍，再書面列明服務和另付費用。</p>"
    }
   ],
   [
@@ -720,11 +779,16 @@
   ],
   [
    "常見問題",
-   "識唔到人",
+   "跨校交友",
    "問答",
-   "<p>參加迎新週、學會（society）及宿舍活動最易識朋友；揀主修本地生比例較高的課程，英語環境也更多。</p>",
+   "<p>在墨爾本讀書，校內活動和跨校聚會可同時參加。想持續認識同一批人，可留意每週都有聚會的社團。</p>",
    {
-    "chips": []
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://studymelbourne.vic.gov.au/living-here/social-life/groups-and-communities/study-melbourne-programs-and-events"
+    },
+    "more": "<p class=\"cd-src\">中文摘要 · 維州政府 Study Melbourne · 2026-12-20 核對</p><p>維州政府的活動包括社交、技能學習和職涯交流。可在<a href=\"https://studymelbourne.vic.gov.au/events\" target=\"_blank\" rel=\"noopener noreferrer\">活動日曆</a>按日期查地點及報名要求，無須把選擇限於自己學校。</p><p>2027 年 7 月場次、名額及參加條件以當期公告為準，活動不保證特定國籍比例。</p>"
    }
   ],
   [
@@ -763,5 +827,5 @@
    }
   ]
  ],
- "summaryZh": "澳洲留學總覽：16 所大學、預科與文憑銜接、HKDSE 入學、學生簽證費用與資金、2027 招生總額及 485 畢業工簽；大多數合適大學課程免費代辦。"
+ "summaryZh": "比較 16 所澳洲大學、預科文憑、DSE 入學和學生簽證要求。2027 年七月迎新及跨文化交友可比較 Study Melbourne、Monash 和 UTS。"
 }

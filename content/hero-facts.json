@@ -863,30 +863,11 @@
   }
  ],
  "/zh/services/australia-study": [
-   {
-     "label": "入學定位",
-     "value": "直入或預科文憑",
-     "note": "",
-     "tab": "大學"
-   },
-   {
-     "label": "科目背景",
-     "value": "按課程核對要求",
-     "note": "",
-     "tab": "DSE入學"
-   },
-   {
-     "label": "預算安排",
-     "value": "學費生活費分開算",
-     "note": "",
-     "tab": "簽證費用"
-   },
-   {
-     "label": "畢業規劃",
-     "value": "工簽資格另行核對",
-     "note": "",
-     "tab": "畢業工作"
-   }
+  {"tab":"七月迎新","value":"七月迎新","count":"3 項","note":"墨爾本與悉尼"},
+  {"tab":"大學","value":"大學","count":"16 項","note":"直入或預科文憑"},
+  {"tab":"DSE入學","value":"DSE入學","count":"4 項","note":"按課程核對要求"},
+  {"tab":"簽證費用","value":"簽證費用","count":"5 項","note":"學費生活費分開算"},
+  {"tab":"畢業工作","value":"畢業工作","count":"4 項","note":"工簽資格另行核對"}
  ],
  "/zh/services/business-transfer": [
   {
@@ -942,6 +923,7 @@
  ],
  "/zh/services/english-cv-interview-support": [{"label": "定位規劃", "value": "3 項", "href": "#group-0", "note": ""}, {"label": "申請材料", "value": "6 項", "href": "#group-1", "note": ""}, {"label": "測評面試", "value": "6 項", "href": "#group-2", "note": ""}, {"label": "實習準備", "value": "3 項", "href": "#group-3", "note": ""}, {"label": "求職管理", "value": "3 項", "href": "#group-4", "note": ""}, {"label": "入職轉職", "value": "3 項", "href": "#group-5", "note": ""}, {"label": "行業方向", "value": "12 項", "href": "#group-6", "note": ""}],
  "/zh/services/france-business-schools": [
+  {"tab":"預算與兼職","value":"預算與兼職","count":"3 項","note":"兼職、租金與訂金"},
   {
    "tab": "路線總覽",
    "value": "路線總覽",
@@ -988,7 +970,7 @@
    "tab": "服務內容",
    "value": "服務內容",
    "count": "2 項",
-   "note": "免費初評、¥2,800"
+   "note": "選校初評與專業代辦"
   },
   {
    "tab": "常見問題",

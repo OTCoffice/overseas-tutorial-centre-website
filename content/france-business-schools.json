@@ -3,8 +3,8 @@
  "path": "/zh/services/france-business-schools/",
  "name": "法國高商留學",
  "sub": "管理碩士・FT 排名・學費與語言要求",
- "summary": "法國高商管理碩士選校：HEC、ESCP、ESSEC、emlyon、SKEMA、EDHEC、IÉSEG、Audencia、NEOMA、GEM、KEDGE、MBS、TBS、Rennes 共 14 所，附 FT 2026 排名、學費、雅思及 GMAT 要求、申請輪次與留法居留。",
- "summaryZh": "法國高商管理碩士選校：HEC、ESCP、ESSEC、emlyon、SKEMA、EDHEC、IÉSEG、Audencia、NEOMA、GEM、KEDGE、MBS、TBS、Rennes 共 14 所，附 FT 2026 排名、學費、雅思及 GMAT 要求、申請輪次與留法居留。",
+ "summary": "比較 14 所法國高商管理碩士的學費、語言及申請要求。另列法語零基礎兼職、NEOMA 魯昂生活費試算與 emlyon 留位費。",
+ "summaryZh": "比較 14 所法國高商管理碩士的學費、語言及申請要求。另列法語零基礎兼職、NEOMA 魯昂生活費試算與 emlyon 留位費。",
  "audience": "想讀法國高商管理碩士（MiM／Grande École）的本科生及在職者，包括台灣、香港及大陸學生。",
  "items": [
   [
@@ -35,12 +35,66 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-14",
- "feeScope": "選校初評免費。有佣金院校免代辦費；無佣金院校 ¥2,800 五所（可付等值新台幣或港幣），含文書、翻譯、推薦信。OTC 不保證錄取或獎學金。",
+ "updated": "2026-12-20",
+ "feeScope": "選校初評免費。專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。已核實合作院校的適用課程免代辦費。",
  "thirdPartyCosts": "申請費、測驗費、Campus France 及簽證費、學費、生活費由本人支付。",
  "outcomes": "錄取、獎學金由院校決定；簽證及居留由法國當局審批，OTC 不作保證。",
- "intro": "法國高商的管理碩士（Master in Management，即 Grande École 課程）英語授課、不用會法語，多為兩年並附實習，畢業後可申請留法求職居留。商學院不參加 QS 綜合排名，本頁右上角改用英國金融時報（FT）2026 年管理碩士排名。學費差距很大：IÉSEG、KEDGE 一年一萬多歐，EDHEC 非歐盟兩年 €51,250。只有第三方數字時已註明，核對日期 2026-12-14。",
+ "intro": "法國高商的管理碩士（MiM）多為兩年，英語授課及實習安排因校而異。比較費用時，請分清每年或全程收費，另計實際住宿月數。院校卡列 FT 2026 管理碩士排名，預算與兼職資料於 2026 年 12 月 20 日核對。",
  "cards": [
+  [
+   "預算與兼職",
+   "零法語能靠兼職生活嗎？",
+   "法國 · 學生工作",
+   "<p>全英授課的課程，校外工作仍可能要用法語。可先找英語托育、校內學生服務職缺。懂日常法語，才有更多零售及餐飲選擇。</p><p>先扣除家庭預備金，再看可用款項能否支付學費、房租和日常開支。若每月都得靠未落實的排班才夠付租金，建議先問能否延期入學。</p>",
+   {
+    "id": "student-budget",
+    "chips": [
+     "法語零基礎",
+     "收入先按 €0"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.france-visas.gouv.fr/en/etudiant"
+    },
+    "more": "<p class=\"cd-src\">中文摘要 · France-Visas、SKEMA · 2026-12-20 核對</p><p>France-Visas 提醒，兼職只宜補貼開支。持適用學生居留的一般非歐盟學生每年受僱上限為 964 小時，阿爾及利亞籍另有規定。實際工時取決於聘用和課表。</p><p><a href=\"https://skema-experience.skema-bs.fr/en/news/work-student-visa-france\" target=\"_blank\" rel=\"noopener noreferrer\">SKEMA 學生求職指南</a> 建議留意校內公告和 CROUS 的 Jobaviz，逐份職缺查語言要求。申請學生居留另按<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2231\" target=\"_blank\" rel=\"noopener noreferrer\">法國政府財力規定</a>核對，簽證門檻與實際支出要分開計算。</p>"
+   }
+  ],
+  [
+   "預算與兼職",
+   "魯昂讀 15 個月要預多少？",
+   "NEOMA · 供應鏈管理碩士",
+   "<p>NEOMA 的一年制課程共 15 個月。假設全程在魯昂私人租屋，每月 €520，房租合計 €7,800。</p><p><b>學費 €19,000 ＋行政費 €500 ＋房租 €7,800 ＝ €27,300。</b> 只預 12 個月房租會少算 €1,560。</p><p>另計申請費 €100、餐飲、交通、保險、簽證和機票，並預留租屋押金。</p>",
+   {
+    "id": "rouen-rent",
+    "chips": [
+     "2027 年 9 月",
+     "MSc Supply Chain Management"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://neoma-bs.com/programmes/msc-supply-chain-management/programme"
+    },
+    "more": "<p class=\"cd-src\">中文摘要 · NEOMA 課程、招生及住宿指南 · 2026-12-20 核對</p><p>試算採用<a href=\"https://neoma-bs.com/sites/default/files/uploaded_files/housing_guide_studapart_-_neoma_business_school_-_2026.pdf#page=14\" target=\"_blank\" rel=\"noopener noreferrer\">NEOMA 2026 住宿指南第 14 頁</a>列出的私人房東平均月租，未扣住房補助。同一份指南列蘭斯 €510、巴黎市中心 €980。實習地點、租約和實際房源會改變支出。</p><p><a href=\"https://neoma-bs.com/programmes/msc-supply-chain-management/admissions\" target=\"_blank\" rel=\"noopener noreferrer\">申請條件及費用</a>另列申請費。此處只計一年制 MSc，兩年制須另計第一年學費和生活費。</p>"
+   }
+  ],
+  [
+   "預算與兼職",
+   "何時要交不可退的訂金？",
+   "里昂商學院 · 管理碩士",
+   "<p>里昂商學院管理碩士每年學雜費 €22,600。確認入讀要繳 <b>€3,500 不可退學費訂金</b>。這是預繳學費，做預算時勿重複相加。</p><p>繳款前向學校書面確認獎學金公布日、付款期限，以及延期時能否保留名額和已繳款項。</p>",
+   {
+    "id": "lyon-deposit",
+    "chips": [
+     "emlyon MiM",
+     "2027／28 學年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://em-lyon.com/en/master-in-management"
+    },
+    "more": "<p class=\"cd-src\">中文摘要 · emlyon Master in Management · 2026-12-20 核對</p><p>校方列出的年度費用包括學費 €20,600、管理費 €1,500 和服務費 €500。以後學年可能調整。</p><p>校方要求在 10 個曆日內簽署入學表，並繳交不可退訂金。10 日指簽表期限，訂金付款日請按錄取通知核對。</p>"
+   }
+  ],
   [
    "路線總覽",
    "五步路線",
@@ -143,14 +197,14 @@
    "前二十名",
    "里昂商學",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">里昂商學院 <i>emlyon business school</i></span><span class=\"ap-qs\">FT 2026 第 12</span></p><p class=\"ap-en\">管理碩士 Master in Management – Grande Ecole</p><div class=\"ap-tags\"><span>全英授課</span><span>2–4 年</span><span>要管理測驗</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>里昂 Lyon</dd><dt>學費</dt><dd class=ap-fee>€22,000／年（2026–27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>三年制學士以上</dd><dt>語言</dt><dd class=ap-score>英語測驗必交（雅思、托福、TOEIC 或劍橋）</dd><dt>管理測驗</dt><dd>GMAT、GRE 或 TAGE MAGE 必交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>名校裡學費最親民，但 GMAT 一定要考。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">里昂商學院 <i>emlyon business school</i></span><span class=\"ap-qs\">FT 2026 第 12</span></p><p class=\"ap-en\">管理碩士 Master in Management – Grande Ecole</p><div class=\"ap-tags\"><span>全英授課</span><span>2–4 年</span><span>要管理測驗</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>里昂 Lyon</dd><dt>學費</dt><dd class=ap-fee>€22,600／年（含學雜費，2027–28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=ap-score>三年制學士以上</dd><dt>語言</dt><dd class=ap-score>英語測驗必交（雅思、托福、TOEIC 或劍橋）</dd><dt>管理測驗</dt><dd>GMAT、GRE 或 TAGE MAGE 必交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>管理測驗可選 GMAT、GRE 或 TAGE MAGE。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://em-lyon.com/en/master-in-management"
     },
-    "more": "<p>emlyon 管理碩士 2026–27 學費每年 €22,000，全英授課，入學要三或四年制學士；管理測驗（GMAT／GRE／TAGE MAGE）與英語測驗必交。</p><p class=\"cd-src\">來源：emlyon 官網；核對日期 2026-12-14。以官方最新公布為準。</p>"
+    "more": "<p class=\"cd-src\">中文摘要 · emlyon Master in Management · 2026-12-20 核對</p><p>校方列出的年度費用包括學費 €20,600、管理費 €1,500 和服務費 €500。以後學年可能調整。</p><p>校方要求在 10 個曆日內簽署入學表，並繳交不可退訂金。10 日指簽表期限，訂金付款日請按錄取通知核對。</p>"
    }
   ],
   [
@@ -353,16 +407,19 @@
   ],
   [
    "簽證居留",
-   "邊讀邊打",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">學生打工 <i>Student work</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">Work while studying</p><div class=\"ap-tags\"><span>每年上限</span><span>實習另計</span><span>要申報</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>打工</dt><dd class=ap-tbd>每年工時有上限</dd><dt>實習</dt><dd class=ap-yes>課程內實習另計</dd><dt>核對</dt><dd>以法國官方為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>實習是法國高商的強項，比打工更值錢。</p>",
+   "學生工時",
+   "法國",
+   "<p>持適用學生居留，一般受僱工作每年最多 964 小時。阿爾及利亞籍另有規定。實際排班可能少得多。</p>",
    {
-    "chips": [],
+    "id": "work-hours",
+    "chips": [
+     "一般非歐盟學生"
+    ],
     "primary": {
      "label": "官方說明",
-     "href": "https://www.service-public.fr/"
+     "href": "https://www.france-visas.gouv.fr/en/etudiant"
     },
-    "more": "<p>法國學生居留可在工時上限內打工，課程規定的實習另計；以法國公共服務網為準。</p><p class=\"cd-src\">來源：法國公共服務網；核對日期 2026-12-14。以官方最新公布為準。</p>"
+    "more": "<p class=\"cd-src\">中文摘要 · France-Visas · 2026-12-20 核對</p><p>France-Visas 說明一般上限相當於全職標準工時的六成，阿爾及利亞籍為五成。官方建議只將兼職收入作補貼。</p>"
    }
   ],
   [
@@ -397,14 +454,14 @@
    "服務內容",
    "申請代辦",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">申請費用 <i>Application service</i></span><span class=\"ap-v tbd\">逐校確認</span></p><p class=\"ap-en\">Application package</p><div class=\"ap-tags\"><span>佣金校免費</span><span>五所 ¥2,800</span><span>文書推薦</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>佣金院校</dt><dd class=ap-yes>免代辦費</dd><dt>無佣金院校</dt><dd class=ap-fee>¥2,800 五所（可付等值台幣）</dd><dt>含</dt><dd>文書、翻譯、推薦信</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>費用簽約前書面列明，逐校確認。</p>",
+   "<p>專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。已核實合作院校的適用課程免代辦費。</p>",
    {
     "chips": [],
     "primary": {
      "label": "查看專頁",
-     "href": "/zh/services/france-business-schools/"
+     "href": "/zh/application-fees/"
     },
-    "more": "<p>OTC 代辦費規則：有佣金院校免代辦費；無佣金院校 ¥2,800 五所，可付等值新台幣或港幣。</p><p class=\"cd-src\">來源：OTC；核對日期 2026-12-14。以官方最新公布為準。</p>"
+    "more": "<p>代辦前逐校確認合作渠道及課程。院校申請費、學費和簽證等第三方費用另計。</p>"
    }
   ],
   [
