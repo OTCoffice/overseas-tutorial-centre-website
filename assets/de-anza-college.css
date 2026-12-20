@@ -1,0 +1,64 @@
+/* De Anza College */
+html:root body.da-page:is(body,#otc-compact-layout) .services-hero h1{font:700 clamp(22px,2.3vw,29px)/1.28 "Noto Serif TC","Songti TC",serif!important}
+html:root body.da-page:is(body,#otc-compact-layout) .services-hero h1 span{font:inherit!important;font-family:Georgia,serif!important;white-space:nowrap!important}
+html:root body.da-page:is(body,#otc-compact-layout) .services-hero :is(h2,.eyebrow,.hero-sub,.actions .btn,.service-hero-panel:not(#hero-facts)>a,.service-hero-panel:not(#hero-facts) a strong,.service-hero-panel:not(#hero-facts) a span),
+html:root body.da-page:is(body,#otc-compact-layout) main.da-guide :is(p,small,label,dt,dd,nav,button,a){
+ font:400 12px/1.65 "Noto Serif TC","Songti TC",serif!important;letter-spacing:normal!important
+}
+html:root body.da-page:is(body,#otc-compact-layout) .services-hero .actions{margin-top:10px!important}
+.da-guide{--ink:#192e47;--line:#dedbcf;--paper:#fffefa;--gold:#b28a3a;color:var(--ink);max-width:1120px;margin:auto}
+.da-guide *{box-sizing:border-box;min-width:0}
+.da-guide :is(section,article){scroll-margin-top:94px}
+.da-guide nav,.da-guide .da-fine,.da-guide small{color:#596679}
+.da-guide a{color:#205679;text-decoration:underline;text-underline-offset:3px}
+.da-guide a:hover{color:#853931}
+.da-guide nav{padding:3px 0 9px}
+.da-guide .da-note{background:#f3eee0;border-left:3px solid var(--gold);padding:10px 14px;line-height:1.75;margin:6px 0}
+.da-guide section{padding:18px 0 15px;border-bottom:1px solid var(--line)}
+html:root body.da-page:is(body,#otc-compact-layout) main.da-guide section h2{color:var(--ink);font-weight:700;margin:0 0 12px!important;display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap;border-left:3px solid #853931;padding-left:10px}
+html:root body.da-page:is(body,#otc-compact-layout) main.da-guide h3{margin:0 0 6px!important;color:var(--ink)}
+.da-guide .da-split,.da-guide .da-columns,.da-guide .da-steps{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.da-guide .da-steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+.da-guide .da-split>div,.da-guide .da-columns>div,.da-guide .da-steps article{border:1px solid var(--line);background:var(--paper);border-radius:7px;padding:16px 18px}
+.da-guide .da-split .da-calculator{background:#edf3f3;border-color:#cedbd8}
+.da-guide dl{display:grid;grid-template-columns:1fr auto;margin:8px 0;font-variant-numeric:tabular-nums}
+.da-guide dl>*{margin:0;padding:4px 0;border-bottom:1px solid #edeae2}
+.da-guide dd{padding-left:8px;text-align:right}
+.da-guide dl>*:nth-last-child(-n+2){color:#843c34;border-color:#c2af84}
+.da-guide button{cursor:pointer;padding:5px 12px;border-radius:5px;background:var(--paper);border:1px solid #a4b7b3;color:#175a55}
+.da-guide .da-switch,.da-guide .da-links{display:flex;flex-wrap:wrap;gap:6px 12px;margin:10px 0}
+.da-guide .da-switch button:hover{background:#d8e8e5}
+.da-guide .da-fields,.da-guide .da-result{display:flex;flex-wrap:wrap;gap:8px 14px}
+.da-guide .da-fields label{flex:1 1 104px;display:block}
+.da-guide input{display:block;width:100%;font:16px/1.4 Georgia,serif;color:var(--ink);padding:6px 8px;margin-top:5px;border:1px solid #a4b7b3;border-radius:4px;background:white}
+.da-guide .da-result{align-items:center;justify-content:space-between;background:var(--ink);color:#fff;border-radius:5px;padding:12px;margin:14px 0 8px}
+.da-guide output{color:#f6d38a;font:700 21px/1.35 Georgia,serif}
+.da-guide .da-steps>div{padding:6px 12px;border-left:2px solid #709b91}
+.da-guide .da-steps>div:nth-child(2){border-color:#ae8a45}
+.da-guide .da-steps>div:nth-child(3){border-color:#597297}
+.da-guide .da-steps article{display:flex;flex-direction:column;align-self:start}
+.da-guide .da-steps article:not(:has([aria-expanded=true])){align-self:stretch}
+.da-guide .da-actions{display:flex;gap:0;border:1px solid #c8ced6;border-radius:5px;overflow:hidden;background:#e1e4e8;margin-top:auto}
+.da-guide .da-actions :is(a,button){display:flex;flex:1 1 0;align-items:center;justify-content:center;min-height:36px;padding:6px 2px;text-decoration:none;color:#364152;white-space:nowrap}
+.da-guide .da-actions a:hover{background:#d5dae0}
+.da-guide .da-actions button{border-radius:0;border:0;border-left:1px solid #c8ced6;background:#4b5563;color:#fff}
+.da-guide .da-actions button:hover{background:#374151}
+.da-guide .da-more{line-height:1.7;margin-top:12px}
+.da-guide :is(input,button,a):focus-visible{outline:2px solid #ac7728;outline-offset:2px}
+.da-guide .da-actions :focus-visible{outline-offset:-3px}
+@media(max-width:820px){
+ .da-guide .da-split,.da-guide .da-columns,.da-guide .da-steps{grid-template-columns:1fr;gap:10px}
+ .da-guide .da-split>div,.da-guide .da-columns>div,.da-guide .da-steps article{padding:12px}
+}
+@media(max-width:700px){
+ html:root body.da-page:is(body,#otc-compact-layout) .services-hero{background:linear-gradient(90deg,#081525 0%,#0b3153 calc(100% - 20px),#7f1d1d calc(100% - 20px),#7f1d1d calc(100% - 5px),#c8952a calc(100% - 5px))!important}
+ html:root body.da-page:is(body,#otc-compact-layout) .services-hero :is(.actions,.service-hero-panel:not(#hero-facts)){display:flex!important;flex-wrap:wrap!important;gap:4px!important;justify-content:flex-start!important}
+ html:root body.da-page:is(body,#otc-compact-layout) .services-hero :is(.actions .btn,.service-hero-panel:not(#hero-facts)>a){box-sizing:border-box!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;min-height:0!important;height:22px!important;width:max-content!important;flex:0 0 auto!important;padding:0 5px!important;white-space:nowrap!important}
+ html:root body.da-page:is(body,#otc-compact-layout) .services-hero .service-hero-panel:not(#hero-facts)>a::before{top:5px!important}
+ html:root body.da-page:is(body,#otc-compact-layout) .services-hero .service-hero-panel:not(#hero-facts)>a>span{display:none!important}
+ html:root body.da-page:is(body,#otc-compact-layout) .services-hero h1 span{display:inline-block}
+ html:root body.da-page:is(body,#otc-compact-layout) main.da-guide{width:100%!important;padding:12px!important}
+ .da-guide section{padding:14px 0 10px;scroll-margin-top:12px}
+ .da-guide .da-switch{gap:6px}
+ .da-guide .da-switch button{padding-inline:8px}
+}

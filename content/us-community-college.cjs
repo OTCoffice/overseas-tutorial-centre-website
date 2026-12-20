@@ -4,6 +4,7 @@ const route='/zh/services/us-community-college/';
 const title='美國社區大學申請協助';
 function render(){
  const body=`<nav aria-label="麵包屑"><a href="/zh/services/">服務導覽</a> / <a href="/countries/united-states/">美國留學</a> / 社區大學</nav>
+ <a href="/zh/services/us-community-college/de-anza/" style="display:block;margin:12px 0;padding:10px 14px;border-left:3px solid #ae8a45;background:#f3eee0;color:#192e47;text-decoration:none"><strong>迪安薩學院 De Anza College</strong>　國際生預算試算、住宿與轉學 →</a>
  <div class="service-herald-grid"><div class="service-herald-main">
  <section><h2>先分清申請身分與學費身分</h2><p>社區大學（Community College）可提供副學士、職業課程及四年制大學轉學準備。先按國籍、居住地、學歷與入學學期確認申請入口，再核對學費及課程要求。</p>
  <div class="cc-table"><table><thead><tr><th>情況</th><th>申請入口</th><th>需要核對</th></tr></thead><tbody>
