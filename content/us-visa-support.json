@@ -20,6 +20,10 @@
         "label": "赴美目的"
       },
       {
+        "id": "student",
+        "label": "學生簽證"
+      },
+      {
         "id": "entry",
         "label": "入境登記"
       },
@@ -300,6 +304,40 @@
         "primary": {
           "label": "官方類別 →",
           "href": "https://travel.state.gov/content/travel/en/us-visas/immigrate.html"
+        }
+      },
+      {
+        "id": "f1-taiwan",
+        "tab": "student",
+        "region": "台灣",
+        "title": "台灣學簽",
+        "chips": [
+          "F-1",
+          "面談",
+          "I-20"
+        ],
+        "desc": "<p><strong>台北約 1 個月</strong>（F/M/J 下個可預約面試，2026-12-21 查閱）。<a href=\"https://www.ait.org.tw/visas/\">官方預約入口</a>。準備 I-20、SEVIS、DS-160、資金及學成計劃；面談後可能通知補件或行政審查。</p>",
+        "more": "<p>先取得 SEVP 認可學校錄取與 I-20，繳納適用的 SEVIS I-901 費、填寫 DS-160，按當地領事機構指引繳費預約。面談需能如實說明選校、學習背景、學費生活費來源及完成學業後離美安排；可能要求成績單、學位證明、資助證明或其他資料。若收到 221(g) 通知，按領館個案指示補件；行政審查和護照返還不包含在預約等候時間內，不保證通過或出簽日期。</p><p>官方中文摘要｜核對 2026-12-21。<a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html\">國務院等候表</a> · <a href=\"https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html\">學生簽證要求</a> · <a href=\"https://www.ait.org.tw/visas/\">當地領事預約指引</a></p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ait.org.tw/visas/"
+        }
+      },
+      {
+        "id": "f1-mainland",
+        "tab": "student",
+        "region": "中國大陸",
+        "title": "大陸學簽",
+        "chips": [
+          "F-1",
+          "面談",
+          "I-20"
+        ],
+        "desc": "<p><strong>北京 4.5 個月、上海 3.5 個月、廣州少於半個月、瀋陽 1.5 個月、武漢 4.5 個月</strong>（F/M/J 下個可預約面試，2026-12-21 查閱）。<a href=\"https://china.usembassy-china.org.cn/visas/\">官方預約入口</a>。準備 I-20、SEVIS、DS-160、資金及學成計劃；面談後可能通知補件或行政審查。</p>",
+        "more": "<p>先取得 SEVP 認可學校錄取與 I-20，繳納適用的 SEVIS I-901 費、填寫 DS-160，按當地領事機構指引繳費預約。面談需能如實說明選校、學習背景、學費生活費來源及完成學業後離美安排；可能要求成績單、學位證明、資助證明或其他資料。若收到 221(g) 通知，按領館個案指示補件；行政審查和護照返還不包含在預約等候時間內，不保證通過或出簽日期。</p><p>官方中文摘要｜核對 2026-12-21。<a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html\">國務院等候表</a> · <a href=\"https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html\">學生簽證要求</a> · <a href=\"https://china.usembassy-china.org.cn/visas/\">當地領事預約指引</a></p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://china.usembassy-china.org.cn/visas/"
         }
       },
       {
