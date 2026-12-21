@@ -1,9 +1,9 @@
 {
  "slug": "cross-discipline-masters",
  "name": "跨科碩士",
- "sub": "文泛商・文泛科・半跨｜藝術生轉型｜韓國微學位",
- "summary": "跨專業讀碩士：文泛商、文泛科、半跨三條路，音樂和藝術生的轉型方向，韓國在讀生的複數專業、微學位、延畢與簽證，英國轉換碩士與港碩韓碩選擇，及 OTC 方向評估和申請服務。",
- "summaryZh": "跨專業碩士怎麼選：文泛商、文泛科、半跨；音樂藝術生轉型；韓國複數專業、微學位、延畢；英國轉換碩士。",
+ "sub": "管理與行銷・藝術轉型・韓國微學位",
+ "summary": "比較英國、澳洲、加拿大的管理與行銷碩士，查閱學費、生活費和入學要求。另收錄藝術、科技及其他跨科選擇。",
+ "summaryZh": "教育系等非商科背景如何申請管理與行銷碩士？比較英國、澳洲、加拿大三個課程的學費、住宿和修業時間，另可查藝術轉型與韓國微學位。",
  "audience": "本科文科、藝術、音樂、傳媒背景，想換專業讀碩士的同學；在韓國讀本科、快畢業但還沒定方向的同學。",
  "items": [
   [
@@ -23,12 +23,12 @@
    "動機問題模擬。"
   ]
  ],
- "materials": "本科學校及專業、成績、剩餘學期、語言成績（如有）、想去的城市和崗位、實習或作品。",
+ "materials": "用文字私訊告訴我們大學科系、平均成績、英文程度、預計入學年份和總預算。已修過商科的同學可附科目與學分，方便核對抵免或限修條件。",
  "english": "CROSS-DISCIPLINE MASTER'S",
  "line": "Arts to Business / Tech / Half-switch",
  "related": "/zh/services/university-application-advisory/",
  "relatedName": "大學申請",
- "feeScope": "初步方向諮詢免費；合作院校免費代辦，非合作院校按國家、學校和服務範圍報價，開始前書面確認。",
+ "feeScope": "初步方向諮詢免費。專業申請代辦費人民幣2,800元／5所非佣金院校。已核實合作院校的適用課程免代辦費，委託前確認服務範圍。",
  "thirdPartyCosts": "學校申請費、語言考試、成績認證、翻譯公證等第三方費用由學生自付。",
  "outcomes": "OTC 不保證錄取；轉專業的先修要求以學校當年公布為準。",
  "path": "/zh/services/cross-discipline-masters/",
@@ -38,9 +38,16 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-04",
- "intro": "想跨專業讀碩士，先決定跨多遠：營銷、管理這類「文泛商」門檻最寬；用戶體驗、數據這類「文泛科」要補作品或數理；藝術管理、媒體管理這類「半跨」最能用上原本的背景。本頁也整理了音樂和藝術生常見的轉型方向，以及在韓國讀本科的同學最關心的複數專業、副專業、微學位和延遲畢業，最後是英國、香港、韓國的選校和 OTC 能幫的部分。",
+ "updated": "2026-12-21",
+ "intro": "教育系也能申請管理或行銷。舉例來說，辦過營隊招募，申請行銷時可以寫怎樣根據家長回饋修改文案、報名人數有何變化。申請管理時，同一次活動可以寫你怎麼分配預算、人手和時間。只寫自己做過、能說明結果的部分。",
  "groups": [
+  {
+   "id": "business",
+   "label": "轉讀商管",
+   "desc": "教育系轉管理或行銷｜三地費用試算 · 2026 年 12 月 21 日核對",
+   "heroNote": "英澳加學費與生活費",
+   "anchor": "business-budget"
+  },
   {
    "id": "route",
    "label": "路線比較",
@@ -106,6 +113,66 @@
   }
  ],
  "cards": [
+  [
+   "轉讀商管",
+   "布里斯托大學｜行銷碩士",
+   "英國 · 布里斯托",
+   "<p>University of Bristol · MSc Marketing</p><p>教育系可申請，無須先修商科。通常須達英國二等一榮譽學位或同等成績。</p><p>國際生學費 <strong>£34,500</strong>。校方 2025/26 研究生平均生活費每月 £1,862，已含住房。按 12 個月估，學費加生活費約 <strong>£56,844</strong>。</p>",
+   {
+    "group": "business",
+    "chips": [
+     "1 年",
+     "不限科系",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-marketing/"
+    },
+    "more": "<p class=\"cd-source\">校方資料中文摘要 · 2026 年 12 月 21 日核對</p><p>2027 年 9 月入學。須提供英語成績時，研究生 Profile B 的 IELTS Academic 要求為總分 7.0、單項 6.5。2026 年 1 月 21 日起考的 TOEFL iBT 為總分 5、單項 4.5。</p><p>研究生每月平均住房支出約 £871，已算在 £1,862 內。生活費 £1,862 × 12 ＝ £22,344。這是按過往平均支出估算，實際租約、消費和物價會影響金額。簽證、醫療附加費和機票另留預算。</p><p><a href=\"https://www.bristol.ac.uk/students/support/finances/advice/set-up-finances/living-expenses/\" target=\"_blank\" rel=\"noopener noreferrer\">研究生生活費</a> · <a href=\"https://www.bristol.ac.uk/study/language-requirements/profile-b/\" target=\"_blank\" rel=\"noopener noreferrer\">英語要求</a></p>",
+    "id": "bristol-marketing"
+   }
+  ],
+  [
+   "轉讀商管",
+   "墨爾本大學｜管理碩士（行銷）",
+   "澳洲 · 墨爾本",
+   "<p>University of Melbourne · Master of Management (Marketing)</p><p>教育系等非商科背景先按兩年規劃。修過足夠商科學分並獲校方抵免，才有機會縮短至一年半。</p><p>2027 年國際生一年學費 <strong>A$65,248</strong>。The Lofts 雙人房每人每週 A$448，以 52 週試算，首年學費加住宿 <strong>A$88,544</strong>，餐飲、交通等另計。</p>",
+   {
+    "group": "business",
+    "chips": [
+     "一般 2 年",
+     "可申請抵免",
+     "2027 費率"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-management-marketing/"
+    },
+    "more": "<p class=\"cd-source\">校方資料中文摘要 · 2026 年 12 月 21 日核對</p><p>全日制兩年共 200 學分。校方可按原有商科修課認可最多 50 學分。須考英語者，IELTS 總分 6.5、單項 6.0。校方列 TOEFL 81，寫作與口說各 19，閱讀與聽力各 16，申請時須按考試日期確認量表。</p><p>宿舍 Twin studio 有兩個分隔睡房，共用衛浴與廚房，費用含水電及網路。A$448 × 52 ＝ A$23,296。假設兩年學費與房價不變，兩年學費加住宿約 A$177,088。第二年收費可能調整，另加膳食、交通、保險、簽證和機票。</p><p><a href=\"https://study.unimelb.edu.au/find/courses/graduate/master-of-management-marketing/entry-requirements/\" target=\"_blank\" rel=\"noopener noreferrer\">入學與抵免</a> · <a href=\"https://students.unimelb.edu.au/__data/assets/pdf_file/0007/5665147/2027-International-Course-Tuition-Fees-OF_20261216.pdf#page=10\" target=\"_blank\" rel=\"noopener noreferrer\">2027 學費表第 10 頁</a> · <a href=\"https://study.unimelb.edu.au/accommodation/the-lofts\" target=\"_blank\" rel=\"noopener noreferrer\">宿舍週租</a></p>",
+    "id": "melbourne-marketing"
+   }
+  ],
+  [
+   "轉讀商管",
+   "英屬哥倫比亞大學｜管理碩士",
+   "加拿大 · 溫哥華",
+   "<p>University of British Columbia · UBC Sauder Master of Management</p><p>適合教育系等少修或未修商科的畢業生。要求 B+ 或同等成績，學士畢業後全職經驗不得超過兩年。</p><p>國際生學費 <strong>C$63,376</strong>。按校外獨租一房估，九個月租金及日常開支約 C$33,465，連學費約 <strong>C$96,841</strong>。校雜費、保險及書本另計。</p>",
+   {
+    "group": "business",
+    "chips": [
+     "9 個月",
+     "少修或未修商科",
+     "畢業後全職最多 2 年"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sauder.ubc.ca/master-management/application-process/master-management-admission-requirements"
+    },
+    "more": "<p class=\"cd-source\">校方資料中文摘要 · 2026 年 12 月 21 日核對</p><p>商業行政、商學或管理主修或輔系，以及曾修讀與課程重疊達 21 學分或 7 門課者，須注意校方的排除條件。申請須交 GMAT 或 GRE，除非校方批准豁免。需考英語者 IELTS Academic 7.0，或 TOEFL 5.0（舊制 100）。</p><p>校方九個月預算包含校外一房公寓 C$21,000、水電網路等 C$1,200、手機 C$265、餐飲與其他日常開支 C$11,000。合租可按實付房租替換第一項。上述小計未含申請費、書本、校雜費、醫療保險、選修海外交流及旅費。學費依校方最新核定。</p><p><a href=\"https://www.sauder.ubc.ca/master-management/application-process/master-management-fees-and-expenses\" target=\"_blank\" rel=\"noopener noreferrer\">學費和生活費明細</a></p>",
+    "id": "ubc-management"
+   }
+  ],
   [
    "路線比較",
    "三條路線",
@@ -737,7 +804,7 @@
    "OTC服務",
    "選校申請",
    "OTC",
-   "<p>英國、香港、韓國等地跨專業碩士選校、文書和遞交；合作院校免費代辦，其餘按國家和學校報價。</p>",
+   "<p>初步方向諮詢免費。專業申請代辦費人民幣2,800元／5所非佣金院校。已核實合作院校的適用課程免代辦費，委託前確認服務範圍。申請費、考試及其他第三方費用另計。</p>",
    {
     "group": "otc",
     "chips": [
