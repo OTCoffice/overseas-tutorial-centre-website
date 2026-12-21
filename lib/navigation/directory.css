@@ -26,7 +26,7 @@ html:root body .cd-grid>.otc-section{
 html:root body .cd-grid>.otc-section+.cd-sec{margin-top:0!important}
 html:root body .cd-grid>.otc-section[hidden],
 html:root body .cd-grid .cd-sec[hidden]{display:none!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy]{
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups.service-hero-panel[data-taxonomy]{
   display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important;
   height:auto!important;max-height:none!important;min-width:0!important;
   align-content:center!important;text-align:left!important
@@ -45,6 +45,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy
   box-sizing:border-box!important;position:relative;min-width:0!important;
   max-width:100%!important;width:auto!important;margin:0!important;flex:0 1 auto!important;
   display:inline-flex!important;align-items:center!important;gap:4px!important;
+  min-height:30px!important;height:auto!important;align-self:flex-start!important;
   padding:4px 8px!important;background:rgba(255,255,255,.07)!important;
   border:1px solid rgba(249,246,238,.36)!important;border-radius:5px!important;
   color:#fff!important;text-decoration:none!important;white-space:normal!important;
@@ -80,3 +81,26 @@ html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy
 }
 html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a::before,
 html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a::after{content:none!important;display:none!important}
+
+/* A long list and a two-button list should not share one grid row. Older
+   pages use a two-column :not(:has(...)) rule for ungrouped hero cards. */
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups .otc-group{
+  grid-column:1/-1!important;align-content:start!important;align-items:start!important
+}
+@media(min-width:701px){
+  html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-group{
+    grid-template-columns:6.5em minmax(0,1fr)!important;gap:8px!important;align-items:baseline!important
+  }
+  html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-group .otc-items{grid-column:2!important}
+}
+@media(max-width:700px){
+  html:root body:is(body,#otc-compact-layout) :is(.services-hero,.otc-auto-hero) :is(.actions,.oah-actions){
+    display:flex!important;flex-wrap:wrap!important;gap:4px!important;align-items:center!important
+  }
+  html:root body:is(body,#otc-compact-layout) :is(.services-hero,.otc-auto-hero) :is(.actions .btn,.oah-actions .oah-btn){
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    box-sizing:border-box!important;min-height:22px!important;height:22px!important;max-height:22px!important;
+    padding:0 6px!important;line-height:18px!important;margin:0!important;flex:0 0 auto!important;
+    white-space:nowrap!important;min-width:0!important;width:max-content!important;max-width:100%!important
+  }
+}
