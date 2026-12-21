@@ -20,9 +20,26 @@ module.exports=function(){
   .replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','先分清拍片實作還是影視研究，再比較學費、語言和拍片開銷。')
   
   .replace('海外督導 OTC｜海圖規劃・留學諮詢','海外督導雙語世界｜招生部')
-  .replace('href="https://wa.me/447947991572">立即諮詢','href="'+wa+'">聯絡招生部')
+  .replace('href="https://wa.me/447947991572">立即諮詢','href="'+wa+'">立即諮詢')
   .replace(/<section class="band service-review-strip">[\s\S]*?<\/section>/,'');
- const css=`<style>
+ const css=`<style id="film-media-layout">
+html:root body.film-media:is(body,#otc-compact-layout) :is(.services-hero,.cd .cd-desc){--film-font:12px/1.65 "Tiempos Text","Noto Sans TC",sans-serif}
+html:root body.film-media:is(body,#otc-compact-layout) .cd .cd-desc,
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero :is(.eyebrow,h2,p,.actions .btn,#hero-facts a,#hero-facts .hf-value,#hero-facts .hf-count,#hero-facts .hf-note,#hero-facts .hf-more){font:var(--film-font)!important;letter-spacing:normal!important}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero h1{font-family:"Noto Serif TC","Noto Serif CJK TC",serif!important;font-weight:700!important}
+body.film-media #sec-guide{scroll-margin-top:90px}
+body.film-media #hero-facts a:focus-visible,body.film-media .actions a:focus-visible{outline:2px solid #f5cf77;outline-offset:2px}
+@media(max-width:735px){
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero h1{font-size:22px!important}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero .service-hero-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:9px!important}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero :is(.actions,#hero-facts.hf-compact){display:flex!important;align-items:center!important;flex-wrap:wrap!important;justify-content:flex-start!important;gap:4px!important;width:100%!important;min-width:0!important;padding:0!important}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero .service-hero-layout :is(.actions a.btn,#hero-facts.hf-compact>a){display:inline-flex!important;box-sizing:border-box!important;min-height:22px!important;height:22px!important;min-width:0!important;width:max-content!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;flex-direction:row!important;gap:0!important;padding:0 5px!important;white-space:nowrap!important}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact :is(.hf-note,.hf-more){display:none!important}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact>a{padding:0 3px 0 4px!important;border-left:2px solid #d7ad55;background:#303c4e!important}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact>a:nth-child(3n+2){background:#214543!important;border-color:#6fb7a8}
+html:root body.film-media:is(body,#otc-compact-layout) .services-hero #hero-facts.hf-compact>a:nth-child(3n){background:#532f35!important;border-color:#ea9381}
+}
+</style><style>
  .music-page .consolidated-page{max-width:1100px;margin:auto;padding:8px 28px 36px;font-size:16px;line-height:1.85;color:#283c4a}
  .music-page .services-hero h1{font-size:clamp(2rem,4vw,3rem);line-height:1.3}.music-page .services-hero h2{font-size:1.25rem;line-height:1.6}
  .music-page .services-hero .hero-sub{font-size:16px!important;line-height:1.8!important}.music-page .services-hero .eyebrow{font-size:13px!important}.music-page .service-hero-layout>div>p:last-child{font-size:16px!important}.music-page .service-hero-panel a::before,.music-page .service-review-strip a::before{display:none}.music-page .service-review-strip a{padding-left:20px!important}
@@ -39,5 +56,5 @@ module.exports=function(){
  .music-page figure{max-width:600px;margin:28px 0 8px}.music-page figure img{display:block;width:100%;height:auto}.music-page figcaption{font-size:13px;color:#526374;margin-top:8px}
  @media(max-width:700px){.music-columns{grid-template-columns:1fr;gap:0}.music-page .consolidated-page{padding:8px 18px 28px}.music-page .consolidated-page h2{font-size:22px}.music-page .service-hero-panel,.music-page .service-review-strip{grid-template-columns:repeat(2,minmax(0,1fr))}.music-page .service-hero-panel a{min-height:88px;padding:14px!important}.music-page .service-hero-panel strong{font-size:16px}.music-example{padding:4px 16px 16px}.music-page .actions{flex-wrap:wrap}}
  </style>`;
- return pageShell({title:a.titleZh,path:a.path,current:'zh',lang:'zh-Hant',locale:'zh',description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:600,imageAlt:a.name,bodyClass:'music-page ics-page',body:css+st.css+st.graybar+st.apcss+content});
+ return pageShell({title:a.titleZh,path:a.path,current:'zh',lang:'zh-Hant',locale:'zh',description:a.summaryZh,image:cover,imageWidth:1200,imageHeight:600,imageAlt:a.name,bodyClass:'music-page ics-page film-media',body:css+st.css+st.graybar+st.apcss+content}).replace("專業陪跑","專業代辦");
 };
