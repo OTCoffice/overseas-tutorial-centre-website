@@ -1,6 +1,6 @@
 {
  "name": "英國學簽",
- "sub": "英國學生簽證（Student visa）｜CAS・資金證明・網申・遞簽陪跑",
+ "sub": "英國學生簽證（Student visa）｜CAS・資金證明・網申・遞簽準備",
  "audience": "已拿到或即將拿到英國院校 CAS，準備申請學生簽證的本科、碩士及語言課程學生和家長。",
  "items": [
   [
@@ -25,17 +25,17 @@
  "line": "CAS / Funds / Application / eVisa",
  "related": "/zh/services/visa-application-support/",
  "relatedName": "簽證申請",
- "intro": "拿到 CAS 後就可以準備學簽。最容易出問題的是資金：2026 年 11 月 30 日起，倫敦每月 £1,570、其他地區每月 £1,203，最多計 9 個月，另加第一年未付學費，存款要連續 28 天。中國申請人還要做 TB 檢測；部分理工科要先辦 ATAS。官方費用為簽證費 £558，加每年 £776 醫療附加費。下面按費用、資金、材料、流程和入境後安排列出要點。",
+ "intro": "<section class=\"cv-intro\" id=\"cas-wait\"><h2>語言班已通過，還在等無條件錄取或 CAS</h2><p>申請英國學生簽證前，須獲持牌院校無條件錄取，並取得院校簽發的 CAS 參考號碼。語言班的通過通知不能代替 CAS。開學在即，可在同一天聯絡以下三個部門。</p>\n<ol>\n<li><b>招生辦公室</b>　附上申請編號、課程名稱、開學日期和語言班通過通知，請校方核對成績是否已登錄，還欠哪些錄取條件，何時能發無條件錄取信。</li>\n<li><b>校方 CAS 小組</b>　確認是否須在學生系統另填申請表，並核對護照資料、訂金是否適用及是否入帳。請對方列明缺件和預計簽發日期。收到後核對<a href=\"#cas\">課程、費用及姓名</a>。</li>\n<li><b>院系或註冊處</b>　請校方書面確認最晚到校報到日（latest arrival date）。如可能趕不上，問清楚如何申請延遲報到、何時須辦延期入學及 CAS 是否需更新。</li>\n</ol>\n<p class=\"uk-checks\">在英國境外申請，通常約三週有決定。從到簽證中心採集生物資料，或按指示用指定應用程式核驗身分並完成線上遞件時起算。等候校方發 CAS 和預約的時間要另計。審理可能延長，收到簽證決定前先別訂機票。</p>\n<p><a href=\"#docs\">文件清單</a> · <a href=\"#when\">遞簽時間</a> · GOV.UK <a href=\"https://www.gov.uk/student-visa/course\">錄取及 CAS</a>、<a href=\"https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk\">境外審理起算日</a>　2026 年 12 月 21 日核對</p></section>",
  "slug": "uk-student-visa",
  "path": "/zh/services/uk-student-visa/",
- "titleZh": "英國學簽｜英國學生簽證申請：CAS、資金證明 28 天、TB 檢測、網申及遞簽陪跑｜海外督導 OTC",
+ "titleZh": "英國學簽｜英國學生簽證申請：CAS、資金證明 28 天、TB 檢測、網申及遞簽準備｜海外督導 OTC",
  "summary": "英國學生簽證怎麼辦：簽證費 £558、IHS 每年 £776，2026 年 11 月 30 日起倫敦每月 £1,570、外地 £1,203 生活費，28 天存款規則、CAS、TB 檢測、ATAS、網申、eVisa 及畢業工簽 18 個月。",
  "shareImageZh": "/assets/social/uk-student-visa-share-20261204.png",
  "socialImageVersion": "v=20261204-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-04",
+ "updated": "2026-12-21",
  "cards": [
   [
    "官方費用",
@@ -176,15 +176,15 @@
    "申請材料",
    "CAS 號碼",
    "院校簽發",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">申請材料 <i>CAS</i></span><span class=\"ap-v tbd\">核心</span></p><p class=\"ap-en\">Confirmation of Acceptance for Studies</p><div class=\"ap-tags\"><span>院校簽發</span><span>6 個月內用</span><span>先核對</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>簽發</dt><dd>收押金、條件達成後</dd><dt>效期</dt><dd class=ap-fee>簽發後 6 個月內遞簽</dd></dl></div><div class=\"ap-g\"><b>核對</b><dl><dt>內容</dt><dd class=ap-score>課程、學費、已付款</dd><dt>身份</dt><dd class=ap-score>姓名、護照號</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>CAS 有錯先找學校改，再遞簽。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請材料 <i>CAS</i></span><span class=\"ap-v tbd\">核心</span></p><p class=\"ap-en\">Confirmation of Acceptance for Studies</p><div class=\"ap-tags\"><span>院校簽發</span><span>6 個月內用</span><span>先核對</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>簽發</dt><dd>無條件錄取後向校方確認</dd><dt>效期</dt><dd class=ap-fee>收到後 6 個月內遞簽</dd></dl></div><div class=\"ap-g\"><b>核對</b><dl><dt>內容</dt><dd class=ap-score>課程、學費、已付款</dd><dt>身份</dt><dd class=ap-score>姓名、護照號</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>CAS 有誤先請校方更正。<a href=\"#cas-wait\">還在等 CAS？</a></p>",
    {
     "id": "cas",
     "chips": [],
     "primary": {
      "label": "官方說明",
-     "href": "https://www.gov.uk/student-visa/documents-you-must-provide"
+     "href": "https://www.gov.uk/student-visa/course"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>CAS</b>：申請須提供院校簽發的錄取確認（CAS）參考號。</p><p><b>效期</b>：CAS 簽發後 6 個月內須遞交簽證申請。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.gov.uk/student-visa/documents-you-must-provide\" target=\"_blank\" rel=\"noopener\">GOV.UK Student visa：Documents</a></li></ul>"
+    "more": "<p class=\"cd-source\">GOV.UK 官方說明｜中文摘要</p><p>申請學生簽證須持有持牌院校的無條件錄取及 CAS 參考號碼。收到 CAS 後，須在六個月內遞交簽證申請。訂金安排依各校要求。</p><p class=\"cd-source\">2026 年 12 月 21 日核對。以官方最新公告為準。</p><p><a href=\"https://www.gov.uk/student-visa/course\" target=\"_blank\" rel=\"noopener\">GOV.UK Student visa · Your course</a></p>"
    }
   ],
   [
@@ -236,7 +236,7 @@
    "遞簽流程",
    "遞簽時間",
    "境外申請",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">遞簽流程 <i>Timing</i></span><span class=\"ap-v ok\">提早遞</span></p><p class=\"ap-en\">When to apply</p><div class=\"ap-tags\"><span>提前 6 個月</span><span>約 3 週</span><span>開課前 1 個月入境</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>最早</dt><dd class=ap-fee>開課前 6 個月</dd><dt>審理</dt><dd class=ap-fee>約 3 週</dd><dt>入境</dt><dd>開課前 1 個月內</dd></dl></div><div class=\"ap-g\"><b>建議</b><dl><dt>時機</dt><dd class=ap-yes>拿到 CAS、存款滿 28 天就遞</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>越早遞越從容。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">遞簽流程 <i>Timing</i></span><span class=\"ap-v ok\">提早遞</span></p><p class=\"ap-en\">When to apply</p><div class=\"ap-tags\"><span>境外申請</span><span>約 3 週</span><span>最晚到校日問校方</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>最早</dt><dd class=ap-fee>開課前 6 個月</dd><dt>審理</dt><dd class=ap-fee>約 3 週</dd><dt>入境</dt><dd>按課程長度及簽證生效日</dd></dl></div><div class=\"ap-g\"><b>建議</b><dl><dt>時機</dt><dd class=ap-yes>備妥 CAS 和適用文件後遞交</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b><a href=\"#cas-wait\">確認最晚報到日</a>，預留核身時間。</p>",
    {
     "id": "when",
     "chips": [],
@@ -244,7 +244,7 @@
      "label": "官方說明",
      "href": "https://www.gov.uk/student-visa"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>遞交</b>：境外最早可於課程開始前 6 個月申請。</p><p><b>審理</b>：一般約 3 週可出結果。</p><p><b>入境</b>：課程超過 6 個月可於開課前 1 個月內入境。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.gov.uk/student-visa\" target=\"_blank\" rel=\"noopener\">GOV.UK：Student visa</a></li></ul>"
+    "more": "<p class=\"cd-source\">GOV.UK 官方說明｜中文摘要</p><p>在英國境外，最早可在開課前六個月申請。一般約三週有決定，實際時間可能較長。到簽證中心採集生物資料，或用指定應用程式核驗身分並完成線上遞件後才起算。</p><p>課程超過六個月最多可提前一個月入境，六個月或以下最多提前一週。兩者均不得早於簽證生效日。最晚到校日須向學校查詢。</p><p class=\"cd-source\">2026 年 12 月 21 日核對。以官方最新公告為準。</p><p><a href=\"https://www.gov.uk/student-visa\" target=\"_blank\" rel=\"noopener\">GOV.UK Student visa</a> · <a href=\"https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk\" target=\"_blank\" rel=\"noopener\">境外處理時間</a></p>"
    }
   ],
   [
@@ -326,7 +326,7 @@
    "入境之後",
    "畢業工簽",
    "Graduate visa",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">入境之後 <i>Graduate visa</i></span><span class=\"ap-v tbd\">2027 新規</span></p><p class=\"ap-en\">Graduate visa</p><div class=\"ap-tags\"><span>18 個月</span><span>博士 3 年</span><span>境內申請</span></div><div class=\"ap-g\"><b>年期（2027 起）</b><dl><dt>本科、碩士</dt><dd class=ap-fee>18 個月</dd><dt>博士</dt><dd class=ap-fee>3 年</dd></dl></div><div class=\"ap-g\"><b>申請</b><dl><dt>地點</dt><dd class=ap-score>必須在英國境內</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>畢業前別離境，要在英國申請。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入境之後 <i>Graduate visa</i></span><span class=\"ap-v tbd\">2027 新規</span></p><p class=\"ap-en\">Graduate visa</p><div class=\"ap-tags\"><span>PSW</span><span>境內遞交</span><span>先確認校方通報</span></div><div class=\"ap-g\"><b>本科及碩士，按申請日計</b><dl><dt>至 2026 年 12 月 31 日</dt><dd class=ap-fee>2 年</dd><dt>2027 年 1 月 1 日起</dt><dd class=ap-fee>18 個月</dd></dl></div><div class=\"ap-g\"><b>申請費 £937，另付醫療附加費（IHS）</b><dl><dt>2 年</dt><dd>£2,070</dd><dt>18 個月</dt><dd>£1,552.50</dd><dt>博士 3 年</dt><dd>£3,105</dd></dl></div><p class=\"ap-hl\">校方通報後，在現有學生簽證到期前遞交，無須等畢業典禮。</p>",
    {
     "id": "graduate",
     "chips": [],
@@ -334,12 +334,12 @@
      "label": "官方說明",
      "href": "https://www.gov.uk/graduate-visa"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>年期</b>：2027 年 1 月 1 日或之後申請，本科及碩士畢業生獲 18 個月；博士 3 年。</p><p><b>地點</b>：必須在英國境內申請。</p><p class=\"cd-source\">核對：2026-12-04。以下為官方頁面相關內容的中文摘要，非官方譯文；以官方最新公告為準。</p><ul><li><a href=\"https://www.gov.uk/graduate-visa\" target=\"_blank\" rel=\"noopener\">GOV.UK：Graduate visa</a></li></ul>"
+    "more": "<p class=\"cd-source\">GOV.UK 官方說明｜中文摘要</p><p>須符合課程和在英就讀時間要求。先向學校確認已向英國內政部（Home Office）通報你成功完成課程，再於 Student 或 Tier 4 (General) 學生簽證到期前在英國境內遞交。無須等畢業典禮或學位證書。</p><p>本科、碩士按遞交申請日決定年期。2026 年 12 月 31 日或之前申請為兩年，2027 年 1 月 1 日或之後為 18 個月。博士為三年。簽證有效期由批准日起計。</p><p>每人申請費 £937。醫療附加費通常每年 £1,035，兩年 £2,070、18 個月 £1,552.50、三年 £3,105。兩年連申請費合計 £3,007，18 個月合計 £2,489.50。以遞交時系統顯示為準。</p><p class=\"cd-source\">2026 年 12 月 21 日核對</p><p>GOV.UK <a href=\"https://www.gov.uk/graduate-visa\" target=\"_blank\" rel=\"noopener\">期限及遞件條件</a> · <a href=\"https://www.gov.uk/graduate-visa/course-you-studied\" target=\"_blank\" rel=\"noopener\">課程要求</a> · <a href=\"https://www.gov.uk/graduate-visa/how-much-it-costs\" target=\"_blank\" rel=\"noopener\">申請費及 IHS</a></p>"
    }
   ],
   [
-   "陪跑服務",
-   "陪跑內容",
+   "諮詢服務",
+   "服務範圍",
    "OTC",
    "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Visa support</i></span><span class=\"ap-v ok\">一條龍</span></p><p class=\"ap-en\">Student visa support</p><div class=\"ap-tags\"><span>CAS 核對</span><span>網申填表</span><span>遞簽前檢查</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>材料</dt><dd>CAS 核對、材料清單</dd><dt>資金</dt><dd class=ap-score>存款與 28 天計算</dd><dt>網申</dt><dd>填表、預約、遞簽前檢查</dd><dt>之後</dt><dd>補件、入境注意</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>從 CAS 到出簽全程跟。</p>",
    {
@@ -348,7 +348,7 @@
    }
   ],
   [
-   "陪跑服務",
+   "諮詢服務",
    "委託流程",
    "流程",
    "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Process</i></span><span class=\"ap-v tbd\">6 步</span></p><p class=\"ap-en\">How it works</p><div class=\"ap-tags\"><span>免費初看</span><span>書面確認</span><span>全程跟進</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>1–2</dt><dd class=ap-yes>發 CAS 與資金情況，免費初看</dd><dt>3</dt><dd>書面確認範圍及費用</dd><dt>4–5</dt><dd>材料、存款、網申、核對</dd><dt>6</dt><dd>審理、eVisa、入境</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先免費看，再決定委託。</p>",
@@ -358,10 +358,10 @@
    }
   ],
   [
-   "陪跑服務",
+   "諮詢服務",
    "服務費用",
    "費用",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Fees</i></span><span class=\"ap-v tbd\">書面報價</span></p><p class=\"ap-en\">Service fees</p><div class=\"ap-tags\"><span>初評免費</span><span>第三方另付</span><span>不保證</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>初步評估</dt><dd class=ap-yes>免費</dd><dt>陪跑</dt><dd>按書面確認範圍</dd></dl></div><div class=\"ap-g\"><b>第三方</b><dl><dt>學生直接支付</dt><dd>簽證費、IHS、加急、TB、翻譯</dd></dl></div><div class=\"ap-g\"><b>結果</b><dl><dt>審批</dt><dd class=ap-no>UKVI 決定，不保證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>官費直接付給官方，不經 OTC。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Fees</i></span><span class=\"ap-v tbd\">書面報價</span></p><p class=\"ap-en\">Service fees</p><div class=\"ap-tags\"><span>初評免費</span><span>第三方另付</span><span>不保證</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>初步評估</dt><dd class=ap-yes>免費</dd><dt>諮詢</dt><dd>按書面確認範圍</dd></dl></div><div class=\"ap-g\"><b>第三方</b><dl><dt>學生直接支付</dt><dd>簽證費、IHS、加急、TB、翻譯</dd></dl></div><div class=\"ap-g\"><b>結果</b><dl><dt>審批</dt><dd class=ap-no>UKVI 決定，不保證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>官費直接付給官方，不經 OTC。</p>",
    {
     "id": "fee-otc",
     "chips": []
