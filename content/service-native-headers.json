@@ -1780,11 +1780,12 @@
   },
   "/zh/services/uk-university-application/": {
     "title": "英國申請",
-    "image": "/assets/social/uk-university-application-share-20261211.png",
-    "version": "v=20261211-us-style",
+    "image": "/assets/social/uk-university-application-share-20261221.png",
+    "version": "v=20261221-us-style",
     "width": 1200,
     "height": 600,
-    "file": "zh/services/uk-university-application/index.html"
+    "file": "zh/services/uk-university-application/index.html",
+    "previousImage": "/assets/social/uk-university-application-share-20261211.png"
   },
   "/zh/services/art-history-masters-schools/": {
     "title": "藝史院校",
