@@ -15,7 +15,7 @@
  "/zh/services/taichung-career-change": [{"value":"廠務裝機","tab":"plant","count":"3 項","note":"巡檢、監造、裝機"},{"value":"其他職務","tab":"team","count":"3 項","note":"組裝、工安、繪圖"},{"value":"工時試算","href":"#hours","note":"比較每月投入時間"},{"value":"履歷示例","href":"#experience","note":"把現場經驗寫清楚"}],
  "/zh/australia-vet-tafe-pathways": [{"tab": "路線總覽", "value": "路線總覽", "count": "4 項", "note": "五步選課與遞件"}, {"tab": "各州技校", "value": "各州技校", "count": "11 項", "note": "八州與地區・學費門檻"}, {"tab": "熱門專業", "value": "熱門專業", "count": "10 項", "note": "十門課・兩校比價"}, {"tab": "入學要求", "value": "入學要求", "count": "5 項", "note": "學歷・雅思・年齡"}, {"tab": "銜接大學", "value": "銜接大學", "count": "3 項", "note": "學分・學士・升本"}, {"tab": "簽證費用", "value": "簽證費用", "count": "4 項", "note": "學簽費・資金・打工"}, {"tab": "核對清單", "value": "核對清單", "count": "10 項", "note": "六項核對・官方入口"}, {"tab": "服務內容", "value": "服務內容", "count": "2 項", "note": "免費評估・委託申請"}, {"tab": "常見問題", "value": "常見問題", "count": "3 項", "note": "居留・轉學・認可"}],
  "/zh/academic-tutoring": [{"tab": "輔導總覽", "value": "輔導總覽", "count": "3 項", "note": "五步・誰適合・界線"}, {"tab": "國際課程", "value": "國際課程", "count": "9 項", "note": "高中至預科・按考試局"}, {"tab": "學術寫作", "value": "學術寫作", "count": "6 項", "note": "拆題・結構・引用"}, {"tab": "商科管理", "value": "商科管理", "count": "6 項", "note": "管理・營銷・會計"}, {"tab": "研究方法", "value": "研究方法", "count": "5 項", "note": "選題・文獻・綜述"}, {"tab": "學術英語", "value": "學術英語", "count": "5 項", "note": "詞彙・閱讀・簡報"}, {"tab": "學習管理", "value": "學習管理", "count": "4 項", "note": "排期・目標・習慣"}, {"tab": "升學準備", "value": "升學準備", "count": "4 項", "note": "升本・文件・門檻"}, {"tab": "費用問答", "value": "費用問答", "count": "6 項", "note": "評估・報價・誠信"}],
- "/zh/services/chinese-major-conversion": [{"label": "香港", "value": "文化與傳理", "note": "", "tab": "香港"}, {"label": "出版文博", "value": "編輯與策展", "note": "", "tab": "出版文博"}, {"label": "數字人文", "value": "文本與資料", "note": "", "tab": "數字人文"}, {"label": "商科", "value": "管理與營銷", "note": "", "tab": "商科"}],
+ "/zh/services/chinese-major-conversion": [{"label": "文化研究", "value": "文學與跨文化", "note": "", "tab": "文化研究"}, {"label": "出版文博", "value": "編輯與策展", "note": "", "tab": "出版文博"}, {"label": "數字人文", "value": "文本與資料", "note": "", "tab": "數字人文"}, {"label": "商科", "value": "管理與營銷", "note": "", "tab": "商科"}],
  "/zh/services/chinese-major-masters": [{"label": "亞洲", "value": "21 項", "note": "", "tab": "亞洲"}, {"label": "歐洲", "value": "22 項", "note": "", "tab": "歐洲"}, {"label": "北美洲", "value": "4 項", "note": "", "tab": "北美洲"}, {"label": "大洋洲", "value": "3 項", "note": "", "tab": "大洋洲"}],
  "/zh/othm-qualifications/": [
   {
@@ -253,7 +253,7 @@
   {
    "tab": "cost",
    "value": "費用資助",
-   "count": "3 項",
+   "count": "5 項",
    "note": "學費、獎學金"
   },
   {
@@ -4111,7 +4111,7 @@
    "note": "旗下出版社：譯叢、文學、教輔"
   }
  ],
- "/zh/services/japan-graduate-application": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"學位選擇"},{"tab":"學科規劃","value":"學科規劃","count":"27 項","note":"設計碩士、醫學研究、工學博士等"},{"tab":"院校比較","value":"院校比較","count":"11 項","note":"地方國立"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"報考資格"},{"tab":"材料時程","value":"材料時程","count":"3 項","note":"申請準備"},{"tab":"費用資助","value":"費用資助","count":"3 項","note":"留學預算"},{"tab":"簽證行前","value":"簽證行前","count":"2 項","note":"在留資格"},{"tab":"申請服務","value":"申請服務","count":"8 項","note":"專業代辦、私塾挑選"}],
+ "/zh/services/japan-graduate-application": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"學位選擇"},{"tab":"學科規劃","value":"學科規劃","count":"27 項","note":"設計碩士、醫學研究、工學博士等"},{"tab":"院校比較","value":"院校比較","count":"11 項","note":"地方國立"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"報考資格"},{"tab":"材料時程","value":"材料時程","count":"3 項","note":"申請準備"},{"tab":"費用資助","value":"費用資助","count":"6 項","note":"留學預算"},{"tab":"簽證行前","value":"簽證行前","count":"2 項","note":"在留資格"},{"tab":"申請服務","value":"申請服務","count":"8 項","note":"專業代辦、私塾挑選"}],
  "/zh/": [
   {
    "tab": "g0",
@@ -5171,7 +5171,7 @@
   {
    "tab": "選學校",
    "value": "選學校",
-   "count": "4 項",
+   "count": "6 項",
    "note": "公立技校與私立學院"
   },
   {
@@ -7038,7 +7038,7 @@
   {
    "tab": "otc",
    "value": "OTC專頁",
-   "count": "11 項",
+   "count": "12 項",
    "note": "已做成專頁的路線與職業"
   },
   {
@@ -7120,7 +7120,7 @@
   {
    "tab": "otc",
    "value": "OTC專頁",
-   "count": "9 項",
+   "count": "10 項",
    "note": "已做成專頁的職業與渠道"
   },
   {

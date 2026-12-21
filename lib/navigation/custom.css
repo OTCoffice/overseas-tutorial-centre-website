@@ -1,0 +1,62 @@
+/* Standalone service directories that predate #hero-facts. */
+html:root body:is(body,#otc-compact-layout) :is(aside,nav).otc-special.otc-groups:not(#hero-facts) {
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;
+  gap:7px!important;min-width:0!important;justify-content:center
+}
+html:root body:is(body,#otc-compact-layout) .otc-special .otc-group {
+  display:flex!important;flex-direction:column!important;gap:4px;
+  min-width:0;align-items:stretch
+}
+html:root body:is(body,#otc-compact-layout) .otc-special .otc-caption {
+  display:block!important;grid-column:1!important;color:#f2d693!important;
+  letter-spacing:.03em;line-height:1.4!important;
+  font-size:12px!important;font-weight:600!important;text-align:left!important
+}
+html:root body:is(body,#otc-compact-layout) .otc-special .otc-items {
+  display:flex!important;align-items:stretch;flex-wrap:wrap;gap:5px;min-width:0
+}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a {
+  display:block!important;
+  flex:1 1 41%!important;min-width:0;width:auto!important;min-height:0!important;height:auto!important;margin:0!important;padding:6px 9px!important;
+  border:0!important;border-left:2px solid #d9b96c!important;border-radius:3px!important;
+  background:rgba(249,246,238,.08)!important;gap:2px!important;text-decoration:none;overflow-wrap:anywhere;
+  box-sizing:border-box!important
+}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a > :is(strong,span,em) {display:block!important}
+@media (min-width:901px) {
+  html:root body:is(body,#otc-compact-layout) .otc-auto-hero:has(.oah-facts.otc-special) .oah-in > * {max-width:52%!important}
+
+  html:root body:is(body,#otc-compact-layout) aside.oah-facts.otc-special {width:38%!important;max-width:480px!important}
+}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a::before,
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a::after {content:none!important}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-group:nth-child(2) a {border-left-color:#75bca9!important}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-group:nth-child(3) a {border-left-color:#d7957a!important}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a:is(:hover,:focus-visible) {background:rgba(249,246,238,.17)!important}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a:focus-visible {outline:2px solid #f5d888;outline-offset:2px}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a :is(strong,span,em) {
+  color:#f9f7ef!important;line-height:1.4!important;font-size:12px!important;
+  font-style:normal;text-align:left!important;white-space:normal!important
+}
+html:root body:is(body,#otc-compact-layout) aside.otc-special .otc-items a :is(span,em) {
+  color:#e2e5ec!important;font-size:11px!important
+}
+html:root body #ky#ky .ky-in nav.otc-special .otc-items {
+  display:flex!important;flex-wrap:wrap;gap:5px!important
+}
+html:root body #ky#ky .ky-in nav.otc-special .otc-caption {
+  font-weight:600!important;color:#f2d693!important
+}
+#directory.cd #masters-filter .ms-options.otc-subrow {
+  margin:0;padding:5px 0;gap:5px 7px;border-top:0;border-bottom:1px solid #e8e2d7
+}
+#directory.cd #masters-filter .ms-options.otc-subrow::before {
+  content:attr(data-otc-title);display:block;flex:0 0 7.5em;
+  font-size:12px;font-weight:600;line-height:1.45;color:#704423
+}
+#directory.cd #masters-filter .ms-options.otc-subrow button {
+  max-width:100%;white-space:normal;overflow-wrap:anywhere
+}
+@media (max-width:560px) {
+  #directory.cd #masters-filter .ms-options.otc-subrow::before {flex-basis:100%}
+}

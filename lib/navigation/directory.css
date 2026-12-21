@@ -1,0 +1,82 @@
+/* A row describes one classification. The "all" action and search operate
+   on the entire directory and stay outside every category. */
+html:root body .otc-groups[data-taxonomy] {
+  box-sizing:border-box;max-width:100%;min-width:0;
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+  gap:8px!important;text-align:left!important;align-content:center!important;
+}
+html:root body .otc-groups[data-taxonomy] .otc-group {
+  display:flex;gap:8px;min-width:0;align-items:baseline;
+}
+html:root body .otc-groups[data-taxonomy] .otc-caption {
+  flex:0 0 6.6em;display:block;margin:0;padding:0;
+  font-size:13px;font-weight:600;line-height:1.5;color:#744329;overflow-wrap:anywhere;
+}
+html:root body .otc-groups[data-taxonomy] :is(.otc-find,.otc-items){
+  flex:1 1 0;display:flex;flex-wrap:wrap;gap:6px;min-width:0;align-items:center;
+}
+html:root body .otc-groups[data-taxonomy] .otc-find {padding:0 0 8px;border-bottom:1px solid #ded8cb}
+html:root body .otc-groups[data-taxonomy] .otc-find :is(input,select){min-width:0!important;max-width:100%!important;box-sizing:border-box}
+html:root body .otc-groups[data-taxonomy] button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+html:root body .otc-groups[data-taxonomy] :is(a,button,input,select):focus-visible{outline:2px solid #c18b35!important;outline-offset:2px}
+html:root body .cd-grid>.otc-section{
+  grid-column:1/-1;margin:15px 0 2px;border-bottom:1px solid #d7d0bf;
+  padding:0 0 6px;color:#1b263d;font-size:16px;font-weight:700;line-height:1.5
+}
+html:root body .cd-grid>.otc-section+.cd-sec{margin-top:0!important}
+html:root body .cd-grid>.otc-section[hidden],
+html:root body .cd-grid .cd-sec[hidden]{display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy]{
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important;
+  height:auto!important;max-height:none!important;min-width:0!important;
+  align-content:center!important;text-align:left!important
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-group {
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:4px;
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-caption {
+  color:#f2d693!important;font-weight:600!important;font-size:12px!important;
+  line-height:1.45!important;letter-spacing:.03em;display:block!important
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items{
+  display:flex!important;flex-wrap:wrap!important;gap:5px!important;
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a {
+  box-sizing:border-box!important;position:relative;min-width:0!important;
+  max-width:100%!important;width:auto!important;margin:0!important;flex:0 1 auto!important;
+  display:inline-flex!important;align-items:center!important;gap:4px!important;
+  padding:4px 8px!important;background:rgba(255,255,255,.07)!important;
+  border:1px solid rgba(249,246,238,.36)!important;border-radius:5px!important;
+  color:#fff!important;text-decoration:none!important;white-space:normal!important;
+  font:inherit!important;font-size:12px!important;line-height:1.4!important;
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a:is(:hover,:focus-visible){
+  background:rgba(255,255,255,.2)!important;border-color:#efd292!important
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a :is(.hf-value,.hf-label,.hf-count) {
+  display:inline!important;min-width:0!important;overflow:visible!important;
+  overflow-wrap:anywhere!important;white-space:normal!important;
+  font:inherit!important;color:inherit!important;letter-spacing:normal!important;
+  margin:0!important;padding:0!important
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a :is(.hf-note,.hf-more,.hf-points){
+  display:none!important
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy].hf-lite :is(.otc-caption,.otc-items>a){
+  color:#1b263d!important;border-color:#aaa18e!important
+}
+@media(max-width:700px){
+  html:root body .otc-groups[data-taxonomy] .otc-group{display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+  html:root body .otc-groups[data-taxonomy] .otc-caption{font-size:12px}
+  html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items{gap:4px!important}
+  html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a {
+    min-height:22px!important;height:auto!important;padding:0 6px!important;
+    font-weight:400!important;font-size:12px!important;line-height:18px!important;
+  }
+}
+
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] :is(.otc-items,.otc-caption){
+  grid-column:1!important;grid-row:auto!important;position:static!important
+}
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a::before,
+html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy] .otc-items>a::after{content:none!important;display:none!important}

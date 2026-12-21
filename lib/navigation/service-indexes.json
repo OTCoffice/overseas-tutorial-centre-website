@@ -1,0 +1,396 @@
+{
+ "/zh/services/categories/study/": {
+  "school-admissions": {
+   "label": "中小學",
+   "urls": [
+    "/zh/private-school-alliance/",
+    "/zh/services/new-zealand-schools/",
+    "/zh/public-school-alliance/",
+    "/zh/services/uk-affordable-private-school/",
+    "/zh/services/uk-affordable-state-school/",
+    "/zh/services/us-k12-accompany/"
+   ]
+  },
+  "university-admissions": {
+   "label": "本科申請",
+   "urls": [
+    "/zh/services/us-undergraduate-application/",
+    "/zh/services/korea-undergraduate-application/",
+    "/zh/services/uk-university-application/",
+    "/zh/services/high-school-to-degree/",
+    "/zh/services/university-application-advisory/",
+    "/zh/services/ucl-undergraduate/",
+    "/zh/services/hk-dse-pathways/",
+    "/zh/services/japan-undergraduate-application/"
+   ]
+  },
+  "graduate-admissions": {
+   "label": "碩士申請",
+   "urls": [
+    "/zh/services/mba-programmes/",
+    "/zh/services/music-masters-hk-sg/",
+    "/zh/services/japan-it/",
+    "/zh/services/japan-graduate-application/",
+    "/zh/services/us-masters-application/",
+    "/zh/services/hong-kong-taught-masters/",
+    "/zh/services/ireland-masters/",
+    "/zh/services/korea-arts-management/",
+    "/zh/services/korea-masters-application/",
+    "/zh/services/middle-east-masters/",
+    "/zh/services/art-history-masters-schools/",
+    "/zh/services/cross-discipline-masters/",
+    "/zh/services/art-masters-uk-hk/",
+    "/zh/services/film-directing-masters/",
+    "/zh/services/hong-kong-maritime-logistics-masters/",
+    "/zh/services/taiwan-masters/",
+    "/zh/services/taiwan-communication-masters/",
+    "/zh/services/special-education-masters/",
+    "/zh/services/france-international-trade-masters/",
+    "/zh/services/affordable-france-public-masters/",
+    "/zh/services/us-masters-school-selection/"
+   ]
+  },
+  "doctorate": {
+   "label": "博士申請",
+   "urls": [
+    "/zh/services/phd-application-coaching/",
+    "/zh/services/europe-phd/",
+    "/zh/services/germany-sinology-phd/",
+    "/zh/services/europe-funded-phd/",
+    "/zh/services/hong-kong-research-degree-application/",
+    "/zh/services/history-phd-schools/",
+    "/zh/services/oxford-art-history-phd/"
+   ]
+  },
+  "transfer": {
+   "label": "轉學與插班",
+   "urls": [
+    "/zh/services/hong-kong-higher-diploma-degree/",
+    "/zh/services/uk-top-up/",
+    "/zh/services/australia-top-up/",
+    "/zh/services/ireland-top-up/",
+    "/zh/services/diploma-to-degree-abroad/",
+    "/zh/services/korea-transfer-application/",
+    "/zh/services/us-transfer/",
+    "/zh/services/international-transfer/",
+    "/zh/services/taiwan-transfer-exam-portfolio/",
+    "/zh/services/australia-transfer-release-support/",
+    "/insights/credit-alliance/",
+    "/zh/asso-hd-university-progression/",
+    "/zh/services/btec-hnd-progression/",
+    "/zh/services/btec-hong-kong-universities/",
+    "/zh/services/hong-kong-university-transfer/"
+   ]
+  },
+  "subject-admissions": {
+   "label": "專業選擇",
+   "urls": [
+    "/zh/subject-planning/",
+    "/zh/services/japan-ai-sociology/",
+    "/zh/services/korea-art-design-study/",
+    "/zh/services/korea-vocal-music/",
+    "/zh/services/korea-musical-theatre/",
+    "/zh/services/netherlands-conservatories/",
+    "/zh/subject-planning/poland-veterinary-sggw/",
+    "/zh/nursing/",
+    "/zh/nursing/courses/",
+    "/zh/services/theology-religious-studies/",
+    "/zh/services/uk-pharmacy-mpharm/",
+    "/zh/subject-planning/social-work/",
+    "/zh/services/france-business-schools/",
+    "/zh/services/france-perfume-schools/",
+    "/zh/services/design-application-coaching/",
+    "/zh/services/scientific-illustration/",
+    "/zh/services/spain-design-study/"
+   ]
+  },
+  "conversion": {
+   "label": "跨科與轉行",
+   "urls": [
+    "/zh/services/change-of-major/",
+    "/zh/services/doctor-career-change/",
+    "/zh/services/law-for-non-law-graduates/",
+    "/zh/services/europe-data-conversion/"
+   ]
+  },
+  "vocational": {
+   "label": "職業教育",
+   "urls": [
+    "/zh/services/japan-senmon/",
+    "/zh/services/japan-care-study/",
+    "/zh/services/germany-ausbildung/",
+    "/zh/services/germany-animal-care-ausbildung/",
+    "/zh/services/germany-dual-goettingen/"
+   ]
+  },
+  "language-schools": {
+   "label": "語言學校",
+   "urls": [
+    "/zh/language-school-alliance/",
+    "/zh/services/thailand-language-school/",
+    "/zh/services/spain-language-school/",
+    "/zh/services/japan-language-school/"
+   ]
+  },
+  "study-exchange": {
+   "label": "遊學與交換",
+   "urls": [
+    "/zh/summer-school-alliance/",
+    "/zh/services/presentation-engineering-contests/",
+    "/zh/services/study-tour-programme-review/",
+    "/zh/services/art-study-residency/",
+    "/zh/services/us-visiting-student/",
+    "/zh/services/europe-exchange-support/",
+    "/zh/services/korea-exchange-support/",
+    "/zh/services/taiwan-exchange-support/",
+    "/zh/us-high-school-exchange-support/",
+    "/zh/services/visiting-scholar-support/",
+    "/zh/volunteer-alliance/"
+   ]
+  },
+  "study-planning": {
+   "label": "國家與選校",
+   "urls": [
+    "/zh/global-guide/",
+    "/zh/study-planning/",
+    "/zh/countries/",
+    "/zh/services/canada-us-study-work-compare/",
+    "/zh/services/japan-sgu-planning/",
+    "/zh/services/japan-sgu/",
+    "/zh/services/us-partner-schools/",
+    "/zh/study-in-finland/",
+    "/zh/services/australia-study/",
+    "/zh/services/new-zealand-study/",
+    "/zh/services/malaysia-study/"
+   ]
+  },
+  "funds": {
+   "label": "預算與資助",
+   "urls": [
+    "/zh/services/affordable-study-abroad/",
+    "/zh/services/free-tuition-universities/",
+    "/zh/services/affordable-small-country-masters/",
+    "/zh/government-scholarships/",
+    "/zh/application-fees/"
+   ]
+  },
+  "admissions": {
+   "label": "申請要求",
+   "urls": [
+    "/zh/study-planning/#apply",
+    "/zh/services/uk-admissions-rules/",
+    "/zh/services/joint-programme-english-waiver/"
+   ]
+  },
+  "exam-interview": {
+   "label": "考試與面試",
+   "urls": [
+    "/zh/services/university-interview-coaching/",
+    "/zh/services/vet-school-interview/",
+    "/zh/services/taiwan-communication-graduate-exam/",
+    "/zh/services/taiwan-business-graduate-exam/",
+    "/zh/services/taiwan-counselling-graduate-exam/"
+   ]
+  },
+  "application-documents": {
+   "label": "文書與作品",
+   "urls": [
+    "/zh/services/personal-statement-support/",
+    "/zh/services/uk-sop-editing/",
+    "/zh/services/us-masters-recommendation-letters/",
+    "/zh/services/recommendation-letters/",
+    "/zh/services/animation-portfolio-support/"
+   ]
+  },
+  "evidence": {
+   "label": "學歷與文件",
+   "urls": [
+    "/zh/services/chsi-report-guide/",
+    "/zh/services/credential-evaluation-document-coordination/",
+    "/zh/services/course-description/"
+   ]
+  },
+  "appeals": {
+   "label": "申訴與退款",
+   "urls": [
+    "/zh/services/admissions-appeal/",
+    "/zh/services/tuition-deposit-refund/"
+   ]
+  }
+ },
+ "/zh/services/categories/visa/": {
+  "visa-applications": {
+   "label": "申請總覽",
+   "urls": [
+    "/zh/services/visa-application-support/",
+    "/zh/immigration-alliance/",
+    "/zh/services/runxue/"
+   ]
+  },
+  "travel-visa": {
+   "label": "旅遊與入境",
+   "urls": [
+    "/zh/services/us-visa-support/",
+    "/zh/services/vietnam-visa/",
+    "/zh/services/australia-visitor-visa/",
+    "/zh/services/uk-schengen-visa/",
+    "/zh/services/korea-group-visa/",
+    "/zh/services/japan-visa/",
+    "/zh/services/taiwan-entry-permit/"
+   ]
+  },
+  "study-visa": {
+   "label": "留學與陪讀",
+   "urls": [
+    "/zh/services/uk-student-visa/",
+    "/zh/services/australia-family-study/",
+    "/zh/services/australia-student-visa-funds/",
+    "/zh/services/japan-coe/"
+   ]
+  },
+  "work-visa": {
+   "label": "工作簽證",
+   "urls": [
+    "/zh/services/japan-gijinkoku-change/",
+    "/zh/services/graduate-job-search-visas/",
+    "/zh/services/singapore-work-pass-support/",
+    "/zh/services/korea-work-visa/",
+    "/zh/services/austria-red-white-red-card/",
+    "/zh/services/new-zealand-aewv/"
+   ]
+  },
+  "residence": {
+   "label": "移居與身分",
+   "urls": [
+    "/zh/services/caribbean-citizenship/",
+    "/zh/services/australia-healthcare-sponsorship/",
+    "/zh/services/australia-early-childhood/",
+    "/zh/services/australia-hong-kong-stream/",
+    "/zh/services/australia-nz-teaching/"
+   ]
+  },
+  "work-exchange": {
+   "label": "打工度假",
+   "urls": [
+    "/zh/work-travel-alliance/",
+    "/zh/services/belgium-working-holiday/"
+   ]
+  },
+  "seasonal": {
+   "label": "季節工作",
+   "urls": [
+    "/zh/services/uk-seasonal-worker/",
+    "/zh/us-swt-work-travel-support/",
+    "/zh/services/us-camp-work/"
+   ]
+  },
+  "host": {
+   "label": "互惠與換宿",
+   "urls": [
+    "/zh/services/au-pair-support/",
+    "/zh/services/work-exchange-support/"
+   ]
+  }
+ },
+ "/zh/services/categories/living/": {
+  "family-support": {
+   "label": "住宿與監護",
+   "urls": [
+    "/zh/services/homestay/",
+    "/zh/services/uk-ireland-homestay/",
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fstation-dispatch-emergency-coordination%2F",
+    "/zh/services/uk-rental-support/",
+    "/zh/services/hong-kong-minor-guardianship-homestay/",
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Facademic-guardianship-family-office%2F"
+   ]
+  },
+  "home-finance": {
+   "label": "稅務與房產",
+   "urls": [
+    "/zh/services/uk-tax-support/",
+    "/zh/cross-border-property-management/"
+   ]
+  },
+  "travel": {
+   "label": "旅行與親子",
+   "urls": [
+    "/zh/services/travel-planning/",
+    "/zh/services/travel-services/",
+    "/zh/services/seoul-family-kpop-experience/"
+   ]
+  }
+ },
+ "/zh/services/categories/partners/": {
+  "education-partnerships": {
+   "label": "機構合作",
+   "urls": [
+    "/zh/education-partners/",
+    "/zh/healthbridge/"
+   ]
+  },
+  "events": {
+   "label": "會展與會議",
+   "urls": [
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Feducation-fairs-institutional-delegations%2F",
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Facademic-conferences-roundtables%2F"
+   ]
+  },
+  "institutional-support": {
+   "label": "資助與認證",
+   "urls": [
+    "/zh/services/grant-funding/",
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Feducation-institution-accreditation-support%2F"
+   ]
+  },
+  "development": {
+   "label": "市場拓展",
+   "urls": [
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Finstitutional-market-entry%2F"
+   ]
+  },
+  "training": {
+   "label": "培訓與測評",
+   "urls": [
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fexecutive-education-training%2F",
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fdigital-learning-assessment-tools%2F"
+   ]
+  }
+ },
+ "/zh/services/categories/publishing/": {
+  "language-documents": {
+   "label": "翻譯與文件",
+   "urls": [
+    "/zh/services/language-context-studio/",
+    "mailto:office@overseasuk.com?subject=海外文件驗證與代辦諮詢",
+    "/zh/services/language-context-studio/#business-confidentiality",
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fcompliance-file-audit-copy%2F"
+   ]
+  },
+  "editorial": {
+   "label": "編輯與出版",
+   "urls": [
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fpublishing-editorial-production%2F",
+    "https://translate.google.com/translate?sl=auto&tl=zh-TW&u=https%3A%2F%2Foverseasuk.com%2Fservices%2Fresearch-policy-briefing%2F",
+    "/zh/services/portfolio-website-support/",
+    "/zh/services/custom-lesson-plans-teaching-materials/"
+   ]
+  },
+  "business": {
+   "label": "跨境商務",
+   "urls": [
+    "/zh/services/international-sourcing/",
+    "/zh/services/japan-market-entry/",
+    "/zh/services/japan-company-support/",
+    "/zh/services/business-transfer/",
+    "/zh/services/uk-company-registration-business-bank-account/"
+   ]
+  },
+  "digital": {
+   "label": "數碼工具",
+   "urls": [
+    "/zh/services/ai-workflow-automation/",
+    "/zh/services/ai-tool-shop/"
+   ]
+  }
+ }
+}

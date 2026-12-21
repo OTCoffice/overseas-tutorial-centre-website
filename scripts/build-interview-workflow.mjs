@@ -1,5 +1,6 @@
 import {BaseBuilder} from '@workflow/builders';
 import {resolve} from 'node:path';
+import normalizeDirectories from '../lib/navigation/index.cjs';
 import {mkdir, readdir, cp, rm, readFile, writeFile} from 'node:fs/promises';
 class InterviewWorkflowBuilder extends BaseBuilder{
  async build(){
@@ -21,4 +22,5 @@ for(const entry of await readdir('.')){
  if(entry.startsWith('.')||excluded.has(entry))continue;
  await cp(entry,resolve('public',entry),{recursive:true,filter:source=>!source.split(/[\\/]/).some(part=>part==='node_modules'||part==='src'||part.startsWith('.'))});
 }
+normalizeDirectories(resolve('public'));
 console.log('Interview workflow and static site build complete.');

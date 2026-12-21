@@ -1,0 +1,91 @@
+{
+  "/zh/services/australia-hong-kong-stream/": {
+    "tabs":{"簽證階段":["臨時簽","永居"],"辦理方式":["代理自辦"]},
+    "hero":{},"notes":"以下一般目錄均為 .em-tabs button[data-subject]，保留全部及清除篩選按鈕。"
+  },
+  "/zh/services/australia-nz-teaching/": {
+    "tabs":{"澳洲":["澳洲課程","澳洲門檻","澳洲移民"],"新西蘭":["新西蘭課程","新西蘭門檻","新西蘭移民"],"選校參考":["兩國比較"]},
+    "hero":{},"notes":"首屏的四個步驟是跨目的地的規劃提示，沒有混入國家按鈕。"
+  },
+  "/zh/services/australia-working-holiday/": {
+    "tabs":{"簽證申請":["首簽申請","二三簽新規"],"工作規定":["指定工作","工作稅務"],"查詢工具":["官方工具"]},
+    "hero":{},"notes":"護照類型為獨立篩選條件。"
+  },
+  "/zh/services/btec-hnd-progression/": {
+    "tabs":{"升學地區":["英國銜接","香港銜接","澳門台灣","內地升學"],"修讀方式":["線上兼讀"],"資格說明":["先看定位"]},
+    "hero":{},"notes":"首屏四個例子均屬於港校入學參考。"
+  },
+  "/zh/services/btec-hong-kong-universities/": {
+    "tabs":{"入學資格":["BTEC三級","HND"],"報讀規則":["先分清","插班規則"],"相關服務":["OTC服務"]},
+    "hero":{"入學資格":["BTEC 三級","HND"],"報讀規則":["先分清","插班"]},"notes":"以 .hf-label 文字匹配，保留 BTEC 三級 的空格。"
+  },
+  "/zh/services/chinese-major-abroad/": {
+    "tabs":{"升學與就業":["教中文","讀碩士"],"準備事項":["選語言","證書"]},
+    "hero":{},"notes":"把發展路線與所需準備分開。"
+  },
+  "/zh/services/course-description/": {
+    "tabs":{},"hero":{"課程資料":["雙語範本","各國要求","學分對照"],"製作服務":["製作流程","逐科報價"]},"notes":"#hero-facts a .hf-value 的直屬文字。"
+  },
+  "/zh/services/diploma-to-degree-abroad/": {
+    "tabs":{"升學地區":["英國","韓國","澳洲","其他地區"],"英國銜接途徑":["英國大三 Top-up","OTHM Level 5"],"簽證與工作":["簽證打工"]},
+    "hero":{"院校目錄":["各地院校"],"英國銜接途徑":["英國大三","OTHM"],"升學準備":["一年預算","工作","申請"]},
+    "notes":"#hero-facts a .hf-value 只取直屬文字。#uk-section 保留 all，optgroup 分為入學資格與途徑(othm,china,limited,scotland,otherDegree,transfer)、英國地區(london,central,north,south,wales)、授課方式與地點(online,partner,overseas)、其他升學地區(korea,au,other)、簽證與工作(rules)。保留 tab-all、uk-top-up、othm-level-5 等 id 及 #uk-award 聯動。"
+  },
+  "/zh/services/france-international-trade-masters/": {
+    "tabs":{},"hero":{"院校與課程":["課程比較"],"申請準備":["績點試算","大二規劃"],"辦理方式":["申請方式"]},"notes":".service-hero-panel a > strong；下方 #fm-filter 方向單一。"
+  },
+  "/zh/services/german-course/": {
+    "tabs":{},"hero":{"課程學習":["語音課堂","分級課程","學習安排"],"相關服務":["服務內容"]},"notes":".service-hero-panel a > strong；服務內容鏈接至 /zh/services/，其餘均為頁內錨點。"
+  },
+  "/zh/services/germany-dual-goettingen/": {
+    "tabs":{},"hero":{"課程與職位":["企業項目","雙元本科"],"申請要求":["簽證要求"],"相關服務":["委託服務"]},"notes":"僅補 .service-hero-panel a > strong；另有 .cd-tab 由標準目錄處理。"
+  },
+  "/zh/services/high-school-to-degree/": {
+    "tabs":{"銜接資格":["國內學歷","OTHM"],"升學地區":["英國升本","亞洲本科"]},
+    "hero":{"銜接資格":["國內學歷","OTHM"],"升學地區":["英國升本","亞洲本科"]},"notes":".oah-facts a[data-hf-sub] > strong 直屬文字，無 #hero-facts。"
+  },
+  "/zh/services/hk-dse-pathways/": {
+    "tabs":{"升學地區":["港校出路","英國直入","澳洲等地"],"銜接途徑":["預科路線"],"考試準備":["先搞清","溫書分配"],"相關服務":["OTC服務"]},
+    "hero":{"升學地區":["港校出路","英國直入","澳洲等地"],"銜接途徑":["預科路線"],"考試準備":["先搞清","溫書分配"],"相關服務":["OTC服務"]},"notes":"以 .hf-label 匹配。"
+  },
+  "/zh/services/hong-kong-university-transfer/": {
+    "tabs":{"目標院校":["港校三大","理大城大"],"申請準備":["先分清","準備路線"],"相關服務":["OTC服務"]},
+    "hero":{"目標院校":["港校三大","理大城大"],"申請準備":["先分清","準備路線"],"相關服務":["OTC服務"]},"notes":"以 .hf-label 匹配。"
+  },
+  "/zh/services/international-transfer/": {
+    "tabs":{"精選目的地":["重點國家"],"按地區查找":["歐洲","北美","大洋洲","亞洲","中東","中南美","非洲"]},
+    "hero":{"精選目的地":["重點國家"],"按地區查找":["歐洲","北美","大洋洲","亞洲","中東","中南美","非洲"]},"notes":".em-tabs button[data-tab]，預設 featured 並無全部；hero 用 .hf-label。"
+  },
+  "/zh/services/japan-care-study/": {
+    "tabs":{"升學選擇":["學校"],"學費支援":["修學貸款","法人支援"]},
+    "hero":{},"notes":"院校與資助途徑分開。"
+  },
+  "/zh/services/japan-gijinkoku-change/": {
+    "tabs":{"申請準備":["申請條件","提出文件","手數料"],"審查進度":["審查時間","等候期間"],"其他選擇":["其他路線"]},
+    "hero":{"申請準備":["提出文件","手數料"],"審查進度":["審查時間","特例期間"]},"notes":"首屏與目錄的特例期間、等候期間用詞不同。"
+  },
+  "/zh/services/korea-transfer-application/": {
+    "tabs":{"院校地區":["首爾","京畿仁川","地方"],"專業方向":["旅遊酒店"]},
+    "hero":{"招生資料":["簡章精選"],"首爾院校":["首爾名校","首爾其他"],"首都圈其他院校":["京畿仁川"],"地方院校":["地方國立","地方私立"]},"notes":"旅遊酒店不得與地區並列。首屏按原 #sec-* 跳轉保留。"
+  },
+  "/zh/services/mainland-kaoyan/": {
+    "tabs":{},"hero":{"報考規劃":["擇校選專"],"英語專業升學":["英專考研","英語本科跨考"],"考試與錄取":["初試準備","複試輔導","調劑申請"]},"notes":"nav[aria-label=考研分類] a > span，不要把頁面各詳情彈窗的按鈕當成篩選項。"
+  },
+  "/zh/services/mba-programmes/": {
+    "tabs":{"升學地區":["英國MBA","美國MBA","歐洲MBA","亞太加澳"],"費用與資助":["先算帳","獎學金"],"相關服務":["OTC服務"]},
+    "hero":{"升學地區":["英國","美國","歐洲","亞太加澳"],"費用與資助":["先算帳","獎學金"],"相關服務":["OTC服務"]},"notes":"hero 使用 .hf-label，不含 MBA 後綴。"
+  },
+  "/zh/services/taiwan-australia-study/": {
+    "tabs":{},"hero":{"申請背景":["高職","學測"],"課程層級":["預科","學士"]},"notes":"#hero-facts a[data-t] 使用 .hf-label，.au-tools 首個 select 保留全部類別，以 optgroup 將高職及學測與預科及學士分開。"
+  },
+  "/zh/services/uk-global-talent-support/": {
+    "tabs":{},"hero":{"申請準備":["學術路線","研究成果"],"委託辦理":["申請服務","費用"]},"notes":".service-hero-panel a > strong。"
+  },
+  "/zh/services/university-application-advisory/": {
+    "tabs":{},"hero":{"選校查詢":["國家與地區","官方院校名錄"],"申請協助":["申請服務","流程費用"]},"notes":"僅補 .service-hero-panel a > strong；.cd-tab 依標準目錄處理。#university-country 已獨立，重設、上一頁、下一頁保留。"
+  },
+  "/zh/services/vocational-quals-hong-kong/": {
+    "tabs":{"院校認可情況":["未點名","已點名"],"文憑類型":["海外文憑"],"報讀指南":["先讀懂"],"相關服務":["OTC服務"]},
+    "hero":{"院校認可情況":["未點名","已點名"],"文憑類型":["海外文憑"],"報讀指南":["先讀懂"]},"notes":"以 .hf-label 匹配。"
+  }
+}
