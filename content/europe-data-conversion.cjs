@@ -8,13 +8,13 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/">留學申請</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/study/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['總覽','德國院校','愛爾蘭校','費用簽證','服務內容'].map(t => ({ id: t, label: t }));
+  const tabs = ['總覽','德國院校','愛爾蘭校','理科轉數','聯合碩士','費用簽證','服務內容'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '逐校對照', subtitle: '德國院校、愛爾蘭轉換課程、費用與留居；按頁籤篩選，或搜尋校名。',
+    title: '逐校對照', subtitle: '社科轉數據看德國院校、愛爾蘭校；理科看理科轉數；全獎看聯合碩士。排名為 QS 2027 綜合排名。',
     searchPlaceholder: '搜尋 校名、學費、留居', groupTitle: '逐校對照',
-    tabs, tipLabel: '先說清楚', tip: '德國社會數據碩士多看數學統計先修學分；巴符州非歐盟每學期 €1,500；以當年官網為準。',
+    tabs, tipLabel: '先說清楚', tip: '德國數據碩士多看數學統計先修學分；巴符州非歐盟每學期 €1,500；聯合碩士多在 1 月截止；以當年官網為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
