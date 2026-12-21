@@ -4,10 +4,10 @@
   "file": "zh/services/theology-religious-studies/index.html",
   "directory": {
     "title": "神學宗教",
-    "subtitle": "先試讀、再學語言、後讀學位：拉丁希臘希伯來文、免費公開課與牛津網課，英國、歐洲、北美、亞太神學與宗教研究課程，以及獎學金與出路；附官方說明與中文詳情。",
-    "searchPlaceholder": "院校、國家、語言",
+    "subtitle": "比較神學與宗教研究學位、古典語言課程和免費網課。想試讀民俗學，可在歐洲分類查看塔爾圖大學的課程與田野研究。",
+    "searchPlaceholder": "院校、國家、民俗學、語言",
     "tipLabel": "起步順序",
-    "tip": "網上課或暑校試讀 → 古典語言打底 → 申請本科、轉系或碩士。精選名單，非完整目錄；核對日期 2026-12-04，學費及截止日以官方為準。",
+    "tip": "可先試讀公開課或研究文章，再核對課程的授課與田野語言。精選資料於 2026 年 12 月 4 日整理，塔爾圖大學資料於 12 月 21 日補充。",
     "groupTitle": "全部課程與院校",
     "tabs": [
       {
@@ -991,6 +991,62 @@
       {
         "tab": "eu",
         "group": "europe",
+        "id": "tartu-folklore",
+        "region": "波羅的海 · 愛沙尼亞",
+        "title": "塔爾圖大學｜民俗學與應用文化遺產",
+        "badge": "碩士",
+        "chips": [
+          "英語授課",
+          "2 年",
+          "120 ECTS"
+        ],
+        "desc": "<p>University of Tartu · Folkloristics and Applied Heritage Studies</p><p>課程有實習和田野訓練。畢業可寫論文，也可做展覽、系列播客或手藝紀錄，另交書面研究。</p><p>考慮第二個碩士，可以先<a href=\"https://ojs.utlib.ee/index.php/JEF/article/download/24210/18409/35334\" target=\"_blank\" rel=\"noopener noreferrer\">免費讀一篇民間信仰田野研究</a>，看看自己最想接著問什麼。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ut.ee/en/curriculum/folkloristics-and-applied-heritage-studies"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>校方列出的學歷要求為學士或同等資格，另須符合英語要求。2027 年申請期為 1 月 2 日至 3 月 15 日。英文動機信與面試各佔一半。可附上最多五份過往的田野、工藝或策展資料。</p><p>若用 IELTS Academic，總分至少 6.0、單項至少 5.5。2026 年 1 月 21 日起考的 TOEFL iBT 總分及各項均須達 4.0。豁免資格請查校方規定。</p><p>按校方現列費率，未持有歐盟、歐洲經濟區或瑞士國籍，且無永久居留等學費豁免資格的學生，每年學費為 €4,800。2027 年入學費率和課表以當年度公告為準。</p><p>2024 年版專題指引列有實習或田野課程。若想記錄民間節慶，可以先擬好訪談對象、工作語言、同意方式及時程，再和老師討論可行性。</p><p><a href=\"https://kultuuriteadused.ut.ee/sites/default/files/2025-01/Folk_Heritage_MA_project_guidelines_Dec_2024_with_annexes.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">專題與田野指引</a> · <a href=\"https://ut.ee/en/english-language-requirements\" target=\"_blank\" rel=\"noopener noreferrer\">英語要求</a> · <a href=\"https://ut.ee/en/content/bachelors-and-masters-studies-university-tartu\" target=\"_blank\" rel=\"noopener noreferrer\">招生日期</a></p><p><small>來源為塔爾圖大學招生頁及學系專題指引。2026 年 12 月 21 日核對。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "group": "europe",
+        "id": "tartu-religion",
+        "region": "波羅的海 · 愛沙尼亞",
+        "title": "塔爾圖大學｜宗教研究方向",
+        "badge": "碩士",
+        "chips": [
+          "主要用愛沙尼亞語",
+          "宗教人類學"
+        ],
+        "desc": "<p>University of Tartu · Religious Studies</p><p>可從宗教人類學、宗教心理學或科學與宗教的關係切入。碩士主要用愛沙尼亞語授課，只有部分課程以英語授課。</p><p>若只考慮英授，想研究的是日常儀式、傳說與地方信仰，可以先看同校民俗學課程，再詢問有沒有老師能指導自己的題目。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://usuteaduskond.ut.ee/en/content/masters-studies"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>校方把神學、宗教教育和宗教研究列為三個不同方向。宗教研究接受跨學科的研究題目，可選傳統論文或配合其他學院修課的實作專題。</p><p>選校前先向學系確認授課、考核、論文和指導的語言。田野工作另需評估當地訪談語言，尤其是口述資料的轉寫與翻譯。</p><p><small>來源為塔爾圖大學神學與宗教研究學院碩士課程說明。2026 年 12 月 21 日核對。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "group": "europe",
+        "id": "tartu-reading",
+        "region": "波羅的海 · 愛沙尼亞",
+        "title": "試讀｜從一段口述看民間信仰",
+        "badge": "免費全文",
+        "chips": [
+          "英文",
+          "16 頁",
+          "田野研究"
+        ],
+        "desc": "<p>塔爾圖大學兩位研究者記下了一位維普斯族長者講述的瀕死經驗，討論當地信仰和東正教傳統怎樣出現在她的敘述裡。</p><p>試著讀兩頁，圈出一句讓你想追問的話，再看看作者怎麼解讀。<a href=\"https://ojs.utlib.ee/index.php/JEF/article/download/24210/18409/35334\" target=\"_blank\" rel=\"noopener noreferrer\">開啟全文 PDF</a></p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ojs.utlib.ee/index.php/JEF/article/download/24210/18409/35334"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>Madis Arukask 與 Eva Saar 在〈A Near-Death Experience Narrated by a Vepsian Woman〉中，收錄一段從維普斯語譯出的個人敘事。田野地點在俄羅斯西北部，文章刊於 2024 年《Journal of Ethnology and Folkloristics》第 18 卷第 1 期，頁 113–128。</p><p>自學練習可以分兩次做。第一次只記受訪者自己的說法，第二次再對讀作者的分析。把兩者放在一起，試寫一個不預設答案的訪談問題。這是自學建議，並非校方入學測驗。</p><p><small>來源為塔爾圖大學圖書館期刊平台的研究原文。2026 年 12 月 21 日核對。</small></p>"
+      },
+      {
+        "tab": "eu",
+        "group": "europe",
         "region": "比利時 魯汶",
         "title": "魯汶學士",
         "chips": [
@@ -1817,11 +1873,10 @@
         "region": "OTC",
         "title": "服務費用",
         "chips": [
-          "逐課程確認",
-          "先報價",
+          "申請代辦",
           "第三方另計"
         ],
-        "desc": "<p>OTC 合作院校可免費代辦；非合作院校按課程及院校逐一確認報價，開始前書面列明範圍。申請費、語言考試、翻譯公證由第三方收取。</p>",
+        "desc": "<p>專業申請代辦費人民幣2,800元／5所非佣金院校。已核實合作院校的適用課程免代辦費。申請費、語言考試、翻譯及公證等第三方費用另計。</p>",
         "badge": "服務",
         "note": "網課、暑校報名一般可自行在官網完成，不必付費代辦。",
         "noteLabel": "說明"
@@ -1964,8 +2019,8 @@
       {
         "id": "europe",
         "label": "歐洲課程",
-        "desc": "比利時、荷蘭、北歐、羅馬；多數英文授課",
-        "heroNote": "學費較低多英授",
+        "desc": "愛沙尼亞民俗與宗教研究、比利時、荷蘭、北歐、羅馬",
+        "heroNote": "民俗學與宗教研究",
         "anchor": "sec-europe"
       },
       {
@@ -1993,10 +2048,15 @@
         "id": "apply",
         "label": "申請問答",
         "desc": "OTC 服務、費用及常見問題",
-        "heroNote": "逐課程報價",
+        "heroNote": "申請與費用",
         "anchor": "sec-apply"
       }
     ],
-    "footer": "<p>OTC 合作院校可免費代辦；非合作院校按課程及院校逐一確認報價。錄取、學費及簽證由院校及各國移民機關決定。</p>"
-  }
+    "footer": "<p>學費、錄取結果與簽證要求分別以院校和相關主管機關最新公告為準。</p>"
+  },
+  "shareImageZh": "/assets/social/theology-religious-studies-share-20261204.png",
+  "socialImageVersion": "v=20261204-us-style",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only"
 }
