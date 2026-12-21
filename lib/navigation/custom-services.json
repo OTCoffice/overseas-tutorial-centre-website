@@ -27,9 +27,8 @@
     "tabs":{},"hero":{"課程資料":["雙語範本","各國要求","學分對照"],"製作服務":["製作流程","逐科報價"]},"notes":"#hero-facts a .hf-value 的直屬文字。"
   },
   "/zh/services/diploma-to-degree-abroad/": {
-    "tabs":{"升學地區":["英國","韓國","澳洲","其他地區"],"英國銜接途徑":["英國大三 Top-up","OTHM Level 5"],"簽證與工作":["簽證打工"]},
-    "hero":{"院校目錄":["各地院校"],"英國銜接途徑":["英國大三","OTHM"],"升學準備":["一年預算","工作","申請"]},
-    "notes":"#hero-facts a .hf-value 只取直屬文字。#uk-section 保留 all，optgroup 分為入學資格與途徑(othm,china,limited,scotland,otherDegree,transfer)、英國地區(london,central,north,south,wales)、授課方式與地點(online,partner,overseas)、其他升學地區(korea,au,other)、簽證與工作(rules)。保留 tab-all、uk-top-up、othm-level-5 等 id 及 #uk-award 聯動。"
+    "tabs":{"升學地區":["英國","韓國","澳洲","其他地區"]},
+    "notes":"頁首按正文六節排列。英國課程的銜接途徑與文憑專業在英國篩選下顯示。簽證與打工獨立於院校目錄。"
   },
   "/zh/services/france-international-trade-masters/": {
     "tabs":{},"hero":{"院校與課程":["課程比較"],"申請準備":["績點試算","大二規劃"],"辦理方式":["申請方式"]},"notes":".service-hero-panel a > strong；下方 #fm-filter 方向單一。"
