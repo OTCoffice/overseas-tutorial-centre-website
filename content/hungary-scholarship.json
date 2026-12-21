@@ -187,11 +187,12 @@
       "id": "service",
       "tab": "service",
       "title": "OTC 協助範圍",
-      "desc": "<p>可自行免費使用官方申請渠道。OTC 可協助選校比較、材料清單及時程整理；如需個別諮詢或文件服務，先書面確認範圍與費用，不承諾錄取、獲獎或移民結果。</p><p><a href=\"/zh/services/affordable-study-abroad/\">平價留學</a> · <a href=\"/zh/government-scholarships/\">政府獎學金目錄</a> · <a href=\"mailto:office@overseasuk.com\">聯絡 OTC</a></p>",
+      "desc": "<p>可自行免費使用官方申請渠道。OTC 可協助選校比較、材料清單及時程整理；獎學金代辦人民幣 ¥3,800，未獲獎退還一半；委託前書面確認服務範圍與退款條件。不承諾錄取、獲獎或移民結果。</p><p><a href=\"/zh/services/affordable-study-abroad/\">平價留學</a> · <a href=\"/zh/government-scholarships/\">政府獎學金目錄</a> · <a href=\"mailto:office@overseasuk.com\">聯絡 OTC</a></p>",
       "primary": {
         "label": "官方說明 ↗",
         "href": "https://stipendiumhungaricum.hu/apply/"
       }
     }
-  ]
+  ],
+  "chinaEligibilityHtml": "<article id=\"china-eligibility\" class=\"em-eligibility\"><h3>中國申請資格</h3><p>中國大陸派出方為國家留學基金委（CSC 歐洲事務部）。2024 年互換獎學金簡章規定，碩士類限應屆本科畢業生、碩士一年級在讀生；CSC 不直接受理個人申請，由所在單位及受理單位推薦、審核。</p><p>已畢業往屆生不能只憑匈方開放申請便認定符合中國派出資格；2027/28 以 <a href=\"https://www.csc.edu.cn/\">CSC 當年公告</a> 為準。<a href=\"https://stipendiumhungaricum.hu/partners/\">查匈方派出方名單</a>。</p><div class=\"cd-btns\"><a class=\"cd-p\" href=\"https://gjjlc.lnu.edu.cn/__local/F/73/32/37BC52C1D5C4D0256242F8C2184_E064FF2B_25321.pdf\" target=\"_blank\" rel=\"noopener\">官方說明</a><button class=\"cdx-btn\" type=\"button\" onclick=\"this.closest('article').querySelector('details').open=!this.closest('article').querySelector('details').open\">詳情</button></div><details><summary>往年簡章摘要</summary><p>2024 年簡章第三部分列選派資格；第四部分說明申請須經所在單位同意，向受理單位提交，由受理單位統一推薦。匈方仍須審核錄取。核對：2026-12-21；非 2027/28 中國選拔公告。</p></details></article>"
 }
