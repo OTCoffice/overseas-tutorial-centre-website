@@ -827,6 +827,7 @@
         },
         "group": "east-asia"
       },
+      {"tab":"asia","id":"korea-group-visa","region":"韓國","badge":"短期入境","title":"韓國團簽","chips":["團體免簽","C-3-2","武漢領區"],"desc":"赴韓觀光先分清團體免簽和簽證費減免。附指定旅行社查詢入口和付款前的問法。","primary":{"label":"官方說明","href":"https://www.mofa.go.kr/cn-xian-zh/brd/m_692/view.do?seq=760985"},"secondary":{"label":"查看專頁","href":"/zh/services/korea-group-visa/"},"group":"east-asia"},
       {"tab":"asia","id":"japan-coe","region":"日本","badge":"留學入境","title":"日本留學 COE","chips":["代理申請","逾期補交","日文範例"],"desc":"留學 COE 校內截止後，查閱三校例子，確認能否補交及送件日期。","primary":{"label":"官方說明","href":"可由符合規定的接收機構職員等代理。學校不再代辦時，先核實遞件資格和主管入管局。"},"secondary":{"label":"查看專頁","href":"/zh/services/japan-coe/"},"group":"east-asia"},
       {
         "tab": "asia",
@@ -1079,8 +1080,8 @@
       {
         "id": "east-asia",
         "label": "東亞",
-        "desc": "日本：留學 COE、高才積分、留學轉工與介護",
-        "heroNote": "日本留學、轉技人國、介護",
+        "desc": "韓國團簽、日本留學 COE、高才積分、留學轉工與介護",
+        "heroNote": "韓國團簽、日本留學與就業",
         "anchor": "sec-east-asia"
       },
       {
