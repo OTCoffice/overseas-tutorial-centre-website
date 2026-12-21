@@ -1,10 +1,10 @@
 {
  "slug": "japan-working-holiday",
  "path": "/zh/services/japan-working-holiday/",
- "name": "日本打工",
- "sub": "日本打工度假｜台灣青年資格・兩人同行工作・預算稅金",
- "summary": "日本打工度假：台灣青年 18–30 歲、每年 10,000 名額、2026 年起一生可申請兩次；兩人一起應徵的度假村、雪場、溫泉旅館、觀光店鋪工作，生活費與稅金提醒。",
- "summaryZh": "日本打工度假：台灣 18–30 歲可申請、每年一萬名額、一生兩次；兩人同行可找度假村、雪場、溫泉旅館工作。",
+ "name": "日本打工度假",
+ "sub": "台灣申請人｜領證與入境",
+ "summary": "領證前先到日本玩，打工度假的一年怎麼算？另整理申請資格、兩人同行求職及生活預算。",
+ "summaryZh": "台灣申請人領取日本打工度假簽證前，先去日本觀光怎麼入境？查閱自助機流程、領證期限、在留期間及日文例句。",
  "audience": "18 至 30 歲、想去日本打工度假一年的台灣青年，特別是想跟朋友一起去的人。",
  "items": [
   [
@@ -24,67 +24,77 @@
    "預算、稅金、保險。"
   ]
  ],
- "materials": "護照、戶籍資料、履歷、計劃書、理由書、財力證明、照片。",
+ "materials": "諮詢領證前的行程時，提供申請地、梯次、是否已領證及預計往返日期即可。請勿在公開留言貼出護照或領證憑單。",
  "english": "JAPAN WORKING HOLIDAY",
  "line": "Taiwan · 18–30 · Two-person jobs",
  "related": "/zh/services/japan-internship/",
  "relatedName": "日本實習",
- "titleZh": "日本打工度假｜台灣青年申請資格、兩人一起應徵的工作、生活費與稅金｜海外督導 OTC",
+ "titleZh": "日本打工度假｜簽證領取、赴日觀光與打工準備｜海外督導 OTC",
  "shareImageZh": "/assets/social/japan-working-holiday-share-20261217.png",
  "socialImageVersion": "v=20261217-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "feeScope": "依協助項目報價。",
  "thirdPartyCosts": "機票、生活費、保險由本人支付。",
  "outcomes": "簽證核發與工作錄取由相關機關及雇主決定，OTC 不作保證。",
- "intro": "日本給台灣青年每年一萬個打工度假名額，18 到 30 歲可申請，2026 年 2 月起一生可以申請兩次。想跟朋友一起去，最好找的是度假村打工：很多職缺寫明兩人一起應徵可以，還附宿舍。日語 N2 可以挑接客、櫃台這類時薪較好的工作。",
+ "intro": "持有載明身分證字號的有效台灣護照，已通過打工度假申請但還沒領證，這趟只去觀光，可依一般外國旅客指示辦理短期免簽入境。如獲准「短期滯在」，這趟不計入打工度假的一年，期間也不能打工。",
  "cards": [
   [
    "簽證規則",
    "申請資格",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">台灣青年資格 <i>Eligibility</i></span><span class=\"ap-v ok\">18–30 歲</span></p><p class=\"ap-en\">Working Holiday Visa</p><div class=\"ap-tags\"><span>18至30歲</span><span>台灣戶籍</span><span>最多兩次</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>年齡</dt><dd class=ap-yes>申請時 18 至 30 歲</dd><dt>次數</dt><dd class=ap-yes>2026 年 2 月起一生最多兩次</dd><dt>名額</dt><dd class=ap-score>每年 10,000 名</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>名額一年一萬，近年申請人數沒用滿，條件符合基本都有機會。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">台灣青年資格 <i>Eligibility</i></span><span class=\"ap-v ok\">18–30 歲</span></p><p class=\"ap-en\">Working Holiday Visa</p><div class=\"ap-tags\"><span>18至30歲</span><span>居住台灣</span><span>最多兩次</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>年齡</dt><dd class=ap-yes>申請時 18 至 30 歲</dd><dt>次數</dt><dd class=ap-yes>2026 年 2 月起一生最多兩次</dd><dt>名額</dt><dd class=ap-score>每年 10,000 名</dd></dl></div><p class=\"ap-hl\">申請時須居住在台灣，並持有載明身分證字號的有效台灣護照。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
-     "href": "https://www.mofa.go.jp/mofaj/toko/visa/working_h.html"
+     "href": "https://www.koryu.or.jp/tw/visa/taipei/working/guide2026/index.html"
     },
-    "more": "<p>日本外務省說明：台灣出身者參加日本打工度假，一生可參加兩次；日方每年給台灣 10,000 個名額。台日換函修訂自 2026 年 2 月 1 日實施，年齡 18 至 30 歲。</p><p class=\"cd-src\">來源：日本外務省打工度假制度頁、公視新聞（2026）。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+    "more": "<p>申請人須以度假為主，備妥返台機票或足夠購票的費用，以及初期生活費。未領已合格的簽證或領取後未使用而失效，除特殊情形外也會計入核發次數。</p><p class=\"cd-src\">中文摘要 · 日本台灣交流協會《日台打工度假制度簽證須知》 · 核對於 2026-12-21</p>"
    }
   ],
   [
    "簽證規則",
    "申請時程",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">每年兩期 <i>Application rounds</i></span><span class=\"ap-v tbd\">前期＋後期</span></p><p class=\"ap-en\">Japan-Taiwan Exchange Association</p><div class=\"ap-tags\"><span>四月前期</span><span>十月後期</span><span>本人親送</span></div><div class=\"ap-g\"><b>2026 年</b><dl><dt>前期</dt><dd class=ap-score>4 月 20 日至 4 月 30 日受理</dd><dt>後期</dt><dd class=ap-score>10 月 19 日至 10 月 30 日受理</dd><dt>送件</dt><dd class=ap-tbd>本人到台北或高雄事務所，不能代送</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>兩個人要一起去，就約好同一期送件，放榜時間才會一樣。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">每年兩期 <i>Application rounds</i></span><span class=\"ap-v tbd\">前期＋後期</span></p><p class=\"ap-en\">Japan-Taiwan Exchange Association</p><div class=\"ap-tags\"><span>四月前期</span><span>十月後期</span><span>本人親送</span></div><div class=\"ap-g\"><b>2026 年</b><dl><dt>前期</dt><dd class=ap-score>4 月 20 日至 4 月 30 日受理</dd><dt>後期</dt><dd class=ap-score>10 月 19 日至 10 月 30 日受理</dd><dt>送件</dt><dd class=ap-tbd>本人到台北或高雄事務所，不能代送</dd></dl></div><p class=\"ap-hl\">2026 年前期已截止領證，第二期合格者須在 2027/6/11 前完成領證（含當日）。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
-     "href": "https://news.pts.org.tw/article/809058"
+     "href": "https://www.koryu.or.jp/tw/visa/taipei/working/guide2026/index.html"
     },
-    "more": "<p>日本台灣交流協會每年分前期、後期受理打工度假申請，須本人親赴台北或高雄事務所遞件，不接受郵寄或代理。2026 年前期 4 月 20 日至 30 日，後期 10 月 19 日至 30 日。2027 年時程以交流協會公告為準。</p><p class=\"cd-src\">來源：民報、聯合新聞網整理交流協會公告。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+    "more": "<p>申請與領證分開辦理。2026 年前期領證至 12 月 18 日，後期自 12 月 14 日至 2027 年 6 月 11 日。逾期視為放棄。即使委託代領，申請人領證時也須在台灣。<a href=\"https://www.koryu.or.jp/tw/visa/taipei/working/guide2026/detail2/index.html\">領證文件及代領條件</a></p><p class=\"cd-src\">中文摘要 · 日本台灣交流協會《日台打工度假制度簽證須知》 · 核對於 2026-12-21</p>"
    }
   ],
   [
    "簽證規則",
    "停留打工",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">停留一年可打工 <i>Stay and work</i></span><span class=\"ap-v ok\">一年</span></p><p class=\"ap-en\">Up to 1 year</p><div class=\"ap-tags\"><span>停留一年</span><span>免簽證費</span><span>不限工時</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>停留</dt><dd class=ap-yes>最長一年</dd><dt>簽證費</dt><dd class=ap-yes>免費</dd><dt>目的</dt><dd class=ap-tbd>以度假為主、打工補貼旅費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>簽證本身免費，但要準備初期生活費的財力證明。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">停留一年可打工 <i>Stay and work</i></span><span class=\"ap-v ok\">一年</span></p><p class=\"ap-en\">Up to 1 year</p><div class=\"ap-tags\"><span>停留一年</span><span>免簽證費</span><span>特定活動</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>停留</dt><dd class=ap-yes>最長一年</dd><dt>簽證費</dt><dd class=ap-yes>免費</dd><dt>目的</dt><dd class=ap-tbd>以度假為主、打工補貼旅費</dd></dl></div><p class=\"ap-hl\">領證前先去觀光，可參考<a href=\"#before-pickup\">短期入境流程及日文例句</a>。</p>",
    {
-    "chips": []
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.koryu.or.jp/tw/visa/taipei/working/FAQ/index.html"
+    },
+    "more": "<p>打工度假簽證可供入境的期限從當期領證首日計算。領證後以該簽證入境，在留期間依實際上陸許可而定。短期觀光期間不可打工。</p><p class=\"cd-src\">中文摘要 · 日本台灣交流協會《打工度假 Q&A》及短期免簽說明 · 核對於 2026-12-21</p>"
    }
   ],
   [
    "簽證規則",
    "不能做的",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">禁止的工作 <i>Prohibited work</i></span><span class=\"ap-v no\">不可</span></p><p class=\"ap-en\">Adult entertainment</p><div class=\"ap-tags\"><span>酒店陪侍</span><span>夜店</span><span>柏青哥</span></div><div class=\"ap-g\"><b>不可做</b><dl><dt>風俗業</dt><dd class=ap-no>酒店、陪酒、夜店等</dd><dt>博弈</dt><dd class=ap-no>柏青哥店等</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工作看起來太好賺的，先問清楚是什麼店，踩線會影響以後簽證。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">禁止的工作 <i>Prohibited work</i></span><span class=\"ap-v no\">不可</span></p><p class=\"ap-en\">Adult entertainment</p><div class=\"ap-tags\"><span>酒店陪侍</span><span>夜店</span><span>柏青哥</span></div><div class=\"ap-g\"><b>不可做</b><dl><dt>風俗業</dt><dd class=ap-no>酒店、陪酒、夜店等</dd><dt>博弈</dt><dd class=ap-no>柏青哥店等</dd></dl></div><p class=\"ap-hl\">應徵前先向雇主確認營業類別和工作地點。</p>",
    {
-    "chips": []
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.koryu.or.jp/tw/visa/taipei/working/guide2026/index.html"
+    },
+    "more": "<p>打工應以補貼旅費為目的，禁止在酒吧等風化場所與特殊營業場所工作，即使職稱只寫服務人員，也要查清楚營業內容。</p><p class=\"cd-src\">中文摘要 · 日本台灣交流協會《日台打工度假制度簽證須知》 · 核對於 2026-12-21</p>"
    }
   ],
   [
@@ -177,14 +187,44 @@
    "服務費用",
    "打完之後",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">之後怎麼走 <i>Next steps</i></span><span class=\"ap-v tbd\">看規劃</span></p><p class=\"ap-en\">After the visa</p><div class=\"ap-tags\"><span>日本實習</span><span>語言學校</span><span>就職</span></div><div class=\"ap-g\"><b>路線</b><dl><dt>就職</dt><dd class=ap-tbd>找到正職可轉工作簽證</dd><dt>進修</dt><dd class=ap-tbd>讀語言學校或專門學校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想一年後繼續留，在日本期間就要開始找正職。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">之後怎麼走 <i>Next steps</i></span><span class=\"ap-v tbd\">看規劃</span></p><p class=\"ap-en\">After the visa</p><div class=\"ap-tags\"><span>日本實習</span><span>語言學校</span><span>就職</span></div><div class=\"ap-g\"><b>路線</b><dl><dt>就職</dt><dd class=ap-tbd>另查工作簽證資格及申請地點</dd><dt>進修</dt><dd class=ap-tbd>讀語言學校或專門學校</dd></dl></div><p class=\"ap-hl\">日本台灣交流協會列明，打工度假期滿不得延長或變更在留資格。</p>",
    {
     "chips": [],
     "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/japan-internship/"
-    }
+     "label": "官方說明",
+     "href": "https://www.koryu.or.jp/tw/visa/taipei/working/FAQ/index.html"
+    },
+    "more": "<p>打工度假結束後，若有赴日就業或升學計畫，須另外確認適用簽證、申請地點與時程，預留離境及重新申請的時間。</p><p class=\"cd-src\">中文摘要 · 日本台灣交流協會《打工度假 Q&A》 · 核對於 2026-12-21</p>"
    }
   ]
- ]
+ ],
+ "entry": {
+  "airport": "機場有共同自助機時，依現場指示操作，外國旅客用完仍要到指定櫃檯完成入境審查。無須只因打工度假已合格就特地避開自助機。若有疑問，請在審查時向入國審查官確認本次停留資格。",
+  "phrase": "今回は観光です。5日後に帰ります。",
+  "translation": "這次來觀光，五天後回去。請按實際行程說明。",
+  "timing": "打工度假簽證的效期從該期開放領證的第一天算，晚領不會順延。持該簽證赴日並獲准以「特定活動」入境，才從當天起算一年的在留期間。",
+  "example": "以台灣 2026 年第二期為例，領證期間為 2026/12/14 至 2027/6/11，領證後須於 2027/12/14 以前入境。例如 2027 年 1 月赴日觀光五天，回台後於 2 月領證，4 月才以打工度假身分獲准入境，在留期間就從 4 月那次入境當天算。",
+  "sources": [
+   [
+    "外務省免簽條件",
+    "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+   ],
+   [
+    "上陸許可",
+    "https://www.mofa.go.jp/j_info/visit/visa/system/index.html"
+   ],
+   [
+    "入管自助機流程",
+    "https://www.moj.go.jp/isa/06_00024.html"
+   ],
+   [
+    "交流協會簽證問答",
+    "https://www.koryu.or.jp/tw/visa/taipei/working/FAQ/index.html"
+   ],
+   [
+    "第二期公告",
+    "https://www.koryu.or.jp/tw/news/2026/taipei/news_20261211_11002_tw.html"
+   ]
+  ]
+ }
 }
