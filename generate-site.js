@@ -206,5 +206,7 @@ require('./scripts/apply-pay-note.cjs');
 require('./scripts/render-othm-qualifications.cjs');
 require('child_process').execFileSync(process.execPath,['scripts/render-herald.cjs','--service','content/mainland-kaoyan.json','--service','content/taiwan-business-graduate-exam.json'],{stdio:'inherit'});
 require('./scripts/render-stage-design.cjs');
+// Preserve December website gap guides and discovery records.
+require('child_process').execFileSync(process.execPath,["scripts/render-herald.cjs","--service","content/uk-masters-deferral.json","--service","content/poland-masters.json","--service","content/italy-masters.json","--service","content/germany-rental-deposit.json","--service","content/uk-hk-masters-compare.json"],{stdio:'inherit'});
 // 全站 hero＋頂部返回條（必須最後執行）
 for (const f of ['apply-page-hero.cjs','apply-hero-facts.cjs','apply-page-hero.cjs']) require('child_process').execFileSync(process.execPath,[require('path').join(__dirname,'scripts',f)],{stdio:'inherit'});

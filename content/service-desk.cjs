@@ -67,6 +67,10 @@ const groups=[
       ["日本SGU","/zh/services/japan-sgu/","本科與修士申請、英文文書、研究計畫與面試準備。"]
     ]],
     ["graduate-admissions","碩博申請",[
+      ["碩士延期","/zh/services/uk-masters-deferral/","英國授課型碩士錄取後延期入學：各校政策、押金、申請期限及獎學金。"],
+      ["波蘭碩士","/zh/services/poland-masters/","波蘭公立英授商科與金融碩士：2026/27 學費、2027/28 申請及畢業出路。"],
+      ["意大利碩士","/zh/services/italy-masters/","意大利公立英授兩年商科碩士：學費、2027/28 招生、助學金與畢業求職。"],
+      ["英港碩士","/zh/services/uk-hk-masters-compare/","按傳媒、商科、教育與電腦比較英國及香港授課碩士，兼顧學費、入學門檻及畢業去向。"],
       ["博士申請","/zh/services/phd-application-coaching/","研究方向、導師與資助、研究計劃及面試。"],
       ["歐洲讀博","/zh/services/europe-phd/","歐洲 31 國 145 所大學博士：英國全獎、荷蘭北歐受僱、德國免學費、法意西獎學金，按國家分組。"],
       ["德國漢學博士","/zh/services/germany-sinology-phd/","研究秦漢簡牘、明清禁書，還是近代報刊？從你讀過的材料找德國漢學導師，查清指導意願、論文語言和資助來源。"],
@@ -195,6 +199,7 @@ const groups=[
       ["英愛寄宿","/zh/services/uk-ireland-homestay/","2027城市與餐食參考價、未成年住宿及供應商詢價。"],
       ["緊急協調","/services/station-dispatch-emergency-coordination/","住宿、接送、文件與跨時區聯絡，向家長更新進度。"],
       ["英國租房","/zh/services/uk-rental-support/","留學生房源比較、租約資料、退租溝通與押金證據整理。"],
+      ["德國押金","/zh/services/germany-rental-deposit/","德國退租押金、催款、租客協會與法院支付令；跨境追討的管轄與限制。"],
       ["香港監護","/zh/services/hong-kong-minor-guardianship-homestay/","校方要求、住宿比較、照顧責任與家校聯絡。"],
       ["學術監護","/services/academic-guardianship-family-office/","學業進度、學校溝通、家長報告與升學規劃。"],
       ["英國報稅協助","/zh/services/uk-tax-support/","收入文件、中英翻譯與會計師溝通；正式服務按工作量報價。"],

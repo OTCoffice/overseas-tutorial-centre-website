@@ -1,0 +1,115 @@
+{
+  "slug": "italy-masters",
+  "path": "/zh/services/italy-masters/",
+  "name": "意大利碩士",
+  "en": "Italy English-taught Masters",
+  "titleZh": "意大利碩士｜海外督導 OTC",
+  "summaryZh": "意大利公立英授兩年商科碩士：學費、2027/28 招生、助學金與畢業求職。",
+  "parent": "/zh/countries/italy/",
+  "shareImageZh": "/assets/social/italy-masters-share-20261221.png",
+  "socialImageVersion": "v=20261221",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "意大利碩士",
+  "directory": {
+    "title": "意大利碩士",
+    "subtitle": "精選資料，非完整院校名錄。政策及費用以各來源最新公告為準。",
+    "tabs": [
+      {
+        "id": "school",
+        "label": "院校課程"
+      },
+      {
+        "id": "policy",
+        "label": "政策預算"
+      }
+    ],
+    "cards": [
+      {
+        "id": "pavia",
+        "tab": "school",
+        "title": "帕維亞大學 University of Pavia",
+        "region": "帕維亞 · 公立",
+        "desc": "<p>International Business and Entrepreneurship (MIBE) · 中國學生 EUR 1,020/年（2026/27）；IELTS 5.5，商科 24＋經濟 12＋數統 12 學分。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://en.unipv.it/sites/sten/files/2026-01/Application%20call%20MIBE%20-%202026-2027.pdf"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>往年 2–4 月，40 位；2027/28 等公告。</p><p><a href=\"https://en.unipv.it/sites/sten/files/2026-01/Application%20call%20MIBE%20-%202026-2027.pdf\">原始來源</a></p>"
+      },
+      {
+        "id": "venice",
+        "tab": "school",
+        "title": "威尼斯大學 Ca’ Foscari University of Venice",
+        "region": "威尼斯 · 公立",
+        "desc": "<p>Global Accounting and Finance · 中國學生 EUR 1,300/年（2026/27）；IELTS 5.5，60 學分商科經濟法律數統。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.unive.it/pag/50473/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>2027/28 已於 2026-12-17 開放。<a href='https://www.unive.it/web/en/12889/admission-and-enrolment'>錄取原文</a>。</p><p><a href=\"https://www.unive.it/pag/50473/\">原始來源</a></p>"
+      },
+      {
+        "id": "bologna",
+        "tab": "school",
+        "title": "博洛尼亞大學 University of Bologna",
+        "region": "博洛尼亞 · 公立",
+        "desc": "<p>International Management · 符合非 OECD 減免資格固定費約 EUR 1,357（2026/27）；IELTS 5.5，簡歷評分＋英語面試。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://corsi.unibo.it/2cycle/InternationalManagement"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>往年 2–4 月；<a href='https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/reduced-fixed-fee-for-citizens-of-particularly-poor-and-developing-countries-or-non-eu-non-oecd-countries'>學費減免</a>。</p><p><a href=\"https://corsi.unibo.it/2cycle/InternationalManagement\">原始來源</a></p>"
+      },
+      {
+        "id": "padua",
+        "tab": "school",
+        "title": "帕多瓦大學 University of Padua",
+        "region": "帕多瓦 · 公立",
+        "desc": "<p>Accounting, Finance & Business Consulting · EUR 2,950/年；中國本科要求四年制、均分 75、IELTS 6.0。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://apply.unipd.it/courses/course/223"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>2027/28 第二輪截止 2027-03-01，需核對本人國籍適用輪次。</p><p><a href=\"https://apply.unipd.it/courses/course/223\">原始來源</a></p>"
+      },
+      {
+        "id": "ergo",
+        "tab": "policy",
+        "title": "大區助學金",
+        "region": "資助",
+        "desc": "<p>ER.GO 住校外最高約 EUR 7,171（按資助資格及年度公告），須準備家庭收入證明翻譯與認證。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>不是人人可獲最高額，且其他大區依各自規則。</p><p><a href=\"https://www.er-go.it/cosa-fare-per/bandi-di-concorso/leggi-il-bando\">原始來源</a></p>"
+      },
+      {
+        "id": "work",
+        "tab": "policy",
+        "title": "畢業求職居留",
+        "region": "就業",
+        "desc": "<p>符合條件可申請 9–12 個月求職居留，學習居留轉工作居留不受配額限制；仍需滿足適用要求。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3301/Conversione-del-permesso-di-soggiorno-da-studio-a-lavoro-Cosa-e-cambiato-con-il-decreto-Cutro"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>正式申請前依所在地主管機關確認。</p><p><a href=\"https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3301/Conversione-del-permesso-di-soggiorno-da-studio-a-lavoro-Cosa-e-cambiato-con-il-decreto-Cutro\">原始來源</a></p>"
+      }
+    ],
+    "footer": "<h3>選校及申請</h3><p>公立無佣金院校 ¥2,800 包 5 所，可付等值港幣／台幣，零錄取全退；委託及退款條件書面確認。</p><p><a href='/zh/services/italy-media-masters/'>意大利傳媒碩士專頁</a></p>"
+  },
+  "cover": {
+    "route": "/zh/services/italy-masters/",
+    "slug": "italy-masters",
+    "head": "意大利碩士",
+    "en": "Italy English-taught Masters",
+    "items": [
+      "公立英授商科",
+      "學費與助學金",
+      "畢業求職"
+    ]
+  }
+}

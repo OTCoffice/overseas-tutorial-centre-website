@@ -1,0 +1,115 @@
+{
+  "slug": "poland-masters",
+  "path": "/zh/services/poland-masters/",
+  "name": "波蘭碩士",
+  "en": "Poland English-taught Masters",
+  "titleZh": "波蘭碩士｜海外督導 OTC",
+  "summaryZh": "波蘭公立英授商科與金融碩士：2026/27 學費、2027/28 申請及畢業出路。",
+  "parent": "/zh/services/categories/study/",
+  "shareImageZh": "/assets/social/poland-masters-share-20261221.png",
+  "socialImageVersion": "v=20261221",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "波蘭碩士",
+  "directory": {
+    "title": "波蘭碩士",
+    "subtitle": "精選資料，非完整院校名錄。政策及費用以各來源最新公告為準。",
+    "tabs": [
+      {
+        "id": "school",
+        "label": "院校課程"
+      },
+      {
+        "id": "policy",
+        "label": "政策預算"
+      }
+    ],
+    "cards": [
+      {
+        "id": "sgh",
+        "tab": "school",
+        "title": "華沙經濟學院 SGH Warsaw School of Economics",
+        "region": "華沙 · 公立",
+        "desc": "<p>兩年英授：Finance and Accounting (ACCA) EUR 6,200/年；Global Business, Finance and Governance、International Business、Advanced Analytics – Big Data EUR 4,800/年（2026/27）。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sgh.waw.pl/en/fees-graduate-studies"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>2027/28 網申 2027-06-10 至 07-22，無入學考。<a href='https://www.sgh.waw.pl/en/admissions-step-step-graduate-studies-international-applicants'>申請</a>、<a href='https://www.sgh.waw.pl/en/how-demonstrate-your-proficiency-english'>英語要求</a>。</p><p><a href=\"https://www.sgh.waw.pl/en/fees-graduate-studies\">原始來源</a></p>"
+      },
+      {
+        "id": "uek",
+        "tab": "school",
+        "title": "克拉科夫經濟大學 Krakow University of Economics",
+        "region": "克拉科夫 · 公立",
+        "desc": "<p>Financial Analytics · PLN 12,400/年（2026/27）。按均分排名，往年秋季申請 4–7 月；另有 2 月入學。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.uek.krakow.pl/recruitment/fees_ma_programme/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p><a href='https://study.uek.krakow.pl/recruitment/admissions_of_the_second_cycle_ma_programme/'>錄取規則</a>。2027/28 期限以公告為準。</p><p><a href=\"https://study.uek.krakow.pl/recruitment/fees_ma_programme/\">原始來源</a></p>"
+      },
+      {
+        "id": "pueb",
+        "tab": "school",
+        "title": "波茲南經濟大學 Poznań University of Economics and Business",
+        "region": "波茲南 · 公立",
+        "desc": "<p>International Business、Quantitative Finance · PLN 14,700/年（2026/27）。IB 不限本科專業、按均分，QF 需微積分、線代、金融數學。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://e-rekrutacja.ue.poznan.pl/pl/offer/S2_ENG_2026_27/programme/S2-MIB/?from=field%3AMIB"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>IB 往年 30 位。<a href='https://e-rekrutacja.ue.poznan.pl/en-gb/offer/S2_ENG_2026_27/programme/S2-QF/?from=field%3AQF'>QF 原文</a>，2027/28 待核。</p><p><a href=\"https://e-rekrutacja.ue.poznan.pl/pl/offer/S2_ENG_2026_27/programme/S2-MIB/?from=field%3AMIB\">原始來源</a></p>"
+      },
+      {
+        "id": "uew",
+        "tab": "school",
+        "title": "弗羅茨瓦夫經濟大學 Wroclaw University of Economics and Business",
+        "region": "弗羅茨瓦夫 · 公立",
+        "desc": "<p>Finance／Business Management · PLN 15,540/年（2026/27）；Finance 要求經濟、金融會計或管理類本科。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://rekrutacja.uew.pl/en/master-studies-enrolment/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p><a href='https://rekrutacja.uew.pl/en/kierunki-studiow/finance-ii/'>Finance 課程</a>。</p><p><a href=\"https://rekrutacja.uew.pl/en/master-studies-enrolment/\">原始來源</a></p>"
+      },
+      {
+        "id": "work",
+        "tab": "policy",
+        "title": "畢業後居留",
+        "region": "求職",
+        "desc": "<p>全日制波蘭高校畢業生符合要求可免工作許可；求職居留 9 個月，須另行申請。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.pl/web/udsc-en/permit-for-temporary-residence--graduate"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>不等同歐盟其他國家工作權。</p><p><a href=\"https://www.gov.pl/web/udsc-en/permit-for-temporary-residence--graduate\">原始來源</a></p>"
+      },
+      {
+        "id": "budget",
+        "tab": "policy",
+        "title": "生活費及學歷",
+        "region": "預算",
+        "desc": "<p>官方留學資訊的生活費參考為 PLN 1,500/月起，實際視地區及住宿；非全日制本科資格須逐校確認。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.gov.pl/cost-living-poland"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p><a href='https://nawa.gov.pl/en/recognition/recognition-for-academic-purposes/applying-for-admission-to-second-cycle-studies'>NAWA 學歷認定</a>。英語 B2；各校接受考試與分數請查招生頁，不能假定統一。</p><p><a href=\"https://study.gov.pl/cost-living-poland\">原始來源</a></p>"
+      }
+    ],
+    "footer": "<h3>選校及申請</h3><p>以上是兩年制英授精選項目；公立無佣金院校代辦 ¥2,800 包 5 所，可付等值港幣／台幣，零錄取全退；具體以書面委託條款為準。</p>"
+  },
+  "cover": {
+    "route": "/zh/services/poland-masters/",
+    "slug": "poland-masters",
+    "head": "波蘭碩士",
+    "en": "Poland English-taught Masters",
+    "items": [
+      "公立英授課程",
+      "學費與入學",
+      "求職居留"
+    ]
+  }
+}

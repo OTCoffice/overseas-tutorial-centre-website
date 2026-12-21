@@ -99,7 +99,10 @@
  ],
  "/zh/services/categories/study/": [
   "/zh/services/tuition-deposit-refund/",
-  "/zh/volunteer-alliance/"
+  "/zh/volunteer-alliance/",
+  "/zh/services/uk-masters-deferral/",
+  "/zh/services/poland-masters/",
+  "/zh/services/uk-hk-masters-compare/"
  ],
  "/zh/services/chsi-report-guide/": [
   "/zh/services/chsi-document-follow-up/"
@@ -134,5 +137,11 @@
  ],
  "/zh/work-travel-alliance/japan/": [
   "/zh/services/japan-working-holiday/"
+ ],
+ "/zh/countries/italy/": [
+  "/zh/services/italy-masters/"
+ ],
+ "/zh/services/categories/living/": [
+  "/zh/services/germany-rental-deposit/"
  ]
 }

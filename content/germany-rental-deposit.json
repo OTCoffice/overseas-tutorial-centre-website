@@ -1,0 +1,155 @@
+{
+  "slug": "germany-rental-deposit",
+  "path": "/zh/services/germany-rental-deposit/",
+  "name": "德國押金",
+  "en": "Germany Rental Deposit",
+  "titleZh": "德國押金｜海外督導 OTC",
+  "summaryZh": "德國退租押金、催款、租客協會與法院支付令；跨境追討的管轄與限制。",
+  "parent": "/zh/services/categories/living/",
+  "shareImageZh": "/assets/social/germany-rental-deposit-share-20261221.png",
+  "socialImageVersion": "v=20261221",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "德國押金",
+  "directory": {
+    "title": "德國押金",
+    "subtitle": "精選資料，非完整院校名錄。政策及費用以各來源最新公告為準。",
+    "tabs": [
+      {
+        "id": "rules",
+        "label": "押金規則"
+      },
+      {
+        "id": "steps",
+        "label": "追討程序"
+      },
+      {
+        "id": "cross",
+        "label": "跨境追討"
+      }
+    ],
+    "cards": [
+      {
+        "id": "limit",
+        "tab": "rules",
+        "title": "押金上限",
+        "region": "德國民法典 §551",
+        "desc": "<p>住宅租賃押金一般不得超過三個月不含營運附加費的基本租金；現金押金可分三期等額繳付。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gesetze-im-internet.de/bgb/__551.html"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>押金一般應與出租人資產分開保管；利息原則屬租客，學生宿舍等有例外。</p><p><a href=\"https://www.gesetze-im-internet.de/bgb/__551.html\">原始來源</a></p>"
+      },
+      {
+        "id": "return",
+        "tab": "rules",
+        "title": "退還期限",
+        "region": "退租與交接",
+        "desc": "<p>退租交房後應在合理期間核算押金；法律並非一律規定六個月內全退。尚有合理未結算款項可影響退還。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.berliner-mieterverein.de/recht/infoblaetter/info-7-mietkaution-und-die-rechte-des-mieters/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>先索取逐項扣款證據、交接記錄及預計清算日期。</p><p><a href=\"https://www.berliner-mieterverein.de/recht/infoblaetter/info-7-mietkaution-und-die-rechte-des-mieters/\">原始來源</a></p>"
+      },
+      {
+        "id": "time",
+        "tab": "rules",
+        "title": "請求權時效",
+        "region": "BGB §195、§199",
+        "desc": "<p>一般民事請求權時效三年，通常從請求權成立且知悉相關情況的年度年底起算；何時到期需看個案。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gesetze-im-internet.de/bgb/__195.html"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p><a href='https://www.gesetze-im-internet.de/bgb/__199.html'>起算規則</a>；<a href='https://www.gesetze-im-internet.de/bgb/__548.html'>房東損害請求的特殊六個月規則</a>與租客押金請求不同。</p><p><a href=\"https://www.gesetze-im-internet.de/bgb/__195.html\">原始來源</a></p>"
+      },
+      {
+        "id": "letter",
+        "tab": "steps",
+        "title": "書面催款",
+        "region": "留存證據",
+        "desc": "<p>依合同找正確出租方／二房東，列租約地址、退租交接日期、押金與付款證明、應返金額，要求書面結算及合理期限內支付。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.berliner-mieterverein.de/magazin/online/mm1022/zehn-fragen-zu-kaution-und-buergschaft-sicherheit-fuer-beide-seiten-102222/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>不要只用口頭催討；保存合同、銀行轉帳、聊天、照片、交接紀錄與送達證據。正式律師函請律師處理。</p><p><a href=\"https://www.berliner-mieterverein.de/magazin/online/mm1022/zehn-fragen-zu-kaution-und-buergschaft-sicherheit-fuer-beide-seiten-102222/\">原始來源</a></p>"
+      },
+      {
+        "id": "verein",
+        "tab": "steps",
+        "title": "租客協會",
+        "region": "柏林",
+        "desc": "<p>可諮詢 Berliner Mieterverein 等租客組織，確認會員資格及諮詢安排。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.berliner-mieterverein.de/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>租賃類別、分租關係、合同約定及扣款證據會影響權利。</p><p><a href=\"https://www.berliner-mieterverein.de/\">原始來源</a></p>"
+      },
+      {
+        "id": "mahn",
+        "tab": "steps",
+        "title": "法院支付令",
+        "region": "Mahnverfahren",
+        "desc": "<p>金錢債權可按條件考慮支付令；法院不先審查債權是否成立，對方可提出異議，案件可能進入通常訴訟。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gesetze-im-internet.de/zpo/__692.html"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p><a href='https://www.gesetze-im-internet.de/zpo/__694.html'>異議規定</a>；程序、送達、費用與管轄須先核對。</p><p><a href=\"https://www.gesetze-im-internet.de/zpo/__692.html\">原始來源</a></p>"
+      },
+      {
+        "id": "foreign",
+        "tab": "cross",
+        "title": "對方已離德",
+        "region": "跨境送達",
+        "desc": "<p>對方回到台灣不代表押金債務消失，也不代表德國支付令可直接適用；境外送達有法律限制。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gesetze-im-internet.de/zpo/__688.html"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>須核對合同準據法、法院管轄、可送達地址與可執行資產；跨境執行請律師評估。</p><p><a href=\"https://www.gesetze-im-internet.de/zpo/__688.html\">原始來源</a></p>"
+      },
+      {
+        "id": "taiwan",
+        "tab": "cross",
+        "title": "台灣存證信函",
+        "region": "催告留證",
+        "desc": "<p>可考慮以存證信函保存催款內容與日期，但郵局證明不等於法院認定債權，也不保證有效中斷時效。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.post.gov.tw/post/internet/Customer_service_2/index.jsp?ID=1610075122269&sn=6ED9E7D0-BBA6-43D5-B1D1-218C485FD261"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>請保留寄件、回執及原租約；跨境時效及送達請律師確認。</p><p><a href=\"https://www.post.gov.tw/post/internet/Customer_service_2/index.jsp?ID=1610075122269&sn=6ED9E7D0-BBA6-43D5-B1D1-218C485FD261\">原始來源</a></p>"
+      },
+      {
+        "id": "court",
+        "tab": "cross",
+        "title": "台灣小額訴訟",
+        "region": "司法程序",
+        "desc": "<p>台灣金錢請求一般新台幣十萬元以下可適用小額程序；不能單憑債務人返台就認定台灣法院有管轄權。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.judicial.gov.tw/tw/cp-1358-4873-0557c-1.html"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>需確認管轄、證據翻譯、準據法及判決執行可能性。</p><p><a href=\"https://www.judicial.gov.tw/tw/cp-1358-4873-0557c-1.html\">原始來源</a></p>"
+      }
+    ],
+    "footer": "<h3>OTC 協助範圍</h3><p>OTC 不是法律代理，不提供法律代理或訴訟服務；可協助一般資訊與文件整理，服務費逐案確認。涉及正式催款、訴訟、時效及跨境執行請聘請合資格律師。</p>"
+  },
+  "cover": {
+    "route": "/zh/services/germany-rental-deposit/",
+    "slug": "germany-rental-deposit",
+    "head": "德國押金",
+    "en": "Germany Rental Deposit",
+    "items": [
+      "押金上限與退還",
+      "催款及支付令",
+      "跨境追討"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "uk-masters-deferral",
+  "path": "/zh/services/uk-masters-deferral/",
+  "name": "碩士延期",
+  "en": "UK Master's Deferral",
+  "titleZh": "碩士延期｜海外督導 OTC",
+  "summaryZh": "英國授課型碩士錄取後延期入學：各校政策、押金、申請期限及獎學金。",
+  "parent": "/zh/services/categories/study/",
+  "shareImageZh": "/assets/social/uk-masters-deferral-share-20261221.png",
+  "socialImageVersion": "v=20261221",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "碩士延期",
+  "directory": {
+    "title": "碩士延期",
+    "subtitle": "精選資料，非完整院校名錄。政策及費用以各來源最新公告為準。",
+    "tabs": [
+      {
+        "id": "school",
+        "label": "院校規定"
+      },
+      {
+        "id": "process",
+        "label": "申請流程"
+      }
+    ],
+    "cards": [
+      {
+        "id": "ucl",
+        "tab": "school",
+        "title": "倫敦大學學院 UCL",
+        "region": "限制嚴格",
+        "desc": "<p>不一般接受延期；僅嚴重疾病、親屬離世、產假／收養假、重大災害、下一學年已獲合資格獎學金等例外。接受無條件錄取並繳清押金（或豁免）；開課前兩週截止。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/your-offer/deferring-your-graduate-taught-offer"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>獲准後已付押金留待入學；不得重複延期。獎學金須確認適用新年度，語言證書可能須重考。工作安排本身不是列出的例外。</p><p><a href=\"https://www.ucl.ac.uk/study/prospective-students/graduate/your-offer/deferring-your-graduate-taught-offer\">原始來源</a></p>"
+      },
+      {
+        "id": "kcl",
+        "tab": "school",
+        "title": "倫敦國王學院 King’s College London",
+        "region": "目前不接受",
+        "desc": "<p>目前授課型研究生課程不允許延期。若不能入學，要與招生處確認撤回、退款規則及下一年重新申請。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/study/postgraduate-taught/offer-holders/next-steps"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>已接受錄取者可透過 King’s Apply 的 Deferral Request 分類告知無法延期而需拒絕錄取。原獎學金不可假設保留。</p><p><a href=\"https://www.kcl.ac.uk/study/postgraduate-taught/offer-holders/next-steps\">原始來源</a></p>"
+      },
+      {
+        "id": "edin",
+        "tab": "school",
+        "title": "愛丁堡大學 University of Edinburgh",
+        "region": "逐案審批",
+        "desc": "<p>通常不接受延期，少數課程可有限度批准。8 月 31 日截止；說明理由，向 enquiry form 提交。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.ed.ac.uk/postgraduate/applying/after/deferrals"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>不批准而撤回，押金並非自動退還；特殊情況由院系逐案評估。未公布通用的獎學金保留規則，須書面確認。</p><p><a href=\"https://study.ed.ac.uk/postgraduate/applying/after/deferrals\">原始來源</a></p>"
+      },
+      {
+        "id": "bristol",
+        "tab": "school",
+        "title": "布里斯托大學 University of Bristol",
+        "region": "部分課程可申",
+        "desc": "<p>2027 入學延期至下一學年的截止為 2027-09-09；接受錄取、繳押金、未曾延期。條件錄取可電郵查詢。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.bristol.ac.uk/study/postgraduate/after-you-apply/offer/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>招生處在夏季審核下一學年延期；提交不等於批准。新學費、押金轉期與獎學金須確認。</p><p><a href=\"https://www.bristol.ac.uk/study/postgraduate/after-you-apply/offer/\">原始來源</a></p>"
+      },
+      {
+        "id": "manchester",
+        "tab": "school",
+        "title": "曼徹斯特大學 University of Manchester",
+        "region": "課程個別處理",
+        "desc": "<p>例如 MSc Management 須聯絡招生人員索取延期表格。獲准的已付押金保留作下一年度學費。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.manchester.ac.uk/study/masters/courses/list/08633/msc-management/"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>押金規定見 <a href='https://www.manchester.ac.uk/study/masters/admissions/after-you-apply/acceptance-deposits/'>校方押金頁</a>。沒有統一截止或獎學金承諾，按課程和錄取信確認。</p><p><a href=\"https://www.manchester.ac.uk/study/masters/courses/list/08633/msc-management/\">原始來源</a></p>"
+      },
+      {
+        "id": "process",
+        "tab": "process",
+        "title": "延期前核對",
+        "region": "錄取條件",
+        "desc": "<p>不要先放棄 offer 或假定能延期；用申請號、課程、原入學日、希望改期及真實理由向校方書面詢問。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.ed.ac.uk/postgraduate/applying/after/deferrals"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-21</p><p>要求確認是否保留學位、學費、押金、獎學金、語言成績；有 Student visa 或 CAS 時應另請校方國際學生團隊核對。</p><p><a href=\"https://study.ed.ac.uk/postgraduate/applying/after/deferrals\">原始來源</a></p>"
+      }
+    ],
+    "footer": "<h3>申請協助</h3><p>OTC 可協助整理校方回覆及申請材料，是否獲准由大學決定，服務費逐案確認。</p>"
+  },
+  "cover": {
+    "route": "/zh/services/uk-masters-deferral/",
+    "slug": "uk-masters-deferral",
+    "head": "碩士延期",
+    "en": "UK Master's Deferral",
+    "items": [
+      "各校延期規定",
+      "押金與獎學金",
+      "書面申請"
+    ]
+  }
+}
