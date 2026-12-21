@@ -1,316 +1,335 @@
 {
- "slug": "japan-language-school",
- "path": "/zh/services/japan-language-school/",
- "name": "日本語校",
- "sub": "認可語校、學費與畢業出路",
- "summary": "比較東京、大阪和京都的語校。想在日本做美甲，可查招聘月薪、留學生打工時數和畢業後的在留資格。",
- "summaryZh": "比較東京、大阪和京都的語校。想在日本做美甲，可查招聘月薪、留學生打工時數和畢業後的在留資格。",
- "audience": "想到日本讀語言學校、之後升學或找工作的人。",
- "items": [
-  [
-   "選校評估",
-   "城市與預算。"
+  "slug": "japan-language-school",
+  "path": "/zh/services/japan-language-school/",
+  "name": "日本語校",
+  "sub": "認可語校、學費與畢業出路",
+  "summary": "比較東京、大阪和京都的語校。想在日本做美甲，可查招聘月薪、留學生打工時數和畢業後的在留資格。",
+  "summaryZh": "比較東京、大阪和京都的語校。想在日本做美甲，可查招聘月薪、留學生打工時數和畢業後的在留資格。",
+  "audience": "想到日本讀語言學校、之後升學或找工作的人。",
+  "items": [
+    [
+      "選校評估",
+      "城市與預算。"
+    ],
+    [
+      "報名申請",
+      "語校報名文件。"
+    ],
+    [
+      "認定證明",
+      "學校代辦在留資格。"
+    ],
+    [
+      "升學規劃",
+      "大學或專門學校。"
+    ]
   ],
-  [
-   "報名申請",
-   "語校報名文件。"
-  ],
-  [
-   "認定證明",
-   "學校代辦在留資格。"
-  ],
-  [
-   "升學規劃",
-   "大學或專門學校。"
+  "materials": "查詢語校可先提供入學月份、學歷、日語程度及預算。想了解美甲工作，可附目標城市、相關經驗與招聘條件。正式申請再按學校要求準備護照、學歷與經費證明。",
+  "english": "JAPANESE LANGUAGE SCHOOLS",
+  "line": "Student visa · Intakes · Fees",
+  "related": "/zh/services/japan-undergraduate-application/",
+  "relatedName": "日本本科",
+  "titleZh": "日本語言學校｜入學、學費、升學與美甲就業｜海外督導 OTC",
+  "shareImageZh": "/assets/social/japan-language-school-share-20261217.png",
+  "socialImageVersion": "v=20261217-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-21",
+  "feeScope": "專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。經核實適用免費合作安排的院校及課程免代辦費。學校及第三方費用另計。",
+  "thirdPartyCosts": "選考料、學費、簽證費、生活費由本人支付。",
+  "outcomes": "錄取及簽證由學校與日本入管決定，OTC 不作保證。",
+  "intro": "畢業後想留半天逛街或參觀展覽，可先看短期課的分班安排和每週課時。考慮在日本做美甲的話，請店家列出底薪、提成和實際工作內容，再評估是否報讀長期課程。",
+  "cards": [
+    [
+      "課時考試",
+      "上午班能自己選嗎？",
+      "ISI 日本語學校",
+      "<p class=\"guide-text\">ISI 按分班結果安排上課時段，不能自選。初級班通常在下午，新宿本校及新宿 Prime 校各級都有早、午班，仍由學校分班。</p>",
+      {
+        "id": "gap-study",
+        "chips": [
+          "分班測驗",
+          "短期體驗"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.isi-education.com/application/faq/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>以池袋校為例，上午班 8:50 至 12:00，下午班 13:00 至 16:10。一般初級至中級 I 排在下午，中級 II 以上排在上午，實際安排視校區及當期開班情況而定。</p><p>畢業後想用幾週體驗日本生活，可先看 <a href=\"https://www.isi-education.com/course/short-term-general-japanese/\" target=\"_blank\" rel=\"noopener\">ISI 短期綜合日語課</a>。最短兩週，初學者也可報讀。有固定下午行程的話，繳費前應確認學校能否事先確定時段。</p><p class=\"cd-src\">來源　ISI 入學常見問題、短期綜合日語課<br>核對日期　2026-12-20</p>"
+      }
+    ],
+    [
+      "課時考試",
+      "升班看哪些成績？",
+      "ISI 升學日語課程",
+      "<p class=\"guide-text\">每天兩節各 90 分鐘。分班測驗用來安排程度，入學後的作業、小測、教材測驗及期末考都計入成績，總評 C 以上可升班。</p>",
+      {
+        "id": "isi-evaluation",
+        "chips": [
+          "週一至週五",
+          "每天兩節"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.isi-education.com/course/academic-japanese-course/curriculum/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>平常一週有 15 小時課堂時間，另須預留做作業和溫習的時間。按科目安排筆試、線上測驗或口試。總評 60 至 69 分為 C，若得 D，須完成額外課業，再由學校審議能否升班。</p><p>這是 ISI 升學日語課的規定。短期課考核要另問所選校區，不能只憑半天課表判斷考試難度。</p><p class=\"cd-src\">來源　ISI Academic Japanese Course 課程表及評分標準<br>核對日期　2026-12-20</p>"
+      }
+    ],
+    [
+      "課時考試",
+      "每週留幾天自由活動",
+      "Coto Academy · 東京及橫濱",
+      "<p class=\"guide-text\">Coto 的 Lite-Intensive 每週上兩天，每天 100 分鐘。密集班每週上五天，每天 150 分鐘。想安排平日出遊，可先問兩天班有沒有合適的級別。</p>",
+      {
+        "id": "coto-lite",
+        "chips": [
+          "短期日語",
+          "每週 2 天或 5 天"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://cotoacademy.com/course/intensive-japanese-courses-tokyo-yokohama/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>以沒有假日的一週計算，兩天班合共 3 小時 20 分，五天班合共 12 小時 30 分，兩者相差 9 小時 10 分。計算只包括課堂時間。</p><p>報名前提供程度、出發月份和可上課日期，確認校區、名額與班次。短期課程和長期留學的入境及在留條件須分別確認。</p><p class=\"cd-src\">來源　Coto Academy 密集日語課程比較表<br>核對日期　2026-12-20</p>"
+      }
+    ],
+    [
+      "課時考試",
+      "零基礎三個月",
+      "東京國際日本語學院 · 新宿",
+      "<p class=\"guide-text\">東京國際日本語學院 TIJS：入學金 ¥20,000、20 課日學費 ¥60,000，三個普通月份學校費用估 ¥200,000；8 月收費不同，教材及住宿另計。</p>",
+      {
+        "id": "tijs-short-term",
+        "chips": [
+          "¥200,000 估算",
+          "初級班",
+          "短期日語"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.tijs.co.jp/en/class/shortterm/"
+        },
+        "more": "<p>初級班在 1、4、7、8、10 月開設，週一至週五（不含假日）上午 8:50–12:30 或下午 12:50–16:30。校方分班測試包含筆試與面試；以實際名額、課期與排班為準。短期課需另確認護照、停留期限與入境資格，不能因報名即取得工作權。</p><p><a href=\"https://www.tijs.co.jp/pdf/NVguide.pdf\" target=\"_blank\" rel=\"noopener\">學校入學指南及費用</a>。三個月以 60 課日估算，8 月不同，出發月份若跨 8 月須索取報價。住宿、機票、生活費與教材另計。</p><p class=\"cd-src\">校方短期班及招生指南中文摘要 · 核對 2026-12-21</p>"
+      }
+    ],
+    [
+      "美甲就業",
+      "日本美甲師招聘月薪",
+      "厚生勞動省 · 全國",
+      "<p class=\"guide-text\">Hello Work 美甲相關職類的招聘月薪平均為 24.2 萬日圓。這個數字涵蓋不同年資和相關職位，新人應另查試用期底薪。</p>",
+      {
+        "id": "nail-career",
+        "chips": [
+          "2026 年 9 月",
+          "24.2 萬日圓"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/128"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>招聘統計採用職缺薪資上下限的中間值，可能包括定期津貼及固定加班費。個人到手金額還受稅費和保險影響。</p><p>面試時請店家寫清試用期多久、基本工資、固定加班費對應幾小時，以及提成從多少營業額起算。<a href=\"https://www.mhlw.go.jp/roudou-navi/data/01/\" target=\"_blank\" rel=\"noopener\">查看厚勞省計算方法</a>。</p><p class=\"cd-src\">來源　厚生勞動省 job tag「ネイリスト」及招聘統計口徑<br>核對日期　2026-12-18</p>"
+      }
+    ],
+    [
+      "美甲就業",
+      "在學期間做兼職",
+      "日本學生支援機構",
+      "<p class=\"guide-text\">持「留學」在留資格，取得一般資格外活動許可後，上課期間所有兼職合計每週最多 28 小時。排班前先核對工作場所及職務。</p>",
+      {
+        "id": "nail-career-2",
+        "chips": [
+          "資格外活動許可",
+          "每週合計 28 小時"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyinjapan.go.jp/tc/work-in-japan/part-time-jobs/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>工作不得影響學業，亦不得在風俗營業等禁止場所工作。校方規定的長期休假期間，每天最多 8 小時。</p><p>排班示例：本週已在餐廳排了 16 小時，美甲店最多再排 12 小時，兩份工作共用同一上限。<a href=\"https://www.moj.go.jp/isa/content/001349112.pdf#page=2\" target=\"_blank\" rel=\"noopener\">入管說明</a>。</p><p class=\"cd-src\">來源　Study in Japan「打工」及出入國在留管理廳<br>核對日期　2026-12-18</p>"
+      }
+    ],
+    [
+      "美甲就業",
+      "畢業後全職做美甲",
+      "日本學生支援機構",
+      "<p class=\"guide-text\">語校結業、美甲證書或錄用通知本身都不賦予全職工作權。畢業後不能沿用在學期間的打工許可。</p>",
+      {
+        "id": "nail-career-3",
+        "chips": [
+          "實際職務",
+          "變更在留資格"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyinjapan.go.jp/tc/work-in-japan/immigration-procedures/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><p>從留學轉為就業，須按工作內容及本人條件確認適用的在留資格。需要變更時，應在獲准後才開始相應工作。</p><p>把店方的書面職務說明、僱用條件、現有在留資格和學歷帶到入管諮詢。列出實際提供美甲服務、接待及翻譯的工作比例，不能只靠職稱判斷。</p><p class=\"cd-src\">來源　Study in Japan「變更在留資格」<br>核對日期　2026-12-18</p>"
+      }
+    ],
+    [
+      "簽證規則",
+      "認可語校",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">要讀認可的語校 <i>Approved schools</i></span><span class=\"ap-v ok\">留學簽證</span></p><p class=\"ap-en\">Kokuji / certified schools</p><div class=\"ap-tags\"><span>告示校</span><span>認定機關</span><span>留學簽證</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>學校</dt><dd class=ap-score>須是法務省告示或認定的日本語教育機關</dd><dt>在籍</dt><dd class=ap-tbd>語校最長一般 2 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>報名前先確認學校在名單上，不然辦不了留學簽證。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
+        },
+        "more": "<p>日本出入國在留管理廳說明：以日語學習為目的、持「留學」在留資格，須進入法務省告示或認定的日本語教育機關；在日本語教育機關的在籍期間通常最長 2 年。</p><p class=\"cd-src\">來源：出入國在留管理廳「給考慮進入日本語教育機關的各位」。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+      }
+    ],
+    [
+      "簽證規則",
+      "入學時期",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">一年兩期或四期 <i>Intakes</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">April · July · October · January</p><div class=\"ap-tags\"><span>四月</span><span>十月</span><span>一月七月</span></div><div class=\"ap-g\"><b>時期</b><dl><dt>常見</dt><dd class=ap-score>4 月、10 月兩期，或 1、4、7、10 月四期</dd><dt>申請</dt><dd class=ap-tbd>學校代辦在留資格認定證明書，各地入管有收件期</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想 4 月入學，通常前一年秋天就要報名。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
+        }
+      }
+    ],
+    [
+      "簽證規則",
+      "讀一年，出發前要學多少日語？",
+      "語校長期課程",
+      "<p class=\"guide-text\">申請留學在留資格，通常要確認日語達 A1。可用 JLPT N5 等認可成績，或由學校面試確認。單靠 150 小時學習證明通常不足。</p>",
+      {
+        "id": "entry-japanese",
+        "chips": [
+          "留學在留資格",
+          "A1",
+          "JLPT N5"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/10_00258.html"
+        },
+        "more": "<p><strong>入學和申請在留資格分開看</strong></p><p>從 2026 年 10 月入學的學生起，申請語校留學在留資格認定證明書（COE）時，原則上須以認可考試或校方按客觀標準進行的面試確認日語能力。校方仍可能要求學習時數。部分符合入管廳指定國籍或地區、海外高等院校畢業及文件條件的人士可免交這項證明，請讓學校核對個人情況。</p><p>以 ISI 為例，申請留學簽證的長期班要求達到 A1 或以上。報名前可先問「我尚未考 JLPT，貴校能否安排日語面試？最晚何時要交成績？」</p><p><strong>從零開始的練習順序</strong></p><p>先練平假名和片假名，試讀車站名與菜單。接著練習自我介紹、說明想學日語的原因，再試聽課堂指令，例如「請翻到第十頁」。這些練習有助於入門，實際程度仍以考試或校方評估為準。</p><p class=\"cd-src\"><a href=\"https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html\" target=\"_blank\" rel=\"noopener\">日本出入國在留管理廳認可考試</a> · <a href=\"https://www.isi-education.com/application/faq/\" target=\"_blank\" rel=\"noopener\">ISI 入學常見問題</a><br>核對日期　2026-12-20</p>"
+      }
+    ],
+    [
+      "簽證規則",
+      "升學門檻",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">升學要 N2 以上 <i>Progression</i></span><span class=\"ap-v tbd\">N2 起</span></p><p class=\"ap-en\">After language school</p><div class=\"ap-tags\"><span>大學</span><span>專門學校</span><span>N2</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>升學</dt><dd class=ap-score>語校後讀大學或專門學校，須約 N2（B2）以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只讀語校不升學，兩年後就要回國或轉簽證。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
+        }
+      }
+    ],
+    [
+      "推薦語校",
+      "新宿日本語",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">新宿日本語學校 <i>Shinjuku Japanese Language Institute</i></span><span class=\"ap-v tbd\">以官網為準</span></p><p class=\"ap-en\">SNG · Tokyo Takadanobaba</p><div class=\"ap-tags\"><span>東京高田馬場</span><span>四月十月</span><span>特進課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd class=ap-score>長期課程 4 月、10 月入學</dd><dt>課程</dt><dd class=ap-yes>一般課程與特進課程</dd><dt>學費</dt><dd class=ap-tbd>以學校最新簡章為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在東京想要老牌學校，可以先看這間。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sng.ac.jp/jp/download/application-guide-2024-jp.pdf"
+        }
+      }
+    ],
+    [
+      "推薦語校",
+      "大阪YMCA",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">大阪YMCA學院 <i>Osaka YMCA Gakuin</i></span><span class=\"ap-v ok\">老牌</span></p><p class=\"ap-en\">Osaka · since 1969</p><div class=\"ap-tags\"><span>大阪天王寺</span><span>升學課程</span><span>一年四期</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=ap-fee>綜合日語一年約 ¥875,000（第三方整理）</dd><dt>入學</dt><dd class=ap-score>實用日語 1、4、7、10 月；升學課程 4、10 月</dd><dt>歷史</dt><dd class=ap-yes>1969 年開辦日語教育</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>大阪生活費比東京低，YMCA 是老字號。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://osakaymca.ac.jp/nihongo/ch/_src/21904687/obj20250114144818947782.pdf"
+        },
+        "more": "<p>大阪YMCA學院日語教育始於 1969 年，設升學日語學科（面向升大學、研究生、專門學校）及職業規劃實用日語學科；實用課程一年 4 期入學。綜合日語課程一年制總費用約 875,000 日圓（含學費 740,000、入學金 100,000、選考料 20,000），為第三方整理資料，以學校簡章為準。</p><p class=\"cd-src\">來源：大阪YMCA學院招生簡章、第三方學校資料。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+      }
+    ],
+    [
+      "推薦語校",
+      "京都民際",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">京都民際日本語學校 <i>Kyoto Minsai Japanese Language School</i></span><span class=\"ap-v ok\">明碼</span></p><p class=\"ap-en\">Kyoto</p><div class=\"ap-tags\"><span>京都</span><span>升學課程</span><span>一般課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=ap-fee>第一年合計 ¥982,000</dd><dt>含</dt><dd class=ap-score>選考料、入學金、學費、教材、保險等</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想住京都、費用透明，可以看這間。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://kyotominsai.co.jp/cms/wp-content/uploads/2024/12/gakuhi_ja-1.pdf"
+        },
+        "more": "<p>京都民際日本語學校長期課程價目表：第一年選考料 33,000、入學金 55,000、學費 750,000、設施費 30,000、國民健保 18,000、課外活動費 20,000、教材費 50,000、留學生保險 11,000、檢定費 15,000，合計 982,000 日圓。</p><p class=\"cd-src\">來源：京都民際日本語學校官方價目表。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+      }
+    ],
+    [
+      "推薦語校",
+      "公立系",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">大阪日本語教育中心 <i>JASSO Osaka Japanese Language Education Center</i></span><span class=\"ap-v ok\">公營</span></p><p class=\"ap-en\">JASSO · Osaka</p><div class=\"ap-tags\"><span>日本學生支援機構</span><span>升學課程</span><span>費用低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=ap-fee>4 月入學一年，入學手續費 ¥822,867＋選考料 ¥20,000</dd><dt>對象</dt><dd class=ap-score>想升日本大學的學生</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本學生支援機構辦的，管理正規、費用偏低。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.jasso.go.jp/ryugaku/jlec/ojlec/enrollment/admission.html"
+        },
+        "more": "<p>日本學生支援機構大阪日本語教育中心升學課程：2026 年 4 月入學一年制，申請時繳選考料 20,000 日圓，入學手續時繳 822,867 日圓（入學金、學費、教材費、設施維持費、課外活動費）。</p><p class=\"cd-src\">來源：日本學生支援機構大阪日本語教育中心。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+      }
+    ],
+    [
+      "學費預算",
+      "一年總預算",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">一年大概多少 <i>Budget</i></span><span class=\"ap-v tbd\">估算</span></p><p class=\"ap-en\">First-year budget</p><div class=\"ap-tags\"><span>學費</span><span>住宿</span><span>生活費</span></div><div class=\"ap-g\"><b>估算</b><dl><dt>學費</dt><dd class=ap-fee>一年約 ¥80 萬至 100 萬</dd><dt>生活</dt><dd class=ap-tbd>東京比大阪、京都貴，另算</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學費差不多，城市才是預算的大頭。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "學費預算",
+      "讀書打工",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">可以打工 <i>Part-time work</i></span><span class=\"ap-v tbd\">要先申請</span></p><p class=\"ap-en\">Permission for activity</p><div class=\"ap-tags\"><span>資格外活動</span><span>每週上限</span><span>長假放寬</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>許可</dt><dd class=ap-score>要申請資格外活動許可才能打工</dd><dt>工時</dt><dd class=ap-tbd>上課期間合計每週最多 28 小時，學校規定長假每天最多 8 小時</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工能補生活費，但不能拿來當主要收入。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "之後路線",
+      "升學",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">升大學或專門學校 <i>Next step</i></span><span class=\"ap-v ok\">最常見</span></p><p class=\"ap-en\">University · Senmon</p><div class=\"ap-tags\"><span>大學</span><span>研究生</span><span>專門學校</span></div><div class=\"ap-g\"><b>路線</b><dl><dt>升學</dt><dd class=ap-yes>語校期間考留學生考試、日語能力試驗</dd><dt>專門學校</dt><dd class=ap-yes>N2 起，畢業可找工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語校只是跳板，要盡早想好之後讀什麼。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-undergraduate-application/"
+        }
+      }
+    ],
+    [
+      "服務費用",
+      "免費評估",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Profile check</p><div class=\"ap-tags\"><span>日語程度</span><span>城市</span><span>預算</span></div><div class=\"ap-g\"><b>會做</b><dl><dt>評估</dt><dd>看日語、學歷、預算和入學時期</dd><dt>名單</dt><dd class=ap-yes>先列 3 所語校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先告訴我們想去哪個城市、哪一期入學。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "服務費用",
+      "申請代辦",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v ok\">專業代辦</span></p><p class=\"ap-en\">Application</p><div class=\"ap-tags\"><span>報名語校</span><span>認定證明</span><span>簽證文件</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>專業代辦</dt><dd class=ap-fee>人民幣 2,800 元／5 所非佣金院校</dd><dt>自付</dt><dd class=ap-fee>選考料、學費、簽證及生活費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>已核實的合作院校及課程免代辦費。錄取和簽證由相關機構決定。</p>",
+      {
+        "chips": []
+      }
+    ]
   ]
- ],
- "materials": "查詢語校可先提供入學月份、學歷、日語程度及預算。想了解美甲工作，可附目標城市、相關經驗與招聘條件。正式申請再按學校要求準備護照、學歷與經費證明。",
- "english": "JAPANESE LANGUAGE SCHOOLS",
- "line": "Student visa · Intakes · Fees",
- "related": "/zh/services/japan-undergraduate-application/",
- "relatedName": "日本本科",
- "titleZh": "日本語言學校｜入學、學費、升學與美甲就業｜海外督導 OTC",
- "shareImageZh": "/assets/social/japan-language-school-share-20261217.png",
- "socialImageVersion": "v=20261217-1",
- "socialImageWidth": 1200,
- "socialImageHeight": 600,
- "socialImageSource": "share-only",
- "updated": "2026-12-20",
- "feeScope": "專業申請代辦費為人民幣 2,800 元／5 所非佣金院校。經核實適用免費合作安排的院校及課程免代辦費。學校及第三方費用另計。",
- "thirdPartyCosts": "選考料、學費、簽證費、生活費由本人支付。",
- "outcomes": "錄取及簽證由學校與日本入管決定，OTC 不作保證。",
- "intro": "畢業後想留半天逛街或參觀展覽，可先看短期課的分班安排和每週課時。考慮在日本做美甲的話，請店家列出底薪、提成和實際工作內容，再評估是否報讀長期課程。",
- "cards": [
-  [
-   "課時考試",
-   "上午班能自己選嗎？",
-   "ISI 日本語學校",
-   "<p class=\"guide-text\">ISI 按分班結果安排上課時段，不能自選。初級班通常在下午，新宿本校及新宿 Prime 校各級都有早、午班，仍由學校分班。</p>",
-   {
-    "id": "gap-study",
-    "chips": [
-     "分班測驗",
-     "短期體驗"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.isi-education.com/application/faq/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><p>以池袋校為例，上午班 8:50 至 12:00，下午班 13:00 至 16:10。一般初級至中級 I 排在下午，中級 II 以上排在上午，實際安排視校區及當期開班情況而定。</p><p>畢業後想用幾週體驗日本生活，可先看 <a href=\"https://www.isi-education.com/course/short-term-general-japanese/\" target=\"_blank\" rel=\"noopener\">ISI 短期綜合日語課</a>。最短兩週，初學者也可報讀。有固定下午行程的話，繳費前應確認學校能否事先確定時段。</p><p class=\"cd-src\">來源　ISI 入學常見問題、短期綜合日語課<br>核對日期　2026-12-20</p>"
-   }
-  ],
-  [
-   "課時考試",
-   "升班看哪些成績？",
-   "ISI 升學日語課程",
-   "<p class=\"guide-text\">每天兩節各 90 分鐘。分班測驗用來安排程度，入學後的作業、小測、教材測驗及期末考都計入成績，總評 C 以上可升班。</p>",
-   {
-    "id": "isi-evaluation",
-    "chips": [
-     "週一至週五",
-     "每天兩節"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.isi-education.com/course/academic-japanese-course/curriculum/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><p>平常一週有 15 小時課堂時間，另須預留做作業和溫習的時間。按科目安排筆試、線上測驗或口試。總評 60 至 69 分為 C，若得 D，須完成額外課業，再由學校審議能否升班。</p><p>這是 ISI 升學日語課的規定。短期課考核要另問所選校區，不能只憑半天課表判斷考試難度。</p><p class=\"cd-src\">來源　ISI Academic Japanese Course 課程表及評分標準<br>核對日期　2026-12-20</p>"
-   }
-  ],
-  [
-   "課時考試",
-   "每週留幾天自由活動",
-   "Coto Academy · 東京及橫濱",
-   "<p class=\"guide-text\">Coto 的 Lite-Intensive 每週上兩天，每天 100 分鐘。密集班每週上五天，每天 150 分鐘。想安排平日出遊，可先問兩天班有沒有合適的級別。</p>",
-   {
-    "id": "coto-lite",
-    "chips": [
-     "短期日語",
-     "每週 2 天或 5 天"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://cotoacademy.com/course/intensive-japanese-courses-tokyo-yokohama/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><p>以沒有假日的一週計算，兩天班合共 3 小時 20 分，五天班合共 12 小時 30 分，兩者相差 9 小時 10 分。計算只包括課堂時間。</p><p>報名前提供程度、出發月份和可上課日期，確認校區、名額與班次。短期課程和長期留學的入境及在留條件須分別確認。</p><p class=\"cd-src\">來源　Coto Academy 密集日語課程比較表<br>核對日期　2026-12-20</p>"
-   }
-  ],
-  [
-   "美甲就業",
-   "日本美甲師招聘月薪",
-   "厚生勞動省 · 全國",
-   "<p class=\"guide-text\">Hello Work 美甲相關職類的招聘月薪平均為 24.2 萬日圓。這個數字涵蓋不同年資和相關職位，新人應另查試用期底薪。</p>",
-   {
-    "id": "nail-career",
-    "chips": [
-     "2026 年 9 月",
-     "24.2 萬日圓"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://shigoto.mhlw.go.jp/User/Occupation/Detail/128"
-    },
-    "more": "<p><strong>中文摘要</strong></p><p>招聘統計採用職缺薪資上下限的中間值，可能包括定期津貼及固定加班費。個人到手金額還受稅費和保險影響。</p><p>面試時請店家寫清試用期多久、基本工資、固定加班費對應幾小時，以及提成從多少營業額起算。<a href=\"https://www.mhlw.go.jp/roudou-navi/data/01/\" target=\"_blank\" rel=\"noopener\">查看厚勞省計算方法</a>。</p><p class=\"cd-src\">來源　厚生勞動省 job tag「ネイリスト」及招聘統計口徑<br>核對日期　2026-12-18</p>"
-   }
-  ],
-  [
-   "美甲就業",
-   "在學期間做兼職",
-   "日本學生支援機構",
-   "<p class=\"guide-text\">持「留學」在留資格，取得一般資格外活動許可後，上課期間所有兼職合計每週最多 28 小時。排班前先核對工作場所及職務。</p>",
-   {
-    "id": "nail-career-2",
-    "chips": [
-     "資格外活動許可",
-     "每週合計 28 小時"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.studyinjapan.go.jp/tc/work-in-japan/part-time-jobs/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><p>工作不得影響學業，亦不得在風俗營業等禁止場所工作。校方規定的長期休假期間，每天最多 8 小時。</p><p>排班示例：本週已在餐廳排了 16 小時，美甲店最多再排 12 小時，兩份工作共用同一上限。<a href=\"https://www.moj.go.jp/isa/content/001349112.pdf#page=2\" target=\"_blank\" rel=\"noopener\">入管說明</a>。</p><p class=\"cd-src\">來源　Study in Japan「打工」及出入國在留管理廳<br>核對日期　2026-12-18</p>"
-   }
-  ],
-  [
-   "美甲就業",
-   "畢業後全職做美甲",
-   "日本學生支援機構",
-   "<p class=\"guide-text\">語校結業、美甲證書或錄用通知本身都不賦予全職工作權。畢業後不能沿用在學期間的打工許可。</p>",
-   {
-    "id": "nail-career-3",
-    "chips": [
-     "實際職務",
-     "變更在留資格"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.studyinjapan.go.jp/tc/work-in-japan/immigration-procedures/"
-    },
-    "more": "<p><strong>中文摘要</strong></p><p>從留學轉為就業，須按工作內容及本人條件確認適用的在留資格。需要變更時，應在獲准後才開始相應工作。</p><p>把店方的書面職務說明、僱用條件、現有在留資格和學歷帶到入管諮詢。列出實際提供美甲服務、接待及翻譯的工作比例，不能只靠職稱判斷。</p><p class=\"cd-src\">來源　Study in Japan「變更在留資格」<br>核對日期　2026-12-18</p>"
-   }
-  ],
-  [
-   "簽證規則",
-   "認可語校",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">要讀認可的語校 <i>Approved schools</i></span><span class=\"ap-v ok\">留學簽證</span></p><p class=\"ap-en\">Kokuji / certified schools</p><div class=\"ap-tags\"><span>告示校</span><span>認定機關</span><span>留學簽證</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>學校</dt><dd class=ap-score>須是法務省告示或認定的日本語教育機關</dd><dt>在籍</dt><dd class=ap-tbd>語校最長一般 2 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>報名前先確認學校在名單上，不然辦不了留學簽證。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
-    },
-    "more": "<p>日本出入國在留管理廳說明：以日語學習為目的、持「留學」在留資格，須進入法務省告示或認定的日本語教育機關；在日本語教育機關的在籍期間通常最長 2 年。</p><p class=\"cd-src\">來源：出入國在留管理廳「給考慮進入日本語教育機關的各位」。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
-   }
-  ],
-  [
-   "簽證規則",
-   "入學時期",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">一年兩期或四期 <i>Intakes</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">April · July · October · January</p><div class=\"ap-tags\"><span>四月</span><span>十月</span><span>一月七月</span></div><div class=\"ap-g\"><b>時期</b><dl><dt>常見</dt><dd class=ap-score>4 月、10 月兩期，或 1、4、7、10 月四期</dd><dt>申請</dt><dd class=ap-tbd>學校代辦在留資格認定證明書，各地入管有收件期</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想 4 月入學，通常前一年秋天就要報名。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
-    }
-   }
-  ],
-  [
-   "簽證規則",
-   "讀一年，出發前要學多少日語？",
-   "語校長期課程",
-   "<p class=\"guide-text\">申請留學在留資格，通常要確認日語達 A1。可用 JLPT N5 等認可成績，或由學校面試確認。單靠 150 小時學習證明通常不足。</p>",
-   {
-    "id": "entry-japanese",
-    "chips": [
-     "留學在留資格",
-     "A1",
-     "JLPT N5"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.moj.go.jp/isa/10_00258.html"
-    },
-    "more": "<p><strong>入學和申請在留資格分開看</strong></p><p>從 2026 年 10 月入學的學生起，申請語校留學在留資格認定證明書（COE）時，原則上須以認可考試或校方按客觀標準進行的面試確認日語能力。校方仍可能要求學習時數。部分符合入管廳指定國籍或地區、海外高等院校畢業及文件條件的人士可免交這項證明，請讓學校核對個人情況。</p><p>以 ISI 為例，申請留學簽證的長期班要求達到 A1 或以上。報名前可先問「我尚未考 JLPT，貴校能否安排日語面試？最晚何時要交成績？」</p><p><strong>從零開始的練習順序</strong></p><p>先練平假名和片假名，試讀車站名與菜單。接著練習自我介紹、說明想學日語的原因，再試聽課堂指令，例如「請翻到第十頁」。這些練習有助於入門，實際程度仍以考試或校方評估為準。</p><p class=\"cd-src\"><a href=\"https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html\" target=\"_blank\" rel=\"noopener\">日本出入國在留管理廳認可考試</a> · <a href=\"https://www.isi-education.com/application/faq/\" target=\"_blank\" rel=\"noopener\">ISI 入學常見問題</a><br>核對日期　2026-12-20</p>"
-   }
-  ],
-  [
-   "簽證規則",
-   "升學門檻",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">升學要 N2 以上 <i>Progression</i></span><span class=\"ap-v tbd\">N2 起</span></p><p class=\"ap-en\">After language school</p><div class=\"ap-tags\"><span>大學</span><span>專門學校</span><span>N2</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>升學</dt><dd class=ap-score>語校後讀大學或專門學校，須約 N2（B2）以上</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只讀語校不升學，兩年後就要回國或轉簽證。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00159.html"
-    }
-   }
-  ],
-  [
-   "推薦語校",
-   "新宿日本語",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">新宿日本語學校 <i>Shinjuku Japanese Language Institute</i></span><span class=\"ap-v tbd\">以官網為準</span></p><p class=\"ap-en\">SNG · Tokyo Takadanobaba</p><div class=\"ap-tags\"><span>東京高田馬場</span><span>四月十月</span><span>特進課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd class=ap-score>長期課程 4 月、10 月入學</dd><dt>課程</dt><dd class=ap-yes>一般課程與特進課程</dd><dt>學費</dt><dd class=ap-tbd>以學校最新簡章為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在東京想要老牌學校，可以先看這間。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.sng.ac.jp/jp/download/application-guide-2024-jp.pdf"
-    }
-   }
-  ],
-  [
-   "推薦語校",
-   "大阪YMCA",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">大阪YMCA學院 <i>Osaka YMCA Gakuin</i></span><span class=\"ap-v ok\">老牌</span></p><p class=\"ap-en\">Osaka · since 1969</p><div class=\"ap-tags\"><span>大阪天王寺</span><span>升學課程</span><span>一年四期</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=ap-fee>綜合日語一年約 ¥875,000（第三方整理）</dd><dt>入學</dt><dd class=ap-score>實用日語 1、4、7、10 月；升學課程 4、10 月</dd><dt>歷史</dt><dd class=ap-yes>1969 年開辦日語教育</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>大阪生活費比東京低，YMCA 是老字號。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://osakaymca.ac.jp/nihongo/ch/_src/21904687/obj20250114144818947782.pdf"
-    },
-    "more": "<p>大阪YMCA學院日語教育始於 1969 年，設升學日語學科（面向升大學、研究生、專門學校）及職業規劃實用日語學科；實用課程一年 4 期入學。綜合日語課程一年制總費用約 875,000 日圓（含學費 740,000、入學金 100,000、選考料 20,000），為第三方整理資料，以學校簡章為準。</p><p class=\"cd-src\">來源：大阪YMCA學院招生簡章、第三方學校資料。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
-   }
-  ],
-  [
-   "推薦語校",
-   "京都民際",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">京都民際日本語學校 <i>Kyoto Minsai Japanese Language School</i></span><span class=\"ap-v ok\">明碼</span></p><p class=\"ap-en\">Kyoto</p><div class=\"ap-tags\"><span>京都</span><span>升學課程</span><span>一般課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=ap-fee>第一年合計 ¥982,000</dd><dt>含</dt><dd class=ap-score>選考料、入學金、學費、教材、保險等</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想住京都、費用透明，可以看這間。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://kyotominsai.co.jp/cms/wp-content/uploads/2024/12/gakuhi_ja-1.pdf"
-    },
-    "more": "<p>京都民際日本語學校長期課程價目表：第一年選考料 33,000、入學金 55,000、學費 750,000、設施費 30,000、國民健保 18,000、課外活動費 20,000、教材費 50,000、留學生保險 11,000、檢定費 15,000，合計 982,000 日圓。</p><p class=\"cd-src\">來源：京都民際日本語學校官方價目表。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
-   }
-  ],
-  [
-   "推薦語校",
-   "公立系",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">大阪日本語教育中心 <i>JASSO Osaka Japanese Language Education Center</i></span><span class=\"ap-v ok\">公營</span></p><p class=\"ap-en\">JASSO · Osaka</p><div class=\"ap-tags\"><span>日本學生支援機構</span><span>升學課程</span><span>費用低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=ap-fee>4 月入學一年，入學手續費 ¥822,867＋選考料 ¥20,000</dd><dt>對象</dt><dd class=ap-score>想升日本大學的學生</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本學生支援機構辦的，管理正規、費用偏低。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.jasso.go.jp/ryugaku/jlec/ojlec/enrollment/admission.html"
-    },
-    "more": "<p>日本學生支援機構大阪日本語教育中心升學課程：2026 年 4 月入學一年制，申請時繳選考料 20,000 日圓，入學手續時繳 822,867 日圓（入學金、學費、教材費、設施維持費、課外活動費）。</p><p class=\"cd-src\">來源：日本學生支援機構大阪日本語教育中心。核對：2026-12-17。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
-   }
-  ],
-  [
-   "學費預算",
-   "一年總預算",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">一年大概多少 <i>Budget</i></span><span class=\"ap-v tbd\">估算</span></p><p class=\"ap-en\">First-year budget</p><div class=\"ap-tags\"><span>學費</span><span>住宿</span><span>生活費</span></div><div class=\"ap-g\"><b>估算</b><dl><dt>學費</dt><dd class=ap-fee>一年約 ¥80 萬至 100 萬</dd><dt>生活</dt><dd class=ap-tbd>東京比大阪、京都貴，另算</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學費差不多，城市才是預算的大頭。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "學費預算",
-   "讀書打工",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">可以打工 <i>Part-time work</i></span><span class=\"ap-v tbd\">要先申請</span></p><p class=\"ap-en\">Permission for activity</p><div class=\"ap-tags\"><span>資格外活動</span><span>每週上限</span><span>長假放寬</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>許可</dt><dd class=ap-score>要申請資格外活動許可才能打工</dd><dt>工時</dt><dd class=ap-tbd>上課期間合計每週最多 28 小時，學校規定長假每天最多 8 小時</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>打工能補生活費，但不能拿來當主要收入。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "之後路線",
-   "升學",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">升大學或專門學校 <i>Next step</i></span><span class=\"ap-v ok\">最常見</span></p><p class=\"ap-en\">University · Senmon</p><div class=\"ap-tags\"><span>大學</span><span>研究生</span><span>專門學校</span></div><div class=\"ap-g\"><b>路線</b><dl><dt>升學</dt><dd class=ap-yes>語校期間考留學生考試、日語能力試驗</dd><dt>專門學校</dt><dd class=ap-yes>N2 起，畢業可找工作</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>語校只是跳板，要盡早想好之後讀什麼。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/japan-undergraduate-application/"
-    }
-   }
-  ],
-  [
-   "服務費用",
-   "免費評估",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Profile check</p><div class=\"ap-tags\"><span>日語程度</span><span>城市</span><span>預算</span></div><div class=\"ap-g\"><b>會做</b><dl><dt>評估</dt><dd>看日語、學歷、預算和入學時期</dd><dt>名單</dt><dd class=ap-yes>先列 3 所語校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先告訴我們想去哪個城市、哪一期入學。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "服務費用",
-   "申請代辦",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v ok\">專業代辦</span></p><p class=\"ap-en\">Application</p><div class=\"ap-tags\"><span>報名語校</span><span>認定證明</span><span>簽證文件</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>專業代辦</dt><dd class=ap-fee>人民幣 2,800 元／5 所非佣金院校</dd><dt>自付</dt><dd class=ap-fee>選考料、學費、簽證及生活費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>已核實的合作院校及課程免代辦費。錄取和簽證由相關機構決定。</p>",
-   {
-    "chips": []
-   }
-  ]
- ]
 }

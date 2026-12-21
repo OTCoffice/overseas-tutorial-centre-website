@@ -1,200 +1,219 @@
 {
- "slug": "uk-rental-support",
- "path": "/zh/services/uk-rental-support/",
- "name": "英國租房",
- "sub": "英國租房支援｜找房比較・退租通知・押金退款・海外委託",
- "summary": "英國找房與租房支援：學生公寓與私人租屋比較、英格蘭退租通知新制、押金保護與退款、房東不回覆的法定聲明、人在海外的見證安排；押金材料整理按量書面報價。",
- "summaryZh": "英國找房比較、退租通知、押金保護與退款、法定聲明材料整理；人在海外也可遠端委託，按材料量書面報價。",
- "audience": "在英國租房的留學生與家長，特別是已退租、押金未退或人在海外的租客。",
- "items": [
-  [
-   "找房比較",
-   "租金、押金、通勤。"
+  "slug": "uk-rental-support",
+  "path": "/zh/services/uk-rental-support/",
+  "name": "英國租房",
+  "sub": "英國租房支援｜找房比較・退租通知・押金退款・海外委託",
+  "summary": "英國找房與租房支援：學生公寓與私人租屋比較、英格蘭退租通知新制、押金保護與退款、房東不回覆的法定聲明、人在海外的見證安排；押金材料整理按量書面報價。",
+  "summaryZh": "英國找房比較、退租通知、押金保護與退款、法定聲明材料整理；人在海外也可遠端委託，按材料量書面報價。",
+  "audience": "在英國租房的留學生與家長，特別是已退租、押金未退或人在海外的租客。",
+  "items": [
+    [
+      "找房比較",
+      "租金、押金、通勤。"
+    ],
+    [
+      "退租通知",
+      "按租約類型核對。"
+    ],
+    [
+      "押金退款",
+      "申請、爭議、聲明。"
+    ],
+    [
+      "材料整理",
+      "時間線與證據目錄。"
+    ]
   ],
-  [
-   "退租通知",
-   "按租約類型核對。"
-  ],
-  [
-   "押金退款",
-   "申請、爭議、聲明。"
-  ],
-  [
-   "材料整理",
-   "時間線與證據目錄。"
+  "materials": "租約、押金保護證明、付款記錄、退租通知、照片與通訊（可遮蓋證件號與帳號）。",
+  "english": "UK RENTAL SUPPORT",
+  "line": "Find · Rent · Move out · Deposit",
+  "related": "/zh/services/uk-student-visa/",
+  "relatedName": "英國學簽",
+  "titleZh": "英國租房與押金退款｜找房比較、退租通知、押金保護、法定聲明材料整理｜海外督導 OTC",
+  "shareImageZh": "/assets/social/uk-rental-deposit-share-20261102-v1.png",
+  "socialImageVersion": "v=20261102-paid-materials",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-21",
+  "feeScope": "需求確認免費。押金材料整理按文件量、語言、交付內容書面報價，不按追回金額抽成。",
+  "thirdPartyCosts": "律師、宣誓見證、公證、認證翻譯及郵寄費另計；房租押金由租客自付。",
+  "outcomes": "OTC 提供資料整理與溝通協調，不代替律師；不保證解約、退款或爭議結果。",
+  "intro": "海外督導學生服務部在倫敦，幫留學生和家長處理找房、租住和退租。最常見的麻煩是押金：退租後押金不退、房東不回覆、人已經回國。我們先免費確認情況，再按材料量書面報價，把租約、付款、照片和通訊整理成時間線與證據目錄，草擬英文信。法律意見、見證和訴訟由合資格專業人士處理。",
+  "twitterCard": "summary_large_image",
+  "socialTitleZh": "英國租房押金材料整理｜OTC收費服務",
+  "cards": [
+    [
+      "找房租住",
+      "找房比較",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">找房比較 <i>Finding a home</i></span><span class=\"ap-v ok\">可協助</span></p><p class=\"ap-en\">Halls · private · shared</p><div class=\"ap-tags\"><span>學生公寓</span><span>私人租屋</span><span>合租</span></div><div class=\"ap-g\"><b>會整理</b><dl><dt>費用</dt><dd>租金、帳單、押金</dd><dt>生活</dt><dd>通勤與入住條件</dd><dt>看房</dt><dd class=ap-yes>查詢問題與看房安排</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>房源、出租權限、付款資料逐項核實，不承諾一定找到房。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "找房租住",
+      "租住期間",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">租住期間支援 <i>During the tenancy</i></span><span class=\"ap-v ok\">可協助</span></p><p class=\"ap-en\">Records & letters</p><div class=\"ap-tags\"><span>租約</span><span>付款維修</span><span>英文信</span></div><div class=\"ap-g\"><b>會做</b><dl><dt>歸檔</dt><dd>租約、付款、維修記錄</dd><dt>文字</dt><dd>草擬英文查詢或協商信</dd><dt>授權</dt><dd class=ap-tbd>聯絡房東前先確認授權</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有記錄才有話語權，平時就要存好。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "找房租住",
+      "移居前算房租",
+      "英國生活 · 2026年11月",
+      "<p class=\"guide-text\">ONS 2026 年 11 月月均私人租金：倫敦 £2,351、東北英格蘭 £797、全英 £1,415。不同城市房租差很多；按自己可得稅後工資及家庭開支比較。</p>",
+      {
+        "id": "uk-living-costs",
+        "chips": [
+          "倫敦 £2,351",
+          "東北 £797",
+          "月均私人租金"
+        ],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/latest"
+        },
+        "more": "<p>上述是私人住宅市場平均租金，不是房間/新租約報價，也不含 Council Tax、水電、通勤及日常費用。比較廣東與英國前，先做一張同口徑的每月收入和開支表。英國城市各有氣候、交通、工作機會與醫療等差異；不要只用倫敦替代整個英國。</p><p>若以工作移居，Skilled Worker 必須有合資格工作、獲批准的僱主及適用薪資與語言資格；不因租房或留學自動取得居留。<a href=\"https://www.gov.uk/skilled-worker-visa\" target=\"_blank\" rel=\"noopener\">GOV.UK 技術工簽</a> · <a href=\"/zh/immigration-alliance/uk/\">OTC 英國移民政策</a>。個人資格需另核，不保證獲簽。</p><p><a href=\"https://www.ons.gov.uk/visualisations/housingpriceslocal/E09000010/\" target=\"_blank\" rel=\"noopener\">倫敦 ONS</a> · <a href=\"https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000021\" target=\"_blank\" rel=\"noopener\">英格蘭東北 ONS</a> · 核對 2026-12-21。</p>"
+      }
+    ],
+    [
+      "退租押金",
+      "先看類型",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">先確認租住類型 <i>Tenancy type</i></span><span class=\"ap-v tbd\">先確認</span></p><p class=\"ap-en\">England · Wales · Scotland · NI</p><div class=\"ap-tags\"><span>所在地區</span><span>租客或寄住</span><span>學生宿舍</span></div><div class=\"ap-g\"><b>分辨</b><dl><dt>地區</dt><dd class=ap-tbd>英格蘭、威爾斯、蘇格蘭、北愛規則不同</dd><dt>寄住</dt><dd class=ap-tbd>房東同住共用廚浴，可能屬寄住，規則不同</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先搞清楚自己是哪一種租客，再談通知和押金。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://england.shelter.org.uk/housing_advice/private_renting"
+        }
+      }
+    ],
+    [
+      "退租押金",
+      "退租通知",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">退租通知期 <i>Notice to quit</i></span><span class=\"ap-v ok\">兩個月</span></p><p class=\"ap-en\">England periodic tenancy</p><div class=\"ap-tags\"><span>英格蘭</span><span>書面通知</span><span>租金週期</span></div><div class=\"ap-g\"><b>英格蘭</b><dl><dt>新制</dt><dd class=ap-score>2026年5月1日起通常可給兩個月書面通知</dd><dt>提前</dt><dd class=ap-yes>可與房東書面同意較短通知</dd><dt>誤區</dt><dd class=ap-no>搬走或交鑰匙不等於租約終止</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要提前走，一定拿到房東書面同意。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants"
+        },
+        "more": "<p>英格蘭定期租約（assured periodic tenancy）自2026年5月1日起，租客通常可給兩個月書面通知，結束日須符合租金週期；雙方可書面同意較短通知或提前結束。介紹新租客須先取得房東同意，不擅自轉租。</p><p class=\"cd-src\">來源：GOV.UK 租客新制說明。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+      }
+    ],
+    [
+      "退租押金",
+      "押金保護",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">押金保護 <i>Deposit protection</i></span><span class=\"ap-v ok\">必須保護</span></p><p class=\"ap-en\">Approved schemes</p><div class=\"ap-tags\"><span>保護證明</span><span>機構名稱</span><span>託管或保險</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>機構</dt><dd>押金保護機構名稱與類型</dd><dt>證明</dt><dd>押金保護證明與帳戶</dd><dt>扣款</dt><dd class=ap-tbd>扣款要有證據，不保證全退</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先確認押金有沒有被保護，再談退款。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/tenancy-deposit-protection"
+        }
+      }
+    ],
+    [
+      "押金退款",
+      "申請退款",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">在押金機構申請退款 <i>Request repayment</i></span><span class=\"ap-v ok\">先申請</span></p><p class=\"ap-en\">Online request</p><div class=\"ap-tags\"><span>退款申請</span><span>保存通知</span><span>截圖記錄</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>申請</dt><dd>在押金機構提出退款申請</dd><dt>保存</dt><dd class=ap-yes>金額、日期與系統通知</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每一步都截圖存證，後面才用得上。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.depositprotection.com/"
+        }
+      }
+    ],
+    [
+      "押金退款",
+      "法定聲明",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">房東不回覆：法定聲明 <i>Statutory declaration</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">Landlord unresponsive</p><div class=\"ap-tags\"><span>十四天</span><span>見證簽署</span><span>紙本郵寄</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>前提</dt><dd class=ap-score>房東在規定14個曆日內無法聯絡或未回覆</dd><dt>見證</dt><dd class=ap-score>由律師、宣誓專員或治安法官見證</dd><dt>郵寄</dt><dd class=ap-tbd>親筆簽署、紙本原件郵寄</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>線上填表不等於全程線上，一定要紙本見證。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.depositprotection.com/"
+        },
+        "more": "<p>押金機構收到正確完成的法定聲明後會通知房東；房東其後14個曆日仍未回覆，機構表示將退還申請金額。房東提出異議時轉入爭議處理，期限以通知為準。房東已提出扣款爭議時，應走爭議程序而不是法定聲明。OTC 不擔任見證人。</p><p class=\"cd-src\">來源：押金保護機構官方說明。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+      }
+    ],
+    [
+      "押金退款",
+      "扣款爭議",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">房東扣款有爭議 <i>Deduction dispute</i></span><span class=\"ap-v tbd\">走爭議</span></p><p class=\"ap-en\">Dispute process</p><div class=\"ap-tags\"><span>扣款清單</span><span>證據對照</span><span>照片時間</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>證據</dt><dd>入住、退租照片按日期整理</dd><dt>對照</dt><dd class=ap-yes>逐項對應扣款理由</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>證據越有條理，爭議越好打。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "人在海外",
+      "海外見證",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">人在海外怎麼見證 <i>Witness abroad</i></span><span class=\"ap-v tbd\">先問機構</span></p><p class=\"ap-en\">Overseas witness</p><div class=\"ap-tags\"><span>境外見證人</span><span>認證翻譯</span><span>視訊見證</span></div><div class=\"ap-g\"><b>先問清楚</b><dl><dt>資格</dt><dd class=ap-tbd>境外見證人是否獲接受</dd><dt>文件</dt><dd class=ap-tbd>是否需要認證或翻譯</dd><dt>視訊</dt><dd class=ap-no>能否視訊見證要事先書面確認</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先拿到機構書面答覆，再付錢預約見證。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "人在海外",
+      "遠端委託",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">遠端委託整理 <i>Remote support</i></span><span class=\"ap-v ok\">可遠端</span></p><p class=\"ap-en\">From China · Taiwan</p><div class=\"ap-tags\"><span>材料整理</span><span>英文詢問</span><span>跟進清單</span></div><div class=\"ap-g\"><b>可做</b><dl><dt>地區</dt><dd class=ap-yes>人在中國大陸、台灣或其他地區都可委託</dd><dt>另排</dt><dd class=ap-tbd>見證與原件遞交按機構接受方式另行安排</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>人不在英國，也能把材料先整理好。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "收費服務",
+      "流程四步",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">委託流程 <i>How it works</i></span><span class=\"ap-v ok\">四步</span></p><p class=\"ap-en\">Process</p><div class=\"ap-tags\"><span>免費確認</span><span>書面報價</span><span>交付修訂</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>一</dt><dd class=ap-yes>簡述情況，免費確認是否適合</dd><dt>二</dt><dd>書面報價，列明交付與退款條款</dd><dt>三</dt><dd>付款後整理時間線與證據目錄</dd><dt>四</dt><dd>交付材料包與待辦清單</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先報價、後開工，每一步都寫清楚。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "收費服務",
+      "交付內容",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">押金材料包 <i>Deliverables</i></span><span class=\"ap-v ok\">電子材料包</span></p><p class=\"ap-en\">Evidence pack</p><div class=\"ap-tags\"><span>文件歸檔</span><span>事件時間線</span><span>證據目錄</span></div><div class=\"ap-g\"><b>內容</b><dl><dt>歸檔</dt><dd>租約、押金、付款、照片、通訊分類</dd><dt>時間線</dt><dd>入住到退款回覆的日期</dd><dt>英文信</dt><dd>退款查詢、催辦信（發送前確認）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料包交給你，退款結果由機構或雙方決定。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "收費服務",
+      "費用",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Fees</i></span><span class=\"ap-v tbd\">書面報價</span></p><p class=\"ap-en\">Pricing</p><div class=\"ap-tags\"><span>確認免費</span><span>按量報價</span><span>不抽成</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>需求確認</dt><dd class=ap-yes>免費</dd><dt>材料整理</dt><dd class=ap-fee>按文件量、語言、交付內容書面報價</dd><dt>抽成</dt><dd class=ap-yes>不按追回金額抽成</dd><dt>第三方</dt><dd class=ap-fee>律師、見證、公證、翻譯、郵寄另計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>OTC 不提供法律意見或訴訟代理，不保證退款結果。</p>",
+      {
+        "chips": []
+      }
+    ],
+    [
+      "官方資源",
+      "官方資料",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">官方資料 <i>Official sources</i></span><span class=\"ap-v ok\">參考</span></p><p class=\"ap-en\">GOV.UK · Shelter · DPS</p><div class=\"ap-tags\"><span>租客新制</span><span>押金保護</span><span>寄住規則</span></div><div class=\"ap-g\"><b>連結</b><dl><dt>租客新制</dt><dd>GOV.UK</dd><dt>押金</dt><dd>GOV.UK 押金保護、押金機構</dd><dt>寄住</dt><dd>Shelter England</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>規則會變，以官方最新頁面為準。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants"
+        },
+        "more": "<p>通知期說明限英格蘭所述租住類型；其他地區按當地規定確認。法定聲明流程以押金機構託管帳戶及個案通知為準，其他押金機構須另行核對。</p><p class=\"cd-src\">來源：GOV.UK、Shelter England、押金保護機構。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
+      }
+    ]
   ]
- ],
- "materials": "租約、押金保護證明、付款記錄、退租通知、照片與通訊（可遮蓋證件號與帳號）。",
- "english": "UK RENTAL SUPPORT",
- "line": "Find · Rent · Move out · Deposit",
- "related": "/zh/services/uk-student-visa/",
- "relatedName": "英國學簽",
- "titleZh": "英國租房與押金退款｜找房比較、退租通知、押金保護、法定聲明材料整理｜海外督導 OTC",
- "shareImageZh": "/assets/social/uk-rental-deposit-share-20261102-v1.png",
- "socialImageVersion": "v=20261102-paid-materials",
- "socialImageWidth": 1200,
- "socialImageHeight": 600,
- "socialImageSource": "share-only",
- "updated": "2026-12-17",
- "feeScope": "需求確認免費。押金材料整理按文件量、語言、交付內容書面報價，不按追回金額抽成。",
- "thirdPartyCosts": "律師、宣誓見證、公證、認證翻譯及郵寄費另計；房租押金由租客自付。",
- "outcomes": "OTC 提供資料整理與溝通協調，不代替律師；不保證解約、退款或爭議結果。",
- "intro": "海外督導學生服務部在倫敦，幫留學生和家長處理找房、租住和退租。最常見的麻煩是押金：退租後押金不退、房東不回覆、人已經回國。我們先免費確認情況，再按材料量書面報價，把租約、付款、照片和通訊整理成時間線與證據目錄，草擬英文信。法律意見、見證和訴訟由合資格專業人士處理。",
- "twitterCard": "summary_large_image",
- "socialTitleZh": "英國租房押金材料整理｜OTC收費服務",
- "cards": [
-  [
-   "找房租住",
-   "找房比較",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">找房比較 <i>Finding a home</i></span><span class=\"ap-v ok\">可協助</span></p><p class=\"ap-en\">Halls · private · shared</p><div class=\"ap-tags\"><span>學生公寓</span><span>私人租屋</span><span>合租</span></div><div class=\"ap-g\"><b>會整理</b><dl><dt>費用</dt><dd>租金、帳單、押金</dd><dt>生活</dt><dd>通勤與入住條件</dd><dt>看房</dt><dd class=ap-yes>查詢問題與看房安排</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>房源、出租權限、付款資料逐項核實，不承諾一定找到房。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "找房租住",
-   "租住期間",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">租住期間支援 <i>During the tenancy</i></span><span class=\"ap-v ok\">可協助</span></p><p class=\"ap-en\">Records & letters</p><div class=\"ap-tags\"><span>租約</span><span>付款維修</span><span>英文信</span></div><div class=\"ap-g\"><b>會做</b><dl><dt>歸檔</dt><dd>租約、付款、維修記錄</dd><dt>文字</dt><dd>草擬英文查詢或協商信</dd><dt>授權</dt><dd class=ap-tbd>聯絡房東前先確認授權</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有記錄才有話語權，平時就要存好。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "退租押金",
-   "先看類型",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">先確認租住類型 <i>Tenancy type</i></span><span class=\"ap-v tbd\">先確認</span></p><p class=\"ap-en\">England · Wales · Scotland · NI</p><div class=\"ap-tags\"><span>所在地區</span><span>租客或寄住</span><span>學生宿舍</span></div><div class=\"ap-g\"><b>分辨</b><dl><dt>地區</dt><dd class=ap-tbd>英格蘭、威爾斯、蘇格蘭、北愛規則不同</dd><dt>寄住</dt><dd class=ap-tbd>房東同住共用廚浴，可能屬寄住，規則不同</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先搞清楚自己是哪一種租客，再談通知和押金。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://england.shelter.org.uk/housing_advice/private_renting"
-    }
-   }
-  ],
-  [
-   "退租押金",
-   "退租通知",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">退租通知期 <i>Notice to quit</i></span><span class=\"ap-v ok\">兩個月</span></p><p class=\"ap-en\">England periodic tenancy</p><div class=\"ap-tags\"><span>英格蘭</span><span>書面通知</span><span>租金週期</span></div><div class=\"ap-g\"><b>英格蘭</b><dl><dt>新制</dt><dd class=ap-score>2026年5月1日起通常可給兩個月書面通知</dd><dt>提前</dt><dd class=ap-yes>可與房東書面同意較短通知</dd><dt>誤區</dt><dd class=ap-no>搬走或交鑰匙不等於租約終止</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>要提前走，一定拿到房東書面同意。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants"
-    },
-    "more": "<p>英格蘭定期租約（assured periodic tenancy）自2026年5月1日起，租客通常可給兩個月書面通知，結束日須符合租金週期；雙方可書面同意較短通知或提前結束。介紹新租客須先取得房東同意，不擅自轉租。</p><p class=\"cd-src\">來源：GOV.UK 租客新制說明。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
-   }
-  ],
-  [
-   "退租押金",
-   "押金保護",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">押金保護 <i>Deposit protection</i></span><span class=\"ap-v ok\">必須保護</span></p><p class=\"ap-en\">Approved schemes</p><div class=\"ap-tags\"><span>保護證明</span><span>機構名稱</span><span>託管或保險</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>機構</dt><dd>押金保護機構名稱與類型</dd><dt>證明</dt><dd>押金保護證明與帳戶</dd><dt>扣款</dt><dd class=ap-tbd>扣款要有證據，不保證全退</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先確認押金有沒有被保護，再談退款。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.gov.uk/tenancy-deposit-protection"
-    }
-   }
-  ],
-  [
-   "押金退款",
-   "申請退款",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">在押金機構申請退款 <i>Request repayment</i></span><span class=\"ap-v ok\">先申請</span></p><p class=\"ap-en\">Online request</p><div class=\"ap-tags\"><span>退款申請</span><span>保存通知</span><span>截圖記錄</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>申請</dt><dd>在押金機構提出退款申請</dd><dt>保存</dt><dd class=ap-yes>金額、日期與系統通知</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>每一步都截圖存證，後面才用得上。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.depositprotection.com/"
-    }
-   }
-  ],
-  [
-   "押金退款",
-   "法定聲明",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">房東不回覆：法定聲明 <i>Statutory declaration</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">Landlord unresponsive</p><div class=\"ap-tags\"><span>十四天</span><span>見證簽署</span><span>紙本郵寄</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>前提</dt><dd class=ap-score>房東在規定14個曆日內無法聯絡或未回覆</dd><dt>見證</dt><dd class=ap-score>由律師、宣誓專員或治安法官見證</dd><dt>郵寄</dt><dd class=ap-tbd>親筆簽署、紙本原件郵寄</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>線上填表不等於全程線上，一定要紙本見證。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.depositprotection.com/"
-    },
-    "more": "<p>押金機構收到正確完成的法定聲明後會通知房東；房東其後14個曆日仍未回覆，機構表示將退還申請金額。房東提出異議時轉入爭議處理，期限以通知為準。房東已提出扣款爭議時，應走爭議程序而不是法定聲明。OTC 不擔任見證人。</p><p class=\"cd-src\">來源：押金保護機構官方說明。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
-   }
-  ],
-  [
-   "押金退款",
-   "扣款爭議",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">房東扣款有爭議 <i>Deduction dispute</i></span><span class=\"ap-v tbd\">走爭議</span></p><p class=\"ap-en\">Dispute process</p><div class=\"ap-tags\"><span>扣款清單</span><span>證據對照</span><span>照片時間</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>證據</dt><dd>入住、退租照片按日期整理</dd><dt>對照</dt><dd class=ap-yes>逐項對應扣款理由</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>證據越有條理，爭議越好打。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "人在海外",
-   "海外見證",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">人在海外怎麼見證 <i>Witness abroad</i></span><span class=\"ap-v tbd\">先問機構</span></p><p class=\"ap-en\">Overseas witness</p><div class=\"ap-tags\"><span>境外見證人</span><span>認證翻譯</span><span>視訊見證</span></div><div class=\"ap-g\"><b>先問清楚</b><dl><dt>資格</dt><dd class=ap-tbd>境外見證人是否獲接受</dd><dt>文件</dt><dd class=ap-tbd>是否需要認證或翻譯</dd><dt>視訊</dt><dd class=ap-no>能否視訊見證要事先書面確認</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先拿到機構書面答覆，再付錢預約見證。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "人在海外",
-   "遠端委託",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">遠端委託整理 <i>Remote support</i></span><span class=\"ap-v ok\">可遠端</span></p><p class=\"ap-en\">From China · Taiwan</p><div class=\"ap-tags\"><span>材料整理</span><span>英文詢問</span><span>跟進清單</span></div><div class=\"ap-g\"><b>可做</b><dl><dt>地區</dt><dd class=ap-yes>人在中國大陸、台灣或其他地區都可委託</dd><dt>另排</dt><dd class=ap-tbd>見證與原件遞交按機構接受方式另行安排</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>人不在英國，也能把材料先整理好。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "收費服務",
-   "流程四步",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">委託流程 <i>How it works</i></span><span class=\"ap-v ok\">四步</span></p><p class=\"ap-en\">Process</p><div class=\"ap-tags\"><span>免費確認</span><span>書面報價</span><span>交付修訂</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>一</dt><dd class=ap-yes>簡述情況，免費確認是否適合</dd><dt>二</dt><dd>書面報價，列明交付與退款條款</dd><dt>三</dt><dd>付款後整理時間線與證據目錄</dd><dt>四</dt><dd>交付材料包與待辦清單</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先報價、後開工，每一步都寫清楚。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "收費服務",
-   "交付內容",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">押金材料包 <i>Deliverables</i></span><span class=\"ap-v ok\">電子材料包</span></p><p class=\"ap-en\">Evidence pack</p><div class=\"ap-tags\"><span>文件歸檔</span><span>事件時間線</span><span>證據目錄</span></div><div class=\"ap-g\"><b>內容</b><dl><dt>歸檔</dt><dd>租約、押金、付款、照片、通訊分類</dd><dt>時間線</dt><dd>入住到退款回覆的日期</dd><dt>英文信</dt><dd>退款查詢、催辦信（發送前確認）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>材料包交給你，退款結果由機構或雙方決定。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "收費服務",
-   "費用",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Fees</i></span><span class=\"ap-v tbd\">書面報價</span></p><p class=\"ap-en\">Pricing</p><div class=\"ap-tags\"><span>確認免費</span><span>按量報價</span><span>不抽成</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>需求確認</dt><dd class=ap-yes>免費</dd><dt>材料整理</dt><dd class=ap-fee>按文件量、語言、交付內容書面報價</dd><dt>抽成</dt><dd class=ap-yes>不按追回金額抽成</dd><dt>第三方</dt><dd class=ap-fee>律師、見證、公證、翻譯、郵寄另計</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>OTC 不提供法律意見或訴訟代理，不保證退款結果。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "官方資源",
-   "官方資料",
-   "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">官方資料 <i>Official sources</i></span><span class=\"ap-v ok\">參考</span></p><p class=\"ap-en\">GOV.UK · Shelter · DPS</p><div class=\"ap-tags\"><span>租客新制</span><span>押金保護</span><span>寄住規則</span></div><div class=\"ap-g\"><b>連結</b><dl><dt>租客新制</dt><dd>GOV.UK</dd><dt>押金</dt><dd>GOV.UK 押金保護、押金機構</dd><dt>寄住</dt><dd>Shelter England</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>規則會變，以官方最新頁面為準。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.gov.uk/guidance/renters-rights-act-overview-for-tenants"
-    },
-    "more": "<p>通知期說明限英格蘭所述租住類型；其他地區按當地規定確認。法定聲明流程以押金機構託管帳戶及個案通知為準，其他押金機構須另行核對。</p><p class=\"cd-src\">來源：GOV.UK、Shelter England、押金保護機構。</p><p class=\"cd-src\">核對日期 2026-12-17。</p>"
-   }
-  ]
- ]
 }
