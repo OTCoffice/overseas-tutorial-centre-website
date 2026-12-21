@@ -3,27 +3,132 @@ const {pageShell}=require('../site');
 const a=require('./diploma-to-degree-abroad.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-status="all">
+const uk=require('./diploma-to-degree-uk.json');
+const progression='https://othm.org.uk/university-progression';
+const qualifications='https://othm.org.uk/qualification/othm-level-5-';
+const levelLabels={
+  '4+5/Extended':'Level 4 ＋ Level 5 或 Level 5 Extended Diploma',
+  '5/4+5/Extended':'Level 5 Diploma、Level 4 ＋ Level 5 或 Level 5 Extended Diploma',
+  '5/Extended':'Level 5 Diploma 或 Level 5 Extended Diploma',
+  '5':'Level 5（按校方審核學分）'
+};
+const sections=[
+ ['othm','OTHM 指定銜接','選擇文憑專業，再開啟「詳情」查看對口學位。'],
+ ['china','中國大專','校方列明可評估的學歷，具體課程另看各區。'],
+ ['london','倫敦','含外地大學倫敦校區。'],
+ ['central','英格蘭中部及東部',''],
+ ['north','英格蘭北部',''],
+ ['south','英格蘭南部',''],
+ ['wales','威爾斯及北愛爾蘭',''],
+ ['online','遙距課程','修讀年期按全日制或兼讀制而異。'],
+ ['partner','合作授課及大學中心','確認上課地點、授課學院及頒授學位的院校。'],
+ ['limited','限定申請資格','部分只收合作院校學生、在職人士或已有在英就讀資格者。'],
+ ['scotland','蘇格蘭 OTHM 插班','可申請大三，榮譽學士通常須讀至大四。'],
+ ['otherDegree','普通學士及延伸修讀','核對畢業學位和修讀年期。'],
+ ['transfer','其他英國入學途徑','入讀年級由學校評估。'],
+ ['overseas','海外授課','英國學位在其他地區修讀。'],
+ ['korea','韓國插班',''],['au','澳洲學分減免',''],['other','其他地區',''],['rules','簽證與打工','']
+];
+const tabs=[['all','全部'],['uk','英國'],['topup','英國大三 Top-up'],['othm','OTHM Level 5'],['korea','韓國'],['au','澳洲'],['other','其他地區'],['rules','簽證打工']];
+const topUpGroups=new Set(['othm','china','london','central','north','south','wales','online','partner','limited']);
+const ukSchools={
+ 'uk-ugm-business':['University of Greater Manchester','north'],
+ 'uk-ugm-computing':['University of Greater Manchester','north'],
+ 'uk-plymouth':['University of Plymouth','china'],
+ 'uk-bournemouth':['Bournemouth University','china'],
+ 'uk-brookes':['Oxford Brookes University','china'],
+ 'uk-lsbu':['London South Bank University','china'],
+ 'uk-westminster':['University of Westminster','transfer'],
+ 'uk-sheffield':['University of Sheffield','transfer'],
+ 'uk-cardiffmet':['Cardiff Metropolitan University','transfer']
+};
+const existing=a.programmes.map(p=>{
+ const [school,group]=ukSchools[p.id]||[null,p.subject];
+ return {...p,school,group};
+});
+function course(c){
+ const group=c.group==='abroad'?'overseas':c.group;
+ const badge={online:'網上修讀',otherDegree:'學制另計',partner:'合作授課',overseas:'境外授課'};
+ const degree=c.degree.match(/\b(BSc|BA|BEng|LLB)\b/i)?.[0]||'學士';
+ const src=c.url.includes('ucas.com/')?'UCAS 課程資料':'課程及入學要求';
+ return {
+  id:'uk-course-'+c.slug,subject:group==='overseas'?'other':'uk',group,region:c.location,
+  school:c.en,badge:c.badge||badge[group]||'最後一年',code:c.zh,title:c.title,
+  chips:[degree,c.duration],intro:c.note,facts:[['背景',c.entry]],
+  details:[['學位',c.degree],['入學要求',c.entry+'。'],['修讀安排',c.location+' · '+c.duration+'。'+c.note]],
+  checked:uk.checked,sources:[[src,c.url]],url:c.url
+ };
+}
+function pathway(s){
+ const group={uk:'othm',scotland:'scotland',overseas:'overseas'}[s.kind];
+ const subjects=[...new Set(s.routes.map(r=>r.subjectZh))];
+ const degrees=new Set(s.routes.flatMap(r=>r.degrees));
+ const mappings=subjects.map(subject=>{
+   const rows=s.routes.filter(r=>r.subjectZh===subject);
+   const awards=[...new Set(rows.flatMap(r=>r.degrees))];
+   const titles=rows.map(r=>r.zh).join('、');
+   const levels=[...new Set(rows.map(r=>levelLabels[r.level]))].join('／');
+   const notes=[...new Set(rows.map(r=>r.note).filter(Boolean))].join(' ');
+   return {subject,titles,levels,header:subject+' · '+rows[0].subject,awards,notes};
+ });
+ const sources=new Map([[s.url,s.url===progression?'OTHM 大學銜接表 · '+s.en:'校方入學要求']]);
+ if(s.guide)sources.set(s.guide[1],s.guide[0]);
+ const title=group==='scotland'?'大三插班':group==='overseas'?'海外校區及合作課程':s.slug==='tees'?'兒童研究（網上）':s.routes.length===1?s.routes[0].zh+' Top-up':s.routes.every(r=>r.stage==='Year 3')?'大三插班':s.routes.every(r=>r.stage==='Top-up')?'本科 Top-up':'大三插班及 Top-up';
+ return {
+  id:'othm-'+s.slug,subject:group==='overseas'?'other':'uk',group,school:s.en,
+  region:s.location,badge:'OTHM Level 5',code:s.zh,title,
+  chips:[subjects.length+' 種對口文憑',degrees.size+' 個學位方向'],intro:s.note,
+  facts:[['文憑',subjects.join('、')]],mappings,links:s.links,details:[],
+  checked:uk.checked,sources:[...sources].map(([url,label])=>[label,url]),url:s.url
+ };
+}
+const entries=[...uk.progressions.map(pathway),...existing,...uk.courses.map(course)];
+const topups=entries.filter(p=>topUpGroups.has(p.group));
+const totalUK=new Set(topups.map(p=>p.school)).size;
+const direct=entries.filter(p=>p.group==='othm');
+const directions=uk.progressions.filter(s=>s.kind==='uk').reduce((n,s)=>n+new Set(s.routes.flatMap(r=>r.degrees)).size,0);
+const subjectOptions=[...new Set(direct.flatMap(p=>p.mappings.map(m=>m.subject)))];
+const options=items=>items.map(([value,text])=>`<option value="${esc(value)}">${esc(text)}</option>`).join('');
+if(entries.some(p=>!sections.some(([id])=>id===p.group))||new Set(entries.map(p=>p.id)).size!==entries.length)throw Error('Missing group or duplicate course ID');
+const card=p=>`<article class="cd-card" id="${esc(p.id)}" data-subject="${esc(p.subject)}" data-section="${p.group}"${p.school?' data-school="'+esc(p.school)+'"':''}${topUpGroups.has(p.group)?' data-topup':''}>
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${esc(p.badge)}</span></div>
 <h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
+${p.school?`<p class="uk-en" lang="en">${esc(p.school)}</p>`:''}
 <div class="cd-chips">${p.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
 <p class="cd-desc">${esc(p.intro)}</p>
 <dl class="em-facts">${p.facts.map(([t,v])=>`<div><dt>${esc(t)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${esc(p.checked || '2026-12-02')}。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
-<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a></div>
+${p.mappings?`<div class="uk-match" hidden></div>`:''}
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要${p.school?' · '+esc(p.school):''}</p>
+${(p.mappings||[]).map(m=>`<section class="uk-path" data-award="${esc(m.subject)}"><h4>${esc(m.header)}</h4><p class="uk-level">${esc(m.levels)}</p><strong>${esc(m.titles)}</strong><ul>${m.awards.map(d=>'<li lang="en">'+(p.links[d]?link(p.links[d],d):esc(d))+'</li>').join('')}</ul>${m.notes?'<p>'+esc(m.notes)+'</p>':''}</section>`).join('')}
+${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對日期 ${esc(p.checked || '2026-12-02')}。中文摘要供參考，當期入學要求以校方公布為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
+<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code+' '+p.title)} 官方說明">官方說明</a></div>
 </article>`;
+const grid=sections.map(([id,label,desc])=>{
+ const rows=entries.filter(p=>p.group===id);
+ if(!rows.length)return '';
+ return `<div class="uk-group" data-group="${id}" id="section-${id}"><h2>${label}</h2><span>${desc}</span><b>${rows.length} 項</b></div>`+rows.map(card).join('\n');
+}).join('\n');
 const groups=[['plan','路線比較'],['apply','材料時程'],['service','申請服務']];
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
 module.exports=()=>addGuide(pageShell({title:a.titleZh,current:'services',bodyClass:'diploma-degree-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 本科轉學</p><h1>${a.name}<span>英國 Top-up · 韓國插班 · 澳洲學分減免</span></h1></div><a class="em-catalogue" href="#routes">路線比較 ↓</a></header>
-<p class="em-intro">專科在讀或畢業，按專業、成績和預算選路：英國最快一年拿學士，韓國多插大三，澳洲多減一年；另列三地學生打工上限與畢業簽證。</p>
-<div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="uk" aria-pressed="false">英國</button><button type="button" data-subject="korea" aria-pressed="false">韓國</button><button type="button" data-subject="au" aria-pressed="false">澳洲</button><button type="button" data-subject="other" aria-pressed="false">其他</button><button type="button" data-subject="rules" aria-pressed="false">簽證打工</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="院校、年級、打工"></div>
-<div class="em-refine"><select id="em-fund" aria-label="資助類型" hidden><option value="all">全部</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
-<p class="em-tip"><strong>還沒畢業？</strong>先拿到專科畢業證再出國，通常比退學從大一重讀省一到兩年，見下方「路線比較」。</p>
-<div class="em-count"><h2>院校與政策</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 項（精選，非完整名單）</span></div>
-<div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">各項核對日期見詳情 · 入讀年級與學分按各校公開頁面，最終以個人評估及錄取通知為準。完整院校名單見 <a href="https://www.ucas.com/" target="_blank" rel="noopener">UCAS</a>、<a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea</a>、<a href="https://www.studyaustralia.gov.au/" target="_blank" rel="noopener">Study Australia</a>。</p>
+<p class="em-intro">持大專、HND 或 OTHM Level 5 文憑，可按已修專業查英國本科最後一年課程。另列韓國插班、澳洲學分減免及留學預算。</p>
+<div class="em-controls" id="course-finder"><div class="em-tabs" role="group" aria-label="項目分類">${tabs.map(([id,name])=>`<button type="button" data-subject="${id}" id="${id==='othm'?'othm-level-5':id==='topup'?'uk-top-up':'tab-'+id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div></div>
+<div class="em-refine">
+<input id="em-search" type="search" aria-label="搜尋項目" placeholder="中英文校名、專業、學歷">
+<select id="uk-section" aria-label="地區及課程類別"><option value="all">全部地區及類別</option>${options(sections.map(([v,l])=>[v,l]))}</select>
+<select id="uk-award" aria-label="OTHM 文憑專業"><option value="all">OTHM 文憑專業</option>${options(subjectOptions.map(s=>[s,s]))}</select>
+<button type="button" id="em-reset">清除篩選</button>
+</div>
+<div class="em-tip" id="uk-tip"><strong>英國大三 Top-up</strong>收錄 ${totalUK} 所院校，含網課、合作授課及限定生源課程。同一大學不同校區合併計算。其中 ${direct.length} 所由 OTHM 或校方列明銜接要求，涵蓋 ${directions} 個學位及專業方向。其他課程須個別審核。<a href="/zh/services/uk-top-up/">英國各科學費與英語要求</a>
+<details id="othm-guide"><summary>OTHM Level 5 文憑與學分</summary>
+<p>以商業管理為例，Level 5 Diploma 有 120 學分，Level 5 Extended Diploma 有 240 學分，涵蓋 Level 4 和 5。分開修讀兩級的學生，請一併提交兩份成績單及課程大綱。</p>
+<p>在「OTHM 文憑專業」選擇已修專業，可查看各校對應的學位。課程只列 HND、基礎學位或同等資歷時，須另請校方確認。蘇格蘭大三及海外授課另列，未計入上述數字。</p>
+<p>${link(progression,'OTHM 銜接表')} · ${link(qualifications+'diploma-in-business-management','商管 Diploma')} · ${link(qualifications+'extended-diploma-in-business-management','商管 Extended Diploma')} · <a href="/zh/othm-qualifications/">OTC 文憑課程</a></p></details></div>
+<div class="em-count"><h2>院校與政策</h2><span role="status" aria-live="polite"><b id="em-count">${entries.length}</b> / ${entries.length} 項<span id="uk-count"></span></span></div>
+<div class="em-grid">${grid}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
+<p class="em-checked">各項核對日期見詳情 · 入讀年級與學分按各校公開頁面，最終以個人評估及錄取通知為準。更多院校見 <a href="https://www.ucas.com/" target="_blank" rel="noopener">UCAS</a>、<a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea</a>、<a href="https://www.studyaustralia.gov.au/" target="_blank" rel="noopener">Study Australia</a>。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
@@ -37,8 +142,131 @@ module.exports=()=>addGuide(pageShell({title:a.titleZh,current:'services',bodyCl
 @media(max-width:900px){.em-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.em-controls{flex-wrap:wrap}#em-search{flex:0 1 220px}}
 @media(max-width:600px){.diploma-degree-page .em-directory{padding:16px 12px 24px}.em-heading{gap:8px;padding-left:9px}.em-heading h1{font-size:21px}.em-heading h1 span{font-size:10px}.em-catalogue{font-size:10px;white-space:normal;max-width:65px}.em-intro{font-size:11px}.em-controls{gap:8px;padding-top:9px}.em-tabs{width:100%;gap:4px}.em-tabs button{padding:6px 9px;font-size:11px}#em-search{width:220px;max-width:100%;min-width:0;flex:0 1 220px;margin-left:0;font-size:12px}#em-search:focus{font-size:16px}.em-refine{flex-wrap:wrap;gap:4px}.em-refine select,.em-refine button{font-size:11px;padding:6px}.em-grid,.em-guide-body{grid-template-columns:1fr}.diploma-degree-page .cd .cd-btns .cd-p,.diploma-degree-page .cd .cd-btns .cdx-btn{min-height:40px}.diploma-degree-page .site-header .nav{padding-top:8px;padding-bottom:8px;gap:8px}.diploma-degree-page .site-header .brand small{display:none}.diploma-degree-page .site-header .brand-mark{width:30px;height:30px}.diploma-degree-page .site-header .nav-links{gap:2px}.diploma-degree-page .site-header .nav-links a{font-size:11px;padding:5px 6px}}
 .diploma-degree-page .cd .cd-btns{overflow:hidden}.diploma-degree-page .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff}.diploma-degree-page .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
+.diploma-degree-page .em-refine{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.diploma-degree-page #em-search{margin:0;flex:0 1 220px}
+.diploma-degree-page .em-refine select{max-width:100%;min-width:0;height:30px;min-height:30px;padding:3px 6px}
+.em-directory [hidden],.cdx-b .uk-path[hidden]{display:none!important}
+.diploma-degree-page .em-tabs button,.em-controls,.uk-group,.em-guides{scroll-margin-top:98px}
+.diploma-degree-page .em-tabs button[aria-pressed="true"]{background:#1b304c;border-color:#1b304c;color:#fff}
+.em-tip details{margin-top:4px}.em-tip summary{cursor:pointer;font-weight:600;color:#71383d}
+.em-tip a{color:#71383d;text-decoration:underline}.em-tip p{margin:6px 0}
+.diploma-degree-page .uk-group{grid-column:1/-1;display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 10px;margin:10px 0 0;color:#596674;font-size:12px}
+.diploma-degree-page .uk-group h2{font-size:14px;line-height:1.5;color:#172d47;margin:0}
+.uk-group:after{content:"";flex-basis:100%;background:linear-gradient(to right,#b58c49 36px,transparent 36px);height:1px;margin-top:2px}
+.uk-group b{margin-left:auto;font-weight:400;white-space:nowrap}
+.em-directory .uk-en{margin:-3px 0 0;color:#576476;font-size:11px;line-height:1.4;overflow-wrap:anywhere}
+.em-directory [data-section="othm"] .cd-badge{color:#23564d;background:#e4f0eb}
+.em-directory [data-section="limited"] .cd-badge{color:#74333a;background:#f4e7e5}
+.em-directory .uk-match{padding:6px 8px;border-left:2px solid #b58c49;color:#1b304c;background:#f7f4ed;font-size:12px;line-height:1.6}
+.em-directory .cd-card .cd-desc{flex:0 0 auto}
+.diploma-degree-page .cd-card .em-facts,.diploma-degree-page .cd-card .cd-region,.diploma-degree-page .cd-card .cd-badge{font-size:12px}
+.diploma-degree-page .cd-card .cd-region,.diploma-degree-page .cd-card .em-facts dt{color:#56645f}
+.diploma-degree-page .cd-card .cd-chips span{font-size:11px}
+.uk-path{border-bottom:1px solid #e4e5e5;padding-bottom:6px}
+.cdx-b .uk-path strong{color:#365854}
+.diploma-degree-page .cdx-b{overflow-wrap:anywhere}
+@media(max-width:600px){
+ .diploma-degree-page .em-refine select{font-size:12px;max-width:100%}
+ .em-directory .uk-group h2{order:0}.em-directory .uk-group b{order:1}.em-directory .uk-group span{order:2;flex-basis:100%}.em-directory .uk-group:after{order:3}
+ .em-count{flex-wrap:wrap}.diploma-degree-page .em-tabs button{font-size:12px;padding:5px 8px}
+}
 </style>
-<script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
+<script>(()=>{
+ const root=document.querySelector('.em-directory');
+ const $=id=>document.getElementById(id);
+ const tabs=[...root.querySelectorAll('.em-tabs button')];
+ const headings=[...root.querySelectorAll('[data-group]')];
+ const q=$('em-search'),section=$('uk-section'),award=$('uk-award');
+ const normal=s=>s.normalize('NFKC').replace(/商管/g,'商業管理').replace(/商[业業]管理/g,'商業管理').replace(/会计/g,'會計').replace(/计算机/g,'計算機').replace(/大专/g,'大專').replace(/英国/g,'英國').replace(/护理/g,'護理').replace(/供应链/g,'供應鏈').toLowerCase().replace(/[\\s·‐‑–—-]+/g,'');
+ const rows=[...root.querySelectorAll('.cd-card')].map(el=>{
+   const tpl=el.querySelector('template').content;
+   const paths=[...tpl.querySelectorAll('.uk-path')];
+   return {el,paths,group:el.dataset.section,subject:el.dataset.subject,
+     intro:el.querySelector('.cd-desc').textContent,text:normal(el.textContent+' '+tpl.textContent+(el.hasAttribute('data-topup')?' 英國 大三 Top-up':'')+(paths.length?' OTHM Level 5':''))};
+ });
+ let active='all';
+ const accepts=row=>active==='all'||row.subject===active||(active==='topup'&&row.el.hasAttribute('data-topup'))||(active==='othm'&&row.group==='othm');
+ function update(){
+   const terms=q.value.trim().split(/\\s+/).map(normal),counts=new Map(),schools=new Set();
+   let total=0;
+   for(const row of rows){
+     const {el,group,paths}=row;
+     const match=paths.find(p=>p.dataset.award===award.value);
+     const rowText=match?normal(el.dataset.school+' '+el.querySelector('h3').textContent+' '+el.querySelector('.cd-top').textContent+' '+match.textContent+' 大三 Top-up OTHM Level 5'+(row.subject==='uk'?' 英國':'')):row.text;
+     const show=accepts(row)&&(section.value==='all'||section.value===group)&&
+       (award.value==='all'||match)&&terms.every(t=>rowText.includes(t));
+     el.hidden=!show;
+     if(!show)continue;
+     if(paths.length){
+       const box=el.querySelector('.uk-match');
+       box.hidden=!match;
+       el.querySelector('.cd-desc').textContent=match&&paths.length>1?match.querySelector('.uk-level').textContent:row.intro;
+       el.querySelector('.cd-chips').hidden=!!match;
+       el.querySelector('.em-facts').hidden=!!match;
+       if(match){
+         box.textContent=award.value+' → '+match.querySelector('strong').textContent;
+         paths.forEach(p=>{p.hidden=p!==match});
+       }else paths.forEach(p=>{p.hidden=false});
+     }
+     total++;
+     if(el.hasAttribute('data-topup'))schools.add(el.dataset.school);
+     counts.set(group,(counts.get(group)||0)+1);
+   }
+   for(const h of headings){
+     const n=counts.get(h.dataset.group)||0;
+     h.hidden=n===0;
+     h.querySelector('b').textContent=n+' 項';
+   }
+   $('em-count').textContent=total;
+   $('em-empty').hidden=total>0;
+   $('uk-count').textContent=['topup','othm'].includes(active)?' · '+schools.size+' 所院校':'';
+ }
+ function select(id){
+   active=id;
+   tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.subject===active)));
+   const available=new Set(rows.filter(accepts).map(row=>row.group));
+   section.value=award.value='all';
+   for(const opt of section.options)opt.hidden=opt.disabled=opt.value!=='all'&&!available.has(opt.value);
+   section.hidden=available.size<2;
+   award.hidden=$('uk-tip').hidden=!available.has('othm');
+   update();
+ }
+ tabs.forEach(b=>b.addEventListener('click',()=>select(b.dataset.subject)));
+ q.addEventListener('input',update);
+ section.addEventListener('change',()=>{
+   award.value='all';
+   award.hidden=section.value!=='all'&&!['othm','scotland','overseas'].includes(section.value);
+   update();
+ });
+ award.addEventListener('change',()=>{
+   const value=award.value;
+   if(value!=='all'&&section.value==='all'&&active!=='othm'){select('othm');award.value=value}
+   update();
+ });
+ $('em-reset').addEventListener('click',()=>{q.value='';select('all')});
+ const targetOf=hash=>{try{return $(decodeURIComponent(hash.slice(1)))}catch{return null}};
+ function reveal(hash){
+   const target=targetOf(hash);
+   if(!target)return;
+   if(target.matches('.em-tabs button')){
+     q.value='';select(target.dataset.subject);
+   }else if(target.hidden&&target.closest('.em-grid')){
+     q.value='';select('all');
+   }
+   const details=target.closest('details');
+   if(details)details.open=true;
+   target.scrollIntoView({block:'start'});
+ }
+ document.addEventListener('click',event=>{
+   const anchor=event.target.closest('a[href^="#"]');
+   if(!anchor)return;
+   const target=targetOf(anchor.hash);
+   if(target&&target.matches('.em-tabs button,.em-grid>[hidden]'))reveal(anchor.hash);
+ },true);
+ window.addEventListener('hashchange',()=>reveal(location.hash));
+ select('all');
+ if(location.hash)reveal(location.hash);
+})();</script>
 <style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
