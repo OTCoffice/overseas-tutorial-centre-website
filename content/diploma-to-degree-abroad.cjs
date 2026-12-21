@@ -149,7 +149,7 @@ module.exports=()=>placeBudget(addGuide(pageShell({title:a.titleZh,current:'serv
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
-.diploma-degree-page .bc{margin:14px 0 16px}.diploma-degree-page .bc h2{font-size:17px;line-height:1.4;margin:0 0 4px;color:#1b263d}
+.diploma-degree-page .bc{margin:14px 0 16px;scroll-margin-top:110px}.diploma-degree-page .bc h2{font-size:17px;line-height:1.4;margin:0 0 4px;color:#1b263d}
 .diploma-degree-page .bc-lead{margin:0 0 10px;font-size:13px;line-height:1.7;color:#4d5862}
 .diploma-degree-page .bc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .diploma-degree-page .bc article{display:flex;flex-direction:column;min-width:0;padding:11px;background:#fbf9f4;border:1px solid #e4dcc8;border-top:2px solid #ae9340;border-radius:6px}
