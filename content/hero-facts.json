@@ -8106,6 +8106,14 @@
   }
  ],
  "/zh/services/japan-it": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"升學就業"},{"tab":"學科規劃","value":"學科規劃","count":"5 項","note":"研究方向、職涯規劃"},{"tab":"院校比較","value":"院校比較","count":"9 項","note":"修士課程、英語課程"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"入學考試"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"申請時程"},{"tab":"費用資助","value":"費用資助","count":"3 項","note":"學費獎助"},{"tab":"簽證行前","value":"簽證行前","count":"10 項","note":"赴日準備、在日求職、工作簽證"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
+ "/zh/services/italy-visa": [
+  {"tab": "簽證類型", "value": "簽證類型", "count": "3 項", "note": "90 天免簽・實習・學生"},
+  {"tab": "實習簽證", "value": "實習簽證", "count": "3 項", "note": "協議、邀請函、計畫"},
+  {"tab": "學生簽證", "value": "學生簽證", "count": "2 項", "note": "B2・財力"},
+  {"tab": "預約送件", "value": "預約送件", "count": "4 項", "note": "住宿・保險・卡位"},
+  {"tab": "抵達之後", "value": "抵達之後", "count": "2 項", "note": "8 天內申請居留"},
+  {"tab": "服務內容", "value": "服務內容", "count": "1 項", "note": "NT$2,000"}
+ ],
  "/zh/services/japan-visa": [
   {"tab":"新加坡","value":"新加坡","count":"3 項","note":"銀行流水、IRAS 稅單"},
   {
