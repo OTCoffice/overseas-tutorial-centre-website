@@ -13,6 +13,9 @@ const levelLabels={
   '5':'Level 5（按校方審核學分）'
 };
 const sections=[
+ ['malaysia','馬來西亞','專科畢業多插大二，英語授課。'],
+ ['korea','韓國插班','雙語項目可插大四，一年拿學士。'],
+ ['masters','專升碩','先看年齡和學士要求。'],
  ['othm','OTHM 指定銜接','選擇文憑專業，再開啟「詳情」查看對口學位。'],
  ['china','中國大專','校方列明可評估的學歷，具體課程另看各區。'],
  ['london','倫敦','含外地大學倫敦校區。'],
@@ -27,9 +30,9 @@ const sections=[
  ['otherDegree','普通學士及延伸修讀','核對畢業學位和修讀年期。'],
  ['transfer','其他英國入學途徑','入讀年級由學校評估。'],
  ['overseas','海外授課','英國學位在其他地區修讀。'],
- ['korea','韓國插班',''],['au','澳洲學分減免',''],['other','其他地區',''],['rules','簽證與打工','']
+ ['au','澳洲學分減免',''],['other','其他地區',''],['rules','簽證與打工','']
 ];
-const tabs=[['all','全部'],['uk','英國'],['topup','英國大三 Top-up'],['othm','OTHM Level 5'],['korea','韓國'],['au','澳洲'],['other','其他地區'],['rules','簽證打工']];
+const tabs=[['all','全部'],['malaysia','馬來西亞'],['korea','韓國'],['masters','專升碩'],['uk','英國'],['topup','英國大三 Top-up'],['othm','OTHM Level 5'],['au','澳洲'],['other','其他地區'],['rules','簽證打工']];
 const topUpGroups=new Set(['othm','china','london','central','north','south','wales','online','partner','limited']);
 const ukSchools={
  'uk-ugm-business':['University of Greater Manchester','north'],
@@ -98,10 +101,10 @@ ${p.school?`<p class="uk-en" lang="en">${esc(p.school)}</p>`:''}
 <p class="cd-desc">${esc(p.intro)}</p>
 <dl class="em-facts">${p.facts.map(([t,v])=>`<div><dt>${esc(t)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
 ${p.mappings?`<div class="uk-match" hidden></div>`:''}
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要${p.school?' · '+esc(p.school):''}</p>
+<template class="cd-more"><p class="cd-source">資料中文摘要${p.school?' · '+esc(p.school):''}</p>
 ${(p.mappings||[]).map(m=>`<section class="uk-path" data-award="${esc(m.subject)}"><h4>${esc(m.header)}</h4><p class="uk-level">${esc(m.levels)}</p><strong>${esc(m.titles)}</strong><ul>${m.awards.map(d=>'<li lang="en">'+(p.links[d]?link(p.links[d],d):esc(d))+'</li>').join('')}</ul>${m.notes?'<p>'+esc(m.notes)+'</p>':''}</section>`).join('')}
 ${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對日期 ${esc(p.checked || '2026-12-02')}。中文摘要供參考，當期入學要求以校方公布為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
-<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code+' '+p.title)} 官方說明">官方說明</a></div>
+<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" ${p.url.startsWith('#')?'':'target="_blank" rel="noopener" '}aria-label="${esc(p.code+' '+p.title)}">${p.url.startsWith('#')?'預算對比':/people\.com\.cn|neogoals|globalassistant|sdlcjy|bjmyibc|your-uni/.test(p.url)?'資料來源':'官方說明'}</a></div>
 </article>`;
 const grid=sections.map(([id,label,desc])=>{
  const rows=entries.filter(p=>p.group===id);
@@ -110,10 +113,24 @@ const grid=sections.map(([id,label,desc])=>{
 }).join('\n');
 const groups=[['plan','路線比較'],['apply','材料時程'],['service','申請服務']];
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
-module.exports=()=>addGuide(pageShell({title:a.titleZh,current:'services',bodyClass:'diploma-degree-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
+// 預算算法放在四條路線對比之後
+function placeBudget(html){
+ const m=html.match(/<details class="swg" id="one-year-budget">[\s\S]*?<\/details>\s*<script>[\s\S]*?<\/script>/),end='算法和資料來源</a></p></section>';
+ if(!m||!html.includes(end))throw Error('Budget section missing');
+ return html.replace(m[0],'').replace(end,()=>end+'\n'+m[0]);
+}
+module.exports=()=>placeBudget(addGuide(pageShell({title:a.titleZh,current:'services',bodyClass:'diploma-degree-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
-<header class="em-heading"><div><p class="em-kicker">OTC · 本科轉學</p><h1>${a.name}<span>英國 Top-up · 韓國插班 · 澳洲學分減免</span></h1></div><a class="em-catalogue" href="#routes">路線比較 ↓</a></header>
-<p class="em-intro">持大專、HND 或 OTHM Level 5 文憑，可按已修專業查英國本科最後一年課程。另列韓國插班、澳洲學分減免及留學預算。</p>
+<header class="em-heading"><div><p class="em-kicker">OTC · 本科轉學</p><h1>${a.name}<span>馬來西亞、韓國專升本 · 專升碩 · 英國 Top-up</span></h1></div><a class="em-catalogue" href="#routes">路線比較 ↓</a></header>
+<p class="em-intro">預算 15 萬左右，先比較馬來西亞和韓國。英國、澳洲及 OTHM Level 5 銜接課程列在後面。</p>
+<section class="bc" id="budget-compare" aria-labelledby="bc-title"><h2 id="bc-title">人民幣 15 萬，專升本還是專升碩？</h2>
+<p class="bc-lead">一年內想拿學歷，先看韓國專升本。想讀到碩士，未滿 30 歲要先補本科，兩年約 15–20 萬。</p>
+<div class="bc-grid">
+<article class="ok"><p class="bc-tag">專升本 · 15 萬內</p><h3>韓國一年制</h3><strong>約 7–10 萬</strong><dl><div><dt>時間</dt><dd>1 年，拿學士</dd></div><div><dt>條件</dt><dd>三年制全日制專科，專業對口</dd></div><div><dt>語言</dt><dd>中韓雙語，入學免韓語成績</dd></div><div><dt>適合</dt><dd>想快、想省，回國先補本科</dd></div></dl><a href="#tab-korea">看韓國學校</a></article>
+<article class="mid"><p class="bc-tag">專升本 · 每年 15 萬內</p><h3>馬來西亞兩年</h3><strong>兩年約 12–21 萬</strong><dl><div><dt>時間</dt><dd>約 2 年，拿學士</dd></div><div><dt>條件</dt><dd>專科畢業，獲准減免約 1 年學分</dd></div><div><dt>語言</dt><dd>英語授課</dd></div><div><dt>適合</dt><dd>想練英語，或專科只有兩年</dd></div></dl><a href="#tab-malaysia">看馬來西亞學校</a></article>
+<article class="mid"><p class="bc-tag">專升碩 · 每年 15 萬內</p><h3>先本後碩</h3><strong>兩年約 15–20 萬</strong><dl><div><dt>時間</dt><dd>韓國本科 1 年＋馬來西亞碩士 1 年</dd></div><div><dt>條件</dt><dd>先拿學士，再交英語成績申請碩士</dd></div><div><dt>學歷</dt><dd>本科、碩士各一個學位</dd></div><div><dt>適合</dt><dd>未滿 30 歲，想讀到碩士</dd></div></dl><a href="#tab-masters">看碩士銜接</a></article>
+<article class="no"><p class="bc-tag">專升碩 · 有年齡門檻</p><h3>專科直讀碩士</h3><strong>約 8–15 萬</strong><dl><div><dt>時間</dt><dd>馬來西亞約 1–1.5 年</dd></div><div><dt>條件</dt><dd>滿 30 歲，有相關工作經驗，通過評核</dd></div><div><dt>學歷</dt><dd>只有碩士，中間缺本科</dd></div><div><dt>適合</dt><dd>年資夠、不看重本科學歷的在職人士</dd></div></dl><a href="#ms-apel">看申請條件</a></article>
+</div><p class="bc-note">估算含學費和食宿，未計機票及個人消費。<a href="#one-year-budget">算法和資料來源</a></p></section>
 <div class="em-controls" id="course-finder"><div class="em-tabs" role="group" aria-label="項目分類">${tabs.map(([id,name])=>`<button type="button" data-subject="${id}" id="${id==='othm'?'othm-level-5':id==='topup'?'uk-top-up':'tab-'+id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div></div>
 <div class="em-refine">
 <input id="em-search" type="search" aria-label="搜尋項目" placeholder="中英文校名、專業、學歷">
@@ -131,6 +148,18 @@ module.exports=()=>addGuide(pageShell({title:a.titleZh,current:'services',bodyCl
 <p class="em-checked">各項核對日期見詳情 · 入讀年級與學分按各校公開頁面，最終以個人評估及錄取通知為準。更多院校見 <a href="https://www.ucas.com/" target="_blank" rel="noopener">UCAS</a>、<a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea</a>、<a href="https://www.studyaustralia.gov.au/" target="_blank" rel="noopener">Study Australia</a>。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
+<style>
+.diploma-degree-page .bc{margin:14px 0 16px}.diploma-degree-page .bc h2{font-size:17px;line-height:1.4;margin:0 0 4px;color:#1b263d}
+.diploma-degree-page .bc-lead{margin:0 0 10px;font-size:13px;line-height:1.7;color:#4d5862}
+.diploma-degree-page .bc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.diploma-degree-page .bc article{display:flex;flex-direction:column;min-width:0;padding:11px;background:#fbf9f4;border:1px solid #e4dcc8;border-top:2px solid #ae9340;border-radius:6px}
+.diploma-degree-page .bc article.ok{border-top-color:#2f6b4f}.diploma-degree-page .bc article.no{border-top-color:#74333a}
+.diploma-degree-page .bc-tag{margin:0;font-size:11px;color:#6d5a1d}.diploma-degree-page .bc .ok .bc-tag{color:#2f6b4f}.diploma-degree-page .bc .no .bc-tag{color:#74333a}
+.diploma-degree-page .bc h3{margin:2px 0;font-size:15px;line-height:1.4;color:#1b263d}.diploma-degree-page .bc strong{font-size:16px;line-height:1.4;color:#74333a}
+.diploma-degree-page .bc dl{margin:7px 0 9px;font-size:12px;line-height:1.6}.diploma-degree-page .bc dl>div{display:flex;gap:7px;padding:3px 0;border-top:1px solid #ece6d8}.diploma-degree-page .bc dt{flex:0 0 26px;color:#6b7078}.diploma-degree-page .bc dd{margin:0;min-width:0;color:#26334a}
+.diploma-degree-page .bc a{color:#74333a;text-decoration:underline;font-size:12px}.diploma-degree-page .bc article>a{margin-top:auto}.diploma-degree-page .bc-note{margin:7px 0 0;font-size:11px;color:#647080}.diploma-degree-page .bc-note a{font-size:11px}
+@media(max-width:900px){.diploma-degree-page .bc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.diploma-degree-page .bc-grid{grid-template-columns:1fr}}
+</style>
 <style>
 .diploma-degree-page .em-directory{max-width:1120px;margin:0 auto;padding:22px 20px 32px;color:#303b43;font-family:Arial,"Noto Sans TC",sans-serif;font-size:13px}
 .em-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;border-left:3px solid #74333a;padding-left:12px}.em-heading h1{font-size:24px;line-height:1.35;margin:0;color:#1b263d}.em-heading h1 span{display:block;font-size:12px;font-weight:400;color:#677078;margin-top:3px}.em-kicker{margin:0 0 3px;font-size:10px;letter-spacing:.08em;color:#68756c}.em-catalogue{white-space:nowrap;font-size:12px;color:#44514a}.em-intro{margin:12px 0;color:#606970;font-size:12px}
@@ -276,4 +305,4 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-<script src="/assets/cd-detail.js?v=20261130b" defer></script>`}),a.path);
+<script src="/assets/cd-detail.js?v=20261130b" defer></script>`}),a.path));

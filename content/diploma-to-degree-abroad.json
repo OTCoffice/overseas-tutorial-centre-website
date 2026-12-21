@@ -1,10 +1,10 @@
 {
   "slug": "diploma-to-degree-abroad",
   "path": "/zh/services/diploma-to-degree-abroad/",
-  "titleZh": "專科出國讀本科｜英國 Top-up、韓國插班、澳洲學分減免與打工規則｜海外督導 OTC",
-  "summaryZh": "一年制專升本與英國 Top-up 預算。比較物流、機械、金融的入學要求及學費，分開計算食宿、簽證資金與實際開支，另列新加坡、韓國和澳洲銜接。",
-  "shareImageZh": "/assets/social/diploma-to-degree-abroad-share-20261202.png",
-  "socialImageVersion": "v=20261202-1",
+  "titleZh": "專科出國｜15 萬預算比較：馬來西亞專升本、韓國一年制專升本與專升碩｜海外督導 OTC",
+  "summaryZh": "人民幣 15 萬，專升本還是專升碩？比較韓國一年制專升本、馬來西亞兩年專升本、先本後碩及專科直讀碩士的條件、學費和食宿，另列英國、澳洲銜接課程。",
+  "shareImageZh": "/assets/social/diploma-to-degree-abroad-share-20261221.png",
+  "socialImageVersion": "v=20261221-1",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
@@ -12,6 +12,670 @@
   "name": "專科出國",
   "updated": "2026-12-21",
   "programmes": [
+    {
+      "id": "my-segi",
+      "subject": "malaysia",
+      "region": "馬來西亞 · 雪蘭莪",
+      "badge": "插大二",
+      "code": "世紀大學 SEGi",
+      "title": "商管、國際商務、資訊科技",
+      "chips": [
+        "2 年",
+        "英語授課",
+        "1／5／9 月入學"
+      ],
+      "intro": "專科畢業可申請減免學分直入大二，再讀兩年拿學士。做採購、外貿、行政或資訊類工作的可先看這幾科。",
+      "facts": [
+        [
+          "背景",
+          "專科文憑，成績 CGPA 2.00 以上，數學和英語達標"
+        ],
+        [
+          "學費",
+          "兩年合計約 RM 70,202，含稅（第三方 2026 費用表），約人民幣 11.3 萬"
+        ],
+        [
+          "語言",
+          "CEFR Low B2、MUET 3 級或同等"
+        ]
+      ],
+      "url": "https://www.segi.edu.my/bachelor-of-international-business-honours/",
+      "details": [
+        [
+          "入讀年級",
+          "校方國際商務課程頁寫明，合資格的文憑持有人可直入大二或大三，由校方按成績單決定。"
+        ],
+        [
+          "學費明細",
+          "第三方費用表把商業管理、國際商務、資訊科技的「大二入學」都列為 RM 66,460，含稅 RM 70,201.60。報名前向校方索取當期書面費用表。"
+        ]
+      ],
+      "sources": [
+        [
+          "SEGi 國際商務學士",
+          "https://www.segi.edu.my/bachelor-of-international-business-honours/"
+        ],
+        [
+          "2026 費用表（第三方）",
+          "https://globalassistant.info/segi-university-tuition-fees-courses-ranking-scholarship-intake-hostel/"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "my-segi-creative",
+      "subject": "malaysia",
+      "region": "馬來西亞 · 雪蘭莪",
+      "badge": "插大二",
+      "code": "世紀大學 SEGi",
+      "title": "設計、傳播、計算機",
+      "chips": [
+        "2 年",
+        "英語授課",
+        "學分減免"
+      ],
+      "intro": "專科讀設計、傳媒或計算機的，可按原專業申請直入大二。",
+      "facts": [
+        [
+          "背景",
+          "相關專科文憑，學分由校方審核"
+        ],
+        [
+          "學費",
+          "兩年合計含稅：多媒體設計 RM 70,668、大眾傳播 RM 72,269、計算機 RM 75,417（第三方 2026），約 11.3–12.1 萬元"
+        ],
+        [
+          "語言",
+          "按課程要求"
+        ]
+      ],
+      "url": "https://globalassistant.info/segi-university-tuition-fees-courses-ranking-scholarship-intake-hostel/",
+      "details": [
+        [
+          "費用",
+          "數字取自第三方整理的 2026 年國際生費用表，屬「大二入學」的兩年總額。"
+        ]
+      ],
+      "sources": [
+        [
+          "2026 費用表（第三方）",
+          "https://globalassistant.info/segi-university-tuition-fees-courses-ranking-scholarship-intake-hostel/"
+        ],
+        [
+          "SEGi 官網",
+          "https://www.segi.edu.my"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "my-ucsi",
+      "subject": "malaysia",
+      "region": "馬來西亞 · 古晉",
+      "badge": "減免後約 2 年",
+      "code": "思特雅大學 UCSI",
+      "title": "國際商務",
+      "chips": [
+        "學費較低",
+        "英語授課",
+        "東馬校區"
+      ],
+      "intro": "古晉校區學費和生活開支都比吉隆坡低。若獲准減免大一，只付後兩年學費。",
+      "facts": [
+        [
+          "背景",
+          "專科文憑，能減多少學分由校方審核"
+        ],
+        [
+          "學費",
+          "大二 RM 16,700、大三 RM 18,200，合計 RM 34,900，約 5.6 萬元"
+        ],
+        [
+          "另計",
+          "註冊費 RM 450、國際生行政費 RM 4,200、簽證及申請費"
+        ]
+      ],
+      "url": "https://www.ucsiuniversity.edu.my/sites/default/files/imfee_ug_0.pdf",
+      "details": [
+        [
+          "費用表版本",
+          "校方國際生本科費用表註明 2023 年 12 月 9 日更新，新學年金額以錄取通知為準。"
+        ]
+      ],
+      "sources": [
+        [
+          "UCSI 國際生本科費用表",
+          "https://www.ucsiuniversity.edu.my/sites/default/files/imfee_ug_0.pdf"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "my-city",
+      "subject": "malaysia",
+      "region": "馬來西亞 · 八打靈再也",
+      "badge": "減免後約 2 年",
+      "code": "馬來西亞城市大學",
+      "title": "商科、軟件工程、設計",
+      "chips": [
+        "平價私立",
+        "英語授課",
+        "近吉隆坡"
+      ],
+      "intro": "私立大學裡學費偏低的一間。推廣價常變，先拿書面報價再比較。",
+      "facts": [
+        [
+          "背景",
+          "專科文憑，學分由校方審核"
+        ],
+        [
+          "學費",
+          "軟件工程約 RM 12,000／年（第三方 2026），兩年約 3.9 萬元"
+        ],
+        [
+          "另計",
+          "申請、簽證、國際生費等一次性約 RM 12,750，約 2 萬元"
+        ]
+      ],
+      "url": "https://neogoals.com/en/blog/cheapest-universities-malaysia-international-students-2025",
+      "details": [
+        [
+          "費用",
+          "學費及一次性費用均為第三方整理，部分優惠按國籍發放，中國學生的實際價格以校方報價為準。"
+        ]
+      ],
+      "sources": [
+        [
+          "學費比較（第三方）",
+          "https://neogoals.com/en/blog/cheapest-universities-malaysia-international-students-2025"
+        ],
+        [
+          "一次性費用（第三方）",
+          "https://applyuni.com/en/university/city-university-malaysia"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "my-credit",
+      "subject": "malaysia",
+      "region": "馬來西亞 · 全國",
+      "badge": "規定",
+      "code": "學分減免",
+      "title": "專科能減多少",
+      "chips": [
+        "一般 30%",
+        "最多 50%",
+        "逐科審核"
+      ],
+      "intro": "專科升本科一般減免約三成學分，相當於一年。所以多數人插大二，讀兩年；直入大三要逐科成績和課綱都對得上。",
+      "facts": [
+        [
+          "一般",
+          "總學分 30%，約 1 年"
+        ],
+        [
+          "上限",
+          "部分院校可到 50%，科目成績須達 B"
+        ],
+        [
+          "材料",
+          "成績單、課程大綱中英文"
+        ]
+      ],
+      "url": "https://www.imu.edu.my/wp-content/uploads/programme/adm-credit-transfer-policy.pdf",
+      "details": [
+        [
+          "院校政策",
+          "IMU 按馬來西亞學術資格鑑定機構（MQA）指引訂明，學分轉移最多為課程總學分 30%，科目成績達 B 可增至 50%。各校做法不同，以錄取信列明的減免學分為準。"
+        ]
+      ],
+      "sources": [
+        [
+          "IMU 學分轉移政策",
+          "https://www.imu.edu.my/wp-content/uploads/programme/adm-credit-transfer-policy.pdf"
+        ],
+        [
+          "UTHM 學分轉移指引",
+          "https://amo.uthm.edu.my/images/UPPP/Credit_Transfer_Guidelines.pdf"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "kr-cheongju-1y",
+      "subject": "korea",
+      "region": "韓國 · 忠清北道清州",
+      "badge": "插大四",
+      "code": "清州大學",
+      "title": "一年制專升本",
+      "chips": [
+        "1 年",
+        "中韓雙語授課",
+        "入學免韓語成績"
+      ],
+      "intro": "三年制全日制專科畢業，專業對口，可插大四讀一年拿學士。想一年讀完又控制預算的先看這條。",
+      "facts": [
+        [
+          "背景",
+          "三年制全日制專科；專業一致，認可專業學分 48 分"
+        ],
+        [
+          "學費",
+          "一年約 3.6–4.7 萬元，按專業（代理轉載 2026 年 9 月簡章）"
+        ],
+        [
+          "畢業",
+          "修滿 36 學分，另修 100 小時韓語課（60 萬韓元）或考到 TOPIK 3 級"
+        ]
+      ],
+      "url": "http://korea.people.com.cn/n1/2026/0624/c458776-40746712.html",
+      "details": [
+        [
+          "可選專業",
+          "往屆簡章列出會計、經營、經濟通商、人工智能軟件、電氣控制、建築工學、視覺設計、電影影像、酒店外食經營等，須與專科專業一致，開班以當期簡章為準。"
+        ],
+        [
+          "國籍",
+          "申請人及父母均非韓國籍。"
+        ],
+        [
+          "入學時間",
+          "每年 3 月和 9 月。2026 年 3 月入學的上一輪在 2025 年 12 月 1 日至 26 日收件，2027 年春季日期須向校方確認。"
+        ],
+        [
+          "認證",
+          "讀前先確認當期項目、學分減免和回國認證要求，詳見「回國認證」卡。"
+        ]
+      ],
+      "sources": [
+        [
+          "人民網韓國頻道：清州大學申請指南",
+          "http://korea.people.com.cn/n1/2026/0624/c458776-40746712.html"
+        ],
+        [
+          "2026 年 9 月入學費用（第三方）",
+          "http://www.sdlcjyjt.com/h-nd-10822.html"
+        ],
+        [
+          "2026 年 3 月入學日程（第三方）",
+          "http://m.sdlcjy.net/h-nd.html?id=9504"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "kr-cheongju-2y",
+      "subject": "korea",
+      "region": "韓國 · 忠清北道清州",
+      "badge": "插大三",
+      "code": "清州大學",
+      "title": "兩年制專升本",
+      "chips": [
+        "2 年",
+        "雙語授課",
+        "兩年制專科可申請"
+      ],
+      "intro": "專科只讀兩年，或讀五年一貫制的，不能插大四，可看大三插班。",
+      "facts": [
+        [
+          "背景",
+          "全日制兩年制、三年制或五年一貫制專科；認可專業學分 24 分"
+        ],
+        [
+          "學費",
+          "一年約 3.6–4.7 萬元，兩年約 7.2–9.4 萬元（第三方）"
+        ],
+        [
+          "語言",
+          "入學不要求韓語成績，須另修韓語課"
+        ]
+      ],
+      "url": "http://m.sdlcjy.net/h-nd.html?id=9504",
+      "details": [
+        [
+          "開班",
+          "往屆簡章規定大三插班須滿最低人數才開班，可選專業較少。"
+        ]
+      ],
+      "sources": [
+        [
+          "2026 年 3 月入學指南（第三方）",
+          "http://m.sdlcjy.net/h-nd.html?id=9504"
+        ],
+        [
+          "往屆招生簡章",
+          "http://cg.mingtangxue.com/liuxue/sdut/arc/10081.html"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "kr-kyungwoon",
+      "subject": "korea",
+      "region": "韓國 · 慶尚北道龜尾",
+      "badge": "插大四",
+      "code": "慶雲大學",
+      "title": "護理、醫療及航空類",
+      "chips": [
+        "1 年",
+        "中韓雙語授課",
+        "入學免韓語成績"
+      ],
+      "intro": "專科讀護理、康復、口腔或航空相關的，可按原專業插大四。",
+      "facts": [
+        [
+          "背景",
+          "三年制全日制專科，專業一致"
+        ],
+        [
+          "護理",
+          "須有 1,000 小時實習證明及護理資格證"
+        ],
+        [
+          "學費",
+          "以當期簡章為準"
+        ]
+      ],
+      "url": "http://www.bjmyibc.com/6-9819.html",
+      "details": [
+        [
+          "畢業",
+          "2024 年簡章要求畢業前一年內修 180 小時韓語課。"
+        ],
+        [
+          "宿舍",
+          "2024 年簡章列雙人間一年約 242 萬韓元。"
+        ],
+        [
+          "執業",
+          "拿到韓國學位不等於取得韓國或中國的執業資格，須另查當地規定。"
+        ]
+      ],
+      "sources": [
+        [
+          "2024 年招生簡章（第三方轉載）",
+          "http://www.bjmyibc.com/6-9819.html"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ms-bridge",
+      "subject": "masters",
+      "region": "韓國 ＋ 馬來西亞",
+      "badge": "適合 30 歲以下",
+      "code": "先本後碩",
+      "title": "一年本科加一年碩士",
+      "chips": [
+        "約 2 年",
+        "兩個學位",
+        "每年約 7–10 萬"
+      ],
+      "intro": "未滿 30 歲又只有專科，正規路線是先補學士再讀碩士。韓國一年本科接馬來西亞一年碩士，兩年走完。",
+      "facts": [
+        [
+          "第一年",
+          "清州大學一年制專升本，三年制專科、專業對口"
+        ],
+        [
+          "第二年",
+          "馬來西亞一年授課型碩士，須有學士學位及英語成績"
+        ],
+        [
+          "合計",
+          "約 15–20 萬元，含食宿"
+        ]
+      ],
+      "url": "#budget-compare",
+      "details": [
+        [
+          "為什麼要先讀本科",
+          "馬來西亞一般碩士要求學士學位，專科憑工作經驗申請須年滿 30 歲；韓國碩士也要求學士學位。"
+        ],
+        [
+          "銜接",
+          "兩段分開申請。韓國 3 月入學者多在翌年 2 月畢業，再選馬來西亞當年的開學期。碩士須另交英語成績，第一年就要開始準備。"
+        ]
+      ],
+      "sources": [
+        [
+          "APEL.A 手冊（MMU）",
+          "https://www.mmu.edu.my/wp-content/uploads/2023/07/APEL.A-Handbook-for-Candidates-V3-1.pdf"
+        ],
+        [
+          "韓國留學官網：申請資格",
+          "https://studyinkorea.go.kr/de/study/ApplyQual.do"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ms-apel",
+      "subject": "masters",
+      "region": "馬來西亞 · 全國",
+      "badge": "須滿 30 歲",
+      "code": "專科直讀碩士",
+      "title": "APEL.A 工作經驗評核",
+      "chips": [
+        "約 1–1.5 年",
+        "工作經驗",
+        "須通過評核"
+      ],
+      "intro": "馬來西亞可以憑專科加工作經驗讀碩士，但不是人人能申請，年齡是硬門檻。",
+      "facts": [
+        [
+          "年齡",
+          "申請當年滿 30 歲"
+        ],
+        [
+          "學歷",
+          "專科或同等學歷"
+        ],
+        [
+          "評核",
+          "有相關工作經驗，並通過 APEL.A 碩士級評核"
+        ]
+      ],
+      "url": "https://www.mmu.edu.my/wp-content/uploads/2023/07/APEL.A-Handbook-for-Candidates-V3-1.pdf",
+      "details": [
+        [
+          "國際學生",
+          "雙威大學說明，碩士級 APEL.A 接受馬來西亞籍及國際學生申請。"
+        ],
+        [
+          "中介說法",
+          "遇到「應屆專科直接讀碩士」的宣傳，先要求校方出示書面入學依據、授課方式和 MQA 課程認證編號。"
+        ]
+      ],
+      "sources": [
+        [
+          "APEL.A 手冊（MMU）",
+          "https://www.mmu.edu.my/wp-content/uploads/2023/07/APEL.A-Handbook-for-Candidates-V3-1.pdf"
+        ],
+        [
+          "雙威大學 APEL.A 說明",
+          "https://studyonline.sunwayuniversity.edu.my/blog/apel-a"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ms-city-mba",
+      "subject": "masters",
+      "region": "馬來西亞 · 八打靈再也",
+      "badge": "須有學士",
+      "code": "馬來西亞城市大學",
+      "title": "工商管理碩士 MBA",
+      "chips": [
+        "1 年",
+        "授課型",
+        "平價"
+      ],
+      "intro": "先拿到學士再銜接，屬於學費較低的一年制碩士。",
+      "facts": [
+        [
+          "背景",
+          "相關學士，CGPA 2.50 以上或同等"
+        ],
+        [
+          "費用",
+          "國際生全程約 RM 34,050，約 5.5 萬元（第三方 2025，含簽證及雜費）"
+        ],
+        [
+          "語言",
+          "雅思 6.0"
+        ]
+      ],
+      "url": "https://en.your-uni.com/university/city-university/master-of-business-administration",
+      "details": [
+        [
+          "學費",
+          "另一第三方頁面列一年學費 RM 16,800，未含稅、國際生費及簽證費。以校方報價為準。"
+        ]
+      ],
+      "sources": [
+        [
+          "入學要求（第三方）",
+          "https://en.your-uni.com/university/city-university/master-of-business-administration"
+        ],
+        [
+          "費用估算（第三方）",
+          "https://www.easyuni.my/malaysia/city-university-malaysia-10212/mba-243156/"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ms-segi-mba",
+      "subject": "masters",
+      "region": "馬來西亞 · 雪蘭莪",
+      "badge": "須有學士",
+      "code": "世紀大學 SEGi",
+      "title": "MBA、會計、資訊科技碩士",
+      "chips": [
+        "1 年",
+        "授課型",
+        "方向較多"
+      ],
+      "intro": "想轉人力資源、金融、市場或資訊科技，可比較這幾個一年制碩士。",
+      "facts": [
+        [
+          "背景",
+          "一般須有學士學位，按課程審核"
+        ],
+        [
+          "學費",
+          "含稅 MBA RM 49,676–59,916，約 8–9.6 萬元；資訊科技 RM 53,000（第三方 2026）"
+        ],
+        [
+          "語言",
+          "按課程要求"
+        ]
+      ],
+      "url": "https://globalassistant.info/segi-university-tuition-fees-courses-ranking-scholarship-intake-hostel/",
+      "details": [
+        [
+          "費用",
+          "數字取自第三方整理的 2026 年國際生費用表。"
+        ]
+      ],
+      "sources": [
+        [
+          "2026 費用表（第三方）",
+          "https://globalassistant.info/segi-university-tuition-fees-courses-ranking-scholarship-intake-hostel/"
+        ],
+        [
+          "SEGi 官網",
+          "https://www.segi.edu.my"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ms-korea",
+      "subject": "masters",
+      "region": "韓國 · 全國",
+      "badge": "須有學士",
+      "code": "韓國碩士",
+      "title": "專科不能直接申請",
+      "chips": [
+        "2 年以上",
+        "須有學士",
+        "可接專升本"
+      ],
+      "intro": "韓國碩士要求學士學位。先讀一年專升本，再申請韓國碩士，總時間至少三年。",
+      "facts": [
+        [
+          "學歷",
+          "學士學位"
+        ],
+        [
+          "學制",
+          "2 年以上"
+        ]
+      ],
+      "url": "https://studyinkorea.go.kr/de/study/ApplyQual.do",
+      "details": [
+        [
+          "官方說明",
+          "韓國留學官網把碩士申請資格列為持有學士學位，學制兩年以上。"
+        ]
+      ],
+      "sources": [
+        [
+          "韓國留學官網：申請資格",
+          "https://studyinkorea.go.kr/de/study/ApplyQual.do"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ms-certification",
+      "subject": "masters",
+      "region": "中國 · 回國認證",
+      "badge": "必看",
+      "code": "回國認證",
+      "title": "付訂金前先查",
+      "chips": [
+        "留服中心",
+        "學分來源",
+        "授課方式"
+      ],
+      "intro": "專升本和碩士都要看學校資質、入學依據和在外學習經歷。中介說「包認證」不能作準。",
+      "facts": [
+        [
+          "會查",
+          "院校及課程資質、學位層次、相關學習經歷"
+        ],
+        [
+          "留意",
+          "大比例學分減免來自國內時，須先確認學分來源"
+        ],
+        [
+          "保存",
+          "錄取信、學分減免信、簽證、出入境紀錄、成績單"
+        ]
+      ],
+      "url": "https://zwfw.cscse.edu.cn/zwfw/lxfwzxwsfwdt2020/xlxwrz32/409891/rzbf/2026042823373762003/index.html",
+      "details": [
+        [
+          "認證辦法",
+          "《國（境）外學歷學位認證辦法》第二十六條列明核查範圍，第三十八條列出不能出具認證書的情形，包括較大比例學分減免來源未能確認、課程質量保障不符標準等。"
+        ],
+        [
+          "求職",
+          "考公、落戶和國企招聘各有規定，部分職位會看本科學歷，報讀前查清目標單位要求。"
+        ]
+      ],
+      "sources": [
+        [
+          "留服中心：認證辦法",
+          "https://zwfw.cscse.edu.cn/zwfw/lxfwzxwsfwdt2020/xlxwrz32/409891/rzbf/2026042823373762003/index.html"
+        ]
+      ],
+      "checked": "2026-12-21"
+    },
     {
       "id": "uk-ugm-business",
       "subject": "uk",
@@ -485,7 +1149,7 @@
     },
     {
       "id": "my-nottingham",
-      "subject": "other",
+      "subject": "malaysia",
       "region": "馬來西亞 · 士毛月",
       "badge": "大二",
       "code": "諾丁漢大學馬來西亞",
@@ -1081,8 +1745,8 @@
     {
       "id": "routes",
       "tab": "plan",
-      "title": "三條路",
-      "desc": "<table><thead><tr><th>路線</th><th>大專畢業後</th><th>語言</th></tr></thead><tbody><tr><td>英國 Top-up</td><td>最後一年，約 1 年拿學士</td><td>雅思，按課程</td></tr><tr><td>英國插大二</td><td>再讀 2 年</td><td>雅思，按課程</td></tr><tr><td>韓國插班（편입）</td><td>多插大三，再讀 2 年</td><td>TOPIK 3–4 級為主</td></tr><tr><td>澳洲學分減免</td><td>多減 1 年，再讀約 2 年</td><td>雅思，按課程</td></tr></tbody></table><p>年級和可減學分按專業是否對口、成績及學校政策逐份評估，表中只是常見情況。</p>"
+      "title": "各國路線",
+      "desc": "<table><thead><tr><th>路線</th><th>大專畢業後</th><th>語言</th></tr></thead><tbody><tr><td>韓國插大四</td><td>三年制專科，再讀 1 年</td><td>雙語項目入學免韓語成績</td></tr><tr><td>馬來西亞插大二</td><td>再讀約 2 年</td><td>英語，按課程</td></tr><tr><td>英國 Top-up</td><td>最後一年，約 1 年拿學士</td><td>雅思，按課程</td></tr><tr><td>英國插大二</td><td>再讀 2 年</td><td>雅思，按課程</td></tr><tr><td>韓國插班（편입）</td><td>多插大三，再讀 2 年</td><td>TOPIK 3–4 級為主</td></tr><tr><td>澳洲學分減免</td><td>多減 1 年，再讀約 2 年</td><td>雅思，按課程</td></tr></tbody></table><p>年級和可減學分按專業是否對口、成績及學校政策逐份評估，表中只是常見情況。</p>"
     },
     {
       "id": "work-study",
@@ -1106,7 +1770,7 @@
       "id": "service",
       "tab": "service",
       "title": "服務內容",
-      "desc": "<p>OTC 按你的專業、成績和預算比較英國、韓國、澳洲等路線，向學校申請學分或年級評估，整理文書、推薦信與翻譯，遞交並跟進補件，錄取後協助簽證材料。考試和面試由本人完成，不承諾錄取。</p>"
+      "desc": "<p>OTC 按你的專業、成績和預算比較馬來西亞、韓國、英國、澳洲等路線，向學校申請學分或年級評估，整理文書、推薦信與翻譯，遞交並跟進補件，錄取後協助簽證材料。考試和面試由本人完成，不承諾錄取。</p>"
     },
     {
       "id": "fee",
@@ -1118,7 +1782,7 @@
       "id": "related",
       "tab": "service",
       "title": "相關服務",
-      "desc": "<p><a href=\"/zh/services/overseas-degree-transfer/\">海外專升本</a> · <a href=\"/zh/services/korea-transfer-application/\">韓國插班</a> · <a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/australia-vet-tafe-pathways/tafe-to-university/\">TAFE 升大學</a> · <a href=\"/zh/services/international-transfer/\">國際轉學</a> · <a href=\"/zh/services/university-application-advisory/\">大學申請</a> · <a href=\"/zh/services/ielts-coaching/\">雅思備考輔導</a></p>"
+      "desc": "<p><a href=\"/zh/services/malaysia-study/\">馬來西亞留學</a> · <a href=\"/zh/services/overseas-degree-transfer/\">海外專升本</a> · <a href=\"/zh/services/korea-transfer-application/\">韓國插班</a> · <a href=\"/zh/services/korea-undergraduate-application/\">韓國本科</a> · <a href=\"/zh/australia-vet-tafe-pathways/tafe-to-university/\">TAFE 升大學</a> · <a href=\"/zh/services/international-transfer/\">國際轉學</a> · <a href=\"/zh/services/university-application-advisory/\">大學申請</a> · <a href=\"/zh/services/ielts-coaching/\">雅思備考輔導</a></p>"
     }
   ]
 }

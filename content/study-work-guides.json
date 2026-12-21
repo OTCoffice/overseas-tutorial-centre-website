@@ -263,102 +263,98 @@
   },
   "/zh/services/diploma-to-degree-abroad/": {
     "id": "one-year-budget",
-    "title": "一年制專升本，人民幣 15 至 20 萬夠嗎？",
-    "intro": "若人民幣 15 至 20 萬要包食宿，以下例子都超出預算。以普利茅斯大學 2026/27 學年物流課程為例，光是學費加 41 週學校住宿已約 21.54 萬元。申請 2027/28 學年可先比較下面三個英國課程和一個新加坡課程，能否直入最後一年要由校方審核專科成績單及課綱。",
+    "title": "15 萬預算怎麼算？",
+    "intro": "按 2026 年 12 月 21 日中間價，1 元人民幣約兌 200 韓元、0.62 林吉特。以下為學費加食宿估算，各校當期收費以書面報價為準。",
     "rows": [
       {
-        "title": "普利茅斯大學｜國際物流與供應鏈管理",
-        "text": "一年制理學士國際學費 £18,700。校方評估中國大專一般看均分 70% 以上，依院校而異。須有商管背景，相當於英國 Level 4、5 各 120 學分。雅思 6.0，單項至少 5.5。想做採購，可用供應商比價和交期分析做求職作品。",
+        "title": "韓國一年制專升本｜約 7–10 萬元",
+        "text": "清州大學學費約 3.6–4.7 萬元，韓語課 60 萬韓元，約 3,000 元。地方城市一年生活費按 3–4.5 萬元估算，已含住宿。簽證另要存款證明，往屆簡章要求 9 萬元或 1,600 萬韓元，屬資金準備，不是學費。",
+        "links": [
+          [
+            "清州大學申請指南",
+            "http://korea.people.com.cn/n1/2026/0624/c458776-40746712.html"
+          ],
+          [
+            "2026 年學費",
+            "http://www.sdlcjyjt.com/h-nd-10822.html"
+          ],
+          [
+            "韓國生活費",
+            "https://liuxue.xdf.cn/news/wuxi_7974286.shtml"
+          ],
+          [
+            "往屆存款要求",
+            "http://cg.mingtangxue.com/liuxue/sdut/arc/10081.html"
+          ]
+        ]
+      },
+      {
+        "title": "馬來西亞兩年專升本｜約 12–21 萬元",
+        "text": "低價例子是城市大學，兩年學費約 RM 24,000，加一次性費用 RM 12,750，約 5.9 萬元。SEGi 兩年約 RM 70,202，約 11.3 萬元。生活費按每月 RM 1,500–2,500 計，兩年約 5.8–9.6 萬元。兩例都假設獲准減免一年。",
+        "links": [
+          [
+            "SEGi 費用表",
+            "https://globalassistant.info/segi-university-tuition-fees-courses-ranking-scholarship-intake-hostel/"
+          ],
+          [
+            "城市大學學費",
+            "https://neogoals.com/en/blog/cheapest-universities-malaysia-international-students-2025"
+          ],
+          [
+            "馬來西亞生活費",
+            "https://studymalaysia.com/education/why-study-in-malaysia/cost-of-studying-and-living-in-malaysia"
+          ]
+        ]
+      },
+      {
+        "title": "先本後碩｜兩年約 15–20 萬元",
+        "text": "第一年按韓國專升本約 7–10 萬元。第二年以城市大學 MBA 為例，全程費用約 RM 34,050，加一年生活費 RM 18,000–30,000，約 8.3–10.3 萬元。改讀 SEGi 等學費較高的碩士，總額可能超過 20 萬元。",
+        "links": [
+          [
+            "MBA 費用",
+            "https://www.easyuni.my/malaysia/city-university-malaysia-10212/mba-243156/"
+          ],
+          [
+            "MBA 入學要求",
+            "https://en.your-uni.com/university/city-university/master-of-business-administration"
+          ]
+        ]
+      },
+      {
+        "title": "專科直讀碩士｜約 8–15 萬元",
+        "text": "馬來西亞一年碩士，學費按上述兩校比較，加一年食宿。申請當年須滿 30 歲、有相關工作經驗並通過 APEL.A 評核，評核費另計。專科剛畢業兩三年的，一般不符合年齡要求。",
+        "links": [
+          [
+            "APEL.A 申請手冊",
+            "https://www.mmu.edu.my/wp-content/uploads/2023/07/APEL.A-Handbook-for-Candidates-V3-1.pdf"
+          ],
+          [
+            "國際學生說明",
+            "https://studyonline.sunwayuniversity.edu.my/blog/apel-a"
+          ]
+        ]
+      },
+      {
+        "title": "英國和新加坡｜超出 15 萬元",
+        "text": "普利茅斯大學物流課程 2026/27 學費加 41 週宿舍共 £23,931，按當日匯率約 20.5 萬元，未計餐費。新加坡 TMC 供應鏈課程連生活費約 S$39,786，約 20.5 萬元。預算能加到 25 萬元以上再考慮。",
         "links": [
           [
             "物流課程",
             "https://www.plymouth.ac.uk/courses/undergraduate/bsc-international-logistics-and-supply-chain-management"
           ],
           [
-            "中國大專要求",
-            "https://www.plymouth.ac.uk/international/study/international-students-country-guides/china"
-          ]
-        ]
-      },
-      {
-        "title": "普利茅斯大學｜機械工程",
-        "text": "一年制工程學士國際學費 £19,800。須有工程或相關 Level 5 同等學歷，校方本科雅思一般為 6.0，單項至少 5.5。專科讀過機械設計、材料或力學，可附課綱申請評估。回國應徵設計或製造崗位，可展示工程專題的模型與測試結果。",
-        "links": [
-          [
-            "機械工程課程",
-            "https://www.plymouth.ac.uk/courses/undergraduate/beng-mechanical-engineering-top-up"
-          ],
-          [
-            "本科英語要求",
-            "https://www.plymouth.ac.uk/international/how-to-apply/english-language-requirements/ielts"
-          ]
-        ]
-      },
-      {
-        "title": "北安普頓大學｜國際銀行與金融",
-        "text": "一年制理學士國際學費 £19,000。校方明列中國大專可審，適合商科、經濟、會計或金融背景，須核對已修科目。雅思 6.0，單項至少 5.5。想做信貸分析，可以一家公司為例，用年報解釋現金流和還款風險。",
-        "links": [
-          [
-            "銀行與金融課程",
-            "https://www.northampton.ac.uk/courses/international-banking-and-finance-top-up-bsc-hons/"
-          ]
-        ]
-      },
-      {
-        "title": "實際開支怎麼算？先看住宿",
-        "text": "以普利茅斯 2026/27 學年為例，Gilwell Hall 共用衛浴房每週 £141，41 週 £5,781。加上同年物流學費 £18,150，兩項合計 £23,931。假設 £1 兌人民幣 9 元，已約 21.54 萬元，還要另計餐費、交通及假期住宿。",
-        "links": [
-          [
             "校舍房租",
             "https://www.plymouth.ac.uk/services/accommodation/halls/gilwell-hall"
           ],
           [
-            "物流學費",
-            "https://www.plymouth.ac.uk/courses/undergraduate/bsc-international-logistics-and-supply-chain-management"
-          ]
-        ]
-      },
-      {
-        "title": "英國學生簽證要準備多少資金？",
-        "text": "按現行標準，倫敦外每月 £1,203，最多 9 個月。以 2027/28 物流學費全未付計，£18,700 加 £10,827 共 £29,527。一般自存款須連續持有 28 天，結算日距遞簽不超過 31 天。生活資金已涵蓋住宿，別把房租再加一次。",
-        "links": [
-          [
-            "英國簽證資金",
-            "https://www.gov.uk/student-visa/money"
-          ]
-        ]
-      },
-      {
-        "title": "加上簽證費及醫療附加費",
-        "text": "境外學生簽證費 £558，學生醫療附加費每年 £776。假設簽證超過 12 個月且不超過 18 個月，附加費為 £1,164。連同上例共 £31,249，按同一假設匯率約人民幣 28.12 萬元。這是資金準備示例，實際食宿按租約和生活習慣另算。",
-        "links": [
-          [
-            "學生簽證費",
-            "https://www.gov.uk/student-visa"
-          ],
-          [
-            "醫療附加費",
-            "https://www.gov.uk/healthcare-immigration-application/how-much-pay"
-          ]
-        ]
-      },
-      {
-        "title": "新加坡｜TMC Academy 供應鏈管理",
-        "text": "2027 年面授，英國 Anglia Ruskin University 頒授理學士。雅思 6.0 或同等，須獲批豁免 240 學分才可直入大三讀 12 個月。校方把二、三年級入學的國際生課程費合列為 S$21,238.10，另計申請費 S$400 及 9% 消費稅。",
-        "links": [
-          [
             "課程及豁免",
             "https://www.tmc.edu.sg/programmes/bsc-hons-supply-chain-management-aru"
-          ],
-          [
-            "生活開支",
-            "https://www.tmc.edu.sg/admissions/international-students"
           ]
         ]
       }
     ],
-    "note": "2026 年 12 月 19 日核對。新加坡校方估算每月生活費約 S$1,350 至 S$1,500。按月費 S$1,350 計 12 個月，連課程費及申請費含稅約 S$39,786。假設每新元兌人民幣 5.5 元，約 21.88 萬元。兩地試算均未含機票，匯率只供示例。繳訂金前先索取書面學分豁免、授課地點及費用明細，再對照回國目標職位對學歷、專業和技能的要求。",
-    "target": "uk-top-up",
-    "jump": "比較更多銜接課程"
+    "note": "2026 年 12 月 21 日核對。人民幣金額為估算，標明第三方的費用須再向校方確認。機票、保險、認證翻譯及個人消費另計。",
+    "target": "course-finder",
+    "jump": "按國家查學校"
   }
 }
