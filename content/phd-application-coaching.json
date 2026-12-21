@@ -1,4 +1,20 @@
 {
+ "studyNote": {
+  "id": "law-society",
+  "heading": "美國法律與社會科學研究",
+  "paragraphs": [
+   "手上已有法律題目，可以先試著換一個問法。研究加班費時，法律問題是「哪些工時應計入薪資」。社會科學還能追問「同樣有申訴管道，為甚麼有人會用，有人不會？」",
+   "<strong>先試一頁研究設計。</strong>列出要比較的兩組人、預計能取得的資料，以及什麼發現會推翻原先的解釋。只讀公開判決，容易漏掉從未提告的人。可以先查已有的勞動調查是否也問過沒有申訴的人。",
+   "<strong>再看教職方向。</strong>加州大學柏克萊分校法學院的 Jurisprudence and Social Policy 博士課程涵蓋抽樣、問卷與訪談設計。對希望日後在社科系任教的學生，校方建議在基本要求以外加修進階統計和量化方法。可把目標系所近年教職公告列出的研究領域與授課要求一併比較。"
+  ],
+  "sources": [
+   [
+    "柏克萊法學院｜博士課程與方法訓練",
+    "https://www.law.berkeley.edu/academics/doctoral-programs/jsp/requirements/coursework/"
+   ]
+  ],
+  "verified": "2026-12-21"
+ },
  "slug": "phd-application-coaching",
  "path": "/zh/services/phd-application-coaching/",
  "titleZh": "博士申請｜英美加、歐洲與澳洲博士院校、導師與資助、研究計劃及面試｜海外督導 OTC",
@@ -158,7 +174,7 @@
     "group": "p-subject",
     "region": "社會科學",
     "title": "社會學博士",
-    "desc": "<p>英國與歐洲社會學博士院校、研究方向及全額資助渠道。</p>",
+    "desc": "<p>英歐社會學博士與資助。另見<a class=\"study-link\" href=\"#law-society\">美國法律與社會科學研究</a>，比較研究方法和教職方向。</p>",
     "primary": {
      "label": "查看專題",
      "href": "#sec-so-uk"
