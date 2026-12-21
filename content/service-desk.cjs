@@ -165,6 +165,7 @@ const groups=[
       ["英國申根","/zh/services/uk-schengen-visa/","在英國辦法國等申根簽證：材料清單、機票訂位、€90 簽證費。"],
       ["學簽資金","/zh/services/australia-student-visa-funds/","學生簽證 500：資金金額、親屬出資、存款流水與證明材料。"],
       ["日本COE","/zh/services/japan-coe/","留學 COE 代理申請錯過校內期限，如何補交、確認送件批次及聯絡學校。附日文信和電話範例。"],
+      ["韓國多簽","/zh/services/korea-multiple-visa/","五年簽到期後，畢業生和去過韓國的人怎樣再辦，附十年多次條件和官方收費。"],
       ["韓國團簽","/zh/services/korea-group-visa/","中國團體遊客免簽與 C-3-2 簽證、武漢領區指定旅行社查詢、畢業待業及大專在讀的詢問範例。"],
       ["義大利簽證","/zh/services/italy-visa/","台灣申請人實習、學生 D 簽：邀請函、住宿證明、保險與預約時段。"],
       ["日本簽證","/zh/services/japan-visa/","在日更新、變更、家屬、經管、永住歸化；申請取次行政書士與 2026 新規費。"],
