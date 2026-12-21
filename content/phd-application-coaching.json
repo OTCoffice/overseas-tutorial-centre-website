@@ -142,9 +142,13 @@
     "group": "p-subject",
     "region": "地球科學與遙感",
     "title": "InSAR 全獎博士與簽證",
-    "desc": "<p>英國、美國、荷蘭、澳洲的研究安全與簽證審查、資助渠道及相關研究團隊；區分博士名額、全獎與簽證。</p>",
+    "desc": "<p>以英國 Exeter 的 InSAR 土壤水分與植被研究為例，核對國際生全獎、ATAS 及英國、美國、荷蘭和澳洲的簽證與居留規定。</p>",
     "primary": {
-     "label": "查看專題",
+     "label": "官方說明",
+     "href": "https://www.exeter.ac.uk/study/funding/award/?id=6058"
+    },
+    "secondary": {
+     "label": "詳情",
      "href": "#insar-phd"
     }
    },
