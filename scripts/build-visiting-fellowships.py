@@ -50,17 +50,17 @@ n=len([x for x in c if x['tab'] in ('uk','us','eu')])
 d.update({"route":f"/zh/services/{slug}/","file":f"zh/services/{slug}/index.html","slug":slug,"path":f"/zh/services/{slug}/",
  "titleZh":"訪學資助｜2027 牛津、劍橋、哈佛、史丹福等國際訪學計劃：津貼、對象與截止日｜海外督導 OTC",
  "summaryZh":f"持續更新：{n} 個 國際訪學及研究資助計劃：牛津、劍橋、LSE、哈佛、史丹福、紐大、洪堡、JSPS 等，列明津貼、期間、申請對象與截止日。",
- "shareImageZh":f"/assets/social/{slug}-share-20261218.png","socialImageVersion":"v=20261218-1","socialTitleZh":"訪學資助","checked":CK})
-d['directory']={"title":"訪學計劃","subtitle":f"{n} 個仍可申請的國際訪學及研究資助計劃（持續更新，非完整名單），按截止日排列；資料整理自學術資訊帳號 Every Author 的帖子並附官方連結，以官方最新公告為準。","searchPlaceholder":"院校、學科、資助","tipLabel":"先看截止","tip":"1 月截止最多：哈佛國際 1 月 6 日、牛津聖約翰 1 月 15 日、紐大法學 1 月 15 日；博士生可看伯明翰 CHASM、利瑪竇所、費城圖書。",
+ "shareImageZh":f"/assets/social/{slug}-share-20261218.png","socialImageVersion":"v=20261218-2","socialTitleZh":"訪學資助","checked":CK})
+d['directory']={"title":"訪學計劃","subtitle":f"{n} 個仍可申請的國際訪學及研究資助計劃（持續更新，非完整名單），按截止日排列；資料整理自學術資訊帳號 Every Author 的帖子及各機構官方公告，並附官方連結，以官方最新公告為準。","searchPlaceholder":"院校、學科、資助","tipLabel":"先看截止","tip":"1 月截止最多：哈佛國際 1 月 6 日、牛津聖約翰 1 月 15 日、紐大法學 1 月 15 日；博士生可看伯明翰 CHASM、利瑪竇所、費城圖書。",
  "groupTitle":"全部項目",
  "tabs":[{"id":"uk","label":"英國訪學"},{"id":"us","label":"美國訪學"},{"id":"eu","label":"歐洲日本"},{"id":"closed","label":"已截止"},{"id":"prep","label":"申請要點"},{"id":"svc","label":"相關服務"}],
  "groups":[{"id":"uk","label":"英國","desc":"牛津、劍橋、LSE、伯明翰、約克、愛丁堡、格拉斯哥、皇家學會","heroNote":"牛劍食宿全包","anchor":"sec-uk"},
   {"id":"us","label":"美國","desc":"哈佛、史丹福、紐大、芝大、密大、愛荷華、博物館及圖書館","heroNote":"最高 US$75,000","anchor":"sec-us"},
-  {"id":"eu","label":"歐洲日本","desc":"洪堡、IIASA、NIAS、JSPS","heroNote":"洪堡每月 €3,000 起","anchor":"sec-eu"},
+  {"id":"eu","label":"歐洲日本","desc":"洪堡、康斯坦茨、IIASA、NIAS、JSPS","heroNote":"洪堡每月 €3,000 起","anchor":"sec-eu"},
   {"id":"closed","label":"已截止","desc":"本輪已截止，明年同期留意","heroNote":"明年再申","anchor":"sec-closed"},
   {"id":"prep","label":"申請要點","desc":"資助類型、導師、材料、時間","heroNote":"先找導師","anchor":"sec-prep"},
   {"id":"svc","label":"相關服務","desc":"OTC 訪學及博士服務","heroNote":"訪學、博士","anchor":"sec-svc"}],
- "footer":f"<p>資料整理自學術資訊帳號 Every Author（@everyauthorpub）的 Threads 帖子，每項附官方連結；金額、資格及截止時間以各機構最新公告為準。核對：{CK}。</p>",
+ "footer":f"<p>資料整理自學術資訊帳號 Every Author（@everyauthorpub）的 Threads 帖子及各機構官方公告，每項附官方連結；金額、資格及截止時間以各機構最新公告為準。核對：{CK}。</p>",
  "cards":c}
 json.dump(d,open(ROOT+f'/content/{slug}.json','w'),ensure_ascii=False,indent=1)
 bad=[x['title'] for x in c if len(__import__('re').sub(r'[A-Za-z0-9\-]+','A',x['title']))>4]
