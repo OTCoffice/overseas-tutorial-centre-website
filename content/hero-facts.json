@@ -1131,28 +1131,52 @@
  ],
  "/zh/services/ielts-coaching": [
   {
+   "tab": "考試類型",
+   "value": "考試類型",
+   "count": "5 項",
+   "note": "學術類與培訓類"
+  },
+  {
    "tab": "分數要求",
-   "label": "英國工簽",
-   "value": "每科 5.5",
-   "note": "CEFR B2，須考 UKVI 雅思"
+   "value": "分數要求",
+   "count": "8 項",
+   "note": "學校與簽證要求"
   },
   {
    "tab": "報名費用",
-   "label": "大陸考費",
-   "value": "¥1,990",
-   "note": "2026 年 1 月 1 日起"
+   "value": "報名費用",
+   "count": "4 項",
+   "note": "各地考試中心"
+  },
+  {
+   "tab": "常見問題",
+   "value": "常見問題",
+   "count": "6 項",
+   "note": "自學與報名"
   },
   {
    "tab": "備考資源",
-   "label": "官方資源",
-   "value": "免費",
-   "note": "British Council、IDP 平台"
+   "value": "備考資源",
+   "count": "4 項",
+   "note": "官方樣題與教材"
   },
   {
    "tab": "備考時程",
-   "label": "開始備考",
-   "value": "考前三月",
-   "note": "定目標、預留考位"
+   "value": "備考時程",
+   "count": "4 項",
+   "note": "考前與考後"
+  },
+  {
+   "tab": "課程項目",
+   "value": "課程項目",
+   "count": "7 項",
+   "note": "四科練習與評估"
+  },
+  {
+   "tab": "委託費用",
+   "value": "委託費用",
+   "count": "2 項",
+   "note": "報價與流程"
   }
  ],
  "/zh/services/international-sourcing": [

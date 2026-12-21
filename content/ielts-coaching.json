@@ -33,9 +33,9 @@
   "socialImageVersion": "v=20261129-us-style",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
-  "updated": "2026-12-04",
+  "updated": "2026-12-21",
   "socialImageSource": "share-only",
-  "intro": "自學雅思最常卡在三處：不知道自己差在哪一科、寫作沒人批改、口語沒人陪練。考前還要先弄清楚考哪一類、學校或簽證要幾分、在哪裡報名。本頁整理考試類型、英國及澳洲常見分數要求、各地報名費用、官方免費資源和備考時程；OTC 先評估四科程度，按目標分和考試日期定每週計劃，寫作逐篇批改，口語按考試三部分模擬，在職人士可按晚上或週末安排。",
+  "intro": "<nav class=\"ielts-links\" aria-label=\"雅思備考練習\"><a href=\"#study-plan\">選考試月份、四科診斷與報班</a><a href=\"#writing-practice\">學術類寫作與修文示例</a></nav>",
   "cards": [
     [
       "課程項目",
@@ -586,5 +586,33 @@
       "<p>很多學校及簽證只接受兩年內的成績，澳洲 485 要求一年內；考試時間要配合申請時間。</p>"
     ]
   ],
-  "summaryZh": "雅思（IELTS）備考輔導：先評估四科程度、定目標分和時間表，再做聽說讀寫針對練習、寫作批改及口語模擬。適合自學卡住、在職時間少的人士。先報價，後上課。"
+  "summaryZh": "雅思（IELTS）備考輔導：先評估四科程度、定目標分和時間表，再做聽說讀寫針對練習、寫作批改及口語模擬。適合自學卡住、在職時間少的人士。先報價，後上課。",
+  "practice": [
+    "<section class=\"ielts-practice\" id=\"study-plan\" aria-labelledby=\"study-title\">",
+    "<h2 id=\"study-title\">雅思備考計劃</h2>",
+    "<h3>考試月份與交分日</h3>",
+    "<p>先查課程接受的考試類別、總分、各科最低分和校方收分截止日。從截止日往前排，留出送分、校方核對、出分及候補考期的時間。例如，學校若要在九月底收到成績，可先查八月的考位，再看九月是否還有時間補考和送分。出分日期和學校收到成績的日期可能不同。</p>",
+    "<h3>從 5 分到 6.5 分</h3>",
+    "<p>單看總分，算不出要準備幾天。假設目標是總分 6.5、各科至少 6，兩位總分同為 5 的考生，一位聽讀已達 6，另一位四科都是 5，前者應優先找出說寫失分原因，後者要安排四科練習。先用官方樣題計時做一輪，記下錯因，換一套沒做過的題目再驗證。</p>",
+    "<ul>",
+    "<li><b>聽力</b>　做完填空再重聽，分開記錄聽漏、聽成別的字和聽懂卻拼錯。像 library 寫成 libary，隔天只聽原句再默寫，寫完才對照拼法。</li>",
+    "<li><b>閱讀</b>　在原文畫出答題依據。判斷題選 False 時，試說出原文哪一句跟題目矛盾。找不到資料時，再想想是否應選 Not Given。</li>",
+    "<li><b>口說</b>　用手機錄下完整回答。回聽時標出第一次停頓的位置，看看是想不到例子，還是有內容卻少了表達所需的字。補一個細節再錄一次。</li>",
+    "<li><b>寫作</b>　限時寫完兩題，再把每段的作用寫在旁邊。哪段只重複題意，哪段舉了例子卻沒有解釋，挑一段重寫。<a href=\"#writing-practice\">查看寫作示例</a></li>",
+    "</ul>",
+    "<h3>在職自學與報班</h3>",
+    "<p>下班只剩半小時，可以用十分鐘重聽錯題、十分鐘默寫訂正、十分鐘錄音回聽。隔晚換成閱讀定位或改一段作文，週末留完整時段計時練習。這是排程例子，請按自己的弱項調整。</p>",
+    "<p>能找到錯因，換新題也少犯同樣的錯，可以繼續自學。若作文改了幾遍仍不知道哪段沒答題，報班前可以看看批改樣本，問清楚是否會看第二稿。口說課則要看每個人有多少時間開口、老師怎樣糾正，以及能否重說一次。</p>",
+    "<p class=\"ielts-source\">IELTS 官方資料 · 2026 年 12 月 21 日核對　<a href=\"https://ielts.org/take-a-test/preparation-resources/sample-test-questions/academic-test\">學術類四科樣題</a> · <a href=\"https://ielts.org/take-a-test/your-results/getting-and-sharing-your-results\">出分及送分</a></p>",
+    "</section>",
+    "<section class=\"ielts-practice\" id=\"writing-practice\" aria-labelledby=\"writing-title\">",
+    "<h2 id=\"writing-title\">雅思學術類寫作練習</h2>",
+    "<h3>Task 1　至少 150 個英文單字，約 20 分鐘</h3>",
+    "<p>先看圖表的單位和年份，再找最明顯的趨勢或差異。假設甲、乙兩條巴士線的乘客量都增加，乙線在最後一年超過甲線。概述可寫成 <span lang=\"en\">“Passenger numbers rose on both routes, with Route B overtaking Route A in the final year.”</span> 接著用圖中數據支持這兩個觀察。若題目是流程圖，概述可以交代起點、終點和主要階段。</p>",
+    "<h3>Task 2　至少 250 個英文單字，約 40 分鐘</h3>",
+    "<p>Task 2 佔寫作成績的比重是 Task 1 的兩倍。以「延長圖書館開放時間」為練習題，初稿只寫 <span lang=\"en\">“Longer hours would help students.”</span> 讀者還不知道誰受益、怎樣受益。</p>",
+    "<p>試改成 <span lang=\"en\">“Students who finish work at six often reach the library just as it closes. Keeping it open until nine would give them a quiet place to study after their shift.”</span> 這一版補了學生的處境和措施能解決的問題。再對照原題，檢查是否還要討論成本或另一方的觀點。</p>",
+    "<p class=\"ielts-source\">以上英文句子為 OTC 練習示例。<a href=\"https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing\">IELTS 官方學術類寫作格式與評分</a> · 2026 年 12 月 21 日核對</p>",
+    "</section>"
+  ]
 }
