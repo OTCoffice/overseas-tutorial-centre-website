@@ -71,12 +71,13 @@
       {
         "tab": "sponsors",
         "title": "機構分工",
-        "desc": "<p>Sponsor 是負責交流資格與相關文件、項目監督的美方主辦機構；報名渠道與雇主有各自職責。要求報名方列清 sponsor 法定名稱、實際雇主、收款方與聯絡窗口。</p><p><a href=\"https://j1visa.state.gov/participants/how-to-apply/sponsor-search/\">查詢指定 sponsor</a>。歷史來源國名單、當期受理及渠道授權須分別確認。</p>"
+        "desc": "<p>Sponsor 是負責交流資格與相關文件、項目監督的美方主辦機構；報名渠道與雇主有各自職責。要求報名方列清 sponsor 法定名稱、實際雇主、收款方與聯絡窗口。</p><p><a href=\"https://j1visa.state.gov/participants/how-to-apply/sponsor-search/\">查詢指定 sponsor</a>。歷史來源國名單、當期受理及渠道授權須分別確認。</p>",
+        "id": "sponsor-role"
       },
       {
         "tab": "sponsors",
         "title": "中國渠道",
-        "desc": "<p>2026 年 10 月 12 日整理的三家主辦方頁面合計列出 <strong>7 家不同的中國大陸合作渠道</strong>：CIEE 4 家、InterExchange 4 家、CHI 2 家，部分重複。這是該次查閱範圍，並非全中國合作機構總數。2027 年受理資格、職位與費用仍須向渠道取得書面確認。</p>\n<div class=\"swt-table\"><table><thead><tr><th>美方主辦機構</th><th>官方列名的中國大陸渠道</th><th>申請方式及來源</th></tr></thead><tbody>\n<tr><th>CIEE</th><td>FJ United International Cultural Exchange<br>Raising Culture<br>Shared Vision（海外實習港）<br>SunnySky International Cultural Exchange</td><td>中國已有當地代表，按代表渠道申請。<br><a href=\"https://www.ciee.org/in-the-usa/work/work-travel-usa/lets-get-started\">CIEE 官方代表名錄</a></td></tr>\n<tr><th>InterExchange</th><td>Western Exchange<br>International Exchange Center<br>Sunnysky International Cultural Exchange<br>Beijing Zhonghui Cultural Exchange</td><td>透過當地合作機構申請。<br><a href=\"https://www.interexchange.org/programs/work-travel-usa/international-staff/partner-agencies/\">InterExchange 官方合作名錄</a></td></tr>\n<tr><th>CHI</th><td>WESTERNEXCHANGE INTERNATIONAL EDUCATION L.L.C.<br>SUNNYSKY INTERNATIONAL CULTURAL EXCHANGE</td><td>透過當地合作機構申請，包括自行找到工作的申請人。<br><a href=\"https://chinet.org/work-and-travel/participants/\">CHI 官方參加者及渠道頁</a></td></tr>\n</tbody></table></div>\n\n<details><summary>其他美方主辦機構與歷史中國渠道</summary><p>美國國務院標示為 2024 的按來源國名錄中，以下 19 個 SWT 主辦機構條目曾列出 China。該頁反映歷史參與資料，不能當作 2027 年正在招收中國學生的完整名單。</p><p>CIEE；InterExchange；CHI；Greenheart；ASSE Aspire；Intrax Work/Travel；Alliance Abroad Group；American Institute for Foreign Study – Campower Program；American Work Adventures；American Work Experience；Cultural Exchange Network（CENET）；GeoVisions；Global Educational Concepts（GEC）；ICCE；International Cultural Exchange Organization（ICEO）；International Educational Exchange（IEE）；Spirit Cultural Exchange；United Studies；United Work and Travel（APEI）。</p><p><a href=\"https://j1visa.state.gov/sponsors/sponsor-by-country/?program=all\">國務院歷史來源國名錄</a> · <a href=\"https://j1visa.state.gov/participants/how-to-apply/sponsor-search/\">現行指定主辦方查詢</a></p><ul><li>Greenheart 的歷史文章提到中國合作方 EachFuture Cultural Network：<a href=\"https://greenheart.org/blog/exchange/recruiting-our-participants-in-china/\">官方文章</a>。2027 合作狀態待確認。</li><li>ASSE Aspire 的中國渠道頁列 China Service Center for Educational Exchange，條目日期為 2016 年：<a href=\"https://aspireww.com/partners-swt/\">官方渠道頁</a>。不可據此確認當期授權。</li><li>其他上述主辦方的現行中國渠道與 2027 報價，本頁尚未核實；不列為已開放報名的選項。</li></ul></details>",
+        "desc": "<p><strong>2026 年 12 月 21 日更新</strong>　CIEE 中國大陸名錄現列 Raising Culture、Shared Vision 和 SunnySky。下表保留 10 月歷史資料，FJ United 當期合作資格待確認。</p><p>2026 年 10 月 12 日整理的三家主辦方頁面合計列出 <strong>7 家不同的中國大陸合作渠道</strong>：CIEE 4 家、InterExchange 4 家、CHI 2 家，部分重複。這是該次查閱範圍，並非全中國合作機構總數。2027 年受理資格、職位與費用仍須向渠道取得書面確認。</p>\n<div class=\"swt-table\"><table><thead><tr><th>美方主辦機構</th><th>官方列名的中國大陸渠道</th><th>申請方式及來源</th></tr></thead><tbody>\n<tr><th>CIEE</th><td>FJ United International Cultural Exchange<br>Raising Culture<br>Shared Vision（海外實習港）<br>SunnySky International Cultural Exchange</td><td>中國已有當地代表，按代表渠道申請。<br><a href=\"https://www.ciee.org/in-the-usa/work/work-travel-usa/lets-get-started\">CIEE 官方代表名錄</a></td></tr>\n<tr><th>InterExchange</th><td>Western Exchange<br>International Exchange Center<br>Sunnysky International Cultural Exchange<br>Beijing Zhonghui Cultural Exchange</td><td>透過當地合作機構申請。<br><a href=\"https://www.interexchange.org/programs/work-travel-usa/international-staff/partner-agencies/\">InterExchange 官方合作名錄</a></td></tr>\n<tr><th>CHI</th><td>WESTERNEXCHANGE INTERNATIONAL EDUCATION L.L.C.<br>SUNNYSKY INTERNATIONAL CULTURAL EXCHANGE</td><td>透過當地合作機構申請，包括自行找到工作的申請人。<br><a href=\"https://chinet.org/work-and-travel/participants/\">CHI 官方參加者及渠道頁</a></td></tr>\n</tbody></table></div>\n\n<details><summary>其他美方主辦機構與歷史中國渠道</summary><p>美國國務院標示為 2024 的按來源國名錄中，以下 19 個 SWT 主辦機構條目曾列出 China。該頁反映歷史參與資料，不能當作 2027 年正在招收中國學生的完整名單。</p><p>CIEE；InterExchange；CHI；Greenheart；ASSE Aspire；Intrax Work/Travel；Alliance Abroad Group；American Institute for Foreign Study – Campower Program；American Work Adventures；American Work Experience；Cultural Exchange Network（CENET）；GeoVisions；Global Educational Concepts（GEC）；ICCE；International Cultural Exchange Organization（ICEO）；International Educational Exchange（IEE）；Spirit Cultural Exchange；United Studies；United Work and Travel（APEI）。</p><p><a href=\"https://j1visa.state.gov/sponsors/sponsor-by-country/?program=all\">國務院歷史來源國名錄</a> · <a href=\"https://j1visa.state.gov/participants/how-to-apply/sponsor-search/\">現行指定主辦方查詢</a></p><ul><li>Greenheart 的歷史文章提到中國合作方 EachFuture Cultural Network：<a href=\"https://greenheart.org/blog/exchange/recruiting-our-participants-in-china/\">官方文章</a>。2027 合作狀態待確認。</li><li>ASSE Aspire 的中國渠道頁列 China Service Center for Educational Exchange，條目日期為 2016 年：<a href=\"https://aspireww.com/partners-swt/\">官方渠道頁</a>。不可據此確認當期授權。</li><li>其他上述主辦方的現行中國渠道與 2027 報價，本頁尚未核實；不列為已開放報名的選項。</li></ul></details>",
         "wide": true,
         "id": "sponsors-china",
         "note": "本卡渠道資料保留 2026 年 10 月 12 日查閱紀錄；2027 受理、授權及報價須重新向相關機構確認。"
@@ -94,6 +95,20 @@
         "desc": "<p>以下為可追溯的公開金額，收費範圍不同，不能直接當作同一服務的價格排名。目前未取得三家主辦方各自對中國學生的 2027 純美方項目費報價。</p><div class=\"swt-table\"><table><thead><tr><th>項目／來源</th><th>公開金額</th><th>包含範圍與適用限制</th></tr></thead><tbody>\n<tr><th>CIEE Work &amp; Travel USA<br>中國費用披露</th><td><strong>最高 US$3,849</strong></td><td>含渠道行前支援、美方服務、保險、SEVIS 及簽證面談費等；不是純美方項目費。頁面未標為 2027 報價。機票、生活費及護照另計。<br><a href=\"https://www.ciee.org/partner/employers/summer-work-travel/fee-disclosure\">CIEE 費用披露</a></td></tr>\n<tr><th>Intrax Work Travel<br>亞洲地區估算</th><td><strong>約 US$2,000</strong></td><td>地區參考估算，實際依國家、合作方及匯率而異；不是中國學生已確認的 2027 報價。<br><a href=\"https://www.intraxworktravel.com/participants/costs-benefits\">Intrax 費用頁</a></td></tr>\n<tr><th>武昌理工學院<br>2027 校內招生通知</th><td><strong>美方項目費 US$3,500</strong><br>另收中方服務費 RMB3,000</td><td>通知未列美方 sponsor 名稱，不能歸入 CIEE、CHI 或 InterExchange。簽證及機票另列。面向該校學生。<br><a href=\"https://sie.wut.edu.cn/info/1484/7241.htm\">2026-10-10 公告</a></td></tr>\n<tr><th>安徽文達信息工程學院<br>2027 校內招生通知</th><td><strong>項目費 US$3,580</strong><br>另收報名費 RMB3,000</td><td>包含評估、簽證輔導、職位、DS-2019、保險及 SEVIS 等；未列美方 sponsor 名稱。機票、簽證、食宿與旅遊另計，面向該校學生。<br><a href=\"https://www.wenda.edu.cn/gjhzc/m/display_554.html\">2026-09-14 公告</a></td></tr>\n<tr><th>InterExchange／CHI<br>及各中國渠道</th><td>2027 報價待取得</td><td>官方渠道名錄沒有提供可確認的中國學生當期完整價目，須取得書面費用明細。</td></tr>\n</tbody></table></div><p>大學通知用於了解公開收費，不代表校外學生可報名，也不代表 OTC 能以自己的代辦費替代校方或合作渠道的費用。正式預算應逐項列出收款方、幣別、包含內容、退出與退款條件。</p>",
         "wide": true,
         "id": "program-fees"
+      },
+      {
+        "tab": "apply",
+        "id": "swt-2027",
+        "wide": true,
+        "title": "2027 暑期報名與面談",
+        "desc": "<div class=\"swt-year\"><div><p><b>現在報名還來得及嗎？</b> 先列出期末考結束日和下學期報到日，再問現有職位的最晚到崗日及最少工作週數。假設你能待 9 週，雇主要求做滿 10 週，即使有空缺也要另選。</p><p>請對方寫明你是已獲雇主確認、待面試，還是只排候補。問清楚配不到工作、簽證未通過時各退哪些費用，再決定是否繳費。</p></div>\n<div><p><b>在哪裡查機構？</b> 按就讀地查美方主辦機構的合作名錄。中國大陸可查 <a href=\"https://www.ciee.org/in-the-usa/work/work-travel-usa/lets-get-started\">CIEE</a> 及 <a href=\"https://www.interexchange.org/programs/work-travel-usa/international-staff/partner-agencies/\">InterExchange</a>，兩家都列有 SunnySky。名錄可核對渠道，無法得知當期餘額。</p><p><a href=\"https://www.cieetaiwan.org.tw/public/web_page.aspx?id=135\">CIEE Taiwan 2027 辦法</a>所附簡章採額滿截止。這是該渠道的規定，其他地區須另查。2027 年實際名額請向當地代表確認。</p></div>\n<div><p><b>大二、護照「白本」會被拒簽嗎？</b> 單靠年級和沒有出境紀錄，無法推算個人獲簽率。面談時照實說明交流目的、工作安排、經費來源及返校計畫。</p><p>按受理使領館清單準備護照、DS-160 確認頁及主辦方簽發的 DS-2019 等。可備在學證明、校曆和下學期報到通知，核對回程日期。由領事官員個別審核。</p></div></div>",
+        "more": "<p>美國國務院說明，主辦機構把參加者資料登錄至 SEVIS 後，會提供 DS-2019。使領館可能要求補充赴美目的、活動結束後離境意願及費用來源的證明。申請人須按受理地的最新要求準備面談。</p><p>例如校曆顯示 9 月 1 日註冊，應往前預留返程與轉機時間，再檢查職位結束日是否可行。請按自己學校的實際日期說明。</p><p class=\"cd-src\">美國國務院交流訪客簽證及<a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-denials.html\">拒簽說明</a>中文摘要，核對於 2026 年 12 月 21 日。</p>",
+        "noteLabel": "核對日期",
+        "note": "2026 年 12 月 21 日。主辦機構及渠道的名錄未列即時餘額。",
+        "primary": {
+          "href": "https://travel.state.gov/content/travel/en/us-visas/study/exchange.html",
+          "label": "官方說明"
+        }
       },
       {
         "tab": "apply",
@@ -164,6 +179,6 @@
         }
       }
     ],
-    "footer": "資料查閱：2026 年 11 月 27 日。歷史渠道及費用快照另標日期；資格、職位及收費以當期主辦方與書面約定為準。"
+    "footer": "2027 年報名與面談資料核對於 2026 年 12 月 21 日。其餘資料查閱於 2026 年 11 月 27 日，歷史渠道及費用另標日期。資格、職位及收費以當期主辦方與書面約定為準。"
   }
 }
