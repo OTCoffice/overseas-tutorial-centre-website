@@ -9,7 +9,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 <div class="cd-chips">${p.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
 <p class="cd-desc">${esc(p.intro)}</p>
 <dl class="em-facts">${p.facts.map(([t,v])=>`<div><dt>${esc(t)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：2026-12-02。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
+<template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${esc(p.checked || '2026-12-02')}。以上為官方頁面相關內容的中文摘要，非官方譯文；新一期以官方公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
 <div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a></div>
 </article>`;
 const groups=[['plan','路線比較'],['apply','材料時程'],['service','申請服務']];
@@ -23,7 +23,7 @@ module.exports=()=>addGuide(pageShell({title:a.titleZh,current:'services',bodyCl
 <p class="em-tip"><strong>還沒畢業？</strong>先拿到專科畢業證再出國，通常比退學從大一重讀省一到兩年，見下方「路線比較」。</p>
 <div class="em-count"><h2>院校與政策</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 項（精選，非完整名單）</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">核對：2026-12-02 · 入讀年級與學分按各校公開頁面，最終以個人評估及錄取通知為準。完整院校名單見 <a href="https://www.ucas.com/" target="_blank" rel="noopener">UCAS</a>、<a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea</a>、<a href="https://www.studyaustralia.gov.au/" target="_blank" rel="noopener">Study Australia</a>。</p>
+<p class="em-checked">各項核對日期見詳情 · 入讀年級與學分按各校公開頁面，最終以個人評估及錄取通知為準。完整院校名單見 <a href="https://www.ucas.com/" target="_blank" rel="noopener">UCAS</a>、<a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener">Study in Korea</a>、<a href="https://www.studyaustralia.gov.au/" target="_blank" rel="noopener">Study Australia</a>。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
