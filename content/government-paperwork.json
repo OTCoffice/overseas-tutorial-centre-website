@@ -2,9 +2,9 @@
  "slug": "government-paperwork",
  "path": "/zh/services/government-paperwork/",
  "name": "政務代辦",
- "sub": "英國・香港・台灣・大陸文件｜每項 £20",
- "summary": "良民證、出生證、單身證明、海牙認證、換駕照、學歷評估等 24 項。每項代辦費 £20 或等值貨幣，官方規費另付。",
- "summaryZh": "良民證、出生證、單身證明、海牙認證、換駕照、學歷評估等 24 項政務文件代辦協助，每項 £20 或等值貨幣，官方規費另付。",
+ "sub": "英國・香港・台灣・大陸文件｜£20 起",
+ "summary": "良民證、出生證、單身證明、海牙認證、換駕照、學歷評估等 24 項。代辦費每項 £20（學位補發 £50）或等值貨幣，官方規費另付。",
+ "summaryZh": "良民證、出生證、單身證明、海牙認證、換駕照、學歷評估等 24 項政務文件代辦協助，每項 £20（學位補發 £50）或等值貨幣，官方規費另付。",
  "audience": "人在英國、香港、台灣、大陸或其他地方，要補領、認證或申請官方文件的人。",
  "items": [
   [
@@ -30,16 +30,16 @@
  "related": "/zh/services/credential-evaluation-document-coordination/",
  "relatedName": "學歷認證",
  "titleZh": "政務代辦｜良民證、出生證、單身證明、海牙認證、換駕照｜海外督導 OTC",
- "shareImageZh": "/assets/social/government-paperwork-share-20261222.png",
- "socialImageVersion": "v=20261222-1",
+ "shareImageZh": "/assets/social/government-paperwork-share-20261223.png",
+ "socialImageVersion": "v=20261222-2",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "updated": "2026-12-22",
- "feeScope": "每項代辦費 £20，或付款頁換算的等值貨幣。包括資格核對、文件清單、預填表格、信件草擬和進度跟進。不確定能不能辦，付款前先免費問清楚；付款後 OTC 以電郵聯絡。",
+ "feeScope": "每項代辦費 £20，學位補發 £50，或付款頁換算的等值貨幣。包括資格核對、文件清單、預填表格、信件草擬和進度跟進。不確定能不能辦，付款前先免費問清楚；付款後 OTC 以電郵聯絡。",
  "thirdPartyCosts": "官方規費、公證、翻譯、郵寄及當地跑腿費另付，開始前列明。",
  "outcomes": "OTC 是私人機構，不是政府部門；這些項目大多可以自己向官方直接辦理。是否受理、發證由官方決定，OTC 不作保證。須本人登入、驗證身份或到場的步驟，由本人完成。",
- "intro": "證件和證明分散在不同國家、不同部門，常常卡在用途寫錯、授權書沒驗證、次序排反。選好項目按「代辦 £20」付款，在付款頁填上項目名稱，OTC 會用電郵聯絡你，核對資格後開始辦理。資料核對日期 2026-12-22。",
+ "intro": "證件和證明分散在不同國家、不同部門，常常卡在用途寫錯、授權書沒驗證、次序排反。選好項目按紅色「代辦」按鈕付款，OTC 會用電郵聯絡你，核對資格後開始辦理。資料核對日期 2026-12-22。",
  "cards": [
   [
    "英國辦事",
@@ -492,14 +492,14 @@
      "原校決定",
      "一次一校"
     ],
-    "more": "<p><strong>官方規定（中文摘要）</strong></p><p>補發由原校決定。以英國雷丁大學為例，補發費 £40，處理約 25 個工作天，表格須本人簽名；其他學校的規定、收費和時間各有不同。</p><p><strong>OTC 做什麼</strong></p><p>以申請人名義草擬查詢信、列身份證明和聲明文件、跟進學校回覆。</p><p class=\"cd-src\">來源　雷丁大學（示例）；以原校官網為準<br>核對日期　2026-12-22</p>",
+    "more": "<p><strong>官方規定（中文摘要）</strong></p><p>補發由原校決定。以英國雷丁大學為例，補發費 £40，處理約 25 個工作天，表格須本人簽名；其他學校的規定、收費和時間各有不同。</p><p><strong>OTC 做什麼</strong></p><p>以申請人名義開設郵箱、草擬並發送查詢信，列身份證明和聲明文件，跟進學校回覆。本項代辦費 £50 或等值貨幣。</p><p class=\"cd-src\">來源　雷丁大學（示例）；以原校官網為準<br>核對日期　2026-12-22</p>",
     "primary": {
      "label": "官方說明",
      "href": "https://www.reading.ac.uk/essentials/Your-graduation-and-beyond/Beyond-graduation/Replacement-Certificates"
     },
     "secondary": {
-     "label": "代辦 £20",
-     "href": "https://buy.stripe.com/dRm00jdIOgbWeotbOI2cg0c?client_reference_id=edu-replace"
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/bJe28reMSe3Oa8dg4Y2cg0f?client_reference_id=edu-replace"
     }
    }
   ],

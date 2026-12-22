@@ -12,7 +12,7 @@ module.exports = () => {
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '政務代辦', subtitle: '每項代辦費 £20 或等值貨幣；卡上另列官方規費。按地區篩選或搜尋。',
+    title: '政務代辦', subtitle: '每項代辦費 £20，學位補發 £50，或等值貨幣；卡上另列官方規費。按地區篩選或搜尋。',
     searchPlaceholder: '搜尋 良民證、駕照、公證', groupTitle: '政務代辦',
     tabs, tipLabel: '先說清楚', tip: 'OTC 是私人機構，不是政府部門。官方規費另付，發證由官方決定；須本人登入、驗證或到場的步驟由本人完成。',
     cards
