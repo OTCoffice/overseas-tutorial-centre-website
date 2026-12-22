@@ -6830,6 +6830,14 @@
    "note": "初評免費"
   }
  ],
+ "/zh/services/japan-exchange-support/": [
+  {"tab": "routes", "value": "交換途徑", "count": "3 項", "note": "校際交換、自費短留"},
+  {"tab": "term", "value": "學期院校", "count": "10 項", "note": "早稻田、上智、法政"},
+  {"tab": "short", "value": "短期課程", "count": "3 項", "note": "早大、南山、明治"},
+  {"tab": "avoid", "value": "暫不接受", "count": "4 項", "note": "慶應、立命館等"},
+  {"tab": "prep", "value": "行前手續", "count": "3 項", "note": "批准、簽證、時程"},
+  {"tab": "service", "value": "申請服務", "count": "3 項", "note": "服務內容與收費"}
+ ],
  "/zh/services/taiwan-exchange-support/": [
   {"tab": "routes", "value": "交換途徑", "count": "3 項", "note": "校際交換、自費訪問、陸生現況"},
   {"tab": "select", "value": "交換選校", "count": "11 項", "note": "台北、新竹、南部、私立"},

@@ -1,0 +1,7 @@
+const {pageShell}=require('../site');
+const a=require('./japan-exchange-support.json');
+const {renderCardDirectory}=require('./card-directory.cjs');
+const {graybar,apcss,apHead,rulecss}=require('./card-page-styles.cjs');
+module.exports=()=>pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
+<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外督導</div><h1>${a.name}</h1><h2>沒協議也能去</h2><p class="hero-sub">學校沒有日本交換名額，也可以保留學籍，自費去讀半年到一年。按學校比較學費、均分、語言門檻和截止日。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/services/categories/study/" title="返回上級：留學申請">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel" aria-label="重點數字"></aside></div></div></section>
+${graybar}<style id="otc-pay-button">html body .cd .cd-btns a[href*="buy.stripe.com"],html body .cd .cd-btns a[href*="buy.stripe.com"]:visited{background:#b5272d!important;color:#fff!important;font-weight:700}html body .cd .cd-btns a[href*="buy.stripe.com"]:hover{background:#74333a!important;color:#fff!important}</style>${apcss}${rulecss}${apHead(renderCardDirectory(a.directory))}`});

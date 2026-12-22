@@ -159,6 +159,7 @@ const groups=[
       ["美國訪學","/zh/services/us-visiting-student/","沒有交換名額也可自費赴美讀一學期至一年：15 校學費、均分與申碩選課。"],
       ["歐洲交換","/zh/services/europe-exchange-support/","交換選校、選課、學分、均分與升碩銜接。"],
       ["韓國交換","/zh/services/korea-exchange-support/","韓國交換選校、課程語言、學分與行前準備。"],
+      ["日本交換","/zh/services/japan-exchange-support/","學校沒有交換名額，自費去早稻田、上智、法政、明治讀半年到一年。"],
       ["台灣交換","/zh/services/taiwan-exchange-support/","陸港澳學生赴台交換研修：11 校比較、入臺許可、學分與費用。"],
       ["美高交換","/zh/us-high-school-exchange-support/","交換項目、申請條件及文件準備。"],
       ["訪問學者","/zh/services/visiting-scholar-support/","項目與導師、研究計劃、訪問邀請及醫學觀摩申請支援。"]

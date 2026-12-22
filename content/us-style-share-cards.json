@@ -334,6 +334,13 @@
   ]
  },
  {
+  "route": "/zh/services/japan-exchange-support/",
+  "slug": "japan-exchange-support",
+  "head": "日本交換",
+  "en": "Japan Exchange Support",
+  "items": ["沒協議也能去", "半年到一年", "九月入學"]
+ },
+ {
   "route": "/zh/services/taiwan-exchange-support/",
   "slug": "taiwan-exchange-support",
   "head": "台灣交換",
