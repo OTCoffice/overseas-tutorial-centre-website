@@ -2657,6 +2657,13 @@
    "href": "#svc-assess"
   }
  ],
+ "/zh/services/dse-mock-papers": [
+  {"label": "官方卷", "value": "6 項", "note": "試題專輯・免費樣本卷", "href": "#o-erqp"},
+  {"label": "出版社卷", "value": "3 套", "note": "培生・牛津", "href": "#p-pearson-en"},
+  {"label": "模擬考", "value": "3 個", "note": "HK$380 起", "href": "#m-scmp"},
+  {"label": "名校卷", "value": "先官方", "note": "再做名校卷練手感", "href": "#s-order"},
+  {"label": "OTC服務", "value": "免費摸底", "note": "中英文寫作及說話", "href": "#v-en-writing"}
+ ],
  "/zh/services/hk-dse-pathways": [
   {
    "label": "先搞清",

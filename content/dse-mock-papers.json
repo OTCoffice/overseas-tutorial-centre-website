@@ -1,0 +1,574 @@
+{
+ "slug": "dse-mock-papers",
+ "path": "/zh/services/dse-mock-papers/",
+ "name": "名校卷",
+ "titleZh": "名校卷｜文憑試中英文試題專輯、模擬卷與模擬試｜海外督導 OTC",
+ "summaryZh": "文憑試中英文練卷資源：考評局試題專輯及免費樣本卷、出版社模擬卷、公開模擬試，名校卷的合法來源、版權提醒及做卷次序。",
+ "shareImageZh": "/assets/social/dse-mock-papers-share-20261222.png",
+ "socialImageVersion": "v=20261222-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "名校卷",
+ "checked": "2026-12-22",
+ "programmes": [
+  {
+   "id": "o-erqp",
+   "subject": "official",
+   "region": "考評局",
+   "code": "試題專輯",
+   "title": "附評卷參考",
+   "badge": "必做",
+   "url": "https://www.hkeaa.edu.hk/tc/resources/publications/list_of_publications/hkdse_erqp_pub/",
+   "internal": "",
+   "intro": "考評局每年出版各科《試題專輯》，收當年試題、評卷參考及考生表現評論，2012 年起各屆有售，2023 年版正半價發售。",
+   "duration": "每科每年一冊",
+   "background": "各科",
+   "language": "紙本・網上書店",
+   "deadline": "考前三個月起做整卷",
+   "details": [
+    [
+     "內容",
+     "當年試題、評卷參考及考生表現評論；2015 年或以前的版本合併考試報告。"
+    ],
+    [
+     "做法",
+     "先按課題做舊題，再限時做整份，最後對評卷參考逐點改寫。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：各科考試報告及試題專輯（附評卷參考）",
+     "https://www.hkeaa.edu.hk/tc/resources/publications/list_of_publications/hkdse_erqp_pub/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "o-eng-sample",
+   "subject": "official",
+   "region": "考評局",
+   "code": "英文樣本卷",
+   "title": "卷二・卷四",
+   "badge": "免費",
+   "url": "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&2_3",
+   "internal": "",
+   "intro": "可免費下載卷二寫作（適用於 2024 年考試）及卷四說話樣本卷，只有英文版。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "網上下載",
+   "deadline": "先做一次摸底",
+   "details": [
+    [
+     "內容",
+     "卷二寫作樣本卷適用於 2024 年考試；卷四說話樣本為 2019 年主考員版本。"
+    ],
+    [
+     "用法",
+     "寫作卷限時寫，再對照等級描述判斷自己大約在哪一級。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：英國語文樣本試卷",
+     "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&2_3"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "o-chi-sample",
+   "subject": "official",
+   "region": "考評局",
+   "code": "中文樣本卷",
+   "title": "卷二甲部",
+   "badge": "免費",
+   "url": "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&1_15",
+   "internal": "",
+   "intro": "卷二甲部實用寫作自 2024 年考試起設，考評局提供樣本試卷及學生表現示例，可免費下載。",
+   "duration": "—",
+   "background": "中國語文",
+   "language": "網上下載",
+   "deadline": "練實用寫作",
+   "details": [
+    [
+     "內容",
+     "試卷二甲部實用寫作樣本試卷，以及樣本試卷的學生表現示例。"
+    ],
+    [
+     "提醒",
+     "2024 年前的名校卷沒有甲部實用寫作，格式已過時。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：中國語文樣本試題",
+     "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&1_15"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "o-levels",
+   "subject": "official",
+   "region": "考評局",
+   "code": "等級描述",
+   "title": "1 至 5** 級",
+   "badge": "免費",
+   "url": "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&2_4",
+   "internal": "",
+   "intro": "列明英文科各級考生的典型表現，分閱讀、寫作、聆聽及綜合、說話四份，用來對照自己差在哪一級。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "網上下載",
+   "deadline": "批改作文時對照",
+   "details": [
+    [
+     "內容",
+     "整體等級描述，及閱讀、寫作、聆聽及綜合技巧、說話能力的分項描述（只有英文版）。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：英國語文等級描述",
+     "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&2_4"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "o-p4",
+   "subject": "official",
+   "region": "考評局",
+   "code": "卷四指引",
+   "title": "說話評分",
+   "badge": "免費",
+   "url": "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&2_5",
+   "internal": "",
+   "intro": "考評局有卷四考生指引及評分準則，練小組討論和個人回應前先看清楚評分重點。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "網上下載",
+   "deadline": "練說話前先讀",
+   "details": [
+    [
+     "內容",
+     "試卷四考生指引（2019）、試卷四評分準則，以及每年十月的教師簡報會簡報。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：英國語文其他資源",
+     "https://www.hkeaa.edu.hk/tc/hkdse/assessment/subject_information/category_a_subjects/hkdse_subj.html?A1&1&2_5"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "o-shop",
+   "subject": "official",
+   "region": "考評局",
+   "code": "網上書店",
+   "title": "往年試題",
+   "badge": "有售",
+   "url": "https://online.hkeaa.edu.hk/",
+   "internal": "",
+   "intro": "考評局網上書店出售往年試題及考試報告；網上服務時間為星期一至六上午 8:30 至下午 5:30，星期日及假日除外。",
+   "duration": "—",
+   "background": "各科",
+   "language": "網上購買",
+   "deadline": "工作時間下單",
+   "details": [
+    [
+     "內容",
+     "往年試題、規則及課程專輯、考試報告等考評局刊物。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：網上服務平台及書店",
+     "https://online.hkeaa.edu.hk/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "p-pearson-en",
+   "subject": "publisher",
+   "region": "培生",
+   "code": "英文模擬卷",
+   "title": "4 套 12 份",
+   "badge": "HK$140",
+   "url": "https://dse.pearson.com.hk/?p=4903",
+   "internal": "",
+   "intro": "培生朗文 DSE 速效奪分英文版含 4 套模擬試卷（每套卷一至卷三，共 12 份），附粵語及英語解卷影片，紙本及電子版同價。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "紙本・電子版",
+   "deadline": "中五下至中六上",
+   "details": [
+    [
+     "價錢",
+     "紙本或電子翻頁版各 HK$140，包 4 套模擬卷及解卷影片。"
+    ],
+    [
+     "改卷",
+     "出版社另設付費改卷服務，英文只適用於卷二寫作。"
+    ]
+   ],
+   "sources": [
+    [
+     "培生：DSE 速效奪分英文",
+     "https://dse.pearson.com.hk/?p=4903"
+    ],
+    [
+     "培生：模擬文憑試批改試卷服務",
+     "https://dse.upephk.com/?p=4028"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "p-pearson-zh",
+   "subject": "publisher",
+   "region": "培生",
+   "code": "中文模擬卷",
+   "title": "附錄音",
+   "badge": "有售",
+   "url": "https://dse.pearson.com.hk/",
+   "internal": "",
+   "intro": "培生朗文 DSE 速效奪分系列設中國語文模擬試卷，卷三聆聽及綜合能力考核附錄音及評卷參考。",
+   "duration": "—",
+   "background": "中國語文",
+   "language": "紙本",
+   "deadline": "中六上",
+   "details": [
+    [
+     "內容",
+     "按文憑試格式編排的整份模擬卷，卷三附錄音。"
+    ],
+    [
+     "提醒",
+     "購買前確認是 2024 年後版本，包括卷二甲部實用寫作。"
+    ]
+   ],
+   "sources": [
+    [
+     "培生：DSE 速效奪分系列",
+     "https://dse.pearson.com.hk/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "p-oxford",
+   "subject": "publisher",
+   "region": "牛津",
+   "code": "英文練習卷",
+   "title": "兩級分程度",
+   "badge": "學校訂",
+   "url": "https://oupchina.com.hk/elt/senior-secondary",
+   "internal": "",
+   "intro": "牛津 HKDSE Practice Papers 分 Essential（一般程度）及 Advanced（進階）兩級，由淺入深，多由學校訂用，可先問英文老師借。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "紙本",
+   "deadline": "按程度選級",
+   "details": [
+    [
+     "分級",
+     "Essential 為一般程度學生而設，Advanced 練到文憑試及以上難度。"
+    ],
+    [
+     "版本",
+     "最新為 2022 年版。"
+    ]
+   ],
+   "sources": [
+    [
+     "牛津大學出版社：高中英文教材",
+     "https://oupchina.com.hk/elt/senior-secondary"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "m-scmp",
+   "subject": "mock",
+   "region": "南華早報",
+   "code": "英文模擬試",
+   "title": "2026/27",
+   "badge": "HK$380 起",
+   "url": "https://ypevents.scmp.com/",
+   "internal": "",
+   "intro": "《南華早報》Young Post 英文科模擬試：卷一至卷三 HK$560、卷一及三 HK$480、只考卷三 HK$380，人手批改，附成績分析及預測等級。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "實體考場",
+   "deadline": "報名見官網",
+   "details": [
+    [
+     "價錢",
+     "2026/27 年度：卷一、二、三 HK$560（原價 HK$600）；卷一及三 HK$480；卷三 HK$380。"
+    ],
+    [
+     "批改",
+     "全部由熟悉文憑試標準的老師人手批改，附詳細表現報告。"
+    ]
+   ],
+   "sources": [
+    [
+     "Young Post：HKDSE 英文模擬試",
+     "https://ypevents.scmp.com/"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "m-upep",
+   "subject": "mock",
+   "region": "培進",
+   "code": "全科模擬試",
+   "title": "十二月舉行",
+   "badge": "學校報名",
+   "url": "https://rdlink.upephk.com/marketing/resources/sec/dse-pre-mock-exam/2025/leaflet-orderform-chinese.pdf",
+   "internal": "",
+   "intro": "培進文憑試模擬考試設中文、英文、數學、物理、經濟，由學校報名，可到校或指定場地開考，附評卷參考、解卷影片及預測評級。",
+   "duration": "—",
+   "background": "中英數理經",
+   "language": "到校・指定場地",
+   "deadline": "以官方公佈為準",
+   "details": [
+    [
+     "上屆安排",
+     "2025 年 12 月 1 日至 31 日舉行，10 月 31 日截止報名；中文卷一及卷二到校每位 HK$399、指定場地 HK$504。"
+    ],
+    [
+     "提醒",
+     "主要由學校集體報名，2026 年度安排以官方公佈為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "培進：2025 文憑試模擬考試（中文）",
+     "https://rdlink.upephk.com/marketing/resources/sec/dse-pre-mock-exam/2025/leaflet-orderform-chinese.pdf"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "m-wse",
+   "subject": "mock",
+   "region": "華爾街英語",
+   "code": "英文模擬試",
+   "title": "考後分析",
+   "badge": "以官網為準",
+   "url": "https://www.wallstreetenglish.edu.hk/en/dse-mock-exam",
+   "internal": "",
+   "intro": "華爾街英語 DSE 英文模擬試按考評局評分準則批改，考後分析難題及時間分配，找出強弱項。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "實體考場",
+   "deadline": "以官方公佈為準",
+   "details": [
+    [
+     "內容",
+     "涵蓋最新必答題型，由老師按考評局評分準則批改並作考後分析。"
+    ]
+   ],
+   "sources": [
+    [
+     "Wall Street English：DSE English Mock Exam",
+     "https://www.wallstreetenglish.edu.hk/en/dse-mock-exam"
+    ]
+   ],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "s-own",
+   "subject": "school",
+   "region": "名校卷",
+   "code": "校內舊卷",
+   "title": "最合法來源",
+   "badge": "先問老師",
+   "url": "",
+   "internal": "",
+   "intro": "最穩妥的名校卷是自己學校的舊測考卷：問科任老師或學校圖書館，通常附評分要求，程度又貼近學校進度。",
+   "duration": "—",
+   "background": "各科",
+   "language": "向學校借",
+   "deadline": "全年",
+   "details": [
+    [
+     "做法",
+     "問老師借近三年的中六模擬試卷及評分要求，做完請老師看一兩篇作文。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "s-online",
+   "subject": "school",
+   "region": "名校卷",
+   "code": "網上名校卷",
+   "title": "買前先問",
+   "badge": "留意版權",
+   "url": "",
+   "internal": "",
+   "intro": "網上叫賣的名校卷多為學校內部試卷，版權屬學校，常缺評卷參考、影印模糊或格式過時；買前問清年份、卷別及有沒有評分參考。",
+   "duration": "—",
+   "background": "各科",
+   "language": "網上購買",
+   "deadline": "核對年份",
+   "details": [
+    [
+     "要問清",
+     "哪一年、哪一卷、有沒有完整評卷參考；英文卷三有沒有錄音；中文卷是否 2024 年後格式。"
+    ],
+    [
+     "提醒",
+     "學校試卷版權屬學校，OTC 不提供或轉售名校卷。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "s-order",
+   "subject": "school",
+   "region": "名校卷",
+   "code": "做卷次序",
+   "title": "先官方後名校",
+   "badge": "OTC 建議",
+   "url": "",
+   "internal": "",
+   "intro": "先做考評局試題專輯，再做出版社模擬卷，最後才做名校卷。名校卷普遍偏難，用來練手感和時間，不用來估分。",
+   "duration": "—",
+   "background": "各科",
+   "language": "限時做整卷",
+   "deadline": "考前三個月",
+   "details": [
+    [
+     "次序",
+     "官方試題專輯 → 出版社模擬卷 → 名校卷；每份限時做，對照評分參考改寫。"
+    ],
+    [
+     "估分",
+     "以官方評卷參考及等級描述估分，不以名校卷分數判斷等級。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "v-en-writing",
+   "subject": "svc",
+   "region": "OTC 服務",
+   "code": "英文作文",
+   "title": "卷二批改",
+   "badge": "摸底後報價",
+   "url": "",
+   "internal": "",
+   "intro": "老師按內容、語言、組織三方面逐篇批改英文卷二作文，指出失分位並示範改寫。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "網上批改",
+   "deadline": "每週一至兩篇",
+   "details": [
+    [
+     "方式",
+     "學生限時寫作後上傳，老師批改並附改寫示範。"
+    ],
+    [
+     "收費",
+     "先免費摸底，按篇數及頻率報價。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "v-en-speaking",
+   "subject": "svc",
+   "region": "OTC 服務",
+   "code": "英文說話",
+   "title": "卷四練習",
+   "badge": "摸底後報價",
+   "url": "",
+   "internal": "",
+   "intro": "網上一對一或小組練卷四小組討論及個人回應，按考評局評分準則逐項回饋。",
+   "duration": "—",
+   "background": "英國語文",
+   "language": "網上練習",
+   "deadline": "考前兩至三個月",
+   "details": [
+    [
+     "方式",
+     "按考評局卷四題型模擬小組討論及個人回應，錄音後回饋發音、內容及互動。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  },
+  {
+   "id": "v-zh-writing",
+   "subject": "svc",
+   "region": "OTC 服務",
+   "code": "中文寫作",
+   "title": "卷二批改",
+   "badge": "摸底後報價",
+   "url": "",
+   "internal": "",
+   "intro": "批改中文卷二甲部實用寫作及乙部命題寫作，按考評局評分準則逐項回饋，並建議改寫方向。",
+   "duration": "—",
+   "background": "中國語文",
+   "language": "網上批改",
+   "deadline": "每週一篇",
+   "details": [
+    [
+     "方式",
+     "學生限時寫作後上傳，老師批改並建議改寫方向。"
+    ],
+    [
+     "收費",
+     "先免費摸底，按篇數及頻率報價。"
+    ]
+   ],
+   "sources": [],
+   "fund": "na",
+   "status": "check"
+  }
+ ],
+ "guide": [
+  {
+   "id": "g-check",
+   "tab": "check",
+   "title": "先問三件事",
+   "desc": "<p><b>考期：</b>哪一年考文憑試，現在中幾。</p><p><b>成績：</b>中英文目前各幾級，哪一卷最弱。</p><p><b>目標：</b>要達 3322、升學要求，還是衝 5 級以上。</p>"
+  },
+  {
+   "id": "g-fee",
+   "tab": "fee",
+   "title": "費用",
+   "desc": "<p>試題專輯、出版社模擬卷及模擬試由考評局或出版機構收費。OTC 先免費摸底，再按批改篇數及練習次數報價。OTC 不提供或轉售名校卷。</p>"
+  }
+ ]
+}
