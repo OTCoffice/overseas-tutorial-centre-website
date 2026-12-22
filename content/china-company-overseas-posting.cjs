@@ -8,14 +8,15 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/careers/jobs/">海外求職</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/careers/jobs/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ["基建工程", "能源汽車", "機械家電", "科技醫療", "外貿商貿", "薪酬待遇", "投遞面試", "防騙核實"].map(t => ({ id: t, label: t }));
+  const tabs = a.tabs.map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
-  const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
+  const cards = a.cards.map(c => !Array.isArray(c) ? c : C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '中企外派', subtitle: '先按行業找公司，再看薪酬、投遞和防騙。',
+    title: '中企外派', subtitle: '先按行業找公司，再看薪酬、投遞和防騙。繁體、簡體都能搜。',
     searchPlaceholder: '搜尋 公司、國家、專業', groupTitle: '中企外派',
     tabs, tipLabel: '先說清楚', tip: '公告月薪多是國內起薪，外派津貼要另外問。標明第三方的數字只作參考。',
-    cards
+    cards, groups: a.groups,
+    footer: '名單來源：<a href="https://www.chinca.org/SJTCOC/info/26082609115911" target="_blank" rel="noopener">中國對外承包工程商會：2026 年度國際承包商 250 強</a>；<a href="http://phw.cc/html/202512/84.html" target="_blank" rel="noopener">2025 中國跨國公司百大及跨國指數表</a>（中國企業聯合會發布，轉載頁）。核對於 2026-12-22。'
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
   if (start < 0 || end < 0) throw Error('topic markers changed');

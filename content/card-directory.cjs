@@ -69,12 +69,12 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body
 @media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
 </style>`;
 function miniCard(c) {
-  return `<article class="cd-card cd-mini" data-tab="${esc(c.tab)}"${c.group ? ` data-sec="${esc(c.group)}"` : ''}${c.id ? ` id="${esc(c.id)}"` : ''}>
+  return `<article class="cd-card cd-mini" data-tab="${esc(c.tab)}"${c.group ? ` data-sec="${esc(c.group)}"` : ''}${c.id ? ` id="${esc(c.id)}"` : ''}${c.keywords ? ` data-keywords="${esc(c.keywords)}"` : ''}>
 ${c.loc ? `<div class="cd-top"><span class="cdm-loc">${esc(c.loc)}</span></div>` : `<div class="cd-top"><span class="cd-region">${esc(c.region)}</span></div>`}
 <h3${c.zh ? ' class="cdm-zh"' : ''}>${esc(c.zh || c.title)}</h3>
 ${c.en ? `<p class="cdm-en">${esc(c.en)}</p>` : ''}<p class="cdm-prog">${esc(c.prog)}</p>
-${(c.fee || c.len || c.req) ? `<dl class="cdm-facts">${c.fee ? `<dt>學費</dt><dd class="cdm-fee">${esc(c.fee)}</dd>` : ''}${c.len ? `<dt>期程</dt><dd>${esc(c.len)}</dd>` : ''}${c.req ? `<dt>要求</dt><dd>${esc(c.req)}</dd>` : ''}</dl>` : ''}
-<div class="cdm-foot"><span>${esc(c.tag || '')}</span>${c.xlink ? `<a class="cdm-x" href="${esc(c.xlink.href)}">${esc(c.xlink.label)}</a>` : ''}${c.href ? `<a href="${esc(c.href)}" target="_blank" rel="noopener">官網 ↗</a>` : ''}</div>
+${c.facts?.length ? `<dl class="cdm-facts">${c.facts.map(([k, v, cls]) => `<dt>${esc(k)}</dt><dd${cls === 'fee' ? ' class="cdm-fee"' : ''}>${esc(v)}</dd>`).join('')}</dl>` : (c.fee || c.len || c.req) ? `<dl class="cdm-facts">${c.fee ? `<dt>學費</dt><dd class="cdm-fee">${esc(c.fee)}</dd>` : ''}${c.len ? `<dt>期程</dt><dd>${esc(c.len)}</dd>` : ''}${c.req ? `<dt>要求</dt><dd>${esc(c.req)}</dd>` : ''}</dl>` : ''}
+<div class="cdm-foot"><span>${esc(c.tag || '')}</span>${c.xlink ? `<a class="cdm-x" href="${esc(c.xlink.href)}">${esc(c.xlink.label)}</a>` : ''}${c.href ? `<a href="${esc(c.href)}" target="_blank" rel="noopener">${esc(c.hrefLabel || '官網 ↗')}</a>` : ''}</div>
 </article>`;
 }
 function card(c) {
