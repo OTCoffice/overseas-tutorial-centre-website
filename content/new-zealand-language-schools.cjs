@@ -26,3 +26,8 @@ module.exports = () => {
   const S = require('./card-page-styles.cjs');
   return (html.slice(0, start) + intro + dir2 + html.slice(end)).replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>");
 };
+
+// 語校小卡：學生不看外文官網，頁尾連結改為「免費代辦」（紐西蘭院校全免代辦費，2026-12-22）。官網來源保留在 JSON 的 href。
+const nzFree = html => html.replace(/(<h3 class="cdm-zh">)([^<]+)(<\/h3>(?:(?!<\/article>)[\s\S])*?)<a href="[^"]*" target="_blank" rel="noopener">官網 ↗<\/a>/g, (m, a, t, b) => a + t + b + `<a class="nz-free" href="https://wa.me/447947991572?text=${encodeURIComponent('想委託免費申請新西蘭語校：' + t + '\n護照：\n目前學歷：\n想讀幾週：\n出發時間：')}" target="_blank" rel="noopener" aria-label="${t} 免費代辦">免費代辦</a>`).replace('</head>', '<style id="nz-free">html body .cd .cdm-foot a.nz-free,html body .cd .cdm-foot a.nz-free:visited{background:#2f6b4f!important;color:#fff!important;font-weight:700;padding:4px 12px;border-radius:4px;text-decoration:none}html body .cd .cdm-foot a.nz-free:hover{background:#24533d!important}</style></head>');
+const nzBase = module.exports;
+module.exports = (...x) => nzFree(nzBase(...x));
