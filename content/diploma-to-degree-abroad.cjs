@@ -3,6 +3,7 @@ const a=require('./diploma-to-degree-abroad.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const uk=require('./diploma-to-degree-uk.json');
+const visaWork=require('./diploma-visa-work.cjs');
 const progression='https://othm.org.uk/university-progression';
 const qualifications='https://othm.org.uk/qualification/othm-level-5-';
 const levelLabels={
@@ -29,7 +30,7 @@ const sections=[
  ['otherDegree','普通學士及延伸修讀','核對畢業學位和修讀年期。'],
  ['transfer','其他英國入學途徑','入讀年級由學校評估。'],
  ['overseas','海外授課','英國學位在其他地區修讀。'],
- ['au','澳洲學分減免',''],['other','其他地區',''],['rules','簽證與打工','']
+ ['au','澳洲學分減免',''],['other','其他地區','']
 ];
 const topUpGroups=new Set(['othm','china','london','central','north','south','wales','online','partner','limited']);
 const ukSchools={
@@ -102,12 +103,11 @@ ${p.mappings?`<div class="uk-match" hidden></div>`:''}
 <template class="cd-more"><p class="cd-source">資料中文摘要${p.school?' · '+esc(p.school):''}</p>
 <p>${esc(p.intro)}</p>
 ${(p.mappings||[]).map(m=>`<section class="uk-path" data-award="${esc(m.subject)}"><h4>${esc(m.header)}</h4><p class="uk-level">${esc(m.levels)}</p><strong>${esc(m.titles)}</strong><ul>${m.awards.map(d=>'<li lang="en">'+(p.links[d]?link(p.links[d],d):esc(d))+'</li>').join('')}</ul>${m.notes?'<p>'+esc(m.notes)+'</p>':''}</section>`).join('')}
-${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對日期 ${esc(p.checked || '2026-12-02')}。${p.group==='rules'?'簽證條件及費用以主管機關最新公布為準。':'當期入學要求以校方公布為準。'}</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
+${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對日期 ${esc(p.checked || '2026-12-02')}。當期入學要求以校方公布為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
 <div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" ${p.url.startsWith('#')?'':'target="_blank" rel="noopener" '}aria-label="${esc(p.code+' '+p.title)}">${p.url.startsWith('#')?'預算對比':/people\.com\.cn|neogoals|globalassistant|sdlcjy|bjmyibc|easyuni|your-uni/.test(p.url)?'資料來源':'官方說明'}</a></div>
 </article>`;
 const guides=Object.fromEntries(a.guide.map(g=>[g.id,g]));
-const courses=entries.filter(p=>p.group!=='rules');
-const rules=entries.filter(p=>p.group==='rules').sort((a,b)=>a.region.localeCompare(b.region,'zh-Hant'));
+const courses=entries;
 const countries=[['all','全部'],['malaysia','馬來西亞'],['korea','韓國'],['uk','英國'],['au','澳洲'],['other','其他地區']];
 const ukFilters=[['all','全部課程','uk-all'],['topup','大三 Top-up','uk-top-up'],['othm','OTHM Level 5','othm-level-5'],['transfer','本科插班','uk-transfer']];
 const byId=new Map(sections.map(s=>[s[0],s]));
@@ -193,7 +193,7 @@ ${finder}
 <p>${esc(costing.intro)} 部分費用引用第三方資料。</p>
 <div class="dd-breakdown">${budget}</div><p class="dd-caption">${esc(costing.note)}</p></section>
 <section class="dd-block" id="work-study"><div id="tab-rules">${head(4,'簽證與打工')}</div>
-${guides['work-study'].desc}<div class="em-grid" id="section-rules">${rules.map(card).join('\n')}</div></section>
+${guides['work-study'].desc}${visaWork.html}</section>
 <section class="dd-block" id="docs">${head(5,'申請準備')}<div class="dd-pair"><section><h3>${guides.docs.title}</h3>${guides.docs.desc}</section>${guideSection('timeline')}</div></section>
 <section class="dd-block" id="service">${head(6,'代辦服務',jump('#dd-hero','回到頁首'))}
 <div class="dd-pair"><section><h3>${guides.service.title}</h3>${guides.service.desc}</section>${guideSection('fee')}</div>
