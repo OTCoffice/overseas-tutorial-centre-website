@@ -2,8 +2,8 @@
  "slug": "spain-study",
  "path": "/zh/countries/spain/",
  "name": "西班牙",
- "titleZh": "西班牙留學｜公立本科、官方碩士、預科、學費與簽證｜海外督導 OTC",
- "summaryZh": "西班牙公立本科、英語授課本科、大學預科、官方碩士學費、私立商學院、留學簽證資金、在學打工 30 小時、畢業轉工作及求職居留。逐項附官方來源。",
+ "titleZh": "西班牙留學｜英授碩士、公立大學、本科、學費與簽證｜海外督導 OTC",
+ "summaryZh": "西班牙 52 所大學及商學院、124 個英語授課碩士專業，中文列明學費、學制、背景及語言要求，另有本科、預科、留學簽證與畢業居留。逐項核對來源，每所院校代辦 £50。",
  "shareImageZh": "/assets/social/spain-study-share-20261129.png",
  "socialImageVersion": "v=20261129-1",
  "socialImageWidth": 1200,
@@ -58,7 +58,9 @@
    "fund": "andalucia",
    "status": "all",
    "deadline": "2027/28 各輪名額見統一招生目錄",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "zh": "格拉納達大學",
+   "enName": "Universidad de Granada"
   },
   {
    "id": "uco-health",
@@ -103,7 +105,9 @@
    "fund": "andalucia",
    "status": "all",
    "deadline": "2027/28 各輪名額見統一招生目錄",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "zh": "科爾多瓦大學",
+   "enName": "Universidad de Córdoba"
   },
   {
    "id": "ugr-east-asia",
@@ -152,7 +156,9 @@
    "fund": "andalucia",
    "status": "all",
    "deadline": "2027/28 各輪名額見統一招生目錄",
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "zh": "格拉納達大學",
+   "enName": "Universidad de Granada"
   },
   {
    "id": "ucm",
@@ -191,7 +197,10 @@
      "UCM 碩士註冊說明",
      "https://www.ucm.es/masteranalisispolitico-ucm/matricula-del-master"
     ]
-   ]
+   ],
+   "zh": "馬德里康普頓斯大學",
+   "enName": "Universidad Complutense de Madrid",
+   "fee": "約 €5,044／年"
   },
   {
    "id": "uam",
@@ -226,7 +235,10 @@
      "UAM 碩士價目 2026-27",
      "https://www.uam.es/uam/media/doc/1606993385616/precios-publicos-masteres-oficiales-2026-2027.pdf"
     ]
-   ]
+   ],
+   "zh": "馬德里自治大學",
+   "enName": "Universidad Autónoma de Madrid",
+   "fee": "約 €5,044／年"
   },
   {
    "id": "uc3m",
@@ -261,7 +273,10 @@
      "UC3M 碩士目錄",
      "https://www.uc3m.es/master"
     ]
-   ]
+   ],
+   "zh": "馬德里卡洛斯三世大學",
+   "enName": "Universidad Carlos III de Madrid",
+   "fee": "€5,044–19,800／年"
   },
   {
    "id": "upm",
@@ -296,7 +311,10 @@
      "UPM 碩士價目 2026-27",
      "https://www.upm.es/gsfs/SFS52208"
     ]
-   ]
+   ],
+   "zh": "馬德里理工大學",
+   "enName": "Universidad Politécnica de Madrid",
+   "fee": "約 €5,044／年"
   },
   {
    "id": "ub",
@@ -336,7 +354,10 @@
      "https://www.ub.edu/portal/web/filosofia/preus-masters"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "巴塞羅那大學",
+   "enName": "Universitat de Barcelona",
+   "fee": "約 €1,162／年（中國籍）"
   },
   {
    "id": "uab",
@@ -371,7 +392,10 @@
      "UAB 官方碩士",
      "https://www.uab.cat/web/estudiar/masteres-oficiales"
     ]
-   ]
+   ],
+   "zh": "巴塞羅那自治大學",
+   "enName": "Universitat Autònoma de Barcelona",
+   "fee": "以學校學費計算器為準"
   },
   {
    "id": "upf",
@@ -406,7 +430,10 @@
      "UPF 碩士",
      "https://www.upf.edu/web/masters"
     ]
-   ]
+   ],
+   "zh": "龐培法布拉大學",
+   "enName": "Universitat Pompeu Fabra",
+   "fee": "約 €5,750／年"
   },
   {
    "id": "upc",
@@ -429,7 +456,7 @@
    "details": [
     [
      "學費計法",
-     "UPC 2025-26 預估價目：非歐盟非居民非職業資格碩士每 ECTS 45 歐元（首次註冊）。60 學分約 2,700 歐元，另有固定費用。"
+     "2026/27 預估：非歐盟非居民每學分 45 歐元，60 學分連雜費約 3,200 歐元，90 學分約 4,600 歐元，120 學分約 6,100 歐元。"
     ],
     [
      "申請提示",
@@ -438,10 +465,14 @@
    ],
    "sources": [
     [
-     "UPC 價目預估 2025-26",
-     "https://muei.etseib.masters.upc.edu/166/sgaprova/ca/matricula/preus/estimacion-precios-documentos/curs-2025-2026/2025-2026-annex-preus-master_copia_autentica.pdf"
+     "UPC 碩士價目 2026/27",
+     "https://www.upc.edu/es/masteres/precios-y-becas/precios"
     ]
-   ]
+   ],
+   "zh": "加泰羅尼亞理工大學",
+   "enName": "Universitat Politècnica de Catalunya",
+   "fee": "約 €3,200／年",
+   "checked": "2026-12-22"
   },
   {
    "id": "ugr",
@@ -489,7 +520,10 @@
      "/zh/services/affordable-small-country-masters/#andalusia-tuition"
     ]
    ],
-   "checked": "2026-12-18"
+   "checked": "2026-12-18",
+   "zh": "格拉納達大學",
+   "enName": "Universidad de Granada",
+   "fee": "約 €821／年"
   },
   {
    "id": "us",
@@ -524,7 +558,10 @@
      "安達盧西亞價目（UMA 附件）",
      "https://www.uma.es/seccion-de-estudiantes/navegador_de_ficheros/Guia_de_Master_2025-26/descargar/Anexo_C_PreciosPublicos/ANEXO_C.pdf"
     ]
-   ]
+   ],
+   "zh": "塞維利亞大學",
+   "enName": "Universidad de Sevilla",
+   "fee": "約 €821／年"
   },
   {
    "id": "usal",
@@ -559,7 +596,10 @@
      "USAL 碩士價目",
      "https://usal.es/files/coordinacion/precios2026_master.pdf"
     ]
-   ]
+   ],
+   "zh": "薩拉曼卡大學",
+   "enName": "Universidad de Salamanca",
+   "fee": "約 €1,572／年"
   },
   {
    "id": "uv",
@@ -594,7 +634,10 @@
      "UPV 碩士價目摘要",
      "https://www.upv.es/entidades/SA/mastersoficiales/Resumen_tasas.pdf"
     ]
-   ]
+   ],
+   "zh": "瓦倫西亞大學",
+   "enName": "Universitat de València",
+   "fee": "約 €4,241 起／年"
   },
   {
    "id": "ba-ugr",
@@ -630,7 +673,9 @@
      "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/estudios-union-europea-paises-acuerdos"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "格拉納達大學",
+   "enName": "Universidad de Granada"
   },
   {
    "id": "ba-uc3m-is",
@@ -678,7 +723,9 @@
      "https://www.uc3m.es/bachelor-degree/uc3m-plus/study-in-english?site=Grado"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "馬德里卡洛斯三世大學",
+   "enName": "Universidad Carlos III de Madrid"
   },
   {
    "id": "ba-uc3m-mt",
@@ -726,7 +773,9 @@
      "https://www.uc3m.es/bachelor-degree/uc3m-plus/study-in-english?site=Grado"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "馬德里卡洛斯三世大學",
+   "enName": "Universidad Carlos III de Madrid"
   },
   {
    "id": "ba-uc3m-econ",
@@ -774,7 +823,9 @@
      "https://www.uc3m.es/bachelor-degree/uc3m-plus/study-in-english?site=Grado"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "馬德里卡洛斯三世大學",
+   "enName": "Universidad Carlos III de Madrid"
   },
   {
    "id": "ba-uab-bba",
@@ -814,7 +865,9 @@
      "https://www.ub.edu/acad/matricula/preus.html"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "巴塞羅那自治大學",
+   "enName": "Universitat Autònoma de Barcelona"
   },
   {
    "id": "ba-uab-ai",
@@ -854,7 +907,9 @@
      "https://www.ub.edu/acad/matricula/preus.html"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "巴塞羅那自治大學",
+   "enName": "Universitat Autònoma de Barcelona"
   },
   {
    "id": "ba-uab-econ",
@@ -894,7 +949,9 @@
      "https://www.ub.edu/acad/matricula/preus.html"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "巴塞羅那自治大學",
+   "enName": "Universitat Autònoma de Barcelona"
   },
   {
    "id": "ifp-uc3m",
@@ -930,7 +987,9 @@
      "https://www.uc3m.es/C3IS/international-foundation-program-en"
     ]
    ],
-   "checked": "2026-12-22"
+   "checked": "2026-12-22",
+   "zh": "馬德里卡洛斯三世大學",
+   "enName": "Universidad Carlos III de Madrid"
   },
   {
    "id": "gaokao",
@@ -1005,7 +1064,9 @@
      "IE 官網",
      "https://www.ie.edu/"
     ]
-   ]
+   ],
+   "zh": "IE 大學",
+   "enName": "IE University"
   },
   {
    "id": "esade",
@@ -1040,7 +1101,9 @@
      "ESADE 官網",
      "https://www.esade.edu/"
     ]
-   ]
+   ],
+   "zh": "ESADE 商學院",
+   "enName": "Esade"
   },
   {
    "id": "eae",
@@ -1075,7 +1138,9 @@
      "EAE 官網",
      "https://www.eae.es/"
     ]
-   ]
+   ],
+   "zh": "EAE 商學院",
+   "enName": "EAE Business School"
   },
   {
    "id": "unav",
@@ -1110,7 +1175,9 @@
      "UNAV 官網",
      "https://www.unav.edu/"
     ]
-   ]
+   ],
+   "zh": "納瓦拉大學",
+   "enName": "Universidad de Navarra"
   },
   {
    "id": "uem",
@@ -1145,7 +1212,9 @@
      "UE 官網",
      "https://universidadeuropea.com/"
     ]
-   ]
+   ],
+   "zh": "歐洲大學",
+   "enName": "Universidad Europea"
   },
   {
    "id": "lang-only",
@@ -1220,7 +1289,7 @@
    "region": "全球考點",
    "badge": "官方考試",
    "url": "https://examenes.cervantes.es/es/dele/que-es",
-   "intro": "西班牙教育部頒發的西語水平證書，終身有效。",
+   "intro": "塞萬提斯學院代西班牙教育部主辦的西語水平證書，終身有效。",
    "subject": "language",
    "fund": "national",
    "status": "all",
@@ -2137,6 +2206,1678 @@
      "https://web.blscn.cn/"
     ]
    ]
+  },
+  {
+   "id": "uah",
+   "code": "UAH",
+   "title": "阿爾卡拉",
+   "zh": "阿爾卡拉大學",
+   "enName": "Universidad de Alcalá",
+   "region": "馬德里大區",
+   "badge": "公立",
+   "url": "https://uah.es/en",
+   "intro": "校區為世界文化遺產，西語教學、翻譯、美國研究較有特色。",
+   "subject": "public",
+   "fund": "madrid",
+   "status": "all",
+   "fee": "多數約 €5,044／年",
+   "chips": [
+    "世遺校區",
+    "西語教學"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "按專業定價，學校另設非歐盟價目欄；北美研究碩士約 5,044 歐元（第三方資料）。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "阿爾卡拉大學官網",
+     "https://uah.es/en"
+    ],
+    [
+     "UAH 2026/27 價目預告",
+     "https://posgrado.uah.es/export/sites/escuela-posgrado/es/masteres-universitarios/.galleries/General-MU/2026_03_24.-traduccion-Ing.-PRECIOS_PUBLICOS_-2026-27_web.-PREVISION.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "urjc",
+   "code": "URJC",
+   "title": "胡安卡洛",
+   "zh": "胡安卡洛斯國王大學",
+   "enName": "Universidad Rey Juan Carlos",
+   "region": "馬德里大區",
+   "badge": "公立",
+   "url": "https://www.urjc.es/",
+   "intro": "馬德里年輕公立大學，傳媒、商科、法律、健康科學碩士較多。",
+   "subject": "public",
+   "fund": "madrid",
+   "status": "all",
+   "fee": "約 €5,044／年",
+   "chips": [
+    "傳媒商科",
+    "多校區"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "非歐盟非居民一般碩士每學分 84.07 歐元，60 學分約 5,044 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "胡安卡洛斯國王大學官網",
+     "https://www.urjc.es/"
+    ],
+    [
+     "馬德里大區碩士價目（康普頓斯大學公布）",
+     "https://www.ucm.es/informacion/precios-masteres"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "urv",
+   "code": "URV",
+   "title": "羅維拉-",
+   "zh": "羅維拉-維吉利大學",
+   "enName": "Universitat Rovira i Virgili",
+   "region": "塔拉戈納",
+   "badge": "公立",
+   "url": "https://www.urv.cat/en/",
+   "intro": "位於塔拉戈納，化工、旅遊、考古及葡萄酒相關專業有特色。",
+   "subject": "public",
+   "fund": "catalonia",
+   "status": "all",
+   "fee": "以學校價目表為準",
+   "chips": [
+    "化工旅遊",
+    "濱海城市"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "加泰語、西語，部分英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "加泰羅尼亞各校自訂非歐盟非居民學費，每學分金額以學校當年公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "羅維拉-維吉利大學官網",
+     "https://www.urv.cat/en/"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "udg",
+   "code": "UDG",
+   "title": "赫羅納大",
+   "zh": "赫羅納大學",
+   "enName": "Universitat de Girona",
+   "region": "赫羅納",
+   "badge": "公立",
+   "url": "https://www.udg.edu/en/",
+   "intro": "赫羅納公立大學，旅遊、水資源、機器視覺等方向有特色。",
+   "subject": "public",
+   "fund": "catalonia",
+   "status": "all",
+   "fee": "約 €3,952／年",
+   "chips": [
+    "旅遊專業",
+    "近巴塞羅那"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "加泰語、西語，部分英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 非歐盟非居民每學分 65.87 歐元，60 學分約 3,952 歐元，雜費另計。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "赫羅納大學官網",
+     "https://www.udg.edu/en/"
+    ],
+    [
+     "UdG 碩士價目 2026/27",
+     "https://www.udg.edu/en/estudia/tramits-normatives-i-preus/preus/preus-masters"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "udl",
+   "code": "UDL",
+   "title": "萊里達大",
+   "zh": "萊里達大學",
+   "enName": "Universitat de Lleida",
+   "region": "萊里達",
+   "badge": "公立",
+   "url": "https://www.udl.cat/",
+   "intro": "萊里達公立大學，農業、林業、食品及教育方向有特色。",
+   "subject": "public",
+   "fund": "catalonia",
+   "status": "all",
+   "fee": "以學校價目表為準",
+   "chips": [
+    "農林食品",
+    "生活費低"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "加泰語、西語，部分英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "加泰羅尼亞各校自訂非歐盟非居民學費，每學分金額以學校當年公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "萊里達大學官網",
+     "https://www.udl.cat/"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uma",
+   "code": "UMA",
+   "title": "馬拉加大",
+   "zh": "馬拉加大學",
+   "enName": "Universidad de Málaga",
+   "region": "馬拉加",
+   "badge": "公立",
+   "url": "https://www.uma.es/",
+   "intro": "南部海濱大學，旅遊、電信、計算機、翻譯碩士較多。",
+   "subject": "public",
+   "fund": "andalucia",
+   "status": "all",
+   "fee": "約 €821／年",
+   "chips": [
+    "低學費",
+    "濱海城市"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "安達盧西亞統一分期招生",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區非執業資格類碩士每學分 13.68 歐元，60 學分約 821 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "馬拉加大學官網",
+     "https://www.uma.es/"
+    ],
+    [
+     "安達盧西亞碩士價目",
+     "https://www.juntadeandalucia.es/boja/2023/84/74"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uco",
+   "code": "UCO",
+   "title": "科爾多瓦",
+   "zh": "科爾多瓦大學",
+   "enName": "Universidad de Córdoba",
+   "region": "科爾多瓦",
+   "badge": "公立",
+   "url": "https://www.uco.es/",
+   "intro": "農業、獸醫、食品及健康科學研究較強，生活成本低。",
+   "subject": "public",
+   "fund": "andalucia",
+   "status": "all",
+   "fee": "約 €821／年",
+   "chips": [
+    "低學費",
+    "農業獸醫"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "安達盧西亞統一分期招生",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區非執業資格類碩士每學分 13.68 歐元，60 學分約 821 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "科爾多瓦大學官網",
+     "https://www.uco.es/"
+    ],
+    [
+     "安達盧西亞碩士價目",
+     "https://www.juntadeandalucia.es/boja/2023/84/74"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uca",
+   "code": "UCA",
+   "title": "加的斯大",
+   "zh": "加的斯大學",
+   "enName": "Universidad de Cádiz",
+   "region": "加的斯",
+   "badge": "公立",
+   "url": "https://www.uca.es/",
+   "intro": "海洋科學、航海、西語教學有特色。",
+   "subject": "public",
+   "fund": "andalucia",
+   "status": "all",
+   "fee": "約 €821／年",
+   "chips": [
+    "低學費",
+    "海洋科學"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "安達盧西亞統一分期招生",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區非執業資格類碩士每學分 13.68 歐元，60 學分約 821 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "加的斯大學官網",
+     "https://www.uca.es/"
+    ],
+    [
+     "安達盧西亞碩士價目",
+     "https://www.juntadeandalucia.es/boja/2023/84/74"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "ual",
+   "code": "UAL",
+   "title": "阿爾梅里",
+   "zh": "阿爾梅里亞大學",
+   "enName": "Universidad de Almería",
+   "region": "阿爾梅里亞",
+   "badge": "公立",
+   "url": "https://www.ual.es/",
+   "intro": "東南海濱大學，溫室農業、太陽能研究有特色。",
+   "subject": "public",
+   "fund": "andalucia",
+   "status": "all",
+   "fee": "約 €821／年",
+   "chips": [
+    "低學費",
+    "農業能源"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "安達盧西亞統一分期招生",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區非執業資格類碩士每學分 13.68 歐元，60 學分約 821 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "阿爾梅里亞大學官網",
+     "https://www.ual.es/"
+    ],
+    [
+     "安達盧西亞碩士價目",
+     "https://www.juntadeandalucia.es/boja/2023/84/74"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uja",
+   "code": "UJA",
+   "title": "哈恩大學",
+   "zh": "哈恩大學",
+   "enName": "Universidad de Jaén",
+   "region": "哈恩",
+   "badge": "公立",
+   "url": "https://www.ujaen.es/",
+   "intro": "橄欖油產區大學，農產、工程及教育碩士較多。",
+   "subject": "public",
+   "fund": "andalucia",
+   "status": "all",
+   "fee": "約 €821／年",
+   "chips": [
+    "低學費",
+    "生活費低"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "安達盧西亞統一分期招生",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區非執業資格類碩士每學分 13.68 歐元，60 學分約 821 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "哈恩大學官網",
+     "https://www.ujaen.es/"
+    ],
+    [
+     "安達盧西亞碩士價目",
+     "https://www.juntadeandalucia.es/boja/2023/84/74"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uhu",
+   "code": "UHU",
+   "title": "韋爾瓦大",
+   "zh": "韋爾瓦大學",
+   "enName": "Universidad de Huelva",
+   "region": "韋爾瓦",
+   "badge": "公立",
+   "url": "https://www.uhu.es/",
+   "intro": "西南沿海大學，環境、教育、傳媒教育碩士有特色。",
+   "subject": "public",
+   "fund": "andalucia",
+   "status": "all",
+   "fee": "約 €821／年",
+   "chips": [
+    "低學費",
+    "濱海城市"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "安達盧西亞統一分期招生",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區非執業資格類碩士每學分 13.68 歐元，60 學分約 821 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "韋爾瓦大學官網",
+     "https://www.uhu.es/"
+    ],
+    [
+     "安達盧西亞碩士價目",
+     "https://www.juntadeandalucia.es/boja/2023/84/74"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "upo",
+   "code": "UPO",
+   "title": "巴勃羅德",
+   "zh": "巴勃羅德奧拉維德大學",
+   "enName": "Universidad Pablo de Olavide",
+   "region": "塞維利亞",
+   "badge": "公立",
+   "url": "https://www.upo.es/",
+   "intro": "塞維利亞第二所公立大學，法律、社科、生物技術碩士較多。",
+   "subject": "public",
+   "fund": "andalucia",
+   "status": "all",
+   "fee": "約 €821／年",
+   "chips": [
+    "低學費",
+    "法律社科"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "安達盧西亞統一分期招生",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區非執業資格類碩士每學分 13.68 歐元，60 學分約 821 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "巴勃羅德奧拉維德大學官網",
+     "https://www.upo.es/"
+    ],
+    [
+     "安達盧西亞碩士價目",
+     "https://www.juntadeandalucia.es/boja/2023/84/74"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "upv",
+   "code": "UPV",
+   "title": "瓦倫西亞",
+   "zh": "瓦倫西亞理工大學",
+   "enName": "Universitat Politècnica de València",
+   "region": "瓦倫西亞",
+   "badge": "公立",
+   "url": "https://www.upv.es/index-en.html",
+   "intro": "西班牙主要理工大學，設計、建築、工程、農業碩士多，英授專業也多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €4,241 起／年",
+   "chips": [
+    "理工設計",
+    "英授較多"
+   ],
+   "background": "本科學位；理工及設計按專業對口",
+   "language": "西語或英語，按專業",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "非歐盟非居民多數碩士每學分約 70.68 歐元，60 學分約 4,241 歐元，個別專業較高。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "瓦倫西亞理工大學官網",
+     "https://www.upv.es/index-en.html"
+    ],
+    [
+     "瓦倫西亞大區碩士價目",
+     "https://www.upv.es/entidades/SA/mastersoficiales/Resumen_tasas.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "ua",
+   "code": "UA",
+   "title": "阿利坎特",
+   "zh": "阿利坎特大學",
+   "enName": "Universitat d'Alacant",
+   "region": "阿利坎特",
+   "badge": "公立",
+   "url": "https://www.ua.es/",
+   "intro": "東南海濱大學，翻譯、西語教學、法律碩士知名。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €4,241 起／年",
+   "chips": [
+    "翻譯西語",
+    "濱海城市"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "非歐盟非居民多數碩士每學分約 70.68 歐元，60 學分約 4,241 歐元，個別專業較高。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "阿利坎特大學官網",
+     "https://www.ua.es/"
+    ],
+    [
+     "瓦倫西亞大區碩士價目",
+     "https://www.upv.es/entidades/SA/mastersoficiales/Resumen_tasas.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uji",
+   "code": "UJI",
+   "title": "海梅一世",
+   "zh": "海梅一世大學",
+   "enName": "Universitat Jaume I",
+   "region": "卡斯特利翁",
+   "badge": "公立",
+   "url": "https://www.uji.es/",
+   "intro": "和平研究、陶瓷材料、設計等方向有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €4,241 起／年",
+   "chips": [
+    "和平研究",
+    "材料設計"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "非歐盟非居民多數碩士每學分約 70.68 歐元，60 學分約 4,241 歐元，個別專業較高。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "海梅一世大學官網",
+     "https://www.uji.es/"
+    ],
+    [
+     "瓦倫西亞大區碩士價目",
+     "https://www.upv.es/entidades/SA/mastersoficiales/Resumen_tasas.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "umh",
+   "code": "UMH",
+   "title": "米格爾埃",
+   "zh": "米格爾埃爾南德斯大學",
+   "enName": "Universidad Miguel Hernández de Elche",
+   "region": "埃爾切",
+   "badge": "公立",
+   "url": "https://www.umh.es/",
+   "intro": "健康科學、農業、藝術碩士較多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €4,241 起／年",
+   "chips": [
+    "健康科學",
+    "藝術"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "非歐盟非居民多數碩士每學分約 70.68 歐元，60 學分約 4,241 歐元，個別專業較高。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "米格爾埃爾南德斯大學官網",
+     "https://www.umh.es/"
+    ],
+    [
+     "瓦倫西亞大區碩士價目",
+     "https://www.upv.es/entidades/SA/mastersoficiales/Resumen_tasas.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "usc",
+   "code": "USC",
+   "title": "聖地亞哥",
+   "zh": "聖地亞哥德孔波斯特拉大學",
+   "enName": "Universidade de Santiago de Compostela",
+   "region": "加利西亞",
+   "badge": "公立",
+   "url": "https://www.usc.gal/en",
+   "intro": "歷史悠久的綜合大學，醫藥、化學、法律、人文碩士多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €739–1,045／年",
+   "chips": [
+    "低學費",
+    "古城名校"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "按專業分級，每學分約 12.31–17.41 歐元（學校公布的 2025/26 價目，新學年沿用）。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "聖地亞哥德孔波斯特拉大學官網",
+     "https://www.usc.gal/en"
+    ],
+    [
+     "加利西亞碩士價目",
+     "https://www.udc.es/export/sites/udc/futuros_estudantes/_galeria_down/masteres/Precios-y-pago-de-matricula.pdf_2063069299.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "udc",
+   "code": "UDC",
+   "title": "拉科魯尼",
+   "zh": "拉科魯尼亞大學",
+   "enName": "Universidade da Coruña",
+   "region": "加利西亞",
+   "badge": "公立",
+   "url": "https://www.udc.es/",
+   "intro": "建築、土木、計算機、航海碩士較多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €739–1,045／年",
+   "chips": [
+    "低學費",
+    "建築工程"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "按專業分級，每學分約 12.31–17.41 歐元（學校公布的 2025/26 價目，新學年沿用）。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "拉科魯尼亞大學官網",
+     "https://www.udc.es/"
+    ],
+    [
+     "加利西亞碩士價目",
+     "https://www.udc.es/export/sites/udc/futuros_estudantes/_galeria_down/masteres/Precios-y-pago-de-matricula.pdf_2063069299.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uvigo",
+   "code": "UVIGO",
+   "title": "維戈大學",
+   "zh": "維戈大學",
+   "enName": "Universidade de Vigo",
+   "region": "加利西亞",
+   "badge": "公立",
+   "url": "https://www.uvigo.gal/",
+   "intro": "電信、海洋科學、翻譯碩士有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €739–1,045／年",
+   "chips": [
+    "低學費",
+    "電信海洋"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "按專業分級，每學分約 12.31–17.41 歐元（學校公布的 2025/26 價目，新學年沿用）。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "維戈大學官網",
+     "https://www.uvigo.gal/"
+    ],
+    [
+     "加利西亞碩士價目",
+     "https://www.udc.es/export/sites/udc/futuros_estudantes/_galeria_down/masteres/Precios-y-pago-de-matricula.pdf_2063069299.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uva",
+   "code": "UVA",
+   "title": "巴利亞多",
+   "zh": "巴利亞多利德大學",
+   "enName": "Universidad de Valladolid",
+   "region": "巴利亞多利德",
+   "badge": "公立",
+   "url": "https://www.uva.es/",
+   "intro": "歷史悠久的綜合大學，西語、經濟、建築碩士較多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €1,572／年",
+   "chips": [
+    "西語環境",
+    "歷史名校"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區價每學分 26.20 歐元，60 學分約 1,572 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "巴利亞多利德大學官網",
+     "https://www.uva.es/"
+    ],
+    [
+     "卡斯蒂利亞-萊昂碩士價目",
+     "https://usal.es/files/coordinacion/precios2026_master.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "ule",
+   "code": "ULE",
+   "title": "萊昂大學",
+   "zh": "萊昂大學",
+   "enName": "Universidad de León",
+   "region": "萊昂",
+   "badge": "公立",
+   "url": "https://www.unileon.es/",
+   "intro": "獸醫、生物技術、網絡安全等方向有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €1,572／年",
+   "chips": [
+    "獸醫生技",
+    "生活費低"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區價每學分 26.20 歐元，60 學分約 1,572 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "萊昂大學官網",
+     "https://www.unileon.es/"
+    ],
+    [
+     "卡斯蒂利亞-萊昂碩士價目",
+     "https://usal.es/files/coordinacion/precios2026_master.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "ubu",
+   "code": "UBU",
+   "title": "布爾戈斯",
+   "zh": "布爾戈斯大學",
+   "enName": "Universidad de Burgos",
+   "region": "布爾戈斯",
+   "badge": "公立",
+   "url": "https://www.ubu.es/",
+   "intro": "人類演化、食品、工程碩士有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €1,572／年",
+   "chips": [
+    "人類演化",
+    "生活費低"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 大區價每學分 26.20 歐元，60 學分約 1,572 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "布爾戈斯大學官網",
+     "https://www.ubu.es/"
+    ],
+    [
+     "卡斯蒂利亞-萊昂碩士價目",
+     "https://usal.es/files/coordinacion/precios2026_master.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "ehu",
+   "code": "EHU",
+   "title": "巴斯克大",
+   "zh": "巴斯克大學",
+   "enName": "University of the Basque Country",
+   "region": "畢爾巴鄂等",
+   "badge": "公立",
+   "url": "https://www.ehu.eus/en/en-home",
+   "intro": "北部規模最大的公立大學，工程、材料、語言認知研究強。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €1,538–5,806／年",
+   "chips": [
+    "英授可選",
+    "工程材料"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語、巴斯克語或英語",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "逐個碩士定價，2026/27 一般每學分約 25.64–96.77 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "巴斯克大學官網",
+     "https://www.ehu.eus/en/en-home"
+    ],
+    [
+     "巴斯克大區價目公告",
+     "https://www.euskadi.eus/bopv2/datos/2026/06/2602642a.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "unican",
+   "code": "UC",
+   "title": "坎塔布里",
+   "zh": "坎塔布里亞大學",
+   "enName": "Universidad de Cantabria",
+   "region": "桑坦德",
+   "badge": "公立",
+   "url": "https://web.unican.es/",
+   "intro": "桑坦德公立大學，土木、水利、海岸工程及物理研究強。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €894–1,578／年",
+   "chips": [
+    "土木水利",
+    "濱海城市"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 按專業分級，每學分約 14.90–26.30 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "坎塔布里亞大學官網",
+     "https://web.unican.es/"
+    ],
+    [
+     "坎塔布里亞碩士價目",
+     "https://web.unican.es/estudiantesuc/Documents/Precios%20P%c3%bablicos/Precios%20M%c3%a1ster%202026-2027.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uniovi",
+   "code": "UNIOVI",
+   "title": "奧維耶多",
+   "zh": "奧維耶多大學",
+   "enName": "Universidad de Oviedo",
+   "region": "奧維耶多",
+   "badge": "公立",
+   "url": "https://www.uniovi.es/",
+   "intro": "阿斯圖里亞斯唯一公立大學，工程、生物醫學、英語研究較多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €2,706–3,200／年",
+   "chips": [
+    "綜合大學",
+    "工程生醫"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 非歐盟非居民每學分約 45.10–53.33 歐元，部分拉美國籍較低。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "奧維耶多大學官網",
+     "https://www.uniovi.es/"
+    ],
+    [
+     "阿斯圖里亞斯價目法令",
+     "https://noticias.juridicas.com/base_datos/CCAA/1003633-d-45-2026-de-22-jun-ca-asturias-fija-precios-publicos-que-regiran-para-estudios.html"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "upna",
+   "code": "UPNA",
+   "title": "納瓦拉公",
+   "zh": "納瓦拉公立大學",
+   "enName": "Universidad Pública de Navarra",
+   "region": "潘普洛納",
+   "badge": "公立",
+   "url": "https://www.unavarra.es/",
+   "intro": "潘普洛納公立大學，農業工程、可再生能源、商科碩士較多。注意與私立納瓦拉大學不同。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €1,701／年",
+   "chips": [
+    "農工能源",
+    "公立"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 每學分約 28.35 歐元，60 學分約 1,701 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "納瓦拉公立大學官網",
+     "https://www.unavarra.es/"
+    ],
+    [
+     "納瓦拉大區價目",
+     "https://www2.unavarra.es/gesadj/Estudios/Precios/OrdenForalPrecios.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "unirioja",
+   "code": "UR",
+   "title": "拉里奧哈",
+   "zh": "拉里奧哈大學",
+   "enName": "Universidad de La Rioja",
+   "region": "洛格羅尼奧",
+   "badge": "公立",
+   "url": "https://www.unirioja.es/",
+   "intro": "葡萄酒產區公立大學，釀酒、化學、西語人文有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €2,876–3,661／年",
+   "chips": [
+    "釀酒專業",
+    "小城"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 逐個碩士定價，每學分約 47.94–61.02 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "拉里奧哈大學官網",
+     "https://www.unirioja.es/"
+    ],
+    [
+     "拉里奧哈大學價目",
+     "https://www.unirioja.es/administracion-y-servicios/oficina-de-estudiantes/precios-academicos/"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "unizar",
+   "code": "UNIZAR",
+   "title": "薩拉戈薩",
+   "zh": "薩拉戈薩大學",
+   "enName": "Universidad de Zaragoza",
+   "region": "薩拉戈薩",
+   "badge": "公立",
+   "url": "https://www.unizar.es/",
+   "intro": "歷史悠久的綜合大學，工程、獸醫、物理、法律碩士多，位於馬德里與巴塞羅那之間。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €3,648／年",
+   "chips": [
+    "綜合大學",
+    "交通方便"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 多數碩士每學分 60.80 歐元，60 學分約 3,648 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "薩拉戈薩大學官網",
+     "https://www.unizar.es/"
+    ],
+    [
+     "薩拉戈薩大學碩士價目",
+     "https://academico.unizar.es/sites/academico/files/archivos/gradoymaster/economica/precios_publicos_master_web_2026-27_v.1.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "um",
+   "code": "UM",
+   "title": "穆爾西亞",
+   "zh": "穆爾西亞大學",
+   "enName": "Universidad de Murcia",
+   "region": "穆爾西亞",
+   "badge": "公立",
+   "url": "https://www.um.es/",
+   "intro": "東南部綜合大學，健康科學、法律、教育碩士多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €2,537–3,619／年",
+   "chips": [
+    "健康教育",
+    "綜合大學"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "每學分約 42.29–60.32 歐元，上限為計入兩成附加費的估算。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "穆爾西亞大學官網",
+     "https://www.um.es/"
+    ],
+    [
+     "穆爾西亞大學註冊規定",
+     "https://www.um.es/web/estudios/matricula/normas/2026-2027"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "upct",
+   "code": "UPCT",
+   "title": "卡塔赫納",
+   "zh": "卡塔赫納理工大學",
+   "enName": "Universidad Politécnica de Cartagena",
+   "region": "卡塔赫納",
+   "badge": "公立",
+   "url": "https://www.upct.es/",
+   "intro": "穆爾西亞大區理工大學，船舶、農業、電信、建築工程較多。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €2,537 起／年",
+   "chips": [
+    "理工",
+    "濱海城市"
+   ],
+   "background": "本科學位；理工按專業對口",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "大區價每學分約 42.29 歐元起，60 學分約 2,537 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "卡塔赫納理工大學官網",
+     "https://www.upct.es/"
+    ],
+    [
+     "穆爾西亞大區價目參考",
+     "https://www.um.es/web/estudios/matricula/normas/2026-2027"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uclm",
+   "code": "UCLM",
+   "title": "卡斯蒂利",
+   "zh": "卡斯蒂利亞-拉曼恰大學",
+   "enName": "Universidad de Castilla-La Mancha",
+   "region": "托萊多等",
+   "badge": "公立",
+   "url": "https://www.uclm.es/",
+   "intro": "托萊多、雷阿爾城等多校區，藝術、工程、農業、文化遺產碩士有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €728–1,132／年",
+   "chips": [
+    "低學費",
+    "近馬德里"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 按專業分級，每學分約 12.13–18.87 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "卡斯蒂利亞-拉曼恰大學官網",
+     "https://www.uclm.es/"
+    ],
+    [
+     "卡斯蒂利亞-拉曼恰價目",
+     "https://docm.castillalamancha.es/portaldocm/descargarArchivo.do?ruta=2026/05/27/pdf/2026_3928.pdf&tipo=rutaDocm"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uex",
+   "code": "UEX",
+   "title": "埃斯特雷",
+   "zh": "埃斯特雷馬杜拉大學",
+   "enName": "Universidad de Extremadura",
+   "region": "巴達霍斯等",
+   "badge": "公立",
+   "url": "https://www.unex.es/",
+   "intro": "西部公立大學，農業、教育、獸醫、旅遊碩士較多，生活成本低。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €1,375–2,468／年",
+   "chips": [
+    "農業教育",
+    "生活費低"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 按專業分級，每學分約 22.91–41.13 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "埃斯特雷馬杜拉大學官網",
+     "https://www.unex.es/"
+    ],
+    [
+     "埃斯特雷馬杜拉價目",
+     "https://doe.juntaex.es/pdfs/doe/2026/1380o/26040176.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "uib",
+   "code": "UIB",
+   "title": "巴利阿里",
+   "zh": "巴利阿里群島大學",
+   "enName": "Universitat de les Illes Balears",
+   "region": "馬略卡島",
+   "badge": "公立",
+   "url": "https://www.uib.eu/",
+   "intro": "馬略卡島公立大學，旅遊經濟、物理、海洋研究強。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €1,864–2,341／年",
+   "chips": [
+    "旅遊經濟",
+    "海島"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "加泰語、西語，部分英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 逐個碩士定價，每學分約 31.06–39.01 歐元。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "巴利阿里群島大學官網",
+     "https://www.uib.eu/"
+    ],
+    [
+     "UIB 碩士價目",
+     "https://estudis.uib.cat/estudis-de-master/Estudiar-a-la-UIB/Preus-dels-estudis-de-master/"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "ull",
+   "code": "ULL",
+   "title": "拉拉古納",
+   "zh": "拉拉古納大學",
+   "enName": "Universidad de La Laguna",
+   "region": "特內里費島",
+   "badge": "公立",
+   "url": "https://www.ull.es/",
+   "intro": "加那利群島歷史最久的大學，天體物理、海洋、旅遊研究有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €747–909／年",
+   "chips": [
+    "低學費",
+    "天體物理"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 按專業分級，每學分約 12.45–15.15 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "拉拉古納大學官網",
+     "https://www.ull.es/"
+    ],
+    [
+     "加那利大區價目",
+     "https://sede.gobiernodecanarias.org/boc/boc-a-2022-159-2660.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
+  },
+  {
+   "id": "ulpgc",
+   "code": "ULPGC",
+   "title": "拉斯帕爾",
+   "zh": "拉斯帕爾馬斯大學",
+   "enName": "Universidad de Las Palmas de Gran Canaria",
+   "region": "大加那利島",
+   "badge": "公立",
+   "url": "https://www.ulpgc.es/",
+   "intro": "海洋科學、翻譯、旅遊、獸醫碩士有特色。",
+   "subject": "public",
+   "fund": "other",
+   "status": "all",
+   "fee": "約 €747–909／年",
+   "chips": [
+    "低學費",
+    "海洋旅遊"
+   ],
+   "background": "本科學位；按專業審核",
+   "language": "西語為主，部分課程英授",
+   "deadline": "分批錄取，按學校公告",
+   "details": [
+    [
+     "學費計法",
+     "2026/27 按專業分級，每學分約 12.45–15.15 歐元。非歐盟附加費以學校公布為準。"
+    ],
+    [
+     "入學條件",
+     "須持有可在頒授國入讀碩士的本科學位。西語授課專業一般要西語 B2，實際以專業要求為準。"
+    ],
+    [
+     "代辦範圍",
+     "OTC 先核對專業、語言及學歷文件，再代填申請表及遞交。每所院校 50 英鎊，學校報名費及學費另付。"
+    ]
+   ],
+   "sources": [
+    [
+     "拉斯帕爾馬斯大學官網",
+     "https://www.ulpgc.es/"
+    ],
+    [
+     "加那利大區價目",
+     "https://sede.gobiernodecanarias.org/boc/boc-a-2022-159-2660.pdf"
+    ]
+   ],
+   "checked": "2026-12-22",
+   "gen": true
   }
  ],
  "guide": [
@@ -2144,7 +3885,7 @@
    "id": "budget",
    "tab": "fund",
    "title": "學費預算",
-   "desc": "<table><thead><tr><th>地區／學校</th><th>非歐盟碩士學分價（首次）</th><th>60 學分約</th></tr></thead><tbody><tr><td>馬德里 UCM</td><td>84.07 歐元</td><td>5,044 歐元</td></tr><tr><td>巴塞羅那 UB（中國籍）</td><td>19.37 歐元</td><td>1,162 歐元</td></tr><tr><td>巴塞羅那 UB（其他非歐盟）</td><td>82 歐元起</td><td>4,920 歐元起</td></tr><tr><td>UPC（2025-26 預估）</td><td>45 歐元</td><td>2,700 歐元</td></tr><tr><td>安達盧西亞（2026/27 非執業資格類）</td><td>13.68 歐元</td><td>820.80 歐元</td></tr></tbody></table><p><a href=\"/zh/services/affordable-small-country-masters/#andalusia-tuition\">試算安達盧西亞一年費用</a>。表內只計學分費，另有註冊雜費；私立學校自定學費。生活費證明另按每月 600 歐元（100% IPREM）計。核對：2026-11-29；UB 為 2026-12-22。</p>"
+   "desc": "<table><thead><tr><th>地區／學校</th><th>非歐盟碩士學分價（首次）</th><th>60 學分約</th></tr></thead><tbody><tr><td>馬德里 UCM</td><td>84.07 歐元</td><td>5,044 歐元</td></tr><tr><td>巴塞羅那 UB（中國籍）</td><td>19.37 歐元</td><td>1,162 歐元</td></tr><tr><td>巴塞羅那 UB（其他非歐盟）</td><td>82 歐元起</td><td>4,920 歐元起</td></tr><tr><td>UPC（2026/27 預估，連雜費）</td><td>45 歐元</td><td>3,200 歐元</td></tr><tr><td>安達盧西亞（2026/27 非執業資格類）</td><td>13.68 歐元</td><td>820.80 歐元</td></tr></tbody></table><p><a href=\"/zh/services/affordable-small-country-masters/#andalusia-tuition\">試算安達盧西亞一年費用</a>。表內只計學分費，另有註冊雜費；私立學校自定學費。生活費證明另按每月 600 歐元（100% IPREM）計。核對：2026-11-29；UB 為 2026-12-22。</p>"
   },
   {
    "id": "bachelor-entry",
@@ -2171,5 +3912,6 @@
    "desc": "<p>OTC 提供西班牙選校定位、官方碩士核對、申請文書、簽證材料清單，以及海外無犯罪證明、學歷海牙認證和西語翻譯的協調。申請代辦費每所院校 £50，本科、預科及碩士同價，可付等值貨幣。申請幾所，付款頁數量就選幾，並填上院校及課程。已核實合作院校免代辦費，付款前可先查詢。學校報名費、語言考試、學歷認證、翻譯公證、簽證及學費另付。</p><p><a href=\"https://buy.stripe.com/5kQdR9dIO5xigwB4mg2cg0h?client_reference_id=es-fee\" target=\"_blank\" rel=\"noopener\">代辦付款 £50 ↗</a>（付款前請先下載閱讀<a href=\"/downloads/otc-confidentiality-undertaking.pdf\" download>《資料保密承諾》</a>，填妥簽名後回傳）</p><p><a href=\"/zh/services/\">查看服務</a> · <a href=\"mailto:office@overseasuk.com\">office@overseasuk.com</a></p>"
   }
  ],
- "andalusiaIntro": "<p class=\"em-tip\" id=\"andalusia\"><strong>安達盧西亞一年制公立碩士</strong> 2026/27 非執業資格類首次註冊 60 學分共 €820.80。按 €1 兌人民幣 8 元計，科爾多瓦一年學費與生活費約 7.38–8.34 萬元，格拉納達約 8.34 萬元，雜費另計。<a href=\"/zh/services/affordable-small-country-masters/#andalusia-tuition\">試算全年預算及查看 2027 年申請日期</a></p>"
+ "andalusiaIntro": "<p class=\"em-tip\" id=\"andalusia\"><strong>安達盧西亞一年制公立碩士</strong> 2026/27 非執業資格類首次註冊 60 學分共 €820.80。按 €1 兌人民幣 8 元計，科爾多瓦一年學費與生活費約 7.38–8.34 萬元，格拉納達約 8.34 萬元，雜費另計。<a href=\"/zh/services/affordable-small-country-masters/#andalusia-tuition\">試算全年預算及查看 2027 年申請日期</a></p>",
+ "schoolCount": 52
 }
