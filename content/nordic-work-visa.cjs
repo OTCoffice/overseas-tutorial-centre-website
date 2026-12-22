@@ -14,7 +14,7 @@ module.exports = () => {
   const dir = renderCardDirectory({
     title: '北歐簽證', subtitle: '先看五國比較，再按國家查學簽、打工、求職、工作及永居條件。',
     searchPlaceholder: '搜尋 打工、永居、芬蘭', groupTitle: '北歐簽證',
-    tabs, tipLabel: '先說清楚', tip: '學士、碩士課程適用；語言班、文憑課程及交換生規定不同。簽證代辦每國每項 £50，官方申請費另付；是否批准由移民局決定。',
+    tabs, tipLabel: '先說清楚', tip: '學士、碩士課程適用；語言班、文憑課程及交換生規定不同。每國每項代辦費：學簽、求職 £50；工簽、永居 £500，只包前期準備，後續律師費另計。官方申請費另付；是否批准由移民局決定。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
