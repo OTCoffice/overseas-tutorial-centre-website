@@ -471,7 +471,8 @@
         },
         "group": "west-europe"
       },
-      {
+      {"tab": "eu", "id": "nordic-work-visa", "region": "北歐", "badge": "學生工作", "title": "北歐簽證", "chips": ["在學打工", "畢業求職", "工作居留"], "desc": "瑞典、丹麥、挪威、芬蘭、冰島：學期中打工時數、畢業求職期限、工作薪資門檻及永居年期。", "primary": {"label": "官方說明", "href": "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html"}, "secondary": {"label": "查看專頁", "href": "/zh/services/nordic-work-visa/"}, "group": "nordic"},
+    {
         "tab": "eu",
         "region": "奧地利",
         "badge": "打分制",
@@ -1064,7 +1065,8 @@
         "heroNote": "英國學簽、工簽、愛爾蘭護工",
         "anchor": "sec-west-europe"
       },
-      {
+      {"id": "nordic", "label": "北歐", "desc": "瑞典・丹麥・挪威・芬蘭・冰島：打工時數、求職期及工作居留", "heroNote": "五國學生打工與畢業求職", "anchor": "sec-nordic"},
+    {
         "id": "central-europe",
         "label": "中歐",
         "desc": "德國・奧地利・波蘭：打分制、自僱、雙元培訓與居留",

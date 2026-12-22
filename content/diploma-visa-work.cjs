@@ -130,33 +130,34 @@ c('it','west-europe','意大利','Italy','求職最長 1 年','每週最多 20 �
  ['畢業後','取得意大利學士、碩士等學位後，可把學習居留轉為待業居留（attesa occupazione），最長 1 年，不可續期。找到合適工作後可轉工作居留。']],
  [['歐盟移民網 意大利學生',EU+'student-italy_en'],['羅馬大學 學習居留','https://www.uniroma1.it/en/pagina/residence-permit-study-purposes']],
  [[N+'italy/','義大利留學'],[S+'italy-masters/','意大利碩士'],[S+'italy-visa/','義大利簽證'],[A+'italy/','義大利移民政策']]),
-c('se','nordic','瑞典','Sweden','可申求職居留','學期中每週最多 15 小時，6 至 8 月不限','完成高等教育後，可申請求職或創業居留','2026 年 6 月 11 日起獲批的居留才適用 15 小時上限',[
+c('se','nordic','瑞典','Sweden','求職最長 1 年','學期中每週最多 15 小時，6 至 8 月不限','完成至少兩個學期的課程，可申請最長 1 年求職居留','2026 年 6 月 11 日起獲批的居留才適用 15 小時上限',[
  ['在學打工','2026 年 6 月 11 日或之後獲批學生居留的學士、碩士生，學期中每週最多工作 15 小時。課程內實習，以及在就讀院校從事研究、行政等工作，另有豁免。超時可能被撤銷居留。'],
  ['學業進度','首年須完成至少 37.5 學分，才符合續期的進度要求。'],
- ['畢業後','須在學生居留到期前申請求職或創業居留，期限按瑞典移民局當期規定及核發結果。']],
- [['瑞典移民局 2026 年新規定','https://www.migrationsverket.se/en/news/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html'],['瑞典移民局 高等教育續期','https://www.migrationsverket.se/en/you-want-to-extend/study/first--or-second-cycle-studies.html']],
- [[N+'nordic/','北歐留學'],[S+'europe-mobility-pathways/','歐洲36國移居與居留路線']]),
+ ['畢業後','修畢至少兩個學期的課程並全部及格者，可在學生居留到期前申請求職或創業居留，學士、碩士畢業生最長 1 年。']],
+ [['瑞典移民局 2026 年新規定','https://www.migrationsverket.se/en/news/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html'],['瑞典移民局 畢業求職','https://www.migrationsverket.se/en/you-want-to-extend/study/look-for-work-after-completing-your-studies-in-sweden.html'],['瑞典移民局 高等教育續期','https://www.migrationsverket.se/en/you-want-to-extend/study/higher-education.html']],
+ [[S+'nordic-work-visa/','北歐簽證'],[N+'nordic/','北歐留學'],[S+'europe-mobility-pathways/','歐洲36國移居與居留路線']]),
 c('dk','nordic','丹麥','Denmark','求職一般 1 年','每月最多 90 小時，6 至 8 月可全職','2026 年 10 月 1 日起申請學生居留者，畢業求職期一般 1 年','只限國家認可的學位課程；非認可課程沒有打工許可',[
  ['在學打工','國家認可高等教育課程的學生，每月可工作 90 小時，6、7、8 月可全職。2025 年 5 月 2 日起申請非國家認可課程者，不獲工作許可。'],
- ['畢業後','2026 年 10 月 1 日前申請學生居留的學士、專業學士及碩士畢業生，一般有 3 年求職期；當日或之後申請者一般為 1 年。求職期仍受 90 小時限制，可另申請無限制工作許可。']],
+ ['畢業後','2026 年 10 月 1 日前申請學生居留的學士、專業學士及碩士畢業生，一般有 3 年求職期；當日或之後申請者一般為 1 年。求職期仍受 90 小時限制，可另申請無限制工作許可。'],
+ ['家屬','2026 年 10 月 1 日或之後申請學生居留的學士、碩士生，配偶及子女一般不再獲發隨行居留。']],
  [['丹麥移民局 學生工作許可','https://www.nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Work-permits-for-students-in-higher-educational-programmes'],['丹麥移民局 畢業求職','https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Study---job-seeking/Study---3-years-job-seeking']],
- [[N+'nordic/','北歐留學'],[S+'europe-mobility-pathways/','歐洲36國移居與居留路線']]),
+ [[S+'nordic-work-visa/','北歐簽證'],[N+'nordic/','北歐留學'],[S+'europe-mobility-pathways/','歐洲36國移居與居留路線']]),
 c('no','nordic','挪威','Norway','求職最長 1 年','學期中每週最多 20 小時，假期可全職','在挪威畢業後，可申請最長 1 年求職居留','求職居留的資金要求較高，須在學生居留到期前申請',[
  ['在學打工','學生居留已包括兼職許可，每週最多 20 小時，遙距工作也計算在內，假期可全職。不可自僱或經營公司。'],
  ['畢業後','在挪威完成學業、並以技術人員身份求職者，可申請最長 1 年居留，期間可全職或兼職，非技術工作也可以做。另須證明有足夠資金。'],
  ['居留計算','學生居留的時間不計入永久居留年期。']],
  [['挪威移民局 求職居留','https://www.udi.no/en/want-to-apply/work-immigration/job-seekers/?c=chn'],['挪威移民局 學生能否工作','https://udi.no/en/received-an-answer/student-permit/your-application-for-a-study-permit-has-been-granted/can-i-work']],
- [[N+'nordic/','北歐留學'],[S+'europe-mobility-pathways/','歐洲36國移居與居留路線']]),
+ [[S+'nordic-work-visa/','北歐簽證'],[N+'nordic/','北歐留學'],[S+'europe-mobility-pathways/','歐洲36國移居與居留路線']]),
 c('fi','nordic','芬蘭','Finland','求職最長 2 年','全年平均每週最多 30 小時','取得芬蘭學位後 5 年內，可申請最長 2 年求職居留','工時按全年平均計，暑假可多做，全年上限 1,560 小時',[
  ['在學打工','可從事任何行業的受薪工作，按全年平均每週不超過 30 小時，即全年合計 1,560 小時。學位課程內的實習和論文工作不計。'],
  ['畢業後','求職或創業居留最長 2 年，畢業後 5 年內可申請，離開芬蘭後也可提出。期間工作不受行業限制。']],
  [['芬蘭移民局 學習與求職','https://migri.fi/en/information-bank/studies'],['芬蘭移民局 學生工作','https://migri.fi/en/studying-in-finland']],
- [['/zh/study-in-finland/','芬蘭留學'],[N+'nordic/','北歐留學']]),
+ [[S+'nordic-work-visa/','北歐簽證'],['/zh/study-in-finland/','芬蘭留學'],[N+'nordic/','北歐留學']]),
 c('is','nordic','冰島','Iceland','求職 18 個月','最多全職的 60%，即每週 22.5 小時，假期可增加','學士或以上畢業，可續留最長 18 個月求職','2026 年 7 月起由 3 年縮短為 18 個月',[
  ['在學打工','2026 年 6 月修例後，學生居留持有人無須另辦工作許可。學期中合計不得超過全職的 60%，學校假期可超過此限。'],
  ['畢業後','在冰島大學取得學士、碩士或博士學位者，可續留最長 18 個月，按所學專業求職。']],
  [['冰島移民局 2026 年新規定','https://island.is/en/o/directorate-of-immigration/news/new-residence-and-work-permit-rules-take-effect'],['冰島移民局 學生權利','https://island.is/en/residence-permit-students/residence-rights']],
- [[N+'iceland/','冰島留學'],[N+'nordic/','北歐留學']]),
+ [[S+'nordic-work-visa/','北歐簽證'],[N+'iceland/','冰島留學'],[N+'nordic/','北歐留學']]),
 c('pl','central-europe','波蘭','Poland','求職 9 個月','合資格院校的全日制學生，可免工作許可','畢業後可另行申請 9 個月求職居留','免許可只限已獲批准或獲豁免的院校，非全日制不適用',[
  ['在學打工','有合法居留的全日制學生可免工作許可，但院校須已獲內政部批准，或依法無須批准。按舊規則收生的過渡期已於 2026 年 6 月 30 日結束，報名前請校方書面確認。'],
  ['畢業後','波蘭高校畢業生可申請求職或創業臨時居留，為期 9 個月。全日制畢業生符合條件，工作亦可免許可。']],

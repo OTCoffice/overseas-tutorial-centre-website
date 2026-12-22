@@ -184,6 +184,7 @@ const groups=[
       ["義大利簽證","/zh/services/italy-visa/","台灣申請人實習、學生 D 簽：邀請函、住宿證明、保險與預約時段。"],
       ["日本簽證","/zh/services/japan-visa/","在日更新、變更、家屬、經管、永住歸化；申請取次行政書士與 2026 新規費。"],
       ["轉技人國","/zh/services/japan-gijinkoku-change/","日本留學轉技人國：審查天數、特例期間、文件與手數料。"],
+      ["北歐簽證","/zh/services/nordic-work-visa/","瑞典、丹麥、挪威、芬蘭、冰島：在學打工時數、畢業求職期限、工作薪資門檻及永居年期。"],
       ["求職簽證","/zh/services/graduate-job-search-visas/","英國 HPI、荷蘭求職年與日本 J-Find：學歷資格、期限及申請準備。"],
       ["獅城工簽","/zh/services/singapore-work-pass-support/","EP、S Pass、雇主條件、薪資門檻及申請流程。"],
       ["第二護照","/zh/services/caribbean-citizenship/","安提瓜和巴布達、多米尼克、格林納達官方方案與申請協調。"]
