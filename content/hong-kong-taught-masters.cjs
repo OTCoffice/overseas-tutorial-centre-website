@@ -35,7 +35,7 @@ module.exports = () => renderProgrammePage(a, {
       topic('media-digital', '傳播與新媒體', '想研究社群平台或內容製作，可用一份作品或研究報告，分析不同平台如何影響觀眾參與。', 'cityu-cnm', '城大傳播與新媒體'),
     ]],
     ['學科規劃', 'gba-cs', '計算機', '大灣區就業與港新碩士比較', a.programmes.filter(p => p.subject === 'gba-cs').map(p => p.id), 'section-gba-cs'],
-    ['學科規劃', 'electronics', '電子資訊', '本科就業或讀港碩，先查目標職位是否必須有碩士學位，再比較課程和留位費。', a.programmes.filter(p => p.subject === 'electronics').map(p => p.id), 'section-electronics'],
+    ['學科規劃', 'electronics', '電子資訊', '本科就業或讀港碩，先看目標職位的學歷要求。薪資與回本試算見中大電子工程「詳情」。', a.programmes.filter(p => p.subject === 'electronics').map(p => p.id), 'section-electronics'],
     ['學科規劃', 'ai', '人工智能', '本科背景、學費與截止日', a.programmes.filter(p => p.subject === 'ai').map(p => p.id), 'section-ai'],
     ['學科規劃', 'law', '法律課程', '跨科與進階法律研習', [
       topic('law-conversion', '跨科讀法律', '非法學背景可比較各校法律博士（JD）的入學條件、修業年期和後續專業訓練。以執業為目標時，應另查專業資格要求。', 'hku-jd', '港大法律博士'),
