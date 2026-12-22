@@ -742,28 +742,27 @@
  ],
  "/zh/services/ai-writing-integrity": [
   {
-   "tab": "偵測原理",
-   "label": "低分區",
-   "value": "1%–19%",
-   "note": "只顯示星號，不給百分比"
+   "href": "#poster-similarity",
+   "value": "實驗海報",
+   "note": "共用資料與個人分析"
   },
   {
-   "tab": "學校政策",
-   "label": "羅素集團",
-   "value": "24 所",
-   "note": "2023 年共同發佈 AI 五項原則"
+   "tab": "偵測原理",
+   "value": "報告解讀",
+   "note": "相似度與 AI 分數",
+   "count": "6 項"
   },
   {
    "tab": "保留證據",
-   "label": "寫作證據",
-   "value": "版本紀錄",
-   "note": "Google Docs／Word 自動保存"
+   "value": "保留證據",
+   "note": "草稿與版本紀錄",
+   "count": "4 項"
   },
   {
    "tab": "被標記時",
-   "label": "收到通知",
-   "value": "先別刪檔",
-   "note": "保留草稿、版本及電郵"
+   "value": "面談準備",
+   "note": "通知與說明",
+   "count": "4 項"
   }
  ],
  "/zh/services/art-study-residency": [

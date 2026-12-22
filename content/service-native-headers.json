@@ -1529,12 +1529,13 @@
     "file": "zh/services/new-zealand-schools/index.html"
   },
   "/zh/services/ai-writing-integrity/": {
-    "title": "AI 率與寫作輔導",
-    "image": "/assets/social/ai-writing-integrity-share-20261130.png",
-    "version": "v=20261130-us-style",
+    "title": "Turnitin 查重與 AI 寫作輔導",
+    "image": "/assets/social/ai-writing-integrity-share-20261222.png",
+    "version": "v=20261222",
     "width": 1200,
     "height": 600,
-    "file": "zh/services/ai-writing-integrity/index.html"
+    "file": "zh/services/ai-writing-integrity/index.html",
+    "previousImage": "/assets/social/ai-writing-integrity-share-20261130.png"
   },
   "/zh/services/germany-dual-goettingen/": {
     "title": "德國雙元制｜哥廷根及下薩克森州",

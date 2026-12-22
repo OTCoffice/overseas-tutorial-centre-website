@@ -6,7 +6,7 @@ const jobs = careers + 'jobs/';
 const learningRows = [
   ["tuition","學術輔導",[
     ["國際課程","/zh/teaching/","查看國際課程、學習安排與課程費用。"],
-    ["AI率輔導","/zh/services/ai-writing-integrity/","Turnitin AI 偵測、Grammarly 使用界線、保留寫作證據及真人改稿輔導。"],
+    ["查重與AI","/zh/services/ai-writing-integrity/","Turnitin 相似度、實驗海報與共用資料、AI 偵測、Grammarly 使用界線及面談準備。"],
     ["掛科申訴","/zh/services/academic-appeal-support/","校規與期限、申訴材料、事實陳述及學籍通知支援。"],
     ["IGCSE 五科備考與升學","/zh/services/igcse-study-plan/","Cambridge 和 Pearson 歷屆試題、可列印的五科溫習表、Pre-A Level 升班條件與 OTHM 商科文憑升大一。"],
     ["高三英語家教備課","/zh/services/gaokao-english/","用一段課文教學生找主語和謂語。附高三英語家教 60 分鐘教案、錯題分析、短文練習和答案。"],

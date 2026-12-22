@@ -1,8 +1,8 @@
 {
  "slug": "ai-writing-integrity",
- "name": "AI 率與寫作輔導",
- "sub": "Turnitin AI 偵測・Grammarly 界線・學校政策・保留寫作證據",
- "summary": "怕 essay 被查 AI 率？真人導師改稿輔導；整理 Turnitin AI 偵測怎樣計分和誤判、Grammarly 哪些功能可用、各校政策、怎樣保留寫作證據，以及被標記後的處理步驟；另有英語寫作輔導與面談準備。",
+ "name": "Turnitin 查重與 AI 寫作輔導",
+ "sub": "文字相似度・AI 偵測・學術誠信",
+ "summary": "查看 Turnitin 配對段落、核對共用數據的範圍，了解 Grammarly 使用規定、寫作紀錄和面談準備。",
  "audience": "海外大學及中學生，特別是英語非母語、擔心 essay 被 AI 偵測誤判的學生。",
  "items": [
   [
@@ -38,15 +38,33 @@
   ]
  ],
  "path": "/zh/services/ai-writing-integrity/",
- "titleZh": "AI 率與寫作輔導｜Turnitin AI 偵測、Grammarly 使用界線與學術誠信｜海外督導 OTC",
- "shareImageZh": "/assets/social/ai-writing-integrity-share-20261130.png",
- "socialImageVersion": "v=20261130-us-style",
+ "titleZh": "Turnitin 查重與 AI 寫作輔導｜相似度報告與學術誠信｜海外督導 OTC",
+ "shareImageZh": "/assets/social/ai-writing-integrity-share-20261222.png",
+ "socialImageVersion": "v=20261222",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-11-30",
+ "updated": "2026-12-22",
  "socialImageSource": "share-only",
- "intro": "Turnitin 的 AI 分數和抄襲相似度是兩回事，官方也說 AI 偵測會誤判、不能單憑分數處分學生。本頁整理偵測怎樣計分、Grammarly 哪些功能多數學校容許、各校政策差異（含港大、中大、理大、浸大），以及最重要的一步：保留寫作過程。按頁籤篩選或搜尋關鍵字；有「詳情」的卡附官方內容中文摘要。OTC 提供真人導師改稿輔導（指出問題、由學生自己改寫）及被標記後的證據整理；不代寫、不代改、不保證分數。核對日期 2026-11-30；香港院校 2026-12-10。",
+ "intro": "查重報告列出相似文字，AI 寫作報告則標示模型判斷的文字。兩份報告分開閱讀，具體要求以課程規定為準。",
  "cards": [
+  [
+   "偵測原理",
+   "文字相似度",
+   "Turnitin",
+   "<p>查重報告中，學生作業、網頁和出版物可能配對到同一段文字。先看最長的連續配對。</p><p><a href=\"#poster-similarity\">實驗海報（poster）與共用數據 ↑</a></p>",
+   {
+    "id": "similarity-report",
+    "chips": [
+     "查重",
+     "共用資料"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://guides.turnitin.com/hc/en-us/articles/30873604490381-Viewing-multiple-sources-matched-to-the-same-text-in-the-new-Similarity-Report"
+    },
+    "more": "<p>在新版報告的來源卡片，展開「View other sources」可查看與同一段文字重疊的其他來源。相同文字有多個相等配對時，系統會優先列出已提交的學生作品。因此，來源排序本身不能說明文字出自哪一位同學。</p><p>打開作業要求，核對共同模板和個人分析的界線。若看不到報告，可請任課老師指出需要說明的段落。</p><p class=\"cd-source\">中文摘要依據 Turnitin 來源說明及<a href=\"https://my.london.ac.uk/documents/10197/1112351138/Understanding%2Byour%2BTurnitin%2Breport.pdf/6921e5f5-4b6d-bbca-737d-26811986a31a?t=1705100624147\" target=\"_blank\" rel=\"noopener\">倫敦大學學生指引</a>，核對於 2026 年 12 月 22 日。</p>"
+   }
+  ],
   [
    "偵測原理",
    "AI 分數",
@@ -591,5 +609,45 @@
    }
   ]
  ],
- "summaryZh": "怕 essay 被查 AI 率？真人導師改稿輔導；整理 Turnitin AI 偵測怎樣計分和誤判、Grammarly 哪些功能可用、各校政策、怎樣保留寫作證據，以及被標記後的處理步驟；另有英語寫作輔導與面談準備。"
+ "summaryZh": "Turnitin 查重報告怎麼看？以英國實驗海報（poster）為例，分辨共用數據和獨立分析，附 AI 偵測、Grammarly 使用界線及學術誠信面談準備。",
+ "poster": {
+  "heading": "英國實驗海報的 Turnitin 相似度",
+  "lead": "看到同學因相同分數被約談，先打開自己的報告，看看哪些文字被標出來。相似度只反映文字配對，單憑百分比無法判定抄襲，也無法預測學校是否會約談。",
+  "points": [
+   [
+    "先看配對的文字",
+    "同一段文字可能同時出現在講義和多份學生作業中。即使報告先列出「學生作業」，也不能據此判斷誰用了誰的文字。各來源可能重疊，不能從總分直接扣掉某個來源的百分比。"
+   ],
+   [
+    "對照作業要求",
+    "若全班按要求使用同一份數據，算出相同平均值並不意外。再看圖說和討論段落。例如，圖上數值相同，跟兩人用整段相同的話解釋異常值，情況就有分別。按作業說明核對哪些資料可共用、哪些圖表和分析須獨立完成，以及如何標明來源。"
+   ],
+   [
+    "已提交後可做甚麼",
+    "保留作業說明、原始數據、計算表、作圖檔和海報的歷史版本。挑一張圖，試著從原始數據講到結論，說清楚共用到哪一步、自己做了甚麼。若收到通知，先看學校對哪段有疑問及回覆期限，再向本校學生會查詢面談支援。"
+   ]
+  ],
+  "sources": [
+   [
+    "Turnitin 學生指南",
+    "https://guides.turnitin.com/hc/en-us/articles/23713493434253-Understanding-the-similarity-score-for-students"
+   ],
+   [
+    "多個來源重疊",
+    "https://guides.turnitin.com/hc/en-us/articles/30873604490381-Viewing-multiple-sources-matched-to-the-same-text-in-the-new-Similarity-Report"
+   ],
+   [
+    "倫敦大學查重說明",
+    "https://my.london.ac.uk/documents/10197/1112351138/Understanding%2Byour%2BTurnitin%2Breport.pdf/6921e5f5-4b6d-bbca-737d-26811986a31a?t=1705100624147"
+   ],
+   [
+    "薩塞克斯大學實驗報告指引",
+    "https://www.sussex.ac.uk/ei/internal/forstudents/engineeringdesign/studyguides/labwriting"
+   ],
+   [
+    "謝菲爾德大學學生會面談準備",
+    "https://su.sheffield.ac.uk/advice-and-support/academic/discipline-and-misconduct/preparing-for-a-disciplinary-meeting"
+   ]
+  ]
+ }
 }
