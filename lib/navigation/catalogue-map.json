@@ -63,9 +63,10 @@
   "label": "中小學留學",
   "groups": [
    [
-    "公校聯盟",
+    "按學校類型選校",
     [
-     "/zh/public-school-alliance/"
+     "/zh/public-school-alliance/",
+     "/zh/private-school-alliance/"
     ]
    ],
    [
@@ -148,18 +149,16 @@
     ]
    ],
    [
-    "北美選校與陪讀",
+    "加拿大選校",
     [
      "/zh/countries/canada/schools/",
      "/zh/services/canada-school-application/",
-     "/zh/private-school-alliance/canada/",
-     "/zh/services/us-k12-accompany/"
+     "/zh/private-school-alliance/canada/"
     ]
    ],
    [
-    "澳紐選校與陪讀",
+    "紐西蘭中學",
     [
-     "/zh/services/australia-family-study/",
      "/zh/services/new-zealand-schools/"
     ]
    ],
@@ -1040,6 +1039,14 @@
      "/zh/services/australia-student-visa-funds/",
      "/zh/services/japan-coe/",
      "/zh/services/italy-visa/"
+    ]
+   ],
+   [
+    "家長陪讀",
+    [
+     "/zh/immigration-alliance/uk/#parent-of-child-student",
+     "/zh/services/us-k12-accompany/",
+     "/zh/services/australia-family-study/"
     ]
    ],
    [

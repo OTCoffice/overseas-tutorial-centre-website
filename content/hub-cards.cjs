@@ -9,9 +9,10 @@ const btn = l => l && { label: /→|↗/.test(l.label) ? l.label : l.label + ' �
 function categoryDirectory(cat, link) {
   const [id, label, desc, rows] = cat;
   const cards = [];
-  rows.forEach(([key, heading, items]) => items.forEach(([name, url, detail], k) => cards.push({
+  rows.forEach(([key, heading, items]) => items.forEach(([name, url, detail, options = {}], k) => cards.push({
     tab: key, region: heading, badge: url.startsWith('/services/') ? '自動翻譯' : '', title: name,
-    desc: (k ? '' : anchor([key])) + detail, primary: { label: '查看服務 →', href: link(url) },
+    desc: (k ? '' : anchor([key])) + detail, more: options.more, keywords: options.keywords,
+    primary: { label: options.action || '查看服務 →', href: link(url) },
   })));
   return renderCardDirectory({ title: label, subtitle: desc, searchPlaceholder: '搜尋服務（如 簽證／作品集／實習）',
     tabs: rows.map(([key, heading]) => ({ id: key, label: heading })), groupTitle: '全部服務', cards }).replace('id="directory"', `id="directory" data-category="${id}"`);

@@ -104,3 +104,17 @@ html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups .otc-group{
     white-space:nowrap!important;min-width:0!important;width:max-content!important;max-width:100%!important
   }
 }
+
+/* Two school types share a row. Other study sections keep three columns. */
+@media (min-width:901px) {
+  html:root body .cd[data-category="study"] .cd-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+  html:root body .cd[data-category="study"] .cd-grid>.cd-card{grid-column:span 2}
+  html:root body .cd[data-category="study"] .cd-grid>.cd-card[data-sec="school-admissions"]{grid-column:span 3}
+}
+html:root body .cd[data-category="study"] .cd-card[data-sec="school-admissions"]>.cd-top{display:none}
+html:root body .cd[data-category="study"] .cd-card[data-sec="school-admissions"] .cd-desc{height:auto!important;min-height:0!important}
+html:root body .cd[data-category="study"] .cd-card[data-sec="school-admissions"] + [data-sec="school-admissions"]{border-top-color:#39776d}
+html:root body .cdx-b .school-destinations{display:grid;grid-template-columns:repeat(auto-fit,minmax(6em,1fr));gap:7px}
+html:root body .cdx-b .school-destinations a{padding:7px 4px;text-align:center;color:#193653;background:#f3f6fa;border:1px solid #cbd7e1;border-radius:5px;text-decoration:none}
+html:root body .cdx-b .school-destinations a:is(:hover,:focus-visible){background:#e3eef3;text-decoration:underline}
+html:root body .cd-sec:is(#school-admissions,#parent-visa){scroll-margin-top:100px}

@@ -74,3 +74,41 @@ test('Production rendering does not duplicate links, groups, or styles',()=>{
   normalize(staging);
   assert.equal(digest(),first);
 });
+
+test('School types, destinations and parent visas stay at separate levels',()=>{
+  const study='/zh/services/categories/study/', visa='/zh/services/categories/visa/';
+  const pub='/zh/public-school-alliance/', priv='/zh/private-school-alliance/';
+  const nz='/zh/services/new-zealand-schools/';
+  const entries=(url,tab)=>Array.from(page(url).matchAll(/<article class="cd-card" data-tab="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g))
+    .filter(m=>m[1]===tab).map(m=>m[2]);
+  const links=cards=>cards.map(c=>c.match(/<a class="cd-p" href="([^"]+)"/)[1]);
+  const schools=entries(study,'school-admissions');
+  assert.deepEqual(links(schools),[pub,priv]);
+  for (const path of [nz,'/zh/services/uk-affordable-private-school/','/zh/services/uk-affordable-state-school/']){
+    assert.ok(!page(study).includes('href="'+path+'"'),path);
+    assert.ok(page('/zh/site-directory/').includes('href="'+path+'"'),path);
+  }
+  for(const [index,base] of [pub,priv].entries()){
+    const countries=attrs(schools[index].match(/<nav class="school-destinations"[^>]*>(.*?)<\/nav>/)[1],'href');
+    assert.ok(countries.size>0);
+    for(const path of countries){
+      assert.ok(path.startsWith(base) && page(base).includes('href="'+path+'"'),path);
+      assert.ok(fs.existsSync(name(staging,path)),path);
+    }
+    assert.ok(page(base).includes('href="'+study+'#school-admissions"'));
+    const target=nz+'#topic-'+(index?'2':'0');
+    assert.ok(page(base+'new-zealand/').includes('href="'+target+'"'));
+    assert.ok(attrs(page(nz),'id').has(target.split('#')[1]));
+  }
+  assert.ok(page(priv+'united-kingdom/').includes('href="/zh/services/uk-affordable-private-school/"'));
+  assert.ok(page(pub+'uk/').includes('href="/zh/services/uk-affordable-state-school/"'));
+  const parents=links(entries(visa,'parent-visa'));
+  assert.deepEqual(parents,['/zh/immigration-alliance/uk/#parent-of-child-student','/zh/services/us-k12-accompany/','/zh/services/australia-family-study/']);
+  for(const url of parents){
+    assert.ok(!page(study).includes('href="'+url+'"'));
+    assert.ok(page('/zh/site-directory/').includes('href="'+url+'"'));
+    const [target,id]=url.split('#');
+    if(id)assert.ok(attrs(page(target),'id').has(id));
+    else assert.ok(page(target).includes('href="'+visa+'#parent-visa"'));
+  }
+});

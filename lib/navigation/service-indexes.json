@@ -3,12 +3,8 @@
   "school-admissions": {
    "label": "中小學",
    "urls": [
-    "/zh/private-school-alliance/",
-    "/zh/services/new-zealand-schools/",
     "/zh/public-school-alliance/",
-    "/zh/services/uk-affordable-private-school/",
-    "/zh/services/uk-affordable-state-school/",
-    "/zh/services/us-k12-accompany/"
+    "/zh/private-school-alliance/"
    ]
   },
   "university-admissions": {
@@ -241,13 +237,20 @@
    ]
   },
   "study-visa": {
-   "label": "留學與陪讀",
+   "label": "留學簽證",
    "urls": [
     "/zh/services/uk-student-visa/",
-    "/zh/services/australia-family-study/",
     "/zh/services/australia-student-visa-funds/",
     "/zh/services/japan-coe/",
     "/zh/services/italy-visa/"
+   ]
+  },
+  "parent-visa": {
+   "label": "家長陪讀",
+   "urls": [
+    "/zh/immigration-alliance/uk/#parent-of-child-student",
+    "/zh/services/us-k12-accompany/",
+    "/zh/services/australia-family-study/"
    ]
   },
   "work-visa": {

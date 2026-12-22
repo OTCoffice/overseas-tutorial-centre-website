@@ -60,7 +60,8 @@
       "<div class=\"cd\" id=\"directory\">": "<div class=\"cd\" id=\"mobility-routes\">"
     },
     "/zh/services/new-zealand-schools/": {
-      "<a class=\"cd-s\" href=\"p\">&lt;</a>": ""
+      "<a class=\"cd-s\" href=\"p\">&lt;</a>": "",
+      "<a href=\"/zh/services/\">服務總覽</a> / 紐西蘭中學": "<a href=\"/zh/countries/\">留學國家</a> / <a href=\"/zh/services/new-zealand-study/\">紐西蘭留學</a> / 紐西蘭中學"
     },
     "/zh/services/art-portfolio-coaching/": {
       "<article class=\"cd-card\" data-tab=\"八大門類\">\n<div class=\"cd-top ap-head\"><span class=\"ap-uni\">平面與視覺傳達": "<article id=\"graphic-design\" class=\"cd-card\" data-tab=\"八大門類\">\n<div class=\"cd-top ap-head\"><span class=\"ap-uni\">平面與視覺傳達"
@@ -70,6 +71,21 @@
       "<span>Entry Desk</span>": "<span id=\"collaboration\">Entry Desk</span>",
       "<a href=\"https://www.overseasuk.com/HealthBridge-743d02251bf04a1fafca960cd724d9e0?source=copy_link\" target=\"_blank\" rel=\"noopener\"><b>HealthBridge 原始文檔</b><span>保留 Notion 原始協作資料作為內部文件參考與更新來源。</span></a>": "",
       "</section>\n\n    <section class=\"band compact-band zh-planning-note zh-healthbridge-compliance\">": "</section>\n    <aside class=\"band compact-band zh-planning-note\">HealthBridge 原始協作文件供內部查閱。</aside>\n    <section class=\"band compact-band zh-planning-note zh-healthbridge-compliance\">"
+    },
+    "/zh/private-school-alliance/new-zealand/": {
+      "<h2 class=\"zh-herald-section-head\" data-num=\"01\">院校 / 路線索引</h2>": "<h2 class=\"zh-herald-section-head\" data-num=\"01\">院校 / 路線索引</h2>\n            <p><a href=\"/zh/services/new-zealand-schools/#topic-2\">查看紐西蘭私立中學目錄 →</a></p>"
+    },
+    "/zh/private-school-alliance/united-kingdom/": {
+      "<span id=\"united-kingdom-schools\"></span><h2>學校分類</h2>": "<span id=\"united-kingdom-schools\"></span><p>學費與住宿預算 · <a href=\"/zh/services/uk-affordable-private-school/\">平價私校</a></p><h2>學校分類</h2>"
+    },
+    "/zh/immigration-alliance/uk/": {
+      "<article class=\"cd-card cd-mini\" data-tab=\"study\" data-sec=\"study\">\n<div class=\"cd-top\"><span class=\"cd-region\">英國</span></div>\n<h3>陪讀家長</h3>": "<article id=\"parent-of-child-student\" class=\"cd-card cd-mini\" data-tab=\"study\" data-sec=\"study\">\n<div class=\"cd-top\"><span class=\"cd-region\">英國</span></div>\n<h3>陪讀家長</h3>"
+    },
+    "/zh/services/us-k12-accompany/": {
+      "<a href=\"/zh/services/\">服務總覽</a> / 美國陪讀": "<a href=\"/zh/services/\">服務總覽</a> / <a href=\"/zh/services/categories/visa/\">簽證交流</a> / <a href=\"/zh/services/categories/visa/#parent-visa\">家長陪讀</a> / 美國陪讀"
+    },
+    "/zh/services/australia-family-study/": {
+      "<a href=\"/zh/services/categories/visa/\">簽證居留</a> / 澳洲低齡留學與全家移居": "<a href=\"/zh/services/categories/visa/\">簽證交流</a> / <a href=\"/zh/services/categories/visa/#parent-visa\">家長陪讀</a> / 澳洲低齡留學與全家移居"
     }
   }
 }

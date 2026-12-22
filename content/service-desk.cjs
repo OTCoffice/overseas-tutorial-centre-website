@@ -1,6 +1,15 @@
 const {pageShell}=require('../site');
 const {categoryDirectory,overviewDirectory}=require('./hub-cards.cjs');
 const {learningRows,careerRows,careers,jobs}=require('./career-navigation.cjs');
+// Country links belong to a school type. Keep them in the detail dialog,
+// so filtering the service index counts only the two school directories.
+function schoolDirectory(label, root, summary, destinations, budget) {
+  const countries = Object.entries(destinations).map(([country, slug]) =>
+    `<a href="${root}${slug}/">${country}</a>`).join('');
+  const more = `<p>按國家選校</p><nav class="school-destinations" aria-label="${label}選校地區">${countries}</nav>`;
+  const keywords = [...Object.keys(destinations), '新西蘭', '紐國中學', '紐西蘭中學', budget].join(' ');
+  return [label, root, summary, { more, keywords, action: '查看' + label.slice(0,2) + '目錄 →' }];
+}
 const groups=[
   ["study","留學申請","長期留學（本科、碩士、博士、升本）與短期遊學（寒暑校、語言學校、研學）。",[
     ["study-planning","選校預算",[
@@ -22,12 +31,15 @@ const groups=[
       ["收費標準","/zh/application-fees/","同等服務參考價六折；免費代辦項目與第三方費用說明。"],
     ]],
     ["school-admissions","中小學",[
-      ["私校聯盟","/zh/private-school-alliance/","學校、入學年齡、課程及住宿。"],
-      ["紐國中學","/zh/services/new-zealand-schools/","62 所收國際生的公立、教會整合及私立中學目錄。"],
-      ["公校聯盟","/zh/public-school-alliance/","八國公立教育；國際招生、選科、費用、收費諮詢與申請。"],
-      ["平價私校","/zh/services/uk-affordable-private-school/","潤學案例：英國私校怎麼讀最省——避開倫敦、走讀住家或週寄宿、只讀高中兩年、問獎助學金。"],
-      ["平價公校","/zh/services/uk-affordable-state-school/","潤學案例：家長拿工作或高潛人才簽證，孩子以受養人身份免學費讀英國公立學校。"],
-      ["美國陪讀","/zh/services/us-k12-accompany/","帶孩子去美國讀中小學：家長讀書或工作、孩子家屬簽讀公校免學費；學生簽只限私校；逾期居留後果；回台銜接。"],
+      schoolDirectory('公校聯盟', '/zh/public-school-alliance/', '查各國公立中小學的招生對象、入學要求、學費和申請方式。', {
+        英國:'uk', 美國:'usa', 加拿大:'canada', 澳洲:'australia',
+        紐西蘭:'new-zealand', 新加坡:'singapore', 德國:'germany', 芬蘭:'finland'
+      }, '平價公校'),
+      schoolDirectory('私校聯盟', '/zh/private-school-alliance/', '按入學年級和課程找私校，比較走讀與寄宿費用、獎助學金。', {
+        英國:'united-kingdom', 美國:'united-states', 加拿大:'canada', 澳洲:'australia',
+        紐西蘭:'new-zealand', 新加坡:'singapore', 馬來西亞:'malaysia', 泰國:'thailand',
+        越南:'vietnam'
+      }, '平價私校'),
     ]],
     ["university-admissions","本科轉學",[
       ["高文升學","/zh/services/hong-kong-higher-diploma-degree/","香港高級文憑升學位：資助學額、THEi、SHAPE 合辦、英國插班。"],
@@ -161,7 +173,9 @@ const groups=[
       ["英國學簽","/zh/services/uk-student-visa/","CAS 核對、資金證明 28 天、TB 檢測、網申填表及遞簽陪跑。"],
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
-      ["澳洲陪讀","/zh/services/australia-family-study/","澳洲低齡留學、590陪讀、父母工簽及全家移居路線。"],
+      ["英國陪讀","/zh/immigration-alliance/uk/#parent-of-child-student","查家長陪讀簽證的申請條件，對照孩子的年齡和兒童學生簽證。"],
+      ["美國陪讀","/zh/services/us-k12-accompany/","家長赴美讀書或工作，孩子怎麼入學？比較家長與孩子的簽證身分和公私校選擇。"],
+      ["澳洲陪讀","/zh/services/australia-family-study/","了解學生監護人簽證（590）、孩子入學和家長在澳洲的安排。"],
       ["英國申根","/zh/services/uk-schengen-visa/","在英國辦法國等申根簽證：材料清單、機票訂位、€90 簽證費。"],
       ["學簽資金","/zh/services/australia-student-visa-funds/","學生簽證 500：資金金額、親屬出資、存款流水與證明材料。"],
       ["日本COE","/zh/services/japan-coe/","留學 COE 代理申請錯過校內期限，如何補交、確認送件批次及聯絡學校。附日文信和電話範例。"],
