@@ -78,7 +78,7 @@ const countries = [
   place('asia','hk','hong-kong','香港',[['港碩實習','hong-kong-internship'],['藝文實習','museum-gallery-internship'],['醫生回流','hong-kong-doctor-return']]),
   place('asia','tw','taiwan','台灣',[['台中轉職','taichung-career-change']]),
   place('asia','sg','singapore','新加坡',[['工作准證','singapore-work-pass-support'],['帶薪實習','singapore-internship-support']]),
-  place('asia','cn','china','中國大陸'), place('asia','my','malaysia','馬來西亞'),
+  place('asia','cn','china','中國大陸',[['中企外派','china-company-overseas-posting']]), place('asia','my','malaysia','馬來西亞'),
   place('asia','vn','vietnam','越南'), place('asia','th','thailand','泰國'), place('asia','ph','philippines','菲律賓'),
   place('asia','ae','uae','阿聯酋'), place('asia','bh','bahrain','巴林'), place('asia','qa','qatar','卡達'),
   place('europe','gb','uk','英國',[['畢業生招聘','uk-graduate-schemes'],['倫敦設計求職','london-design-jobs'],['政府交流實習','uk-government-authorised-exchange'],['季節工作','uk-seasonal-worker'],['護士註冊','uk-nurse'],['求職簽證','graduate-job-search-visas']]),
@@ -114,5 +114,5 @@ for (const c of countries) {
 const parents = { [jobs]:careers, [careers]:'/zh/services/', [learning]:'/zh/services/' };
 for (const [key,,items] of careerRows) for (const [,url] of items) parents[url]=careers+'#'+key;
 for (const [, ,items] of learningRows) for (const [,url] of items) parents[url]=learning;
-for (const slug of ['uk-graduate-schemes','london-design-jobs','japan-employment-preparation','us-opt-job-search-support','taichung-career-change','/zh/australia-job-search-coaching/','/zh/france-study-work-settlement-support/','/zh/new-zealand-aewv/','us-camp-work','spain-language-assistant']) parents[service(slug)]=jobs;
+for (const slug of ['uk-graduate-schemes','london-design-jobs','japan-employment-preparation','us-opt-job-search-support','taichung-career-change','/zh/australia-job-search-coaching/','/zh/france-study-work-settlement-support/','/zh/new-zealand-aewv/','us-camp-work','spain-language-assistant','china-company-overseas-posting']) parents[service(slug)]=jobs;
 module.exports={learning,careers,jobs,learningRows,careerRows,regions,countries,parents};
