@@ -16,15 +16,15 @@ const groups=[['fund','學費預算'],['apply','申請路線'],['service','OTC �
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
 module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'spain-study-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
-<header class="em-heading"><div><p class="em-kicker">OTC · 歐洲留學</p><h1>${a.name}<span>官方碩士 · 簽證 · 畢業轉工作</span></h1></div><a class="em-catalogue" href="https://www.educacion.gob.es/ruct/home" target="_blank" rel="noopener">查官碩 ↗</a></header>
-<p class="em-intro">公立官方碩士學分價低；想留下發展，先選官方碩士，畢業再轉工作。</p>
-<div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="public" aria-pressed="false">公立大學</button><button type="button" data-subject="private" aria-pressed="false">私立商學</button><button type="button" data-subject="language" aria-pressed="false">語言學習</button><button type="button" data-subject="visa" aria-pressed="false">簽證居留</button><button type="button" data-subject="work" aria-pressed="false">畢業工作</button><button type="button" data-subject="tools" aria-pressed="false">官方工具</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="學校、城市、簽證"></div>
+<header class="em-heading"><div><p class="em-kicker">OTC · 歐洲留學</p><h1>${a.name}<span>本科 · 碩士 · 預科 · 簽證</span></h1></div><a class="em-catalogue" href="https://www.educacion.gob.es/ruct/home" target="_blank" rel="noopener">查官碩 ↗</a></header>
+<p class="em-intro">公立大學學費低，部分本科及碩士以英語授課。畢業想留下工作，可選官方碩士。</p>
+<div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="bachelor" aria-pressed="false">本科預科</button><button type="button" data-subject="public" aria-pressed="false">公立大學</button><button type="button" data-subject="private" aria-pressed="false">私立商學</button><button type="button" data-subject="language" aria-pressed="false">語言學習</button><button type="button" data-subject="visa" aria-pressed="false">簽證居留</button><button type="button" data-subject="work" aria-pressed="false">畢業工作</button><button type="button" data-subject="tools" aria-pressed="false">官方工具</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="學校、城市、簽證"></div>
 <div class="em-refine"><select id="em-fund" aria-label="地區"><option value="all">全部地區</option><option value="madrid">馬德里</option><option value="catalonia">加泰羅尼亞</option><option value="andalucia">安達盧西亞</option><option value="other">其他地區</option><option value="national">全國適用</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
 ${a.andalusiaIntro}
 <p class="em-tip"><strong>2026 特別大赦已截止</strong> 6 月 30 日結束，且只適用無合法身份者；留學生走「官方碩士 → 轉工作 → 滿 5 年長居」。</p>
 <div class="em-count"><h2>西班牙目錄</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 項</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
-<p class="em-checked">安達盧西亞三項課程核對於 2026-12-18，其他資料見各項日期。精選目錄，非完整名單；全部官方學位見 RUCT。學費、截止日以各校當年公告為準。</p>
+<p class="em-checked">本科及預科核對於 2026-12-22，安達盧西亞三項碩士課程核對於 2026-12-18，其他資料見各項日期。精選目錄，非完整名單；全部官方學位見 RUCT。學費、截止日以各校當年公告為準。</p>
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>

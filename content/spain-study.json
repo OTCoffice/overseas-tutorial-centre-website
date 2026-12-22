@@ -2,8 +2,8 @@
  "slug": "spain-study",
  "path": "/zh/countries/spain/",
  "name": "西班牙",
- "titleZh": "西班牙留學｜官方碩士、學費、簽證與畢業轉工作｜海外督導 OTC",
- "summaryZh": "西班牙公立官方碩士學分價、私立商學院、語言班新規、留學簽證資金、在學打工 30 小時、畢業轉工作及求職居留。逐項附官方來源。",
+ "titleZh": "西班牙留學｜公立本科、官方碩士、預科、學費與簽證｜海外督導 OTC",
+ "summaryZh": "西班牙公立本科、英語授課本科、大學預科、官方碩士學費、私立商學院、留學簽證資金、在學打工 30 小時、畢業轉工作及求職居留。逐項附官方來源。",
  "shareImageZh": "/assets/social/spain-study-share-20261129.png",
  "socialImageVersion": "v=20261129-1",
  "socialImageWidth": 1200,
@@ -319,7 +319,7 @@
    "details": [
     [
      "學費計法",
-     "UB 2026-27：非歐盟非居民碩士每 ECTS 82 歐元（多數碩士）；部分經濟商科碩士 95–110 歐元。60 學分約 4,920 歐元起。"
+     "UB 2026-27 多數碩士：中國籍學生與歐盟學生同價，每學分 19.37 歐元，60 學分約 1,162 歐元；其他非歐盟非居民每學分 82 歐元起，60 學分約 4,920 歐元起。"
     ],
     [
      "申請提示",
@@ -335,7 +335,8 @@
      "UB 哲學院價目說明",
      "https://www.ub.edu/portal/web/filosofia/preus-masters"
     ]
-   ]
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "uab",
@@ -594,6 +595,382 @@
      "https://www.upv.es/entidades/SA/mastersoficiales/Resumen_tasas.pdf"
     ]
    ]
+  },
+  {
+   "id": "ba-ugr",
+   "code": "UGR",
+   "title": "平價本科",
+   "region": "安達盧西亞",
+   "badge": "公立本科",
+   "url": "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/estudios-union-europea-paises-acuerdos",
+   "intro": "格拉納達大學。一年學費約 757 歐元，國際學生與本地學生同價。",
+   "subject": "bachelor",
+   "fund": "andalucia",
+   "status": "all",
+   "chips": [
+    "4 年制",
+    "西語為主"
+   ],
+   "background": "高中畢業＋高考，或學歷認證",
+   "language": "入學不要求西語證書，但多數課程以西語授課",
+   "deadline": "安達盧西亞統一招生，日期以當年公告為準",
+   "details": [
+    [
+     "學費",
+     "首次註冊每學分 12.62 歐元，60 學分約 757.20 歐元，另加行政費約 64.80 歐元；重修學分價較高。"
+    ],
+    [
+     "申請渠道",
+     "中國學歷屬與西班牙有升學協議的國家，經安達盧西亞統一招生系統報名。"
+    ]
+   ],
+   "sources": [
+    [
+     "UGR 國際學生本科入學",
+     "https://www.ugr.es/info/perfiles/futuros-estudiantes/grado-acceso-admision/estudios-union-europea-paises-acuerdos"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ba-uc3m-is",
+   "code": "UC3M",
+   "title": "國際關係",
+   "region": "馬德里",
+   "badge": "公立本科",
+   "url": "https://www.uc3m.es/bachelor-degree/international-studies",
+   "intro": "卡洛斯三世大學。一年學費約 6,823 歐元，全部課程以英語授課。",
+   "subject": "bachelor",
+   "fund": "madrid",
+   "status": "all",
+   "chips": [
+    "4 年制",
+    "全英授課"
+   ],
+   "background": "高中畢業＋高考，或學歷認證",
+   "language": "英語 B2（第一學年內證明）",
+   "deadline": "次年日期以學校公告為準",
+   "details": [
+    [
+     "課程",
+     "International Studies，4 年 240 學分，全英授課。"
+    ],
+    [
+     "學費",
+     "2026/27 非歐盟非居民學生每學分 113.71 歐元，一年 60 學分共 6,822.60 歐元；註冊行政費、學生保險及新生開檔費另計。"
+    ],
+    [
+     "英語證明",
+     "全英或英語組學生須在第一學年內證明英語達 B2，可交認可證書或參加校內考試。"
+    ]
+   ],
+   "sources": [
+    [
+     "UC3M 國際關係",
+     "https://www.uc3m.es/bachelor-degree/international-studies"
+    ],
+    [
+     "非歐盟學費",
+     "https://www.uc3m.es/ss/Satellite/Grado/en/TextoMixta/1371213879017/Fees_for_non_European_Union_students"
+    ],
+    [
+     "英語授課說明",
+     "https://www.uc3m.es/bachelor-degree/uc3m-plus/study-in-english?site=Grado"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ba-uc3m-mt",
+   "code": "UC3M",
+   "title": "科技管理",
+   "region": "馬德里",
+   "badge": "公立本科",
+   "url": "https://uc3m.es/bachelor-degree/management-technology",
+   "intro": "卡洛斯三世大學。一年學費約 6,823 歐元，商科管理結合科技，只設英語授課。",
+   "subject": "bachelor",
+   "fund": "madrid",
+   "status": "all",
+   "chips": [
+    "4 年制",
+    "全英授課"
+   ],
+   "background": "高中畢業＋高考，或學歷認證",
+   "language": "英語 B2（第一學年內證明）",
+   "deadline": "次年日期以學校公告為準",
+   "details": [
+    [
+     "課程",
+     "Management and Technology，4 年 240 學分，只以英語授課。"
+    ],
+    [
+     "學費",
+     "2026/27 非歐盟非居民學生每學分 113.71 歐元，一年 60 學分共 6,822.60 歐元；註冊行政費、學生保險及新生開檔費另計。"
+    ],
+    [
+     "英語證明",
+     "全英或英語組學生須在第一學年內證明英語達 B2，可交認可證書或參加校內考試。"
+    ]
+   ],
+   "sources": [
+    [
+     "UC3M 科技管理",
+     "https://uc3m.es/bachelor-degree/management-technology"
+    ],
+    [
+     "非歐盟學費",
+     "https://www.uc3m.es/ss/Satellite/Grado/en/TextoMixta/1371213879017/Fees_for_non_European_Union_students"
+    ],
+    [
+     "英語授課說明",
+     "https://www.uc3m.es/bachelor-degree/uc3m-plus/study-in-english?site=Grado"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ba-uc3m-econ",
+   "code": "UC3M",
+   "title": "經濟學",
+   "region": "馬德里",
+   "badge": "公立本科",
+   "url": "https://www.uc3m.es/bachelor-degree/economics",
+   "intro": "卡洛斯三世大學。一年學費約 6,823 歐元，可選全英語組或西語組。",
+   "subject": "bachelor",
+   "fund": "madrid",
+   "status": "all",
+   "chips": [
+    "4 年制",
+    "英語可選"
+   ],
+   "background": "高中畢業＋高考，或學歷認證",
+   "language": "英語組須 B2（第一學年內證明）",
+   "deadline": "次年日期以學校公告為準",
+   "details": [
+    [
+     "課程",
+     "Economics，4 年 240 學分，錄取後註冊時選擇授課語言。"
+    ],
+    [
+     "學費",
+     "2026/27 非歐盟非居民學生每學分 113.71 歐元，一年 60 學分共 6,822.60 歐元；註冊行政費、學生保險及新生開檔費另計。"
+    ],
+    [
+     "英語證明",
+     "全英或英語組學生須在第一學年內證明英語達 B2，可交認可證書或參加校內考試。"
+    ]
+   ],
+   "sources": [
+    [
+     "UC3M 經濟學",
+     "https://www.uc3m.es/bachelor-degree/economics"
+    ],
+    [
+     "非歐盟學費",
+     "https://www.uc3m.es/ss/Satellite/Grado/en/TextoMixta/1371213879017/Fees_for_non_European_Union_students"
+    ],
+    [
+     "英語授課說明",
+     "https://www.uc3m.es/bachelor-degree/uc3m-plus/study-in-english?site=Grado"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ba-uab-bba",
+   "code": "UAB",
+   "title": "工商管理",
+   "region": "加泰羅尼亞",
+   "badge": "公立本科",
+   "url": "https://www.uab.cat/web/studies/undergraduate/undergraduate-offer/bachelor-s-degrees-in-english-1345667078818.html",
+   "intro": "巴塞羅那自治大學。經濟與企業學院開設的英語授課商科本科。",
+   "subject": "bachelor",
+   "fund": "catalonia",
+   "status": "all",
+   "chips": [
+    "英語授課",
+    "70 個名額"
+   ],
+   "background": "高中畢業＋高考，或學歷認證",
+   "language": "英語授課，語言證明按學校要求",
+   "deadline": "次年日期以學校公告為準",
+   "details": [
+    [
+     "課程",
+     "Business Administration – English，列於 UAB 英語授課本科名單，名額 70 個。"
+    ],
+    [
+     "學費",
+     "非歐盟非居民本科生學費由學校每年另定，以當年公告為準；加泰羅尼亞公立大學本科基本價 2026/27 為每學分 17.69 歐元。"
+    ]
+   ],
+   "sources": [
+    [
+     "UAB 英語授課本科",
+     "https://www.uab.cat/web/studies/undergraduate/undergraduate-offer/bachelor-s-degrees-in-english-1345667078818.html"
+    ],
+    [
+     "加泰羅尼亞學費",
+     "https://www.ub.edu/acad/matricula/preus.html"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ba-uab-ai",
+   "code": "UAB",
+   "title": "人工智能",
+   "region": "加泰羅尼亞",
+   "badge": "公立本科",
+   "url": "https://www.uab.cat/web/studies/undergraduate/undergraduate-offer/bachelor-s-degrees-in-english-1345667078818.html",
+   "intro": "巴塞羅那自治大學。工程學院開設的英語授課人工智能本科。",
+   "subject": "bachelor",
+   "fund": "catalonia",
+   "status": "all",
+   "chips": [
+    "英語授課",
+    "40 個名額"
+   ],
+   "background": "高中畢業＋高考，建議理科背景",
+   "language": "英語授課，語言證明按學校要求",
+   "deadline": "次年日期以學校公告為準",
+   "details": [
+    [
+     "課程",
+     "Artificial Intelligence，列於 UAB 英語授課本科名單，名額 40 個。"
+    ],
+    [
+     "學費",
+     "非歐盟非居民本科生學費由學校每年另定，以當年公告為準；加泰羅尼亞公立大學本科基本價 2026/27 為每學分 17.69 歐元。"
+    ]
+   ],
+   "sources": [
+    [
+     "UAB 英語授課本科",
+     "https://www.uab.cat/web/studies/undergraduate/undergraduate-offer/bachelor-s-degrees-in-english-1345667078818.html"
+    ],
+    [
+     "加泰羅尼亞學費",
+     "https://www.ub.edu/acad/matricula/preus.html"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ba-uab-econ",
+   "code": "UAB",
+   "title": "經濟學",
+   "region": "加泰羅尼亞",
+   "badge": "公立本科",
+   "url": "https://www.uab.cat/web/studies/undergraduate/undergraduate-offer/bachelor-s-degrees-in-english-1345667078818.html",
+   "intro": "巴塞羅那自治大學。經濟與企業學院開設的英語授課經濟本科。",
+   "subject": "bachelor",
+   "fund": "catalonia",
+   "status": "all",
+   "chips": [
+    "英語授課",
+    "40 個名額"
+   ],
+   "background": "高中畢業＋高考，或學歷認證",
+   "language": "英語授課，語言證明按學校要求",
+   "deadline": "次年日期以學校公告為準",
+   "details": [
+    [
+     "課程",
+     "Economics – English，列於 UAB 英語授課本科名單，名額 40 個。"
+    ],
+    [
+     "學費",
+     "非歐盟非居民本科生學費由學校每年另定，以當年公告為準；加泰羅尼亞公立大學本科基本價 2026/27 為每學分 17.69 歐元。"
+    ]
+   ],
+   "sources": [
+    [
+     "UAB 英語授課本科",
+     "https://www.uab.cat/web/studies/undergraduate/undergraduate-offer/bachelor-s-degrees-in-english-1345667078818.html"
+    ],
+    [
+     "加泰羅尼亞學費",
+     "https://www.ub.edu/acad/matricula/preus.html"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ifp-uc3m",
+   "code": "UC3M",
+   "title": "國際預科",
+   "region": "馬德里",
+   "badge": "大學預科",
+   "url": "https://www.uc3m.es/C3IS/international-foundation-program-en",
+   "intro": "卡洛斯三世大學。一年學費 8,500 歐元，達標後可申請本校本科。",
+   "subject": "bachelor",
+   "fund": "madrid",
+   "status": "all",
+   "chips": [
+    "1 年",
+    "60 ECTS"
+   ],
+   "background": "高中畢業，等同西班牙高中學歷",
+   "language": "英語或西語 B2（雅思／托福或 SIELE）",
+   "deadline": "2026/27 屆已於 6 月 3 日截止，下屆待公告",
+   "details": [
+    [
+     "升讀本科",
+     "須通過至少 42 個計分學分、總平均 6.0／10，並具備所報本科授課語言 B2 證書（如雅思 5.5、托福 72）。遞交三個專業志願，由委員會審批。"
+    ],
+    [
+     "費用",
+     "8,500 歐元，可一次付清或刷卡分四期；留位費 850 歐元在註冊時扣除。"
+    ]
+   ],
+   "sources": [
+    [
+     "UC3M 國際預科",
+     "https://www.uc3m.es/C3IS/international-foundation-program-en"
+    ]
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "gaokao",
+   "code": "高考",
+   "title": "憑分申請",
+   "region": "全國適用",
+   "badge": "入學規則",
+   "url": "https://educacionfpydeportes.gob.es/china/dam/jcr:02e63c3e-97c0-4243-a91a-34edda844673/acceso-a-primer-curso-de-estudios-de-grado-nota-gaokao.pdf",
+   "intro": "高考成績達總分 45% 即可申請西班牙本科，學歷毋須認證，也不用另考入學試。",
+   "subject": "bachelor",
+   "fund": "national",
+   "status": "all",
+   "chips": [
+    "達 45%",
+    "免認證"
+   ],
+   "background": "高中畢業證＋高考成績",
+   "language": "按授課語言；簽證面談西語約 A2",
+   "deadline": "多數大學於 6 月及 9 月預報名",
+   "details": [
+    [
+     "成績換算",
+     "由西班牙遠程教育大學（UNED）核實資格並換算入學分數，憑證自簽發起兩年有效。"
+    ],
+    [
+     "錄取",
+     "達 45% 只代表有申請資格；名額不足時按分數排序。翻譯、體育、美術等專業可能另有專項測試。"
+    ]
+   ],
+   "sources": [
+    [
+     "西班牙教育部駐華辦事處：高考入學說明",
+     "https://educacionfpydeportes.gob.es/china/dam/jcr:02e63c3e-97c0-4243-a91a-34edda844673/acceso-a-primer-curso-de-estudios-de-grado-nota-gaokao.pdf"
+    ],
+    [
+     "UNEDasiss",
+     "https://unedasiss.uned.es/home"
+    ]
+   ],
+   "checked": "2026-12-22"
   },
   {
    "id": "ie",
@@ -1767,7 +2144,13 @@
    "id": "budget",
    "tab": "fund",
    "title": "學費預算",
-   "desc": "<table><thead><tr><th>地區／學校</th><th>非歐盟碩士學分價（首次）</th><th>60 學分約</th></tr></thead><tbody><tr><td>馬德里 UCM</td><td>84.07 歐元</td><td>5,044 歐元</td></tr><tr><td>巴塞羅那 UB</td><td>82 歐元起</td><td>4,920 歐元起</td></tr><tr><td>UPC（2025-26 預估）</td><td>45 歐元</td><td>2,700 歐元</td></tr><tr><td>安達盧西亞（2026/27 非執業資格類）</td><td>13.68 歐元</td><td>820.80 歐元</td></tr></tbody></table><p><a href=\"/zh/services/affordable-small-country-masters/#andalusia-tuition\">試算安達盧西亞一年費用</a>。表內只計學分費，另有註冊雜費；私立學校自定學費。生活費證明另按每月 600 歐元（100% IPREM）計。核對：2026-11-29。</p>"
+   "desc": "<table><thead><tr><th>地區／學校</th><th>非歐盟碩士學分價（首次）</th><th>60 學分約</th></tr></thead><tbody><tr><td>馬德里 UCM</td><td>84.07 歐元</td><td>5,044 歐元</td></tr><tr><td>巴塞羅那 UB（中國籍）</td><td>19.37 歐元</td><td>1,162 歐元</td></tr><tr><td>巴塞羅那 UB（其他非歐盟）</td><td>82 歐元起</td><td>4,920 歐元起</td></tr><tr><td>UPC（2025-26 預估）</td><td>45 歐元</td><td>2,700 歐元</td></tr><tr><td>安達盧西亞（2026/27 非執業資格類）</td><td>13.68 歐元</td><td>820.80 歐元</td></tr></tbody></table><p><a href=\"/zh/services/affordable-small-country-masters/#andalusia-tuition\">試算安達盧西亞一年費用</a>。表內只計學分費，另有註冊雜費；私立學校自定學費。生活費證明另按每月 600 歐元（100% IPREM）計。核對：2026-11-29；UB 為 2026-12-22。</p>"
+  },
+  {
+   "id": "bachelor-entry",
+   "tab": "apply",
+   "title": "本科入學",
+   "desc": "<ul><li>內地高考：成績達總分 45%，可經 <a href=\"https://unedasiss.uned.es/home\" target=\"_blank\" rel=\"noopener\">UNEDasiss</a> 換算後申請，毋須學歷認證。</li><li>其他非歐盟且無升學協議的學歷：先向西班牙教育部辦理高中學歷認證，再按大學要求取得 UNEDasiss 憑證，並可報考單科考試（PCE）提高分數。</li><li>香港、台灣學歷：先向所報大學及 UNEDasiss 確認適用路線。</li></ul><p>2026 年 PCE 報名為 3 月 16 日至 4 月 28 日及 7 月 1 日至 22 日，次年日期以 UNEDasiss 公告為準。核對：2026-12-22。</p>"
   },
   {
    "id": "timeline",
