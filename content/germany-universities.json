@@ -3,13 +3,13 @@
  "path": "/zh/countries/germany-universities/",
  "name": "德國院校",
  "titleZh": "德國大學院校庫｜TU9、綜合大學、應用科大、私立院校 76 所：QS 排名、學費、地區、學科｜海外督導 OTC",
- "summaryZh": "德國 76 所大學院校資料庫：TU9 工大、綜合大學、應用科大、藝術及私立院校，按類型、地區、學費、QS 2027 排名、學科、英授六種視圖瀏覽，附學費與官網。",
+ "summaryZh": "德國 76 所院校，可按類型、地區、學費、QS 2027 排名、學科和英語授課搜尋。附慕尼黑大學 LMU 2027 夏季 campusLMU 申請狀態、補件及國際處期限。",
  "shareImageZh": "/assets/social/germany-universities-share-20261209.png",
  "socialImageVersion": "v=20261209-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-09",
+ "updated": "2026-12-22",
  "views": [
   {
    "id": "type",
@@ -282,14 +282,66 @@
    "excel": 1,
    "subj": "hum",
    "prog": "醫學、物理、人文、經濟；卓越大學",
-   "fee": "免學費（校方擬收費）",
+   "fee": "現行一般免學費，另繳學期費",
    "feeKey": "free",
    "eng": 0,
    "qs": 61,
    "qsLabel": "QS 61",
    "qsBand": "q100",
    "req": "內地生 APS＋德語 C1／英授看雅思",
-   "href": "https://www.lmu.de/en/"
+   "href": "https://www.lmu.de/en/",
+   "application": {
+    "id": "lmu-2027",
+    "label": "campusLMU 網申及補件",
+    "title": "慕尼黑大學 LMU｜2027 夏季網申",
+    "lead": "送出一週仍未更新，單憑等候時間無法判斷有沒有漏交。先看申請狀態，再打開文件清單。",
+    "steps": [
+     [
+      "確認送出",
+      "登入 campusLMU，打開 Meine Bewerbungen（My Applications）。「In Vorbereitung」是尚未送出的草稿。「Elektronisch eingegangen」只表示已收件，校方仍要核對材料。"
+     ],
+     [
+      "逐項查文件",
+      "點申請最右邊的箭頭，分開看必交、選交和每份文件的期限。總覽未必列出全部步驟。留意電郵，能否補交或替換，要看詳情頁的上傳選項和截止日。若填錯已送出的申請資料，請用 campusLMU 支援表格聯絡校方。"
+     ],
+     [
+      "對照系所要求",
+      "國際學生申請碩士時，按專業當屆指引核對系所審核與國際處申請。非歐盟申請人的國際處夏季期限為 2027 年 1 月 15 日，系所可能更早截止。系所錄取證明可在註冊時補交，別等系所回信才辦國際處申請。"
+     ]
+    ],
+    "extra": "持境外入學資格申請本科或國家考試課程，須查 uni-assist 預審文件（VPD）及豁免條件。碩士和博士屬 LMU 列明的例外。一般學費與每學期的註冊費用分開計算。日後是否免學費，須按入學學期和適用規定確認。",
+    "sources": [
+     [
+      "草稿與截止日",
+      "https://www.lmu.de/de/workspace-fuer-studierende/support-angebote/campuslmu-support/bewerbende/"
+     ],
+     [
+      "收件與補件圖解",
+      "https://www.lmu.de/de/workspace-fuer-studierende/support-angebote/campuslmu-support/bewerbende/bewerbungsstatus-und-dokumente/"
+     ],
+     [
+      "修改申請資料",
+      "https://www.lmu.de/de/workspace-fuer-studierende/support-angebote/campuslmu-support/kontaktformular/"
+     ],
+     [
+      "國際生網申",
+      "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/studienbewerbung/"
+     ],
+     [
+      "碩士申請",
+      "https://www.lmu.de/de/studium/internationale-vollzeit-studierende/studienbewerbung/bewerbungshilfen-und-faq/leitfaden-fuer-die-bewerbung-zum-masterstudium/"
+     ],
+     [
+      "VPD 例外",
+      "https://www.lmu.de/de/studium/hochschulzugang/hochschulzugangsberechtigung/uni-assist/"
+     ],
+     [
+      "學費與學期費",
+      "https://www.lmu.de/en/workspace-for-students/abc-study-guide/fees-and-tuition-fees/"
+     ]
+    ],
+    "checked": "2026-12-22"
+   }
   },
   {
    "id": "heidelberg",

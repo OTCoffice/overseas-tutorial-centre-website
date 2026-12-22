@@ -7,18 +7,19 @@ const card=p=>{
  const en=u?.en||p.en||p.region;
  const info=u?[['學費',u.fee.replace('按課程定價｜例：','').replace('按課程定價｜','').replace('按學分計｜','').replace('一年全日制 ','').replace('「一帶一路」商務傳意文學碩士','商務傳意').replace('商業分析理學碩士','商業分析')],['成績',u.score.replace('未設統一分數線，要求','')],['語言',u.lang.replace(/（部分.*$/,'')]]:p.facts;
  const date=p.checked||(u?'2026-12-10':/-(jd|llm)$/.test(p.id)?'2026-12-11':'2026-12-02');
+ const electronic=p.subject==='electronics';
  const consult='https://wa.me/447947991572?text='+encodeURIComponent('你好，想諮詢港碩申請「'+name+'」'+(p.en?'（'+p.en+'）':''));
  return `<article class="cd-card" id="${p.id}" data-subject="${p.subject}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${u?'QS 2027 第 '+u.qs:esc(p.badge)}</span></div>
 <h3>${esc(name)}</h3><div class="hk-en" lang="${p.en?'en':'zh-Hant'}">${esc(p.en?en:p.badge+' · '+p.chips[0])}</div>
 <p class="hk-focus">${esc(p.focus)}</p><dl class="em-facts">${rows(info)}</dl>
 <template class="cd-more"><strong>${esc(en)}</strong><p>${esc(p.focus)}</p><h4>官方說明｜中文摘要</h4><p>${esc(p.intro)}</p><dl class="em-facts">${rows(p.facts)}</dl>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對日期 ${date} · 中文摘要，非官方譯文。費用及要求以入學年度公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
-<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(name)} 官方說明">官方說明</a><a class="cd-s" href="${consult}" target="_blank" rel="noopener" aria-label="${esc(name)} 立即諮詢">立即諮詢</a></div></article>`;
+<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(name)} 官方說明">官方說明</a>${electronic?'':`<a class="cd-s" href="${consult}" target="_blank" rel="noopener" aria-label="${esc(name)} 立即諮詢">立即諮詢</a>`}</div></article>`;
 };
 
 module.exports = () => renderProgrammePage(a, {
   hero, card, searchPlaceholder: '搜尋院校、課程、截止日',
-  footer: '本頁精選部分課程，原有院校資料於 2026 年 12 月 2–16 日分項核對。院校卡列校級要求及學費例子，個別課程要求可能較高。往屆資料僅供參考。',
+  footer: '本頁精選部分課程，資料於 2026 年 12 月 2–22 日分項核對。院校卡列校級要求及學費例子，個別課程要求可能較高。往屆資料僅供參考。',
   sections: [
     ['申請概覽', 'overview', '申請安排', '修讀方式與申請輪次', [
       topic('study-mode', '全日制與兼讀制', '選校時把每週上課時間、修業年期和到校要求列在一起。需要學生簽證的申請人，還要向院校確認所選班別能否辦理入境手續。', 'cuhk-chinese', '中大中文課程'),
@@ -34,6 +35,7 @@ module.exports = () => renderProgrammePage(a, {
       topic('media-digital', '傳播與新媒體', '想研究社群平台或內容製作，可用一份作品或研究報告，分析不同平台如何影響觀眾參與。', 'cityu-cnm', '城大傳播與新媒體'),
     ]],
     ['學科規劃', 'gba-cs', '計算機', '大灣區就業與港新碩士比較', a.programmes.filter(p => p.subject === 'gba-cs').map(p => p.id), 'section-gba-cs'],
+    ['學科規劃', 'electronics', '電子資訊', '本科就業或讀港碩，先查目標職位是否必須有碩士學位，再比較課程和留位費。', a.programmes.filter(p => p.subject === 'electronics').map(p => p.id), 'section-electronics'],
     ['學科規劃', 'ai', '人工智能', '本科背景、學費與截止日', a.programmes.filter(p => p.subject === 'ai').map(p => p.id), 'section-ai'],
     ['學科規劃', 'law', '法律課程', '跨科與進階法律研習', [
       topic('law-conversion', '跨科讀法律', '非法學背景可比較各校法律博士（JD）的入學條件、修業年期和後續專業訓練。以執業為目標時，應另查專業資格要求。', 'hku-jd', '港大法律博士'),
