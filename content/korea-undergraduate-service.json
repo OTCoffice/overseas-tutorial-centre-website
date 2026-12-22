@@ -11,7 +11,7 @@
  "socialTitleZh": "韓國本科",
  "bodyFormat": "card-directory",
  "name": "韓國本科",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "directory": {
   "title": "韓國本科",
   "tabs": [
@@ -427,23 +427,26 @@
     "title": "學費預算",
     "desc": "<p>以下為延世 UIC 公布的 2026 年國際生途徑學費例子，單位為韓元、按每學期計；不可套用其他學院或學校。</p><table><thead><tr><th>項目</th><th>首學期</th><th>其後每學期</th></tr></thead><tbody><tr><td>學費</td><td>8,416,000</td><td>8,202,000</td></tr><tr><td>校方另列雜費</td><td>61,000</td><td>56,000</td></tr></tbody></table><p>一般本科與國際學院收費可能不同，也須確認首年是否先修 Global Basic Education Division 及其學費。另列適用的語學課、住宿與生活費；2027 金額以新公告為準。</p>",
     "primary": {
-     "label": "學費來源 →",
+     "label": "官方說明",
      "href": "https://uic.yonsei.ac.kr/admission.php?mid=m04_03"
     },
     "wide": true,
-    "group": "g-cost"
+    "group": "g-cost",
+    "more": "<p>國際生首學期學費較其後學期高 214,000 韓元。按 2026 年一年兩學期計，學費共 16,618,000 韓元，另列雜費共 117,000 韓元。校方列明部分學生組織費用可於入學後另行辦理。應按錄取學院核對繳費通知。</p><p>延世大學 UIC 官方資料中文摘要，2026-12-22 核對。</p>"
    },
    {
     "id": "undergrad-13",
     "tab": "cost",
     "region": "費用資助",
-    "title": "生活開支",
-    "desc": "<p>Study in Korea 的生活費規劃參考約每月 75 萬至 100 萬韓元；實際依城市、宿舍或租屋、膳食和交通而異，首爾校外住宿可能更高。另預留押金、保險、機票及初次安頓費，這項生活預算不等於簽證資金證明門檻。</p>",
+    "title": "文科本科一年預算",
+    "desc": "<p>以一年 15 萬人民幣為例，假設人民幣 1 元兌 200 韓元，全年可用 3,000 萬韓元。按每月 100 萬韓元計住宿、餐費、交通、通訊和基本醫保，寒暑假也計入，12 個月共 1,200 萬韓元。</p><ul><li>釜山大學人文學院每學期 206.9 萬韓元，兩學期加生活費約人民幣 <strong>80,690 元</strong>。</li><li>延世大學 UIC 國際生首年學費及校列雜費合計 1,673.5 萬韓元，加生活費約人民幣 <strong>143,675 元</strong>。</li></ul><p>後一例距離 15 萬元只剩 6,325 元。兩例均用 2026 年公開收費，不扣獎學金或打工收入。另計機票、簽證、教材、安頓及額外語言課。校外租屋須另備押金，首爾房租較高時應調高每月預算。</p>",
     "primary": {
-     "label": "生活資料 →",
-     "href": "https://www.studyinkorea.go.kr/ko/life/livingExpense.do"
+     "label": "官方說明",
+     "href": "https://www.studyinkorea.go.kr/en/life/livingExpense.do"
     },
-    "group": "g-cost"
+    "group": "g-cost",
+    "wide": true,
+    "more": "<p><a href=\"https://www.studyinkorea.go.kr/en/plan/abroadExpenses.do\">Study in Korea 學費統計</a>列人文社會類平均每年 600.3 萬韓元。按每月 75 萬至 100 萬韓元生活費估算，連學費全年約人民幣 75,015 至 90,015 元。住宿已計入，改租校外房時，用實際租金替換原住宿預算。</p><p><a href=\"https://international.pusan.ac.kr/bbs/international/2089/1446468/download.do#page=13\">釜山大學 2026 收費表</a>　人文學院每學期 2,069,000 韓元，兩學期 4,138,000 韓元。傳媒與傳播學系每學期 2,196,000 韓元。</p><p><a href=\"https://uic.yonsei.ac.kr/admission.php?mid=m04_03\">延世大學 UIC 2026 收費表</a>　國際生學費 8,416,000 加 8,202,000 韓元，另計校列雜費 61,000 及 56,000 韓元。這是國際學院的例子，其他學院另查。</p><p>每月多花 30 萬韓元，一年約多人民幣 18,000 元。匯率為試算假設，實付按付款日匯率及入學年度帳單。租屋押金會佔用現金，退還部分不計入消費。簽證財力證明另查。</p><p><small>校方及韓國政府資料中文摘要，2026-12-22 核對。</small></p>"
    },
    {
     "id": "undergrad-14",
@@ -470,9 +473,9 @@
     ],
     "primary": {
      "label": "官方說明",
-     "href": "https://his.pusan.ac.kr/bbs/international/2622/980277/download.do#page=16"
+     "href": "https://international.pusan.ac.kr/bbs/international/2089/1446468/download.do#page=13"
     },
-    "more": "<p>釜山大學 Pusan National University，Department of Media &amp; Communication。2026 秋季國際本科招生簡章附件 1：每學期學費 I ₩378,000、II ₩1,818,000，合計 ₩2,196,000。學費可能調整；2027 年及以後須核當屆簡章。若生活費按每月 ₩750,000–1,000,000、48 個月，四年學費及生活費合計約 ₩53,568,000–65,568,000，未含往返機票、保險、押金、語言班及其他費用；未扣獎學金或打工收入。</p><p><a href=\"https://www.studyinkorea.go.kr/ko/life/livingExpense.do\">韓國政府留學生活費參考</a>。獎學金須確認申請、減免額及續領要求。</p><p>官方資料中文摘要；核對日期：2026-12-20。</p>"
+    "more": "<p>釜山大學 Pusan National University，Department of Media &amp; Communication。校方 2026 學年收費表附件 1：每學期學費 I ₩378,000、II ₩1,818,000，合計 ₩2,196,000。學費可能調整；2027 年及以後須核當屆簡章。若生活費按每月 ₩750,000–1,000,000、48 個月，四年學費及生活費合計約 ₩53,568,000–65,568,000，未含往返機票、額外保險、押金、語言班及其他費用；未扣獎學金或打工收入。</p><p><a href=\"https://www.studyinkorea.go.kr/ko/life/livingExpense.do\">韓國政府留學生活費參考</a>。獎學金須確認申請、減免額及續領要求。</p><p>官方資料中文摘要；核對日期：2026-12-22。</p>"
    },
    {
     "id": "korea-work-budget",

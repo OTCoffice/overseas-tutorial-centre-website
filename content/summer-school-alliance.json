@@ -760,7 +760,7 @@
       {
         "tab": "oc",
         "group": "nz",
-        "id": "n2",
+        "id": "nz-2",
         "mini": true,
         "region": "奧克蘭",
         "title": "LSI奧克",
@@ -777,7 +777,7 @@
       {
         "tab": "oc",
         "group": "nz",
-        "id": "n3",
+        "id": "nz-3",
         "mini": true,
         "region": "皇后鎮",
         "title": "LSNZ",
@@ -794,7 +794,7 @@
       {
         "tab": "oc",
         "group": "nz",
-        "id": "n4",
+        "id": "nz-4",
         "mini": true,
         "region": "奧克蘭",
         "title": "InFluent",
@@ -811,7 +811,7 @@
       {
         "tab": "oc",
         "group": "nz",
-        "id": "n5",
+        "id": "nz-5",
         "mini": true,
         "region": "漢密爾頓",
         "title": "懷卡托",
@@ -853,7 +853,7 @@
         "en": "Kings – Downside School, Bath",
         "loc": "巴斯｜Bath",
         "prog": "寄宿學校校園，可加網球、騎馬",
-        "fee": "£1,360／週（官網現行價）",
+        "fee": "£1,310–1,360／週（2027）",
         "len": "1 週起",
         "req": "8–17 歲",
         "tag": "1週起",
@@ -1244,8 +1244,8 @@
         "en": "Kings – University of Mount Saint Vincent, New York",
         "loc": "紐約｜New York",
         "prog": "大學校園住宿營，紐約觀光",
-        "fee": "US$2,140／週（官網現行價）",
-        "len": "1 週起",
+        "fee": "US$2,140／週（2027）",
+        "len": "1–4 週",
         "req": "12–17 歲",
         "tag": "1週起",
         "href": "https://www.kingseducation.com/young-learners/prices"
@@ -2568,15 +2568,19 @@
         "group": "qa",
         "region": "常見問題",
         "badge": "問答",
-        "title": "團或代辦",
+        "title": "國中生暑假遊學怎麼選團",
         "chips": [
-          "高中生",
-          "北美澳洲"
+          "同機領隊",
+          "機場接送",
+          "住宿照顧"
         ],
-        "desc": "<p>關鍵不是「團」還是「代辦」，而是孩子成熟度、英文輸出、住宿接受度和家長要不要在途支援。</p>",
-        "secondary": {
-          "label": "看美國頁",
-          "href": "/zh/summer-school-alliance/united-states/"
+        "desc": "<p>孩子第一次自己出國，報名前請主辦方寫清楚去程和回程誰陪同、轉機時誰接手、晚上由誰照顧。以下為 2027 年當地住宿營，是否有出發地領隊須另行確認。跟團還要查往返航班、集合機場及成團條件。</p><ul><li><a target=\"_blank\" rel=\"noopener\" href=\"https://www.kingseducation.com/young-learners/new-york/\">美國紐約 Kings Mount Saint Vincent</a>　12–17 歲，兩週 US$4,280，另收報名費 US$175。</li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://www.ilsc.com/hubfs/pricing/official-pricelists/ilsc-junior-official-pricing.pdf#page=3\">加拿大溫哥華 ILSC</a>　9–17 歲，在 UBC 校園上課及住宿。兩週 CA$5,780，含三餐、機場接送及醫療保險。</li><li><a target=\"_blank\" rel=\"noopener\" href=\"https://www.kingseducation.com/young-learners/bath/\">英國巴斯 Kings Downside</a>　8–17 歲，7 月上旬入營兩週 £2,720，另收報名費 £85。</li></ul><p>機票另計。Kings 接送另查，兩週按一般英語暑期課程計算。請先核對孩子入營當天的足歲和可出發日期。</p>",
+        "id": "junior-summer-travel",
+        "wide": true,
+        "more": "<p><strong>報價包含哪些服務</strong>　營隊人員到機場接孩子，與領隊從出發地陪同搭機是兩項安排。核對轉機、行李提領、航班延誤及返程交接的聯絡人。航空公司的無成人陪伴服務須按規定另訂。</p><p><a href=\"https://www.kingseducation.com/young-learners/prices\">Kings 2027 費用</a>　紐約 Mount Saint Vincent 的 Summer Course 為 6 月 30 日至 8 月 10 日，每週 US$2,140。英國 Downside 6 月 30 日至 7 月 28 日每週 £1,360，最後一週至 8 月 4 日為 £1,310。另核對接送費與自選活動。</p><p><a href=\"https://www.ilsc.com/hubfs/pricing/official-pricelists/ilsc-junior-official-pricing.pdf#page=3\">ILSC 2027 價目表第 3 頁</a>　溫哥華兩週住宿營可選 6 月 27 日或 7 月 4、11、18、25 日開始。每週英語課 15 小時。ILSC 主辦，使用 UBC 場地。抵達時需備 CA$100 可退住宿押金，無成人陪伴服務另計。</p><p><small>主辦方資料中文摘要，2026-12-22 核對。以實際可報名額及書面報價為準。</small></p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kingseducation.com/young-learners/prices"
         }
       },
       {
