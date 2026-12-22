@@ -3,17 +3,17 @@
  "file": "zh/subject-planning/psychology-bachelor/index.html",
  "slug": "psychology-bachelor",
  "titleZh": "心理學士｜臺灣學測申請澳洲、荷蘭、馬來西亞心理系，臨床心理師碩士路線｜海外督導 OTC",
- "summaryZh": "學測可直申的海外心理學士：昆士蘭、墨爾本、澳洲國立、阿德萊德；格羅寧根、馬斯垂克、特溫特；蒙納許馬來西亞。附臨床心理師考照規定、英國預科及學費。",
+ "summaryZh": "學測可直申的海外心理學士：昆士蘭、墨爾本、澳洲國立、阿德萊德；格羅寧根、馬斯垂克、特溫特；蒙納許馬來西亞、香港大學。附臨床心理師考照規定、英國預科及學費。",
  "shareImageZh": "/assets/social/psychology-bachelor-share-20261219.png",
  "socialImageVersion": "v=20261219-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "心理學士",
- "checked": "2026-12-19",
+ "checked": "2026-12-22",
  "directory": {
   "title": "院校目錄",
-  "subtitle": "海外心理學士精選 8 所（非完整名單）：澳洲學測直申、荷蘭英語授課、馬來西亞分校；每張卡附官方說明及中文摘要。",
+  "subtitle": "海外心理學士精選 9 所（非完整名單）：澳洲學測直申、荷蘭英語授課、馬來西亞分校、香港大學；每張卡附官方說明及中文摘要。",
   "searchPlaceholder": "院校、城市、學測",
   "tipLabel": "先說結論",
   "tip": "在臺灣當臨床心理師一定要讀臨床碩士；大學讀輔大或出國都可以，海外學士畢業可回臺考碩士。",
@@ -69,8 +69,8 @@
    {
     "id": "asia",
     "label": "亞洲院校",
-    "desc": "蒙納許大學馬來西亞分校",
-    "heroNote": "APAC 認證",
+    "desc": "香港大學、蒙納許大學馬來西亞分校",
+    "heroNote": "港大、蒙納許",
     "anchor": "sec-asia"
    },
    {
@@ -200,6 +200,20 @@
     "primary": {
      "label": "官方說明",
      "href": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/AU_Undergraduate_Admission_By_Country.pdf"
+    }
+   },
+   {
+    "group": "asia",
+    "tab": "asia",
+    "id": "hku-bpsych",
+    "region": "香港",
+    "title": "心理學士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">Bachelor of Psychology（JS6705）</p><div class=\"ap-tags\"><span>4 年</span><span>文憑試 31</span><span>學測可申</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學院</dt><dd>社會科學學院</dd><dt>學制</dt><dd>四年，9 月入學</dd><dt>學費</dt><dd class=\"ap-fee\">非本地生 HK$250,000／年（2027/28）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>文憑試</dt><dd class=\"ap-score\">2025、2026 中位數 31，下四分位 29（最佳五科）</dd><dt>國際課程</dt><dd class=\"ap-score\">IB 38；A-Level 2A*1A；SAT 1500＋3 門 AP 5 分或 5 門 AP 5 分</dd><dt>學測</dt><dd class=\"ap-score\">至少三科頂標</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（托福 iBT 93）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>港大心理學系是本港歷史最久的心理學系，畢業可接臨床、教育、輔導心理碩士。國際課程分數是港大公布的「預期錄取下限」，不是保證錄取分數。</p>",
+    "more": "<h4>重點</h4><p>港大 2026 年文憑試聯招錄取分數（最佳五科）：上四分位 31、中位數 31、下四分位 29；2025 年相同。2027 年入學國際課程預期錄取下限：IB 38、A-Level 2A*1A、SAT 1500 加 3 門 AP 5 分或 5 門 AP 5 分；港大說明這些是有競爭力的分數，達到也不保證錄取，面試、個人陳述及推薦信一併考慮。臺灣學測生：至少三科學測或分科測驗頂標。英文：雅思學術組總分 6.5 或托福 iBT 93（舊計分）。2027/28 非本地生學費 HK$250,000（社會科學學院屬非 STEM）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-JUPAS-Admissions-Scores-2026.pdf\" target=\"_blank\" rel=\"noopener\">港大：2026 文憑試錄取分數</a></li><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-11/HKU%20Intl%20Admissions_2027.pdf\" target=\"_blank\" rel=\"noopener\">港大：2027 國際課程預期錄取下限</a></li><li><a href=\"https://admissions.hku.hk/apply/international-qualifications/english-language-requirement\" target=\"_blank\" rel=\"noopener\">港大：英文要求</a></li><li><a href=\"https://admissions.hku.hk/fees-and-scholarships/fees\" target=\"_blank\" rel=\"noopener\">港大：學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hku.hk/sites/default/files/2026-11/HKU%20Intl%20Admissions_2027.pdf"
     }
    },
    {
