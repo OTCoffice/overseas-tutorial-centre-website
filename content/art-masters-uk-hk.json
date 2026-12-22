@@ -32,6 +32,11 @@
     "id": "mo",
     "label": "澳門",
     "note": "美術及設計"
+   },
+   {
+    "id": "de",
+    "label": "德國",
+    "note": "公立院校設計碩士"
    }
   ],
   "cards": [
@@ -405,6 +410,27 @@
     "primary": {
      "label": "官方說明",
      "href": "https://www.must.edu.mo/images/pdf/MasterFT_Non_Macao_residents.pdf"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [
+     "視覺傳達",
+     "產品設計",
+     "跨媒體"
+    ],
+    "tab": "de",
+    "id": "anhalt-integrated-design",
+    "region": "德紹",
+    "title": "安哈爾特綜合設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">安哈爾特應用科技大學 <i>Hochschule Anhalt</i></span></p><p class=\"ap-en\">Integrated Design MA</p><div class=\"ap-g\"><dl><dt>學制</dt><dd>2年，英語授課，120 ECTS</dd><dt>學費</dt><dd>€800／學期，另有學期費€322.80</dd><dt>入學</dt><dd>相關本科180 ECTS、IELTS 7.0、作品集及畢業後12個月相關工作經驗</dd></dl></div>",
+    "more": "<p>國際申請經uni-assist，冬季入學官網列12月15日至4月30日；夏季7月15日至10月31日。四學期學費按現行標準為€3,200，另計學期費及生活費。費用與日期以當期公告為準。</p>",
+    "primary": {
+     "label": "官方課程",
+     "href": "https://www.hs-anhalt.de/en/degree-programs/mid.html"
     }
    }
   ],
