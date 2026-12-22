@@ -27,5 +27,5 @@ module.exports = () => {
   return (html.slice(0, start) + intro + dir2 + html.slice(end))
     .replace("留學申請 · 專業陪跑", "留學申請 · 專業代辦")
     .replace("<p>海外督導 OTC｜海圖規劃・留學諮詢</p>", "")
-    .replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>");
+    .replace("</head>", css + graybar + S.apcss + S.rulecss + '<style id="cd-pay">html body .cd .cd-btns a[href*="buy.stripe.com"],html body .cd .cd-btns a[href*="buy.stripe.com"]:visited{background:#b5272d!important;color:#fff!important;font-weight:700}html body .cd .cd-btns a.cd-s[href*="wa.me"],html body .cd .cd-btns a.cd-s[href*="wa.me"]:visited{background:#8a6d1f!important;color:#fff!important;font-weight:700}</style>' + "</head>");
 };
