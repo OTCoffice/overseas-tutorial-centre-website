@@ -529,6 +529,10 @@
     "primary": {
      "label": "官方說明",
      "href": "https://admissions.uoregon.edu/international-transfer-applicants"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=us-tr-oregon"
     }
    }
   ],
@@ -547,7 +551,11 @@
      "label": "官方說明",
      "href": "https://prod.lsa.umich.edu/transfer/prospective-students/faqs.html"
     },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Michigan</p><p>計算機專業同時開在文理學院（LSA，120 學分，理學士）和工學院（128 學分，工學理學士），核心計算機課相同，差別在學院通識要求。</p><p>文理學院轉學生想讀計算機，須在 Common App 的密大補充題申請；結果只有兩種：錄進可申報計算機的通道，或不錄取。沒申請計算機而被文理學院錄取的，入學後沒有第二次申請機會。外校轉入計算機建議先修兩學期微積分及一學期程式設計，修完也不保證錄取。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://prod.lsa.umich.edu/transfer/prospective-students/faqs.html\" target=\"_blank\" rel=\"noopener\">LSA Transfer FAQs</a></li><li><a href=\"https://cse.engin.umich.edu/academics/undergraduate/admissions/external-transfers-to-cs\" target=\"_blank\" rel=\"noopener\">CSE：External transfers to CS</a></li><li><a href=\"https://cse.engin.umich.edu/academics/undergraduate/computer-science-lsa-vs-computer-science-engineering\" target=\"_blank\" rel=\"noopener\">CS-LSA vs CS-Eng</a></li></ul>"
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · University of Michigan</p><p>計算機專業同時開在文理學院（LSA，120 學分，理學士）和工學院（128 學分，工學理學士），核心計算機課相同，差別在學院通識要求。</p><p>文理學院轉學生想讀計算機，須在 Common App 的密大補充題申請；結果只有兩種：錄進可申報計算機的通道，或不錄取。沒申請計算機而被文理學院錄取的，入學後沒有第二次申請機會。外校轉入計算機建議先修兩學期微積分及一學期程式設計，修完也不保證錄取。</p><p class=\"cd-source\">核對：2026-12-09。官方公開資料的中文摘要，非官方譯文。</p><ul><li><a href=\"https://prod.lsa.umich.edu/transfer/prospective-students/faqs.html\" target=\"_blank\" rel=\"noopener\">LSA Transfer FAQs</a></li><li><a href=\"https://cse.engin.umich.edu/academics/undergraduate/admissions/external-transfers-to-cs\" target=\"_blank\" rel=\"noopener\">CSE：External transfers to CS</a></li><li><a href=\"https://cse.engin.umich.edu/academics/undergraduate/computer-science-lsa-vs-computer-science-engineering\" target=\"_blank\" rel=\"noopener\">CS-LSA vs CS-Eng</a></li></ul>",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%86%E8%A5%BF%E6%A0%B9%E5%A4%A7%E5%AD%B8%E5%AE%89%E5%A8%9C%E5%A0%A1%EF%BD%9C%E7%BE%8E%E5%9C%8B%E8%BD%89%E5%AD%B8"
+    }
    }
   ],
   [
@@ -694,15 +702,19 @@
    "OTC服務",
    "收費說明",
    "OTC",
-   "<p>有佣金合作的院校免代辦費；沒有佣金的，按目標學校排名收費：前 30 名 2,800 美元、31–50 名 2,200 美元、51–100 名 1,800 美元、100 名以外 1,400 美元，各 8 所；社區學院 1,000 美元／3 所；名單按最高一檔計，多申另議；含文書、翻譯、推薦信。申請費、評估費等第三方費用自付。</p>",
+   "<p>QS 世界前 100 院校價格另議，其餘每所 £115，社區學院同樣每所 £115；含文書、翻譯、推薦信起草及網申遞交。申請費、學歷評估費等第三方費用自付。</p>",
    {
     "chips": [
-     "佣金校免費",
-     "US$1,000–2,800"
+     "每所£115",
+     "前百另議"
     ],
     "noteLabel": "說明",
     "note": "OTC 不保證錄取或學分認定結果。",
-    "group": "otc"
+    "group": "otc",
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=us-tr-general"
+    }
    }
   ]
  ],
@@ -767,7 +779,7 @@
    "id": "otc",
    "label": "OTC服務",
    "desc": "評估、選校、文書遞交與收費",
-   "heroNote": "佣金院校免代辦費",
+   "heroNote": "每所 £115，前百另議",
    "anchor": "sec-otc"
   }
  ]
