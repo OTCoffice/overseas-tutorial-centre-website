@@ -16,3 +16,4 @@ if(!d.includes('href="'+a.path+'"')){
 d=d.replace(new RegExp('(<a\\b[^>]*href="'+a.path+'"[^>]*>)[\\s\\S]*?(</a>)','g'),(_,p,q)=>p+a.name+q);
 fs.writeFileSync(dir,d);
 console.log('Updated Chinese search and HK taught masters directory.');
+execFileSync(process.execPath,['scripts/apply-pay-note.cjs','zh/services/hong-kong-taught-masters/index.html'],{cwd:root,stdio:'inherit'});

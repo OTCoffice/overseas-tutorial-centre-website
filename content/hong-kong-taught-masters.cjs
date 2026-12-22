@@ -1,6 +1,9 @@
 const { renderProgrammePage, school, topic, esc, link, rows } = require('./masters-programmes.cjs');
 const a=require('./hong-kong-taught-masters.json');
 const hero=`<section class="page-hero services-hero" data-hero-refined="true" aria-label="港碩申請"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 香港留學</div><h1>港碩申請</h1><h2>香港授課型碩士 · 2027 入學</h2><p class="hero-sub">比較八所大學的學費、入學要求和申請輪次。想兼讀或跨境上課，也可查學制和晚課安排。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572?text=港碩申請">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/services/" title="留學服務">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel"></aside></div></div></section>`;
+// 港碩代辦：每所院校 £50，專業不限（2026-12-22 使用者確認）。新加坡院校不適用。
+const payLink='https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e';
+const pay='<style id="cd-pay">html body .cd .cd-btns a[href*="buy.stripe.com"],html body .cd .cd-btns a[href*="buy.stripe.com"]:visited{background:#b5272d!important;color:#fff!important;font-weight:700}html body .cd .cd-btns a[href*="buy.stripe.com"]:hover{background:#74333a!important;color:#fff!important}</style>';
 const card=p=>{
  const u=p.uni;
  const name=u?u.zh:p.code+' · '+p.title;
@@ -8,13 +11,14 @@ const card=p=>{
  const info=u?[['學費',u.fee.replace('按課程定價｜例：','').replace('按課程定價｜','').replace('按學分計｜','').replace('一年全日制 ','').replace('「一帶一路」商務傳意文學碩士','商務傳意').replace('商業分析理學碩士','商業分析')],['成績',u.score.replace('未設統一分數線，要求','')],['語言',u.lang.replace(/（部分.*$/,'')]]:p.facts;
  const date=p.checked||(u?'2026-12-10':/-(jd|llm)$/.test(p.id)?'2026-12-11':'2026-12-02');
  const electronic=p.subject==='electronics';
+ const hk=!/新加坡|南洋|NUS|NTU/.test(p.region)&&!p.id.startsWith('rule-');
  const consult='https://wa.me/447947991572?text='+encodeURIComponent('你好，想諮詢港碩申請「'+name+'」'+(p.en?'（'+p.en+'）':''));
  return `<article class="cd-card" id="${p.id}" data-subject="${p.subject}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${u?'QS 2027 第 '+u.qs:esc(p.badge)}</span></div>
 <h3>${esc(name)}</h3><div class="hk-en" lang="${p.en?'en':'zh-Hant'}">${esc(p.en?en:p.badge+' · '+p.chips[0])}</div>
 <p class="hk-focus">${esc(p.focus)}</p><dl class="em-facts">${rows(info)}</dl>
 <template class="cd-more"><strong>${esc(en)}</strong><p>${esc(p.focus)}</p><h4>官方說明｜中文摘要</h4><p>${esc(p.intro)}</p><dl class="em-facts">${rows(p.facts)}</dl>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對日期 ${date} · 中文摘要，非官方譯文。費用及要求以入學年度公告為準。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
-<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(name)} 官方說明">官方說明</a>${electronic?'':`<a class="cd-s" href="${consult}" target="_blank" rel="noopener" aria-label="${esc(name)} 立即諮詢">立即諮詢</a>`}</div></article>`;
+<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(name)} 官方說明">官方說明</a>${electronic?'':`<a class="cd-s" href="${consult}" target="_blank" rel="noopener" aria-label="${esc(name)} 立即諮詢">立即諮詢</a>`}${hk?`<a class="cd-s" href="${payLink}?client_reference_id=hk-${p.id}" target="_blank" rel="noopener" aria-label="${esc(name)} 代辦 £50">代辦 £50</a>`:''}</div></article>`;
 };
 
 module.exports = () => renderProgrammePage(a, {
@@ -63,4 +67,4 @@ module.exports = () => renderProgrammePage(a, {
     ['簽證行前', 'stay', '畢業留港', '非本地畢業生留港安排', ['rule-iang', 'rule-iang-extend'], 'section-rules'],
     ['申請服務', 'services', '專業代辦', '委託範圍與收費', ['service', 'fee', 'related']],
   ],
-});
+}).replace('</head>', pay + '</head>');
