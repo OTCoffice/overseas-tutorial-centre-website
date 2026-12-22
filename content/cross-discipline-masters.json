@@ -24,7 +24,7 @@
  "name": "跨科碩士",
  "sub": "管理與行銷・藝術轉型・韓國微學位",
  "summary": "比較英國、澳洲、加拿大的管理與行銷碩士，查閱學費、生活費和入學要求。另收錄藝術、科技及其他跨科選擇。",
- "summaryZh": "教育系等非商科背景如何申請管理與行銷碩士？比較英國、澳洲、加拿大三個課程的學費、住宿和修業時間，另可查藝術轉型與韓國微學位。",
+ "summaryZh": "教育系、公共事業管理等非商科背景如何申請管理、行銷、公共政策及人力資源碩士？比較英國、澳洲、加拿大六個課程的學費和入學要求，另可查藝術轉型與韓國微學位。",
  "audience": "本科文科、藝術、音樂、傳媒背景，想換專業讀碩士的同學；在韓國讀本科、快畢業但還沒定方向的同學。",
  "items": [
   [
@@ -65,7 +65,7 @@
   {
    "id": "business",
    "label": "轉讀商管",
-   "desc": "教育系轉管理或行銷｜三地費用試算 · 2026 年 12 月 21 日核對",
+   "desc": "教育系、公共事業管理等轉管理或行銷｜學費與入學要求 · 2026 年 12 月 22 日核對",
    "heroNote": "英澳加學費與生活費",
    "anchor": "business-budget"
   },
@@ -192,6 +192,66 @@
     },
     "more": "<p class=\"cd-source\">校方資料中文摘要 · 2026 年 12 月 21 日核對</p><p>商業行政、商學或管理主修或輔系，以及曾修讀與課程重疊達 21 學分或 7 門課者，須注意校方的排除條件。申請須交 GMAT 或 GRE，除非校方批准豁免。需考英語者 IELTS Academic 7.0，或 TOEFL 5.0（舊制 100）。</p><p>校方九個月預算包含校外一房公寓 C$21,000、水電網路等 C$1,200、手機 C$265、餐飲與其他日常開支 C$11,000。合租可按實付房租替換第一項。上述小計未含申請費、書本、校雜費、醫療保險、選修海外交流及旅費。學費依校方最新核定。</p><p><a href=\"https://www.sauder.ubc.ca/master-management/application-process/master-management-fees-and-expenses\" target=\"_blank\" rel=\"noopener noreferrer\">學費和生活費明細</a></p>",
     "id": "ubc-management"
+   }
+  ],
+  [
+   "轉讀商管",
+   "薩里大學｜管理碩士",
+   "英國 · 吉爾福德",
+   "<p>University of Surrey · Master in Management (MiM) MSc</p><p>公共事業管理轉企業管理可考慮。不限本科專業，不要求商科基礎。通常須達英國二等二榮譽學位或同等成績，雅思 6.5，單項 6.0。</p><p>國際生學費 <strong>£26,900</strong>。</p>",
+   {
+    "group": "business",
+    "chips": [
+     "1 年",
+     "不限科系",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.surrey.ac.uk/postgraduate/master-management-mim-msc"
+    },
+    "more": "<p class=\"cd-source\">校方資料中文摘要 · 2026 年 12 月 22 日核對</p><p>2027 年 9 月入學，全日制一年。課程為任何學科的畢業生設計，從商業和管理基礎教起。托福對照分數見校方英語要求頁。生活費另計。</p>",
+    "id": "surrey-mim"
+   }
+  ],
+  [
+   "轉讀商管",
+   "布里斯托大學｜公共政策碩士",
+   "英國 · 布里斯托",
+   "<p>University of Bristol · MSc Public Policy</p><p>跟公共事業管理最接近，可往政策研究、公益機構和國際組織走。任何本科專業均可，通常要求 55% 以上的二等榮譽學位或同等成績。</p><p>國際生學費 <strong>£32,700</strong>。</p>",
+   {
+    "group": "business",
+    "chips": [
+     "1 年",
+     "不限科系",
+     "8/12 截止"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy/"
+    },
+    "more": "<p class=\"cd-source\">校方資料中文摘要 · 2026 年 12 月 22 日核對</p><p>2027 年 9 月入學。國際生申請截止 2027 年 8 月 12 日，名額先到先審，宜早申。英語須達校方 Profile C，課程頁未直接列雅思分數，請按校方語言要求頁核對。</p>",
+    "id": "bristol-public-policy"
+   }
+  ],
+  [
+   "轉讀商管",
+   "約克大學｜人力資源管理碩士",
+   "英國 · 約克",
+   "<p>University of York · MSc Human Resource Management</p><p>想進企業人事、組織發展可看這門。要求社會科學類本科，英國二等二或同等成績；讀過管理更好，但不是必要條件。雅思 6.5，單項 6.0。</p><p>國際生學費 <strong>£32,900</strong>。</p>",
+   {
+    "group": "business",
+    "chips": [
+     "1 年",
+     "社科背景",
+     "2027 入學"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.york.ac.uk/study/postgraduate-taught/courses/msc-human-resource-management/"
+    },
+    "more": "<p class=\"cd-source\">校方資料中文摘要 · 2026 年 12 月 22 日核對</p><p>2027 年入學，全日制一年。公共事業管理是否歸入社會科學，由校方按成績單和課程內容審核。托福對照分數見校方英語要求頁。</p>",
+    "id": "york-hrm"
    }
   ],
   [
@@ -878,20 +938,6 @@
      "href": "/zh/services/university-interview-coaching/"
     },
     "id": "cdm-40"
-   }
-  ],
-  [
-   "轉讀商管",
-   "公共事業管理轉管理",
-   "英國",
-   "<p class=\"ap-en\">University of Surrey — Master in Management (MiM) MSc</p><p>2027年9月入學，全日制一年，國際學費£26,900。接受不同本科專業，英國2:2或同等學歷；IELTS 6.5，單項6.0。公共事業管理本科可考慮管理、企業公共事務及人力資源方向；其他候選課程包括布里斯托 Public Policy 和約克 Human Resource Management，須逐校核對當年要求。若轉法律，另須核對目標司法管轄區的執業資格。</p><p><a href=\"https://www.surrey.ac.uk/postgraduate/master-management-mim-msc\">薩里官方課程</a> · <a href=\"https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy/\">布里斯托課程</a> · <a href=\"https://www.york.ac.uk/study/postgraduate-taught/courses/msc-human-resource-management/\">約克課程</a></p>",
-   {
-    "group": "business",
-    "chips": [
-     "公共事業管理",
-     "2027入學"
-    ],
-    "id": "cdm-public-management-20261222"
    }
   ]
  ]
