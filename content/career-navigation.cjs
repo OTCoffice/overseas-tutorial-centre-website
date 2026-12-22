@@ -35,6 +35,7 @@ const careerRows = [
     ["全球實習職缺","/zh/services/internship-coaching/","按地區查看僱主、工作內容、申請條件和職缺連結。"],
     ["港碩實習","/zh/services/hong-kong-internship/","非本地生兼職豁免、課程實習、暑期工、不卡粵語崗位與畢業留港。"],
     ["日本實習","/zh/services/japan-internship/","台灣大學生暑期赴日實習：特定活動、打工度假、2027 年 7–8 月項目與截止日。"],
+    ["暑期研究","/zh/services/summer-research/","44 個 2027 年海外暑研：加州理工、洛克菲勒、歐洲核子中心等，津貼、收生對象與截止日，每個項目代辦 £115。"],
     ["日本暑研","/zh/services/japan-summer-research/","40 個暑期研究項目：東大、京大、慶應、遺傳所、理研、沖繩及歐洲同類，逐項列截止日、資助與報名費。"],
     ["韓國研究實習","/zh/services/korea-lab-internship/","韓國理工實驗室實習：教授叫先實習怎樣回，8 個官方項目的津貼與日期、研究簽證、英文回信範例。"],
     ["獅城實習","/zh/services/singapore-internship-support/","TEP 資格、履歷面試、雇主條件與行前預算。"],
