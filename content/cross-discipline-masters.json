@@ -59,7 +59,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "intro": "教育系也能申請管理或行銷。舉例來說，辦過營隊招募，申請行銷時可以寫怎樣根據家長回饋修改文案、報名人數有何變化。申請管理時，同一次活動可以寫你怎麼分配預算、人手和時間。只寫自己做過、能說明結果的部分。",
  "groups": [
   {
@@ -878,6 +878,20 @@
      "href": "/zh/services/university-interview-coaching/"
     },
     "id": "cdm-40"
+   }
+  ],
+  [
+   "轉讀商管",
+   "公共事業管理轉管理",
+   "英國",
+   "<p class=\"ap-en\">University of Surrey — Master in Management (MiM) MSc</p><p>2027年9月入學，全日制一年，國際學費£26,900。接受不同本科專業，英國2:2或同等學歷；IELTS 6.5，單項6.0。公共事業管理本科可考慮管理、企業公共事務及人力資源方向；其他候選課程包括布里斯托 Public Policy 和約克 Human Resource Management，須逐校核對當年要求。若轉法律，另須核對目標司法管轄區的執業資格。</p><p><a href=\"https://www.surrey.ac.uk/postgraduate/master-management-mim-msc\">薩里官方課程</a> · <a href=\"https://www.bristol.ac.uk/study/postgraduate/taught/msc-public-policy/\">布里斯托課程</a> · <a href=\"https://www.york.ac.uk/study/postgraduate-taught/courses/msc-human-resource-management/\">約克課程</a></p>",
+   {
+    "group": "business",
+    "chips": [
+     "公共事業管理",
+     "2027入學"
+    ],
+    "id": "cdm-public-management-20261222"
    }
   ]
  ]
