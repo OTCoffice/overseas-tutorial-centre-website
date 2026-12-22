@@ -1,0 +1,210 @@
+{
+ "slug": "canada-study-permit",
+ "path": "/zh/countries/canada/study-permit/",
+ "name": "加拿大學簽",
+ "sub": "文件・資金・獲批後的旅行證件",
+ "summary": "核對錄取信、省級證明信和資金要求，獲批後看清入境介紹信與電子旅行證。",
+ "summaryZh": "加拿大學簽要準備哪些文件？逐項列出錄取信、省級證明信、生活費 CAD 23,448 標準、入境介紹信，以及 eTA 欄位空白時怎麼查。",
+ "audience": "準備申請加拿大學簽，或已獲批、正在準備出發的學生和家長。",
+ "items": [
+  [
+   "文件清單",
+   "按護照和課程列出要交的文件。"
+  ],
+  [
+   "資金說明",
+   "整理學費、存款和資助人材料。"
+  ],
+  [
+   "學習計劃",
+   "修改學習計劃和說明信。"
+  ],
+  [
+   "出發核對",
+   "核對入境信、旅行證件和錄取信。"
+  ]
+ ],
+ "materials": "請提供護照類型、學歷、錄取院校與課程、開學日期和資金來源。",
+ "english": "CANADA STUDY PERMIT",
+ "line": "LOA / PAL / Funds / eTA",
+ "related": "/zh/countries/canada/",
+ "relatedName": "加拿大留學",
+ "titleZh": "加拿大學簽｜錄取信、省級證明、資金與 eTA 空白處理｜海外督導 OTC",
+ "shareImageZh": "/assets/social/canada-study-permit-share-20261222.png",
+ "socialImageVersion": "v=20261222-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-22",
+ "feeScope": "初步評估免費。公立學院申請免代辦費，其他院校和文件服務按範圍書面報價。",
+ "thirdPartyCosts": "學簽申請費、生物識別、體檢、翻譯公證及持牌顧問費用由申請人自付。",
+ "outcomes": "OTC 不保證簽證結果，規則以加拿大移民局當日公布為準。",
+ "intro": "還沒遞交的，先看錄取信、省級證明信和資金三項。已經獲批的，直接看「獲批之後」：入境介紹信不是學簽，也不能代替登機要用的旅行證件。",
+ "cards": [
+  [
+   "申請文件",
+   "錄取信",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">正式錄取信 <i>Letter of acceptance</i></span><span class=\"ap-v ok\">必須</span></p><p class=\"ap-en\">LOA from a DLI</p><div class=\"ap-tags\"><span>指定院校</span><span>校方驗證</span><span>單獨上傳</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>來源</dt><dd>加拿大指定院校（DLI）發出</dd><dt>驗證</dt><dd>院校會被要求核實真偽</dd><dt>上傳</dt><dd>放在錄取信欄位，不要混入其他文件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先確認學校在指定院校名單內，再交留位費。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"
+    },
+    "more": "<p>學簽申請須附指定院校發出的錄取信。移民局會向院校核實，未能核實的申請可能被退回。身份、資金和說明材料應上傳到各自欄位。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-08-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請文件",
+   "省級證明信",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">省級證明信 <i>PAL / TAL</i></span><span class=\"ap-v tbd\">多數要</span></p><p class=\"ap-en\">Provincial or territorial attestation letter</p><div class=\"ap-tags\"><span>大專本科要</span><span>公立碩博免</span><span>中小學免</span></div><div class=\"ap-g\"><b>誰要交</b><dl><dt>要交</dt><dd>多數大專及本科申請人</dd><dt>免交</dt><dd>公立指定院校的學位型碩士、博士（2026/1/1 起）</dd><dt>也免交</dt><dd>幼兒園至十二年級</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀公立大學碩士或博士不用省級證明信，但要附上符合豁免的證明。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html"
+    },
+    "more": "<p>多數國際生申請學簽要附省或地區證明信。2026 年 1 月 1 日起，公立指定院校的學位型碩士及博士生豁免。豁免的人仍須提交豁免證明。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-12-22。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請文件",
+   "魁省批准書",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">魁省批准書 <i>CAQ</i></span><span class=\"ap-v tbd\">魁省要</span></p><p class=\"ap-en\">Québec Acceptance Certificate</p><div class=\"ap-tags\"><span>魁北克</span><span>先批後申</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>適用</dt><dd>到魁北克讀書</dd><dt>作用</dt><dd>代替省級證明信</dd><dt>時間</dt><dd>先拿魁省批准書，再交聯邦學簽</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>去蒙特利爾讀書要多辦一道魁省手續，時間要往前排。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html"
+    },
+    "more": "<p>在魁北克讀書的學生須取得魁省批准書（CAQ），不使用其他省份的證明信。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-12-22。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "資金證明",
+   "生活費標準",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">單人生活費 <i>Living expenses</i></span><span class=\"ap-v tbd\">每年調</span></p><p class=\"ap-en\">One applicant · outside Québec</p><div class=\"ap-tags\"><span>不含學費</span><span>不含機票</span><span>魁省另計</span></div><div class=\"ap-g\"><b>金額</b><dl><dt>2026/9/1 起</dt><dd>CAD 23,448</dd><dt>此前</dt><dd>CAD 22,895</dd><dt>另加</dt><dd>首年學費＋往返交通</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這只是生活費，首年學費和機票要另外準備。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+    },
+    "more": "<p>魁北克以外，單人申請的生活費標準自 2026 年 9 月 1 日起為 CAD 23,448，此前為 CAD 22,895。同行家屬另加，學費和交通另計。課程超過一年，要說明其後的資金來源。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-08-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "資金證明",
+   "資金材料",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金材料 <i>Proof of funds</i></span><span class=\"ap-v tbd\">看來源</span></p><p class=\"ap-en\">Tuition receipt · Bank records · Sponsor</p><div class=\"ap-tags\"><span>學費收據</span><span>近半年流水</span><span>資助人</span></div><div class=\"ap-g\"><b>常見</b><dl><dt>學費</dt><dd class=\"ap-fee\">已繳學費收據</dd><dt>存款</dt><dd>近六個月銀行流水</dd><dt>其他</dt><dd>貸款、獎學金、資助人收入證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>突然存進一大筆錢要說清楚來源，光有餘額不夠。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+    },
+    "more": "<p>可用學費收據、貸款證明、獎學金、資助人文件、銀行流水及收入來源組合證明。重點是資金真實、來源清楚、足夠支付首年費用。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-08-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "資金證明",
+   "過時說法",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">過時說法 <i>Outdated advice</i></span><span class=\"ap-v no\">別信</span></p><p class=\"ap-en\">SDS · CAD 10,000</p><div class=\"ap-tags\"><span>SDS 已停</span><span>一萬加元作廢</span></div><div class=\"ap-g\"><b>對照</b><dl><dt>SDS 快速通道</dt><dd>已取消，不再是加速途徑</dd><dt>CAD 10,000</dt><dd>舊生活費標準，已失效</dd><dt>審理時間</dt><dd>以官網當日查詢為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>還在講快速通道和一萬加元的資料，都是舊的。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"
+    },
+    "more": "<p>學生直入計劃（SDS）已不再受理。單人生活費 CAD 10,000 的標準亦已被取代。審理時間須用移民局當日的查詢工具，不宜按固定週數安排機票。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-08-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "獲批之後",
+   "入境介紹信",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入境介紹信 <i>POE letter of introduction</i></span><span class=\"ap-v tbd\">不是學簽</span></p><p class=\"ap-en\">Letter of introduction</p><div class=\"ap-tags\"><span>列印帶身上</span><span>入境換學簽</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>性質</dt><dd>學簽獲批通知，不是學簽正本</dd><dt>用途</dt><dd>入境時交邊境官員，當場簽發學簽</dd><dt>登機</dt><dd>不能代替電子旅行證或簽證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>憑這封信在入境時領學簽，離開機場前要核對學簽上的資料。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/study-permits/final-decisions.html"
+    },
+    "more": "<p>在境外獲批的申請人，憑入境介紹信於入境口岸由邊境服務官員簽發學簽。官員會核實錄取信和院校狀態，最終入境由官員決定。</p><p class=\"cd-src\">來源：加拿大移民局操作指引；核對日期 2026-12-22。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "獲批之後",
+   "電子旅行證",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">旅行證件 <i>eTA or visitor visa</i></span><span class=\"ap-v ok\">自動發</span></p><p class=\"ap-en\">eTA · TRV</p><div class=\"ap-tags\"><span>台灣護照</span><span>大陸護照</span><span>不另收費</span></div><div class=\"ap-g\"><b>看護照</b><dl><dt>台灣</dt><dd>有身分證字號的普通護照，搭機需 eTA</dd><dt>大陸</dt><dd>普通護照通常需訪客簽證 TRV</dd><dt>費用</dt><dd>首次境外學簽獲批時一併簽發，不另申請</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學簽批了，旅行證件會跟著發，不用再花錢另辦一次。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/study-permits/making-application.html"
+    },
+    "more": "<p>境外學簽申請獲批後，移民局會自動簽發訪客簽證或電子旅行證（eTA），毋須另交申請或費用。eTA 有效期為簽發日起五年，或至護照到期，以較早者為準。</p><p class=\"cd-src\">來源：加拿大移民局操作指引；核對日期 2026-12-22。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "獲批之後",
+   "旅行證空白",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">eTA 欄空白 <i>Blank eTA field</i></span><span class=\"ap-v no\">先查清</span></p><p class=\"ap-en\">Letter shows no eTA number</p><div class=\"ap-tags\"><span>查帳戶</span><span>查狀態</span><span>問移民局</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>第一步</dt><dd>請代辦登入 IRCC 帳戶查 eTA 號碼和有效期</dd><dt>第二步</dt><dd>用官方 eTA 狀態查詢工具核對護照號碼</dd><dt>第三步</dt><dd>查不到就用網上表格問移民局</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不要只聽一句「系統異常」就去機場，也不要為了補辦把留學改填成旅遊。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/after-apply-next-steps.html"
+    },
+    "more": "<p>免簽證護照持有人首次獲批學簽時，eTA 會由系統自動簽發。入境信上沒有號碼，應先查 IRCC 帳戶內的批准通知和護照號碼，再用官方狀態查詢工具。仍不能確認，就透過 <a href=\"https://secure.cic.gc.ca/enquiries-renseignements/canada-case-cas-eng.aspx\" target=\"_blank\" rel=\"noopener\">IRCC 網上表格</a> 提供申請編號、UCI 和入境信查詢。</p><p>護照換新後，eTA 不會自動轉到新護照。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-12-22。以官方最新公布為準。</p>",
+    "id": "poe-eta"
+   }
+  ],
+  [
+   "獲批之後",
+   "登機文件",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">登機前核對 <i>Before you fly</i></span><span class=\"ap-v tbd\">出發前</span></p><p class=\"ap-en\">Passport · eTA/TRV · POE letter · LOA</p><div class=\"ap-tags\"><span>護照</span><span>旅行證件</span><span>介紹信</span><span>錄取信</span></div><div class=\"ap-g\"><b>隨身帶</b><dl><dt>證件</dt><dd>有效護照、eTA 或 TRV</dd><dt>信件</dt><dd>入境介紹信、錄取信</dd><dt>備查</dt><dd>資金證明、住宿資料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>旅行證件未確認前先別上機，文件放隨身行李，不要托運。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"
+    },
+    "more": "<p>航空公司會在登機前核對旅行證件。入境時須向邊境官員出示入境介紹信及錄取信，並回答學習計劃相關問題。</p><p class=\"cd-src\">來源：加拿大移民局 IRCC；核對日期 2026-08-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "服務問答",
+   "OTC 幫什麼",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務範圍 <i>Services</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">School choice · Documents · Checklist</p><div class=\"ap-tags\"><span>選校申請</span><span>文件清單</span><span>資金說明</span></div><div class=\"ap-g\"><b>可委託</b><dl><dt>選校</dt><dd>公立學院申請免代辦費</dd><dt>文件</dt><dd>學習計劃、資金說明、翻譯安排</dd><dt>學簽遞交</dt><dd>轉介持牌移民顧問或律師</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先說清楚護照、學歷、目標課程和開學時間，免費初評。</p>",
+   {
+    "chips": [],
+    "more": "<p>OTC 負責前期準備。正式學簽代理由加拿大持牌移民顧問或執業律師處理。不保證錄取及簽證結果。</p>"
+   }
+  ],
+  [
+   "服務問答",
+   "相關頁面",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">加拿大留學 <i>More on Canada</i></span><span class=\"ap-v ok\">延伸</span></p><p class=\"ap-en\">Programmes · Costs · Work · PGWP</p><div class=\"ap-tags\"><span>選校</span><span>費用</span><span>打工</span><span>畢業工簽</span></div><div class=\"ap-g\"><b>再看</b><dl><dt>選校</dt><dd><a href=\"/zh/countries/canada/programmes/\">選校與課程</a></dd><dt>費用</dt><dd><a href=\"/zh/countries/canada/costs/\">費用與城市預算</a></dd><dt>打工</dt><dd><a href=\"/zh/countries/canada/work/\">在讀工作</a></dd><dt>畢業後</dt><dd><a href=\"/zh/countries/canada/pgwp/\">畢業工簽</a></dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學簽之外，先把費用和畢業工簽條件一起看。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "申請時間線",
+     "href": "/zh/countries/canada/application/"
+    },
+    "more": "<p>選校、費用、在讀工作、畢業工簽和申請時間線各有專頁，可從本卡進入。</p>"
+   }
+  ]
+ ]
+}

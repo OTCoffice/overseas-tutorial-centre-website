@@ -201,6 +201,7 @@
    "href": "#topic-1"
   }
  ],
+ "/zh/countries/canada/study-permit": [{"tab": "申請文件", "value": "申請文件", "count": "3 項", "note": "錄取信・省級證明"}, {"tab": "資金證明", "value": "資金證明", "count": "3 項", "note": "生活費 CAD 23,448"}, {"tab": "獲批之後", "value": "獲批之後", "count": "4 項", "note": "入境信・電子旅行證"}, {"tab": "服務問答", "value": "服務問答", "count": "2 項", "note": "免費初評"}],
  "/zh/countries/canada/schools": [
   {
    "label": "公校學費",
@@ -3327,68 +3328,7 @@
    "href": "#sec-otc"
   }
  ],
- "/zh/services/cross-discipline-masters": [
-  {
-   "value": "轉讀商管",
-   "count": "3 項",
-   "note": "英澳加學費與生活費",
-   "href": "#business-budget"
-  },
-  {
-   "value": "路線比較",
-   "count": "4 項",
-   "note": "先選跨多遠",
-   "href": "#sec-route"
-  },
-  {
-   "value": "藝術轉型",
-   "count": "6 項",
-   "note": "管理、科技、教育",
-   "href": "#sec-arts"
-  },
-  {
-   "value": "韓國在讀",
-   "count": "7 項",
-   "note": "微學位 12–15 學分",
-   "href": "#sec-korea"
-  },
-  {
-   "value": "國家選擇",
-   "count": "4 項",
-   "note": "英國一年制",
-   "href": "#sec-country"
-  },
-  {
-   "value": "就業考量",
-   "count": "3 項",
-   "note": "倒推專業",
-   "href": "#sec-job"
-  },
-  {
-   "value": "申請準備",
-   "count": "5 項",
-   "note": "提前一年申請",
-   "href": "#sec-apply"
-  },
-  {
-   "value": "二學位",
-   "count": "4 項",
-   "note": "碩士 1 年起",
-   "href": "#second-degree"
-  },
-  {
-   "value": "常見問題",
-   "count": "4 項",
-   "note": "先試崗位",
-   "href": "#sec-faq"
-  },
-  {
-   "value": "OTC服務",
-   "count": "4 項",
-   "note": "初步諮詢免費",
-   "href": "#sec-otc"
-  }
- ],
+ "/zh/services/cross-discipline-masters": [{"value": "轉讀商管", "count": "6 項", "note": "教育、公管轉商科", "href": "#business-budget"}, {"value": "路線比較", "count": "4 項", "note": "先選跨多遠", "href": "#sec-route"}, {"value": "藝術轉型", "count": "6 項", "note": "管理、科技、教育", "href": "#sec-arts"}, {"value": "韓國在讀", "count": "7 項", "note": "微學位 12–15 學分", "href": "#sec-korea"}, {"value": "國家選擇", "count": "4 項", "note": "英國一年制", "href": "#sec-country"}, {"value": "就業考量", "count": "3 項", "note": "倒推專業", "href": "#sec-job"}, {"value": "申請準備", "count": "5 項", "note": "提前一年申請", "href": "#sec-apply"}, {"value": "二學位", "count": "4 項", "note": "碩士 1 年起", "href": "#second-degree"}, {"value": "常見問題", "count": "4 項", "note": "先試崗位", "href": "#sec-faq"}, {"value": "OTC服務", "count": "4 項", "note": "初步諮詢免費", "href": "#sec-otc"}],
  "/zh/universities/italy/university-of-padua": [
   {
    "value": "學校概況",
@@ -5367,62 +5307,7 @@
    "note": "免費評估・書面報價"
   }
  ],
- "/zh/services/australia-carpenter": [
-  {
-   "tab": "路線總覽",
-   "value": "路線總覽",
-   "count": "4 項",
-   "note": "五步：考英語到永居"
-  },
-  {
-   "tab": "學英語",
-   "value": "學英語",
-   "count": "3 項",
-   "note": "482 雅思 5・永居約 6"
-  },
-  {
-   "tab": "技能評估",
-   "value": "技能評估",
-   "count": "4 項",
-   "note": "中國護照木工有簡化"
-  },
-  {
-   "tab": "找雇主",
-   "value": "找雇主",
-   "count": "4 項",
-   "note": "不能花錢買擔保"
-  },
-  {
-   "tab": "擔保簽證",
-   "value": "擔保簽證",
-   "count": "4 項",
-   "note": "最長 4 年・可帶家人"
-  },
-  {
-   "tab": "工資生活",
-   "value": "工資生活",
-   "count": "3 項",
-   "note": "全職週薪中位 A$1,760"
-  },
-  {
-   "tab": "上工規矩",
-   "value": "上工規矩",
-   "count": "3 項",
-   "note": "白卡必須・綁定雇主"
-  },
-  {
-   "tab": "永居條件",
-   "value": "永居條件",
-   "count": "2 項",
-   "note": "擔保處全職滿兩年"
-  },
-  {
-   "tab": "服務問答",
-   "value": "服務問答",
-   "count": "3 項",
-   "note": "年輕人可先工作度假"
-  }
- ],
+ "/zh/services/australia-carpenter": [{"tab": "路線總覽", "value": "路線總覽", "count": "4 項", "note": "五步：考英語到永居"}, {"tab": "學英語", "value": "學英語", "count": "3 項", "note": "482 雅思 5・永居約 6"}, {"tab": "技能評估", "value": "技能評估", "count": "4 項", "note": "中國護照木工有簡化"}, {"tab": "找雇主", "value": "找雇主", "count": "4 項", "note": "不能花錢買擔保"}, {"tab": "擔保簽證", "value": "擔保簽證", "count": "4 項", "note": "最長 4 年・可帶家人"}, {"tab": "工資生活", "value": "工資生活", "count": "3 項", "note": "全職週薪中位 A$1,760"}, {"tab": "上工規矩", "value": "上工規矩", "count": "3 項", "note": "白卡必須・綁定雇主"}, {"tab": "永居條件", "value": "永居條件", "count": "2 項", "note": "擔保處全職滿兩年"}, {"tab": "細木工留學", "value": "細木工留學", "count": "6 項", "note": "一年課夠不夠・學費"}, {"tab": "服務問答", "value": "服務問答", "count": "3 項", "note": "年輕人可先工作度假"}],
  "/zh/services/japan-care-worker": [
   {
    "tab": "路線總覽",
