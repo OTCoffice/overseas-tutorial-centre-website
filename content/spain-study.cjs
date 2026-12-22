@@ -2,6 +2,9 @@ const {pageShell}=require('../site');
 const a=require('./spain-study.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+// 西班牙留學代辦：每所院校 £50（2026-12-22 使用者確認）。高考規則等非院校卡不加按鈕。
+const payLink='https://buy.stripe.com/5kQdR9dIO5xigwB4mg2cg0h';
+const payable=p=>['public','bachelor','private'].includes(p.subject)&&p.id!=='gaokao';
 const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge ${p.badge==='已截止'||p.badge==='注意'?'warn':''}">${esc(p.badge)}</span></div>
 <h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
@@ -10,7 +13,7 @@ const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}"
 <dl class="em-facts"><div><dt>背景</dt><dd>${esc(p.background)}</dd></div><div><dt>語言</dt><dd>${esc(p.language)}</dd></div></dl>
 <p class="em-deadline"><b>時間</b> ${esc(p.deadline)}</p>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${esc(p.checked || '2026-11-29')}。以下官方頁面相關內容的中文整理，非官方譯文。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
-<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a></div>
+<div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a>${payable(p)?`<a class="cd-s" href="${payLink}?client_reference_id=es-${p.id}" target="_blank" rel="noopener" aria-label="${esc(p.code)} ${esc(p.title)} 代辦 £50">代辦 £50</a>`:''}</div>
 </article>`;
 const groups=[['fund','學費預算'],['apply','申請路線'],['service','OTC 服務']];
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
@@ -44,6 +47,8 @@ ${a.andalusiaIntro}
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
 html body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}
+html body .cd .cd-btns a[href*="buy.stripe.com"],html body .cd .cd-btns a[href*="buy.stripe.com"]:visited{background:#b5272d!important;color:#fff!important;font-weight:700}
+html body .cd .cd-btns a[href*="buy.stripe.com"]:hover{background:#74333a!important;color:#fff!important}
 html body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}
 html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}

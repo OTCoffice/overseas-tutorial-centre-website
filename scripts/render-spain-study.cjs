@@ -2,6 +2,7 @@
 const fs=require('fs'),path=require('path'),{execFileSync}=require('child_process');
 const root=path.resolve(__dirname,'..'),a=require('../content/spain-study.json');
 execFileSync(process.execPath,['scripts/render-herald.cjs','--service','content/spain-study.json'],{cwd:root,stdio:'inherit'});
+execFileSync(process.execPath,['scripts/apply-pay-note.cjs','zh/countries/spain/index.html'],{cwd:root,stdio:'inherit'});
 const file=path.join(root,'zh/search/index.html'),h=fs.readFileSync(file,'utf8');
 const re=/(<script type="application\/json" id="search-data">)([\s\S]*?)(<\/script>)/,m=h.match(re);
 if(!m)throw Error('Chinese search data missing');
