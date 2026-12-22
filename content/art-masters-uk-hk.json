@@ -2,10 +2,10 @@
  "route": "/zh/services/art-masters-uk-hk/",
  "file": "zh/services/art-masters-uk-hk/index.html",
  "slug": "art-masters-uk-hk",
- "titleZh": "藝術碩士｜英國插畫及童書插畫、英港澳藝術課程比較｜海外督導 OTC",
- "summaryZh": "比較英國 8 校 9 個插畫碩士的創作方向、版畫工坊和作品集要求，包括 ARU 兩個學位。另列英國、香港及澳門 12 個藝術與設計課程的學費、成績及語言要求。",
- "shareImageZh": "/assets/social/art-masters-uk-hk-share-20261221.png",
- "socialImageVersion": "v=20261221-us-style",
+ "titleZh": "藝術碩士｜英國插畫、港澳及德國公立設計課程比較｜海外督導 OTC",
+ "summaryZh": "比較英國 8 校 9 個插畫碩士的創作方向、版畫工坊和作品集要求，另列英國、香港、澳門及德國公立院校 15 個藝術與設計課程的學費、成績及語言要求。",
+ "shareImageZh": "/assets/social/art-masters-uk-hk-share-20261222.png",
+ "socialImageVersion": "v=20261222-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
@@ -328,7 +328,11 @@
      "label": "官方說明",
      "href": "https://www.gs.cuhk.edu.hk/programmes/arts/master-fine-arts"
     },
-    "anchor": "sec-hk-uni"
+    "anchor": "sec-hk-uni",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-cuhk-mfa"
+    }
    },
    {
     "subjects": [
@@ -344,6 +348,10 @@
     "primary": {
      "label": "官方說明",
      "href": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-visual-arts"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-hkbu-mava"
     }
    },
    {
@@ -360,6 +368,10 @@
     "primary": {
      "label": "官方說明",
      "href": "https://www.polyu.edu.hk/sd/study/admissions/faq-mdes/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-polyu-mdes"
     }
    },
    {
@@ -376,6 +388,10 @@
     "primary": {
      "label": "官方說明",
      "href": "https://www.scm.cityu.edu.hk/admissions/postgraduate/mfacm"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-cityu-mfa"
     }
    },
    {
@@ -393,7 +409,11 @@
      "label": "官方說明",
      "href": "https://fah.um.edu.mo/wp-content/uploads/2023/11/mfa-chn-2.pdf"
     },
-    "anchor": "sec-mo-uni"
+    "anchor": "sec-mo-uni",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%88%E6%AF%8F%E6%89%80%20%C2%A350%EF%BC%89%EF%BC%9A%E6%BE%B3%E5%A4%A7%E8%97%9D%E7%A2%A9"
+    }
    },
    {
     "subjects": [
@@ -410,31 +430,77 @@
     "primary": {
      "label": "官方說明",
      "href": "https://www.must.edu.mo/images/pdf/MasterFT_Non_Macao_residents.pdf"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%88%E6%AF%8F%E6%89%80%20%C2%A350%EF%BC%89%EF%BC%9A%E6%BE%B3%E7%A7%91%E7%BE%8E%E7%A2%A9"
     }
    },
    {
     "subjects": [
      "設計"
     ],
-    "directions": [
-     "視覺傳達",
-     "產品設計",
-     "跨媒體"
-    ],
+    "directions": [],
     "tab": "de",
     "id": "anhalt-integrated-design",
     "region": "德紹",
-    "title": "安哈爾特綜合設計",
+    "title": "安哈爾特設計",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">安哈爾特應用科技大學 <i>Hochschule Anhalt</i></span></p><p class=\"ap-en\">Integrated Design MA</p><div class=\"ap-g\"><dl><dt>學制</dt><dd>2年，英語授課，120 ECTS</dd><dt>學費</dt><dd>€800／學期，另有學期費€322.80</dd><dt>入學</dt><dd>相關本科180 ECTS、IELTS 7.0、作品集及畢業後12個月相關工作經驗</dd></dl></div>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">安哈爾特應用科技大學 <i>Hochschule Anhalt</i></span></p><p class=\"ap-en\">Integrated Design MA</p><div class=\"ap-tags\"><span>英語授課</span><span>冬夏兩季入學</span><span>鄰近包豪斯</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>德紹 Dessau</dd><dt>學制</dt><dd>4 學期，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">€800／學期，另學期費 €322.80</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；相關本科 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0；托福對照見官網</dd><dt>材料</dt><dd>作品集＋畢業後 12 個月相關工作經驗</dd><dt>截止</dt><dd>冬季 12/15–4/30；夏季 7/15–10/31（uni-assist）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>校區緊鄰德紹包豪斯，整合視覺傳達、產品設計與時基媒體。</p>",
     "more": "<p>國際申請經uni-assist，冬季入學官網列12月15日至4月30日；夏季7月15日至10月31日。四學期學費按現行標準為€3,200，另計學期費及生活費。費用與日期以當期公告為準。</p>",
     "primary": {
-     "label": "官方課程",
+     "label": "官方說明",
      "href": "https://www.hs-anhalt.de/en/degree-programs/mid.html"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%88%E6%AF%8F%E6%89%80%20%C2%A350%EF%BC%89%EF%BC%9A%E5%AE%89%E5%93%88%E7%88%BE%E7%89%B9%E8%A8%AD%E8%A8%88"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "de",
+    "id": "kisd-idr",
+    "region": "科隆",
+    "title": "科隆設計研究",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科隆應用科技大學・科隆國際設計學院 <i>TH Köln · Köln International School of Design (KISD)</i></span></p><p class=\"ap-en\">Integrated Design Research MA</p><div class=\"ap-tags\"><span>英語授課</span><span>不另收學費</span><span>跨領域</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>科隆 Köln</dd><dt>學費</dt><dd class=\"ap-fee\">不分國籍，每學期約 €300（含區域交通票）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；設計或相關學士，至少 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">托福網考 72（舊制）；亦收雅思，官網未列雅思分數</dd><dt>材料</dt><dd>作品集＋動機信＋推薦信</dd><dt>截止</dt><dd>uni-assist 2027 年 2 月中重開；確切日期以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>分材料系統、社會創新、城市資源、視覺文化四個主題群，以研究帶動設計。</p>",
+    "more": "<h4>費用</h4><p>官網列每學期約 €300，歐盟與非歐盟學生相同；另建議預算食宿等每月 €1,000–1,200。</p><h4>入學</h4><p>須有設計或相關學士學位。非設計本科可以申請，但要在動機信和作品集說清楚轉向理由。另有能力評核。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p><ul><li><a href=\"https://kisd.de/en/application/ma-integrated-design/application-process/\" target=\"_blank\" rel=\"noopener\">KISD：申請流程</a></li><li><a href=\"https://kisd.de/en/application/ma-integrated-design/application-master/\" target=\"_blank\" rel=\"noopener\">KISD：碩士常見問題</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kisd.de/en/application/ma-integrated-design/application-process/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%88%E6%AF%8F%E6%89%80%20%C2%A350%EF%BC%89%EF%BC%9A%E7%A7%91%E9%9A%86%E8%A8%AD%E8%A8%88%E7%A0%94%E7%A9%B6"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "de",
+    "id": "fhp-design",
+    "region": "波茨坦",
+    "title": "波茨坦設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">波茨坦應用科技大學 <i>Fachhochschule Potsdam (FHP)</i></span></p><p class=\"ap-en\">Design MA</p><div class=\"ap-tags\"><span>英語或德語</span><span>免學費</span><span>鄰近柏林</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>波茨坦 Potsdam</dd><dt>學制</dt><dd>4 學期 120 ECTS；240 ECTS 本科可讀 2 學期（德語）</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €380</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；本科學位，4 學期制至少 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">英語組最低 B2，語言證明細則見官網</dd><dt>材料</dt><dd>須先通過能力測試</dd><dt>截止</dt><dd>能力測試報名 2027/1/1–4/1；入學申請 5/15–7/15</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>英語組「後數位設計」研究介面、演算法與數據，並可與台北科技大學修雙學位。</p>",
+    "more": "<h4>費用</h4><p>不收學費，每學期繳學期費，按學年調整。住宿、保險和生活費另計。</p><h4>方向</h4><p>英語組 Postdigital Design；德語組 Design as Narrative Practice。先通過能力測試，再遞交入學申請。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p><ul><li><a href=\"https://www.fh-potsdam.de/en/study-further-education/degree-programmes/design-ma\" target=\"_blank\" rel=\"noopener\">FH Potsdam：Design MA</a></li><li><a href=\"https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11088/\" target=\"_blank\" rel=\"noopener\">DAAD：課程與費用</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.fh-potsdam.de/en/study-further-education/degree-programmes/design-ma"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%88%E6%AF%8F%E6%89%80%20%C2%A350%EF%BC%89%EF%BC%9A%E6%B3%A2%E8%8C%A8%E5%9D%A6%E8%A8%AD%E8%A8%88"
     }
    }
   ],
-  "footer": "<p>學費、截止日及要求以各校官方最新公布為準。插畫課程核對於 2026 年 12 月 21 日，其餘課程資料核對於 12 月 9 日。托福自 2026 年 1 月起改為 1–6 分新制，各校對照分數見官網。OTC 提供選校、作品集、文書及申請遞交協助，費用逐課程確認，不保證錄取結果。</p>",
+  "footer": "<p>學費、截止日及要求以各校官方最新公布為準。插畫課程核對於 2026 年 12 月 21 日，德國課程核對於 12 月 22 日，其餘課程資料核對於 12 月 9 日。托福自 2026 年 1 月起改為 1–6 分新制，各校對照分數見官網。OTC 提供選校、作品集、文書及申請遞交協助，港澳及德國院校申請代辦每所 £50，學校報名費、語言考試、認證及簽證等第三方費用另計，其他院校費用逐課程確認，不保證錄取結果。</p>",
   "deadlines": {
    "csm-mafa": "中央聖馬丁第二輪 2027/2/17",
    "rca-cap": "皇家藝術學院下一輪 2027/1/8",
