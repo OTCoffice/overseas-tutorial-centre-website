@@ -11,7 +11,7 @@ const FILTER = args.find(a => !a.startsWith('--')) || '';
 const SKIP_DIRS = new Set(['node_modules', 'screenshots', 'tests', 'docs', 'content', 'scripts', 'assets', 'lib', 'db', 'api', '.git']);
 // 頁面自有特製題頭（地球儀、歐洲路線、慶熙大學橫幅、主頁），或屬應用頁，不另加 hero
 const HERO_SKIP = new Set(['/', '/zh/', '/en/', '/zh/global-guide/', '/zh/services/europe-mobility-pathways/',
-  '/countries/south-korea/kyung-hee-university/', '/zh/countries/south-korea/kyung-hee-university/', '/lms-review/']);
+  '/countries/south-korea/kyung-hee-university/', '/lms-review/']);
 const BACK_SKIP = new Set(['/', '/zh/', '/en/']);
 const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
 const HERO_RE = /class="[^"]*\b(hero|service-native-header|page-hero)[\w-]*\b/;

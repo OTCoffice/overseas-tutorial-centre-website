@@ -1,10 +1,945 @@
 {
-  "slug": "kyung-hee-university",
-  "path": "/zh/countries/south-korea/kyung-hee-university/",
-  "titleZh": "慶熙大學申請支援｜選科、文件與免費初步評估",
-  "summaryZh": "海外督導 OTC 慶熙大學申請支援：先核對學歷、韓語與校區，整理英語專業選擇、文件和時程。符合服務範圍的申請免代辦服務費，院校及第三方費用另計。",
-  "shareImageZh": "/assets/social/khu-application-service-02ead9ecd5be.png",
-  "socialImageVersion": "v=20260915-service-1",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 630
+ "slug": "kyung-hee-university",
+ "name": "慶熙大學",
+ "sub": "本科・插班・大學院・語學堂",
+ "summary": "慶熙大學韓語要求、兩個校區學院、學費、獎學金和報名日期，新生、插班、碩士分開列明。",
+ "summaryZh": "慶熙大學申請：TOPIK 三級、四級分別能報什麼，首爾與國際校區 17 個學院，本科及碩士學費、獎學金、2027 報名日期、語學堂和宿舍。",
+ "audience": "想到慶熙大學讀本科、插班、碩士或語學堂的學生。",
+ "items": [
+  [
+   "選校定位",
+   "本科、插班或大學院。"
+  ],
+  [
+   "文書",
+   "自我介紹和學習計劃修改。"
+  ],
+  [
+   "材料遞交",
+   "公證清單、遞交與補件。"
+  ],
+  [
+   "語學銜接",
+   "韓語不夠先安排語學堂。"
+  ]
+ ],
+ "materials": "最高學歷及成績單、韓語或英語成績、想讀專業、計劃入學時間、每年預算。",
+ "english": "KYUNG HEE UNIVERSITY",
+ "line": "Seoul / Global Campus / TOPIK",
+ "related": "/zh/services/korea-undergraduate-application/",
+ "relatedName": "韓國本科",
+ "relatedLinks": [
+  [
+   "/zh/services/korea-transfer-application/",
+   "韓國插班"
+  ],
+  [
+   "/zh/services/korea-masters-application/",
+   "韓國碩士"
+  ],
+  [
+   "/zh/services/korea-arts-management/",
+   "韓國藝管"
+  ]
+ ],
+ "feeScope": "初步評估免費，代辦收費見上方「代辦費用」卡，開始前書面確認。",
+ "thirdPartyCosts": "報名費、語言考試、翻譯公證、學費、住宿、保險和簽證費由學生自付。",
+ "outcomes": "錄取和獎學金由學校決定，簽證由主管機關審批，OTC 不作保證。",
+ "path": "/zh/countries/south-korea/kyung-hee-university/",
+ "titleZh": "慶熙大學｜TOPIK 三級能報的專業、學費與 2027 申請｜海外督導 OTC",
+ "shareImageZh": "/assets/social/kyung-hee-university-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-23",
+ "intro": "慶熙大學 QS 2027 排名第 309，分首爾和龍仁兩個校區。韓語授課的本科新生 TOPIK 3 級可報，插班要 4 級，一般大學院多數要 4 級，經營大學院 3 級可報。2027 年 3 月入學已截止，9 月入學往年在 4 月和 6 月報名。",
+ "groups": [
+  {
+   "label": "學校概況",
+   "id": "overview",
+   "desc": "學校、校區、申請資格",
+   "anchor": "sec-overview",
+   "tab": "學校概況"
+  },
+  {
+   "label": "語言門檻",
+   "id": "language",
+   "desc": "三級、四級分別能報什麼",
+   "anchor": "sec-language",
+   "tab": "語言門檻"
+  },
+  {
+   "label": "首爾校區",
+   "id": "seoul",
+   "desc": "本科學院",
+   "anchor": "sec-seoul",
+   "tab": "首爾校區"
+  },
+  {
+   "label": "國際校區",
+   "id": "global",
+   "desc": "本科學院",
+   "anchor": "sec-global",
+   "tab": "國際校區"
+  },
+  {
+   "label": "大學院",
+   "id": "grad",
+   "desc": "碩士課程",
+   "anchor": "sec-grad",
+   "tab": "大學院"
+  },
+  {
+   "label": "學費獎學",
+   "id": "cost",
+   "desc": "本科與碩士",
+   "anchor": "sec-cost",
+   "tab": "學費獎學"
+  },
+  {
+   "label": "申請時程",
+   "id": "dates",
+   "desc": "日期與材料",
+   "anchor": "sec-dates",
+   "tab": "申請時程"
+  },
+  {
+   "label": "語學住宿",
+   "id": "living",
+   "desc": "語學堂與宿舍",
+   "anchor": "sec-living",
+   "tab": "語學住宿"
+  },
+  {
+   "label": "申請服務",
+   "id": "service",
+   "desc": "評估與代辦",
+   "anchor": "sec-service",
+   "tab": "申請服務"
+  }
+ ],
+ "cards": [
+  [
+   "學校概況",
+   "申請五步",
+   "慶熙",
+   "<p class=\"ap-hl\"><b>重點：</b>先定本科、插班還是大學院，三條路的韓語門檻不同。</p>",
+   {
+    "group": "overview",
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "定身分",
+      "key": "新生、插班<em>還是大學院</em>",
+      "text": "新生三級，插班四級，大學院多數四級。",
+      "tag": "語言門檻"
+     },
+     {
+      "label": "定校區",
+      "key": "首爾<em>或國際</em>",
+      "text": "文商酒店在首爾，理工設計多在龍仁。",
+      "tag": "兩個校區"
+     },
+     {
+      "label": "考韓語",
+      "key": "報名前<em>先拿成績</em>",
+      "text": "報名時成績要在有效期內。",
+      "tag": "TOPIK"
+     },
+     {
+      "label": "備材料",
+      "key": "公證認證<em>提早辦</em>",
+      "text": "學歷、親屬關係都要翻譯公證。",
+      "tag": "材料清單"
+     },
+     {
+      "label": "網上報名",
+      "key": "秋季往年<em>4 月、6 月</em>",
+      "text": "網申後紙本材料也要按期寄到。",
+      "tag": "申請時程"
+     }
+    ]
+   }
+  ],
+  [
+   "學校概況",
+   "學校簡介",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">慶熙大學 <i>Kyung Hee University</i></span><span class=\"ap-v ok\">QS 2027 第 309</span></p><p class=\"ap-en\">Private university · Founded 1949</p><div class=\"ap-tags\"><span>私立綜合</span><span>兩個校區</span><span>1949 年創校</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>首爾校區</dt><dd class=\"ap-score\">東大門區，人文、社科、經營、酒店觀光、理科、醫藥</dd><dt>國際校區</dt><dd class=\"ap-score\">京畿道龍仁，工程、電子、軟體、外語、設計、體育</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>酒店觀光、韓醫和藝術在韓國很有名，兩個校區的學院不同，報名前先看清在哪上課。</p>",
+   {
+    "group": "overview",
+    "chips": [],
+    "id": "overview",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://intl.hkbu.edu.hk/f/partner/596/Kyung_Hee_University_Information_Sheet_2027_2028.pdf"
+    },
+    "more": "<p>慶熙大學 2027-28 學年交換生資料表列明兩個校區的學院。首爾校區設人文、政經、經營、酒店觀光、理科、生活科學等學院；國際校區設工程、軟體、電子資訊、應用科學、生命科學、國際、外國語、藝術設計等學院。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "學校概況",
+   "國籍條件",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">外國人招生 <i>International admission</i></span><span class=\"ap-v tbd\">逐人核對</span></p><p class=\"ap-en\">Who can apply</p><div class=\"ap-tags\"><span>本人外國籍</span><span>父母外國籍</span><span>學歷完整</span></div><div class=\"ap-g\"><b>基本條件</b><dl><dt>本人及父母</dt><dd class=\"ap-score\">均非韓國籍</dd><dt>高中</dt><dd class=\"ap-score\">正規高中畢業或應屆</dd><dt>不接受</dt><dd class=\"ap-no\">同等學力考試、在家教育、網路教育</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>父母任一方有韓國籍，要走其他招生途徑，先問清楚再備材料。</p>",
+   {
+    "group": "overview",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "more": "<p>外國人本科招生要求本人及父母均為外國籍，並核對取得外國籍的時間。雙重國籍並持有韓國籍者不能報。同等學力考試、在家教育、函授或成人教育學歷不接受。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語言門檻",
+   "本科新生",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新生 <i>Freshman</i></span><span class=\"ap-v ok\">三級可報</span></p><p class=\"ap-en\">TOPIK 3 · Korean track</p><div class=\"ap-tags\"><span>韓語授課</span><span>多數學系</span><span>畢業要四級</span></div><div class=\"ap-g\"><b>韓語授課</b><dl><dt>TOPIK</dt><dd class=\"ap-yes\">3 級</dd><dt>可替代</dt><dd class=\"ap-score\">慶熙韓語考試 3 級、語學院中級 2、世宗學堂中級 1 等</dd></dl></div><div class=\"ap-g\"><b>例外</b><dl><dt>大數據應用</dt><dd class=\"ap-no\">TOPIK 6，另要求高中成績前 10%</dd><dt>畢業前</dt><dd class=\"ap-tbd\">須達到 TOPIK 4</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三級能進門，入學後還要補修韓語課，早點考到四級更輕鬆。</p>",
+   {
+    "group": "language",
+    "chips": [],
+    "id": "khu-topik3",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "more": "<p>2027 年春季韓語授課新生須有 TOPIK 3 級或認可的同等資格。大數據應用學系另要求 TOPIK 6 級、高中成績前 10% 及數學平均 90 分以上。入學時未達 TOPIK 4 的新生須修讀韓語課程，畢業前提交 4 級證書。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語言門檻",
+   "本科插班",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">插班 <i>Transfer</i></span><span class=\"ap-v no\">三級不夠</span></p><p class=\"ap-en\">TOPIK 4 · Korean track</p><div class=\"ap-tags\"><span>韓語四級</span><span>修滿兩年</span><span>專科可報</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>TOPIK</dt><dd class=\"ap-no\">4 級</dd><dt>學歷</dt><dd class=\"ap-score\">四年制大學讀滿四學期，或二至三年制專科畢業</dd><dt>學分</dt><dd class=\"ap-score\">一般要修滿原校畢業學分的一半</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專科畢業可以插班，只有三級就先衝四級，或考慮從大一讀起。</p>",
+   {
+    "group": "language",
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-transfer-application/"
+    },
+    "more": "<p>慶熙 2025 年春季簡章列明，插班生須在全日制大學修滿兩年（四學期，假期學期除外）以上，或持二至三年制大專學歷，應屆也可報。史學、社會學、經濟、化學、美術等系對原來的專業有限制。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語言門檻",
+   "英授本科",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英語授課 <i>English track</i></span><span class=\"ap-v ok\">免韓語</span></p><p class=\"ap-en\">Taught in English</p><div class=\"ap-tags\"><span>雅思 6.0</span><span>托福 80</span><span>幾個學系</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>雅思</dt><dd class=\"ap-score\">6.0</dd><dt>托福</dt><dd class=\"ap-score\">80（2026 年 1 月 21 日後新版 4.0）</dd></dl></div><div class=\"ap-g\"><b>學系</b><dl><dt>首爾</dt><dd class=\"ap-score\">經營、全球酒店觀光</dd><dt>國際</dt><dd class=\"ap-score\">國際學部、亞洲學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不想等韓語成績就走英授，但能選的學系很少。</p>",
+   {
+    "group": "language",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "more": "<p>英語授課途徑按托福 80（新版 4.0）、雅思 6.0 或新 TEPS 327 審核，以英語為母語者免交。英授學生畢業不要求 TOPIK 4。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語言門檻",
+   "大學院韓語",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>Graduate School</i></span><span class=\"ap-v tbd\">多數四級</span></p><p class=\"ap-en\">TOPIK 4 or equivalent</p><div class=\"ap-tags\"><span>TOPIK 4</span><span>五選一</span><span>碩博通用</span></div><div class=\"ap-g\"><b>符合一項即可</b><dl><dt>TOPIK</dt><dd class=\"ap-score\">4 級</dd><dt>學歷</dt><dd class=\"ap-score\">海外大學韓語系畢業</dd><dt>在韓就讀</dt><dd class=\"ap-score\">大學或大學院滿四學期</dd><dt>課程</dt><dd class=\"ap-score\">社會統合課程 4 階段或世宗學堂中級 2</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓語系畢業可以不考 TOPIK，其他專業多數要四級。</p>",
+   {
+    "group": "language",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>2027 年春季一般大學院外國人簡章：要求韓語基本資格的學系，申請人須符合五項之一。世宗學堂證書不接受線上課程；TOPIK 網考成績接受，試行考試不接受。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語言門檻",
+   "英語替代",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>English instead of Korean</i></span><span class=\"ap-v ok\">雅思可換</span></p><p class=\"ap-en\">IELTS 6.0 / TOEFL 80</p><div class=\"ap-tags\"><span>雅思 6.0</span><span>托福 80</span><span>部分學系</span></div><div class=\"ap-g\"><b>韓語或英語二選一</b><dl><dt>首爾</dt><dd class=\"ap-yes\">英語英文、應用英語口筆譯、融合韓國學、物理、化學、生物</dd><dt>國際</dt><dd class=\"ap-yes\">物理、機械工程、建築、大數據應用、電子資訊融合</dd></dl></div><div class=\"ap-g\"><b>只看英語</b><dl><dt>學系</dt><dd class=\"ap-score\">數學、資訊顯示、英美語文化</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓語不到四級、雅思有 6.0，可以從這些學系裡挑。</p>",
+   {
+    "group": "language",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>簡章按學系列明語言類別。KHU-KIST 融合科學技術學系韓語、英語兩項都要。以上為 2027 年春季安排，秋季以新簡章為準。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "首爾校區",
+   "文科學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "文科學院",
+    "en": "College of Humanities",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "國語國文、史學、哲學、英語英文、應用英語口筆譯",
+    "fee": "₩497.7 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "新生 TOPIK 3；插班 TOPIK 4",
+    "tag": "收插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "首爾校區",
+   "政經學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "政經學院",
+    "en": "College of Politics and Economics",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "政治外交、行政、社會、經濟、貿易、媒體",
+    "fee": "₩497.7 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "新生 TOPIK 3；行政、貿易、媒體只收新生",
+    "tag": "部分插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "首爾校區",
+   "經營學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "經營學院",
+    "en": "College of Business Administration",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "經營、會計稅務、大數據應用；經營另有英授",
+    "fee": "₩497.7 萬／學期（2026 秋）；大數據 ₩578.5 萬",
+    "len": "4 年制",
+    "req": "TOPIK 3；大數據 TOPIK 6；英授雅思 6.0",
+    "tag": "有英授",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "首爾校區",
+   "酒店觀光學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "酒店觀光學院",
+    "en": "College of Hotel and Tourism Management",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "酒店會展經營、烹調飲食設計、觀光、文化娛樂、全球酒店觀光",
+    "fee": "₩497.7–671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "TOPIK 3；全球酒店觀光雅思 6.0",
+    "tag": "招牌專業",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "首爾校區",
+   "理科學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "理科學院",
+    "en": "College of Sciences",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "數學、物理、化學、生物、地理、未來資訊顯示",
+    "fee": "₩578.5–671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "TOPIK 3；化學、地理收插班",
+    "tag": "部分插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "首爾校區",
+   "生活科學學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "生活科學學院",
+    "en": "College of Human Ecology",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "兒童家族、居住環境、服裝、食品營養",
+    "fee": "₩578.5 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "TOPIK 3；只收新生",
+    "tag": "只收新生",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "首爾校區",
+   "自由專業學部",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "自由專業學部",
+    "en": "Global Business Track",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "全球商務（Global Business）方向",
+    "fee": "₩671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "2025 秋簡章要求 TOPIK 6",
+    "tag": "門檻最高",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "首爾校區",
+   "音樂美術舞蹈",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "seoul",
+    "zh": "音樂美術舞蹈",
+    "en": "Music, Fine Arts, Dance",
+    "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
+    "prog": "作曲、聲樂、器樂；韓國畫、繪畫、雕塑；舞蹈",
+    "fee": "以當期簡章為準",
+    "len": "4 年制",
+    "req": "TOPIK 3；另考術科或交作品，只在第二批招生",
+    "tag": "第二批",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "工程學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "工程學院",
+    "en": "College of Engineering",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "機械、產業經營、核能、新材料、環境、化工、土木、建築",
+    "fee": "₩671.8 萬／學期（2026 秋）",
+    "len": "4 年制；建築學 5 年",
+    "req": "TOPIK 3；化工、土木、建築只收新生",
+    "tag": "部分插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "電子資訊學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "電子資訊學院",
+    "en": "College of Electronics and Information",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "電子工程、半導體工程、生醫工程",
+    "fee": "₩671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "新生 TOPIK 3；插班 TOPIK 4",
+    "tag": "收插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "軟體學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "軟體學院",
+    "en": "College of Software",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "計算機工程、人工智能、軟體融合",
+    "fee": "₩671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "TOPIK 3；人工智能、軟體融合只收新生",
+    "tag": "部分插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "應用科學學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "應用科學學院",
+    "en": "College of Applied Science",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "應用數學、應用物理、應用化學、宇宙科學",
+    "fee": "₩671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "新生 TOPIK 3；插班 TOPIK 4",
+    "tag": "收插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "生命科學學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "生命科學學院",
+    "en": "College of Life Sciences",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "遺傳生命、食品生命、融合生物新材料、智慧農業",
+    "fee": "₩671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "新生 TOPIK 3；插班 TOPIK 4",
+    "tag": "收插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "國際學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "國際學院",
+    "en": "College of International Studies",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "國際學部、亞洲學（英語授課）",
+    "fee": "亞洲學 ₩628.2 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "雅思 6.0 或托福 80",
+    "tag": "全英授",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "外國語學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "外國語學院",
+    "en": "College of Foreign Language and Literature",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "法、西、俄、中、日、韓國語；英美文學與文化",
+    "fee": "₩497.7 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "新生 TOPIK 3；插班 TOPIK 4",
+    "tag": "收插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "藝術設計學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "藝術設計學院",
+    "en": "College of Art and Design",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "工業設計、視覺設計、景觀、服裝、數位內容、陶藝、流行音樂、影視電影",
+    "fee": "₩671.8 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "TOPIK 3；多數要作品集或術科",
+    "tag": "收插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "國際校區",
+   "體育學院",
+   "慶熙",
+   "",
+   {
+    "mini": true,
+    "group": "global",
+    "zh": "體育學院",
+    "en": "College of Physical Education",
+    "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
+    "prog": "體育、運動醫學、高爾夫產業、跆拳道、運動指導",
+    "fee": "₩647.6 萬／學期（2026 秋）",
+    "len": "4 年制",
+    "req": "新生 TOPIK 3；插班 TOPIK 4",
+    "tag": "收插班",
+    "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020",
+    "hrefLabel": "簡章 ↗"
+   }
+  ],
+  [
+   "大學院",
+   "首爾碩士",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>Seoul Campus</i></span><span class=\"ap-v ok\">多數招外國人</span></p><p class=\"ap-en\">Master’s in Seoul</p><div class=\"ap-tags\"><span>人文社科</span><span>經營觀光</span><span>醫藥藝術</span></div><div class=\"ap-g\"><b>學系</b><dl><dt>人文社科</dt><dd class=\"ap-score\">國語國文、英語英文、史學、社會、媒體、教育</dd><dt>經營觀光</dt><dd class=\"ap-score\">經營、會計、酒店服務、觀光、會展、烹調外食</dd><dt>藝術</dt><dd class=\"ap-score\">音樂、美術、舞蹈</dd></dl></div><div class=\"ap-g\"><b>學費</b><dl><dt>人文社科</dt><dd class=\"ap-fee\">₩533.8 萬／學期（2026）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>白天上課、要做研究，適合想寫論文或讀博的人。</p>",
+   {
+    "group": "grad",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>2027 年春季一般大學院在首爾校區招收人文社科、自然科學、藝術體育、醫學及學科間協同課程。議會選舉政黨、醫藥科學等少數學系不招碩士。各系可能只看書面材料，也可能要面試、術科或作品集。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "大學院",
+   "國際碩士",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>Global Campus</i></span><span class=\"ap-v ok\">理工設計</span></p><p class=\"ap-en\">Master’s in Yongin</p><div class=\"ap-tags\"><span>工程</span><span>軟體人工智能</span><span>設計影視</span></div><div class=\"ap-g\"><b>學系</b><dl><dt>工程</dt><dd class=\"ap-score\">機械、化工、電子、計算機、人工智能、半導體</dd><dt>藝術</dt><dd class=\"ap-score\">視覺設計、工業設計、數位藝術、影視、流行音樂</dd><dt>語言</dt><dd class=\"ap-score\">英美語文化、東亞語文、歐洲語文、國際韓國語文化</dd></dl></div><div class=\"ap-g\"><b>學費</b><dl><dt>工程</dt><dd class=\"ap-fee\">₩725.6 萬／學期（2026）</dd><dt>藝術</dt><dd class=\"ap-fee\">₩740 萬／學期（2026）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理工、設計類報國際校區，生活費比首爾市區低一些。</p>",
+   {
+    "group": "grad",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>國際校區簡章列出人文社科、自然科學、工程、藝術體育及協同課程。自然科學、工程及協同課程須交原校教授推薦信；首爾校區則是自然科學、醫學及協同課程要交。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "大學院",
+   "經營大學院",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">特殊大學院 <i>Graduate School of Business</i></span><span class=\"ap-v ok\">三級可報</span></p><p class=\"ap-en\">MBA · International class</p><div class=\"ap-tags\"><span>四個學期</span><span>傍晚上課</span><span>可不寫論文</span></div><div class=\"ap-g\"><b>韓語班</b><dl><dt>專業</dt><dd class=\"ap-score\">戰略經營、人工智能商務、亞洲經營、文化藝術經營</dd><dt>語言</dt><dd class=\"ap-yes\">TOPIK 3，畢業前達 4 級</dd><dt>學費</dt><dd class=\"ap-fee\">約 ₩607 萬／學期（2026 春）</dd></dl></div><div class=\"ap-g\"><b>中文班</b><dl><dt>專業</dt><dd class=\"ap-score\">只有亞洲經營</dd><dt>學費</dt><dd class=\"ap-fee\">約 ₩898 萬／學期（2026 春）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓語三級想讀碩士，這是慶熙最直接的一條路。</p>",
+   {
+    "group": "grad",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://khmba.khu.ac.kr/khmba_kor/user/bbs/BMSR00040/view.do?boardId=513898&menuNo=10800152"
+    },
+    "more": "<p>經營大學院外國人國際班按韓語、中文等軌道招生，韓語軌道部分課程有同聲傳譯，論文或替代科目二選一。上課多在週一至週五 18:50–22:00。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "大學院",
+   "文藝經營",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">經營大學院 <i>Arts and Culture Management</i></span><span class=\"ap-v ok\">三級可報</span></p><p class=\"ap-en\">Arts & Culture Management MBA</p><div class=\"ap-tags\"><span>博物館美術館</span><span>演出</span><span>文化政策</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>語言</dt><dd class=\"ap-yes\">TOPIK 3，畢業前達 4 級</dd><dt>秋季報名</dt><dd class=\"ap-score\">往年 4–5 月</dd><dt>學位</dt><dd class=\"ap-score\">藝術經營學碩士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學音樂、美術、表演想轉管理的，先看這個專業。</p>",
+   {
+    "group": "grad",
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-arts-management/"
+    },
+    "more": "<p>文化藝術經營只設在韓語軌道。站內專頁列有慶熙與中央、東國、弘益等校的學費、上課時間和論文要求對比。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "大學院",
+   "中文方向",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東亞語言文學 <i>Chinese concentration</i></span><span class=\"ap-v tbd\">四級或替代</span></p><p class=\"ap-en\">East-Asian Language and Literature</p><div class=\"ap-tags\"><span>國際校區</span><span>書面審查</span><span>遠程面試</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>校區</dt><dd class=\"ap-no\">國際校區，不在首爾</dd><dt>學費</dt><dd class=\"ap-fee\">₩533.8 萬／學期；入學金 ₩100 萬</dd><dt>兩年合計</dt><dd class=\"ap-fee\">約 ₩2,235 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中文系學生想在韓國讀碩可以考慮，留意上課地點在龍仁。</p>",
+   {
+    "group": "grad",
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-masters-application/"
+    },
+    "more": "<p>按 2026 年人文社科碩士費率，以四學期估算純學費 ₩21,352,000，連一次入學金為 ₩22,352,000，未計獎學金及雜費。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "大學院",
+   "大學院材料",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>Documents</i></span><span class=\"ap-v tbd\">原件郵寄</span></p><p class=\"ap-en\">Application documents</p><div class=\"ap-tags\"><span>學信網報告</span><span>推薦信</span><span>親屬關係</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>學歷</dt><dd class=\"ap-score\">畢業證明、成績單原件，中國學生加學信網報告</dd><dt>家庭</dt><dd class=\"ap-score\">父母國籍及親屬關係證明</dd><dt>文書</dt><dd class=\"ap-score\">自我介紹、學習計劃</dd><dt>資金</dt><dd class=\"ap-fee\">₩2,000 萬以上存款，錄取後交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>證明文件只收原件，掃描件和傳真不算，寄送時間要留足。</p>",
+   {
+    "group": "grad",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>證明文件須交原件，以掛號寄出；無法重開的文件可做原件核對公證，護照交影印本。存款證明可用本人、父母或兄弟姐妹名義，開立日期須在申請標準入學許可書前 30 日內。報名費 ₩167,000，不退。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "學費獎學",
+   "本科學費",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">本科 <i>Undergraduate tuition</i></span><span class=\"ap-v tbd\">按學院</span></p><p class=\"ap-en\">Per semester · 2026 autumn</p><div class=\"ap-tags\"><span>每學期</span><span>每年兩學期</span><span>會調整</span></div><div class=\"ap-g\"><b>韓元</b><dl><dt>人文社科經營</dt><dd class=\"ap-fee\">497.7 萬</dd><dt>理科、生活科學</dt><dd class=\"ap-fee\">578.5 萬</dd><dt>體育</dt><dd class=\"ap-fee\">647.6 萬</dd><dt>工程、設計</dt><dd class=\"ap-fee\">671.8 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文商科一年約 995 萬韓元，按 1 元人民幣兌 200 韓元估算，約 5 萬元。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "more": "<p>2026 年第二學期每學期收費：人文、社會、經營 ₩4,977,400；大數據、烹調、生活科學、理科 ₩5,785,400；亞洲學 ₩6,282,400；體育 ₩6,476,400；全球酒店觀光、未來資訊顯示及國際校區工程、理科、藝術設計 ₩6,718,400。數字引自簡章的第三方整理。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "學費獎學",
+   "碩士學費",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>Master’s tuition</i></span><span class=\"ap-v tbd\">按學科</span></p><p class=\"ap-en\">Per semester · 2026</p><div class=\"ap-tags\"><span>每學期</span><span>兩校區同價</span><span>另有入學金</span></div><div class=\"ap-g\"><b>韓元</b><dl><dt>人文社科</dt><dd class=\"ap-fee\">533.8 萬</dd><dt>理科</dt><dd class=\"ap-fee\">640.8 萬</dd><dt>工程</dt><dd class=\"ap-fee\">725.6 萬</dd><dt>藝術</dt><dd class=\"ap-fee\">740 萬</dd><dt>入學金</dt><dd class=\"ap-fee\">100 萬，只交一次</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文科碩士兩年學費連入學金約 2,235 萬韓元，約 11 萬元人民幣。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>2026 學年碩士每學期學費：人文社科 ₩5,338,000、體育 ₩6,344,000、理科 ₩6,408,000、工程 ₩7,256,000、藝術 ₩7,400,000、藥學 ₩7,730,000、醫學類 ₩8,132,000。首爾另收雜費 ₩42,000，國際校區 ₩15,000。2027 學年可能調整。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "學費獎學",
+   "本科獎學",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">本科新生 <i>Undergraduate scholarships</i></span><span class=\"ap-v ok\">五級減半</span></p><p class=\"ap-en\">Based on TOPIK or English</p><div class=\"ap-tags\"><span>看韓語等級</span><span>首學期</span><span>按期補交</span></div><div class=\"ap-g\"><b>首學期學費</b><dl><dt>TOPIK 6</dt><dd class=\"ap-yes\">全免</dd><dt>TOPIK 5</dt><dd class=\"ap-yes\">減 50%</dd><dt>雅思 7.5</dt><dd class=\"ap-yes\">英授途徑全免</dd></dl></div><div class=\"ap-g\"><b>其他</b><dl><dt>工科生</dt><dd class=\"ap-score\">成績前 50% 減半，保持均分 3.0 可續四年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三四級沒有這項減免，考到五級，首學期就省一半。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "more": "<p>2027 年春季簡章整理：韓語途徑 TOPIK 6 級首學期學費全免，5 級減半；英授途徑雅思 7.5 或托福 105 首學期全免。另有語學院院長推薦獎學金及工程、電子、軟體新生獎學金。具體名額和條件以當期公布為準。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "學費獎學",
+   "碩士獎學",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>Graduate scholarships</i></span><span class=\"ap-v tbd\">要發論文</span></p><p class=\"ap-en\">President’s Scholarship</p><div class=\"ap-tags\"><span>總長獎學金</span><span>全免或部分</span><span>論文承諾</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>金額</dt><dd class=\"ap-score\">學費全免或部分，不含入學金</dd><dt>申請</dt><dd class=\"ap-score\">與入學申請同時遞交</dd><dt>保持</dt><dd class=\"ap-no\">均分 3.2／4.3，按要求發表論文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿了獎學金就要按期發表論文，申請前先想清楚。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>首爾校區為外國人論文發表總長獎學金，國際校區為外國人總長獎學金，須同時提交獎學金申請書及論文發表承諾書；國際校區還要意向導師確認簽章。碩士生人文社科及藝術類須在韓國研究財團登載期刊發表一篇，理工醫須發表一篇 SCIE 級論文，可合著。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "學費獎學",
+   "報名雜費",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請費用 <i>Application costs</i></span><span class=\"ap-v tbd\">不退費</span></p><p class=\"ap-en\">Fees before enrolment</p><div class=\"ap-tags\"><span>報名費</span><span>存款證明</span><span>語學堂另計</span></div><div class=\"ap-g\"><b>韓元</b><dl><dt>本科報名</dt><dd class=\"ap-fee\">18 萬；音樂美術舞蹈 25 萬（2025）</dd><dt>大學院報名</dt><dd class=\"ap-fee\">16.7 萬（2027）</dd><dt>慶熙韓語考試</dt><dd class=\"ap-fee\">6 萬（2026）</dd><dt>大學院存款</dt><dd class=\"ap-fee\">2,000 萬以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名費付了不退，條件差一項就先別交。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>本科報名費按 2025 年春季簡章，大學院按 2027 年春季簡章，含網申手續費 ₩7,000。韓語考試費按 2026 年校內考試。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請時程",
+   "秋季本科",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 9 月入學 <i>Fall 2027 undergraduate</i></span><span class=\"ap-v tbd\">待公布</span></p><p class=\"ap-en\">Usually April and June</p><div class=\"ap-tags\"><span>往年兩批</span><span>簡章未出</span><span>先備材料</span></div><div class=\"ap-g\"><b>往年安排</b><dl><dt>第一批</dt><dd class=\"ap-score\">4 月</dd><dt>第二批</dt><dd class=\"ap-score\">6 月</dd></dl></div><div class=\"ap-g\"><b>現在能做</b><dl><dt>韓語</dt><dd class=\"ap-yes\">考到三級，插班考四級</dd><dt>材料</dt><dd class=\"ap-yes\">高中或大學學歷公證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>現在開始考韓語、辦公證，趕秋季剛好。</p>",
+   {
+    "group": "dates",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000030"
+    },
+    "more": "<p>2027 年秋季本科簡章未公布。月份按往年招生整理，準確日期以學校公告為準。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請時程",
+   "春季本科",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 3 月入學 <i>Spring 2027 undergraduate</i></span><span class=\"ap-v no\">已截止</span></p><p class=\"ap-en\">Two rounds closed</p><div class=\"ap-tags\"><span>第一批 8 月</span><span>第二批 10 月底</span><span>3 月 2 日開學</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>第一批</dt><dd class=\"ap-no\">2026 年 8 月 17–28 日</dd><dt>第二批</dt><dd class=\"ap-no\">2026 年 10 月 26 日–11 月 6 日</dd></dl></div><div class=\"ap-g\"><b>錄取後</b><dl><dt>繳費</dt><dd class=\"ap-score\">2026 年 12 月 28 日–2027 年 1 月 8 日 16:00</dd><dt>認證及存款原件</dt><dd class=\"ap-no\">2027 年 1 月 8 日 15:00 前</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>已錄取的，學費和原件都卡在 1 月 8 日。</p>",
+   {
+    "group": "dates",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000030"
+    },
+    "more": "<p>第一批 10 月 23 日放榜，第二批 12 月 24 日放榜。標準入學許可書自 2027 年 1 月 13 日起發出，2027 年 3 月 2 日開課。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請時程",
+   "春季碩士",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 3 月入學 <i>Spring 2027 graduate</i></span><span class=\"ap-v no\">已截止</span></p><p class=\"ap-en\">Graduate School</p><div class=\"ap-tags\"><span>9 月報名</span><span>11 月面試</span><span>1 月註冊</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>網申</dt><dd class=\"ap-no\">2026 年 9 月 7 日–10 月 2 日</dd><dt>面試術科</dt><dd class=\"ap-no\">2026 年 11 月 28 日</dd><dt>註冊</dt><dd class=\"ap-score\">2027 年 1 月 4–11 日</dd><dt>認證原件</dt><dd class=\"ap-no\">2027 年 1 月 11 日 16:00 前</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一般大學院一個學期只收一次，錯過要等下一季。</p>",
+   {
+    "group": "dates",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+    },
+    "more": "<p>2027 年春季一般大學院 12 月 11 日放榜，標準入學許可書自 2027 年 1 月 20 日起發出。秋季簡章待公布。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請時程",
+   "本科材料",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">本科新生 <i>Undergraduate documents</i></span><span class=\"ap-v tbd\">翻譯公證</span></p><p class=\"ap-en\">Application documents</p><div class=\"ap-tags\"><span>自我介紹</span><span>三年成績</span><span>親屬關係</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業證明及三年成績單，翻譯公證</dd><dt>家庭</dt><dd class=\"ap-score\">親屬關係證明、父母護照或身份證</dd><dt>文書</dt><dd class=\"ap-score\">自我介紹及學業計劃</dd><dt>插班加交</dt><dd class=\"ap-score\">大學成績單，列明均分和滿分標準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>藝術體育類還要作品集或作品影片，至少提早三個月準備。</p>",
+   {
+    "group": "dates",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "more": "<p>按 2025 年春季本科中文簡章整理。插班生另交原校畢業、結業或應屆證明。2027 年春季起取消招生面試，多數學院只看書面材料，藝術類另有術科。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語學住宿",
+   "慶熙語學堂",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國際教育院 <i>Institute of International Education</i></span><span class=\"ap-v ok\">四季開班</span></p><p class=\"ap-en\">Regular Korean programme</p><div class=\"ap-tags\"><span>每期十週</span><span>首爾校區</span><span>滿 18 歲</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>學費</dt><dd class=\"ap-fee\">₩185 萬／期（2026 秋起）</dd><dt>報名費</dt><dd class=\"ap-fee\">₩12 萬，只交一次</dd></dl></div><div class=\"ap-g\"><b>課程</b><dl><dt>時數</dt><dd class=\"ap-score\">200 小時</dd><dt>級別</dt><dd class=\"ap-score\">初級 1 至高級 2，另有韓國學課程</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>零基礎或只有一二級，先讀語學堂再報本科。</p>",
+   {
+    "group": "living",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iie.khu.ac.kr/en/bbs/content.php?co_id=OnCampus"
+    },
+    "more": "<p>報名對象為年滿 18 歲的外國人及海外韓僑。教材和宿舍費另計，報名費不退。語學院中級 2 以上結業可作為本科新生的韓語資格之一。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語學住宿",
+   "語學堂日期",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年四期 <i>2027 term dates</i></span><span class=\"ap-v tbd\">春季在收</span></p><p class=\"ap-en\">Application windows</p><div class=\"ap-tags\"><span>春夏秋冬</span><span>提早兩個月</span><span>先考分班</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>春季</dt><dd class=\"ap-yes\">2026 年 12 月 7 日–2027 年 1 月 22 日</dd><dt>夏季</dt><dd class=\"ap-score\">2027 年 3 月 8 日–4 月 23 日</dd><dt>秋季</dt><dd class=\"ap-score\">2027 年 6 月 7 日–7 月 23 日</dd><dt>冬季</dt><dd class=\"ap-score\">2027 年 9 月 6 日–10 月 22 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>春季班 3 月 29 日開課，1 月 22 日前要報完名。</p>",
+   {
+    "group": "living",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iie.khu.ac.kr/en/bbs/content.php?co_id=OnCampus"
+    },
+    "more": "<p>開課期：春季 3 月 29 日–6 月 9 日，夏季 6 月 17 日–8 月 27 日，秋季 9 月 29 日–12 月 9 日，冬季 2027 年 12 月 15 日–2028 年 2 月 28 日。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語學住宿",
+   "學生宿舍",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">兩校區宿舍 <i>Dormitories</i></span><span class=\"ap-v tbd\">不保證有位</span></p><p class=\"ap-en\">Double rooms</p><div class=\"ap-tags\"><span>雙人房</span><span>不含餐</span><span>要體檢</span></div><div class=\"ap-g\"><b>每學期</b><dl><dt>首爾世和院</dt><dd class=\"ap-fee\">₩129 萬</dd><dt>國際友情院</dt><dd class=\"ap-fee\">₩124 萬</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>體檢</dt><dd class=\"ap-score\">肺結核及麻疹免疫證明</dd><dt>床位</dt><dd class=\"ap-no\">不保證分配</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>宿舍比外面租房便宜很多，放榜後馬上申請。</p>",
+   {
+    "group": "living",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://intl.hkbu.edu.hk/f/partner/596/Kyung_Hee_University_Information_Sheet_2027_2028.pdf"
+    },
+    "more": "<p>數字取自慶熙大學 2027-28 學年交換生資料表，學位生收費以宿舍公告為準。首爾世和院凌晨 1 時門禁。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "語學住宿",
+   "校外租房",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">首爾回基一帶 <i>Off-campus housing</i></span><span class=\"ap-v tbd\">看押金</span></p><p class=\"ap-en\">Near Hoegi Station</p><div class=\"ap-tags\"><span>單間</span><span>押金大</span><span>2025 估算</span></div><div class=\"ap-g\"><b>每月</b><dl><dt>回基站</dt><dd class=\"ap-fee\">₩40–90 萬</dd><dt>清涼里站</dt><dd class=\"ap-fee\">₩40–70 萬</dd><dt>押金</dt><dd class=\"ap-no\">約 ₩500–3,000 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>押金會佔用一大筆現金，算預算時要另外留出來。</p>",
+   {
+    "group": "living",
+    "chips": [],
+    "primary": {
+     "label": "資料來源",
+     "href": "https://checkmatekorea.com/blog/kyung-hee-university-housing-guide/"
+    },
+    "more": "<p>租金為第三方網站 2025 年估算，按房型和地段差別很大。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請服務",
+   "免費評估",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">選校評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">First review</p><div class=\"ap-tags\"><span>看學歷</span><span>看韓語</span><span>看預算</span></div><div class=\"ap-g\"><b>你會得到</b><dl><dt>路線</dt><dd class=\"ap-yes\">新生、插班還是大學院</dd><dt>學系</dt><dd class=\"ap-yes\">按韓語等級列出可報學系</dd><dt>時間表</dt><dd class=\"ap-yes\">考試、公證、報名日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>發學歷、韓語等級和想讀的專業，就能先看。</p>",
+   {
+    "group": "service",
+    "chips": [],
+    "id": "assessment",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%88%91%E6%83%B3%E7%94%B3%E8%AB%8B%E6%85%B6%E7%86%99%E5%A4%A7%E5%AD%B8"
+    }
+   }
+  ],
+  [
+   "申請服務",
+   "代辦費用",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v tbd\">按課程</span></p><p class=\"ap-en\">Service fee</p><div class=\"ap-tags\"><span>本科</span><span>碩士</span><span>書面確認</span></div><div class=\"ap-g\"><b>OTC 服務費</b><dl><dt>本科</dt><dd class=\"ap-fee\">每所 £50</dd><dt>碩士</dt><dd class=\"ap-fee\">非佣金院校 ¥2,800／5 所</dd><dt>合作課程</dt><dd class=\"ap-yes\">免代辦費</dd></dl></div><div class=\"ap-g\"><b>包含</b><dl><dt>內容</dt><dd class=\"ap-score\">選校、文書修改、材料清單、遞交和補件跟進</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名費、考試、公證、學費和簽證費由學生直接支付。</p>",
+   {
+    "group": "service",
+    "chips": [],
+    "id": "fees",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-undergraduate-application/"
+    },
+    "more": "<p>慶熙的具體課程是否屬合作範圍，開始前書面確認。文書由學生本人提供經歷並確認，OTC 不代造材料。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ],
+  [
+   "申請服務",
+   "英語專業",
+   "慶熙",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英語系指南 <i>English degrees guide</i></span><span class=\"ap-v ok\">專文</span></p><p class=\"ap-en\">English Language · Translation</p><div class=\"ap-tags\"><span>英語英文</span><span>應用英語</span><span>英美文化</span></div><div class=\"ap-g\"><b>內容</b><dl><dt>三個學系</dt><dd class=\"ap-score\">首爾兩個，國際校區一個</dd><dt>比較</dt><dd class=\"ap-score\">課程、授課語言、韓語要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想讀英語專業，先看這篇，三個學系差別很大。</p>",
+   {
+    "group": "service",
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/insights/kyung-hee-english-degrees-application-guide-2027/"
+    },
+    "more": "<p>留學導報專文，比較首爾校區英語英文學系、應用英語口筆譯學系與國際校區全球溝通學部。</p><p class=\"cd-src\">OTC 中文摘要；核對日期 2026-12-23。以學校最新公布為準。</p>"
+   }
+  ]
+ ]
 }
