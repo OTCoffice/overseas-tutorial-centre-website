@@ -176,6 +176,7 @@ require('./scripts/render-ecology-masters.cjs');
 require('./scripts/render-agriculture-masters.cjs');
 require('./scripts/render-biomedical-engineering.cjs');
 require('./scripts/render-anthropology.cjs');
+require('./scripts/render-finance.cjs');
 require('./scripts/render-guangzhou-international-high-schools.cjs');
 require('./scripts/render-mainland-masters-hk-mo-tw.cjs');
 require('./scripts/render-summer-research.cjs');

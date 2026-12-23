@@ -1,0 +1,973 @@
+{
+ "route": "/zh/subject-planning/finance/",
+ "path": "/zh/subject-planning/finance/",
+ "file": "zh/subject-planning/finance/index.html",
+ "slug": "finance",
+ "checked": "2026-12-23",
+ "count": 19,
+ "titleZh": "金融留學｜本科選課與 19 個金融碩士：英國、香港、新加坡、美國、歐洲學費與先修課｜海外督導 OTC",
+ "summaryZh": "金融留學：本科選財務會計還是博弈論，投行、量化要修甚麼；英國、香港、新加坡、美國、歐洲 19 個金融碩士的學費、英文、先修課和截止日。",
+ "shareImageZh": "/assets/social/finance-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "金融留學",
+ "directory": {
+  "title": "院校與選課",
+  "subtitle": "先看選課，再看 19 個金融碩士。右上角為 QS 2027 世界大學綜合排名。",
+  "searchPlaceholder": "學校、會計、量化",
+  "tipLabel": "先說結論",
+  "tip": "走投行、行研先修財務會計；走量化先把數學、統計、編程修好；博弈論當加分。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "rule",
+    "label": "金融選課"
+   },
+   {
+    "id": "uk",
+    "label": "英國碩士"
+   },
+   {
+    "id": "hk",
+    "label": "港新碩士"
+   },
+   {
+    "id": "us",
+    "label": "美國碩士"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲碩士"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "rule",
+    "label": "金融選課",
+    "desc": "財務會計、博弈論怎麼選",
+    "heroNote": "",
+    "anchor": "sec-rule"
+   },
+   {
+    "id": "uk",
+    "label": "英國碩士",
+    "desc": "一年制，多數 9 月入學",
+    "heroNote": "",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "hk",
+    "label": "港新碩士",
+    "desc": "一年制，滾動錄取",
+    "heroNote": "",
+    "anchor": "sec-hk"
+   },
+   {
+    "id": "us",
+    "label": "美國碩士",
+    "desc": "看數學和編程",
+    "heroNote": "",
+    "anchor": "sec-us"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲碩士",
+    "desc": "英語授課",
+    "heroNote": "",
+    "anchor": "sec-eu"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "評估、收費、相關專頁",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "f-choose",
+    "region": "選課",
+    "title": "兩門怎選",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">財會還是博弈論 <i>Accounting or game theory</i></span><span class=\"ap-v ok\">先補財會</span></p><p class=\"ap-en\">Which to take first</p><div class=\"ap-tags\"><span>看職業</span><span>看均分</span><span>看交換</span></div><div class=\"ap-g\"><b>只能選一門</b><dl><dt>投行、行研</dt><dd class=\"ap-yes\">先選財務會計</dd><dt>量化、交易</dt><dd class=\"ap-yes\">先補數學統計，博弈論可選</dd><dt>讀博、經濟碩士</dt><dd class=\"ap-yes\">博弈論更對口</dd><dt>還沒想好</dt><dd class=\"ap-yes\">財務會計，用得到的崗位多</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>財會管實習，博弈論管興趣和思維。喜歡博弈論不用放棄，換個學期修或旁聽都行。</p>",
+    "more": "<h4>說明</h4><p>OTC 選課建議，按常見金融崗位的工作內容整理，不是院校或僱主的硬性規定。</p><p class=\"cd-source\">核對：2026-12-23</p>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "f-bank",
+    "region": "選課",
+    "title": "投行行研",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看公司的崗位 <i>Banking & research</i></span><span class=\"ap-v ok\">財會優先</span></p><p class=\"ap-en\">Investment banking, equity research</p><div class=\"ap-tags\"><span>讀三張表</span><span>做估值</span><span>寫報告</span></div><div class=\"ap-g\"><b>實習用得到</b><dl><dt>財務會計</dt><dd class=\"ap-score\">利潤表、資產負債表、現金流量表</dd><dt>公司金融</dt><dd>估值、融資</dd><dt>表格建模</dt><dd>用試算表連起三張表</dd></dl></div><div class=\"ap-g\"><b>招聘怎麼寫</b><dl><dt>摩根大通商業銀行暑期項目</dt><dd class=\"ap-score\">修過商科、金融或會計是加分項</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這則啟事寫的是加分，不是必修。沒修過也能投，但面試問到報表要答得出來。</p>",
+    "more": "<h4>說明</h4><p>摩根大通 2027 年商業銀行暑期分析師招聘啟事把商科、金融、會計課程列為優先考慮的加分項。各部門要求不同，以當季招聘啟事為準。</p><p class=\"cd-source\">核對：2026-12-23</p><ul><li><a href=\"https://www.monster.com/job-openings/2027-commercial-specialized-industries-summer-analyst-program-ma--6fa141c3-dd10-4742-9fe9-2dd9fd8f8e67\" target=\"_blank\" rel=\"noopener\">招聘啟事：2027 Commercial & Specialized Industries Summer Analyst</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "f-quant",
+    "region": "選課",
+    "title": "量化交易",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看數學的崗位 <i>Quant & trading</i></span><span class=\"ap-v tbd\">數學優先</span></p><p class=\"ap-en\">Quantitative finance</p><div class=\"ap-tags\"><span>概率統計</span><span>線性代數</span><span>編程</span></div><div class=\"ap-g\"><b>先修甚麼</b><dl><dt>數學</dt><dd class=\"ap-score\">多元微積分、線性代數、微分方程</dd><dt>統計</dt><dd class=\"ap-score\">概率與高等統計</dd><dt>編程</dt><dd class=\"ap-score\">Python 與 C++</dd></dl></div><div class=\"ap-g\"><b>兩門的位置</b><dl><dt>博弈論</dt><dd>練思維，不能代替數學課</dd><dt>財務會計</dt><dd>伯克利金融工程的背景要求沒提到</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>走量化的，這兩門都不是最要緊的。先看概率、線代、編程有沒有修扎實。</p>",
+    "more": "<h4>說明</h4><p>伯克利金融工程碩士要求申請人具備線性代數、多元微積分、微分方程、數值分析、高等統計與概率基礎，另看編程經驗。</p><p class=\"cd-source\">核對：2026-12-23</p><ul><li><a href=\"https://mfe.haas.berkeley.edu/admissions/requirements\" target=\"_blank\" rel=\"noopener\">Berkeley Haas MFE：Application requirements</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "f-prereq",
+    "region": "選課",
+    "title": "碩士先修",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請會計金融碩士 <i>Master’s prerequisites</i></span><span class=\"ap-v ok\">財會加分</span></p><p class=\"ap-en\">What master’s programmes ask for</p><div class=\"ap-tags\"><span>倫敦政經</span><span>華威</span><span>看課程名</span></div><div class=\"ap-g\"><b>學校怎麼寫</b><dl><dt>倫敦政經 會計與金融</dt><dd class=\"ap-score\">通常要修過會計、金融、經濟和量化課</dd><dt>華威 會計與金融</dt><dd class=\"ap-score\">本科要有相當份量的會計金融，另有量化課</dd><dt>倫敦政經 金融</dt><dd class=\"ap-score\">不限專業，要有好的量化能力</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>碩士名字裡有「會計」兩字的，成績單上最好有會計課；純金融碩士更看數學。</p>",
+    "more": "<h4>說明</h4><p>倫敦政治經濟學院會計與金融碩士：二級甲等或同等學歷，通常應修讀過會計、金融、經濟及量化方法課程。華威商學院會計與金融碩士：本科應包含大量會計與金融內容及量化課，最好有微觀經濟。</p><p class=\"cd-source\">核對：2026-12-23</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/msc-accounting-and-finance\" target=\"_blank\" rel=\"noopener\">LSE：MSc Accounting and Finance</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "f-cfa",
+    "region": "選課",
+    "title": "特許金融",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特許金融分析師一級 <i>CFA Level I 2027</i></span><span class=\"ap-v ok\">財會佔重</span></p><p class=\"ap-en\">CFA Level I topic weights</p><div class=\"ap-tags\"><span>十個科目</span><span>財報分析</span><span>經濟學</span></div><div class=\"ap-g\"><b>2027 年比重</b><dl><dt>財務報表分析</dt><dd class=\"ap-score\">11–14%</dd><dt>量化方法</dt><dd class=\"ap-score\">11–14%</dd><dt>經濟學</dt><dd class=\"ap-score\">6–9%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>財會在一級裡的份量約是經濟學的兩倍，現在修一門，以後備考省力。</p>",
+    "more": "<h4>說明</h4><p>特許金融分析師協會公布的 2027 年一級比重：道德 10–15%，量化、財報分析、權益、固定收益各 11–14%，經濟學 6–9%，投資組合 8–12%。</p><p class=\"cd-source\">核對：2026-12-23</p><ul><li><a href=\"https://www.cfainstitute.org/programs/cfa/candidate/level-i-study-sessions\" target=\"_blank\" rel=\"noopener\">CFA Institute：Level I exam</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "f-exchange",
+    "region": "選課",
+    "title": "交換補課",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">出國交換那學期 <i>Exchange semester</i></span><span class=\"ap-v tbd\">名額先問</span></p><p class=\"ap-en\">Take the other one on exchange</p><div class=\"ap-tags\"><span>伯克利</span><span>哥倫比亞</span><span>學分互認</span></div><div class=\"ap-g\"><b>博弈論課</b><dl><dt>伯克利 ECON C110</dt><dd class=\"ap-score\">先修只要經濟學入門；訪問生課表曾列出</dd><dt>哥倫比亞 GU4415</dt><dd class=\"ap-score\">先修中級微觀和中級宏觀</dd></dl></div><div class=\"ap-g\"><b>選之前問</b><dl><dt>名額</dt><dd>訪問生名額很少，要有備選課</dd><dt>學分</dt><dd>回國能不能抵課，先問教務處</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內先修財會，交換時再選博弈論，兩門都不落下。</p>",
+    "more": "<h4>說明</h4><p>伯克利經濟系給訪問生的課程表（2023 年秋季版）列出 ECON C110 社會科學博弈論，先修為經濟學入門，並提醒名額極少。哥倫比亞 ECON GU4415 先修為中級微觀與中級宏觀。當學期開課及訪問生資格以學校公布為準。</p><p class=\"cd-source\">核對：2026-12-23</p><ul><li><a href=\"https://econ.berkeley.edu/content/bisp-ls_bga\" target=\"_blank\" rel=\"noopener\">UC Berkeley Economics：Visiting student course list</a></li></ul>"
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "fi-oxford",
+    "region": "",
+    "title": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford",
+    "badge": "QS 第 4",
+    "prog": "金融經濟學碩士 MSc in Financial Economics",
+    "rows": [
+     [
+      "學費",
+      "£66,690（2027，第三方）"
+     ],
+     [
+      "學制",
+      "9 個月"
+     ],
+     [
+      "成績",
+      "GMAT 平均 717"
+     ],
+     [
+      "英文",
+      "高門檻，以官網為準"
+     ],
+     [
+      "先修",
+      "量化課要紮實"
+     ]
+    ],
+    "more": "<h4>牛津大學 University of Oxford</h4><p>金融經濟學碩士 MSc in Financial Economics</p><ul><li>學費：£66,690（2027，第三方）</li><li>學制：9 個月</li><li>成績：GMAT 平均 717</li><li>英文：高門檻，以官網為準</li><li>先修：量化課要紮實</li></ul><p>薩伊德商學院與經濟系合辦，每屆約 84 人。學費為第三方整理。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.sbs.ox.ac.uk/sites/default/files/2025-10/mfe-brochure-2026-27.pdf\" target=\"_blank\" rel=\"noopener\">課程手冊</a></li><li><a href=\"https://economics.web.ox.ac.uk/node/1202246\" target=\"_blank\" rel=\"noopener\">經濟系介紹</a></li><li><a href=\"https://www.mim-essay.com/blog/oxford-mfin\" target=\"_blank\" rel=\"noopener\">學費整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E7%89%9B%E6%B4%A5%E5%A4%A7%E5%AD%B8%20%E9%87%91%E8%9E%8D%E7%B6%93%E6%BF%9F%E5%AD%B8%E7%A2%A9%E5%A3%AB%20MSc%20in%20Financial%20Economics%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "fi-imperial",
+    "region": "",
+    "title": "帝國理工學院",
+    "en": "Imperial College London",
+    "loc": "倫敦 London",
+    "badge": "QS 第 2",
+    "prog": "金融碩士 MSc Finance",
+    "rows": [
+     [
+      "學費",
+      "£54,000（2027）"
+     ],
+     [
+      "學制",
+      "1 年，8 月入學"
+     ],
+     [
+      "成績",
+      "量化類本科；GMAT 非必交"
+     ],
+     [
+      "英文",
+      "雅思 7（各項 6.5）；托福 100"
+     ],
+     [
+      "先修",
+      "開學前補財務會計"
+     ]
+    ],
+    "more": "<h4>帝國理工學院 Imperial College London</h4><p>金融碩士 MSc Finance</p><ul><li>學費：£54,000（2027）</li><li>學制：1 年，8 月入學</li><li>成績：量化類本科；GMAT 非必交</li><li>英文：雅思 7（各項 6.5）；托福 100</li><li>先修：開學前補財務會計</li></ul><p>本科要讀數學、工程、經濟、金融或理科這類重量化的專業。課程自帶「財務會計」基礎模組，沒修過會計也有得補。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.imperial.ac.uk/study/courses/postgraduate-taught/finance/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://www.imperial.ac.uk/business-school/programmes/msc-finance/admissions/entry-requirements/\" target=\"_blank\" rel=\"noopener\">入學要求</a></li><li><a href=\"https://www.ucas.com/explore/courses/6d6db3b9-3cfc-44ad-a63f-c4c4f428cda4/finance\" target=\"_blank\" rel=\"noopener\">UCAS</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E5%B8%9D%E5%9C%8B%E7%90%86%E5%B7%A5%E5%AD%B8%E9%99%A2%20%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20MSc%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "fi-lse",
+    "region": "",
+    "title": "倫敦政治經濟學院",
+    "en": "LSE",
+    "loc": "倫敦 London",
+    "badge": "QS 第 62",
+    "prog": "金融碩士 MSc Finance (full-time)",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "8 月到隔年 6 月"
+     ],
+     [
+      "成績",
+      "二級甲等，不限專業"
+     ],
+     [
+      "英文",
+      "學校「標準級」，以官網為準"
+     ],
+     [
+      "先修",
+      "基礎微積分、統計"
+     ]
+    ],
+    "more": "<h4>倫敦政治經濟學院 LSE</h4><p>金融碩士 MSc Finance (full-time)</p><ul><li>學費：以官網為準</li><li>學制：8 月到隔年 6 月</li><li>成績：二級甲等，不限專業</li><li>英文：學校「標準級」，以官網為準</li><li>先修：基礎微積分、統計</li></ul><p>非英國本科必須交 GMAT 或 GRE，學校偏好 GMAT。開學前課程會複習數學、統計和看財務報表。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/msc-finance-full-time\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://www.lse.ac.uk/finance/assets/documents/prospective-students/FinanceMScProgrammesSummary.pdf\" target=\"_blank\" rel=\"noopener\">課程比較表</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E5%80%AB%E6%95%A6%E6%94%BF%E6%B2%BB%E7%B6%93%E6%BF%9F%E5%AD%B8%E9%99%A2%20%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20MSc%20Finance%20%28full-time%29%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "fi-lse-af",
+    "region": "",
+    "title": "倫敦政治經濟學院",
+    "en": "LSE",
+    "loc": "倫敦 London",
+    "badge": "QS 第 62",
+    "prog": "會計與金融碩士 MSc Accounting and Finance",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "1 年"
+     ],
+     [
+      "成績",
+      "二級甲等，相關專業"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "先修",
+      "會計、金融、經濟、量化"
+     ]
+    ],
+    "more": "<h4>倫敦政治經濟學院 LSE</h4><p>會計與金融碩士 MSc Accounting and Finance</p><ul><li>學費：以官網為準</li><li>學制：1 年</li><li>成績：二級甲等，相關專業</li><li>英文：以官網為準</li><li>先修：會計、金融、經濟、量化</li></ul><p>要交 GMAT 或 GRE。缺其中一兩科的，可能被要求先補課。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.lse.ac.uk/study-at-lse/graduate/msc-accounting-and-finance\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E5%80%AB%E6%95%A6%E6%94%BF%E6%B2%BB%E7%B6%93%E6%BF%9F%E5%AD%B8%E9%99%A2%20%E6%9C%83%E8%A8%88%E8%88%87%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20MSc%20Accounting%20and%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "fi-warwick",
+    "region": "",
+    "title": "華威大學",
+    "en": "University of Warwick",
+    "loc": "考文垂 Coventry",
+    "badge": "QS 第 68",
+    "prog": "金融碩士 MSc Finance",
+    "rows": [
+     [
+      "學費",
+      "£48,000（2027）"
+     ],
+     [
+      "學制",
+      "1 年，9 月入學"
+     ],
+     [
+      "成績",
+      "二級甲等，相關專業"
+     ],
+     [
+      "英文",
+      "雅思 7（兩項可 6.0／6.5）"
+     ],
+     [
+      "先修",
+      "量化課"
+     ]
+    ],
+    "more": "<h4>華威大學 University of Warwick</h4><p>金融碩士 MSc Finance</p><ul><li>學費：£48,000（2027）</li><li>學制：1 年，9 月入學</li><li>成績：二級甲等，相關專業</li><li>英文：雅思 7（兩項可 6.0／6.5）</li><li>先修：量化課</li></ul><p>結業可選論文或實習。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.wbs.ac.uk/courses/masters/finance/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://www.ucas.com/explore/courses/4698de93-059d-db41-0ed0-de4fd77a0a97/finance?studyYear=2027\" target=\"_blank\" rel=\"noopener\">UCAS</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E8%8F%AF%E5%A8%81%E5%A4%A7%E5%AD%B8%20%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20MSc%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "fi-lancaster",
+    "region": "",
+    "title": "蘭卡斯特大學",
+    "en": "Lancaster University",
+    "loc": "蘭卡斯特 Lancaster",
+    "badge": "",
+    "prog": "金融碩士 MSc Finance",
+    "rows": [
+     [
+      "學費",
+      "2027 年未公布"
+     ],
+     [
+      "學制",
+      "1 年"
+     ],
+     [
+      "成績",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5（各項 6.0）"
+     ],
+     [
+      "先修",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>蘭卡斯特大學 Lancaster University</h4><p>金融碩士 MSc Finance</p><ul><li>學費：2027 年未公布</li><li>學制：1 年</li><li>成績：以官網為準</li><li>英文：雅思 6.5（各項 6.0）</li><li>先修：以官網為準</li></ul><p>金融時報 2026 年金融碩士（無工作經驗組）英國第 9。雅思門檻比前面幾所低。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/postgraduate-course-search/finance-msc\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E8%98%AD%E5%8D%A1%E6%96%AF%E7%89%B9%E5%A4%A7%E5%AD%B8%20%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20MSc%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "fi-hku",
+    "region": "",
+    "title": "香港大學",
+    "en": "The University of Hong Kong",
+    "loc": "香港 Hong Kong",
+    "badge": "QS 第 11",
+    "prog": "金融學碩士 Master of Finance",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "1 年全日制"
+     ],
+     [
+      "成績",
+      "認可學士；兩封推薦"
+     ],
+     [
+      "英文",
+      "雅思 6（各項 5.5）；托福 80"
+     ],
+     [
+      "先修",
+      "統計、數學、編程有利"
+     ]
+    ],
+    "more": "<h4>香港大學 The University of Hong Kong</h4><p>金融學碩士 Master of Finance</p><ul><li>學費：以官網為準</li><li>學制：1 年全日制</li><li>成績：認可學士；兩封推薦</li><li>英文：雅思 6（各項 5.5）；托福 80</li><li>先修：統計、數學、編程有利</li></ul><p>課程把統計、數學、編程和金融、會計合在一起教。英文為舊課程頁列出的最低線，實際錄取通常更高。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://admissions.hku.hk/tpg/programme/master-finance\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://admissions.hku.hk/tpg/node/211\" target=\"_blank\" rel=\"noopener\">入學要求</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=fi-hku"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "fi-cuhk",
+    "region": "",
+    "title": "香港中文大學",
+    "en": "The Chinese University of Hong Kong",
+    "loc": "香港 Hong Kong",
+    "badge": "QS 第 18",
+    "prog": "金融理學碩士 MSc in Finance",
+    "rows": [
+     [
+      "學費",
+      "HK$460,000／全程"
+     ],
+     [
+      "學制",
+      "全日制 1 年；兼讀 2 年"
+     ],
+     [
+      "成績",
+      "GMAT／GRE 不強制，鼓勵交"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 79（研究院通用）"
+     ],
+     [
+      "截止",
+      "全日制 2027 年 3 月 31 日"
+     ]
+    ],
+    "more": "<h4>香港中文大學 The Chinese University of Hong Kong</h4><p>金融理學碩士 MSc in Finance</p><ul><li>學費：HK$460,000／全程</li><li>學制：全日制 1 年；兼讀 2 年</li><li>成績：GMAT／GRE 不強制，鼓勵交</li><li>英文：雅思 6.5；托福 79（研究院通用）</li><li>截止：全日制 2027 年 3 月 31 日</li></ul><p>最好有兩年工作經驗，但不是硬性。滾動錄取，招滿就停。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/business-administration/msc-finance\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=fi-cuhk"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "fi-hkust",
+    "region": "",
+    "title": "香港科技大學",
+    "en": "HKUST",
+    "loc": "香港 Hong Kong",
+    "badge": "QS 第 33",
+    "prog": "金融學理學碩士 MSc in Finance",
+    "rows": [
+     [
+      "學費",
+      "HK$460,000／全程"
+     ],
+     [
+      "學制",
+      "全日制 1 年；兼讀 2 年"
+     ],
+     [
+      "成績",
+      "認可學士，擇優錄取"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>香港科技大學 HKUST</h4><p>金融學理學碩士 MSc in Finance</p><ul><li>學費：HK$460,000／全程</li><li>學制：全日制 1 年；兼讀 2 年</li><li>成績：認可學士，擇優錄取</li><li>英文：以官網為準</li><li>截止：以官網為準</li></ul><p>2027–28 學年課程頁列出的全程學費。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-fina\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=fi-hkust"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "fi-cityu",
+    "region": "",
+    "title": "香港城市大學",
+    "en": "City University of Hong Kong",
+    "loc": "香港 Hong Kong",
+    "badge": "",
+    "prog": "金融學理學碩士 MSc Finance",
+    "rows": [
+     [
+      "學費",
+      "HK$402,000／全程"
+     ],
+     [
+      "學制",
+      "全日制 1 年；兼讀 2 年"
+     ],
+     [
+      "成績",
+      "認可學士；一年工作經驗優先"
+     ],
+     [
+      "英文",
+      "雅思 6；托福 79；六級 490"
+     ],
+     [
+      "截止",
+      "2027 年 3 月 31 日"
+     ]
+    ],
+    "more": "<h4>香港城市大學 City University of Hong Kong</h4><p>金融學理學碩士 MSc Finance</p><ul><li>學費：HK$402,000／全程</li><li>學制：全日制 1 年；兼讀 2 年</li><li>成績：認可學士；一年工作經驗優先</li><li>英文：雅思 6；托福 79；六級 490</li><li>截止：2027 年 3 月 31 日</li></ul><p>招生目標 240 人，滾動審核。大陸學生可以用大學英語六級 490 分。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-economics-and-finance/p04\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=fi-cityu"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "fi-polyu",
+    "region": "",
+    "title": "香港理工大學",
+    "en": "The Hong Kong Polytechnic University",
+    "loc": "香港 Hong Kong",
+    "badge": "",
+    "prog": "金融碩士（投資管理） Master of Finance (Investment Management)",
+    "rows": [
+     [
+      "學費",
+      "HK$403,200／全程（2027）"
+     ],
+     [
+      "學制",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "認可學士"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>香港理工大學 The Hong Kong Polytechnic University</h4><p>金融碩士（投資管理） Master of Finance (Investment Management)</p><ul><li>學費：HK$403,200／全程（2027）</li><li>學制：以官網為準</li><li>成績：認可學士</li><li>英文：以官網為準</li><li>截止：以官網為準</li></ul><p>本地與非本地學生同價。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.polyu.edu.hk/af/study/taught-postgraduate-programmes/master-of-finance---investment-management/admissions/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=fi-polyu"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "fi-nus",
+    "region": "",
+    "title": "新加坡國立大學",
+    "en": "National University of Singapore",
+    "loc": "新加坡 Singapore",
+    "badge": "QS 第 10",
+    "prog": "金融理學碩士 MSc in Finance",
+    "rows": [
+     [
+      "學費",
+      "S$75,210（2026，含留位費）"
+     ],
+     [
+      "學制",
+      "8 月入學"
+     ],
+     [
+      "成績",
+      "不限專業；GMAT 可不交"
+     ],
+     [
+      "英文",
+      "雅思 7；托福新制 5.0"
+     ],
+     [
+      "工作",
+      "不要求"
+     ]
+    ],
+    "more": "<h4>新加坡國立大學 National University of Singapore</h4><p>金融理學碩士 MSc in Finance</p><ul><li>學費：S$75,210（2026，含留位費）</li><li>學制：8 月入學</li><li>成績：不限專業；GMAT 可不交</li><li>英文：雅思 7；托福新制 5.0</li><li>工作：不要求</li></ul><p>學費由留位費 S$10,900 加兩期各 S$32,155 相加，含消費稅。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://mscfin.nus.edu.sg/?p=89\" target=\"_blank\" rel=\"noopener\">學費</a></li><li><a href=\"https://mscfin.nus.edu.sg/admissions/admission-requirements/\" target=\"_blank\" rel=\"noopener\">入學要求</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%A4%A7%E5%AD%B8%20%E9%87%91%E8%9E%8D%E7%90%86%E5%AD%B8%E7%A2%A9%E5%A3%AB%20MSc%20in%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "fi-nusqf",
+    "region": "",
+    "title": "新加坡國立大學",
+    "en": "National University of Singapore",
+    "loc": "新加坡 Singapore",
+    "badge": "QS 第 10",
+    "prog": "量化金融碩士 MSc in Quantitative Finance",
+    "rows": [
+     [
+      "學費",
+      "S$58,860（2027）"
+     ],
+     [
+      "學制",
+      "10 門課"
+     ],
+     [
+      "成績",
+      "數理底子要好"
+     ],
+     [
+      "英文",
+      "雅思 6；托福 85"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 31 日"
+     ]
+    ],
+    "more": "<h4>新加坡國立大學 National University of Singapore</h4><p>量化金融碩士 MSc in Quantitative Finance</p><ul><li>學費：S$58,860（2027）</li><li>學制：10 門課</li><li>成績：數理底子要好</li><li>英文：雅思 6；托福 85</li><li>截止：2027 年 1 月 31 日</li></ul><p>數學系開的量化方向，學費含消費稅。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.math.nus.edu.sg/wp-content/uploads/sites/4/2026/05/MQF-Poster-AY2027.pdf\" target=\"_blank\" rel=\"noopener\">2027 年海報</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%A4%A7%E5%AD%B8%20%E9%87%8F%E5%8C%96%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20MSc%20in%20Quantitative%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "us",
+    "id": "fi-mit",
+    "region": "",
+    "title": "麻省理工學院",
+    "en": "MIT Sloan",
+    "loc": "劍橋 Cambridge, MA",
+    "badge": "QS 第 1",
+    "prog": "金融碩士 Master of Finance",
+    "rows": [
+     [
+      "學費",
+      "US$96,884（12 個月）"
+     ],
+     [
+      "學制",
+      "12 或 18 個月，7 月入學"
+     ],
+     [
+      "先修",
+      "線代、微積分、概率統計"
+     ],
+     [
+      "英文",
+      "不收托福雅思，面試看"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 5 日"
+     ]
+    ],
+    "more": "<h4>麻省理工學院 MIT Sloan</h4><p>金融碩士 Master of Finance</p><ul><li>學費：US$96,884（12 個月）</li><li>學制：12 或 18 個月，7 月入學</li><li>先修：線代、微積分、概率統計</li><li>英文：不收托福雅思，面試看</li><li>截止：2027 年 1 月 5 日</li></ul><p>18 個月制 US$133,007（2026–27）。入學後要考 Python 編程基礎測驗。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://mitsloan.mit.edu/node/1158\" target=\"_blank\" rel=\"noopener\">學費</a></li><li><a href=\"https://mitsloan.mit.edu/mfin/admissions/suggested-background\" target=\"_blank\" rel=\"noopener\">建議背景</a></li><li><a href=\"https://oge.mit.edu/programs/mit-sloan-master-of-finance/\" target=\"_blank\" rel=\"noopener\">申請資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E9%BA%BB%E7%9C%81%E7%90%86%E5%B7%A5%E5%AD%B8%E9%99%A2%20%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20Master%20of%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "us",
+    "id": "fi-columbia",
+    "region": "",
+    "title": "哥倫比亞大學",
+    "en": "Columbia University",
+    "loc": "紐約 New York",
+    "badge": "QS 第 43",
+    "prog": "金融工程碩士 MS in Financial Engineering",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "36 學分"
+     ],
+     [
+      "先修",
+      "概率、統計、線代、編程"
+     ],
+     [
+      "英文",
+      "無最低線；雅思 7.5 以上較穩"
+     ],
+     [
+      "截止",
+      "1 月 15 日"
+     ]
+    ],
+    "more": "<h4>哥倫比亞大學 Columbia University</h4><p>金融工程碩士 MS in Financial Engineering</p><ul><li>學費：以官網為準</li><li>學制：36 學分</li><li>先修：概率、統計、線代、編程</li><li>英文：無最低線；雅思 7.5 以上較穩</li><li>截止：1 月 15 日</li></ul><p>2027 年 GRE 可不交，但系裡建議準備。屬理工類，可申請延長實習簽證。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/industrial-engineering-operations-research/graduate-programs/financial-engineering-ms/\" target=\"_blank\" rel=\"noopener\">課程要求</a></li><li><a href=\"https://ieor.columbia.edu/masters-admissions-faqs\" target=\"_blank\" rel=\"noopener\">常見問題</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E5%93%A5%E5%80%AB%E6%AF%94%E4%BA%9E%E5%A4%A7%E5%AD%B8%20%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB%20MS%20in%20Financial%20Engineering%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "us",
+    "id": "fi-berkeley",
+    "region": "",
+    "title": "加州大學柏克萊分校",
+    "en": "UC Berkeley Haas",
+    "loc": "柏克萊 Berkeley, CA",
+    "badge": "QS 第 20",
+    "prog": "金融工程碩士 Master of Financial Engineering",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "全日制 1 年，春季入學"
+     ],
+     [
+      "先修",
+      "線代、多元微積分、微分方程"
+     ],
+     [
+      "編程",
+      "Python、C++"
+     ],
+     [
+      "截止",
+      "2027 年 7 月 1 日"
+     ]
+    ],
+    "more": "<h4>加州大學柏克萊分校 UC Berkeley Haas</h4><p>金融工程碩士 Master of Financial Engineering</p><ul><li>學費：以官網為準</li><li>學制：全日制 1 年，春季入學</li><li>先修：線代、多元微積分、微分方程</li><li>編程：Python、C++</li><li>截止：2027 年 7 月 1 日</li></ul><p>不必在遞交前修完全部先修課。結業要做 10 至 12 週實習或項目。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://mfe.haas.berkeley.edu/admissions/requirements\" target=\"_blank\" rel=\"noopener\">入學要求</a></li><li><a href=\"https://mfe.haas.berkeley.edu/admissions/prerequisites\" target=\"_blank\" rel=\"noopener\">先修課</a></li><li><a href=\"https://grad.berkeley.edu/program/master-of-financial-engineering-mfe/\" target=\"_blank\" rel=\"noopener\">研究生院</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E5%8A%A0%E5%B7%9E%E5%A4%A7%E5%AD%B8%E6%9F%8F%E5%85%8B%E8%90%8A%E5%88%86%E6%A0%A1%20%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB%20Master%20of%20Financial%20Engineering%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "eu",
+    "tab": "eu",
+    "id": "fi-hec",
+    "region": "",
+    "title": "巴黎高等商學院",
+    "en": "HEC Paris",
+    "loc": "巴黎近郊 Jouy-en-Josas",
+    "badge": "",
+    "prog": "國際金融碩士 Master in International Finance",
+    "rows": [
+     [
+      "學費",
+      "€47,500（第三方）"
+     ],
+     [
+      "學制",
+      "約 10 個月"
+     ],
+     [
+      "成績",
+      "不限專業，量化要好"
+     ],
+     [
+      "英文",
+      "要成績，無最低分"
+     ],
+     [
+      "面試",
+      "可能問專業題"
+     ]
+    ],
+    "more": "<h4>巴黎高等商學院 HEC Paris</h4><p>國際金融碩士 Master in International Finance</p><ul><li>學費：€47,500（第三方）</li><li>學制：約 10 個月</li><li>成績：不限專業，量化要好</li><li>英文：要成績，無最低分</li><li>面試：可能問專業題</li></ul><p>英語授課。面試會用英文，可能考技術題。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.hec.edu/en/masters-programs/msc-international-finance/admissions\" target=\"_blank\" rel=\"noopener\">申請頁</a></li><li><a href=\"https://www.topuniversities.com/node/3198659\" target=\"_blank\" rel=\"noopener\">學費整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E5%B7%B4%E9%BB%8E%E9%AB%98%E7%AD%89%E5%95%86%E5%AD%B8%E9%99%A2%20%E5%9C%8B%E9%9A%9B%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20Master%20in%20International%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "eu",
+    "tab": "eu",
+    "id": "fi-bocconi",
+    "region": "",
+    "title": "博科尼大學",
+    "en": "Bocconi University",
+    "loc": "米蘭 Milan",
+    "badge": "",
+    "prog": "金融碩士 MSc in Finance",
+    "rows": [
+     [
+      "學費",
+      "€19,300／年（2027）"
+     ],
+     [
+      "學制",
+      "2 年"
+     ],
+     [
+      "成績",
+      "GPA＋GMAT／GRE 或校內考試"
+     ],
+     [
+      "英文",
+      "B2 以上證書"
+     ],
+     [
+      "輪次",
+      "國際生四輪"
+     ]
+    ],
+    "more": "<h4>博科尼大學 Bocconi University</h4><p>金融碩士 MSc in Finance</p><ul><li>學費：€19,300／年（2027）</li><li>學制：2 年</li><li>成績：GPA＋GMAT／GRE 或校內考試</li><li>英文：B2 以上證書</li><li>輪次：國際生四輪</li></ul><p>英語授課。可按家庭經濟情況申請學費減免。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees?key=infoper\" target=\"_blank\" rel=\"noopener\">學費</a></li><li><a href=\"https://www.unibocconi.it/en/applying-bocconi/master-science-programs\" target=\"_blank\" rel=\"noopener\">申請頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=fi-bocconi"
+    }
+   },
+   {
+    "small": true,
+    "group": "eu",
+    "tab": "eu",
+    "id": "fi-hsg",
+    "region": "",
+    "title": "聖加侖大學",
+    "en": "University of St.Gallen",
+    "loc": "聖加侖 St.Gallen",
+    "badge": "",
+    "prog": "銀行與金融碩士 Master in Banking and Finance",
+    "rows": [
+     [
+      "學費",
+      "約 CHF 7,115／年（第三方）"
+     ],
+     [
+      "學制",
+      "約 1.5 年"
+     ],
+     [
+      "成績",
+      "均分＋GMAT／GRE"
+     ],
+     [
+      "先修",
+      "要證明修過會計"
+     ],
+     [
+      "截止",
+      "4 月 30 日"
+     ]
+    ],
+    "more": "<h4>聖加侖大學 University of St.Gallen</h4><p>銀行與金融碩士 Master in Banking and Finance</p><ul><li>學費：約 CHF 7,115／年（第三方）</li><li>學制：約 1.5 年</li><li>成績：均分＋GMAT／GRE</li><li>先修：要證明修過會計</li><li>截止：4 月 30 日</li></ul><p>英語授課。入學時拿不出會計學分的，要在校內補考會計。這是「先修財務會計」最直接的例子。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.unisg.ch/en/studying/admission/admission-master/banking-and-finance\" target=\"_blank\" rel=\"noopener\">入學要求</a></li><li><a href=\"https://www.topuniversities.com/universities/university-stgallen/postgrad/banking-finance-mbf\" target=\"_blank\" rel=\"noopener\">學費整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E8%81%96%E5%8A%A0%E4%BE%96%E5%A4%A7%E5%AD%B8%20%E9%8A%80%E8%A1%8C%E8%88%87%E9%87%91%E8%9E%8D%E7%A2%A9%E5%A3%AB%20Master%20in%20Banking%20and%20Finance%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-eval",
+    "region": "委託服務",
+    "title": "免費評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看選課和背景 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Match your background</p><div class=\"ap-tags\"><span>看課表</span><span>看均分</span><span>看方向</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>課表</dt><dd>修過和打算修的課</dd><dt>均分</dt><dd>GPA 和滿分制</dd><dt>方向</dt><dd>投行、行研、量化還是沒想好</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還在大二大三的，先看課怎麼選，比畢業前才補課省事。</p>",
+    "more": "<h4>說明</h4><p>錄取由學校決定，OTC 不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%87%91%E8%9E%8D%EF%BC%9A%E8%AB%8B%E5%B9%AB%E6%88%91%E7%9C%8B%E9%81%B8%E8%AA%B2%E5%92%8C%E9%81%B8%E6%A0%A1%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E4%BF%AE%E9%81%8E%E7%9A%84%E6%95%B8%E5%AD%B8%E5%8F%8A%E6%9C%83%E8%A8%88%E8%AA%B2%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-fee",
+    "region": "委託服務",
+    "title": "代辦收費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按學校算 <i>Application fees</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">What we charge</p><div class=\"ap-tags\"><span>香港 £50</span><span>意大利 £50</span><span>英國免費</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>香港、意大利</dt><dd class=\"ap-score\">£50／所</dd><dt>英國</dt><dd class=\"ap-score\">免費，G5 和王曼愛華除外</dd><dt>美國</dt><dd>QS 前 100 價格另議</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校申請費、考試費由學生自己付。</p>",
+    "more": "<h4>說明</h4><p>錄取由學校決定，OTC 不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-topup",
+    "region": "委託服務",
+    "title": "三加一插班",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國內 3+1、2+2 學生 <i>Final-year entry</i></span><span class=\"ap-v ok\">另有專頁</span></p><p class=\"ap-en\">UK top-up route</p><div class=\"ap-tags\"><span>英國最後一年</span><span>雅思 6.0</span><span>學分對接</span></div><div class=\"ap-g\"><b>看這頁</b><dl><dt>會計金融</dt><dd>插班院校、語言過渡、ACCA</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想去英國讀本科最後一年的，看「會計金融」專頁。</p>",
+    "more": "<h4>說明</h4><p>錄取由學校決定，OTC 不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/subject-planning/accounting-finance/"
+    }
+   }
+  ]
+ }
+}

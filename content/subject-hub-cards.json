@@ -17,7 +17,7 @@
   {
    "id": "biz",
    "label": "商科法學",
-   "desc": "會計金融、經濟管理、法學",
+   "desc": "金融、會計、經濟管理、法學",
    "anchor": "sec-biz",
    "heroNote": ""
   },
@@ -173,6 +173,21 @@
    "primary": {
     "label": "查看專頁",
     "href": "/zh/subject-planning/anthropology/"
+   }
+  },
+  {
+   "tab": "商科法學",
+   "group": "biz",
+   "title": "金融留學",
+   "region": "商科",
+   "desc": "本科選財務會計還是博弈論，投行、量化要修甚麼；英國、香港、新加坡、美國、歐洲 19 個金融碩士。",
+   "chips": [
+    "選課先修",
+    "19 個碩士"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/finance/"
    }
   },
   {
