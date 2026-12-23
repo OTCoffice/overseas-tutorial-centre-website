@@ -1,6 +1,17 @@
 const { renderCardDirectory } = require('./card-directory.cjs');
 const a = require('./affordable-study-abroad.json');
 const W = '/zh/services/affordable-study-abroad/#topic-4';
+const { countries } = require('./affordable-countries/index.cjs');
+// 國家入口卡：由 affordable-countries 資料自動生成，院校數與名單同步。
+const TAB = { eu: '歐洲專區', as: '亞洲專區', am: '美洲專區', oc: '大洋洲區' };
+const LEGACY = { germany: ['sec-de'], spain: ['sec-so'], czechia: ['sec-ce'], malaysia: ['sec-my'], japan: ['sec-jk'] };
+const zoneCard = c => {
+  const ids = [...(LEGACY[c.slug] || []), ...c.pick.map(t => (a.picks.find(p => p.title === t) || {}).id)].filter(id => id && !a.cards.some(x => x.id === id));
+  const kinds = [...new Set(c.schools.map(r => r.grp))];
+  return { tab: TAB[c.area], group: 'z-' + c.sec, id: 'zone-' + c.slug, title: c.name, region: '', chips: [], keywords: c.schools.map(r => r.zh + ' ' + r.en).join(' '),
+    desc: `<p class="ap-top"><span class="ap-uni">${c.zh} <i>${c.en}</i></span><span class="ap-v ${c.v[0]}">${c.v[1]}</span></p><p class="ap-en">${c.schools.length} 所院校</p>${ids.map(i => `<span id="${i}"></span>`).join('')}<div class="ap-tags"><span>${c.kind}</span><span>${c.lang}</span></div><div class="ap-g"><b>專區內容</b><dl><dt>學費</dt><dd class="ap-fee">${c.range}</dd><dt>學制</dt><dd>${c.len}</dd><dt>院校</dt><dd>${c.schools.slice(0, 3).map(r => r.zh).join('、')}等 ${c.schools.length} 所</dd><dt>分類</dt><dd>${kinds.join('、')}</dd></dl></div><p class="ap-hl"><b>一句話：</b>${c.hl}</p>`,
+    primary: { label: `看 ${c.schools.length} 所`, href: c.path }, ...(c.links[0] ? { secondary: { label: c.links[0][0], href: c.links[0][1] } } : {}) };
+};
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
@@ -9,20 +20,28 @@ module.exports = () => {
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/runxue/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = a.tabs.map(t => ({ id: t, label: t }));
-  const cards = a.cards;
+  const cards = [...countries.map(zoneCard), ...a.cards];
+  const total = countries.reduce((n, c) => n + c.schools.length, 0);
   const dir = renderCardDirectory({
-    title: '平價留學', subtitle: `${cards.length} 項：低學費大學、獎學金、帶薪培訓和預算；按國家或目的挑，也可以搜尋。`, groups: a.groups,
-    searchPlaceholder: '搜尋 德國、碩士、獎學金', groupTitle: '平價留學',
+    title: '平價留學', subtitle: `${countries.length} 個國家專區、${total} 所院校；點國家進去看逐校學費，也可以直接搜校名。`, groups: a.groups,
+    searchPlaceholder: '搜尋 國家或校名', groupTitle: '平價留學',
     tabs, tipLabel: '先說清楚', tip: '學費低不等於花費低：生活費、簽證存款、機票和押金都要算進去；金額以學校和官方當年公布為準。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
   if (start < 0 || end < 0) throw Error('topic markers changed');
   const intro = `<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`;
+  { // 首屏色塊：國家專區數與卡片數自動計算
+    const n = t => cards.filter(c => c.tab === t).length, F = [['#zone-west', '歐洲專區', '國', '捷克・德國・法國'], ['#zone-east', '亞洲專區', '國', '日韓・台馬泰'], ['#zone-na', '美洲專區', '國', '社區學院・公立大學'], ['#zone-oc', '大洋洲區', '國', '技校・理工學院'], ['#sec-cmp', '對比預算', '項', '九國學費・存款'], ['#sec-fund', '獎學資助', '項', '匈牙利・歐盟・日韓'], ['#sec-job', '培訓交流', '項', '帶薪培訓・短期'], ['#sec-page', '相關專頁', '項', '免費大學・平價小國'], ['#sec-svc', '服務內容', '項', '評估・代辦']];
+    module.exports.facts = F.map(([href, value, u, note]) => ({ href, value, count: `${n(value)} ${u}`, note }));
+  }
   const css = `<style>html body .cd input.cd-search{width:220px!important;max-width:100%;flex:0 0 auto!important;height:30px;padding:4px 8px;font-size:12px}html body .cd input.cd-search:focus{font-size:16px}html body .cd input.cd-search::placeholder{font-size:12px}.cd .cd-fee-table{overflow-x:auto}.cd .cd-fee-table .btn{white-space:nowrap!important;padding:8px;min-width:3.5em}.cd .cd-fee-table caption{text-align:left;font-weight:700;margin-bottom:8px}.cd .cd-fee-table td:nth-child(2),.cd .cd-fee-table td:last-child{white-space:nowrap}</style>`;
   const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
   const dir2 = dir.replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (m, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`);
   const pageStyle = `<style id="affordable-engineering">
+html body .cd .cd-card[id^="zone-"] .cd-btns .cd-p,html body .cd .cd-card[id^="zone-"] .cd-btns .cd-p:visited{background:#74333a!important;color:#fff!important;font-weight:700}
+html body .cd .cd-card[id^="zone-"] .cd-btns .cd-p:hover{background:#1b263d!important}
+html:root body:is(body,#otc-compact-layout) #directory .cd-grid,html:root body:is(body,#otc-compact-layout) #directory .cd-card{min-width:0}
 #engineering-masters{scroll-margin-top:96px;margin-top:16px;min-width:0;overflow-wrap:anywhere}
 #engineering-masters h4{font-size:16px;line-height:1.45;color:#1b263d;border-left:3px solid #ae9340;margin:0 0 8px;padding-left:9px}
 #engineering-masters .eng-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch;margin:10px 0}

@@ -73,7 +73,7 @@ require('./scripts/render-hk-guardianship.cjs');
 require('./scripts/render-private-school-hub.cjs');
 
 // Preserve the affordable study guide and directory entries.
-require('./scripts/render-affordable-study.cjs');
+require('./scripts/render-affordable-countries.cjs');
 
 // Preserve public school country pages and navigation.
 require('./scripts/render-public-school-alliance.cjs');

@@ -3445,5 +3445,346 @@
  {"route":"/zh/services/italy-visa/","slug":"italy-visa","head":"義大利簽證","en":"Italy National Visa","items":["實習・學生 D 簽","邀請函・住宿證明","台灣申請・全程協助"]},
  {"route":"/zh/services/dse-mock-papers/","slug":"dse-mock-papers","head":"名校卷\n文憑試練卷資源","en":"HKDSE Mock & Past Papers","items":["考評局試題專輯","出版社模擬卷","名校卷做卷次序"]},
  {"route":"/zh/services/government-paperwork/","slug":"government-paperwork","head":"政務代辦","en":"Document Assistance","items":["良民證・出生證","海牙認證・換駕照","代辦費 £20 起"]},
- {"route":"/zh/countries/canada/study-permit/","slug":"canada-study-permit","head":"加拿大學簽","en":"Canada Study Permit","items":["錄取信・省級證明信","單人生活費 CAD 23,448","入境信・電子旅行證"]}
+ {"route":"/zh/countries/canada/study-permit/","slug":"canada-study-permit","head":"加拿大學簽","en":"Canada Study Permit","items":["錄取信・省級證明信","單人生活費 CAD 23,448","入境信・電子旅行證"]},
+ {
+  "route": "/zh/services/affordable-study-abroad/germany/",
+  "slug": "affordable-germany",
+  "head": "德國平價留學",
+  "en": "Affordable Study in Germany",
+  "items": [
+   "71 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/austria/",
+  "slug": "affordable-austria",
+  "head": "奧地利平價留學",
+  "en": "Affordable Study in Austria",
+  "items": [
+   "18 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/france/",
+  "slug": "affordable-france",
+  "head": "法國平價留學",
+  "en": "Affordable Study in France",
+  "items": [
+   "32 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/belgium/",
+  "slug": "affordable-belgium",
+  "head": "比利時平價留學",
+  "en": "Affordable Study in Belgium",
+  "items": [
+   "10 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/czechia/",
+  "slug": "affordable-czechia",
+  "head": "捷克平價留學",
+  "en": "Affordable Study in Czechia",
+  "items": [
+   "26 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/slovakia/",
+  "slug": "affordable-slovakia",
+  "head": "斯洛伐克平價留學",
+  "en": "Affordable Study in Slovakia",
+  "items": [
+   "20 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/poland/",
+  "slug": "affordable-poland",
+  "head": "波蘭平價留學",
+  "en": "Affordable Study in Poland",
+  "items": [
+   "26 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/hungary/",
+  "slug": "affordable-hungary",
+  "head": "匈牙利平價留學",
+  "en": "Affordable Study in Hungary",
+  "items": [
+   "20 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/slovenia/",
+  "slug": "affordable-slovenia",
+  "head": "斯洛文尼亞平價留學",
+  "en": "Affordable Study in Slovenia",
+  "items": [
+   "8 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/romania/",
+  "slug": "affordable-romania",
+  "head": "羅馬尼亞平價留學",
+  "en": "Affordable Study in Romania",
+  "items": [
+   "17 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/bulgaria/",
+  "slug": "affordable-bulgaria",
+  "head": "保加利亞平價留學",
+  "en": "Affordable Study in Bulgaria",
+  "items": [
+   "14 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/spain/",
+  "slug": "affordable-spain",
+  "head": "西班牙平價留學",
+  "en": "Affordable Study in Spain",
+  "items": [
+   "47 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/portugal/",
+  "slug": "affordable-portugal",
+  "head": "葡萄牙平價留學",
+  "en": "Affordable Study in Portugal",
+  "items": [
+   "20 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/italy/",
+  "slug": "affordable-italy",
+  "head": "意大利平價留學",
+  "en": "Affordable Study in Italy",
+  "items": [
+   "27 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/greece/",
+  "slug": "affordable-greece",
+  "head": "希臘平價留學",
+  "en": "Affordable Study in Greece",
+  "items": [
+   "16 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/estonia/",
+  "slug": "affordable-estonia",
+  "head": "愛沙尼亞平價留學",
+  "en": "Affordable Study in Estonia",
+  "items": [
+   "9 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/latvia/",
+  "slug": "affordable-latvia",
+  "head": "拉脫維亞平價留學",
+  "en": "Affordable Study in Latvia",
+  "items": [
+   "13 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/lithuania/",
+  "slug": "affordable-lithuania",
+  "head": "立陶宛平價留學",
+  "en": "Affordable Study in Lithuania",
+  "items": [
+   "11 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/iceland/",
+  "slug": "affordable-iceland",
+  "head": "冰島平價留學",
+  "en": "Affordable Study in Iceland",
+  "items": [
+   "5 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/japan/",
+  "slug": "affordable-japan",
+  "head": "日本平價留學",
+  "en": "Affordable Study in Japan",
+  "items": [
+   "39 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/south-korea/",
+  "slug": "affordable-south-korea",
+  "head": "韓國平價留學",
+  "en": "Affordable Study in South Korea",
+  "items": [
+   "24 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/taiwan/",
+  "slug": "affordable-taiwan",
+  "head": "台灣平價留學",
+  "en": "Affordable Study in Taiwan",
+  "items": [
+   "33 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/malaysia/",
+  "slug": "affordable-malaysia",
+  "head": "馬來西亞平價留學",
+  "en": "Affordable Study in Malaysia",
+  "items": [
+   "19 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/thailand/",
+  "slug": "affordable-thailand",
+  "head": "泰國平價留學",
+  "en": "Affordable Study in Thailand",
+  "items": [
+   "21 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/turkiye/",
+  "slug": "affordable-turkiye",
+  "head": "土耳其平價留學",
+  "en": "Affordable Study in Türkiye",
+  "items": [
+   "16 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/usa/",
+  "slug": "affordable-usa",
+  "head": "美國平價留學",
+  "en": "Affordable Study in United States",
+  "items": [
+   "34 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/canada/",
+  "slug": "affordable-canada",
+  "head": "加拿大平價留學",
+  "en": "Affordable Study in Canada",
+  "items": [
+   "25 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/argentina/",
+  "slug": "affordable-argentina",
+  "head": "阿根廷平價留學",
+  "en": "Affordable Study in Argentina",
+  "items": [
+   "12 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/brazil/",
+  "slug": "affordable-brazil",
+  "head": "巴西平價留學",
+  "en": "Affordable Study in Brazil",
+  "items": [
+   "13 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/australia/",
+  "slug": "affordable-australia",
+  "head": "澳洲平價留學",
+  "en": "Affordable Study in Australia",
+  "items": [
+   "16 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ },
+ {
+  "route": "/zh/services/affordable-study-abroad/new-zealand/",
+  "slug": "affordable-new-zealand",
+  "head": "紐西蘭平價留學",
+  "en": "Affordable Study in New Zealand",
+  "items": [
+   "13 所院校",
+   "逐校學費",
+   "申請代辦"
+  ]
+ }
 ]

@@ -2,13 +2,13 @@
  "slug": "affordable-study-abroad",
  "path": "/zh/services/affordable-study-abroad/",
  "name": "平價留學",
- "titleZh": "平價留學｜德國免學費、奧地利、馬來西亞等低學費大學與獎學金｜海外督導 OTC",
- "summaryZh": "預算有限怎麼出國讀書：德國、奧地利、法國、西班牙、意大利、捷克、波蘭、馬來西亞、日本、韓國的低學費大學逐校列學費和入學要求，另有獎學金、帶薪培訓、短期交流和簽證存款標準。",
+ "titleZh": "平價留學｜31 國低學費大學、社區學院與技校專區｜海外督導 OTC",
+ "summaryZh": "平價留學按國家分專區：德國、捷克、法國、西班牙、日本、韓國、馬來西亞、美國社區學院、加拿大學院、澳洲技校等 31 國，逐校列學費、學制和入學要求。",
  "shareImageZh": "/assets/social/affordable-study-abroad-share-20261215.png",
  "socialImageVersion": "v=20261215-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "sources": [
   [
    "德國 DAAD｜學費與生活費",
@@ -62,8 +62,8 @@
  "socialImageSource": "share-only",
  "socialTitleZh": "平價留學",
  "bodyFormat": "card-directory",
- "sub": "低學費大學・獎學金・帶薪培訓",
- "summary": "德國、奧地利、西班牙、馬來西亞等地的低學費大學，逐校列學費和入學要求，另有獎學金、帶薪培訓和簽證存款標準。",
+ "sub": "按國家分專區 · 大學、學院與技校",
+ "summary": "每個國家一個專區，逐校列學費、學制、入學要求和強項專業；獎學金、帶薪培訓和預算另外列出。",
  "audience": "預算有限、想出國讀本科或碩士的學生和家長。",
  "items": [
   [
@@ -93,17 +93,77 @@
  "outcomes": "錄取、獎學金與簽證由學校和官方決定。",
  "intro": "按國家比較學費、入學要求及獎學金。<a href=\"#engineering-masters\">工科碩士預算示例</a>列出德國、奧地利兩門英授碩士的學雜費、生活費和先修要求。院校排名採 QS 2027 世界大學綜合排名。各項核對日期見詳情。",
  "tabs": [
-  "國家對比",
-  "歐洲院校",
-  "亞洲院校",
+  "歐洲專區",
+  "亞洲專區",
+  "美洲專區",
+  "大洋洲區",
+  "對比預算",
   "獎學資助",
-  "帶薪培訓",
-  "旅行交流",
-  "預算資金",
+  "培訓交流",
   "相關專頁",
   "服務內容"
  ],
  "groups": [
+  {
+   "id": "z-west",
+   "label": "西歐",
+   "desc": "德國、奧地利、法國、比利時",
+   "anchor": "zone-west"
+  },
+  {
+   "id": "z-ce",
+   "label": "中東歐",
+   "desc": "學本國語可免學費，英語課程也便宜",
+   "anchor": "zone-ce"
+  },
+  {
+   "id": "z-south",
+   "label": "南歐",
+   "desc": "西葡意希，按學分或家庭收入收費",
+   "anchor": "zone-south"
+  },
+  {
+   "id": "z-north",
+   "label": "波羅的海",
+   "desc": "愛沙尼亞、拉脫維亞、立陶宛和冰島",
+   "anchor": "zone-north"
+  },
+  {
+   "id": "z-east",
+   "label": "東亞",
+   "desc": "國立大學全國差不多同價",
+   "anchor": "zone-east"
+  },
+  {
+   "id": "z-sea",
+   "label": "東南亞",
+   "desc": "英語授課多，離家近",
+   "anchor": "zone-sea"
+  },
+  {
+   "id": "z-wa",
+   "label": "西亞",
+   "desc": "國立大學學費低，政府獎學金多",
+   "anchor": "zone-wa"
+  },
+  {
+   "id": "z-na",
+   "label": "北美",
+   "desc": "社區學院和公立學院，讀完可轉大學",
+   "anchor": "zone-na"
+  },
+  {
+   "id": "z-sa",
+   "label": "南美",
+   "desc": "公立大學，西語和葡語授課",
+   "anchor": "zone-sa"
+  },
+  {
+   "id": "z-oc",
+   "label": "大洋洲",
+   "desc": "公立技校和理工學院",
+   "anchor": "zone-oc"
+  },
   {
    "id": "cmp",
    "label": "國家對比",
@@ -111,34 +171,10 @@
    "anchor": "sec-cmp"
   },
   {
-   "id": "de",
-   "label": "德國奧國",
-   "desc": "免學費或每學期七百多歐",
-   "anchor": "sec-de"
-  },
-  {
-   "id": "so",
-   "label": "南歐法國",
-   "desc": "按學分或家庭收入收費",
-   "anchor": "sec-so"
-  },
-  {
-   "id": "ce",
-   "label": "捷克波蘭",
-   "desc": "捷克語與英語授課的學費及入學要求",
-   "anchor": "sec-ce"
-  },
-  {
-   "id": "my",
-   "label": "馬來西亞",
-   "desc": "英語授課，離家近",
-   "anchor": "sec-my"
-  },
-  {
-   "id": "jk",
-   "label": "日本韓國",
-   "desc": "國立大學，留意學費調整",
-   "anchor": "sec-jk"
+   "id": "money",
+   "label": "預算資金",
+   "desc": "簽證存款和一次性開支",
+   "anchor": "sec-money"
   },
   {
    "id": "fund",
@@ -159,12 +195,6 @@
    "anchor": "sec-trip"
   },
   {
-   "id": "money",
-   "label": "預算資金",
-   "desc": "簽證存款和一次性開支",
-   "anchor": "sec-money"
-  },
-  {
    "id": "page",
    "label": "相關專頁",
    "desc": "按國家或目的深入看",
@@ -179,7 +209,7 @@
  ],
  "cards": [
   {
-   "tab": "國家對比",
+   "tab": "對比預算",
    "group": "cmp",
    "title": "選路步驟",
    "region": "國家對比",
@@ -221,7 +251,7 @@
    ]
   },
   {
-   "tab": "國家對比",
+   "tab": "對比預算",
    "group": "cmp",
    "title": "九國對比",
    "region": "國家對比",
@@ -231,6 +261,303 @@
    "desc": "<div class=\"cd-fee-table\"><table><thead><tr><th>國家</th><th>學費</th><th>簽證存款標準</th><th>授課語言</th><th>適合</th></tr></thead><tbody><tr><td>德國</td><td>多所公立大學免學費，另繳學期費</td><td>€992／月</td><td>德語為主</td><td>本科、碩士</td></tr><tr><td>奧地利</td><td>非歐盟一般 €752.92／學期（含學生會費）</td><td>€722.58／月（24 歲起 €1,308.39）</td><td>英語碩士較多</td><td>碩士</td></tr><tr><td>法國</td><td>€3,950／年（碩士，非歐盟）</td><td>€877.50／月</td><td>法語為主</td><td>碩士</td></tr><tr><td>西班牙</td><td><a href=\"/zh/services/affordable-small-country-masters/#andalusia-tuition\">安達盧西亞碩士 €820.80／60 學分</a></td><td>€600／月</td><td>西語為主</td><td>一年制碩士</td></tr><tr><td>捷克</td><td>捷克語授課免學費；英語約 €3,400–7,000／年（查理大學）</td><td>一年約 CZK 12.4 萬</td><td>捷克語或英語</td><td>本科、碩士</td></tr><tr><td>波蘭</td><td>華沙大學國際關係本科 €4,300／年</td><td>以官方公布為準</td><td>英語授課</td><td>本科、碩士</td></tr><tr><td>馬來西亞</td><td>馬來亞大學英語文學本科全程 RM 60,900</td><td>以官方公布為準</td><td>英語授課</td><td>本科、碩士</td></tr><tr><td>日本</td><td>國立大學標準 ¥535,800／年</td><td>以官方公布為準</td><td>日語為主</td><td>本科、碩士</td></tr><tr><td>韓國</td><td>釜山大學人文首學期約 KRW 206.9 萬（第三方）</td><td>以官方公布為準</td><td>韓語為主</td><td>本科</td></tr></tbody></table></div><p class=\"ap-hl\"><b>一句話：</b>想一年讀完可看西班牙，格拉納達大學也有全英語經濟學碩士。</p><div id=\"engineering-masters\" tabindex=\"-1\" role=\"region\" aria-labelledby=\"eng-heading\"><h4 id=\"eng-heading\">工科碩士預算｜德國與奧地利</h4><p>以兩門英語授課的嵌入式系統碩士為例。兩校都是四學期。假設房租每月相差 €200，兩年就差 €4,800。選校時可先查當地合租房價，再對照大學修過的課。</p><div class=\"eng-grid\"><div class=\"eng-item\"><h5>德國｜開姆尼茨工業大學</h5><p class=\"eng-name\" lang=\"en\">TU Chemnitz · Embedded Systems</p><dl><dt>兩年估算</dt><dd class=\"eng-sum\">€22,966–30,166</dd><dt>學雜費</dt><dd>免學費。2027 年夏季學期的學期費為 €341.40。</dd><dt>生活費</dt><dd>德國學術交流總署（DAAD）估計每月 €900–1,200，含房租。</dd><dt>申請條件</dt><dd>電機與資訊工程或同等學歷，逐案審核。正常入學須英語 B2、德語 A1，第三學期結束前須交德語 A2 證明。</dd></dl><div class=\"eng-check\"><a class=\"eng-official\" href=\"https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en?page=m_es\" target=\"_blank\" rel=\"noopener\" aria-label=\"德國｜開姆尼茨工業大學課程官方說明\">官方說明</a><details><summary aria-label=\"德國｜開姆尼茨工業大學課程及費用詳情\">詳情</summary><div><p>校方 2026 年 9 月引述的調查顯示，開姆尼茨合租單間平均每月 €305，含暖氣、電費和網路。已按月估算生活費時，房租只算一次。學期費含德國學期交通票，每學期可能調整。</p><p><a href=\"https://www.tu-chemnitz.de/international/digiassist/Digi_FAQs.php.en\" target=\"_blank\" rel=\"noopener\">學費政策</a> · <a href=\"https://www.tu-chemnitz.de/studierendenservice/studserv/sembeitrag.php.en\" target=\"_blank\" rel=\"noopener\">學期費明細</a> · <a href=\"https://www.tu-chemnitz.de/tu/pressestelle/2026/09.21-11.31.html\" target=\"_blank\" rel=\"noopener\">合租調查</a> · <a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/\" target=\"_blank\" rel=\"noopener\">DAAD 生活費</a></p></div></details></div></div><div class=\"eng-item\"><h5>奧地利｜維也納工業大學</h5><p class=\"eng-name\" lang=\"en\">TU Wien · Embedded Computing Systems</p><dl><dt>兩年估算</dt><dd class=\"eng-sum\">約 €34,212</dd><dt>學雜費</dt><dd>非歐盟學生一般每學期付 €726.72 學費，另加 €26.20 學生會費。</dd><dt>生活費</dt><dd>奧地利教育國際合作署（OeAD）估計全國平均每月 €1,300，維也納可能更高。</dd><dt>申請條件</dt><dd>外校申請者須具備數學、資訊科學和電機工程合計至少 120 ECTS，另有分科要求。英語 B2。</dd></dl><div class=\"eng-check\"><a class=\"eng-official\" href=\"https://www.tuwien.at/en/studies/studies/master-programmes/electrical-engineering-and-information-technology/embedded-computing-systems\" target=\"_blank\" rel=\"noopener\" aria-label=\"奧地利｜維也納工業大學課程官方說明\">官方說明</a><details><summary aria-label=\"奧地利｜維也納工業大學課程及費用詳情\">詳情</summary><div><p>分科最低學分為數學 24、程式設計 12、電機基礎 16、數位系統 10，均按 ECTS 計。校方逐案審核，可能要求補考。英語證明可用 IELTS Academic 總分 6.5 或 TOEFL iBT 舊制 87、新制 4.5。</p><p><a href=\"https://www.tuwien.at/en/studies/admission/masters-programmes/other-inter-national-bachelors-degree/competence-in-english\" target=\"_blank\" rel=\"noopener\">英語證明</a> · <a href=\"https://www.tuwien.at/en/studies/admission/students-union-fee-and-tuition-fee/tuition-fee\" target=\"_blank\" rel=\"noopener\">學費標準</a> · <a href=\"https://www.oeh.ac.at/en/service/oeh-contribution/\" target=\"_blank\" rel=\"noopener\">學生會費</a> · <a href=\"https://studyinaustria.at/en/live-and-work/living-costs\" target=\"_blank\" rel=\"noopener\">OeAD 生活費</a></p></div></details></div></div></div><p class=\"eng-basis\">按 24 個月生活費加 4 學期學雜費估算，假設費率不變，取整至歐元。機票、簽證及租屋押金另備。生活費採全國參考值，申請簽證所需的財力證明須另查。</p><p class=\"eng-sources\">OTC 中文摘要 · 2026 年 12 月 21 日核對　<a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/\" target=\"_blank\" rel=\"noopener\">德國生活費</a> · <a href=\"https://studyinaustria.at/en/live-and-work/living-costs\" target=\"_blank\" rel=\"noopener\">奧地利生活費</a> · <a href=\"https://www.tu-chemnitz.de/studierendenservice/studserv/sembeitrag.php.en\" target=\"_blank\" rel=\"noopener\">德國學期費</a> · <a href=\"https://www.tuwien.at/en/studies/admission/students-union-fee-and-tuition-fee/tuition-fee\" target=\"_blank\" rel=\"noopener\">奧地利學費</a></p></div>",
    "more": "<p>比較工科碩士時，開姆尼茨工業大學要求電機與資訊工程同等學歷，英語授課仍須德語證明。維也納工業大學會逐科審查先修學分，外校生應備妥英文課程大綱。</p><p>德國試算為四期學期費共 €1,365.60，加上兩年生活費 €21,600–28,800。奧地利非歐盟學生按四期學雜費共 €3,011.68，加上兩年生活費 €31,200。兩地均須依實際租金調整。</p><p><a href=\"https://www.tu-chemnitz.de/etit/studium/stugang/index.php.en?page=m_es\" target=\"_blank\" rel=\"noopener\">德國課程</a> · <a href=\"https://www.tuwien.at/en/studies/studies/master-programmes/electrical-engineering-and-information-technology/embedded-computing-systems\" target=\"_blank\" rel=\"noopener\">奧地利課程</a> · <a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/\" target=\"_blank\" rel=\"noopener\">DAAD</a> · <a href=\"https://studyinaustria.at/en/live-and-work/living-costs\" target=\"_blank\" rel=\"noopener\">OeAD</a></p><p><small>OTC 中文摘要及試算，核對於 2026 年 12 月 21 日。九國對比表其餘地區的來源見各院校及預算資金欄。</small></p>"
   },
+  {
+   "tab": "獎學資助",
+   "group": "fund",
+   "title": "匈牙利獎",
+   "region": "匈牙利獎",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">匈牙利政府獎學金 <i>Stipendium Hungaricum</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Hungary · 2027/28</p><div class=\"ap-tags\"><span>英語授課</span><span>本碩皆可</span><span>派出方推薦</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>覆蓋</dt><dd class=ap-yes>免學費；免費宿舍或 HUF 40,000／月</dd><dt>津貼</dt><dd class=ap-fee>本碩 HUF 43,700／月</dd><dt>截止</dt><dd class=ap-no>2027 年 1 月 15 日 14:00（中歐時間）</dd><dt>自備</dt><dd>生活費差額</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>現在正開放，派出方另有截止日，要先查。</p>",
+   "chips": [],
+   "id": "hungary-scholarship",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/hungary-scholarship/"
+   }
+  },
+  {
+   "tab": "獎學資助",
+   "group": "fund",
+   "title": "聯合碩士",
+   "region": "聯合碩士",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">歐盟聯合碩士 <i>Erasmus Mundus</i></span><span class=\"ap-v ok\">全獎可申</span></p><p class=\"ap-en\">EMJM · 1–2 years</p><div class=\"ap-tags\"><span>兩國以上</span><span>直接申請</span><span>英語為主</span></div><span id=\"topic-2\"></span><div class=\"ap-g\"><b>看條件</b><dl><dt>覆蓋</dt><dd class=ap-yes>免參與費用</dd><dt>津貼</dt><dd class=ap-fee>€1,400／月，最長 24 個月</dd><dt>截止</dt><dd>各項目不同，不少在 1 月上旬</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>拿到全獎等於免費讀兩國碩士，但錄取不等於有獎。</p>",
+   "chips": [],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/erasmus-mundus/"
+   }
+  },
+  {
+   "tab": "獎學資助",
+   "group": "fund",
+   "title": "日韓獎學",
+   "region": "日韓獎學",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日韓政府獎學金 <i>MEXT · GKS</i></span><span class=\"ap-v ok\">全額</span></p><p class=\"ap-en\">Japan · Korea</p><div class=\"ap-tags\"><span>含語言年</span><span>使館推薦</span><span>大學推薦</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>日本</dt><dd class=ap-yes>學費全免，本科津貼 ¥117,000／月</dd><dt>韓國</dt><dd class=ap-yes>學費、月津貼、一年韓語</dd><dt>年齡</dt><dd>韓國研究生項目須未滿 40 歲</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>使館和大學兩條路都能走，名額按地區分配。</p>",
+   "chips": [],
+   "id": "fund-13",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/government-scholarships/"
+   }
+  },
+  {
+   "tab": "獎學資助",
+   "group": "fund",
+   "title": "義國助學",
+   "region": "義國助學",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">意大利地區助學金 <i>DSU Scholarship</i></span><span class=\"ap-v ok\">按需資助</span></p><p class=\"ap-en\">Italy · regional grant</p><div class=\"ap-tags\"><span>看家庭收入</span><span>可免學費</span><span>發生活費</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>門檻</dt><dd class=ap-score>家庭 ISEE 不超過 €28,339.88（2026/27）</dd><dt>資助</dt><dd class=ap-yes>最高約 €8,250／年（第三方）</dd><dt>手續</dt><dd>境外家庭須辦收入資產認證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>家境一般反而有優勢，認證文件要提前幾個月辦。</p>",
+   "chips": [],
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.dsu.toscana.it/borsa-di-studio"
+   },
+   "more": "<p>意大利各大區按家庭經濟狀況發放助學金，國際學生同樣可以申請。2026/27 學年家庭經濟指標上限為 €28,339.88；各大區金額、住宿及餐食安排不同。</p><p><small>來源：托斯卡納大區助學機構；最高金額據第三方整理；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
+  },
+  {
+   "tab": "獎學資助",
+   "group": "fund",
+   "title": "全獎路線",
+   "region": "全獎路線",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">政府獎學金目錄 <i>Fully funded routes</i></span><span class=\"ap-v ok\">按背景選</span></p><p class=\"ap-en\">By profile</p><div class=\"ap-tags\"><span>應屆生</span><span>職場人士</span><span>研究生</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>應屆生</dt><dd class=ap-yes>聯合碩士、日本、匈牙利</dd><dt>職場人士</dt><dd class=ap-yes>德國 EPOS</dd><dt>未滿 40 歲</dt><dd class=ap-yes>韓國研究生獎學金</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先按年齡、工作年資和成績對號入座。</p>",
+   "chips": [],
+   "id": "award-profile-match",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/government-scholarships/#profile-match"
+   }
+  },
+  {
+   "tab": "獎學資助",
+   "group": "fund",
+   "title": "研究資助",
+   "region": "研究資助",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲研究培訓計劃 <i>Research Training Program</i></span><span class=\"ap-v tbd\">大學評選</span></p><p class=\"ap-en\">Australia · MPhil · PhD</p><div class=\"ap-tags\"><span>研究碩士</span><span>博士</span><span>看研究背景</span></div><span id=\"topic-3\"></span><span id=\"fund-16\"></span><div class=\"ap-g\"><b>看條件</b><dl><dt>對象</dt><dd>研究碩士及博士</dd><dt>覆蓋</dt><dd class=ap-yes>可含學費減免及生活津貼，由大學決定</dd><dt>另查</dt><dd class=ap-no>缺口補助：何時發、能否續領、有無返國義務</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究型學位才有，授課碩士申請不到。</p>",
+   "chips": [],
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.education.gov.au/research-block-grants/research-training-program"
+   },
+   "more": "<p>澳洲研究培訓計劃由聯邦政府撥款給大學，用於資助研究碩士及博士，可包括學費抵免、生活津貼及相關補助，由各大學按自己的條件評選。</p><p><small>來源：澳洲教育部；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
+  },
+  {
+   "tab": "培訓交流",
+   "group": "job",
+   "title": "德國雙元",
+   "region": "德國雙元",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國雙元制 <i>Duale Ausbildung</i></span><span class=\"ap-v ok\">有津貼</span></p><p class=\"ap-en\">Germany · 2–3.5 years</p><div class=\"ap-tags\"><span>企業培訓</span><span>職校上課</span><span>德語 B1 起</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>津貼</dt><dd class=ap-fee>2027 年開始培訓：第一年最低 €764／月（稅前）</dd><dt>差額</dt><dd class=ap-no>達不到簽證生活費門檻的須補存款</dd><dt>語言</dt><dd class=ap-score>多數企業要求德語 B1–B2</dd><dt>畢業</dt><dd class=ap-yes>可申請最長 18 個月求職居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不交學費還有津貼，前提是先把德語學到能上班。</p>",
+   "chips": [],
+   "id": "fund-15",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/germany-ausbildung/"
+   }
+  },
+  {
+   "tab": "培訓交流",
+   "group": "job",
+   "title": "法國學徒",
+   "region": "法國學徒",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法國學徒制 <i>Apprentissage</i></span><span class=\"ap-v tbd\">有工資</span></p><p class=\"ap-en\">France · CAP · BTS · Master</p><div class=\"ap-tags\"><span>企業付學費</span><span>按齡領薪</span><span>先找雇主</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>18–20 歲</dt><dd class=ap-fee>第一年最低 €802.82／月（稅前）</dd><dt>21–25 歲</dt><dd class=ap-fee>第一年最低 €989.52／月（稅前）</dd><dt>26 歲起</dt><dd class=ap-fee>最低 €1,867.02／月（稅前）</dd><dt>提醒</dt><dd class=ap-no>不是境外零門檻落地領薪</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>多數人先讀一年再轉學徒，法語和雇主缺一不可。</p>",
+   "chips": [],
+   "id": "france-apprenticeship",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/france-apprenticeship/"
+   }
+  },
+  {
+   "tab": "培訓交流",
+   "group": "job",
+   "title": "日本介護",
+   "region": "日本介護",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日本介護留學 <i>Kaigo Study</i></span><span class=\"ap-v tbd\">可貸可免</span></p><p class=\"ap-en\">Japan · care training</p><div class=\"ap-tags\"><span>介護學校</span><span>法人支援</span><span>國家資格</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>資助</dt><dd class=ap-yes>修學貸款，免利息</dd><dt>免還</dt><dd class=ap-yes>按規定在當地做介護工作滿五年</dd><dt>自付</dt><dd class=ap-fee>學費和生活費差額</dd><dt>資格</dt><dd class=ap-score>畢業考介護福祉士</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>適合願意做照護工作的人，貸款條款要逐條看清。</p>",
+   "chips": [],
+   "id": "japan-care-study",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/japan-care-study/"
+   }
+  },
+  {
+   "tab": "培訓交流",
+   "group": "trip",
+   "title": "演唱旅行",
+   "region": "演唱旅行",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">短期旅行 <i>Concert & short trips</i></span><span class=\"ap-v tbd\">旅遊簽證</span></p><p class=\"ap-en\">Visitor visa</p><div class=\"ap-tags\"><span>不用讀學位</span><span>先查簽證</span><span>再買票</span></div><span id=\"choice-2\"></span><div class=\"ap-g\"><b>先後次序</b><dl><dt>第一步</dt><dd>按護照查入境安排</dd><dt>第二步</dt><dd>核對請假、資金和返程</dd><dt>第三步</dt><dd class=ap-no>簽證批出後才付不可退的費用</dd><dt>限制</dt><dd class=ap-no>美國旅簽一般不可就業</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只想看演唱會，不必為此報一個學位。</p>",
+   "chips": [],
+   "id": "short-3",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+   },
+   "more": "<p>美國國務院說明，訪客簽證適用短期旅遊及商務，一般不允許就業；建議簽證批出前不要作最終行程安排或購買不可退票。由他人付款的，可提交相應證明，但本人仍須符合訪客資格。</p><p><small>來源：美國國務院訪客簽證頁；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
+  },
+  {
+   "tab": "培訓交流",
+   "group": "trip",
+   "title": "美國SWT",
+   "region": "美國SW",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國暑期工作旅行 <i>Summer Work Travel</i></span><span class=\"ap-v tbd\">在讀大專生</span></p><p class=\"ap-en\">J-1 · up to 4 months</p><div class=\"ap-tags\"><span>暑期</span><span>可打工</span><span>四個月內</span></div><span id=\"short-5\"></span><div class=\"ap-g\"><b>看條件</b><dl><dt>身份</dt><dd class=ap-score>全日制大專以上在讀，已完成一學期</dd><dt>語言</dt><dd class=ap-score>足夠英語溝通能力</dd><dt>項目費</dt><dd class=ap-fee>CIEE 中國渠道最高 US$3,849</dd><dt>另付</dt><dd class=ap-fee>機票、住宿押金、首月生活費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工資能補貼，不保證回本，出發前的錢要先備好。</p>",
+   "chips": [],
+   "id": "short-4",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/us-swt-work-travel-support/"
+   }
+  },
+  {
+   "tab": "培訓交流",
+   "group": "trip",
+   "title": "交換訪問",
+   "region": "交換訪問",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校際交換與自費訪問 <i>Exchange · Free mover</i></span><span class=\"ap-v ok\">可省學費</span></p><p class=\"ap-en\">One or two semesters</p><div class=\"ap-tags\"><span>在讀生</span><span>學分認可</span><span>歐洲為主</span></div><span id=\"independent-study-abroad-title\"></span><div class=\"ap-g\"><b>兩條路</b><dl><dt>校際交換</dt><dd class=ap-yes>由母校提名，通常免接收校學費</dd><dt>自費訪問</dt><dd class=ap-fee>個人申請，通常要付學費</dd><dt>共同點</dt><dd class=ap-score>先取得母校批准和學分認可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先問母校有沒有交換協議，這是最省的出國讀書方式。</p>",
+   "chips": [],
+   "id": "independent-study-abroad",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/europe-exchange-support/"
+   }
+  },
+  {
+   "tab": "培訓交流",
+   "group": "trip",
+   "title": "直申訪學",
+   "region": "直申訪學",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">個人申請訪問學生 <i>Study Abroad</i></span><span class=\"ap-v tbd\">學費照付</span></p><p class=\"ap-en\">UCL 等校接受</p><div class=\"ap-tags\"><span>個人申請</span><span>一學期起</span><span>官網提交</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>申請</dt><dd>按學校官網步驟自己提交</dd><dt>費用</dt><dd class=ap-fee>按訪問學生收費</dd><dt>文件</dt><dd class=ap-score>在讀證明、成績單、母校同意</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>能自己申請，不代表免費或有保留名額。</p>",
+   "chips": [],
+   "id": "short-7",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.ucl.ac.uk/prospective-students/study-abroad-at-ucl/how-apply/frequently-asked-questions"
+   },
+   "more": "<p>倫敦大學學院設有訪問學生項目，常見問題頁說明個人申請的步驟、資格及所需文件，按當期公布的條件和費用辦理。</p><p><small>來源：倫敦大學學院訪學常見問題頁；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
+  },
+  {
+   "tab": "對比預算",
+   "group": "money",
+   "title": "存款標準",
+   "region": "存款標準",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">各國學生簽證存款 <i>Proof of funds</i></span><span class=\"ap-v tbd\">按月計</span></p><p class=\"ap-en\">Minimum per month · 2026</p><div class=\"ap-tags\"><span>德奧法西</span><span>按年準備</span><span>另加學費</span></div><div class=\"ap-g\"><b>每月最低</b><dl><dt>德國</dt><dd class=ap-fee>€992</dd><dt>法國</dt><dd class=ap-fee>€877.50</dd><dt>奧地利</dt><dd class=ap-fee>€722.58；24 歲起 €1,308.39</dd><dt>西班牙</dt><dd class=ap-fee>€600</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這是簽證最低線，大城市實際花費通常更高。</p>",
+   "chips": [],
+   "id": "budget-19",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17279"
+   },
+   "more": "<p>法國政府服務網列明，學生長期簽證的資金要求為每月 €877.50。德國、奧地利、西班牙標準分別見本頁德國存款卡及平價小國專頁。</p><p><small>來源：法國政府服務網；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
+  },
+  {
+   "tab": "對比預算",
+   "group": "money",
+   "title": "一次花費",
+   "region": "一次花費",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">出發前一次性開支 <i>One-off costs</i></span><span class=\"ap-v tbd\">2–3 萬</span></p><p class=\"ap-en\">Visa · Insurance · Flights（估算）</p><div class=\"ap-tags\"><span>簽證保險</span><span>翻譯公證</span><span>租房押金</span></div><div class=\"ap-g\"><b>先備好</b><dl><dt>簽證居留</dt><dd class=ap-fee>數百至兩千元人民幣</dd><dt>機票</dt><dd class=ap-fee>單程約 ¥3,000–6,000</dd><dt>押金</dt><dd class=ap-fee>房租 1–3 個月</dd><dt>文件</dt><dd>學位證、成績單翻譯公證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>很多人只算學費，漏了這兩三萬。</p>",
+   "chips": [],
+   "id": "budget-17",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/affordable-small-country-masters/"
+   }
+  },
+  {
+   "tab": "對比預算",
+   "group": "money",
+   "title": "旅行算例",
+   "region": "旅行算例",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">七天短途旅行 <i>Sample trip budget</i></span><span class=\"ap-v tbd\">約 ¥8,000</span></p><p class=\"ap-en\">Worked example（估算）</p><div class=\"ap-tags\"><span>非報價</span><span>簽證另計</span><span>備用金另計</span></div><div class=\"ap-g\"><b>分項</b><dl><dt>機票</dt><dd class=ap-fee>¥3,000</dd><dt>住宿</dt><dd class=ap-fee>¥2,100</dd><dt>餐飲交通</dt><dd class=ap-fee>¥1,400</dd><dt>門票保險</dt><dd class=ap-fee>¥1,500</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這是計算示範，城市和季節不同，按實價重算。</p>",
+   "chips": [],
+   "id": "budget-18"
+  },
+  {
+   "tab": "對比預算",
+   "group": "money",
+   "title": "收入判斷",
+   "region": "收入判斷",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">收入不高能不能出國 <i>Income & visa</i></span><span class=\"ap-v tbd\">看整體</span></p><p class=\"ap-en\">Purpose · Funds · Ties</p><div class=\"ap-tags\"><span>目的真實</span><span>資金合理</span><span>有人資助</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>收入低</dt><dd class=ap-yes>不等於一定拒簽</dd><dt>要說清</dt><dd class=ap-score>存款來源、資助人關係、返國聯繫</dd><dt>不可</dt><dd class=ap-no>借款充數、編造材料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>月薪幾千也有路，錢的來源要講得通。</p>",
+   "chips": [],
+   "id": "choice-1",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/us-visa-support/"
+   }
+  },
+  {
+   "tab": "對比預算",
+   "group": "money",
+   "title": "先緩一緩",
+   "region": "先緩一緩",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">什麼情況先別出發 <i>When to wait</i></span><span class=\"ap-v no\">先延後</span></p><p class=\"ap-en\">Stop conditions</p><div class=\"ap-tags\"><span>高息借款</span><span>資金不足</span><span>獎金未定</span></div><div class=\"ap-g\"><b>出現就停</b><dl><dt>資金</dt><dd class=ap-no>要借高息貸款才能成行</dd><dt>收入</dt><dd class=ap-no>靠未確認的工作填補缺口</dd><dt>獎學金</dt><dd class=ap-no>未獲獎就付不起第一年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>縮短行程、晚一年去，比中途斷供好。</p>",
+   "chips": [],
+   "id": "budget-20"
+  },
+  {
+   "tab": "相關專頁",
+   "group": "page",
+   "title": "免費大學",
+   "region": "免費大學",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免學費與全額資助大學 <i>Tuition-free universities</i></span><span class=\"ap-v ok\">21 項</span></p><p class=\"ap-en\">US · Europe · Government</p><div class=\"ap-tags\"><span>美國全助</span><span>歐洲公立</span><span>政府獎學</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>美國</dt><dd class=ap-yes>伯里亞學院、麻省理工學院、哈佛大學等</dd><dt>歐洲</dt><dd class=ap-yes>德國、捷克、奧地利、意大利、冰島</dd><dt>獎學金</dt><dd class=ap-yes>土耳其、韓國、日本、匈牙利</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想一分學費都不交，先看這頁。</p>",
+   "chips": [],
+   "id": "free-tuition-universities",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/free-tuition-universities/"
+   }
+  },
+  {
+   "tab": "相關專頁",
+   "group": "page",
+   "title": "平價小國",
+   "region": "平價小國",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">奧地利、西班牙、捷克碩士 <i>Small-country masters</i></span><span class=\"ap-v ok\">30 萬內</span></p><p class=\"ap-en\">Austria · Spain · Czechia</p><div class=\"ap-tags\"><span>兩年預算</span><span>英語碩士</span><span>成績一般</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>奧地利</dt><dd class=ap-fee>兩年約 25–28 萬元（估算）</dd><dt>西班牙</dt><dd class=ap-fee>安達盧西亞一年約 7.38–8.34 萬元（學費及生活費）</dd><dt>捷克</dt><dd class=ap-fee>兩年約 22–30 萬元（估算）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>本科成績一般、雅思 6，也有學校可以投。</p>",
+   "chips": [],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/affordable-small-country-masters/"
+   }
+  },
+  {
+   "tab": "相關專頁",
+   "group": "page",
+   "title": "平價法碩",
+   "region": "平價法碩",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法國公立碩士 <i>French public Master’s</i></span><span class=\"ap-v ok\">公立兩年</span></p><p class=\"ap-en\">France · M1–M2</p><div class=\"ap-tags\"><span>學費</span><span>簽證資金</span><span>畢業留法</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>學費</dt><dd class=ap-fee>€3,950／年</dd><dt>起步資金</dt><dd class=ap-fee>約 12–15 萬元（估算）</dd><dt>語言</dt><dd class=ap-score>雅思 6.5 或法語 B2</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>預算有限又願意學法語，可以細看。</p>",
+   "chips": [],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/affordable-france-public-masters/"
+   }
+  },
+  {
+   "tab": "相關專頁",
+   "group": "page",
+   "title": "馬來西亞留學",
+   "region": "馬來西亞",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">馬來西亞院校名錄 <i>Study in Malaysia</i></span><span class=\"ap-v ok\">逐校列出</span></p><p class=\"ap-en\">Public · Private · Branch campus</p><div class=\"ap-tags\"><span>公立大學</span><span>私立大學</span><span>海外分校</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>公立大學</dt><dd>20 所</dd><dt>私立大學</dt><dd>45 所</dd><dt>海外分校</dt><dd class=ap-yes>11 所，頒發與母校相同學位</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想離家近、用英語讀，從這頁挑學校。</p>",
+   "chips": [],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/malaysia-study/"
+   }
+  },
+  {
+   "tab": "服務內容",
+   "group": "svc",
+   "title": "免費評估",
+   "region": "免費評估",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">背景與預算評估 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Background review</p><div class=\"ap-tags\"><span>看成績</span><span>看預算</span><span>列學校</span></div><div class=\"ap-g\"><b>請先告訴我們</b><dl><dt>目的</dt><dd>升學、交換還是旅行</dd><dt>背景</dt><dd>學歷、成績、語言分數</dd><dt>預算</dt><dd>全程可用總額</dd><dt>身份</dt><dd>護照和現居地</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>未定的可以留空，初次不用給銀行帳戶或完整證件。</p>",
+   "chips": [],
+   "id": "service-23"
+  },
+  {
+   "tab": "服務內容",
+   "group": "svc",
+   "title": "申請代辦",
+   "region": "申請代辦",
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選校與申請代辦 <i>Application support</i></span><span class=\"ap-v ok\">逐項確認</span></p><p class=\"ap-en\">Schools · Essays · Forms</p><div class=\"ap-tags\"><span>合作院校免費</span><span>文書網申</span><span>簽證材料</span></div><span id=\"topic-7\"></span><div class=\"ap-g\"><b>含什麼</b><dl><dt>選校</dt><dd>按預算列出具體學校和課程</dd><dt>文書</dt><dd>個人陳述、推薦信稿、翻譯</dd><dt>網申</dt><dd>代填，由你核對確認</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>合作院校</dt><dd class=ap-yes>免代辦費</dd><dt>其他院校</dt><dd class=ap-fee>逐課程確認，先書面報價</dd><dt>第三方</dt><dd>申請費、簽證費、保險自付</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先看規劃和報價，確認後才付款；錄取和簽證由校方與官方決定。</p>",
+   "chips": [],
+   "id": "topic-6"
+  }
+ ],
+ "picks": [
   {
    "tab": "歐洲院校",
    "group": "de",
@@ -485,44 +812,6 @@
   {
    "tab": "獎學資助",
    "group": "fund",
-   "title": "匈牙利獎",
-   "region": "匈牙利獎",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">匈牙利政府獎學金 <i>Stipendium Hungaricum</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Hungary · 2027/28</p><div class=\"ap-tags\"><span>英語授課</span><span>本碩皆可</span><span>派出方推薦</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>覆蓋</dt><dd class=ap-yes>免學費；免費宿舍或 HUF 40,000／月</dd><dt>津貼</dt><dd class=ap-fee>本碩 HUF 43,700／月</dd><dt>截止</dt><dd class=ap-no>2027 年 1 月 15 日 14:00（中歐時間）</dd><dt>自備</dt><dd>生活費差額</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>現在正開放，派出方另有截止日，要先查。</p>",
-   "chips": [],
-   "id": "hungary-scholarship",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/hungary-scholarship/"
-   }
-  },
-  {
-   "tab": "獎學資助",
-   "group": "fund",
-   "title": "聯合碩士",
-   "region": "聯合碩士",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">歐盟聯合碩士 <i>Erasmus Mundus</i></span><span class=\"ap-v ok\">全獎可申</span></p><p class=\"ap-en\">EMJM · 1–2 years</p><div class=\"ap-tags\"><span>兩國以上</span><span>直接申請</span><span>英語為主</span></div><span id=\"topic-2\"></span><div class=\"ap-g\"><b>看條件</b><dl><dt>覆蓋</dt><dd class=ap-yes>免參與費用</dd><dt>津貼</dt><dd class=ap-fee>€1,400／月，最長 24 個月</dd><dt>截止</dt><dd>各項目不同，不少在 1 月上旬</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>拿到全獎等於免費讀兩國碩士，但錄取不等於有獎。</p>",
-   "chips": [],
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/erasmus-mundus/"
-   }
-  },
-  {
-   "tab": "獎學資助",
-   "group": "fund",
-   "title": "日韓獎學",
-   "region": "日韓獎學",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日韓政府獎學金 <i>MEXT · GKS</i></span><span class=\"ap-v ok\">全額</span></p><p class=\"ap-en\">Japan · Korea</p><div class=\"ap-tags\"><span>含語言年</span><span>使館推薦</span><span>大學推薦</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>日本</dt><dd class=ap-yes>學費全免，本科津貼 ¥117,000／月</dd><dt>韓國</dt><dd class=ap-yes>學費、月津貼、一年韓語</dd><dt>年齡</dt><dd>韓國研究生項目須未滿 40 歲</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>使館和大學兩條路都能走，名額按地區分配。</p>",
-   "chips": [],
-   "id": "fund-13",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/government-scholarships/"
-   }
-  },
-  {
-   "tab": "獎學資助",
-   "group": "fund",
    "title": "義國助學",
    "region": "義國助學",
    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">意大利地區助學金 <i>DSU Scholarship</i></span><span class=\"ap-v ok\">按需資助</span></p><p class=\"ap-en\">Italy · regional grant</p><div class=\"ap-tags\"><span>看家庭收入</span><span>可免學費</span><span>發生活費</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>門檻</dt><dd class=ap-score>家庭 ISEE 不超過 €28,339.88（2026/27）</dd><dt>資助</dt><dd class=ap-yes>最高約 €8,250／年（第三方）</dd><dt>手續</dt><dd>境外家庭須辦收入資產認證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>家境一般反而有優勢，認證文件要提前幾個月辦。</p>",
@@ -532,250 +821,6 @@
     "href": "https://www.dsu.toscana.it/borsa-di-studio"
    },
    "more": "<p>意大利各大區按家庭經濟狀況發放助學金，國際學生同樣可以申請。2026/27 學年家庭經濟指標上限為 €28,339.88；各大區金額、住宿及餐食安排不同。</p><p><small>來源：托斯卡納大區助學機構；最高金額據第三方整理；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
-  },
-  {
-   "tab": "獎學資助",
-   "group": "fund",
-   "title": "全獎路線",
-   "region": "全獎路線",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">政府獎學金目錄 <i>Fully funded routes</i></span><span class=\"ap-v ok\">按背景選</span></p><p class=\"ap-en\">By profile</p><div class=\"ap-tags\"><span>應屆生</span><span>職場人士</span><span>研究生</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>應屆生</dt><dd class=ap-yes>聯合碩士、日本、匈牙利</dd><dt>職場人士</dt><dd class=ap-yes>德國 EPOS</dd><dt>未滿 40 歲</dt><dd class=ap-yes>韓國研究生獎學金</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先按年齡、工作年資和成績對號入座。</p>",
-   "chips": [],
-   "id": "award-profile-match",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/government-scholarships/#profile-match"
-   }
-  },
-  {
-   "tab": "獎學資助",
-   "group": "fund",
-   "title": "研究資助",
-   "region": "研究資助",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲研究培訓計劃 <i>Research Training Program</i></span><span class=\"ap-v tbd\">大學評選</span></p><p class=\"ap-en\">Australia · MPhil · PhD</p><div class=\"ap-tags\"><span>研究碩士</span><span>博士</span><span>看研究背景</span></div><span id=\"topic-3\"></span><span id=\"fund-16\"></span><div class=\"ap-g\"><b>看條件</b><dl><dt>對象</dt><dd>研究碩士及博士</dd><dt>覆蓋</dt><dd class=ap-yes>可含學費減免及生活津貼，由大學決定</dd><dt>另查</dt><dd class=ap-no>缺口補助：何時發、能否續領、有無返國義務</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>研究型學位才有，授課碩士申請不到。</p>",
-   "chips": [],
-   "primary": {
-    "label": "官方說明",
-    "href": "https://www.education.gov.au/research-block-grants/research-training-program"
-   },
-   "more": "<p>澳洲研究培訓計劃由聯邦政府撥款給大學，用於資助研究碩士及博士，可包括學費抵免、生活津貼及相關補助，由各大學按自己的條件評選。</p><p><small>來源：澳洲教育部；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
-  },
-  {
-   "tab": "帶薪培訓",
-   "group": "job",
-   "title": "德國雙元",
-   "region": "德國雙元",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國雙元制 <i>Duale Ausbildung</i></span><span class=\"ap-v ok\">有津貼</span></p><p class=\"ap-en\">Germany · 2–3.5 years</p><div class=\"ap-tags\"><span>企業培訓</span><span>職校上課</span><span>德語 B1 起</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>津貼</dt><dd class=ap-fee>2027 年開始培訓：第一年最低 €764／月（稅前）</dd><dt>差額</dt><dd class=ap-no>達不到簽證生活費門檻的須補存款</dd><dt>語言</dt><dd class=ap-score>多數企業要求德語 B1–B2</dd><dt>畢業</dt><dd class=ap-yes>可申請最長 18 個月求職居留</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>不交學費還有津貼，前提是先把德語學到能上班。</p>",
-   "chips": [],
-   "id": "fund-15",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/germany-ausbildung/"
-   }
-  },
-  {
-   "tab": "帶薪培訓",
-   "group": "job",
-   "title": "法國學徒",
-   "region": "法國學徒",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法國學徒制 <i>Apprentissage</i></span><span class=\"ap-v tbd\">有工資</span></p><p class=\"ap-en\">France · CAP · BTS · Master</p><div class=\"ap-tags\"><span>企業付學費</span><span>按齡領薪</span><span>先找雇主</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>18–20 歲</dt><dd class=ap-fee>第一年最低 €802.82／月（稅前）</dd><dt>21–25 歲</dt><dd class=ap-fee>第一年最低 €989.52／月（稅前）</dd><dt>26 歲起</dt><dd class=ap-fee>最低 €1,867.02／月（稅前）</dd><dt>提醒</dt><dd class=ap-no>不是境外零門檻落地領薪</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>多數人先讀一年再轉學徒，法語和雇主缺一不可。</p>",
-   "chips": [],
-   "id": "france-apprenticeship",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/france-apprenticeship/"
-   }
-  },
-  {
-   "tab": "帶薪培訓",
-   "group": "job",
-   "title": "日本介護",
-   "region": "日本介護",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日本介護留學 <i>Kaigo Study</i></span><span class=\"ap-v tbd\">可貸可免</span></p><p class=\"ap-en\">Japan · care training</p><div class=\"ap-tags\"><span>介護學校</span><span>法人支援</span><span>國家資格</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>資助</dt><dd class=ap-yes>修學貸款，免利息</dd><dt>免還</dt><dd class=ap-yes>按規定在當地做介護工作滿五年</dd><dt>自付</dt><dd class=ap-fee>學費和生活費差額</dd><dt>資格</dt><dd class=ap-score>畢業考介護福祉士</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>適合願意做照護工作的人，貸款條款要逐條看清。</p>",
-   "chips": [],
-   "id": "japan-care-study",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/japan-care-study/"
-   }
-  },
-  {
-   "tab": "旅行交流",
-   "group": "trip",
-   "title": "演唱旅行",
-   "region": "演唱旅行",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">短期旅行 <i>Concert & short trips</i></span><span class=\"ap-v tbd\">旅遊簽證</span></p><p class=\"ap-en\">Visitor visa</p><div class=\"ap-tags\"><span>不用讀學位</span><span>先查簽證</span><span>再買票</span></div><span id=\"choice-2\"></span><div class=\"ap-g\"><b>先後次序</b><dl><dt>第一步</dt><dd>按護照查入境安排</dd><dt>第二步</dt><dd>核對請假、資金和返程</dd><dt>第三步</dt><dd class=ap-no>簽證批出後才付不可退的費用</dd><dt>限制</dt><dd class=ap-no>美國旅簽一般不可就業</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只想看演唱會，不必為此報一個學位。</p>",
-   "chips": [],
-   "id": "short-3",
-   "primary": {
-    "label": "官方說明",
-    "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
-   },
-   "more": "<p>美國國務院說明，訪客簽證適用短期旅遊及商務，一般不允許就業；建議簽證批出前不要作最終行程安排或購買不可退票。由他人付款的，可提交相應證明，但本人仍須符合訪客資格。</p><p><small>來源：美國國務院訪客簽證頁；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
-  },
-  {
-   "tab": "旅行交流",
-   "group": "trip",
-   "title": "美國SWT",
-   "region": "美國SW",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國暑期工作旅行 <i>Summer Work Travel</i></span><span class=\"ap-v tbd\">在讀大專生</span></p><p class=\"ap-en\">J-1 · up to 4 months</p><div class=\"ap-tags\"><span>暑期</span><span>可打工</span><span>四個月內</span></div><span id=\"short-5\"></span><div class=\"ap-g\"><b>看條件</b><dl><dt>身份</dt><dd class=ap-score>全日制大專以上在讀，已完成一學期</dd><dt>語言</dt><dd class=ap-score>足夠英語溝通能力</dd><dt>項目費</dt><dd class=ap-fee>CIEE 中國渠道最高 US$3,849</dd><dt>另付</dt><dd class=ap-fee>機票、住宿押金、首月生活費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>工資能補貼，不保證回本，出發前的錢要先備好。</p>",
-   "chips": [],
-   "id": "short-4",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/us-swt-work-travel-support/"
-   }
-  },
-  {
-   "tab": "旅行交流",
-   "group": "trip",
-   "title": "交換訪問",
-   "region": "交換訪問",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校際交換與自費訪問 <i>Exchange · Free mover</i></span><span class=\"ap-v ok\">可省學費</span></p><p class=\"ap-en\">One or two semesters</p><div class=\"ap-tags\"><span>在讀生</span><span>學分認可</span><span>歐洲為主</span></div><span id=\"independent-study-abroad-title\"></span><div class=\"ap-g\"><b>兩條路</b><dl><dt>校際交換</dt><dd class=ap-yes>由母校提名，通常免接收校學費</dd><dt>自費訪問</dt><dd class=ap-fee>個人申請，通常要付學費</dd><dt>共同點</dt><dd class=ap-score>先取得母校批准和學分認可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先問母校有沒有交換協議，這是最省的出國讀書方式。</p>",
-   "chips": [],
-   "id": "independent-study-abroad",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/europe-exchange-support/"
-   }
-  },
-  {
-   "tab": "旅行交流",
-   "group": "trip",
-   "title": "直申訪學",
-   "region": "直申訪學",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">個人申請訪問學生 <i>Study Abroad</i></span><span class=\"ap-v tbd\">學費照付</span></p><p class=\"ap-en\">UCL 等校接受</p><div class=\"ap-tags\"><span>個人申請</span><span>一學期起</span><span>官網提交</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>申請</dt><dd>按學校官網步驟自己提交</dd><dt>費用</dt><dd class=ap-fee>按訪問學生收費</dd><dt>文件</dt><dd class=ap-score>在讀證明、成績單、母校同意</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>能自己申請，不代表免費或有保留名額。</p>",
-   "chips": [],
-   "id": "short-7",
-   "primary": {
-    "label": "官方說明",
-    "href": "https://www.ucl.ac.uk/prospective-students/study-abroad-at-ucl/how-apply/frequently-asked-questions"
-   },
-   "more": "<p>倫敦大學學院設有訪問學生項目，常見問題頁說明個人申請的步驟、資格及所需文件，按當期公布的條件和費用辦理。</p><p><small>來源：倫敦大學學院訪學常見問題頁；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
-  },
-  {
-   "tab": "預算資金",
-   "group": "money",
-   "title": "存款標準",
-   "region": "存款標準",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">各國學生簽證存款 <i>Proof of funds</i></span><span class=\"ap-v tbd\">按月計</span></p><p class=\"ap-en\">Minimum per month · 2026</p><div class=\"ap-tags\"><span>德奧法西</span><span>按年準備</span><span>另加學費</span></div><div class=\"ap-g\"><b>每月最低</b><dl><dt>德國</dt><dd class=ap-fee>€992</dd><dt>法國</dt><dd class=ap-fee>€877.50</dd><dt>奧地利</dt><dd class=ap-fee>€722.58；24 歲起 €1,308.39</dd><dt>西班牙</dt><dd class=ap-fee>€600</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這是簽證最低線，大城市實際花費通常更高。</p>",
-   "chips": [],
-   "id": "budget-19",
-   "primary": {
-    "label": "官方說明",
-    "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17279"
-   },
-   "more": "<p>法國政府服務網列明，學生長期簽證的資金要求為每月 €877.50。德國、奧地利、西班牙標準分別見本頁德國存款卡及平價小國專頁。</p><p><small>來源：法國政府服務網；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
-  },
-  {
-   "tab": "預算資金",
-   "group": "money",
-   "title": "一次花費",
-   "region": "一次花費",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">出發前一次性開支 <i>One-off costs</i></span><span class=\"ap-v tbd\">2–3 萬</span></p><p class=\"ap-en\">Visa · Insurance · Flights（估算）</p><div class=\"ap-tags\"><span>簽證保險</span><span>翻譯公證</span><span>租房押金</span></div><div class=\"ap-g\"><b>先備好</b><dl><dt>簽證居留</dt><dd class=ap-fee>數百至兩千元人民幣</dd><dt>機票</dt><dd class=ap-fee>單程約 ¥3,000–6,000</dd><dt>押金</dt><dd class=ap-fee>房租 1–3 個月</dd><dt>文件</dt><dd>學位證、成績單翻譯公證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>很多人只算學費，漏了這兩三萬。</p>",
-   "chips": [],
-   "id": "budget-17",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/affordable-small-country-masters/"
-   }
-  },
-  {
-   "tab": "預算資金",
-   "group": "money",
-   "title": "旅行算例",
-   "region": "旅行算例",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">七天短途旅行 <i>Sample trip budget</i></span><span class=\"ap-v tbd\">約 ¥8,000</span></p><p class=\"ap-en\">Worked example（估算）</p><div class=\"ap-tags\"><span>非報價</span><span>簽證另計</span><span>備用金另計</span></div><div class=\"ap-g\"><b>分項</b><dl><dt>機票</dt><dd class=ap-fee>¥3,000</dd><dt>住宿</dt><dd class=ap-fee>¥2,100</dd><dt>餐飲交通</dt><dd class=ap-fee>¥1,400</dd><dt>門票保險</dt><dd class=ap-fee>¥1,500</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>這是計算示範，城市和季節不同，按實價重算。</p>",
-   "chips": [],
-   "id": "budget-18"
-  },
-  {
-   "tab": "預算資金",
-   "group": "money",
-   "title": "收入判斷",
-   "region": "收入判斷",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">收入不高能不能出國 <i>Income & visa</i></span><span class=\"ap-v tbd\">看整體</span></p><p class=\"ap-en\">Purpose · Funds · Ties</p><div class=\"ap-tags\"><span>目的真實</span><span>資金合理</span><span>有人資助</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>收入低</dt><dd class=ap-yes>不等於一定拒簽</dd><dt>要說清</dt><dd class=ap-score>存款來源、資助人關係、返國聯繫</dd><dt>不可</dt><dd class=ap-no>借款充數、編造材料</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>月薪幾千也有路，錢的來源要講得通。</p>",
-   "chips": [],
-   "id": "choice-1",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/us-visa-support/"
-   }
-  },
-  {
-   "tab": "預算資金",
-   "group": "money",
-   "title": "先緩一緩",
-   "region": "先緩一緩",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">什麼情況先別出發 <i>When to wait</i></span><span class=\"ap-v no\">先延後</span></p><p class=\"ap-en\">Stop conditions</p><div class=\"ap-tags\"><span>高息借款</span><span>資金不足</span><span>獎金未定</span></div><div class=\"ap-g\"><b>出現就停</b><dl><dt>資金</dt><dd class=ap-no>要借高息貸款才能成行</dd><dt>收入</dt><dd class=ap-no>靠未確認的工作填補缺口</dd><dt>獎學金</dt><dd class=ap-no>未獲獎就付不起第一年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>縮短行程、晚一年去，比中途斷供好。</p>",
-   "chips": [],
-   "id": "budget-20"
-  },
-  {
-   "tab": "相關專頁",
-   "group": "page",
-   "title": "免費大學",
-   "region": "免費大學",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免學費與全額資助大學 <i>Tuition-free universities</i></span><span class=\"ap-v ok\">21 項</span></p><p class=\"ap-en\">US · Europe · Government</p><div class=\"ap-tags\"><span>美國全助</span><span>歐洲公立</span><span>政府獎學</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>美國</dt><dd class=ap-yes>伯里亞學院、麻省理工學院、哈佛大學等</dd><dt>歐洲</dt><dd class=ap-yes>德國、捷克、奧地利、意大利、冰島</dd><dt>獎學金</dt><dd class=ap-yes>土耳其、韓國、日本、匈牙利</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想一分學費都不交，先看這頁。</p>",
-   "chips": [],
-   "id": "free-tuition-universities",
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/free-tuition-universities/"
-   }
-  },
-  {
-   "tab": "相關專頁",
-   "group": "page",
-   "title": "平價小國",
-   "region": "平價小國",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">奧地利、西班牙、捷克碩士 <i>Small-country masters</i></span><span class=\"ap-v ok\">30 萬內</span></p><p class=\"ap-en\">Austria · Spain · Czechia</p><div class=\"ap-tags\"><span>兩年預算</span><span>英語碩士</span><span>成績一般</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>奧地利</dt><dd class=ap-fee>兩年約 25–28 萬元（估算）</dd><dt>西班牙</dt><dd class=ap-fee>安達盧西亞一年約 7.38–8.34 萬元（學費及生活費）</dd><dt>捷克</dt><dd class=ap-fee>兩年約 22–30 萬元（估算）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>本科成績一般、雅思 6，也有學校可以投。</p>",
-   "chips": [],
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/affordable-small-country-masters/"
-   }
-  },
-  {
-   "tab": "相關專頁",
-   "group": "page",
-   "title": "平價法碩",
-   "region": "平價法碩",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法國公立碩士 <i>French public Master’s</i></span><span class=\"ap-v ok\">公立兩年</span></p><p class=\"ap-en\">France · M1–M2</p><div class=\"ap-tags\"><span>學費</span><span>簽證資金</span><span>畢業留法</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>學費</dt><dd class=ap-fee>€3,950／年</dd><dt>起步資金</dt><dd class=ap-fee>約 12–15 萬元（估算）</dd><dt>語言</dt><dd class=ap-score>雅思 6.5 或法語 B2</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>預算有限又願意學法語，可以細看。</p>",
-   "chips": [],
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/affordable-france-public-masters/"
-   }
-  },
-  {
-   "tab": "相關專頁",
-   "group": "page",
-   "title": "馬來西亞留學",
-   "region": "馬來西亞",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">馬來西亞院校名錄 <i>Study in Malaysia</i></span><span class=\"ap-v ok\">逐校列出</span></p><p class=\"ap-en\">Public · Private · Branch campus</p><div class=\"ap-tags\"><span>公立大學</span><span>私立大學</span><span>海外分校</span></div><div class=\"ap-g\"><b>頁內有什麼</b><dl><dt>公立大學</dt><dd>20 所</dd><dt>私立大學</dt><dd>45 所</dd><dt>海外分校</dt><dd class=ap-yes>11 所，頒發與母校相同學位</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想離家近、用英語讀，從這頁挑學校。</p>",
-   "chips": [],
-   "primary": {
-    "label": "查看專頁",
-    "href": "/zh/services/malaysia-study/"
-   }
-  },
-  {
-   "tab": "服務內容",
-   "group": "svc",
-   "title": "免費評估",
-   "region": "免費評估",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">背景與預算評估 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Background review</p><div class=\"ap-tags\"><span>看成績</span><span>看預算</span><span>列學校</span></div><div class=\"ap-g\"><b>請先告訴我們</b><dl><dt>目的</dt><dd>升學、交換還是旅行</dd><dt>背景</dt><dd>學歷、成績、語言分數</dd><dt>預算</dt><dd>全程可用總額</dd><dt>身份</dt><dd>護照和現居地</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>未定的可以留空，初次不用給銀行帳戶或完整證件。</p>",
-   "chips": [],
-   "id": "service-23"
-  },
-  {
-   "tab": "服務內容",
-   "group": "svc",
-   "title": "申請代辦",
-   "region": "申請代辦",
-   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選校與申請代辦 <i>Application support</i></span><span class=\"ap-v ok\">逐項確認</span></p><p class=\"ap-en\">Schools · Essays · Forms</p><div class=\"ap-tags\"><span>合作院校免費</span><span>文書網申</span><span>簽證材料</span></div><span id=\"topic-7\"></span><div class=\"ap-g\"><b>含什麼</b><dl><dt>選校</dt><dd>按預算列出具體學校和課程</dd><dt>文書</dt><dd>個人陳述、推薦信稿、翻譯</dd><dt>網申</dt><dd>代填，由你核對確認</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>合作院校</dt><dd class=ap-yes>免代辦費</dd><dt>其他院校</dt><dd class=ap-fee>逐課程確認，先書面報價</dd><dt>第三方</dt><dd>申請費、簽證費、保險自付</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先看規劃和報價，確認後才付款；錄取和簽證由校方與官方決定。</p>",
-   "chips": [],
-   "id": "topic-6"
   }
  ]
 }

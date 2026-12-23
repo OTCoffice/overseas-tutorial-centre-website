@@ -6370,22 +6370,34 @@
  ],
  "/zh/services/affordable-study-abroad": [
   {
+   "href": "#zone-west",
+   "value": "歐洲專區",
+   "count": "19 國",
+   "note": "捷克・德國・法國"
+  },
+  {
+   "href": "#zone-east",
+   "value": "亞洲專區",
+   "count": "6 國",
+   "note": "日韓・台馬泰"
+  },
+  {
+   "href": "#zone-na",
+   "value": "美洲專區",
+   "count": "4 國",
+   "note": "社區學院・公立大學"
+  },
+  {
+   "href": "#zone-oc",
+   "value": "大洋洲區",
+   "count": "2 國",
+   "note": "技校・理工學院"
+  },
+  {
    "href": "#sec-cmp",
-   "value": "國家對比",
-   "count": "2 項",
+   "value": "對比預算",
+   "count": "7 項",
    "note": "九國學費・存款"
-  },
-  {
-   "href": "#sec-de",
-   "value": "歐洲院校",
-   "count": "13 項",
-   "note": "德國・西班牙・捷克"
-  },
-  {
-   "href": "#sec-my",
-   "value": "亞洲院校",
-   "count": "6 項",
-   "note": "馬來西亞・日本・韓國"
   },
   {
    "href": "#sec-fund",
@@ -6395,21 +6407,9 @@
   },
   {
    "href": "#sec-job",
-   "value": "帶薪培訓",
-   "count": "3 項",
-   "note": "德國・法國・日本"
-  },
-  {
-   "href": "#sec-trip",
-   "value": "旅行交流",
-   "count": "4 項",
-   "note": "暑期・交換・訪學"
-  },
-  {
-   "href": "#sec-money",
-   "value": "預算資金",
-   "count": "5 項",
-   "note": "存款・機票・押金"
+   "value": "培訓交流",
+   "count": "7 項",
+   "note": "帶薪培訓・短期"
   },
   {
    "href": "#sec-page",
