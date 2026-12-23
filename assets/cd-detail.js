@@ -34,7 +34,8 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 .cdx-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .cdx-links a{flex:1 1 auto;text-align:center;text-decoration:none;border:1px solid #ae9340;color:#1b263d;background:#fff;border-radius:6px;padding:8px 10px;font-size:13px}
 .cdx-c{margin-top:14px;background:#f9f6ee;border-left:3px solid #ae9340;border-radius:6px;padding:10px 12px}
-.cdx-a{display:flex;gap:8px;margin:8px 0 4px}
+.cdx-a{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.cdx-a .cdx-wx{flex:1 1 130px;border:0;border-radius:6px;padding:9px 10px;font:inherit;font-size:13px;background:#2f6b4f;color:#fff;cursor:pointer;white-space:nowrap}.cdx-a .cdx-wx:hover{background:#24533d}.cdx-a .cdx-wx:focus-visible{outline:2px solid #ae9340;outline-offset:2px}
 .cdx-a a{flex:1;text-align:center;text-decoration:none;border-radius:6px;padding:9px 10px;font-size:13px}
 .cdx-a .cdx-wa{background:#1b263d;color:#f9f6ee;border-bottom:2px solid #ae9340}.cdx-a .cdx-em{border:1px solid #ae9340;color:#1b263d;background:#fff}
 .cdx-c p{margin:0;font-size:12px;color:#5a5a5a}`;
@@ -45,7 +46,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
   const d = document.createElement('dialog');
   d.className = 'cdx-dlg';
   d.setAttribute('aria-labelledby', 'cdx-t');
-  d.innerHTML = `<div class="cdx-in"><button type="button" class="cdx-x" aria-label="關閉">×</button><span class="cdx-r"></span><h3 id="cdx-t"></h3><div class="cdx-b"></div><div class="cdx-c"><b>想問這一項？</b><div class="cdx-a"><a class="cdx-wa" target="_blank" rel="noopener">WhatsApp</a><a class="cdx-em">Email</a></div><p>WhatsApp +44 7947 991572 · ${EMAIL} · 微信 ${WECHAT}</p></div></div>`;
+  d.innerHTML = `<div class="cdx-in"><button type="button" class="cdx-x" aria-label="關閉">×</button><span class="cdx-r"></span><h3 id="cdx-t"></h3><div class="cdx-b"></div><div class="cdx-c"><b>想問這一項？</b><div class="cdx-a"><a class="cdx-wa" target="_blank" rel="noopener">WhatsApp</a><a class="cdx-em">Email</a><button type="button" class="cdx-wx" data-wx>微信 ${WECHAT}</button></div><p>WhatsApp +44 7947 991572 · ${EMAIL}<span class="cdx-wxt" role="status"></span></p></div></div>`;
   document.body.appendChild(d);
   const $ = s => d.querySelector(s);
   const pageName = ((document.querySelector('h1') || {}).textContent || document.title.split('｜')[0]).trim();
@@ -85,6 +86,17 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
     btn.textContent = '詳情';
     btn.addEventListener('click', () => show(card));
     bar.appendChild(btn);
+  });
+  // 微信沒有網頁直達連結：點按鈕複製微信號（2026-12-23）
+  document.addEventListener('click', async e => {
+    const w = e.target.closest('[data-wx]');
+    if (!w) return;
+    let ok = true;
+    try { await navigator.clipboard.writeText(WECHAT); } catch { ok = false; }
+    const old = w.dataset.label || (w.dataset.label = w.textContent);
+    w.textContent = ok ? '已複製微信號' : WECHAT;
+    if (w.classList.contains('cdx-wx')) $('.cdx-wxt').textContent = ok ? '｜已複製 overseasus，到微信「添加朋友」貼上' : '｜微信號：overseasus';
+    setTimeout(() => { w.textContent = old; }, 2500);
   });
   $('.cdx-x').addEventListener('click', () => d.close());
   d.addEventListener('click', e => { if (e.target === d) d.close(); });
