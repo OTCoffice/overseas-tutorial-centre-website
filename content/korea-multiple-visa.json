@@ -3,8 +3,8 @@
  "path": "/zh/services/korea-multiple-visa/",
  "name": "韓國多簽",
  "sub": "五年到期・畢業再辦・十年條件",
- "summary": "韓國五年簽到期，不是大學生也能再辦。畢業生、去過韓國的人仍可申請五年多次，十四城戶籍或碩士等可看十年。",
- "summaryZh": "韓國五年簽到期，不是大學生也能再辦。畢業生、去過韓國的人仍可申請五年多次，十四城戶籍或碩士等可看十年。",
+ "summary": "大專生不跟團也能辦韓國個人單次簽證，去過一次可再換五年多次。畢業生、去過韓國的人可辦五年，十四城戶籍或碩士等可看十年。",
+ "summaryZh": "大專生不跟團也能辦韓國個人單次簽證，去過一次可再換五年多次。畢業生、去過韓國的人可辦五年，十四城戶籍或碩士等可看十年。",
  "audience": "持中國大陸普通護照、五年簽快到期或想辦多次簽證的人。",
  "items": [
   [
@@ -29,18 +29,74 @@
  "line": "C-3 · 五年／十年多次",
  "related": "/zh/services/korea-group-visa/",
  "relatedName": "韓國團簽",
- "titleZh": "韓國多簽｜五年簽到期、畢業後再辦與十年多次條件｜海外督導 OTC",
+ "titleZh": "韓國多簽｜大專生單次簽證、五年簽到期再辦與十年多次條件｜海外督導 OTC",
  "shareImageZh": "/assets/social/korea-multiple-visa-share-20261221.png",
  "socialImageVersion": "v=20261221-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "feeScope": "條件核對免費。需要代為整理材料時，先書面列明內容和費用。",
  "thirdPartyCosts": "簽證手續費、簽證中心服務費、學歷認證和快遞費由本人支付。",
  "outcomes": "是否批出、批五年還是單次，由韓國使領館決定，OTC 不保證結果。",
- "intro": "五年簽到期後，畢業生和有訪韓紀錄的人都可以重新申請。以下按韓國駐華大使館 2026 年 11 月材料清單整理。其他領區的細節可能不同，遞交前向所屬簽證中心確認。",
+ "intro": "第一次去韓國、又沒有本科學歷的，先看單次簽證。五年簽到期後，畢業生和有訪韓紀錄的人都可以重新申請。以下按韓國駐華大使館 2026 年 11 月材料清單整理。其他領區的細節可能不同，遞交前向所屬簽證中心確認。",
  "cards": [
+  [
+   "單次簽證",
+   "大專在讀",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">不辦團簽 <i>College student</i></span><span class=\"ap-v ok\">可辦單次</span></p><p class=\"ap-en\">Single-entry tourist visa</p><div class=\"ap-tags\"><span>個人觀光</span><span>三個月有效</span><span>最長 90 天</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>簽證</dt><dd class=\"ap-yes\">個人觀光單次 C-3-9</dd><dt>學歷</dt><dd class=\"ap-yes\">單次簽證沒有本科門檻</dd><dt>五年多次</dt><dd class=\"ap-no\">限四年制大學，大專不算</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大專生先辦單次，去過一次再換五年多次。</p>",
+   {
+    "chips": [],
+    "more": "<p>個人觀光單次簽證的對象為以觀光為目的短期訪韓者，清單沒有列學歷門檻。五年多次第 11 類限四年制大學在校生或畢業生。</p><p>中文摘要。來源：韓國駐華大使館領事部《簽證種類及所需材料》2026 年 11 月版。核對於 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.visaforkorea-bj.com/upload/%E7%AD%BE%E8%AF%81%E7%A7%8D%E7%B1%BB%E5%8F%8A%E6%89%80%E9%9C%80%E6%9D%90%E6%96%99(261110).pdf"
+    }
+   }
+  ],
+  [
+   "單次簽證",
+   "在讀材料",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學籍加資金 <i>Documents</i></span><span class=\"ap-v tbd\">問清領區</span></p><p class=\"ap-en\">Student record and funds</p><div class=\"ap-tags\"><span>學籍報告</span><span>在讀證明</span><span>父母資金</span></div><div class=\"ap-g\"><b>先備齊</b><dl><dt>基本</dt><dd>申請表、照片、護照、身份證</dd><dt>學籍</dt><dd class=\"ap-yes\">學信網學籍在線驗證報告</dd><dt>備用</dt><dd class=\"ap-tbd\">父母收入流水、社保、戶口本</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>清單只寫大學生交學籍報告，大專生最好把父母材料一起帶上。</p>",
+   {
+    "chips": [],
+    "more": "<p>清單列明大學生可用學信網驗證報告代替經濟能力證明，沒有寫明是否包括大專。各領區做法可能不同，遞交前先問所屬簽證中心。</p><p>中文摘要。來源：韓國駐華大使館領事部《簽證種類及所需材料》2026 年 11 月版。核對於 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.visaforkorea-bj.com/upload/%E7%AD%BE%E8%AF%81%E7%A7%8D%E7%B1%BB%E5%8F%8A%E6%89%80%E9%9C%80%E6%9D%90%E6%96%99(261110).pdf"
+    }
+   }
+  ],
+  [
+   "單次簽證",
+   "不用流水",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">三種情況 <i>No income proof</i></span><span class=\"ap-v ok\">材料最少</span></p><p class=\"ap-en\">Exempt from financial proof</p><div class=\"ap-tags\"><span>戶籍</span><span>出入境紀錄</span><span>指定旅行社</span></div><div class=\"ap-g\"><b>符合一項即可</b><dl><dt>戶籍</dt><dd class=\"ap-yes\">北京、上海等 14 城</dd><dt>去過</dt><dd class=\"ap-yes\">英美澳加等 22 國，有簽證和出入境章</dd><dt>旅行社</dt><dd class=\"ap-yes\">由使館認可的優秀旅行社代辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>十四城戶籍的，直接看十年多次更划算。</p>",
+   {
+    "chips": [],
+    "more": "<p>清單列明上述申請人可免交經濟能力證明。去過 22 國者另交公安局出入境紀錄查詢結果。優秀旅行社名單見使館公告。</p><p>中文摘要。來源：韓國駐華大使館領事部《簽證種類及所需材料》2026 年 11 月版。核對於 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.visaforkorea-bj.com/upload/%E7%AD%BE%E8%AF%81%E7%A7%8D%E7%B1%BB%E5%8F%8A%E6%89%80%E9%9C%80%E6%9D%90%E6%96%99(261110).pdf"
+    }
+   }
+  ],
+  [
+   "單次簽證",
+   "下次五年",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">去過一次之後 <i>Next time</i></span><span class=\"ap-v ok\">可換多次</span></p><p class=\"ap-en\">Use the entry record</p><div class=\"ap-tags\"><span>保留舊護照</span><span>出入境章</span><span>免簽不算</span></div><div class=\"ap-g\"><b>再辦時</b><dl><dt>條件</dt><dd class=\"ap-yes\">有訪韓紀錄</dd><dt>材料</dt><dd>護照上的出入境紀錄</dd><dt>不算</dt><dd class=\"ap-no\">濟州免簽和觀光登陸</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一次用個人單次簽證去，回來就有紀錄可用。</p>",
+   {
+    "chips": [],
+    "more": "<p>五年多次第 4 類為有訪韓紀錄者，免簽入境的紀錄不予認可。</p><p>中文摘要。來源：韓國駐華大使館領事部《簽證種類及所需材料》2026 年 11 月版。核對於 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.visaforkorea-bj.com/upload/%E7%AD%BE%E8%AF%81%E7%A7%8D%E7%B1%BB%E5%8F%8A%E6%89%80%E9%9C%80%E6%9D%90%E6%96%99(261110).pdf"
+    }
+   }
+  ],
   [
    "續簽情形",
    "已經畢業",

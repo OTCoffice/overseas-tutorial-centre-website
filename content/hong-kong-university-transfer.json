@@ -2,16 +2,172 @@
  "slug": "hong-kong-university-transfer",
  "path": "/zh/services/hong-kong-university-transfer/",
  "name": "轉讀港校",
- "titleZh": "轉讀港校｜海外大學在讀轉港大、中大、科大：非本地生入讀年級、成績要求、學費｜海外督導 OTC",
- "summaryZh": "海外大學（如悉尼大學）在讀生轉讀香港大學、中文大學、科技大學、理大、城大：非本地生走國際／非聯招，多數一年級入學再轉學分；逐校列成績、英語、學費及官方原文。",
+ "titleZh": "轉讀港校｜東華等本地院校轉都大商科、海外大學轉港大中大科大：成績要求、截止日、學費｜海外督導 OTC",
+ "summaryZh": "本地學士在讀轉都會大學商科：聯招補報 2027 年 1 月 13 日截止、收生分數、學分豁免；海外大學在讀轉港大、中大、科大、理大、城大的成績、英語和學費。",
  "shareImageZh": "/assets/social/hong-kong-university-transfer-share-20261212.png",
  "socialImageVersion": "v=20261212-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "轉讀港校",
- "checked": "2026-12-12",
+ "checked": "2026-12-23",
  "programmes": [
+  {
+   "id": "local-jupas",
+   "subject": "local",
+   "region": "本地學位生",
+   "code": "聯招補報",
+   "title": "用舊文憑試成績",
+   "badge": "1 月 13 日截止",
+   "url": "https://www.thestandard.com.hk/news/article/342324/JUPAS-upgrades-digital-experience-for-2027-applicants-with-new-e-payment-option-AI-Chatbot",
+   "internal": "",
+   "intro": "本地生在其他院校讀緊學士，想轉做都大一年級，有文憑試成績就可以重新走聯招。正常報名期已過，現在是補報期。",
+   "duration": "—",
+   "background": "現屆或往屆文憑試成績",
+   "language": "按文憑試英文科",
+   "deadline": "2027 年 9 月，一年級",
+   "details": [
+    [
+     "補報期",
+     "2026 年 12 月 4 日上午 9 時至 2027 年 1 月 13 日下午 5 時，期間可不限次數改選科。"
+    ],
+    [
+     "報名費",
+     "正常報名 HK$500，補報 HK$1,000。"
+    ],
+    [
+     "其他經驗",
+     "其他經驗及活動資料遞交至 2027 年 1 月 20 日下午 5 時。"
+    ]
+   ],
+   "sources": [
+    [
+     "英文虎報：2027 聯招安排",
+     "https://www.thestandard.com.hk/news/article/342324/JUPAS-upgrades-digital-experience-for-2027-applicants-with-new-e-payment-option-AI-Chatbot"
+    ],
+    [
+     "都大：非聯招本地生入學途徑",
+     "https://admissions.hkmu.edu.hk/ug/non-jupas-local/"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "local-hkmu",
+   "subject": "local",
+   "region": "本地學位生",
+   "code": "都大商科",
+   "title": "商業管理 JS9230",
+   "badge": "可以試",
+   "url": "https://www.hkmu.edu.hk/ba/bbahmgtj1/",
+   "internal": "",
+   "intro": "香港都會大學商業管理學榮譽工商管理學士，四年制，一年級入學。讀過企會財有幫助，但不是必修。",
+   "duration": "—",
+   "background": "文憑試中英 3、數 2、公民達標、兩科選修 2；2026 年收生中位數 17、下四分位數 15（最佳五科，第三方）",
+   "language": "文憑試英文 3 級",
+   "deadline": "2027 年 9 月 6 日開學",
+   "details": [
+    [
+     "最低要求",
+     "中文、英文 3 級，數學 2 級，公民與社會發展達標，另加兩科選修（或數學延伸單元）2 級，或同等學歷。"
+    ],
+    [
+     "學費",
+     "2026 年約 HK$97,730，扣除免入息審查資助後約 HK$62,610（第三方）。"
+    ],
+    [
+     "提醒",
+     "達到最低要求不等於取錄，按最佳五科分數比較。"
+    ]
+   ],
+   "sources": [
+    [
+     "都大：商業管理學課程",
+     "https://www.hkmu.edu.hk/ba/bbahmgtj1/"
+    ],
+    [
+     "收生分數整理",
+     "https://www.jupascalculator.app/universities/hkmu/js9230/"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "local-nonjupas",
+   "subject": "local",
+   "region": "本地學位生",
+   "code": "都大直報",
+   "title": "非聯招本地生",
+   "badge": "首輪 3 月底",
+   "url": "https://admissions.hkmu.edu.hk/ug/non-jupas-local/",
+   "internal": "",
+   "intro": "都大列明，只有文憑試成績的本地生要走聯招；持其他本地認可或海外學歷的才在都大網站報名。未讀完的學士算不算，要先問招生處。",
+   "duration": "—",
+   "background": "其他學歷須在 2027 年 8 月底前取得；大學成績可作輔助",
+   "language": "按課程",
+   "deadline": "首輪 2027 年 3 月 31 日；次輪 6 月 30 日",
+   "details": [
+    [
+     "報名",
+     "2026 年 10 月 20 日起接受申請，先到先審，額滿提早截止。"
+    ],
+    [
+     "成年學生",
+     "入學年 9 月 1 日前滿 25 歲，可按成年學生身份報名。"
+    ],
+    [
+     "先問清楚",
+     "官網沒有寫明在讀其他院校學士的處理方法，報名前先以電郵向招生處確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "都大：非聯招本地生入學",
+     "https://admissions.hkmu.edu.hk/ug/non-jupas-local/"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "local-credit",
+   "subject": "local",
+   "region": "本地學位生",
+   "code": "學分豁免",
+   "title": "護理轉商科",
+   "badge": "豁免不多",
+   "url": "https://www.hkmu.edu.hk/undergraduate-students/advanced-standing/",
+   "internal": "",
+   "intro": "轉做商科一年級後可以申請學分轉移或科目豁免。護理專科跟商科內容不同，多數只有英文、通識一類有機會。",
+   "duration": "—",
+   "background": "逐科看內容、成績和程度",
+   "language": "—",
+   "deadline": "取錄後申請",
+   "details": [
+    [
+     "怎樣批",
+     "按內容重疊、成績、課程結構、科目程度逐科決定。"
+    ],
+    [
+     "成績計算",
+     "轉移的學分會列在成績表上，但不計入平均績點。"
+    ],
+    [
+     "要有準備",
+     "轉校多數等於由頭讀四年，先計清時間和學費。"
+    ]
+   ],
+   "sources": [
+    [
+     "都大：全日制本科學分豁免",
+     "https://www.hkmu.edu.hk/undergraduate-students/advanced-standing/"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
   {
    "id": "who",
    "subject": "base",
@@ -543,11 +699,11 @@
    "subject": "svc",
    "region": "OTC",
    "code": "港校遞交",
-   "title": "HK$2,800",
+   "title": "每所 £50",
    "badge": "OTC 服務",
    "url": "",
    "internal": "",
-   "intro": "選 8–10 個港校課程，幫你寫個人陳述、推薦信草稿、填表、遞交和跟進。HK$1,400 先付，收到錄取再付餘下 HK$1,400。",
+   "intro": "先免費看成績定學校，再幫你寫個人陳述、推薦信草稿、填表、遞交和跟進。每所 £50，可付等值港幣。",
    "duration": "—",
    "background": "先看成績單",
    "language": "雅思按各校",
@@ -555,7 +711,7 @@
    "details": [
     [
      "收費",
-     "香港院校遞交服務 HK$2,800：HK$1,400 先付，取得錄取後付餘下 HK$1,400。"
+     "香港本科非聯招申請代辦費每所 £50。聯招由學生本人報名。"
     ],
     [
      "不包",
@@ -584,7 +740,7 @@
    "id": "g-fee",
    "tab": "fee",
    "title": "費用服務",
-   "desc": "<p>香港院校遞交服務 HK$2,800：HK$1,400 先付，取得錄取後付餘下 HK$1,400；一般建議遞 8–10 個課程。申請費、學費、簽證費另付。</p>"
+   "desc": "<p>香港本科非聯招申請代辦費每所 £50，可付等值港幣。聯招由學生本人報名，OTC 免費幫忙排選科次序。報名費、學費、簽證費另付。</p>"
   },
   {
    "id": "chsi-reports",

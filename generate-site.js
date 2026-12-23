@@ -174,6 +174,8 @@ require('./scripts/render-business-phd.cjs');
 require('./scripts/render-psychology-bachelor.cjs');
 require('./scripts/render-ecology-masters.cjs');
 require('./scripts/render-agriculture-masters.cjs');
+require('./scripts/render-card-service.cjs')('uk-primary-teacher');
+require('./scripts/render-card-service.cjs')('australia-482-progress');
 require('./scripts/render-biomedical-engineering.cjs');
 require('./scripts/render-anthropology.cjs');
 require('./scripts/render-finance.cjs');

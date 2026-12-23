@@ -8,11 +8,11 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/visa/#visa-applications">簽證居留</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/visa/#visa-applications">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ["續簽情形", "五年條件", "十年條件", "費用遞交"].map(t => ({ id: t, label: t }));
+  const tabs = ["單次簽證", "續簽情形", "五年條件", "十年條件", "費用遞交"].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '韓國多簽', subtitle: '先看自己屬於哪種續簽情形，再對五年、十年條件。',
+    title: '韓國多簽', subtitle: '第一次去先看單次簽證；辦過的看續簽情形，再對五年、十年條件。',
     searchPlaceholder: '搜尋 畢業、戶籍、護照', groupTitle: '韓國多簽',
     tabs, tipLabel: '先說清楚', tip: '多次簽證只供短期訪問，每次最長 90 天，不能打工。',
     cards

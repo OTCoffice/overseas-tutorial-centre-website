@@ -7,7 +7,7 @@
  "/zh/services/uk-hk-masters-compare": [{"value":"英國","count":"12 項","note":"相關資料","tab":"uk"},{"value":"香港","count":"12 項","note":"相關資料","tab":"hk"}],
  "/zh/services/nordic-work-visa": [{"value": "五國比較", "count": "4 項", "note": "時數、求職期及門檻", "tab": "五國比較"}, {"value": "瑞典", "count": "5 項", "note": "15 小時、求職 1 年", "tab": "瑞典"}, {"value": "丹麥", "count": "5 項", "note": "90 小時、求職 1 年", "tab": "丹麥"}, {"value": "挪威", "count": "7 項", "note": "20 小時、求職 1 年", "tab": "挪威"}, {"value": "芬蘭", "count": "6 項", "note": "30 小時、求職 2 年", "tab": "芬蘭"}, {"value": "冰島", "count": "5 項", "note": "22.5 小時、18 個月", "tab": "冰島"}, {"value": "服務內容", "count": "2 項", "note": "評估與委託", "tab": "服務內容"}, {"value": "常見問題", "count": "3 項", "note": "專科、費用及留下", "tab": "常見問題"}],
  "/zh/services/china-company-overseas-posting": [{"value": "基建工程", "count": "81 項", "note": "工程局和承包商", "tab": "基建工程"}, {"value": "能源礦業", "count": "49 項", "note": "礦業、油氣、光伏", "tab": "能源礦業"}, {"value": "汽車機械", "count": "17 項", "note": "整車、機械、輪胎", "tab": "汽車機械"}, {"value": "電子醫療", "count": "14 項", "note": "家電、手機、器械", "tab": "電子醫療"}, {"value": "互聯通信", "count": "13 項", "note": "通信和互聯網", "tab": "互聯通信"}, {"value": "貿易航運", "count": "11 項", "note": "外貿、物流、食品", "tab": "貿易航運"}, {"value": "薪酬待遇", "count": "3 項", "note": "倍數和津貼", "tab": "薪酬待遇"}, {"value": "投遞面試", "count": "3 項", "note": "步驟和準備", "tab": "投遞面試"}, {"value": "防騙核實", "count": "6 項", "note": "資質、押金、簽證", "tab": "防騙核實"}],
- "/zh/services/korea-multiple-visa": [{"value": "續簽情形", "count": "6 項", "note": "畢業或換護照", "tab": "續簽情形"}, {"value": "五年條件", "count": "9 項", "note": "學歷紀錄收入", "tab": "五年條件"}, {"value": "十年條件", "count": "6 項", "note": "戶籍碩士等", "tab": "十年條件"}, {"value": "費用遞交", "count": "3 項", "note": "官費與時間", "tab": "費用遞交"}],
+ "/zh/services/korea-multiple-visa": [{"value": "單次簽證", "count": "4 項", "note": "大專生第一次去", "tab": "單次簽證"}, {"value": "續簽情形", "count": "6 項", "note": "畢業或換護照", "tab": "續簽情形"}, {"value": "五年條件", "count": "9 項", "note": "學歷紀錄收入", "tab": "五年條件"}, {"value": "十年條件", "count": "6 項", "note": "戶籍碩士等", "tab": "十年條件"}, {"value": "費用遞交", "count": "3 項", "note": "官費與時間", "tab": "費用遞交"}],
  "/zh/services/korea-group-visa": [{"value":"分辨","count":"3 類","note":"觀光或留學","href":"#routes"},{"value":"問法","count":"3 例","note":"給旅行社或學校","href":"#ask"},{"value":"領區","count":"3 項","note":"武漢及河南","tab":"wuhan"},{"value":"留學","count":"3 項","note":"學歷與空白期","tab":"study"}],
  "/zh/countries/south-korea/business-transfer/": [{"value":"課程","count":"2 校","note":"首爾與安山","href":"#compare"},{"value":"學分","count":"1 例","note":"試算剩餘學分","href":"#credits"},{"value":"選校","count":"3 步","note":"畢業時間與開支","href":"#choice"},{"value":"韓文","count":"3 問","note":"向系辦確認","href":"#questions"}],
  "/zh/services/italy-media-masters/": [{"tab":"申請概覽","value":"申請概覽","count":"1 項","note":"學位類型"},{"tab":"學科規劃","value":"學科規劃","count":"4 項","note":"傳媒方向、博士規劃"},{"tab":"院校比較","value":"院校比較","count":"10 項","note":"博洛尼亞、帕多瓦、米蘭大學等"},{"tab":"入學要求","value":"入學要求","count":"1 項","note":"授課語言"},{"tab":"材料時程","value":"材料時程","count":"1 項","note":"申請時程"},{"tab":"費用資助","value":"費用資助","count":"7 項","note":"學費預算、地區助學"},{"tab":"簽證行前","value":"簽證行前","count":"4 項","note":"行前準備、畢業留居"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
@@ -2734,11 +2734,12 @@
   {"label": "非洲", "value": "54 項", "note": "北西中東南部非洲", "href": "#africa"}
  ],
  "/zh/services/hong-kong-university-transfer": [
+  {"label": "本地轉校", "value": "4 項", "note": "聯招補報、都大商科", "href": "#local-jupas"},
   {"label": "先分清", "value": "身份", "note": "非本地多由一年級讀起", "href": "#who"},
   {"label": "港校三大", "value": "3 校", "note": "港大、中大、科大轉校規則", "href": "#hku"},
   {"label": "理大城大", "value": "2 校", "note": "後備選擇", "href": "#polyu"},
   {"label": "準備路線", "value": "5 項", "note": "成績、時間、材料、後備", "href": "#plan-score"},
-  {"label": "OTC服務", "value": "HK$2,800", "note": "免費評估＋港校遞交", "href": "#otc-free"}
+  {"label": "OTC服務", "value": "每所 £50", "note": "免費評估＋港校遞交", "href": "#otc-free"}
  ],
  "/zh/services/btec-hong-kong-universities": [
   {

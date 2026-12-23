@@ -1,0 +1,276 @@
+{
+ "slug": "australia-482-progress",
+ "name": "482進度",
+ "route": "/zh/services/australia-482-progress/",
+ "path": "/zh/services/australia-482-progress/",
+ "file": "zh/services/australia-482-progress/index.html",
+ "parent": "/zh/services/categories/visa/#visa-applications",
+ "parentName": "簽證居留",
+ "eyebrow": "OTC · 簽證居留",
+ "sub": "澳洲雇主擔保簽證｜現在審到幾月",
+ "intro": "482 等很久不一定是出問題。內政部分五組審理，每組進度差很遠。先看自己在哪一組，再檢查有沒有漏掉補件。",
+ "ask": "我想查 482 簽證進度。\n遞件日期：\n職業：\n人在澳洲還是境外：",
+ "titleZh": "482進度｜澳洲雇主擔保簽證現在審到幾月、五組優先次序與等候期間注意事項｜海外督導 OTC",
+ "summaryZh": "澳洲 482 簽證等多久：內政部五組優先次序目前審到的遞件月份、各類別處理時間、補件、過橋簽證及等候期間要做的事。",
+ "shareImageZh": "/assets/social/australia-482-progress-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "482進度",
+ "checked": "2026-12-23",
+ "directory": {
+  "title": "審理進度",
+  "subtitle": "澳洲 482 雇主擔保簽證五組優先次序、處理時間和等候期間要做的事。",
+  "searchPlaceholder": "職業、補件、境外",
+  "tipLabel": "先說結論",
+  "tip": "優先行業和高薪類別已審到 2026 年 11 月遞件；一般職業境內審到 2 月，境外審到 2025 年 10 月。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "queue",
+    "label": "審到幾月"
+   },
+   {
+    "id": "time",
+    "label": "處理時間"
+   },
+   {
+    "id": "do",
+    "label": "等候期間"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "queue",
+    "label": "審到幾月",
+    "desc": "2026 年 12 月 3 日核對，每月會變",
+    "heroNote": "",
+    "anchor": "sec-queue"
+   },
+   {
+    "id": "time",
+    "label": "處理時間",
+    "desc": "按近期已結案件統計",
+    "heroNote": "",
+    "anchor": "sec-time"
+   },
+   {
+    "id": "do",
+    "label": "等候期間",
+    "desc": "分組、補件、過橋簽證",
+    "heroNote": "",
+    "anchor": "sec-do"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "進度評估與相關專頁",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "queue",
+    "tab": "queue",
+    "id": "q1",
+    "region": "",
+    "title": "優先行業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第一組 <i>Priority sectors</i></span><span class=\"ap-v ok\">最快</span></p><p class=\"ap-en\">Construction, healthcare, teaching and more</p><div class=\"ap-tags\"><span>建築醫護</span><span>教育農業</span><span>境內境外</span></div><div class=\"ap-g\"><b>目前審到</b><dl><dt>遞件月份</dt><dd class=\"ap-yes\">2026 年 11 月</dd><dt>行業</dt><dd>建築、醫護、教育、農業、水產、漁業、資源</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>職業在這一組，人在境外也一樣優先。</p>",
+    "more": "<h4>說明</h4><p>月份為 2026 年 12 月 3 日從內政部 482 頁面讀到的數字，每月更新，新舊次序交接期間可能前後移動。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/skilled-visa-processing-priorities\" target=\"_blank\" rel=\"noopener\">澳洲內政部優先次序</a></li><li><a href=\"https://artamigration.com.au/visa-processing-times/\" target=\"_blank\" rel=\"noopener\">審理月份整理</a></li></ul>"
+   },
+   {
+    "group": "queue",
+    "tab": "queue",
+    "id": "q2",
+    "region": "",
+    "title": "高薪類別",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第二組 <i>Specialist Skills</i></span><span class=\"ap-v ok\">很快</span></p><p class=\"ap-en\">Specialist Skills stream</p><div class=\"ap-tags\"><span>薪資門檻</span><span>不看清單</span><span>境內境外</span></div><div class=\"ap-g\"><b>目前審到</b><dl><dt>遞件月份</dt><dd class=\"ap-yes\">2026 年 11 月</dd><dt>年薪門檻</dt><dd>A$146,576 起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>走高薪類別的，通常兩三個月內有結果。</p>",
+    "more": "<h4>說明</h4><p>月份為 2026 年 12 月 3 日從內政部 482 頁面讀到的數字，每月更新，新舊次序交接期間可能前後移動。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/skilled-visa-processing-priorities\" target=\"_blank\" rel=\"noopener\">澳洲內政部優先次序</a></li><li><a href=\"https://artamigration.com.au/visa-processing-times/\" target=\"_blank\" rel=\"noopener\">審理月份整理</a></li></ul>"
+   },
+   {
+    "group": "queue",
+    "tab": "queue",
+    "id": "q3",
+    "region": "",
+    "title": "境內申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第三組 <i>Onshore</i></span><span class=\"ap-v tbd\">中等</span></p><p class=\"ap-en\">In Australia when applying</p><div class=\"ap-tags\"><span>人在澳洲</span><span>一般職業</span><span>過橋簽</span></div><div class=\"ap-g\"><b>目前審到</b><dl><dt>遞件月份</dt><dd class=\"ap-tbd\">2026 年 2 月</dd><dt>條件</dt><dd>遞件時人在澳洲</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一般職業人在境內，要有等大半年的心理準備。</p>",
+    "more": "<h4>說明</h4><p>月份為 2026 年 12 月 3 日從內政部 482 頁面讀到的數字，每月更新，新舊次序交接期間可能前後移動。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/skilled-visa-processing-priorities\" target=\"_blank\" rel=\"noopener\">澳洲內政部優先次序</a></li><li><a href=\"https://artamigration.com.au/visa-processing-times/\" target=\"_blank\" rel=\"noopener\">審理月份整理</a></li></ul>"
+   },
+   {
+    "group": "queue",
+    "tab": "queue",
+    "id": "q4",
+    "region": "",
+    "title": "境外單人",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第四組 <i>Offshore, alone</i></span><span class=\"ap-v no\">較慢</span></p><p class=\"ap-en\">Offshore, no family included</p><div class=\"ap-tags\"><span>人在境外</span><span>沒帶家人</span><span>一般職業</span></div><div class=\"ap-g\"><b>目前審到</b><dl><dt>遞件月份</dt><dd class=\"ap-no\">2025 年 10 月</dd><dt>條件</dt><dd>全程沒有合併其他人的申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>境外一般職業，等一年多目前並不罕見。</p>",
+    "more": "<h4>說明</h4><p>月份為 2026 年 12 月 3 日從內政部 482 頁面讀到的數字，每月更新，新舊次序交接期間可能前後移動。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/skilled-visa-processing-priorities\" target=\"_blank\" rel=\"noopener\">澳洲內政部優先次序</a></li><li><a href=\"https://artamigration.com.au/visa-processing-times/\" target=\"_blank\" rel=\"noopener\">審理月份整理</a></li></ul>"
+   },
+   {
+    "group": "queue",
+    "tab": "queue",
+    "id": "q5",
+    "region": "",
+    "title": "其他申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第五組 <i>All other</i></span><span class=\"ap-v no\">最慢</span></p><p class=\"ap-en\">All other applications</p><div class=\"ap-tags\"><span>境外</span><span>帶家人</span><span>一般職業</span></div><div class=\"ap-g\"><b>目前審到</b><dl><dt>遞件月份</dt><dd class=\"ap-no\">2025 年 10 月</dd><dt>條件</dt><dd>以上四組都不符合</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中途加入家人，可能從第四組掉到這一組。</p>",
+    "more": "<h4>說明</h4><p>月份為 2026 年 12 月 3 日從內政部 482 頁面讀到的數字，每月更新，新舊次序交接期間可能前後移動。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/skilled-visa-processing-priorities\" target=\"_blank\" rel=\"noopener\">澳洲內政部優先次序</a></li><li><a href=\"https://artamigration.com.au/visa-processing-times/\" target=\"_blank\" rel=\"noopener\">審理月份整理</a></li></ul>"
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "t1",
+    "region": "",
+    "title": "核心技能",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多數人走這類 <i>Core Skills</i></span><span class=\"ap-v tbd\">三至九月</span></p><p class=\"ap-en\">Core Skills stream</p><div class=\"ap-tags\"><span>一半案件</span><span>九成案件</span><span>官方統計</span></div><div class=\"ap-g\"><b>多久有結果</b><dl><dt>一半</dt><dd class=\"ap-yes\">3 個月內</dd><dt>九成</dt><dd class=\"ap-tbd\">9 個月內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>平均數被優先行業拉快了，一般職業要看上面的分組。</p>",
+    "more": "<h4>說明</h4><p>內政部 2026 年 11 月 27 日公布、12 月 3 日核對的統計，反映近期已結案件，不是承諾的時限。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://artamigration.com.au/482-visa-processing-time-2026/\" target=\"_blank\" rel=\"noopener\">內政部處理時間整理</a></li></ul>"
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "t2",
+    "region": "",
+    "title": "高薪技能",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">高薪類別 <i>Specialist Skills</i></span><span class=\"ap-v ok\">兩至三月</span></p><p class=\"ap-en\">Specialist Skills stream</p><div class=\"ap-tags\"><span>一半案件</span><span>九成案件</span><span>官方統計</span></div><div class=\"ap-g\"><b>多久有結果</b><dl><dt>一半</dt><dd class=\"ap-yes\">59 日內</dd><dt>九成</dt><dd class=\"ap-tbd\">3 個月內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>超過三個月還沒消息，請代理查有沒有補件信。</p>",
+    "more": "<h4>說明</h4><p>內政部 2026 年 11 月 27 日公布、12 月 3 日核對的統計，反映近期已結案件，不是承諾的時限。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://artamigration.com.au/482-visa-processing-time-2026/\" target=\"_blank\" rel=\"noopener\">內政部處理時間整理</a></li></ul>"
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "t3",
+    "region": "",
+    "title": "勞工協議",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">協議類別 <i>Labour Agreement</i></span><span class=\"ap-v tbd\">六至八月</span></p><p class=\"ap-en\">Labour Agreement stream</p><div class=\"ap-tags\"><span>一半案件</span><span>九成案件</span><span>官方統計</span></div><div class=\"ap-g\"><b>多久有結果</b><dl><dt>一半</dt><dd class=\"ap-yes\">6 個月內</dd><dt>九成</dt><dd class=\"ap-tbd\">8 個月內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>走地區協議的，時間本來就長一點。</p>",
+    "more": "<h4>說明</h4><p>內政部 2026 年 11 月 27 日公布、12 月 3 日核對的統計，反映近期已結案件，不是承諾的時限。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://artamigration.com.au/482-visa-processing-time-2026/\" target=\"_blank\" rel=\"noopener\">內政部處理時間整理</a></li></ul>"
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "t4",
+    "region": "",
+    "title": "雇主提名",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">提名先過 <i>Nomination</i></span><span class=\"ap-v tbd\">看雇主</span></p><p class=\"ap-en\">Nomination stage</p><div class=\"ap-tags\"><span>一半案件</span><span>九成案件</span><span>官方統計</span></div><div class=\"ap-g\"><b>多久有結果</b><dl><dt>一半</dt><dd class=\"ap-yes\">24 日內</dd><dt>九成</dt><dd class=\"ap-tbd\">7 個月內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>提名沒批，簽證也不會批，先問雇主提名過了沒。</p>",
+    "more": "<h4>說明</h4><p>內政部 2026 年 11 月 27 日公布、12 月 3 日核對的統計，反映近期已結案件，不是承諾的時限。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://artamigration.com.au/482-visa-processing-time-2026/\" target=\"_blank\" rel=\"noopener\">內政部處理時間整理</a></li></ul>"
+   },
+   {
+    "group": "do",
+    "tab": "do",
+    "id": "d1",
+    "region": "",
+    "title": "查哪一組",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先做這件事 <i>Your group</i></span><span class=\"ap-v ok\">五分鐘</span></p><p class=\"ap-en\">Work out your priority group</p><div class=\"ap-tags\"><span>職業</span><span>境內外</span><span>有無家人</span></div><div class=\"ap-g\"><b>看三樣</b><dl><dt>職業</dt><dd>是不是優先行業</dd><dt>地點</dt><dd>遞件當天人在哪裡</dd><dt>家人</dt><dd>有沒有一起申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>分到哪一組，比遞件早晚更影響時間。</p>",
+    "more": "<h4>說明</h4><p>五組次序自 2026 年 9 月 19 日起實施，已遞未批的案件也適用。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-processing-times/skilled-visa-processing-priorities\" target=\"_blank\" rel=\"noopener\">澳洲內政部優先次序</a></li></ul>"
+   },
+   {
+    "group": "do",
+    "tab": "do",
+    "id": "d2",
+    "region": "",
+    "title": "補件信",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最常見的卡點 <i>Requests for documents</i></span><span class=\"ap-v no\">要快回</span></p><p class=\"ap-en\">Reply to requests quickly</p><div class=\"ap-tags\"><span>體檢</span><span>無犯罪</span><span>雇主文件</span></div><div class=\"ap-g\"><b>馬上檢查</b><dl><dt>帳戶</dt><dd>線上帳戶和垃圾郵件都看一遍</dd><dt>代理</dt><dd>問代理有沒有收到補件信</dd><dt>體檢</dt><dd>確認狀態是否已完成</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>補件信漏看，案件會一直停在那裡。</p>",
+    "more": "<h4>說明</h4><p>內政部列明，補件回覆慢、健康、品行及安全審查都會拉長時間。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://artamigration.com.au/visa-processing-times/\" target=\"_blank\" rel=\"noopener\">審理月份整理</a></li></ul>"
+   },
+   {
+    "group": "do",
+    "tab": "do",
+    "id": "d3",
+    "region": "",
+    "title": "過橋簽證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">人在澳洲的 <i>Bridging visa</i></span><span class=\"ap-v tbd\">先看條件</span></p><p class=\"ap-en\">Check conditions before you travel</p><div class=\"ap-tags\"><span>能否工作</span><span>能否出境</span><span>看批准信</span></div><div class=\"ap-g\"><b>先看清楚</b><dl><dt>工作</dt><dd class=\"ap-tbd\">按過橋簽證上的條件</dd><dt>出境</dt><dd class=\"ap-no\">A 類不能直接回來，先申請 B 類</dd><dt>不清楚</dt><dd>問負責的註冊代理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒辦好 B 類過橋簽證，不要先訂機票回家。</p>",
+    "more": "<h4>說明</h4><p>2026 年 11 月有更新：持 C 類過橋簽證申請工作權時，已遞交的 482 申請暫可作為有工作機會的證明。個別情況由註冊移民代理確認。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://nevettfordlawyers.com.au/australian-migration-update-key-visa-and-policy-developments-for-november-2026/\" target=\"_blank\" rel=\"noopener\">2026 年 11 月澳洲移民更新</a></li></ul>"
+   },
+   {
+    "group": "do",
+    "tab": "do",
+    "id": "d4",
+    "region": "",
+    "title": "有變動要報",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">換護照、結婚 <i>Changes to report</i></span><span class=\"ap-v tbd\">記得更新</span></p><p class=\"ap-en\">Tell Home Affairs about changes</p><div class=\"ap-tags\"><span>護照</span><span>住址</span><span>家庭</span></div><div class=\"ap-g\"><b>這些要通知</b><dl><dt>護照</dt><dd>換新護照要更新資料</dd><dt>家庭</dt><dd>結婚、生小孩要申報</dd><dt>工作</dt><dd>職位、薪水有變先問代理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>加家人之前，先算會不會影響分組。</p>",
+    "more": "<h4>說明</h4><p>未及時更新可能要補件，時間會再拉長。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>"
+   },
+   {
+    "group": "do",
+    "tab": "do",
+    "id": "d5",
+    "region": "",
+    "title": "能不能催",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寫信有用嗎 <i>Can you chase it</i></span><span class=\"ap-v no\">多半沒用</span></p><p class=\"ap-en\">Chasing rarely helps</p><div class=\"ap-tags\"><span>先查月份</span><span>再查補件</span><span>最後才問</span></div><div class=\"ap-g\"><b>什麼時候才問</b><dl><dt>還沒輪到</dt><dd class=\"ap-no\">寫信不會變快</dd><dt>已過九成時間</dt><dd class=\"ap-tbd\">請代理查詢</dd><dt>有急事</dt><dd class=\"ap-tbd\">附證明說明原因</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先查自己那組審到幾月，比到處問人準。</p>",
+    "more": "<h4>說明</h4><p>是否回覆由內政部決定。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s1",
+    "region": "",
+    "title": "進度評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不收費 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Where your case sits</p><div class=\"ap-tags\"><span>看分組</span><span>看補件</span><span>看提名</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>日期</dt><dd>遞件和提名日期</dd><dt>職業</dt><dd>職業名稱或代碼</dd><dt>地點</dt><dd>遞件時人在哪裡、有沒有家人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>我們幫你對照分組，看是正常排隊還是卡住。</p>",
+    "more": "<h4>說明</h4><p>OTC 為澳洲境外客戶提供諮詢與材料準備；人在澳洲境內的客戶由持牌合作律師接手。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E6%9F%A5%20482%20%E7%B0%BD%E8%AD%89%E9%80%B2%E5%BA%A6%E3%80%82%0A%E9%81%9E%E4%BB%B6%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E6%8F%90%E5%90%8D%E6%98%AF%E5%90%A6%E5%B7%B2%E6%89%B9%EF%BC%9A%0A%E8%81%B7%E6%A5%AD%EF%BC%9A%0A%E9%81%9E%E4%BB%B6%E6%99%82%E4%BA%BA%E5%9C%A8%E6%BE%B3%E6%B4%B2%E9%82%84%E6%98%AF%E5%A2%83%E5%A4%96%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E5%AE%B6%E4%BA%BA%E4%B8%80%E8%B5%B7%E7%94%B3%E8%AB%8B%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s2",
+    "region": "相關專頁",
+    "title": "澳洲醫護",
+    "chips": [],
+    "desc": "護士、護理員的雇主擔保與永居。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-healthcare-sponsorship/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s3",
+    "region": "相關專頁",
+    "title": "澳洲木工",
+    "chips": [],
+    "desc": "木工技能評估、擔保到永居。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-carpenter/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s4",
+    "region": "相關專頁",
+    "title": "香港專線",
+    "chips": [],
+    "desc": "香港護照的五年簽與永居路線。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-hong-kong-stream/"
+    }
+   }
+  ]
+ }
+}

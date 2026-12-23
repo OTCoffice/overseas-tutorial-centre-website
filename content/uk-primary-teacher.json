@@ -1,0 +1,397 @@
+{
+ "slug": "uk-primary-teacher",
+ "name": "英國教師",
+ "route": "/zh/services/uk-primary-teacher/",
+ "path": "/zh/services/uk-primary-teacher/",
+ "file": "zh/services/uk-primary-teacher/index.html",
+ "parent": "/zh/services/categories/study/",
+ "parentName": "留學申請",
+ "eyebrow": "OTC · 留學申請",
+ "sub": "小學教師｜一年受訓到留英任教",
+ "intro": "喜歡小孩、想在英國教小學，最常走的是讀一年小學教育研究生證書。先看薪水和工作日常，再看學校、學歷和簽證。",
+ "ask": "我想去英國當小學老師。\n學歷及專業：\n雅思：\n現在人在哪裡：",
+ "titleZh": "英國教師｜小學 PGCE 學費、合格教師資格、起薪與工作簽證｜海外督導 OTC",
+ "summaryZh": "去英國當小學老師：小學教育研究生證書學費與入學要求、合格教師資格、2026–27 年起薪、工作日常、學生簽證與工作簽證。",
+ "shareImageZh": "/assets/social/uk-primary-teacher-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "英國教師",
+ "checked": "2026-12-23",
+ "directory": {
+  "title": "路線與課程",
+  "subtitle": "英格蘭小學教師的受訓路線、薪水、課程學費與簽證。",
+  "searchPlaceholder": "學費、起薪、簽證",
+  "tipLabel": "先說結論",
+  "tip": "有大學學位的，讀一年含合格教師資格的課程就能教小學；外籍學費約 £17,000 至 £27,800。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "route",
+    "label": "三條路線"
+   },
+   {
+    "id": "job",
+    "label": "工作薪水"
+   },
+   {
+    "id": "uni",
+    "label": "小學課程"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "route",
+    "label": "三條路線",
+    "desc": "自費一年、帶薪、不去英國",
+    "heroNote": "",
+    "anchor": "sec-route"
+   },
+   {
+    "id": "job",
+    "label": "工作薪水",
+    "desc": "起薪、日常、簽證",
+    "heroNote": "",
+    "anchor": "sec-job"
+   },
+   {
+    "id": "uni",
+    "label": "小學課程",
+    "desc": "含合格教師資格，免代辦費",
+    "heroNote": "",
+    "anchor": "sec-uni"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點",
+    "desc": "學歷、經驗、簽證、津貼",
+    "heroNote": "",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費評估與相關專頁",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r1",
+    "region": "",
+    "title": "一年受訓",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">有大學學位 <i>PGCE with QTS</i></span><span class=\"ap-v ok\">最多人走</span></p><p class=\"ap-en\">One year, then a school job</p><div class=\"ap-tags\"><span>讀一年</span><span>九月開學</span><span>實習為主</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>讀書</dt><dd>小學教育研究生證書，約九個月到一年</dd><dt>資格</dt><dd class=\"ap-yes\">同時拿到英格蘭合格教師資格</dd><dt>之後</dt><dd class=\"ap-tbd\">學校擔保工作簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>課程一定要寫明含合格教師資格，不含的不能在公立學校正式任教。</p>",
+    "more": "<h4>說明</h4><p>大部分課程九月開學，全日制約九個月。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://getintoteaching.education.gov.uk/non-uk-teachers/train-to-teach-in-england-as-an-international-student\" target=\"_blank\" rel=\"noopener\">英國教育部：外籍人士受訓</a></li></ul>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r2",
+    "region": "",
+    "title": "帶薪受訓",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">名額很少 <i>Salaried training</i></span><span class=\"ap-v no\">競爭大</span></p><p class=\"ap-en\">Train on a salary</p><div class=\"ap-tags\"><span>學校出薪</span><span>要工作簽</span><span>名額少</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>好處</dt><dd class=\"ap-yes\">不用交學費，有薪水</dd><dt>難處</dt><dd class=\"ap-no\">要學校願意擔保簽證</dd><dt>建議</dt><dd>當作備選，不要只等這條</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>外籍申請人主要還是走自費一年制。</p>",
+    "more": "<h4>說明</h4><p>英國教育部說明，帶薪課程名額有限而且競爭激烈。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://getintoteaching.education.gov.uk/non-uk-teachers/train-to-teach-in-england-as-an-international-student\" target=\"_blank\" rel=\"noopener\">英國教育部：外籍人士受訓</a></li></ul>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r3",
+    "region": "",
+    "title": "不去英國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國際教師資格 <i>iQTS</i></span><span class=\"ap-v tbd\">另一條</span></p><p class=\"ap-en\">Train without moving to England</p><div class=\"ap-tags\"><span>留在當地</span><span>可轉換</span><span>適合在職</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>適合</dt><dd class=\"ap-yes\">已在國際學校上班的人</dd><dt>方式</dt><dd>在自己國家受訓</dd><dt>用處</dt><dd class=\"ap-yes\">可用來到英格蘭任教</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還不確定要不要搬去英國的，可以先看這條。</p>",
+    "more": "<h4>說明</h4><p>英國教育部把國際合格教師資格列為不用赴英的途徑。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://getintoteaching.education.gov.uk/non-uk-teachers/train-to-teach-in-england-as-an-international-student\" target=\"_blank\" rel=\"noopener\">英國教育部：外籍人士受訓</a></li></ul>"
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j1",
+    "region": "",
+    "title": "起薪多少",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2026–27 年度 <i>Starting pay</i></span><span class=\"ap-v ok\">看地區</span></p><p class=\"ap-en\">Pay for a qualified teacher</p><div class=\"ap-tags\"><span>英格蘭</span><span>倫敦較高</span><span>每年加級</span></div><div class=\"ap-g\"><b>合格教師起薪</b><dl><dt>倫敦以外</dt><dd class=\"ap-fee\">£34,069</dd><dt>外倫敦</dt><dd class=\"ap-fee\">£39,196</dd><dt>內倫敦</dt><dd class=\"ap-fee\">£41,729</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>薪水穩定，但倫敦房租會吃掉多出來的部分。</p>",
+    "more": "<h4>說明</h4><p>為公立學校主薪級第一級，私立學校自定薪酬。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://metin.london/teach-in-the-uk-overseas-teachers-qts/\" target=\"_blank\" rel=\"noopener\">教師薪級與簽證整理</a></li></ul>"
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j2",
+    "region": "",
+    "title": "工作日常",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">喜歡小孩夠嗎 <i>What the job is like</i></span><span class=\"ap-v tbd\">先去體驗</span></p><p class=\"ap-en\">More than playing with children</p><div class=\"ap-tags\"><span>全科教學</span><span>備課改作業</span><span>見家長</span></div><div class=\"ap-g\"><b>真實情況</b><dl><dt>開心</dt><dd class=\"ap-yes\">每天跟同一班孩子，一年看他們長大</dd><dt>辛苦</dt><dd class=\"ap-no\">下班後還要備課、改作業、寫報告</dd><dt>難點</dt><dd class=\"ap-tbd\">管班和跟家長溝通</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>光喜歡小孩不夠，先去學校待幾天再決定。</p>",
+    "more": "<h4>說明</h4><p>此為 OTC 的一般說明，各校工作量不同。可先申請學校觀課或做義工。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>"
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j3",
+    "region": "",
+    "title": "留英工作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業後 <i>Work visa</i></span><span class=\"ap-v tbd\">要學校擔保</span></p><p class=\"ap-en\">Skilled Worker visa</p><div class=\"ap-tags\"><span>找擔保學校</span><span>英語 B2</span><span>看薪水</span></div><div class=\"ap-g\"><b>兩步走</b><dl><dt>先</dt><dd class=\"ap-yes\">畢業生簽證，2027 年起為 18 個月</dd><dt>再</dt><dd class=\"ap-tbd\">由學校擔保技術工作簽證</dd><dt>注意</dt><dd class=\"ap-no\">不是每間學校都肯擔保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>找工作時先問學校有沒有擔保資格，再面試。</p>",
+    "more": "<h4>說明</h4><p>公立學校可以擔保技術工作簽證；薪水須達簽證及教師薪級要求。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://getintoteaching.education.gov.uk/non-uk-teachers/visas-for-non-uk-teachers\" target=\"_blank\" rel=\"noopener\">英國教育部：外籍教師簽證</a></li><li><a href=\"https://www.gov.uk/graduate-visa\" target=\"_blank\" rel=\"noopener\">英國政府：畢業生簽證</a></li></ul>"
+   },
+   {
+    "small": true,
+    "group": "uni",
+    "tab": "uni",
+    "id": "u-york",
+    "region": "",
+    "title": "約克大學",
+    "en": "University of York",
+    "loc": "約克 York",
+    "badge": "",
+    "prog": "小學教育 Primary PGCE with QTS",
+    "rows": [
+     [
+      "學費",
+      "£27,800（2027）"
+     ],
+     [
+      "學制",
+      "1 年"
+     ],
+     [
+      "成績",
+      "英制 2:2 或以上學位"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "2027 年 9 月開學"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>約克大學 University of York</h4><p>小學教育 Primary PGCE with QTS</p><ul><li>學費：£27,800（2027）</li><li>學制：1 年</li><li>成績：英制 2:2 或以上學位</li><li>英文：以官網為準</li><li>截止：2027 年 9 月開學</li></ul><p>此課程教 3 至 7 歲。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://find-teacher-training-courses.service.gov.uk/course/Y50/W038/\" target=\"_blank\" rel=\"noopener\">約克大學</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E7%B4%84%E5%85%8B%E5%A4%A7%E5%AD%B8%EF%BD%9C%E8%8B%B1%E5%9C%8B%E5%B0%8F%E5%AD%B8%E6%95%99%E5%B8%AB%0A%E5%AD%B8%E6%AD%B7%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E5%B8%B6%E5%B0%8F%E5%AD%A9%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uni",
+    "tab": "uni",
+    "id": "u-read",
+    "region": "",
+    "title": "雷丁大學",
+    "en": "University of Reading",
+    "loc": "雷丁 Reading",
+    "badge": "QS 第 196",
+    "prog": "小學教育 Primary PGCE with QTS",
+    "rows": [
+     [
+      "學費",
+      "£26,450（2026）"
+     ],
+     [
+      "學制",
+      "10 個月"
+     ],
+     [
+      "成績",
+      "英制 2:2 或以上學位"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "九月開學"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>雷丁大學 University of Reading</h4><p>小學教育 Primary PGCE with QTS</p><ul><li>學費：£26,450（2026）</li><li>學制：10 個月</li><li>成績：英制 2:2 或以上學位</li><li>英文：以官網為準</li><li>截止：九月開學</li></ul><p>含面試；須有英文、數學、科學相當於中學四級的成績。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.reading.ac.uk/ready-to-study/study/2026/education-pg/primary-professional-graduate-certificate-in-education-qts\" target=\"_blank\" rel=\"noopener\">雷丁大學</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E9%9B%B7%E4%B8%81%E5%A4%A7%E5%AD%B8%EF%BD%9C%E8%8B%B1%E5%9C%8B%E5%B0%8F%E5%AD%B8%E6%95%99%E5%B8%AB%0A%E5%AD%B8%E6%AD%B7%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E5%B8%B6%E5%B0%8F%E5%AD%A9%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uni",
+    "tab": "uni",
+    "id": "u-shu",
+    "region": "",
+    "title": "謝菲爾德哈勒姆大學",
+    "en": "Sheffield Hallam University",
+    "loc": "謝菲爾德 Sheffield",
+    "badge": "",
+    "prog": "小學教育 Primary PGCE with QTS",
+    "rows": [
+     [
+      "學費",
+      "£18,600（2026）"
+     ],
+     [
+      "學制",
+      "1 年"
+     ],
+     [
+      "成績",
+      "英制 2:2 或以上學位"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "九月開學"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>謝菲爾德哈勒姆大學 Sheffield Hallam University</h4><p>小學教育 Primary PGCE with QTS</p><ul><li>學費：£18,600（2026）</li><li>學制：1 年</li><li>成績：英制 2:2 或以上學位</li><li>英文：以官網為準</li><li>截止：九月開學</li></ul><p>此課程教 5 至 11 歲。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.shu.ac.uk/courses/teaching-and-education/pgce-primary-education-511-with-qualified-teacher-status/full-time\" target=\"_blank\" rel=\"noopener\">謝菲爾德哈勒姆大學</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E8%AC%9D%E8%8F%B2%E7%88%BE%E5%BE%B7%E5%93%88%E5%8B%92%E5%A7%86%E5%A4%A7%E5%AD%B8%EF%BD%9C%E8%8B%B1%E5%9C%8B%E5%B0%8F%E5%AD%B8%E6%95%99%E5%B8%AB%0A%E5%AD%B8%E6%AD%B7%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E5%B8%B6%E5%B0%8F%E5%AD%A9%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uni",
+    "tab": "uni",
+    "id": "u-tees",
+    "region": "",
+    "title": "提賽德大學",
+    "en": "Teesside University",
+    "loc": "米德爾斯堡 Middlesbrough",
+    "badge": "學費較低",
+    "prog": "小學教育 Primary PGCE with QTS",
+    "rows": [
+     [
+      "學費",
+      "£17,000"
+     ],
+     [
+      "學制",
+      "1 年"
+     ],
+     [
+      "成績",
+      "英制 2:2 或以上學位"
+     ],
+     [
+      "英文",
+      "雅思 7"
+     ],
+     [
+      "截止",
+      "九月開學"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>提賽德大學 Teesside University</h4><p>小學教育 Primary PGCE with QTS</p><ul><li>學費：£17,000</li><li>學制：1 年</li><li>成績：英制 2:2 或以上學位</li><li>英文：雅思 7</li><li>截止：九月開學</li></ul><p>沒有 2:2 但有相關經驗的，學校可個別考慮。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.tees.ac.uk/postgraduate_courses/initial_teacher_training/postgraduate_certificate_in_education_(pgce)_primary_education_(with_qts).cfm\" target=\"_blank\" rel=\"noopener\">提賽德大學</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E6%8F%90%E8%B3%BD%E5%BE%B7%E5%A4%A7%E5%AD%B8%EF%BD%9C%E8%8B%B1%E5%9C%8B%E5%B0%8F%E5%AD%B8%E6%95%99%E5%B8%AB%0A%E5%AD%B8%E6%AD%B7%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E5%B8%B6%E5%B0%8F%E5%AD%A9%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p1",
+    "region": "",
+    "title": "學歷要求",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三樣都要 <i>Entry requirements</i></span><span class=\"ap-v tbd\">先核對</span></p><p class=\"ap-en\">Degree plus three school subjects</p><div class=\"ap-tags\"><span>學位</span><span>英數科</span><span>面試</span></div><div class=\"ap-g\"><b>小學教師</b><dl><dt>學位</dt><dd class=\"ap-yes\">2:2 或以上，專業不限</dd><dt>中學科目</dt><dd class=\"ap-tbd\">英文、數學、科學相當於英國中學四級</dd><dt>不符合</dt><dd class=\"ap-yes\">可考等同測試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內學歷先做對照，三門中學科目最容易被漏掉。</p>",
+    "more": "<h4>說明</h4><p>各校是否接受國內高中成績不同，遞交前逐校確認。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://find-teacher-training-courses.service.gov.uk/course/1HJ/25BW\" target=\"_blank\" rel=\"noopener\">官方課程庫示例</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p2",
+    "region": "",
+    "title": "帶班經驗",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">面試會問 <i>School experience</i></span><span class=\"ap-v ok\">現在就做</span></p><p class=\"ap-en\">Get time in a classroom</p><div class=\"ap-tags\"><span>觀課</span><span>義工</span><span>夏令營</span></div><div class=\"ap-g\"><b>可以做什麼</b><dl><dt>在英國</dt><dd>聯絡附近小學觀課或做義工</dd><dt>在國內</dt><dd>小學實習、托管班、夏令營</dd><dt>記下來</dt><dd>寫孩子的年齡和你做了什麼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>面試官想聽具體帶孩子的事，不是一句喜歡小孩。</p>",
+    "more": "<h4>說明</h4><p>進校前學校會做背景審查。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p3",
+    "region": "",
+    "title": "簽證先問",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不是每校都能擔保 <i>Student visa sponsor</i></span><span class=\"ap-v no\">報名前查</span></p><p class=\"ap-en\">Check the provider can sponsor you</p><div class=\"ap-tags\"><span>學校擔保</span><span>先有錄取</span><span>再辦簽證</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>大學課程</dt><dd class=\"ap-yes\">多數可擔保學生簽證</dd><dt>學校自辦課程</dt><dd class=\"ap-no\">有些不能擔保</dd><dt>次序</dt><dd>先拿錄取，再辦簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>課程學費特別低的，先看清楚收不收需要簽證的人。</p>",
+    "more": "<h4>說明</h4><p>官方課程庫可篩選能擔保學生簽證或工作簽證的課程。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://getintoteaching.education.gov.uk/non-uk-teachers/train-to-teach-in-england-as-an-international-student\" target=\"_blank\" rel=\"noopener\">英國教育部：外籍人士受訓</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p4",
+    "region": "",
+    "title": "補助津貼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">外籍多數沒有 <i>Funding</i></span><span class=\"ap-v no\">別算進去</span></p><p class=\"ap-en\">Most non-UK trainees self-fund</p><div class=\"ap-tags\"><span>小學沒有</span><span>語言例外</span><span>物理例外</span></div><div class=\"ap-g\"><b>資助情況</b><dl><dt>小學</dt><dd class=\"ap-no\">外籍一般要自費</dd><dt>語言、物理</dt><dd class=\"ap-tbd\">中學科目外籍也可能申請到</dd><dt>居留身份</dt><dd>有定居身份另計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會中文又肯教中學的，語言科值得一起比較。</p>",
+    "more": "<h4>說明</h4><p>2026–27 年度，語言和物理受訓者不須符合英國學生資助資格也可申請津貼。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://www.gov.uk/government/publications/initial-teacher-training-itt-bursary-funding-manual/initial-teacher-training-bursary-funding-manual-2026-to-2027-academic-year\" target=\"_blank\" rel=\"noopener\">英國教育部津貼手冊</a></li></ul>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s1",
+    "region": "",
+    "title": "免費評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不知夠不夠格 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Is teaching in England right for you</p><div class=\"ap-tags\"><span>看學歷</span><span>看英語</span><span>看簽證</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>學歷</dt><dd>學校、專業、均分</dd><dt>英語</dt><dd>雅思分數或打算何時考</dd><dt>身份</dt><dd>人在哪裡、現在什麼簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本頁四所大學免代辦費，學校報名費、簽證費另付。</p>",
+    "more": "<h4>說明</h4><p>錄取由學校決定，OTC 不保證錄取、簽證或工作。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%8E%BB%E8%8B%B1%E5%9C%8B%E7%95%B6%E5%B0%8F%E5%AD%B8%E8%80%81%E5%B8%AB%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E7%9C%8B%E6%A2%9D%E4%BB%B6%E3%80%82%0A%E5%AD%B8%E6%AD%B7%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%9A%0A%E7%8F%BE%E5%9C%A8%E4%BA%BA%E5%9C%A8%E5%93%AA%E8%A3%A1%E3%80%81%E4%BB%80%E9%BA%BC%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s2",
+    "region": "相關專頁",
+    "title": "澳紐教師",
+    "chips": [],
+    "desc": "澳洲、新西蘭教師課程與永居。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-nz-teaching/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s3",
+    "region": "相關專頁",
+    "title": "澳洲幼教",
+    "chips": [],
+    "desc": "幼教老師評估、擔保與獎勵。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-early-childhood/"
+    }
+   }
+  ]
+ }
+}
