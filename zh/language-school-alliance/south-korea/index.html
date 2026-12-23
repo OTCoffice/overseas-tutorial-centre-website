@@ -108,6 +108,13 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 <div class="em-refine"><select id="em-fund" aria-label="資助類型" hidden><option value="all">全部</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
 <p class="em-tip"><strong>想讀完語學堂再升學？</strong>插班或本科另看 <a href="/zh/services/korea-transfer-application/">韓國插班</a>；語學堂錄取不等於學位錄取。</p>
 
+<details class="school-guide" id="d4-transfer" open>
+<summary>D-4 換校｜人在韓國能不能換語學堂</summary>
+<div class="kg-body">
+<div class="kg-notes"><div><h4>原則：先出境</h4><p>語學堂學生換校，原則上要先離開韓國，拿新學校的入學許可重新辦 D-4 簽證，再入境。</p></div><div><h4>例外：可以留在韓國換</h4><p>一是語學堂停辦等原因，不是學生自己造成的；二是有韓語能力考試（TOPIK）3 級或社會統合課程同等成績，並有正當理由。例外只適用於換到一般大學以上的語學堂。</p></div><div><h4>換校後要申報</h4><p>獲准換校後，15 天內向管轄出入境機關申報，帶護照、外國人登錄證、新學校在學證明和舊學校除籍證明。</p></div><div><h4>先別急著退學</h4><p>東國大學的手冊列明，D-4 學生退學獲受理後 15 天內取消簽證資格。先拿到新學校錄取、問清出入境機關，再辦退學；出席率不好的更要先問。</p></div></div>
+<p class="kg-example"><b>三步走</b>先問新學校收不收境內換校生，再問管轄出入境機關（外國人綜合諮詢電話 1345）自己算不算例外，最後才跟原學校辦退學。</p>
+<div class="kg-sources"><span>核對 2026-12-23；規定以韓國出入境機關為準</span><a href="https://k-labor.co.kr/main/visa_list.html?lang=ko&amp;v_sign=D-4&amp;v_name=%EC%9D%BC%EB%B0%98%EC%97%B0%EC%88%98" target="_blank" rel="noopener">D-4 居留規定整理（韓文）</a><a href="https://interlang.dongguk.edu/pdf/2026/26%20%EC%96%B4%ED%95%99%EC%97%B0%EC%88%98%EC%83%9D%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%B6%81_%EC%A4%91%EA%B5%AD%EC%96%B4.pdf" target="_blank" rel="noopener">東國大學語學堂手冊</a></div>
+</div></details>
 <details class="school-guide" id="ku-d4" data-school="ks-4">
 <summary>高麗大學語學堂｜海外碩士與 D-4-1 學歷認證</summary>
 <div class="kg-body">
@@ -601,7 +608,7 @@ html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero a
  html:root body.korea-language-page:is(body,#otc-compact-layout) .otc-auto-hero #hero-facts :is(.hf-note,.hf-more){display:none!important}
 }
 </style>
-<script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const guides=[...r.querySelectorAll('.school-guide')];
+<script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const guides=[...r.querySelectorAll('.school-guide[data-school]')];
 const searchable=new Map(cards.map(c=>[c,(c.innerText+' '+(guides.find(n=>n.dataset.school===c.id)?.textContent||'')).toLowerCase()]));
 function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});guides.forEach(g=>g.hidden=document.getElementById(g.dataset.school).hidden);r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});
 function reveal(){

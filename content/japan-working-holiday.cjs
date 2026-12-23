@@ -7,7 +7,7 @@ module.exports = () => {
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
       html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   html = html.replace('<p>海外督導 OTC｜海圖規劃・留學諮詢</p>', '');
-  const tabs = ['簽證規則', '兩人同行', '預算準備', '服務費用'].map(t => ({ id: t, label: t }));
+  const tabs = ['初學日文', '簽證規則', '兩人同行', '預算準備', '服務費用'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({

@@ -35,12 +35,50 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "feeScope": "依協助項目報價。",
  "thirdPartyCosts": "機票、生活費、保險由本人支付。",
  "outcomes": "簽證核發與工作錄取由相關機關及雇主決定，OTC 不作保證。",
  "intro": "持有載明身分證字號的有效台灣護照，已通過打工度假申請但還沒領證，這趟只去觀光，可依一般外國旅客指示辦理短期免簽入境。如獲准「短期滯在」，這趟不計入打工度假的一年，期間也不能打工。",
  "cards": [
+  [
+   "初學日文",
+   "能做什麼",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">零基礎職缺 <i>Beginner Japanese</i></span><span class=\"ap-v ok\">先做後場</span></p><p class=\"ap-en\">Jobs with little Japanese</p><div class=\"ap-tags\"><span>房務清掃</span><span>洗碗備料</span><span>工廠農場</span></div><div class=\"ap-g\"><b>先找這些</b><dl><dt>飯店房務、廚房洗碗</dt><dd class=ap-yes>講話少，多附宿舍</dd><dt>食品工廠、農場</dt><dd class=ap-yes>體力活，常收多人</dd><dt>便利商店、外場</dt><dd class=ap-tbd>至少能簡單對話再投</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>剛學日文就先包吃住的後場，存到錢、日文也練起來，再換城市工作。</p>",
+   {
+    "chips": [],
+    "more": "<p>以上為常見職缺類型的整理，實際要求以雇主書面條件為準。</p><p class=\"cd-src\">來源：OTC 整理，非單一職缺公告。核對日期 2026-12-23。</p>"
+   }
+  ],
+  [
+   "初學日文",
+   "三四月出發",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出發時間 <i>Leaving in spring</i></span><span class=\"ap-v no\">先看簽證</span></p><p class=\"ap-en\">Do you already hold the visa</p><div class=\"ap-tags\"><span>十月那期</span><span>四月那期</span><span>本人送件</span></div><div class=\"ap-g\"><b>兩種情況</b><dl><dt>2026 年十月那期已合格</dt><dd class=ap-yes>12/14 起領證，三四月可以走</dd><dt>還沒申請</dt><dd class=ap-no>下一期約 2027 年 4 月下旬，6 月放榜</dd><dt>最快出發</dt><dd class=ap-tbd>約 6 月下旬以後</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>還沒送件的，三四月走不了，要改排夏天或先用觀光、語校。</p>",
+   {
+    "chips": [],
+    "more": "<p>2026 年前期於 4 月 20 日至 30 日受理、6 月 18 日放榜；後期於 10 月 19 日至 30 日受理、12 月 11 日放榜、12 月 14 日起領證。2027 年日期尚未公布，以日本台灣交流協會公告為準。</p><p class=\"cd-src\">來源：日本台灣交流協會。核對日期 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.koryu.or.jp/tw/visa/taipei/working/"
+    }
+   }
+  ],
+  [
+   "初學日文",
+   "出發前準備",
+   "",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">三個月準備 <i>Three-month plan</i></span><span class=\"ap-v ok\">先學 N5</span></p><p class=\"ap-en\">Before you go</p><div class=\"ap-tags\"><span>五十音</span><span>面試句子</span><span>生活費</span></div><div class=\"ap-g\"><b>排程</b><dl><dt>日文</dt><dd>五十音加自我介紹、數字、時間</dd><dt>存款</dt><dd class=ap-fee>送件要 8 萬台幣以上存款證明</dd><dt>找工作</dt><dd class=ap-yes>出發前一兩個月視訊面試</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先把自我介紹和「可以、沒問題、請再說一次」練熟，視訊面試就夠用。</p>",
+   {
+    "chips": [],
+    "more": "<p>存款證明金額取自 2026 年版須知的整理；正式金額以當期須知為準。</p><p class=\"cd-src\">來源：日本台灣交流協會 2026 年版須知及申請整理。核對日期 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.koryu.or.jp/tw/visa/taipei/working/"
+    }
+   }
+  ],
   [
    "簽證規則",
    "申請資格",
@@ -124,7 +162,7 @@
    "兩人同行",
    "溫泉旅館",
    "",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">溫泉旅館 <i>Onsen ryokan</i></span><span class=\"ap-v ok\">全年</span></p><p class=\"ap-en\">Ryokan staff</p><div class=\"ap-tags\"><span>房務</span><span>外場</span><span>廚房助手</span></div><div class=\"ap-g\"><b>工作</b><dl><dt>內容</dt><dd class=ap-yes>房務清掃、餐廳外場、櫃台</dd><dt>日語</dt><dd class=ap-yes>N2 可做外場和櫃台</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>你們有 N2，可以挑接客的工作，時薪通常比後場好。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">溫泉旅館 <i>Onsen ryokan</i></span><span class=\"ap-v ok\">全年</span></p><p class=\"ap-en\">Ryokan staff</p><div class=\"ap-tags\"><span>房務</span><span>外場</span><span>廚房助手</span></div><div class=\"ap-g\"><b>工作</b><dl><dt>內容</dt><dd class=ap-yes>房務清掃、餐廳外場、櫃台</dd><dt>日語</dt><dd class=ap-yes>N2 可做外場和櫃台</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有 N2 可以挑接客的工作，時薪通常比後場好。</p>",
    {
     "chips": []
    }

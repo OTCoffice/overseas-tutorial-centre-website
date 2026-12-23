@@ -10,7 +10,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "directory": {
   "title": "德國留學",
   "tabs": [
@@ -226,6 +226,19 @@
     "more": "<p>英語授課碩士常見於理工及經管領域，須提供課程認可的英語證明；德語授課課程通常要求 TestDaF、DSH 或其他認可證明。各課程的成績門檻不同，以課程頁為準。</p>"
    },
    {
+    "id": "language-year",
+    "tab": "overview",
+    "region": "留學概覽",
+    "title": "先讀語言",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">語言簽證 <i>Language course visa</i></span><span class=\"ap-v ok\">可以打工</span></p><p class=\"ap-en\">One year of German first</p><div class=\"ap-tags\"><span>最長一年</span><span>每週 20 小時</span><span>先備存款</span></div><div class=\"ap-g\"><b>先算這筆</b><dl><dt>課程</dt><dd class=\"ap-tbd\">每週至少 18 節，晚間、週末班不算</dd><dt>存款證明</dt><dd class=\"ap-fee\">每月 €1,091，一年約 €13,092</dd><dt>打工</dt><dd class=\"ap-yes\">每週最多 20 小時</dd><dt>兼職收入</dt><dd class=\"ap-fee\">排滿稅前每月約 €1,200（估算）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>排滿班大致能補房租和伙食，學費和存款要先準備好。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/other/language-acquisition"
+    },
+    "more": "<p>獨立語言課程居留最長 12 個月，課程須為每週至少 18 節的密集班，其間每週最多可工作 20 小時。收入按 2026 年最低時薪 €13.90、每週 20 小時估算，實際看能否找到工作。讀語言期間可以申請碩士，之後轉為學生居留須按當地外事局要求辦理。</p><p class=\"cd-src\">來源：德國聯邦政府 Make it in Germany；存款金額為 2026 年標準的第三方整理。核對日期 2026-12-23。</p>"
+   },
+   {
     "id": "germany-b1",
     "tab": "bachelor",
     "region": "本科申請",
@@ -301,6 +314,19 @@
      "href": "/zh/subject-planning/"
     },
     "chips": []
+   },
+   {
+    "id": "sinology-ma",
+    "tab": "masters",
+    "region": "碩士申請",
+    "title": "漢學東亞",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中文背景讀碩 <i>Chinese and East Asian studies</i></span><span class=\"ap-v ok\">對口</span></p><p class=\"ap-en\">For Chinese majors</p><div class=\"ap-tags\"><span>漢學</span><span>東亞研究</span><span>中國研究</span></div><div class=\"ap-g\"><b>可以看</b><dl><dt>柏林自由大學</dt><dd class=\"ap-yes\">中國研究，免學費，德語授課</dd><dt>哥廷根大學</dt><dd class=\"ap-tbd\">東亞研究，漢學至少 120 學分</dd><dt>維爾茨堡大學</dt><dd class=\"ap-yes\">中國研究，英語 B2 可用</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>漢語言背景申漢學、東亞研究最對口，先數學分再定學校。</p>",
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/chinese-major-masters/"
+    },
+    "more": "<p>課程資料取自站內中文碩士專頁，各校語言和學分要求以當年公告為準。</p><p class=\"cd-src\">來源：各大學課程頁整理。核對日期 2026-12-23。</p>"
    },
    {
     "id": "germany-7",

@@ -53,7 +53,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "feeScope": "初步評估免費。學簽及求職居留代辦每國每項 £50，工簽及永居每國每項 £500，或付款頁換算的等值貨幣，包括資格核對、材料清單、預填表格和遞件進度跟進；付款時填上國家及簽證類別，OTC 以電郵聯絡。不確定合不合資格，付款前先免費問清楚。學校申請及求職準備另行書面報價。OTC 負責前期準備，不擔任正式法律代表；工簽及永居只包前期準備，後續由專責律師處理，律師費另計。",
  "thirdPartyCosts": "移民局申請費、學費、保險、學歷認證、翻譯及機票由本人支付。",
  "outcomes": "錄取由院校決定，居留由各國移民局審批，OTC 不保證結果。",
@@ -397,6 +397,34 @@
    }
   ],
   [
+   "挪威",
+   "挪威入境",
+   "挪威",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">申根簽入境 <i>Border check</i></span><span class=\"ap-v tbd\">會抽問</span></p><p class=\"ap-en\">Arriving on a Schengen visa</p><div class=\"ap-tags\"><span>先錄指紋</span><span>四樣材料</span><span>首站查</span></div><div class=\"ap-g\"><b>隨身帶好</b><dl><dt>住宿、行程</dt><dd class=ap-yes>酒店訂單和行程要對得上簽證</dd><dt>回程機票</dt><dd class=ap-yes>旅遊要出示來回或回程票</dd><dt>錢</dt><dd class=ap-fee>每天至少 500 挪威克朗的能力</dd><dt>從申根國轉機</dt><dd class=ap-tbd>在第一個申根國過邊檢</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>行程跟簽證時寫的一樣，照實簡短回答就好。</p>",
+   {
+    "chips": [],
+    "more": "<p>挪威簽證中心列明，入境時可能要出示護照簽證、足夠資金、訪問目的文件（如酒店預訂）及回程機票。2026 年 4 月 10 日起申根外部邊境全面使用電子出入境系統，短期簽證首次入境要拍照、錄指紋。挪威移民局的資金標準為每天至少 500 挪威克朗。</p><p class=\"cd-src\">來源：挪威簽證中心、挪威移民局。核對日期 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visa.vfsglobal.com/one-pager/norway/china/beijing/chinese/index.html"
+    }
+   }
+  ],
+  [
+   "挪威",
+   "挪威語班",
+   "挪威",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">只讀語言 <i>Norwegian course only</i></span><span class=\"ap-v no\">一般不批</span></p><p class=\"ap-en\">Language course permits</p><div class=\"ap-tags\"><span>單讀語言</span><span>不給居留</span><span>有例外</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>只報挪威語課</dt><dd class=ap-no>一般不發學生居留</dd><dt>例外</dt><dd class=ap-tbd>原就讀挪威語或北歐研究學位的一部分</dd><dt>替代</dt><dd class=ap-yes>先在國內學，再申請英授碩士</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想先讀一年語言再升學，挪威這條路走不通。</p>",
+   {
+    "chips": [],
+    "more": "<p>挪威移民局說明，一般不為挪威語課程發居留；只有課程屬於在本國已開始的挪威語或北歐研究學位，且在大學層級開設，才有例外。</p><p class=\"cd-src\">來源：挪威移民局。核對日期 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.udi.no/en/answer-pages/answers-study-permits/"
+    }
+   }
+  ],
+  [
    "芬蘭",
    "芬蘭學簽",
    "北歐",
@@ -479,6 +507,20 @@
     "secondary": {
      "label": "代辦 £500",
      "href": "https://buy.stripe.com/bJeaEXbAG5xi3JP3ic2cg0g?client_reference_id=nordic-fi-pr"
+    }
+   }
+  ],
+  [
+   "芬蘭",
+   "芬蘭語班",
+   "芬蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">只讀語言 <i>Finnish course only</i></span><span class=\"ap-v no\">不批</span></p><p class=\"ap-en\">Language course permits</p><div class=\"ap-tags\"><span>單讀語言</span><span>不給居留</span><span>先有學位</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>只讀語言</dt><dd class=ap-no>不能發學生居留</dd><dt>例外</dt><dd class=ap-yes>已錄取學位或職業課程，開學前先讀芬蘭語</dd><dt>短期</dt><dd class=ap-tbd>90 天內另按訪客規定</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>芬蘭要先拿到學位錄取，語言只能當前面的銜接。</p>",
+   {
+    "chips": [],
+    "more": "<p>芬蘭移民局說明，學生居留不能只為語言課或入學考試準備課而發；已獲學位或職業課程錄取者，可在正式學習前先讀芬蘭語。</p><p class=\"cd-src\">來源：芬蘭移民局。核對日期 2026-12-23。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/residence-permit-for-studies"
     }
    }
   ],
