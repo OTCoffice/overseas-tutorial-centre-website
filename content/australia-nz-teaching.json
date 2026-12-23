@@ -2,7 +2,7 @@
  "slug": "australia-nz-teaching",
  "path": "/zh/services/australia-nz-teaching/",
  "titleZh": "澳紐教師｜澳洲新西蘭教師課程、資格門檻、官方職業清單與移民流程｜海外督導 OTC",
- "summaryZh": "比較澳洲及新西蘭中學教師課程、學費、入學要求；分國查看教師註冊、語言、官方職業清單與辦理步驟，區分新西蘭直接居留及永久居留。",
+ "summaryZh": "澳洲31校及新西蘭7所大學的中學教師課程、學費、雅思和入學要求；分國查看教師註冊、語言、職業清單與居留步驟。",
  "shareImageZh": "/assets/social/australia-nz-teaching-share-20261213.png",
  "socialImageVersion": "v=20261213-2",
  "socialImageWidth": 1200,
@@ -68,61 +68,6 @@
    "courseEn": "Master of Teaching in Secondary Education"
   },
   {
-   "id": "uq",
-   "subject": "au",
-   "region": "澳洲 · 布里斯本",
-   "badge": "教師碩士",
-   "code": "昆士蘭大學",
-   "title": "中學教學碩士",
-   "chips": [
-    "2 年",
-    "A$48,080",
-    "2027-02-22 開學"
-   ],
-   "intro": "昆大中學教學碩士 2 年，2027 年 2 月 22 日開學，課程頁列費用 A$48,080，經 AITSL 認證。",
-   "facts": [
-    [
-     "排名",
-     "QS 2027 第 40"
-    ],
-    [
-     "學費",
-     "A$48,080／年（2027）"
-    ],
-    [
-     "成績",
-     "任何學位，GPA 4.0／7，符合兩個任教科目"
-    ],
-    [
-     "語言",
-     "雅思 7.5（聽說 8、讀寫 7）；托福不接受紙筆版，網考分數未列"
-    ],
-    [
-     "學制",
-     "2 年"
-    ]
-   ],
-   "url": "https://study.uq.edu.au/study-options/programs/master-teaching-secondary-5685?year=2027",
-   "details": [
-    [
-     "2027",
-     "課程頁列 2027 年第一學期 2 月 22 日開學，2 年，費用 A$48,080；CRICOS 094715J。"
-    ],
-    [
-     "認證",
-     "課程由 AITSL 認證。"
-    ]
-   ],
-   "sources": [
-    [
-     "UQ Master of Teaching (Secondary) 2027",
-     "https://study.uq.edu.au/study-options/programs/master-teaching-secondary-5685?year=2027"
-    ]
-   ],
-   "en": "The University of Queensland",
-   "courseEn": "Master of Teaching (Secondary)"
-  },
-  {
    "id": "unimelb",
    "subject": "au",
    "region": "澳洲 · 墨爾本",
@@ -142,7 +87,7 @@
     ],
     [
      "學費",
-     "約 A$52,000 首年（2026 參考）"
+     "約 A$52,960／年（2027）"
     ],
     [
      "成績",
@@ -182,6 +127,242 @@
    "courseEn": "Master of Teaching (Secondary)"
   },
   {
+   "id": "deakin",
+   "subject": "au",
+   "region": "澳洲 · 墨爾本",
+   "badge": "教師碩士",
+   "code": "迪肯大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "Burwood 校區"
+   ],
+   "intro": "迪肯大學中學教學碩士讀兩年，國際生在墨爾本 Burwood 校區上課。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 227"
+    ],
+    [
+     "學費",
+     "A$41,600／年（2027）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7（聽說 7.5、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "學制",
+     "2 年全日制"
+    ]
+   ],
+   "url": "https://www.deakin.edu.au/course/master-teaching-secondary-international",
+   "details": [
+    [
+     "語言",
+     "雅思總分 7，各項不低於 7，聽力和口語 7.5。"
+    ],
+    [
+     "學費",
+     "2027 年課程頁列全日制一年 A$41,600。"
+    ]
+   ],
+   "sources": [
+    [
+     "Deakin University：Master of Teaching (Secondary)",
+     "https://www.deakin.edu.au/course/master-teaching-secondary-international"
+    ]
+   ],
+   "en": "Deakin University",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "latrobe",
+   "subject": "au",
+   "region": "澳洲 · 墨爾本",
+   "badge": "教師碩士",
+   "code": "拉籌伯大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "1.5–2 年",
+    "3 月／7 月"
+   ],
+   "intro": "拉籌伯大學中學教學碩士可在墨爾本及維州多個校區讀，每年 3 月和 7 月入學。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 241"
+    ],
+    [
+     "學費",
+     "約 A$41,600／年（2026，第三方資料）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7（聽說 7.5、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 3 月、7 月"
+    ]
+   ],
+   "url": "https://www.latrobe.edu.au/courses/master-of-teaching-secondary",
+   "details": [
+    [
+     "開學",
+     "2027 年第一學期 3 月、第二學期 7 月；國際生全年可申請。"
+    ],
+    [
+     "語言",
+     "雅思總分 7，各項不低於 7，聽力和口語 7.5。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "La Trobe University：Master of Teaching (Secondary)",
+     "https://www.latrobe.edu.au/courses/master-of-teaching-secondary"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/la-trobe-university/master-of-teaching-secondary/PRG-AU-00414769/"
+    ]
+   ],
+   "en": "La Trobe University",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "rmit",
+   "subject": "au",
+   "region": "澳洲 · 墨爾本",
+   "badge": "教師碩士",
+   "code": "皇家墨爾本理工大學",
+   "title": "中學教學實踐碩士",
+   "chips": [
+    "1.5–2 年",
+    "2 月入學"
+   ],
+   "intro": "RMIT 中學教學實踐碩士在墨爾本市區上課，可讀兩年，也有一年半的加速讀法。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 119"
+    ],
+    [
+     "學費",
+     "A$37,440／年（2026）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "以官方為準"
+    ],
+    [
+     "開學",
+     "每年 2 月"
+    ]
+   ],
+   "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc220/apply-now",
+   "details": [
+    [
+     "學制",
+     "全日制兩年，或一年半加速。加速讀法能否辦畢業工簽，要先核對課程註冊週數。"
+    ],
+    [
+     "學費",
+     "校方列 2026 年國際生學費 A$37,440。"
+    ]
+   ],
+   "sources": [
+    [
+     "RMIT University：Master of Teaching Practice (Secondary Education)",
+     "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc220/apply-now"
+    ]
+   ],
+   "en": "RMIT University",
+   "courseEn": "Master of Teaching Practice (Secondary Education)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "swinburne",
+   "subject": "au",
+   "region": "澳洲 · 墨爾本",
+   "badge": "教師碩士",
+   "code": "斯威本科技大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "Hawthorn 校區"
+   ],
+   "intro": "斯威本科技大學中學教學碩士讀兩年，國際生須在 Hawthorn 校區面授。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 291"
+    ],
+    [
+     "學費",
+     "約 A$36,240／年（第三方資料）"
+    ],
+    [
+     "成績",
+     "學士，一科主修加一科副修"
+    ],
+    [
+     "語言",
+     "雅思 7（聽說 7.5、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "面授",
+     "學生簽證不可讀網課"
+    ]
+   ],
+   "url": "https://www.swinburne.edu.au/course/postgraduate/master-of-teaching-secondary/",
+   "details": [
+    [
+     "語言",
+     "雅思總分 7，各項不低於 7，聽力和口語 7.5。"
+    ],
+    [
+     "面授",
+     "持學生簽證須全日制到校上課，網課不收。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "Swinburne University of Technology：Master of Teaching (Secondary)",
+     "https://www.swinburne.edu.au/course/postgraduate/master-of-teaching-secondary/"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.hotcoursesabroad.com/india/course/australia/master-of-teaching-secondary/59068318/program"
+    ]
+   ],
+   "en": "Swinburne University of Technology",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
    "id": "vu",
    "subject": "au",
    "region": "澳洲 · 墨爾本",
@@ -197,7 +378,7 @@
    "facts": [
     [
      "排名",
-     "QS 2027 未查到"
+     "QS 2027 第 696"
     ],
     [
      "學費",
@@ -235,6 +416,66 @@
    ],
    "en": "Victoria University",
    "courseEn": "Master of Teaching (Secondary Education)"
+  },
+  {
+   "id": "usyd",
+   "subject": "au",
+   "region": "澳洲 · 悉尼",
+   "badge": "教師碩士",
+   "code": "悉尼大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "2 月入學",
+    "12 月 1 日截止"
+   ],
+   "intro": "悉尼大學中學教學碩士讀兩年，可選英語、數學、科學、人文社科、創意藝術和語言，專攻一科或兩科。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 28"
+    ],
+    [
+     "學費",
+     "A$56,800／年（2027）"
+    ],
+    [
+     "成績",
+     "相關學士，未列分數線；須符合任教科目要求"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "截止",
+     "國際生為入學前一年 12 月 1 日"
+    ]
+   ],
+   "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-teaching-secondary.html",
+   "details": [
+    [
+     "申請",
+     "每年 2 月開學。國際生在入學前一年 12 月 1 日截止，2027 年 2 月入學已過期，現在準備 2028 年。"
+    ],
+    [
+     "任教科目",
+     "英語、數學、科學、人文社科、創意藝術（戲劇或音樂）及語言，可修一科或兩科。"
+    ],
+    [
+     "學費",
+     "2027 年參考學費每年 A$56,800，按全日制 48 學分計，全程 96 學分。"
+    ]
+   ],
+   "sources": [
+    [
+     "University of Sydney Master of Teaching (Secondary)",
+     "https://www.sydney.edu.au/courses/courses/pc/master-of-teaching-secondary.html"
+    ]
+   ],
+   "en": "The University of Sydney",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
   },
   {
    "id": "unsw",
@@ -297,6 +538,124 @@
    "checked": "2026-12-23"
   },
   {
+   "id": "macquarie",
+   "subject": "au",
+   "region": "澳洲 · 悉尼",
+   "badge": "教師碩士",
+   "code": "麥考瑞大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "2 月入學"
+   ],
+   "intro": "麥考瑞大學中學教學碩士讀兩年，校區在悉尼北部。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 126"
+    ],
+    [
+     "學費",
+     "約 A$38,900–40,800／年（第三方資料）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7.5；單項及托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 2 月"
+    ]
+   ],
+   "url": "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs",
+   "details": [
+    [
+     "認證",
+     "列於 AITSL 認證課程名單，兩年制。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/macquarie-university/master-of-teaching-secondary-2-years/prg-au-00327037/"
+    ]
+   ],
+   "en": "Macquarie University",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "wsu",
+   "subject": "au",
+   "region": "澳洲 · 悉尼",
+   "badge": "教師碩士",
+   "code": "西悉尼大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "Kingswood 校區"
+   ],
+   "intro": "西悉尼大學中學教學碩士讀兩年，另設理科及科技方向。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 370"
+    ],
+    [
+     "學費",
+     "約 A$35,070／年（第三方資料）"
+    ],
+    [
+     "成績",
+     "學士，績點約 4／7"
+    ],
+    [
+     "語言",
+     "雅思 7.5（各項不低於 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 3 月"
+    ]
+   ],
+   "url": "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs",
+   "details": [
+    [
+     "認證",
+     "中學教學碩士及理科方向均列於 AITSL 認證名單。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.hotcoursesabroad.com/study/course/australia/master-of-teaching-secondary/1150144/program.html"
+    ]
+   ],
+   "en": "Western Sydney University",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
    "id": "acu",
    "subject": "au",
    "region": "澳洲 · 墨爾本／悉尼",
@@ -312,7 +671,7 @@
    "facts": [
     [
      "排名",
-     "QS 2027 未查到"
+     "QS 2027 第 851–900"
     ],
     [
      "學費",
@@ -352,62 +711,619 @@
    "courseEn": "Master of Teaching (Secondary)"
   },
   {
-   "id": "adelaide",
+   "id": "notredame",
    "subject": "au",
-   "region": "澳洲 · 阿德萊德",
+   "region": "澳洲 · 悉尼／弗里曼特爾",
    "badge": "教師碩士",
-   "code": "阿德萊德大學",
+   "code": "聖母大學",
    "title": "中學教學碩士",
    "chips": [
     "2 年",
-    "2 月／7 月",
-    "偏遠地區"
+    "悉尼／西澳"
    ],
-   "intro": "阿德萊德大學中學教學碩士讀兩年，2 月和 7 月都可入學；阿德萊德屬偏遠地區類別，畢業工簽和州擔保可一併規劃。",
+   "intro": "聖母大學中學教學碩士讀兩年，悉尼和西澳弗里曼特爾都有認證課程。",
    "facts": [
     [
      "排名",
-     "QS 2027 第 79"
+     "QS 2027 第 1201–1400"
     ],
     [
      "學費",
-     "A$45,100／年（2027）"
+     "約 A$36,401／年（2026，第三方資料）"
     ],
     [
      "成績",
-     "學士，績點 5.0／7；主修須對應澳洲課程學科"
+     "相關學士，任教科目學分須達標"
     ],
     [
      "語言",
-     "雅思 7（各項不低於 7）；托福以官方為準"
+     "雅思 7.5；單項及托福以官方為準"
     ],
     [
-     "實習",
-     "兩次，每次最多 30 天"
+     "開學",
+     "2027 年 2 月"
     ]
    ],
-   "url": "https://adelaide.edu.au/study/degrees/2027/master-of-teaching-secondary/int/",
+   "url": "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs",
    "details": [
     [
-     "入學",
-     "須完成學士或榮譽學士，績點相當於該校 7 分制的 5.0，並有屬於澳洲課程學科範圍的主修。"
-    ],
-    [
-     "語言",
-     "雅思總分 7，聽說讀寫各項不低於 7。日後辦職業評估另要聽說 8、讀寫 7。"
+     "認證",
+     "名單列出悉尼和弗里曼特爾兩地課程，申請時核對校區和課程代碼。"
     ],
     [
      "學費",
-     "2027 年參考學費每年 A$45,100，按年調整。"
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
     ]
    ],
    "sources": [
     [
-     "Adelaide University Master of Teaching (Secondary)",
-     "https://adelaide.edu.au/study/degrees/2027/master-of-teaching-secondary/int/"
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/the-university-of-notre-dame-australia/master-of-teaching-secondary-education/PRG-AU-00275464/"
     ]
    ],
-   "en": "Adelaide University",
+   "en": "The University of Notre Dame Australia",
+   "courseEn": "Master of Secondary Teaching",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "excelsia",
+   "subject": "au",
+   "region": "澳洲 · 悉尼",
+   "badge": "教師碩士",
+   "code": "卓越大學學院",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "基督教背景"
+   ],
+   "intro": "Excelsia 中學教學碩士讀兩年，學費較低；學院有基督教背景，國際生須到校上課。",
+   "facts": [
+    [
+     "排名",
+     "不參加 QS 排名"
+    ],
+    [
+     "學費",
+     "A$11,650／學期；全程 A$46,600"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "認證",
+     "NESA"
+    ]
+   ],
+   "url": "https://excelsia.edu.au/study/education/master-of-teaching-secondary/",
+   "details": [
+    [
+     "學費",
+     "校方列國際生每學期 A$11,650，全程 A$46,600。"
+    ],
+    [
+     "語言",
+     "雅思總分 7.5，讀寫 7、聽說 8。"
+    ]
+   ],
+   "sources": [
+    [
+     "Excelsia University College：Master of Teaching (Secondary)",
+     "https://excelsia.edu.au/study/education/master-of-teaching-secondary/"
+    ]
+   ],
+   "en": "Excelsia University College",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "alphacrucis",
+   "subject": "au",
+   "region": "澳洲 · 悉尼",
+   "badge": "教師碩士",
+   "code": "Alphacrucis 大學學院",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "基督教背景"
+   ],
+   "intro": "Alphacrucis 中學教學碩士讀兩年，校區在帕拉馬塔；學院有基督教背景。",
+   "facts": [
+    [
+     "排名",
+     "不參加 QS 排名"
+    ],
+    [
+     "學費",
+     "約 A$29,000／年（第三方資料）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "以官方為準"
+    ],
+    [
+     "校區",
+     "Parramatta"
+    ]
+   ],
+   "url": "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs",
+   "details": [
+    [
+     "認證",
+     "列於 AITSL 認證課程名單，兩年制。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://studyinaustralia.tv/en/course/11991-Master-of-Teaching-Secondary-Alphacrucis-College"
+    ]
+   ],
+   "en": "Alphacrucis University College",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "uow",
+   "subject": "au",
+   "region": "澳洲 · 臥龍崗",
+   "badge": "教師碩士",
+   "code": "臥龍崗大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "偏遠地區"
+   ],
+   "intro": "臥龍崗大學中學教學碩士讀兩年，臥龍崗屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 195"
+    ],
+    [
+     "學費",
+     "約 A$34,944／年（第三方資料）"
+    ],
+    [
+     "成績",
+     "學士，均分約 65"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 3 月"
+    ]
+   ],
+   "url": "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs",
+   "details": [
+    [
+     "認證",
+     "名單列出臥龍崗及新州多個校區，國際生校區以錄取信為準。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://unienrol.com/study-australia/university-of-wollongong-uow/master-of-teaching-secondary-qlnnnxiadtfll3akymq2a62w"
+    ]
+   ],
+   "en": "University of Wollongong",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "newcastle",
+   "subject": "au",
+   "region": "澳洲 · 紐卡斯爾",
+   "badge": "教師碩士",
+   "code": "紐卡斯爾大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "Callaghan",
+    "偏遠地區"
+   ],
+   "intro": "紐卡斯爾大學中學教學碩士在 Callaghan 校區，紐卡斯爾屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 244"
+    ],
+    [
+     "學費",
+     "以官方為準（未查到 2027 國際生學費）"
+    ],
+    [
+     "成績",
+     "學士，須符合新州教育標準局要求"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "認證",
+     "NESA"
+    ]
+   ],
+   "url": "https://www.newcastle.edu.au/__data/assets/pdf_file/0006/1119678/2027-M-Teaching-Sec-Admission-Book.pdf",
+   "details": [
+    [
+     "入學",
+     "須持有學士或榮譽學士；只有研究生學歷而無學士，不能申請。"
+    ],
+    [
+     "語言",
+     "雅思總分 7.5，聽力和口語要求較高。工作經驗或簽證身份不能代替英語考試。"
+    ]
+   ],
+   "sources": [
+    [
+     "University of Newcastle：Master of Teaching (Secondary)",
+     "https://www.newcastle.edu.au/__data/assets/pdf_file/0006/1119678/2027-M-Teaching-Sec-Admission-Book.pdf"
+    ]
+   ],
+   "en": "University of Newcastle",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "uq",
+   "subject": "au",
+   "region": "澳洲 · 布里斯本",
+   "badge": "教師碩士",
+   "code": "昆士蘭大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "A$48,080",
+    "2027-02-22 開學"
+   ],
+   "intro": "昆大中學教學碩士 2 年，2027 年 2 月 22 日開學，課程頁列費用 A$48,080，經 AITSL 認證。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 40"
+    ],
+    [
+     "學費",
+     "A$48,080／年（2027）"
+    ],
+    [
+     "成績",
+     "任何學位，GPA 4.0／7，符合兩個任教科目"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福不接受紙筆版，網考分數未列"
+    ],
+    [
+     "學制",
+     "2 年"
+    ]
+   ],
+   "url": "https://study.uq.edu.au/study-options/programs/master-teaching-secondary-5685?year=2027",
+   "details": [
+    [
+     "2027",
+     "課程頁列 2027 年第一學期 2 月 22 日開學，2 年，費用 A$48,080；CRICOS 094715J。"
+    ],
+    [
+     "認證",
+     "課程由 AITSL 認證。"
+    ]
+   ],
+   "sources": [
+    [
+     "UQ Master of Teaching (Secondary) 2027",
+     "https://study.uq.edu.au/study-options/programs/master-teaching-secondary-5685?year=2027"
+    ]
+   ],
+   "en": "The University of Queensland",
+   "courseEn": "Master of Teaching (Secondary)"
+  },
+  {
+   "id": "qut",
+   "subject": "au",
+   "region": "澳洲 · 布里斯本",
+   "badge": "教師碩士",
+   "code": "昆士蘭科技大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "2 月入學"
+   ],
+   "intro": "昆士蘭科技大學中學教學碩士讀兩年，在 Kelvin Grove 校區，每年 2 月入學。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 240"
+    ],
+    [
+     "學費",
+     "A$39,500／年（2027）"
+    ],
+    [
+     "成績",
+     "學士，績點 4.0／7；任教科目六門"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "每年 2 月"
+    ]
+   ],
+   "url": "https://www.qut.edu.au/courses/master-of-teaching-secondary",
+   "details": [
+    [
+     "入學",
+     "三年或四年制學士，績點至少 4.0／7；第一任教科目約六門課。"
+    ],
+    [
+     "學費",
+     "2027 年每年 A$39,500。"
+    ]
+   ],
+   "sources": [
+    [
+     "Queensland University of Technology：Master of Teaching (Secondary)",
+     "https://www.qut.edu.au/courses/master-of-teaching-secondary"
+    ]
+   ],
+   "en": "Queensland University of Technology",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "griffith",
+   "subject": "au",
+   "region": "澳洲 · 黃金海岸／布里斯本",
+   "badge": "教師碩士",
+   "code": "格里菲斯大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "1.5–2 年",
+    "兩個校區"
+   ],
+   "intro": "格里菲斯大學中學教學碩士設黃金海岸和布里斯本校區；黃金海岸屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 230"
+    ],
+    [
+     "學費",
+     "約 A$36,500／年（第三方資料）"
+    ],
+    [
+     "成績",
+     "學士，績點 4／7"
+    ],
+    [
+     "語言",
+     "雅思 7.5；單項及托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 3 月"
+    ]
+   ],
+   "url": "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs",
+   "details": [
+    [
+     "學制",
+     "認證名單列兩年，部分課程庫列 18 個月，遞交前核對課程註冊週數。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.mastersportal.com/studies/196841/secondary-teaching.html"
+    ]
+   ],
+   "en": "Griffith University",
+   "courseEn": "Master of Secondary Teaching",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "jcu",
+   "subject": "au",
+   "region": "澳洲 · 湯斯維爾／凱恩斯",
+   "badge": "教師碩士",
+   "code": "詹姆斯庫克大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "偏遠地區"
+   ],
+   "intro": "詹姆斯庫克大學中學教學碩士讀兩年，重視偏遠地區任教經驗。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 438"
+    ],
+    [
+     "學費",
+     "A$34,649／年（2026）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "以官方為準"
+    ],
+    [
+     "校區",
+     "湯斯維爾、凱恩斯"
+    ]
+   ],
+   "url": "https://jcu.edu.au/courses/master-of-teaching-and-learning-secondary?international=",
+   "details": [
+    [
+     "學費",
+     "校方列 2026 年 A$34,649，已含學生服務費，之後按年調整。"
+    ]
+   ],
+   "sources": [
+    [
+     "James Cook University：Master of Teaching and Learning (Secondary)",
+     "https://jcu.edu.au/courses/master-of-teaching-and-learning-secondary?international="
+    ]
+   ],
+   "en": "James Cook University",
+   "courseEn": "Master of Teaching and Learning (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "unisc",
+   "subject": "au",
+   "region": "澳洲 · 陽光海岸",
+   "badge": "教師碩士",
+   "code": "陽光海岸大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "偏遠地區"
+   ],
+   "intro": "陽光海岸大學中學教學碩士讀兩年，設 60 天有督導的實習。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 851–900"
+    ],
+    [
+     "學費",
+     "A$33,500／年（2027）"
+    ],
+    [
+     "成績",
+     "學士，科目須對應昆州學校課程"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "實習",
+     "60 天"
+    ]
+   ],
+   "url": "https://www.unisc.edu.au/international/programs-and-fees/2027-international-student-tuition-fees",
+   "details": [
+    [
+     "學費",
+     "2027 年國際生學費表列每年 A$33,500，持學生簽證須全日制。"
+    ]
+   ],
+   "sources": [
+    [
+     "University of the Sunshine Coast：Master of Teaching (Secondary)",
+     "https://www.unisc.edu.au/international/programs-and-fees/2027-international-student-tuition-fees"
+    ]
+   ],
+   "en": "University of the Sunshine Coast",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "uwa",
+   "subject": "au",
+   "region": "澳洲 · 珀斯",
+   "badge": "教師碩士",
+   "code": "西澳大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "1.5 年",
+    "偏遠地區"
+   ],
+   "intro": "西澳大學中學教學碩士約一年半讀完，珀斯屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 77"
+    ],
+    [
+     "學費",
+     "約 A$39,300／年（2026，第三方資料）"
+    ],
+    [
+     "成績",
+     "學士，均分約 60"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 2 月"
+    ]
+   ],
+   "url": "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs",
+   "details": [
+    [
+     "學制",
+     "課程庫列 1.5 年。能否辦畢業工簽取決於課程註冊週數，報名前要先核對。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/the-university-of-western-australia/master-of-teaching-secondary/PRG-AU-00265246/"
+    ]
+   ],
+   "en": "The University of Western Australia",
    "courseEn": "Master of Teaching (Secondary)",
    "checked": "2026-12-23"
   },
@@ -476,63 +1392,841 @@
    "checked": "2026-12-23"
   },
   {
-   "id": "usyd",
+   "id": "ecu",
    "subject": "au",
-   "region": "澳洲 · 悉尼",
+   "region": "澳洲 · 珀斯",
    "badge": "教師碩士",
-   "code": "悉尼大學",
+   "code": "埃迪斯科文大學",
    "title": "中學教學碩士",
    "chips": [
     "2 年",
-    "2 月入學",
-    "12 月 1 日截止"
+    "偏遠地區"
    ],
-   "intro": "悉尼大學中學教學碩士讀兩年，可選英語、數學、科學、人文社科、創意藝術和語言，專攻一科或兩科。",
+   "intro": "埃迪斯科文大學中學教學碩士讀兩年，珀斯屬偏遠地區類別。",
    "facts": [
     [
      "排名",
-     "QS 2027 第 28"
+     "QS 2027 第 545"
     ],
     [
      "學費",
-     "A$56,800／年（2027）"
+     "首年 A$39,950"
     ],
     [
      "成績",
-     "相關學士，未列分數線；須符合任教科目要求"
+     "相關學士，任教科目學分須達標"
     ],
     [
      "語言",
      "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
     ],
     [
-     "截止",
-     "國際生為入學前一年 12 月 1 日"
+     "學制",
+     "2 年全日制"
     ]
    ],
-   "url": "https://www.sydney.edu.au/courses/courses/pc/master-of-teaching-secondary.html",
+   "url": "https://www.ecu.edu.au/degrees/courses/master-of-teaching-secondary",
    "details": [
     [
-     "申請",
-     "每年 2 月開學。國際生在入學前一年 12 月 1 日截止，2027 年 2 月入學已過期，現在準備 2028 年。"
-    ],
-    [
-     "任教科目",
-     "英語、數學、科學、人文社科、創意藝術（戲劇或音樂）及語言，可修一科或兩科。"
+     "語言",
+     "雅思總分 7.5，各項不低於 7，聽力和口語 8；接受單科重考。"
     ],
     [
      "學費",
-     "2027 年參考學費每年 A$56,800，按全日制 48 學分計，全程 96 學分。"
+     "課程頁列國際生首年約 A$39,950。"
     ]
    ],
    "sources": [
     [
-     "University of Sydney Master of Teaching (Secondary)",
-     "https://www.sydney.edu.au/courses/courses/pc/master-of-teaching-secondary.html"
+     "Edith Cowan University：Master of Teaching (Secondary)",
+     "https://www.ecu.edu.au/degrees/courses/master-of-teaching-secondary"
     ]
    ],
-   "en": "The University of Sydney",
+   "en": "Edith Cowan University",
    "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "murdoch",
+   "subject": "au",
+   "region": "澳洲 · 珀斯",
+   "badge": "教師碩士",
+   "code": "莫道克大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "偏遠地區"
+   ],
+   "intro": "莫道克大學中學教學碩士讀兩年，每年第一學期開學，珀斯屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 422"
+    ],
+    [
+     "學費",
+     "以官方為準（各課程庫數字不一）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年第一學期"
+    ]
+   ],
+   "url": "https://www.murdoch.edu.au/course/postgraduate/m1391",
+   "details": [
+    [
+     "學費",
+     "課程庫金額由 A$33,000 到 A$54,000 不等，不可直接引用，須向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "Murdoch University：Master of Teaching (Secondary)",
+     "https://www.murdoch.edu.au/course/postgraduate/m1391"
+    ]
+   ],
+   "en": "Murdoch University",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "adelaide",
+   "subject": "au",
+   "region": "澳洲 · 阿德萊德",
+   "badge": "教師碩士",
+   "code": "阿德萊德大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "2 月／7 月",
+    "偏遠地區"
+   ],
+   "intro": "阿德萊德大學中學教學碩士讀兩年，2 月和 7 月都可入學；阿德萊德屬偏遠地區類別，畢業工簽和州擔保可一併規劃。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 79"
+    ],
+    [
+     "學費",
+     "A$45,100／年（2027）"
+    ],
+    [
+     "成績",
+     "學士，績點 5.0／7；主修須對應澳洲課程學科"
+    ],
+    [
+     "語言",
+     "雅思 7（各項不低於 7）；托福以官方為準"
+    ],
+    [
+     "實習",
+     "兩次，每次最多 30 天"
+    ]
+   ],
+   "url": "https://adelaide.edu.au/study/degrees/2027/master-of-teaching-secondary/int/",
+   "details": [
+    [
+     "入學",
+     "須完成學士或榮譽學士，績點相當於該校 7 分制的 5.0，並有屬於澳洲課程學科範圍的主修。"
+    ],
+    [
+     "語言",
+     "雅思總分 7，聽說讀寫各項不低於 7。日後辦職業評估另要聽說 8、讀寫 7。"
+    ],
+    [
+     "學費",
+     "2027 年參考學費每年 A$45,100，按年調整。"
+    ]
+   ],
+   "sources": [
+    [
+     "Adelaide University Master of Teaching (Secondary)",
+     "https://adelaide.edu.au/study/degrees/2027/master-of-teaching-secondary/int/"
+    ]
+   ],
+   "en": "Adelaide University",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "flinders",
+   "subject": "au",
+   "region": "澳洲 · 阿德萊德",
+   "badge": "教師碩士",
+   "code": "弗林德斯大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "1.5–2 年",
+    "偏遠地區"
+   ],
+   "intro": "弗林德斯大學中學教學碩士可讀兩年或一年半，阿德萊德屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 374"
+    ],
+    [
+     "學費",
+     "A$40,000／年（2027）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7（各項不低於 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "3 月"
+    ]
+   ],
+   "url": "https://www.flinders.edu.au/international/education/master-of-teaching",
+   "details": [
+    [
+     "學費",
+     "2027 年國際新生學費表列每年 A$40,000，兩年制和一年半制相同。"
+    ],
+    [
+     "註冊",
+     "畢業可向南澳教師註冊局申請。"
+    ]
+   ],
+   "sources": [
+    [
+     "Flinders University：Master of Teaching (Secondary)",
+     "https://www.flinders.edu.au/international/education/master-of-teaching"
+    ]
+   ],
+   "en": "Flinders University",
+   "courseEn": "Master of Teaching (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "utas",
+   "subject": "au",
+   "region": "澳洲 · 霍巴特",
+   "badge": "教師碩士",
+   "code": "塔斯馬尼亞大學",
+   "title": "教學碩士（中學）",
+   "chips": [
+    "2 年",
+    "偏遠地區"
+   ],
+   "intro": "塔斯馬尼亞大學教學碩士設中學方向，讀兩年，霍巴特屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 311"
+    ],
+    [
+     "學費",
+     "全程約 A$78,413"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 2 月"
+    ]
+   ],
+   "url": "https://www.utas.edu.au/courses/arts-soc/courses/e7g-master-of-teaching",
+   "details": [
+    [
+     "語言",
+     "雅思平均 7.5，各項不低於 7，聽力和口語 8。"
+    ],
+    [
+     "學費",
+     "校方列國際生全程參考學費 A$78,413。"
+    ]
+   ],
+   "sources": [
+    [
+     "University of Tasmania：Master of Teaching",
+     "https://www.utas.edu.au/courses/arts-soc/courses/e7g-master-of-teaching"
+    ]
+   ],
+   "en": "University of Tasmania",
+   "courseEn": "Master of Teaching",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "canberra",
+   "subject": "au",
+   "region": "澳洲 · 坎培拉",
+   "badge": "教師碩士",
+   "code": "坎培拉大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "偏遠地區"
+   ],
+   "intro": "坎培拉大學中學教學碩士讀兩年，坎培拉屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 477"
+    ],
+    [
+     "學費",
+     "約 A$36,000／年（2026，第三方資料）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+    ],
+    [
+     "開學",
+     "2027 年 2 月"
+    ]
+   ],
+   "url": "https://www.canberra.edu.au/course/EDM101/2/2027",
+   "details": [
+    [
+     "語言",
+     "雅思總分 7.5，聽說各 8，其他不低於 7。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "University of Canberra：Master of Secondary Teaching",
+     "https://www.canberra.edu.au/course/EDM101/2/2027"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/university-of-canberra/master-of-secondary-teaching/PRG-AU-00296171/"
+    ]
+   ],
+   "en": "University of Canberra",
+   "courseEn": "Master of Secondary Teaching",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "cdu",
+   "subject": "au",
+   "region": "澳洲 · 達爾文",
+   "badge": "教師碩士",
+   "code": "查爾斯達爾文大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "偏遠地區"
+   ],
+   "intro": "查爾斯達爾文大學中學教學碩士讀兩年，學費較低，達爾文屬偏遠地區類別。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 551"
+    ],
+    [
+     "學費",
+     "A$32,760／年（2027）"
+    ],
+    [
+     "成績",
+     "相關學士，任教科目學分須達標"
+    ],
+    [
+     "語言",
+     "雅思 7（各項不低於 7）；托福以官方為準"
+    ],
+    [
+     "校區",
+     "達爾文"
+    ]
+   ],
+   "url": "https://www.cdu.edu.au/study/course/master-teaching-secondary-stchs1",
+   "details": [
+    [
+     "學費",
+     "2027 年國際生全日制每年 A$32,760，網上申請免申請費。"
+    ]
+   ],
+   "sources": [
+    [
+     "Charles Darwin University：Master of Teaching Secondary",
+     "https://www.cdu.edu.au/study/course/master-teaching-secondary-stchs1"
+    ]
+   ],
+   "en": "Charles Darwin University",
+   "courseEn": "Master of Teaching Secondary",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nz-vuw",
+   "subject": "nz",
+   "region": "新西蘭 · 惠靈頓",
+   "badge": "教師碩士",
+   "code": "惠靈頓維多利亞大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "11 個月",
+    "截止 2026-11-15",
+    "2027-02-01 開學"
+   ],
+   "intro": "惠大中學教學碩士 11 個月全日制，畢業可在新西蘭註冊教師；2027 入學申請截止 2026 年 11 月 15 日。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "全課程約 NZ$60,900（2027 估算）"
+    ],
+    [
+     "成績",
+     "學士 B 均分（GPA 5.0），一個中學科目讀到三年級"
+    ],
+    [
+     "語言",
+     "課程頁未列，按大學研究生英語要求"
+    ],
+    [
+     "學制",
+     "11 個月全日制"
+    ]
+   ],
+   "url": "https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-teaching-and-learning-secondary",
+   "details": [
+    [
+     "課程",
+     "線上學習結合課室實習，11 個月全日制，不設兼讀；畢業可向新西蘭教師委員會註冊。"
+    ],
+    [
+     "日期",
+     "2027 年第一學期：2026 年 11 月 15 日前申請，2027 年 2 月 1 日開學。"
+    ]
+   ],
+   "sources": [
+    [
+     "VUW Master of Teaching and Learning (Secondary)",
+     "https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-teaching-and-learning-secondary"
+    ]
+   ],
+   "en": "Victoria University of Wellington",
+   "courseEn": "Master of Teaching and Learning (Secondary)"
+  },
+  {
+   "id": "nz-canterbury",
+   "subject": "nz",
+   "region": "新西蘭 · 基督城",
+   "badge": "教師碩士",
+   "code": "坎特伯雷大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "1 年",
+    "1 月入學"
+   ],
+   "intro": "坎特伯雷大學中學教學碩士一年讀完，共 180 學分，畢業可申請教師註冊。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "NZ$54,000（2027）"
+    ],
+    [
+     "成績",
+     "學士平均 B，相關中學科目"
+    ],
+    [
+     "語言",
+     "雅思 7；單項及托福以官方為準"
+    ],
+    [
+     "學制",
+     "1 年，180 學分"
+    ]
+   ],
+   "url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-teaching-and-learning",
+   "details": [
+    [
+     "學費",
+     "校方列 2027 年 NZ$54,000，2028 年 NZ$57,300。"
+    ],
+    [
+     "入學",
+     "學士或榮譽學士平均 B 或以上，或持有碩士。"
+    ]
+   ],
+   "sources": [
+    [
+     "University of Canterbury：Master of Teaching and Learning (Secondary)",
+     "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-teaching-and-learning"
+    ]
+   ],
+   "en": "University of Canterbury",
+   "courseEn": "Master of Teaching and Learning (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nz-otago",
+   "subject": "nz",
+   "region": "新西蘭 · 但尼丁",
+   "badge": "教師碩士",
+   "code": "奧塔哥大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "1 年",
+    "1 月入學"
+   ],
+   "intro": "奧塔哥大學中學教學碩士一年讀完，列於新西蘭教師委員會認可名單。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "約 NZ$61,845–65,625（2026，第三方資料）"
+    ],
+    [
+     "成績",
+     "學士，須有中學任教科目"
+    ],
+    [
+     "語言",
+     "以官方為準（註冊要求雅思各項 7）"
+    ],
+    [
+     "學制",
+     "1 年"
+    ]
+   ],
+   "url": "https://teachingcouncil.nz/en/for-teacher-education-providers/your-ite-programme-toolkit/list-of-approved-ite-programmes",
+   "details": [
+    [
+     "認可",
+     "中學教學碩士和中學教學文憑均列於認可名單。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "新西蘭教師委員會認可名單",
+     "https://teachingcouncil.nz/en/for-teacher-education-providers/your-ite-programme-toolkit/list-of-approved-ite-programmes"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/the-university-of-otago/master-of-teaching-and-learning-secondary-education/prg-nz-00402035/"
+    ]
+   ],
+   "en": "University of Otago",
+   "courseEn": "Master of Teaching and Learning (Secondary Education)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nz-waikato",
+   "subject": "nz",
+   "region": "新西蘭 · 漢密爾頓／陶朗加",
+   "badge": "教師碩士",
+   "code": "懷卡托大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "約 13 個月",
+    "1 月入學"
+   ],
+   "intro": "懷卡托大學中學教學碩士約 13 個月，另有文憑課程可選。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "約 NZ$54,520（2026，第三方資料）"
+    ],
+    [
+     "成績",
+     "學士，須有中學任教科目"
+    ],
+    [
+     "語言",
+     "以官方為準（註冊要求雅思各項 7）"
+    ],
+    [
+     "學制",
+     "約 13 個月"
+    ]
+   ],
+   "url": "https://teachingcouncil.nz/en/for-teacher-education-providers/your-ite-programme-toolkit/list-of-approved-ite-programmes",
+   "details": [
+    [
+     "認可",
+     "中學方向的碩士、研究生文憑和學士後文憑均列於認可名單。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "新西蘭教師委員會認可名單",
+     "https://teachingcouncil.nz/en/for-teacher-education-providers/your-ite-programme-toolkit/list-of-approved-ite-programmes"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/the-university-of-waikato/master-of-teaching-and-learning-secondary-sector/prg-nz-00449519/"
+    ]
+   ],
+   "en": "University of Waikato",
+   "courseEn": "Master of Teaching and Learning (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nz-akl",
+   "subject": "nz",
+   "region": "新西蘭 · 奧克蘭",
+   "badge": "教師文憑",
+   "code": "奧克蘭大學",
+   "title": "中學教學研究生文憑",
+   "chips": [
+    "1 年",
+    "1 月下旬開學",
+    "實習限奧克蘭／北地"
+   ],
+   "intro": "奧大中學教學研究生文憑 1 年（150 學分），1 月下旬開學；2027 年起實習只在奧克蘭或北地區學校。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "NZ$44,330（2027 參考）"
+    ],
+    [
+     "成績",
+     "學士 GPE 2.4，需中學課程相關高年級科目"
+    ],
+    [
+     "語言",
+     "雅思 7（各項 7）；托福未列"
+    ],
+    [
+     "學制",
+     "1 年，150 學分"
+    ]
+   ],
+   "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/graduate-diploma-in-teaching-secondary-graddiptchgsec.html",
+   "details": [
+    [
+     "課程",
+     "2027 年起所有實習須在北地區或奧克蘭的中學完成；課程以 2027 年 1 月 20–22 日的面授課開始。"
+    ]
+   ],
+   "sources": [
+    [
+     "Auckland GradDipTchg (Secondary)",
+     "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/graduate-diploma-in-teaching-secondary-graddiptchgsec.html"
+    ],
+    [
+     "Auckland Programme List 2027",
+     "https://www.auckland.ac.nz/assets/study/international-students/brochures-and-flyers/Programme List 2027_web_oct26.pdf"
+    ]
+   ],
+   "en": "University of Auckland",
+   "courseEn": "Graduate Diploma in Teaching (Secondary)"
+  },
+  {
+   "id": "nz-canterbury-gd",
+   "subject": "nz",
+   "region": "新西蘭 · 基督城",
+   "badge": "教師文憑",
+   "code": "坎特伯雷大學",
+   "title": "中學教學研究生文憑",
+   "chips": [
+    "1 年",
+    "須到校"
+   ],
+   "intro": "坎特伯雷大學中學教學文憑一年讀完，比碩士便宜，須全日制到校。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "約 NZ$36,625（2026，第三方資料）"
+    ],
+    [
+     "成績",
+     "學士平均 B，科目讀到三年級"
+    ],
+    [
+     "語言",
+     "雅思 7；單項及托福以官方為準"
+    ],
+    [
+     "學制",
+     "1 年全日制"
+    ]
+   ],
+   "url": "https://www.canterbury.ac.nz/study/academic-study/education/study-education/education-qualifications/teacher-education/secondary-teaching",
+   "details": [
+    [
+     "入學",
+     "三年級課程平均 B 或以上，並有新西蘭中學課程科目讀到三年級。"
+    ],
+    [
+     "學費",
+     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+    ]
+   ],
+   "sources": [
+    [
+     "University of Canterbury：Graduate Diploma in Teaching and Learning (Secondary)",
+     "https://www.canterbury.ac.nz/study/academic-study/education/study-education/education-qualifications/teacher-education/secondary-teaching"
+    ],
+    [
+     "第三方課程庫（學費）",
+     "https://www.idp.com/universities-and-colleges/university-of-canterbury/graduate-diploma-in-teaching-and-learning/PRG-NZ-00074218/"
+    ]
+   ],
+   "en": "University of Canterbury",
+   "courseEn": "Graduate Diploma in Teaching and Learning (Secondary)",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nz-aut",
+   "subject": "nz",
+   "region": "新西蘭 · 奧克蘭",
+   "badge": "教師文憑",
+   "code": "奧克蘭理工大學",
+   "title": "中學教學研究生文憑",
+   "chips": [
+    "1 年",
+    "2 月／7 月"
+   ],
+   "intro": "奧克蘭理工大學中學教學文憑一年讀完，2 月和 7 月都可入學。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "NZ$35,600＋學生服務費約 NZ$1,260（2027）"
+    ],
+    [
+     "成績",
+     "學士，專業須對應中學科目"
+    ],
+    [
+     "語言",
+     "以官方為準（註冊要求雅思各項 7）"
+    ],
+    [
+     "開學",
+     "2027-02-22、2027-07-12"
+    ]
+   ],
+   "url": "https://www.aut.ac.nz/study/study-options/education/courses/graduate-diploma-in-secondary-teaching",
+   "details": [
+    [
+     "學費",
+     "2027 年國際生學費表合計約 NZ$36,860，按 120 學分計。"
+    ],
+    [
+     "開學",
+     "市區校區 2027 年 2 月 22 日及 7 月 12 日開學。"
+    ]
+   ],
+   "sources": [
+    [
+     "Auckland University of Technology：Graduate Diploma in Secondary Teaching",
+     "https://www.aut.ac.nz/study/study-options/education/courses/graduate-diploma-in-secondary-teaching"
+    ]
+   ],
+   "en": "Auckland University of Technology",
+   "courseEn": "Graduate Diploma in Secondary Teaching",
+   "checked": "2026-12-23"
+  },
+  {
+   "id": "nz-massey",
+   "subject": "nz",
+   "region": "新西蘭 · 北帕默斯頓",
+   "badge": "教師文憑",
+   "code": "梅西大學",
+   "title": "中學教學研究生文憑",
+   "chips": [
+    "1 年",
+    "2027 已截止"
+   ],
+   "intro": "梅西大學中學教學文憑一年讀完，每年 1 月一次入學，2027 年申請已截止。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 未查到"
+    ],
+    [
+     "學費",
+     "NZ$44,060（2027）"
+    ],
+    [
+     "成績",
+     "學士，須通過甄選"
+    ],
+    [
+     "語言",
+     "雅思 7（各項不低於 7）；托福以官方為準"
+    ],
+    [
+     "校區",
+     "Manawatū 校區"
+    ]
+   ],
+   "url": "https://www.massey.ac.nz/study/all-qualifications-and-degrees/graduate-diploma-of-learning-and-teaching-GDLRT/secondary-GDLRT1ESCND1/",
+   "details": [
+    [
+     "申請",
+     "2027 年入學申請已關閉，下一輪為 2028 年 1 月。"
+    ],
+    [
+     "國際生",
+     "可在新西蘭校內就讀，須在兩年內考取雅思。"
+    ]
+   ],
+   "sources": [
+    [
+     "Massey University：Graduate Diploma of Learning and Teaching (Secondary)",
+     "https://www.massey.ac.nz/study/all-qualifications-and-degrees/graduate-diploma-of-learning-and-teaching-GDLRT/secondary-GDLRT1ESCND1/"
+    ]
+   ],
+   "en": "Massey University",
+   "courseEn": "Graduate Diploma of Learning and Teaching (Secondary)",
    "checked": "2026-12-23"
   },
   {
@@ -769,116 +2463,6 @@
     ]
    ],
    "checked": "2026-12-13"
-  },
-  {
-   "id": "nz-vuw",
-   "subject": "nz",
-   "region": "新西蘭 · 惠靈頓",
-   "badge": "教師碩士",
-   "code": "惠靈頓維多利亞大學",
-   "title": "中學教學碩士",
-   "chips": [
-    "11 個月",
-    "截止 2026-11-15",
-    "2027-02-01 開學"
-   ],
-   "intro": "惠大中學教學碩士 11 個月全日制，畢業可在新西蘭註冊教師；2027 入學申請截止 2026 年 11 月 15 日。",
-   "facts": [
-    [
-     "排名",
-     "QS 2027 未查到"
-    ],
-    [
-     "學費",
-     "全課程約 NZ$60,900（2027 估算）"
-    ],
-    [
-     "成績",
-     "學士 B 均分（GPA 5.0），一個中學科目讀到三年級"
-    ],
-    [
-     "語言",
-     "課程頁未列，按大學研究生英語要求"
-    ],
-    [
-     "學制",
-     "11 個月全日制"
-    ]
-   ],
-   "url": "https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-teaching-and-learning-secondary",
-   "details": [
-    [
-     "課程",
-     "線上學習結合課室實習，11 個月全日制，不設兼讀；畢業可向新西蘭教師委員會註冊。"
-    ],
-    [
-     "日期",
-     "2027 年第一學期：2026 年 11 月 15 日前申請，2027 年 2 月 1 日開學。"
-    ]
-   ],
-   "sources": [
-    [
-     "VUW Master of Teaching and Learning (Secondary)",
-     "https://www.wgtn.ac.nz/study/sq/qualifications/postgraduate/master-of-teaching-and-learning-secondary"
-    ]
-   ],
-   "en": "Victoria University of Wellington",
-   "courseEn": "Master of Teaching and Learning (Secondary)"
-  },
-  {
-   "id": "nz-akl",
-   "subject": "nz",
-   "region": "新西蘭 · 奧克蘭",
-   "badge": "教師文憑",
-   "code": "奧克蘭大學",
-   "title": "中學教學研究生文憑",
-   "chips": [
-    "1 年",
-    "1 月下旬開學",
-    "實習限奧克蘭／北地"
-   ],
-   "intro": "奧大中學教學研究生文憑 1 年（150 學分），1 月下旬開學；2027 年起實習只在奧克蘭或北地區學校。",
-   "facts": [
-    [
-     "排名",
-     "QS 2027 未查到"
-    ],
-    [
-     "學費",
-     "NZ$44,330（2027 參考）"
-    ],
-    [
-     "成績",
-     "學士 GPE 2.4，需中學課程相關高年級科目"
-    ],
-    [
-     "語言",
-     "雅思 7（各項 7）；托福未列"
-    ],
-    [
-     "學制",
-     "1 年，150 學分"
-    ]
-   ],
-   "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/graduate-diploma-in-teaching-secondary-graddiptchgsec.html",
-   "details": [
-    [
-     "課程",
-     "2027 年起所有實習須在北地區或奧克蘭的中學完成；課程以 2027 年 1 月 20–22 日的面授課開始。"
-    ]
-   ],
-   "sources": [
-    [
-     "Auckland GradDipTchg (Secondary)",
-     "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/graduate-diploma-in-teaching-secondary-graddiptchgsec.html"
-    ],
-    [
-     "Auckland Programme List 2027",
-     "https://www.auckland.ac.nz/assets/study/international-students/brochures-and-flyers/Programme List 2027_web_oct26.pdf"
-    ]
-   ],
-   "en": "University of Auckland",
-   "courseEn": "Graduate Diploma in Teaching (Secondary)"
   },
   {
    "id": "au-shortage",
@@ -1380,6 +2964,18 @@
    "subject": "au",
    "title": "任教選科",
    "body": "<p>先把本科修過的科目、學分與年級對照院校的任教科目要求，再選主／副任教科目；不要只按「文科／理科」概括。英語、數學等職缺也受州別與學校影響。</p><p id=\"arts\">文科生可考慮符合學分條件的第二任教科目，但不能由一份短缺調查推定所有英語教師都比史地教師容易就業。</p><p class=\"aunz-official\">官方入口：<a href=\"https://www.jobsandskills.gov.au/data/occupation-shortage/occupation-shortage-list\" target=\"_blank\" rel=\"noopener\">JSA 短缺查詢</a></p>"
+  },
+  {
+   "id": "au-more",
+   "subject": "au",
+   "title": "未列入的澳洲院校",
+   "body": "<p>以上 31 所按<a href=\"https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs\" target=\"_blank\" rel=\"noopener\">AITSL 認證名單</a>逐校整理。以下院校也有認證的中學教學碩士，但暫不做卡片：</p><ul><li><strong>只有網課：</strong>查爾斯特大學、中央昆士蘭大學。學生簽證須到校上課，一般不能讀。</li><li><strong>國際生名額或學費待核：</strong>悉尼科技大學、聯邦大學、南昆士蘭大學、新英格蘭大學、Avondale 大學、Tabor、Eastern College Australia、Christian Heritage College。</li></ul>"
+  },
+  {
+   "id": "nz-more",
+   "subject": "nz",
+   "title": "未列入的新西蘭院校",
+   "body": "<p>以上 7 所大學按<a href=\"https://teachingcouncil.nz/en/for-teacher-education-providers/your-ite-programme-toolkit/list-of-approved-ite-programmes\" target=\"_blank\" rel=\"noopener\">新西蘭教師委員會認可名單</a>整理。名單另有 Bethlehem Tertiary Institute、Laidlaw College、New Zealand Graduate School of Education、NZSEG、NZTC、Open Polytechnic、Teach First NZ 和 The Teachers’ Institute，多為在職、遙距或小型院校，是否收國際生要逐所確認。</p>"
   },
   {
    "id": "au-qual-process",
