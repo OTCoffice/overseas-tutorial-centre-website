@@ -65,8 +65,8 @@
    {
     "id": "d10",
     "label": "求職簽證",
-    "desc": "點數、工作權、學歷要求",
-    "heroNote": "60 分起",
+    "desc": "韓國畢業生免計點、點數、工作權、學歷要求",
+    "heroNote": "畢業生可免計點",
     "anchor": "sec-d10"
    },
    {
@@ -259,6 +259,20 @@
     "primary": {
      "label": "官方說明",
      "href": "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_taiwanese.pdf"
+    }
+   },
+   {
+    "group": "d10",
+    "tab": "d10",
+    "id": "d-grad",
+    "region": "韓國",
+    "title": "韓國畢業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">D-10-1 <i>Korean graduates</i></span><span class=\"ap-v ok\">可免計點</span></p><p class=\"ap-en\">Points test exemption</p><div class=\"ap-tags\"><span>畢業 3 年內</span><span>TOPIK 4 級</span><span>專科以上</span></div><div class=\"ap-g\"><b>免計點條件</b><dl><dt>學歷</dt><dd>韓國正規大學專科以上，學士、碩士、博士都算</dd><dt>時間</dt><dd class=\"ap-tbd\">取得學位未滿 3 年</dd><dt>韓語</dt><dd class=\"ap-yes\">TOPIK 4 級以上，或社會統合課程同等程度</dd></dl></div><div class=\"ap-g\"><b>停留與實習</b><dl><dt>停留</dt><dd class=\"ap-yes\">最長 3 年，每次延 1 年</dd><dt>實習</dt><dd>同一公司最長 1 年</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>在韓國讀完書，先把 TOPIK 4 級考到手，畢業後換求職簽就不用湊點數。</p>",
+    "more": "<h4>免計點</h4><p>韓國官方留學網：在韓國正規大學取得專科以上學位未滿 3 年，並符合以下任一項，可免計點數：持有效 TOPIK 4 級以上成績；通過社會統合課程第 4 階段中期評估；社會統合課程事前評估分到第 5 階段。</p><h4>停留與實習</h4><p>韓國法務部 2025 年 12 月 2 日公布：韓國大學畢業的留學生，求職停留由最長 2 年、每次延 6 個月，改為最長 3 年、每次延 1 年；實習取消累計上限，同一公司由最長 6 個月改為 1 年。</p><p class=\"cd-source\">韓國官方資料的中文整理，核對：2026-12-23。</p><ul><li><a href=\"https://www.studyinkorea.go.kr/popup/employment_regulations_full.jsp\" target=\"_blank\" rel=\"noopener\">韓國官方留學網：留學生就業規定</a></li><li><a href=\"https://www.moj.go.kr/bbs/moj/189/601114/artclView.do\" target=\"_blank\" rel=\"noopener\">韓國法務部：求職簽改善</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinkorea.go.kr/popup/employment_regulations_full.jsp"
     }
    },
    {
