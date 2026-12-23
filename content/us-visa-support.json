@@ -32,6 +32,10 @@
         "label": "收入資金"
       },
       {
+        "id": "b2",
+        "label": "旅簽面談"
+      },
+      {
         "id": "docs",
         "label": "申請材料"
       },
@@ -48,7 +52,7 @@
         "label": "協助服務"
       }
     ],
-    "searchPlaceholder": "搜尋目的、資格、預算",
+    "searchPlaceholder": "搜尋 出境記錄、面談、資金",
     "tipLabel": "申請須知",
     "tip": "先按實際活動選類別；23項是常見目的導覽，不是完整法律分類，也不表示 OTC 可代辦所有類別。",
     "groupTitle": "全部要點",
@@ -443,6 +447,78 @@
         "desc": "<p>按受理地要求整理收入、儲蓄、資助與合理支出，能說明大額款項來源。不要短期借款製造餘額、買流水或編造在職證明；OTC 不提供材料造假或統一通過話術。</p>"
       },
       {
+        "id": "b2-1",
+        "tab": "b2",
+        "region": "旅簽面談",
+        "title": "出境記錄",
+        "desc": "<p>國務院的訪客簽證說明沒有要求去過歐洲，也沒有規定要去過幾個國家。日本、韓國、東南亞的記錄都可以如實寫；能說明按時回國，比去過哪裡更有用。</p>",
+        "more": "<p>官方列出的審查重點是行程目的、行程結束後離開美國的意願，以及支付費用的能力。出境記錄可以輔助說明過往按時往返，但不是單獨的批准或拒絕理由，沒有公開的比例可查。</p><p class=\"cd-source\">美國國務院公開資料的中文整理，非官方譯文。核對：2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明 →",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+        }
+      },
+      {
+        "id": "b2-2",
+        "tab": "b2",
+        "region": "旅簽面談",
+        "title": "商務出行",
+        "desc": "<p>護照上有商務簽證、同一國去過多次，要能講清楚替哪家公司去、做什麼、每次多久，並和表格上的工作經歷對得上。</p>",
+        "more": "<p>簽證官會把職業、過往出行和這次目的放在一起看。頻密出差本身不是問題，說法前後不一才容易被追問。準備在職證明，寫明職務、到職時間及准假。</p><p class=\"cd-source\">美國國務院公開資料的中文整理，非官方譯文。核對：2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明 →",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+        }
+      },
+      {
+        "id": "b2-3",
+        "tab": "b2",
+        "region": "旅簽面談",
+        "title": "面談常問",
+        "desc": "<p>去哪幾個城市、去多久、誰出錢、做什麼工作、在美國有沒有親友、以前去過哪些國家。每題先直接答一句，再等對方追問。</p>",
+        "more": "<p>官方說明列出可能要求補充：行程目的、離開美國的意願及付款能力的證明。面談時間通常很短，答案要和 DS-160 一致，不背稿。</p><p class=\"cd-source\">美國國務院公開資料的中文整理，非官方譯文。核對：2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明 →",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+        }
+      },
+      {
+        "id": "b2-4",
+        "tab": "b2",
+        "region": "旅簽面談",
+        "title": "回國理由",
+        "desc": "<p>工作、家庭、在讀學業都能說明你會回來。美國親友的邀請信或擔保書不是必需品，帶了也不作為批准依據。</p>",
+        "more": "<p>國務院寫明，申請人須憑自己在居住國的聯繫取得資格，而不是靠美國親友保證。有工作或家庭聯繫的證明，可能已足以說明行程目的和回國意願。</p><p class=\"cd-source\">美國國務院公開資料的中文整理，非官方譯文。核對：2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明 →",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+        }
+      },
+      {
+        "id": "b2-5",
+        "tab": "b2",
+        "region": "旅簽面談",
+        "title": "表格核對",
+        "desc": "<p>面談前把 DS-160 重看一遍：工作、收入、過往出行、拒簽記錄、社交帳號。發現填錯，先重新提交正確的表，再帶新的確認頁。</p>",
+        "more": "<p>DS-160 提交後不能直接修改。更正時用原申請編號建立新表，改好再提交；確認頁條碼變更後，按預約網站指示更新資料，並帶兩份確認頁。</p><p class=\"cd-source\">美國國務院公開資料的中文整理，非官方譯文。核對：2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明 →",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application/ds-160-faqs.html"
+        }
+      },
+      {
+        "id": "b2-6",
+        "tab": "b2",
+        "region": "旅簽面談",
+        "title": "面談當天",
+        "desc": "<p>帶護照、DS-160 確認頁、預約單和照片。工作、資金、行程資料按類放好，問到才遞。當場多數會按指紋，也可能轉行政審查。</p>",
+        "more": "<p>申請費 185 美元，不論結果均不退。個案或需額外行政審查，時間因人而異；拿到簽證前不要買不能退的機票。</p><p class=\"cd-source\">美國國務院公開資料的中文整理，非官方譯文。核對：2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明 →",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+        }
+      },
+      {
         "id": "section-5",
         "tab": "docs",
         "region": "申請材料",
@@ -762,6 +838,6 @@
         "desc": "<p><a href=\"/zh/services/affordable-study-abroad/\">平價留學</a> · <a href=\"/zh/us-swt-work-travel-support/\">美國SWT</a> · <a href=\"/zh/services/visa-application-support/\">簽證申請</a></p>"
       }
     ],
-    "footer": "資料核對：2026 年 11 月 26 日。當期要求以院校、項目與主管機關公告及書面回覆為準。 完整分類見 <a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/all-visa-categories.html\">美國國務院簽證目錄</a>；訪客簽證的資金與境外聯繫說明不適用於所有工作或移民類別。"
+    "footer": "資料核對：2026 年 12 月 23 日。當期要求以院校、項目與主管機關公告及書面回覆為準。 完整分類見 <a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/all-visa-categories.html\">美國國務院簽證目錄</a>；訪客簽證的資金與境外聯繫說明不適用於所有工作或移民類別。"
   }
 }

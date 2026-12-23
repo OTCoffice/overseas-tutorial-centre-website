@@ -1,0 +1,389 @@
+{
+ "route": "/zh/services/canada-doctor/",
+ "path": "/zh/services/canada-doctor/",
+ "file": "zh/services/canada-doctor/index.html",
+ "slug": "canada-doctor",
+ "name": "加拿大醫生",
+ "parent": "/zh/immigration-alliance/canada/",
+ "parentName": "加拿大移民政策",
+ "eyebrow": "移民聯盟",
+ "h2": "醫學生與醫生去加拿大｜考牌、住院醫、移民",
+ "heroSub": "國內醫學學歷在加拿大怎麼認、要考什麼、幾時能拿身分，不當醫生又有哪些路。",
+ "waText": "你好，我想諮詢醫學背景去加拿大。\n年級或年資：\n科別：\n英語成績：\n想去哪個省：",
+ "titleZh": "加拿大醫生｜醫學生移民加拿大：考牌、住院醫配對、執業評估、醫生抽籤與轉行｜海外督導 OTC",
+ "summaryZh": "醫學生移民加拿大先看這頁：國內醫學學歷不直接承認，要考 MCCQE 和 NAC；住院醫配對要先有永居；執業醫生可走 12 週評估；2026 年醫生抽籤分數與轉行選擇。",
+ "shareImageZh": "/assets/social/canada-doctor-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "加拿大醫生",
+ "checked": "2026-12-23",
+ "directory": {
+  "title": "考牌與移民",
+  "subtitle": "現況、考牌、住院醫、執業評估、移民和轉行；每張卡附來源，第三方資料已註明。",
+  "searchPlaceholder": "醫學生、住院醫、抽籤",
+  "tipLabel": "先講結論",
+  "tip": "剛畢業的醫學生去加拿大當醫生，路很長：要考牌，還要先有永居才能報住院醫。已獨立執業的醫生可以看執業評估；不執著當醫生的，轉護理、公衛或健康數據更快。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "now",
+    "label": "先看現況"
+   },
+   {
+    "id": "exam",
+    "label": "考牌步驟"
+   },
+   {
+    "id": "res",
+    "label": "住院醫師"
+   },
+   {
+    "id": "pra",
+    "label": "執業評估"
+   },
+   {
+    "id": "imm",
+    "label": "移民路線"
+   },
+   {
+    "id": "alt",
+    "label": "轉行選擇"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "now",
+    "label": "先看現況",
+    "desc": "醫學生、國籍作用和就業行情",
+    "heroNote": "學歷不直接承認",
+    "anchor": "sec-now"
+   },
+   {
+    "id": "exam",
+    "label": "考牌步驟",
+    "desc": "學歷核實、筆試、臨床考試與費用",
+    "heroNote": "C$1,500 起",
+    "anchor": "sec-exam"
+   },
+   {
+    "id": "res",
+    "label": "住院醫師",
+    "desc": "配對資格、結果與服務年限",
+    "heroNote": "先要永居",
+    "anchor": "sec-res"
+   },
+   {
+    "id": "pra",
+    "label": "執業評估",
+    "desc": "有年資的醫生不用重做住院醫",
+    "heroNote": "約 12 週",
+    "anchor": "sec-pra"
+   },
+   {
+    "id": "imm",
+    "label": "移民路線",
+    "desc": "醫生抽籤、醫護類別與省提名",
+    "heroNote": "2026 年三輪",
+    "anchor": "sec-imm"
+   },
+   {
+    "id": "alt",
+    "label": "轉行選擇",
+    "desc": "護理、公衛、健康數據和留學",
+    "heroNote": "不用考醫牌",
+    "anchor": "sec-alt"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "評估與材料準備",
+    "heroNote": "免費評估",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "now",
+    "tab": "now",
+    "id": "n-stu",
+    "region": "加拿大",
+    "title": "醫學生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">還在讀醫 <i>Medical students</i></span><span class=\"ap-v tbd\">先算時間</span></p><p class=\"ap-en\">Before you graduate</p><div class=\"ap-tags\"><span>學歷不直接承認</span><span>要考牌</span><span>要重做住院醫</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>學歷</dt><dd>醫學院要在世界醫學院名錄並獲加拿大認可</dd><dt>畢業後</dt><dd class=\"ap-fee\">考兩個試，再配對住院醫師</dd><dt>身分</dt><dd class=\"ap-no\">住院醫配對一般要先是永居或公民</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀完醫不能直接去加拿大當醫生。最卡的是：住院醫名額要先有身分，拿身分又要靠別的路。</p>",
+    "more": "<p>海外醫學畢業生須是加拿大公民或永久居民，部分情況有例外；醫學院須列入世界醫學院名錄並在加拿大獲認可；一般要通過 MCCQE 和 NAC 考試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/\" target=\"_blank\" rel=\"noopener\">加拿大住院醫師配對機構：申請資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/"
+    }
+   },
+   {
+    "group": "now",
+    "tab": "now",
+    "id": "n-pr",
+    "region": "加拿大",
+    "title": "國籍作用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拿到國籍有甚麼用 <i>Citizenship vs licence</i></span><span class=\"ap-v tbd\">不等於執照</span></p><p class=\"ap-en\">What a passport changes</p><div class=\"ap-tags\"><span>可申請住院醫</span><span>不能直接行醫</span><span>醫療照常考牌</span></div><div class=\"ap-g\"><b>分清楚</b><dl><dt>有幫助</dt><dd class=\"ap-yes\">符合住院醫配對的身分要求</dd><dt>沒幫助</dt><dd class=\"ap-no\">不會免考試、免培訓、免省級執照</dd><dt>一般工作</dt><dd class=\"ap-tbd\">有工作權，但仍看英語和本地經驗</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國籍解決的是身分，不是執照。想當醫生，兩件事要分開準備。</p>",
+    "more": "<p>住院醫配對要求公民或永久居民身分；考試、學歷核實和省級註冊是另外的要求，不因國籍豁免。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/\" target=\"_blank\" rel=\"noopener\">加拿大住院醫師配對機構：申請資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/"
+    }
+   },
+   {
+    "group": "now",
+    "tab": "now",
+    "id": "n-job",
+    "region": "加拿大",
+    "title": "就業行情",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">現在好不好找工作 <i>Job market 2026</i></span><span class=\"ap-v tbd\">新移民較難</span></p><p class=\"ap-en\">November 2026</p><div class=\"ap-tags\"><span>全國 6.4%</span><span>新移民 9.3%</span><span>青年 13.4%</span></div><div class=\"ap-g\"><b>失業率</b><dl><dt>全國</dt><dd class=\"ap-fee\">6.4%（2026 年 11 月）</dd><dt>來了五年內的移民</dt><dd class=\"ap-no\">9.3%（三個月平均，第三方整理）</dd><dt>15–24 歲</dt><dd class=\"ap-no\">13.4%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剛到的人比本地人難找，專業對口、有本地執照的才好一點。</p>",
+    "more": "<p>統計局 2026 年 12 月 4 日公布：11 月全國失業率由 10 月的 6.7% 降至 6.4%，15–24 歲青年失業率 13.4%。五年內抵達移民的失業率取自第三方按同一調查整理的三個月平均。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm\" target=\"_blank\" rel=\"noopener\">加拿大統計局：2026 年 11 月勞動力調查（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204a-eng.htm"
+    }
+   },
+   {
+    "group": "exam",
+    "tab": "exam",
+    "id": "e-ver",
+    "region": "加拿大",
+    "title": "學歷核實",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">核實醫學文憑 <i>Source verification</i></span><span class=\"ap-v ok\">最先做</span></p><p class=\"ap-en\">physiciansapply.ca</p><div class=\"ap-tags\"><span>開帳戶</span><span>學校回函</span><span>可先辦</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>帳戶</dt><dd class=\"ap-fee\">C$150，一次</dd><dt>每份學歷</dt><dd class=\"ap-fee\">C$232</dd><dt>時間</dt><dd class=\"ap-tbd\">學校回覆可能要三個月以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業證一到手就先送核實，這一步最花時間。</p>",
+    "more": "<p>透過 physiciansapply.ca 帳戶提出，由出具文憑的學校直接確認。費用按加拿大醫學委員會收費表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://mdsearch.ca/international-medical-graduate-canada/\" target=\"_blank\" rel=\"noopener\">第三方：加拿大海外醫生指南（英文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://mdsearch.ca/international-medical-graduate-canada/"
+    }
+   },
+   {
+    "group": "exam",
+    "tab": "exam",
+    "id": "e-mcc",
+    "region": "加拿大",
+    "title": "筆試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執照筆試 <i>MCCQE</i></span><span class=\"ap-v ok\">可在海外考</span></p><p class=\"ap-en\">Qualifying examination</p><div class=\"ap-tags\"><span>230 題</span><span>選擇題</span><span>最多四次</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>費用</dt><dd class=\"ap-fee\">C$1,500</dd><dt>及格</dt><dd>439 分（300–600 分制）</dd><dt>次數</dt><dd class=\"ap-tbd\">最多 4 次</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文醫學題，題量大。先用官方樣題摸底，再定考期。</p>",
+    "more": "<p>筆試為 230 題選擇題，在指定考場應考。通過筆試並完成學歷核實即可申請執業資格證書（LMCC），自 2026 年 1 月 26 日起不再要求先完成畢業後培訓。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.amirismail.com/how-to-immigrate-to-canada-as-a-doctor/\" target=\"_blank\" rel=\"noopener\">第三方：醫生移民加拿大說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.amirismail.com/how-to-immigrate-to-canada-as-a-doctor/"
+    }
+   },
+   {
+    "group": "exam",
+    "tab": "exam",
+    "id": "e-nac",
+    "region": "加拿大",
+    "title": "臨床考試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臨床站考 <i>NAC Examination</i></span><span class=\"ap-v tbd\">費用最高</span></p><p class=\"ap-en\">Clinical skills</p><div class=\"ap-tags\"><span>模擬病人</span><span>住院醫必考</span><span>在加拿大考</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>費用</dt><dd class=\"ap-fee\">C$3,320</dd><dt>用途</dt><dd>申請住院醫師配對</dd><dt>例外</dt><dd class=\"ap-tbd\">部分省份另有規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這科考問診和溝通，英文口語不過關很難過。</p>",
+    "more": "<p>NAC 考試評核海外醫學畢業生進入住院醫培訓的準備程度。費用按加拿大醫學委員會收費表。考場安排以主辦方公布為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://mdsearch.ca/international-medical-graduate-canada/\" target=\"_blank\" rel=\"noopener\">第三方：加拿大海外醫生指南（英文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://mdsearch.ca/international-medical-graduate-canada/"
+    }
+   },
+   {
+    "group": "res",
+    "tab": "res",
+    "id": "r-req",
+    "region": "加拿大",
+    "title": "配對資格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">住院醫師配對 <i>CaRMS R-1 Match</i></span><span class=\"ap-v no\">先要身分</span></p><p class=\"ap-en\">Residency eligibility</p><div class=\"ap-tags\"><span>公民或永居</span><span>兩個考試</span><span>七月一日前畢業</span></div><div class=\"ap-g\"><b>要有</b><dl><dt>身分</dt><dd class=\"ap-no\">公民或永久居民，部分例外</dd><dt>學位</dt><dd>配對當年 7 月 1 日前取得</dd><dt>省評估</dt><dd class=\"ap-tbd\">卑詩、亞伯達、魁北克要先做省評估</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有永居，大多數省的住院醫不能報。</p>",
+    "more": "<p>第一輪另要求沒有接受過加拿大或美國認可的畢業後培訓，部分例外。部分省份或項目另要求語言證明或情境判斷測試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/\" target=\"_blank\" rel=\"noopener\">加拿大住院醫師配對機構：申請資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.carms.ca/match/r-1-main-residency-match/eligibility-criteria/"
+    }
+   },
+   {
+    "group": "res",
+    "tab": "res",
+    "id": "r-res",
+    "region": "加拿大",
+    "title": "配對結果",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">近三年數字 <i>Match results</i></span><span class=\"ap-v tbd\">約一半</span></p><p class=\"ap-en\">International graduates</p><div class=\"ap-tags\"><span>2026 年 931 人</span><span>2025 年 851 人</span><span>2024 年 671 人</span></div><div class=\"ap-g\"><b>2026 年</b><dl><dt>配對成功</dt><dd class=\"ap-fee\">931 人</dd><dt>參加人數</dt><dd>1,891 人（第三方整理），約 49%</dd><dt>應屆／往屆</dt><dd class=\"ap-tbd\">首輪 80.6%／47.8%（第三方整理）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額這兩年在增加。畢業越久越難配，早報比晚報好。</p>",
+    "more": "<p>官方公布 2026 年共 931 名海外醫學畢業生配對成功，2025 年 851 名、2024 年 671 名。配對率因讀醫的地區差別很大，大洋洲最高（76.3%，第三方整理），不能直接套用到中國的醫學院。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.carms.ca/news/2026-r-1-main-residency-match-results-released/\" target=\"_blank\" rel=\"noopener\">加拿大住院醫師配對機構：2026 年結果（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.carms.ca/news/2026-r-1-main-residency-match-results-released/"
+    }
+   },
+   {
+    "group": "res",
+    "tab": "res",
+    "id": "r-ros",
+    "region": "加拿大",
+    "title": "服務年限",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">培訓後要服務 <i>Return of service</i></span><span class=\"ap-v tbd\">按省份</span></p><p class=\"ap-en\">After residency</p><div class=\"ap-tags\"><span>安省較長</span><span>卑詩兩三年</span><span>亞省不要求</span></div><div class=\"ap-g\"><b>要簽多久</b><dl><dt>安大略</dt><dd class=\"ap-fee\">7,200 小時，每月至少 120 小時</dd><dt>卑詩</dt><dd>家庭醫學 2 年、專科 3 年</dd><dt>亞伯達</dt><dd class=\"ap-yes\">省級不要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>選省份時把服務年限一起算，違約要賠錢。</p>",
+    "more": "<p>安大略省按每月最低時數計約五年，違約須退還款項。各省協議內容以錄取文件為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://mdsearch.ca/international-medical-graduate-canada/\" target=\"_blank\" rel=\"noopener\">第三方：加拿大海外醫生指南（英文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://mdsearch.ca/international-medical-graduate-canada/"
+    }
+   },
+   {
+    "group": "pra",
+    "tab": "pra",
+    "id": "p-req",
+    "region": "加拿大",
+    "title": "執業評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不用重做住院醫 <i>Practice-ready assessment</i></span><span class=\"ap-v ok\">有年資可看</span></p><p class=\"ap-en\">PRA</p><div class=\"ap-tags\"><span>約 12 週</span><span>九個省</span><span>家庭醫學為主</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>考試</dt><dd class=\"ap-fee\">決策考試 C$2,850</dd><dt>一</dt><dd>考試、語言過關後向一個省申請</dd><dt>二</dt><dd class=\"ap-yes\">在診所接受約 12 週評估</dd><dt>三</dt><dd>拿臨時執照，簽約服務三年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這條適合國內已獨立看診的醫生，不適合剛畢業的。</p>",
+    "more": "<p>目前九個省各有自己的項目，條件不同。委員會說明，多數完成評估的醫生在兩年內取得完整執照。</p><p>多數家庭醫學項目要求通過臨床決策考試（TDM），2026 年 9 月起費用 C$2,850（第三方整理）。面向完成規培並在加拿大以外獨立執業過的醫生。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.mcc.ca/assessments/practice-ready-assessment/information-for-applicants/\" target=\"_blank\" rel=\"noopener\">加拿大醫學委員會：執業評估申請人說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mcc.ca/assessments/practice-ready-assessment/information-for-applicants/"
+    }
+   },
+   {
+    "group": "pra",
+    "tab": "pra",
+    "id": "p-on",
+    "region": "加拿大",
+    "title": "安省條件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">安大略省項目 <i>Practice Ready Ontario</i></span><span class=\"ap-v tbd\">四年年資</span></p><p class=\"ap-en\">Eligibility</p><div class=\"ap-tags\"><span>家庭醫學</span><span>48 個月</span><span>近三年臨床</span></div><div class=\"ap-g\"><b>要有</b><dl><dt>年資</dt><dd class=\"ap-fee\">家庭或全科培訓加執業共 48 個月</dd><dt>近期</dt><dd class=\"ap-fee\">三年內至少 960 小時，其中 720 小時面診</dd><dt>輪轉</dt><dd>完成七個核心科目輪轉</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>停下臨床太久會不合格，想去就別先辭職。</p>",
+    "more": "<p>須在認可醫學院取得學位並通過指定考試；年資及近期執業時數以遞交申請時計。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://touchstoneinstitute.ca/?p=44273\" target=\"_blank\" rel=\"noopener\">安大略省執業評估項目：申請條件（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://touchstoneinstitute.ca/?p=44273"
+    }
+   },
+   {
+    "group": "pra",
+    "tab": "pra",
+    "id": "p-qc",
+    "region": "加拿大",
+    "title": "魁省執照",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">魁北克限制執照 <i>Restrictive permit</i></span><span class=\"ap-v tbd\">要法語</span></p><p class=\"ap-en\">Québec</p><div class=\"ap-tags\"><span>機構擔保</span><span>一年一續</span><span>法語</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>方式</dt><dd>由魁北克醫療機構擔保</dd><dt>期限</dt><dd class=\"ap-tbd\">一年，可續</dd><dt>時間</dt><dd class=\"ap-no\">約 9–24 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要用法語看診，法語沒到工作水平就先不考慮。</p>",
+    "more": "<p>面向專科及家庭醫生，執照綁定擔保機構；辦理時間按監管機構和省政府兩個口徑約 9 至 24 個月。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://mdsearch.ca/international-medical-graduate-canada/\" target=\"_blank\" rel=\"noopener\">第三方：加拿大海外醫生指南（英文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://mdsearch.ca/international-medical-graduate-canada/"
+    }
+   },
+   {
+    "group": "imm",
+    "tab": "imm",
+    "id": "i-ee",
+    "region": "加拿大",
+    "title": "醫生類別",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">醫生專場抽籤 <i>Physicians category</i></span><span class=\"ap-v ok\">分數最低</span></p><p class=\"ap-en\">Express Entry</p><div class=\"ap-tags\"><span>加拿大經驗</span><span>12 個月</span><span>三個代碼</span></div><div class=\"ap-g\"><b>2026 年</b><dl><dt>2 月 19 日</dt><dd class=\"ap-fee\">391 人，169 分</dd><dt>6 月 24 日</dt><dd class=\"ap-fee\">271 人，223 分</dd><dt>9 月 3 日</dt><dd class=\"ap-fee\">229 人，198 分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>分數低，但要先在加拿大以醫生身分做滿一年，不是給海外醫生直接報的。</p>",
+    "more": "<p>過去三年內在加拿大全職做滿 12 個月（可累計），職業為臨床及實驗室專科醫生（31100）、外科專科醫生（31101）或全科及家庭醫生（31102）其中一個。各輪分數取自第三方整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html\" target=\"_blank\" rel=\"noopener\">加拿大移民部：類別邀請條件（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html"
+    }
+   },
+   {
+    "group": "imm",
+    "tab": "imm",
+    "id": "i-health",
+    "region": "加拿大",
+    "title": "醫護類別",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">醫護及社服抽籤 <i>Healthcare category</i></span><span class=\"ap-v tbd\">海外年資可計</span></p><p class=\"ap-en\">Express Entry</p><div class=\"ap-tags\"><span>12 個月</span><span>海外可計</span><span>分數較高</span></div><div class=\"ap-g\"><b>2026 年</b><dl><dt>年資</dt><dd class=\"ap-yes\">三年內同一職業 12 個月</dd><dt>最低分</dt><dd class=\"ap-fee\">467–475（截至 12 月 17 日）</dd><dt>職業</dt><dd>醫生、護士、藥劑師、社工等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>海外工作經驗算數，醫學生沒有年資，要先工作。</p>",
+    "more": "<p>工作經驗可在加拿大或海外取得，並須同時符合快速移民其中一個項目及該輪指示。分數範圍取自第三方整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html\" target=\"_blank\" rel=\"noopener\">加拿大移民部：類別邀請條件（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html"
+    }
+   },
+   {
+    "group": "imm",
+    "tab": "imm",
+    "id": "i-pnp",
+    "region": "加拿大",
+    "title": "省提名",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">醫生專用名額 <i>Provincial nomination</i></span><span class=\"ap-v ok\">五千名額</span></p><p class=\"ap-en\">5,000 federal spaces</p><div class=\"ap-tags\"><span>要工作邀請</span><span>或支持信</span><span>工簽加快</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>名額</dt><dd class=\"ap-fee\">聯邦另留 5,000 個</dd><dt>條件</dt><dd>有省內工作邀請或支持信</dd><dt>工簽</dt><dd class=\"ap-yes\">獲提名後 14 天處理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒有加拿大經驗的醫生，先找省份和醫療機構，比等抽籤實際。</p>",
+    "more": "<p>聯邦於 2025 年 12 月 8 日宣布，在各省原有名額之外另留 5,000 個，供提名已獲工作邀請或支持信的醫生。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.amirismail.com/how-to-immigrate-to-canada-as-a-doctor/\" target=\"_blank\" rel=\"noopener\">第三方：醫生移民加拿大說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.amirismail.com/how-to-immigrate-to-canada-as-a-doctor/"
+    }
+   },
+   {
+    "group": "alt",
+    "tab": "alt",
+    "id": "a-nurse",
+    "region": "加拿大",
+    "title": "轉做護理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">轉護理 <i>Nursing</i></span><span class=\"ap-v ok\">較快有工作</span></p><p class=\"ap-en\">Another licence</p><div class=\"ap-tags\"><span>省級註冊</span><span>醫護類別</span><span>要重讀或補課</span></div><div class=\"ap-g\"><b>比較</b><dl><dt>好處</dt><dd class=\"ap-yes\">職位多，也在醫護移民類別裡</dd><dt>代價</dt><dd class=\"ap-no\">醫學學歷不能直接換護士執照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想先留下來再說的人，可以看護理。</p>",
+    "more": "<p>加拿大護士按省註冊，學歷評估、語言和補課要求見加拿大護理專頁。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/nursing/canada/"
+    }
+   },
+   {
+    "group": "alt",
+    "tab": "alt",
+    "id": "a-ph",
+    "region": "加拿大",
+    "title": "醫學轉行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">轉公衛、健康數據 <i>Public health and data</i></span><span class=\"ap-v ok\">不用考牌</span></p><p class=\"ap-en\">Master’s route</p><div class=\"ap-tags\"><span>碩士</span><span>不看診</span><span>可接畢業工簽</span></div><div class=\"ap-g\"><b>可以讀</b><dl><dt>公共衛生</dt><dd class=\"ap-yes\">多倫多、麥吉爾、麥馬等</dd><dt>健康資訊</dt><dd class=\"ap-yes\">多倫多、滑鐵盧</dd><dt>之後</dt><dd>畢業工簽，再走技術移民</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不執著當醫生的，這條最省時間。</p>",
+    "more": "<p>醫生轉行專頁按國家列出公共衛生、健康資訊、流行病學等碩士。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/doctor-career-change/"
+    }
+   },
+   {
+    "group": "alt",
+    "tab": "alt",
+    "id": "a-study",
+    "region": "加拿大",
+    "title": "留學移民",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先讀書再留下 <i>Study to PR</i></span><span class=\"ap-v tbd\">看專業</span></p><p class=\"ap-en\">Study permit first</p><div class=\"ap-tags\"><span>學籤有上限</span><span>畢業工簽</span><span>加國經驗</span></div><div class=\"ap-g\"><b>順序</b><dl><dt>一</dt><dd>選能拿畢業工簽的專業</dd><dt>二</dt><dd class=\"ap-yes\">做滿一年技術工作</dd><dt>三</dt><dd class=\"ap-fee\">拿到永居後再報住院醫</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一心想當醫生又沒有身分的，可以先用留學拿永居，再回頭考牌。</p>",
+    "more": "<p>學籤名額、畢業工簽專業清單和轉永居步驟見留學轉移民專頁。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-study-to-pr/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-free",
+    "region": "加拿大",
+    "title": "背景評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What we check</p><div class=\"ap-tags\"><span>年級或年資</span><span>英語</span><span>想去哪省</span></div><div class=\"ap-g\"><b>看什麼</b><dl><dt>醫學生</dt><dd>畢業時間、英語、要不要先拿身分</dd><dt>醫生</dt><dd>科別、年資、近三年臨床時數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把年級或年資、英語成績發來，先判斷走哪條。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-doc",
+    "region": "加拿大",
+    "title": "材料準備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Preparation</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Documents and applications</p><div class=\"ap-tags\"><span>學校申請</span><span>翻譯公證</span><span>履歷信件</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>留學</dt><dd class=\"ap-yes\">選校、文書、遞交</dd><dt>考牌</dt><dd>資料整理、報名提醒，本人應考</dd><dt>移民</dt><dd>前期材料準備，正式申請由持牌顧問或律師辦理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾考試、配對、執照或永居結果。</p>",
+    "more": "<p>先免費評估，再按範圍書面報價，確認後才開始。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>考試費、配對規則和抽籤分數會調整，以加拿大醫學委員會、住院醫師配對機構、各省監管機構及移民部最新公布為準。OTC 只做前期準備，不擔任法律代理。核對：2026-12-23。</p>"
+ }
+}

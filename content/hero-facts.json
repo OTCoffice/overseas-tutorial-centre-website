@@ -25,7 +25,7 @@
  "/zh/australia-vet-tafe-pathways": [{"tab": "路線總覽", "value": "路線總覽", "count": "4 項", "note": "五步選課與遞件"}, {"tab": "各州技校", "value": "各州技校", "count": "11 項", "note": "八州與地區・學費門檻"}, {"tab": "熱門專業", "value": "熱門專業", "count": "10 項", "note": "十門課・兩校比價"}, {"tab": "入學要求", "value": "入學要求", "count": "5 項", "note": "學歷・雅思・年齡"}, {"tab": "銜接大學", "value": "銜接大學", "count": "3 項", "note": "學分・學士・升本"}, {"tab": "簽證費用", "value": "簽證費用", "count": "4 項", "note": "學簽費・資金・打工"}, {"tab": "核對清單", "value": "核對清單", "count": "10 項", "note": "六項核對・官方入口"}, {"tab": "服務內容", "value": "服務內容", "count": "2 項", "note": "免費評估・委託申請"}, {"tab": "常見問題", "value": "常見問題", "count": "3 項", "note": "居留・轉學・認可"}],
  "/zh/academic-tutoring": [{"tab": "輔導總覽", "value": "輔導總覽", "count": "3 項", "note": "五步・誰適合・界線"}, {"tab": "國際課程", "value": "國際課程", "count": "9 項", "note": "高中至預科・按考試局"}, {"tab": "學術寫作", "value": "學術寫作", "count": "6 項", "note": "拆題・結構・引用"}, {"tab": "商科管理", "value": "商科管理", "count": "6 項", "note": "管理・營銷・會計"}, {"tab": "研究方法", "value": "研究方法", "count": "5 項", "note": "選題・文獻・綜述"}, {"tab": "學術英語", "value": "學術英語", "count": "5 項", "note": "詞彙・閱讀・簡報"}, {"tab": "學習管理", "value": "學習管理", "count": "4 項", "note": "排期・目標・習慣"}, {"tab": "升學準備", "value": "升學準備", "count": "4 項", "note": "升本・文件・門檻"}, {"tab": "費用問答", "value": "費用問答", "count": "6 項", "note": "評估・報價・誠信"}],
  "/zh/services/chinese-major-conversion": [{"label": "文化研究", "value": "文學與跨文化", "note": "", "tab": "文化研究"}, {"label": "出版文博", "value": "編輯與策展", "note": "", "tab": "出版文博"}, {"label": "數字人文", "value": "文本與資料", "note": "", "tab": "數字人文"}, {"label": "商科", "value": "管理與營銷", "note": "", "tab": "商科"}],
- "/zh/services/chinese-major-masters": [{"label": "亞洲", "value": "21 項", "note": "", "tab": "亞洲"}, {"label": "歐洲", "value": "22 項", "note": "", "tab": "歐洲"}, {"label": "北美洲", "value": "4 項", "note": "", "tab": "北美洲"}, {"label": "大洋洲", "value": "3 項", "note": "", "tab": "大洋洲"}],
+ "/zh/services/chinese-major-masters": [{"label": "亞洲", "value": "23 項", "note": "", "tab": "亞洲"}, {"label": "歐洲", "value": "22 項", "note": "", "tab": "歐洲"}, {"label": "北美洲", "value": "4 項", "note": "", "tab": "北美洲"}, {"label": "大洋洲", "value": "3 項", "note": "", "tab": "大洋洲"}],
  "/zh/othm-qualifications/": [
   {
     "tab": "商業管理",
@@ -3332,7 +3332,7 @@
   },
   {
    "value": "選校難度",
-   "count": "6 項",
+   "count": "11 項",
    "note": "名校轉學名額少",
    "href": "#sec-select"
   },
@@ -8640,6 +8640,7 @@
  "/australia-business-landing/": [{"label": "Credentials", "value": "QEAC #15434", "note": "ICEF / PIER, British Council 122644", "href": "#counsellor-credentials"}, {"label": "Services", "value": "6", "note": "Planning, office set-up, research, referral", "href": "#service-scope"}, {"label": "Visa support", "value": "Offshore", "note": "Clients outside Australia", "href": "#compliance"}],
  "/zh/language-school-alliance/canada": [{"tab": "溫哥華語校", "value": "溫哥華語校", "count": "6 項", "note": "C$330–430／週"}, {"tab": "大學語言班", "value": "大學語言班", "count": "3 項", "note": "UBC 4 週 C$2,850"}, {"tab": "多倫多語校", "value": "多倫多語校", "count": "3 項", "note": "C$430／週"}, {"tab": "住宿接機", "value": "住宿接機", "count": "3 項", "note": "寄宿 C$350／週起"}, {"tab": "簽證入境", "value": "簽證入境", "count": "3 項", "note": "6 個月內免學簽"}, {"tab": "怎麼選", "value": "怎麼選", "count": "3 項", "note": "完整 139 所"}]
  ,
- "/zh/services/us-visa-support": [{"tab":"purpose","value":"赴美目的","count":"23 項","note":"行程與類別"},{"tab":"student","value":"學生簽證","count":"2 項","note":"台灣及大陸"},{"tab":"entry","value":"入境登記","count":"6 項","note":"入境與登記"},{"tab":"fund","value":"收入資金","count":"4 項","note":"經費與證明"},{"tab":"docs","value":"申請材料","count":"12 項","note":"文件清單"},{"tab":"process","value":"申請流程","count":"8 項","note":"面談及預約"},{"tab":"follow","value":"續簽補件","count":"6 項","note":"續簽與審查"},{"tab":"service","value":"協助服務","count":"4 項","note":"文件與面談"}],
+ "/zh/services/us-visa-support": [{"tab":"purpose","value":"赴美目的","count":"23 項","note":"行程與類別"},{"tab":"student","value":"學生簽證","count":"2 項","note":"台灣及大陸"},{"tab":"entry","value":"入境登記","count":"6 項","note":"入境與登記"},{"tab":"fund","value":"收入資金","count":"4 項","note":"經費與證明"},{"tab": "b2", "value": "旅簽面談", "count": "6 項", "note": "出境記錄與常問"},
+  {"tab":"docs","value":"申請材料","count":"12 項","note":"文件清單"},{"tab":"process","value":"申請流程","count":"8 項","note":"面談及預約"},{"tab":"follow","value":"續簽補件","count":"6 項","note":"續簽與審查"},{"tab":"service","value":"協助服務","count":"4 項","note":"文件與面談"}],
  "/zh/services/university-interview-coaching/": [{"tab":"hk","value":"香港院校","count":"12 項","note":"理大護理、物治、港大牙科等"},{"tab":"abroad","value":"海外院校","count":"4 項","note":"英國藥學、獸醫、澳洲醫療"},{"tab":"mock","value":"模擬面試","count":"13 項","note":"題庫、小組與全真模擬"},{"tab":"overview","value":"概況","count":"1 項","note":"錄影面試例子"},{"tab":"apply","value":"申請材料","count":"4 項","note":"補充申請與流程"},{"tab":"cost","value":"費用服務","count":"2 項","note":"服務內容與收費"}]
 }

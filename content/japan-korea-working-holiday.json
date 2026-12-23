@@ -1,0 +1,352 @@
+{
+ "route": "/zh/services/japan-korea-working-holiday/",
+ "path": "/zh/services/japan-korea-working-holiday/",
+ "file": "zh/services/japan-korea-working-holiday/index.html",
+ "slug": "japan-korea-working-holiday",
+ "name": "日韓打工",
+ "parent": "/zh/work-travel-alliance/",
+ "parentName": "打工度假聯盟",
+ "eyebrow": "打工度假",
+ "h2": "去韓國還是日本打工度假｜工時、收入、年齡、名額",
+ "heroSub": "台灣、香港護照分開列：能打多少工、要多少存款、幾歲前申請，兩國怎麼選。",
+ "waText": "你好，我想諮詢日韓打工度假。\n護照（台灣／香港）：\n年齡：\n想出發的月份：\n日文／韓文程度：",
+ "titleZh": "日韓打工度假比較｜工時、收入、存款證明、年齡名額，台灣香港申請日期｜海外督導 OTC",
+ "summaryZh": "韓國還是日本打工度假：韓國每週限 25 小時，日本沒有列每週上限；台灣赴韓可到 34 歲、赴日 30 歲；2027 年香港申請日期、存款證明和收入估算。",
+ "shareImageZh": "/assets/social/japan-korea-working-holiday-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "日韓打工",
+ "checked": "2026-12-23",
+ "directory": {
+  "title": "兩國比較",
+  "subtitle": "工時、收入、存款、名額、年齡、申請日期；每張卡附來源，估算已註明。",
+  "searchPlaceholder": "工時、年齡、香港",
+  "tipLabel": "先講結論",
+  "tip": "韓國每週最多打工 25 小時，日本沒有列每週上限，想靠打工補開銷先看日本。台灣護照 30 歲前先去日本，韓國可以留到 34 歲；香港護照兩國都要 30 歲前申請。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "cmp",
+    "label": "兩國比較"
+   },
+   {
+    "id": "jp",
+    "label": "日本申請"
+   },
+   {
+    "id": "kr",
+    "label": "韓國申請"
+   },
+   {
+    "id": "pick",
+    "label": "怎麼選"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "cmp",
+    "label": "兩國比較",
+    "desc": "工時、收入、存款、名額、年齡與次數",
+    "heroNote": "差在工時",
+    "anchor": "sec-cmp"
+   },
+   {
+    "id": "jp",
+    "label": "日本申請",
+    "desc": "香港四期、台灣兩期與各地時薪",
+    "heroNote": "香港 1/11 開",
+    "anchor": "sec-jp"
+   },
+   {
+    "id": "kr",
+    "label": "韓國申請",
+    "desc": "台灣、香港條件、打工規定與時薪",
+    "heroNote": "每週 25 小時",
+    "anchor": "sec-kr"
+   },
+   {
+    "id": "pick",
+    "label": "怎麼選",
+    "desc": "按存款、年齡和目的來選",
+    "heroNote": "先看年齡",
+    "anchor": "sec-pick"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "評估與文件準備",
+    "heroNote": "免費評估",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "c-hour",
+    "region": "日韓",
+    "title": "工時差別",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">能打多少工 <i>Working hours</i></span><span class=\"ap-v tbd\">差最多</span></p><p class=\"ap-en\">Hours you may work</p><div class=\"ap-tags\"><span>韓國有上限</span><span>日本看雇主</span><span>影響收入</span></div><div class=\"ap-g\"><b>比較</b><dl><dt>韓國</dt><dd class=\"ap-no\">每週最多 25 小時，一年 1,300 小時</dd><dt>日本</dt><dd class=\"ap-yes\">官方指南沒有列每週時數上限；打工是補旅費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩邊最大的分別在這裡：想邊玩邊打平開銷，日本彈性大得多。</p>",
+    "more": "<p>韓國規定打工度假持有人一年工作不得超過 1,300 小時，即每週 25 小時乘 52 週。日本總領事館 2027 年指南寫明工作只是度假的附帶活動，但沒有列每週時數；仍受日本勞動法規限制。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1\" target=\"_blank\" rel=\"noopener\">駐台北韓國代表部：2026 年打工渡假簽證須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "c-pay",
+    "region": "日韓",
+    "title": "收入估算",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按最低工資算 <i>Rough monthly pay</i></span><span class=\"ap-v tbd\">估算</span></p><p class=\"ap-en\">Minimum wage basis</p><div class=\"ap-tags\"><span>稅前</span><span>未扣保險</span><span>未計津貼</span></div><div class=\"ap-g\"><b>每月約</b><dl><dt>韓國</dt><dd class=\"ap-fee\">25 小時／週 × ₩10,700，約 ₩116 萬</dd><dt>東京</dt><dd class=\"ap-fee\">25 小時／週 × ¥1,280，約 ¥13.9 萬</dd><dt>東京</dt><dd class=\"ap-fee\">40 小時／週，約 ¥22.2 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓國做滿上限也未必夠付首爾房租，要多帶存款。</p>",
+    "more": "<p>估算：時薪 × 每週工時 × 52 ÷ 12，稅前。韓國 2027 年 1 月 1 日起最低時薪 10,700 韓元；東京 2026 年 10 月 1 日起 1,280 日圓。實際收入看職缺和班數。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.klick-korea.com/ja/tools/minimum-wage-calculator\" target=\"_blank\" rel=\"noopener\">第三方：韓國最低工資（日文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.klick-korea.com/ja/tools/minimum-wage-calculator"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "c-money",
+    "region": "日韓",
+    "title": "存款證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證要求的存款 <i>Proof of funds</i></span><span class=\"ap-v ok\">都不高</span></p><p class=\"ap-en\">Minimum savings</p><div class=\"ap-tags\"><span>簽證門檻</span><span>不是生活費</span><span>另備三個月</span></div><div class=\"ap-g\"><b>要多少</b><dl><dt>日本・台灣</dt><dd class=\"ap-fee\">NT$80,000 以上</dd><dt>日本・香港</dt><dd class=\"ap-fee\">約 HK$22,000</dd><dt>韓國・台灣</dt><dd class=\"ap-fee\">US$3,000 以上</dd><dt>韓國・香港</dt><dd class=\"ap-fee\">HK$25,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這只是遞件最低數。押金、機票和頭兩三個月生活費另外備。</p>",
+    "more": "<p>台灣送日本須附存款證明正本；台灣送韓國須為本人名義、台灣境內銀行或郵局開立。香港送日本的金額取自日本工作假期協會整理，香港送韓國取自香港工作假期計劃網站。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.working-holiday-japan.org/article/apply-method-2026\" target=\"_blank\" rel=\"noopener\">第三方：日本工作假期協會 2027 年申請說明</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.working-holiday-japan.org/article/apply-method-2026"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "c-quota",
+    "region": "日韓",
+    "title": "名額多少",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">每年名額 <i>Annual quota</i></span><span class=\"ap-v tbd\">日本多</span></p><p class=\"ap-en\">Places per year</p><div class=\"ap-tags\"><span>台灣</span><span>香港</span><span>先到先得</span></div><div class=\"ap-g\"><b>名額</b><dl><dt>日本・台灣</dt><dd class=\"ap-yes\">10,000 名</dd><dt>日本・香港</dt><dd>1,500 名</dd><dt>韓國・台灣</dt><dd class=\"ap-no\">800 名，額滿即止</dd><dt>韓國・香港</dt><dd>1,000 名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣人去韓國名額最緊，年初就要準備好文件。</p>",
+    "more": "<p>日本台灣名額每年一萬；香港 2027 年 1,500 個，分四期。韓國台灣名額 800，按順序受理；香港 1,000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113471\" target=\"_blank\" rel=\"noopener\">外交部青年度假打工：日本</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113471"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "c-age",
+    "region": "日韓",
+    "title": "年齡上限",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">幾歲前要申請 <i>Age limit</i></span><span class=\"ap-v tbd\">台灣不同</span></p><p class=\"ap-en\">Age when you apply</p><div class=\"ap-tags\"><span>看申請當天</span><span>不是出發日</span><span>滿31要留意</span></div><div class=\"ap-g\"><b>上限</b><dl><dt>日本</dt><dd class=\"ap-no\">台灣、香港都是 18–30 歲</dd><dt>韓國・台灣</dt><dd class=\"ap-yes\">18–34 歲</dd><dt>韓國・香港</dt><dd class=\"ap-no\">18–30 歲</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>持台灣護照的話，30 歲前先去日本，韓國還可以留到 34 歲。</p>",
+    "more": "<p>年齡以申請日計。駐台北韓國代表部 2026 年須知列明滿 18 歲至 34 歲（含）。香港申請兩國均為 18 至 30 歲。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1\" target=\"_blank\" rel=\"noopener\">駐台北韓國代表部：2026 年打工渡假簽證須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1"
+    }
+   },
+   {
+    "group": "cmp",
+    "tab": "cmp",
+    "id": "c-times",
+    "region": "日韓",
+    "title": "可去幾次",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">能不能再去 <i>How many times</i></span><span class=\"ap-v tbd\">日本可兩次</span></p><p class=\"ap-en\">Repeat participation</p><div class=\"ap-tags\"><span>台灣赴日</span><span>2026 年新制</span><span>每次一年</span></div><div class=\"ap-g\"><b>次數</b><dl><dt>日本・台灣</dt><dd class=\"ap-yes\">2026 年 2 月起最多兩次</dd><dt>韓國</dt><dd class=\"ap-no\">一般一次</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一次玩、第二次認真找工作，日本容得下這種排法。</p>",
+    "more": "<p>台灣青年赴日打工度假自 2026 年 2 月起一生最多兩次，每次最長一年；韓國多數國籍只發一次。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-working-holiday/"
+    }
+   },
+   {
+    "group": "jp",
+    "tab": "jp",
+    "id": "j-hk",
+    "region": "日本",
+    "title": "香港期數",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港申請日本 <i>Hong Kong, 2027</i></span><span class=\"ap-v ok\">一月開</span></p><p class=\"ap-en\">Four rounds</p><div class=\"ap-tags\"><span>1,500 名</span><span>四期</span><span>本人居港</span></div><div class=\"ap-g\"><b>申請期</b><dl><dt>第一期</dt><dd class=\"ap-fee\">1/11–1/22，2/19 公布</dd><dt>第二期</dt><dd>4/12–4/23，5/21 公布</dd><dt>第三期</dt><dd>7/5–7/16，8/13 公布</dd><dt>第四期</dt><dd>9/13–9/28，10/22 公布</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一期 1 月 11 日就開，想年中前出發，現在要寫計劃書。</p>",
+    "more": "<p>申請人須為香港常住居民，申請時 18 至 30 歲，在日本逗留不超過一年。第四期日期取自日本工作假期協會整理，遞交前以總領事館公布為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.hk.emb-japan.go.jp/files/100442132.pdf\" target=\"_blank\" rel=\"noopener\">日本駐香港總領事館：2027 年工作假期簽證指南</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hk.emb-japan.go.jp/files/100442132.pdf"
+    }
+   },
+   {
+    "group": "jp",
+    "tab": "jp",
+    "id": "j-tw",
+    "region": "日本",
+    "title": "台灣期數",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣申請日本 <i>Taiwan</i></span><span class=\"ap-v ok\">四月開</span></p><p class=\"ap-en\">Two rounds a year</p><div class=\"ap-tags\"><span>10,000 名</span><span>四月十月</span><span>本人遞件</span></div><div class=\"ap-g\"><b>時程</b><dl><dt>上半年</dt><dd class=\"ap-fee\">約 4 月下旬受理</dd><dt>下半年</dt><dd>約 10 月下旬受理</dd><dt>地點</dt><dd>台北或高雄，本人親送</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2026 年十月那期已結束，下一期約 2027 年四月，日期以公告為準。</p>",
+    "more": "<p>申請時須居住在台灣、18 至 30 歲，持載有身分證字號的有效護照。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113471\" target=\"_blank\" rel=\"noopener\">外交部青年度假打工：日本</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113471"
+    }
+   },
+   {
+    "group": "jp",
+    "tab": "jp",
+    "id": "j-wage",
+    "region": "日本",
+    "title": "各地時薪",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日本最低時薪 <i>Minimum wage</i></span><span class=\"ap-v ok\">按地區</span></p><p class=\"ap-en\">2026 edition</p><div class=\"ap-tags\"><span>十月起</span><span>地區不同</span><span>派遣較高</span></div><div class=\"ap-g\"><b>時薪</b><dl><dt>東京</dt><dd class=\"ap-fee\">¥1,280</dd><dt>大阪</dt><dd class=\"ap-fee\">¥1,231</dd><dt>北海道</dt><dd class=\"ap-fee\">¥1,131</dd><dt>全國平均</dt><dd>¥1,177</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>東京時薪高，房租也高。包吃住的度假村反而存得到錢。</p>",
+    "more": "<p>2026 年度最低工資，東京、大阪、北海道自 2026 年 10 月 1 日起生效。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://taxlabor.com/minimum-wage-japan/\" target=\"_blank\" rel=\"noopener\">第三方：日本 2026 年度最低工資一覽（日文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://taxlabor.com/minimum-wage-japan/"
+    }
+   },
+   {
+    "group": "kr",
+    "tab": "kr",
+    "id": "k-tw",
+    "region": "韓國",
+    "title": "台灣申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣申請韓國 <i>Taiwan, H-1</i></span><span class=\"ap-v tbd\">名額少</span></p><p class=\"ap-en\">Documents</p><div class=\"ap-tags\"><span>800 名</span><span>18–34 歲</span><span>計畫書</span></div><div class=\"ap-g\"><b>要備</b><dl><dt>存款</dt><dd class=\"ap-fee\">US$3,000 以上，本人名義</dd><dt>文件</dt><dd>戶籍謄本、學歷、計畫書</dd><dt>工時</dt><dd class=\"ap-no\">一年 1,300 小時內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2027 年須知還要看代表部公告，先把存款證明和計畫書備好。</p>",
+    "more": "<p>2026 年按順序受理，額滿為止。計畫書可用中文、韓文或英文。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1\" target=\"_blank\" rel=\"noopener\">駐台北韓國代表部：2026 年打工渡假簽證須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1"
+    }
+   },
+   {
+    "group": "kr",
+    "tab": "kr",
+    "id": "k-hk",
+    "region": "韓國",
+    "title": "香港申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港申請韓國 <i>Hong Kong, H-1</i></span><span class=\"ap-v ok\">名額較夠</span></p><p class=\"ap-en\">Rules</p><div class=\"ap-tags\"><span>1,000 名</span><span>18–30 歲</span><span>半年換工</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>存款</dt><dd class=\"ap-fee\">HK$25,000</dd><dt>同一雇主</dt><dd class=\"ap-no\">最多 6 個月</dd><dt>讀書</dt><dd>短期課程不超過 6 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一份工最多做半年，找工作時先跟老闆講清楚。</p>",
+    "more": "<p>香港與韓國的安排自 2011 年起生效，每年雙方各 1,000 個名額，逗留最長十二個月。每週最多工作 25 小時。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.whs.gov.hk/tc/partners.php?location=korea\" target=\"_blank\" rel=\"noopener\">香港工作假期計劃：韓國</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.whs.gov.hk/tc/partners.php?location=korea"
+    }
+   },
+   {
+    "group": "kr",
+    "tab": "kr",
+    "id": "k-no",
+    "region": "韓國",
+    "title": "不能做的",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓國禁止的工作 <i>Restricted jobs</i></span><span class=\"ap-v no\">教語言不行</span></p><p class=\"ap-en\">Not allowed on H-1</p><div class=\"ap-tags\"><span>教語言</span><span>專業職</span><span>娛樂場所</span></div><div class=\"ap-g\"><b>不能做</b><dl><dt>教學</dt><dd class=\"ap-no\">語言老師、補習、家教</dd><dt>專業</dt><dd class=\"ap-no\">醫師、教師、運動員、演員等</dd><dt>娛樂</dt><dd class=\"ap-no\">酒店陪侍等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會中文、英文就去補習班教書，用這張簽證是違規的。</p>",
+    "more": "<p>打工度假簽證可從事短期臨時性工作，部分專業職業除外。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://whic.mofa.go.kr/upload/temp/kr_workingholiday_taiwanese.pdf\" target=\"_blank\" rel=\"noopener\">韓國外交部打工度假中心：台灣青年手冊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://whic.mofa.go.kr/upload/temp/kr_workingholiday_taiwanese.pdf"
+    }
+   },
+   {
+    "group": "kr",
+    "tab": "kr",
+    "id": "k-arc",
+    "region": "韓國",
+    "title": "登錄證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">外國人登錄證 <i>Residence card</i></span><span class=\"ap-v ok\">90 天內</span></p><p class=\"ap-en\">After arrival</p><div class=\"ap-tags\"><span>出入境事務所</span><span>搬家要報</span><span>開戶會用</span></div><div class=\"ap-g\"><b>時限</b><dl><dt>登錄</dt><dd class=\"ap-fee\">入境後 90 天內辦好</dd><dt>搬家</dt><dd>14 天內申報</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>租房、辦手機、開戶都會用到，到了就先預約。</p>",
+    "more": "<p>停留超過 90 天須向停留地出入國管理事務所申請外國人登錄證；變更地址須於 14 天內申報。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1\" target=\"_blank\" rel=\"noopener\">駐台北韓國代表部：2026 年打工渡假簽證須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1"
+    }
+   },
+   {
+    "group": "kr",
+    "tab": "kr",
+    "id": "k-wage",
+    "region": "韓國",
+    "title": "韓國時薪",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓國最低時薪 <i>Minimum wage</i></span><span class=\"ap-v ok\">全國一樣</span></p><p class=\"ap-en\">2027 rate</p><div class=\"ap-tags\"><span>一月調整</span><span>全國統一</span><span>不分地區</span></div><div class=\"ap-g\"><b>時薪</b><dl><dt>2027 年</dt><dd class=\"ap-fee\">₩10,700</dd><dt>2026 年</dt><dd>₩10,320</dd><dt>每週 25 小時</dt><dd class=\"ap-tbd\">每月約 ₩116 萬（估算）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>去首爾以外的城市，時薪一樣，房租低一截。</p>",
+    "more": "<p>韓國最低工資全國統一，2027 年 1 月 1 日起每小時 10,700 韓元。月收入按 25 小時乘 52 週除以 12 估算，稅前。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.klick-korea.com/ja/tools/minimum-wage-calculator\" target=\"_blank\" rel=\"noopener\">第三方：韓國最低工資（日文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.klick-korea.com/ja/tools/minimum-wage-calculator"
+    }
+   },
+   {
+    "group": "kr",
+    "tab": "kr",
+    "id": "k-stay",
+    "region": "韓國",
+    "title": "想留下來",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假後留下 <i>Staying on</i></span><span class=\"ap-v tbd\">有路可轉</span></p><p class=\"ap-en\">H-1 to E-7</p><div class=\"ap-tags\"><span>E-7 工簽</span><span>學歷經驗</span><span>薪資門檻</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>台灣</dt><dd class=\"ap-yes\">找到公司可在韓國境內轉 E-7</dd><dt>條件</dt><dd>學士加一年相關經驗等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只想體驗一年不用管；想留下來的，出發前先看工簽條件。</p>",
+    "more": "<p>轉工作簽證的職種、學歷經驗和年薪門檻見韓國工簽專頁。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-work-visa/"
+    }
+   },
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "p-jp",
+    "region": "日韓",
+    "title": "選日本",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">適合先去日本 <i>Choose Japan</i></span><span class=\"ap-v ok\">想打平開銷</span></p><p class=\"ap-en\">Better fit</p><div class=\"ap-tags\"><span>想多打工</span><span>想去鄉下</span><span>快滿 30 歲</span></div><div class=\"ap-g\"><b>適合</b><dl><dt>錢不多</dt><dd class=\"ap-yes\">工時彈性，包住宿職缺多</dd><dt>不愛大城市</dt><dd class=\"ap-yes\">雪場、溫泉、農場都有工作</dd><dt>將滿 31 歲</dt><dd class=\"ap-fee\">日本先截止，先申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只想體驗一年、手頭不寬裕，日本比較穩。</p>"
+   },
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "p-kr",
+    "region": "日韓",
+    "title": "選韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">適合去韓國 <i>Choose Korea</i></span><span class=\"ap-v tbd\">多帶存款</span></p><p class=\"ap-en\">Better fit</p><div class=\"ap-tags\"><span>喜歡韓流</span><span>會一點韓文</span><span>存款較足</span></div><div class=\"ap-g\"><b>適合</b><dl><dt>有存款</dt><dd class=\"ap-fee\">收入有上限，靠積蓄補</dd><dt>目標明確</dt><dd class=\"ap-yes\">學韓文、追演出、認識朋友</dd><dt>要留意</dt><dd class=\"ap-no\">餐飲零售多數要會韓文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓國當長途旅行去，不要指望打工養活自己。</p>"
+   },
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "p-both",
+    "region": "日韓",
+    "title": "兩國都去",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先後怎麼排 <i>Doing both</i></span><span class=\"ap-v ok\">先日後韓</span></p><p class=\"ap-en\">Order by age</p><div class=\"ap-tags\"><span>分兩年</span><span>先看年齡</span><span>存款重算</span></div><div class=\"ap-g\"><b>排法</b><dl><dt>台灣護照</dt><dd class=\"ap-yes\">30 歲前去日本，34 歲前去韓國</dd><dt>香港護照</dt><dd class=\"ap-no\">兩國都要 30 歲前申請</dd><dt>都一樣</dt><dd>每國各自申請、各自備存款</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>年齡是硬門檻，先申請快到期的那一個。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-free",
+    "region": "OTC",
+    "title": "資格評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What we check</p><div class=\"ap-tags\"><span>護照</span><span>年齡</span><span>存款</span></div><div class=\"ap-g\"><b>看什麼</b><dl><dt>資格</dt><dd>護照、年齡、去過沒有</dd><dt>安排</dt><dd class=\"ap-yes\">哪一期申請、先去哪一國</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>告訴我們護照、年齡和想出發的月份就可以。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-doc",
+    "region": "OTC",
+    "title": "文件準備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Preparation</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Plan, résumé, interview</p><div class=\"ap-tags\"><span>計劃書</span><span>日韓文履歷</span><span>模擬面試</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>簽證文件</dt><dd class=\"ap-yes\">理由書、計劃書修改</dd><dt>求職</dt><dd class=\"ap-yes\">履歷、自我介紹、模擬面試</dd><dt>遞件</dt><dd>按規定由本人遞交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不保證簽證核發或錄取工作。</p>",
+    "more": "<p>先免費評估，再按範圍書面報價，確認後才開始。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>申請日期、名額和文件以日本台灣交流協會、日本駐香港總領事館、駐台北韓國代表部及韓國駐香港總領事館最新公布為準。核對：2026-12-23。</p>"
+ }
+}

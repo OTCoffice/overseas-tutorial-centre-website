@@ -3,18 +3,18 @@
  "file": "zh/services/korea-work-visa/index.html",
  "slug": "korea-work-visa",
  "titleZh": "韓國工簽｜打工度假 H-1 轉 E-7、D-10 求職簽、E-7 學歷經驗與 2026 薪資門檻｜海外督導 OTC",
- "summaryZh": "沒有韓國學歷怎樣拿 E-7：臺灣 H-1 可在韓國境內轉 E-7、學士＋一年經驗、2026 年薪 3,112 萬韓元門檻、D-10 點數制及不能先用免簽上班。",
+ "summaryZh": "沒有韓國學歷怎樣拿 E-7：英文系等文科能走哪些職種、學士＋一年經驗、2026 年薪 3,112 萬韓元門檻、臺灣 H-1 境內轉 E-7、D-10 點數制。",
  "shareImageZh": "/assets/social/korea-work-visa-share-20261218.png",
  "socialImageVersion": "v=20261218-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "韓國工簽",
- "checked": "2026-12-18",
+ "checked": "2026-12-23",
  "directory": {
   "title": "路線與條件",
   "subtitle": "打工度假轉工作簽、E-7 條件、H-1 規定與 D-10 求職簽；每張卡附來源及中文摘要，第三方資料已註明。",
-  "searchPlaceholder": "E-7、H-1、D-10",
+  "searchPlaceholder": "E-7、英文系、D-10",
   "tipLabel": "先講結論",
   "tip": "臺灣人持 H-1 拿到 E-7 錄取，可在韓國境內申請變更，不用先回臺辦 D-10；但 E-7 批准前不能用免簽或觀光身分上班。",
   "groupTitle": "全部項目",
@@ -26,6 +26,10 @@
    {
     "id": "e7",
     "label": "E-7條件"
+   },
+   {
+    "id": "job",
+    "label": "文科職種"
    },
    {
     "id": "whv",
@@ -56,6 +60,13 @@
     "anchor": "sec-e7"
    },
    {
+    "id": "job",
+    "label": "文科職種",
+    "desc": "英文系、外語系能走的六類職務與語言要求",
+    "heroNote": "翻譯、業務、客服",
+    "anchor": "sec-job"
+   },
+   {
     "id": "whv",
     "label": "打工度假",
     "desc": "工時、禁止職業、停留、邊打工邊投",
@@ -77,7 +88,7 @@
     "anchor": "sec-svc"
    }
   ],
-  "footer": "<p>部分資料來自韓國行政士及專業網站（已註明第三方），以韓國法務部出入境外國人政策本部及 HiKorea 最新公布為準。核對：2026-12-18。OTC 只做前期準備，不擔任法律代理。</p>",
+  "footer": "<p>部分資料來自韓國行政士及專業網站（已註明第三方），以韓國法務部出入境外國人政策本部及 HiKorea 最新公布為準。核對：2026-12-23。OTC 只做前期準備，不擔任法律代理。</p>",
   "cards": [
    {
     "group": "route",
@@ -198,11 +209,95 @@
     "region": "韓國",
     "title": "指定職種",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">E-7 <i>Designated occupations</i></span><span class=\"ap-v tbd\">要對口</span></p><p class=\"ap-en\">Designated occupation codes</p><div class=\"ap-tags\"><span>約 87 個職種</span><span>公司資格</span><span>外籍比例</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>職種</dt><dd class=\"ap-tbd\">須屬 E-7 指定職種代碼</dd><dt>比例</dt><dd>外籍員工一般不超過本國員工 20%</dd><dt>對口</dt><dd>學歷或經驗要跟職務相關</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問公司這個職位對應哪個 E-7 職種代碼。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">E-7 <i>Designated occupations</i></span><span class=\"ap-v tbd\">要對口</span></p><p class=\"ap-en\">Designated occupation codes</p><div class=\"ap-tags\"><span>約 94 個職種</span><span>公司資格</span><span>外籍比例</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>職種</dt><dd class=\"ap-tbd\">須屬 E-7 指定職種代碼</dd><dt>比例</dt><dd>外籍員工一般不超過本國員工 20%</dd><dt>對口</dt><dd>學歷或經驗要跟職務相關</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問公司這個職位對應哪個 E-7 職種代碼。</p>",
     "more": "<h4>說明</h4><p>E-7 只限法務部指定職種；公司外籍僱用一般以本國員工 20% 為限。</p><p class=\"cd-source\">第三方專業資料的中文整理（未在官網原文核實），核對：2026-12-18。</p><ul><li><a href=\"https://www.jobploy.kr/en/content/STO0000000158\" target=\"_blank\" rel=\"noopener\">E-7 職種與比例說明</a></li></ul>",
     "primary": {
      "label": "官方說明",
      "href": "https://www.jobploy.kr/en/content/STO0000000158"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-eng",
+    "region": "韓國",
+    "title": "英文系",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣英文系 <i>English majors</i></span><span class=\"ap-v tbd\">看職務</span></p><p class=\"ap-en\">Overseas English degree</p><div class=\"ap-tags\"><span>學士</span><span>一年經驗</span><span>職務對口</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>學歷</dt><dd class=\"ap-yes\">台灣學士可以用</dd><dt>經驗</dt><dd class=\"ap-yes\">畢業後一年以上相關工作</dd><dt>應屆</dt><dd class=\"ap-no\">沒有經驗通常不夠</dd><dt>例外</dt><dd class=\"ap-tbd\">QS 前 500 或泰晤士前 200 名校學士，可免一年經驗</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文系不是不能辦，要看職務寫什麼。先找跟語言、外國客戶有關的職缺，再談簽證。</p>",
+    "more": "<p>E-7-1 一般條件三選一：相關碩士；相關學士加一年以上相關經驗；相關工作五年以上。經驗只算取得學位之後的。名校學士缺一年經驗時，仍須認定有僱用必要才可能放行。主修是否對口由出入境審查，沒有官方名單說英文系一定行或一定不行。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.visaskorea.com/e7-%EB%B9%84%EC%9E%90-%EC%8B%A0%EC%B2%AD-%EA%B0%80%EC%9D%B4%EB%93%9C-2026/\" target=\"_blank\" rel=\"noopener\">第三方：E-7 申請指南 2026（韓文）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.visaskorea.com/e7-%EB%B9%84%EC%9E%90-%EC%8B%A0%EC%B2%AD-%EA%B0%80%EC%9D%B4%EB%93%9C-2026/"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-tr",
+    "region": "韓國",
+    "title": "翻譯口譯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2814 <i>Translator / interpreter</i></span><span class=\"ap-v tbd\">韓文要高</span></p><p class=\"ap-en\">E-7-1</p><div class=\"ap-tags\"><span>TOPIK 6 級</span><span>一年經驗</span><span>限外籍比例</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷</dt><dd>碩士，或學士加一年經驗</dd><dt>語言</dt><dd class=\"ap-fee\">韓文 TOPIK 6 級或社會統合課程 5 級</dd><dt>公司</dt><dd>本國員工 5 人配 1 名外籍</dd><dt>公司太小</dt><dd class=\"ap-no\">不足 5 人且做內銷的，不能請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>語言背景最對口，但韓文要求也最高。TOPIK 還沒到 6 級，先看別的職務。</p>",
+    "more": "<p>翻譯口譯的條件：碩士以上，或學士加一年以上經驗，並能流利使用母語以外的外語或韓語。韓語能力以 TOPIK 6 級或社會統合課程 5 級以上等方式確認。國民僱用保護審查的比例來自第三方職種整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf\" target=\"_blank\" rel=\"noopener\">韓國法務部《簽證發給指南》2026 年 1 月版（韓文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-sale",
+    "region": "韓國",
+    "title": "海外業務",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2742 <i>Overseas sales</i></span><span class=\"ap-v ok\">較多人走</span></p><p class=\"ap-en\">E-7-1</p><div class=\"ap-tags\"><span>中文市場</span><span>一般條件</span><span>限外籍比例</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷經驗</dt><dd class=\"ap-yes\">按一般條件：學士加一年經驗</dd><dt>工作</dt><dd>開發客戶、出口洽談、展會</dd><dt>公司</dt><dd class=\"ap-tbd\">看營業額、出口實績和本國員工人數</dd><dt>網路賣家</dt><dd class=\"ap-no\">另要 TOPIK 3 級，公司前一年出口 50 億韓元以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做中華圈市場、英文也用得上，文科生可以先從這類職缺投起。</p>",
+    "more": "<p>海外業務員適用一般學歷經驗條件。線上海外銷售員另有規定：韓國專科以上，或海外學士加一年相關經驗，或碩士；TOPIK 3 級以上；公司須為貿易業，前一年出口實績 50 億韓元以上。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf\" target=\"_blank\" rel=\"noopener\">韓國法務部《簽證發給指南》2026 年 1 月版（韓文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-pr",
+    "region": "韓國",
+    "title": "廣告公關",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2733 <i>Advertising & PR</i></span><span class=\"ap-v ok\">一般條件</span></p><p class=\"ap-en\">E-7-1</p><div class=\"ap-tags\"><span>行銷</span><span>社群</span><span>內容</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷經驗</dt><dd class=\"ap-yes\">按一般條件</dd><dt>另外要求</dt><dd>指南沒有另列</dd><dt>要證明</dt><dd class=\"ap-tbd\">做過的行銷、社群、內容成果</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有一年行銷或社群工作的，把作品和數據整理好，比只寫英文系有用。</p>",
+    "more": "<p>廣告及公關專家、商品企劃專家適用一般條件，指南未另列特別要求。職務內容要和代碼一致：職稱叫行銷，實際在開發海外客戶的，應看海外業務。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf\" target=\"_blank\" rel=\"noopener\">韓國法務部《簽證發給指南》2026 年 1 月版（韓文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-cs",
+    "region": "韓國",
+    "title": "客服事務",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">3991 <i>Customer service</i></span><span class=\"ap-v tbd\">門檻不同</span></p><p class=\"ap-en\">E-7-2</p><div class=\"ap-tags\"><span>TOPIK 2 級</span><span>多益 730</span><span>限外籍比例</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷</dt><dd>海外學士加一年相關經驗，或碩士</dd><dt>語言</dt><dd class=\"ap-yes\">TOPIK 2 級，或多益 730，三選一</dd><dt>年薪</dt><dd class=\"ap-fee\">2,589 萬韓元以上（2026）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓文還在學、英文好的人可以看。注意這類是 E-7-2，和 E-7-1 規定不同。</p>",
+    "more": "<p>客服事務員須為韓國專科以上，或海外學士加一年以上相關經驗，或碩士；並具備 TOPIK 2 級、社會統合課程 2 級或多益 730 以上其中一項。有主管部門推薦書的，可免學歷經驗。一般電話推銷不在範圍內。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf\" target=\"_blank\" rel=\"noopener\">韓國法務部《簽證發給指南》2026 年 1 月版（韓文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-hotel",
+    "region": "韓國",
+    "title": "飯店櫃檯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">3922 <i>Hotel reception</i></span><span class=\"ap-v tbd\">要推薦書</span></p><p class=\"ap-en\">E-7-2</p><div class=\"ap-tags\"><span>觀光部推薦</span><span>一般條件</span><span>限外籍比例</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷經驗</dt><dd>按一般條件：學士加一年經驗</dd><dt>只有年資</dt><dd class=\"ap-no\">做滿五年但沒有學位，不收</dd><dt>文件</dt><dd class=\"ap-fee\">文化體育觀光部的僱用推薦書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>飯店要先幫你拿到推薦書，面試時直接問有沒有辦過。</p>",
+    "more": "<p>飯店接待事務員適用一般條件，但限制只憑經驗申請。推薦書由文化體育觀光部發出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf\" target=\"_blank\" rel=\"noopener\">韓國法務部《簽證發給指南》2026 年 1 月版（韓文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cnfgc.or.kr/common/static/pdf/visa/visaIssuanceGuide.pdf"
     }
    },
    {
