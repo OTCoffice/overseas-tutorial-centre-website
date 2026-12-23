@@ -2529,6 +2529,8 @@
    "在職 DBA 學費對比"
   ]
  },
+ {"route": "/zh/subject-planning/mainland-masters-hk-mo-tw/", "slug": "mainland-masters-hk-mo-tw", "head": "內地讀研", "en": "Mainland Master's for HK, Macau, Taiwan", "items": ["清華北大免統考", "港澳台身份・材料", "統考日期・分數線"]},
+ {"route": "/zh/subject-planning/guangzhou-international-high-schools/", "slug": "guangzhou-international-high-schools", "head": "廣州國高", "en": "Guangzhou International High Schools", "items": ["公辦・民辦・外籍", "學費・課程・考試", "新僑怎麼看"]},
  {"route": "/zh/subject-planning/ecology-masters/", "slug": "ecology-masters", "head": "生態碩士", "en": "Ecology Masters Abroad", "items": ["29 個生態與保育碩士", "德國・新西蘭・澳洲", "學費・德語・雅思・截止"]},
  {
   "route": "/zh/subject-planning/uk-cancer-masters/",
@@ -3332,7 +3334,7 @@
  {"route":"/zh/services/japan-language-school/","slug":"japan-language-school","head":"日本語言學校","en":"Japanese Language Schools","items":["認可語校最長 2 年","4 月、10 月入學","一年學費約 80–100 萬日圓"]},
   {"route": "/zh/services/japan-senmon/", "slug": "japan-senmon", "head": "日本專門學校", "en": "Japanese Vocational Colleges", "items": ["日語 N2 或語校一年", "七類 27 所學校", "東京・大阪・福岡"]},
  {"route":"/zh/services/spain-language-school/","slug":"spain-language-school","head":"西班牙語校","en":"Spain Language Schools","items":["長期學生簽證","每週約 20 小時","語言課延期一次"]},
- {"route":"/zh/services/thailand-language-school/","slug":"thailand-language-school","head":"曼谷英語語校","en":"Bangkok Language Schools","items":["學生簽證 90 天一續","語校最長一年","大學一年一延"]},
+ {"route":"/zh/services/thailand-language-school/","slug":"thailand-language-school","head":"泰國語校","en":"English in Chiang Mai and Bangkok","items":["清邁一個月短期班","學費・學生簽證","免簽 30 天"]},
  {"route":"/zh/services/japan-working-holiday/","slug":"japan-working-holiday","head":"日本打工度假","en":"Japan Working Holiday","items":["台灣 18–30 歲","每年一萬名額","兩人同行工作"]},
  {"route":"/zh/services/ireland-top-up/","slug":"ireland-top-up","head":"愛爾蘭專升本","en":"Ireland Top-up","items":["一年加讀榮譽學士","公立理大 €12,500 起","畢業求職 12 個月"]},
  {"route":"/zh/services/korea-musical-theatre/","slug":"korea-musical-theatre","head":"韓國音樂劇","en":"Korea Musical Theatre","items":["重讀本科・插班・碩士","韓藝綜・西京・首爾藝大","韓語門檻與實技準備"]},

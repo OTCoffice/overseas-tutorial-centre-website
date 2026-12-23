@@ -35,7 +35,7 @@
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "feeScope": "美國本科申請代辦費按院校計：QS 世界前 100 院校價格另議，其餘每所 £115。經核實適用免費合作安排的院校及課程免代辦費。學校申請費及第三方費用另計。",
   "thirdPartyCosts": "學校申請費、標化送分費、英語考試費、成績單認證等按實際收取。",
   "outcomes": "錄取由各大學決定，OTC 不保證錄取。",
@@ -158,6 +158,34 @@
       "<p class=\"ap-top\"><span class=\"ap-uni\">一五二零 <i>Is 1510–1520 enough</i></span><span class=\"ap-v ok\">大多夠用</span></p><p class=\"ap-en\">730 + 780/790</p><div class=\"ap-tags\"><span>數學強</span><span>閱讀略低</span><span>中間段</span></div><div class=\"ap-g\"><b>對照</b><dl><dt>多數前三十</dt><dd class=ap-yes>落在中間 50% 內</dd><dt>麻省理工／約翰霍普金斯</dt><dd class=ap-tbd>略低於中間段</dd><dt>建議</dt><dd class=ap-tbd>還有考期就衝 1540</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>1510–1520 對大多數前三十是夠的；理工頂校想穩一點，再考一次衝閱讀。</p>",
       {
         "chips": []
+      }
+    ],
+    [
+      "路線總覽",
+      "電機怎麼選",
+      "台灣",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">頂大電機或赴美 <i>Taiwan or US</i></span><span class=\"ap-v tbd\">看去留</span></p><p class=\"ap-en\">NTU-tier EE or ASU EE</p><div class=\"ap-tags\"><span>想留美先赴美</span><span>想回台先留台</span><span>研究所再出去</span></div><div class=\"ap-g\"><b>先問自己</b><dl><dt>一定想在美國工作</dt><dd class=ap-yes>本科就去，實習機會早兩年</dd><dt>多半會回台灣</dt><dd class=ap-yes>頂大本科＋美國碩士，花費少一大截</dd><dt>還沒想清楚</dt><dd class=ap-tbd>兩邊都申請，放榜再比獎學金</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>最後要回台灣的，頂大電機在科技業更吃香；想留美才值得本科就出去。</p>",
+      {
+        "chips": [],
+        "more": "<p>美國理工科畢業生在 12 個月實習工作許可外，可再申請 24 個月延期，共 36 個月；本科和碩士各可用一次。後續工作簽證仍要抽籤。這是 OTC 的一般建議，不代表任何公司的錄用標準。</p><p class=\"cd-src\">來源：美國國土安全部規定、OTC 整理。核對日期 2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://studyinthestates.dhs.gov/stem-opt-hub"
+        }
+      }
+    ],
+    [
+      "路線總覽",
+      "亞利桑那州立",
+      "美國",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">亞利桑那州立大學 <i>Arizona State University</i></span><span class=\"ap-v ok\">電機強項</span></p><p class=\"ap-en\">Electrical Engineering, Fulton Schools</p><div class=\"ap-tags\"><span>本科電機第 23</span><span>公立第 12</span><span>近晶片廠</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=ap-fee>US$39,062 起／年（2026–27）</dd><dt>一年總花費</dt><dd class=ap-fee>約 US$69,906，含食宿保險</dd><dt>雇主</dt><dd class=ap-yes>英特爾、台積電、微芯、德州儀器</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學校就在晶片廠旁邊，實習方便；四年總花費約 28 萬美元，要先算好。</p>",
+      {
+        "chips": [],
+        "more": "<p>2026 年美國新聞本科電機工程排名第 23、公立大學第 12；工學院本科排名第 32。學費及總花費為 2026–27 國際本科生標準，工程課程另有附加費。雇主名單為工學院公布的機械航太類雇主，電機崗位以學校當年資料為準。</p><p class=\"cd-src\">來源：亞利桑那州立大學工學院排名頁；費用為第三方整理。核對日期 2026-12-23。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://engineering.asu.edu/rankings/"
+        }
       }
     ],
     [

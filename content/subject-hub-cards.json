@@ -131,6 +131,36 @@
    "id": "social"
   },
   {
+   "tab": "人文社科",
+   "group": "hum",
+   "title": "內地讀研",
+   "region": "港澳台生",
+   "desc": "港澳台學生讀內地碩士：清華、北大免統考，其他學校 4 月統考；身份、材料、分數線。",
+   "chips": [
+    "清北免統考",
+    "1 月截止"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/mainland-masters-hk-mo-tw/"
+   }
+  },
+  {
+   "tab": "人文社科",
+   "group": "hum",
+   "title": "廣州國高",
+   "region": "國際高中",
+   "desc": "廣州 26 所國際高中：學費、課程、招生對象、考試時間，公辦、民辦、外籍分開看。",
+   "chips": [
+    "26 所學校",
+    "學費對照"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/guangzhou-international-high-schools/"
+   }
+  },
+  {
    "tab": "商科法學",
    "group": "biz",
    "title": "會計金融",

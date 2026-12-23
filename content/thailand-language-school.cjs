@@ -6,11 +6,11 @@ module.exports = () => {
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
       html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['簽證規則', '推薦語校', '少跑一趟', '費用預算', '服務費用'].map(t => ({ id: t, label: t }));
+  const tabs = ['清邁語校', '推薦語校', '簽證規則', '少跑一趟', '費用預算', '服務費用'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '泰國語校', subtitle: '學生簽證、推薦語校、少續簽的大學路線。',
+    title: '泰國語校', subtitle: '清邁、曼谷英語語校，學生簽證，少續簽的大學路線。',
     searchPlaceholder: '搜尋 延期、語校、大學', groupTitle: '泰國語校',
     tabs, tipLabel: '先說清楚', tip: '學費以各校官網為準；簽證規則以泰國移民局為準。',
     cards

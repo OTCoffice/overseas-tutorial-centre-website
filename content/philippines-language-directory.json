@@ -292,6 +292,42 @@
       {
         "tab": "cebu",
         "group": "cebu",
+        "id": "ph-ibreeze",
+        "region": "宿霧市區",
+        "title": "I.BREEZE",
+        "chips": [
+          "市中心",
+          "商業英文",
+          "半斯巴達"
+        ],
+        "desc": "<p><b>I.BREEZE International Language Center</b>｜宿霧市中心雙校區，近 SM、Ayala 購物中心；商業英文練書信、簡報、會談。</p><div class=\"ap-g\"><b>4 週參考價</b><dl><dt>學費＋食宿</dt><dd class=\"ap-fee\">US$1,490 起</dd><dt>說明</dt><dd>另付註冊費 US$150；商業英文較貴</dd></dl></div>",
+        "primary": {
+          "label": "費用說明",
+          "href": "https://goesl.com.tw/cebuibreeze/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>商業英文每天 4 堂一對一、2 堂團體課，另有選修，內容有商務書信、簡報、聽力、閱讀、會談。</li><li>商業英文須滿 18 歲，並要求約多益 351 分、雅思 3.0 或校內 A2 程度；達不到會轉一般課程。</li><li>2027 年 6 月 27 日至 8 月 14 日旺季每週加 US$40。</li></ul><p><small>來源：忠欣遊學、多比客、仁育遊學整理。核對：2026-12-23。價格為台灣代理商公開整理，不含註冊費、SSP 及當地雜費，以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
+        "id": "ph-bcebu",
+        "region": "宿霧 麥克坦",
+        "title": "B’CEBU",
+        "chips": [
+          "新校園",
+          "泳池健身房",
+          "商業英文"
+        ],
+        "desc": "<p><b>B’CEBU</b>｜碧瑤 API BECI 集團 2023 年開的宿霧校區，在麥克坦島，住宿、上課、泳池、健身房都在校內。</p><div class=\"ap-g\"><b>4 週參考價</b><dl><dt>學費＋食宿</dt><dd class=\"ap-fee\">US$1,500 起</dd><dt>說明</dt><dd>2027/2/15 起學費＋住宿 9 折（代理商公布）</dd></dl></div>",
+        "primary": {
+          "label": "費用說明",
+          "href": "https://goesl.com.tw/cebubcebu/"
+        },
+        "more": "<p><strong>中文摘要</strong></p><ul><li>每天 2 至 10 堂，每堂 45 分鐘；課程有一般英語、斯巴達、商用英語、雅思、多益。</li><li>斯巴達課程晚間必修，平日不能外出；其他課程的選修自由參加。</li><li>2027 年 7 月 4 日至 8 月 28 日暑假旺季加價，最少報 4 週。</li></ul><p><small>來源：忠欣遊學、2027 宿霧優惠整理。核對：2026-12-23。價格為台灣代理商公開整理，不含註冊費、SSP 及當地雜費，以校方當期報價為準。</small></p>"
+      },
+      {
+        "tab": "cebu",
+        "group": "cebu",
         "id": "ph-cpils",
         "region": "宿霧市",
         "title": "CPILS",

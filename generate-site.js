@@ -173,6 +173,8 @@ require('./scripts/render-uk-cancer-masters.cjs');
 require('./scripts/render-business-phd.cjs');
 require('./scripts/render-psychology-bachelor.cjs');
 require('./scripts/render-ecology-masters.cjs');
+require('./scripts/render-guangzhou-international-high-schools.cjs');
+require('./scripts/render-mainland-masters-hk-mo-tw.cjs');
 require('./scripts/render-summer-research.cjs');
 require('./scripts/render-operations-research-phd.cjs');
 require('./scripts/render-taiwan-entry-permit.cjs');

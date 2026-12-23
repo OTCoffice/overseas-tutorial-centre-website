@@ -1,0 +1,939 @@
+{
+ "route": "/zh/subject-planning/mainland-masters-hk-mo-tw/",
+ "path": "/zh/subject-planning/mainland-masters-hk-mo-tw/",
+ "file": "zh/subject-planning/mainland-masters-hk-mo-tw/index.html",
+ "slug": "mainland-masters-hk-mo-tw",
+ "checked": "2026-12-23",
+ "count": 17,
+ "titleZh": "內地讀研｜港澳台生申請清華、北大等 17 所內地碩士：身份、材料、統考日期、分數線｜海外督導 OTC",
+ "summaryZh": "港澳台學生讀內地碩士：清華、北大交材料申請，不用統考，2027 年 1 月 8 日中午截止；復旦、上海交大、浙大、中山等 1 月 4–11 日報名、4 月 10 日統考。列 17 張院校卡。",
+ "shareImageZh": "/assets/social/mainland-masters-hk-mo-tw-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "內地讀研",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "17 張院校卡，適用香港、澳門、台灣學生。右上角為 QS 2027 世界大學綜合排名。",
+  "searchPlaceholder": "學校、城市、統考",
+  "tipLabel": "先說結論",
+  "tip": "清華、北大不用統考，但 1 月 8 日中午就截止；趕不上的，1 月 11 日前報統考，4 月 10 日考試。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "rule",
+    "label": "先看規則"
+   },
+   {
+    "id": "direct",
+    "label": "清華北大"
+   },
+   {
+    "id": "exam",
+    "label": "統考院校"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "rule",
+    "label": "先看規則",
+    "desc": "路線、身份、機會、分數線",
+    "heroNote": "",
+    "anchor": "sec-rule"
+   },
+   {
+    "id": "direct",
+    "label": "清華北大",
+    "desc": "交材料申請，不用統考",
+    "heroNote": "",
+    "anchor": "sec-direct"
+   },
+   {
+    "id": "east",
+    "label": "華東院校",
+    "desc": "上海、杭州、南京",
+    "heroNote": "",
+    "anchor": "sec-east"
+   },
+   {
+    "id": "north",
+    "label": "北方院校",
+    "desc": "北京、天津",
+    "heroNote": "",
+    "anchor": "sec-north"
+   },
+   {
+    "id": "south",
+    "label": "華南西南",
+    "desc": "廣州、成都",
+    "heroNote": "",
+    "anchor": "sec-south"
+   },
+   {
+    "id": "spec",
+    "label": "專門院校",
+    "desc": "中醫、醫科、音樂",
+    "heroNote": "",
+    "anchor": "sec-spec"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點",
+    "desc": "時間、考卷、考點、材料",
+    "heroNote": "",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費評估、申請協助、相關專頁",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-two",
+    "region": "先分清楚",
+    "title": "兩條路線",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">清北自己考，其他統考 <i>Two routes</i></span><span class=\"ap-v ok\">先看這張</span></p><p class=\"ap-en\">Apply directly or sit the unified exam</p><div class=\"ap-tags\"><span>清北交材料</span><span>其他學校統考</span><span>不用跟內地生考</span></div><div class=\"ap-g\"><b>怎麼考</b><dl><dt>清華、北大</dt><dd class=\"ap-yes\">交材料，過了再筆試或機試加面試</dd><dt>其他多數學校</dt><dd class=\"ap-tbd\">4 月統考一張卷，過線再複試</dd><dt>內地 12 月考研</dt><dd class=\"ap-yes\">港澳台生不用參加</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>清華、北大截止最早，趕不上還可以走一月報名的統考。</p>",
+    "more": "<h4>說明</h4><p>清華 2027 年對港澳台碩士採用「申請—考核」制；上海交大、浙江大學、中國人民大學、中山大學等走面向港澳台的全國統考。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5\" target=\"_blank\" rel=\"noopener\">清華大學簡章</a></li><li><a href=\"https://yzb.sjtu.edu.cn/post/3854\" target=\"_blank\" rel=\"noopener\">上海交大簡章</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-id",
+    "region": "先分清楚",
+    "title": "身份條件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">證件對了才能報 <i>Eligibility</i></span><span class=\"ap-v tbd\">看證件</span></p><p class=\"ap-en\">Permanent ID plus travel permit</p><div class=\"ap-tags\"><span>港澳永久居民</span><span>台灣居民</span><span>證件兩張</span></div><div class=\"ap-g\"><b>要有的證件</b><dl><dt>港澳</dt><dd class=\"ap-yes\">永久性居民身份證＋回鄉證或居住證</dd><dt>台灣</dt><dd class=\"ap-yes\">在台居住身份證明＋台胞證或居住證</dd><dt>非中國籍通行證</dt><dd class=\"ap-no\">不符合條件</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>拿港澳非中國籍通行證的，不能走這條路，要看國際生。</p>",
+    "more": "<h4>說明</h4><p>清華、北大簡章都寫明，持《港澳居民來往內地通行證（非中國籍）》不符合條件。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5\" target=\"_blank\" rel=\"noopener\">清華大學簡章</a></li><li><a href=\"https://www.mse.pku.edu.cn/info/1013/7654.htm\" target=\"_blank\" rel=\"noopener\">北京大學材料學院簡章</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-odds",
+    "region": "先分清楚",
+    "title": "錄取機會",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">清華沒有公布總錄取率 <i>Odds</i></span><span class=\"ap-v tbd\">看院系</span></p><p class=\"ap-en\">Shortlists are published by department</p><div class=\"ap-tags\"><span>沒有總比例</span><span>院系各自公示</span><span>名額很少</span></div><div class=\"ap-g\"><b>能查到的例子（2026）</b><dl><dt>交叉信息研究院</dt><dd>碩士 2 人入圍，2 人都錄取</dd><dt>工業工程系</dt><dd>碩士 4 人入圍</dd><dt>錄取標準</dt><dd class=\"ap-tbd\">材料、筆試、面試綜合看</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>難在入圍。先把材料做紮實，別被「幾成機會」的說法帶著走。</p>",
+    "more": "<h4>說明</h4><p>各院系分別公示入圍名單和擬錄取名單，學校沒有公布全校報錄比。以上只是兩個院系的公示結果，不能推算其他院系。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://iiis.tsinghua.edu.cn/info/1026/4942.htm\" target=\"_blank\" rel=\"noopener\">交叉信息研究院公示</a></li><li><a href=\"https://www.ie.tsinghua.edu.cn/__local/6/68/F2/ED0652605C1BF555A6499E888D6_10520603_31ADC.pdf\" target=\"_blank\" rel=\"noopener\">工業工程系公示</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-line",
+    "region": "先分清楚",
+    "title": "統考分數",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">滿分 150 分 <i>Exam score lines</i></span><span class=\"ap-v ok\">線不高</span></p><p class=\"ap-en\">2026 published cut-offs</p><div class=\"ap-tags\"><span>滿分 150</span><span>過線再複試</span><span>熱門系更高</span></div><div class=\"ap-g\"><b>2026 年複試線</b><dl><dt>中山大學</dt><dd class=\"ap-yes\">75 分起</dd><dt>中山大學計算機</dt><dd class=\"ap-tbd\">95 分</dd><dt>北京理工大學</dt><dd class=\"ap-yes\">60 分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>過線不等於錄取，後面還有複試，熱門專業要遠高過線。</p>",
+    "more": "<h4>說明</h4><p>分數線為 2026 年各校公布，2027 年要等初試後才公布。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://graduate.sysu.edu.cn/zsw/article/525\" target=\"_blank\" rel=\"noopener\">中山大學</a></li><li><a href=\"https://cse.sysu.edu.cn/article/3519\" target=\"_blank\" rel=\"noopener\">中山大學計算機學院</a></li><li><a href=\"https://grd.bit.edu.cn/zsgz/gatzsgz/tzgg_gat/7b5e89ee939540808a0f400a4217a27c.htm\" target=\"_blank\" rel=\"noopener\">北京理工大學</a></li></ul>"
+   },
+   {
+    "small": true,
+    "group": "direct",
+    "tab": "direct",
+    "id": "g-thu",
+    "region": "",
+    "title": "清華大學",
+    "en": "Tsinghua University",
+    "loc": "北京 Beijing",
+    "badge": "QS 第 14",
+    "prog": "申請—考核，不用統考",
+    "rows": [
+     [
+      "學費",
+      "學碩 0.8 萬／年；多數專碩 1 萬／年"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "托福、雅思、GRE、四六級等任一種"
+     ],
+     [
+      "考核",
+      "材料審查＋筆試或機試＋面試，3–4 月"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 8 日中午 12:00"
+     ]
+    ],
+    "more": "<h4>清華大學 Tsinghua University</h4><p>申請—考核，不用統考</p><ul><li>學費：學碩 0.8 萬／年；多數專碩 1 萬／年</li><li>成績：學士或同等，未列分數線</li><li>英文：托福、雅思、GRE、四六級等任一種</li><li>考核：材料審查＋筆試或機試＋面試，3–4 月</li><li>截止：2027 年 1 月 8 日中午 12:00</li></ul><p>每人只能報一個院系的一個志願；報名費 138 元人民幣。登記、繳費、交材料三步都做完才算報名完成，學校建議至少提前三天完成。</p><p>要兩位副教授以上老師在線寫推薦信；境外學歷須做留學服務中心認證，應屆可入學前補交。</p><p>住宿費 375–850 元／學期；獎助和內地研究生同一套政策。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5\" target=\"_blank\" rel=\"noopener\">2027 年簡章</a></li><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0401/detail/baecc31d-9069-4d1d-aef2-69e3295a9719\" target=\"_blank\" rel=\"noopener\">2027 年學費標準</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%B8%85%E8%8F%AF%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "direct",
+    "tab": "direct",
+    "id": "g-pku",
+    "region": "",
+    "title": "北京大學",
+    "en": "Peking University",
+    "loc": "北京 Beijing",
+    "badge": "QS 第 13",
+    "prog": "申請—考核，不用統考",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等；標準與內地生相同"
+     ],
+     [
+      "英文",
+      "雅思 6；六級 425；四級 500（材料學院）"
+     ],
+     [
+      "考核",
+      "材料審查＋複試，3–4 月"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 8 日中午 12:00（材料學院）"
+     ]
+    ],
+    "more": "<h4>北京大學 Peking University</h4><p>申請—考核，不用統考</p><ul><li>學費：以官網為準</li><li>成績：學士或同等；標準與內地生相同</li><li>英文：雅思 6；六級 425；四級 500（材料學院）</li><li>考核：材料審查＋複試，3–4 月</li><li>截止：2027 年 1 月 8 日中午 12:00（材料學院）</li></ul><p>以上條件取自材料科學與工程學院的 2027 年簡章，其他院系的英文和材料要求要分別看。</p><p>材料學院要約 1,500 字個人陳述、兩封密封推薦信，紙質材料 1 月 12 日前用郵政快遞寄到。每個志願報名費 138 元。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.mse.pku.edu.cn/info/1013/7654.htm\" target=\"_blank\" rel=\"noopener\">材料學院 2027 年簡章</a></li><li><a href=\"https://admission.pku.edu.cn/zsxx/gatzs/index.htm\" target=\"_blank\" rel=\"noopener\">港澳台招生</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%8C%97%E4%BA%AC%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "direct",
+    "tab": "direct",
+    "id": "g-sigs",
+    "region": "",
+    "title": "清華深圳國際研究生院",
+    "en": "Tsinghua SIGS",
+    "loc": "深圳 Shenzhen",
+    "badge": "QS 第 14",
+    "prog": "錄取標準和學位與北京校本部相同",
+    "rows": [
+     [
+      "學費",
+      "深圳金融 9 萬；其他按專業"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "同清華簡章"
+     ],
+     [
+      "考核",
+      "同清華簡章"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 8 日中午 12:00"
+     ]
+    ],
+    "more": "<h4>清華深圳國際研究生院 Tsinghua SIGS</h4><p>錄取標準和學位與北京校本部相同</p><ul><li>學費：深圳金融 9 萬；其他按專業</li><li>成績：學士或同等，未列分數線</li><li>英文：同清華簡章</li><li>考核：同清華簡章</li><li>截止：2027 年 1 月 8 日中午 12:00</li></ul><p>全程在深圳讀，不安排北京宿舍；住宿費 500–1,000 元／學期（2026 級）。離香港近，方便兩邊走。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5\" target=\"_blank\" rel=\"noopener\">2027 年簡章</a></li><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0401/detail/baecc31d-9069-4d1d-aef2-69e3295a9719\" target=\"_blank\" rel=\"noopener\">2027 年學費標準</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%B8%85%E8%8F%AF%E6%B7%B1%E5%9C%B3%E5%9C%8B%E9%9A%9B%E7%A0%94%E7%A9%B6%E7%94%9F%E9%99%A2%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "east",
+    "tab": "exam",
+    "id": "g-fdu",
+    "region": "",
+    "title": "復旦大學",
+    "en": "Fudan University",
+    "loc": "上海 Shanghai",
+    "badge": "QS 第 26",
+    "prog": "2027 年簡章已公布",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>復旦大學 Fudan University</h4><p>2027 年簡章已公布</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://gsao.fudan.edu.cn/\" target=\"_blank\" rel=\"noopener\">復旦大學研究生招生網</a></li><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%BE%A9%E6%97%A6%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "east",
+    "tab": "exam",
+    "id": "g-sjtu",
+    "region": "",
+    "title": "上海交通大學",
+    "en": "Shanghai Jiao Tong University",
+    "loc": "上海 Shanghai",
+    "badge": "QS 第 36",
+    "prog": "統考綜合能力一或二",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>上海交通大學 Shanghai Jiao Tong University</h4><p>統考綜合能力一或二</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://yzb.sjtu.edu.cn/post/3854\" target=\"_blank\" rel=\"noopener\">2027 年簡章</a></li><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E4%B8%8A%E6%B5%B7%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "east",
+    "tab": "exam",
+    "id": "g-zju",
+    "region": "",
+    "title": "浙江大學",
+    "en": "Zhejiang University",
+    "loc": "杭州 Hangzhou",
+    "badge": "QS 第 47",
+    "prog": "複試初定 5 月上中旬",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>浙江大學 Zhejiang University</h4><p>複試初定 5 月上中旬</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"http://www.grs.zju.edu.cn/yjszs/2026/1211/c28498a3237424/page.htm\" target=\"_blank\" rel=\"noopener\">2027 年簡章</a></li><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%B5%99%E6%B1%9F%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "east",
+    "tab": "exam",
+    "id": "g-seu",
+    "region": "",
+    "title": "東南大學",
+    "en": "Southeast University",
+    "loc": "南京 Nanjing",
+    "badge": "QS 第 335",
+    "prog": "2027 年簡章已公布",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>東南大學 Southeast University</h4><p>2027 年簡章已公布</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%9D%B1%E5%8D%97%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "exam",
+    "id": "g-ruc",
+    "region": "",
+    "title": "中國人民大學",
+    "en": "Renmin University of China",
+    "loc": "北京 Beijing",
+    "badge": "QS 第 521",
+    "prog": "碩士分初試和複試",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>中國人民大學 Renmin University of China</h4><p>碩士分初試和複試</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://pgs.ruc.edu.cn/info/1062/3683.htm\" target=\"_blank\" rel=\"noopener\">2027 年簡章</a></li><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E4%B8%AD%E5%9C%8B%E4%BA%BA%E6%B0%91%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "exam",
+    "id": "g-bit",
+    "region": "",
+    "title": "北京理工大學",
+    "en": "Beijing Institute of Technology",
+    "loc": "北京 Beijing",
+    "badge": "QS 第 243",
+    "prog": "2026 年複試線 60 分；2027 年招生待核對",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "2026 年線：60／150"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>北京理工大學 Beijing Institute of Technology</h4><p>2026 年複試線 60 分；2027 年招生待核對</p><ul><li>學費：以官網為準</li><li>成績：2026 年線：60／150</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://grd.bit.edu.cn/zsgz/gatzsgz/tzgg_gat/7b5e89ee939540808a0f400a4217a27c.htm\" target=\"_blank\" rel=\"noopener\">2026 年複試通知</a></li><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%8C%97%E4%BA%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "exam",
+    "id": "g-bjtu",
+    "region": "",
+    "title": "北京交通大學",
+    "en": "Beijing Jiaotong University",
+    "loc": "北京 Beijing",
+    "badge": "QS 第 771–780",
+    "prog": "2027 年簡章已公布",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>北京交通大學 Beijing Jiaotong University</h4><p>2027 年簡章已公布</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%8C%97%E4%BA%AC%E4%BA%A4%E9%80%9A%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "exam",
+    "id": "g-nku",
+    "region": "",
+    "title": "南開大學",
+    "en": "Nankai University",
+    "loc": "天津 Tianjin",
+    "badge": "QS 第 329",
+    "prog": "2027 年簡章已公布",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>南開大學 Nankai University</h4><p>2027 年簡章已公布</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%8D%97%E9%96%8B%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "exam",
+    "id": "g-sysu",
+    "region": "",
+    "title": "中山大學",
+    "en": "Sun Yat-sen University",
+    "loc": "廣州、珠海、深圳",
+    "badge": "QS 第 258",
+    "prog": "離港澳近；78 個招生單位",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "2026 年線：75／150 起"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>中山大學 Sun Yat-sen University</h4><p>離港澳近；78 個招生單位</p><ul><li>學費：以官網為準</li><li>成績：2026 年線：75／150 起</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://graduate.sysu.edu.cn/zsw/article/560\" target=\"_blank\" rel=\"noopener\">2027 年簡章</a></li><li><a href=\"https://graduate.sysu.edu.cn/zsw/article/525\" target=\"_blank\" rel=\"noopener\">2026 年複試安排</a></li><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E4%B8%AD%E5%B1%B1%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "exam",
+    "id": "g-scut",
+    "region": "",
+    "title": "華南理工大學",
+    "en": "South China University of Technology",
+    "loc": "廣州 Guangzhou",
+    "badge": "QS 第 342",
+    "prog": "理工、建築、食品",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>華南理工大學 South China University of Technology</h4><p>理工、建築、食品</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E8%8F%AF%E5%8D%97%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "exam",
+    "id": "g-scu",
+    "region": "",
+    "title": "四川大學",
+    "en": "Sichuan University",
+    "loc": "成都 Chengdu",
+    "badge": "QS 第 300",
+    "prog": "2027 年簡章已公布",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>四川大學 Sichuan University</h4><p>2027 年簡章已公布</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%9B%9B%E5%B7%9D%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "spec",
+    "tab": "exam",
+    "id": "g-bucm",
+    "region": "",
+    "title": "北京中醫藥大學",
+    "en": "Beijing University of Chinese Medicine",
+    "loc": "北京 Beijing",
+    "badge": "",
+    "prog": "中醫、中藥、針灸",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>北京中醫藥大學 Beijing University of Chinese Medicine</h4><p>中醫、中藥、針灸</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%8C%97%E4%BA%AC%E4%B8%AD%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "spec",
+    "tab": "exam",
+    "id": "g-cmu",
+    "region": "",
+    "title": "中國醫科大學",
+    "en": "China Medical University",
+    "loc": "瀋陽 Shenyang",
+    "badge": "",
+    "prog": "醫學類",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>中國醫科大學 China Medical University</h4><p>醫學類</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E4%B8%AD%E5%9C%8B%E9%86%AB%E7%A7%91%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "spec",
+    "tab": "exam",
+    "id": "g-zjcm",
+    "region": "",
+    "title": "浙江音樂學院",
+    "en": "Zhejiang Conservatory of Music",
+    "loc": "杭州 Hangzhou",
+    "badge": "",
+    "prog": "音樂、舞蹈類，專業考核以官網為準",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "學士或同等，未列分數線"
+     ],
+     [
+      "英文",
+      "統考卷內考英語運用"
+     ],
+     [
+      "考核",
+      "4 月 10 日統考，再複試"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日 22:00"
+     ]
+    ],
+    "more": "<h4>浙江音樂學院 Zhejiang Conservatory of Music</h4><p>音樂、舞蹈類，專業考核以官網為準</p><ul><li>學費：以官網為準</li><li>成績：學士或同等，未列分數線</li><li>英文：統考卷內考英語運用</li><li>考核：4 月 10 日統考，再複試</li><li>截止：2027 年 1 月 11 日 22:00</li></ul><p>統考滿分 150 分，選擇題，綜合能力一或二按專業選一張。過學校分數線後參加複試。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-23。以學校當年公告為準。</p><ul><li><a href=\"https://www.gatzs.com.cn\" target=\"_blank\" rel=\"noopener\">港澳台招生信息網</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%B5%99%E6%B1%9F%E9%9F%B3%E6%A8%82%E5%AD%B8%E9%99%A2%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%E7%A2%A9%E5%A3%AB%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-date",
+    "region": "申請要點",
+    "title": "時間安排",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 9 月入學 <i>Timeline</i></span><span class=\"ap-v no\">很急</span></p><p class=\"ap-en\">January deadlines</p><div class=\"ap-tags\"><span>1 月 8 日</span><span>1 月 11 日</span><span>4 月 10 日</span></div><div class=\"ap-g\"><b>按日期排</b><dl><dt>1 月 8 日中午</dt><dd class=\"ap-no\">清華、北大材料學院截止</dd><dt>1 月 4–11 日</dt><dd class=\"ap-no\">統考網上報名，每日 9:00–22:00</dd><dt>1 月 22 日前</dt><dd class=\"ap-tbd\">網上確認、繳費</dd><dt>4 月 10 日上午</dt><dd class=\"ap-tbd\">統考初試</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>清北的推薦信最花時間，今天就要找老師。</p>",
+    "more": "<h4>說明</h4><p>准考證 4 月 1 日至 10 日列印。統考只能報一所學校的一個專業。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5\" target=\"_blank\" rel=\"noopener\">清華大學簡章</a></li><li><a href=\"https://yzb.sjtu.edu.cn/post/3854\" target=\"_blank\" rel=\"noopener\">上海交大簡章</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-paper",
+    "region": "申請要點",
+    "title": "統考內容",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩張卷選一張 <i>Exam papers</i></span><span class=\"ap-v ok\">都是選擇題</span></p><p class=\"ap-en\">Paper I or Paper II</p><div class=\"ap-tags\"><span>滿分 150</span><span>考三小時</span><span>全是選擇題</span></div><div class=\"ap-g\"><b>考什麼</b><dl><dt>綜合能力一</dt><dd>中華文化、英語運用、邏輯推理</dd><dt>綜合能力二</dt><dd>中華文化、英語運用、數學基礎</dd><dt>選哪張</dt><dd class=\"ap-tbd\">按報考專業決定</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工、經管多數考卷二，要把數學撿回來。</p>",
+    "more": "<h4>說明</h4><p>初試為 2027 年 4 月 10 日 8:45–12:00，9:00 開始答題。卷別以報考專業目錄為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"http://www.grs.zju.edu.cn/yjszs/2026/1211/c28498a3237424/page.htm\" target=\"_blank\" rel=\"noopener\">浙江大學簡章</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-site",
+    "region": "申請要點",
+    "title": "考試地點",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">六個報考點 <i>Exam centres</i></span><span class=\"ap-v ok\">港澳可考</span></p><p class=\"ap-en\">Sit the exam near home</p><div class=\"ap-tags\"><span>香港</span><span>澳門</span><span>廣州</span></div><div class=\"ap-g\"><b>可以選</b><dl><dt>港澳</dt><dd class=\"ap-yes\">香港、澳門</dd><dt>華南</dt><dd class=\"ap-yes\">廣州、福州</dd><dt>其他</dt><dd class=\"ap-yes\">北京、上海</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>香港、澳門有考點，不用專程跑內地；台灣沒有考點，就近選福州。</p>",
+    "more": "<h4>說明</h4><p>六個報考點：北京、上海、廣州、福州、香港、澳門。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://yzb.sjtu.edu.cn/post/3854\" target=\"_blank\" rel=\"noopener\">上海交大簡章</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-doc",
+    "region": "申請要點",
+    "title": "準備材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">清北最看重 <i>Documents</i></span><span class=\"ap-v tbd\">先備齊</span></p><p class=\"ap-en\">What to prepare</p><div class=\"ap-tags\"><span>個人陳述</span><span>兩封推薦信</span><span>學歷認證</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>推薦信</dt><dd class=\"ap-tbd\">兩位副教授以上，專業對口</dd><dt>個人陳述</dt><dd>學術背景＋研究計劃</dd><dt>學歷認證</dt><dd class=\"ap-tbd\">境外學歷做留服認證</dd><dt>掃描件</dt><dd class=\"ap-no\">要用掃描儀，不收手機照片</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>台灣、港澳本科也算境外學歷，記得做留服認證。</p>",
+    "more": "<h4>說明</h4><p>清華要求推薦人在系統內填寫並親筆簽名。推薦人由申請人自己找，OTC 起草，老師確認後簽名。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p><ul><li><a href=\"https://yzbm.tsinghua.edu.cn/publish/s04/s0402/detail/0a18e9a7-641a-41f7-a708-1ec3094ecba5\" target=\"_blank\" rel=\"noopener\">清華大學簡章</a></li></ul>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-eval",
+    "region": "委託服務",
+    "title": "免費評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看能不能報 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Check eligibility first</p><div class=\"ap-tags\"><span>看證件</span><span>看背景</span><span>選專業</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>身份</dt><dd>港、澳還是台，手上有哪些證件</dd><dt>學歷</dt><dd>本科學校、專業、均分</dd><dt>目標</dt><dd>想讀的學校和專業</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先看證件和專業對不對口，再決定衝清北還是走統考。</p>",
+    "more": "<h4>說明</h4><p>初評免費。錄取由學校決定，OTC 不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A0%B1%E5%85%A7%E5%9C%B0%E7%A2%A9%E5%A3%AB%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%EF%BC%89%0A%E8%BA%AB%E4%BB%BD%EF%BC%88%E6%B8%AF%EF%BC%8F%E6%BE%B3%EF%BC%8F%E5%8F%B0%EF%BC%89%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%E6%88%96%20GPA%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E8%AE%80%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-do",
+    "region": "委託服務",
+    "title": "申請協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料一起做 <i>Application support</i></span><span class=\"ap-v tbd\">確認後報價</span></p><p class=\"ap-en\">What we help with</p><div class=\"ap-tags\"><span>選院系</span><span>寫陳述</span><span>跟進度</span></div><div class=\"ap-g\"><b>可以幫的</b><dl><dt>選校</dt><dd>按專業目錄選院系和導師</dd><dt>文書</dt><dd>個人陳述、推薦信初稿</dd><dt>報名</dt><dd>填表、掃描件檢查、提醒繳費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>評估後按學校數量書面報價，確認了再開始。</p>",
+    "more": "<h4>說明</h4><p>學校報名費、統考費、學歷認證費另付，由相關機構收取。考試須由本人參加。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-23。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%A7%E5%9C%B0%E7%A2%A9%E5%A3%AB%E7%94%B3%E8%AB%8B%EF%BC%88%E6%B8%AF%E6%BE%B3%E5%8F%B0%EF%BC%89%EF%BC%8C%E8%AB%8B%E5%A0%B1%E5%83%B9%E3%80%82%0A%E7%9B%AE%E6%A8%99%E5%AD%B8%E6%A0%A1%EF%BC%9A%0A%E6%9C%AC%E7%A7%91%E8%83%8C%E6%99%AF%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-ky",
+    "region": "相關專頁",
+    "title": "內地考研",
+    "chips": [],
+    "desc": "內地生 12 月全國統考：擇校、初試、複試、調劑。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/mainland-kaoyan/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-hk",
+    "region": "相關專頁",
+    "title": "港碩申請",
+    "chips": [],
+    "desc": "香港授課碩士截止日、學費和入學要求。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/hong-kong-taught-masters/"
+    }
+   }
+  ]
+ }
+}
