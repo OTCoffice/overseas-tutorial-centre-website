@@ -828,6 +828,7 @@
         },
         "group": "east-asia"
       },
+      {"tab":"asia","id":"korea-permanent-residence","region":"韓國","badge":"永久居留","title":"韓國永居","chips":["留學起步","碩士三年","地區居留"],"desc":"留學、碩士、積分和地區居留到永居，附收入與韓語門檻。","secondary":{"label":"查看專頁","href":"/zh/services/korea-permanent-residence/"},"group":"east-asia"},
       {"tab":"asia","id":"korea-multiple-visa","region":"韓國","badge":"短期入境","title":"韓國多簽","chips":["五年多次","十年多次","畢業再辦"],"desc":"五年簽到期後，畢業生和去過韓國的人怎樣再辦，附十年多次條件和官方收費。","primary":{"label":"官方說明","href":"https://www.visaforkorea-bj.com/upload/%E7%AD%BE%E8%AF%81%E7%A7%8D%E7%B1%BB%E5%8F%8A%E6%89%80%E9%9C%80%E6%9D%90%E6%96%99(261110).pdf"},"secondary":{"label":"查看專頁","href":"/zh/services/korea-multiple-visa/"},"group":"east-asia"},
       {"tab":"asia","id":"korea-group-visa","region":"韓國","badge":"短期入境","title":"韓國團簽","chips":["團體免簽","C-3-2","武漢領區"],"desc":"赴韓觀光先分清團體免簽和簽證費減免。附指定旅行社查詢入口和付款前的問法。","primary":{"label":"官方說明","href":"https://www.mofa.go.kr/cn-xian-zh/brd/m_692/view.do?seq=760985"},"secondary":{"label":"查看專頁","href":"/zh/services/korea-group-visa/"},"group":"east-asia"},
       {"tab":"asia","id":"japan-coe","region":"日本","badge":"留學入境","title":"日本留學 COE","chips":["代理申請","逾期補交","日文範例"],"desc":"留學 COE 校內截止後，查閱三校例子，確認能否補交及送件日期。","primary":{"label":"官方說明","href":"可由符合規定的接收機構職員等代理。學校不再代辦時，先核實遞件資格和主管入管局。"},"secondary":{"label":"查看專頁","href":"/zh/services/japan-coe/"},"group":"east-asia"},
