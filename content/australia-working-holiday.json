@@ -306,6 +306,222 @@
    "checked": "2026-12-21"
   },
   {
+   "id": "tw-male",
+   "code": "役男",
+   "title": "役男出境",
+   "region": "台灣",
+   "badge": "注意",
+   "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006",
+   "intro": "還沒當兵想出國：讀書可以，打工度假一次最多四個月。",
+   "subject": "first",
+   "fund": "all",
+   "status": "all",
+   "checked": "2026-12-23",
+   "chips": [
+    "19 歲之年起管制",
+    "讀書可出境",
+    "打工四個月"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "19 歲之年 1 月 1 日起",
+   "details": [
+    [
+     "年齡",
+     "年滿 18 歲的翌年 1 月 1 日起是役男，出境要先核准。2008 年（民國 97 年）出生的，從 2027 年 1 月 1 日起算；2026 年 12 月 31 日以前出境不用申請。"
+    ],
+    [
+     "出國讀書",
+     "取得國外學校入學許可可以申請出境；就學最高年齡：大學以下 24 歲、碩士 27 歲、博士 30 歲，要附在學證明。"
+    ],
+    [
+     "打工度假",
+     "不屬就學，一般原因核准出境每次不得逾四個月；超過期限返國，當年及次年的出境申請不予受理。"
+    ]
+   ],
+   "sources": [
+    [
+     "全國法規資料庫｜役男出境處理辦法",
+     "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0040006"
+    ],
+    [
+     "高雄市政府｜役男出境就學宣導資料",
+     "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/330/relfile/70075/140744/98a3b63b-9e38-484e-917c-1b2390224817.pdf"
+    ]
+   ],
+   "rich": {
+    "v": "tbd",
+    "vt": "看出國原因",
+    "en": "Before military service",
+    "groups": [
+     [
+      "分清楚",
+      [
+       [
+        "出國讀書",
+        "有入學許可可申請",
+        "ap-yes"
+       ],
+       [
+        "打工度假",
+        "每次最多四個月",
+        "ap-no"
+       ],
+       [
+        "當完兵",
+        "沒有這個限制",
+        "ap-yes"
+       ]
+      ]
+     ]
+    ],
+    "hl": "想待滿一年打工，先當完兵再去；想讀學位，可以先出去讀。"
+   }
+  },
+  {
+   "id": "tw-degree",
+   "code": "學歷",
+   "title": "不看學歷",
+   "region": "台灣",
+   "badge": "容易",
+   "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417",
+   "intro": "台灣人申請 417 首簽，條件沒有大學學歷這一項。",
+   "subject": "first",
+   "fund": "all",
+   "status": "all",
+   "checked": "2026-12-23",
+   "chips": [
+    "高中可申請",
+    "18–30 歲",
+    "找工看技能"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "全年可申請",
+   "details": [
+    [
+     "簽證",
+     "417 首簽看護照、年齡、資金和過去簽證紀錄，沒有列學歷要求；中國大陸的 462 才看學歷。"
+    ],
+    [
+     "找工作",
+     "農場、肉廠、倉庫、餐飲多看體力、英文和證照；辦公室工作才常看學歷。"
+    ]
+   ],
+   "sources": [
+    [
+     "澳洲內政部｜417 首次打工度假簽證",
+     "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417/first-working-holiday-417"
+    ]
+   ],
+   "rich": {
+    "v": "ok",
+    "vt": "不用大學學歷",
+    "en": "No degree needed · 417",
+    "groups": [
+     [
+      "會影響什麼",
+      [
+       [
+        "簽證",
+        "不影響",
+        "ap-yes"
+       ],
+       [
+        "體力工、餐飲",
+        "影響小",
+        "ap-yes"
+       ],
+       [
+        "辦公室、工簽",
+        "常看學歷或專業",
+        "ap-tbd"
+       ]
+      ]
+     ]
+    ],
+    "hl": "學歷不會擋你去打工度假，但想之後轉工作簽證留下來，技能或學歷就重要了。"
+   }
+  },
+  {
+   "id": "medicine",
+   "code": "帶藥",
+   "title": "帶藥入境",
+   "region": "全部",
+   "badge": "注意",
+   "url": "https://www.tga.gov.au/products/travelling-medicines-and-medical-devices/entering-australia",
+   "intro": "自用藥一般可以帶，最多三個月份量，原包裝，入境時申報。",
+   "subject": "first",
+   "fund": "all",
+   "status": "all",
+   "checked": "2026-12-23",
+   "chips": [
+    "三個月份量",
+    "原包裝",
+    "入境申報"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "出發前備好",
+   "details": [
+    [
+     "自用",
+     "只能帶自己或同行家人用的藥，不能帶給朋友或轉賣。"
+    ],
+    [
+     "份量",
+     "最多三個月用量。"
+    ],
+    [
+     "證明",
+     "處方藥帶處方或醫生信，寫明藥名和份量；成藥保留原包裝和說明。"
+    ],
+    [
+     "申報",
+     "入境卡如實申報，由邊境人員查看。個別成分另有管制，用澳洲藥物管理局的頁面核對。"
+    ]
+   ],
+   "sources": [
+    [
+     "澳洲藥物管理局｜攜帶藥物入境",
+     "https://www.tga.gov.au/products/travelling-medicines-and-medical-devices/entering-australia"
+    ]
+   ],
+   "rich": {
+    "v": "ok",
+    "vt": "可以帶",
+    "en": "Medicines for personal use",
+    "groups": [
+     [
+      "要點",
+      [
+       [
+        "份量",
+        "最多三個月",
+        "ap-score"
+       ],
+       [
+        "包裝",
+        "保留原包裝",
+        ""
+       ],
+       [
+        "處方藥",
+        "處方或醫生信（英文）",
+        "ap-score"
+       ],
+       [
+        "入境",
+        "申報",
+        "ap-yes"
+       ]
+      ]
+     ]
+    ],
+    "hl": "拿不準就申報，申報了頂多被收走，不申報可能被罰。"
+   }
+  },
+  {
    "id": "english",
    "code": "英語",
    "title": "功能英語",

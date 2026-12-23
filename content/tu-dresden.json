@@ -1,0 +1,490 @@
+{
+ "route": "/zh/universities/germany/tu-dresden/",
+ "path": "/zh/universities/germany/tu-dresden/",
+ "file": "zh/universities/germany/tu-dresden/index.html",
+ "slug": "tu-dresden",
+ "name": "德累斯頓",
+ "parent": "/zh/countries/germany-universities/",
+ "parentName": "德國院校",
+ "eyebrow": "德國院校",
+ "h2": "德累斯頓工業大學 TU Dresden｜英授碩士、學費、永居",
+ "heroSub": "九大工大之一，常規英授碩士不收學費；這頁列出各專業的雅思要求、申請時間、一年開銷和畢業後怎麼留下。",
+ "waText": "你好，我想申請德累斯頓工業大學。\n本科學校和專業：\n均分：\n雅思：\n想入學時間：",
+ "titleZh": "德累斯頓工業大學｜英授碩士雅思要求、學費 €0、申請時間、畢業永居｜海外督導 OTC",
+ "summaryZh": "德累斯頓工業大學（TU Dresden）：QS 2027 第 185，九大工大之一；常規英授碩士免學費，學期費約 361 歐元；各專業雅思 5.5 至 7.0、APS、自保金、18 個月找工及永居條件。",
+ "shareImageZh": "/assets/social/tu-dresden-share-20261223.png",
+ "socialImageVersion": "v=20261223-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "德累斯頓工業大學",
+ "checked": "2026-12-23",
+ "directory": {
+  "title": "院校資料",
+  "subtitle": "排名、英授碩士、申請、費用和居留；每張卡附官方來源。",
+  "searchPlaceholder": "雅思、納米、宿舍",
+  "tipLabel": "先講結論",
+  "tip": "本科對口、雅思 6 到 6.5，就有多個免學費的英授碩士可以報。內地學歷先排 APS。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "uni",
+    "label": "學校概況"
+   },
+   {
+    "id": "prog",
+    "label": "英授碩士"
+   },
+   {
+    "id": "apply",
+    "label": "申請步驟"
+   },
+   {
+    "id": "cost",
+    "label": "費用預算"
+   },
+   {
+    "id": "stay",
+    "label": "留德居留"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "uni",
+    "label": "學校概況",
+    "desc": "排名、學費對比和本地產業",
+    "heroNote": "QS 2027 第 185",
+    "anchor": "sec-uni"
+   },
+   {
+    "id": "prog",
+    "label": "英授碩士",
+    "desc": "英語授課碩士的語言分數和背景要求",
+    "heroNote": "雅思 5.5 起",
+    "anchor": "sec-prog"
+   },
+   {
+    "id": "apply",
+    "label": "申請步驟",
+    "desc": "APS、遞交途徑和時間",
+    "heroNote": "4 月開放",
+    "anchor": "sec-apply"
+   },
+   {
+    "id": "cost",
+    "label": "費用預算",
+    "desc": "學期費、自保金和宿舍",
+    "heroNote": "學費 €0",
+    "anchor": "sec-cost"
+   },
+   {
+    "id": "stay",
+    "label": "留德居留",
+    "desc": "打工、找工和永居",
+    "heroNote": "最快 21 個月",
+    "anchor": "sec-stay"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "評估與代辦",
+    "heroNote": "免費評估",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "u-rank",
+    "region": "德國",
+    "title": "學校定位",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德累斯頓工業大學 <i>TU Dresden</i></span><span class=\"ap-v ok\">QS 2027 第 185</span></p><p class=\"ap-en\">TU9 · University of Excellence</p><div class=\"ap-tags\"><span>九大工大之一</span><span>2026 續評卓越大學</span><span>約 2.9 萬學生</span></div><div class=\"ap-g\"><b>排名</b><dl><dt>綜合</dt><dd class=\"ap-score\">QS 2027 第 185 名（並列）</dd><dt>工程技術</dt><dd>QS 2026 學科第 94 名</dd><dt>材料科學</dt><dd>QS 2026 學科第 35 名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本身就是九大工大（TU9）成員。跟慕尼黑工大比，排名低一些，但不收非歐盟生學費。</p>",
+    "more": "<p>校方公布 QS 2027 綜合排名第 185 名，較 2024 年上升六十多位；2026 年再獲評為卓越大學。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/tu-dresden/newsportal/news/qs-ranking-2027-tud-gehoert-erneut-zu-den-zehn-besten-universitaeten-deutschlands-und-baut-internationalen-erfolg-weiter-aus\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學：QS 2027 新聞稿（德文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/tu-dresden/newsportal/news/qs-ranking-2027-tud-gehoert-erneut-zu-den-zehn-besten-universitaeten-deutschlands-und-baut-internationalen-erfolg-weiter-aus"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "u-cmp",
+    "region": "德國",
+    "title": "慕工對比",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">同是九大工大 <i>TUD vs TUM</i></span><span class=\"ap-v tbd\">看預算</span></p><p class=\"ap-en\">Fees and living costs</p><div class=\"ap-tags\"><span>學費差很多</span><span>生活費較低</span><span>錄取看課程</span></div><div class=\"ap-g\"><b>每學期學費</b><dl><dt>德累斯頓</dt><dd class=\"ap-yes\">€0，學期費約 €361</dd><dt>慕尼黑工大</dt><dd class=\"ap-no\">非歐盟碩士 €4,000–6,000</dd></dl></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>重排名</dt><dd>慕尼黑工大 QS 2027 第 25</dd><dt>重成本</dt><dd>德累斯頓</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩年碩士，單學費就差一萬六到兩萬四歐元。</p>",
+    "more": "<p>全德國院校的學費、排名和地區，在德國院校頁可以逐間比較。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/countries/germany-universities/"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "u-chip",
+    "region": "德國",
+    "title": "晶片產業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">薩克森矽谷 <i>Silicon Saxony</i></span><span class=\"ap-v ok\">找實習方便</span></p><p class=\"ap-en\">Semiconductor cluster</p><div class=\"ap-tags\"><span>歐洲每三片晶片一片</span><span>英飛凌・博世</span><span>台積電合資廠</span></div><div class=\"ap-g\"><b>在當地</b><dl><dt>台積電合資廠</dt><dd>官方預計 2027 年秋投產</dd><dt>和學校合作</dt><dd class=\"ap-yes\">2026 年 6 月簽合作備忘錄</dd><dt>台灣交換</dt><dd>每年 100 個名額，六個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀電子、材料、電腦的，實習和畢業論文機會集中在本地。</p>",
+    "more": "<p>校方與台積電及其德累斯頓合資廠在 2026 年 6 月簽署合作備忘錄；赴台灣學期交換計劃每年 100 名，其中 60 名留給薩克森州的大學學生。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/kooperation/news/tsmc-esmc-und-tu-dresden-vertiefen-strategische-zusammenarbeit-und-fachkraefteentwicklung\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學：台積電合作（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/kooperation/news/tsmc-esmc-und-tu-dresden-vertiefen-strategische-zusammenarbeit-und-fachkraefteentwicklung"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-nano",
+    "region": "德國",
+    "title": "納米電子",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">納米電子系統 <i>Nanoelectronic Systems</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>晶片方向</span><span>冬季入學</span><span>能力審核</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 94</dd><dt>背景</dt><dd>要修過指定的先修課</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>只有冬季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進晶片廠，首先看這個。</p>",
+    "more": "<p>納米電子系統（Nanoelectronic Systems）：開學 只有冬季；語言 雅思 6.5；托福 94；要修過指定的先修課。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-cs",
+    "region": "德國",
+    "title": "計算機",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">計算機科學 <i>Computer Science</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>兩個方向</span><span>冬夏皆可</span><span>雅思 7.0</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0；托福 95</dd><dt>背景</dt><dd>本科電腦或相近</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>冬季、夏季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>語言要求是全校最高一檔，雅思 6.5 不夠。</p>",
+    "more": "<p>計算機科學（Computer Science）：開學 冬季、夏季；語言 雅思 7.0；托福 95；本科電腦或相近。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-sim",
+    "region": "德國",
+    "title": "計算模擬",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">計算建模與模擬 <i>Computational Modeling and Simulation</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>雅思 6.0</span><span>可直通博士</span><span>冬季入學</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 80</dd><dt>背景</dt><dd>數理、工程或電腦背景</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>只有冬季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>雅思 6 就能報，還有直讀博士的快速通道。</p>",
+    "more": "<p>計算建模與模擬（Computational Modeling and Simulation）：開學 只有冬季；語言 雅思 6.0；托福 80；數理、工程或電腦背景。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-phy",
+    "region": "德國",
+    "title": "物理碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">物理學 <i>Physics</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>雅思 5.5</span><span>冬夏皆可</span><span>第二年研究</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 5.5；托福 72</dd><dt>背景</dt><dd>本科物理</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>冬季、夏季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>語言門檻低，第二年整年做研究。</p>",
+    "more": "<p>物理學（Physics）：開學 冬季、夏季；語言 雅思 5.5；托福 72；本科物理。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-math",
+    "region": "德國",
+    "title": "數學碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學、技術數學 <i>Mathematics / Technomathematics</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>雅思 5.5</span><span>冬夏皆可</span><span>可兼讀</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 5.5；托福 72</dd><dt>背景</dt><dd>本科數學或極相近</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>冬季、夏季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>數學類不設能力審核，本科對口就好報。</p>",
+    "more": "<p>數學、技術數學（Mathematics / Technomathematics）：開學 冬季、夏季；語言 雅思 5.5；托福 72；本科數學或極相近。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-chem",
+    "region": "德國",
+    "title": "化學碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">化學 <i>Chemistry</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>單項都看</span><span>冬夏皆可</span><span>能力審核</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思各項 6.0；托福 75</dd><dt>背景</dt><dd>本科化學</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>冬季、夏季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>四個單項都要到 6。</p>",
+    "more": "<p>化學（Chemistry）：開學 冬季、夏季；語言 雅思各項 6.0；托福 75；本科化學。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-bio",
+    "region": "德國",
+    "title": "生物化學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">生物化學 <i>Biochemistry</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>兩年全日</span><span>冬季入學</span><span>能力審核</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 79</dd><dt>背景</dt><dd>本科化學、生物或相關</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>只有冬季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>生物、化學背景都收。</p>",
+    "more": "<p>生物化學（Biochemistry）：開學 只有冬季；語言 雅思 6.0；托福 79；本科化學、生物或相關。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-mol",
+    "region": "德國",
+    "title": "分子工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">分子生物工程 <i>Molecular Bioengineering</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>雅思 6.5</span><span>冬季入學</span><span>能力審核</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 92</dd><dt>背景</dt><dd>生命科學或工程背景</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>只有冬季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>再生醫學、生命物理也是同一檔語言分。</p>",
+    "more": "<p>分子生物工程（Molecular Bioengineering）：開學 只有冬季；語言 雅思 6.5；托福 92；生命科學或工程背景。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-civ",
+    "region": "德國",
+    "title": "結構工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">高等計算與結構工程 <i>ACCESS</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>土木背景</span><span>雅思 6.0</span><span>冬季入學</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 79</dd><dt>背景</dt><dd>土木或相近</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>只有冬季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>土木生用英文讀，就是這個項目。</p>",
+    "more": "<p>高等計算與結構工程（ACCESS）：開學 只有冬季；語言 雅思 6.0；托福 79；土木或相近。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-for",
+    "region": "德國",
+    "title": "熱帶林業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">熱帶林業 <i>Tropical Forestry</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">M.Sc. taught in English</p><div class=\"ap-tags\"><span>可免雅思</span><span>冬季入學</span><span>直接報學院</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">手冊未列分數線，先看本科課程是否對口</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 80，或本科英授</dd><dt>背景</dt><dd>林業、環境相關</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>開學</dt><dd>只有冬季</dd><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本科英語授課可以代替語言成績；不走統一平台，直接向學院報。</p>",
+    "more": "<p>熱帶林業（Tropical Forestry）：開學 只有冬季；語言 雅思 6.0；托福 80，或本科英授；林業、環境相關。申請時間按國籍和學歷而定，以校方申請頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-mob",
+    "region": "德國",
+    "title": "交通系統",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">交通系統 <i>Mobility Systems</i></span><span class=\"ap-v tbd\">要考 GRE</span></p><p class=\"ap-en\">For non-EU degrees</p><div class=\"ap-tags\"><span>英語 C1</span><span>冬季入學</span><span>能力審核</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>語言</dt><dd class=\"ap-score\">英語 C1</dd><dt>加考</dt><dd class=\"ap-no\">非歐盟大學學歷要交 GRE</dd></dl></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">€0，另繳學期費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內本科報這個，要預時間考 GRE。</p>",
+    "more": "<p>交通系統碩士要求英語 C1；沒有歐盟大學學歷的申請人要提交 GRE。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "prog",
+    "tab": "prog",
+    "id": "p-fee",
+    "region": "德國",
+    "title": "收費例外",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不是每個都免費 <i>Programmes with fees</i></span><span class=\"ap-v no\">要學費</span></p><p class=\"ap-en\">Check before applying</p><div class=\"ap-tags\"><span>知識產權法</span><span>聯合碩士</span><span>醫牙進修</span></div><div class=\"ap-g\"><b>要收費</b><dl><dt>知識產權與數據法</dt><dd class=\"ap-no\">每學期 €2,500</dd><dt>地下水聯合碩士</dt><dd class=\"ap-no\">與荷蘭院校合辦，收學費</dd><dt>牙科在職碩士</dt><dd class=\"ap-no\">收學費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>免學費指常規碩士；聯合項目、在職進修和這個法學碩士要另外付。</p>",
+    "more": "<p>國際知識產權法與數據法碩士每學期 2,500 歐元；聯合項目 GroundwatCH 及醫學進修類碩士收取學費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "apply",
+    "tab": "apply",
+    "id": "a-aps",
+    "region": "德國",
+    "title": "APS 審核",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">內地學歷 <i>APS certificate</i></span><span class=\"ap-v tbd\">先做這步</span></p><p class=\"ap-en\">Academic Evaluation Centre</p><div class=\"ap-tags\"><span>內地學歷必做</span><span>先審核後申請</span><span>預幾個月</span></div><div class=\"ap-g\"><b>誰要做</b><dl><dt>中國大陸學歷</dt><dd class=\"ap-fee\">要 APS 證書</dd><dt>台灣、香港學歷</dt><dd class=\"ap-yes\">不走這個審核</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>排隊要時間，雅思和 APS 同時準備。</p>",
+    "more": "<p>APS 的材料、時間和費用在德國留學頁有整理。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/countries/germany/"
+    }
+   },
+   {
+    "group": "apply",
+    "tab": "apply",
+    "id": "a-uni",
+    "region": "德國",
+    "title": "遞交途徑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩種報法 <i>uni-assist or direct</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">How to apply</p><div class=\"ap-tags\"><span>多數走統一平台</span><span>部分直接報</span><span>先對課程</span></div><div class=\"ap-g\"><b>遞交</b><dl><dt>多數英授碩士</dt><dd>經 uni-assist</dd><dt>例外</dt><dd class=\"ap-tbd\">林業、地下水、聯合項目直接報學院</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報錯途徑等於沒報，先看項目頁寫哪一種。</p>",
+    "more": "<p>非德國本科學歷申請多數英授碩士須經 uni-assist；手冊列明幾個不經該平台的項目。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "apply",
+    "tab": "apply",
+    "id": "a-time",
+    "region": "德國",
+    "title": "申請時間",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">冬季入學 <i>Winter intake</i></span><span class=\"ap-v ok\">4 月開放</span></p><p class=\"ap-en\">From 1 April</p><div class=\"ap-tags\"><span>4 月 1 日起</span><span>10 月開學</span><span>截止看國籍</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>開放</dt><dd class=\"ap-score\">一般 4 月 1 日</dd><dt>開學</dt><dd>10 月 1 日</dd><dt>截止</dt><dd class=\"ap-tbd\">按國籍和專業不同，以校方申請頁為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想 2027 年 10 月入學，現在到 3 月做 APS 和雅思剛好。</p>",
+    "more": "<p>多數英授碩士只在冬季學期開學；國際申請一般在同年 4 月 1 日開放，截止日期因申請人背景而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學 2026/27 英授碩士手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/ressourcen/dateien/studierendenmarketing/englische-masterprogramme"
+    }
+   },
+   {
+    "group": "cost",
+    "tab": "cost",
+    "id": "c-sem",
+    "region": "德國",
+    "title": "學期費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">每學期 <i>Semester contribution</i></span><span class=\"ap-v ok\">約 €361</span></p><p class=\"ap-en\">Winter 2026</p><div class=\"ap-tags\"><span>含交通票</span><span>半年一繳</span><span>每年會調</span></div><div class=\"ap-g\"><b>金額</b><dl><dt>2026 冬季</dt><dd class=\"ap-fee\">€361</dd><dt>包含</dt><dd class=\"ap-yes\">學生服務費和交通票</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年大約七百多歐，這就是交給學校的主要費用。</p>",
+    "more": "<p>2026 冬季學期費為 361 歐元，其中學生服務機構 112.73 歐元、學生會部分 248.27 歐元（含交通票）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/studienorganisation/rueckmeldung\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學：註冊與學期費（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/studienorganisation/rueckmeldung"
+    }
+   },
+   {
+    "group": "cost",
+    "tab": "cost",
+    "id": "c-long",
+    "region": "德國",
+    "title": "超時收費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">別拖太久 <i>Long-term fee</i></span><span class=\"ap-v no\">€500／學期</span></p><p class=\"ap-en\">Beyond the standard period</p><div class=\"ap-tags\"><span>超四個學期</span><span>薩克森州法</span><span>另加學期費</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>超過標準學制四學期</dt><dd class=\"ap-no\">每學期 €500</dd><dt>兩年碩士</dt><dd>讀到第四年以後才會碰到</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>延畢一兩個學期不用怕，拖到第四年以後才收。</p>",
+    "more": "<p>按薩克森州高等教育法，超過標準修業期四個學期以上的學生每學期付 500 歐元；另有條例列明的收費課程。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://tu-dresden.de/studium/im-studium/studienorganisation/semesterbeitrag-studiengebuehren?set_language=en\" target=\"_blank\" rel=\"noopener\">德累斯頓工業大學：學期費與學費（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://tu-dresden.de/studium/im-studium/studienorganisation/semesterbeitrag-studiengebuehren?set_language=en"
+    }
+   },
+   {
+    "group": "cost",
+    "tab": "cost",
+    "id": "c-live",
+    "region": "德國",
+    "title": "自保金",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證資金 <i>Blocked account</i></span><span class=\"ap-v tbd\">€11,904</span></p><p class=\"ap-en\">Per year</p><div class=\"ap-tags\"><span>每月可取 €992</span><span>簽證前存好</span><span>金額會調</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>一年</dt><dd class=\"ap-fee\">€11,904</dd><dt>學校估算</dt><dd>每月約 €850</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錢是你自己的，到德國後每月領回來用。</p>",
+    "more": "<p>自 2025 年 1 月 1 日起，申請簽證時帳戶須存入的年度標準為 11,904 歐元。學校手冊估算每月生活費約 850 歐元。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.auswaertiges-amt.de/en/sperrkonto/388600\" target=\"_blank\" rel=\"noopener\">德國外交部：限制提款帳戶（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.auswaertiges-amt.de/en/sperrkonto/388600"
+    }
+   },
+   {
+    "group": "cost",
+    "tab": "cost",
+    "id": "c-dorm",
+    "region": "德國",
+    "title": "學生宿舍",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">房租 <i>Student housing</i></span><span class=\"ap-v ok\">€174–420</span></p><p class=\"ap-en\">Monthly rent</p><div class=\"ap-tags\"><span>38 棟宿舍</span><span>約 6,500 床</span><span>早點登記</span></div><div class=\"ap-g\"><b>月租</b><dl><dt>合租未翻新</dt><dd class=\"ap-yes\">€174 起</dd><dt>單人套間</dt><dd class=\"ap-fee\">最高約 €420</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到錄取就登記宿舍，比外面租房省事。</p>",
+    "more": "<p>2026 年 6 月新聞稿：宿舍月租按房型和翻新程度，由 174 歐元到 420 歐元。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.studentenwerk-dresden.de/wirueberuns/pressemitteilung-346.pdf\" target=\"_blank\" rel=\"noopener\">德累斯頓學生服務中心新聞稿（德文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studentenwerk-dresden.de/wirueberuns/pressemitteilung-346.pdf"
+    }
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "s-work",
+    "region": "德國",
+    "title": "讀書打工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生打工 <i>Working while studying</i></span><span class=\"ap-v ok\">一年 140 天</span></p><p class=\"ap-en\">Full days per year</p><div class=\"ap-tags\"><span>全天 140 天</span><span>半天 280 天</span><span>校內助理另計</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>全天</dt><dd class=\"ap-score\">140 天</dd><dt>半天</dt><dd class=\"ap-score\">280 天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先找對口的學生工，畢業找正職時比較好談。</p>",
+    "more": "<p>打工天數、最低工資和收入估算，在德國留學頁有整理。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/countries/germany/"
+    }
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "s-job",
+    "region": "德國",
+    "title": "畢業找工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">求職居留 <i>Job search residence</i></span><span class=\"ap-v ok\">18 個月</span></p><p class=\"ap-en\">After graduation</p><div class=\"ap-tags\"><span>可以全職打工</span><span>找對口工作</span><span>期滿不延長</span></div><div class=\"ap-g\"><b>之後</b><dl><dt>對口工作</dt><dd class=\"ap-yes\">換工作居留或歐盟藍卡</dd><dt>藍卡年薪</dt><dd class=\"ap-fee\">2026 年一般 €50,700；應屆或緊缺 €45,934.20</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業三年內用較低那檔年薪，電子和電腦類比較容易到。</p>",
+    "more": "<p>2026 年藍卡一般年薪門檻 50,700 歐元；緊缺職業及取得學歷不足三年者為 45,934.20 歐元，每年調整。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card/print\" target=\"_blank\" rel=\"noopener\">德國政府：歐盟藍卡（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card/print"
+    }
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "s-pr1",
+    "region": "德國",
+    "title": "畢業永居",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國學歷 <i>Settlement permit §18c</i></span><span class=\"ap-v ok\">24 個月</span></p><p class=\"ap-en\">For German graduates</p><div class=\"ap-tags\"><span>對口工作</span><span>養老保險</span><span>德語 B1</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>養老保險</dt><dd class=\"ap-score\">繳滿 24 個月</dd><dt>德語</dt><dd class=\"ap-score\">B1</dd><dt>其他</dt><dd>工作、收入、住房和融入知識</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在德國畢業的，比一般 36 個月短一年。</p>",
+    "more": "<p>德國學歷畢業生以專業人才身分工作，繳滿 24 個月法定養老保險、具 B1 德語等條件，可申請永居；一般專業人才為 36 個月。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.make-it-in-germany.com/en/visa-residence/living-permanently/settlement-permit\" target=\"_blank\" rel=\"noopener\">德國政府：永久居留（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-residence/living-permanently/settlement-permit"
+    }
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "s-pr2",
+    "region": "德國",
+    "title": "藍卡永居",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">歐盟藍卡 <i>EU Blue Card route</i></span><span class=\"ap-v ok\">最快 21 個月</span></p><p class=\"ap-en\">B1 or A1 German</p><div class=\"ap-tags\"><span>B1：21 個月</span><span>A1：27 個月</span><span>保險同期繳</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>德語 B1</dt><dd class=\"ap-yes\">21 個月</dd><dt>德語 A1</dt><dd>27 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀書兩年把德語學到 B1，後面少等半年。</p>",
+    "more": "<p>持藍卡工作 27 個月、德語 A1 可申請永居；德語 B1 縮短為 21 個月。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-23。</p><ul><li><a href=\"https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card/print\" target=\"_blank\" rel=\"noopener\">德國政府：歐盟藍卡（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/en/visa-residence/types/eu-blue-card/print"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-free",
+    "region": "德國",
+    "title": "背景評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What we check</p><div class=\"ap-tags\"><span>本科課程</span><span>均分</span><span>雅思</span></div><div class=\"ap-g\"><b>看什麼</b><dl><dt>課程對不對口</dt><dd>比均分更先看</dd><dt>地區</dt><dd>內地學歷先排 APS</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把本科專業、成績單和雅思發來，先看哪個項目能報。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-doc",
+    "region": "德國",
+    "title": "申請代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Application service</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Documents and submission</p><div class=\"ap-tags\"><span>選校文書</span><span>平台遞交</span><span>簽證材料</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>申請</dt><dd class=\"ap-yes\">對課程、文書、網上遞交</dd><dt>簽證</dt><dd>材料整理，正式審批由德國使領館決定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾錄取、簽證或永居結果。</p>",
+    "more": "<p>先免費評估，再按範圍書面報價，確認後才開始。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>薩克森州議會曾有黨團提案向非歐盟生收學費；截至核對日，校方仍列明常規課程不收。學費、語言和居留規定以校方及德國政府最新公布為準。核對：2026-12-23。</p>"
+ }
+}

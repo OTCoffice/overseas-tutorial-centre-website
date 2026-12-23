@@ -19,7 +19,7 @@ const mini=r=>`<article class="gu-card t-${r.type}" id="u-${r.id}" data-type="${
 <div class="gu-head"><h3>${esc(r.zh)}</h3><span class="gu-qs">${esc(r.qsLabel)}</span></div>
 <p class="gu-en">${esc(r.en)}</p><p class="gu-prog">${esc(r.prog)}</p>
 <dl><dt>學費</dt><dd class="gu-fee">${esc(r.fee)}</dd><dt>要求</dt><dd>${esc(r.req)}</dd></dl>
-${applicationLink(r)}<div class="gu-foot"><span>${TYPE[r.type]}</span><a href="${esc(r.href)}" target="_blank" rel="noopener">官網 ↗</a></div></article>`;
+${applicationLink(r)}<div class="gu-foot"><span>${r.page?`<a href="${esc(r.page)}">查看專頁</a>`:TYPE[r.type]}</span><a href="${esc(r.href)}" target="_blank" rel="noopener">官網 ↗</a></div></article>`;
 const big=f=>{const r=byId[f.id];return `<article class="cd-card gu-big t-${r.type}" id="f-${r.id}">
 <div class="gu-bigtop"><h3 class="gu-uni">${esc(r.zh)}<i>${esc(r.en)}</i></h3><span class="gu-qsb">${esc(r.qsLabel.replace('QS ','QS 2027 第 '))}</span></div>
 <div class="gu-tags">${f.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
