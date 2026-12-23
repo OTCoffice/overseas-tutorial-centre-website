@@ -11,7 +11,7 @@
  "socialTitleZh": "韓國本科",
  "bodyFormat": "card-directory",
  "name": "韓國本科",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "directory": {
   "title": "韓國本科",
   "tabs": [
@@ -211,9 +211,9 @@
     "en": "Kyung Hee University",
     "loc": "首爾 Seoul｜東大門區 Dongdaemun-gu",
     "prog": "媒體學・經營學（首爾校區）",
-    "fee": "以官網為準",
+    "fee": "文商科 ₩497.7 萬／學期（2026 秋）",
     "len": "4 年制",
-    "req": "以當期簡章為準",
+    "req": "新生 TOPIK 3；大數據應用 TOPIK 6",
     "tag": "QS 2027 第 309",
     "href": "http://iadmission.khu.ac.kr"
    },
@@ -271,9 +271,9 @@
     "en": "Kyung Hee University, Global Campus",
     "loc": "龍仁 Yongin｜京畿道 Gyeonggi-do",
     "prog": "全球韓國學（英語授課）",
-    "fee": "以官網為準",
+    "fee": "國際學類約 ₩628.2 萬／學期（2026 秋）",
     "len": "4 年制",
-    "req": "雅思 5.5／托福 80",
+    "req": "雅思 6.0／托福 80",
     "tag": "英授",
     "href": "https://news.khu.ac.kr/resources/eng/GlobalKoreanStudies_0328.pdf"
    },
@@ -453,6 +453,20 @@
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 學校招生簡章</p><h4>審查方式</h4><ul><li>梨花女子大學：按提交材料綜合評價學業能力、語言能力、專業適合度及學習動機；必要時可面試（海外居住者以電話或視像）。9 月入學一般在同年 3–6 月進行招生。</li><li>中央大學 2027 年 3 月入學外國人招生：多數學系書面評價 100%；醫學院書面 50% + 面試 50%；藝術及體育類書面 50% + 實技或作品集 50%。未達韓語標準的合格者列為「預備合格」，兩年內取得 TOPIK 4 級或完成本校語言教育院 4 級以上，可再申請同一學系並轉為最終合格。</li><li>慶熙大學 2027 年春季外國人招生：取消面試，藝體以外學系改為書面評價 100%。</li></ul><p class=\"cd-source\">核對：2026-11-30。以下為各校公開簡章的中文摘要，非官方譯文；各校、各學期做法不同，以當期簡章為準。</p><ul><li><a href=\"https://isa.ewha.ac.kr/bbs/oisa/251/13812/download.do\" target=\"_blank\" rel=\"noopener\">梨花女子大學外國人招生簡章</a></li><li><a href=\"https://kecla.org/uploads/board/attach2/20260821085932.pdf\" target=\"_blank\" rel=\"noopener\">中央大學 2027 年 3 月入學外國人招生簡章（轉載）</a></li><li><a href=\"https://www.timeshighereducation.com/cms-academic/sites/default/files/institution_downloads/2026-10/Guidelines%20for%20Undergraduate%20International%20Admission_2027%20Spring.pdf\" target=\"_blank\" rel=\"noopener\">慶熙大學 2027 年春季外國人招生簡章（轉載）</a></li></ul>",
     "group": "g-language"
+   },
+   {
+    "id": "khu-topik3",
+    "tab": "language",
+    "region": "語言路線",
+    "title": "慶熙三級",
+    "desc": "<p>慶熙大學按申請身分設韓語門檻。以下按 2027 年春季招生資料整理，秋季以新簡章為準。</p><table><thead><tr><th>申請身分</th><th>TOPIK 3 級能報什麼</th></tr></thead><tbody><tr><td>本科新生</td><td>韓語授課的多數學系，如經營、酒店觀光、英語英文、國語國文、史學、工科。大數據應用學系要求 TOPIK 6</td></tr><tr><td>本科插班</td><td>韓語授課要 TOPIK 4，三級未達標</td></tr><tr><td>一般大學院</td><td>多數學系要 TOPIK 4；英語英文、應用英語口筆譯、物理、機械工程、建築等可改交雅思 6.0 或托福 80</td></tr><tr><td>經營大學院</td><td>文化藝術經營 MBA 可用 TOPIK 3，畢業前達 4 級</td></tr></tbody></table><p>本科韓語授課學生畢業前也要達到 TOPIK 4。秋季入學往年分 4 月和 6 月兩批報名。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iadmission.khu.ac.kr/gglobalcenter/user/contents/view.do?menuNo=8000020"
+    },
+    "wide": true,
+    "group": "g-language",
+    "more": "<p class=\"cd-source\">招生資料中文摘要</p><p><b>本科</b><br>韓語授課新生須有 TOPIK 3 級，或校內韓語考試、語學院課程等認可資格。2027 春季起取消招生面試，經營學院、酒店觀光學院及國際校區工學院按書面審查。音樂、美術、舞蹈另有作品或術科要求。英語授課看托福 80（新版 4.0）或雅思 6.0。</p><p><b>學費參考（2026 年第二學期，每學期）</b><br>人文、社會、經營 ₩4,977,400；理科、生活科學 ₩5,785,400；工科、國際校區理科及藝術設計 ₩6,718,400。</p><p><b>一般大學院</b><br>韓語基本資格除 TOPIK 4 外，也接受海外大學韓語系畢業、在韓讀滿四學期、社會統合課程 4 階段、世宗學堂中級 2（線上除外）。</p><p><a href=\"https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf\" target=\"_blank\" rel=\"noopener\">2027 春季一般大學院簡章 ↗</a>　<a href=\"/zh/services/korea-arts-management/\">文化藝術經營課程</a></p><p class=\"cd-src\">本科資料部分引自簡章的第三方整理；核對日期　2026-12-23</p>"
    },
    {
     "id": "undergrad-8",
