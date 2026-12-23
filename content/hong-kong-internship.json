@@ -1,15 +1,15 @@
 {
  "path": "/zh/services/hong-kong-internship/",
  "name": "港碩實習",
- "titleZh": "港碩實習｜非本地生兼職豁免、課程實習、暑期工、不卡粵語崗位與畢業留港｜海外督導 OTC",
- "summaryZh": "內地學生讀香港授課碩士怎麼找實習：全日制非本地生兼職暫時豁免、課程相關實習和暑期工規則，未經許可不能工作；不卡粵語的中資、外資和科技公司崗位，求職渠道與時間安排；畢業後非本地畢業生留港安排。",
- "updated": "2026-12-18",
+ "titleZh": "港碩實習｜半工半讀可不可行：兼職規則、住深圳租金、法學碩士學費與畢業留港｜海外督導 OTC",
+ "summaryZh": "內地學生讀港碩能不能半工半讀：非本地生兼職暫免規則、課程實習和暑期工、住深圳的租金與打工算帳，城大、中大、港大法學碩士學費截止，不卡粵語崗位與畢業留港。",
+ "updated": "2026-12-23",
  "shareImageZh": "/assets/social/hong-kong-internship-share-20261218.png",
  "socialImageVersion": "v=20261218-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "intro": "內地學生讀港碩，邊讀邊找實習是常態。現在全日制非本地研究生和本科生都可暫時豁免兼職限制，課程相關實習和 6 月至 8 月的暑期工也可以做，但沒有入境處的不反對信，有薪無薪都不能工作。崗位上，不卡粵語的多在中資、外資和科技公司；學校就業中心和校友內推最有用。畢業後可申請非本地畢業生留港安排，不用先找到工作。",
+ "intro": "港碩可以半工半讀：全日制非本地碩士生現時獲暫免兼職限制，但要持入境處的不反對信。打工多半只夠付房租，付不起學費。想住深圳的，先查課程有沒有住港要求。畢業後可申請非本地畢業生留港安排，應屆不用先找到工作。",
  "sources": [
   [
    "政府新聞網｜非本地生兼職豁免擴至本科生",
@@ -26,13 +26,25 @@
   [
    "城大｜Work Permission & Internship",
    "https://www.cityu.edu.hk/arro/nlcs/nlcs_wkpm.htm"
+  ],
+  [
+   "入境處｜非本地學生常見問題",
+   "https://www.immd.gov.hk/hkt/faq/imm-policy-study.html"
+  ],
+  [
+   "勞工處｜法定最低工資 2026",
+   "https://www.labour.gov.hk/common/public/pdf/smw/SMW_Flyer_SC_2026.pdf"
+  ],
+  [
+   "城大｜法學碩士",
+   "https://www.cityu.edu.hk/zh-hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
   ]
  ],
  "groups": [
   {
    "id": "rule",
    "label": "打工規則",
-   "desc": "兼職豁免、課程實習、暑期工、無許可",
+   "desc": "兼職豁免、課程實習、暑期工、深圳實習、無許可",
    "anchor": "sec-rule",
    "heroNote": "先看規則"
   },
@@ -42,6 +54,20 @@
    "desc": "不卡粵語崗位、渠道、時間",
    "anchor": "sec-find",
    "heroNote": "中資外資"
+  },
+  {
+   "id": "law",
+   "label": "法學港碩",
+   "desc": "三校學費、截止、雅思，課業與實習怎麼排",
+   "anchor": "sec-law",
+   "heroNote": "三校還能報"
+  },
+  {
+   "id": "cost",
+   "label": "住宿算帳",
+   "desc": "深圳租金、打工抵租、一年預算",
+   "anchor": "sec-cost",
+   "heroNote": "打工能抵房租嗎"
   },
   {
    "id": "stay",
@@ -62,12 +88,14 @@
   "tabs": [
    "打工規則",
    "找實習",
+   "法學港碩",
+   "住宿算帳",
    "畢業留港",
    "OTC 服務"
   ],
   "title": "港碩實習",
   "subtitle": "先看規則，再找崗位；政策以入境處最新公布為準。",
-  "search": "搜尋 規則、崗位、渠道",
+  "search": "搜尋 兼職、法學、深圳",
   "tip": "兼職豁免屬試行安排，開學前按入境處和學校最新通知核對。"
  },
  "cards": [
@@ -132,6 +160,21 @@
    }
   ],
   [
+   "打工規則",
+   "深圳實習",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">人在內地做 <i>Working in Shenzhen</i></span><span class=\"ap-v tbd\">先問學校</span></p><p class=\"ap-en\">Internship across the border</p><div class=\"ap-tags\"><span>兩地規則</span><span>看課表</span><span>學校住宿要求</span></div><div class=\"ap-g\"><b>分清楚</b><dl><dt>不反對信</dt><dd class=\"ap-score\">管的是在香港工作</dd><dt>內地實習</dt><dd class=\"ap-score\">按內地單位的實習協議</dd><dt>學校要求</dt><dd class=\"ap-no\">有的課程要求住在香港</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>去深圳實習前，先查課程有沒有住港和出勤要求。</p>",
+   {
+    "group": "rule",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immd.gov.hk/hkt/faq/imm-policy-study.html"
+    },
+    "more": "<p>入境處的不反對信處理非本地學生在香港工作的許可。獲暫免限制的合資格學生會個別獲發不反對信，毋須另行申請。城大法學碩士頁列明，全日制學生整個學年須住在香港，學期之間的短假除外。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
    "找實習",
    "不卡粵語",
    "香港",
@@ -158,6 +201,137 @@
    "<p class=\"ap-top\"><span class=\"ap-uni\">時間 <i>Timeline</i></span><span class=\"ap-v tbd\">越早越好</span></p><p class=\"ap-en\">Apply early</p><div class=\"ap-tags\"><span>開學就投</span><span>年後再補</span><span>暑假最後機會</span></div><div class=\"ap-g\"><b>怎麼排</b><dl><dt>開學後</dt><dd>準備簡歷，先投暑期和寒假實習</dd><dt>過年後</dt><dd>還有非應屆、臨時和合約崗</dd><dt>畢業前暑假</dt><dd>可做暑期工，接著轉正職</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>翻過年仍有機會，但要同時看合約崗和管培生。</p>",
    {
     "group": "find",
+    "chips": []
+   }
+  ],
+  [
+   "法學港碩",
+   "城大法學",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">Master of Laws (LLM)</p><div class=\"ap-tags\"><span>還能報</span><span>收六級</span><span>要求住港</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$206,400（24 學分，每學分 8,600）</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027 年 4 月 30 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學本科，未設分數線</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6.5；托福 88；或大學英語六級 520</dd><dt>住宿</dt><dd class=\"ap-no\">全日制學年內須住在香港</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>六級有 520 分就不用等雅思，但不能長住深圳。</p>",
+   {
+    "group": "law",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/zh-hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p>城大法學碩士 2027 年入學學費每學分 HK$8,600，最少修 24 學分。全日制一般一年，非全日制兩年。全日制學生整個學年須住在香港，學期之間的短假除外，特殊情況由課程酌情處理。課堂一般在白天。六級成績有效期三年，雅思和托福兩年。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "法學港碩",
+   "中大法學",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 18</span></p><p class=\"ap-en\">LLM in Common Law</p><div class=\"ap-tags\"><span>還能報</span><span>三輪截止</span><span>分兩期交費</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$211,200／全程</dd><dt>截止</dt><dd class=\"ap-score\">2027 年 1 月 31 日、2 月 28 日、4 月 9 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；法學本科，非法本須有相關工作經驗</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 88</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>雅思 6.5 就夠，想邊準備邊看工作的，報這所壓力較小。</p>",
+   {
+    "group": "law",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/index.php/programmes/law/master-laws-common-law"
+    },
+    "more": "<p>中大普通法法學碩士接受執業資格、法學本科或相關工作經驗豐富的非法學本科。滾動審核，額滿即止；語言成績須在申請日前兩年內。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "法學港碩",
+   "港大法學",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v tbd\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM in Corporate and Financial Law</p><div class=\"ap-tags\"><span>只剩補錄</span><span>72 學分</span><span>一年制</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（待批准）</dd><dt>截止</dt><dd class=\"ap-score\">補錄輪 2027 年 2 月 26 日中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學本科二等榮譽或以上</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0，單項不低於 5.5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>雅思要 7 分，現在就要把考試日期訂好。</p>",
+   {
+    "group": "law",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/cfl"
+    },
+    "more": "<p>港大公司法與金融法法學碩士共 72 學分，最少修六門指定課程，包括一門綜合專題。主輪已於 2026 年 12 月 4 日截止。不接受雅思單科重考成績。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "法學港碩",
+   "課業實習",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">能不能兼顧 <i>Study and work</i></span><span class=\"ap-v tbd\">分學期看</span></p><p class=\"ap-en\">Balancing classes and an internship</p><div class=\"ap-tags\"><span>一年很短</span><span>先看課表</span><span>別翹課</span></div><div class=\"ap-g\"><b>怎麼排</b><dl><dt>第一學期</dt><dd class=\"ap-score\">先適應英文文獻和論文，少接工作</dd><dt>第二學期</dt><dd class=\"ap-yes\">把課集中排，留兩三個整天實習</dd><dt>暑假</dt><dd class=\"ap-yes\">全職實習的好時段</dd></dl></div><div class=\"ap-g\"><b>不建議</b><dl><dt>翹課實習</dt><dd class=\"ap-no\">出勤和掛科會影響學籍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能半工半讀，但別指望一開學就靠打工養活自己。</p>",
+   {
+    "group": "law",
+    "chips": []
+   }
+  ],
+  [
+   "法學港碩",
+   "法學崗位",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">投什麼 <i>Roles for law students</i></span><span class=\"ap-v ok\">方向多</span></p><p class=\"ap-en\">Legal internships</p><div class=\"ap-tags\"><span>律所</span><span>公司法務</span><span>合規</span></div><div class=\"ap-g\"><b>可以投</b><dl><dt>律所</dt><dd class=\"ap-score\">內地律所香港或深圳辦公室</dd><dt>企業</dt><dd class=\"ap-score\">法務、合規、合約管理</dd><dt>線上</dt><dd class=\"ap-score\">英語家教、法律翻譯</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>執業</dt><dd class=\"ap-no\">法學碩士不等於香港律師資格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>實習要跟以後的工作有關，單為賺房租去端盤子不划算。</p>",
+   {
+    "group": "law",
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/subject-planning/law/"
+    },
+    "more": "<p>想在香港做律師，須另外符合法學專業證書等要求。站內法學留學頁列有各地律師資格的官方入口。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "法學港碩",
+   "先工作嗎",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">本科直接就業 <i>Work first</i></span><span class=\"ap-v tbd\">兩手準備</span></p><p class=\"ap-en\">Job hunting or a master’s</p><div class=\"ap-tags\"><span>春招</span><span>錄取可等</span><span>不衝突</span></div><div class=\"ap-g\"><b>適合先讀</b><dl><dt>想去大城市</dt><dd class=\"ap-yes\">目標單位卡碩士學歷</dd><dt>想留港</dt><dd class=\"ap-yes\">應屆畢業可申請留港簽證</dd></dl></div><div class=\"ap-g\"><b>適合先工作</b><dl><dt>家裡緊</dt><dd class=\"ap-no\">學費要借錢</dd><dt>方向不定</dt><dd class=\"ap-tbd\">不知道想做什麼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簡歷照投、雅思照考，手上有錄取和工作再選。</p>",
+   {
+    "group": "law",
+    "chips": []
+   }
+  ],
+  [
+   "住宿算帳",
+   "住深圳",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">口岸附近租房 <i>Renting in Shenzhen</i></span><span class=\"ap-v tbd\">看課程</span></p><p class=\"ap-en\">Near Futian or Luohu port</p><div class=\"ap-tags\"><span>單間</span><span>合租</span><span>過關時間</span></div><div class=\"ap-g\"><b>每月租金</b><dl><dt>皇崗單間</dt><dd class=\"ap-fee\">約 ¥3,600–5,000</dd><dt>合租小房</dt><dd class=\"ap-fee\">約 ¥1,500–2,000</dd></dl></div><div class=\"ap-g\"><b>要算進去</b><dl><dt>過關車費</dt><dd class=\"ap-score\">按上課天數算</dd><dt>晚課</dt><dd class=\"ap-no\">先查口岸關閘時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每週只去學校兩三天才划算，天天過關又累又花錢。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.wenweipo.com/a/202608/23/AP6a8a0acfe4b0c1e50025d8da.html"
+    },
+    "more": "<p>香港文匯報 2026 年 8 月報道，口岸一帶長租公寓單間折後約 ¥3,600–4,100，皇崗附近小區單間約四五千元。合租價按安居客網頁所見放盤，隨時變動。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "住宿算帳",
+   "打工抵租",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">算得過來嗎 <i>Can work cover rent</i></span><span class=\"ap-v tbd\">抵得了房租</span></p><p class=\"ap-en\">Rent, not tuition</p><div class=\"ap-tags\"><span>時薪底線</span><span>每週二十小時</span><span>算例</span></div><div class=\"ap-g\"><b>香港兼職算例</b><dl><dt>最低工資</dt><dd class=\"ap-fee\">每小時 HK$43.1</dd><dt>每週 20 小時</dt><dd class=\"ap-fee\">每月約 HK$3,700</dd></dl></div><div class=\"ap-g\"><b>夠付什麼</b><dl><dt>深圳合租</dt><dd class=\"ap-yes\">夠</dd><dt>深圳單間</dt><dd class=\"ap-tbd\">差一點到剛好</dd><dt>學費</dt><dd class=\"ap-no\">不夠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>打工抵房租有機會，學費要先有著落再去。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.labour.gov.hk/common/public/pdf/smw/SMW_Flyer_SC_2026.pdf"
+    },
+    "more": "<p>香港法定最低工資由 2026 年 5 月 1 日起為每小時 43.1 港元。算例按每週 20 小時、每月 4.3 週計，約 3,707 港元，未扣交通及其他開支。英語家教、法律類工作時薪各有不同。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "住宿算帳",
+   "一年預算",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學費加生活 <i>One-year budget</i></span><span class=\"ap-v tbd\">先算總數</span></p><p class=\"ap-en\">Tuition and living costs</p><div class=\"ap-tags\"><span>學費佔大頭</span><span>住深圳較省</span><span>估算</span></div><div class=\"ap-g\"><b>學費</b><dl><dt>城大、中大</dt><dd class=\"ap-fee\">約 HK$21 萬</dd><dt>港大</dt><dd class=\"ap-fee\">約 HK$27 萬</dd></dl></div><div class=\"ap-g\"><b>深圳住宿</b><dl><dt>十二個月</dt><dd class=\"ap-fee\">單間約 ¥4.3–6 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費加深圳單間，一年二十多萬到三十萬人民幣，吃飯交通另計。</p>",
+   {
+    "group": "cost",
+    "chips": [],
+    "more": "<p>學費按 2027 年入學各校公布數字；住宿按每月 ¥3,600–5,000 估算。港元與人民幣按約 0.9 折算，實際匯率會變。</p><p class=\"cd-source\">核對日期 2026-12-23。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "住宿算帳",
+   "說服家長",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">拿什麼去談 <i>Talking to parents</i></span><span class=\"ap-v ok\">帶數字去</span></p><p class=\"ap-en\">What to show them</p><div class=\"ap-tags\"><span>總預算</span><span>時間表</span><span>退路</span></div><div class=\"ap-g\"><b>帶三樣東西</b><dl><dt>一張預算</dt><dd class=\"ap-score\">學費、房租、自己能賺多少</dd><dt>一個期限</dt><dd class=\"ap-score\">例如四月底前拿到錄取再決定</dd><dt>一條退路</dt><dd class=\"ap-score\">同時投簡歷，沒錄取就工作</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>家長猶豫多半是心裡沒底，拿數字談比講道理管用。</p>",
+   {
+    "group": "cost",
     "chips": []
    }
   ],
