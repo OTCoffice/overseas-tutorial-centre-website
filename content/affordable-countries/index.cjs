@@ -50,6 +50,47 @@ const pay = (m, r, i) => m.pay === 'free'
 const old = require('../affordable-study-abroad.json').picks;
 const dl = rows => `<dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
 
+// 2026-12-23 線上檢查：原網址打不開，改連已驗證的首頁（空值＝不顯示官網連結）
+const HREF_FIX = {
+  'www.stuba.sk/english.html': 'https://www.stuba.sk/',
+  'www.uni-goettingen.de/en/': 'https://www.uni-goettingen.de/',
+  'www.ovgu.de/en/': 'https://www.ovgu.de/',
+  'www.frankfurt-university.de/en/': 'https://www.frankfurt-university.de/',
+  'www.aku.sk/en/': 'https://www.aku.sk/',
+  'www.uam.es/uam/estudios/master': 'https://www.uam.es/',
+  'bogazici.edu.tr/en-US/Index': 'https://bogazici.edu.tr/',
+  'www.univ-grenoble-alpes.fr/english/': 'https://www.univ-grenoble-alpes.fr/',
+  'www.u-pec.fr/en': 'https://www.u-pec.fr/',
+  'ue.wroc.pl/en/': 'https://ue.wroc.pl/',
+  'asp.waw.pl/en/': 'https://asp.waw.pl/',
+  'www.kochi-u.ac.jp/english/': 'https://www.kochi-u.ac.jp/',
+  'www.univ-ovidius.ro/en/': 'https://www.univ-ovidius.ro/',
+  'www.uvt.ro/en/': 'https://www.uvt.ro/',
+  'www.ubi.pt/en/': 'https://www.ubi.pt/',
+  'www.tuiasi.ro/en/': 'https://www.tuiasi.ro/',
+  'www.ipp.pt/en': 'https://www.ipp.pt/',
+  'www.smc.edu/international/': 'https://www.smc.edu/',
+  'www.venta.lv/en': 'https://www.venta.lv/',
+  'www.lbhi.is/english': 'https://www.lbhi.is/',
+  'www.vu.edu.au/vu-polytechnic': 'https://www.vu.edu.au/',
+  'www.su.ac.th/en/': 'https://www.su.ac.th/',
+  'www.cmu.ac.th/en/': 'https://www.cmu.ac.th/',
+  'www.umprum.cz/web/en': 'https://www.umprum.cz/',
+  'www.poliba.it/en': 'https://www.poliba.it/',
+  'www.kangwon.ac.kr/english/index.do': 'https://www.kangwon.ac.kr/',
+  'nma.bg/en/': 'https://nma.bg/',
+  'gazi-university.gazi.edu.tr/': 'https://gazi.edu.tr/',
+  'en.ankara.edu.tr/': 'https://www.ankara.edu.tr/',
+  'en.uoc.gr/': 'https://www.uoc.gr/',
+  'www-e.ntust.edu.tw/': 'https://www.ntust.edu.tw/',
+  'inter.msu.ac.th/': 'https://www.msu.ac.th/',
+  'portal3.ipb.pt/index.php/en/': 'https://www.ipb.pt/',
+  'en.psu.ac.th/': ''
+};
+const used = new Set();
+for (const l of Object.values(lists)) for (const r of l) { const k = String(r.href).replace(/^https?:\/\//, '').split('?')[0]; if (k in HREF_FIX) { r.href = HREF_FIX[k]; used.add(k); } }
+for (const k of Object.keys(HREF_FIX)) if (!used.has(k)) console.warn('HREF_FIX 未命中', k);
+
 const countries = meta.map(m => ({ ...m, name: m.zh + '專區', path: BASE + m.slug + '/', kind: m.kind || '公立大學', schools: lists[m.slug] }));
 for (const c of countries) if (!c.schools?.length) throw Error('No schools: ' + c.slug);
 
