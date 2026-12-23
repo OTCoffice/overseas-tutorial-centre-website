@@ -7,7 +7,7 @@ const facts=require('./hero-facts.json')[a.path.slice(0,-1)];
 const d=a.directory;
 const wa='https://wa.me/447947991572?text=';
 const hero=`<section class="page-hero services-hero" data-hero-refined="true" aria-label="韓國設計留學"><div class="band"><div class="service-hero-layout"><div>
-<div class="eyebrow">OTC · 韓國留學</div><h1>韓國設計留學</h1>
+<div class="eyebrow">OTC · 韓國留學</div><h1>韓國設計</h1>
 <h2>本科・插班・碩士・交換</h2><p class="hero-sub">從想做的作品找學系，再比較韓語門檻、實技考試和學費。</p>
 <div class="actions"><a class="btn btn-primary" href="${wa+encodeURIComponent('你好，我想諮詢韓國設計留學')}">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/countries/south-korea/" title="韓國留學">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div>
 <a class="kad-link" href="https://www.topik.go.kr/" target="_blank" rel="noopener">TOPIK 官網 ↗</a></div><aside class="service-hero-panel"></aside></div></div></section>`;
@@ -20,7 +20,8 @@ const cards=d.cards.filter(c=>c.mini).map(c=>({
 }));
 const group=(tab,title)=>`<section class="kad-info" id="${tab}"><h2>${title}</h2>${d.cards.filter(c=>c.tab===tab).map(c=>`<details id="${c.id}"><summary>${c.title}</summary>${c.steps?renderSteps(c.steps):''}${c.desc}${c.primary?'<a href="'+c.primary.href+'">官方說明 ↗</a>':''}</details>`).join('')}</section>`;
 const route=d.cards[0];
-const footer=`<section class="kad-info" id="${route.id}"><h2>按學歷選路線</h2>${renderSteps(route.steps)}</section>`+
+const footer=`<section class="kad-info" id="gpa"><h2>碩士績點</h2>${a.masterGpa}</section>`+
+ `<section class="kad-info" id="${route.id}"><h2>按學歷選路線</h2>${renderSteps(route.steps)}</section>`+
  group('portfolio','作品集與韓語')+group('cost','學費與生活預算')+group('service','申請服務')+d.footer;
 const dir=renderCardDirectory({title:'院校比較',tabs:[{id:'design',label:'設計學系'},{id:'arts',label:'藝術與實務'}],
  groups:[{id:'seoul',label:'設計學系',desc:'視覺傳達、工業設計與數碼媒體'},{id:'arts',label:'藝術實務',desc:'影視、表演與跨領域設計'}],
