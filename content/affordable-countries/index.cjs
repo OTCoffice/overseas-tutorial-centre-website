@@ -15,8 +15,8 @@ for (const line of (read('europe.txt') + '\n' + read('world.txt')).split('\n')) 
   if (!l) continue;
   if (l[0] === '@') { lists[cur = l.slice(1)] = []; continue; }
   if (l[0] === '#') { grp = l.slice(1); continue; }
-  const [zh, en, loc, href, prog, fee] = l.split('|');
-  lists[cur].push({ grp, zh, en, loc, href, prog, fee });
+  const [zh, en, loc, href, prog, fee, req] = l.split('|');
+  lists[cur].push({ grp, zh, en, loc, href, prog, fee, req });
 }
 // 德國：沿用德國院校庫，只收免學費及巴符州等低收費公立校
 lists.germany = require('../germany-universities.json').records

@@ -10,7 +10,7 @@
   "socialImageSource": "share-only",
   "socialTitleZh": "專科出國",
   "name": "專科出國",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "programmes": [
     {
       "id": "my-segi",
@@ -241,6 +241,52 @@
         ]
       ],
       "checked": "2026-12-21"
+    },
+    {
+      "id": "my-imu-biovet",
+      "subject": "malaysia",
+      "region": "馬來西亞 · 吉隆坡",
+      "badge": "動物相關",
+      "code": "國際醫藥大學 IMU",
+      "title": "生物獸醫學士",
+      "chips": [
+        "3 年",
+        "英語授課",
+        "3／9 月入學"
+      ],
+      "intro": "寵物醫療、畜牧獸醫專科生想繼續讀動物方向可看。學費遠高於 15 萬預算，讀完也不是執業獸醫。",
+      "facts": [
+        [
+          "背景",
+          "相關專科，CGPA 2.75 以上；低於 2.75 須有 3 年同行經驗"
+        ],
+        [
+          "學費",
+          "全程 RM 252,900（2027，未含 6% 服務稅）"
+        ],
+        [
+          "語言",
+          "雅思 5.5"
+        ]
+      ],
+      "url": "https://imu.edu.my/academics/undergraduate/bioveterinary-science/",
+      "details": [
+        [
+          "能不能當獸醫",
+          "校方列明畢業可做獸醫助理、研究助理或化驗室技術員；要當獸醫須再讀獸醫學位。轉入英國合作大學獸醫學位時，雅思要求為 7.0。"
+        ],
+        [
+          "學分減免",
+          "課程頁沒有列明專科可直入大二，按 3 年準備；能否減免由校方按成績單決定。"
+        ]
+      ],
+      "sources": [
+        [
+          "IMU 生物獸醫學士",
+          "https://imu.edu.my/academics/undergraduate/bioveterinary-science/"
+        ]
+      ],
+      "checked": "2026-12-23"
     },
     {
       "id": "kr-cheongju-1y",
@@ -1464,7 +1510,7 @@
       "id": "routes",
       "tab": "plan",
       "title": "各地本科學制與語言要求",
-      "desc": "<table><thead><tr><th>路線</th><th>大專畢業後</th><th>語言</th></tr></thead><tbody><tr><td>韓國插大四</td><td>符合插班條件的三年制專科，再讀 1 年</td><td>部分雙語項目入學免韓語成績</td></tr><tr><td>馬來西亞插大二</td><td>再讀約 2 年</td><td>英語，按課程</td></tr><tr><td>英國 Top-up</td><td>最後一年，約 1 年拿學士</td><td>雅思，按課程</td></tr><tr><td>英國插大二</td><td>再讀 2 年</td><td>雅思，按課程</td></tr><tr><td>韓國插班（편입）</td><td>多插大三，再讀 2 年</td><td>TOPIK 3–4 級為主</td></tr><tr><td>澳洲學分減免</td><td>如獲減免 1 年，三年制本科還需約 2 年</td><td>雅思，按課程</td></tr></tbody></table><p>年級和可減學分按專業是否對口、成績及學校政策逐份評估，表中只是常見情況。</p>"
+      "desc": "<table><thead><tr><th>路線</th><th>大專畢業後</th><th>語言</th></tr></thead><tbody><tr><td>韓國插大四</td><td>符合插班條件的三年制專科，再讀 1 年</td><td>部分雙語項目入學免韓語成績</td></tr><tr><td>馬來西亞插大二</td><td>再讀約 2 年</td><td>英語，按課程</td></tr><tr><td>英國 Top-up</td><td>最後一年，約 1 年拿學士</td><td>雅思，按課程</td></tr><tr><td>英國插大二</td><td>再讀 2 年</td><td>雅思，按課程</td></tr><tr><td>韓國插班（편입）</td><td>多插大三，再讀 2 年</td><td>TOPIK 3–4 級為主</td></tr><tr><td>澳洲學分減免</td><td>如獲減免 1 年，三年制本科還需約 2 年</td><td>雅思，按課程</td></tr></tbody></table><p>年級和可減學分按專業是否對口、成績及學校政策逐份評估，表中只是常見情況。</p><h4 id=\"pet-care\">寵物醫療專科</h4><p>先看執業獸醫資格考試。2026 年公告列明，專業在報考目錄內的大專畢業生及全日制在校生都可報名，目錄包括寵物醫療技術、寵物臨床診療技術、畜牧獸醫等；當年報名期為 1 月 5 日至 16 日，2027 年安排以新公告為準。<a href=\"https://www.moa.gov.cn/govpublic/xmsyj/202512/t20251225_6480142.htm\" target=\"_blank\" rel=\"noopener\">農業農村部公告 ↗</a></p><p>海外對口的專升本很少。想讀學士可看<a href=\"#my-imu-biovet\">馬來西亞生物獸醫</a>；想邊做邊學可看<a href=\"/zh/services/germany-animal-care-ausbildung/\">德國動物護理</a>，須先學德語。轉讀商管等專業，預算較易控制。</p>"
     },
     {
       "id": "work-study",

@@ -10,7 +10,7 @@
  "socialImageSource": "share-only",
  "socialTitleZh": "港碩申請",
  "name": "港碩申請",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "programmes": [
   {
    "id": "gba-cs-hku",
@@ -656,34 +656,38 @@
    "id": "cuhk-llm",
    "subject": "cuhk",
    "region": "香港 · 中大法律學院",
-   "badge": "往屆參考",
+   "badge": "2027 入學",
    "code": "中大法律學院",
    "title": "普通法法學碩士 LLM",
    "chips": [
     "法律本科",
     "一年制",
-    "HK$192,000"
+    "HK$211,200"
    ],
-   "intro": "給已有法律學位的人（如內地法學本科）讀普通法，2026-27 學年全程學費 HK$192,000，全日制分兩期繳。",
+   "intro": "給已有法律學位的人（如內地法學本科）讀普通法，2027/28 學年全程學費 HK$211,200；首輪 2027 年 1 月 31 日截止。",
    "facts": [
     [
      "學費",
-     "HK$192,000（全程，2026-27）"
+     "HK$211,200（全程，2027/28）"
+    ],
+    [
+     "截止",
+     "1/31、2/28、4/9 三輪"
     ],
     [
      "對象",
      "已有法律學位"
     ],
     [
-     "後續",
-     "可讀 MPhil／PhD"
+     "語言",
+     "雅思 6.5"
     ]
    ],
    "url": "https://www.law.cuhk.edu.hk/app/master-of-laws-llm-in-common-law",
    "details": [
     [
-     "學費",
-     "中大法律學院：普通法 LLM 2026-27 學年學費 HK$192,000（規定修業期內全程），全日制分兩期。"
+     "學費與截止",
+     "中大法律學院：LLM 2027/28 學年全程 HK$211,200；分三輪申請，2027-01-31、02-28、04-09。"
     ]
    ],
    "sources": [
@@ -1248,7 +1252,7 @@
    "id": "cityu-llm",
    "subject": "cityu",
    "region": "香港 · 城大法律學院",
-   "badge": "往屆參考",
+   "badge": "2027 入學",
    "code": "城大法律學院",
    "title": "法學碩士 LLM",
    "chips": [
@@ -1256,35 +1260,43 @@
     "24 學分",
     "4/30 截止"
    ],
-   "intro": "已有法律學位可讀，2026 入學每學分 HK$8,000，最少 24 學分（約 HK$192,000）；非本地生 2026 年 4 月 30 日截止。",
+   "intro": "已有法律學位可讀，2027 入學每學分 HK$8,600，最少 24 學分（約 HK$206,400）；非本地生 2027 年 4 月 30 日截止。",
    "facts": [
     [
      "學費",
-     "HK$8,000／學分 × 24 學分"
+     "HK$8,600／學分 × 24 學分（約 HK$206,400）"
     ],
     [
      "截止",
-     "2026 非本地 4/30、本地 6/30"
+     "2027 非本地 4/30、本地 6/30"
     ],
     [
-     "對象",
-     "已有法律學位"
+     "成績",
+     "法律榮譽學位或同等；未列均分線"
+    ],
+    [
+     "語言",
+     "雅思 6.5／托福 88（新版 4.5）／六級 520"
     ]
    ],
-   "url": "https://www.cityu.edu.hk/zh-cn/slw/prospective-students/postgraduate-programmes/master-laws-llm",
+   "url": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm",
    "details": [
     [
      "學費與截止",
-     "城大法律學院：2026 入學 LLM 每學分 HK$8,000，最少 24 學分；非本地申請 2026-04-30、本地 2026-06-30 截止。"
+     "2027 入學 LLM 每學分 HK$8,600，畢業需 24 或 30 學分；非本地申請 2027-04-30、本地 2027-06-30 截止，滾動審核。"
+    ],
+    [
+     "選科限制",
+     "內地法學本科不可選中國法與比較法方向。不收雅思線上考試及單科重考成績。"
     ]
    ],
    "sources": [
     [
      "CityU LLM",
-     "https://www.cityu.edu.hk/zh-cn/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+     "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
     ]
    ],
-   "focus": "已有法律學位可考慮 LLM，以下費用及日期屬往屆。",
+   "focus": "已有法律學位，想在香港讀一年法學碩士，可放進名單。",
    "en": "Master of Laws"
   },
   {
