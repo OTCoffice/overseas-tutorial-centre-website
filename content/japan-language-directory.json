@@ -57,12 +57,12 @@
         "region": "大阪",
         "title": "大阪YMCA",
         "chips": [],
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大阪YMCA學院<i>Osaka YMCA Gakuin</i></span><span class=\"ap-qs\">台生 89 人</span></p><p class=\"ap-en\">Career Practical Japanese / University Preparatory</p><div class=\"ap-tags\"><span>升學或實用</span><span>四季入學</span><span>非營利</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>大阪府 大阪市｜Osaka</dd><dt>學制</dt><dd>實用日本語學科 1／1.5／2 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥1,630,000／2年（實用）；¥1,710,000／2年（升學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業（12年學歷）</dd><dt>日語</dt><dd class=\"ap-score\">未列分數線，書面審查</dd><dt>入學</dt><dd>實用科 1、4、7、10 月；升學科 4、10 月</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>同一間學校分「升學」和「實用會話＋就業」兩條線，不考大學的學生可選實用科；台灣在籍學生 89 人。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大阪YMCA學院<i>Osaka YMCA Gakuin</i></span><span class=\"ap-qs\">台生 89 人</span></p><p class=\"ap-en\">Career Practical Japanese / University Preparatory</p><div class=\"ap-tags\"><span>升學或實用</span><span>四季入學</span><span>非營利</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地點</dt><dd>大阪府 大阪市｜Osaka</dd><dt>學制</dt><dd>實用日本語學科 1／1.5／2 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥1,630,000／2年（實用）；¥1,710,000／2年（升學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">高中畢業（12年學歷）</dd><dt>日語</dt><dd class=\"ap-score\">N5 或學滿 150 小時</dd><dt>入學</dt><dd>實用科 1、4、7、10 月；升學科 4、10 月</dd><dt>報名</dt><dd class=\"ap-yes\">7 月班：12 月中至 3 月初</dd></dl></div><p class=\"ap-hl\"><b>學校特色：</b>同一間學校分「升學」和「實用會話＋就業」兩條線，不考大學的學生可選實用科；台灣在籍學生 89 人。</p>",
         "primary": {
           "label": "官方說明",
-          "href": "https://osakaymca.ac.jp/nihongo/en/"
+          "href": "https://osakaymca.ac.jp/nihongo/"
         },
-        "more": "<p><strong>中文摘要</strong></p><ul><li>日振協名錄列出認定課程、修業期間、入學月份及首付納付金合計（選考料＋入學金＋授業料＋其他）。</li><li>2025 年 7 月名錄資料：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=330\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li></ul><p><small>來源：日本語教育振興協會名錄。核對：2026-12-07。學費以校方當期報價為準。</small></p>"
+        "more": "<p><strong>中文摘要</strong></p><ul><li>日振協名錄列出認定課程、修業期間、入學月份及首付納付金合計（選考料＋入學金＋授業料＋其他）。</li><li>2025 年 7 月名錄資料：<a href=\"https://www.nisshinkyo.org/search/college.php?lng=1&id=330\" target=\"_blank\" rel=\"noopener\">名錄頁</a>。</li><li>招生簡章：7 月班 12 月中至 3 月上旬或中旬（按國籍），10 月班 2 月下旬至 5 月上旬或中旬，1 月班 6 月上旬至 9 月上旬或中旬，額滿提前截止。</li><li>實用科就業方向另要求大學畢業；語言方向一年課程須 N5 或 150 小時。</li><li>學校介紹的宿舍月租約 ¥29,000–47,000。</li></ul><p><small>來源：日本語教育振興協會名錄。核對：2026-12-23。學費以校方當期報價為準。</small></p>"
       },
       {
         "tab": "pick",
@@ -2516,6 +2516,26 @@
         "req": "高中畢業（12年學歷）",
         "tag": "升學課程",
         "href": "https://www.naganuma-school.ac.jp/jp/wp-content/uploads/sites/2/2026/07/EN_2027.pdf"
+      },
+      {
+        "tab": "guide",
+        "group": "guide",
+        "id": "tokyo-osaka",
+        "region": "城市",
+        "title": "東京大阪",
+        "chips": [
+          "房租差四萬",
+          "時薪差不多",
+          "學費相近"
+        ],
+        "desc": "<p>大阪單身公寓平均月租約 ¥75,000，東京 23 區約 ¥115,000，每月差約 4 萬日圓。最低時薪大阪 ¥1,231、東京 ¥1,280，只差 49 日圓。預算緊選大阪；想進東京的大學或公司，選東京。</p>",
+        "note": "東京、大阪二選一",
+        "noteLabel": "適合",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.saikaihatsu-times.com/kaiuri/chintai-souba-kansai"
+        },
+        "more": "<ul><li>房租為 2026 年 10 月 30 平方米以下公寓的平均放盤租金，含管理費；老房子、分租公寓和宿舍更便宜。</li><li>最低時薪自 2026 年 10 月 1 日起適用。上課期間每週最多打工 28 小時，按最低時薪和每月 4.3 週計，大阪約 ¥148,000，東京約 ¥154,000，未扣稅。</li><li>兩地語校學費差不多，兩年多在 ¥130 萬至 185 萬。</li><li>東京語校和升學補習班最多；大阪去京都、神戶約半小時至一小時。</li></ul><p><small>來源：At Home 募集家賃調查轉載、日本各地最低工資公告。核對：2026-12-23。</small></p>"
       },
       {
         "tab": "guide",
