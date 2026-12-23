@@ -36,10 +36,13 @@ lists.spain = require('../spain-study.json').programmes.filter(r => r.badge === 
   zh: r.zh, en: r.enName, loc: r.region, href: r.url, prog: r.intro, fee: r.fee, req: r.background + '；' + r.language }));
 // 馬來西亞：沿用馬來西亞院校目錄的公立大學
 const myZh = { UM: '馬來亞大學', UKM: '馬來西亞國民大學', UPM: '馬來西亞博特拉大學', USM: '馬來西亞理科大學', UTM: '馬來西亞理工大學', IIUM: '馬來西亞國際伊斯蘭大學', UUM: '馬來西亞北方大學', UNIMAS: '馬來西亞砂拉越大學', UMS: '馬來西亞沙巴大學', UPSI: '蘇丹依德理斯教育大學', UiTM: '瑪拉工藝大學', USIM: '馬來西亞伊斯蘭科學大學', UMT: '馬來西亞登嘉樓大學', UTHM: '馬來西亞敦胡先翁大學', UTeM: '馬來西亞馬六甲技術大學', UMPSA: '馬來西亞彭亨大學', UniMAP: '馬來西亞玻璃市大學', UniSZA: '蘇丹再納阿比丁大學', UMK: '馬來西亞吉蘭丹大學' };
-const myFee = { UM: '文科本科全程約 US$11,800；電機約 US$21,500', USM: '文科本科全程約 US$9,600；電機約 US$18,000', UTM: '電機本科全程約 US$19,700', UKM: '理科本科約 RM 10,600–10,800／學期（2024/25）', UMPSA: '電腦科學本科全程 RM 77,795', UPSI: '理科文憑全程 RM 33,000（2026）；本科另列' };
+const myFee = { UiTM: '以官網為準（國際生多讀研究生課程）', UM: '全程：英語文學 RM 60,900、馬來研究 RM 76,300、電腦 RM 89,200（2025/26）', UKM: '理科本科約 RM 10,600–10,800／學期（2024/25）', UPM: '約 RM 12,000–24,000／年（第三方）', USM: '文科本科全程約 US$9,600；電機約 US$18,000', UTM: '全程：管理 RM 52,428、理科 RM 68,264、工程 RM 81,196',
+  IIUM: '四年全程 RM 71,665 起；工程 RM 111,965（第三方）', UUM: '約 RM 8,400–10,000／年（第三方）', UNIMAS: '全程 RM 50,000–55,000（2025/26 社科商科）', UMS: '四年全程：文科 RM 23,605、理科 RM 29,701、工程 RM 36,869（校方表，年份未註）', UPSI: '多媒體本科全程 RM 44,000（2026）', USIM: '全程 RM 30,810–55,060（醫牙除外）', UMT: '約 RM 8,560／年（第三方）',
+  UTHM: '應用科學全程約 RM 28,073（三年）、RM 36,053（四年），含稅（2025/26）', UTeM: '工程 RM 4,000、電腦及科技管理 RM 3,500／學期（校方表，年份未註）', UMPSA: '全程：電腦、管理 RM 77,795；工程 RM 83,795（2025/26）', UniMAP: '工程 RM 4,520／年＋註冊費 RM 3,380（2022 表）', UniSZA: '約 RM 5,000–6,500／學期（2024，醫科除外）', UMK: '八學期全程：社科 RM 24,585、理科 RM 27,465（校方表，年份未註）' };
 lists.malaysia = require('../malaysia-study-directory.json').cards.filter(c => c[0] === '公立大學').map(c => {
   const m = c[3].match(/<p>(.*?)（(\w+)）。(.*?)<\/p>/);
   if (!m || !myZh[m[2]]) return null;
+  if (!myFee[m[2]]) throw Error('缺學費 ' + m[2]);
   return { grp: ['UM', 'UKM', 'UPM', 'USM', 'UTM'].includes(m[2]) ? '研究大學' : /TeM|THM|MAP|MPSA/.test(m[2]) ? '工程大學' : '綜合專門', zh: myZh[m[2]], en: `${m[1]} (${m[2]})`, loc: c[2].split(' · ')[1], href: c[4].primary.href, prog: m[3], fee: myFee[m[2]] };
 }).filter(Boolean);
 
