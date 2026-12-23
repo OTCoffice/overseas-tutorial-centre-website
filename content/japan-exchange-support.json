@@ -93,7 +93,7 @@
         "group": "routes",
         "region": "交換途徑",
         "title": "校際交換",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校際交換 <i>Exchange</i></span><span class=\"ap-v ok\">首選</span></p><p class=\"ap-en\">Student Exchange</p><div class=\"ap-tags\"><span>母校協議</span><span>免學費</span><span>學分好認</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>名額</dt><dd class=\"ap-tbd\">母校與日本大學有協議才有</dd><dt>學費</dt><dd class=\"ap-yes\">一般在母校繳，日本學校免收</dd><dt>報名</dt><dd>經母校提名</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先問母校國際處，也問所屬學院，有些名額只在學院公布。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校際交換 <i>Exchange</i></span><span class=\"ap-v ok\">首選</span></p><p class=\"ap-en\">Student Exchange</p><div class=\"ap-tags\"><span>母校協議</span><span>免學費</span><span>學分好認</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>名額</dt><dd class=\"ap-tbd\">母校與日本大學有協議才有</dd><dt>學費</dt><dd class=\"ap-yes\">一般在母校繳，日本學校免收</dd><dt>報名</dt><dd>經母校提名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問母校國際處，也問所屬學院，有些名額只在學院公布。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -107,7 +107,7 @@
         "group": "routes",
         "region": "交換途徑",
         "title": "自費短留",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自費短期留學 <i>Fee-paying Student</i></span><span class=\"ap-v ok\">沒協議可走</span></p><p class=\"ap-en\">Independent Applicant</p><div class=\"ap-tags\"><span>個人申請</span><span>半年或一年</span><span>自付學費</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>對象</dt><dd class=\"ap-yes\">母校與該校沒有協議的在讀大學生</dd><dt>學費</dt><dd class=\"ap-fee\">付給日本學校</dd><dt>學分</dt><dd class=\"ap-tbd\">看課程，回校能否認可須母校先批</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學校沒有日本名額，就走這條，保留國內學籍出去半年到一年。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自費短期留學 <i>Fee-paying Student</i></span><span class=\"ap-v ok\">沒協議可走</span></p><p class=\"ap-en\">Independent Applicant</p><div class=\"ap-tags\"><span>個人申請</span><span>半年或一年</span><span>自付學費</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>對象</dt><dd class=\"ap-yes\">母校與該校沒有協議的在讀大學生</dd><dt>學費</dt><dd class=\"ap-fee\">付給日本學校</dd><dt>學分</dt><dd class=\"ap-tbd\">看課程，回校能否認可須母校先批</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校沒有日本名額，就走這條，保留國內學籍出去半年到一年。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -121,7 +121,7 @@
         "group": "routes",
         "region": "交換途徑",
         "title": "修讀單科",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科目等履修 <i>Credit-earning Student</i></span><span class=\"ap-v tbd\">看課時</span></p><p class=\"ap-en\">Non-matriculated Student</p><div class=\"ap-tags\"><span>可拿學分</span><span>按課收費</span><span>每週10小時</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>學分</dt><dd class=\"ap-yes\">可以取得</dd><dt>簽證</dt><dd class=\"ap-tbd\">留學身分須每週上課 10 小時以上</dd><dt>旁聽生</dt><dd class=\"ap-no\">只聽課，不能拿學分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>只選一兩門課不夠辦留學簽證，課要選滿。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科目等履修 <i>Credit-earning Student</i></span><span class=\"ap-v tbd\">看課時</span></p><p class=\"ap-en\">Non-matriculated Student</p><div class=\"ap-tags\"><span>可拿學分</span><span>按課收費</span><span>每週10小時</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>學分</dt><dd class=\"ap-yes\">可以取得</dd><dt>簽證</dt><dd class=\"ap-tbd\">留學身分須每週上課 10 小時以上</dd><dt>旁聽生</dt><dd class=\"ap-no\">只聽課，不能拿學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只選一兩門課不夠辦留學簽證，課要選滿。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -135,7 +135,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "國際教養",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">School of International Liberal Studies · Independent</p><div class=\"ap-tags\"><span>英語授課</span><span>半年或一年</span><span>2/22截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">870,000 日圓／半年；1,690,000 日圓／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 3.0／4.0，申請時已讀完一學期</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 80（新制 4.0）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>專收非協議校學生，現在準備正好趕上 1 月 22 日開放。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">School of International Liberal Studies · Independent</p><div class=\"ap-tags\"><span>英語授課</span><span>半年或一年</span><span>2/22截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">870,000 日圓／半年；1,690,000 日圓／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 3.0／4.0，申請時已讀完一學期</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 80（新制 4.0）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專收非協議校學生，現在準備正好趕上 1 月 22 日開放。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -149,7 +149,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "日語課程",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">Japanese Language Program</p><div class=\"ap-tags\"><span>日語八級</span><span>半年或一年</span><span>4/8截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月（4 月入學已截止）</dd><dt>學費</dt><dd class=\"ap-fee\">531,200 日圓／半年；1,030,400 日圓／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，須有日本大學入學資格</dd><dt>語言</dt><dd class=\"ap-score\">辦留學簽證須交日語 A1 或以上證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>考過日語等級考試的，可用成績單申請。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-qs\">QS 2027 第 201</span></p><p class=\"ap-en\">Japanese Language Program</p><div class=\"ap-tags\"><span>日語八級</span><span>半年或一年</span><span>4/8截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月（4 月入學已截止）</dd><dt>學費</dt><dd class=\"ap-fee\">531,200 日圓／半年；1,030,400 日圓／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，須有日本大學入學資格</dd><dt>語言</dt><dd class=\"ap-score\">辦留學簽證須交日語 A1 或以上證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考過日語等級考試的，可用成績單申請。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -163,7 +163,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "日語集中",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">上智大學 <i>Sophia University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">Japanese Intensive Track · Non-degree</p><div class=\"ap-tags\"><span>日語集中</span><span>半年或一年</span><span>3/19截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">413,000 日圓／學期（2026 年度）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，須已讀完一學期</dd><dt>語言</dt><dd class=\"ap-score\">日語 N5；另交雅思 5.5 或托福 72，有 N2 可免</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>學日語的學生很合適，有 N2 就不用再考英語。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">上智大學 <i>Sophia University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">Japanese Intensive Track · Non-degree</p><div class=\"ap-tags\"><span>日語集中</span><span>半年或一年</span><span>3/19截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">413,000 日圓／學期（2026 年度）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，須已讀完一學期</dd><dt>語言</dt><dd class=\"ap-score\">日語 N5；另交雅思 5.5 或托福 72，有 N2 可免</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學日語的學生很合適，有 N2 就不用再考英語。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -177,7 +177,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "英語課程",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">上智大學 <i>Sophia University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">English Track · Faculty of Liberal Arts</p><div class=\"ap-tags\"><span>英語授課</span><span>半年或一年</span><span>3/19截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">721,000 日圓／學期（2026 年度）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，須已讀完一學期</dd><dt>語言</dt><dd class=\"ap-score\">須交雅思或托福，手冊未列最低分</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想在東京用英語讀文科、社科，可以跟早稻田一起申。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">上智大學 <i>Sophia University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">English Track · Faculty of Liberal Arts</p><div class=\"ap-tags\"><span>英語授課</span><span>半年或一年</span><span>3/19截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">721,000 日圓／學期（2026 年度）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，須已讀完一學期</dd><dt>語言</dt><dd class=\"ap-score\">須交雅思或托福，手冊未列最低分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想在東京用英語讀文科、社科，可以跟早稻田一起申。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -191,7 +191,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "法政私費",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法政大學 <i>Hosei University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">ESOP · Visiting International Student</p><div class=\"ap-tags\"><span>英日授課</span><span>半年或一年</span><span>3/25截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">按學部收費，以學校學費頁為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線</dd><dt>語言</dt><dd class=\"ap-score\">日語授課 N2；英語授課須交英語能力證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有 N2 可以跟日本學生一起上課。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法政大學 <i>Hosei University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">ESOP · Visiting International Student</p><div class=\"ap-tags\"><span>英日授課</span><span>半年或一年</span><span>3/25截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">按學部收費，以學校學費頁為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線</dd><dt>語言</dt><dd class=\"ap-score\">日語授課 N2；英語授課須交英語能力證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有 N2 可以跟日本學生一起上課。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -205,7 +205,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "國際日本",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">明治大學 <i>Meiji University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">School of Global Japanese Studies · Non-degree</p><div class=\"ap-tags\"><span>英語授課</span><span>按學分收</span><span>3/15截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">30,500 日圓／學分＋入學金 20,000 日圓</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 2.80</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 80</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想研究動漫、流行文化，看這個學部；辦留學簽證至少要選 6 門課。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">明治大學 <i>Meiji University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">School of Global Japanese Studies · Non-degree</p><div class=\"ap-tags\"><span>英語授課</span><span>按學分收</span><span>3/15截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">30,500 日圓／學分＋入學金 20,000 日圓</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 2.80</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 80</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想研究動漫、流行文化，看這個學部；辦留學簽證至少要選 6 門課。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -219,7 +219,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "國際學生",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">明治學院大學 <i>Meiji Gakuin University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">International Student Program</p><div class=\"ap-tags\"><span>英日授課</span><span>半年或一年</span><span>3月申請</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">以學校國際中心報價為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 2.0／4.0</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；日語 N4 或讀過一年日語</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>均分門檻最低，非協議校學生要多交一封推薦信。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">明治學院大學 <i>Meiji Gakuin University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">International Student Program</p><div class=\"ap-tags\"><span>英日授課</span><span>半年或一年</span><span>3月申請</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">以學校國際中心報價為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 2.0／4.0</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；日語 N4 或讀過一年日語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>均分門檻最低，非協議校學生要多交一封推薦信。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -233,7 +233,7 @@
         "group": "tokyo",
         "region": "東京院校",
         "title": "一年課程",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國際基督教大學 <i>International Christian University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">Independent One-Year-Regular</p><div class=\"ap-tags\"><span>英語授課</span><span>一年</span><span>2/25截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">1,707,000 日圓／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，須讀完大學一年</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79（舊制）</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>小班博雅大學，費用高，只收讀滿一年的。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國際基督教大學 <i>International Christian University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">Independent One-Year-Regular</p><div class=\"ap-tags\"><span>英語授課</span><span>一年</span><span>2/25截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">1,707,000 日圓／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，須讀完大學一年</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79（舊制）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>小班博雅大學，費用高，只收讀滿一年的。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -247,7 +247,7 @@
         "group": "kansai",
         "region": "關西院校",
         "title": "別科日語",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">京都外國語大學 <i>Kyoto University of Foreign Studies</i></span><span class=\"ap-v tbd\">日語別科</span></p><p class=\"ap-en\">Japanese Studies Program (Bekka)</p><div class=\"ap-tags\"><span>日語課程</span><span>京都市區</span><span>按學期收</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">800,000 日圓／年，含入學金 120,000 日圓</dd><dt>生活費</dt><dd>約 150,000 日圓／月（含住宿）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以當年招生要項為準</dd><dt>語言</dt><dd class=\"ap-score\">以當年招生要項為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想住京都又主要學日語，可以看別科，能否只讀半年要先問學校。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">京都外國語大學 <i>Kyoto University of Foreign Studies</i></span><span class=\"ap-v tbd\">日語別科</span></p><p class=\"ap-en\">Japanese Studies Program (Bekka)</p><div class=\"ap-tags\"><span>日語課程</span><span>京都市區</span><span>按學期收</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">800,000 日圓／年，含入學金 120,000 日圓</dd><dt>生活費</dt><dd>約 150,000 日圓／月（含住宿）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以當年招生要項為準</dd><dt>語言</dt><dd class=\"ap-score\">以當年招生要項為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想住京都又主要學日語，可以看別科，能否只讀半年要先問學校。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -261,7 +261,7 @@
         "group": "kansai",
         "region": "關西院校",
         "title": "別科升學",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">關西大學 <i>Kansai University</i></span><span class=\"ap-v tbd\">升學為主</span></p><p class=\"ap-en\">Preparatory Course (Bekka)</p><div class=\"ap-tags\"><span>升學日語</span><span>大阪</span><span>4/20截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">以招生要項為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">12 年學校教育</dd><dt>語言</dt><dd class=\"ap-score\">日語學滿 300 小時，或 N4 程度</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>主要給想升讀日本大學或研究所的人，只想交換半年的不合適。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">關西大學 <i>Kansai University</i></span><span class=\"ap-v tbd\">升學為主</span></p><p class=\"ap-en\">Preparatory Course (Bekka)</p><div class=\"ap-tags\"><span>升學日語</span><span>大阪</span><span>4/20截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>入學</dt><dd>2027 年 9 月</dd><dt>學費</dt><dd class=\"ap-fee\">以招生要項為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">12 年學校教育</dd><dt>語言</dt><dd class=\"ap-score\">日語學滿 300 小時，或 N4 程度</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>主要給想升讀日本大學或研究所的人，只想交換半年的不合適。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -275,7 +275,7 @@
         "group": "short",
         "region": "短期課程",
         "title": "早大夏季",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">Short-term Japanese Program · Summer 2027</p><div class=\"ap-tags\"><span>三週</span><span>日語三級</span><span>3/4截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>日期</dt><dd>2027 年 7 月 1 日至 20 日</dd><dt>學費</dt><dd class=\"ap-fee\">116,700 日圓＋審查費 25,000 日圓</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，須有日本大學入學資格</dd><dt>語言</dt><dd class=\"ap-score\">零基礎也有班</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>請不了一學期的假，暑假去三週最省事。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-v ok\">收非協議校</span></p><p class=\"ap-en\">Short-term Japanese Program · Summer 2027</p><div class=\"ap-tags\"><span>三週</span><span>日語三級</span><span>3/4截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>日期</dt><dd>2027 年 7 月 1 日至 20 日</dd><dt>學費</dt><dd class=\"ap-fee\">116,700 日圓＋審查費 25,000 日圓</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，須有日本大學入學資格</dd><dt>語言</dt><dd class=\"ap-score\">零基礎也有班</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>請不了一學期的假，暑假去三週最省事。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -289,7 +289,7 @@
         "group": "short",
         "region": "短期課程",
         "title": "南山夏季",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南山大學 <i>Nanzan University</i></span><span class=\"ap-v ok\">自費可報</span></p><p class=\"ap-en\">Center for Japanese Studies · Summer 2027</p><div class=\"ap-tags\"><span>八週</span><span>名古屋</span><span>2/14截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>日期</dt><dd>2027 年 6 月至 7 月</dd><dt>學費</dt><dd class=\"ap-fee\">280,000 日圓，連住宿合計約 437,390 日圓起</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 3.0／4.0</dd><dt>語言</dt><dd class=\"ap-score\">日語或英語足以上課</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>八週密集班，能一口氣補日語。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南山大學 <i>Nanzan University</i></span><span class=\"ap-v ok\">自費可報</span></p><p class=\"ap-en\">Center for Japanese Studies · Summer 2027</p><div class=\"ap-tags\"><span>八週</span><span>名古屋</span><span>2/14截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>日期</dt><dd>2027 年 6 月至 7 月</dd><dt>學費</dt><dd class=\"ap-fee\">280,000 日圓，連住宿合計約 437,390 日圓起</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">GPA 3.0／4.0</dd><dt>語言</dt><dd class=\"ap-score\">日語或英語足以上課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>八週密集班，能一口氣補日語。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -303,7 +303,7 @@
         "group": "short",
         "region": "短期課程",
         "title": "明治短期",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">明治大學 <i>Meiji University</i></span><span class=\"ap-v tbd\">協議校優先</span></p><p class=\"ap-en\">Short-term Japanese Language Program</p><div class=\"ap-tags\"><span>兩週</span><span>有東京遊</span><span>待公布</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>日期</dt><dd>2027 年夏季待公布（2026 年為 7/27–8/7）</dd><dt>費用</dt><dd class=\"ap-fee\">90,000 日圓，不含住宿</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">海外大學在讀</dd><dt>語言</dt><dd class=\"ap-score\">日語 N4 至 N2 程度</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>價錢低，但協議校學生優先，當備選。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">明治大學 <i>Meiji University</i></span><span class=\"ap-v tbd\">協議校優先</span></p><p class=\"ap-en\">Short-term Japanese Language Program</p><div class=\"ap-tags\"><span>兩週</span><span>有東京遊</span><span>待公布</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>日期</dt><dd>2027 年夏季待公布（2026 年為 7/27–8/7）</dd><dt>費用</dt><dd class=\"ap-fee\">90,000 日圓，不含住宿</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">海外大學在讀</dd><dt>語言</dt><dd class=\"ap-score\">日語 N4 至 N2 程度</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>價錢低，但協議校學生優先，當備選。</p>",
         "chips": [],
         "primary": {
           "label": "代辦 £30",
@@ -317,7 +317,7 @@
         "group": "avoid",
         "region": "暫不接受",
         "title": "慶應別科",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">慶應義塾大學 <i>Keio University</i></span><span class=\"ap-v no\">停止招生</span></p><p class=\"ap-en\">Japanese Language Program</p><div class=\"ap-tags\"><span>停招</span><span>別白忙</span><span>QS第213</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>別科</dt><dd class=\"ap-no\">已公告停止招收新生</dd><dt>科目等履修</dt><dd class=\"ap-no\">只收為取得資格或學位而修課的人</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>網上舊攻略還在推慶應別科，現在報不了。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">慶應義塾大學 <i>Keio University</i></span><span class=\"ap-v no\">停止招生</span></p><p class=\"ap-en\">Japanese Language Program</p><div class=\"ap-tags\"><span>停招</span><span>別白忙</span><span>QS第213</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>別科</dt><dd class=\"ap-no\">已公告停止招收新生</dd><dt>科目等履修</dt><dd class=\"ap-no\">只收為取得資格或學位而修課的人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>網上舊攻略還在推慶應別科，現在報不了。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -331,7 +331,7 @@
         "group": "avoid",
         "region": "暫不接受",
         "title": "立命館",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">立命館大學 <i>Ritsumeikan University</i></span><span class=\"ap-v no\">限協議校</span></p><p class=\"ap-en\">Study in Kansai Program</p><div class=\"ap-tags\"><span>限協議校</span><span>京都</span><span>自費也不行</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>資格</dt><dd class=\"ap-no\">只收有學生交換協議的學校</dd><dt>自費生</dt><dd class=\"ap-no\">同樣要來自協議校</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>母校有協議才報，自費名額也一樣。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">立命館大學 <i>Ritsumeikan University</i></span><span class=\"ap-v no\">限協議校</span></p><p class=\"ap-en\">Study in Kansai Program</p><div class=\"ap-tags\"><span>限協議校</span><span>京都</span><span>自費也不行</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>資格</dt><dd class=\"ap-no\">只收有學生交換協議的學校</dd><dt>自費生</dt><dd class=\"ap-no\">同樣要來自協議校</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>母校有協議才報，自費名額也一樣。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -345,7 +345,7 @@
         "group": "avoid",
         "region": "暫不接受",
         "title": "南山學期",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南山大學 <i>Nanzan University</i></span><span class=\"ap-v no\">學期限交換</span></p><p class=\"ap-en\">Center for Japanese Studies · Semester</p><div class=\"ap-tags\"><span>限交換生</span><span>名古屋</span><span>暑期可報</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>春秋學期</dt><dd class=\"ap-no\">2026 年秋季起只收交換生</dd><dt>夏季課程</dt><dd class=\"ap-yes\">自費生可以報</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想去南山，改報夏季課程。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南山大學 <i>Nanzan University</i></span><span class=\"ap-v no\">學期限交換</span></p><p class=\"ap-en\">Center for Japanese Studies · Semester</p><div class=\"ap-tags\"><span>限交換生</span><span>名古屋</span><span>暑期可報</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>春秋學期</dt><dd class=\"ap-no\">2026 年秋季起只收交換生</dd><dt>夏季課程</dt><dd class=\"ap-yes\">自費生可以報</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想去南山，改報夏季課程。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -359,7 +359,7 @@
         "group": "avoid",
         "region": "暫不接受",
         "title": "天普日本",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">天普大學日本校 <i>Temple University, Japan Campus</i></span><span class=\"ap-v no\">限美加院校</span></p><p class=\"ap-en\">Study Abroad in Tokyo</p><div class=\"ap-tags\"><span>限美加學籍</span><span>英語授課</span><span>費用高</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>短期留學</dt><dd class=\"ap-no\">只收美國或加拿大院校在讀生</dd><dt>其他學籍</dt><dd class=\"ap-tbd\">可另查該校學位或非學位入學</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>國內學籍走不了這個短期項目。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">天普大學日本校 <i>Temple University, Japan Campus</i></span><span class=\"ap-v no\">限美加院校</span></p><p class=\"ap-en\">Study Abroad in Tokyo</p><div class=\"ap-tags\"><span>限美加學籍</span><span>英語授課</span><span>費用高</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>短期留學</dt><dd class=\"ap-no\">只收美國或加拿大院校在讀生</dd><dt>其他學籍</dt><dd class=\"ap-tbd\">可另查該校學位或非學位入學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內學籍走不了這個短期項目。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -373,7 +373,7 @@
         "group": "prep",
         "region": "行前手續",
         "title": "母校批准",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">母校批准 <i>Home Approval</i></span><span class=\"ap-v tbd\">先辦</span></p><p class=\"ap-en\">Home University Approval</p><div class=\"ap-tags\"><span>保留學籍</span><span>學分對照</span><span>書面批准</span></div><div class=\"ap-g\"><b>先問清楚</b><dl><dt>學籍</dt><dd class=\"ap-tbd\">請假、休學還是出國交流，各校做法不同</dd><dt>學分</dt><dd class=\"ap-tbd\">逐門課先批，回來才好認</dd><dt>學費</dt><dd class=\"ap-tbd\">出國期間母校學費要不要繳</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>日本學校多半要求你保留學籍，別先休學再來問。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">母校批准 <i>Home Approval</i></span><span class=\"ap-v tbd\">先辦</span></p><p class=\"ap-en\">Home University Approval</p><div class=\"ap-tags\"><span>保留學籍</span><span>學分對照</span><span>書面批准</span></div><div class=\"ap-g\"><b>先問清楚</b><dl><dt>學籍</dt><dd class=\"ap-tbd\">請假、休學還是出國交流，各校做法不同</dd><dt>學分</dt><dd class=\"ap-tbd\">逐門課先批，回來才好認</dd><dt>學費</dt><dd class=\"ap-tbd\">出國期間母校學費要不要繳</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日本學校多半要求你保留學籍，別先休學再來問。</p>",
         "chips": []
       },
       {
@@ -382,7 +382,7 @@
         "group": "prep",
         "region": "行前手續",
         "title": "留學簽證",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">留學簽證 <i>Student Status</i></span><span class=\"ap-v tbd\">學校代申</span></p><p class=\"ap-en\">Certificate of Eligibility & Student Visa</p><div class=\"ap-tags\"><span>在留資格</span><span>每週10小時</span><span>資金證明</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>在留資格</dt><dd class=\"ap-yes\">錄取後由日本學校協助申請</dd><dt>課時</dt><dd class=\"ap-tbd\">每週至少 10 小時</dd><dt>三個月內</dt><dd>短期課程多用短期停留簽證</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錄取後先辦在留資格認定證明書，再到領館辦簽證。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">留學簽證 <i>Student Status</i></span><span class=\"ap-v tbd\">學校代申</span></p><p class=\"ap-en\">Certificate of Eligibility & Student Visa</p><div class=\"ap-tags\"><span>在留資格</span><span>每週10小時</span><span>資金證明</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>在留資格</dt><dd class=\"ap-yes\">錄取後由日本學校協助申請</dd><dt>課時</dt><dd class=\"ap-tbd\">每週至少 10 小時</dd><dt>三個月內</dt><dd>短期課程多用短期停留簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錄取後先辦在留資格認定證明書，再到領館辦簽證。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -396,7 +396,7 @@
         "group": "prep",
         "region": "行前手續",
         "title": "申請時程",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請時程 <i>Timeline</i></span><span class=\"ap-v ok\">9月入學</span></p><p class=\"ap-en\">Timeline for September 2027</p><div class=\"ap-tags\"><span>1至4月報名</span><span>4至5月放榜</span><span>9月出發</span></div><div class=\"ap-g\"><b>按截止排</b><dl><dt>1–2 月</dt><dd>國際基督教大學、早稻田國際教養</dd><dt>3 月</dt><dd>明治、上智、法政</dd><dt>4 月</dt><dd>早稻田日語課程、關西大學別科</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>2027 年 4 月入學大多已截止，現在準備 9 月。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請時程 <i>Timeline</i></span><span class=\"ap-v ok\">9月入學</span></p><p class=\"ap-en\">Timeline for September 2027</p><div class=\"ap-tags\"><span>1至4月報名</span><span>4至5月放榜</span><span>9月出發</span></div><div class=\"ap-g\"><b>按截止排</b><dl><dt>1–2 月</dt><dd>國際基督教大學、早稻田國際教養</dd><dt>3 月</dt><dd>明治、上智、法政</dd><dt>4 月</dt><dd>早稻田日語課程、關西大學別科</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2027 年 4 月入學大多已截止，現在準備 9 月。</p>",
         "chips": []
       },
       {

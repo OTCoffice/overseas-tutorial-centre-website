@@ -555,7 +555,7 @@
      "方法"
     ],
     "desc": "<p>海外計劃書多數按這個順序：暫定題目、研究問題、研究目標、為什麼值得做、現有文獻、研究方法、時間表、參考文獻。</p>",
-    "noteLabel": "一句話",
+    "noteLabel": "重點",
     "note": "先亮出問題和方法，背景寫短。",
     "wide": false,
     "primary": {
@@ -574,7 +574,7 @@
      "方法最長"
     ],
     "desc": "<p>薩福克大學把全文定在 1,000–2,000 字，概述最多 200 字，研究設計和方法最多 900 字。方法幾乎佔一半。</p>",
-    "noteLabel": "一句話",
+    "noteLabel": "重點",
     "note": "方法寫不滿，多半是題目還太大。",
     "wide": false,
     "primary": {
@@ -594,7 +594,7 @@
      "1,000 字"
     ],
     "desc": "<p>正式申請前先用短版找導師。埃克塞特大學建議先寫 500 字大綱；倫敦瑪麗女王大學政治系用 1,000 字短版找導師，正式申請再交 2,000 字。</p>",
-    "noteLabel": "一句話",
+    "noteLabel": "重點",
     "note": "導師有興趣，再花時間寫全文。",
     "wide": false,
     "primary": {
@@ -613,7 +613,7 @@
      "個人經歷"
     ],
     "desc": "<p>美國博士多數交「目的陳述」，重點是研究經歷、方向和想跟的老師；英國要的是具體項目計劃。兩份不能直接互換。</p>",
-    "noteLabel": "一句話",
+    "noteLabel": "重點",
     "note": "英美混申，要分開寫兩份。",
     "wide": false,
     "primary": {
@@ -633,7 +633,7 @@
      "會查重"
     ],
     "desc": "<p>曼徹斯特大學寫明：計劃書要反映申請人自己的想法，用過 AI 的內容要註明，把 AI 內容當成自己的算學術不端。卡迪夫大學也要求註明。</p>",
-    "noteLabel": "一句話",
+    "noteLabel": "重點",
     "note": "樣本只學結構，文字要自己寫。",
     "wide": false,
     "primary": {
@@ -652,7 +652,7 @@
      "約 10 頁"
     ],
     "desc": "<p>德國和奧地利叫「Exposé」，比英國長，通常約 10 頁，要有工作計劃。吉森大學提醒，英語世界常見的 5 頁只有他們要求的一半。</p>",
-    "noteLabel": "一句話",
+    "noteLabel": "重點",
     "note": "英國版直接拿去德國，會顯得太薄。",
     "wide": false,
     "primary": {
@@ -5157,7 +5157,7 @@
     "badge": "",
     "title": "昆大教練",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">昆士蘭大學 <i>The University of Queensland</i></span><span class=\"ap-qs\">QS 2027 第 40</span></p><p class=\"ap-en\">Doctor of Philosophy · Human Movement</p><div class=\"ap-tags\"><span>教練學習</span><span>精英教練</span><span>一年四次入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布里斯本 Brisbane</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$56,888／年（2026，第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學位＋研究經歷，個別審核</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）</dd></dl></div><div class=\"ap-g\"><b>教練研究</b><dl><dt>學院</dt><dd>人體運動與營養科學學院</dd><dt>導師</dt><dd>Cliff Mallett 教授、Steven Rynne 副教授（名額先電郵問）</dd><dt>在研博士</dt><dd>教練學習、殘障運動教練發展</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>三間之中，教練研究最集中、在讀博士題目最對口。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">昆士蘭大學 <i>The University of Queensland</i></span><span class=\"ap-qs\">QS 2027 第 40</span></p><p class=\"ap-en\">Doctor of Philosophy · Human Movement</p><div class=\"ap-tags\"><span>教練學習</span><span>精英教練</span><span>一年四次入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布里斯本 Brisbane</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$56,888／年（2026，第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學位＋研究經歷，個別審核</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）</dd></dl></div><div class=\"ap-g\"><b>教練研究</b><dl><dt>學院</dt><dd>人體運動與營養科學學院</dd><dt>導師</dt><dd>Cliff Mallett 教授、Steven Rynne 副教授（名額先電郵問）</dd><dt>在研博士</dt><dd>教練學習、殘障運動教練發展</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三間之中，教練研究最集中、在讀博士題目最對口。</p>",
     "noteLabel": "",
     "note": "",
     "wide": false,
@@ -5175,7 +5175,7 @@
     "badge": "",
     "title": "悉大教練",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>The University of Sydney</i></span><span class=\"ap-qs\">QS 2027 第 28</span></p><p class=\"ap-en\">Doctor of Philosophy (Arts and Social Sciences)</p><div class=\"ap-tags\"><span>教育學院</span><span>教練教學</span><span>3 月底截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>悉尼 Sydney</dd><dt>學制</dt><dd>3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$54,500／年（2027，第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">一等榮譽，或含研究的碩士 75%</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）；托福 85</dd></dl></div><div class=\"ap-g\"><b>教練研究</b><dl><dt>學院</dt><dd>悉尼教育與社會工作學院</dd><dt>導師</dt><dd>Donna O’Connor 教授</dd><dt>方向</dt><dd>教練成效、青少年運動、運動員發展</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想由教育、教學法角度研究教練，選這間。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>The University of Sydney</i></span><span class=\"ap-qs\">QS 2027 第 28</span></p><p class=\"ap-en\">Doctor of Philosophy (Arts and Social Sciences)</p><div class=\"ap-tags\"><span>教育學院</span><span>教練教學</span><span>3 月底截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>悉尼 Sydney</dd><dt>學制</dt><dd>3–4 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$54,500／年（2027，第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">一等榮譽，或含研究的碩士 75%</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）；托福 85</dd></dl></div><div class=\"ap-g\"><b>教練研究</b><dl><dt>學院</dt><dd>悉尼教育與社會工作學院</dd><dt>導師</dt><dd>Donna O’Connor 教授</dd><dt>方向</dt><dd>教練成效、青少年運動、運動員發展</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想由教育、教學法角度研究教練，選這間。</p>",
     "noteLabel": "",
     "note": "",
     "wide": false,
@@ -5193,7 +5193,7 @@
     "badge": "",
     "title": "阿大運動",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿德萊德大學 <i>Adelaide University</i></span><span class=\"ap-qs\">QS 2027 第 79</span></p><p class=\"ap-en\">Doctor of Philosophy · Human Movement</p><div class=\"ap-tags\"><span>運動科學</span><span>體能訓練</span><span>1 月、7 月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿德萊德 Adelaide</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">A$53,700／年（2027）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">碩士或榮譽均分 65＋研究訓練 75</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）；教育類 7.0</dd></dl></div><div class=\"ap-g\"><b>教練研究</b><dl><dt>中心</dt><dd>運動營養與活動研究聯盟 ARENA</dd><dt>導師</dt><dd>Hunter Bennett 博士（體能訓練）等</dd><dt>方向</dt><dd>運動科學、運動心理、體能</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>偏運動科學；想做教練教學法，先確認有沒有對口導師。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿德萊德大學 <i>Adelaide University</i></span><span class=\"ap-qs\">QS 2027 第 79</span></p><p class=\"ap-en\">Doctor of Philosophy · Human Movement</p><div class=\"ap-tags\"><span>運動科學</span><span>體能訓練</span><span>1 月、7 月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿德萊德 Adelaide</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">A$53,700／年（2027）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">碩士或榮譽均分 65＋研究訓練 75</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）；教育類 7.0</dd></dl></div><div class=\"ap-g\"><b>教練研究</b><dl><dt>中心</dt><dd>運動營養與活動研究聯盟 ARENA</dd><dt>導師</dt><dd>Hunter Bennett 博士（體能訓練）等</dd><dt>方向</dt><dd>運動科學、運動心理、體能</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏運動科學；想做教練教學法，先確認有沒有對口導師。</p>",
     "noteLabel": "",
     "note": "",
     "wide": false,

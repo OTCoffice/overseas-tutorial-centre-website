@@ -9,7 +9,7 @@ const zoneCard = c => {
   const ids = [...(LEGACY[c.slug] || []), ...c.pick.map(t => (a.picks.find(p => p.title === t) || {}).id)].filter(id => id && !a.cards.some(x => x.id === id));
   const kinds = [...new Set(c.schools.map(r => r.grp))];
   return { tab: TAB[c.area], group: 'z-' + c.sec, id: 'zone-' + c.slug, title: c.name, region: '', chips: [], keywords: c.schools.map(r => r.zh + ' ' + r.en).join(' '),
-    desc: `<p class="ap-top"><span class="ap-uni">${c.zh} <i>${c.en}</i></span><span class="ap-v ${c.v[0]}">${c.v[1]}</span></p><p class="ap-en">${c.schools.length} 所院校</p>${ids.map(i => `<span id="${i}"></span>`).join('')}<div class="ap-tags"><span>${c.kind}</span><span>${c.lang}</span></div><div class="ap-g"><b>專區內容</b><dl><dt>學費</dt><dd class="ap-fee">${c.range}</dd><dt>學制</dt><dd>${c.len}</dd><dt>院校</dt><dd>${c.schools.slice(0, 3).map(r => r.zh).join('、')}等 ${c.schools.length} 所</dd><dt>分類</dt><dd>${kinds.join('、')}</dd></dl></div><p class="ap-hl"><b>一句話：</b>${c.hl}</p>`,
+    desc: `<p class="ap-top"><span class="ap-uni">${c.zh} <i>${c.en}</i></span><span class="ap-v ${c.v[0]}">${c.v[1]}</span></p><p class="ap-en">${c.schools.length} 所院校</p>${ids.map(i => `<span id="${i}"></span>`).join('')}<div class="ap-tags"><span>${c.kind}</span><span>${c.lang}</span></div><div class="ap-g"><b>專區內容</b><dl><dt>學費</dt><dd class="ap-fee">${c.range}</dd><dt>學制</dt><dd>${c.len}</dd><dt>院校</dt><dd>${c.schools.slice(0, 3).map(r => r.zh).join('、')}等 ${c.schools.length} 所</dd><dt>分類</dt><dd>${kinds.join('、')}</dd></dl></div><p class="ap-hl"><b>重點：</b>${c.hl}</p>`,
     primary: { label: `看 ${c.schools.length} 所`, href: c.path }, ...(c.links[0] ? { secondary: { label: c.links[0][0], href: c.links[0][1] } } : {}) };
 };
 module.exports = () => {

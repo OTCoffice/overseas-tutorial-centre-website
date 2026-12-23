@@ -103,7 +103,7 @@
         "group": "routes",
         "region": "交換途徑",
         "title": "校際交換",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校際交換 <i>Exchange</i></span><span class=\"ap-v ok\">首選</span></p><p class=\"ap-en\">Inter-university Exchange</p><div class=\"ap-tags\"><span>母校協議</span><span>研修生</span><span>免學費</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>身分</dt><dd class=\"ap-yes\">以「研修生」入臺</dd><dt>學費</dt><dd class=\"ap-yes\">協議內交換一般免繳接收校學費</dd><dt>名額</dt><dd class=\"ap-tbd\">看母校與哪幾所台校簽約</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>先問母校國際處有哪些台校名額，協議內交換最省錢。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校際交換 <i>Exchange</i></span><span class=\"ap-v ok\">首選</span></p><p class=\"ap-en\">Inter-university Exchange</p><div class=\"ap-tags\"><span>母校協議</span><span>研修生</span><span>免學費</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>身分</dt><dd class=\"ap-yes\">以「研修生」入臺</dd><dt>學費</dt><dd class=\"ap-yes\">協議內交換一般免繳接收校學費</dd><dt>名額</dt><dd class=\"ap-tbd\">看母校與哪幾所台校簽約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問母校國際處有哪些台校名額，協議內交換最省錢。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -117,7 +117,7 @@
         "group": "routes",
         "region": "交換途徑",
         "title": "自費訪問",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自費訪問 <i>Visiting Student</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Fee-paying Visiting Student</p><div class=\"ap-tags\"><span>無名額</span><span>須有協議</span><span>另付費</span></div><div class=\"ap-g\"><b>費用例子</b><dl><dt>臺大學士訪問</dt><dd class=\"ap-fee\">NT$55,000／學期起</dd><dt>學雜費</dt><dd class=\"ap-fee\">另按國際學位生標準</dd><dt>陸生資格</dt><dd class=\"ap-no\">自費研修也要母校與台校有協議</dd><dt>批准</dt><dd class=\"ap-tbd\">須母校同意及學分認可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>陸生先問母校有沒有台灣姊妹校；完全沒有協議，這條走不通。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自費訪問 <i>Visiting Student</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Fee-paying Visiting Student</p><div class=\"ap-tags\"><span>無名額</span><span>須有協議</span><span>另付費</span></div><div class=\"ap-g\"><b>費用例子</b><dl><dt>臺大學士訪問</dt><dd class=\"ap-fee\">NT$55,000／學期起</dd><dt>學雜費</dt><dd class=\"ap-fee\">另按國際學位生標準</dd><dt>陸生資格</dt><dd class=\"ap-no\">自費研修也要母校與台校有協議</dd><dt>批准</dt><dd class=\"ap-tbd\">須母校同意及學分認可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>陸生先問母校有沒有台灣姊妹校；完全沒有協議，這條走不通。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -131,7 +131,7 @@
         "group": "routes",
         "region": "交換途徑",
         "title": "陸生現況",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">陸生現況 <i>Mainland students</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">Current situation</p><div class=\"ap-tags\"><span>研修可去</span><span>學位暫停</span><span>人數回升</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>學位生</dt><dd class=\"ap-no\">陸方 2020 年 4 月起暫停新生赴台讀學位</dd><dt>研修生</dt><dd class=\"ap-yes\">2025 年 3,551 人來台研修</dd><dt>送件</dt><dd class=\"ap-tbd\">各校多在 12 月至 2 月送下學期研修生</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>交換研修照樣能去，讀學位現階段走不通；名額和時程以母校通知為準。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">陸生現況 <i>Mainland students</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">Current situation</p><div class=\"ap-tags\"><span>研修可去</span><span>學位暫停</span><span>人數回升</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>學位生</dt><dd class=\"ap-no\">陸方 2020 年 4 月起暫停新生赴台讀學位</dd><dt>研修生</dt><dd class=\"ap-yes\">2025 年 3,551 人來台研修</dd><dt>送件</dt><dd class=\"ap-tbd\">各校多在 12 月至 2 月送下學期研修生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>交換研修照樣能去，讀學位現階段走不通；名額和時程以母校通知為準。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -145,7 +145,7 @@
         "group": "north",
         "region": "交換選校",
         "title": "臺大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣大學 <i>National Taiwan University</i></span><span class=\"ap-qs\">QS 2027 第 54</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>綜合最強</span><span>名額最搶</span><span>台北市區</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區</dd><dt>強項</dt><dd>文理工醫商各院齊全</dd><dt>提醒</dt><dd class=\"ap-tbd\">熱門系課程名額有限，備選課要多</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>台灣第一，母校有名額先搶。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣大學 <i>National Taiwan University</i></span><span class=\"ap-qs\">QS 2027 第 54</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>綜合最強</span><span>名額最搶</span><span>台北市區</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區</dd><dt>強項</dt><dd>文理工醫商各院齊全</dd><dt>提醒</dt><dd class=\"ap-tbd\">熱門系課程名額有限，備選課要多</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣第一，母校有名額先搶。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -159,7 +159,7 @@
         "group": "north",
         "region": "交換選校",
         "title": "台師大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣師範大學 <i>National Taiwan Normal University</i></span><span class=\"ap-qs\">QS 2027 第 423</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>教育華語</span><span>藝術設計</span><span>生活方便</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區（近師大夜市）</dd><dt>強項</dt><dd>教育、華語文、藝術</dd><dt>提醒</dt><dd class=\"ap-tbd\">文科為主，理工選擇較少</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想體驗台北生活、讀文教類，台師大最方便。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣師範大學 <i>National Taiwan Normal University</i></span><span class=\"ap-qs\">QS 2027 第 423</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>教育華語</span><span>藝術設計</span><span>生活方便</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區（近師大夜市）</dd><dt>強項</dt><dd>教育、華語文、藝術</dd><dt>提醒</dt><dd class=\"ap-tbd\">文科為主，理工選擇較少</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想體驗台北生活、讀文教類，台師大最方便。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -173,7 +173,7 @@
         "group": "north",
         "region": "交換選校",
         "title": "政大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立政治大學 <i>National Chengchi University</i></span><span class=\"ap-qs\">QS 就業成果第 65</span></p><p class=\"ap-en\">Taipei · Wenshan</p><div class=\"ap-tags\"><span>傳播社科</span><span>法商外語</span><span>山邊校園</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市文山區（木柵）</dd><dt>強項</dt><dd>傳播、社會科學、法商、外語</dd><dt>提醒</dt><dd class=\"ap-tbd\">位置偏市郊，搭公車入市區</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀傳播、社科、商科，政大是文組首選之一。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立政治大學 <i>National Chengchi University</i></span><span class=\"ap-qs\">QS 就業成果第 65</span></p><p class=\"ap-en\">Taipei · Wenshan</p><div class=\"ap-tags\"><span>傳播社科</span><span>法商外語</span><span>山邊校園</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市文山區（木柵）</dd><dt>強項</dt><dd>傳播、社會科學、法商、外語</dd><dt>提醒</dt><dd class=\"ap-tbd\">位置偏市郊，搭公車入市區</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀傳播、社科、商科，政大是文組首選之一。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -187,7 +187,7 @@
         "group": "north",
         "region": "交換選校",
         "title": "台科大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣科技大學 <i>National Taiwan University of Science and Technology</i></span><span class=\"ap-qs\">QS 2027 第 379</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>工程設計</span><span>產學緊密</span><span>台北市區</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區（公館）</dd><dt>強項</dt><dd>工程、設計、管理</dd><dt>提醒</dt><dd class=\"ap-tbd\">課程偏應用，實作多</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工設計類想留台北，選台科大。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣科技大學 <i>National Taiwan University of Science and Technology</i></span><span class=\"ap-qs\">QS 2027 第 379</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>工程設計</span><span>產學緊密</span><span>台北市區</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區（公館）</dd><dt>強項</dt><dd>工程、設計、管理</dd><dt>提醒</dt><dd class=\"ap-tbd\">課程偏應用，實作多</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理工設計類想留台北，選台科大。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -201,7 +201,7 @@
         "group": "north",
         "region": "交換選校",
         "title": "北科大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺北科技大學 <i>National Taipei University of Technology</i></span><span class=\"ap-qs\">QS 2027 第 494</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>工程應用</span><span>設計</span><span>捷運直達</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區（忠孝新生）</dd><dt>強項</dt><dd>機電、土木、設計</dd><dt>提醒</dt><dd class=\"ap-tbd\">實務導向，選課先看英文課量</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>交通最方便的工科學校。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺北科技大學 <i>National Taipei University of Technology</i></span><span class=\"ap-qs\">QS 2027 第 494</span></p><p class=\"ap-en\">Taipei · Da'an</p><div class=\"ap-tags\"><span>工程應用</span><span>設計</span><span>捷運直達</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台北市大安區（忠孝新生）</dd><dt>強項</dt><dd>機電、土木、設計</dd><dt>提醒</dt><dd class=\"ap-tbd\">實務導向，選課先看英文課量</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>交通最方便的工科學校。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -215,7 +215,7 @@
         "group": "hsinchu",
         "region": "交換選校",
         "title": "清大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立清華大學 <i>National Tsing Hua University</i></span><span class=\"ap-qs\">QS 2027 第 142</span></p><p class=\"ap-en\">Hsinchu</p><div class=\"ap-tags\"><span>半導體</span><span>理工強</span><span>新竹</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>新竹市</dd><dt>強項</dt><dd>理工、半導體、材料、電資</dd><dt>提醒</dt><dd class=\"ap-tbd\">新竹生活較安靜，去台北約一小時多</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>理工科交換，清大比台北學校更對口。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立清華大學 <i>National Tsing Hua University</i></span><span class=\"ap-qs\">QS 2027 第 142</span></p><p class=\"ap-en\">Hsinchu</p><div class=\"ap-tags\"><span>半導體</span><span>理工強</span><span>新竹</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>新竹市</dd><dt>強項</dt><dd>理工、半導體、材料、電資</dd><dt>提醒</dt><dd class=\"ap-tbd\">新竹生活較安靜，去台北約一小時多</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理工科交換，清大比台北學校更對口。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -229,7 +229,7 @@
         "group": "hsinchu",
         "region": "交換選校",
         "title": "陽明交大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學 <i>National Yang Ming Chiao Tung University</i></span><span class=\"ap-qs\">QS 2027 第 177</span></p><p class=\"ap-en\">Hsinchu / Taipei</p><div class=\"ap-tags\"><span>電資</span><span>醫學生科</span><span>兩地校區</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>新竹市、台北市北投</dd><dt>強項</dt><dd>電機資訊、醫學生命科學</dd><dt>提醒</dt><dd class=\"ap-tbd\">校區分兩地，確認課在哪個校區</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>讀電資選新竹校區，讀醫學生科選台北陽明校區。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立陽明交通大學 <i>National Yang Ming Chiao Tung University</i></span><span class=\"ap-qs\">QS 2027 第 177</span></p><p class=\"ap-en\">Hsinchu / Taipei</p><div class=\"ap-tags\"><span>電資</span><span>醫學生科</span><span>兩地校區</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>新竹市、台北市北投</dd><dt>強項</dt><dd>電機資訊、醫學生命科學</dd><dt>提醒</dt><dd class=\"ap-tbd\">校區分兩地，確認課在哪個校區</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀電資選新竹校區，讀醫學生科選台北陽明校區。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -243,7 +243,7 @@
         "group": "south",
         "region": "交換選校",
         "title": "成大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立成功大學 <i>National Cheng Kung University</i></span><span class=\"ap-qs\">QS 2027 第 191</span></p><p class=\"ap-en\">Tainan</p><div class=\"ap-tags\"><span>工程建築</span><span>台南古城</span><span>生活費低</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台南市</dd><dt>強項</dt><dd>工程、建築、規劃設計</dd><dt>提醒</dt><dd class=\"ap-tbd\">台南生活費比台北低</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想看台灣南部生活又要名校，選成大。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立成功大學 <i>National Cheng Kung University</i></span><span class=\"ap-qs\">QS 2027 第 191</span></p><p class=\"ap-en\">Tainan</p><div class=\"ap-tags\"><span>工程建築</span><span>台南古城</span><span>生活費低</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>台南市</dd><dt>強項</dt><dd>工程、建築、規劃設計</dd><dt>提醒</dt><dd class=\"ap-tbd\">台南生活費比台北低</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想看台灣南部生活又要名校，選成大。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -257,7 +257,7 @@
         "group": "south",
         "region": "交換選校",
         "title": "中山",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立中山大學 <i>National Sun Yat-sen University</i></span><span class=\"ap-qs\">QS 2027 第 438</span></p><p class=\"ap-en\">Kaohsiung</p><div class=\"ap-tags\"><span>海洋</span><span>管理</span><span>西子灣</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>高雄市（西子灣）</dd><dt>強項</dt><dd>海洋科學、管理、社科</dd><dt>提醒</dt><dd class=\"ap-tbd\">校區在海邊，出入市區要搭車</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>風景最好的國立大學之一。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立中山大學 <i>National Sun Yat-sen University</i></span><span class=\"ap-qs\">QS 2027 第 438</span></p><p class=\"ap-en\">Kaohsiung</p><div class=\"ap-tags\"><span>海洋</span><span>管理</span><span>西子灣</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>高雄市（西子灣）</dd><dt>強項</dt><dd>海洋科學、管理、社科</dd><dt>提醒</dt><dd class=\"ap-tbd\">校區在海邊，出入市區要搭車</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>風景最好的國立大學之一。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -271,7 +271,7 @@
         "group": "private",
         "region": "交換選校",
         "title": "長庚",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">長庚大學 <i>Chang Gung University</i></span><span class=\"ap-qs\">QS 前 500 名外</span></p><p class=\"ap-en\">Taoyuan · Guishan</p><div class=\"ap-tags\"><span>醫學工程</span><span>台塑創辦</span><span>私立</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>桃園市龜山區</dd><dt>強項</dt><dd>醫學、護理、工程</dd><dt>提醒</dt><dd class=\"ap-tbd\">私立大學，選課與住宿規則以學校公告為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>醫學、生醫類交換可看長庚。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">長庚大學 <i>Chang Gung University</i></span><span class=\"ap-qs\">QS 前 500 名外</span></p><p class=\"ap-en\">Taoyuan · Guishan</p><div class=\"ap-tags\"><span>醫學工程</span><span>台塑創辦</span><span>私立</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>桃園市龜山區</dd><dt>強項</dt><dd>醫學、護理、工程</dd><dt>提醒</dt><dd class=\"ap-tbd\">私立大學，選課與住宿規則以學校公告為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>醫學、生醫類交換可看長庚。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -285,7 +285,7 @@
         "group": "private",
         "region": "交換選校",
         "title": "中原",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中原大學 <i>Chung Yuan Christian University</i></span><span class=\"ap-qs\">QS 前 500 名外</span></p><p class=\"ap-en\">Taoyuan · Zhongli</p><div class=\"ap-tags\"><span>工程設計</span><span>商學</span><span>私立</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>桃園市中壢區</dd><dt>強項</dt><dd>工程、設計、商學</dd><dt>提醒</dt><dd class=\"ap-tbd\">私立學校，離台北較遠</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>有名額可去，但同等條件先考慮國立大學。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中原大學 <i>Chung Yuan Christian University</i></span><span class=\"ap-qs\">QS 前 500 名外</span></p><p class=\"ap-en\">Taoyuan · Zhongli</p><div class=\"ap-tags\"><span>工程設計</span><span>商學</span><span>私立</span></div><div class=\"ap-g\"><b>交換要點</b><dl><dt>城市</dt><dd>桃園市中壢區</dd><dt>強項</dt><dd>工程、設計、商學</dd><dt>提醒</dt><dd class=\"ap-tbd\">私立學校，離台北較遠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有名額可去，但同等條件先考慮國立大學。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -299,7 +299,7 @@
         "group": "apply",
         "region": "入臺手續",
         "title": "單次入出證",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入臺許可 <i>Entry permit</i></span><span class=\"ap-v ok\">學校代辦</span></p><p class=\"ap-en\">Single-entry Permit</p><div class=\"ap-tags\"><span>學校代申</span><span>NT$600</span><span>錄取後辦</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>照片</dt><dd>兩年內 2 吋白底彩照</dd><dt>證件</dt><dd>居民身分證或旅行證件（不含港澳通行證）</dd><dt>其他</dt><dd>錄取證明、學校保證書</dd><dt>證件費</dt><dd class=\"ap-fee\">新臺幣 600 元</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>錄取後由台校代向移民署申請，自己不用跑。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入臺許可 <i>Entry permit</i></span><span class=\"ap-v ok\">學校代辦</span></p><p class=\"ap-en\">Single-entry Permit</p><div class=\"ap-tags\"><span>學校代申</span><span>NT$600</span><span>錄取後辦</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>照片</dt><dd>兩年內 2 吋白底彩照</dd><dt>證件</dt><dd>居民身分證或旅行證件（不含港澳通行證）</dd><dt>其他</dt><dd>錄取證明、學校保證書</dd><dt>證件費</dt><dd class=\"ap-fee\">新臺幣 600 元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錄取後由台校代向移民署申請，自己不用跑。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -313,7 +313,7 @@
         "group": "apply",
         "region": "入臺手續",
         "title": "多次入出證",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多次證 <i>Multiple-entry</i></span><span class=\"ap-v ok\">入境後辦</span></p><p class=\"ap-en\">Multiple-entry Permit</p><div class=\"ap-tags\"><span>註冊後</span><span>可自辦</span><span>在學證明</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>時間</dt><dd>持單次證入境、註冊入學後</dd><dt>誰辦</dt><dd class=\"ap-yes\">學生自辦或學校代辦</dd><dt>文件</dt><dd>照片、旅行證件、在學或註冊證明</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>想在交換期間出境旅行，入學後記得換多次證。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多次證 <i>Multiple-entry</i></span><span class=\"ap-v ok\">入境後辦</span></p><p class=\"ap-en\">Multiple-entry Permit</p><div class=\"ap-tags\"><span>註冊後</span><span>可自辦</span><span>在學證明</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>時間</dt><dd>持單次證入境、註冊入學後</dd><dt>誰辦</dt><dd class=\"ap-yes\">學生自辦或學校代辦</dd><dt>文件</dt><dd>照片、旅行證件、在學或註冊證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想在交換期間出境旅行，入學後記得換多次證。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -327,7 +327,7 @@
         "group": "apply",
         "region": "入臺手續",
         "title": "提名申請",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">提名 <i>Nomination</i></span><span class=\"ap-v tbd\">按母校</span></p><p class=\"ap-en\">Nomination & Application</p><div class=\"ap-tags\"><span>母校甄選</span><span>台校網申</span><span>截止早</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>一</dt><dd>母校校內甄選、提名</dd><dt>二</dt><dd>台校交換生網申、上傳文件</dd><dt>三</dt><dd>台校錄取後代辦入臺許可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>母校甄選通常比台校網申早一兩個月，按學期倒排時間。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">提名 <i>Nomination</i></span><span class=\"ap-v tbd\">按母校</span></p><p class=\"ap-en\">Nomination & Application</p><div class=\"ap-tags\"><span>母校甄選</span><span>台校網申</span><span>截止早</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>一</dt><dd>母校校內甄選、提名</dd><dt>二</dt><dd>台校交換生網申、上傳文件</dd><dt>三</dt><dd>台校錄取後代辦入臺許可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>母校甄選通常比台校網申早一兩個月，按學期倒排時間。</p>",
         "chips": []
       },
       {
@@ -336,7 +336,7 @@
         "group": "courses",
         "region": "選課學分",
         "title": "授課語言",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選課 <i>Course language</i></span><span class=\"ap-v tbd\">先查課表</span></p><p class=\"ap-en\">Course Language & Selection</p><div class=\"ap-tags\"><span>中文授課</span><span>繁體字</span><span>英語課少</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>授課</dt><dd class=\"ap-yes\">多數課程以中文授課</dd><dt>教材</dt><dd>繁體字、台灣用語</dd><dt>英語課</dt><dd class=\"ap-tbd\">各校英語授課課程數量不一</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>中文授課對陸生最大優勢，但熱門課名額有限，備選課要多列。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選課 <i>Course language</i></span><span class=\"ap-v tbd\">先查課表</span></p><p class=\"ap-en\">Course Language & Selection</p><div class=\"ap-tags\"><span>中文授課</span><span>繁體字</span><span>英語課少</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>授課</dt><dd class=\"ap-yes\">多數課程以中文授課</dd><dt>教材</dt><dd>繁體字、台灣用語</dd><dt>英語課</dt><dd class=\"ap-tbd\">各校英語授課課程數量不一</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中文授課對陸生最大優勢，但熱門課名額有限，備選課要多列。</p>",
         "chips": []
       },
       {
@@ -345,7 +345,7 @@
         "group": "courses",
         "region": "選課學分",
         "title": "學分認可",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學分 <i>Credit transfer</i></span><span class=\"ap-v tbd\">出發前批</span></p><p class=\"ap-en\">Credit Recognition</p><div class=\"ap-tags\"><span>學分對照</span><span>母校批准</span><span>成績單</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>出發前</dt><dd>逐門課與母校核對、簽學分認可表</dd><dt>在台改課</dt><dd>即時通知母校重新批准</dd><dt>回校</dt><dd>憑台校成績單辦認可</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>沒批的課回來不一定認，出發前一定要白紙黑字。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學分 <i>Credit transfer</i></span><span class=\"ap-v tbd\">出發前批</span></p><p class=\"ap-en\">Credit Recognition</p><div class=\"ap-tags\"><span>學分對照</span><span>母校批准</span><span>成績單</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>出發前</dt><dd>逐門課與母校核對、簽學分認可表</dd><dt>在台改課</dt><dd>即時通知母校重新批准</dd><dt>回校</dt><dd>憑台校成績單辦認可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒批的課回來不一定認，出發前一定要白紙黑字。</p>",
         "chips": []
       },
       {
@@ -354,7 +354,7 @@
         "group": "courses",
         "region": "選課學分",
         "title": "選校看課",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選校 <i>Pick by courses</i></span><span class=\"ap-v ok\">建議</span></p><p class=\"ap-en\">Choose by Course List</p><div class=\"ap-tags\"><span>看強項</span><span>看課表</span><span>看位置</span></div><div class=\"ap-g\"><b>怎麼比</b><dl><dt>強項</dt><dd class=\"ap-yes\">各校擅長領域不同</dd><dt>課表</dt><dd>查上學期開課名單有沒有想修的</dd><dt>位置</dt><dd>市區生活方便，市郊校園安靜</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>別只看名氣，先打開各校課程網看你要修的課開不開。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選校 <i>Pick by courses</i></span><span class=\"ap-v ok\">建議</span></p><p class=\"ap-en\">Choose by Course List</p><div class=\"ap-tags\"><span>看強項</span><span>看課表</span><span>看位置</span></div><div class=\"ap-g\"><b>怎麼比</b><dl><dt>強項</dt><dd class=\"ap-yes\">各校擅長領域不同</dd><dt>課表</dt><dd>查上學期開課名單有沒有想修的</dd><dt>位置</dt><dd>市區生活方便，市郊校園安靜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別只看名氣，先打開各校課程網看你要修的課開不開。</p>",
         "chips": []
       },
       {
@@ -363,7 +363,7 @@
         "group": "cost",
         "region": "費用行前",
         "title": "學費",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學費 <i>Tuition</i></span><span class=\"ap-v ok\">交換免</span></p><p class=\"ap-en\">Tuition</p><div class=\"ap-tags\"><span>交換免繳</span><span>訪問自付</span><span>母校照繳</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>協議交換</dt><dd class=\"ap-yes\">接收校免學費（以臺大為例）</dd><dt>自費訪問</dt><dd class=\"ap-fee\">臺大學士 NT$55,000／學期起</dd><dt>母校</dt><dd class=\"ap-tbd\">按母校規定繳學費</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>交換本身不貴，主要是住宿和生活費。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學費 <i>Tuition</i></span><span class=\"ap-v ok\">交換免</span></p><p class=\"ap-en\">Tuition</p><div class=\"ap-tags\"><span>交換免繳</span><span>訪問自付</span><span>母校照繳</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>協議交換</dt><dd class=\"ap-yes\">接收校免學費（以臺大為例）</dd><dt>自費訪問</dt><dd class=\"ap-fee\">臺大學士 NT$55,000／學期起</dd><dt>母校</dt><dd class=\"ap-tbd\">按母校規定繳學費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>交換本身不貴，主要是住宿和生活費。</p>",
         "chips": [],
         "primary": {
           "label": "官方說明",
@@ -377,7 +377,7 @@
         "group": "cost",
         "region": "費用行前",
         "title": "住宿生活",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">生活費 <i>Living costs</i></span><span class=\"ap-v tbd\">看城市</span></p><p class=\"ap-en\">Housing & Living</p><div class=\"ap-tags\"><span>宿舍申請</span><span>台北較貴</span><span>南部較省</span></div><div class=\"ap-g\"><b>預算</b><dl><dt>宿舍</dt><dd class=\"ap-tbd\">錄取後按學校通知申請</dd><dt>城市</dt><dd>台北生活費高於台南、高雄</dd><dt>金額</dt><dd>以各校公告及實際租屋為準</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>宿舍有名額就住宿舍，校外租屋要看合約和押金。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">生活費 <i>Living costs</i></span><span class=\"ap-v tbd\">看城市</span></p><p class=\"ap-en\">Housing & Living</p><div class=\"ap-tags\"><span>宿舍申請</span><span>台北較貴</span><span>南部較省</span></div><div class=\"ap-g\"><b>預算</b><dl><dt>宿舍</dt><dd class=\"ap-tbd\">錄取後按學校通知申請</dd><dt>城市</dt><dd>台北生活費高於台南、高雄</dd><dt>金額</dt><dd>以各校公告及實際租屋為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>宿舍有名額就住宿舍，校外租屋要看合約和押金。</p>",
         "chips": []
       },
       {
@@ -386,7 +386,7 @@
         "group": "cost",
         "region": "費用行前",
         "title": "保險行前",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">行前 <i>Before you go</i></span><span class=\"ap-v tbd\">按學校</span></p><p class=\"ap-en\">Insurance & Prep</p><div class=\"ap-tags\"><span>保險</span><span>入臺證</span><span>兌換</span></div><div class=\"ap-g\"><b>出發前</b><dl><dt>保險</dt><dd class=\"ap-tbd\">按台校要求投保</dd><dt>證件</dt><dd>帶齊入臺許可與錄取文件</dd><dt>金錢</dt><dd>準備新臺幣現金與可用的支付方式</dd></dl></div><p class=\"ap-hl\"><b>一句話：</b>行前清單照台校通知逐項打勾。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">行前 <i>Before you go</i></span><span class=\"ap-v tbd\">按學校</span></p><p class=\"ap-en\">Insurance & Prep</p><div class=\"ap-tags\"><span>保險</span><span>入臺證</span><span>兌換</span></div><div class=\"ap-g\"><b>出發前</b><dl><dt>保險</dt><dd class=\"ap-tbd\">按台校要求投保</dd><dt>證件</dt><dd>帶齊入臺許可與錄取文件</dd><dt>金錢</dt><dd>準備新臺幣現金與可用的支付方式</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>行前清單照台校通知逐項打勾。</p>",
         "chips": []
       },
       {

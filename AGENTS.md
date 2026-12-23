@@ -195,3 +195,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 - render 腳本仍可能寫出英文檔或 sitemap 記錄，發佈前執行 `node scripts/prune-english-pages.cjs`。
 - `search/index.html` 只作搜尋資料原稿，由多個腳本讀寫，不可刪檔。
 - 其餘未有中文頁的英文內容頁：先補中文頁，再在 `vercel.json` 加跳轉並執行同一腳本。工具及登入頁保留。
+
+## 卡片小結標籤（2026-12-23 使用者確認）
+
+卡片底部小結（`.ap-hl`、`.cd-note`）一律用「重點：」；同一張卡已有「重點」字樣時用「提示：」。禁止用「一句話：」「一句話總結」「一句話重點」一類標籤，AI 味太重。

@@ -47,7 +47,7 @@ function programmeRich(cardHtml, p) {
   const h3 = `<h3>${escH(p.code)} <span>${escH(p.title)}</span> <span class="ap-en">${escH(r.en)}</span></h3>`;
   const tags = (p.chips || []).length ? `<div class="ap-tags">${p.chips.map(x => `<span>${escH(x)}</span>`).join('')}</div>` : '';
   const groups = r.groups.map(([t, rows]) => `<div class="ap-g"><b>${escH(t)}</b><dl>${rows.map(([a, b, c]) => `<dt>${escH(a)}</dt><dd${c ? ` class="${c}"` : ''}>${b ? escH(b) : '✓'}</dd>`).join('')}</dl></div>`).join('');
-  const body = `${top}\n${h3}\n${tags}<p class="cd-desc ap-body">${escH(p.intro)}</p>${groups}<p class="ap-hl"><b>一句話：</b>${escH(r.hl)}</p>\n`;
+  const body = `${top}\n${h3}\n${tags}<p class="cd-desc ap-body">${escH(p.intro)}</p>${groups}<p class="ap-hl"><b>重點：</b>${escH(r.hl)}</p>\n`;
   const a = cardHtml.indexOf('<div class="cd-top">'), b = cardHtml.indexOf('<template class="cd-more">');
   if (a < 0 || b < 0) return cardHtml;
   return cardHtml.slice(0, a) + body + cardHtml.slice(b);

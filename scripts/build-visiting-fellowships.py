@@ -11,7 +11,7 @@ def R(tab,group,cid,title,uz,ue,vc,v,en,tags,glabel,rows,hl,more,href="",src=Non
     dl=''.join(f'<dt>{k}</dt><dd{(" class=\""+c+"\"") if c else ""}>{x}</dd>' for k,x,c in rows)
     desc=(f'<p class="ap-top"><span class="ap-uni">{uz} <i>{ue}</i></span><span class="ap-v {vc}">{v}</span></p><p class="ap-en">{en}</p>'
       '<div class="ap-tags">'+''.join(f'<span>{t}</span>' for t in tags)+'</div>'
-      f'<div class="ap-g"><b>{glabel}</b><dl>{dl}</dl></div><p class="ap-hl"><b>一句話：</b>{hl}</p>')
+      f'<div class="ap-g"><b>{glabel}</b><dl>{dl}</dl></div><p class="ap-hl"><b>重點：</b>{hl}</p>')
     src=src or []
     m=more+f'<p class="cd-source">移民署官方須知的中文整理，核對：{CK}。</p><ul>'+''.join(f'<li><a href="{h}" target="_blank" rel="noopener">{t}</a></li>' for h,t in src)+'</ul>'
     return {"group":group,"tab":tab,"id":cid,"region":"臺灣","title":title,"chips":[],"desc":desc,"more":m,"primary":{"label":"官方說明","href":href}}
