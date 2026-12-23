@@ -1,0 +1,259 @@
+{
+ "slug": "france-rental-support",
+ "path": "/zh/services/france-rental-support/",
+ "name": "法國租房",
+ "en": "Student Housing in France",
+ "titleZh": "法國租房｜學校宿舍還是市區公寓、里爾租金、押金與免費擔保｜海外督導 OTC",
+ "summaryZh": "留學生在法國怎麼選房：學校對面還是市區、里爾和魯貝租金、租約押金、免費擔保、房屋補助新規和看房避雷。",
+ "parent": "/zh/services/categories/living/",
+ "shareImageZh": "/assets/social/france-rental-support-share-20261223.png",
+ "socialImageVersion": "v=20261223",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "法國租房",
+ "directory": {
+  "title": "法國租房",
+  "subtitle": "租金和票價標明第三方的，以房源及官網最新公布為準。核對日期 2026-12-23。",
+  "searchPlaceholder": "搜尋 押金、擔保、治安",
+  "tabs": [
+   {
+    "id": "compare",
+    "label": "郊區市區"
+   },
+   {
+    "id": "lille",
+    "label": "里爾住宿"
+   },
+   {
+    "id": "contract",
+    "label": "租約押金"
+   },
+   {
+    "id": "money",
+    "label": "擔保補助"
+   },
+   {
+    "id": "visit",
+    "label": "看房避雷"
+   },
+   {
+    "id": "service",
+    "label": "服務內容"
+   }
+  ],
+  "cards": [
+   {
+    "id": "near",
+    "tab": "compare",
+    "title": "校門宿舍",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學校對面<i>Next to campus</i></span><span class=\"ap-v ok\">課多首選</span></p><p class=\"ap-en\">Residence by campus</p><div class=\"ap-tags\"><span>走路上課</span><span>傢俱齊全</span><span>租金較低</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>課表</dt><dd class=\"ap-yes\">早課多、常留校趕作業</dd><dt>預算</dt><dd>想省房租和月票</dd><dt>初到</dt><dd>還不熟路、法語不好</dd></dl></div><div class=\"ap-g\"><b>要先問</b><dl><dt>門禁</dt><dd>夜間有沒有人值班</dd><dt>合約</dt><dd class=\"ap-tbd\">能不能住滿一學期就退</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>動畫、特效、建築這類常熬夜趕作業的科系，住得近比住得熱鬧實際。夜裡回家只走幾步路，不用趕末班車。</p>",
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>本卡為 OTC 選房建議，不是官方評級。實際治安要按街道、按時段看，見「治安查詢」。</p>"
+   },
+   {
+    "id": "city",
+    "tab": "compare",
+    "title": "市區公寓",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">市中心<i>City centre</i></span><span class=\"ap-v tbd\">看課表</span></p><p class=\"ap-en\">City-centre flat</p><div class=\"ap-tags\"><span>生活方便</span><span>房租較貴</span><span>每天通勤</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>課表</dt><dd class=\"ap-yes\">一週到校三四天</dd><dt>生活</dt><dd>常看展、打工、搭火車</dd></dl></div><div class=\"ap-g\"><b>多出來的</b><dl><dt>房租</dt><dd class=\"ap-fee\">每月多約 €100–150（里爾對魯貝，第三方）</dd><dt>交通</dt><dd>月票另計，見「交通月票」</dd><dt>時間</dt><dd class=\"ap-no\">來回每天約一小時起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把房租差價、月票和通勤時間加在一起比，不要只看房租。常留校到深夜的，要先查末班車。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.residenceetudiante.fr/location-etudiant-roubaix.html"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>租屋平台 2026 年行情：魯貝附傢俱套房每月約 €400–550，里爾約 €500–700。屬第三方整理，實際以房源為準。</p><p><a href=\"https://www.residenceetudiante.fr/location-etudiant-roubaix.html\">原始來源</a></p>"
+   },
+   {
+    "id": "middle",
+    "tab": "compare",
+    "title": "沿線折衷",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">地鐵沿線<i>Along the metro</i></span><span class=\"ap-v ok\">可以考慮</span></p><p class=\"ap-en\">Between the two</p><div class=\"ap-tags\"><span>一車直達</span><span>不用轉車</span><span>兩邊兼顧</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>路線</dt><dd class=\"ap-yes\">選學校那條地鐵線上的站</dd><dt>步行</dt><dd>出站到家最好十分鐘內</dd><dt>夜間</dt><dd>走大路，不穿工業區或公園</dd></dl></div><div class=\"ap-g\"><b>建議順序</b><dl><dt>第一學期</dt><dd class=\"ap-yes\">先住學校宿舍</dd><dt>熟了以後</dt><dd>再決定要不要搬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人還沒到法國時，先訂學校對面、合約彈性的；住一學期把環境摸熟，再搬市區也不遲。</p>",
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>本卡為 OTC 選房建議。附傢俱租約的租客一般可提前一個月通知退租，但學生宿舍要以該宿舍合約為準。</p>"
+   },
+   {
+    "id": "artfx",
+    "tab": "lille",
+    "title": "特效學校",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">里爾校區<i>ARTFX Lille</i></span><span class=\"ap-v ok\">校門對面</span></p><p class=\"ap-en\">ARTFX student residence</p><div class=\"ap-tags\"><span>約 500 間</span><span>圖爾寬</span><span>地鐵 2 號線</span></div><div class=\"ap-g\"><b>位置</b><dl><dt>學校</dt><dd>圖爾寬 Tourcoing，與魯貝 Roubaix 交界</dd><dt>宿舍</dt><dd class=\"ap-yes\">在學校正對面</dd><dt>地鐵</dt><dd>Alsace 站，2 號線</dd></dl></div><div class=\"ap-g\"><b>設施</b><dl><dt>宿舍</dt><dd>網路、管理服務、洗衣房、停車</dd><dt>校區</dt><dd>全天遠端錄影監控，憑證件卡進出</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校說明列出門禁卡和監控，但那是校區的；宿舍夜間有沒有人值班，簽約前要寫信問清楚。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.euracreative.fr/en/business/artfx-school/"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>園區介紹：ARTFX 於 2023 年遷入圖爾寬新校區，設約 500 間學生住房，位於學校對面。</p><p><a href=\"https://sites.google.com/artfx.fr/welcome/booklet/lille/artfx/eng\">學校新生手冊</a>列出地鐵站、宿舍設施與校區監控。房租及申請方式以宿舍公布為準。</p><p><a href=\"https://www.euracreative.fr/en/business/artfx-school/\">原始來源</a></p>"
+   },
+   {
+    "id": "crous",
+    "tab": "lille",
+    "title": "公立宿舍",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學服務中心<i>CROUS</i></span><span class=\"ap-v tbd\">名額很少</span></p><p class=\"ap-en\">Public student housing</p><div class=\"ap-tags\"><span>租金最低</span><span>七月開放</span><span>先到先得</span></div><div class=\"ap-g\"><b>申請</b><dl><dt>主階段</dt><dd class=\"ap-no\">國際學生不能參加</dd><dt>補充階段</dt><dd>2026 年是 7 月 7 日開始</dd><dt>入口</dt><dd>公立宿舍統一訂房網站</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>魯貝</dt><dd class=\"ap-fee\">每月約 €246–420（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可以試，但不要只等這一條。里爾大學也提醒國際學生中籤機會很有限，要另備方案。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35964"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>分兩階段分配：主階段優先給領助學金的學生；補充階段開放給所有學生，包括國際學生。2027 年日期以官方公布為準。</p><p><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F35964\">原始來源</a></p>"
+   },
+   {
+    "id": "roubaix",
+    "tab": "lille",
+    "title": "魯貝行情",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">魯貝與里爾<i>Roubaix vs Lille</i></span><span class=\"ap-v ok\">便宜一截</span></p><p class=\"ap-en\">Monthly rents 2026</p><div class=\"ap-tags\"><span>附傢俱</span><span>每月租金</span><span>第三方</span></div><div class=\"ap-g\"><b>魯貝</b><dl><dt>套房</dt><dd class=\"ap-fee\">€400–550</dd><dt>私人宿舍</dt><dd class=\"ap-fee\">€410–580</dd><dt>合租房間</dt><dd class=\"ap-fee\">€250–400</dd></dl></div><div class=\"ap-g\"><b>里爾</b><dl><dt>套房</dt><dd class=\"ap-fee\">€500–700</dd><dt>合租房間</dt><dd class=\"ap-fee\">€350–500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>私人宿舍常另收一筆申請費，電費也不一定包在內。比價時要問清楚每月總共付多少。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.residenceetudiante.fr/location-etudiant-roubaix.html?p=2"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>租屋平台 2026 年行情整理，非官方統計；同一城市不同街區差距很大。</p><p><a href=\"https://www.residenceetudiante.fr/location-etudiant-roubaix.html?p=2\">原始來源</a></p>"
+   },
+   {
+    "id": "lease",
+    "tab": "contract",
+    "title": "租約種類",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">附傢俱租約<i>Bail meublé</i></span><span class=\"ap-v ok\">先看期限</span></p><p class=\"ap-en\">Lease types</p><div class=\"ap-tags\"><span>學生 9 個月</span><span>一般 1 年</span><span>短租 10 個月</span></div><div class=\"ap-g\"><b>期限</b><dl><dt>學生租約</dt><dd>9 個月，到期不自動續</dd><dt>一般租約</dt><dd>1 年，可續</dd><dt>流動租約</dt><dd>1–10 個月，不能續</dd></dl></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>整年都在</dt><dd class=\"ap-yes\">一般租約</dd><dt>暑假回台</dt><dd class=\"ap-yes\">學生租約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>暑假要回家的，簽學生租約可以少付幾個月房租；隔年還想住，要提早跟房東談。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.justice.fr/fiche/differences-entre-location-vide-location-meublee"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>法國司法部網站：附傢俱住房租約至少一年，租客是學生時可為九個月；流動租約（bail mobilité）一至十個月，超過即不可續。</p><p><a href=\"https://www.justice.fr/fiche/differences-entre-location-vide-location-meublee\">原始來源</a></p>"
+   },
+   {
+    "id": "deposit",
+    "tab": "contract",
+    "title": "押金上限",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入住前<i>Dépôt de garantie</i></span><span class=\"ap-v ok\">最多兩月</span></p><p class=\"ap-en\">Deposit cap</p><div class=\"ap-tags\"><span>附傢俱</span><span>不含雜費</span><span>一兩月退</span></div><div class=\"ap-g\"><b>上限</b><dl><dt>附傢俱</dt><dd class=\"ap-fee\">兩個月房租</dd><dt>空屋</dt><dd class=\"ap-fee\">一個月房租</dd><dt>流動租約</dt><dd class=\"ap-yes\">不能收押金</dd></dl></div><div class=\"ap-g\"><b>退還</b><dl><dt>狀況相符</dt><dd>退房後一個月內</dd><dt>有損壞</dt><dd>兩個月內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>入住當天拍照錄影，每個房間、每件傢俱都拍，跟房東一起簽點交單。退押金全靠這份。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.actionlogement.fr/offre-de-location/dossiers/location-meublee-nos-reponses"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>附傢俱住房押金最多為兩個月不含雜費的租金，空屋為一個月。歸還期限按入住與退房點交單是否一致計算。</p><p><a href=\"https://www.actionlogement.fr/offre-de-location/dossiers/location-meublee-nos-reponses\">原始來源</a></p>"
+   },
+   {
+    "id": "leave",
+    "tab": "contract",
+    "title": "退租保險",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">住進去後<i>Notice & insurance</i></span><span class=\"ap-v tbd\">兩件必做</span></p><p class=\"ap-en\">Préavis et assurance</p><div class=\"ap-tags\"><span>一個月前</span><span>書面通知</span><span>必買保險</span></div><div class=\"ap-g\"><b>退租</b><dl><dt>附傢俱</dt><dd class=\"ap-yes\">提前一個月通知</dd><dt>方式</dt><dd>掛號信或當面簽收</dd></dl></div><div class=\"ap-g\"><b>房屋保險</b><dl><dt>要不要買</dt><dd class=\"ap-no\">租客必須買</dd><dt>何時交</dt><dd>簽約時交證明，之後每年一次</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>保險不貴，但沒有證明房東可以不交鑰匙。學生宿舍的退租規則可能不同，看合約那一條。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.actionlogement.fr/offre-de-location/dossiers/location-meublee-nos-reponses"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>2014 年起，附傢俱和空屋租客都必須投保承租人風險。附傢俱租約退租通知期為一個月。</p><p><a href=\"https://www.actionlogement.fr/offre-de-location/dossiers/location-meublee-nos-reponses\">原始來源</a></p>"
+   },
+   {
+    "id": "visale",
+    "tab": "money",
+    "title": "免費擔保",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">沒有法國保人<i>Garantie Visale</i></span><span class=\"ap-v ok\">免費申請</span></p><p class=\"ap-en\">Free guarantor scheme</p><div class=\"ap-tags\"><span>30 歲以下</span><span>要長期簽證</span><span>簽約前辦</span></div><div class=\"ap-g\"><b>房租上限</b><dl><dt>大巴黎</dt><dd class=\"ap-fee\">€1,000／月</dd><dt>大城市圈</dt><dd class=\"ap-fee\">€840／月（十萬人以上）</dd><dt>其他地方</dt><dd class=\"ap-fee\">€680／月</dd></dl></div><div class=\"ap-g\"><b>條件</b><dl><dt>簽證</dt><dd>長期學生簽證或學生居留</dd><dt>時間</dt><dd class=\"ap-no\">租約簽字前拿到證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>家長在台灣，房東多半不收當保人，這個就是替代辦法。拿到簽證馬上申請，再去簽約。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.anil.org/adil-44/les-info-semaines-de-ladil/130226-garantie-visale-ce-qui-change-en-2026/"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>2026 年 1 月 6 日起，學生可擔保的房租（含雜費）上限調整為 €1,000、€840、€680 三區。房東要同意使用。</p><p><a href=\"https://www.anil.org/adil-44/les-info-semaines-de-ladil/130226-garantie-visale-ce-qui-change-en-2026/\">原始來源</a></p>"
+   },
+   {
+    "id": "apl",
+    "tab": "money",
+    "title": "房補取消",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">非歐盟學生<i>APL</i></span><span class=\"ap-v no\">多數沒了</span></p><p class=\"ap-en\">Housing aid cut in 2026</p><div class=\"ap-tags\"><span>2026 年 7 月</span><span>台灣學生</span><span>算預算用</span></div><div class=\"ap-g\"><b>誰不能領</b><dl><dt>非歐盟學生</dt><dd class=\"ap-no\">沒領社會助學金的不能領</dd></dl></div><div class=\"ap-g\"><b>誰還可以</b><dl><dt>有工作</dt><dd class=\"ap-yes\">受僱或學徒合約，仍可能符合</dd><dt>助學金</dt><dd>領法國社會助學金的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>網上舊文章還在說每月可領一兩百歐元，2026 年 7 月起多數台灣學生已經領不到，預算不要算進去。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.service-public.gouv.fr/particuliers/actualites/A18981"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>2026 年 6 月 27 日第 2026-552 號法令：7 月 1 日起，歐盟、歐洲經濟區及瑞士以外的學生，沒有按社會條件發放的助學金者不再享有房屋補助。有工作、學徒合約、難民等情況另有規定。</p><p><a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A18981\">原始來源</a></p>"
+   },
+   {
+    "id": "metro",
+    "tab": "money",
+    "title": "交通月票",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">里爾地鐵<i>ilévia</i></span><span class=\"ap-v tbd\">年齡有關</span></p><p class=\"ap-en\">Metro pass</p><div class=\"ap-tags\"><span>26 歲以下</span><span>地鐵公車</span><span>可搭火車</span></div><div class=\"ap-g\"><b>票價</b><dl><dt>單程</dt><dd class=\"ap-fee\">€1.90（2026 年 8 月起）</dd><dt>26 歲以下月票</dt><dd class=\"ap-fee\">約 €32（8 月調價前，第三方）</dd></dl></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>住校門口</dt><dd class=\"ap-yes\">偶爾進城，買單程就夠</dd><dt>住市區</dt><dd>每天通勤，買月票</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>住市區的人，把月票錢加進房租再比。滿 26 歲票價不同，買之前先查。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.lebonbon.fr/lille/news/prendre-metro-a-lille-coute-desormais-plus-cher-voici-nouveaux-tarifs-ilevia/"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>當地媒體整理：2026 年 8 月 1 日起里爾地鐵單程票由 €1.80 調至 €1.90，多數月票同時調整。最新票價以 ilévia 官網為準。</p><p><a href=\"https://www.lebonbon.fr/lille/news/prendre-metro-a-lille-coute-desormais-plus-cher-voici-nouveaux-tarifs-ilevia/\">原始來源</a></p>"
+   },
+   {
+    "id": "safety",
+    "tab": "visit",
+    "title": "治安查詢",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽約之前<i>Check the area</i></span><span class=\"ap-v tbd\">看街不看區</span></p><p class=\"ap-en\">Crime data by town</p><div class=\"ap-tags\"><span>官方數據</span><span>晚上再看</span><span>問住戶</span></div><div class=\"ap-g\"><b>怎麼查</b><dl><dt>官方數據</dt><dd>內政部按城鎮公布犯罪統計</dd><dt>地圖街景</dt><dd class=\"ap-yes\">看車站到門口那段路</dd><dt>問人</dt><dd class=\"ap-yes\">找學校在讀生問晚上情況</dd></dl></div><div class=\"ap-g\"><b>看什麼</b><dl><dt>路燈</dt><dd>晚上亮不亮</dd><dt>人流</dt><dd>末班車時還有沒有人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>「治安不好的區」裡也有好走的街。重點是車站、學校、住處這三點之間，晚上怎麼走。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/geographie-de-delinquance-a-lechelle-communale-en-2025"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>法國內政部統計部門每年公布各城鎮已登記的犯罪數字。數據以城鎮為單位，看不出單一街道差別，只能作參考。</p><p><a href=\"https://www.interieur.gouv.fr/actualites/communiques-de-presse/geographie-de-delinquance-a-lechelle-communale-en-2025\">原始來源</a></p>"
+   },
+   {
+    "id": "scam",
+    "tab": "visit",
+    "title": "付款紅線",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">人在台灣訂房<i>Rental scams</i></span><span class=\"ap-v no\">先簽再付</span></p><p class=\"ap-en\">Never pay first</p><div class=\"ap-tags\"><span>假房東</span><span>假照片</span><span>匯款</span></div><div class=\"ap-g\"><b>不要付</b><dl><dt>看房費</dt><dd class=\"ap-no\">沒有這回事</dd><dt>訂位費</dt><dd class=\"ap-no\">租約沒簽就要錢</dd><dt>現金匯款</dt><dd class=\"ap-no\">追不回來</dd></dl></div><div class=\"ap-g\"><b>比較穩</b><dl><dt>學校宿舍</dt><dd class=\"ap-yes\">學校推薦或合作的</dd><dt>視訊看房</dt><dd>請對方現場開門、拍門牌</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>房東說人在國外、不能看房、要先匯款，三樣中一樣就停。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cidj.com/bien-vivre/chez-soi/arnaques-au-logement-5-conseils-pour-les-eviter"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>法國青年資訊中心提醒：簽租約之前，不論是訂房還是看房，都不要付任何金額；要先看房，並核對屋主身分。</p><p><a href=\"https://www.cidj.com/bien-vivre/chez-soi/arnaques-au-logement-5-conseils-pour-les-eviter\">原始來源</a></p>"
+   },
+   {
+    "id": "check",
+    "tab": "visit",
+    "title": "看房清單",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">視訊或現場<i>Viewing checklist</i></span><span class=\"ap-v ok\">逐項打勾</span></p><p class=\"ap-en\">What to check</p><div class=\"ap-tags\"><span>十分鐘</span><span>拍照留底</span><span>寫信確認</span></div><div class=\"ap-g\"><b>屋內</b><dl><dt>暖氣</dt><dd class=\"ap-yes\">哪一種、電費誰付</dd><dt>門鎖</dt><dd>大門和房門各一道</dd><dt>窗戶</dt><dd>一樓有沒有鐵窗或百葉</dd></dl></div><div class=\"ap-g\"><b>寫信問</b><dl><dt>總價</dt><dd class=\"ap-fee\">房租、雜費、電費、網路</dd><dt>退租</dt><dd class=\"ap-tbd\">中途退要付什麼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>法國北部冬天長，電暖氣很吃電。便宜的房子先問去年冬天電費多少。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/logement-etudiant-6-conseils-avant-de-signer"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>法國經濟部給學生的租屋建議：先備好租屋資料，簽字前看清楚租約、費用及點交單。其餘項目為 OTC 整理。</p><p><a href=\"https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/logement-etudiant-6-conseils-avant-de-signer\">原始來源</a></p>"
+   },
+   {
+    "id": "free",
+    "tab": "service",
+    "title": "免費初評",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看情況<i>First look</i></span><span class=\"ap-v ok\">不收費</span></p><p class=\"ap-en\">Free review</p><div class=\"ap-tags\"><span>兩三間房</span><span>比總價</span><span>看路線</span></div><div class=\"ap-g\"><b>你給我們</b><dl><dt>學校</dt><dd>校區和課表</dd><dt>房源</dt><dd>連結或截圖</dd><dt>預算</dt><dd>每月最多多少</dd></dl></div><div class=\"ap-g\"><b>我們看</b><dl><dt>總價</dt><dd class=\"ap-yes\">房租、雜費、交通一起比</dd><dt>路線</dt><dd>住處到學校怎麼走</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒決定住哪裡的，先把兩三間候選發過來，我們幫你排一張比較。</p>",
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>初評按你提供的資料整理，不代替現場看房。</p>"
+   },
+   {
+    "id": "help",
+    "tab": "service",
+    "title": "租房協助",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">決定以後<i>Rental support</i></span><span class=\"ap-v tbd\">按件報價</span></p><p class=\"ap-en\">Paid support</p><div class=\"ap-tags\"><span>寫信</span><span>整理資料</span><span>看合約</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>聯絡</dt><dd>用法文或英文寫信問房東、宿舍</dd><dt>資料</dt><dd>租屋資料和擔保申請準備</dd><dt>合約</dt><dd>租約重點中文說明</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>服務費</dt><dd class=\"ap-fee\">看工作量，書面報價後才開始</dd><dt>房租押金</dt><dd>直接付給房東或宿舍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先確認要做什麼，再收到書面報價，同意了才開始。</p>",
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>委託前請先閱讀並簽回《資料保密承諾》。</p>"
+   },
+   {
+    "id": "limit",
+    "tab": "service",
+    "title": "服務範圍",
+    "region": "法國租房",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">講清楚<i>Scope</i></span><span class=\"ap-v no\">不保證</span></p><p class=\"ap-en\">What we do not do</p><div class=\"ap-tags\"><span>不代租</span><span>不收押金</span><span>不做律師</span></div><div class=\"ap-g\"><b>不包括</b><dl><dt>房源</dt><dd class=\"ap-no\">不保證一定訂到</dd><dt>治安</dt><dd class=\"ap-no\">不替任何街區打包票</dd><dt>法律</dt><dd>租務糾紛由當地律師處理</dd></dl></div><div class=\"ap-g\"><b>也可找</b><dl><dt>學校</dt><dd class=\"ap-yes\">國際學生辦公室</dd><dt>住房諮詢</dt><dd>各省住房資訊中心，免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>押金被扣、房東不退錢這類糾紛，先找當地免費住房諮詢，再考慮律師。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.anil.org/"
+    },
+    "more": "<p>中文摘要 · 核對：2026-12-23</p><p>法國全國住房資訊機構（ANIL）及各省分支提供免費住房法律資訊。</p><p><a href=\"https://www.anil.org/\">原始來源</a></p>"
+   }
+  ]
+ },
+ "cover": {
+  "route": "/zh/services/france-rental-support/",
+  "slug": "france-rental-support",
+  "head": "法國租房",
+  "en": "Student Housing in France",
+  "items": [
+   "校門宿舍還是市區",
+   "租約押金與擔保",
+   "看房避雷清單"
+  ]
+ }
+}

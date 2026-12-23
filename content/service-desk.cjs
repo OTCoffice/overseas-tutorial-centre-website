@@ -217,6 +217,7 @@ const groups=[
       ["英愛寄宿","/zh/services/uk-ireland-homestay/","2027城市與餐食參考價、未成年住宿及供應商詢價。"],
       ["緊急協調","/services/station-dispatch-emergency-coordination/","住宿、接送、文件與跨時區聯絡，向家長更新進度。"],
       ["英國租房","/zh/services/uk-rental-support/","留學生房源比較、租約資料、退租溝通與押金證據整理。"],
+      ["法國租房","/zh/services/france-rental-support/","學校宿舍與市區公寓比較、里爾租金、押金、免費擔保及看房避雷。"],
       ["德國押金","/zh/services/germany-rental-deposit/","德國退租押金、催款、租客協會與法院支付令；跨境追討的管轄與限制。"],
       ["香港監護","/zh/services/hong-kong-minor-guardianship-homestay/","校方要求、住宿比較、照顧責任與家校聯絡。"],
       ["學術監護","/services/academic-guardianship-family-office/","學業進度、學校溝通、家長報告與升學規劃。"],
