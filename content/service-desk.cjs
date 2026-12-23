@@ -123,6 +123,7 @@ const groups=[
       ["護理院校","/zh/nursing/courses/","按 AQF 學歷級別及州份查閱澳洲護理課程。"],
       ["神學宗教","/zh/services/theology-religious-studies/","拉丁文入門、牛津網上神學課，英國、魯汶、港台與北美神學及宗教研究課程。"],
       ["台灣碩士","/zh/services/taiwan-masters/","外國生、港澳生、僑生到台灣讀碩士：北中南 16 所學費與申請時程。"],
+      ["台灣商管","/zh/services/taiwan-business-gsat/","學測個人申請：輔大等 8 校 33 個商管系，去年級分與今年倍率。"],
       ["傳播碩士","/zh/services/taiwan-communication-masters/","台灣傳播碩士外國學生申請：9 所學費、台灣獎學金與 TOCFL 門檻。"],
       ["英國藥學","/zh/services/uk-pharmacy-mpharm/","英國藥學碩士：14 所藥學院學費、GCSE、雅思、個人陳述與多站面試。"],
       ["特教留學","/zh/services/special-education-masters/","特殊教育碩士：英港澳美新 16 個課程，學費、雅思與跨專業申請。"],
