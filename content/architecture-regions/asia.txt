@@ -82,7 +82,7 @@
 漢陽大學|Hanyang University|首爾 Seoul|www.hanyang.ac.kr|||私立
 弘益大學|Hongik University|首爾 Seoul|www.hongik.ac.kr|||私立
 國民大學|Kookmin University|首爾 Seoul|www.kookmin.ac.kr|本科、研究生均獲 KAAB 認證||私立
-建國大學|Konkuk University|首爾 Seoul|www.konkuk.ac.kr|||私立
+建國大學|Konkuk University|首爾 Seoul||||私立
 中央大學|Chung-Ang University|首爾 Seoul|www.cau.ac.kr|||私立
 梨花女子大學|Ewha Womans University|首爾 Seoul|www.ewha.ac.kr|女校||私立
 崇實大學|Soongsil University|首爾 Seoul|ssu.ac.kr|||私立
@@ -98,7 +98,7 @@
 韓京大學|Hankyong National University|安城 Anseong|www.hknu.ac.kr|設計建築（KAAB 認證）||國立
 #地方院校
 釜山大學|Pusan National University|釜山 Busan|www.pusan.ac.kr|||國立
-釜慶大學|Pukyong National University|釜山 Busan|www.pknu.ac.kr|五年制本科（KAAB 認證）||國立
+釜慶大學|Pukyong National University|釜山 Busan||五年制本科（KAAB 認證）||國立
 東亞大學|Dong-A University|釜山 Busan|www.donga.ac.kr|||私立
 慶北大學|Kyungpook National University|大邱 Daegu|www.knu.ac.kr|||國立
 啟明大學|Keimyung University|大邱 Daegu|www.kmu.ac.kr|||私立
@@ -147,9 +147,9 @@
 瑪拉工藝大學雪蘭莪校區|UiTM Selangor|班登阿南 Puncak Alam|www.uitm.edu.my|L12
 瑪拉工藝大學霹靂校區|UiTM Perak|斯里依斯干達 Seri Iskandar|www.uitm.edu.my|L1
 瑪拉工藝大學砂拉越校區|UiTM Sarawak|哥打三馬拉漢 Kota Samarahan|www.uitm.edu.my|L1
-馬來西亞伊斯蘭科學大學|Universiti Sains Islam Malaysia (USIM)|汝來 Nilai|www.usim.edu.my|L1
+馬來西亞伊斯蘭科學大學|Universiti Sains Islam Malaysia (USIM)|汝來 Nilai||L1
 馬來西亞敦胡先翁大學|Universiti Tun Hussein Onn Malaysia (UTHM)|巴力拉惹 Parit Raja|www.uthm.edu.my|L1
-馬來西亞吉蘭丹大學|Universiti Malaysia Kelantan (UMK)|巴卓 Bachok|www.umk.edu.my|L1
+馬來西亞吉蘭丹大學|Universiti Malaysia Kelantan (UMK)|巴卓 Bachok||L1
 馬來西亞砂拉越大學|Universiti Malaysia Sarawak (UNIMAS)|哥打三馬拉漢 Kota Samarahan|www.unimas.my|L1
 #私立大學
 泰萊大學|Taylor's University|梳邦再也 Subang Jaya|university.taylors.edu.my|LR
@@ -158,7 +158,7 @@
 拉曼理工大學|TAR UMT|吉隆坡 Kuala Lumpur|www.tarc.edu.my|L12
 砂拉越科技大學|University of Technology Sarawak (UTS)|詩巫 Sibu|www.uts.edu.my|L12
 吉隆坡建設大學|Infrastructure University Kuala Lumpur (IUKL)|加影 Kajang|iukl.edu.my|L12
-世紀大學|SEGi University|八打靈再也 Petaling Jaya|www.segi.edu.my|L1
+世紀大學|SEGi University|八打靈再也 Petaling Jaya||L1
 城市大學|City University Malaysia|八打靈再也 Petaling Jaya|city.edu.my|L1
 @southeast-asia
 #新加坡
@@ -182,12 +182,12 @@
 帕拉亞岸天主教大學|Universitas Katolik Parahyangan|萬隆 Bandung|unpar.ac.id|建築系
 彼得拉基督教大學|Petra Christian University|泗水 Surabaya|petra.ac.id|建築系
 #菲律賓
-菲律賓大學迪利曼分校|University of the Philippines Diliman|奎松 Quezon City|upd.edu.ph|建築學院
+菲律賓大學迪利曼分校|University of the Philippines Diliman|奎松 Quezon City||建築學院
 聖托馬斯大學|University of Santo Tomas|馬尼拉 Manila|www.ust.edu.ph|建築學院
 馬普阿大學|Mapúa University|馬尼拉 Manila|www.mapua.edu.ph|建築、工業設計與建成環境學院
 聖卡洛斯大學|University of San Carlos|宿霧 Cebu|www.usc.edu.ph|建築、美術與設計學院
 #越南
-河內建築大學|Hanoi Architectural University|河內 Hanoi|www.hau.edu.vn|建築學
+河內建築大學|Hanoi Architectural University|河內 Hanoi||建築學
 胡志明市建築大學|University of Architecture Ho Chi Minh City|胡志明市 Ho Chi Minh City|www.uah.edu.vn|建築學
 河內土木工程大學|Hanoi University of Civil Engineering|河內 Hanoi|huce.edu.vn|建築與規劃學院
 @india
@@ -203,7 +203,7 @@
 博帕爾規劃與建築學院|School of Planning and Architecture, Bhopal|博帕爾 Bhopal|spabhopal.ac.in|建築、城市設計、保育||NIRF 第 11
 齋浦爾國立理工學院|MNIT Jaipur|齋浦爾 Jaipur|www.mnit.ac.in||nit|NIRF 第 12
 巴特那國立理工學院|National Institute of Technology Patna|巴特那 Patna|www.nitp.ac.in||nit|NIRF 第 13
-博帕爾國立理工學院|MANIT Bhopal|博帕爾 Bhopal|www.manit.ac.in||nit|NIRF 第 17
+博帕爾國立理工學院|MANIT Bhopal|博帕爾 Bhopal|||nit|NIRF 第 17
 維傑亞瓦達規劃與建築學院|School of Planning and Architecture, Vijayawada|維傑亞瓦達 Vijayawada|spav.ac.in|建築、景觀、規劃||NIRF 第 19
 哈米爾普爾國立理工學院|National Institute of Technology Hamirpur|哈米爾普爾 Hamirpur|nith.ac.in||nit|NIRF 第 30
 賴布爾國立理工學院|National Institute of Technology Raipur|賴布爾 Raipur|nitrr.ac.in||nit|NIRF 第 35
@@ -215,12 +215,12 @@
 阿里格爾穆斯林大學|Aligarh Muslim University|阿里格爾 Aligarh|www.amu.ac.in|||NIRF 第 26
 英德拉普拉斯塔大學|Guru Gobind Singh Indraprastha University|新德里 New Delhi|ipu.ac.in|||NIRF 第 36
 奇特卡拉大學|Chitkara University|拉傑普拉 Rajpura|www.chitkara.edu.in|||NIRF 第 38
-阿卜杜勒卡拉姆技術大學|Dr. A.P.J. Abdul Kalam Technical University|勒克瑙 Lucknow|aktu.ac.in|||NIRF 第 39
+阿卜杜勒卡拉姆技術大學|Dr. A.P.J. Abdul Kalam Technical University|勒克瑙 Lucknow||||NIRF 第 39
 #西印度
 艾哈邁達巴德 CEPT 大學|CEPT University|艾哈邁達巴德 Ahmedabad|cept.ac.in|建築、規劃、設計||NIRF 第 6
 齋浦爾馬尼帕爾大學|Manipal University Jaipur|齋浦爾 Jaipur|jaipur.manipal.edu|||NIRF 第 21
 尼爾瑪大學|Nirma University|艾哈邁達巴德 Ahmedabad|nirmauni.ac.in|||NIRF 第 29
-阿南特國立大學|Anant National University|艾哈邁達巴德 Ahmedabad|anu.edu.in|||NIRF 第 40
+阿南特國立大學|Anant National University|艾哈邁達巴德 Ahmedabad||||NIRF 第 40
 #東印度
 賈達普大學|Jadavpur University|加爾各答 Kolkata|jadavpuruniversity.in|||NIRF 第 16
 博拉理工學院|Birla Institute of Technology, Mesra|蘭契 Ranchi|www.bitmesra.ac.in|||NIRF 第 22
@@ -238,7 +238,7 @@ MGR 教育研究學院|Dr. M.G.R. Educational and Research Institute|金奈 Chen
 BMS 建築學校耶拉漢卡|BMS School of Architecture, Yelahanka|班加羅爾 Bengaluru|bmssa.ac.in|||NIRF 第 37
 #斯里蘭卡
 莫拉圖瓦大學|University of Moratuwa|莫拉圖瓦 Moratuwa|uom.lk|12
-科倫坡建築學院|City School of Architecture, Colombo|科倫坡 Colombo|www.csa.edu.lk|12
+科倫坡建築學院|City School of Architecture, Colombo|科倫坡 Colombo||12
 斯里蘭卡資訊科技學院|SLIIT|馬拉貝 Malabe|www.sliit.lk|12
 @mainland-china
 #老牌八校
