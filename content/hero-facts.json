@@ -1475,28 +1475,40 @@
  ],
  "/zh/services/travel-services": [
   {
-   "tab": "overview",
-   "label": "英國路線",
-   "value": "倫敦＋1 區",
-   "note": "湖區、約克、愛丁堡、北威爾士"
+   "tab": "服務項目",
+   "value": "服務項目",
+   "count": "7 項",
+   "note": "£20 一項・£30 一天"
   },
   {
-   "tab": "overview",
-   "label": "湖區行程",
-   "value": "5＋4 天",
-   "note": "倫敦 5 天加湖區 4 天示例"
+   "tab": "家長赴英",
+   "value": "家長赴英",
+   "count": "6 項",
+   "note": "探校、送學、畢業典禮"
   },
   {
-   "tab": "cost",
-   "label": "初步諮詢",
-   "value": "免費",
-   "note": "了解旅行需求"
+   "tab": "英國路線",
+   "value": "英國路線",
+   "count": "6 項",
+   "note": "湖區、約克、愛丁堡"
   },
   {
-   "tab": "ref",
-   "label": "自己訂票",
-   "value": "可以",
-   "note": "只委託規劃也行"
+   "tab": "行程樣本",
+   "value": "行程樣本",
+   "count": "1 項",
+   "note": "倫敦加湖區九天"
+  },
+  {
+   "tab": "收費標準",
+   "value": "收費標準",
+   "count": "3 項",
+   "note": "整家人一個價"
+  },
+  {
+   "tab": "常見問題",
+   "value": "常見問題",
+   "count": "6 項",
+   "note": "開車、長輩、入境許可"
   }
  ],
  "/zh/services/uk-graduate-schemes": [

@@ -225,7 +225,7 @@ const groups=[
     ]],
     ["travel","旅行親子",[
       ["旅遊規劃","/zh/services/travel-planning/","親子、K-Pop、藝文、美食、自然等十二類旅行；每日行程與交通住宿規劃。"],
-      ["旅行服務","/zh/services/travel-services/","英國自由行、藝文慢旅行、交通住宿比較與預訂協助。"],
+      ["旅行服務","/zh/services/travel-services/","家長探校、送學、畢業典禮與英國自由行；規劃每天 £30，單項代辦 £20。"],
       ["首爾親子","/zh/services/seoul-family-kpop-experience/","舞蹈、妝髮與拍攝比較；兒童年齡、家長陪同及預訂協助。"]
     ]]
   ]],

@@ -1287,14 +1287,12 @@
   },
   "/zh/services/travel-services/": {
     "title": "旅行服務",
-    "image": "/assets/social/travel-services-compact-link-20261030-v2.png",
-    "version": "v=20261030-compact2",
-    "width": 1080,
-    "height": 1080,
+    "image": "/assets/social/travel-services-share-20261223.png",
+    "version": "v=20261223-1",
+    "width": 1200,
+    "height": 600,
     "file": "zh/services/travel-services/index.html",
-    "previousImage": "/assets/social/travel-services-20261003.png",
-    "cardType": "summary",
-    "shareLayout": "compact-square"
+    "previousImage": "/assets/social/travel-services-compact-link-20261030-v2.png"
   },
   "/zh/services/uk-company-registration-business-bank-account/": {
     "title": "海外人士註冊英國公司及商業銀行開戶",
