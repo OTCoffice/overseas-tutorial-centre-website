@@ -4,6 +4,7 @@ const {renderCardDirectory}=require('./card-directory.cjs');
 module.exports=()=>pageShell({title:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:'大學入學面試與補充申請輔導：限時錄影、寫作練習、模擬回饋',shareAtBottom:true,bodyClass:'admissions-interview-page',body:`
 <style>
 .admissions-interview-page .page-hero .band,.admissions-interview-page .interview-content{max-width:1080px}
+.admissions-interview-page .service-hero-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:24px;align-items:center}@media(max-width:900px){.admissions-interview-page .service-hero-grid{grid-template-columns:minmax(0,1fr);gap:12px}}
 .admissions-interview-page .interview-content{padding-top:8px;padding-bottom:28px}
 .admissions-interview-page .interview-content section{margin:22px 0}
 .admissions-interview-page .interview-content p,.admissions-interview-page .interview-content li{font-size:15px;line-height:1.9}
@@ -24,6 +25,6 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-<section class="page-hero services-hero"><div class="band"><div class="eyebrow">OTC · 招生部</div><h1>大學入學面試與補充申請輔導</h1><p class="hero-sub">整理經歷、練習限時作答，透過模擬與回饋改善表達。</p><div class="actions"><a class="btn btn-primary" href="#interview-contact">立即諮詢</a></div></div></section>
+<section class="page-hero services-hero"><div class="band service-hero-grid"><div class="service-hero-copy"><div class="eyebrow">OTC · 招生部</div><h1>大學入學面試與補充申請輔導</h1><p class="hero-sub">整理經歷、練習限時作答，透過模擬與回饋改善表達。</p><div class="actions"><a class="btn btn-primary" href="#interview-contact">立即諮詢</a></div></div><aside class="service-hero-panel"></aside></div></section>
 <main class="band interview-content">${renderCardDirectory(a.directory)}
 <nav class="interview-related" aria-label="相關服務"><h2>相關服務</h2><a href="/zh/services/personal-statement-support/">個人陳述與申請文書</a><a href="/zh/services/university-application-advisory/">大學申請</a></nav></main>`}).replace('<div class="footer-col footer-contact">','<div class="footer-col footer-contact" id="interview-contact">');

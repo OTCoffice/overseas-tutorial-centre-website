@@ -7,7 +7,7 @@
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "updated": "2026-12-04",
+  "updated": "2026-12-23",
   "sections": [
     {
       "id": "scope",
@@ -446,6 +446,69 @@
         "noteLabel": "提醒",
         "note": "OTC 為獨立輔導服務，並非院校或 Kira Talent 的招生代表；不提供內部題庫，不保證指定評分或錄取結果。",
         "wide": false
+      },
+      {
+        "id": "hk-polyu-nursing",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "護理",
+        "title": "理大護理",
+        "chips": [
+          "JS3648",
+          "能力測試",
+          "12–4 月"
+        ],
+        "desc": "<p>理大護理學理學士 BSc (Hons) in Nursing，非聯招一年級：小組面試加能力測試，約一小時，廣東話和英文都會用。面試在 12 月至 4 月，合適的申請人才會獲邀。</p><p><b>準備重點：</b>為何做護士、對護理工作的認識、廣東話和英文各練一輪小組討論，再限時寫一篇短文。</p><p><b>練習題（非真題）：</b>護士最重要的特質是甚麼；病人不肯吃藥你會怎樣做；香港護士人手不足可以怎樣改善。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.polyu.edu.hk/study/ug/non-jupas/2027/js3648"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><ul><li>適用：本地非聯招一年級，2027 年 9 月入學。</li><li>目的：了解申請人的潛質和興趣，並評估語言、溝通能力及對護理專業的認識。</li><li>日期：12 月至 4 月；時長約一小時；語言為廣東話及英文；形式為小組面試及能力測試。</li><li>申請截止：2027 年 2 月 11 日。</li></ul><p>官方沒有公布能力測試的題型；短文練習是備考建議。來源：香港理工大學本科課程頁；核對日期 2026-12-23，以面試通知為準。</p>"
+      },
+      {
+        "id": "hk-polyu-mhn",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "護理",
+        "title": "精神護理",
+        "chips": [
+          "JS3337",
+          "約 1 小時",
+          "12 月起"
+        ],
+        "desc": "<p>理大精神健康護理學理學士 BSc (Hons) in Mental Health Nursing，非聯招一年級：面試由 12 月起陸續進行，約一小時，用廣東話和英文，可能是現場或視像。</p><p><b>準備重點：</b>為何選精神科而不是普通科、對精神健康和去污名化的看法、怎樣與情緒激動的人溝通。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.polyu.edu.hk/study/ug/non-jupas/2027/js3337"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><ul><li>適用：本地非聯招一年級，2027 年 9 月入學。</li><li>日期：由 12 月起陸續進行；時長約一小時；語言為廣東話及英文；形式為現場或視像面試。</li><li>入圍者才會獲邀面試。申請截止：2027 年 2 月 11 日。</li></ul><p>來源：香港理工大學本科課程頁；核對日期 2026-12-23，以面試通知為準。</p>"
+      },
+      {
+        "id": "hk-hku-nursing",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "護理",
+        "title": "港大護理",
+        "chips": [
+          "6468",
+          "個人或小組",
+          "1 月及 3 月"
+        ],
+        "desc": "<p>港大護理學學士 Bachelor of Nursing，非聯招：面試在 1 月和 3 月，可能是個人、小組或兩者都有，用英文和廣東話。把港大護理放第一志願的申請人優先獲邀。</p><p><b>準備重點：</b>題目和情境不一定與護理有關，要多練即場表達看法、倫理情境和時事。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://nursing.hku.hk/education/undergraduate/bachelor-of-nursing-full-time/q-and-a-for-non-jupas-candidates"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><ul><li>面試只是收生考慮之一，面試分數與學業成績一併考慮。</li><li>優先邀請把港大護理列作第一志願的非聯招申請人。</li><li>面試在 1 月及 3 月；形式為個人及／或小組；語言為英文及廣東話。</li><li>所有申請人入學時須能以廣東話溝通。</li></ul><p>來源：香港大學護理學院非聯招問答；核對日期 2026-12-23，以面試通知為準。</p>"
       },
       {
         "id": "hk-polyu-pt",
