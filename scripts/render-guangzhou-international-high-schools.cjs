@@ -29,7 +29,7 @@ let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'guangz
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
 html = html.replace('</head>', st.apcss + st.rulecss + pbcss + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="/zh/subject-planning/">');
-for (const [t, k] of [['代辦 £50', 'fee'], ['代辦 £115', 'fee'], ['免費評估', 'free'], ['免費諮詢', 'free'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
+for (const [t, k] of [['代辦 £50', 'fee'], ['代辦 £115', 'fee'], ['免費評估', 'free'], ['免費諮詢', 'free'], ['委託選校', 'fee'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
 const d = a.directory, counts = {};
 for (const c of d.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;
 html = heroFacts(html, d.tabs.map(t => ({ count: `${counts[t.id]} 項`, value: t.label, note: '', href: '#' + d.groups.find(g => d.cards.some(c => c.group === g.id && c.tab === t.id)).anchor })), counts);
