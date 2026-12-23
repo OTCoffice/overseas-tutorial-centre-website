@@ -7,7 +7,7 @@ const a = JSON.parse(fs.readFileSync(path.join(__dirname, '../content/summer-res
 const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent('你好，我想諮詢暑期研究。\n學校及年級：\n專業：\n均分／GPA（滿分制）：\n想去的國家或項目：');
 const { renderCard } = require('../content/card-directory.cjs');
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-// 院校小卡（2026-12-22）：學生不看外文官網，官方來源收進「詳情」，主按鈕為「代辦 £115」。資料改 content/summer-research.json。
+// 院校小卡（2026-12-22）：學生不看外文官網，官方來源收進「詳情」，主按鈕為「評估報價」。資料改 content/summer-research.json。
 const render = c => !c.small ? renderCard(c) : `<article class="cd-card pb-s" data-tab="${esc(c.tab)}" data-sec="${esc(c.group)}" id="${esc(c.id)}">
 <div class="pb-top"><span>${esc(c.loc)}</span>${c.badge ? `<b>${esc(c.badge)}</b>` : ''}</div>
 <h3>${esc(c.title)}</h3><p class="pb-en" lang="en">${esc(c.en)}</p><p class="pb-prog">${esc(c.prog)}</p>
@@ -21,7 +21,7 @@ ${X}.pb-s h3{font-size:14px!important;font-weight:700;line-height:1.35;margin:2p
 ${X}.pb-facts{display:grid;grid-template-columns:auto 1fr;gap:1px 8px;margin:6px 0 8px!important;padding:6px 8px;background:#f7f5ef;border-radius:5px;font-size:12px!important;line-height:1.5}${X}.pb-facts dt{color:#6b7280;font-size:12px!important;white-space:nowrap}${X}.pb-facts dd{margin:0!important;color:#1b263d;font-size:12px!important}${X}.pb-facts dd.pb-fee{font-weight:700;color:#74333a}${X}.pb-facts dd.pb-due{font-weight:700}
 ${['fee:#b5272d:#74333a','free:#2f6b4f:#24533d','ask:#8a6d1f:#6d5618'].map(x => { const [k, a, b] = x.split(':'); return `html body .cd .cd-btns a.pb-${k},html body .cd .cd-btns a.pb-${k}:visited{background:${a}!important;color:#fff!important;font-weight:700}html body .cd .cd-btns a.pb-${k}:hover{background:${b}!important;color:#fff!important}`; }).join('')}${X}.otc-pay-note{font-size:11px!important;margin:5px 0 0!important}
 @media(max-width:1000px){${X}.cd-grid>.cd-card:not(.pb-s):not(#x){grid-column:span 6}${X}.cd-grid>.pb-s{grid-column:span 4}}@media(max-width:700px){${X}.cd-grid>.cd-card:not(.pb-s):not(#x){grid-column:1/-1}${X}.cd-grid>.pb-s{grid-column:span 6;padding:9px 8px!important}}</style>`;
-const hero = `<section class="page-hero services-hero" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="1200" data-share-height="600" aria-label="暑期研究"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外實習</div><h1>暑期研究</h1><h2>2027 年暑假｜${a.open} 個可申請項目</h2><p class="hero-sub">本科生去海外實驗室做研究，多數有津貼和住宿。先看你在哪裡讀大學、能申哪些，再看截止日。代辦費日本項目每個 £50，其他每個 £115。</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"></aside></div></div></section>`;
+const hero = `<section class="page-hero services-hero" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="1200" data-share-height="600" aria-label="暑期研究"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外實習</div><h1>暑期研究</h1><h2>2027 年暑假｜${a.open} 個可申請項目</h2><p class="hero-sub">本科生去海外實驗室做研究，多數有津貼和住宿。先看你在哪裡讀大學、能申哪些，再看截止日。代辦費評估報價。</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"></aside></div></div></section>`;
 const st = require('../content/card-page-styles.cjs');
 const crumb = '<nav class="mm-crumb" aria-label="麵包屑"><a href="/zh/services/categories/careers/#internships" class="page-parent-link">海外實習</a> / 暑期研究</nav>';
 const body = hero + `<main id="directory">${crumb}${st.apHead(renderCardDirectory(a.directory, { render }))}</main>`;
@@ -29,7 +29,7 @@ let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'summer
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
 html = html.replace('</head>', st.apcss + st.rulecss + pbcss + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="/zh/services/categories/careers/#internships">');
-for (const [t, k] of [['代辦 £115', 'fee'], ['代辦 £50', 'fee'], ['免費評估', 'free'], ['先問時間', 'ask'], ['預約明年', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
+for (const [t, k] of [['評估報價', 'fee'], ['評估報價', 'fee'], ['免費評估', 'free'], ['先問時間', 'ask'], ['預約明年', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
 const d = a.directory, counts = {};
 for (const c of d.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;
 html = heroFacts(html, d.tabs.map(t => ({ count: `${counts[t.id]} 項`, value: t.label, note: '', href: '#' + d.groups.find(g => d.cards.some(c => c.group === g.id && c.tab === t.id)).anchor })), counts);

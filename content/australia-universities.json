@@ -28,7 +28,7 @@
  "line": "Group of Eight / NSW / VIC / QLD / WA & SA / ACT · TAS · NT",
  "related": "/zh/immigration-alliance/australia/",
  "relatedName": "澳洲移民",
- "feeScope": "有佣金合作的澳洲院校，OTC 申請代辦不收服務費；不付佣金的院校按 ¥2,800／5 所收費，開始前書面確認。",
+ "feeScope": "有佣金合作的澳洲院校，OTC 申請代辦不收服務費；不付佣金的院校評估報價，開始前書面確認。",
  "thirdPartyCosts": "學校申請費、語言考試、學歷認證、簽證、海外學生保險（OSHC）等第三方費用由學生自付。",
  "outcomes": "OTC 不保證錄取或獎學金；排名每年變動，以 QS 官方公布為準。",
  "path": "/zh/universities/australia/",
@@ -788,7 +788,7 @@
    "申請服務",
    "委託費用",
    "澳洲",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Overseas Tutorial Centre</i></span><span class=\"ap-v ok\">合作校免費</span></p><p class=\"ap-en\">Application service</p><div class=\"ap-tags\"><span>本科</span><span>碩士</span><span>專升本</span></div><div class=\"ap-g\"><b>收費方式</b><dl><dt>合作院校</dt><dd class=\"ap-yes\">不收代辦費</dd><dt>非合作院校</dt><dd class=\"ap-fee\">¥2,800／5 所</dd><dt>自付</dt><dd class=\"\">學費、申請費、簽證費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>澳洲大部分大學有佣金合作，申請代辦不收你錢；只有不付佣金的學校才收 ¥2,800 五所。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Overseas Tutorial Centre</i></span><span class=\"ap-v ok\">合作校免費</span></p><p class=\"ap-en\">Application service</p><div class=\"ap-tags\"><span>本科</span><span>碩士</span><span>專升本</span></div><div class=\"ap-g\"><b>收費方式</b><dl><dt>合作院校</dt><dd class=\"ap-yes\">不收代辦費</dd><dt>非合作院校</dt><dd class=\"ap-fee\">評估報價</dd><dt>自付</dt><dd class=\"\">學費、申請費、簽證費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>澳洲大部分大學有佣金合作，申請代辦不收你錢；不付佣金的學校評估報價。</p>",
    {
     "group": "svc",
     "chips": [],
@@ -797,7 +797,7 @@
      "href": "#consultation"
     },
     "id": "au-s1",
-    "more": "<p class=\"cd-source\">OTC 服務說明</p><p>澳洲大部分大學有佣金合作，申請代辦不收你錢；只有不付佣金的學校才收 ¥2,800 五所。</p><p class=\"cd-source\">核對：2026-12-08。</p>"
+    "more": "<p class=\"cd-source\">OTC 服務說明</p><p>澳洲大部分大學有佣金合作，申請代辦不收你錢；不付佣金的學校評估報價。</p><p class=\"cd-source\">核對：2026-12-08。</p>"
    }
   ]
  ]

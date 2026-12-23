@@ -13,8 +13,17 @@ html body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}
 html body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}
 html body .cd .cd-btns .cdx-btn,html body .cd .cd-btns .cd-more-btn{background:#4b5563!important;color:#fff!important;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover,html body .cd .cd-btns .cd-more-btn:hover{background:#374151!important;color:#fff!important}
-html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}`;
+html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
+html body .cd .cd-btns a[href*="%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9"],html body .cd .cd-btns a[href*="%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9"]:visited{background:#74333a!important;color:#fff!important;font-weight:700}
+html body .cd .cd-btns a[href*="%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9"]:hover{background:#5c272d!important;color:#fff!important}`;
   document.head.appendChild(gb);
+  // 評估報價按鈕：訊息自動帶上卡片上的院校、課程和頁名（2026-12-23）
+  const pageTitle = ((document.querySelector('h1') || {}).textContent || document.title.split('｜')[0]).trim();
+  document.querySelectorAll('.cd .cd-card a[href^="https://wa.me/"][href*="%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9"]').forEach(a => {
+    const c = a.closest('.cd-card'), t = s => ((c.querySelector(s) || {}).textContent || '').replace(/\s+/g, ' ').trim();
+    const name = [...new Set([t('.ap-uni'), t('h3'), t('.cd-prog, .hk-en, .pb-prog')].filter(Boolean))].join('｜');
+    a.href = a.href.split('?')[0] + '?text=' + encodeURIComponent(`你好，想評估報價：${pageTitle}｜${name}\n我的情況（學歷、成績、英文）：`);
+  });
   const cards = [...allCards].filter(c => !c.querySelector('.cd-more-btn'));
   if (!cards.length) return;
 

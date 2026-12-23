@@ -3,8 +3,8 @@ const a=require('./spain-study.json');
 const em=require('./spain-english-masters.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-// 西班牙留學代辦：每所院校 £50（2026-12-22 使用者確認）。高考規則等非院校卡不加按鈕。
-const payLink='https://buy.stripe.com/5kQdR9dIO5xigwB4mg2cg0h';
+// 西班牙留學代辦：評估報價（2026-12-22 使用者確認）。高考規則等非院校卡不加按鈕。
+const payLink='https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A';
 const payable=p=>['public','bachelor','private'].includes(p.subject)&&p.id!=='gaokao';
 const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge ${p.badge==='已截止'||p.badge==='注意'?'warn':''}">${esc(p.badge)}</span></div>
@@ -14,16 +14,16 @@ ${p.zh?`<h3>${esc(p.zh)}${/^(ba-|ifp-|ugr-e|uco-h)/.test(p.id)?`<span>${esc(p.ti
 <dl class="em-facts">${p.fee?`<div><dt>學費</dt><dd class="es-fee">${esc(p.fee)}</dd></div>`:''}<div><dt>背景</dt><dd>${esc(p.background)}</dd></div><div><dt>語言</dt><dd>${esc(p.language)}</dd></div></dl>
 <p class="em-deadline"><b>時間</b> ${esc(p.deadline)}</p>
 <template class="cd-more"><p class="cd-source">官方說明｜中文摘要</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${esc(p.checked || '2026-11-29')}。以下官方頁面相關內容的中文整理，非官方譯文。</p><ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul></template>
-<div class="cd-btns">${payable(p)?'':`<a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a>`}${payable(p)?`<a class="cd-s" href="${payLink}?client_reference_id=es-${p.id}" target="_blank" rel="noopener" aria-label="${esc(p.code)} ${esc(p.title)} 代辦 £50">代辦 £50</a>`:''}</div>
+<div class="cd-btns">${payable(p)?'':`<a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a>`}${payable(p)?`<a class="cd-s" href="${payLink}" target="_blank" rel="noopener" aria-label="${esc(p.code)} ${esc(p.title)} 評估報價">評估報價</a>`:''}</div>
 </article>`;
-// 英授碩士：一個專業一張卡，「代辦 £50」為主按鈕，官方來源收進「詳情」（2026-12-22 使用者確認：學生不看外文官網）。
+// 英授碩士：一個專業一張卡，「評估報價」為主按鈕，官方來源收進「詳情」（2026-12-22 使用者確認：學生不看外文官網）。
 const mcard=m=>{const u=em.universities[m.uni];return `<article class="cd-card es-m" id="${m.id}" data-subject="english" data-fund="${u.fund}" data-status="all" data-group="en-${m.uni}">
 <div class="cd-top"><span class="cd-region">${esc(u.region)}</span><span class="cd-badge">${esc(m.badge)}</span></div>
 <p class="es-uni">${esc(u.zh)}<i lang="es">${esc(u.en)}</i></p>
 <h3>${esc(m.zh)} <i class="es-en" lang="en">${esc(m.en)}</i></h3>
 <dl class="em-facts"><div><dt>學費</dt><dd class="es-fee">${esc(m.fee)}</dd></div><div><dt>學制</dt><dd>${esc(m.len)}</dd></div><div><dt>成績</dt><dd>${esc(m.bg)}</dd></div><div><dt>語言</dt><dd>${esc(m.lang)}</dd></div></dl>
 <template class="cd-more"><h4>${esc(u.zh)}｜${esc(m.en)}</h4>${m.note?`<p>${esc(m.note)}</p>`:''}<ul><li>學費：${esc(m.fee)}（非歐盟學生，雜費另計）</li><li>學制：${esc(m.len)}</li><li>成績與背景：${esc(m.bg)}</li><li>語言：${esc(m.lang)}</li>${m.uni==='UC3M'?'<li>本科全程英語授課可免語言成績，須交學校證明。</li>':''}</ul><p>學費取自最近公布的學年，2027/28 金額及截止日待學校公布，遞交前由 OTC 逐項核對，條件不符會先告知。</p><p class="cd-source">核對：${em.checked}。中文整理，非官方譯文。</p><ul class="em-sources"><li>${link(m.url,'資料來源')}</li></ul></template>
-<div class="cd-btns"><a class="cd-s" href="${payLink}?client_reference_id=es-${m.id}" target="_blank" rel="noopener" aria-label="${esc(u.zh)} ${esc(m.zh)} 代辦 £50">代辦 £50</a></div>
+<div class="cd-btns"><a class="cd-s" href="${payLink}" target="_blank" rel="noopener" aria-label="${esc(u.zh)} ${esc(m.zh)} 評估報價">評估報價</a></div>
 </article>`;};
 const sec=(id,label,desc,n)=>`<div class="es-sec" data-sec="${id}"><h3>${esc(label)}</h3><span>${esc(desc)}</span><small>${n} 項</small></div>`;
 const enSections=Object.entries(em.universities).map(([c,u])=>{const l=em.masters.filter(m=>m.uni===c);return l.length?sec('en-'+c,u.zh,u.en+' · '+u.region,l.length)+l.map(mcard).join(''):''}).join('');
@@ -36,7 +36,7 @@ const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${titl
 module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'spain-study-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 歐洲留學</p><h1>${a.name}<span>碩士 · 本科 · 預科 · 簽證</span></h1></div><a class="em-catalogue" href="https://www.educacion.gob.es/ruct/home" target="_blank" rel="noopener">查官碩 ↗</a></header>
-<p class="em-intro">${a.schoolCount} 所大學及商學院、${em.masters.length} 個英語授課碩士專業。看中哪個，點「代辦 £50」，申請由 OTC 辦理。</p>
+<p class="em-intro">${a.schoolCount} 所大學及商學院、${em.masters.length} 個英語授課碩士專業。看中哪個，點「評估報價」，申請由 OTC 辦理。</p>
 <div class="em-controls"><div class="em-tabs" role="group" aria-label="項目分類"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="english" aria-pressed="false">英授碩士</button><button type="button" data-subject="bachelor" aria-pressed="false">本科預科</button><button type="button" data-subject="public" aria-pressed="false">公立大學</button><button type="button" data-subject="private" aria-pressed="false">私立商學</button><button type="button" data-subject="language" aria-pressed="false">語言學習</button><button type="button" data-subject="visa" aria-pressed="false">簽證居留</button><button type="button" data-subject="work" aria-pressed="false">畢業工作</button><button type="button" data-subject="tools" aria-pressed="false">官方工具</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="學校、專業、城市"></div>
 <div class="em-refine"><select id="em-fund" aria-label="地區"><option value="all">全部地區</option><option value="madrid">馬德里</option><option value="catalonia">加泰羅尼亞</option><option value="andalucia">安達盧西亞</option><option value="other">其他地區</option><option value="national">全國適用</option></select><select id="em-status" aria-label="申請狀態" hidden><option value="all">全部</option></select><button type="button" id="em-reset">清除篩選</button></div>
 ${a.andalusiaIntro}

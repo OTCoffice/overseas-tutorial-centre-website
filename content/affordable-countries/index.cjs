@@ -46,10 +46,10 @@ lists.malaysia = require('../malaysia-study-directory.json').cards.filter(c => c
   return { grp: ['UM', 'UKM', 'UPM', 'USM', 'UTM'].includes(m[2]) ? '研究大學' : /TeM|THM|MAP|MPSA/.test(m[2]) ? '工程大學' : '綜合專門', zh: myZh[m[2]], en: `${m[1]} (${m[2]})`, loc: c[2].split(' · ')[1], href: c[4].primary.href, prog: m[3], fee: myFee[m[2]] };
 }).filter(Boolean);
 
-const PAY = { gen: ['代辦 £50', 'https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k'], de: ['代辦 £50', 'https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i'], es: ['代辦 £50', 'https://buy.stripe.com/5kQdR9dIO5xigwB4mg2cg0h'], us: ['代辦 £115', 'https://buy.stripe.com/8x2fZhfQW4te805f0U2cg0l'] };
+const PAY = { gen: ['評估報價', 'https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A'], de: ['評估報價', 'https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A'], es: ['評估報價', 'https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A'], us: ['評估報價', 'https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A'] };
 const pay = (m, r, i) => m.pay === 'free'
   ? { label: '免費代辦', href: 'https://wa.me/447947991572?text=' + encodeURIComponent(`你好，我想申請${r.zh}（${m.zh}），請協助代辦。`) }
-  : { label: PAY[m.pay][0], href: `${PAY[m.pay][1]}?client_reference_id=aff-${m.slug}-${i + 1}` };
+  : { label: PAY[m.pay][0], href: PAY[m.pay][1] };
 const old = require('../affordable-study-abroad.json').picks;
 const dl = rows => `<dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
 
@@ -124,7 +124,7 @@ function page(m) {
   const a = { slug: 'affordable-' + m.slug, path: m.path, name: m.name, sub: `${m.zh}平價留學 · ${n} 所院校`, titleZh: `${m.zh}平價留學｜${n} 所${m.kind}學費、專業與申請｜海外督導 OTC`,
     summary: `${m.range}。${m.hl}`, summaryZh: `${m.zh}平價留學專區：${n} 所院校的學費、學制、入學要求、強項專業，附收費規則與申請代辦。${m.hl}`,
     audience: '', items: [], materials: '最高學歷及成績單、語言成績、想讀專業、每年預算、計劃入學時間。', related: BASE, relatedName: '平價留學', relatedLinks: m.links.slice(0, 3).map(l => [l[1], l[0]]),
-    feeScope: paid ? `申請代辦每所院校 ${price}，含選校核對、填表、文書整理和遞交；選校評估免費。付款前請先下載閱讀<a href="/downloads/otc-confidentiality-undertaking.pdf" download>《資料保密承諾》</a>，填妥簽名後回傳 office@overseasuk.com。` : `${m.zh}院校申請由 OTC 免費代辦，選校、填表和遞交不收服務費。`,
+    feeScope: paid ? `申請代辦${price}，含選校核對、填表、文書整理和遞交；選校評估免費。付款前請先下載閱讀<a href="/downloads/otc-confidentiality-undertaking.pdf" download>《資料保密承諾》</a>，填妥簽名後回傳 office@overseasuk.com。` : `${m.zh}院校申請由 OTC 免費代辦，選校、填表和遞交不收服務費。`,
     thirdPartyCosts: '學校報名費、翻譯公證、學歷認證、保險和簽證費由學生另付。', outcomes: '錄取由學校決定，簽證由移民部門審批，OTC 不作保證。',
     shareImageZh: cover, socialImageVersion: 'v=20261223-1' };
   let html = require('../professional-service-page.cjs')(a);
@@ -133,7 +133,7 @@ function page(m) {
     .replaceAll('height="630"', 'height="600"').replace(/(og:image:height" content=")630/, '$1600')
     .replace(/<section class="band service-review-strip">[\s\S]*?<\/section>/, '');
   const dir = renderCardDirectory({ title: `${m.zh}院校`, subtitle: `收錄 ${n} 所院校；學費按院校或全國規定列出，按專業有差別。`, groups, searchPlaceholder: '搜尋 校名、城市、專業', groupTitle: m.name, tabs,
-    tipLabel: '看卡說明', tip: `「以官網為準」表示要按專業逐課核對，告訴我們專業，我們幫你查清再報。${paid ? `點「代辦 ${price}」即按每所院校付款委託，付款前請先看<a href="/zh/confidentiality/">資料保密承諾</a>。` : '點「免費代辦」直接聯絡我們申請。'}`, cards })
+    tipLabel: '看卡說明', tip: `「以官網為準」表示要按專業逐課核對，告訴我們專業，我們幫你查清再報。${paid ? `點「${price}」聯絡 OTC，免費評估後書面報價；付款前請先看<a href="/zh/confidentiality/">資料保密承諾</a>。` : '點「免費代辦」直接聯絡我們申請。'}`, cards })
     .replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>')
     .replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (_, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`);
   const peers = countries.filter(c => c.area === m.area && c.slug !== m.slug).map(c => `<a href="${c.path}">${c.zh}</a>`).join(' · ');

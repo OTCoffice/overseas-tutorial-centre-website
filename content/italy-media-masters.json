@@ -354,7 +354,7 @@
     "region": "OTC",
     "title": "委託費用",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v tbd\">逐校確認</span></p><p class=\"ap-en\">Fees</p><div class=\"ap-tags\"><span>意大利公立</span><span>五所一套</span><span>文書翻譯</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>無佣金院校</dt><dd class=\"ap-fee\">¥2,800 五所（含文書、翻譯、推薦信）</dd><dt>另包</dt><dd>Universitaly 預註冊、DSU 材料指導</dd><dt>第三方</dt><dd>學費、簽證、翻譯認證另付</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>意大利公立大學大多不給中介佣金，所以按五所 ¥2,800 收；多報的學校免費加。</p>"
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application service</i></span><span class=\"ap-v tbd\">逐校確認</span></p><p class=\"ap-en\">Fees</p><div class=\"ap-tags\"><span>意大利公立</span><span>五所一套</span><span>文書翻譯</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>無佣金院校</dt><dd class=\"ap-fee\">評估報價（含文書、翻譯、推薦信）</dd><dt>另包</dt><dd>Universitaly 預註冊、DSU 材料指導</dd><dt>第三方</dt><dd>學費、簽證、翻譯認證另付</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>意大利公立大學大多不給中介佣金，所以按評估報價 收；多報的學校免費加。</p>"
    },
    {
     "group": "faq",
@@ -452,7 +452,7 @@
     "id": "svc",
     "label": "服務內容",
     "desc": "免費評估與委託收費",
-    "heroNote": "¥2,800 五所",
+    "heroNote": "評估報價",
     "anchor": "sec-svc"
    },
    {

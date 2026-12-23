@@ -531,8 +531,8 @@
      "href": "https://admissions.uoregon.edu/international-transfer-applicants"
     },
     "secondary": {
-     "label": "代辦 £115",
-     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=us-tr-oregon"
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
     }
    }
   ],
@@ -702,18 +702,18 @@
    "OTC服務",
    "收費說明",
    "OTC",
-   "<p>QS 世界前 100 院校價格另議，其餘每所 £115，社區學院同樣每所 £115；含文書、翻譯、推薦信起草及網申遞交。申請費、學歷評估費等第三方費用自付。</p>",
+   "<p>QS 世界前 100 院校價格另議，其餘院校評估報價；含文書、翻譯、推薦信起草及網申遞交。申請費、學歷評估費等第三方費用自付。</p>",
    {
     "chips": [
-     "每所£115",
+     "評估報價",
      "前百另議"
     ],
     "noteLabel": "說明",
     "note": "OTC 不保證錄取或學分認定結果。",
     "group": "otc",
     "secondary": {
-     "label": "代辦 £115",
-     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=us-tr-general"
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
     }
    }
   ]
@@ -779,7 +779,7 @@
    "id": "otc",
    "label": "OTC服務",
    "desc": "評估、選校、文書遞交與收費",
-   "heroNote": "每所 £115，前百另議",
+   "heroNote": "評估報價，前百另議",
    "anchor": "sec-otc"
   }
  ]

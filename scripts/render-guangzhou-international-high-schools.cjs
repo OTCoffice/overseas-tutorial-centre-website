@@ -7,7 +7,7 @@ const a = JSON.parse(fs.readFileSync(path.join(__dirname, '../content/guangzhou-
 const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent('你好，我想諮詢廣州國際高中。\n孩子現在幾年級：\n英語程度：\n每年預算：\n想去哪國讀大學：');
 const { renderCard } = require('../content/card-directory.cjs');
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-// 院校小卡（2026-12-22）：學生不看外文官網，官方來源收進「詳情」，主按鈕為「代辦 £50」。資料改 content/guangzhou-international-high-schools.json。
+// 院校小卡（2026-12-22）：學生不看外文官網，官方來源收進「詳情」，主按鈕為「評估報價」。資料改 content/guangzhou-international-high-schools.json。
 const render = c => !c.small ? renderCard(c) : `<article class="cd-card pb-s" data-tab="${esc(c.tab)}" data-sec="${esc(c.group)}" id="${esc(c.id)}">
 <div class="pb-top"><span>${esc(c.loc)}</span>${c.badge ? `<b>${esc(c.badge)}</b>` : ''}</div>
 <h3>${esc(c.title)}</h3><p class="pb-en" lang="en">${esc(c.en)}</p><p class="pb-prog">${esc(c.prog)}</p>
@@ -29,7 +29,7 @@ let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'guangz
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
 html = html.replace('</head>', st.apcss + st.rulecss + pbcss + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="/zh/subject-planning/">');
-for (const [t, k] of [['代辦 £50', 'fee'], ['代辦 £115', 'fee'], ['免費評估', 'free'], ['免費諮詢', 'free'], ['委託選校', 'fee'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
+for (const [t, k] of [['評估報價', 'fee'], ['評估報價', 'fee'], ['免費評估', 'free'], ['免費諮詢', 'free'], ['委託選校', 'fee'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
 const d = a.directory, counts = {};
 for (const c of d.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;
 html = heroFacts(html, d.tabs.map(t => ({ count: `${counts[t.id]} 項`, value: t.label, note: '', href: '#' + d.groups.find(g => d.cards.some(c => c.group === g.id && c.tab === t.id)).anchor })), counts);

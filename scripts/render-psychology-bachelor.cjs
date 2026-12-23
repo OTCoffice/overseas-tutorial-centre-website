@@ -5,10 +5,10 @@ const { renderCardDirectory } = require('../content/card-directory.cjs');
 const { heroFacts } = require('../content/hero-facts.cjs');
 const a = JSON.parse(fs.readFileSync(path.join(__dirname, '../content/psychology-bachelor.json'), 'utf8'));
 const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent('你好，我想諮詢心理學士申請。\n目前學歷及成績：\n學測／A-Level／IB：\n雅思／托福：\n想去的國家或學校：');
-const schools = a.directory.cards.filter(c => ['代辦 £50', '代辦 £115', '免費代辦', '價格另議'].includes(c.secondary?.label)).length;
+const schools = a.directory.cards.filter(c => ['評估報價', '免費代辦', '價格另議'].includes(c.secondary?.label)).length;
 const { renderCard } = require('../content/card-directory.cjs');
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-// 院校小卡（2026-12-22）：學生不看外文官網，官方來源收進「詳情」，主按鈕為「代辦 £50」。資料改 content/psychology-bachelor.json。
+// 院校小卡（2026-12-22）：學生不看外文官網，官方來源收進「詳情」，主按鈕為「評估報價」。資料改 content/psychology-bachelor.json。
 const render = c => !c.small ? renderCard(c) : `<article class="cd-card pb-s" data-tab="${esc(c.tab)}" data-sec="${esc(c.group)}" id="${esc(c.id)}">
 <div class="pb-top"><span>${esc(c.loc)}</span>${c.badge ? `<b>${esc(c.badge)}</b>` : ''}</div>
 <h3>${esc(c.title)}</h3><p class="pb-en" lang="en">${esc(c.en)}</p><p class="pb-prog">${esc(c.prog)}</p>
@@ -30,7 +30,7 @@ let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'psycho
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
 html = html.replace('</head>', st.apcss + st.rulecss + pbcss + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="/zh/subject-planning/">');
-for (const [t, k] of [['代辦 £50', 'fee'], ['代辦 £115', 'fee'], ['免費代辦', 'free'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
+for (const [t, k] of [['評估報價', 'fee'], ['評估報價', 'fee'], ['免費代辦', 'free'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
 const d = a.directory, counts = {};
 for (const c of d.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;
 html = heroFacts(html, d.tabs.map(t => ({ count: `${counts[t.id]} 項`, value: t.label, note: '', href: '#' + d.groups.find(g => d.cards.some(c => c.group === g.id && c.tab === t.id)).anchor })), counts);

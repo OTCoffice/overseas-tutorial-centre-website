@@ -229,14 +229,14 @@ const groups=[
     ]],
     ["travel","旅行親子",[
       ["旅遊規劃","/zh/services/travel-planning/","親子、K-Pop、藝文、美食、自然等十二類旅行；每日行程與交通住宿規劃。"],
-      ["旅行服務","/zh/services/travel-services/","家長探校、送學、畢業典禮與英國自由行；規劃每天 £30，單項代辦 £20。"],
+      ["旅行服務","/zh/services/travel-services/","家長探校、送學、畢業典禮與英國自由行；行程規劃和單項代辦評估報價。"],
       ["首爾親子","/zh/services/seoul-family-kpop-experience/","舞蹈、妝髮與拍攝比較；兒童年齡、家長陪同及預訂協助。"]
     ]]
   ]],
   ["publishing","翻譯出版","文件驗證、出版製作及跨境商務支援。",[
     ["language-documents","翻譯文件",[
       ["中英翻譯","/zh/services/language-context-studio/","中英翻譯、雙語編修與重要文件表達。"],
-      ["政務代辦","/zh/services/government-paperwork/","良民證、出生證、單身證明、海牙認證、換駕照等 24 項，£20 起，官方規費另付。"],
+      ["政務代辦","/zh/services/government-paperwork/","良民證、出生證、單身證明、海牙認證、換駕照等 24 項，評估報價，官方規費另付。"],
       ["文件驗證","mailto:office@overseasuk.com?subject=海外文件驗證與代辦諮詢","出生、單身、婚姻及學歷證明；公證、海牙認證（Apostille）、領事驗證與翻譯安排，協調當地授權送件及寄送。按文件簽發地、使用地與期限確認流程及報價；政府、翻譯、當地代辦及快遞費另列。"],
       ["商務保密","/zh/services/language-context-studio/#business-confidentiality","電郵草擬、詢價與對外聯絡；確認後發送，只披露必要資訊。"],
       ["合規文件","/services/compliance-file-audit-copy/","文件索引、證據包與審核副本整理。"]
