@@ -3,8 +3,8 @@
 const R = ['RIBA 海外認證名單', 'https://www.riba.org/education-cpd-and-careers/riba-validation/international-validated-schools'];
 const N = 'https://www.riba.org/learn/become-an-architect/validated-schools-uk', T = '以官網為準';
 module.exports = [
- { slug:'japan', zh:'日本', en:'Japan', area:'as', range:'國立約 ¥535,800／年', len:'修士 2 年；本科 4 年', lang:'日語為主', req:'本科建築相關；多數校內考或書面審查＋面試', fee:T,
-   facts:[['學費','國立大學標準額 ¥535,800／年，個別學校已調漲；公立、私立各校自定'],['語言','多數用日語，藝大、理工類也看英文；少數有英語學位'],['認證','日本大學等設 JABEE 建築系學士修士認定']], hl:'先查專攻和教授方向，再決定要不要先當研究生。', src:[['JABEE 建築系認定','https://jabee.org/doc/nintei2024.pdf']] },
+ { slug:'japan', zh:'日本', en:'Japan', area:'as', range:'國立 ¥535,800／年；私立首年約 ¥149–209 萬', len:'修士 2 年；本科 4 年', lang:'日語為主', req:'本科建築相關；多數校內考或書面審查＋面試', fee:T,
+   facts:[['學費','國立大學標準額 ¥535,800／年，個別學校已調漲；私立本科首年約 ¥149–209 萬，已含入學金'],['語言','多數用日語，藝大、理工類也看英文；少數有英語學位'],['認證','日本大學等設 JABEE 建築系學士修士認定']], hl:'先查專攻和教授方向，再決定要不要先當研究生。', src:[['JABEE 建築系認定','https://jabee.org/doc/nintei2024.pdf']] },
  { slug:'south-korea', zh:'韓國', en:'South Korea', area:'as', range:'國立約 ₩330–660 萬／年', len:'本科 5 年制；碩士 2 年起', lang:'韓語為主', req:'本科看高中成績；碩士多要建築相關背景、作品集', fee:T,
    facts:[['學費','國立約 ₩330–660 萬／年（第三方）；私立較高，各校自定'],['學制','建築專業學位是五年制本科，或兩年以上研究生課程'],['認證','考建築師要讀 KAAB 認證課程，報名前查有效期']], hl:'同一所學校常有「建築學」和「建築工程」兩個系，想做設計要報前者。', src:[['國民大學 KAAB 說明','https://archi.kookmin.ac.kr/construct/kaab']] },
  { slug:'taiwan', zh:'台灣', en:'Taiwan', area:'as', range:'約 NT$45,000–62,000／學期', len:'本科 4–5 年；碩士 2 年起', lang:'中文', req:'按身份走僑港澳生、外國生等不同管道', fee:'僑港澳生比照本地；外國生約兩倍',
@@ -21,7 +21,7 @@ module.exports = [
    facts:[['老牌八校','清華、同濟、東南、天大、華南理工、重慶、哈工大、西建大'],['英語授課','西交利物浦、寧波諾丁漢，兼有 RIBA 認證'],['RIBA','同濟大學一、二階段；西交利物浦一、二階段；寧波諾丁漢第一階段']], hl:'港澳台學生和國際生走單獨管道，和高考分開。', src:[R] },
  { slug:'middle-east', zh:'中東', en:'Middle East', area:'as', range:'土耳其公立 US$750 起／年', len:'本科 4–5 年；碩士 2 年', lang:'英語、土耳其語', req:'本科看高中成績；碩士看建築背景、作品集', fee:T,
    facts:[['土耳其','公立學費低，中東技術大學 US$750–2,400／年，英語授課'],['阿聯酋','英美分校多，美式課程有 NAAB，英式有 RIBA'],['黎巴嫩','黎巴嫩美國大學有 NAAB 認證']], hl:'想用美國認證學位又不去美國，可看沙迦、迪拜。', src:[R] },
- { slug:'uk', zh:'英國愛爾蘭', en:'United Kingdom & Ireland', area:'uk', range:'已核實 £18,900–40,800／年', len:'本科 3 年；碩士 2 年', lang:'英語', req:'碩士要建築本科＋作品集；多數希望有實習', fee:T, pay:'free',
+ { slug:'uk', zh:'英國愛爾蘭', en:'United Kingdom & Ireland', area:'uk', range:'多在 £16,000–40,900／年', len:'本科 3 年；碩士 2 年', lang:'英語', req:'碩士要建築本科＋作品集；多數希望有實習', fee:T, pay:'free',
    facts:[['學制','本科三年（第一階段）→實習→碩士兩年（第二階段）→第三階段考試'],['認證','卡上「一、二階段」按 RIBA 官方名單；「第一階段」只有本科'],['改制','ARB 將於 2027 年底結束對第一階段課程的認可，RIBA 認證照舊']], hl:'海外本科生可直接報兩年制碩士，但註冊時第一階段要另外認定。', src:[['RIBA 英國認證院校',N],['ARB 改制說明（牛津布魯克斯）','https://www.brookes.ac.uk/study/courses/subject-areas/architecture-and-the-built-environment/routes-to-becoming-an-architect/riba-studio/riba-certificate'],R] },
  { slug:'germany', zh:'德國', en:'Germany', area:'eu', range:'多數免學費', len:'本科 3–4 年；碩士 2 年', lang:'德語為主', req:'建築本科＋作品集；大陸學歷須過 APS', fee:'公立免學費，另繳學期費',
    facts:[['學費','多數公立大學免學費，只繳學期費；巴符州非歐盟生 €1,500／學期'],['語言','多數要德語；德紹、部分工大有英語碩士'],['學歷','中國大陸學歷須先過 APS 審核']], hl:'省學費，但德語和 APS 要提早一年準備。', src:[] },
