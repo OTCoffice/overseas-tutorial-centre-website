@@ -2,8 +2,8 @@
  "route": "/zh/services/visiting-fellowships/",
  "file": "zh/services/visiting-fellowships/index.html",
  "slug": "visiting-fellowships",
- "titleZh": "訪學資助｜英國、美國、歐洲、亞洲、加澳 511 個國際訪學及研究資助計劃：按地區、國家、專業查｜海外督導 OTC",
- "summaryZh": "511 個國際訪學及研究資助計劃，覆蓋 52 個國家和地區，按英國、美國、西歐、北歐、南歐、中東歐、亞洲、加澳非拉分區，再按國家和專業篩選，附資助、對象、截止日和官方連結，持續更新。",
+ "titleZh": "訪學資助｜英國、美國、加拿大、歐洲、亞洲、澳洲 562 個國際訪學及研究資助計劃：按地區、國家、專業查｜海外督導 OTC",
+ "summaryZh": "562 個國際訪學及研究資助計劃，覆蓋 52 個國家和地區，按英國、美國、加拿大、西歐、北歐、南歐、中東歐、亞洲、澳非拉美分區，再按國家和專業篩選，附資助、對象、截止日和官方連結，持續更新。",
  "shareImageZh": "/assets/social/visiting-fellowships-share-20261218.png",
  "socialImageVersion": "v=20261218-2",
  "socialImageWidth": 1200,
@@ -13,7 +13,7 @@
  "checked": "2026-12-23",
  "directory": {
   "title": "訪學計劃",
-  "subtitle": "511 個計劃，52 個國家和地區；72 個現可申請。先選地區，再選專業和狀態。",
+  "subtitle": "562 個計劃，52 個國家和地區；74 個現可申請。先選地區，再選專業和狀態。",
   "searchPlaceholder": "院校、國家、專業",
   "tipLabel": "最近截止",
   "tip": "芝加哥菲爾德博物館（2026 年 12 月 30 日）；華盛頓故居圖書館（2026 年 12 月 31 日）；哈佛燕京學社＋波士頓學院利瑪竇研究所（2027 年 1 月 3 日）",
@@ -26,6 +26,10 @@
    {
     "id": "us",
     "label": "美國訪學"
+   },
+   {
+    "id": "ca",
+    "label": "加拿大訪學"
    },
    {
     "id": "we",
@@ -49,7 +53,7 @@
    },
    {
     "id": "ot",
-    "label": "加澳非拉"
+    "label": "澳非拉美"
    },
    {
     "id": "prep",
@@ -152,6 +156,54 @@
     "label": "區域研究",
     "desc": "美國",
     "anchor": "sec-us-ARE"
+   },
+   {
+    "id": "ca-ALL",
+    "label": "不限專業",
+    "desc": "加拿大",
+    "anchor": "sec-ca-ALL"
+   },
+   {
+    "id": "ca-HUM",
+    "label": "人文歷史",
+    "desc": "加拿大",
+    "anchor": "sec-ca-HUM"
+   },
+   {
+    "id": "ca-SOC",
+    "label": "社科法政",
+    "desc": "加拿大",
+    "anchor": "sec-ca-SOC"
+   },
+   {
+    "id": "ca-ART",
+    "label": "藝術設計",
+    "desc": "加拿大",
+    "anchor": "sec-ca-ART"
+   },
+   {
+    "id": "ca-SCI",
+    "label": "理工數學",
+    "desc": "加拿大",
+    "anchor": "sec-ca-SCI"
+   },
+   {
+    "id": "ca-MED",
+    "label": "醫學生命",
+    "desc": "加拿大",
+    "anchor": "sec-ca-MED"
+   },
+   {
+    "id": "ca-BIZ",
+    "label": "商科經濟",
+    "desc": "加拿大",
+    "anchor": "sec-ca-BIZ"
+   },
+   {
+    "id": "ca-ARE",
+    "label": "區域研究",
+    "desc": "加拿大",
+    "anchor": "sec-ca-ARE"
    },
    {
     "id": "we-德國",
@@ -412,58 +464,52 @@
     "anchor": "sec-as-13"
    },
    {
-    "id": "ot-加拿大",
-    "label": "加拿大",
-    "desc": "",
-    "anchor": "sec-ot-0"
-   },
-   {
     "id": "ot-澳洲",
     "label": "澳洲",
     "desc": "",
-    "anchor": "sec-ot-1"
+    "anchor": "sec-ot-0"
    },
    {
     "id": "ot-紐西蘭",
     "label": "紐西蘭",
     "desc": "",
-    "anchor": "sec-ot-2"
+    "anchor": "sec-ot-1"
    },
    {
     "id": "ot-南非",
     "label": "南非",
     "desc": "",
-    "anchor": "sec-ot-3"
+    "anchor": "sec-ot-2"
    },
    {
     "id": "ot-加納",
     "label": "加納",
     "desc": "",
-    "anchor": "sec-ot-4"
+    "anchor": "sec-ot-3"
    },
    {
     "id": "ot-肯亞",
     "label": "肯亞",
     "desc": "",
-    "anchor": "sec-ot-5"
+    "anchor": "sec-ot-4"
    },
    {
     "id": "ot-突尼斯",
     "label": "突尼斯",
     "desc": "",
-    "anchor": "sec-ot-6"
+    "anchor": "sec-ot-5"
    },
    {
     "id": "ot-巴西",
     "label": "巴西",
     "desc": "",
-    "anchor": "sec-ot-7"
+    "anchor": "sec-ot-6"
    },
    {
     "id": "ot-墨西哥",
     "label": "墨西哥",
     "desc": "",
-    "anchor": "sec-ot-8"
+    "anchor": "sec-ot-7"
    },
    {
     "id": "prep",
@@ -488,6 +534,11 @@
     "tab": "us",
     "label": "美國",
     "note": "哈佛、耶魯、史丹福及圖書館"
+   },
+   {
+    "tab": "ca",
+    "label": "加拿大",
+    "note": "多倫多、麥基爾、卑詩及全加基金"
    },
    {
     "tab": "we",
@@ -516,8 +567,8 @@
    },
    {
     "tab": "ot",
-    "label": "加澳非拉",
-    "note": "加拿大、澳紐、非洲、拉美"
+    "label": "澳非拉美",
+    "note": "澳洲、紐西蘭、非洲、拉美"
    },
    {
     "tab": "prep",
@@ -1904,6 +1955,47 @@
    },
    {
     "mini": true,
+    "tab": "ca",
+    "group": "ca-ARE",
+    "id": "x-ca022",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "麥基爾加拿大研究所",
+    "zh": "麥基爾加拿大研究所",
+    "en": "McGill Institute for the Study of Canada",
+    "prog": "Eakin Visiting Fellowship 2027–28",
+    "facts": [
+     [
+      "專業",
+      "區域研究、人文歷史、社科法政"
+     ],
+     [
+      "資助",
+      "每學期 CA$20,000",
+      "fee"
+     ],
+     [
+      "對象",
+      "研究加拿大的學者，1–2 個學期，須教一門本科課"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 29 日",
+      "open"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.mcgill.ca/misc/academics/eakin",
+    "subj": [
+     "ARE",
+     "HUM",
+     "SOC"
+    ],
+    "st": "open",
+    "keywords": "加拿大 蒙特利爾 區域研究 人文歷史 社科法政"
+   },
+   {
+    "mini": true,
     "tab": "we",
     "group": "we-法國",
     "id": "x-we036",
@@ -2027,6 +2119,46 @@
     ],
     "st": "open",
     "keywords": "德國 康斯坦茨 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-MED",
+    "id": "x-ot007",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "麥基爾奧斯勒醫學史圖書館",
+    "zh": "麥基爾奧斯勒醫學史圖書館",
+    "en": "Osler Library, McGill",
+    "prog": "Research Travel Awards 2027–28",
+    "facts": [
+     [
+      "專業",
+      "醫學生命、人文歷史"
+     ],
+     [
+      "資助",
+      "旅費實報實銷，上一輪最高 CA$5,000",
+      "fee"
+     ],
+     [
+      "對象",
+      "醫學史研究者"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 31 日",
+      "open"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.mcgill.ca/libraries/locations/osler/awards",
+    "subj": [
+     "MED",
+     "HUM"
+    ],
+    "st": "open",
+    "keywords": "加拿大 蒙特利爾 醫學生命 人文歷史"
    },
    {
     "mini": true,
@@ -4938,8 +5070,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-ALL",
     "id": "x-ot013",
     "region": "加拿大",
     "loc": "全加",
@@ -4969,6 +5101,202 @@
     ],
     "hl": "",
     "href": "https://www.mitacs.ca/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 全加 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca048",
+    "region": "加拿大",
+    "loc": "全加",
+    "title": "加拿大博士後研究獎",
+    "zh": "加拿大博士後研究獎",
+    "en": "Government of Canada",
+    "prog": "Canada Postdoctoral Research Award（取代班廷獎）",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "每年 CA$70,000",
+      "fee"
+     ],
+     [
+      "對象",
+      "博士後；外籍申請人須已在加拿大院校就讀、畢業或任職"
+     ],
+     [
+      "截止",
+      "每年招收，以官網本輪日期為準",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.nserc-crsng.gc.ca/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 全加 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca049",
+    "region": "加拿大",
+    "loc": "全加",
+    "title": "加拿大影響力計劃",
+    "zh": "加拿大影響力計劃",
+    "en": "Government of Canada",
+    "prog": "Canada Impact+ Research Chairs / Emerging Leaders",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "海外頂尖及新晉研究人員，須由加拿大院校接收"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.canada.ca/en.html",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 全加 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca050",
+    "region": "加拿大",
+    "loc": "全加",
+    "title": "加拿大國家研究院",
+    "zh": "加拿大國家研究院",
+    "en": "National Research Council Canada",
+    "prog": "NRC Postdoctoral Fellowship Program 2027",
+    "facts": [
+     [
+      "專業",
+      "理工數學、醫學生命"
+     ],
+     [
+      "資助",
+      "受薪職位，薪酬看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "新近畢業的理工、生醫博士"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://nrc.canada.ca/en",
+    "subj": [
+     "SCI",
+     "MED"
+    ],
+    "st": "check",
+    "keywords": "加拿大 全加 理工數學 醫學生命"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca051",
+    "region": "加拿大",
+    "loc": "全加",
+    "title": "中加學者交換項目",
+    "zh": "中加學者交換項目",
+    "en": "Canada–China Scholars' Exchange Program",
+    "prog": "CCSEP",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "中國及加拿大學者、研究生，是否恢復招收看官網"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.educanada.ca/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 全加 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca052",
+    "region": "加拿大",
+    "loc": "全加",
+    "title": "加拿大國際獎學金",
+    "zh": "加拿大國際獎學金",
+    "en": "EduCanada",
+    "prog": "International Scholarships（短期研究交流）",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "指定國家學生、研究人員"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.educanada.ca/",
     "subj": [
      "ALL"
     ],
@@ -7612,6 +7940,46 @@
    },
    {
     "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca042",
+    "region": "加拿大",
+    "loc": "加拿大・卡爾加里",
+    "title": "北美北極研究所",
+    "zh": "北美北極研究所",
+    "en": "Arctic Institute of North America",
+    "prog": "Grants-in-Aid",
+    "facts": [
+     [
+      "專業",
+      "理工數學、社科法政"
+     ],
+     [
+      "資助",
+      "研究補助，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "北極研究方向的研究生、學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://arctic.ucalgary.ca/",
+    "subj": [
+     "SCI",
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 卡爾加里 理工數學 社科法政"
+   },
+   {
+    "mini": true,
     "tab": "us",
     "group": "us-SOC",
     "id": "x-us106",
@@ -7845,6 +8213,123 @@
     ],
     "st": "check",
     "keywords": "台灣 台北 人文歷史 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca043",
+    "region": "加拿大",
+    "loc": "加拿大・哈利法克斯",
+    "title": "戴爾豪斯大學",
+    "zh": "戴爾豪斯大學",
+    "en": "Dalhousie University",
+    "prog": "Killam Postdoctoral Fellowships",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "青年學者（博士後）"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.dal.ca/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 哈利法克斯 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca044",
+    "region": "加拿大",
+    "loc": "加拿大・哈利法克斯",
+    "title": "海洋前沿研究所",
+    "zh": "海洋前沿研究所",
+    "en": "Ocean Frontier Institute",
+    "prog": "International Postdoctoral Fellowship 2027",
+    "facts": [
+     [
+      "專業",
+      "理工數學"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "海洋科學博士後"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.ofi.ca/",
+    "subj": [
+     "SCI"
+    ],
+    "st": "check",
+    "keywords": "加拿大 哈利法克斯 理工數學"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca045",
+    "region": "加拿大",
+    "loc": "加拿大・哈利法克斯",
+    "title": "大西洋數學研究協會",
+    "zh": "大西洋數學研究協會",
+    "en": "AARMS",
+    "prog": "Postdoctoral Fellowships and Visitors",
+    "facts": [
+     [
+      "專業",
+      "理工數學"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "數學、統計研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://aarms.math.ca/",
+    "subj": [
+     "SCI"
+    ],
+    "st": "check",
+    "keywords": "加拿大 哈利法克斯 理工數學"
    },
    {
     "mini": true,
@@ -8242,6 +8727,165 @@
    },
    {
     "mini": true,
+    "tab": "ca",
+    "group": "ca-ARE",
+    "id": "x-ca038",
+    "region": "加拿大",
+    "loc": "加拿大・埃德蒙頓",
+    "title": "阿爾伯塔大學中國學院",
+    "zh": "阿爾伯塔大學中國學院",
+    "en": "China Institute, University of Alberta",
+    "prog": "Visiting Scholars and Fellows",
+    "facts": [
+     [
+      "專業",
+      "區域研究、社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "當代中國研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.ualberta.ca/china-institute/",
+    "subj": [
+     "ARE",
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 埃德蒙頓 區域研究 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ARE",
+    "id": "x-ca039",
+    "region": "加拿大",
+    "loc": "加拿大・埃德蒙頓",
+    "title": "加拿大烏克蘭研究所",
+    "zh": "加拿大烏克蘭研究所",
+    "en": "Canadian Institute of Ukrainian Studies",
+    "prog": "Fellowships and Research Grants",
+    "facts": [
+     [
+      "專業",
+      "區域研究、人文歷史"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "烏克蘭研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.ualberta.ca/canadian-institute-of-ukrainian-studies/",
+    "subj": [
+     "ARE",
+     "HUM"
+    ],
+    "st": "check",
+    "keywords": "加拿大 埃德蒙頓 區域研究 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca040",
+    "region": "加拿大",
+    "loc": "加拿大・埃德蒙頓",
+    "title": "維爾特奧地利與中歐研究所",
+    "zh": "維爾特奧地利與中歐研究所",
+    "en": "Wirth Institute, University of Alberta",
+    "prog": "Research Fellowships",
+    "facts": [
+     [
+      "專業",
+      "人文歷史、區域研究"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "中歐研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.ualberta.ca/wirth-institute/",
+    "subj": [
+     "HUM",
+     "ARE"
+    ],
+    "st": "check",
+    "keywords": "加拿大 埃德蒙頓 人文歷史 區域研究"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca041",
+    "region": "加拿大",
+    "loc": "加拿大・埃德蒙頓",
+    "title": "阿爾伯塔大學",
+    "zh": "阿爾伯塔大學",
+    "en": "University of Alberta",
+    "prog": "Killam Postdoctoral Fellowships",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "青年學者（博士後）"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.ualberta.ca/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 埃德蒙頓 不限專業"
+   },
+   {
+    "mini": true,
     "tab": "as",
     "group": "as-韓國",
     "id": "x-as028",
@@ -8441,48 +9085,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
-    "id": "x-ot001",
-    "region": "加拿大",
-    "loc": "加拿大・多倫多",
-    "title": "多倫多大學傑克曼人文研究所",
-    "zh": "多倫多大學傑克曼人文研究所",
-    "en": "Jackman Humanities Institute",
-    "prog": "Distinguished Visiting Fellowships 2027–28",
-    "facts": [
-     [
-      "專業",
-      "人文歷史、藝術設計"
-     ],
-     [
-      "資助",
-      "有津貼，金額看官網",
-      "fee"
-     ],
-     [
-      "對象",
-      "副教授或以上、藝術家，8 個月，共 4 名"
-     ],
-     [
-      "截止",
-      "看官網本輪公告",
-      "check"
-     ]
-    ],
-    "hl": "",
-    "href": "https://www.humanities.utoronto.ca/",
-    "subj": [
-     "HUM",
-     "ART"
-    ],
-    "st": "check",
-    "keywords": "加拿大 多倫多 人文歷史 藝術設計"
-   },
-   {
-    "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-SCI",
     "id": "x-ot002",
     "region": "加拿大",
     "loc": "加拿大・多倫多",
@@ -8520,8 +9124,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-HUM",
     "id": "x-ot003",
     "region": "加拿大",
     "loc": "加拿大・多倫多",
@@ -8556,6 +9160,438 @@
     ],
     "st": "check",
     "keywords": "加拿大 多倫多 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca002",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "文藝復興與宗教改革研究中心",
+    "zh": "文藝復興與宗教改革研究中心",
+    "en": "Centre for Renaissance and Reformation Studies, Toronto",
+    "prog": "Visiting Fellows and Scholars",
+    "facts": [
+     [
+      "專業",
+      "人文歷史"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "博士或以上學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://crrs.ca/",
+    "subj": [
+     "HUM"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca003",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "諾斯洛普弗萊中心",
+    "zh": "諾斯洛普弗萊中心",
+    "en": "Northrop Frye Centre, Victoria College",
+    "prog": "Visiting Fellowships",
+    "facts": [
+     [
+      "專業",
+      "人文歷史"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "人文學者、博士生"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://vic.utoronto.ca/",
+    "subj": [
+     "HUM"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca004",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "梅西學院",
+    "zh": "梅西學院",
+    "en": "Massey College",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "休學術假的學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.masseycollege.ca/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca005",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "梅西學院",
+    "zh": "梅西學院",
+    "en": "Massey College",
+    "prog": "William Southam Journalism Fellowships",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "在職新聞工作者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.masseycollege.ca/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca006",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "多倫多大學倫理中心",
+    "zh": "多倫多大學倫理中心",
+    "en": "Centre for Ethics, Toronto",
+    "prog": "Visiting Faculty and Postdoctoral Fellowships",
+    "facts": [
+     [
+      "專業",
+      "人文歷史、社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "倫理學及相關學科學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://c4ejournal.net/",
+    "subj": [
+     "HUM",
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 人文歷史 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca007",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "蒙克全球事務學院",
+    "zh": "蒙克全球事務學院",
+    "en": "Munk School, Toronto",
+    "prog": "Visiting Scholars and Fellows",
+    "facts": [
+     [
+      "專業",
+      "社科法政、區域研究"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "國際關係、公共政策、亞洲研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://munkschool.utoronto.ca/",
+    "subj": [
+     "SOC",
+     "ARE"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 社科法政 區域研究"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca008",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "多倫多大學法學院",
+    "zh": "多倫多大學法學院",
+    "en": "Faculty of Law, Toronto",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "法學學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.law.utoronto.ca/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca009",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "科學史與科學哲學研究所",
+    "zh": "科學史與科學哲學研究所",
+    "en": "IHPST, Toronto",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "人文歷史"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "科學史、科學哲學學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://ihpst.utoronto.ca/",
+    "subj": [
+     "HUM"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca010",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "加拿大理論天體物理研究所",
+    "zh": "加拿大理論天體物理研究所",
+    "en": "CITA, Toronto",
+    "prog": "Postdoctoral Fellowships and Visitors",
+    "facts": [
+     [
+      "專業",
+      "理工數學"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "天體物理研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.cita.utoronto.ca/",
+    "subj": [
+     "SCI"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 理工數學"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ARE",
+    "id": "x-ca011",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "約克大學亞洲研究中心",
+    "zh": "約克大學亞洲研究中心",
+    "en": "York Centre for Asian Research",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "區域研究、社科法政"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "亞洲研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.yorku.ca/",
+    "subj": [
+     "ARE",
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 區域研究 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca013",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "奧斯古德法學院",
+    "zh": "奧斯古德法學院",
+    "en": "Osgoode Hall Law School, York",
+    "prog": "Visiting Scholars and Researchers",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "法學學者、法學博士生"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.osgoode.yorku.ca/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 多倫多 社科法政"
    },
    {
     "mini": true,
@@ -12254,8 +13290,165 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-BIZ",
+    "id": "x-ca018",
+    "region": "加拿大",
+    "loc": "加拿大・渥太華",
+    "title": "加拿大銀行",
+    "zh": "加拿大銀行",
+    "en": "Bank of Canada",
+    "prog": "Fellowships and Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "商科經濟"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "經濟及金融學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.bankofcanada.ca/",
+    "subj": [
+     "BIZ"
+    ],
+    "st": "check",
+    "keywords": "加拿大 渥太華 商科經濟"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ART",
+    "id": "x-ca019",
+    "region": "加拿大",
+    "loc": "加拿大・渥太華",
+    "title": "加拿大國立美術館",
+    "zh": "加拿大國立美術館",
+    "en": "National Gallery of Canada",
+    "prog": "Research Fellowships",
+    "facts": [
+     [
+      "專業",
+      "藝術設計"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "加拿大藝術及館藏研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.gallery.ca/",
+    "subj": [
+     "ART"
+    ],
+    "st": "check",
+    "keywords": "加拿大 渥太華 藝術設計"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca020",
+    "region": "加拿大",
+    "loc": "加拿大・渥太華",
+    "title": "國際發展研究中心",
+    "zh": "國際發展研究中心",
+    "en": "International Development Research Centre",
+    "prog": "Research Awards",
+    "facts": [
+     [
+      "專業",
+      "社科法政、理工數學"
+     ],
+     [
+      "資助",
+      "受薪職位，薪酬看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "發展研究方向的研究生、新近畢業者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://idrc-crdi.ca/en",
+    "subj": [
+     "SOC",
+     "SCI"
+    ],
+    "st": "check",
+    "keywords": "加拿大 渥太華 社科法政 理工數學"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca021",
+    "region": "加拿大",
+    "loc": "加拿大・渥太華",
+    "title": "渥太華大學",
+    "zh": "渥太華大學",
+    "en": "University of Ottawa",
+    "prog": "Visiting Researchers",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "博士或以上學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.uottawa.ca/en",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 渥太華 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
     "id": "x-ot008",
     "region": "加拿大",
     "loc": "加拿大・溫哥華",
@@ -12293,8 +13486,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-ALL",
     "id": "x-ot009",
     "region": "加拿大",
     "loc": "加拿大・溫哥華",
@@ -12332,8 +13525,166 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-ARE",
+    "id": "x-ca031",
+    "region": "加拿大",
+    "loc": "加拿大・溫哥華",
+    "title": "卑詩大學亞洲研究院",
+    "zh": "卑詩大學亞洲研究院",
+    "en": "Institute of Asian Research, UBC",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "區域研究、社科法政"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "亞洲研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://iar.ubc.ca/",
+    "subj": [
+     "ARE",
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 溫哥華 區域研究 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca032",
+    "region": "加拿大",
+    "loc": "加拿大・溫哥華",
+    "title": "卑詩大學",
+    "zh": "卑詩大學",
+    "en": "University of British Columbia",
+    "prog": "Killam Postdoctoral Research Fellowships",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "青年學者（博士後），由院系提名"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.postdocs.ubc.ca/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 溫哥華 不限專業"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca033",
+    "region": "加拿大",
+    "loc": "加拿大・溫哥華",
+    "title": "卑詩大學法學院",
+    "zh": "卑詩大學法學院",
+    "en": "Peter A. Allard School of Law, UBC",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "法學學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://allard.ubc.ca/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 溫哥華 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca034",
+    "region": "加拿大",
+    "loc": "加拿大・溫哥華",
+    "title": "加拿大粒子加速器中心",
+    "zh": "加拿大粒子加速器中心",
+    "en": "TRIUMF",
+    "prog": "Visiting Scientists and Postdoctoral Fellows",
+    "facts": [
+     [
+      "專業",
+      "理工數學、醫學生命"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "核物理、粒子物理、核醫學研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.triumf.ca/",
+    "subj": [
+     "SCI",
+     "MED"
+    ],
+    "st": "check",
+    "keywords": "加拿大 溫哥華 理工數學 醫學生命"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
     "id": "x-ot004",
     "region": "加拿大",
     "loc": "加拿大・滑鐵盧",
@@ -12368,6 +13719,123 @@
     ],
     "st": "check",
     "keywords": "加拿大 滑鐵盧 理工數學"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca014",
+    "region": "加拿大",
+    "loc": "加拿大・滑鐵盧",
+    "title": "巴爾西利國際事務學院",
+    "zh": "巴爾西利國際事務學院",
+    "en": "Balsillie School of International Affairs",
+    "prog": "Visiting Scholars and Fellows",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "全球治理研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.balsillieschool.ca/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 滑鐵盧 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca015",
+    "region": "加拿大",
+    "loc": "加拿大・滑鐵盧",
+    "title": "量子計算研究所",
+    "zh": "量子計算研究所",
+    "en": "Institute for Quantum Computing, Waterloo",
+    "prog": "Postdoctoral Fellowships and Visitors",
+    "facts": [
+     [
+      "專業",
+      "理工數學"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "量子信息研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://uwaterloo.ca/institute-for-quantum-computing/",
+    "subj": [
+     "SCI"
+    ],
+    "st": "check",
+    "keywords": "加拿大 滑鐵盧 理工數學"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca016",
+    "region": "加拿大",
+    "loc": "加拿大・漢密爾頓",
+    "title": "羅素研究中心",
+    "zh": "羅素研究中心",
+    "en": "Bertrand Russell Research Centre, McMaster",
+    "prog": "Visiting Researchers",
+    "facts": [
+     [
+      "專業",
+      "人文歷史"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "羅素及分析哲學研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.mcmaster.ca/",
+    "subj": [
+     "HUM"
+    ],
+    "st": "check",
+    "keywords": "加拿大 漢密爾頓 人文歷史"
    },
    {
     "mini": true,
@@ -13197,8 +14665,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-SCI",
     "id": "x-ot010",
     "region": "加拿大",
     "loc": "加拿大・班夫",
@@ -13236,8 +14704,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-ART",
     "id": "x-ot011",
     "region": "加拿大",
     "loc": "加拿大・班夫",
@@ -14336,6 +15804,125 @@
    },
    {
     "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca035",
+    "region": "加拿大",
+    "loc": "加拿大・維多利亞",
+    "title": "維多利亞大學宗教與社會研究中心",
+    "zh": "維多利亞大學宗教與社會研究中心",
+    "en": "Centre for Studies in Religion and Society, UVic",
+    "prog": "Visiting Research Fellowships",
+    "facts": [
+     [
+      "專業",
+      "人文歷史、社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "宗教與社會研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.uvic.ca/",
+    "subj": [
+     "HUM",
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 維多利亞 人文歷史 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca036",
+    "region": "加拿大",
+    "loc": "加拿大・維多利亞",
+    "title": "維多利亞大學全球研究中心",
+    "zh": "維多利亞大學全球研究中心",
+    "en": "Centre for Global Studies, UVic",
+    "prog": "Visiting Fellowships",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "全球議題研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.uvic.ca/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 維多利亞 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ARE",
+    "id": "x-ca037",
+    "region": "加拿大",
+    "loc": "加拿大・維多利亞",
+    "title": "維多利亞大學亞太研究中心",
+    "zh": "維多利亞大學亞太研究中心",
+    "en": "Centre for Asia-Pacific Initiatives, UVic",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "區域研究、社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "亞太研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.uvic.ca/",
+    "subj": [
+     "ARE",
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 維多利亞 區域研究 社科法政"
+   },
+   {
+    "mini": true,
     "tab": "us",
     "group": "us-SCI",
     "id": "x-us042",
@@ -14726,6 +16313,46 @@
     ],
     "st": "check",
     "keywords": "英國 聖安德魯斯 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca046",
+    "region": "加拿大",
+    "loc": "加拿大・聖約翰斯",
+    "title": "紐芬蘭紀念大學社會經濟研究所",
+    "zh": "紐芬蘭紀念大學社會經濟研究所",
+    "en": "ISER, Memorial University",
+    "prog": "Research Grants and Fellowships",
+    "facts": [
+     [
+      "專業",
+      "社科法政、人文歷史"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "北大西洋社會研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.mun.ca/iser/",
+    "subj": [
+     "SOC",
+     "HUM"
+    ],
+    "st": "check",
+    "keywords": "加拿大 聖約翰斯 社科法政 人文歷史"
    },
    {
     "mini": true,
@@ -15123,8 +16750,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-SCI",
     "id": "x-ot005",
     "region": "加拿大",
     "loc": "加拿大・蒙特利爾",
@@ -15162,8 +16789,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-ART",
     "id": "x-ot006",
     "region": "加拿大",
     "loc": "加拿大・蒙特利爾",
@@ -15202,28 +16829,28 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
-    "id": "x-ot007",
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca023",
     "region": "加拿大",
     "loc": "加拿大・蒙特利爾",
-    "title": "麥基爾奧斯勒醫學史圖書館",
-    "zh": "麥基爾奧斯勒醫學史圖書館",
-    "en": "Osler Library, McGill",
-    "prog": "Research Travel Grants",
+    "title": "麥基爾珍本與特藏部",
+    "zh": "麥基爾珍本與特藏部",
+    "en": "Rare Books and Special Collections, McGill",
+    "prog": "Research Grants",
     "facts": [
      [
       "專業",
-      "醫學生命、人文歷史"
+      "人文歷史"
      ],
      [
       "資助",
-      "差旅補助，看官網",
+      "研究補助，金額看官網",
       "fee"
      ],
      [
       "對象",
-      "醫學史研究者"
+      "需用特藏的研究者"
      ],
      [
       "截止",
@@ -15232,13 +16859,249 @@
      ]
     ],
     "hl": "",
-    "href": "https://www.mcgill.ca/library/branches/osler",
+    "href": "https://www.mcgill.ca/libraries/locations/rare-books/research-grants",
     "subj": [
-     "MED",
      "HUM"
     ],
     "st": "check",
-    "keywords": "加拿大 蒙特利爾 醫學生命 人文歷史"
+    "keywords": "加拿大 蒙特利爾 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca024",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "麥基爾人權與法律多元中心",
+    "zh": "麥基爾人權與法律多元中心",
+    "en": "Centre for Human Rights and Legal Pluralism, McGill",
+    "prog": "O'Brien Fellows in Residence",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "人權法學者及從業者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.mcgill.ca/humanrights/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 蒙特利爾 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ARE",
+    "id": "x-ca025",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "麥基爾伊斯蘭研究所",
+    "zh": "麥基爾伊斯蘭研究所",
+    "en": "Institute of Islamic Studies, McGill",
+    "prog": "Visiting Scholars",
+    "facts": [
+     [
+      "專業",
+      "區域研究、人文歷史"
+     ],
+     [
+      "資助",
+      "自備經費，提供研究條件",
+      "fee"
+     ],
+     [
+      "對象",
+      "伊斯蘭研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.mcgill.ca/islamicstudies/",
+    "subj": [
+     "ARE",
+     "HUM"
+    ],
+    "st": "check",
+    "keywords": "加拿大 蒙特利爾 區域研究 人文歷史"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-MED",
+    "id": "x-ca026",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "蒙特利爾神經學研究所",
+    "zh": "蒙特利爾神經學研究所",
+    "en": "Montreal Neurological Institute",
+    "prog": "Postdoctoral Fellowships",
+    "facts": [
+     [
+      "專業",
+      "醫學生命"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "神經科學博士後"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.mcgill.ca/neuro/",
+    "subj": [
+     "MED"
+    ],
+    "st": "check",
+    "keywords": "加拿大 蒙特利爾 醫學生命"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca027",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "魁北克人工智能研究所",
+    "zh": "魁北克人工智能研究所",
+    "en": "Mila",
+    "prog": "Visiting Researchers",
+    "facts": [
+     [
+      "專業",
+      "理工數學"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "人工智能研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://mila.quebec/en",
+    "subj": [
+     "SCI"
+    ],
+    "st": "check",
+    "keywords": "加拿大 蒙特利爾 理工數學"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SCI",
+    "id": "x-ca028",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "數據價值化研究院",
+    "zh": "數據價值化研究院",
+    "en": "IVADO",
+    "prog": "Postdoctoral Research Funding",
+    "facts": [
+     [
+      "專業",
+      "理工數學、商科經濟"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "數據科學、人工智能博士後"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://ivado.ca/en/",
+    "subj": [
+     "SCI",
+     "BIZ"
+    ],
+    "st": "check",
+    "keywords": "加拿大 蒙特利爾 理工數學 商科經濟"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca029",
+    "region": "加拿大",
+    "loc": "加拿大・蒙特利爾",
+    "title": "蒙特利爾大學國際研究中心",
+    "zh": "蒙特利爾大學國際研究中心",
+    "en": "CÉRIUM, Montréal",
+    "prog": "Visiting Researchers",
+    "facts": [
+     [
+      "專業",
+      "社科法政、區域研究"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "國際研究學者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://cerium.umontreal.ca/",
+    "subj": [
+     "SOC",
+     "ARE"
+    ],
+    "st": "check",
+    "keywords": "加拿大 蒙特利爾 社科法政 區域研究"
    },
    {
     "mini": true,
@@ -16031,6 +17894,45 @@
     ],
     "st": "check",
     "keywords": "克羅地亞 里耶卡 人文歷史 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-SOC",
+    "id": "x-ca017",
+    "region": "加拿大",
+    "loc": "加拿大・金斯頓",
+    "title": "女王大學國際與國防政策中心",
+    "zh": "女王大學國際與國防政策中心",
+    "en": "Centre for International and Defence Policy, Queen's",
+    "prog": "Visiting Fellows",
+    "facts": [
+     [
+      "專業",
+      "社科法政"
+     ],
+     [
+      "資助",
+      "以官網為準",
+      "fee"
+     ],
+     [
+      "對象",
+      "國際安全、國防政策研究者"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.queensu.ca/",
+    "subj": [
+     "SOC"
+    ],
+    "st": "check",
+    "keywords": "加拿大 金斯頓 社科法政"
    },
    {
     "mini": true,
@@ -17054,6 +18956,45 @@
     ],
     "st": "check",
     "keywords": "愛爾蘭 高威 人文歷史 社科法政"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca030",
+    "region": "加拿大",
+    "loc": "加拿大・魁北克",
+    "title": "魁北克研究基金會",
+    "zh": "魁北克研究基金會",
+    "en": "Fonds de recherche du Québec",
+    "prog": "Scholarships for Foreign Researchers",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "有津貼，金額看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "海外博士生、博士後、研究人員"
+     ],
+     [
+      "截止",
+      "看官網本輪公告",
+      "check"
+     ]
+    ],
+    "hl": "",
+    "href": "https://frq.gouv.qc.ca/en/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "check",
+    "keywords": "加拿大 魁北克 不限專業"
    },
    {
     "mini": true,
@@ -19113,6 +21054,86 @@
    },
    {
     "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ot001",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "多倫多大學傑克曼人文研究所",
+    "zh": "多倫多大學傑克曼人文研究所",
+    "en": "Jackman Humanities Institute",
+    "prog": "Distinguished Visiting Fellowships 2027–28",
+    "facts": [
+     [
+      "專業",
+      "人文歷史、藝術設計"
+     ],
+     [
+      "資助",
+      "每名 CA$80,000（8 個月）",
+      "fee"
+     ],
+     [
+      "對象",
+      "副教授或以上、藝術家，8 個月，共 4 名"
+     ],
+     [
+      "截止",
+      "2026 年 10 月 27 日（本輪已過，留意下一輪）",
+      "closed"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.humanities.utoronto.ca/",
+    "subj": [
+     "HUM",
+     "ART"
+    ],
+    "st": "closed",
+    "keywords": "加拿大 多倫多 人文歷史 藝術設計"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-HUM",
+    "id": "x-ca001",
+    "region": "加拿大",
+    "loc": "加拿大・多倫多",
+    "title": "傑克曼人文研究所",
+    "zh": "傑克曼人文研究所",
+    "en": "Jackman Humanities Institute, Toronto",
+    "prog": "Postdoctoral Fellowships 2027–28（2 名）",
+    "facts": [
+     [
+      "專業",
+      "人文歷史、社科法政"
+     ],
+     [
+      "資助",
+      "受薪職位，薪酬看官網",
+      "fee"
+     ],
+     [
+      "對象",
+      "人文及質性社科博士，不限國籍"
+     ],
+     [
+      "截止",
+      "2026 年 10 月 27 日（本輪已過，留意下一輪）",
+      "closed"
+     ]
+    ],
+    "hl": "",
+    "href": "https://www.humanities.utoronto.ca/",
+    "subj": [
+     "HUM",
+     "SOC"
+    ],
+    "st": "closed",
+    "keywords": "加拿大 多倫多 人文歷史 社科法政"
+   },
+   {
+    "mini": true,
     "tab": "us",
     "group": "us-SCI",
     "id": "x-us122",
@@ -19385,6 +21406,45 @@
     ],
     "st": "closed",
     "keywords": "美國 康州 人文歷史 藝術設計"
+   },
+   {
+    "mini": true,
+    "tab": "ca",
+    "group": "ca-ALL",
+    "id": "x-ca047",
+    "region": "加拿大",
+    "loc": "全加",
+    "title": "加拿大高等研究院",
+    "zh": "加拿大高等研究院",
+    "en": "CIFAR",
+    "prog": "CIFAR Global Scholars 2027–29",
+    "facts": [
+     [
+      "專業",
+      "不限專業"
+     ],
+     [
+      "資助",
+      "CA$100,000（2 年）",
+      "fee"
+     ],
+     [
+      "對象",
+      "青年學者，須有全職獨立研究職位，不限國家"
+     ],
+     [
+      "截止",
+      "2026 年 11 月 4 日（本輪已過，留意下一輪）",
+      "closed"
+     ]
+    ],
+    "hl": "",
+    "href": "https://cifar.ca/global-scholars/",
+    "subj": [
+     "ALL"
+    ],
+    "st": "closed",
+    "keywords": "加拿大 全加 不限專業"
    },
    {
     "mini": true,
@@ -20451,8 +22511,8 @@
    },
    {
     "mini": true,
-    "tab": "ot",
-    "group": "ot-加拿大",
+    "tab": "ca",
+    "group": "ca-SCI",
     "id": "x-ot012",
     "region": "加拿大",
     "loc": "全加",
@@ -20926,8 +22986,8 @@
  },
  "path": "/zh/services/visiting-fellowships/",
  "stats": {
-  "total": 511,
-  "open": 72,
+  "total": 562,
+  "open": 74,
   "countries": 52
  },
  "subjects": {
@@ -20969,6 +23029,21 @@
     "MED": 7,
     "BIZ": 5,
     "ARE": 21
+   }
+  },
+  {
+   "tab": "ca",
+   "label": "加拿大",
+   "total": 64,
+   "counts": {
+    "ALL": 13,
+    "HUM": 17,
+    "SOC": 21,
+    "ART": 4,
+    "SCI": 16,
+    "MED": 4,
+    "BIZ": 2,
+    "ARE": 10
    }
   },
   {
@@ -21048,15 +23123,15 @@
   },
   {
    "tab": "ot",
-   "label": "加澳非拉",
-   "total": 37,
+   "label": "澳非拉美",
+   "total": 24,
    "counts": {
-    "ALL": 7,
-    "HUM": 17,
+    "ALL": 5,
+    "HUM": 13,
     "SOC": 5,
-    "ART": 4,
-    "SCI": 11,
-    "MED": 1,
+    "ART": 1,
+    "SCI": 5,
+    "MED": 0,
     "BIZ": 0,
     "ARE": 5
    }

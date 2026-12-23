@@ -10,9 +10,9 @@ ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY=os.environ.get('TODAY') or datetime.date.today().isoformat()
 slug='visiting-fellowships'
 SUBJ={'ALL':'不限專業','HUM':'人文歷史','SOC':'社科法政','ART':'藝術設計','SCI':'理工數學','MED':'醫學生命','BIZ':'商科經濟','ARE':'區域研究'}
-TABS=[('uk','英國訪學','英國','牛津、劍橋、倫敦及全英基金'),('us','美國訪學','美國','哈佛、耶魯、史丹福及圖書館'),('we','西歐訪學','西歐','德法荷比奧瑞愛及歐盟'),('no','北歐訪學','北歐','瑞典、丹麥、挪威、芬蘭、冰島'),('se','南歐訪學','南歐','意大利、西班牙、葡萄牙、希臘'),('ce','東歐訪學','中東歐','匈牙利、波蘭、捷克、羅馬尼亞等'),('as','亞洲訪學','亞洲','港澳台、日韓、新加坡、中東'),('ot','加澳非拉','加澳非拉','加拿大、澳紐、非洲、拉美')]
-CT={'we':'德國 法國 荷蘭 比利時 奧地利 瑞士 愛爾蘭 盧森堡 歐盟跨國','no':'瑞典 丹麥 挪威 芬蘭 冰島 北歐聯合','se':'意大利 西班牙 葡萄牙 希臘 塞浦路斯 馬耳他','ce':'匈牙利 波蘭 捷克 斯洛伐克 羅馬尼亞 保加利亞 克羅地亞 塞爾維亞 斯洛文尼亞 愛沙尼亞 拉脫維亞 立陶宛 烏克蘭 土耳其','as':'香港 澳門 台灣 日本 韓國 新加坡 中國內地 越南 泰國 馬來西亞 印度 以色列 約旦 阿聯酋 卡塔爾','ot':'加拿大 澳洲 紐西蘭 南非 加納 肯亞 突尼斯 巴西 墨西哥 阿根廷 智利'}
-C2T={c:t for t,s in CT.items() for c in s.split()}; C2T.update({'英國':'uk','美國':'us'})
+TABS=[('uk','英國訪學','英國','牛津、劍橋、倫敦及全英基金'),('us','美國訪學','美國','哈佛、耶魯、史丹福及圖書館'),('ca','加拿大訪學','加拿大','多倫多、麥基爾、卑詩及全加基金'),('we','西歐訪學','西歐','德法荷比奧瑞愛及歐盟'),('no','北歐訪學','北歐','瑞典、丹麥、挪威、芬蘭、冰島'),('se','南歐訪學','南歐','意大利、西班牙、葡萄牙、希臘'),('ce','東歐訪學','中東歐','匈牙利、波蘭、捷克、羅馬尼亞等'),('as','亞洲訪學','亞洲','港澳台、日韓、新加坡、中東'),('ot','澳非拉美','澳非拉美','澳洲、紐西蘭、非洲、拉美')]
+CT={'we':'德國 法國 荷蘭 比利時 奧地利 瑞士 愛爾蘭 盧森堡 歐盟跨國','no':'瑞典 丹麥 挪威 芬蘭 冰島 北歐聯合','se':'意大利 西班牙 葡萄牙 希臘 塞浦路斯 馬耳他','ce':'匈牙利 波蘭 捷克 斯洛伐克 羅馬尼亞 保加利亞 克羅地亞 塞爾維亞 斯洛文尼亞 愛沙尼亞 拉脫維亞 立陶宛 烏克蘭 土耳其','as':'香港 澳門 台灣 日本 韓國 新加坡 中國內地 越南 泰國 馬來西亞 印度 以色列 約旦 阿聯酋 卡塔爾','ot':'澳洲 紐西蘭 南非 加納 肯亞 突尼斯 巴西 墨西哥 阿根廷 智利'}
+C2T={c:t for t,s in CT.items() for c in s.split()}; C2T.update({'英國':'uk','美國':'us','加拿大':'ca'})
 KW=[('HUM','歷史|人文|圖書館|特藏|文學|哲學|宗教|Library|Humanities|History'),('SOC','法學|政治|社會|國際關係|政策|新聞|Law|Policy|Social'),('ART','藝術|設計|博物館|建築|Art|Museum'),('SCI','數學|物理|工程|科學|人工智能|AI|Science|Math'),('MED','醫|生命|健康|Health|Medic|Bio'),('BIZ','商|經濟|金融|管理|Econom|Business'),('ARE','中國研究|亞洲研究|Asia|China')]
 def infer(e):
     s=e['uz']+e['ue']+e['en']+''.join(e['tags'])+e['who']+e['hl']
@@ -40,7 +40,7 @@ SK=list(SUBJ); cards=[]
 for r in rows:
     t=C2T[r['country']]
     assert all(s in SUBJ for s in r['subj']),r['id']
-    g=f"{t}-{r['subj'][0]}" if t in('uk','us') else f"{t}-{r['country']}"
+    g=f"{t}-{r['subj'][0]}" if t in('uk','us','ca') else f"{t}-{r['country']}"
     facts=[['專業','、'.join(SUBJ[s] for s in r['subj'])],['資助',r['fund'],'fee'],['對象',r['who']]]
     if r.get('period'): facts.append(['期間',r['period']])
     facts.append(['截止',r['deadline'],r['st']])
@@ -49,7 +49,7 @@ cards.sort(key=lambda c:c.pop('_k'))
 ids=[c['id'] for c in cards]; assert len(ids)==len(set(ids))
 groups=[]
 for t,_,short,_n in TABS:
-    if t in('uk','us'): groups+=[dict(id=f'{t}-{s}',label=SUBJ[s],desc=short,anchor=f'sec-{t}-{s}') for s in SK]
+    if t in('uk','us','ca'): groups+=[dict(id=f'{t}-{s}',label=SUBJ[s],desc=short,anchor=f'sec-{t}-{s}') for s in SK]
     else: groups+=[dict(id=f'{t}-{c}',label=c,desc='',anchor=f'sec-{t}-{i}') for i,c in enumerate(CT[t].split())]
 groups=[g for g in groups if any(c['group']==g['id'] for c in cards)]
 n=len(cards); no=sum(c['st']=='open' for c in cards); nc=len({c['region'] for c in cards}-{'歐盟跨國','北歐聯合'})
@@ -68,8 +68,8 @@ tip='；'.join(f"{c['zh']}（{next(r for r in rows if r['id']==c['id'])['deadlin
 matrix=[dict(tab=t,label=short,total=sum(c['tab']==t for c in cards),counts={s:sum(c['tab']==t and s in c['subj'] for c in cards) for s in SK}) for t,_,short,_n in TABS]
 d=json.load(open(f'{ROOT}/content/{slug}.json'))
 d.update({'route':f'/zh/services/{slug}/','file':f'zh/services/{slug}/index.html','slug':slug,'path':f'/zh/services/{slug}/',
- 'titleZh':f'訪學資助｜英國、美國、歐洲、亞洲、加澳 {n} 個國際訪學及研究資助計劃：按地區、國家、專業查｜海外督導 OTC',
- 'summaryZh':f'{n} 個國際訪學及研究資助計劃，覆蓋 {nc} 個國家和地區，按英國、美國、西歐、北歐、南歐、中東歐、亞洲、加澳非拉分區，再按國家和專業篩選，附資助、對象、截止日和官方連結，持續更新。',
+ 'titleZh':f'訪學資助｜英國、美國、加拿大、歐洲、亞洲、澳洲 {n} 個國際訪學及研究資助計劃：按地區、國家、專業查｜海外督導 OTC',
+ 'summaryZh':f'{n} 個國際訪學及研究資助計劃，覆蓋 {nc} 個國家和地區，按英國、美國、加拿大、西歐、北歐、南歐、中東歐、亞洲、澳非拉美分區，再按國家和專業篩選，附資助、對象、截止日和官方連結，持續更新。',
  'shareImageZh':f'/assets/social/{slug}-share-20261218.png','socialImageVersion':'v=20261218-2','socialTitleZh':'訪學資助','checked':TODAY,
  'stats':dict(total=n,open=no,countries=nc),'subjects':SUBJ,'matrix':matrix})
 d['directory']=dict(title='訪學計劃',subtitle=f'{n} 個計劃，{nc} 個國家和地區；{no} 個現可申請。先選地區，再選專業和狀態。',searchPlaceholder='院校、國家、專業',tipLabel='最近截止',tip=tip,groupTitle='符合項目',
