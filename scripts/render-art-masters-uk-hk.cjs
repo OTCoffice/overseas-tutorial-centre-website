@@ -1,11 +1,11 @@
-// 藝術碩士（英國・港澳）按目的地、專業、插畫方向逐層篩選
+// 藝術碩士：按地區、國家、專業、插畫方向逐層篩選（tab＝地區，country＝國家）
 const fs = require('fs'), path = require('path');
 const { pageShell } = require('../site');
 const { renderCardDirectory, renderCard } = require('../content/card-directory.cjs');
 const { heroFacts } = require('../content/hero-facts.cjs');
 const a = JSON.parse(fs.readFileSync(path.join(__dirname, '../content/art-masters-uk-hk.json'), 'utf8'));
-const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent('我想諮詢藝術碩士申請（英國／港澳／德國／意大利）。\n本科專業：\n方向：\n目標院校：');
-const hero = `<section class="page-hero services-hero" data-hero-size="compact" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="1200" data-share-height="600" aria-label="藝術碩士"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 碩士申請</div><h1>藝術碩士</h1><h2>英國、港澳、德國及意大利</h2><p class="hero-sub">從 ${a.directory.cards.length} 項藝術與設計碩士課程中，按目的地和專業比較入學要求、作品集及工坊。</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/subject-planning/" title="返回上級：學科規劃">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel"></aside></div></div></section>`;
+const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent('我想諮詢藝術碩士申請。\n本科專業：\n方向：\n目標院校：');
+const hero = `<section class="page-hero services-hero" data-hero-size="compact" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="1200" data-share-height="600" aria-label="藝術碩士"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 碩士申請</div><h1>藝術碩士</h1><h2>英國、歐洲、美洲、亞洲、澳紐</h2><p class="hero-sub">${new Set(a.directory.cards.map(c=>c.country)).size} 個國家和地區、${a.directory.cards.length} 項藝術與設計碩士，先選地區再選國家，逐項比較學費、作品集和語言要求。</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/subject-planning/" title="返回上級：學科規劃">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel"></aside></div></div></section>`;
 const st = require('../content/card-page-styles.cjs');
 const artCSS = `<style id="art-layout">
 .art-directory{max-width:1120px;margin:auto;color:#1b263d}
@@ -28,7 +28,8 @@ html:root body.art-masters-page #directory{padding:8px 20px 14px!important}
 #directory .art-filter button,#art-reset{box-sizing:border-box;display:inline-flex;align-items:center;min-height:30px;cursor:pointer;padding:3px 12px;border-radius:5px;border:1px solid #c9d0d6;background:#fff;color:#19354c;white-space:nowrap;font:var(--swg-font)!important}
 #directory .art-filter button.on{background:#16334c;border-color:#16334c;color:white;box-shadow:inset 0 -2px #d3ad57}
 #directory .art-filter button:hover:not(.on),#art-reset:hover{background:#f6f2e7;border-color:#ab9254}
-#directory #art-subjects,#directory #art-directions{padding:6px 0;border-top:1px solid #dde2e4;margin-bottom:5px}
+#directory #art-countries,#directory #art-subjects,#directory #art-directions{padding:6px 0;border-top:1px solid #dde2e4;margin-bottom:5px}
+#directory #art-countries .on{background:#7a5f1c;border-color:#7a5f1c}
 #directory #art-subjects .on{background:#215a59;border-color:#215a59}
 #directory #art-directions .on{background:#74333a;border-color:#74333a}
 #directory .cd-grid>.cd-card .ap-g{margin-bottom:0}
@@ -77,7 +78,7 @@ for (const card of [...d.cards, ...a.comparisons, ...a.services]) {
   ids.add(card.id);
 }
 for (const c of d.cards) {
-  if (!counts[c.tab] || !c.subjects?.length) throw Error('Missing destination or subject: ' + c.id);
+  if (!counts[c.tab] || !c.subjects?.length || !d.countries.some(x => x.id === c.country && x.tab === c.tab)) throw Error('Missing destination or subject: ' + c.id);
 }
 const tabs = d.tabs.filter(t => counts[t.id]);
 const crumb = `<div class="art-nav"><nav aria-label="麵包屑"><a href="/zh/subject-planning/" class="page-parent-link">學科規劃</a> / <a href="/zh/subject-planning/#sec-art">藝術設計</a> / 藝術碩士</nav>
@@ -85,22 +86,28 @@ const crumb = `<div class="art-nav"><nav aria-label="麵包屑"><a href="/zh/sub
 const filterRow = (id, title, attr, values, all) =>
   `<div id="${id}" class="art-filter" role="group" aria-label="${title}" hidden><b>${title}</b>
   ${['', ...new Set(values)].map(v => `<button class="art-choice" type="button" data-${attr}="${esc(v)}" aria-pressed="${!v}">${esc(v || all)}</button>`).join('')}</div>`;
-const afterBar = filterRow('art-subjects','專業','subject',d.cards.flatMap(c=>c.subjects),'全部專業')
+const countries = d.countries.filter(x => d.cards.some(c => c.country === x.id));
+const countryRow = `<div id="art-countries" class="art-filter" role="group" aria-label="國家" hidden><b>國家</b>
+  <button class="art-choice" type="button" data-country="" aria-pressed="true">全部國家</button>${countries.map(x => `<button class="art-choice" type="button" data-country="${esc(x.id)}" data-area="${esc(x.tab)}" aria-pressed="false">${esc(x.label)}</button>`).join('')}</div>`;
+const afterBar = countryRow + filterRow('art-subjects','專業','subject',d.cards.flatMap(c=>c.subjects),'全部專業')
   + filterRow('art-directions','插畫方向','direction',d.cards.flatMap(c=>c.directions || []),'全部方向');
-const groups = tabs.map(t => ({id:t.id, label:t.label, anchor:'area-' + t.id}));
+const groups = countries.map(x => ({id:x.id, label:x.label, desc:x.desc, anchor:'area-' + x.id}));
+// 只提示最近六個未過期的截止日
+const dueKey = s => { const m = s.match(/(\d+)\/(\d+)$/); return m ? +m[1] * 100 + +m[2] : 9999; };
+const soonest = Object.values(d.deadlines).sort((x,y) => dueKey(x) - dueKey(y)).slice(0,6);
 const render = c => {
   const guide = c.anchor === 'uk-illustration' ? a.illustrationIntro : '';
   const anchor = c.anchor ? `<span class="art-anchor" id="${esc(c.anchor)}"></span>` : '';
-  const attrs = `data-deadline="${esc(d.deadlines[c.id] || '')}" data-subjects="${esc(c.subjects.join('|'))}" data-directions="${esc((c.directions || []).join('|'))}"`;
+  const attrs = `data-country="${esc(c.country)}" data-deadline="${esc(d.deadlines[c.id] || '')}" data-subjects="${esc(c.subjects.join('|'))}" data-directions="${esc((c.directions || []).join('|'))}"`;
   return guide + renderCard(c).replace('<article class="cd-card"', `<article class="cd-card" ${attrs}`)
     .replace('<div class="cd-top">', anchor + '<div class="cd-top">');
 };
 const directory = st.apHead(renderCardDirectory({
-  ...d, tip:Object.values(d.deadlines).join('、'), tabs, groups, cards:d.cards.map(c => ({...c, group:c.tab}))
+  ...d, tip:soonest.join('、'), tabs, groups, cards:d.cards.map(c => ({...c, group:c.country}))
 }, {render, afterBar, script:'<script src="/assets/cd-detail.js?v=20261130b" defer></script>'}))
   .replace('<main class="cd" id="directory">','<section class="cd" id="directory" aria-label="課程目錄">')
   .replace('</main>','</section>')
-  .replace('<div class="cd-bar">','<div class="cd-bar"><div class="art-filter" role="group" aria-label="目的地"><b>目的地</b>')
+  .replace('<div class="cd-bar">','<div class="cd-bar"><div class="art-filter" role="group" aria-label="地區"><b>地區</b>')
   .replace('<input class="cd-search"', '</div><div class="art-search"><input class="cd-search"')
   .replace('aria-label="搜尋"></div>','aria-label="搜尋課程"><button type="button" id="art-reset">重設</button></div></div>')
   .replace(/(<div class="cd-tip"><b>.*?<\/b>)(.*?)(<\/div>)/,'$1<span class="art-deadlines">$2</span>$3')
@@ -121,21 +128,30 @@ function activateArtDirectory() {
   const search = find('.cd-search');
   const rows = list('.cd-card').map(node => {
     const area = node.dataset.tab;
+    const country = node.dataset.country;
     const subjects = node.dataset.subjects.split('|');
     const directions = node.dataset.directions.split('|').filter(Boolean);
     const label = find('.cd-tab[data-tab="' + area + '"]').textContent;
-    const words = [label, ...subjects, ...directions, node.textContent,
+    const place = find('[data-country="' + country + '"].art-choice').textContent;
+    const words = [label, place, ...subjects, ...directions, node.textContent,
       node.querySelector('template')?.content.textContent || ''].join(' ').toLowerCase();
-    return {node,area,subjects,directions,words};
+    return {node,area,country,subjects,directions,words};
   });
-  let area = 'all', subject = '', direction = '';
+  let area = 'all', country = '', subject = '', direction = '';
   function select(button, active) {
     button.classList.toggle('on', active);
     button.setAttribute('aria-pressed', String(active));
   }
   function update() {
-    const local = rows.filter(c => area === 'all' || c.area === area);
+    const inArea = rows.filter(c => area === 'all' || c.area === area);
+    const local = inArea.filter(c => !country || c.country === country);
     list('.cd-tab').forEach(b => select(b,b.dataset.tab === area));
+    const many = new Set(inArea.map(c => c.country)).size > 1;
+    find('#art-countries').hidden = area === 'all' || !many;
+    list('.art-choice[data-country]').forEach(b => {
+      b.hidden = !!b.dataset.country && b.dataset.area !== area;
+      select(b,country === b.dataset.country);
+    });
     find('#art-subjects').hidden = area === 'all';
     list('[data-subject]').forEach(b => {
       b.hidden = !!b.dataset.subject && !local.some(c => c.subjects.includes(b.dataset.subject));
@@ -152,11 +168,12 @@ function activateArtDirectory() {
       words.every(w => c.words.includes(w)));
     rows.forEach(c => { c.node.hidden = !visible.includes(c); });
     list('.cd-sec').forEach(h => {
-      const count = visible.filter(c => c.area === h.dataset.sec).length;
+      const count = visible.filter(c => c.country === h.dataset.sec).length;
       h.hidden = !count;
       h.querySelector('em').textContent = count + ' 項';
     });
-    const deadlines = visible.map(c => c.node.dataset.deadline).filter(Boolean);
+    const due = s => { const m = s.match(/(\d+)\/(\d+)$/); return m ? m[1] * 100 + +m[2] : 9999; };
+    const deadlines = visible.map(c => c.node.dataset.deadline).filter(Boolean).sort((x,y) => due(x) - due(y)).slice(0,6);
     find('.cd-tip').hidden = !deadlines.length;
     find('.art-deadlines').textContent = deadlines.join('、');
     guide.hidden = !visible.some(c => c.area === 'uk' && c.subjects.includes('插畫'));
@@ -165,8 +182,9 @@ function activateArtDirectory() {
     find('.cd-empty').style.display = visible.length ? 'none' : 'block';
   }
   // An explicit change of destination or subject starts a new branch.
-  function choose(next, major = '') {
+  function choose(next, major = '', land = '') {
     area = next;
+    country = land;
     subject = major;
     direction = '';
     update();
@@ -184,8 +202,10 @@ function activateArtDirectory() {
       choose('all');
     } else if (b.matches('.cd-tab')) {
       choose(b.dataset.tab);
+    } else if (b.hasAttribute('data-country')) {
+      choose(area,'',b.dataset.country);
     } else if (b.hasAttribute('data-subject')) {
-      choose(area,b.dataset.subject);
+      choose(area,b.dataset.subject,country);
     } else {
       direction = b.dataset.direction;
       update();
@@ -206,7 +226,11 @@ function activateArtDirectory() {
       if (target === guide || card?.dataset.subjects.split('|').includes('插畫')) {
         choose('uk','插畫');
         guide.open = target === guide;
-      } else choose(card?.dataset.tab || target.dataset.sec);
+      } else {
+        const id = card?.dataset.country || target.dataset.sec;
+        const row = rows.find(c => c.country === id);
+        choose(row.area,'',id);
+      }
     }
     if (target.matches('details')) target.open = true;
     target.scrollIntoView({block:'start'});
@@ -224,7 +248,7 @@ function activateArtDirectory() {
 }
 const body = hero + `<main class="art-directory">${crumb}${directory}${resources}</main>
 <script>(${activateArtDirectory.toString()})();</script>`;
-let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'art-masters-page', lang: 'zh-Hant', locale: 'zh', path: a.route, description: a.summaryZh, image: a.shareImageZh + '?' + a.socialImageVersion, imageWidth: a.socialImageWidth, imageHeight: a.socialImageHeight, imageAlt: '藝術碩士｜英國插畫、港澳及德意設計課程', body });
+let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'art-masters-page', lang: 'zh-Hant', locale: 'zh', path: a.route, description: a.summaryZh, image: a.shareImageZh + '?' + a.socialImageVersion, imageWidth: a.socialImageWidth, imageHeight: a.socialImageHeight, imageAlt: '藝術碩士｜英歐美澳亞藝術與設計課程', body });
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
 html = html.replace('</head>', '<style id="cd-pay">html body .cd .cd-btns a[href*="buy.stripe.com"],html body .cd .cd-btns a[href*="buy.stripe.com"]:visited{background:#b5272d!important;color:#fff!important;font-weight:700}</style>' + st.apcss + st.rulecss + '<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f"><link rel="stylesheet" href="/assets/study-work-guide.css?v=20261219b"></head>')
@@ -232,7 +256,7 @@ html = html.replace('</head>', '<style id="cd-pay">html body .cd .cd-btns a[href
   .replace('留學申請 · 專業陪跑 · 雙語學習','留學申請 · 專業代辦 · 雙語學習');
 html = heroFacts(html, tabs.map(t => ({
   tab:t.id, value:t.label, note:t.note, count: counts[t.id] + ' 項'
-})), counts).replace('aria-label="重點數字"','aria-label="按目的地查看課程"')
+})), counts).replace('aria-label="重點數字"','aria-label="按地區查看課程"')
   .replace('</head>',artCSS + '</head>');
 const out = path.join(__dirname, '..', a.file);
 fs.mkdirSync(path.dirname(out), { recursive: true });

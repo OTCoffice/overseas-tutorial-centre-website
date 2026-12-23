@@ -2,46 +2,46 @@
  "route": "/zh/services/art-masters-uk-hk/",
  "file": "zh/services/art-masters-uk-hk/index.html",
  "slug": "art-masters-uk-hk",
- "titleZh": "藝術碩士｜英國插畫、港澳及德意公立設計課程比較｜海外督導 OTC",
- "summaryZh": "比較英國 8 校 9 個插畫碩士的創作方向、版畫工坊和作品集要求，另列英國、香港、澳門、德國及意大利公立院校 17 個藝術與設計課程的學費、成績及語言要求。",
- "shareImageZh": "/assets/social/art-masters-uk-hk-share-20261222.png",
- "socialImageVersion": "v=20261222-us-style",
+ "titleZh": "藝術碩士｜27 國及地區 94 個藝術設計碩士：英歐美澳亞學費、作品集、語言要求｜海外督導 OTC",
+ "summaryZh": "27 個國家和地區 94 個藝術與設計碩士，按地區和國家分區：英國 21、歐洲 37、美洲 14、亞洲 13、澳紐 9 項，逐項列學費、成績、語言、作品集與截止日。",
+ "shareImageZh": "/assets/social/art-masters-uk-hk-share-20261223.png",
+ "socialImageVersion": "v=20261223-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "藝術碩士",
- "checked": "2026-12-09",
+ "checked": "2026-12-23",
  "directory": {
   "title": "課程目錄",
   "subtitle": "",
-  "searchPlaceholder": "搜尋院校、課程或媒材",
+  "searchPlaceholder": "搜尋院校、國家或專業",
   "tipLabel": "先看截止",
   "groupTitle": "精選課程",
   "tabs": [
    {
     "id": "uk",
     "label": "英國",
-    "note": "插畫、純藝術及當代藝術"
+    "note": "插畫、純藝術與當代藝術"
    },
    {
-    "id": "hk",
-    "label": "香港",
-    "note": "純藝術、視覺藝術、設計及新媒體"
+    "id": "eu",
+    "label": "歐洲",
+    "note": "15 國，多數英語授課"
    },
    {
-    "id": "mo",
-    "label": "澳門",
-    "note": "美術及設計"
+    "id": "am",
+    "label": "美洲",
+    "note": "美國、加拿大、墨西哥"
    },
    {
-    "id": "de",
-    "label": "德國",
-    "note": "公立院校設計碩士"
+    "id": "as",
+    "label": "亞洲",
+    "note": "港澳、日韓、新加坡、台灣"
    },
    {
-    "id": "it",
-    "label": "意大利",
-    "note": "公立院校設計碩士"
+    "id": "oc",
+    "label": "澳紐",
+    "note": "授課型與研究型碩士"
    }
   ],
   "cards": [
@@ -68,7 +68,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E9%80%A3%E7%BA%8C%E6%95%98%E4%BA%8B"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -92,7 +93,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%B7%A8%E8%BC%AF%E8%88%87%E6%95%98%E4%BA%8B%E6%8F%92%E7%95%AB"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -115,7 +117,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%A4%BE%E6%9C%83%E8%AD%B0%E9%A1%8C%E6%8F%92%E7%95%AB"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -138,7 +141,8 @@
     "secondary": {
      "label": "價格另議",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%8F%92%E7%95%AB%E7%A0%94%E7%A9%B6%E8%88%87%E5%AF%A6%E4%BD%9C"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -161,7 +165,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%89%88%E7%95%AB%E8%88%87%E6%9B%B8%E7%B1%8D%E8%A3%BD%E4%BD%9C"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -185,7 +190,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%9C%96%E5%83%8F%E6%95%98%E4%BA%8B%E8%88%87%E5%90%88%E4%BD%9C"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -208,7 +214,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%AF%A6%E9%A9%97%E6%8F%92%E7%95%AB"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -231,7 +238,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%AB%A5%E6%9B%B8%E5%AF%AB%E4%BD%9C%E8%88%87%E6%8F%92%E7%95%AB"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -254,7 +262,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%85%92%E7%AB%A5%E7%B9%AA%E6%9C%AC%E6%8F%92%E7%95%AB"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -275,7 +284,8 @@
     "secondary": {
      "label": "價格另議",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -295,7 +305,8 @@
     "secondary": {
      "label": "價格另議",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E7%B4%94%E8%97%9D%E8%A1%93"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -315,7 +326,8 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%95%B6%E4%BB%A3%E5%AF%A6%E8%B8%90"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -336,7 +348,8 @@
     "secondary": {
      "label": "價格另議",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%96%AF%E8%90%8A%E5%BE%B7"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -356,7 +369,8 @@
     "secondary": {
      "label": "價格另議",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93"
-    }
+    },
+    "country": "uk"
    },
    {
     "subjects": [
@@ -376,13 +390,1281 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E9%87%91%E5%8C%A0%E7%BE%8E%E7%A2%A9"
+    },
+    "country": "uk"
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "uk",
+    "country": "uk",
+    "id": "ox-mfa",
+    "region": "牛津",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">牛津大學 <i>University of Oxford</i></span><span class=\"ap-qs\">QS 2027 第 4</span></p><p class=\"ap-en\">Master of Fine Art (MFA)</p><div class=\"ap-tags\"><span>9 個月</span><span>名額很少</span><span>作品審核</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>牛津 Oxford</dd><dt>學制</dt><dd>9 個月</dd><dt>學費</dt><dd class=\"ap-fee\">£41,250（2025/26 入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學位與作品集一併審核，分數線見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集；須選官網列明收純藝生的書院</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>校內有阿什莫林博物館，資源好；但只有 9 個月，想慢慢做作品時間不夠。</p>",
+    "more": "<h4>課程</h4><p>牛津大學，Master of Fine Art (MFA)。</p><h4>補充</h4><p>拉斯金藝術學院（Ruskin School of Art）開設。學生到校後獲 £500 材料費。不是每個書院都收純藝學生。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.ox.ac.uk/admissions/graduate/courses/mfa-fine-art\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ox.ac.uk/admissions/graduate/courses/mfa-fine-art"
+    },
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E7%89%9B%E6%B4%A5%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
     }
    },
    {
     "subjects": [
      "純藝術"
     ],
-    "tab": "hk",
+    "directions": [],
+    "tab": "uk",
+    "country": "uk",
+    "id": "chelsea-ma",
+    "region": "倫敦",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">切爾西藝術學院 <i>Chelsea College of Arts, UAL</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Art MA</p><div class=\"ap-tags\"><span>15 個月</span><span>兩輪招生</span><span>重就業</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學制</dt><dd>全日制 15 個月</dd><dt>學費</dt><dd class=\"ap-fee\">£35,585（2027 入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士學位，作品集為主</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 5.5）</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>第一輪 2026/12/1（已過）；第二輪 2027/2/17</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在泰特不列顛旁邊，重專業實踐；2026/27 國際生名額曾提早收滿，第二輪要早遞。</p>",
+    "more": "<h4>課程</h4><p>切爾西藝術學院，Fine Art MA。</p><h4>補充</h4><p>倫敦藝術大學旗下。2026/27 屆國際生申請曾提前停止。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.arts.ac.uk/subjects/fine-art/postgraduate/ma-fine-art\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.arts.ac.uk/subjects/fine-art/postgraduate/ma-fine-art"
+    },
+    "secondary": {
+     "label": "價格另議",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%88%87%E7%88%BE%E8%A5%BF%E8%97%9D%E8%A1%93%E5%AD%B8%E9%99%A2%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "uk",
+    "country": "uk",
+    "id": "leeds-ma",
+    "region": "列斯",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">列斯大學 <i>University of Leeds</i></span><span class=\"ap-qs\">QS 2027 第 77</span></p><p class=\"ap-en\">Fine Art MA</p><div class=\"ap-tags\"><span>1 年</span><span>羅素集團</span><span>理論並重</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>列斯 Leeds</dd><dt>學制</dt><dd>全日制 12 個月</dd><dt>學費</dt><dd class=\"ap-fee\">£26,000（2025 入學全程）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專業二級甲等（2:1）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年制、價錢中等，附近有亨利摩爾研究所，適合之後想讀博的人。</p>",
+    "more": "<h4>課程</h4><p>列斯大學，Fine Art MA。</p><h4>補充</h4><p>要求相關專業 2:1 學位；學費為 2025 入學數字。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://courses.leeds.ac.uk/A243/fine_art_ma\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.leeds.ac.uk/A243/fine_art_ma"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%88%97%E6%96%AF%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "uk",
+    "country": "uk",
+    "id": "ncl-mfa",
+    "region": "紐卡素",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">紐卡素大學 <i>Newcastle University</i></span><span class=\"ap-qs\">QS 2027 第 149</span></p><p class=\"ap-en\">Master of Fine Art (MFA)</p><div class=\"ap-tags\"><span>2 年</span><span>門檻較低</span><span>羅素集團</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐卡素 Newcastle upon Tyne</dd><dt>學制</dt><dd>全日制 2 年；另有 1 年 MA</dd><dt>學費</dt><dd class=\"ap-fee\">約 £27,450／年（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">純藝二級乙等（2:2）</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>近期作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>羅素集團裏少有的兩年制，2:2 可申；也可先讀 MA 再直升第二階段。</p>",
+    "more": "<h4>課程</h4><p>紐卡素大學，Master of Fine Art (MFA)。</p><h4>補充</h4><p>已讀完純藝 MA 的人可直接進入 MFA 第二階段。學費以官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.ncl.ac.uk/postgraduate/degrees/5808f\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ncl.ac.uk/postgraduate/degrees/5808f"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%B4%90%E5%8D%A1%E7%B4%A0%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "uk",
+    "country": "uk",
+    "id": "mmu-ma",
+    "region": "曼徹斯特",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">1838 年創校</span></p><p class=\"ap-en\">Fine Art MA / MFA</p><div class=\"ap-tags\"><span>1 或 2 年</span><span>學費中等</span><span>畫廊多</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>曼徹斯特 Manchester</dd><dt>學制</dt><dd>MA 1 年；MFA 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">£22,000／年（2026 入學）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可以先讀一年 MA，想多做再升 MFA。</p>",
+    "more": "<h4>課程</h4><p>曼徹斯特城市大學，Fine Art MA / MFA。</p><h4>補充</h4><p>曼徹斯特藝術學院（Manchester School of Art）開設。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/postgraduate/course/ma-fine-art\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mmu.ac.uk/study/postgraduate/course/ma-fine-art"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%9B%BC%E5%BE%B9%E6%96%AF%E7%89%B9%E5%9F%8E%E5%B8%82%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "uk",
+    "country": "uk",
+    "id": "cgla-ma",
+    "region": "倫敦",
+    "title": "繪畫材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦城市行會藝術學院 <i>City &amp; Guilds of London Art School</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Art MA</p><div class=\"ap-tags\"><span>1 年</span><span>小班</span><span>重材料</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>倫敦 London</dd><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">£22,660（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">純藝或相關本科</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集 15–20 張</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學生少、一對一時間多，偏繪畫和材料，在倫敦屬學費低的一檔。</p>",
+    "more": "<h4>課程</h4><p>倫敦城市行會藝術學院，Fine Art MA。</p><h4>補充</h4><p>接受錄取時另付不退還手續費 £350。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.cityandguildsartschool.ac.uk/?p=21377\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityandguildsartschool.ac.uk/?p=21377"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%80%AB%E6%95%A6%E5%9F%8E%E5%B8%82%E8%A1%8C%E6%9C%83%E8%97%9D%E8%A1%93%E5%AD%B8%E9%99%A2%E7%B9%AA%E7%95%AB%E6%9D%90%E6%96%99"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "id": "anhalt-integrated-design",
+    "region": "德紹",
+    "title": "整合設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">安哈爾特應用科技大學 <i>Hochschule Anhalt</i></span></p><p class=\"ap-en\">Integrated Design MA</p><div class=\"ap-tags\"><span>英語授課</span><span>冬夏兩季入學</span><span>鄰近包豪斯</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>德紹 Dessau</dd><dt>學制</dt><dd>4 學期，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">€800／學期，另學期費 €322.80</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；相關本科 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0；托福對照見官網</dd><dt>材料</dt><dd>作品集＋畢業後 12 個月相關工作經驗</dd><dt>截止</dt><dd>冬季 12/15–4/30；夏季 7/15–10/31（uni-assist）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>校區緊鄰德紹包豪斯，整合視覺傳達、產品設計與時基媒體。</p>",
+    "more": "<p>國際申請經uni-assist，冬季入學官網列12月15日至4月30日；夏季7月15日至10月31日。四學期學費按現行標準為€3,200，另計學期費及生活費。費用與日期以當期公告為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hs-anhalt.de/en/degree-programs/mid.html"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=de-anhalt-integrated-design"
+    },
+    "country": "de"
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "id": "kisd-idr",
+    "region": "科隆",
+    "title": "設計研究",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科隆應用科技大學・科隆國際設計學院 <i>TH Köln · Köln International School of Design (KISD)</i></span></p><p class=\"ap-en\">Integrated Design Research MA</p><div class=\"ap-tags\"><span>英語授課</span><span>不另收學費</span><span>跨領域</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>科隆 Köln</dd><dt>學費</dt><dd class=\"ap-fee\">不分國籍，每學期約 €300（含區域交通票）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；設計或相關學士，至少 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">托福網考 72（舊制）；亦收雅思，官網未列雅思分數</dd><dt>材料</dt><dd>作品集＋動機信＋推薦信</dd><dt>截止</dt><dd>uni-assist 2027 年 2 月中重開；確切日期以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>分材料系統、社會創新、城市資源、視覺文化四個主題群，以研究帶動設計。</p>",
+    "more": "<h4>費用</h4><p>官網列每學期約 €300，歐盟與非歐盟學生相同；另建議預算食宿等每月 €1,000–1,200。</p><h4>入學</h4><p>須有設計或相關學士學位。非設計本科可以申請，但要在動機信和作品集說清楚轉向理由。另有能力評核。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p><ul><li><a href=\"https://kisd.de/en/application/ma-integrated-design/application-process/\" target=\"_blank\" rel=\"noopener\">KISD：申請流程</a></li><li><a href=\"https://kisd.de/en/application/ma-integrated-design/application-master/\" target=\"_blank\" rel=\"noopener\">KISD：碩士常見問題</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kisd.de/en/application/ma-integrated-design/application-process/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=de-kisd-idr"
+    },
+    "country": "de"
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "id": "fhp-design",
+    "region": "波茨坦",
+    "title": "設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">波茨坦應用科技大學 <i>Fachhochschule Potsdam (FHP)</i></span></p><p class=\"ap-en\">Design MA</p><div class=\"ap-tags\"><span>英語或德語</span><span>免學費</span><span>鄰近柏林</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>波茨坦 Potsdam</dd><dt>學制</dt><dd>4 學期 120 ECTS；240 ECTS 本科可讀 2 學期（德語）</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €380</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；本科學位，4 學期制至少 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">英語組最低 B2，語言證明細則見官網</dd><dt>材料</dt><dd>須先通過能力測試</dd><dt>截止</dt><dd>能力測試報名 2027/1/1–4/1；入學申請 5/15–7/15</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>英語組「後數位設計」研究介面、演算法與數據，並可與台北科技大學修雙學位。</p>",
+    "more": "<h4>費用</h4><p>不收學費，每學期繳學期費，按學年調整。住宿、保險和生活費另計。</p><h4>方向</h4><p>英語組 Postdigital Design；德語組 Design as Narrative Practice。先通過能力測試，再遞交入學申請。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p><ul><li><a href=\"https://www.fh-potsdam.de/en/study-further-education/degree-programmes/design-ma\" target=\"_blank\" rel=\"noopener\">FH Potsdam：Design MA</a></li><li><a href=\"https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11088/\" target=\"_blank\" rel=\"noopener\">DAAD：課程與費用</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.fh-potsdam.de/en/study-further-education/degree-programmes/design-ma"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=de-fhp-design"
+    },
+    "country": "de"
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "de",
+    "id": "staedel",
+    "region": "法蘭克福",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">施泰德藝術學院 <i>Städelschule</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Arts</p><div class=\"ap-tags\"><span>免學費</span><span>英語為主</span><span>入學考試</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>法蘭克福 Frankfurt am Main</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">免學費（歐盟與非歐盟相同，第三方整理）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以入學考試及作品為主</dd><dt>語言</dt><dd class=\"ap-score\">英語為主、德語為輔</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>每年 11/1–11/30 報名，2027 年冬季入學一輪已過</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學生不到兩百人，超過一半來自海外；不收學費，但沒有校內獎學金。</p>",
+    "more": "<h4>課程</h4><p>施泰德藝術學院，Fine Arts。</p><h4>補充</h4><p>下一年冬季學期入學的考試報名期為前一年 11 月 1–30 日。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/detail/college-of-fine-arts-staedelschule-art-fine-g7505?hec-id=g7505\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/detail/college-of-fine-arts-staedelschule-art-fine-g7505?hec-id=g7505"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=art-de-staedel"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "nl",
+    "id": "dae",
+    "region": "埃因霍溫",
+    "title": "設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">埃因霍溫設計學院 <i>Design Academy Eindhoven</i></span><span class=\"ap-qs\">設計專門院校</span></p><p class=\"ap-en\">Fine Art and Design MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>九成海外生</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>埃因霍溫 Eindhoven</dd><dt>學制</dt><dd>2 年，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">€19,080／年（非歐盟，2025/26）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士，看作品</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>兩輪：2027/1/29、3/29</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>碩士生約九成來自荷蘭以外，做概念設計和研究型設計的首選之一。</p>",
+    "more": "<h4>課程</h4><p>埃因霍溫設計學院，Fine Art and Design MA。</p><h4>補充</h4><p>學費取自校方 2025/26 收費，新學年以官網為準；校方另設每週六上課的碩士預備班，€1,650。雅思要求取自 Study in NL。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.designacademy.nl/page/317/how-to-apply\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.designacademy.nl/page/317/how-to-apply"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-nl-dae"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "nl",
+    "id": "kabk-id",
+    "region": "海牙",
+    "title": "工業設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海牙皇家藝術學院 <i>Royal Academy of Art, The Hague (KABK)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Industrial Design MA</p><div class=\"ap-tags\"><span>小課程</span><span>英語授課</span><span>學費中等</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>海牙 The Hague</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">€11,488／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>上屆非歐盟 5/1 截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費比埃因霍溫低一截，同在荷蘭可以一起報。</p>",
+    "more": "<h4>課程</h4><p>海牙皇家藝術學院，Industrial Design MA。</p><h4>補充</h4><p>學費及截止日取自 Study in NL 的 2026 年 9 月入學資料。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.studyinnl.org/dutch-education/studies/master-industrial-design-10497-university-of-the-arts-the-hague\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinnl.org/dutch-education/studies/master-industrial-design-10497-university-of-the-arts-the-hague"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-nl-kabk-id"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "nl",
+    "id": "sandberg",
+    "region": "阿姆斯特丹",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">桑德伯格學院 <i>Sandberg Instituut</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Arts · MA Fine Art and Design</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>實驗性強</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿姆斯特丹 Amsterdam</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">非歐盟學費以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士，看作品</dd><dt>語言</dt><dd class=\"ap-score\">英語授課；分數見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>上屆 1/6 開放，4/1 截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>里特維爾德藝術學院的研究生部，不用學荷蘭語。</p>",
+    "more": "<h4>課程</h4><p>桑德伯格學院，Fine Arts · MA Fine Art and Design。</p><h4>補充</h4><p>2026–2028 屆申請 2026-01-06 開放、2026-04-01 截止；新一屆日期以官網為準。學位經 NVAO 認證。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.sandberg.nl/apply\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sandberg.nl/apply"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-nl-sandberg"
+    }
+   },
+   {
+    "subjects": [
+     "當代藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "nl",
+    "id": "dai",
+    "region": "阿納姆",
+    "title": "當代藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">荷蘭藝術學院 <i>Dutch Art Institute, ArtEZ</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Art Praxis MFA</p><div class=\"ap-tags\"><span>2 年</span><span>巡迴授課</span><span>看重方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>阿納姆 Arnhem（分段在各地集中上課）</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">第一年 €13,030（非歐盟，2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">英語授課；分數見官網</dd><dt>材料</dt><dd>作品及動機說明</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不固定在一個城市上課，適合已有創作方向、會自己安排時間的人。</p>",
+    "more": "<h4>課程</h4><p>荷蘭藝術學院，Art Praxis MFA。</p><h4>補充</h4><p>需要居留許可的學生須在 5 月 31 日前付清財力擔保，內含第一年學費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://dutchartinstitute.eu/page/18940/financial-guarantee\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://dutchartinstitute.eu/page/18940/financial-guarantee"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-nl-dai"
+    }
+   },
+   {
+    "subjects": [
+     "視覺藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "be",
+    "id": "luca",
+    "region": "布魯塞爾",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">盧卡藝術學院 <i>LUCA School of Arts</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Visual Arts Master</p><div class=\"ap-tags\"><span>1 年</span><span>英語授課</span><span>多校區</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布魯塞爾、根特等校區 Brussels / Ghent</dd><dt>學制</dt><dd>60 學分</dd><dt>學費</dt><dd class=\"ap-fee\">€9,823.92／年（非歐盟，2026/27，含雜費）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年 60 學分就能讀完，總花費比兩年制低。</p>",
+    "more": "<h4>課程</h4><p>盧卡藝術學院，Visual Arts Master。</p><h4>補充</h4><p>2026/27 非歐盟標準 60 學分：固定費 €2,376.72，另每學分 €118.62，附加學習費 €330。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.luca-arts.be/en/how-apply-masters-programme\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.luca-arts.be/en/how-apply-masters-programme"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-be-luca"
+    }
+   },
+   {
+    "subjects": [
+     "視覺藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "be",
+    "id": "sintlucas",
+    "region": "安特衛普",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">聖盧卡斯安特衛普藝術學院 <i>Sint Lucas Antwerpen, KdG</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Visual Arts Master</p><div class=\"ap-tags\"><span>1 年</span><span>英語授課</span><span>只收一輪</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>安特衛普 Antwerp</dd><dt>學制</dt><dd>60 學分</dd><dt>學費</dt><dd class=\"ap-fee\">€9,020／年（非歐盟，2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">須交語言證書，分數見官網</dd><dt>材料</dt><dd>作品集＋入學作業</dd><dt>截止</dt><dd>上屆非歐盟只有 3 月一場，2/27 前報名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非歐盟學生只能考 3 月那一場，錯過就等下一年。</p>",
+    "more": "<h4>課程</h4><p>聖盧卡斯安特衛普藝術學院，Visual Arts Master。</p><h4>補充</h4><p>2026 年入學的安排：2 月 27 日前報名且材料齊全，3 月 8 日交作業，3 月 12 日入學考核；新一屆以官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://kdg.be/en/programmes/apply-english-taught-master-programme\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kdg.be/en/programmes/apply-english-taught-master-programme"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-be-sintlucas"
+    }
+   },
+   {
+    "subjects": [
+     "視覺藝術",
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "be",
+    "id": "kask",
+    "region": "根特",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">根特皇家美術學院 <i>KASK, School of Arts Gent</i></span><span class=\"ap-qs\">275 年歷史</span></p><p class=\"ap-en\">Visual Arts Master</p><div class=\"ap-tags\"><span>1 年</span><span>方向齊全</span><span>英語可選</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>根特 Ghent</dd><dt>學制</dt><dd>1 年</dd><dt>學費</dt><dd class=\"ap-fee\">非歐洲經濟區須付較高學費，金額以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>上屆春季 3/26 截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>純藝、時裝、攝影、平面、插畫、紡織、自主設計都有，學校另有非歐盟學生獎學金安排。</p>",
+    "more": "<h4>課程</h4><p>根特皇家美術學院，Visual Arts Master。</p><h4>補充</h4><p>英語碩士 2026/27 春季場次 3 月 26 日截止。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://schoolofartsgent.be/en/study/financial\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://schoolofartsgent.be/en/study/financial"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-be-kask"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "fr",
+    "id": "beauxarts",
+    "region": "巴黎",
+    "title": "造型藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">巴黎國立高等美術學院 <i>Beaux-Arts de Paris</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">DNSAP（碩士級文憑）</p><div class=\"ap-tags\"><span>法語授課</span><span>工作室制</span><span>老牌名校</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>巴黎 Paris</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">法語授課，須良好法語</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>傳統工作室制，全法語授課，不會法語先別考慮。</p>",
+    "more": "<h4>課程</h4><p>巴黎國立高等美術學院，DNSAP（碩士級文憑）。</p><h4>補充</h4><p>DNSAP 為國家高等造型藝術文憑。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://beauxartsparis.fr/en/node?page=116\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://beauxartsparis.fr/en/node?page=116"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-fr-beauxarts"
+    }
+   },
+   {
+    "subjects": [
+     "設計",
+     "攝影"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ch",
+    "id": "ecal",
+    "region": "洛桑",
+    "title": "產品設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">洛桑藝術設計大學 <i>ECAL, University of Art and Design Lausanne</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Product Design · Photography · Type Design Master</p><div class=\"ap-tags\"><span>學費低</span><span>大牌合作</span><span>三個方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>洛桑 Lausanne</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">約 CHF 2,100／年（外國學生）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士；攝影、字體另可憑經驗申請</dd><dt>語言</dt><dd class=\"ap-score\">授課語言英語、法語，按課程核對</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>約 2027/3/22（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>瑞士設計名校，學費一年約兩千瑞郎，貴的是生活費。</p>",
+    "more": "<h4>課程</h4><p>洛桑藝術設計大學，Product Design · Photography · Type Design Master。</p><h4>補充</h4><p>學費按西瑞士應用科學大學 2025 年秋起標準：外國學生每學期 CHF 1,050，另有註冊費及材料費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://ecal.ch/en/admissions/master/requirements-portfolio/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ecal.ch/en/admissions/master/requirements-portfolio/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-ch-ecal"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ch",
+    "id": "zhdk-fa",
+    "region": "蘇黎世",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蘇黎世藝術大學 <i>Zurich University of the Arts (ZHdK)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Arts MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>學費低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>蘇黎世 Zurich</dd><dt>學制</dt><dd>4 個學期，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">CHF 1,220／學期（外國學生）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">藝術相關學士</dd><dt>語言</dt><dd class=\"ap-score\">英語授課；分數見官網</dd><dt>材料</dt><dd>作品集＋動機信＋創作計畫</dd><dt>截止</dt><dd>2027/2/23</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費每學期 CHF 720，外國學生加收 CHF 500，在瑞士已算便宜。</p>",
+    "more": "<h4>課程</h4><p>蘇黎世藝術大學，Fine Arts MA。</p><h4>補充</h4><p>報名費 CHF 100，專業能力考試 CHF 200。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.zhdk.ch/en/ma-fine-arts-856\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.zhdk.ch/en/ma-fine-arts-856"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-ch-zhdk-fa"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ch",
+    "id": "head",
+    "region": "日內瓦",
+    "title": "設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日內瓦藝術與設計高等學院 <i>HEAD – Genève, HES-SO</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Design Master</p><div class=\"ap-tags\"><span>2 年</span><span>法英雙語</span><span>時裝珠寶</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>日內瓦 Geneva</dd><dt>學制</dt><dd>4 個學期，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">CHF 1,050／學期（外國學生）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">法語和英語授課</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>上屆 3/23 截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>時裝配飾和空間設計有名，想做珠寶、鐘錶周邊行業可以重點看。</p>",
+    "more": "<h4>課程</h4><p>日內瓦藝術與設計高等學院，Design Master。</p><h4>補充</h4><p>2026 年碩士申請期為 2025-11-17 至 2026-03-23；新一屆以官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.hes-so.ch/en/master/design\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hes-so.ch/en/master/design"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-ch-head"
+    }
+   },
+   {
+    "subjects": [
+     "當代藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "at",
+    "id": "angewandte-as",
+    "region": "維也納",
+    "title": "藝術科學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">維也納應用藝術大學 <i>University of Applied Arts Vienna</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Art &amp; Science MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>可跨專業</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>維也納 Vienna</dd><dt>學制</dt><dd>4 個學期，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">約 €1,502／年（非歐盟，第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">藝術、設計、工程、人文或自然科學學士均可</dd><dt>語言</dt><dd class=\"ap-score\">英語授課；分數見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>2027 年 1 月報名，2/26 線上面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本科不是藝術也能報，學費低，適合跨界背景。</p>",
+    "more": "<h4>課程</h4><p>維也納應用藝術大學，Art &amp; Science MA。</p><h4>補充</h4><p>分三階段審核，第三階段為 2027 年 2 月 26 日 Zoom 面試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.dieangewandte.at/art_and_science_en/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.dieangewandte.at/art_and_science_en/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-at-angewandte-as"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "at",
+    "id": "angewandte-sd",
+    "region": "維也納",
+    "title": "社會設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">維也納應用藝術大學 <i>University of Applied Arts Vienna</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Social Design – Arts as Urban Innovation MA</p><div class=\"ap-tags\"><span>2 年</span><span>德英雙語</span><span>城市議題</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>維也納 Vienna</dd><dt>學制</dt><dd>4 個學期，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">約 €1,502／年（非歐盟，第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">德語和英語授課</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>2027/1/15–1/29</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>用藝術和設計處理城市問題，申請期只有兩個星期。</p>",
+    "more": "<h4>課程</h4><p>維也納應用藝術大學，Social Design – Arts as Urban Innovation MA。</p><h4>補充</h4><p>以項目小組方式上課。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://angewandte.at/en/institutes/arts_and_society/social_design\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://angewandte.at/en/institutes/arts_and_society/social_design"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-at-angewandte-sd"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "id": "polimi-design",
+    "region": "米蘭",
+    "title": "設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">米蘭理工大學 <i>Politecnico di Milano</i></span></p><p class=\"ap-en\">School of Design · Laurea Magistrale (MSc)</p><div class=\"ap-tags\"><span>英語授課可選</span><span>公立</span><span>2027/1/28 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>米蘭 Milano</dd><dt>學制</dt><dd>2 年，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">非歐盟海外學生按最高檔，約 €3,900／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；須有相關本科學位</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 78（2026/1/21 前舊制）</dd><dt>材料</dt><dd>作品集；非設計背景可用論文摘要或實習報告代替</dd><dt>截止</dt><dd>2026/10/1–2027/1/28，只收 9 月入學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>設計學院設七個碩士課程，涵蓋產品、傳達、室內及時裝系統等方向；各組授課語言不同，選組時要看清。</p>",
+    "more": "<h4>費用</h4><p>2026/27 學年首期 €880.04，第二期最高 €3,003；官網另列年度上限 €3,943.04。持外國本科學歷的非歐盟學生，除非獲獎學金，按最高額繳費，提交家庭收入證明也不能減。申請費 €150。</p><h4>入學</h4><p>2027/28 學年建築與設計類只收 9 月入學，普通申請截至 2027 年 1 月 28 日。3 月的加開批次只限歐洲經濟區等申請人。英語證明不影響學術評審，但錄取信、簽證和註冊必須有。</p><ul><li><a href=\"https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes\" target=\"_blank\" rel=\"noopener\">米蘭理工：學費</a></li><li><a href=\"https://www.polimi.it/en/students/language-requirements/students-of-laurea-magistrale-study-programmes\" target=\"_blank\" rel=\"noopener\">米蘭理工：語言要求</a></li></ul><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=it-polimi-design"
+    },
+    "country": "it"
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "id": "unibz-ccp",
+    "region": "博爾扎諾",
+    "title": "批判創作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">博爾扎諾自由大學 <i>Free University of Bozen-Bolzano</i></span></p><p class=\"ap-en\">Critical Creative Practices · Master</p><div class=\"ap-tags\"><span>英語授課</span><span>學費低</span><span>非歐盟 8 名</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>博爾扎諾 Bolzano</dd><dt>學制</dt><dd>2 年，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">約 €1,200／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；本科至少 180 ECTS，其他專業須有 12 個相關學分</dd><dt>語言</dt><dd class=\"ap-score\">英語 B2；雅思對照分數見官網</dd><dt>材料</dt><dd>英文作品集＋簡歷＋研究計畫，入圍後線上面試</dd><dt>截止</dt><dd>2027/3/1–4/28（海外非歐盟只有一輪）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把藝術、設計與科技放在一起做社會議題，適合想做研究型創作的人；海外非歐盟名額只有 8 個。</p>",
+    "more": "<h4>費用</h4><p>課程概覽寫約每年 €1,200，分兩期各 €600。申請費 €50。</p><h4>評審</h4><p>第一階段作品集、簡歷、研究計畫各 20 分，60 分中至少 30 分才進面試；面試約 15 分鐘、40 分。總分至少 60 分。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unibz.it/assets/CoursesPDF/master-in-critical-creative-practices_brochure_en_GB.pdf?v=20"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=it-unibz-ccp"
+    },
+    "country": "it"
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "es",
+    "id": "ub-mpr",
+    "region": "巴塞羅那",
+    "title": "創作研究",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">巴塞羅那大學 <i>Universitat de Barcelona</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">Producció i Recerca Artística Màster</p><div class=\"ap-tags\"><span>90 學分</span><span>西語加泰語</span><span>學費低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>巴塞羅那 Barcelona</dd><dt>學制</dt><dd>90 ECTS，約 1.5 年</dd><dt>學費</dt><dd class=\"ap-fee\">€82／學分（非歐盟，2025/26），全程約 €7,380</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">西班牙語、加泰羅尼亞語授課</dd><dt>材料</dt><dd>作品集，見官網</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公立官方碩士，學費低，但要能用西語上課。</p>",
+    "more": "<h4>課程</h4><p>巴塞羅那大學，Producció i Recerca Artística Màster。</p><h4>補充</h4><p>分「藝術與影像技術」「藝術與跨媒介」方向。全程學費按每學分 €82 × 90 學分計，2026/27 價格以官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://web.ub.edu/en/web/estudis/w/masterdegree-m090b\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://web.ub.edu/en/web/estudis/w/masterdegree-m090b"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/5kQdR9dIO5xigwB4mg2cg0h?client_reference_id=art-es-ub-mpr"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "es",
+    "id": "upv-mpa",
+    "region": "瓦倫西亞",
+    "title": "藝術創作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">瓦倫西亞理工大學 <i>Universitat Politècnica de València</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">Máster en Producción Artística</p><div class=\"ap-tags\"><span>60 學分</span><span>非歐盟先報</span><span>現正開放</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>瓦倫西亞 Valencia</dd><dt>學制</dt><dd>60 ECTS，面授</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網（授課語言以西語為主）</dd><dt>材料</dt><dd>作品集，見官網</dd><dt>截止</dt><dd>非歐盟學歷優先批次 2026 年 11 月已開放</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2027/28 學年專門先開放給非歐盟學歷的人，拿中國學歷報正合適。</p>",
+    "more": "<h4>課程</h4><p>瓦倫西亞理工大學，Máster en Producción Artística。</p><h4>補充</h4><p>2026-11-13 官網公告：預報名第 0 階段開始，只收非歐盟國家學歷。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.upv.es/estudios/master/mupa/2026/11/13/abrimos-periodo-de-preinscripcion-curso-2027-2028/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.upv.es/estudios/master/mupa/2026/11/13/abrimos-periodo-de-preinscripcion-curso-2027-2028/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/5kQdR9dIO5xigwB4mg2cg0h?client_reference_id=art-es-upv-mpa"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ie",
+    "id": "ncad-mfa",
+    "region": "都柏林",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛爾蘭國立藝術設計學院 <i>National College of Art and Design (NCAD)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Art MFA</p><div class=\"ap-tags\"><span>2 年</span><span>英語國家</span><span>學費中等</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>都柏林 Dublin</dd><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">€14,500／年（非歐盟，2025/26）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英語國家裏學費偏低，繪畫、版畫、雕塑、媒體四組。</p>",
+    "more": "<h4>課程</h4><p>愛爾蘭國立藝術設計學院，Fine Art MFA。</p><h4>補充</h4><p>學費取自校方 2025/26 研究生收費表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.ncad.ie/postgraduate/postgraduate-masters-information/mfa-fine-art-ad426\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ncad.ie/postgraduate/postgraduate-masters-information/mfa-fine-art-ad426"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%84%9B%E7%88%BE%E8%98%AD%E5%9C%8B%E7%AB%8B%E8%97%9D%E8%A1%93%E8%A8%AD%E8%A8%88%E5%AD%B8%E9%99%A2%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ie",
+    "id": "ncad-pd",
+    "region": "都柏林",
+    "title": "產品設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛爾蘭國立藝術設計學院 <i>National College of Art and Design (NCAD)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Product Design MA / Service Design MA</p><div class=\"ap-tags\"><span>英語國家</span><span>兩個方向</span><span>有中國生獎</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>都柏林 Dublin</dd><dt>學制</dt><dd>全日制，學制見官網</dd><dt>學費</dt><dd class=\"ap-fee\">€16,500（非歐盟，2025/26）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>產品設計和服務設計同價，可按作品方向二選一。</p>",
+    "more": "<h4>課程</h4><p>愛爾蘭國立藝術設計學院，Product Design MA / Service Design MA。</p><h4>補充</h4><p>學費取自校方 2025/26 研究生收費表。學校設有面向中國居民的獎學金，金額和適用課程以官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.ncad.ie/files/download/PG_Fee_Schedule_2025_26_Draft_2_20250619.pdf\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ncad.ie/files/download/PG_Fee_Schedule_2025_26_Draft_2_20250619.pdf"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%84%9B%E7%88%BE%E8%98%AD%E5%9C%8B%E7%AB%8B%E8%97%9D%E8%A1%93%E8%A8%AD%E8%A8%88%E5%AD%B8%E9%99%A2%E7%94%A2%E5%93%81%E8%A8%AD%E8%A8%88"
+    }
+   },
+   {
+    "subjects": [
+     "設計",
+     "插畫"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "se",
+    "id": "konstfack",
+    "region": "斯德哥爾摩",
+    "title": "視覺傳達",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">瑞典國立藝術設計大學 <i>Konstfack</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Visual Communication Master</p><div class=\"ap-tags\"><span>2 年</span><span>插畫平面</span><span>作業審核</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>斯德哥爾摩 Stockholm</dd><dt>學制</dt><dd>2 年，120 學分</dd><dt>學費</dt><dd class=\"ap-fee\">SEK 301,000／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">藝術或設計學士</dd><dt>語言</dt><dd class=\"ap-score\">須達碩士英語要求，分數見官網</dd><dt>材料</dt><dd>作品集＋申請人作業</dd><dt>截止</dt><dd>2027/1/15</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>平面和插畫都收，每年只有一個免學費獎學金名額。</p>",
+    "more": "<h4>課程</h4><p>瑞典國立藝術設計大學，Visual Communication Master。</p><h4>補充</h4><p>申請費 SEK 900。學費按每學期 SEK 150,500 計，為第三方整理，付款前以校方通知為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.e-flux.com/announcements/6788595/call-for-applications-master-s-programmes\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.e-flux.com/announcements/6788595/call-for-applications-master-s-programmes"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-se-konstfack"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "se",
+    "id": "kkh",
+    "region": "斯德哥爾摩",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">瑞典皇家藝術學院 <i>Royal Institute of Art</i></span><span class=\"ap-qs\">1735 年創校</span></p><p class=\"ap-en\">Fine Art Master</p><div class=\"ap-tags\"><span>2 年</span><span>有獎學金</span><span>歷史最久</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>斯德哥爾摩 Stockholm</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">SEK 366,326／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">純藝學士，看作品</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費不低，但可以申請只免學費的獎學金，上傳作品時記得勾選。</p>",
+    "more": "<h4>課程</h4><p>瑞典皇家藝術學院，Fine Art Master。</p><h4>補充</h4><p>報名費 SEK 900。獎學金只涵蓋學費，不含生活費和旅費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://kkh.se/en/education/masters-program-in-fine-arts/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kkh.se/en/education/masters-program-in-fine-arts/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-se-kkh"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "se",
+    "id": "malmo",
+    "region": "馬爾默",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">馬爾默藝術學院 <i>Malmö Art Academy, Lund University</i></span><span class=\"ap-qs\">隆德大學旗下</span></p><p class=\"ap-en\">Fine Arts Master</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>獨立工作室</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>馬爾默 Malmö</dd><dt>學制</dt><dd>2 年，120 學分</dd><dt>學費</dt><dd class=\"ap-fee\">SEK 400,000（非歐盟全程）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">純藝學士，看作品</dd><dt>語言</dt><dd class=\"ap-score\">英語授課；分數見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>約 3 月初</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一年起每人有獨立工作室，不分系。</p>",
+    "more": "<h4>課程</h4><p>馬爾默藝術學院，Fine Arts Master。</p><h4>補充</h4><p>先在瑞典大學申請系統遞文件，再到學院平台上傳作品。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.lunduniversity.lu.se/lubas/i-uoh-lu-KAFKO\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lunduniversity.lu.se/lubas/i-uoh-lu-KAFKO"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-se-malmo"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "fi",
+    "id": "aalto-vcd",
+    "region": "埃斯波",
+    "title": "視覺傳達",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿爾托大學 <i>Aalto University</i></span><span class=\"ap-qs\">QS 2027 第 126</span></p><p class=\"ap-en\">Visual Communication Design MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>有減免</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>埃斯波 Espoo</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">€20,000／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>資訊設計、字體、視覺敘事都有；成績好可拿學費減免。</p>",
+    "more": "<h4>課程</h4><p>阿爾托大學，Visual Communication Design MA。</p><h4>補充</h4><p>歐盟、歐洲經濟區及瑞士公民免學費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.aalto.fi/en/study-options/masters-programme-in-visual-communication-design\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aalto.fi/en/study-options/masters-programme-in-visual-communication-design"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-fi-aalto-vcd"
+    }
+   },
+   {
+    "subjects": [
+     "新媒體藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "fi",
+    "id": "aalto-nm",
+    "region": "埃斯波",
+    "title": "新媒體",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿爾托大學 <i>Aalto University</i></span><span class=\"ap-qs\">QS 2027 第 126</span></p><p class=\"ap-en\">New Media MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>藝術加科技</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>埃斯波 Espoo</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">€20,000／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>2026/12/7–2027/1/5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人工智能、延展實境、互動媒體方向，近期就截止。</p>",
+    "more": "<h4>課程</h4><p>阿爾托大學，New Media MA。</p><h4>補充</h4><p>申請人按當年公布的評審標準排名。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.aalto.fi/en/study-options/new-media-master-of-arts-art-and-design\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aalto.fi/en/study-options/new-media-master-of-arts-art-and-design"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-fi-aalto-nm"
+    }
+   },
+   {
+    "subjects": [
+     "動畫"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "fi",
+    "id": "aalto-ani",
+    "region": "埃斯波",
+    "title": "動畫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿爾托大學 <i>Aalto University</i></span><span class=\"ap-qs\">QS 2027 第 126</span></p><p class=\"ap-en\">Animation MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>故事短片</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>埃斯波 Espoo</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">€20,000／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>2026/12/7–2027/1/5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可去夥伴大學交換一學期。</p>",
+    "more": "<h4>課程</h4><p>阿爾托大學，Animation MA。</p><h4>補充</h4><p>同校的策展與當代藝術碩士 2027 年不招生，下一次預計 2028 年。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.aalto.fi/en/study-options/animation-master-of-arts-art-and-design\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aalto.fi/en/study-options/animation-master-of-arts-art-and-design"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-fi-aalto-ani"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "no",
+    "id": "bergen-fa",
+    "region": "卑爾根",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">卑爾根大學 <i>University of Bergen</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">Fine Art Master</p><div class=\"ap-tags\"><span>2 年</span><span>不設分數線</span><span>要面試</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>卑爾根 Bergen</dd><dt>學制</dt><dd>全日制 2 年，8 月開學</dd><dt>學費</dt><dd class=\"ap-fee\">NOK 401,704／年（非歐盟，2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">官網列明無分數要求</dd><dt>語言</dt><dd class=\"ap-score\">英語、挪威語授課</dd><dt>材料</dt><dd>作品集，入圍後面試</dd><dt>截止</dt><dd>約 2 月初</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不看分數只看作品，但非歐盟學費在北歐屬於高的，學校沒有獎學金。</p>",
+    "more": "<h4>課程</h4><p>卑爾根大學，Fine Art Master。</p><h4>補充</h4><p>大學表明不提供獎學金；另須證明有足夠生活費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www4.uib.no/en/programmes/fine-art-masters\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www4.uib.no/en/programmes/fine-art-masters"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-no-bergen-fa"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "no",
+    "id": "bergen-de",
+    "region": "卑爾根",
+    "title": "設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">卑爾根大學 <i>University of Bergen</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">Design Master</p><div class=\"ap-tags\"><span>2 年</span><span>小班</span><span>工坊多</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>卑爾根 Bergen</dd><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">NOK 401,704／年（非歐盟，2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">設計相關學士</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集，入圍後面試</dd><dt>截止</dt><dd>2026/12/1–2027/2/1</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人數少，每人有自己的工作位，藝術設計校舍有 12 個工坊。</p>",
+    "more": "<h4>課程</h4><p>卑爾根大學，Design Master。</p><h4>補充</h4><p>材料上傳到學院發出的個人文件夾，不要傳到 Søknadsweb。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www4.uib.no/en/faculty-of-fine-art-music-and-design/studies-at-the-faculty-of-fine-art-music-and-design/admissions-masters-programme-in-design\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www4.uib.no/en/faculty-of-fine-art-music-and-design/studies-at-the-faculty-of-fine-art-music-and-design/admissions-masters-programme-in-design"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-no-bergen-de"
+    }
+   },
+   {
+    "subjects": [
+     "設計",
+     "插畫",
+     "動畫"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "cz",
+    "id": "umprum",
+    "region": "布拉格",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">布拉格工藝美術大學 <i>UMPRUM, Academy of Arts, Architecture and Design in Prague</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Visual Arts MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>遞材料審核</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布拉格 Prague</dd><dt>學制</dt><dd>2 年（建築方向 3 年）</dd><dt>學費</dt><dd class=\"ap-fee\">CZK 89,000／學期，約 €3,650</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士，看作品</dd><dt>語言</dt><dd class=\"ap-score\">英語授課；分數見官網</dd><dt>材料</dt><dd>作品集＋英文動機信＋履歷</dd><dt>截止</dt><dd>2/1 開放，3/31 截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>平面、字體、插畫、動畫、時裝、玻璃、陶瓷都有英語工作室，一年可報兩個。</p>",
+    "more": "<h4>課程</h4><p>布拉格工藝美術大學，Visual Arts MA。</p><h4>補充</h4><p>每份申請費 €50，每人每年最多報兩個工作室。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.umprum.cz/en/web/applicant/ma-program-in-english\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.umprum.cz/en/web/applicant/ma-program-in-english"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-cz-umprum"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "hu",
+    "id": "mome-de",
+    "region": "布達佩斯",
+    "title": "設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">莫霍利納吉藝術設計大學 <i>Moholy-Nagy University of Art and Design (MOME)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Design MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>智慧出行</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布達佩斯 Budapest</dd><dt>學制</dt><dd>4 個學期</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準（第三方列非歐盟 €5,000／學期，2026 年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士</dd><dt>語言</dt><dd class=\"ap-score\">不要求證書，建議 B2 以上，面試評核</dd><dt>材料</dt><dd>作品集，5/3–5/31 上傳</dd><dt>截止</dt><dd>2027/4/30</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可申請匈牙利政府獎學金，沒有雅思也能先報。</p>",
+    "more": "<h4>課程</h4><p>莫霍利納吉藝術設計大學，Design MA。</p><h4>補充</h4><p>自費申請期 2026-10-30 至 2027-04-30，面試約 6 月 28 日至 7 月 2 日。獎學金另走 Stipendium Hungaricum 系統。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://mome.hu/en/design-ma-in-english-application\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mome.hu/en/design-ma-in-english-application"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-hu-mome-de"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "hu",
+    "id": "mome-dm",
+    "region": "布達佩斯",
+    "title": "設計管理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">莫霍利納吉藝術設計大學 <i>Moholy-Nagy University of Art and Design (MOME)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Art and Design Management MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>學費較高</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布達佩斯 Budapest</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">€12,000／學期（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士，要有藝術設計經驗</dd><dt>語言</dt><dd class=\"ap-score\">不要求證書，建議 B2 以上</dd><dt>材料</dt><dd>作品集＋入學考核</dd><dt>截止</dt><dd>2027 年春季，日期見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非歐盟學費在中東歐屬於高的，先看能不能拿獎學金。</p>",
+    "more": "<h4>課程</h4><p>莫霍利納吉藝術設計大學，Art and Design Management MA。</p><h4>補充</h4><p>歐盟學生 €5,000／學期，非歐盟 €12,000／學期。報名費 €50，不退。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://mome.hu/en/art-and-design-management-ma-in-english-application\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mome.hu/en/art-and-design-management-ma-in-english-application"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-hu-mome-dm"
+    }
+   },
+   {
+    "subjects": [
+     "當代藝術"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ee",
+    "id": "eka-ca",
+    "region": "塔林",
+    "title": "當代藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛沙尼亞藝術學院 <i>Estonian Academy of Arts (EKA)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Contemporary Art MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>三千歐元</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>塔林 Tallinn</dd><dt>學制</dt><dd>2 年，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">€3,000／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 5.5（第三方）</dd><dt>材料</dt><dd>作品集＋碩士創作計畫</dd><dt>截止</dt><dd>2027/2/1–3/1，3/17 面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英語授課、一年三千歐元，歐洲預算型首選之一。</p>",
+    "more": "<h4>課程</h4><p>愛沙尼亞藝術學院，Contemporary Art MA。</p><h4>補充</h4><p>申請費 €100，英語證明須在 3 月 1 日前一併交齊。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.artun.ee/en/curricula/contemporary-art/admission/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.artun.ee/en/curricula/contemporary-art/admission/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-ee-eka-ca"
+    }
+   },
+   {
+    "subjects": [
+     "設計"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ee",
+    "id": "eka-gd",
+    "region": "塔林",
+    "title": "平面設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛沙尼亞藝術學院 <i>Estonian Academy of Arts (EKA)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Graphic Design MA</p><div class=\"ap-tags\"><span>2 年</span><span>英語授課</span><span>三千歐元</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>塔林 Tallinn</dd><dt>學制</dt><dd>2 年，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">€3,000／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 5.5（第三方）</dd><dt>材料</dt><dd>作品集＋動機信</dd><dt>截止</dt><dd>2027/3/1</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做獨立平面設計師又怕學費貴，可以重點看。</p>",
+    "more": "<h4>課程</h4><p>愛沙尼亞藝術學院，Graphic Design MA。</p><h4>補充</h4><p>申請期每年 2 月 1 日至 3 月初。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.artun.ee/en/admissions/masters/admission-fee/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.artun.ee/en/admissions/masters/admission-fee/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-ee-eka-gd"
+    }
+   },
+   {
+    "subjects": [
+     "動畫"
+    ],
+    "directions": [],
+    "tab": "eu",
+    "country": "ee",
+    "id": "eka-ani",
+    "region": "塔林",
+    "title": "動畫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛沙尼亞藝術學院 <i>Estonian Academy of Arts (EKA)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Animation MA</p><div class=\"ap-tags\"><span>英語授課</span><span>學費低</span><span>作者動畫</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>塔林 Tallinn</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">€3,800／年（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 5.5（第三方）</dd><dt>材料</dt><dd>作品集＋動機信</dd><dt>截止</dt><dd>約 2027 年 3 月初</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>互動設計碩士也在同校，非歐盟 €4,200／年。</p>",
+    "more": "<h4>課程</h4><p>愛沙尼亞藝術學院，Animation MA。</p><h4>補充</h4><p>學費取自校方收費頁。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.artun.ee/en/admissions/masters/admission-fee/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.artun.ee/en/admissions/masters/admission-fee/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-ee-eka-ani"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術",
+     "攝影",
+     "設計"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "yale",
+    "region": "紐黑文",
+    "title": "繪畫雕塑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">耶魯大學 <i>Yale University</i></span><span class=\"ap-qs\">QS 2027 第 16</span></p><p class=\"ap-en\">Painting/Printmaking · Sculpture · Photography · Graphic Design MFA</p><div class=\"ap-tags\"><span>2 年</span><span>只辦 MFA</span><span>名額極少</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐黑文 New Haven｜康涅狄格州 Connecticut</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">US$50,198／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，看作品</dd><dt>語言</dt><dd class=\"ap-score\">托福、雅思或多鄰國；有競爭力者多在雅思 7 以上</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>約 1 月上旬（上屆 1/7）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>美國頂尖的研究生藝術學院；連住宿、材料一年接近八萬美元。</p>",
+    "more": "<h4>課程</h4><p>耶魯大學，Painting/Printmaking · Sculpture · Photography · Graphic Design MFA。</p><h4>補充</h4><p>學院估算另需住宿伙食 US$18,200、材料 US$5,950、醫療保險 US$3,764。1 月 7 日為上屆日期，新一屆以官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.art.yale.edu/about/resources/financial-aid/tuition-fees-general-expenses\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.art.yale.edu/about/resources/financial-aid/tuition-fees-general-expenses"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-yale"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "columbia",
+    "region": "紐約",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哥倫比亞大學 <i>Columbia University</i></span><span class=\"ap-qs\">QS 2027 第 43</span></p><p class=\"ap-en\">Visual Arts MFA</p><div class=\"ap-tags\"><span>2 年</span><span>每年 27 人</span><span>不限本科</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐約 New York｜紐約州 New York</dd><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士，不必是藝術專業</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集，按媒材分組申請</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每年約一千多人搶 27 個位子；每人有 24 小時私人工作室。</p>",
+    "more": "<h4>課程</h4><p>哥倫比亞大學，Visual Arts MFA。</p><h4>補充</h4><p>分繪畫、版畫、雕塑與擴展實踐、動態影像、攝影等組。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://arts.columbia.edu/visual-arts/faq\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://arts.columbia.edu/visual-arts/faq"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-columbia"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術",
+     "插畫"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "risd",
+    "region": "普羅維登斯",
+    "title": "繪畫插畫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">羅德島設計學院 <i>Rhode Island School of Design (RISD)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Painting MFA · Illustration MFA</p><div class=\"ap-tags\"><span>設計名校</span><span>私人工作室</span><span>1/5 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>普羅維登斯 Providence｜羅德島州 Rhode Island</dd><dt>學制</dt><dd>繪畫 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 US$66,460／年（2026/27，第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 93</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>1/5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>繪畫、雕塑、版畫、攝影、插畫都有碩士，國際生與本地生同價。</p>",
+    "more": "<h4>課程</h4><p>羅德島設計學院，Painting MFA · Illustration MFA。</p><h4>補充</h4><p>語言分數同時見於插畫碩士申請頁。學費為第三方資料，以官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://risd.edu/academics/painting/graduate\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://risd.edu/academics/painting/graduate"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-risd"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "saic",
+    "region": "芝加哥",
+    "title": "工作室藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">芝加哥藝術學院 <i>School of the Art Institute of Chicago (SAIC)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Studio MFA</p><div class=\"ap-tags\"><span>2 年</span><span>跨系找導師</span><span>近美術館</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>芝加哥 Chicago｜伊利諾伊州 Illinois</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">US$61,980／年（2026/27，30 學分）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不鎖定媒材，可跨部門找導師；另收科技費和醫療保險。</p>",
+    "more": "<h4>課程</h4><p>芝加哥藝術學院，Studio MFA。</p><h4>補充</h4><p>2026/27 另有科技費 US$1,000／年、醫療保險 US$3,940／年。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.saic.edu/cost-financial-aid/graduate/cost-fees\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.saic.edu/cost-financial-aid/graduate/cost-fees"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-saic"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "ucla",
+    "region": "洛杉磯",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">加州大學洛杉磯分校 <i>University of California, Los Angeles (UCLA)</i></span><span class=\"ap-qs\">QS 2027 第 49</span></p><p class=\"ap-en\">Art MFA</p><div class=\"ap-tags\"><span>公立名校</span><span>洛杉磯藝圈</span><span>附加學費</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>洛杉磯 Los Angeles｜加州 California</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準，另收專業學位附加費</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公立大學裏最強的 MFA 之一，國際生按非加州居民收費。</p>",
+    "more": "<h4>課程</h4><p>加州大學洛杉磯分校，Art MFA。</p><h4>補充</h4><p>一般學費之外，另收非居民附加學費及專業學位附加學費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.registrar.ucla.edu/Fees-Residence/Fee-Descriptions\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.registrar.ucla.edu/Fees-Residence/Fee-Descriptions"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-ucla"
+    }
+   },
+   {
+    "subjects": [
+     "當代藝術"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "calarts",
+    "region": "聖克拉里塔",
+    "title": "當代藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">加州藝術學院 <i>California Institute of the Arts (CalArts)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Art MFA</p><div class=\"ap-tags\"><span>2 年</span><span>實驗派</span><span>要有車</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>聖克拉里塔 Santa Clarita｜加州 California</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 US$62,954／年（2026/27 本科標準，碩士以官網為準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>上屆 12/1 優先、1/5 正式</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>迪士尼創辦，觀念藝術和跨媒材強。</p>",
+    "more": "<h4>課程</h4><p>加州藝術學院，Art MFA。</p><h4>補充</h4><p>過往年度研究生與本科採同一學費標準。1 月 5 日為上屆日期。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://calarts.edu/admissions/apply/type-of-student\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://calarts.edu/admissions/apply/type-of-student"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-calarts"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "pratt",
+    "region": "紐約",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">普瑞特藝術學院 <i>Pratt Institute</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Arts MFA</p><div class=\"ap-tags\"><span>2 年</span><span>60 學分</span><span>紐約布魯克林</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐約布魯克林 Brooklyn, New York</dd><dt>學制</dt><dd>4 個學期，60 學分</dd><dt>學費</dt><dd class=\"ap-fee\">US$2,310／學分（2026/27），全程約 US$138,600</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79</dd><dt>材料</dt><dd>作品集（SlideRoom 上傳）</dd><dt>截止</dt><dd>約 1/5（以當年官網為準）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>繪畫、雕塑、版畫、陶瓷設備齊；按學分收費，可以先算好總價。</p>",
+    "more": "<h4>課程</h4><p>普瑞特藝術學院，Fine Arts MFA。</p><h4>補充</h4><p>全程學費按 60 學分 × US$2,310 計，未含雜費與工坊費，次年可能調整。只有秋季入學。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://pratt.edu/resources/graduate-departmental-requirements-fine-arts-m-f-a-fall-only-brooklyn-campus\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://pratt.edu/resources/graduate-departmental-requirements-fine-arts-m-f-a-fall-only-brooklyn-campus"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-pratt"
+    }
+   },
+   {
+    "subjects": [
+     "設計",
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "parsons",
+    "region": "紐約",
+    "title": "設計科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">帕森斯設計學院 <i>Parsons School of Design, The New School</i></span><span class=\"ap-qs\">設計專門院校</span></p><p class=\"ap-en\">Design and Technology MFA · Fine Arts MFA 等</p><div class=\"ap-tags\"><span>方向最多</span><span>紐約市中心</span><span>時裝互動</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐約 New York｜紐約州 New York</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">US$29,730／學期（2024/25，新學年以官網為準）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>設計科技、時裝、室內、燈光、工業設計、攝影、純藝都有研究生課程。</p>",
+    "more": "<h4>課程</h4><p>帕森斯設計學院，Design and Technology MFA · Fine Arts MFA 等。</p><h4>補充</h4><p>學費取自 2024/25 目錄的一般研究生全日制標準（12–19 學分）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://www.newschool.edu/parsons/tuition-fees\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.newschool.edu/parsons/tuition-fees"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-parsons"
+    }
+   },
+   {
+    "subjects": [
+     "插畫"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "sva",
+    "region": "紐約",
+    "title": "插畫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">紐約視覺藝術學院 <i>School of Visual Arts (SVA)</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Illustration as Visual Essay MFA</p><div class=\"ap-tags\"><span>1984 年創辦</span><span>敘事插畫</span><span>業界多</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>紐約 New York｜紐約州 New York</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士或同等學歷</dd><dt>語言</dt><dd class=\"ap-score\">托福 100（第三方）</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>1/15（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專收畫人物、講故事的插畫師，校友多出繪本和替報刊供稿。</p>",
+    "more": "<h4>課程</h4><p>紐約視覺藝術學院，Illustration as Visual Essay MFA。</p><h4>補充</h4><p>成績單由海外院校發出時，須先做學歷評估，最多約六週，要預留時間。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://sva.edu/academics/graduate/mfa-illustration-as-visual-essay/apply\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sva.edu/academics/graduate/mfa-illustration-as-visual-essay/apply"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-sva"
+    }
+   },
+   {
+    "subjects": [
+     "插畫"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "us",
+    "id": "washu",
+    "region": "聖路易斯",
+    "title": "插畫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">聖路易斯華盛頓大學 <i>Washington University in St. Louis</i></span><span class=\"ap-qs\">QS 2027 第 162</span></p><p class=\"ap-en\">Illustration &amp; Visual Culture MFA</p><div class=\"ap-tags\"><span>學費減半</span><span>綜合名校</span><span>1/10 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>聖路易斯 St. Louis｜密蘇里州 Missouri</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">2027 年秋起全體新生學費減半，金額以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士</dd><dt>語言</dt><dd class=\"ap-score\">須交英語成績，分數見官網</dd><dt>材料</dt><dd>作品集＋陳述</dd><dt>截止</dt><dd>2027/1/10</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2027 年秋季入學的人學校都包一半學費，美國插畫碩士裏很划算。</p>",
+    "more": "<h4>課程</h4><p>聖路易斯華盛頓大學，Illustration &amp; Visual Culture MFA。</p><h4>補充</h4><p>2026 年 12 月 15 日起申請費 US$40；3 月 1 日放榜。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://samfoxschool.washu.edu/admissions/graduate/mfa-ivc\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://samfoxschool.washu.edu/admissions/graduate/mfa-ivc"
+    },
+    "secondary": {
+     "label": "代辦 £115",
+     "href": "https://buy.stripe.com/cNi3cvdIO9Ny1BH7ys2cg0o?client_reference_id=art-us-washu"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術",
+     "設計"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "ca",
+    "id": "ecuad",
+    "region": "溫哥華",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">艾蜜莉卡藝術設計大學 <i>Emily Carr University of Art + Design</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Arts MFA</p><div class=\"ap-tags\"><span>2 年</span><span>只有秋季</span><span>可讀設計碩士</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>溫哥華 Vancouver｜不列顛哥倫比亞省 British Columbia</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">全程約 CA$46,810（2025 入學屆國際生）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">藝術設計類學士；其他專業另審</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7；托福 90（第三方）</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩年總學費比美國一年還低；同校另有設計碩士 MDes。</p>",
+    "more": "<h4>課程</h4><p>艾蜜莉卡藝術設計大學，Fine Arts MFA。</p><h4>補充</h4><p>國際生學費每年可上調最多 6%。每學年只能報一個課程。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://ecuad.ca/tuition-fees-graduate/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ecuad.ca/tuition-fees-graduate/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E8%89%BE%E8%9C%9C%E8%8E%89%E5%8D%A1%E8%97%9D%E8%A1%93%E8%A8%AD%E8%A8%88%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "當代藝術",
+     "設計"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "ca",
+    "id": "ocad",
+    "region": "多倫多",
+    "title": "跨界創作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">安大略藝術設計大學 <i>OCAD University</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Interdisciplinary Art, Media and Design MFA / MDes / MA</p><div class=\"ap-tags\"><span>三種學位</span><span>跨學科</span><span>市中心</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>多倫多 Toronto｜安大略省 Ontario</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">CA$12,809／學期（國際生，2026 夏季）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士，兩封推薦信</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7（單項不低於 7）</dd><dt>材料</dt><dd>作品集＋推薦信問答</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>加拿大最大的藝術設計大學；雅思四項都要 7，英文要先備好。</p>",
+    "more": "<h4>課程</h4><p>安大略藝術設計大學，Interdisciplinary Art, Media and Design MFA / MDes / MA。</p><h4>補充</h4><p>同校數碼未來碩士 2026/27 國際生每學期 CA$13,807。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://gradadmissions.ocadu.ca/node/5\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gradadmissions.ocadu.ca/node/5"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%AE%89%E5%A4%A7%E7%95%A5%E8%97%9D%E8%A1%93%E8%A8%AD%E8%A8%88%E5%A4%A7%E5%AD%B8%E8%B7%A8%E7%95%8C%E5%89%B5%E4%BD%9C"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術",
+     "設計"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "ca",
+    "id": "nscad",
+    "region": "哈利法克斯",
+    "title": "藝術工藝",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新斯科舍藝術設計大學 <i>NSCAD University</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Arts MFA / Design MDes</p><div class=\"ap-tags\"><span>學費較低</span><span>工藝強</span><span>1/15 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>哈利法克斯 Halifax｜新斯科舍省 Nova Scotia</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">CA$24,297.88／年（國際生，2025/26）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士；純藝宜修過藝術史</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7（單項 6.0）；托福 94（第三方）</dd><dt>材料</dt><dd>作品集＋500 字陳述</dd><dt>截止</dt><dd>1/15</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>1 月 15 日前申請自動參加入學獎學金評選。</p>",
+    "more": "<h4>課程</h4><p>新斯科舍藝術設計大學，Fine Arts MFA / Design MDes。</p><h4>補充</h4><p>學費按每學年 30 學分計，不含雜費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://nscad.ca/?p=32784\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nscad.ca/?p=32784"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%96%B0%E6%96%AF%E7%A7%91%E8%88%8D%E8%97%9D%E8%A1%93%E8%A8%AD%E8%A8%88%E5%A4%A7%E5%AD%B8%E8%97%9D%E8%A1%93%E5%B7%A5%E8%97%9D"
+    }
+   },
+   {
+    "subjects": [
+     "視覺藝術",
+     "設計"
+    ],
+    "directions": [],
+    "tab": "am",
+    "country": "mx",
+    "id": "unam",
+    "region": "墨西哥城",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">墨西哥國立自治大學 <i>Universidad Nacional Autónoma de México (UNAM)</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">Maestría en Artes Visuales</p><div class=\"ap-tags\"><span>4 個學期</span><span>西語授課</span><span>壁畫傳統</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>墨西哥城 Mexico City</dd><dt>學制</dt><dd>4 個學期</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士，具視覺藝術基礎</dd><dt>語言</dt><dd class=\"ap-score\">西班牙語授課；要求見招生簡章</dd><dt>材料</dt><dd>作品與研究計畫，見招生簡章</dd><dt>截止</dt><dd>每年一次，8 月開學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>攝影、城市藝術、數碼藝術等方向；另有設計與視覺傳達碩士。</p>",
+    "more": "<h4>課程</h4><p>墨西哥國立自治大學，Maestría en Artes Visuales。</p><h4>補充</h4><p>拉美最知名的公立大學之一，要能用西語上課和寫論文。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-23。</p><ul><li><a href=\"https://posgrado.unam.mx/artesydiseno/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://posgrado.unam.mx/artesydiseno/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-mx-unam"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "tab": "as",
     "id": "cuhk-mfa",
     "region": "香港",
     "title": "中大美碩",
@@ -397,13 +1679,14 @@
     "secondary": {
      "label": "代辦 £50",
      "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-cuhk-mfa"
-    }
+    },
+    "country": "hk"
    },
    {
     "subjects": [
      "視覺藝術"
     ],
-    "tab": "hk",
+    "tab": "as",
     "id": "hkbu-mava",
     "region": "香港",
     "title": "浸大視藝",
@@ -417,13 +1700,14 @@
     "secondary": {
      "label": "代辦 £50",
      "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-hkbu-mava"
-    }
+    },
+    "country": "hk"
    },
    {
     "subjects": [
      "設計"
     ],
-    "tab": "hk",
+    "tab": "as",
     "id": "polyu-mdes",
     "region": "香港",
     "title": "理大設計",
@@ -437,13 +1721,14 @@
     "secondary": {
      "label": "代辦 £50",
      "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-polyu-mdes"
-    }
+    },
+    "country": "hk"
    },
    {
     "subjects": [
      "新媒體藝術"
     ],
-    "tab": "hk",
+    "tab": "as",
     "id": "cityu-mfa",
     "region": "香港",
     "title": "城大媒體",
@@ -457,13 +1742,14 @@
     "secondary": {
      "label": "代辦 £50",
      "href": "https://buy.stripe.com/eVq5kD0W2f7Sdkp7ys2cg0e?client_reference_id=hk-cityu-mfa"
-    }
+    },
+    "country": "hk"
    },
    {
     "subjects": [
      "美術"
     ],
-    "tab": "mo",
+    "tab": "as",
     "id": "um-mfa",
     "region": "澳門",
     "title": "澳大藝碩",
@@ -478,14 +1764,15 @@
     "secondary": {
      "label": "代辦 £50",
      "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=mo-um-mfa"
-    }
+    },
+    "country": "mo"
    },
    {
     "subjects": [
      "美術",
      "設計"
     ],
-    "tab": "mo",
+    "tab": "as",
     "id": "must-mfa",
     "region": "澳門",
     "title": "澳科美碩",
@@ -499,123 +1786,561 @@
     "secondary": {
      "label": "代辦 £50",
      "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=mo-must-mfa"
+    },
+    "country": "mo"
+   },
+   {
+    "subjects": [
+     "當代藝術"
+    ],
+    "directions": [],
+    "tab": "as",
+    "country": "jp",
+    "id": "geidai",
+    "region": "東京",
+    "title": "國際藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">東京藝術大學 <i>Tokyo University of the Arts</i></span><span class=\"ap-qs\">日本唯一國立藝大</span></p><p class=\"ap-en\">Global Art Practice 修士</p><div class=\"ap-tags\"><span>2 年</span><span>留學生考試</span><span>常出國</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京 Tokyo</dd><dt>學制</dt><dd>2 年，4 月開學</dd><dt>學費</dt><dd class=\"ap-fee\">約 ¥642,960／年＋入學金 ¥338,400（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見募集要項</dd><dt>語言</dt><dd class=\"ap-score\">按募集要項；其他專攻多為日語</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見募集要項</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有專門的外國留學生入試，與海外藝術大學合辦課程。</p>",
+    "more": "<h4>課程</h4><p>東京藝術大學，Global Art Practice 修士。</p><h4>補充</h4><p>沒有日本在留資格者須辦理，約需三個月。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://admissions.geidai.ac.jp/en/wp-content/uploads/2025/06/2026finearts_gap_period1_jp.pdf\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.geidai.ac.jp/en/wp-content/uploads/2025/06/2026finearts_gap_period1_jp.pdf"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-jp-geidai"
     }
    },
    {
     "subjects": [
+     "純藝術",
      "設計"
     ],
     "directions": [],
-    "tab": "de",
-    "id": "anhalt-integrated-design",
-    "region": "德紹",
-    "title": "安哈爾特設計",
+    "tab": "as",
+    "country": "jp",
+    "id": "tama",
+    "region": "東京",
+    "title": "美術設計",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">安哈爾特應用科技大學 <i>Hochschule Anhalt</i></span></p><p class=\"ap-en\">Integrated Design MA</p><div class=\"ap-tags\"><span>英語授課</span><span>冬夏兩季入學</span><span>鄰近包豪斯</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>德紹 Dessau</dd><dt>學制</dt><dd>4 學期，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">€800／學期，另學期費 €322.80</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；相關本科 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0；托福對照見官網</dd><dt>材料</dt><dd>作品集＋畢業後 12 個月相關工作經驗</dd><dt>截止</dt><dd>冬季 12/15–4/30；夏季 7/15–10/31（uni-assist）</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>校區緊鄰德紹包豪斯，整合視覺傳達、產品設計與時基媒體。</p>",
-    "more": "<p>國際申請經uni-assist，冬季入學官網列12月15日至4月30日；夏季7月15日至10月31日。四學期學費按現行標準為€3,200，另計學期費及生活費。費用與日期以當期公告為準。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多摩美術大學 <i>Tama Art University</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Art and Design 修士</p><div class=\"ap-tags\"><span>2 年</span><span>日語授課</span><span>專業齊全</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>東京 Tokyo</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">¥1,237,000／年＋入學金 ¥200,000</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見募集要項</dd><dt>語言</dt><dd class=\"ap-score\">日語授課；沒有留學生專門考試</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見募集要項</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>繪畫、雕刻、陶瓷玻璃金屬、設計都有，要和日本學生一起考。</p>",
+    "more": "<h4>課程</h4><p>多摩美術大學，Art and Design 修士。</p><h4>補充</h4><p>學費分兩期繳。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.tamabi.ac.jp/en/admissions/fees/graduate-programs/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
     "primary": {
      "label": "官方說明",
-     "href": "https://www.hs-anhalt.de/en/degree-programs/mid.html"
+     "href": "https://www.tamabi.ac.jp/en/admissions/fees/graduate-programs/"
     },
     "secondary": {
      "label": "代辦 £50",
-     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=de-anhalt-integrated-design"
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-jp-tama"
     }
    },
    {
     "subjects": [
+     "純藝術",
      "設計"
     ],
     "directions": [],
-    "tab": "de",
-    "id": "kisd-idr",
-    "region": "科隆",
-    "title": "科隆設計研究",
+    "tab": "as",
+    "country": "kr",
+    "id": "snu",
+    "region": "首爾",
+    "title": "美術",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科隆應用科技大學・科隆國際設計學院 <i>TH Köln · Köln International School of Design (KISD)</i></span></p><p class=\"ap-en\">Integrated Design Research MA</p><div class=\"ap-tags\"><span>英語授課</span><span>不另收學費</span><span>跨領域</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>科隆 Köln</dd><dt>學費</dt><dd class=\"ap-fee\">不分國籍，每學期約 €300（含區域交通票）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；設計或相關學士，至少 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">托福網考 72（舊制）；亦收雅思，官網未列雅思分數</dd><dt>材料</dt><dd>作品集＋動機信＋推薦信</dd><dt>截止</dt><dd>uni-assist 2027 年 2 月中重開；確切日期以官網為準</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>分材料系統、社會創新、城市資源、視覺文化四個主題群，以研究帶動設計。</p>",
-    "more": "<h4>費用</h4><p>官網列每學期約 €300，歐盟與非歐盟學生相同；另建議預算食宿等每月 €1,000–1,200。</p><h4>入學</h4><p>須有設計或相關學士學位。非設計本科可以申請，但要在動機信和作品集說清楚轉向理由。另有能力評核。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p><ul><li><a href=\"https://kisd.de/en/application/ma-integrated-design/application-process/\" target=\"_blank\" rel=\"noopener\">KISD：申請流程</a></li><li><a href=\"https://kisd.de/en/application/ma-integrated-design/application-master/\" target=\"_blank\" rel=\"noopener\">KISD：碩士常見問題</a></li></ul>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">首爾大學 <i>Seoul National University</i></span><span class=\"ap-qs\">QS 2027 第 38</span></p><p class=\"ap-en\">College of Fine Arts 碩士</p><div class=\"ap-tags\"><span>國立第一</span><span>韓語為主</span><span>春秋兩季</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>首爾 Seoul</dd><dt>學制</dt><dd>見招生簡章</dd><dt>學費</dt><dd class=\"ap-fee\">以招生簡章為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見招生簡章</dd><dt>語言</dt><dd class=\"ap-score\">韓語授課為主</dd><dt>材料</dt><dd>作品集或面試</dd><dt>截止</dt><dd>春、秋兩季，日期見簡章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>西洋畫、東洋畫、雕塑、設計，國立學費不高，但基本用韓語上課。</p>",
+    "more": "<h4>課程</h4><p>首爾大學，College of Fine Arts 碩士。</p><h4>補充</h4><p>美術學院申請人另按學院通知交作品集或面試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://en.snu.ac.kr/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
     "primary": {
      "label": "官方說明",
-     "href": "https://kisd.de/en/application/ma-integrated-design/application-process/"
+     "href": "https://en.snu.ac.kr/"
     },
     "secondary": {
      "label": "代辦 £50",
-     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=de-kisd-idr"
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-kr-snu"
     }
    },
    {
     "subjects": [
-     "設計"
+     "純藝術"
     ],
     "directions": [],
-    "tab": "de",
-    "id": "fhp-design",
-    "region": "波茨坦",
-    "title": "波茨坦設計",
+    "tab": "as",
+    "country": "kr",
+    "id": "hongik",
+    "region": "首爾",
+    "title": "繪畫版畫",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">波茨坦應用科技大學 <i>Fachhochschule Potsdam (FHP)</i></span></p><p class=\"ap-en\">Design MA</p><div class=\"ap-tags\"><span>英語或德語</span><span>免學費</span><span>鄰近柏林</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>波茨坦 Potsdam</dd><dt>學制</dt><dd>4 學期 120 ECTS；240 ECTS 本科可讀 2 學期（德語）</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €380</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；本科學位，4 學期制至少 180 ECTS</dd><dt>語言</dt><dd class=\"ap-score\">英語組最低 B2，語言證明細則見官網</dd><dt>材料</dt><dd>須先通過能力測試</dd><dt>截止</dt><dd>能力測試報名 2027/1/1–4/1；入學申請 5/15–7/15</dd></dl></div><p class=\"ap-hl\"><b>專業學術地位：</b>英語組「後數位設計」研究介面、演算法與數據，並可與台北科技大學修雙學位。</p>",
-    "more": "<h4>費用</h4><p>不收學費，每學期繳學期費，按學年調整。住宿、保險和生活費另計。</p><h4>方向</h4><p>英語組 Postdigital Design；德語組 Design as Narrative Practice。先通過能力測試，再遞交入學申請。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p><ul><li><a href=\"https://www.fh-potsdam.de/en/study-further-education/degree-programmes/design-ma\" target=\"_blank\" rel=\"noopener\">FH Potsdam：Design MA</a></li><li><a href=\"https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11088/\" target=\"_blank\" rel=\"noopener\">DAAD：課程與費用</a></li></ul>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">弘益大學 <i>Hongik University</i></span><span class=\"ap-qs\">美術名校</span></p><p class=\"ap-en\">Graduate School of Fine Arts 碩士</p><div class=\"ap-tags\"><span>韓國美術強</span><span>韓語為主</span><span>弘大商圈</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>首爾 Seoul</dd><dt>學制</dt><dd>見招生簡章</dd><dt>學費</dt><dd class=\"ap-fee\">約 ₩1,160–1,570 萬／年（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見招生簡章</dd><dt>語言</dt><dd class=\"ap-score\">韓語授課為主</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見招生簡章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓國最有名的美術大學，學費比首爾大學高，韓語要過關。</p>",
+    "more": "<h4>課程</h4><p>弘益大學，Graduate School of Fine Arts 碩士。</p><h4>補充</h4><p>繪畫、版畫、雕塑等方向。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.hongik.ac.kr/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
     "primary": {
      "label": "官方說明",
-     "href": "https://www.fh-potsdam.de/en/study-further-education/degree-programmes/design-ma"
+     "href": "https://www.hongik.ac.kr/"
     },
     "secondary": {
      "label": "代辦 £50",
-     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=de-fhp-design"
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-kr-hongik"
     }
    },
    {
     "subjects": [
-     "設計"
+     "純藝術"
     ],
     "directions": [],
-    "tab": "it",
-    "id": "polimi-design",
-    "region": "米蘭",
-    "title": "米蘭理工設計",
+    "tab": "as",
+    "country": "sg",
+    "id": "lasalle",
+    "region": "新加坡",
+    "title": "純藝術",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">米蘭理工大學 <i>Politecnico di Milano</i></span></p><p class=\"ap-en\">School of Design · Laurea Magistrale (MSc)</p><div class=\"ap-tags\"><span>英語授課可選</span><span>公立</span><span>2027/1/28 截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>米蘭 Milano</dd><dt>學制</dt><dd>2 年，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">非歐盟海外學生按最高檔，約 €3,900／年（2026/27）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；須有相關本科學位</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 78（2026/1/21 前舊制）</dd><dt>材料</dt><dd>作品集；非設計背景可用論文摘要或實習報告代替</dd><dt>截止</dt><dd>2026/10/1–2027/1/28，只收 9 月入學</dd></dl></div><p class=\"ap-hl\"><b>課程特點：</b>設計學院設七個碩士課程，涵蓋產品、傳達、室內及時裝系統等方向；各組授課語言不同，選組時要看清。</p>",
-    "more": "<h4>費用</h4><p>2026/27 學年首期 €880.04，第二期最高 €3,003；官網另列年度上限 €3,943.04。持外國本科學歷的非歐盟學生，除非獲獎學金，按最高額繳費，提交家庭收入證明也不能減。申請費 €150。</p><h4>入學</h4><p>2027/28 學年建築與設計類只收 9 月入學，普通申請截至 2027 年 1 月 28 日。3 月的加開批次只限歐洲經濟區等申請人。英語證明不影響學術評審，但錄取信、簽證和註冊必須有。</p><ul><li><a href=\"https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes\" target=\"_blank\" rel=\"noopener\">米蘭理工：學費</a></li><li><a href=\"https://www.polimi.it/en/students/language-requirements/students-of-laurea-magistrale-study-programmes\" target=\"_blank\" rel=\"noopener\">米蘭理工：語言要求</a></li></ul><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拉薩爾藝術學院 <i>LASALLE College of the Arts</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">Fine Arts MA</p><div class=\"ap-tags\"><span>1 年</span><span>英語授課</span><span>內外同價</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>新加坡 Singapore</dd><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">S$31,500（全程，2026/8 入學，含稅）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">英語授課；分數見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年讀完，國際生與本地生同價，離家近。</p>",
+    "more": "<h4>課程</h4><p>拉薩爾藝術學院，Fine Arts MA。</p><h4>補充</h4><p>每學期 S$10,500；國際申請費 S$120。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.lasalle.edu.sg/admissions/postgraduate-admissions/fees\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
     "primary": {
      "label": "官方說明",
-     "href": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines"
+     "href": "https://www.lasalle.edu.sg/admissions/postgraduate-admissions/fees"
     },
     "secondary": {
      "label": "代辦 £50",
-     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=it-polimi-design"
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-sg-lasalle"
     }
    },
    {
     "subjects": [
-     "設計"
+     "美術"
     ],
     "directions": [],
-    "tab": "it",
-    "id": "unibz-ccp",
-    "region": "博爾扎諾",
-    "title": "博爾扎諾創作",
+    "tab": "as",
+    "country": "tw",
+    "id": "ntnu",
+    "region": "台北",
+    "title": "美術",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">博爾扎諾自由大學 <i>Free University of Bozen-Bolzano</i></span></p><p class=\"ap-en\">Critical Creative Practices · Master</p><div class=\"ap-tags\"><span>英語授課</span><span>學費低</span><span>非歐盟 8 名</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>博爾扎諾 Bolzano</dd><dt>學制</dt><dd>2 年，120 ECTS</dd><dt>學費</dt><dd class=\"ap-fee\">約 €1,200／年</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線；本科至少 180 ECTS，其他專業須有 12 個相關學分</dd><dt>語言</dt><dd class=\"ap-score\">英語 B2；雅思對照分數見官網</dd><dt>材料</dt><dd>英文作品集＋簡歷＋研究計畫，入圍後線上面試</dd><dt>截止</dt><dd>2027/3/1–4/28（海外非歐盟只有一輪）</dd></dl></div><p class=\"ap-hl\"><b>課程特點：</b>把藝術、設計與科技放在一起做社會議題，適合想做研究型創作的人；海外非歐盟名額只有 8 個。</p>",
-    "more": "<h4>費用</h4><p>課程概覽寫約每年 €1,200，分兩期各 €600。申請費 €50。</p><h4>評審</h4><p>第一階段作品集、簡歷、研究計畫各 20 分，60 分中至少 30 分才進面試；面試約 15 分鐘、40 分。總分至少 60 分。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-22。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣師範大學 <i>National Taiwan Normal University</i></span><span class=\"ap-qs\">QS 2027 第 423</span></p><p class=\"ap-en\">美術學系碩士班</p><div class=\"ap-tags\"><span>中文授課</span><span>學費便宜</span><span>水墨油畫</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>台北 Taipei</dd><dt>學制</dt><dd>見招生簡章</dd><dt>學費</dt><dd class=\"ap-fee\">約 NT$50,726–55,146／學期（外籍生，113 學年）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見招生簡章</dd><dt>語言</dt><dd class=\"ap-score\">中文授課</dd><dt>材料</dt><dd>作品，見招生簡章</dd><dt>截止</dt><dd>見招生簡章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>水墨、油畫、藝術教育都強；外籍、僑生、陸生招生管道不同，先問清身分。</p>",
+    "more": "<h4>課程</h4><p>國立臺灣師範大學，美術學系碩士班。</p><h4>補充</h4><p>第五學期起只繳學雜費基數。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.aa.ntnu.edu.tw/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
     "primary": {
      "label": "官方說明",
-     "href": "https://www.unibz.it/assets/CoursesPDF/master-in-critical-creative-practices_brochure_en_GB.pdf?v=20"
+     "href": "https://www.aa.ntnu.edu.tw/"
     },
     "secondary": {
      "label": "代辦 £50",
-     "href": "https://buy.stripe.com/cNifZh7kqf7S4NT2e82cg0i?client_reference_id=it-unibz-ccp"
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-tw-ntnu"
+    }
+   },
+   {
+    "subjects": [
+     "美術"
+    ],
+    "directions": [],
+    "tab": "as",
+    "country": "tw",
+    "id": "tnua",
+    "region": "台北",
+    "title": "當代美術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺北藝術大學 <i>Taipei National University of the Arts</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">美術學系碩士班</p><div class=\"ap-tags\"><span>中文授課</span><span>當代強</span><span>校內美術館</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>台北 Taipei</dd><dt>學制</dt><dd>見招生簡章</dd><dt>學費</dt><dd class=\"ap-fee\">以招生簡章為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">認可學士</dd><dt>語言</dt><dd class=\"ap-score\">中文授課</dd><dt>材料</dt><dd>作品，見招生簡章</dd><dt>截止</dt><dd>見招生簡章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣當代藝術重鎮，另有藝術跨域研究所。</p>",
+    "more": "<h4>課程</h4><p>國立臺北藝術大學，美術學系碩士班。</p><h4>補充</h4><p>外國學生另有申請入學管道。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.tnua.edu.tw/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tnua.edu.tw/"
+    },
+    "secondary": {
+     "label": "代辦 £50",
+     "href": "https://buy.stripe.com/28E6oHcEK1h2a8dg4Y2cg0k?client_reference_id=art-tw-tnua"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "au",
+    "id": "unimelb",
+    "region": "墨爾本",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">墨爾本大學 <i>The University of Melbourne</i></span><span class=\"ap-qs\">QS 2027 第 22</span></p><p class=\"ap-en\">Fine Arts Master (Research)</p><div class=\"ap-tags\"><span>2 年</span><span>研究型</span><span>畢業展</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>墨爾本 Melbourne｜維多利亞州 Victoria</dd><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$50,720／年（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">均分 75（第三方）</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>研究計畫＋作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>維多利亞藝術學院開設，要先寫好研究計畫。</p>",
+    "more": "<h4>課程</h4><p>墨爾本大學，Fine Arts Master (Research)。</p><h4>補充</h4><p>Southbank 校區。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/master-of-fine-arts/fees/\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-fine-arts/fees/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%A2%A8%E7%88%BE%E6%9C%AC%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "au",
+    "id": "unsw",
+    "region": "悉尼",
+    "title": "藝術創作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新南威爾士大學 <i>UNSW Sydney</i></span><span class=\"ap-qs\">QS 2027 第 19</span></p><p class=\"ap-en\">Fine Arts Master (Research)</p><div class=\"ap-tags\"><span>2 年</span><span>先找導師</span><span>帕丁頓校區</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>悉尼 Sydney｜新南威爾士州 New South Wales</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$50,184／年（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關本科或榮譽學位</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福約 79（第三方）</dd><dt>材料</dt><dd>作品集＋研究計畫</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>澳洲 QS 排名最高的大學，研究型，要先聯絡導師。</p>",
+    "more": "<h4>課程</h4><p>新南威爾士大學，Fine Arts Master (Research)。</p><h4>補充</h4><p>研究學位收費表：96 學分共 A$100,368。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.unsw.edu.au/research/hdr/fees-and-costs\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unsw.edu.au/research/hdr/fees-and-costs"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%96%B0%E5%8D%97%E5%A8%81%E7%88%BE%E5%A3%AB%E5%A4%A7%E5%AD%B8%E8%97%9D%E8%A1%93%E5%89%B5%E4%BD%9C"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "au",
+    "id": "usyd",
+    "region": "悉尼",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>The University of Sydney</i></span><span class=\"ap-qs\">QS 2027 第 28</span></p><p class=\"ap-en\">Fine Arts Master (Research)</p><div class=\"ap-tags\"><span>2 年</span><span>研究型</span><span>看作品</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>悉尼 Sydney｜新南威爾士州 New South Wales</dd><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$46,900–49,200／年（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">看高階藝術實踐能力</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）；托福約 79</dd><dt>材料</dt><dd>作品集＋研究方向</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>悉尼藝術學院開設，適合已有明確創作題目的人。</p>",
+    "more": "<h4>課程</h4><p>悉尼大學，Fine Arts Master (Research)。</p><h4>補充</h4><p>跟導師做創作研究。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.sydney.edu.au/study/study-options/fees-and-loans/tuition-fees-for-international-students.html\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sydney.edu.au/study/study-options/fees-and-loans/tuition-fees-for-international-students.html"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%82%89%E5%B0%BC%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "視覺藝術"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "au",
+    "id": "anu",
+    "region": "坎培拉",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲國立大學 <i>The Australian National University</i></span><span class=\"ap-qs\">QS 2027 第 29</span></p><p class=\"ap-en\">Visual Arts Master</p><div class=\"ap-tags\"><span>授課型</span><span>最快 1 年</span><span>八大偏低價</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>坎培拉 Canberra｜首都領地 ACT</dd><dt>學制</dt><dd>1–2 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$38,304／年（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士；相關背景可減學分</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項 6.0）；托福約 79</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>八大裏少有的授課型藝術碩士，相關本科最快一年讀完。</p>",
+    "more": "<h4>課程</h4><p>澳洲國立大學，Visual Arts Master。</p><h4>補充</h4><p>藝術、設計、建築、媒體藝術背景可減免學分。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://programsandcourses.anu.edu.au/program/mvisa\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://programsandcourses.anu.edu.au/program/mvisa"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%BE%B3%E6%B4%B2%E5%9C%8B%E7%AB%8B%E5%A4%A7%E5%AD%B8%E8%A6%96%E8%A6%BA%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術",
+     "攝影"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "au",
+    "id": "monash",
+    "region": "墨爾本",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">莫納什大學 <i>Monash University</i></span><span class=\"ap-qs\">QS 2027 第 31</span></p><p class=\"ap-en\">Fine Art Master (Research)</p><div class=\"ap-tags\"><span>研究型</span><span>媒材廣</span><span>3 月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>墨爾本 Melbourne｜維多利亞州 Victoria</dd><dt>學制</dt><dd>見官網</dd><dt>學費</dt><dd class=\"ap-fee\">約 A$44,200／年（第三方）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集＋研究計畫</dd><dt>截止</dt><dd>約 11/1（翌年 3 月入學）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>繪畫、裝置、攝影、數碼影像都能做，論文和展覽一起評。</p>",
+    "more": "<h4>課程</h4><p>莫納什大學，Fine Art Master (Research)。</p><h4>補充</h4><p>資料來自 QS 課程頁，學費以莫納什官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.topuniversities.com/universities/monash-university/postgrad/research-master-fine-art\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.topuniversities.com/universities/monash-university/postgrad/research-master-fine-art"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E8%8E%AB%E7%B4%8D%E4%BB%80%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "au",
+    "id": "rmit",
+    "region": "墨爾本",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">皇家墨爾本理工大學 <i>RMIT University</i></span><span class=\"ap-qs\">QS 2027 第 119</span></p><p class=\"ap-en\">Fine Art Master (MC266)</p><div class=\"ap-tags\"><span>授課型 2 年</span><span>二七月入學</span><span>學費較低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>墨爾本 Melbourne｜維多利亞州 Victoria</dd><dt>學制</dt><dd>全日制 2 年，可縮短</dd><dt>學費</dt><dd class=\"ap-fee\">A$31,680／年（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">見官網</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年兩次入學，學費比八大便宜不少，不想做研究型就選它。</p>",
+    "more": "<h4>課程</h4><p>皇家墨爾本理工大學，Fine Art Master (MC266)。</p><h4>補充</h4><p>市中心校區；另有研究型純藝碩士。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc266\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc266"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%9A%87%E5%AE%B6%E5%A2%A8%E7%88%BE%E6%9C%AC%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "nz",
+    "id": "elam",
+    "region": "奧克蘭",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">奧克蘭大學 <i>University of Auckland</i></span><span class=\"ap-qs\">QS 2027 第 67</span></p><p class=\"ap-en\">Fine Arts Master</p><div class=\"ap-tags\"><span>兩種學分</span><span>可跨專業</span><span>紐國第一</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>奧克蘭 Auckland</dd><dt>學制</dt><dd>180 或 240 學分</dd><dt>學費</dt><dd class=\"ap-fee\">NZ$52,843／年（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">純藝本科讀 180 學分版，其他本科讀 240 學分版</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本科不是純藝也有對應版本可讀。</p>",
+    "more": "<h4>課程</h4><p>奧克蘭大學，Fine Arts Master。</p><h4>補充</h4><p>伊蘭美術學院（Elam School of Fine Arts）開設；本校 BFA 畢業生須 GPA 4.5。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-fine-arts-mfa.html\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-fine-arts-mfa.html"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%A5%A7%E5%85%8B%E8%98%AD%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術",
+     "設計"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "nz",
+    "id": "massey",
+    "region": "惠靈頓",
+    "title": "藝術設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">梅西大學 <i>Massey University</i></span><span class=\"ap-qs\">QS 2027 第 215</span></p><p class=\"ap-en\">Fine Arts Master</p><div class=\"ap-tags\"><span>2 年</span><span>首都校區</span><span>藝術設計同堂</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>惠靈頓 Wellington</dd><dt>學制</dt><dd>2 年</dd><dt>學費</dt><dd class=\"ap-fee\">NZ$47,490／年（2027）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">純藝或設計榮譽學士，成績 B 以上</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>與市政府合辦國際藝術家駐留，展覽機會多。</p>",
+    "more": "<h4>課程</h4><p>梅西大學，Fine Arts Master。</p><h4>補充</h4><p>每年 120 學分計。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.massey.ac.nz/study/all-qualifications-and-degrees/master-of-fine-arts-PMFNA\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.massey.ac.nz/study/all-qualifications-and-degrees/master-of-fine-arts-PMFNA"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%A2%85%E8%A5%BF%E5%A4%A7%E5%AD%B8%E8%97%9D%E8%A1%93%E8%A8%AD%E8%A8%88"
+    }
+   },
+   {
+    "subjects": [
+     "純藝術"
+    ],
+    "directions": [],
+    "tab": "oc",
+    "country": "nz",
+    "id": "canterbury",
+    "region": "基督城",
+    "title": "純藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">坎特伯雷大學 <i>University of Canterbury</i></span><span class=\"ap-qs\">QS 2027 第 257</span></p><p class=\"ap-en\">Fine Arts Master</p><div class=\"ap-tags\"><span>1 年</span><span>總價低</span><span>2 月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>基督城 Christchurch</dd><dt>學制</dt><dd>全日制 1 年，120 學分</dd><dt>學費</dt><dd class=\"ap-fee\">NZ$43,850（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">純藝榮譽學位或同等學歷</dd><dt>語言</dt><dd class=\"ap-score\">見官網</dd><dt>材料</dt><dd>作品集</dd><dt>截止</dt><dd>見官網</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年讀完，總花費低，與基督城美術館長期合作辦展。</p>",
+    "more": "<h4>課程</h4><p>坎特伯雷大學，Fine Arts Master。</p><h4>補充</h4><p>兼讀最長兩年。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文；標「第三方」的數字以官網為準。核對：2026-12-09。</p><ul><li><a href=\"https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-fine-arts\" target=\"_blank\" rel=\"noopener\">原文出處 ↗</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canterbury.ac.nz/study/academic-study/qualifications/master-of-fine-arts"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%9D%8E%E7%89%B9%E4%BC%AF%E9%9B%B7%E5%A4%A7%E5%AD%B8%E7%B4%94%E8%97%9D%E8%A1%93"
     }
    }
   ],
-  "footer": "<p>學費、截止日及要求以各校官方最新公布為準。插畫課程核對於 2026 年 12 月 21 日，德國及意大利課程核對於 12 月 22 日，其餘課程資料核對於 12 月 9 日。托福自 2026 年 1 月起改為 1–6 分新制，各校對照分數見官網。OTC 提供選校、作品集、文書及申請遞交協助，港澳、德國及意大利院校申請代辦每所 £50，學校報名費、語言考試、認證及簽證等第三方費用另計，英國院校免代辦費，其中 G5、倫敦國王學院、曼徹斯特、愛丁堡、華威、皇家藝術學院及倫敦藝術大學各學院價格另議，不保證錄取結果。</p>",
+  "footer": "<p>學費、截止日及要求以各校官方最新公布為準；「上屆」指新一屆日期未公布時的參考，「第三方」指數字並非直接取自校方頁面。各課程核對日期見「詳情」。托福自 2026 年 1 月起改為 1–6 分新制，各校對照分數見官網。OTC 提供選校、作品集、文書及申請遞交協助：英國、愛爾蘭、加拿大、澳洲、新西蘭院校免代辦費（英國 G5、倫敦國王學院、曼徹斯特、愛丁堡、華威、皇家藝術學院及倫敦藝術大學各學院價格另議），美國院校每所 £115，其他國家和地區每所 £50。學校報名費、語言考試、認證及簽證等第三方費用另計，不保證錄取結果。</p>",
   "deadlines": {
    "csm-mafa": "中央聖馬丁第二輪 2027/2/17",
    "rca-cap": "皇家藝術學院下一輪 2027/1/8",
    "gold-mfa": "金匠 MFA 1/31",
    "cuhk-mfa": "港中大 MFA 補充收生 3/31",
    "polyu-mdes": "理大 MDes 主輪 2/25",
-   "polimi-design": "米蘭理工設計 1/28"
-  }
+   "polimi-design": "米蘭理工設計 1/28",
+   "chelsea-ma": "切爾西第二輪 2/17",
+   "dae": "埃因霍溫設計 1/29",
+   "sandberg": "桑德伯格（上屆）4/1",
+   "sintlucas": "聖盧卡斯（上屆）2/27",
+   "ecal": "洛桑藝大 3/22",
+   "zhdk-fa": "蘇黎世藝大 2/23",
+   "head": "日內瓦 HEAD（上屆）3/23",
+   "angewandte-sd": "維也納社會設計 1/29",
+   "konstfack": "瑞典 Konstfack 1/15",
+   "aalto-nm": "阿爾托新媒體 1/5",
+   "aalto-ani": "阿爾托動畫 1/5",
+   "bergen-de": "卑爾根設計 2/1",
+   "umprum": "布拉格 UMPRUM 3/31",
+   "mome-de": "布達佩斯設計 4/30",
+   "eka-ca": "愛沙尼亞藝院 3/1",
+   "yale": "耶魯（上屆）1/7",
+   "risd": "羅德島設計 1/5",
+   "calarts": "加州藝術學院（上屆）1/5",
+   "pratt": "普瑞特（往年）1/5",
+   "sva": "紐約視覺藝術 1/15",
+   "washu": "華盛頓大學插畫 1/10",
+   "nscad": "新斯科舍藝大 1/15"
+  },
+  "countries": [
+   {
+    "id": "uk",
+    "tab": "uk",
+    "label": "英國",
+    "desc": "插畫、純藝術、當代藝術，多數一年制"
+   },
+   {
+    "id": "de",
+    "tab": "eu",
+    "label": "德國",
+    "desc": "公立低學費或免學費"
+   },
+   {
+    "id": "nl",
+    "tab": "eu",
+    "label": "荷蘭",
+    "desc": "英語授課，概念設計與實驗藝術"
+   },
+   {
+    "id": "be",
+    "tab": "eu",
+    "label": "比利時",
+    "desc": "一年 60 學分，英語可選"
+   },
+   {
+    "id": "fr",
+    "tab": "eu",
+    "label": "法國",
+    "desc": "老牌美院，法語授課"
+   },
+   {
+    "id": "ch",
+    "tab": "eu",
+    "label": "瑞士",
+    "desc": "學費低、生活費高"
+   },
+   {
+    "id": "at",
+    "tab": "eu",
+    "label": "奧地利",
+    "desc": "年費約一千五百歐元"
+   },
+   {
+    "id": "it",
+    "tab": "eu",
+    "label": "意大利",
+    "desc": "公立院校設計碩士"
+   },
+   {
+    "id": "es",
+    "tab": "eu",
+    "label": "西班牙",
+    "desc": "公立大學，西語授課"
+   },
+   {
+    "id": "ie",
+    "tab": "eu",
+    "label": "愛爾蘭",
+    "desc": "英語國家，免費代辦"
+   },
+   {
+    "id": "se",
+    "tab": "eu",
+    "label": "瑞典",
+    "desc": "兩年制，部分有學費獎學金"
+   },
+   {
+    "id": "fi",
+    "tab": "eu",
+    "label": "芬蘭",
+    "desc": "設計、新媒體與動畫"
+   },
+   {
+    "id": "no",
+    "tab": "eu",
+    "label": "挪威",
+    "desc": "純藝與設計，看作品不看分數"
+   },
+   {
+    "id": "cz",
+    "tab": "eu",
+    "label": "捷克",
+    "desc": "英語工作室制"
+   },
+   {
+    "id": "hu",
+    "tab": "eu",
+    "label": "匈牙利",
+    "desc": "可申請政府獎學金"
+   },
+   {
+    "id": "ee",
+    "tab": "eu",
+    "label": "愛沙尼亞",
+    "desc": "英語授課，每年三四千歐元"
+   },
+   {
+    "id": "us",
+    "tab": "am",
+    "label": "美國",
+    "desc": "兩年制 MFA，學費高、獎助多"
+   },
+   {
+    "id": "ca",
+    "tab": "am",
+    "label": "加拿大",
+    "desc": "三所專門藝術大學"
+   },
+   {
+    "id": "mx",
+    "tab": "am",
+    "label": "墨西哥",
+    "desc": "拉美公立名校，西語授課"
+   },
+   {
+    "id": "hk",
+    "tab": "as",
+    "label": "香港",
+    "desc": "純藝術、視覺藝術、設計及新媒體"
+   },
+   {
+    "id": "mo",
+    "tab": "as",
+    "label": "澳門",
+    "desc": "美術及設計"
+   },
+   {
+    "id": "jp",
+    "tab": "as",
+    "label": "日本",
+    "desc": "國立藝大與私立美大"
+   },
+   {
+    "id": "kr",
+    "tab": "as",
+    "label": "韓國",
+    "desc": "韓語授課為主"
+   },
+   {
+    "id": "sg",
+    "tab": "as",
+    "label": "新加坡",
+    "desc": "一年制英語授課"
+   },
+   {
+    "id": "tw",
+    "tab": "as",
+    "label": "台灣",
+    "desc": "中文授課，學費便宜"
+   },
+   {
+    "id": "au",
+    "tab": "oc",
+    "label": "澳洲",
+    "desc": "授課型與研究型都有"
+   },
+   {
+    "id": "nz",
+    "tab": "oc",
+    "label": "新西蘭",
+    "desc": "一至兩年制"
+   }
+  ]
  },
  "path": "/zh/services/art-masters-uk-hk/",
  "illustrationChecked": "2026-12-21",
