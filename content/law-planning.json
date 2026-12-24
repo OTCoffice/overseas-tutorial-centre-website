@@ -2,9 +2,9 @@
  "path": "/zh/subject-planning/law/",
  "name": "法學留學",
  "titleZh": "法學留學｜英美加歐港澳新澳院校清單、LLM／JD 學費與雅思要求｜海外督導 OTC",
- "summaryZh": "法學留學院校清單：牛津、劍橋、LSE、UCL、KCL、哈佛、哥大、紐大、柏克萊、多倫多、萊頓、港大、中大、澳大、澳科大、澳城大、新國大、墨大等 118 所大學的 LLB、LLM、JD、博士課程，含學費、成績、雅思托福要求與申請截止，另附英國、香港、紐約、新州律師資格官方入口。",
- "updated": "2026-12-15",
- "intro": "法學留學最要緊的是三件事：去哪個國家、讀哪所學校、讀 LLB、LLM 還是 JD。下面按地區列出 118 所大學，每所分本科、碩士（含 JD）、博士，寫明學費、成績和雅思要求；QS 指 QS 2027 世界大學綜合排名。法本升碩先看英國、香港一年制 LLM；想考美國律師看美國 LL.M.；非法本看香港、澳洲 JD，或英國不限專業的 LLM；想中文授課、門檻低一點看澳門。學位不等於執業，「執業資格」頁籤列出各地律師資格的官方入口。以下為一般規劃，非個案錄取評估；核對 2026-12-15，以各校官網為準。",
+ "summaryZh": "法學留學院校清單：牛津、劍橋、LSE、UCL、KCL、哈佛、哥大、紐大、柏克萊、多倫多、萊頓、港大、中大、澳大、澳科大、澳城大、新國大、墨大等 118 所大學的 LLB、LLM、JD、博士課程，並逐個列出香港 29 個法學碩士類課程，含學費、成績、雅思托福要求與申請截止，另附英國、香港、紐約、新州律師資格官方入口。",
+ "updated": "2026-12-24",
+ "intro": "法學留學最要緊的是三件事：去哪個國家、讀哪所學校、讀 LLB、LLM 還是 JD。下面按地區列出 118 所大學，香港另把港大、中大、城大、教大的 29 個法學碩士類課程逐個列出，每所分本科、碩士（含 JD）、博士，寫明學費、成績和雅思要求；QS 指 QS 2027 世界大學綜合排名。法本升碩先看英國、香港一年制 LLM；想考美國律師看美國 LL.M.；非法本看香港、澳洲 JD，或英國不限專業的 LLM；想中文授課、門檻低一點看澳門。學位不等於執業，「執業資格」頁籤列出各地律師資格的官方入口。以下為一般規劃，非個案錄取評估；核對 2026-12-15，香港部分 2026-12-24，以各校官網為準。",
  "sources": [
   [
    "牛津大學｜官方頁面",
@@ -152,6 +152,48 @@
    "heroNote": "先看這裡"
   },
   {
+   "id": "hkguide",
+   "label": "香港法碩",
+   "desc": "先看怎麼選，再看下面四校 29 個課程",
+   "anchor": "sec-hk",
+   "heroNote": "香港法碩"
+  },
+  {
+   "id": "hku",
+   "label": "港大法碩",
+   "desc": "香港大學 13 項，雅思 7.0 為主",
+   "anchor": "sec-hku",
+   "heroNote": "港大法碩"
+  },
+  {
+   "id": "cuhk",
+   "label": "中大法碩",
+   "desc": "香港中文大學 6 項，雅思 6.5",
+   "anchor": "sec-cuhk",
+   "heroNote": "中大法碩"
+  },
+  {
+   "id": "cityu",
+   "label": "城大法碩",
+   "desc": "香港城市大學 8 項，收六級 520",
+   "anchor": "sec-cityu",
+   "heroNote": "城大法碩"
+  },
+  {
+   "id": "eduhk",
+   "label": "教大法碩",
+   "desc": "香港教育大學 2 項，不限法本",
+   "anchor": "sec-eduhk",
+   "heroNote": "教大法碩"
+  },
+  {
+   "id": "hk",
+   "label": "五校總覽",
+   "desc": "每所學校的本科、碩士、JD、博士一次看完",
+   "anchor": "sec-hk-schools",
+   "heroNote": "JD 接 PCLL"
+  },
+  {
    "id": "uk1",
    "label": "牛劍倫敦",
    "desc": "牛津、劍橋與倫敦四所",
@@ -192,13 +234,6 @@
    "desc": "荷蘭、愛爾蘭、比利時、德國、奧地利、瑞典",
    "anchor": "sec-eu",
    "heroNote": "學費較低"
-  },
-  {
-   "id": "hk",
-   "label": "香港",
-   "desc": "香港大學、香港中文大學、香港城市大學、香港教育大學、香港都會大學",
-   "anchor": "sec-hk",
-   "heroNote": "JD 接 PCLL"
   },
   {
    "id": "mo",
@@ -260,6 +295,7 @@
  "dir": {
   "tabs": [
    "先看定位",
+   "香港院校",
    "英國院校",
    "北美院校",
    "歐洲院校",
@@ -268,7 +304,7 @@
    "執業資格"
   ],
   "title": "法學院校",
-  "subtitle": "按地區看 118 所大學：每所列出本科、碩士（含 JD）、博士課程，碩士寫明學費、成績和語言要求；用下方層級篩選只看某一層。",
+  "subtitle": "按地區看 118 所大學；香港另逐個列出 29 個法學碩士類課程。每所列出本科、碩士（含 JD）、博士課程，碩士寫明學費、成績和語言要求；用下方層級篩選只看某一層。",
   "search": "搜尋 學校、LLM、JD、雅思",
   "tip": "學費、分數和截止日期以入學年度官網為準；註明「第三方」的數字請再核對。"
  },
@@ -305,6 +341,542 @@
    {
     "group": "route",
     "chips": []
+   }
+  ],
+  [
+   "香港院校",
+   "怎麼選校",
+   "香港",
+   "<div class=\"ap-g lv-pg\"><b>按條件選</b><dl><dt>雅思 7.0</dt><dd>港大各方向</dd><dt>雅思 6.5</dt><dd>中大六個方向、城大各方向</dd><dt>六級 520</dt><dd>城大可代替雅思</dd><dt>不限法本</dt><dd>城大仲裁、教大兩項；港大中國法收其他學科學士</dd></dl></div><div class=\"ap-g\"><b>還趕得上的</b><dl><dt>中大</dt><dd>2027 年 1 月 31 日、2 月 28 日、4 月 9 日</dd><dt>港大</dt><dd>補錄輪 2027 年 2 月 26 日中午</dd><dt>城大</dt><dd>非本地 2027 年 4 月 30 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一般是港大衝、中大穩、城大保底。法碩不能直接考香港律師；想在香港執業要看 JD 接 PCLL。</p>",
+   {
+    "group": "hkguide",
+    "wide": true,
+    "chips": []
+   }
+  ],
+  [
+   "香港院校",
+   "綜合法碩",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">Master of Laws (LLM)</p><div class=\"ap-tags lv-pg\"><span>須法本</span><span>一年制</span><span>選課最廣</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽或同等；或持普通專業考試（CPE）加二等榮譽學位</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>仲裁、中國法、競爭法、公司金融、人權、科技產權、國際法、海事、醫事等科目組自選</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒定方向就選這個，課最多最自由。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/llm/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Master of Laws (LLM)</b><br>2027 年 9 月入學全日制每年 HK$270,000、兼讀每年 HK$135,000，待校方批准。滾動錄取，建議早報。不收雅思單科重考、雅思 Indicator 及托福家庭版。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "普通法碩",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">Master of Common Law (MCL)</p><div class=\"ap-tags lv-pg\"><span>須法本</span><span>只有全日制</span><span>內地法本對口</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">非普通法地區的法學士，二等榮譽或同等</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>72 至 78 學分；至少 5 門指定選修，加一門綜合專題</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專收內地、台灣這類非普通法地區的法學士。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/mcl/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Master of Common Law (MCL)</b><br>2027 年 9 月入學 HK$270,000，待校方批准。只設全日制。滾動錄取，建議早報。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "公司金融",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM in Corporate and Financial Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>金融方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽；或非法學士二等榮譽＋至少 2 年相關經驗及專業資格</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>公司法、金融監管、併購與融資等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進中資投行、律所非訴或企業法務的看這個。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/cfl/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Corporate and Financial Law</b><br>2027 年 9 月入學全日制每年 HK$270,000、兼讀每年 HK$135,000，待校方批准。滾動錄取，建議早報。不收雅思單科重考、雅思 Indicator 及托福家庭版。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "合規監管",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM in Compliance and Regulation</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>金融合規</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$266,000（2026-27；2027-28 以官網公布為準）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">2027 年入學日期以官網為準（上一屆：12 月 12 日主輪、2 月 27 日補錄）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽；或非法學士二等榮譽＋至少 2 年相關經驗及專業資格</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0；托福 100</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>金融服務業監管政策與合規實務</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做銀行、券商合規的對口；有行業經驗更合適。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.llmcr.law.hku.hk/admission"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Compliance and Regulation</b><br>2026-27 全日制每年 HK$266,000、兼讀每年 HK$133,000。滾動審核，通常每年 2 月底後不再受理。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "仲裁調解",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM in Arbitration and Dispute Resolution</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>接仲裁員資格</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽；或非法學士二等榮譽＋至少 2 年相關經驗及專業資格（非法本只能兼讀）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>仲裁法、仲裁程序與文書、調解等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業可申英國特許仲裁員學會會員、香港仲裁司學會資格；非法本不能讀全日制。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/arbdr/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Arbitration and Dispute Resolution</b><br>2027 年 9 月入學全日制每年 HK$270,000、兼讀每年 HK$135,000，待校方批准。滾動錄取，建議早報。不收雅思單科重考、雅思 Indicator 及托福家庭版。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "科技產權",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM in Technology and Intellectual Property Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>科技方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽；或非法學士二等榮譽＋至少 2 年相關經驗及專業資格</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>知識產權、數據與科技法</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理工科出身又有相關經驗的，也有機會。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/tipl/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Technology and Intellectual Property Law</b><br>2027 年 9 月入學全日制每年 HK$270,000、兼讀每年 HK$135,000，待校方批准。滾動錄取，建議早報。不收雅思單科重考、雅思 Indicator 及托福家庭版。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "中國法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM in Chinese Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>英語授課</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士或其他學科學士，二等榮譽或同等</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>以英語研讀中華人民共和國法律制度</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非法本也收，官網沒有寫工作年限；內地法本讀這個重複較多。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/chineselaw/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Chinese Law</b><br>2027 年 9 月入學全日制每年 HK$270,000、兼讀每年 HK$135,000，待校方批准。滾動錄取，建議早報。不收雅思單科重考、雅思 Indicator 及托福家庭版。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "人權法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM in Human Rights</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>公法方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">非本地生 2027-28 待公布（2026-27 為 HK$224,000）；本地生 HK$49,500</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽；或非法學士二等榮譽＋至少 2 年相關經驗及專業資格</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>國際人權法，兼及歷史、政治、哲學與社會學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>適合想去國際組織、公益機構或繼續讀博的。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/hr/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Human Rights</b><br>2027 年 9 月入學本地生全日制每年 HK$49,500；非本地生學費待校方公布，2026 年入學為 HK$224,000。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "競爭法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM (Competition Law and Policy)</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>反壟斷</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽；或非法學士二等榮譽＋至少 2 年相關經驗或專業資格</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>競爭法、數碼平台監管</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做反壟斷的看這個；屬綜合法碩下的專修方向，申請時要選對。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/llm/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM (Competition Law and Policy)</b><br>2027 年 9 月入學全日制每年 HK$270,000、兼讀每年 HK$135,000，待校方批准。滾動錄取，建議早報。不收雅思單科重考、雅思 Indicator 及托福家庭版。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "海事法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">LLM (Maritime Law)</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>一年制</span><span>航運方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$270,000（2027-28，待校方批准）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">主輪 2026-12-04 已截止；補錄輪 2027-02-26 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽；或非法學士二等榮譽＋至少 2 年相關經驗或專業資格</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0（單項不低於 5.5）；托福 100（2026-01-21 起新制 5.0）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>海事法、航運與貨物運輸</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>屬綜合法碩下的專修方向，2027 年是否開辦待校方批准。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/llm/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM (Maritime Law)</b><br>2027 年 9 月入學全日制每年 HK$270,000、兼讀每年 HK$135,000，待校方批准。滾動錄取，建議早報。不收雅思單科重考、雅思 Indicator 及托福家庭版。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "高管商法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">Executive Master of Business Laws (EMBL)</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>週末兼讀</span><span>要工作經驗</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$390,000（全程，2028 年 1 月入學，待批准）</dd><dt>學制</dt><dd>兼讀，一般 2 年；週五至週日集中授課</dd><dt>截止</dt><dd class=\"ap-score\">2027 年 1 月班已截止；2028 年 1 月班以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">學士二等榮譽，加至少 3 年全職工作經驗</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（單項不低於 5.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>商法原則、普通法導論、跨境法律關係綜合專題</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>給在職的人讀；兼讀不適合要學生簽證的應屆生。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/embl/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>Executive Master of Business Laws (EMBL)</b><br>2027 年 1 月班全程 HK$366,000，2028 年 1 月班 HK$390,000（待批准）。主要以英語授課，部分課程用中文案例。學位名稱為商業法律行政碩士，不是法學碩士。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "北大雙碩",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">HKU LLM + Peking University LLM</p><div class=\"ap-tags lv-pg\"><span>須法本</span><span>只收香港生</span><span>兩個碩士</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">官網未列，須向學院查詢</dd><dt>學制</dt><dd>2 至 3 年</dd><dt>截止</dt><dd class=\"ap-score\">上一屆 2026-02-27；新一屆以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士二等榮譽或同等；須先獲港大法碩錄取</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0；北大部分用普通話授課</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>第一年在北京大學全日制，之後在港大</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要香港永久居民身份證和回鄉證；內地學生要直接問北大。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/llmhku-llmpku/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>HKU LLM + Peking University LLM</b><br>2026 年入學名額最多 3 名。先報港大法學碩士，再把申請信電郵給學院。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "瑞士雙碩",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 11</span></p><p class=\"ap-en\">HKU LLM + University of Zurich MLaw</p><div class=\"ap-tags lv-pg\"><span>只收香港生</span><span>兩個碩士</span><span>歐洲一年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">官網未列，須向學院查詢</dd><dt>學制</dt><dd>2 至 3 年</dd><dt>截止</dt><dd class=\"ap-score\">上一屆 2026-02-27；新一屆以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">須先獲港大法碩錄取</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7.0；蘇黎世以德語或英語授課</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>先讀完港大法碩，再到蘇黎世大學全日制一年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只收香港本地生，非本地生要直接問蘇黎世大學。</p>",
+   {
+    "group": "hku",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/llmhku-mlawuzh/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>HKU LLM + University of Zurich MLaw</b><br>2026 年入學名額 5 名。先報港大法學碩士，再把申請信電郵給學院。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "普通法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 18</span></p><p class=\"ap-en\">LLM in Common Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>三輪申請</span><span>24 學分</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$211,200（全程，2027-28）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">三輪：2027-01-31、02-28、04-09</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士（一般為非普通法地區）或執業資格；或非法學士＋豐富法律相關工作經驗</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>必修：普通法源流、合約法、刑法、侵權法原理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>內地法本最常選；雅思 6.5 就夠，比港大低半分。</p>",
+   {
+    "group": "cuhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cuhk.edu.hk/app/study-with-us/master-of-laws-llm-in-common-law/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Common Law</b><br>2027-28 全程 HK$211,200，全日制分兩期、兼讀分四期交。共 24 學分。滾動審核，額滿即止；語言成績須在申請前兩年內考取。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "中國商法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 18</span></p><p class=\"ap-en\">LLM in Chinese Business Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>三輪申請</span><span>英語授課</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$211,200（全程，2027-28）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">三輪：2027-01-31、02-28、04-09</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士或執業資格；或非法學士＋豐富法律相關工作經驗（未列分數線）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>必修：中國法律制度、民法、合同法、公司法</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>用英語讀中國商法，適合要對接外資客戶的人。</p>",
+   {
+    "group": "cuhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cuhk.edu.hk/app/study-with-us/master-of-laws-llm-in-chinese-business-law/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Chinese Business Law</b><br>2027-28 全程 HK$211,200，全日制分兩期、兼讀分四期交。共 24 學分。滾動審核，額滿即止；語言成績須在申請前兩年內考取。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "國際經濟",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 18</span></p><p class=\"ap-en\">LLM in International Economic Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>三輪申請</span><span>跨境交易</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$211,200（全程，2027-28）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">三輪：2027-01-31、02-28、04-09</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士或執業資格；或非法學士＋豐富法律相關工作經驗（未列分數線）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>必修：國際商業交易法一及二、跨國法律問題、世界貿易法</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做涉外律師、國際貿易的看這個。</p>",
+   {
+    "group": "cuhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cuhk.edu.hk/app/study-with-us/master-of-laws-llm-in-International-economic-law/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in International Economic Law</b><br>2027-28 全程 HK$211,200，全日制分兩期、兼讀分四期交。共 24 學分。滾動審核，額滿即止；語言成績須在申請前兩年內考取。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "人工智能",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 18</span></p><p class=\"ap-en\">LLM in AI Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>三輪申請</span><span>新課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$211,200（全程，2027-28）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">三輪：2027-01-31、02-28、04-09</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士或執業資格；或非法學士＋豐富法律相關工作經驗（未列分數線）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>必修：人工智能與普通法、知識產權、私隱，及中國數碼法律與社會</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2026-27 年度新開，競爭情況還看不準。</p>",
+   {
+    "group": "cuhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cuhk.edu.hk/app/study-with-us/master-of-laws-llm-in-ai-law/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in AI Law</b><br>2027-28 全程 HK$211,200，全日制分兩期、兼讀分四期交。共 24 學分。滾動審核，額滿即止；語言成績須在申請前兩年內考取。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "能源環境",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 18</span></p><p class=\"ap-en\">LLM in Energy and Environmental Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>三輪申請</span><span>綠色金融</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$211,200（全程，2027-28）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">三輪：2027-01-31、02-28、04-09</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士或執業資格；或非法學士＋豐富法律相關工作經驗（未列分數線）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>必修：清潔技術法、國際及比較能源法、國際環境法、環境法原理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>方向窄，想做能源、環境合規的才選。</p>",
+   {
+    "group": "cuhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cuhk.edu.hk/app/study-with-us/master-of-laws-llm-in-energy-and-environmental-law/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Energy and Environmental Law</b><br>2027-28 全程 HK$211,200，全日制分兩期、兼讀分四期交。共 24 學分。滾動審核，額滿即止；語言成績須在申請前兩年內考取。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "法律史",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 18</span></p><p class=\"ap-en\">LLM in Legal History</p><div class=\"ap-tags lv-pg\"><span>要寫論文</span><span>非法本可申</span><span>適合讀博</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$211,200（全程，2027-28）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">三輪：2027-01-31、02-28、04-09</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">法學士或執業資格；或歷史、社會學、政治學、人類學等相關學位</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>畢業論文加研討班，研究佔一半學分；另修普通法源流等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>打算讀博的看這個；歷史、社會學、政治學出身也收。</p>",
+   {
+    "group": "cuhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cuhk.edu.hk/app/study-with-us/master-of-laws-llm-in-legal-history/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Legal History</b><br>2027-28 全程 HK$211,200，全日制分兩期、兼讀分四期交。共 24 學分。滾動審核，額滿即止；語言成績須在申請前兩年內考取。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "綜合方向",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM (General Stream)</p><div class=\"ap-tags lv-pg\"><span>須法本</span><span>收六級</span><span>自由選課</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$8,600／學分；24 學分共 HK$206,400（2027）</dd><dt>學制</dt><dd>全日制一般 1 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 06-30</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">榮譽法學士或同等；或執業資格（未列分數線）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>不設指定選修，自選滿 24 學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有六級 520 就不用等雅思，保底首選。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM (General Stream)</b><br>2027 年入學每學分 HK$8,600，最少 24 學分。非普通法地區法學士另有指定必修課。不收托福家庭版及雅思 Indicator。全日制學年內須住在香港。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "普通法",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM in Common Law</p><div class=\"ap-tags lv-pg\"><span>須法本</span><span>收六級</span><span>內地法本對口</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$8,600／學分；24 學分共 HK$206,400（2027）</dd><dt>學制</dt><dd>全日制一般 1 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 06-30</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">榮譽法學士或同等；不收已有普通法法律資格者</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>普通法核心科目</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>已有普通法資格的人不能選這個方向。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Common Law</b><br>2027 年入學每學分 HK$8,600，最少 24 學分。非普通法地區法學士另有指定必修課。不收托福家庭版及雅思 Indicator。全日制學年內須住在香港。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "公司金融",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM in Corporate and Financial Law</p><div class=\"ap-tags lv-pg\"><span>須法本</span><span>收六級</span><span>金融方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$8,600／學分；24 學分共 HK$206,400（2027）</dd><dt>學制</dt><dd>全日制一般 1 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 06-30</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">榮譽法學士或同等；或執業資格（未列分數線）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>公司法與金融法指定選修 12 學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想走企業法務、金融合規，又拿不到港大的看這個。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Corporate and Financial Law</b><br>2027 年入學每學分 HK$8,600，最少 24 學分。非普通法地區法學士另有指定必修課。不收托福家庭版及雅思 Indicator。全日制學年內須住在香港。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "國際經濟",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM in International Economic Law</p><div class=\"ap-tags lv-pg\"><span>須法本</span><span>收六級</span><span>跨境交易</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$8,600／學分；24 學分共 HK$206,400（2027）</dd><dt>學制</dt><dd>全日制一般 1 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 06-30</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">榮譽法學士或同等；或執業資格（未列分數線）</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>國際經濟法指定選修 12 學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跟中大同名課程二選一，或者兩邊都報。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in International Economic Law</b><br>2027 年入學每學分 HK$8,600，最少 24 學分。非普通法地區法學士另有指定必修課。不收托福家庭版及雅思 Indicator。全日制學年內須住在香港。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "科技產權",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM in Intellectual Property and Technology Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>收六級</span><span>科技方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$8,600／學分；法本 24 學分 HK$206,400，非法本 30 學分 HK$258,000</dd><dt>學制</dt><dd>全日制一般 1 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 06-30</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">榮譽法學士；或非法學位＋至少 3 年知識產權相關經驗</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>知識產權與科技法；非法本加修兩門基礎課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非法本有 3 年相關行業經驗就能報。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Intellectual Property and Technology Law</b><br>2027 年入學每學分 HK$8,600，最少 24 學分。非普通法地區法學士另有指定必修課。不收托福家庭版及雅思 Indicator。全日制學年內須住在香港。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "海事運輸",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM in Maritime and Transportation Law</p><div class=\"ap-tags lv-pg\"><span>非法本可申</span><span>收六級</span><span>航運方向</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$8,600／學分；法本 24 學分 HK$206,400，非法本 30 學分 HK$258,000</dd><dt>學制</dt><dd>全日制一般 1 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 06-30</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">榮譽法學士；或非法學位＋至少 3 年航運、運輸經驗</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>海事與運輸法指定選修 15 學分；非法本加修兩門基礎課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非法本有 3 年航運或運輸經驗就能報。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Maritime and Transportation Law</b><br>2027 年入學每學分 HK$8,600，最少 24 學分。非普通法地區法學士另有指定必修課。不收托福家庭版及雅思 Indicator。全日制學年內須住在香港。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "中國比較",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM in Chinese and Comparative Law</p><div class=\"ap-tags lv-pg\"><span>不收內地法本</span><span>收六級</span><span>比較法</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$8,600／學分；24 學分共 HK$206,400（2027）</dd><dt>學制</dt><dd>全日制一般 1 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 06-30</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">榮譽法學士或同等；不收內地法學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>中國法與比較法指定選修 12 學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>內地法學士不能選，港澳台及海外法本才看這個。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Chinese and Comparative Law</b><br>2027 年入學每學分 HK$8,600，最少 24 學分。非普通法地區法學士另有指定必修課。不收托福家庭版及雅思 Indicator。全日制學年內須住在香港。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "仲裁調解",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-v ok\">QS 2027 第 52</span></p><p class=\"ap-en\">LLM in Arbitration and Dispute Resolution (LLMArbDR)</p><div class=\"ap-tags lv-pg\"><span>不限法本</span><span>收六級</span><span>接仲裁員資格</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$7,600／學分（2027-28）</dd><dt>學制</dt><dd>全日制一般 1 年；兼讀或混合 2.5 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-04-30；本地 05-31</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">認可大學學位即可，不要求法本；有仲裁經驗優先</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；或大學英語六級 520；托福 88（新制 4.5）</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>八門授課科目、選修，加論文或同等作業</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非法本、沒有工作年限也能報，這幾所裡門檻最鬆的仲裁課。</p>",
+   {
+    "group": "cityu",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-of-laws-in-arbitration-and-dispute-resolution-llmarbdr"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Arbitration and Dispute Resolution (LLMArbDR)</b><br>2027-28 每學分 HK$7,600，總學分以錄取通知為準。1991 年開辦。普通法法學士可豁免部分科目。達到指定要求可申請香港仲裁司學會等資格。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "數碼管治",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港教育大學 <i>The Education University of Hong Kong</i></span><span class=\"ap-v ok\">QS 綜合未列</span></p><p class=\"ap-en\">LLM in Digital Governance</p><div class=\"ap-tags lv-pg\"><span>不限法本</span><span>普通話授課</span><span>不列雅思線</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$219,500（全程，2027-28）</dd><dt>學制</dt><dd>全日制 1 年，24 學分</dd><dt>截止</dt><dd class=\"ap-score\">課程頁未列，以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">認可學士或同等；2 年以上工作經驗優先</dd><dt>語言</dt><dd class=\"ap-score\">課程頁未列雅思要求；須交英文陳述 800 字、中文陳述 1,000 字</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>全球數碼化法律與治理、人工智能素養、數碼時代行政法、國家與資訊安全</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文弱的看這個；校方要求本人申請，不收代遞。</p>",
+   {
+    "group": "eduhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nslerc.eduhk.hk/study/prospective-students/academic-programmes/llmdg"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in Digital Governance</b><br>2027/28 全程 HK$219,500。以中文（主要是普通話）授課。內地學歷須交學信網報告。須兩份推薦報告，入圍者面試。校方聲明沒有委託任何中介，申請須由本人遞交。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "國家安全",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港教育大學 <i>The Education University of Hong Kong</i></span><span class=\"ap-v ok\">QS 綜合未列</span></p><p class=\"ap-en\">LLM in National Security Law</p><div class=\"ap-tags lv-pg\"><span>不限法本</span><span>英語授課</span><span>收六級</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$207,900（全程，2027-28 暫定）</dd><dt>學制</dt><dd>全日制 1 年；兼讀 2 年</dd><dt>截止</dt><dd class=\"ap-score\">非本地 2027-05-10；本地 05-31</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">認可學士或同等；2 年以上工作經驗優先</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 80（新制 4.0）；或六級 430</dd></dl></div><div class=\"ap-g\"><b>讀什麼</b><dl><dt>內容</dt><dd>四門核心課，加四門選修或獨立研究</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港法碩裡語言要求最低的一個；同樣須本人申請。</p>",
+   {
+    "group": "eduhk",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nslerc.eduhk.hk/study/prospective-students/academic-programmes/llmnsl"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM in National Security Law</b><br>2027/28 全程 HK$207,900，屬暫定。須兩份推薦報告及英文個人陳述，入圍者面試。校方聲明沒有委託任何中介，申請須由本人遞交。</p><p class=\"cd-source\">核對：2026-12-24。學校官網資料的中文摘要，以入學年度官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "香港大學",
+   "香港",
+   "<p class=\"ap-en\">The University of Hong Kong (HKU)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB（4 年）</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（1 年）</span><small><b class=\"fee\">學費 HK$270,000（2027-28，待校方批准）</b></small><small>語言：雅思 7.0（單項 5.5）；托福 100</small><small>補錄輪截止：2027 年 2 月 26 日</small><small>專修：綜合、普通法 MCL、公司與金融法、合規與監管、仲裁、科技與知識產權、人權法、中國法、海事法、競爭法</small><small>另有社會科學碩士－犯罪學（學費 HK$216,300，2027/28 暫定）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（2 年，非法本讀）</span><small><b class=\"fee\">學費 HK$314,000／年（2027-28）</b></small><small>語言：雅思 7.5（單項 6.5、寫作 7）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>JD 畢業可申 PCLL，走香港律師路線。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "QS 2027 第 11",
+     "香港"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://llm.law.hku.hk/llm/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM／JD</b><br>LLM 全日制 1 年，2027 年 9 月入學學費 HK$270,000（待校方批准）；主輪 2026-12-04 已截止，補錄輪 2027-02-26 中午 12 時截止；須二級榮譽法學士或同等；競爭法、海事法方向收非法本。JD 2027-28 學費 HK$314,000／年。</p><p class=\"cd-source\">核對：2026-12-12。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "香港中文大學",
+   "香港",
+   "<p class=\"ap-en\">The Chinese University of Hong Kong (CUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span><small>語言：雅思 7.0；托福 100</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">普通法、中國商法、AI 法等 LLM（1 年）</span><small><b class=\"fee\">學費 HK$211,200（全程，2027-28）</b></small><small>語言：雅思 6.5（法律史 LLM 頁）</small><small>2027-28 分三輪：1 月 31 日、2 月 28 日、4 月 9 日</small><small>專修：普通法（含刑法原理）、國際經濟法、中國商法、人工智能法、能源與環境法、法律史；雅思 6.5</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（24 個月）</span><small><b class=\"fee\">學費 HK$7,360／學分 × 72</b></small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span><small><b class=\"fee\">學費 HK$47,000（2026/27）</b></small></div></div></div>",
+   {
+    "group": "hk",
+    "chips": [
+     "QS 2027 第 18",
+     "香港"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cuhk.edu.hk/app/master-of-laws-llm-in-common-law"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM 系列</b><br>LLM 2027/28 全課程 HK$211,200。另有中國商法、AI 法、能源與環境法、國際經濟法、法律史 LLM。PhD 學費 2026/27 HK$47,000。</p><p class=\"cd-source\">核對：2026-12-12。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "香港城市大學",
+   "香港",
+   "<p class=\"ap-en\">City University of Hong Kong (CityUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（24 或 30 學分）</span><small><b class=\"fee\">學費 HK$8,600／學分（2027）</b></small><small>非本地截止：2027 年 4 月 30 日</small><small>專修：綜合、普通法、公司與金融法、國際經濟法、知識產權與科技法、海事與運輸法（內地法本不可選中國法與比較法）；雅思 6.5 或六級 520</small><small>另有仲裁及爭議解決法學碩士、應用社會科學文學碩士－犯罪學</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（72 學分）</span><small>語言：雅思 7（單項 6.5）</small><small>截止：2027 年 5 月 31 日</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>香港首個 JD；不少內地法官在此讀 LLM（學校官網）。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "QS 2027 第 52",
+     "香港"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM｜Master of Laws</b><br>2027 入學學費 HK$8,600／學分，最少 24 學分；非本地申請截止 2027 年 4 月 30 日。不收 IELTS Online、Indicator 等成績。</p><p class=\"cd-source\">核對：2026-12-12。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "香港教育大學",
+   "香港",
+   "<p class=\"ap-en\">The Education University of Hong Kong (EdUHK)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">數碼管治法學碩士（1 年，普通話為主）</span><small><b class=\"fee\">學費 HK$219,500 全程（2027/28 暫定）</b></small><small>內容：數據私隱、人工智能、網絡犯罪</small><small>成績：認可學士即可申請，有工作經驗優先</small><small>語言：課程頁未列統一雅思線，須交英文陳述</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士－國家安全法（1 年，英文）</span><small><b class=\"fee\">學費 HK$207,900 全程（2027/28 暫定）</b></small><small>語言：雅思 6／托福 80／六級 430</small></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>國家安全法教研中心開辦兩項法學碩士，須本人申請，或須面試（學校官網）。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "QS 綜合排名未列",
+     "香港"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nslerc.eduhk.hk/zht/study/prospective-students/academic-programmes/llmdg"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>法學碩士（數碼管治）／法學碩士（國家安全法）</b><br>兩項均一年全日制。數碼管治 2027/28 非本地生全程港幣 219,500（可調整），國家安全法 2027/28 暫定港幣 207,900。須兩份推薦報告及中英文個人陳述，入圍或須面試；校方要求申請人本人辦理。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
+   }
+  ],
+  [
+   "香港院校",
+   "香港都會大學",
+   "香港",
+   "<p class=\"ap-en\">Hong Kong Metropolitan University (HKMU)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">社會科學碩士－犯罪學及社會政策研究（約 8 個月）</span><small><b class=\"fee\">學費 HK$121,800 全程（2027/28）</b></small><small>成績：認可學士或同等</small><small>語言：雅思 6／托福 79／六級 430</small></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>港澳刑事相關碩士中學費最低之一；授社會科學學位，非法學學位（學校官網）。</p>",
+   {
+    "group": "hk",
+    "chips": [
+     "QS 綜合排名未列",
+     "香港"
+    ],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hkmu.edu.hk/as/programmes-courses/tpg/msscf/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>社會科學碩士（犯罪學及社會政策研究）</b><br>一般修讀期約 8 個月，以英語為主；2026/27 全程港幣 120,150，2027/28 全程港幣 121,800。適合想讀犯罪治理、刑事政策而不限法學學位者。舊中國商法法律碩士已停辦。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
    }
   ],
   [
@@ -1853,96 +2425,6 @@
      "href": "https://www.tilburguniversity.edu/education/masters-programs/international-and-european-law/application"
     },
     "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>國際法與歐洲法 LLM</b><br>學費：官方頁未查到國際生學費，以官網為準。成績：以官網為準。語言：雅思 6.5（寫、說 6.0），約托福 79–93。申請費 €100。</p><p class=\"cd-source\">核對：2026-12-15。學校官方頁面的中文摘要，非官方譯文；「約托福」為 ETS 分數對照，並非學校列明的要求；QS 指 QS 2027 世界大學綜合排名。</p>"
-   }
-  ],
-  [
-   "亞洲院校",
-   "香港大學",
-   "香港",
-   "<p class=\"ap-en\">The University of Hong Kong (HKU)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB（4 年）</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（1 年）</span><small><b class=\"fee\">學費 HK$270,000（2027-28，待校方批准）</b></small><small>語言：雅思 7.0（單項 5.5）；托福 100</small><small>補錄輪截止：2027 年 2 月 26 日</small><small>專修：綜合、普通法 MCL、公司與金融法、合規與監管、仲裁、科技與知識產權、人權法、中國法、海事法、競爭法</small><small>另有社會科學碩士－犯罪學（學費 HK$216,300，2027/28 暫定）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（2 年，非法本讀）</span><small><b class=\"fee\">學費 HK$314,000／年（2027-28）</b></small><small>語言：雅思 7.5（單項 6.5、寫作 7）</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>JD 畢業可申 PCLL，走香港律師路線。</p>",
-   {
-    "group": "hk",
-    "chips": [
-     "QS 2027 第 11",
-     "香港"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://llm.law.hku.hk/llm/"
-    },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM／JD</b><br>LLM 全日制 1 年，2027 年 9 月入學學費 HK$270,000（待校方批准）；主輪 2026-12-04 已截止，補錄輪 2027-02-26 中午 12 時截止；須二級榮譽法學士或同等；競爭法、海事法方向收非法本。JD 2027-28 學費 HK$314,000／年。</p><p class=\"cd-source\">核對：2026-12-12。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
-   }
-  ],
-  [
-   "亞洲院校",
-   "香港中文大學",
-   "香港",
-   "<p class=\"ap-en\">The Chinese University of Hong Kong (CUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span><small>語言：雅思 7.0；托福 100</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">普通法、中國商法、AI 法等 LLM（1 年）</span><small><b class=\"fee\">學費 HK$211,200（全程，2027-28）</b></small><small>語言：雅思 6.5（法律史 LLM 頁）</small><small>2027-28 分三輪：1 月 31 日、2 月 28 日、4 月 9 日</small><small>專修：普通法（含刑法原理）、國際經濟法、中國商法、人工智能法、能源與環境法、法律史；雅思 6.5</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（24 個月）</span><small><b class=\"fee\">學費 HK$7,360／學分 × 72</b></small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span><small><b class=\"fee\">學費 HK$47,000（2026/27）</b></small></div></div></div>",
-   {
-    "group": "hk",
-    "chips": [
-     "QS 2027 第 18",
-     "香港"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.law.cuhk.edu.hk/app/master-of-laws-llm-in-common-law"
-    },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM 系列</b><br>LLM 2027/28 全課程 HK$211,200。另有中國商法、AI 法、能源與環境法、國際經濟法、法律史 LLM。PhD 學費 2026/27 HK$47,000。</p><p class=\"cd-source\">核對：2026-12-12。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
-   }
-  ],
-  [
-   "亞洲院校",
-   "香港城市大學",
-   "香港",
-   "<p class=\"ap-en\">City University of Hong Kong (CityUHK)</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">法學士 LLB</span></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士 LLM（24 或 30 學分）</span><small><b class=\"fee\">學費 HK$8,600／學分（2027）</b></small><small>非本地截止：2027 年 4 月 30 日</small><small>專修：綜合、普通法、公司與金融法、國際經濟法、知識產權與科技法、海事與運輸法（內地法本不可選中國法與比較法）；雅思 6.5 或六級 520</small><small>另有仲裁及爭議解決法學碩士、應用社會科學文學碩士－犯罪學</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">JD</b><div><span class=\"lv-n\">法律博士 JD（72 學分）</span><small>語言：雅思 7（單項 6.5）</small><small>截止：2027 年 5 月 31 日</small></div></div><div class=\"lv-row lv-phd\"><b class=\"lv-b\">博士</b><div><span class=\"lv-n\">法學博士 PhD</span></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>香港首個 JD；不少內地法官在此讀 LLM（學校官網）。</p>",
-   {
-    "group": "hk",
-    "chips": [
-     "QS 2027 第 52",
-     "香港"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.cityu.edu.hk/slw/prospective-students/postgraduate-programmes/master-laws-llm"
-    },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>LLM｜Master of Laws</b><br>2027 入學學費 HK$8,600／學分，最少 24 學分；非本地申請截止 2027 年 4 月 30 日。不收 IELTS Online、Indicator 等成績。</p><p class=\"cd-source\">核對：2026-12-12。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
-   }
-  ],
-  [
-   "亞洲院校",
-   "香港教育大學",
-   "香港",
-   "<p class=\"ap-en\">The Education University of Hong Kong (EdUHK)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">數碼管治法學碩士（1 年，普通話為主）</span><small><b class=\"fee\">學費 HK$219,500 全程（2027/28 暫定）</b></small><small>內容：數據私隱、人工智能、網絡犯罪</small><small>成績：認可學士即可申請，有工作經驗優先</small><small>語言：課程頁未列統一雅思線，須交英文陳述</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">法學碩士－國家安全法（1 年，英文）</span><small><b class=\"fee\">學費 HK$207,900 全程（2027/28 暫定）</b></small><small>語言：雅思 6／托福 80／六級 430</small></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>國家安全法教研中心開辦兩項法學碩士，須本人申請，或須面試（學校官網）。</p>",
-   {
-    "group": "hk",
-    "chips": [
-     "QS 綜合排名未列",
-     "香港"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://nslerc.eduhk.hk/zht/study/prospective-students/academic-programmes/llmdg"
-    },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>法學碩士（數碼管治）／法學碩士（國家安全法）</b><br>兩項均一年全日制。數碼管治 2027/28 非本地生全程港幣 219,500（可調整），國家安全法 2027/28 暫定港幣 207,900。須兩份推薦報告及中英文個人陳述，入圍或須面試；校方要求申請人本人辦理。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
-   }
-  ],
-  [
-   "亞洲院校",
-   "香港都會大學",
-   "香港",
-   "<p class=\"ap-en\">Hong Kong Metropolitan University (HKMU)</p><div class=\"lv\"><div class=\"lv-row lv-pg\"><b class=\"lv-b\">碩士</b><div><span class=\"lv-n\">社會科學碩士－犯罪學及社會政策研究（約 8 個月）</span><small><b class=\"fee\">學費 HK$121,800 全程（2027/28）</b></small><small>成績：認可學士或同等</small><small>語言：雅思 6／托福 79／六級 430</small></div></div></div><p class=\"ap-ex\"><b>專業地位：</b>港澳刑事相關碩士中學費最低之一；授社會科學學位，非法學學位（學校官網）。</p>",
-   {
-    "group": "hk",
-    "chips": [
-     "QS 綜合排名未列",
-     "香港"
-    ],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.hkmu.edu.hk/as/programmes-courses/tpg/msscf/"
-    },
-    "more": "<p class=\"cd-source\">官方說明｜中文摘要</p><p><b>社會科學碩士（犯罪學及社會政策研究）</b><br>一般修讀期約 8 個月，以英語為主；2026/27 全程港幣 120,150，2027/28 全程港幣 121,800。適合想讀犯罪治理、刑事政策而不限法學學位者。舊中國商法法律碩士已停辦。</p><p class=\"cd-source\">核對：2026-12-14。官方或第三方公開資料的中文摘要；註明「第三方」的數字以學校官網為準。</p>"
    }
   ],
   [
