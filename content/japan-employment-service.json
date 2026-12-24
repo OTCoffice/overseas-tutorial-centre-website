@@ -1,162 +1,453 @@
 {
-  "slug": "japan-employment-preparation",
-  "path": "/zh/services/japan-employment-preparation/",
-  "titleZh": "日本就業準備陪跑｜海外督導 OTC",
-  "summaryZh": "日本特定技能就業準備：方向評估、日語與技能考試計劃、費用預算、申請材料及面試準備。免費初步諮詢，正式陪跑按服務範圍報價。",
-  "shareImageZh": "/assets/social/japan-employment-preparation-share-20261124.png",
-  "socialImageVersion": "v=20261124-us-style",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "sections": [
-    {
-      "heading": "服務對象",
-      "paragraphs": [
-        "適合計劃赴日就業，希望有人協助安排學習、考試及求職準備的申請人。可從介護、食品加工等特定技能方向開始了解，按日語基礎、工作意向和預算制定準備計劃。高中在讀學生可先安排語言學習，赴日就業須符合年齡及其他申請要求。"
-      ]
-    },
-    {
-      "heading": "服務內容",
-      "paragraphs": [
-        "<strong>方向與預算：</strong>整理背景與工作意向，比較介護、食品加工等方向的要求，列出準備項目及啟動預算。",
-        "<strong>學習與考試：</strong>按目標行業整理日語及技能考試要求、官方報名資訊、考點與準備時間表。",
-        "<strong>材料與面試：</strong>整理個人履歷、申請文件清單及面試重點，提供修改建議和面試練習反饋。",
-        "<strong>進度與行前準備：</strong>按約定頻率跟進考試、面試及補件事項，整理聘用條件、住宿與赴日前待辦清單。"
-      ]
-    },
-    {
-      "heading": "交付項目",
-      "paragraphs": [
-        "服務可包括個人準備方案、考試與申請時間表、預算表、崗位條件比較表、文件修改反饋、面試練習及進度紀錄。具體項目、修改輪次、面試次數及跟進頻率，於開始前列入書面服務方案。"
-      ]
-    },
-    {
-      "heading": "流程",
-      "paragraphs": [
-        "① 初步諮詢：說明年齡、學歷或畢業時間、日語基礎、工作意向與預算。",
-        "② 確認方案：確認可協助事項、服務期限、交付內容及費用。",
-        "③ 委託陪跑：確認書面服務安排並支付約定費用後，開始正式準備。",
-        "④ 階段跟進：按時間表完成學習、考試、材料及面試準備，定期整理進度。"
-      ]
-    },
-    {
-      "heading": "費用",
-      "paragraphs": [
-        "<strong>免費初步諮詢：</strong>了解基本需求，說明可考慮的方向及服務範圍。",
-        "<strong>付費陪跑：</strong>個人方案、材料反饋、面試準備及持續跟進，按工作量與服務期限報價；委託前確認付款、取消及退款安排。",
-        "<strong>第三方費用：</strong>語言課程、考試、翻譯認證、體檢、簽證、機票及住宿等另計。陪跑服務中的學習安排，不含另行報讀的語言或技能培訓課程。"
-      ]
-    },
-    {
-      "heading": "服務說明",
-      "paragraphs": [
-        "OTC 提供規劃、資訊整理及申請準備陪跑。崗位推薦或招聘代辦不包含在本頁服務內；如需另行安排，須先確認承接機構、資質、服務範圍及費用。僱主負責錄用決定，主管機關負責簽證與在留審批，陪跑服務不承諾錄用、簽證或永住結果。法律意見及需特定資質辦理的事項，由相應專業人士處理。"
-      ]
-    }
+ "slug": "japan-employment-preparation",
+ "path": "/zh/services/japan-employment-preparation/",
+ "name": "日本就業",
+ "en": "Jobs in Japan for Graduates",
+ "titleZh": "日本就業｜留學生新卒、既卒、內定辭退、求職簽證與第二新卒｜海外督導 OTC",
+ "summaryZh": "只拿到不想去的內定，先上班還是再找一年？比較應屆身份、畢業後的在留簽證、補招渠道和面試說法，附特定技能路線。",
+ "parent": "/zh/services/categories/careers/jobs/",
+ "shareImageZh": "/assets/social/japan-employment-preparation-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "日本就業",
+ "directory": {
+  "title": "日本就業",
+  "subtitle": "內定取捨、應屆身份、在留簽證、求職渠道和面試。",
+  "searchPlaceholder": "搜尋 內定、既卒、簽證",
+  "groupTitle": "日本就業",
+  "tipLabel": "先說清楚",
+  "tip": "簽證以日本出入國在留管理廳公布為準。部分內容來自日本行政書士和人才公司的公開整理，已標為「資料來源」。",
+  "tabs": [
+   {
+    "id": "offer",
+    "label": "內定取捨",
+    "note": "先上班還是再找"
+   },
+   {
+    "id": "fresh",
+    "label": "應屆身份",
+    "note": "三年內仍可應徵"
+   },
+   {
+    "id": "visa",
+    "label": "在留簽證",
+    "note": "畢業後怎麼留日"
+   },
+   {
+    "id": "find",
+    "label": "求職渠道",
+    "note": "免費窗口和補招"
+   },
+   {
+    "id": "prep",
+    "label": "材料面試",
+    "note": "晚找怎麼解釋"
+   },
+   {
+    "id": "ssw",
+    "label": "特定技能",
+    "note": "不看學歷的路線"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務",
+    "note": "範圍、流程和費用"
+   }
   ],
-  "socialImageSource": "share-only",
-  "directory": {
-    "title": "日本就業準備陪跑｜海外督導 OTC",
-    "subtitle": "日本特定技能就業準備：方向評估、日語與技能考試計劃、費用預算、申請材料及面試準備。免費初步諮詢，正式陪跑按服務範圍報價。",
-    "searchPlaceholder": "搜尋關鍵詞",
-    "tabs": [
-      {
-        "id": "overview",
-        "label": "概況與選擇"
-      },
-      {
-        "id": "cost",
-        "label": "費用與服務"
-      },
-      {
-        "id": "apply",
-        "label": "申請與材料"
-      }
-    ],
-    "tip": "",
-    "groupTitle": "日本就業準備陪跑｜海外督導 OTC要點",
-    "cards": [
-      {
-        "id": "section-1",
-        "tab": "cost",
-        "region": "日本就業準備陪跑｜海外督導 ",
-        "badge": "01",
-        "title": "服務對象",
-        "chips": [],
-        "desc": "<p>適合計劃赴日就業，希望有人協助安排學習、考試及求職準備的申請人。可從介護、食品加工等特定技能方向開始了解，按日語基礎、工作意向和預算制定準備計劃。高中在讀學生可先安排語言學習，赴日就業須符合年齡及其他申請要求。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-2",
-        "tab": "cost",
-        "region": "日本就業準備陪跑｜海外督導 ",
-        "badge": "02",
-        "title": "服務內容",
-        "chips": [
-          "方向與預算",
-          "學習與考試",
-          "材料與面試"
-        ],
-        "desc": "<p><strong>方向與預算：</strong>整理背景與工作意向，比較介護、食品加工等方向的要求，列出準備項目及啟動預算。</p><p><strong>學習與考試：</strong>按目標行業整理日語及技能考試要求、官方報名資訊、考點與準備時間表。</p><p><strong>材料與面試：</strong>整理個人履歷、申請文件清單及面試重點，提供修改建議和面試練習反饋。</p><p><strong>進度與行前準備：</strong>按約定頻率跟進考試、面試及補件事項，整理聘用條件、住宿與赴日前待辦清單。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-3",
-        "tab": "overview",
-        "region": "日本就業準備陪跑｜海外督導 ",
-        "badge": "03",
-        "title": "交付項目",
-        "chips": [],
-        "desc": "<p>服務可包括個人準備方案、考試與申請時間表、預算表、崗位條件比較表、文件修改反饋、面試練習及進度紀錄。具體項目、修改輪次、面試次數及跟進頻率，於開始前列入書面服務方案。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-4",
-        "tab": "apply",
-        "region": "日本就業準備陪跑｜海外督導 ",
-        "badge": "04",
-        "title": "流程",
-        "chips": [],
-        "desc": "<p>① 初步諮詢：說明年齡、學歷或畢業時間、日語基礎、工作意向與預算。</p><p>② 確認方案：確認可協助事項、服務期限、交付內容及費用。</p><p>③ 委託陪跑：確認書面服務安排並支付約定費用後，開始正式準備。</p>",
-        "noteLabel": "提醒",
-        "note": "④ 階段跟進：按時間表完成學習、考試、材料及面試準備，定期整理進度。",
-        "wide": false
-      },
-      {
-        "id": "section-5",
-        "tab": "cost",
-        "region": "日本就業準備陪跑｜海外督導 ",
-        "badge": "05",
-        "title": "費用",
-        "chips": [
-          "免費初步諮詢",
-          "付費陪跑",
-          "第三方費用"
-        ],
-        "desc": "<p><strong>免費初步諮詢：</strong>了解基本需求，說明可考慮的方向及服務範圍。</p><p><strong>付費陪跑：</strong>個人方案、材料反饋、面試準備及持續跟進，按工作量與服務期限報價；委託前確認付款、取消及退款安排。</p><p><strong>第三方費用：</strong>語言課程、考試、翻譯認證、體檢、簽證、機票及住宿等另計。陪跑服務中的學習安排，不含另行報讀的語言或技能培訓課程。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      },
-      {
-        "id": "section-6",
-        "tab": "cost",
-        "region": "日本就業準備陪跑｜海外督導 ",
-        "badge": "06",
-        "title": "服務說明",
-        "chips": [],
-        "desc": "<p>OTC 提供規劃、資訊整理及申請準備陪跑。崗位推薦或招聘代辦不包含在本頁服務內；如需另行安排，須先確認承接機構、資質、服務範圍及費用。僱主負責錄用決定，主管機關負責簽證與在留審批，陪跑服務不承諾錄用、簽證或永住結果。法律意見及需特定資質辦理的事項，由相應專業人士處理。</p>",
-        "noteLabel": "",
-        "note": "",
-        "wide": false
-      }
-    ],
-    "footer": ""
-  },
-  "bodyFormat": "card-directory"
+  "cards": [
+   {
+    "tab": "offer",
+    "id": "accept",
+    "title": "先上班",
+    "region": "方案一",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先上班再轉 <i>Take the offer</i></span><span class=\"ap-v tbd\">看職務</span></p><p class=\"ap-en\">Start work, move later</p><div class=\"ap-tags\"><span>有收入</span><span>有在留</span><span>早點累積</span></div><div class=\"ap-g\"><b>適合</b><dl><dt>情況</dt><dd class=\"ap-yes\">存款不多，或在留快到期</dd><dt>職務</dt><dd class=\"ap-yes\">跟想做的行業沾得上邊</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>轉職</dt><dd class=\"ap-tbd\">頭一兩年轉職，走「第二新卒」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>職務能給你下一份工作要用的經驗，才值得先去。</p>"
+   },
+   {
+    "tab": "offer",
+    "id": "wait",
+    "title": "再找一年",
+    "region": "方案二",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業後續找 <i>Keep looking</i></span><span class=\"ap-v tbd\">要有底</span></p><p class=\"ap-en\">Decline and search again</p><div class=\"ap-tags\"><span>先算存款</span><span>學校推薦</span><span>時間有限</span></div><div class=\"ap-g\"><b>適合</b><dl><dt>情況</dt><dd class=\"ap-yes\">有明確目標行業，履歷也能補強</dd><dt>存款</dt><dd class=\"ap-yes\">撐得住一年房租和生活費</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>在留</dt><dd class=\"ap-no\">留學簽到期前要換成求職用簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問學校肯不肯出推薦信，拿不到就別輕易放掉手上的內定。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan84.html"
+    },
+    "more": "<h4>中文摘要</h4><p>日本大學畢業的留學生，在留狀況沒有問題並有學校推薦等，可改為求職用的「特定活動」，每次 6 個月，可更新一次，合計最長 1 年。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan84.html\" target=\"_blank\" rel=\"noopener\">出入國在留管理廳：畢業後求職</a></li></ul>"
+   },
+   {
+    "tab": "offer",
+    "id": "both",
+    "title": "兩邊並行",
+    "region": "方案三",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拿著內定續找 <i>Do both</i></span><span class=\"ap-v ok\">多數人適用</span></p><p class=\"ap-en\">Keep the offer while applying</p><div class=\"ap-tags\"><span>冬春補招</span><span>定好期限</span><span>及早告知</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>現在</dt><dd class=\"ap-yes\">繼續投冬春補招的公司</dd><dt>期限</dt><dd>給自己訂一個最後決定日</dd><dt>換公司</dt><dd>決定後馬上通知原公司</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>答覆期限太緊，先書面請公司延幾天，再利用這段時間投遞。</p>"
+   },
+   {
+    "tab": "offer",
+    "id": "decline",
+    "title": "答應能反悔",
+    "region": "內定辭退",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">內定辭退 <i>Withdrawing</i></span><span class=\"ap-v ok\">可以辭退</span></p><p class=\"ap-en\">Withdrawing after acceptance</p><div class=\"ap-tags\"><span>提前兩週</span><span>盡早通知</span><span>留書面</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>法律</dt><dd class=\"ap-yes\">承諾後仍可辭退，提前 2 週提出</dd><dt>依據</dt><dd>民法第 627 條</dd></dl></div><div class=\"ap-g\"><b>做法</b><dl><dt>通知</dt><dd>先打電話，再發郵件留底</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>法律上可以，但公司已為你花了人力，越早說越好。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://jsite.mhlw.go.jp/nisizinkarasumaoike-kyoto-plaza/home/shinsotsu/kyu-shoku/kosokoso_00003.html"
+    },
+    "more": "<h4>中文摘要</h4><p>內定屬附解約權的勞動契約。即使交了內定承諾書，依職業選擇自由和民法第 627 條，提前兩週以上提出辭退，法律上一般沒有問題；仍應盡快聯絡公司。個別合約有爭議時，請向勞動局或律師查詢。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://jsite.mhlw.go.jp/nisizinkarasumaoike-kyoto-plaza/home/shinsotsu/kyu-shoku/kosokoso_00003.html\" target=\"_blank\" rel=\"noopener\">京都新卒應援中心：內定之後</a></li></ul>"
+   },
+   {
+    "tab": "offer",
+    "id": "check",
+    "title": "簽前要看",
+    "region": "內定文件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">內定文件 <i>Before you sign</i></span><span class=\"ap-v no\">別急著簽</span></p><p class=\"ap-en\">Read the conditions first</p><div class=\"ap-tags\"><span>勞動條件</span><span>職務內容</span><span>勤務地</span></div><div class=\"ap-g\"><b>要核對</b><dl><dt>職務</dt><dd class=\"ap-no\">實際做甚麼，能不能辦到工作簽</dd><dt>薪資</dt><dd>基本工資、固定加班費分開看</dd><dt>地點</dt><dd>會不會調店、輪班、住宿費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>請公司給勞動條件通知書，只看口頭承諾不要答應。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hataraku.metro.tokyo.lg.jp/shiryo/r7_2-4_naiteityunokensyuu.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>內定後企業不可拒絕你辭退；公司若反過來逼你辭退，不要當場答應，先向學校就職課或勞動諮詢窗口求助。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.hataraku.metro.tokyo.lg.jp/shiryo/r7_2-4_naiteityunokensyuu.pdf\" target=\"_blank\" rel=\"noopener\">東京都：內定須知</a></li></ul>"
+   },
+   {
+    "tab": "offer",
+    "id": "compare",
+    "title": "三問自己",
+    "region": "快速判斷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">快速判斷 <i>Three questions</i></span><span class=\"ap-v tbd\">逐條答</span></p><p class=\"ap-en\">Decide in ten minutes</p><div class=\"ap-tags\"><span>存款</span><span>在留</span><span>方向</span></div><div class=\"ap-g\"><b>問自己</b><dl><dt>存款</dt><dd>沒有收入能撐幾個月？</dd><dt>在留</dt><dd>留學簽哪天到期？</dd><dt>方向</dt><dd>這份工作三年後用得上嗎？</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三題有兩題答不上，先保住內定再說。</p>"
+   },
+   {
+    "tab": "fresh",
+    "id": "three",
+    "title": "畢業三年",
+    "region": "新卒身份",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新卒身份 <i>New-graduate track</i></span><span class=\"ap-v ok\">仍可應徵</span></p><p class=\"ap-en\">Up to three years after graduation</p><div class=\"ap-tags\"><span>三年內</span><span>看公司</span><span>查募集條件</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>國家指引</dt><dd class=\"ap-yes\">畢業後至少 3 年可應徵新卒名額</dd><dt>性質</dt><dd class=\"ap-tbd\">要求企業盡力做到，並非強制</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>應屆身份不會在畢業當天作廢，但每家公司不同，先看募集條件。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mhlw.go.jp/content/11602000/000747545.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>厚生勞動省依青少年雇用促進法，要求企業讓畢業後三年內的人也能應徵應屆名額。這屬於指引，公司是否接受要看各自的募集條件。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.mhlw.go.jp/content/11602000/000747545.pdf\" target=\"_blank\" rel=\"noopener\">厚生勞動省：畢業三年內</a></li></ul>"
+   },
+   {
+    "tab": "fresh",
+    "id": "kisotsu",
+    "title": "既卒應徵",
+    "region": "畢業未就職",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業未就職 <i>Graduated, no job yet</i></span><span class=\"ap-v tbd\">會被問原因</span></p><p class=\"ap-en\">What employers will ask</p><div class=\"ap-tags\"><span>空白期</span><span>說清原因</span><span>拿出成果</span></div><div class=\"ap-g\"><b>會被問</b><dl><dt>原因</dt><dd>為甚麼在學時沒有定下來</dd><dt>期間</dt><dd>這段時間做了甚麼</dd></dl></div><div class=\"ap-g\"><b>怎麼答</b><dl><dt>交換</dt><dd class=\"ap-yes\">講學到甚麼、為何影響時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有交換、畢業設計這類具體理由，比「沒準備好」有說服力。</p>"
+   },
+   {
+    "tab": "fresh",
+    "id": "second",
+    "title": "第二新卒",
+    "region": "短期轉職",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">短期轉職 <i>Early-career move</i></span><span class=\"ap-v ok\">有這條路</span></p><p class=\"ap-en\">Changing jobs in the first years</p><div class=\"ap-tags\"><span>有在職經驗</span><span>不必重頭</span><span>看離職理由</span></div><div class=\"ap-g\"><b>一般指</b><dl><dt>對象</dt><dd>畢業後工作約三年內轉職的人</dd><dt>優勢</dt><dd class=\"ap-yes\">已懂日本職場基本做法</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>簽證</dt><dd class=\"ap-no\">新職務要符合在留資格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這是招聘市場的說法，沒有法定定義，各公司年限不同。</p>"
+   },
+   {
+    "tab": "fresh",
+    "id": "stay",
+    "title": "延畢再找",
+    "region": "就職留年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">就職留年 <i>Extra year at school</i></span><span class=\"ap-v tbd\">先算學費</span></p><p class=\"ap-en\">Delaying graduation</p><div class=\"ap-tags\"><span>保住在學</span><span>多付學費</span><span>問學校</span></div><div class=\"ap-g\"><b>好處</b><dl><dt>身份</dt><dd class=\"ap-yes\">仍以在學生身份應徵</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>費用</dt><dd class=\"ap-no\">多一年學費和生活費</dd><dt>在留</dt><dd class=\"ap-tbd\">留學簽更新要有合理原因</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業設計已經交了的人通常辦不到，先問教務處。</p>"
+   },
+   {
+    "tab": "fresh",
+    "id": "cal28",
+    "title": "28 屆日程",
+    "region": "2027 年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2028 年 3 月畢業 <i>Class of 2028</i></span><span class=\"ap-v ok\">三個日期</span></p><p class=\"ap-en\">Official timetable</p><div class=\"ap-tags\"><span>3 月</span><span>6 月</span><span>10 月</span></div><div class=\"ap-g\"><b>政府日程</b><dl><dt>說明會</dt><dd class=\"ap-score\">2027 年 3 月 1 日起</dd><dt>面試</dt><dd class=\"ap-score\">2027 年 6 月 1 日起</dd><dt>正式內定</dt><dd class=\"ap-score\">2027 年 10 月 1 日起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>明年重新找，就要跟這一屆一起競爭，實際上很多公司 6 月前已開始選人。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://offerbox.jp/company/jinji-zine/open-date/"
+    },
+    "more": "<h4>中文摘要</h4><p>2028 年 3 月畢業的學生沿用原日程：2027 年 3 月 1 日起宣傳，6 月 1 日起選考，10 月 1 日起正式內定。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://offerbox.jp/company/jinji-zine/open-date/\" target=\"_blank\" rel=\"noopener\">就活日程說明</a></li></ul>"
+   },
+   {
+    "tab": "fresh",
+    "id": "cal29",
+    "title": "29 屆提前",
+    "region": "2028 年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2029 年 3 月畢業 <i>Class of 2029</i></span><span class=\"ap-v tbd\">日程改了</span></p><p class=\"ap-en\">New timetable</p><div class=\"ap-tags\"><span>3 月面試</span><span>7 月內定</span><span>提前三月</span></div><div class=\"ap-g\"><b>新日程</b><dl><dt>面試</dt><dd class=\"ap-score\">2028 年 3 月 1 日起</dd><dt>正式內定</dt><dd class=\"ap-score\">2028 年 7 月 1 日起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大二、大三的同學別照學長姐的時間表走。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou_yousei/20261215guideline/leaflet_s.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>2028 年度起畢業的學生：企業宣傳不限時間；面試選考由畢業前一年度的 3 月 1 日起；正式內定由畢業年度的 7 月 1 日起。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.cas.go.jp/jp/seisaku/shushoku_katsudou_yousei/20261215guideline/leaflet_s.pdf\" target=\"_blank\" rel=\"noopener\">內閣官房：2028 年度起的求職日程</a></li></ul>"
+   },
+   {
+    "tab": "visa",
+    "id": "when",
+    "title": "四月入職",
+    "region": "申請時間",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請時間 <i>Timing</i></span><span class=\"ap-v no\">一月底前</span></p><p class=\"ap-en\">Change of status for April</p><div class=\"ap-tags\"><span>12 月 1 日起</span><span>1 月底前</span><span>卒業見込</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>遞交</dt><dd class=\"ap-score\">前一年 12 月 1 日至 1 月底</dd><dt>文件</dt><dd class=\"ap-yes\">未畢業可先交畢業預定證明</dd></dl></div><div class=\"ap-g\"><b>領證</b><dl><dt>最後</dt><dd>拿到畢業證明後才發新卡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>年前還在猶豫的人，要把這個時間一起算進去。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://corp.careerlink.asia/ryuugakusei-saiyou/"
+    },
+    "more": "<h4>中文摘要</h4><p>四月入職的留學生，入管廳請申請人於前一年 12 月 1 日至 1 月底遞交在留資格變更。可先用畢業預定證明申請，標準處理時間 1 至 2 個月。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://corp.careerlink.asia/ryuugakusei-saiyou/\" target=\"_blank\" rel=\"noopener\">留學生就職與在留手續整理</a></li></ul>"
+   },
+   {
+    "tab": "visa",
+    "id": "gjk",
+    "title": "技人國",
+    "region": "文職專業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">技術人文國際 <i>Engineer / Humanities</i></span><span class=\"ap-v tbd\">看職務</span></p><p class=\"ap-en\">Office and professional work</p><div class=\"ap-tags\"><span>要對口</span><span>辦公職務</span><span>可續簽</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>職務</dt><dd class=\"ap-yes\">企劃、營業、翻譯、技術、行政</dd></dl></div><div class=\"ap-g\"><b>不行</b><dl><dt>只做</dt><dd class=\"ap-no\">端菜、收銀、清潔、理貨</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>服務業公司也能辦，關鍵是你實際做的工作，不是公司行業。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/content/001450260.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>以餐飲店為例，技人國不能從事調理和接待；店舖管理要看具體情況；店舖經營分析、管理一類可以。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.moj.go.jp/isa/content/001450260.pdf\" target=\"_blank\" rel=\"noopener\">出入國在留管理廳：餐飲店在留資格對照</a></li></ul>"
+   },
+   {
+    "tab": "visa",
+    "id": "n2",
+    "title": "日語新規",
+    "region": "2026 年起",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中小公司新規 <i>Proof of Japanese</i></span><span class=\"ap-v ok\">日本畢業免交</span></p><p class=\"ap-en\">B2 rule since April 2026</p><div class=\"ap-tags\"><span>4 月 15 日起</span><span>第 3、4 類</span><span>對人業務</span></div><div class=\"ap-g\"><b>要交</b><dl><dt>誰</dt><dd>中小公司的對人語言職務</dd><dt>證明</dt><dd class=\"ap-score\">N2 或 BJT 400 分以上</dd></dl></div><div class=\"ap-g\"><b>免交</b><dl><dt>學歷</dt><dd class=\"ap-yes\">日本的大學、專門學校畢業</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在日本讀完大學，畢業證就能代替 N2；公司面試另有要求。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://solution-supporter.jp/gijinkoku-japanese-language-requirement/"
+    },
+    "more": "<h4>中文摘要</h4><p>2026 年 4 月 15 日起，第 3、4 類公司聘人主要以語言從事對人業務，須提交 B2 程度證明。日本的大學、高等專門學校或專門學校畢業，視為已達到。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://solution-supporter.jp/gijinkoku-japanese-language-requirement/\" target=\"_blank\" rel=\"noopener\">行政書士：日語要件整理</a></li></ul>"
+   },
+   {
+    "tab": "visa",
+    "id": "t46",
+    "title": "服務業簽",
+    "region": "特定活動",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特定活動 46 號 <i>Designated Activities 46</i></span><span class=\"ap-v ok\">可做接待</span></p><p class=\"ap-en\">Service work for graduates</p><div class=\"ap-tags\"><span>日本學位</span><span>N1</span><span>正職</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷</dt><dd class=\"ap-score\">日本的大學或研究所畢業等</dd><dt>日語</dt><dd class=\"ap-score\">N1 或 BJT 480 分以上</dd></dl></div><div class=\"ap-g\"><b>可以做</b><dl><dt>範圍</dt><dd class=\"ap-yes\">接待、店舖、現場兼管理和翻譯</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>手上是服務業內定、又要站店面的，先看自己符不符合這一條。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00038.html"
+    },
+    "more": "<h4>中文摘要</h4><p>日本的大學等畢業、日語達 N1 或 BJT 480 分以上的人，可從事活用日語溝通的廣泛工作，包括技人國不允許的接待業務；只做清潔等單純作業不可。報酬須與日本人同等以上。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00038.html\" target=\"_blank\" rel=\"noopener\">出入國在留管理廳：特定活動 46 號</a></li></ul>"
+   },
+   {
+    "tab": "visa",
+    "id": "seek",
+    "title": "求職簽",
+    "region": "畢業後一年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特定活動（求職） <i>Job-hunting status</i></span><span class=\"ap-v tbd\">要推薦信</span></p><p class=\"ap-en\">Up to one year after graduation</p><div class=\"ap-tags\"><span>6 個月</span><span>可更新一次</span><span>學校推薦</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>求職</dt><dd class=\"ap-score\">在學時已開始，畢業後繼續</dd><dt>推薦</dt><dd class=\"ap-score\">畢業學校出具推薦信</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>最長</dt><dd class=\"ap-yes\">合計 1 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>現在就把投遞、說明會、面試記錄留好，申請時用得上。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan84.html"
+    },
+    "more": "<h4>中文摘要</h4><p>日本大學等畢業後可申請求職用在留資格，6 個月，可更新一次。其後參加地方政府合資格的就職支援計劃，還可能再留一年。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/resources/nyukan_nyukan84.html\" target=\"_blank\" rel=\"noopener\">出入國在留管理廳：畢業後求職</a></li></ul>"
+   },
+   {
+    "tab": "visa",
+    "id": "hold",
+    "title": "等入職簽",
+    "region": "內定待機",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">內定待機 <i>Waiting to start</i></span><span class=\"ap-v ok\">可以留日</span></p><p class=\"ap-en\">Between offer and start date</p><div class=\"ap-tags\"><span>有內定</span><span>等入職</span><span>可兼職</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>入職</dt><dd class=\"ap-score\">內定後 1 年內，且畢業後 1 年 6 個月內</dd></dl></div><div class=\"ap-g\"><b>兼職</b><dl><dt>上限</dt><dd class=\"ap-yes\">獲准後每週 28 小時內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業後才拿到下一年四月的內定，就用這一種銜接。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00013.html"
+    },
+    "more": "<h4>中文摘要</h4><p>畢業前或求職期間取得內定的人，可申請留到入職為止。條件是內定後一年內、畢業後一年六個月內入職，且公司承諾定期聯絡。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/resources/nyuukokukanri07_00013.html\" target=\"_blank\" rel=\"noopener\">出入國在留管理廳：內定者</a></li></ul>"
+   },
+   {
+    "tab": "find",
+    "id": "winter",
+    "title": "冬春補招",
+    "region": "還有名額",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">年後補招 <i>Late recruitment</i></span><span class=\"ap-v ok\">還來得及</span></p><p class=\"ap-en\">January to March openings</p><div class=\"ap-tags\"><span>中小企業</span><span>地方公司</span><span>補辭退缺</span></div><div class=\"ap-g\"><b>去哪找</b><dl><dt>學校</dt><dd class=\"ap-yes\">就職課的補招名單</dd><dt>窗口</dt><dd class=\"ap-yes\">新卒應援中心的留學生角</dd><dt>公司</dt><dd>官網招聘頁仍寫「募集中」的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有人辭退內定就會空出位置，過年後別停投。</p>"
+   },
+   {
+    "tab": "find",
+    "id": "tokyo",
+    "title": "東京中心",
+    "region": "四谷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">東京外國人雇用服務中心 <i>Tokyo</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Employment Service Center</p><div class=\"ap-tags\"><span>留學生</span><span>職業介紹</span><span>面試會</span></div><div class=\"ap-g\"><b>資料</b><dl><dt>地址</dt><dd>新宿區四谷 1-6-1 四谷塔 13 樓</dd><dt>電話</dt><dd class=\"ap-score\">03-5361-8722</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國家開辦，不收費，帶學生證和在留卡去登記。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mhlw.go.jp/stf/newpage_12638.html"
+    },
+    "more": "<h4>中文摘要</h4><p>外國人雇用服務中心為留學生提供職業諮詢與介紹、就職講座、實習和面試會。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.mhlw.go.jp/stf/newpage_12638.html\" target=\"_blank\" rel=\"noopener\">厚生勞動省：外國人雇用服務中心</a></li></ul>"
+   },
+   {
+    "tab": "find",
+    "id": "osaka",
+    "title": "大阪中心",
+    "region": "梅田",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大阪外國人雇用服務中心 <i>Osaka</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Employment Service Center</p><div class=\"ap-tags\"><span>留學生</span><span>職業介紹</span><span>面試會</span></div><div class=\"ap-g\"><b>資料</b><dl><dt>地址</dt><dd>北區角田町 8-47 阪急 Grand 大樓 16 樓</dd><dt>電話</dt><dd class=\"ap-score\">06-7709-9465</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>關西的學生先去這裡，京都另有新卒應援中心。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mhlw.go.jp/stf/newpage_12638.html"
+    },
+    "more": "<h4>中文摘要</h4><p>外國人雇用服務中心為留學生提供職業諮詢與介紹、就職講座、實習和面試會。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.mhlw.go.jp/stf/newpage_12638.html\" target=\"_blank\" rel=\"noopener\">厚生勞動省：外國人雇用服務中心</a></li></ul>"
+   },
+   {
+    "tab": "find",
+    "id": "nagoya",
+    "title": "名古屋",
+    "region": "錦二丁目",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">名古屋外國人雇用服務中心 <i>Nagoya</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Employment Service Center</p><div class=\"ap-tags\"><span>留學生</span><span>職業介紹</span><span>製造業多</span></div><div class=\"ap-g\"><b>資料</b><dl><dt>地址</dt><dd>中區錦 2-14-25 Yamaichi 大樓 8 樓</dd><dt>電話</dt><dd class=\"ap-score\">052-855-3770</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進製造業和貿易公司的，可以把愛知也放進名單。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mhlw.go.jp/content/000498084.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>厚生勞動省公布的外國人雇用服務中心和留學生角一覽，含各地地址和電話。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.mhlw.go.jp/content/000498084.pdf\" target=\"_blank\" rel=\"noopener\">厚生勞動省：留學生窗口名單</a></li></ul>"
+   },
+   {
+    "tab": "find",
+    "id": "fukuoka",
+    "title": "福岡中心",
+    "region": "天神",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">福岡外國人雇用服務中心 <i>Fukuoka</i></span><span class=\"ap-v ok\">可線上</span></p><p class=\"ap-en\">Employment Service Center</p><div class=\"ap-tags\"><span>留學生</span><span>線上諮詢</span><span>面試練習</span></div><div class=\"ap-g\"><b>資料</b><dl><dt>地址</dt><dd>中央區天神 1-4-2 Elgala 辦公樓 12 樓</dd><dt>電話</dt><dd class=\"ap-score\">092-716-8608</dd></dl></div><div class=\"ap-g\"><b>對象</b><dl><dt>畢業後</dt><dd class=\"ap-yes\">持專業類在留資格，3 年內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>登記後可線上諮詢和練習面試。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://jsite.mhlw.go.jp/fukuoka-roudoukyoku/hw/fuzoku_kikan/ryuugakusei.html"
+    },
+    "more": "<h4>中文摘要</h4><p>福岡中心協助應屆或下一年度畢業的留學生，以及持專業技術類在留資格、畢業三年內的人，並提供線上諮詢和面試練習。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://jsite.mhlw.go.jp/fukuoka-roudoukyoku/hw/fuzoku_kikan/ryuugakusei.html\" target=\"_blank\" rel=\"noopener\">福岡外國人雇用服務中心</a></li></ul>"
+   },
+   {
+    "tab": "find",
+    "id": "local",
+    "title": "各地窗口",
+    "region": "新卒應援",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新卒應援中心 <i>Graduate support offices</i></span><span class=\"ap-v ok\">畢業也能用</span></p><p class=\"ap-en\">Local graduate offices</p><div class=\"ap-tags\"><span>札幌仙台</span><span>橫濱京都</span><span>三年內</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>橫濱</dt><dd class=\"ap-yes\">設留學生角，改文件、練面試</dd><dt>對象</dt><dd class=\"ap-score\">在學及畢業約 3 年內的外國人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不在大城市也有窗口，去之前先打電話預約。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://jsite.mhlw.go.jp/kanagawa-hellowork/list/yokohama_shinsotsu_00016.html"
+    },
+    "more": "<h4>中文摘要</h4><p>橫濱的留學生角協助介紹對口工作、修改應徵文件和練習面試。對象是大學、短大、高專、專修學校的留學生（日語學校除外）和畢業後約三年內的外國人。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://jsite.mhlw.go.jp/kanagawa-hellowork/list/yokohama_shinsotsu_00016.html\" target=\"_blank\" rel=\"noopener\">橫濱新卒應援中心：留學生</a></li></ul>"
+   },
+   {
+    "tab": "prep",
+    "id": "es",
+    "title": "應徵表",
+    "region": "自我介紹",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">應徵表 <i>Entry sheet</i></span><span class=\"ap-v ok\">先改這份</span></p><p class=\"ap-en\">What to write</p><div class=\"ap-tags\"><span>一件事</span><span>講數字</span><span>說結果</span></div><div class=\"ap-g\"><b>要寫</b><dl><dt>在學成果</dt><dd class=\"ap-yes\">挑一件事講清楚：問題、做法、結果</dd><dt>應徵理由</dt><dd>寫這家公司，不寫行業空話</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>交換經歷要寫你做成了甚麼，不只寫去了哪裡。</p>"
+   },
+   {
+    "tab": "prep",
+    "id": "gap",
+    "title": "解釋晚找",
+    "region": "面試必問",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">面試必問 <i>Why so late</i></span><span class=\"ap-v tbd\">三句講完</span></p><p class=\"ap-en\">Explaining a late start</p><div class=\"ap-tags\"><span>交換</span><span>畢設</span><span>現在行動</span></div><div class=\"ap-g\"><b>順序</b><dl><dt>第一句</dt><dd>當時專心做甚麼</dd><dt>第二句</dt><dd class=\"ap-yes\">做出甚麼成果</dd><dt>第三句</dt><dd class=\"ap-yes\">現在為何選這家公司</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要道歉，也不要說別家沒錄取。</p>"
+   },
+   {
+    "tab": "prep",
+    "id": "service",
+    "title": "用好經驗",
+    "region": "服務業內定",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">服務業經驗 <i>Using service experience</i></span><span class=\"ap-v ok\">能轉文職</span></p><p class=\"ap-en\">From shop floor to office</p><div class=\"ap-tags\"><span>客訴</span><span>外客</span><span>排班管理</span></div><div class=\"ap-g\"><b>可轉向</b><dl><dt>營業</dt><dd class=\"ap-yes\">客戶溝通和成交紀錄</dd><dt>人事</dt><dd>排班、帶新人</dd><dt>企劃</dt><dd>促銷和來客數據</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>真的先去上班，第一天起就記下數字，轉職時直接寫進履歷。</p>"
+   },
+   {
+    "tab": "ssw",
+    "id": "base",
+    "title": "特定技能",
+    "region": "不看學歷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特定技能 1 號 <i>Specified Skilled Worker</i></span><span class=\"ap-v ok\">不看學歷</span></p><p class=\"ap-en\">Skills test route</p><div class=\"ap-tags\"><span>18 歲以上</span><span>技能試</span><span>日語試</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>考試</dt><dd class=\"ap-score\">行業技能試和日語試合格</dd><dt>時間</dt><dd class=\"ap-tbd\">1 號合計最長 5 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日本的大學畢業生先看技人國和 46 號，這條留給沒有大學學歷的人。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinjapan.go.jp/ja/work-in-japan/employment/status.html"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/insights/japan-specified-skilled-worker-guide/"
+    },
+    "more": "<h4>中文摘要</h4><p>特定技能 1 號須年滿 18 歲，通過行業技能試驗和日語試驗，合計在留最長 5 年，報酬與日本人同等以上。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.studyinjapan.go.jp/ja/work-in-japan/employment/status.html\" target=\"_blank\" rel=\"noopener\">日本留學資訊網：在留資格</a></li></ul>"
+   },
+   {
+    "tab": "ssw",
+    "id": "care",
+    "title": "日本介護",
+    "region": "照護工作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">照護工作 <i>Care work</i></span><span class=\"ap-v ok\">有專頁</span></p><p class=\"ap-en\">Care worker route</p><div class=\"ap-tags\"><span>技能試</span><span>介護日語</span><span>可考證</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>要求</dt><dd>考試、日語和之後考介護福祉士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想長期留在照護行業的，看專頁的升級路線。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-care-worker/"
+    }
+   },
+   {
+    "tab": "ssw",
+    "id": "hotel",
+    "title": "日本酒店",
+    "region": "前台接待",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">前台接待 <i>Hotel work</i></span><span class=\"ap-v ok\">有專頁</span></p><p class=\"ap-en\">Hotel front desk</p><div class=\"ap-tags\"><span>技人國</span><span>宿泊技能</span><span>前台</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>要求</dt><dd>前台走哪張簽證、日語到甚麼程度</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>內定是酒店業的，先看這頁核對職務。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-hotel-work/"
+    }
+   },
+   {
+    "tab": "svc",
+    "id": "section-1",
+    "title": "服務對象",
+    "region": "誰適合",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">誰適合 <i>Who we help</i></span><span class=\"ap-v ok\">免費初談</span></p><p class=\"ap-en\">Who this is for</p><div class=\"ap-tags\"><span>在日留學生</span><span>既卒轉職</span><span>赴日求職</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>應屆</dt><dd class=\"ap-yes\">內定取捨、補招和下一輪求職</dd><dt>海外</dt><dd class=\"ap-yes\">介護、食品加工等赴日就業準備</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>高中在讀的先學日語，赴日就業要符合年齡等條件。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "section-2",
+    "title": "服務內容",
+    "region": "求職協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">求職協助 <i>What we do</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">CV, applications and interview</p><div class=\"ap-tags\"><span>日文履歷</span><span>代投跟進</span><span>模擬面試</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>應徵表、履歷書、職務經歷書</dd><dt>投遞</dt><dd>整理職缺，以你名義投遞並跟進</dd><dt>面試</dt><dd>常見問題和敬語練習</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證由公司或行政書士辦理，我們幫你把資料備齊。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "section-3",
+    "title": "交付項目",
+    "region": "拿到甚麼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拿到甚麼 <i>Deliverables</i></span><span class=\"ap-v ok\">寫進方案</span></p><p class=\"ap-en\">What you receive</p><div class=\"ap-tags\"><span>時間表</span><span>職缺比較</span><span>修改意見</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>計劃</dt><dd>求職和考試時間表、預算表</dd><dt>反饋</dt><dd>文件修改、面試練習、進度紀錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>修改幾輪、面試幾次，開始前都寫進書面方案。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "section-4",
+    "title": "委託流程",
+    "region": "四步",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四步 <i>How it works</i></span><span class=\"ap-v ok\">先談後付</span></p><p class=\"ap-en\">Four steps</p><div class=\"ap-tags\"><span>初談</span><span>確認方案</span><span>開始跟進</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>第一步</dt><dd>說明學校、畢業時間、日語和目標</dd><dt>第二步</dt><dd>確認範圍、期限和報價</dd><dt>第三步</dt><dd>簽資料保密承諾，付款後開始</dd><dt>第四步</dt><dd>按時間表跟進</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒確定的可以先留空，初談不用給證件號碼。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "section-5",
+    "title": "費用說明",
+    "region": "評估報價",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">費用 <i>Fees</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">What it costs</p><div class=\"ap-tags\"><span>初談免費</span><span>按量報價</span><span>第三方另付</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>初步諮詢</dt><dd class=\"ap-yes\">免費</dd><dt>正式協助</dt><dd>按工作量和期限評估報價</dd><dt>另付</dt><dd class=\"ap-tbd\">考試、翻譯、簽證、機票、住宿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>付款、取消和退款安排，委託前書面寫清楚。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "section-6",
+    "title": "服務界線",
+    "region": "先說清楚",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先說清楚 <i>Limits</i></span><span class=\"ap-v no\">不保證錄用</span></p><p class=\"ap-en\">What we do not promise</p><div class=\"ap-tags\"><span>公司決定</span><span>入管審批</span><span>專業人士</span></div><div class=\"ap-g\"><b>不承諾</b><dl><dt>結果</dt><dd class=\"ap-no\">錄用、簽證和永住都不能保證</dd></dl></div><div class=\"ap-g\"><b>轉介</b><dl><dt>法律</dt><dd>勞動或簽證爭議由當地專業人士處理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>誰跟你說保證內定、保證下簽，都先別付錢。<span id=\"contact\"></span></p>"
+   }
+  ]
+ },
+ "bodyFormat": "card-directory"
 }

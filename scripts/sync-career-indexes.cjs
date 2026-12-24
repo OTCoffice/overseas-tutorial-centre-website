@@ -74,8 +74,8 @@ for (const file of ['search/index.html', 'zh/search/index.html']) {
     if (!parents[item.url] || !item.title.includes('陪跑')) continue;
     if (summaries.has(item.url)) Object.assign(item, summaries.get(item.url));
     else if (item.url === '/zh/services/japan-employment-preparation/') {
-      item.title = '日本就業準備';
-      item.desc = '日本特定技能就業方向、日語及技能考試、費用、申請材料與面試準備。';
+      item.title = '日本就業';
+      item.desc = '留學生內定取捨、應屆身份、畢業後在留簽證、補招渠道與面試，附特定技能路線。';
     }
   }
   for (const { url, title, desc } of members) {
