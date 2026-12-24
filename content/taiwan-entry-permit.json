@@ -47,14 +47,14 @@
    {
     "id": "docs",
     "label": "文件費用",
-    "desc": "護照、照片、在學證明、規費、時間、停留、效期、機票",
+    "desc": "護照、照片、在學證明、規費、代辦、時間、停留、效期、機票",
     "heroNote": "NT$600 起",
     "anchor": "sec-docs"
    },
    {
     "id": "steps",
     "label": "申請步驟",
-    "desc": "線上登錄、核准付款、紙本申請、入國登記",
+    "desc": "線上登錄、核准付款、紙本申請、出發地點、入國登記",
     "heroNote": "全程網上",
     "anchor": "sec-steps"
    },
@@ -66,7 +66,7 @@
     "anchor": "sec-svc"
    }
   ],
-  "footer": "<p>以上整理自內政部移民署「大陸地區人民旅居國外或香港澳門申請來臺從事觀光活動須知」，以官方最新公布為準。核對：2026-12-18。申請由本人在移民署系統提交；OTC 可免費幫忙核對材料。</p>",
+  "footer": "<p>以上整理自內政部移民署「大陸地區人民旅居國外或香港澳門申請來臺從事觀光活動須知」，以官方最新公布為準。核對：2026-12-18。申請由本人在移民署系統提交；OTC 免費看資格，代辦收費見「代辦服務」。</p>",
   "cards": [
    {
     "group": "who",
@@ -211,6 +211,20 @@
    {
     "group": "docs",
     "tab": "docs",
+    "id": "doc-agent",
+    "region": "臺灣",
+    "title": "代辦服務",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Application support</i></span><span class=\"ap-v ok\">人民幣 950</span></p><p class=\"ap-en\">Entry permit application support</p><div class=\"ap-tags\"><span>每人每次</span><span>資格先免費看</span><span>全程網上</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">人民幣 950 元</dd><dt>包括</dt><dd class=\"ap-yes\">核對資格、整理材料、協助填表上傳、跟進補件</dd><dt>另付</dt><dd>移民署規費，核准後自行刷卡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先免費看資格，合資格再收費；批不批由移民署決定。</p>",
+    "more": "<h4>流程</h4><p>先告訴我們旅居國家、居留類別、住了多久、計劃赴臺日期，免費看是否合資格。確認辦理後備齊護照、居留證明、照片等材料，由我們整理並協助填表上傳，有補件通知就跟進到出結果。</p><h4>費用</h4><p>代辦費人民幣 950 元，每人每次計。移民署規費、翻譯及公證等第三方費用另付。審批結果由移民署決定，不保證核准。</p><p class=\"cd-source\">OTC 服務說明，更新：2026-12-24。</p>",
+    "primary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%BE%A6%E8%B5%B4%E8%87%BA%E8%AD%89%E4%BB%B6%E4%BB%A3%E8%BE%A6%EF%BC%9A"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
     "id": "doc-time",
     "region": "臺灣",
     "title": "審核時間",
@@ -304,6 +318,20 @@
     "primary": {
      "label": "官方說明",
      "href": "https://www.immigration.gov.tw/5385/7244/7250/7257/7266/36086"
+    }
+   },
+   {
+    "group": "steps",
+    "tab": "steps",
+    "id": "st-depart",
+    "region": "臺灣",
+    "title": "出發地點",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">行程 <i>Departure point</i></span><span class=\"ap-v tbd\">先看路線</span></p><p class=\"ap-en\">Where to depart from</p><div class=\"ap-tags\"><span>國外出發</span><span>港澳出發</span><span>大陸另需證件</span></div><div class=\"ap-g\"><b>路線</b><dl><dt>國外、港澳</dt><dd class=\"ap-yes\">持入臺證及護照前往</dd><dt>大陸出發</dt><dd class=\"ap-tbd\">大陸邊檢另查往來臺灣通行證及簽注</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機票訂國外或港澳出發，不要從大陸直飛。</p>",
+    "more": "<h4>大陸規定</h4><p>《中國公民往來台灣地區管理辦法》：大陸居民前往臺灣，憑公安機關簽發的旅行證件通行；未持有旅行證件的，邊防檢查站有權阻止出入境。</p><h4>移民署提示</h4><p>計劃從大陸地區來臺的申請人，須先向大陸當局或旅行社查詢是否要辦「大陸居民往來臺灣通行證」等手續。</p><p class=\"cd-source\">官方規定的中文摘要，核對：2026-12-24。</p><ul><li><a href=\"https://www.nia.gov.cn/n741440/n741547/c757556/content.html\" target=\"_blank\" rel=\"noopener\">國家移民管理局：中國公民往來台灣地區管理辦法</a></li><li><a href=\"https://csts.immigration.gov.tw/HKMO/home\" target=\"_blank\" rel=\"noopener\">移民署：線上申辦注意事項</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nia.gov.cn/n741440/n741547/c757556/content.html"
     }
    },
    {
