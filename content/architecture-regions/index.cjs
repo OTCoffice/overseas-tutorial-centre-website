@@ -1,6 +1,6 @@
 // 建築留學分區資料：meta.cjs＋四份名單＋architecture.json 已核對詳卡 → 各區卡片
 const fs = require('fs'), path = require('path');
-const meta = require('./meta.cjs'), base = require('../architecture.json'), FEES = require('./fees.cjs'), usedFee = new Set();
+const meta = require('./meta.cjs'), base = require('../architecture.json'), FEES = { ...require('./fees.cjs'), ...require('./fees-usa.cjs') }, usedFee = new Set();
 const BASE = '/zh/subject-planning/architecture/';
 const old = base.directory.cards.filter(c => c.small), used = new Set();
 const NAAB = 'https://naab.org/accredited-programs', RUK = 'https://www.riba.org/learn/become-an-architect/validated-schools-uk', RIN = 'https://www.riba.org/education-cpd-and-careers/riba-validation/international-validated-schools', LAM = 'https://lam.gov.my/node/564';
@@ -52,7 +52,7 @@ function region(m) {
     const len = X.len ? X.len : m.slug === 'uk' && r.prog === '1' ? '3 年' : m.slug === 'uk' && r.prog === '2' ? '2 年' : m.len;
     const rows = [['學費', fee], ['學制', len], ['授課', lang], ['入學', m.slug === 'uk' && r.prog === '1' && !X.len ? '看高中成績，多數要作品集' : m.req], ...(cert && badge !== cert ? [['認證', cert]] : []), ['服務費', free ? '學生免付' : '評估報價']];
     const src = [...(X.ms ? [link('學費出處：碩士，學校或日本私學機構資料（日文）', X.ms)] : []), ...(F[1] ? [link('學費出處：' + F[1], F[2])] : []), ...(r.host ? [link(r.zh + ' 官網', 'https://' + r.host + '/')] : []), ...(riba ? [link('RIBA 認證名單', m.slug === 'uk' && r.grp !== '愛爾蘭' ? RUK : RIN)] : []), ...(code && CODE_SRC[r.prog] === 2 ? [link('LAM 認可課程', LAM)] : []), ...(usa ? [link('NAAB 課程名錄', NAAB)] : [])].join('');
-    const note = X.ms ? '私立學費為第一年合計，已含入學金；碩士按他校畢業生計算，第二年起不用再付入學金。' : code ? (riba ? 'RIBA 認證按課程認定，有效期以 RIBA 名單為準。' : 'LAM 認可按課程和期限認定，報名前核對是否續認。') : usa ? 'NAAB 按課程認證，報讀的學位要在名錄內。' : '課程名稱、學費和門檻每年會變，評估時按你想讀的課程逐項核對。';
+    const note = X.note ? X.note + 'NAAB 按課程認證，報讀的學位要在名錄內。' : X.ms ? '私立學費為第一年合計，已含入學金；碩士按他校畢業生計算，第二年起不用再付入學金。' : code ? (riba ? 'RIBA 認證按課程認定，有效期以 RIBA 名單為準。' : 'LAM 認可按課程和期限認定，報名前核對是否續認。') : usa ? 'NAAB 按課程認證，報讀的學位要在名錄內。' : '課程名稱、學費和門檻每年會變，評估時按你想讀的課程逐項核對。';
     cards.push({ small: true, group: g, tab: g, id: `${m.slug}-${i}`, title: r.zh, en: r.en, loc: r.loc, badge, prog, rows,
       more: `<h4>${esc(r.zh)} ${esc(r.en)}</h4><p>${esc(prog)}</p><ul>${rows.map(([k, v]) => `<li>${k}：${esc(v)}</li>`).join('')}</ul><p>${note}</p><p>學校報名費、學費及簽證費另付。</p><p class="cd-source">OTC 整理，核對：2026-12-23。以學校當年公告為準。</p><ul>${src}</ul>`,
       secondary: { label: free ? '免費申請' : '委託申請', href: ask(r.zh, prog) } });
