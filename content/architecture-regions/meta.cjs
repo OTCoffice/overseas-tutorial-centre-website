@@ -3,8 +3,8 @@
 const R = ['RIBA 海外認證名單', 'https://www.riba.org/education-cpd-and-careers/riba-validation/international-validated-schools'];
 const N = 'https://www.riba.org/learn/become-an-architect/validated-schools-uk', T = '以官網為準';
 module.exports = [
- { slug:'japan', zh:'日本', en:'Japan', area:'as', range:'國立 ¥535,800／年；私立首年約 ¥149–209 萬', len:'修士 2 年；本科 4 年', lang:'日語為主', req:'本科建築相關；多數校內考或書面審查＋面試', fee:T,
-   facts:[['學費','國立大學標準額 ¥535,800／年，個別學校已調漲；私立本科首年約 ¥149–209 萬，已含入學金'],['語言','多數用日語，藝大、理工類也看英文；少數有英語學位'],['認證','日本大學等設 JABEE 建築系學士修士認定']], hl:'先查專攻和教授方向，再決定要不要先當研究生。', src:[['JABEE 建築系認定','https://jabee.org/doc/nintei2024.pdf']] },
+ { slug:'japan', zh:'日本', en:'Japan', area:'as', range:'國立 ¥535,800／年；私立碩士首年多在 ¥99–155 萬', len:'修士 2 年；本科 4 年', lang:'日語為主', req:'本科建築相關；多數校內考或書面審查＋面試', fee:T,
+   facts:[['學費','國立大學標準額 ¥535,800／年，個別學校已調漲；私立首年已含入學金：碩士多在 ¥99–155 萬（美術大學 ¥181–221 萬），本科約 ¥149–209 萬'],['語言','多數用日語，藝大、理工類也看英文；少數有英語學位'],['認證','日本大學等設 JABEE 建築系學士修士認定']], hl:'先查專攻和教授方向，再決定要不要先當研究生。', src:[['JABEE 建築系認定','https://jabee.org/doc/nintei2024.pdf']] },
  { slug:'south-korea', zh:'韓國', en:'South Korea', area:'as', range:'國立約 ₩330–660 萬／年', len:'本科 5 年制；碩士 2 年起', lang:'韓語為主', req:'本科看高中成績；碩士多要建築相關背景、作品集', fee:T,
    facts:[['學費','國立約 ₩330–660 萬／年（第三方）；私立較高，各校自定'],['學制','建築專業學位是五年制本科，或兩年以上研究生課程'],['認證','考建築師要讀 KAAB 認證課程，報名前查有效期']], hl:'同一所學校常有「建築學」和「建築工程」兩個系，想做設計要報前者。', src:[['國民大學 KAAB 說明','https://archi.kookmin.ac.kr/construct/kaab']] },
  { slug:'taiwan', zh:'台灣', en:'Taiwan', area:'as', range:'約 NT$45,000–62,000／學期', len:'本科 4–5 年；碩士 2 年起', lang:'中文', req:'按身份走僑港澳生、外國生等不同管道', fee:'僑港澳生比照本地；外國生約兩倍',
