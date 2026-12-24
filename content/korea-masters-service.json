@@ -48,7 +48,7 @@
         "label": "申請服務"
       }
     ],
-    "searchPlaceholder": "搜尋行銷、傳媒、校名或語言",
+    "searchPlaceholder": "搜尋行銷、時尚、校名或語言",
     "tipLabel": "申請準備",
     "tip": "先確定課程與授課語言，再比對資格、文件和截止日；語學堂結業不等於碩士錄取。",
     "groupTitle": "全部要點",
@@ -304,6 +304,42 @@
           "href": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf#page=50"
         },
         "group": "design"
+      },
+      {
+        "id": "fashion-skku",
+        "tab": "學科規劃",
+        "group": "fashion",
+        "region": "時尚碩士 · 一般大學院",
+        "title": "成均館大學｜服裝學系時尚行銷",
+        "chips": [
+          "TOPIK 5 級",
+          "要面試",
+          "QS 2027 第 108"
+        ],
+        "desc": "<p>時尚行銷是服裝學系的四個方向之一，研讀消費行為、行銷策略和流通。想做品牌、採購或市場，這個方向較對口。學費約 ₩979 萬／學期。</p>",
+        "more": "<p><strong>方向</strong>　服裝產品開發、時尚設計、時尚美學與文化、時尚行銷，首爾人文社科校區上課。</p><p><strong>入學</strong>　TOPIK 5 級以上，以韓語面試；簡章未列作品集要求。</p><p><strong>課程</strong>　研究生課有時尚行銷策略、時尚流通策略和消費者研究等研討課，另有服裝構成、時尚設計專題。</p><p><strong>學費</strong>　學系屬藝術學院，按簡章藝術類標準為每學期 ₩9,790,000，入學金 ₩1,198,000；實際以錄取後的繳費單為準。</p><p class=\"cd-src\">來源：成均館大學 2027 春季第二輪一般大學院國際生簡章及服裝學系研究生課程表的中文整理。核對日期 2026-12-24。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://oiss.skku.edu/oiss/admission_graduate.do?articleNo=227487&attachNo=204339&mode=download"
+        }
+      },
+      {
+        "id": "fashion-khu",
+        "tab": "學科規劃",
+        "group": "fashion",
+        "region": "時尚碩士 · 一般大學院",
+        "title": "慶熙大學｜服裝學碩士",
+        "chips": [
+          "TOPIK 4 級",
+          "線上面試",
+          "QS 2027 第 309"
+        ],
+        "desc": "<p>只以「服裝學」一個專業招生，設計、打版和行銷不分開報名。報名前先看指導教授的研究方向。學費約 ₩534 萬／學期，按人文社科類收。</p>",
+        "more": "<p><strong>入學</strong>　首爾校區。TOPIK 4 級以上，或符合簡章所列的其他韓語條件；審書面材料，另設線上面試，簡章未列作品集要求。</p><p><strong>課程</strong>　本科部設打版、立體剪裁、創意工作室和畢業時裝展。碩士開哪些實作課，要向學系索取當期課表。</p><p><strong>學費</strong>　2026 年標準：每學期 ₩5,338,000，入學金 ₩1,000,000，另有雜費 ₩42,000；2027 年或有調整。</p><p class=\"cd-src\">來源：慶熙大學 2027 春季一般大學院國際生簡章及服裝學系本科介紹的中文整理。核對日期 2026-12-24。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://kr.object.gov-ncloudstorage.com/khu-bucket/homepage/upload/notice/2027_foreignerAdmission_koreng.pdf"
+        }
       },
       {
         "id": "section-education",
@@ -979,6 +1015,11 @@
       {
         "id": "design",
         "label": "設計碩士"
+      },
+      {
+        "id": "fashion",
+        "label": "時尚碩士",
+        "desc": "成均館大學、慶熙大學"
       },
       {
         "id": "education",
