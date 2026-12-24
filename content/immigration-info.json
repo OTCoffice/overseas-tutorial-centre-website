@@ -74,6 +74,27 @@
         "group": "north-america"
       },
       {
+       "tab": "na",
+       "region": "美國",
+       "badge": "藝術人才",
+       "title": "藝術簽證",
+       "chips": [
+        "O-1B",
+        "音樂人",
+        "設計師"
+       ],
+       "desc": "音樂人、畫家、設計師出國工作與定居：美國個人才藝工簽及傑出人才、英國全球人才，另有法德日澳；附證據準備。",
+       "primary": {
+        "label": "官方說明",
+        "href": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement"
+       },
+       "secondary": {
+        "label": "查看專頁",
+        "href": "/zh/services/artist-visa/"
+       },
+       "group": "north-america"
+      },
+      {
         "tab": "na",
         "region": "美國",
         "badge": "綠卡",
