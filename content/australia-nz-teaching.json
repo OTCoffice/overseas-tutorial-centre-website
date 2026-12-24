@@ -604,10 +604,10 @@
    "code": "西悉尼大學",
    "title": "中學教學碩士",
    "chips": [
-    "2 年",
-    "Kingswood 校區"
+    "1.5–2 年",
+    "Penrith 校區"
    ],
-   "intro": "西悉尼大學中學教學碩士讀兩年，另設理科及科技方向。",
+   "intro": "西悉尼大學中學教學碩士讀一年半到兩年，另設理科及科技方向（兩年）。",
    "facts": [
     [
      "排名",
@@ -615,7 +615,7 @@
     ],
     [
      "學費",
-     "約 A$35,070／年（第三方資料）"
+     "A$36,824／年（校方確認）"
     ],
     [
      "成績",
@@ -637,23 +637,86 @@
      "中學教學碩士及理科方向均列於 AITSL 認證名單。"
     ],
     [
-     "學費",
-     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+     "校方回覆",
+     "招生處 2026-12-24 郵件確認：在 Penrith 校區面授，兩個方向的國際生學費都是每年 A$36,824。國際生課程代碼 057369G，理科方向 095774A。"
     ]
    ],
    "sources": [
     [
      "AITSL 認證課程名單",
      "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
-    ],
-    [
-     "第三方課程庫（學費）",
-     "https://www.hotcoursesabroad.com/study/course/australia/master-of-teaching-secondary/1150144/program.html"
     ]
    ],
    "en": "Western Sydney University",
    "courseEn": "Master of Teaching (Secondary)",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "uts",
+   "subject": "au",
+   "region": "澳洲 · 悉尼",
+   "badge": "教師碩士",
+   "code": "悉尼科技大學",
+   "title": "中學教學碩士",
+   "chips": [
+    "2 年",
+    "市區校區"
+   ],
+   "intro": "悉尼科技大學中學教學碩士讀兩年，在悉尼市區校區面授，持學生簽證可以讀。",
+   "facts": [
+    [
+     "排名",
+     "QS 2027 第 87（並列）"
+    ],
+    [
+     "學費",
+     "A$35,255／年（2027，校方確認）"
+    ],
+    [
+     "成績",
+     "相關學士；可教英文、數學、理科、人文社會"
+    ],
+    [
+     "語言",
+     "雅思 7.5（聽說 8、讀寫 7）；托福 102"
+    ],
+    [
+     "開學",
+     "2027 年 7 月（4 月 30 日截止）"
+    ]
+   ],
+   "url": "https://www.uts.edu.au/for-students/admissions-entry/eligibility/english-language-requirements",
+   "details": [
+    [
+     "學費",
+     "招生處 2026-12-24 郵件確認：2027 年每學期 A$17,627.50，四個學期合計約 A$70,510；學費每年可能調整。"
+    ],
+    [
+     "語言",
+     "雅思總分 7.5，聽說各 8、讀寫各 7；托福總分 102（聽 28、說 26、讀 24、寫 27）。成績須在開學前兩年內。"
+    ],
+    [
+     "成績",
+     "本科須有對應任教科目，並符合新南威爾士州教育標準局的科目要求，逐個申請人評核。"
+    ],
+    [
+     "代碼",
+     "課程 C04255，國際生課程代碼 080952M。"
+    ]
+   ],
+   "sources": [
+    [
+     "UTS：英語要求",
+     "https://www.uts.edu.au/for-students/admissions-entry/eligibility/english-language-requirements"
+    ],
+    [
+     "AITSL 認證課程名單",
+     "https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs"
+    ]
+   ],
+   "en": "University of Technology Sydney",
+   "courseEn": "Master of Teaching in Secondary Education",
+   "checked": "2026-12-24"
   },
   {
    "id": "acu",
@@ -1447,57 +1510,6 @@
    "checked": "2026-12-23"
   },
   {
-   "id": "murdoch",
-   "subject": "au",
-   "region": "澳洲 · 珀斯",
-   "badge": "教師碩士",
-   "code": "莫道克大學",
-   "title": "中學教學碩士",
-   "chips": [
-    "2 年",
-    "偏遠地區"
-   ],
-   "intro": "莫道克大學中學教學碩士讀兩年，每年第一學期開學，珀斯屬偏遠地區類別。",
-   "facts": [
-    [
-     "排名",
-     "QS 2027 第 422"
-    ],
-    [
-     "學費",
-     "以官方為準（各課程庫數字不一）"
-    ],
-    [
-     "成績",
-     "相關學士，任教科目學分須達標"
-    ],
-    [
-     "語言",
-     "以官方為準"
-    ],
-    [
-     "開學",
-     "2027 年第一學期"
-    ]
-   ],
-   "url": "https://www.murdoch.edu.au/course/postgraduate/m1391",
-   "details": [
-    [
-     "學費",
-     "課程庫金額由 A$33,000 到 A$54,000 不等，不可直接引用，須向校方確認。"
-    ]
-   ],
-   "sources": [
-    [
-     "Murdoch University：Master of Teaching (Secondary)",
-     "https://www.murdoch.edu.au/course/postgraduate/m1391"
-    ]
-   ],
-   "en": "Murdoch University",
-   "courseEn": "Master of Teaching (Secondary)",
-   "checked": "2026-12-23"
-  },
-  {
    "id": "adelaide",
    "subject": "au",
    "region": "澳洲 · 阿德萊德",
@@ -1686,7 +1698,7 @@
     ],
     [
      "學費",
-     "約 A$36,000／年（2026，第三方資料）"
+     "A$36,000／年（2027，校方確認）"
     ],
     [
      "成績",
@@ -1694,37 +1706,41 @@
     ],
     [
      "語言",
-     "雅思 7.5（聽說 8、讀寫 7）；托福以官方為準"
+     "雅思 7.5（聽說 8、讀寫 7）；不收托福"
     ],
     [
      "開學",
-     "2027 年 2 月"
+     "2027 年 8 月 9 日（2 月班已截止）"
     ]
    ],
    "url": "https://www.canberra.edu.au/course/EDM101/2/2027",
    "details": [
     [
      "語言",
-     "雅思總分 7.5，聽說各 8，其他不低於 7。"
+     "雅思總分 7.5，聽說各 8，其他不低於 7；不收托福。在澳洲、新西蘭、英國、美國、加拿大或愛爾蘭讀完高中，或讀滿三年並取得本科學位，可免英語考試。"
     ],
     [
      "學費",
-     "卡上金額取自第三方課程庫，遞交前向校方確認。"
+     "招生處 2026-12-23 郵件確認：2027 年國際生每年 A$36,000，兩年制，課程代碼 097655C。"
+    ],
+    [
+     "獎學金",
+     "遞交申請時自動評核，常見減免為學費的 10% 或 20%。"
+    ],
+    [
+     "申請",
+     "2 月班已截止；8 月班日期未公布，2026 年同期為 6 月 7 日截止，可作參考。"
     ]
    ],
    "sources": [
     [
      "University of Canberra：Master of Secondary Teaching",
      "https://www.canberra.edu.au/course/EDM101/2/2027"
-    ],
-    [
-     "第三方課程庫（學費）",
-     "https://www.idp.com/universities-and-colleges/university-of-canberra/master-of-secondary-teaching/PRG-AU-00296171/"
     ]
    ],
    "en": "University of Canberra",
    "courseEn": "Master of Secondary Teaching",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "id": "cdu",
@@ -2969,7 +2985,7 @@
    "id": "au-more",
    "subject": "au",
    "title": "未列入的澳洲院校",
-   "body": "<p>以上 31 所按<a href=\"https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs\" target=\"_blank\" rel=\"noopener\">AITSL 認證名單</a>逐校整理。以下院校也有認證的中學教學碩士，但暫不做卡片：</p><ul><li><strong>只有網課：</strong>查爾斯特大學、中央昆士蘭大學。學生簽證須到校上課，一般不能讀。</li><li><strong>國際生名額或學費待核：</strong>悉尼科技大學、聯邦大學、南昆士蘭大學、新英格蘭大學、Avondale 大學、Tabor、Eastern College Australia、Christian Heritage College。</li></ul>"
+   "body": "<p>以上 31 所按<a href=\"https://www.aitsl.edu.au/teaching-and-leading/become-a-teacher/accredited-teaching-programs\" target=\"_blank\" rel=\"noopener\">AITSL 認證名單</a>逐校整理。以下院校也有認證的中學教學碩士，但暫不做卡片：</p><ul><li><strong>只有網課：</strong>查爾斯特大學、中央昆士蘭大學。學生簽證須到校上課，一般不能讀。</li><li><strong>暫不收國際生：</strong>莫道克大學（校方 2026-12-24 回覆；小學教學碩士預計 2028 年第一學期起收）。</li><li><strong>國際生名額或學費待核：</strong>聯邦大學、南昆士蘭大學、新英格蘭大學、Avondale 大學、Tabor、Eastern College Australia、Christian Heritage College。</li></ul>"
   },
   {
    "id": "nz-more",
