@@ -170,6 +170,42 @@
         }
       },
       {
+        "id": "border-iv-pause",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "面談暫停",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">移民簽證 <i>Immigrant visa interviews</i></span><span class=\"ap-v no\">仍受影響</span></p><p class=\"ap-en\">Worldwide interview pause since Aug 2026</p><div class=\"ap-tags\"><span>配偶簽證</span><span>綠卡面談</span><span>未婚妻簽證</span></div><div class=\"ap-g\"><b>現在怎麼辦</b><dl><dt>開始</dt><dd class=ap-fee>2026 年 8 月下旬起</dd><dt>範圍</dt><dd>各使領館的移民簽證面談</dd><dt>恢復</dt><dd class=ap-tbd>沒有公布統一日期，各館不同</dd><dt>不受影響</dt><dd class=ap-yes>旅遊、學生、短期工作簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別取消案件；護照、體檢、警察紀錄的有效期先列表盯住。</p>",
+        "more": "<p>美國國務院 2026 年 8 月下旬起暫停全球移民簽證面談，讓領事官員接受公共負擔審查培訓，原已排定的面談改期。截至 11 月下旬的公開資料，仍未見全球恢復日期，各使領館完成培訓後自行恢復。未婚妻（夫）K-1 由使館移民簽證組處理，部分申請人也遇到改期，以各館通知為準。</p><p class=\"cd-src\">來源：Fragomen、Boundless 及美國移民律師事務所整理（2026-08 至 2026-11）。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/immigrate.html"
+        }
+      },
+      {
+        "id": "border-social",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "社交帳號",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">填表申報 <i>DS-160 social media</i></span><span class=\"ap-v tbd\">要如實填</span></p><p class=\"ap-en\">Handles used in the last five years</p><div class=\"ap-tags\"><span>五年內</span><span>停用也算</span><span>不交密碼</span></div><div class=\"ap-g\"><b>怎麼填</b><dl><dt>範圍</dt><dd class=ap-fee>近五年用過的帳號</dd><dt>選單</dt><dd>約 20 個平台，沒列的另有欄位</dd><dt>要填的</dt><dd class=ap-yes>用戶名，不用給密碼</dd><dt>漏報</dt><dd class=ap-no>可能被視為隱瞞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帳號內容、工作學歷要和表格對得上。</p>",
+        "more": "<p>DS-160 要求填寫近五年使用過的社交平台及用戶名，表上有固定選單，未列平台可在另一欄補充。學生及交流類（F、M、J）申請人另須把帳號設為公開。已停用或刪除的帳號，只要在五年內用過也應如實填寫。</p><p class=\"cd-src\">來源：美國國務院常見問答及公開報導。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://ceac.state.gov/genniv/"
+        }
+      },
+      {
+        "id": "border-j1-home",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "返國兩年",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">交流簽證 <i>J-1 212(e)</i></span><span class=\"ap-v tbd\">分國家</span></p><p class=\"ap-en\">Two-year home residency rule</p><div class=\"ap-tags\"><span>先查名單</span><span>看 DS-2019</span><span>可申請豁免</span></div><div class=\"ap-g\"><b>誰受限</b><dl><dt>台灣申請人</dt><dd class=ap-tbd>依最新技能清單逐項核對</dd><dt>大陸、韓國</dt><dd class=ap-yes>2024 年已移出技能清單</dd><dt>菲律賓</dt><dd class=ap-no>仍可能受限</dd><dt>政府資助</dt><dd class=ap-no>不論國籍都受限</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想之後轉工作簽證或綠卡的，出發前就要查清楚。</p>",
+        "more": "<p>部分 J-1 交流訪客結束項目後，須先回國住滿兩年，才能申請 H、L 工作簽證或移民。美國國務院 2024 年 12 月 9 日更新技能清單，中國大陸、韓國、印度等多國移出；由政府資助的項目仍受限制。是否適用以 DS-2019 及領事判斷為準，可申請豁免。</p><p class=\"cd-src\">來源：美國國務院公告（2024-12-09）及多所大學國際辦公室。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/study/exchange/waiver-of-the-exchange-visitor.html"
+        }
+      },
+      {
         "id": "section-1",
         "tab": "purpose",
         "region": "赴美目的",
