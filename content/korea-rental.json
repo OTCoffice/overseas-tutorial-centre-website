@@ -1,0 +1,179 @@
+{
+ "slug": "korea-rental",
+ "path": "/zh/services/korea-rental/",
+ "name": "韓國租房",
+ "en": "Korea Rental Contracts",
+ "titleZh": "韓國租房合約丟了怎麼補｜中介副本、確定日期紀錄、轉租房東同意｜海外督導 OTC",
+ "summaryZh": "韓國租約遺失怎麼補：中介保存 5 年副本、房東留底、居民中心確定日期紀錄；附轉租要房東同意、同意書寫法和押金風險。",
+ "parent": "/zh/services/categories/living/",
+ "shareImageZh": "/assets/social/korea-rental-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "韓國租房",
+ "directory": {
+  "title": "韓國租房",
+  "subtitle": "合約補發、轉租規則和押金留證。",
+  "searchPlaceholder": "搜尋 合約、轉租、押金",
+  "groupTitle": "韓國租房",
+  "tipLabel": "先說清楚",
+  "tip": "一般資料整理，不是法律意見。押金或轉租有爭議時，請找韓國律師或法律扶助機構。",
+  "tabs": [
+   {
+    "id": "copy",
+    "label": "合約補發"
+   },
+   {
+    "id": "sub",
+    "label": "轉租規則"
+   },
+   {
+    "id": "safe",
+    "label": "押金留證"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "copy",
+    "id": "agent",
+    "title": "找中介",
+    "region": "原來的中",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">原來的中介 <i>Original agent</i></span><span class=\"ap-v ok\">先找這裡</span></p><p class=\"ap-en\">Ask for the filed copy</p><div class=\"ap-tags\"><span>保存 5 年</span><span>要副本</span><span>帶證件</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>依據</dt><dd class=\"ap-yes\">中介要保存合約 5 年</dd><dt>帶甚麼</dt><dd>護照或外國人登錄證、房屋地址</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>當初有中介就最簡單，直接請他影印或掃描一份。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.newsis.com/view/NISX20221028_0002065873"
+    },
+    "more": "<h4>中文摘要</h4><p>一般由中介辦理的租約，房東、租客和中介各存一份，中介自簽約日起要保存 5 年，可以要求提供副本。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.newsis.com/view/NISX20221028_0002065873\" target=\"_blank\" rel=\"noopener\">紐西斯：合約遺失處理</a></li></ul>"
+   },
+   {
+    "tab": "copy",
+    "id": "owner",
+    "title": "找房東",
+    "region": "房東那一",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">房東那一份 <i>Landlord copy</i></span><span class=\"ap-v ok\">同時問</span></p><p class=\"ap-en\">Ask the landlord</p><div class=\"ap-tags\"><span>拍照也行</span><span>兩頁都要</span><span>看蓋章</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>請對方</dt><dd>拍下或掃描整份合約，連特約條款</dd><dt>核對</dt><dd>押金、月租、日期、雙方簽章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>房東現在是跟你要合約，也可以反過來請他把手上那份傳給你。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041"
+    },
+    "more": "<h4>中文摘要</h4><p>可依次找房東、中介、不動產交易管理系統、居民中心或登記所；辦過租房貸款的，也可以問銀行有沒有留副本。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041\" target=\"_blank\" rel=\"noopener\">第三方：副本去哪找</a></li></ul>"
+   },
+   {
+    "tab": "copy",
+    "id": "fixed",
+    "title": "確定日期",
+    "region": "居民中心",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">居民中心 <i>Fixed-date record</i></span><span class=\"ap-v ok\">能查紀錄</span></p><p class=\"ap-en\">확정일자 record</p><div class=\"ap-tags\"><span>本人申請</span><span>看有沒有辦過</span><span>可查內容</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>去哪</dt><dd>當初辦理的居民中心或登記所</dd><dt>申請</dt><dd class=\"ap-score\">임대차 정보제공 요청</dd></dl></div><div class=\"ap-g\"><b>用處</b><dl><dt>證明</dt><dd class=\"ap-yes\">簽約日、押金和確定日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>辦過確定日期才有這條紀錄。它不等於原合約，但能證明租約存在。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.homehappyhelper.com/2026/12/lease-contract-lost-reissue.html"
+    },
+    "more": "<h4>中文摘要</h4><p>沒有「合約補發」這個窗口，最接近的做法是向辦理確定日期的機構申請租賃資料。租約當事人可以查閱或取得機構保存的合約資料。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.homehappyhelper.com/2026/12/lease-contract-lost-reissue.html\" target=\"_blank\" rel=\"noopener\">第三方：引住宅租賃保護法</a></li></ul>"
+   },
+   {
+    "tab": "copy",
+    "id": "report",
+    "title": "申報紀錄",
+    "region": "租賃申報",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">租賃申報 <i>Lease report</i></span><span class=\"ap-v tbd\">有申報才有</span></p><p class=\"ap-en\">Real estate transaction system</p><div class=\"ap-tags\"><span>網上查</span><span>看申報證明</span><span>押金月租</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>去哪</dt><dd>不動產交易管理系統</dd><dt>找甚麼</dt><dd class=\"ap-score\">주택 임대차 신고필증</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽約後有申報過租賃的，可以下載申報證明做佐證。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://rtms.molit.go.kr"
+    },
+    "more": "<h4>中文摘要</h4><p>租賃申報證明列有押金、月租和期間，可作為輔助證明。沒有申報過就查不到。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://rtms.molit.go.kr\" target=\"_blank\" rel=\"noopener\">不動產交易管理系統</a></li></ul>"
+   },
+   {
+    "tab": "copy",
+    "id": "resign",
+    "title": "能重簽嗎",
+    "region": "雙方同意",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">雙方同意 <i>Re-signing</i></span><span class=\"ap-v tbd\">小心寫</span></p><p class=\"ap-en\">Replacement copy</p><div class=\"ap-tags\"><span>照原條件</span><span>註明遺失</span><span>寫原日期</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>做法</dt><dd class=\"ap-yes\">寫明原簽約日、原條件、因遺失補立</dd></dl></div><div class=\"ap-g\"><b>不要</b><dl><dt>別這樣</dt><dd class=\"ap-no\">當成新約重簽，或自己補簽房東的名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>找不到副本才走這步。日期寫錯，押金的先後順位可能受影響。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041"
+    },
+    "more": "<h4>中文摘要</h4><p>合約遺失不代表租約失效，不必急著重簽。找不到副本時，可按原簽約日和原條件補立一份作遺失確認用。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041\" target=\"_blank\" rel=\"noopener\">第三方：重簽注意</a></li></ul>"
+   },
+   {
+    "tab": "sub",
+    "id": "consent",
+    "title": "房東同意",
+    "region": "民法 6",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">民法 629 條 <i>Landlord consent</i></span><span class=\"ap-v no\">一定要有</span></p><p class=\"ap-en\">Subletting needs consent</p><div class=\"ap-tags\"><span>事先取得</span><span>寫成文字</span><span>全屋或一房</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>原則</dt><dd class=\"ap-no\">沒有房東同意不能轉租</dd><dt>後果</dt><dd class=\"ap-no\">房東可以解除租約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先拿到房東同意，再收下一位租客的錢。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
+    },
+    "more": "<h4>中文摘要</h4><p>轉租合約在原租客和新租客之間有效，但原租客未經房東同意不能轉租；違反時房東可解除租約。法院對沒有背信的特殊情況有例外，要看個案。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租的限制</a></li></ul>"
+   },
+   {
+    "tab": "sub",
+    "id": "letter",
+    "title": "同意書",
+    "region": "寫清五項",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寫清五項 <i>Consent letter</i></span><span class=\"ap-v ok\">照著寫</span></p><p class=\"ap-en\">What to write</p><div class=\"ap-tags\"><span>地址</span><span>期間</span><span>簽名</span></div><div class=\"ap-g\"><b>要寫</b><dl><dt>房屋</dt><dd>完整地址和房號</dd><dt>人</dt><dd>原租客、新租客、房東</dd><dt>錢</dt><dd>押金、月租交給誰</dd><dt>期間</dt><dd>不超過原租約到期日</dd><dt>簽章</dt><dd class=\"ap-yes\">三方簽名和日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>聊天紀錄也要留，但有簽名的同意書最清楚。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
+    },
+    "more": "<h4>中文摘要</h4><p>法律沒有規定同意的格式。為免爭議，建議寫成書面，列明轉租的範圍、期間、人和付款方式。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租</a></li></ul>"
+   },
+   {
+    "tab": "sub",
+    "id": "duty",
+    "title": "轉租責任",
+    "region": "你還是租",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">你還是租客 <i>You remain liable</i></span><span class=\"ap-v tbd\">責任沒走</span></p><p class=\"ap-en\">Original lease continues</p><div class=\"ap-tags\"><span>月租照交</span><span>損壞照賠</span><span>押金未退</span></div><div class=\"ap-g\"><b>關係</b><dl><dt>對房東</dt><dd class=\"ap-no\">原租約繼續，月租仍由你負責</dd><dt>對新租客</dt><dd>你等於他的房東</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想完全脫身，應談「換租客、重簽新約」，不是轉租。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
+    },
+    "more": "<h4>中文摘要</h4><p>房東同意轉租後，原租客與房東的關係照舊存在；新租客同時對房東負直接義務。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租</a></li></ul>"
+   },
+   {
+    "tab": "safe",
+    "id": "proof",
+    "title": "押金留證",
+    "region": "錢和人對",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">錢和人對得上 <i>Deposit evidence</i></span><span class=\"ap-v ok\">全部存檔</span></p><p class=\"ap-en\">Keep records</p><div class=\"ap-tags\"><span>轉帳紀錄</span><span>收據</span><span>房東帳戶</span></div><div class=\"ap-g\"><b>要留</b><dl><dt>付款</dt><dd class=\"ap-yes\">押金、月租轉帳紀錄</dd><dt>房況</dt><dd>入住和退租照片影片</dd><dt>對話</dt><dd>退租、轉租的聊天紀錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>合約丟了，轉帳紀錄就是最有力的旁證，現在就下載。</p>"
+   },
+   {
+    "tab": "safe",
+    "id": "red",
+    "title": "付款紅線",
+    "region": "轉租常見",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">轉租常見坑 <i>Payment red flags</i></span><span class=\"ap-v no\">先別付</span></p><p class=\"ap-en\">Before paying</p><div class=\"ap-tags\"><span>核對屋主</span><span>看同意書</span><span>別付現金</span></div><div class=\"ap-g\"><b>別付</b><dl><dt>沒同意書</dt><dd class=\"ap-no\">對方說房東知道但拿不出文字</dd><dt>名字不同</dt><dd class=\"ap-no\">收款帳戶不是房東也不是原租客</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>接手別人的轉租房，也用同一張清單核對。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "免費初評",
+    "region": "看你缺甚",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看你缺甚麼 <i>Free review</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What to ask for</p><div class=\"ap-tags\"><span>缺哪份</span><span>找誰要</span><span>韓文怎麼說</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>文件</dt><dd>還能從哪裡補到</dd><dt>順序</dt><dd>先找誰、怎麼開口</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把租屋城市、有沒有中介、有沒有辦過確定日期告訴我們。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "paid",
+    "title": "文件協助",
+    "region": "韓文訊息",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓文訊息 <i>Korean messages</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Letters and translation</p><div class=\"ap-tags\"><span>韓文訊息</span><span>同意書草稿</span><span>合約翻譯</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>溝通</dt><dd>寫給中介和房東的韓文訊息</dd><dt>文件</dt><dd>同意書草稿、合約中文說明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不代你簽名，也不處理訴訟。</p>"
+   }
+  ]
+ }
+}

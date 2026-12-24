@@ -13,7 +13,7 @@
  "checked": "2026-12-23",
  "directory": {
   "title": "路線與條件",
-  "subtitle": "打工度假轉工作簽、E-7 條件、H-1 規定與 D-10 求職簽；每張卡附來源及中文摘要，第三方資料已註明。",
+  "subtitle": "打工度假轉工作簽、E-7 條件、H-1 規定、轉職同意書與 D-10 求職簽；每張卡附來源及中文摘要，第三方資料已註明。",
   "searchPlaceholder": "E-7、英文系、D-10",
   "tipLabel": "先講結論",
   "tip": "臺灣人持 H-1 拿到 E-7 錄取，可在韓國境內申請變更，不用先回臺辦 D-10；但 E-7 批准前不能用免簽或觀光身分上班。",
@@ -34,6 +34,10 @@
    {
     "id": "whv",
     "label": "打工度假"
+   },
+   {
+    "id": "move",
+    "label": "轉職同意"
    },
    {
     "id": "d10",
@@ -74,6 +78,13 @@
     "anchor": "sec-whv"
    },
    {
+    "id": "move",
+    "label": "轉職同意",
+    "desc": "前公司不給轉職同意書時，哪些情形可免、怎麼補證明",
+    "heroNote": "約滿可免同意書",
+    "anchor": "sec-move"
+   },
+   {
     "id": "d10",
     "label": "求職簽證",
     "desc": "韓國畢業生免計點、點數、工作權、學歷要求",
@@ -88,7 +99,7 @@
     "anchor": "sec-svc"
    }
   ],
-  "footer": "<p>部分資料來自韓國行政士及專業網站（已註明第三方），以韓國法務部出入境外國人政策本部及 HiKorea 最新公布為準。核對：2026-12-23。OTC 只做前期準備，不擔任法律代理。</p>",
+  "footer": "<p>部分資料來自韓國行政士及專業網站（已註明第三方），以韓國法務部出入境外國人政策本部及 HiKorea 最新公布為準。核對：2026-12-24。OTC 只做前期準備，不擔任法律代理。</p>",
   "cards": [
    {
     "group": "route",
@@ -369,6 +380,90 @@
      "label": "官方說明",
      "href": "https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1"
     }
+   },
+   {
+    "tab": "move",
+    "id": "m-need",
+    "title": "要不要同意書",
+    "region": "韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">E-7 轉職 <i>Release letter</i></span><span class=\"ap-v tbd\">看合約期</span></p><p class=\"ap-en\">Do you need consent</p><div class=\"ap-tags\"><span>約滿免交</span><span>中途離職要</span><span>看離職原因</span></div><div class=\"ap-g\"><b>分兩種</b><dl><dt>做到約滿</dt><dd class=\"ap-yes\">免交前公司同意書</dd><dt>中途自己走</dt><dd class=\"ap-no\">原則上要，沒有很難在韓國換公司</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先翻合約看到期日，這一天決定你走哪條路。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://lawfirm-us.com/korea-visa-types-e74-e74r-f2r-f27-f299-f4r-faq/"
+    },
+    "more": "<h4>中文摘要</h4><p>中途離職原則上要前公司同意書；做到合約期滿，或雙方約定的最後工作日，可以免交。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://lawfirm-us.com/korea-visa-types-e74-e74r-f2r-f27-f299-f4r-faq/\" target=\"_blank\" rel=\"noopener\">出入境律師：轉職常見問題</a></li><li><a href=\"https://ggmj.kr/kowork/?bmode=view&idx=167298695\" target=\"_blank\" rel=\"noopener\">行政士：變更規定整理</a></li></ul>",
+    "group": "move"
+   },
+   {
+    "tab": "move",
+    "id": "m-exempt",
+    "title": "哪些能免",
+    "region": "韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">前公司有問題 <i>Exemptions</i></span><span class=\"ap-v ok\">用證明代替</span></p><p class=\"ap-en\">When consent is waived</p><div class=\"ap-tags\"><span>停業倒閉</span><span>欠薪</span><span>違反合約</span></div><div class=\"ap-g\"><b>可免</b><dl><dt>公司</dt><dd class=\"ap-yes\">停業、倒閉、經營惡化</dd><dt>待遇</dt><dd class=\"ap-yes\">欠薪等不當對待、違反僱用條件</dd></dl></div><div class=\"ap-g\"><b>要交</b><dl><dt>證明</dt><dd class=\"ap-score\">停業證明、欠薪證明等公文書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有這些情形就不用求前公司，重點是拿得出公家證明。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.allvisakorea.com/en/post/e7%EB%B9%84%EC%9E%90-%EC%A4%91%EA%B5%AD-%EC%9C%A0%ED%95%99%EC%83%9D-%ED%95%B4%EC%99%B8%EC%98%81%EC%97%85%EC%9B%90-%EA%B7%BC%EB%AC%B4%EC%B2%98-%EB%B3%80%EA%B2%BD-%EC%8B%A0%EA%B3%A0-%ED%97%88%EA%B0%80-%EB%8C%80%EC%83%81-%EC%9A%94%EA%B1%B4-%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98"
+    },
+    "more": "<h4>中文摘要</h4><p>停業、倒閉、欠薪、違反合約等情形，可用相應證明或理由書代替同意書，由出入境機關審查。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.allvisakorea.com/en/post/e7%EB%B9%84%EC%9E%90-%EC%A4%91%EA%B5%AD-%EC%9C%A0%ED%95%99%EC%83%9D-%ED%95%B4%EC%99%B8%EC%98%81%EC%97%85%EC%9B%90-%EA%B7%BC%EB%AC%B4%EC%B2%98-%EB%B3%80%EA%B2%BD-%EC%8B%A0%EA%B3%A0-%ED%97%88%EA%B0%80-%EB%8C%80%EC%83%81-%EC%9A%94%EA%B1%B4-%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98\" target=\"_blank\" rel=\"noopener\">行政士：變更申報與許可</a></li><li><a href=\"https://ggmj.kr/kowork/?bmode=view&idx=167298695\" target=\"_blank\" rel=\"noopener\">行政士：變更規定整理</a></li></ul>",
+    "group": "move"
+   },
+   {
+    "tab": "move",
+    "id": "m-wage",
+    "title": "欠薪證明",
+    "region": "韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">勞動廳 <i>Unpaid wages</i></span><span class=\"ap-v ok\">去勞動廳</span></p><p class=\"ap-en\">Labour office certificate</p><div class=\"ap-tags\"><span>先申訴</span><span>拿確認書</span><span>附薪資單</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>去哪</dt><dd>公司所在地的僱用勞動廳</dd><dt>拿甚麼</dt><dd class=\"ap-score\">체불금품확인원</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>前公司欠過薪水、加班費，這張確認書最有力。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.allvisakorea.com/en/post/e7%EB%B9%84%EC%9E%90-%EC%A4%91%EA%B5%AD-%EC%9C%A0%ED%95%99%EC%83%9D-%ED%95%B4%EC%99%B8%EC%98%81%EC%97%85%EC%9B%90-%EA%B7%BC%EB%AC%B4%EC%B2%98-%EB%B3%80%EA%B2%BD-%EC%8B%A0%EA%B3%A0-%ED%97%88%EA%B0%80-%EB%8C%80%EC%83%81-%EC%9A%94%EA%B1%B4-%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98"
+    },
+    "more": "<h4>中文摘要</h4><p>向僱用勞動廳申訴欠薪後，可申請欠薪金額確認書，用來代替轉職同意書。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.allvisakorea.com/en/post/e7%EB%B9%84%EC%9E%90-%EC%A4%91%EA%B5%AD-%EC%9C%A0%ED%95%99%EC%83%9D-%ED%95%B4%EC%99%B8%EC%98%81%EC%97%85%EC%9B%90-%EA%B7%BC%EB%AC%B4%EC%B2%98-%EB%B3%80%EA%B2%BD-%EC%8B%A0%EA%B3%A0-%ED%97%88%EA%B0%80-%EB%8C%80%EC%83%81-%EC%9A%94%EA%B1%B4-%EC%A0%9C%EC%B6%9C%EC%84%9C%EB%A5%98\" target=\"_blank\" rel=\"noopener\">行政士：欠薪轉職案例</a></li></ul>",
+    "group": "move"
+   },
+   {
+    "tab": "move",
+    "id": "m-d10",
+    "title": "轉求職簽",
+    "region": "韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">D-10 <i>Switch to D-10</i></span><span class=\"ap-v tbd\">不是萬靈丹</span></p><p class=\"ap-en\">E-7 to job-seeker visa</p><div class=\"ap-tags\"><span>剩餘合約</span><span>離職原因</span><span>到期前辦</span></div><div class=\"ap-g\"><b>看這個</b><dl><dt>合約剩一個月以上</dt><dd class=\"ap-no\">通常仍要同意書</dd><dt>自願離職沒同意書</dt><dd class=\"ap-no\">被拒機會高</dd><dt>公司裁員或倒閉</dt><dd class=\"ap-tbd\">附證明可審</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>求職簽不能完全繞過同意書，要連離職原因一起看。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://kowork.kr/blog/e7-to-d10-change-limit"
+    },
+    "more": "<h4>中文摘要</h4><p>E-7 專業人員首次轉 D-10 可免計點，但前公司剩餘合約超過一個月時一般要附同意書。近一年內持 D-10 滿六個月的，也可能受限。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://kowork.kr/blog/e7-to-d10-change-limit\" target=\"_blank\" rel=\"noopener\">第三方：E-7 轉 D-10 限制</a></li><li><a href=\"https://talent-link.co.kr/ko/blog/308\" target=\"_blank\" rel=\"noopener\">第三方：所需文件</a></li></ul>",
+    "group": "move"
+   },
+   {
+    "tab": "move",
+    "id": "m-when",
+    "title": "申報期限",
+    "region": "韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">15 天內 <i>Report in time</i></span><span class=\"ap-v no\">別拖</span></p><p class=\"ap-en\">Reporting deadline</p><div class=\"ap-tags\"><span>先看職種</span><span>事後申報</span><span>或事前許可</span></div><div class=\"ap-g\"><b>分兩類</b><dl><dt>多數職種</dt><dd class=\"ap-tbd\">到新公司後 15 天內申報</dd><dt>部分職種</dt><dd class=\"ap-no\">要先批准才能上班</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>批准前先上班會被當成違規，新公司也會受罰。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://ggmj.kr/kowork/?bmode=view&idx=167298695"
+    },
+    "more": "<h4>中文摘要</h4><p>多數 E-7 職種採事後申報，部分按公司限額管理的職種要事前許可。先向 1345 外國人諮詢熱線確認自己的職種代碼。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://ggmj.kr/kowork/?bmode=view&idx=167298695\" target=\"_blank\" rel=\"noopener\">行政士：變更規定整理</a></li></ul>",
+    "group": "move"
+   },
+   {
+    "tab": "move",
+    "id": "m-last",
+    "title": "最後一步",
+    "region": "韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">回國重辦 <i>Re-apply from abroad</i></span><span class=\"ap-v tbd\">保底路線</span></p><p class=\"ap-en\">New visa issuance</p><div class=\"ap-tags\"><span>新公司邀請</span><span>重新審查</span><span>時間較長</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>條件</dt><dd>新公司願意重新邀請</dd><dt>流程</dt><dd>新公司申請簽證發給認定，你在國外領簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>談不攏、也不符合免交情形，才走這條。先別逾期停留。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://ggmj.kr/kowork/?bmode=view&idx=167298695"
+    },
+    "more": "<h4>中文摘要</h4><p>不能在韓國境內變更的，可由新公司申請簽證發給認定書，回國後重新申請 E-7 入境。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://ggmj.kr/kowork/?bmode=view&idx=167298695\" target=\"_blank\" rel=\"noopener\">行政士：變更規定整理</a></li></ul>",
+    "group": "move"
    },
    {
     "group": "d10",

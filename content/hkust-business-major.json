@@ -1,0 +1,291 @@
+{
+ "slug": "hkust-business-major",
+ "path": "/zh/services/hkust-business-major/",
+ "name": "科大分流",
+ "en": "HKUST Business Major Selection",
+ "titleZh": "科大商學院選主修｜各科最低要求、排序方法、名額與 GPA 參考｜海外督導 OTC",
+ "summaryZh": "香港科技大學商學院選主修（MSE）：會計、金融、市場、環球商業、量化金融等 11 科的最低要求、排序方法和 2026 年秋季名額；官方沒有公布各科收分線。",
+ "parent": "/zh/universities/hong-kong/",
+ "shareImageZh": "/assets/social/hkust-business-major-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "科大分流",
+ "directory": {
+  "title": "科大分流",
+  "subtitle": "各科要求、名額、時間和備戰。",
+  "searchPlaceholder": "搜尋 金融、會計、GPA",
+  "groupTitle": "科大分流",
+  "tipLabel": "先說清楚",
+  "tip": "名額屬參考數字，學院可按報名情況調整。CGA 是總平均績點，BCGA 是商科基礎科目平均績點。",
+  "tabs": [
+   {
+    "id": "req",
+    "label": "各科要求"
+   },
+   {
+    "id": "ref",
+    "label": "收分參考"
+   },
+   {
+    "id": "time",
+    "label": "時間資格"
+   },
+   {
+    "id": "plan",
+    "label": "備戰方法"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "req",
+    "id": "fina",
+    "title": "金融",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v tbd\">基礎科 C+</span></p><p class=\"ap-en\">Finance (FINA)</p><div class=\"ap-tags\"><span>25/26 入學 58 個</span><span>26/27 入學 4 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">FINA 2303 要 C+ 或以上</dd><dt>排序</dt><dd>一半睇呢科成績，一半睇商科基礎 GPA</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>FINA 2303 佔一半，這科拿 A 比總 GPA 高 0.1 更有用。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：FINA 2303 要 C+ 或以上。排序方法：一半睇呢科成績，一半睇商科基礎 GPA。2026 年秋季名額（只供參考，會變）：2025/26 入學 58 個，2026/27 入學 4 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "acct",
+    "title": "會計",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v tbd\">基礎科 C+</span></p><p class=\"ap-en\">Accounting (ACCT)</p><div class=\"ap-tags\"><span>25/26 入學 81 個</span><span>26/27 入學 7 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">ACCT 2010 要 C+ 或以上</dd><dt>排序</dt><dd>一半睇呢科成績，一半睇商科基礎 GPA</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額多，但 ACCT 2010 佔一半，要守住這科。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：ACCT 2010 要 C+ 或以上。排序方法：一半睇呢科成績，一半睇商科基礎 GPA。2026 年秋季名額（只供參考，會變）：2025/26 入學 81 個，2026/27 入學 7 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "mark",
+    "title": "市場營銷",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v tbd\">基礎科 C+</span></p><p class=\"ap-en\">Marketing (MARK)</p><div class=\"ap-tags\"><span>25/26 入學 100 個</span><span>26/27 入學 8 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">MARK 2120 要 C+ 或以上</dd><dt>排序</dt><dd>一半睇呢科成績，一半睇商科基礎 GPA</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>今季名額最多的一科。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：MARK 2120 要 C+ 或以上。排序方法：一半睇呢科成績，一半睇商科基礎 GPA。2026 年秋季名額（只供參考，會變）：2025/26 入學 100 個，2026/27 入學 8 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "mgmt",
+    "title": "管理",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v tbd\">基礎科 C+</span></p><p class=\"ap-en\">Management (MGMT)</p><div class=\"ap-tags\"><span>25/26 入學 35 個</span><span>26/27 入學 3 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">MGMT 2110 要 C+ 或以上</dd><dt>排序</dt><dd>一半睇呢科成績，一半睇商科基礎 GPA</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>秋季名額不算多，春季還有機會。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：MGMT 2110 要 C+ 或以上。排序方法：一半睇呢科成績，一半睇商科基礎 GPA。2026 年秋季名額（只供參考，會變）：2025/26 入學 35 個，2026/27 入學 3 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "econ",
+    "title": "經濟",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v tbd\">基礎科 C+</span></p><p class=\"ap-en\">Economics (ECON)</p><div class=\"ap-tags\"><span>25/26 入學 28 個</span><span>26/27 入學 2 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">ECON 2103／2113 或 2123 要 C+ 或以上</dd><dt>排序</dt><dd>綜合評核：經濟科、商科基礎 GPA、選科成績、履歷</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>任何一科經濟得 C- 或以下就不獲考慮。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：ECON 2103／2113 或 2123 要 C+ 或以上。排序方法：綜合評核：經濟科、商科基礎 GPA、選科成績、履歷。2026 年秋季名額（只供參考，會變）：2025/26 入學 28 個，2026/27 入學 2 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "is",
+    "title": "資訊系統",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v tbd\">基礎科 C+</span></p><p class=\"ap-en\">Information Systems (IS)</p><div class=\"ap-tags\"><span>25/26 入學 74 個</span><span>26/27 入學 5 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">ISOM 2010 要 C+ 或以上</dd><dt>排序</dt><dd>先比 ISOM 2010，同分再比商科基礎 GPA</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看單科，ISOM 2010 差一級已經分高下。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：ISOM 2010 要 C+ 或以上。排序方法：先比 ISOM 2010，同分再比商科基礎 GPA。2026 年秋季名額（只供參考，會變）：2025/26 入學 74 個，2026/27 入學 5 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "om",
+    "title": "營運管理",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v tbd\">基礎科 C+</span></p><p class=\"ap-en\">Operations Management (OM)</p><div class=\"ap-tags\"><span>25/26 入學 52 個</span><span>26/27 入學 4 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">ISOM 2700 要 C+ 或以上</dd><dt>排序</dt><dd>一半睇呢科成績，一半睇商科基礎 GPA</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可以作第二、第三志願保底。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：ISOM 2700 要 C+ 或以上。排序方法：一半睇呢科成績，一半睇商科基礎 GPA。2026 年秋季名額（只供參考，會變）：2025/26 入學 52 個，2026/27 入學 4 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "gbus",
+    "title": "環球商業",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v no\">要面試</span></p><p class=\"ap-en\">Global Business (GBUS)</p><div class=\"ap-tags\"><span>25/26 入學 19 個</span><span>26/27 入學 12 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">CGA 和 BCGA 都要 3.0；數學 C+；LANG 1406 要 B-</dd><dt>排序</dt><dd>綜合評核：成績、履歷、個人陳述、面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>3.0 只是入場，履歷和面試一樣要準備。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：CGA 和 BCGA 都要 3.0；數學 C+；LANG 1406 要 B-。排序方法：綜合評核：成績、履歷、個人陳述、面試。2026 年秋季名額（只供參考，會變）：2025/26 入學 19 個，2026/27 入學 12 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "ecof",
+    "title": "經濟金融",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v no\">要面試</span></p><p class=\"ap-en\">Economics and Finance (ECOF)</p><div class=\"ap-tags\"><span>25/26 入學 3 個</span><span>26/27 入學 2 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">CGA 3.0；任何數學科 B-；LANG 1406 要 C+</dd><dt>排序</dt><dd>綜合評核：成績、選科、履歷、面試；入圍要考數學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額很少，今季只有 2 至 3 個。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：CGA 3.0；任何數學科 B-；LANG 1406 要 C+。排序方法：綜合評核：成績、選科、履歷、面試；入圍要考數學。2026 年秋季名額（只供參考，會變）：2025/26 入學 3 個，2026/27 入學 2 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "qfin",
+    "title": "量化金融",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v no\">要面試</span></p><p class=\"ap-en\">Quantitative Finance (QFIN)</p><div class=\"ap-tags\"><span>25/26 入學 6 個</span><span>26/27 入學 2 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">CGA 3.0；指定數學科 B-；LANG 1406 要 C+</dd><dt>排序</dt><dd>綜合評核：成績、選科、履歷、個人陳述、面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>秋季向來收得少，多數人在春季入。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：CGA 3.0；指定數學科 B-；LANG 1406 要 C+。排序方法：綜合評核：成績、選科、履歷、個人陳述、面試。2026 年秋季名額（只供參考，會變）：2025/26 入學 6 個，2026/27 入學 2 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "req",
+    "id": "rmbi",
+    "title": "風險管理",
+    "region": "香港科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST Business School</i></span><span class=\"ap-v no\">要面試</span></p><p class=\"ap-en\">Risk Management (RMBI)</p><div class=\"ap-tags\"><span>25/26 入學 未列 個</span><span>26/27 入學 待定 個</span><span>今個秋季</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>最低</dt><dd class=\"ap-score\">CGA 3.0；數學及 LANG 科 B- 或以上較有利</dd><dt>排序</dt><dd>綜合評核：CGA、選科、履歷、面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>3.0 是最低線，舊手冊寫過平均 3.5。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>最低要求：CGA 3.0；數學及 LANG 科 B- 或以上較有利。排序方法：綜合評核：CGA、選科、履歷、面試。2026 年秋季名額（只供參考，會變）：2025/26 入學 未列 個，2026/27 入學 待定 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "ref",
+    "id": "line",
+    "title": "有沒有收分線",
+    "region": "官方資料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">官方資料 <i>No published cut-off</i></span><span class=\"ap-v no\">沒有公布</span></p><p class=\"ap-en\">Admission cut-off</p><div class=\"ap-tags\"><span>不公布</span><span>每季不同</span><span>看報名人數</span></div><div class=\"ap-g\"><b>查到的</b><dl><dt>官網</dt><dd>只列最低要求和排序方法</dd><dt>簡介會</dt><dd class=\"ap-no\">列名額，不列各科收分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>網上流傳的數字多是同學自報，當參考就好，不要當門檻。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>核對 2026 年秋季官網和簡介會資料，都沒有公布各科取錄者的 GPA 或分數線。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "ref",
+    "id": "rmbiref",
+    "title": "3.5 平均",
+    "region": "風險管理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">風險管理 <i>RMBI reference</i></span><span class=\"ap-v tbd\">舊資料</span></p><p class=\"ap-en\">2019-20 reference</p><div class=\"ap-tags\"><span>2019–20 年</span><span>平均數</span><span>不是最低</span></div><div class=\"ap-g\"><b>數字</b><dl><dt>RMBI</dt><dd class=\"ap-score\">取錄參考 CGA 3.5（平均）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這是少數官方寫過的參考值，已隔多年，只能看個大概。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/files/academics/Logbook/Logbook_2020.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>2020 年學生手冊註明：RMBI 2019-20 年度取錄參考為 CGA 3.5（平均數）。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/files/academics/Logbook/Logbook_2020.pdf\" target=\"_blank\" rel=\"noopener\">科大商學院 2020 年手冊</a></li></ul>"
+   },
+   {
+    "tab": "ref",
+    "id": "qf",
+    "title": "量化歷年",
+    "region": "收了幾多",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">收了幾多人 <i>QFIN intake via MSE</i></span><span class=\"ap-v tbd\">春季為主</span></p><p class=\"ap-en\">QFIN statistics</p><div class=\"ap-tags\"><span>秋季 0–4 人</span><span>春季 11–20 人</span><span>公開數字</span></div><div class=\"ap-g\"><b>人數</b><dl><dt>2022–23</dt><dd>秋 4，春 20</dd><dt>2023–24</dt><dd>秋 0，春 17</dd><dt>2024–25</dt><dd>秋 2，春 18</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>秋季沒收到不用灰心，大部分名額在春季。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/files/academics/Major%20Selection%20Info%20Session/2025%20Fall%20info%20session/QFIN%20250923-24.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>經選主修入 QFIN 的人數：2019-20 秋 2 春 18；2020-21 秋 3 春 11；2021-22 秋 3 春 16；2022-23 秋 4 春 20；2023-24 秋 0 春 17；2024-25 秋 2 春 18。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/files/academics/Major%20Selection%20Info%20Session/2025%20Fall%20info%20session/QFIN%20250923-24.pdf\" target=\"_blank\" rel=\"noopener\">科大：QFIN 簡介會</a></li></ul>"
+   },
+   {
+    "tab": "time",
+    "id": "date",
+    "title": "今季時間",
+    "region": "2026",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2026 年秋季 <i>Fall 2026 round</i></span><span class=\"ap-v tbd\">1 月 3 日截</span></p><p class=\"ap-en\">Key dates</p><div class=\"ap-tags\"><span>12 月開始</span><span>1 月面試</span><span>1 月放榜</span></div><div class=\"ap-g\"><b>日期</b><dl><dt>報名</dt><dd class=\"ap-score\">到 2027 年 1 月 3 日</dd><dt>面試</dt><dd>1 月 5 至 6 日</dd><dt>結果</dt><dd>1 月 11 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>逾期不收，志願次序在截止前想清楚。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>2026 年秋季選主修：2026 年 12 月中開始報名，2027 年 1 月 3 日截止；面試 1 月 5 至 6 日；1 月 11 日公布結果。春季一輪在 2027 年 4 月報名，6 月下旬公布。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "time",
+    "id": "elig",
+    "title": "報名資格",
+    "region": "學分要求",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學分要求 <i>Eligibility</i></span><span class=\"ap-v tbd\">先數學分</span></p><p class=\"ap-en\">Credits needed</p><div class=\"ap-tags\"><span>29 學分</span><span>43 學分</span><span>7 科讀 5 科</span></div><div class=\"ap-g\"><b>門檻</b><dl><dt>要面試的科</dt><dd>至少 29 學分</dd><dt>會計金融等</dt><dd>至少 43 學分，7 科基礎讀完 5 科</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未選到主修，過了指定學期會編入綜合商業管理。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection"
+    },
+    "more": "<h4>中文摘要</h4><p>ECOF、GBUS、QFIN、RMBI 等至少 29 學分；ACCT、ECON、FINA、IS、MARK、MGMT、OM 至少 43 學分並完成 7 科主要基礎科中的 5 科，轉移學分計算在內。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmundergrad.hkust.edu.hk/academics/academic-planning/major-selections/major-selection\" target=\"_blank\" rel=\"noopener\">科大商學院：選主修</a></li></ul>"
+   },
+   {
+    "tab": "plan",
+    "id": "rank",
+    "title": "志願次序",
+    "region": "先難後穩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先難後穩 <i>Ranking choices</i></span><span class=\"ap-v ok\">三層排</span></p><p class=\"ap-en\">How to rank</p><div class=\"ap-tags\"><span>衝刺</span><span>適中</span><span>保底</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>先放</dt><dd>真正想讀的</dd><dt>中間</dt><dd>單科成績有優勢的</dd><dt>最後</dt><dd>名額多、已達標的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>按你的單科成績排，不要只看哪科熱門。</p>"
+   },
+   {
+    "tab": "plan",
+    "id": "int",
+    "title": "面試準備",
+    "region": "環球、量",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">環球、量化、經金 <i>Interview</i></span><span class=\"ap-v tbd\">提早練</span></p><p class=\"ap-en\">Interview and CV</p><div class=\"ap-tags\"><span>履歷一頁</span><span>為何這科</span><span>時事一則</span></div><div class=\"ap-g\"><b>要備</b><dl><dt>動機</dt><dd>為何選這科，用經歷說</dd><dt>數據</dt><dd>做過的項目和結果</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>結果出來前只有兩天面試期，假期就要準備好。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "看成績單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看成績單 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Grade review</p><div class=\"ap-tags\"><span>單科</span><span>總 GPA</span><span>志願</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>成績</dt><dd>哪科有優勢</dd><dt>去向</dt><dd>分流、轉系或升學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>分流不理想，也可以一起看交流、轉校和碩士路線。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "coach",
+    "title": "面試輔導",
+    "region": "履歷和陳",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">履歷和陳述 <i>Interview support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">CV, statement and interview</p><div class=\"ap-tags\"><span>履歷修改</span><span>個人陳述</span><span>模擬面試</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>履歷、個人陳述修改</dd><dt>面試</dt><dd>按主修模擬問答</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>內容要是你自己的經歷，不保證取錄。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/university-interview-coaching/"
+    }
+   }
+  ]
+ }
+}

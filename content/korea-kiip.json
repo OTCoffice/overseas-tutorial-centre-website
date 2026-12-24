@@ -1,0 +1,239 @@
+{
+ "slug": "korea-kiip",
+ "path": "/zh/services/korea-kiip/",
+ "name": "社統考試",
+ "en": "Korea Immigration & Integration Program",
+ "titleZh": "韓國社會統合考試｜事前、中間、綜合評價題型、教材與備考｜海外督導 OTC",
+ "summaryZh": "韓國社會統合課程考試：事前評價 55 題、中間評價 35 題、綜合評價 45 題，60 分合格；附分級、費用、官方教材與歷史政治部分的備考方法。",
+ "parent": "/zh/countries/south-korea/",
+ "shareImageZh": "/assets/social/korea-kiip-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "社統考試",
+ "directory": {
+  "title": "社統考試",
+  "subtitle": "三種評價、題型分數、教材和備考。",
+  "searchPlaceholder": "搜尋 綜合、教材、歷史",
+  "groupTitle": "社統考試",
+  "tipLabel": "先說清楚",
+  "tip": "考試日程、報名和教材版本以韓國法務部社會統合資訊網及考試官網為準。",
+  "tabs": [
+   {
+    "id": "type",
+    "label": "三種考試"
+   },
+   {
+    "id": "rule",
+    "label": "分級規則"
+   },
+   {
+    "id": "book",
+    "label": "教材刷題"
+   },
+   {
+    "id": "plan",
+    "label": "備考方法"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "type",
+    "id": "pre",
+    "title": "事前評價",
+    "region": "入門分級",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入門分級 <i>Level placement</i></span><span class=\"ap-v tbd\">先考這個</span></p><p class=\"ap-en\">Pre-evaluation</p><div class=\"ap-tags\"><span>55 題</span><span>70 分鐘</span><span>100 分</span></div><div class=\"ap-g\"><b>題型</b><dl><dt>筆試</dt><dd>50 題，60 分鐘，75 分</dd><dt>口試</dt><dd>5 題，10 分鐘，25 分</dd><dt>內容</dt><dd>韓語 38 題、文化 10 題、簡答 2 題</dd></dl></div><div class=\"ap-g\"><b>用處</b><dl><dt>結果</dt><dd>決定從第 0 到第 5 級哪級開始讀</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>題目由淺到深，用來分級，沒有合格不合格。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kiiptest.org/guide/pre-evaluation"
+    },
+    "more": "<h4>中文摘要</h4><p>事前評價共 55 題、70 分鐘、100 分：筆試 50 題（每題 1.5 分）＋口試 5 題（每題 5 分）。成績由公布日起 2 年有效。紙筆考試 13 天後出成績，電腦考試 2 個工作天後出成績。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.kiiptest.org/guide/pre-evaluation\" target=\"_blank\" rel=\"noopener\">考試官網：事前評價</a></li></ul>"
+   },
+   {
+    "tab": "type",
+    "id": "mid",
+    "title": "中間評價",
+    "region": "第四級結",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第四級結業 <i>After Level 4</i></span><span class=\"ap-v tbd\">60 分合格</span></p><p class=\"ap-en\">Mid-evaluation</p><div class=\"ap-tags\"><span>35 題</span><span>60 分鐘</span><span>升第五級</span></div><div class=\"ap-g\"><b>題型</b><dl><dt>選擇</dt><dd>28 題，70 分</dd><dt>作文</dt><dd>2 題，5 分</dd><dt>口試</dt><dd>5 題，25 分</dd></dl></div><div class=\"ap-g\"><b>用處</b><dl><dt>合格</dt><dd class=\"ap-yes\">第四級結業，升第五級</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>口試佔 25 分，韓語說不順的要早點練。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kiiptest.org/guide/mid-evaluation"
+    },
+    "more": "<h4>中文摘要</h4><p>讀完第四級後 2 年內可考。共 35 題、60 分鐘；100 分滿分，60 分合格，小數捨去。報名後缺考當不合格。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.kiiptest.org/guide/mid-evaluation\" target=\"_blank\" rel=\"noopener\">考試官網：中間評價</a></li></ul>"
+   },
+   {
+    "tab": "type",
+    "id": "f5",
+    "title": "永居綜合",
+    "region": "永住用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">永住用 <i>For permanent residence</i></span><span class=\"ap-v tbd\">60 分合格</span></p><p class=\"ap-en\">Comprehensive test (F-5)</p><div class=\"ap-tags\"><span>45 題</span><span>70 分鐘</span><span>讀完基本</span></div><div class=\"ap-g\"><b>題型</b><dl><dt>選擇</dt><dd>36 題，65 分</dd><dt>作文</dt><dd>4 題，10 分，200 字以內</dd><dt>口試</dt><dd>5 題，25 分</dd></dl></div><div class=\"ap-g\"><b>誰能考</b><dl><dt>讀課</dt><dd class=\"ap-yes\">第五級基本課程 70 小時讀完</dd><dt>免讀</dt><dd class=\"ap-yes\">事前評價 85 分以上，2 年內可直接考</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>歷史、政治、法律主要在第五級，考綜合評價前才需要大量背。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kiiptest.org/guide/compre-evaluation"
+    },
+    "more": "<h4>中文摘要</h4><p>永住用綜合評價共 45 題、70 分鐘、100 分，60 分合格。考的是第一至四級韓語與文化，加第五級「韓國社會理解」基本課程。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.kiiptest.org/guide/compre-evaluation\" target=\"_blank\" rel=\"noopener\">考試官網：綜合評價</a></li><li><a href=\"https://global.seoul.go.kr/contents/bdmg/cont//1675297921384.pdf\" target=\"_blank\" rel=\"noopener\">首爾市：社統課程說明</a></li></ul>"
+   },
+   {
+    "tab": "type",
+    "id": "nat",
+    "title": "歸化綜合",
+    "region": "歸化用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">歸化用 <i>For naturalisation</i></span><span class=\"ap-v tbd\">60 分合格</span></p><p class=\"ap-en\">Comprehensive test (naturalisation)</p><div class=\"ap-tags\"><span>45 題</span><span>70 分鐘</span><span>基本＋深化</span></div><div class=\"ap-g\"><b>範圍</b><dl><dt>韓語文化</dt><dd>第一至第四級</dd><dt>社會理解</dt><dd>基本課程＋深化課程</dd></dl></div><div class=\"ap-g\"><b>形式</b><dl><dt>可選</dt><dd class=\"ap-yes\">紙筆或電腦考試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>比永居用多考深化課程，憲法和國民權利義務要讀熟。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kiiptest.org/guide/compre-evaluation"
+    },
+    "more": "<h4>中文摘要</h4><p>讀完第五級基本和深化課程可考；2018 年 3 月 1 日後提交歸化申請者，申請後一年內也可考。60 分合格。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.kiiptest.org/guide/compre-evaluation\" target=\"_blank\" rel=\"noopener\">考試官網：綜合評價</a></li></ul>"
+   },
+   {
+    "tab": "rule",
+    "id": "level",
+    "title": "分級對照",
+    "region": "事前成績",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">事前成績 <i>Score to level</i></span><span class=\"ap-v ok\">對號入座</span></p><p class=\"ap-en\">Level placement table</p><div class=\"ap-tags\"><span>0–5 級</span><span>2 年有效</span><span>小數捨去</span></div><div class=\"ap-g\"><b>分數</b><dl><dt>3–20</dt><dd>第一級</dd><dt>21–40</dt><dd>第二級</dd><dt>41–60</dt><dd>第三級</dd><dt>61–80</dt><dd>第四級</dd><dt>81–100</dt><dd class=\"ap-yes\">第五級</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>口試不足 3 分，筆試再高也從第 0 級開始。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kiiptest.org/guide/pre-evaluation"
+    },
+    "more": "<h4>中文摘要</h4><p>0–2 分為第 0 級；3–20 第一級；21–40 第二級；41–60 第三級；61–80 第四級；81–100 第五級。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.kiiptest.org/guide/pre-evaluation\" target=\"_blank\" rel=\"noopener\">考試官網：分級</a></li></ul>"
+   },
+   {
+    "tab": "rule",
+    "id": "fail",
+    "title": "沒過怎辦",
+    "region": "重考重讀",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">重考重讀 <i>Resit or retake</i></span><span class=\"ap-v ok\">可以再考</span></p><p class=\"ap-en\">If you do not pass</p><div class=\"ap-tags\"><span>不限次數</span><span>重讀課程</span><span>41 分底線</span></div><div class=\"ap-g\"><b>兩條路</b><dl><dt>重考</dt><dd class=\"ap-yes\">中間、綜合評價可再報名</dd><dt>重讀</dt><dd class=\"ap-tbd\">重讀後再考仍不過，41 分以上也算結業</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>歸化</dt><dd class=\"ap-no\">靠最低分結業的不免歸化面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>60 分合格最乾淨，尤其是要歸化的人。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://global.seoul.go.kr/contents/bdmg/cont//1675297921384.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>60 分起為合格結業；41–59 分為重讀同級並重考後的結業認定。以最低分結業者，歸化時不能免面試；日後重考合格可改為合格結業。這份說明為 2023 年版，報名前再核對。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://global.seoul.go.kr/contents/bdmg/cont//1675297921384.pdf\" target=\"_blank\" rel=\"noopener\">首爾市：社統課程說明</a></li></ul>"
+   },
+   {
+    "tab": "rule",
+    "id": "fee",
+    "title": "考試費用",
+    "region": "每次收費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">每次收費 <i>Fee per sitting</i></span><span class=\"ap-v tbd\">₩38,000</span></p><p class=\"ap-en\">Test fee</p><div class=\"ap-tags\"><span>每次計</span><span>含稅</span><span>三種同價</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>考試</dt><dd class=\"ap-fee\">₩38,000／次</dd><dt>課程</dt><dd>第 1–4 級約 ₩100,000／級（第三方）</dd></dl></div><div class=\"ap-g\"><b>報名</b><dl><dt>地方</dt><dd>考試官網，先到先得</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額先到先得，想在簽證到期前用上成績要早報。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kiiptest.org/reception/step/1"
+    },
+    "more": "<h4>中文摘要</h4><p>韓國移民財團 2026 年 1 月公告：事前、中間、綜合評價電腦考試費均為 38,000 韓元，含稅。課程收費為第三方整理，以社會統合資訊網為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.kiiptest.org/reception/step/1\" target=\"_blank\" rel=\"noopener\">考試官網：報名</a></li><li><a href=\"https://dopastory.com/kiip-social-integration-program-guide-20260923/\" target=\"_blank\" rel=\"noopener\">第三方：分級與課程收費</a></li></ul>"
+   },
+   {
+    "tab": "rule",
+    "id": "topik",
+    "title": "和韓檢比",
+    "region": "兩種考試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩種考試 <i>KIIP vs TOPIK</i></span><span class=\"ap-v tbd\">用途不同</span></p><p class=\"ap-en\">Language only or language plus society</p><div class=\"ap-tags\"><span>韓檢考語言</span><span>社統加社會</span><span>用途分開</span></div><div class=\"ap-g\"><b>分別</b><dl><dt>韓語能力考</dt><dd>只考聽、讀、寫（另有口說）</dd><dt>社統</dt><dd>韓語＋文化＋社會、歷史、法律</dd></dl></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>升學求職</dt><dd>多數先看韓語能力考</dd><dt>永居歸化</dt><dd class=\"ap-yes\">社統更直接</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩個不能只看難度。先看簽證或學校要哪一張。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/topik-registration/"
+    }
+   },
+   {
+    "tab": "book",
+    "id": "main",
+    "title": "指定教材",
+    "region": "韓國社會",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓國社會理解 <i>Official textbook</i></span><span class=\"ap-v ok\">先買這本</span></p><p class=\"ap-en\">Understanding Korean Society</p><div class=\"ap-tags\"><span>基本</span><span>深化</span><span>書店有售</span></div><div class=\"ap-g\"><b>書名</b><dl><dt>基本</dt><dd class=\"ap-score\">한국사회 이해（기본）</dd><dt>深化</dt><dd class=\"ap-score\">한국사회 이해（심화）</dd></dl></div><div class=\"ap-g\"><b>定價</b><dl><dt>基本</dt><dd class=\"ap-fee\">₩10,000（2020 年公告）</dd><dt>深化</dt><dd class=\"ap-fee\">₩8,000（2020 年公告）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>永居用讀基本，歸化用兩本都要。書店或網上書店搜書名就有。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.socinet.go.kr"
+    },
+    "more": "<h4>中文摘要</h4><p>法務部公告：2021 年 1 月起第五級改用新版《韓國社會理解》，分基本和深化，書內附學習內容整理和評價題。書店搜尋「한국사회 이해」。定價為當時公告，現價以書店為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.socinet.go.kr\" target=\"_blank\" rel=\"noopener\">社會統合資訊網</a></li></ul>"
+   },
+   {
+    "tab": "book",
+    "id": "work",
+    "title": "配套練習",
+    "region": "探究活動",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">探究活動 <i>Workbook</i></span><span class=\"ap-v ok\">拿來刷題</span></p><p class=\"ap-en\">Exercise book</p><div class=\"ap-tags\"><span>基本</span><span>深化</span><span>跟課本走</span></div><div class=\"ap-g\"><b>書名</b><dl><dt>練習</dt><dd class=\"ap-score\">탐구활동（기본、심화）</dd></dl></div><div class=\"ap-g\"><b>用法</b><dl><dt>先後</dt><dd>讀完一課就做一課</dd><dt>錯題</dt><dd>抄成一頁詞卡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>比網上零散的題目可靠，因為跟課本章節一一對應。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.socinet.go.kr"
+    },
+    "more": "<h4>中文摘要</h4><p>法務部新版教材配有「探究活動」練習冊和教師用書，同樣分基本、深化。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.socinet.go.kr\" target=\"_blank\" rel=\"noopener\">社會統合資訊網</a></li></ul>"
+   },
+   {
+    "tab": "book",
+    "id": "old",
+    "title": "免費舊版",
+    "region": "法務部下",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法務部下載 <i>Free older edition</i></span><span class=\"ap-v tbd\">舊版參考</span></p><p class=\"ap-en\">Older PDF textbooks</p><div class=\"ap-tags\"><span>免費</span><span>基本</span><span>深化</span></div><div class=\"ap-g\"><b>可以用</b><dl><dt>打底</dt><dd class=\"ap-yes\">歷史、地理、傳統文化</dd></dl></div><div class=\"ap-g\"><b>不要用</b><dl><dt>會變的</dt><dd class=\"ap-no\">福利金額、法規、選舉數字</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿來先看懂內容可以，考前仍以新版課本為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.kr/bbs/moj/164/241602/artclView.do"
+    },
+    "more": "<h4>中文摘要</h4><p>法務部 2017 年公開的基本和深化課程教材可下載。2021 年起指定教材已換新版，舊版的制度和數字可能過時。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.moj.go.kr/bbs/moj/164/241602/artclView.do\" target=\"_blank\" rel=\"noopener\">法務部：韓國社會理解教材</a></li></ul>"
+   },
+   {
+    "tab": "book",
+    "id": "sample",
+    "title": "樣題去哪找",
+    "region": "綜合評價",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">綜合評價 <i>Sample questions</i></span><span class=\"ap-v tbd\">認清來源</span></p><p class=\"ap-en\">Sample papers</p><div class=\"ap-tags\"><span>看題型</span><span>不押題</span><span>留意年份</span></div><div class=\"ap-g\"><b>搜尋詞</b><dl><dt>永居用</dt><dd class=\"ap-score\">영주용 종합평가 샘플문항</dd><dt>歸化用</dt><dd class=\"ap-score\">귀화용 종합평가 샘플문항</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>官網</dt><dd class=\"ap-no\">考試官網資料室目前是空的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>樣題只反映題型。做兩三份看懂怎麼考，再回去讀課本。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kiiptest.org/service/archive"
+    },
+    "more": "<h4>中文摘要</h4><p>核對當日，考試官網資料室顯示沒有文章。網上流傳的樣題標明只收錄部分題型，年份不一，不能當真題背。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.kiiptest.org/service/archive\" target=\"_blank\" rel=\"noopener\">考試官網：資料室</a></li></ul>"
+   },
+   {
+    "tab": "plan",
+    "id": "hist",
+    "title": "歷史政治",
+    "region": "第五級重",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第五級重點 <i>Civics and history</i></span><span class=\"ap-v tbd\">分類背</span></p><p class=\"ap-en\">Topics to memorise</p><div class=\"ap-tags\"><span>八個範圍</span><span>做時間線</span><span>記關鍵詞</span></div><div class=\"ap-g\"><b>範圍</b><dl><dt>先背</dt><dd>歷史時間線、三權分立、選舉</dd><dt>再背</dt><dd>經濟、法律、地理、教育福利</dd></dl></div><div class=\"ap-g\"><b>做法</b><dl><dt>詞卡</dt><dd class=\"ap-yes\">韓文詞＋一句中文解釋</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不用逐字背課文。題目多是認概念，把關鍵詞看熟就能選對。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.kr/bbs/moj/164/241602/artclView.do"
+    },
+    "more": "<h4>中文摘要</h4><p>法務部教材按社會、文化、政治、經濟、法律、歷史、地理分章，可以照章做詞卡。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.moj.go.kr/bbs/moj/164/241602/artclView.do\" target=\"_blank\" rel=\"noopener\">法務部：教材目錄</a></li></ul>"
+   },
+   {
+    "tab": "plan",
+    "id": "week",
+    "title": "八週安排",
+    "region": "每天一小",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">每天一小時 <i>Eight-week plan</i></span><span class=\"ap-v ok\">照表走</span></p><p class=\"ap-en\">Study schedule</p><div class=\"ap-tags\"><span>讀課本</span><span>做練習</span><span>練口試</span></div><div class=\"ap-g\"><b>分三段</b><dl><dt>1–4 週</dt><dd>每週兩章，做完配套練習</dd><dt>5–6 週</dt><dd>重做錯題，補歷史和法律</dd><dt>7–8 週</dt><dd>計時做樣題，每天說五分鐘</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>口試 25 分、作文 10 分，只刷選擇題不夠。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "先看用途",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看用途 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Which test do you need</p><div class=\"ap-tags\"><span>簽證身分</span><span>韓語程度</span><span>報考時間</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>用途</dt><dd>永居、歸化還是加分</dd><dt>起點</dt><dd>從哪一級開始較快</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先弄清楚要不要考、考哪一種，再決定買哪本書。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "coach",
+    "title": "備考協助",
+    "region": "詞卡與口",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">詞卡與口試 <i>Study support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Vocabulary, writing and speaking</p><div class=\"ap-tags\"><span>讀書計畫</span><span>作文修改</span><span>口試練習</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>計畫</dt><dd>按考期排每週進度</dd><dt>練習</dt><dd>作文修改、口試問答</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>課程要在韓國指定機構上，我們只協助備考，不保證合格。</p>"
+   }
+  ]
+ }
+}
