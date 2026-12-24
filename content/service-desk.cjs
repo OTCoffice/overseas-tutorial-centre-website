@@ -190,6 +190,7 @@ const groups=[
       ["韓國永居","/zh/services/korea-permanent-residence/","留學、碩士、積分和地區居留到永居，附收入與韓語門檻。"],
       ["無業申根","/zh/services/schengen-unemployed/","待業、單身申請申根旅遊簽：流水、解釋信、選國和拒簽處理。"],
       ["韓國結婚簽","/zh/services/korea-marriage-visa/","語學堂轉 F-6：語言證明、住滿一年免除、期限快到怎麼辦。"],
+      ["歐洲季節工","/zh/services/europe-seasonal-work/","芬蘭冬季、克羅地亞夏季：酒店度假村招工入口、許可、工資和住宿。"],
       ["日本酒店","/zh/services/japan-hotel-work/","酒店前台走技人國還是特定技能，日語要求、找工和防坑。"],
       ["社統考試","/zh/services/korea-kiip/","韓國社會統合課程三種評價的題型、合格線、教材和備考。"],
       ["482進度","/zh/services/australia-482-progress/","482 現在審到幾月、五組優先次序、補件與過橋簽證。"],

@@ -1,0 +1,451 @@
+{
+ "slug": "europe-seasonal-work",
+ "path": "/zh/services/europe-seasonal-work/",
+ "name": "歐洲季節工",
+ "en": "Seasonal Work in Finland & Croatia",
+ "titleZh": "歐洲季節工｜芬蘭、克羅地亞酒店度假村招工渠道、簽證、工資與住宿｜海外督導 OTC",
+ "summaryZh": "芬蘭冬天、克羅地亞夏天，酒店和度假村都招季節工。這裡整理招工入口、許可怎麼辦、工資和住宿，持中國大陸護照也能看。",
+ "parent": "/zh/services/categories/visa/",
+ "shareImageZh": "/assets/social/europe-seasonal-work-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "歐洲季節工",
+ "directory": {
+  "title": "歐洲季節工",
+  "subtitle": "芬蘭、克羅地亞的招工入口、許可、工資和住宿。",
+  "searchPlaceholder": "搜尋 客房、住宿、駕照",
+  "groupTitle": "歐洲季節工",
+  "tipLabel": "先說清楚",
+  "tip": "要先有僱主簽合約，才能辦許可。OTC 只做前期準備，不是僱主，也不保證錄用或簽證。",
+  "tabs": [
+   {
+    "id": "route",
+    "label": "路線總覽"
+   },
+   {
+    "id": "fi",
+    "label": "芬蘭規定"
+   },
+   {
+    "id": "fijob",
+    "label": "芬蘭招工"
+   },
+   {
+    "id": "hr",
+    "label": "克國規定"
+   },
+   {
+    "id": "hrjob",
+    "label": "克國招工"
+   },
+   {
+    "id": "prep",
+    "label": "投遞準備"
+   },
+   {
+    "id": "faq",
+    "label": "常見問題"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "route",
+    "id": "compare-fi",
+    "title": "芬蘭冬季",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拉普蘭冬季工 <i>Lapland winter</i></span><span class=\"ap-v ok\">有僱主可辦</span></p><p class=\"ap-en\">Finland, winter season</p><div class=\"ap-tags\"><span>11 至 3 月為主</span><span>英語工作</span><span>7 月前後開招</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>工作</dt><dd>聖誕精靈、戶外嚮導、餐廳、客房</dd><dt>時長</dt><dd>90 天內或 3–9 個月</dd></dl></div><div class=\"ap-g\"><b>先看</b><dl><dt>難點</dt><dd class=\"ap-tbd\">有些嚮導崗要駕照和流利英語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想去今年冬天，夏天就要投；等到秋天，僱主多半來不及辦簽證。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/information-bank/seasonal-work"
+    },
+    "more": "<h4>中文摘要</h4><p>季節工指農業、林業、旅遊業等跟季節有關的工作。需要簽證的國籍：90 天內向芬蘭使館申請季節工簽證；3 至 9 個月向移民局申請季節工居留。12 個月內合計最多 9 個月。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://migri.fi/en/information-bank/seasonal-work\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "route",
+    "id": "compare-hr",
+    "title": "海邊夏季",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">亞得里亞海夏季工 <i>Adriatic summer</i></span><span class=\"ap-v ok\">有僱主可辦</span></p><p class=\"ap-en\">Croatia, summer season</p><div class=\"ap-tags\"><span>春季到 9 月</span><span>多數包住</span><span>冬天開招</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>工作</dt><dd>客房、廚房、餐廳、洗衣、泳池</dd><dt>時長</dt><dd>90 天內或更長</dd></dl></div><div class=\"ap-g\"><b>先看</b><dl><dt>難點</dt><dd class=\"ap-tbd\">申請由僱主遞，要僱主願意辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有駕照、英語一般的人，先看克羅地亞的客房和廚房。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en"
+    },
+    "more": "<h4>中文摘要</h4><p>非歐盟公民可在克羅地亞的農業、林業、餐飲住宿及旅遊業做季節工，須持居留和工作許可，由僱主遞交申請。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "route",
+    "id": "who",
+    "title": "先看條件",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩國共通 <i>Both countries</i></span><span class=\"ap-v tbd\">先核對</span></p><p class=\"ap-en\">What you need first</p><div class=\"ap-tags\"><span>先有合約</span><span>住處要達標</span><span>僱主要配合</span></div><div class=\"ap-g\"><b>要有</b><dl><dt>合約</dt><dd class=\"ap-yes\">僱主簽好的工作合約</dd><dt>住處</dt><dd>符合當地居住標準</dd><dt>護照</dt><dd>有效期要夠長</dd></dl></div><div class=\"ap-g\"><b>學歷</b><dl><dt>官方頁面</dt><dd class=\"ap-yes\">沒有列出學歷要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專科在讀也可以看這條路，但僱主自己可能要求經驗、英語或駕照。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/residence-permit-for-seasonal-work"
+    },
+    "more": "<h4>中文摘要</h4><p>芬蘭移民局頁面列出工資、住處、合約和護照要求，沒有提到學歷要求。護照須比許可到期日多 3 個月有效期。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://migri.fi/en/residence-permit-for-seasonal-work\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "fi",
+    "id": "fi-short",
+    "title": "九十天內",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">季節工簽證 <i>Seasonal work visa</i></span><span class=\"ap-v ok\">使館辦理</span></p><p class=\"ap-en\">Up to 90 days</p><div class=\"ap-tags\"><span>向使館申請</span><span>中國護照適用</span><span>要僱主文件</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>去哪</dt><dd>芬蘭駐外使領館</dd><dt>時長</dt><dd>最多 90 天</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>季節工證明</dt><dd class=\"ap-no\">只給免簽國籍，中國大陸護照用不上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只做聖誕檔期，多半走這張。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/information-bank/seasonal-work"
+    },
+    "more": "<h4>中文摘要</h4><p>需要簽證入境芬蘭的人，季節工作不超過 90 天時申請季節工簽證，由芬蘭駐外使領館審批。免簽國籍則申請季節工證明，由移民局批出。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://migri.fi/en/information-bank/seasonal-work\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "fi",
+    "id": "fi-long",
+    "title": "三至九月",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">季節工居留 <i>Residence permit</i></span><span class=\"ap-v ok\">移民局辦理</span></p><p class=\"ap-en\">3 to 9 months</p><div class=\"ap-tags\"><span>12 個月內計</span><span>最長 9 個月</span><span>綁定僱主</span></div><div class=\"ap-g\"><b>官方規費</b><dl><dt>3–6 個月</dt><dd class=\"ap-fee\">網上 €380</dd><dt>6–9 個月</dt><dd class=\"ap-fee\">網上 €540</dd></dl></div><div class=\"ap-g\"><b>審批</b><dl><dt>法定時限</dt><dd>90 天</dd><dt>6–9 個月</dt><dd class=\"ap-tbd\">加做勞動力市場測試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>盡量讓合約在 6 個月內，可少一道勞動力測試。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/residence-permit-for-seasonal-work"
+    },
+    "more": "<h4>中文摘要</h4><p>首次季節工居留網上申請：3 至 6 個月 380 歐元，6 至 9 個月 540 歐元，續期 170 歐元；紙本更貴。拿到許可前不能開工。6 至 9 個月的申請要做勞動力市場測試。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://migri.fi/en/residence-permit-for-seasonal-work\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "fi",
+    "id": "fi-pay",
+    "title": "工資底線",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按行業協議 <i>Collective agreement</i></span><span class=\"ap-v ok\">有底線</span></p><p class=\"ap-en\">Minimum pay</p><div class=\"ap-tags\"><span>稅前計算</span><span>週日加錢</span><span>房租自付</span></div><div class=\"ap-g\"><b>官方要求</b><dl><dt>有集體協議</dt><dd class=\"ap-yes\">不得低於協議工資</dd><dt>沒有協議</dt><dd class=\"ap-fee\">每月稅前至少 €1,399（2024 年數字）</dd></dl></div><div class=\"ap-g\"><b>實例</b><dl><dt>戶外嚮導</dt><dd class=\"ap-fee\">€2,449–2,902／月（Apukka，2026–27）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>看合約時先問適用哪份集體協議，再算房租和稅。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/residence-permit-for-seasonal-work"
+    },
+    "more": "<h4>中文摘要</h4><p>季節工工資須達到該工作集體協議的最低標準；沒有協議時稅前月薪不得低於 1,399 歐元（頁面為 2024 年數字，申請時以當年公布為準）。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://migri.fi/en/residence-permit-for-seasonal-work\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "fi",
+    "id": "fi-change",
+    "title": "更換僱主",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">加一個僱主 <i>Add an employer</i></span><span class=\"ap-v tbd\">要先申請</span></p><p class=\"ap-en\">Changing jobs in season</p><div class=\"ap-tags\"><span>許可綁僱主</span><span>可加新僱主</span><span>期內有效</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>加僱主</dt><dd class=\"ap-yes\">許可有效期內申請加入新僱主</dd></dl></div><div class=\"ap-g\"><b>不可以</b><dl><dt>超過期限</dt><dd class=\"ap-no\">新工作超出許可到期日，要重新申請居留</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要自己先轉工再補手續。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/faq-seasonal-work"
+    },
+    "more": "<h4>中文摘要</h4><p>持有效季節工許可者可申請加入新僱主，在許可有效期內為新僱主工作；新工作超出到期日則須申請新居留。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://migri.fi/en/faq-seasonal-work\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "fijob",
+    "id": "lapland-safaris",
+    "title": "雪地旅行",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拉普蘭雪地旅行公司 <i>Lapland Safaris</i></span><span class=\"ap-v tbd\">要早投</span></p><p class=\"ap-en\">Lapland Hotels & Safaris Staff</p><div class=\"ap-tags\"><span>每年數百人</span><span>7 月 15 日開招</span><span>須滿 18 歲</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>冬季</dt><dd>精靈、嚮導、前台、廚房、服務員</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>住宿</dt><dd>可安排合住，房租自付</dd><dt>簽證</dt><dd class=\"ap-no\">2026 年招聘後段只收已有工作權的人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開招當週就投，第一句寫明需要辦季節工許可。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://laplandstaff.fi/en/howtoapply/"
+    },
+    "more": "<h4>中文摘要</h4><p>須滿 18 歲並附英文履歷，只交一份申請，可選多個職位，不收電郵申請。2026–27 冬季的到崗日由 11 月 9 日至 30 日不等，該季招聘已結束。工作權限制見旅遊媒體 TravelPirates 的報道。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://laplandstaff.fi/en/howtoapply/\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "fijob",
+    "id": "santapark",
+    "title": "聖誕公園",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">聖誕老人主題公園 <i>SantaPark Arctic World</i></span><span class=\"ap-v tbd\">要問簽證</span></p><p class=\"ap-en\">Rovaniemi</p><div class=\"ap-tags\"><span>羅瓦涅米</span><span>4 月開招</span><span>流利英語</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>冬季</dt><dd>聖誕助手、服務員、廚師、司機</dd><dt>檔期</dt><dd>10 月至 1 月，或 10 月至 3 月</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>加分</dt><dd>表演、帶活動、第二外語</dd><dt>簽證、住宿</dt><dd class=\"ap-tbd\">職位頁沒寫，投遞時要問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帶過小朋友活動或教過球的人，這類崗位比較對口。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://spaw.teamtailor.com/jobs/7432044-santa-s-helper"
+    },
+    "more": "<h4>中文摘要</h4><p>聖誕助手須英語流利，能與各年齡客人互動、表演和講故事，並做滿整季。2026–27 冬季在 4 月刊登，9 月 1 日截止。按節目服務業集體協議計時薪。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://spaw.teamtailor.com/jobs/7432044-santa-s-helper\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "fijob",
+    "id": "apukka",
+    "title": "極光度假",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿普卡度假村 <i>Apukka Resort</i></span><span class=\"ap-v tbd\">要問簽證</span></p><p class=\"ap-en\">Rovaniemi</p><div class=\"ap-tags\"><span>羅瓦涅米</span><span>B 類駕照</span><span>英語良好</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>冬季</dt><dd>戶外嚮導，11 月至 3 月為主</dd><dt>工資</dt><dd class=\"ap-fee\">€2,449–2,902／月，另有津貼</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>簽證、住宿</dt><dd class=\"ap-tbd\">職位頁沒寫，投遞時要問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有駕照就不要投嚮導，改看廚房和客房。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://careers.apukkaresort.fi/jobs/8013015-safari-guide"
+    },
+    "more": "<h4>中文摘要</h4><p>戶外嚮導須至少 B 類駕照、英語良好；法語、西班牙語、德語或急救資格加分。2026–27 冬季月薪 2,449 至 2,902 歐元，另加津貼，提供工作服和班車。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://careers.apukkaresort.fi/jobs/8013015-safari-guide\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "fijob",
+    "id": "santas-lapland",
+    "title": "聖誕旅行",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">聖誕旅行團公司 <i>Santa's Lapland</i></span><span class=\"ap-v no\">部分限歐盟</span></p><p class=\"ap-en\">Saariselkä</p><div class=\"ap-tags\"><span>薩利色爾凱</span><span>聖誕檔期</span><span>網上投遞</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>冬季</dt><dd>度假村助理兼司機等</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>助理兼司機</dt><dd class=\"ap-no\">寫明限歐盟或已有工作權</dd><dt>其他職位</dt><dd class=\"ap-tbd\">逐個看招聘頁</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看職位名稱有沒有寫「限已有工作權」，有就不要投。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://careers.workaseason.com/santa-s-lapland-season"
+    },
+    "more": "<h4>中文摘要</h4><p>招聘頁列明只投一個職位，招聘組會一併考慮其他合適崗位。度假村助理兼司機一職註明限歐盟或已有工作權人士。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://careers.workaseason.com/santa-s-lapland-season\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "fijob",
+    "id": "job-market-finland",
+    "title": "官方職網",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">芬蘭就業市場 <i>Job Market Finland</i></span><span class=\"ap-v ok\">免費使用</span></p><p class=\"ap-en\">Official job portal</p><div class=\"ap-tags\"><span>政府網站</span><span>有拉普蘭專區</span><span>英文版</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>專區</dt><dd>拉普蘭工作和僱主介紹</dd><dt>用途</dt><dd>先認識當地有哪些僱主</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>語言</dt><dd class=\"ap-tbd\">工作語言逐個職位看</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在這裡看到的僱主名，再去公司官網核對一次。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://tyomarkkinatori.fi/en/teemasivut/work-in-lapland/jobs-and-employers-in-lapland"
+    },
+    "more": "<h4>中文摘要</h4><p>芬蘭政府就業平台設有拉普蘭專區，整理當地僱主資料，並說明怎樣在芬蘭求職。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://tyomarkkinatori.fi/en/teemasivut/work-in-lapland/jobs-and-employers-in-lapland\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "hr",
+    "id": "hr-short",
+    "title": "九十天內",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">旅遊業季節工 <i>Up to 90 days</i></span><span class=\"ap-v ok\">手續較少</span></p><p class=\"ap-en\">No labour market test</p><div class=\"ap-tags\"><span>免勞動測試</span><span>免居留卡</span><span>僱主遞件</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰申請</dt><dd>僱主向警察局遞交，或網上申請</dd><dt>勞動測試</dt><dd class=\"ap-yes\">不用做</dd></dl></div><div class=\"ap-g\"><b>要有</b><dl><dt>合約</dt><dd>寫明職位、工時、工資</dd><dt>無犯罪證明</dt><dd>首次申請須經認證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這種合約手續最少，第一次去可以先談它。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en"
+    },
+    "more": "<h4>中文摘要</h4><p>90 天以內的季節工許可，不需要勞動力市場測試或就業局意見，也不用辦生物識別居留卡，但仍要有居留和工作許可。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "hr",
+    "id": "hr-long",
+    "title": "超九十天",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">長一點的季節工 <i>Over 90 days</i></span><span class=\"ap-v tbd\">法規剛改</span></p><p class=\"ap-en\">Longer seasonal permit</p><div class=\"ap-tags\"><span>要勞動測試</span><span>2026 年修法</span><span>按合約批</span></div><div class=\"ap-g\"><b>最新</b><dl><dt>修法後</dt><dd class=\"ap-yes\">每年最長 9 個月，許可可發 3 年</dd><dt>政府英文頁</dt><dd class=\"ap-tbd\">仍寫最長 6 個月</dd></dl></div><div class=\"ap-g\"><b>審批</b><dl><dt>時限</dt><dd>修法後 90 天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩邊說法不同，簽約前請僱主向當地警察局確認月數。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.croatiaweek.com/croatia-new-foreign-workers-law-2026/"
+    },
+    "more": "<h4>中文摘要</h4><p>克羅地亞國會 2026 年 5 月通過修法：同一僱主、同一員工的季節工許可最長 3 年，每年可工作 90 天或 9 個月，審批期限延長至 90 天。內政部和歐盟英文頁仍寫最長 6 個月，尚未更新。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.croatiaweek.com/croatia-new-foreign-workers-law-2026/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>"
+   },
+   {
+    "tab": "hr",
+    "id": "hr-fee",
+    "title": "官方規費",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">政府收費 <i>Government fees</i></span><span class=\"ap-v ok\">有定價</span></p><p class=\"ap-en\">Fees</p><div class=\"ap-tags\"><span>僱主遞件</span><span>另辦入境簽</span><span>到埗登記</span></div><div class=\"ap-g\"><b>許可</b><dl><dt>行政費</dt><dd class=\"ap-fee\">€74.32</dd><dt>居留卡</dt><dd class=\"ap-fee\">€31.85，另加 €9.29</dd></dl></div><div class=\"ap-g\"><b>入境</b><dl><dt>簽證</dt><dd>需要簽證的人辦長期 D 簽證</dd><dt>登記</dt><dd>入境 3 天內向警方登記地址</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>誰付規費和機票，要在合約或郵件裡寫清楚。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en"
+    },
+    "more": "<h4>中文摘要</h4><p>行政費 74.32 歐元；居留卡普通件 31.85 歐元、加急 59.73 歐元，另加 9.29 歐元。90 天以內不用辦居留卡。需要簽證者向克羅地亞使領館申請長期 D 簽證。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "hr",
+    "id": "hr-house",
+    "title": "住宿標準",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">僱主宿舍 <i>Staff housing</i></span><span class=\"ap-v ok\">有明文</span></p><p class=\"ap-en\">Housing rules</p><div class=\"ap-tags\"><span>最多六人房</span><span>獨立廁所</span><span>男女分房</span></div><div class=\"ap-g\"><b>官方要求</b><dl><dt>面積</dt><dd>1 人 14 平方米，6 人 44 平方米</dd><dt>設備</dt><dd>自來水、電、獨立廁所</dd></dl></div><div class=\"ap-g\"><b>房租</b><dl><dt>上限</dt><dd class=\"ap-yes\">不得超過淨工資 30%</dd><dt>扣款</dt><dd class=\"ap-no\">不能自動從工資扣</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出發前要宿舍照片和地址，跟這幾條對一遍。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mup.gov.hr/aliens-281621/stay-and-work/seasonal-workers/281670"
+    },
+    "more": "<h4>中文摘要</h4><p>住處須為固定建築，有獨立廁所、自來水、電力和暖氣（夏天可免暖氣），睡眠和起居空間最多 6 人共用。僱主提供住宿時，房租不得超過淨工資 30%，也不得自動扣除。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://mup.gov.hr/aliens-281621/stay-and-work/seasonal-workers/281670\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "hrjob",
+    "id": "hzz",
+    "title": "官方職網",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">克羅地亞就業局 <i>HZZ Seasonal Jobs</i></span><span class=\"ap-v ok\">非歐盟可投</span></p><p class=\"ap-en\">sezonski.hzz.hr</p><div class=\"ap-tags\"><span>政府網站</span><span>一千八百多個職位</span><span>克羅地亞語</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>查找</dt><dd>服務員、廚師、廚房幫工、泳池員</dd><dt>資格</dt><dd class=\"ap-yes\">網站寫明非歐盟人士可以投</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>語言</dt><dd>網站是克羅地亞語，用瀏覽器翻譯</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先在這裡看哪些酒店長期缺人，再去酒店官網投。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://sezonski.hzz.hr/"
+    },
+    "more": "<h4>中文摘要</h4><p>克羅地亞就業局的季節工招聘網，2026 年 12 月下旬約有 1,824 個空缺。常見問題寫明非歐盟／歐洲經濟區公民可以申請，並連到工作許可和勞動力測試說明。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://sezonski.hzz.hr/\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "hrjob",
+    "id": "plava-laguna",
+    "title": "藍湖酒店",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">藍湖酒店集團 <i>Plava Laguna</i></span><span class=\"ap-v ok\">收過外籍</span></p><p class=\"ap-en\">Poreč & Umag</p><div class=\"ap-tags\"><span>包住宿</span><span>一日三餐</span><span>二十家酒店</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>夏季</dt><dd>客房、廚房、餐廳、洗衣、前台</dd><dt>人數</dt><dd>旺季約 2,000 名季節工</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>申請表</dt><dd class=\"ap-yes\">有英文版，可選需要住宿</dd><dt>外籍</dt><dd class=\"ap-yes\">2026 年經菲律賓政府招過人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>職位多又包吃住，沒有酒店經驗的人可以先投這家。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://posao.plavalaguna.com/job-application/"
+    },
+    "more": "<h4>中文摘要</h4><p>網上申請表有克羅地亞語和英文版，要填國籍、語言、可工作日期和是否需要住宿，並附照片。申請保留到你填的可開工年份年底。公司招聘冊寫明提供住宿、三餐及來回交通費。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://posao.plavalaguna.com/job-application/\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "hrjob",
+    "id": "bluesun",
+    "title": "藍日酒店",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">藍日酒店集團 <i>Bluesun Hotels</i></span><span class=\"ap-v ok\">歡迎外籍</span></p><p class=\"ap-en\">2027 season</p><div class=\"ap-tags\"><span>2027 季開招</span><span>包吃住</span><span>報銷交通</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>夏季</dt><dd>客房、廚房、餐廳酒吧、前台、技工</dd><dt>地點</dt><dd>布拉奇島、馬卡爾斯卡一帶</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>住宿</dt><dd class=\"ap-yes\">新宿舍，有空調和獨立浴室</dd><dt>許可</dt><dd class=\"ap-tbd\">頁面沒寫誰辦，投遞時要問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>招聘頁直接寫給外籍員工看，2027 年想去的現在就能投。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://bluesun-hotels-posao-u-turizmu.talentlyft.com/jobs-in-tourism-croatia"
+    },
+    "more": "<h4>中文摘要</h4><p>2027 季職位包括前台、客房、廚房、餐廳酒吧、技術和水療。提供熱餐、宿舍和工作服，並報銷往返工作地點的交通費。沒有列工資數字和工作許可安排。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bluesun-hotels-posao-u-turizmu.talentlyft.com/jobs-in-tourism-croatia\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "hrjob",
+    "id": "valamar",
+    "title": "瓦拉瑪爾",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">瓦拉瑪爾酒店集團 <i>Valamar</i></span><span class=\"ap-v tbd\">要問許可</span></p><p class=\"ap-en\">Hotels, resorts & camps</p><div class=\"ap-tags\"><span>員工宿舍</span><span>酒店和營地</span><span>網上投遞</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>夏季</dt><dd>酒店、度假村、露營地崗位</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>住宿</dt><dd class=\"ap-yes\">單人或雙人宿舍，有網絡</dd><dt>外籍</dt><dd class=\"ap-tbd\">招聘頁沒寫，投遞時要問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>度假村和營地多，想做康樂或泳池的人留意這家。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://www.dobarposaouvalamaru.com/"
+    },
+    "more": "<h4>中文摘要</h4><p>季節工住「瓦拉瑪爾之家」員工宿舍，有單人和雙人房、免費網絡和休息區，並提供伙食。頁面沒有說明外籍員工的許可安排。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.dobarposaouvalamaru.com/\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "hrjob",
+    "id": "maistra",
+    "title": "邁斯特拉",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">邁斯特拉酒店集團 <i>Maistra</i></span><span class=\"ap-v tbd\">要問許可</span></p><p class=\"ap-en\">Rovinj & Vrsar</p><div class=\"ap-tags\"><span>羅維尼一帶</span><span>就業局有列</span><span>按職位投</span></div><div class=\"ap-g\"><b>職位</b><dl><dt>夏季</dt><dd>廚師等，按職位看</dd></dl></div><div class=\"ap-g\"><b>僱主條件</b><dl><dt>入口</dt><dd class=\"ap-yes\">就業局季節工網重點僱主</dd><dt>住宿、許可</dt><dd class=\"ap-tbd\">每個職位不同，逐個問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先在就業局網站看這家的職位，再到公司官網投。</p>",
+    "primary": {
+     "label": "招工入口",
+     "href": "https://sezonski.hzz.hr/"
+    },
+    "more": "<h4>中文摘要</h4><p>克羅地亞就業局季節工網把邁斯特拉、瓦拉瑪爾、藍湖等酒店集團列為重點僱主。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://sezonski.hzz.hr/\" target=\"_blank\" rel=\"noopener\">招工入口</a></li></ul>"
+   },
+   {
+    "tab": "prep",
+    "id": "flow",
+    "title": "投遞流程",
+    "region": "",
+    "chips": [],
+    "wide": true,
+    "desc": "<p>兩國都是先有僱主，再辦簽證。步驟以中國大陸護照為例。</p>",
+    "steps": [
+     {
+      "label": "選季節",
+      "key": "<em>冬季</em>芬蘭，夏季克羅地亞",
+      "text": "先定哪幾個月能走，在讀生要避開考試和畢業手續。",
+      "tag": "提前一年"
+     },
+     {
+      "label": "做履歷",
+      "key": "英文履歷一頁",
+      "text": "寫清楚做過什麼、帶過多少人、會什麼語言、有沒有駕照。",
+      "tag": "一至兩週"
+     },
+     {
+      "label": "投僱主",
+      "key": "<em>先問</em>辦不辦許可",
+      "text": "芬蘭 4 月至 7 月開招；克羅地亞冬天到春天招。",
+      "tag": "開招當週"
+     },
+     {
+      "label": "簽合約",
+      "key": "看工資和住宿",
+      "text": "工時、工資、住宿費、機票誰付，都要有文字。",
+      "tag": "核對後才簽"
+     },
+     {
+      "label": "辦許可",
+      "key": "預留<em>三個月</em>",
+      "text": "芬蘭由本人申請、僱主補資料；克羅地亞由僱主遞件。",
+      "tag": "批了才買票"
+     }
+    ]
+   },
+   {
+    "tab": "prep",
+    "id": "cv",
+    "title": "英文履歷",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寫僱主要看的 <i>One-page CV</i></span><span class=\"ap-v ok\">可以先做</span></p><p class=\"ap-en\">CV for seasonal jobs</p><div class=\"ap-tags\"><span>一頁紙</span><span>寫可到崗日</span><span>寫簽證需要</span></div><div class=\"ap-g\"><b>要寫</b><dl><dt>經驗</dt><dd>帶活動、餐飲、銷售、教球都算</dd><dt>日期</dt><dd>哪天能到、做到哪天</dd><dt>許可</dt><dd>需要僱主配合辦季節工許可</dd></dl></div><div class=\"ap-g\"><b>不要寫</b><dl><dt>假經驗</dt><dd class=\"ap-no\">面試一問就穿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>教過小朋友踢球的，直接投活動和康樂崗位。</p>"
+   },
+   {
+    "tab": "prep",
+    "id": "ask",
+    "title": "先問僱主",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">投遞時一起問 <i>Questions to ask</i></span><span class=\"ap-v tbd\">五個問題</span></p><p class=\"ap-en\">Before you accept</p><div class=\"ap-tags\"><span>許可</span><span>住宿</span><span>實得工資</span></div><div class=\"ap-g\"><b>一定要問</b><dl><dt>許可</dt><dd>收不收非歐盟申請人，誰遞件</dd><dt>住宿</dt><dd>有沒有、幾人房、每月多少</dd><dt>工資</dt><dd>稅前多少、實得多少</dd></dl></div><div class=\"ap-g\"><b>再問</b><dl><dt>工時</dt><dd>每週保證幾小時</dd><dt>路費</dt><dd>機票和規費誰付</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>對方不肯用郵件回答，就先不要簽。</p>"
+   },
+   {
+    "tab": "prep",
+    "id": "scam",
+    "title": "防止受騙",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先核對再付錢 <i>Red flags</i></span><span class=\"ap-v no\">先別付錢</span></p><p class=\"ap-en\">Check before paying</p><div class=\"ap-tags\"><span>看公司官網</span><span>看郵箱尾碼</span><span>看合約</span></div><div class=\"ap-g\"><b>小心</b><dl><dt>賣名額</dt><dd class=\"ap-no\">季節工沒有可以買的名額</dd><dt>旅遊簽去做</dt><dd class=\"ap-no\">旅遊簽證不能打工</dd><dt>批前開工</dt><dd class=\"ap-no\">芬蘭要拿到許可才能開工</dd></dl></div><div class=\"ap-g\"><b>核對</b><dl><dt>僱主</dt><dd>到公司官網找同一個職位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>收錢保證錄取或保證簽證的，都不要信。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://migri.fi/en/residence-permit-for-seasonal-work"
+    },
+    "more": "<h4>中文摘要</h4><p>芬蘭移民局寫明，季節工在許可批出之前不能開始工作。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://migri.fi/en/residence-permit-for-seasonal-work\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "faq",
+    "id": "settle",
+    "title": "能否定居",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">能不能留下來 <i>Settlement</i></span><span class=\"ap-v no\">不算定居路</span></p><p class=\"ap-en\">Can I stay on?</p><div class=\"ap-tags\"><span>短期工作</span><span>不帶家屬</span><span>到期離開</span></div><div class=\"ap-g\"><b>克羅地亞</b><dl><dt>長期居留</dt><dd class=\"ap-no\">季節工時間不計入</dd><dt>家屬</dt><dd class=\"ap-no\">不能憑此許可團聚</dd></dl></div><div class=\"ap-g\"><b>芬蘭</b><dl><dt>家屬</dt><dd class=\"ap-no\">不能憑家庭關係拿居留</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把它當成賺錢和累積海外經驗，不要當移民路線。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en"
+    },
+    "more": "<h4>中文摘要</h4><p>季節工許可的時間不計入克羅地亞長期居留，家屬也不能憑此申請暫時居留。芬蘭移民局同樣寫明家屬不能憑家庭關係取得許可。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/seasonal-worker-croatia_en\" target=\"_blank\" rel=\"noopener\">原文</a></li></ul>"
+   },
+   {
+    "tab": "faq",
+    "id": "student",
+    "title": "在讀可去",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生去打工 <i>Current students</i></span><span class=\"ap-v tbd\">看時間</span></p><p class=\"ap-en\">Students</p><div class=\"ap-tags\"><span>不用學校簽約</span><span>避開考試</span><span>與實習不同</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>專科、本科</dt><dd class=\"ap-yes\">官方頁面沒有學歷要求</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>當實習</dt><dd class=\"ap-tbd\">想算學分，要先問學校認不認</dd><dt>簽證</dt><dd class=\"ap-tbd\">跟學生實習是兩種手續</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校要實習證明的，先確認酒店合約能不能算。</p>"
+   },
+   {
+    "tab": "faq",
+    "id": "language",
+    "title": "語言要求",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要不要考雅思 <i>Language</i></span><span class=\"ap-v ok\">官方沒列分數</span></p><p class=\"ap-en\">English level</p><div class=\"ap-tags\"><span>看僱主</span><span>面試用英語</span><span>語言看崗位</span></div><div class=\"ap-g\"><b>接待、活動</b><dl><dt>英語</dt><dd>流利或良好</dd></dl></div><div class=\"ap-g\"><b>廚房、客房</b><dl><dt>英語</dt><dd>能聽懂工作指示，看僱主</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官方頁面沒有列雅思分數，僱主會用面試來判斷。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看去哪國 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Route check</p><div class=\"ap-tags\"><span>護照</span><span>時間</span><span>英語</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>路線</dt><dd>芬蘭冬季還是克羅地亞夏季</dd><dt>缺口</dt><dd>差駕照、英語還是經驗</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把護照國籍、能走的月份、工作經驗和英語程度告訴我們。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "apply",
+    "title": "代投協助",
+    "region": "",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">履歷到合約 <i>Application support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">CV and applications</p><div class=\"ap-tags\"><span>英文履歷</span><span>代投職位</span><span>核對合約</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>英文履歷、求職信</dd><dt>投遞</dt><dd>以你名義投遞並跟進</dd><dt>簽證</dt><dd>整理材料清單</dd></dl></div><div class=\"ap-g\"><b>不做</b><dl><dt>保證</dt><dd class=\"ap-no\">不保證錄用，也不保證簽證</dd><dt>法律代理</dt><dd class=\"ap-tbd\">正式階段由持牌律師接手</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先評估，再書面報價，確認後才開始。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ]
+ }
+}
