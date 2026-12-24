@@ -3,17 +3,21 @@
  "path": "/zh/countries/germany/",
  "name": "德國留學",
  "titleZh": "德國留學｜每月花費、免學費大學、APS 審核與畢業找工作｜海外督導 OTC",
- "summaryZh": "德國留學一個月要花多少錢、各城市房租、學生打工收入、畢業找工作和歐盟藍卡年薪門檻；另有本科、碩士、博士申請、APS 審核及限制提款帳戶說明。",
+ "summaryZh": "德國留學一個月要花多少錢、各城市房租、學生打工收入、畢業找工作和歐盟藍卡年薪門檻；另有本科、碩士、博士申請、APS 審核及限制提款帳戶說明。台灣學生另列學歷審核、台北簽證、留學貸款及六個英語授課傳播碩士。",
  "hero": "公立大學多數免學費，花費主要在房租；畢業後有最長 18 個月找工作。",
  "shareImageZh": "/assets/social/germany-og.png",
  "socialImageVersion": "v=20261126-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "directory": {
   "title": "德國留學",
   "tabs": [
+   {
+    "id": "taiwan",
+    "label": "台灣學生"
+   },
    {
     "id": "costs",
     "label": "花費就業"
@@ -29,6 +33,10 @@
    {
     "id": "masters",
     "label": "碩士申請"
+   },
+   {
+    "id": "media",
+    "label": "傳播碩士"
    },
    {
     "id": "phd",
@@ -47,11 +55,89 @@
     "label": "常見問題"
    }
   ],
-  "searchPlaceholder": "搜尋專業、APS、簽證",
+  "searchPlaceholder": "搜尋專業、台灣、簽證",
   "tipLabel": "申請準備",
   "tip": "每年預算人民幣 20 萬元，可比較公立碩士和私立本科的花費。先查原專業的先修學分，再決定是否重讀本科。",
   "groupTitle": "全部要點",
   "cards": [
+   {
+    "id": "germany-taiwan",
+    "tab": "taiwan",
+    "region": "免審學歷",
+    "title": "免審學歷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣學歷申請德國 <i>APS</i></span><span class=\"ap-v ok\">不用 APS</span></p><p class=\"ap-en\">Taiwan degree holders</p><div class=\"ap-tags\"><span>台灣畢業</span><span>直接申請</span><span>看學校審核</span></div><div class=\"ap-g\"><b>誰要辦</b><dl><dt>台灣學歷</dt><dd class=\"ap-yes\">德國在台協會清單未要求</dd><dt>大陸學歷</dt><dd class=\"ap-no\">要先辦 APS 審核</dd><dt>學歷審核</dt><dd>由大學或 uni-assist 看</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>APS 看學歷在哪裡取得。台灣畢業的，少一道審核，時間也省下來。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://taipei.diplo.de/tw-en/service/visa/2458116-2458116"
+    },
+    "more": "<p>德國在台協會的學生簽證文件清單列出前一學歷證書正本及影本，未列 APS 審核證書。非英文、德文的文件要附翻譯。APS 適用中國、印度及越南學歷。</p><p><small>來源：德國在台協會學生簽證頁；APS 適用範圍據 Fintiba 說明（第三方）；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-taiwan-visa",
+    "tab": "taiwan",
+    "region": "台北簽證",
+    "title": "台北簽證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國在台協會 <i>Student visa</i></span><span class=\"ap-v tbd\">要辦簽證</span></p><p class=\"ap-en\">Apply in Taipei</p><div class=\"ap-tags\"><span>拿到錄取後</span><span>文件齊再約</span><span>本人面談</span></div><div class=\"ap-g\"><b>遞件</b><dl><dt>簽證費</dt><dd class=\"ap-fee\">€75，付新台幣</dd><dt>審理</dt><dd>文件齊全通常約兩週，個案會更久</dd><dt>語言</dt><dd>德語或英語成績證明</dd><dt>保險</dt><dd>入學要德國健保，旅平險不夠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先備齊文件再約時間，缺件會拖很久，也可能被拒。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://taipei.diplo.de/tw-en/service/visa/2458116-2458116"
+    },
+    "more": "<p>申請人須準備護照、申請表、兩張近三個月生物辨識照片、德國大學錄取信、前一學歷證書、語言證明及財力證明。簽證費 75 歐元，面談時以新台幣支付，不退費。完整申請通常約兩週，個別情況較久。</p><p><small>來源：德國在台協會學生簽證頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-taiwan-funds",
+    "tab": "taiwan",
+    "region": "資金證明",
+    "title": "資金證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第一年生活費 <i>Proof of finance</i></span><span class=\"ap-v tbd\">€11,904</span></p><p class=\"ap-en\">Blocked account or scholarship</p><div class=\"ap-tags\"><span>每月 €992</span><span>存滿一年</span><span>或獎學金</span></div><div class=\"ap-g\"><b>兩種方式</b><dl><dt>限提帳戶</dt><dd class=\"ap-fee\">本人名下至少 €11,904</dd><dt>獎學金</dt><dd class=\"ap-yes\">認可機構的正式證明信</dd><dt>用途</dt><dd>到德國後按月領出來用</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這筆錢還是你自己的，但出發前要先湊齊。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://taipei.diplo.de/tw-en/service/visa/2458116-2458116"
+    },
+    "more": "<p>財力證明可用本人名下的限制提領帳戶，至少存入 11,904 歐元（12 個月，每月 992 歐元），或由認可機構（例如德國學術交流資訊中心）出具正式獎學金證明信。</p><p><small>來源：德國在台協會學生簽證頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-taiwan-loan",
+    "tab": "taiwan",
+    "region": "留學貸款",
+    "title": "留學貸款",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教育部留學貸款 <i>Study loan</i></span><span class=\"ap-v ok\">碩士 120 萬</span></p><p class=\"ap-en\">Loan for overseas master’s</p><div class=\"ap-tags\"><span>新台幣</span><span>家庭所得</span><span>寬限三年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>總額</dt><dd class=\"ap-fee\">碩士最高新台幣 120 萬元</dd><dt>第一年</dt><dd class=\"ap-fee\">上限 60 萬元</dd><dt>家庭所得</dt><dd class=\"ap-score\">200 萬元以下，或兄弟姊妹兩人以上留學</dd><dt>利息</dt><dd class=\"ap-yes\">所得 114 萬以下，寬限期由教育部負擔</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>所得門檻不算低，很多上班族家庭也符合。可以先問銀行。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL028967"
+    },
+    "more": "<p>修讀碩士貸款總額新台幣 120 萬元，第一年上限 60 萬元；總期限 12 年，含寬限期 3 年。家庭年收入 114 萬元以下，寬限期利息由教育部全額負擔；逾 114 萬至 120 萬元各負擔一半。已領政府公費或留學獎學金、或有其他教育部就學貸款未結清者不得申請。</p><p><small>來源：教育部補助留學生就學貸款辦法；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-taiwan-plan",
+    "tab": "taiwan",
+    "region": "兩年準備",
+    "title": "兩年準備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">從考英文到入學 <i>Two-year plan</i></span><span class=\"ap-v tbd\">2028 入學</span></p><p class=\"ap-en\">For autumn 2028 entry</p><div class=\"ap-tags\"><span>邊上班邊準備</span><span>先考英文</span><span>再選校</span></div><div class=\"ap-g\"><b>時間表</b><dl><dt>2027 年</dt><dd>考出英文成績，整理成績單和課程描述</dd><dt>2027 秋冬</dt><dd>定學校，確認當年截止日</dd><dt>2028 上半年</dt><dd>送件，準備資金證明</dd><dt>錄取後</dt><dd>辦簽證，秋天入學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>各校截止日差很多，有的三月中就截止，英文最好提前一年考完。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://zemki.uni-bremen.de/en/studies/m-a-digital-media-and-society/"
+    },
+    "more": "<p>時間表由 OTC 按現行招生期整理。例如布萊梅大學數位媒體與社會碩士冬季班為 2 月 1 日至 3 月 15 日，埃爾福特大學全球傳播為 1 月 1 日至 7 月 15 日。2028 年日期須待學校公布。</p><p><small>來源：布萊梅大學、德國學術交流資訊中心課程頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "germany-taiwan-italy",
+    "tab": "taiwan",
+    "region": "德義比較",
+    "title": "德義比較",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國還是義大利 <i>Germany or Italy</i></span><span class=\"ap-v tbd\">看家庭所得</span></p><p class=\"ap-en\">Compare two low-cost routes</p><div class=\"ap-tags\"><span>都有英授</span><span>都有公立</span><span>資金不同</span></div><div class=\"ap-g\"><b>德國</b><dl><dt>學費</dt><dd class=\"ap-yes\">多數公立大學免學費</dd><dt>先準備</dt><dd class=\"ap-fee\">€11,904 生活費</dd></dl></div><div class=\"ap-g\"><b>義大利</b><dl><dt>學費</dt><dd class=\"ap-tbd\">按家庭所得算，可減免</dd><dt>助學金</dt><dd class=\"ap-tbd\">符合條件可申請，不是人人有</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>存款夠，先看德國；家庭所得低，義大利助學金值得一起申請。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/countries/italy/#taiwan"
+    },
+    "more": "<p>德國公立大學多數不收學費，巴登—符騰堡邦等例外見「收費院校」卡。義大利公立大學按家庭收入和資產計算學費，另可申請大區助學金。</p><p><small>來源：德國在台協會；OTC 義大利留學頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
    {
     "id": "germany-budget",
     "tab": "costs",
@@ -327,6 +413,84 @@
      "href": "/zh/services/chinese-major-masters/"
     },
     "more": "<p>課程資料取自站內中文碩士專頁，各校語言和學分要求以當年公告為準。</p><p class=\"cd-src\">來源：各大學課程頁整理。核對日期 2026-12-23。</p>"
+   },
+   {
+    "id": "media-erfurt",
+    "tab": "media",
+    "region": "全球傳播",
+    "title": "全球傳播",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">埃爾福特大學 <i>University of Erfurt</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Global Communication: Politics and Society MA</p><div class=\"ap-tags\"><span>英語授課</span><span>要面試</span><span>傳播研究</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>埃爾福特 Erfurt</dd><dt>學制</dt><dd>4 學期</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €300</dd><dt>截止</dt><dd>1 月 1 日至 7 月 15 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，有甄選面試</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 80（每項 20）</dd><dt>背景</dt><dd>傳播、媒體、新聞或相關社會科學，實證方法 12 學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>適合大學讀過傳播或社會科學、修過研究方法的人。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/5408/"
+    },
+    "more": "<p>課程比較各國媒體制度和傳播文化。申請人須有相關本科及 12 個歐洲學分的實證研究方法基礎，並參加個人面試。學期費含德國學期交通票。不要求德語。</p><p><small>來源：德國學術交流資訊中心（DAAD）課程頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "media-weimar",
+    "tab": "media",
+    "region": "媒體生態",
+    "title": "媒體生態",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">威瑪包浩斯大學 <i>Bauhaus-Universität Weimar</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Media Ecologies MA</p><div class=\"ap-tags\"><span>英語授課</span><span>偏理論</span><span>動機信</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>威瑪 Weimar</dd><dt>學制</dt><dd>4 學期</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €340</dd><dt>截止</dt><dd>4 月 1 日至 7 月 15 日（非歐盟）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">德國制 2.3 或更好</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（B2）</dd><dt>背景</dt><dd>媒體文化、媒體研究或同等本科</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏理論研究，不是做設計或拍片的實作課程。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10413/"
+    },
+    "more": "<p>須持媒體文化或媒體研究學士或同等學位，成績至少 2.3（德國制 1.0 最高），另交一至兩頁英文動機信。經 uni-assist 遞件。學期費含德國交通票。不要求德語。</p><p><small>來源：德國學術交流資訊中心（DAAD）課程頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "media-ilmenau",
+    "tab": "media",
+    "region": "媒體傳播",
+    "title": "媒體傳播",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">伊爾默瑙工業大學 <i>TU Ilmenau</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Media and Communication Science MA</p><div class=\"ap-tags\"><span>英語授課</span><span>媒體管理</span><span>數據分析</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>伊爾默瑙 Ilmenau</dd><dt>學制</dt><dd>4 學期</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €320</dd><dt>截止</dt><dd>以學校公布為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7；托福 95</dd><dt>背景</dt><dd>傳播、媒體、公關、新聞等相關本科</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公關、大眾傳播背景都列在接受範圍，要有研究方法基礎。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3876/"
+    },
+    "more": "<p>須持傳播學或媒體研究、大眾傳播、公共關係、新聞等相關學士學位，具備傳播與媒體研究知識、實務能力及國際經驗。學期費含鐵路及巴士票。不要求德語。</p><p><small>來源：德國學術交流資訊中心（DAAD）課程頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "media-bremen-society",
+    "tab": "media",
+    "region": "數位社會",
+    "title": "數位社會",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">布萊梅大學 <i>University of Bremen</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Digital Media and Society MA</p><div class=\"ap-tags\"><span>英語授課</span><span>社群平台</span><span>截止較早</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布萊梅 Bremen</dd><dt>學制</dt><dd>4 學期</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €400</dd><dt>截止</dt><dd>2 月 1 日至 3 月 15 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">德國制 2.3 或更好</dd><dt>語言</dt><dd class=\"ap-score\">英語 C1 證書</dd><dt>背景</dt><dd>傳播媒體、文化研究、數位媒體；相關學分至少 40</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>截止最早，三月中就關了，英文要前一年考完。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://zemki.uni-bremen.de/en/studies/m-a-digital-media-and-society/"
+    },
+    "more": "<p>須持至少 180 學分的傳播與媒體、文化研究、數位媒體或相近學位，成績 2.3 或更好，其中至少 40 學分屬傳播媒體、社會科學或研究方法。學期行政費含交通票。</p><p><small>來源：布萊梅大學媒體研究中心；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "media-bremen-digital",
+    "tab": "media",
+    "region": "數位媒體",
+    "title": "數位媒體",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">布萊梅大學 <i>University of Bremen</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Digital Media MA / MSc</p><div class=\"ap-tags\"><span>英語授課</span><span>要作品集</span><span>要會程式</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>布萊梅 Bremen</dd><dt>學制</dt><dd>4 學期</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €425</dd><dt>截止</dt><dd>5 月 1 日至 7 月 15 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，看作品集</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7</dd><dt>背景</dt><dd>同時有程式與媒體設計經驗</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只會用設計軟體不夠，還要有程式和演算法基礎。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/3844/"
+    },
+    "more": "<p>與布萊梅藝術大學合辦。申請須交動機信、履歷、學士證書及作品集，並證明在電腦科學（程式及演算法）和媒體設計兩方面都有充分經驗。不要求德語。</p><p><small>來源：德國學術交流資訊中心（DAAD）課程頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+   },
+   {
+    "id": "media-viadrina",
+    "tab": "media",
+    "region": "數位研究",
+    "title": "數位研究",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲大學維亞德里納 <i>European University Viadrina</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Digital Studies: Technology, Media, Society MA</p><div class=\"ap-tags\"><span>英語授課</span><span>跨科系</span><span>可雙學位</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>法蘭克福（奧德河） Frankfurt (Oder)</dd><dt>學制</dt><dd>4 學期</dd><dt>學費</dt><dd class=\"ap-fee\">免學費；學期費約 €380</dd><dt>截止</dt><dd>5 月 1 日至 5 月 31 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7；托福 95</dd><dt>背景</dt><dd>社會科學或人文 60 學分，含方法 10 學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不限傳播系，社會科學和人文科系都有機會。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/10714/"
+    },
+    "more": "<p>須持至少 180 學分的首個學位，其中至少 60 學分屬社會科學、人文或數位化跨學科研究，並含至少 10 學分研究方法。申請期只有五月一個月。不要求德語。</p><p><small>來源：德國學術交流資訊中心（DAAD）課程頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
    },
    {
     "id": "germany-7",

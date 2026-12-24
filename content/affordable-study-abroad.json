@@ -8,7 +8,7 @@
  "socialImageVersion": "v=20261215-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "sources": [
   [
    "德國 DAAD｜學費與生活費",
@@ -183,6 +183,12 @@
    "anchor": "sec-fund"
   },
   {
+   "id": "tw",
+   "label": "台灣學生",
+   "desc": "台灣護照可用的獎學金、貸款和免學費路線",
+   "anchor": "fund-taiwan"
+  },
+  {
    "id": "job",
    "label": "帶薪培訓",
    "desc": "邊學邊領津貼",
@@ -337,6 +343,94 @@
     "href": "https://www.education.gov.au/research-block-grants/research-training-program"
    },
    "more": "<p>澳洲研究培訓計劃由聯邦政府撥款給大學，用於資助研究碩士及博士，可包括學費抵免、生活津貼及相關補助，由各大學按自己的條件評選。</p><p><small>來源：澳洲教育部；OTC 中文摘要，核對：2026-12-15。以官方最新公布為準。</small></p>"
+  },
+  {
+   "id": "tw-route",
+   "tab": "獎學資助",
+   "group": "tw",
+   "region": "台生路線",
+   "title": "台生路線",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣學生先看兩國 <i>Germany & Italy</i></span><span class=\"ap-v ok\">英語授課</span></p><p class=\"ap-en\">Low-cost public master’s</p><div class=\"ap-tags\"><span>公立大學</span><span>免德語</span><span>免義語</span></div><div class=\"ap-g\"><b>兩條路</b><dl><dt>德國</dt><dd class=\"ap-fee\">多數免學費，先備 €11,904 生活費</dd><dt>義大利</dt><dd class=\"ap-tbd\">學費按家庭所得，可申請助學金</dd><dt>英文</dt><dd class=\"ap-score\">多數要雅思 6.5 至 7</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>存款夠先看德國，家庭所得低把義大利一起申請。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/germany/#germany-taiwan"
+   },
+   "more": "<p>德國頁列出台灣學歷審核、台北簽證、資金證明及六個英語授課傳播碩士；義大利頁列出台灣學生適用的助學金、獎學金和簽證。</p><p><small>來源：OTC 德國留學、義大利留學頁；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+  },
+  {
+   "id": "tw-loan",
+   "tab": "獎學資助",
+   "group": "tw",
+   "region": "留學貸款",
+   "title": "留學貸款",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教育部留學貸款 <i>Study loan</i></span><span class=\"ap-v ok\">碩士 120 萬</span></p><p class=\"ap-en\">Loan for overseas master’s</p><div class=\"ap-tags\"><span>新台幣</span><span>碩博士</span><span>寬限三年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>總額</dt><dd class=\"ap-fee\">碩士 120 萬元；第一年上限 60 萬元</dd><dt>家庭所得</dt><dd class=\"ap-score\">200 萬元以下</dd><dt>不適用</dt><dd class=\"ap-no\">讀學士、遊學、交換，及港澳大陸學校</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>所得 114 萬元以下，寬限期利息由教育部負擔。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://edu.law.moe.gov.tw/LawContent.aspx?id=FL028967"
+   },
+   "more": "<p>碩士貸款期限 12 年，含寬限期 3 年。家庭年收入 200 萬元以下，或本人及兄弟姊妹兩人以上出國留學者可申請。貸款只供國外碩士、博士學位，不包括大陸及港澳學校、學士、遊學及交換。已領政府公費或留學獎學金者不得同時申請。</p><p><small>來源：教育部貸款辦法及常見問答；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+  },
+  {
+   "id": "tw-gssa",
+   "tab": "獎學資助",
+   "group": "tw",
+   "region": "教部獎學",
+   "title": "教部獎學",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教育部留學獎學金 <i>GSSA</i></span><span class=\"ap-v tbd\">以博士為主</span></p><p class=\"ap-en\">Government Scholarship to Study Abroad</p><div class=\"ap-tags\"><span>每年 1.6 萬美元</span><span>最長兩年</span><span>看科系</span></div><div class=\"ap-g\"><b>誰能申請</b><dl><dt>博士</dt><dd class=\"ap-yes\">一般生均可報名</dd><dt>碩士</dt><dd class=\"ap-tbd\">限藝術、建築設計等學群或新南向國家</dd><dt>報名</dt><dd>115 年度為 1 月 16 日至 2 月 13 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>傳播、商管類碩士一般不在範圍，別把它算進預算。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://ws.moe.edu.tw/001/Upload/7/relfile/9909/103401/7332fb46-00f7-4ed4-9af7-6fc63a301b13.pdf"
+   },
+   "more": "<p>115 年一般生每年 16,000 美元，最長 2 年；勵學優秀生、原住民生及身心障礙生每年 30,000 美元，最長 3 年。獎助以博士為主，一般生申請藝術學群、建築規劃與設計學群，或赴新南向國家者，以及特殊身分生，可選碩士。</p><p><small>來源：教育部 115 年簡章；聯合報 2026-06-01；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+  },
+  {
+   "id": "tw-eu",
+   "tab": "獎學資助",
+   "group": "tw",
+   "region": "歐盟獎學",
+   "title": "歐盟獎學",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教育部歐盟獎學金 <i>MOE Erasmus Mundus top-up</i></span><span class=\"ap-v ok\">限二十名</span></p><p class=\"ap-en\">For joint master’s students</p><div class=\"ap-tags\"><span>每年 1.6 萬美元</span><span>最多兩年</span><span>聯合碩士</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>對象</dt><dd class=\"ap-score\">歐盟聯合碩士備取生或自費生</dd><dt>戶籍</dt><dd>台灣設有戶籍的國民</dd><dt>報名</dt><dd>115 年度為 6 月 1 日至 30 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先申請歐盟全額獎學金，沒拿到全獎還可以用這個補。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.npust.edu.tw/portaldoc/news/113366_1.pdf"
+   },
+   "secondary": {
+    "label": "聯合碩士",
+    "href": "/zh/services/erasmus-mundus/"
+   },
+   "more": "<p>115 年名額 20 名，每年 16,000 美元，最多 2 年。申請人須在台灣設有戶籍，並取得 2026-2027 學年歐盟聯合碩士獎學金備取生或自費生資格。</p><p><small>來源：教育部 115 年歐盟獎學金簡章（屏東科技大學轉載）；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+  },
+  {
+   "id": "tw-exam",
+   "tab": "獎學資助",
+   "group": "tw",
+   "region": "公費留考",
+   "title": "公費留考",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教育部公費留學考試 <i>Government-funded study</i></span><span class=\"ap-v tbd\">二〇一名</span></p><p class=\"ap-en\">2026 examination</p><div class=\"ap-tags\"><span>要考試</span><span>按學門</span><span>名額少</span></div><div class=\"ap-g\"><b>115 年度</b><dl><dt>總名額</dt><dd class=\"ap-score\">預計 201 名</dd><dt>一般公費</dt><dd>151 名</dd><dt>報名</dt><dd>7 月 15 日開始</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每年開放的學門和留學國家不同，先看簡章有沒有自己的科系。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.scholarship.moe.gov.tw/studyabroad/exam"
+   },
+   "more": "<p>115 年公費留學考試預計錄取 201 名，包括一般公費生 151 名、勵學優秀 10 名、身心障礙 10 名、原住民 20 名及新南向 10 名。報考者按簡章所列學群、學門、研究領域及留學國家擇一報考。</p><p><small>來源：教育部簡章；中國時報 2026-03-17；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
+  },
+  {
+   "id": "tw-italy",
+   "tab": "獎學資助",
+   "group": "tw",
+   "region": "義國政獎",
+   "title": "義國政獎",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">義大利政府獎學金 <i>MAECI grant</i></span><span class=\"ap-v tbd\">下期待公告</span></p><p class=\"ap-en\">2026/27 call closed</p><div class=\"ap-tags\"><span>碩士九個月</span><span>限二十八歲</span><span>英文 B2</span></div><div class=\"ap-g\"><b>2026/27</b><dl><dt>金額</dt><dd class=\"ap-fee\">共 €10,800，分三期</dd><dt>年齡</dt><dd class=\"ap-score\">截止日不超過 28 歲</dd><dt>截止</dt><dd class=\"ap-no\">2026 年 3 月 26 日，已截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每年春天開放，要先查當期國籍名單，再同步申請學校。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://taipei.esteri.it/wp-content/uploads/2026/03/10333384Bando-26-27-ENG.pdf"
+   },
+   "more": "<p>碩士獎學金為 9 個月共 10,800 歐元，分三期發放。英語授課課程須英文 B2，義大利語授課須義大利語 B2。部分大學減免學費，須向學校確認。合資格國籍以義大利外交部獎學金網站當期名單為準。</p><p><small>來源：義大利駐台北辦事處發布 2026/27 簡章；OTC 中文摘要，核對：2026-12-24。以官方最新公布為準。</small></p>"
   },
   {
    "tab": "培訓交流",
