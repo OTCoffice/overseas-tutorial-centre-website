@@ -16,6 +16,10 @@
     "title": "美國簽證",
     "tabs": [
       {
+        "id": "border",
+        "label": "入境急件"
+      },
+      {
         "id": "purpose",
         "label": "赴美目的"
       },
@@ -52,11 +56,119 @@
         "label": "協助服務"
       }
     ],
-    "searchPlaceholder": "搜尋 出境記錄、面談、資金",
+    "searchPlaceholder": "搜尋 入境、拒簽、面談",
     "tipLabel": "申請須知",
     "tip": "先按實際活動選類別；23項是常見目的導覽，不是完整法律分類，也不表示 OTC 可代辦所有類別。",
     "groupTitle": "全部要點",
     "cards": [
+      {
+        "id": "border-secondary",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "二次問話",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">機場被帶走 <i>Secondary inspection</i></span><span class=\"ap-v tbd\">先別慌</span></p><p class=\"ap-en\">Airport secondary inspection</p><div class=\"ap-tags\"><span>如實答</span><span>文件隨身</span><span>不亂簽</span></div><div class=\"ap-g\"><b>當場怎麼做</b><dl><dt>回答</dt><dd>短答、照實說，不猜</dd><dt>文件</dt><dd class=ap-fee>護照、簽證、行程、資金放手提</dd><dt>聽不懂</dt><dd class=ap-yes>要求中文翻譯</dd><dt>簽字</dt><dd class=ap-no>看不懂的文件先問清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>說謊比材料不齊嚴重得多，虛假陳述可能影響以後所有簽證。</p>",
+        "more": "<p>二次檢查是口岸常規程序，不等於拒絕入境。官員可放行、要求補查、允許撤回入境申請，或在符合條件時作出快速遣返。文件要放手提行李；學生帶 I-20，交流訪客帶 DS-2019，工作簽證帶核准通知和雇主信。</p><p class=\"cd-src\">來源：公開法律資料及大學國際辦公室整理。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cbp.gov/travel"
+        }
+      },
+      {
+        "id": "border-device",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "檢查手機",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要看手機 <i>Device search</i></span><span class=\"ap-v tbd\">可被要求</span></p><p class=\"ap-en\">Electronic device search</p><div class=\"ap-tags\"><span>手機電腦</span><span>可被扣留</span><span>拒絕有後果</span></div><div class=\"ap-g\"><b>要知道</b><dl><dt>基本檢查</dt><dd>人手翻看，不需要懷疑理由</dd><dt>進階檢查</dt><dd class=ap-tbd>接儀器複製，須有合理懷疑</dd><dt>拒絕解鎖</dt><dd class=ap-no>簽證持有人可能被拒入境</dd><dt>設備</dt><dd class=ap-no>可能被扣留檢查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>赴美目的照實說；手機內容和口頭說法對不上，最容易出事。</p>",
+        "more": "<p>美國海關 2026 年 1 月更新了電子設備檢查指引。基本檢查由官員人手翻看，毋須個別懷疑；進階檢查會接上儀器複製或分析，須有合理懷疑或國家安全理由。非公民旅客拒絕配合，可能被拒絕入境或扣留設備。</p><p class=\"cd-src\">來源：電子前線基金會（2026-09）、德拉瓦大學國際辦公室及公開法律整理。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cbp.gov/travel/cbp-search-authority/border-search-electronic-devices"
+        }
+      },
+      {
+        "id": "border-refused",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "被拒入境",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">當場遣返 <i>Refused admission</i></span><span class=\"ap-v no\">差別很大</span></p><p class=\"ap-en\">Withdrawal vs expedited removal</p><div class=\"ap-tags\"><span>撤回申請</span><span>快速遣返</span><span>留住文件</span></div><div class=\"ap-g\"><b>兩種結果</b><dl><dt>撤回入境</dt><dd class=ap-yes>記錄在 I-275，沒有法定禁入期</dd><dt>快速遣返</dt><dd class=ap-no>一般五年內不能再入境</dd><dt>誰決定</dt><dd class=ap-tbd>官員酌情，不是一定給撤回</dd><dt>簽證</dt><dd class=ap-no>兩種情況都可能被註銷</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>回程後先弄清自己拿的是哪一張表，再談重新申請。</p>",
+        "more": "<p>口岸官員不准入境時，有時會讓旅客撤回入境申請（I-275），紀錄上沒有遣返令；也可能發出快速遣返令，首次一般帶來五年禁入，涉及虛假陳述的另有長期後果。要不要申請豁免或撤銷，須由美國執業移民律師判斷。</p><p class=\"cd-src\">來源：美國移民律師協會及公開法律整理。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cbp.gov/travel"
+        }
+      },
+      {
+        "id": "border-i94",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "紀錄寫錯",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">I-94 有錯 <i>I-94 error</i></span><span class=\"ap-v ok\">可更正</span></p><p class=\"ap-en\">Correct via CBP deferred inspection</p><div class=\"ap-tags\"><span>落地就查</span><span>發電郵</span><span>急就親自去</span></div><div class=\"ap-g\"><b>怎麼改</b><dl><dt>先查</dt><dd>入境後上官網看類別和期限</dd><dt>學生</dt><dd class=ap-fee>F-1、J-1 期限應寫 D/S</dd><dt>更正</dt><dd class=ap-yes>聯絡海關延期檢查辦公室</dd><dt>急件</dt><dd>帶原件親自去較快</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名字、類別或日期錯了，會影響打工、駕照和延期，當週就處理。</p>",
+        "more": "<p>I-94 是合法停留期限的依據。姓名、出生日期、入境類別或停留期限有錯，可向海關「延期檢查辦公室」申請更正，多數可用電郵處理；護照入境章有錯或時間緊急，帶護照、簽證、I-20 等原件親自前往。</p><p class=\"cd-src\">來源：波莫納加州州立理工大學、愛默生學院及加州大學聖地牙哥分校國際辦公室。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://i94.cbp.dhs.gov/"
+        }
+      },
+      {
+        "id": "border-revoked",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "簽證撤銷",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">收到撤簽信 <i>Visa revoked</i></span><span class=\"ap-v no\">別出境</span></p><p class=\"ap-en\">Visa revocation ≠ loss of status</p><div class=\"ap-tags\"><span>不能再入境</span><span>身份另算</span><span>重新申請</span></div><div class=\"ap-g\"><b>先分清</b><dl><dt>人在美國</dt><dd class=ap-tbd>撤簽不等於馬上失去身份</dd><dt>出境後</dt><dd class=ap-no>舊簽證不能用，須重新申請</dd><dt>學生</dt><dd class=ap-fee>同日請學校查 SEVIS 是否有效</dd><dt>郵件</dt><dd>保留原信，記下日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>收到信先別訂機票，同一天找學校國際辦公室和律師。</p>",
+        "more": "<p>簽證是入境用的旅行文件，和人在美國的身份是兩回事。簽證被撤銷後，不能再憑它入境；身份是否受影響要另外核實。審慎撤銷不是永久禁止，可以重新申請並面談，但須如實申報曾被撤銷。</p><p class=\"cd-src\">來源：杜安莫里斯律師事務所及公開法律整理。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/visa-denials.html"
+        }
+      },
+      {
+        "id": "border-overstay",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "逾期停留",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">待過頭了 <i>Overstay</i></span><span class=\"ap-v no\">算天數</span></p><p class=\"ap-en\">180 days · 1 year</p><div class=\"ap-tags\"><span>一天也算</span><span>三年</span><span>十年</span></div><div class=\"ap-g\"><b>後果</b><dl><dt>任何逾期</dt><dd class=ap-no>原簽證自動失效</dd><dt>超過 180 天</dt><dd class=ap-no>離境後三年不能入境</dd><dt>滿一年</dt><dd class=ap-no>離境後十年不能入境</dd><dt>再申請</dt><dd class=ap-fee>一般要回國籍國辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離境本身可能觸發禁入期，走之前先請律師算清楚。</p>",
+        "more": "<p>超過 I-94 准許的期限，簽證即告失效，日後一般須在國籍國申請。單次非法停留超過 180 天但不足一年、自行離境的，三年內不能入境；滿一年或以上的為十年。D/S 身份的學生計算方法不同，未滿 18 歲等情況有例外。</p><p class=\"cd-src\">來源：美國移民局及天普大學國際辦公室。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility"
+        }
+      },
+      {
+        "id": "border-esta",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "免簽被拒",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">ESTA 沒過 <i>ESTA denied</i></span><span class=\"ap-v tbd\">改辦簽證</span></p><p class=\"ap-en\">Apply for a B visa instead</p><div class=\"ap-tags\"><span>不能上訴</span><span>別重複亂填</span><span>改約面談</span></div><div class=\"ap-g\"><b>下一步</b><dl><dt>台灣護照</dt><dd class=ap-yes>改向美國在台協會申請 B1/B2</dd><dt>大陸、港澳護照</dt><dd class=ap-tbd>本來就不適用免簽</dd><dt>面談</dt><dd class=ap-fee>如實說明被拒紀錄</dd><dt>趕行程</dt><dd class=ap-no>先看面談排期再改機票</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>填錯可以更正重遞，但不能改答案騙系統。</p>",
+        "more": "<p>ESTA 是免簽旅行授權，被拒不能上訴，但仍可向美國使領館申請訪客簽證。2026 年 10 月 16 日起費用為 40.62 美元，未獲批的只收 10.62 美元。以 ESTA 入境最多停留 90 天，不能在美延期或打工。</p><p class=\"cd-src\">來源：公開費用整理及美國海關公布資料。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://esta.cbp.dhs.gov/"
+        }
+      },
+      {
+        "id": "border-student",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "學生返美",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">F-1 回美國 <i>F-1 re-entry</i></span><span class=\"ap-v tbd\">看文件</span></p><p class=\"ap-en\">I-20 travel signature</p><div class=\"ap-tags\"><span>旅行簽名</span><span>簽證有效</span><span>帶在手提</span></div><div class=\"ap-g\"><b>回美前核對</b><dl><dt>I-20 在讀</dt><dd class=ap-fee>旅行簽名一年內</dd><dt>I-20 做 OPT</dt><dd class=ap-fee>旅行簽名六個月內</dd><dt>簽證過期</dt><dd class=ap-no>先在境外續簽</dd><dt>等工卡</dt><dd class=ap-no>被拒就回不來，先看風險</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>OPT 待批、工卡寄丟、身份終止，都有專門說明。</p>",
+        "more": "<p>在讀學生回美須備有效護照、F-1 簽證、一年內有學校旅行簽名的 I-20，並建議帶註冊和資金證明；OPT 期間旅行簽名以六個月計。國土安全部建議實習申請待批的學生考慮留在美國。</p><p class=\"cd-src\">來源：美國國土安全部 Study in the States（2026-12-07）及密西根大學國際辦公室。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-opt-job-search-support/#opt-pending-travel"
+        }
+      },
+      {
+        "id": "border-limits",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "入境限制",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看護照國籍 <i>Travel restrictions</i></span><span class=\"ap-v tbd\">先查國籍</span></p><p class=\"ap-en\">Proclamation 10998 · Visa bonds</p><div class=\"ap-tags\"><span>39國</span><span>押金</span><span>會變動</span></div><div class=\"ap-g\"><b>現行規定</b><dl><dt>入境限制</dt><dd class=ap-no>39 國公民全部或部分受限</dd><dt>訪客押金</dt><dd class=ap-fee>50 國的 B 簽證可能要交</dd><dt>學生簽證</dt><dd class=ap-tbd>社交帳號要設為公開</dd><dt>簽證誠信費</dt><dd class=ap-tbd>250 美元已立法，收取時間看公告</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名單會改，訂票前一天再查一次國務院公告。</p>",
+        "more": "<p>第 10998 號公告自 2026 年 1 月 1 日起，對 39 國公民實施全部或部分入境限制。部分國家公民申請商務旅遊簽證時可能被要求交押金。F、M、J 類申請人須把社交媒體設為公開，並在 DS-160 填寫近五年使用的帳號。</p><p class=\"cd-src\">來源：公開政策整理。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/News/visas-news.html"
+        }
+      },
       {
         "id": "section-1",
         "tab": "purpose",
@@ -838,6 +950,6 @@
         "desc": "<p><a href=\"/zh/services/affordable-study-abroad/\">平價留學</a> · <a href=\"/zh/us-swt-work-travel-support/\">美國SWT</a> · <a href=\"/zh/services/visa-application-support/\">簽證申請</a></p>"
       }
     ],
-    "footer": "資料核對：2026 年 12 月 23 日。當期要求以院校、項目與主管機關公告及書面回覆為準。 完整分類見 <a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/all-visa-categories.html\">美國國務院簽證目錄</a>；訪客簽證的資金與境外聯繫說明不適用於所有工作或移民類別。"
+    "footer": "資料核對：2026 年 12 月 24 日。當期要求以院校、項目與主管機關公告及書面回覆為準。 完整分類見 <a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/all-visa-categories.html\">美國國務院簽證目錄</a>；訪客簽證的資金與境外聯繫說明不適用於所有工作或移民類別。"
   }
 }
