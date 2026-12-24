@@ -10,7 +10,7 @@
   "socialImageSource": "share-only",
   "directory": {
     "title": "美國SWT",
-    "subtitle": "比較申請資格、主辦機構、職位、費用與退款；額滿或已畢業，另有六個替代方向。",
+    "subtitle": "比較申請資格、主辦機構、職位、費用與退款；額滿或已畢業，另有 45 個替代項目。",
     "tabs": [
       {
         "id": "eligibility",
@@ -58,68 +58,735 @@
       },
       {
         "tab": "after",
+        "group": "aplan",
+        "id": "after-plan",
+        "title": "先排日期",
+        "wide": true,
+        "steps": [
+          {
+            "label": "一月",
+            "key": "<em>加拿大</em>入池",
+            "text": "1 月 18 日開放（留學機構整理）；韓國代表部通常也在 1 月公告。",
+            "tag": "兩個都準備"
+          },
+          {
+            "label": "二月",
+            "key": "<em>英國</em>登記抽籤",
+            "text": "2026 年第一輪在 2 月 10 至 12 日，只開三天。",
+            "tag": "2027 待公布"
+          },
+          {
+            "label": "四月",
+            "key": "<em>日本</em>前期收件",
+            "text": "2026 年為 4 月 20 至 30 日，本人到台北或高雄送件。",
+            "tag": "名額一萬"
+          },
+          {
+            "label": "五月",
+            "key": "<em>紐西蘭</em>搶名額",
+            "text": "2026 年 5 月 28 日台灣時間早上六點開，只有 600 個。",
+            "tag": "先到先得"
+          },
+          {
+            "label": "隨時",
+            "key": "<em>澳洲</em>不限名額",
+            "text": "都沒中也能走；讀語校打工同樣不用抽籤。",
+            "tag": "當作保底"
+          }
+        ],
+        "desc": "<p class=\"ap-hl\"><b>重點：</b>這幾個可以同時排，不必等一個落空才報下一個。日期列的是台灣護照。</p>",
+        "more": "<p>加拿大日期為留學機構整理；英國、日本、紐西蘭列的是 2026 年日期，2027 年以各國公告為準。</p><p class=\"cd-source\">核對：2026-12-24。</p>"
+      },
+      {
+        "tab": "after",
         "id": "after-grad",
         "title": "應屆候補",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國暑期打工 <i>Summer Work Travel</i></span><span class=\"ap-v tbd\">看名額</span></p><p class=\"ap-en\">Final-year students</p><div class=\"ap-tags\"><span>應屆可報</span><span>問候補</span><span>六至九月</span></div><div class=\"ap-g\"><b>先確認</b><dl><dt>應屆生</dt><dd class=\"ap-yes\">台灣有渠道收 2027 年應屆畢業生</dd><dt>學籍</dt><dd class=\"ap-tbd\">2026 年 9 月至 2027 年 6 月須全職在學</dd><dt>已畢業</dt><dd class=\"ap-no\">畢業後才報名就不符合</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒畢業就還有資格，問每一家時直接問有沒有候補，不要只問滿了沒。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國暑期打工 <i>Summer Work Travel</i></span><span class=\"ap-v tbd\">看名額</span></p><p class=\"ap-en\">Final-year students</p><div class=\"ap-tags\"><span>應屆可報</span><span>問候補</span><span>六至九月</span></div><div class=\"ap-g\"><b>先確認</b><dl><dt>應屆生</dt><dd class=\"ap-yes\">台灣有渠道收 2027 年應屆畢業生</dd><dt>學籍</dt><dd class=\"ap-tbd\">2026 年 9 月至 2027 年 6 月須全職在學</dd><dt>已畢業</dt><dd class=\"ap-no\">畢業後才報名就不符合</dd></dl></div><div class=\"ap-g\"><b>可以這樣問</b><dl><dt>問渠道</dt><dd>同一主辦方在別家渠道還有沒有名額</dd><dt>換崗位</dt><dd>度假村、樂園、營地後勤分開問</dd><dt>換日期</dt><dd class=\"ap-yes\">能早到或晚走也一併問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒畢業就還有資格，問每一家時直接問有沒有候補，不要只問滿了沒。</p>",
         "more": "<p>台灣一家渠道的 2027 年辦法列明 18–28 歲、全職在學，包含 2027 年應屆畢業生，報名至額滿為止；在職專班、空中大學、假日班不收。</p><p>各渠道餘額隨時變，本頁不列即時名額。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://www.cieetaiwan.org.tw/public/web_page.aspx?id=135\" target=\"_blank\" rel=\"noopener\">台灣渠道 2027 申請辦法</a></li></ul>",
         "secondary": {
           "label": "免費評估",
           "href": "https://wa.me/447947991572?text=2027%20%E5%B9%B4%E6%87%89%E5%B1%86%E7%95%A2%E6%A5%AD%EF%BC%8C%E6%83%B3%E5%8E%BB%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E7%9C%8B%E9%82%84%E6%9C%89%E4%BB%80%E9%BA%BC%E6%A9%9F%E6%9C%83%E3%80%82%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        },
+        "group": "aus"
+      },
+      {
+        "tab": "after",
+        "group": "aus",
+        "id": "after-self",
+        "title": "自找工作",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國暑期打工 <i>Self-arranged job</i></span><span class=\"ap-v tbd\">問渠道</span></p><p class=\"ap-en\">Find the employer first</p><div class=\"ap-tags\"><span>仍要在學</span><span>先找雇主</span><span>再找擔保</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-tbd\">與一般暑期打工相同，須全日制在學</dd><dt>申請</dt><dd class=\"ap-no\">仍要經當地合作機構，不能自己直接辦</dd><dt>工作</dt><dd class=\"ap-tbd\">職位要經主辦方審核</dd></dl></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>第一步</dt><dd>拿到雇主書面錄用</dd><dt>第二步</dt><dd>問渠道收不收自找工作的學生</dd><dt>第三步</dt><dd>主辦方審核後才簽發文件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>額滿有時只是渠道手上的職缺沒了，自己有雇主就多一條路。</p>",
+        "more": "<p>CHI 官方參加者頁列明，自行找到工作的申請人也要透過當地合作機構申請。是否仍收 2027 年申請人，須逐家確認。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://chinet.org/work-and-travel/participants/"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E8%87%AA%E6%89%BE%E5%B7%A5%E4%BD%9C%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "aus",
+        "id": "after-disney",
+        "title": "迪士尼",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">奧蘭多樂園 <i>Disney Cultural Exchange</i></span><span class=\"ap-v tbd\">要飛面試</span></p><p class=\"ap-en\">Walt Disney World, Summer 2027</p><div class=\"ap-tags\"><span>三個月</span><span>時薪十九起</span><span>自己報名</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>在學</dt><dd class=\"ap-tbd\">境外大學全日制學士或碩士，已讀完一學期</dd><dt>英文</dt><dd class=\"ap-tbd\">流利，全程英文面試</dd><dt>時薪</dt><dd class=\"ap-fee\">US$19 起，按崗位</dd></dl></div><div class=\"ap-g\"><b>怎麼報</b><dl><dt>面試地</dt><dd class=\"ap-tbd\">香港、新加坡、泰國等八地，須親自到場</dd><dt>文件</dt><dd>英文履歷和求職信</dd><dt>擔保</dt><dd class=\"ap-yes\">迪士尼本身就是主辦方</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不經一般渠道名額。台灣沒有列為面試地，要自己飛香港、新加坡或泰國。</p>",
+        "more": "<p>職缺於 2026 年 11 月 18 日刊登。面試地為加拿大、香港、墨西哥、泰國、法國、西班牙、新加坡、英國。頁面沒有寫截止日，也沒有寫明其他地區居民能否到上述地點面試，報名前要先確認。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.disneycareers.com/en/job/orlando/disney-j1-cultural-exchange-program-summer-2027/391/103465426864"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E8%BF%AA%E5%A3%AB%E5%B0%BC%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
         }
       },
       {
         "tab": "after",
         "id": "after-camp",
         "title": "營地帶隊",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國夏令營 <i>Camp Counselor</i></span><span class=\"ap-v ok\">不限在學</span></p><p class=\"ap-en\">Work with children at a summer camp</p><div class=\"ap-tags\"><span>滿十八歲</span><span>多數包食宿</span><span>約兩個月</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-yes\">大專生、青年工作者、教師或有專長的人</dd><dt>英文</dt><dd class=\"ap-tbd\">要能帶小朋友活動，面試考口說</dd><dt>內容</dt><dd>帶活動、照顧營員，不是旅遊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同樣是夏天去美國，畢業了也有機會，但要喜歡小孩、敢開口講英文。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國夏令營 <i>Camp Counselor</i></span><span class=\"ap-v ok\">不限在學</span></p><p class=\"ap-en\">Work with children at a summer camp</p><div class=\"ap-tags\"><span>滿十八歲</span><span>多數包食宿</span><span>約兩個月</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-yes\">大專生、青年工作者、教師或有專長的人</dd><dt>英文</dt><dd class=\"ap-tbd\">要能帶小朋友活動，面試考口說</dd><dt>內容</dt><dd>帶活動、照顧營員，不是旅遊</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>經驗</dt><dd>帶小孩、教課、運動或才藝都算</dd><dt>文件</dt><dd>履歷、推薦人、無犯罪紀錄</dd><dt>錄用</dt><dd class=\"ap-tbd\">要營地選中，不是付費就有</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同樣是夏天去美國，畢業了也有機會，但要喜歡小孩、敢開口講英文。</p>",
         "more": "<p>屬另一類交流簽證，不要求在學。每年 10 月至隔年初是營地面試較集中的時段，越晚選擇越少。</p><p>廚房、清潔等後勤崗位屬暑期打工類別，仍要學生身份。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://opportunitiesnexus.com/camp-america/\" target=\"_blank\" rel=\"noopener\">2027 年招募說明</a></li><li><a href=\"https://xpath.info/eligibility\" target=\"_blank\" rel=\"noopener\">資格說明</a></li></ul>",
         "secondary": {
           "label": "查看專頁",
           "href": "/zh/services/us-camp-work/"
+        },
+        "group": "aus",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/programs/camp-counselor/"
         }
       },
       {
         "tab": "after",
         "id": "after-intern",
         "title": "專業實習",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國企業實習 <i>J-1 Intern</i></span><span class=\"ap-v ok\">畢業一年內</span></p><p class=\"ap-en\">Internship related to your degree</p><div class=\"ap-tags\"><span>最長一年</span><span>要對科系</span><span>先找公司</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>時間</dt><dd class=\"ap-yes\">畢業後 12 個月內開始</dd><dt>長度</dt><dd class=\"ap-yes\">最長 12 個月</dd><dt>內容</dt><dd class=\"ap-tbd\">須與所讀科系相關，有培訓計畫</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>時間比暑期打工長，履歷也更好看，難在先找到願意收的公司。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國企業實習 <i>J-1 Intern</i></span><span class=\"ap-v ok\">畢業一年內</span></p><p class=\"ap-en\">Internship related to your degree</p><div class=\"ap-tags\"><span>最長一年</span><span>要對科系</span><span>先找公司</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>時間</dt><dd class=\"ap-yes\">畢業後 12 個月內開始</dd><dt>長度</dt><dd class=\"ap-yes\">最長 12 個月</dd><dt>內容</dt><dd class=\"ap-tbd\">須與所讀科系相關，有培訓計畫</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>公司</dt><dd class=\"ap-tbd\">先有願意收的公司</dd><dt>計畫</dt><dd>公司填寫訓練計畫</dd><dt>餐旅科</dt><dd>同樣最長 12 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>時間比暑期打工長，履歷也更好看，難在先找到願意收的公司。</p>",
         "more": "<p>在學或畢業未滿 12 個月都可申請，由指定主辦機構審核並簽發文件。酒店餐飲科系常見，其他科系要看公司。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://www.americanimmigrationcouncil.org/exchange-visitor/\" target=\"_blank\" rel=\"noopener\">實習資格</a></li></ul>",
         "secondary": {
           "label": "免費評估",
           "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E7%BE%8E%E5%9C%8B%E5%B0%88%E6%A5%AD%E5%AF%A6%E7%BF%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        },
+        "group": "aus",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/programs/intern/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "aus",
+        "id": "after-trainee",
+        "title": "專業培訓",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國企業培訓 <i>J-1 Trainee</i></span><span class=\"ap-v ok\">可長至年半</span></p><p class=\"ap-en\">For graduates with work experience</p><div class=\"ap-tags\"><span>最長十八月</span><span>畢業滿一年</span><span>要有經驗</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>學歷加經驗</dt><dd class=\"ap-yes\">大專學歷，另有 1 年相關工作經驗</dd><dt>只有經驗</dt><dd class=\"ap-yes\">5 年相關工作經驗也可以</dd><dt>長度</dt><dd class=\"ap-tbd\">最長 18 個月；餐旅類 12 個月</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>經驗</dt><dd class=\"ap-tbd\">須在美國以外取得</dd><dt>公司</dt><dd class=\"ap-tbd\">有正式培訓計畫，不能只是補人手</dd><dt>擔保</dt><dd>由指定主辦方審核</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業超過一年、不能走實習的人，看這個。</p>",
+        "more": "<p>學歷和工作經驗都須在美國以外取得，培訓內容要和本行相關。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/programs/trainee/"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E5%B0%88%E6%A5%AD%E5%9F%B9%E8%A8%93%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "aus",
+        "id": "after-aupair",
+        "title": "互惠保母",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國互惠生 <i>J-1 Au Pair</i></span><span class=\"ap-v ok\">不用在學</span></p><p class=\"ap-en\">Live with a host family</p><div class=\"ap-tags\"><span>滿十八歲</span><span>二十六歲內</span><span>住寄宿家</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>年齡</dt><dd class=\"ap-yes\">18–26 歲，高中畢業</dd><dt>英文</dt><dd class=\"ap-tbd\">口語流利</dd><dt>工時</dt><dd class=\"ap-tbd\">每日最多 10 小時、每週 45 小時</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>津貼</dt><dd class=\"ap-fee\">每週至少 US$195.75</dd><dt>學費</dt><dd class=\"ap-fee\">家庭另付最多 US$500</dd><dt>長度</dt><dd class=\"ap-yes\">最長 12 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>食宿有著落，但這一年主要在帶小孩，喜歡孩子再報。</p>",
+        "more": "<p>照顧兩歲以下孩子，須有至少 200 小時嬰兒照顧經驗。自己找到家庭也要經指定主辦方審核。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://j1visa.state.gov/programs/au-pair/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/au-pair-support/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "aus",
+        "id": "after-research",
+        "title": "美國暑研",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學實驗室 <i>Summer research</i></span><span class=\"ap-v tbd\">一二月截止</span></p><p class=\"ap-en\">Paid undergraduate research</p><div class=\"ap-tags\"><span>在學本科</span><span>多有津貼</span><span>理工為主</span></div><div class=\"ap-g\"><b>還來得及</b><dl><dt>羅徹斯特大學</dt><dd class=\"ap-fee\">化學，1 月 8 日截</dd><dt>聖塔菲研究所</dt><dd class=\"ap-fee\">US$7,000 加食宿，1 月 13 日截</dd><dt>洛克菲勒大學</dt><dd class=\"ap-fee\">US$6,500 加住宿，2 月 1 日截</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>推薦信</dt><dd>多數要一至兩封</dd><dt>身份</dt><dd class=\"ap-tbd\">先看收不收在海外讀書的學生</dd><dt>競爭</dt><dd class=\"ap-no\">洛克菲勒約七百人申請、收二十五人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理工科在學生，這個比打工更有用，但要馬上動手。</p>",
+        "more": "<p>各校對象、津貼和截止日不同，專頁逐項列出，並分清只收在美國就讀者的項目。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.rockefeller.edu/education-and-training/surf/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/summer-research/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "aus",
+        "id": "after-flta",
+        "title": "華語助教",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">富布萊特 <i>Fulbright FLTA</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">Assist Chinese classes at a US university</p><div class=\"ap-tags\"><span>大學教書</span><span>一個學年</span><span>可以修課</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-yes\">台灣申請人，由學術交流基金會辦理</dd><dt>對象</dt><dd class=\"ap-tbd\">華語或英語教學背景較合適</dd><dt>大陸香港</dt><dd class=\"ap-no\">項目已於 2020 年取消</dd></dl></div><div class=\"ap-g\"><b>內容</b><dl><dt>工作</dt><dd>在美國大學協助中文課</dd><dt>進修</dt><dd class=\"ap-yes\">同時修課</dd><dt>簽證</dt><dd>交流訪問簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想留在校園、對教中文有興趣的，比打工更合適。</p>",
+        "more": "<p>按年度遴選，當年資格和截止日以學術交流基金會公告為準。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.fulbright.org.tw/zh-hant/foreign-language-teaching-assistant-fulbright-program-flta/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/language-assistant-programmes/"
         }
       },
       {
         "tab": "after",
         "id": "after-canada",
         "title": "加拿大",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">抽籤</span></p><p class=\"ap-en\">Pool opens 18 January 2027</p><div class=\"ap-tags\"><span>一月入池</span><span>十八至三十五</span><span>不用在學</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>入池</dt><dd class=\"ap-fee\">1 月 18 日開放（留學機構整理）</dd><dt>名額</dt><dd class=\"ap-tbd\">台灣約 900 個</dd><dt>財力</dt><dd class=\"ap-fee\">2,500 加幣</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一月就能入池，不花多少時間，先排進去再想其他。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">抽籤</span></p><p class=\"ap-en\">Pool opens 18 January 2027</p><div class=\"ap-tags\"><span>一月入池</span><span>十八至三十五</span><span>不用在學</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>入池</dt><dd class=\"ap-fee\">1 月 18 日開放（留學機構整理）</dd><dt>名額</dt><dd class=\"ap-tbd\">台灣約 900 個</dd><dt>財力</dt><dd class=\"ap-fee\">2,500 加幣</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>官方費用</dt><dd class=\"ap-fee\">369.75 加幣，含註冊、工作許可、生物特徵</dd><dt>年齡</dt><dd class=\"ap-yes\">18–35 歲</dd><dt>抽籤</dt><dd class=\"ap-tbd\">每週隨機發邀請，沒中會繼續留在池裡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一月就能入池，不花多少時間，先排進去再想其他。</p>",
         "more": "<p>一生一次，可停留最長 12 個月，18 至 35 歲。男生留意兵役。外交部列約 1,000 名，實際按每年互惠名額。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113459\" target=\"_blank\" rel=\"noopener\">外交部青年度假打工</a></li></ul>",
         "secondary": {
           "label": "查看專頁",
           "href": "/zh/services/canada-working-holiday/"
+        },
+        "group": "apac",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113459"
         }
       },
       {
         "tab": "after",
         "id": "after-australia",
         "title": "澳洲",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">No quota, apply all year</p><div class=\"ap-tags\"><span>全年可辦</span><span>十八至三十</span><span>最長三年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-yes\">沒有上限</dd><dt>財力</dt><dd class=\"ap-fee\">約 5,000 澳幣，另備回程機票</dd><dt>延長</dt><dd class=\"ap-tbd\">做滿指定工作可續第二、第三年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想畢業就出發，這個最穩，不用跟人搶。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">No quota, apply all year</p><div class=\"ap-tags\"><span>全年可辦</span><span>十八至三十</span><span>最長三年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-yes\">沒有上限</dd><dt>財力</dt><dd class=\"ap-fee\">約 5,000 澳幣，另備回程機票</dd><dt>延長</dt><dd class=\"ap-tbd\">做滿指定工作可續第二、第三年</dd></dl></div><div class=\"ap-g\"><b>先算好</b><dl><dt>換工作</dt><dd class=\"ap-tbd\">同一雇主一般最多 6 個月</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>大陸護照</dt><dd class=\"ap-tbd\">走 462，每年 5,000 個，要抽籤</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想畢業就出發，這個最穩，不用跟人搶。</p>",
         "more": "<p>同一雇主一般最多工作 6 個月。第一年簽證有效期 12 個月。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://study-diy.com.tw/articles/2214\" target=\"_blank\" rel=\"noopener\">2027 各國打工度假整理</a></li></ul>",
         "secondary": {
           "label": "查看專頁",
           "href": "/zh/services/australia-working-holiday/"
+        },
+        "group": "apac",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/work-holiday-417"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "apac",
+        "id": "after-nz",
+        "title": "紐西蘭",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">要搶</span></p><p class=\"ap-en\">600 places for Taiwan each year</p><div class=\"ap-tags\"><span>先到先得</span><span>十八至三十</span><span>最長一年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-tbd\">台灣每年 600 個</dd><dt>財力</dt><dd class=\"ap-fee\">至少 4,200 紐幣</dd><dt>大陸護照</dt><dd class=\"ap-tbd\">每年 1,000 個，另行開放</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>開放日</dt><dd class=\"ap-fee\">2026 年是 5 月 28 日台灣早上六點</dd><dt>搶到再辦</dt><dd>胸腔 X 光、保險、無犯罪紀錄</dd><dt>最低時薪</dt><dd class=\"ap-fee\">23.95 紐幣（2026 年 4 月起）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先開好移民局帳號，資料填到只差送出，開放那天才搶得到。</p>",
+        "more": "<p>只收線上申請，額滿就關，2027 年開放日待紐西蘭移民局公布。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/News_Content.aspx?n=6386&s=113470"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E7%B4%90%E8%A5%BF%E8%98%AD%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "apac",
+        "id": "after-japan",
+        "title": "日本",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">名額最多</span></p><p class=\"ap-en\">10,000 places for Taiwan each year</p><div class=\"ap-tags\"><span>一年兩期</span><span>十八至三十</span><span>可去兩次</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-yes\">台灣每年 10,000 個；香港 1,500 個</dd><dt>財力</dt><dd class=\"ap-fee\">新台幣 8 萬以上</dd><dt>次數</dt><dd class=\"ap-yes\">台灣 2026 年起最多兩次，每次一年</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>下一期</dt><dd class=\"ap-tbd\">約 4 月下旬，本人到台北或高雄送件</dd><dt>文件</dt><dd>計畫書、履歷、存款證明</dd><dt>東京時薪</dt><dd class=\"ap-fee\">1,280 日圓（2026 年 10 月起）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離家近、機票便宜、名額又多，暑假前想走就看四月這期。</p>",
+        "more": "<p>2026 年兩期為 4 月 20 至 30 日、10 月 19 至 30 日；2027 年日期待公布。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113471"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-korea-working-holiday/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "apac",
+        "id": "after-korea",
+        "title": "韓國",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday H-1</i></span><span class=\"ap-v tbd\">額滿為止</span></p><p class=\"ap-en\">800 places for Taiwan each year</p><div class=\"ap-tags\"><span>一月公告</span><span>可到三十四</span><span>每週有限時</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-tbd\">台灣 800 個；香港 1,000 個</dd><dt>年齡</dt><dd class=\"ap-yes\">台灣 18–34 歲；香港 18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">台灣 3,000 美元以上</dd></dl></div><div class=\"ap-g\"><b>先算好</b><dl><dt>工時</dt><dd class=\"ap-no\">每週最多 25 小時，一年 1,300 小時</dd><dt>不能做</dt><dd class=\"ap-no\">語言教學、補習、娛樂場所</dd><dt>時薪</dt><dd class=\"ap-fee\">10,700 韓元（2027 年）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每週只能打 25 小時，未必夠付首爾房租，存款要多帶。</p>",
+        "more": "<p>台灣申請須知由駐台北韓國代表部公布，按順序受理。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mofa.go.kr/tw-zh/brd/m_19839/view.do?seq=761351&page=1"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-korea-working-holiday/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "apac",
+        "id": "after-singapore",
+        "title": "新加坡",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Work Holiday Programme</i></span><span class=\"ap-v tbd\">看在哪讀</span></p><p class=\"ap-en\">Up to six months, ages 18–25</p><div class=\"ap-tags\"><span>最長半年</span><span>二十五歲內</span><span>自己申請</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>學校</dt><dd class=\"ap-tbd\">須在英、美、澳、港、日等十地的大學就讀或畢業</dd><dt>台灣院校</dt><dd class=\"ap-no\">不在名單，改走實習准證</dd><dt>年齡</dt><dd class=\"ap-tbd\">申請時 18–25 歲</dd></dl></div><div class=\"ap-g\"><b>先算好</b><dl><dt>名額</dt><dd class=\"ap-tbd\">同時最多 2,000 人</dd><dt>國籍</dt><dd class=\"ap-yes\">不限，看學校所在地</dd><dt>審批</dt><dd>約 3 週（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在香港、英國讀書的人很好用；在台灣讀書的看「新國實習」。</p>",
+        "more": "<p>十地為澳洲、法國、德國、香港、日本、荷蘭、紐西蘭、瑞士、英國及美國。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mom.gov.sg/passes-and-permits/work-holiday-programme/eligibility"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/singapore-internship-support/"
         }
       },
       {
         "tab": "after",
         "id": "after-uk",
         "title": "英國",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">青年交流 <i>Youth Mobility Scheme</i></span><span class=\"ap-v tbd\">抽籤</span></p><p class=\"ap-en\">Two-year visa by ballot</p><div class=\"ap-tags\"><span>二月登記</span><span>七月再抽</span><span>可待兩年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年約 1,000 個：2 月 800、7 月 200</dd><dt>年齡</dt><dd class=\"ap-yes\">18 至 30 歲</dd><dt>期限</dt><dd class=\"ap-yes\">兩年，不綁雇主</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>登記抽籤門檻低，二月記得去登記一次。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">青年交流 <i>Youth Mobility Scheme</i></span><span class=\"ap-v tbd\">抽籤</span></p><p class=\"ap-en\">Two-year visa by ballot</p><div class=\"ap-tags\"><span>二月登記</span><span>七月再抽</span><span>可待兩年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年約 1,000 個：2 月 800、7 月 200</dd><dt>年齡</dt><dd class=\"ap-yes\">18 至 30 歲</dd><dt>期限</dt><dd class=\"ap-yes\">兩年，不綁雇主</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>存款</dt><dd class=\"ap-fee\">2,530 英鎊</dd><dt>先抽再辦</dt><dd class=\"ap-yes\">抽中才遞件、繳費</dd><dt>兩次機會</dt><dd class=\"ap-yes\">二月沒中，七月再登記</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>登記抽籤門檻低，二月記得去登記一次。</p>",
         "more": "<p>2026 年第一輪在 2 月 10 至 12 日；2027 年日期待英國政府公布。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://greatstudyabroad.com/%E9%81%8A%E7%95%99%E5%AD%B8%E6%99%BA%E5%BA%AB/%E8%8B%B1%E5%9C%8B%E6%89%93%E5%B7%A5%E5%BA%A6%E5%81%87/\" target=\"_blank\" rel=\"noopener\">英國打工度假整理</a></li></ul>",
         "secondary": {
           "label": "查看專頁",
           "href": "/zh/work-travel-alliance/uk/"
+        },
+        "group": "west",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/youth-mobility"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "west",
+        "id": "after-ireland",
+        "title": "愛爾蘭",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">先到先得</span></p><p class=\"ap-en\">400 places for Taiwan each year</p><div class=\"ap-tags\"><span>英語國家</span><span>不用抽籤</span><span>最長一年</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 400 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">約 2,500–4,000 歐元（第三方）</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>受理</dt><dd class=\"ap-tbd\">登記制，額滿就停</dd><dt>語言</dt><dd class=\"ap-yes\">歐盟裡最好上手的英語環境</dd><dt>保底</dt><dd>搶不到可改讀語言班，也能打工</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想去歐洲又只會英文，排第一的就是這裡。</p>",
+        "more": "<p>名額、年齡和期限取自教育部宣導資料；受理日期待愛爾蘭方公布。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://mecas.nccu.edu.tw/eng/upload/48/doc/41426/1-%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E5%BA%A6%E5%81%87%E6%89%93%E5%B7%A5%E5%AE%A3%E5%B0%8E%20(1).pdf"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E6%84%9B%E7%88%BE%E8%98%AD%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "west",
+        "id": "after-germany",
+        "title": "德國",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">500 places for Taiwan each year</p><div class=\"ap-tags\"><span>最長一年</span><span>可以進修</span><span>三月換工</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 500 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">帳戶經常有 4,000 歐元</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>換工作</dt><dd class=\"ap-no\">同一雇主最多 3 個月</dd><dt>進修</dt><dd>課程合計最多 6 個月</dd><dt>簽證費</dt><dd class=\"ap-fee\">75 歐元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每份工最多三個月，適合餐飲、市集、滑雪場這種短工。</p>",
+        "more": "<p>遞件要英文或德文履歷、英文良民證、來回機票訂位，須在申請日起三個月內出發。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/News_Content.aspx?n=6386&s=113462"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E5%BE%B7%E5%9C%8B%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "west",
+        "id": "after-france",
+        "title": "法國",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">500 places for Taiwan each year</p><div class=\"ap-tags\"><span>最長一年</span><span>工作不限</span><span>一生一次</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 500 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">2,100 歐元起，遞件前再核</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>送件</dt><dd class=\"ap-tbd\">出發前三個月內，本人到台北辦理</dd><dt>工作</dt><dd class=\"ap-yes\">不強制規定工作或進修內容（第三方）</dd><dt>語言</dt><dd class=\"ap-tbd\">會法文找工作差很多</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>規定最鬆，但不會法文只能多找中餐館、亞洲超市或農場。</p>",
+        "more": "<p>財力數字來自外交部較早版本，遞件前以法國在台協會公布為準。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://mecas.nccu.edu.tw/eng/upload/48/doc/41426/1-%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E5%BA%A6%E5%81%87%E6%89%93%E5%B7%A5%E5%AE%A3%E5%B0%8E%20(1).pdf"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E6%B3%95%E5%9C%8B%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "west",
+        "id": "after-netherlands",
+        "title": "荷蘭",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">名額少</span></p><p class=\"ap-en\">100 places for Taiwan each year</p><div class=\"ap-tags\"><span>英文通行</span><span>最長一年</span><span>要早辦</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 100 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">來回機票和初期生活費</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>審理</dt><dd class=\"ap-tbd\">約 90 天</dd><dt>文件</dt><dd class=\"ap-tbd\">戶籍謄本要公證、外交部驗證</dd><dt>語言</dt><dd class=\"ap-yes\">須有英文能力</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文就能生活，但只有一百個，文件又要驗證，越早動手越好。</p>",
+        "more": "<p>親自到荷蘭在台辦事處遞件，須事先預約。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113475"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E8%8D%B7%E8%98%AD%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "west",
+        "id": "after-belgium",
+        "title": "比利時",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">200 places for Taiwan each year</p><div class=\"ap-tags\"><span>一年效期</span><span>打工半年</span><span>進修半年</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 200 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">以比利時辦事處公布為準</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>打工</dt><dd class=\"ap-no\">合計最多 6 個月</dd><dt>登記</dt><dd class=\"ap-tbd\">入境 8 天內到市政廳</dd><dt>轉身份</dt><dd class=\"ap-no\">境內不能轉學生或工作簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只能打半年工，另外半年要用存款撐，預算先算清楚。</p>",
+        "more": "<p>簽證效期 12 個月，打工和進修各最多 6 個月，免工作證。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://mecas.nccu.edu.tw/eng/upload/48/doc/41426/1-%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E5%BA%A6%E5%81%87%E6%89%93%E5%B7%A5%E5%AE%A3%E5%B0%8E%20(1).pdf"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/belgium-working-holiday/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "west",
+        "id": "after-luxembourg",
+        "title": "盧森堡",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">名額極少</span></p><p class=\"ap-en\">40 places for Taiwan each year</p><div class=\"ap-tags\"><span>可到三十五</span><span>英文可報</span><span>同店半年</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 40 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–35 歲</dd><dt>財力</dt><dd class=\"ap-fee\">至少 2,500 歐元</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>語言</dt><dd class=\"ap-yes\">盧、德、法、英文會一種即可</dd><dt>同一雇主</dt><dd class=\"ap-tbd\">最多 6 個月</dd><dt>財力</dt><dd class=\"ap-yes\">信用卡額度證明也可以</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三十歲以上還能報的西歐國家不多，這是其中一個。</p>",
+        "more": "<p>須附健檢、良民證、保險和來回機票，預約後本人送件。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113474"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E7%9B%A7%E6%A3%AE%E5%A0%A1%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "mid",
+        "id": "after-austria",
+        "title": "奧地利",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">名額少</span></p><p class=\"ap-en\">100 places for Taiwan each year</p><div class=\"ap-tags\"><span>雪場打工</span><span>最長一年</span><span>會德文好</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 100 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">以奧地利辦事處公布為準</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>旺季</dt><dd>冬天滑雪場、夏天湖區飯店</dd><dt>語言</dt><dd class=\"ap-tbd\">會德文較易找到工作</dd><dt>文件</dt><dd>以辦事處當期清單為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想在阿爾卑斯山滑雪場打工，提早半年開始投履歷。</p>",
+        "more": "<p>名額、年齡、期限取自教育部宣導資料。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://mecas.nccu.edu.tw/eng/upload/48/doc/41426/1-%E9%9D%92%E5%B9%B4%E6%B5%B7%E5%A4%96%E5%BA%A6%E5%81%87%E6%89%93%E5%B7%A5%E5%AE%A3%E5%B0%8E%20(1).pdf"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E5%A5%A7%E5%9C%B0%E5%88%A9%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "mid",
+        "id": "after-czech",
+        "title": "捷克",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">年齡最嚴</span></p><p class=\"ap-en\">100 places for Taiwan each year</p><div class=\"ap-tags\"><span>二十六歲內</span><span>最長一年</span><span>消費較低</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 100 個</dd><dt>年齡</dt><dd class=\"ap-yes\">只到 26 歲</dd><dt>財力</dt><dd class=\"ap-fee\">按停留時間，以辦事處公布為準</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>年齡</dt><dd class=\"ap-no\">18–26 歲，過了就沒有</dd><dt>翻譯</dt><dd class=\"ap-tbd\">文件要附捷克文翻譯</dd><dt>送件</dt><dd>本人到捷克辦事處</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>應屆畢業的年紀剛好，過幾年就不能報了。</p>",
+        "more": "<p>翻譯件不能用網路翻譯。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113468"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E6%8D%B7%E5%85%8B%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "mid",
+        "id": "after-poland",
+        "title": "波蘭",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">名額較多</span></p><p class=\"ap-en\">200 places for Taiwan each year</p><div class=\"ap-tags\"><span>英文可報</span><span>最長一年</span><span>消費較低</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 200 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>財力</dt><dd class=\"ap-fee\">要附財力證明，金額問辦事處</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>文件</dt><dd>英文旅遊計畫、來回機票訂位</dd><dt>保險</dt><dd class=\"ap-tbd\">申根醫療保險，涵蓋全程</dd><dt>最低月薪</dt><dd class=\"ap-fee\">4,666 波幣（2025 年）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中歐五國裡名額最多，物價低，當歐洲據點很划算。</p>",
+        "more": "<p>須有良好英文能力，未曾參加過此計畫。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/News_Content.aspx?n=6386&s=113466"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E6%B3%A2%E8%98%AD%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "mid",
+        "id": "after-hungary",
+        "title": "匈牙利",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">可到三十五</span></p><p class=\"ap-en\">100 places for Taiwan each year</p><div class=\"ap-tags\"><span>二十一天辦</span><span>最長一年</span><span>英文面談</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 100 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–35 歲</dd><dt>財力</dt><dd class=\"ap-fee\">3,000 美元</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>審理</dt><dd class=\"ap-yes\">資料齊全約 21 天</dd><dt>語言</dt><dd class=\"ap-tbd\">簡單英文或匈牙利文面談</dd><dt>居留</dt><dd class=\"ap-tbd\">從簽證核發日起算，別太早辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>辦得快，三十出頭也能報。</p>",
+        "more": "<p>先線上提交，再預約本人到台北辦事處辦理。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113464"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E5%8C%88%E7%89%99%E5%88%A9%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "mid",
+        "id": "after-slovakia",
+        "title": "斯洛伐克",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">打工半年</span></p><p class=\"ap-en\">100 places for Taiwan each year</p><div class=\"ap-tags\"><span>可到三十五</span><span>最長一年</span><span>近維也納</span></div><div class=\"ap-g\"><b>台灣護照</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年 100 個</dd><dt>年齡</dt><dd class=\"ap-yes\">18–35 歲</dd><dt>財力</dt><dd class=\"ap-fee\">4,000 歐元，或 2,500 歐元加回程票</dd></dl></div><div class=\"ap-g\"><b>先知道</b><dl><dt>打工</dt><dd class=\"ap-no\">合計最多 6 個月（第三方）</dd><dt>護照</dt><dd class=\"ap-tbd\">效期要 18 個月以上</dd><dt>文件</dt><dd>英文良民證、保險</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>首都離維也納很近，適合邊旅行邊短期打工。</p>",
+        "more": "<p>停留不得超過 12 個月，也不能改變停留目的。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113465"
+        },
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%E9%A1%8D%E6%BB%BF%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E3%80%8C%E6%96%AF%E6%B4%9B%E4%BC%90%E5%85%8B%E3%80%8D%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "short",
+        "id": "after-jpsummer",
+        "title": "日本暑工",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特定活動 <i>Summer Job visa</i></span><span class=\"ap-v ok\">有薪</span></p><p class=\"ap-en\">Paid summer work in Japan, up to 3 months</p><div class=\"ap-tags\"><span>仍要在學</span><span>三個月內</span><span>學校簽約</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-tbd\">海外大學在學生</dd><dt>時間</dt><dd class=\"ap-yes\">暑假，最長 3 個月</dd><dt>合約</dt><dd class=\"ap-tbd\">學校和日本企業要簽約</dd></dl></div><div class=\"ap-g\"><b>怎麼找</b><dl><dt>學校項目</dt><dd>先問系辦或國際處</dd><dt>公開招募</dt><dd>飯店、英語營一至二月收件較多</dd><dt>沒有合約</dt><dd>改走打工度假</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最像美國暑期打工的替代：也是暑假去、有薪水，而且近得多。</p>",
+        "more": "<p>免簽不能打工。專頁列出公開招募、學校項目和收過台灣學生的飯店企業。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.moj.go.jp/isa/applications/status/designatedactivities03.html"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-internship/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "short",
+        "id": "after-sgintern",
+        "title": "新國實習",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡企業 <i>Training Employment Pass</i></span><span class=\"ap-v tbd\">公司辦證</span></p><p class=\"ap-en\">Internship pass, up to 3 months</p><div class=\"ap-tags\"><span>三個月內</span><span>中英都用</span><span>公司申請</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>路線一</dt><dd class=\"ap-tbd\">實習屬課程一部分，學校在認可名單</dd><dt>路線二</dt><dd class=\"ap-fee\">固定月薪 3,000 新幣以上</dd><dt>續期</dt><dd class=\"ap-no\">不可以</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>時間</dt><dd>投遞到錄用一至三個月（估算）</dd><dt>審批</dt><dd class=\"ap-yes\">約 3 週</dd><dt>第一句</dt><dd>先問公司辦過實習准證沒有</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>暑假想做辦公室工作，這個比餐飲崗更有履歷價值。</p>",
+        "more": "<p>實習准證由公司網上申請，個人不能自己辦。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mom.gov.sg/passes-and-permits/training-employment-pass/eligibility"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/singapore-internship-support/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "short",
+        "id": "after-euresearch",
+        "title": "歐洲暑研",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">研究機構 <i>European summer research</i></span><span class=\"ap-v tbd\">一月截止</span></p><p class=\"ap-en\">Paid research placements in Europe</p><div class=\"ap-tags\"><span>在學本碩</span><span>多有津貼</span><span>理工為主</span></div><div class=\"ap-g\"><b>還來得及</b><dl><dt>維也納生物中心</dt><dd class=\"ap-fee\">約 820 歐元／月加住宿，1 月 11 日截</dd><dt>歐洲核子中心</dt><dd class=\"ap-fee\">每日 94 瑞郎，1 月 21 日截</dd><dt>阿爾托大學</dt><dd class=\"ap-fee\">2,000 歐元以上／月，1 月 31 日截</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>學期</dt><dd class=\"ap-tbd\">多數要讀滿兩年或三年</dd><dt>推薦信</dt><dd>至少一封</dd><dt>在學</dt><dd class=\"ap-tbd\">不少要求整個期間仍有學籍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有津貼、有住宿，英文工作，截止日比打工項目早。</p>",
+        "more": "<p>專頁列出十多個歐洲項目的津貼、對象和截止日。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/summer-research/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "short",
+        "id": "after-asiaresearch",
+        "title": "亞洲暑研",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學實驗室 <i>Asian summer research</i></span><span class=\"ap-v tbd\">二月截止</span></p><p class=\"ap-en\">Funded research in Asia</p><div class=\"ap-tags\"><span>在學本科</span><span>有些全包</span><span>生醫理工</span></div><div class=\"ap-g\"><b>還來得及</b><dl><dt>新加坡國立大學</dt><dd class=\"ap-fee\">6,000 新幣加住宿，2 月 1 日截</dd><dt>清華大學</dt><dd class=\"ap-fee\">人民幣一萬加機票住宿，2 月 1 日截</dd><dt>韓國科學院</dt><dd class=\"ap-tbd\">預計一至二月開放</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>學籍</dt><dd class=\"ap-tbd\">前兩項須在亞洲的大學就讀</dd><dt>科系</dt><dd class=\"ap-tbd\">生物醫學、藥學優先</dd><dt>推薦人</dt><dd>新加坡要兩位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機票住宿有人出，花費最低的暑假出國辦法之一。</p>",
+        "more": "<p>各項對象和截止日見專頁。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.dbs.nus.edu.sg/outreach/amgen-scholars-program"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/summer-research/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "short",
+        "id": "after-volunteer",
+        "title": "海外志工",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四十三國 <i>Volunteer programmes</i></span><span class=\"ap-v ok\">不限在學</span></p><p class=\"ap-en\">Volunteer placements in 43 destinations</p><div class=\"ap-tags\"><span>一週起看</span><span>沒有薪水</span><span>自付費用</span></div><div class=\"ap-g\"><b>去哪裡</b><dl><dt>亞洲</dt><dd>斯里蘭卡、峇里島、泰國等</dd><dt>歐洲</dt><dd>奧地利公益和山林保育</dd><dt>美洲</dt><dd>哥斯大黎加海龜和雨林</dd></dl></div><div class=\"ap-g\"><b>先算好</b><dl><dt>收入</dt><dd class=\"ap-no\">沒有</dd><dt>費用</dt><dd class=\"ap-fee\">項目費、機票、保險自付</dd><dt>簽證</dt><dd class=\"ap-tbd\">各國不同，出發前核對</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>重點在經歷不在賺錢，暑假短、不想簽長約的人可以看。</p>",
+        "more": "<p>收錄機構不表示已簽代理合作，名額和費用以機構書面回覆為準。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/volunteer-alliance/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "short",
+        "id": "after-exchange",
+        "title": "打工換宿",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲為主 <i>Work exchange</i></span><span class=\"ap-v tbd\">先看簽證</span></p><p class=\"ap-en\">Help for accommodation, plus winter jobs</p><div class=\"ap-tags\"><span>省住宿費</span><span>短期可談</span><span>雪季短工</span></div><div class=\"ap-g\"><b>分清楚</b><dl><dt>換宿</dt><dd class=\"ap-tbd\">幫忙換住宿，通常沒有現金</dd><dt>雪季短工</dt><dd class=\"ap-yes\">有合約有薪水，要工作資格</dd><dt>旅遊身份</dt><dd class=\"ap-no\">不代表可以換宿或工作</dd></dl></div><div class=\"ap-g\"><b>要準備</b><dl><dt>寫清楚</dt><dd>工作內容、每週時數、休息日</dd><dt>住宿</dt><dd>餐食包不包先問</dd><dt>許可</dt><dd class=\"ap-tbd\">按國家核對</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最好搭配打工度假簽證，換宿和正式工作都合法。</p>",
+        "more": "<p>提供住宿不等於免費，也不代表可以用觀光身份參加。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/work-exchange-support/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "study",
+        "id": "after-nzstudy",
+        "title": "紐國語校",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生簽證 <i>New Zealand</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">14 weeks of English, then work</p><div class=\"ap-tags\"><span>二十五小時</span><span>十四週起</span><span>免雅思</span></div><div class=\"ap-g\"><b>能打多少工</b><dl><dt>上課期間</dt><dd class=\"ap-yes\">每週最多 25 小時</dd><dt>條件</dt><dd class=\"ap-tbd\">一類院校連續讀滿 14 週課程</dd><dt>假期</dt><dd class=\"ap-yes\">可全職</dd></dl></div><div class=\"ap-g\"><b>要花多少</b><dl><dt>學費</dt><dd class=\"ap-fee\">每週約 300–500 紐幣</dd><dt>簽證費</dt><dd class=\"ap-fee\">850 紐幣起</dd><dt>OTC 代辦費</dt><dd class=\"ap-yes\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>搶不到六百個名額，讀十四週語校也能打工。</p>",
+        "more": "<p>紐西蘭移民局指引：大學或一類院校連續至少 14 週全日制英語課程，可獲每週最多 25 小時打工條件。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.govt.nz/opsmanual/91434.htm"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/working-holiday-alternatives/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "study",
+        "id": "after-iestudy",
+        "title": "愛爾蘭語校",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生簽證 <i>Ireland</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">25 weeks of English, 8 months stay</p><div class=\"ap-tags\"><span>二十小時</span><span>暑假四十</span><span>英語國家</span></div><div class=\"ap-g\"><b>能打多少工</b><dl><dt>上課期間</dt><dd class=\"ap-yes\">每週 20 小時</dd><dt>假期</dt><dd class=\"ap-yes\">6–9 月及聖誕前後每週 40 小時</dd><dt>居留</dt><dd class=\"ap-tbd\">每次最長 8 個月，最多三次</dd></dl></div><div class=\"ap-g\"><b>要花多少</b><dl><dt>學費</dt><dd class=\"ap-fee\">25 週約 3,250–6,000 歐元</dd><dt>簽證費</dt><dd class=\"ap-fee\">60 歐元</dd><dt>OTC 代辦費</dt><dd class=\"ap-yes\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>六到九月可以打滿四十小時，暑假過去最划算。</p>",
+        "more": "<p>課程須在官方合資格名單內，出勤至少 85%。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.irishimmigration.ie/coming-to-study-in-ireland/what-are-my-study-options/planning-to-study-in-ireland/"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/working-holiday-alternatives/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "study",
+        "id": "after-mtstudy",
+        "title": "馬爾他語校",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生簽證 <i>Malta</i></span><span class=\"ap-v tbd\">第四月起</span></p><p class=\"ap-en\">English course over 90 days</p><div class=\"ap-tags\"><span>二十小時</span><span>學費最低</span><span>地中海</span></div><div class=\"ap-g\"><b>能打多少工</b><dl><dt>上課期間</dt><dd class=\"ap-yes\">每週 20 小時</dd><dt>何時開始</dt><dd class=\"ap-no\">讀滿頭三個月後</dd><dt>許可</dt><dd class=\"ap-tbd\">雇主替你申請</dd></dl></div><div class=\"ap-g\"><b>要花多少</b><dl><dt>學費</dt><dd class=\"ap-fee\">24 週約 3,720 歐元</dd><dt>住宿</dt><dd>另計</dd><dt>OTC 代辦費</dt><dd class=\"ap-yes\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費五國最低，但頭三個月沒有收入，生活費要先備好。</p>",
+        "more": "<p>課程須超過 90 天；工作許可跟雇主走，換工作要重辦。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://identita.gov.mt/?p=1284"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/working-holiday-alternatives/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "study",
+        "id": "after-austudy",
+        "title": "澳洲語校",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生簽證 <i>Australia</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">English course on a student visa</p><div class=\"ap-tags\"><span>兩週四八</span><span>時薪最高</span><span>可接學位</span></div><div class=\"ap-g\"><b>能打多少工</b><dl><dt>上課期間</dt><dd class=\"ap-yes\">每兩週 48 小時</dd><dt>假期</dt><dd class=\"ap-yes\">不限時數</dd><dt>開工</dt><dd class=\"ap-tbd\">課程開始後才可以</dd></dl></div><div class=\"ap-g\"><b>要花多少</b><dl><dt>學費</dt><dd class=\"ap-fee\">每週約 300–470 澳幣</dd><dt>簽證費</dt><dd class=\"ap-fee\">純語言課程 2,050 澳幣</dd><dt>生活費證明</dt><dd class=\"ap-fee\">每年 29,710 澳幣</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三十歲以上、不能再辦打工度假的人，可以看這條。</p>",
+        "more": "<p>OTC 免代辦費。簽證費和資金要求比其他四國高。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.studyaustralia.gov.au/english/latest-travel-and-visa-advice/updates/frequently-asked-visa-questions"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/working-holiday-alternatives/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "study",
+        "id": "after-castudy",
+        "title": "加國學院",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生簽證 <i>Canada</i></span><span class=\"ap-v tbd\">要讀文憑</span></p><p class=\"ap-en\">College diploma with part-time work</p><div class=\"ap-tags\"><span>廿四小時</span><span>假期全職</span><span>可接工簽</span></div><div class=\"ap-g\"><b>能打多少工</b><dl><dt>上課期間</dt><dd class=\"ap-yes\">校外每週 24 小時</dd><dt>假期</dt><dd class=\"ap-yes\">可全職</dd><dt>只讀語言</dt><dd class=\"ap-no\">不能校外打工</dd></dl></div><div class=\"ap-g\"><b>要花多少</b><dl><dt>學費</dt><dd class=\"ap-fee\">每年約 17,000–19,000 加幣</dd><dt>英文</dt><dd class=\"ap-tbd\">雅思約 6.0</dd><dt>OTC 代辦費</dt><dd class=\"ap-yes\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>花費最高，但讀完有機會接畢業工簽，適合想待久的人。</p>",
+        "more": "<p>畢業工簽看課程是否在合資格專業清單，報名前先查。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/working-holiday-alternatives/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "study",
+        "id": "after-ausbildung",
+        "title": "德國雙元",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">帶薪職業培訓 <i>Ausbildung</i></span><span class=\"ap-v tbd\">要德語</span></p><p class=\"ap-en\">Paid vocational training</p><div class=\"ap-tags\"><span>二至三年半</span><span>每月有津貼</span><span>可以留下</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>德語</dt><dd class=\"ap-tbd\">通常要 B1</dd><dt>學歷</dt><dd class=\"ap-yes\">沒有統一規定，由企業決定</dd><dt>合約</dt><dd class=\"ap-tbd\">先被企業錄取</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>首年津貼</dt><dd class=\"ap-fee\">法定最低 764 歐元／月（2027 年）</dd><dt>第二年</dt><dd class=\"ap-fee\">902 歐元／月</dd><dt>畢業後</dt><dd class=\"ap-yes\">可找對口工作續留</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不是暑假項目，是把一年打工換成一張德國職業證書。</p>",
+        "more": "<p>金額為稅前法定最低，實際按職業和企業。津貼不足生活費標準時要補資金證明。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/germany-ausbildung/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "year",
+        "id": "after-deaupair",
+        "title": "德國互惠",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國互惠生 <i>Au-pair</i></span><span class=\"ap-v ok\">不用在學</span></p><p class=\"ap-en\">A year with a German family</p><div class=\"ap-tags\"><span>德語A1</span><span>包食宿</span><span>補貼學費</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>德語</dt><dd class=\"ap-tbd\">入境前要有 A1</dd><dt>家庭</dt><dd class=\"ap-yes\">可自己找，也可經機構</dd><dt>機構費</dt><dd class=\"ap-fee\">最多 150 歐元</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>零用錢</dt><dd class=\"ap-fee\">每月 280 歐元</dd><dt>語言課</dt><dd class=\"ap-fee\">家庭分擔共 840 歐元</dd><dt>食宿</dt><dd class=\"ap-yes\">家庭提供</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想學德文又不想花大錢，這條最省。</p>",
+        "more": "<p>合適的語言課交通費由家庭另付。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-ist-kinderbetreuung-durch-au-pairs-geregelt--124946"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/au-pair-support/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "year",
+        "id": "after-fraupair",
+        "title": "法國互惠",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法國互惠生 <i>Jeune au pair</i></span><span class=\"ap-v ok\">不用在學</span></p><p class=\"ap-en\">A year with a French family</p><div class=\"ap-tags\"><span>十八至三十</span><span>包食宿</span><span>可到兩年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>年齡</dt><dd class=\"ap-yes\">18–30 歲</dd><dt>家庭</dt><dd class=\"ap-no\">須不同國籍、沒有親屬關係</dd><dt>工時</dt><dd class=\"ap-tbd\">每週最多 25 小時</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>零用錢</dt><dd class=\"ap-fee\">每月至少 320 歐元</dd><dt>休息</dt><dd>每週至少一天</dd><dt>住宿</dt><dd class=\"ap-yes\">獨立房間，至少 9 平方米</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>工時比美國少將近一半，下午還能上法文課。</p>",
+        "more": "<p>出發前要和家庭簽接待協議，這是申請簽證的必備文件。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15813?lang=en"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/au-pair-support/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "year",
+        "id": "after-frta",
+        "title": "法國助教",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中小學華語課 <i>Assistant de langue</i></span><span class=\"ap-v tbd\">要法文</span></p><p class=\"ap-en\">Chinese assistant in French schools</p><div class=\"ap-tags\"><span>十月到四月</span><span>每週十二</span><span>大二以上</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-tbd\">台灣在學生，大二以上</dd><dt>年齡</dt><dd class=\"ap-yes\">20–35 歲</dd><dt>法文</dt><dd class=\"ap-tbd\">至少 B1</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>月薪</dt><dd class=\"ap-fee\">約 780–815 歐元（淨額）</dd><dt>工時</dt><dd class=\"ap-yes\">每週 12 小時</dd><dt>食宿旅費</dt><dd class=\"ap-no\">自理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>法文系的在學生先看這個，一週只上十二小時。</p>",
+        "more": "<p>須經學校推薦，以教育部當年簡章為準。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.france-education-international.fr/venir-en-france/devenir-assistant-de-langue-en-france"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/language-assistant-programmes/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "year",
+        "id": "after-deta",
+        "title": "德國助教",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中小學華語課 <i>Fremdsprachenassistenz</i></span><span class=\"ap-v tbd\">問渠道</span></p><p class=\"ap-en\">Chinese assistant in German schools</p><div class=\"ap-tags\"><span>協助教學</span><span>每月補助</span><span>含保險</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-yes\">台灣可報</dd><dt>工作</dt><dd>在德國中小學協助中文課</dd><dt>大陸</dt><dd class=\"ap-tbd\">交換恢復中，名額待公布</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>補助</dt><dd class=\"ap-fee\">每月 1,000 歐元（2024–25）</dd><dt>保險</dt><dd class=\"ap-yes\">醫療、意外、責任險</dd><dt>住房</dt><dd class=\"ap-yes\">可申請補貼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>補助比法國高，還附保險，適合德文系或華語系。</p>",
+        "more": "<p>當年名額和受理渠道須另行確認。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kmk-pad.org/programme/fremdsprachenassistenz/fsa-programm-fuer-studierende-aus-dem-ausland"
+        },
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/language-assistant-programmes/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "year",
+        "id": "after-ukgae",
+        "title": "英國實習",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">政府認可交流 <i>Government Authorised Exchange</i></span><span class=\"ap-v tbd\">先找公司</span></p><p class=\"ap-en\">Sponsored internships in the UK</p><div class=\"ap-tags\"><span>十二個月</span><span>應屆可看</span><span>要有擔保</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>對象</dt><dd class=\"ap-yes\">在學生或近期畢業生</dd><dt>公司</dt><dd class=\"ap-tbd\">先有英國實習錄用</dd><dt>擔保</dt><dd class=\"ap-tbd\">由認可機構發出，不是公司自己發</dd></dl></div><div class=\"ap-g\"><b>可看機構</b><dl><dt>BUNAC</dt><dd>一般企業實習</dd><dt>AIESEC</dt><dd>管理、行銷、資訊等</dd><dt>Twin</dt><dd>工程類</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>青年交流沒抽中、又找到英國公司，走這條。</p>",
+        "more": "<p>移民規則列為最長 12 個月，實際期限按安排批出；各機構是否受理須書面確認。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-government-authorised-exchange/"
+        }
+      },
+      {
+        "tab": "after",
+        "group": "year",
+        "id": "after-jobseek",
+        "title": "求職簽證",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業生簽證 <i>HPI · J-Find · D-10</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Move first, then look for a job</p><div class=\"ap-tags\"><span>不用錄用</span><span>看畢業校</span><span>正職可做</span></div><div class=\"ap-g\"><b>四國比較</b><dl><dt>英國</dt><dd class=\"ap-tbd\">兩年，看指定大學名單</dd><dt>荷蘭</dt><dd class=\"ap-tbd\">一年，碩士以上</dd><dt>日韓</dt><dd class=\"ap-yes\">日本最長兩年；韓國最長三年</dd></dl></div><div class=\"ap-g\"><b>先核對</b><dl><dt>學校</dt><dd class=\"ap-tbd\">畢業年份所屬名單或世界排名</dd><dt>年限</dt><dd class=\"ap-tbd\">多數要在畢業三至五年內</dd><dt>韓國</dt><dd>其他學校畢業可走點數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業學校排名夠前面，直接找正職，比打工划算。</p>",
+        "more": "<p>英國要海外名校學位；日本要指定大學畢業並有約 20 萬日圓存款。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/graduate-job-search-visas/"
         }
       },
       {
@@ -249,6 +916,57 @@
         }
       }
     ],
-    "footer": "2027 年報名與面談資料核對於 2026 年 12 月 21 日。其餘資料查閱於 2026 年 11 月 27 日，歷史渠道及費用另標日期。資格、職位及收費以當期主辦方與書面約定為準。"
+    "footer": "2027 年報名與面談資料核對於 2026 年 12 月 21 日。其餘資料查閱於 2026 年 11 月 27 日，歷史渠道及費用另標日期。資格、職位及收費以當期主辦方與書面約定為準。",
+    "groups": [
+      {
+        "id": "aplan",
+        "label": "先排日期",
+        "desc": "台灣護照，2027 年上半年",
+        "anchor": "after-aplan-sec"
+      },
+      {
+        "id": "aus",
+        "label": "還去美國",
+        "desc": "換類別或換報名方式",
+        "anchor": "after-aus-sec"
+      },
+      {
+        "id": "apac",
+        "label": "加澳日韓",
+        "desc": "打工度假，台灣護照為主",
+        "anchor": "after-apac-sec"
+      },
+      {
+        "id": "west",
+        "label": "西歐七國",
+        "desc": "每國每年名額，三十歲前為主",
+        "anchor": "after-west-sec"
+      },
+      {
+        "id": "mid",
+        "label": "中歐五國",
+        "desc": "名額少，但知道的人也少",
+        "anchor": "after-mid-sec"
+      },
+      {
+        "id": "short",
+        "label": "暑假短期",
+        "desc": "兩三個月，在學生優先",
+        "anchor": "after-short-sec"
+      },
+      {
+        "id": "study",
+        "label": "讀書打工",
+        "desc": "不用抽籤，學簽合法打工",
+        "anchor": "after-study-sec"
+      },
+      {
+        "id": "year",
+        "label": "一年以上",
+        "desc": "互惠、助教、實習、求職",
+        "anchor": "after-year-sec"
+      }
+    ],
+    "keepUngrouped": true
   }
 }

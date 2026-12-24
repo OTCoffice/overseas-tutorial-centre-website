@@ -91,11 +91,14 @@ ${c.primary || c.secondary ? `<div class="cd-btns">${btn(c.primary, 'cd-p')}${bt
 }
 function gridHtml(d, render = card) {
   if (!d.groups || !d.groups.length) return d.cards.map(render).join('\n');
-  return d.groups.map(g => {
+  // keepUngrouped：只有部分頁籤分區時，未分組的卡按原次序排在分區前後
+  const first = d.keepUngrouped ? d.cards.findIndex(c => c.group) : -1;
+  const loose = (from, to) => d.keepUngrouped ? d.cards.slice(from, to).filter(c => !c.group).map(render).join('\n') + '\n' : '';
+  return loose(0, first) + d.groups.map(g => {
     const cs = d.cards.filter(c => c.group === g.id);
     if (!cs.length) return '';
     return `<div class="cd-sec" data-sec="${esc(g.id)}" role="heading" aria-level="3"${g.anchor ? ` id="${esc(g.anchor)}"` : ''}><strong>${esc(g.label)}</strong>${g.desc ? `<span>${esc(g.desc)}</span>` : ''}<em>${cs.length} 項</em></div>\n` + cs.map(render).join('\n');
-  }).join('\n');
+  }).join('\n') + loose(first);
 }
 function renderCardDirectory(d, { afterBar = '', script = JS, render } = {}) {
   const tabs = [{ id: 'all', label: '全部' }, ...(d.tabs || [])];
