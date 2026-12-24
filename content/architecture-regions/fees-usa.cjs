@@ -168,8 +168,8 @@ module.exports = {
   }
  ],
  "Northeastern University": [
-  "碩士 US$2,110／學分，約 US$69,600／年（第三方）",
-  "課程資料站",
+  "碩士 US$2,110／學分",
+  "學校官網",
   "https://catalog.northeastern.edu/graduate/expenses/tuition-fees/tuition-fees.pdf"
  ],
  "Boston Architectural College": [
@@ -648,7 +648,7 @@ module.exports = {
   }
  ],
  "Miami University": [
-  "研究生均價 US$35,389；本科 US$19,407（2024/25）",
+  "研究生均價 US$35,389；本科 US$41,221（2024/25）",
   "美國教育部院校資料",
   "https://nces.ed.gov/collegenavigator/",
   {
@@ -656,9 +656,9 @@ module.exports = {
   }
  ],
  "Bowling Green State University": [
-  "研究生均價 US$35,389；本科 US$41,221（2024/25）",
+  "研究生均價 US$14,410／年（2024/25）",
   "美國教育部院校資料",
-  "https://nces.ed.gov/collegenavigator/",
+  "https://nces.ed.gov/collegenavigator/?id=201441",
   {
    "note": "學費取美國教育部全校標準，州外或國際生適用；本科數字含雜費，建築學院可能另訂專業費率，報價前按課程核對。"
   }
@@ -778,9 +778,12 @@ module.exports = {
   "https://collegedunia.com/usa/architecture/master-universities"
  ],
  "University of Southern California": [
-  "碩士約 US$86,300／年（2026/27，第三方）",
-  "課程資料站",
-  "https://nbyula.com/study-abroad/university-of-southern-california/architecture/master-of-architecture/"
+  "研究生均價 US$69,904；本科 US$72,097（2024/25）",
+  "美國教育部院校資料",
+  "https://nces.ed.gov/collegenavigator/",
+  {
+   "note": "學費取美國教育部全校標準，州外或國際生適用；本科數字含雜費，建築學院可能另訂專業費率，報價前按課程核對。"
+  }
  ],
  "SCI-Arc": [
   "US$59,010／年，兩學期（2026/27）",
