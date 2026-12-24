@@ -60,9 +60,9 @@ module.exports = [
  { slug:'lithuania', zh:'立陶宛', en:'Lithuania', area:'eu', sec:'north', file:1, v:['ok','中低學費'], range:'約 €3,500–9,000／年', fee:'本科約 €3,500–5,000；碩士約 €4,500–9,000／年（第三方）', len:'本科 3–4 年；碩士 2 年', req:'英語證明，按課程', lang:'英語較多', pay:'gen',
    feeRows:[['本科','約 €3,500–5,000／年（第三方）'],['碩士','約 €4,500–9,000／年（第三方）']], reqRows:[['學院','應用學院可讀職業本科，門檻較低'],['語言','英語課程看英語成績']],
    hl:'維爾紐斯大學名氣大，應用學院可作穩妥選項。', src:[], pick:[], links:[] },
- { slug:'iceland', zh:'冰島', en:'Iceland', area:'eu', sec:'north', file:1, v:['tbd','正在改制'], range:'註冊費 ISK 100,000／年', fee:'以往只收年度註冊費；非歐盟生學費以當年官網為準', len:'本科 3 年；碩士 2 年', req:'英語碩士看英語成績；本科多為冰島語', lang:'冰島語／英語', pay:'gen',
-   feeRows:[['以往','公立大學只收註冊費'],['現在','開始向非歐盟生收學費，按課程']], reqRows:[['申請前','先核對當年收費，舊文章的免學費說法不能照搬']],
-   hl:'以前近乎免費，現在正轉向收費，要按最新公告算。', src:[['冰島大學公告','https://english.hi.is/news/higher-registration-fees-university-iceland-next-academic-year']], pick:[], links:[['冰島留學','/zh/countries/iceland/','申請說明'],['北歐留學','/zh/countries/nordic/','挪威、瑞典、丹麥、芬蘭'],['芬蘭留學','/zh/study-in-finland/','芬蘭申請']] },
+ { slug:'iceland', zh:'冰島', en:'Iceland', area:'eu', sec:'north', file:1, v:['tbd','2027 起收費'], range:'2027 秋季起公立大學收學費', fee:'2027 秋季起對非歐盟生收學費，以官網為準', len:'本科 3 年；碩士 2 年', req:'英授碩士雅思 6.5；本科多為冰島語', lang:'冰島語／英語', pay:'gen',
+   feeRows:[['公立大學','2027 秋季起對非歐盟生收學費，按專業'],['冰島大學','學費按專業，另有處理費 ISK 20,000；學費 7 月 4 日前繳清'],['生活資金','學生居留每月約 ISK 260,000，一年約 ISK 312 萬']], reqRows:[['截止','農業大學、雷克雅未克大學 1 月 31 日；冰島大學 2 月 1 日'],['語言','英授課程雅思 6.5 起，本科多為冰島語；讀完學位可申請最長 18 個月求職居留']],
+   hl:'冰島大學不與外部中介合作，要由學生本人在校網遞交；OTC 幫你選課、改文書、備居留材料。', src:[['冰島大學學費說明','https://english.hi.is/node/3895'],['冰島大學截止日','https://english.hi.is/study/apply/application-deadline'],['冰島大學：中介說明','https://english.hi.is/node/34120'],['冰島移民局學生居留','https://island.is/en/residence-permit-students/requirements']], pick:[], links:[['冰島嚮導','/zh/services/iceland-outdoor-guide/','冰川嚮導課程、短訓和證書'],['冰島留學','/zh/countries/iceland/','申請說明'],['北歐留學','/zh/countries/nordic/','挪威、瑞典、丹麥、芬蘭'],['芬蘭留學','/zh/study-in-finland/','芬蘭申請']] },
 
  { slug:'japan', zh:'日本', en:'Japan', area:'as', sec:'east', file:1, v:['ok','國立統一價'], range:'標準 ¥535,800／年', fee:'國立標準額 ¥535,800／年；是否調漲以當年簡章為準', len:'本科 4 年；碩士 2 年', req:'日語 N1–N2 及留考；英語學位看托福雅思', lang:'日語為主', pay:'gen',
    feeRows:[['國立標準額','¥535,800／年，另有入學金'],['例外','東京多所名校及部分地方大學已調漲']], reqRows:[['本科','日本留學試驗加各校考試'],['研究生','多從聯絡教授或申請研究生開始']],
