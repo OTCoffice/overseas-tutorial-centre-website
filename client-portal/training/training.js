@@ -1,4 +1,4 @@
-import { questionSets, writingTasks, listeningSets, vetSchools, vetCategories, vetStations } from './question-bank.mjs';
+import { questionSets, writingTasks, listeningSets, vetSchools, vetCategories, vetStations, starterWeeks } from './question-bank.mjs';
 
 const get = id => document.getElementById(id);
 const fillOptions = (select, options) => {
@@ -14,7 +14,7 @@ async function request(payload, signal) {
 
 const tabs = [...document.querySelectorAll('[data-panel]')];
 const status = get('voice-status');
-const voiceButtons = [get('start-speaking'), get('start-interview'), get('start-vet')];
+const voiceButtons = [get('start-speaking'), get('start-interview'), get('start-vet'), get('start-starter')];
 let voice;
 function stopVoice(message = '通話已結束。') {
   const active = voice;
@@ -64,7 +64,7 @@ async function startVoice(mode) {
       events.send(JSON.stringify({ type: 'response.create' }));
       clearTimeout(connection.timer);
       connection.timer = setTimeout(() => stopVoice('本輪語音練習時間已到。'), 15 * 60 * 1000);
-      status.textContent = '已連線。請等候第一題，想要回饋時可說「I’m finished. Please give me feedback.」。';
+      status.textContent = mode === 'starter' ? '已连线。AI 老师会先开口，跟着说就行。想结束时说「我练完了」。' : '已連線。請等候第一題，想要回饋時可說「I’m finished. Please give me feedback.」。';
     };
     events.onmessage = event => {
       try {
@@ -72,7 +72,7 @@ async function startVoice(mode) {
       } catch { /* Ignore non-JSON events. */ }
     };
     await peer.setLocalDescription(await peer.createOffer());
-    const result = await request({ action:'voice', mode, set: Number(get('topic').value), part:get('part').value, language:get('language').value, school:get('vet-school').value, cat:get('vet-cat').value, sdp:peer.localDescription.sdp }, connection.controller.signal);
+    const result = await request({ action:'voice', mode, set: mode === 'starter' ? starterIndex() : Number(get('topic').value), part:get('part').value, language:get('language').value, school:get('vet-school').value, cat:get('vet-cat').value, sdp:peer.localDescription.sdp }, connection.controller.signal);
     if (voice === connection) await peer.setRemoteDescription({ type:'answer', sdp:result.sdp });
   } catch (error) {
     if (voice === connection) stopVoice(error.name === 'NotAllowedError' ? '請在瀏覽器允許使用麥克風。' : error.message);
@@ -82,6 +82,50 @@ get('start-speaking').onclick = () => startVoice('ielts');
 get('start-interview').onclick = () => startVoice(get('interview-mode').value);
 get('end-voice').onclick = () => stopVoice();
 get('start-vet').onclick = () => startVoice('vet');
+get('start-starter').onclick = () => { window.speechSynthesis?.cancel(); startVoice('starter'); };
+const starterIndex = () => Number(get('starter-week').value) * 7 + Number(get('starter-day').value);
+fillOptions(get('starter-week'), starterWeeks.map((week, index) => [index, week.title]));
+function speakLine(text) {
+  if (voice) return;
+  if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === 'undefined') {
+    get('starter-note').textContent = '这个浏览器不能朗读，请换一个浏览器。';
+    return;
+  }
+  speechSynthesis.cancel();
+  const line = new SpeechSynthesisUtterance(text);
+  line.lang = 'en-GB';
+  line.rate = 0.75;
+  speechSynthesis.speak(line);
+}
+function renderStarter() {
+  const week = starterWeeks[Number(get('starter-week').value)];
+  const lesson = week.days[Number(get('starter-day').value)];
+  get('starter-note').textContent = lesson ? '点「听」跟读，每句读10遍，再按「开始 AI 对练」。' : '本周检查：' + week.check + '。准备好就按「开始 AI 对练」，AI 老师听完会告诉你先改哪里。';
+  get('starter-lines').replaceChildren(...(lesson ? lesson.lines : []).map(([en, zh]) => {
+    const item = document.createElement('li');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = '听';
+    button.setAttribute('aria-label', '听 ' + en);
+    button.onclick = () => speakLine(en);
+    const text = document.createElement('span');
+    text.lang = 'en';
+    text.textContent = en;
+    const meaning = document.createElement('small');
+    meaning.textContent = zh;
+    item.append(button, text, meaning);
+    return item;
+  }));
+}
+function renderStarterDays() {
+  const days = starterWeeks[Number(get('starter-week').value)].days;
+  get('starter-day').replaceChildren();
+  fillOptions(get('starter-day'), [...days.map((day, index) => [index, '第' + '一二三四五六'[index] + '课 ' + day.title]), [6, '周日检查']]);
+  renderStarter();
+}
+get('starter-week').onchange = () => { if (voice) stopVoice(); renderStarterDays(); };
+get('starter-day').onchange = () => { if (voice) stopVoice(); renderStarter(); };
+renderStarterDays();
 const catName = Object.fromEntries(vetCategories);
 fillOptions(get('vet-school'), vetSchools.map(item => [item.id, item.name]));
 fillOptions(get('vet-cat'), vetCategories);
@@ -340,8 +384,10 @@ for (const tab of tabs) tab.onclick = () => {
     else option.removeAttribute('aria-current');
     get(option.dataset.panel).hidden = !active;
   }
-  get('voice-controls').hidden = !['speaking','interview','vet'].includes(tab.dataset.panel);
+  get('voice-controls').hidden = !['starter','speaking','interview','vet'].includes(tab.dataset.panel);
 };
+
+if (new URLSearchParams(location.search).get('tab') === 'starter') tabs.find(tab => tab.dataset.panel === 'starter').click();
 
 try {
   const response = await fetch('/api/client-account', { cache:'no-store' });

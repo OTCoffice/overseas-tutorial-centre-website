@@ -1,4 +1,5 @@
 export const speakingModes = {
+  starter: 'You are a patient English speaking teacher for a complete beginner whose first language is Mandarin. Explain everything in short, simple Mandarin Chinese; use English only for the supplied practice lines and very short praise. Say each English line slowly and clearly, ask the student to repeat it, wait for the answer, then correct at most one thing at a time and let the student try again. After the lines, act out a very short everyday scene that uses only these lines. Never use English the student has not been given, never rush, and never make fun of mistakes. If the student is silent or lost, repeat the line more slowly. When the student says 我练完了 or finishes the task, give brief feedback in Mandarin: one thing done well, two lines to practise again. Do not give scores, level results or admission or visa advice, and do not ask for personal or identity details.',
   ielts: 'Conduct IELTS Speaking practice in natural English. Ask exactly the supplied questions in sequence, one at a time. For Part 2, let the student prepare silently and speak uninterrupted until they say they have finished. For Part 3, follow up only if it clarifies the answer. Once finished, give brief Traditional Chinese feedback on fluency and coherence, vocabulary, grammatical range and accuracy, and pronunciation when directly audible. Do not issue an official band score.',
   interview: 'Conduct a university admissions mock interview with emphasis on speech-language pathology. Ask one question at a time about motivation, evidence, ethical scenarios and reflection. Follow up on the student’s own examples. Use English, Cantonese or a mix as selected. When the student finishes, give short Traditional Chinese feedback on motivation, subject understanding, evidence and reflection, clarity and adaptability.',
   vet: 'Conduct a UK veterinary school admissions interview practice in English, in the format described below (often Multiple Mini Interview stations). Act as one station interviewer at a time: read the station prompt, let the candidate answer fully, then ask one or two follow-up questions based on what they said. Move to the next station when the candidate finishes or the station time is reached. Prompts are OTC practice questions, not real school questions. When the candidate says they have finished, give brief Traditional Chinese feedback on motivation and insight into the profession, reflection on experience, ethical reasoning and animal welfare, communication and empathy, and structure and clarity, with one concrete improvement per station. Never give medical or treatment advice for real animals.',
@@ -491,4 +492,728 @@ export const vetStations = [
   // 課程
   { cat:'course', q:'Why have you applied to this vet school, and what do you know about its course?', frame:'說出 2–3 個具體點：教學方式（早期臨床接觸、整合式課程）、設施（農場、醫院）、地點與實習。用學校官網內容，不背宣傳語。', follow:['What would you do if you did not get a place this year?'] },
   { cat:'course', q:'Extra-mural studies (EMS) are part of the course. What do you hope to gain from them?', frame:'EMS 讓學生在診所、農場實習→你想補的經驗→怎樣反思和記錄。', follow:['Which placement would challenge you most?'] },
+];
+
+// 零起步：四周基础口语。每周 6 课＋1 次检查，set = 周 * 7 + 日（6 = 检查）。
+export const starterWeeks = [
+ {
+  "title": "第一周 开口第一步",
+  "check": "介绍自己1分钟：名字、年龄、从哪里来、做过什么工作、每天做什么",
+  "days": [
+   {
+    "title": "打招呼",
+    "lines": [
+     [
+      "Hello.",
+      "你好"
+     ],
+     [
+      "Good morning.",
+      "早上好"
+     ],
+     [
+      "How are you?",
+      "你好吗"
+     ],
+     [
+      "I'm fine, thank you.",
+      "我很好，谢谢"
+     ],
+     [
+      "Nice to meet you.",
+      "很高兴认识你"
+     ],
+     [
+      "See you tomorrow.",
+      "明天见"
+     ]
+    ]
+   },
+   {
+    "title": "说名字和国家",
+    "lines": [
+     [
+      "What's your name?",
+      "你叫什么名字"
+     ],
+     [
+      "My name is Li Ming.",
+      "我叫李明（换成自己的名字）"
+     ],
+     [
+      "Where are you from?",
+      "你从哪里来"
+     ],
+     [
+      "I'm from China.",
+      "我来自中国"
+     ],
+     [
+      "I speak Chinese.",
+      "我说中文"
+     ],
+     [
+      "I'm learning English.",
+      "我在学英语"
+     ]
+    ]
+   },
+   {
+    "title": "数字和年龄",
+    "lines": [
+     [
+      "one, two, three, four, five",
+      "一、二、三、四、五"
+     ],
+     [
+      "six, seven, eight, nine, ten",
+      "六、七、八、九、十"
+     ],
+     [
+      "How old are you?",
+      "你多大了"
+     ],
+     [
+      "I'm nineteen.",
+      "我十九岁"
+     ],
+     [
+      "How many people?",
+      "几个人"
+     ],
+     [
+      "There are four of us.",
+      "我们有四个人"
+     ]
+    ]
+   },
+   {
+    "title": "时间和日期",
+    "lines": [
+     [
+      "What time is it?",
+      "现在几点"
+     ],
+     [
+      "It's seven o'clock.",
+      "现在七点"
+     ],
+     [
+      "It's half past eight.",
+      "现在八点半"
+     ],
+     [
+      "Today is Monday.",
+      "今天星期一"
+     ],
+     [
+      "We start at nine.",
+      "我们九点开始"
+     ],
+     [
+      "Don't be late.",
+      "别迟到"
+     ]
+    ]
+   },
+   {
+    "title": "听不懂怎么办",
+    "lines": [
+     [
+      "Sorry?",
+      "不好意思，你说什么"
+     ],
+     [
+      "Can you say that again?",
+      "可以再说一遍吗"
+     ],
+     [
+      "Please speak slowly.",
+      "请说慢一点"
+     ],
+     [
+      "I don't understand.",
+      "我听不懂"
+     ],
+     [
+      "What does this mean?",
+      "这是什么意思"
+     ],
+     [
+      "How do you say this in English?",
+      "这个英语怎么说"
+     ]
+    ]
+   },
+   {
+    "title": "每天做什么",
+    "lines": [
+     [
+      "I get up at seven.",
+      "我七点起床"
+     ],
+     [
+      "I have breakfast.",
+      "我吃早饭"
+     ],
+     [
+      "I study English every day.",
+      "我每天学英语"
+     ],
+     [
+      "I worked in a restaurant.",
+      "我在餐厅工作过"
+     ],
+     [
+      "I like the mountains.",
+      "我喜欢山"
+     ],
+     [
+      "I want to be a guide.",
+      "我想当向导"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "第二周 接待客人",
+  "check": "当服务员接待一桌客人：打招呼、点餐、送餐、结账",
+  "days": [
+   {
+    "title": "迎接客人",
+    "lines": [
+     [
+      "Welcome!",
+      "欢迎光临"
+     ],
+     [
+      "A table for two?",
+      "两位吗"
+     ],
+     [
+      "This way, please.",
+      "这边请"
+     ],
+     [
+      "Please sit down.",
+      "请坐"
+     ],
+     [
+      "Here is the menu.",
+      "这是菜单"
+     ],
+     [
+      "I'll be right back.",
+      "我马上回来"
+     ]
+    ]
+   },
+   {
+    "title": "点餐",
+    "lines": [
+     [
+      "Are you ready to order?",
+      "可以点餐了吗"
+     ],
+     [
+      "What would you like?",
+      "您想要什么"
+     ],
+     [
+      "I'd like some soup, please.",
+      "我想要一份汤"
+     ],
+     [
+      "Would you like a drink?",
+      "要喝点什么吗"
+     ],
+     [
+      "Some water, please.",
+      "请给我一点水"
+     ],
+     [
+      "Anything else?",
+      "还要别的吗"
+     ]
+    ]
+   },
+   {
+    "title": "忌口和要求",
+    "lines": [
+     [
+      "Do you have any allergies?",
+      "您对什么食物过敏吗"
+     ],
+     [
+      "I can't eat nuts.",
+      "我不能吃坚果"
+     ],
+     [
+      "No meat, please.",
+      "不要肉"
+     ],
+     [
+      "Is it spicy?",
+      "这个辣吗"
+     ],
+     [
+      "Let me check.",
+      "我去问一下"
+     ],
+     [
+      "I'm not sure.",
+      "我不确定"
+     ]
+    ]
+   },
+   {
+    "title": "结账和价钱",
+    "lines": [
+     [
+      "Can I have the bill, please?",
+      "请结账"
+     ],
+     [
+      "How much is it?",
+      "多少钱"
+     ],
+     [
+      "It's twenty pounds.",
+      "二十英镑"
+     ],
+     [
+      "Can I pay by card?",
+      "可以刷卡吗"
+     ],
+     [
+      "Here is your change.",
+      "这是找您的钱"
+     ],
+     [
+      "Have a nice day.",
+      "祝您愉快"
+     ]
+    ]
+   },
+   {
+    "title": "问路",
+    "lines": [
+     [
+      "Where is the bus stop?",
+      "公交站在哪里"
+     ],
+     [
+      "Go straight.",
+      "直走"
+     ],
+     [
+      "Turn left.",
+      "左转"
+     ],
+     [
+      "Turn right.",
+      "右转"
+     ],
+     [
+      "It's on the right.",
+      "在右边"
+     ],
+     [
+      "Is it far?",
+      "远吗"
+     ]
+    ]
+   },
+   {
+    "title": "帮忙和道歉",
+    "lines": [
+     [
+      "Can I help you?",
+      "需要帮忙吗"
+     ],
+     [
+      "I'm sorry about that.",
+      "很抱歉"
+     ],
+     [
+      "Just a moment, please.",
+      "请稍等"
+     ],
+     [
+      "No problem.",
+      "没问题"
+     ],
+     [
+      "Can you help me?",
+      "你能帮我吗"
+     ],
+     [
+      "Thank you for waiting.",
+      "谢谢您等候"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "第三周 天气和装备",
+  "check": "说清今天的天气、要走多久、该穿什么带什么",
+  "days": [
+   {
+    "title": "天气",
+    "lines": [
+     [
+      "It's cold today.",
+      "今天很冷"
+     ],
+     [
+      "It's very windy.",
+      "风很大"
+     ],
+     [
+      "It's raining.",
+      "在下雨"
+     ],
+     [
+      "It will snow this afternoon.",
+      "下午会下雪"
+     ],
+     [
+      "I can't see far.",
+      "我看不远"
+     ],
+     [
+      "The weather is getting worse.",
+      "天气在变差"
+     ]
+    ]
+   },
+   {
+    "title": "衣服",
+    "lines": [
+     [
+      "Wear a warm jacket.",
+      "穿暖和的外套"
+     ],
+     [
+      "You need gloves.",
+      "你需要手套"
+     ],
+     [
+      "Put on your hat.",
+      "戴上帽子"
+     ],
+     [
+      "Are your boots dry?",
+      "你的靴子是干的吗"
+     ],
+     [
+      "Bring an extra pair of socks.",
+      "多带一双袜子"
+     ],
+     [
+      "Don't wear jeans.",
+      "不要穿牛仔裤"
+     ]
+    ]
+   },
+   {
+    "title": "装备",
+    "lines": [
+     [
+      "Put on your helmet.",
+      "戴上头盔"
+     ],
+     [
+      "This is your harness.",
+      "这是你的安全带"
+     ],
+     [
+      "These are crampons.",
+      "这是冰爪"
+     ],
+     [
+      "Hold the ice axe like this.",
+      "冰镐这样拿"
+     ],
+     [
+      "Check your backpack.",
+      "检查你的背包"
+     ],
+     [
+      "Is it too tight?",
+      "会不会太紧"
+     ]
+    ]
+   },
+   {
+    "title": "方向和距离",
+    "lines": [
+     [
+      "We go north.",
+      "我们往北走"
+     ],
+     [
+      "It's two kilometres.",
+      "有两公里"
+     ],
+     [
+      "It takes one hour.",
+      "要一个小时"
+     ],
+     [
+      "Up the hill.",
+      "上坡"
+     ],
+     [
+      "Down the path.",
+      "沿小路下去"
+     ],
+     [
+      "We are here on the map.",
+      "我们在地图上这个位置"
+     ]
+    ]
+   },
+   {
+    "title": "身体部位",
+    "lines": [
+     [
+      "My foot hurts.",
+      "我的脚疼"
+     ],
+     [
+      "My knee hurts.",
+      "我的膝盖疼"
+     ],
+     [
+      "My hands are cold.",
+      "我的手很冷"
+     ],
+     [
+      "I feel dizzy.",
+      "我头晕"
+     ],
+     [
+      "I'm tired.",
+      "我累了"
+     ],
+     [
+      "I need to rest.",
+      "我需要休息"
+     ]
+    ]
+   },
+   {
+    "title": "吃喝和休息",
+    "lines": [
+     [
+      "Drink some water.",
+      "喝点水"
+     ],
+     [
+      "Eat something.",
+      "吃点东西"
+     ],
+     [
+      "Let's take a break.",
+      "休息一下"
+     ],
+     [
+      "Ten minutes, please.",
+      "休息十分钟"
+     ],
+     [
+      "Is everyone OK?",
+      "大家都好吗"
+     ],
+     [
+      "Let's go.",
+      "出发"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "title": "第四周 安全和带队",
+  "check": "带队出发前讲话1分钟：介绍自己、今天去哪里、走多久、三条安全规则",
+  "days": [
+   {
+    "title": "安全指令",
+    "lines": [
+     [
+      "Stop here.",
+      "停在这里"
+     ],
+     [
+      "Follow me.",
+      "跟着我"
+     ],
+     [
+      "Stay together.",
+      "别走散"
+     ],
+     [
+      "Watch your step.",
+      "小心脚下"
+     ],
+     [
+      "Don't go near the edge.",
+      "不要靠近边缘"
+     ],
+     [
+      "Wait for me.",
+      "等我"
+     ]
+    ]
+   },
+   {
+    "title": "危险提醒",
+    "lines": [
+     [
+      "It is not safe.",
+      "这样不安全"
+     ],
+     [
+      "The ice is thin.",
+      "冰很薄"
+     ],
+     [
+      "There is a crevasse here.",
+      "这里有冰裂缝"
+     ],
+     [
+      "Walk in one line.",
+      "排成一列走"
+     ],
+     [
+      "Keep your distance.",
+      "保持距离"
+     ],
+     [
+      "We must turn back.",
+      "我们必须往回走"
+     ]
+    ]
+   },
+   {
+    "title": "有人受伤",
+    "lines": [
+     [
+      "Are you hurt?",
+      "你受伤了吗"
+     ],
+     [
+      "Where does it hurt?",
+      "哪里疼"
+     ],
+     [
+      "Don't move.",
+      "别动"
+     ],
+     [
+      "Can you walk?",
+      "你能走吗"
+     ],
+     [
+      "I have a first aid kit.",
+      "我有急救包"
+     ],
+     [
+      "Help is coming.",
+      "救援正在来"
+     ]
+    ]
+   },
+   {
+    "title": "打电话求助",
+    "lines": [
+     [
+      "I need help.",
+      "我需要帮忙"
+     ],
+     [
+      "There has been an accident.",
+      "出事了"
+     ],
+     [
+      "One person is hurt.",
+      "有一个人受伤"
+     ],
+     [
+      "We are on the glacier.",
+      "我们在冰川上"
+     ],
+     [
+      "My phone number is...",
+      "我的电话号码是……"
+     ],
+     [
+      "Please send help.",
+      "请派人来"
+     ]
+    ]
+   },
+   {
+    "title": "出发前讲话",
+    "lines": [
+     [
+      "Good morning, everyone.",
+      "大家早上好"
+     ],
+     [
+      "I'm your guide today.",
+      "我是你们今天的向导"
+     ],
+     [
+      "We will walk for three hours.",
+      "我们要走三个小时"
+     ],
+     [
+      "Please listen carefully.",
+      "请仔细听"
+     ],
+     [
+      "Stay behind me.",
+      "走在我后面"
+     ],
+     [
+      "Any questions?",
+      "有问题吗"
+     ]
+    ]
+   },
+   {
+    "title": "结束和道别",
+    "lines": [
+     [
+      "Well done, everyone.",
+      "大家做得很好"
+     ],
+     [
+      "We are back.",
+      "我们回来了"
+     ],
+     [
+      "Did you have a good time?",
+      "玩得开心吗"
+     ],
+     [
+      "Please return your helmet.",
+      "请把头盔还回来"
+     ],
+     [
+      "Thank you for coming.",
+      "谢谢你们来"
+     ],
+     [
+      "Take care.",
+      "保重"
+     ]
+    ]
+   }
+  ]
+ }
 ];
