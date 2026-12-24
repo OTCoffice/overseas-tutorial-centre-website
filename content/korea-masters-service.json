@@ -309,6 +309,24 @@
         "group": "engineering"
       },
       {
+        "id": "medicine-to-bme",
+        "tab": "學科規劃",
+        "region": "學科規劃",
+        "title": "醫學轉工",
+        "chips": [
+          "生醫工程",
+          "電子",
+          "跨科"
+        ],
+        "desc": "<p>臨床醫學本科想轉工科，生醫工程比純電子好接：高麗大學的生醫工程研究方向有醫學影像、醫用材料和影像處理，慶熙大學也有生醫工程系。純電子通常看電路、訊號和程式先修課，醫學本科缺得多。</p>",
+        "more": "<p><strong>怎麼補</strong>　高等數學、線性代數、概率論以外，再補程式和一個能看的作品，例如用公開的醫學影像做分類，寫清資料來源和錯誤分析。</p><p><strong>語言</strong>　慶熙大學生醫工程的公開資料列 TOPIK 4 級，或托福 80、雅思 6.0；其他學校以當季簡章為準。</p><p><strong>先問教授</strong>　附成績單和作品，問清跨科是否要補修、實驗室是否收碩士生。</p><p class=\"cd-src\"><small>中文摘要 · 高麗大學生醫工程研究所介紹、慶熙大學生醫工程系招生資料 · 2026 年 12 月 24 日核對</small></p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://bmeng.korea.ac.kr/bmeng_en/graduate/overview.do"
+        },
+        "group": "engineering"
+      },
+      {
         "id": "nlp-linguistics",
         "tab": "學科規劃",
         "region": "學科規劃",

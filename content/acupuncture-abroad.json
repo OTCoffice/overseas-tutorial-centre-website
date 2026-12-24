@@ -1,0 +1,392 @@
+{
+ "route": "/zh/services/acupuncture-abroad/",
+ "path": "/zh/services/acupuncture-abroad/",
+ "file": "zh/services/acupuncture-abroad/index.html",
+ "slug": "acupuncture-abroad",
+ "name": "針灸出國",
+ "parent": "/zh/services/categories/visa/",
+ "parentName": "簽證居留",
+ "eyebrow": "海外就業",
+ "h2": "針灸師去瑞士、紐西蘭、澳洲｜註冊、語言、費用",
+ "heroSub": "國內針灸專業畢業想出國執業，先看哪一國認學歷、要考什麼、語言要到什麼程度。",
+ "waText": "你好，我想了解針灸出國執業。\n本科和碩士專業：\n畢業年份：\n英語成績：\n目標國家：",
+ "titleZh": "針灸出國執業｜瑞士各州執業證、紐西蘭中醫局註冊、澳洲中醫局評估｜海外督導 OTC",
+ "summaryZh": "國內針灸本科、專碩出國執業：瑞士各州執業證與聯邦文憑、紐西蘭中醫局海外學歷註冊費用、澳洲中醫局評估與註冊考試、紐澳互認和畢業前要準備的材料。",
+ "shareImageZh": "/assets/social/acupuncture-abroad-share-20261224.png",
+ "socialImageVersion": "v=20261224-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "針灸出國",
+ "checked": "2026-12-24",
+ "directory": {
+  "title": "國家對照",
+  "subtitle": "瑞士、紐西蘭、澳洲的註冊要求；每張卡附官方來源。",
+  "searchPlaceholder": "註冊、德語、費用",
+  "tipLabel": "先講結論",
+  "tip": "英語國家先看紐西蘭和澳洲，兩地註冊可以互認；瑞士各州規定不同，日常要用德語、法語或意大利語。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "pick",
+    "label": "先選國家"
+   },
+   {
+    "id": "ch",
+    "label": "瑞士針灸"
+   },
+   {
+    "id": "nz",
+    "label": "紐西蘭"
+   },
+   {
+    "id": "au",
+    "label": "澳洲"
+   },
+   {
+    "id": "prep",
+    "label": "行前準備"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "pick",
+    "label": "先選國家",
+    "desc": "三國門檻和認證的差別",
+    "heroNote": "英語國家先",
+    "anchor": "sec-pick"
+   },
+   {
+    "id": "ch",
+    "label": "瑞士針灸",
+    "desc": "各州執業證、聯邦文憑和語言",
+    "heroNote": "各州不同",
+    "anchor": "sec-ch"
+   },
+   {
+    "id": "nz",
+    "label": "紐西蘭",
+    "desc": "中醫局海外學歷註冊",
+    "heroNote": "NZ$750 起",
+    "anchor": "sec-nz"
+   },
+   {
+    "id": "au",
+    "label": "澳洲",
+    "desc": "學歷評估、考試和英語",
+    "heroNote": "紐澳互認",
+    "anchor": "sec-au"
+   },
+   {
+    "id": "prep",
+    "label": "行前準備",
+    "desc": "材料、資格和時間",
+    "heroNote": "研二開始",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "評估與材料",
+    "heroNote": "免費評估",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "p-order",
+    "region": "對比",
+    "title": "先選哪國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三國怎麼排 <i>Which country first</i></span><span class=\"ap-v ok\">英語國家先</span></p><p class=\"ap-en\">Australia · New Zealand · Switzerland</p><div class=\"ap-tags\"><span>紐西蘭先看</span><span>澳洲可並行</span><span>瑞士要德語</span></div><div class=\"ap-g\"><b>門檻在哪</b><dl><dt>紐西蘭</dt><dd class=\"ap-yes\">中醫局逐份評學歷，可能加考能力</dd><dt>澳洲</dt><dd>中醫局評學歷，可能要考註冊試</dd><dt>瑞士</dt><dd class=\"ap-no\">各州發證，日常用德語、法語或意大利語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英語已經在準備的，先攻紐西蘭或澳洲；瑞士適合願意長期學德語的人。</p>",
+    "more": "<p>海外學歷須交紐西蘭中醫局按認證標準評估。瑞士和澳洲的要求見各自卡片。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.chinesemedicinecouncil.org.nz/Public/Public/Registration/Pathways-to-Registration.aspx\" target=\"_blank\" rel=\"noopener\">紐西蘭中醫局：註冊途徑（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chinesemedicinecouncil.org.nz/Public/Public/Registration/Pathways-to-Registration.aspx"
+    }
+   },
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "p-visa",
+    "region": "對比",
+    "title": "註冊簽證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩件不同的事 <i>Registration vs work visa</i></span><span class=\"ap-v tbd\">分開辦</span></p><p class=\"ap-en\">Two separate steps</p><div class=\"ap-tags\"><span>先看能否註冊</span><span>再找雇主</span><span>最後辦簽證</span></div><div class=\"ap-g\"><b>順序</b><dl><dt>註冊</dt><dd class=\"ap-score\">證明你可以執業</dd><dt>工作簽證</dt><dd class=\"ap-score\">看雇主、職位和薪資</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到註冊不等於有工簽，有雇主也不等於可以下針，兩樣都要齊。</p>",
+    "more": "<p>紐西蘭認證雇主工簽的條件，在專頁有整理。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/new-zealand-aewv/"
+    }
+   },
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "p-master",
+    "region": "對比",
+    "title": "專碩認嗎",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國內針灸專碩 <i>Chinese clinical master’s</i></span><span class=\"ap-v tbd\">逐份評估</span></p><p class=\"ap-en\">Assessed case by case</p><div class=\"ap-tags\"><span>沒有自動認可</span><span>看課時和臨床</span><span>本科也要交</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>紐西蘭</dt><dd>按認證標準逐份評</dd><dt>澳洲</dt><dd>對照門檻，不足可能要考試</dd><dt>瑞士</dt><dd>外國文憑要先拿認可證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本科和碩士的成績單、課時、臨床實習時數，畢業前就向學校要齊。</p>",
+    "more": "<p>澳洲中醫局按核准門檻評估學歷，不必全部符合；視評估結果，可能要求參加註冊考試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners/Assessment-of-applications.aspx\" target=\"_blank\" rel=\"noopener\">澳洲中醫局：學歷評估（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners/Assessment-of-applications.aspx"
+    }
+   },
+   {
+    "group": "ch",
+    "tab": "ch",
+    "id": "c-canton",
+    "region": "瑞士",
+    "title": "各州不同",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業由州管 <i>Cantonal rules</i></span><span class=\"ap-v tbd\">先選州</span></p><p class=\"ap-en\">Licence by canton</p><div class=\"ap-tags\"><span>有的州保留執業</span><span>有的看聯邦文憑</span><span>先問州衛生局</span></div><div class=\"ap-g\"><b>可能遇到</b><dl><dt>不設限的州</dt><dd class=\"ap-yes\">可按外國文憑工作</dd><dt>要聯邦文憑的州</dt><dd>外國文憑找瑞士紅十字會認可</dd><dt>要其他文憑的州</dt><dd>由該州自己審</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一張文憑，換一個州結果可能不同，先定工作的州再辦手續。</p>",
+    "more": "<p>各州自行規定替代醫學的執業條件；若州要求聯邦文憑自然療法師，外國文憑向瑞士紅十字會申請認可。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.sbfi.admin.ch/dam/de/sd-web/MxoTsi-KhYn1/Alternativmedizin%20oder%20Komplement%C3%A4rtherapie_de.pdf\" target=\"_blank\" rel=\"noopener\">瑞士教育研究創新國務秘書處：替代醫學外國文憑說明（德文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sbfi.admin.ch/dam/de/sd-web/MxoTsi-KhYn1/Alternativmedizin%20oder%20Komplement%C3%A4rtherapie_de.pdf"
+    }
+   },
+   {
+    "group": "ch",
+    "tab": "ch",
+    "id": "c-dip",
+    "region": "瑞士",
+    "title": "聯邦文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自然療法師中醫方向 <i>Naturheilpraktiker TCM</i></span><span class=\"ap-v tbd\">愈來愈多州要</span></p><p class=\"ap-en\">Federal diploma</p><div class=\"ap-tags\"><span>中醫專業</span><span>針灸為重點</span><span>先實務後考試</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>趨勢</dt><dd class=\"ap-no\">愈來愈多州只發證給持聯邦文憑的人</dd><dt>怎麼考</dt><dd>完成培訓後，邊工作邊由導師帶，再考高等專業考試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想長期自己開診，最後多半要走到這張文憑。</p>",
+    "more": "<p>官方職業介紹列明：完成培訓、累積實務並有導師指導後，可參加高等專業考試；愈來愈多州以聯邦文憑作為發證條件。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.berufsberatung.ch/de/berufe/akupunkteur-in\" target=\"_blank\" rel=\"noopener\">瑞士職業諮詢網：針灸師（德文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.berufsberatung.ch/de/berufe/akupunkteur-in"
+    }
+   },
+   {
+    "group": "ch",
+    "tab": "ch",
+    "id": "c-zh",
+    "region": "瑞士",
+    "title": "蘇黎世證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蘇黎世州執業證 <i>Zurich licence</i></span><span class=\"ap-v tbd\">CHF 800</span></p><p class=\"ap-en\">First licence fee</p><div class=\"ap-tags\"><span>自己負責看診要證</span><span>外國文憑先認可</span><span>品行證明</span></div><div class=\"ap-g\"><b>要交</b><dl><dt>學歷</dt><dd class=\"ap-score\">行業證書加針灸考試，或聯邦文憑；外國文憑要附紅十字會認可證明</dd><dt>費用</dt><dd class=\"ap-fee\">首次 CHF 800，續期 CHF 200</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>材料不是英、法、意文的，要公證翻譯成德文。</p>",
+    "more": "<p>自行負責的針灸執業須持州衛生局執業證；首次收費 800 瑞郎，續期 200 瑞郎。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/gesundheit/gesundheitsberufe/merkblaetter_neu/merkblatt_akupunktur_nov_2023.pdf\" target=\"_blank\" rel=\"noopener\">蘇黎世州衛生局：針灸執業說明（德文，2023 年 11 月版）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/gesundheit/gesundheitsberufe/merkblaetter_neu/merkblatt_akupunktur_nov_2023.pdf"
+    }
+   },
+   {
+    "group": "ch",
+    "tab": "ch",
+    "id": "c-emp",
+    "region": "瑞士",
+    "title": "受聘工作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先給人打工 <i>Working as an employee</i></span><span class=\"ap-v ok\">不用自己的證</span></p><p class=\"ap-en\">Under a licensed practitioner</p><div class=\"ap-tags\"><span>雇主要有證</span><span>要有針灸學歷</span><span>有人在場督導</span></div><div class=\"ap-g\"><b>蘇黎世州</b><dl><dt>可以</dt><dd class=\"ap-yes\">受聘於同專業的持證執業者</dd><dt>條件</dt><dd>相關學歷，負責人要足夠督導</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剛畢業的人，這條比自己開診實際；但仍要雇主肯辦工作許可。</p>",
+    "more": "<p>持證執業者可僱用同專業人員而毋須另外申請執業證，但受僱人須有相關學歷，並由負責人督導，一般要親自在場。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/gesundheit/gesundheitsberufe/merkblaetter_neu/merkblatt_akupunktur_nov_2023.pdf\" target=\"_blank\" rel=\"noopener\">蘇黎世州衛生局：針灸執業說明（德文，2023 年 11 月版）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/gesundheit/gesundheitsberufe/merkblaetter_neu/merkblatt_akupunktur_nov_2023.pdf"
+    }
+   },
+   {
+    "group": "ch",
+    "tab": "ch",
+    "id": "c-lang",
+    "region": "瑞士",
+    "title": "語言學費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">本地再進修 <i>Training in Switzerland</i></span><span class=\"ap-v no\">德語 C1</span></p><p class=\"ap-en\">For international applicants</p><div class=\"ap-tags\"><span>德語授課</span><span>CHF 44,625</span><span>要先認可學歷</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>語言</dt><dd class=\"ap-no\">授課語言 C1 證書</dd><dt>學費</dt><dd class=\"ap-fee\">CHF 44,625（該課程）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專門為移民去學德語到這個程度，時間和錢都很重，不建議當第一選擇。</p>",
+    "more": "<p>其中一個通往聯邦文憑的課程，國際申請人須另交德語 C1 證書，學費 44,625 瑞郎；其他學校不同。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.berufsberatung.ch/dyn/show/2886?id=29187\" target=\"_blank\" rel=\"noopener\">瑞士職業諮詢網：課程資料（德文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.berufsberatung.ch/dyn/show/2886?id=29187"
+    }
+   },
+   {
+    "group": "nz",
+    "tab": "nz",
+    "id": "n-over",
+    "region": "紐西蘭",
+    "title": "海外註冊",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">紐西蘭中醫局 <i>Overseas-qualified pathway</i></span><span class=\"ap-v ok\">可直接申請</span></p><p class=\"ap-en\">Chinese Medicine Council</p><div class=\"ap-tags\"><span>學歷送評</span><span>材料要認證</span><span>英語證明</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>第一步</dt><dd class=\"ap-score\">海外學歷按認證標準評估</dd><dt>第二步</dt><dd class=\"ap-tbd\">中醫局可要求再考能力評核</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不用在紐西蘭重讀本科，先送學歷評估看結果。</p>",
+    "more": "<p>海外取得中醫學歷者走海外學歷途徑，學歷須提交中醫局按認證標準評估；中醫局可酌情要求通過能力評核。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.chinesemedicinecouncil.org.nz/Public/Public/Registration/Pathways-to-Registration.aspx\" target=\"_blank\" rel=\"noopener\">紐西蘭中醫局：註冊途徑（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chinesemedicinecouncil.org.nz/Public/Public/Registration/Pathways-to-Registration.aspx"
+    }
+   },
+   {
+    "group": "nz",
+    "tab": "nz",
+    "id": "n-fee",
+    "region": "紐西蘭",
+    "title": "申請費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">快速和一般途徑 <i>Express and General</i></span><span class=\"ap-v ok\">NZ$750 起</span></p><p class=\"ap-en\">Fees from 16 Jan 2026</p><div class=\"ap-tags\"><span>快速 750</span><span>一般 1,500</span><span>會再調</span></div><div class=\"ap-g\"><b>2026 年收費</b><dl><dt>快速途徑</dt><dd class=\"ap-fee\">NZ$750</dd><dt>一般途徑</dt><dd class=\"ap-fee\">NZ$1,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內學歷多半先按一般途徑準備預算，走哪條由中醫局定。</p>",
+    "more": "<p>2026 年 1 月 16 日起，海外學歷申請人的註冊、申請和處理費：快速途徑 750 紐元，一般途徑 1,500 紐元。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://gazette.govt.nz/notice/id/2025-sl7145\" target=\"_blank\" rel=\"noopener\">紐西蘭政府公報：中醫局 2026 年收費（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gazette.govt.nz/notice/id/2025-sl7145"
+    }
+   },
+   {
+    "group": "nz",
+    "tab": "nz",
+    "id": "n-scope",
+    "region": "紐西蘭",
+    "title": "執業範圍",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三種主要範圍 <i>Scopes of practice</i></span><span class=\"ap-v ok\">可報多項</span></p><p class=\"ap-en\">What you can practise</p><div class=\"ap-tags\"><span>針灸師</span><span>中藥師</span><span>推拿</span></div><div class=\"ap-g\"><b>分開註冊</b><dl><dt>針灸</dt><dd>Chinese medicine practitioner (acupuncturist)</dd><dt>中藥</dt><dd>Chinese herbal medicine practitioner</dd><dt>推拿</dt><dd>Chinese massage (tuina) practitioner</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會開方也會下針的，兩個範圍分別證明學歷。</p>",
+    "more": "<p>中醫局按執業範圍註冊；針灸、中藥和推拿各有指定學歷，海外學歷由中醫局評估。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://gazette.govt.nz/notice/id/2026-sl559\" target=\"_blank\" rel=\"noopener\">紐西蘭政府公報：中醫執業範圍及學歷 2026（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gazette.govt.nz/notice/id/2026-sl559"
+    }
+   },
+   {
+    "group": "nz",
+    "tab": "nz",
+    "id": "n-study",
+    "region": "紐西蘭",
+    "title": "補讀本地",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學歷不夠時 <i>New Zealand qualifications</i></span><span class=\"ap-v tbd\">備選</span></p><p class=\"ap-en\">Level 7 bachelor</p><div class=\"ap-tags\"><span>針灸本科</span><span>兩間指定院校</span><span>時間較長</span></div><div class=\"ap-g\"><b>認可學歷</b><dl><dt>針灸</dt><dd>紐西蘭針灸中醫學院或中醫學院的本科</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先等評估結果，確定學歷不夠才考慮補讀。</p>",
+    "more": "<p>紐西蘭指定學歷包括 New Zealand School of Acupuncture and TCM 或 New Zealand College of Chinese Medicine 的針灸本科（7 級）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://gazette.govt.nz/notice/id/2026-sl559\" target=\"_blank\" rel=\"noopener\">紐西蘭政府公報：中醫執業範圍及學歷 2026（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gazette.govt.nz/notice/id/2026-sl559"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-reg",
+    "region": "澳洲",
+    "title": "澳洲註冊",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲中醫局 <i>Overseas-qualified applicants</i></span><span class=\"ap-v ok\">全國通用</span></p><p class=\"ap-en\">Chinese Medicine Board</p><div class=\"ap-tags\"><span>評學歷</span><span>可能考試</span><span>英語達標</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>學歷</dt><dd class=\"ap-score\">對照核准門檻，不必全部符合</dd><dt>不足</dt><dd class=\"ap-tbd\">可能要參加註冊考試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>門檻差一點不等於沒機會，考試就是補差距用的。</p>",
+    "more": "<p>針灸師和中藥師按核准門檻評估；根據評估結果，申請人可能須參加中醫局的註冊考試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners/Assessment-of-applications.aspx\" target=\"_blank\" rel=\"noopener\">澳洲中醫局：學歷評估（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners/Assessment-of-applications.aspx"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-exam",
+    "region": "澳洲",
+    "title": "註冊考試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">筆試和操作 <i>Regulatory examination</i></span><span class=\"ap-v tbd\">兩部分</span></p><p class=\"ap-en\">MCQ and OSCE</p><div class=\"ap-tags\"><span>選擇題</span><span>臨床操作</span><span>看評估結果</span></div><div class=\"ap-g\"><b>形式</b><dl><dt>筆試</dt><dd>選擇題</dd><dt>操作</dt><dd>客觀結構化臨床考試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到評估信才知道要不要考，先不用買題庫。</p>",
+    "more": "<p>中醫局註冊考試分選擇題考試和客觀結構化臨床考試（OSCE）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.chinesemedicineboard.gov.au/Support/Site-map.aspx\" target=\"_blank\" rel=\"noopener\">澳洲中醫局：註冊考試（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chinesemedicineboard.gov.au/Support/Site-map.aspx"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-eng",
+    "region": "澳洲",
+    "title": "英語考試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四種考試都認 <i>English language standard</i></span><span class=\"ap-v tbd\">查最新分數</span></p><p class=\"ap-en\">IELTS · OET · PTE · TOEFL</p><div class=\"ap-tags\"><span>雅思學術</span><span>職業英語</span><span>培生學術</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>2026 年 4 月 23 日起</dt><dd class=\"ap-no\">最低分數有調整</dd><dt>接受</dt><dd class=\"ap-yes\">雅思、OET、PTE、托福</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>正在考 PTE 的可以繼續，報考前先對照新分數表。</p>",
+    "more": "<p>監管局接受雅思學術類、OET、PTE Academic 和托福網考；最低分數由 2026 年 4 月 23 日起更新。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ahpra.gov.au/Registration/Registration-Standards/English-language-skills/English-language-skills-registration-standard\" target=\"_blank\" rel=\"noopener\">澳洲醫療執業者監管局：英語標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ahpra.gov.au/Registration/Registration-Standards/English-language-skills/English-language-skills-registration-standard"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-tt",
+    "region": "澳洲",
+    "title": "紐轉澳洲",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先紐後澳 <i>Trans-Tasman recognition</i></span><span class=\"ap-v ok\">可以互認</span></p><p class=\"ap-en\">From NZ registration</p><div class=\"ap-tags\"><span>針灸可對應</span><span>中藥可對應</span><span>推拿不對應</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>要有</dt><dd class=\"ap-score\">紐西蘭現行註冊和年度執業證</dd><dt>沒有對應</dt><dd class=\"ap-no\">推拿、專科範圍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>紐西蘭註冊拿到後，去澳洲就多一條路。</p>",
+    "more": "<p>持紐西蘭現行註冊及年度執業證的中醫執業者，可按互認法申請澳洲註冊；針灸和中藥有對應類別，推拿和專科沒有。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners.aspx\" target=\"_blank\" rel=\"noopener\">澳洲中醫局：海外學歷申請人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners.aspx"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "r-docs",
+    "region": "準備",
+    "title": "畢業前辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先收齊材料 <i>Documents before you leave</i></span><span class=\"ap-v ok\">現在就辦</span></p><p class=\"ap-en\">While still enrolled</p><div class=\"ap-tags\"><span>課程大綱</span><span>臨床時數</span><span>無犯罪證明</span></div><div class=\"ap-g\"><b>向學校要</b><dl><dt>成績單和學位</dt><dd>本科、碩士都要</dd><dt>課程描述</dt><dd>寫清針灸理論和操作課時</dd><dt>實習證明</dt><dd>醫院蓋章，列出時數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業後再回學校補章最麻煩，在讀時一次辦好。</p>",
+    "more": "<p>課程描述怎麼寫、怎麼翻譯，專頁有整理。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/course-description/"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "r-license",
+    "region": "準備",
+    "title": "國內資格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要不要先考 <i>Chinese licence</i></span><span class=\"ap-v tbd\">有就更好</span></p><p class=\"ap-en\">Doctor qualification</p><div class=\"ap-tags\"><span>執業醫師</span><span>規培證</span><span>工作經驗</span></div><div class=\"ap-g\"><b>用處</b><dl><dt>註冊評估</dt><dd>官方要當地註冊或執照證明（如適用）</dd><dt>找雇主</dt><dd class=\"ap-yes\">有臨床經驗比較好談</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>研究生期間能考的先考，評估和找工作都用得上。</p>",
+    "more": "<p>澳洲中醫局的評估材料包括：如適用，取得學歷所在國的法定註冊或執照證明。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners/Assessment-of-applications.aspx\" target=\"_blank\" rel=\"noopener\">澳洲中醫局：學歷評估（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.chinesemedicineboard.gov.au/Registration/Internationally-qualified-Chinese-medicine-practitioners/Assessment-of-applications.aspx"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "r-time",
+    "region": "準備",
+    "title": "時間安排",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">研二開始 <i>Timeline</i></span><span class=\"ap-v ok\">提前一年</span></p><p class=\"ap-en\">Final-year plan</p><div class=\"ap-tags\"><span>研二考英語</span><span>研三送評估</span><span>畢業找雇主</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>研二下</dt><dd>考英語，要課程描述</dd><dt>研三上</dt><dd>送紐西蘭或澳洲評估</dd><dt>畢業前後</dt><dd>按結果找雇主、辦簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>評估要時間，不要等畢業證到手才開始。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-free",
+    "region": "OTC 服務",
+    "title": "背景評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What we check</p><div class=\"ap-tags\"><span>學歷課時</span><span>英語成績</span><span>目標國家</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>學歷</dt><dd>本科、碩士專業和畢業年份</dd><dt>英語</dt><dd>雅思或 PTE 成績</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看哪一國最接近，再決定花不花錢送評。</p>",
+    "more": "<p>免費看背景；送評結果由各國監管機構決定。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-doc",
+    "region": "OTC 服務",
+    "title": "委託項目",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料準備 <i>Document service</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Preparation only</p><div class=\"ap-tags\"><span>課程描述</span><span>翻譯整理</span><span>職位搜尋</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>材料</dt><dd class=\"ap-yes\">課程描述、履歷、表格整理</dd><dt>簽證移民</dt><dd>前期準備，正式階段由持牌律師接手</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾註冊、工作或簽證結果。</p>",
+    "more": "<p>確認範圍後書面報價，同意才開始。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>註冊、執業證和簽證由各國主管機構決定，要求和費用以官方最新公布為準。核對：2026-12-24。</p>"
+ }
+}

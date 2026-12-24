@@ -1,0 +1,371 @@
+{
+ "route": "/zh/services/singapore-masters/",
+ "path": "/zh/services/singapore-masters/",
+ "file": "zh/services/singapore-masters/index.html",
+ "slug": "singapore-masters",
+ "name": "新加坡碩士",
+ "parent": "/zh/services/categories/study/",
+ "parentName": "留學申請",
+ "eyebrow": "留學申請",
+ "h2": "新加坡國立大學、南洋理工大學碩士｜申請期、雅思、學費",
+ "heroSub": "兩校各科的申請時間、語言要求和學費，加上大二到大四的準備順序。",
+ "waText": "你好，我想了解新加坡碩士。\n學校和科系：\n年級：\n均分：\n英文成績：\n想讀方向：",
+ "titleZh": "新加坡碩士｜國大、南大申請時間、雅思托福、學費與大二準備｜海外督導 OTC",
+ "summaryZh": "新加坡國立大學、南洋理工大學授課碩士：電腦、理科、行銷、管理、金工、網安、材料、語言學和教育的申請期、雅思托福要求、學費，大二到大四準備時間及畢業後工作准證。",
+ "shareImageZh": "/assets/social/singapore-masters-share-20261224.png",
+ "socialImageVersion": "v=20261224-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "新加坡碩士",
+ "checked": "2026-12-24",
+ "directory": {
+  "title": "科系對照",
+  "subtitle": "2027 年入學資料；每張卡附學校官方來源。",
+  "searchPlaceholder": "電腦、行銷、雅思",
+  "tipLabel": "先講結論",
+  "tip": "多數 8 月入學，大四上學期 10 月到 1 月底送件。大二先顧均分和先修課，大三再考英文。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "nus",
+    "label": "國大碩士"
+   },
+   {
+    "id": "ntu",
+    "label": "南大碩士"
+   },
+   {
+    "id": "plan",
+    "label": "準備時間"
+   },
+   {
+    "id": "stay",
+    "label": "畢業留下"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "nus",
+    "label": "國大碩士",
+    "desc": "新加坡國立大學各科申請期和語言要求",
+    "heroNote": "多數 1 月 31 日截",
+    "anchor": "sec-nus"
+   },
+   {
+    "id": "ntu",
+    "label": "南大碩士",
+    "desc": "南洋理工大學各科要求、學費和輪次",
+    "heroNote": "雅思 6.0 起",
+    "anchor": "sec-ntu"
+   },
+   {
+    "id": "plan",
+    "label": "準備時間",
+    "desc": "大二到大四怎麼排",
+    "heroNote": "大四上遞件",
+    "anchor": "sec-plan"
+   },
+   {
+    "id": "stay",
+    "label": "畢業留下",
+    "desc": "找工作和工作准證",
+    "heroNote": "月薪 S$6,000 起",
+    "anchor": "sec-stay"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "評估與代辦",
+    "heroNote": "免費評估",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "nus",
+    "tab": "nus",
+    "id": "u-cs",
+    "region": "新加坡國立大學",
+    "title": "國大電腦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>NUS · QS 2027 第 10</i></span><span class=\"ap-v tbd\">1 月 31 日截</span></p><p class=\"ap-en\">Master of Computing · Computer Science</p><div class=\"ap-tags\"><span>8 月入學</span><span>加考 GRE 等</span><span>電腦背景</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>申請</dt><dd>2026-10-01 至 2027-01-31</dd><dt>申請費</dt><dd class=\"ap-fee\">S$109</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">電腦或相關本科，未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思或托福，兩年內有效</dd><dt>加考</dt><dd>GRE、GMAT 或 GATE</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年只收一次，早報可能早出結果。</p>",
+    "more": "<p>2027 年 8 月入學申請期為 2026 年 10 月 1 日至 2027 年 1 月 31 日；申請費 109 新元；須交英語及 GRE、GMAT 或 GATE 成績。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.comp.nus.edu.sg/programmes/pg/mcs/application/\" target=\"_blank\" rel=\"noopener\">新加坡國立大學計算機學院：申請（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.comp.nus.edu.sg/programmes/pg/mcs/application/"
+    }
+   },
+   {
+    "group": "nus",
+    "tab": "nus",
+    "id": "u-sci",
+    "region": "新加坡國立大學",
+    "title": "國大理科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>NUS · QS 2027 第 10</i></span><span class=\"ap-v ok\">雅思 6.0</span></p><p class=\"ap-en\">Science coursework master’s</p><div class=\"ap-tags\"><span>托福 85</span><span>兩輪申請</span><span>8 月入學</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">按課程，未列統一均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 85</dd></dl></div><div class=\"ap-g\"><b>申請輪次</b><dl><dt>提早輪</dt><dd class=\"ap-yes\">前一年 5 月 16 日至 7 月 15 日</dd><dt>一般輪</dt><dd>10 月 1 日至 1 月 31 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大三下就能報提早輪，很多人不知道。</p>",
+    "more": "<p>理學院授課碩士：母語及大學授課語言並非全英語者，托福至少 85 或雅思總分至少 6。數學系公布 2027 年 8 月入學提早輪為 2026 年 5 月 16 日至 7 月 15 日。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.nus.edu.sg/nusbulletin/ay202627/programmes/faculty-of-science/graduate-education/coursework-programmes/curriculum-structure/\" target=\"_blank\" rel=\"noopener\">新加坡國立大學理學院：授課碩士（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nus.edu.sg/nusbulletin/ay202627/programmes/faculty-of-science/graduate-education/coursework-programmes/curriculum-structure/"
+    }
+   },
+   {
+    "group": "nus",
+    "tab": "nus",
+    "id": "u-ai",
+    "region": "新加坡國立大學",
+    "title": "國大AI",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>NUS · QS 2027 第 10</i></span><span class=\"ap-v tbd\">留位費高</span></p><p class=\"ap-en\">MSc AI for Science</p><div class=\"ap-tags\"><span>8 月入學</span><span>結果 3 月底前</span><span>家用版不收</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>一般輪</dt><dd>10 月 1 日至 1 月 31 日</dd><dt>出結果</dt><dd>3 月 31 日前</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>申請費</dt><dd class=\"ap-fee\">S$100</dd><dt>接受錄取</dt><dd class=\"ap-no\">S$5,450，不退</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>雅思要考實體場次，家用版托福、雅思不接受。</p>",
+    "more": "<p>一般輪申請 10 月 1 日至 1 月 31 日，3 月 31 日前公布；申請費 100 新元；接受錄取費 5,450 新元，不退。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.physics.nus.edu.sg/student/msc-ai-for-science-application\" target=\"_blank\" rel=\"noopener\">新加坡國立大學物理系：AI for Science 申請（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.physics.nus.edu.sg/student/msc-ai-for-science-application"
+    }
+   },
+   {
+    "group": "nus",
+    "tab": "nus",
+    "id": "u-mkt",
+    "region": "新加坡國立大學",
+    "title": "國大行銷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>NUS · QS 2027 第 10</i></span><span class=\"ap-v no\">不收代辦</span></p><p class=\"ap-en\">MSc Marketing Analytics and Insights</p><div class=\"ap-tags\"><span>9 月 1 日開放</span><span>8 月入學</span><span>自己報</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>代理</dt><dd class=\"ap-no\">學校不委託校外機構招生</dd><dt>獎助截止</dt><dd>第一輪 11 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這科要本人直接報商學院，我們可以幫忙看文書和選課。</p>",
+    "more": "<p>校方列明只接受網上直接申請，不委託外部機構招生；2027 年 8 月入學於 2026 年 9 月 1 日開放，第一輪 11 月 15 日截止。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://mscmarketing.nus.edu.sg/?p=603\" target=\"_blank\" rel=\"noopener\">新加坡國立大學商學院：申請流程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mscmarketing.nus.edu.sg/?p=603"
+    }
+   },
+   {
+    "group": "nus",
+    "tab": "nus",
+    "id": "u-arch",
+    "region": "新加坡國立大學",
+    "title": "國大建築",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>NUS · QS 2027 第 10</i></span><span class=\"ap-v ok\">2 月 28 日截</span></p><p class=\"ap-en\">Master of Architecture</p><div class=\"ap-tags\"><span>10 月 1 日開放</span><span>8 月入學</span><span>要作品集</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>申請</dt><dd class=\"ap-score\">2026-10-01 至 2027-02-28</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>比電腦、理科晚一個月截止。</p>",
+    "more": "<p>2027 年 8 月入學申請由 2026 年 10 月 1 日至 2027 年 2 月 28 日。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://cde.nus.edu.sg/arch/programmes/master-of-architecture-2yrs_non_nus/admission/\" target=\"_blank\" rel=\"noopener\">新加坡國立大學建築系：入學（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cde.nus.edu.sg/arch/programmes/master-of-architecture-2yrs_non_nus/admission/"
+    }
+   },
+   {
+    "group": "nus",
+    "tab": "nus",
+    "id": "u-ph",
+    "region": "新加坡國立大學",
+    "title": "國大公衛",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>NUS · QS 2027 第 10</i></span><span class=\"ap-v no\">本輪已截</span></p><p class=\"ap-en\">Health economics and outcomes research</p><div class=\"ap-tags\"><span>8 月 1 日開放</span><span>12 月 15 日截</span><span>看下一屆</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>本屆</dt><dd class=\"ap-no\">2026-08-01 至 2026-12-15</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公衛學院截得比別科早，明年 8 月就要開始準備。</p>",
+    "more": "<p>2027 年 8 月入學申請期為 2026 年 8 月 1 日至 12 月 15 日。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://sph.nus.edu.sg/education/mscheor/how-to-apply/\" target=\"_blank\" rel=\"noopener\">新加坡國立大學公衛學院：申請（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sph.nus.edu.sg/education/mscheor/how-to-apply/"
+    }
+   },
+   {
+    "group": "ntu",
+    "tab": "ntu",
+    "id": "t-mim",
+    "region": "南洋理工大學",
+    "title": "南大管理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>NTU · QS 2027 第 12</i></span><span class=\"ap-v ok\">不限本科</span></p><p class=\"ap-en\">Master in Management</p><div class=\"ap-tags\"><span>GMAT 可不交</span><span>不要工作經驗</span><span>分輪截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">S$70,850（含稅及留位費）</dd><dt>截止</dt><dd>1 月 31 日、3 月 31 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">良好學士，任何專業；未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 100</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文科、理科想轉商，這個最直接。</p>",
+    "more": "<p>任何專業學士可報；GMAT、GRE 及工作經驗均屬可選；托福至少 100 或雅思至少 6.5。全日制學費 70,850 新元（2027 學年）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ntu.edu.sg/business/admissions/graduate-studies/master-in-management/admissions\" target=\"_blank\" rel=\"noopener\">南洋理工大學商學院：管理碩士（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/business/admissions/graduate-studies/master-in-management/admissions"
+    }
+   },
+   {
+    "group": "ntu",
+    "tab": "ntu",
+    "id": "t-mkt",
+    "region": "南洋理工大學",
+    "title": "南大行銷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>NTU · QS 2027 第 12</i></span><span class=\"ap-v ok\">不限本科</span></p><p class=\"ap-en\">MSc Marketing Science</p><div class=\"ap-tags\"><span>GMAT 可不交</span><span>三輪截止</span><span>S$100 申請費</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">S$73,030</dd><dt>截止</dt><dd>1 月 31 日、3 月 31 日</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">良好學士，任何專業；未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">非英授本科要雅思或托福</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>數據型行銷，統計和程式作業要有心理準備。</p>",
+    "more": "<p>任何專業學士可報，GMAT 或 GRE 可選；第二輪 2027 年 1 月 31 日、第三輪 3 月 31 日截止；學費 73,030 新元。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-marketing-science/admissions/application-process\" target=\"_blank\" rel=\"noopener\">南洋理工大學商學院：行銷科學碩士（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-marketing-science/admissions/application-process"
+    }
+   },
+   {
+    "group": "ntu",
+    "tab": "ntu",
+    "id": "t-fe",
+    "region": "南洋理工大學",
+    "title": "南大金工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>NTU · QS 2027 第 12</i></span><span class=\"ap-v tbd\">要 GMAT</span></p><p class=\"ap-en\">MSc Financial Engineering</p><div class=\"ap-tags\"><span>數理背景</span><span>實體考試</span><span>雅思 6.5</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列均分線，看數理能力</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 100</dd><dt>加考</dt><dd>GMAT 或 GRE（指定本校生可免）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2024 年起的線上考試成績不收，要考實體場。</p>",
+    "more": "<p>托福至少 100 或雅思至少 6.5；只承認 2024 年 1 月 1 日起的實體 GMAT、GRE、托福和雅思成績。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://ntu.edu.sg/business/admissions/graduate-studies/msc-financial-engineering/admissions\" target=\"_blank\" rel=\"noopener\">南洋理工大學商學院：金融工程碩士（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ntu.edu.sg/business/admissions/graduate-studies/msc-financial-engineering/admissions"
+    }
+   },
+   {
+    "group": "ntu",
+    "tab": "ntu",
+    "id": "t-cy",
+    "region": "南洋理工大學",
+    "title": "南大網安",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>NTU · QS 2027 第 12</i></span><span class=\"ap-v ok\">雅思 6.5</span></p><p class=\"ap-en\">MSc Cybersecurity (Applied)</p><div class=\"ap-tags\"><span>電腦相關背景</span><span>英授證明可代</span><span>申請費 S$50</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">工程、電腦等相關本科；未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 100</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>1 月入學那輪已截止，下一輪開放時間看學校公布。</p>",
+    "more": "<p>托福至少 100 或雅思至少 6.5，或英語授課證明；申請費 50 新元。2027 年 1 月入學申請期已於 2026 年 9 月 14 日截止。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ntu.edu.sg/eee/eee-students/graduate/prospective-students/detail/master-of-science-in-cybersecurity-(applied-cybersecurity\" target=\"_blank\" rel=\"noopener\">南洋理工大學：應用網路安全碩士（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/eee/eee-students/graduate/prospective-students/detail/master-of-science-in-cybersecurity-(applied-cybersecurity"
+    }
+   },
+   {
+    "group": "ntu",
+    "tab": "ntu",
+    "id": "t-mat",
+    "region": "南洋理工大學",
+    "title": "南大材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>NTU · QS 2027 第 12</i></span><span class=\"ap-v ok\">雅思 6.0</span></p><p class=\"ap-en\">MSc Materials Science and Engineering</p><div class=\"ap-tags\"><span>不要 GRE</span><span>1 月 8 月入學</span><span>無雅思可面試</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">理工相關本科；未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.0；托福 85</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>門檻相對友善，沒有語言成績也可以先報，學校或會加面試。</p>",
+    "more": "<p>托福至少 85 或雅思至少 6.0；沒有成績仍可申請，但可能要面試或測試；授課碩士不要求 GRE；每年 1 月及 8 月入學。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ntu.edu.sg/mse/admissions/programmes/graduate-programmes/detail/master-of-science-in-materials-science-and-engineering\" target=\"_blank\" rel=\"noopener\">南洋理工大學材料學院（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/mse/admissions/programmes/graduate-programmes/detail/master-of-science-in-materials-science-and-engineering"
+    }
+   },
+   {
+    "group": "ntu",
+    "tab": "ntu",
+    "id": "t-ling",
+    "region": "南洋理工大學",
+    "title": "南大語言",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>NTU · QS 2027 第 12</i></span><span class=\"ap-v ok\">可以跨科</span></p><p class=\"ap-en\">MA Linguistics</p><div class=\"ap-tags\"><span>不要先修</span><span>1 月 8 月入學</span><span>線上考試不收</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">良好學士；未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">以簡章為準，線上考試成績不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒讀過語言學也可以報，文科轉方向適合。</p>",
+    "more": "<p>每年 1 月及 8 月入學；不要求先修語言學課程；線上考試成績不接受；申請費 50 新元。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ntu.edu.sg/soh/admissions/pgc/mling/admission\" target=\"_blank\" rel=\"noopener\">南洋理工大學人文學院：語言學碩士（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/soh/admissions/pgc/mling/admission"
+    }
+   },
+   {
+    "group": "ntu",
+    "tab": "ntu",
+    "id": "t-nie",
+    "region": "南洋理工大學",
+    "title": "南大教育",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>NTU · NIE</i></span><span class=\"ap-v ok\">1 月 15 日截</span></p><p class=\"ap-en\">NIE master’s by coursework</p><div class=\"ap-tags\"><span>第二輪進行中</span><span>國立教育學院</span><span>S$50–100</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>第一輪</dt><dd class=\"ap-no\">2026-11-11 至 11-30</dd><dt>第二輪</dt><dd class=\"ap-yes\">2026-12-01 至 2027-01-15</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>教育類不在南大主站報，是國立教育學院自己收。</p>",
+    "more": "<p>授課碩士第二輪為 2026 年 12 月 1 日至 2027 年 1 月 15 日；申請費 50 或 100 新元。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ntu.edu.sg/nie/admissions/graduate-education-admissions/graduate-programmes-application-exercise?utm_id=Aug2024\" target=\"_blank\" rel=\"noopener\">新加坡國立教育學院：申請時間（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/nie/admissions/graduate-education-admissions/graduate-programmes-application-exercise?utm_id=Aug2024"
+    }
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "l-y2",
+    "region": "新加坡",
+    "title": "大二先做",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡 <i>Year 2</i></span><span class=\"ap-v ok\">先顧均分</span></p><p class=\"ap-en\">What to do now</p><div class=\"ap-tags\"><span>均分</span><span>先修課</span><span>找方向</span></div><div class=\"ap-g\"><b>先做</b><dl><dt>成績</dt><dd class=\"ap-score\">兩校多寫「良好學士」，均分是第一關</dd><dt>課程</dt><dd>補目標科系的先修課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大二不用急著考雅思，成績和選課比較重要。</p>"
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "l-y3",
+    "region": "新加坡",
+    "title": "大三準備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡 <i>Year 3</i></span><span class=\"ap-v ok\">考英文</span></p><p class=\"ap-en\">Tests and internship</p><div class=\"ap-tags\"><span>雅思托福</span><span>實習或專題</span><span>理科看提早輪</span></div><div class=\"ap-g\"><b>安排</b><dl><dt>大三上</dt><dd>考雅思或托福，留意兩年有效</dd><dt>大三下</dt><dd class=\"ap-yes\">國大理科提早輪 5 月 16 日開放</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>提早輪在大三升大四的暑假前，成績單要先備好。</p>",
+    "more": "<p>2027 年 8 月入學提早輪為 2026 年 5 月 16 日至 7 月 15 日；之後各屆以校方公布為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.math.nus.edu.sg/?p=14694\" target=\"_blank\" rel=\"noopener\">新加坡國立大學數學系：申請時間（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.math.nus.edu.sg/?p=14694"
+    }
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "l-y4",
+    "region": "新加坡",
+    "title": "大四遞件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡 <i>Year 4</i></span><span class=\"ap-v ok\">10 月開報</span></p><p class=\"ap-en\">Applications</p><div class=\"ap-tags\"><span>10 月至 1 月</span><span>推薦信</span><span>面試</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>9 月至 10 月</dt><dd>多數系所開放</dd><dt>1 月 31 日</dt><dd class=\"ap-score\">國大多科、南大第二輪截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>8 月入學的，大四上學期就要送完。</p>"
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "l-vis",
+    "region": "新加坡",
+    "title": "訪校準備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡 <i>Campus visit</i></span><span class=\"ap-v ok\">先寫信約</span></p><p class=\"ap-en\">Before you fly</p><div class=\"ap-tags\"><span>約系所辦公室</span><span>看課表</span><span>帶成績單</span></div><div class=\"ap-g\"><b>可以問</b><dl><dt>系所</dt><dd>先修課夠不夠、去年錄取背景</dd><dt>學生</dt><dd>作業量和找工作情況</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>直接走進系辦多半沒人有空，出發前一兩週先寫信。</p>"
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "s-ltvp",
+    "region": "新加坡",
+    "title": "畢業找工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡 <i>Long-Term Visit Pass</i></span><span class=\"ap-v tbd\">不能打工</span></p><p class=\"ap-en\">Job search stay</p><div class=\"ap-tags\"><span>要自己申請</span><span>不能工作</span><span>拿到工作再換</span></div><div class=\"ap-g\"><b>要知道</b><dl><dt>長期探訪證</dt><dd class=\"ap-no\">可留下找工作，但不能上班</dd><dt>申請</dt><dd>畢業後向移民局申請，不會自動發</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最好畢業前就開始投履歷。</p>",
+    "more": "<p>學生准證只在就讀期間有效；持長期探訪證不得工作，須由雇主申請合適的工作准證。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://careerservices.smu.edu.sg/postgraduate/working-singapore-after-graduation\" target=\"_blank\" rel=\"noopener\">新加坡管理大學就業處（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://careerservices.smu.edu.sg/postgraduate/working-singapore-after-graduation"
+    }
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "s-ep",
+    "region": "新加坡",
+    "title": "工作准證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡 <i>Employment Pass</i></span><span class=\"ap-v no\">S$6,000 起</span></p><p class=\"ap-en\">From 1 January 2027</p><div class=\"ap-tags\"><span>雇主申請</span><span>金融業更高</span><span>年紀大要更高</span></div><div class=\"ap-g\"><b>最低月薪</b><dl><dt>一般行業</dt><dd class=\"ap-no\">S$6,000（2027 年 1 月起新申請）</dd><dt>原標準</dt><dd>S$5,600</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>應屆畢業生薪水要到這條線，選科時就要想好出路。</p>",
+    "more": "<p>就業准證最低月薪由 5,600 新元升至 6,000 新元，適用於 2027 年 1 月 1 日起的新申請，續期由 2028 年 1 月 1 日起適用。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.mom.gov.sg/newsroom/press-releases/2026/0303-partnering-businesses-and-workers-to-thrive-in-a-changed-world\" target=\"_blank\" rel=\"noopener\">新加坡人力部（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mom.gov.sg/newsroom/press-releases/2026/0303-partnering-businesses-and-workers-to-thrive-in-a-changed-world"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-free",
+    "region": "OTC 服務",
+    "title": "背景評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What we check</p><div class=\"ap-tags\"><span>學校科系</span><span>均分</span><span>想讀方向</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>成績</dt><dd>歷年成績單</dd><dt>語言</dt><dd>有考過就附上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看均分和先修課，再列適合的科系。</p>",
+    "more": "<p>免費看背景和選科方向。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-doc",
+    "region": "OTC 服務",
+    "title": "申請代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 服務 <i>Application service</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Documents and submission</p><div class=\"ap-tags\"><span>選校文書</span><span>網上遞交</span><span>面試準備</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>申請</dt><dd class=\"ap-yes\">選校、文書、遞交</dd><dt>例外</dt><dd class=\"ap-tbd\">學校不收代理的課程由本人遞交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾錄取。</p>",
+    "more": "<p>先免費評估，再按範圍書面報價，確認後才開始。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>名單為精選科系，並非兩校全部課程。申請期、學費和要求以學校當年公布為準。核對：2026-12-24。</p>"
+ }
+}

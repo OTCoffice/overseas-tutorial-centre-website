@@ -187,7 +187,7 @@ require('./scripts/render-summer-research.cjs');
 require('./scripts/render-operations-research-phd.cjs');
 require('./scripts/render-taiwan-entry-permit.cjs');
 require('./scripts/render-korea-work-visa.cjs');
-['canada-doctor', 'japan-korea-working-holiday', 'tu-dresden'].forEach(require('./scripts/render-rule-page.cjs'));
+['canada-doctor', 'japan-korea-working-holiday', 'tu-dresden', 'acupuncture-abroad', 'singapore-masters'].forEach(require('./scripts/render-rule-page.cjs'));
 require('./scripts/render-korea-offer-comparison.cjs');
 require('./scripts/render-korea-business-transfer.cjs');
 require('./scripts/render-visiting-fellowships.cjs');

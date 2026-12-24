@@ -14,7 +14,7 @@
   "socialTitleZh": "英港碩士",
   "directory": {
     "title": "課程比較",
-    "subtitle": "英國及香港各 12 個精選課程；非完整名單。各校最新費用與入學要求以來源為準。",
+    "subtitle": "英國 14 個、香港 14 個精選課程；非完整名單。各校最新費用與入學要求以來源為準。",
     "tabs": [
       {
         "id": "uk",
@@ -64,6 +64,11 @@
       {
         "id": "hk-電腦",
         "label": "香港 · 電腦",
+        "tab": "hk"
+      },
+      {
+        "id": "hk-語言",
+        "label": "香港 · 語言",
         "tab": "hk"
       }
     ],
@@ -237,6 +242,34 @@
         "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/university-manchester\">QS 2027 綜合排名</a></p>"
       },
       {
+        "id": "compare-cyber-ed",
+        "tab": "uk",
+        "group": "uk-電腦",
+        "region": "網安",
+        "badge": "QS 2027 35",
+        "title": "愛丁堡大學 University of Edinburgh",
+        "desc": "<p><b>Cyber Security, Privacy and Trust MSc</b></p><p><strong>學費以官網為準</strong> · 2027 入學</p><p>二等一；要會寫程式、修過足量數學；雅思 7.0（三項 6.5，一項可 6.0）。密碼學、區塊鏈等選課空間大</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/971-cyber-security-privacy-and-trust"
+        },
+        "more": "<p>中文摘要 · 2026-12-24。2027 年入學：首輪 3 月 31 日前申請，次輪 5 月 31 日前。國家網路安全中心認證要按指定組合修滿 100 學分，選課前先對清單。</p>"
+      },
+      {
+        "id": "compare-cyber-kcl",
+        "tab": "uk",
+        "group": "uk-電腦",
+        "region": "網安",
+        "badge": "QS 2027 37",
+        "title": "倫敦國王學院 King's College London",
+        "desc": "<p><b>Cyber Security MSc</b></p><p><strong>£42,900</strong> · 2027/28</p><p>高二等一（65%），電腦或定量相關本科優先；英語 Band B。課程本身有國家網路安全中心認證，在倫敦市中心上課</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/cyber-security-msc/fees"
+        },
+        "more": "<p>中文摘要 · 2026-12-24。2027/28 國際生全日制學費 £42,900；課程頁列明獲國家網路安全中心（NCSC）認證，最後完成一個大型專題。</p>"
+      },
+      {
         "id": "compare-13",
         "tab": "hk",
         "group": "hk-傳媒",
@@ -403,6 +436,34 @@
           "href": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-ai-and-digital-media"
         },
         "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-ai-and-digital-media\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/hong-kong-baptist-university\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-lang-cityu",
+        "tab": "hk",
+        "group": "hk-語言",
+        "region": "語言",
+        "badge": "QS 2027 =52",
+        "title": "香港城市大學 City University of Hong Kong",
+        "desc": "<p><b>MA Language Studies</b>（語言研究）</p><p><strong>2027 年 2 月 28 日截止</strong> · 學費以官網為準</p><p>雅思 6.0 或六級 450；或要筆試、面試。可選翻譯口譯等方向</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-liberal-arts-and-social-sciences/department-of-linguistics-and-translation/p30"
+        },
+        "more": "<p>中文摘要 · 2026-12-24。2027 年入學 2026 年 9 月 15 日開放、2027 年 2 月 28 日截止；雅思總分 6.0、大學英語六級 450 或同等成績。</p>"
+      },
+      {
+        "id": "compare-lang-hkbu",
+        "tab": "hk",
+        "group": "hk-語言",
+        "region": "語言",
+        "badge": "QS 2027 第 216",
+        "title": "香港浸會大學 Hong Kong Baptist University",
+        "desc": "<p><b>MA in Language Studies</b>（語言研究）</p><p><strong>HK$191,700</strong> · 2027/28 非本地生</p><p>學士；雅思 6.0 或六級 500，兩年內有效。五門核心加四門選修，也可申請寫論文</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://mals.hkbu.edu.hk/upload/page/22/download/6a96a239d3af1.pdf"
+        },
+        "more": "<p>中文摘要 · 2026-12-24。2027/28 學費：本地 HK$172,800，非本地 HK$191,700。語言成績須在錄取信發出日前兩年內；不接受家用版托福及雅思指示測試。資料未提及實習安排。</p>"
       }
     ],
     "footer": "<h3>畢業去向與預算</h3><p>想在華語媒體、香港及大灣區工作，可以先比較香港課程語言、招聘市場與當地實習機會；想進入英語職場或國際媒體，可比較英國課程的作品、行業項目與招聘要求。兩地全日制授課碩士常見一年；求職都不保證。上表英國精選學費 £32,000 至 £44,400，香港有按課程及按學分的不同口徑，須另留生活費。</p><p>英國 Graduate Route：符合資格者於 2026-12-31 或之前申請為兩年；2027-01-01 起申請為 18 個月（博士三年）。<a href=\"https://www.gov.uk/graduate-visa\">英國政府</a>。香港 IANG：符合資格的非本地應屆畢業生，在畢業六個月內申請通常毋須已取得聘用，初次一般可獲 24 個月。<a href=\"https://www.immd.gov.hk/eng/services/visas/IANG.html\">香港入境處</a>。申請資格、語言要求及就業形勢以當時規則為準。</p><h3>OTC 服務</h3><p>英國除 G5 外符合合作免費代辦渠道的課程免代辦費；港校服務按院校及課程逐案確認。校方若不接受代理，學生須自行申請，OTC 僅提供獨立選校及材料指導。<a href=\"/zh/services/hong-kong-taught-masters/\">港碩申請</a></p>"
