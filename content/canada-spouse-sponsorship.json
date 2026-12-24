@@ -1,0 +1,389 @@
+{
+ "route": "/zh/services/canada-spouse-sponsorship/",
+ "path": "/zh/services/canada-spouse-sponsorship/",
+ "file": "zh/services/canada-spouse-sponsorship/index.html",
+ "slug": "canada-spouse-sponsorship",
+ "name": "加拿大團聚",
+ "parent": "/zh/immigration-alliance/canada/",
+ "parentName": "加拿大移民",
+ "eyebrow": "移民簽證",
+ "h2": "配偶擔保、子女國籍｜資格、費用、時間",
+ "heroSub": "太太或先生是加拿大人，一家人怎樣過去：先看配偶擔保，再查孩子是不是已經有國籍。",
+ "waText": "你好，我想了解加拿大配偶擔保。\n配偶的加拿大身份（出生／入籍／血統）：\n目前住在哪裡：\n子女出生年份和地點：\n打算何時過去：",
+ "titleZh": "加拿大配偶擔保｜公民在香港擔保配偶、子女國籍、費用與處理時間｜海外督導 OTC",
+ "summaryZh": "加拿大公民住在海外怎樣擔保配偶：資格、入息、三年擔保責任、CA$1,345 政府費用、處理時間、子女血統國籍（C-3 法案）、回流計劃和到埗後的工作與入學安排。",
+ "shareImageZh": "/assets/social/canada-spouse-sponsorship-share-20261224.png",
+ "socialImageVersion": "v=20261224-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "加拿大團聚",
+ "checked": "2026-12-24",
+ "directory": {
+  "title": "資格對照",
+  "subtitle": "每張卡附官方或標明第三方來源。",
+  "searchPlaceholder": "配偶、子女國籍、費用",
+  "tipLabel": "先講結論",
+  "tip": "配偶是加拿大公民，一般不用先走技術移民；孩子可能已有國籍，先查清楚再遞表。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "who",
+    "label": "誰能擔保"
+   },
+   {
+    "id": "kids",
+    "label": "子女身份"
+   },
+   {
+    "id": "fee",
+    "label": "費用時間"
+   },
+   {
+    "id": "how",
+    "label": "申請步驟"
+   },
+   {
+    "id": "move",
+    "label": "到埗安排"
+   },
+   {
+    "id": "other",
+    "label": "其他路線"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "who",
+    "label": "誰能擔保",
+    "desc": "擔保人資格、入息和限制",
+    "heroNote": "公民在海外可以",
+    "anchor": "sec-who"
+   },
+   {
+    "id": "kids",
+    "label": "子女身份",
+    "desc": "先查國籍再決定要不要申請",
+    "heroNote": "可能已是公民",
+    "anchor": "sec-kids"
+   },
+   {
+    "id": "fee",
+    "label": "費用時間",
+    "desc": "政府費、處理時間和三年承諾",
+    "heroNote": "約 CA$1,345",
+    "anchor": "sec-fee"
+   },
+   {
+    "id": "how",
+    "label": "申請步驟",
+    "desc": "表格、關係證明、回流計劃",
+    "heroNote": "兩份一起交",
+    "anchor": "sec-how"
+   },
+   {
+    "id": "move",
+    "label": "到埗安排",
+    "desc": "工作、預算和子女入學",
+    "heroNote": "先問工作",
+    "anchor": "sec-move"
+   },
+   {
+    "id": "other",
+    "label": "其他路線",
+    "desc": "快速通道和省提名",
+    "heroNote": "作後備",
+    "anchor": "sec-other"
+   },
+   {
+    "id": "svc",
+    "label": "相關服務",
+    "desc": "評估與材料",
+    "heroNote": "免費評估",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "s-spouse",
+    "region": "擔保",
+    "title": "配偶擔保",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">加籍配偶擔保 <i>Spouse sponsorship</i></span><span class=\"ap-v ok\">可以申請</span></p><p class=\"ap-en\">For a Canadian’s spouse</p><div class=\"ap-tags\"><span>配偶是公民</span><span>不用抽籤</span><span>直接拿永居</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>擔保人</dt><dd class=\"ap-yes\">滿 18 歲的加拿大公民或永久居民</dd><dt>結果</dt><dd class=\"ap-yes\">被擔保人成為永久居民</dd><dt>分數</dt><dd>不用計分、不等邀請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>太太或先生已有加拿大國籍，先看這條，不用先擠快速通道。</p>",
+    "more": "<p>擔保人與被擔保人的兩份申請一起在永久居民網上系統遞交。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：配偶擔保資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "s-abroad",
+    "region": "擔保",
+    "title": "人在香港",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公民住在海外 <i>Sponsor living abroad</i></span><span class=\"ap-v ok\">公民可以</span></p><p class=\"ap-en\">Citizen abroad can sponsor</p><div class=\"ap-tags\"><span>限加拿大公民</span><span>要證明會回去</span><span>永居不可</span></div><div class=\"ap-g\"><b>分別</b><dl><dt>加拿大公民</dt><dd class=\"ap-yes\">住海外也可擔保，要說明配偶獲批後會回加拿大住</dd><dt>永久居民</dt><dd class=\"ap-no\">人在海外不能擔保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>回流計劃要寫得具體：住哪裡、找工作到哪一步、子女讀書怎樣安排。</p>",
+    "more": "<p>加拿大公民住在境外仍可擔保配偶，但須證明配偶成為永久居民時會在加拿大居住。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：配偶擔保資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "s-money",
+    "region": "擔保",
+    "title": "收入要求",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入息要求 <i>Income test</i></span><span class=\"ap-v ok\">多數沒有</span></p><p class=\"ap-en\">Usually none</p><div class=\"ap-tags\"><span>配偶案不設入息線</span><span>可以沒工作</span><span>不能領救濟</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>一般配偶案</dt><dd class=\"ap-yes\">沒有最低收入要求</dd><dt>例外</dt><dd class=\"ap-tbd\">被擔保的子女自己也有子女時要計</dd><dt>領社會救濟</dt><dd class=\"ap-no\">殘障以外的原因領取，不能擔保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不用先存到某個數才申請，但到埗後半年到一年的生活費要自己預好。</p>",
+    "more": "<p>多數配偶或伴侶擔保不設最低收入；擔保人破產未解除（魁省除外）或因殘障以外原因領社會救濟，不能擔保。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：配偶擔保資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "s-bar",
+    "region": "擔保",
+    "title": "不能擔保",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">擔保限制 <i>Who cannot sponsor</i></span><span class=\"ap-v no\">先排除</span></p><p class=\"ap-en\">Sponsorship bars</p><div class=\"ap-tags\"><span>三年內擔保過</span><span>破產未解除</span><span>正領救濟</span></div><div class=\"ap-g\"><b>常見情形</b><dl><dt>之前擔保過配偶</dt><dd class=\"ap-no\">對方拿永居未滿三年</dd><dt>破產</dt><dd class=\"ap-no\">未解除</dd><dt>社會救濟</dt><dd class=\"ap-no\">殘障以外原因領取</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有其中一項，先不要遞，交了也會被退。</p>",
+    "more": "<p>另有犯罪紀錄、拖欠擔保還款等限制，詳見官方頁。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：配偶擔保資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html"
+    }
+   },
+   {
+    "group": "kids",
+    "tab": "kids",
+    "id": "k-cit",
+    "region": "子女",
+    "title": "子女國籍",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">爸媽一方是公民 <i>Child of a citizen</i></span><span class=\"ap-v ok\">先查國籍</span></p><p class=\"ap-en\">Citizenship by descent</p><div class=\"ap-tags\"><span>孩子可能已是公民</span><span>不必申請移民</span><span>要辦公民紙</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>加籍家長在加拿大出生或入籍</dt><dd class=\"ap-yes\">在海外出生的子女屬第一代，一般已是公民</dd><dt>要辦</dt><dd class=\"ap-fee\">公民證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>孩子如果已是公民，就不用放進移民申請，先辦公民紙和護照。</p>",
+    "more": "<p>第一代：在加拿大境外出生，父母一方是在加拿大出生或入籍的公民，即屬血統公民。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/proof-citizenship/application-first-generation.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：2025 年國籍規定變更（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/proof-citizenship/application-first-generation.html"
+    }
+   },
+   {
+    "group": "kids",
+    "tab": "kids",
+    "id": "k-second",
+    "region": "子女",
+    "title": "海外出生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">家長也在海外出生 <i>Second generation abroad</i></span><span class=\"ap-v tbd\">看居住日</span></p><p class=\"ap-en\">1,095 days</p><div class=\"ap-tags\"><span>2025 年底改例</span><span>前後規定不同</span><span>要計日數</span></div><div class=\"ap-g\"><b>分界</b><dl><dt>2025 年 12 月 15 日前出生</dt><dd class=\"ap-yes\">不少人可按新例取得國籍</dd><dt>當日或之後出生</dt><dd class=\"ap-tbd\">家長要在孩子出生前於加拿大住滿 1,095 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>太太如果也是在海外出生的加拿大人，要拿出生地和居住紀錄逐個孩子對。</p>",
+    "more": "<p>C-3 法案於 2025 年 12 月 15 日生效，放寬原本只限第一代的血統國籍規定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/proof-citizenship/application-first-generation.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：2025 年國籍規定變更（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/proof-citizenship/application-first-generation.html"
+    }
+   },
+   {
+    "group": "kids",
+    "tab": "kids",
+    "id": "k-dep",
+    "region": "子女",
+    "title": "隨行子女",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不是公民的子女 <i>Dependent child</i></span><span class=\"ap-v ok\">一起申請</span></p><p class=\"ap-en\">Include every child</p><div class=\"ap-tags\"><span>每個都要申報</span><span>不隨行也要寫</span><span>擔保十年起</span></div><div class=\"ap-g\"><b>擔保期</b><dl><dt>未滿 22 歲</dt><dd>十年，或到 25 歲，先到為準</dd><dt>滿 22 歲</dt><dd>三年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>漏報子女，日後可能不能再擔保，表格上一個都不要漏。</p>",
+    "more": "<p>擔保期由被擔保人成為永久居民當日起計；魁省規定不同。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/undertaking.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：擔保人責任（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/undertaking.html"
+    }
+   },
+   {
+    "group": "fee",
+    "tab": "fee",
+    "id": "f-gov",
+    "region": "費用",
+    "title": "政府費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">境外配偶 <i>Government fees</i></span><span class=\"ap-v tbd\">約 CA$1,345</span></p><p class=\"ap-en\">From 30 April 2026</p><div class=\"ap-tags\"><span>擔保 90</span><span>審理 570</span><span>永居權 600</span></div><div class=\"ap-g\"><b>逐項</b><dl><dt>擔保費</dt><dd class=\"ap-fee\">CA$90</dd><dt>審理費</dt><dd class=\"ap-fee\">CA$570</dd><dt>永久居留權費</dt><dd class=\"ap-fee\">CA$600</dd><dt>指模相片</dt><dd class=\"ap-fee\">CA$85</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>連翻譯、體檢和無犯罪紀錄，另外要預一筆。</p>",
+    "more": "<p>第三方整理，2026 年 4 月 30 日起的收費；遞交當日以移民局費用表為準。子女審理費另計。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://ca.visaenvoy.com/outland-spousal-sponsorship/\" target=\"_blank\" rel=\"noopener\">第三方：境外配偶擔保費用整理（英文，2026 年 11 月）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://ca.visaenvoy.com/outland-spousal-sponsorship/"
+    }
+   },
+   {
+    "group": "fee",
+    "tab": "fee",
+    "id": "f-time",
+    "region": "費用",
+    "title": "等多久",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">處理時間 <i>Processing time</i></span><span class=\"ap-v tbd\">約一年多</span></p><p class=\"ap-en\">Outside Canada class</p><div class=\"ap-tags\"><span>境外約 12–17 個月</span><span>魁省更久</span><span>每月會變</span></div><div class=\"ap-g\"><b>第三方數字</b><dl><dt>境外申請</dt><dd class=\"ap-fee\">約 12.6 至 17 個月</dd><dt>境內申請</dt><dd>約 27 個月</dd><dt>魁省</dt><dd class=\"ap-tbd\">另有名額，更久</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想明年暑假前帶孩子過去的，時間已經很緊，先計好上學的安排。</p>",
+    "more": "<p>不同網站、不同月份的數字差很遠；遞交前在移民局網上查當日的處理時間。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://moving2canada.com/immigration/family-sponsorship/spousal-sponsorship-processing-times/\" target=\"_blank\" rel=\"noopener\">第三方：配偶擔保處理時間（英文，2026 年 8 月）</a></li></ul>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://moving2canada.com/immigration/family-sponsorship/spousal-sponsorship-processing-times/"
+    }
+   },
+   {
+    "group": "fee",
+    "tab": "fee",
+    "id": "f-duty",
+    "region": "費用",
+    "title": "擔保責任",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三年承諾 <i>Undertaking</i></span><span class=\"ap-v tbd\">三年</span></p><p class=\"ap-en\">Undertaking period</p><div class=\"ap-tags\"><span>由永居日起計</span><span>離婚也有效</span><span>救濟要還</span></div><div class=\"ap-g\"><b>責任</b><dl><dt>配偶</dt><dd class=\"ap-fee\">三年</dd><dt>期間領社會救濟</dt><dd class=\"ap-no\">擔保人要還給政府</dd><dt>分開或入籍</dt><dd class=\"ap-tbd\">承諾仍然有效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這份承諾不能中途取消，簽之前兩個人都要看清楚。</p>",
+    "more": "<p>擔保期由被擔保人成為永久居民當日開始。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/undertaking.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：擔保人責任（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/undertaking.html"
+    }
+   },
+   {
+    "group": "how",
+    "tab": "how",
+    "id": "h-step",
+    "region": "流程",
+    "title": "遞交步驟",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">網上遞交 <i>How to apply</i></span><span class=\"ap-v ok\">兩份一起交</span></p><p class=\"ap-en\">PR Portal</p><div class=\"ap-tags\"><span>網上系統</span><span>先交費</span><span>缺件會退</span></div><div class=\"ap-g\"><b>順序</b><dl><dt>一</dt><dd>備好擔保和永居兩套表格</dd><dt>二</dt><dd>網上付費，附收據</dd><dt>三</dt><dd>遞交，等指模、體檢通知</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>缺一張表整份退回，等於重新排隊。</p>",
+    "more": "<p>每人一張相片，正反面都要上傳；所需文件以官方清單為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/apply.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：申請步驟（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/apply.html"
+    }
+   },
+   {
+    "group": "how",
+    "tab": "how",
+    "id": "h-proof",
+    "region": "流程",
+    "title": "關係證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">真實關係 <i>Proof of relationship</i></span><span class=\"ap-v ok\">照時間排</span></p><p class=\"ap-en\">Genuine relationship</p><div class=\"ap-tags\"><span>結婚證書</span><span>同住紀錄</span><span>孩子出生紙</span></div><div class=\"ap-g\"><b>常用材料</b><dl><dt>法律文件</dt><dd>結婚證書、子女出生證明</dd><dt>生活</dt><dd>按揭或租約、聯名戶口、水電單</dd><dt>來往</dt><dd>相片、旅行紀錄，按年份排</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有兩個孩子、一起供樓的夫婦，材料通常不缺，重點是排清楚。</p>",
+    "more": "<p>材料種類為一般準備建議，以移民局文件清單為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/apply.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：申請步驟（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/apply.html"
+    }
+   },
+   {
+    "group": "how",
+    "tab": "how",
+    "id": "h-return",
+    "region": "流程",
+    "title": "回流計劃",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">證明會回加拿大 <i>Plan to live in Canada</i></span><span class=\"ap-v tbd\">最易漏</span></p><p class=\"ap-en\">For citizens abroad</p><div class=\"ap-tags\"><span>住處</span><span>工作</span><span>學校</span></div><div class=\"ap-g\"><b>可以寫</b><dl><dt>住處</dt><dd>打算住哪個城市、租金預算、親友地址</dd><dt>工作</dt><dd>投職位、面試、履歷紀錄</dd><dt>香港那邊</dt><dd>物業、工作怎樣收尾</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公民人在海外最常被問的就是這一點，不要只寫一句「會回去」。</p>",
+    "more": "<p>官方只要求證明會在加拿大居住，未列指定文件；左列為準備方向。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：配偶擔保資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html"
+    }
+   },
+   {
+    "group": "move",
+    "tab": "move",
+    "id": "m-job",
+    "region": "到埗",
+    "title": "先問工作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">工程師找工 <i>Engineer job search</i></span><span class=\"ap-v tbd\">先投再走</span></p><p class=\"ap-en\">Before you move</p><div class=\"ap-tags\"><span>先改履歷</span><span>看省份</span><span>不靠牌也有職位</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>現在</dt><dd>用加拿大格式履歷試投，看回覆率</dd><dt>執業</dt><dd class=\"ap-tbd\">用工程師職銜簽字要省工程師公會牌照</dd><dt>未有牌</dt><dd class=\"ap-yes\">可先做工程支援、專案、技術職位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>經濟差的時候，有沒有面試比「現在是不是好時機」更能說明問題。</p>"
+   },
+   {
+    "group": "move",
+    "tab": "move",
+    "id": "m-budget",
+    "region": "到埗",
+    "title": "家用預算",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">港幣兩百萬 <i>HK$2 million</i></span><span class=\"ap-v tbd\">先計半年</span></p><p class=\"ap-en\">Household budget</p><div class=\"ap-tags\"><span>一家四口</span><span>未有收入</span><span>不要一次過買樓</span></div><div class=\"ap-g\"><b>先列清</b><dl><dt>頭半年</dt><dd>租金、按金、車、保險、托兒</dd><dt>留底</dt><dd class=\"ap-fee\">至少半年沒有收入的錢</dd><dt>蝕讓物業</dt><dd class=\"ap-tbd\">先問清按揭和印花稅</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>配偶擔保不看存款，但錢夠撐多久，決定可以慢慢找工還是要急著接。</p>",
+    "more": "<p>沒有官方的存款門檻；預算項目為規劃建議，不是財務意見。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：配偶擔保資格（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html"
+    }
+   },
+   {
+    "group": "move",
+    "tab": "move",
+    "id": "m-school",
+    "region": "到埗",
+    "title": "子女入學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四歲和兩歲 <i>Kids and school</i></span><span class=\"ap-v ok\">按省份</span></p><p class=\"ap-en\">Kindergarten and childcare</p><div class=\"ap-tags\"><span>四歲可讀幼園</span><span>兩歲排托兒</span><span>按住址分校</span></div><div class=\"ap-g\"><b>先查</b><dl><dt>四歲</dt><dd>安省有兩年全日幼兒園，其他省不同</dd><dt>兩歲</dt><dd class=\"ap-tbd\">托兒位要早登記</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先定城市再找學校，公校多數跟住址走。</p>",
+    "more": "<p>入學年齡以各省教育局為準。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-school-application/"
+    }
+   },
+   {
+    "group": "other",
+    "tab": "other",
+    "id": "o-ee",
+    "region": "其他",
+    "title": "快速通道",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自己計分 <i>Express Entry</i></span><span class=\"ap-v tbd\">可作後備</span></p><p class=\"ap-en\">Own application</p><div class=\"ap-tags\"><span>工程師經驗</span><span>英文法文</span><span>年齡</span></div><div class=\"ap-g\"><b>比較</b><dl><dt>配偶擔保</dt><dd>不計分、時間較長</dd><dt>快速通道</dt><dd class=\"ap-tbd\">有分數和邀請，未必抽中</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩條路不同時間表，分數夠的話可以一起比較。</p>",
+    "more": "<p>可看快速通道專頁的分數和材料。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-express-entry/"
+    }
+   },
+   {
+    "group": "other",
+    "tab": "other",
+    "id": "o-pnp",
+    "region": "其他",
+    "title": "省提名",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看職業 <i>Provincial nominee</i></span><span class=\"ap-v tbd\">看省份</span></p><p class=\"ap-en\">PNP</p><div class=\"ap-tags\"><span>工程職缺</span><span>雇主支持</span><span>各省不同</span></div><div class=\"ap-g\"><b>適合</b><dl><dt>沒有加籍配偶</dt><dd>才需要優先看這條</dd><dt>已有工作</dt><dd class=\"ap-yes\">看該省名單</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>配偶是公民的，一般不用先走省提名。</p>",
+    "more": "<p>各省名額和條件經常變。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/canada-pnp/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-free",
+    "region": "OTC 服務",
+    "title": "背景評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What we check</p><div class=\"ap-tags\"><span>配偶國籍來源</span><span>子女出生地</span><span>回流時間</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>配偶</dt><dd>在加拿大出生、入籍或血統公民</dd><dt>子女</dt><dd>出生日期和地點</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先分清孩子要不要申請，再計整家人的時間。</p>",
+    "more": "<p>初步評估免費；結果由加拿大移民局決定。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-doc",
+    "region": "OTC 服務",
+    "title": "委託項目",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料準備 <i>Document service</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Preparation only</p><div class=\"ap-tags\"><span>文件清單</span><span>關係時間表</span><span>翻譯整理</span></div><div class=\"ap-g\"><b>分工</b><dl><dt>我們</dt><dd class=\"ap-yes\">前期準備、表格整理、選城市和學校</dd><dt>正式申請</dt><dd>由持牌律師或顧問辦理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾批出和時間。</p>",
+    "more": "<p>確認範圍後書面報價，同意才開始。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>批核、費用和處理時間以加拿大移民局最新公布為準。OTC 負責前期準備，正式申請由持牌律師或顧問辦理。核對：2026-12-24。</p>"
+ }
+}
