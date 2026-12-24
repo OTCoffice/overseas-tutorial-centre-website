@@ -9,7 +9,7 @@ module.exports = [
    facts:[['學費','國立約 ₩330–660 萬／年（第三方）；私立較高，各校自定'],['學制','建築專業學位是五年制本科，或兩年以上研究生課程'],['認證','考建築師要讀 KAAB 認證課程，報名前查有效期']], hl:'同一所學校常有「建築學」和「建築工程」兩個系，想做設計要報前者。', src:[['國民大學 KAAB 說明','https://archi.kookmin.ac.kr/construct/kaab']] },
  { slug:'taiwan', zh:'台灣', en:'Taiwan', area:'as', range:'約 NT$45,000–62,000／學期', len:'本科 4–5 年；碩士 2 年起', lang:'中文', req:'按身份走僑港澳生、外國生等不同管道', fee:'僑港澳生比照本地；外國生約兩倍',
    facts:[['學費','約 NT$45,000–62,000／學期；外國生約為本地生兩倍'],['語言','中文授課，不用另學外語'],['管道','僑生、港澳生、外國生分開報名，名額和截止日不同']], hl:'先確定身份走哪個管道，再選校。', src:[] },
- { slug:'hong-kong', zh:'香港', en:'Hong Kong', area:'as', range:'HK$125,000 起／年', len:'設計類 2 年；管理類 1 年', lang:'英語', req:'見各卡', fee:T,
+ { slug:'hong-kong', zh:'香港', en:'Hong Kong', area:'as', range:'碩士約 HK$125,000–230,000／年', len:'設計類 2 年；管理類 1 年', lang:'英語', req:'見各卡', fee:T,
    facts:[['設計類','港大、中大、城大、珠海學院的建築學碩士，兩年'],['管理類','地產、項目管理、規劃，多為一年，材料清單沒有列作品集'],['認證','港大、中大建築學碩士在 RIBA 第二階段名單']], hl:'想註冊建築師選設計類；想轉行選管理類。', src:[R] },
  { slug:'malaysia', zh:'馬來西亞', en:'Malaysia', area:'as', range:'英語授課，學費較低', len:'本科 3 年；碩士 2 年', lang:'英語為主', req:'碩士要建築本科＋實習；本科看高中成績', fee:T,
    facts:[['學制','三年本科（一級）＋兩年碩士（二級）'],['認證','馬來西亞建築師委員會 LAM 名單 21 個院校及校區'],['RIBA','馬來亞大學、泰萊大學兼有 RIBA 認證']], hl:'預算有限又想用英語讀建築，馬來西亞值得先看。', src:[['LAM 認可建築課程','https://lam.gov.my/node/564'],R] },
@@ -41,10 +41,10 @@ module.exports = [
    facts:[['葡萄牙','波爾圖建築學派所在地，國際生學費各校自定'],['巴爾幹','羅馬尼亞揚明庫、索菲亞建築土木、貝爾格萊德有 RIBA 一、二階段'],['波羅的海','愛沙尼亞、立陶宛有英語碩士']], hl:'想花小錢拿 RIBA 認證學位，可看羅馬尼亞、保加利亞、塞爾維亞。', src:[R] },
  { slug:'usa', zh:'美國', en:'United States', area:'na', range:'公立多在 US$2–4 萬／年；名校 US$6–7 萬', len:'M.Arch 2–3.5 年；B.Arch 5 年', lang:'英語', req:'M.Arch：作品集、推薦信、個人陳述；轉專業也可報三年制', fee:T,
    facts:[['學費','私立名校建築碩士多在 US$59,000–73,000／年；公立州外多在 US$20,000–40,000'],['認證','只有 NAAB 認證學位，各州註冊委員會普遍承認'],['學制','建築本科讀 M.Arch 約兩年；其他本科約三年；B.Arch 五年'],['截止','多在 12 月至 1 月']], hl:'本科不是建築也能讀 M.Arch，多花約一年。', src:[['NAAB 學位說明','https://naab.org/accreditation/prospective-students'],['NAAB 課程名錄','https://naab.org/accredited-programs']] },
- { slug:'canada', zh:'加拿大', en:'Canada', area:'na', range:'約 C$37,600–59,000／年', len:'M.Arch 2–3.5 年', lang:'英語；魁北克兩校法語', req:'作品集、推薦信、個人陳述', fee:T,
-   facts:[['院校','設專業建築碩士的大學主要就是這十二所'],['語言','蒙特利爾大學、拉瓦爾大學法語授課'],['截止','多在 1 月']], hl:'學校少、名額少，建議搭配美國或澳洲一起報。', src:[] },
+ { slug:'canada', zh:'加拿大', en:'Canada', area:'na', range:'約 C$14,000–59,000／年', len:'M.Arch 2–3.5 年', lang:'英語；魁北克兩校法語', req:'作品集、推薦信、個人陳述', fee:T,
+   facts:[['學費','曼尼托巴、戴爾豪斯、勞倫森較低，約 C$14,000–20,000／年；不列顛哥倫比亞、多倫多最高'],['院校','設專業建築碩士的大學主要就是這十二所'],['語言','蒙特利爾大學、拉瓦爾大學法語授課'],['截止','多在 1 月']], hl:'學校少、名額少，建議搭配美國或澳洲一起報。', src:[] },
  { slug:'australia-nz', zh:'澳洲紐西蘭', en:'Australia & New Zealand', area:'oc', range:'約 A$37,000–60,000／年', len:'本科 3 年；碩士 2 年', lang:'英語', req:'建築本科；部分要作品集', fee:T, pay:'free',
-   facts:[['認證','澳洲認可的執業學位是建築學碩士，由 AACA 評審，紐西蘭同一套'],['院校','澳洲十幾所、紐西蘭四所有認證碩士'],['學費','按年計，2026–2027 年約 A$37,000–60,000']], hl:'三年本科加兩年碩士，英語授課，兩國互認。', src:[['AACA 認證說明','https://aaca.org.au/accreditation-of-architecture-programs/'],['認證院校名單（2023）','https://www.hkia.net/uploads/en/page/BEdA/Accredited-Architecture-qualifications.pdf']] },
+   facts:[['認證','澳洲認可的執業學位是建築學碩士，由 AACA 評審，紐西蘭同一套'],['院校','澳洲十幾所、紐西蘭四所有認證碩士'],['學費','澳洲約 A$37,000–60,000／年；紐西蘭約 NZ$31,000–58,000／年']], hl:'三年本科加兩年碩士，英語授課，兩國互認。', src:[['AACA 認證說明','https://aaca.org.au/accreditation-of-architecture-programs/'],['認證院校名單（2023）','https://www.hkia.net/uploads/en/page/BEdA/Accredited-Architecture-qualifications.pdf']] },
  { slug:'latin-africa', zh:'拉美非洲', en:'Latin America & Africa', area:'oc', range:'巴西公立免學費', len:'拉美 5–6 年一貫；南非 3＋2 年', lang:'西語、葡語；南非英語', req:'拉美多要當地語；南非看作品集', fee:T,
    facts:[['拉美','智利、哥倫比亞、秘魯多所有 RIBA 一、二階段，西語授課'],['巴西','公立大學免學費，葡語授課'],['南非','英語授課，本科三年加兩年專業碩士']], hl:'會西班牙語，智利天主教大學、智利大學值得看。', src:[R] }
 ];

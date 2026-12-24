@@ -1,6 +1,6 @@
 // 建築留學分區資料：meta.cjs＋四份名單＋architecture.json 已核對詳卡 → 各區卡片
 const fs = require('fs'), path = require('path');
-const meta = require('./meta.cjs'), base = require('../architecture.json'), FEES = { ...require('./fees.cjs'), ...require('./fees-usa.cjs') }, usedFee = new Set();
+const meta = require('./meta.cjs'), base = require('../architecture.json'), FEES = { ...require('./fees.cjs'), ...require('./fees-usa.cjs'), ...require('./fees-anz-ca.cjs') }, usedFee = new Set();
 const BASE = '/zh/subject-planning/architecture/';
 const old = base.directory.cards.filter(c => c.small), used = new Set();
 const NAAB = 'https://naab.org/accredited-programs', RUK = 'https://www.riba.org/learn/become-an-architect/validated-schools-uk', RIN = 'https://www.riba.org/education-cpd-and-careers/riba-validation/international-validated-schools', LAM = 'https://lam.gov.my/node/564';
