@@ -1,0 +1,163 @@
+{
+ "slug": "sogang-konkuk-media",
+ "path": "/zh/services/sogang-konkuk-media/",
+ "name": "插班比較",
+ "en": "Sogang vs Konkuk Media Majors",
+ "titleZh": "西江大學媒體娛樂和建國大學文化內容怎麼選｜大三插班畢業學分、論文與課程比較｜海外督導 OTC",
+ "summaryZh": "大三插班比較：西江大學媒體娛樂總 130 學分，建國大學文化內容總 124 學分、主修 60 學分，另要論文或作品；附抵免要問的事和選校方法。",
+ "parent": "/zh/services/categories/study/",
+ "shareImageZh": "/assets/social/sogang-konkuk-media-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "插班比較",
+ "directory": {
+  "title": "插班比較",
+  "subtitle": "西江媒體娛樂和建國文化內容，比畢業要求和課程。",
+  "searchPlaceholder": "搜尋 學分、論文、抵免",
+  "groupTitle": "插班比較",
+  "tipLabel": "先說清楚",
+  "tip": "學分按入學年度的學校要覽計算，插班生抵免多少由系辦審定，以錄取後的書面結果為準。",
+  "tabs": [
+   {
+    "id": "grad",
+    "label": "畢業要求"
+   },
+   {
+    "id": "study",
+    "label": "課程差別"
+   },
+   {
+    "id": "ask",
+    "label": "抵免提問"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "grad",
+    "id": "sg",
+    "title": "西江畢業",
+    "region": "西江大學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">西江大學 <i>Sogang University</i></span><span class=\"ap-v tbd\">130 學分</span></p><p class=\"ap-en\">Media & Entertainment</p><div class=\"ap-tags\"><span>總 130 學分</span><span>主修 42 學分</span><span>績點 1.75</span></div><div class=\"ap-g\"><b>學分</b><dl><dt>學部課</dt><dd>必修 10＋選修 9</dd><dt>主修</dt><dd class=\"ap-score\">必修 6＋選修，合計 42</dd></dl></div><div class=\"ap-g\"><b>門檻</b><dl><dt>平均績點</dt><dd>1.75 以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>主修學分較少，但學部必修要另外補，插班生最容易卡在這裡。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sogang.ac.kr/ko/menu-graduate"
+    },
+    "more": "<h4>中文摘要</h4><p>西江大學 2010 級起總學分 130 以上，總平均績點 1.75 以上。媒體娛樂單一主修（2019 級起公告）：學部必修 10、學部選修 9、主修必修 6，主修合計 42 學分；單一主修另列頂石課程要求。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.sogang.ac.kr/ko/menu-graduate\" target=\"_blank\" rel=\"noopener\">西江大學：畢業要求</a></li><li><a href=\"https://smas.sogang.ac.kr/front/cmsboardview.do?currentPage=1&searchField=ALL&searchValue=&searchLowItem=ALL&bbsConfigFK=1805&siteId=smas&pkid=910492\" target=\"_blank\" rel=\"noopener\">西江：媒體娛樂課程調整公告</a></li></ul>"
+   },
+   {
+    "tab": "grad",
+    "id": "kk",
+    "title": "建國畢業",
+    "region": "建國大學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">建國大學 <i>Konkuk University</i></span><span class=\"ap-v tbd\">124 學分</span></p><p class=\"ap-en\">Culture & Contents</p><div class=\"ap-tags\"><span>總 124 學分</span><span>主修 60 學分</span><span>論文或作品</span></div><div class=\"ap-g\"><b>學分</b><dl><dt>深化主修</dt><dd class=\"ap-score\">主修 60 學分</dd><dt>雙主修</dt><dd>主修 30 學分起</dd></dl></div><div class=\"ap-g\"><b>另外要交</b><dl><dt>二選一</dt><dd class=\"ap-no\">畢業論文或畢業作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>總學分少 6 個，但主修課要多修，還要交論文或作品。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://culturecontents.konkuk.ac.kr/culturecontents/7999/subview.do"
+    },
+    "more": "<h4>中文摘要</h4><p>建國大學文化內容學系：總學分 124。深化主修的主修學分 60，雙主修 30，副修 45。本系學生要在畢業論文和畢業作品中選一項；四年級上學期起可提交。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://culturecontents.konkuk.ac.kr/culturecontents/7999/subview.do\" target=\"_blank\" rel=\"noopener\">建國大學：文化內容畢業要求</a></li><li><a href=\"https://culturecontents.konkuk.ac.kr/bbs/culturecontents/661/1145024/artclView.do\" target=\"_blank\" rel=\"noopener\">建國：論文與作品公告</a></li></ul>"
+   },
+   {
+    "tab": "grad",
+    "id": "win",
+    "title": "哪個好畢業",
+    "region": "按你的情",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按你的情況 <i>Which is easier</i></span><span class=\"ap-v tbd\">看抵免</span></p><p class=\"ap-en\">It depends on credit transfer</p><div class=\"ap-tags\"><span>抵得多</span><span>想交作品</span><span>怕寫論文</span></div><div class=\"ap-g\"><b>較適合西江</b><dl><dt>你是</dt><dd class=\"ap-yes\">原專業就是傳媒，學部課能抵掉</dd></dl></div><div class=\"ap-g\"><b>較適合建國</b><dl><dt>你是</dt><dd class=\"ap-yes\">喜歡做內容，能交作品代替論文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只看總學分，建國略少。真正決定快慢的是能抵多少。</p>"
+   },
+   {
+    "tab": "grad",
+    "id": "time",
+    "title": "兩年夠不夠",
+    "region": "大三插班",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大三插班 <i>Four semesters</i></span><span class=\"ap-v tbd\">算學期</span></p><p class=\"ap-en\">Can you finish in two years</p><div class=\"ap-tags\"><span>四個學期</span><span>每學期上限</span><span>必修隔年開</span></div><div class=\"ap-g\"><b>先算</b><dl><dt>還差</dt><dd>總學分減去已抵免學分</dd><dt>每學期</dt><dd>除以四，看會不會超過上限</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>必修課一年只開一次的，第一學期就要排進去。</p>"
+   },
+   {
+    "tab": "study",
+    "id": "sgc",
+    "title": "西江學甚麼",
+    "region": "媒體產業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">媒體產業 <i>Media industry</i></span><span class=\"ap-v tbd\">偏產業</span></p><p class=\"ap-en\">Courses</p><div class=\"ap-tags\"><span>娛樂產業</span><span>影像製作</span><span>研究方法</span></div><div class=\"ap-g\"><b>課程</b><dl><dt>必修</dt><dd>媒體娛樂概論、媒體傳播調查方法</dd><dt>選修</dt><dd>戲劇與科技、影像製作等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有調查方法必修，不喜歡數據和報告的要有心理準備。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://smas.sogang.ac.kr/front/cmsboardview.do?currentPage=1&searchField=ALL&searchValue=&searchLowItem=ALL&bbsConfigFK=1805&siteId=smas&pkid=910492"
+    },
+    "more": "<h4>中文摘要</h4><p>2019 級起主修必修為媒體娛樂概論和媒體傳播調查方法論兩科；戲劇與科技、影像製作改為主修選修。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://smas.sogang.ac.kr/front/cmsboardview.do?currentPage=1&searchField=ALL&searchValue=&searchLowItem=ALL&bbsConfigFK=1805&siteId=smas&pkid=910492\" target=\"_blank\" rel=\"noopener\">西江：媒體娛樂課程公告</a></li></ul>"
+   },
+   {
+    "tab": "study",
+    "id": "kkc",
+    "title": "建國學甚麼",
+    "region": "內容策劃",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">內容策劃 <i>Content planning</i></span><span class=\"ap-v tbd\">偏策劃</span></p><p class=\"ap-en\">Courses</p><div class=\"ap-tags\"><span>文化策劃</span><span>故事內容</span><span>作品導向</span></div><div class=\"ap-g\"><b>特點</b><dl><dt>學院</dt><dd>文科學院</dd><dt>成果</dt><dd>可用作品畢業</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做策展、活動、故事內容的較對口，韓語寫作量不小。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://culturecontents.konkuk.ac.kr/culturecontents/7999/subview.do"
+    },
+    "more": "<h4>中文摘要</h4><p>文化內容學系屬文科學院，畢業可選論文或作品。實際開課以當學期課表為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://culturecontents.konkuk.ac.kr/culturecontents/7999/subview.do\" target=\"_blank\" rel=\"noopener\">建國大學：文化內容學系</a></li></ul>"
+   },
+   {
+    "tab": "study",
+    "id": "work",
+    "title": "將來找工",
+    "region": "兩校出路",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩校出路 <i>Career</i></span><span class=\"ap-v tbd\">看作品</span></p><p class=\"ap-en\">Jobs after graduation</p><div class=\"ap-tags\"><span>娛樂公司</span><span>內容公司</span><span>回國傳媒</span></div><div class=\"ap-g\"><b>比甚麼</b><dl><dt>校名</dt><dd>西江在首爾傳媒圈較受認可（一般看法）</dd><dt>作品</dt><dd class=\"ap-yes\">實習和作品比科系名更重要</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩個都能進傳媒，第一學期就開始攢實習。</p>"
+   },
+   {
+    "tab": "ask",
+    "id": "credit",
+    "title": "抵免怎麼問",
+    "region": "發給系辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">發給系辦 <i>Ask the department</i></span><span class=\"ap-v ok\">先問再選</span></p><p class=\"ap-en\">Credit transfer</p><div class=\"ap-tags\"><span>書面回覆</span><span>逐科列出</span><span>附課綱</span></div><div class=\"ap-g\"><b>問五件事</b><dl><dt>一</dt><dd>我能抵多少總學分</dd><dt>二</dt><dd>主修能抵幾科</dd><dt>三</dt><dd>還差哪些必修、哪學期開</dd><dt>四</dt><dd>畢業要論文、考試還是韓檢</dd><dt>五</dt><dd>四個學期能不能畢業</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把同一封信發給兩個系辦，回覆一比就知道選誰。</p>"
+   },
+   {
+    "tab": "ask",
+    "id": "kor",
+    "title": "韓語壓力",
+    "region": "上課和報",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">上課和報告 <i>Korean workload</i></span><span class=\"ap-v tbd\">小組報告多</span></p><p class=\"ap-en\">Language demands</p><div class=\"ap-tags\"><span>韓語授課</span><span>小組發表</span><span>期末報告</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>開學前</dt><dd>把發表和報告的韓文練熟</dd><dt>選課</dt><dd>第一學期別排滿寫作課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>插班生最吃力的通常是小組報告，不是考試。</p>"
+   },
+   {
+    "tab": "ask",
+    "id": "pay",
+    "title": "付留位費前",
+    "region": "核對四項",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">核對四項 <i>Before paying</i></span><span class=\"ap-v no\">別漏</span></p><p class=\"ap-en\">Checklist</p><div class=\"ap-tags\"><span>期限</span><span>退費</span><span>校區</span></div><div class=\"ap-g\"><b>核對</b><dl><dt>期限</dt><dd>兩校登錄費截止日</dd><dt>退費</dt><dd>放棄後退多少</dd><dt>簽證</dt><dd>標準入學許可書何時發</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問到抵免結果再付第二筆，趕不及就先保住較想去的那所。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "對照成績",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對照成績單 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Transcript check</p><div class=\"ap-tags\"><span>成績單</span><span>課程名</span><span>目標</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>學分</dt><dd>還差多少、兩年夠不夠</dd><dt>選校</dt><dd>哪邊較合你的方向</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把成績單和兩份錄取通知發來就能看。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "抵免協助",
+    "region": "韓文信件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓文信件 <i>Credit transfer support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Letters and course descriptions</p><div class=\"ap-tags\"><span>課程描述</span><span>韓文信件</span><span>選課規劃</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>課程描述翻譯整理</dd><dt>溝通</dt><dd>寫給系辦的韓文信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>抵免結果由學校決定，我們不作保證。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-transfer-application/"
+    }
+   }
+  ]
+ }
+}

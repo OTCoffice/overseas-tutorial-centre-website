@@ -1,0 +1,179 @@
+{
+ "slug": "chemistry-kaoyan",
+ "path": "/zh/services/chemistry-kaoyan/",
+ "name": "化工考研",
+ "en": "Chemistry & Materials Kaoyan",
+ "titleZh": "材料與化工考研｜廈門大學和國科大怎麼選：分數線、統考名額、科目與雙非備考｜海外督導 OTC",
+ "summaryZh": "應用化學考材料與化工專碩：廈大化學化工學院 2025 年統考 101 人、複試線 300；國科大按研究所招生，名額分散。附雙非選校、夏令營和境外備選。",
+ "parent": "/zh/services/categories/study/",
+ "shareImageZh": "/assets/social/chemistry-kaoyan-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "化工考研",
+ "directory": {
+  "title": "化工考研",
+  "subtitle": "廈大和國科大的名額、分數、科目和選法。",
+  "searchPlaceholder": "搜尋 廈大、國科大、物化",
+  "groupTitle": "化工考研",
+  "tipLabel": "先說清楚",
+  "tip": "分數線和名額每年變動，第三方數字已註明；報考以當年招生簡章為準。",
+  "tabs": [
+   {
+    "id": "xmu",
+    "label": "廈門大學"
+   },
+   {
+    "id": "ucas",
+    "label": "國科大"
+   },
+   {
+    "id": "pick",
+    "label": "選校方法"
+   },
+   {
+    "id": "alt",
+    "label": "其他路線"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "xmu",
+    "id": "plan",
+    "title": "廈大名額",
+    "region": "化學化工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">化學化工學院 <i>Xiamen University</i></span><span class=\"ap-v ok\">統考較多</span></p><p class=\"ap-en\">Materials Engineering 085601</p><div class=\"ap-tags\"><span>計劃 169</span><span>推免 68</span><span>統考 101</span></div><div class=\"ap-g\"><b>2025 年</b><dl><dt>材料工程</dt><dd class=\"ap-score\">統考 101 人</dd><dt>複試線</dt><dd>總分 300；專業課 75</dd><dt>化學工程</dt><dd>複試線 310</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>統考名額上百，比國科大單個研究所好預估。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://chem.xmu.edu.cn/info/1167/116395.htm"
+    },
+    "more": "<h4>中文摘要</h4><p>2025 年材料工程（085601）計劃 169 人，推免 68 人，統考 101 人。複試線：材料工程政治、外語 50，兩門業務課 75，總分 300；化學工程（085602）總分 310。總成績初試和複試各佔一半。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://chem.xmu.edu.cn/info/1167/116395.htm\" target=\"_blank\" rel=\"noopener\">廈大化院：2025 複試細則</a></li></ul>"
+   },
+   {
+    "tab": "xmu",
+    "id": "score",
+    "title": "實際分數",
+    "region": "過線不等",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">過線不等於錄取 <i>Real scores</i></span><span class=\"ap-v tbd\">330 以上較穩</span></p><p class=\"ap-en\">Admitted scores</p><div class=\"ap-tags\"><span>線是 300</span><span>錄取更高</span><span>學院不同</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>2025 化院</dt><dd class=\"ap-score\">錄取最低約 330（第三方）</dd><dt>2026 材料學院</dt><dd class=\"ap-no\">專碩複試線 356（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>材料學院和化學化工學院是兩回事，報名前看清學院代碼。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://m-jixun.iqihang.com/zixun/fenshuxian/2026708376.html"
+    },
+    "more": "<h4>中文摘要</h4><p>第三方整理：2025 年化學化工學院錄取最低約 330 分以上；另一篇分析稱 2026 年材料學院專碩複試線升到 356、錄取均分 380 以上。均非官方數據。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://m-jixun.iqihang.com/zixun/fenshuxian/2026708376.html\" target=\"_blank\" rel=\"noopener\">第三方：廈大材料工程分析</a></li><li><a href=\"https://zhuanlan.zhihu.com/p/2054142431185073532\" target=\"_blank\" rel=\"noopener\">第三方：廈大材料學院 2026 分析</a></li></ul>"
+   },
+   {
+    "tab": "xmu",
+    "id": "subj",
+    "title": "考試科目",
+    "region": "四個單位",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四個單位 <i>Exam subjects</i></span><span class=\"ap-v ok\">物化對口</span></p><p class=\"ap-en\">Papers</p><div class=\"ap-tags\"><span>英二</span><span>數二</span><span>826 物化</span></div><div class=\"ap-g\"><b>專業課</b><dl><dt>化學化工學院</dt><dd class=\"ap-yes\">826 物理化學</dd><dt>材料學院</dt><dd>829 材料科學基礎</dd><dt>物理學系</dt><dd>850 普通物理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>應用化學背景報化學化工學院最順，不用另學材科基。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://m-jixun.iqihang.com/zixun/fenshuxian/2026708376.html"
+    },
+    "more": "<h4>中文摘要</h4><p>廈大材料工程由材料學院、柔性電子研究院、化學化工學院、物理學系聯合招生，專業課不同。以當年專業目錄為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://m-jixun.iqihang.com/zixun/fenshuxian/2026708376.html\" target=\"_blank\" rel=\"noopener\">第三方：科目整理</a></li></ul>"
+   },
+   {
+    "tab": "ucas",
+    "id": "plan",
+    "title": "國科大名額",
+    "region": "按研究所",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按研究所招 <i>UCAS institutes</i></span><span class=\"ap-v no\">單所很少</span></p><p class=\"ap-en\">Places by institute</p><div class=\"ap-tags\"><span>各所劃線</span><span>名額分散</span><span>收縮中</span></div><div class=\"ap-g\"><b>2026 統考</b><dl><dt>寧波材料所</dt><dd>32 人（第三方）</dd><dt>化學科學學院</dt><dd class=\"ap-no\">4 人（第三方）</dd><dt>合計</dt><dd>約 78 人（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一個所只招十幾人，多一兩個推免就會影響你。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://m-jixun.iqihang.com/index.php?a=show&c=index&catid=21&id=710865&m=content"
+    },
+    "more": "<h4>中文摘要</h4><p>第三方整理 2026 年國科大材料與化工統考計劃：寧波材料所 32 人（上年 54）、化學科學學院 4 人（上年 28）、重慶研究院 6 人，合計約 78 人。各研究所獨立劃線。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://m-jixun.iqihang.com/index.php?a=show&c=index&catid=21&id=710865&m=content\" target=\"_blank\" rel=\"noopener\">第三方：國科大材料與化工</a></li></ul>"
+   },
+   {
+    "tab": "ucas",
+    "id": "title",
+    "title": "沒有 985 名頭",
+    "region": "就業怎麼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">就業怎麼看 <i>Recognition</i></span><span class=\"ap-v tbd\">是雙一流</span></p><p class=\"ap-en\">Employer view</p><div class=\"ap-tags\"><span>雙一流高校</span><span>化學材料強</span><span>看導師所</span></div><div class=\"ap-g\"><b>分開看</b><dl><dt>名單</dt><dd class=\"ap-yes\">不是 985、211，但屬雙一流建設高校</dd><dt>篩選</dt><dd class=\"ap-tbd\">科研、材料企業多認識；部分校招只勾 985、211</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進研究所和材料企業，國科大不吃虧。想走銀行、國企管培，廈大較省事。</p>"
+   },
+   {
+    "tab": "ucas",
+    "id": "money",
+    "title": "補貼和培養",
+    "region": "家境一般",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">家境一般先看 <i>Funding</i></span><span class=\"ap-v ok\">多問幾句</span></p><p class=\"ap-en\">Stipend and location</p><div class=\"ap-tags\"><span>所內補助</span><span>集中教學</span><span>回所做實驗</span></div><div class=\"ap-g\"><b>要問</b><dl><dt>補助</dt><dd>每月到手多少、發幾個月</dd><dt>住宿</dt><dd>所內宿舍怎麼收費</dd><dt>去向</dt><dd>近三年碩士去了哪裡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>課題組有學長在所裡，直接問到手金額最準。</p>"
+   },
+   {
+    "tab": "pick",
+    "id": "which",
+    "title": "兩個怎麼選",
+    "region": "先看風險",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看風險 <i>Which one</i></span><span class=\"ap-v tbd\">求穩廈大</span></p><p class=\"ap-en\">Choosing</p><div class=\"ap-tags\"><span>穩</span><span>補貼</span><span>城市</span></div><div class=\"ap-g\"><b>選廈大</b><dl><dt>適合</dt><dd class=\"ap-yes\">看重 985、名額多、喜歡廈門</dd></dl></div><div class=\"ap-g\"><b>選國科大</b><dl><dt>適合</dt><dd class=\"ap-yes\">有學長帶、導師先聯繫好、看重補貼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩邊科目接近，大二不用現在定，大三暑假看名額再拍板。</p>"
+   },
+   {
+    "tab": "pick",
+    "id": "award",
+    "title": "有國獎別浪費",
+    "region": "推免和夏",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">推免和夏令營 <i>Awards</i></span><span class=\"ap-v ok\">先查推免</span></p><p class=\"ap-en\">Recommendation route</p><div class=\"ap-tags\"><span>問學院</span><span>攢科研</span><span>投夏令營</span></div><div class=\"ap-g\"><b>大三前做</b><dl><dt>先問</dt><dd class=\"ap-yes\">本校有沒有推免資格、怎麼排名</dd><dt>科研</dt><dd>跟完一個課題，爭取有成果</dd><dt>夏令營</dt><dd>大三下投廈大、國科大的所</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國獎加省獎，推免或夏令營這條路比硬考更值得先試。</p>"
+   },
+   {
+    "tab": "pick",
+    "id": "time",
+    "title": "備考節奏",
+    "region": "大二到大",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大二到大四 <i>Timeline</i></span><span class=\"ap-v ok\">照表走</span></p><p class=\"ap-en\">Plan</p><div class=\"ap-tags\"><span>大二打底</span><span>大三定校</span><span>大四衝刺</span></div><div class=\"ap-g\"><b>分段</b><dl><dt>大二</dt><dd>物化、數學課考高分，過六級</dd><dt>大三上</dt><dd>跟課題、存材料</dd><dt>大三下</dt><dd>定校，開始數二和物化第一輪</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>物化同時是本科課和考研課，現在學紮實最划算。</p>"
+   },
+   {
+    "tab": "alt",
+    "id": "cn",
+    "title": "內地備選",
+    "region": "同科目",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">同科目 <i>Other options</i></span><span class=\"ap-v tbd\">看科目</span></p><p class=\"ap-en\">Mainland alternatives</p><div class=\"ap-tags\"><span>同考物化</span><span>地方好</span><span>名額多</span></div><div class=\"ap-g\"><b>可以查</b><dl><dt>南方科技大學</dt><dd>深圳，補助較高</dd><dt>華東理工</dt><dd>化工強，上海</dd><dt>蘇州大學</dt><dd>材料化學強</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看考不考物化和數二，科目一致才能當備選。</p>"
+   },
+   {
+    "tab": "alt",
+    "id": "abroad",
+    "title": "境外備選",
+    "region": "不用統考",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不用統考 <i>Study abroad</i></span><span class=\"ap-v tbd\">看均分</span></p><p class=\"ap-en\">Hong Kong, Singapore, Germany</p><div class=\"ap-tags\"><span>不考統考</span><span>看均分</span><span>有獎學金</span></div><div class=\"ap-g\"><b>可以看</b><dl><dt>香港</dt><dd>研究型碩士有獎學金</dd><dt>德國</dt><dd>公立大學多數不收學費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>均分高、有科研的雙非，境外申請也很有機會，可以兩手準備。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/hong-kong-research-degree-application/"
+    }
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "看均分和",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看均分和獎項 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Profile review</p><div class=\"ap-tags\"><span>均分</span><span>排名</span><span>科研</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>路線</dt><dd>推免、統考還是境外</dd><dt>選校</dt><dd>衝刺、適中、保底各列幾所</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把均分、專業排名和獎項發來就能看。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "複試和文書",
+    "region": "套磁、簡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">套磁、簡歷 <i>Support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">CV, supervisor email and interview</p><div class=\"ap-tags\"><span>導師郵件</span><span>簡歷</span><span>複試練習</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>簡歷、導師郵件、個人陳述</dd><dt>面試</dt><dd>專業和英文問答</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不押題，不保證錄取。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/mainland-kaoyan/"
+    }
+   }
+  ]
+ }
+}
