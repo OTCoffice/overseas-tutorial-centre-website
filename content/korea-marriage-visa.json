@@ -1,0 +1,221 @@
+{
+ "slug": "korea-marriage-visa",
+ "path": "/zh/services/korea-marriage-visa/",
+ "name": "韓國結婚簽",
+ "en": "Korea F-6 Marriage Visa",
+ "titleZh": "韓國結婚簽證 F-6｜語學堂 D-4 轉 F-6：韓檢、住滿一年免語言證明、社統與回台辦理｜海外督導 OTC",
+ "summaryZh": "在韓國從語學堂簽證轉結婚簽：韓檢一級、指定機構 120 小時課程、社統二級都算語言證明；曾連續住滿一年可免，附期限快到的處理方法。",
+ "parent": "/zh/services/categories/visa/",
+ "shareImageZh": "/assets/social/korea-marriage-visa-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "韓國結婚簽",
+ "directory": {
+  "title": "韓國結婚簽",
+  "subtitle": "語言證明、免除條件、境內轉簽和回國辦理。",
+  "searchPlaceholder": "搜尋 韓檢、一年、社統",
+  "groupTitle": "韓國結婚簽",
+  "tipLabel": "先說清楚",
+  "tip": "內容整理自韓國法制處生活法令網和駐外使館公告，個案以管轄出入境辦事處為準。OTC 只做前期準備，正式遞件由本人或當地行政士辦理。",
+  "tabs": [
+   {
+    "id": "lang",
+    "label": "語言證明"
+   },
+   {
+    "id": "free",
+    "label": "免除條件"
+   },
+   {
+    "id": "time",
+    "label": "期限處理"
+   },
+   {
+    "id": "doc",
+    "label": "材料審查"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "lang",
+    "id": "topik",
+    "title": "韓檢一級",
+    "region": "最直接",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最直接 <i>TOPIK</i></span><span class=\"ap-v ok\">辦事處都認</span></p><p class=\"ap-en\">Level 1 or above</p><div class=\"ap-tags\"><span>一級就夠</span><span>紙筆或機考</span><span>要在效期內</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>級別</dt><dd class=\"ap-score\">TOPIK 一級以上</dd><dt>效期</dt><dd class=\"ap-no\">成績還在有效期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機考成績也算，趕時間先查最近一場機考。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>語言證明之一為國立國際教育院主辦的 TOPIK 一級以上，只認有效期內的成績。部分駐外使館公告寫明機考（IBT）成績同樣受理。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li><li><a href=\"https://overseas.mofa.go.kr/be-ko/brd/m_7548/view.do?seq=1229882&page=1\" target=\"_blank\" rel=\"noopener\">駐比利時使館：F-6 材料</a></li></ul>"
+   },
+   {
+    "tab": "lang",
+    "id": "inst",
+    "title": "語學堂成績",
+    "region": "為何被拒",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">為何被拒 <i>University language course</i></span><span class=\"ap-v no\">不在名單</span></p><p class=\"ap-en\">Not on the listed proofs</p><div class=\"ap-tags\"><span>大學語學堂</span><span>名單沒寫</span><span>看辦事處</span></div><div class=\"ap-g\"><b>名單上的</b><dl><dt>世宗學堂</dt><dd class=\"ap-yes\">初級 120 小時以上</dd><dt>韓國教育院</dt><dd class=\"ap-yes\">第 2 階段 120 小時以上</dd><dt>大學語學堂</dt><dd class=\"ap-no\">官方列表沒有寫</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>指定機構不等於大學語學堂，所以有人被退件。可請窗口寫明依據。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>官方列出的課程證明是韓國教育院韓語講座第 2 階段（120 小時以上）和世宗學堂初級（120 小時以上），以及經法務部長批准、駐外館長指定的機構。頁面未提到韓國境內大學語學堂。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li></ul>"
+   },
+   {
+    "tab": "lang",
+    "id": "kiip",
+    "title": "社統二級",
+    "region": "境內可讀",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">境內可讀 <i>KIIP</i></span><span class=\"ap-v ok\">也能用</span></p><p class=\"ap-en\">Level 2 or above</p><div class=\"ap-tags\"><span>社統課程</span><span>二級以上</span><span>兩年內</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>級別</dt><dd class=\"ap-score\">社會統合課程二級以上</dd><dt>注意</dt><dd>完成超過兩年可能要面談</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人在韓國、還有時間的，報社統最划算，將來永居也用得上。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>社會統合課程二級以上可作語言證明；完成已超過兩年者須通過領事面談。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li><li><a href=\"/zh/services/korea-kiip/\" target=\"_blank\" rel=\"noopener\">OTC：社統考試</a></li></ul>"
+   },
+   {
+    "tab": "lang",
+    "id": "deg",
+    "title": "韓語學位",
+    "region": "本科或碩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">本科或碩士 <i>Korean degree</i></span><span class=\"ap-v ok\">免考</span></p><p class=\"ap-en\">Korean-related degree</p><div class=\"ap-tags\"><span>韓文系</span><span>韓國語教育</span><span>畢業證</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>學位</dt><dd class=\"ap-yes\">大學或研究所的韓語相關學位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀韓文系的直接交畢業證，不用再考。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>大學或研究所取得韓語相關學位者，可提交學位證明。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li></ul>"
+   },
+   {
+    "tab": "free",
+    "id": "year",
+    "title": "住滿一年",
+    "region": "最常用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最常用 <i>One year in Korea</i></span><span class=\"ap-v ok\">可免語言</span></p><p class=\"ap-en\">Continuous residence</p><div class=\"ap-tags\"><span>連續一年</span><span>長期簽證</span><span>看紀錄</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>條件</dt><dd class=\"ap-yes\">曾在韓國連續居住 1 年以上</dd><dt>出國</dt><dd>三個月內回來仍算連續，但不計那段日子</dd></dl></div><div class=\"ap-g\"><b>不算</b><dl><dt>短期</dt><dd class=\"ap-no\">以短期簽證入境的停留</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>語學堂快滿一年的，先算好哪天滿，再趕在簽證到期前遞。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>受邀人過去曾在韓國連續居住 1 年以上者，免除韓語要求；出國後 3 個月內再入境視為連續，但出國期間要扣除。韓語能力明顯不足時仍可能被要求面談。駐比利時使館公告註明，以短期停留資格入境者除外。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li><li><a href=\"https://overseas.mofa.go.kr/be-ko/brd/m_7548/view.do?seq=1229882&page=1\" target=\"_blank\" rel=\"noopener\">駐比利時使館：F-6 材料</a></li></ul>"
+   },
+   {
+    "tab": "free",
+    "id": "cert",
+    "title": "出入境證明",
+    "region": "證明一年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">證明一年 <i>Entry and exit record</i></span><span class=\"ap-v ok\">當天可拿</span></p><p class=\"ap-en\">Proof of residence</p><div class=\"ap-tags\"><span>社區中心</span><span>本人辦</span><span>帶登錄證</span></div><div class=\"ap-g\"><b>去哪辦</b><dl><dt>地點</dt><dd>居民中心或出入境辦事處</dd><dt>名稱</dt><dd>出入境事實證明（출입국사실증명）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>印出來先自己數天數，再去遞件。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://overseas.mofa.go.kr/ua-ko/brd/m_8606/view.do?seq=797792&page=1"
+    },
+    "more": "<h4>中文摘要</h4><p>使館材料表把出入境事實證明列為外籍配偶在韓國連續停留 1 年以上的證明文件。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://overseas.mofa.go.kr/ua-ko/brd/m_8606/view.do?seq=797792&page=1\" target=\"_blank\" rel=\"noopener\">駐烏克蘭使館：F-6 材料</a></li></ul>"
+   },
+   {
+    "tab": "free",
+    "id": "child",
+    "title": "有孩子",
+    "region": "免語言",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免語言 <i>Children</i></span><span class=\"ap-v ok\">可免</span></p><p class=\"ap-en\">Child of the couple</p><div class=\"ap-tags\"><span>夫妻所生</span><span>家族證明</span><span>懷孕另問</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>孩子</dt><dd class=\"ap-yes\">夫妻之間已有孩子</dd><dt>懷孕</dt><dd class=\"ap-tbd\">是否放寬先問辦事處</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帶上家族關係證明，窗口一看就懂。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>夫妻之間有所生子女者，免除韓語要求。懷孕在該頁列為免除國際結婚說明課程的理由，是否免除語言要求須向辦事處確認。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li></ul>"
+   },
+   {
+    "tab": "free",
+    "id": "other",
+    "title": "用中文溝通",
+    "region": "配偶會中",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">配偶會中文 <i>Shared language</i></span><span class=\"ap-v tbd\">看居住史</span></p><p class=\"ap-en\">Spouse speaks your language</p><div class=\"ap-tags\"><span>配偶會中文</span><span>住過一年</span><span>要證明</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>配偶</dt><dd class=\"ap-yes\">曾在你母語國家連續住 1 年以上</dd><dt>第三國</dt><dd>兩人曾在同一外語國家住 1 年以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓國先生在台灣或大陸住過一年，也是一條路。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://overseas.mofa.go.kr/be-ko/brd/m_7548/view.do?seq=1229882&page=1"
+    },
+    "more": "<h4>中文摘要</h4><p>邀請人過去曾在以結婚移民者母語為公用語的國家連續居住 1 年以上，或夫妻曾在使用第三國語言的國家連續居住 1 年以上，視為符合溝通要求。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://overseas.mofa.go.kr/be-ko/brd/m_7548/view.do?seq=1229882&page=1\" target=\"_blank\" rel=\"noopener\">駐比利時使館：F-6 材料</a></li></ul>"
+   },
+   {
+    "tab": "time",
+    "id": "near",
+    "title": "簽證快到期",
+    "region": "先別回國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先別回國 <i>Visa ending</i></span><span class=\"ap-v tbd\">先算日子</span></p><p class=\"ap-en\">Three things to check</p><div class=\"ap-tags\"><span>滿一年沒</span><span>能不能延</span><span>機考日期</span></div><div class=\"ap-g\"><b>按順序</b><dl><dt>一</dt><dd class=\"ap-yes\">到期前會不會住滿一年</dd><dt>二</dt><dd>語學堂能否再讀一期、延長簽證</dd><dt>三</dt><dd>最近一場機考何時出成績</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三條都走不通，才回國辦。</p>"
+   },
+   {
+    "tab": "time",
+    "id": "ext",
+    "title": "延長原簽",
+    "region": "爭取時間",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">爭取時間 <i>Extend D-4</i></span><span class=\"ap-v tbd\">要繼續讀</span></p><p class=\"ap-en\">Buy time</p><div class=\"ap-tags\"><span>再報一期</span><span>看出席率</span><span>到期前辦</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>時間</dt><dd class=\"ap-no\">必須在到期日前申請</dd><dt>條件</dt><dd>真的要去上課，出席率要夠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>用延長等成績是常見做法，但不能只報名不上課。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>延長停留期限須在原期限屆滿前申請。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li></ul>"
+   },
+   {
+    "tab": "time",
+    "id": "home",
+    "title": "回國辦理",
+    "region": "最後一步",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最後一步 <i>Apply from home</i></span><span class=\"ap-v tbd\">重新送件</span></p><p class=\"ap-en\">At the Korean mission</p><div class=\"ap-tags\"><span>使館遞件</span><span>材料重做</span><span>兩地分開</span></div><div class=\"ap-g\"><b>要想清楚</b><dl><dt>時間</dt><dd>審查期間夫妻要分開住</dd><dt>材料</dt><dd>邀請函、收入、住處重新準備</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>回國不是失敗，只是慢一點。先把韓檢考到再送，退件機會較低。</p>"
+   },
+   {
+    "tab": "doc",
+    "id": "basic",
+    "title": "基本材料",
+    "region": "兩人都要",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩人都要 <i>Documents</i></span><span class=\"ap-v tbd\">分兩份</span></p><p class=\"ap-en\">Both spouses</p><div class=\"ap-tags\"><span>申請表</span><span>婚姻證明</span><span>收入住處</span></div><div class=\"ap-g\"><b>韓國配偶</b><dl><dt>要交</dt><dd>家族關係證明、邀請函、身元保證、收入和住處證明</dd></dl></div><div class=\"ap-g\"><b>外籍配偶</b><dl><dt>要交</dt><dd>護照、登錄證、溝通能力證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>收入和住處常比語言更卡，先看配偶夠不夠。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1"
+    },
+    "more": "<h4>中文摘要</h4><p>基本材料包括申請表、護照、身元保證書、邀請函、邀請人的家族關係證明等，另交收入、住處及溝通能力文件。完整名單以 HiKorea 公布為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=47&ccfNo=2&cciNo=1&cnpClsNo=1\" target=\"_blank\" rel=\"noopener\">韓國法制處：結婚移民</a></li></ul>"
+   },
+   {
+    "tab": "doc",
+    "id": "talk",
+    "title": "被窗口拒收",
+    "region": "怎麼問",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">怎麼問 <i>At the counter</i></span><span class=\"ap-v tbd\">問清依據</span></p><p class=\"ap-en\">What to ask</p><div class=\"ap-tags\"><span>問法條</span><span>問替代</span><span>記下姓名</span></div><div class=\"ap-g\"><b>可以問</b><dl><dt>一</dt><dd>住滿一年可否代替韓檢</dd><dt>二</dt><dd>能否先收件、後補成績</dd><dt>三</dt><dd>打 1345 再確認一次</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不同辦事處尺度不一，先問清再決定要不要回國。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "看哪條最",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看哪條最快 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Timeline check</p><div class=\"ap-tags\"><span>到期日</span><span>入境日</span><span>韓語程度</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>時間</dt><dd>到期前能不能滿一年</dd><dt>缺口</dt><dd>差語言、收入還是住處</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把入境日期和簽證到期日告訴我們就能算。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "材料準備",
+    "region": "中韓文件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中韓文件 <i>Document preparation</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Checklist, translation, statement</p><div class=\"ap-tags\"><span>材料清單</span><span>翻譯</span><span>交往說明</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>清單、翻譯、交往經過說明</dd><dt>後續</dt><dd>婚後升學和永居規劃</dd></dl></div><div class=\"ap-g\"><b>不做</b><dl><dt>遞件代理</dt><dd class=\"ap-tbd\">由本人或當地行政士辦理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只協助真實婚姻，不保證獲批。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-permanent-residence/"
+    }
+   }
+  ]
+ }
+}

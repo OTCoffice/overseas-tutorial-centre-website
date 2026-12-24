@@ -1,0 +1,166 @@
+{
+ "slug": "schengen-unemployed",
+ "path": "/zh/services/schengen-unemployed/",
+ "name": "無業申根",
+ "en": "Schengen Visa Without a Job",
+ "titleZh": "沒工作能申請申根簽證嗎｜中國無業、待業、單身：流水、存款、解釋信、社保與朋友同行｜海外督導 OTC",
+ "summaryZh": "待業、單身、存款五萬左右也能遞申根旅遊簽：在職證明可以不交，但流水、行程和回國理由要講得通。附解釋信寫法、選國和拒簽後的處理。",
+ "parent": "/zh/services/categories/visa/",
+ "shareImageZh": "/assets/social/schengen-unemployed-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "無業申根",
+ "directory": {
+  "title": "無業申根",
+  "subtitle": "沒有在職證明時，怎樣把錢和回國理由講清楚。",
+  "searchPlaceholder": "搜尋 解釋信、流水、存款",
+  "groupTitle": "無業申根",
+  "tipLabel": "先說清楚",
+  "tip": "存款金額是代辦行業的經驗數字，領事館沒有公布保證通過的金額，以當地簽證中心最新清單為準。",
+  "tabs": [
+   {
+    "id": "can",
+    "label": "能不能申"
+   },
+   {
+    "id": "money",
+    "label": "資金流水"
+   },
+   {
+    "id": "tie",
+    "label": "回國理由"
+   },
+   {
+    "id": "apply",
+    "label": "遞簽安排"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "can",
+    "id": "ok",
+    "title": "可以遞件",
+    "region": "無業人士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">無業人士 <i>No employer letter</i></span><span class=\"ap-v ok\">能申請</span></p><p class=\"ap-en\">You can still apply</p><div class=\"ap-tags\"><span>不用在職證明</span><span>不用執照</span><span>寫解釋信</span></div><div class=\"ap-g\"><b>清單怎麼寫</b><dl><dt>在職證明</dt><dd class=\"ap-yes\">無業可以不交</dd><dt>營業執照</dt><dd class=\"ap-yes\">無業可以不交</dd><dt>解釋信</dt><dd>有就附上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>清單容許不交，不等於不看。少一份工作證明，其他就要補足。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visa.vfsglobal.com/one-pager/italy/china/guangzhou/chinese/pdf/Tourism-cny.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>義大利廣州領區旅遊簽證核對表註明：在職證明，無業人士可以不提供；公司營業執照複印件，無業人士可不提供；解釋信列為如有則交。其他領區以當地清單為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://visa.vfsglobal.com/one-pager/italy/china/guangzhou/chinese/pdf/Tourism-cny.pdf\" target=\"_blank\" rel=\"noopener\">義大利簽證中心：旅遊核對表</a></li></ul>"
+   },
+   {
+    "tab": "can",
+    "id": "odd",
+    "title": "難在哪裡",
+    "region": "單身無業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">單身無業 <i>Why it is harder</i></span><span class=\"ap-v tbd\">看回國理由</span></p><p class=\"ap-en\">Weak ties at home</p><div class=\"ap-tags\"><span>沒工作</span><span>白本</span><span>餘額薄</span></div><div class=\"ap-g\"><b>會被看</b><dl><dt>回國</dt><dd>有甚麼非回來不可</dd><dt>資金</dt><dd>錢夠不夠、哪裡來</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>難過不是因為單身女生，是因為回國理由寫得太空。</p>"
+   },
+   {
+    "tab": "money",
+    "id": "five",
+    "title": "存款五萬",
+    "region": "夠不夠",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">夠不夠 <i>Savings</i></span><span class=\"ap-v tbd\">短途夠用</span></p><p class=\"ap-en\">About RMB 50,000</p><div class=\"ap-tags\"><span>十天內</span><span>餘額三至五萬</span><span>穩定</span></div><div class=\"ap-g\"><b>行業參考</b><dl><dt>餘額</dt><dd class=\"ap-score\">三至五萬以上</dd><dt>行程</dt><dd class=\"ap-yes\">控制在七到十天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>五萬走十天說得過去，寫二十天就不合理。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.visanc.com/archives/11066"
+    },
+    "more": "<h4>中文摘要</h4><p>第三方代辦整理：近 3 至 6 個月流水，建議餘額 3 至 5 萬元以上，並避免臨時大額存入。並非領事館公布的標準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.visanc.com/archives/11066\" target=\"_blank\" rel=\"noopener\">第三方：申根攻略</a></li></ul>"
+   },
+   {
+    "tab": "money",
+    "id": "flow",
+    "title": "流水怎麼看",
+    "region": "近六個月",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">近六個月 <i>Bank statements</i></span><span class=\"ap-v no\">別突然存</span></p><p class=\"ap-en\">Last three to six months</p><div class=\"ap-tags\"><span>有進有出</span><span>慢慢花</span><span>來源清楚</span></div><div class=\"ap-g\"><b>小心</b><dl><dt>突然存入</dt><dd class=\"ap-no\">要附來源說明</dd><dt>空戶</dt><dd class=\"ap-no\">只有一筆整數也不好</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離職前的工資還在流水裡是好事，別換新卡。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.visanc.com/archives/11066"
+    },
+    "more": "<h4>中文摘要</h4><p>第三方代辦整理：連續 3 至 6 個月較穩定的入賬較好，避免申請前臨時大額存入。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.visanc.com/archives/11066\" target=\"_blank\" rel=\"noopener\">第三方：申根攻略</a></li></ul>"
+   },
+   {
+    "tab": "money",
+    "id": "help",
+    "title": "父母資助",
+    "region": "可以加",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">可以加 <i>Sponsor</i></span><span class=\"ap-v ok\">加分項</span></p><p class=\"ap-en\">Family support</p><div class=\"ap-tags\"><span>資助信</span><span>父母流水</span><span>關係證明</span></div><div class=\"ap-g\"><b>要交</b><dl><dt>信</dt><dd>誰出錢、出多少</dd><dt>證明</dt><dd>戶口本或親屬關係證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>自己五萬加父母一份流水，比單獨五萬穩得多。</p>"
+   },
+   {
+    "tab": "tie",
+    "id": "letter",
+    "title": "解釋信",
+    "region": "最關鍵",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最關鍵 <i>Cover letter</i></span><span class=\"ap-v ok\">一頁寫完</span></p><p class=\"ap-en\">What to write</p><div class=\"ap-tags\"><span>離職時間</span><span>現在做甚麼</span><span>何時回來</span></div><div class=\"ap-g\"><b>寫四件事</b><dl><dt>一</dt><dd>哪年到哪年在哪工作</dd><dt>二</dt><dd>為何離職、之後打算</dd><dt>三</dt><dd>錢從哪裡來</dd><dt>四</dt><dd>回國後有甚麼事</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別寫「世界那麼大」。寫清楚回來要面試、開學還是照顧家人。</p>"
+   },
+   {
+    "tab": "tie",
+    "id": "proof",
+    "title": "能證明的",
+    "region": "越實越好",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">越實越好 <i>Proof of ties</i></span><span class=\"ap-v ok\">有就交</span></p><p class=\"ap-en\">Anything that helps</p><div class=\"ap-tags\"><span>社保記錄</span><span>舊合同</span><span>入學通知</span></div><div class=\"ap-g\"><b>可以附</b><dl><dt>社保</dt><dd class=\"ap-yes\">過去一兩年繳費記錄</dd><dt>下一步</dt><dd class=\"ap-yes\">錄用意向、考試報名、入學通知</dd><dt>家庭</dt><dd>房產、父母情況</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一兩年社保不能代替工作，但能證明你一直在正常上班。</p>"
+   },
+   {
+    "tab": "tie",
+    "id": "friend",
+    "title": "和朋友同行",
+    "region": "各自遞件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">各自遞件 <i>Travelling together</i></span><span class=\"ap-v tbd\">互相印證</span></p><p class=\"ap-en\">Applying with a friend</p><div class=\"ap-tags\"><span>行程一致</span><span>各自資金</span><span>分開審</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>行程</dt><dd>兩人酒店和航班要對得上</dd><dt>結果</dt><dd class=\"ap-no\">一個過一個不過也有可能</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有工作的朋友不能替她擔保，但行程一致會更可信。</p>"
+   },
+   {
+    "tab": "apply",
+    "id": "country",
+    "title": "選哪一國",
+    "region": "按行程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按行程 <i>Which country</i></span><span class=\"ap-v tbd\">住最久那國</span></p><p class=\"ap-en\">Main destination</p><div class=\"ap-tags\"><span>停留最久</span><span>首個入境</span><span>別騙簽</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>多國</dt><dd>向停留最久的國家申請</dd><dt>天數一樣</dt><dd>向第一個入境國申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別為了好過而亂選國家，行程對不上反而會被拒。</p>"
+   },
+   {
+    "tab": "apply",
+    "id": "plan",
+    "title": "行程機酒",
+    "region": "先訂可退",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先訂可退 <i>Itinerary</i></span><span class=\"ap-v no\">別先買死</span></p><p class=\"ap-en\">Refundable bookings</p><div class=\"ap-tags\"><span>可取消</span><span>七到十天</span><span>兩三個城市</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>機票</dt><dd>先用可退的預訂單</dd><dt>路線</dt><dd>兩三個城市就夠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證沒下來之前，不要買不能退的票。</p>"
+   },
+   {
+    "tab": "apply",
+    "id": "refuse",
+    "title": "被拒之後",
+    "region": "看理由",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看理由 <i>If refused</i></span><span class=\"ap-v tbd\">可以再申</span></p><p class=\"ap-en\">Read the reason</p><div class=\"ap-tags\"><span>看拒簽信</span><span>補那一項</span><span>再遞</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>理由</dt><dd>對照拒簽信勾選的項目</dd><dt>再申</dt><dd class=\"ap-no\">補了新材料才遞，別原樣再送</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最好先等找到工作或入學，再遞第二次。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "看材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看材料 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Document check</p><div class=\"ap-tags\"><span>流水</span><span>行程</span><span>解釋信</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>風險</dt><dd>哪一項最弱</dd><dt>時機</dt><dd>現在遞還是晚點遞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把行程天數、餘額和離職時間說一下就能看。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "材料協助",
+    "region": "解釋信翻",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">解釋信翻譯 <i>Preparation support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Letter, itinerary and forms</p><div class=\"ap-tags\"><span>解釋信</span><span>行程表</span><span>填表</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>解釋信、行程、申請表</dd><dt>提醒</dt><dd>預約和錄指紋</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不做假材料，不保證出簽。</p>"
+   }
+  ]
+ }
+}

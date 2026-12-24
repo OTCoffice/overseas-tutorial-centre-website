@@ -1,0 +1,203 @@
+{
+ "slug": "direct-phd",
+ "path": "/zh/services/direct-phd/",
+ "name": "本科直博",
+ "en": "PhD Straight After a Bachelor",
+ "titleZh": "本科直接讀博士｜美國、香港、日本沖繩、加拿大、英國、德國、澳洲哪裡收本科生｜海外督導 OTC",
+ "summaryZh": "本科畢業能直接申博士的地區：美國最普遍，香港大學和科大收四年制，日本沖繩科技五年一貫；英國、加拿大、德國要看學系，附條件和準備清單。",
+ "parent": "/zh/services/categories/study/",
+ "shareImageZh": "/assets/social/direct-phd-share-20261224.png",
+ "socialImageVersion": "v=20261224",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "本科直博",
+ "directory": {
+  "title": "本科直博",
+  "subtitle": "哪些地區收本科生，讀幾年，要甚麼條件。",
+  "searchPlaceholder": "搜尋 香港、美國、沖繩",
+  "groupTitle": "本科直博",
+  "tipLabel": "先說清楚",
+  "tip": "各學系規定不同，下列為學校或學系例子，申請前要看當年招生頁。",
+  "tabs": [
+   {
+    "id": "yes",
+    "label": "普遍收"
+   },
+   {
+    "id": "some",
+    "label": "看學系"
+   },
+   {
+    "id": "prep",
+    "label": "申請準備"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "yes",
+    "id": "us",
+    "title": "美國",
+    "region": "最普遍",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最普遍 <i>United States</i></span><span class=\"ap-v ok\">本科可申</span></p><p class=\"ap-en\">Most common route</p><div class=\"ap-tags\"><span>五至七年</span><span>碩士可選</span><span>多有資助</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>史丹佛電機</dt><dd class=\"ap-yes\">本科可申，中途可拿碩士</dd><dt>材料</dt><dd>三封推薦信、兩頁陳述</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大部分理工和社科博士直接收本科生，競爭看科研經歷。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/"
+    },
+    "more": "<h4>中文摘要</h4><p>史丹佛電機系例子：可持本科學歷申請，碩士為可選，通常 5 至 7 年完成；要三封推薦信和最多兩頁陳述，不要求 GRE，沒有公布最低績點。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/\" target=\"_blank\" rel=\"noopener\">第三方：直博整理</a></li></ul>"
+   },
+   {
+    "tab": "yes",
+    "id": "hku",
+    "title": "香港大學",
+    "region": "四年制",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四年制 <i>University of Hong Kong</i></span><span class=\"ap-v ok\">本科可申</span></p><p class=\"ap-en\">Four-year PhD</p><div class=\"ap-tags\"><span>讀四年</span><span>榮譽學士</span><span>研究計劃</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">良好榮譽學士，或授課型碩士</dd><dt>經管學院</dt><dd class=\"ap-score\">一級榮譽或同等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有研究型碩士讀三年，只有本科讀四年。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gradsch.hku.hk/prospective_students/programmes/doctor_of_philosophy"
+    },
+    "more": "<h4>中文摘要</h4><p>港大設三年制和四年制博士。持良好榮譽學士或授課型碩士者可申四年制；已有研究型碩士者可申三年制。經管學院寫明四年制須一級榮譽學士或同等資歷。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://gradsch.hku.hk/prospective_students/programmes/doctor_of_philosophy\" target=\"_blank\" rel=\"noopener\">香港大學：博士學位</a></li><li><a href=\"https://www.fbe.hku.hk/phd/admissions/faq\" target=\"_blank\" rel=\"noopener\">港大經管學院：博士常見問題</a></li></ul>"
+   },
+   {
+    "tab": "yes",
+    "id": "ust",
+    "title": "科技大學",
+    "region": "香港理工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工 <i>HKUST</i></span><span class=\"ap-v ok\">本科可申</span></p><p class=\"ap-en\">Four years with a first degree</p><div class=\"ap-tags\"><span>讀四年</span><span>成績突出</span><span>英語要求</span></div><div class=\"ap-g\"><b>理學院</b><dl><dt>學歷</dt><dd class=\"ap-score\">認可學士且成績突出</dd><dt>年期</dt><dd>只有學士四年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有公布績點線，但「成績突出」通常要排在前面。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bmphd.hkust.edu.hk/admissions/admission-requirements"
+    },
+    "more": "<h4>中文摘要</h4><p>科大商學院博士要求良好的首個學位。理學院要求認可學士且表現突出，或至少一年全日制研究生課程；只有學士者標準年期四年，有相關研究型碩士者三年。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://bmphd.hkust.edu.hk/admissions/admission-requirements\" target=\"_blank\" rel=\"noopener\">科大商學院：博士要求</a></li><li><a href=\"https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/\" target=\"_blank\" rel=\"noopener\">第三方：直博整理</a></li></ul>"
+   },
+   {
+    "tab": "yes",
+    "id": "oist",
+    "title": "沖繩科技",
+    "region": "日本少見",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日本少見 <i>OIST</i></span><span class=\"ap-v ok\">五年一貫</span></p><p class=\"ap-en\">Okinawa Institute of Science and Technology</p><div class=\"ap-tags\"><span>全英授課</span><span>五年</span><span>實驗室輪轉</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>學歷</dt><dd class=\"ap-yes\">學士或碩士都可以</dd><dt>推薦</dt><dd>兩封推薦信要先到</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日本大多數學校要先讀修士，沖繩這所是例外。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/"
+    },
+    "more": "<h4>中文摘要</h4><p>沖繩科學技術大學院大學收學士、碩士或同等學歷，五年制，先做實驗室輪轉；申請前不要聯絡教授求同意，兩封推薦信須在提交前到齊。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/\" target=\"_blank\" rel=\"noopener\">第三方：直博整理</a></li></ul>"
+   },
+   {
+    "tab": "some",
+    "id": "jp",
+    "title": "日本其他",
+    "region": "先讀修士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先讀修士 <i>Japan</i></span><span class=\"ap-v tbd\">五年分兩段</span></p><p class=\"ap-en\">Master stage first</p><div class=\"ap-tags\"><span>博士前期</span><span>兩年</span><span>再升後期</span></div><div class=\"ap-g\"><b>怎麼讀</b><dl><dt>前期</dt><dd>兩年，寫修士論文</dd><dt>後期</dt><dd>三年，拿博士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名字叫博士前期，其實就是碩士，中間還要再審一次。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-graduate-application/"
+    }
+   },
+   {
+    "tab": "some",
+    "id": "uk",
+    "title": "英國",
+    "region": "四年榮譽",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四年榮譽 <i>United Kingdom</i></span><span class=\"ap-v tbd\">少數可以</span></p><p class=\"ap-en\">Integrated or four-year degree</p><div class=\"ap-tags\"><span>一級榮譽</span><span>四年制</span><span>碩博連讀</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>牛津電腦</dt><dd class=\"ap-score\">四年制榮譽一級或高二等</dd><dt>三年制</dt><dd class=\"ap-no\">要加一個碩士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>內地四年本科可以試，但很多人會先讀一年碩士。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/"
+    },
+    "more": "<h4>中文摘要</h4><p>牛津電腦科學博士（2027–28）：四年制榮譽學位一級或較高二等，或三年制同等成績加優良碩士；含一年實習的四年制不算。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/\" target=\"_blank\" rel=\"noopener\">第三方：直博整理</a></li></ul>"
+   },
+   {
+    "tab": "some",
+    "id": "ca",
+    "title": "加拿大",
+    "region": "看學系",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看學系 <i>Canada</i></span><span class=\"ap-v tbd\">例外才收</span></p><p class=\"ap-en\">Direct entry by unit</p><div class=\"ap-tags\"><span>五年制</span><span>平均 A-</span><span>要導師</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>多倫多大學</dt><dd class=\"ap-score\">平均 A- 以上、有研究能力</dd><dt>卑詩大學機械</dt><dd class=\"ap-score\">80 分以上，例外才收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>更多人是先讀碩士，第二年再轉博士。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/"
+    },
+    "more": "<h4>中文摘要</h4><p>多倫多大學只有部分學系設直接入學，五年制，相關課程平均至少 A-，並要兩封有力推薦。卑詩大學機械系只作例外批准，要整體 A 級（該校 80 分以上）並已有導師；社會學系不設直接入學。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/\" target=\"_blank\" rel=\"noopener\">第三方：直博整理</a></li></ul>"
+   },
+   {
+    "tab": "some",
+    "id": "de",
+    "title": "德國",
+    "region": "多數不收",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多數不收 <i>Germany</i></span><span class=\"ap-v no\">例外批准</span></p><p class=\"ap-en\">Exceptional cases</p><div class=\"ap-tags\"><span>要碩士</span><span>例外審批</span><span>先找導師</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>科隆大學</dt><dd class=\"ap-no\">只有本科屬例外情況</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想去歐洲，盯緊奧地利 ISTA 這類收本科生的項目更實際。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/"
+    },
+    "more": "<h4>中文摘要</h4><p>科隆大學通常期望高於平均的碩士級學位，只有學士者須特別優秀，並可能要補碩士課。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://laplace.expert/en/apply/blog/117-phd-with-only-a-bachelors-degree-direct-entry-masters-requirements-and-how-to-ch/\" target=\"_blank\" rel=\"noopener\">第三方：直博整理</a></li><li><a href=\"/zh/services/europe-funded-phd/\" target=\"_blank\" rel=\"noopener\">OTC：受薪博士</a></li></ul>"
+   },
+   {
+    "tab": "some",
+    "id": "au",
+    "title": "澳洲",
+    "region": "一級榮譽",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一級榮譽 <i>Australia</i></span><span class=\"ap-v tbd\">看榮譽學位</span></p><p class=\"ap-en\">Honours required</p><div class=\"ap-tags\"><span>榮譽學士</span><span>有論文</span><span>等值評定</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>學歷</dt><dd class=\"ap-score\">一級榮譽或同等</dd><dt>本科論文</dt><dd class=\"ap-tbd\">佔比要夠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>普通三年學士不行。四年本科有畢業論文的可以送評。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://tesify.app/can-you-do-a-phd-without-a-masters-2026/"
+    },
+    "more": "<h4>中文摘要</h4><p>第三方整理：澳洲可憑一級榮譽學士申請博士，等值與否由大學評定。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://tesify.app/can-you-do-a-phd-without-a-masters-2026/\" target=\"_blank\" rel=\"noopener\">第三方：直博整理</a></li></ul>"
+   },
+   {
+    "tab": "some",
+    "id": "cn",
+    "title": "內地直博",
+    "region": "推免為主",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">推免為主 <i>Mainland China</i></span><span class=\"ap-v tbd\">要推免</span></p><p class=\"ap-en\">Recommended students</p><div class=\"ap-tags\"><span>推免資格</span><span>五年</span><span>夏令營</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>途徑</dt><dd class=\"ap-yes\">大三夏令營加推免</dd><dt>統考</dt><dd class=\"ap-no\">一般不能直接考博士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有保研資格的同學先看這條，資助和導師都比較穩。</p>"
+   },
+   {
+    "tab": "prep",
+    "id": "res",
+    "title": "科研經歷",
+    "region": "最看重",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最看重 <i>Research</i></span><span class=\"ap-v ok\">先補這個</span></p><p class=\"ap-en\">What matters most</p><div class=\"ap-tags\"><span>畢業論文</span><span>實驗室</span><span>會議海報</span></div><div class=\"ap-g\"><b>要有</b><dl><dt>一</dt><dd class=\"ap-yes\">一段超過半年的研究</dd><dt>二</dt><dd>能講清楚你做了哪一塊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有碩士論文，教授只能看你的本科研究。</p>"
+   },
+   {
+    "tab": "prep",
+    "id": "time",
+    "title": "時間表",
+    "region": "提早一年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">提早一年 <i>Timeline</i></span><span class=\"ap-v ok\">照表走</span></p><p class=\"ap-en\">One year ahead</p><div class=\"ap-tags\"><span>春天找方向</span><span>秋天遞件</span><span>冬天截止</span></div><div class=\"ap-g\"><b>安排</b><dl><dt>三至六月</dt><dd>定題目、看教授論文</dd><dt>七至九月</dt><dd>考英語、約推薦信</dd><dt>十至一月</dt><dd>遞件和面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>美國和香港多在十二月到一月截止，今年趕不上就準備下一輪。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "看能否直",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看能否直博 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Profile review</p><div class=\"ap-tags\"><span>成績單</span><span>研究</span><span>英語</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>路線</dt><dd>直博還是先讀碩士</dd><dt>地區</dt><dd>哪幾個地方最有機會</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把專業、均分和研究經歷發來就能看。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "博士申請",
+    "region": "研究計劃",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">研究計劃 <i>Application support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Proposal, CV and interview</p><div class=\"ap-tags\"><span>研究計劃</span><span>簡歷</span><span>面試練習</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>研究計劃、簡歷、導師郵件</dd><dt>面試</dt><dd>模擬問答</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不保證錄取和獎學金。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/phd-application-coaching/"
+    }
+   }
+  ]
+ }
+}
