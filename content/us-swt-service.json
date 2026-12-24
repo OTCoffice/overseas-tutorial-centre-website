@@ -10,11 +10,15 @@
   "socialImageSource": "share-only",
   "directory": {
     "title": "美國SWT",
-    "subtitle": "比較申請資格、主辦機構、職位、費用與退款，安排面試、行前準備及同行互助。",
+    "subtitle": "比較申請資格、主辦機構、職位、費用與退款；額滿或已畢業，另有六個替代方向。",
     "tabs": [
       {
         "id": "eligibility",
         "label": "資格"
+      },
+      {
+        "id": "after",
+        "label": "額滿替代"
       },
       {
         "id": "jobs",
@@ -51,6 +55,72 @@
         "tab": "eligibility",
         "title": "畢業時點",
         "desc": "<p>最後一年學生並非一律被排除；按申請時的全日制學籍及聯邦規則，由 sponsor 核對實際資格與時間安排。已畢業後才申請者，不宜先假設仍符合 SWT。</p><p><a href=\"https://www.ecfr.gov/current/title-22/chapter-I/subchapter-G/part-62/subpart-B/section-62.32\">22 CFR §62.32</a>。SWT 與專業實習 J-1 Intern 是不同類別。</p>"
+      },
+      {
+        "tab": "after",
+        "id": "after-grad",
+        "title": "應屆候補",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國暑期打工 <i>Summer Work Travel</i></span><span class=\"ap-v tbd\">看名額</span></p><p class=\"ap-en\">Final-year students</p><div class=\"ap-tags\"><span>應屆可報</span><span>問候補</span><span>六至九月</span></div><div class=\"ap-g\"><b>先確認</b><dl><dt>應屆生</dt><dd class=\"ap-yes\">台灣有渠道收 2027 年應屆畢業生</dd><dt>學籍</dt><dd class=\"ap-tbd\">2026 年 9 月至 2027 年 6 月須全職在學</dd><dt>已畢業</dt><dd class=\"ap-no\">畢業後才報名就不符合</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒畢業就還有資格，問每一家時直接問有沒有候補，不要只問滿了沒。</p>",
+        "more": "<p>台灣一家渠道的 2027 年辦法列明 18–28 歲、全職在學，包含 2027 年應屆畢業生，報名至額滿為止；在職專班、空中大學、假日班不收。</p><p>各渠道餘額隨時變，本頁不列即時名額。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://www.cieetaiwan.org.tw/public/web_page.aspx?id=135\" target=\"_blank\" rel=\"noopener\">台灣渠道 2027 申請辦法</a></li></ul>",
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=2027%20%E5%B9%B4%E6%87%89%E5%B1%86%E7%95%A2%E6%A5%AD%EF%BC%8C%E6%83%B3%E5%8E%BB%E7%BE%8E%E5%9C%8B%E6%9A%91%E6%9C%9F%E6%89%93%E5%B7%A5%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E7%9C%8B%E9%82%84%E6%9C%89%E4%BB%80%E9%BA%BC%E6%A9%9F%E6%9C%83%E3%80%82%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "id": "after-camp",
+        "title": "營地帶隊",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國夏令營 <i>Camp Counselor</i></span><span class=\"ap-v ok\">不限在學</span></p><p class=\"ap-en\">Work with children at a summer camp</p><div class=\"ap-tags\"><span>滿十八歲</span><span>多數包食宿</span><span>約兩個月</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>身份</dt><dd class=\"ap-yes\">大專生、青年工作者、教師或有專長的人</dd><dt>英文</dt><dd class=\"ap-tbd\">要能帶小朋友活動，面試考口說</dd><dt>內容</dt><dd>帶活動、照顧營員，不是旅遊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同樣是夏天去美國，畢業了也有機會，但要喜歡小孩、敢開口講英文。</p>",
+        "more": "<p>屬另一類交流簽證，不要求在學。每年 10 月至隔年初是營地面試較集中的時段，越晚選擇越少。</p><p>廚房、清潔等後勤崗位屬暑期打工類別，仍要學生身份。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://opportunitiesnexus.com/camp-america/\" target=\"_blank\" rel=\"noopener\">2027 年招募說明</a></li><li><a href=\"https://xpath.info/eligibility\" target=\"_blank\" rel=\"noopener\">資格說明</a></li></ul>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-camp-work/"
+        }
+      },
+      {
+        "tab": "after",
+        "id": "after-intern",
+        "title": "專業實習",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國企業實習 <i>J-1 Intern</i></span><span class=\"ap-v ok\">畢業一年內</span></p><p class=\"ap-en\">Internship related to your degree</p><div class=\"ap-tags\"><span>最長一年</span><span>要對科系</span><span>先找公司</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>時間</dt><dd class=\"ap-yes\">畢業後 12 個月內開始</dd><dt>長度</dt><dd class=\"ap-yes\">最長 12 個月</dd><dt>內容</dt><dd class=\"ap-tbd\">須與所讀科系相關，有培訓計畫</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>時間比暑期打工長，履歷也更好看，難在先找到願意收的公司。</p>",
+        "more": "<p>在學或畢業未滿 12 個月都可申請，由指定主辦機構審核並簽發文件。酒店餐飲科系常見，其他科系要看公司。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://www.americanimmigrationcouncil.org/exchange-visitor/\" target=\"_blank\" rel=\"noopener\">實習資格</a></li></ul>",
+        "secondary": {
+          "label": "免費評估",
+          "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E7%BE%8E%E5%9C%8B%E5%B0%88%E6%A5%AD%E5%AF%A6%E7%BF%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%95%A2%E6%A5%AD%E5%B9%B4%E6%9C%88%EF%BC%9A%0A%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E7%A8%8B%E5%BA%A6%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "after",
+        "id": "after-canada",
+        "title": "加拿大",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v tbd\">抽籤</span></p><p class=\"ap-en\">Pool opens 18 January 2027</p><div class=\"ap-tags\"><span>一月入池</span><span>十八至三十五</span><span>不用在學</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>入池</dt><dd class=\"ap-fee\">1 月 18 日開放（留學機構整理）</dd><dt>名額</dt><dd class=\"ap-tbd\">台灣約 900 個</dd><dt>財力</dt><dd class=\"ap-fee\">2,500 加幣</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一月就能入池，不花多少時間，先排進去再想其他。</p>",
+        "more": "<p>一生一次，可停留最長 12 個月，18 至 35 歲。男生留意兵役。外交部列約 1,000 名，實際按每年互惠名額。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://youthtaiwan.mofa.gov.tw/WorkingHoliday/Cus_WHNation.aspx?n=6386&s=113459\" target=\"_blank\" rel=\"noopener\">外交部青年度假打工</a></li></ul>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/canada-working-holiday/"
+        }
+      },
+      {
+        "tab": "after",
+        "id": "after-australia",
+        "title": "澳洲",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working Holiday</i></span><span class=\"ap-v ok\">不用抽籤</span></p><p class=\"ap-en\">No quota, apply all year</p><div class=\"ap-tags\"><span>全年可辦</span><span>十八至三十</span><span>最長三年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-yes\">沒有上限</dd><dt>財力</dt><dd class=\"ap-fee\">約 5,000 澳幣，另備回程機票</dd><dt>延長</dt><dd class=\"ap-tbd\">做滿指定工作可續第二、第三年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想畢業就出發，這個最穩，不用跟人搶。</p>",
+        "more": "<p>同一雇主一般最多工作 6 個月。第一年簽證有效期 12 個月。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://study-diy.com.tw/articles/2214\" target=\"_blank\" rel=\"noopener\">2027 各國打工度假整理</a></li></ul>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-working-holiday/"
+        }
+      },
+      {
+        "tab": "after",
+        "id": "after-uk",
+        "title": "英國",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">青年交流 <i>Youth Mobility Scheme</i></span><span class=\"ap-v tbd\">抽籤</span></p><p class=\"ap-en\">Two-year visa by ballot</p><div class=\"ap-tags\"><span>二月登記</span><span>七月再抽</span><span>可待兩年</span></div><div class=\"ap-g\"><b>主要條件</b><dl><dt>名額</dt><dd class=\"ap-tbd\">每年約 1,000 個：2 月 800、7 月 200</dd><dt>年齡</dt><dd class=\"ap-yes\">18 至 30 歲</dd><dt>期限</dt><dd class=\"ap-yes\">兩年，不綁雇主</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>登記抽籤門檻低，二月記得去登記一次。</p>",
+        "more": "<p>2026 年第一輪在 2 月 10 至 12 日；2027 年日期待英國政府公布。</p><p class=\"cd-source\">核對：2026-12-24。中文整理，以主辦機構及各國當期公告為準。</p><ul><li><a href=\"https://greatstudyabroad.com/%E9%81%8A%E7%95%99%E5%AD%B8%E6%99%BA%E5%BA%AB/%E8%8B%B1%E5%9C%8B%E6%89%93%E5%B7%A5%E5%BA%A6%E5%81%87/\" target=\"_blank\" rel=\"noopener\">英國打工度假整理</a></li></ul>",
+        "secondary": {
+          "label": "查看專頁",
+          "href": "/zh/work-travel-alliance/uk/"
+        }
       },
       {
         "tab": "jobs",
