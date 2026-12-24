@@ -175,6 +175,7 @@ require('./scripts/render-psychology-bachelor.cjs');
 require('./scripts/render-ecology-masters.cjs');
 require('./scripts/render-agriculture-masters.cjs');
 require('./scripts/render-architecture.cjs');
+require('./scripts/render-game-design.cjs');
 require('./scripts/render-card-service.cjs')('korea-permanent-residence');
 require('./scripts/render-card-service.cjs')('uk-primary-teacher');
 require('./scripts/render-card-service.cjs')('australia-482-progress');
