@@ -60,7 +60,7 @@ module.exports = [
  { slug:'lithuania', zh:'立陶宛', en:'Lithuania', area:'eu', sec:'north', file:1, v:['ok','中低學費'], range:'約 €3,500–9,000／年', fee:'本科約 €3,500–5,000；碩士約 €4,500–9,000／年（第三方）', len:'本科 3–4 年；碩士 2 年', req:'英語證明，按課程', lang:'英語較多', pay:'gen',
    feeRows:[['本科','約 €3,500–5,000／年（第三方）'],['碩士','約 €4,500–9,000／年（第三方）']], reqRows:[['學院','應用學院可讀職業本科，門檻較低'],['語言','英語課程看英語成績']],
    hl:'維爾紐斯大學名氣大，應用學院可作穩妥選項。', src:[], pick:[], links:[] },
- { slug:'iceland', zh:'冰島', en:'Iceland', area:'eu', sec:'north', file:1, v:['tbd','2027 起收費'], range:'2027 秋季起公立大學收學費', fee:'2027 秋季起對非歐盟生收學費，以官網為準', len:'本科 3 年；碩士 2 年', req:'英授碩士雅思 6.5；本科多為冰島語', lang:'冰島語／英語', pay:'gen',
+ { slug:'iceland', shareDate:'20261224', zh:'冰島', en:'Iceland', area:'eu', sec:'north', file:1, v:['tbd','2027 起收費'], range:'2027 秋季起公立大學收學費', fee:'2027 秋季起對非歐盟生收學費，以官網為準', len:'本科 3 年；碩士 2 年', req:'英授碩士雅思 6.5；本科多為冰島語', lang:'冰島語／英語', pay:'gen',
    feeRows:[['公立大學','2027 秋季起對非歐盟生收學費，按專業'],['冰島大學','學費按專業，另有處理費 ISK 20,000；學費 7 月 4 日前繳清'],['生活資金','學生居留每月約 ISK 260,000，一年約 ISK 312 萬']], reqRows:[['截止','農業大學、雷克雅未克大學 1 月 31 日；冰島大學 2 月 1 日'],['語言','英授課程雅思 6.5 起，本科多為冰島語；讀完學位可申請最長 18 個月求職居留']],
    hl:'冰島大學不與外部中介合作，要由學生本人在校網遞交；OTC 幫你選課、改文書、備居留材料。', src:[['冰島大學學費說明','https://english.hi.is/node/3895'],['冰島大學截止日','https://english.hi.is/study/apply/application-deadline'],['冰島大學：中介說明','https://english.hi.is/node/34120'],['冰島移民局學生居留','https://island.is/en/residence-permit-students/requirements']], pick:[], links:[['冰島嚮導','/zh/services/iceland-outdoor-guide/','冰川嚮導課程、短訓和證書'],['冰島留學','/zh/countries/iceland/','申請說明'],['北歐留學','/zh/countries/nordic/','挪威、瑞典、丹麥、芬蘭'],['芬蘭留學','/zh/study-in-finland/','芬蘭申請']] },
 

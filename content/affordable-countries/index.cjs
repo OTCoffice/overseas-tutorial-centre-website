@@ -120,7 +120,7 @@ function page(m) {
   if (tabs.length > 9) throw Error('tabs ' + m.slug);
 
   const paid = m.pay !== 'free', price = paid ? PAY[m.pay][0].replace('代辦 ', '') : '';
-  const cover = `/assets/social/affordable-${m.slug}-share-20261223.png`;
+  const cover = `/assets/social/affordable-${m.slug}-share-${m.shareDate || '20261223'}.png`;
   const a = { slug: 'affordable-' + m.slug, path: m.path, name: m.name, sub: `${m.zh}平價留學 · ${n} 所院校`, titleZh: `${m.zh}平價留學｜${n} 所${m.kind}學費、專業與申請｜海外督導 OTC`,
     summary: `${m.range}。${m.hl}`, summaryZh: `${m.zh}平價留學專區：${n} 所院校的學費、學制、入學要求、強項專業，附收費規則與申請代辦。${m.hl}`,
     audience: '', items: [], materials: '最高學歷及成績單、語言成績、想讀專業、每年預算、計劃入學時間。', related: BASE, relatedName: '平價留學', relatedLinks: m.links.slice(0, 3).map(l => [l[1], l[0]]),
