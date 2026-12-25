@@ -1,0 +1,1389 @@
+{
+ "route": "/zh/subject-planning/sports-leisure/",
+ "path": "/zh/subject-planning/sports-leisure/",
+ "file": "zh/subject-planning/sports-leisure/index.html",
+ "slug": "sports-leisure",
+ "checked": "2026-12-25",
+ "count": 30,
+ "titleZh": "運動休閒系推薦｜台灣、香港、英國、澳紐、加拿大 30 個運動休閒與運動管理本科：學費、成績、英文｜海外督導 OTC",
+ "summaryZh": "運動休閒與運動管理本科 30 個：台灣 12 所大學科系，香港、英國、澳洲、紐西蘭、加拿大課程，列學費、成績、英文要求和截止日。",
+ "shareImageZh": "/assets/social/sports-leisure-share-20261225.png",
+ "socialImageVersion": "v=20261225-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "運動休閒",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "30 個運動休閒與運動管理本科。右上角為 QS 2027 世界大學綜合排名，沒查到的不寫。精選名單，非完整名冊。",
+  "searchPlaceholder": "學校、城市、方向",
+  "tipLabel": "先說結論",
+  "tip": "想做場館、活動選休閒管理；喜歡生理、訓練選運動科學。台灣國立一學期約 NT$2.3 萬到 2.5 萬，出國先算好四年預算。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "rule",
+    "label": "先看規則"
+   },
+   {
+    "id": "tw",
+    "label": "台灣院校"
+   },
+   {
+    "id": "hk",
+    "label": "香港院校"
+   },
+   {
+    "id": "uk",
+    "label": "英國院校"
+   },
+   {
+    "id": "au",
+    "label": "澳紐院校"
+   },
+   {
+    "id": "ca",
+    "label": "加拿大"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "rule",
+    "label": "先看規則",
+    "desc": "方向、時間、出路",
+    "heroNote": "",
+    "anchor": "sec-rule"
+   },
+   {
+    "id": "north",
+    "label": "北東離島",
+    "desc": "臺北、桃園、宜蘭、花東、金門",
+    "heroNote": "",
+    "anchor": "sec-north"
+   },
+   {
+    "id": "south",
+    "label": "中南部",
+    "desc": "臺中、南投、彰化、高雄、屏東",
+    "heroNote": "",
+    "anchor": "sec-south"
+   },
+   {
+    "id": "hk",
+    "label": "香港",
+    "desc": "非本地生學費，用學測可申請",
+    "heroNote": "",
+    "anchor": "sec-hk"
+   },
+   {
+    "id": "uk",
+    "label": "英國",
+    "desc": "三年或四年，9 月入學",
+    "heroNote": "",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "au",
+    "label": "澳洲",
+    "desc": "運動管理和運動科學都有",
+    "heroNote": "",
+    "anchor": "sec-au"
+   },
+   {
+    "id": "nz",
+    "label": "紐西蘭",
+    "desc": "運動發展、社區運動",
+    "heroNote": "",
+    "anchor": "sec-nz"
+   },
+   {
+    "id": "ca",
+    "label": "加拿大",
+    "desc": "遊憩與休閒研究",
+    "heroNote": "",
+    "anchor": "sec-ca"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費評估、收費、相關專頁",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-pick",
+    "region": "先看這張",
+    "title": "先分方向",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">名字像，讀的不同 <i>Two directions</i></span><span class=\"ap-v tbd\">先分清</span></p><p class=\"ap-en\">Management or science</p><div class=\"ap-tags\"><span>休閒管理</span><span>運動科學</span><span>觀光遊憩</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>休閒管理</dt><dd class=\"ap-yes\">活動、場館、行銷，文科生好上手</dd><dt>運動科學</dt><dd class=\"ap-tbd\">生理、解剖、數據，理科要行</dd><dt>觀光遊憩</dt><dd class=\"ap-tbd\">偏旅遊餐旅，運動比重低</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名前先看必修課表，別只看系名。</p>",
+    "more": "<h4>說明</h4><p>這是一般整理，各系課程以學校當年公布的課表為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-both",
+    "region": "先看這張",
+    "title": "台灣出國一起排",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩邊可以同時申請 <i>Apply to both</i></span><span class=\"ap-v ok\">可以並行</span></p><p class=\"ap-en\">Timeline for 2027 entry</p><div class=\"ap-tags\"><span>港校 1 月</span><span>英國 1 月</span><span>澳紐較晚</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>香港中文大學</dt><dd class=\"ap-no\">常規輪 1 月 7 日</dd><dt>英國大學</dt><dd class=\"ap-no\">1 月 13 日</dd><dt>高雄大學備審</dt><dd class=\"ap-yes\">5 月 4 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學測考完再看國外，英國和香港會很趕，今年就先抓澳洲和紐西蘭。</p>",
+    "more": "<h4>說明</h4><p>英國本科多數不直接收台灣高中文憑，常要先讀一年預科，或用其他國際學歷。實際要看學校審核。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-job",
+    "region": "先看這張",
+    "title": "讀完做什麼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">證照和實習比系名重要 <i>After the degree</i></span><span class=\"ap-v tbd\">要配證照</span></p><p class=\"ap-en\">Careers</p><div class=\"ap-tags\"><span>場館管理</span><span>賽事活動</span><span>健身指導</span></div><div class=\"ap-g\"><b>常見去向</b><dl><dt>場館、賽事</dt><dd class=\"ap-yes\">在學就去打工、當志工</dd><dt>教練、健身</dt><dd class=\"ap-tbd\">要另外考證照</dd><dt>體育老師</dt><dd class=\"ap-no\">要修教育學程，出國讀還要辦學歷採認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大一就開始累積活動經驗，畢業好找很多。</p>",
+    "more": "<h4>說明</h4><p>這是一般整理，不代表就業保證。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "tw",
+    "id": "sp-ntpu",
+    "region": "",
+    "title": "國立臺北大學",
+    "en": "National Taipei University",
+    "loc": "新北 New Taipei",
+    "badge": "",
+    "prog": "休閒運動管理學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "100.00%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立臺北大學 National Taipei University</h4><p>休閒運動管理學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：100.00%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>公立綜合大學，偏管理方向。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "tw",
+    "id": "sp-ntsu",
+    "region": "",
+    "title": "國立體育大學",
+    "en": "National Taiwan Sport University",
+    "loc": "桃園 Taoyuan",
+    "badge": "",
+    "prog": "休閒產業經營學系",
+    "rows": [
+     [
+      "學費",
+      "NT$24,645／學期"
+     ],
+     [
+      "註冊率",
+      "100.00%（114 學年）"
+     ],
+     [
+      "學測",
+      "國文、英文、社會"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立體育大學 National Taiwan Sport University</h4><p>休閒產業經營學系</p><ul><li>學費：NT$24,645／學期</li><li>註冊率：100.00%（114 學年）</li><li>學測：國文、英文、社會</li><li>學制：4 年</li></ul><p>116 學年申請入學一般生 12 名，繁星 13 名，在校排名前 50%。學費含電腦費及團保。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li><li><a href=\"https://unews.com.tw/School/Department/40/989\" target=\"_blank\" rel=\"noopener\">116 學年分則</a></li><li><a href=\"https://aca.ntsu.edu.tw/p/412-1004-1048.php?Lang=zh-tw\" target=\"_blank\" rel=\"noopener\">學校教育支出估算</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "tw",
+    "id": "sp-niu",
+    "region": "",
+    "title": "國立宜蘭大學",
+    "en": "National Ilan University",
+    "loc": "宜蘭 Yilan",
+    "badge": "",
+    "prog": "休閒產業與健康促進學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "100.00%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立宜蘭大學 National Ilan University</h4><p>休閒產業與健康促進學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：100.00%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>把休閒產業和健康促進放在一起讀。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "tw",
+    "id": "sp-dhu",
+    "region": "",
+    "title": "國立東華大學",
+    "en": "National Dong Hwa University",
+    "loc": "花蓮 Hualien",
+    "badge": "",
+    "prog": "觀光暨休閒遊憩學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "89.80%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立東華大學 National Dong Hwa University</h4><p>觀光暨休閒遊憩學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：89.80%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>偏觀光遊憩。同校另有體育與運動科學系，想走訓練或體育教學可一起看。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "tw",
+    "id": "sp-nttu",
+    "region": "",
+    "title": "國立臺東大學",
+    "en": "National Taitung University",
+    "loc": "臺東 Taitung",
+    "badge": "",
+    "prog": "身心整合與運動休閒產業學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "100.00%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立臺東大學 National Taitung University</h4><p>身心整合與運動休閒產業學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：100.00%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>運動、身心健康和休閒產業一起讀。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "north",
+    "tab": "tw",
+    "id": "sp-nqu",
+    "region": "",
+    "title": "國立金門大學",
+    "en": "National Quemoy University",
+    "loc": "金門 Kinmen",
+    "badge": "",
+    "prog": "運動與休閒學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "74.29%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立金門大學 National Quemoy University</h4><p>運動與休閒學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：74.29%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>註冊率較低，可當保底選項看。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "tw",
+    "id": "sp-ntus",
+    "region": "",
+    "title": "國立臺灣體育運動大學",
+    "en": "National Taiwan University of Sport",
+    "loc": "臺中 Taichung",
+    "badge": "",
+    "prog": "休閒運動學系",
+    "rows": [
+     [
+      "學費",
+      "NT$22,980／學期（110 學年基準）"
+     ],
+     [
+      "註冊率",
+      "98.08%（114 學年）"
+     ],
+     [
+      "學測",
+      "國文、英文"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立臺灣體育運動大學 National Taiwan University of Sport</h4><p>休閒運動學系</p><ul><li>學費：NT$22,980／學期（110 學年基準）</li><li>註冊率：98.08%（114 學年）</li><li>學測：國文、英文</li><li>學制：4 年</li></ul><p>115 學年申請入學一般生 15 名。運動績優另有獨立招生。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li><li><a href=\"https://www.unews.com.tw/Newschool/Department/44/1037\" target=\"_blank\" rel=\"noopener\">115 學年分則</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "tw",
+    "id": "sp-ncnu",
+    "region": "",
+    "title": "國立暨南國際大學",
+    "en": "National Chi Nan University",
+    "loc": "南投 Nantou",
+    "badge": "",
+    "prog": "觀光休閒與餐旅管理學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "97.10%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立暨南國際大學 National Chi Nan University</h4><p>觀光休閒與餐旅管理學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：97.10%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>觀光、休閒、餐旅一起讀，運動比重較低。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "tw",
+    "id": "sp-nuk",
+    "region": "",
+    "title": "國立高雄大學",
+    "en": "National University of Kaohsiung",
+    "loc": "高雄 Kaohsiung",
+    "badge": "",
+    "prog": "運動健康與休閒學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "96.97%（114 學年）"
+     ],
+     [
+      "學測",
+      "國文、英文"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立高雄大學 National University of Kaohsiung</h4><p>運動健康與休閒學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：96.97%（114 學年）</li><li>學測：國文、英文</li><li>學制：4 年</li></ul><p>116 學年申請入學一般生 31 名，考試分發 21 名；備審 5 月 4 日截止，甄試 5 月 21、22 日。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li><li><a href=\"https://www.unews.com.tw/Newschool/Department/17/549\" target=\"_blank\" rel=\"noopener\">116 學年分則</a></li><li><a href=\"https://chss.nuk.edu.tw/p/412-1041-3001.php\" target=\"_blank\" rel=\"noopener\">學系介紹</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "tw",
+    "id": "sp-nptu",
+    "region": "",
+    "title": "國立屏東大學",
+    "en": "National Pingtung University",
+    "loc": "屏東 Pingtung",
+    "badge": "",
+    "prog": "休閒事業經營學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "89.13%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>國立屏東大學 National Pingtung University</h4><p>休閒事業經營學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：89.13%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>偏休閒事業經營。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "tw",
+    "id": "sp-usc",
+    "region": "",
+    "title": "實踐大學",
+    "en": "Shih Chien University",
+    "loc": "高雄 Kaohsiung",
+    "badge": "",
+    "prog": "休閒產業管理學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "88.46%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>實踐大學 Shih Chien University</h4><p>休閒產業管理學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：88.46%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>私立大學，高雄校區。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "south",
+    "tab": "tw",
+    "id": "sp-dyu",
+    "region": "",
+    "title": "大葉大學",
+    "en": "Da-Yeh University",
+    "loc": "彰化 Changhua",
+    "badge": "",
+    "prog": "觀光休閒學系",
+    "rows": [
+     [
+      "學費",
+      "以學校公告為準"
+     ],
+     [
+      "註冊率",
+      "86.05%（114 學年）"
+     ],
+     [
+      "學測",
+      "見當年分則"
+     ],
+     [
+      "學制",
+      "4 年"
+     ]
+    ],
+    "more": "<h4>大葉大學 Da-Yeh University</h4><p>觀光休閒學系</p><ul><li>學費：以學校公告為準</li><li>註冊率：86.05%（114 學年）</li><li>學測：見當年分則</li><li>學制：4 年</li></ul><p>私立大學，偏觀光休閒。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.unews.com.tw/Search/Group?type=1&group=179\" target=\"_blank\" rel=\"noopener\">大學問科系資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "sp-cuhk",
+    "region": "",
+    "title": "香港中文大學",
+    "en": "The Chinese University of Hong Kong",
+    "loc": "香港 Hong Kong",
+    "badge": "QS 第 18",
+    "prog": "人體運動科學與健康研究理學士 BSc in Human Movement Science and Health Studies",
+    "rows": [
+     [
+      "學費",
+      "HK$230,000／年（2027/28）"
+     ],
+     [
+      "學制",
+      "4 年"
+     ],
+     [
+      "成績",
+      "學測英文前 13%"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 80"
+     ],
+     [
+      "截止",
+      "1 月 7 日"
+     ]
+    ],
+    "more": "<h4>香港中文大學 The Chinese University of Hong Kong</h4><p>人體運動科學與健康研究理學士 BSc in Human Movement Science and Health Studies</p><ul><li>學費：HK$230,000／年（2027/28）</li><li>學制：4 年</li><li>成績：學測英文前 13%</li><li>英文：雅思 6.0；托福 80</li><li>截止：1 月 7 日</li></ul><p>偏運動科學與健康。可申請與北京體育大學合辦的雙學位。截止日為國際生常規輪，出自第三方整理，報名前先核對。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://spe.cuhk.edu.hk/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://admission.cuhk.edu.hk/fees-financing-your-studies/fees/\" target=\"_blank\" rel=\"noopener\">學費</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "sp-hkbu",
+    "region": "",
+    "title": "香港浸會大學",
+    "en": "Hong Kong Baptist University",
+    "loc": "香港 Hong Kong",
+    "badge": "QS 第 216",
+    "prog": "體育及康樂管理文學士 BA (Hons) in Physical Education and Recreation Management",
+    "rows": [
+     [
+      "學費",
+      "HK$240,000／年（2027/28，第三方）"
+     ],
+     [
+      "學制",
+      "4 年"
+     ],
+     [
+      "成績",
+      "台灣學測門檻以學校公布為準"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 79"
+     ],
+     [
+      "截止",
+      "以學校公布為準"
+     ]
+    ],
+    "more": "<h4>香港浸會大學 Hong Kong Baptist University</h4><p>體育及康樂管理文學士 BA (Hons) in Physical Education and Recreation Management</p><ul><li>學費：HK$240,000／年（2027/28，第三方）</li><li>學制：4 年</li><li>成績：台灣學測門檻以學校公布為準</li><li>英文：雅思 6.0；托福 79</li><li>截止：以學校公布為準</li></ul><p>和休閒管理最對口的香港課程。本地生 2026 年取錄 29 人，名額不多。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://admissions.hkbu.edu.hk/\" target=\"_blank\" rel=\"noopener\">大學招生處</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "sp-lboro",
+    "region": "",
+    "title": "羅浮堡大學",
+    "en": "Loughborough University",
+    "loc": "羅浮堡 Loughborough",
+    "badge": "QS 第 203",
+    "prog": "運動管理 Sport Management BSc (Hons)",
+    "rows": [
+     [
+      "學費",
+      "£28,000／年"
+     ],
+     [
+      "學制",
+      "3 年；帶實習 4 年"
+     ],
+     [
+      "成績",
+      "A-Level AAB"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 88"
+     ],
+     [
+      "截止",
+      "1 月 13 日"
+     ]
+    ],
+    "more": "<h4>羅浮堡大學 Loughborough University</h4><p>運動管理 Sport Management BSc (Hons)</p><ul><li>學費：£28,000／年</li><li>學制：3 年；帶實習 4 年</li><li>成績：A-Level AAB</li><li>英文：雅思 6.5；托福 88</li><li>截止：1 月 13 日</li></ul><p>學校的運動類學科長期名列全球前茅。運動學院和商學院合開，不要求指定科目。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.lboro.ac.uk/study/undergraduate/courses/sport-management/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "sp-bath",
+    "region": "",
+    "title": "巴斯大學",
+    "en": "University of Bath",
+    "loc": "巴斯 Bath",
+    "badge": "QS 第 125",
+    "prog": "運動管理與教練 Sport Management and Coaching BSc (Hons)",
+    "rows": [
+     [
+      "學費",
+      "£25,400／年（2026，第三方）"
+     ],
+     [
+      "學制",
+      "3 年；帶實習 4 年"
+     ],
+     [
+      "成績",
+      "A-Level AAB"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 90"
+     ],
+     [
+      "截止",
+      "1 月 13 日"
+     ]
+    ],
+    "more": "<h4>巴斯大學 University of Bath</h4><p>運動管理與教練 Sport Management and Coaching BSc (Hons)</p><ul><li>學費：£25,400／年（2026，第三方）</li><li>學制：3 年；帶實習 4 年</li><li>成績：A-Level AAB</li><li>英文：雅思 6.5；托福 90</li><li>截止：1 月 13 日</li></ul><p>管理和教練都學，不要求讀過體育。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.bachelorsportal.com/studies/317867/sport-management-and-coaching.html\" target=\"_blank\" rel=\"noopener\">課程整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "sp-edin",
+    "region": "",
+    "title": "愛丁堡大學",
+    "en": "The University of Edinburgh",
+    "loc": "愛丁堡 Edinburgh",
+    "badge": "QS 第 35",
+    "prog": "運動管理 Sport Management BSc (Hons)",
+    "rows": [
+     [
+      "學費",
+      "£28,000／年（第三方）"
+     ],
+     [
+      "學制",
+      "4 年"
+     ],
+     [
+      "成績",
+      "蘇格蘭高等 ABBB"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 92"
+     ],
+     [
+      "截止",
+      "1 月 13 日"
+     ]
+    ],
+    "more": "<h4>愛丁堡大學 The University of Edinburgh</h4><p>運動管理 Sport Management BSc (Hons)</p><ul><li>學費：£28,000／年（第三方）</li><li>學制：4 年</li><li>成績：蘇格蘭高等 ABBB</li><li>英文：雅思 6.5；托福 92</li><li>截止：1 月 13 日</li></ul><p>大二有專業實習，大三可以出國交換。這所代辦另行評估報價。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://study.ed.ac.uk/programmes/undergraduate/668-sport-management/entry-requirements\" target=\"_blank\" rel=\"noopener\">入學要求</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "sp-exe",
+    "region": "",
+    "title": "艾希特大學",
+    "en": "University of Exeter",
+    "loc": "艾希特 Exeter",
+    "badge": "QS 第 136",
+    "prog": "運動與體育科學 Exercise and Sport Sciences BSc",
+    "rows": [
+     [
+      "學費",
+      "£31,500／年"
+     ],
+     [
+      "學制",
+      "3 年；帶交換 4 年"
+     ],
+     [
+      "成績",
+      "A-Level AAB–ABB，理科一科 B"
+     ],
+     [
+      "英文",
+      "雅思 6.5"
+     ],
+     [
+      "截止",
+      "1 月 13 日"
+     ]
+    ],
+    "more": "<h4>艾希特大學 University of Exeter</h4><p>運動與體育科學 Exercise and Sport Sciences BSc</p><ul><li>學費：£31,500／年</li><li>學制：3 年；帶交換 4 年</li><li>成績：A-Level AAB–ABB，理科一科 B</li><li>英文：雅思 6.5</li><li>截止：1 月 13 日</li></ul><p>偏科學，要有一科理科。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.exeter.ac.uk/undergraduate-degrees/bsc-exercise-and-sport-sciences/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "sp-bham",
+    "region": "",
+    "title": "伯明翰大學",
+    "en": "University of Birmingham",
+    "loc": "伯明翰 Birmingham",
+    "badge": "QS 第 68",
+    "prog": "運動、體能與健康科學 Sport, Exercise and Health Sciences BSc",
+    "rows": [
+     [
+      "學費",
+      "以學校公布為準"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "A-Level AAA–ABB，看理科數目"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 80"
+     ],
+     [
+      "截止",
+      "1 月 13 日"
+     ]
+    ],
+    "more": "<h4>伯明翰大學 University of Birmingham</h4><p>運動、體能與健康科學 Sport, Exercise and Health Sciences BSc</p><ul><li>學費：以學校公布為準</li><li>學制：3 年</li><li>成績：A-Level AAA–ABB，看理科數目</li><li>英文：雅思 6.0；托福 80</li><li>截止：1 月 13 日</li></ul><p>偏科學，可多一年出國或實習。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.ucas.com/explore/courses/b2eea0d3-d262-e06e-d46e-3ab7a3458ee5/course\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "sp-stir",
+    "region": "",
+    "title": "斯特靈大學",
+    "en": "University of Stirling",
+    "loc": "斯特靈 Stirling",
+    "badge": "",
+    "prog": "運動與體能科學 Sport and Exercise Science BSc",
+    "rows": [
+     [
+      "學費",
+      "£23,700／年（第三方）"
+     ],
+     [
+      "學制",
+      "4 年"
+     ],
+     [
+      "成績",
+      "高中均分約 80%（第三方）"
+     ],
+     [
+      "英文",
+      "雅思 6.0"
+     ],
+     [
+      "截止",
+      "1 月 13 日"
+     ]
+    ],
+    "more": "<h4>斯特靈大學 University of Stirling</h4><p>運動與體能科學 Sport and Exercise Science BSc</p><ul><li>學費：£23,700／年（第三方）</li><li>學制：4 年</li><li>成績：高中均分約 80%（第三方）</li><li>英文：雅思 6.0</li><li>截止：1 月 13 日</li></ul><p>門檻相對親民。分數不夠可從國際預科讀起。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://britishglobal.co.uk/en/university-of-stirling\" target=\"_blank\" rel=\"noopener\">學校整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "sp-uts",
+    "region": "",
+    "title": "雪梨科技大學",
+    "en": "University of Technology Sydney",
+    "loc": "雪梨 Sydney",
+    "badge": "QS 第 87",
+    "prog": "運動與體能管理 Bachelor of Sport and Exercise Management",
+    "rows": [
+     [
+      "學費",
+      "A$21,645／學期"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "澳洲高考排名 70"
+     ],
+     [
+      "英文",
+      "雅思 6.5，寫作 6.0；托福 79"
+     ],
+     [
+      "入學",
+      "2 月"
+     ]
+    ],
+    "more": "<h4>雪梨科技大學 University of Technology Sydney</h4><p>運動與體能管理 Bachelor of Sport and Exercise Management</p><ul><li>學費：A$21,645／學期</li><li>學制：3 年</li><li>成績：澳洲高考排名 70</li><li>英文：雅思 6.5，寫作 6.0；托福 79</li><li>入學：2 月</li></ul><p>運動科學加商業管理，實習安排較多。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf\" target=\"_blank\" rel=\"noopener\">2027 國際生課程表</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "sp-deak-b",
+    "region": "",
+    "title": "迪肯大學",
+    "en": "Deakin University",
+    "loc": "墨爾本 Melbourne",
+    "badge": "QS 第 227",
+    "prog": "商學（運動管理） Bachelor of Business (Sport Management)",
+    "rows": [
+     [
+      "學費",
+      "A$45,200／年"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "以學校審核為準"
+     ],
+     [
+      "英文",
+      "雅思 6.0"
+     ],
+     [
+      "入學",
+      "3 月、7 月、11 月"
+     ]
+    ],
+    "more": "<h4>迪肯大學 Deakin University</h4><p>商學（運動管理） Bachelor of Business (Sport Management)</p><ul><li>學費：A$45,200／年</li><li>學制：3 年</li><li>成績：以學校審核為準</li><li>英文：雅思 6.0</li><li>入學：3 月、7 月、11 月</li></ul><p>一年三次入學，英文門檻較低。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.deakin.edu.au/course/bachelor-business-sport-management-international\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "sp-deak-d",
+    "region": "",
+    "title": "迪肯大學",
+    "en": "Deakin University",
+    "loc": "墨爾本 Melbourne",
+    "badge": "QS 第 227",
+    "prog": "運動發展 Bachelor of Sport Development",
+    "rows": [
+     [
+      "學費",
+      "A$45,200／年"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "有課程專屬要求"
+     ],
+     [
+      "英文",
+      "雅思 6.0"
+     ],
+     [
+      "入學",
+      "3 月"
+     ]
+    ],
+    "more": "<h4>迪肯大學 Deakin University</h4><p>運動發展 Bachelor of Sport Development</p><ul><li>學費：A$45,200／年</li><li>學制：3 年</li><li>成績：有課程專屬要求</li><li>英文：雅思 6.0</li><li>入學：3 月</li></ul><p>偏社區運動推廣和體育發展。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.deakin.edu.au/course/bachelor-sport-development-international\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "sp-qut",
+    "region": "",
+    "title": "昆士蘭科技大學",
+    "en": "Queensland University of Technology",
+    "loc": "布里斯本 Brisbane",
+    "badge": "QS 第 240",
+    "prog": "運動與體能科學 Bachelor of Sport and Exercise Science",
+    "rows": [
+     [
+      "學費",
+      "A$45,700／年"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "以學校審核為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5"
+     ],
+     [
+      "入學",
+      "2 月、7 月"
+     ]
+    ],
+    "more": "<h4>昆士蘭科技大學 Queensland University of Technology</h4><p>運動與體能科學 Bachelor of Sport and Exercise Science</p><ul><li>學費：A$45,700／年</li><li>學制：3 年</li><li>成績：以學校審核為準</li><li>英文：雅思 6.5</li><li>入學：2 月、7 月</li></ul><p>偏運動科學。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf\" target=\"_blank\" rel=\"noopener\">2027 國際生指南</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "sp-uq",
+    "region": "",
+    "title": "昆士蘭大學",
+    "en": "The University of Queensland",
+    "loc": "布里斯本 Brisbane",
+    "badge": "QS 第 40",
+    "prog": "運動與體育科學榮譽學士 Bachelor of Exercise and Sport Sciences (Honours)",
+    "rows": [
+     [
+      "學費",
+      "A$52,528／年（第三方）"
+     ],
+     [
+      "學制",
+      "4 年"
+     ],
+     [
+      "成績",
+      "以學校審核為準"
+     ],
+     [
+      "英文",
+      "雅思 7.0，各項 7.0"
+     ],
+     [
+      "入學",
+      "2 月"
+     ]
+    ],
+    "more": "<h4>昆士蘭大學 The University of Queensland</h4><p>運動與體育科學榮譽學士 Bachelor of Exercise and Sport Sciences (Honours)</p><ul><li>學費：A$52,528／年（第三方）</li><li>學制：4 年</li><li>成績：以學校審核為準</li><li>英文：雅思 7.0，各項 7.0</li><li>入學：2 月</li></ul><p>英文要求最高，想拚排名再考慮。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://programs-courses.uq.edu.au/program.html?acad_prog=2371\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "sp-grif",
+    "region": "",
+    "title": "格里菲斯大學",
+    "en": "Griffith University",
+    "loc": "黃金海岸 Gold Coast",
+    "badge": "QS 第 230",
+    "prog": "運動科學 Bachelor of Exercise Science",
+    "rows": [
+     [
+      "學費",
+      "A$41,500／年（2026，第三方）"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "以學校審核為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5"
+     ],
+     [
+      "入學",
+      "3 月"
+     ]
+    ],
+    "more": "<h4>格里菲斯大學 Griffith University</h4><p>運動科學 Bachelor of Exercise Science</p><ul><li>學費：A$41,500／年（2026，第三方）</li><li>學制：3 年</li><li>成績：以學校審核為準</li><li>英文：雅思 6.5</li><li>入學：3 月</li></ul><p>偏運動科學，在昆士蘭東南部。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.idp.com/universities-and-colleges/griffith-university/bachelor-of-exercise-science-1171/PRG-AU-00062097/\" target=\"_blank\" rel=\"noopener\">課程整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "nz",
+    "tab": "au",
+    "id": "sp-otago",
+    "region": "",
+    "title": "奧塔哥大學",
+    "en": "University of Otago",
+    "loc": "但尼丁 Dunedin",
+    "badge": "QS 第 198",
+    "prog": "運動發展與管理 BSc / BA in Sport Development and Management",
+    "rows": [
+     [
+      "學費",
+      "理學士 NZ$48,090；文學士 NZ$46,200／年"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "以學校審核為準"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 80"
+     ],
+     [
+      "入學",
+      "2 月、7 月"
+     ]
+    ],
+    "more": "<h4>奧塔哥大學 University of Otago</h4><p>運動發展與管理 BSc / BA in Sport Development and Management</p><ul><li>學費：理學士 NZ$48,090；文學士 NZ$46,200／年</li><li>學制：3 年</li><li>成績：以學校審核為準</li><li>英文：雅思 6.0；托福 80</li><li>入學：2 月、7 月</li></ul><p>大三有學校或社區實習。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.otago.ac.nz/study/fees/international-tuition-fees/sciences\" target=\"_blank\" rel=\"noopener\">理學士學費</a></li><li><a href=\"https://www.otago.ac.nz/study/fees/international-tuition-fees/humanities\" target=\"_blank\" rel=\"noopener\">文學士學費</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "nz",
+    "tab": "au",
+    "id": "sp-waik",
+    "region": "",
+    "title": "懷卡托大學",
+    "en": "University of Waikato",
+    "loc": "漢密爾頓 Hamilton",
+    "badge": "QS 第 293",
+    "prog": "社區運動 BSHP in Community Sport",
+    "rows": [
+     [
+      "學費",
+      "NZ$36,989／年（第三方）"
+     ],
+     [
+      "學制",
+      "3 年"
+     ],
+     [
+      "成績",
+      "以學校審核為準"
+     ],
+     [
+      "英文",
+      "以學校公布為準"
+     ],
+     [
+      "入學",
+      "以學校公布為準"
+     ]
+    ],
+    "more": "<h4>懷卡托大學 University of Waikato</h4><p>社區運動 BSHP in Community Sport</p><ul><li>學費：NZ$36,989／年（第三方）</li><li>學制：3 年</li><li>成績：以學校審核為準</li><li>英文：以學校公布為準</li><li>入學：以學校公布為準</li></ul><p>這頁紐澳課程裡學費最低的一個。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://edvoy.com/countries/undergraduate-sport-management-courses-new-zealand/\" target=\"_blank\" rel=\"noopener\">學費整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ca",
+    "tab": "ca",
+    "id": "sp-uw",
+    "region": "",
+    "title": "滑鐵盧大學",
+    "en": "University of Waterloo",
+    "loc": "滑鐵盧 Waterloo",
+    "badge": "QS 第 113",
+    "prog": "遊憩與休閒研究 Bachelor of Arts in Recreation and Leisure Studies",
+    "rows": [
+     [
+      "學費",
+      "CA$53,000／年（第三方）"
+     ],
+     [
+      "學制",
+      "4 年，可帶薪實習"
+     ],
+     [
+      "成績",
+      "均分 80 出頭"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 90"
+     ],
+     [
+      "入學",
+      "9 月"
+     ]
+    ],
+    "more": "<h4>滑鐵盧大學 University of Waterloo</h4><p>遊憩與休閒研究 Bachelor of Arts in Recreation and Leisure Studies</p><ul><li>學費：CA$53,000／年（第三方）</li><li>學制：4 年，可帶薪實習</li><li>成績：均分 80 出頭</li><li>英文：雅思 6.5；托福 90</li><li>入學：9 月</li></ul><p>另有運動與遊憩管理、治療性遊憩兩個專業可選。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://uwaterloo.ca/future-students/admissions/admission-requirements/rec-leisure-studies/college-transfer/ontario\" target=\"_blank\" rel=\"noopener\">入學要求</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ca",
+    "tab": "ca",
+    "id": "sp-ua",
+    "region": "",
+    "title": "亞伯達大學",
+    "en": "University of Alberta",
+    "loc": "愛德蒙頓 Edmonton",
+    "badge": "QS 第 96",
+    "prog": "遊憩、運動與觀光 Bachelor of Arts in Recreation, Sport and Tourism",
+    "rows": [
+     [
+      "學費",
+      "CA$35,667／年（第三方）"
+     ],
+     [
+      "學制",
+      "4 年"
+     ],
+     [
+      "成績",
+      "均分 70 起，常見 75 以上"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 90"
+     ],
+     [
+      "截止",
+      "3 月 1 日"
+     ]
+    ],
+    "more": "<h4>亞伯達大學 University of Alberta</h4><p>遊憩、運動與觀光 Bachelor of Arts in Recreation, Sport and Tourism</p><ul><li>學費：CA$35,667／年（第三方）</li><li>學制：4 年</li><li>成績：均分 70 起，常見 75 以上</li><li>英文：雅思 6.5；托福 90</li><li>截止：3 月 1 日</li></ul><p>三個方向放在一起讀，學費比滑鐵盧低。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://admitline.ca/ualberta/programs/bachelor-of-arts-in-recreation-sport-and-tourism-pe060\" target=\"_blank\" rel=\"noopener\">錄取均分整理</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-eval",
+    "region": "委託服務",
+    "title": "免費評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看能不能報 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Match your background</p><div class=\"ap-tags\"><span>看成績</span><span>看英文</span><span>看預算</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>學歷</dt><dd class=\"\">目前學校、年級、在校成績</dd><dt>學測</dt><dd class=\"\">級分或預估</dd><dt>英文</dt><dd class=\"\">雅思、托福或多益</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先說想做管理還是運動科學，選校會快很多。</p>",
+    "more": "<h4>說明</h4><p>初評免費。錄取由學校決定，OTC 不保證錄取。學校報名費、學費、簽證費另付。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%81%8B%E5%8B%95%E4%BC%91%E9%96%92%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%AD%B8%E6%B8%AC%E6%88%96%E5%9C%A8%E6%A0%A1%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-fee",
+    "region": "委託服務",
+    "title": "代辦費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按學校而定 <i>Service fee</i></span><span class=\"ap-v ok\">多數免費</span></p><p class=\"ap-en\">What we charge</p><div class=\"ap-tags\"><span>英國多數免費</span><span>澳紐免費</span><span>港校評估報價</span></div><div class=\"ap-g\"><b>每所收費</b><dl><dt>英國</dt><dd class=\"ap-yes\">多數免費；愛丁堡另行評估</dd><dt>澳洲、紐西蘭</dt><dd class=\"ap-yes\">免費</dd><dt>香港、加拿大大學</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先免費評估，確認要申請再談。</p>",
+    "more": "<h4>說明</h4><p>學校報名費、學費、簽證費由學生支付給學校或政府。台灣本地升學由學生自行報名，備審協助另行評估報價。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-tw",
+    "region": "相關專頁",
+    "title": "特殊選才",
+    "chips": [],
+    "desc": "台灣特殊選才報名、備審和面試準備。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/taiwan-special-admission/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-au",
+    "region": "相關專頁",
+    "title": "台灣赴澳",
+    "chips": [],
+    "desc": "台灣學生去澳洲讀書的入學和準備。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/taiwan-australia-study/"
+    }
+   }
+  ]
+ }
+}

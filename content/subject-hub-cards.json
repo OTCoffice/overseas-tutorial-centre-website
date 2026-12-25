@@ -31,7 +31,7 @@
   {
    "id": "med",
    "label": "醫學健康",
-   "desc": "獸醫、中醫、護理",
+   "desc": "獸醫、中醫、護理、運動",
    "anchor": "sec-med",
    "heroNote": ""
   },
@@ -454,6 +454,21 @@
    "primary": {
     "label": "查看專頁",
     "href": "/zh/nursing/"
+   }
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "運動休閒",
+   "region": "運動",
+   "desc": "台灣 12 所運動休閒科系，加香港、英國、澳洲、紐西蘭、加拿大 18 個運動管理和運動科學本科：學費、成績、英文。",
+   "chips": [
+    "台灣 12 所",
+    "本科"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/sports-leisure/"
    }
   },
   {
