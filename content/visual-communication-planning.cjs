@@ -1,32 +1,49 @@
-const {pageShell}=require('../site');
-const catalogue=require('./visual-communication-catalogue.cjs');
-const route='/zh/subject-planning/visual-communication/';
-const schools=[
-['英國','倫敦藝術大學 UAL','MA Graphic Media Design','12個月','£30,890／全程（2026/27）','平面設計研究與媒介實驗；2026 QS藝術與設計第2。','https://www.arts.ac.uk/subjects/communication-and-graphic-design/postgraduate/ma-graphic-media-design-lcc'],
-['英國','利茲大學','MA Design','12個月','£32,750／全程（2026/27）','可選視覺傳達、字體、品牌與資訊設計項目；2027 QS綜合並列77。','https://courses.leeds.ac.uk/a672/design-ma'],
-['英國','南安普頓大學','MA Communication Design','1年','£32,000／全程（2026/27參考）','溫徹斯特藝術學院；平面、數字媒體與用戶體驗；2027 QS綜合並列111。2027學費待更新。','https://www.southampton.ac.uk/courses/communication-design-masters-ma'],
-['香港','香港理工大學','Master of Design','1年全日制','HK$288,600／全程（2027）','37學分×HK$7,800。四個方向包括創新商業、智能系統、智慧服務與過渡環境設計，適合按目標評估轉向，非純平面設計碩士。','https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep'],
-['香港','香港浸會大學','MA in Visual Arts','1年全日制','HK$202,000／全程（2027，非本地生）','設Studio & Media Arts、Craft & Design方向；視覺藝術與視覺傳達的課程取向不同，須看創作及研究興趣。','https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-visual-arts'],
-['澳洲','RMIT University','Master of Communication Design','通常2年；學分減免後可縮短','AU$45,120／年（2027）','品牌、字體與策略設計；2026 QS藝術與設計第19。學費按年度調整，兩年學費不可當成一年總預算。','https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-communication-design-mc250'],
-['日本','多摩美術大學','設計專攻・情報設計研究領域','依當期碩士簡章','依當期學費表','適合探索媒介、互動與設計研究；按研究領域與導師選校，另核日語、作品、研究計劃及入試。','https://www.idd.tamabi.ac.jp/graduateschool/'],
-['韓國','弘益大學','視覺設計相關本科／研究生','依學位及當期簡章','依院系與學位學費表','本科、插班與研究生分開評估。作品集、韓語／英語、學歷與招生資格以相應招生簡章為準。','https://www.hongik.ac.kr/']
+const fs = require('fs'), path = require('path');
+const { pageShell } = require('../site');
+const { heroFacts } = require('./hero-facts.cjs');
+const { renderFoldDirectory } = require('./fold-directory.cjs');
+const data = require('./visual-communication.json');
+const st = require('./card-page-styles.cjs');
+const GRAY = fs.readFileSync(path.join(__dirname, 'cd-graybar.css.html'), 'utf8');
+const route = '/zh/subject-planning/visual-communication/';
+const rows = data.rows, N = rows.length, C = new Set(rows.map(r => r.country)).size, S = new Set(rows.map(r => r.country + r.zh)).size, K = rows.filter(r => r.fee !== '以官網為準').length;
+const image = '/assets/social/zh-subject-planning-visual-communication-share-20261224.png?v=20261224-us-style';
+const title = '視覺傳達與平面設計留學｜28 國地區本科碩士學費、作品集與院校名單｜海外督導 OTC';
+const desc = `${C} 個國家和地區、${S} 所院校、${N} 項視覺傳達、平面及品牌設計課程，其中 ${K} 項列出學費。可按本科或碩士、地區、每年學費篩選。`;
+const areas = [
+  { id: 'uk', label: '英國愛爾蘭', desc: '碩士多為一年，除 UAL、皇家藝術學院、愛丁堡外免代辦費' },
+  { id: 'na', label: '美國加拿大', desc: '美國學費最高，加拿大較低' },
+  { id: 'eu', label: '歐洲各國', desc: '學費最省，留意授課語言' },
+  { id: 'as', label: '亞洲院校', desc: '離家近；日韓多用當地語言授課' },
+  { id: 'oc', label: '澳洲紐國', desc: '全部免代辦費' }
 ];
-const directions=[['視覺傳達與品牌','字體、版式、標誌、包裝、編輯與資訊設計。作品要呈現受眾、訊息層次、視覺測試與應用系統。'],['交互與 UX','從視覺表達延伸至使用者訪談、流程、介面原型與測試。會AI／PS只是軟件基礎；依課程補互動原型、研究方法或程式設計。'],['數字媒體','影像、動態圖形、互動媒介與跨媒介創作。以作品選題、媒介實驗及個人貢獻說明能力。'],['傳播與品牌策略','廣告、公關、數字傳播與媒體研究。申請重點轉為受眾、渠道、研究及寫作，不能只用平面作品取代學術要求。']];
-function render(){const wa='https://wa.me/447947991572?text='+encodeURIComponent('你好，我想了解視覺傳達留學。學歷／年級：\n目的地及入學年份：\n全年或全程預算：\n成績、語言及作品集：');return pageShell({title:'視覺傳達與平面設計留學規劃｜海外督導 OTC',path:route,locale:'zh',lang:'zh-Hant',current:'zh',description:'按27個國家與地區查閱93個院校及地區據點、137項視傳與相關設計課程，附官網連結、本科及碩士層次、學費與申請準備。',body:`
-<style>.visual-plan .vp-section{border-top:2px solid #15334e;padding:28px 0;scroll-margin-top:24px}.visual-plan .vp-section h2{font-size:28px;margin-top:0}.visual-plan p,.visual-plan li{font-size:16px;line-height:1.85}.vp-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.vp-grid article{border-left:3px solid #b7892c;padding-left:18px}.vp-grid article:nth-child(2){border-color:#526f96}.vp-grid article:nth-child(3){border-color:#438d80}.vp-grid article:nth-child(4){border-color:#b64d37}.vp-table-wrap{overflow-x:auto}.vp-table{width:100%;border-collapse:collapse;font-size:15px;min-width:700px}.vp-table th,.vp-table td{text-align:left;vertical-align:top;padding:14px 12px;border-bottom:1px solid #d1d7dc}.vp-table th{background:#eaf0f4}.vp-table td:first-child{min-width:170px}.vp-table td p{font-size:15px;margin:7px 0}.vp-note{background:#f1f4f3;padding:18px;border-left:3px solid #438d80}.vp-section ol{padding-left:24px}.vp-section a{overflow-wrap:anywhere}.vp-contact{background:#eef2f5;padding:24px}.vp-meta{font-size:14px;color:#566574}@media(max-width:700px){.vp-grid{grid-template-columns:1fr}.visual-plan .vp-section h2{font-size:24px}.visual-plan .service-hero-layout h1{font-size:32px}}
-</style><div class="visual-plan">
-<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">海外督導 OTC · 學科規劃</div><h1>視覺傳達與平面設計</h1><p class="hero-sub">本科、插班與碩士申請。比較院校、學制與費用，安排作品集及語言準備。</p><div class="actions"><a class="btn btn-primary" href="${wa}">留學諮詢</a><a class="btn btn-secondary" href="/zh/subject-planning/">學科規劃</a></div></div><nav class="service-hero-panel" aria-label="專頁導覽"><a href="#catalogue"><strong>院校</strong><span>27個國家／地區・院校目錄</span></a><a href="#fees"><strong>費用</strong><span>學費・住宿・全程預算</span></a><a href="#directions"><strong>專業方向</strong><span>品牌・交互・媒體・傳播</span></a><a href="#materials"><strong>申請材料</strong><span>成績・語言・作品集</span></a></nav></div></div></section>
-
-<main class="band compact-band">
-<section class="vp-section" id="routes"><h2>升學階段</h2><div class="vp-grid"><article><h3>本科</h3><p>按高中課程、學術成績與語言選擇直入本科或預科。確認作品集、面試和先修要求；預科的升學條件另行比較。</p></article><article><h3>插班與轉學</h3><p>提供已修課程及學分，核對目標專業是否接受跨專業申請、可抵免學分和剩餘學制。插班年級由院校審核。</p></article><article><h3>碩士</h3><p>比較設計實踐、研究與策略課程。設計本科可按作品方向延伸；跨專業申請須逐校核對背景及作品要求。</p></article><article><h3>轉向與就業</h3><p>按未來想做的工作選課程：品牌與平面、介面與體驗、數字媒體或傳播研究。當地語言、作品及實習經驗也影響求職。</p></article></div></section>
-<section class="vp-section" id="directions"><h2>專業方向</h2><div class="vp-grid">${directions.map(([h,p])=>`<article><h3>${h}</h3><p>${p}</p></article>`).join('')}</div></section>
-${catalogue.render()}
-<section class="vp-section" id="schools"><h2>學制與學費示例</h2><p>以下為相關課程參考，按作品方向與申請條件選擇。學科排名與綜合排名分開標示；費用保留原幣種及適用年度。</p><div class="vp-table-wrap" role="region" aria-label="院校比較表，可橫向捲動" tabindex="0"><table class="vp-table"><thead><tr><th scope="col">目的地／院校</th><th scope="col">課程與方向</th><th scope="col">學制與學費</th></tr></thead><tbody>${schools.map(([country,name,course,duration,fee,note,url])=>`<tr><td>${country}<br><strong>${name}</strong><p><a href="${url}" target="_blank" rel="noopener">官方網站</a></p></td><td><strong>${course}</strong><p>${note}</p></td><td>${duration}<p>${fee}</p></td></tr>`).join('')}</tbody></table></div><p class="vp-meta">核查：2026年10月1日。英國表列2026/27學費為參考，2027/28須另核；日本與韓國未列統一學費或語言門檻。各課程不視為已評估的保底選項。</p></section>
-<section class="vp-section" id="fees"><h2>費用</h2><p>總預算包括全程學費、住宿、生活、申請及簽證費、保險、交通與作品製作。先按實際學制計算，再依匯率換算；獎學金與兼職收入不計入保證資金。</p><div class="vp-table-wrap"><table class="vp-table"><thead><tr><th>比較項目</th><th>計算方式</th><th>需要留意</th></tr></thead><tbody><tr><td>學費</td><td>年度費用×學制，或官方全程費用</td><td>澳洲學分減免與日本、韓國院系費用個別確認</td></tr><tr><td>住宿及生活</td><td>每月預算×實際停留月份</td><td>按校區及住宿方式；倫敦、溫徹斯特與利茲分開估算</td></tr><tr><td>其他費用</td><td>簽證、保險、交通、材料、印製及軟件</td><td>依目的地、個人需要與學校要求加入</td></tr></tbody></table></div><p class="vp-note">香港一年制不等於人民幣50–60萬元；英國一年制也不一定較便宜。比較同一入學年度、完整學制及相近住宿條件，才能判斷總費用。</p></section>
-<section class="vp-section" id="materials"><h2>申請材料</h2><p>通常包括成績單、畢業／在讀及學位證明、語言成績、履歷、個人陳述與推薦信。設計課程另核作品集；日本研究生路線可能需要研究計劃、導師匹配與入學考試。格式及截止日期逐校確認。</p><p>利茲Design MA現行要求一般2:1或同等學歷、IELTS6.5且單項6.0；南安普頓Communication Design要求相關2:2或同等學歷、作品集及IELTS6.5且單項6.0。中國院校及分數換算須使用相應國別要求。</p></section>
-<section class="vp-section" id="portfolio"><h2>作品集</h2><p>完整項目呈現問題、受眾、研究、草圖、視覺測試、取捨與成品。品牌項目展示應用系統；交互項目加入使用流程、原型及測試。團隊或實習作品標明本人職責與可公開範圍。</p><p>項目數量、頁數、影片及檔案大小依目標課程要求安排。<a href="/zh/services/art-portfolio-coaching/#graphic-design">查看平面與視傳作品集陪跑</a>，或<a href="/zh/services/design-application-coaching/">查看設計選校與申請服務</a>。</p></section>
-<section class="vp-section" id="process"><h2>流程</h2><ol><li>提供學歷、成績、語言、作品與全年／全程預算。</li><li>比較課程、入學要求、學制與費用，形成選校表。</li><li>按目標院校安排作品、研究計劃、文書及語言準備。</li><li>核對申請材料、截止日期與提交格式，跟進補件及面試。</li></ol></section>
-<section class="vp-section" id="contact"><div class="vp-contact"><h2>OTC 服務</h2><p>提供免費留學諮詢與申請代辦；具體承接院校及範圍於辦理前確認。學費、院校申請費、簽證與第三方費用另計。作品集、語言及專項陪跑按需要另行報價。</p><p>選校、文書與作品由實際背景及目標要求安排，不保證錄取、獎學金或就業。</p><div class="actions"><a class="btn btn-primary" href="${wa}">WhatsApp 諮詢</a><a class="btn btn-secondary" href="mailto:office@overseasuk.com?subject=視覺傳達留學諮詢">電郵諮詢</a></div><p>微信：overseasus · office@overseasuk.com</p></div></section>
-<section class="vp-section"><h2>相關資料</h2><p><a href="/zh/subject-planning/">學科規劃</a> · <a href="/zh/countries/">國別留學規劃</a> · <a href="/zh/services/art-portfolio-coaching/">設計申請｜藝術總監</a></p><p class="vp-meta">排名來源：<a href="https://www.topuniversities.com/university-subject-rankings/art-design">QS 2026藝術與設計</a>、<a href="https://www.topuniversities.com/universities/university-leeds">利茲</a>、<a href="https://www.topuniversities.com/universities/university-southampton">南安普頓</a>。南安普頓2026學費另參考<a href="https://www.southampton.ac.uk/courses/fees/postgraduate.page">官方學費表</a>。</p></section>
-</main></div>`});}
-module.exports={route,schools,render};
+const picks = [
+  { id: 'vc-uk-3', tag: '名校', why: '傳媒學院的平面強項，一年讀完，競爭較大。' },
+  { id: 'vc-uk-16', tag: '免代辦費', why: '平面與視傳方向清楚，一年制，適合本科對口的人。' },
+  { id: 'vc-hk-68', tag: '離家近', why: '偏商業、服務及智能系統設計，不是純平面；適合有工作經驗、想轉策略的人。' },
+  { id: 'vc-it-110', tag: '學費低', why: '公立理工，傳達設計方向；各組授課語言不同，選組時看清。' },
+  { id: 'vc-ee-201', tag: '最省錢', why: '英語授課的平面設計碩士，預算有限可以先看。' },
+  { id: 'vc-au-57', tag: '兩年制', why: '品牌、字體與策略設計；相關背景可申請減免學分。' }
+];
+const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent('你好，我想了解視覺傳達留學。學歷／年級：\n目的地及入學年份：\n全年或全程預算：\n成績、語言及作品集：');
+const guide = [
+  ['routes', '升學階段', '<ul><li><b>本科：</b>按高中課程、成績與語言選直入本科或預科，並核對作品集、面試和先修要求。</li><li><b>插班：</b>要看已修學分、能抵多少、剩幾年；插幾年級由學校定。</li><li><b>碩士：</b>設計本科按作品方向延伸；跨專業要逐校核對背景和作品要求。</li></ul>'],
+  ['directions', '專業方向', '<ul><li><b>視傳與品牌：</b>字體、版式、標誌、包裝、編輯與資訊設計。作品要看得出受眾和應用系統。</li><li><b>交互設計：</b>加入用戶訪談、流程、介面原型與測試；會軟件只是基礎。</li><li><b>數字媒體：</b>影像、動態圖形和互動創作，重選題和實驗。</li><li><b>品牌策略：</b>偏廣告、傳播與研究，寫作比重高，不能只靠平面作品。</li></ul>'],
+  ['fees', '費用算法', '<p>全程預算＝學費×實際學制＋住宿生活＋申請、簽證、保險、交通和作品製作。獎學金與兼職收入不要算進保證資金。一年制不一定比兩年制便宜，要用同一入學年度、完整學制來比。</p>'],
+  ['materials', '申請材料', '<p>成績單、畢業或在讀證明、語言成績、履歷、個人陳述、推薦信和作品集。日本研究生可能另要研究計畫、找導師和入學考試。格式與截止日逐校確認。</p>'],
+  ['portfolio', '作品準備', '<p>每個項目講清楚問題、受眾、研究、草圖、測試、取捨和成品。品牌項目展示應用系統；交互項目加入流程與原型。團隊作品寫明自己做了哪部分。</p><p><a href="/zh/services/art-portfolio-coaching/#graphic-design">平面與視傳作品集輔導</a>｜<a href="/zh/services/design-application-coaching/">設計選校與申請</a>｜<a href="/zh/services/art-masters-uk-hk/">藝術碩士</a>｜<a href="/zh/services/hong-kong-design-masters/">香港設計碩士</a></p>'],
+  ['process', '辦理流程', '<ol><li>提供學歷、成績、語言、作品與預算。</li><li>比較課程、要求、學制與費用，定選校名單。</li><li>安排作品、文書及語言。</li><li>遞交申請，跟進補件和面試。</li></ol><p>標「免費代辦」的院校，學生不用付代辦費；其他評估後報價。學費、院校申請費和簽證費另計，不保證錄取。</p>']
+];
+const gcss = '<style id="vc-guide">html:root body:is(body,#otc-compact-layout) .vcg{max-width:1180px;margin:0 auto 32px;padding:0 20px}html:root body:is(body,#otc-compact-layout) .vcg h2{font-size:15px!important;margin:8px 0 8px!important;padding:0!important;border:0!important;color:#1b263d}html:root body:is(body,#otc-compact-layout) .vcg details{border:1px solid #e4dcc8;border-radius:7px;background:#fff;margin:0 0 6px;scroll-margin-top:90px}html:root body:is(body,#otc-compact-layout) .vcg summary{padding:9px 12px;font-size:13.5px!important;font-weight:700;color:#1b263d;cursor:pointer}html:root body:is(body,#otc-compact-layout) .vcg details>div{padding:2px 14px 10px;font-size:13px!important;line-height:1.75;color:#364152;max-width:80ch}html:root body:is(body,#otc-compact-layout) .vcg :is(p,li){font-size:13px!important;line-height:1.75;margin:0 0 5px!important}html:root body:is(body,#otc-compact-layout) .vcg :is(ul,ol){margin:0 0 6px!important;padding-left:20px!important}html:root body:is(body,#otc-compact-layout) .vcg a{color:#74333a}.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}@media(max-width:600px){html:root body:is(body,#otc-compact-layout) .vcg{padding:0 12px}}</style>';
+function render() {
+  const hero = `<section class="page-hero services-hero" data-share-image="${image}" data-share-width="1200" data-share-height="600" aria-label="視覺傳達"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 學科規劃</div><h1>視覺傳達</h1><h2>平面、品牌與傳達設計</h2><p class="hero-sub">${C} 個國家和地區、${S} 所院校。先選本科或碩士、地區和每年學費，再點國家看課程。</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel"></aside></div></div></section>`;
+  const dir = renderFoldDirectory({ title: '課程目錄', subtitle: `${N} 項課程，${K} 項已列學費`, areas, picks, rows, pickNote: '六種常見需求各舉一所，不是排名', order: ['uk', 'ie', 'us', 'ca', 'it', 'de', 'nl', 'be', 'fr', 'es', 'pt', 'ch', 'fi', 'se', 'dk', 'no', 'ee', 'hk', 'tw', 'sg', 'my', 'th', 'jp', 'kr', 'cn', 'in', 'au', 'nz'],
+    foot: `學費核對日期 ${data.checked}，人民幣按 2026-12-25 中間價換算，只作比較。每行國家的學費範圍只計已查到的課程。課程目錄整理於 2026-10-01，不是全球完整名單；同一院校不同學位分列，是否收國際生及當期截止日按官網確認。` });
+  const body = hero + `<nav class="mm-crumb" aria-label="麵包屑"><a href="/zh/subject-planning/" class="page-parent-link">學科規劃</a> / 視覺傳達</nav>${dir}<section class="vcg" id="guide"><h2>申請須知</h2>${guide.map(([id, h, t]) => `<details id="${id}"><summary>${h}</summary><div>${t}</div></details>`).join('')}<span id="contact"></span></section>`;
+  let html = pageShell({ title, current: 'services', lang: 'zh-Hant', locale: 'zh', path: route, description: desc, image, imageWidth: 1200, imageHeight: 600, imageAlt: '視覺傳達', body });
+  if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', () => GRAY + '</head>');
+  html = html.replace('</head>', () => st.css + gcss + '</head>');
+  const n = id => rows.filter(r => r.area === id).length;
+  return heroFacts(html, areas.map(a => ({ tab: a.id, count: `${n(a.id)} 項`, value: a.label, note: { uk: '碩士多為一年', na: '美國學費最高', eu: '學費最省的一區', as: '離家近，日韓看語言', oc: '全部免代辦費' }[a.id] })), {});
+}
+module.exports = { route, title, desc, render };
