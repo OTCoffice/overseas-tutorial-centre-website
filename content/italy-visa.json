@@ -180,6 +180,114 @@
    }
   ],
   [
+   "旅遊短簽",
+   "自己出錢",
+   "大陸在讀學生",
+   "<p class=\"guide-text\">成年學生可以交自己名下近三個月的銀行對帳單，不用存款證明。流水要能看出錢從哪來，家裡每月匯的生活費用一兩句話說明即可。</p>",
+   {
+    "id": "tour-self",
+    "chips": [
+     "近三個月",
+     "免存款證明"
+    ],
+    "more": "<p><strong>中文摘要</strong></p><p>申請人資金證明為最近 3 個月的銀行對帳單，不需要存款證明；用信用卡帳單的，要顯示額度並附卡片複印件。清單沒有寫最低存款，餘額夠不夠要對照行程天數和已付的機票、住宿。</p><p class=\"cd-src\">來源　義大利駐華大使館旅遊簽證清單（2026 年 6 月版）<br>核對日期　2026-12-25</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    }
+   }
+  ],
+  [
+   "旅遊短簽",
+   "父母出錢",
+   "大陸在讀學生",
+   "<p class=\"guide-text\">父母出資是可選的做法，不是必須。要交父母的銀行對帳單、在職證明，加上辦過海牙認證的親屬關係公證書。</p>",
+   {
+    "id": "tour-parents",
+    "chips": [
+     "可選",
+     "海牙認證"
+    ],
+    "more": "<p><strong>中文摘要</strong></p><p>清單寫明十八歲以上學生「可提供」父母的銀行對帳單和在職證明，同時提交經海牙認證的親屬關係公證，另加學校證明及學生證。</p><p class=\"cd-src\">來源　義大利駐華大使館旅遊簽證清單（2026 年 6 月版）<br>核對日期　2026-12-25</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    }
+   }
+  ],
+  [
+   "旅遊短簽",
+   "父母離異",
+   "大陸在讀學生",
+   "<p class=\"guide-text\">官方清單沒有要求交父母的離婚證或離婚協議。父母出資時要證明的是你和出資那一方的親屬關係；公證處辦理時要看什麼，先打電話問。</p>",
+   {
+    "id": "tour-divorce",
+    "chips": [
+     "沒列離婚證",
+     "先問公證處"
+    ],
+    "more": "<p><strong>中文摘要</strong></p><p>清單只要求親屬關係公證書經海牙認證，未提父母離婚文件。公證處出具公證書所需材料由當地公證處決定，可能與使館清單不同。只由一方出資的，先問能否只公證與該方的關係。</p><p class=\"cd-src\">來源　義大利駐華大使館旅遊簽證清單（2026 年 6 月版）<br>核對日期　2026-12-25</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    }
+   }
+  ],
+  [
+   "旅遊短簽",
+   "在讀證明",
+   "大陸在讀學生",
+   "<p class=\"guide-text\">無論誰出錢都要交學校證明和學生證。證明信寫清楚姓名、在讀年級、假期日期，學校蓋章、負責人簽名。</p>",
+   {
+    "id": "tour-school",
+    "chips": [
+     "學校蓋章",
+     "寫明假期"
+    ],
+    "more": "<p><strong>中文摘要</strong></p><p>成年學生須交大學證明信及學生證。廣州領區 2022 年 3 月版說明要求英文在校證明，寫明放假時間、有負責人簽名，並列有父母英文在職證明；該版較舊，遞件前按本領區最新清單核對。</p><p class=\"cd-src\">來源　意大利廣州簽證中心旅遊說明（2022 年 3 月版）；大使館清單<br>核對日期　2026-12-25</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visa.vfsglobal.com/one-pager/italy/china/guangzhou/chinese/pdf/tourism-specifications-mar-2022.pdf"
+    }
+   }
+  ],
+  [
+   "旅遊短簽",
+   "領區差異",
+   "北京上海廣州重慶",
+   "<p class=\"guide-text\">各領區清單不完全一樣，廣州舊版說明還列了父母在職證明。遞件前先看自己領區簽證中心最新清單，不清楚就發郵件問。</p>",
+   {
+    "id": "tour-region",
+    "chips": [
+     "看本領區",
+     "以最新為準"
+    ],
+    "more": "<p><strong>中文摘要</strong></p><p>按戶籍或居住地對應的領區遞件，須附本領區居住證明。各簽證中心公布的說明可能比大使館通用清單多列文件。</p><p class=\"cd-src\">來源　意大利廣州簽證中心旅遊說明（2022 年 3 月版）<br>核對日期　2026-12-25</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visa.vfsglobal.com/one-pager/italy/china/guangzhou/chinese/pdf/tourism-specifications-mar-2022.pdf"
+    }
+   }
+  ],
+  [
+   "旅遊短簽",
+   "遞件時間",
+   "大陸申請人",
+   "<p class=\"guide-text\">最早可在出發前 180 天遞件。五一出發的，寒假辦正合適。機票、住宿要覆蓋全程，保險保額至少三萬歐元。</p>",
+   {
+    "id": "tour-time",
+    "chips": [
+     "提前 180 天",
+     "保險三萬歐"
+    ],
+    "more": "<p><strong>中文摘要</strong></p><p>申請不得早於行程開始前 180 天。機票預訂單要顯示姓名、出發城市和目的地；住宿證明涵蓋整個申根區停留期；保險覆蓋申根區及全程，含醫療、住院和遣返，保額至少 3 萬歐元。</p><p class=\"cd-src\">來源　意大利簽證中心廣州頁；大使館清單<br>核對日期　2026-12-25</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visa.vfsglobal.com/one-pager/italy/china/guangzhou/chinese"
+    }
+   }
+  ],
+  [
    "預約送件",
    "住宿證明",
    "一定要有",
