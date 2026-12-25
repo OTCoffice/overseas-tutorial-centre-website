@@ -4,11 +4,11 @@
  "file": "zh/subject-planning/electrical-engineering/index.html",
  "slug": "electrical-engineering",
  "checked": "2026-12-25",
- "count": 21,
- "titleZh": "電機工程留學｜港大、理大、科大電機電子比較，英國澳洲共 21 個課程：收生分、學費、出路｜海外督導 OTC",
- "summaryZh": "電機工程 21 個課程中文卡片：香港五校本科與碩士，加英國、澳洲本科，列聯招收生分、學費、學科排名，並分清電機與電子。",
- "shareImageZh": "/assets/social/electrical-engineering-share-20261225.png",
- "socialImageVersion": "v=20261225-1",
+ "count": 1083,
+ "titleZh": "電機工程留學｜1,083 所院校按國家查：學科排名、學費、學制，香港五校比較｜海外督導 OTC",
+ "summaryZh": "電機工程全球院校名錄：美國、英國、歐洲、澳洲、亞洲、中東、拉美、非洲共 26 個國家和地區分頁、1,083 所院校，列 QS 電機學科排名、本科碩士學費、學制和英文要求，並比較港大、理大、科大。",
+ "shareImageZh": "/assets/social/electrical-engineering-share-20261225b.png",
+ "socialImageVersion": "v=20261225-2",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
@@ -18,24 +18,12 @@
   "subtitle": "21 個電機、電子工程課程。右上角為 QS 2027 世界大學綜合排名，不是學科排名。",
   "searchPlaceholder": "學校、電力、城市",
   "tipLabel": "先說結論",
-  "tip": "電機做電力，電子做晶片。想進電力或鐵路，香港先看港大和理大。",
+  "tip": "電機做電力，電子做晶片。先定國家和預算，再看學科排名。",
   "groupTitle": "全部項目",
   "tabs": [
    {
     "id": "rule",
     "label": "先看規則"
-   },
-   {
-    "id": "ba",
-    "label": "香港本科"
-   },
-   {
-    "id": "ma",
-    "label": "香港碩士"
-   },
-   {
-    "id": "ov",
-    "label": "英國澳洲"
    },
    {
     "id": "svc",
@@ -46,37 +34,9 @@
    {
     "id": "rule",
     "label": "先看規則",
-    "desc": "排名、電機與電子、計分、出路",
+    "desc": "世界前列、各國學費、怎麼選、港校比較、出路",
     "heroNote": "",
     "anchor": "sec-rule"
-   },
-   {
-    "id": "hkb",
-    "label": "香港本科",
-    "desc": "四年制，聯招入學",
-    "heroNote": "",
-    "anchor": "sec-hkb"
-   },
-   {
-    "id": "hkm",
-    "label": "香港碩士",
-    "desc": "授課制",
-    "heroNote": "",
-    "anchor": "sec-hkm"
-   },
-   {
-    "id": "uk",
-    "label": "英國本科",
-    "desc": "三年制為主，國際生學費",
-    "heroNote": "",
-    "anchor": "sec-uk"
-   },
-   {
-    "id": "au",
-    "label": "澳洲本科",
-    "desc": "四年制，國際生學費",
-    "heroNote": "",
-    "anchor": "sec-au"
    },
    {
     "id": "svc",
@@ -90,12 +50,32 @@
    {
     "group": "rule",
     "tab": "rule",
-    "id": "r-rank",
+    "id": "r-top",
     "region": "先看這張",
-    "title": "理大強不強",
+    "title": "世界前列",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">港校電機比排名 <i>Hong Kong EE rankings</i></span><span class=\"ap-v ok\">看哪個榜</span></p><p class=\"ap-en\">Three rankings, three answers</p><div class=\"ap-tags\"><span>學科排名</span><span>不是綜合排名</span></div><div class=\"ap-g\"><b>QS 學科 2026</b><dl><dt>科大</dt><dd>第 33</dd><dt>港大</dt><dd>第 51</dd><dt>理大</dt><dd>並列第 73</dd></dl></div><div class=\"ap-g\"><b>其他學科榜</b><dl><dt>軟科 2026</dt><dd>理大 12、科大 15、港大 25</dd><dt>美國新聞 2026–27</dt><dd>城大 27、理大 29</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理大在 QS 落後科大和港大，在軟科這科卻排港校第一。別只看一個榜。</p>",
-    "more": "<h4>說明</h4><p>排名是「電機與電子工程」學科排名，把電機和電子合在一起算。QS 較看重學界和僱主名聲，軟科較看重論文，所以次序不同。軟科名次取自第三方整理。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.topuniversities.com/university-subject-rankings/electrical-electronic-engineering?search=Hong+Kong\" target=\"_blank\" rel=\"noopener\">QS 電機與電子工程學科排名 2026</a></li><li><a href=\"https://www.polyu.edu.hk/feng/About-FENG/FENG-at-a-Glance/World-Rankings\" target=\"_blank\" rel=\"noopener\">理大工程學院：世界排名</a></li><li><a href=\"https://www.cityu.edu.hk/ceng/about-us/our-rankings\" target=\"_blank\" rel=\"noopener\">城大工學院：排名</a></li><li><a href=\"https://xuanxiao.org/en/universities/hong-kong-polytechnic-university/programmes/subjects/electrical-electronic-engineering\" target=\"_blank\" rel=\"noopener\">軟科名次（第三方整理）</a></li></ul>"
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學科排名前列 <i>Top EE schools</i></span><span class=\"ap-v ok\">QS 2026</span></p><p class=\"ap-en\">Best in each region</p><div class=\"ap-tags\"><span>學科排名</span><span>不是綜合排名</span></div><div class=\"ap-g\"><b>歐美</b><dl><dt>美國</dt><dd>麻省理工 1、史丹佛 2、柏克萊 5</dd><dt>英國</dt><dd>劍橋 6、牛津 7、帝國理工 9</dd><dt>歐洲</dt><dd>蘇黎世理工 8、洛桑理工 10、代爾夫特 14</dd></dl></div><div class=\"ap-g\"><b>亞太</b><dl><dt>新加坡</dt><dd>國大 3、南大 4</dd><dt>中國大陸</dt><dd>清華 11、北大 23、上海交大 25</dd><dt>日韓</dt><dd>東京大學、東京科學大學並列 20，首爾大學 28</dd><dt>澳洲</dt><dd>新南威爾士 29、墨爾本 43、悉尼 47</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>綜合排名高的，電機不一定強。喬治亞理工綜合第 142，電機第 13。</p>",
+    "more": "<h4>說明</h4><p>名次是 QS 2026 電機與電子工程學科排名，共 549 所上榜。各校卡片上的「學科榜」用同一個榜。</p><p class=\"cd-source\">OTC 整理，日期：2026-12-25。</p><ul><li><a href=\"https://www.topuniversities.com/university-subject-rankings/electrical-electronic-engineering\" target=\"_blank\" rel=\"noopener\">QS 電機與電子工程學科排名 2026（英文）</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-cost",
+    "region": "先看這張",
+    "title": "各國學費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一年要多少 <i>Tuition by country</i></span><span class=\"ap-v tbd\">差十倍</span></p><p class=\"ap-en\">Typical international fees</p><div class=\"ap-tags\"><span>國際生價</span><span>取中位數</span></div><div class=\"ap-g\"><b>英語國家</b><dl><dt>美國</dt><dd>本科約 US$34,600；碩士約 US$30,000</dd><dt>英國</dt><dd>本科約 £21,100；碩士約 £24,700</dd><dt>澳洲</dt><dd>本科約 A$47,000；碩士約 A$48,400</dd><dt>加拿大</dt><dd>本科約 C$44,100；碩士約 C$18,300</dd></dl></div><div class=\"ap-g\"><b>平價國家</b><dl><dt>德國</dt><dd>多數公立免學費</dd><dt>法國</dt><dd>公立本科 €2,902；碩士 €3,950</dd><dt>馬來西亞</dt><dd>本科約 RM24,700；碩士約 RM15,700</dd><dt>土耳其</dt><dd>本科約 US$8,000；碩士約 US$4,900</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>預算緊先看德國、法國、馬來西亞；想用英語又省，馬來西亞最直接。</p>",
+    "more": "<h4>說明</h4><p>英語國家、馬來西亞和土耳其的數字，是本名錄有列學費的院校中位數，數字取自公開課程名錄（第三方）。德國、法國是公立大學收費。生活費另計。</p><p class=\"cd-source\">OTC 整理，日期：2026-12-25。</p><ul><li><a href=\"https://www.mastersportal.com/search/master/electrical-engineering/united-states\" target=\"_blank\" rel=\"noopener\">電機課程名錄（英文，第三方）</a></li><li><a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en\" target=\"_blank\" rel=\"noopener\">法國政府學費說明</a></li></ul>"
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "r-abroad",
+    "region": "先看這張",
+    "title": "怎麼選國家",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按目標選 <i>Pick by goal</i></span><span class=\"ap-v tbd\">看目標</span></p><p class=\"ap-en\">Match goal to country</p><div class=\"ap-tags\"><span>預算</span><span>時間</span><span>工作</span></div><div class=\"ap-g\"><b>先定目標</b><dl><dt>最快讀完</dt><dd>英國：本科三年、碩士一年</dd><dt>做晶片</dt><dd>台灣、韓國、新加坡、荷蘭</dd><dt>做電力</dt><dd>德國、北歐、中國大陸</dd><dt>省學費</dt><dd>德國、法國、馬來西亞</dd></dl></div><div class=\"ap-g\"><b>香港考生</b><dl><dt>聯招夠分</dt><dd>留港，按本地生收費</dd><dt>差幾分</dt><dd>用同一張成績單報英國、澳洲</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一次排三檔：衝刺、合適、保底，分散在兩三個國家。</p>",
+    "more": "<h4>說明</h4><p>方向按各地產業和院校課程整理，只供初步篩選；工作和簽證規定另查。</p><p class=\"cd-source\">OTC 整理，日期：2026-12-25。</p>"
    },
    {
     "group": "rule",
@@ -110,12 +90,12 @@
    {
     "group": "rule",
     "tab": "rule",
-    "id": "r-score",
+    "id": "r-rank",
     "region": "先看這張",
-    "title": "分數怎麼看",
+    "title": "理大強不強",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">各校算法不同 <i>JUPAS scores 2026</i></span><span class=\"ap-v tbd\">不能直比</span></p><p class=\"ap-en\">Each formula is different</p><div class=\"ap-tags\"><span>聯招</span><span>中位數</span></div><div class=\"ap-g\"><b>2026 中位數</b><dl><dt>港大</dt><dd>32（英文、數學加最佳三科）</dd><dt>理大</dt><dd>245（最佳五科，有加權）</dd><dt>科大</dt><dd>50.64（最佳五科加第六科，有加權）</dd><dt>城大</dt><dd>32.5（最佳五科，有加權）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先用該校自己的公式算分，再跟它的中位數比。</p>",
-    "more": "<h4>說明</h4><p>理大的科目比重最高是 10，所以總分會到兩百多；不能拿 245 去跟港大的 32 比。城大數字列在 2027 聯招表內，官方註明只供參考。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-JUPAS-Admissions-Scores-2026.pdf\" target=\"_blank\" rel=\"noopener\">港大 2026 聯招收生分數</a></li><li><a href=\"https://www.polyu.edu.hk/saso/docdrive/jupas/admission_figures.pdf\" target=\"_blank\" rel=\"noopener\">理大 2026 聯招收生數據</a></li><li><a href=\"https://join.hkust.edu.hk/docs/2026_HKUST_JUPAS_ADMISSIONS_SCORES.pdf\" target=\"_blank\" rel=\"noopener\">科大 2026 聯招收生分數</a></li><li><a href=\"https://www.cityu.edu.hk/admo/sites/default/files/jupas/entrance_requirements_and_scoring\" target=\"_blank\" rel=\"noopener\">城大 2027 聯招要求及計分</a></li></ul>"
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">港校電機比排名 <i>Hong Kong EE rankings</i></span><span class=\"ap-v ok\">看哪個榜</span></p><p class=\"ap-en\">Three rankings, three answers</p><div class=\"ap-tags\"><span>學科排名</span><span>不是綜合排名</span></div><div class=\"ap-g\"><b>QS 學科 2026</b><dl><dt>科大</dt><dd>第 33</dd><dt>港大</dt><dd>第 51</dd><dt>理大</dt><dd>並列第 73</dd></dl></div><div class=\"ap-g\"><b>其他學科榜</b><dl><dt>軟科 2026</dt><dd>理大 12、科大 15、港大 25</dd><dt>美國新聞 2026–27</dt><dd>城大 27、理大 29</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理大在 QS 落後科大和港大，在軟科這科卻排港校第一。別只看一個榜。</p>",
+    "more": "<h4>說明</h4><p>排名是「電機與電子工程」學科排名，把電機和電子合在一起算。QS 較看重學界和僱主名聲，軟科較看重論文，所以次序不同。軟科名次取自第三方整理。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.topuniversities.com/university-subject-rankings/electrical-electronic-engineering?search=Hong+Kong\" target=\"_blank\" rel=\"noopener\">QS 電機與電子工程學科排名 2026</a></li><li><a href=\"https://www.polyu.edu.hk/feng/About-FENG/FENG-at-a-Glance/World-Rankings\" target=\"_blank\" rel=\"noopener\">理大工程學院：世界排名</a></li><li><a href=\"https://www.cityu.edu.hk/ceng/about-us/our-rankings\" target=\"_blank\" rel=\"noopener\">城大工學院：排名</a></li><li><a href=\"https://xuanxiao.org/en/universities/hong-kong-polytechnic-university/programmes/subjects/electrical-electronic-engineering\" target=\"_blank\" rel=\"noopener\">軟科名次（第三方整理）</a></li></ul>"
    },
    {
     "group": "rule",
@@ -130,12 +110,12 @@
    {
     "group": "rule",
     "tab": "rule",
-    "id": "r-abroad",
+    "id": "r-score",
     "region": "先看這張",
-    "title": "去不去海外",
+    "title": "分數怎麼看",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港以外的路 <i>Going abroad</i></span><span class=\"ap-v tbd\">看預算</span></p><p class=\"ap-en\">UK three years, Australia four</p><div class=\"ap-tags\"><span>英國三年</span><span>澳洲四年</span></div><div class=\"ap-g\"><b>一年學費</b><dl><dt>香港本科</dt><dd>資助學位，按本地生收費</dd><dt>英國</dt><dd>£18,900 至 £37,500</dd><dt>澳洲</dt><dd>約 A$61,000 至 A$64,500</dd></dl></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>留港讀</dt><dd>聯招夠分</dd><dt>去英澳</dt><dd>聯招差幾分，想直入學士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港考不到想讀的，再用同一張成績單報英國，多一個保底。</p>",
-    "more": "<h4>說明</h4><p>學費為本頁所列院校的國際生價；香港學生如持英國國民海外簽證或其他身份，收費類別要另查。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">各校算法不同 <i>JUPAS scores 2026</i></span><span class=\"ap-v tbd\">不能直比</span></p><p class=\"ap-en\">Each formula is different</p><div class=\"ap-tags\"><span>聯招</span><span>中位數</span></div><div class=\"ap-g\"><b>2026 中位數</b><dl><dt>港大</dt><dd>32（英文、數學加最佳三科）</dd><dt>理大</dt><dd>245（最佳五科，有加權）</dd><dt>科大</dt><dd>50.64（最佳五科加第六科，有加權）</dd><dt>城大</dt><dd>32.5（最佳五科，有加權）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先用該校自己的公式算分，再跟它的中位數比。</p>",
+    "more": "<h4>說明</h4><p>理大的科目比重最高是 10，所以總分會到兩百多；不能拿 245 去跟港大的 32 比。城大數字列在 2027 聯招表內，官方註明只供參考。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p><ul><li><a href=\"https://admissions.hku.hk/sites/default/files/2026-09/HKU-JUPAS-Admissions-Scores-2026.pdf\" target=\"_blank\" rel=\"noopener\">港大 2026 聯招收生分數</a></li><li><a href=\"https://www.polyu.edu.hk/saso/docdrive/jupas/admission_figures.pdf\" target=\"_blank\" rel=\"noopener\">理大 2026 聯招收生數據</a></li><li><a href=\"https://join.hkust.edu.hk/docs/2026_HKUST_JUPAS_ADMISSIONS_SCORES.pdf\" target=\"_blank\" rel=\"noopener\">科大 2026 聯招收生分數</a></li><li><a href=\"https://www.cityu.edu.hk/admo/sites/default/files/jupas/entrance_requirements_and_scoring\" target=\"_blank\" rel=\"noopener\">城大 2027 聯招要求及計分</a></li></ul>"
    },
    {
     "small": true,
@@ -1005,7 +985,7 @@
     "region": "委託服務",
     "title": "免費評估",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看能不能報 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Match your scores</p><div class=\"ap-tags\"><span>看成績</span><span>看科目</span><span>看方向</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>成績</dt><dd>DSE 預計分、A-level 或 GPA</dd><dt>方向</dt><dd>想做電力、鐵路還是晶片</dd><dt>地方</dt><dd>只留香港，還是也看英澳</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港和海外一起排，先看哪幾所有機會。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看能不能報 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Match your scores</p><div class=\"ap-tags\"><span>看成績</span><span>看科目</span><span>看方向</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>成績</dt><dd>DSE、學測、高考、A-level 或 GPA</dd><dt>方向</dt><dd>想做電力、鐵路還是晶片</dd><dt>地方</dt><dd>想去哪國、一年預算多少</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>幾個國家一起排，先看哪幾所有機會。</p>",
     "more": "<h4>說明</h4><p>初評免費。錄取由學校決定，OTC 不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
     "secondary": {
      "label": "免費評估",
@@ -1019,7 +999,7 @@
     "region": "委託服務",
     "title": "代辦費用",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按學校收 <i>Service fee</i></span><span class=\"ap-v ok\">多數免費</span></p><p class=\"ap-en\">What we charge</p><div class=\"ap-tags\"><span>英國多數免費</span><span>澳洲免費</span><span>港碩評估報價</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>英國本科</dt><dd><span class=\"ap-yes\">多數免費；頂尖校另議</span></dd><dt>澳洲本科</dt><dd><span class=\"ap-yes\">免代辦費</span></dd><dt>香港</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>聯招由學生自己報，不用付錢找人代報。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按學校收 <i>Service fee</i></span><span class=\"ap-v ok\">多數免費</span></p><p class=\"ap-en\">What we charge</p><div class=\"ap-tags\"><span>英國多數免費</span><span>澳紐免費</span><span>其他評估報價</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>英國、愛爾蘭</dt><dd><span class=\"ap-yes\">多數免費；頂尖校另議</span></dd><dt>澳洲、紐西蘭</dt><dd><span class=\"ap-yes\">免代辦費</span></dd><dt>其他國家</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>聯招由學生自己報，不用付錢找人代報。</p>",
     "more": "<h4>說明</h4><p>學校報名費、學費、簽證費另付。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
     "secondary": {
      "label": "評估報價",
