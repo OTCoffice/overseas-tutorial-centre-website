@@ -126,6 +126,7 @@ const groups=[
       ["科大分流","/zh/services/hkust-business-major/","香港科技大學商學院選主修：11 科最低要求、排序方法、名額與收分參考。"],
       ["台灣商管","/zh/services/taiwan-business-gsat/","學測個人申請：輔大等 8 校 33 個商管系，去年級分與今年倍率。"],
       ["組織心理","/zh/services/uk-organisational-psychology/","倫敦國王學院組織精神與心理，和曼徹斯特、伯貝克等同類課程比較。"],
+      ["轉讀牙醫","/zh/services/medicine-to-dentistry/","義大利臨床轉牙醫：高年級名額，以及英德澳加執照承認。"],
       ["本科直博","/zh/services/direct-phd/","本科畢業直接申博士：美國、香港、日本沖繩、英加德澳的條件。"],
       ["化工考研","/zh/services/chemistry-kaoyan/","材料與化工專碩：廈大與國科大名額、分數線、科目和雙非選校。"],
       ["插班比較","/zh/services/sogang-konkuk-media/","西江媒體娛樂與建國文化內容：畢業學分、論文、課程和抵免。"],
