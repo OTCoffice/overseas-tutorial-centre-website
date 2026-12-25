@@ -3,8 +3,8 @@
  "path": "/zh/services/bno-settlement/",
  "name": "港人永居",
  "sub": "學位認證・英文考試・費用",
- "summary": "港人簽證滿五年申請英國永居：香港學位認證費用與時間、B1 英文考試比較、豁免、離境日數、生活知識考試及申請費。",
- "summaryZh": "港人簽證滿五年申請英國永居：香港學位認證費用與時間、B1 英文考試比較、豁免、離境日數、生活知識考試及申請費。",
+ "summary": "港人簽證滿五年申請英國永居及其後入籍：香港學位認證費用與時間、B1 英文考試比較、離境日數、費用，以及 BN(O) 護照過期、出入境和登記入籍。",
+ "summaryZh": "港人簽證滿五年申請英國永居及其後入籍：香港學位認證費用與時間、B1 英文考試比較、離境日數、費用，以及 BN(O) 護照過期、出入境和登記入籍。",
  "audience": "持港人簽證在英國居住、準備申請永居的香港家庭。",
  "items": [
   [
@@ -29,9 +29,9 @@
  "line": "English · Ecctis · Fees",
  "related": "/zh/services/uk-after-graduation/",
  "relatedName": "英國去留",
- "titleZh": "港人申請英國永居英文要求｜香港學位 Ecctis 認證費用時間、B1 考試｜海外督導 OTC",
- "shareImageZh": "/assets/social/bno-settlement-share-20261225.png",
- "socialImageVersion": "v=20261225-1",
+ "titleZh": "港人英國永居與入籍｜香港學位認證、B1 考試、BN(O) 護照過期、登記入籍費用｜海外督導 OTC",
+ "shareImageZh": "/assets/social/bno-settlement-share-20261225b.png",
+ "socialImageVersion": "v=20261225-2",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
@@ -417,6 +417,58 @@
      "href": "https://www.gov.uk/government/publications/visa-regulations-revised-table"
     },
     "more": "<p>永居申請費每人 3,226 英鎊；優先 500 英鎊，特快 1,000 英鎊，另計。</p><p class=\"cd-src\">來源：英國內政部簽證收費表（2026 年 10 月 8 日）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "入籍護照",
+   "入籍條件",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">持 BN(O) 身分 <i>Section 4(2)</i></span><span class=\"ap-v ok\">永居滿一年</span></p><p class=\"ap-en\">Register as a British citizen</p><div class=\"ap-tags\"><span>登記入籍</span><span>住滿五年</span><span>品行良好</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>永居身分</dt><dd class=ap-score>滿 12 個月</dd><dt>五年內離境</dt><dd class=ap-score>不超過 450 日</dd><dt>最後 12 個月離境</dt><dd class=ap-score>不超過 90 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>持 BN(O) 身分的人可以走登記，跟一般入籍是兩份表。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://assets.publishing.service.gov.uk/media/6a4d1ceb895317eadc3544ff/Guide_B2_-_BOC_BNO_BPP_BS_-_July_2026.pdf"
+    },
+    "more": "<p>內政部指引（2026 年 7 月）列明：英國國民（海外）須在英國合法居住五年，五年前的同一日人在英國，五年內離境不超過 450 日，最後 12 個月不超過 90 日，遞交前 12 個月不受居留時限限制，並須品行良好。可網上申請，紙本用 Form B(OTA)。以家屬身分來英、本人沒有 BN(O) 身分的，一般走入籍（naturalisation）。</p><p class=\"cd-src\">來源：英國內政部；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "入籍護照",
+   "護照過期",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">過期不等於失去身分 <i>Expired passport</i></span><span class=\"ap-v tbd\">留住舊護照</span></p><p class=\"ap-en\">BN(O) status and proof</p><div class=\"ap-tags\"><span>身分仍在</span><span>舊照作證明</span><span>記錄網上看</span></div><div class=\"ap-g\"><b>要留意</b><dl><dt>BN(O) 身分</dt><dd class=ap-yes>不會隨護照過期消失</dd><dt>證明身分</dt><dd class=ap-tbd>官方說交護照最方便</dd><dt>過期照收不收</dt><dd class=ap-tbd>指引沒寫明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>舊護照千萬別丟；遞交前再看當時的證件要求。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://assets.publishing.service.gov.uk/media/6a4d1ceb895317eadc3544ff/Guide_B2_-_BOC_BNO_BPP_BS_-_July_2026.pdf"
+    },
+    "more": "<p>登記指引說明，證明英國國民（海外）身分最方便的是交護照，也可交登記或入籍證明；沒有寫明過期護照是否接受。永居身分可用網上帳戶的分享碼證明。申請永居時，手機應用程式接受過期五年內的 BN(O) 或特區護照，這條只適用於永居。</p><p class=\"cd-src\">來源：英國內政部；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "入籍護照",
+   "出入境",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">用特區護照也可以 <i>Travelling</i></span><span class=\"ap-v ok\">先加進帳戶</span></p><p class=\"ap-en\">Travel with an eVisa</p><div class=\"ap-tags\"><span>有效護照</span><span>加入帳戶</span><span>可加多本</span></div><div class=\"ap-g\"><b>出發前</b><dl><dt>旅行證件</dt><dd class=ap-score>必須有效</dd><dt>網上帳戶</dt><dd class=ap-score>先把該護照加進去</dd><dt>沒更新</dt><dd class=ap-no>航空公司可拒絕登機</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>換護照出入境前，先到英國簽證網上帳戶更新。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/evisa/travel-with-evisa"
+    },
+    "more": "<p>政府說明：出入境須持有效護照或旅行證件，而且該證件已加入英國簽證及移民帳戶；一個帳戶可以加多本護照。資料不符時，航空公司可以不讓你登機。</p><p class=\"cd-src\">來源：英國內政部；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "入籍護照",
+   "入籍費用",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">登記比一般入籍便宜 <i>Citizenship fees</i></span><span class=\"ap-v ok\">£1,670</span></p><p class=\"ap-en\">Registration or naturalisation</p><div class=\"ap-tags\"><span>申請費</span><span>宣誓儀式費</span><span>成人</span></div><div class=\"ap-g\"><b>成人費用</b><dl><dt>登記</dt><dd class=ap-fee>£1,540＋£130＝£1,670</dd><dt>一般入籍</dt><dd class=ap-fee>£1,709＋£130＝£1,839</dd><dt>兩者相差</dt><dd class=ap-yes>£169</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先確認自己有沒有 BN(O) 身分，再選表。</p>",
+   {
+    "chips": [],
+    "more": "<p>2026 年 4 月 8 日起的收費，10 月 8 日收費表沒有變動。登記及入籍均另收宣誓儀式費 130 英鎊。數字由多個 2026 年 10 月核對過官方收費表的整理頁交叉核對。</p><p class=\"cd-src\">來源：英國內政部；核對日期 2026-12-25。以官方最新公布為準。</p>"
    }
   ],
   [
