@@ -179,6 +179,7 @@ require('./scripts/render-architecture.cjs');
 require('./scripts/render-game-design.cjs');
 require('./scripts/render-card-service.cjs')('korea-permanent-residence');
 require('./scripts/render-card-service.cjs')('uk-primary-teacher');
+require('./scripts/render-card-service.cjs')('senior-study');
 require('./scripts/render-card-service.cjs')('australia-482-progress');
 require('./scripts/render-biomedical-engineering.cjs');
 require('./scripts/render-anthropology.cjs');

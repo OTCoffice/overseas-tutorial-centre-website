@@ -1,0 +1,1590 @@
+{
+ "slug": "senior-study",
+ "route": "/zh/services/senior-study/",
+ "path": "/zh/services/senior-study/",
+ "file": "zh/services/senior-study/index.html",
+ "checked": "2026-12-25",
+ "count": 35,
+ "name": "銀髮留學",
+ "eyebrow": "OTC · 短期遊學",
+ "sub": "50 歲以上也能去｜35 個課程",
+ "intro": "退休了想出國讀書，有同齡班、短期班，也能讀學位。先選路線，再看課程、年齡規定和保險。",
+ "parent": "/zh/services/categories/study/",
+ "parentName": "留學申請",
+ "ask": "你好，想諮詢銀髮留學。\n年齡：\n語言程度：\n想去幾週、幾月出發：\n住宿要求：",
+ "titleZh": "銀髮留學｜50 歲以上海外遊學：英國、馬爾他、西班牙、法國、日本 35 個課程與簽證年齡｜海外督導 OTC",
+ "summaryZh": "50 歲以上海外遊學 35 個課程：英國、馬爾他、西班牙、法國、意大利、日本、韓國，列學費、期程、開課日，附學生簽證年齡規定、保險與住宿提醒。語校免代辦費。",
+ "shareImageZh": "/assets/social/senior-study-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "銀髮留學",
+ "directory": {
+  "title": "銀髮課程",
+  "subtitle": "七國 35 個適合 50 歲以上的課程，另有年齡、簽證、保險說明。標「第三方」的價格以學校報價為準。",
+  "searchPlaceholder": "城市、語言、學校",
+  "tipLabel": "先說結論",
+  "tip": "多數國家的學生簽證沒有年齡上限。第一次去，先挑同齡班試兩週，喜歡再長住。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "route",
+    "label": "先選路線"
+   },
+   {
+    "id": "uk",
+    "label": "英國遊學"
+   },
+   {
+    "id": "mt",
+    "label": "馬爾他"
+   },
+   {
+    "id": "es",
+    "label": "西班牙"
+   },
+   {
+    "id": "fi",
+    "label": "法國意國"
+   },
+   {
+    "id": "as",
+    "label": "日本韓國"
+   },
+   {
+    "id": "visa",
+    "label": "年齡簽證"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "route",
+    "label": "先選路線",
+    "desc": "短期、長住、學位、退休長住",
+    "heroNote": "",
+    "anchor": "sec-route"
+   },
+   {
+    "id": "uk",
+    "label": "英國",
+    "desc": "同齡英語班，另有一所 40 歲起",
+    "heroNote": "",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "mt",
+    "label": "馬爾他",
+    "desc": "英語加海邊度假",
+    "heroNote": "",
+    "anchor": "sec-mt"
+   },
+   {
+    "id": "es",
+    "label": "西班牙",
+    "desc": "小班西語，南部氣候暖",
+    "heroNote": "",
+    "anchor": "sec-es"
+   },
+   {
+    "id": "fr",
+    "label": "法國",
+    "desc": "法語加活動",
+    "heroNote": "",
+    "anchor": "sec-fr"
+   },
+   {
+    "id": "it",
+    "label": "意大利",
+    "desc": "一週文化班",
+    "heroNote": "",
+    "anchor": "sec-it"
+   },
+   {
+    "id": "jp",
+    "label": "日本",
+    "desc": "沒有年齡上限，看學校收不收",
+    "heroNote": "",
+    "anchor": "sec-jp"
+   },
+   {
+    "id": "kr",
+    "label": "韓國",
+    "desc": "短期韓語班",
+    "heroNote": "",
+    "anchor": "sec-kr"
+   },
+   {
+    "id": "visa",
+    "label": "年齡簽證",
+    "desc": "簽證年齡、保險、住宿",
+    "heroNote": "",
+    "anchor": "sec-visa"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費選校、結伴安排",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-short",
+    "region": "怎麼選",
+    "title": "短期遊學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一到四週 <i>Short language break</i></span><span class=\"ap-v ok\">最輕鬆</span></p><p class=\"ap-en\">1 to 4 weeks, 50+ class</p><div class=\"ap-tags\"><span>同齡班</span><span>半天上課</span><span>下午遊覽</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>時間</dt><dd class=\"ap-yes\">一到四週</dd><dt>花費</dt><dd class=\"ap-fee\">學費每週約 €275–£825</dd><dt>體力</dt><dd class=\"ap-tbd\">多數有步行活動，先問清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一次出國讀書，先試兩週。</p>",
+    "more": "<h4>說明</h4><p>學費範圍取自本頁有標價的英國、馬爾他課程，不含住宿和機票。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-long",
+    "region": "怎麼選",
+    "title": "長住語校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三個月到兩年 <i>Long-stay language school</i></span><span class=\"ap-v tbd\">要辦簽證</span></p><p class=\"ap-en\">Student visa route</p><div class=\"ap-tags\"><span>日本</span><span>韓國</span><span>英語國家</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>時間</dt><dd>三個月以上</dd><dt>簽證</dt><dd class=\"ap-no\">要學生簽證，須真的上課、保持出勤</dd><dt>學校</dt><dd class=\"ap-tbd\">有的學校自己設年齡線，先問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想住久一點，先挑收長者的學校，再辦簽證。</p>",
+    "more": "<h4>說明</h4><p>學生簽證是為讀書發的，不能當長住或養老簽證用。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-deg",
+    "region": "怎麼選",
+    "title": "重讀學位",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一到四年 <i>Degree study</i></span><span class=\"ap-v ok\">不限年齡</span></p><p class=\"ap-en\">Degree at any age</p><div class=\"ap-tags\"><span>碩士一年</span><span>本科三四年</span><span>圓夢</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>年齡</dt><dd class=\"ap-yes\">英澳加美德愛學生簽證沒有年齡上限</dd><dt>入學</dt><dd>看學歷、成績、語言，跟年輕人一樣</dd><dt>畢業工簽</dt><dd class=\"ap-no\">澳洲限 35 歲或以下</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想圓大學夢，英國一年制碩士最省時間。</p>",
+    "more": "<h4>說明</h4><p>各國年齡規定由第三方簽證資料整理，遞交前由 OTC 按官方規定再核對。</p><ul><li><a href=\"https://vianovaconsultants.com/blog/age-limit-for-study-visa\" target=\"_blank\" rel=\"noopener\">年齡規定整理</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-stay",
+    "region": "怎麼選",
+    "title": "退休長住",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一年一續 <i>Retirement stay</i></span><span class=\"ap-v tbd\">看存款</span></p><p class=\"ap-en\">Retirement visa, not study</p><div class=\"ap-tags\"><span>泰國</span><span>馬來西亞</span><span>不能工作</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>泰國</dt><dd class=\"ap-fee\">滿 50 歲，存款 80 萬泰銖或月收入 6.5 萬泰銖</dd><dt>保險</dt><dd class=\"ap-tbd\">境外申請要約 10 萬美元保額</dd><dt>讀書</dt><dd class=\"ap-yes\">可以另外報興趣班、語言班</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想長住又不想天天上課，看退休簽證，不要用學生簽證。</p>",
+    "more": "<h4>說明</h4><p>泰國退休簽證滿 50 歲可申請，一年一續，不能工作。金額為 2026 年第三方整理，以泰國使領館為準。</p><ul><li><a href=\"https://www.siam-legal.com/thailand-visa/Thailand-Retirement-Visa.php\" target=\"_blank\" rel=\"noopener\">退休簽證條件整理</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-elc",
+    "region": "",
+    "title": "切斯特英語學校",
+    "en": "ELC Chester",
+    "loc": "切斯特 Chester",
+    "badge": "50 歲以上",
+    "prog": "50+ 英語班 English for Adults 50+",
+    "rows": [
+     [
+      "學費",
+      "£1,159／2週（2027，含註冊費）"
+     ],
+     [
+      "期程",
+      "2 或 4 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "零基礎除外，A1 起"
+     ],
+     [
+      "開課",
+      "5 月 3 日起多班；8 月 16 日、30 日；9 月 13 日"
+     ]
+    ],
+    "more": "<h4>切斯特英語學校 ELC Chester</h4><p>50+ 英語班 English for Adults 50+</p><ul><li>學費：£1,159／2週（2027，含註冊費）</li><li>期程：2 或 4 週，每週 20 節</li><li>要求：零基礎除外，A1 起</li><li>開課：5 月 3 日起多班；8 月 16 日、30 日；9 月 13 日</li></ul><p>每班最多 12 人，上午上課，下午和週末有遊覽，步行較多，要帶平底鞋和雨衣。城市小、節奏慢。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.elc-schools.com/uk/chester/english-courses/english-for-adults-50-plus/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%88%87%E6%96%AF%E7%89%B9%E8%8B%B1%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E5%88%87%E6%96%AF%E7%89%B9%20Chester%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-wim",
+    "region": "",
+    "title": "溫布頓英語學校",
+    "en": "Wimbledon School of English",
+    "loc": "倫敦 London",
+    "badge": "50 歲以上",
+    "prog": "50+ 英語與文化 50+ English & Culture",
+    "rows": [
+     [
+      "學費",
+      "£825／1週（含週六遊覽）；£1,545／2週"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 25 小時"
+     ],
+     [
+      "要求",
+      "B1+ 以上"
+     ],
+     [
+      "開課",
+      "7 月 19–30 日；8 月 9–20 日；9 月 20 日–10 月 1 日"
+     ]
+    ],
+    "more": "<h4>溫布頓英語學校 Wimbledon School of English</h4><p>50+ 英語與文化 50+ English & Culture</p><ul><li>學費：£825／1週（含週六遊覽）；£1,545／2週</li><li>期程：1–2 週，每週 25 小時</li><li>要求：B1+ 以上</li><li>開課：7 月 19–30 日；8 月 9–20 日；9 月 20 日–10 月 1 日</li></ul><p>每班最多 12 人。上午課堂 17.5 小時，另有 7.5 小時在倫敦各處上課。不含週六遊覽為 £720／1 週。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://wimbledon-school.ac.uk/english-courses/50-plus-english-culture-experience-london\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%BA%AB%E5%B8%83%E9%A0%93%E8%8B%B1%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E5%80%AB%E6%95%A6%20London%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-anglo",
+    "region": "",
+    "title": "安格魯大陸學校",
+    "en": "Anglo-Continental",
+    "loc": "伯恩茅斯 Bournemouth",
+    "badge": "50 歲以上",
+    "prog": "五十俱樂部 Club 50+ Programme",
+    "rows": [
+     [
+      "學費",
+      "US$962 起（第三方）"
+     ],
+     [
+      "期程",
+      "2–4 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "零基礎有指定開班日"
+     ],
+     [
+      "開課",
+      "2027 年 5 月 10 日起；零基礎 5 月 24 日、8 月 16 日"
+     ]
+    ],
+    "more": "<h4>安格魯大陸學校 Anglo-Continental</h4><p>五十俱樂部 Club 50+ Programme</p><ul><li>學費：US$962 起（第三方）</li><li>期程：2–4 週，每週 20 節</li><li>要求：零基礎有指定開班日</li><li>開課：2027 年 5 月 10 日起；零基礎 5 月 24 日、8 月 16 日</li></ul><p>海濱度假城市。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languageinternational.com/course/club-50-programme-anglo-continental-100507\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%AE%89%E6%A0%BC%E9%AD%AF%E5%A4%A7%E9%99%B8%E5%AD%B8%E6%A0%A1%EF%BD%9C%E4%BC%AF%E6%81%A9%E8%8C%85%E6%96%AF%20Bournemouth%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-east",
+    "region": "",
+    "title": "伊斯特本英語學校",
+    "en": "ELC Eastbourne",
+    "loc": "伊斯特本 Eastbourne",
+    "badge": "50 歲以上",
+    "prog": "50+ 英語班 50+ Course",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "2 週"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>伊斯特本英語學校 ELC Eastbourne</h4><p>50+ 英語班 50+ Course</p><ul><li>學費：以學校報價為準</li><li>期程：2 週</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>英格蘭南岸海邊小城。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E4%BC%8A%E6%96%AF%E7%89%B9%E6%9C%AC%E8%8B%B1%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E4%BC%8A%E6%96%AF%E7%89%B9%E6%9C%AC%20Eastbourne%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-torq",
+    "region": "",
+    "title": "托基國際學校",
+    "en": "International House Torquay",
+    "loc": "托基 Torquay",
+    "badge": "50 歲以上",
+    "prog": "漫遊德文郡 Discover Devon 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "最少 2 週，每週 30 小時（含活動）"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>托基國際學校 International House Torquay</h4><p>漫遊德文郡 Discover Devon 50+</p><ul><li>學費：以學校報價為準</li><li>期程：最少 2 週，每週 30 小時（含活動）</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>課程包括德文郡遊覽活動。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%89%98%E5%9F%BA%E5%9C%8B%E9%9A%9B%E5%AD%B8%E6%A0%A1%EF%BD%9C%E6%89%98%E5%9F%BA%20Torquay%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-chel",
+    "region": "",
+    "title": "切爾滕納姆英語學校",
+    "en": "inlingua Cheltenham",
+    "loc": "切爾滕納姆 Cheltenham",
+    "badge": "50 歲以上",
+    "prog": "50+ 英語與文化 English and Culture 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>切爾滕納姆英語學校 inlingua Cheltenham</h4><p>50+ 英語與文化 English and Culture 50+</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>靠近科茨沃爾德鄉村。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languageinternational.co.uk/courses-english-seniors\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%88%87%E7%88%BE%E6%BB%95%E7%B4%8D%E5%A7%86%E8%8B%B1%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E5%88%87%E7%88%BE%E6%BB%95%E7%B4%8D%E5%A7%86%20Cheltenham%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-lox",
+    "region": "",
+    "title": "洛克斯代爾英語中心",
+    "en": "Loxdale English Centre",
+    "loc": "布萊頓 Brighton",
+    "badge": "40 歲以上",
+    "prog": "40+ 熟齡班 40+ Course",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>洛克斯代爾英語中心 Loxdale English Centre</h4><p>40+ 熟齡班 40+ Course</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>還沒到 50 歲也能報。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.loxdale.com/40-plus-course\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%B4%9B%E5%85%8B%E6%96%AF%E4%BB%A3%E7%88%BE%E8%8B%B1%E8%AA%9E%E4%B8%AD%E5%BF%83%EF%BD%9C%E5%B8%83%E8%90%8A%E9%A0%93%20Brighton%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "mt",
+    "tab": "mt",
+    "id": "s-gse",
+    "region": "",
+    "title": "蓋特威英語學校",
+    "en": "Gateway School of English",
+    "loc": "聖朱利安 St Julian’s",
+    "badge": "50 歲以上",
+    "prog": "50+ 英語班 50 Plus Programme",
+    "rows": [
+     [
+      "學費",
+      "€275 起（第三方）"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "按節慶開班，日期以學校為準"
+     ]
+    ],
+    "more": "<h4>蓋特威英語學校 Gateway School of English</h4><p>50+ 英語班 50 Plus Programme</p><ul><li>學費：€275 起（第三方）</li><li>期程：1–2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：按節慶開班，日期以學校為準</li></ul><p>每班最多 15 人。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languageinternational.ie/school/gateway-school-of-english-gse-66261\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E8%93%8B%E7%89%B9%E5%A8%81%E8%8B%B1%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E8%81%96%E6%9C%B1%E5%88%A9%E5%AE%89%20St%20Julian%E2%80%99s%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "mt",
+    "tab": "mt",
+    "id": "s-easy",
+    "region": "",
+    "title": "輕鬆語言學校",
+    "en": "Easy School of Languages",
+    "loc": "瓦萊塔 Valletta",
+    "badge": "50–80 歲",
+    "prog": "黃金歲月 Golden Age Programme",
+    "rows": [
+     [
+      "學費",
+      "US$2,566／2週（第三方）"
+     ],
+     [
+      "期程",
+      "2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>輕鬆語言學校 Easy School of Languages</h4><p>黃金歲月 Golden Age Programme</p><ul><li>學費：US$2,566／2週（第三方）</li><li>期程：2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>兩週內安排歷史、文化活動。這一班列明最高 80 歲。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languageinternational.com/courses-english-malta-malta-seniors-689\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E8%BC%95%E9%AC%86%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A0%A1%EF%BD%9C%E7%93%A6%E8%90%8A%E5%A1%94%20Valletta%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "mt",
+    "tab": "mt",
+    "id": "s-ec",
+    "region": "",
+    "title": "EC 英語學校",
+    "en": "EC English Malta",
+    "loc": "聖朱利安 St Julian’s",
+    "badge": "50 歲以上",
+    "prog": "度假英語 EC Escapes 50+",
+    "rows": [
+     [
+      "學費",
+      "US$925 起（第三方）"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>EC 英語學校 EC English Malta</h4><p>度假英語 EC Escapes 50+</p><ul><li>學費：US$925 起（第三方）</li><li>期程：1–2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languageinternational.com/courses-english-malta-malta-seniors-689\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9AEC%20%E8%8B%B1%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E8%81%96%E6%9C%B1%E5%88%A9%E5%AE%89%20St%20Julian%E2%80%99s%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "mt",
+    "tab": "mt",
+    "id": "s-gozo",
+    "region": "",
+    "title": "戈佐英語學校",
+    "en": "BELS Gozo",
+    "loc": "戈佐島 Gozo",
+    "badge": "50 歲以上",
+    "prog": "戈佐 50+ 活動班 50+ Social Programme",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>戈佐英語學校 BELS Gozo</h4><p>戈佐 50+ 活動班 50+ Social Programme</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>島上安靜，適合怕吵的人。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%88%88%E4%BD%90%E8%8B%B1%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E6%88%88%E4%BD%90%E5%B3%B6%20Gozo%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-dqb",
+    "region": "",
+    "title": "唐吉訶德西語學校",
+    "en": "don Quijote",
+    "loc": "巴塞隆納 Barcelona",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語班 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "€550 起（第三方）"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "2027 年 2 月 15 日起"
+     ]
+    ],
+    "more": "<h4>唐吉訶德西語學校 don Quijote</h4><p>50+ 西語班 Spanish 50+</p><ul><li>學費：€550 起（第三方）</li><li>期程：1–2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：2027 年 2 月 15 日起</li></ul><p>每班最多 8 人。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://estudia-espana.eu/en/spanish-courses/spanish-over-50/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E5%B7%B4%E5%A1%9E%E9%9A%86%E7%B4%8D%20Barcelona%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-dqm",
+    "region": "",
+    "title": "唐吉訶德西語學校",
+    "en": "don Quijote",
+    "loc": "馬德里 Madrid",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語班 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "€550 起（第三方）"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "2027 年 5 月 3 日起"
+     ]
+    ],
+    "more": "<h4>唐吉訶德西語學校 don Quijote</h4><p>50+ 西語班 Spanish 50+</p><ul><li>學費：€550 起（第三方）</li><li>期程：1–2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：2027 年 5 月 3 日起</li></ul><p>每班最多 8 人。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://estudia-espana.eu/en/spanish-courses/spanish-over-50/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E9%A6%AC%E5%BE%B7%E9%87%8C%20Madrid%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-dqs",
+    "region": "",
+    "title": "唐吉訶德西語學校",
+    "en": "don Quijote",
+    "loc": "薩拉曼卡 Salamanca",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語班 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "€550 起（第三方）"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "2027 年 4 月 19 日起"
+     ]
+    ],
+    "more": "<h4>唐吉訶德西語學校 don Quijote</h4><p>50+ 西語班 Spanish 50+</p><ul><li>學費：€550 起（第三方）</li><li>期程：1–2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：2027 年 4 月 19 日起</li></ul><p>每班最多 8 人。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://estudia-espana.eu/en/spanish-courses/spanish-over-50/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E8%96%A9%E6%8B%89%E6%9B%BC%E5%8D%A1%20Salamanca%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-dqt",
+    "region": "",
+    "title": "唐吉訶德西語學校",
+    "en": "don Quijote",
+    "loc": "特內里費 Tenerife",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語班 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "€550 起（第三方）"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "2027 年 2 月 1 日起"
+     ]
+    ],
+    "more": "<h4>唐吉訶德西語學校 don Quijote</h4><p>50+ 西語班 Spanish 50+</p><ul><li>學費：€550 起（第三方）</li><li>期程：1–2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：2027 年 2 月 1 日起</li></ul><p>每班最多 8 人。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://estudia-espana.eu/en/spanish-courses/spanish-over-50/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E7%89%B9%E5%85%A7%E9%87%8C%E8%B2%BB%20Tenerife%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-dqv",
+    "region": "",
+    "title": "唐吉訶德西語學校",
+    "en": "don Quijote",
+    "loc": "瓦倫西亞 Valencia",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語班 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "US$693 起（第三方）"
+     ],
+     [
+      "期程",
+      "1–2 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "3 月 8 日、6 月 14 日、10 月 18 日"
+     ]
+    ],
+    "more": "<h4>唐吉訶德西語學校 don Quijote</h4><p>50+ 西語班 Spanish 50+</p><ul><li>學費：US$693 起（第三方）</li><li>期程：1–2 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：3 月 8 日、6 月 14 日、10 月 18 日</li></ul><p>每班最多 8 人。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languageinternational.com/course/spanish-for-50-program-don-quijote-valencia-118496\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%94%90%E5%90%89%E8%A8%B6%E5%BE%B7%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E7%93%A6%E5%80%AB%E8%A5%BF%E4%BA%9E%20Valencia%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-enb",
+    "region": "",
+    "title": "恩福克斯西語學校",
+    "en": "Enforex",
+    "loc": "馬德里 Madrid",
+    "badge": "50 歲以上",
+    "prog": "黃金歲月 50+ Programme / Golden Age",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "1–2 週"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>恩福克斯西語學校 Enforex</h4><p>黃金歲月 50+ Programme / Golden Age</p><ul><li>學費：以學校報價為準</li><li>期程：1–2 週</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>巴塞隆納、馬拉加、塞維利亞、瓦倫西亞也有同一課程。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%81%A9%E7%A6%8F%E5%85%8B%E6%96%AF%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E9%A6%AC%E5%BE%B7%E9%87%8C%20Madrid%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-eur",
+    "region": "",
+    "title": "尤里卡西語學校",
+    "en": "EUREKA Madrid",
+    "loc": "馬德里 Madrid",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語班 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "每週 20 小時"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>尤里卡西語學校 EUREKA Madrid</h4><p>50+ 西語班 Spanish 50+</p><ul><li>學費：以學校報價為準</li><li>期程：每週 20 小時</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%B0%A4%E9%87%8C%E5%8D%A1%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E9%A6%AC%E5%BE%B7%E9%87%8C%20Madrid%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-clicc",
+    "region": "",
+    "title": "國際之家加的斯",
+    "en": "International House CLIC",
+    "loc": "加的斯 Cádiz",
+    "badge": "50 歲以上",
+    "prog": "50+ 語言與文化 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>國際之家加的斯 International House CLIC</h4><p>50+ 語言與文化 Spanish 50+</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>馬拉加、塞維利亞也有同一課程。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%9C%8B%E9%9A%9B%E4%B9%8B%E5%AE%B6%E5%8A%A0%E7%9A%84%E6%96%AF%EF%BD%9C%E5%8A%A0%E7%9A%84%E6%96%AF%20C%C3%A1diz%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-mal",
+    "region": "",
+    "title": "馬拉卡學院",
+    "en": "Malaca Instituto",
+    "loc": "馬拉加 Málaga",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語加活動 Spanish 50+ with activities",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>馬拉卡學院 Malaca Instituto</h4><p>50+ 西語加活動 Spanish 50+ with activities</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E9%A6%AC%E6%8B%89%E5%8D%A1%E5%AD%B8%E9%99%A2%EF%BD%9C%E9%A6%AC%E6%8B%89%E5%8A%A0%20M%C3%A1laga%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-ner",
+    "region": "",
+    "title": "內爾哈西語學校",
+    "en": "Idiomas Nerja",
+    "loc": "內爾哈 Nerja",
+    "badge": "50 歲以上",
+    "prog": "五十俱樂部 Club 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "每週 15 小時"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>內爾哈西語學校 Idiomas Nerja</h4><p>五十俱樂部 Club 50+</p><ul><li>學費：以學校報價為準</li><li>期程：每週 15 小時</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>南岸小鎮，課不多，節奏慢。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%85%A7%E7%88%BE%E5%93%88%E8%A5%BF%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E5%85%A7%E7%88%BE%E5%93%88%20Nerja%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-ihs",
+    "region": "",
+    "title": "國際之家聖塞巴斯蒂安",
+    "en": "International House San Sebastián",
+    "loc": "聖塞巴斯蒂安 San Sebastián",
+    "badge": "50 歲以上",
+    "prog": "50+ 西語班 Spanish 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "1–2 週"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>國際之家聖塞巴斯蒂安 International House San Sebastián</h4><p>50+ 西語班 Spanish 50+</p><ul><li>學費：以學校報價為準</li><li>期程：1–2 週</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E5%9C%8B%E9%9A%9B%E4%B9%8B%E5%AE%B6%E8%81%96%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%EF%BD%9C%E8%81%96%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20San%20Sebasti%C3%A1n%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "es",
+    "tab": "es",
+    "id": "s-col",
+    "region": "",
+    "title": "西班牙學院",
+    "en": "Colegio de España",
+    "loc": "薩拉曼卡 Salamanca",
+    "badge": "50 歲以上",
+    "prog": "長者班 Seniors Course",
+    "rows": [
+     [
+      "學費",
+      "US$941／1週（第三方）"
+     ],
+     [
+      "期程",
+      "1 週，每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>西班牙學院 Colegio de España</h4><p>長者班 Seniors Course</p><ul><li>學費：US$941／1週（第三方）</li><li>期程：1 週，每週 20 節</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languageinternational.com/courses-spanish-salamanca-spain-seniors-23627\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E8%A5%BF%E7%8F%AD%E7%89%99%E5%AD%B8%E9%99%A2%EF%BD%9C%E8%96%A9%E6%8B%89%E6%9B%BC%E5%8D%A1%20Salamanca%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "fr",
+    "tab": "fi",
+    "id": "s-par",
+    "region": "",
+    "title": "法語工坊",
+    "en": "Les Ateliers FL",
+    "loc": "巴黎 Paris",
+    "badge": "50 歲以上",
+    "prog": "法語五十俱樂部 French 50+ Club",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>法語工坊 Les Ateliers FL</h4><p>法語五十俱樂部 French 50+ Club</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>里昂、尼斯也有同一課程。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%B3%95%E8%AA%9E%E5%B7%A5%E5%9D%8A%EF%BD%9C%E5%B7%B4%E9%BB%8E%20Paris%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "fr",
+    "tab": "fi",
+    "id": "s-ant",
+    "region": "",
+    "title": "昂蒂布國際中心",
+    "en": "Centre International d’Antibes",
+    "loc": "昂蒂布 Antibes",
+    "badge": "50 歲以上",
+    "prog": "50+ 套餐，含單人房 50+ package",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>昂蒂布國際中心 Centre International d’Antibes</h4><p>50+ 套餐，含單人房 50+ package</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>蔚藍海岸，套餐含單人房。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%98%82%E8%92%82%E5%B8%83%E5%9C%8B%E9%9A%9B%E4%B8%AD%E5%BF%83%EF%BD%9C%E6%98%82%E8%92%82%E5%B8%83%20Antibes%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "fr",
+    "tab": "fi",
+    "id": "s-ila",
+    "region": "",
+    "title": "蒙彼利埃語言學院",
+    "en": "ILA Montpellier",
+    "loc": "蒙彼利埃 Montpellier",
+    "badge": "50 歲以上",
+    "prog": "50+ 法語加活動 French 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "每週 20 節"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>蒙彼利埃語言學院 ILA Montpellier</h4><p>50+ 法語加活動 French 50+</p><ul><li>學費：以學校報價為準</li><li>期程：每週 20 節</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E8%92%99%E5%BD%BC%E5%88%A9%E5%9F%83%E8%AA%9E%E8%A8%80%E5%AD%B8%E9%99%A2%EF%BD%9C%E8%92%99%E5%BD%BC%E5%88%A9%E5%9F%83%20Montpellier%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "fr",
+    "tab": "fi",
+    "id": "s-acc",
+    "region": "",
+    "title": "法蘭西口音學校",
+    "en": "Accent Français",
+    "loc": "蒙彼利埃 Montpellier",
+    "badge": "50 歲以上",
+    "prog": "50+ 法語班 French for 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>法蘭西口音學校 Accent Français</h4><p>50+ 法語班 French for 50+</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E6%B3%95%E8%98%AD%E8%A5%BF%E5%8F%A3%E9%9F%B3%E5%AD%B8%E6%A0%A1%EF%BD%9C%E8%92%99%E5%BD%BC%E5%88%A9%E5%9F%83%20Montpellier%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "fr",
+    "tab": "fi",
+    "id": "s-rou",
+    "region": "",
+    "title": "諾曼第法語學校",
+    "en": "French in Normandy",
+    "loc": "魯昂 Rouen",
+    "badge": "50 歲以上",
+    "prog": "50+ 法語班 French for 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "春季、秋季"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>諾曼第法語學校 French in Normandy</h4><p>50+ 法語班 French for 50+</p><ul><li>學費：以學校報價為準</li><li>期程：春季、秋季</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E8%AB%BE%E6%9B%BC%E7%AC%AC%E6%B3%95%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E9%AD%AF%E6%98%82%20Rouen%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "it",
+    "tab": "fi",
+    "id": "s-flo",
+    "region": "",
+    "title": "達芬奇語言學校",
+    "en": "Scuola Leonardo da Vinci",
+    "loc": "佛羅倫斯 Florence",
+    "badge": "50 歲以上",
+    "prog": "甜美生活 La Dolce Vita 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "1 週"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>達芬奇語言學校 Scuola Leonardo da Vinci</h4><p>甜美生活 La Dolce Vita 50+</p><ul><li>學費：以學校報價為準</li><li>期程：1 週</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>米蘭、羅馬、都靈也有同一課程。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E9%81%94%E8%8A%AC%E5%A5%87%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A0%A1%EF%BD%9C%E4%BD%9B%E7%BE%85%E5%80%AB%E6%96%AF%20Florence%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "it",
+    "tab": "fi",
+    "id": "s-rom",
+    "region": "",
+    "title": "羅馬國際之家",
+    "en": "IH Dilit Rome",
+    "loc": "羅馬 Rome",
+    "badge": "50 歲以上",
+    "prog": "羅馬 50+ 班 Rome for 50+",
+    "rows": [
+     [
+      "學費",
+      "以學校報價為準"
+     ],
+     [
+      "期程",
+      "以學校為準"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>羅馬國際之家 IH Dilit Rome</h4><p>羅馬 50+ 班 Rome for 50+</p><ul><li>學費：以學校報價為準</li><li>期程：以學校為準</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.language-studies.com/language-courses-50-plus.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E7%BE%85%E9%A6%AC%E5%9C%8B%E9%9A%9B%E4%B9%8B%E5%AE%B6%EF%BD%9C%E7%BE%85%E9%A6%AC%20Rome%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "jp",
+    "tab": "as",
+    "id": "s-isi",
+    "region": "",
+    "title": "ISI 日本語學校",
+    "en": "ISI Japanese Language School",
+    "loc": "東京 Tokyo",
+    "badge": "不限班齡",
+    "prog": "短期夜間班 Evening short course",
+    "rows": [
+     [
+      "學費",
+      "約 ¥84,950／4週（2027 年度）"
+     ],
+     [
+      "期程",
+      "4–20 週"
+     ],
+     [
+      "要求",
+      "持短期簽證或已有居留"
+     ],
+     [
+      "開課",
+      "按學期開課"
+     ]
+    ],
+    "more": "<h4>ISI 日本語學校 ISI Japanese Language School</h4><p>短期夜間班 Evening short course</p><ul><li>學費：約 ¥84,950／4週（2027 年度）</li><li>期程：4–20 週</li><li>要求：持短期簽證或已有居留</li><li>開課：按學期開課</li></ul><p>四週費用按入學金 ¥30,000、授課費 ¥31,200、教材 ¥13,750、設施 ¥10,000 相加。不是長者專班，會跟年輕人同班。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://sm.isi-education.com/short/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9AISI%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E6%9D%B1%E4%BA%AC%20Tokyo%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "jp",
+    "tab": "as",
+    "id": "s-jet",
+    "region": "",
+    "title": "JET 日本語學校",
+    "en": "JET Academy",
+    "loc": "東京 Tokyo",
+    "badge": "不限班齡",
+    "prog": "短期課程 Short course",
+    "rows": [
+     [
+      "學費",
+      "¥234,000（往屆秋季約 11 週），另有入學金"
+     ],
+     [
+      "期程",
+      "約 11 週；夏季有 2–5 週班"
+     ],
+     [
+      "要求",
+      "短期簽證自行辦理"
+     ],
+     [
+      "開課",
+      "夏季 7–8 月；秋季 10 月"
+     ]
+    ],
+    "more": "<h4>JET 日本語學校 JET Academy</h4><p>短期課程 Short course</p><ul><li>學費：¥234,000（往屆秋季約 11 週），另有入學金</li><li>期程：約 11 週；夏季有 2–5 週班</li><li>要求：短期簽證自行辦理</li><li>開課：夏季 7–8 月；秋季 10 月</li></ul><p>不是長者專班。入學金等另計。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://jet.ac.jp/wp-content/uploads/2022/01/youkou_jp.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9AJET%20%E6%97%A5%E6%9C%AC%E8%AA%9E%E5%AD%B8%E6%A0%A1%EF%BD%9C%E6%9D%B1%E4%BA%AC%20Tokyo%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "jp",
+    "tab": "as",
+    "id": "s-hli",
+    "region": "",
+    "title": "老師家裡學日語",
+    "en": "Home language stay",
+    "loc": "東京 Tokyo",
+    "badge": "50 歲以上",
+    "prog": "一對一加寄宿 50+ one-to-one homestay",
+    "rows": [
+     [
+      "學費",
+      "US$2,000／1週起（第三方）"
+     ],
+     [
+      "期程",
+      "1 週起"
+     ],
+     [
+      "要求",
+      "零基礎可以"
+     ],
+     [
+      "開課",
+      "隨時"
+     ]
+    ],
+    "more": "<h4>老師家裡學日語 Home language stay</h4><p>一對一加寄宿 50+ one-to-one homestay</p><ul><li>學費：US$2,000／1週起（第三方）</li><li>期程：1 週起</li><li>要求：零基礎可以</li><li>開課：隨時</li></ul><p>住在老師家，一對一上課，不用跟年輕人同班。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languagecourse.net/discount-ryugaku/ryugaku--japan/senior\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E8%80%81%E5%B8%AB%E5%AE%B6%E8%A3%A1%E5%AD%B8%E6%97%A5%E8%AA%9E%EF%BD%9C%E6%9D%B1%E4%BA%AC%20Tokyo%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "kr",
+    "tab": "as",
+    "id": "s-seo",
+    "region": "",
+    "title": "首爾 50+ 韓語班",
+    "en": "50+ Korean courses, Seoul",
+    "loc": "首爾 Seoul",
+    "badge": "50 歲以上",
+    "prog": "50+ 韓語加活動 Korean 50+",
+    "rows": [
+     [
+      "學費",
+      "€749／1週起（第三方）"
+     ],
+     [
+      "期程",
+      "1 週起"
+     ],
+     [
+      "要求",
+      "以學校為準"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>首爾 50+ 韓語班 50+ Korean courses, Seoul</h4><p>50+ 韓語加活動 Korean 50+</p><ul><li>學費：€749／1週起（第三方）</li><li>期程：1 週起</li><li>要求：以學校為準</li><li>開課：以學校為準</li></ul><p>上課可能與其他年齡同班，活動安排在 50+ 小組。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://www.languagecourse.net/ko/eon-eo-haggyo-seoul/uhreun\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E9%A6%96%E7%88%BE%2050%2B%20%E9%9F%93%E8%AA%9E%E7%8F%AD%EF%BD%9C%E9%A6%96%E7%88%BE%20Seoul%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "kr",
+    "tab": "as",
+    "id": "s-ass",
+    "region": "",
+    "title": "首爾科學綜合大學院大學",
+    "en": "aSSIST University",
+    "loc": "首爾 Seoul",
+    "badge": "18 歲以上",
+    "prog": "韓語課程 Korean Language Program",
+    "rows": [
+     [
+      "學費",
+      "₩1,750,000／10週"
+     ],
+     [
+      "期程",
+      "10 週一期"
+     ],
+     [
+      "要求",
+      "18 歲以上"
+     ],
+     [
+      "開課",
+      "以學校為準"
+     ]
+    ],
+    "more": "<h4>首爾科學綜合大學院大學 aSSIST University</h4><p>韓語課程 Korean Language Program</p><ul><li>學費：₩1,750,000／10週</li><li>期程：10 週一期</li><li>要求：18 歲以上</li><li>開課：以學校為準</li></ul><p>一般語學堂課程，不是長者專班。</p><p>住宿、機票、保險、簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年報價為準。</p><ul><li><a href=\"https://sites.google.com/assist.ac.kr/klienglish/application/application-process\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%EF%BC%9A%E9%A6%96%E7%88%BE%E7%A7%91%E5%AD%B8%E7%B6%9C%E5%90%88%E5%A4%A7%E5%AD%B8%E9%99%A2%E5%A4%A7%E5%AD%B8%EF%BD%9C%E9%A6%96%E7%88%BE%20Seoul%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "group": "visa",
+    "tab": "visa",
+    "id": "v-west",
+    "region": "年齡簽證",
+    "title": "英語國家",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學生簽證年齡 <i>Student visa age</i></span><span class=\"ap-v ok\">沒有上限</span></p><p class=\"ap-en\">No maximum age</p><div class=\"ap-tags\"><span>英國</span><span>澳洲</span><span>加拿大美國</span></div><div class=\"ap-g\"><b>官方怎麼看</b><dl><dt>上限</dt><dd class=\"ap-yes\">英、澳、加、美、德、愛都沒有年齡上限</dd><dt>年紀大</dt><dd class=\"ap-tbd\">澳洲 40 歲以上會問得更細</dd><dt>要說清楚</dt><dd class=\"ap-no\">為什麼現在讀、讀完做什麼、錢從哪來</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>年齡不是拒簽理由，說不清讀書目的才是。</p>",
+    "more": "<h4>說明</h4><p>澳洲年齡會影響真實學生審查，40 歲以上宜附補充說明。</p><ul><li><a href=\"https://studyanywhere.com.au/faq/student-visa-australia-age-limit\" target=\"_blank\" rel=\"noopener\">澳洲年齡說明</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "visa",
+    "tab": "visa",
+    "id": "v-jp",
+    "region": "年齡簽證",
+    "title": "日本留學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">留學簽證 <i>Japan student visa</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">No limit in immigration rules</p><div class=\"ap-tags\"><span>入管沒上限</span><span>學校自定</span><span>說明目的</span></div><div class=\"ap-g\"><b>年齡怎麼算</b><dl><dt>入管</dt><dd class=\"ap-yes\">上陸基準沒有年齡上限</dd><dt>學校</dt><dd class=\"ap-tbd\">可能自己設年齡目安</dd><dt>要準備</dt><dd class=\"ap-no\">留學目的、經費來源、過往經歷</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一把歲數也能去日本，關鍵是先找願意收的學校。</p>",
+    "more": "<h4>說明</h4><p>2026 年 10 月起入學的申請，語校要用考試或面試確認日語能力並交確認書。</p><ul><li><a href=\"https://royal-ptns.com/visa/nihongo-gakko-ryugaku/\" target=\"_blank\" rel=\"noopener\">日本語校簽證整理</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "visa",
+    "tab": "visa",
+    "id": "v-kr",
+    "region": "年齡簽證",
+    "title": "韓國研修",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">語言研修簽證 <i>Korea D-4</i></span><span class=\"ap-v tbd\">可能補件</span></p><p class=\"ap-en\">Extra proof may be asked</p><div class=\"ap-tags\"><span>大學語學堂</span><span>半年內一批</span><span>補說明</span></div><div class=\"ap-g\"><b>年齡怎麼算</b><dl><dt>對象</dt><dd>到大學附設語學堂學韓語的人</dd><dt>年紀大</dt><dd class=\"ap-tbd\">可能要補交學韓語必要性的證明</dd><dt>短期</dt><dd class=\"ap-yes\">不超過一期可用短期簽證或免簽</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先讀一期試試，喜歡再辦長的。</p>",
+    "more": "<h4>說明</h4><p>在韓國境內轉研修身分時，若因年齡等判斷學習必要性低，可能要求補證明。國籍不同，免簽天數不同。</p><ul><li><a href=\"https://www.allvisakorea.com/post/d4-visa-general-training-eligibility-target-extension-and-required-documents\" target=\"_blank\" rel=\"noopener\">韓國研修簽證整理</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "visa",
+    "tab": "visa",
+    "id": "v-us",
+    "region": "年齡簽證",
+    "title": "美國旁聽",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">長者免費課 <i>Senior audit in the US</i></span><span class=\"ap-v no\">限州居民</span></p><p class=\"ap-en\">State residents only</p><div class=\"ap-tags\"><span>60 歲起</span><span>旁聽沒學分</span><span>看居住年限</span></div><div class=\"ap-g\"><b>誰能用</b><dl><dt>州居民</dt><dd class=\"ap-yes\">不少州立大學 60 歲以上免學費旁聽</dd><dt>外國遊客</dt><dd class=\"ap-no\">通常不符合，要在當地住滿一定時間</dd><dt>在美子女家</dt><dd class=\"ap-tbd\">持綠卡住滿年限的父母可以查當地大學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>網上說的美國免費上大學，是給當地居民的。</p>",
+    "more": "<h4>說明</h4><p>例：肯特州立大學要求年滿 60 歲並在俄亥俄州住滿一年。</p><ul><li><a href=\"https://www.kent.edu/node/994881\" target=\"_blank\" rel=\"noopener\">肯特州立大學長者旁聽</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "visa",
+    "tab": "visa",
+    "id": "v-ins",
+    "region": "年齡簽證",
+    "title": "保險健康",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">出發前要辦 <i>Insurance and health</i></span><span class=\"ap-v no\">先買保險</span></p><p class=\"ap-en\">Before you book</p><div class=\"ap-tags\"><span>保額</span><span>慢性病</span><span>常用藥</span></div><div class=\"ap-g\"><b>先問清楚</b><dl><dt>年齡</dt><dd class=\"ap-no\">保險公司多有承保年齡和加費</dd><dt>慢性病</dt><dd class=\"ap-no\">高血壓、糖尿病要如實申報</dd><dt>用藥</dt><dd class=\"ap-tbd\">帶處方和英文藥名，先查入境限制</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問保險肯不肯保，再付學費。</p>",
+    "more": "<h4>說明</h4><p>身體狀況是否適合遠行，請先問醫生。保險條款以保險公司為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "visa",
+    "tab": "visa",
+    "id": "v-live",
+    "region": "年齡簽證",
+    "title": "住宿體力",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">住得舒服 <i>Accommodation</i></span><span class=\"ap-v tbd\">先問三件事</span></p><p class=\"ap-en\">Ask before paying</p><div class=\"ap-tags\"><span>電梯</span><span>獨立衛浴</span><span>步行量</span></div><div class=\"ap-g\"><b>付款前問</b><dl><dt>電梯</dt><dd class=\"ap-no\">老房子常沒電梯</dd><dt>房型</dt><dd class=\"ap-tbd\">單人房、獨立衛浴要提前訂</dd><dt>活動</dt><dd class=\"ap-tbd\">每天走多少路、能不能不參加</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寄宿家庭熱鬧，公寓自在，按習慣選。</p>",
+    "more": "<h4>說明</h4><p>OTC 會在報名前替你向學校問清這三項。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "x-free",
+    "region": "委託服務",
+    "title": "語校代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選校到入學 <i>School application</i></span><span class=\"ap-v ok\">免代辦費</span></p><p class=\"ap-en\">Free school application</p><div class=\"ap-tags\"><span>選校</span><span>報名</span><span>訂住宿</span></div><div class=\"ap-g\"><b>我們做什麼</b><dl><dt>選校</dt><dd class=\"ap-yes\">按年齡、體力、語言列三所比較</dd><dt>報名</dt><dd class=\"ap-yes\">填表、分班測試、住宿、接機</dd><dt>另付</dt><dd class=\"ap-no\">學費、住宿、機票、保險、簽證費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先說想去哪、去幾週，我們再報價。</p>",
+    "more": "<h4>說明</h4><p>有合作的語校免代辦費。名額和價格以學校確認為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E9%8A%80%E9%AB%AE%E7%95%99%E5%AD%B8%E3%80%82%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E8%AA%9E%E8%A8%80%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%B9%BE%E9%80%B1%E3%80%81%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A%0A%E4%BD%8F%E5%AE%BF%E8%A6%81%E6%B1%82%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "x-duo",
+    "region": "委託服務",
+    "title": "結伴同行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">夫妻、姊妹團 <i>Travel together</i></span><span class=\"ap-v ok\">可以同班</span></p><p class=\"ap-en\">Couples and small groups</p><div class=\"ap-tags\"><span>夫妻</span><span>朋友</span><span>親子三代</span></div><div class=\"ap-g\"><b>怎麼安排</b><dl><dt>同班</dt><dd class=\"ap-tbd\">程度不同會分班，下午活動一起</dd><dt>住宿</dt><dd class=\"ap-yes\">雙人房或同一寄宿家庭</dd><dt>帶孫子</dt><dd class=\"ap-tbd\">有的學校可以大人小孩同時上課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一起去最安心，報名時說明要住同一處。</p>",
+    "more": "<h4>說明</h4><p>是否能同住同班，由學校按名額確認。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%B9%BE%E5%80%8B%E4%BA%BA%E7%B5%90%E4%BC%B4%E5%8E%BB%E9%8A%80%E9%AB%AE%E9%81%8A%E5%AD%B8%E3%80%82%0A%E4%BA%BA%E6%95%B8%E5%92%8C%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E5%B9%BE%E6%9C%88%E5%87%BA%E7%99%BC%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "x-alli",
+    "region": "相關專頁",
+    "title": "語校聯盟",
+    "chips": [],
+    "desc": "17 國語言學校、課程與費用。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/language-school-alliance/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "x-jp",
+    "region": "相關專頁",
+    "title": "日本語校",
+    "chips": [],
+    "desc": "日本長短期語校與簽證。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-language-school/"
+    }
+   }
+  ]
+ }
+}
