@@ -1924,6 +1924,91 @@
    }
   },
   {
+   "id": "abn",
+   "code": "ABN",
+   "title": "接案編號",
+   "region": "全部",
+   "badge": "ABR",
+   "url": "https://abr.gov.au/business-super-funds-charities/applying-abn/abn-entitlement/sole-trader",
+   "intro": "演出、教課、設計等自己接案，按個體經營申請商業編號（ABN）。",
+   "subject": "tax",
+   "fund": "all",
+   "status": "all",
+   "chips": [
+    "自己接案",
+    "個體經營"
+   ],
+   "background": "—",
+   "language": "—",
+   "deadline": "接案前",
+   "details": [
+    [
+     "誰要辦",
+     "以個體經營方式做生意的人有資格申請商業編號；以僱員身分受聘的工作，不能用商業編號。"
+    ],
+    [
+     "報稅",
+     "打工度假者的個體經營收入，首 45,000 澳元按 15% 計稅；沒有僱主代扣，要自己留錢報稅。"
+    ],
+    [
+     "先核對",
+     "稅務局提醒：能否接案屬簽證條件，開始前向內政部核對。"
+    ]
+   ],
+   "sources": [
+    [
+     "ABR 個體經營",
+     "https://abr.gov.au/business-super-funds-charities/applying-abn/abn-entitlement/sole-trader"
+    ],
+    [
+     "ATO 社群回覆：15% 稅率",
+     "https://community.ato.gov.au/s/question/a0JMo000005yoiDMAQ/p00425518"
+    ],
+    [
+     "ATO 社群回覆：先核對簽證條件",
+     "https://community.ato.gov.au/s/question/a0JMo000004tjzt/p00418880"
+    ]
+   ],
+   "rich": {
+    "v": "tbd",
+    "vt": "接案用",
+    "en": "Australian Business Number",
+    "groups": [
+     [
+      "怎麼分",
+      [
+       [
+        "自己接案",
+        "用商業編號",
+        "ap-yes"
+       ],
+       [
+        "受僱上班",
+        "不能用",
+        "ap-no"
+       ]
+      ]
+     ],
+     [
+      "報稅",
+      [
+       [
+        "首 45,000 澳元",
+        "15%",
+        "ap-fee"
+       ],
+       [
+        "扣稅",
+        "沒有人代扣，自己留",
+        "ap-tbd"
+       ]
+      ]
+     ]
+    ],
+    "hl": "老闆排班管你的，就是僱員，別被叫去辦商業編號。"
+   }
+  },
+  {
    "id": "dasp",
    "code": "DASP",
    "title": "退休金",
