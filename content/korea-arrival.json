@@ -1,0 +1,366 @@
+{
+ "slug": "korea-arrival",
+ "path": "/zh/services/korea-arrival/",
+ "name": "韓國落地",
+ "sub": "手機卡・登錄證・銀行卡",
+ "summary": "韓國留學落地清單：預付卡換月租、90 天內辦外國人登錄證、銀行開戶文件與額度、留學生常用銀行、健保費與交通卡。",
+ "summaryZh": "韓國留學落地清單：預付卡換月租、90 天內辦外國人登錄證、銀行開戶文件與額度、留學生常用銀行、健保費與交通卡。",
+ "audience": "即將到韓國讀語言班、本科、插班或碩士的學生。",
+ "items": [
+  [
+   "落地順序",
+   "按學校和入境日期排。"
+  ],
+  [
+   "文件清單",
+   "登錄證、銀行、門號。"
+  ],
+  [
+   "租房合約",
+   "簽約前先看。"
+  ],
+  [
+   "升學銜接",
+   "語言班升本、碩士。"
+  ]
+ ],
+ "materials": "學校名稱、簽證類別、入境日期、住宿資料。",
+ "english": "ARRIVING IN KOREA",
+ "line": "SIM · Residence card · Bank · Insurance",
+ "related": "/zh/services/korea-rental/",
+ "relatedName": "韓國租房",
+ "titleZh": "韓國留學剛到要辦什麼｜手機卡、外國人登錄證、銀行卡、健保｜海外督導 OTC",
+ "shareImageZh": "/assets/social/korea-arrival-share-20261225.png",
+ "socialImageVersion": "v=20261225-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-25",
+ "feeScope": "落地清單免費；院校申請及文件協助評估後報價。",
+ "thirdPartyCosts": "登錄證手續費、門號月費、健保費、交通費由本人支付。",
+ "outcomes": "銀行開戶由分行決定，登錄證由韓國出入境機關審批。",
+ "intro": "剛到韓國，先買一張有韓國號碼的預付卡，入學週交外國人登錄證材料，拿到證再換本名月租門號、開一般戶頭。以三月入學為例，拿到證常要等到五月初，中間可以先用外幣卡和限額戶頭。登錄證手續費 35,000 韓元，2026 年留學生健保費每月約 79,320 韓元。核對日期 2026-12-25。",
+ "cards": [
+  [
+   "落地順序",
+   "五步安排",
+   "韓國",
+   "<p class=\"ap-hl\"><b>重點：</b>順序是臨時電話卡、登錄證、本名手機號、銀行卡，先後弄反會多跑幾趟。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "到機場",
+      "key": "先有<em>網路</em>",
+      "text": "買能打電話的預付卡，不要只買上網卡。",
+      "tag": "手機門號"
+     },
+     {
+      "label": "入學週",
+      "key": "交<em>登錄證</em>材料",
+      "text": "看學校有沒有集體代收，多半只收幾天。",
+      "tag": "登錄證"
+     },
+     {
+      "label": "等證期間",
+      "key": "開<em>限額戶頭</em>",
+      "text": "部分分行憑護照和在學證明可先開。",
+      "tag": "銀行開戶"
+     },
+     {
+      "label": "拿到證",
+      "key": "換<em>月租門號</em>",
+      "text": "用登錄證開本名門號，才能實名認證。",
+      "tag": "手機門號"
+     },
+     {
+      "label": "最後",
+      "key": "解除<em>限額</em>",
+      "text": "帶登錄證回銀行更新資料、提高額度。",
+      "tag": "銀行開戶"
+     }
+    ]
+   }
+  ],
+  [
+   "落地順序",
+   "出發前備",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行前準備 <i>Before departure</i></span><span class=\"ap-v ok\">先準備</span></p><p class=\"ap-en\">Pack these</p><div class=\"ap-tags\"><span>證件照</span><span>紙本文件</span><span>現金</span></div><div class=\"ap-g\"><b>隨身帶</b><dl><dt>文件</dt><dd class=ap-yes>錄取書、簽證確認書、住宿證明</dd><dt>照片</dt><dd class=ap-score>白底 3.5×4.5 公分，半年內</dd><dt>錢</dt><dd>頭一個月生活費用現金或外幣卡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證確認書在國內先印好，到韓國再找印表機很麻煩。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "落地順序",
+   "三月入學",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">春季入學 <i>Spring intake</i></span><span class=\"ap-v tbd\">等到五月</span></p><p class=\"ap-en\">March arrival timeline</p><div class=\"ap-tags\"><span>三月交件</span><span>四月按指紋</span><span>五月拿證</span></div><div class=\"ap-g\"><b>以仁川大學為例</b><dl><dt>收件</dt><dd class=ap-score>3 月 3 日至 5 日</dd><dt>按指紋</dt><dd>四月中</dd><dt>發證</dt><dd class=ap-tbd>五月初</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿證前約兩個月要靠預付卡和限額戶頭撐過去。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.inu.ac.kr/bbs/ibe/1840/419378/artclView.do"
+    },
+    "more": "<p>入境後擬停留超過 90 天者，須在入境 90 日內辦理外國人登錄。文件：統一申請表、護照影本、六個月內證件照、在學證明、住址證明、簽證核發確認書及手續費。</p><p class=\"cd-src\">來源：仁川大學 2026 年春季學期公告；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "手機門號",
+   "預付卡",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">先用這種 <i>Prepaid SIM</i></span><span class=\"ap-v ok\">護照可辦</span></p><p class=\"ap-en\">Passport is enough</p><div class=\"ap-tags\"><span>機場可買</span><span>先付後用</span><span>有號碼</span></div><div class=\"ap-g\"><b>能做</b><dl><dt>打電話、上網</dt><dd class=ap-yes>可以</dd><dt>實名認證</dt><dd class=ap-no>多半不行</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>選有韓國號碼、能收簡訊的，銀行和學校都要留電話。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "手機門號",
+   "月租卡",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">拿證後換 <i>Postpaid plan</i></span><span class=\"ap-v ok\">登錄證</span></p><p class=\"ap-en\">Residence card needed</p><div class=\"ap-tags\"><span>本名開通</span><span>可以認證</span><span>看合約</span></div><div class=\"ap-g\"><b>能做</b><dl><dt>實名認證、網上付款</dt><dd class=ap-yes>可以</dd><dt>提前解約</dt><dd class=ap-no>可能要付違約金</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>門號姓名拼法要跟登錄證完全一樣，差一個空格都可能認證不過。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "手機門號",
+   "便宜門號",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">小型電信 <i>MVNO</i></span><span class=\"ap-v tbd\">較便宜</span></p><p class=\"ap-en\">Budget carriers</p><div class=\"ap-tags\"><span>月費低</span><span>網路相同</span><span>中文客服少</span></div><div class=\"ap-g\"><b>選之前</b><dl><dt>電子登錄證</dt><dd class=ap-tbd>確認該門號是否支援</dd><dt>客服</dt><dd class=ap-no>多為韓文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想用手機版登錄證的，買之前先問支不支援。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.go.kr/bbs/immigration_eng/229/476464/download.do"
+    },
+    "more": "<p>申請手機版登錄證須用本人名義門號；公司名義及不記名預付門號不能申請，部分電信公司另有限制。</p><p class=\"cd-src\">來源：韓國法務部；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "手機門號",
+   "回國前辦",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">離境處理 <i>Before leaving</i></span><span class=\"ap-v no\">要解約</span></p><p class=\"ap-en\">Cancel your plan</p><div class=\"ap-tags\"><span>月租要停</span><span>欠費有紀錄</span><span>先約時間</span></div><div class=\"ap-g\"><b>離開前</b><dl><dt>月租卡</dt><dd class=ap-no>親自或客服解約</dd><dt>預付卡</dt><dd class=ap-yes>到期自動停</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不解約就走，欠費會留紀錄，下次來韓國很麻煩。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "登錄證",
+   "辦證期限",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">外國人登錄 <i>Residence card</i></span><span class=\"ap-v no\">90 天內</span></p><p class=\"ap-en\">Register within 90 days</p><div class=\"ap-tags\"><span>入境起算</span><span>逾期罰款</span><span>學校可代收</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>期限</dt><dd class=ap-score>入境後 90 天內</dd><dt>手續費</dt><dd class=ap-fee>35,000 韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校集體收件通常只有幾天，錯過就要自己網上預約。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.inu.ac.kr/bbs/ibe/1840/419378/artclView.do"
+    },
+    "more": "<p>入境後擬停留超過 90 天者，須在入境 90 日內辦理外國人登錄。文件：統一申請表、護照影本、六個月內證件照、在學證明、住址證明、簽證核發確認書及手續費。</p><p class=\"cd-src\">來源：仁川大學 2026 年春季學期公告；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "登錄證",
+   "要帶什麼",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">外國人登錄 <i>Documents</i></span><span class=\"ap-v ok\">七樣</span></p><p class=\"ap-en\">Document checklist</p><div class=\"ap-tags\"><span>在學證明</span><span>住址證明</span><span>照片</span></div><div class=\"ap-g\"><b>文件</b><dl><dt>身分</dt><dd>護照影本、照片、申請表</dd><dt>學校</dt><dd class=ap-yes>在學證明</dd><dt>住址</dt><dd class=ap-score>租約或宿舍證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文件多半要入境後開立的，國內先印的在學證明不算。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.inu.ac.kr/bbs/ibe/1840/419378/artclView.do"
+    },
+    "more": "<p>入境後擬停留超過 90 天者，須在入境 90 日內辦理外國人登錄。文件：統一申請表、護照影本、六個月內證件照、在學證明、住址證明、簽證核發確認書及手續費。</p><p class=\"cd-src\">來源：仁川大學 2026 年春季學期公告；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "登錄證",
+   "電子版",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">手機登錄證 <i>Mobile residence card</i></span><span class=\"ap-v ok\">可以用</span></p><p class=\"ap-en\">Same validity</p><div class=\"ap-tags\"><span>效力相同</span><span>本名門號</span><span>晶片卡</span></div><div class=\"ap-g\"><b>用途</b><dl><dt>銀行、便利店、醫院</dt><dd class=ap-yes>可以出示</dd><dt>申請</dt><dd class=ap-tbd>要本名門號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>晶片版登錄證配本名門號就能放進手機，少帶一張卡。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.go.kr/bbs/immigration_eng/229/476464/download.do"
+    },
+    "more": "<p>手機版登錄證與實體卡具有相同效力。</p><p class=\"cd-src\">來源：韓國法務部；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "登錄證",
+   "搬家要報",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">住址變更 <i>Change of address</i></span><span class=\"ap-v no\">15 天內</span></p><p class=\"ap-en\">Report within 15 days</p><div class=\"ap-tags\"><span>搬家</span><span>換學校</span><span>換護照</span></div><div class=\"ap-g\"><b>要申報</b><dl><dt>搬家</dt><dd class=ap-score>15 天內</dd><dt>去哪辦</dt><dd>出入境機關或區政府</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>換宿舍、換租屋都算，很多人忘記這一步被罰。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-rental/"
+    }
+   }
+  ],
+  [
+   "銀行開戶",
+   "拿證之前",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">限額戶頭 <i>Limited account</i></span><span class=\"ap-v tbd\">看分行</span></p><p class=\"ap-en\">Before the card arrives</p><div class=\"ap-tags\"><span>護照</span><span>在學證明</span><span>住址證明</span></div><div class=\"ap-g\"><b>要帶</b><dl><dt>身分</dt><dd class=ap-score>護照加本國身分證</dd><dt>住址</dt><dd>宿舍或租約證明</dd></dl></div><div class=\"ap-g\"><b>限制</b><dl><dt>轉帳提款</dt><dd class=ap-no>額度很低</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一家銀行，這間不辦就換學校旁邊那間問。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ombudsman.kotra.or.kr/file/ik-en/How%20Foreigners%20Can%20Open%20a%20Bank%20Account%20in%20Korea.pdf"
+    },
+    "more": "<p>登錄證核發前：護照、本國身分證件及住址證明；核發後：登錄證、護照及交易目的證明。各分行可要求其他文件。</p><p class=\"cd-src\">來源：大韓貿易投資振興公社外國人投資監察官（2024 年 8 月）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "銀行開戶",
+   "拿證之後",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一般戶頭 <i>Regular account</i></span><span class=\"ap-v ok\">完整功能</span></p><p class=\"ap-en\">With residence card</p><div class=\"ap-tags\"><span>登錄證</span><span>在學證明</span><span>本名門號</span></div><div class=\"ap-g\"><b>要帶</b><dl><dt>身分</dt><dd class=ap-yes>護照、登錄證</dd><dt>用途</dt><dd class=ap-yes>在學證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開戶時順便辦簽帳卡和網上銀行，一次辦完。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ombudsman.kotra.or.kr/file/ik-en/How%20Foreigners%20Can%20Open%20a%20Bank%20Account%20in%20Korea.pdf"
+    },
+    "more": "<p>登錄證核發前：護照、本國身分證件及住址證明；核發後：登錄證、護照及交易目的證明。各分行可要求其他文件。</p><p class=\"cd-src\">來源：大韓貿易投資振興公社外國人投資監察官（2024 年 8 月）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "銀行開戶",
+   "選哪家",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常用銀行 <i>Popular banks</i></span><span class=\"ap-v ok\">看學校</span></p><p class=\"ap-en\">Hana, Woori, Shinhan, KB</p><div class=\"ap-tags\"><span>學校旁邊</span><span>有外語</span><span>學生證卡</span></div><div class=\"ap-g\"><b>留學生最常用</b><dl><dt>韓亞銀行 Hana</dt><dd class=ap-score>32.7%</dd><dt>友利銀行 Woori</dt><dd>17.3%</dd><dt>新韓銀行 Shinhan</dt><dd>15.5%</dd><dt>國民銀行 KB</dt><dd>9.1%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看學校合作哪家，學生證常常就是那家的簽帳卡。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.koreatimes.co.kr/business/banking-finance/20261217/foreign-students-seek-more-accessible-banking-services-in-korea"
+    },
+    "more": "<p>韓國時報對留學生的調查：韓亞銀行為主要往來銀行者佔 32.73%，其次為友利、新韓及國民銀行。</p><p class=\"cd-src\">來源：韓國時報，2026 年 12 月 17 日；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "銀行開戶",
+   "電子證行",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">六家可用 <i>Mobile card accepted</i></span><span class=\"ap-v ok\">六家</span></p><p class=\"ap-en\">Banks accepting mobile ID</p><div class=\"ap-tags\"><span>手機版證</span><span>可以開戶</span><span>2025/3 起</span></div><div class=\"ap-g\"><b>可用</b><dl><dt>全國性</dt><dd class=ap-yes>新韓、韓亞</dd><dt>地方</dt><dd>iM、釜山、全北、濟州</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>用手機版登錄證開戶的，先找這六家。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.kr/bbs/immigration_eng/229/593294/artclView.do"
+    },
+    "more": "<p>2025 年 3 月 21 日起，六家銀行接受外國人手機版登錄證辦理業務。</p><p class=\"cd-src\">來源：韓國法務部；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "銀行開戶",
+   "網路銀行",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">托斯銀行 <i>Toss Bank</i></span><span class=\"ap-v tbd\">先 30 萬</span></p><p class=\"ap-en\">Daily limit at start</p><div class=\"ap-tags\"><span>手機開戶</span><span>要登錄證</span><span>有英文</span></div><div class=\"ap-g\"><b>額度</b><dl><dt>剛開戶</dt><dd class=ap-no>每日 30 萬韓元</dd><dt>補件通過後</dt><dd class=ap-yes>每日最高 5,000 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到登錄證後在手機上就能開，額度要上傳文件調高。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://toss.im/tossfeed/article/korealifehacks-7-en"
+    },
+    "more": "<p>接受外國人登錄證、永住證、國內居所申報證；每人一個帳戶；調額審查約二至三個工作天。</p><p class=\"cd-src\">來源：托斯銀行官方說明；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "保險交通",
+   "健康保險",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國民健保 <i>National health insurance</i></span><span class=\"ap-v no\">必須加入</span></p><p class=\"ap-en\">Monthly premium</p><div class=\"ap-tags\"><span>學位生</span><span>語言班</span><span>每月繳</span></div><div class=\"ap-g\"><b>2026 年</b><dl><dt>每月保費</dt><dd class=ap-fee>約 79,320 韓元</dd><dt>學位生</dt><dd class=ap-score>登錄日起自動加入</dd><dt>語言班</dt><dd class=ap-tbd>入境滿六個月後</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>欠健保費會影響延簽，設自動扣款最省心。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sungshin.ac.kr/bbs/main_eng/4941/152421/artclView.do"
+    },
+    "more": "<p>2026 年外國留學生每月健保費 79,320 韓元；D-2 以入境日（首次入境為外國人登錄日）加入，D-4 一般研修為入境滿六個月。</p><p class=\"cd-src\">來源：誠信女子大學轉載國民健康保險公團通知；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "保險交通",
+   "交通卡",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公車地鐵 <i>Transit card</i></span><span class=\"ap-v ok\">超商可買</span></p><p class=\"ap-en\">T-money</p><div class=\"ap-tags\"><span>便利店</span><span>現金加值</span><span>全國通用</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>買</dt><dd class=ap-yes>便利店、地鐵站</dd><dt>加值</dt><dd class=ap-tbd>多用現金</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剛到沒有銀行卡時，先準備一點現金加值。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "保險交通",
+   "打工要報",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">兼職許可 <i>Part-time permit</i></span><span class=\"ap-v no\">先申請</span></p><p class=\"ap-en\">Work permission</p><div class=\"ap-tags\"><span>先許可</span><span>看韓語</span><span>看時數</span></div><div class=\"ap-g\"><b>開工前</b><dl><dt>許可</dt><dd class=ap-no>向出入境機關申請</dd><dt>學校</dt><dd class=ap-score>先找國際處蓋章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒拿許可就打工，被查到會影響簽證。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "國內卡片",
+   "外幣卡",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">帶出去用 <i>Cards from home</i></span><span class=\"ap-v ok\">先撐一個月</span></p><p class=\"ap-en\">First month</p><div class=\"ap-tags\"><span>萬事達</span><span>維薩</span><span>備兩張</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>實體卡</dt><dd class=ap-yes>兩張不同組織</dd><dt>手續費</dt><dd class=ap-fee>出發前問清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓國不少網站不收外國卡，網購等開好韓國帳戶再說。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "國內卡片",
+   "手機支付",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">支付寶等 <i>Mobile wallets</i></span><span class=\"ap-v tbd\">部分可用</span></p><p class=\"ap-en\">Limited acceptance</p><div class=\"ap-tags\"><span>觀光區</span><span>便利店</span><span>小店少</span></div><div class=\"ap-g\"><b>情況</b><dl><dt>便利店、免稅店</dt><dd class=ap-yes>多半可以</dd><dt>學校、房東</dt><dd class=ap-no>不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>當備用就好，房租學費還是要走銀行。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "行前清單",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">免費提供 <i>Arrival checklist</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Checklist by school</p><div class=\"ap-tags\"><span>看學校</span><span>看簽證</span><span>看月份</span></div><div class=\"ap-g\"><b>告訴我們</b><dl><dt>學校</dt><dd>名稱和校區</dd><dt>簽證</dt><dd>學位或語言班</dd><dt>日期</dt><dd>入境時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把學校和入境日期發來，免費排一份落地順序。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "韓國升學",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">接著讀 <i>Next step in Korea</i></span><span class=\"ap-v ok\">可代辦</span></p><p class=\"ap-en\">Degrees and transfer</p><div class=\"ap-tags\"><span>語言升本</span><span>插班</span><span>碩士</span></div><div class=\"ap-g\"><b>下一步</b><dl><dt>本科、插班、碩士</dt><dd class=ap-yes>合作院校先看能否免費</dd><dt>租房</dt><dd>合約先幫你看</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀語言班的，入學後半年就要排升學時間。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-masters-application/"
+    }
+   }
+  ],
+  [
+   "常見問題",
+   "沒證能活",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">等證期間 <i>Waiting for the card</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">FAQ</p><div class=\"ap-tags\"><span>預付卡</span><span>限額戶頭</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>吃住交通</dt><dd class=ap-yes>不受影響</dd><dt>網購、實名</dt><dd class=ap-no>要等拿證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最不方便的是網購和外送，先請同學幫忙。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "姓名拼法",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">護照拼音 <i>Name spelling</i></span><span class=\"ap-v no\">全部一致</span></p><p class=\"ap-en\">FAQ</p><div class=\"ap-tags\"><span>護照順序</span><span>空格</span></div><div class=\"ap-g\"><b>要一致</b><dl><dt>門號、銀行、登錄證</dt><dd class=ap-score>跟護照相同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開門號時請店員照登錄證一個字母一個字母核對。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ]
+}

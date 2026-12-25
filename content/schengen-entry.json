@@ -1,0 +1,361 @@
+{
+ "slug": "schengen-entry",
+ "path": "/zh/services/schengen-entry/",
+ "name": "申根入境",
+ "sub": "旅行許可・指紋・護照效期",
+ "summary": "2027 年去德國、法國等申根國家：歐盟旅行許可尚未啟用，入出境系統首次要拍臉按指紋，護照效期、停留天數、海關行李與冬天去德國注意事項。",
+ "summaryZh": "2027 年去德國、法國等申根國家：歐盟旅行許可尚未啟用，入出境系統首次要拍臉按指紋，護照效期、停留天數、海關行李與冬天去德國注意事項。",
+ "audience": "準備到申根國家旅遊、探親或短期遊學的台灣、香港及大陸旅客。",
+ "items": [
+  [
+   "文件檢查",
+   "護照、訂房、機票。"
+  ],
+  [
+   "行程規劃",
+   "按天數和預算。"
+  ],
+  [
+   "申根簽證",
+   "大陸護照材料整理。"
+  ],
+  [
+   "遊學安排",
+   "短期課程一併安排。"
+  ]
+ ],
+ "materials": "護照首頁、出發日期、行程、同行人數。",
+ "english": "ENTERING SCHENGEN",
+ "line": "ETIAS · EES · Customs",
+ "related": "/zh/services/travel-planning/",
+ "relatedName": "旅行規劃",
+ "titleZh": "去德國要辦 ETIAS 嗎｜2027 申根入境、EES 指紋、護照效期｜海外督導 OTC",
+ "shareImageZh": "/assets/social/schengen-entry-share-20261225.png",
+ "socialImageVersion": "v=20261225-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-25",
+ "feeScope": "入境資料免費先看；行程規劃及簽證材料評估後報價。",
+ "thirdPartyCosts": "機票、住宿、保險、簽證官費由本人支付。",
+ "outcomes": "入境由各國邊境人員決定，簽證由使領館審批。",
+ "intro": "2027 年一月去德國，台灣護照不用辦歐盟旅行許可，這個系統還沒啟用，執委會文件目前寫的是 2027 年第二季。已經在用的是入出境系統：第一次入境要拍臉、按指紋，護照不再蓋章。出發前看兩件事：護照在離開申根後還要剩三個月以上，180 天內停留不超過 90 天。核對日期 2026-12-25。",
+ "cards": [
+  [
+   "出發準備",
+   "五步準備",
+   "申根區",
+   "<p class=\"ap-hl\"><b>重點：</b>現在去歐洲，台灣護照不用先申請旅行許可，但護照效期和入境文件要先看好。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "看護照",
+      "key": "離境時剩<em>三個月</em>",
+      "text": "從離開申根那天往後算，不是入境那天。",
+      "tag": "護照效期"
+     },
+     {
+      "label": "看天數",
+      "key": "180 天內最多<em>90 天</em>",
+      "text": "之前去過歐洲的天數也要加進來。",
+      "tag": "停留天數"
+     },
+     {
+      "label": "印文件",
+      "key": "訂房、機票、<em>財力</em>",
+      "text": "海關不一定問，問了要拿得出來。",
+      "tag": "入境文件"
+     },
+     {
+      "label": "留時間",
+      "key": "首次要<em>按指紋</em>",
+      "text": "轉機抓鬆一點，第一次登錄比較慢。",
+      "tag": "指紋拍照"
+     },
+     {
+      "label": "查行李",
+      "key": "肉類奶類<em>不能帶</em>",
+      "text": "泡麵有肉塊、肉乾、起司都算。",
+      "tag": "行李海關"
+     }
+    ]
+   }
+  ],
+  [
+   "旅行許可",
+   "現在要嗎",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歐盟旅行許可 <i>ETIAS</i></span><span class=\"ap-v ok\">還不用</span></p><p class=\"ap-en\">Not in operation yet</p><div class=\"ap-tags\"><span>尚未啟用</span><span>不能申請</span><span>別付錢</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>一月、二月去</dt><dd class=ap-yes>不用辦</dd><dt>預計啟用</dt><dd class=ap-tbd>2027 年第二季</dd><dt>費用</dt><dd class=ap-fee>20 歐元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>現在叫你付錢代辦歐盟旅行許可的網站，都不要理。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://travel-europe.europa.eu/etias_en"
+    },
+    "more": "<p>歐盟電子旅行許可（ETIAS）尚未運作，也未開放申請。歐盟執委會 2026 年 12 月 1 日文件提到，目前計劃於 2027 年第二季啟用，確切日期會提前數月公布。</p><p class=\"cd-src\">來源：歐盟官網及 COM(2026) 682 號文件（經旅遊媒體核對）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "旅行許可",
+   "啟用之後",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">過渡安排 <i>After launch</i></span><span class=\"ap-v tbd\">等公布</span></p><p class=\"ap-en\">What to expect</p><div class=\"ap-tags\"><span>提前公布</span><span>有過渡期</span><span>官網申請</span></div><div class=\"ap-g\"><b>預計</b><dl><dt>公布日期</dt><dd class=ap-score>提前數個月</dd><dt>過渡期</dt><dd class=ap-yes>至少六個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>四月以後去的，出發前一個月上官網再看一次。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://travel-europe.europa.eu/etias_en"
+    },
+    "more": "<p>歐盟電子旅行許可（ETIAS）尚未運作，也未開放申請。歐盟執委會 2026 年 12 月 1 日文件提到，目前計劃於 2027 年第二季啟用，確切日期會提前數月公布。</p><p class=\"cd-src\">來源：歐盟官網及 COM(2026) 682 號文件（經旅遊媒體核對）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "旅行許可",
+   "誰要簽證",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">看護照 <i>By passport</i></span><span class=\"ap-v no\">不一樣</span></p><p class=\"ap-en\">Visa or visa-free</p><div class=\"ap-tags\"><span>台灣免簽</span><span>港澳免簽</span><span>大陸要簽</span></div><div class=\"ap-g\"><b>短期旅遊</b><dl><dt>台灣護照</dt><dd class=ap-yes>免簽，90／180 天</dd><dt>香港、澳門特區護照</dt><dd class=ap-yes>免簽，90／180 天</dd><dt>大陸護照</dt><dd class=ap-no>先辦申根簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同行的人護照不同，要分開準備。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-employed/"
+    }
+   }
+  ],
+  [
+   "旅行許可",
+   "英國另算",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">不在申根 <i>UK is separate</i></span><span class=\"ap-v no\">要另辦</span></p><p class=\"ap-en\">UK ETA</p><div class=\"ap-tags\"><span>英國</span><span>愛爾蘭</span><span>另外計算</span></div><div class=\"ap-g\"><b>順道去英國</b><dl><dt>台灣護照</dt><dd class=ap-no>先辦英國電子許可</dd><dt>申根天數</dt><dd class=ap-score>英國不算在內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>倫敦轉機又出關的，也要先查英國的規定。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "指紋拍照",
+   "入境登錄",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入出境系統 <i>Entry/Exit System</i></span><span class=\"ap-v no\">已啟用</span></p><p class=\"ap-en\">Fingerprints and photo</p><div class=\"ap-tags\"><span>拍臉</span><span>按指紋</span><span>不蓋章</span></div><div class=\"ap-g\"><b>2026/4/10 起</b><dl><dt>首次入境</dt><dd class=ap-score>拍臉、按指紋</dd><dt>護照</dt><dd>改電子紀錄，不再蓋章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不用事先申請，也不用付錢，到機場照指示做就好。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en"
+    },
+    "more": "<p>入出境系統 2025 年 10 月 12 日起分階段啟用，2026 年 4 月 10 日全面運作，以電子紀錄取代護照蓋章，並記錄臉部影像及指紋。</p><p class=\"cd-src\">來源：歐盟執委會移民與內政總署；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "指紋拍照",
+   "帶小孩",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">十二歲以下 <i>Children under 12</i></span><span class=\"ap-v ok\">免指紋</span></p><p class=\"ap-en\">Photo only</p><div class=\"ap-tags\"><span>只拍照</span><span>跟父母走</span><span>備關係文件</span></div><div class=\"ap-g\"><b>小孩</b><dl><dt>未滿 12 歲</dt><dd class=ap-yes>不按指紋，仍要拍照</dd><dt>單親帶出國</dt><dd class=ap-tbd>建議備同意書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>姓氏跟大人不同的，帶一份英文戶籍謄本比較好解釋。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en"
+    },
+    "more": "<p>入出境系統 2025 年 10 月 12 日起分階段啟用，2026 年 4 月 10 日全面運作，以電子紀錄取代護照蓋章，並記錄臉部影像及指紋。</p><p class=\"cd-src\">來源：歐盟執委會移民與內政總署；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "指紋拍照",
+   "轉機時間",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">留寬一點 <i>Connections</i></span><span class=\"ap-v tbd\">看機場</span></p><p class=\"ap-en\">Allow extra time</p><div class=\"ap-tags\"><span>首個申根站</span><span>排隊較久</span><span>先找櫃台</span></div><div class=\"ap-g\"><b>在哪裡登錄</b><dl><dt>德國直飛</dt><dd>德國機場</dd><dt>先到別國轉機</dt><dd class=ap-score>第一個申根國</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在阿姆斯特丹、維也納轉機的，入境手續在那邊辦。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.boca.gov.tw/sp-foof-countrycp-01-63-4a56f-1.html"
+    },
+    "more": "<p>護照須載有國民身分證統一編號，離開申根區當日仍有三個月以上效期；備妥訂房紀錄、行程、回程機票、財力證明等。</p><p class=\"cd-src\">來源：台灣外交部領事事務局；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "護照天數",
+   "護照效期",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">三個月 <i>Passport validity</i></span><span class=\"ap-v no\">先看日期</span></p><p class=\"ap-en\">Three months after departure</p><div class=\"ap-tags\"><span>離境日起算</span><span>要有身分證號</span><span>十年內核發</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>效期</dt><dd class=ap-score>離開申根後至少三個月</dd><dt>台灣護照</dt><dd class=ap-score>須有身分證統一編號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>快到期的先換護照，機場櫃台會直接擋下來。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.boca.gov.tw/sp-foof-countrycp-01-63-4a56f-1.html"
+    },
+    "more": "<p>護照須載有國民身分證統一編號，離開申根區當日仍有三個月以上效期；備妥訂房紀錄、行程、回程機票、財力證明等。</p><p class=\"cd-src\">來源：台灣外交部領事事務局；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "護照天數",
+   "停留天數",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">滾動計算 <i>90/180 rule</i></span><span class=\"ap-v no\">90 天</span></p><p class=\"ap-en\">Any 180-day window</p><div class=\"ap-tags\"><span>全區合計</span><span>往回數</span><span>電子紀錄</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>範圍</dt><dd class=ap-score>所有申根國加在一起</dd><dt>方法</dt><dd>從離境日往回數 180 天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>現在是電子紀錄，多待一天都查得到。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en"
+    },
+    "more": "<p>入出境系統 2025 年 10 月 12 日起分階段啟用，2026 年 4 月 10 日全面運作，以電子紀錄取代護照蓋章，並記錄臉部影像及指紋。</p><p class=\"cd-src\">來源：歐盟執委會移民與內政總署；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "護照天數",
+   "讀書工作",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">超過三個月 <i>Longer stays</i></span><span class=\"ap-v no\">要簽證</span></p><p class=\"ap-en\">Study or work</p><div class=\"ap-tags\"><span>語言班</span><span>打工度假</span><span>交換</span></div><div class=\"ap-g\"><b>超過 90 天</b><dl><dt>讀書、工作</dt><dd class=ap-no>辦長期簽證或居留</dd><dt>打工度假</dt><dd class=ap-tbd>看年齡和名額</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>免簽進去再想辦法留下來，多數國家行不通。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/germany-ausbildung/"
+    }
+   }
+  ],
+  [
+   "入境文件",
+   "海關會問",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">抽查文件 <i>Border questions</i></span><span class=\"ap-v tbd\">要帶著</span></p><p class=\"ap-en\">Documents to carry</p><div class=\"ap-tags\"><span>訂房</span><span>回程機票</span><span>財力</span></div><div class=\"ap-g\"><b>印出來</b><dl><dt>住宿</dt><dd class=ap-score>全部訂房紀錄</dd><dt>交通</dt><dd class=ap-score>回程或離境機票</dd><dt>錢</dt><dd>信用卡、現金或存款證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跟團的向旅行社要英文行程表和領隊電話。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.boca.gov.tw/sp-foof-countrycp-01-63-4a56f-1.html"
+    },
+    "more": "<p>護照須載有國民身分證統一編號，離開申根區當日仍有三個月以上效期；備妥訂房紀錄、行程、回程機票、財力證明等。</p><p class=\"cd-src\">來源：台灣外交部領事事務局；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "入境文件",
+   "旅遊保險",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">醫療保障 <i>Travel insurance</i></span><span class=\"ap-v ok\">建議買</span></p><p class=\"ap-en\">Medical cover</p><div class=\"ap-tags\"><span>看病貴</span><span>滑雪加保</span><span>留英文版</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>醫療保額</dt><dd class=ap-score>至少三萬歐元</dd><dt>冬天</dt><dd class=ap-tbd>滑倒、滑雪另看條款</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>免簽旅客多半不強制，但冬天路滑，摔一次很貴。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "行李海關",
+   "不能帶吃",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">肉類奶類 <i>Meat and dairy</i></span><span class=\"ap-v no\">禁止</span></p><p class=\"ap-en\">Not allowed from outside the EU</p><div class=\"ap-tags\"><span>肉乾</span><span>肉鬆</span><span>起司</span></div><div class=\"ap-g\"><b>從歐盟以外帶入</b><dl><dt>肉類、奶類製品</dt><dd class=ap-no>不可以</dd><dt>嬰兒食品、醫療食品</dt><dd class=ap-tbd>例外</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>月餅、泡麵裡有肉的也一樣，別放行李賭運氣。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://manila.diplo.de/ph-de/service/customs-1691300"
+    },
+    "more": "<p>個人攜帶肉類、肉製品、奶類及奶製品進入歐盟均屬禁止，嬰兒食品及醫療需要的特殊食品除外。</p><p class=\"cd-src\">來源：德國駐外使館；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "行李海關",
+   "現金申報",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">一萬歐元 <i>Cash declaration</i></span><span class=\"ap-v no\">要申報</span></p><p class=\"ap-en\">€10,000 or more</p><div class=\"ap-tags\"><span>書面申報</span><span>轉機也算</span><span>外幣合計</span></div><div class=\"ap-g\"><b>入境歐盟</b><dl><dt>10,000 歐元或以上</dt><dd class=ap-score>主動書面申報</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一家人的現金不要全放在一個人身上。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Restrictions/restrictions_node.html"
+    },
+    "more": "<p class=\"cd-src\">來源：德國海關；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "行李海關",
+   "免稅額度",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">搭飛機 <i>Allowances</i></span><span class=\"ap-v tbd\">430 歐元</span></p><p class=\"ap-en\">Goods by air</p><div class=\"ap-tags\"><span>禮物</span><span>新買手機</span><span>十五歲以下</span></div><div class=\"ap-g\"><b>德國</b><dl><dt>飛機入境</dt><dd class=ap-score>430 歐元</dd><dt>未滿 15 歲</dt><dd>175 歐元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帶去送人的茶葉、保健品，也算在額度裡。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.zoll.de/EN/Private-individuals/Travel/Entering-Germany/Duties-and-taxes/Travellers-allowances/travellers-allowances.html"
+    },
+    "more": "<p class=\"cd-src\">來源：德國海關；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "冬天去德",
+   "一月天氣",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">冷又早黑 <i>January in Germany</i></span><span class=\"ap-v tbd\">約零度</span></p><p class=\"ap-en\">Short days</p><div class=\"ap-tags\"><span>四點多天黑</span><span>路面結冰</span><span>星期日休息</span></div><div class=\"ap-g\"><b>安排</b><dl><dt>戶外景點</dt><dd class=ap-score>排早上到下午三點</dd><dt>鞋子</dt><dd class=ap-yes>防滑、防水</dd><dt>星期日</dt><dd class=ap-no>商店多半不開</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>星期六先買好水和食物，星期日超市多半關門。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "冬天去德",
+   "現金零錢",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">還是要帶 <i>Cash still matters</i></span><span class=\"ap-v tbd\">帶一點</span></p><p class=\"ap-en\">Coins and small notes</p><div class=\"ap-tags\"><span>小店</span><span>廁所</span><span>聖誕攤位</span></div><div class=\"ap-g\"><b>準備</b><dl><dt>小額歐元</dt><dd class=ap-score>每人每天 20 至 30</dd><dt>廁所</dt><dd class=ap-fee>常收 0.5 至 1 歐元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不少小餐館只收現金或德國的卡，先問再坐。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "冬天去德",
+   "火車罰款",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">先買先刻 <i>Train tickets</i></span><span class=\"ap-v no\">會被罰</span></p><p class=\"ap-en\">Validate before boarding</p><div class=\"ap-tags\"><span>先打票</span><span>看車種</span><span>查誤點</span></div><div class=\"ap-g\"><b>注意</b><dl><dt>地鐵、公車票</dt><dd class=ap-score>部分要先打印時間</dd><dt>逃票</dt><dd class=ap-no>罰款 60 歐元起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>買了票沒打時間，查票員照樣當你逃票。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "服務內容",
+   "行程規劃",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">旅行服務 <i>Trip planning</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Itinerary and bookings</p><div class=\"ap-tags\"><span>行程</span><span>訂位</span><span>文件檢查</span></div><div class=\"ap-g\"><b>可以幫忙</b><dl><dt>行程</dt><dd class=ap-yes>按天數和預算排</dd><dt>文件</dt><dd>入境資料先看一遍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把日期、人數、護照告訴我們，先免費看要不要簽證。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/travel-planning/"
+    }
+   }
+  ],
+  [
+   "服務內容",
+   "申根簽證",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大陸護照 <i>Schengen visa</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Visa document support</p><div class=\"ap-tags\"><span>在職</span><span>無業</span><span>在英學生</span></div><div class=\"ap-g\"><b>可以幫忙</b><dl><dt>材料清單</dt><dd class=ap-yes>按身分整理</dd><dt>預約</dt><dd>協助留意時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大陸護照從英國、台灣或國內申請，材料不一樣。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-unemployed/"
+    }
+   }
+  ],
+  [
+   "常見問題",
+   "護照蓋章",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">沒有章了 <i>No more stamps</i></span><span class=\"ap-v ok\">正常</span></p><p class=\"ap-en\">FAQ</p><div class=\"ap-tags\"><span>電子紀錄</span><span>留登機證</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>沒有蓋章</dt><dd class=ap-yes>系統已記錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>登機證和訂房紀錄留著，日後要證明天數用得到。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "網站收費",
+   "申根區",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">假網站 <i>Fake ETIAS sites</i></span><span class=\"ap-v no\">別付錢</span></p><p class=\"ap-en\">FAQ</p><div class=\"ap-tags\"><span>還沒開放</span><span>官方才算</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>現在能申請嗎</dt><dd class=ap-no>不能</dd><dt>官方網址</dt><dd class=ap-score>europa.eu 結尾</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>搜尋結果最上面的廣告多半不是官網。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://travel-europe.europa.eu/etias_en"
+    },
+    "more": "<p>歐盟電子旅行許可（ETIAS）尚未運作，也未開放申請。歐盟執委會 2026 年 12 月 1 日文件提到，目前計劃於 2027 年第二季啟用，確切日期會提前數月公布。</p><p class=\"cd-src\">來源：歐盟官網及 COM(2026) 682 號文件（經旅遊媒體核對）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+   }
+  ]
+ ]
+}
