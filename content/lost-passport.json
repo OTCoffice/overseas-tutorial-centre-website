@@ -1,0 +1,349 @@
+{
+ "route": "/zh/services/lost-passport/",
+ "path": "/zh/services/lost-passport/",
+ "file": "zh/services/lost-passport/index.html",
+ "slug": "lost-passport",
+ "name": "護照丟失",
+ "parent": "/zh/services/government-paperwork/",
+ "parentName": "政務代辦",
+ "eyebrow": "緊急事件",
+ "h2": "在韓國丟了護照：報失、旅行證、回國",
+ "heroSub": "先找回，再報失，平日到使館辦旅行證。微信 overseasus，24 小時內回覆。",
+ "waText": "【緊急諮詢】護照丟失\n人在哪個國家、城市：\n拿哪裡的護照：\n原定哪天走：",
+ "applyLabel": "立即代辦",
+ "applyHref": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A",
+ "titleZh": "護照丟失｜在韓國丟了護照怎麼回國：報失、旅行證、週末應急、緊急代辦｜海外督導 OTC",
+ "summaryZh": "在韓國丟了護照怎麼辦：先問店家、警局報失、中國使館旅行證的時間地點和材料、週末應急電話、香港和台灣護照的辦法，以及離境、補護照和緊急代辦。",
+ "shareImageZh": "/assets/social/lost-passport-share-20261225.png",
+ "socialImageVersion": "v=20261225-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "護照丟失",
+ "checked": "2026-12-25",
+ "directory": {
+  "title": "緊急處理",
+  "subtitle": "按次序做；每張卡附官方來源，按「立即代辦」直接找我們。",
+  "searchPlaceholder": "旅行證、週末、香港",
+  "tipLabel": "先別慌",
+  "tip": "先打電話給最後用護照的店，找不到再報失。使館證件窗口週末不開，趕週末飛機的要同時問 12308 和航空公司。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "now",
+    "label": "先做三步"
+   },
+   {
+    "id": "cn",
+    "label": "中國護照"
+   },
+   {
+    "id": "hktw",
+    "label": "港台其他"
+   },
+   {
+    "id": "svc",
+    "label": "緊急代辦"
+   }
+  ],
+  "groups": [
+   {
+    "id": "now",
+    "label": "先做三步",
+    "desc": "先找、報失、打中文熱線",
+    "heroNote": "找回最快",
+    "anchor": "sec-now"
+   },
+   {
+    "id": "cn",
+    "label": "中國護照",
+    "desc": "旅行證、材料、週末、離境、補新護照",
+    "heroNote": "平日免預約",
+    "anchor": "sec-cn"
+   },
+   {
+    "id": "hktw",
+    "label": "港台其他",
+    "desc": "香港、台灣護照和其他國家",
+    "heroNote": "24 小時熱線",
+    "anchor": "sec-hktw"
+   },
+   {
+    "id": "svc",
+    "label": "緊急代辦",
+    "desc": "護照、簽證和其他證件",
+    "heroNote": "24 小時內回覆",
+    "anchor": "sec-svc"
+   }
+  ],
+  "footer": "<p>整理自中國駐韓國大使館、香港入境事務處、駐韓國台北代表部及首爾中區政府公開資料，以官方最新公布為準。核對：2026-12-25。</p>",
+  "cards": [
+   {
+    "group": "now",
+    "tab": "now",
+    "id": "n-find",
+    "region": "緊急",
+    "title": "先找回",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第一步 <i>Find it first</i></span><span class=\"ap-v ok\">最快</span></p><p class=\"ap-en\">Call the last place you used it</p><div class=\"ap-tags\"><span>退稅店家</span><span>酒店</span><span>計程車</span></div><div class=\"ap-g\"><b>先問這些地方</b><dl><dt>店家</dt><dd class=\"ap-yes\">最後出示護照的店，問收銀和退稅櫃檯</dd><dt>住處</dt><dd>酒店前台、房間保險箱、行李夾層</dd><dt>韓國警察</dt><dd>全國失物網 Lost112 可查拾獲物</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>找回原護照，機票不用改，所以先找、再掛失。</p>",
+    "more": "<p>退稅要出示護照，不少人把護照留在退稅櫃檯。先打電話，再帶身份證件照片到店。韓語不通，可以直接出示這句：</p><p><strong>여권을 두고 간 것 같아요. 혹시 보관하고 계신가요?</strong><br>（我可能把護照落在這裡了，請問有沒有幫忙保管？）</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.lost112.go.kr/\" target=\"_blank\" rel=\"noopener\">韓國警察廳失物網 Lost112</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lost112.go.kr/"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "now",
+    "tab": "now",
+    "id": "n-police",
+    "region": "緊急",
+    "title": "警局報失",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第二步 <i>Police report</i></span><span class=\"ap-v tbd\">當天辦</span></p><p class=\"ap-en\">Lost property report</p><div class=\"ap-tags\"><span>任何派出所</span><span>拿報失證明</span><span>帶證件照片</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>去哪</dt><dd class=\"ap-yes\">警察署、地區隊、派出所都可以</dd><dt>拿什麼</dt><dd>遺失申報受理證明，交使領館用</dd><dt>電話</dt><dd class=\"ap-fee\">韓國報警 112</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>證明一定要拿到手，使領館和機場都可能要看。</p>",
+    "more": "<p>首爾中區政府給外國人的護照遺失四步：到就近警察機關報失；領取遺失申報受理證明；聯絡本國使領館，先問清開放時間和要求；再辦理補發。</p><p>韓語說法：<strong>여권을 잃어버렸어요. 분실신고 접수증을 받고 싶어요.</strong>（護照丟了，想拿報失證明。）</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.junggu.seoul.kr/html/crime-prevention/index.html\" target=\"_blank\" rel=\"noopener\">首爾中區：外國人安全指南</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.junggu.seoul.kr/html/crime-prevention/index.html"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "now",
+    "tab": "now",
+    "id": "n-1330",
+    "region": "緊急",
+    "title": "中文熱線",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">隨時可打 <i>Korea Travel Hotline</i></span><span class=\"ap-v ok\">24 小時</span></p><p class=\"ap-en\">1330 Korea Travel Hotline</p><div class=\"ap-tags\"><span>韓國 1330</span><span>有中文</span><span>全年無休</span></div><div class=\"ap-g\"><b>能幫什麼</b><dl><dt>中文</dt><dd class=\"ap-yes\">中文、英文、日文 24 小時</dd><dt>用途</dt><dd>問路、找店家電話、傳譯協助</dd><dt>出入境</dt><dd>外國人綜合諮詢 1345，平日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>半夜聯絡不上人，先打 1330，有中文。</p>",
+    "more": "<p>韓國旅遊熱線 1330 的中文、英文、日文服務全天開放，全年無休。出境手續、居留期限問外國人綜合諮詢中心 1345（平日）。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.junggu.seoul.kr/html/crime-prevention/index.html\" target=\"_blank\" rel=\"noopener\">首爾中區：外國人安全指南</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.junggu.seoul.kr/html/crime-prevention/index.html"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "cn",
+    "tab": "cn",
+    "id": "c-doc",
+    "region": "緊急",
+    "title": "旅行證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>Travel document</i></span><span class=\"ap-v ok\">免預約</span></p><p class=\"ap-en\">Chinese travel document · Seoul</p><div class=\"ap-tags\"><span>本人到館</span><span>平日辦理</span><span>急著回國</span></div><div class=\"ap-g\"><b>時間地點</b><dl><dt>時間</dt><dd class=\"ap-yes\">週一至週五 9:00–11:30、13:30–16:00</dd><dt>地點</dt><dd>首爾中區退溪路 18 街 103，使館領事部</dd></dl></div><div class=\"ap-g\"><b>官方費用</b><dl><dt>工本</dt><dd class=\"ap-fee\">20,000 韓元</dd><dt>加急</dt><dd>24,000 或 35,000 韓元，能否加急由使館決定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>臨時來韓丟了護照，不用在手機預約，平日直接去。</p>",
+    "more": "<p>使館說明：護照過期、丟失或損毀，急需辦旅行證回國的，週一至週五 9:00–11:30 或 13:30–16:00 直接到館，無需預約。平時由「中國領事」手機應用辦理的，旅行證約需一週；遺失個案要向國內核查，時間視情況而定。</p><p>收費表：旅行證 20,000 韓元；加急費 24,000 韓元，特急費 35,000 韓元。</p><p>韓文地址：<strong>서울시 중구 퇴계로18길 103（중국대사관영사부）</strong></p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202506/t20250627_11660230.htm\" target=\"_blank\" rel=\"noopener\">中國駐韓國大使館：常見問題解答</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202506/t20250627_11660230.htm"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "cn",
+    "tab": "cn",
+    "id": "c-mat",
+    "region": "緊急",
+    "title": "要帶什麼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>Documents</i></span><span class=\"ap-v tbd\">先備齊</span></p><p class=\"ap-en\">What to bring</p><div class=\"ap-tags\"><span>證件照</span><span>身份證明</span><span>報失證明</span></div><div class=\"ap-g\"><b>材料</b><dl><dt>照片</dt><dd class=\"ap-yes\">白底證件照 3 張，6 個月內</dd><dt>身份</dt><dd>身份證、戶口本或舊護照照片，有什麼帶什麼</dd><dt>其他</dt><dd>報失證明、機票、入境韓國的紀錄</dd><dt>表格</dt><dd>申請表、遺失情況說明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>手機裡的護照照片、身份證照片都有用，先存好。</p>",
+    "more": "<p>使館相關頁面列出的材料：6 個月內小二寸（33×48 毫米）白底證件照、護照複印件、身份證或戶口本複印件（如有）、申請表；遺失個案另填「遺失損毀情況說明」。報失證明、機票屬建議備妥。最終以使館當場要求為準。</p><p>16 歲以下由一位監護人陪同，並帶監護關係證明。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202512/t20251203_11765443.htm\" target=\"_blank\" rel=\"noopener\">中國駐韓國大使館：到館辦理須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202512/t20251203_11765443.htm"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "cn",
+    "tab": "cn",
+    "id": "c-weekend",
+    "region": "緊急",
+    "title": "週末怎辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>Weekend</i></span><span class=\"ap-v no\">窗口不開</span></p><p class=\"ap-en\">Weekend & public holidays</p><div class=\"ap-tags\"><span>打 12308</span><span>問應急</span><span>準備改票</span></div><div class=\"ap-g\"><b>馬上打</b><dl><dt>熱線</dt><dd class=\"ap-yes\">+86-10-12308，24 小時</dd><dt>備用</dt><dd>+86-10-65612308</dd><dt>使館</dt><dd>02-755-0572，只在平日接聽</dd></dl></div><div class=\"ap-g\"><b>機票</b><dl><dt>做法</dt><dd class=\"ap-fee\">先問航空公司改期費，別等到誤機</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>週末窗口不辦證，原護照又找不到，多半要改到週一之後。</p>",
+    "more": "<p>使館領事保護電話 02-755-0572 工作日 9:00–12:00、13:30–17:00 接聽。其他時間打外交部全球領事保護與服務應急熱線，24 小時開通，可以記錄求助並協調使館跟進。能否在週末特別處理，由使館決定。</p><p>12308 不會主動打給你，也不會叫你轉帳；接到這種電話直接掛斷。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/\" target=\"_blank\" rel=\"noopener\">中國駐韓國大使館：護照、旅行證</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "cn",
+    "tab": "cn",
+    "id": "c-found",
+    "region": "緊急",
+    "title": "又找到了",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>Found after report</i></span><span class=\"ap-v tbd\">看進度</span></p><p class=\"ap-en\">Found after reporting loss</p><div class=\"ap-tags\"><span>先別掛失</span><span>初審可撤</span><span>複審作廢</span></div><div class=\"ap-g\"><b>能不能用</b><dl><dt>初審</dt><dd class=\"ap-yes\">手機應用內及時撤單，仍可用</dd><dt>複審後</dt><dd class=\"ap-no\">舊護照不能再用</dd><dt>已交件</dt><dd class=\"ap-no\">舊護照不能再用</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>店家還沒回覆之前，不要急著在手機應用掛失。</p>",
+    "more": "<p>使館說明：在應用中仍顯示「初審」時找回護照，可以撤銷訂單，護照繼續有效。已進入複審，或者已經到館遞交，找回的護照就不能再用，否則出入境或登機會受阻。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202506/t20250627_11660230.htm\" target=\"_blank\" rel=\"noopener\">中國駐韓國大使館：常見問題解答</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202506/t20250627_11660230.htm"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "cn",
+    "tab": "cn",
+    "id": "c-exit",
+    "region": "緊急",
+    "title": "機場離境",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>Leaving Korea</i></span><span class=\"ap-v tbd\">先問清</span></p><p class=\"ap-en\">Departure with a travel document</p><div class=\"ap-tags\"><span>旅行證</span><span>報失證明</span><span>人工櫃檯</span></div><div class=\"ap-g\"><b>出發前</b><dl><dt>問誰</dt><dd class=\"ap-yes\">韓國外國人諮詢 1345，平日</dd><dt>航空公司</dt><dd class=\"ap-fee\">把訂票證件號改成旅行證號碼</dd><dt>機場</dt><dd>預多時間，走人工櫃檯</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>訂票用的是舊護照號，拿到旅行證後要先改。</p>",
+    "more": "<p>拿到旅行證後，通知航空公司更新證件號碼，並向 1345 問清離境時要不要另外補手續。持短期簽證或免簽入境的人，一併問清停留期限，避免因改票而逾期。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.hikorea.go.kr/\" target=\"_blank\" rel=\"noopener\">韓國法務部 HiKorea</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hikorea.go.kr/"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "cn",
+    "tab": "cn",
+    "id": "c-new",
+    "region": "緊急",
+    "title": "補新護照",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國護照 <i>New passport</i></span><span class=\"ap-v ok\">回國再辦</span></p><p class=\"ap-en\">Replacing the passport</p><div class=\"ap-tags\"><span>國內可辦</span><span>旅行證交回</span><span>簽證另辦</span></div><div class=\"ap-g\"><b>回國後</b><dl><dt>戶籍</dt><dd class=\"ap-yes\">國內有戶口，可在國內換發護照</dd><dt>簽證</dt><dd class=\"ap-tbd\">舊護照上的簽證要向發簽國問重辦</dd><dt>時間</dt><dd>下次出國前預留辦證時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>旅行證只解決回國，新護照和簽證回來再補。</p>",
+    "more": "<p>使館說明：持旅行證回國後，國內有戶口的可以在國內辦理換發護照；也可以回到韓國後再辦，並交回旅行證註銷。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202506/t20250627_11660230.htm\" target=\"_blank\" rel=\"noopener\">中國駐韓國大使館：常見問題解答</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://kr.china-embassy.gov.cn/lsfw/hzlxzyw/lszj/202506/t20250627_11660230.htm"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "hktw",
+    "tab": "hktw",
+    "id": "h-hk",
+    "region": "緊急",
+    "title": "香港護照",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港居民 <i>HKSAR passport</i></span><span class=\"ap-v ok\">24 小時</span></p><p class=\"ap-en\">Hong Kong residents · 1868</p><div class=\"ap-tags\"><span>852-1868</span><span>微信可聯絡</span><span>使館可辦</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>先打</dt><dd class=\"ap-yes\">(852) 1868，全天</dd><dt>再去</dt><dd>中國使領館，平日免預約</dd><dt>帶</dt><dd>報失證明、身份證、證件照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港居民先打 1868，再去使館辦旅行證。</p>",
+    "more": "<p>入境事務處「協助在外香港居民小組」熱線 (852) 1868 全天開放，也可用 WhatsApp、微信或網上表格求助。駐韓使館說明，港澳台居民辦旅行證可在工作日直接到館，無需預約。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.gov.hk/tc/residents/immigration/outsidehk/index.htm\" target=\"_blank\" rel=\"noopener\">香港政府一站通：協助在外的香港居民</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.hk/tc/residents/immigration/outsidehk/index.htm"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "hktw",
+    "tab": "hktw",
+    "id": "h-tw",
+    "region": "緊急",
+    "title": "台灣護照",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣國人 <i>Taiwan passport</i></span><span class=\"ap-v ok\">次日可拿</span></p><p class=\"ap-en\">Taiwan entry certificate</p><div class=\"ap-tags\"><span>入國證明書</span><span>駐韓代表部</span><span>只供返國</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>首爾</dt><dd class=\"ap-yes\">駐韓國台北代表部 02-6329-6000</dd><dt>費用</dt><dd class=\"ap-fee\">臨時入國證明 8,000 韓元（釜山處公布）</dd><dt>時間</dt><dd>當天或下一個工作天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只趕著回台灣，辦臨時入國證明最快。</p>",
+    "more": "<p>駐韓國台北代表部釜山辦事處公布：報案紀錄、照片 2 張、原護照影本或身分證等佐證；臨時入國證明 8,000 韓元，當日或次工作日發證；一年效期臨時護照 15,000 韓元，5 個工作天。首爾的安排請先致電代表部。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.roc-taiwan.org/krpus/post/6650.html\" target=\"_blank\" rel=\"noopener\">駐韓國台北代表部釜山辦事處：護照遺失補發</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.roc-taiwan.org/krpus/post/6650.html"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "hktw",
+    "tab": "hktw",
+    "id": "h-other",
+    "region": "緊急",
+    "title": "其他國家",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不在韓國 <i>Other countries</i></span><span class=\"ap-v tbd\">先問我們</span></p><p class=\"ap-en\">Lost passport elsewhere</p><div class=\"ap-tags\"><span>日本</span><span>歐洲</span><span>東南亞</span></div><div class=\"ap-g\"><b>做法一樣</b><dl><dt>先找</dt><dd class=\"ap-yes\">問最後用護照的地方</dd><dt>報失</dt><dd>到當地警局拿證明</dd><dt>使館</dt><dd>中國護照打 12308，問當地使領館</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>各國離境手續不同，有的要先補出境許可，把國家告訴我們再查。</p>",
+    "more": "<p>中國公民可打外交部全球領事保護與服務應急熱線 +86-10-12308（24 小時），由熱線提供指引並在需要時協調當地使領館。各國要求以當地移民部門和使領館為準。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p><ul><li><a href=\"https://www.news.cn/20260119/853c976fec9348b98f4ef40950cff680/c.html\" target=\"_blank\" rel=\"noopener\">新華網：外交部領保中心提醒（熱線號碼）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.news.cn/20260119/853c976fec9348b98f4ef40950cff680/c.html"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-urgent",
+    "region": "緊急",
+    "title": "緊急代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 <i>Urgent help</i></span><span class=\"ap-v ok\">24 小時內回覆</span></p><p class=\"ap-en\">Lost passport assistance</p><div class=\"ap-tags\"><span>跨國遠程</span><span>中文溝通</span><span>300 元</span></div><div class=\"ap-g\"><b>我們做</b><dl><dt>聯絡</dt><dd>替你打電話問店家、酒店、航空公司</dd><dt>文件</dt><dd>材料清單、表格、中韓英說明信</dd><dt>跟進</dt><dd>使館要求、改票、離境手續</dd></dl></div><div class=\"ap-g\"><b>代辦費</b><dl><dt>收費</dt><dd class=\"ap-fee\">人民幣 300 元，官方規費另付</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報失、到館遞件、按指紋要本人去，我們把前後的事辦好。</p>",
+    "more": "<p>代辦費人民幣 300 元，包括代為聯絡、材料清單、預填表格、說明信和進度跟進；使館規費、照片、交通、改票費由本人另付。收到資料後 24 小時內回覆。</p><p>OTC 是私人機構，不是政府部門或使領館。發不發證、何時發證由官方決定。聊天時不要先發銀行資料或密碼。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p>",
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-visa",
+    "region": "緊急",
+    "title": "簽證重辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 <i>Visa after loss</i></span><span class=\"ap-v tbd\">評估後辦</span></p><p class=\"ap-en\">Visa reissue</p><div class=\"ap-tags\"><span>舊簽證</span><span>居留卡</span><span>新護照</span></div><div class=\"ap-g\"><b>我們做</b><dl><dt>核對</dt><dd>原簽證能否補發或要重新申請</dd><dt>準備</dt><dd class=\"ap-yes\">材料清單、表格、遺失說明</dd><dt>收費</dt><dd class=\"ap-fee\">按國家評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新護照下來再處理簽證，我們先幫你查清要求。</p>",
+    "more": "<p>護照丟失後，貼在上面的簽證怎樣處理由發簽國決定。OTC 協助核對要求和準備材料；需要法律代理的，由當地持牌人士接手。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/categories/visa/"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-gov",
+    "region": "緊急",
+    "title": "政務代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 <i>Documents</i></span><span class=\"ap-v ok\">更多項目</span></p><p class=\"ap-en\">Other document services</p><div class=\"ap-tags\"><span>良民證</span><span>公證認證</span><span>換駕照</span></div><div class=\"ap-g\"><b>常辦項目</b><dl><dt>大陸</dt><dd>無犯罪公證、學信報告、附加證明</dd><dt>香港</dt><dd>出生證、單身證明</dd><dt>台灣</dt><dd>良民證、英文戶籍謄本</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>其他證件丟了要補，在這裡找對應項目。</p>",
+    "more": "<p>政務代辦頁按英國、香港、台灣、大陸列出各項證件的官方要求和協助範圍。</p><p class=\"cd-source\">公開資料的中文整理，核對：2026-12-25。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/government-paperwork/"
+    },
+    "secondary": {
+     "label": "立即代辦",
+     "href": "https://wa.me/447947991572?text=%E3%80%90%E7%B7%8A%E6%80%A5%E4%BB%A3%E8%BE%A6%E3%80%91%E8%AD%B7%E7%85%A7%E4%B8%9F%E5%A4%B1%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%8B%BF%E5%93%AA%E8%A3%A1%E7%9A%84%E8%AD%B7%E7%85%A7%EF%BC%9A%0A%E5%8E%9F%E5%AE%9A%E5%93%AA%E5%A4%A9%E8%B5%B0%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E8%AD%B7%E7%85%A7%E6%88%96%E8%BA%AB%E4%BB%BD%E8%AD%89%E7%85%A7%E7%89%87%EF%BC%9A"
+    }
+   }
+  ]
+ }
+}

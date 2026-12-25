@@ -160,7 +160,7 @@ html:root body:is(body,#otc-compact-layout) .home-hero #hero-facts.hf-compact.hf
 </div></div></section>
 <section class="home-section" data-home-tab="g2"><div class="home-wrap"><h2>我要辦事</h2><div class="home-groups">
 <section class="home-group"><h3>簽證居留</h3><p>各國簽證、學簽資金、求職簽證與工簽：文件清單、準備時間表和進度跟進。具體移民建議及受規管申請由相應合資格人士處理。</p><div class="home-links"><a href="/zh/services/categories/visa/">簽證服務</a><a href="/immigration/diy-visa/">簽證指南</a><a href="/zh/immigration-info/">移民資訊</a><a href="/zh/services/graduate-job-search-visas/">求職簽證</a></div></section>
-<section class="home-group"><h3>政務代辦</h3><p>良民證、出生證、單身證明、海牙認證、換駕照等 24 項，評估報價，官方規費另付。</p><div class="home-links"><a href="/zh/services/government-paperwork/">政務代辦</a></div></section>
+<section class="home-group"><h3>政務代辦</h3><p>良民證、出生證、單身證明、海牙認證、換駕照等 25 項，評估報價，官方規費另付。</p><div class="home-links"><a href="/zh/services/government-paperwork/">政務代辦</a></div></section>
 <section class="home-group" id="translation"><h3>中英翻譯</h3><p>中英文件翻譯、英文電郵、海外公司聯絡、詢價跟進與雙語資料整理。</p><div class="home-links"><a href="/zh/services/language-context-studio/">中英翻譯</a></div></section>
 <section class="home-group"><h3>AI小舖</h3><p>ChatGPT、Claude 訂閱操作協助、入門教學與個別輔導。</p><div class="home-links"><a href="/zh/services/ai-tool-shop/">預約服務</a></div></section>
 <section class="home-group" id="publishing-programme"><h3>編輯出版</h3><p>書稿編輯、雙語排版、出版準備及數字出版。</p><div class="home-links"><a href="/zh/services/categories/publishing/">出版服務</a></div></section>
