@@ -49,7 +49,8 @@ const careerRows = [
   ]],
   ["coaching","求職輔導",[
     ["履歷與面試","/zh/services/english-cv-interview-support/","英文履歷、求職信、網上申請、面試與錄用條件比較。"],
-    ["獵頭服務","/zh/services/headhunting/","求職者免費登記，企業委託招聘；十二個學科薪資與香港留港。"],
+    ["獵頭服務","/zh/services/headhunting/","求職者免費登記，企業委託招聘；十八個學科月薪與留港簽證。"],
+    ["香港設計就業","/zh/services/hong-kong-design-jobs/","36 個設計職位月薪、作品集做法、近期招人的公司與求職網站。"],
     ["求職登記","/zh/services/job-search-registration/","填寫工作經歷、目標地區與職位。"],
     ["研究助理","/zh/services/research-assistant-interview/","本科生研究助理面試：找機會、套磁郵件、讀論文準備、常見問題與反問老師。"],
     ["國際項目","/zh/services/international-application-support/","CV、PS、資格認證資料、填表及申請跟進；評估報價。"],

@@ -12,7 +12,7 @@ const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').re
 const render = c => !c.small ? renderCard(c) : `<article class="cd-card pb-s" data-tab="${esc(c.tab)}" data-sec="${esc(c.group)}" id="${esc(c.id)}">
 <div class="pb-top"><span>${esc(c.loc)}</span>${c.badge ? `<b>${esc(c.badge)}</b>` : ''}</div>
 <h3>${esc(c.title)}</h3><p class="pb-en" lang="en">${esc(c.en)}</p><p class="pb-prog">${esc(c.prog)}</p>
-<dl class="pb-facts">${c.rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd${k === '學費' ? ' class="pb-fee"' : k === '截止' ? ' class="pb-due"' : ''}>${esc(v)}</dd>`).join('')}</dl>
+<dl class="pb-facts">${c.rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd${k === '學費' || k === '月薪' ? ' class="pb-fee"' : k === '截止' ? ' class="pb-due"' : ''}>${esc(v)}</dd>`).join('')}</dl>
 <template class="cd-more">${c.more}</template>
 <div class="cd-btns"><a class="cd-s" href="${esc(c.secondary.href)}" target="_blank" rel="noopener" aria-label="${esc(c.title)} ${esc(c.secondary.label)}">${esc(c.secondary.label)}</a></div></article>`;
 const X = 'html:root body:is(body,#otc-compact-layout) .cd ';

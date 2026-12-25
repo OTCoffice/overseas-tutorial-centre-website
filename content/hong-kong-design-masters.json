@@ -1,0 +1,687 @@
+{
+ "slug": "hong-kong-design-masters",
+ "route": "/zh/services/hong-kong-design-masters/",
+ "path": "/zh/services/hong-kong-design-masters/",
+ "file": "zh/services/hong-kong-design-masters/index.html",
+ "checked": "2026-12-25",
+ "count": 34,
+ "name": "香港設計碩士",
+ "eyebrow": "OTC · 留學申請",
+ "sub": "七所大學，全部寫明學費",
+ "intro": "設計、時裝、建築、城市、媒體、藝術，每門課列學費、截止日、雅思和作品集。一月截止的最多，先看時間。",
+ "parent": "/zh/services/hong-kong-taught-masters/",
+ "parentName": "港碩申請",
+ "ask": "你好，想申請香港設計碩士。\n本科學校專業：\n均分：\n英語成績：\n作品集有沒有：",
+ "titleZh": "香港設計碩士｜28 個設計、時裝、建築、媒體、藝術碩士學費、截止日與作品集｜海外督導 OTC",
+ "summaryZh": "香港設計碩士 2027 年入學：理大、城大、港大、中大、浸大、嶺南、教大共 28 個設計、時裝、建築、城市、創意媒體、藝術碩士，列學費、截止日、雅思托福和作品集要求。",
+ "shareImageZh": "/assets/social/hong-kong-design-masters-share-20261225.png",
+ "socialImageVersion": "v=20261225-3",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "香港設計碩士",
+ "directory": {
+  "title": "設計碩士",
+  "subtitle": "28 個 2027 年入學課程，QS 為世界大學綜合排名；均為英語授課，另附申請要點。",
+  "searchPlaceholder": "大學、課程、學費",
+  "tipLabel": "先說結論",
+  "tip": "港大和教大 1 月 4 日截止，理大 2 月 25 日。沒有設計底子的，先看理大服務設計、商業設計和可持續時裝。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "ds",
+    "label": "設計專業"
+   },
+   {
+    "id": "ft",
+    "label": "時裝紡織"
+   },
+   {
+    "id": "ar",
+    "label": "建築城市"
+   },
+   {
+    "id": "am",
+    "label": "藝術媒體"
+   },
+   {
+    "id": "ap",
+    "label": "申請要點"
+   }
+  ],
+  "groups": [
+   {
+    "id": "ds",
+    "label": "設計專業",
+    "desc": "理大四個設計碩士",
+    "heroNote": "",
+    "anchor": "sec-ds"
+   },
+   {
+    "id": "ft",
+    "label": "時裝紡織",
+    "desc": "理大時裝及紡織學院",
+    "heroNote": "",
+    "anchor": "sec-ft"
+   },
+   {
+    "id": "ar1",
+    "label": "港大建築",
+    "desc": "建築、園境、城市、保育",
+    "heroNote": "",
+    "anchor": "sec-ar1"
+   },
+   {
+    "id": "ar2",
+    "label": "中大城大",
+    "desc": "建築和城市設計",
+    "heroNote": "",
+    "anchor": "sec-ar2"
+   },
+   {
+    "id": "am1",
+    "label": "創意媒體",
+    "desc": "媒體、影視、策展",
+    "heroNote": "",
+    "anchor": "sec-am1"
+   },
+   {
+    "id": "am2",
+    "label": "視覺藝術",
+    "desc": "創作和藝術教育",
+    "heroNote": "",
+    "anchor": "sec-am2"
+   },
+   {
+    "id": "ap",
+    "label": "申請要點",
+    "desc": "時間、作品集、語言",
+    "heroNote": "",
+    "anchor": "sec-ap"
+   }
+  ],
+  "cards": [
+   {
+    "group": "ds",
+    "tab": "ds",
+    "id": "m-isd",
+    "region": "",
+    "title": "智能設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-v no\">QS 2027 第 50</span></p><p class=\"ap-en\">MDes Intelligent Systems Design</p><div class=\"ap-tags\"><span>一年全日制</span><span>37 學分</span><span>設計或理工背景</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$288,600</dd><dt>截止</dt><dd class=\"ap-no\">2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">未列分數線，要認可學士</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6／托福 80</dd><dt>作品集</dt><dd class=\"ap-no\">必交，看設計和解題能力</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏數碼和系統，對應薪資較高的體驗設計。</p>",
+    "more": "<h4>說明</h4><p>學費為學分單價乘以學分總數。每學分 HK$7,800，共 37 學分，本地和非本地同價。提早輪 2026-10-20 已過，主輪 2027-02-25，名額滿了就停。所有申請人都要面試。兼讀制三年。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E9%A6%99%E6%B8%AF%E8%A8%AD%E8%A8%88%E7%A2%A9%E5%A3%AB%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E8%8B%B1%E8%AA%9E%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%9C%E5%93%81%E9%9B%86%E6%9C%89%E6%B2%92%E6%9C%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ds",
+    "tab": "ds",
+    "id": "m-ssd",
+    "region": "",
+    "title": "服務設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-v no\">QS 2027 第 50</span></p><p class=\"ap-en\">MDes Smart Service Design</p><div class=\"ap-tags\"><span>一年全日制</span><span>37 學分</span><span>文商理工可報</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$288,600</dd><dt>截止</dt><dd class=\"ap-no\">2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">未列分數線，要認可學士</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6／托福 80</dd><dt>作品集</dt><dd class=\"ap-no\">必交，至少三個項目</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>適合想進銀行、平台做服務體驗的。</p>",
+    "more": "<h4>說明</h4><p>學費為學分單價乘以學分總數。每學分 HK$7,800，共 37 學分，本地和非本地同價。提早輪 2026-10-20 已過，主輪 2027-02-25，名額滿了就停。所有申請人都要面試。兼讀制三年。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E9%A6%99%E6%B8%AF%E8%A8%AD%E8%A8%88%E7%A2%A9%E5%A3%AB%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E8%8B%B1%E8%AA%9E%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%9C%E5%93%81%E9%9B%86%E6%9C%89%E6%B2%92%E6%9C%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ds",
+    "tab": "ds",
+    "id": "m-ibd",
+    "region": "",
+    "title": "商業設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-v no\">QS 2027 第 50</span></p><p class=\"ap-en\">MDes Innovative Business Design</p><div class=\"ap-tags\"><span>一年全日制</span><span>37 學分</span><span>文商理工可報</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$288,600</dd><dt>截止</dt><dd class=\"ap-no\">2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">未列分數線，要認可學士</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6／托福 80</dd><dt>作品集</dt><dd class=\"ap-no\">三個項目；非設計背景交自我介紹簡報</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最好有兩年工作經驗，另有面試。</p>",
+    "more": "<h4>說明</h4><p>學費為學分單價乘以學分總數。每學分 HK$7,800，共 37 學分，本地和非本地同價。提早輪 2026-10-20 已過，主輪 2027-02-25，名額滿了就停。所有申請人都要面試。兼讀制三年。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E9%A6%99%E6%B8%AF%E8%A8%AD%E8%A8%88%E7%A2%A9%E5%A3%AB%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E8%8B%B1%E8%AA%9E%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%9C%E5%93%81%E9%9B%86%E6%9C%89%E6%B2%92%E6%9C%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ds",
+    "tab": "ds",
+    "id": "m-ted",
+    "region": "",
+    "title": "環境設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-v no\">QS 2027 第 50</span></p><p class=\"ap-en\">MDes Transitional Environments Design</p><div class=\"ap-tags\"><span>一年全日制</span><span>37 學分</span><span>空間建築背景</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$288,600</dd><dt>截止</dt><dd class=\"ap-no\">2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">未列分數線，要認可學士</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6／托福 80</dd><dt>作品集</dt><dd class=\"ap-no\">必交，要有不同尺度的城市項目</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>適合室內、建築、景觀本科。</p>",
+    "more": "<h4>說明</h4><p>學費為學分單價乘以學分總數。每學分 HK$7,800，共 37 學分，本地和非本地同價。提早輪 2026-10-20 已過，主輪 2027-02-25，名額滿了就停。所有申請人都要面試。兼讀制三年。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E9%A6%99%E6%B8%AF%E8%A8%AD%E8%A8%88%E7%A2%A9%E5%A3%AB%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E8%8B%B1%E8%AA%9E%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%9C%E5%93%81%E9%9B%86%E6%9C%89%E6%B2%92%E6%9C%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ft",
+    "tab": "ft",
+    "id": "m-fd",
+    "region": "",
+    "title": "時裝設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">MA in Fashion Design</p><div class=\"ap-tags\"><span>34 學分</span><span>兩個方向</span><span>數碼時裝</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$258,400</dd><dt>截止</dt><dd>2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，時裝、紡織或設計學士</dd><dt>語言</dt><dd class=\"ap-score\">校方通用：雅思 6／托福 80</dd><dt>作品集</dt><dd>20 至 50 頁，三到五個項目</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>數碼方向也收影視、動畫、遊戲背景。</p>",
+    "more": "<h4>說明</h4><p>學費按每學分 HK$7,600 乘 34 學分計。方向為時裝實踐、數碼時裝創新。作品集為 A3 橫向檔案，另需可直接觀看的個人作品網址。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/14111-fpp-dfi\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/14111-fpp-dfi"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ft",
+    "tab": "ft",
+    "id": "m-sf",
+    "region": "",
+    "title": "可持續時裝",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">MA in Sustainable Fashion and Innovation</p><div class=\"ap-tags\"><span>31 學分</span><span>不限專業</span><span>環保物料</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$248,000</dd><dt>截止</dt><dd>2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，任何學科學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6／托福 80</dd><dt>作品集</dt><dd>官網未要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不是設計本科也能報，適合轉行。</p>",
+    "more": "<h4>說明</h4><p>學費按每學分 HK$8,000 乘 31 學分計。兼讀制兩年。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/14107-ffs-pfs\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/14107-ffs-pfs"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ft",
+    "tab": "ft",
+    "id": "m-gf",
+    "region": "",
+    "title": "時裝管理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">MA in Global Fashion Management</p><div class=\"ap-tags\"><span>31 學分</span><span>不限專業</span><span>品牌管理</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1.5 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$257,300</dd><dt>截止</dt><dd>2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，任何學科學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6；托福以校方通用為準</dd><dt>作品集</dt><dd>官網未要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做品牌、買手、採購的選這個。</p>",
+    "more": "<h4>說明</h4><p>學費按每學分 HK$8,300 乘 31 學分計，不含海外考察。工作三年以上和三年以下分兩條入學途徑。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/14105-ftg-ptg\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/14105-ftg-ptg"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ft",
+    "tab": "ft",
+    "id": "m-iw",
+    "region": "",
+    "title": "智能穿戴",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-qs\">QS 2027 第 50</span></p><p class=\"ap-en\">MSc in Intelligent Wearable Technology</p><div class=\"ap-tags\"><span>34 學分</span><span>理工可報</span><span>設計可報</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1.5 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$275,400</dd><dt>截止</dt><dd>2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，時裝、材料、電子、設計等學士</dd><dt>語言</dt><dd class=\"ap-score\">校方通用：雅思 6／托福 80</dd><dt>作品集</dt><dd>官網未要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理學碩士，偏科技，設計和理工都收。</p>",
+    "more": "<h4>說明</h4><p>學費按每學分 HK$8,100 乘 34 學分計。兼讀制三年。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/14110-iwt-pwt-pgd\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/2027/14110-iwt-pwt-pgd"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar1",
+    "tab": "ar",
+    "id": "m-hma",
+    "region": "",
+    "title": "建築碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">Master of Architecture (MArch)</p><div class=\"ap-tags\"><span>專業學位</span><span>香港認可</span><span>快截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$460,000／全程（自資）</dd><dt>截止</dt><dd>2027-01-04 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，建築學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6，單項 5.5（港大通用）；托福 80</dd><dt>作品集</dt><dd>最多 30 頁，橫向</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港建築師學會認可，想當註冊建築師的首選。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學數字，2027 入學以學校公布為準。政府資助名額非本地生為每年 HK$224,000。作品集上限 30 頁、30MB。</p><ul><li><a href=\"https://sweb.hku.hk/tola/servlet/ApplicantDownloadForm/getForm?pREF_CODE=R84&pDOCUMENT_TYPE=PROGRAMINFORMATION\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sweb.hku.hk/tola/servlet/ApplicantDownloadForm/getForm?pREF_CODE=R84&pDOCUMENT_TYPE=PROGRAMINFORMATION"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar1",
+    "tab": "ar",
+    "id": "m-hmd",
+    "region": "",
+    "title": "建築設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">Master of Architecture (Design)</p><div class=\"ap-tags\"><span>全程收費</span><span>偏設計</span><span>先問背景</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>以學校官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">HK$724,500／全程</dd><dt>截止</dt><dd>主輪以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">以官網公布為準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6，單項 5.5（港大通用）；托福 80</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費最高，報之前先比較普通建築碩士。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學數字，2027 入學以學校公布為準。入學背景和學制以課程說明為準，報名前逐項核對。</p><ul><li><a href=\"https://handbook.hku.hk/tpg/pdf/2026/2026_PG_FEES_COMPOSITION%20FEES_final.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://handbook.hku.hk/tpg/pdf/2026/2026_PG_FEES_COMPOSITION%20FEES_final.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar1",
+    "tab": "ar",
+    "id": "m-hml",
+    "region": "",
+    "title": "園境建築",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">Master of Landscape Architecture (MLA)</p><div class=\"ap-tags\"><span>園境</span><span>全程收費</span><span>專業課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$431,600／全程</dd><dt>截止</dt><dd>主輪以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，相關學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6，單項 5.5（港大通用）；托福 80</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>園境設計月薪不低，讀的人也比室內少。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學數字，2027 入學以學校公布為準。</p><ul><li><a href=\"https://handbook.hku.hk/tpg/pdf/2026/2026_PG_FEES_COMPOSITION%20FEES_final.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://handbook.hku.hk/tpg/pdf/2026/2026_PG_FEES_COMPOSITION%20FEES_final.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar1",
+    "tab": "ar",
+    "id": "m-hmu",
+    "region": "",
+    "title": "城市設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">Master of Urban Design (MUD)</p><div class=\"ap-tags\"><span>每年約 45 人</span><span>看作品集</span><span>快截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>以學校官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">HK$292,500／全程</dd><dt>截止</dt><dd>2027-01-04 中午</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，建築、規劃、園境等學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6，單項 5.5（港大通用）；托福 80</dd><dt>作品集</dt><dd>最多 50 頁</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>作品集最重要，提早遞可以提早面試。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學數字，2027 入學以學校公布為準。每年約收 45 人，2026 年 10 月至 12 月已開始滾動審核。</p><ul><li><a href=\"https://www.arch.hku.hk/programmes/upad/master-of-urban-design/admissions/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.arch.hku.hk/programmes/upad/master-of-urban-design/admissions/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar1",
+    "tab": "ar",
+    "id": "m-hmc",
+    "region": "",
+    "title": "建築保育",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">MSc in Conservation</p><div class=\"ap-tags\"><span>兩個方向</span><span>保育設計</span><span>保育管理</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制或兼讀</dd><dt>學費</dt><dd class=\"ap-fee\">HK$248,800／全程</dd><dt>截止</dt><dd>主輪以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，相關學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5，單項 5.5；托福以官網為準</dd><dt>作品集</dt><dd>最多 15 頁</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>作品集只要 15 頁，非建築背景可走管理方向。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學數字，2027 入學以學校公布為準。分保育設計、保育規劃與管理兩個方向，兩個方向都要交作品集。</p><ul><li><a href=\"https://www.arch.hku.hk/department/conservation/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.arch.hku.hk/department/conservation/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar1",
+    "tab": "ar",
+    "id": "m-hmp",
+    "region": "",
+    "title": "城市規劃",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">MSc in Urban Planning</p><div class=\"ap-tags\"><span>兩個方向</span><span>政府和顧問</span><span>專業課程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">每年 HK$224,000</dd><dt>截止</dt><dd>主輪以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，相關學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6，單項 5.5（港大通用）；托福 80</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏規劃，不是畫圖，想進政府和顧問公司的適合。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學數字，2027 入學以學校公布為準。每年 HK$224,000 為城市規劃方向的非本地生學費；城市及區域規劃方向全程 HK$419,600。</p><ul><li><a href=\"https://handbook.hku.hk/tpg/pdf/2026/2026_PG_FEES_COMPOSITION%20FEES_final.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://handbook.hku.hk/tpg/pdf/2026/2026_PG_FEES_COMPOSITION%20FEES_final.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar2",
+    "tab": "ar",
+    "id": "m-cma",
+    "region": "",
+    "title": "建築碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">Master of Architecture (MArch)</p><div class=\"ap-tags\"><span>兩輪</span><span>專業學位</span><span>兩年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">每年 HK$250,000（自資）</dd><dt>截止</dt><dd>2027-01-31；次輪 03-31</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，建築學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79（研究生院）</dd><dt>作品集</dt><dd>要，另有系統上傳</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一輪就遞，次輪要看名額。</p>",
+    "more": "<h4>說明</h4><p>2027/28 學年暫定學費：政府資助每年 HK$49,500，自資每年 HK$250,000。申請後要另外在學院平台上傳材料。</p><ul><li><a href=\"https://www.arch.cuhk.edu.hk/wp-content/uploads/documents/Programme-MArch/evk7ua6t.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.arch.cuhk.edu.hk/wp-content/uploads/documents/Programme-MArch/evk7ua6t.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar2",
+    "tab": "ar",
+    "id": "m-cmu",
+    "region": "",
+    "title": "城市設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">MSc in Urban Design</p><div class=\"ap-tags\"><span>17 個月</span><span>36 學分</span><span>兩輪</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 17 個月</dd><dt>學費</dt><dd class=\"ap-fee\">HK$300,000／全程</dd><dt>截止</dt><dd>2027-01-15；次輪 03-12</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，建築、園境、規劃等學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79</dd><dt>作品集</dt><dd>最多 20 頁，A4 內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>比港大晚十一天截止，來得及補一份。</p>",
+    "more": "<h4>說明</h4><p>學費為 2027/28 學年，待大學批准。</p><ul><li><a href=\"https://urbandesign.arch.cuhk.edu.hk/admission/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://urbandesign.arch.cuhk.edu.hk/admission/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar2",
+    "tab": "ar",
+    "id": "m-yma",
+    "region": "",
+    "title": "建築碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">Master of Architecture</p><div class=\"ap-tags\"><span>55 學分</span><span>收 35 人</span><span>滾動審核</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$478,500</dd><dt>截止</dt><dd>2027-02-27</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，建築學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6；托福 79（校方通用）</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錯過港大和中大首輪，還能報這個。</p>",
+    "more": "<h4>說明</h4><p>學費按每學分 HK$8,700 乘最少 55 學分計。截止日取自課程資料網站，以城大公布為準。</p><ul><li><a href=\"https://www.cityu.edu.hk/pg/programme/p82\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/pg/programme/p82"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ar2",
+    "tab": "ar",
+    "id": "m-ymu",
+    "region": "",
+    "title": "城市區域",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">Master of Urban Design and Regional Planning</p><div class=\"ap-tags\"><span>60 學分</span><span>規劃加設計</span><span>混合授課</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>一般 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 HK$516,000</dd><dt>截止</dt><dd>以學校官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，相關學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6；托福 79</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學分多、學費高，時間也長。</p>",
+    "more": "<h4>說明</h4><p>按 2026/27 入學每學分 HK$8,600 乘 60 學分計，2027 入學以城大公布為準。</p><ul><li><a href=\"https://www.cityu.edu.hk/sgs/tuitionfee/sf_p64.htm\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p64.htm"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am1",
+    "tab": "am",
+    "id": "m-ma",
+    "region": "",
+    "title": "創意媒體",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">MA Creative Media</p><div class=\"ap-tags\"><span>30 學分</span><span>收 312 人</span><span>可兼讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$207,000</dd><dt>截止</dt><dd>2027-03-31</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，認可學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6；托福 79</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額多，截止又晚，可以放在後面報。</p>",
+    "more": "<h4>說明</h4><p>學費為學分單價乘以 30 學分。核心課 12 學分、選修 18 學分。2027 年頁面寫雅思 6.0；中國大陸六級 500 也可。想留港的，報名時確認是全日制。</p><ul><li><a href=\"https://www.cityu.edu.hk/pg/programme/program-list/2027/school-of-creative-media/school-of-creative-media/p81\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/pg/programme/program-list/2027/school-of-creative-media/school-of-creative-media/p81"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am1",
+    "tab": "am",
+    "id": "m-mfa",
+    "region": "",
+    "title": "媒體創作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港城市大學 <i>City University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 52</span></p><p class=\"ap-en\">MFA Creative Media</p><div class=\"ap-tags\"><span>新媒體</span><span>動畫遊戲</span><span>偏創作</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$7,600／學分</dd><dt>截止</dt><dd>2027-03-31</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，認可學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6；托福 79（校方通用）</dd><dt>作品集</dt><dd>要，另交藝術家陳述</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩年制，適合要磨作品的。</p>",
+    "more": "<h4>說明</h4><p>2027/28 入學每學分 HK$7,600，修讀期間不變。</p><ul><li><a href=\"https://www.cityu.edu.hk/sgs/tuitionfee/sf_p80.htm\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p80.htm"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am1",
+    "tab": "am",
+    "id": "m-hcc",
+    "region": "",
+    "title": "創意傳播",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">MA in Creative Communications</p><div class=\"ap-tags\"><span>不限專業</span><span>跨媒體</span><span>60 學分</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$292,000／全程</dd><dt>截止</dt><dd>約 2027-03，以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，各科學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7，單項 5.5；托福 80，寫作 25</dd><dt>作品集</dt><dd>要交長篇申請文書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文要求最高，雅思沒到 7 先別報。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學兩學期合計。上屆第二輪在三月下旬截止，2027 入學以學院公布為準。</p><ul><li><a href=\"https://english.hku.hk/Postgraduate/MACC/MACC_2026-27_Full-time\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://english.hku.hk/Postgraduate/MACC/MACC_2026-27_Full-time"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am1",
+    "tab": "am",
+    "id": "m-lcm",
+    "region": "",
+    "title": "創意產業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">嶺南大學 <i>Lingnan University</i></span><span class=\"ap-qs\">QS 2027 第 581</span></p><p class=\"ap-en\">MA in Creative and Media Industries</p><div class=\"ap-tags\"><span>相關學士</span><span>文創方向</span><span>一年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$190,000</dd><dt>截止</dt><dd>2027-05-15</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，相關學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79；或六級 475</dd><dt>作品集</dt><dd>官網未要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費在一年制裡偏低，截止也晚。</p>",
+    "more": "<h4>說明</h4><p>2027/28 入學全日制學費 HK$190,000。截止日取自課程資料網站，以嶺南公布為準。</p><ul><li><a href=\"https://www.ln.edu.hk/daci/macmi/admission-application\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ln.edu.hk/daci/macmi/admission-application"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am1",
+    "tab": "am",
+    "id": "m-bpf",
+    "region": "",
+    "title": "影視製片",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港浸會大學 <i>Hong Kong Baptist University</i></span><span class=\"ap-qs\">QS 2027 第 216</span></p><p class=\"ap-en\">MA in Producing for Film, Television and New Media</p><div class=\"ap-tags\"><span>製片</span><span>發行宣傳</span><span>一年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$180,000</dd><dt>截止</dt><dd>非本地 2027-06-07</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，認可學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福以官網為準</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學的是策劃、集資和發行，不是拍片。</p>",
+    "more": "<h4>說明</h4><p>2027 年 9 月入學，本地申請人截止為 7 月 23 日。</p><ul><li><a href=\"https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-producing-for-film-television-and-new-media\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-producing-for-film-television-and-new-media"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am1",
+    "tab": "am",
+    "id": "m-hms",
+    "region": "",
+    "title": "博物館學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 11</span></p><p class=\"ap-en\">MA in Museum Studies</p><div class=\"ap-tags\"><span>策展</span><span>文博</span><span>一年</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$320,000／全程</dd><dt>截止</dt><dd>以學校官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，各科學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 7，單項 5.5；托福以官網為準</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做策展和美術館的選這個。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026/27 入學兩學期合計（每學期 HK$160,000），2027 入學以學院公布為準。</p><ul><li><a href=\"https://sweb.hku.hk/tola/servlet/ApplicantDownloadForm/getForm?pREF_CODE=R377&pDOCUMENT_TYPE=PROGRAMINFORMATION\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sweb.hku.hk/tola/servlet/ApplicantDownloadForm/getForm?pREF_CODE=R377&pDOCUMENT_TYPE=PROGRAMINFORMATION"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am2",
+    "tab": "am",
+    "id": "m-bva",
+    "region": "",
+    "title": "視覺藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港浸會大學 <i>Hong Kong Baptist University</i></span><span class=\"ap-qs\">QS 2027 第 216</span></p><p class=\"ap-en\">MA in Visual Arts</p><div class=\"ap-tags\"><span>兩個方向</span><span>工藝設計</span><span>媒體藝術</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">HK$202,000</dd><dt>截止</dt><dd>2026-12-31；次輪 2027-04-23</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，學士加創作經驗</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79；或六級 450</dd><dt>作品集</dt><dd>5 至 10 張原創作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>選「工藝與設計」方向，跟設計最接近。</p>",
+    "more": "<h4>說明</h4><p>2027 年 9 月入學，非本地生全程學費。七月補錄只收本地申請人。</p><ul><li><a href=\"https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-visual-arts\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-arts-ma-in-visual-arts"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am2",
+    "tab": "am",
+    "id": "m-cmf",
+    "region": "",
+    "title": "藝術碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">Master of Fine Arts (MFA)</p><div class=\"ap-tags\"><span>兩年</span><span>論文加創作</span><span>學費低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>一般 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">每年 HK$49,500</dd><dt>截止</dt><dd>補充輪 2027-03-31</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，美術主修優先</dd><dt>語言</dt><dd class=\"ap-score\">研究生院通用：雅思 6.5；托福 79</dd><dt>作品集</dt><dd>10 至 15 件加千字陳述</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這裡學費最低的一門，名額看補充輪剩多少。</p>",
+    "more": "<h4>說明</h4><p>正式輪 2026-12-01 已過，補充輪要看名額。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/arts/master-fine-arts\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/programmes/arts/master-fine-arts"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am2",
+    "tab": "am",
+    "id": "m-cfa",
+    "region": "",
+    "title": "美術文學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 18</span></p><p class=\"ap-en\">MA in Fine Arts</p><div class=\"ap-tags\"><span>27 學分</span><span>當代藝術</span><span>中國藝術</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>一般 2 年</dd><dt>學費</dt><dd class=\"ap-fee\">每年 HK$96,500</dd><dt>截止</dt><dd>以研究生院公布為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">二級榮譽或平均 B</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 79</dd><dt>作品集</dt><dd>以學系官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學系同時有兼讀安排，想留港的先問清是不是全日制。</p>",
+    "more": "<h4>說明</h4><p>學費為自資課程每年數字，一般兩年。兼讀制畢業不能走應屆留港。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/admissions/programme/arts\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gs.cuhk.edu.hk/admissions/programme/arts"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "am2",
+    "tab": "am",
+    "id": "m-eva",
+    "region": "",
+    "title": "藝術教育",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港教育大學 <i>The Education University of Hong Kong</i></span><span class=\"ap-qs\">QS 2027 第 406</span></p><p class=\"ap-en\">MA in Visual Arts Education and Creative Practice</p><div class=\"ap-tags\"><span>創作加教學</span><span>一年</span><span>快截止</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學制</dt><dd>全日制 1 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 HK$199,400（第三方）</dd><dt>截止</dt><dd>2027-01-04</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，認可學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6；托福 80</dd><dt>作品集</dt><dd>以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想當美術老師或做藝術工作坊的選這個。</p>",
+    "more": "<h4>說明</h4><p>2027 年 9 月入學提早輪為 2027-01-04。2027/28 學費數字取自課程資料網站，以教大公布為準。</p><ul><li><a href=\"https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-visual-arts-education-and-creative-practice-mavaecp/admission-and-schedule\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.eduhk.hk/fhm/postgraduate-programme/master-of-arts-in-visual-arts-education-and-creative-practice-mavaecp/admission-and-schedule"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ap",
+    "tab": "ap",
+    "id": "a-date",
+    "region": "",
+    "title": "截止時間",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請要點 <i>Before you apply</i></span><span class=\"ap-v tbd\">一月最急</span></p><p class=\"ap-en\">Deadlines at a glance</p><div class=\"ap-tags\"><span>一月</span><span>二月</span><span>三月後</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>一月</dt><dd class=\"ap-no\">港大 4 日、教大 4 日、中大城設 15 日、中大建築 31 日</dd><dt>二月</dt><dd class=\"ap-tbd\">理大 25 日、城大建築 27 日</dd><dt>三月後</dt><dd class=\"ap-yes\">城大媒體 3 月、浸大 4 月、嶺南 5 月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多數課程滿了就停，別等最後一天。</p>",
+    "more": "<h4>說明</h4><p>日期取自各課程頁，均為 2027 年入學。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "ap",
+    "tab": "ap",
+    "id": "a-port",
+    "region": "",
+    "title": "作品集",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請要點 <i>Before you apply</i></span><span class=\"ap-v ok\">頁數不同</span></p><p class=\"ap-en\">Portfolio length</p><div class=\"ap-tags\"><span>三到五個項目</span><span>寫過程</span><span>寫分工</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>港大</dt><dd class=\"ap-yes\">建築 30 頁、城設 50 頁、保育 15 頁</dd><dt>中大城設</dt><dd class=\"ap-yes\">20 頁</dd><dt>理大時裝</dt><dd class=\"ap-yes\">20 至 50 頁</dd><dt>理大設計</dt><dd class=\"ap-yes\">至少三個項目</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先做一份 20 頁的，再按學校加減。</p>",
+    "more": "<h4>說明</h4><p>頁數以各課程頁為準。手上有現成作品的，整理一下多半能用。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "ap",
+    "tab": "ap",
+    "id": "a-nonart",
+    "region": "",
+    "title": "跨專業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請要點 <i>Before you apply</i></span><span class=\"ap-v ok\">有得報</span></p><p class=\"ap-en\">No design degree?</p><div class=\"ap-tags\"><span>文商理工</span><span>轉行</span><span>不用畫畫</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>不限專業</dt><dd class=\"ap-yes\">可持續時裝、時裝管理、創意傳播</dd><dt>收文商理工</dt><dd class=\"ap-yes\">理大服務設計、商業設計</dd><dt>要本專業</dt><dd class=\"ap-no\">建築碩士、環境設計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有設計底子，先看服務設計和商業設計。</p>",
+    "more": "<h4>說明</h4><p>商業設計非設計背景可用自我介紹簡報代替作品集，另偏好兩年左右工作經驗。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "ap",
+    "tab": "ap",
+    "id": "a-eng",
+    "region": "",
+    "title": "語言成績",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請要點 <i>Before you apply</i></span><span class=\"ap-v tbd\">6 到 7 分</span></p><p class=\"ap-en\">English scores</p><div class=\"ap-tags\"><span>雅思 6</span><span>雅思 6.5</span><span>雅思 7</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>雅思 6</dt><dd class=\"ap-yes\">理大、城大、港大建築</dd><dt>雅思 6.5</dt><dd class=\"ap-tbd\">中大、浸大、嶺南、港大保育</dd><dt>雅思 7</dt><dd class=\"ap-no\">港大創意傳播、博物館學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>成績要兩年內的，網上考和單科重考多數不收。</p>",
+    "more": "<h4>說明</h4><p>本科全英文授課的，部分學校可豁免，以學校批覆為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "ap",
+    "tab": "ap",
+    "id": "a-pt",
+    "region": "",
+    "title": "兼讀注意",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請要點 <i>Before you apply</i></span><span class=\"ap-v no\">不能留港</span></p><p class=\"ap-en\">Part-time warning</p><div class=\"ap-tags\"><span>兼讀不算</span><span>看清授課</span><span>校外課程</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>兼讀制</dt><dd class=\"ap-no\">不能走應屆留港簽證</dd><dt>校外進修</dt><dd class=\"ap-no\">如港大專業進修學院設計管理，24 個月兼讀</dd><dt>混合授課</dt><dd class=\"ap-tbd\">報名時選全日制</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非本地生只報全日制，寫清楚再交錢。</p>",
+    "more": "<h4>說明</h4><p>應屆留港須修畢全日制、本地認可的學士或以上課程。港大專業進修學院設計管理碩士學費 HK$150,000，屬兼讀。</p><ul><li><a href=\"https://www.immd.gov.hk/eng/services/visas/IANG.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immd.gov.hk/eng/services/visas/IANG.html"
+    }
+   },
+   {
+    "group": "ap",
+    "tab": "ap",
+    "id": "a-job",
+    "region": "",
+    "title": "畢業出路",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請要點 <i>Before you apply</i></span><span class=\"ap-v ok\">先看行情</span></p><p class=\"ap-en\">After the degree</p><div class=\"ap-tags\"><span>36 個職位</span><span>月薪</span><span>招人公司</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>較高</dt><dd class=\"ap-yes\">數碼、體驗設計</dd><dt>一般</dt><dd class=\"ap-tbd\">平面、室內、時裝二萬出頭</dd><dt>建築</dt><dd class=\"ap-yes\">助理二萬六，建築師要資格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看職位再選課程，別反過來。</p>",
+    "more": "<h4>說明</h4><p>月薪和招人公司見香港設計就業頁。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/hong-kong-design-jobs/"
+    }
+   }
+  ]
+ },
+ "spans": {
+  "ds": 3,
+  "ft": 3,
+  "ar1": 4,
+  "ar2": 3,
+  "am1": 4,
+  "am2": 3,
+  "ap": 4
+ }
+}
