@@ -31,7 +31,7 @@ const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.htm
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
 // a.spans：{分區: 欄寬（12 欄制）}，讓每區卡片剛好排滿一行
 const spans = Object.entries(a.spans || {}).map(([g, n]) => `${X}.cd-grid>.cd-card[data-sec="${g}"]{grid-column:span ${n}}`).join('');
-html = html.replace('</head>', st.apcss + st.rulecss + pbcss + (spans ? '<style>@media(min-width:1001px){' + spans + '}</style>' : '') + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="' + a.parent + '">');
+html = html.replace('</head>', st.apcss + st.rulecss + pbcss + (spans ? '<style>@media(min-width:1001px){' + spans + '}</style>' : '') + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}.otc-career-nav+.mm-crumb{display:none!important}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="' + a.parent + '">');
 for (const [t, k] of [['評估報價', 'fee'], ['評估報價', 'fee'], ['免費代辦', 'free'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
 const d = a.directory, counts = {};
 for (const c of d.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;

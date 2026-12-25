@@ -4,28 +4,28 @@
  "path": "/zh/services/headhunting/",
  "file": "zh/services/headhunting/index.html",
  "checked": "2026-12-25",
- "count": 21,
+ "count": 34,
  "name": "獵頭服務",
  "eyebrow": "OTC · 求職招聘",
  "sub": "介紹工作不收求職者的錢",
- "intro": "求職者登記資料，企業說要什麼人，我們兩頭對。先開香港設計方向：留港簽證、薪資行情、作品集一頁看清。",
+ "intro": "求職者登記資料，企業說要什麼人，我們兩頭對。十二個學科的月薪和搶手崗位都列出來，先做香港。",
  "parent": "/zh/services/categories/careers/",
  "parentName": "求職與實習",
  "ask": "你好，想登記 OTC 獵頭。\n我是（求職者／企業）：\n專業或職位：\n現在人在哪、什麼簽證：\n工作年資：\n想去的城市：",
- "titleZh": "獵頭服務｜求職者免費登記：香港設計留港機會、薪資、簽證與設計碩士｜海外督導 OTC",
- "summaryZh": "OTC 獵頭服務：求職者免費登記，介紹工作不收費；企業可委託招聘。先開香港設計方向，列留港簽證、設計師月薪、作品集準備和理大、城大設計碩士學費截止。",
+ "titleZh": "獵頭服務｜求職者免費登記：科技、金融、工程、醫護等 12 學科薪資與香港留港｜海外督導 OTC",
+ "summaryZh": "OTC 獵頭服務：求職者免費登記，介紹工作不收費；企業可委託招聘。列科技、會計、金融、法律、工程、醫護、教育、市場、傳媒、物流、酒店等 12 個學科的香港月薪和搶手崗位，另有設計專區與留港簽證。",
  "shareImageZh": "/assets/social/headhunting-share-20261225.png",
- "socialImageVersion": "v=20261225",
+ "socialImageVersion": "v=20261225-2",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "獵頭服務",
  "directory": {
   "title": "獵頭目錄",
-  "subtitle": "求職者免費登記；香港設計的簽證、薪資、課程都附來源。",
-  "searchPlaceholder": "職位、薪資、簽證",
+  "subtitle": "求職者免費登記；十二個學科的薪資、搶手崗位，另有香港設計和留港簽證。",
+  "searchPlaceholder": "學科、職位、薪資",
   "tipLabel": "先說結論",
-  "tip": "讀完一年設計碩士能留港，簽證給兩年；難的是兩年內找到夠格的設計工作，要一開學就準備。",
+  "tip": "在香港讀完全日制碩士，應屆不用先有工作就能申請留港，一般給兩年；難的是兩年內找到夠格的工作。",
   "groupTitle": "全部項目",
   "tabs": [
    {
@@ -35,6 +35,10 @@
    {
     "id": "hire",
     "label": "企業招聘"
+   },
+   {
+    "id": "dis",
+    "label": "學科獵頭"
    },
    {
     "id": "hkd",
@@ -63,6 +67,13 @@
     "desc": "說清職位、薪資、簽證",
     "heroNote": "",
     "anchor": "sec-hire"
+   },
+   {
+    "id": "dis",
+    "label": "學科獵頭",
+    "desc": "十二個學科：月薪、搶手崗位、要準備什麼",
+    "heroNote": "",
+    "anchor": "sec-dis"
    },
    {
     "id": "hkd",
@@ -156,12 +167,198 @@
    {
     "group": "hire",
     "tab": "hire",
+    "id": "h-mode",
+    "region": "",
+    "title": "招聘方式",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">企業 <i>Hiring modes</i></span><span class=\"ap-v tbd\">先選一種</span></p><p class=\"ap-en\">Permanent, contract or senior</p><div class=\"ap-tags\"><span>長期</span><span>合約</span><span>高管</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>長期職位</dt><dd class=\"ap-yes\">穩定編制，試用期寫清</dd><dt>合約職位</dt><dd class=\"ap-tbd\">項目期、替假，寫明到期日</dd><dt>高管職位</dt><dd class=\"ap-no\">不公開找，先簽保密</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2027 年香港有五成半受訪僱主打算請合約員工。</p>",
+    "more": "<h4>說明</h4><p>數字取自國際獵頭公司 2026 年 9 月在香港做的調查。</p><ul><li><a href=\"https://www.uzdaily.uz/en/hong-kong-job-market-stabilises-as-ai-and-chinese-firms-global-expansion-reshape-hiring-priorities/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.uzdaily.uz/en/hong-kong-job-market-stabilises-as-ai-and-chinese-firms-global-expansion-reshape-hiring-priorities/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%99%BB%E8%A8%98%20OTC%20%E7%8D%B5%E9%A0%AD%E3%80%82%0A%E6%88%91%E6%98%AF%EF%BC%88%E6%B1%82%E8%81%B7%E8%80%85%EF%BC%8F%E4%BC%81%E6%A5%AD%EF%BC%89%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E6%88%96%E8%81%B7%E4%BD%8D%EF%BC%9A%0A%E7%8F%BE%E5%9C%A8%E4%BA%BA%E5%9C%A8%E5%93%AA%E3%80%81%E4%BB%80%E9%BA%BC%E7%B0%BD%E8%AD%89%EF%BC%9A%0A%E5%B7%A5%E4%BD%9C%E5%B9%B4%E8%B3%87%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9F%8E%E5%B8%82%EF%BC%9A"
+    }
+   },
+   {
+    "group": "hire",
+    "tab": "hire",
     "id": "h-check",
     "region": "",
     "title": "人選核對",
     "chips": [],
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">企業 <i>Screening</i></span><span class=\"ap-v ok\">先核對</span></p><p class=\"ap-en\">What we check</p><div class=\"ap-tags\"><span>學歷</span><span>作品</span><span>簽證身分</span></div><div class=\"ap-g\"><b>核對什麼</b><dl><dt>學歷經歷</dt><dd class=\"ap-yes\">對照證書和履歷</dd><dt>作品集</dt><dd class=\"ap-yes\">問清哪部分是本人做的</dd><dt>可上班日</dt><dd class=\"ap-yes\">簽證到期日和到職日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不保證找得到人，找不到會直接說。</p>",
     "more": "<h4>說明</h4><p>僱主仍須自行核實受僱人的工作資格。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-it",
+    "region": "",
+    "title": "資訊科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">電腦、數據、數學 <i>Technology</i></span><span class=\"ap-v ok\">需求多</span></p><p class=\"ap-en\">Software, data and AI</p><div class=\"ap-tags\"><span>軟件</span><span>數據</span><span>人工智能</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>軟件工程</dt><dd class=\"ap-fee\">HK$28,000</dd><dt>數據分析</dt><dd class=\"ap-fee\">HK$30,000</dd><dt>人工智能</dt><dd class=\"ap-fee\">HK$35,000</dd><dt>雲端工程</dt><dd class=\"ap-fee\">HK$50,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">人工智能工程、項目管理、數據架構</dd><dt>要準備</dt><dd class=\"ap-no\">項目作品，能現場寫代碼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有能打開的項目，比列一堆課程有用。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/information-communication-technology\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/information-communication-technology"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-ac",
+    "region": "",
+    "title": "會計審計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">會計、財務 <i>Accounting</i></span><span class=\"ap-v ok\">考牌加分</span></p><p class=\"ap-en\">Accounting and audit</p><div class=\"ap-tags\"><span>審計</span><span>管理會計</span><span>內部審計</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>審計</dt><dd class=\"ap-fee\">HK$23,000</dd><dt>管理會計</dt><dd class=\"ap-fee\">HK$38,000</dd><dt>內部審計</dt><dd class=\"ap-fee\">HK$38,500</dd><dt>財務主管</dt><dd class=\"ap-fee\">HK$70,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">財務轉型、風險與合規</dd><dt>要準備</dt><dd class=\"ap-no\">會計師考試進度</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>邊做邊考會計師，升職多半看牌。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/accounting\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/accounting"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-fi",
+    "region": "",
+    "title": "金融銀行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">金融、經濟 <i>Banking and finance</i></span><span class=\"ap-v tbd\">競爭大</span></p><p class=\"ap-en\">Banking and markets</p><div class=\"ap-tags\"><span>合規</span><span>風控</span><span>研究</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>合規分析</dt><dd class=\"ap-fee\">HK$31,000</dd><dt>財務顧問</dt><dd class=\"ap-fee\">HK$32,500</dd><dt>信貸風險</dt><dd class=\"ap-fee\">HK$37,000</dd><dt>股票研究</dt><dd class=\"ap-fee\">HK$44,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">私人銀行客戶經理、投資者關係</dd><dt>要準備</dt><dd class=\"ap-no\">實習經歷、行業牌照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>前台難進，合規和風控較實際。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/banking-financial-services\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/banking-financial-services"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-la",
+    "region": "",
+    "title": "法律合規",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法學 <i>Legal</i></span><span class=\"ap-v tbd\">看執業資格</span></p><p class=\"ap-en\">Legal and compliance</p><div class=\"ap-tags\"><span>律所</span><span>公司法務</span><span>合規</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>律師助理</dt><dd class=\"ap-fee\">HK$25,000</dd><dt>法律主任</dt><dd class=\"ap-fee\">HK$31,500</dd><dt>公司律師</dt><dd class=\"ap-fee\">HK$46,500</dd><dt>法律顧問</dt><dd class=\"ap-fee\">HK$63,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">風險與合規經理</dd><dt>要準備</dt><dd class=\"ap-no\">當地執業資格，或先走法務合規</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有香港執業資格，也能先做法務助理。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/legal\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/legal"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-ci",
+    "region": "",
+    "title": "土木建築",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">土木、結構、機電 <i>Construction</i></span><span class=\"ap-v ok\">需求多</span></p><p class=\"ap-en\">Civil and building services</p><div class=\"ap-tags\"><span>土木</span><span>結構</span><span>屋宇設備</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>土木工程</dt><dd class=\"ap-fee\">HK$31,000</dd><dt>電機工程</dt><dd class=\"ap-fee\">HK$34,000</dd><dt>結構工程</dt><dd class=\"ap-fee\">HK$38,000</dd><dt>屋宇設備</dt><dd class=\"ap-fee\">HK$38,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">數據中心設施管理、機電項目經理、計劃工程師</dd><dt>要準備</dt><dd class=\"ap-no\">工程師學會的培訓年資</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>問清公司有沒有認可的工程師培訓。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/engineering\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/engineering"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-me",
+    "region": "",
+    "title": "機械製造",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">機械、自動化 <i>Manufacturing</i></span><span class=\"ap-v ok\">兩地都要</span></p><p class=\"ap-en\">Mechanical and automation</p><div class=\"ap-tags\"><span>機械</span><span>自動化</span><span>機器人</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>機器人</dt><dd class=\"ap-fee\">HK$27,775</dd><dt>自動化</dt><dd class=\"ap-fee\">HK$31,000</dd><dt>機械工程</dt><dd class=\"ap-fee\">HK$32,000</dd><dt>製造工程</dt><dd class=\"ap-fee\">HK$32,500</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">自動化與機器人工程、供應鏈管理</dd><dt>要準備</dt><dd class=\"ap-no\">能到大灣區工廠駐點</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>願意兩地跑的，選擇多一截。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/engineering\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/engineering"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-he",
+    "region": "",
+    "title": "醫護藥劑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">護理、藥劑、治療 <i>Healthcare</i></span><span class=\"ap-v no\">先要註冊</span></p><p class=\"ap-en\">Registration needed</p><div class=\"ap-tags\"><span>護士</span><span>治療師</span><span>藥劑師</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>註冊護士</dt><dd class=\"ap-fee\">HK$26,000</dd><dt>職業治療</dt><dd class=\"ap-fee\">HK$37,500</dd><dt>物理治療</dt><dd class=\"ap-fee\">HK$38,000</dd><dt>註冊藥劑師</dt><dd class=\"ap-fee\">HK$42,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">持牌護士和治療師</dd><dt>要準備</dt><dd class=\"ap-no\">香港註冊或執業資格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒註冊不能上崗，先辦資格再找工作。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/healthcare-medical\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/healthcare-medical"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-ed",
+    "region": "",
+    "title": "教育教學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教育、語言 <i>Education</i></span><span class=\"ap-v tbd\">看教師註冊</span></p><p class=\"ap-en\">Teaching and admissions</p><div class=\"ap-tags\"><span>中小學</span><span>大專</span><span>招生</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>英文老師</dt><dd class=\"ap-fee\">HK$23,500</dd><dt>中文老師</dt><dd class=\"ap-fee\">HK$24,500</dd><dt>化學老師</dt><dd class=\"ap-fee\">HK$31,000</dd><dt>助理講師</dt><dd class=\"ap-fee\">HK$34,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">國際招生、對外合作、學校營運</dd><dt>要準備</dt><dd class=\"ap-no\">教師註冊和教育文憑</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不想教書的，招生和國際合作也在請人。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/education-training\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/education-training"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-mk",
+    "region": "",
+    "title": "市場營銷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">市場、商科 <i>Marketing</i></span><span class=\"ap-v tbd\">競爭大</span></p><p class=\"ap-en\">Marketing and brand</p><div class=\"ap-tags\"><span>品牌</span><span>傳訊</span><span>數碼營銷</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>品牌主任</dt><dd class=\"ap-fee\">HK$21,500</dd><dt>傳訊主任</dt><dd class=\"ap-fee\">HK$27,500</dd><dt>數碼營銷</dt><dd class=\"ap-fee\">HK$35,000</dd><dt>品牌經理</dt><dd class=\"ap-fee\">HK$41,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">電商、大客戶、客戶關係管理</dd><dt>要準備</dt><dd class=\"ap-no\">做過的帳號和數據</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿得出投放數據，比寫「熟悉社交媒體」強。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/marketing-communications\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/marketing-communications"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-ar",
+    "region": "",
+    "title": "傳媒藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新聞、影視、藝術 <i>Media and arts</i></span><span class=\"ap-v tbd\">起薪較低</span></p><p class=\"ap-en\">Media and content</p><div class=\"ap-tags\"><span>編輯</span><span>影像</span><span>社交媒體</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>記者</dt><dd class=\"ap-fee\">HK$19,000</dd><dt>編輯</dt><dd class=\"ap-fee\">HK$20,000</dd><dt>影片剪接</dt><dd class=\"ap-fee\">HK$20,500</dd><dt>社媒編輯</dt><dd class=\"ap-fee\">HK$21,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">品牌內容、短片製作</dd><dt>要準備</dt><dd class=\"ap-no\">作品連結</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同樣的本事投企業內容部，選擇比媒體多。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/advertising-arts-media\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/advertising-arts-media"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-lo",
+    "region": "",
+    "title": "物流採購",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">供應鏈、貿易 <i>Supply chain</i></span><span class=\"ap-v ok\">中資出海帶動</span></p><p class=\"ap-en\">Logistics and procurement</p><div class=\"ap-tags\"><span>物流</span><span>採購</span><span>供應鏈</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>物流專員</dt><dd class=\"ap-fee\">HK$17,500</dd><dt>副採購經理</dt><dd class=\"ap-fee\">HK$30,500</dd><dt>副生產經理</dt><dd class=\"ap-fee\">HK$32,500</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">供應鏈方案、報價投標、業務拓展</dd><dt>要準備</dt><dd class=\"ap-no\">英語、報關或採購經驗</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會普通話又能用英語談的，中資出海公司要。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/manufacturing-transport-logistics\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/manufacturing-transport-logistics"
+    }
+   },
+   {
+    "group": "dis",
+    "tab": "dis",
+    "id": "x-ho",
+    "region": "",
+    "title": "酒店旅遊",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">酒店、旅遊 <i>Hospitality</i></span><span class=\"ap-v no\">留意續簽</span></p><p class=\"ap-en\">Hotel and tourism</p><div class=\"ap-tags\"><span>前線</span><span>客房</span><span>營運</span></div><div class=\"ap-g\"><b>常見月薪</b><dl><dt>訂房專員</dt><dd class=\"ap-fee\">HK$18,500</dd><dt>禮賓</dt><dd class=\"ap-fee\">HK$20,500</dd><dt>客房主管</dt><dd class=\"ap-fee\">HK$24,000</dd></dl></div><div class=\"ap-g\"><b>看重什麼</b><dl><dt>搶手崗位</dt><dd class=\"ap-yes\">營運、海外拓展、培訓</dd><dt>要準備</dt><dd class=\"ap-no\">輪班、英語和粵語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>前線崗位未必算學位程度工作，續簽前先轉管理或營運。</p>",
+    "more": "<h4>說明</h4><p>月薪取自招聘平台列出的常見數字，不分年資，應屆多半較低，也會隨時更新。搶手崗位參考國際獵頭公司 2027 年香港薪酬調查；該調查沒有列的，為 OTC 整理。</p><ul><li><a href=\"https://hk.jobsdb.com/career-advice/browse/hospitality-tourism\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://hk.jobsdb.com/career-advice/browse/hospitality-tourism"
+    }
    },
    {
     "group": "hkd",
@@ -389,7 +586,8 @@
  },
  "spans": {
   "job": 3,
-  "hire": 6,
+  "hire": 4,
+  "dis": 3,
   "hkd": 4,
   "visa": 4,
   "ms": 4
