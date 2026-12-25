@@ -22,7 +22,7 @@ const card=p=>{
 
 module.exports = () => renderProgrammePage(a, {
   hero, card, searchPlaceholder: '搜尋院校、課程、截止日',
-  footer: '本頁精選部分課程，資料於 2026 年 12 月 2–22 日分項核對。院校卡列校級要求及學費例子，個別課程要求可能較高。往屆資料僅供參考。',
+  footer: '本頁精選部分課程，資料於 2026 年 12 月 2–25 日分項核對。院校卡列校級要求及學費例子，個別課程要求可能較高。往屆資料僅供參考。',
   sections: [
     ['申請概覽', 'overview', '申請安排', '修讀方式與申請輪次', [
       topic('study-mode', '全日制與兼讀制', '選校時把每週上課時間、修業年期和到校要求列在一起。需要學生簽證的申請人，還要向院校確認所選班別能否辦理入境手續。', 'cuhk-chinese', '中大中文課程'),
@@ -39,6 +39,7 @@ module.exports = () => renderProgrammePage(a, {
     ]],
     ['學科規劃', 'gba-cs', '計算機', '大灣區就業與港新碩士比較', a.programmes.filter(p => p.subject === 'gba-cs').map(p => p.id), 'section-gba-cs'],
     ['學科規劃', 'electronics', '電子資訊', '本科就業或讀港碩，先看目標職位的學歷要求。薪資與回本試算見中大電子工程「詳情」。', a.programmes.filter(p => p.subject === 'electronics').map(p => p.id), 'section-electronics'],
+    ['學科規劃', 'materials', '材料工程', '港三與城大、理大對口課程', a.programmes.filter(p => p.subject === 'materials').map(p => p.id), 'section-materials'],
     ['學科規劃', 'ai', '人工智能', '本科背景、學費與截止日', a.programmes.filter(p => p.subject === 'ai').map(p => p.id), 'section-ai'],
     ['學科規劃', 'law', '法律課程', '跨科與進階法律研習', [
       topic('law-conversion', '跨科讀法律', '非法學背景可比較各校法律博士（JD）的入學條件、修業年期和後續專業訓練。以執業為目標時，應另查專業資格要求。', 'hku-jd', '港大法律博士'),
