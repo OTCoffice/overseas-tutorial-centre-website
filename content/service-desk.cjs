@@ -127,6 +127,7 @@ const groups=[
       ["特殊選才","/zh/services/taiwan-special-admission/","台灣大學特殊選才：新住民子女、經濟弱勢資格，優先錄取規定，備審寫法與放棄期限。"],
       ["台灣商管","/zh/services/taiwan-business-gsat/","學測個人申請：輔大等 8 校 33 個商管系，去年級分與今年倍率。"],
       ["組織心理","/zh/services/uk-organisational-psychology/","倫敦國王學院組織精神與心理，和曼徹斯特、伯貝克等同類課程比較。"],
+      ["讀醫回港","/zh/services/medicine-return-hong-kong/","台灣、澳門醫科回港認不認，執業試條件，港大中大科大四年制。"],
       ["轉讀牙醫","/zh/services/medicine-to-dentistry/","義大利臨床轉牙醫：高年級名額，以及英德澳加執照承認。"],
       ["美國軍校","/zh/services/us-military-college/","色岱爾、北喬治亞大學：公費甄選、自費申請、英文、體能與費用。"],
       ["上紐昆杜","/zh/services/nyu-shanghai-duke-kunshan/","上海紐約、昆山杜克：按護照分三條申請路線與截止日。"],

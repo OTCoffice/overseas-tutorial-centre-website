@@ -1,0 +1,258 @@
+{
+ "slug": "medicine-return-hong-kong",
+ "path": "/zh/services/medicine-return-hong-kong/",
+ "name": "讀醫回港",
+ "en": "Studying Medicine and Practising in Hong Kong",
+ "titleZh": "讀醫回港執業｜台灣、澳門醫科學位香港認不認、學士後醫、港大中大科大四年制｜海外督導 OTC",
+ "summaryZh": "大學畢業或在職轉行讀醫，之後回香港執業：台灣、澳門醫科怎麼報，學位在不在香港認可名單，執業資格試的條件，以及港大、中大、科大四年制畢業生入學要求。",
+ "parent": "/zh/services/categories/study/",
+ "shareImageZh": "/assets/social/medicine-return-hong-kong-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "讀醫回港",
+ "directory": {
+  "title": "讀醫回港",
+  "subtitle": "先查學位回港認不認，再選去哪裡讀。",
+  "searchPlaceholder": "搜尋 澳門、學士後、港大",
+  "groupTitle": "讀醫回港",
+  "tipLabel": "先說清楚",
+  "tip": "名單和入學要求每年更新，以香港醫務委員會及各校最新公布為準。",
+  "tabs": [
+   {
+    "id": "hk",
+    "label": "回港執業"
+   },
+   {
+    "id": "tw",
+    "label": "台灣讀醫"
+   },
+   {
+    "id": "mo",
+    "label": "澳門讀醫"
+   },
+   {
+    "id": "home",
+    "label": "留港讀醫"
+   },
+   {
+    "id": "pick",
+    "label": "怎麼選"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "hk",
+    "id": "ways",
+    "title": "兩條路",
+    "region": "兩條路",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港註冊 <i>Registration in Hong Kong</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Special registration or licensing exam</p><div class=\"ap-tags\"><span>特別註冊</span><span>執業試</span><span>先查名單</span></div><div class=\"ap-g\"><b>怎麼回港</b><dl><dt>特別註冊</dt><dd>學位在認可名單上，到公營機構工作</dd><dt>執業試</dt><dd>考三部分，再完成評核期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看學校在不在名單，再決定去哪裡讀。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.legco.gov.hk/yr2026/chinese/brief/hhbcr1f326192pt60_20260617-c.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>持獲承認醫學資格的非本地培訓醫生，符合條件可循特別註冊到醫院管理局、衞生署、港大和中大工作；服務一定年期、取得獲承認專科資格並通過評核後，可獲正式註冊。未在香港以外地方實習的畢業生，可先參加執業資格試。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.legco.gov.hk/yr2026/chinese/brief/hhbcr1f326192pt60_20260617-c.pdf\" target=\"_blank\" rel=\"noopener\">立法會參考資料摘要（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "hk",
+    "id": "list",
+    "title": "認可名單",
+    "region": "認可名單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2026 年 6 月版 <i>Recognised qualifications</i></span><span class=\"ap-v no\">無台澳</span></p><p class=\"ap-en\">152 qualifications, updated yearly</p><div class=\"ap-tags\"><span>152 項</span><span>第七批</span><span>每年更新</span></div><div class=\"ap-g\"><b>名單有誰</b><dl><dt>有</dt><dd>英國、美國、中國內地、加拿大、澳洲、新加坡、新西蘭、南非、印度</dd><dt>沒有</dt><dd>台灣、澳門</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣、澳門醫學學位目前都不能走特別註冊。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mchk.org.hk/files/Full_List_(1st_to_7th_batch)_(Jun_2026)_chi.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>截至 2026 年 6 月 18 日，第 1 部共 152 項：美國 62、英國 34、中國內地 27、加拿大 14、澳洲 10，另有新加坡、新西蘭、南非、印度及新加坡與英國聯合頒授各 1。名單沒有台灣或澳門的院校。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.mchk.org.hk/files/Full_List_(1st_to_7th_batch)_(Jun_2026)_chi.pdf\" target=\"_blank\" rel=\"noopener\">醫務委員會：獲承認醫學資格名單</a></li></ul>"
+   },
+   {
+    "tab": "hk",
+    "id": "exam",
+    "title": "執業試",
+    "region": "執業試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業資格試 <i>Licensing Examination</i></span><span class=\"ap-v tbd\">要先批</span></p><p class=\"ap-en\">At least five years of medical training</p><div class=\"ap-tags\"><span>五年訓練</span><span>三部分</span><span>逐個審</span></div><div class=\"ap-g\"><b>誰能考</b><dl><dt>訓練</dt><dd>不少於 5 年全日制醫學訓練</dd><dt>學位</dt><dd>醫務委員會接納的醫學資格</dd><dt>考什麼</dt><dd>專業知識、醫學英語、臨床</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台澳學位回港，現時要靠這條路。讀之前先書面問醫委會收不收。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://leip.mchk.org.hk/mchkdocs/Guidance%20Notes%20to%20Candidates-Chinese%202025FS.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>參加者須圓滿完成不少於 5 年、屬醫務委員會批准類型的全日制醫學訓練，並持有委員會接納的醫學資格。另有替代條件：香港永久居民持獲承認醫學資格。考試分專業知識、醫學英語技能水平測驗、臨床考試三部分。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://leip.mchk.org.hk/mchkdocs/Guidance%20Notes%20to%20Candidates-Chinese%202025FS.pdf\" target=\"_blank\" rel=\"noopener\">醫務委員會執照組：考生指南（2025 年第一次考試）</a></li></ul>"
+   },
+   {
+    "tab": "hk",
+    "id": "intern",
+    "title": "評核期",
+    "region": "評核期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考完之後 <i>Period of assessment</i></span><span class=\"ap-v tbd\">一年</span></p><p class=\"ap-en\">Usually twelve months in hospital</p><div class=\"ap-tags\"><span>認可醫院</span><span>多為一年</span><span>再註冊</span></div><div class=\"ap-g\"><b>考完還要</b><dl><dt>評核期</dt><dd>在認可醫院工作，通常 12 個月</dd><dt>之後</dt><dd>符合條件才正式註冊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>算年期時，要把考試和這一年加進去。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.legco.gov.hk/yr18-19/chinese/panels/hs/papers/hs20190520cb2-1432-5-c.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>非本地培訓的醫科畢業生通過執業資格試，並在認可醫院或機構完成所訂評核期後，有資格註冊成為醫生。評核期通常為 12 個月。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.legco.gov.hk/yr18-19/chinese/panels/hs/papers/hs20190520cb2-1432-5-c.pdf\" target=\"_blank\" rel=\"noopener\">立法會秘書處：非本地培訓醫生註冊事宜（2019）</a></li></ul>"
+   },
+   {
+    "tab": "tw",
+    "id": "ug",
+    "title": "台灣醫學",
+    "region": "台灣醫學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學士班 <i>Six-year medicine in Taiwan</i></span><span class=\"ap-v tbd\">可以報</span></p><p class=\"ap-en\">From year one as a Hong Kong applicant</p><div class=\"ap-tags\"><span>由頭讀起</span><span>港澳生</span><span>11 月報名</span></div><div class=\"ap-g\"><b>怎麼報</b><dl><dt>途徑</dt><dd>海外聯招會個人申請，或各校單獨招生</dd><dt>報名</dt><dd>2026 年 11 月 1 日至 12 月 15 日，今屆已截止</dd><dt>補件</dt><dd>已報名者 2027 年 1 月 6 日前上傳資料</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>今屆個人申請已截止，可查仍開放的單招，或準備下一屆。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.unews.com.tw/News/Info/11768"
+    },
+    "more": "<h4>中文摘要</h4><p>2027 年秋季學士班的港澳生個人申請，報名期為 2026 年 11 月 1 日至 12 月 15 日，最多填 4 個志願；已報名者須於 2027 年 1 月 6 日下午 5 時前上傳審查資料。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.unews.com.tw/News/Info/11768\" target=\"_blank\" rel=\"noopener\">大學問：2027 港澳生個人申請</a></li></ul>"
+   },
+   {
+    "tab": "tw",
+    "id": "years",
+    "title": "居留年期",
+    "region": "居留年期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">港澳生身分 <i>Eight years outside Taiwan</i></span><span class=\"ap-v tbd\">先查證件</span></p><p class=\"ap-en\">Residence rule for medicine</p><div class=\"ap-tags\"><span>8 年</span><span>永久居民</span><span>護照</span></div><div class=\"ap-g\"><b>要先查</b><dl><dt>一般學系</dt><dd>連續居留境外 6 年以上</dd><dt>醫牙中醫</dt><dd>連續居留境外 8 年以上</dd><dt>每年</dt><dd>來台停留不超過 120 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>經常去台灣的，要先數入境日數。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://oga.site.nthu.edu.tw/var/file/524/1524/img/106159152.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>國立清華大學 116 學年度港澳生報名確認書要求申報連續居留境外年期，分為未滿 6 年、6 至 8 年及 8 年以上；每曆年來台停留不得逾 120 日。申請醫學、牙醫及中醫學系須滿 8 年。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://oga.site.nthu.edu.tw/var/file/524/1524/img/106159152.pdf\" target=\"_blank\" rel=\"noopener\">國立清華大學：港澳生報名資格確認書</a></li></ul>"
+   },
+   {
+    "tab": "tw",
+    "id": "post",
+    "title": "學士後醫",
+    "region": "學士後醫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">四年制 <i>Post-baccalaureate medicine</i></span><span class=\"ap-v tbd\">回港有風險</span></p><p class=\"ap-en\">Four years, for degree holders</p><div class=\"ap-tags\"><span>已有學士</span><span>四年</span><span>全英筆試</span></div><div class=\"ap-g\"><b>留意什麼</b><dl><dt>學歷</dt><dd>任何學士學位可報，各校另有規定</dd><dt>身分</dt><dd>港澳居民能否報，逐校問清</dd><dt>回港</dt><dd>只讀四年，執業試要求不少於五年訓練</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>年期短不等於回港快，先問醫委會認不認四年制。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_medicine/114ele_brief_J1.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>國立中山大學 114 學年度學士後醫學系：須為境內立案大學或教育部採認的國外大學畢業，取得學士以上學位；修業年限四年；報名期為 2025 年 2 月。各校筆試形式不同，以當年簡章為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://exam-acad.nsysu.edu.tw/exam_netlist/pdf_file/aca_medicine/114ele_brief_J1.pdf\" target=\"_blank\" rel=\"noopener\">國立中山大學：學士後醫學系招生簡章</a></li></ul>"
+   },
+   {
+    "tab": "mo",
+    "id": "must",
+    "title": "澳科大醫",
+    "region": "澳科大醫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳門科技大學 <i>Macau University of Science and Technology</i></span><span class=\"ap-v tbd\">看中學科目</span></p><p class=\"ap-en\">Bachelor of Medicine and Bachelor of Surgery</p><div class=\"ap-tags\"><span>六年制</span><span>英文授課</span><span>要讀過化學</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>年期</dt><dd>五年課程加一年實習</dd><dt>科目</dt><dd>高中須為理科，有化學，生物更佳</dd><dt>身體</dt><dd>色盲、色弱不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>澳門讀醫科主要看這所。中學沒讀化學，要先問能不能補。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.must.edu.mo/images/Admission/files/CHI_admission_regulations_MBBS.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>內外全科醫學學士修讀六年，包括五年常規課程及一年實習，以英文授課。入學規則列明申請人高中須為理科學生，具備一定化學水平及生物學基礎，並提交高中三年成績單。規則為 2021 年版，以當年招生簡章為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.must.edu.mo/images/Admission/files/CHI_admission_regulations_MBBS.pdf\" target=\"_blank\" rel=\"noopener\">澳門科技大學：內外全科醫學入學規則</a></li></ul>"
+   },
+   {
+    "tab": "mo",
+    "id": "back",
+    "title": "澳門回港",
+    "region": "澳門回港",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學位承認 <i>Returning from Macau</i></span><span class=\"ap-v no\">不在名單</span></p><p class=\"ap-en\">Exam route only, if accepted</p><div class=\"ap-tags\"><span>無特別註冊</span><span>要考試</span><span>先問</span></div><div class=\"ap-g\"><b>回到香港</b><dl><dt>名單</dt><dd>2026 年 6 月版沒有澳門院校</dd><dt>做法</dt><dd>向醫委會申請考執業試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>澳門的醫學學位，不等於在香港能直接行醫。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mchk.org.hk/files/Full_List_(1st_to_7th_batch)_(Jun_2026)_chi.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>2026 年 6 月 18 日版本的獲承認醫學資格名單沒有澳門院校；持名單以外學位者，須由醫務委員會決定是否接納其參加執業資格試。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.mchk.org.hk/files/Full_List_(1st_to_7th_batch)_(Jun_2026)_chi.pdf\" target=\"_blank\" rel=\"noopener\">醫務委員會：獲承認醫學資格名單</a></li></ul>"
+   },
+   {
+    "tab": "home",
+    "id": "hku",
+    "title": "港大四年",
+    "region": "港大四年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港大學 <i>The University of Hong Kong</i></span><span class=\"ap-v tbd\">要生物底</span></p><p class=\"ap-en\">MBBS (Graduate Entry)</p><div class=\"ap-tags\"><span>四年制</span><span>25 個名額</span><span>12 月 31 日</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd>學士二級甲等或以上</dd><dt>學科</dt><dd>生物科學、生物醫學等相關學科；非相關學科修過大量相關選修，個別考慮</dd><dt>理科</dt><dd>中學化學或生物，或大學 12 個歐洲學分</dd><dt>面試</dt><dd>2026 年 12 月 14 日或 2027 年 2 月 11 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀完就是本地學位，不用再考執業試。截止是 2026 年 12 月 31 日中午。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hkumed-ugadmissions.hku.hk/ug_programmes/mbbsge?lang=tc"
+    },
+    "more": "<h4>中文摘要</h4><p>港大四年制畢業生入學課程，2027 年入學首輪截止 2026 年 11 月 25 日，次輪截止 12 月 31 日中午。英國、美國、澳洲醫學入學試成績可選交，沒有亦不影響。須懂中文，面試時評核。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://hkumed-ugadmissions.hku.hk/ug_programmes/mbbsge?lang=tc\" target=\"_blank\" rel=\"noopener\">港大醫學院：畢業生入學課程</a></li></ul>"
+   },
+   {
+    "tab": "home",
+    "id": "cuhk",
+    "title": "中大四年",
+    "region": "中大四年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港中文大學 <i>The Chinese University of Hong Kong</i></span><span class=\"ap-v no\">成績極高</span></p><p class=\"ap-en\">Graduate Entry Track</p><div class=\"ap-tags\"><span>四年制</span><span>25 個名額</span><span>非聯招</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學科</dt><dd>與醫學相關的理科或健康科學學位</dd><dt>成績</dt><dd>平均要高 A，約班上首 10%</dd><dt>考試</dt><dd>按就讀地區提交醫學入學試成績</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>金融本科直接報，基本不符合學科要求。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.med.cuhk.edu.hk/study/prospective-students/undergraduate-study/programme-and-admission/mbchb-and-gps/admissions/non-jupas"
+    },
+    "more": "<h4>中文摘要</h4><p>持學位或應屆畢業生經非聯招申請，會自動按畢業生入學途徑考慮。須持與醫學相關的理科或健康科學學位，成績約為班上首 10%。2025 年起開辦，學額 25 個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.med.cuhk.edu.hk/study/prospective-students/undergraduate-study/programme-and-admission/mbchb-and-gps/admissions/non-jupas\" target=\"_blank\" rel=\"noopener\">中大醫學院：非聯招入學</a></li></ul>"
+   },
+   {
+    "tab": "home",
+    "id": "ust",
+    "title": "科大醫學",
+    "region": "科大醫學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港科技大學 <i>HKUST medical school</i></span><span class=\"ap-v tbd\">2028 開辦</span></p><p class=\"ap-en\">Second-degree MBBS</p><div class=\"ap-tags\"><span>四年制</span><span>50 人</span><span>明年報名</span></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>學科</dt><dd>健康科學、生物科學及相關學士學位</dd><dt>考試</dt><dd>兩年內的美國或英澳醫學入學試成績</dd><dt>時間</dt><dd>預計 2027 年中接受報名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想留港讀，可以用這一年半補生物和化學。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.stheadline.com/edu-news/3559024/"
+    },
+    "more": "<h4>中文摘要</h4><p>第三間醫學院首屆 50 名學生，預計 2028/29 學年入學。申請人須持健康科學、生物科學及相關領域的學士學位，優先考慮一級榮譽，並提交兩年內的醫學入學試成績。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.stheadline.com/edu-news/3559024/\" target=\"_blank\" rel=\"noopener\">星島：科大公布第二學位醫科招生要求</a></li></ul>"
+   },
+   {
+    "tab": "pick",
+    "id": "fin",
+    "title": "轉行讀醫",
+    "region": "轉行讀醫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">金融出身 <i>From finance to medicine</i></span><span class=\"ap-v tbd\">先補理科</span></p><p class=\"ap-en\">What a non-science graduate needs</p><div class=\"ap-tags\"><span>化學生物</span><span>入學試</span><span>年期</span></div><div class=\"ap-g\"><b>先補什麼</b><dl><dt>科目</dt><dd>化學、生物，大學程度學分最好</dd><dt>考試</dt><dd>目標學校要哪一種醫學入學試</dd><dt>經歷</dt><dd>診所或醫院義工，面試會問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>非理科出身，第一關是科目，第二關才是學校。</p>",
+    "more": "<h4>中文摘要</h4><p>按港大、中大、科大及澳門科技大學的入學要求整理：四校都要求理科科目或相關學位背景。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p>"
+   },
+   {
+    "tab": "pick",
+    "id": "sum",
+    "title": "年期算帳",
+    "region": "年期算帳",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">由今日計起 <i>Years before you can practise</i></span><span class=\"ap-v tbd\">八年起</span></p><p class=\"ap-en\">A rough timeline</p><div class=\"ap-tags\"><span>六年讀書</span><span>考試</span><span>一年評核</span></div><div class=\"ap-g\"><b>粗略估算</b><dl><dt>台灣學士班</dt><dd>約 6 年，加執業試和評核期 1 年以上</dd><dt>澳科大</dt><dd>約 6 年，加執業試和評核期 1 年以上</dd><dt>香港四年制</dt><dd>4 年，加駐院實習 1 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三十多歲轉行，時間和學費都要先算清楚。以上為估算。</p>",
+    "more": "<h4>中文摘要</h4><p>年期按各校公布的修業年限，加上執業資格試及評核期粗略相加，實際看考試次數和安排。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p>"
+   },
+   {
+    "tab": "pick",
+    "id": "ok",
+    "title": "名單院校",
+    "region": "名單院校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">在認可名單上 <i>Schools on the list</i></span><span class=\"ap-v ok\">可特別註冊</span></p><p class=\"ap-en\">Options that return more easily</p><div class=\"ap-tags\"><span>內地</span><span>新加坡</span><span>英澳四年</span></div><div class=\"ap-g\"><b>可以比較</b><dl><dt>中國內地</dt><dd>北大、復旦、上海交大、中山、浙大等 10 校</dd><dt>新加坡</dt><dd>新加坡國立大學、南洋理工</dd><dt>四年制</dt><dd>倫敦國王學院、墨爾本、悉尼等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一定要回港行醫，名單上的學校比台灣、澳門順。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mchk.org.hk/files/Full_List_(1st_to_7th_batch)_(Jun_2026)_chi.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>中國內地院校包括首都醫科、復旦、華中科技、北京、上海交通、四川、中山、清華、武漢、浙江。英國列有倫敦國王學院四年制畢業生入學課程；澳洲四年制有澳洲國立、莫納什、墨爾本、昆士蘭、悉尼、西澳等。每項只承認指定年制。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.mchk.org.hk/files/Full_List_(1st_to_7th_batch)_(Jun_2026)_chi.pdf\" target=\"_blank\" rel=\"noopener\">醫務委員會：獲承認醫學資格名單</a></li></ul>"
+   },
+   {
+    "tab": "svc",
+    "id": "check",
+    "title": "看背景",
+    "region": "看背景",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費初評 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Transcript and subject check</p><div class=\"ap-tags\"><span>成績單</span><span>中學科目</span><span>目標</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>科目</dt><dd>缺哪幾科，怎麼補</dd><dt>學校</dt><dd>哪幾所符合報名條件</dd><dt>回港</dt><dd>走名單還是考試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把中學科目和大學成績單發來就能先看。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "apply",
+    "title": "申請協助",
+    "region": "申請協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Application support</i></span><span class=\"ap-v tbd\">逐案評估</span></p><p class=\"ap-en\">Documents, statements and interviews</p><div class=\"ap-tags\"><span>選校</span><span>文書</span><span>面試</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>申請</dt><dd>選校、報名表、個人陳述</dd><dt>面試</dt><dd>醫科面試模擬</dd><dt>查詢</dt><dd>整理發給醫委會的查詢信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學位承認和註冊由香港醫務委員會決定，我們不作保證。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ]
+ }
+}
