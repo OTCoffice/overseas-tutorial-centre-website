@@ -1,0 +1,327 @@
+{
+ "slug": "rehabilitation-study",
+ "route": "/zh/services/rehabilitation-study/",
+ "path": "/zh/services/rehabilitation-study/",
+ "file": "zh/services/rehabilitation-study/index.html",
+ "checked": "2026-12-25",
+ "count": 14,
+ "name": "康復留學",
+ "eyebrow": "OTC · 醫學健康",
+ "sub": "能當治療師｜只拿學位｜轉理科",
+ "intro": "康復治療學能申海外碩士，但要先分清兩種：一種讀完能考治療師執照，一種只拿學位。看錯了要多花一兩年。",
+ "parent": "/zh/services/categories/study/",
+ "parentName": "留學申請",
+ "ask": "想諮詢康復治療學留學。\n本科學校、專業全名：\n均分：\n雅思或六級：\n想當治療師還是轉理科：\n預算：",
+ "titleZh": "康復治療學留學｜香港、英國、澳洲九個碩士：學費、雅思、能否註冊治療師｜海外督導 OTC",
+ "summaryZh": "康復治療學本科能不能申請海外碩士：執照型與學位型的分別，香港理工大學、布魯內爾、昆士蘭、阿德雷德等九個課程的學費、雅思、先修課與截止日。",
+ "shareImageZh": "/assets/social/rehabilitation-study-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "康復留學",
+ "directory": {
+  "title": "康復目錄",
+  "subtitle": "香港、英國、澳洲九個課程：學費、要求、截止日，標明能不能考執照。",
+  "searchPlaceholder": "學校、執照、雅思",
+  "tipLabel": "先說結論",
+  "tip": "康復治療學能申海外碩士。想在當地當治療師，讀兩年的執照型；只想提升學歷，讀一年的學位型。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "way",
+    "label": "怎麼選"
+   },
+   {
+    "id": "hk",
+    "label": "香港"
+   },
+   {
+    "id": "uk",
+    "label": "英國"
+   },
+   {
+    "id": "au",
+    "label": "澳洲"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "way",
+    "label": "怎麼選",
+    "desc": "執照型和學位型的分別",
+    "heroNote": "",
+    "anchor": "sec-way"
+   },
+   {
+    "id": "hk",
+    "label": "香港",
+    "desc": "理工大學三個課程",
+    "heroNote": "",
+    "anchor": "sec-hk"
+   },
+   {
+    "id": "uk",
+    "label": "英國",
+    "desc": "畢業能申請註冊的四所",
+    "heroNote": "",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "au",
+    "label": "澳洲",
+    "desc": "兩年制，雅思要求高",
+    "heroNote": "",
+    "anchor": "sec-au"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費初看、申請代辦",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "w-lic",
+    "region": "",
+    "title": "先分兩種",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第一步 <i>Licence or degree</i></span><span class=\"ap-v tbd\">先看清</span></p><p class=\"ap-en\">Two kinds of master’s</p><div class=\"ap-tags\"><span>能考執照</span><span>只拿學位</span><span>別報錯</span></div><div class=\"ap-g\"><b>差在哪</b><dl><dt>執照型</dt><dd class=\"ap-yes\">兩年，畢業能申請註冊治療師</dd><dt>學位型</dt><dd class=\"ap-no\">一年，讀深一點，不給註冊資格</dd><dt>怎麼認</dt><dd class=\"ap-tbd\">課程頁寫明能否註冊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想在當地當治療師，一定要讀執照型。</p>",
+    "more": "<h4>說明</h4><p>香港理工大學的深造物理治療碩士寫明，修畢不具備向物理治療師管理委員會註冊的資格。</p><ul><li><a href=\"https://www.polyu.edu.hk/rs/study/taught-postgraduate-studies/msc-programme-2026-or-after/msc-in-advanced-physiotherapy/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/rs/study/taught-postgraduate-studies/msc-programme-2026-or-after/msc-in-advanced-physiotherapy/"
+    }
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "w-sci",
+    "region": "",
+    "title": "算不算理科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">專業歸類 <i>Which degrees fit</i></span><span class=\"ap-v ok\">能申</span></p><p class=\"ap-en\">Health science applicants</p><div class=\"ap-tags\"><span>看學位名</span><span>看課程</span><span>看先修</span></div><div class=\"ap-g\"><b>怎麼判斷</b><dl><dt>健康科學類</dt><dd class=\"ap-yes\">直接對口</dd><dt>生物醫學類</dt><dd class=\"ap-tbd\">看解剖、生理、生化學分</dd><dt>純數理類</dt><dd class=\"ap-no\">缺數學物理，難</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不看它叫理科還是醫科，看你修過哪些課。</p>",
+    "more": "<h4>說明</h4><p>這是申請準備建議，各校以課程要求為準。中國學位證寫理學學士的，申請健康科學類碩士一般較順。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>"
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "w-pre",
+    "region": "",
+    "title": "兩門必備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先修課 <i>Prerequisites</i></span><span class=\"ap-v ok\">多半修過</span></p><p class=\"ap-en\">Anatomy and physiology</p><div class=\"ap-tags\"><span>人體解剖</span><span>人體生理</span><span>留好大綱</span></div><div class=\"ap-g\"><b>誰要求</b><dl><dt>理大執照型</dt><dd class=\"ap-yes\">解剖、生理各三學分</dd><dt>昆士蘭大學</dt><dd class=\"ap-yes\">解剖、生理各一門</dd><dt>阿德雷德大學</dt><dd class=\"ap-tbd\">另加統計或研究方法</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>康復治療學本科多半都修過，先把課程大綱翻成英文。</p>",
+    "more": "<h4>說明</h4><p>阿德雷德大學要求先修課在十年內完成。</p><ul><li><a href=\"https://adelaide.edu.au/study/degrees/2027/master-of-physiotherapy-graduate-entry/int/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://adelaide.edu.au/study/degrees/2027/master-of-physiotherapy-graduate-entry/int/"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "h-ar",
+    "region": "",
+    "title": "康復科學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-v no\">QS 2027 第 50</span></p><p class=\"ap-en\">MSc Advanced Rehabilitation Sciences</p><div class=\"ap-tags\"><span>學位型</span><span>31 學分</span><span>最對口</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 HK$238,700</dd><dt>學制</dt><dd class=\"ap-yes\">一年全日制</dd><dt>截止</dt><dd class=\"ap-no\">2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">康復相關學士，未列分數線</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6／托福 80</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>康復治療學直接對口，但不給註冊資格。</p>",
+    "more": "<h4>說明</h4><p>每學分 HK$7,700（第三方整理的 2027 年入學數字）乘以 31 學分估算。</p><ul><li><a href=\"https://www.polyu.edu.hk/rs/study/taught-postgraduate-studies/msc-programme-2026-or-after/msc-in-advanced-rehabilitation-sciences/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/rs/study/taught-postgraduate-studies/msc-programme-2026-or-after/msc-in-advanced-rehabilitation-sciences/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "h-ap",
+    "region": "",
+    "title": "深造物療",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-v no\">QS 2027 第 50</span></p><p class=\"ap-en\">MSc Advanced Physiotherapy</p><div class=\"ap-tags\"><span>學位型</span><span>31 學分</span><span>物療本科</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">HK$229,400</dd><dt>學制</dt><dd class=\"ap-yes\">一年全日制</dd><dt>截止</dt><dd class=\"ap-no\">2027-02-25</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">物理治療學士，最好有一年經驗</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6／托福 80</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>給已經是物理治療專業的人進修，不能靠它在港註冊。</p>",
+    "more": "<h4>說明</h4><p>每學分 HK$7,400，共 31 學分。官方頁寫明不具備在港註冊資格。</p><ul><li><a href=\"https://www.polyu.edu.hk/rs/study/taught-postgraduate-studies/msc-programme-2026-or-after/msc-in-advanced-physiotherapy/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/rs/study/taught-postgraduate-studies/msc-programme-2026-or-after/msc-in-advanced-physiotherapy/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "hk",
+    "tab": "hk",
+    "id": "h-mp",
+    "region": "",
+    "title": "物療碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">香港理工大學 <i>The Hong Kong Polytechnic University</i></span><span class=\"ap-v no\">QS 2027 第 50</span></p><p class=\"ap-en\">Master in Physiotherapy</p><div class=\"ap-tags\"><span>執照型</span><span>91 學分</span><span>一月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 HK$700,000</dd><dt>學制</dt><dd class=\"ap-yes\">兩年全日制</dd><dt>截止</dt><dd class=\"ap-no\">2027 年 1 月屆已截止</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">任何學士，修過解剖和生理</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 6／托福 80</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能申請在港註冊；會粵語、普通話和英語的優先。</p>",
+    "more": "<h4>說明</h4><p>學費為第三方整理。2027 年 1 月入學的主輪於 2026 年 8 月 17 日截止，下一屆看官網。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/20262/51067\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.polyu.edu.hk/study/pg/tpg/20262/51067"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "u-br",
+    "region": "",
+    "title": "布魯內爾",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">布魯內爾大學 <i>Brunel University London</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">MSc Physiotherapy (Pre-registration)</p><div class=\"ap-tags\"><span>兩年</span><span>倫敦</span><span>九月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£25,535（2027/28）</dd><dt>學制</dt><dd class=\"ap-yes\">兩年全日制</dd><dt>截止</dt><dd class=\"ap-no\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">英國 2:1 或同等</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>倫敦地區，畢業能申請英國註冊。</p>",
+    "more": "<h4>說明</h4><p>學費以官網列出的國際生 2027/28 數字為準，是否按年收取請向學校確認。</p><ul><li><a href=\"https://www.brunel.ac.uk/courses/postgraduate/Physiotherapy-Pre-registration-MSc\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.brunel.ac.uk/courses/postgraduate/Physiotherapy-Pre-registration-MSc"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "u-gc",
+    "region": "",
+    "title": "格拉斯哥",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">格拉斯哥卡利多尼亞大學 <i>Glasgow Caledonian University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">MSc Physiotherapy (Pre-registration)</p><div class=\"ap-tags\"><span>蘇格蘭</span><span>對口學科</span><span>要研究經驗</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以學校官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">以學校官網為準</dd><dt>截止</dt><dd class=\"ap-no\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">2:1，相關學科，修過解剖或生理</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 7（單項 6.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>康復治療學屬相關學科，比跨專業的人有優勢。</p>",
+    "more": "<h4>說明</h4><p>須有研究方法或研究過程的經驗。</p><ul><li><a href=\"https://www.gcu.ac.uk/study/courses/msc-physiotherapy-pre-registration-glasgow\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gcu.ac.uk/study/courses/msc-physiotherapy-pre-registration-glasgow"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "u-ho",
+    "region": "",
+    "title": "希望大學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">利物浦希望大學 <i>Liverpool Hope University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">MSc Physiotherapy (Pre-registration)</p><div class=\"ap-tags\"><span>兩年</span><span>收國際生</span><span>學費較低</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£18,375（2027/28）</dd><dt>學制</dt><dd class=\"ap-yes\">兩年全日制</dd><dt>截止</dt><dd class=\"ap-no\">九月入學，開放日待公布</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">以學校官網為準</dd><dt>語言</dt><dd class=\"ap-yes\">雅思 7（單項 6.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費比布魯內爾低，雅思要 7。</p>",
+    "more": "<h4>說明</h4><p>學費以官網列出的國際生 2027/28 數字為準，是否按年收取請向學校確認。</p><ul><li><a href=\"https://www.hope.ac.uk/postgraduate/postgraduatecourses/physiotherapymsc/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hope.ac.uk/postgraduate/postgraduatecourses/physiotherapymsc/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "u-li",
+    "region": "",
+    "title": "利物浦大學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">利物浦大學 <i>University of Liverpool</i></span><span class=\"ap-v no\">轉專業用</span></p><p class=\"ap-en\">MSc Physiotherapy (Pre-registration)</p><div class=\"ap-tags\"><span>24 個月</span><span>一月入學</span><span>物療本科不收</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以學校官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">24 個月</dd><dt>截止</dt><dd class=\"ap-no\">2027-01-15</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">2:1，生物、健康或運動學科</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本身是物理治療畢業的不收，專業名稱要先問清楚。</p>",
+    "more": "<h4>說明</h4><p>官網說明這是轉換課程，不收物理治療畢業生。</p><ul><li><a href=\"https://www.liverpool.ac.uk/courses/pdf/physiotherapy-pre-registration-msc/2027-01\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.liverpool.ac.uk/courses/pdf/physiotherapy-pre-registration-msc/2027-01"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-uq",
+    "region": "",
+    "title": "昆士蘭",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">昆士蘭大學 <i>The University of Queensland</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy Studies</p><div class=\"ap-tags\"><span>兩年</span><span>布里斯本</span><span>已獲認證</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以學校官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">兩年全日制</dd><dt>截止</dt><dd class=\"ap-no\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">學士，解剖和生理各一門</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2027 年 11 月底開課，現在準備 2028 年那屆來得及。</p>",
+    "more": "<h4>說明</h4><p>課程由澳洲物理治療委員會認證。</p><ul><li><a href=\"https://study.uq.edu.au/study-options/programs/master-physiotherapy-studies-5267?year=2027\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.uq.edu.au/study-options/programs/master-physiotherapy-studies-5267?year=2027"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ad",
+    "region": "",
+    "title": "阿德雷德",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿德雷德大學 <i>Adelaide University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy (Graduate Entry)</p><div class=\"ap-tags\"><span>兩年</span><span>二月入學</span><span>康復對口</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 A$54,900／年</dd><dt>學制</dt><dd class=\"ap-yes\">兩年全日制</dd><dt>截止</dt><dd class=\"ap-no\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">7 分制 5.0；先修課十年內</dd><dt>語言</dt><dd class=\"ap-yes\">雅思四個 7</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>認可學科裡就有康復治療，但雅思四項都要 7。</p>",
+    "more": "<h4>說明</h4><p>學費為 2026 年官網參考數字。</p><ul><li><a href=\"https://adelaide.edu.au/study/degrees/2027/master-of-physiotherapy-graduate-entry/int/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://adelaide.edu.au/study/degrees/2027/master-of-physiotherapy-graduate-entry/int/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-free",
+    "region": "",
+    "title": "免費初看",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看課程 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free first look</p><div class=\"ap-tags\"><span>看成績單</span><span>看學位名</span><span>定路線</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>走哪型</dt><dd class=\"ap-yes\">執照型還是學位型</dd><dt>缺什麼</dt><dd class=\"ap-yes\">差哪門先修、差多少雅思</dd><dt>選校</dt><dd class=\"ap-yes\">每個國家先列三所</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把成績單和專業全名發來，先判斷你能報哪一型。</p>",
+    "more": "<h4>說明</h4><p>錄取由學校決定，註冊由當地管理機構決定，不保證結果。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-app",
+    "region": "",
+    "title": "申請代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英澳免費 <i>Application</i></span><span class=\"ap-v ok\">英澳免費</span></p><p class=\"ap-en\">UK and Australia free</p><div class=\"ap-tags\"><span>填表</span><span>文書</span><span>跟進</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>英國、澳洲</dt><dd class=\"ap-yes\">上列院校免代辦費</dd><dt>香港</dt><dd class=\"ap-tbd\">評估後報價</dd><dt>另付</dt><dd class=\"ap-no\">學費、簽證、考試費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先備齊成績單和身份證明，再開始填表。</p>",
+    "more": "<h4>說明</h4><p>英國頂尖院校及部分院校另議，以評估結果為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   }
+  ]
+ },
+ "spans": {
+  "way": 4,
+  "hk": 4,
+  "uk": 3,
+  "au": 6,
+  "svc": 6
+ }
+}
