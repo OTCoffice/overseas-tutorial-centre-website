@@ -1,0 +1,197 @@
+{
+ "slug": "schengen-employed",
+ "path": "/zh/services/schengen-employed/",
+ "name": "在職申根",
+ "en": "Schengen Visa for Employees",
+ "titleZh": "上班族怎樣申請申根簽證｜大專學歷、月薪八千、深圳集體戶口：在職證明、流水與遞簽｜海外督導 OTC",
+ "summaryZh": "大專學歷、月薪八千、深圳集體戶口，一樣能申請申根旅遊簽。逐項說明在職證明、營業執照、三個月流水、戶口本、選國和遞件時間。",
+ "parent": "/zh/services/categories/visa/",
+ "shareImageZh": "/assets/social/schengen-employed-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "在職申根",
+ "directory": {
+  "title": "在職申根",
+  "subtitle": "有工作的人，把工作、流水和行程對上就行。",
+  "searchPlaceholder": "搜尋 在職證明、流水、戶口",
+  "groupTitle": "在職申根",
+  "tipLabel": "先說清楚",
+  "tip": "清單以義大利使館 2026 年 6 月版為例，各國各領區略有不同，遞件前以當地簽證中心最新清單為準。",
+  "tabs": [
+   {
+    "id": "can",
+    "label": "能不能申"
+   },
+   {
+    "id": "docs",
+    "label": "在職材料"
+   },
+   {
+    "id": "apply",
+    "label": "遞簽安排"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "can",
+    "id": "edu",
+    "title": "學歷不看",
+    "region": "學歷不看",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大專學歷 <i>Education</i></span><span class=\"ap-v ok\">不影響</span></p><p class=\"ap-en\">No degree requirement</p><div class=\"ap-tags\"><span>大專</span><span>高中</span><span>本科</span></div><div class=\"ap-g\"><b>清單怎麼寫</b><dl><dt>學歷</dt><dd><span class=\"ap-yes\">沒有這一項</span></dd><dt>看甚麼</dt><dd>工作、流水、行程、回國</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證官看的是你有沒有穩定工作和回來的理由，不是哪間學校畢業。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>義大利使館 2026 年 6 月的旅遊清單列出護照、申請表、照片、行程、機酒、保險、在職證明、營業執照、三個月銀行對帳單、戶口本等，沒有要求學歷證明。德國的旅遊須知同樣沒有學歷要求。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "can",
+    "id": "salary",
+    "title": "月薪多少",
+    "region": "月薪多少",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">月薪八千 <i>Income</i></span><span class=\"ap-v ok\">夠用</span></p><p class=\"ap-en\">No published minimum</p><div class=\"ap-tags\"><span>固定收入</span><span>工資流水</span><span>餘額</span></div><div class=\"ap-g\"><b>官方說法</b><dl><dt>最低月薪</dt><dd>沒有公布</dd><dt>看流水</dt><dd>固定收入、付得起行程</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>月薪八千走七到十天說得過去；行程別排太長太貴。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://china.diplo.de/blob/1338380/92f58698174d7076ee2fcea294c972a6/pdf-merkblatt-schengenvisum-tourismus-data.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>德國旅遊須知要求近三個月的工資帳戶或常用帳戶對帳單，要看得出有固定收入負擔日常生活，並有充足資金支付行程；沒有寫最低收入金額。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://china.diplo.de/blob/1338380/92f58698174d7076ee2fcea294c972a6/pdf-merkblatt-schengenvisum-tourismus-data.pdf\" target=\"_blank\" rel=\"noopener\">德國駐華使館：旅遊申根須知（2022 年版，費用已調整）</a></li></ul>"
+   },
+   {
+    "tab": "can",
+    "id": "hukou",
+    "title": "集體戶口",
+    "region": "集體戶口",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">深圳集體戶 <i>Collective hukou</i></span><span class=\"ap-v ok\">能申請</span></p><p class=\"ap-en\">Company or talent-centre hukou</p><div class=\"ap-tags\"><span>首頁</span><span>本人頁</span><span>身份證</span></div><div class=\"ap-g\"><b>要備</b><dl><dt>本人頁</dt><dd>自己那頁複印件</dd><dt>首頁</dt><dd>向單位或人才中心借印</dd></dl></div><div class=\"ap-g\"><b>先問</b><dl><dt>清單寫法</dt><dd>戶口本所有頁；集體戶交哪幾頁先問簽證中心</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>集體戶不是問題，早點去借首頁，別等到遞簽前一天。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單要求中國公民提交戶口本全部頁的複印件，無需翻譯；居住證明可用戶口本加身份證，或居住證。清單沒有另寫集體戶的做法，首頁加本人頁是常見做法，以簽證中心答覆為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "letter",
+    "title": "在職證明",
+    "region": "在職證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">僱主出具 <i>Employer letter</i></span><span class=\"ap-v ok\">最重要</span></p><p class=\"ap-en\">Letterhead, stamp and signature</p><div class=\"ap-tags\"><span>公司抬頭</span><span>公章</span><span>簽名</span></div><div class=\"ap-g\"><b>要寫明</b><dl><dt>本人</dt><dd>姓名、職位、月薪、入職年限</dd><dt>請假</dt><dd>已准假，回來保留職位</dd><dt>費用</dt><dd>誰付旅費</dd><dt>公司</dt><dd>地址、電話、簽字人姓名職務</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>月薪要跟工資流水對得上，對不上最容易出事。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>在職證明須為原件，用公司信頭紙，蓋章、簽字並註明日期；寫明公司地址電話、簽字人姓名職務、申請人姓名、職位、月薪和工作年限、准假、回國後保留職位，以及由誰承擔費用。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "licence",
+    "title": "營業執照",
+    "region": "營業執照",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公司執照 <i>Business licence</i></span><span class=\"ap-v ok\">要交</span></p><p class=\"ap-en\">Stamped copy</p><div class=\"ap-tags\"><span>複印件</span><span>蓋公章</span></div><div class=\"ap-g\"><b>怎麼交</b><dl><dt>一般公司</dt><dd>執照複印件蓋公章</dd><dt>學校機關</dt><dd>沒有執照可以不交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跟人事一次要齊：在職證明和蓋章執照一起拿。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>僱主營業執照複印件須加蓋公章。沒有營業執照的機構（如大學或政府資助機構）無需提供。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "bank",
+    "title": "銀行流水",
+    "region": "銀行流水",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">近三個月 <i>Bank statements</i></span><span class=\"ap-v ok\">三個月</span></p><p class=\"ap-en\">Salary account is best</p><div class=\"ap-tags\"><span>工資卡</span><span>銀行蓋章</span><span>別突然存</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>時間</dt><dd>最近三個月</dd><dt>帳戶</dt><dd>工資卡最好</dd><dt>不收</dt><dd>定期存款</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每月有工資進帳，比臨時存一大筆更有說服力。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>銀行對帳單須為最近三個月，不接受定期存款帳戶；如附信用卡對帳單，要顯示信用額度並附卡片複印件。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "basic",
+    "title": "基本材料",
+    "region": "基本材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">護照照片 <i>Core documents</i></span><span class=\"ap-v ok\">要備齊</span></p><p class=\"ap-en\">Passport, form, photo, insurance</p><div class=\"ap-tags\"><span>護照</span><span>申請表</span><span>保險</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>護照</dt><dd>離境後還有三個月、兩張空白頁</dd><dt>照片</dt><dd>六個月內白底彩照</dd><dt>保險</dt><dd>保額三萬歐元以上、全程有效</dd><dt>行程</dt><dd>每天在哪個城市</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>申請表上的職業、公司電話要跟在職證明一字不差。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>護照須在離開申根區後仍有至少三個月效期、簽發不超過十年、至少兩張空白簽證頁；照片六個月內拍攝、白底；另附行程單，寫明在義大利及其他申根國的城市和日期。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "apply",
+    "id": "area",
+    "title": "在哪裡遞",
+    "region": "在哪裡遞",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">廣州領區 <i>Where to apply</i></span><span class=\"ap-v ok\">深圳可遞</span></p><p class=\"ap-en\">Shenzhen has visa centres</p><div class=\"ap-tags\"><span>深圳</span><span>廣州</span><span>按居住地</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>歸屬</dt><dd>廣東屬廣州領區</dd><dt>深圳</dt><dd>義大利在深圳有簽證中心</dd><dt>憑證</dt><dd>深圳戶口加身份證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>深圳戶口直接按廣州領區走，不用回老家遞。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visa.vfsglobal.com/one-pager/italy/china/guangzhou/chinese"
+    },
+    "more": "<h4>中文摘要</h4><p>義大利簽證中心廣州領區頁面列有廣州、深圳、長沙、福州等申請中心；旅遊短簽費 90 歐元，2026 年 4 月起收人民幣 732 元，服務費另計。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://visa.vfsglobal.com/one-pager/italy/china/guangzhou/chinese\" target=\"_blank\" rel=\"noopener\">義大利簽證中心：廣州領區</a></li></ul>"
+   },
+   {
+    "tab": "apply",
+    "id": "country",
+    "title": "選哪一國",
+    "region": "選哪一國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按行程 <i>Which country</i></span><span class=\"ap-v tbd\">住最久那國</span></p><p class=\"ap-en\">Main destination</p><div class=\"ap-tags\"><span>停留最久</span><span>首個入境</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>多國</dt><dd>向停留最久的國家申請</dd><dt>一樣久</dt><dd>向第一個入境國申請</dd></dl></div><div class=\"ap-g\"><b>2025 在華拒簽率</b><dl><dt>義大利</dt><dd>約 3.1%</dd><dt>西班牙</dt><dd>約 3.2%</dd><dt>德國</dt><dd>約 3.7%</dd><dt>法國</dt><dd>約 5.2%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>幾個熱門國家差不了多少，不用為了好過去編行程。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://getvisaodds.com/easiest-schengen-country/china"
+    },
+    "more": "<h4>中文摘要</h4><p>2025 年在中國遞交的申根短簽，整體拒簽率約 4%。數字由第三方網站按歐盟委員會公布的統計整理，包含所有在中國遞件的人，不代表個人結果。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://getvisaodds.com/easiest-schengen-country/china\" target=\"_blank\" rel=\"noopener\">第三方整理：2025 年在華申根拒簽率</a></li></ul>"
+   },
+   {
+    "tab": "apply",
+    "id": "time",
+    "title": "何時遞件",
+    "region": "何時遞件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">十五天起 <i>Timing</i></span><span class=\"ap-v ok\">早點約</span></p><p class=\"ap-en\">15 days to 6 months before</p><div class=\"ap-tags\"><span>先約號</span><span>一個月前</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>最早</dt><dd>出發前六個月</dd><dt>最晚</dt><dd>出發前十五天</dd><dt>審理</dt><dd>一般十五天，最長四十五天</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>簽證費</dt><dd>90 歐元，服務費另計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>旺季約號難，想五一走，年後就要開始約。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
+    },
+    "more": "<h4>中文摘要</h4><p>申請須在出發前六個月之內、最晚十五天前遞交；一般審理十五天，需要補件或詳細審查時可延長到四十五天。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en\" target=\"_blank\" rel=\"noopener\">歐盟委員會：申請申根簽證</a></li></ul>"
+   },
+   {
+    "tab": "apply",
+    "id": "plan",
+    "title": "行程機酒",
+    "region": "行程機酒",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先訂可退 <i>Itinerary</i></span><span class=\"ap-v ok\">別先買死</span></p><p class=\"ap-en\">Refundable bookings</p><div class=\"ap-tags\"><span>可取消</span><span>七到十天</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>機票</dt><dd>用可退的預訂單</dd><dt>酒店</dt><dd>每晚都要有，名字要對</dd><dt>路線</dt><dd>兩三個城市就夠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>準假日期要蓋住整個行程，前後各留一天更穩。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "免費初評",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看材料 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Document check</p><div class=\"ap-tags\"><span>在職證明</span><span>流水</span><span>行程</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>風險</dt><dd>哪一項最弱</dd><dt>時機</dt><dd>現在遞還是再等等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>說一下入職多久、餘額多少、想去幾天就能看。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "材料協助",
+    "region": "材料協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">填表翻譯 <i>Preparation support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Letter, itinerary and forms</p><div class=\"ap-tags\"><span>證明範本</span><span>行程表</span><span>填表</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文件</dt><dd>在職證明範本、行程、申請表</dd><dt>提醒</dt><dd>預約和錄指紋</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不做假材料，不保證出簽；出不出由領事館決定。</p>"
+   }
+  ]
+ }
+}

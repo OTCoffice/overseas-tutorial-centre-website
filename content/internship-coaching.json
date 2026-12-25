@@ -3695,6 +3695,74 @@
         "label": "查看專頁",
         "href": "/zh/services/italy-visa/"
       }
+    },
+    {
+      "id": "uk-agency-fee",
+      "title": "中介收費",
+      "group": "留英須知",
+      "tab": "留英須知",
+      "region": "英國",
+      "chips": [
+        "介紹費違法",
+        "改履歷可收"
+      ],
+      "desc": "<p class=\"job-original\">招聘中介收費規則 Recruitment agency fees</p><dl class=\"detail-facts\"><dt>介紹工作</dt><dd><strong>英國招聘中介不能向求職者收介紹費</strong></dd><dt>可以收</dt><dd>改履歷、培訓等另外服務，要先給書面收費和取消條款</dd><dt>不能綁</dt><dd>不能說買了課才幫你找工作</dd><dt>反悔</dt><dd>培訓類服務提前 5 個工作日書面通知可取消</dd></dl>",
+      "more": "<h4>招聘中介收費規則 Recruitment agency fees</h4><p>英國政府說明：招聘中介不得因為替你找工作或嘗試找工作而收費；履歷撰寫、培訓、交通等可以收費，但須先書面列明。演藝和模特行業另有規則。</p><p>來源：英國政府「中介工人權利：收費」。</p><p>核對日期 2026-12-25；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.gov.uk/agency-workers-your-rights/fees"
+      }
+    },
+    {
+      "id": "uk-student-work",
+      "title": "畢業空檔",
+      "group": "留英須知",
+      "tab": "留英須知",
+      "region": "學生簽證",
+      "chips": [
+        "課程結束後",
+        "可做全職"
+      ],
+      "desc": "<p class=\"job-original\">學生簽證完課後工作 Working after your course</p><dl class=\"detail-facts\"><dt>何時</dt><dd>課程正式結束後，到學生簽證到期前</dd><dt>可以做</dt><dd>全職臨時工、定期合約</dd><dt>不能做</dt><dd><strong>沒有結束日期的長期全職職位</strong></dd><dt>擔保</dt><dd>這段時間不用僱主擔保</dd></dl>",
+      "more": "<h4>學生簽證完課後工作 Working after your course</h4><p>合約最好寫明結束日期，並且不晚於學生簽證到期日。上課期間仍受每週工時限制。遞交畢業生簽證後，符合條件的人可以開始長期職位。</p><p>來源：英國國際學生事務委員會「完課後工作」；聖瑪麗大學簽證說明。</p><p>核對日期 2026-12-25；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.ukcisa.org.uk/information--advice/working/working-after-studies"
+      }
+    },
+    {
+      "id": "uk-graduate-visa",
+      "title": "畢業簽證",
+      "group": "留英須知",
+      "tab": "留英須知",
+      "region": "英國",
+      "chips": [
+        "不用擔保",
+        "十八個月"
+      ],
+      "desc": "<p class=\"job-original\">畢業生簽證 Graduate visa</p><dl class=\"detail-facts\"><dt>2027 年起</dt><dd><strong>本科、碩士為 18 個月</strong></dd><dt>2026 年底前</dt><dd>遞件為 2 年</dd><dt>博士</dt><dd>3 年</dd><dt>能做</dt><dd>大部分工作、自僱、找工作</dd><dt>遞件</dt><dd>人在英國，學生簽證到期前</dd></dl>",
+      "more": "<h4>畢業生簽證 Graduate visa</h4><p>2027 年 1 月 1 日起遞交的申請，本科和碩士畢業生簽證期限改為 18 個月；博士維持 3 年。要等學校向內政部報告你已完成課程才能遞。</p><p>來源：英國政府「畢業生簽證」。</p><p>核對日期 2026-12-25；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.gov.uk/graduate-visa"
+      }
+    },
+    {
+      "id": "uk-intern-pay",
+      "title": "實習工資",
+      "group": "留英須知",
+      "tab": "留英須知",
+      "region": "英國",
+      "chips": [
+        "多數要付薪",
+        "有例外"
+      ],
+      "desc": "<p class=\"job-original\">實習生權利 Employment rights for interns</p><dl class=\"detail-facts\"><dt>算工人</dt><dd>有最低工資，簽了放棄協議也沒用</dd><dt>例外一</dt><dd>英國課程內、不滿一年的學生實習</dd><dt>例外二</dt><dd>慈善機構志願者</dd><dt>例外三</dt><dd>只旁觀、不做事</dd></dl>",
+      "more": "<h4>實習生權利 Employment rights for interns</h4><p>判斷的關鍵是實習生是否屬於「工人」；僱主承諾日後給工作，也可能使實習生算作工人。</p><p>來源：英國政府「實習生的就業權利」。</p><p>核對日期 2026-12-25；以官方最新公布為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.gov.uk/employment-rights-for-interns"
+      }
     }
   ],
   "stages": [
@@ -3814,6 +3882,6 @@
   ],
   "directoryTitle": "120 項具名實習職缺",
   "directorySummary": "2026 年 12 月 15 日整理，涵蓋 24 個國家。搜尋公司、城市或技能；每張卡對應一個獨立職缺編號。另收錄合作渠道內推職缺，可免費幫看履歷是否匹配。台灣學生可申請的政府與大學實習計畫另列 6 項。",
-  "directoryFooter": "此為已核對的精選名單，並非全球全部職缺。同一僱主不同職務／城市分列；招聘網站、模擬練習、台灣計畫與 UKVI 計劃沒有計入 120 項。職缺可能隨時關閉，請由官方入口確認。",
+  "directoryFooter": "此為已核對的精選名單，並非全球全部職缺。同一僱主不同職務／城市分列；招聘網站、模擬練習、台灣計畫、留英須知與 UKVI 計劃沒有計入 120 項。職缺可能隨時關閉，請由官方入口確認。",
   "introTitle": "先選可申請的職缺"
 }
