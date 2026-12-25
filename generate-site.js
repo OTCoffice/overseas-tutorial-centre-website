@@ -173,6 +173,7 @@ require('./scripts/render-uk-cancer-masters.cjs');
 require('./scripts/render-business-phd.cjs');
 require('./scripts/render-psychology-bachelor.cjs');
 require('./scripts/render-ecology-masters.cjs');
+require('./scripts/render-materials.cjs');
 require('./scripts/render-agriculture-masters.cjs');
 require('./scripts/render-architecture.cjs');
 require('./scripts/render-game-design.cjs');

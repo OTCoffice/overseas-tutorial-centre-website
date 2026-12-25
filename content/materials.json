@@ -1,0 +1,2103 @@
+{
+ "route": "/zh/subject-planning/materials/",
+ "path": "/zh/subject-planning/materials/",
+ "file": "zh/subject-planning/materials/index.html",
+ "slug": "materials",
+ "checked": "2026-12-25",
+ "count": 43,
+ "titleZh": "材料留學｜香港、新加坡、日本、英國等 43 個材料碩士：學費、雅思、截止日｜海外督導 OTC",
+ "summaryZh": "材料科學與工程碩士 43 個課程中文卡片：香港、新加坡、日本、英國、德國、荷蘭、瑞典、澳洲、美國、加拿大，列學費、成績、雅思及截止日。",
+ "shareImageZh": "/assets/social/materials-share-20261225.png",
+ "socialImageVersion": "v=20261225-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "材料留學",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "十個國家和地區 43 個材料碩士。右上角為 QS 2027 世界大學綜合排名；英國多數院校、澳洲免代辦費，其他評估報價。",
+  "searchPlaceholder": "學校、城市、方向",
+  "tipLabel": "先說結論",
+  "tip": "想一年讀完看港新和英國，想省學費看日本、德國。瑞典 1 月 15 日就截止，要趕快。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "route",
+    "label": "路線對照"
+   },
+   {
+    "id": "hk",
+    "label": "香港院校"
+   },
+   {
+    "id": "sg",
+    "label": "新加坡"
+   },
+   {
+    "id": "jp",
+    "label": "日本院校"
+   },
+   {
+    "id": "uk",
+    "label": "英國院校"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲院校"
+   },
+   {
+    "id": "au",
+    "label": "澳洲院校"
+   },
+   {
+    "id": "na",
+    "label": "北美院校"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點"
+   }
+  ],
+  "groups": [
+   {
+    "id": "route",
+    "label": "路線對照",
+    "desc": "學費、英文、適合誰",
+    "heroNote": "",
+    "anchor": "sec-route"
+   },
+   {
+    "id": "hk",
+    "label": "香港",
+    "desc": "五所大學六個課程，2027/28 入學",
+    "heroNote": "",
+    "anchor": "sec-hk"
+   },
+   {
+    "id": "sg",
+    "label": "新加坡",
+    "desc": "國大、南大，一年制",
+    "heroNote": "",
+    "anchor": "sec-sg"
+   },
+   {
+    "id": "jp",
+    "label": "日本",
+    "desc": "兩年研究型，英語、日語項目都有",
+    "heroNote": "",
+    "anchor": "sec-jp"
+   },
+   {
+    "id": "uk",
+    "label": "英國",
+    "desc": "一年制，多所二級乙等可報",
+    "heroNote": "",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "de",
+    "label": "德國",
+    "desc": "英語授課，多數免學費",
+    "heroNote": "",
+    "anchor": "sec-de"
+   },
+   {
+    "id": "nl",
+    "label": "荷蘭瑞典",
+    "desc": "英語授課，兩年制",
+    "heroNote": "",
+    "anchor": "sec-nl"
+   },
+   {
+    "id": "au",
+    "label": "澳洲",
+    "desc": "免代辦費，一年兩次入學",
+    "heroNote": "",
+    "anchor": "sec-au"
+   },
+   {
+    "id": "us",
+    "label": "美國",
+    "desc": "一年起，多在一、二月截止",
+    "heroNote": "",
+    "anchor": "sec-us"
+   },
+   {
+    "id": "ca",
+    "label": "加拿大",
+    "desc": "授課型、研究型",
+    "heroNote": "",
+    "anchor": "sec-ca"
+   },
+   {
+    "id": "prep",
+    "label": "申請要點",
+    "desc": "時間、背景、方向、英國審查",
+    "heroNote": "",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "收費、免費評估、相關專頁",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-hk",
+    "region": "怎麼選",
+    "title": "香港",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一年讀完 <i>Hong Kong</i></span><span class=\"ap-v ok\">離家最近</span></p><p class=\"ap-en\">One-year taught MSc</p><div class=\"ap-tags\"><span>多為一年</span><span>英語授課</span><span>分輪滾動</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 HK$22–32 萬</dd><dt>英文</dt><dd class=\"ap-yes\">雅思 6.0–6.5</dd><dt>背景</dt><dd class=\"ap-yes\">材料、化工、物理、化學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>材料本科首選科大，中大理工科都收，城大拿來一起報。</p>",
+    "more": "<h4>說明</h4><p>學費範圍取自本頁香港六張課程卡。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-sg",
+    "region": "怎麼選",
+    "title": "新加坡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一年讀完 <i>Singapore</i></span><span class=\"ap-v ok\">亞洲頂尖</span></p><p class=\"ap-en\">NUS and NTU</p><div class=\"ap-tags\"><span>一年</span><span>雅思 6.0</span><span>不要 GRE</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 S$5.2–6.1 萬</dd><dt>英文</dt><dd class=\"ap-yes\">雅思 6.0；托福 85 起</dd><dt>選校</dt><dd class=\"ap-tbd\">集中在國大、南大</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文門檻不高，但申請的人多，成績單才是關鍵。</p>",
+    "more": "<h4>說明</h4><p>學費及語言取自國大、南大課程頁。不要 GRE 指南大材料授課碩士。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-jp",
+    "region": "怎麼選",
+    "title": "日本",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩年研究型 <i>Japan</i></span><span class=\"ap-v ok\">學費實惠</span></p><p class=\"ap-en\">Two-year, lab based</p><div class=\"ap-tags\"><span>讀兩年</span><span>進實驗室</span><span>可選英語</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 ¥54–90 萬／年</dd><dt>英文</dt><dd class=\"ap-yes\">英語項目不用日語</dd><dt>導師</dt><dd class=\"ap-tbd\">報名前先找好教授</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做研究、以後讀博，日本很划算；要早一年開始找教授。</p>",
+    "more": "<h4>說明</h4><p>日本修士以研究為主，跟港新的授課型碩士不一樣。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-uk",
+    "region": "怎麼選",
+    "title": "英國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一年讀完 <i>United Kingdom</i></span><span class=\"ap-v ok\">選擇最多</span></p><p class=\"ap-en\">One-year MSc</p><div class=\"ap-tags\"><span>一年</span><span>二等可報</span><span>要 ATAS</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 £2.2–4.7 萬</dd><dt>成績</dt><dd class=\"ap-yes\">多所二級乙等（2:2）可報</dd><dt>ATAS</dt><dd class=\"ap-no\">材料專業要先辦安全審查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>均分不高的，利茲、伯明翰、曼徹斯特都有機會。</p>",
+    "more": "<h4>說明</h4><p>ATAS 是英國學術技術審批，中國籍學生讀材料專業一般須先取得證書才能辦簽證。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-de",
+    "region": "怎麼選",
+    "title": "德國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩年 <i>Germany</i></span><span class=\"ap-v tbd\">免學費</span></p><p class=\"ap-en\">Mostly tuition-free</p><div class=\"ap-tags\"><span>英語授課</span><span>兩年</span><span>逐門看學分</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>學費</dt><dd class=\"ap-yes\">多所公立免學費</dd><dt>英文</dt><dd class=\"ap-yes\">英語授課，B2 起</dd><dt>找工作</dt><dd class=\"ap-tbd\">想留下要學德語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>預算少又讀得下兩年，先看達姆施塔特和埃爾朗根。</p>",
+    "more": "<h4>說明</h4><p>慕尼黑工大對非歐盟學生收學費，跟其他公立大學不同。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-nl",
+    "region": "怎麼選",
+    "title": "荷蘭瑞典",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">兩年 <i>Netherlands, Sweden</i></span><span class=\"ap-v tbd\">一月截止</span></p><p class=\"ap-en\">Two-year MSc</p><div class=\"ap-tags\"><span>英語授課</span><span>兩年</span><span>瑞典早截止</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>瑞典學費</dt><dd class=\"ap-fee\">全程約 33–38 萬克朗</dd><dt>瑞典截止</dt><dd class=\"ap-no\">2027 年 1 月 15 日</dd><dt>代爾夫特</dt><dd class=\"ap-tbd\">2027 年 4 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>瑞典一年只收一次，錯過一月就要等明年。</p>",
+    "more": "<h4>說明</h4><p>瑞典各校統一在一月中截止。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-au",
+    "region": "怎麼選",
+    "title": "澳洲",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一到三年 <i>Australia</i></span><span class=\"ap-v ok\">免代辦費</span></p><p class=\"ap-en\">Professional route</p><div class=\"ap-tags\"><span>一年兩次</span><span>雅思 6.5</span><span>工程認證</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 A$5.4–6.1 萬／年</dd><dt>成績</dt><dd class=\"ap-yes\">莫納什要均分 65%</dd><dt>入學</dt><dd class=\"ap-yes\">二月、七月都能入</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想拿工程師認證再考慮移民，選兩年以上的專業工程碩士。</p>",
+    "more": "<h4>說明</h4><p>一年制適合已經讀完四年工程本科的學生；能否用於職業評估，以澳洲工程師協會認定為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "r-na",
+    "region": "怎麼選",
+    "title": "北美",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一到兩年 <i>US, Canada</i></span><span class=\"ap-v no\">花費最高</span></p><p class=\"ap-en\">MS and MEng</p><div class=\"ap-tags\"><span>一到兩年</span><span>英文要高</span><span>二月前報</span></div><div class=\"ap-g\"><b>先看這三點</b><dl><dt>美國學費</dt><dd class=\"ap-fee\">約 US$4.6–8.5 萬</dd><dt>英文</dt><dd class=\"ap-no\">雅思 7.0–7.5</dd><dt>截止</dt><dd class=\"ap-no\">多在一、二月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>衝名校、進半導體行業選美國；想工作幾年再定居看加拿大。</p>",
+    "more": "<h4>說明</h4><p>學費為第三方整理數字，以學校當年公告為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "mat-hkust",
+    "region": "",
+    "title": "香港科技大學",
+    "en": "The Hong Kong University of Science and Technology",
+    "loc": "清水灣 Clear Water Bay",
+    "badge": "QS 第 33",
+    "prog": "材料工程 MSc in Materials Engineering",
+    "rows": [
+     [
+      "學費",
+      "HK$220,000"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "相關學士，二等榮譽"
+     ],
+     [
+      "英文",
+      "雅思 6.5（單項 5.5）；托福 80"
+     ],
+     [
+      "截止",
+      "第二輪 2027-03-01"
+     ]
+    ],
+    "more": "<h4>香港科技大學 The Hong Kong University of Science and Technology</h4><p>材料工程 MSc in Materials Engineering</p><ul><li>學費：HK$220,000</li><li>學制：一年</li><li>成績：相關學士，二等榮譽</li><li>英文：雅思 6.5（單項 5.5）；托福 80</li><li>截止：第二輪 2027-03-01</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-mate\" target=\"_blank\" rel=\"noopener\">香港科技大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%A6%99%E6%B8%AF%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "mat-cuhk",
+    "region": "",
+    "title": "香港中文大學",
+    "en": "The Chinese University of Hong Kong",
+    "loc": "沙田 Sha Tin",
+    "badge": "QS 第 18",
+    "prog": "先進材料科學 MSc in Advanced Materials Science",
+    "rows": [
+     [
+      "學費",
+      "HK$235,200"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "理工科學士，二等榮譽或均分 B"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 79"
+     ],
+     [
+      "截止",
+      "2027-05-14，滾動"
+     ]
+    ],
+    "more": "<h4>香港中文大學 The Chinese University of Hong Kong</h4><p>先進材料科學 MSc in Advanced Materials Science</p><ul><li>學費：HK$235,200</li><li>學制：一年</li><li>成績：理工科學士，二等榮譽或均分 B</li><li>英文：雅思 6.5；托福 79</li><li>截止：2027-05-14，滾動</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/programmes/science/msc-advanced-materials-science\" target=\"_blank\" rel=\"noopener\">香港中文大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "mat-hku",
+    "region": "",
+    "title": "香港大學",
+    "en": "The University of Hong Kong",
+    "loc": "薄扶林 Pok Fu Lam",
+    "badge": "QS 第 11",
+    "prog": "健康與材料化學技術 MSc in Chemical Technologies for Health and Materials",
+    "rows": [
+     [
+      "學費",
+      "HK$293,100（待批）"
+     ],
+     [
+      "學制",
+      "約 1.5 年"
+     ],
+     [
+      "成績",
+      "理工科學士，材料相關優先"
+     ],
+     [
+      "英文",
+      "雅思 6.0（單項 5.5）；托福 80"
+     ],
+     [
+      "截止",
+      "非本地 2027-04-30"
+     ]
+    ],
+    "more": "<h4>香港大學 The University of Hong Kong</h4><p>健康與材料化學技術 MSc in Chemical Technologies for Health and Materials</p><ul><li>學費：HK$293,100（待批）</li><li>學制：約 1.5 年</li><li>成績：理工科學士，材料相關優先</li><li>英文：雅思 6.0（單項 5.5）；托福 80</li><li>截止：非本地 2027-04-30</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.scifac.hku.hk/prospective/tpg/MSCTHM\" target=\"_blank\" rel=\"noopener\">香港大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%81%A5%E5%BA%B7%E8%88%87%E6%9D%90%E6%96%99%E5%8C%96%E5%AD%B8%E6%8A%80%E8%A1%93%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "mat-cityu",
+    "region": "",
+    "title": "香港城市大學",
+    "en": "City University of Hong Kong",
+    "loc": "九龍塘 Kowloon Tong",
+    "badge": "QS 第 52",
+    "prog": "材料科學及工程 MSc in Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "HK$249,000（30 學分）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "相關理工科學士"
+     ],
+     [
+      "英文",
+      "雅思 6.0（要面試）；托福 79"
+     ],
+     [
+      "截止",
+      "2027-03-31，滾動"
+     ]
+    ],
+    "more": "<h4>香港城市大學 City University of Hong Kong</h4><p>材料科學及工程 MSc in Materials Science and Engineering</p><ul><li>學費：HK$249,000（30 學分）</li><li>學制：一年</li><li>成績：相關理工科學士</li><li>英文：雅思 6.0（要面試）；托福 79</li><li>截止：2027-03-31，滾動</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-engineering/department-of-materials-science-and-engineering/p58\" target=\"_blank\" rel=\"noopener\">香港城市大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%A6%99%E6%B8%AF%E5%9F%8E%E5%B8%82%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E5%8F%8A%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "mat-polyu1",
+    "region": "",
+    "title": "香港理工大學",
+    "en": "The Hong Kong Polytechnic University",
+    "loc": "紅磡 Hung Hom",
+    "badge": "QS 第 50",
+    "prog": "材料智能 MSc in Materials Intelligence",
+    "rows": [
+     [
+      "學費",
+      "HK$10,200／學分，31 學分"
+     ],
+     [
+      "學制",
+      "1.5 年"
+     ],
+     [
+      "成績",
+      "材料、理工或計算機學士"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 80"
+     ],
+     [
+      "截止",
+      "主輪 2027-02-25"
+     ]
+    ],
+    "more": "<h4>香港理工大學 The Hong Kong Polytechnic University</h4><p>材料智能 MSc in Materials Intelligence</p><ul><li>學費：HK$10,200／學分，31 學分</li><li>學制：1.5 年</li><li>成績：材料、理工或計算機學士</li><li>英文：雅思 6.0；托福 80</li><li>截止：主輪 2027-02-25</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/46014-mi-mit\" target=\"_blank\" rel=\"noopener\">香港理工大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%A6%99%E6%B8%AF%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E6%99%BA%E8%83%BD%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "hk",
+    "tab": "hk",
+    "id": "mat-polyu2",
+    "region": "",
+    "title": "香港理工大學",
+    "en": "The Hong Kong Polytechnic University",
+    "loc": "紅磡 Hung Hom",
+    "badge": "QS 第 50",
+    "prog": "光子技術與材料 MSc in Advanced Photonic Technology and Materials",
+    "rows": [
+     [
+      "學費",
+      "HK$270,000"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "理科或工科榮譽學士"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 80"
+     ],
+     [
+      "截止",
+      "主輪 2027-02-25"
+     ]
+    ],
+    "more": "<h4>香港理工大學 The Hong Kong Polytechnic University</h4><p>光子技術與材料 MSc in Advanced Photonic Technology and Materials</p><ul><li>學費：HK$270,000</li><li>學制：一年</li><li>成績：理科或工科榮譽學士</li><li>英文：雅思 6.0；托福 80</li><li>截止：主輪 2027-02-25</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.polyu.edu.hk/study/pg/tpg/2027/11045-mft-mpt\" target=\"_blank\" rel=\"noopener\">香港理工大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%A6%99%E6%B8%AF%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%89%E5%AD%90%E6%8A%80%E8%A1%93%E8%88%87%E6%9D%90%E6%96%99%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "sg",
+    "tab": "sg",
+    "id": "mat-nus1",
+    "region": "",
+    "title": "新加坡國立大學",
+    "en": "National University of Singapore",
+    "loc": "肯特崗 Kent Ridge",
+    "badge": "QS 第 10",
+    "prog": "材料科學與工程 MSc (Materials Science and Engineering)",
+    "rows": [
+     [
+      "學費",
+      "S$52,100（2027 入學）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "相關學士，二等榮譽"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 85"
+     ],
+     [
+      "截止",
+      "2027-02-28，滾動"
+     ]
+    ],
+    "more": "<h4>新加坡國立大學 National University of Singapore</h4><p>材料科學與工程 MSc (Materials Science and Engineering)</p><ul><li>學費：S$52,100（2027 入學）</li><li>學制：一年</li><li>成績：相關學士，二等榮譽</li><li>英文：雅思 6.0；托福 85</li><li>截止：2027-02-28，滾動</li></ul><p>2027 年 8 月入學申請期為 2026 年 10 月 1 日至 2027 年 2 月 28 日。另收雜費。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://cde.nus.edu.sg/mse/?p=466\" target=\"_blank\" rel=\"noopener\">國大材料系</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "sg",
+    "tab": "sg",
+    "id": "mat-nus2",
+    "region": "",
+    "title": "新加坡國立大學",
+    "en": "National University of Singapore",
+    "loc": "肯特崗 Kent Ridge",
+    "badge": "QS 第 10",
+    "prog": "能源材料與永續 MSc in Materials for Energy Innovation & Sustainability",
+    "rows": [
+     [
+      "學費",
+      "S$52,100（按官網減免例推算）"
+     ],
+     [
+      "學制",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>新加坡國立大學 National University of Singapore</h4><p>能源材料與永續 MSc in Materials for Energy Innovation & Sustainability</p><ul><li>學費：S$52,100（按官網減免例推算）</li><li>學制：以官網為準</li><li>成績：以官網為準</li><li>英文：以官網為準</li><li>截止：以官網為準</li></ul><p>官網列出公民減六成後實付 S$20,840，全額由此推算。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://cde.nus.edu.sg/mse/graduates/master-of-science-msc-energy-and-sustainability\" target=\"_blank\" rel=\"noopener\">國大材料系</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%A4%A7%E5%AD%B8%EF%BD%9C%E8%83%BD%E6%BA%90%E6%9D%90%E6%96%99%E8%88%87%E6%B0%B8%E7%BA%8C%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "sg",
+    "tab": "sg",
+    "id": "mat-ntu1",
+    "region": "",
+    "title": "南洋理工大學",
+    "en": "Nanyang Technological University",
+    "loc": "裕廊西 Jurong West",
+    "badge": "QS 第 12",
+    "prog": "材料科學與工程 MSc in Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "S$57,240（2027/28）"
+     ],
+     [
+      "學制",
+      "兩個學期"
+     ],
+     [
+      "成績",
+      "相關工程或理科學士"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 85"
+     ],
+     [
+      "截止",
+      "每年 1 月、8 月入學，以官網為準"
+     ]
+    ],
+    "more": "<h4>南洋理工大學 Nanyang Technological University</h4><p>材料科學與工程 MSc in Materials Science and Engineering</p><ul><li>學費：S$57,240（2027/28）</li><li>學制：兩個學期</li><li>成績：相關工程或理科學士</li><li>英文：雅思 6.0；托福 85</li><li>截止：每年 1 月、8 月入學，以官網為準</li></ul><p>沒有雅思、托福也可以先報，學校或會加面試或測試。不要求 GRE。可選奈米材料或永續材料方向。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.ntu.edu.sg/mse/admissions/programmes/graduate-programmes/detail/master-of-science-in-materials-science-and-engineering\" target=\"_blank\" rel=\"noopener\">南大材料學院</a></li><li><a href=\"https://www.ntu.edu.sg/media/docs/librariesprovider121/mse-postgraduates/mse-pg-cw-tuition-fees_aa-oct-2026.pdf?sfvrsn=3798d46c_1\" target=\"_blank\" rel=\"noopener\">學費表</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%8D%97%E6%B4%8B%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "sg",
+    "tab": "sg",
+    "id": "mat-ntu2",
+    "region": "",
+    "title": "南洋理工大學",
+    "en": "Nanyang Technological University",
+    "loc": "裕廊西 Jurong West",
+    "badge": "QS 第 12",
+    "prog": "應用材料分析 MSc in Applied Materials Analytics",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "30 學分"
+     ],
+     [
+      "成績",
+      "工程或相關學士，成績良好"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "8 月班：10 月至次年 3 月"
+     ]
+    ],
+    "more": "<h4>南洋理工大學 Nanyang Technological University</h4><p>應用材料分析 MSc in Applied Materials Analytics</p><ul><li>學費：以官網為準</li><li>學制：30 學分</li><li>成績：工程或相關學士，成績良好</li><li>英文：以官網為準</li><li>截止：8 月班：10 月至次年 3 月</li></ul><p>2026 年新開，偏材料檢測、失效分析，適合想進檢測、品質、半導體的學生。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.ntu.edu.sg/mse/admissions/postgraduates/prospective-students/coursework/master-of-science-Applied-Materials-Analytics\" target=\"_blank\" rel=\"noopener\">南大材料學院</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%8D%97%E6%B4%8B%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%87%89%E7%94%A8%E6%9D%90%E6%96%99%E5%88%86%E6%9E%90%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "sg",
+    "tab": "sg",
+    "id": "mat-ntu3",
+    "region": "",
+    "title": "南洋理工大學",
+    "en": "Nanyang Technological University",
+    "loc": "裕廊西 Jurong West",
+    "badge": "QS 第 12",
+    "prog": "奈米科技 MSc in Nanotechnology and Nanoscience",
+    "rows": [
+     [
+      "學費",
+      "S$61,220（2027）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "相關學士"
+     ],
+     [
+      "英文",
+      "雅思 6.0；托福 90"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>南洋理工大學 Nanyang Technological University</h4><p>奈米科技 MSc in Nanotechnology and Nanoscience</p><ul><li>學費：S$61,220（2027）</li><li>學制：一年</li><li>成績：相關學士</li><li>英文：雅思 6.0；托福 90</li><li>截止：以官網為準</li></ul><p>內容包括奈米電子、奈米光子、材料物理分析。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://ntu.edu.sg/education/graduate-programme/master-of-science-in-nanotechnology-and-nanoscience-programme\" target=\"_blank\" rel=\"noopener\">南大課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%8D%97%E6%B4%8B%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%A5%88%E7%B1%B3%E7%A7%91%E6%8A%80%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "jp",
+    "tab": "jp",
+    "id": "mat-tohoku",
+    "region": "",
+    "title": "東北大學",
+    "en": "Tohoku University",
+    "loc": "仙台 Sendai",
+    "badge": "QS 第 102",
+    "prog": "國際材料課程 International Materials Science and Engineering Course (IMSE)",
+    "rows": [
+     [
+      "學費",
+      "¥900,000／年（第三方）"
+     ],
+     [
+      "學制",
+      "兩年，10 月入學"
+     ],
+     [
+      "成績",
+      "材料、理工相關學士"
+     ],
+     [
+      "英文",
+      "英語授課；雅思 6.0、托福 79（第三方）"
+     ],
+     [
+      "截止",
+      "2027 年 1 月上旬"
+     ]
+    ],
+    "more": "<h4>東北大學 Tohoku University</h4><p>國際材料課程 International Materials Science and Engineering Course (IMSE)</p><ul><li>學費：¥900,000／年（第三方）</li><li>學制：兩年，10 月入學</li><li>成績：材料、理工相關學士</li><li>英文：英語授課；雅思 6.0、托福 79（第三方）</li><li>截止：2027 年 1 月上旬</li></ul><p>2027 年 10 月入學的簡章已在 2026 年 10 月 27 日公布。第三方列出的截止日為 2027 年 1 月 13 日；2027 年起新入學留學生學費調高，遞交前以簡章為準。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.eng.tohoku.ac.jp/english/admission/programs.html\" target=\"_blank\" rel=\"noopener\">東北大學工學研究科</a></li><li><a href=\"https://www.material.tohoku.ac.jp/imse/\" target=\"_blank\" rel=\"noopener\">IMSE 課程</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%9D%B1%E5%8C%97%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%9C%8B%E9%9A%9B%E6%9D%90%E6%96%99%E8%AA%B2%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "jp",
+    "tab": "jp",
+    "id": "mat-sct",
+    "region": "",
+    "title": "東京科學大學",
+    "en": "Institute of Science Tokyo",
+    "loc": "東京 Tokyo",
+    "badge": "QS 第 97",
+    "prog": "材料系國際課程 International Graduate Program (C)",
+    "rows": [
+     [
+      "學費",
+      "¥635,400／年（第三方）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "相關學士，先聯絡教授"
+     ],
+     [
+      "英文",
+      "英語授課；分數以簡章為準"
+     ],
+     [
+      "截止",
+      "秋季班：1 月中至 4 月初"
+     ]
+    ],
+    "more": "<h4>東京科學大學 Institute of Science Tokyo</h4><p>材料系國際課程 International Graduate Program (C)</p><ul><li>學費：¥635,400／年（第三方）</li><li>學制：兩年</li><li>成績：相關學士，先聯絡教授</li><li>英文：英語授課；分數以簡章為準</li><li>截止：秋季班：1 月中至 4 月初</li></ul><p>前身是東京工業大學。每個系收數名學生，春季班 8 月中至 10 月中報名。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c\" target=\"_blank\" rel=\"noopener\">東京科學大學招生</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%9D%B1%E4%BA%AC%E7%A7%91%E5%AD%B8%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%B3%BB%E5%9C%8B%E9%9A%9B%E8%AA%B2%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "jp",
+    "tab": "jp",
+    "id": "mat-kyoto",
+    "region": "",
+    "title": "京都大學",
+    "en": "Kyoto University",
+    "loc": "京都 Kyoto",
+    "badge": "QS 第 64",
+    "prog": "材料工學專攻 Department of Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "¥535,800／年"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "要筆試，招 38 人"
+     ],
+     [
+      "英文",
+      "交托福或多益；日語考試"
+     ],
+     [
+      "截止",
+      "2027 年班已截止，下屆約 5–6 月"
+     ]
+    ],
+    "more": "<h4>京都大學 Kyoto University</h4><p>材料工學專攻 Department of Materials Science and Engineering</p><ul><li>學費：¥535,800／年</li><li>學制：兩年</li><li>成績：要筆試，招 38 人</li><li>英文：交托福或多益；日語考試</li><li>截止：2027 年班已截止，下屆約 5–6 月</li></ul><p>2027 年度報名期為 2026 年 5 月 27 日至 6 月 10 日。另付入學金 ¥282,000。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.t.kyoto-u.ac.jp/ja/admissions/graduate/exam1/01master2027\" target=\"_blank\" rel=\"noopener\">京都大學 2027 年度募集要項</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%BA%AC%E9%83%BD%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E5%B7%A5%E5%AD%B8%E5%B0%88%E6%94%BB%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "jp",
+    "tab": "jp",
+    "id": "mat-utokyo",
+    "region": "",
+    "title": "東京大學",
+    "en": "The University of Tokyo",
+    "loc": "東京 Tokyo",
+    "badge": "QS 第 39",
+    "prog": "材料工學專攻 Department of Materials Engineering",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "要筆試，修士招 45 人"
+     ],
+     [
+      "英文",
+      "交托福或多益"
+     ],
+     [
+      "截止",
+      "2027 年班已截止，下屆以官網為準"
+     ]
+    ],
+    "more": "<h4>東京大學 The University of Tokyo</h4><p>材料工學專攻 Department of Materials Engineering</p><ul><li>學費：以官網為準</li><li>學制：兩年</li><li>成績：要筆試，修士招 45 人</li><li>英文：交托福或多益</li><li>截止：2027 年班已截止，下屆以官網為準</li></ul><p>2027 年度的英文成績須在 2026 年 8 月 7 日前送達。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.t.u-tokyo.ac.jp/hubfs/admission/2026/0403/ma_guide.pdf\" target=\"_blank\" rel=\"noopener\">東大工學系研究科 2027 年度簡章</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E5%B7%A5%E5%AD%B8%E5%B0%88%E6%94%BB%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-ic",
+    "region": "",
+    "title": "帝國理工學院",
+    "en": "Imperial College London",
+    "loc": "倫敦 London",
+    "badge": "QS 第 2",
+    "prog": "先進材料科學與工程 MSc Advanced Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "£47,250（2027）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "二級甲等（2:1），材料、機械、化工等"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "第二輪 1 月 6 日；第三輪 3 月 10 日"
+     ]
+    ],
+    "more": "<h4>帝國理工學院 Imperial College London</h4><p>先進材料科學與工程 MSc Advanced Materials Science and Engineering</p><ul><li>學費：£47,250（2027）</li><li>學制：一年</li><li>成績：二級甲等（2:1），材料、機械、化工等</li><li>英文：以官網為準</li><li>截止：第二輪 1 月 6 日；第三輪 3 月 10 日</li></ul><p>第四輪 4 月 28 日，後面輪次不一定還有名額。材料專業一般要辦 ATAS 證書。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/advanced-materials/\" target=\"_blank\" rel=\"noopener\">帝國理工學院課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%B8%9D%E5%9C%8B%E7%90%86%E5%B7%A5%E5%AD%B8%E9%99%A2%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-ucl",
+    "region": "",
+    "title": "倫敦大學學院",
+    "en": "University College London",
+    "loc": "倫敦 London",
+    "badge": "QS 第 8",
+    "prog": "先進材料科學 MSc Advanced Materials Science",
+    "rows": [
+     [
+      "學費",
+      "£42,700（2026，第三方）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "二等學位"
+     ],
+     [
+      "英文",
+      "雅思 6.5"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>倫敦大學學院 University College London</h4><p>先進材料科學 MSc Advanced Materials Science</p><ul><li>學費：£42,700（2026，第三方）</li><li>學制：一年</li><li>成績：二等學位</li><li>英文：雅思 6.5</li><li>截止：以官網為準</li></ul><p>課程加了創業和市場內容。材料專業一般要辦 ATAS 證書。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/advanced-materials-science-msc-2026\" target=\"_blank\" rel=\"noopener\">倫敦大學學院課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%80%AB%E6%95%A6%E5%A4%A7%E5%AD%B8%E5%AD%B8%E9%99%A2%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-man",
+    "region": "",
+    "title": "曼徹斯特大學",
+    "en": "The University of Manchester",
+    "loc": "曼徹斯特 Manchester",
+    "badge": "QS 第 40",
+    "prog": "先進工程材料 MSc Advanced Engineering Materials",
+    "rows": [
+     [
+      "學費",
+      "£36,800（第三方）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "二級乙等（2:2），材料、機械、物理等"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "2027-05-01（第三方）"
+     ]
+    ],
+    "more": "<h4>曼徹斯特大學 The University of Manchester</h4><p>先進工程材料 MSc Advanced Engineering Materials</p><ul><li>學費：£36,800（第三方）</li><li>學制：一年</li><li>成績：二級乙等（2:2），材料、機械、物理等</li><li>英文：以官網為準</li><li>截止：2027-05-01（第三方）</li></ul><p>雅思不夠可以接語言班，6 週班要總分 6.0、單項 5.5。材料專業一般要辦 ATAS 證書。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.manchester.ac.uk/study/postgraduate-certificate-diploma/postgraduate-diploma-courses/04169/msc-advanced-engineering-materials\" target=\"_blank\" rel=\"noopener\">曼徹斯特大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%9B%BC%E5%BE%B9%E6%96%AF%E7%89%B9%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%88%E9%80%B2%E5%B7%A5%E7%A8%8B%E6%9D%90%E6%96%99%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-bham",
+    "region": "",
+    "title": "伯明翰大學",
+    "en": "University of Birmingham",
+    "loc": "伯明翰 Birmingham",
+    "badge": "QS 第 68",
+    "prog": "材料科學與工程 MSc Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "£34,830（2026，第三方）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "二級乙等（2:2），工程技術類"
+     ],
+     [
+      "英文",
+      "雅思 6.5（單項 6.0）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>伯明翰大學 University of Birmingham</h4><p>材料科學與工程 MSc Materials Science and Engineering</p><ul><li>學費：£34,830（2026，第三方）</li><li>學制：一年</li><li>成績：二級乙等（2:2），工程技術類</li><li>英文：雅思 6.5（單項 6.0）</li><li>截止：以官網為準</li></ul><p>材料專業一般要辦 ATAS 證書。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.birmingham.ac.uk/study/postgraduate/subjects/materials-science-and-engineering-courses/materials-science-engineering-msc\" target=\"_blank\" rel=\"noopener\">伯明翰大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E4%BC%AF%E6%98%8E%E7%BF%B0%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-leeds",
+    "region": "",
+    "title": "利茲大學",
+    "en": "University of Leeds",
+    "loc": "利茲 Leeds",
+    "badge": "QS 第 77",
+    "prog": "材料科學與工程 MSc Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "£33,800（2027）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "二級乙等（2:2），理工、數學類"
+     ],
+     [
+      "英文",
+      "雅思 6.5（單項 6.0）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>利茲大學 University of Leeds</h4><p>材料科學與工程 MSc Materials Science and Engineering</p><ul><li>學費：£33,800（2027）</li><li>學制：一年</li><li>成績：二級乙等（2:2），理工、數學類</li><li>英文：雅思 6.5（單項 6.0）</li><li>截止：以官網為準</li></ul><p>課程有專業認證。材料專業一般要辦 ATAS 證書。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://courses.leeds.ac.uk/g591/materials-science-and-engineering-msc\" target=\"_blank\" rel=\"noopener\">利茲大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E5%88%A9%E8%8C%B2%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-shef",
+    "region": "",
+    "title": "謝菲爾德大學",
+    "en": "The University of Sheffield",
+    "loc": "謝菲爾德 Sheffield",
+    "badge": "QS 第 82",
+    "prog": "材料科學與工程 MSc Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "£32,905（2026，第三方）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5（第三方）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>謝菲爾德大學 The University of Sheffield</h4><p>材料科學與工程 MSc Materials Science and Engineering</p><ul><li>學費：£32,905（2026，第三方）</li><li>學制：一年</li><li>成績：以官網為準</li><li>英文：雅思 6.5（第三方）</li><li>截止：以官網為準</li></ul><p>材料專業一般要辦 ATAS 證書。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.idp.com/universities-and-colleges/university-of-sheffield/msc-materials-science-and-engineering/PRG-UK-00106859/\" target=\"_blank\" rel=\"noopener\">謝菲爾德大學課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E8%AC%9D%E8%8F%B2%E7%88%BE%E5%BE%B7%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-nott",
+    "region": "",
+    "title": "諾丁漢大學",
+    "en": "University of Nottingham",
+    "loc": "諾丁漢 Nottingham",
+    "badge": "QS 第 97",
+    "prog": "先進材料 MSc Advanced Materials",
+    "rows": [
+     [
+      "學費",
+      "£34,000（2027）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "二級甲等（2:1），相關專業"
+     ],
+     [
+      "英文",
+      "雅思 6.0（單項 5.5）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>諾丁漢大學 University of Nottingham</h4><p>先進材料 MSc Advanced Materials</p><ul><li>學費：£34,000（2027）</li><li>學制：一年</li><li>成績：二級甲等（2:1），相關專業</li><li>英文：雅思 6.0（單項 5.5）</li><li>截止：以官網為準</li></ul><p>英文門檻在本頁英國院校裡最低。材料專業一般要辦 ATAS 證書。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.nottingham.ac.uk/pgstudy/course/taught/advanced-materials-msc\" target=\"_blank\" rel=\"noopener\">諾丁漢大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E8%AB%BE%E4%B8%81%E6%BC%A2%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-qmul",
+    "region": "",
+    "title": "倫敦瑪麗女王大學",
+    "en": "Queen Mary University of London",
+    "loc": "倫敦 London",
+    "badge": "QS 第 103",
+    "prog": "先進材料科學與工程 MSc Advanced Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "良好二等學位，材料或工程"
+     ],
+     [
+      "英文",
+      "雅思 6.5"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>倫敦瑪麗女王大學 Queen Mary University of London</h4><p>先進材料科學與工程 MSc Advanced Materials Science and Engineering</p><ul><li>學費：以官網為準</li><li>學制：一年</li><li>成績：良好二等學位，材料或工程</li><li>英文：雅思 6.5</li><li>截止：以官網為準</li></ul><p>材料專業一般要辦 ATAS 證書。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.ucas.com/explore/courses/4f10066e-6e3d-414c-b142-2c9722574c63/advanced-materials-science-and-engineering\" target=\"_blank\" rel=\"noopener\">倫敦瑪麗女王大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E5%80%AB%E6%95%A6%E7%91%AA%E9%BA%97%E5%A5%B3%E7%8E%8B%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-strath",
+    "region": "",
+    "title": "思克萊德大學",
+    "en": "University of Strathclyde",
+    "loc": "格拉斯哥 Glasgow",
+    "badge": "QS 第 179",
+    "prog": "先進材料工程 MSc Advanced Materials Engineering",
+    "rows": [
+     [
+      "學費",
+      "£32,800（2026，第三方）"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5（第三方）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>思克萊德大學 University of Strathclyde</h4><p>先進材料工程 MSc Advanced Materials Engineering</p><ul><li>學費：£32,800（2026，第三方）</li><li>學制：一年</li><li>成績：以官網為準</li><li>英文：雅思 6.5（第三方）</li><li>截止：以官網為準</li></ul><p>材料專業一般要辦 ATAS 證書。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.idp.com/universities-and-colleges/university-of-strathclyde/msc-advanced-materials-engineering/prg-uk-00401334/\" target=\"_blank\" rel=\"noopener\">思克萊德大學課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E6%80%9D%E5%85%8B%E8%90%8A%E5%BE%B7%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "mat-mmu",
+    "region": "",
+    "title": "曼徹斯特都會大學",
+    "en": "Manchester Metropolitan University",
+    "loc": "曼徹斯特 Manchester",
+    "badge": "學費較低",
+    "prog": "先進材料 MSc Advanced Materials",
+    "rows": [
+     [
+      "學費",
+      "£22,000"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "二級乙等（2:2）"
+     ],
+     [
+      "英文",
+      "雅思 6.5"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>曼徹斯特都會大學 Manchester Metropolitan University</h4><p>先進材料 MSc Advanced Materials</p><ul><li>學費：£22,000</li><li>學制：一年</li><li>成績：二級乙等（2:2）</li><li>英文：雅思 6.5</li><li>截止：以官網為準</li></ul><p>本頁英國院校裡學費最低。材料專業一般要辦 ATAS 證書。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.mmu.ac.uk/study/postgraduate/course/msc-advanced-materials\" target=\"_blank\" rel=\"noopener\">曼徹斯特都會大學課程頁</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E6%9B%BC%E5%BE%B9%E6%96%AF%E7%89%B9%E9%83%BD%E6%9C%83%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "de",
+    "tab": "eu",
+    "id": "mat-tud",
+    "region": "",
+    "title": "達姆施塔特工業大學",
+    "en": "TU Darmstadt",
+    "loc": "達姆施塔特 Darmstadt",
+    "badge": "QS 第 250",
+    "prog": "材料科學 MSc Materials Science",
+    "rows": [
+     [
+      "學費",
+      "免學費，另付學期費"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "相關學士，逐門看學分"
+     ],
+     [
+      "英文",
+      "英語授課；分數以官網為準"
+     ],
+     [
+      "截止",
+      "夏季班 3 月 1 日；冬季班 8 月 31 日"
+     ]
+    ],
+    "more": "<h4>達姆施塔特工業大學 TU Darmstadt</h4><p>材料科學 MSc Materials Science</p><ul><li>學費：免學費，另付學期費</li><li>學制：兩年</li><li>成績：相關學士，逐門看學分</li><li>英文：英語授課；分數以官網為準</li><li>截止：夏季班 3 月 1 日；冬季班 8 月 31 日</li></ul><p>一年收兩次，另有提早申請窗口（3 月 1 日至 5 月 30 日）。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.mawi.tu-darmstadt.de/studium/vor_dem_studium/master_overview/master_of_science/index.en.jsp\" target=\"_blank\" rel=\"noopener\">達姆施塔特工業大學</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%81%94%E5%A7%86%E6%96%BD%E5%A1%94%E7%89%B9%E5%B7%A5%E6%A5%AD%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "de",
+    "tab": "eu",
+    "id": "mat-fau",
+    "region": "",
+    "title": "埃爾朗根－紐倫堡大學",
+    "en": "FAU Erlangen-Nürnberg",
+    "loc": "埃爾朗根 Erlangen",
+    "badge": "QS 第 218",
+    "prog": "先進材料與工藝 MSc Advanced Materials and Processes (MAP)",
+    "rows": [
+     [
+      "學費",
+      "免學費，另付學期費"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "相關學士，資格評審"
+     ],
+     [
+      "英文",
+      "英語授課，B2 起；分數以官網為準"
+     ],
+     [
+      "截止",
+      "非歐盟建議 2027-03-31 前"
+     ]
+    ],
+    "more": "<h4>埃爾朗根－紐倫堡大學 FAU Erlangen-Nürnberg</h4><p>先進材料與工藝 MSc Advanced Materials and Processes (MAP)</p><ul><li>學費：免學費，另付學期費</li><li>學制：兩年</li><li>成績：相關學士，資格評審</li><li>英文：英語授課，B2 起；分數以官網為準</li><li>截止：非歐盟建議 2027-03-31 前</li></ul><p>申請期 2 月 15 日至 5 月 31 日。非歐盟學歷每份申請收 €100 處理費。每屆最多約 50 人。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.map.study.fau.eu/prospective-students/application-admission/\" target=\"_blank\" rel=\"noopener\">埃爾朗根－紐倫堡大學</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%9F%83%E7%88%BE%E6%9C%97%E6%A0%B9%EF%BC%8D%E7%B4%90%E5%80%AB%E5%A0%A1%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%85%88%E9%80%B2%E6%9D%90%E6%96%99%E8%88%87%E5%B7%A5%E8%97%9D%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "de",
+    "tab": "eu",
+    "id": "mat-kiel",
+    "region": "",
+    "title": "基爾大學",
+    "en": "Kiel University",
+    "loc": "基爾 Kiel",
+    "badge": "公立大學",
+    "prog": "材料科學 MSc Materials Science",
+    "rows": [
+     [
+      "學費",
+      "免學費，學期費約 €277（第三方）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "相關學士"
+     ],
+     [
+      "英文",
+      "國際課程；語言以官網為準"
+     ],
+     [
+      "截止",
+      "非歐盟 2027 年 7 月"
+     ]
+    ],
+    "more": "<h4>基爾大學 Kiel University</h4><p>材料科學 MSc Materials Science</p><ul><li>學費：免學費，學期費約 €277（第三方）</li><li>學制：兩年</li><li>成績：相關學士</li><li>英文：國際課程；語言以官網為準</li><li>截止：非歐盟 2027 年 7 月</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/detail/kiel-university-materials-science-and-engineering-w6375/?hec-id=w6375\" target=\"_blank\" rel=\"noopener\">德國學術交流中心</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%9F%BA%E7%88%BE%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "de",
+    "tab": "eu",
+    "id": "mat-tum",
+    "region": "",
+    "title": "慕尼黑工業大學",
+    "en": "Technical University of Munich",
+    "loc": "慕尼黑 Munich",
+    "badge": "QS 第 25",
+    "prog": "材料科學與工程 MSc Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "非歐盟收費，每學期 €1,500 以上（第三方）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "相關學士，資格評審"
+     ],
+     [
+      "英文",
+      "英語授課；分數以官網為準"
+     ],
+     [
+      "截止",
+      "2027-05-31（第三方）"
+     ]
+    ],
+    "more": "<h4>慕尼黑工業大學 Technical University of Munich</h4><p>材料科學與工程 MSc Materials Science and Engineering</p><ul><li>學費：非歐盟收費，每學期 €1,500 以上（第三方）</li><li>學制：兩年</li><li>成績：相關學士，資格評審</li><li>英文：英語授課；分數以官網為準</li><li>截止：2027-05-31（第三方）</li></ul><p>慕尼黑工大對非歐盟學生收學費，確實金額遞交前由 OTC 核對。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://msingermany.com/masters/material-science\" target=\"_blank\" rel=\"noopener\">德國課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%85%95%E5%B0%BC%E9%BB%91%E5%B7%A5%E6%A5%AD%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "nl",
+    "tab": "eu",
+    "id": "mat-delft",
+    "region": "",
+    "title": "代爾夫特理工大學",
+    "en": "Delft University of Technology",
+    "loc": "代爾夫特 Delft",
+    "badge": "QS 第 48",
+    "prog": "材料科學與工程 MSc Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "€22,290／年（第三方，往年）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "相關工程學士"
+     ],
+     [
+      "英文",
+      "雅思 6.5–7.0，兩處資料不同，以官網為準"
+     ],
+     [
+      "截止",
+      "2027-04-01"
+     ]
+    ],
+    "more": "<h4>代爾夫特理工大學 Delft University of Technology</h4><p>材料科學與工程 MSc Materials Science and Engineering</p><ul><li>學費：€22,290／年（第三方，往年）</li><li>學制：兩年</li><li>成績：相關工程學士</li><li>英文：雅思 6.5–7.0，兩處資料不同，以官網為準</li><li>截止：2027-04-01</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.studyinnl.org/dutch-education/studies/materials-science-and-engineering-826-delft-university-of-technology\" target=\"_blank\" rel=\"noopener\">荷蘭留學官方課程庫</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%BB%A3%E7%88%BE%E5%A4%AB%E7%89%B9%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "nl",
+    "tab": "eu",
+    "id": "mat-kth",
+    "region": "",
+    "title": "瑞典皇家理工學院",
+    "en": "KTH Royal Institute of Technology",
+    "loc": "斯德哥爾摩 Stockholm",
+    "badge": "QS 第 82",
+    "prog": "工程材料科學 MSc Engineering Materials Science",
+    "rows": [
+     [
+      "學費",
+      "全程 SEK 360,000（第三方）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "材料或相關工程學士，180 學分"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "2027-01-15"
+     ]
+    ],
+    "more": "<h4>瑞典皇家理工學院 KTH Royal Institute of Technology</h4><p>工程材料科學 MSc Engineering Materials Science</p><ul><li>學費：全程 SEK 360,000（第三方）</li><li>學制：兩年</li><li>成績：材料或相關工程學士，180 學分</li><li>英文：以官網為準</li><li>截止：2027-01-15</li></ul><p>機械、工程化學、工程物理也可報，要修過數學、物理、化學、熱力學等。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.educations.com/institutions/kth/msc-engineering-materials-science\" target=\"_blank\" rel=\"noopener\">皇家理工課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E7%91%9E%E5%85%B8%E7%9A%87%E5%AE%B6%E7%90%86%E5%B7%A5%E5%AD%B8%E9%99%A2%EF%BD%9C%E5%B7%A5%E7%A8%8B%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "nl",
+    "tab": "eu",
+    "id": "mat-chal",
+    "region": "",
+    "title": "查爾姆斯理工大學",
+    "en": "Chalmers University of Technology",
+    "loc": "哥德堡 Gothenburg",
+    "badge": "QS 第 174",
+    "prog": "材料工程 MSc Materials Engineering",
+    "rows": [
+     [
+      "學費",
+      "SEK 190,000／年（第三方）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "數學 22.5 學分，修過金屬、高分子"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "2027-01-15"
+     ]
+    ],
+    "more": "<h4>查爾姆斯理工大學 Chalmers University of Technology</h4><p>材料工程 MSc Materials Engineering</p><ul><li>學費：SEK 190,000／年（第三方）</li><li>學制：兩年</li><li>成績：數學 22.5 學分，修過金屬、高分子</li><li>英文：以官網為準</li><li>截止：2027-01-15</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://topuniversities.com/chalmers-university-technology/materials-engineering-msc\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%9F%A5%E7%88%BE%E5%A7%86%E6%96%AF%E7%90%86%E5%B7%A5%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "nl",
+    "tab": "eu",
+    "id": "mat-uu",
+    "region": "",
+    "title": "烏普薩拉大學",
+    "en": "Uppsala University",
+    "loc": "烏普薩拉 Uppsala",
+    "badge": "QS 第 87",
+    "prog": "材料科學 Master’s Programme in Materials Science",
+    "rows": [
+     [
+      "學費",
+      "全程 SEK 330,000（2027）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "相關學士"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 90（第三方）"
+     ],
+     [
+      "截止",
+      "2027-01-15"
+     ]
+    ],
+    "more": "<h4>烏普薩拉大學 Uppsala University</h4><p>材料科學 Master’s Programme in Materials Science</p><ul><li>學費：全程 SEK 330,000（2027）</li><li>學制：兩年</li><li>成績：相關學士</li><li>英文：雅思 6.5；托福 90（第三方）</li><li>截止：2027-01-15</li></ul><p>2027 年 8 月 30 日開學，讀到 2029 年 6 月。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.uu.se/en/study/programme/masters-programme-materials-science\" target=\"_blank\" rel=\"noopener\">烏普薩拉大學</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E7%83%8F%E6%99%AE%E8%96%A9%E6%8B%89%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "mat-mon1",
+    "region": "",
+    "title": "莫納什大學",
+    "en": "Monash University",
+    "loc": "墨爾本 Melbourne",
+    "badge": "QS 第 31",
+    "prog": "工程碩士・材料 Master of Engineering (Materials Engineering)",
+    "rows": [
+     [
+      "學費",
+      "A$60,740／年"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "四年工程本科，均分 65%"
+     ],
+     [
+      "英文",
+      "雅思 6.5（單項 6.0）"
+     ],
+     [
+      "截止",
+      "2 月、7 月入學"
+     ]
+    ],
+    "more": "<h4>莫納什大學 Monash University</h4><p>工程碩士・材料 Master of Engineering (Materials Engineering)</p><ul><li>學費：A$60,740／年</li><li>學制：一年</li><li>成績：四年工程本科，均分 65%</li><li>英文：雅思 6.5（單項 6.0）</li><li>截止：2 月、7 月入學</li></ul><p>均分 65% 及英文要求取自校方 2027 國際生課程手冊。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.monash.edu/engineering/master-engineering\" target=\"_blank\" rel=\"noopener\">莫納什大學</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E8%8E%AB%E7%B4%8D%E4%BB%80%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB%E3%83%BB%E6%9D%90%E6%96%99%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "mat-mon2",
+    "region": "",
+    "title": "莫納什大學",
+    "en": "Monash University",
+    "loc": "墨爾本 Melbourne",
+    "badge": "QS 第 31",
+    "prog": "專業工程碩士・材料 Master of Professional Engineering (Materials Engineering)",
+    "rows": [
+     [
+      "學費",
+      "A$59,740／年"
+     ],
+     [
+      "學制",
+      "兩年或三年"
+     ],
+     [
+      "成績",
+      "學士均分 65%，修過數學、物理或化學"
+     ],
+     [
+      "英文",
+      "雅思 6.5（單項 6.0）"
+     ],
+     [
+      "截止",
+      "2 月、7 月入學"
+     ]
+    ],
+    "more": "<h4>莫納什大學 Monash University</h4><p>專業工程碩士・材料 Master of Professional Engineering (Materials Engineering)</p><ul><li>學費：A$59,740／年</li><li>學制：兩年或三年</li><li>成績：學士均分 65%，修過數學、物理或化學</li><li>英文：雅思 6.5（單項 6.0）</li><li>截止：2 月、7 月入學</li></ul><p>本科不是工程的讀三年；四年相關工程本科讀兩年。</p><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.monash.edu/engineering/professional-masters/specialisations/materials-engineering\" target=\"_blank\" rel=\"noopener\">莫納什大學</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E8%8E%AB%E7%B4%8D%E4%BB%80%E5%A4%A7%E5%AD%B8%EF%BD%9C%E5%B0%88%E6%A5%AD%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB%E3%83%BB%E6%9D%90%E6%96%99%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "mat-anu",
+    "region": "",
+    "title": "澳洲國立大學",
+    "en": "Australian National University",
+    "loc": "坎培拉 Canberra",
+    "badge": "QS 第 29",
+    "prog": "材料科學（進階）Master of Materials Science (Advanced)",
+    "rows": [
+     [
+      "學費",
+      "A$56,120／年（第三方）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 80（第三方）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "more": "<h4>澳洲國立大學 Australian National University</h4><p>材料科學（進階）Master of Materials Science (Advanced)</p><ul><li>學費：A$56,120／年（第三方）</li><li>學制：兩年</li><li>成績：以官網為準</li><li>英文：雅思 6.5；托福 80（第三方）</li><li>截止：以官網為準</li></ul><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.mastersportal.com/studies/356058/materials-science.html\" target=\"_blank\" rel=\"noopener\">澳洲國立大學</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E6%BE%B3%E6%B4%B2%E5%9C%8B%E7%AB%8B%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%EF%BC%88%E9%80%B2%E9%9A%8E%EF%BC%89Master%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "au",
+    "id": "mat-newc",
+    "region": "",
+    "title": "紐卡斯爾大學（澳洲）",
+    "en": "The University of Newcastle, Australia",
+    "loc": "紐卡斯爾 Newcastle",
+    "badge": "澳洲公立",
+    "prog": "材料科學與工程 Master of Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "A$53,571（2026，第三方）"
+     ],
+     [
+      "學制",
+      "兩年"
+     ],
+     [
+      "成績",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5（第三方）"
+     ],
+     [
+      "截止",
+      "2027 年 2 月入學"
+     ]
+    ],
+    "more": "<h4>紐卡斯爾大學（澳洲） The University of Newcastle, Australia</h4><p>材料科學與工程 Master of Materials Science and Engineering</p><ul><li>學費：A$53,571（2026，第三方）</li><li>學制：兩年</li><li>成績：以官網為準</li><li>英文：雅思 6.5（第三方）</li><li>截止：2027 年 2 月入學</li></ul><p>本校免代辦費；學校報名費、學費及簽證費另付。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.idp.com/universities-and-colleges/the-university-of-newcastle/master-of-materials-science-and-engineering/prg-au-00324102/\" target=\"_blank\" rel=\"noopener\">紐卡斯爾大學（澳洲）</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E5%85%8D%E8%B2%BB%E7%94%B3%E8%AB%8B%EF%BC%9A%E7%B4%90%E5%8D%A1%E6%96%AF%E7%88%BE%E5%A4%A7%E5%AD%B8%EF%BC%88%E6%BE%B3%E6%B4%B2%EF%BC%89%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "mat-penn",
+    "region": "",
+    "title": "賓夕法尼亞大學",
+    "en": "University of Pennsylvania",
+    "loc": "費城 Philadelphia",
+    "badge": "QS 第 15",
+    "prog": "材料科學與工程 MSE in Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "US$8,484／門，共 10 門（第三方）"
+     ],
+     [
+      "學制",
+      "一年起"
+     ],
+     [
+      "成績",
+      "相關學士"
+     ],
+     [
+      "英文",
+      "雅思 7.5；托福 101（第三方）"
+     ],
+     [
+      "截止",
+      "2027-02-01（第三方）"
+     ]
+    ],
+    "more": "<h4>賓夕法尼亞大學 University of Pennsylvania</h4><p>材料科學與工程 MSE in Materials Science and Engineering</p><ul><li>學費：US$8,484／門，共 10 門（第三方）</li><li>學制：一年起</li><li>成績：相關學士</li><li>英文：雅思 7.5；托福 101（第三方）</li><li>截止：2027-02-01（第三方）</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.mastersportal.com/studies/289944/materials-science-and-engineering.html\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E8%B3%93%E5%A4%95%E6%B3%95%E5%B0%BC%E4%BA%9E%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "mat-ucb",
+    "region": "",
+    "title": "加州大學柏克萊分校",
+    "en": "University of California, Berkeley",
+    "loc": "柏克萊 Berkeley",
+    "badge": "QS 第 20",
+    "prog": "材料工程碩士 MEng Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "一年"
+     ],
+     [
+      "成績",
+      "相關學士"
+     ],
+     [
+      "英文",
+      "托福或雅思，以官網為準"
+     ],
+     [
+      "截止",
+      "2027-01-14（第三方）"
+     ]
+    ],
+    "more": "<h4>加州大學柏克萊分校 University of California, Berkeley</h4><p>材料工程碩士 MEng Materials Science and Engineering</p><ul><li>學費：以官網為準</li><li>學制：一年</li><li>成績：相關學士</li><li>英文：托福或雅思，以官網為準</li><li>截止：2027-01-14（第三方）</li></ul><p>偏就業和管理，一年只收一次。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://collegedunia.com/usa/university/982-university-of-california-berkeley/master-of-engineering-meng-materials-science-and-engineering-57682\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%8A%A0%E5%B7%9E%E5%A4%A7%E5%AD%B8%E6%9F%8F%E5%85%8B%E8%90%8A%E5%88%86%E6%A0%A1%EF%BD%9C%E6%9D%90%E6%96%99%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "mat-cmu",
+    "region": "",
+    "title": "卡內基美隆大學",
+    "en": "Carnegie Mellon University",
+    "loc": "匹茲堡 Pittsburgh",
+    "badge": "QS 第 55",
+    "prog": "材料科學與工程 MS in Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "US$60,300／年（第三方）"
+     ],
+     [
+      "學制",
+      "一年起"
+     ],
+     [
+      "成績",
+      "相關學士"
+     ],
+     [
+      "英文",
+      "托福 86（第三方）"
+     ],
+     [
+      "截止",
+      "2027-01-15（第三方）"
+     ]
+    ],
+    "more": "<h4>卡內基美隆大學 Carnegie Mellon University</h4><p>材料科學與工程 MS in Materials Science and Engineering</p><ul><li>學費：US$60,300／年（第三方）</li><li>學制：一年起</li><li>成績：相關學士</li><li>英文：托福 86（第三方）</li><li>截止：2027-01-15（第三方）</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.mastersportal.com/studies/102436/materials-science-and-engineering.html\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%8D%A1%E5%85%A7%E5%9F%BA%E7%BE%8E%E9%9A%86%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "mat-nw",
+    "region": "",
+    "title": "西北大學",
+    "en": "Northwestern University",
+    "loc": "埃文斯頓 Evanston",
+    "badge": "QS 第 46",
+    "prog": "材料科學與工程 MS in Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "US$45,946／年（第三方）"
+     ],
+     [
+      "學制",
+      "一年起"
+     ],
+     [
+      "成績",
+      "相關學士"
+     ],
+     [
+      "英文",
+      "雅思 7.0；托福 80（第三方）"
+     ],
+     [
+      "截止",
+      "上屆 2 月 28 日"
+     ]
+    ],
+    "more": "<h4>西北大學 Northwestern University</h4><p>材料科學與工程 MS in Materials Science and Engineering</p><ul><li>學費：US$45,946／年（第三方）</li><li>學制：一年起</li><li>成績：相關學士</li><li>英文：雅思 7.0；托福 80（第三方）</li><li>截止：上屆 2 月 28 日</li></ul><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://www.mccormick.northwestern.edu/materials-science/academics/graduate/masters/admissions.html\" target=\"_blank\" rel=\"noopener\">西北大學材料系</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E8%A5%BF%E5%8C%97%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E7%A7%91%E5%AD%B8%E8%88%87%E5%B7%A5%E7%A8%8B%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ca",
+    "tab": "na",
+    "id": "mat-uot1",
+    "region": "",
+    "title": "多倫多大學",
+    "en": "University of Toronto",
+    "loc": "多倫多 Toronto",
+    "badge": "QS 第 32",
+    "prog": "材料工程碩士（授課）MEng Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "全程約 CA$75,040（第三方）"
+     ],
+     [
+      "學制",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "相關學士，成績良好"
+     ],
+     [
+      "英文",
+      "雅思 7.0（單項 6.5）；托福 93（第三方）"
+     ],
+     [
+      "截止",
+      "2027-04-15；帶薪實習班 2 月 8 日"
+     ]
+    ],
+    "more": "<h4>多倫多大學 University of Toronto</h4><p>材料工程碩士（授課）MEng Materials Science and Engineering</p><ul><li>學費：全程約 CA$75,040（第三方）</li><li>學制：以官網為準</li><li>成績：相關學士，成績良好</li><li>英文：雅思 7.0（單項 6.5）；托福 93（第三方）</li><li>截止：2027-04-15；帶薪實習班 2 月 8 日</li></ul><p>授課型，不用先找導師。另有 1 月入學。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://gradstudies.engineering.utoronto.ca/prospective-students/how-to-apply/\" target=\"_blank\" rel=\"noopener\">多倫多大學工程研究生院</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%A4%9A%E5%80%AB%E5%A4%9A%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB%EF%BC%88%E6%8E%88%E8%AA%B2%EF%BC%89MEng%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ca",
+    "tab": "na",
+    "id": "mat-uot2",
+    "region": "",
+    "title": "多倫多大學",
+    "en": "University of Toronto",
+    "loc": "多倫多 Toronto",
+    "badge": "QS 第 32",
+    "prog": "材料工程碩士（研究）MASc Materials Science and Engineering",
+    "rows": [
+     [
+      "學費",
+      "全程約 CA$70,260（第三方）"
+     ],
+     [
+      "學制",
+      "兩年左右"
+     ],
+     [
+      "成績",
+      "相關學士，要有導師接收"
+     ],
+     [
+      "英文",
+      "雅思 7.0（單項 6.5）（第三方）"
+     ],
+     [
+      "截止",
+      "2027-02-01（第三方）"
+     ]
+    ],
+    "more": "<h4>多倫多大學 University of Toronto</h4><p>材料工程碩士（研究）MASc Materials Science and Engineering</p><ul><li>學費：全程約 CA$70,260（第三方）</li><li>學制：兩年左右</li><li>成績：相關學士，要有導師接收</li><li>英文：雅思 7.0（單項 6.5）（第三方）</li><li>截止：2027-02-01（第三方）</li></ul><p>研究型，適合打算讀博的學生。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-25。以學校當年公告為準。</p><ul><li><a href=\"https://nbyula.com/study-abroad/university-of-toronto/engineering/masc-materials-science-engineering/\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%A4%9A%E5%80%AB%E5%A4%9A%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%9D%90%E6%96%99%E5%B7%A5%E7%A8%8B%E7%A2%A9%E5%A3%AB%EF%BC%88%E7%A0%94%E7%A9%B6%EF%BC%89MASc%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-time",
+    "region": "申請要點",
+    "title": "時間安排",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年入學 <i>Timeline</i></span><span class=\"ap-v no\">一月最急</span></p><p class=\"ap-en\">Deadlines to watch</p><div class=\"ap-tags\"><span>一月瑞典</span><span>二月新加坡</span><span>三月香港</span></div><div class=\"ap-g\"><b>按月份排</b><dl><dt>1 月</dt><dd class=\"ap-no\">東北大學、瑞典、帝國理工、柏克萊</dd><dt>2 月</dt><dd class=\"ap-no\">國大、理大、賓大</dd><dt>3–5 月</dt><dd class=\"ap-tbd\">科大、城大、中大、埃爾朗根</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>港新一起報的，二月底前要把材料備齊。</p>",
+    "more": "<h4>說明</h4><p>截止日見各校卡片，標第三方的日期遞交前再核對。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-bg",
+    "region": "申請要點",
+    "title": "專業背景",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哪些本科能報 <i>Background</i></span><span class=\"ap-v ok\">理工多可</span></p><p class=\"ap-en\">Who can apply</p><div class=\"ap-tags\"><span>材料</span><span>化學物理</span><span>機械電子</span></div><div class=\"ap-g\"><b>本科對不對口</b><dl><dt>材料、冶金、高分子</dt><dd class=\"ap-yes\">本頁學校都可報</dd><dt>化學、物理、化工</dt><dd class=\"ap-yes\">多數可報</dd><dt>文科、商科</dt><dd class=\"ap-no\">基本不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不是材料本科的，把做過的實驗、檢測、建模列清楚。</p>",
+    "more": "<h4>說明</h4><p>各校對口專業見卡片。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-dir",
+    "region": "申請要點",
+    "title": "選哪個方向",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按想做的工作選 <i>Direction</i></span><span class=\"ap-v tbd\">先定行業</span></p><p class=\"ap-en\">Pick by job</p><div class=\"ap-tags\"><span>半導體</span><span>新能源</span><span>檢測</span></div><div class=\"ap-g\"><b>想做什麼，看哪類</b><dl><dt>半導體、光電</dt><dd class=\"ap-yes\">理大光子、南大奈米</dd><dt>電池、新能源</dt><dd class=\"ap-yes\">國大能源材料</dd><dt>檢測、失效分析</dt><dd class=\"ap-yes\">南大應用材料分析</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先想好進哪個行業，再倒過來選課程。</p>",
+    "more": "<h4>說明</h4><p>方向歸類由 OTC 按課程內容整理。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-atas",
+    "region": "申請要點",
+    "title": "英國 ATAS",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證前要辦 <i>ATAS</i></span><span class=\"ap-v no\">預留時間</span></p><p class=\"ap-en\">Academic Technology Approval Scheme</p><div class=\"ap-tags\"><span>材料專業</span><span>拿錄取後辦</span><span>簽證必備</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰要辦</dt><dd class=\"ap-no\">中國等非豁免國籍</dd><dt>什麼時候</dt><dd class=\"ap-tbd\">拿到錄取後馬上辦</dd><dt>沒辦會怎樣</dt><dd class=\"ap-no\">不能遞學生簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>研究經歷寫清楚，前後要一致。</p>",
+    "more": "<h4>說明</h4><p>帝國理工課程頁列明：瑞士、澳洲、加拿大、日本、紐西蘭、新加坡、韓國、美國及歐洲經濟區國籍豁免，其他要辦。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "prep",
+    "id": "s-fee",
+    "region": "委託服務",
+    "title": "代辦費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按學校收費 <i>Service fee</i></span><span class=\"ap-v ok\">英澳免費</span></p><p class=\"ap-en\">What we charge</p><div class=\"ap-tags\"><span>英國多數免費</span><span>澳洲免費</span><span>含文書</span></div><div class=\"ap-g\"><b>每類收費</b><dl><dt>英國多數院校、澳洲</dt><dd class=\"ap-yes\">免代辦費</dd><dt>港新日、歐洲、北美</dt><dd class=\"ap-fee\">評估報價</dd><dt>帝國理工、UCL、曼大</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先免費看成績，定了學校再談費用。</p>",
+    "more": "<h4>說明</h4><p>錄取由學校決定，OTC 不保證錄取。學校報名費、語言考試、簽證及學費另付。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%9D%90%E6%96%99%E7%A2%A9%E5%A3%AB%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "prep",
+    "id": "s-check",
+    "region": "委託服務",
+    "title": "免費評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不知道選哪國 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Compare destinations</p><div class=\"ap-tags\"><span>看均分</span><span>看預算</span><span>看去留</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>學歷</dt><dd>本科學校、專業、均分和滿分制</dd><dt>英文</dt><dd>雅思或托福，沒考也可以說</dd><dt>打算</dt><dd>先工作、讀博還是定居</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>我們按這三樣列一份各地學校對照。</p>",
+    "more": "<h4>說明</h4><p>初評免費。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E6%9D%90%E6%96%99%E7%A2%A9%E5%A3%AB%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E6%AF%94%E8%BC%83%E9%A6%99%E6%B8%AF%E3%80%81%E6%96%B0%E5%8A%A0%E5%9D%A1%E3%80%81%E6%97%A5%E6%9C%AC%E3%80%81%E8%8B%B1%E5%9C%8B%E7%AD%89%E5%9C%B0%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B0%88%E6%A5%AD%EF%BC%9A%0AGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E6%AF%8F%E5%B9%B4%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "prep",
+    "id": "s-hk",
+    "region": "相關專頁",
+    "title": "港碩申請",
+    "chips": [],
+    "more": "",
+    "desc": "香港授課碩士各專業截止日、面試與材料。",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/hong-kong-taught-masters/#section-materials"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "prep",
+    "id": "s-sg",
+    "region": "相關專頁",
+    "title": "新加坡碩士",
+    "chips": [],
+    "more": "",
+    "desc": "國大、南大等授課碩士門檻。",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/singapore-masters/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "prep",
+    "id": "s-jp",
+    "region": "相關專頁",
+    "title": "日本讀研",
+    "chips": [],
+    "more": "",
+    "desc": "研究生、修士申請和找教授。",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-graduate-application/"
+    }
+   }
+  ]
+ }
+}
