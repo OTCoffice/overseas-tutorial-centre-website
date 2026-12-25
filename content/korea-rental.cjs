@@ -1,2 +1,2 @@
 const st = require('./card-page-styles.cjs');
-module.exports = () => st.apHead(require('./website-gap-page.cjs')(require('./korea-rental.json'))).replace('</head>', st.apcss + st.rulecss + '</head>');
+module.exports = () => st.apHead(require('./website-gap-page.cjs')(require('./korea-rental.json'))).replace('</head>', st.apcss + st.rulecss + '<style id="consult-btn">html body .cd .cd-btns a[href^="https://wa.me/"],html body .cd .cd-btns a[href^="https://wa.me/"]:visited{background:#74333a!important;color:#fff!important;font-weight:700}html body .cd .cd-btns a[href^="https://wa.me/"]:hover{background:#5c272d!important}</style></head>');
