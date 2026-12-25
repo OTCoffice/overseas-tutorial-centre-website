@@ -1,4 +1,4 @@
-// 材料留學分區資料：asia／europe／world.txt＋materials.json 已核對詳卡 → 各國卡片
+// 材料留學分區資料：asia／europe／north-america／world.txt＋materials.json 已核對詳卡 → 各國卡片
 // txt：@分區 #小標 =校名|英文|城市 -課程|英文課程名|學費|學制|語言或成績補充|標籤；req 可寫「成績:…;英文:…;截止:…」拆成多行，最後一欄放官網頁；*id＝沿用 materials.json 詳卡；£數字、$數字＝公開課程名錄（第三方）
 const fs = require('fs'), path = require('path');
 const base = require('../materials.json'), QS = require('./qs.json'), meta = require('./meta.cjs');
@@ -8,7 +8,7 @@ const old = Object.fromEntries(base.directory.cards.filter(c => c.small).map(c =
 const wa = t => 'https://wa.me/447947991572?text=' + encodeURIComponent(t);
 const ASK = /^(Imperial College London|University College London|University of Cambridge|University of Oxford|The University of Manchester|University of Warwick|The University of Edinburgh|Royal College of Art)$/;
 const lists = {}; let L, grp, sch;
-for (const f of ['asia', 'europe', 'world']) for (const raw of fs.readFileSync(path.join(__dirname, f + '.txt'), 'utf8').split('\n')) {
+for (const f of ['asia', 'europe', 'north-america', 'world']) for (const raw of fs.readFileSync(path.join(__dirname, f + '.txt'), 'utf8').split('\n')) {
   const l = raw.trim(), k = l[0], v = l.slice(1); if (!l) continue;
   if (k === '@') L = lists[v] = [];
   else if (k === '#') grp = v;
@@ -37,7 +37,7 @@ function region(m) {
       secondary: { label: free ? '免費代辦' : '評估報價', href: wa(`你好，想申請${r.zh}｜${r.prog}\n本科學校及專業：\nGPA（滿分制）：\n雅思／托福：`) } });
   }
   const groups = names.map((n, k) => ({ id: 'g' + (k + 1), label: n, desc: '', heroNote: '', anchor: 'sec-g' + (k + 1) }));
-  return { ...m, name: m.zh + '材料', path: BASE + m.slug + '/', names, groups, cards, n: cards.length, schools: schools.size };
+  return { ...m, name: m.name || m.zh + '材料', path: BASE + m.slug + '/', names, groups, cards, n: cards.length, schools: schools.size, ens: [...new Set(cards.map(c => c.en))] };
 }
 const regions = meta.map(region);
 const left = Object.keys(old).filter(id => !used.has(id)); if (left.length) throw Error('詳卡沒有歸入分區：' + left);

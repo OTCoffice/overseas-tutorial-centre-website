@@ -25,8 +25,8 @@ const st = require('../content/card-page-styles.cjs');
 const { regions, BASE } = require('../content/materials-regions/index.cjs');
 const root = path.resolve(__dirname, '..');
 const GRAY = fs.readFileSync(path.join(root, 'content/cd-graybar.css.html'), 'utf8');
-const total = regions.reduce((n, r) => n + r.n, 0), schoolTotal = regions.reduce((n, r) => n + r.schools, 0);
-const AREA = [['as', '亞洲中東', '港新日韓台、東南亞、大陸、印度、中東'], ['uk', '英國愛爾蘭', '授課型一年，多數院校免代辦費'], ['eu', '歐洲大陸', '德法意、荷比、北歐、中歐、東南歐'], ['na', '北美', '美國按東、中、南、西分區，另有加拿大'], ['oc', '大洋洲非洲', '澳洲、紐西蘭、南非、埃及']];
+const total = regions.reduce((n, r) => n + r.n, 0), schoolTotal = new Set(regions.flatMap(r => r.ens)).size, places = regions.filter(r => !r.sub).length;
+const AREA = [['as', '亞洲中東', '港新日韓台、東南亞、大陸、印度、中東'], ['uk', '英國愛爾蘭', '授課型一年，多數院校免代辦費'], ['eu', '歐洲大陸', '德法意、荷比、北歐、中歐、東南歐'], ['na', '北美', '美國分材料、化工、機械、化學四頁，另有加拿大'], ['oc', '大洋洲非洲', '澳洲、紐西蘭、南非、埃及']];
 const written = [];
 function write(p) {
   const hero = `<section class="page-hero services-hero" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="1200" data-share-height="600" aria-label="${p.h1}"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 材料留學</div><h1>${p.h1}</h1><h2>${p.sub}</h2><p class="hero-sub">${p.intro}</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"></aside></div></div></section>`;
@@ -45,14 +45,14 @@ function write(p) {
 // 各國分頁
 for (const r of regions) {
   const facts = { tab: 'info', group: 'info', id: 'info-' + r.slug, region: r.zh, title: '先看重點', chips: [], wide: true,
-    desc: `<p class="ap-top"><span class="ap-uni">${r.zh}材料 <i>${esc(r.en)}</i></span><span class="ap-v tbd">${r.range}</span></p><p class="ap-en">Before you apply</p><div class="ap-g"><b>要點</b><dl>${r.facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div><p class="ap-hl"><b>重點：</b>${r.hl}</p>`,
-    more: `<h4>${r.zh}材料</h4><ul>${r.facts.map(([k, v]) => `<li>${k}：${v}</li>`).join('')}</ul><p class="cd-source">OTC 中文整理，日期：2026-12-25。以學校和官方最新公告為準。</p><ul>${r.src.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul>` };
-  const peers = AREA.map(([k, l]) => `<b>${l}：</b>` + regions.filter(x => x.area === k).map(x => x === r ? `<b>${x.zh}</b>` : `<a href="${x.path}">${x.zh}</a>`).join(' · ')).join('<br>');
+    desc: `<p class="ap-top"><span class="ap-uni">${r.name} <i>${esc(r.en)}</i></span><span class="ap-v tbd">${r.range}</span></p><p class="ap-en">Before you apply</p><div class="ap-g"><b>要點</b><dl>${r.facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl></div><p class="ap-hl"><b>重點：</b>${r.hl}</p>`,
+    more: `<h4>${r.name}</h4><ul>${r.facts.map(([k, v]) => `<li>${k}：${v}</li>`).join('')}</ul><p class="cd-source">OTC 中文整理，日期：2026-12-25。以學校和官方最新公告為準。</p><ul>${r.src.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join('')}</ul>` };
+  const peers = AREA.map(([k, l]) => `<b>${l}：</b>` + regions.filter(x => x.area === k).map(x => { const n = x.sub || x.slug === 'usa' ? x.name : x.zh; return x === r ? `<b>${n}</b>` : `<a href="${x.path}">${n}</a>`; }).join(' · ')).join('<br>');
   const cnt = `${r.schools} 所院校 ${r.n} 個課程`;
-  write({ path: r.path, h1: r.name, sub: cnt, intro: r.hl, parent: BASE, title: `${r.zh}材料留學｜${cnt}：學費、學制、入學背景｜海外督導 OTC`,
-    desc: `${r.zh}材料科學與工程碩士名錄：${cnt}，列學費、學制、授課語言和入學背景，可直接找 OTC 代辦。${r.hl}`,
+  write({ path: r.path, h1: r.name, sub: cnt, intro: r.hl, parent: BASE, title: `${r.sub ? r.name + '碩士' : r.zh + '材料留學'}｜${cnt}：學費、學制、入學背景｜海外督導 OTC`,
+    desc: `${r.sub ? r.name + '碩士名錄（材料生可跨申）' : r.zh + '材料科學與工程碩士名錄'}：${cnt}，列學費、學制、授課語言和入學背景，可直接找 OTC 代辦。${r.hl}`,
     crumb: `<a href="/zh/subject-planning/">學科規劃</a> / <a href="${BASE}" class="page-parent-link">材料留學</a> / ${r.name}`,
-    dir: { title: `${r.zh}課程`, subtitle: `${cnt}。右上角為 QS 2027 世界大學綜合排名；寫「第三方」的學費取自公開課程名錄，寫「以官網為準」的由 OTC 評估時查清。`, searchPlaceholder: '學校、城市、方向', tipLabel: '代辦費', tip: r.pay === 'free' ? '標「免費代辦」的院校，學生不用付代辦費；其他評估報價。' : '評估報價，先免費看成績。', groupTitle: r.name,
+    dir: { title: `${r.sub ? r.name : r.zh}課程`, subtitle: `${cnt}。右上角為 QS 2027 世界大學綜合排名；寫「第三方」的學費取自公開課程名錄，寫「以官網為準」的由 OTC 評估時查清。`, searchPlaceholder: '學校、城市、方向', tipLabel: '代辦費', tip: r.pay === 'free' ? '標「免費代辦」的院校，學生不用付代辦費；其他評估報價。' : '評估報價，先免費看成績。', groupTitle: r.name,
       tabs: [{ id: 'info', label: '先看重點' }, ...r.groups.map(g => ({ id: g.id, label: g.label }))], groups: [{ id: 'info', label: '先看重點', desc: '', anchor: 'sec-info' }, ...r.groups], cards: [facts, ...r.cards] },
     after: `<nav class="ar-peers" aria-label="其他國家">${peers}</nav>` });
 }
@@ -72,7 +72,7 @@ const g0 = a.directory.groups, pick = id => g0.find(g => g.id === id);
 const hubGroups = [pick('route'), ...AREA.map(([id, label, desc]) => ({ id, label, desc, anchor: 'sec-' + id })), pick('prep'), pick('svc')];
 const moved = Object.fromEntries(regions.flatMap(r => r.cards.filter(c => c.id.startsWith('mat-')).map(c => [c.id, r.slug])));
 const oldSec = { 'sec-hk': 'hong-kong', 'sec-sg': 'singapore', 'sec-jp': 'japan', 'sec-de': 'germany', 'sec-nl': 'benelux', 'sec-au': 'australia-nz', 'sec-us': 'usa', 'sec-ca': 'canada' };
-write({ path: a.route, h1: '材料留學', sub: `${regions.length} 個國家和地區分頁，${total} 個材料碩士`, intro: '材料科學、金屬、高分子、奈米、半導體材料都收。先看路線對照，再點國家進去挑學校。', parent: '/zh/subject-planning/', title: a.titleZh, desc: a.summaryZh,
+write({ path: a.route, h1: '材料留學', sub: `${places} 個國家和地區，${total} 個材料及相近碩士`, intro: '材料科學、金屬、高分子、奈米、半導體材料都收，北美另列化工、機械、化學。先看路線對照，再點國家進去挑學校。', parent: '/zh/subject-planning/', title: a.titleZh, desc: a.summaryZh,
   crumb: '<a href="/zh/subject-planning/" class="page-parent-link">學科規劃</a> / 材料留學', render: hubRender,
   hubCount: Object.fromEntries(AREA.map(([k]) => [k, regions.filter(r => r.area === k).reduce((n, r) => n + r.n, 0) + ' 個'])),
   dir: { title: '按國家查', subtitle: `${schoolTotal} 所院校、${total} 個課程。點「查看院校」進入該國名單；搜尋校名，會找到所屬國家。`, searchPlaceholder: '國家、學校、城市', tipLabel: '先說結論', tip: a.directory.tip, groupTitle: '全部', tabs: [{ id: 'route', label: '路線對照' }, ...AREA.map(([id, label]) => ({ id, label })), { id: 'prep', label: '申請要點' }], groups: hubGroups,
