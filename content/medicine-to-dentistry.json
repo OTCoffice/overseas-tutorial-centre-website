@@ -4,7 +4,7 @@
  "name": "轉讀牙醫",
  "en": "Medicine to Dentistry in Italy",
  "titleZh": "義大利臨床醫學轉牙醫｜高年級名額、學分、英國德國澳洲加拿大執照承認｜海外督導 OTC",
- "summaryZh": "在義大利讀臨床想轉牙醫：高年級空缺怎麼查、非歐盟生算哪類名額，以及義大利牙醫學歷去英國、德國、澳洲、加拿大能不能執業。",
+ "summaryZh": "在義大利讀臨床想轉牙醫：高年級空缺怎麼查、英授牙醫怎麼插班、非歐盟生算哪類名額，以及義大利牙醫學歷去英國、德國、澳洲、加拿大能不能執業。",
  "parent": "/zh/services/categories/study/",
  "shareImageZh": "/assets/social/medicine-to-dentistry-share-20261225.png",
  "socialImageVersion": "v=20261225",
@@ -15,7 +15,7 @@
  "directory": {
   "title": "轉讀牙醫",
   "subtitle": "先看有沒有空位，再看畢業想去哪一國。",
-  "searchPlaceholder": "搜尋 名額、執照、德國",
+  "searchPlaceholder": "搜尋 名額、錫耶納、德國",
   "groupTitle": "轉讀牙醫",
   "tipLabel": "先說清楚",
   "tip": "名額為 2026/27 學年數字，每年重新計算；執照規定可能在你畢業前改變，以各國主管機關最新公布為準。",
@@ -76,6 +76,32 @@
      "href": "https://www.uniss.it/sites/default/files/2026-07/LM-46_Odontoiatria%202026%20new_signed_signed.pdf"
     },
     "more": "<h4>中文摘要</h4><p>薩薩里大學 2026/27 學年牙醫高年級空缺：二年級 13 個、三年級 3 個、四年級 0 個、五年級 11 個。比薩、摩德納和羅馬二大的數字取自各校同年公告。空缺每年重算，明年名額未公布。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.uniss.it/sites/default/files/2026-07/LM-46_Odontoiatria%202026%20new_signed_signed.pdf\" target=\"_blank\" rel=\"noopener\">薩薩里大學：牙醫高年級空缺公告</a></li></ul>"
+   },
+   {
+    "tab": "move",
+    "id": "siena",
+    "title": "英授插班",
+    "region": "英授插班",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">錫耶納大學 <i>University of Siena</i></span><span class=\"ap-v ok\">英語授課</span></p><p class=\"ap-en\">Dentistry and Dental Prosthodontics</p><div class=\"ap-tags\"><span>不限原專業</span><span>不分歐盟名額</span><span>免義大利語</span></div><div class=\"ap-g\"><b>2026/27 空位</b><dl><dt>二年級</dt><dd>2 個（4 人排名）</dd><dt>三年級</dt><dd>1 個（2 人排名）</dd><dt>四至六年級</dt><dd>2 個／2 個／1 個</dd></dl></div><div class=\"ap-g\"><b>申請條件</b><dl><dt>英語</dt><dd>B2 證書，另有英語面試，滿分 30，18 分及格</dd><dt>插二年級</dt><dd>讀滿一年，認定至少 30 學分</dd><dt>插三年級</dt><dd>讀滿兩年，認定至少 60 學分</dd><dt>居留</dt><dd>錄取後交有效的義大利居留</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>今年 9 月 6 日中午截止，明年日期未公布，暑假開始盯公告。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://dentistry.unisi.it/sites/cl66/files/mediaroot/anni_successivi_2026-2027_dentistry_avviso_prot_0.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>錫耶納大學牙醫以英語授課。2026/27 學年高年級公告接受 2025/26 學年在讀的大學生申請，沒有限定原來的專業，也沒有另設歐盟與非歐盟名額。滿分 100 分，認定學分佔 70 分，英語面試佔 30 分。申請費 100 歐元。最後 7 人進入排名，錄取 4 人。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://dentistry.unisi.it/sites/cl66/files/mediaroot/anni_successivi_2026-2027_dentistry_avviso_prot_0.pdf\" target=\"_blank\" rel=\"noopener\">錫耶納大學：高年級申請公告</a></li><li><a href=\"https://dentistry.unisi.it/en/applyenroll/incoming-transfer\" target=\"_blank\" rel=\"noopener\">錫耶納大學：轉入頁</a></li><li><a href=\"https://dentistry.unisi.it/sites/cl66/files/mediaroot/graduatoria_dentistry_per_web_0.pdf\" target=\"_blank\" rel=\"noopener\">錫耶納大學：錄取排名</a></li></ul>"
+   },
+   {
+    "tab": "move",
+    "id": "italian",
+    "title": "轉意語班",
+    "region": "轉意語班",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">博洛尼亞大學 <i>University of Bologna</i></span><span class=\"ap-v tbd\">要義大利語</span></p><p class=\"ap-en\">Dentistry taught in Italian</p><div class=\"ap-tags\"><span>臨床可申請</span><span>最高四年級</span></div><div class=\"ap-g\"><b>2026/27 空位</b><dl><dt>二年級</dt><dd>0 個</dd><dt>三年級</dt><dd>2 個</dd><dt>四年級</dt><dd>2 個</dd></dl></div><div class=\"ap-g\"><b>申請條件</b><dl><dt>插三年級</dt><dd>至少 100 學分，另有指定科目學分</dd><dt>英語</dt><dd>三、四年級要 B1 證明</dd><dt>義大利語</dt><dd>居住國外的非歐盟生要考試或交證書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公告沒寫英授臨床能不能報，先寫信問學校；上課和看病人都用義大利語。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://corsi.unibo.it/magistralecu/Odontoiatria/trasferimento-da-stesso-o-altro-corso-di-studio/bando-prosecuzione-medo-24_25-prot.pdf/@@download/file/Bando%20amm%20anni%20successivi%20MedO%2026_27.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>博洛尼亞大學 2026/27 學年公告：其他專業轉入牙醫只能進二年級，臨床醫學學生例外，最高可進四年級。所有國籍一起排名。學分或指定科目學分不足者直接排除，不會改派較低年級。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://corsi.unibo.it/magistralecu/Odontoiatria/trasferimento-da-stesso-o-altro-corso-di-studio/bando-prosecuzione-medo-24_25-prot.pdf/@@download/file/Bando%20amm%20anni%20successivi%20MedO%2026_27.pdf\" target=\"_blank\" rel=\"noopener\">博洛尼亞大學：高年級申請公告</a></li></ul>"
    },
    {
     "tab": "move",
