@@ -2,24 +2,28 @@
  "slug": "korea-rental",
  "path": "/zh/services/korea-rental/",
  "name": "韓國租房",
- "en": "Korea Rental Contracts",
- "titleZh": "韓國租房合約丟了怎麼補｜中介副本、確定日期紀錄、轉租房東同意｜海外督導 OTC",
- "summaryZh": "韓國租約遺失怎麼補：中介保存 5 年副本、房東留底、居民中心確定日期紀錄；附轉租要房東同意、同意書寫法和押金風險。",
+ "en": "Korea Rent & Living Costs",
+ "titleZh": "韓國租房｜首爾一個月花多少、月租押金、合約補發｜海外督導 OTC",
+ "summaryZh": "首爾留學每月花費：單間、考試院、宿舍月租，吃飯交通和健保；附押金留證、合約丟了怎麼補、轉租要房東同意。",
  "parent": "/zh/services/categories/living/",
- "shareImageZh": "/assets/social/korea-rental-share-20261224.png",
- "socialImageVersion": "v=20261224",
+ "shareImageZh": "/assets/social/korea-rental-share-20261225.png",
+ "socialImageVersion": "v=20261225",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "韓國租房",
  "directory": {
   "title": "韓國租房",
-  "subtitle": "合約補發、轉租規則和押金留證。",
-  "searchPlaceholder": "搜尋 合約、轉租、押金",
+  "subtitle": "首爾每月花費、合約補發、轉租規則和押金留證。",
+  "searchPlaceholder": "搜尋 月租、合約、押金",
   "groupTitle": "韓國租房",
   "tipLabel": "先說清楚",
   "tip": "一般資料整理，不是法律意見。押金或轉租有爭議時，請找韓國律師或法律扶助機構。",
   "tabs": [
+   {
+    "id": "cost",
+    "label": "每月花費"
+   },
    {
     "id": "copy",
     "label": "合約補發"
@@ -38,6 +42,84 @@
    }
   ],
   "cards": [
+   {
+    "tab": "cost",
+    "id": "budget",
+    "title": "每月總數",
+    "region": "首爾留學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">首爾留學生 <i>Monthly budget</i></span><span class=\"ap-v ok\">先看這張</span></p><p class=\"ap-en\">Rent included</p><div class=\"ap-tags\"><span>連房租</span><span>不含學費</span><span>不含押金</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>省著過</dt><dd>考試院或雙人宿舍，約 95–115 萬韓元，折 4,800–5,800 元</dd><dt>住單間</dt><dd>約 150–185 萬韓元，折 7,500–9,300 元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跟家裡談，單間按每月八九千人民幣算，另外備押金。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    "more": "<h4>中文摘要</h4><p>這是 OTC 按本頁各項數字加出來的估算，不是官方標準。省著過：住處約 40–55 萬、吃飯 30–40 萬、交通通訊約 10–12 萬、健保約 8 萬韓元。</p><p>住單間：月租加管理費約 71 萬、吃飯 50–70 萬、交通通訊約 12–15 萬、健保約 8 萬，其餘留作日用和雜費。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://studyinkorea.go.kr/ko/life/livingExpense.do\" target=\"_blank\" rel=\"noopener\">韓國留學官網：生活費</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+   },
+   {
+    "tab": "cost",
+    "id": "studio",
+    "title": "單間月租",
+    "region": "大學附近",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學附近單間 <i>One-room studio</i></span><span class=\"ap-v ok\">最多人租</span></p><p class=\"ap-en\">Rent and maintenance</p><div class=\"ap-tags\"><span>押金制</span><span>管理費另計</span><span>2026 年 7 月</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>月租</dt><dd>平均 62.5 萬韓元，加管理費合共 70.9 萬，折約 3,600 元</dd><dt>押金</dt><dd>一般 1,000 萬韓元，折約 5 萬元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>梨花女大附近最貴，連管理費約 87 萬韓元。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.fnnews.com/news/202610090343485982"
+    },
+    "more": "<h4>中文摘要</h4><p>租房平台「多房」統計首爾 10 所主要大學附近 33 平方米以下單間：2026 年 7 月平均月租 62.5 萬韓元（押金 1,000 萬為準），比上年同月高 7.7%。月租加管理費平均 70.9 萬韓元。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://www.fnnews.com/news/202610090343485982\" target=\"_blank\" rel=\"noopener\">金融新聞：大學區單間月租</a></li></ul>"
+   },
+   {
+    "tab": "cost",
+    "id": "goshiwon",
+    "title": "考試院",
+    "region": "考試院小",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考試院小房 <i>Goshiwon</i></span><span class=\"ap-v ok\">省錢</span></p><p class=\"ap-en\">Small private room</p><div class=\"ap-tags\"><span>房間小</span><span>多數共用廚房</span><span>先看窗戶</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>月租</dt><dd>漢陽大附近約 35–55 萬韓元，折 1,800–2,800 元</dd><dt>新裝修</dt><dd>帶獨立衛浴和窗，再貴 5–15 萬韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剛到首爾先住一兩個月，看熟地方再租單間也可以。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://creatrip.com/en/languagecourse/seriescontent/15173/"
+    },
+    "more": "<h4>中文摘要</h4><p>以漢陽大學首爾校區附近沙斤洞為例，考試院月租約 35–55 萬韓元；新建、有獨立衛浴和對外窗的房間會高 5–15 萬韓元。其他大學區價格不同。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://creatrip.com/en/languagecourse/seriescontent/15173/\" target=\"_blank\" rel=\"noopener\">漢陽大附近住宿比較</a></li></ul>"
+   },
+   {
+    "tab": "cost",
+    "id": "dorm",
+    "title": "學校宿舍",
+    "region": "校內宿舍",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校內宿舍 <i>Dormitory</i></span><span class=\"ap-v ok\">名額有限</span></p><p class=\"ap-en\">Per semester</p><div class=\"ap-tags\"><span>不用押金</span><span>按學期交</span><span>早點報</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>雙人間</dt><dd>梨花女大約 150–200 萬韓元一學期，折 7,500–1 萬元</dd><dt>單人間</dt><dd>約 250–350 萬韓元一學期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>宿舍最省心，錄取後第一時間申請。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://oia.ewha.ac.kr/oia/2264/subview.do"
+    },
+    "more": "<h4>中文摘要</h4><p>梨花女大國際處估算（2025 年 11 月）：校內雙人間每學期約 150–200 萬韓元，單人間約 250–350 萬韓元，不收押金。各校收費和供餐安排不同。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+   },
+   {
+    "tab": "cost",
+    "id": "food",
+    "title": "吃飯交通",
+    "region": "吃和行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">吃和行 <i>Food and transport</i></span><span class=\"ap-v ok\">彈性最大</span></p><p class=\"ap-en\">Meals, subway, bus</p><div class=\"ap-tags\"><span>食堂最省</span><span>外食貴</span><span>地鐵公車</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>自己煮、吃食堂</dt><dd>約 20–30 萬韓元一個月</dd><dt>天天外食</dt><dd>每天約 2.35 萬韓元，一個月約 70 萬</dd><dt>交通</dt><dd>約 5–10 萬韓元一個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會煮飯，一個月能省一兩千人民幣。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://studyinkorea.go.kr/ko/life/livingExpense.do"
+    },
+    "more": "<h4>中文摘要</h4><p>韓國留學官網估算每月伙食 20–30 萬、交通 5–10 萬韓元，學校食堂一餐約 5,000–15,000 韓元。梨花女大按外食估算每天約 23,539 韓元；地鐵 1,650、公車 1,500 韓元一程。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://studyinkorea.go.kr/ko/life/livingExpense.do\" target=\"_blank\" rel=\"noopener\">韓國留學官網：生活費</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+   },
+   {
+    "tab": "cost",
+    "id": "insurance",
+    "title": "健保雜費",
+    "region": "必交的錢",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">必交的錢 <i>Health insurance</i></span><span class=\"ap-v ok\">別漏算</span></p><p class=\"ap-en\">National Health Insurance</p><div class=\"ap-tags\"><span>每月都交</span><span>登錄證</span><span>開學一次性</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>國民健保</dt><dd>2026 年每月 79,310 韓元，折約 400 元</dd><dt>外國人登錄</dt><dd>一次 5 萬韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>健保是必交的，寄帳單到登記地址，搬家要記得改。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://global.seoultech.ac.kr/bound/inbound/living"
+    },
+    "more": "<h4>中文摘要</h4><p>首爾科技大學說明，2026 年留學生國民健康保險每月 79,310 韓元，帳單寄到登記的韓國住址。梨花女大列明外國人登錄費一次 5 萬韓元，書本文具約 30 萬韓元。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://global.seoultech.ac.kr/bound/inbound/living\" target=\"_blank\" rel=\"noopener\">首爾科技大學：留學生生活</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+   },
    {
     "tab": "copy",
     "id": "agent",
