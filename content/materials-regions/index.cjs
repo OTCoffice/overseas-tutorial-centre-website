@@ -1,5 +1,5 @@
 // 材料留學分區資料：asia／europe／world.txt＋materials.json 已核對詳卡 → 各國卡片
-// txt：@分區 #小標 =校名|英文|城市 -課程|英文課程名|學費|學制|語言或成績補充|標籤；*id＝沿用 materials.json 詳卡；£數字、$數字＝公開課程名錄（第三方）
+// txt：@分區 #小標 =校名|英文|城市 -課程|英文課程名|學費|學制|語言或成績補充|標籤；req 可寫「成績:…;英文:…;截止:…」拆成多行，最後一欄放官網頁；*id＝沿用 materials.json 詳卡；£數字、$數字＝公開課程名錄（第三方）
 const fs = require('fs'), path = require('path');
 const base = require('../materials.json'), QS = require('./qs.json'), meta = require('./meta.cjs');
 const BASE = '/zh/subject-planning/materials/', T = '以官網為準';
@@ -14,7 +14,7 @@ for (const f of ['asia', 'europe', 'world']) for (const raw of fs.readFileSync(p
   else if (k === '#') grp = v;
   else if (k === '=') { const [zh, en, loc] = v.split('|'); sch = { zh, en, loc }; }
   else if (k === '*') L.push({ grp, old: v });
-  else if (k === '-') { const [prog, pen, fee, len, req, tag] = v.split('|'); L.push({ grp, ...sch, prog, pen, fee, len, req, tag }); }
+  else if (k === '-') { const [prog, pen, fee, len, req, tag, url] = v.split('|'); L.push({ grp, ...sch, prog, pen, fee, len, req, tag, url }); }
   else throw Error('格式不明：' + l);
 }
 const money = f => { const n = +f.slice(1); return (f[0] === '$' ? '約 US$' : '約 £') + n.toLocaleString('en-US') + '／年（第三方）'; };
@@ -31,9 +31,9 @@ function region(m) {
     const research = /（研究）/.test(r.prog);
     const badge = QS[r.en] ? 'QS 第 ' + QS[r.en] : /^(英語授課|德語為主)$/.test(r.tag || '') ? '' : r.tag || '';
     const prog = `${r.prog} ${r.pen}`;
-    const rows = [['學費', fee], ['學制', r.len || (m.lens || {})[r.grp] || m.len], ['授課', lang], ['背景', research ? '相關學士，先找導師' : m.req], ...(r.req ? [['要求', r.req]] : []), ...(QS[r.en] && r.tag && r.tag !== '英語授課' ? [['類型', r.tag]] : [])];
+    const rows = [['學費', fee], ['學制', r.len || (m.lens || {})[r.grp] || m.len], ['授課', lang], ...(/^成績:/.test(r.req || '') ? r.req.split(';').map(x => { const k = x.indexOf(':'); return [x.slice(0, k), x.slice(k + 1)]; }) : [['背景', research ? '相關學士，先找導師' : m.req], ...(r.req ? [['要求', r.req]] : [])]), ...(QS[r.en] && r.tag && r.tag !== '英語授課' ? [['類型', r.tag]] : [])];
     cards.push({ small: true, tab: g, group: g, id: `${m.slug}-${i}`, title: r.zh, en: r.en, loc: r.loc, badge, prog, rows, chips: [], desc: '',
-      more: `<h4>${esc(r.zh)} ${esc(r.en)}</h4><p>${esc(prog)}</p><ul>${rows.map(([k, v]) => `<li>${k}：${esc(v)}</li>`).join('')}</ul>${third ? '<p>學費取自公開課程名錄，多按匯率折算，遞交前以學校當年公告為準。</p>' : ''}<p>課程名稱、開設情況和截止日每年會變，申請前由 OTC 逐項核對。學校報名費、學費及簽證費另付。</p><p class="cd-source">OTC 整理，日期：2026-12-25。</p>${m.src.length ? `<ul>${m.src.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : ''}`,
+      more: `<h4>${esc(r.zh)} ${esc(r.en)}</h4><p>${esc(prog)}</p><ul>${rows.map(([k, v]) => `<li>${k}：${esc(v)}</li>`).join('')}</ul>${third ? '<p>學費取自公開課程名錄，多按匯率折算，遞交前以學校當年公告為準。</p>' : ''}<p>課程名稱、開設情況和截止日每年會變，申請前由 OTC 逐項核對。學校報名費、學費及簽證費另付。</p><p class="cd-source">${r.url ? '已按學校官網核對' : 'OTC 整理'}，日期：2026-12-25。</p>${r.url ? `<ul><li><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.zh)}官網頁</a></li></ul>` : m.src.length ? `<ul>${m.src.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : ''}`,
       secondary: { label: free ? '免費代辦' : '評估報價', href: wa(`你好，想申請${r.zh}｜${r.prog}\n本科學校及專業：\nGPA（滿分制）：\n雅思／托福：`) } });
   }
   const groups = names.map((n, k) => ({ id: 'g' + (k + 1), label: n, desc: '', heroNote: '', anchor: 'sec-g' + (k + 1) }));
