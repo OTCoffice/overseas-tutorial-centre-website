@@ -133,6 +133,42 @@
         "group": "overview"
       },
       {
+        "id": "korea-vs-china",
+        "tab": "申請概覽",
+        "region": "申請概覽",
+        "title": "保研比較",
+        "group": "overview",
+        "desc": "<p>打算回國工作，手上又有 211 保研，先保住保研；想留韓國，或能錄取首爾大學、高麗大學、延世大學，再認真考慮韓國碩士。韓國還沒錄取前不要放棄保研，部分學校寫明擬錄取後不得放棄。</p>",
+        "primary": {
+          "label": "復旦例子 →",
+          "href": "https://www.toutiao.com/zixun/7534933266248452130"
+        }
+      },
+      {
+        "id": "korea-degree-recognition",
+        "tab": "申請概覽",
+        "region": "申請概覽",
+        "title": "回國認證",
+        "group": "overview",
+        "desc": "<p>韓國正規大學的碩士學位可以申請教育部留學服務中心認證。認證會核對出入境記錄，網課和學期內長期不在韓國會有風險；一年制碩士建議在韓國實際學習滿 8 個月。報名前先查學校是否在認可名單。</p>",
+        "primary": {
+          "label": "認證要點 →",
+          "href": "https://liuxue.xdf.cn/news/chongqing_7996719.shtml"
+        }
+      },
+      {
+        "id": "korea-shanghai-hukou",
+        "tab": "申請概覽",
+        "region": "申請概覽",
+        "title": "上海落戶",
+        "group": "overview",
+        "desc": "<p>世界排名前 50 的學校，畢業後全職到上海工作可直接申請；第 51 至 100 名繳滿 6 個月社保。第三方整理的名單有首爾大學、韓國科學技術院、高麗、延世、成均館、浦項六所，首爾大學和韓國科學技術院屬哪一檔說法不一，以申報系統當期名單為準。</p>",
+        "primary": {
+          "label": "落戶條件 →",
+          "href": "https://www.stemcareergroup.com/blog/shanghai-luohu-2026/"
+        }
+      },
+      {
         "id": "sky-marketing",
         "tab": "學科規劃",
         "region": "行銷碩士 · 三校比較（SKY）",
@@ -1009,7 +1045,7 @@
       {
         "id": "overview",
         "label": "申請流程",
-        "desc": "學制與授課語言"
+        "desc": "學制、授課語言、回國認可"
       },
       {
         "id": "sky",
