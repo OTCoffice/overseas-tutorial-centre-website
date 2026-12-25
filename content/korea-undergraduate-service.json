@@ -2,7 +2,7 @@
  "slug": "korea-undergraduate-application",
  "path": "/zh/services/korea-undergraduate-application/",
  "titleZh": "韓國本科申請｜新生插班、TOPIK、預錄取、學費與獎學金｜海外督導 OTC",
- "summaryZh": "韓國大學本科新生與插班申請：比較學歷、國籍、TOPIK 與英語課程、校考及預錄取條件，準備材料、費用、獎學金與 D-2-2 簽證，了解 OTC 免費代辦適用範圍。",
+ "summaryZh": "韓國大學本科新生與插班申請，職高中專可報院校與學歷認證：比較學歷、國籍、TOPIK 與英語課程、校考及預錄取條件，準備材料、費用、獎學金與 D-2-2 簽證，了解 OTC 免費代辦適用範圍。",
  "socialImageVersion": "v=20261126-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
@@ -11,13 +11,17 @@
  "socialTitleZh": "韓國本科",
  "bodyFormat": "card-directory",
  "name": "韓國本科",
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "directory": {
   "title": "韓國本科",
   "tabs": [
    {
     "id": "schools",
     "label": "院校清單"
+   },
+   {
+    "id": "vocational",
+    "label": "職高可報"
    },
    {
     "id": "overview",
@@ -48,7 +52,7 @@
     "label": "申請服務"
    }
   ],
-  "searchPlaceholder": "搜尋插班、學分、TOPIK",
+  "searchPlaceholder": "搜尋職高、插班、TOPIK",
   "tipLabel": "語言路線",
   "tip": "免 TOPIK 不等於免語言；有條件錄取須另查正式入學、補件期限及簽證條件。",
   "groupTitle": "全部要點",
@@ -181,9 +185,9 @@
     "en": "Ewha Womans University",
     "loc": "首爾 Seoul｜西大門區 Seodaemun-gu",
     "prog": "社會學・傳播・心理等社會科學",
-    "fee": "以官網為準",
+    "fee": "一年級約 ₩631 萬／學期（2026）",
     "len": "4 年制",
-    "req": "新生按簡章；插班要 TOPIK 4",
+    "req": "新生不設韓語等級，畢業前 TOPIK 4；插班 TOPIK 4",
     "tag": "要修禮拜",
     "href": "https://isa.ewha.ac.kr/oisa/1441/subview.do"
    },
@@ -336,6 +340,198 @@
     "req": "多數學科 TOPIK 3 或雅思 5.5／托福 59；部分人文商科須 TOPIK 4 以上",
     "tag": "地方國立",
     "href": "https://en.knu.ac.kr/"
+   },
+   {
+    "id": "voc-jbnu",
+    "tab": "vocational",
+    "group": "voc-main",
+    "region": "職高可報",
+    "title": "媒體傳播",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">全北大學<i>Jeonbuk National University</i></span><span class=\"ap-qs\">QS 2027 第 677</span></p><p class=\"ap-en\">Media Communication</p><div class=\"ap-tags\"><span>韓語授課</span><span>國立大學</span><span>三月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>全州 Jeonju</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">₩201.6 萬／學期（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設均分線；面試滿 60 分合格</dd><dt>語言</dt><dd class=\"ap-score\">TOPIK 2 級起</dd><dt>學歷</dt><dd class=\"ap-yes\">職高可報，附學校信息確認書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有 2 級要先讀兩學期韓語課，有 3 級更順；畢業前要 4 級。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ioffice.jbnu.ac.kr/sites/ioffice/file/2-2%20Korean.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "more": "<p>職業高中二選一：學校開的畢業證明，經省教育廳確認後做海牙認證；或省教育廳開的畢業證明做海牙認證。兩種都要附學校信息確認書。</p><p>2027 年 3 月入學分兩批：2026 年 9 月 21 日至 10 月 2 日、11 月 9 日至 20 日。報名費 ₩80,000。存款證明 ₩1,600 萬以上。</p><p class=\"cd-src\">來源：全北大學 2027 年春季外國人本科簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-kangwon",
+    "tab": "vocational",
+    "group": "voc-main",
+    "region": "職高可報",
+    "title": "影像文化",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">江原大學<i>Kangwon National University</i></span><span class=\"ap-qs\">QS 2027 第 1001–1200</span></p><p class=\"ap-en\">Visual Culture</p><div class=\"ap-tags\"><span>韓語授課</span><span>國立大學</span><span>三月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>春川 Chuncheon</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">約 ₩180 萬／學期（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，綜合審核</dd><dt>語言</dt><dd class=\"ap-score\">TOPIK 3 級</dd><dt>學歷</dt><dd class=\"ap-yes\">中等職業學校可報，附確認書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同校媒體傳播系要 4 級，3 級先報影像文化。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.studyinknu.com/guides/2027-chuncheon-zh.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "more": "<p>中等職業學校二選一：地方教育部門開的畢業證明做海牙認證；或學校開的畢業證明，經省或市教育部門確認後做海牙認證。另交學校信息確認書，表內可選「職業高中」。</p><p>2027 年 3 月入學報名為 2026 年 10 月 26 日至 11 月 20 日。報名費 ₩70,000。存款證明 ₩1,600 萬以上，錄取後才交。影像文化系不能用英語成績申請，也不收插班。</p><p class=\"cd-src\">來源：江原大學春川校區 2027 年外國人本科簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-seokyeong",
+    "tab": "vocational",
+    "group": "voc-main",
+    "region": "職高可報",
+    "title": "廣告影像",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">西京大學<i>Seokyeong University</i></span><span class=\"ap-v tbd\">未入 QS 排名</span></p><p class=\"ap-en\">Advertising, PR and Film</p><div class=\"ap-tags\"><span>韓語授課</span><span>首爾私立</span><span>三月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>首爾 Seoul</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">此系未單列；設計系 ₩454.6 萬／學期</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線</dd><dt>語言</dt><dd class=\"ap-score\">人文社會 TOPIK 3 級；藝術類 2 級</dd><dt>學歷</dt><dd class=\"ap-yes\">職高可報，須網上可查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>3 級首學期減 40%。報名人數不足時此系可能停招，要備第二志願。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://intl.skuniv.ac.kr/notice-detail?id=60395"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "more": "<p>廣告宣傳影像學系在設計與影像學院，只收新生，不收插班。簡章註明會按報名人數決定是否招生。</p><p>校內韓語考試也可代替 TOPIK；用校考或 2 級入學，要修一年韓語必修課。畢業時人文社會要 4 級，藝術類要 3 級。</p><p>2027 年 3 月入學報名為 2026 年 11 月 2 日至 20 日。報名費 ₩200,000。存款證明 ₩2,000 萬以上，分兩次交。</p><p class=\"cd-src\">來源：西京大學 2027 年春季外國人簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-hufs",
+    "tab": "vocational",
+    "group": "voc-reach",
+    "region": "職高可報",
+    "title": "媒體交流",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓國外國語大學<i>Hankuk University of Foreign Studies</i></span><span class=\"ap-qs\">QS 2027 第 620</span></p><p class=\"ap-en\">Media Communication</p><div class=\"ap-tags\"><span>韓語授課</span><span>首爾校區</span><span>三月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>首爾 Seoul</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">首學期 ₩449.6 萬（人文類，2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未設分數線，高中成績供參考</dd><dt>語言</dt><dd class=\"ap-score\">TOPIK 3 級</dd><dt>學歷</dt><dd class=\"ap-yes\">職高可報，須網上可查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有 TOPIK，也可用認可語學堂 3 級結業證。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(CHN)_update.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "more": "<p>分言論資訊、廣告公關品牌、廣播影像新媒體三個專業。</p><p>職業高中、成人中專、技工學校：交人力資源社會保障部網上學歷查詢結果，翻譯公證後做海牙認證。</p><p>2027 年 3 月入學分兩批：2026 年 9 月 1 日至 11 日、10 月 19 日至 11 月 20 日。報名費 ₩158,000。存款證明 ₩2,000 萬以上。</p><p class=\"cd-src\">來源：韓國外國語大學 2027 年 3 月外國人本科簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-ewha",
+    "tab": "vocational",
+    "group": "voc-reach",
+    "region": "職高可報",
+    "title": "傳播媒體",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">梨花女子大學<i>Ewha Womans University</i></span><span class=\"ap-qs\">QS 2027 第 488</span></p><p class=\"ap-en\">Communication and Media</p><div class=\"ap-tags\"><span>韓語授課</span><span>只收女生</span><span>三月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>首爾 Seoul</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">一年級約 ₩631 萬／學期（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">未列分數線，高中成績必交</dd><dt>語言</dt><dd class=\"ap-score\">新生報名不設等級</dd><dt>學歷</dt><dd class=\"ap-yes\">列明職高材料，須網上可查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名不看等級，但入學後未達 3 級會限修專業課，畢業前要 4 級。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "http://isa.ewha.ac.kr/sites/oisa/file/ag_chinese.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "more": "<p>第一年統一在全球化學部修韓語和基礎課，之後才進專業。本科生須修禮拜課學分。</p><p>職業高中、成人中專、技工學校：在人力資源和社會保障部官網查詢電子畢業證書並做海牙認證，只認網上能查真偽的證書。高中成績證明也要海牙認證或領事認證。檢定考試、網校、在家自學學歷不收。</p><p class=\"cd-src\">來源：梨花女子大學 2027 年春季外國人簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-sejong",
+    "tab": "vocational",
+    "group": "voc-reach",
+    "region": "職高可報",
+    "title": "娛樂媒體",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">世宗大學<i>Sejong University</i></span><span class=\"ap-qs\">QS 2027 第 398</span></p><p class=\"ap-en\">Entertainment Media</p><div class=\"ap-tags\"><span>韓語授課</span><span>首爾私立</span><span>三月入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd>首爾 Seoul</dd><dt>學制</dt><dd>4 年</dd><dt>學費</dt><dd class=\"ap-fee\">₩639.2 萬／學期（2026）</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">全學年成績必交</dd><dt>語言</dt><dd class=\"ap-score\">娛樂媒體 2 級；傳媒傳播 4 級</dd><dt>學歷</dt><dd class=\"ap-yes\">職高可報；五年一貫制不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>3 級首學期減 30%。傳媒傳播學費 ₩466.9 萬／學期，但要 4 級。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sos.sejong.ac.kr/pdf/488155/2027%20%EC%A0%84%EA%B8%B0%20%ED%95%99%EB%B6%80%20%EC%A0%95%EC%9B%90%EC%99%B8%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%20(%EC%A4%91%EB%AC%B8).pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "more": "<p>職業高中：人力資源社會保障部網上查詢結果與畢業證明書都做海牙認證，另交全學年成績證明的翻譯公證及認證。</p><p>用 2 級入學，一年內要補修韓語課程。娛樂媒體畢業要 3 級，傳媒傳播要 4 級。</p><p>2027 年 3 月入學分兩批：2026 年 9 月 7 日至 21 日、10 月 22 日至 11 月 13 日。報名費 ₩150,000。存款證明 ₩2,000 萬以上。</p><p class=\"cd-src\">來源：世宗大學 2027 年春季外國人本科簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-flow",
+    "tab": "vocational",
+    "group": "voc-cert",
+    "region": "學歷認證",
+    "title": "認證流程",
+    "wide": true,
+    "steps": [
+     {
+      "label": "查證書",
+      "key": "網上<em>查得到</em>",
+      "text": "先查畢業證能不能在官網核實真偽，查不到就先問原校。",
+      "tag": "先做這步"
+     },
+     {
+      "label": "開證明",
+      "key": "教育部門<em>確認</em>",
+      "text": "全北、江原要教育部門開具或確認的畢業證明。",
+      "tag": "按校而定"
+     },
+     {
+      "label": "做翻譯",
+      "key": "韓文或英文",
+      "text": "畢業證明與三年成績單按簡章翻譯、公證。",
+      "tag": "公證處"
+     },
+     {
+      "label": "海牙認證",
+      "key": "取代<em>領事認證</em>",
+      "text": "多數簡章已寫明用海牙認證，辦在公證書或官方證明上。",
+      "tag": "外事部門"
+     },
+     {
+      "label": "交材料",
+      "key": "附<em>確認書</em>",
+      "text": "部分學校另要學校信息確認書，由母校填寫蓋章。",
+      "tag": "趕報名期"
+     }
+    ],
+    "desc": "<p class=\"ap-hl\"><b>重點：</b>報名期多只有十天到一個月，證書核實和認證要在報名前就辦。</p>",
+    "chips": []
+   },
+   {
+    "id": "voc-highschool",
+    "tab": "vocational",
+    "group": "voc-cert",
+    "region": "職高可報",
+    "title": "職業高中",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">職業高中、技校<i>Vocational High School</i></span><span class=\"ap-v ok\">可以報</span></p><p class=\"ap-en\">Online record plus apostille</p><div class=\"ap-tags\"><span>職業高中</span><span>技工學校</span><span>成人中專</span></div><div class=\"ap-g\"><b>四校看人社網</b><dl><dt>適用</dt><dd>外大、梨花、世宗、西京</dd><dt>要交</dt><dd class=\"ap-yes\">人社部官網查詢結果＋海牙認證</dd><dt>查不到</dt><dd class=\"ap-no\">這幾校不認</dd></dl></div><div class=\"ap-g\"><b>兩校看教育廳</b><dl><dt>適用</dt><dd>全北、江原</dd><dt>要交</dt><dd class=\"ap-yes\">教育部門證明＋海牙認證＋確認書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>各校認的證明不同，選好學校再辦，免得重做。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://international.hufs.ac.kr/sites/international/contents/files/2027spring/HUFS_2027-1_Admission_guide(CHN)_update.pdf"
+    },
+    "more": "<p>外大簡章把成人中專、職業高中、技工學校列為同一類，要求提交人力資源社會保障部網上學歷查詢結果截圖，並做翻譯公證及海牙認證。</p><p>畢業證由教育部門發出、在人社部網站查不到的，要先書面問學校能否按「中專」或「其他高中學歷」一類提交。江原的技校生也用人社部網上查詢件。</p><p class=\"cd-src\">來源：外大、梨花、世宗、西京、全北、江原 2027 年簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-zhongzhuan",
+    "tab": "vocational",
+    "group": "voc-cert",
+    "region": "職高可報",
+    "title": "普通中專",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">普通中專<i>Specialised Secondary School</i></span><span class=\"ap-v ok\">可以報</span></p><p class=\"ap-en\">Education bureau certificate</p><div class=\"ap-tags\"><span>教育部門發證</span><span>網上或紙本</span><span>附確認書</span></div><div class=\"ap-g\"><b>網上證書</b><dl><dt>條件</dt><dd>教育廳／局官網可查真偽</dd><dt>要交</dt><dd class=\"ap-yes\">網上畢業證明＋海牙認證</dd></dl></div><div class=\"ap-g\"><b>紙本證書</b><dl><dt>條件</dt><dd>教育部門開具或蓋章確認</dd><dt>要交</dt><dd class=\"ap-yes\">證明＋海牙認證＋學校信息確認書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>紙本一定要有教育廳或教育局蓋章，只有學校章不夠。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sos.sejong.ac.kr/pdf/488155/2027%20%EC%A0%84%EA%B8%B0%20%ED%95%99%EB%B6%80%20%EC%A0%95%EC%9B%90%EC%99%B8%20%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EB%AA%A8%EC%A7%91%EC%9A%94%EA%B0%95%20(%EC%A4%91%EB%AC%B8).pdf"
+    },
+    "more": "<p>世宗、梨花、西京、外大都把普通中專單列一類：可交地方教育主管部門簽發、網上可查的畢業證明；紙本則要教育部門簽發或確認，並附學校信息確認書。</p><p>世宗另要全學年成績證明的翻譯公證及認證。</p><p class=\"cd-src\">來源：世宗、梨花、西京、外大 2027 年簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
+   },
+   {
+    "id": "voc-exclude",
+    "tab": "vocational",
+    "group": "voc-cert",
+    "region": "職高可報",
+    "title": "先問清楚",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">五年一貫、其他<i>Check before applying</i></span><span class=\"ap-v tbd\">逐校確認</span></p><p class=\"ap-en\">Cases that may be refused</p><div class=\"ap-tags\"><span>五年一貫制</span><span>自學考試</span><span>民辦學校</span></div><div class=\"ap-g\"><b>可能不收</b><dl><dt>五年一貫</dt><dd class=\"ap-no\">世宗寫明不能申請</dd><dt>自學網校</dt><dd class=\"ap-no\">梨花不收檢定、網校學歷</dd></dl></div><div class=\"ap-g\"><b>可補證明</b><dl><dt>民辦學校</dt><dd>畢業證＋海牙認證</dd><dt>另附</dt><dd class=\"ap-yes\">辦學許可證或法人證書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>五年一貫制已拿專科畢業證，可改看插班。</p>",
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "http://isa.ewha.ac.kr/sites/oisa/file/ag_chinese.pdf"
+    },
+    "more": "<p>其他承認高中學歷的學校：外大、梨花、西京要求學校開具的畢業證做海牙認證，並附事業單位法人證書或民辦學校辦學許可證。</p><p>五年一貫制只見世宗簡章寫明不收，其他學校沒寫的要先書面確認。專科畢業後的路線見<a href=\"/zh/services/korea-transfer-application/\">韓國插班</a>。</p><p class=\"cd-src\">來源：世宗、梨花、外大、西京 2027 年簡章；核對日期 2026-12-25。2028 年入學以新簡章為準。</p>"
    },
    {
     "id": "undergrad-1",
@@ -686,7 +882,7 @@
     "group": "g-service"
    }
   ],
-  "footer": "<span id=\"section-8\"></span>資料核對：2026 年 11 月 27 日；院校清單 2026 年 12 月 10 日。院校清單的 QS 為 2027 世界大學綜合排名。各校招生、費用及簽證以當期官方公告為準；結果由院校及主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a> · <a href=\"/apps/korean-self-study/\">韓語自學</a>。",
+  "footer": "<span id=\"section-8\"></span>資料核對：2026 年 11 月 27 日；院校清單 2026 年 12 月 10 日；職高可報 2026 年 12 月 25 日。院校清單的 QS 為 2027 世界大學綜合排名。各校招生、費用及簽證以當期官方公告為準；結果由院校及主管機關審定。<a href=\"/zh/countries/south-korea/\">韓國留學</a> · <a href=\"/apps/korean-self-study/\">韓語自學</a>。",
   "groups": [
    {
     "id": "top",
@@ -720,6 +916,24 @@
     "desc": "雅思申請或 2027 新設通道",
     "heroNote": "雅思 5.5 起",
     "anchor": "sec-en"
+   },
+   {
+    "id": "voc-main",
+    "label": "主攻院校",
+    "desc": "韓語 2–3 級可申，職高生先看這三所；傳媒類為例",
+    "anchor": "sec-voc-main"
+   },
+   {
+    "id": "voc-reach",
+    "label": "衝刺院校",
+    "desc": "首爾名校，收職高但競爭較大",
+    "anchor": "sec-voc-reach"
+   },
+   {
+    "id": "voc-cert",
+    "label": "學歷認證",
+    "desc": "畢業證能不能查到，決定能不能報",
+    "anchor": "sec-voc-cert"
    },
    {
     "id": "g-overview",
@@ -764,6 +978,6 @@
     "anchor": "sec-g-service"
    }
   ],
-  "subtitle": "15 所韓國大學本科：QS 2027 排名、學費、韓語／英語門檻；另附新生、插班、語言、材料、費用、簽證要點。"
+  "subtitle": "15 所韓國大學本科：QS 2027 排名、學費、韓語／英語門檻；另附職高中專可報院校、學歷認證、新生、插班、語言、材料、費用、簽證要點。"
  }
 }
