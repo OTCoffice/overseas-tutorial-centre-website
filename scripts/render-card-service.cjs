@@ -29,7 +29,9 @@ const body = hero + `<main id="directory">${crumb}${st.apHead(renderCardDirector
 let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: a.slug + '-page', lang: 'zh-Hant', locale: 'zh', path: a.route, description: a.summaryZh, image: a.shareImageZh + '?' + a.socialImageVersion, imageWidth: a.socialImageWidth, imageHeight: a.socialImageHeight, imageAlt: a.name, body });
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
-html = html.replace('</head>', st.apcss + st.rulecss + pbcss + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="' + a.parent + '">');
+// a.spans：{分區: 欄寬（12 欄制）}，讓每區卡片剛好排滿一行
+const spans = Object.entries(a.spans || {}).map(([g, n]) => `${X}.cd-grid>.cd-card[data-sec="${g}"]{grid-column:span ${n}}`).join('');
+html = html.replace('</head>', st.apcss + st.rulecss + pbcss + (spans ? '<style>@media(min-width:1001px){' + spans + '}</style>' : '') + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, '<a class="page-parent-link" href="' + a.parent + '">');
 for (const [t, k] of [['評估報價', 'fee'], ['評估報價', 'fee'], ['免費代辦', 'free'], ['價格另議', 'ask']]) html = html.replace(new RegExp(`class="cd-s"([^>]*)>${t}</a>`, 'g'), `class="cd-s pb-${k}"$1>${t}</a>`);
 const d = a.directory, counts = {};
 for (const c of d.cards) counts[c.tab] = (counts[c.tab] || 0) + 1;

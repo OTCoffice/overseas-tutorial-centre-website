@@ -1,0 +1,335 @@
+{
+ "slug": "taiwan-special-admission",
+ "route": "/zh/services/taiwan-special-admission/",
+ "path": "/zh/services/taiwan-special-admission/",
+ "file": "zh/services/taiwan-special-admission/index.html",
+ "checked": "2026-12-25",
+ "count": 18,
+ "name": "特殊選才",
+ "eyebrow": "OTC · 台灣升學",
+ "sub": "新住民子女怎麼報｜備審怎麼寫",
+ "intro": "不看學測，看你做過什麼。新住民子女、經濟弱勢、實驗教育都能報，但每校規定不同：先看身分算哪一類，再寫備審。",
+ "parent": "/zh/services/categories/study/",
+ "parentName": "留學申請",
+ "ask": "你好，想諮詢台灣特殊選才備審。\n身分（新住民子女／中低收等）：\n想報的學校科系：\n入學年度：\n手上有的經歷和成績：",
+ "titleZh": "特殊選才｜新住民子女、經濟弱勢資格與備審寫法：台灣大學 116 學年度簡章對照｜海外督導 OTC",
+ "summaryZh": "台灣大學特殊選才：新住民子女、經濟弱勢身分怎麼認、哪些學校寫明優先錄取、國外交流經歷怎麼放進備審、放棄期限與申請入學銜接。免費初看。",
+ "shareImageZh": "/assets/social/taiwan-special-admission-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "特殊選才",
+ "directory": {
+  "title": "選才目錄",
+  "subtitle": "新住民子女、經濟弱勢怎麼報，備審怎麼寫，各校規定逐條對照。",
+  "searchPlaceholder": "身分、學校、備審",
+  "tipLabel": "先說結論",
+  "tip": "身分列在一起，不代表先收經濟弱勢。有沒有優先，看簡章有沒有寫；沒寫就按分數排。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "id",
+    "label": "身分資格"
+   },
+   {
+    "id": "pri",
+    "label": "優先規定"
+   },
+   {
+    "id": "doc",
+    "label": "備審寫法"
+   },
+   {
+    "id": "time",
+    "label": "時程放棄"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "id",
+    "label": "身分資格",
+    "desc": "能不能報、附什麼證明",
+    "heroNote": "",
+    "anchor": "sec-id"
+   },
+   {
+    "id": "pri",
+    "label": "優先規定",
+    "desc": "簡章有沒有寫優先錄取",
+    "heroNote": "",
+    "anchor": "sec-pri"
+   },
+   {
+    "id": "doc",
+    "label": "備審寫法",
+    "desc": "主軸、交流經歷、文化優勢",
+    "heroNote": "",
+    "anchor": "sec-doc"
+   },
+   {
+    "id": "time",
+    "label": "時程放棄",
+    "desc": "報名、放棄、申請入學",
+    "heroNote": "",
+    "anchor": "sec-time"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費初看、修改、面試",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "i-new",
+    "region": "",
+    "title": "新住民子女",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不同教育資歷 <i>New resident family</i></span><span class=\"ap-v ok\">多數可報</span></p><p class=\"ap-en\">Children of new residents</p><div class=\"ap-tags\"><span>不用中低收</span><span>附戶籍證明</span><span>看簡章</span></div><div class=\"ap-g\"><b>怎麼認</b><dl><dt>身分</dt><dd class=\"ap-yes\">本人或父母為新住民</dd><dt>證明</dt><dd class=\"ap-yes\">戶籍謄本或戶口名簿，六個月內</dd><dt>例子</dt><dd class=\"ap-tbd\">高雄大學 116 簡章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不需要中低收證明也能報，但只是取得報名資格，不等於加分。</p>",
+    "more": "<h4>說明</h4><p>高雄大學 116 學年度簡章把新住民及其子女列入報考對象，證明須在報名截止前上傳，逾期不補。</p><ul><li><a href=\"https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf"
+    }
+   },
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "i-poor",
+    "region": "",
+    "title": "經濟弱勢",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">低收與中低收 <i>Low-income</i></span><span class=\"ap-v ok\">報名費減</span></p><p class=\"ap-en\">Low-income applicants</p><div class=\"ap-tags\"><span>低收</span><span>中低收</span><span>特殊境遇</span></div><div class=\"ap-g\"><b>差在哪</b><dl><dt>報名費</dt><dd class=\"ap-yes\">高雄大學：低收免費，中低收減六成</dd><dt>證明</dt><dd class=\"ap-yes\">縣市政府核發</dd><dt>不算</dt><dd class=\"ap-no\">里長開的清寒證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>經濟弱勢和新住民子女是兩種身分，各附各的證明。</p>",
+    "more": "<h4>說明</h4><p>高雄大學 116 簡章：報名費 800 元，低收入戶免繳，中低收入戶減免 60%。</p><ul><li><a href=\"https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf"
+    }
+   },
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "i-trap",
+    "region": "",
+    "title": "師大分組",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺灣師範大學 <i>NTNU</i></span><span class=\"ap-v tbd\">別報錯組</span></p><p class=\"ap-en\">Two separate tracks</p><div class=\"ap-tags\"><span>一般組</span><span>新住民組</span><span>二選一看清</span></div><div class=\"ap-g\"><b>誰能報</b><dl><dt>新住民組</dt><dd class=\"ap-no\">限歸化取得國籍的本人</dd><dt>新住民子女</dt><dd class=\"ap-yes\">走一般組</dd><dt>考量</dt><dd class=\"ap-tbd\">不同教育資歷優先考量</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新住民子女不能報師大的新住民組，要報一般組。</p>",
+    "more": "<h4>說明</h4><p>臺灣師範大學 116 簡章：新住民組依國籍法歸化者本人適用，不含子女。不同教育資歷者由委員優先考量，但不保證名額，仍要通過學系甄選。</p><ul><li><a href=\"https://www.biol.ntnu.edu.tw/wp-content/uploads/2026/09/116學年度特殊選才招生簡章.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.biol.ntnu.edu.tw/wp-content/uploads/2026/09/116學年度特殊選才招生簡章.pdf"
+    }
+   },
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "i-vision",
+    "region": "",
+    "title": "願景計畫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">十一所國立大學 <i>Vision Programme</i></span><span class=\"ap-v tbd\">逐系看</span></p><p class=\"ap-en\">Extra places for disadvantaged</p><div class=\"ap-tags\"><span>申請入學</span><span>外加名額</span><span>在地優先</span></div><div class=\"ap-g\"><b>115 學年</b><dl><dt>名額</dt><dd class=\"ap-yes\">543 個外加名額</dd><dt>對象</dt><dd class=\"ap-tbd\">多為低收、中低收、特殊境遇</dd><dt>新住民子女</dt><dd class=\"ap-no\">只有少部分校系收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>單純新住民子女先查校系分則，不要以為一定算。</p>",
+    "more": "<h4>說明</h4><p>115 學年度 11 校 155 個系組提供 543 個願景外加名額。高中輔導資料指出對象多為低收、中低收與特殊境遇家庭，少部分校系涵蓋新移民子女。116 名額以簡章為準。</p><ul><li><a href=\"https://www.unews.com.tw/News/Info/10140\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.unews.com.tw/News/Info/10140"
+    }
+   },
+   {
+    "group": "pri",
+    "tab": "pri",
+    "id": "p-ntou",
+    "region": "",
+    "title": "海大優先",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺灣海洋大學 <i>NTOU</i></span><span class=\"ap-v ok\">有寫明</span></p><p class=\"ap-en\">Priority place per department</p><div class=\"ap-tags\"><span>不同教育資歷</span><span>每系一名</span><span>115 簡章</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>優先</dt><dd class=\"ap-yes\">每系優先錄取至多一名</dd><dt>範圍</dt><dd class=\"ap-yes\">二十二個學系都有註明</dd><dt>條件</dt><dd class=\"ap-tbd\">仍要符合學系的才能要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新住民子女和經濟弱勢同屬不同教育資歷，一起競爭這一名。</p>",
+    "more": "<h4>說明</h4><p>115 學年度特殊選才招生資訊表，臺灣海洋大學各系備註寫明不同教育資歷學生優先錄取至多一名。</p><ul><li><a href=\"https://www.hs.ntnu.edu.tw/static/webroot/G165465185691433/application/NN175982205918699.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.hs.ntnu.edu.tw/static/webroot/G165465185691433/application/NN175982205918699.pdf"
+    }
+   },
+   {
+    "group": "pri",
+    "tab": "pri",
+    "id": "p-ntnu",
+    "region": "",
+    "title": "師大考量",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺灣師範大學 <i>NTNU</i></span><span class=\"ap-v tbd\">不保證</span></p><p class=\"ap-en\">Considered, not guaranteed</p><div class=\"ap-tags\"><span>優先考量</span><span>沒有保障名額</span><span>要過甄選</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>怎麼做</dt><dd class=\"ap-yes\">委員優先考量不同教育資歷</dd><dt>名額</dt><dd class=\"ap-no\">沒有固定保障</dd><dt>前提</dt><dd class=\"ap-tbd\">要通過學系甄選</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>身分是輔助，學系還是先看你適不適合。</p>",
+    "more": "<h4>說明</h4><p>臺灣師範大學 116 簡章。</p><ul><li><a href=\"https://www.biol.ntnu.edu.tw/wp-content/uploads/2026/09/116學年度特殊選才招生簡章.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.biol.ntnu.edu.tw/wp-content/uploads/2026/09/116學年度特殊選才招生簡章.pdf"
+    }
+   },
+   {
+    "group": "pri",
+    "tab": "pri",
+    "id": "p-nuk",
+    "region": "",
+    "title": "高大同分",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">高雄大學 <i>NUK</i></span><span class=\"ap-v no\">沒寫優先</span></p><p class=\"ap-en\">No priority clause</p><div class=\"ap-tags\"><span>身分是資格</span><span>按分數排</span><span>同分看面試</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>身分</dt><dd class=\"ap-tbd\">只是報考資格</dd><dt>資工系</dt><dd class=\"ap-yes\">審查五成、面試五成</dd><dt>同分</dt><dd class=\"ap-yes\">先比面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簡章沒寫優先的學校，低收和新住民子女一樣按分數排。</p>",
+    "more": "<h4>說明</h4><p>高雄大學 116 簡章未見不同教育資歷或經濟弱勢優先錄取的規定；同分依各系訂定的項目順序比較。</p><ul><li><a href=\"https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf"
+    }
+   },
+   {
+    "group": "pri",
+    "tab": "pri",
+    "id": "p-read",
+    "region": "",
+    "title": "簡章怎看",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自己查三個詞 <i>How to read</i></span><span class=\"ap-v ok\">五分鐘</span></p><p class=\"ap-en\">Three words to look for</p><div class=\"ap-tags\"><span>優先錄取</span><span>外加名額</span><span>同分參酌</span></div><div class=\"ap-g\"><b>查什麼</b><dl><dt>優先錄取</dt><dd class=\"ap-yes\">有寫幾名、給哪些身分</dd><dt>外加名額</dt><dd class=\"ap-tbd\">看是否限低收、中低收</dd><dt>同分參酌</dt><dd class=\"ap-yes\">看先比面試還是資料</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三個詞都沒出現，就當成一般考生準備。</p>",
+    "more": "<h4>說明</h4><p>身分列在同一欄，不代表學校會先收經濟弱勢；有沒有優先，只看簡章文字。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>"
+   },
+   {
+    "group": "doc",
+    "tab": "doc",
+    "id": "d-main",
+    "region": "",
+    "title": "備審主軸",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先寫能力 <i>What to lead with</i></span><span class=\"ap-v ok\">先寫能力</span></p><p class=\"ap-en\">Lead with ability</p><div class=\"ap-tags\"><span>做過什麼</span><span>學到什麼</span><span>為何讀這系</span></div><div class=\"ap-g\"><b>順序</b><dl><dt>第一</dt><dd class=\"ap-yes\">跟科系有關的成果</dd><dt>第二</dt><dd class=\"ap-yes\">怎麼做到的、遇到什麼難處</dd><dt>第三</dt><dd class=\"ap-tbd\">身分帶來的視角</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>「資源少仍努力」可以寫一段，不要當整份主題。</p>",
+    "more": "<h4>說明</h4><p>這是備審寫作建議，不是學校規定。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>"
+   },
+   {
+    "group": "doc",
+    "tab": "doc",
+    "id": "d-abroad",
+    "region": "",
+    "title": "國外交流",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不用藏 <i>International exchange</i></span><span class=\"ap-v ok\">放心寫</span></p><p class=\"ap-en\">Do not hide it</p><div class=\"ap-tags\"><span>寫清來源</span><span>寫收穫</span><span>連到科系</span></div><div class=\"ap-g\"><b>怎麼寫</b><dl><dt>費用</dt><dd class=\"ap-yes\">公費、補助或獎學金就寫明</dd><dt>內容</dt><dd class=\"ap-yes\">寫你負責什麼、學到什麼</dd><dt>避免</dt><dd class=\"ap-no\">只列去過哪些國家</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>你報的是新住民子女，沒有說自己窮，交流經歷不矛盾。</p>",
+    "more": "<h4>說明</h4><p>不要為了配合弱勢身分刪掉真實經歷，也不要誇大家境困難，面試會追問。這是寫作建議，不是學校規定。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>"
+   },
+   {
+    "group": "doc",
+    "tab": "doc",
+    "id": "d-culture",
+    "region": "",
+    "title": "文化優勢",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">雙語與跨文化 <i>Bicultural strength</i></span><span class=\"ap-v ok\">加分素材</span></p><p class=\"ap-en\">Use what is yours</p><div class=\"ap-tags\"><span>母語</span><span>翻譯</span><span>兩邊生活</span></div><div class=\"ap-g\"><b>可以寫</b><dl><dt>語言</dt><dd class=\"ap-yes\">會不會父母的母語、怎麼用</dd><dt>經驗</dt><dd class=\"ap-yes\">幫家人翻譯、辦事、適應</dd><dt>連結</dt><dd class=\"ap-yes\">跟想讀的科系有什麼關係</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寫一件具體的事，比寫「我是新二代」有力。</p>",
+    "more": "<h4>說明</h4><p>有真實經歷才寫，沒有就不要硬寫。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>"
+   },
+   {
+    "group": "doc",
+    "tab": "doc",
+    "id": "d-files",
+    "region": "",
+    "title": "資料清單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見四件 <i>Documents</i></span><span class=\"ap-v tbd\">看學系</span></p><p class=\"ap-en\">Typical files</p><div class=\"ap-tags\"><span>自傳</span><span>成績單</span><span>成果</span><span>讀書計畫</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>高大資工</dt><dd class=\"ap-yes\">個人資料表、自傳、成績單等</dd><dt>師大物理</dt><dd class=\"ap-yes\">審查六成、口試四成</dd><dt>師大社教</dt><dd class=\"ap-yes\">審查五成、口試五成</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看占比：審查占得重就磨文件，面試占得重就多練。</p>",
+    "more": "<h4>說明</h4><p>高雄大學及臺灣師範大學 116 簡章。</p><ul><li><a href=\"https://www.biol.ntnu.edu.tw/wp-content/uploads/2026/09/116學年度特殊選才招生簡章.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.biol.ntnu.edu.tw/wp-content/uploads/2026/09/116學年度特殊選才招生簡章.pdf"
+    }
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "t-116",
+    "region": "",
+    "title": "報名日程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">116 學年度 <i>2026 entry round</i></span><span class=\"ap-v tbd\">多數已截止</span></p><p class=\"ap-en\">Dates for 116</p><div class=\"ap-tags\"><span>九月到十二月</span><span>放榜到一月</span><span>逐校不同</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>臺灣大學</dt><dd class=\"ap-tbd\">11/11 至 11/20 報名</dd><dt>政治大學</dt><dd class=\"ap-tbd\">11/02 至 11/10 報名</dd><dt>臺北大學</dt><dd class=\"ap-yes\">12/19 甄試，1/8 放榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>高三已錯過的，改走申請入學；高二現在開始存資料。</p>",
+    "more": "<h4>說明</h4><p>116 學年度共 58 校 763 個系組、2,593 個名額。日期為媒體整理，以各校簡章為準。</p><ul><li><a href=\"https://www.unews.com.tw/News/Info/11593\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.unews.com.tw/News/Info/11593"
+    }
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "t-drop",
+    "region": "",
+    "title": "放棄期限",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">錄取之後 <i>After an offer</i></span><span class=\"ap-v no\">別拖</span></p><p class=\"ap-en\">Withdraw in time</p><div class=\"ap-tags\"><span>二月底三月初</span><span>寄放棄書</span><span>影響別的管道</span></div><div class=\"ap-g\"><b>例子</b><dl><dt>高雄大學</dt><dd class=\"ap-no\">116 年 2 月 26 日前</dd><dt>臺灣師範大學</dt><dd class=\"ap-no\">116 年 3 月 3 日前</dd><dt>後果</dt><dd class=\"ap-no\">不能參加當年其他入學管道</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錄取了又想拼申請入學，一定要在期限內放棄。</p>",
+    "more": "<h4>說明</h4><p>兩校 116 簡章均訂有放棄截止日；逾期未放棄，不得參加當學年度其他招生管道。</p><ul><li><a href=\"https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.nuk.edu.tw/var/file/6/1006/img/598/524472697.pdf"
+    }
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "t-next",
+    "region": "",
+    "title": "申請入學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">沒上也有路 <i>Second route</i></span><span class=\"ap-v ok\">再拼一次</span></p><p class=\"ap-en\">Apply again in spring</p><div class=\"ap-tags\"><span>要考學測</span><span>書審面試</span><span>願景名額</span></div><div class=\"ap-g\"><b>銜接</b><dl><dt>文件</dt><dd class=\"ap-yes\">特殊選才的備審可改寫再用</dd><dt>學測</dt><dd class=\"ap-tbd\">要有採計科目的成績</dd><dt>身分</dt><dd class=\"ap-tbd\">願景資格逐系查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩條路用同一批素材，但每系要重寫動機。</p>",
+    "more": "<h4>說明</h4><p>特殊選才已錄取且未放棄者，不能再報申請入學。</p><ul><li><a href=\"https://www.1111.com.tw/news/jobns/168053\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.1111.com.tw/news/jobns/168053"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "x-free",
+    "region": "",
+    "title": "免費初看",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看身分 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free first look</p><div class=\"ap-tags\"><span>看簡章</span><span>看身分</span><span>看素材</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>身分</dt><dd class=\"ap-yes\">你算哪一類、附什麼證明</dd><dt>校系</dt><dd class=\"ap-yes\">哪幾系有寫優先</dd><dt>素材</dt><dd class=\"ap-yes\">哪件事該放前面</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把想報的校系和經歷發來，先幫你排順序。</p>",
+    "more": "<h4>說明</h4><p>初看不收費，不代寫虛構經歷，不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%8F%B0%E7%81%A3%E7%89%B9%E6%AE%8A%E9%81%B8%E6%89%8D%E5%82%99%E5%AF%A9%E3%80%82%0A%E8%BA%AB%E5%88%86%EF%BC%88%E6%96%B0%E4%BD%8F%E6%B0%91%E5%AD%90%E5%A5%B3%EF%BC%8F%E4%B8%AD%E4%BD%8E%E6%94%B6%E7%AD%89%EF%BC%89%EF%BC%9A%0A%E6%83%B3%E5%A0%B1%E7%9A%84%E5%AD%B8%E6%A0%A1%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E5%85%A5%E5%AD%B8%E5%B9%B4%E5%BA%A6%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E7%9A%84%E7%B6%93%E6%AD%B7%E5%92%8C%E6%88%90%E7%B8%BE%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "x-doc",
+    "region": "",
+    "title": "備審修改",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按校系改 <i>Document editing</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Edited per department</p><div class=\"ap-tags\"><span>自傳</span><span>讀書計畫</span><span>成果整理</span></div><div class=\"ap-g\"><b>包括</b><dl><dt>結構</dt><dd class=\"ap-yes\">重排主軸和段落</dd><dt>修改</dt><dd class=\"ap-yes\">逐句改，事實由你提供</dd><dt>報價</dt><dd class=\"ap-tbd\">評估後報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每個系的動機分開寫，不用同一份投到底。</p>",
+    "more": "<h4>說明</h4><p>費用按份數和修改程度，先報價再開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%8F%B0%E7%81%A3%E7%89%B9%E6%AE%8A%E9%81%B8%E6%89%8D%E5%82%99%E5%AF%A9%E3%80%82%0A%E8%BA%AB%E5%88%86%EF%BC%88%E6%96%B0%E4%BD%8F%E6%B0%91%E5%AD%90%E5%A5%B3%EF%BC%8F%E4%B8%AD%E4%BD%8E%E6%94%B6%E7%AD%89%EF%BC%89%EF%BC%9A%0A%E6%83%B3%E5%A0%B1%E7%9A%84%E5%AD%B8%E6%A0%A1%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E5%85%A5%E5%AD%B8%E5%B9%B4%E5%BA%A6%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E7%9A%84%E7%B6%93%E6%AD%B7%E5%92%8C%E6%88%90%E7%B8%BE%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "x-int",
+    "region": "",
+    "title": "面試練習",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">模擬問答 <i>Mock interview</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Interview practice</p><div class=\"ap-tags\"><span>追問經歷</span><span>科系題</span><span>表達</span></div><div class=\"ap-g\"><b>練什麼</b><dl><dt>身分題</dt><dd class=\"ap-yes\">怎麼自然地說家庭背景</dd><dt>經歷題</dt><dd class=\"ap-yes\">每件事講得出細節</dd><dt>科系題</dt><dd class=\"ap-yes\">為什麼是這個系</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>備審寫了什麼，面試就會問什麼。</p>",
+    "more": "<h4>說明</h4><p>按時數安排，先報價再開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以當年度簡章為準。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%8F%B0%E7%81%A3%E7%89%B9%E6%AE%8A%E9%81%B8%E6%89%8D%E5%82%99%E5%AF%A9%E3%80%82%0A%E8%BA%AB%E5%88%86%EF%BC%88%E6%96%B0%E4%BD%8F%E6%B0%91%E5%AD%90%E5%A5%B3%EF%BC%8F%E4%B8%AD%E4%BD%8E%E6%94%B6%E7%AD%89%EF%BC%89%EF%BC%9A%0A%E6%83%B3%E5%A0%B1%E7%9A%84%E5%AD%B8%E6%A0%A1%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E5%85%A5%E5%AD%B8%E5%B9%B4%E5%BA%A6%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E7%9A%84%E7%B6%93%E6%AD%B7%E5%92%8C%E6%88%90%E7%B8%BE%EF%BC%9A"
+    }
+   }
+  ]
+ },
+ "spans": {
+  "id": 3,
+  "pri": 3,
+  "doc": 3,
+  "time": 4,
+  "svc": 4
+ }
+}

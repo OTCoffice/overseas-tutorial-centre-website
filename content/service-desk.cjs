@@ -124,6 +124,7 @@ const groups=[
       ["神學宗教","/zh/services/theology-religious-studies/","拉丁文入門、牛津網上神學課，英國、魯汶、港台與北美神學及宗教研究課程。"],
       ["台灣碩士","/zh/services/taiwan-masters/","外國生、港澳生、僑生到台灣讀碩士：北中南 16 所學費與申請時程。"],
       ["科大分流","/zh/services/hkust-business-major/","香港科技大學商學院選主修：11 科最低要求、排序方法、名額與收分參考。"],
+      ["特殊選才","/zh/services/taiwan-special-admission/","台灣大學特殊選才：新住民子女、經濟弱勢資格，優先錄取規定，備審寫法與放棄期限。"],
       ["台灣商管","/zh/services/taiwan-business-gsat/","學測個人申請：輔大等 8 校 33 個商管系，去年級分與今年倍率。"],
       ["組織心理","/zh/services/uk-organisational-psychology/","倫敦國王學院組織精神與心理，和曼徹斯特、伯貝克等同類課程比較。"],
       ["轉讀牙醫","/zh/services/medicine-to-dentistry/","義大利臨床轉牙醫：高年級名額，以及英德澳加執照承認。"],
