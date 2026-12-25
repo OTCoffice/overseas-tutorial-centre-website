@@ -1,0 +1,189 @@
+{
+ "slug": "nyu-shanghai-duke-kunshan",
+ "path": "/zh/services/nyu-shanghai-duke-kunshan/",
+ "name": "上紐昆杜",
+ "en": "NYU Shanghai & Duke Kunshan",
+ "titleZh": "上海紐約大學、昆山杜克大學本科申請｜中國籍、港澳台、外籍誰能申，要不要高考，2027 年截止｜海外督導 OTC",
+ "summaryZh": "上海紐約大學和昆山杜克大學不是只收外籍。按護照分三條路：大陸學生要高考，港澳台可用聯招、學測或文憑試，外籍走通用申請。",
+ "parent": "/zh/services/categories/study/",
+ "shareImageZh": "/assets/social/nyu-shanghai-duke-kunshan-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "上紐昆杜",
+ "directory": {
+  "title": "上紐昆杜",
+  "subtitle": "看護照，不看高中在哪裡讀。",
+  "searchPlaceholder": "搜尋 高考、港澳台、截止",
+  "groupTitle": "上紐昆杜",
+  "tipLabel": "先說清楚",
+  "tip": "2027 年入學資料；身份認定以兩校招生辦公室答覆為準。",
+  "tabs": [
+   {
+    "id": "who",
+    "label": "誰能申請"
+   },
+   {
+    "id": "nyu",
+    "label": "上海紐約"
+   },
+   {
+    "id": "dku",
+    "label": "昆山杜克"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "who",
+    "id": "cn",
+    "title": "大陸學生",
+    "region": "大陸學生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國內地護照 <i>Mainland Chinese</i></span><span class=\"ap-v ok\">能申請</span></p><p class=\"ap-en\">Gaokao is required</p><div class=\"ap-tags\"><span>要高考</span><span>綜合評價</span></div><div class=\"ap-g\"><b>兩校一樣</b><dl><dt>必須</dt><dd>參加當年高考</dd><dt>不能</dt><dd>只用 AP、A-Level、IB 代替</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本地學生不但能申，還是兩校的大多數。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng"
+    },
+    "more": "<h4>中文摘要</h4><p>上海紐約大學 2027 年面向全國招收 280 名大陸學生，須符合高考報名條件並參加 2027 年高考；昆山杜克大學 2027 年計劃招收內地新生 385 人。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng\" target=\"_blank\" rel=\"noopener\">上海紐約大學：2027 年招生簡章（大陸學生）</a></li></ul>"
+   },
+   {
+    "tab": "who",
+    "id": "hmt",
+    "title": "港澳台生",
+    "region": "港澳台生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">港澳台及華僑 <i>Hong Kong, Macao, Taiwan</i></span><span class=\"ap-v ok\">能申請</span></p><p class=\"ap-en\">JEE, GSAT or HKDSE</p><div class=\"ap-tags\"><span>不用高考</span><span>三選一</span></div><div class=\"ap-g\"><b>三種考試</b><dl><dt>一</dt><dd>全國聯招</dd><dt>二</dt><dd>台灣學測</dd><dt>三</dt><dd>香港中學文憑試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>走中國籍的申請系統，不是外籍的通用申請。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-gang-ao-tai-xue-sheng"
+    },
+    "more": "<h4>中文摘要</h4><p>上海紐約大學港澳台學生簡章：須參加聯招考試、台灣學測或香港中學文憑考試；2027 年網申於 2027 年 1 月 1 日截止。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-gang-ao-tai-xue-sheng\" target=\"_blank\" rel=\"noopener\">上海紐約大學：2027 年招生簡章（港澳台學生）</a></li></ul>"
+   },
+   {
+    "tab": "who",
+    "id": "intl",
+    "title": "外籍學生",
+    "region": "外籍學生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">外國護照 <i>International</i></span><span class=\"ap-v ok\">能申請</span></p><p class=\"ap-en\">Common App route</p><div class=\"ap-tags\"><span>通用申請</span><span>不用高考</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>國籍</dt><dd>非中國籍，持外國護照</dd><dt>高中</dt><dd>在哪裡讀都可以</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在國際學校讀書但拿中國護照的，不算外籍。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.dukekunshan.edu.cn/en/international-student-application-eligibility/"
+    },
+    "more": "<h4>中文摘要</h4><p>昆山杜克大學說明：只持有大陸、港澳或台灣護照者，不論高中在哪裡讀、讀甚麼課程，都要走中國學生的申請程序。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://admissions.dukekunshan.edu.cn/en/international-student-application-eligibility/\" target=\"_blank\" rel=\"noopener\">昆山杜克大學：國際學生資格</a></li></ul>"
+   },
+   {
+    "tab": "who",
+    "id": "dual",
+    "title": "入籍華裔",
+    "region": "入籍華裔",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">父母曾是中國籍 <i>Chinese heritage</i></span><span class=\"ap-v tbd\">逐條核對</span></p><p class=\"ap-en\">The 4-4-2 rule</p><div class=\"ap-tags\"><span>護照四年</span><span>海外兩年</span></div><div class=\"ap-g\"><b>要符合</b><dl><dt>護照</dt><dd>持外國護照滿四年</dd><dt>居住</dt><dd>入學年 4 月 30 日前四年內，在境外住滿兩年</dd><dt>曾是中國籍</dt><dd>另交註銷證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年住滿九個月才算一整年，先查出入境紀錄。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shanghai.nyu.edu/node/28864"
+    },
+    "more": "<h4>中文摘要</h4><p>上海紐約大學引用教育部規定：出生即取得外國籍但父母一方當時為中國公民，或由中國籍轉為外國籍者，須持外國護照滿四年，並於入學年 4 月 30 日前四年內在中國境外居住兩年以上。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://shanghai.nyu.edu/node/28864\" target=\"_blank\" rel=\"noopener\">上海紐約大學：國際與中國學生招生</a></li></ul>"
+   },
+   {
+    "tab": "nyu",
+    "id": "nyudl",
+    "title": "上紐截止",
+    "region": "上紐截止",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國籍 <i>NYU Shanghai deadline</i></span><span class=\"ap-v no\">1 月 1 日</span></p><p class=\"ap-en\">One round only</p><div class=\"ap-tags\"><span>只有一輪</span><span>不補錄</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>網申和文書</dt><dd>1 月 1 日</dd><dt>成績單、英文、視頻面試</dt><dd>1 月 15 日</dd><dt>申請費</dt><dd>300 元人民幣</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>比去年早了一個月，錯過就等明年。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng"
+    },
+    "more": "<h4>中文摘要</h4><p>2027 年本科申請系統 2027 年 1 月 1 日截止；成績單、英文成績和視頻面試 1 月 15 日前完成；申請費 300 元，不退。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng\" target=\"_blank\" rel=\"noopener\">上海紐約大學：2027 年招生簡章（大陸學生）</a></li></ul>"
+   },
+   {
+    "tab": "nyu",
+    "id": "nyuhow",
+    "title": "上紐錄取",
+    "region": "上紐錄取",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三項合看 <i>How it selects</i></span><span class=\"ap-v ok\">不只看高考</span></p><p class=\"ap-en\">Records, Candidate Weekend, gaokao</p><div class=\"ap-tags\"><span>校園日</span><span>全英文</span></div><div class=\"ap-g\"><b>看甚麼</b><dl><dt>材料</dt><dd>高中成績和文書</dd><dt>校園日</dt><dd>春季，全程英文</dd><dt>高考</dt><dd>至少過省一本線</dd></dl></div><div class=\"ap-g\"><b>英文</b><dl><dt>考試</dt><dd>托福、雅思、多鄰國、培生或劍橋</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校沒公布英文最低分，先考一次交上去。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng"
+    },
+    "more": "<h4>中文摘要</h4><p>上海紐約大學結合高中學業、校園日活動和高考成績錄取；高考須達生源省份本科第一批控制線。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng\" target=\"_blank\" rel=\"noopener\">上海紐約大學：2027 年招生簡章（大陸學生）</a></li></ul>"
+   },
+   {
+    "tab": "nyu",
+    "id": "nyufee",
+    "title": "上紐學費",
+    "region": "上紐學費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國學生 <i>Tuition</i></span><span class=\"ap-v ok\">按人民幣</span></p><p class=\"ap-en\">For Chinese students</p><div class=\"ap-tags\"><span>前兩年</span><span>後兩年</span></div><div class=\"ap-g\"><b>每年</b><dl><dt>大一、大二</dt><dd><span class=\"ap-fee\">200,000 元</span></dd><dt>大三、大四</dt><dd><span class=\"ap-fee\">230,000 元</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>住宿、生活費和海外學期開支另算。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng"
+    },
+    "more": "<h4>中文摘要</h4><p>大陸學生學費：第一、二學年每年 200,000 元人民幣，第三、四學年每年 230,000 元；海外學習期間學費不變，生活費自理。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://shanghai.nyu.edu/cn/page/shang-hai-niu-yue-da-xue2027-nian-ben-ke-zhao-sheng-jian-zhang-zhong-guo-da-lu-xue-sheng\" target=\"_blank\" rel=\"noopener\">上海紐約大學：2027 年招生簡章（大陸學生）</a></li></ul>"
+   },
+   {
+    "tab": "nyu",
+    "id": "nyucampus",
+    "title": "三個校區",
+    "region": "三個校區",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">外籍通用申請 <i>Three campuses</i></span><span class=\"ap-v ok\">可一起選</span></p><p class=\"ap-en\">One Common App, three campuses</p><div class=\"ap-tags\"><span>紐約</span><span>阿布扎比</span><span>上海</span></div><div class=\"ap-g\"><b>外籍生</b><dl><dt>同一份</dt><dd>通用申請可選一個或多個校區</dd><dt>中國籍</dt><dd>上海校區要另走中國學生系統</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中國護照在通用申請裡勾上海，會走錯通道。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://shanghai.nyu.edu/cn/page/zhao-sheng-zheng-ce"
+    },
+    "more": "<h4>中文摘要</h4><p>上海紐約大學招生政策：以國際生身份入學者，必須為非中國籍公民並持有效外國護照。通用申請可申請紐約大學三個校區中的一個或多個。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://shanghai.nyu.edu/cn/page/zhao-sheng-zheng-ce\" target=\"_blank\" rel=\"noopener\">上海紐約大學：招生政策</a></li></ul>"
+   },
+   {
+    "tab": "dku",
+    "id": "dkucn",
+    "title": "昆杜大陸生",
+    "region": "昆杜大陸生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">內地 <i>Mainland route</i></span><span class=\"ap-v ok\">22 省市</span></p><p class=\"ap-en\">Comprehensive evaluation</p><div class=\"ap-tags\"><span>385 人</span><span>綜合評價</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>名額</dt><dd>385 人</dd><dt>省份</dt><dd>22 個省（區、市）</dd><dt>學費</dt><dd><span class=\"ap-fee\">約 210,000 元／年（第三方）</span></dd></dl></div><div class=\"ap-g\"><b>截止</b><dl><dt>日期</dt><dd>以簡章為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先查你的省份在不在 22 個之內。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.dukekunshan.edu.cn/application-requirements/"
+    },
+    "more": "<h4>中文摘要</h4><p>昆山杜克大學 2027 年面向 22 個省（區、市）招生，計劃招收內地本科新生 385 人；所有內地學生須經學校網上系統提交申請並參加高考。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://admissions.dukekunshan.edu.cn/application-requirements/\" target=\"_blank\" rel=\"noopener\">昆山杜克大學：網上申請</a></li></ul>"
+   },
+   {
+    "tab": "dku",
+    "id": "dkuin",
+    "title": "昆杜外籍生",
+    "region": "昆杜外籍生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">外國護照 <i>International route</i></span><span class=\"ap-v ok\">1 月 4 日</span></p><p class=\"ap-en\">Regular decision deadline</p><div class=\"ap-tags\"><span>通用申請</span><span>美東時間</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>提前輪</dt><dd>2026 年 11 月 2 日，已過</dd><dt>常規輪</dt><dd><strong>2027 年 1 月 4 日</strong></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>截止按美國東部時間晚上 11:59，中國時間是 5 日中午。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/"
+    },
+    "more": "<h4>中文摘要</h4><p>昆山杜克大學國際學生：提前申請 2026 年 11 月 2 日截止，常規申請 2027 年 1 月 4 日截止（美東時間 23:59）。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://admissions.dukekunshan.edu.cn/en/how-to-apply/\" target=\"_blank\" rel=\"noopener\">昆山杜克大學：如何申請</a></li></ul>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "免費初評",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看護照 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Which route fits</p><div class=\"ap-tags\"><span>護照</span><span>出入境</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>身份</dt><dd>走哪條路</dd><dt>時間</dt><dd>還趕不趕得上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>說一下護照、現在幾年級、讀甚麼課程。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "申請協助",
+    "region": "申請協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">文書和面試 <i>Application support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Essays and interviews</p><div class=\"ap-tags\"><span>文書</span><span>視頻面試</span><span>校園日</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>文書</dt><dd>構思和修改</dd><dt>面試</dt><dd>視頻面試、校園日模擬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾錄取；身份認定由學校和主管部門決定。</p>"
+   }
+  ]
+ }
+}

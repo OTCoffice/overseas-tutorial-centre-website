@@ -1,0 +1,202 @@
+{
+ "slug": "us-military-college",
+ "path": "/zh/services/us-military-college/",
+ "name": "美國軍校",
+ "en": "US Military Colleges",
+ "titleZh": "美國軍校留學｜色岱爾、北喬治亞大學四年制：台灣軍校公費甄選、自費申請、英文、體能與費用｜海外督導 OTC",
+ "summaryZh": "台灣學生去色岱爾軍校、北喬治亞大學：軍校生公費甄選怎麼走，一般學生能不能自費申請，英文、體能、作息和費用。",
+ "parent": "/zh/services/categories/study/",
+ "shareImageZh": "/assets/social/us-military-college-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "美國軍校",
+ "directory": {
+  "title": "美國軍校",
+  "subtitle": "先分清公費甄選還是自費，條件完全不同。",
+  "searchPlaceholder": "搜尋 體能、托福、費用",
+  "groupTitle": "美國軍校",
+  "tipLabel": "先說清楚",
+  "tip": "公費甄選條件各軍種、各年度不同，以學校教務處當年公告為準。",
+  "tabs": [
+   {
+    "id": "way",
+    "label": "兩條路線"
+   },
+   {
+    "id": "school",
+    "label": "兩校條件"
+   },
+   {
+    "id": "life",
+    "label": "生活體能"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "way",
+    "id": "gov",
+    "title": "公費甄選",
+    "region": "公費甄選",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">在學軍校生 <i>Government funded</i></span><span class=\"ap-v ok\">校內甄選</span></p><p class=\"ap-en\">For cadets already enrolled</p><div class=\"ap-tags\"><span>先入學</span><span>校內選拔</span><span>公費</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>對象</dt><dd>台灣各官校在學生</dd><dt>陸官可去</dt><dd>西點、維吉尼亞、色岱爾、威爾猛、北喬治亞</dd><dt>形式</dt><dd>四年全時或一學期交流</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問教務處當年開哪幾所、幾個名額。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rocma.edu.tw/examinee/linkbjmfvzom"
+    },
+    "more": "<h4>中文摘要</h4><p>陸軍官校招生頁說明，可與美國西點、維吉尼亞、威爾猛、色岱爾軍校及北喬治亞大學等進行四年全時進修或短期交流。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.rocma.edu.tw/examinee/linkbjmfvzom\" target=\"_blank\" rel=\"noopener\">陸軍軍官學校</a></li></ul>"
+   },
+   {
+    "tab": "way",
+    "id": "time",
+    "title": "甄選時程",
+    "region": "甄選時程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">空官例子 <i>Selection calendar</i></span><span class=\"ap-v ok\">一年級就選</span></p><p class=\"ap-en\">Air Force Academy example</p><div class=\"ap-tags\"><span>九月開始</span><span>四月甄選</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>九月</dt><dd>入學後編英文專精班</dd><dt>九至十二月</dt><dd>自費補托福、學術測驗</dd><dt>隔年四月</dt><dd>維吉尼亞、色岱爾甄選</dd><dt>七月</dt><dd>核定名單，八月赴美</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文要在一年級上學期就考出來，拖到下學期就晚了。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rocafa.edu.tw/sub/content/index.asp?Parser=1%2C21%2C504%2C727%2C169%2C181"
+    },
+    "more": "<h4>中文摘要</h4><p>空軍官校國外軍校甄選流程：新生入學當年九月成立英文專精班；隔年四月辦理維吉尼亞、色岱爾甄選；七月國防部核定名單；八月赴美。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.rocafa.edu.tw/sub/content/index.asp?Parser=1%2C21%2C504%2C727%2C169%2C181\" target=\"_blank\" rel=\"noopener\">空軍軍官學校：國外軍校甄選流程（2026 年 3 月更新）</a></li></ul>"
+   },
+   {
+    "tab": "way",
+    "id": "cond",
+    "title": "甄選條件",
+    "region": "甄選條件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海官例子 <i>Selection criteria</i></span><span class=\"ap-v tbd\">各校不同</span></p><p class=\"ap-en\">Naval Academy example</p><div class=\"ap-tags\"><span>托福</span><span>智測</span><span>體育</span></div><div class=\"ap-g\"><b>海官列明</b><dl><dt>英文</dt><dd>托福 61 或 SAT 890 以上</dd><dt>智力測驗</dt><dd>100 分以上</dd><dt>年齡</dt><dd>18 至 23 歲</dd><dt>第一學年</dt><dd>學業、體育 70，英文 80，各科及格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這是報名底線，實際錄取者的英文通常高很多。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rocna.edu.tw/tw/Recruit.php?progId=REC005&cms=cms_522"
+    },
+    "more": "<h4>中文摘要</h4><p>海軍官校列出赴美國海軍官校、維吉尼亞、色岱爾的條件：托福 61 分或 SAT 890 分以上；智力測驗 100 分以上；18 至 23 歲；第一學年學業及體育平均 70 分以上、英文 80 分以上且各科及格；以上均公費支應。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.rocna.edu.tw/tw/Recruit.php?progId=REC005&cms=cms_522\" target=\"_blank\" rel=\"noopener\">海軍軍官學校：福利與進修</a></li></ul>"
+   },
+   {
+    "tab": "way",
+    "id": "self",
+    "title": "自費申請",
+    "region": "自費申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一般學生 <i>Self-funded</i></span><span class=\"ap-v ok\">可以申請</span></p><p class=\"ap-en\">International student route</p><div class=\"ap-tags\"><span>學生簽證</span><span>不必從軍</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>身分</dt><dd>以國際學生申請本科</dd><dt>加入</dt><dd>同樣編入學生軍團</dd><dt>畢業</dt><dd>外國學生不因此成為美軍軍官</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不是軍校生也能去，但學費自己出，先算四年總額。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.citadel.edu/corps/wp-content/uploads/sites/27/Intl-Student-Checklist-Undergrad-2026-v3.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>色岱爾設有國際本科生入學清單：網申、高中成績單英譯、英文成績、財力證明，錄取後申請 F-1 學生簽證。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.citadel.edu/corps/wp-content/uploads/sites/27/Intl-Student-Checklist-Undergrad-2026-v3.pdf\" target=\"_blank\" rel=\"noopener\">色岱爾：2026 年國際本科生清單</a></li></ul>"
+   },
+   {
+    "tab": "school",
+    "id": "cit",
+    "title": "色岱爾",
+    "region": "色岱爾",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南卡羅來納州 <i>The Citadel</i></span><span class=\"ap-v ok\">可自費</span></p><p class=\"ap-en\">Charleston, South Carolina</p><div class=\"ap-tags\"><span>查爾斯頓</span><span>學生軍團</span></div><div class=\"ap-g\"><b>入學</b><dl><dt>語言</dt><dd>雅思 6.0（單項 5.5）；托福 69</dd><dt>成績</dt><dd>未設公開分數線；學測可不交</dd><dt>保險</dt><dd>須有美國醫療保險</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>一年約</dt><dd><span class=\"ap-fee\">US$60,402（2025/26 新生）</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>費用含學費、食宿、制服和書本；四年要另抓漲幅。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://citadel.edu/corps/wp-content/uploads/sites/27/UISIS-Form-2025-v2.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>色岱爾國際學生財力表估算 2025/26 學年國際新生總費用 60,402 美元：學雜費 40,286、生活費 10,375、書本制服等 9,741。英文門檻見 2026 年國際本科生清單。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://citadel.edu/corps/wp-content/uploads/sites/27/UISIS-Form-2025-v2.pdf\" target=\"_blank\" rel=\"noopener\">色岱爾：國際學生財力表</a></li></ul>"
+   },
+   {
+    "tab": "school",
+    "id": "ung",
+    "title": "北喬治亞",
+    "region": "北喬治亞",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">喬治亞州 <i>University of North Georgia</i></span><span class=\"ap-v ok\">可自費</span></p><p class=\"ap-en\">Dahlonega, Georgia</p><div class=\"ap-tags\"><span>州立大學</span><span>軍民同校</span></div><div class=\"ap-g\"><b>入學</b><dl><dt>語言</dt><dd>雅思 6.5；托福 79（新制 4.0）</dd><dt>成績</dt><dd>高中成績單須經認證機構評估</dd><dt>財力</dt><dd>本科約 US$43,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校一半以上是一般學生，軍團生活和普通大學並存。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ung.edu/undergraduate-admissions/international-student.php"
+    },
+    "more": "<h4>中文摘要</h4><p>北喬治亞大學國際學生頁：本科英文要求托福 79（2026 年起新制 4.0）或雅思 6.5；報名費 40 美元；本科須提出約 43,000 美元財力證明。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ung.edu/undergraduate-admissions/international-student.php\" target=\"_blank\" rel=\"noopener\">北喬治亞大學：國際學生</a></li></ul>"
+   },
+   {
+    "tab": "school",
+    "id": "ungfee",
+    "title": "軍團費用",
+    "region": "軍團費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">北喬治亞 <i>Cadet costs</i></span><span class=\"ap-v tbd\">先問清</span></p><p class=\"ap-en\">Is the waiver open to you?</p><div class=\"ap-tags\"><span>制服</span><span>食宿</span></div><div class=\"ap-g\"><b>2025/26 學年</b><dl><dt>一年</dt><dd><span class=\"ap-fee\">US$23,768</span></dd><dt>含</dt><dd>學費、住宿、伙食、書本、制服</dd><dt>外州學生</dt><dd>按本州學費</dd></dl></div><div class=\"ap-g\"><b>國際學生</b><dl><dt>是否適用</dt><dd>學校頁面沒寫明，要去信確認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩萬多美元是給外州學生的算法，別直接當成自己的預算。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ung.edu/military-college-admissions/costs-financial-aid/costs-for-cadets.php"
+    },
+    "more": "<h4>中文摘要</h4><p>北喬治亞大學軍團費用頁：2025/26 學年合計 23,768 美元；外州學員按州內學費計。頁面沒有說明國際學生是否適用。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ung.edu/military-college-admissions/costs-financial-aid/costs-for-cadets.php\" target=\"_blank\" rel=\"noopener\">北喬治亞大學：軍團費用</a></li></ul>"
+   },
+   {
+    "tab": "school",
+    "id": "sem",
+    "title": "一學期交流",
+    "region": "一學期交流",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">北喬治亞 <i>Semester exchange</i></span><span class=\"ap-v ok\">走校際協議</span></p><p class=\"ap-en\">Needs an academy agreement</p><div class=\"ap-tags\"><span>十二學分</span><span>軍事課</span></div><div class=\"ap-g\"><b>要備</b><dl><dt>母校</dt><dd>已簽協議並出具同意函</dd><dt>體檢</dt><dd>一年內，醫師簽名</dd><dt>簽證</dt><dd>J-1</dd><dt>課業</dt><dd>至少 12 學分，含軍事課和體能課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想先試水溫，交流一學期比直接四年穩。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ung.edu/global-military-programs/military-semester-exchange-program.php"
+    },
+    "more": "<h4>中文摘要</h4><p>北喬治亞大學軍校學期交換：母校須與該校簽有協議；非北約國家學員以 J-1 入境；每學期至少修 12 學分，含一門軍事科學課與軍事體能課；開學前一週報到。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://ung.edu/global-military-programs/military-semester-exchange-program.php\" target=\"_blank\" rel=\"noopener\">北喬治亞大學：軍校學期交換</a></li></ul>"
+   },
+   {
+    "tab": "life",
+    "id": "fit",
+    "title": "體能標準",
+    "region": "體能標準",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">色岱爾 <i>Fitness test</i></span><span class=\"ap-v ok\">每學期測</span></p><p class=\"ap-en\">Push-ups, plank, 1.5-mile run</p><div class=\"ap-tags\"><span>伏地挺身</span><span>棒式</span><span>跑步</span></div><div class=\"ap-g\"><b>一點五哩及格</b><dl><dt>男 17–19 歲</dt><dd>12 分 45 秒</dd><dt>女 17–19 歲</dt><dd>15 分 00 秒</dd></dl></div><div class=\"ap-g\"><b>沒過</b><dl><dt>後果</dt><dd>週二、週五補訓，不能外宿，不能任幹部</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出發前先把一點五哩（約 2.4 公里）練到及格線內。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.citadel.edu/commandant/wp-content/uploads/sites/96/Chapter-1-Section-5-Citadel-Physical-Readiness-Program-Leonard-1-August-2025.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>色岱爾體能規定（2025 年 8 月）：每學期測驗一次，含手離地伏地挺身、棒式和 1.5 哩跑；未達標者列為體能不足，參加補救訓練並限制外宿和職務；畢業學年兩學期都要通過。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.citadel.edu/commandant/wp-content/uploads/sites/96/Chapter-1-Section-5-Citadel-Physical-Readiness-Program-Leonard-1-August-2025.pdf\" target=\"_blank\" rel=\"noopener\">色岱爾：體能準備計畫</a></li></ul>"
+   },
+   {
+    "tab": "life",
+    "id": "day",
+    "title": "一天作息",
+    "region": "一天作息",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">北喬治亞 <i>Daily routine</i></span><span class=\"ap-v ok\">清晨出操</span></p><p class=\"ap-en\">Morning PT, then classes</p><div class=\"ap-tags\"><span>週一三五</span><span>五點半</span></div><div class=\"ap-g\"><b>台灣學生報告</b><dl><dt>出操</dt><dd>每週三次，05:30–07:00 或 06:30–08:00</dd><dt>課業</dt><dd>跟一般學生一起上</dd><dt>自律</dt><dd>成績太低、體能不過會被淘汰</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>比台灣軍校自由，但沒人盯你，自律最重要。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10603227/001"
+    },
+    "more": "<h4>中文摘要</h4><p>陸軍官校 2016 年赴北喬治亞大學交流學生返國報告記述的作息與體能活動；年份較早，現況以學校為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10603227/001\" target=\"_blank\" rel=\"noopener\">公務出國報告資訊網</a></li></ul>"
+   },
+   {
+    "tab": "life",
+    "id": "report",
+    "title": "過來人報告",
+    "region": "過來人報告",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費可看 <i>Official trip reports</i></span><span class=\"ap-v ok\">值得先看</span></p><p class=\"ap-en\">Taiwan government report archive</p><div class=\"ap-tags\"><span>公開</span><span>中文</span></div><div class=\"ap-g\"><b>怎麼找</b><dl><dt>網站</dt><dd>公務出國報告資訊網</dd><dt>關鍵字</dt><dd>陸軍軍官學校、色岱爾、北喬治亞</dd><dt>內容</dt><dd>課業、體能、生活和建議</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>去過的學長姐回國都要寫報告，比網路傳聞可靠。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10603227/001"
+    },
+    "more": "<h4>中文摘要</h4><p>政府機關人員及軍校學生出國進修後須提出報告，公開於公務出國報告資訊網。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://report.ndc.gov.tw/ReportFront/PageSystem/reportFileDownload/C10603227/001\" target=\"_blank\" rel=\"noopener\">公務出國報告資訊網</a></li></ul>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "免費初評",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看哪條路 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Route check</p><div class=\"ap-tags\"><span>公費</span><span>自費</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>英文</dt><dd>離門檻差多少</dd><dt>預算</dt><dd>自費四年大概多少</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>說一下現在讀哪裡、幾年級、英文考過沒有。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "申請協助",
+    "region": "申請協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英文和文書 <i>Application support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">English, forms and visa files</p><div class=\"ap-tags\"><span>托福雅思</span><span>成績單評估</span><span>簽證材料</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>英文</dt><dd>托福、雅思輔導</dd><dt>文件</dt><dd>網申、成績單英譯、財力表</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公費甄選由各軍校辦理，我們不能代為推薦。</p>"
+   }
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "slug": "czech-long-term-visa",
+ "path": "/zh/services/czech-long-term-visa/",
+ "name": "捷克長簽",
+ "en": "Czech Long-Term Visa",
+ "titleZh": "捷克長期簽證（D 簽）審理延誤｜內政部網路攻擊後何時恢復、怎麼查進度、開學趕不上怎麼辦｜海外督導 OTC",
+ "summaryZh": "捷克內政部 2026 年 12 月遭網路攻擊後，長期簽證暫停作決定。整理最新進展、法定審理天數、查進度方法和趕不上開學的處理。",
+ "parent": "/zh/services/categories/visa/",
+ "shareImageZh": "/assets/social/czech-long-term-visa-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "捷克長簽",
+ "directory": {
+  "title": "捷克長簽",
+  "subtitle": "先看最新進展，再決定要不要改行程。",
+  "searchPlaceholder": "搜尋 恢復、天數、進度",
+  "groupTitle": "捷克長簽",
+  "tipLabel": "先說清楚",
+  "tip": "情況每天在變，以捷克內政部和遞件使館最新公告為準。本頁核對至 2026 年 12 月 25 日。",
+  "tabs": [
+   {
+    "id": "now",
+    "label": "最新進展"
+   },
+   {
+    "id": "wait",
+    "label": "審理時間"
+   },
+   {
+    "id": "act",
+    "label": "現在怎辦"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "now",
+    "id": "stop",
+    "title": "暫停決定",
+    "region": "暫停決定",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">長期簽證 <i>Decisions paused</i></span><span class=\"ap-v no\">未恢復</span></p><p class=\"ap-en\">Cyberattack since 10 December 2026</p><div class=\"ap-tags\"><span>12 月 10 日</span><span>全球使館</span></div><div class=\"ap-g\"><b>現況</b><dl><dt>長期簽證</dt><dd>內政部暫時不能作決定</dd><dt>何時恢復</dt><dd>官方沒給日期</dd><dt>短期簽證</dt><dd>照常簽發</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不是你的材料有問題，是全部人都在等。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mzv.gov.cz/washington/en/consular_information/interruption_of_visa_and_residence.html"
+    },
+    "more": "<h4>中文摘要</h4><p>捷克駐美使館 2026 年 12 月 16 日公告：內政部遭大規模網路攻擊，暫時無法就長期簽證和居留許可作出決定，恢復時間無法確定。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://mzv.gov.cz/washington/en/consular_information/interruption_of_visa_and_residence.html\" target=\"_blank\" rel=\"noopener\">捷克外交部：簽證與居留服務中斷</a></li></ul>"
+   },
+   {
+    "tab": "now",
+    "id": "when",
+    "title": "何時恢復",
+    "region": "何時恢復",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">部長說法 <i>When it may return</i></span><span class=\"ap-v tbd\">沒有準日</span></p><p class=\"ap-en\">Statement of 18 December</p><div class=\"ap-tags\"><span>部分先恢復</span><span>內網要重建</span></div><div class=\"ap-g\"><b>12 月 18 日</b><dl><dt>部分系統</dt><dd>可能幾天到幾週</dd><dt>新內部網路</dt><dd>要幾個月</dd><dt>外國人資料庫</dt><dd>本身沒被攻破</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>資料沒丟是好消息，但復工後會有積壓。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irozhlas.cz/zpravy-domov/po-utoku-na-vnitro-jsou-omezene-vnitrni-systemy-a-cizinecka-agenda-rekl-metnar_2612181545_jor"
+    },
+    "more": "<h4>中文摘要</h4><p>內政部長梅特納 12 月 18 日表示，外國人業務仍以臨時模式運作；部分系統可在數日至數週內恢復，重建整個內部網路需數月。數位專員稱外國人資訊系統本身未受攻擊。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.irozhlas.cz/zpravy-domov/po-utoku-na-vnitro-jsou-omezene-vnitrni-systemy-a-cizinecka-agenda-rekl-metnar_2612181545_jor\" target=\"_blank\" rel=\"noopener\">捷克廣播電台 iRozhlas</a></li></ul>"
+   },
+   {
+    "tab": "now",
+    "id": "office",
+    "title": "臨時窗口",
+    "region": "臨時窗口",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">捷克境內 <i>Emergency offices</i></span><span class=\"ap-v tbd\">只辦急件</span></p><p class=\"ap-en\">15 offices from 22 December</p><div class=\"ap-tags\"><span>十五處</span><span>限急件</span></div><div class=\"ap-g\"><b>只收</b><dl><dt>新生兒</dt><dd>快到 60 天期限的居留申請</dd><dt>離境</dt><dd>出境令、必要的過橋簽</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>境外遞的長期簽證不在急件範圍，跑窗口沒用。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.byteseu.com/2606004/"
+    },
+    "more": "<h4>中文摘要</h4><p>2026 年 12 月 22 日報導：捷克內政部開設 15 個應急窗口，只處理緊急個案。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.byteseu.com/2606004/\" target=\"_blank\" rel=\"noopener\">Bytes Europe（媒體）</a></li></ul>"
+   },
+   {
+    "tab": "wait",
+    "id": "days",
+    "title": "法定天數",
+    "region": "法定天數",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">從遞件算起 <i>Statutory time limits</i></span><span class=\"ap-v ok\">60 至 120 天</span></p><p class=\"ap-en\">From the day of filing</p><div class=\"ap-tags\"><span>留學</span><span>其他目的</span></div><div class=\"ap-g\"><b>一般期限</b><dl><dt>留學</dt><dd>60 天</dd><dt>其他目的</dt><dd>90 天</dd><dt>複雜個案</dt><dd>可延到 120 天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>五十多天還在正常範圍內，先別急著認定被拒。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/long_stay_visa.html"
+    },
+    "more": "<h4>中文摘要</h4><p>捷克外交部：長期簽證法定審理期為 90 天，留學目的為 60 天；個別需要更多審查的可延長至 120 天。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://mzv.gov.cz/jnp/en/information_for_aliens/long_stay_visa/long_stay_visa.html\" target=\"_blank\" rel=\"noopener\">捷克外交部：長期簽證</a></li></ul>"
+   },
+   {
+    "tab": "wait",
+    "id": "who",
+    "title": "誰在審",
+    "region": "誰在審",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">使館不決定 <i>Who decides</i></span><span class=\"ap-v ok\">內政部</span></p><p class=\"ap-en\">Embassy only forwards files</p><div class=\"ap-tags\"><span>使館收件</span><span>內政部決定</span></div><div class=\"ap-g\"><b>分工</b><dl><dt>使館</dt><dd>收件、轉交、貼簽</dd><dt>內政部</dt><dd>審理和決定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>催使館不會變快，問清檔案編號比較有用。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mzv.gov.cz/beijing/en/consular_information/stay_over_90_days/index.html"
+    },
+    "more": "<h4>中文摘要</h4><p>捷克駐華使館說明：使館只負責受理長期簽證申請，審理機關是內政部；獲批後由遞件使館通知申請人。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://mzv.gov.cz/beijing/en/consular_information/stay_over_90_days/index.html\" target=\"_blank\" rel=\"noopener\">捷克駐華使館：超過 90 天停留</a></li></ul>"
+   },
+   {
+    "tab": "wait",
+    "id": "check",
+    "title": "查進度",
+    "region": "查進度",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">用申請編號 <i>Check status</i></span><span class=\"ap-v tbd\">網站不穩</span></p><p class=\"ap-en\">Search by application number</p><div class=\"ap-tags\"><span>檔案編號</span><span>官方查詢</span></div><div class=\"ap-g\"><b>怎麼查</b><dl><dt>編號</dt><dd>遞件收據上的申請號</dd><dt>顯示批准</dt><dd>等使館通知交護照</dd><dt>打不開</dt><dd>先截圖留證，隔天再試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>查不到不等於被拒，網站目前可能沒更新。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://mzv.gov.cz/losangeles/en/visa_information/long_term_visa_and_residence_permit/pending_applications.html"
+    },
+    "more": "<h4>中文摘要</h4><p>捷克外交部領館說明：內政部接收檔案後，可憑簽證申請編號在網上查詢；顯示「已決定—批准」後，領館會收到簽發通知。審理期滿前請耐心等候。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://mzv.gov.cz/losangeles/en/visa_information/long_term_visa_and_residence_permit/pending_applications.html\" target=\"_blank\" rel=\"noopener\">捷克外交部：待審申請</a></li></ul>"
+   },
+   {
+    "tab": "act",
+    "id": "school",
+    "title": "先找學校",
+    "region": "先找學校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要延期報到 <i>Tell your university</i></span><span class=\"ap-v ok\">今天就寫</span></p><p class=\"ap-en\">Ask for late arrival</p><div class=\"ap-tags\"><span>報到期限</span><span>遠端上課</span></div><div class=\"ap-g\"><b>問三件</b><dl><dt>最晚</dt><dd>哪一天前要到校</dd><dt>能否</dt><dd>先上網課或延到下學期</dd><dt>要</dt><dd>延期證明或新錄取信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校見過這次網攻，早說比開學後才說好辦。</p>"
+   },
+   {
+    "tab": "act",
+    "id": "keep",
+    "title": "別重複遞",
+    "region": "別重複遞",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">檔案保住 <i>Do not refile</i></span><span class=\"ap-v no\">別撤件</span></p><p class=\"ap-en\">Keep your place in the queue</p><div class=\"ap-tags\"><span>不撤件</span><span>不換使館</span></div><div class=\"ap-g\"><b>不要做</b><dl><dt>撤件重遞</dt><dd>天數從頭算</dd><dt>改用短簽入學</dt><dd>短簽不能代替長期簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>現在撤掉重來，只會排到更後面。</p>"
+   },
+   {
+    "tab": "act",
+    "id": "ticket",
+    "title": "機票住宿",
+    "region": "機票住宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先別買死 <i>Travel bookings</i></span><span class=\"ap-v tbd\">用可退的</span></p><p class=\"ap-en\">Refundable only</p><div class=\"ap-tags\"><span>可改期</span><span>問房東</span></div><div class=\"ap-g\"><b>處理</b><dl><dt>機票</dt><dd>改成可退或可改期</dd><dt>宿舍</dt><dd>問保留床位到哪天</dd><dt>保險</dt><dd>起始日能否順延</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證貼到護照上再買不能退的票。</p>"
+   },
+   {
+    "tab": "act",
+    "id": "over",
+    "title": "過了期限",
+    "region": "過了期限",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">六十天已到 <i>After the deadline</i></span><span class=\"ap-v tbd\">書面詢問</span></p><p class=\"ap-en\">Ask in writing</p><div class=\"ap-tags\"><span>電郵使館</span><span>留紀錄</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>寫給</dt><dd>遞件使館和內政部外國人事務部門</dd><dt>寫明</dt><dd>遞件日、申請號、開學日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>過期不會自動批准；要追究逾期，先問捷克律師。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "免費初評",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看天數 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Timeline check</p><div class=\"ap-tags\"><span>遞件日</span><span>開學日</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>天數</dt><dd>還在不在法定期限內</dd><dt>開學</dt><dd>趕不趕得上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>說一下哪天遞的、甚麼目的、幾號開學。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "信件協助",
+    "region": "信件協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中英捷文 <i>Letters</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Letters to school and embassy</p><div class=\"ap-tags\"><span>延期信</span><span>詢問信</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>學校</dt><dd>延期報到申請信</dd><dt>使館</dt><dd>進度詢問信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>我們不能插隊或加急；審批只由內政部決定。</p>"
+   }
+  ]
+ }
+}

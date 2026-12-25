@@ -1,0 +1,175 @@
+{
+ "slug": "hanyang-dormitory",
+ "path": "/zh/services/hanyang-dormitory/",
+ "name": "漢陽宿舍",
+ "en": "Hanyang University Housing",
+ "titleZh": "漢陽大學首爾校區宿舍怎麼申請｜外國學生、語學堂、碩士申請日期，要不要找代搶｜海外督導 OTC",
+ "summaryZh": "漢陽大學首爾校區宿舍不是拼手速錄取：本科、碩士、語學堂各有名額和日期。整理 2027 年春季申請時間、費用、不能轉讓的規定和校外備案。",
+ "parent": "/zh/services/categories/living/",
+ "shareImageZh": "/assets/social/hanyang-dormitory-share-20261225.png",
+ "socialImageVersion": "v=20261225",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "漢陽宿舍",
+ "directory": {
+  "title": "漢陽宿舍",
+  "subtitle": "先看你是哪一種學生，日期和名額都不同。",
+  "searchPlaceholder": "搜尋 日期、語學堂、代搶",
+  "groupTitle": "漢陽宿舍",
+  "tipLabel": "先說清楚",
+  "tip": "日期為韓國時間；外國學生以錄取通知和國際處公告為準。",
+  "tabs": [
+   {
+    "id": "when",
+    "label": "申請日期"
+   },
+   {
+    "id": "how",
+    "label": "怎麼選人"
+   },
+   {
+    "id": "out",
+    "label": "沒申到時"
+   },
+   {
+    "id": "svc",
+    "label": "協助服務"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "when",
+    "id": "grad",
+    "title": "碩士日期",
+    "region": "碩士日期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一般大學院 <i>Graduate students</i></span><span class=\"ap-v no\">1 月 4 日</span></p><p class=\"ap-en\">Spring 2027 example</p><div class=\"ap-tags\"><span>經管研究生院</span><span>韓國時間</span></div><div class=\"ap-g\"><b>2027 年春季</b><dl><dt>網申</dt><dd>1 月 4 日 10:00 至 7 日 23:30</dd><dt>交文件</dt><dd>1 月 8 日 17:00 前</dd><dt>放榜</dt><dd>1 月 15 日 15:00</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有四天，現在就把學號和校內系統帳號弄好。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bizgrad.hanyang.ac.kr/home"
+    },
+    "more": "<h4>中文摘要</h4><p>漢陽大學經營學院研究生院公告：2027 年第一學期宿舍網申 1 月 4 日至 7 日；證明文件 1 月 8 日 17:00 前交到學院；1 月 15 日公布。其他學院請看本院公告。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://bizgrad.hanyang.ac.kr/home\" target=\"_blank\" rel=\"noopener\">漢陽大學經營學院研究生院</a></li></ul>"
+   },
+   {
+    "tab": "when",
+    "id": "ug",
+    "title": "本科新生",
+    "region": "本科新生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">外國人特別招生 <i>Undergraduate freshmen</i></span><span class=\"ap-v tbd\">一月初起</span></p><p class=\"ap-en\">Check the 2027 guide</p><div class=\"ap-tags\"><span>開放前錄取</span><span>本人登錄</span></div><div class=\"ap-g\"><b>2027 年春季</b><dl><dt>簡章</dt><dd>2026 年 12 月 7 日已公布</dd><dt>網申</dt><dd>2027 年 1 月初</dd></dl></div><div class=\"ap-g\"><b>條件</b><dl><dt>錄取</dt><dd>要在宿舍申請開始前已錄取</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>插班生歷年規定不能申新生宿舍，要另問國際處。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.dormitory.hanyang.ac.kr/html/guide/checkin2"
+    },
+    "more": "<h4>中文摘要</h4><p>漢陽大學宿舍新生說明：首爾校區外國人特別招生等錄取者可申請，但須在宿舍申請開始前已獲錄取；插班生不可申請。該頁年份較早，2027 年以當年簡章為準。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.dormitory.hanyang.ac.kr/html/guide/checkin2\" target=\"_blank\" rel=\"noopener\">漢陽大學學生生活館</a></li></ul>"
+   },
+   {
+    "tab": "when",
+    "id": "lang",
+    "title": "語學堂",
+    "region": "語學堂",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國際教育院 <i>Korean language course</i></span><span class=\"ap-v tbd\">先到先得</span></p><p class=\"ap-en\">First come, first served</p><div class=\"ap-tags\"><span>新生限定</span><span>最多兩期</span></div><div class=\"ap-g\"><b>一學期</b><dl><dt>女生雙人房</dt><dd><span class=\"ap-fee\">1,880,000 韓元</span></dd><dt>男生雙人房</dt><dd><span class=\"ap-fee\">1,627,000 韓元</span></dd><dt>位置</dt><dd>校外，走路約 15 分鐘</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名語學堂時就要勾宿舍，後補很難。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://iie.hanyang.ac.kr/front/regular/dormitory"
+    },
+    "more": "<h4>中文摘要</h4><p>漢陽大學國際教育院：韓語課程宿舍只提供新生，最多兩學期；名額有限，先到先得；沒有押金、水電和管理費。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://iie.hanyang.ac.kr/front/regular/dormitory\" target=\"_blank\" rel=\"noopener\">漢陽大學國際教育院：宿舍</a></li></ul>"
+   },
+   {
+    "tab": "how",
+    "id": "select",
+    "title": "不拼手速",
+    "region": "不拼手速",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先選人 <i>Selection first</i></span><span class=\"ap-v ok\">不是搶</span></p><p class=\"ap-en\">Not a speed contest</p><div class=\"ap-tags\"><span>分名額</span><span>看標準</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>外國學生</dt><dd>按主管部門標準選拔</dd><dt>研究生</dt><dd>各學院分名額，學院自己選</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>四天內交齊就行，早一分鐘交沒有加分。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "http://www.dormitory.hanyang.ac.kr/html/info/ruledetail3"
+    },
+    "more": "<h4>中文摘要</h4><p>漢陽大學宿舍規定：外國學生按選拔部門的標準選拔；最終選拔後仍有空位，才由館長另定方式遞補。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"http://www.dormitory.hanyang.ac.kr/html/info/ruledetail3\" target=\"_blank\" rel=\"noopener\">漢陽大學學生生活館：規定</a></li></ul>"
+   },
+   {
+    "tab": "how",
+    "id": "room",
+    "title": "選房間",
+    "region": "選房間",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">二月才拼 <i>Room choice</i></span><span class=\"ap-v tbd\">這步要快</span></p><p class=\"ap-en\">Room assignment in February</p><div class=\"ap-tags\"><span>先繳費</span><span>先到先得</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>放榜</dt><dd>一月</dd><dt>繳費</dt><dd>放榜後</dd><dt>選房</dt><dd>二月上中旬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>真正要卡時間的是選房，不是申請；已經有床位了。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "http://www.dormitory.hanyang.ac.kr/html/guide/checkin"
+    },
+    "more": "<h4>中文摘要</h4><p>漢陽大學宿舍日程：一月初申請、一月公布、二月上中旬申請分配房間、二月底入住；繳費後才能選房。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"http://www.dormitory.hanyang.ac.kr/html/guide/checkin\" target=\"_blank\" rel=\"noopener\">漢陽大學學生生活館：入住安排</a></li></ul>"
+   },
+   {
+    "tab": "how",
+    "id": "proxy",
+    "title": "別找代搶",
+    "region": "別找代搶",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">風險很大 <i>No proxies</i></span><span class=\"ap-v no\">不要</span></p><p class=\"ap-en\">Transfers are banned</p><div class=\"ap-tags\"><span>不能轉讓</span><span>本人入住</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>轉讓或借用房間</dt><dd>雙方扣 20 分，限期搬出</dd><dt>入住</dt><dd>查本人照片證件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把學校帳號密碼給別人，錢和個人資料都有風險。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.dormitory.hanyang.ac.kr/html/guide/checkin2"
+    },
+    "more": "<h4>中文摘要</h4><p>漢陽大學宿舍規定：房間轉讓或出借，雙方各扣 20 分並於五日內退宿；入住須出示本人附照片證件。頁面沒有專門寫代為申請。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.dormitory.hanyang.ac.kr/html/guide/checkin2\" target=\"_blank\" rel=\"noopener\">漢陽大學學生生活館</a></li></ul>"
+   },
+   {
+    "tab": "how",
+    "id": "seats",
+    "title": "有多少床",
+    "region": "有多少床",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">全校 <i>Capacity</i></span><span class=\"ap-v tbd\">不算多</span></p><p class=\"ap-en\">About 2,200 beds</p><div class=\"ap-tags\"><span>本科</span><span>研究生</span><span>外籍</span></div><div class=\"ap-g\"><b>官網列明</b><dl><dt>學校直營</dt><dd>1,796 床</dd><dt>幸福宿舍</dt><dd>398 床，本科新生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校大、床位少，一定要準備校外備案。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hanyang.ac.kr/web/www/dormitory"
+    },
+    "more": "<h4>中文摘要</h4><p>漢陽大學宿舍頁：學校直營宿舍 1,796 名，對象含本科、研究生、外國學生等；幸福宿舍 398 名，限本科新生。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.hanyang.ac.kr/web/www/dormitory\" target=\"_blank\" rel=\"noopener\">漢陽大學：宿舍介紹</a></li></ul>"
+   },
+   {
+    "tab": "out",
+    "id": "rent",
+    "title": "校外租房",
+    "region": "校外租房",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">往十里一帶 <i>Off-campus</i></span><span class=\"ap-v tbd\">提早看</span></p><p class=\"ap-en\">Around Wangsimni</p><div class=\"ap-tags\"><span>合租</span><span>考試院</span></div><div class=\"ap-g\"><b>參考</b><dl><dt>學生公寓</dt><dd>每月約 70 萬至 150 萬韓元</dd><dt>看房</dt><dd>一月下旬到二月中</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別等放榜才開始看，二月附近的房子很搶手。</p>",
+    "primary": {
+     "label": "參考資料",
+     "href": "https://www.lixin.edu.cn/tzgg/156747.htm"
+    },
+    "more": "<h4>中文摘要</h4><p>中國合作院校 2026–27 年訪學通知引述的漢陽大學校外學生公寓參考價：每月 70 萬至 150 萬韓元。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://www.lixin.edu.cn/tzgg/156747.htm\" target=\"_blank\" rel=\"noopener\">合作院校訪學通知</a></li></ul>"
+   },
+   {
+    "tab": "out",
+    "id": "safe",
+    "title": "租房防騙",
+    "region": "租房防騙",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看合約 <i>Rental safety</i></span><span class=\"ap-v ok\">核對房東</span></p><p class=\"ap-en\">Check before paying</p><div class=\"ap-tags\"><span>登記簿</span><span>本人帳戶</span></div><div class=\"ap-g\"><b>付款前</b><dl><dt>核對</dt><dd>房東姓名和登記簿一致</dd><dt>收款</dt><dd>只轉到房東本人帳戶</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人還沒到韓國，不要先付整筆押金。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-rental/"
+    }
+   },
+   {
+    "tab": "svc",
+    "id": "free",
+    "title": "免費初評",
+    "region": "免費初評",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看你哪類 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Which quota you are in</p><div class=\"ap-tags\"><span>本科</span><span>碩士</span><span>語學堂</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>日期</dt><dd>你該哪天申請</dd><dt>備案</dt><dd>預算能租哪裡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>說一下錄取的學院、哪天放榜、男生還是女生。</p>"
+   },
+   {
+    "tab": "svc",
+    "id": "help",
+    "title": "申請協助",
+    "region": "申請協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓文文件 <i>Application support</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Korean forms and viewings</p><div class=\"ap-tags\"><span>韓文網申</span><span>材料</span><span>租房訊息</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>宿舍</dt><dd>教你本人填、核對材料</dd><dt>租房</dt><dd>寫韓文訊息、看合約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>我們不代搶、不用你的帳號登入。</p>"
+   }
+  ]
+ }
+}
