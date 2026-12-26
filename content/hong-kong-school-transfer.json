@@ -1,0 +1,431 @@
+{
+ "route": "/zh/public-school-alliance/hong-kong/",
+ "path": "/zh/public-school-alliance/hong-kong/",
+ "file": "zh/public-school-alliance/hong-kong/index.html",
+ "slug": "hong-kong-school-transfer",
+ "name": "香港插班",
+ "parent": "/zh/public-school-alliance/",
+ "parentName": "公校聯盟",
+ "eyebrow": "公校聯盟 · 香港",
+ "h2": "內地轉香港中學：看證件、選年級、考中英數",
+ "heroSub": "先看孩子拿什麼香港證件，再定插哪一級。內地初二學生想讀香港高中，最好明年九月先插中三，不要等到中四。",
+ "waText": "你好，想問香港中學插班。\n孩子現在讀幾年級、在哪裡讀：\n持什麼香港證件：\n想插哪一級、哪年入學：\n中英數成績：\n住哪一區：",
+ "titleZh": "香港插班｜內地轉香港中學：證件資格、中二至中四插班、教育局派位與筆試準備｜海外督導 OTC",
+ "summaryZh": "內地學生轉讀香港中學：永久居民、單程證、受養人和學生簽證能讀哪類學校，教育局學位安排怎麼用，官津、直資、國際學校比較，插中二中三中四的分別，中英數筆試和面試準備。",
+ "shareImageZh": "/assets/social/hong-kong-school-transfer-share-20261226.png",
+ "socialImageVersion": "v=20261226-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "香港插班",
+ "checked": "2026-12-26",
+ "directory": {
+  "title": "插班步驟",
+  "subtitle": "官方規定附來源；備考和選校為經驗建議。",
+  "searchPlaceholder": "中四、直資、英文",
+  "tipLabel": "先說結論",
+  "tip": "內地初二學生：明年九月插中三，三至六月向學校遞表，現在開始補英文。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "id",
+    "label": "看身份"
+   },
+   {
+    "id": "way",
+    "label": "怎麼申請"
+   },
+   {
+    "id": "sch",
+    "label": "選學校"
+   },
+   {
+    "id": "yr",
+    "label": "插哪級"
+   },
+   {
+    "id": "ex",
+    "label": "備考試"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "id",
+    "label": "看身份",
+    "desc": "證件決定能讀哪類學校",
+    "heroNote": "四種證件",
+    "anchor": "sec-id"
+   },
+   {
+    "id": "way",
+    "label": "怎麼申請",
+    "desc": "學校、教育局、過渡課程",
+    "heroNote": "五個方法",
+    "anchor": "sec-way"
+   },
+   {
+    "id": "sch",
+    "label": "選學校",
+    "desc": "官津、直資、私立",
+    "heroNote": "三類學校",
+    "anchor": "sec-sch"
+   },
+   {
+    "id": "yr",
+    "label": "插哪級",
+    "desc": "中二至中五比較",
+    "heroNote": "中三最穩",
+    "anchor": "sec-yr"
+   },
+   {
+    "id": "ex",
+    "label": "備考試",
+    "desc": "中英數和面試",
+    "heroNote": "英文先補",
+    "anchor": "sec-ex"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務",
+    "desc": "評估、申請、輔導、照顧",
+    "heroNote": "評估免費",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "m-id1",
+    "region": "看身份",
+    "title": "永久居民",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">永久性居民身份證 <i>Permanent resident</i></span><span class=\"ap-v ok\">可讀公營</span></p><p class=\"ap-en\">Eligible for public schools</p><div class=\"ap-tags\"><span>官立津貼</span><span>直資</span><span>私立</span></div><div class=\"ap-g\"><b>能讀什麼</b><dl><dt>學校</dt><dd>官立、津貼、直資、私立都可以報</dd><dt>學費</dt><dd class=\"ap-fee\">公營高中免學費，可能有堂費等雜費</dd><dt>先做</dt><dd>確認身份證是不是「永久性」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有香港身份證不等於永久居民，先看清楚證件上的字。</p>",
+    "more": "<p>教育局可為所有合資格入讀公營學校的 6 至 18 歲兒童提供學位安排支援。免費教育已延伸至公營中學高中，學校可收取堂費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/sc/student-parents/placement-assistance/about-placement-assistance/faq.html\" target=\"_blank\" rel=\"noopener\">教育局：學位安排常見問題</a></li><li><a href=\"https://www.edb.gov.hk/tc/student-parents/placement-assistance/about-placement-assistance/index.html\" target=\"_blank\" rel=\"noopener\">教育局：學位安排支援服務</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/sc/student-parents/placement-assistance/about-placement-assistance/faq.html"
+    }
+   },
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "m-id2",
+    "region": "看身份",
+    "title": "單程來港",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">單程證 <i>One-way Permit</i></span><span class=\"ap-v ok\">可讀公營</span></p><p class=\"ap-en\">Newly arrived children</p><div class=\"ap-tags\"><span>新來港</span><span>有適應課程</span><span>有啟動課程</span></div><div class=\"ap-g\"><b>能讀什麼</b><dl><dt>學校</dt><dd>官立、津貼、直資、私立都可以報</dd><dt>學費</dt><dd class=\"ap-fee\">公營高中免學費，可能有堂費等雜費</dd><dt>先做</dt><dd>備齊單程證、內地成績表、住址證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>來港不足一年，可以用政府資助的適應課程。</p>",
+    "more": "<p>教育局列明可帶身份證明、學歷證明和住址證明到區域教育服務處登記。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/attachment/en/student-parents/placement-assistance/about-placement-assistance/EDB115_SC.pdf\" target=\"_blank\" rel=\"noopener\">教育局：為新來港人士提供的教育服務</a></li><li><a href=\"https://www.edb.gov.hk/sc/student-parents/placement-assistance/about-placement-assistance/faq.html\" target=\"_blank\" rel=\"noopener\">教育局：學位安排常見問題</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/attachment/en/student-parents/placement-assistance/about-placement-assistance/EDB115_SC.pdf"
+    }
+   },
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "m-id3",
+    "region": "看身份",
+    "title": "受養人",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">受養人簽證 <i>Dependant visa</i></span><span class=\"ap-v ok\">可讀公營</span></p><p class=\"ap-en\">Dependants of talent schemes</p><div class=\"ap-tags\"><span>高才優才子女</span><span>可插高中</span><span>留意升學年期</span></div><div class=\"ap-g\"><b>能讀什麼</b><dl><dt>學校</dt><dd>官立、津貼、直資、私立都可以報</dd><dt>學費</dt><dd class=\"ap-fee\">中學按學校規定</dd><dt>先做</dt><dd>查將來升大學算不算本地生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀中學沒問題，升大學的本地生學費另有居港年期要求。</p>",
+    "more": "<p>教育局 2025 年公布，持受養人簽證的學生須居港滿兩年才可享資助專上課程的本地生學額和學費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html\" target=\"_blank\" rel=\"noopener\">教育局：來港就學現況與政策（2025-08-18）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html"
+    }
+   },
+   {
+    "group": "id",
+    "tab": "id",
+    "id": "m-id4",
+    "region": "看身份",
+    "title": "學生簽證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">非本地學生 <i>Student visa</i></span><span class=\"ap-v no\">不可讀公營</span></p><p class=\"ap-en\">Private schools only</p><div class=\"ap-tags\"><span>私立</span><span>國際學校</span><span>要學校擔保</span></div><div class=\"ap-g\"><b>能讀什麼</b><dl><dt>學校</dt><dd>只可報私立或國際學校</dd><dt>學費</dt><dd class=\"ap-fee\">按學校收費</dd><dt>先做</dt><dd>先拿錄取，再辦簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有香港身份，不要浪費時間報官立和津貼學校。</p>",
+    "more": "<p>持學生簽證的非本地兒童不能入讀公營學校。個別直資學校的安排須向學校和入境處核對。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/sc/student-parents/placement-assistance/about-placement-assistance/faq.html\" target=\"_blank\" rel=\"noopener\">教育局：學位安排常見問題</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/sc/student-parents/placement-assistance/about-placement-assistance/faq.html"
+    }
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "m-way1",
+    "region": "怎麼申請",
+    "title": "直接叩門",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">向學校申請 <i>Apply to schools</i></span><span class=\"ap-v ok\">主要方法</span></p><p class=\"ap-en\">Direct application</p><div class=\"ap-tags\"><span>自己遞表</span><span>可報多間</span><span>全年可問</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>誰用</dt><dd>所有插班生</dd><dt>何時</dt><dd>多數三月至六月，個別更早</dd><dt>要交</dt><dd>近兩三年成績表、身份證明、獎項</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>插中四主要靠自己向學校申請，不要只等派位。</p>",
+    "more": "<p>教育局說明家長可直接聯絡學校遞交申請，學校按學額和校本準則考慮。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/tc/student-parents/placement-assistance/about-placement-assistance/index.html\" target=\"_blank\" rel=\"noopener\">教育局：學位安排支援服務</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/tc/student-parents/placement-assistance/about-placement-assistance/index.html"
+    }
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "m-way2",
+    "region": "怎麼申請",
+    "title": "教育局協助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學位安排支援 <i>Placement assistance</i></span><span class=\"ap-v ok\">只有一次</span></p><p class=\"ap-en\">EDB regional offices</p><div class=\"ap-tags\"><span>6 至 18 歲</span><span>包括高中</span><span>看空缺配對</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>誰用</dt><dd>合資格讀公營學校、目前沒有學籍的學生</dd><dt>何時</dt><dd>來港後，手上沒有學位時</dd><dt>要交</dt><dd>登記表、身份證明、成績表、住址證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每個孩子只有一次機會，仍在內地學校有學籍時不能登記。</p>",
+    "more": "<p>登記須知列明學童須在香港或其他地方並無學籍，每名兒童只可申請一次；不接受結果也算用掉。學校可先面見學生再決定入讀級別。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/attachment/tc/student-parents/placement-assistance/about-placement-assistance/placement_assistance_registration_form_cbs_c.pdf\" target=\"_blank\" rel=\"noopener\">教育局：學位安排登記表及須知</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/attachment/tc/student-parents/placement-assistance/about-placement-assistance/placement_assistance_registration_form_cbs_c.pdf"
+    }
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "m-way3",
+    "region": "怎麼申請",
+    "title": "學額名單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公營學額空缺 <i>Vacancy list</i></span><span class=\"ap-v ok\">按月更新</span></p><p class=\"ap-en\">Check monthly vacancies</p><div class=\"ap-tags\"><span>分區查</span><span>中一至中六</span><span>只供參考</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>誰用</dt><dd>想知道哪間還有位的家長</dd><dt>何時</dt><dd>遞表前和六七月再查一次</dd><dt>要交</dt><dd>不用交材料</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名單只寫有沒有位，選修科要另外問學校。</p>",
+    "more": "<p>教育局網頁提供公營中學學額空缺情況。高中各選修科的學額須向學校查詢。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/tc/student-parents/placement-assistance/about-placement-assistance/index.html\" target=\"_blank\" rel=\"noopener\">教育局：學位安排支援服務</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/tc/student-parents/placement-assistance/about-placement-assistance/index.html"
+    }
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "m-way4",
+    "region": "怎麼申請",
+    "title": "啟動課程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">全日制過渡班 <i>Initiation Programme</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Six-month full-time course</p><div class=\"ap-tags\"><span>六個月</span><span>全日制</span><span>先適應再入學</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>誰用</dt><dd>來港不足一年的 6 至 18 歲學生</dd><dt>何時</dt><dd>學期中也可以加入</dd><dt>要交</dt><dd>向開辦學校報名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文、繁體字跟不上的，可以先讀半年再插班。</p>",
+    "more": "<p>課程包括英文、中文、學習技巧和社會適應，教育局會協助完成課程的學生入讀主流學校。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/attachment/en/student-parents/placement-assistance/about-placement-assistance/EDB115_SC.pdf\" target=\"_blank\" rel=\"noopener\">教育局：為新來港人士提供的教育服務</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/attachment/en/student-parents/placement-assistance/about-placement-assistance/EDB115_SC.pdf"
+    }
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "m-way5",
+    "region": "怎麼申請",
+    "title": "適應課程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">課餘適應班 <i>Induction Programme</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">60-hour course</p><div class=\"ap-tags\"><span>六十小時</span><span>週末或課後</span><span>已入學可讀</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>誰用</dt><dd>來港或入學不足一年的學生</dd><dt>何時</dt><dd>入學後</dd><dt>要交</dt><dd>向開辦機構報名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>已經找到學校的，用這個補英文和繁體字。</p>",
+    "more": "<p>由教育局資助、非政府機構開辦，每班約 10 至 15 人。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/attachment/en/student-parents/placement-assistance/about-placement-assistance/EDB115_SC.pdf\" target=\"_blank\" rel=\"noopener\">教育局：為新來港人士提供的教育服務</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/attachment/en/student-parents/placement-assistance/about-placement-assistance/EDB115_SC.pdf"
+    }
+   },
+   {
+    "group": "sch",
+    "tab": "sch",
+    "id": "m-sch1",
+    "region": "選學校",
+    "title": "官立津貼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公營中學 <i>Government and aided</i></span><span class=\"ap-v ok\">免學費</span></p><p class=\"ap-en\">Free tuition</p><div class=\"ap-tags\"><span>免學費</span><span>學額少</span><span>按空缺收</span></div><div class=\"ap-g\"><b>比一比</b><dl><dt>學費</dt><dd class=\"ap-fee\">免學費，可能有堂費等雜費</dd><dt>收生</dt><dd>有空缺才收，多數考筆試和面試</dd><dt>適合</dt><dd>有居留權、成績穩定的學生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最省錢，熱門學校的插班位很少，要多報幾間。</p>",
+    "more": "<p>教育局重申，公營學校在相關級別有學額空缺，須積極取錄插班生。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html\" target=\"_blank\" rel=\"noopener\">教育局：來港就學現況與政策（2025-08-18）</a></li><li><a href=\"https://www.edb.gov.hk/tc/student-parents/placement-assistance/about-placement-assistance/index.html\" target=\"_blank\" rel=\"noopener\">教育局：學位安排支援服務</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html"
+    }
+   },
+   {
+    "group": "sch",
+    "tab": "sch",
+    "id": "m-sch2",
+    "region": "選學校",
+    "title": "直資學校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">直接資助計劃 <i>Direct Subsidy Scheme</i></span><span class=\"ap-v ok\">收生較活</span></p><p class=\"ap-en\">More flexible intake</p><div class=\"ap-tags\"><span>自定學費</span><span>自主收生</span><span>部分有宿舍</span></div><div class=\"ap-g\"><b>比一比</b><dl><dt>學費</dt><dd class=\"ap-fee\">各校自定，由數千至十多萬港元一年</dd><dt>收生</dt><dd>自己招生，插班位通常較多</dd><dt>適合</dt><dd>想要較多選擇、可付學費的家庭</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>從內地轉來的學生，直資通常比官津容易找到位。</p>",
+    "more": "<p>直資學校學費差距大，須逐校查當年收費和學費減免。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html\" target=\"_blank\" rel=\"noopener\">教育局：來港就學現況與政策（2025-08-18）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html"
+    }
+   },
+   {
+    "group": "sch",
+    "tab": "sch",
+    "id": "m-sch3",
+    "region": "選學校",
+    "title": "私立國際",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">私立及國際學校 <i>Private and international</i></span><span class=\"ap-v tbd\">學費高</span></p><p class=\"ap-en\">A Level, IB or HKDSE</p><div class=\"ap-tags\"><span>英語授課</span><span>國際課程</span><span>考英語</span></div><div class=\"ap-g\"><b>比一比</b><dl><dt>學費</dt><dd class=\"ap-fee\">各校自定，多數高於直資</dd><dt>收生</dt><dd>全年滾動，重英語</dd><dt>適合</dt><dd>打算去英美澳讀大學的學生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>打算出國讀大學，才值得選國際課程。</p>",
+    "more": "<p>私立和國際學校不屬公營派位，直接向學校申請。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html\" target=\"_blank\" rel=\"noopener\">教育局：來港就學現況與政策（2025-08-18）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.edb.gov.hk/tc/about-edb/press/cleartheair/20250818.html"
+    }
+   },
+   {
+    "group": "yr",
+    "tab": "yr",
+    "id": "m-yr1",
+    "region": "插哪級",
+    "title": "插中二",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中二入學 <i>Secondary 2</i></span><span class=\"ap-v ok\">最從容</span></p><p class=\"ap-en\">Time to catch up</p><div class=\"ap-tags\"><span>適應兩年</span><span>不用選科</span><span>位較多</span></div><div class=\"ap-g\"><b>比一比</b><dl><dt>考什麼</dt><dd>中英數</dd><dt>好處</dt><dd>有兩年追英文，再選高中科目</dd><dt>難處</dt><dd>孩子較早離開原來環境</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能早來就早來，英文有時間追。</p>",
+    "more": "<p>各校考試內容不同，以學校公布為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD\" target=\"_blank\" rel=\"noopener\">星島頭條：2026/27 英中插班資訊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD"
+    }
+   },
+   {
+    "group": "yr",
+    "tab": "yr",
+    "id": "m-yr2",
+    "region": "插哪級",
+    "title": "插中三",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中三入學 <i>Secondary 3</i></span><span class=\"ap-v ok\">推薦</span></p><p class=\"ap-en\">Before choosing electives</p><div class=\"ap-tags\"><span>適應一年</span><span>跟校內選科</span><span>銜接中四</span></div><div class=\"ap-g\"><b>比一比</b><dl><dt>考什麼</dt><dd>中英數</dd><dt>好處</dt><dd>中三讀完在校內選科升中四</dd><dt>難處</dt><dd>只有一年追英文和初中科學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>內地初二學生明年九月先插中三，比直接插中四穩。</p>",
+    "more": "<p>中三學生一般按校內成績和意願選高中選修科，安排由學校決定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD\" target=\"_blank\" rel=\"noopener\">星島頭條：2026/27 英中插班資訊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD"
+    }
+   },
+   {
+    "group": "yr",
+    "tab": "yr",
+    "id": "m-yr3",
+    "region": "插哪級",
+    "title": "插中四",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中四入學 <i>Secondary 4</i></span><span class=\"ap-v tbd\">要連選科考</span></p><p class=\"ap-en\">Start of HKDSE</p><div class=\"ap-tags\"><span>三年考文憑試</span><span>選兩三科</span><span>位較少</span></div><div class=\"ap-g\"><b>比一比</b><dl><dt>考什麼</dt><dd>中英數，部分學校加考選修科</dd><dt>好處</dt><dd>由頭開始讀文憑試課程</dd><dt>難處</dt><dd>想讀的選修科未必有位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問學校哪些選修科有位，再報名。</p>",
+    "more": "<p>2026/27 年度有英中列明，報中四的學生須額外接受選修科筆試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD\" target=\"_blank\" rel=\"noopener\">星島頭條：2026/27 英中插班資訊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD"
+    }
+   },
+   {
+    "group": "yr",
+    "tab": "yr",
+    "id": "m-yr4",
+    "region": "插哪級",
+    "title": "插中五",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中五入學 <i>Secondary 5</i></span><span class=\"ap-v no\">不建議</span></p><p class=\"ap-en\">Mid-course entry</p><div class=\"ap-tags\"><span>課程讀了一半</span><span>校本評核</span><span>選科要一樣</span></div><div class=\"ap-g\"><b>比一比</b><dl><dt>考什麼</dt><dd>中英數加選修科</dd><dt>好處</dt><dd>少讀一年</dd><dt>難處</dt><dd>缺一年課程，選科要跟學校一致</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>除非本來就在讀同一課程，否則不要插中五。</p>",
+    "more": "<p>文憑試高中課程為期三年，由中四開始。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD\" target=\"_blank\" rel=\"noopener\">星島頭條：2026/27 英中插班資訊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD"
+    }
+   },
+   {
+    "group": "ex",
+    "tab": "ex",
+    "id": "m-ex1",
+    "region": "備考試",
+    "title": "英文",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英文科 <i>English</i></span><span class=\"ap-v no\">最大難關</span></p><p class=\"ap-en\">The main hurdle</p><div class=\"ap-tags\"><span>閱讀</span><span>作文</span><span>口試</span></div><div class=\"ap-g\"><b>怎麼準備</b><dl><dt>考什麼</dt><dd>閱讀、文法、作文，面試問答</dd><dt>差距</dt><dd>香港英中各科用英文課本</dd><dt>怎麼補</dt><dd>提前半年，每週兩篇閱讀、一篇作文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文決定能進哪類學校，最先補。</p>",
+    "more": "<p>各校考試範圍不同，多數考中英數筆試再面試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD\" target=\"_blank\" rel=\"noopener\">星島頭條：2026/27 英中插班資訊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD"
+    }
+   },
+   {
+    "group": "ex",
+    "tab": "ex",
+    "id": "m-ex2",
+    "region": "備考試",
+    "title": "中文",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中文科 <i>Chinese</i></span><span class=\"ap-v tbd\">改寫繁體</span></p><p class=\"ap-en\">Traditional characters</p><div class=\"ap-tags\"><span>繁體字</span><span>粵語授課</span><span>實用文</span></div><div class=\"ap-g\"><b>怎麼準備</b><dl><dt>考什麼</dt><dd>閱讀理解、作文</dd><dt>差距</dt><dd>用繁體字，多數學校用粵語教</dd><dt>怎麼補</dt><dd>每天抄寫繁體，聽粵語新聞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>普通話好不代表中文科沒問題，繁體和實用文要練。</p>",
+    "more": "<p>授課語言按學校而定，部分學校用普通話教中文。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "ex",
+    "tab": "ex",
+    "id": "m-ex3",
+    "region": "備考試",
+    "title": "數學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學科 <i>Mathematics</i></span><span class=\"ap-v ok\">內地生較強</span></p><p class=\"ap-en\">Terms in English</p><div class=\"ap-tags\"><span>英文題目</span><span>代數幾何</span><span>步驟分</span></div><div class=\"ap-g\"><b>怎麼準備</b><dl><dt>考什麼</dt><dd>代數、幾何、統計</dd><dt>差距</dt><dd>題目多用英文</dd><dt>怎麼補</dt><dd>背熟數學英文詞彙，用英文寫步驟</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會算但看不懂題目最可惜，先背詞彙。</p>",
+    "more": "<p>英文中學的數學卷一般以英文出題。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "ex",
+    "tab": "ex",
+    "id": "m-ex4",
+    "region": "備考試",
+    "title": "面試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入學面試 <i>Interview</i></span><span class=\"ap-v ok\">練得來</span></p><p class=\"ap-en\">Student and parents</p><div class=\"ap-tags\"><span>自我介紹</span><span>轉校原因</span><span>家長也見</span></div><div class=\"ap-g\"><b>怎麼準備</b><dl><dt>考什麼</dt><dd>自我介紹、為什麼來港、興趣</dd><dt>差距</dt><dd>可能用英文、粵語或普通話</dd><dt>怎麼補</dt><dd>準備三分鐘英文介紹，練追問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>誰在香港照顧孩子，學校一定會問，家長先想好。</p>",
+    "more": "<p>部分學校先看成績和筆試，通過後才邀請面試。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD\" target=\"_blank\" rel=\"noopener\">星島頭條：2026/27 英中插班資訊</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stheadline.com/local-school/3543536/%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD2627%E5%85%A8%E6%B8%AF41%E9%96%93%E8%8B%B1%E4%B8%AD%E6%8F%92%E7%8F%AD%E7%94%B3%E8%AB%8B%E8%B3%87%E8%A8%8A-%E6%8B%9B%E7%94%9F%E6%97%A5%E6%9C%9F%E5%85%A5%E5%AD%B8%E8%80%83%E8%A9%A6%E9%9D%A2%E8%A9%A6%E5%AE%89%E6%8E%92%E4%B8%80%E8%A6%BD"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc1",
+    "region": "代辦服務",
+    "title": "選校評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Match schools to the student</p><div class=\"ap-tags\"><span>看證件</span><span>看成績</span><span>看住區</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>不知道該報哪間、插哪級</dd><dt>我們做</dt><dd>按證件、成績、住區列學校次序</dd><dt>你提供</dt><dd>近兩年成績表、證件類別、住區</dd><dt>費用</dt><dd class=\"ap-fee\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先評估再補課，時間用在會考的內容上。</p>",
+    "more": "<p>是否取錄由學校決定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%95%8F%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD%E3%80%82%0A%E5%AD%A9%E5%AD%90%E7%8F%BE%E5%9C%A8%E8%AE%80%E5%B9%BE%E5%B9%B4%E7%B4%9A%E3%80%81%E5%9C%A8%E5%93%AA%E8%A3%A1%E8%AE%80%EF%BC%9A%0A%E6%8C%81%E4%BB%80%E9%BA%BC%E9%A6%99%E6%B8%AF%E8%AD%89%E4%BB%B6%EF%BC%9A%0A%E6%83%B3%E6%8F%92%E5%93%AA%E4%B8%80%E7%B4%9A%E3%80%81%E5%93%AA%E5%B9%B4%E5%85%A5%E5%AD%B8%EF%BC%9A%0A%E4%B8%AD%E8%8B%B1%E6%95%B8%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%8F%E5%93%AA%E4%B8%80%E5%8D%80%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc2",
+    "region": "代辦服務",
+    "title": "插班代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application support</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Forms, letters and follow-up</p><div class=\"ap-tags\"><span>填表</span><span>申請信</span><span>跟進空缺</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>家長在內地，不方便逐間問</dd><dt>我們做</dt><dd>整理材料、寫申請信、跟進學額和考試通知</dd><dt>你提供</dt><dd>成績表、證件、獎項</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多報幾間，分開高中低三檔。</p>",
+    "more": "<p>不承諾取錄，不承諾指定學校。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%95%8F%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD%E3%80%82%0A%E5%AD%A9%E5%AD%90%E7%8F%BE%E5%9C%A8%E8%AE%80%E5%B9%BE%E5%B9%B4%E7%B4%9A%E3%80%81%E5%9C%A8%E5%93%AA%E8%A3%A1%E8%AE%80%EF%BC%9A%0A%E6%8C%81%E4%BB%80%E9%BA%BC%E9%A6%99%E6%B8%AF%E8%AD%89%E4%BB%B6%EF%BC%9A%0A%E6%83%B3%E6%8F%92%E5%93%AA%E4%B8%80%E7%B4%9A%E3%80%81%E5%93%AA%E5%B9%B4%E5%85%A5%E5%AD%B8%EF%BC%9A%0A%E4%B8%AD%E8%8B%B1%E6%95%B8%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%8F%E5%93%AA%E4%B8%80%E5%8D%80%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc3",
+    "region": "代辦服務",
+    "title": "筆試輔導",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中英數輔導 <i>Exam coaching</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">English first</p><div class=\"ap-tags\"><span>英文</span><span>繁體中文</span><span>英文數學</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>半年內要考插班試</dd><dt>我們做</dt><dd>先摸底，再按弱項安排課堂和練習</dd><dt>你提供</dt><dd>最近一次考試卷</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最少留半年，英文弱的留一年。</p>",
+    "more": "<p>輔導不保證取錄。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%95%8F%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD%E3%80%82%0A%E5%AD%A9%E5%AD%90%E7%8F%BE%E5%9C%A8%E8%AE%80%E5%B9%BE%E5%B9%B4%E7%B4%9A%E3%80%81%E5%9C%A8%E5%93%AA%E8%A3%A1%E8%AE%80%EF%BC%9A%0A%E6%8C%81%E4%BB%80%E9%BA%BC%E9%A6%99%E6%B8%AF%E8%AD%89%E4%BB%B6%EF%BC%9A%0A%E6%83%B3%E6%8F%92%E5%93%AA%E4%B8%80%E7%B4%9A%E3%80%81%E5%93%AA%E5%B9%B4%E5%85%A5%E5%AD%B8%EF%BC%9A%0A%E4%B8%AD%E8%8B%B1%E6%95%B8%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%8F%E5%93%AA%E4%B8%80%E5%8D%80%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc4",
+    "region": "代辦服務",
+    "title": "住宿照顧",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">監護與住宿 <i>Guardianship</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Care in Hong Kong</p><div class=\"ap-tags\"><span>監護安排</span><span>寄宿</span><span>家校聯絡</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>父母不能長住香港</dd><dt>我們做</dt><dd>核對學校要求，比較住宿，協調家校聯絡</dd><dt>你提供</dt><dd>入學日期、照顧需要、預算</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校面試前就要有照顧方案。</p>",
+    "more": "<p>詳見站內 <a href=\"/zh/services/hong-kong-minor-guardianship-homestay/\">香港監護</a> 專頁。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%95%8F%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%AD%B8%E6%8F%92%E7%8F%AD%E3%80%82%0A%E5%AD%A9%E5%AD%90%E7%8F%BE%E5%9C%A8%E8%AE%80%E5%B9%BE%E5%B9%B4%E7%B4%9A%E3%80%81%E5%9C%A8%E5%93%AA%E8%A3%A1%E8%AE%80%EF%BC%9A%0A%E6%8C%81%E4%BB%80%E9%BA%BC%E9%A6%99%E6%B8%AF%E8%AD%89%E4%BB%B6%EF%BC%9A%0A%E6%83%B3%E6%8F%92%E5%93%AA%E4%B8%80%E7%B4%9A%E3%80%81%E5%93%AA%E5%B9%B4%E5%85%A5%E5%AD%B8%EF%BC%9A%0A%E4%B8%AD%E8%8B%B1%E6%95%B8%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E4%BD%8F%E5%93%AA%E4%B8%80%E5%8D%80%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>入學資格以教育局、入境處和學校最新公布為準，取錄由學校決定。核對：2026-12-26。</p>"
+ }
+}

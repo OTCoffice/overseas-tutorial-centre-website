@@ -3553,6 +3553,8 @@
  {"route":"/zh/services/dse-mock-papers/","slug":"dse-mock-papers","head":"名校卷\n文憑試練卷資源","en":"HKDSE Mock & Past Papers","items":["考評局試題專輯","出版社模擬卷","名校卷做卷次序"]},
  {"route":"/zh/services/exam-registration/","slug":"exam-registration","head":"考務代辦\n雅思可去日本考","en":"Exam Registration Abroad","items":["雅思・托福・日韓語","先核學校收不收","代報名每場 £10"]},
  {"route":"/zh/services/agency-refund/","slug":"agency-refund","head":"中介退費","en":"Agency Refund Help","items":["證據怎麼留","退多少怎麼算","投訴與小額訴訟"]},
+ {"route": "/zh/summer-school-alliance/south-korea/summer/", "slug": "korea-summer", "head": "韓國夏校", "en": "Korea Summer School 2027", "items": ["延世五月三週班", "六所大學夏校", "開報・截止・學費"]},
+ {"route": "/zh/public-school-alliance/hong-kong/", "slug": "hong-kong-school-transfer", "head": "香港插班", "en": "Transfer to a Hong Kong School", "items": ["證件看資格", "中二至中四插班", "中英數備考"]},
  {"route":"/zh/services/overseas-medical-help/","slug":"overseas-medical-help","head":"海外問診","en":"Seeing a Doctor Abroad","items":["英國發燒找誰看","九國就醫電話","預約・翻譯・緩考"]},
  {"route":"/zh/services/lost-passport/","slug":"lost-passport","head":"護照丟失\n緊急處理","en":"Lost Passport · Urgent Help","items":["報失・旅行證","週末應急電話","24 小時內回覆"]},
  {"route":"/zh/services/government-paperwork/","slug":"government-paperwork","head":"政務代辦","en":"Document Assistance","items":["良民證・出生證","海牙認證・換駕照","免費評估・書面報價"]},

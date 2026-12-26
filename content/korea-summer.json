@@ -1,0 +1,308 @@
+{
+ "route": "/zh/summer-school-alliance/south-korea/summer/",
+ "path": "/zh/summer-school-alliance/south-korea/summer/",
+ "file": "zh/summer-school-alliance/south-korea/summer/index.html",
+ "slug": "korea-summer",
+ "name": "韓國夏校",
+ "parent": "/zh/summer-school-alliance/south-korea/",
+ "parentName": "韓國冬校",
+ "eyebrow": "寒暑校聯盟 · 韓國",
+ "h2": "2027 夏天去韓國：學韓語還是修學分",
+ "heroSub": "五月初就放假的，選延世語學堂三週班；六月底才有空的，可以選大學夏校。每張卡寫明開報日、截止日和費用。",
+ "waText": "你好，想報韓國夏校。\n就讀大學、年級：\n哪天考完試、哪天要回來：\n韓語程度：\n想學韓語還是修學分：",
+ "titleZh": "韓國夏校 2027｜延世、高麗、梨花、漢陽夏校與韓語三週班：開報、截止日與學費｜海外督導 OTC",
+ "summaryZh": "2027 年韓國夏校和暑期韓語班：延世、高麗、梨花、漢陽、成均館、首爾大學夏校，延世語學堂五月三週班、梨花和高麗短期韓語，列上課日期、報名時間、學費和宿舍。",
+ "shareImageZh": "/assets/social/korea-summer-share-20261226.png",
+ "socialImageVersion": "v=20261226-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "韓國夏校",
+ "checked": "2026-12-26",
+ "directory": {
+  "title": "夏季課程",
+  "subtitle": "日期為 2027 年；₩100 萬約人民幣 5,000 元。",
+  "searchPlaceholder": "延世、五月、宿舍",
+  "tipLabel": "先說結論",
+  "tip": "想學韓語選語學堂，想修學分選大學夏校。大學夏校多用英語上課，韓語只是其中一門。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "uni",
+    "label": "大學夏校"
+   },
+   {
+    "id": "lang",
+    "label": "韓語短期"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "uni",
+    "label": "大學夏校",
+    "desc": "英語授課，可修學分，多在六月底開課",
+    "heroNote": "一月起開報",
+    "anchor": "sec-uni"
+   },
+   {
+    "id": "lang",
+    "label": "韓語短期",
+    "desc": "按程度分班，三至十週",
+    "heroNote": "五月班 2/22 開報",
+    "anchor": "sec-lang"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務",
+    "desc": "選校、報名、住宿",
+    "heroNote": "評估免費",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-u1",
+    "region": "大學夏校",
+    "title": "延世夏校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">延世大學 <i>Yonsei University</i></span><span class=\"ap-v ok\">1 月 11 日開</span></p><p class=\"ap-en\">Yonsei International Summer School</p><div class=\"ap-tags\"><span>英語授課</span><span>四週或六週</span><span>可修學分</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>四週 6/28–7/22；六週 6/28–8/5</dd><dt>報名</dt><dd>1/11–5/6；早鳥 3/11 截止</dd><dt>學費</dt><dd class=\"ap-fee\">一至三門約 ₩179–442 萬，另報名費 ₩10 萬（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>首選延世就先記 1 月 11 日，3 月 11 日前報有早鳥價。</p>",
+    "more": "<p>校曆列明：1 月 11 日開始報名，早鳥 3 月 11 日下午四時截止，一般報名 5 月 6 日下午四時截止，6 月 25 日迎新及韓語分班試，6 月 28 日開課。學費為第三方整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://summer.yonsei.ac.kr/summer/AcademicCalendar2-1.do\" target=\"_blank\" rel=\"noopener\">延世夏校 2027 校曆（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://summer.yonsei.ac.kr/summer/AcademicCalendar2-1.do"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-u2",
+    "region": "大學夏校",
+    "title": "高麗夏校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">高麗大學 <i>Korea University</i></span><span class=\"ap-v ok\">2 月 1 日開</span></p><p class=\"ap-en\">International Summer Campus</p><div class=\"ap-tags\"><span>英語授課</span><span>四週或六週</span><span>有宿舍</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>四週 6/28–7/23；六週 6/28–8/5</dd><dt>報名</dt><dd>2/1–5/14；5/21 前付清</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>五月中才截止，考完試再決定也來得及。</p>",
+    "more": "<p>6 月 25 日宿舍入住，6 月 28 日開課，四週 7 月 23 日結束，六週 8 月 5 日結束。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://isc.korea.ac.kr/\" target=\"_blank\" rel=\"noopener\">高麗國際夏季校園（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://isc.korea.ac.kr/"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-u3",
+    "region": "大學夏校",
+    "title": "梨花夏校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">梨花女子大學 <i>Ewha Womans University</i></span><span class=\"ap-v ok\">男女都收</span></p><p class=\"ap-en\">International Summer College</p><div class=\"ap-tags\"><span>英語授課</span><span>分兩期</span><span>有宿舍</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>一期 6/28–7/22；二期 8 月，至 8/17</dd><dt>報名</dt><dd>一期 5/15；二期 6/25 截止</dd><dt>學費</dt><dd class=\"ap-fee\">約 ₩180–300 萬（2026 屆，第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>女子大學的夏校，男生也可以報。</p>",
+    "more": "<p>日期取自合作大學倫敦國王學院公布的 2027 安排；學費為 2026 屆數字，只作參考。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.kcl.ac.uk/study/abroad-outgoing/institutions/ewha-womans-university-international-summer-college\" target=\"_blank\" rel=\"noopener\">倫敦國王學院：梨花夏校 2027 日期（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kcl.ac.uk/study/abroad-outgoing/institutions/ewha-womans-university-international-summer-college"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-u4",
+    "region": "大學夏校",
+    "title": "漢陽夏校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">漢陽大學 <i>Hanyang University</i></span><span class=\"ap-v ok\">1 月 1 日開</span></p><p class=\"ap-en\">International Summer School</p><div class=\"ap-tags\"><span>英語授課</span><span>約四週</span><span>活動多</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>2027 日期待公布；2026 屆 6/29–7/24</dd><dt>報名</dt><dd>2027/1/1 起</dd><dt>學費</dt><dd class=\"ap-fee\">約 ₩120–220 萬（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開報最早，元旦就可以報。</p>",
+    "more": "<p>官網列明 2027 年報名由 1 月 1 日開始，課程詳情十二月中公布；2026 屆報名到 5 月 23 日。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://hanyangsummer.com/hiss-online/calendar/\" target=\"_blank\" rel=\"noopener\">漢陽夏校校曆（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hanyangsummer.com/hiss-online/calendar/"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-u5",
+    "region": "大學夏校",
+    "title": "成均夏校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">成均館大學 <i>Sungkyunkwan University</i></span><span class=\"ap-v ok\">1 月 18 日開</span></p><p class=\"ap-en\">International Summer Semester</p><div class=\"ap-tags\"><span>英語授課</span><span>四週</span><span>首爾校區</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>6/25–7/23</dd><dt>報名</dt><dd>1/18 起，6 月初截止</dd><dt>學費</dt><dd class=\"ap-fee\">一至三門 ₩176–374 萬（2026 屆，第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>截止最晚，適合臨時決定的人。</p>",
+    "more": "<p>校曆列 1 月 18 日開始網上報名；截止日官網兩頁分別寫 6 月 2 日和 6 月 7 日，以較早的為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://skb.skku.edu/summer/registration/calendar2.do\" target=\"_blank\" rel=\"noopener\">成均館夏校 2027 校曆</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://skb.skku.edu/summer/registration/calendar2.do"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-u6",
+    "region": "大學夏校",
+    "title": "首爾夏校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">首爾大學 <i>Seoul National University</i></span><span class=\"ap-v tbd\">1 月開報</span></p><p class=\"ap-en\">International Summer Program</p><div class=\"ap-tags\"><span>英語授課</span><span>五週</span><span>國立名校</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>五週，日期以官網為準</dd><dt>報名</dt><dd>1 月開始</dd><dt>學費</dt><dd class=\"ap-fee\">約 ₩120–335 萬（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想體驗首爾大學，一月起留意官網開報。</p>",
+    "more": "<p>官網說明夏季註冊於一月開始，課程為期五週，以英語授課。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://summer.snu.ac.kr/\" target=\"_blank\" rel=\"noopener\">首爾大學國際夏季課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://summer.snu.ac.kr/"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k1",
+    "region": "韓語短期",
+    "title": "延世五月",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">延世大學語學堂 <i>Yonsei KLI</i></span><span class=\"ap-v ok\">五月放假首選</span></p><p class=\"ap-en\">3-Week Program, Spring 3</p><div class=\"ap-tags\"><span>三週</span><span>按程度分班</span><span>沒有宿舍</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>5/11–6/1</dd><dt>報名</dt><dd>2/22–4/2；4/9 前付學費</dd><dt>學費</dt><dd class=\"ap-fee\">₩122 萬，另報名費 ₩13 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>五月初考完試就能去，名額滿得快，2 月 22 日開報就要報。</p>",
+    "more": "<p>三週短期課每天上韓語課並有文化活動；網上分班試 5 月 7 日。課程不提供宿舍。學費含保險 ₩3 萬和兩次文化活動。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.yskli.com/course.php?mid=E01_05\" target=\"_blank\" rel=\"noopener\">延世語學堂三週短期（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.yskli.com/course.php?mid=E01_05"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k2",
+    "region": "韓語短期",
+    "title": "延世八月",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">延世大學語學堂 <i>Yonsei KLI</i></span><span class=\"ap-v ok\">暑假後段</span></p><p class=\"ap-en\">3-Week Program, Summer</p><div class=\"ap-tags\"><span>三週</span><span>按程度分班</span><span>沒有宿舍</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>8/3–8/24</dd><dt>報名</dt><dd>4/26–6/4；6/11 前付學費</dd><dt>學費</dt><dd class=\"ap-fee\">₩122 萬，另報名費 ₩13 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>七月做實習、八月去韓國的，可以選這期。</p>",
+    "more": "<p>網上分班試 7 月 30 日。課程不提供宿舍。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.yskli.com/course.php?mid=E01_05\" target=\"_blank\" rel=\"noopener\">延世語學堂三週短期（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.yskli.com/course.php?mid=E01_05"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k3",
+    "region": "韓語短期",
+    "title": "延世午後",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">延世大學語學堂 <i>Yonsei KLI</i></span><span class=\"ap-v ok\">只收初級</span></p><p class=\"ap-en\">Summer Afternoon Program</p><div class=\"ap-tags\"><span>四週</span><span>週一至四下午</span><span>零基礎</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>分班試 6/25 後開課，約四週</dd><dt>報名</dt><dd>4/26–5/25；5/28 前付學費</dd><dt>學費</dt><dd class=\"ap-fee\">₩90.4 萬（2026，含保險）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>零基礎、想留早上去玩的，這班最輕鬆。</p>",
+    "more": "<p>2026 年資料：週一至四下午二時至四時五十分，共 48 小時，只設初級，每班最多 15 人，不提供宿舍。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.yskli.com/course.php?mid=E01_06\" target=\"_blank\" rel=\"noopener\">延世語學堂夏季午後課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.yskli.com/course.php?mid=E01_06"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k4",
+    "region": "韓語短期",
+    "title": "梨花七月",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">梨花女大語言中心 <i>Ewha Language Center</i></span><span class=\"ap-v ok\">三週</span></p><p class=\"ap-en\">Short-term Program, July</p><div class=\"ap-tags\"><span>三週</span><span>下午上課</span><span>初級至中級</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>7 月，共 15 天</dd><dt>報名</dt><dd>4/8–6/10</dd><dt>學費</dt><dd class=\"ap-fee\">₩95 萬（2026–27 冬季班，參考）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>下午兩點上課，早上自由。</p>",
+    "more": "<p>週一至五下午二時至五時五十分，共 15 天，含兩天文化課，按程度分初級、中級。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://elc.ewha.ac.kr/_res/ewha/elc/etc/2027_Brochure_eng_260910.pdf\" target=\"_blank\" rel=\"noopener\">梨花語言中心 2026–2027 簡章（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://elc.ewha.ac.kr/_res/ewha/elc/etc/2027_Brochure_eng_260910.pdf"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k5",
+    "region": "韓語短期",
+    "title": "梨花八月",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">梨花女大語言中心 <i>Ewha Language Center</i></span><span class=\"ap-v ok\">三週</span></p><p class=\"ap-en\">Short-term Program, August</p><div class=\"ap-tags\"><span>三週</span><span>下午上課</span><span>初級至中級</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>8 月，共 15 天</dd><dt>報名</dt><dd>5/7–7/9</dd><dt>學費</dt><dd class=\"ap-fee\">₩95 萬（2026–27 冬季班，參考）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>七月才決定也來得及。</p>",
+    "more": "<p>八月班有一天為平日全天文化課（九時十分至五時五十分）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://elc.ewha.ac.kr/_res/ewha/elc/etc/2027_Brochure_eng_260910.pdf\" target=\"_blank\" rel=\"noopener\">梨花語言中心 2026–2027 簡章（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://elc.ewha.ac.kr/_res/ewha/elc/etc/2027_Brochure_eng_260910.pdf"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k6",
+    "region": "韓語短期",
+    "title": "高麗七月",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">高麗大學語學院 <i>Korea University KLC</i></span><span class=\"ap-v ok\">可申宿舍</span></p><p class=\"ap-en\">Short-term Intensive, Summer 1</p><div class=\"ap-tags\"><span>約四週</span><span>六級分班</span><span>有宿舍</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>6/28–7/23</dd><dt>報名</dt><dd>4/14–5/6</dd><dt>學費</dt><dd class=\"ap-fee\">₩120 萬（2026–27 冬季班，參考）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想住校內宿舍又想專心學韓語，選高麗。</p>",
+    "more": "<p>分班試 5 月 25–26 日，6 月 10 日公布是否開班。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://klceng.korea.ac.kr/klceng/SIP_schedule_2022.do\" target=\"_blank\" rel=\"noopener\">高麗語學院短期課程年曆（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://klceng.korea.ac.kr/klceng/SIP_schedule_2022.do"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k7",
+    "region": "韓語短期",
+    "title": "高麗八月",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">高麗大學語學院 <i>Korea University KLC</i></span><span class=\"ap-v ok\">可申宿舍</span></p><p class=\"ap-en\">Short-term Intensive, Summer 2</p><div class=\"ap-tags\"><span>三週</span><span>六級分班</span><span>有宿舍</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>8/2–8/20</dd><dt>報名</dt><dd>5/19–6/9</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三週班，八月二十日結束，趕得上九月開學。</p>",
+    "more": "<p>分班試 6 月 22–24 日，7 月 15 日公布是否開班。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://klceng.korea.ac.kr/klceng/SIP_schedule_2022.do\" target=\"_blank\" rel=\"noopener\">高麗語學院短期課程年曆（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://klceng.korea.ac.kr/klceng/SIP_schedule_2022.do"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-k8",
+    "region": "韓語短期",
+    "title": "梨花十週",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">梨花女大語言中心 <i>Ewha Language Center</i></span><span class=\"ap-v ok\">十週正規班</span></p><p class=\"ap-en\">Intensive Program, Summer</p><div class=\"ap-tags\"><span>十週</span><span>進度快</span><span>整個暑假</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>6/3–8/12</dd><dt>報名</dt><dd>3/8–4/27</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想一個暑假升一級，才選十週班。</p>",
+    "more": "<p>夏季正規班 6 月 3 日至 8 月 12 日，報名 3 月 8 日至 4 月 27 日。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://elc.ewha.ac.kr/_res/ewha/elc/etc/2027_Brochure_eng_260910.pdf\" target=\"_blank\" rel=\"noopener\">梨花語言中心 2026–2027 簡章（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://elc.ewha.ac.kr/_res/ewha/elc/etc/2027_Brochure_eng_260910.pdf"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-s1",
+    "region": "代辦服務",
+    "title": "選校評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Match dates and level</p><div class=\"ap-tags\"><span>看放假日期</span><span>看韓語程度</span><span>看預算</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>不知道選哪間、哪一期</dd><dt>我們做</dt><dd>按你的考試和放假日期列 2–3 個課程</dd><dt>你提供</dt><dd>放假日期、韓語程度、預算</dd><dt>費用</dt><dd class=\"ap-fee\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先定日期，再選學校，不會白花報名費。</p>",
+    "more": "<p>委託前先書面確認範圍和費用，學費、報名費、住宿、機票和保險由本人支付。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A0%B1%E9%9F%93%E5%9C%8B%E5%A4%8F%E6%A0%A1%E3%80%82%0A%E5%B0%B1%E8%AE%80%E5%A4%A7%E5%AD%B8%E3%80%81%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%93%AA%E5%A4%A9%E8%80%83%E5%AE%8C%E8%A9%A6%E3%80%81%E5%93%AA%E5%A4%A9%E8%A6%81%E5%9B%9E%E4%BE%86%EF%BC%9A%0A%E9%9F%93%E8%AA%9E%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%AD%B8%E9%9F%93%E8%AA%9E%E9%82%84%E6%98%AF%E4%BF%AE%E5%AD%B8%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-s2",
+    "region": "代辦服務",
+    "title": "夏校代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">報名代辦 <i>Application support</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Application and payment steps</p><div class=\"ap-tags\"><span>填表</span><span>材料核對</span><span>繳費提醒</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>看不懂報名頁，或怕錯過開報</dd><dt>我們做</dt><dd>填報名表、核對材料、提醒付款和分班試</dd><dt>你提供</dt><dd>護照、在學證明、成績單</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>延世三週班滿得快，開報當天就遞。</p>",
+    "more": "<p>委託前先書面確認範圍和費用，學費、報名費、住宿、機票和保險由本人支付。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A0%B1%E9%9F%93%E5%9C%8B%E5%A4%8F%E6%A0%A1%E3%80%82%0A%E5%B0%B1%E8%AE%80%E5%A4%A7%E5%AD%B8%E3%80%81%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%93%AA%E5%A4%A9%E8%80%83%E5%AE%8C%E8%A9%A6%E3%80%81%E5%93%AA%E5%A4%A9%E8%A6%81%E5%9B%9E%E4%BE%86%EF%BC%9A%0A%E9%9F%93%E8%AA%9E%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%AD%B8%E9%9F%93%E8%AA%9E%E9%82%84%E6%98%AF%E4%BF%AE%E5%AD%B8%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-s3",
+    "region": "代辦服務",
+    "title": "住宿學分",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">住宿與學分 <i>Housing and credits</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Housing and credit transfer</p><div class=\"ap-tags\"><span>短租</span><span>宿舍</span><span>轉學分</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>課程沒有宿舍，或想轉學分</dd><dt>我們做</dt><dd>整理住宿選項，準備課程大綱給學校審批</dd><dt>你提供</dt><dd>課程名稱、學校轉學分規定</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要轉學分的，出發前先拿到學校書面同意。</p>",
+    "more": "<p>委託前先書面確認範圍和費用，學費、報名費、住宿、機票和保險由本人支付。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A0%B1%E9%9F%93%E5%9C%8B%E5%A4%8F%E6%A0%A1%E3%80%82%0A%E5%B0%B1%E8%AE%80%E5%A4%A7%E5%AD%B8%E3%80%81%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%93%AA%E5%A4%A9%E8%80%83%E5%AE%8C%E8%A9%A6%E3%80%81%E5%93%AA%E5%A4%A9%E8%A6%81%E5%9B%9E%E4%BE%86%EF%BC%9A%0A%E9%9F%93%E8%AA%9E%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%AD%B8%E9%9F%93%E8%AA%9E%E9%82%84%E6%98%AF%E4%BF%AE%E5%AD%B8%E5%88%86%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>短期課程一般以免簽或短期訪問身份入境，按護照而定，出發前向韓國使領館核對。收錄不代表官方合作或保證名額。核對：2026-12-26。</p>"
+ }
+}

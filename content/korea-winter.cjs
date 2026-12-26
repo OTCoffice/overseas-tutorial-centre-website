@@ -23,7 +23,7 @@ module.exports = () => {
     imageWidth: a.socialImageWidth, imageHeight: a.socialImageHeight, imageAlt: a.titleZh,
     body: `<main class="japan-courses korea-courses">
 <section class="page-hero services-hero"><div class="band"><div class="eyebrow">OTC 寒暑校聯盟 · KOREA</div><h1>韓國冬校</h1><p class="hero-sub">大學冬校、三週韓語與文化營。比較日期、截止、學分、費用及簽證。</p></div></section>
-<section class="jp-intro" id="start"><h2>課程選擇</h2><p>大學冬校多為英語授課、可修學分，一般要求大學在讀；韓語短期課按程度分班，多數零基礎可報；文化營以體驗為主，部分接受高中生。12月底開課的冬校多在10–11月截止，2月班仍可趕上。</p></section>
+<section class="jp-intro" id="start"><h2>課程選擇</h2><p>大學冬校多為英語授課、可修學分，一般要求大學在讀；韓語短期課按程度分班，多數零基礎可報；文化營以體驗為主，部分接受高中生。12月底開課的冬校多在10–11月截止，2月班仍可趕上。</p><p><a href="/zh/summer-school-alliance/south-korea/summer/">韓國夏校 →</a></p></section>
 ${directory}
 <div class="jp-info"><section id="visa"><h2>簽證學分</h2><p>短期冬校一般毋須學生簽證。持免簽護照者（例如香港特區護照）可免簽入境；不在免簽名單者，須向韓國使領館申請 C-3-1 短期訪問或 D-2-8 短期留學簽證。K-ETA 臨時豁免適用至 2026 年 12 月 31 日，入境前須填 e-Arrival Card；2027 年入境者出發前請再核對最新規定。</p><p>學分能否轉換與簽證類別無關，取決於母校：出發前向學系或交流處取得課程預先認可，結業後請主辦大學寄發正式成績單。</p></section>
 <section id="help"><h2>申請服務</h2><p>告訴我們可出發日期、停留週數、預算、英語／韓語程度及是否需要學分。OTC協助比較2–3個合適項目，核對資格、截止、費用和文件。海外督導提供漢陽冬校免費代辦；其他院校是否適用免費渠道須逐校確認，學費、住宿、機票、保險等第三方費用另計。本清單為獨立資料整理，收錄不代表官方合作或保證名額。</p></section>
