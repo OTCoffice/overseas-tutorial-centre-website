@@ -1,8 +1,28 @@
-const {pageShell}=require('../site');
-const a=require('./taiwan-art-design-service.json');
-const {renderCardDirectory}=require('./card-directory.cjs');
-module.exports=()=>pageShell({title:a.titleZh,path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.titleZh,current:'services',lang:'zh-Hant',locale:'zh',body:`
-<style>.japan-body{max-width:1040px;padding-bottom:32px}.japan-body section{margin:24px 0}.japan-body h2{font-size:23px;border-top:2px solid #17364b;padding-top:14px}.japan-body p,.japan-body li{line-height:1.85}.japan-body table{width:100%;border-collapse:collapse}.japan-body th,.japan-body td{padding:12px;border:1px solid #d8d4ca;text-align:left}.japan-body th{background:#edf1f4}.table-wrap{overflow-x:auto}.japan-hero .service-hero-panel a{min-height:72px}@media(max-width:700px){.japan-hero .service-hero-panel{grid-template-columns:repeat(2,minmax(0,1fr))}.japan-body h2{font-size:21px}}</style>
-<section class="page-hero services-hero japan-hero" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="${a.socialImageWidth}" data-share-height="${a.socialImageHeight}" aria-label="台灣藝術與設計升學"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">海外督導雙語世界 · 招生部</div><h1>台灣藝術與設計升學</h1><h2>選系・考試・作品集</h2><p class="hero-sub">從創作興趣與目前學制出發，安排台灣本地升學。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">升學諮詢</a><a class="btn btn-secondary" href="#section-5">服務費用</a><a class="btn btn-secondary" href="/zh/subject-planning/#art">返回藝術與設計</a><a class="btn btn-secondary" href="/zh/countries/#destination-tw">返回台灣條目</a></div></div><aside class="service-hero-panel"><a href="#section-1"><strong>服務內容</strong><span>高中與高職</span></a><a href="#section-2"><strong>北部校系</strong><span>公立院校與課程</span></a><a href="#section-5"><strong>服務費用</strong><span>交付與支出</span></a><a href="#section-5"><strong>聯絡</strong><span>WhatsApp與電郵</span></a></aside></div></div></section>
-
-<main class="band japan-body">${renderCardDirectory(a.directory)}</main>`});
+const { renderCardDirectory } = require('./card-directory.cjs');
+const a = require('./taiwan-art-design-service.json');
+module.exports = () => {
+  let html = require('./professional-service-page.cjs')(a);
+  html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
+  html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/subject-planning/">學科規劃</a> / ');
+  html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/subject-planning/">');
+  html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
+  const tabs = ["高職科別", "高職學校", "五專學校", "科大大學", "升學管道", "委託代辦"].map(t => ({ id: t, label: t }));
+  const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
+  const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
+  const dir = renderCardDirectory({
+    title: '台灣藝設', subtitle: `共 ${a.cards.length} 項，分六類。學校和科系為精選，招生名額以當年度簡章為準。`,
+    groups: a.groups, searchPlaceholder: '搜尋 科別、學校、縣市', groupTitle: '台灣藝設',
+    tabs, tipLabel: '先說清楚', tip: '同一個科名，各校課表差很多；報名前先看課程計畫和畢業作品。',
+    cards
+  }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
+  const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');
+  if (start < 0 || end < 0) throw Error('topic markers changed');
+  const anchors = [1, 2, 3, 4, 5].map(n => `<span id="section-${n}"></span>`).join('');
+  const intro = `${anchors}<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`;
+  const css = `<style>html body .cd input.cd-search{width:220px!important;max-width:100%;flex:0 0 auto!important;height:30px;padding:4px 8px;font-size:12px}html body .cd input.cd-search:focus{font-size:16px}html body .cd input.cd-search::placeholder{font-size:12px}.cd .cd-fee-table{overflow-x:auto}.cd .cd-fee-table .btn{white-space:nowrap!important;padding:8px;min-width:3.5em}.cd .cd-fee-table caption{text-align:left;font-weight:700;margin-bottom:8px}.cd .cd-fee-table td:nth-child(2),.cd .cd-fee-table td:last-child{white-space:nowrap}</style>`;
+  const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
+  const dir2 = dir.replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (m, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`);
+  const S = require('./card-page-styles.cjs');
+  return (html.slice(0, start) + intro + dir2 + html.slice(end)).replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>");
+};
