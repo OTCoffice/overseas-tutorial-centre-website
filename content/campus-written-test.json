@@ -4,7 +4,7 @@
  "path": "/zh/services/campus-written-test/",
  "file": "zh/services/campus-written-test/index.html",
  "checked": "2026-12-25",
- "count": 14,
+ "count": 16,
  "name": "校招筆試",
  "eyebrow": "OTC · 求職招聘",
  "sub": "銀聯｜大銀行｜海外考生",
@@ -222,6 +222,20 @@
    {
     "group": "pr",
     "tab": "pr",
+    "id": "p-papers",
+    "region": "",
+    "title": "真題怎選",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">買題之前 <i>Past papers</i></span><span class=\"ap-v tbd\">先看再買</span></p><p class=\"ap-en\">Which papers to buy</p><div class=\"ap-tags\"><span>看年份</span><span>看崗位</span><span>看解析</span></div><div class=\"ap-g\"><b>怎麼挑</b><dl><dt>來源</dt><dd class=\"ap-tbd\">多是考生回憶，不是官方試卷</dd><dt>價錢</dt><dd class=\"ap-fee\">單家銀行的題庫，多數幾十元人民幣</dd><dt>年份</dt><dd class=\"ap-yes\">先刷近三年，太舊的只看題型</dd><dt>銀聯國際</dt><dd class=\"ap-no\">公開的題很少，別拿中國銀聯的題當成它的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寫著「考試直接用」「包過」的別買，沒有人能保證原題。</p>",
+    "more": "<h4>說明</h4><p>我們沒有找到銀聯和各大銀行公開的歷年試卷。市面上的「真題」多由考生考後回憶整理，會有缺題和錯答案。</p><p>付款前看三樣：有沒有寫明年份和崗位，有沒有解析，能用多久、能不能退。拿不準就把公司和崗位發來，先幫你看。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以招聘公司公告為準。</p>",
+    "secondary": {
+     "label": "免費諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%9C%8B%E5%85%A7%E6%A0%A1%E6%8B%9B%E7%AD%86%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E7%9A%84%E5%85%AC%E5%8F%B8%E5%92%8C%E5%B4%97%E4%BD%8D%EF%BC%9A%0A%E7%AD%86%E8%A9%A6%E6%99%82%E9%96%93%EF%BC%9A%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E5%93%AA%E4%B8%80%E9%83%A8%E5%88%86%E6%9C%80%E5%BC%B1%EF%BC%9A"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
     "id": "p-cert",
     "region": "",
     "title": "學歷認證",
@@ -255,7 +269,21 @@
     "title": "筆試規劃",
     "chips": [],
     "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看情況 <i>Free first look</i></span><span class=\"ap-v ok\">免費初看</span></p><p class=\"ap-en\">Tell us the date and the role</p><div class=\"ap-tags\"><span>看崗位</span><span>排時間</span><span>補短板</span></div><div class=\"ap-g\"><b>我們做</b><dl><dt>看崗位</dt><dd class=\"ap-yes\">考哪些題，先補哪塊</dd><dt>排計劃</dt><dd class=\"ap-yes\">按你的時差排到考試那天</dd><dt>輔導</dt><dd class=\"ap-tbd\">需要的話再報價，評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把公司、崗位、考試時間發來就行。</p>",
-    "more": "<h4>說明</h4><p>不代考、不提供試題，也不保證通過。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "more": "<h4>說明</h4><p>不代考、不提供考試原題，也不保證通過。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%9C%8B%E5%85%A7%E6%A0%A1%E6%8B%9B%E7%AD%86%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E7%9A%84%E5%85%AC%E5%8F%B8%E5%92%8C%E5%B4%97%E4%BD%8D%EF%BC%9A%0A%E7%AD%86%E8%A9%A6%E6%99%82%E9%96%93%EF%BC%9A%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E5%93%AA%E4%B8%80%E9%83%A8%E5%88%86%E6%9C%80%E5%BC%B1%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-ai",
+    "region": "",
+    "title": "模擬刷題",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">AI 出題 <i>AI mock tests</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Mock tests and explanations</p><div class=\"ap-tags\"><span>限時模考</span><span>逐題講解</span><span>時差演練</span></div><div class=\"ap-g\"><b>怎麼練</b><dl><dt>摸底</dt><dd class=\"ap-yes\">先做一套，找出最丟分的部分</dd><dt>出題</dt><dd class=\"ap-yes\">AI 按你的崗位和題型出模擬題</dd><dt>講題</dt><dd class=\"ap-yes\">做完由 AI 逐題講解，錯的再練一輪</dd><dt>演練</dt><dd class=\"ap-yes\">照真實開考時間做一次，凌晨場也一樣</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考試要自己考。我們只幫你練，不代考，考試時也不傳答案。</p>",
+    "more": "<h4>說明</h4><p>題目和講解由 AI 按公開題型編寫，是模擬題，不是歷年真題，也不保證通過。AI 講解可能出錯，覺得不對就告訴我們。</p><p>請發來公司、崗位、考試時間、所在國家和最弱的科目，評估後報價。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以招聘公司公告為準。</p>",
     "secondary": {
      "label": "免費諮詢",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%9C%8B%E5%85%A7%E6%A0%A1%E6%8B%9B%E7%AD%86%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E7%9A%84%E5%85%AC%E5%8F%B8%E5%92%8C%E5%B4%97%E4%BD%8D%EF%BC%9A%0A%E7%AD%86%E8%A9%A6%E6%99%82%E9%96%93%EF%BC%9A%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E5%93%AA%E4%B8%80%E9%83%A8%E5%88%86%E6%9C%80%E5%BC%B1%EF%BC%9A"
@@ -281,7 +309,7 @@
   "up": 4,
   "bk": 4,
   "ab": 4,
-  "pr": 4,
-  "svc": 6
+  "pr": 6,
+  "svc": 4
  }
 }
