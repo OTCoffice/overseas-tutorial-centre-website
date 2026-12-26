@@ -8,13 +8,36 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/publishing/">翻譯出版</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/publishing/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['英國辦事', '香港辦事', '台灣辦事', '大陸辦事', '學歷文件'].map(t => ({ id: t, label: t }));
+  const tabs = ['英國辦事', '港澳辦事', '台灣辦事', '大陸辦事', '北美辦事', '澳紐辦事', '亞洲辦事', '歐洲辦事', '其他地區', '學歷文件'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '政務代辦', subtitle: '代辦費評估報價；卡上另列官方規費。按地區篩選或搜尋。',
-    searchPlaceholder: '搜尋 良民證、駕照、公證', groupTitle: '政務代辦',
+    title: '政務代辦', subtitle: '代辦費評估報價；卡上另列官方規費。按地區篩選，或搜尋國家名。',
+    searchPlaceholder: '搜尋 新加坡、駕照、海牙', groupTitle: '政務代辦',
     tabs, tipLabel: '先說清楚', tip: 'OTC 是私人機構，不是政府部門。官方規費另付，發證由官方決定；須本人登入、驗證或到場的步驟由本人完成。',
+    groups: [
+      { id: 'uk', label: '英國', desc: '入職良民證、駕照、國民保險', anchor: 'gp-uk' },
+      { id: 'hk', label: '香港', desc: '出生證、改名、單身證明', anchor: 'gp-hk' },
+      { id: 'mo', label: '澳門', desc: '刑事紀錄證明書', anchor: 'gp-mo' },
+      { id: 'tw', label: '台灣', desc: '良民證、戶謄、外交驗證', anchor: 'gp-tw' },
+      { id: 'cn', label: '大陸', desc: '護照、公證、附加證明、學信', anchor: 'gp-cn' },
+      { id: 'us', label: '美國', desc: '無犯罪、海牙、社安號碼、駕照', anchor: 'gp-us' },
+      { id: 'ca', label: '加拿大', desc: '無犯罪、海牙、社保號碼、駕照', anchor: 'gp-ca' },
+      { id: 'au', label: '澳洲', desc: '無犯罪、海牙、稅號、駕照', anchor: 'gp-au' },
+      { id: 'nz', label: '紐西蘭', desc: '無犯罪、海牙、稅號、駕照', anchor: 'gp-nz' },
+      { id: 'sg', label: '新加坡', desc: '良民證、海牙、出生證、駕照', anchor: 'gp-sg' },
+      { id: 'as', label: '亞洲各國', desc: '日韓、馬泰越菲、印度', anchor: 'gp-as' },
+      { id: 'ie', label: '愛爾蘭', desc: '無犯罪、海牙、個人號碼、駕照', anchor: 'gp-ie' },
+      { id: 'we', label: '西歐', desc: '德法荷比、瑞士、奧地利', anchor: 'gp-we' },
+      { id: 'se', label: '南歐', desc: '西班牙、意大利、葡萄牙', anchor: 'gp-se' },
+      { id: 'ne', label: '北歐', desc: '瑞典、丹麥、芬蘭、挪威', anchor: 'gp-ne' },
+      { id: 'ce', label: '中歐', desc: '波蘭、捷克', anchor: 'gp-ce' },
+      { id: 'me', label: '中東', desc: '阿聯酋、卡達、土耳其', anchor: 'gp-me' },
+      { id: 'af', label: '非洲', desc: '南非、埃及', anchor: 'gp-af' },
+      { id: 'la', label: '拉美', desc: '巴西、智利、墨西哥', anchor: 'gp-la' },
+      { id: 'ww', label: '全球通用', desc: '海牙締約國、其他國家', anchor: 'gp-ww' },
+      { id: 'doc', label: '學歷文件', desc: '補發、學歷評估', anchor: 'gp-doc' }
+    ],
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   html = html.replace('<p>海外督導 OTC｜海圖規劃・留學諮詢</p>', '');

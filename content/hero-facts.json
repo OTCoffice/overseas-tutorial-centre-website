@@ -8118,11 +8118,16 @@
  ],
  "/zh/services/japan-it": [{"tab":"申請概覽","value":"申請概覽","count":"4 項","note":"升學就業"},{"tab":"學科規劃","value":"學科規劃","count":"5 項","note":"研究方向、職涯規劃"},{"tab":"院校比較","value":"院校比較","count":"9 項","note":"修士課程、英語課程"},{"tab":"入學要求","value":"入學要求","count":"2 項","note":"入學考試"},{"tab":"材料時程","value":"材料時程","count":"2 項","note":"申請時程"},{"tab":"費用資助","value":"費用資助","count":"3 項","note":"學費獎助"},{"tab":"簽證行前","value":"簽證行前","count":"10 項","note":"赴日準備、在日求職、工作簽證"},{"tab":"申請服務","value":"申請服務","count":"2 項","note":"專業代辦"}],
  "/zh/services/government-paperwork": [
-  {"tab": "英國辦事", "value": "英國辦事", "count": "9 項", "note": "良民證・駕照・GP"},
-  {"tab": "香港辦事", "value": "香港辦事", "count": "6 項", "note": "兒童改名・出生證"},
-  {"tab": "台灣辦事", "value": "台灣辦事", "count": "3 項", "note": "戶謄・外交驗證"},
-  {"tab": "大陸辦事", "value": "大陸辦事", "count": "5 項", "note": "公證・留服認證"},
-  {"tab": "學歷文件", "value": "學歷文件", "count": "3 項", "note": "補發・學歷評估"}
+  {"tab": "英國辦事", "value": "英國辦事", "count": "9 項", "note": "良民證・駕照"},
+  {"tab": "港澳辦事", "value": "港澳辦事", "count": "7 項", "note": "改名・出生證"},
+  {"tab": "台灣辦事", "value": "台灣辦事", "count": "3 項", "note": "戶謄・驗證"},
+  {"tab": "大陸辦事", "value": "大陸辦事", "count": "5 項", "note": "公證・留服"},
+  {"tab": "北美辦事", "value": "北美辦事", "count": "12 項", "note": "美國・加拿大"},
+  {"tab": "澳紐辦事", "value": "澳紐辦事", "count": "12 項", "note": "澳洲・紐西蘭"},
+  {"tab": "亞洲辦事", "value": "亞洲辦事", "count": "12 項", "note": "新加坡・日韓"},
+  {"tab": "歐洲辦事", "value": "歐洲辦事", "count": "20 項", "note": "愛爾蘭・德法"},
+  {"tab": "其他地區", "value": "其他地區", "count": "10 項", "note": "中東・非洲・拉美"},
+  {"tab": "學歷文件", "value": "學歷文件", "count": "3 項", "note": "補發・評估"}
  ],
  "/zh/services/italy-visa": [
   {"tab": "簽證類型", "value": "簽證類型", "count": "3 項", "note": "90 天免簽・實習・學生"},
