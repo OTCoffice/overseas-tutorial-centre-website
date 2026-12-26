@@ -1,0 +1,625 @@
+{
+ "slug": "exam-registration",
+ "path": "/zh/services/exam-registration/",
+ "name": "考務代辦",
+ "sub": "雅思・托福・日韓語・赴海外考試・代報名 £10",
+ "summary": "代辦考試報名：雅思去日本、泰國、台灣、澳門、馬來西亞考，托福、培生、日語、韓語、法語、美國學測。先核對學校收不收外地成績，代辦費每人每場 £10，官方考費另付。",
+ "audience": "本地考場滿額、想順便出國考試，或不熟悉報名系統的考生和家長。",
+ "items": [
+  [
+   "用途核對",
+   "學校、簽證收不收。"
+  ],
+  [
+   "選場比較",
+   "國家、日期、考費。"
+  ],
+  [
+   "協助報名",
+   "填表、核資料、跟進確認。"
+  ],
+  [
+   "考前提醒",
+   "護照、報到、改期期限。"
+  ]
+ ],
+ "materials": "護照首頁、考生本人電郵、報讀學校或簽證類別、最遲交成績日期。",
+ "english": "EXAM REGISTRATION",
+ "line": "Exam booking support",
+ "related": "/zh/services/government-paperwork/",
+ "relatedName": "政務代辦",
+ "titleZh": "考務代辦｜雅思去日本考、托福、日語韓語考試代報名，每場 £10｜海外督導 OTC",
+ "shareImageZh": "/assets/social/exam-registration-share-20261226.png",
+ "socialImageVersion": "v=20261226-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-26",
+ "feeScope": "代辦費每人每場 £10，先核對資料後付款。機票、酒店、簽證、備考課另行報價。",
+ "thirdPartyCosts": "官方考費、加急費、改期費由考生直接付給主辦方。",
+ "outcomes": "座位、改期和成績由主辦方決定。OTC 只協助報名，不代考、不提供試題、不承諾分數。",
+ "intro": "很多人問，去日本或附近國家考雅思是不是比較容易。各國題型和評分標準一樣，差別在位子、日期和考費。<strong>動身前先查學校收不收：</strong>墨爾本大學只收在國籍地、就讀地、居住地或工作地考的成績。不住日本的人可以考電腦版，要帶護照正本。我們幫你核對用途、選考場、辦報名，每人每場 £10，官方考費另付。各地費用核對日期 2026-12-26，下單時以主辦方頁面為準。",
+ "cards": [
+  [
+   "先看清楚",
+   "五步代報",
+   "全球",
+   "<p class=\"ap-hl\"><b>重點：</b>先問學校收不收，再報名，最後才買機票。次序反了，錢多半白花。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "steps": [
+     {
+      "label": "對用途",
+      "key": "學校、簽證<em>收哪種</em>",
+      "text": "有的學校不收在第三地考的成績。",
+      "tag": "免費核對"
+     },
+     {
+      "label": "選考場",
+      "key": "國家、日期<em>一起比</em>",
+      "text": "考費、機票、出分時間放一張表。",
+      "tag": "列兩三個選擇"
+     },
+     {
+      "label": "交資料",
+      "key": "護照<em>要有效</em>",
+      "text": "姓名、號碼逐字對，錯一個字進不了場。",
+      "tag": "付代辦費 £10"
+     },
+     {
+      "label": "報名",
+      "key": "官方考費<em>直接付主辦方</em>",
+      "text": "規定只能本人報的，陪你一步步操作。",
+      "tag": "確認信交你"
+     },
+     {
+      "label": "赴考",
+      "key": "帶<em>同一本護照</em>",
+      "text": "報名確認後再訂不可退的機票酒店。",
+      "tag": "考前再提醒"
+     }
+    ]
+   }
+  ],
+  [
+   "先看清楚",
+   "哪國易考",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">難度比較 <i>Is it easier abroad?</i></span><span class=\"ap-v no\">評分一樣</span></p><p class=\"ap-en\">Same test, same marking</p><div class=\"ap-tags\"><span>同一套標準</span><span>考官同樣培訓</span><span>不是分數捷徑</span></div><div class=\"ap-g\"><b>官方說法</b><dl><dt>難度</dt><dd class=\"ap-score\">各國題型、評分標準一樣</dd><dt>考官</dt><dd>培訓和監察全球統一</dd></dl></div><div class=\"ap-g\"><b>真正的好處</b><dl><dt>位子</dt><dd class=\"ap-yes\">本地滿額時多一個選擇</dd><dt>考費</dt><dd class=\"ap-yes\">有些國家便宜一點</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>去外國考圖的是日期和考費，不是圖分數高。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ielts.idp.com/prepare/article-is-ielts-different-from-country-to-country"
+    },
+    "more": "<p>主辦方之一 IDP 說明：各國考試中心遵守同一套規則，考官接受相同培訓，不存在哪個國家比較容易的說法。</p><p class=\"cd-src\">來源：IDP 雅思官網；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "先看清楚",
+   "學校收嗎",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">墨爾本大學 <i>University of Melbourne</i></span><span class=\"ap-v no\">第三地不收</span></p><p class=\"ap-en\">Where you sit the test matters</p><div class=\"ap-tags\"><span>看考試地點</span><span>先問招生處</span><span>訂票前確認</span></div><div class=\"ap-g\"><b>只收在這些地方考的</b><dl><dt>地點</dt><dd class=\"ap-score\">國籍地、最近讀書地、現居地或工作地</dd><dt>例外</dt><dd class=\"ap-tbd\">本國沒有該項考試，可去接壤國家考</dd></dl></div><div class=\"ap-g\"><b>後果</b><dl><dt>香港人飛日本考</dt><dd class=\"ap-no\">不住、不讀、不在日本工作，成績不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想報墨爾本大學的，留在香港考。其他學校也先查考試地點規定。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/how-to-apply/english-language-requirements"
+    },
+    "more": "<p>墨爾本大學只接受在學生國籍地、最近就讀地、現居或工作地考取的英語成績；在中國的學生可到香港、澳門考。</p><p>必須在考試中心應考，不收居家版；接受 60 天內的雅思單科重考。</p><p class=\"cd-src\">來源：墨爾本大學英語要求頁；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "先看清楚",
+   "總帳比較",
+   "亞洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考費對照 <i>Test fee by place</i></span><span class=\"ap-v tbd\">別只看考費</span></p><p class=\"ap-en\">IELTS Academic, standard fee</p><div class=\"ap-tags\"><span>機考</span><span>不含機票</span><span>2026 年底</span></div><div class=\"ap-g\"><b>雅思考費</b><dl><dt>香港</dt><dd class=\"ap-fee\">HK$2,900</dd><dt>澳門</dt><dd class=\"ap-fee\">HK$3,140</dd><dt>日本</dt><dd class=\"ap-fee\">¥29,700</dd><dt>台灣</dt><dd class=\"ap-fee\">NT$9,000</dd><dt>泰國</dt><dd class=\"ap-fee\">THB 8,860</dd><dt>馬來西亞</dt><dd class=\"ap-fee\">RM 960</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專程飛一趟，機票酒店多半比省下的考費貴；本來就去旅行的才划算。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.britishcouncil.hk/en/exam/ielts/book-test"
+    },
+    "more": "<p>香港、澳門費用取自英國文化協會香港官網；日本取自英檢協會官網。台灣、泰國、馬來西亞取自第三方彙整的主辦方報價，報名前要再核對。</p><p class=\"cd-src\">來源：英國文化協會香港、日本英檢協會、第三方考費彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "先看清楚",
+   "代報界線",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">能代報的 <i>What we can and cannot do</i></span><span class=\"ap-v ok\">代報名</span></p><p class=\"ap-en\">Registration only</p><div class=\"ap-tags\"><span>不代考</span><span>不賣題</span><span>不包分數</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>協助</dt><dd class=\"ap-yes\">選場、填表、核資料、跟進確認信</dd></dl></div><div class=\"ap-g\"><b>不可以</b><dl><dt>代考</dt><dd class=\"ap-no\">不做，查到成績作廢</dd><dt>保分</dt><dd class=\"ap-no\">不承諾分數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帳號、電郵都用考生本人的，成績直接回到你手上。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "雅思赴考",
+   "日本雅思",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">日本考場 <i>IELTS in Japan</i></span><span class=\"ap-v ok\">旅客可考</span></p><p class=\"ap-en\">IELTS on Computer, Japan</p><div class=\"ap-tags\"><span>電腦版</span><span>只認護照</span><span>考前三日截止</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>資格</dt><dd class=\"ap-yes\">不住日本也可考電腦版，不用居留證明</dd><dt>證件</dt><dd class=\"ap-score\">護照正本；香港身份證、影印本不收</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>一般</dt><dd class=\"ap-fee\">¥29,700</dd><dt>英國簽證版</dt><dd class=\"ap-fee\">¥34,430</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名和考試要用同一本護照，中途換了新護照要先通知主辦方。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.eiken.or.jp/ielts/schedule/"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%97%A5%E6%9C%AC%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>日本英檢協會：報名及考試當天都要有效護照正本，不接受其他證件或影印本。網上報名在考前三日早上 9 時截止，只收信用卡。</p><p>紙筆版自 2024 年 11 月起不接受非日本居民；非居民可報電腦版。未滿 18 歲須由家長報名，未滿 11 歲不可應考。</p><p>改期：考前 15 日或以前免費；考前 14 至 5 日，每次收考費 25%。退考：考前 15 日或以前，扣 25% 後退款。</p><p class=\"cd-src\">來源：日本英檢協會雅思官網、英國文化協會日本；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "香港雅思",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港考場 <i>IELTS in Hong Kong</i></span><span class=\"ap-v ok\">先看本地</span></p><p class=\"ap-en\">IELTS on Computer, Hong Kong</p><div class=\"ap-tags\"><span>電腦版</span><span>身份證或護照</span><span>考前48小時</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>一般</dt><dd class=\"ap-fee\">HK$2,900</dd><dt>英國簽證版</dt><dd class=\"ap-fee\">HK$3,100</dd><dt>單科重考</dt><dd class=\"ap-fee\">HK$1,629</dd></dl></div><div class=\"ap-g\"><b>報名</b><dl><dt>證件</dt><dd class=\"ap-yes\">護照或香港身份證</dd><dt>出分</dt><dd class=\"ap-score\">一般 1–2 日，最長約 5 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2026 年 7 月起香港只有電腦版。先查清本地真的沒位，再考慮出國。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.britishcouncil.hk/en/exam/ielts/book-test"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E9%A6%99%E6%B8%AF%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>英國文化協會香港：電腦版最遲考前 48 小時可報名；未滿 18 歲要家長或監護人書面同意。2026 年年中起不再提供紙筆版。</p><p class=\"cd-src\">來源：英國文化協會香港；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "澳門雅思",
+   "澳門",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">澳門考場 <i>IELTS in Macau</i></span><span class=\"ap-v ok\">坐船就到</span></p><p class=\"ap-en\">IELTS on Computer, Macau</p><div class=\"ap-tags\"><span>電腦版</span><span>當天來回</span><span>貴一點</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>一般</dt><dd class=\"ap-fee\">HK$3,140</dd><dt>英國簽證版</dt><dd class=\"ap-fee\">HK$3,340</dd><dt>單科重考</dt><dd class=\"ap-fee\">HK$1,843</dd></dl></div><div class=\"ap-g\"><b>比香港</b><dl><dt>差價</dt><dd class=\"ap-tbd\">一般版貴 HK$240</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港滿額又趕時間，澳門比飛日本省事。墨爾本大學等有地點規定的，先問學校。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.britishcouncil.hk/en/exam/ielts/book-test"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%BE%B3%E9%96%80%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>英國文化協會香港官網同時列出澳門場次費用；證件為護照、香港或澳門身份證。</p><p class=\"cd-src\">來源：英國文化協會香港；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "台灣雅思",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">台灣考場 <i>IELTS in Taiwan</i></span><span class=\"ap-v ok\">中文環境</span></p><p class=\"ap-en\">IELTS on Computer, Taiwan</p><div class=\"ap-tags\"><span>電腦版</span><span>平日有優惠</span><span>華語溝通</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>一般</dt><dd class=\"ap-fee\">NT$9,000</dd><dt>英國簽證版</dt><dd class=\"ap-fee\">NT$9,800</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>證件</dt><dd class=\"ap-score\">外籍考生用護照</dd><dt>入台</dt><dd class=\"ap-tbd\">港澳居民先辦入台手續</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>部分場次有減價，下單前當天再看一次官網。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.britishcouncil.org.tw/exam/ielts/dates-fees-locations"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%8F%B0%E7%81%A3%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>2026 年 2 月起台灣雅思只有電腦版；一般版 2026 年 7 月起新台幣 9,000 元，個別考場有平日優惠。費用由第三方按官網整理。</p><p class=\"cd-src\">來源：英國文化協會台灣費用頁、第三方彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "韓國雅思",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">韓國考場 <i>IELTS in Korea</i></span><span class=\"ap-v tbd\">考費不便宜</span></p><p class=\"ap-en\">IELTS on Computer, Korea</p><div class=\"ap-tags\"><span>電腦版</span><span>外籍用護照</span><span>首爾場次多</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>一般</dt><dd class=\"ap-fee\">₩347,000</dd><dt>英國簽證版</dt><dd class=\"ap-fee\">₩389,000</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>改期退考</dt><dd class=\"ap-tbd\">跟韓國當地規定，報名前要看清</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>為了省考費不必去韓國；人已在韓國讀書或旅行才考慮。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.britishcouncil.kr/exam/ielts/dates-fees-locations"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E9%9F%93%E5%9C%8B%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>2026 年 3 月 22 日起韓國雅思只有電腦版。費用由第三方按英國文化協會韓國官網整理。</p><p class=\"cd-src\">來源：英國文化協會韓國費用頁、第三方彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "泰國雅思",
+   "泰國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">泰國考場 <i>IELTS in Thailand</i></span><span class=\"ap-v ok\">考場多</span></p><p class=\"ap-en\">IELTS on Computer, Thailand</p><div class=\"ap-tags\"><span>電腦版</span><span>14個城市</span><span>只認護照</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>一般</dt><dd class=\"ap-fee\">THB 8,860</dd><dt>英國簽證版</dt><dd class=\"ap-fee\">THB 9,750</dd><dt>單科重考</dt><dd class=\"ap-fee\">約 THB 5,150</dd></dl></div><div class=\"ap-g\"><b>報名</b><dl><dt>證件</dt><dd class=\"ap-score\">非泰國籍只收護照</dd><dt>考場</dt><dd class=\"ap-yes\">曼谷、清邁、布吉等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>曼谷考場密，日期選擇多，適合順便旅行的人。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ielts.idp.com/thailand/test-dates"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%B3%B0%E5%9C%8B%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>IDP 泰國：全國 14 個城市設考場，非泰國籍考生用護照；2026 年 3 月 22 日起全部改為電腦版。單科重考費在官方頁有 5,150 和 4,940 泰銖兩個數字，以下單頁為準。</p><p class=\"cd-src\">來源：IDP 泰國；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "馬國雅思",
+   "馬來西亞",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">馬來西亞考場 <i>IELTS in Malaysia</i></span><span class=\"ap-v ok\">考費較低</span></p><p class=\"ap-en\">IELTS in Malaysia</p><div class=\"ap-tags\"><span>考費低</span><span>吉隆坡</span><span>外籍用護照</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>一般</dt><dd class=\"ap-fee\">RM 960 起</dd><dt>英國簽證版</dt><dd class=\"ap-fee\">約 RM 1,065</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>主辦方</dt><dd class=\"ap-tbd\">兩家報價略有不同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>亞洲幾個地方裡考費偏低，但加上機票未必便宜。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ielts.idp.com/malaysia"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E9%A6%AC%E5%9C%8B%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>IDP 馬來西亞一般版馬幣 960 元；另一主辦方英國文化協會吉隆坡有 990 元的報價。均由第三方在 2026 年 10 至 12 月整理。</p><p class=\"cd-src\">來源：第三方考費彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "英簽雅思",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英國簽證版 <i>IELTS for UKVI</i></span><span class=\"ap-v tbd\">報錯不能用</span></p><p class=\"ap-en\">Secure English Language Test</p><div class=\"ap-tags\"><span>另一種報名</span><span>認可考場</span><span>題目一樣</span></div><div class=\"ap-g\"><b>誰要考</b><dl><dt>簽證指定</dt><dd class=\"ap-score\">工簽、家屬、永居等要安全英語考試的</dd><dt>讀學位</dt><dd class=\"ap-tbd\">不少大學收一般版，先問學校</dd></dl></div><div class=\"ap-g\"><b>報名</b><dl><dt>考場</dt><dd class=\"ap-score\">必須是英國內政部認可的考場</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>題型難度跟一般雅思一樣，但報了一般版不能當英國簽證版交。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E8%8B%B1%E7%B0%BD%E9%9B%85%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>英國政府只認可指定機構的安全英語考試。英國境外可考雅思英國簽證版、LANGUAGECERT 指定考試、培生指定考試，考場也要在認可名單內。</p><p class=\"cd-src\">來源：英國政府網站；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "雅思赴考",
+   "單科重考",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">只補一科 <i>One Skill Retake</i></span><span class=\"ap-v ok\">60 天內</span></p><p class=\"ap-en\">IELTS One Skill Retake</p><div class=\"ap-tags\"><span>只限電腦版</span><span>一次機會</span><span>學校要接受</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>時限</dt><dd class=\"ap-score\">原考試後 60 天內</dd><dt>次數</dt><dd class=\"ap-score\">每次完整考試只可重考一科一次</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>接受度</dt><dd class=\"ap-tbd\">墨爾本大學接受；有些學校不接受</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只差一科 0.5 分的，先問學校收不收單科重考，省過全部重來。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.britishcouncil.hk/en/exam/ielts/one-skill-retake"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%96%AE%E7%A7%91%E9%87%8D%E8%80%83%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>英國文化協會香港：完成電腦版完整考試並收到成績後可報；每次原考試只可重考一科一次，須在 60 天內。墨爾本大學英語要求頁列明接受；伊利諾大學香檳分校研究生院列明不接受。</p><p class=\"cd-src\">來源：英國文化協會香港、墨爾本大學、伊利諾大學研究生院；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他英語",
+   "托福網考",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">托福 <i>TOEFL iBT</i></span><span class=\"ap-v tbd\">只能本人報</span></p><p class=\"ap-en\">TOEFL iBT registration</p><div class=\"ap-tags\"><span>日本較便宜</span><span>香港較貴</span><span>七日前截止</span></div><div class=\"ap-g\"><b>考費</b><dl><dt>日本</dt><dd class=\"ap-fee\">US$195</dd><dt>韓國</dt><dd class=\"ap-fee\">US$232</dd><dt>台灣</dt><dd class=\"ap-fee\">US$272</dd><dt>香港</dt><dd class=\"ap-fee\">US$320</dd></dl></div><div class=\"ap-g\"><b>報名</b><dl><dt>規定</dt><dd class=\"ap-no\">只可由考生本人用自己帳號報名</dd><dt>我們做</dt><dd class=\"ap-yes\">選場、核資料、連線陪你操作</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港和日本考費差 US$125，剛好去日本的人可以考慮。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kr.ets.org/pdfs/toefl/toefl-ibt-bulletin.pdf"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%89%98%E7%A6%8F%E7%B6%B2%E8%80%83%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>主辦方 2026–27 年考生手冊：只有本人可為自己報名，帳號和報名不可轉讓；一般報名在考前 7 個整日截止，加急報名另收費，最遲考前 2 日。</p><p>考前 4 個整日或以前可改期或退考，退考退回一半；3 天內不可重考。各地費用由第三方按主辦方費用表整理。</p><p class=\"cd-src\">來源：美國教育考試服務中心考生手冊、第三方考費彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他英語",
+   "培生學術",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">培生英語考試 <i>PTE Academic</i></span><span class=\"ap-v tbd\">本人帳號</span></p><p class=\"ap-en\">PTE Academic registration</p><div class=\"ap-tags\"><span>電腦評分</span><span>約兩天出分</span><span>境外只認護照</span></div><div class=\"ap-g\"><b>考費</b><dl><dt>泰國</dt><dd class=\"ap-fee\">US$224</dd><dt>日本</dt><dd class=\"ap-fee\">US$235</dd><dt>台灣</dt><dd class=\"ap-fee\">US$251</dd><dt>香港</dt><dd class=\"ap-fee\">US$315</dd></dl></div><div class=\"ap-g\"><b>退改</b><dl><dt>考前 14 日以上</dt><dd class=\"ap-yes\">可免費改期，退考全退</dd><dt>14 至 7 日</dt><dd class=\"ap-tbd\">退一半；7 日內不退</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帳號由你本人開，我們核對資料、陪同報名。只考口語寫作弱的，也可看專項課。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.pearsonpte.com/policy-center/refund-policy/"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%9F%B9%E7%94%9F%E5%AD%B8%E8%A1%93%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>培生退款政策：考前超過 14 日取消全數退款；14 日至 7 日以上退一半；7 日或以內不退。各地費用由第三方按培生查價工具整理。</p><p class=\"cd-src\">來源：培生官網退款政策、第三方考費彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他英語",
+   "多鄰國考",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多鄰國英語測試 <i>Duolingo English Test</i></span><span class=\"ap-v ok\">在家考</span></p><p class=\"ap-en\">Duolingo English Test</p><div class=\"ap-tags\"><span>US$70</span><span>約一小時</span><span>兩天出分</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>地點</dt><dd class=\"ap-yes\">在家用電腦，不用考場</dd><dt>考費</dt><dd class=\"ap-fee\">US$70</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>接受度</dt><dd class=\"ap-tbd\">簽證一般不收，學校要逐間查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有學校寫明接受才考，不要因為便宜就先付錢。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://englishtest.duolingo.com"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%A4%9A%E9%84%B0%E5%9C%8B%E8%80%83%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>一次考試 70 美元，在家應考，成績約 48 小時內發出，有效兩年。</p><p class=\"cd-src\">來源：多鄰國英語測試官網、第三方彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他英語",
+   "多益考試",
+   "亞洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多益 <i>TOEIC</i></span><span class=\"ap-v ok\">求職用</span></p><p class=\"ap-en\">TOEIC Listening and Reading</p><div class=\"ap-tags\"><span>求職升遷</span><span>台日韓常用</span><span>留學少用</span></div><div class=\"ap-g\"><b>用途</b><dl><dt>適合</dt><dd class=\"ap-yes\">台灣、日本、韓國求職</dd><dt>不適合</dt><dd class=\"ap-no\">英澳大學申請多半不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要衝分的看多益課程，報名可以一起辦。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/toeic-coaching/"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%A4%9A%E7%9B%8A%E8%80%83%E8%A9%A6%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "其他英語",
+   "英國領思",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">安全英語考試 <i>LANGUAGECERT SELT</i></span><span class=\"ap-v tbd\">英國簽證用</span></p><p class=\"ap-en\">Alternative to IELTS for UKVI</p><div class=\"ap-tags\"><span>政府認可</span><span>認可考場</span><span>分考試版本</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>版本</dt><dd class=\"ap-score\">要選有安全英語考試字樣的版本</dd><dt>用途</dt><dd class=\"ap-tbd\">按簽證類別選級別</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>雅思英國簽證版沒位時的另一個選擇，先對清簽證要哪一級。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E8%8B%B1%E5%9C%8B%E9%A0%98%E6%80%9D%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>英國政府認可名單包括 LANGUAGECERT 的國際、學術、通用三種安全英語考試版本。</p><p class=\"cd-src\">來源：英國政府網站；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他語言",
+   "日語能試",
+   "日本",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">日本語能力試驗 <i>JLPT</i></span><span class=\"ap-v tbd\">一年兩次</span></p><p class=\"ap-en\">Japanese-Language Proficiency Test</p><div class=\"ap-tags\"><span>7月和12月</span><span>當地報名</span><span>名額先到先得</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>預計</dt><dd class=\"ap-tbd\">7 月 4 日、12 月 5 日，待公布</dd><dt>7 月場報名</dt><dd class=\"ap-score\">往年 3 至 4 月</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>日本</dt><dd class=\"ap-fee\">約 ¥7,500</dd><dt>台灣</dt><dd class=\"ap-fee\">NT$1,650–1,800（2026 年 12 月場）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每個國家由當地機構收表，想去日本考要按日本的報名期。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jlpt.jp/e/index.html"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%97%A5%E8%AA%9E%E8%83%BD%E8%A9%A6%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>截至 2026 年 12 月下旬，2027 年日期未正式公布；往年固定在 7 月和 12 月第一個星期日。費用為 2026 年資料，由第三方整理。</p><p class=\"cd-src\">來源：日本語能力試驗官網、第三方彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他語言",
+   "韓語能試",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">韓國語能力考試 <i>TOPIK</i></span><span class=\"ap-v ok\">2027 已公布</span></p><p class=\"ap-en\">Test of Proficiency in Korean</p><div class=\"ap-tags\"><span>海外10次</span><span>紙筆和電腦</span><span>口說只在韓國</span></div><div class=\"ap-g\"><b>海外首兩場</b><dl><dt>電腦版</dt><dd class=\"ap-score\">3 月 20 日</dd><dt>紙筆版</dt><dd class=\"ap-score\">4 月 10 至 11 日</dd></dl></div><div class=\"ap-g\"><b>留意</b><dl><dt>香港報名期</dt><dd class=\"ap-tbd\">由考評局另外公布</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>香港報名、級別、備考方法都在韓語報考專頁。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/topik-registration/"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E9%9F%93%E8%AA%9E%E8%83%BD%E8%A9%A6%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "其他語言",
+   "法語文憑",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">法語文憑考試 <i>DELF / DALF</i></span><span class=\"ap-v tbd\">常滿額</span></p><p class=\"ap-en\">DELF and DALF in Hong Kong</p><div class=\"ap-tags\"><span>A1至C2</span><span>終身有效</span><span>香港法協</span></div><div class=\"ap-g\"><b>香港考費（2026 年）</b><dl><dt>A1</dt><dd class=\"ap-fee\">HK$1,500</dd><dt>B2</dt><dd class=\"ap-fee\">HK$2,300</dd></dl></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>日期</dt><dd class=\"ap-tbd\">成人場未公布，盯住報名期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名期約一個月，熱門級別會提早滿。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.afhongkong.org/af/exam-selector/"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%B3%95%E8%AA%9E%E6%96%87%E6%86%91%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>香港法國文化協會 2026 年秋季成人場報名期為 9 月 2 日至 10 月 4 日，部分級別已滿額。B2 費用由第三方整理。</p><p class=\"cd-src\">來源：香港法國文化協會、第三方彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他語言",
+   "德語考試",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歌德德語考試 <i>Goethe-Zertifikat</i></span><span class=\"ap-v tbd\">分級分科</span></p><p class=\"ap-en\">Goethe-Institut exams</p><div class=\"ap-tags\"><span>A1至C2</span><span>部分可分科</span><span>各地自訂費用</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>地點</dt><dd class=\"ap-score\">歌德學院及認可考場</dd><dt>費用、日期</dt><dd class=\"ap-tbd\">每個考場不同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>德國簽證、入籍、大學要的級別不同，先對用途再報。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.goethe.de/en/spr/prf.html"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%BE%B7%E8%AA%9E%E8%80%83%E8%A9%A6%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>費用和日期由各地歌德學院公布，本卡不列金額。</p><p class=\"cd-src\">來源：歌德學院官網；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "其他語言",
+   "西語文憑",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">西班牙語文憑考試 <i>DELE</i></span><span class=\"ap-v tbd\">一年幾次</span></p><p class=\"ap-en\">Diplomas de Español</p><div class=\"ap-tags\"><span>A1至C2</span><span>終身有效</span><span>入籍要A2</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>主辦</dt><dd class=\"ap-score\">塞萬提斯學院及認可考場</dd><dt>日期</dt><dd class=\"ap-tbd\">每年固定幾場，各地開的級別不同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>西班牙入籍一般要 A2，留學多看 B2，先看學校寫哪一級。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cervantes.org/es/examenes/dele"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E8%A5%BF%E8%AA%9E%E6%96%87%E6%86%91%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>費用和日期由塞萬提斯學院及各地考場公布，本卡不列金額。</p><p class=\"cd-src\">來源：塞萬提斯學院官網；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "升學考試",
+   "美國學測",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學術能力測驗 <i>SAT</i></span><span class=\"ap-v ok\">2027 三場</span></p><p class=\"ap-en\">SAT Weekend 2027</p><div class=\"ap-tags\"><span>3月6日</span><span>5月1日</span><span>6月5日</span></div><div class=\"ap-g\"><b>報名截止</b><dl><dt>3 月場</dt><dd class=\"ap-score\">2 月 19 日</dd><dt>5 月場</dt><dd class=\"ap-score\">4 月 16 日</dd><dt>6 月場</dt><dd class=\"ap-score\">5 月 21 日</dd></dl></div><div class=\"ap-g\"><b>考費</b><dl><dt>美國境外</dt><dd class=\"ap-fee\">US$111，個別考場另加 US$24</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>港澳名額緊，截止前兩三個月就要報。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://satsuite.collegeboard.org/sat/dates-deadlines"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%BE%8E%E5%9C%8B%E5%AD%B8%E6%B8%AC%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>美國大學理事會公布 2027 年上半年週末場：3 月 6 日、5 月 1 日、6 月 5 日，全球同日。逾期報名截止分別為 2 月 23 日、4 月 20 日、5 月 25 日，另收費。</p><p>美國境外考費為 68 美元加 43 美元國際費；港澳、新加坡、韓國、台灣部分考場另收 24 美元。費用由第三方按官網整理。</p><p class=\"cd-src\">來源：美國大學理事會、第三方彙整；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "升學考試",
+   "商科考試",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">管理類研究生入學考試 <i>GMAT</i></span><span class=\"ap-v ok\">全年可考</span></p><p class=\"ap-en\">GMAT registration</p><div class=\"ap-tags\"><span>考場或在家</span><span>商學院用</span><span>成績五年</span></div><div class=\"ap-g\"><b>報名</b><dl><dt>帳號</dt><dd class=\"ap-score\">考生本人開</dd><dt>證件</dt><dd class=\"ap-score\">出境考試用護照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>備考和報名可以一起安排，先做診斷再定日期。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/gmat-coaching/"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E5%95%86%E7%A7%91%E8%80%83%E8%A9%A6%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "升學考試",
+   "研究入學",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">研究生入學考試 <i>GRE</i></span><span class=\"ap-v tbd\">先看要不要</span></p><p class=\"ap-en\">GRE General Test</p><div class=\"ap-tags\"><span>考場或在家</span><span>不少學校免交</span><span>本人帳號</span></div><div class=\"ap-g\"><b>先查</b><dl><dt>學校</dt><dd class=\"ap-tbd\">很多研究所已改為選交</dd><dt>帳號</dt><dd class=\"ap-score\">跟托福同一主辦方，用本人帳號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校寫明必交才考，選交的先看你的均分夠不夠。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ets.org/gre.html"
+    },
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%A0%94%E7%A9%B6%E5%85%A5%E5%AD%B8%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>費用和日期以主辦方報名頁為準，本卡不列金額。</p><p class=\"cd-src\">來源：美國教育考試服務中心官網；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "代辦流程",
+   "代辦收費",
+   "OTC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考務代辦費 <i>Service fee</i></span><span class=\"ap-v ok\">£10</span></p><p class=\"ap-en\">Per person, per exam booking</p><div class=\"ap-tags\"><span>每人每場</span><span>先核對後付</span><span>考費另付</span></div><div class=\"ap-g\"><b>收費</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">£10</dd><dt>官方考費</dt><dd class=\"ap-yes\">直接付主辦方，不經我們加價</dd></dl></div><div class=\"ap-g\"><b>包括</b><dl><dt>內容</dt><dd class=\"ap-yes\">核對用途、選場、填表、跟進確認信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機票、酒店、簽證、備考課不在這 £10 裡，要辦再另外報價。</p>",
+   {
+    "chips": [],
+    "secondary": {
+     "label": "代辦 £10",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A7%94%E8%A8%97%E8%80%83%E5%8B%99%E4%BB%A3%E8%BE%A6%EF%BC%9A%E4%BB%A3%E8%BE%A6%E6%94%B6%E8%B2%BB%0A%E8%80%83%E8%A9%A6%E5%9C%8B%E5%AE%B6%E3%80%81%E6%97%A5%E6%9C%9F%EF%BC%9A%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%E3%80%81%E7%8F%BE%E5%B1%85%E5%9C%B0%EF%BC%9A%0A%E6%88%90%E7%B8%BE%E4%BA%A4%E7%B5%A6%E5%93%AA%E9%96%93%E5%AD%B8%E6%A0%A1%E6%88%96%E7%B0%BD%E8%AD%89%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "代辦流程",
+   "準備資料",
+   "OTC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">要交什麼 <i>Documents</i></span><span class=\"ap-v ok\">四樣</span></p><p class=\"ap-en\">What to send us</p><div class=\"ap-tags\"><span>護照</span><span>電郵</span><span>用途</span></div><div class=\"ap-g\"><b>請準備</b><dl><dt>護照</dt><dd class=\"ap-score\">首頁清晰照片，考試日仍有效</dd><dt>電郵</dt><dd class=\"ap-score\">考生本人用的</dd><dt>用途</dt><dd class=\"ap-score\">報哪間學校或哪種簽證</dd><dt>日期</dt><dd class=\"ap-score\">最遲哪天要拿到成績</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>護照資料經電郵傳，不要在公開留言貼出來。付款前先簽資料保密承諾。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/confidentiality/"
+    }
+   }
+  ],
+  [
+   "代辦流程",
+   "誰來操作",
+   "OTC",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">三種做法 <i>Who does the booking</i></span><span class=\"ap-v ok\">按官方規定</span></p><p class=\"ap-en\">Depends on the test provider</p><div class=\"ap-tags\"><span>我們填</span><span>你授權</span><span>一起連線</span></div><div class=\"ap-g\"><b>做法</b><dl><dt>可協助填表的</dt><dd class=\"ap-yes\">你書面授權，我們填好給你核對</dd><dt>只能本人報的</dt><dd class=\"ap-score\">托福等，連線陪你操作</dd><dt>考場收表的</dt><dd class=\"ap-score\">備齊表格，你本人遞交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>條款由你本人同意，密碼不用交給我們。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "代辦流程",
+   "改期退考",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">趕不及怎麼辦 <i>Change or cancel</i></span><span class=\"ap-v tbd\">越早越好</span></p><p class=\"ap-en\">Deadlines differ</p><div class=\"ap-tags\"><span>看主辦方</span><span>越近越貴</span><span>生病要證明</span></div><div class=\"ap-g\"><b>退改期限</b><dl><dt>日本雅思</dt><dd class=\"ap-score\">15 日前免費改期；退考扣 25%</dd><dt>托福</dt><dd class=\"ap-score\">4 日前可改；退考退一半</dd><dt>培生</dt><dd class=\"ap-score\">14 日以上全退</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考位確認了再買機票，最好買可以改期的。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.eiken.or.jp/ielts/schedule/"
+    },
+    "more": "<p>日本雅思按英檢協會規定；托福按 2026–27 年考生手冊；培生按官網退款政策。韓國等地另有規定。</p><p class=\"cd-src\">來源：日本英檢協會、美國教育考試服務中心、培生官網；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "常見問題",
+   "趕得及嗎",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多久前報名 <i>How early</i></span><span class=\"ap-v tbd\">兩至四週</span></p><p class=\"ap-en\">Leave enough time</p><div class=\"ap-tags\"><span>旺季早滿</span><span>護照先辦</span><span>留重考時間</span></div><div class=\"ap-g\"><b>建議</b><dl><dt>本地考</dt><dd class=\"ap-score\">考前兩至四週報</dd><dt>出國考</dt><dd class=\"ap-score\">考前一個月以上</dd><dt>重考</dt><dd class=\"ap-tbd\">交成績前留一次重考機會</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最後一刻也許有位，但護照過期、學校不收就補救不了。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "未滿十八",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中學生報考 <i>Under 18</i></span><span class=\"ap-v tbd\">家長出面</span></p><p class=\"ap-en\">Parental consent</p><div class=\"ap-tags\"><span>家長同意</span><span>護照正本</span><span>有人陪同</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>日本雅思</dt><dd class=\"ap-score\">家長代為報名；未滿 11 歲不可考</dd><dt>香港雅思</dt><dd class=\"ap-score\">要家長或監護人書面同意</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出國考試最好有家長同行，報名資料由家長確認。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.eiken.or.jp/ielts/schedule/"
+    },
+    "more": "<p>日本英檢協會：未滿 18 歲由家長報名，未滿 11 歲不可應考。英國文化協會香港：未滿 18 歲須有家長或監護人書面同意。</p><p class=\"cd-src\">來源：日本英檢協會、英國文化協會香港；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "常見問題",
+   "要簽證嗎",
+   "亞洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出國考試手續 <i>Entry rules</i></span><span class=\"ap-v tbd\">看護照</span></p><p class=\"ap-en\">Check entry rules</p><div class=\"ap-tags\"><span>看護照國籍</span><span>護照效期</span><span>報到時間</span></div><div class=\"ap-g\"><b>先查</b><dl><dt>入境</dt><dd class=\"ap-tbd\">按護照查當地領事館，免簽規定會改</dd><dt>護照</dt><dd class=\"ap-score\">考試和入境用同一本</dd><dt>行程</dt><dd class=\"ap-yes\">至少提早一天到</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考試當天才落地，飛機一誤點考費就沒了。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "常見問題",
+   "先考先讀",
+   "全球",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">要不要上課 <i>Test or prepare first</i></span><span class=\"ap-v ok\">先摸底</span></p><p class=\"ap-en\">Know your level first</p><div class=\"ap-tags\"><span>免費摸底</span><span>再定日期</span><span>少考一次</span></div><div class=\"ap-g\"><b>怎樣定</b><dl><dt>差 0.5 分</dt><dd class=\"ap-yes\">補弱項就可報名</dd><dt>差 1 分以上</dt><dd class=\"ap-tbd\">先讀一段時間，不要連考</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>連考三次都差不多的分數，問題多半在方法，不在考場。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/ielts-coaching/"
+    }
+   }
+  ]
+ ],
+ "summaryZh": "代辦考試報名：雅思去日本、泰國、台灣、澳門、馬來西亞考，托福、培生、日語、韓語、法語、美國學測。先核對學校收不收外地成績，代辦費每人每場 £10，官方考費另付。"
+}

@@ -261,6 +261,7 @@ const groups=[
     ["language-documents","翻譯文件",[
       ["中英翻譯","/zh/services/language-context-studio/","中英翻譯、雙語編修與重要文件表達。"],
       ["政務代辦","/zh/services/government-paperwork/","全球文件代辦 93 項：英國、港澳、台灣、大陸、美加、澳紐、新加坡、愛爾蘭、歐洲的良民證、出生證、海牙認證、換駕照，評估報價，官方規費另付。"],
+      ["考務代辦","/zh/services/exam-registration/","雅思去日本、泰國、澳門等地考，托福、日韓語、美國學測協助報名；先核對學校收不收，每場 £10，官方考費另付。"],
       ["文件驗證","mailto:office@overseasuk.com?subject=海外文件驗證與代辦諮詢","出生、單身、婚姻及學歷證明；公證、海牙認證（Apostille）、領事驗證與翻譯安排，協調當地授權送件及寄送。按文件簽發地、使用地與期限確認流程及報價；政府、翻譯、當地代辦及快遞費另列。"],
       ["商務保密","/zh/services/language-context-studio/#business-confidentiality","電郵草擬、詢價與對外聯絡；確認後發送，只披露必要資訊。"],
       ["合規文件","/services/compliance-file-audit-copy/","文件索引、證據包與審核副本整理。"]

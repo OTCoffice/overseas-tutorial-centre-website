@@ -23,6 +23,7 @@ const learningRows = [
     ["雅思課程","/zh/services/ielts-coaching/","程度評估、聽說讀寫練習、寫作批改及口語模擬；先報價，後上課。"],
     ["多益課程","/zh/services/toeic-coaching/","多益聽力閱讀衝分：免費摸底、每日定時陪練、錯題複盤；先摸底，後報價。"],
     ["TOPIK報考","/zh/services/topik-registration/","香港考評局 TOPIK 機考報名、2027 日程、備考方法；可協助報名或代報名。"],
+    ["考務代辦","/zh/services/exam-registration/","各國語言考試協助報名：雅思赴海外考、托福、培生、日韓語；每場 £10，官方考費另付。"],
     ["法語輔導","/zh/services/french-tutoring/","DELF、DALF、TCF、TEF 備考，文法、口說、寫作一對一；先評估，後報價。"],
     ["GMAT課程","/zh/services/gmat-coaching/","分科診斷、CR 推理、Data Insights 題型及模考複盤；先報價，後上課。"],
     ["PTE課程","/zh/services/pte-coaching/","計分模考、口語寫作訓練、澳洲簽證分數及悉尼考場；網上一對一，先報價。"]
@@ -119,4 +120,5 @@ const parents = { [jobs]:careers, [careers]:'/zh/services/', [learning]:'/zh/ser
 for (const [key,,items] of careerRows) for (const [,url] of items) parents[url]=careers+'#'+key;
 for (const [, ,items] of learningRows) for (const [,url] of items) parents[url]=learning;
 for (const slug of ['uk-graduate-schemes','london-design-jobs','japan-employment-preparation','us-opt-job-search-support','taichung-career-change','/zh/australia-job-search-coaching/','/zh/france-study-work-settlement-support/','/zh/new-zealand-aewv/','us-camp-work','spain-language-assistant','china-company-overseas-posting']) parents[service(slug)]=jobs;
+delete parents['/zh/services/exam-registration/']; // 上級為政務代辦，課程教學只作入口
 module.exports={learning,careers,jobs,learningRows,careerRows,regions,countries,parents};
