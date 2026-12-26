@@ -2819,12 +2819,11 @@
   {"label": "非洲", "value": "54 項", "note": "北西中東南部非洲", "href": "#africa"}
  ],
  "/zh/services/hong-kong-university-transfer": [
-  {"label": "本地轉校", "value": "6 項", "note": "浸大、教大、都大", "href": "#local-hkbu"},
-  {"label": "先分清", "value": "身份", "note": "非本地多由一年級讀起", "href": "#who"},
-  {"label": "港校三大", "value": "3 校", "note": "港大、中大、科大轉校規則", "href": "#hku"},
-  {"label": "理大城大", "value": "2 校", "note": "後備選擇", "href": "#polyu"},
-  {"label": "準備路線", "value": "5 項", "note": "成績、時間、材料、後備", "href": "#plan-score"},
-  {"label": "OTC服務", "value": "評估報價", "note": "免費評估＋港校遞交", "href": "#otc-free"}
+  {"label": "資助八大", "value": "8 項", "note": "港大至嶺大逐校規則", "href": "#hku"},
+  {"label": "自資院校", "value": "9 項", "note": "都大、恒大、樹仁等", "href": "#hkmu"},
+  {"label": "先分清", "value": "6 項", "note": "身份、年級、限制", "href": "#who"},
+  {"label": "準備路線", "value": "7 項", "note": "時間、步驟、材料", "href": "#plan-score"},
+  {"label": "OTC服務", "value": "2 項", "note": "免費評估、港校遞交", "href": "#otc-free"}
  ],
  "/zh/services/btec-hong-kong-universities": [
   {

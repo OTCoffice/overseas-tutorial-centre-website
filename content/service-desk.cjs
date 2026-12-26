@@ -73,7 +73,7 @@ const groups=[
       ["DSE升學","/zh/services/hk-dse-pathways/","文憑試計分、3322 門檻、溫書分配，英國澳洲收文憑試分數。"],
       ["BTEC升港","/zh/services/btec-hong-kong-universities/","BTEC 三級文憑、HND 在香港各大學的接受度與入讀年級。"],
       ["英國教師","/zh/services/uk-primary-teacher/","小學教育證書學費、合格教師資格、起薪與工作簽證。"],
-      ["轉讀港校","/zh/services/hong-kong-university-transfer/","海外大學在讀轉港大、中大、科大：非本地生入讀年級、成績及學費。"],
+      ["轉讀港校","/zh/services/hong-kong-university-transfer/","香港 17 所院校轉校：誰可以報、入讀年級、成績、截止日及學費。"],
       ["音樂碩士","/zh/services/music-masters-hk-sg/","香港及新加坡音樂碩士：學費、截止日、試奏與英文要求。"],
       ["日本本科","/zh/services/japan-undergraduate-application/","EJU、校內考、國立學費與 JASSO 獎學金。"],
       ["英授目錄","/zh/services/japan-sgu-planning/","日本本科與碩博英語授課學位資料。"],
