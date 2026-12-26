@@ -1,0 +1,428 @@
+{
+ "route": "/zh/services/overseas-medical-help/",
+ "path": "/zh/services/overseas-medical-help/",
+ "file": "zh/services/overseas-medical-help/index.html",
+ "slug": "overseas-medical-help",
+ "name": "海外問診",
+ "parent": "/zh/services/categories/living/",
+ "parentName": "生活服務",
+ "eyebrow": "海外生活",
+ "h2": "在國外生病：找誰看、怎麼說、誰幫忙",
+ "heroSub": "喘不過氣、神志不清、嘴唇發青，馬上打當地急救電話。其他情況，按下面的次序找醫生。",
+ "waText": "你好，想問海外問診協助（不是緊急情況）。\n人在哪個國家、城市：\n想找哪種幫忙（預約／翻譯／家長同步／理賠緩考）：\n方便聯絡的時間：",
+ "titleZh": "海外問診｜在英國發燒看不到醫生怎麼辦，九國就醫電話、中英病情用語、預約協助｜海外督導 OTC",
+ "summaryZh": "留學生在國外生病怎麼看醫生：什麼情況叫救護車，英國 111、家庭醫生、緊急治療中心和藥房怎麼用，九國急救電話和護士熱線，中英對照病情用語，以及預約、翻譯、理賠和緩考協助。",
+ "shareImageZh": "/assets/social/overseas-medical-help-share-20261226.png",
+ "socialImageVersion": "v=20261226-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "海外問診",
+ "checked": "2026-12-26",
+ "directory": {
+  "title": "就醫步驟",
+  "subtitle": "資料供找路用，不能代替醫生。",
+  "searchPlaceholder": "發燒、日本、保險",
+  "tipLabel": "先看這句",
+  "tip": "喘不過氣、突然糊塗、嘴唇發青、咳血：馬上打急救電話（英國 999），不要等我們回覆。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "tri",
+    "label": "分急緩"
+   },
+   {
+    "id": "uk",
+    "label": "看英國"
+   },
+   {
+    "id": "cty",
+    "label": "看各國"
+   },
+   {
+    "id": "say",
+    "label": "講病情"
+   },
+   {
+    "id": "svc",
+    "label": "找協助"
+   }
+  ],
+  "groups": [
+   {
+    "id": "tri",
+    "label": "分急緩",
+    "desc": "先分清要不要馬上去",
+    "heroNote": "危急直接叫車",
+    "anchor": "sec-tri"
+   },
+   {
+    "id": "uk",
+    "label": "看英國",
+    "desc": "111、醫生、緊急治療、藥房",
+    "heroNote": "發燒不退可再打 111",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "cty",
+    "label": "看各國",
+    "desc": "急救電話、護士熱線、學生保險",
+    "heroNote": "九國電話",
+    "anchor": "sec-cty"
+   },
+   {
+    "id": "say",
+    "label": "講病情",
+    "desc": "中英對照，照著唸",
+    "heroNote": "先寫四行",
+    "anchor": "sec-say"
+   },
+   {
+    "id": "svc",
+    "label": "找協助",
+    "desc": "預約、翻譯、家長、理賠",
+    "heroNote": "不診斷不開藥",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "tri",
+    "tab": "tri",
+    "id": "m-tri-1",
+    "region": "分急緩",
+    "title": "馬上叫車",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">危急情形 <i>Call an ambulance</i></span><span class=\"ap-v no\">999</span></p><p class=\"ap-en\">Do not wait, do not message us</p><div class=\"ap-tags\"><span>英國 999</span><span>各國號碼不同</span><span>別自己開車</span></div><div class=\"ap-g\"><b>看到這些</b><dl><dt>呼吸</dt><dd class=\"ap-no\">喘不過氣、說不出整句話</dd><dt>神志</dt><dd class=\"ap-no\">突然糊塗，不知道自己在哪裡</dd><dt>外表</dt><dd class=\"ap-no\">嘴唇、舌頭、皮膚發白發青，或咳血</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有一項就打急救電話或去急診，不要等回覆。</p>",
+    "more": "<p>英國國民保健署列明：呼吸困難、喘氣說不了話，皮膚、嘴唇或舌頭蒼白、發青或出現斑塊，咳血，或突然意識混亂，應打 999 或去急診。不要自己開車去。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.nhs.uk/conditions/pneumonia/\" target=\"_blank\" rel=\"noopener\">英國國民保健署：肺炎（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nhs.uk/conditions/pneumonia/"
+    }
+   },
+   {
+    "group": "tri",
+    "tab": "tri",
+    "id": "m-tri-2",
+    "region": "分急緩",
+    "title": "當天要看",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">緊急情形 <i>Same-day care</i></span><span class=\"ap-v tbd\">當天</span></p><p class=\"ap-en\">Urgent GP or 111</p><div class=\"ap-tags\"><span>發燒不退</span><span>胸口痛</span><span>氣短</span></div><div class=\"ap-g\"><b>看到這些</b><dl><dt>發燒</dt><dd>在家處理後沒好轉，或越來越重</dd><dt>咳嗽</dt><dd>咳黃綠痰，或呼吸、咳嗽時胸口痛</dd><dt>氣短</dt><dd>走幾步就喘</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>連燒幾天不退，就是要求當天看醫生的理由。</p>",
+    "more": "<p>英國國民保健署建議：發燒在家處理後沒有改善或變差，應約緊急家庭醫生或聯絡 111。肺炎頁另列：咳黃綠痰、胸痛、感到氣短，也應約緊急醫生或打 111。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.nhs.uk/symptoms/fever-in-adults/\" target=\"_blank\" rel=\"noopener\">英國國民保健署：成人發燒（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nhs.uk/symptoms/fever-in-adults/"
+    }
+   },
+   {
+    "group": "tri",
+    "tab": "tri",
+    "id": "m-tri-3",
+    "region": "分急緩",
+    "title": "先在家養",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一般情形 <i>Self-care</i></span><span class=\"ap-v ok\">先觀察</span></p><p class=\"ap-en\">Rest and fluids</p><div class=\"ap-tags\"><span>休息</span><span>多喝水</span><span>少接觸人</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>喝水</dt><dd>喝到尿色淡黃清澈</dd><dt>藥</dt><dd>不舒服可用撲熱息痛或布洛芬，按說明書</dd><dt>記錄</dt><dd>每天量體溫，寫下時間和度數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有長期病、懷孕或在吃其他藥，先問藥劑師。</p>",
+    "more": "<p>英國國民保健署的成人發燒建議：休息、多喝水，不舒服時可服撲熱息痛（paracetamol）或布洛芬（ibuprofen），體溫恢復正常前留在家中、避免接觸他人。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.nhs.uk/symptoms/fever-in-adults/\" target=\"_blank\" rel=\"noopener\">英國國民保健署：成人發燒（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nhs.uk/symptoms/fever-in-adults/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "m-uk-1",
+    "region": "看英國",
+    "title": "再打一次",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">111 熱線 <i>NHS 111</i></span><span class=\"ap-v ok\">24 小時</span></p><p class=\"ap-en\">Call again if things change</p><div class=\"ap-tags\"><span>電話</span><span>網上</span><span>可要翻譯</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>什麼時候</dt><dd>打過也可以再打，情況變了就說「變差了」</dd><dt>怎麼說</dt><dd>先報天數、最高體溫、有沒有胸痛氣短</dd><dt>結果</dt><dd>約醫生、轉緊急治療中心，或叫救護車</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>上次叫你去藥房，不代表這次也是；把新症狀說清楚。</p>",
+    "more": "<p>111 供不危及生命但需要盡快處理的情形使用，電話和網上均可，全天服務。可以要求中文翻譯。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://111.nhs.uk/\" target=\"_blank\" rel=\"noopener\">英國國民保健署 111 網上問診（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://111.nhs.uk/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "m-uk-2",
+    "region": "看英國",
+    "title": "約醫生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">家庭醫生 <i>GP surgery</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Ask for an urgent appointment</p><div class=\"ap-tags\"><span>免地址證明</span><span>免身份證明</span><span>免費登記</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>登記</dt><dd class=\"ap-yes\">不需要地址證明、身份證明或保健號碼</dd><dt>沒登記</dt><dd>可登記做臨時病人，最長 3 個月</dd><dt>打電話</dt><dd>診所一開門就打，說「要當天緊急預約」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>前台說要地址證明，可以把官方頁給他看。</p>",
+    "more": "<p>在英格蘭任何人都可免費登記家庭醫生，不需要地址證明、移民身份證明、身份證件或國民保健號碼。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/\" target=\"_blank\" rel=\"noopener\">英國國民保健署：登記家庭醫生（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nhs.uk/nhs-services/gps/how-to-register-with-a-gp-surgery/"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "m-uk-3",
+    "region": "看英國",
+    "title": "直接上門",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">緊急治療 <i>Urgent treatment centre</i></span><span class=\"ap-v ok\">不用登記</span></p><p class=\"ap-en\">Walk in, no registration</p><div class=\"ap-tags\"><span>不用預約</span><span>不用登記</span><span>有護士醫生</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>適合</dt><dd>不危及生命，但等不到診所開門</dd><dt>怎麼去</dt><dd>官網搜最近一家，先看開放時間</dd><dt>帶什麼</dt><dd>護照或學生證、在吃的藥、體溫記錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>約不到醫生，又還沒到叫救護車的程度，走這條。</p>",
+    "more": "<p>緊急治療中心不需要預約，也不需要先登記家庭醫生。各中心開放時間和能做的檢查不同。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://healthwatch.co.uk/advice-and-information/2019-01-23/registering-your-gp-understanding-your-rights\" target=\"_blank\" rel=\"noopener\">Healthwatch：登記家庭醫生的權利（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://healthwatch.co.uk/advice-and-information/2019-01-23/registering-your-gp-understanding-your-rights"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "m-uk-4",
+    "region": "看英國",
+    "title": "藥房能治",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">藥房先行 <i>Pharmacy First</i></span><span class=\"ap-v tbd\">只管七種</span></p><p class=\"ap-en\">Seven conditions only</p><div class=\"ap-tags\"><span>喉嚨痛</span><span>鼻竇炎</span><span>帶狀皰疹</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>能開藥</dt><dd>喉嚨痛、鼻竇炎等七種小病</dd><dt>管不了</dt><dd class=\"ap-no\">連日發燒、懷疑肺炎，藥房看不了</dd><dt>怎麼說</dt><dd>請藥劑師寫明建議你去看醫生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>藥劑師也認為要看醫生時，再打 111 轉述這句。</p>",
+    "more": "<p>英格蘭藥房可直接處理七種情況：鼻竇炎、喉嚨痛、耳痛（1 至 17 歲）、蚊蟲叮咬感染、膿皰病、帶狀皰疹，以及女性單純尿道感染（各有年齡限制）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://healthmedia.blog.gov.uk/2024/02/01/pharmacy-first-what-you%20%20-need-to-know\" target=\"_blank\" rel=\"noopener\">英國衛生部：藥房先行服務（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://healthmedia.blog.gov.uk/2024/02/01/pharmacy-first-what-you%20%20-need-to-know"
+    }
+   },
+   {
+    "group": "uk",
+    "tab": "uk",
+    "id": "m-uk-5",
+    "region": "看英國",
+    "title": "短期課程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">短期學生 <i>Short courses</i></span><span class=\"ap-v tbd\">先看長短</span></p><p class=\"ap-en\">Under six months</p><div class=\"ap-tags\"><span>語言班</span><span>暑校</span><span>交換</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>看醫生</dt><dd>課程短於 6 個月，可做臨時病人，看家庭醫生免費</dd><dt>住院專科</dt><dd class=\"ap-no\">可能要自費</dd><dt>保險</dt><dd>出發前買好，保單號存手機</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>半年以上的學生簽證交過醫療附加費，住院一般不另收費。</p>",
+    "more": "<p>倫敦大學學院說明：課程少於六個月的學生不能登記為長期病人，但可登記為臨時病人，免費看家庭醫生；專科治療要付費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.ucl.ac.uk/students/accessing-healthcare-uk\" target=\"_blank\" rel=\"noopener\">倫敦大學學院：國際生看病（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucl.ac.uk/students/accessing-healthcare-uk"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-1",
+    "region": "看各國",
+    "title": "愛爾蘭",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛爾蘭 <i>Ireland</i></span><span class=\"ap-v ok\">112／999</span></p><p class=\"ap-en\">Emergency 112／999</p><div class=\"ap-tags\"><span>先打電話</span><span>不能直接上門</span><span>多數自費</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">112／999</dd><dt>不急但要問</dt><dd>診所關門時打所在區的夜間醫生，要先電話預約</dd><dt>學生保險</dt><dd>非歐盟學生必須買私人醫保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>夜間醫生沒有走進去就看的服務，先打電話。</p>",
+    "more": "<p>愛爾蘭衛生服務局說明：家庭醫生關門而急需看診時聯絡非辦公時間醫生，只接受預約。危及生命打 112 或 999。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.hse.ie/emergencies/when-to-go-to-a-gp-out-of-hours/\" target=\"_blank\" rel=\"noopener\">愛爾蘭衛生服務局：非辦公時間醫生（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hse.ie/emergencies/when-to-go-to-a-gp-out-of-hours/"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-2",
+    "region": "看各國",
+    "title": "澳洲",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲 <i>Australia</i></span><span class=\"ap-v ok\">000</span></p><p class=\"ap-en\">Emergency 000</p><div class=\"ap-tags\"><span>護士熱線</span><span>可轉醫生回電</span><span>中文翻譯</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">000</dd><dt>不急但要問</dt><dd>護士熱線 1800 022 222，全天免費</dd><dt>學生保險</dt><dd>學生簽證期間必須有海外學生醫保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要翻譯先打 131 450，再請對方接通熱線。</p>",
+    "more": "<p>healthdirect 由註冊護士分流，護士認為 24 小時內要看醫生的，可能安排醫生電話或視像回覆。緊急打 000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://about.healthdirect.gov.au/healthdirect\" target=\"_blank\" rel=\"noopener\">澳洲 healthdirect 官方說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://about.healthdirect.gov.au/healthdirect"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-3",
+    "region": "看各國",
+    "title": "紐西蘭",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">紐西蘭 <i>New Zealand</i></span><span class=\"ap-v ok\">111</span></p><p class=\"ap-en\">Emergency 111</p><div class=\"ap-tags\"><span>護士熱線</span><span>診所</span><span>夜間中心</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">111</dd><dt>不急但要問</dt><dd>護士熱線 0800 611 116，全天免費</dd><dt>學生保險</dt><dd>國際生必須有醫療保險</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這裡的 111 是急救電話，和英國的 111 不同，別打錯。</p>",
+    "more": "<p>紐西蘭移民局建議不清楚找誰時打 Healthline 0800 611 116。沒有公費醫療資格的人應買完整醫療保險。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.immigration.govt.nz/live/setting-up-your-life-in-new-zealand/getting-health-care-and-finding-a-doctor\" target=\"_blank\" rel=\"noopener\">紐西蘭移民局：看醫生（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immigration.govt.nz/live/setting-up-your-life-in-new-zealand/getting-health-care-and-finding-a-doctor"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-4",
+    "region": "看各國",
+    "title": "加拿大",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">加拿大 <i>Canada</i></span><span class=\"ap-v ok\">911</span></p><p class=\"ap-en\">Emergency 911</p><div class=\"ap-tags\"><span>護士熱線</span><span>免預約診所</span><span>各省不同</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">911</dd><dt>不急但要問</dt><dd>多數省打 811 找護士，全天</dd><dt>學生保險</dt><dd>有的省包國際生，有的由學校代買</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剛到的頭幾個月可能沒有省醫保，先問學校。</p>",
+    "more": "<p>加拿大各省自行決定是否讓國際生加入公費醫保，有的省有等候期；沒有公費覆蓋的地方，學校一般要求買保險。曼尼托巴等地的護士熱線不是 811。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.educanada.ca/study-plan-etudes/before-avant/health-care-assurance-maladie.aspx\" target=\"_blank\" rel=\"noopener\">加拿大政府留學網：醫療保險（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.educanada.ca/study-plan-etudes/before-avant/health-care-assurance-maladie.aspx"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-5",
+    "region": "看各國",
+    "title": "美國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國 <i>United States</i></span><span class=\"ap-v ok\">911</span></p><p class=\"ap-en\">Emergency 911</p><div class=\"ap-tags\"><span>健康中心</span><span>緊急護理</span><span>保險網絡</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">911</dd><dt>不急但要問</dt><dd>先找學校健康中心或保險卡上的護士熱線</dd><dt>學生保險</dt><dd>看清網絡內外，自付額不同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不危急的去緊急護理診所，急診通常貴得多。</p>",
+    "more": "<p>官方指南建議學生先了解學生健康中心提供什麼、保險的自付額，以及網絡內外醫生的分別。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://cms.gov/files/document/path-better-college-student-health-2024.pdf\" target=\"_blank\" rel=\"noopener\">美國聯邦醫保中心：大學生就醫指南（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cms.gov/files/document/path-better-college-student-health-2024.pdf"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-6",
+    "region": "看各國",
+    "title": "德國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德國 <i>Germany</i></span><span class=\"ap-v ok\">112</span></p><p class=\"ap-en\">Emergency 112</p><div class=\"ap-tags\"><span>值班醫生</span><span>保險卡</span><span>先預約</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">112</dd><dt>不急但要問</dt><dd>夜間和週末打 116117 找值班醫生</dd><dt>學生保險</dt><dd>所有人都必須有醫療保險</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>116117 是等不到診所開門時打的，危急打 112。</p>",
+    "more": "<p>德國學術交流中心說明，在德國每個人都必須有醫療保險，國際生也一樣。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.daad.de/en/studying-in-germany/living-in-germany/health-insurance/\" target=\"_blank\" rel=\"noopener\">德國學術交流中心：就醫與保險（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.daad.de/en/studying-in-germany/living-in-germany/health-insurance/"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-7",
+    "region": "看各國",
+    "title": "法國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">法國 <i>France</i></span><span class=\"ap-v ok\">15／112</span></p><p class=\"ap-en\">Emergency 15／112</p><div class=\"ap-tags\"><span>社保</span><span>學校診所</span><span>值班醫生</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">15／112</dd><dt>不急但要問</dt><dd>非辦公時間打 116 117 找值班醫生</dd><dt>學生保險</dt><dd>非歐盟學生必須登記法國社保，免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>社保卡沒下來前先付錢，單據留著報銷。</p>",
+    "more": "<p>索邦大學說明：非歐盟學生必須在網上登記法國醫療保險，登記免費；學校健康服務可預約醫生。急救打 15 或 112。116 117 是否開通因地區而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://sciences.sorbonne-universite.fr/node/6902\" target=\"_blank\" rel=\"noopener\">索邦大學：學生就醫（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sciences.sorbonne-universite.fr/node/6902"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-8",
+    "region": "看各國",
+    "title": "日本",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日本 <i>Japan</i></span><span class=\"ap-v ok\">119</span></p><p class=\"ap-en\">Emergency 119</p><div class=\"ap-tags\"><span>先查外語醫院</span><span>帶在留卡</span><span>帶保險資料</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">119</dd><dt>不急但要問</dt><dd>多數地區打 #7119 問要不要去醫院</dd><dt>學生保險</dt><dd>住滿三個月要加入國民健康保險，多數自付三成</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日本旅遊局網站可按語言搜醫院。</p>",
+    "more": "<p>出入國在留管理廳說明：未滿 75 歲、沒有加入公司保險的居民有義務加入國民健康保險。#7119 多為日語服務，並非全國都有。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.moj.go.jp/isa/content/001453600.pdf\" target=\"_blank\" rel=\"noopener\">日本出入國在留管理廳：生活指南醫療篇（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/content/001453600.pdf"
+    }
+   },
+   {
+    "group": "cty",
+    "tab": "cty",
+    "id": "m-cty-9",
+    "region": "看各國",
+    "title": "韓國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓國 <i>South Korea</i></span><span class=\"ap-v ok\">119</span></p><p class=\"ap-en\">Emergency 119</p><div class=\"ap-tags\"><span>中文熱線</span><span>可三方通話</span><span>帶登錄證</span></div><div class=\"ap-g\"><b>先記這三行</b><dl><dt>急救</dt><dd class=\"ap-fee\">119</dd><dt>不急但要問</dt><dd>疾病諮詢 1339；中文幫忙打 1330</dd><dt>學生保險</dt><dd>長期留學一般要加入國民健康保險</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不會韓文先打 1330，可協助和 119 溝通。</p>",
+    "more": "<p>韓國觀光公社列明：急救 119，疾病管理廳 1339；1330 全天提供中文服務，並可與 119 連線協助。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140060\" target=\"_blank\" rel=\"noopener\">韓國觀光公社：緊急求助資訊（中文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140060"
+    }
+   },
+   {
+    "group": "say",
+    "tab": "say",
+    "id": "m-say-1",
+    "region": "講病情",
+    "title": "先寫四行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">病情摘要 <i>Four-line summary</i></span><span class=\"ap-v ok\">照著填</span></p><p class=\"ap-en\">When, how high, what else, what taken</p><div class=\"ap-tags\"><span>天數</span><span>體溫</span><span>用藥</span></div><div class=\"ap-g\"><b>怎麼寫</b><dl><dt>第一行</dt><dd>哪天開始、今天第幾天</dd><dt>第二行</dt><dd>最高幾度、吃藥後退不退</dd><dt>第三行</dt><dd>還有什麼症狀，吃過什麼藥、對什麼過敏</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>打電話前寫好，照著唸，不用臨場想英文。</p>",
+    "more": "<p>可直接照抄：I have had a fever for ___ days. The highest was ___ °C. I also have ___. I have taken ___. I am allergic to ___. 請只填真實情況。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://www.nhs.uk/conditions/pneumonia/\" target=\"_blank\" rel=\"noopener\">英國國民保健署：肺炎（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nhs.uk/conditions/pneumonia/"
+    }
+   },
+   {
+    "group": "say",
+    "tab": "say",
+    "id": "m-say-2",
+    "region": "講病情",
+    "title": "要求看診",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">電話用語 <i>What to say</i></span><span class=\"ap-v ok\">照著唸</span></p><p class=\"ap-en\">Ask clearly</p><div class=\"ap-tags\"><span>當天預約</span><span>變差了</span><span>擔心肺炎</span></div><div class=\"ap-g\"><b>怎麼說</b><dl><dt>說天數</dt><dd>I have had a fever for six days.</dd><dt>說擔心</dt><dd>It is not getting better. I am worried about a chest infection.</dd><dt>說要求</dt><dd>I need to be seen by a doctor today.</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只說真實症狀；誇大會讓對方派錯資源。</p>",
+    "more": "<p>三句意思：我已經發燒六天。沒有好轉，我擔心是胸部感染。我今天需要看醫生。天數按你的實際情況改。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://111.nhs.uk/\" target=\"_blank\" rel=\"noopener\">英國國民保健署 111 網上問診（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://111.nhs.uk/"
+    }
+   },
+   {
+    "group": "say",
+    "tab": "say",
+    "id": "m-say-3",
+    "region": "講病情",
+    "title": "要翻譯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中文翻譯 <i>Ask for an interpreter</i></span><span class=\"ap-v ok\">先開口</span></p><p class=\"ap-en\">Mandarin or Cantonese</p><div class=\"ap-tags\"><span>普通話</span><span>粵語</span><span>免費</span></div><div class=\"ap-g\"><b>怎麼說</b><dl><dt>一開口</dt><dd>I need a Mandarin interpreter, please.</dd><dt>粵語</dt><dd>I need a Cantonese interpreter, please.</dd><dt>預約時</dt><dd>請前台在預約上註明要翻譯</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公立醫療一般可安排翻譯，別讓同學硬翻病情。</p>",
+    "more": "<p>英國 111 和公立診所可應要求安排翻譯，等候時間因時段而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文，不是醫療意見。核對：2026-12-26。</p><ul><li><a href=\"https://111.nhs.uk/\" target=\"_blank\" rel=\"noopener\">英國國民保健署 111 網上問診（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://111.nhs.uk/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc-1",
+    "region": "找協助",
+    "title": "整理病情",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">雙語摘要 <i>Bilingual summary</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Notes for your appointment</p><div class=\"ap-tags\"><span>中英對照</span><span>時間線</span><span>用藥表</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>說不清、怕漏說</dd><dt>我們做</dt><dd>把你寫的情況整理成中英對照摘要</dd><dt>你提供</dt><dd>症狀、日期、體溫、用過的藥</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只整理你說的，不判斷病情。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%B5%B7%E5%A4%96%E5%95%8F%E8%A8%BA%E5%8D%94%E5%8A%A9%EF%BC%88%E4%B8%8D%E6%98%AF%E7%B7%8A%E6%80%A5%E6%83%85%E6%B3%81%EF%BC%89%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E8%A6%81%E5%93%AA%E7%A8%AE%E5%B9%AB%E5%BF%99%EF%BC%9A"
+    },
+    "more": "<p>摘要供你交給醫生參考，由你核對後使用。病情資料按資料保密承諾處理。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc-2",
+    "region": "找協助",
+    "title": "代約醫生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">預約協助 <i>Booking help</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Find and book a clinic</p><div class=\"ap-tags\"><span>公立</span><span>私家</span><span>視像</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>不知道打給誰、約不上</dd><dt>我們做</dt><dd>找附近診所和私家醫生，陪你打電話預約</dd><dt>你提供</dt><dd>所在城市、保險、可看診時間</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價；診金由診所收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>看診由當地註冊醫生負責，我們不開藥、不診斷。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%B5%B7%E5%A4%96%E5%95%8F%E8%A8%BA%E5%8D%94%E5%8A%A9%EF%BC%88%E4%B8%8D%E6%98%AF%E7%B7%8A%E6%80%A5%E6%83%85%E6%B3%81%EF%BC%89%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E8%A6%81%E5%93%AA%E7%A8%AE%E5%B9%AB%E5%BF%99%EF%BC%9A"
+    },
+    "more": "<p>約到的時間以診所為準。緊急情況請直接打當地急救電話，不要等我們回覆。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc-3",
+    "region": "找協助",
+    "title": "告訴家長",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">家長同步 <i>Family update</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">With your consent only</p><div class=\"ap-tags\"><span>本人同意</span><span>中文摘要</span><span>分時差</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>父母在國內，看不懂病歷</dd><dt>我們做</dt><dd>把醫生的話和單據整理成中文</dd><dt>你提供</dt><dd>本人同意、病歷或診所信件</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>滿 18 歲的，要本人同意才會告訴家長。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%B5%B7%E5%A4%96%E5%95%8F%E8%A8%BA%E5%8D%94%E5%8A%A9%EF%BC%88%E4%B8%8D%E6%98%AF%E7%B7%8A%E6%80%A5%E6%83%85%E6%B3%81%EF%BC%89%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E8%A6%81%E5%93%AA%E7%A8%AE%E5%B9%AB%E5%BF%99%EF%BC%9A"
+    },
+    "more": "<p>只轉述醫護人員書面說明，不另作解釋。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc-4",
+    "region": "找協助",
+    "title": "報銷缺考",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">保險與學校 <i>Claims and exams</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Insurance and mitigating circumstances</p><div class=\"ap-tags\"><span>保險理賠</span><span>緩考</span><span>補交證明</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>生病影響考試，或自費看了醫生</dd><dt>我們做</dt><dd>整理理賠單據，擬緩考或特殊情況申請</dd><dt>你提供</dt><dd>診所單據、考試日期、學校表格</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>生病當天就通知學校，很多學校有申請期限。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%B5%B7%E5%A4%96%E5%95%8F%E8%A8%BA%E5%8D%94%E5%8A%A9%EF%BC%88%E4%B8%8D%E6%98%AF%E7%B7%8A%E6%80%A5%E6%83%85%E6%B3%81%EF%BC%89%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E3%80%81%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E8%A6%81%E5%93%AA%E7%A8%AE%E5%B9%AB%E5%BF%99%EF%BC%9A"
+    },
+    "more": "<p>學校是否接受由學校決定；多數學校要求醫生或診所的書面證明。</p>"
+   }
+  ],
+  "footer": "<p>整理自英國國民保健署及各國官方、大學公開資料，不構成醫療意見。OTC 協助預約、翻譯和文書，不診斷、不開藥，看診由當地註冊醫生負責。核對：2026-12-26。</p>"
+ }
+}
