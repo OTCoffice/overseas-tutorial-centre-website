@@ -1,0 +1,512 @@
+{
+ "route": "/zh/summer-school-alliance/japan/summer/",
+ "path": "/zh/summer-school-alliance/japan/summer/",
+ "file": "zh/summer-school-alliance/japan/summer/index.html",
+ "slug": "japan-summer",
+ "name": "日本夏校",
+ "parent": "/zh/summer-school-alliance/japan/",
+ "parentName": "日本冬校",
+ "eyebrow": "寒暑校聯盟 · 日本",
+ "h2": "2027 暑假去日本：短期語言班加寄宿家庭",
+ "heroSub": "想學日語，選兩週起的語言學校；想住寄宿家庭，先看費用、通學和門禁。每張卡寫明日期、截止日和日圓費用。",
+ "waText": "你好，想報日本短期語言學校。\n可以出發的日期、待幾週：\n年齡：\n日語程度：\n想去哪個城市：\n想住寄宿家庭還是宿舍：",
+ "titleZh": "日本夏校 2027｜暑假短期語言學校與寄宿家庭：日期、費用、門禁、通學時間｜海外督導 OTC",
+ "summaryZh": "2027 年暑假日本短期語言學校和大學日語課程：九段、ISI、北海道 JaLS、JET、早稻田、上智，比較東京、福岡、京都、名古屋、沖繩寄宿家庭的費用、餐食、通學時間、門禁和報名截止日。",
+ "shareImageZh": "/assets/social/japan-summer-share-20261226.png",
+ "socialImageVersion": "v=20261226-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "日本夏校",
+ "checked": "2026-12-26",
+ "directory": {
+  "title": "暑期課程",
+  "subtitle": "日期為 2027 年，費用為日圓；往屆和第三方數字已註明。",
+  "searchPlaceholder": "寄宿、福岡、兩週",
+  "tipLabel": "先說結論",
+  "tip": "想練日語、不介意通學遠，住寄宿家庭；想自由晚歸，住宿舍。可以先寄宿兩週，再搬宿舍。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "lang",
+    "label": "語言學校"
+   },
+   {
+    "id": "uni",
+    "label": "大學課程"
+   },
+   {
+    "id": "home",
+    "label": "寄宿家庭"
+   },
+   {
+    "id": "rule",
+    "label": "入住須知"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "lang",
+    "label": "語言學校",
+    "desc": "按週或按期報，多數零基礎可讀",
+    "heroNote": "兩週起",
+    "anchor": "sec-lang"
+   },
+   {
+    "id": "uni",
+    "label": "大學課程",
+    "desc": "大學開辦，報名較早",
+    "heroNote": "二月開報",
+    "anchor": "sec-uni"
+   },
+   {
+    "id": "home",
+    "label": "寄宿家庭",
+    "desc": "學校安排的寄宿，比費用和通學",
+    "heroNote": "每週 ¥28,000 起",
+    "anchor": "sec-home"
+   },
+   {
+    "id": "rule",
+    "label": "入住須知",
+    "desc": "不方便的地方和應對",
+    "heroNote": "門禁、通學",
+    "anchor": "sec-rule"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務",
+    "desc": "選校、報名、寄宿",
+    "heroNote": "評估免費",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang1",
+    "region": "語言學校",
+    "title": "九段一期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">九段日本語學院 <i>Kudan, Tokyo</i></span><span class=\"ap-v ok\">可含寄宿</span></p><p class=\"ap-en\">Summer Holiday Course 1</p><div class=\"ap-tags\"><span>東京</span><span>四週</span><span>零基礎可</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>7/3–7/31</dd><dt>報名</dt><dd>4/15 截止</dd><dt>學費</dt><dd class=\"ap-fee\">含寄宿 ¥432,000；不含寄宿 ¥310,000</dd><dt>年齡</dt><dd>15 歲以上，高中生可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費、寄宿、活動一次包好，第一次去最省心。</p>",
+    "more": "<p>費用含註冊、學費、教材、活動；寄宿方案含平日早晚餐、週末三餐和抵達接機。不含通學交通和平日午餐。活動有日光、熱海、晴空塔。海外匯款另收 ¥4,000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.kudan-japanese-school.com/en/holiday.php\" target=\"_blank\" rel=\"noopener\">九段日本語學院：2027 暑期課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kudan-japanese-school.com/en/holiday.php"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang2",
+    "region": "語言學校",
+    "title": "九段二期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">九段日本語學院 <i>Kudan, Tokyo</i></span><span class=\"ap-v ok\">可含寄宿</span></p><p class=\"ap-en\">Summer Holiday Course 2</p><div class=\"ap-tags\"><span>東京</span><span>三週</span><span>零基礎可</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>7/31–8/21</dd><dt>報名</dt><dd>6/15 截止</dd><dt>學費</dt><dd class=\"ap-fee\">含寄宿 ¥415,000；不含寄宿 ¥316,000</dd><dt>年齡</dt><dd>15 歲以上，高中生可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>截止最晚，八月才有空就選這期。</p>",
+    "more": "<p>活動有長瀞、京都、茶道和文化交流。課程開始後因個人原因取消不退費。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.kudan-japanese-school.com/en/holiday.php\" target=\"_blank\" rel=\"noopener\">九段日本語學院：2027 暑期課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kudan-japanese-school.com/en/holiday.php"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang3",
+    "region": "語言學校",
+    "title": "九段三期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">九段日本語學院 <i>Kudan, Tokyo</i></span><span class=\"ap-v ok\">可含寄宿</span></p><p class=\"ap-en\">Summer Holiday Course 3</p><div class=\"ap-tags\"><span>東京</span><span>七週</span><span>零基礎可</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>7/3–8/21</dd><dt>報名</dt><dd>4/15 截止</dd><dt>學費</dt><dd class=\"ap-fee\">含寄宿 ¥710,000；不含寄宿 ¥519,000</dd><dt>年齡</dt><dd>15 歲以上，高中生可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>整個暑假待滿，比分開報兩期便宜。</p>",
+    "more": "<p>三期合併一、二期的活動，共 49 晚。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.kudan-japanese-school.com/en/holiday.php\" target=\"_blank\" rel=\"noopener\">九段日本語學院：2027 暑期課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kudan-japanese-school.com/en/holiday.php"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang4",
+    "region": "語言學校",
+    "title": "ISI 短期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">ISI 日本語學校 <i>Tokyo, Osaka, Kyoto, Nagano</i></span><span class=\"ap-v ok\">週數自選</span></p><p class=\"ap-en\">Short-term General Japanese</p><div class=\"ap-tags\"><span>四個城市</span><span>兩週起</span><span>可加寄宿</span></div><div class=\"ap-g\"><b>2027 年度</b><dl><dt>上課</dt><dd>兩週起，按校曆入學</dd><dt>報名</dt><dd>入學前 30 天；要寄宿提前 2 個月</dd><dt>學費</dt><dd class=\"ap-fee\">兩週 ¥92,050–104,750；四週 ¥140,350–165,750</dd><dt>年齡</dt><dd>16 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只想待兩週，選這種按週計的最靈活。</p>",
+    "more": "<p>學費已含入學金 ¥30,000、教材和設施費，按校區不同。適用 2027 年 4 月起入學者。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://sm.isi-education.com/en/short/\" target=\"_blank\" rel=\"noopener\">ISI：2027 年度短期課程手冊（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sm.isi-education.com/en/short/"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang5",
+    "region": "語言學校",
+    "title": "札幌 A 期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">北海道 JaLS <i>JaLS, Sapporo</i></span><span class=\"ap-v ok\">避暑首選</span></p><p class=\"ap-en\">Summer Course A</p><div class=\"ap-tags\"><span>札幌</span><span>按週報</span><span>有文化課</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>6/7–7/16</dd><dt>報名</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">每週 ¥53,800，其他費用另問</dd><dt>年齡</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>怕東京大阪太熱，就去札幌。</p>",
+    "more": "<p>課程由日文課、文化課和課外活動組成，每週約 15 堂。入學金、教材和住宿另計。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://japanese-languageschool.com/hokkaido/tw/course/\" target=\"_blank\" rel=\"noopener\">北海道 JaLS：課程一覽</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://japanese-languageschool.com/hokkaido/tw/course/"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang6",
+    "region": "語言學校",
+    "title": "札幌 B 期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">北海道 JaLS <i>JaLS, Sapporo</i></span><span class=\"ap-v ok\">避暑首選</span></p><p class=\"ap-en\">Summer Course B</p><div class=\"ap-tags\"><span>札幌</span><span>按週報</span><span>有文化課</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>7/19–8/27</dd><dt>報名</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">每週 ¥53,800，其他費用另問</dd><dt>年齡</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>七月中才放假的學生，選 B 期剛好。</p>",
+    "more": "<p>課程由日文課、文化課和課外活動組成，每週約 15 堂。入學金、教材和住宿另計。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://japanese-languageschool.com/hokkaido/tw/course/\" target=\"_blank\" rel=\"noopener\">北海道 JaLS：課程一覽</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://japanese-languageschool.com/hokkaido/tw/course/"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang7",
+    "region": "語言學校",
+    "title": "JET 夏季",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">JET 日本語學校 <i>JET Academy, Tokyo</i></span><span class=\"ap-v ok\">整段上課</span></p><p class=\"ap-en\">Summer short course</p><div class=\"ap-tags\"><span>東京</span><span>約五週</span><span>課業較重</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>7/1–8/13</dd><dt>報名</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">¥133,000</dd><dt>年齡</dt><dd>以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想認真唸書、少跑景點，選這種。</p>",
+    "more": "<p>簡章列 2027 年夏季短期：7 月 1 日至 8 月 13 日學費 ¥133,000；讀到 9 月 17 日為 ¥215,000。學校宿舍不接受 90 日以內的短期合約，住宿要另找。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://jet.ac.jp/wp-content/uploads/2022/01/youkou_jp.pdf\" target=\"_blank\" rel=\"noopener\">JET 日本語學校：2027 年度簡章（日文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://jet.ac.jp/wp-content/uploads/2022/01/youkou_jp.pdf"
+    }
+   },
+   {
+    "group": "lang",
+    "tab": "lang",
+    "id": "m-lang8",
+    "region": "語言學校",
+    "title": "大阪會話",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">JASSO 大阪日本語教育中心 <i>JASSO, Osaka</i></span><span class=\"ap-v tbd\">待公布</span></p><p class=\"ap-en\">Summer Conversation Course</p><div class=\"ap-tags\"><span>大阪</span><span>三週</span><span>學會話</span></div><div class=\"ap-g\"><b>2026 屆參考</b><dl><dt>上課</dt><dd>7/27–8/14（2026）</dd><dt>報名</dt><dd>6/30–7/14（2026）</dd><dt>學費</dt><dd class=\"ap-fee\">¥65,000，含教材（2026）</dd><dt>年齡</dt><dd>16 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最便宜，但要有 N5 左右程度，零基礎不合適。</p>",
+    "more": "<p>2026 屆每天四節，共 15 天，設初級和中級。2027 屆日期未公布。未滿 18 歲須監護人同意。住宿自理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.jasso.go.jp/zh-TW/ryugaku/jlec/ojlec/enrollment/summercourse.html\" target=\"_blank\" rel=\"noopener\">JASSO 大阪：夏季短期會話課程</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jasso.go.jp/zh-TW/ryugaku/jlec/ojlec/enrollment/summercourse.html"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-uni1",
+    "region": "大學課程",
+    "title": "早大日語",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-v ok\">2 月 19 日開</span></p><p class=\"ap-en\">Short-term Japanese Program</p><div class=\"ap-tags\"><span>東京</span><span>三週</span><span>三個級別</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>7/1–7/20</dd><dt>報名</dt><dd>2/19–3/4</dd><dt>學費</dt><dd class=\"ap-fee\">約 ¥115,600（往屆，參考）</dd><dt>住宿</dt><dd>自己找</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名只有兩週，二月就要準備好。</p>",
+    "more": "<p>全期約收 80 人，分初級、一、二三個級別，報名後不能改級。學費為合作大學紐卡斯爾公布的往屆數字。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.waseda.jp/inst/cjl/en/applicants/s-term/admission/\" target=\"_blank\" rel=\"noopener\">早稻田日語中心：短期課程入學（英文）</a></li><li><a href=\"https://www.ncl.ac.uk/mobility/go-abroad/short-term-opportunities/summer-schools/waseda-university\" target=\"_blank\" rel=\"noopener\">紐卡斯爾大學：早稻田短期課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.waseda.jp/inst/cjl/en/applicants/s-term/admission/"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-uni2",
+    "region": "大學課程",
+    "title": "上智日語",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">上智大學 <i>Sophia University</i></span><span class=\"ap-v ok\">大學生可報</span></p><p class=\"ap-en\">Summer Session in Japanese Language</p><div class=\"ap-tags\"><span>東京</span><span>三週</span><span>初級至高級</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>6/30–7/21</dd><dt>報名</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">¥270,000，另報名費 ¥10,000</dd><dt>住宿</dt><dd>不含，另付</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要大學在讀或已畢業，高中生不能報。</p>",
+    "more": "<p>對象為日本以外大學的在讀生或畢業生。學費含授課和日本境內保險，不含住宿、教材、活動和餐食。日期取自香港科技大學公布的 2027 安排。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://piloti.sophia.ac.jp/eng/studyabroad/short-term/summer_jp/program/\" target=\"_blank\" rel=\"noopener\">上智大學：夏季日語課程（英文）</a></li><li><a href=\"https://mystudyabroad.hkust.edu.hk/index.cfm?FuseAction=Programs.ViewProgram&Program_ID=11581\" target=\"_blank\" rel=\"noopener\">香港科技大學：上智夏季課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://piloti.sophia.ac.jp/eng/studyabroad/short-term/summer_jp/program/"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-uni3",
+    "region": "大學課程",
+    "title": "早大夏校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">早稻田大學 <i>Waseda University</i></span><span class=\"ap-v ok\">英語授課</span></p><p class=\"ap-en\">Waseda Summer Session</p><div class=\"ap-tags\"><span>東京</span><span>約四週</span><span>有宿舍</span></div><div class=\"ap-g\"><b>2027 日期</b><dl><dt>上課</dt><dd>6/14 開課，7/9 退宿（第三方）</dd><dt>報名</dt><dd>2/25 截止（第三方）</dd><dt>學費</dt><dd class=\"ap-fee\">兩門課 ¥376,000；含宿舍 ¥577,000（第三方）</dd><dt>住宿</dt><dd>可選宿舍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這是用英語上的學分課，不是日語班，別報錯。</p>",
+    "more": "<p>對象為大學在讀生，平均績點 2.5 以上。2027 年日期和費用為第三方整理，以早稻田官網為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.waseda.jp/inst/gip/?p=37\" target=\"_blank\" rel=\"noopener\">早稻田夏季課程：費用（英文）</a></li><li><a href=\"https://www.gyanmirai.com/study-in-japan/guides/study-abroad-exchange-programs-japan\" target=\"_blank\" rel=\"noopener\">2027 年日本短期課程整理（英文，第三方）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.waseda.jp/inst/gip/?p=37"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "uni",
+    "id": "m-uni4",
+    "region": "大學課程",
+    "title": "明治短期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">明治大學 <i>Meiji University</i></span><span class=\"ap-v tbd\">待公布</span></p><p class=\"ap-en\">Short-term Japanese Language Program</p><div class=\"ap-tags\"><span>東京</span><span>兩週</span><span>含教材</span></div><div class=\"ap-g\"><b>2025 屆參考</b><dl><dt>上課</dt><dd>約兩週，7 月底至 8 月初（2025）</dd><dt>報名</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">¥90,000，含教材和校外活動（2025）</dd><dt>住宿</dt><dd>自己找，可訂推薦飯店</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩週就結束，學費便宜，住宿要自己處理。</p>",
+    "more": "<p>2025 夏季屆費用含學費、教材、巴士遊和參觀。2027 夏季屆未見公布。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.meiji.ac.jp/cip/english/programs/mjlp/fee.html\" target=\"_blank\" rel=\"noopener\">明治大學：夏季短期日語費用（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.meiji.ac.jp/cip/english/programs/mjlp/fee.html"
+    }
+   },
+   {
+    "group": "home",
+    "tab": "home",
+    "id": "m-home1",
+    "region": "寄宿家庭",
+    "title": "九段寄宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">九段日本語學院 <i>Kudan, Tokyo</i></span><span class=\"ap-v ok\">三餐較多</span></p><p class=\"ap-en\">Homestay, Tokyo</p><div class=\"ap-tags\"><span>東京</span><span>兩週起</span><span>含安排費</span></div><div class=\"ap-g\"><b>2027 費用</b><dl><dt>費用</dt><dd class=\"ap-fee\">四週 ¥102,400；每晚 ¥3,300，另安排費 ¥10,000</dd><dt>餐食</dt><dd>平日早晚餐，週末假日三餐</dd><dt>通學</dt><dd>40–60 分鐘，夏天可到 90 分鐘</dd><dt>年齡</dt><dd>15 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>東京幾家裡價錢最低，暑假位子少，要早報。</p>",
+    "more": "<p>四週費用已含安排費。家庭由學校安排，不能自己選。只能週六入住，班機要在早上八時至下午六時抵達。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.kudan-japanese-school.com/en/intensive.php\" target=\"_blank\" rel=\"noopener\">九段：短期課與寄宿費（英文）</a></li><li><a href=\"https://www.kudan-japanese-school.com/en/accommodation/homestay.php\" target=\"_blank\" rel=\"noopener\">九段：寄宿家庭優缺點（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kudan-japanese-school.com/en/intensive.php"
+    }
+   },
+   {
+    "group": "home",
+    "tab": "home",
+    "id": "m-home2",
+    "region": "寄宿家庭",
+    "title": "ISI 寄宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">ISI 日本語學校 <i>Four cities</i></span><span class=\"ap-v ok\">四城同價</span></p><p class=\"ap-en\">Homestay, 2027 academic year</p><div class=\"ap-tags\"><span>東京大阪</span><span>京都長野</span><span>最長十二週</span></div><div class=\"ap-g\"><b>2027 費用</b><dl><dt>費用</dt><dd class=\"ap-fee\">兩週 ¥121,000；四週 ¥219,000；夏天每晚加 ¥200</dd><dt>餐食</dt><dd>一天兩餐</dd><dt>通學</dt><dd>約 60 分鐘，4–8 月可到 90 分鐘</dd><dt>年齡</dt><dd>16 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>至少提前兩個月交寄宿申請表。</p>",
+    "more": "<p>費用含安排費 ¥30,000，每晚 ¥7,000。同校東京宿舍單人房兩週 ¥97,400 起，寄宿較貴但包餐。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://sm.isi-education.com/en/short/\" target=\"_blank\" rel=\"noopener\">ISI：2027 年度短期課程手冊（英文）</a></li><li><a href=\"https://www.isi-education.com/school/accommodation-fee/\" target=\"_blank\" rel=\"noopener\">ISI：住宿費用表（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sm.isi-education.com/en/short/"
+    }
+   },
+   {
+    "group": "home",
+    "tab": "home",
+    "id": "m-home3",
+    "region": "寄宿家庭",
+    "title": "福岡寄宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">元氣日語學校 <i>Fukuoka</i></span><span class=\"ap-v ok\">按週計</span></p><p class=\"ap-en\">GenkiJACS Homestay</p><div class=\"ap-tags\"><span>兩週起</span><span>單人房</span><span>包兩餐</span></div><div class=\"ap-g\"><b>2027 費用</b><dl><dt>費用</dt><dd class=\"ap-fee\">每週 ¥28,000；兩週連安排費 ¥76,000</dd><dt>餐食</dt><dd>早餐和晚餐</dd><dt>通學</dt><dd>30–60 分鐘</dd><dt>年齡</dt><dd>14 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>價錢最低、通學最短，想省錢就選福岡。</p>",
+    "more": "<p>每週 ¥28,000、每天 ¥4,000，另收安排費 ¥20,000。來回車費平均約 ¥800。寢具提供，毛巾和盥洗用品自備。報課另有註冊費 ¥18,000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://genkijacs.com/pricelist.php\" target=\"_blank\" rel=\"noopener\">元氣日語：2027 價目表（英文）</a></li><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://genkijacs.com/pricelist.php"
+    }
+   },
+   {
+    "group": "home",
+    "tab": "home",
+    "id": "m-home4",
+    "region": "寄宿家庭",
+    "title": "東京寄宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">元氣日語學校 <i>Tokyo</i></span><span class=\"ap-v ok\">按週計</span></p><p class=\"ap-en\">GenkiJACS Homestay</p><div class=\"ap-tags\"><span>兩週起</span><span>單人房</span><span>包兩餐</span></div><div class=\"ap-g\"><b>2027 費用</b><dl><dt>費用</dt><dd class=\"ap-fee\">每週 ¥39,000；兩週連安排費 ¥98,000</dd><dt>餐食</dt><dd>早餐和晚餐</dd><dt>通學</dt><dd>40–90 分鐘</dd><dt>年齡</dt><dd>18 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未滿 18 歲不能住東京這項。</p>",
+    "more": "<p>每週 ¥39,000、每天 ¥5,580，另收安排費 ¥20,000。來回車費平均約 ¥1,200。寢具提供，毛巾和盥洗用品自備。報課另有註冊費 ¥18,000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://genkijacs.com/pricelist.php\" target=\"_blank\" rel=\"noopener\">元氣日語：2027 價目表（英文）</a></li><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://genkijacs.com/pricelist.php"
+    }
+   },
+   {
+    "group": "home",
+    "tab": "home",
+    "id": "m-home5",
+    "region": "寄宿家庭",
+    "title": "京都寄宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">元氣日語學校 <i>Kyoto</i></span><span class=\"ap-v ok\">按週計</span></p><p class=\"ap-en\">GenkiJACS Homestay</p><div class=\"ap-tags\"><span>兩週起</span><span>單人房</span><span>包兩餐</span></div><div class=\"ap-g\"><b>2027 費用</b><dl><dt>費用</dt><dd class=\"ap-fee\">每週 ¥34,000；兩週連安排費 ¥88,000</dd><dt>餐食</dt><dd>早餐和晚餐</dd><dt>通學</dt><dd>40–90 分鐘</dd><dt>年齡</dt><dd>14 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想看老街和寺廟，京都最有味道。</p>",
+    "more": "<p>每週 ¥34,000、每天 ¥4,860，另收安排費 ¥20,000。來回車費平均約 ¥1,000。寢具提供，毛巾和盥洗用品自備。報課另有註冊費 ¥18,000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://genkijacs.com/pricelist.php\" target=\"_blank\" rel=\"noopener\">元氣日語：2027 價目表（英文）</a></li><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://genkijacs.com/pricelist.php"
+    }
+   },
+   {
+    "group": "home",
+    "tab": "home",
+    "id": "m-home6",
+    "region": "寄宿家庭",
+    "title": "名古屋宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">元氣日語學校 <i>Nagoya</i></span><span class=\"ap-v ok\">按週計</span></p><p class=\"ap-en\">GenkiJACS Homestay</p><div class=\"ap-tags\"><span>兩週起</span><span>單人房</span><span>包兩餐</span></div><div class=\"ap-g\"><b>2027 費用</b><dl><dt>費用</dt><dd class=\"ap-fee\">每週 ¥34,000；兩週連安排費 ¥88,000</dd><dt>餐食</dt><dd>早餐和晚餐</dd><dt>通學</dt><dd>40–90 分鐘</dd><dt>年齡</dt><dd>16 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>觀光客較少，練日語的機會多。</p>",
+    "more": "<p>每週 ¥34,000、每天 ¥4,860，另收安排費 ¥20,000。來回車費平均約 ¥1,200。寢具提供，毛巾和盥洗用品自備。報課另有註冊費 ¥18,000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://genkijacs.com/pricelist.php\" target=\"_blank\" rel=\"noopener\">元氣日語：2027 價目表（英文）</a></li><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://genkijacs.com/pricelist.php"
+    }
+   },
+   {
+    "group": "home",
+    "tab": "home",
+    "id": "m-home7",
+    "region": "寄宿家庭",
+    "title": "沖繩寄宿",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">元氣日語學校 <i>Okinawa</i></span><span class=\"ap-v ok\">按週計</span></p><p class=\"ap-en\">GenkiJACS Homestay</p><div class=\"ap-tags\"><span>兩週起</span><span>單人房</span><span>包兩餐</span></div><div class=\"ap-g\"><b>2027 費用</b><dl><dt>費用</dt><dd class=\"ap-fee\">每週 ¥34,000；兩週連安排費 ¥88,000</dd><dt>餐食</dt><dd>早餐和晚餐</dd><dt>通學</dt><dd>20–70 分鐘</dd><dt>年齡</dt><dd>16 歲以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想順便玩海，選沖繩；七到九月要留意颱風。</p>",
+    "more": "<p>每週 ¥34,000、每天 ¥4,860，另收安排費 ¥20,000。來回車費平均約 ¥1,200。寢具提供，毛巾和盥洗用品自備。報課另有註冊費 ¥18,000。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://genkijacs.com/pricelist.php\" target=\"_blank\" rel=\"noopener\">元氣日語：2027 價目表（英文）</a></li><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://genkijacs.com/pricelist.php"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule1",
+    "region": "入住須知",
+    "title": "有門禁",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">門禁與晚歸 <i>Curfew</i></span><span class=\"ap-v no\">不方便</span></p><p class=\"ap-en\">Coming home late</p><div class=\"ap-tags\"><span>未成年十一點</span><span>晚歸先說</span><span>各家不同</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>元氣的未成年學生晚上十一時前要回家；九段也有門禁</dd><dt>怎麼辦</dt><dd>晚回家提前告訴家人，常夜出就改住宿舍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>喜歡逛到深夜的，寄宿會很綁。</p>",
+    "more": "<p>元氣日語說明成年人沒有門禁，但晚歸要事先通知。九段列明不能自由在深夜外出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li><li><a href=\"https://www.kudan-japanese-school.com/en/accommodation/homestay.php\" target=\"_blank\" rel=\"noopener\">九段：寄宿家庭優缺點（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.genkijacs.com/homestay-accommodation.php"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule2",
+    "region": "入住須知",
+    "title": "通學遠",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">通學時間 <i>Commute</i></span><span class=\"ap-v no\">不方便</span></p><p class=\"ap-en\">Up to 90 minutes</p><div class=\"ap-tags\"><span>多在郊區</span><span>暑假更遠</span><span>車費自付</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>多數單程 40–60 分鐘，暑假可到 90 分鐘</dd><dt>怎麼辦</dt><dd>把車費算進預算；怕遠就選福岡或沖繩</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最多人沒想到的就是通學，一天可能花三小時。</p>",
+    "more": "<p>ISI 寫明約 60 分鐘，4 月至 8 月可到 90 分鐘；九段寫 40–60 分鐘，夏天可到 90 分鐘。元氣各城市來回車費平均 ¥800–1,200。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://sm.isi-education.com/en/short/\" target=\"_blank\" rel=\"noopener\">ISI：2027 年度短期課程手冊（英文）</a></li><li><a href=\"https://www.kudan-japanese-school.com/en/accommodation/homestay.php\" target=\"_blank\" rel=\"noopener\">九段：寄宿家庭優缺點（英文）</a></li><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sm.isi-education.com/en/short/"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule3",
+    "region": "入住須知",
+    "title": "不能挑家",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">家庭由學校配 <i>Family matching</i></span><span class=\"ap-v no\">不方便</span></p><p class=\"ap-en\">Assigned by the school</p><div class=\"ap-tags\"><span>學校安排</span><span>開學前才知</span><span>不能指定區</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>地點和家庭由學校決定，約開學前三週至一個月通知</dd><dt>怎麼辦</dt><dd>申請表寫清楚過敏、怕寵物、怕菸味</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>申請表寫得愈細，配到的家庭愈合適。</p>",
+    "more": "<p>元氣日語說明會安排最近的合適家庭，付款後才開始配對。家中是否有人吸菸視家庭而定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li><li><a href=\"https://www.kudan-japanese-school.com/en/accommodation/homestay.php\" target=\"_blank\" rel=\"noopener\">九段：寄宿家庭優缺點（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.genkijacs.com/homestay-accommodation.php"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule4",
+    "region": "入住須知",
+    "title": "晚餐不退",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">餐食 <i>Meals</i></span><span class=\"ap-v tbd\">看習慣</span></p><p class=\"ap-en\">Two meals a day</p><div class=\"ap-tags\"><span>早晚兩餐</span><span>午餐自理</span><span>不吃不退費</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>多數包早晚餐，不回家吃也不退錢</dd><dt>怎麼辦</dt><dd>不回家吃要提前說；素食、過敏先寫明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>晚餐桌是練日語最好的時候，別天天在外面吃。</p>",
+    "more": "<p>元氣說明一般可配合素食，非常嚴格的飲食可能要自理。九段週末和假日包三餐。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li><li><a href=\"https://www.kudan-japanese-school.com/en/accommodation/homestay.php\" target=\"_blank\" rel=\"noopener\">九段：寄宿家庭優缺點（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.genkijacs.com/homestay-accommodation.php"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule5",
+    "region": "入住須知",
+    "title": "衛浴共用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">洗澡與洗衣 <i>Bath and laundry</i></span><span class=\"ap-v tbd\">看習慣</span></p><p class=\"ap-en\">Shared bathroom</p><div class=\"ap-tags\"><span>共用浴室</span><span>有洗衣機</span><span>毛巾自備</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>房間是單人房，浴室和客廳共用</dd><dt>怎麼辦</dt><dd>第一天就問洗澡順序、洗衣日子和垃圾分類</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>用家裡的設備前先問一聲，相處會順很多。</p>",
+    "more": "<p>元氣列明提供寢具，毛巾和盥洗用品自備，家裡有洗衣機。洗澡順序和洗衣日子為經驗提醒，各家不同。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.genkijacs.com/homestay-accommodation.php"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule6",
+    "region": "入住須知",
+    "title": "網路不定",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">家中網路 <i>Internet</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Wi-Fi not guaranteed</p><div class=\"ap-tags\"><span>九段有網路</span><span>元氣不保證</span><span>可租行動網路</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>九段的房間有網路；元氣不保證每家都有</dd><dt>怎麼辦</dt><dd>先買上網卡或租行動網路</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要上網課或工作的，報名前先問清楚。</p>",
+    "more": "<p>九段的房間設備列有網路。元氣說明不保證，學校可協助找行動網路。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.kudan-japanese-school.com/en/accommodation/homestay.php\" target=\"_blank\" rel=\"noopener\">九段：寄宿家庭優缺點（英文）</a></li><li><a href=\"https://www.genkijacs.com/homestay-accommodation.php\" target=\"_blank\" rel=\"noopener\">元氣日語：寄宿家庭說明（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kudan-japanese-school.com/en/accommodation/homestay.php"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule7",
+    "region": "入住須知",
+    "title": "入住有日",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入住日與接機 <i>Move-in day</i></span><span class=\"ap-v no\">訂票前看</span></p><p class=\"ap-en\">Saturday arrival</p><div class=\"ap-tags\"><span>九段週六入住</span><span>看抵達時間</span><span>接機另計</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>九段只能週六入住，班機要在早上八時至下午六時到</dd><dt>怎麼辦</dt><dd>先確認入住日，再買機票</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先買便宜機票再報名，很容易撞到不能入住的日子。</p>",
+    "more": "<p>ISI 寄宿送機接機分開收費，大阪和京都接機由 ¥41,000 起，只有去程。九段暑期套裝已含抵達接機。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://www.kudan-japanese-school.com/en/accommodation/homestay.php\" target=\"_blank\" rel=\"noopener\">九段：寄宿家庭優缺點（英文）</a></li><li><a href=\"https://www.isi-education.com/school/accommodation-fee/\" target=\"_blank\" rel=\"noopener\">ISI：住宿費用表（英文）</a></li><li><a href=\"https://www.kudan-japanese-school.com/en/holiday.php\" target=\"_blank\" rel=\"noopener\">九段日本語學院：2027 暑期課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kudan-japanese-school.com/en/accommodation/homestay.php"
+    }
+   },
+   {
+    "group": "rule",
+    "tab": "rule",
+    "id": "m-rule8",
+    "region": "入住須知",
+    "title": "要早報名",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">報名時間 <i>Book early</i></span><span class=\"ap-v no\">暑假搶位</span></p><p class=\"ap-en\">Two months ahead</p><div class=\"ap-tags\"><span>提前兩個月</span><span>先付款再配</span><span>旺季位少</span></div><div class=\"ap-g\"><b>先知道</b><dl><dt>會怎樣</dt><dd>ISI 要提前兩個月交寄宿申請表</dd><dt>怎麼辦</dt><dd>暑假去的，三至四月就把學校和寄宿一起定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>九段七月班四月十五日截止，春天就要決定。</p>",
+    "more": "<p>寄宿名額有限，學校多在付款後才開始找家庭。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p><ul><li><a href=\"https://sm.isi-education.com/en/short/\" target=\"_blank\" rel=\"noopener\">ISI：2027 年度短期課程手冊（英文）</a></li><li><a href=\"https://www.kudan-japanese-school.com/en/holiday.php\" target=\"_blank\" rel=\"noopener\">九段日本語學院：2027 暑期課程（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://sm.isi-education.com/en/short/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc1",
+    "region": "代辦服務",
+    "title": "選校評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Match dates, city and budget</p><div class=\"ap-tags\"><span>看日期</span><span>看年齡</span><span>看預算</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>不知道選哪個城市、哪間學校</dd><dt>我們做</dt><dd>按日期、程度、預算列 2–3 個課程</dd><dt>你提供</dt><dd>可出發日期、年齡、日語程度</dd><dt>費用</dt><dd class=\"ap-fee\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先定日期和城市，再定住哪裡。</p>",
+    "more": "<p>委託前先書面確認範圍和費用，學費、住宿、機票和保險由本人支付。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A0%B1%E6%97%A5%E6%9C%AC%E7%9F%AD%E6%9C%9F%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A0%A1%E3%80%82%0A%E5%8F%AF%E4%BB%A5%E5%87%BA%E7%99%BC%E7%9A%84%E6%97%A5%E6%9C%9F%E3%80%81%E5%BE%85%E5%B9%BE%E9%80%B1%EF%BC%9A%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%97%A5%E8%AA%9E%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%93%AA%E5%80%8B%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%83%B3%E4%BD%8F%E5%AF%84%E5%AE%BF%E5%AE%B6%E5%BA%AD%E9%82%84%E6%98%AF%E5%AE%BF%E8%88%8D%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc2",
+    "region": "代辦服務",
+    "title": "課程代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">報名代辦 <i>Course application</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Forms and payment steps</p><div class=\"ap-tags\"><span>填表</span><span>材料核對</span><span>繳費提醒</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>看不懂日文報名頁，或怕錯過截止</dd><dt>我們做</dt><dd>填報名表、核對材料、提醒付款和分班測試</dd><dt>你提供</dt><dd>護照、學歷或在學資料</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>暑假班多在四月至六月截止，別等到放假。</p>",
+    "more": "<p>委託前先書面確認範圍和費用，學費、住宿、機票和保險由本人支付。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A0%B1%E6%97%A5%E6%9C%AC%E7%9F%AD%E6%9C%9F%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A0%A1%E3%80%82%0A%E5%8F%AF%E4%BB%A5%E5%87%BA%E7%99%BC%E7%9A%84%E6%97%A5%E6%9C%9F%E3%80%81%E5%BE%85%E5%B9%BE%E9%80%B1%EF%BC%9A%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%97%A5%E8%AA%9E%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%93%AA%E5%80%8B%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%83%B3%E4%BD%8F%E5%AF%84%E5%AE%BF%E5%AE%B6%E5%BA%AD%E9%82%84%E6%98%AF%E5%AE%BF%E8%88%8D%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc3",
+    "region": "代辦服務",
+    "title": "住宿代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寄宿安排 <i>Homestay request</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Homestay or dormitory</p><div class=\"ap-tags\"><span>寄宿申請表</span><span>飲食過敏</span><span>入住日期</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>想住寄宿家庭，又怕配得不合適</dd><dt>我們做</dt><dd>寫清楚需求、核對門禁和通學、比較宿舍</dd><dt>你提供</dt><dd>飲食禁忌、過敏、生活習慣</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寄宿和宿舍可以各住一段，先體驗再決定。</p>",
+    "more": "<p>委託前先書面確認範圍和費用，學費、住宿、機票和保險由本人支付。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%A0%B1%E6%97%A5%E6%9C%AC%E7%9F%AD%E6%9C%9F%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A0%A1%E3%80%82%0A%E5%8F%AF%E4%BB%A5%E5%87%BA%E7%99%BC%E7%9A%84%E6%97%A5%E6%9C%9F%E3%80%81%E5%BE%85%E5%B9%BE%E9%80%B1%EF%BC%9A%0A%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%97%A5%E8%AA%9E%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E5%93%AA%E5%80%8B%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%83%B3%E4%BD%8F%E5%AF%84%E5%AE%BF%E5%AE%B6%E5%BA%AD%E9%82%84%E6%98%AF%E5%AE%BF%E8%88%8D%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>短期課程一般以短期停留身份入境，按護照而定，出發前向日本使領館核對。收錄不代表官方合作或保證名額。核對：2026-12-26。</p>"
+ }
+}
