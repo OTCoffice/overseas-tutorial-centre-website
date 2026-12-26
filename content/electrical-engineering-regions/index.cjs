@@ -1,5 +1,5 @@
 // 電機工程分區資料：schools.json（院校名錄）＋electrical-engineering.json 已核對詳卡 → 各國卡片
-// schools.json 每行：[分組, 校名, 英文, 城市, 國家, QS 電機學科 2026, QS 綜合 2027, 本科[課程,學費,學制,雅思], 碩士[同左], 沒有逐校學費時的寫法, 1＝只列校名, {note,src} 該校專用說明及來源]；學費以 = 開頭表示官方數字，不加「約」
+// schools.json 每行：[分組, 校名, 英文, 城市, 國家, QS 電機學科 2026, QS 綜合 2027, 本科[課程,學費,學制,雅思], 碩士[同左], 沒有逐校學費時的寫法, 1＝只列校名, {note,src,lang} 該校專用說明、來源及授課語言]；學費以 = 開頭表示官方數字，不加「約」
 const base = require('../electrical-engineering.json'), meta = require('./meta.cjs'), data = require('./schools.json');
 const BASE = '/zh/subject-planning/electrical-engineering/';
 const QSU = 'https://www.topuniversities.com/university-subject-rankings/electrical-electronic-engineering';
@@ -28,7 +28,7 @@ function region(m) {
     const lens = L.filter(x => x[1][2]).map(([k, x]) => `${k} ${x[2]}`);
     const ie = L.filter(x => x[1][3]).map(([k, x]) => `${k}雅思 ${x[3]}`);
     const prog = L.length ? L.map(([k, x]) => `${k} ${x[0]}`).join('；') : '電機、電子工程，學位名稱看當年專業目錄';
-    const rows = [...(ee ? [['學科榜', `電機第 ${ee}`]] : []), ['學費', fee], ['學制', lens.length ? lens.join('；') : m.len], ['授課', m.lang], ['入學', m.req], ...(ie.length ? [['英文', ie.join('；')]] : [])];
+    const rows = [...(ee ? [['學科榜', `電機第 ${ee}`]] : []), ['學費', fee], ['學制', lens.length ? lens.join('；') : m.len], ['授課', (own && own.lang) || m.lang], ['入學', m.req], ...(ie.length ? [['英文', ie.join('；')]] : [])];
     const free = m.pay === 'free' && !ASK.test(en), third = L.length > 0;
     const src = [['QS 電機與電子工程學科排名 2026（英文）', QSU], ...(own ? own.src : m.src.filter(x => x[1] !== QSU))];
     cards.push({ small: true, tab: g, group: g, id: `${m.slug}-${i}`, title: zh, en, loc, badge: qs ? 'QS 第 ' + qs : '', prog, rows, chips: [], desc: '',
