@@ -51,6 +51,7 @@ const careerRows = [
   ]],
   ["coaching","求職輔導",[
     ["履歷與面試","/zh/services/english-cv-interview-support/","英文履歷、求職信、網上申請、面試與錄用條件比較。"],
+    ["校招筆試","/zh/services/campus-written-test/","銀聯、大銀行校招筆試：及格線、題型，人在國外凌晨怎麼考。"],
     ["獵頭服務","/zh/services/headhunting/","求職者免費登記，企業委託招聘；十八個學科月薪與留港簽證。"],
     ["香港設計就業","/zh/services/hong-kong-design-jobs/","36 個設計職位月薪、作品集做法、近期招人的公司與求職網站。"],
     ["求職登記","/zh/services/job-search-registration/","填寫工作經歷、目標地區與職位。"],

@@ -1,0 +1,287 @@
+{
+ "slug": "campus-written-test",
+ "route": "/zh/services/campus-written-test/",
+ "path": "/zh/services/campus-written-test/",
+ "file": "zh/services/campus-written-test/index.html",
+ "checked": "2026-12-25",
+ "count": 14,
+ "name": "校招筆試",
+ "eyebrow": "OTC · 求職招聘",
+ "sub": "銀聯｜大銀行｜海外考生",
+ "intro": "人在國外考國內校招筆試：考什麼、多少分過、凌晨開考怎麼熬。先整理銀聯和幾家大銀行。",
+ "parent": "/zh/services/categories/careers/",
+ "parentName": "求職與實習",
+ "ask": "想諮詢國內校招筆試。\n報的公司和崗位：\n筆試時間：\n人在哪個國家：\n哪一部分最弱：",
+ "titleZh": "校招筆試｜銀聯國際、中國銀聯、建行、工行筆試多少分過、海外凌晨怎麼考｜海外督導 OTC",
+ "summaryZh": "留學生在國外考國內校招筆試：銀聯國際與中國銀聯 2027 屆筆試時間、及格線、題型，建設銀行、工商銀行、中國銀行安排，以及凌晨開考、攝像頭、切屏、學歷認證怎麼處理。",
+ "shareImageZh": "/assets/social/campus-written-test-share-20261226.png",
+ "socialImageVersion": "v=20261226",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "校招筆試",
+ "directory": {
+  "title": "筆試目錄",
+  "subtitle": "銀聯、建行、工行、中行 2027 屆校招筆試，加上人在國外怎麼考。",
+  "searchPlaceholder": "銀聯、銀行、時差",
+  "tipLabel": "先說結論",
+  "tip": "銀聯沒有公布通過率。總部公告寫明 60 分及格，及格後按崗位名次進面試，所以重點是多拿分，不是剛好及格。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "up",
+    "label": "銀聯筆試"
+   },
+   {
+    "id": "bk",
+    "label": "銀行筆試"
+   },
+   {
+    "id": "ab",
+    "label": "海外應考"
+   },
+   {
+    "id": "pr",
+    "label": "備考補救"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "up",
+    "label": "銀聯筆試",
+    "desc": "國際公司、總部，題型和及格線",
+    "heroNote": "",
+    "anchor": "sec-up"
+   },
+   {
+    "id": "bk",
+    "label": "銀行筆試",
+    "desc": "三家大銀行 2027 屆安排",
+    "heroNote": "",
+    "anchor": "sec-bk"
+   },
+   {
+    "id": "ab",
+    "label": "海外應考",
+    "desc": "時差、設備、規則",
+    "heroNote": "",
+    "anchor": "sec-ab"
+   },
+   {
+    "id": "pr",
+    "label": "備考補救",
+    "desc": "怎麼練，沒過怎麼辦",
+    "heroNote": "",
+    "anchor": "sec-pr"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費初看，需要再報價",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "up",
+    "tab": "up",
+    "id": "u-int",
+    "region": "",
+    "title": "銀聯國際",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">銀聯國際 <i>UnionPay International</i></span><span class=\"ap-v ok\">正在考</span></p><p class=\"ap-en\">2027 campus hiring</p><div class=\"ap-tags\"><span>十二月下旬考</span><span>一月面試</span><span>上海、深圳</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>報名</dt><dd class=\"ap-no\">2026 年 12 月 20 日已截止</dd><dt>筆試</dt><dd class=\"ap-yes\">2026 年 12 月下旬</dd><dt>面試</dt><dd class=\"ap-yes\">2027 年 1 月</dd></dl></div><div class=\"ap-g\"><b>海外畢業生</b><dl><dt>學位</dt><dd class=\"ap-yes\">2026 年 1 月 1 日後取得，可按應屆報</dd><dt>學歷認證</dt><dd class=\"ap-tbd\">要辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官網沒有公布通過率；沒進面試也不會另外通知。</p>",
+    "more": "<h4>說明</h4><p>技術問題可致電 400-885-9898，報考諮詢 021-20265551（北京時間上班時段）。公司說明不指定輔導書、不收費用。</p><ul><li><a href=\"https://unionpayintl.zhaopin.com/company/index.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://unionpayintl.zhaopin.com/company/index.html"
+    }
+   },
+   {
+    "group": "up",
+    "tab": "up",
+    "id": "u-hq",
+    "region": "",
+    "title": "銀聯總部",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國銀聯 <i>China UnionPay</i></span><span class=\"ap-v ok\">60 分及格</span></p><p class=\"ap-en\">2027 campus hiring</p><div class=\"ap-tags\"><span>線上考試</span><span>滿分 100</span><span>先及格再排名</span></div><div class=\"ap-g\"><b>怎麼算過</b><dl><dt>筆試</dt><dd class=\"ap-fee\">60 分及格</dd><dt>進面試</dt><dd class=\"ap-yes\">及格後按崗位名次排</dd><dt>面試</dt><dd class=\"ap-fee\">75 分及格</dd></dl></div><div class=\"ap-g\"><b>總成績</b><dl><dt>筆試</dt><dd class=\"ap-yes\">占 40%</dd><dt>面試</dt><dd class=\"ap-yes\">占 60%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>60 分只是門檻，能不能進面試看同崗位的名次。</p>",
+    "more": "<h4>說明</h4><p>某崗位及格人數不夠時，及格的人全部進面試，但不低於招聘人數三倍。</p><ul><li><a href=\"https://join.unionpay.com\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://join.unionpay.com"
+    }
+   },
+   {
+    "group": "up",
+    "tab": "up",
+    "id": "u-what",
+    "region": "",
+    "title": "考什麼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">銀聯歷年 <i>Past papers</i></span><span class=\"ap-v tbd\">考生回憶</span></p><p class=\"ap-en\">What comes up</p><div class=\"ap-tags\"><span>行測</span><span>英語</span><span>專業題</span></div><div class=\"ap-g\"><b>題型</b><dl><dt>行測</dt><dd class=\"ap-yes\">四十到六十題，題多時間短</dd><dt>英語</dt><dd class=\"ap-yes\">閱讀理解，約二十分鐘</dd><dt>專業</dt><dd class=\"ap-tbd\">金融、會計或計算機，按崗位</dd></dl></div><div class=\"ap-g\"><b>時長</b><dl><dt>整場</dt><dd class=\"ap-yes\">約 110 到 120 分鐘</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>行測最吃時間，一題卡住一分鐘就先跳過。</p>",
+    "more": "<h4>說明</h4><p>綜合求職網站上歷年考生的回憶，各年各崗位不同，以當次考試通知為準。</p><ul><li><a href=\"https://www.nowcoder.com/enterprise/951/interview\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.nowcoder.com/enterprise/951/interview"
+    }
+   },
+   {
+    "group": "bk",
+    "tab": "bk",
+    "id": "b-ccb",
+    "region": "",
+    "title": "建設銀行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國建設銀行 <i>China Construction Bank</i></span><span class=\"ap-v tbd\">線下考</span></p><p class=\"ap-en\">Offline written test</p><div class=\"ap-tags\"><span>十月底考</span><span>全國 64 城</span><span>要回國</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>報名</dt><dd class=\"ap-no\">2026 年 10 月 8 日截止</dd><dt>筆試</dt><dd class=\"ap-tbd\">2026 年 10 月底，線下</dd></dl></div><div class=\"ap-g\"><b>海外畢業生</b><dl><dt>畢業時間</dt><dd class=\"ap-yes\">2026 年 1 月到 2027 年 7 月</dd><dt>英語</dt><dd class=\"ap-tbd\">碩士須雅思 6.5／托福 85 或六級 425</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要到考場，人在國外的先算好回國機票。</p>",
+    "more": "<h4>說明</h4><p>報到時須有國外學歷學位認證書。英語要求取自總行及直屬機構公告，分行各有規定。</p><ul><li><a href=\"https://www1.ccb.com/chn/job/announcement.html?annoId=20260903103843717226\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www1.ccb.com/chn/job/announcement.html?annoId=20260903103843717226"
+    }
+   },
+   {
+    "group": "bk",
+    "tab": "bk",
+    "id": "b-icbc",
+    "region": "",
+    "title": "工商銀行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國工商銀行 <i>ICBC</i></span><span class=\"ap-v tbd\">十月下旬</span></p><p class=\"ap-en\">Unified written test</p><div class=\"ap-tags\"><span>三家機構</span><span>每家兩崗</span><span>看通知</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>報名</dt><dd class=\"ap-no\">2026 年 9 月 4 日到 10 月 8 日</dd><dt>筆試</dt><dd class=\"ap-tbd\">2026 年 10 月下旬</dd></dl></div><div class=\"ap-g\"><b>海外畢業生</b><dl><dt>畢業時間</dt><dd class=\"ap-yes\">2026 年 1 月到 2027 年 7 月</dd><dt>考試方式</dt><dd class=\"ap-tbd\">報名後另行通知</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一個人最多報三家機構，分散在不同城市更穩。</p>",
+    "more": "<h4>說明</h4><p>以工商銀行人才招聘網公告為準。</p><ul><li><a href=\"https://job.icbc.com.cn\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://job.icbc.com.cn"
+    }
+   },
+   {
+    "group": "bk",
+    "tab": "bk",
+    "id": "b-boc",
+    "region": "",
+    "title": "中國銀行",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國銀行 <i>Bank of China</i></span><span class=\"ap-v tbd\">線下機考</span></p><p class=\"ap-en\">Computer-based test centre</p><div class=\"ap-tags\"><span>九月開始報</span><span>分兩批考</span><span>先辦認證</span></div><div class=\"ap-g\"><b>筆試</b><dl><dt>內容</dt><dd class=\"ap-yes\">通用能力、專業、綜合、英語</dd><dt>方式</dt><dd class=\"ap-tbd\">線下機考</dd></dl></div><div class=\"ap-g\"><b>海外畢業生</b><dl><dt>畢業時間</dt><dd class=\"ap-yes\">2026 年 1 月到 2027 年 7 月</dd><dt>學歷認證</dt><dd class=\"ap-tbd\">入職前要有</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>秋招錯過了，明年春天還有一輪，留意官網。</p>",
+    "more": "<h4>說明</h4><p>按公開招聘攻略整理，以中國銀行招聘官網公告為準。</p><ul><li><a href=\"https://zhuanlan.zhihu.com/p/2041529629874335976\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://zhuanlan.zhihu.com/p/2041529629874335976"
+    }
+   },
+   {
+    "group": "ab",
+    "tab": "ab",
+    "id": "a-3am",
+    "region": "",
+    "title": "凌晨開考",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">時差 <i>Sitting it at 3 a.m.</i></span><span class=\"ap-v ok\">有辦法</span></p><p class=\"ap-en\">Sleep first, then test</p><div class=\"ap-tags\"><span>提前三天調</span><span>先睡再考</span><span>不要通宵</span></div><div class=\"ap-g\"><b>怎麼排</b><dl><dt>前三天</dt><dd class=\"ap-yes\">每天早睡一到兩小時</dd><dt>當天</dt><dd class=\"ap-yes\">晚上七點睡，兩點起床</dd><dt>開考前</dt><dd class=\"ap-yes\">吃點東西，洗把臉，做五道熱身題</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要從白天硬撐到凌晨三點，最後半場會垮。</p>",
+    "more": "<h4>說明</h4><p>這是備考建議。確實無法參加的，可以先去信問有沒有別的場次，但公司不一定給改。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>"
+   },
+   {
+    "group": "ab",
+    "tab": "ab",
+    "id": "a-gear",
+    "region": "",
+    "title": "設備網絡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考前檢查 <i>Equipment</i></span><span class=\"ap-v tbd\">提前試</span></p><p class=\"ap-en\">Camera, network, spare</p><div class=\"ap-tags\"><span>兩個攝像頭</span><span>兩條網絡</span><span>充電</span></div><div class=\"ap-g\"><b>常見要求</b><dl><dt>電腦</dt><dd class=\"ap-yes\">攝像頭全程開</dd><dt>手機</dt><dd class=\"ap-tbd\">放側後方當第二個鏡頭</dd><dt>斷網</dt><dd class=\"ap-no\">多數考試由考生自己負責</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>家裡網絡之外，手機熱點也先開好備用。</p>",
+    "more": "<h4>說明</h4><p>不同公司平台不同，是否要第二個鏡頭以考試通知為準。示例取自公開的在線筆試考生須知。</p><ul><li><a href=\"https://www.cupk.edu.cn/rsb/upload/resources/file/2022/04/27/63812.docx\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.cupk.edu.cn/rsb/upload/resources/file/2022/04/27/63812.docx"
+    }
+   },
+   {
+    "group": "ab",
+    "tab": "ab",
+    "id": "a-tab",
+    "region": "",
+    "title": "切換頁面",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">防作弊 <i>Anti-cheating rules</i></span><span class=\"ap-v no\">別切屏</span></p><p class=\"ap-en\">Do not leave the page</p><div class=\"ap-tags\"><span>關掉彈窗</span><span>關掉聊天</span><span>不開翻譯</span></div><div class=\"ap-g\"><b>容易踩的</b><dl><dt>切屏</dt><dd class=\"ap-no\">超過次數會強制交卷</dd><dt>輸入法彈窗</dt><dd class=\"ap-no\">也可能算切屏</dd><dt>草稿紙計算器</dt><dd class=\"ap-tbd\">看通知，不一定准用</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考前把聊天軟件和自動更新全部關掉。</p>",
+    "more": "<h4>說明</h4><p>切屏次數和處理方法各平台不同。示例取自公開的線上考試須知。</p><ul><li><a href=\"https://www.cfdi.org.cn/resource/attachment/ueFile/2022/06/TW9uIEp1biAwNiAxNjowNTowMiAyMDIyNTgyOTQ=.doc\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "primary": {
+     "label": "資料來源",
+     "href": "https://www.cfdi.org.cn/resource/attachment/ueFile/2022/06/TW9uIEp1biAwNiAxNjowNTowMiAyMDIyNTgyOTQ=.doc"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-xc",
+    "region": "",
+    "title": "行測怎練",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先練這個 <i>Aptitude tests</i></span><span class=\"ap-v ok\">最快提分</span></p><p class=\"ap-en\">Two weeks is enough to start</p><div class=\"ap-tags\"><span>資料分析</span><span>邏輯</span><span>數字</span></div><div class=\"ap-g\"><b>順序</b><dl><dt>第一週</dt><dd class=\"ap-yes\">資料分析、圖形推理</dd><dt>第二週</dt><dd class=\"ap-yes\">限時整套，一天一套</dd><dt>放棄</dt><dd class=\"ap-tbd\">難的數字題直接猜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>練速度比練難題有用。</p>",
+    "more": "<h4>說明</h4><p>這是備考建議，按各人基礎調整。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>"
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-cert",
+    "region": "",
+    "title": "學歷認證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業就辦 <i>Degree recognition</i></span><span class=\"ap-v ok\">每份 ¥360</span></p><p class=\"ap-en\">Overseas degree verification</p><div class=\"ap-tags\"><span>網上辦</span><span>落戶也要用</span><span>早點辦</span></div><div class=\"ap-g\"><b>什麼時候要</b><dl><dt>筆試</dt><dd class=\"ap-yes\">多數不用</dd><dt>報到前</dt><dd class=\"ap-no\">銀聯、建行都要</dd><dt>費用</dt><dd class=\"ap-fee\">官方每份 ¥360</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業證一到手就辦，不要等錄取。</p>",
+    "more": "<h4>說明</h4><p>國外學歷學位認證由教育部留學服務中心辦理，代辦費另計，評估後定。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "secondary": {
+     "label": "查看代辦",
+     "href": "/zh/services/government-paperwork/"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-next",
+    "region": "",
+    "title": "沒過怎辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">還有機會 <i>If you miss out</i></span><span class=\"ap-v ok\">別只押一家</span></p><p class=\"ap-en\">Spring round and more</p><div class=\"ap-tags\"><span>春招二月起</span><span>換崗位</span><span>海外也投</span></div><div class=\"ap-g\"><b>下一步</b><dl><dt>春招</dt><dd class=\"ap-yes\">多數公司二月到四月開</dd><dt>換方向</dt><dd class=\"ap-tbd\">換個崗位類別或城市再投</dd><dt>海外</dt><dd class=\"ap-yes\">香港的中資機構也投</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>筆試一場定不了什麼，同時投五到十家。</p>",
+    "more": "<h4>說明</h4><p>春招時間以各公司公告為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "secondary": {
+     "label": "獵頭服務",
+     "href": "/zh/services/headhunting/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-free",
+    "region": "",
+    "title": "筆試規劃",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看情況 <i>Free first look</i></span><span class=\"ap-v ok\">免費初看</span></p><p class=\"ap-en\">Tell us the date and the role</p><div class=\"ap-tags\"><span>看崗位</span><span>排時間</span><span>補短板</span></div><div class=\"ap-g\"><b>我們做</b><dl><dt>看崗位</dt><dd class=\"ap-yes\">考哪些題，先補哪塊</dd><dt>排計劃</dt><dd class=\"ap-yes\">按你的時差排到考試那天</dd><dt>輔導</dt><dd class=\"ap-tbd\">需要的話再報價，評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把公司、崗位、考試時間發來就行。</p>",
+    "more": "<h4>說明</h4><p>不代考、不提供試題，也不保證通過。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%9C%8B%E5%85%A7%E6%A0%A1%E6%8B%9B%E7%AD%86%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E7%9A%84%E5%85%AC%E5%8F%B8%E5%92%8C%E5%B4%97%E4%BD%8D%EF%BC%9A%0A%E7%AD%86%E8%A9%A6%E6%99%82%E9%96%93%EF%BC%9A%0A%E4%BA%BA%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%EF%BC%9A%0A%E5%93%AA%E4%B8%80%E9%83%A8%E5%88%86%E6%9C%80%E5%BC%B1%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-cv",
+    "region": "",
+    "title": "履歷面試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">筆試之後 <i>CV and interview</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">CV and mock interview</p><div class=\"ap-tags\"><span>中英履歷</span><span>模擬面試</span><span>崗位匹配</span></div><div class=\"ap-g\"><b>我們做</b><dl><dt>履歷</dt><dd class=\"ap-yes\">中英文都能改</dd><dt>面試</dt><dd class=\"ap-yes\">按崗位出題練習</dd><dt>收費</dt><dd class=\"ap-tbd\">評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>銀聯總部的面試占六成，筆試過了就要馬上準備。</p>",
+    "more": "<h4>說明</h4><p>面試占比取自中國銀聯 2027 年度校園招聘公告。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以學校官網為準。</p>",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/english-cv-interview-support/"
+    }
+   }
+  ]
+ },
+ "spans": {
+  "up": 4,
+  "bk": 4,
+  "ab": 4,
+  "pr": 4,
+  "svc": 6
+ }
+}
