@@ -165,6 +165,7 @@ const groups=[
       ["課程描述","/zh/services/course-description/","中英雙語課綱、課程描述、各國要求、學分對照及逐科報價。"]
     ]],
     ["study-exchange","短期遊學",[
+      ["溫哥華遊學","/zh/services/vancouver-study-tour/","溫哥華短期遊學費用：兩週、四週學費加寄宿家庭總價，十一月淡季參考。"],
       ["銀髮留學","/zh/services/senior-study/","50 歲以上海外遊學：英國、馬爾他、西班牙、法國、日本課程，簽證年齡與保險提醒；語校免代辦費。"],
       ["語校聯盟","/zh/language-school-alliance/","17 國語校、課程與費用、政府簽證入口及免費代辦。"],
       ["寒暑校","/zh/summer-school-alliance/","按國家比較暑校、遊學及假期短期項目。"],
