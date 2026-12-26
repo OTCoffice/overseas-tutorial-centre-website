@@ -125,6 +125,6 @@ ${d.second ? `<div class="fd-set fd-dirs" data-when="${d.second.when}" role="gro
 ${d.tip ? `<p class="fd-tip"><b>${d.tip[0]}：</b>${d.tip[1]}</p>` : ''}<section class="fd-picks" id="schools"><div class="fd-h"><h3>精選院校</h3><span>${d.pickNote}</span><em>${d.picks.length} 項</em></div><div class="fd-grid">${d.picks.map(p => card(get(p.id), { pick: 1, tag: p.tag, why: p.why })).join('\n')}</div></section>
 ${areas}
 <p class="fd-none" hidden>沒有符合的課程，放寬一個條件再試。</p>
-<p class="fd-foot">${d.foot}</p></main>` + JS + '<script src="/assets/cd-detail.js?v=20261226" defer></script>';
+<p class="fd-foot">${d.foot}</p></main>` + JS + '<script src="/assets/cd-detail.js?v=20261226c" defer></script>';
 }
 module.exports = { renderFoldDirectory };

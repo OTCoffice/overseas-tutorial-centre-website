@@ -82,4 +82,4 @@ function build(){db.innerHTML='';const attr=cur.key.toLowerCase();for(const [k,l
 function filter(){const t=q.value.trim().toLowerCase();let c=0;db.querySelectorAll('.gu-sec').forEach(s=>{let m=0;s.querySelectorAll('.gu-card').forEach(x=>{const ok=!t||txt.get(x).includes(t);x.hidden=!ok;if(ok)m++});s.hidden=!m;s.querySelector('em').textContent=m+' 所';c+=m});n.textContent=c;empty.hidden=!!c}
 btns.forEach(b=>b.onclick=()=>{btns.forEach(y=>y.setAttribute('aria-pressed',y===b));cur=V.find(v=>v.id===b.dataset.view);build()});q.oninput=filter;build();
 if(location.hash){const h=document.querySelector(location.hash);if(h)setTimeout(()=>h.scrollIntoView(),50)}})();</script>
-<script src="/assets/cd-detail.js?v=20261226" defer></script>`}).replace('<a class="page-parent-link" href="/zh/countries/">','<a class="page-parent-link" href="/zh/countries/germany/">');
+<script src="/assets/cd-detail.js?v=20261226c" defer></script>`}).replace('<a class="page-parent-link" href="/zh/countries/">','<a class="page-parent-link" href="/zh/countries/germany/">');

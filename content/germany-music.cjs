@@ -60,4 +60,4 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-${require('./card-page-styles.cjs').apcss}<script src="/assets/cd-detail.js?v=20261226" defer></script>`}))().replace('<a class="page-parent-link" href="/zh/countries/">','<a class="page-parent-link" href="/zh/subject-planning/music/">');
+${require('./card-page-styles.cjs').apcss}<script src="/assets/cd-detail.js?v=20261226c" defer></script>`}))().replace('<a class="page-parent-link" href="/zh/countries/">','<a class="page-parent-link" href="/zh/subject-planning/music/">');

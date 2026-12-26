@@ -59,7 +59,7 @@ const body = hero + `<main class="cd" id="ko-guide">
 <div class="ko-questions">${questions}</div>
 <p class="ko-related">相關資料　<a href="${parent}">韓國留學</a>　<a href="/zh/services/korea-transfer-application/">韓國插班申請</a>　<a href="#compare">回到兩校比較 ↑</a></p>
 </section></main>
-<script src="/assets/cd-detail.js?v=20261226" defer></script>
+<script src="/assets/cd-detail.js?v=20261226c" defer></script>
 <script>
 (()=>{
  const f=document.getElementById('ko-fees'), out=document.getElementById('ko-amount');

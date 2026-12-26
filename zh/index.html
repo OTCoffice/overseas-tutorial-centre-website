@@ -505,6 +505,6 @@ html:root body:is(body,#otc-compact-layout) .home-press .hp-intro{margin:0 0 14p
       });
     </script>
 
-<script src="/assets/cd-detail.js?v=20261226" defer></script>
+<script src="/assets/cd-detail.js?v=20261226c" defer></script>
 <script>(()=>{const p=document.getElementById('hero-facts');if(!p)return;p.addEventListener('click',e=>{const a=e.target.closest('a[data-cd-tab]');if(!a){const h=e.target.closest('a[href^="#"]');const t=h&&document.getElementById(decodeURIComponent(h.getAttribute('href').slice(1)));if(t){if(t.style.display==='none'){const all=document.querySelector('.cd-tab[data-tab="all"]');if(all)all.click()}const x=t.closest('details');if(x)x.open=true;if(t.hidden){const r=document.querySelector('#em-reset');if(r)r.click()}e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'',h.getAttribute('href'))}return}const d=document.getElementById('directory');if(!d)return;const b=[...d.querySelectorAll('.cd-tab')].find(x=>x.dataset.tab===a.dataset.cdTab);if(!b)return;e.preventDefault();b.click();d.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#directory')})})();</script></body>
 </html>

@@ -44,7 +44,7 @@
 ["前三百名","東北大學（美國）","Northeastern University","波士頓 Boston","美國","201-250","385",["B.Sc. Electrical Engineering",null,"4 年","7.5"],["M.Sc. Electrical and Computer Engineering","US$31,632／年","2 年","7"],"",0],
 ["前三百名","德州大學達拉斯分校","University of Texas at Dallas","理查森 Richardson","美國","201-250","686",["B.Sc. Electrical Engineering","US$40,164／年","4 年","6.5"],["M.Sc. Electrical Engineering","US$29,568／年","1 年","6.5"],"",0],
 ["前三百名","佛羅里達大學","University of Florida","蓋恩斯維爾 Gainesville","美國","251-300","228",["B.Sc. Electrical Engineering","US$30,900／年","4 年","7"],["M.Eng. Electrical and Computer Engineering","US$31,872／年","2 年","6"],"",0],
-["前三百名","麻州大學阿默斯特分校","University of Massachusetts Amherst","阿默斯特 Amherst","美國","251-300","260",0,0,"以官網為準",0],
+["前三百名","麻州大學阿默斯特分校","University of Massachusetts Amherst","阿默斯特 Amherst","美國","251-300","260",0,0,"本科約 US$43,299／年（2026–27）",0],
 ["前三百名","華盛頓州立大學","Washington State University","普爾曼 Pullman","美國","251-300","510",["Bachelor Electrical Engineering","US$15,165／年","4 年","6.5"],["M.Sc. Electrical Engineering","US$15,121／年","1 年","6.5"],"",0],
 ["三百名後","維吉尼亞大學","University of Virginia","夏綠蒂鎮 Charlottesville","美國","301-350","268",["Bachelor Electrical Engineering","US$66,552／年","4 年",""],["M.Sc. Electrical Engineering",null,"1 年",""],"",0],
 ["三百名後","聖母大學（美國）","University of Notre Dame","聖母鎮 Notre Dame","美國","301-350","300",["B.Sc. Electrical Engineering","US$67,100／年","4 年","7.5"],["Master Electrical Engineering","US$66,934／年","1 年","7"],"",0],
@@ -197,6 +197,10 @@
 ["中價院校","麻州大學洛厄爾分校","University of Massachusetts Lowell","美國","美國","","",["B.Sc. Electrical Engineering","US$36,610／年","4 年","6.5"],["M.Sc. Electrical Engineering","US$28,398／年","1 年","6.5"],"",0],
 ["中價院校","麻州大學達特茅斯分校","University of Massachusetts Dartmouth","紐約 New York City","美國","","",["Bachelor Electrical Engineering","US$33,782／年","4 年","6"],["M.Sc. Electrical Engineering","US$22,629／年","1 年","6.5"],"",0],
 ["中價院校","默瑟大學","Mercer University","美國","美國","","",["B.Sc. Electrical Engineering","US$43,270／年","4 年","6.5"],["Master Electrical Engineering","US$32,100／年","1 年","7.5"],"",0],
+["中價院校","加州州立大學北嶺分校","California State University Northridge","洛杉磯 Los Angeles","美國","","",["B.Sc. Electrical Engineering","US$22,458／年（2026–27，30 學分含雜費）","4 年","6"],["M.Sc. Electrical Engineering",null,"1 年","6.5"],"以官網為準",0],
+["中價院校","加州州立大學洛杉磯分校","California State University Los Angeles","洛杉磯 Los Angeles","美國","","",["Bachelor Electrical and Computer Engineering","US$20,968／年起（2026–27，30 學分，校區雜費另計）","4 年","5.5"],["M.Sc. Electrical Engineering",null,"1 年","6"],"以官網為準",0],
+["中價院校","加州州立大學薩克拉門托分校","California State University Sacramento","薩克拉門托 Sacramento","美國","","",["B.Sc. Electrical and Electronic Engineering","US$20,968／年起（2026–27，30 學分，校區雜費另計）","4 年","6"],["M.Sc. Electrical and Electronic Engineering",null,"1 年","6.5"],"以官網為準",0],
+["中價院校","舊金山州立大學","San Francisco State University","舊金山 San Francisco","美國","","",["B.Sc. Electrical Engineering","US$22,950／年（2026–27，30 學分含雜費）","4 年","6"],["Master Electrical and Computer Engineering",null,"1 年","7"],"以官網為準",0],
 ["高價院校","范德堡大學","Vanderbilt University","納許維爾 Nashville","美國","","265",["B.A. Electrical and Computer Engineering","US$67,934／年","4 年","7"],["M.Eng. Electrical and Computer Engineering","US$36,285／年","2 年","7"],"",0],
 ["高價院校","凱斯西儲大學","Case Western Reserve University","克里夫蘭 Cleveland","美國","","326",["Bachelor Electrical Engineering","US$68,660／年","4 年","7"],["M.Sc. Electrical Engineering","US$55,548／年","1 年","7"],"",0],
 ["高價院校","塔夫茨大學","Tufts University","梅德福 Medford","美國","","338",["B.Sc. Electrical Engineering","US$71,982／年","4 年","7"],["M.Sc. Electrical Engineering","US$53,970／年","1 年","6.5"],"",0],
@@ -248,11 +252,7 @@
 ["高價院校","聖塔克拉拉大學","Santa Clara University","美國","美國","","",["B.Sc. Electrical and Computer Engineering","US$62,760／年","4 年","6.5"],["M.Sc. Electrical and Computer Engineering","US$56,430／年","1 年","6.5"],"",0],
 ["高價院校","要塞軍事學院","The Citadel - The Military College of South Carolina","查爾斯頓 Charleston","美國","","",["B.Sc. Electrical Engineering","US$40,407／年","4 年","6"],["M.Sc. Electrical Engineering","US$40,407／年","1 年","7.5"],"",0],
 ["高價院校","路易斯大學","Lewis University","芝加哥 Chicago","美國","","",["B.Sc. Electrical Engineering","US$41,900／年","4 年","6.5"],0,"",0],
-["學費待查","南卡羅來納大學","University of South Carolina","美國 Columbia","美國","","711-720",["B.Sc. Electrical Engineering",null,"4 年","6.5"],["M.Eng. Electrical Engineering",null,"1 年","6.5"],"以官網為準",0],
-["學費待查","加州州立大學北嶺分校","California State University Northridge","洛杉磯 Los Angeles","美國","","",["B.Sc. Electrical Engineering",null,"4 年","6"],["M.Sc. Electrical Engineering",null,"1 年","6.5"],"以官網為準",0],
-["學費待查","加州州立大學洛杉磯分校","California State University Los Angeles","洛杉磯 Los Angeles","美國","","",["Bachelor Electrical and Computer Engineering",null,"4 年","5.5"],["M.Sc. Electrical Engineering",null,"1 年","6"],"以官網為準",0],
-["學費待查","加州州立大學薩克拉門托分校","California State University Sacramento","薩克拉門托 Sacramento","美國","","",["B.Sc. Electrical and Electronic Engineering",null,"4 年","6"],["M.Sc. Electrical and Electronic Engineering",null,"1 年","6.5"],"以官網為準",0],
-["學費待查","舊金山州立大學","San Francisco State University","舊金山 San Francisco","美國","","",["B.Sc. Electrical Engineering",null,"4 年","6"],["Master Electrical and Computer Engineering",null,"1 年","7"],"以官網為準",0]
+["高價院校","南卡羅來納大學","University of South Carolina","美國 Columbia","美國","","711-720",["B.Sc. Electrical Engineering","US$38,800／年（2026–27，工程另有專業費）","4 年","6.5"],["M.Eng. Electrical Engineering",null,"1 年","6.5"],"以官網為準",0]
 ],
 "uk": [
 ["學科前百","劍橋大學","University of Cambridge","劍橋 Cambridge","英國","6","6",0,["M.Phil. Electrical and Electronic Engineering","£45,018／年","10 個月","7"],"",0],

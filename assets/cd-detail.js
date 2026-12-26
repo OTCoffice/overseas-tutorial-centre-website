@@ -111,10 +111,20 @@ html body .cd .cd-btns a[href*="%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9"]:hover{bac
   d.addEventListener('click', e => { if (e.target === d) d.close(); });
 })();
 
+/* 手機卡頂：色標文字長時換到下一行，不把標題擠成直排 */
+(() => {
+  if (!document.querySelector('.cd .ap-v')) return;
+  const X = 'html:root body:is(body,#otc-compact-layout) .cd ', s = document.createElement('style');
+  s.id = 'cd-head-wrap';
+  s.textContent = `@media(max-width:600px){${X}.cd-top:has(.ap-v),${X}.ap-top:has(.ap-v),${X}.ap-head:has(.ap-v){flex-wrap:wrap!important;gap:6px 8px!important}${X}.ap-v{white-space:normal!important;max-width:100%;box-sizing:border-box;line-height:1.45}${X}.ap-uni:has(+.ap-v){flex:1 1 auto;min-width:min(100%,9em)}}`;
+  document.head.appendChild(s);
+})();
+
 /* 自動收納（2026-12-26）：開頁攤開超過 40 張卡的目錄，按分區收成一行，點開才出卡片。
    不改原有篩選腳本：先讓頁面自己決定哪些卡符合，再把過多的收起。結果 ≤12 張全部顯示；一區先顯示 9 張（手機 4 張）。已用 fold-directory 的頁（.cd.fd）不處理。 */
 (() => {
-  const LIMIT = 40, AUTO = 12, SM = matchMedia('(max-width:600px)').matches, FIRST = SM ? 4 : 6, SHOW = SM ? 4 : 9;
+  const LIMIT = 40, AUTO = 12, SM = matchMedia('(max-width:600px)').matches, FIRST = SM ? 4 : 6;
+  let SHOW = SM ? 4 : 9; // 桌面按欄數取整行：四欄 8 張、三欄 9 張
   const X = 'html:root body:is(body,#otc-compact-layout) ';
   // 另一類頁：卡片分散在多個分區格子，合計超過 40 張時，每格先顯示 6 張（分區超過 10 個時 3 張）
   const grids = [...document.querySelectorAll('.country-study-grid,.wt-countries,.summer-hot-course-grid,.programme-grid,.uni-registry-grid,.gu-grid')];
@@ -142,7 +152,12 @@ ${X}.cd .cd-sec.cdf>button::after{content:"";position:absolute;right:14px;top:50
 ${X}.cd .cd-sec.cdf.cdf-on>button::after{transform:rotate(225deg);margin-top:-2px}
 ${X}.cd .cd-sec.cdf>button:focus-visible,${X}.cdf-more:focus-visible{outline:2px solid #526780;outline-offset:1px}
 ${X}.cdf-more{grid-column:1/-1;justify-self:start;width:auto!important;margin:0 0 8px;padding:7px 16px;border:1px solid #c8ced6;border-radius:5px;background:#eef0f3;color:#1b263d;font:inherit;font-size:12.5px!important;font-weight:600;cursor:pointer}
-${X}.cdf-more[hidden]{display:none!important}`;
+${X}:is(.cdf-more,.cdf-bar)[hidden]{display:none!important}
+${X}.cdf-bar{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:12.5px;color:#4b5563}
+${X}.cdf-bar span{font-size:12.5px!important}
+${X}.cdf-all{width:auto!important;margin:0;padding:6px 14px;border:1px solid #74333a;border-radius:5px;background:#fff;color:#74333a;font:inherit;font-size:12.5px!important;font-weight:600;cursor:pointer}
+${X}.cdf-all:hover{background:#74333a;color:#fff}
+${X}.cdf-all:focus-visible{outline:2px solid #526780;outline-offset:1px}`;
   document.head.appendChild(css);
   const mk = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.textContent = h; return e; };
   const label = c => { const h = c.querySelector('h3,h4'); if (!h) return ''; const n = [...h.childNodes].find(x => x.nodeType === 3 && x.textContent.trim()); return (n || h).textContent.trim(); };
@@ -181,26 +196,32 @@ ${X}.cdf-more[hidden]{display:none!important}`;
       g.btn = mk('button'); g.btn.type = 'button'; g.head.appendChild(g.btn);
       g.btn.onclick = e => { e.stopPropagation(); g.open = !g.open; if (!g.open) g.all = false; paint(); };
     });
-    let live = new Map(), total = 0, sig = '';
+    let live = new Map(), total = 0, sig = '', wide = false;
+    // 總數與「全部展開」：讓人一眼看到還有多少張
+    const bar = mk('div', 'cdf-bar'), msg = mk('span'), allBtn = mk('button', 'cdf-all'); allBtn.type = 'button'; bar.append(msg, allBtn);
+    (groups[0].head || groups[0].cards[0]).before(bar);
+    allBtn.onclick = e => { e.stopPropagation(); wide = !wide; groups.forEach((g, i) => { g.open = wide; g.all = wide; }); if (!wide) { sig = ''; read(); } else paint(); };
     function paint() {
-      const few = total <= AUTO;
+      const few = total <= AUTO; let seen = 0;
       groups.forEach(g => {
         const v = live.get(g) || [], on = few || !g.head || g.open, cap = few || g.all ? Infinity : g.head ? SHOW : FIRST;
         g.cards.forEach(c => c.classList.remove('cdf-hide'));
         v.forEach((c, i) => c.classList.toggle('cdf-hide', !on || i >= cap));
         if (g.more) { const rest = on ? Math.max(0, v.length - cap) : 0; g.more.hidden = !rest; g.more.textContent = `再看 ${rest} 項`; }
+        seen += v.filter(c => !c.classList.contains('cdf-hide')).length;
         if (!g.head) return;
         if ('cdfMade' in g.head.dataset) { g.head.hidden = !v.length; const m = g.head.querySelector('em'); if (m) m.textContent = v.length + ' 項'; }
         if (g.peek) g.peek.textContent = [...new Set(v.slice(0, 8).map(label).filter(Boolean))].slice(0, 5).join('、');
         g.head.classList.toggle('cdf-on', on);
         g.btn.setAttribute('aria-expanded', on); g.btn.setAttribute('aria-label', (on ? '收起' : '展開') + g.name);
       });
+      bar.hidden = few; msg.textContent = `共 ${total} 項，現在顯示 ${seen} 項。點分區看更多。`; allBtn.textContent = wide ? '收回重點' : `全部展開 ${total} 項`; allBtn.setAttribute('aria-expanded', wide);
     }
     function read(first) {
       groups.forEach(g => g.cards.forEach(c => c.classList.remove('cdf-hide')));
       live = new Map(); total = 0; let s = '';
-      groups.forEach((g, i) => { const v = g.cards.filter(c => !off(c)); live.set(g, v); total += v.length; if (v.length) s += i + ':' + v.length + ':' + g.cards.indexOf(v[0]) + ','; });
-      if (s !== sig) { sig = s; const a = groups.filter(g => g.head && live.get(g).length); groups.forEach(g => { g.open = g.all = false; }); if (a.length) a[0].open = true; }
+      groups.forEach((g, i) => { const v = g.cards.filter(c => !off(c)); live.set(g, v); total += v.length; if (v[0] && !SM) { const w = v[0].getBoundingClientRect().width; if (w) SHOW = v[0].parentNode.clientWidth / w > 3.6 ? 8 : 9; } if (v.length) s += i + ':' + v.length + ':' + g.cards.indexOf(v[0]) + ','; });
+      if (s !== sig) { sig = s; const a = groups.filter(g => g.head && live.get(g).length); groups.forEach(g => { g.open = g.all = false; }); let n = 0; for (const g of a) { if (n >= (SM ? 6 : AUTO)) break; g.open = true; n += Math.min(SHOW, live.get(g).length); } wide = false; }
       paint();
     }
     return { root, read, reveal(t) {
@@ -221,7 +242,7 @@ ${X}.cdf-more[hidden]{display:none!important}`;
   const go = id => { let t; try { t = document.getElementById(decodeURIComponent(id)); } catch (e) { return; } if (t && every.some(b => b.reveal(t))) t.scrollIntoView({ block: 'start' }); };
   refresh();
   ['click', 'input', 'change'].forEach(k => document.addEventListener(k, e => {
-    if (e.target.closest && e.target.closest('.cdf-more,.cdf>button,.cdx-btn,.cd-more-btn')) return;
+    if (e.target.closest && e.target.closest('.cdf-more,.cdf-all,.cdf>button,.cdx-btn,.cd-more-btn')) return;
     const a = k === 'click' && e.target.closest && e.target.closest('a[href^="#"]');
     setTimeout(() => { refresh(); if (a && a.getAttribute('href').length > 1) go(a.getAttribute('href').slice(1)); }, 0);
     if (k === 'input') setTimeout(refresh, 260);

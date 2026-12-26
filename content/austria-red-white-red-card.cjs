@@ -47,5 +47,5 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
-<script src="/assets/cd-detail.js?v=20261226" defer></script>`}),{verdict:VERDICT}).replace('</head>',R.css+'</head>')};
+<script src="/assets/cd-detail.js?v=20261226c" defer></script>`}),{verdict:VERDICT}).replace('</head>',R.css+'</head>')};
 const VERDICT={keyworker:'ok',graduates:'ok',regular:'ok',selfemployed:'ok',startup:'ok',bluecard:'ok','german-entry':'ok',qualification:'no','employer-file':'ok',insurance:'ok'};

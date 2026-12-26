@@ -58,7 +58,7 @@ tb.forEach(b=>b.onclick=()=>tab(b.dataset.tab));
 fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if('s' in b.dataset)s=b.dataset.s;else if('f' in b.dataset)f=b.dataset.f;else c=b.dataset.c;draw()});
 mx.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;s=b.dataset.s;f='';q.value='';tab(b.dataset.t);r.querySelector('.cd-bar').scrollIntoView({behavior:'smooth',block:'start'})});
 q.oninput=draw;let h=null;try{h=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch(e){}
-const hc=h&&(h.classList.contains('cd-card')?h:h.classList.contains('cd-sec')?cs.find(x=>sec(x)===h.dataset.sec):null);tab(hc?hc.dataset.tab:'uk');if(hc)h.scrollIntoView()})();</script><script src="/assets/cd-detail.js?v=20261226" defer></script>`;
+const hc=h&&(h.classList.contains('cd-card')?h:h.classList.contains('cd-sec')?cs.find(x=>sec(x)===h.dataset.sec):null);tab(hc?hc.dataset.tab:'uk');if(hc)h.scrollIntoView()})();</script><script src="/assets/cd-detail.js?v=20261226c" defer></script>`;
 const dirHtml = renderCardDirectory(a.directory, { render, script: vjs, afterBar: filters }).replace('<div class="cd-bar">', matrix + '<div class="cd-bar">');
 const body = hero + `<main id="directory">${crumb}${st.apHead(dirHtml)}</main>`;
 let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'visiting-fellowships-page', lang: 'zh-Hant', locale: 'zh', path: a.route, description: a.summaryZh, image: a.shareImageZh + '?' + a.socialImageVersion, imageWidth: a.socialImageWidth, imageHeight: a.socialImageHeight, imageAlt: '訪學資助', body });

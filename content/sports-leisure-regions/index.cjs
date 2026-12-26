@@ -1,4 +1,4 @@
-// 運動休閒分區資料：schools.txt（@分頁／#分組／校名|英文|城市|課程|級別|來源碼）＋sports-leisure.json 已核對詳卡 → 各國卡片
+// 運動休閒分區資料：schools.txt（@分頁／#分組／校名|英文|城市|課程|級別|來源碼|逐校學費，可不填）＋sports-leisure.json 已核對詳卡 → 各國卡片
 const fs = require('fs'), path = require('path');
 const base = require('../sports-leisure.json'), meta = require('./meta.cjs'), S = require('./sources.cjs');
 const BASE = '/zh/subject-planning/sports-leisure/';
@@ -27,17 +27,17 @@ function region(m) {
     const id = g(OLDG[c.group]), r = sr(c.en); used.add(c.id); schools.add(c.title); seen.add(key(c.en));
     cards.push({ ...c, tab: id, group: id, rows: r ? [['學科榜', `運動第 ${r}`], ...c.rows] : c.rows });
   }
-  for (const [g0, zh, en, loc, prog0, lv, code] of data[m.slug]) {
+  for (const [g0, zh, en, loc, prog0, lv, code, own] of data[m.slug]) {
     if (seen.has(key(en))) throw Error(`重複：${m.slug} ${en}`); seen.add(key(en)); schools.add(zh);
     const id = g(g0), r = sr(en), q = uni.get(key(en)), src = [...(r ? ['Q'] : []), ...code].map(k => S[k]);
     if (!src.length || src.includes(undefined)) throw Error('沒有收錄依據：' + en);
     // N＝學校或官方課程頁，只在澳紐分頁才連澳洲課程庫
     const links = src.filter(x => x !== S.N || m.slug === 'australia-nz');
     const prog = prog0 || '運動相關學科，學位名稱看當年專業目錄';
-    const rows = [...(r ? [['學科榜', `運動第 ${r}`]] : []), ['學費', pick(m.fee, g0)], ['學制', m.len], ...(lv ? [['級別', lv]] : []), ['授課', m.lang], ['入學', m.req], ['依據', src.map(x => x[2]).join('、')]];
+    const rows = [...(r ? [['學科榜', `運動第 ${r}`]] : []), ['學費', own || pick(m.fee, g0)], ['學制', m.len], ...(lv ? [['級別', lv]] : []), ['授課', m.lang], ['入學', m.req], ['依據', src.map(x => x[2]).join('、')]];
     const free = m.pay === 'free' && !ASK.test(en);
     cards.push({ small: true, tab: id, group: id, id: `${m.slug}-${++i}`, title: zh, en, loc, badge: q ? 'QS 第 ' + q : '', prog, rows, chips: [], desc: '',
-      more: `<h4>${esc(zh)} ${esc(en)}</h4><p>${esc(prog)}</p><ul>${rows.map(([k, v]) => `<li>${k}：${esc(v)}</li>`).join('')}</ul>${prog0 ? '<p>課程名按右列名單整理，學位名稱和專攻以學校當年公告為準。</p>'.replace('右列', '下列') : '<p>學校列在 QS 運動相關學科榜，是否開本科、讀哪個專業，由 OTC 評估時逐項查清。</p>'}<p>學費、學制、入學是當地一般情況，不是這所學校的報價；申請前逐校核對。學校報名費、學費及簽證費另付。</p><p class="cd-source">OTC 整理，日期：2026-12-25。</p>${links.length ? `<ul>${links.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : ''}`,
+      more: `<h4>${esc(zh)} ${esc(en)}</h4><p>${esc(prog)}</p><ul>${rows.map(([k, v]) => `<li>${k}：${esc(v)}</li>`).join('')}</ul>${prog0 ? '<p>課程名按右列名單整理，學位名稱和專攻以學校當年公告為準。</p>'.replace('右列', '下列') : '<p>學校列在 QS 運動相關學科榜，是否開本科、讀哪個專業，由 OTC 評估時逐項查清。</p>'}<p>${own ? '學費是這所學校 2026 年度首年繳費（第三方整理），第二年起沒有入學金；學制、入學是當地一般情況' : '學費、學制、入學是當地一般情況，不是這所學校的報價'}；申請前逐校核對。學校報名費、學費及簽證費另付。</p><p class="cd-source">OTC 整理，日期：2026-12-25。</p>${links.length ? `<ul>${links.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : ''}`,
       secondary: { label: free ? '免費代辦' : '評估報價', href: ask(zh) } });
   }
   return { ...m, name: m.zh + '運動', path: BASE + m.slug + '/', names, cards, n: cards.length, schools: schools.size,

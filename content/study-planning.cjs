@@ -9,5 +9,5 @@ module.exports=()=>pageShell({
   image:SHARE,imageWidth:1200,imageHeight:600,imageAlt:'留學規劃・選校清單｜海外督導 OTC',
   body:`<section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 留學服務</div><h1>留學規劃</h1><h2>選校清單與申請時間線</h2><p class="hero-sub">入學前約一年半開始：先出初版選校清單，有了成績和語言分再調整。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/services/" title="返回上級：留學服務">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel" aria-label="重點數字"></aside></div></div></section>
 ${renderCardDirectory(dir)}
-<script src="/assets/cd-detail.js?v=20261226" defer></script>`
+<script src="/assets/cd-detail.js?v=20261226c" defer></script>`
 }).replace('</head>',graybar+'</head>');
