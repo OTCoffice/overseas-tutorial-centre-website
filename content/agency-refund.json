@@ -1,0 +1,495 @@
+{
+ "route": "/zh/services/agency-refund/",
+ "path": "/zh/services/agency-refund/",
+ "file": "zh/services/agency-refund/index.html",
+ "slug": "agency-refund",
+ "name": "中介退費",
+ "parent": "/zh/services/categories/study/",
+ "parentName": "留學申請",
+ "eyebrow": "留學服務",
+ "h2": "留學中介不退錢：證據、協商、投訴、起訴",
+ "heroSub": "付了錢，服務卻不對。先把證據存好，再算清要退多少，投訴和退款分開走。",
+ "waText": "你好，想問留學中介退費。\n在哪裡簽約、付了多少：\n對方是公司還是個人：\n做到哪一步：\n手上有什麼憑證：",
+ "titleZh": "留學中介退費｜怎麼留證據、要多少、找誰投訴、怎麼起訴｜海外督導 OTC",
+ "summaryZh": "留學中介收了錢服務不對怎麼辦：轉帳憑證和聊天記錄怎麼存，退款怎麼算，不退條款是否有效，12315 和學校怎麼投訴，內地、香港、台灣、英國小額訴訟的上限和費用。",
+ "shareImageZh": "/assets/social/agency-refund-share-20261226.png",
+ "socialImageVersion": "v=20261226-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "中介退費",
+ "checked": "2026-12-26",
+ "directory": {
+  "title": "退費步驟",
+  "subtitle": "沒有註明地區的，按中國內地規定。",
+  "searchPlaceholder": "轉帳、投訴、小額",
+  "tipLabel": "先做這件",
+  "tip": "今天先辦兩樣：申請轉帳電子憑證，把聊天記錄從頭錄屏。證據在手，再開口要錢。",
+  "groupTitle": "全部步驟",
+  "tabs": [
+   {
+    "id": "keep",
+    "label": "留證據"
+   },
+   {
+    "id": "talk",
+    "label": "談退款"
+   },
+   {
+    "id": "report",
+    "label": "走投訴"
+   },
+   {
+    "id": "court",
+    "label": "上法院"
+   },
+   {
+    "id": "next",
+    "label": "續申請"
+   },
+   {
+    "id": "svc",
+    "label": "找協助"
+   }
+  ],
+  "groups": [
+   {
+    "id": "keep",
+    "label": "留證據",
+    "desc": "證據不夠時先做這五件",
+    "heroNote": "今天就能做",
+    "anchor": "sec-keep"
+   },
+   {
+    "id": "talk",
+    "label": "談退款",
+    "desc": "算數、解除、催款、和解",
+    "heroNote": "退款只談錢",
+    "anchor": "sec-talk"
+   },
+   {
+    "id": "report",
+    "label": "走投訴",
+    "desc": "按對方是公司還是老師選",
+    "heroNote": "投訴另外走",
+    "anchor": "sec-report"
+   },
+   {
+    "id": "court",
+    "label": "上法院",
+    "desc": "時限、費用、各地小額法庭",
+    "heroNote": "內地三年內",
+    "anchor": "sec-court"
+   },
+   {
+    "id": "next",
+    "label": "續申請",
+    "desc": "錢慢慢追，申請不要停",
+    "heroNote": "先拿回帳號",
+    "anchor": "sec-next"
+   },
+   {
+    "id": "svc",
+    "label": "找協助",
+    "desc": "評估、整理、轉交律師",
+    "heroNote": "先免費看",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "keep",
+    "tab": "keep",
+    "id": "r-keep-1",
+    "region": "留證據",
+    "title": "轉帳憑證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">付款證據 <i>Payment record</i></span><span class=\"ap-v ok\">先辦</span></p><p class=\"ap-en\">Official transfer receipt</p><div class=\"ap-tags\"><span>微信</span><span>支付寶</span><span>銀行</span></div><div class=\"ap-g\"><b>怎麼留</b><dl><dt>怎麼存</dt><dd class=\"ap-yes\">在微信支付申請「轉賬電子憑證」，銀行打流水</dd><dt>證明什麼</dt><dd>錢付給了誰、哪天、多少</dd><dt>常見錯</dt><dd class=\"ap-no\">只留一張付款截圖</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錢直接轉給個人的，收款人就是要追的對象之一。</p>",
+    "more": "<p>轉賬電子憑證按交易原始數據生成，蓋電子公章，載明雙方實名、時間和金額，證明力比普通截圖強；但它不是唯一有效的證據，完整帳單錄屏和原始記錄也可以用。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.yzwb.net/news/txs/202611/t20261104_409260.html\" target=\"_blank\" rel=\"noopener\">北京金融法院法官談轉帳電子憑證</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://www.yzwb.net/news/txs/202611/t20261104_409260.html"
+    }
+   },
+   {
+    "group": "keep",
+    "tab": "keep",
+    "id": "r-keep-2",
+    "region": "留證據",
+    "title": "聊天記錄",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對話證據 <i>Chat history</i></span><span class=\"ap-v ok\">別刪</span></p><p class=\"ap-en\">Keep the original phone</p><div class=\"ap-tags\"><span>原手機</span><span>完整對話</span><span>錄屏</span></div><div class=\"ap-g\"><b>怎麼留</b><dl><dt>怎麼存</dt><dd class=\"ap-yes\">從頭錄屏，連對方主頁和微信號一起錄</dd><dt>證明什麼</dt><dd>答應過什麼、做到哪一步</dd><dt>常見錯</dt><dd class=\"ap-no\">刪掉對自己不利的幾句，或換手機沒備份</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開庭要看原手機，截圖只算複製件。</p>",
+    "more": "<p>法官建議三步：先固定雙方身份，再固定內容（圖片、語音要連前後文），最後交截屏或錄屏，並帶存有記錄的手機到庭核對。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://news.sina.cn/gn/2026-11-27/detail-inkaewtz3068852.d.html\" target=\"_blank\" rel=\"noopener\">北京互聯網法院、北京金融法院法官談微信取證</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://news.sina.cn/gn/2026-11-27/detail-inkaewtz3068852.d.html"
+    }
+   },
+   {
+    "group": "keep",
+    "tab": "keep",
+    "id": "r-keep-3",
+    "region": "留證據",
+    "title": "收費說明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">約定內容 <i>What was promised</i></span><span class=\"ap-v tbd\">沒合同也行</span></p><p class=\"ap-en\">Contract, poster, price list</p><div class=\"ap-tags\"><span>合同</span><span>報價單</span><span>朋友圈</span></div><div class=\"ap-g\"><b>怎麼留</b><dl><dt>怎麼存</dt><dd class=\"ap-yes\">合同、海報、報價、朋友圈都截圖保存</dd><dt>證明什麼</dt><dd>這筆錢買的是哪些服務</dd><dt>常見錯</dt><dd class=\"ap-no\">以為沒簽合同就沒辦法</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>口頭和微信約定也算合同，只是要靠記錄把內容拼出來。</p>",
+    "more": "<p>民法典第四百六十九條：合同可以用書面、口頭或其他形式訂立；電子郵件等能隨時調取查用的數據電文視為書面形式。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html\" target=\"_blank\" rel=\"noopener\">中華人民共和國民法典全文</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html"
+    }
+   },
+   {
+    "group": "keep",
+    "tab": "keep",
+    "id": "r-keep-4",
+    "region": "留證據",
+    "title": "服務進度",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">履約證據 <i>Work actually done</i></span><span class=\"ap-v ok\">列清單</span></p><p class=\"ap-en\">What has been delivered</p><div class=\"ap-tags\"><span>文書</span><span>選校表</span><span>申請帳號</span></div><div class=\"ap-g\"><b>怎麼留</b><dl><dt>怎麼存</dt><dd class=\"ap-yes\">逐項寫：答應的、做了的、沒做的</dd><dt>證明什麼</dt><dd>該退多少</dd><dt>常見錯</dt><dd class=\"ap-no\">只說「服務不好」，說不出哪裡不好</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>直接向學校招生辦核實有沒有收到申請，這一句回覆最有力。</p>",
+    "more": "<p>該案學生付 7.2 萬元服務費，機構沒有告知語言要求，境外服務也停了，法院判退 2.4 萬元。退多少看哪些服務沒有提供。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.chinanews.com.cn/sh/2026/07-08/10654990.shtml\" target=\"_blank\" rel=\"noopener\">中國新聞網：留學機構未盡告知義務退費案</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://www.chinanews.com.cn/sh/2026/07-08/10654990.shtml"
+    }
+   },
+   {
+    "group": "keep",
+    "tab": "keep",
+    "id": "r-keep-5",
+    "region": "留證據",
+    "title": "補問一句",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">補強證據 <i>Get it in writing</i></span><span class=\"ap-v ok\">今天就能做</span></p><p class=\"ap-en\">Ask, calmly, in text</p><div class=\"ap-tags\"><span>文字</span><span>平和</span><span>不套話</span></div><div class=\"ap-g\"><b>怎麼留</b><dl><dt>怎麼存</dt><dd class=\"ap-yes\">用文字問：錢收到了嗎、包哪些服務、現在到哪一步</dd><dt>證明什麼</dt><dd>對方親口確認收款和內容</dd><dt>常見錯</dt><dd class=\"ap-no\">一上來就罵，對方不再回覆</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問清楚再提退款，證據不夠時這一步最重要。</p>",
+    "more": "<p>微信聊天、語音和轉帳記錄都屬電子數據證據，可以互相印證。單獨一張截圖的證明力弱，配上轉帳憑證和前後文會強得多。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://news.sina.cn/gn/2026-11-27/detail-inkaewtz3068852.d.html\" target=\"_blank\" rel=\"noopener\">北京互聯網法院、北京金融法院法官談微信取證</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://news.sina.cn/gn/2026-11-27/detail-inkaewtz3068852.d.html"
+    }
+   },
+   {
+    "group": "talk",
+    "tab": "talk",
+    "id": "r-talk-1",
+    "region": "談退款",
+    "title": "算清金額",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">退款數目 <i>How much to ask</i></span><span class=\"ap-v tbd\">按進度算</span></p><p class=\"ap-en\">Refund by work done</p><div class=\"ap-tags\"><span>已付</span><span>已做</span><span>未做</span></div><div class=\"ap-g\"><b>怎麼談</b><dl><dt>怎麼做</dt><dd>已付總額，減去真正做完的項目</dd><dt>依據</dt><dd>違約要承擔退款、賠償等責任</dd><dt>注意</dt><dd class=\"ap-no\">只要自己付過的錢，別加碼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>給一個算得出來的數，比「全退」更容易談成。</p>",
+    "more": "<p>民法典第五百七十七條：不履行合同義務或履行不符合約定的，承擔繼續履行、補救或賠償損失等違約責任。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.chinanews.com.cn/sh/2026/07-08/10654990.shtml\" target=\"_blank\" rel=\"noopener\">中國新聞網：留學機構未盡告知義務退費案</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://www.chinanews.com.cn/sh/2026/07-08/10654990.shtml"
+    }
+   },
+   {
+    "group": "talk",
+    "tab": "talk",
+    "id": "r-talk-2",
+    "region": "談退款",
+    "title": "解除合同",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">結束委託 <i>End the agreement</i></span><span class=\"ap-v ok\">可以提</span></p><p class=\"ap-en\">Terminate in writing</p><div class=\"ap-tags\"><span>書面</span><span>寫明日期</span><span>留送達</span></div><div class=\"ap-g\"><b>怎麼談</b><dl><dt>怎麼做</dt><dd>用文字通知對方解除，寫明日期和理由</dd><dt>依據</dt><dd>委託合同可以隨時解除</dd><dt>注意</dt><dd class=\"ap-no\">對方已做的部分可能要扣，沒理由解除可能要賠</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先發解除通知，再談退多少，兩件事分開寫。</p>",
+    "more": "<p>民法典第九百三十三條：委託人或受託人可以隨時解除委託合同；因解除造成對方損失的，除不可歸責於該當事人的事由外，應當賠償。具體合同是否屬委託合同，由法院認定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html\" target=\"_blank\" rel=\"noopener\">中華人民共和國民法典全文</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html"
+    }
+   },
+   {
+    "group": "talk",
+    "tab": "talk",
+    "id": "r-talk-3",
+    "region": "談退款",
+    "title": "不退條款",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">格式條款 <i>No-refund clause</i></span><span class=\"ap-v ok\">未必有效</span></p><p class=\"ap-en\">Unfair standard terms</p><div class=\"ap-tags\"><span>概不退還</span><span>定金不退</span><span>只退一半</span></div><div class=\"ap-g\"><b>怎麼談</b><dl><dt>怎麼做</dt><dd>把那一條圈出來，問對方簽約時有沒有說明</dd><dt>依據</dt><dd>不合理免責、排除對方主要權利的格式條款無效</dd><dt>注意</dt><dd class=\"ap-no\">協商過、寫清楚的階段扣費，多數仍有效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>看到「概不退還」不用先認輸。</p>",
+    "more": "<p>成都新都法院在一宗培訓退費案中認定「一經教學、概不退還」條款無效，依據是民法典第四百九十七條，判退 7,500 元。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://m.gmw.cn/2026-03/08/content_1304368670.htm\" target=\"_blank\" rel=\"noopener\">成都新都法院案例：概不退還條款無效</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://m.gmw.cn/2026-03/08/content_1304368670.htm"
+    }
+   },
+   {
+    "group": "talk",
+    "tab": "talk",
+    "id": "r-talk-4",
+    "region": "談退款",
+    "title": "書面催款",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">正式要求 <i>Demand letter</i></span><span class=\"ap-v ok\">給期限</span></p><p class=\"ap-en\">Seven to fourteen days</p><div class=\"ap-tags\"><span>金額</span><span>帳號</span><span>期限</span></div><div class=\"ap-g\"><b>怎麼談</b><dl><dt>怎麼做</dt><dd>寫事實、金額、收款帳號，給 7 至 14 天</dd><dt>依據</dt><dd>催告記錄可證明你要求過、對方沒退</dd><dt>注意</dt><dd class=\"ap-no\">語氣平，不寫威脅的話</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三段就夠：發生什麼、要退多少、哪天之前。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>期限長短沒有硬性規定，7 至 14 天是一般做法。我們可以代擬，發出前由你核對事實。</p>"
+   },
+   {
+    "group": "talk",
+    "tab": "talk",
+    "id": "r-talk-5",
+    "region": "談退款",
+    "title": "別拿舉報",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">談判底線 <i>Do not trade reports for money</i></span><span class=\"ap-v no\">不要說</span></p><p class=\"ap-en\">Extortion risk</p><div class=\"ap-tags\"><span>退款歸退款</span><span>投訴歸投訴</span><span>不加價</span></div><div class=\"ap-g\"><b>怎麼談</b><dl><dt>怎麼做</dt><dd>退款只談錢，投訴另外走正式渠道</dd><dt>依據</dt><dd>以舉報、曝光換取不當利益，可能構成敲詐勒索</dd><dt>注意</dt><dd class=\"ap-no\">不說「不給錢就舉報你」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要回自己付的錢是正當的；用把柄多要錢，理就跑到對方那邊了。</p>",
+    "more": "<p>北京一宗判決說明，正常維權受保護，以投訴舉報要脅、牟取不當利益則可能構成犯罪。界線看請求有沒有依據、金額是否相當、手段是否過當。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://news.bjd.com.cn/2026/07/23/11882365.shtml\" target=\"_blank\" rel=\"noopener\">北京日報：以投訴舉報要脅索賠案</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://news.bjd.com.cn/2026/07/23/11882365.shtml"
+    }
+   },
+   {
+    "group": "talk",
+    "tab": "talk",
+    "id": "r-talk-6",
+    "region": "談退款",
+    "title": "和解協議",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">退款協議 <i>Settlement</i></span><span class=\"ap-v ok\">錢到才簽收</span></p><p class=\"ap-en\">Sign only for what is paid</p><div class=\"ap-tags\"><span>金額</span><span>日期</span><span>不再追究</span></div><div class=\"ap-g\"><b>怎麼談</b><dl><dt>怎麼做</dt><dd>寫明金額、到帳日、逾期怎麼辦</dd><dt>依據</dt><dd>雙方簽字的和解協議有約束力</dd><dt>注意</dt><dd class=\"ap-no\">沒到帳前別刪記錄，別寫「已收到」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>分期退也可以，每一期都寫日期。</p>",
+    "more": "<p>依法成立的合同受法律保護，對當事人具有法律約束力（民法典第四百六十五條）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html\" target=\"_blank\" rel=\"noopener\">中華人民共和國民法典全文</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.stats.gov.cn/gk/tjfg/xgfxfg/202503/t20250312_1958939.html"
+    }
+   },
+   {
+    "group": "report",
+    "tab": "report",
+    "id": "r-report-1",
+    "region": "走投訴",
+    "title": "消費投訴",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">市場監管 <i>12315 platform</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Complaint against a business</p><div class=\"ap-tags\"><span>網站</span><span>電話</span><span>小程序</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合</dt><dd>收款的是公司、工作室</dd><dt>怎麼找</dt><dd>全國 12315 平台或打 12315</dd><dt>結果</dt><dd>多數先調解，調解不成再起訴</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>填公司全名和統一社會信用代碼，查不到公司就先查這一步。</p>",
+    "more": "<p>12315 平台由國家市場監督管理總局主辦，受理消費投訴與舉報。投訴需要明確的被投訴經營者和事實。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.12315.cn/\" target=\"_blank\" rel=\"noopener\">全國 12315 平台</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.12315.cn/"
+    }
+   },
+   {
+    "group": "report",
+    "tab": "report",
+    "id": "r-report-2",
+    "region": "走投訴",
+    "title": "老師收費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">師德投訴 <i>Teacher took a fee</i></span><span class=\"ap-v tbd\">畢業前想好</span></p><p class=\"ap-en\">School discipline channel</p><div class=\"ap-tags\"><span>在校老師</span><span>介紹學生</span><span>收過錢</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合</dt><dd>老師利用身份介紹或收費</dd><dt>怎麼找</dt><dd>學校紀檢、教師工作部門，再到教育主管部門</dd><dt>結果</dt><dd>查實後由學校按規定處理，不直接幫你追錢</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>擔心畢業受影響，先把證據存好、把論文和成績記錄備份，再決定什麼時候交。</p>",
+    "more": "<p>教育部《新時代高校教師職業行為十項準則》第九項「堅守廉潔自律」規定教師不得索要、收受學生及家長財物。是否違規由學校調查認定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.wzeye.cn/ysguploads/jiaoxue/20211229/202112292049397483.pdf\" target=\"_blank\" rel=\"noopener\">教育部：新時代高校教師職業行為十項準則</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.wzeye.cn/ysguploads/jiaoxue/20211229/202112292049397483.pdf"
+    }
+   },
+   {
+    "group": "report",
+    "tab": "report",
+    "id": "r-report-3",
+    "region": "走投訴",
+    "title": "保護自己",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">在校顧慮 <i>Before graduation</i></span><span class=\"ap-v ok\">先備份</span></p><p class=\"ap-en\">Protect your record</p><div class=\"ap-tags\"><span>成績單</span><span>論文往來</span><span>家人知情</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合</dt><dd>老師還管著你的成績、論文或推薦</dd><dt>怎麼找</dt><dd>先告訴家人和一位信得過的輔導員或律師</dd><dt>結果</dt><dd>有人知道這件事，後續被為難也有記錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要單獨見面談錢，改用文字。</p>",
+    "more": "<p>教育部對高校教師師德失範行為有專門處理意見，學校負責受理、調查和處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.gov.cn/gongbao/content/2019/content_5366486.htm\" target=\"_blank\" rel=\"noopener\">教育部：高校教師師德失範行為處理指導意見</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.cn/gongbao/content/2019/content_5366486.htm"
+    }
+   },
+   {
+    "group": "report",
+    "tab": "report",
+    "id": "r-report-4",
+    "region": "走投訴",
+    "title": "市民熱線",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">政府熱線 <i>12345 hotline</i></span><span class=\"ap-v ok\">會轉辦</span></p><p class=\"ap-en\">Local government hotline</p><div class=\"ap-tags\"><span>電話</span><span>有工單號</span><span>可追問</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合</dt><dd>不知道該找哪個部門</dd><dt>怎麼找</dt><dd>撥當地 12345，說清對方名稱和金額</dd><dt>結果</dt><dd>轉給主管部門，記下工單號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一次只說一件事：付了多少、沒做什麼、要退多少。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>12345 是各地政務服務便民熱線，受理後轉相關部門辦理，辦理時限各地不同。</p>"
+   },
+   {
+    "group": "report",
+    "tab": "report",
+    "id": "r-report-5",
+    "region": "走投訴",
+    "title": "報警情形",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">刑事線索 <i>When to call police</i></span><span class=\"ap-v tbd\">看情況</span></p><p class=\"ap-en\">Fake offers, vanished payee</p><div class=\"ap-tags\"><span>假錄取信</span><span>失聯</span><span>冒名</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合</dt><dd>假錄取信、假公章、收錢後失聯</dd><dt>怎麼找</dt><dd>當地派出所，帶轉帳憑證和聊天記錄</dd><dt>結果</dt><dd>立案由警方決定；普通服務糾紛一般走民事</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>服務差不等於詐騙，但偽造錄取信要馬上報。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>先向學校招生辦核實錄取信真偽，把學校的書面回覆一併交給警方。</p>"
+   },
+   {
+    "group": "court",
+    "tab": "court",
+    "id": "r-court-1",
+    "region": "上法院",
+    "title": "起訴時限",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">訴訟時效 <i>Time limit</i></span><span class=\"ap-v tbd\">三年</span></p><p class=\"ap-en\">Three years, mainland China</p><div class=\"ap-tags\"><span>內地</span><span>從知道起算</span><span>催款留痕</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>上限</dt><dd class=\"ap-fee\">三年</dd><dt>費用</dt><dd>不涉及</dd><dt>特點</dt><dd>從知道權利受損和對方是誰起算</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可以先畢業再起訴，只要別拖過三年，中間的催款記錄留好。</p>",
+    "more": "<p>民法典第一百八十八條：向法院請求保護民事權利的訴訟時效為三年，自權利人知道或應當知道權利受損及義務人之日起計算。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://m.thepaper.cn/newsDetail_forward_31344938\" target=\"_blank\" rel=\"noopener\">民法典訴訟時效規定彙總</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://m.thepaper.cn/newsDetail_forward_31344938"
+    }
+   },
+   {
+    "group": "court",
+    "tab": "court",
+    "id": "r-court-2",
+    "region": "上法院",
+    "title": "內地起訴",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">普通民事 <i>Mainland court fee</i></span><span class=\"ap-v ok\">費用不高</span></p><p class=\"ap-en\">Filing fee by amount</p><div class=\"ap-tags\"><span>可網上立案</span><span>不必請律師</span><span>敗方承擔</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>上限</dt><dd>沒有上限</dd><dt>費用</dt><dd class=\"ap-fee\">追 3 萬約 550 元，追 5 萬約 1,050 元</dd><dt>特點</dt><dd>簡易程序受理費減半</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>費用由敗訴一方負擔，先由原告墊付。</p>",
+    "more": "<p>財產案件按金額分段累計：不超過 1 萬元每件 50 元；超過 1 萬至 10 萬元的部分按 2.5%。3 萬元＝50＋500＝550 元；5 萬元＝50＋1,000＝1,050 元。適用簡易程序減半。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.gov.cn/gongbao/content/2007/content_512694.htm\" target=\"_blank\" rel=\"noopener\">國務院：訴訟費用交納辦法</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.cn/gongbao/content/2007/content_512694.htm"
+    }
+   },
+   {
+    "group": "court",
+    "tab": "court",
+    "id": "r-court-3",
+    "region": "上法院",
+    "title": "小額訴訟",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">內地小額 <i>Mainland small claims</i></span><span class=\"ap-v ok\">一審就完</span></p><p class=\"ap-en\">One hearing, final</p><div class=\"ap-tags\"><span>單一法官</span><span>審得快</span><span>不能上訴</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>上限</dt><dd class=\"ap-fee\">各省不同，廣東 2025 年初標準 62,458 元</dd><dt>費用</dt><dd>按訴訟費辦法，簡易程序減半</dd><dt>特點</dt><dd>一審終審，一位法官審</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>幾萬元的退費多數落在這個範圍，證據要一次備齊。</p>",
+    "more": "<p>標的額在省上年度就業人員年平均工資百分之五十以下、事實清楚的金錢給付案件適用小額訴訟；超過百分之五十但在兩倍以下的，雙方可以約定適用。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.dsfy.dg.gov.cn/courtweb/uploadfile/files/2025/20250217/2502171638313744922.docx\" target=\"_blank\" rel=\"noopener\">東莞市第三人民法院：小額訴訟告知書</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.dsfy.dg.gov.cn/courtweb/uploadfile/files/2025/20250217/2502171638313744922.docx"
+    }
+   },
+   {
+    "group": "court",
+    "tab": "court",
+    "id": "r-court-4",
+    "region": "上法院",
+    "title": "香港小額",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">小額錢債 <i>HK Small Claims Tribunal</i></span><span class=\"ap-v ok\">不准請律師</span></p><p class=\"ap-en\">Both sides appear in person</p><div class=\"ap-tags\"><span>服務收費</span><span>消費索償</span><span>自己出庭</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>上限</dt><dd class=\"ap-fee\">HK$75,000</dd><dt>費用</dt><dd>按申索額，由 HK$20 起</dd><dt>特點</dt><dd>雙方都不可聘律師出席聆訊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>超過上限不能拆開入稟，只能放棄多出的部分。</p>",
+    "more": "<p>小額錢債審裁處最高索償額為 75,000 元，審理欠債、服務收費、財物損壞及消費者索償等案件。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.clic.org.hk/zh/topics/consumer_complaints/channels_for_consumer_complaints/q2\" target=\"_blank\" rel=\"noopener\">社區法網：消費者提出訴訟</a></li></ul>",
+    "primary": {
+     "label": "來源說明",
+     "href": "https://www.clic.org.hk/zh/topics/consumer_complaints/channels_for_consumer_complaints/q2"
+    }
+   },
+   {
+    "group": "court",
+    "tab": "court",
+    "id": "r-court-5",
+    "region": "上法院",
+    "title": "台灣小額",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">小額程序 <i>Taiwan small claims</i></span><span class=\"ap-v ok\">可夜間開庭</span></p><p class=\"ap-en\">Up to NT$100,000</p><div class=\"ap-tags\"><span>簡易庭</span><span>定型化契約</span><span>可合意</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>上限</dt><dd class=\"ap-fee\">新台幣 10 萬元</dd><dt>費用</dt><dd>近年判決多為新台幣 1,000 至 1,500 元</dd><dt>特點</dt><dd>可聲請夜間或假日開庭</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>50 萬元以下，雙方書面同意也可改走小額。</p>",
+    "more": "<p>請求給付金錢在新台幣 10 萬元以下的事件適用小額程序；裁判費按起訴時的規定計算，以法院核算為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.judicial.gov.tw/tw/cp-1654-4873-0557c-1.html\" target=\"_blank\" rel=\"noopener\">司法院：什麼是小額訴訟</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.judicial.gov.tw/tw/cp-1654-4873-0557c-1.html"
+    }
+   },
+   {
+    "group": "court",
+    "tab": "court",
+    "id": "r-court-6",
+    "region": "上法院",
+    "title": "英國小額",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">小額索賠 <i>UK small claims</i></span><span class=\"ap-v ok\">網上遞交</span></p><p class=\"ap-en\">Up to £10,000</p><div class=\"ap-tags\"><span>英格蘭威爾斯</span><span>網上</span><span>可調解</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>上限</dt><dd class=\"ap-fee\">£10,000（蘇格蘭、北愛爾蘭 £5,000）</dd><dt>費用</dt><dd>£300 以下 £35；£3,000–£5,000 為 £205</dd><dt>特點</dt><dd>付款後一般 6 年內可提</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>對方是英國註冊公司、有英國地址，走這條最快。</p>",
+    "more": "<p>英國政府網頁列明按索賠金額收費，例如 £1,500.01 至 £3,000 收 £115。索賠期限和資格見英國公民諮詢局說明。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.gov.uk/make-court-claim-for-money/fees\" target=\"_blank\" rel=\"noopener\">英國政府：小額索賠法院費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/make-court-claim-for-money/fees"
+    }
+   },
+   {
+    "group": "next",
+    "tab": "next",
+    "id": "r-next-1",
+    "region": "續申請",
+    "title": "拿回帳號",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請帳號 <i>Get your logins back</i></span><span class=\"ap-v ok\">今天就查</span></p><p class=\"ap-en\">Portals and email</p><div class=\"ap-tags\"><span>郵箱</span><span>密碼</span><span>申請編號</span></div><div class=\"ap-g\"><b>怎麼接</b><dl><dt>先查</dt><dd>用誰的郵箱申請、密碼在誰手上</dd><dt>再做</dt><dd>改密碼，向學校更新聯絡郵箱</dd><dt>注意</dt><dd class=\"ap-no\">鬧翻前先拿到，之後就難了</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錢可以慢慢追，申請季過了要再等一年。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>寫信給招生辦，附護照和申請編號，請學校把聯絡郵箱改成你自己的。</p>"
+   },
+   {
+    "group": "next",
+    "tab": "next",
+    "id": "r-next-2",
+    "region": "續申請",
+    "title": "核對材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料真假 <i>Check what was submitted</i></span><span class=\"ap-v tbd\">逐份看</span></p><p class=\"ap-en\">Transcripts, letters, essays</p><div class=\"ap-tags\"><span>成績單</span><span>推薦信</span><span>文書</span></div><div class=\"ap-g\"><b>怎麼接</b><dl><dt>先查</dt><dd>對方替你交了什麼，有沒有改過成績或代簽</dd><dt>再做</dt><dd>有錯馬上向學校更正</dd><dt>注意</dt><dd class=\"ap-no\">假材料算在申請人頭上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>向對方要一份已提交材料的完整副本。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>不少學校在申請條款中保留因材料不實撤銷錄取的權利，以各校條款為準。</p>"
+   },
+   {
+    "group": "next",
+    "tab": "next",
+    "id": "r-next-3",
+    "region": "續申請",
+    "title": "重新申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">接著申請 <i>Apply again</i></span><span class=\"ap-v ok\">多數院校免費</span></p><p class=\"ap-en\">Continue with OTC</p><div class=\"ap-tags\"><span>英澳紐愛</span><span>專升本</span><span>平價留學</span></div><div class=\"ap-g\"><b>怎麼接</b><dl><dt>先查</dt><dd>還有哪些學校沒截止</dd><dt>再做</dt><dd>按成績、英語、預算重排名單</dd><dt>注意</dt><dd class=\"ap-no\">同一所學校換代理，要先問學校規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英國多數院校、澳洲、紐西蘭、愛爾蘭和專升本，我們不收代辦費。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/affordable-study/"
+    },
+    "more": "<p>英國 G5、王曼愛華、皇家藝術學院、倫敦藝術大學等除外，按評估報價。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "r-svc-1",
+    "region": "找協助",
+    "title": "免費初看",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">初步評估 <i>Free first look</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Send a short timeline</p><div class=\"ap-tags\"><span>時間線</span><span>金額</span><span>憑證</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>不知道這筆錢追不追得回</dd><dt>我們做</dt><dd>看憑證缺什麼、先走哪一步</dd><dt>你提供</dt><dd>付款日期、金額、對方名稱、做到哪裡</dd><dt>費用</dt><dd class=\"ap-yes\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名字和學校可以先遮住再發。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>只就材料和流程給意見，不構成法律意見。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "r-svc-2",
+    "region": "找協助",
+    "title": "整理材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">證據整理 <i>Evidence pack</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Timeline and letters</p><div class=\"ap-tags\"><span>時間線</span><span>證據目錄</span><span>催款函</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>記錄很多、自己理不清</dd><dt>我們做</dt><dd>排時間線、編證據目錄、擬催款函和投訴信</dd><dt>你提供</dt><dd>聊天錄屏、轉帳憑證、合同</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>信由你本人發出，我們不代你和對方談錢。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>材料只用於本次委託，按資料保密承諾處理。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "r-svc-3",
+    "region": "找協助",
+    "title": "律師接手",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">正式訴訟 <i>Lawyer takes over</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Litigation by licensed lawyers</p><div class=\"ap-tags\"><span>內地</span><span>香港</span><span>英國</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>對方拒退、金額較大</dd><dt>我們做</dt><dd>把整理好的材料交給當地執業律師</dd><dt>你提供</dt><dd>身份證明、授權文件</dd><dt>費用</dt><dd class=\"ap-fee\">律師費由律所另報</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾勝訴和退款金額。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E4%B8%AD%E4%BB%8B%E9%80%80%E8%B2%BB%0A%E5%9C%A8%E5%93%AA%E8%A3%A1%E7%B0%BD%E7%B4%84%E3%80%81%E4%BB%98%E4%BA%86%E5%A4%9A%E5%B0%91%EF%BC%9A%0A%E5%B0%8D%E6%96%B9%E5%81%9A%E5%88%B0%E5%93%AA%E4%B8%80%E6%AD%A5%EF%BC%9A%0A%E6%89%8B%E4%B8%8A%E6%9C%89%E4%BB%80%E9%BA%BC%E6%86%91%E8%AD%89%EF%BC%9A"
+    },
+    "more": "<p>OTC 不擔任法律代理。訴訟由當地執業律師辦理。</p>"
+   }
+  ],
+  "footer": "<p>整理自民法典、訴訟費用交納辦法、教育部、各地法院及英港台公開資料，供了解流程，不構成法律意見。OTC 負責材料整理，訴訟由執業律師辦理。核對：2026-12-26。</p>"
+ }
+}
