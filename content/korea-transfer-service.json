@@ -10,7 +10,7 @@
   "socialImageSource": "share-only",
   "socialTitleZh": "韓國插班",
   "name": "韓國插班",
-  "updated": "2026-12-09",
+  "updated": "2026-12-26",
   "programmes": [
     {
       "id": "kwangwoon",
@@ -577,6 +577,40 @@
       "tag": "觀光名校",
       "note": "首爾校區設觀光文化大學，觀光經營、觀光開發、酒店經營等學系是招牌專業。",
       "id": "sch-15"
+    },
+    {
+      "zh": "西京大學",
+      "en": "Seokyeong University",
+      "loc": "首爾城北區 Seongbuk-gu",
+      "qs": "未入 QS 排名",
+      "fee": "約 ₩454.6 萬／學期（2027，以校方通知為準）",
+      "req": "未列分數線，面試 100%，可加考實操",
+      "lang": "TOPIK 藝體能類 3 級、其他 4 級；插班須先有成績",
+      "url": "https://intl.skuniv.ac.kr/notice-detail?id=60395",
+      "subject": "seoul",
+      "group": "seoul-more",
+      "tour": 0,
+      "beauty": 1,
+      "tag": "美妝",
+      "note": "全球化妝設計、美容治療與化妝品為外國人專班。插大三須專科畢業，或四年制讀滿 2 年。2027 春季報名已於 2026-11-20 截止。",
+      "id": "sch-36"
+    },
+    {
+      "zh": "漢城大學",
+      "en": "Hansung University",
+      "loc": "首爾城北區 Seongbuk-gu",
+      "qs": "未入 QS 排名",
+      "fee": "約 ₩532.3 萬／學期（2025 標準）",
+      "req": "未列分數線，書面審查，免作品集",
+      "lang": "TOPIK 3 級或校內考試；畢業前須達 4 級",
+      "url": "https://www.hansung.ac.kr/bbs/global/1727/8356/download.do",
+      "subject": "seoul",
+      "group": "seoul-more",
+      "tour": 0,
+      "beauty": 1,
+      "tag": "美妝",
+      "note": "美妝設計管理學系。三年制專科讀完大一、修滿三分之一學分可插大二；三年制讀完大二或兩年制畢業可插大三。資料取自 2026 年 3 月入學簡章。",
+      "id": "sch-37"
     },
     {
       "zh": "仁荷大學",
