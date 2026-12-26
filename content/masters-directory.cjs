@@ -25,7 +25,7 @@ function renderMastersDirectory(d) {
       sections.map(g => `<button type="button" data-group="${esc(g.id)}" aria-pressed="false">${esc(g.label)}</button>`).join('') + '</div>');
   }
   const afterBar = `<div id="masters-filter">${controls.join('')}</div>\n`;
-  const script = `<script src="/assets/masters-directory.js?v=${version}" defer></script><script src="/assets/cd-detail.js?v=20261130b" defer></script>`;
+  const script = `<script src="/assets/masters-directory.js?v=${version}" defer></script><script src="/assets/cd-detail.js?v=20261226" defer></script>`;
   function render(c) {
     if (!c.html) return renderCard(c);
     return c.html.replace('<article class="cd-card"', `<article class="cd-card" data-tab="${esc(c.tab)}" data-sec="${esc(c.group)}"`);

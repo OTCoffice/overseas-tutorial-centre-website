@@ -381,7 +381,7 @@ html:root body.diploma-degree-page #directory .dd-controls .em-tabs[hidden]{disp
 }#directory #budget-compare{scroll-margin-top:max(110px,var(--dd-offset,110px))}
 </style>
 <script>(${directoryClient.toString()})();</script>
-<script src="/assets/cd-detail.js?v=20261130b" defer></script>`});
+<script src="/assets/cd-detail.js?v=20261226" defer></script>`});
  const withParent=html.replace('<a class="page-parent-link" href="/zh/services/">',`<a class="page-parent-link" href="${parent}">`)
    .replace('留學申請 · 專業陪跑 · 雙語學習','留學申請 · 專業代辦 · 雙語學習')
    .replace('</head>',`<style id="cd-graybar">

@@ -10,7 +10,7 @@ const D = a.directory;
 // 本科轉入小卡：期程欄改為兩年預算
 const dir = renderCardDirectory(D).replace(/<article\b[^>]*id="bt-u\d+"[\s\S]*?<\/article>/g, x => x.replace('<dt>期程</dt>', '<dt>兩年</dt>'));
 const main = h.indexOf('<main class="cd" id="directory">'); if (main < 0) throw Error('directory not found');
-const s = h.lastIndexOf('<style', main), tail = '<script src="/assets/cd-detail.js?v=20261130b" defer></script>', e = h.indexOf(tail, main) + tail.length;
+const s = h.lastIndexOf('<style', main), tail = '<script src="/assets/cd-detail.js?v=20261226" defer></script>', e = h.indexOf(tail, main) + tail.length;
 if (s < 0 || e < tail.length) throw Error('directory bounds not found');
 h = h.slice(0, s) + dir.trim() + h.slice(e);
 const n = {}; D.cards.forEach(c => n[c.group] = (n[c.group] || 0) + 1);

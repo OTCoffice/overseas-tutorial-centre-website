@@ -117,6 +117,6 @@ function reveal(){
 addEventListener('hashchange',reveal);
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{if(a.hash===location.hash)reveal()}));
 reveal();})();</script>
-<script src="/assets/cd-detail.js?v=20261130b" defer></script>`});
+<script src="/assets/cd-detail.js?v=20261226" defer></script>`});
 
 module.exports=()=>{const file=require('path').join(__dirname,'..',a.path,'index.html');require('fs').writeFileSync(file,render().replace(/[ \t]+$/gm,''));return [{type:'Page',title:a.titleZh,url:a.path,desc:a.summaryZh}];};
