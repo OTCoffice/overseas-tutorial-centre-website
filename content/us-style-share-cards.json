@@ -4311,5 +4311,6 @@
  {"route":"/zh/work-travel-alliance/thailand/","slug":"zh-work-travel-alliance-thailand","head":"泰國延伸旅居","en":"Extended Stays in Thailand","items":["項目與資格","申請材料","辦理流程"]},
  {"route":"/zh/work-travel-alliance/turkiye/","slug":"zh-work-travel-alliance-turkiye","head":"土耳其延伸旅居","en":"Extended Stays in Türkiye","items":["項目與資格","申請材料","辦理流程"]},
  {"route":"/zh/work-travel-alliance/uae/","slug":"zh-work-travel-alliance-uae","head":"阿聯酋延伸旅居","en":"Extended Stays in the UAE","items":["項目與資格","申請材料","辦理流程"]},
- {"route":"/zh/work-travel-alliance/usa/","slug":"zh-work-travel-alliance-usa","head":"美國打工度假","en":"Work & Travel in the USA","items":["項目與資格","申請材料","辦理流程"]}
+ {"route":"/zh/work-travel-alliance/usa/","slug":"zh-work-travel-alliance-usa","head":"美國打工度假","en":"Work & Travel in the USA","items":["項目與資格","申請材料","辦理流程"]},
+  {"route": "/apps/campus-written-test/", "slug": "campus-question-bank", "head": "校招題庫", "en": "Campus Test Question Bank", "items": ["模擬題 100 題", "限時模考", "每題有講解"]}
 ]
