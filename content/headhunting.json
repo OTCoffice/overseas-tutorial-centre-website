@@ -22,7 +22,7 @@
  "socialTitleZh": "獵頭服務",
  "directory": {
   "title": "獵頭目錄",
-  "subtitle": "求職登記、企業招聘、十八個學科行情，另列各學科都用得上的留港簽證。",
+  "subtitle": "求職登記、企業招聘、海外職缺、十八個學科行情，另列各學科都用得上的留港簽證。",
   "searchPlaceholder": "學科、職位、薪資",
   "tipLabel": "先說結論",
   "tip": "在香港讀完全日制碩士，應屆不用先有工作就能申請留港，一般給兩年；難的是兩年內找到夠格的工作。",
@@ -35,6 +35,10 @@
    {
     "id": "hire",
     "label": "企業招聘"
+   },
+   {
+    "id": "ovs",
+    "label": "海外職缺"
    },
    {
     "id": "dis",
@@ -59,6 +63,13 @@
     "desc": "職位、薪資、簽證說清楚",
     "heroNote": "",
     "anchor": "sec-hire"
+   },
+   {
+    "id": "usn",
+    "label": "美國護理",
+    "desc": "公開職缺，已有美國工作身份的人先投",
+    "heroNote": "",
+    "anchor": "sec-usn"
    },
    {
     "id": "dis",
@@ -293,6 +304,34 @@
     "secondary": {
      "label": "評估報價",
      "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "usn",
+    "tab": "ovs",
+    "id": "o-atx",
+    "region": "",
+    "title": "奧斯汀護理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">Encompass Health 復健醫院 <i>Austin, Texas</i></span><span class=\"ap-v ok\">招聘中</span></p><p class=\"ap-en\">Registered Nurse, PRN</p><div class=\"ap-tags\"><span>按需排班</span><span>日夜班都有</span><span>德州奧斯汀</span></div><div class=\"ap-g\"><b>待遇</b><dl><dt>時薪</dt><dd class=\"ap-fee\">US$38–49</dd><dt>班別</dt><dd class=\"ap-yes\">按需排班，各班別都招</dd><dt>地點</dt><dd class=\"ap-yes\">330 West Ben White Road</dd></dl></div><div class=\"ap-g\"><b>要求</b><dl><dt>執照</dt><dd class=\"ap-yes\">可在德州執業的註冊護理師執照</dd><dt>急救證</dt><dd class=\"ap-yes\">心肺復甦證書</dd><dt>經驗</dt><dd class=\"ap-tbd\">一年復健醫院經驗優先，非必須</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>時間自己排，適合已有美國工作身份的護理師兼職。</p>",
+    "more": "<h4>說明</h4><p>醫院官網公開職缺，職位編號 2413419。高級心臟救命證書、復健護理專科證書優先。福利是否適用按需排班人員，面試時確認。職缺由僱主決定錄用；OTC 不是該院獨家招聘代理，求職者找工作不收費。</p><h4>English</h4><p>Registered Nurse, PRN, all shifts. Encompass Health Rehabilitation Hospital of Austin, 330 West Ben White Road. US$38–49 per hour. RN licence valid in Texas and CPR required. ACLS, CRRN and one year of rehab hospital experience preferred. Job ID 2413419.</p><ul><li><a href=\"https://careers.encompasshealth.com/job/registered-nurse/austin-tx/2413419/\" target=\"_blank\" rel=\"noopener\">Apply on the employer’s site</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。隨時可能招滿，以醫院官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://careers.encompasshealth.com/job/registered-nurse/austin-tx/2413419/"
+    }
+   },
+   {
+    "group": "usn",
+    "tab": "ovs",
+    "id": "o-who",
+    "region": "",
+    "title": "誰能投",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國護理 <i>Who can apply</i></span><span class=\"ap-v tbd\">先看身份</span></p><p class=\"ap-en\">Licence and work rights</p><div class=\"ap-tags\"><span>執照</span><span>工作身份</span><span>急救證</span></div><div class=\"ap-g\"><b>能不能投</b><dl><dt>德州執照</dt><dd class=\"ap-yes\">可以投</dd><dt>跨州執照</dt><dd class=\"ap-yes\">聯盟州的多州執照可用</dd><dt>只有外州單州執照</dt><dd class=\"ap-tbd\">先轉德州</dd><dt>還沒考美國執照</dt><dd class=\"ap-no\">暫時不行</dd></dl></div><div class=\"ap-g\"><b>簽證</b><dl><dt>工作簽證</dt><dd class=\"ap-no\">職缺頁沒有提供說明</dd><dt>海外護理師</dt><dd class=\"ap-tbd\">先考執照，再找肯擔保的醫院</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人在海外、還沒考美國執照的，先看美國護理頁，不要急著投。</p>",
+    "more": "<h4>說明</h4><p>德州是護理師執照聯盟成員州，持其他成員州多州執照的護理師可在德州執業；搬到德州定居的，要在 60 天內申請德州執照。海外護理師的考照步驟見 <a href=\"/zh/nursing/usa/\">美國護理</a>。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以德州護理委員會最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.bon.texas.gov/"
     }
    },
    {
@@ -702,6 +741,7 @@
   "dcr": 6,
   "dsv": 4,
   "visa": 4,
-  "vis2": 3
+  "vis2": 3,
+  "usn": 6
  }
 }
