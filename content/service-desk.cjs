@@ -252,7 +252,7 @@ const groups=[
       ["房產管理","/zh/cross-border-property-management/","收樓、租務、維修、當地供應商與業主報告。"]
     ]],
     ["travel","旅行親子",[
-      ["旅遊規劃","/zh/services/travel-planning/","親子、K-Pop、藝文、美食、自然等十二類旅行；每日行程與交通住宿規劃。"],
+      ["旅遊規劃","/zh/services/travel-planning/","歐洲看雪、海島、親子、蜜月等 164 項；行程規劃、機票住宿代訂，挑好立即代辦。"],
       ["旅行服務","/zh/services/travel-services/","家長探校、送學、畢業典禮與英國自由行；行程規劃和單項代辦評估報價。"],
       ["首爾親子","/zh/services/seoul-family-kpop-experience/","舞蹈、妝髮與拍攝比較；兒童年齡、家長陪同及預訂協助。"]
     ]]
