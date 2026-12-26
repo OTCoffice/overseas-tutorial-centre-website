@@ -2,7 +2,7 @@
  "slug": "exam-registration",
  "path": "/zh/services/exam-registration/",
  "name": "考務代辦",
- "sub": "雅思・托福・日韓語・赴海外考試・代報名 £10",
+ "sub": "該考哪種・雅思・托福・日韓語・赴海外考試・代報名 £10",
  "summary": "代辦考試報名：雅思去日本、泰國、台灣、澳門、馬來西亞考，托福、培生、日語、韓語、法語、美國學測。先核對學校收不收外地成績，代辦費每人每場 £10，官方考費另付。",
  "audience": "本地考場滿額、想順便出國考試，或不熟悉報名系統的考生和家長。",
  "items": [
@@ -38,7 +38,7 @@
  "feeScope": "代辦費每人每場 £10，先核對資料後付款。機票、酒店、簽證、備考課另行報價。",
  "thirdPartyCosts": "官方考費、加急費、改期費由考生直接付給主辦方。",
  "outcomes": "座位、改期和成績由主辦方決定。OTC 只協助報名，不代考、不提供試題、不承諾分數。",
- "intro": "很多人問，去日本或附近國家考雅思是不是比較容易。各國題型和評分標準一樣，差別在位子、日期和考費。<strong>動身前先查學校收不收：</strong>墨爾本大學只收在國籍地、就讀地、居住地或工作地考的成績。不住日本的人可以考電腦版，要帶護照正本。我們幫你核對用途、選考場、辦報名，每人每場 £10，官方考費另付。各地費用核對日期 2026-12-26，下單時以主辦方頁面為準。",
+ "intro": "很多人問，去日本或附近國家考雅思是不是比較容易。各國題型和評分標準一樣，差別在位子、日期和考費。<strong>動身前先查學校收不收：</strong>墨爾本大學只收在國籍地、就讀地、居住地或工作地考的成績。不住日本的人可以考電腦版，要帶護照正本。英國、澳洲、加拿大認的考試版本也不同，先看「對號入座」再報。我們幫你核對用途、選考場、辦報名，每人每場 £10，官方考費另付。各地費用核對日期 2026-12-26，下單時以主辦方頁面為準。",
  "cards": [
   [
    "先看清楚",
@@ -129,6 +129,66 @@
    "代報界線",
    "全球",
    "<p class=\"ap-top\"><span class=\"ap-uni\">能代報的 <i>What we can and cannot do</i></span><span class=\"ap-v ok\">代報名</span></p><p class=\"ap-en\">Registration only</p><div class=\"ap-tags\"><span>不代考</span><span>不賣題</span><span>不包分數</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>協助</dt><dd class=\"ap-yes\">選場、填表、核資料、跟進確認信</dd></dl></div><div class=\"ap-g\"><b>不可以</b><dl><dt>代考</dt><dd class=\"ap-no\">不做，查到成績作廢</dd><dt>保分</dt><dd class=\"ap-no\">不承諾分數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帳號、電郵都用考生本人的，成績直接回到你手上。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "對號入座",
+   "英國留學",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大學、預科不同 <i>UK Student visa</i></span><span class=\"ap-v tbd\">先看課程級別</span></p><p class=\"ap-en\">Which test for the UK</p><div class=\"ap-tags\"><span>學位課看學校</span><span>預科看簽證</span><span>先看錄取信</span></div><div class=\"ap-g\"><b>讀學位</b><dl><dt>本科、碩士</dt><dd class=\"ap-yes\">大學可自行評核，多數收一般學術類雅思</dd></dl></div><div class=\"ap-g\"><b>讀預科、語言班</b><dl><dt>學位以下</dt><dd class=\"ap-score\">一般要雅思英國簽證版等安全英語考試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錄取信寫明要英國簽證版，就不能拿一般版頂替。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/prove-your-english-language-abilities-with-a-secure-english-language-test-selt"
+    },
+    "more": "<p>英國學生簽證：學位或以上課程，大學可自行評核英語，水平須相當於 B2；學位以下課程須 B1，一般要用安全英語考試證明。已有英國學歷等情況可豁免。</p><p class=\"cd-src\">來源：英國政府網站、第三方整理；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "對號入座",
+   "澳洲留學",
+   "澳洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學校和簽證兩關 <i>Student visa subclass 500</i></span><span class=\"ap-v no\">在家考不認</span></p><p class=\"ap-en\">Which test for Australia</p><div class=\"ap-tags\"><span>認九種考試</span><span>必須去考場</span><span>多鄰國不認</span></div><div class=\"ap-g\"><b>簽證最低分</b><dl><dt>雅思</dt><dd class=\"ap-score\">總分 6</dd><dt>培生學術</dt><dd class=\"ap-score\">47</dd><dt>托福</dt><dd class=\"ap-score\">67</dd></dl></div><div class=\"ap-g\"><b>常見錯</b><dl><dt>多鄰國</dt><dd class=\"ap-no\">個別大學收，簽證不收</dd><dt>托福</dt><dd class=\"ap-tbd\">報名要選「澳洲用途」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校收不等於簽證收，要考就考兩邊都認的。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+    },
+    "more": "<p>澳洲內政部對 2025 年 8 月 7 日起考的成績認可九種考試，須在考場應考，全程線上或在家考的不接受。2026 年 1 月 21 日起，托福報名時須選擇澳洲用途。</p><p>銜接至少 10 週或 20 週語言課的，分數要求較低。</p><p class=\"cd-src\">來源：澳洲內政部規定，經第三方整理；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "對號入座",
+   "加拿大選",
+   "加拿大",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">讀書和移民分開 <i>Study vs Express Entry</i></span><span class=\"ap-v no\">移民要通用類</span></p><p class=\"ap-en\">Academic or General Training</p><div class=\"ap-tags\"><span>留學學術類</span><span>移民通用類</span><span>別混用</span></div><div class=\"ap-g\"><b>快速通道移民</b><dl><dt>收</dt><dd class=\"ap-yes\">雅思通用類、思培通用、培生核心</dd><dt>不收</dt><dd class=\"ap-no\">雅思學術類、培生學術、單科重考</dd></dl></div><div class=\"ap-g\"><b>留學</b><dl><dt>讀大學</dt><dd class=\"ap-score\">一般交學術類，按學校規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先留學後移民的，多半要考兩次不同的試。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html"
+    },
+    "more": "<p>加拿大移民部快速通道認可的英語考試只有三種：思培通用、雅思通用類、培生核心；法語為 TEF Canada 和 TCF Canada。成績兩年內有效。</p><p class=\"cd-src\">來源：加拿大移民部規定，經第三方整理；核對日期 2026-12-26。費用、場次以主辦方報名頁為準。</p>"
+   }
+  ],
+  [
+   "對號入座",
+   "美國留學",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">逐校看 <i>US admissions</i></span><span class=\"ap-v ok\">學校說了算</span></p><p class=\"ap-en\">Which test for the US</p><div class=\"ap-tags\"><span>托福雅思通用</span><span>多鄰國不少收</span><span>逐校逐系查</span></div><div class=\"ap-g\"><b>語言</b><dl><dt>常見</dt><dd class=\"ap-yes\">托福、雅思、多鄰國、培生</dd><dt>留意</dt><dd class=\"ap-tbd\">研究所和獎助學金崗位常有另外規定</dd></dl></div><div class=\"ap-g\"><b>學測</b><dl><dt>本科</dt><dd class=\"ap-tbd\">有的學校要，有的選交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多鄰國便宜，但先看你要報的那個系收不收。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "對號入座",
+   "德日韓選",
+   "歐亞",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">按授課語言 <i>Germany, Japan, Korea</i></span><span class=\"ap-v tbd\">課程語言先定</span></p><p class=\"ap-en\">Which test for DE, JP, KR</p><div class=\"ap-tags\"><span>英語課考英語</span><span>當地語課另考</span><span>級別看學校</span></div><div class=\"ap-g\"><b>當地語授課</b><dl><dt>德國</dt><dd class=\"ap-score\">德福四項 4、或 DSH-2、歌德 C1 至 C2</dd><dt>日本</dt><dd class=\"ap-score\">日語能試 N2 至 N1，不少本科另要留學生考試</dd><dt>韓國</dt><dd class=\"ap-score\">韓語能力考試 3 至 4 級起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一間大學，英語課和當地語課要的考試完全不同。</p>",
    {
     "chips": []
    }
