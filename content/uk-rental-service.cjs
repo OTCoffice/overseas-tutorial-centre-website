@@ -6,12 +6,12 @@ module.exports = () => {
   html = html.replace(/(<aside class="service-hero-panel">)([\s\S]*?)(<\/aside>)/, (m, o, inner, c) => o + inner.replace(/<a href="(#[^"]+)"><strong>([^<]+)<\/strong><span>[^<]*<\/span><\/a>/g, '<a href="$1" aria-label="$2"></a>') + c);
   html = html.replace('</head>', '<style id="hero-panel-plain">.service-hero-panel a::before,.service-hero-panel a::after{content:none!important;display:none!important}</style></head>');
       html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['找房租住',  '退租押金',  '押金退款',  '人在海外',  '收費服務',  '官方資源'].map(t => ({ id: t, label: t }));
+  const tabs = ['找房租住',  '水電帳單',  '退租押金',  '押金退款',  '人在海外',  '收費服務',  '官方資源'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '英國租房', subtitle: '找房、退租、押金退款與材料整理。',
-    searchPlaceholder: '搜尋 押金、通知、見證', groupTitle: '英國租房',
+    title: '英國租房', subtitle: '找房、水電帳單、退租、押金退款與材料整理。',
+    searchPlaceholder: '搜尋 押金、帳單、見證', groupTitle: '英國租房',
     tabs, tipLabel: '先說清楚', tip: '通知期說明限英格蘭；其他地區按當地規定。退款結果由押金機構或雙方決定。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');

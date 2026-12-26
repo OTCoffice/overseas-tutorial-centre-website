@@ -2,9 +2,9 @@
   "slug": "uk-rental-support",
   "path": "/zh/services/uk-rental-support/",
   "name": "英國租房",
-  "sub": "英國租房支援｜找房比較・退租通知・押金退款・海外委託",
-  "summary": "英國找房與租房支援：學生公寓與私人租屋比較、英格蘭退租通知新制、押金保護與退款、房東不回覆的法定聲明、人在海外的見證安排；押金材料整理按量書面報價。",
-  "summaryZh": "英國找房比較、退租通知、押金保護與退款、法定聲明材料整理；人在海外也可遠端委託，按材料量書面報價。",
+  "sub": "英國租房支援｜找房比較・水電帳單・退租通知・押金退款",
+  "summary": "英國找房與租房支援：學生公寓與私人租屋比較、水電瓦斯帳單、英格蘭退租通知新制、押金保護與退款、房東不回覆的法定聲明、人在海外的見證安排；押金材料整理按量書面報價。",
+  "summaryZh": "英國找房比較、水電瓦斯帳單、退租通知、押金保護與退款、法定聲明材料整理；人在海外也可遠端委託，按材料量書面報價。",
   "audience": "在英國租房的留學生與家長，特別是已退租、押金未退或人在海外的租客。",
   "items": [
     [
@@ -35,7 +35,7 @@
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
-  "updated": "2026-12-21",
+  "updated": "2026-12-26",
   "feeScope": "需求確認免費。押金材料整理按文件量、語言、交付內容書面報價，不按追回金額抽成。",
   "thirdPartyCosts": "律師、宣誓見證、公證、認證翻譯及郵寄費另計；房租押金由租客自付。",
   "outcomes": "OTC 提供資料整理與溝通協調，不代替律師；不保證解約、退款或爭議結果。",
@@ -78,6 +78,90 @@
           "href": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/latest"
         },
         "more": "<p>上述是私人住宅市場平均租金，不是房間/新租約報價，也不含 Council Tax、水電、通勤及日常費用。比較廣東與英國前，先做一張同口徑的每月收入和開支表。英國城市各有氣候、交通、工作機會與醫療等差異；不要只用倫敦替代整個英國。</p><p>若以工作移居，Skilled Worker 必須有合資格工作、獲批准的僱主及適用薪資與語言資格；不因租房或留學自動取得居留。<a href=\"https://www.gov.uk/skilled-worker-visa\" target=\"_blank\" rel=\"noopener\">GOV.UK 技術工簽</a> · <a href=\"/zh/immigration-alliance/uk/\">OTC 英國移民政策</a>。個人資格需另核，不保證獲簽。</p><p><a href=\"https://www.ons.gov.uk/visualisations/housingpriceslocal/E09000010/\" target=\"_blank\" rel=\"noopener\">倫敦 ONS</a> · <a href=\"https://www.ons.gov.uk/visualisations/housingpriceslocal/E08000021\" target=\"_blank\" rel=\"noopener\">英格蘭東北 ONS</a> · 核對 2026-12-21。</p>"
+      }
+    ],
+    [
+      "水電帳單",
+      "帳單誰付",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">瓦斯電費由誰付 <i>Who pays</i></span><span class=\"ap-v tbd\">先看租約</span></p><p class=\"ap-en\">Tenant or landlord</p><div class=\"ap-tags\"><span>租約條款</span><span>入住日期</span><span>合租分攤</span></div><div class=\"ap-g\"><b>分辨</b><dl><dt>含水電</dt><dd class=ap-yes>已向房東付能源費，不用再付供應商</dd><dt>不含水電</dt><dd class=ap-score>由租客付，從入住日起計</dd><dt>合租</dt><dd class=ap-tbd>有人不付，其他人通常要先墊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>入住前的用量不用付，用租約證明入住日期。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.citizensadvice.org.uk/consumer/energy/energy-supply/problems-with-your-energy-bill/find-out-if-youre-responsible-for-paying-an-energy-bill/"
+        },
+        "more": "<p>帳單涵蓋入住前的日子時，告訴供應商入住日期，提供租約和電表讀數，要求重開帳單。房東負責的能源費，請供應商把帳單寄給房東。適用英格蘭，其他地區以當地說明為準。</p><p class=\"cd-src\">來源：Citizens Advice</p><p class=\"cd-src\">核對日期 2026-12-26。</p>"
+      }
+    ],
+    [
+      "水電帳單",
+      "查供應商",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">查瓦斯和電力公司 <i>Find your supplier</i></span><span class=\"ap-v ok\">可自查</span></p><p class=\"ap-en\">Gas and electricity</p><div class=\"ap-tags\"><span>郵遞區號</span><span>瓦斯電力分查</span><span>免費查詢</span></div><div class=\"ap-g\"><b>怎麼查</b><dl><dt>瓦斯</dt><dd>Find My Supplier 網站輸入地址</dd><dt>電力</dt><dd>先查當地電網公司，再問供應商</dd><dt>入住後</dt><dd class=ap-score>拍下電表讀數，通知供應商</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>瓦斯和電力可能是兩家公司，兩邊都要查。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ofgem.gov.uk/finding-your-energy-supplier-or-network-operator"
+        },
+        "more": "<p>瓦斯供應商可在 Find My Supplier 查詢。電力要先在 Energy Networks Association 網站按郵遞區號找到電網公司，再向它查供應商。搬進新家後會自動適用原供應商的預設合約，直到自己選方案或轉換供應商。</p><p class=\"cd-src\">來源：Ofgem、Citizens Advice</p><p class=\"cd-src\">核對日期 2026-12-26。</p>"
+      }
+    ],
+    [
+      "水電帳單",
+      "漏收帳單",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">長期沒收到帳單 <i>Back billing</i></span><span class=\"ap-v tbd\">十二個月</span></p><p class=\"ap-en\">Ofgem back billing rules</p><div class=\"ap-tags\"><span>補收上限</span><span>主動聯絡</span><span>電表讀數</span></div><div class=\"ap-g\"><b>補收規則</b><dl><dt>通常</dt><dd class=ap-yes>從未開過準確帳單的，超過 12 個月的用量不用付</dd><dt>近 12 個月</dt><dd class=ap-score>仍然要付</dd><dt>例外</dt><dd class=ap-no>不理催款、阻礙抄表，舊帳照收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒收到帳單也要主動聯絡，並保留聯絡記錄。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/what-do-if-you-get-back-bill"
+        },
+        "more": "<p>供應商沒有開過準確帳單，也沒有用結單告知應付金額時，不可追收 12 個月以前的用量。曾寄出帳單或催款而客戶沒有理會，或阻礙供應商準確計費，則不受保護。供應商仍追收受保護的舊帳，可以投訴。</p><p class=\"cd-src\">來源：Ofgem</p><p class=\"cd-src\">核對日期 2026-12-26。</p>"
+      }
+    ],
+    [
+      "水電帳單",
+      "分期補繳",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">一次付不完 <i>Payment plan</i></span><span class=\"ap-v ok\">可以商量</span></p><p class=\"ap-en\">Affordable repayments</p><div class=\"ap-tags\"><span>按能力還</span><span>書面確認</span><span>保留記錄</span></div><div class=\"ap-g\"><b>怎麼談</b><dl><dt>先核對</dt><dd>入住日、讀數、計費日期</dd><dt>再提出</dt><dd class=ap-yes>按可負擔金額申請分期</dd><dt>幫助</dt><dd>可找免費債務諮詢機構</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>供應商須考慮付款能力，越早談越好。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.energyombudsman.org/advice-for-consumers/worried-about-your-energy-bills"
+        },
+        "more": "<p>付不出能源費時盡快聯絡供應商。按 Ofgem 規則，供應商要與客戶商量可負擔的付款安排，也可找免費債務機構協助整理收支和還款計畫。</p><p class=\"cd-src\">來源：Energy Ombudsman</p><p class=\"cd-src\">核對日期 2026-12-26。</p>"
+      }
+    ],
+    [
+      "水電帳單",
+      "信用記錄",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">欠費會不會影響信用 <i>Credit record</i></span><span class=\"ap-v no\">可能受損</span></p><p class=\"ap-en\">Missed payments and defaults</p><div class=\"ap-tags\"><span>逾期記錄</span><span>催收公司</span><span>最長六年</span></div><div class=\"ap-g\"><b>可能後果</b><dl><dt>信用</dt><dd class=ap-no>欠費可能留下逾期或違約記錄</dd><dt>時間</dt><dd class=ap-score>違約及法院判決記錄最長留 6 年</dd><dt>催收</dt><dd class=ap-tbd>聯絡不上時可能轉交催收公司</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>收到帳單後別拖，之後貸款、辦卡都可能受影響。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.britishgas.co.uk/help-and-support/struggling-to-pay/what-happens-if-i-dont-pay"
+        },
+        "more": "<p>英國瓦斯公司（British Gas）說明，欠費可能損害信用評級、轉交催收公司，或改裝預付電表；斷供是最後手段。信用機構 Experian 說明，長期不回應供應商，可能被通報逾期或違約，違約及法院判決記錄最長保留六年。各公司通報做法不同，以供應商說明為準。</p><p class=\"cd-src\">來源：British Gas、Experian</p><p class=\"cd-src\">核對日期 2026-12-26。</p>"
+      }
+    ],
+    [
+      "水電帳單",
+      "帳單投訴",
+      "",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">電話打不通怎麼辦 <i>Complaints</i></span><span class=\"ap-v ok\">八週期限</span></p><p class=\"ap-en\">Energy Ombudsman</p><div class=\"ap-tags\"><span>書面投訴</span><span>八週處理</span><span>免費申訴</span></div><div class=\"ap-g\"><b>步驟</b><dl><dt>先寫信</dt><dd>網上聊天、電郵或信件，寫明日期</dd><dt>等處理</dt><dd class=ap-score>供應商有 8 週時間解決</dd><dt>再升級</dt><dd class=ap-yes>未解決可找能源申訴專員，免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>電話不通就改用書面，截圖存好日期。</p>",
+      {
+        "chips": [],
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ofgem.gov.uk/complaints"
+        },
+        "more": "<p>供應商須在八週內設法解決投訴。逾期未解決、收到無法解決的正式通知，或不滿意答覆，可向能源申訴專員（Energy Ombudsman）提出，專員審查雙方證據後作出決定。</p><p class=\"cd-src\">來源：Ofgem</p><p class=\"cd-src\">核對日期 2026-12-26。</p>"
       }
     ],
     [
