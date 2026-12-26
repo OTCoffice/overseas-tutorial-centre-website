@@ -185,6 +185,7 @@ require('./scripts/render-card-service.cjs')('rehabilitation-study');
 require('./scripts/render-card-service.cjs')('headhunting');
 require('./scripts/render-card-service.cjs')('hong-kong-design-jobs');
 require('./scripts/render-card-service.cjs')('hong-kong-design-masters');
+require('./scripts/render-card-service.cjs')('australia-postdoc');
 require('./scripts/render-card-service.cjs')('australia-482-progress');
 require('./scripts/render-biomedical-engineering.cjs');
 require('./scripts/render-electrical-engineering.cjs');

@@ -1,0 +1,545 @@
+{
+ "slug": "australia-postdoc",
+ "route": "/zh/services/australia-postdoc/",
+ "path": "/zh/services/australia-postdoc/",
+ "file": "zh/services/australia-postdoc/index.html",
+ "checked": "2026-12-26",
+ "count": 31,
+ "name": "澳洲博後",
+ "eyebrow": "OTC · 澳洲移民",
+ "sub": "自帶簽證，不等於要有永居",
+ "intro": "招聘廣告寫「須有工作權」，指合約期內你本來就能工作：畢業工簽、配偶簽證都算。沒有的話，找給 482 或 408 擔保的組。",
+ "parent": "/zh/immigration-alliance/australia/",
+ "parentName": "澳洲移民政策",
+ "ask": "你好，想評估澳洲博後簽證。\n博士在哪讀、哪年畢業：\n研究方向：\n現在人在哪、什麼簽證：\n有沒有合約：",
+ "titleZh": "澳洲博後簽證｜自帶簽證是什麼意思、482／408 擔保、485 與轉永居｜海外督導 OTC",
+ "summaryZh": "澳洲博士後簽證怎麼辦：自帶簽證的意思、485 畢業工簽、482 雇主擔保、408 研究簽證、189／186／858 永居路線、薪資合約、獎助經費，以及理工科關鍵技術審查要等多久。",
+ "shareImageZh": "/assets/social/australia-postdoc-share-20261226.png",
+ "socialImageVersion": "v=20261226",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "澳洲博後",
+ "directory": {
+  "title": "博後簽證",
+  "subtitle": "先看招聘廣告給不給擔保，再選簽證；薪資和永居分數為 2026 年資料。",
+  "searchPlaceholder": "簽證、薪資、審查",
+  "tipLabel": "先說結論",
+  "tip": "在澳洲讀完博士，用 485 就能自帶簽證。國內博士直接過去，找寫明可以擔保的組，走 482 或 408；不用為了一份博後臨時去辦 189。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "own",
+    "label": "自帶簽證"
+   },
+   {
+    "id": "sp",
+    "label": "學校擔保"
+   },
+   {
+    "id": "pr",
+    "label": "永居路線"
+   },
+   {
+    "id": "pay",
+    "label": "薪資合約"
+   },
+   {
+    "id": "fund",
+    "label": "獎助經費"
+   },
+   {
+    "id": "job",
+    "label": "找職位"
+   },
+   {
+    "id": "risk",
+    "label": "審批時間"
+   },
+   {
+    "id": "svc",
+    "label": "服務內容"
+   }
+  ],
+  "groups": [
+   {
+    "id": "own",
+    "label": "自帶簽證",
+    "desc": "本來就能工作的情況",
+    "heroNote": "",
+    "anchor": "sec-own"
+   },
+   {
+    "id": "sp",
+    "label": "學校擔保",
+    "desc": "需要大學出面",
+    "heroNote": "",
+    "anchor": "sec-sp"
+   },
+   {
+    "id": "pr",
+    "label": "永居路線",
+    "desc": "做完博後怎麼留",
+    "heroNote": "",
+    "anchor": "sec-pr"
+   },
+   {
+    "id": "pay",
+    "label": "薪資合約",
+    "desc": "2026 年公開招聘",
+    "heroNote": "",
+    "anchor": "sec-pay"
+   },
+   {
+    "id": "fund",
+    "label": "獎助經費",
+    "desc": "自己帶錢更好談",
+    "heroNote": "",
+    "anchor": "sec-fund"
+   },
+   {
+    "id": "job",
+    "label": "找職位",
+    "desc": "投之前和投的時候",
+    "heroNote": "",
+    "anchor": "sec-job"
+   },
+   {
+    "id": "risk",
+    "label": "審批時間",
+    "desc": "理工科要留足時間",
+    "heroNote": "",
+    "anchor": "sec-risk"
+   },
+   {
+    "id": "svc",
+    "label": "服務內容",
+    "desc": "怎麼找我們",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "own",
+    "tab": "own",
+    "id": "o-read",
+    "region": "",
+    "title": "廣告怎讀",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">招聘廣告 <i>Read the ad first</i></span><span class=\"ap-v ok\">先看這句</span></p><p class=\"ap-en\">What the ad really says</p><div class=\"ap-tags\"><span>三種寫法</span><span>差別很大</span><span>先看再投</span></div><div class=\"ap-g\"><b>常見寫法</b><dl><dt>須有工作權</dt><dd class=\"ap-no\">就是要你自帶簽證</dd><dt>可能擔保</dt><dd class=\"ap-tbd\">寫 may be available，可以談</dd><dt>需要就擔保</dt><dd class=\"ap-yes\">寫 will be provided，放心投</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一所大學，這個組給擔保，下個組可能不給，要逐個看。</p>",
+    "more": "<h4>說明</h4><p>「自帶簽證」指的是：合約期內你本來就能在澳洲全職工作，不用學校出面。不等於一定要有永居。</p><ul><li><a href=\"https://www.unijob.com.au/jobs?category_id=0&keyword=Postdoctoral+Fellow&university_id=0\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unijob.com.au/jobs?category_id=0&keyword=Postdoctoral+Fellow&university_id=0"
+    }
+   },
+   {
+    "group": "own",
+    "tab": "own",
+    "id": "o-485",
+    "region": "",
+    "title": "畢業工簽",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲讀完博士 <i>Subclass 485</i></span><span class=\"ap-v ok\">最常見</span></p><p class=\"ap-en\">Temporary Graduate visa</p><div class=\"ap-tags\"><span>給三年</span><span>不用雇主</span><span>50 歲以下</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷</dt><dd class=\"ap-yes\">在澳洲讀完博士或研究型碩士</dd><dt>年齡</dt><dd class=\"ap-yes\">未滿 50 歲</dd><dt>英語</dt><dd class=\"ap-yes\">雅思 6.5，單項 5.5</dd><dt>時間</dt><dd class=\"ap-tbd\">畢業後六個月內遞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在澳洲讀的博士，自帶簽證多半就是這個。</p>",
+    "more": "<h4>說明</h4><p>研究型學位可給三年，申請費由 2026 年 7 月 1 日起為 5,750 澳元。國內或其他國家讀的博士不能用。香港護照另有較長年期。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+    }
+   },
+   {
+    "group": "own",
+    "tab": "own",
+    "id": "o-part",
+    "region": "",
+    "title": "隨行配偶",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">另一半有簽證 <i>Partner of a visa holder</i></span><span class=\"ap-v ok\">看條件</span></p><p class=\"ap-en\">Work rights through a partner</p><div class=\"ap-tags\"><span>配偶帶</span><span>不用打分</span><span>跟主簽走</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>常見情況</dt><dd class=\"ap-yes\">另一半持 482 或 485，你做隨行</dd><dt>到期</dt><dd class=\"ap-tbd\">跟主申請人同一天到期</dd><dt>要覆蓋</dt><dd class=\"ap-no\">整份合約期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>投之前先看自己簽證上寫的工作條件。</p>",
+    "more": "<h4>說明</h4><p>隨行家屬能不能全職工作、做多久，以簽證批文和線上查詢結果為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "own",
+    "tab": "own",
+    "id": "o-pr",
+    "region": "",
+    "title": "永居公民",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">已有身分 <i>PR or citizen</i></span><span class=\"ap-v ok\">沒限制</span></p><p class=\"ap-en\">Permanent resident or citizen</p><div class=\"ap-tags\"><span>任何職位</span><span>可報基金</span><span>不用審核</span></div><div class=\"ap-g\"><b>好處</b><dl><dt>職位</dt><dd class=\"ap-yes\">寫「須有工作權」的都能投</dd><dt>學校</dt><dd class=\"ap-yes\">不用出擔保費，組裡更願意</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有永居也不用灰心，485 和配偶簽證同樣算。</p>",
+    "more": "<h4>說明</h4><p>很多項目經費只夠付薪水，沒有預算付擔保費，所以寫明不擔保。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "own",
+    "tab": "own",
+    "id": "o-189",
+    "region": "",
+    "title": "臨時辦189",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">還沒遞 <i>Can I get a 189 in time?</i></span><span class=\"ap-v no\">來不及</span></p><p class=\"ap-en\">Subclass 189 is not a quick fix</p><div class=\"ap-tags\"><span>要等邀請</span><span>要先評估</span><span>90 分</span></div><div class=\"ap-g\"><b>為什麼</b><dl><dt>要排隊</dt><dd class=\"ap-no\">先做職業評估，再等邀請</dd><dt>分數</dt><dd class=\"ap-no\">2026 年 10 月大學講師 90 分</dd><dt>時間</dt><dd class=\"ap-no\">趕不上一般博後到職日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>189 是長線的永居路，不是為了某一份博後臨時去辦的。</p>",
+    "more": "<h4>說明</h4><p>大學講師（242111）在 2026 年 10 月 15 日一輪最低 90 分獲邀。分數每輪不同，不代表下一輪。</p><ul><li><a href=\"https://prpoints.com.au/occupations/university-lecturer-242111/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://prpoints.com.au/occupations/university-lecturer-242111/"
+    }
+   },
+   {
+    "group": "own",
+    "tab": "own",
+    "id": "o-whv",
+    "region": "",
+    "title": "打工度假",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">462、417 <i>Working holiday</i></span><span class=\"ap-v no\">不適合</span></p><p class=\"ap-en\">Not for a postdoc contract</p><div class=\"ap-tags\"><span>六個月</span><span>同一雇主</span><span>要批准</span></div><div class=\"ap-g\"><b>限制</b><dl><dt>同一雇主</dt><dd class=\"ap-no\">一般最多六個月</dd><dt>想延長</dt><dd class=\"ap-tbd\">要豁免或書面批准</dd><dt>博後合約</dt><dd class=\"ap-no\">多為一至四年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只能做短期助理，撐不完一份博後合約。</p>",
+    "more": "<h4>說明</h4><p>簽證條件 8547：替同一雇主工作一般不超過六個月，除非符合豁免或獲批准。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/what-we-do/whm-program/specified-work-conditions"
+    }
+   },
+   {
+    "group": "sp",
+    "tab": "sp",
+    "id": "s-482",
+    "region": "",
+    "title": "雇主擔保",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">482 簽證 <i>Skills in Demand</i></span><span class=\"ap-v ok\">正式聘用</span></p><p class=\"ap-en\">Subclass 482</p><div class=\"ap-tags\"><span>最長四年</span><span>學校擔保</span><span>可轉永居</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>職業</dt><dd class=\"ap-yes\">大學講師在清單上</dd><dt>年薪</dt><dd class=\"ap-yes\">不低於 79,423 澳元</dd><dt>經驗</dt><dd class=\"ap-tbd\">一年相關經驗</dd><dt>申請費</dt><dd class=\"ap-fee\">4,015 澳元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>悉尼大學初級博後年薪 117,936 澳元，過薪資門檻綽綽有餘，卡的是學校願不願意。</p>",
+    "more": "<h4>說明</h4><p>薪資門檻適用於 2026 年 7 月 1 日至 2027 年 6 月 30 日遞交的提名，另須達市場薪資。擔保費和培訓徵費由雇主付，不能轉嫁給你。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-482\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skills-in-demand-482"
+    }
+   },
+   {
+    "group": "sp",
+    "tab": "sp",
+    "id": "s-408",
+    "region": "",
+    "title": "研究簽證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">408 簽證 <i>Temporary Activity, research</i></span><span class=\"ap-v ok\">合作訪問</span></p><p class=\"ap-en\">Subclass 408 research stream</p><div class=\"ap-tags\"><span>最長兩年</span><span>要邀請</span><span>家人同行</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>邀請</dt><dd class=\"ap-yes\">澳洲大學或研究機構發出</dd><dt>擔保</dt><dd class=\"ap-tbd\">超過三個月要機構擔保</dd><dt>背景</dt><dd class=\"ap-yes\">有研究成績，或是相關專業應屆</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>適合帶國內經費的聯合培養和訪問，不能直接轉永居。</p>",
+    "more": "<h4>說明</h4><p>最長兩年，按批准的研究活動給期限。做滿想留下，要另外走 482 或技術移民。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/research-activities\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-activity-408/research-activities"
+    }
+   },
+   {
+    "group": "sp",
+    "tab": "sp",
+    "id": "s-186",
+    "region": "",
+    "title": "直接永居",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">186 簽證 <i>Employer Nomination</i></span><span class=\"ap-v tbd\">少數人</span></p><p class=\"ap-en\">Subclass 186 direct entry</p><div class=\"ap-tags\"><span>一步永居</span><span>長合約</span><span>學校決定</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>職業</dt><dd class=\"ap-yes\">在核心技術清單上</dd><dt>合約</dt><dd class=\"ap-no\">有大學要求剩四年以上</dd><dt>年齡</dt><dd class=\"ap-tbd\">一般未滿 45 歲</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一兩年的短合約基本談不到，長聘或多年期才開口。</p>",
+    "more": "<h4>說明</h4><p>以麥考瑞大學的規定為例：遞件時全職合約須剩至少四年，擔保與否由學校決定。各校不同。</p><ul><li><a href=\"https://policies.mq.edu.au/document/view.php?id=404\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://policies.mq.edu.au/document/view.php?id=404"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-trt",
+    "region": "",
+    "title": "擔保轉永居",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">482 轉 186 <i>482 to 186</i></span><span class=\"ap-v ok\">最穩</span></p><p class=\"ap-en\">After two years on a 482</p><div class=\"ap-tags\"><span>做滿兩年</span><span>雇主再提名</span><span>不用打分</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>工作</dt><dd class=\"ap-yes\">三年內替擔保雇主做滿兩年</dd><dt>學校</dt><dd class=\"ap-tbd\">還要願意再提名一次</dd><dt>合約</dt><dd class=\"ap-no\">到時仍在職</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽合約前就問：兩年後學校提不提名永居。</p>",
+    "more": "<h4>說明</h4><p>由 482 走過渡類別轉 186，須在提名前三年內替認可擔保雇主全職做滿兩年。</p><ul><li><a href=\"https://www.visaadvisor.com.au/employer-sponsored-visas/subclass-482\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.visaadvisor.com.au/employer-sponsored-visas/subclass-482"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-189",
+    "region": "",
+    "title": "獨立技術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">189 簽證 <i>Skilled Independent</i></span><span class=\"ap-v tbd\">分數高</span></p><p class=\"ap-en\">Subclass 189</p><div class=\"ap-tags\"><span>不用雇主</span><span>不用州</span><span>打分</span></div><div class=\"ap-g\"><b>現在的分</b><dl><dt>算一算</dt><dd class=\"ap-tbd\">30 歲、博士、英語頂格、單身，共 80 分</dd><dt>獲邀</dt><dd class=\"ap-no\">大學講師 90 分</dd><dt>補分</dt><dd class=\"ap-yes\">理工博士專業加分 10、澳洲學歷 5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內博士想湊夠 90 分，多半要靠英語頂格加澳洲工作經驗。</p>",
+    "more": "<h4>說明</h4><p>80 分＝年齡 30、博士 20、英語 20、單身 10。專業加分只限澳洲的研究型理工學位。適用於 2027 年 7 月 1 日前遞交的申請。</p><ul><li><a href=\"https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/skilled-independent-189/points-table"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-new",
+    "region": "",
+    "title": "新打分制",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 7 月起 <i>New points test</i></span><span class=\"ap-v ok\">博士 50 分</span></p><p class=\"ap-en\">Points test from 1 July 2027</p><div class=\"ap-tags\"><span>已立法</span><span>博士加分</span><span>看遞件日</span></div><div class=\"ap-g\"><b>怎麼變</b><dl><dt>博士</dt><dd class=\"ap-yes\">20 分變 50 分</dd><dt>英語頂格</dt><dd class=\"ap-yes\">20 分變 40 分</dd><dt>25 至 29 歲</dt><dd class=\"ap-yes\">30 分變 40 分</dd><dt>30 至 33 歲</dt><dd class=\"ap-tbd\">32 分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>總分整個變大，不能拿新分去比現在的 90 分；博士的佔比確實重了。</p>",
+    "more": "<h4>說明</h4><p>2026 年 12 月 15 日立法，2027 年 7 月 1 日或以後遞交的申請適用。法規沒有訂統一及格分，由每輪邀請決定。</p><ul><li><a href=\"https://visaenvoy.com/new-skilled-migration-points-test/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visaenvoy.com/new-skilled-migration-points-test/"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-190",
+    "region": "",
+    "title": "州提名",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">190、491 <i>State nomination</i></span><span class=\"ap-v tbd\">看州政策</span></p><p class=\"ap-en\">Subclass 190 and 491</p><div class=\"ap-tags\"><span>州加分</span><span>常要在當地</span><span>名單會變</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>大學講師</dt><dd class=\"ap-yes\">190 和 491 都可報</dd><dt>優先</dt><dd class=\"ap-tbd\">多半先看人在當地、有工作</dd><dt>競爭</dt><dd class=\"ap-no\">190 排隊四千六百多份</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先拿到當地的博後，再談州提名，順序別反。</p>",
+    "more": "<h4>說明</h4><p>2026 年 10 月底大學講師 190 有 4,654 份意向在等。各州開放情況隨時變。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/australia-491-planning/"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-858",
+    "region": "",
+    "title": "國家創新",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">858 簽證 <i>National Innovation visa</i></span><span class=\"ap-v tbd\">成果硬</span></p><p class=\"ap-en\">Subclass 858</p><div class=\"ap-tags\"><span>直接永居</span><span>不用雇主</span><span>要邀請</span></div><div class=\"ap-g\"><b>官方看什麼</b><dl><dt>論文</dt><dd class=\"ap-yes\">頂刊近作</dd><dt>引用</dt><dd class=\"ap-tbd\">早期學者指數約 14</dd><dt>學位</dt><dd class=\"ap-yes\">全球前百大學研究學位</dd><dt>申請費</dt><dd class=\"ap-fee\">6,235 澳元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>論文和引用夠硬的，可以跟找博後同時進行。</p>",
+    "more": "<h4>說明</h4><p>2026 年 7 月至 9 月收到 1,969 份意向，發出 292 份邀請。另需一名在澳洲有全國聲譽的提名人。</p><ul><li><a href=\"https://visacorp.com.au/academy/national-innovation-visa-858/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visacorp.com.au/academy/national-innovation-visa-858/"
+    }
+   },
+   {
+    "group": "pr",
+    "tab": "pr",
+    "id": "p-ass",
+    "region": "",
+    "title": "職業評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打分前要做 <i>Skills assessment</i></span><span class=\"ap-v tbd\">先做</span></p><p class=\"ap-en\">VETASSESS assessment</p><div class=\"ap-tags\"><span>大學講師</span><span>三年有效</span><span>先備材料</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>機構</dt><dd class=\"ap-yes\">VETASSESS</dd><dt>有效期</dt><dd class=\"ap-yes\">三年，寫明更短的從短</dd><dt>要備</dt><dd class=\"ap-tbd\">學位、合約、薪資單、職責信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>博後職責信要寫到教學、研究和指導，別只寫做實驗。</p>",
+    "more": "<h4>說明</h4><p>也可按專業走生命科學、化學、工程等職業，評估機構和分數各不相同。由 2026 年 12 月 16 日起，評估有效期按新規計算。</p><ul><li><a href=\"https://visaenvoy.com/sol/university-lecturer/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://visaenvoy.com/sol/university-lecturer/"
+    }
+   },
+   {
+    "group": "pay",
+    "tab": "pay",
+    "id": "y-a",
+    "region": "",
+    "title": "初級博後",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>Level A</i></span><span class=\"ap-v ok\">年薪 11.8 萬</span></p><p class=\"ap-en\">Postdoctoral Research Associate</p><div class=\"ap-tags\"><span>另加養老金</span><span>定期合約</span><span>全職</span></div><div class=\"ap-g\"><b>2026 年例子</b><dl><dt>年薪</dt><dd class=\"ap-fee\">117,936 澳元起</dd><dt>養老金</dt><dd class=\"ap-yes\">另加 17%</dd><dt>合約</dt><dd class=\"ap-yes\">四年</dd><dt>擔保</dt><dd class=\"ap-no\">這份寫明不給</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>薪水好、合約長的，也可能不給擔保。</p>",
+    "more": "<h4>說明</h4><p>取自 2026 年 10 月截止的公開招聘，已截止，只作薪資參考。</p><ul><li><a href=\"https://www.timeshighereducation.com/unijobs/listing/415928/-postdoctoral-research-associate-level-a-\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.timeshighereducation.com/unijobs/listing/415928/-postdoctoral-research-associate-level-a-"
+    }
+   },
+   {
+    "group": "pay",
+    "tab": "pay",
+    "id": "y-b",
+    "region": "",
+    "title": "進階博後",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>Level B</i></span><span class=\"ap-v ok\">年薪 13 萬</span></p><p class=\"ap-en\">Postdoctoral Research Fellow</p><div class=\"ap-tags\"><span>另加養老金</span><span>有經驗</span><span>全職</span></div><div class=\"ap-g\"><b>2026 年例子</b><dl><dt>年薪</dt><dd class=\"ap-fee\">132,533 澳元起</dd><dt>養老金</dt><dd class=\"ap-yes\">另加 17%</dd><dt>合約</dt><dd class=\"ap-tbd\">兩年</dd><dt>擔保</dt><dd class=\"ap-no\">這份寫明不給</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>博後做過兩三年的，直接投這一級。</p>",
+    "more": "<h4>說明</h4><p>取自 2026 年 9 月截止的公開招聘，已截止，只作薪資參考。</p><ul><li><a href=\"https://bebee.com/au/jobs/postdoctoral-research-fellow-university-of-sydney-newtown-nsw--t7xk-765066761\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://bebee.com/au/jobs/postdoctoral-research-fellow-university-of-sydney-newtown-nsw--t7xk-765066761"
+    }
+   },
+   {
+    "group": "pay",
+    "tab": "pay",
+    "id": "y-c",
+    "region": "",
+    "title": "科研機構",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">聯邦科工組織 <i>CSIRO</i></span><span class=\"ap-v ok\">年薪 10 萬多</span></p><p class=\"ap-en\">CERC Postdoctoral Fellowship</p><div class=\"ap-tags\"><span>約三年</span><span>理工為主</span><span>收國際</span></div><div class=\"ap-g\"><b>公開資料</b><dl><dt>年薪</dt><dd class=\"ap-fee\">102,000 至 111,000 澳元</dd><dt>養老金</dt><dd class=\"ap-yes\">另加 15.4%</dd><dt>簽證</dt><dd class=\"ap-tbd\">第三方資料稱可擔保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不只大學，國家研究機構也招博後。</p>",
+    "more": "<h4>說明</h4><p>薪資和擔保取自第三方整理，以當期招聘頁為準。</p><ul><li><a href=\"https://fisheriesindia.com/2026/09/csiro-early-research-career-postdoctoral-fellowships-in-marine-fisheries-science-australia-2026-2027.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fisheriesindia.com/2026/09/csiro-early-research-career-postdoctoral-fellowships-in-marine-fisheries-science-australia-2026-2027.html"
+    }
+   },
+   {
+    "group": "pay",
+    "tab": "pay",
+    "id": "y-t",
+    "region": "",
+    "title": "合約年期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽約前看 <i>Contract length</i></span><span class=\"ap-v tbd\">影響簽證</span></p><p class=\"ap-en\">Why the end date matters</p><div class=\"ap-tags\"><span>一年</span><span>兩年</span><span>三年以上</span></div><div class=\"ap-g\"><b>對簽證</b><dl><dt>一年</dt><dd class=\"ap-no\">學校多半不想花錢擔保</dd><dt>兩年</dt><dd class=\"ap-tbd\">剛好夠轉永居的工作年資</dd><dt>三年以上</dt><dd class=\"ap-yes\">最值得談擔保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同樣的薪水，挑合約長的。</p>",
+    "more": "<h4>說明</h4><p>這是談條件的經驗判斷，不是移民局規定。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "fund",
+    "tab": "fund",
+    "id": "f-de",
+    "region": "",
+    "title": "早期學者獎",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">研究理事會 <i>ARC DECRA</i></span><span class=\"ap-v tbd\">一年一次</span></p><p class=\"ap-en\">Discovery Early Career Researcher Award</p><div class=\"ap-tags\"><span>三年</span><span>博士五年內</span><span>學校代遞</span></div><div class=\"ap-g\"><b>2027 年這輪</b><dl><dt>薪資資助</dt><dd class=\"ap-fee\">129,734 澳元／年</dd><dt>項目費</dt><dd class=\"ap-fee\">每年最多 5 萬澳元</dd><dt>狀態</dt><dd class=\"ap-no\">已截止，等下一輪</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要先有大學願意接收你，提前半年找合作導師。</p>",
+    "more": "<h4>說明</h4><p>金額含三成附加成本。博士須在 2021 年 3 月 1 日或以後取得，職涯中斷可延長。下一輪日期以官網為準。</p><ul><li><a href=\"https://www.mq.edu.au/research/our-research/funding-and-grants/australian-research-council/discovery-early-career-researcher-award\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mq.edu.au/research/our-research/funding-and-grants/australian-research-council/discovery-early-career-researcher-award"
+    }
+   },
+   {
+    "group": "fund",
+    "tab": "fund",
+    "id": "f-nh",
+    "region": "",
+    "title": "醫學研究",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">醫學理事會 <i>NHMRC Investigator</i></span><span class=\"ap-v tbd\">醫學健康</span></p><p class=\"ap-en\">Emerging Leadership grants</p><div class=\"ap-tags\"><span>五年</span><span>博士十年內</span><span>醫學類</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>對象</dt><dd class=\"ap-yes\">博士畢業十年內</dd><dt>領域</dt><dd class=\"ap-yes\">醫學與健康</dd><dt>遞交</dt><dd class=\"ap-tbd\">由機構遞交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀生醫、公衛的，跟早期學者獎一起準備。</p>",
+    "more": "<h4>說明</h4><p>按 2026 年指引整理，薪資級別和截止日以當期指引為準。</p><ul><li><a href=\"https://research-support.uq.edu.au/files/95028/Investigator%20Grants%202026%20Guidelines%20v1-0.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://research-support.uq.edu.au/files/95028/Investigator%20Grants%202026%20Guidelines%20v1-0.pdf"
+    }
+   },
+   {
+    "group": "fund",
+    "tab": "fund",
+    "id": "f-csc",
+    "region": "",
+    "title": "國內經費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公派或單位 <i>Bring your own funding</i></span><span class=\"ap-v ok\">容易談</span></p><p class=\"ap-en\">Funded visiting researcher</p><div class=\"ap-tags\"><span>408 簽證</span><span>不佔經費</span><span>先要邀請信</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>先</dt><dd class=\"ap-yes\">找導師拿邀請信</dd><dt>再</dt><dd class=\"ap-yes\">用資助證明辦 408</dd><dt>留意</dt><dd class=\"ap-no\">審批時間長，別訂死日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>自帶經費的，對方只需出邀請和擔保，比要一個編制容易。</p>",
+    "more": "<h4>說明</h4><p>公派資助的條件以當年公告為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "fund",
+    "tab": "fund",
+    "id": "f-cat",
+    "region": "",
+    "title": "更多資助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">站內目錄 <i>More fellowships</i></span><span class=\"ap-v ok\">可搜尋</span></p><p class=\"ap-en\">Visiting fellowships directory</p><div class=\"ap-tags\"><span>按國家</span><span>按專業</span><span>持續更新</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>澳洲</dt><dd class=\"ap-yes\">選大洋洲看</dd><dt>其他國家</dt><dd class=\"ap-yes\">英國、美國、歐洲都有</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別只盯澳洲，同一份材料可以投幾個國家。</p>",
+    "more": "<h4>說明</h4><p>訪學和研究資助統一收在這一頁。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/visiting-fellowships/"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-ask",
+    "region": "",
+    "title": "怎麼問",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寫信給導師 <i>Ask about the visa</i></span><span class=\"ap-v ok\">投前先問</span></p><p class=\"ap-en\">One question before applying</p><div class=\"ap-tags\"><span>一句話</span><span>投之前</span><span>問清楚</span></div><div class=\"ap-g\"><b>問這三樣</b><dl><dt>擔保</dt><dd class=\"ap-yes\">我需要簽證，這個職位可以擔保嗎</dd><dt>類別</dt><dd class=\"ap-yes\">是 482 還是 408</dd><dt>到職</dt><dd class=\"ap-no\">可以等審批多久</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>廣告沒寫的才問；已寫明不擔保的，不用浪費時間。</p>",
+    "more": "<h4>說明</h4><p>有些導師願意換一個經費號來解決，問一句不吃虧。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-where",
+    "region": "",
+    "title": "哪裡找",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">招聘網站 <i>Where to look</i></span><span class=\"ap-v ok\">每週看</span></p><p class=\"ap-en\">University job boards</p><div class=\"ap-tags\"><span>大學官網</span><span>學術招聘</span><span>研究機構</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>大學招聘匯總</dt><dd class=\"ap-yes\">搜尋博士後，直接看擔保一欄</dd><dt>大學官網</dt><dd class=\"ap-yes\">訂閱職位提醒</dd><dt>導師主頁</dt><dd class=\"ap-yes\">有新經費會先寫在這</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先把「不擔保」的篩掉，剩下的再認真寫。</p>",
+    "more": "<h4>說明</h4><p>職位隨時截止，以學校招聘頁為準。</p><ul><li><a href=\"https://www.unijob.com.au/jobs?category_id=0&keyword=Postdoctoral+Researcher&university_id=0\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.unijob.com.au/jobs?category_id=0&keyword=Postdoctoral+Researcher&university_id=0"
+    }
+   },
+   {
+    "group": "job",
+    "tab": "job",
+    "id": "j-doc",
+    "region": "",
+    "title": "申請材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">遞交前 <i>What to prepare</i></span><span class=\"ap-v ok\">先備好</span></p><p class=\"ap-en\">Application documents</p><div class=\"ap-tags\"><span>履歷</span><span>遴選標準</span><span>推薦人</span></div><div class=\"ap-g\"><b>要有</b><dl><dt>履歷</dt><dd class=\"ap-yes\">論文、引用、經費、技能</dd><dt>遴選標準</dt><dd class=\"ap-no\">逐條回答，最多人漏</dd><dt>推薦人</dt><dd class=\"ap-yes\">二至三位，先打招呼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>澳洲很看重逐條回答遴選標準，光寄履歷常常第一輪就刷掉。</p>",
+    "more": "<h4>說明</h4><p>各校格式不同，以招聘廣告要求為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "risk",
+    "tab": "risk",
+    "id": "k-tech",
+    "region": "",
+    "title": "技術審查",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">理工科注意 <i>Critical technology</i></span><span class=\"ap-v tbd\">可能加審</span></p><p class=\"ap-en\">Critical technology screening</p><div class=\"ap-tags\"><span>482、408</span><span>485、189</span><span>人工智能等</span></div><div class=\"ap-g\"><b>哪些簽證</b><dl><dt>工作類</dt><dd class=\"ap-no\">482、408、485、494</dd><dt>永居類</dt><dd class=\"ap-no\">186、189、858</dd><dt>要做什麼</dt><dd class=\"ap-tbd\">等移民局問，別漏報研究方向</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人工智能、量子、先進材料這些方向，研究說明要寫清楚用途。</p>",
+    "more": "<h4>說明</h4><p>2024 年 4 月起，移民局對清單內的關鍵技術加做審查，申請時不用另外交表，但可能被要求補資料。</p><ul><li><a href=\"https://www.homeaffairs.gov.au/nat-security/Pages/critical-technology.aspx\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.homeaffairs.gov.au/nat-security/Pages/critical-technology.aspx"
+    }
+   },
+   {
+    "group": "risk",
+    "tab": "risk",
+    "id": "k-wait",
+    "region": "",
+    "title": "要等多久",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中國申請人 <i>How long it takes</i></span><span class=\"ap-v no\">留足時間</span></p><p class=\"ap-en\">Reported waiting times</p><div class=\"ap-tags\"><span>有人半年</span><span>有人一年多</span><span>別先辭職</span></div><div class=\"ap-g\"><b>調查結果</b><dl><dt>已批的</dt><dd class=\"ap-tbd\">等待中位數六個月</dd><dt>超過一年</dt><dd class=\"ap-no\">約六分之一</dd><dt>被拒</dt><dd class=\"ap-yes\">371 人中 1 人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多數人不是被拒，是等得久。沒下簽別辭職、別退租。</p>",
+    "more": "<h4>說明</h4><p>悉尼科技大學研究所 2025 年 10 月訪問 371 名中國申請人，當時 78% 仍在等，多為研究類學生，博後只能參考。</p><ul><li><a href=\"https://www.uts.edu.au/news/2026/03/in-limbo-perspectives-on-australia-china-research-mobility\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uts.edu.au/news/2026/03/in-limbo-perspectives-on-australia-china-research-mobility"
+    }
+   },
+   {
+    "group": "risk",
+    "tab": "risk",
+    "id": "k-date",
+    "region": "",
+    "title": "到職日期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽合約時 <i>Start date clause</i></span><span class=\"ap-v no\">會撤職位</span></p><p class=\"ap-en\">Protect the offer</p><div class=\"ap-tags\"><span>寫彈性</span><span>留證據</span><span>早遞交</span></div><div class=\"ap-g\"><b>要做的</b><dl><dt>合約</dt><dd class=\"ap-yes\">寫明到職日可按簽證順延</dd><dt>遞交</dt><dd class=\"ap-yes\">拿到合約馬上遞</dd><dt>追蹤</dt><dd class=\"ap-tbd\">每月跟學校人事更新一次</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有博後因為簽證沒下，學校訂了最後期限要撤合約。</p>",
+    "more": "<h4>說明</h4><p>取自同一份研究的訪談個案。</p><ul><li><a href=\"https://www.uts.edu.au/news/2026/03/in-limbo-perspectives-on-australia-china-research-mobility\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uts.edu.au/news/2026/03/in-limbo-perspectives-on-australia-china-research-mobility"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-free",
+    "region": "",
+    "title": "路線評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 <i>Free first look</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Which visa fits you</p><div class=\"ap-tags\"><span>看背景</span><span>看合約</span><span>說清楚</span></div><div class=\"ap-g\"><b>發來這些</b><dl><dt>學歷</dt><dd class=\"ap-yes\">博士在哪讀、哪年畢業</dd><dt>研究方向</dt><dd class=\"ap-yes\">專業和代表論文</dd><dt>現況</dt><dd class=\"ap-yes\">人在哪、什麼簽證、有沒有合約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先告訴你能走哪幾條，再決定要不要委託。</p>",
+    "more": "<h4>說明</h4><p>資料齊了才能看路線。居留結果由移民局決定，不打包票。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "secondary": {
+     "label": "發資料",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E6%BE%B3%E6%B4%B2%E5%8D%9A%E5%BE%8C%E7%B0%BD%E8%AD%89%E3%80%82%0A%E5%8D%9A%E5%A3%AB%E5%9C%A8%E5%93%AA%E8%AE%80%E3%80%81%E5%93%AA%E5%B9%B4%E7%95%A2%E6%A5%AD%EF%BC%9A%0A%E7%A0%94%E7%A9%B6%E6%96%B9%E5%90%91%EF%BC%9A%0A%E7%8F%BE%E5%9C%A8%E4%BA%BA%E5%9C%A8%E5%93%AA%E3%80%81%E4%BB%80%E9%BA%BC%E7%B0%BD%E8%AD%89%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E5%90%88%E7%B4%84%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-do",
+    "region": "",
+    "title": "委託辦理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 <i>Full support</i></span><span class=\"ap-v tbd\">評估後報價</span></p><p class=\"ap-en\">Applications and visa preparation</p><div class=\"ap-tags\"><span>找職位</span><span>改材料</span><span>備簽證</span></div><div class=\"ap-g\"><b>可以做</b><dl><dt>求職</dt><dd class=\"ap-yes\">職位篩選、履歷、遴選標準</dd><dt>面試</dt><dd class=\"ap-yes\">英文模擬面試</dd><dt>簽證</dt><dd class=\"ap-yes\">材料清單、翻譯、遞交準備</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>按複雜程度報價，先書面報價，你同意才開始。</p>",
+    "more": "<h4>說明</h4><p>人在澳洲境內的簽證移民事項，由持牌合作律師接手。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ]
+ },
+ "spans": {
+  "own": 4,
+  "sp": 4,
+  "pr": 4,
+  "pay": 3,
+  "fund": 3,
+  "job": 4,
+  "risk": 4,
+  "svc": 6
+ }
+}
