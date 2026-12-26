@@ -10,6 +10,7 @@ const learningRows = [
     ["掛科申訴","/zh/services/academic-appeal-support/","校規與期限、申訴材料、事實陳述及學籍通知支援。"],
     ["IGCSE 五科備考與升學","/zh/services/igcse-study-plan/","Cambridge 和 Pearson 歷屆試題、可列印的五科溫習表、Pre-A Level 升班條件與 OTHM 商科文憑升大一。"],
     ["高三英語家教備課","/zh/services/gaokao-english/","用一段課文教學生找主語和謂語。附高三英語家教 60 分鐘教案、錯題分析、短文練習和答案。"],
+    ["兒童英語","/zh/services/child-english/","國小三至六年級英文教材、單字表、免費繪本、拼讀順序與家教上課流程。"],
     ["學科輔導","/zh/academic-tutoring/","A-Level、IB、AP、BTEC、預科及大學課程雙語輔導；寫作、商科、研究方法，先評估後報價。"],
     ["攝影選科","/zh/services/a-level-photography-uk-degrees/","保留 A-level 攝影：五大洲名校與藝術院校的藝術、設計、傳媒、影視本科要求與選科組合。"],
     ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],

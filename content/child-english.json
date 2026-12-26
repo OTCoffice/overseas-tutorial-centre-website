@@ -1,0 +1,387 @@
+{
+ "slug": "child-english",
+ "route": "/zh/services/child-english/",
+ "path": "/zh/services/child-english/",
+ "file": "zh/services/child-english/index.html",
+ "checked": "2026-12-26",
+ "count": 22,
+ "name": "兒童英語",
+ "eyebrow": "OTC · 課程教學",
+ "sub": "國小英文怎麼教，教材去哪找",
+ "intro": "幫弟妹、孩子或學生補國小英文，先看程度，再配單字、拼讀和閱讀。這頁整理免費資源和上課流程，照著就能開始。",
+ "parent": "/zh/services/categories/learning/",
+ "parentName": "課程教學",
+ "ask": "你好，想問兒童英語。\n孩子幾年級：\n學校用哪個版本課本：\n想加強什麼：\n需要教案還是老師：",
+ "titleZh": "兒童英語｜國小三年級、五年級英文教材、單字表、免費繪本與家教上課流程｜海外督導 OTC",
+ "summaryZh": "國小英文怎麼教：三年級與五年級從哪裡開始、課綱 300 字與劍橋兒童字表、免費英文繪本和閱讀測驗、自然拼讀順序，以及新手家教一小時課程安排。",
+ "shareImageZh": "/assets/social/child-english-share-20261226.png",
+ "socialImageVersion": "v=20261226",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "兒童英語",
+ "directory": {
+  "title": "教材與教法",
+  "subtitle": "先測程度，再選單字、拼讀和閱讀；免費資源都附官方網站。",
+  "searchPlaceholder": "單字、繪本、拼讀",
+  "tipLabel": "先說結論",
+  "tip": "新手不用急著買整套教材。學校課本加一份字表、一個免費繪本網站，就能上第一個月。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "start",
+    "label": "先看程度"
+   },
+   {
+    "id": "vocab",
+    "label": "單字"
+   },
+   {
+    "id": "read",
+    "label": "閱讀"
+   },
+   {
+    "id": "phon",
+    "label": "拼讀"
+   },
+   {
+    "id": "plan",
+    "label": "上課安排"
+   },
+   {
+    "id": "help",
+    "label": "需要幫忙"
+   }
+  ],
+  "groups": [
+   {
+    "id": "start",
+    "label": "先看程度",
+    "desc": "三年級和五年級分開看",
+    "heroNote": "",
+    "anchor": "sec-start"
+   },
+   {
+    "id": "vocab",
+    "label": "單字",
+    "desc": "要學多少、用哪份字表",
+    "heroNote": "",
+    "anchor": "sec-vocab"
+   },
+   {
+    "id": "read",
+    "label": "閱讀",
+    "desc": "免費繪本和短文",
+    "heroNote": "",
+    "anchor": "sec-read"
+   },
+   {
+    "id": "phon",
+    "label": "拼讀",
+    "desc": "看到字就會念",
+    "heroNote": "",
+    "anchor": "sec-phon"
+   },
+   {
+    "id": "plan",
+    "label": "上課安排",
+    "desc": "一堂課怎麼上",
+    "heroNote": "",
+    "anchor": "sec-plan"
+   },
+   {
+    "id": "help",
+    "label": "需要幫忙",
+    "desc": "教案、輔導、新手問題",
+    "heroNote": "",
+    "anchor": "sec-help"
+   }
+  ],
+  "cards": [
+   {
+    "group": "start",
+    "tab": "start",
+    "id": "k-g3",
+    "region": "",
+    "title": "三年級",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國小中年級 <i>Grade 3</i></span><span class=\"ap-v ok\">先聽說</span></p><p class=\"ap-en\">Listening and phonics first</p><div class=\"ap-tags\"><span>字母發音</span><span>短母音</span><span>生活單字</span></div><div class=\"ap-g\"><b>從哪裡開始</b><dl><dt>先確認</dt><dd>26 個字母的名稱和發音</dd><dt>單字</dt><dd class=\"ap-yes\">每次 5–6 個，配圖、會說會認</dd><dt>閱讀</dt><dd class=\"ap-yes\">一頁一兩句的繪本</dd><dt>先不要</dt><dd class=\"ap-no\">背長串拼字、講文法</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三年級先求聽得懂、敢開口，拼寫慢慢來。</p>",
+    "more": "<h4>說明</h4><p>台灣國小英語多從三年級起上，部分縣市更早。中年級以聽說為主，讀寫為輔。</p><ul><li><a href=\"https://www.naer.edu.tw/upload/1/16/doc/812/(發布版)國民中小學暨普通型高級中等學校-語文領域-英語文課程綱要.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.naer.edu.tw/upload/1/16/doc/812/(發布版)國民中小學暨普通型高級中等學校-語文領域-英語文課程綱要.pdf"
+    }
+   },
+   {
+    "group": "start",
+    "tab": "start",
+    "id": "k-g5",
+    "region": "",
+    "title": "五年級",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國小高年級 <i>Grade 5</i></span><span class=\"ap-v ok\">加閱讀</span></p><p class=\"ap-en\">Reading short texts</p><div class=\"ap-tags\"><span>長母音</span><span>短文</span><span>造句</span></div><div class=\"ap-g\"><b>從哪裡開始</b><dl><dt>先確認</dt><dd>看到新字能不能自己拼出來</dd><dt>單字</dt><dd class=\"ap-yes\">每次 8–10 個，要會拼其中一半</dd><dt>閱讀</dt><dd class=\"ap-yes\">5–8 句的短文，讀完答三題</dd><dt>常見漏洞</dt><dd class=\"ap-no\">三、四年級的發音沒打穩</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>五年級讀不懂，多半卡在發音和基本單字，先補再往前。</p>",
+    "more": "<h4>說明</h4><p>國小高年級課本會教長母音字母組合，例如 a_e、ai、ee、oa 等。</p><ul><li><a href=\"https://www.naer.edu.tw/upload/1/16/doc/812/(發布版)國民中小學暨普通型高級中等學校-語文領域-英語文課程綱要.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.naer.edu.tw/upload/1/16/doc/812/(發布版)國民中小學暨普通型高級中等學校-語文領域-英語文課程綱要.pdf"
+    }
+   },
+   {
+    "group": "start",
+    "tab": "start",
+    "id": "k-test",
+    "region": "",
+    "title": "測程度",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第一堂課 <i>Quick check</i></span><span class=\"ap-v ok\">十分鐘</span></p><p class=\"ap-en\">What to check on day one</p><div class=\"ap-tags\"><span>念字母</span><span>讀十個字</span><span>讀一段</span></div><div class=\"ap-g\"><b>三步看懂程度</b><dl><dt>一</dt><dd>隨機指字母，要說出發音</dd><dt>二</dt><dd>拿上一冊課本挑十個單字</dd><dt>三</dt><dd>讀一段課文，數錯幾個字</dd><dt>判斷</dt><dd class=\"ap-tbd\">一頁錯超過五個字，換簡單的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一堂別急著教，先找出卡在哪裡。</p>",
+    "more": "<h4>說明</h4><p>兩個孩子分開測。結果記下來，四週後用同一份再測一次，進步看得見。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   },
+   {
+    "group": "start",
+    "tab": "start",
+    "id": "k-pick",
+    "region": "",
+    "title": "選教材",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新手家教 <i>Keep it simple</i></span><span class=\"ap-v ok\">三樣就夠</span></p><p class=\"ap-en\">Three things are enough</p><div class=\"ap-tags\"><span>學校課本</span><span>一套讀本</span><span>一份字表</span></div><div class=\"ap-g\"><b>怎麼配</b><dl><dt>主線</dt><dd class=\"ap-yes\">學校正在用的課本</dd><dt>單字</dt><dd class=\"ap-yes\">國小字表或劍橋字表</dd><dt>閱讀</dt><dd class=\"ap-yes\">免費電子繪本，按級數往上</dd><dt>先別買</dt><dd class=\"ap-no\">整套昂貴教材</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先用學校課本加免費資源上四週，不夠再買。</p>",
+    "more": "<h4>說明</h4><p>孩子學校考的是課本，跟著進度走，成績和信心都跟得上。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   },
+   {
+    "group": "vocab",
+    "tab": "vocab",
+    "id": "k-300",
+    "region": "",
+    "title": "國小字表",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">課綱要求 <i>National curriculum</i></span><span class=\"ap-v ok\">300 字</span></p><p class=\"ap-en\">Vocabulary goal for primary school</p><div class=\"ap-tags\"><span>聽說讀 300</span><span>拼寫 180</span><span>國中 1,200</span></div><div class=\"ap-g\"><b>要學多少</b><dl><dt>國小畢業</dt><dd class=\"ap-yes\">聽說讀至少 300 字詞</dd><dt>其中</dt><dd class=\"ap-yes\">要會拼寫 180 字詞</dd><dt>國中畢業</dt><dd>最基本 1,200 字詞</dd><dt>字表</dt><dd>課綱附錄有 2,000 字參考表</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三年級到六年級，平均一週兩三個新字就能達標，貴在不忘。</p>",
+    "more": "<h4>說明</h4><p>十二年國教英語文課綱列明國小階段字詞量，附錄五是 2,000 字參考字彙表，可以免費下載。</p><ul><li><a href=\"https://www.naer.edu.tw/upload/1/16/doc/812/(發布版)國民中小學暨普通型高級中等學校-語文領域-英語文課程綱要.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.naer.edu.tw/upload/1/16/doc/812/(發布版)國民中小學暨普通型高級中等學校-語文領域-英語文課程綱要.pdf"
+    }
+   },
+   {
+    "group": "vocab",
+    "tab": "vocab",
+    "id": "k-book",
+    "region": "",
+    "title": "課本單字",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教科書用字 <i>Textbook words</i></span><span class=\"ap-v ok\">498 字</span></p><p class=\"ap-en\">Words shared by major textbooks</p><div class=\"ap-tags\"><span>三個版本</span><span>共同用字</span><span>可對照</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>研究結果</dt><dd class=\"ap-yes\">整理出 498 字國小參考字表</dd><dt>來源</dt><dd>三家國小教科書共同用字</dd><dt>用法</dt><dd class=\"ap-yes\">把孩子不會的圈起來</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校用哪個版本，就先把那一冊的單字弄熟。</p>",
+    "more": "<h4>說明</h4><p>國家教育研究院比對三家出版社的國小教科書，再對照課綱與縣市字表，提出 498 字的參考字彙表。</p><ul><li><a href=\"https://epaper.naer.edu.tw/upfiles/edm_235_4038_pdf_0.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://epaper.naer.edu.tw/upfiles/edm_235_4038_pdf_0.pdf"
+    }
+   },
+   {
+    "group": "vocab",
+    "tab": "vocab",
+    "id": "k-yle",
+    "region": "",
+    "title": "劍橋字表",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">劍橋兒童英語 <i>Cambridge Young Learners</i></span><span class=\"ap-v ok\">免費下載</span></p><p class=\"ap-en\">Starters, Movers and Flyers</p><div class=\"ap-tags\"><span>適合 6–12 歲</span><span>三個級別</span><span>有圖有主題</span></div><div class=\"ap-g\"><b>哪一級適合</b><dl><dt>入門級</dt><dd class=\"ap-yes\">三年級由這級開始</dd><dt>基礎級</dt><dd class=\"ap-yes\">五年級多數由這級開始</dd><dt>進階級</dt><dd>五、六年級程度好的</dd><dt>排法</dt><dd>按字母和主題都有</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>按主題教最好記，動物、食物、家裡，一次一個主題。</p>",
+    "more": "<h4>說明</h4><p>劍橋三個兒童級別專為 6 至 12 歲設計，官方字表和圖畫字書可以免費下載。年級對應是 OTC 建議，要先測程度。</p><ul><li><a href=\"https://www.cambridgeenglish.org/images/506166-starters-movers-flyers-word-list-2025.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cambridgeenglish.org/images/506166-starters-movers-flyers-word-list-2025.pdf"
+    }
+   },
+   {
+    "group": "vocab",
+    "tab": "vocab",
+    "id": "k-card",
+    "region": "",
+    "title": "單字圖卡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英國文化協會 <i>British Council</i></span><span class=\"ap-v ok\">免費列印</span></p><p class=\"ap-en\">Flashcards and worksheets</p><div class=\"ap-tags\"><span>圖卡</span><span>學習單</span><span>著色頁</span></div><div class=\"ap-g\"><b>裡面有什麼</b><dl><dt>適合年齡</dt><dd class=\"ap-yes\">5–12 歲</dd><dt>圖卡</dt><dd class=\"ap-yes\">可列印，附玩法</dd><dt>學習單</dt><dd class=\"ap-yes\">多種主題</dd><dt>費用</dt><dd class=\"ap-yes\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>印一份圖卡，配對、搶答、翻牌，三個遊戲輪著玩。</p>",
+    "more": "<h4>說明</h4><p>英國文化協會兒童英語網站有可列印圖卡、學習單和小手工。</p><ul><li><a href=\"https://learnenglishkids.britishcouncil.org/print-make\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://learnenglishkids.britishcouncil.org/print-make"
+    }
+   },
+   {
+    "group": "read",
+    "tab": "read",
+    "id": "k-owl",
+    "region": "",
+    "title": "牛津繪本",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">牛津大學出版社 <i>Oxford Owl</i></span><span class=\"ap-v ok\">免費註冊</span></p><p class=\"ap-en\">Free eBook library</p><div class=\"ap-tags\"><span>3–11 歲</span><span>按級數</span><span>電腦平板</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>三年級</dt><dd class=\"ap-yes\">先試 4–6 歲級</dd><dt>五年級</dt><dd class=\"ap-yes\">先試 6–7 歲級</dd><dt>數量</dt><dd>超過一百本電子書</dd><dt>注意</dt><dd class=\"ap-tbd\">要註冊；手機看不方便</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英國孩子的年齡分級對外語學生偏難，往下選兩三級剛好。</p>",
+    "more": "<h4>說明</h4><p>牛津免費電子書庫按年齡和牛津級數分類。年級對應是 OTC 建議，讀不順就再降一級。</p><ul><li><a href=\"https://home.oxfordowl.co.uk/reading/free-ebooks/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home.oxfordowl.co.uk/reading/free-ebooks/"
+    }
+   },
+   {
+    "group": "read",
+    "tab": "read",
+    "id": "k-cool",
+    "region": "",
+    "title": "酷英平台",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部 <i>Cool English</i></span><span class=\"ap-v ok\">完全免費</span></p><p class=\"ap-en\">Graded reading with quizzes</p><div class=\"ap-tags\"><span>有中文翻譯</span><span>全文朗讀</span><span>附測驗</span></div><div class=\"ap-g\"><b>裡面有什麼</b><dl><dt>對象</dt><dd class=\"ap-yes\">國小到高中</dd><dt>閱讀</dt><dd class=\"ap-yes\">電子繪本加閱讀測驗</dd><dt>口說</dt><dd class=\"ap-yes\">會跟你對話、給發音建議</dd><dt>登入</dt><dd>註冊或用教育雲帳號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新手家教最省力的一個：讀、聽、測驗都配好了。</p>",
+    "more": "<h4>說明</h4><p>教育部國教署委託台灣師範大學建置，課程、遊戲和活動都免費。</p><ul><li><a href=\"https://www.coolenglish.edu.tw/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.coolenglish.edu.tw/"
+    }
+   },
+   {
+    "group": "read",
+    "tab": "read",
+    "id": "k-rw",
+    "region": "",
+    "title": "短文練習",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國非營利機構 <i>ReadWorks</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Reading passages with questions</p><div class=\"ap-tags\"><span>短文</span><span>附題目</span><span>分年級</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>五年級</dt><dd class=\"ap-yes\">由美國一、二年級短文開始</dd><dt>三年級</dt><dd class=\"ap-no\">多數還太難，先讀繪本</dd><dt>費用</dt><dd class=\"ap-yes\">老師和學生都免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一篇短文配三到五題，剛好練半小時。</p>",
+    "more": "<h4>說明</h4><p>美國非營利機構的閱讀網站，提供分級短文和理解題。年級對應是 OTC 建議。</p><ul><li><a href=\"https://about.readworks.org/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://about.readworks.org/"
+    }
+   },
+   {
+    "group": "read",
+    "tab": "read",
+    "id": "k-story",
+    "region": "",
+    "title": "聽故事",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">演員讀繪本 <i>Storyline Online</i></span><span class=\"ap-v ok\">免費無廣告</span></p><p class=\"ap-en\">Picture books read aloud</p><div class=\"ap-tags\"><span>影片</span><span>名演員朗讀</span><span>附活動單</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>課前</dt><dd class=\"ap-yes\">看一段暖場 5 分鐘</dd><dt>課後</dt><dd class=\"ap-yes\">當功課，重聽兩次</dd><dt>活動單</dt><dd class=\"ap-yes\">每支影片都附，可列印</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>聽不懂全部沒關係，先看圖猜，再重聽。</p>",
+    "more": "<h4>說明</h4><p>美國演員工會基金會的兒童閱讀計畫，由演員朗讀繪本，附免費活動指引。</p><ul><li><a href=\"https://storylineonline.net/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://storylineonline.net/"
+    }
+   },
+   {
+    "group": "phon",
+    "tab": "phon",
+    "id": "k-short",
+    "region": "",
+    "title": "短母音",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三年級先教 <i>Short vowels</i></span><span class=\"ap-v ok\">先打底</span></p><p class=\"ap-en\">cat, bed, pig, dog, sun</p><div class=\"ap-tags\"><span>三個字母</span><span>會拼就會讀</span><span>一週一個音</span></div><div class=\"ap-g\"><b>教學順序</b><dl><dt>第一步</dt><dd>子音加短 a，如 cat、map</dd><dt>第二步</dt><dd>依次教 e、i、o、u</dd><dt>第三步</dt><dd class=\"ap-yes\">混在一起念，不看圖</dd><dt>時間</dt><dd>約五到六週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會拼三個字母的字，單字量自然長得快。</p>",
+    "more": "<h4>說明</h4><p>拼讀的規則是看到字母知道發音，再連起來念。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   },
+   {
+    "group": "phon",
+    "tab": "phon",
+    "id": "k-long",
+    "region": "",
+    "title": "長母音",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">五年級補強 <i>Long vowels</i></span><span class=\"ap-v ok\">課本會考</span></p><p class=\"ap-en\">cake, rain, tree, boat</p><div class=\"ap-tags\"><span>字尾不發音</span><span>兩個母音</span><span>對比短音</span></div><div class=\"ap-g\"><b>教學順序</b><dl><dt>第一步</dt><dd class=\"ap-yes\">比一比 cap 和 cape</dd><dt>第二步</dt><dd>ai、ay、ee、ea</dd><dt>第三步</dt><dd>oa、ow、ue、ui</dd><dt>檢查</dt><dd class=\"ap-yes\">給沒學過的字，看會不會念</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>五年級課本就在教這些，補好這塊，課文就讀得順。</p>",
+    "more": "<h4>說明</h4><p>國小五年級英語課程計畫列有這些長母音字母組合。各版本進度不同，按孩子的課本調整。</p><ul><li><a href=\"https://course.cyc.edu.tw/upfile/course114/sub1/15934455982987511.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://course.cyc.edu.tw/upfile/course114/sub1/15934455982987511.pdf"
+    }
+   },
+   {
+    "group": "phon",
+    "tab": "phon",
+    "id": "k-khan",
+    "region": "",
+    "title": "拼讀遊戲",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">可汗學院兒童版 <i>Khan Academy Kids</i></span><span class=\"ap-v tbd\">偏低齡</span></p><p class=\"ap-en\">Free app for ages 2 to 8</p><div class=\"ap-tags\"><span>2–8 歲</span><span>免費無廣告</span><span>有繪本</span></div><div class=\"ap-g\"><b>適合誰</b><dl><dt>三年級</dt><dd class=\"ap-yes\">程度剛起步，合用</dd><dt>五年級</dt><dd class=\"ap-no\">會覺得幼稚</dd><dt>費用</dt><dd class=\"ap-yes\">家長和孩子免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>基礎弱的孩子拿來當課間遊戲，一次十分鐘。</p>",
+    "more": "<h4>說明</h4><p>免費兒童學習程式，有拼讀、繪本和遊戲。</p><ul><li><a href=\"https://www.khanacademy.org/kids\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-26。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.khanacademy.org/kids"
+    }
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "k-hour",
+    "region": "",
+    "title": "一小時課",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一堂怎麼分 <i>One-hour lesson</i></span><span class=\"ap-v ok\">五段</span></p><p class=\"ap-en\">A simple lesson plan</p><div class=\"ap-tags\"><span>暖身</span><span>單字</span><span>閱讀</span></div><div class=\"ap-g\"><b>時間分配</b><dl><dt>5 分</dt><dd>複習上次的圖卡</dd><dt>15 分</dt><dd class=\"ap-yes\">新單字加遊戲</dd><dt>10 分</dt><dd>拼讀練習</dd><dt>20 分</dt><dd class=\"ap-yes\">讀故事或短文</dd><dt>10 分</dt><dd>小測驗、出功課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每段不超過二十分鐘，孩子坐得住。</p>",
+    "more": "<h4>說明</h4><p>國小生專注時間短，動靜交替比一直講解有效。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "k-two",
+    "region": "",
+    "title": "兩個一起",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不同年級 <i>Two levels at once</i></span><span class=\"ap-v tbd\">要錯開</span></p><p class=\"ap-en\">Teaching siblings together</p><div class=\"ap-tags\"><span>先一起</span><span>再分開</span><span>互相考</span></div><div class=\"ap-g\"><b>怎麼安排</b><dl><dt>一起</dt><dd class=\"ap-yes\">聽故事、玩圖卡</dd><dt>分開</dt><dd class=\"ap-yes\">一個寫練習，一個跟你讀</dd><dt>互相</dt><dd class=\"ap-yes\">大的考小的，兩個都複習</dd><dt>不要</dt><dd class=\"ap-no\">用同一份測驗比分數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三年級和五年級差很多，單字和閱讀要分兩份準備。</p>",
+    "more": "<h4>說明</h4><p>同時教兩個程度，備課時間會多一倍，談時薪時可以說清楚。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "k-week",
+    "region": "",
+    "title": "四週進度",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第一個月 <i>First month</i></span><span class=\"ap-v ok\">先看成效</span></p><p class=\"ap-en\">A four-week start</p><div class=\"ap-tags\"><span>一週兩次</span><span>每次一主題</span><span>週末小測</span></div><div class=\"ap-g\"><b>每週做什麼</b><dl><dt>第一週</dt><dd>測程度，建立規矩</dd><dt>第二週</dt><dd class=\"ap-yes\">一個主題，10–15 個字</dd><dt>第三週</dt><dd class=\"ap-yes\">加一本繪本或一篇短文</dd><dt>第四週</dt><dd class=\"ap-yes\">重測，給家長看進步</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一個月後用同一份題再測，好不好用數字說話。</p>",
+    "more": "<h4>說明</h4><p>每週固定時間上課，比一次上很久更有效。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   },
+   {
+    "group": "plan",
+    "tab": "plan",
+    "id": "k-review",
+    "region": "",
+    "title": "複習單字",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">忘得快怎麼辦 <i>Spaced review</i></span><span class=\"ap-v ok\">隔天見</span></p><p class=\"ap-en\">Review little and often</p><div class=\"ap-tags\"><span>隔天</span><span>隔週</span><span>隔月</span></div><div class=\"ap-g\"><b>複習節奏</b><dl><dt>隔天</dt><dd class=\"ap-yes\">看圖說英文，兩分鐘</dd><dt>隔週</dt><dd class=\"ap-yes\">抽十個舊字考</dd><dt>隔月</dt><dd class=\"ap-yes\">錯的放回圖卡盒</dd><dt>不要</dt><dd class=\"ap-no\">同一個字抄二十遍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一個字見過六七次才記得住，次數比時間重要。</p>",
+    "more": "<h4>說明</h4><p>把圖卡分成會的、不熟的、不會的三疊，每次先練後兩疊。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   },
+   {
+    "group": "help",
+    "tab": "help",
+    "id": "k-custom",
+    "region": "",
+    "title": "教案教材",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外書局 <i>Custom lesson plans</i></span><span class=\"ap-v ok\">可訂製</span></p><p class=\"ap-en\">Lesson plans and teaching materials</p><div class=\"ap-tags\"><span>按程度</span><span>按主題</span><span>可列印</span></div><div class=\"ap-g\"><b>可以幫什麼</b><dl><dt>對象</dt><dd>家長、家教、補習班</dd><dt>內容</dt><dd class=\"ap-yes\">教案、教輔、練習題</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>告訴我們年級、課本版本和要加強的地方。</p>",
+    "more": "<h4>說明</h4><p>OTC 海外書局可按程度和主題製作教案與練習。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/custom-lesson-plans-teaching-materials/"
+    }
+   },
+   {
+    "group": "help",
+    "tab": "help",
+    "id": "k-tutor",
+    "region": "",
+    "title": "學科輔導",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國高中以上 <i>Academic tutoring</i></span><span class=\"ap-v ok\">可安排</span></p><p class=\"ap-en\">Tutoring for older students</p><div class=\"ap-tags\"><span>雙語講解</span><span>先摸底</span><span>只教不代寫</span></div><div class=\"ap-g\"><b>可以幫什麼</b><dl><dt>對象</dt><dd>國際課程、預科、大學</dd><dt>科目</dt><dd class=\"ap-yes\">英文、商科、寫作等</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>孩子之後要讀國際課程或出國，可以早一點規劃。</p>",
+    "more": "<h4>說明</h4><p>輔導由評估開始，先看程度再定計畫。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/academic-tutoring/"
+    }
+   },
+   {
+    "group": "help",
+    "tab": "help",
+    "id": "k-new",
+    "region": "",
+    "title": "沒經驗",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>New tutors</i></span><span class=\"ap-v ok\">可以教</span></p><p class=\"ap-en\">No teaching experience yet</p><div class=\"ap-tags\"><span>先備課</span><span>少講多練</span><span>問得出就好</span></div><div class=\"ap-g\"><b>新手怎麼做</b><dl><dt>備課</dt><dd class=\"ap-yes\">每堂先自己做一遍</dd><dt>不會的</dt><dd class=\"ap-yes\">說「我查一下」，下次補上</dd><dt>發音</dt><dd class=\"ap-yes\">放音檔，不必全靠自己念</dd><dt>家長</dt><dd class=\"ap-yes\">每次用三句話說今天學了什麼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國小英文重點在陪著練，準備好流程就教得來。</p>",
+    "more": "<h4>說明</h4><p>第一次當家教，先談好上課時間、請假和目標。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-26。教學安排為 OTC 建議，按孩子程度調整。</p>"
+   }
+  ]
+ },
+ "spans": {
+  "start": 3,
+  "vocab": 3,
+  "read": 3,
+  "phon": 4,
+  "plan": 3,
+  "help": 4
+ }
+}
