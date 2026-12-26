@@ -15,6 +15,7 @@ const learningRows = [
     ["攝影選科","/zh/services/a-level-photography-uk-degrees/","保留 A-level 攝影：五大洲名校與藝術院校的藝術、設計、傳媒、影視本科要求與選科組合。"],
     ["AL評估","/zh/services/a-level-predicted-grade-assessment/","預估成績材料、學習證據與自修考生支援。"],
     ["內地考研","/zh/services/mainland-kaoyan/","擇校選專業、跨考資格、初試準備、複試材料與調劑。"],
+    ["護理寫作","/zh/services/nursing-writing-coaching/","實習案例分析、個案報告、護理計畫、反思週誌；護理老師一對一講解和點評，不代寫。"],
     ["SSCI督導","/zh/services/ssci-academic-supervision/","研究選題、期刊選擇、論文修改與投稿返修。"]
   ]],
   ["languages","語言考試",[
