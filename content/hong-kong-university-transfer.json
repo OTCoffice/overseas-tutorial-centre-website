@@ -1,846 +1,1853 @@
 {
- "slug": "hong-kong-university-transfer",
- "path": "/zh/services/hong-kong-university-transfer/",
- "name": "轉讀港校",
- "titleZh": "轉讀港校｜東華等本地院校轉都大商科、海外大學轉港大中大科大：成績要求、截止日、學費｜海外督導 OTC",
- "summaryZh": "本地學士在讀轉都會大學商科：聯招補報 2027 年 1 月 13 日截止、收生分數、學分豁免；海外大學在讀轉港大、中大、科大、理大、城大的成績、英語和學費。",
- "shareImageZh": "/assets/social/hong-kong-university-transfer-share-20261212.png",
- "socialImageVersion": "v=20261212-us-style",
- "socialImageWidth": 1200,
- "socialImageHeight": 600,
- "socialImageSource": "share-only",
- "socialTitleZh": "轉讀港校",
- "checked": "2026-12-23",
- "programmes": [
-  {
-   "id": "local-jupas",
-   "subject": "local",
-   "region": "本地學位生",
-   "code": "聯招補報",
-   "title": "用舊文憑試成績",
-   "badge": "1 月 13 日截止",
-   "url": "https://www.thestandard.com.hk/news/article/342324/JUPAS-upgrades-digital-experience-for-2027-applicants-with-new-e-payment-option-AI-Chatbot",
-   "internal": "",
-   "intro": "本地生在其他院校讀緊學士，想轉做都大一年級，有文憑試成績就可以重新走聯招。正常報名期已過，現在是補報期。",
-   "duration": "—",
-   "background": "現屆或往屆文憑試成績",
-   "language": "按文憑試英文科",
-   "deadline": "2027 年 9 月，一年級",
-   "details": [
-    [
-     "補報期",
-     "2026 年 12 月 4 日上午 9 時至 2027 年 1 月 13 日下午 5 時，期間可不限次數改選科。"
-    ],
-    [
-     "報名費",
-     "正常報名 HK$500，補報 HK$1,000。"
-    ],
-    [
-     "其他經驗",
-     "其他經驗及活動資料遞交至 2027 年 1 月 20 日下午 5 時。"
-    ]
-   ],
-   "sources": [
-    [
-     "英文虎報：2027 聯招安排",
-     "https://www.thestandard.com.hk/news/article/342324/JUPAS-upgrades-digital-experience-for-2027-applicants-with-new-e-payment-option-AI-Chatbot"
-    ],
-    [
-     "都大：非聯招本地生入學途徑",
-     "https://admissions.hkmu.edu.hk/ug/non-jupas-local/"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "local-hkmu",
-   "subject": "local",
-   "region": "本地學位生",
-   "code": "都大商科",
-   "title": "商業管理 JS9230",
-   "badge": "可以試",
-   "url": "https://www.hkmu.edu.hk/ba/bbahmgtj1/",
-   "internal": "",
-   "intro": "香港都會大學商業管理學榮譽工商管理學士，四年制，一年級入學。讀過企會財有幫助，但不是必修。",
-   "duration": "—",
-   "background": "文憑試中英 3、數 2、公民達標、兩科選修 2；2026 年收生中位數 17、下四分位數 15（最佳五科，第三方）",
-   "language": "文憑試英文 3 級",
-   "deadline": "2027 年 9 月 6 日開學",
-   "details": [
-    [
-     "最低要求",
-     "中文、英文 3 級，數學 2 級，公民與社會發展達標，另加兩科選修（或數學延伸單元）2 級，或同等學歷。"
-    ],
-    [
-     "學費",
-     "2026 年約 HK$97,730，扣除免入息審查資助後約 HK$62,610（第三方）。"
-    ],
-    [
-     "提醒",
-     "達到最低要求不等於取錄，按最佳五科分數比較。"
-    ]
-   ],
-   "sources": [
-    [
-     "都大：商業管理學課程",
-     "https://www.hkmu.edu.hk/ba/bbahmgtj1/"
-    ],
-    [
-     "收生分數整理",
-     "https://www.jupascalculator.app/universities/hkmu/js9230/"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "local-nonjupas",
-   "subject": "local",
-   "region": "本地學位生",
-   "code": "都大直報",
-   "title": "非聯招本地生",
-   "badge": "首輪 3 月底",
-   "url": "https://admissions.hkmu.edu.hk/ug/non-jupas-local/",
-   "internal": "",
-   "intro": "都大列明，只有文憑試成績的本地生要走聯招；持其他本地認可或海外學歷的才在都大網站報名。未讀完的學士算不算，要先問招生處。",
-   "duration": "—",
-   "background": "其他學歷須在 2027 年 8 月底前取得；大學成績可作輔助",
-   "language": "按課程",
-   "deadline": "首輪 2027 年 3 月 31 日；次輪 6 月 30 日",
-   "details": [
-    [
-     "報名",
-     "2026 年 10 月 20 日起接受申請，先到先審，額滿提早截止。"
-    ],
-    [
-     "成年學生",
-     "入學年 9 月 1 日前滿 25 歲，可按成年學生身份報名。"
-    ],
-    [
-     "先問清楚",
-     "官網沒有寫明在讀其他院校學士的處理方法，報名前先以電郵向招生處確認。"
-    ]
-   ],
-   "sources": [
-    [
-     "都大：非聯招本地生入學",
-     "https://admissions.hkmu.edu.hk/ug/non-jupas-local/"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "local-credit",
-   "subject": "local",
-   "region": "本地學位生",
-   "code": "學分豁免",
-   "title": "護理轉商科",
-   "badge": "豁免不多",
-   "url": "https://www.hkmu.edu.hk/undergraduate-students/advanced-standing/",
-   "internal": "",
-   "intro": "轉做商科一年級後可以申請學分轉移或科目豁免。護理專科跟商科內容不同，多數只有英文、通識一類有機會。",
-   "duration": "—",
-   "background": "逐科看內容、成績和程度",
-   "language": "—",
-   "deadline": "取錄後申請",
-   "details": [
-    [
-     "怎樣批",
-     "按內容重疊、成績、課程結構、科目程度逐科決定。"
-    ],
-    [
-     "成績計算",
-     "轉移的學分會列在成績表上，但不計入平均績點。"
-    ],
-    [
-     "要有準備",
-     "轉校多數等於由頭讀四年，先計清時間和學費。"
-    ]
-   ],
-   "sources": [
-    [
-     "都大：全日制本科學分豁免",
-     "https://www.hkmu.edu.hk/undergraduate-students/advanced-standing/"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "local-hkbu",
-   "subject": "local",
-   "region": "本地學位生",
-   "code": "轉讀浸大",
-   "title": "香港浸會大學 Hong Kong Baptist University",
-   "badge": "1 月 4 日截止",
-   "url": "https://admissions.hkbu.edu.hk/admissions/post-secondary-qualifications.html",
-   "internal": "",
-   "intro": "本地或海外大學的學士在讀生可以直接向浸大報名（非聯招）。官網沒有公開轉校生最低 GPA，逐個個案看。",
-   "duration": "—",
-   "background": "未設公開 GPA 分數線，看整體成績",
-   "language": "按浸大入學英文要求；托福網考 79（2026 年 1 月 21 日前考）或 4.5（新制）",
-   "deadline": "一年級為主；主輪 2027 年 1 月 4 日，延長輪 5 月 31 日",
-   "details": [
-    [
-     "誰可以報",
-     "正在本地或非本地大學修讀學士或以上課程的學生。"
-    ],
-    [
-     "截止日",
-     "本地及內地申請人：主輪 2026 年 10 月 2 日至 2027 年 1 月 4 日晚上 11 時 59 分；延長輪至 2027 年 5 月 31 日。"
-    ],
-    [
-     "補交成績",
-     "系統可上載文件及更新累積績點至 2027 年 9 月 3 日，第一學期成績未出也可以先報。"
-    ],
-    [
-     "資助學位",
-     "教資會一般不鼓勵在資助院校之間重複修讀資助學士課程，特殊情況才考慮。都大、東華、樹仁等不在八大之列，是否受影響仍以浸大審批為準。"
-    ]
-   ],
-   "sources": [
-    [
-     "浸大招生處：專上學歷申請人",
-     "https://admissions.hkbu.edu.hk/admissions/post-secondary-qualifications.html"
-    ],
-    [
-     "浸大非聯招申請日程",
-     "https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "local-eduhk",
-   "subject": "local",
-   "region": "本地學位生",
-   "code": "轉讀教大",
-   "title": "香港教育大學 The Education University of Hong Kong",
-   "badge": "1 月 6 日截止",
-   "url": "https://www.apply.eduhk.hk/ug/nonjupas",
-   "internal": "",
-   "intro": "本地或海外大學的學士在讀生可以走非聯招報教大，學校逐個個案考慮。官網沒有公開轉校生最低 GPA。",
-   "duration": "—",
-   "background": "未設公開 GPA 分數線，逐個個案看",
-   "language": "按教大入學語文要求；部分課程設面試",
-   "deadline": "一年級為主；主輪 2027 年 1 月 6 日，最後 5 月 18 日",
-   "details": [
-    [
-     "誰可以報",
-     "正在認可本地或非本地大學修讀學士或以上課程的學生。"
-    ],
-    [
-     "截止日",
-     "2026 年 10 月 5 日開始；2027 年 1 月 6 日前遞交優先考慮；最後收表 2027 年 5 月 18 日。"
-    ],
-    [
-     "面試",
-     "主輪面試或學科測試在 2027 年 1 月至 3 月，2 月至 8 月陸續放榜。"
-    ],
-    [
-     "學分",
-     "沒有獲整批學分的學生，註冊後可逐科申請學分轉移，按個案處理。"
-    ],
-    [
-     "資助學位",
-     "一般不鼓勵在八所資助院校之間重複修讀資助課程，特殊情況除外。"
-    ]
-   ],
-   "sources": [
-    [
-     "教大：非聯招一年級入學要求",
-     "https://www.apply.eduhk.hk/ug/nonjupas"
-    ],
-    [
-     "教大：非聯招重要日期",
-     "https://www.apply.eduhk.hk/ug/nonjupas_dates"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "who",
-   "subject": "base",
-   "region": "先分清",
-   "code": "身份定路",
-   "title": "本地／非本地",
-   "badge": "先讀懂",
-   "url": "https://admissions.hku.hk/node/57",
-   "internal": "",
-   "intro": "持內地護照、讀書靠學生簽證，即使 HKU SPACE 高級文憑在香港讀，港校一般都當非本地生，走國際／非聯招（International / Non-JUPAS）報名，不走聯招。",
-   "duration": "—",
-   "background": "看身份，不看在哪讀",
-   "language": "按各校",
-   "deadline": "一年級為主",
-   "details": [
-    [
-     "原文要點",
-     "港大國際／非聯招計劃適用於持國際或其他國家考試學歷的非本地學生；以學生簽證、受養人簽證等在港的申請人視為非本地／國際申請人。"
-    ],
-    [
-     "為何重要",
-     "非本地生學費、名額、可申年級都跟本地生不同。"
-    ]
-   ],
-   "sources": [
-    [
-     "港大：國際／非聯招計劃",
-     "https://admissions.hku.hk/node/57"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "year",
-   "subject": "base",
-   "region": "先分清",
-   "code": "入讀年級",
-   "title": "多數由一年級",
-   "badge": "要知道",
-   "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq",
-   "internal": "",
-   "intro": "轉去港校，非本地生通常重新由一年級讀起，再按已修大學課程申請學分轉移或豁免。中大常見問題寫明：國際生不論最高學歷，一律以一年級錄取。",
-   "duration": "—",
-   "background": "大學成績＋過往學歷",
-   "language": "按各校",
-   "deadline": "一年級＋學分轉移",
-   "details": [
-    [
-     "中大原文要點",
-     "獲錄取的國際生一律以一年級學生入學，不論申請人已達到的最高學歷；已修讀的大學課程可在註冊後申請學分豁免，個別審批。"
-    ],
-    [
-     "怎樣理解",
-     "轉校不是「直接升二年級」，可能多讀一年。"
-    ]
-   ],
-   "sources": [
-    [
-     "中大：非本地生常見問題",
-     "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "senior",
-   "subject": "base",
-   "region": "先分清",
-   "code": "高年插班",
-   "title": "多只限本地",
-   "badge": "先講清",
-   "url": "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-frequently-asked-questions",
-   "internal": "",
-   "intro": "用高級文憑插班三年級（高年級／Top-up）的資助名額，基本留給本地生。理大常見問題寫明：持副學士或高級文憑的非本地申請人不可以申請高年級，要以非本地生身份申請學士課程。",
-   "duration": "—",
-   "background": "高級文憑 GPA 參考",
-   "language": "按各校",
-   "deadline": "非本地：一年級",
-   "details": [
-    [
-     "理大原文要點",
-     "持副學士／高級文憑的非本地申請人不能申請高年級學位或 Top-up，應以非本地生身份申請學士課程。"
-    ],
-    [
-     "城大",
-     "城大高年級入學（Advanced Standing II）只開放本地生。"
-    ]
-   ],
-   "sources": [
-    [
-     "理大：高年級入學常見問題",
-     "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-frequently-asked-questions"
-    ],
-    [
-     "城大：非聯招高年級入學",
-     "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "grades",
-   "subject": "base",
-   "region": "先分清",
-   "code": "看哪段分",
-   "title": "大學一年成績",
-   "badge": "重點",
-   "url": "https://join.ust.hk/admissions/post-secondary",
-   "internal": "",
-   "intro": "轉校主要看你在現讀大學的成績；以前的高級文憑 GPA 也會一併看，所以大學一年級要拉高分來彌補。科大寫明由本地或海外學位課程轉校，一般預期 GPA 達 B+ 或 80%。",
-   "duration": "—",
-   "background": "科大：B+ 或 80%",
-   "language": "按各校",
-   "deadline": "按學分定年級",
-   "details": [
-    [
-     "科大原文要點",
-     "由本地或海外學位課程轉校：一般預期 GPA 達 B+ 或 80%；其他申請人的學分轉移逐個考慮，入讀年級按獲批學分數而定。"
-    ],
-    [
-     "澳洲分數",
-     "澳洲大學（如悉大）用 WAM（加權平均分），80 分以上屬 High Distinction 等級，75–79 屬 Distinction。"
-    ]
-   ],
-   "sources": [
-    [
-     "科大：專上學歷申請",
-     "https://join.ust.hk/admissions/post-secondary"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "hku",
-   "subject": "top3",
-   "region": "QS 2027 第 11",
-   "code": "香港大學",
-   "title": "The University of Hong Kong",
-   "badge": "三大",
-   "url": "https://admissions.hku.hk/node/142",
-   "internal": "",
-   "intro": "港大：想轉校的要經「國際／非聯招計劃」申請一年級，並在表格列明現讀學位已修課程、申請學分轉移。理科非本地生學費 HK$280,000／年（2027/28）。",
-   "duration": "—",
-   "background": "一年大學佳績（官網未列分數）",
-   "language": "雅思 6.5；托福 93",
-   "deadline": "一年級＋學分轉移",
-   "details": [
-    [
-     "原文要點",
-     "如欲轉讀港大，應經國際／非聯招計劃申請一年級入學；須在申請表清楚列出現讀學士課程已修科目，並註明申請學分轉移。"
-    ],
-    [
-     "學費",
-     "2027/28 非本地生 STEM 學院 HK$280,000／年。"
-    ],
-    [
-     "英語",
-     "雅思學術類總分 6.5（同一次考試）；或托福 iBT 93。"
-    ]
-   ],
-   "sources": [
-    [
-     "港大：轉校常見問題",
-     "https://admissions.hku.hk/node/142"
-    ],
-    [
-     "港大：學費",
-     "https://admissions.hku.hk/fees-and-scholarships/fees"
-    ],
-    [
-     "港大：英語要求",
-     "https://admissions.hku.hk/node/281"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "cuhk",
-   "subject": "top3",
-   "region": "QS 2027 第 18",
-   "code": "香港中文大學",
-   "title": "The Chinese University of Hong Kong",
-   "badge": "三大",
-   "url": "https://admission.cuhk.edu.hk/international/requirements.html",
-   "internal": "",
-   "intro": "中大：完成最少一年認可大學本科課程即符合一般入學要求，但國際生一律一年級入學，已修課程註冊後再申請豁免。非本地生學費 HK$230,000／年（2027/28）。",
-   "duration": "—",
-   "background": "讀完最少一年大學（未列分數線）",
-   "language": "雅思 6.0；托福 80",
-   "deadline": "一年級，註冊後豁免",
-   "details": [
-    [
-     "原文要點",
-     "一般最低要求之一：在認可大學完成最少一年本科課程。國際生不論最高學歷均以一年級錄取；大學課程可在註冊後申請學分豁免，逐個考慮。"
-    ],
-    [
-     "學費",
-     "2027/28 非本地生 HK$230,000／年。"
-    ],
-    [
-     "英語",
-     "雅思總分 6.0；托福 iBT 80。"
-    ]
-   ],
-   "sources": [
-    [
-     "中大：國際生入學要求",
-     "https://admission.cuhk.edu.hk/international/requirements.html"
-    ],
-    [
-     "中大：國際生常見問題",
-     "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq"
-    ],
-    [
-     "中大：學費",
-     "https://admission.cuhk.edu.hk/non-jupas/fees/"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "hkust",
-   "subject": "top3",
-   "region": "QS 2027 第 33",
-   "code": "香港科技大學",
-   "title": "The Hong Kong University of Science and Technology",
-   "badge": "三大",
-   "url": "https://join.ust.hk/admissions/post-secondary",
-   "internal": "",
-   "intro": "科大：明確歡迎海外大學在讀生轉校，一般預期 GPA B+ 或 80%，入讀年級按獲批學分數定。非本地生學費 HK$260,000／年（2027/28）。",
-   "duration": "—",
-   "background": "GPA B+ 或 80%",
-   "language": "雅思 6.0；托福 80",
-   "deadline": "按學分定年級",
-   "details": [
-    [
-     "原文要點",
-     "由本地或海外學位課程轉校：一般預期 GPA B+ 或 80%；入讀年級視乎獲批學分。"
-    ],
-    [
-     "日期",
-     "專上學歷申請：2026 年 10 月初開放，優先輪 2026 年 11 月 25 日截止，之後仍有後續輪次。"
-    ],
-    [
-     "學費",
-     "2027/28 非本地生 HK$260,000／年。"
-    ],
-    [
-     "英語",
-     "雅思學術類總分 6.0；托福 iBT 80。"
-    ]
-   ],
-   "sources": [
-    [
-     "科大：專上學歷申請",
-     "https://join.ust.hk/admissions/post-secondary"
-    ],
-    [
-     "科大：轉校生",
-     "https://join.hkust.edu.hk/node/1781"
-    ],
-    [
-     "科大：學費",
-     "https://join.hkust.edu.hk/fees"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "polyu",
-   "subject": "other",
-   "region": "QS 2027 第 50",
-   "code": "香港理工大學",
-   "title": "The Hong Kong Polytechnic University",
-   "badge": "後備",
-   "url": "https://polyu.edu.hk/study/ug/admissions/international/general-entrance-requirements",
-   "internal": "",
-   "intro": "理大：非本地生以國際／其他學歷報一年級，高級文憑不可以插高年級。非本地生學費 HK$240,000／年。",
-   "duration": "—",
-   "background": "按學系",
-   "language": "雅思 6.0；托福 80",
-   "deadline": "一年級",
-   "details": [
-    [
-     "學費",
-     "非本地生 HK$240,000／年（官網現列）。"
-    ],
-    [
-     "英語",
-     "雅思學術類總分 6.0（同一次）；托福 iBT 80。"
-    ],
-    [
-     "插班",
-     "非本地副學士／高級文憑持有人不能申請高年級。"
-    ]
-   ],
-   "sources": [
-    [
-     "理大：學費",
-     "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug"
-    ],
-    [
-     "理大：英語要求",
-     "https://polyu.edu.hk/study/international-other-qualifications-english-language-requirements"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "cityu",
-   "subject": "other",
-   "region": "QS 2027 第 52",
-   "code": "香港城市大學",
-   "title": "City University of Hong Kong",
-   "badge": "後備",
-   "url": "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission",
-   "internal": "",
-   "intro": "城大：由本地或海外學士課程轉來的學生，可考慮 Advanced Standing I（一年級入學再轉學分）。非本地生學費 HK$240,000／年。",
-   "duration": "—",
-   "background": "按學系",
-   "language": "按大學英語要求",
-   "deadline": "Advanced Standing I",
-   "details": [
-    [
-     "原文要點",
-     "國際學歷持有人／由本地或海外學士課程轉校的學生，可獲考慮 Advanced Standing I 入學；高年級 Advanced Standing II 只限本地。"
-    ],
-    [
-     "學費",
-     "非本地生 HK$240,000／年（官網現列）。"
-    ]
-   ],
-   "sources": [
-    [
-     "城大：非聯招高年級入學",
-     "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission"
-    ],
-    [
-     "城大：非本地生收費",
-     "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "plan-score",
-   "subject": "plan",
-   "region": "現讀大學",
-   "code": "第一年",
-   "title": "WAM 衝 80",
-   "badge": "最關鍵",
-   "url": "",
-   "internal": "",
-   "intro": "現在最實際的是把大學一年級成績做到 Distinction 以上，最好 80 分（High Distinction）。科大寫明預期 B+／80%，港大要「優異成績」，分不夠申請了都難。",
-   "duration": "—",
-   "background": "WAM 75–80 以上",
-   "language": "雅思按目標校",
-   "deadline": "—",
-   "details": [
-    [
-     "做法",
-     "選穩妥科目、每科功課計分搞清楚；理學士用數學、統計拉分。"
-    ],
-    [
-     "參考",
-     "以上為按科大公布 B+／80% 及港大要求推算的目標，不是錄取保證。"
-    ]
-   ],
-   "sources": [],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "plan-time",
-   "subject": "plan",
-   "region": "時間表",
-   "code": "申請時間",
-   "title": "大一下學期",
-   "badge": "時間",
-   "url": "https://join.hkust.edu.hk/node/27",
-   "internal": "",
-   "intro": "2027 年入學：港大國際／非聯招 2026 年 9 月 23 日已開放；科大優先輪 2026 年 11 月 25 日已截，仍有後續輪次。你第一學期成績出了就可以遞交，越早越好。",
-   "duration": "—",
-   "background": "交第一學期成績單",
-   "language": "—",
-   "deadline": "2027 年 9 月入學",
-   "details": [
-    [
-     "港大",
-     "2027 年入學國際／非聯招申請 2026 年 9 月 23 日開放。"
-    ],
-    [
-     "科大",
-     "2026 年 10 月初開放，優先輪 11 月 25 日截止，之後輪次見官網。"
-    ],
-    [
-     "中大",
-     "2027 年入學結果 2026 年 12 月至 2027 年 8 月陸續通知（非聯招常見問題）。"
-    ]
-   ],
-   "sources": [
-    [
-     "港大：國際學歷",
-     "https://admissions.hku.hk/zh-hans/apply/international-qualifications"
-    ],
-    [
-     "科大：專上學歷申請日期",
-     "https://join.hkust.edu.hk/node/27"
-    ],
-    [
-     "中大：非聯招常見問題",
-     "https://admission.cuhk.edu.hk/application/non-jupas/faq/"
-    ]
-   ],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "plan-docs",
-   "subject": "plan",
-   "region": "材料",
-   "code": "申請材料",
-   "title": "成績單＋大綱",
-   "badge": "要準備",
-   "url": "",
-   "internal": "",
-   "intro": "高級文憑成績單及畢業證、現讀大學成績單、已修科目課程大綱（學分轉移要用）、雅思或托福、個人陳述、一至兩封推薦信。",
-   "duration": "—",
-   "background": "兩份成績單",
-   "language": "雅思／托福",
-   "deadline": "—",
-   "details": [
-    [
-     "提示",
-     "課程大綱（course outline）要齊，學分轉移靠它；推薦信可找現讀大學講師。"
-    ],
-    [
-     "課程描述",
-     "OTC 免費幫你整理課程描述。"
-    ]
-   ],
-   "sources": [],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "plan-risk",
-   "subject": "plan",
-   "region": "風險",
-   "code": "邊讀邊申",
-   "title": "不用退學",
-   "badge": "穩妥",
-   "url": "",
-   "internal": "",
-   "intro": "申請期間照常讀現在的大學，拿到錄取再決定走不走。不要為了轉校退學，沒有錄取就兩頭落空。",
-   "duration": "—",
-   "background": "—",
-   "language": "—",
-   "deadline": "—",
-   "details": [
-    [
-     "為何",
-     "港校只是考慮名額，轉校沒有保證；現讀的海外學位本身已經很有價值。"
-    ]
-   ],
-   "sources": [],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "plan-master",
-   "subject": "plan",
-   "region": "另一條路",
-   "code": "讀完再碩",
-   "title": "學士＋港碩",
-   "badge": "後備",
-   "url": "",
-   "internal": "/zh/services/hong-kong-taught-masters/",
-   "intro": "如果第一年分數一般，最穩妥是讀完現讀學士，畢業再申港大、中大、科大授課碩士，學士背景反而更好看。",
-   "duration": "—",
-   "background": "學士畢業成績",
-   "language": "雅思按課程",
-   "deadline": "碩士一年",
-   "details": [
-    [
-     "為何",
-     "港三大碩士看學士院校和成績，海外名校，畢業 WAM 夠高申碩成功率比轉本科高。"
-    ]
-   ],
-   "sources": [],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "otc-free",
-   "subject": "svc",
-   "region": "OTC",
-   "code": "免費評估",
-   "title": "看成績定位",
-   "badge": "OTC 服務",
-   "url": "",
-   "internal": "",
-   "intro": "傳高級文憑和現讀大學成績單給我們，免費告訴你轉校值不值得、哪幾所有機會、還是讀完再申碩。",
-   "duration": "—",
-   "background": "先看成績單",
-   "language": "—",
-   "deadline": "—",
-   "details": [
-    [
-     "包括",
-     "成績定位、選校建議、時間表。"
-    ]
-   ],
-   "sources": [],
-   "fund": "na",
-   "status": "open"
-  },
-  {
-   "id": "otc-hk",
-   "subject": "svc",
-   "region": "OTC",
-   "code": "港校遞交",
-   "title": "評估報價",
-   "badge": "OTC 服務",
-   "url": "",
-   "internal": "",
-   "intro": "先免費看成績定學校，再幫你寫個人陳述、推薦信草稿、填表、遞交和跟進。評估報價。",
-   "duration": "—",
-   "background": "先看成績單",
-   "language": "雅思按各校",
-   "deadline": "按當年非聯招",
-   "details": [
-    [
-     "收費",
-     "香港本科非聯招申請代辦費評估報價。聯招由學生本人報名。"
-    ],
-    [
-     "不包",
-     "申請費、學費、簽證費由申請人直接繳付。"
-    ]
-   ],
-   "sources": [],
-   "fund": "na",
-   "status": "open"
-  }
- ],
- "guide": [
-  {
-   "id": "g-check",
-   "tab": "check",
-   "title": "先問三件事",
-   "desc": "<p><b>身份：</b>有沒有香港身份證？定是靠學生簽證？決定走本地定非本地。</p><p><b>成績：</b>高級文憑 GPA、現在大學每科分數。</p><p><b>目標：</b>想轉哪所、哪個學系；理科學系名額和要求差很遠。</p>"
-  },
-  {
-   "id": "g-apply",
-   "tab": "apply",
-   "title": "申請步驟",
-   "desc": "<ol><li>第一學期成績出了即評估</li><li>選 8–10 個課程</li><li>寫個人陳述、準備課程大綱</li><li>經各校國際／非聯招系統遞交</li><li>面試（如有）</li><li>錄取後再決定是否離開現讀大學</li></ol>"
-  },
-  {
-   "id": "g-fee",
-   "tab": "fee",
-   "title": "費用服務",
-   "desc": "<p>香港本科非聯招申請代辦費評估報價。聯招由學生本人報名，OTC 免費幫忙排選科次序。報名費、學費、簽證費另付。</p>"
-  },
-  {
-   "id": "chsi-reports",
-   "tab": "apply",
-   "title": "學信報告",
-   "desc": "<p>內地大學在讀／畢業與高中背景所需文件不同；先按目標院校選報告，不照搬港碩清單。<a href=\"/zh/services/chsi-report-guide/\">學信報告：港本適用情況及辦理流程 →</a></p>"
-  }
- ]
+  "slug": "hong-kong-university-transfer",
+  "path": "/zh/services/hong-kong-university-transfer/",
+  "name": "轉讀港校",
+  "titleZh": "轉讀港校｜本地大學轉浸大教大、海外大學轉港大中大科大：成績要求、截止日、學費｜海外督導 OTC",
+  "summaryZh": "本地學士在讀轉浸大、教大：2027 年 1 月 4 日、6 日主輪截止；都大聯招補報 1 月 13 日。另有港大、中大、科大、理大、城大轉校成績、英語和學費。",
+  "shareImageZh": "/assets/social/hong-kong-university-transfer-share-20261212.png",
+  "socialImageVersion": "v=20261212-us-style",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "轉讀港校",
+  "checked": "2026-12-26",
+  "programmes": [
+    {
+      "id": "local-hkbu",
+      "subject": "local",
+      "region": "本地學位生",
+      "code": "轉讀浸大",
+      "title": "香港浸會大學 Hong Kong Baptist University",
+      "badge": "1 月 4 日截止",
+      "url": "https://admissions.hkbu.edu.hk/admissions/post-secondary-qualifications.html",
+      "internal": "",
+      "intro": "本地或海外大學的學士在讀生可以直接向浸大報名（非聯招）。官網沒有公開轉校生最低 GPA，逐個個案看。",
+      "duration": "—",
+      "background": "未設公開 GPA 分數線，看整體成績",
+      "language": "按浸大入學英文要求；托福網考 79（2026 年 1 月 21 日前考）或 4.5（新制）",
+      "deadline": "一年級為主；主輪 2027 年 1 月 4 日，延長輪 5 月 31 日",
+      "details": [
+        [
+          "誰可以報",
+          "正在本地或非本地大學修讀學士或以上課程的學生。"
+        ],
+        [
+          "截止日",
+          "本地及內地申請人：主輪 2026 年 10 月 2 日至 2027 年 1 月 4 日晚上 11 時 59 分；延長輪至 2027 年 5 月 31 日。"
+        ],
+        [
+          "補交成績",
+          "系統可上載文件及更新累積績點至 2027 年 9 月 3 日，第一學期成績未出也可以先報。"
+        ],
+        [
+          "資助學位",
+          "教資會一般不鼓勵在資助院校之間重複修讀資助學士課程，特殊情況才考慮。都大、東華、樹仁等不在八大之列，是否受影響仍以浸大審批為準。"
+        ],
+        [
+          "學費（2027/28）",
+          "本地生 HK$49,500；非本地生 HK$240,000。"
+        ]
+      ],
+      "sources": [
+        [
+          "浸大招生處：專上學歷申請人",
+          "https://admissions.hkbu.edu.hk/admissions/post-secondary-qualifications.html"
+        ],
+        [
+          "浸大非聯招申請日程",
+          "https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf"
+        ],
+        [
+          "學費（2027/28）",
+          "https://admissions.hkbu.edu.hk/fees-and-scholarships.html"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港浸會大學",
+        "uen": "Hong Kong Baptist University",
+        "mark": [
+          "qs",
+          "QS 2027 第 216"
+        ],
+        "t": "轉讀浸大",
+        "ten": "Transfer Entry · Non-JUPAS",
+        "tags": [
+          "學士在讀可報",
+          "1 月 4 日主輪截止",
+          "可後補成績"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "本地生 HK$49,500／年；非本地生 HK$240,000／年（2027/28）",
+                "fee"
+              ],
+              [
+                "入讀",
+                "一年級為主，學分個別審批"
+              ],
+              [
+                "截止",
+                "主輪 2027 年 1 月 4 日；延長輪 5 月 31 日",
+                "no"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "官網未列轉校 GPA 分數線，看整體成績",
+                "score"
+              ],
+              [
+                "語言",
+                "按浸大英文要求；托福 79（2026 年 1 月 21 日前考）或 4.5（新制）",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "第一學期成績未出也可以先報，出分後在系統更新。",
+        "quote": true
+      }
+    },
+    {
+      "id": "local-eduhk",
+      "subject": "local",
+      "region": "本地學位生",
+      "code": "轉讀教大",
+      "title": "香港教育大學 The Education University of Hong Kong",
+      "badge": "1 月 6 日截止",
+      "url": "https://www.apply.eduhk.hk/ug/nonjupas",
+      "internal": "",
+      "intro": "本地或海外大學的學士在讀生可以走非聯招報教大，學校逐個個案考慮。官網沒有公開轉校生最低 GPA。",
+      "duration": "—",
+      "background": "未設公開 GPA 分數線，逐個個案看",
+      "language": "按教大入學語文要求；部分課程設面試",
+      "deadline": "一年級為主；主輪 2027 年 1 月 6 日，最後 5 月 18 日",
+      "details": [
+        [
+          "誰可以報",
+          "正在認可本地或非本地大學修讀學士或以上課程的學生。"
+        ],
+        [
+          "截止日",
+          "2026 年 10 月 5 日開始；2027 年 1 月 6 日前遞交優先考慮；最後收表 2027 年 5 月 18 日。"
+        ],
+        [
+          "面試",
+          "主輪面試或學科測試在 2027 年 1 月至 3 月，2 月至 8 月陸續放榜。"
+        ],
+        [
+          "學分",
+          "沒有獲整批學分的學生，註冊後可逐科申請學分轉移，按個案處理。"
+        ],
+        [
+          "資助學位",
+          "一般不鼓勵在八所資助院校之間重複修讀資助課程，特殊情況除外。"
+        ],
+        [
+          "學費（2027/28）",
+          "本地生 HK$49,500；非本地生 HK$210,000。"
+        ]
+      ],
+      "sources": [
+        [
+          "教大：非聯招一年級入學要求",
+          "https://www.apply.eduhk.hk/ug/nonjupas"
+        ],
+        [
+          "教大：非聯招重要日期",
+          "https://www.apply.eduhk.hk/ug/nonjupas_dates"
+        ],
+        [
+          "學費（2027/28）",
+          "https://www.apply.eduhk.hk/ug/fees"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港教育大學",
+        "uen": "The Education University of Hong Kong",
+        "mark": [
+          "qs",
+          "QS 2027 第 406"
+        ],
+        "t": "轉讀教大",
+        "ten": "Transfer Entry · Non-JUPAS",
+        "tags": [
+          "學士在讀可報",
+          "1 月 6 日主輪截止",
+          "部分設面試"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "本地生 HK$49,500／年；非本地生 HK$210,000／年（2027/28）",
+                "fee"
+              ],
+              [
+                "入讀",
+                "一年級為主，註冊後可申請轉學分"
+              ],
+              [
+                "截止",
+                "主輪 2027 年 1 月 6 日；最後 5 月 18 日",
+                "no"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "官網未列轉校 GPA 分數線，逐個個案看",
+                "score"
+              ],
+              [
+                "語言",
+                "按教大入學語文要求",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "1 月 6 日前交表優先考慮，1 至 3 月面試。",
+        "quote": true
+      }
+    },
+    {
+      "id": "local-hkmu",
+      "subject": "local",
+      "region": "本地學位生",
+      "code": "都大商科",
+      "title": "商業管理 JS9230",
+      "badge": "可以試",
+      "url": "https://www.hkmu.edu.hk/ba/bbahmgtj1/",
+      "internal": "",
+      "intro": "香港都會大學商業管理學榮譽工商管理學士，四年制，一年級入學。讀過企會財有幫助，但不是必修。",
+      "duration": "—",
+      "background": "文憑試中英 3、數 2、公民達標、兩科選修 2；2026 年收生中位數 17、下四分位數 15（最佳五科，第三方）",
+      "language": "文憑試英文 3 級",
+      "deadline": "2027 年 9 月 6 日開學",
+      "details": [
+        [
+          "最低要求",
+          "中文、英文 3 級，數學 2 級，公民與社會發展達標，另加兩科選修（或數學延伸單元）2 級，或同等學歷。"
+        ],
+        [
+          "學費",
+          "2026 年約 HK$97,730，扣除免入息審查資助後約 HK$62,610（第三方）。"
+        ],
+        [
+          "提醒",
+          "達到最低要求不等於取錄，按最佳五科分數比較。"
+        ]
+      ],
+      "sources": [
+        [
+          "都大：商業管理學課程",
+          "https://www.hkmu.edu.hk/ba/bbahmgtj1/"
+        ],
+        [
+          "收生分數整理",
+          "https://www.jupascalculator.app/universities/hkmu/js9230/"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港都會大學",
+        "uen": "Hong Kong Metropolitan University",
+        "mark": [
+          "ok",
+          "可以試"
+        ],
+        "t": "都大商科",
+        "ten": "BBA (Hons) in Management · JS9230",
+        "tags": [
+          "四年制",
+          "一年級入學",
+          "經聯招報名"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "2026 年約 HK$97,730；扣資助後約 HK$62,610（第三方）",
+                "fee"
+              ],
+              [
+                "開學",
+                "2027 年 9 月 6 日"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "文憑試中英 3、數 2、公民達標、兩科選修 2",
+                "score"
+              ],
+              [
+                "語言",
+                "文憑試英文 3 級",
+                "score"
+              ],
+              [
+                "參考",
+                "2026 年中位數 17、下四分位 15（最佳五科，第三方）"
+              ]
+            ]
+          ]
+        ],
+        "hl": "達到最低要求不等於取錄，按最佳五科分數比較。",
+        "quote": true
+      }
+    },
+    {
+      "id": "local-nonjupas",
+      "subject": "local",
+      "region": "本地學位生",
+      "code": "都大直報",
+      "title": "非聯招本地生",
+      "badge": "首輪 3 月底",
+      "url": "https://admissions.hkmu.edu.hk/ug/non-jupas-local/",
+      "internal": "",
+      "intro": "都大列明，只有文憑試成績的本地生要走聯招；持其他本地認可或海外學歷的才在都大網站報名。未讀完的學士算不算，要先問招生處。",
+      "duration": "—",
+      "background": "其他學歷須在 2027 年 8 月底前取得；大學成績可作輔助",
+      "language": "按課程",
+      "deadline": "首輪 2027 年 3 月 31 日；次輪 6 月 30 日",
+      "details": [
+        [
+          "報名",
+          "2026 年 10 月 20 日起接受申請，先到先審，額滿提早截止。"
+        ],
+        [
+          "成年學生",
+          "入學年 9 月 1 日前滿 25 歲，可按成年學生身份報名。"
+        ],
+        [
+          "先問清楚",
+          "官網沒有寫明在讀其他院校學士的處理方法，報名前先以電郵向招生處確認。"
+        ]
+      ],
+      "sources": [
+        [
+          "都大：非聯招本地生入學",
+          "https://admissions.hkmu.edu.hk/ug/non-jupas-local/"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港都會大學",
+        "uen": "Hong Kong Metropolitan University",
+        "mark": [
+          "tbd",
+          "先問清楚"
+        ],
+        "t": "都大直報",
+        "ten": "Non-JUPAS Local Entry",
+        "tags": [
+          "本地生",
+          "首輪 3 月底",
+          "先到先審"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "首輪",
+                "2027 年 3 月 31 日",
+                "no"
+              ],
+              [
+                "次輪",
+                "2027 年 6 月 30 日"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "其他學歷須在 2027 年 8 月底前取得；大學成績可作輔助",
+                "score"
+              ],
+              [
+                "語言",
+                "按課程",
+                "score"
+              ],
+              [
+                "留意",
+                "只有文憑試成績的要走聯招"
+              ]
+            ]
+          ]
+        ],
+        "hl": "未讀完的學士算不算，官網沒寫明，先問招生處。",
+        "quote": true
+      }
+    },
+    {
+      "id": "local-jupas",
+      "subject": "local",
+      "region": "本地學位生",
+      "code": "聯招補報",
+      "title": "用舊文憑試成績",
+      "badge": "1 月 13 日截止",
+      "url": "https://www.thestandard.com.hk/news/article/342324/JUPAS-upgrades-digital-experience-for-2027-applicants-with-new-e-payment-option-AI-Chatbot",
+      "internal": "",
+      "intro": "本地生在其他院校讀緊學士，想轉做都大一年級，有文憑試成績就可以重新走聯招。正常報名期已過，現在是補報期。",
+      "duration": "—",
+      "background": "現屆或往屆文憑試成績",
+      "language": "按文憑試英文科",
+      "deadline": "2027 年 9 月，一年級",
+      "details": [
+        [
+          "補報期",
+          "2026 年 12 月 4 日上午 9 時至 2027 年 1 月 13 日下午 5 時，期間可不限次數改選科。"
+        ],
+        [
+          "報名費",
+          "正常報名 HK$500，補報 HK$1,000。"
+        ],
+        [
+          "其他經驗",
+          "其他經驗及活動資料遞交至 2027 年 1 月 20 日下午 5 時。"
+        ]
+      ],
+      "sources": [
+        [
+          "英文虎報：2027 聯招安排",
+          "https://www.thestandard.com.hk/news/article/342324/JUPAS-upgrades-digital-experience-for-2027-applicants-with-new-e-payment-option-AI-Chatbot"
+        ],
+        [
+          "都大：非聯招本地生入學途徑",
+          "https://admissions.hkmu.edu.hk/ug/non-jupas-local/"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "大學聯招",
+        "uen": "JUPAS",
+        "mark": [
+          "no",
+          "1 月 13 日截止"
+        ],
+        "t": "聯招補報",
+        "ten": "Late Application · 2027 Entry",
+        "tags": [
+          "本地生",
+          "用文憑試成績",
+          "一年級"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "補報期",
+                "2026 年 12 月 4 日至 2027 年 1 月 13 日下午 5 時",
+                "no"
+              ],
+              [
+                "報名費",
+                "補報 HK$1,000",
+                "fee"
+              ],
+              [
+                "入讀",
+                "2027 年 9 月，一年級"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "現屆或往屆文憑試成績",
+                "score"
+              ],
+              [
+                "語言",
+                "按文憑試英文科",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "補報期內可不限次數改選科。",
+        "quote": false
+      }
+    },
+    {
+      "id": "local-credit",
+      "subject": "local",
+      "region": "本地學位生",
+      "code": "學分豁免",
+      "title": "護理轉商科",
+      "badge": "豁免不多",
+      "url": "https://www.hkmu.edu.hk/undergraduate-students/advanced-standing/",
+      "internal": "",
+      "intro": "轉做商科一年級後可以申請學分轉移或科目豁免。護理專科跟商科內容不同，多數只有英文、通識一類有機會。",
+      "duration": "—",
+      "background": "逐科看內容、成績和程度",
+      "language": "—",
+      "deadline": "取錄後申請",
+      "details": [
+        [
+          "怎樣批",
+          "按內容重疊、成績、課程結構、科目程度逐科決定。"
+        ],
+        [
+          "成績計算",
+          "轉移的學分會列在成績表上，但不計入平均績點。"
+        ],
+        [
+          "要有準備",
+          "轉校多數等於由頭讀四年，先計清時間和學費。"
+        ]
+      ],
+      "sources": [
+        [
+          "都大：全日制本科學分豁免",
+          "https://www.hkmu.edu.hk/undergraduate-students/advanced-standing/"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港都會大學",
+        "uen": "Hong Kong Metropolitan University",
+        "mark": [
+          "tbd",
+          "逐科審批"
+        ],
+        "t": "學分豁免",
+        "ten": "Advanced Standing",
+        "tags": [
+          "取錄後申請",
+          "逐科審批",
+          "不計績點"
+        ],
+        "g": [
+          [
+            "怎樣批",
+            [
+              [
+                "看甚麼",
+                "內容重疊、成績、課程結構、程度"
+              ],
+              [
+                "護理轉商",
+                "專科內容不同，多數只有英文、通識一類有機會",
+                "tbd"
+              ],
+              [
+                "成績表",
+                "轉移學分會列出，不計入平均績點"
+              ]
+            ]
+          ]
+        ],
+        "hl": "轉校多數等於由頭讀四年，先計清時間和學費。",
+        "quote": false
+      }
+    },
+    {
+      "id": "who",
+      "subject": "base",
+      "region": "先分清",
+      "code": "身份定路",
+      "title": "本地／非本地",
+      "badge": "先讀懂",
+      "url": "https://admissions.hku.hk/node/57",
+      "internal": "",
+      "intro": "持內地護照、讀書靠學生簽證，即使 HKU SPACE 高級文憑在香港讀，港校一般都當非本地生，走國際／非聯招（International / Non-JUPAS）報名，不走聯招。",
+      "duration": "—",
+      "background": "看身份，不看在哪讀",
+      "language": "按各校",
+      "deadline": "一年級為主",
+      "details": [
+        [
+          "原文要點",
+          "港大國際／非聯招計劃適用於持國際或其他國家考試學歷的非本地學生；以學生簽證、受養人簽證等在港的申請人視為非本地／國際申請人。"
+        ],
+        [
+          "為何重要",
+          "非本地生學費、名額、可申年級都跟本地生不同。"
+        ]
+      ],
+      "sources": [
+        [
+          "港大：國際／非聯招計劃",
+          "https://admissions.hku.hk/node/57"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "先分清",
+        "uen": "Local / Non-local",
+        "mark": [
+          "tbd",
+          "先看身份"
+        ],
+        "t": "身份定路",
+        "ten": "Residency Status",
+        "tags": [
+          "看身份",
+          "不看在哪讀",
+          "各校相同"
+        ],
+        "g": [
+          [
+            "怎樣分",
+            [
+              [
+                "學生簽證",
+                "一般當非本地生，走國際／非聯招",
+                "no"
+              ],
+              [
+                "受養人簽證",
+                "港大同樣視為非本地申請人",
+                "no"
+              ],
+              [
+                "香港身份",
+                "可走聯招或本地非聯招",
+                "yes"
+              ]
+            ]
+          ]
+        ],
+        "hl": "身份不同，學費、名額、可報年級都不同。",
+        "quote": false
+      }
+    },
+    {
+      "id": "year",
+      "subject": "base",
+      "region": "先分清",
+      "code": "入讀年級",
+      "title": "多數由一年級",
+      "badge": "要知道",
+      "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq",
+      "internal": "",
+      "intro": "轉去港校，非本地生通常重新由一年級讀起，再按已修大學課程申請學分轉移或豁免。中大常見問題寫明：國際生不論最高學歷，一律以一年級錄取。",
+      "duration": "—",
+      "background": "大學成績＋過往學歷",
+      "language": "按各校",
+      "deadline": "一年級＋學分轉移",
+      "details": [
+        [
+          "中大原文要點",
+          "獲錄取的國際生一律以一年級學生入學，不論申請人已達到的最高學歷；已修讀的大學課程可在註冊後申請學分豁免，個別審批。"
+        ],
+        [
+          "怎樣理解",
+          "轉校不是「直接升二年級」，可能多讀一年。"
+        ]
+      ],
+      "sources": [
+        [
+          "中大：非本地生常見問題",
+          "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "先分清",
+        "uen": "Year of Entry",
+        "mark": [
+          "tbd",
+          "多由一年級"
+        ],
+        "t": "入讀年級",
+        "ten": "Year 1 + Credit Transfer",
+        "tags": [
+          "一年級入學",
+          "再轉學分",
+          "可能多讀一年"
+        ],
+        "g": [
+          [
+            "怎樣計",
+            [
+              [
+                "中大",
+                "國際生不論最高學歷，一律一年級",
+                "no"
+              ],
+              [
+                "其後",
+                "註冊後申請學分豁免，個別審批"
+              ]
+            ]
+          ]
+        ],
+        "hl": "轉校不是直接升二年級，要預多一年時間。",
+        "quote": false
+      }
+    },
+    {
+      "id": "senior",
+      "subject": "base",
+      "region": "先分清",
+      "code": "高年插班",
+      "title": "多只限本地",
+      "badge": "先講清",
+      "url": "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-frequently-asked-questions",
+      "internal": "",
+      "intro": "用高級文憑插班三年級（高年級／Top-up）的資助名額，基本留給本地生。理大常見問題寫明：持副學士或高級文憑的非本地申請人不可以申請高年級，要以非本地生身份申請學士課程。",
+      "duration": "—",
+      "background": "高級文憑 GPA 參考",
+      "language": "按各校",
+      "deadline": "非本地：一年級",
+      "details": [
+        [
+          "理大原文要點",
+          "持副學士／高級文憑的非本地申請人不能申請高年級學位或 Top-up，應以非本地生身份申請學士課程。"
+        ],
+        [
+          "城大",
+          "城大高年級入學（Advanced Standing II）只開放本地生。"
+        ]
+      ],
+      "sources": [
+        [
+          "理大：高年級入學常見問題",
+          "https://www.polyu.edu.hk/study/ug/admissions/non-jupas-senior-year/non-jupas-senior-year-frequently-asked-questions"
+        ],
+        [
+          "城大：非聯招高年級入學",
+          "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "先分清",
+        "uen": "Senior Year Entry",
+        "mark": [
+          "no",
+          "多限本地生"
+        ],
+        "t": "高年插班",
+        "ten": "Senior Year / Top-up",
+        "tags": [
+          "副學士升學",
+          "高級文憑升學",
+          "三年級"
+        ],
+        "g": [
+          [
+            "誰可以",
+            [
+              [
+                "本地生",
+                "可以申請資助高年級名額",
+                "yes"
+              ],
+              [
+                "非本地生",
+                "理大不收高年級，要報一年級",
+                "no"
+              ],
+              [
+                "城大",
+                "高年級（二級）只限本地生",
+                "no"
+              ]
+            ]
+          ]
+        ],
+        "hl": "副學位升三年級，跟學士在讀轉校是兩條路。",
+        "quote": false
+      }
+    },
+    {
+      "id": "grades",
+      "subject": "base",
+      "region": "先分清",
+      "code": "看哪段分",
+      "title": "大學一年成績",
+      "badge": "重點",
+      "url": "https://join.ust.hk/admissions/post-secondary",
+      "internal": "",
+      "intro": "轉校主要看你在現讀大學的成績；以前的高級文憑 GPA 也會一併看，所以大學一年級要拉高分來彌補。科大寫明由本地或海外學位課程轉校，一般預期 GPA 達 B+ 或 80%。",
+      "duration": "—",
+      "background": "科大：B+ 或 80%",
+      "language": "按各校",
+      "deadline": "按學分定年級",
+      "details": [
+        [
+          "科大原文要點",
+          "由本地或海外學位課程轉校：一般預期 GPA 達 B+ 或 80%；其他申請人的學分轉移逐個考慮，入讀年級按獲批學分數而定。"
+        ],
+        [
+          "澳洲分數",
+          "澳洲大學（如悉大）用 WAM（加權平均分），80 分以上屬 High Distinction 等級，75–79 屬 Distinction。"
+        ]
+      ],
+      "sources": [
+        [
+          "科大：專上學歷申請",
+          "https://join.ust.hk/admissions/post-secondary"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "先分清",
+        "uen": "Academic Results",
+        "mark": [
+          "ok",
+          "重點"
+        ],
+        "t": "看哪段分",
+        "ten": "First-year University Grades",
+        "tags": [
+          "大學成績為主",
+          "舊成績也看",
+          "越高越好"
+        ],
+        "g": [
+          [
+            "分數線",
+            [
+              [
+                "科大",
+                "GPA B+ 或 80%（官網寫明）",
+                "yes"
+              ],
+              [
+                "其他校",
+                "多數未列分數線，逐個個案看"
+              ]
+            ]
+          ]
+        ],
+        "hl": "浸大、教大沒寫分數線，不代表分低也收。",
+        "quote": false
+      }
+    },
+    {
+      "id": "hku",
+      "subject": "top3",
+      "region": "QS 2027 第 11",
+      "code": "香港大學",
+      "title": "The University of Hong Kong",
+      "badge": "三大",
+      "url": "https://admissions.hku.hk/node/142",
+      "internal": "",
+      "intro": "港大：想轉校的要經「國際／非聯招計劃」申請一年級，並在表格列明現讀學位已修課程、申請學分轉移。理科非本地生學費 HK$280,000／年（2027/28）。",
+      "duration": "—",
+      "background": "一年大學佳績（官網未列分數）",
+      "language": "雅思 6.5；托福 93",
+      "deadline": "一年級＋學分轉移",
+      "details": [
+        [
+          "原文要點",
+          "如欲轉讀港大，應經國際／非聯招計劃申請一年級入學；須在申請表清楚列出現讀學士課程已修科目，並註明申請學分轉移。"
+        ],
+        [
+          "成績門檻",
+          "在認可大學讀完一年全日制學士課程，累積 GPA 達該校滿分的 70% 或 3.0（取較高者），即可用作符合一般學歷要求。"
+        ],
+        [
+          "學費",
+          "2027/28 非本地生 STEM 學院 HK$280,000／年。"
+        ],
+        [
+          "英語",
+          "雅思學術類總分 6.5（同一次考試）；或托福 iBT 93。"
+        ]
+      ],
+      "sources": [
+        [
+          "港大：轉校常見問題",
+          "https://admissions.hku.hk/node/142"
+        ],
+        [
+          "港大：學費",
+          "https://admissions.hku.hk/fees-and-scholarships/fees"
+        ],
+        [
+          "港大：英語要求",
+          "https://admissions.hku.hk/node/281"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港大學",
+        "uen": "The University of Hong Kong",
+        "mark": [
+          "qs",
+          "QS 2027 第 11"
+        ],
+        "t": "轉讀港大",
+        "ten": "Transfer via International / Non-JUPAS",
+        "tags": [
+          "一年級入學",
+          "要註明轉學分",
+          "逐個審批"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "本地生 HK$49,500／年；非本地生 STEM 學院 HK$280,000／年（2027/28）",
+                "fee"
+              ],
+              [
+                "入讀",
+                "一年級＋學分轉移"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "讀完一年學士，GPA 達滿分七成或 3.0，取較高者",
+                "score"
+              ],
+              [
+                "語言",
+                "雅思 6.5；托福 93",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "這是一般學歷門檻，不是錄取分，實際競爭高得多。",
+        "quote": true
+      }
+    },
+    {
+      "id": "cuhk",
+      "subject": "top3",
+      "region": "QS 2027 第 18",
+      "code": "香港中文大學",
+      "title": "The Chinese University of Hong Kong",
+      "badge": "三大",
+      "url": "https://admission.cuhk.edu.hk/international/requirements.html",
+      "internal": "",
+      "intro": "中大：完成最少一年認可大學本科課程即符合一般入學要求，但國際生一律一年級入學，已修課程註冊後再申請豁免。非本地生學費 HK$230,000／年（2027/28）。",
+      "duration": "—",
+      "background": "讀完最少一年大學（未列分數線）",
+      "language": "雅思 6.0；托福 80",
+      "deadline": "一年級，註冊後豁免",
+      "details": [
+        [
+          "原文要點",
+          "一般最低要求之一：在認可大學完成最少一年本科課程。國際生不論最高學歷均以一年級錄取；大學課程可在註冊後申請學分豁免，逐個考慮。"
+        ],
+        [
+          "學費",
+          "2027/28 非本地生 HK$230,000／年。"
+        ],
+        [
+          "英語",
+          "雅思總分 6.0；托福 iBT 80。"
+        ]
+      ],
+      "sources": [
+        [
+          "中大：國際生入學要求",
+          "https://admission.cuhk.edu.hk/international/requirements.html"
+        ],
+        [
+          "中大：國際生常見問題",
+          "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/faq"
+        ],
+        [
+          "中大：學費",
+          "https://admission.cuhk.edu.hk/non-jupas/fees/"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港中文大學",
+        "uen": "The Chinese University of Hong Kong",
+        "mark": [
+          "qs",
+          "QS 2027 第 18"
+        ],
+        "t": "轉讀中大",
+        "ten": "Transfer via Non-JUPAS",
+        "tags": [
+          "一年級入學",
+          "註冊後豁免",
+          "讀完一年可報"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "本地生 HK$49,500／年；非本地生 HK$230,000／年（2027/28）",
+                "fee"
+              ],
+              [
+                "入讀",
+                "一年級，註冊後申請豁免"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "讀完最少一年大學，官網未列分數線",
+                "score"
+              ],
+              [
+                "語言",
+                "雅思 6.0；托福 80",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "國際生不論最高學歷，一律由一年級讀起。",
+        "quote": true
+      }
+    },
+    {
+      "id": "hkust",
+      "subject": "top3",
+      "region": "QS 2027 第 33",
+      "code": "香港科技大學",
+      "title": "The Hong Kong University of Science and Technology",
+      "badge": "三大",
+      "url": "https://join.ust.hk/admissions/post-secondary",
+      "internal": "",
+      "intro": "科大：明確歡迎海外大學在讀生轉校，一般預期 GPA B+ 或 80%，入讀年級按獲批學分數定。非本地生學費 HK$260,000／年（2027/28）。",
+      "duration": "—",
+      "background": "GPA B+ 或 80%",
+      "language": "雅思 6.0；托福 80",
+      "deadline": "按學分定年級",
+      "details": [
+        [
+          "原文要點",
+          "由本地或海外學位課程轉校：一般預期 GPA B+ 或 80%；入讀年級視乎獲批學分。"
+        ],
+        [
+          "日期",
+          "專上學歷申請：2026 年 10 月初開放，優先輪 2026 年 11 月 25 日截止，之後仍有後續輪次。"
+        ],
+        [
+          "學費",
+          "2027/28 非本地生 HK$260,000／年。"
+        ],
+        [
+          "英語",
+          "雅思學術類總分 6.0；托福 iBT 80。"
+        ]
+      ],
+      "sources": [
+        [
+          "科大：專上學歷申請",
+          "https://join.ust.hk/admissions/post-secondary"
+        ],
+        [
+          "科大：轉校生",
+          "https://join.hkust.edu.hk/node/1781"
+        ],
+        [
+          "科大：學費",
+          "https://join.hkust.edu.hk/fees"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港科技大學",
+        "uen": "The Hong Kong University of Science and Technology",
+        "mark": [
+          "qs",
+          "QS 2027 第 33"
+        ],
+        "t": "轉讀科大",
+        "ten": "Transfer · Post-secondary Entry",
+        "tags": [
+          "明文歡迎轉校",
+          "按學分定年級",
+          "仍有後續輪次"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "本地生 HK$49,500／年；非本地生 HK$260,000／年（2027/28）",
+                "fee"
+              ],
+              [
+                "入讀",
+                "按獲批學分定年級"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "GPA B+ 或 80%",
+                "score"
+              ],
+              [
+                "語言",
+                "雅思 6.0；托福 80",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "少數寫明分數線的學校，成績好就值得報。",
+        "quote": true
+      }
+    },
+    {
+      "id": "polyu",
+      "subject": "other",
+      "region": "QS 2027 第 50",
+      "code": "香港理工大學",
+      "title": "The Hong Kong Polytechnic University",
+      "badge": "後備",
+      "url": "https://polyu.edu.hk/study/ug/admissions/international/general-entrance-requirements",
+      "internal": "",
+      "intro": "理大：非本地生以國際／其他學歷報一年級，高級文憑不可以插高年級。非本地生學費 HK$240,000／年。",
+      "duration": "—",
+      "background": "按學系",
+      "language": "雅思 6.0；托福 80",
+      "deadline": "一年級",
+      "details": [
+        [
+          "學費",
+          "非本地生 HK$240,000／年（官網現列）。"
+        ],
+        [
+          "英語",
+          "雅思學術類總分 6.0（同一次）；托福 iBT 80。"
+        ],
+        [
+          "插班",
+          "非本地副學士／高級文憑持有人不能申請高年級。"
+        ]
+      ],
+      "sources": [
+        [
+          "理大：學費",
+          "https://polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug"
+        ],
+        [
+          "理大：英語要求",
+          "https://polyu.edu.hk/study/international-other-qualifications-english-language-requirements"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港理工大學",
+        "uen": "The Hong Kong Polytechnic University",
+        "mark": [
+          "qs",
+          "QS 2027 第 50"
+        ],
+        "t": "轉讀理大",
+        "ten": "International / Other Qualifications",
+        "tags": [
+          "一年級入學",
+          "按學系收生",
+          "非本地不插班"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "本地生 HK$49,500／年（2027/28）；非本地生 HK$240,000／年",
+                "fee"
+              ],
+              [
+                "入讀",
+                "一年級"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "官網未列統一分數線，按學系",
+                "score"
+              ],
+              [
+                "語言",
+                "雅思 6.0；托福 80",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "非本地副學位持有人不可以申請高年級。",
+        "quote": true
+      }
+    },
+    {
+      "id": "cityu",
+      "subject": "other",
+      "region": "QS 2027 第 52",
+      "code": "香港城市大學",
+      "title": "City University of Hong Kong",
+      "badge": "後備",
+      "url": "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission",
+      "internal": "",
+      "intro": "城大：由本地或海外學士課程轉來的學生，可考慮 Advanced Standing I（一年級入學再轉學分）。非本地生學費 HK$240,000／年。",
+      "duration": "—",
+      "background": "按學系",
+      "language": "按大學英語要求",
+      "deadline": "Advanced Standing I",
+      "details": [
+        [
+          "原文要點",
+          "國際學歷持有人／由本地或海外學士課程轉校的學生，可獲考慮 Advanced Standing I 入學；高年級 Advanced Standing II 只限本地。"
+        ],
+        [
+          "學費",
+          "非本地生 HK$240,000／年（官網現列）。"
+        ]
+      ],
+      "sources": [
+        [
+          "城大：非聯招高年級入學",
+          "https://www.cityu.edu.hk/admo/admissions/non-jupas-senior-year-admission"
+        ],
+        [
+          "城大：非本地生收費",
+          "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "香港城市大學",
+        "uen": "City University of Hong Kong",
+        "mark": [
+          "qs",
+          "QS 2027 第 52"
+        ],
+        "t": "轉讀城大",
+        "ten": "Advanced Standing I",
+        "tags": [
+          "學士在讀可報",
+          "減修學分",
+          "畢業最少 91 學分"
+        ],
+        "g": [
+          [
+            "基本資料",
+            [
+              [
+                "學費",
+                "本地生 HK$49,500／年（2027/28）；非本地生 HK$240,000／年",
+                "fee"
+              ],
+              [
+                "入讀",
+                "Advanced Standing I（可減修學分）"
+              ]
+            ]
+          ],
+          [
+            "入學要求",
+            [
+              [
+                "成績",
+                "官網未列統一分數線，按學系",
+                "score"
+              ],
+              [
+                "語言",
+                "按大學英語要求",
+                "score"
+              ]
+            ]
+          ]
+        ],
+        "hl": "一般四年制要 121 學分，這個入學方式最少 91。",
+        "quote": true
+      }
+    },
+    {
+      "id": "plan-score",
+      "subject": "plan",
+      "region": "現讀大學",
+      "code": "第一年",
+      "title": "WAM 衝 80",
+      "badge": "最關鍵",
+      "url": "",
+      "internal": "",
+      "intro": "現在最實際的是把大學一年級成績做到 Distinction 以上，最好 80 分（High Distinction）。科大寫明預期 B+／80%，港大要「優異成績」，分不夠申請了都難。",
+      "duration": "—",
+      "background": "WAM 75–80 以上",
+      "language": "雅思按目標校",
+      "deadline": "—",
+      "details": [
+        [
+          "做法",
+          "選穩妥科目、每科功課計分搞清楚；理學士用數學、統計拉分。"
+        ],
+        [
+          "參考",
+          "以上為按科大公布 B+／80% 及港大要求推算的目標，不是錄取保證。"
+        ]
+      ],
+      "sources": [],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "準備路線",
+        "uen": "Preparation",
+        "mark": [
+          "ok",
+          "最關鍵"
+        ],
+        "t": "現讀大學",
+        "ten": "Aim for 80+",
+        "tags": [
+          "選穩妥科目",
+          "看清計分",
+          "目標 80 分"
+        ],
+        "g": [
+          [
+            "目標",
+            [
+              [
+                "科大",
+                "B+ 或 80%",
+                "yes"
+              ],
+              [
+                "澳洲 WAM",
+                "75–80 以上"
+              ],
+              [
+                "語言",
+                "雅思按目標校"
+              ]
+            ]
+          ]
+        ],
+        "hl": "這是按校方要求推算的目標，不是錄取保證。",
+        "quote": false
+      }
+    },
+    {
+      "id": "plan-time",
+      "subject": "plan",
+      "region": "時間表",
+      "code": "申請時間",
+      "title": "大一下學期",
+      "badge": "時間",
+      "url": "https://join.hkust.edu.hk/node/27",
+      "internal": "",
+      "intro": "",
+      "duration": "—",
+      "background": "交第一學期成績單",
+      "language": "—",
+      "deadline": "2027 年 9 月入學",
+      "details": [
+        [
+          "浸大",
+          "本地及內地申請人主輪 2027 年 1 月 4 日截止，延長輪至 5 月 31 日。"
+        ],
+        [
+          "教大",
+          "主輪 2027 年 1 月 6 日截止，最後收表 5 月 18 日。"
+        ],
+        [
+          "港大",
+          "2027 年入學國際／非聯招申請 2026 年 9 月 23 日開放。"
+        ],
+        [
+          "科大",
+          "2026 年 10 月初開放，優先輪 11 月 25 日截止，之後輪次見官網。"
+        ],
+        [
+          "中大",
+          "2027 年入學結果 2026 年 12 月至 2027 年 8 月陸續通知（非聯招常見問題）。"
+        ]
+      ],
+      "sources": [
+        [
+          "浸大非聯招申請日程",
+          "https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf"
+        ],
+        [
+          "教大非聯招重要日期",
+          "https://www.apply.eduhk.hk/ug/nonjupas_dates"
+        ],
+        [
+          "港大：國際學歷",
+          "https://admissions.hku.hk/zh-hans/apply/international-qualifications"
+        ],
+        [
+          "科大：專上學歷申請日期",
+          "https://join.hkust.edu.hk/node/27"
+        ],
+        [
+          "中大：非聯招常見問題",
+          "https://admission.cuhk.edu.hk/application/non-jupas/faq/"
+        ]
+      ],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "準備路線",
+        "uen": "Preparation",
+        "mark": [
+          "tbd",
+          "越早越好"
+        ],
+        "t": "申請時間",
+        "ten": "2027 Entry Timeline",
+        "tags": [
+          "1 月初最急",
+          "可後補成績",
+          "滾動放榜"
+        ],
+        "g": [
+          [
+            "2027 截止",
+            [
+              [
+                "浸大",
+                "主輪 1 月 4 日；延長輪 5 月 31 日",
+                "no"
+              ],
+              [
+                "教大",
+                "主輪 1 月 6 日；最後 5 月 18 日",
+                "no"
+              ],
+              [
+                "科大",
+                "優先輪已截，仍有後續輪次"
+              ]
+            ]
+          ]
+        ],
+        "hl": "先交表，第一學期成績出了再補。",
+        "quote": false
+      }
+    },
+    {
+      "id": "plan-docs",
+      "subject": "plan",
+      "region": "材料",
+      "code": "申請材料",
+      "title": "成績單＋大綱",
+      "badge": "要準備",
+      "url": "",
+      "internal": "",
+      "intro": "高級文憑成績單及畢業證、現讀大學成績單、已修科目課程大綱（學分轉移要用）、雅思或托福、個人陳述、一至兩封推薦信。",
+      "duration": "—",
+      "background": "兩份成績單",
+      "language": "雅思／托福",
+      "deadline": "—",
+      "details": [
+        [
+          "提示",
+          "課程大綱（course outline）要齊，學分轉移靠它；推薦信可找現讀大學講師。"
+        ],
+        [
+          "課程描述",
+          "OTC 免費幫你整理課程描述。"
+        ]
+      ],
+      "sources": [],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "準備路線",
+        "uen": "Preparation",
+        "mark": [
+          "tbd",
+          "要齊"
+        ],
+        "t": "申請材料",
+        "ten": "Documents",
+        "tags": [
+          "成績單",
+          "課程大綱",
+          "推薦信"
+        ],
+        "g": [
+          [
+            "要準備",
+            [
+              [
+                "成績",
+                "文憑試或副學位成績、現讀大學成績單"
+              ],
+              [
+                "轉學分",
+                "已修科目課程大綱"
+              ],
+              [
+                "其他",
+                "雅思或托福、個人陳述、一至兩封推薦信"
+              ],
+              [
+                "OTC",
+                "免費整理課程描述",
+                "yes"
+              ]
+            ]
+          ]
+        ],
+        "hl": "課程大綱要齊，學分轉移靠它。",
+        "quote": false
+      }
+    },
+    {
+      "id": "plan-risk",
+      "subject": "plan",
+      "region": "風險",
+      "code": "邊讀邊申",
+      "title": "不用退學",
+      "badge": "穩妥",
+      "url": "",
+      "internal": "",
+      "intro": "申請期間照常讀現在的大學，拿到錄取再決定走不走。不要為了轉校退學，沒有錄取就兩頭落空。",
+      "duration": "—",
+      "background": "—",
+      "language": "—",
+      "deadline": "—",
+      "details": [
+        [
+          "為何",
+          "港校只是考慮名額，轉校沒有保證；現讀的海外學位本身已經很有價值。"
+        ]
+      ],
+      "sources": [],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "準備路線",
+        "uen": "Preparation",
+        "mark": [
+          "ok",
+          "穩妥"
+        ],
+        "t": "邊讀邊申",
+        "ten": "Keep Your Current Place",
+        "tags": [
+          "不用退學",
+          "照常上課",
+          "取錄再決定"
+        ],
+        "g": [
+          [
+            "怎樣做",
+            [
+              [
+                "申請期間",
+                "照常讀現在的大學",
+                "yes"
+              ],
+              [
+                "拿到錄取",
+                "再決定走不走"
+              ],
+              [
+                "先退學",
+                "沒有錄取就兩頭落空",
+                "no"
+              ]
+            ]
+          ]
+        ],
+        "hl": "轉校沒有保證，千萬不要先退學。",
+        "quote": false
+      }
+    },
+    {
+      "id": "plan-master",
+      "subject": "plan",
+      "region": "另一條路",
+      "code": "讀完再碩",
+      "title": "學士＋港碩",
+      "badge": "後備",
+      "url": "",
+      "internal": "/zh/services/hong-kong-taught-masters/",
+      "intro": "如果第一年分數一般，最穩妥是讀完現讀學士，畢業再申港大、中大、科大授課碩士，學士背景反而更好看。",
+      "duration": "—",
+      "background": "學士畢業成績",
+      "language": "雅思按課程",
+      "deadline": "碩士一年",
+      "details": [
+        [
+          "為何",
+          "港三大碩士看學士院校和成績，海外名校，畢業 WAM 夠高申碩成功率比轉本科高。"
+        ]
+      ],
+      "sources": [],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "準備路線",
+        "uen": "Preparation",
+        "mark": [
+          "ok",
+          "後備"
+        ],
+        "t": "讀完再碩",
+        "ten": "Bachelor + Hong Kong Master’s",
+        "tags": [
+          "先讀完學士",
+          "碩士多為一年",
+          "看畢業成績"
+        ],
+        "g": [
+          [
+            "適合誰",
+            [
+              [
+                "首年分數一般",
+                "讀完學士再申港碩",
+                "yes"
+              ],
+              [
+                "看甚麼",
+                "學士院校和畢業成績"
+              ],
+              [
+                "語言",
+                "雅思按課程"
+              ]
+            ]
+          ]
+        ],
+        "hl": "轉不成也有路，學士畢業再申港碩。",
+        "quote": false
+      }
+    },
+    {
+      "id": "otc-free",
+      "subject": "svc",
+      "region": "OTC",
+      "code": "免費評估",
+      "title": "看成績定位",
+      "badge": "OTC 服務",
+      "url": "",
+      "internal": "",
+      "intro": "傳高級文憑和現讀大學成績單給我們，免費告訴你轉校值不值得、哪幾所有機會、還是讀完再申碩。",
+      "duration": "—",
+      "background": "先看成績單",
+      "language": "—",
+      "deadline": "—",
+      "details": [
+        [
+          "包括",
+          "成績定位、選校建議、時間表。"
+        ]
+      ],
+      "sources": [],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "海外督導 OTC",
+        "uen": "Overseas Tutorial Centre",
+        "mark": [
+          "ok",
+          "免費"
+        ],
+        "t": "免費評估",
+        "ten": "Free Assessment",
+        "tags": [
+          "看成績單",
+          "定學校",
+          "排時間"
+        ],
+        "g": [
+          [
+            "你要給",
+            [
+              [
+                "成績",
+                "文憑試或副學位成績、大學成績單"
+              ],
+              [
+                "身份",
+                "香港身份或學生簽證"
+              ],
+              [
+                "目標",
+                "想轉哪校哪系"
+              ]
+            ]
+          ],
+          [
+            "你會得到",
+            [
+              [
+                "結果",
+                "值不值得轉、哪幾所有機會",
+                "yes"
+              ]
+            ]
+          ]
+        ],
+        "hl": "分數不合適，我們會直接說，不硬推。",
+        "quote": true
+      }
+    },
+    {
+      "id": "otc-hk",
+      "subject": "svc",
+      "region": "OTC",
+      "code": "港校遞交",
+      "title": "評估報價",
+      "badge": "OTC 服務",
+      "url": "",
+      "internal": "",
+      "intro": "先免費看成績定學校，再幫你寫個人陳述、推薦信草稿、填表、遞交和跟進。評估報價。",
+      "duration": "—",
+      "background": "先看成績單",
+      "language": "雅思按各校",
+      "deadline": "按當年非聯招",
+      "details": [
+        [
+          "收費",
+          "香港本科非聯招申請代辦費評估報價。聯招由學生本人報名。"
+        ],
+        [
+          "不包",
+          "申請費、學費、簽證費由申請人直接繳付。"
+        ]
+      ],
+      "sources": [],
+      "fund": "na",
+      "status": "open",
+      "n": {
+        "uni": "海外督導 OTC",
+        "uen": "Overseas Tutorial Centre",
+        "mark": [
+          "tbd",
+          "評估報價"
+        ],
+        "t": "港校遞交",
+        "ten": "Application Service",
+        "tags": [
+          "文書",
+          "填表",
+          "跟進"
+        ],
+        "g": [
+          [
+            "包括",
+            [
+              [
+                "文書",
+                "個人陳述、推薦信草稿、課程描述"
+              ],
+              [
+                "遞交",
+                "填表、上載、跟進"
+              ],
+              [
+                "收費",
+                "評估報價",
+                "fee"
+              ]
+            ]
+          ],
+          [
+            "不包",
+            [
+              [
+                "自付",
+                "申請費、學費、簽證費"
+              ],
+              [
+                "聯招",
+                "由學生本人報名"
+              ]
+            ]
+          ]
+        ],
+        "hl": "書面報價確認後才開始辦理。",
+        "quote": true
+      }
+    }
+  ],
+  "guide": [
+    {
+      "id": "g-check",
+      "tab": "check",
+      "title": "先問三件事",
+      "desc": "<p><b>身份：</b>有沒有香港身份證？定是靠學生簽證？決定走本地定非本地。</p><p><b>成績：</b>高級文憑 GPA、現在大學每科分數。</p><p><b>目標：</b>想轉哪所、哪個學系；理科學系名額和要求差很遠。</p>"
+    },
+    {
+      "id": "g-apply",
+      "tab": "apply",
+      "title": "申請步驟",
+      "desc": "<ol><li>第一學期成績出了即評估</li><li>選 8–10 個課程</li><li>寫個人陳述、準備課程大綱</li><li>經各校國際／非聯招系統遞交</li><li>面試（如有）</li><li>錄取後再決定是否離開現讀大學</li></ol>"
+    },
+    {
+      "id": "g-fee",
+      "tab": "fee",
+      "title": "費用服務",
+      "desc": "<p>香港本科非聯招申請代辦費評估報價。聯招由學生本人報名，OTC 免費幫忙排選科次序。報名費、學費、簽證費另付。</p>"
+    },
+    {
+      "id": "chsi-reports",
+      "tab": "apply",
+      "title": "學信報告",
+      "desc": "<p>內地大學在讀／畢業與高中背景所需文件不同；先按目標院校選報告，不照搬港碩清單。<a href=\"/zh/services/chsi-report-guide/\">學信報告：港本適用情況及辦理流程 →</a></p>"
+    }
+  ]
 }

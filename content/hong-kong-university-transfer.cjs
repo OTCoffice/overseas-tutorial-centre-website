@@ -2,16 +2,15 @@ const {pageShell}=require('../site');
 const a=require('./hong-kong-university-transfer.json');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
-const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
-<div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge ${p.status==='open'?'funded':''}">${esc(p.badge)}</span></div>
-<h3>${esc(p.code)} <span>${esc(p.title)}</span></h3>
-<div class="cd-chips">${p.duration!=='—'?`<span>${esc(p.duration)}</span>`:''}<span>${p.url?'附官方來源':'以官方公佈為準'}</span></div>
-<p class="cd-desc">${esc(p.intro)}</p>
-<dl class="em-facts"><div><dt>成績</dt><dd>${esc(p.background)}</dd></div><div><dt>英語</dt><dd>${esc(p.language)}</dd></div></dl>
-<p class="em-deadline"><b>入讀</b> ${esc(p.deadline)}</p>
+const {apcss,rulecss}=require('./card-page-styles.cjs');
+const QUOTE='https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A';
+const card=p=>{const n=p.n;return `<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
+<div class="cd-top ap-head"><span class="ap-uni">${esc(n.uni)} <i>${esc(n.uen)}</i></span><span class="${n.mark[0]==='qs'?'ap-qs':'ap-v '+n.mark[0]}">${esc(n.mark[1])}</span></div>
+<h3>${esc(n.t)} <span class="ap-en">${esc(n.ten)}</span></h3>
+<div class="cd-desc"><div class="ap-tags">${n.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>${n.g.map(([h,rows])=>`<div class="ap-g"><b>${esc(h)}</b><dl>${rows.map(([k,v,c])=>`<dt>${esc(k)}</dt><dd${c?` class="ap-${c}"`:''}>${esc(v)}</dd>`).join('')}</dl></div>`).join('')}<p class="ap-hl"><b>重點：</b>${esc(n.hl)}</p></div>
 <template class="cd-more"><p class="cd-source">${p.sources.length?'官方說明｜中文摘要':'OTC 整理｜申請前自行核對'}</p>${p.details.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}<p class="cd-source">核對：${a.checked}。${p.sources.length?'以下官方頁面相關內容的中文整理，非官方譯文。':'無單一官方頁面，以相關院校或考試院公布為準。'}</p>${p.sources.length?`<ul class="em-sources">${p.sources.map(([t,u])=>`<li>${link(u,t)}</li>`).join('')}</ul>`:''}</template>
-<div class="cd-btns">${p.url?`<a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a>`:''}${p.internal?`<a class="cd-s" href="${esc(p.internal)}">查看服務</a>`:''}</div>
-</article>`;
+<div class="cd-btns">${p.url?`<a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(n.t)} 官方說明">官方說明</a>`:''}${p.internal?`<a class="cd-s" href="${esc(p.internal)}">查看專頁</a>`:''}${n.quote?`<a class="cd-s" href="${QUOTE}" target="_blank" rel="noopener">評估報價</a>`:''}</div>
+</article>`};
 const groups=[['check','先問三件事'],['apply','申請步驟'],['fee','費用服務']];
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
 module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'hkut-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
@@ -40,6 +39,7 @@ module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'hkut
 .em-crumb{font-size:13px;color:#677078;margin:0 0 14px}.em-crumb a{color:#677078}
 </style>
 <script>(()=>{const r=document.querySelector('.em-directory'),cards=[...r.querySelectorAll('.cd-card')],q=r.querySelector('#em-search'),fund=r.querySelector('#em-fund'),status=r.querySelector('#em-status'),tabs=[...r.querySelectorAll('.em-tabs button')];let subject='all';const searchable=new Map(cards.map(c=>[c,c.innerText.toLowerCase()]));function update(){const term=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const visible=(subject==='all'||c.dataset.subject===subject)&&(fund.value==='all'||c.dataset.fund===fund.value)&&(status.value==='all'||c.dataset.status===status.value)&&searchable.get(c).includes(term);c.hidden=!visible;if(visible)n++});r.querySelector('#em-count').textContent=n;r.querySelector('#em-empty').hidden=n>0}tabs.forEach(t=>t.addEventListener('click',()=>{subject=t.dataset.subject;tabs.forEach(b=>b.setAttribute('aria-pressed',String(b===t)));update()}));q.addEventListener('input',update);fund.addEventListener('change',update);status.addEventListener('change',update);r.querySelector('#em-reset').addEventListener('click',()=>{q.value='';fund.value=status.value='all';subject='all';tabs.forEach(t=>t.setAttribute('aria-pressed',String(t.dataset.subject==='all')));update()});if(location.hash){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(target){const d=target.closest('details');if(d)d.open=true;target.scrollIntoView()}}})();</script>
+${apcss}${rulecss}<style id="hkut-ap">html:root body.hkut-page .cd .cd-card{border-top:3px solid #74333a}html:root body.hkut-page .cd .cd-card h3 .ap-en{display:block;margin-left:0!important}html:root body.hkut-page .cd .cd-card h3{font-size:16px}</style>
 <style id="cd-graybar">
 html body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}
 html body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}
