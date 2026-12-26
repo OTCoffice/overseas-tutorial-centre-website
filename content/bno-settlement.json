@@ -2,9 +2,9 @@
  "slug": "bno-settlement",
  "path": "/zh/services/bno-settlement/",
  "name": "港人永居",
- "sub": "學位認證・英文考試・費用",
- "summary": "港人簽證滿五年申請英國永居及其後入籍：香港學位認證費用與時間、B1 英文考試比較、離境日數、費用，以及 BN(O) 護照過期、出入境和登記入籍。",
- "summaryZh": "港人簽證滿五年申請英國永居及其後入籍：香港學位認證費用與時間、B1 英文考試比較、離境日數、費用，以及 BN(O) 護照過期、出入境和登記入籍。",
+ "sub": "英文豁免・學位認證・費用",
+ "summary": "港人簽證滿五年申請英國永居及其後入籍：英文豁免十一種情況（英國學位、香港讀的英國學位、年齡、健康、國籍、英國會考）、香港學位認證費用與時間、B1 英文考試、離境日數、費用，以及 BN(O) 護照過期和登記入籍。",
+ "summaryZh": "港人簽證滿五年申請英國永居及其後入籍：英文豁免十一種情況（英國學位、香港讀的英國學位、年齡、健康、國籍、英國會考）、香港學位認證費用與時間、B1 英文考試、離境日數、費用，以及 BN(O) 護照過期和登記入籍。",
  "audience": "持港人簽證在英國居住、準備申請永居的香港家庭。",
  "items": [
   [
@@ -29,17 +29,17 @@
  "line": "English · Ecctis · Fees",
  "related": "/zh/services/uk-after-graduation/",
  "relatedName": "英國去留",
- "titleZh": "港人英國永居與入籍｜香港學位認證、B1 考試、BN(O) 護照過期、登記入籍費用｜海外督導 OTC",
+ "titleZh": "港人英國永居與入籍｜英文豁免、英國學位免評估、香港學位認證、B1 考試、登記入籍費用｜海外督導 OTC",
  "shareImageZh": "/assets/social/bno-settlement-share-20261225b.png",
  "socialImageVersion": "v=20261225-2",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "feeScope": "文件免費先看；代擬信件及口試練習評估後報價。",
  "thirdPartyCosts": "學位認證、考試、永居申請費由本人直接支付。",
  "outcomes": "學位認證由指定機構決定，永居由英國內政部審批；個案法律意見由持牌移民顧問或律師提供。",
- "intro": "香港的大學學位可以證明英文，但要先做學歷及語言評估：210 英鎊另加增值稅，約 20 個工作天，補文件會重新計。成績單背面註明英語授課不算，要大學另開一封信。趕時間的話，考一個 B1 聽說試 160 英鎊起，幾日就有成績。港人簽證現在仍是 B1，內政部預計 2027 年 3 月修例升 B2，再給 12 個月通知期。核對日期 2026-12-25。",
+ "intro": "用學位證明英文，先看證書由哪間大學頒發。英國大學頒發的，就算在香港讀，也不用考試、不用做學歷評估；香港的大學頒發的，要做學歷及語言評估，210 英鎊另加增值稅，約 20 個工作天，並要大學開英語授課信。兩樣都沒有，可以考一個 B1 聽說試，160 英鎊起。未滿 18 歲、滿 65 歲或有長期病患，另有豁免。港人簽證現在仍是 B1，內政部預計 2027 年 3 月修例升 B2，再給 12 個月通知期。核對日期 2026-12-26。",
  "cards": [
   [
    "永居流程",
@@ -157,7 +157,7 @@
    "學位認證",
    "授課語言",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">英語授課信 <i>MOI letter</i></span><span class=\"ap-v no\">必須另開</span></p><p class=\"ap-en\">Medium of instruction</p><div class=\"ap-tags\"><span>大學開信</span><span>成績單不算</span><span>全英授課</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>信件</dt><dd class=ap-score>註明全程英語授課</dd><dt>成績單背面註明</dt><dd class=ap-no>不接受</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>信上若寫「中文輔助」，有機會不獲接納，先看清楚再交。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英語授課信 <i>MOI letter</i></span><span class=\"ap-v no\">必須另開</span></p><p class=\"ap-en\">Medium of instruction</p><div class=\"ap-tags\"><span>大學開信</span><span>成績單不算</span><span>全英授課</span></div><div class=\"ap-g\"><b>要求</b><dl><dt>信件</dt><dd class=ap-score>註明全程英語授課</dd><dt>成績單背面註明</dt><dd class=ap-no>不接受</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這封信只有香港等非英國大學頒發的學位才要。信上若寫「中文輔助」，有機會不獲接納，先看清楚再交。</p>",
    {
     "chips": [],
     "primary": {
@@ -193,20 +193,6 @@
      "href": "https://qls.ecctis.com/"
     },
     "more": "<p>內政部指定的學歷及語言評估服務，分兩種：英文水平連學歷比較、只作學歷比較。永居用學位證明英文，選第一種。2025 年 5 月起取代舊有簽證及入籍服務。</p><p class=\"cd-src\">來源：Ecctis 學歷及語言評估服務；收費及時間綜合律師行與申請指南；核對日期 2026-12-25。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "學位認證",
-   "哪些學位",
-   "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">適用範圍 <i>Which degrees</i></span><span class=\"ap-v ok\">學士以上</span></p><p class=\"ap-en\">Bachelor or above</p><div class=\"ap-tags\"><span>學士</span><span>碩士</span><span>博士</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>香港學士、碩士</dt><dd class=ap-yes>英語授課即可</dd><dt>英國大學頒發</dt><dd class=ap-yes>不用認證，直接用證書</dd><dt>副學士、文憑</dt><dd class=ap-no>不符合</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在香港讀、由英國大學頒發的學位，先看證書上的頒發機構。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
-    },
-    "more": "<p>英文要求可用以下任一方式證明：以往申請已獲接納的同級證明、英語國家國籍、英語授課學位、兩年內的認可英文試，或在英國中小學取得的英文會考及高考。英國以外的學位須另有指定評估機構確認。</p><p class=\"cd-src\">來源：英國移民規則附錄 English Language（2026-12-10 版）；核對日期 2026-12-25。以官方最新公布為準。</p>"
    }
   ],
   [
@@ -281,44 +267,182 @@
   ],
   [
    "豁免情形",
-   "年齡豁免",
+   "對號入座",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">不用考英文 <i>Age exemption</i></span><span class=\"ap-v ok\">免英文</span></p><p class=\"ap-en\">Under 18 or 65+</p><div class=\"ap-tags\"><span>未滿十八</span><span>六十五以上</span><span>以遞交日計</span></div><div class=\"ap-g\"><b>豁免</b><dl><dt>未滿 18 歲</dt><dd class=ap-yes>免英文、免生活知識</dd><dt>65 歲或以上</dt><dd class=ap-yes>免英文、免生活知識</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>父母快滿 65 歲的，可以先算遞交日再決定考不考。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">先找自己那行 <i>Find your case</i></span><span class=\"ap-v ok\">十一種</span></p><p class=\"ap-en\">Do you need an English test?</p><div class=\"cd-fee-table bno-t\"><table><thead><tr><th>你的情況</th><th>要考英文嗎</th><th>要學歷評估嗎</th><th>交什麼</th></tr></thead><tbody><tr><td>學位由英國大學頒發，在香港讀也算</td><td data-l=\"英文試\"><span class=\"ap-yes\">不用</span></td><td data-l=\"學歷評估\"><span class=\"ap-yes\">不用</span></td><td data-l=\"要交\">畢業證書、成績單或大學信</td></tr><tr><td>香港的大學頒發學位，英語授課</td><td data-l=\"英文試\"><span class=\"ap-yes\">不用</span></td><td data-l=\"學歷評估\"><span class=\"ap-no\">要</span></td><td data-l=\"要交\">畢業證書＋評估確認</td></tr><tr><td>美國、澳洲、紐西蘭、愛爾蘭等地讀的學位</td><td data-l=\"英文試\"><span class=\"ap-yes\">不用</span></td><td data-l=\"學歷評估\"><span class=\"ap-no\">要，只比對學歷</span></td><td data-l=\"要交\">畢業證書＋評估確認</td></tr><tr><td>加拿大或其他地方的英語授課學位</td><td data-l=\"英文試\"><span class=\"ap-yes\">不用</span></td><td data-l=\"學歷評估\"><span class=\"ap-no\">要，連授課語言</span></td><td data-l=\"要交\">畢業證書＋評估確認</td></tr><tr><td>在英國中小學讀過，有英文科會考或高考</td><td data-l=\"英文試\"><span class=\"ap-yes\">不用</span></td><td data-l=\"學歷評估\"><span class=\"ap-yes\">不用</span></td><td data-l=\"要交\">證書或考試局成績單</td></tr><tr><td>以前的英國簽證已證明過同級英文</td><td data-l=\"英文試\"><span class=\"ap-yes\">不用再考</span></td><td data-l=\"學歷評估\"><span class=\"ap-yes\">不用</span></td><td data-l=\"要交\">舊批准紀錄</td></tr><tr><td>持美國、加拿大、澳洲等指定國籍</td><td data-l=\"英文試\"><span class=\"ap-yes\">不用</span></td><td data-l=\"學歷評估\"><span class=\"ap-yes\">不用</span></td><td data-l=\"要交\">該國護照</td></tr><tr><td>遞交當日未滿 18 歲或已滿 65 歲</td><td data-l=\"英文試\"><span class=\"ap-yes\">豁免</span></td><td data-l=\"學歷評估\"><span class=\"ap-yes\">不用</span></td><td data-l=\"要交\">證件上的出生日期</td></tr><tr><td>長期病患或殘疾，令你學不到英文</td><td data-l=\"英文試\"><span class=\"ap-yes\">可申請豁免</span></td><td data-l=\"學歷評估\"><span class=\"ap-yes\">不用</span></td><td data-l=\"要交\">醫生填的表格＋醫療報告</td></tr><tr><td>在英合法住滿 15 年的配偶、父母、成年子女</td><td data-l=\"英文試\"><span class=\"ap-yes\">可申請豁免</span></td><td data-l=\"學歷評估\"><span class=\"ap-yes\">不用</span></td><td data-l=\"要交\">初級英文證明＋老師確認</td></tr><tr><td>以上都不是</td><td data-l=\"英文試\"><span class=\"ap-no\">要考</span></td><td data-l=\"學歷評估\">—</td><td data-l=\"要交\">兩年內的認可聽說試</td></tr></tbody></table></div><p class=\"ap-hl\"><b>重點：</b>最多人卡在這裡：學位要看哪間大學「頒發」，不是在哪裡上課。</p>",
    {
     "chips": [],
+    "wide": true,
+    "more": "<p>英國移民規則把情況分兩類：一是豁免，即年齡、健康、住滿 15 年；二是用其他證明代替考試，即學位、英國學校成績、國籍、舊批准紀錄。兩類都不用考英文試，但要交的文件不同。</p><p class=\"cd-src\">來源：英國移民規則附錄 English Language（EL 1.1 至 EL 7.2）；核對日期 2026-12-26。以官方最新公布為準。</p>",
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
-    },
-    "more": "<p>英文要求可用以下任一方式證明：以往申請已獲接納的同級證明、英語國家國籍、英語授課學位、兩年內的認可英文試，或在英國中小學取得的英文會考及高考。英國以外的學位須另有指定評估機構確認。</p><p class=\"cd-src\">來源：英國移民規則附錄 English Language（2026-12-10 版）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+    }
    }
   ],
   [
    "豁免情形",
-   "健康原因",
+   "英國學位",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">殘疾或長期病 <i>Medical exemption</i></span><span class=\"ap-v tbd\">要醫生證明</span></p><p class=\"ap-en\">Condition preventing study</p><div class=\"ap-tags\"><span>醫生填表</span><span>長期情況</span><span>逐宗審批</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>情況</dt><dd class=ap-score>身體或精神狀況令人無法達標</dd><dt>證明</dt><dd>醫生填寫指定表格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>短期生病通常不算，證明要寫清楚為何學不到。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">在香港讀也算 <i>Awarded by a UK university</i></span><span class=\"ap-v ok\">免考免評估</span></p><p class=\"ap-en\">UK degree, wherever you studied</p><div class=\"ap-tags\"><span>學士或以上</span><span>英語授課</span><span>看頒發機構</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>頒發</dt><dd class=ap-yes>英國認可的大學</dd><dt>級別</dt><dd class=ap-yes>學士、碩士、博士</dd><dt>上課地點</dt><dd class=ap-yes>不限，在香港讀也可以</dd><dt>學歷評估</dt><dd class=ap-yes>不用做</dd></dl></div><div class=\"ap-g\"><b>證明，三選一</b><dl><dt>一</dt><dd>畢業證書</dd><dt>二</dt><dd>大學發出的成績單</dd><dt>三</dt><dd>大學信，內容等同證書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>證書若寫明要連成績單一起看，兩份都交最穩妥。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/english-language/degrees-in-english"
+    },
+    "more": "<p>政府網頁寫明，英語授課、由英國院校頒發的學位可直接用，即使在英國以外修讀。移民規則 EL 5.4 只要求「英國以外機構頒發」的學位另交評估確認。審批人員會查：頒發機構是否英國認可、是否學士或以上、是否學術學位。條文沒有把學位分 B1 或 B2，所以日後升 B2，按現行寫法學位仍可用。</p><p class=\"cd-src\">來源：英國政府網站及移民規則 EL 5.1 至 5.4；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "校外課程",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港專業進修學院 <i>UK degrees taught in Hong Kong</i></span><span class=\"ap-v tbd\">看證書</span></p><p class=\"ap-en\">Who awarded the degree?</p><div class=\"ap-tags\"><span>銜接學位</span><span>兼讀</span><span>遙距</span></div><div class=\"ap-g\"><b>怎樣分</b><dl><dt>英國大學頒發</dt><dd class=ap-yes>不用評估，例如 Oxford Brookes</dd><dt>香港院校頒發</dt><dd class=ap-no>要做評估</dd><dt>兩校聯合頒發</dt><dd class=ap-tbd>先寫信問英國那間大學</dd><dt>只有副學士、高級文憑</dt><dd class=ap-no>不能當學位用</dd></dl></div><div class=\"ap-g\"><b>遞交前查三樣</b><dl><dt>一</dt><dd>證書上的大學名</dd><dt>二</dt><dd>學位名稱是否學士或以上</dd><dt>三</dt><dd>成績單有否寫英語授課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在城大、港大等校園上課不代表由它頒發，拿證書出來看一眼就知道。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://assets.publishing.service.gov.uk/media/68121f2696fbee8040008588/English+language+requirement+_1_.pdf"
+    },
+    "more": "<p>很多香港人讀的是英國大學在港開辦的銜接學位，由本地學院協辦，證書由英國大學發出，這類當英國學位處理。聯合頒發的情況條文沒有逐一說明，先請大學書面確認頒發機構。英國認可院校可在政府網站查。</p><p class=\"cd-src\">來源：英國政府網站及內政部審批指引第 12 版；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "英語國家學位",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">美澳紐愛等地 <i>Majority English-speaking countries</i></span><span class=\"ap-v tbd\">免考要評估</span></p><p class=\"ap-en\">Degrees taught in the US, Australia, Ireland</p><div class=\"ap-tags\"><span>不用考試</span><span>只比對學歷</span><span>加拿大例外</span></div><div class=\"ap-g\"><b>要做什麼</b><dl><dt>指定國家或愛爾蘭</dt><dd class=ap-yes>評估確認等同英國學士或以上</dd><dt>加拿大</dt><dd class=ap-no>要連授課語言一起確認</dd><dt>其他國家</dt><dd class=ap-no>要連授課語言一起確認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>加拿大人可以憑國籍過關，但加拿大學位不能當英語國家學位用。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
     },
-    "more": "<p>英文要求可用以下任一方式證明：以往申請已獲接納的同級證明、英語國家國籍、英語授課學位、兩年內的認可英文試，或在英國中小學取得的英文會考及高考。英國以外的學位須另有指定評估機構確認。</p><p class=\"cd-src\">來源：英國移民規則附錄 English Language（2026-12-10 版）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+    "more": "<p>在指定英語國家或愛爾蘭的大學修讀的學位，毋須另證明英語授課，但仍要評估機構確認學歷等同英國學士或以上。加拿大被排除，須證明英語授課。評估服務收費與香港學位相同，見「學位認證」。</p><p class=\"cd-src\">來源：英國移民規則 EL 5.2 及 5.4；核對日期 2026-12-26。以官方最新公布為準。</p>"
    }
   ],
   [
    "豁免情形",
    "英國讀書",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">會考或高考 <i>UK school exams</i></span><span class=\"ap-v ok\">可以代替</span></p><p class=\"ap-en\">GCSE or A-level English</p><div class=\"ap-tags\"><span>十八歲前</span><span>英國學校</span><span>英文科</span></div><div class=\"ap-g\"><b>接受</b><dl><dt>英文會考、高考</dt><dd class=ap-yes>在英國學校讀並取得</dd><dt>香港文憑試英文</dt><dd class=ap-no>不在接受名單</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>子女滿 18 歲的，先翻出他的英文科證書。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">會考或高考 <i>UK school qualifications</i></span><span class=\"ap-v ok\">可以代替</span></p><p class=\"ap-en\">GCSE, A level or Scottish Higher in English</p><div class=\"ap-tags\"><span>英文或英國文學</span><span>英國學校</span><span>十八歲前入學</span></div><div class=\"ap-g\"><b>接受</b><dl><dt>科目</dt><dd class=ap-yes>英文或英國文學</dd><dt>考試</dt><dd class=ap-yes>會考、國際會考、高考、蘇格蘭同級</dd><dt>學校</dt><dd class=ap-yes>在英國的學校，未滿 18 歲開始讀</dd><dt>最低等級</dt><dd>條文沒有列明</dd></dl></div><div class=\"ap-g\"><b>不接受</b><dl><dt>成人進修、函授</dt><dd class=ap-no>不算</dd><dt>在香港考的國際會考</dt><dd class=ap-no>不算</dd><dt>香港文憑試英文</dt><dd class=ap-no>不算</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>子女遞交時已滿 18 歲，先找英文科證書，多半不用再考。</p>",
    {
     "chips": [],
     "primary": {
      "label": "官方說明",
      "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
     },
-    "more": "<p>英文要求可用以下任一方式證明：以往申請已獲接納的同級證明、英語國家國籍、英語授課學位、兩年內的認可英文試，或在英國中小學取得的英文會考及高考。英國以外的學位須另有指定評估機構確認。</p><p class=\"cd-src\">來源：英國移民規則附錄 English Language（2026-12-10 版）；核對日期 2026-12-25。以官方最新公布為準。</p>"
+    "more": "<p>考試本身可以在 18 歲之後考，只要是在英國學校的學業，而且未滿 18 歲時已入學。頒發機構須受英國考試監管機構監管。證明用證書或考試局發出的成績單。</p><p class=\"cd-src\">來源：英國移民規則 EL 7.1、7.2 及內政部審批指引第 12 版；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "舊批准紀錄",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">以前證明過 <i>Met in a previous application</i></span><span class=\"ap-v ok\">不用重考</span></p><p class=\"ap-en\">Already accepted by the Home Office</p><div class=\"ap-tags\"><span>申請要獲批</span><span>同級或以上</span><span>考試過期也可</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>以前的申請</dt><dd class=ap-yes>已獲批准</dd><dt>當時的級別</dt><dd class=ap-yes>B1 或以上</dd><dt>港人簽證</dt><dd class=ap-no>申請時不看英文，不算</dd></dl></div><div class=\"ap-g\"><b>常見例子</b><dl><dt>學生簽證</dt><dd class=ap-yes>多數可以</dd><dt>工作簽證</dt><dd class=ap-yes>多數可以</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>以前拿過英國學生或工作簽證的，先翻出批准信，可能省一次考試。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
+    },
+    "more": "<p>移民規則 EL 3.1：以往成功的入境或居留申請已證明達到所需級別，就算符合。審批人員會查內部紀錄。若當時級別較低，一般會給一個月補交較高級別的證明。被拒的申請不算。</p><p class=\"cd-src\">來源：英國移民規則 EL 3.1 及內政部審批指引第 12 版；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "指定國籍",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">十八個國家地區 <i>Nationality</i></span><span class=\"ap-v ok\">不用考</span></p><p class=\"ap-en\">Nationals of listed countries</p><div class=\"ap-tags\"><span>看護照</span><span>雙重國籍可用</span><span>BN(O) 不在內</span></div><div class=\"ap-g\"><b>在名單上</b><dl><dt>北美</dt><dd class=ap-yes>美國、加拿大</dd><dt>大洋洲</dt><dd class=ap-yes>澳洲、紐西蘭</dd><dt>歐洲</dt><dd class=ap-yes>馬爾他</dd><dt>加勒比海</dt><dd class=ap-yes>牙買加、巴巴多斯等</dd><dt>其他</dt><dd class=ap-yes>英國海外領土</dd></dl></div><div class=\"ap-g\"><b>不在名單</b><dl><dt>BN(O)、特區護照</dt><dd class=ap-no>不能憑國籍免考</dd><dt>新加坡、印度等</dt><dd class=ap-no>不能憑國籍免考</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>配偶若有加拿大或澳洲護照，用那本證明國籍就可以。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/english-language/exemptions"
+    },
+    "more": "<p>全名單：安提瓜和巴布達、澳洲、巴哈馬、巴巴多斯、伯利茲、英國海外領土、加拿大、多米尼克、格林納達、圭亞那、牙買加、馬爾他、紐西蘭、聖基茨和尼維斯、聖盧西亞、聖文森特和格林納丁斯、千里達和多巴哥、美國。英語是官方語言但不在名單上的國家，國民仍要證明英文。</p><p class=\"cd-src\">來源：英國移民規則 EL 4.1 及英國政府網站；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "年齡豁免",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">以遞交當日計 <i>Age exemption</i></span><span class=\"ap-v ok\">兩樣都免</span></p><p class=\"ap-en\">Under 18 or 65 and over</p><div class=\"ap-tags\"><span>未滿十八</span><span>滿六十五</span><span>不用申請表</span></div><div class=\"ap-g\"><b>豁免</b><dl><dt>未滿 18 歲</dt><dd class=ap-yes>免英文、免生活知識試</dd><dt>滿 65 歲</dt><dd class=ap-yes>免英文、免生活知識試</dd><dt>60 至 64 歲</dt><dd class=ap-no>永居沒有豁免</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>父母差幾個月滿 65 歲，簽證又未到期，可以考慮等生日後才遞交。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-kol-uk"
+    },
+    "more": "<p>年齡以遞交申請當日計。60 至 64 歲只有在日後入籍（naturalisation）時，審批人員才有酌情空間，永居沒有。等候遞交前，先確認現有簽證到期日，不可逾期。</p><p class=\"cd-src\">來源：英國移民規則 EL 1.1、KOL 1.1 及內政部語言與生活知識指引；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "健康豁免",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">長期病或殘疾 <i>Medical exemption</i></span><span class=\"ap-v tbd\">逐宗審批</span></p><p class=\"ap-en\">Long-term physical or mental condition</p><div class=\"ap-tags\"><span>醫生填表</span><span>現況報告</span><span>可以只免一樣</span></div><div class=\"ap-g\"><b>要交什麼</b><dl><dt>表格</dt><dd class=ap-yes>官方豁免表，由醫生填寫</dd><dt>報告</dt><dd class=ap-yes>近期醫療報告正本</dd><dt>內容</dt><dd class=ap-yes>寫明為何學不到或考不到</dd></dl></div><div class=\"ap-g\"><b>審批看三樣</b><dl><dt>一</dt><dd>病情如何影響學習或應考</dd><dt>二</dt><dd>嚴重程度</dd><dt>三</dt><dd>會持續多久</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只寫病名不夠，醫生要寫清楚這個病為何令他學不到英文。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/government/publications/life-in-the-uk-test-exemption-long-term-physical-or-mental-condition"
+    },
+    "more": "<p>指引舉例包括失聰、不能說話、言語障礙、長期或嚴重疾病，以及令人學不到所需程度的精神狀況。有病不等於自動豁免；考場能提供協助的（例如失明人士）未必獲免。英文和生活知識分開看，可能只免其中一樣。日後入籍要重新交豁免表。</p><p class=\"cd-src\">來源：英國政府豁免表格頁及內政部指引；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "住滿十五年",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">配偶父母成年子女 <i>Fifteen-year exemption</i></span><span class=\"ap-v tbd\">很少用到</span></p><p class=\"ap-en\">Long residence with lower-level English</p><div class=\"ap-tags\"><span>合法居留</span><span>初級英文</span><span>上課時數</span></div><div class=\"ap-g\"><b>四個條件</b><dl><dt>申請身分</dt><dd>配偶、父母或成年受養子女</dd><dt>居留</dt><dd class=ap-yes>持許可連續住滿 15 年</dd><dt>英文</dt><dd class=ap-yes>聽說達 A2 初級</dd><dt>老師確認</dt><dd class=ap-yes>一年內上課滿 75 小時，仍難達標</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>港人簽證 2021 年才開始，現時靠它住滿 15 年的人未有，只供參考。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
+    },
+    "more": "<p>由合資格英文老師書面確認：申請前 12 個月內上了至少 75 小時有人指導的英文課，而且再讀下去也難以達到所需級別。2027 年 3 月 26 日或之後遞交，老師要確認的級別由 B1 改為 B2。符合的話，生活知識試也一併豁免。</p><p class=\"cd-src\">來源：英國移民規則 EL 1.1(d) 及 KOL 1.1(d)；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "生活知識試",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">免英文不等於免這個 <i>Life in the UK Test</i></span><span class=\"ap-v no\">多數仍要考</span></p><p class=\"ap-en\">English waived, test still needed</p><div class=\"ap-tags\"><span>18 至 64 歲</span><span>五十英鎊</span><span>終身有效</span></div><div class=\"ap-g\"><b>仍要考</b><dl><dt>用學位</dt><dd class=ap-no>要考</dd><dt>用英國學校成績</dt><dd class=ap-no>要考</dd><dt>用國籍或舊紀錄</dt><dd class=ap-no>要考</dd></dl></div><div class=\"ap-g\"><b>不用考</b><dl><dt>未滿 18、滿 65 歲</dt><dd class=ap-yes>免</dd><dt>健康原因獲批</dt><dd class=ap-yes>免，看批准範圍</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到英文豁免後，記得另外報生活知識試，這個最多人漏。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-kol-uk"
+    },
+    "more": "<p>生活知識試的豁免只有三類：年齡、健康、以及上述住滿 15 年的情況。學位、國籍和英國學校成績只能代替英文，不能代替這個試。</p><p class=\"cd-src\">來源：英國移民規則附錄 KOL UK；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "不能代替",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見誤會 <i>What does not count</i></span><span class=\"ap-v no\">不算</span></p><p class=\"ap-en\">Common mistakes</p><div class=\"ap-tags\"><span>香港會考</span><span>工作經驗</span><span>一般雅思</span></div><div class=\"ap-g\"><b>不接受</b><dl><dt>香港會考、文憑試、高考英文</dt><dd class=ap-no>不算</dd><dt>副學士、高級文憑</dt><dd class=ap-no>不算學位</dd><dt>專業資格、職業證書</dt><dd class=ap-no>不算學術學位</dd><dt>非簽證用途的雅思、托福</dt><dd class=ap-no>不算認可考試</dd><dt>在英文環境工作多年</dt><dd class=ap-no>不算</dd><dt>雇主或老師推薦信</dt><dd class=ap-no>不算</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這些都用不上，先看有沒有學位，沒有就直接考 B1 聽說試。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
+    },
+    "more": "<p>條文只接受列明的方式。英文試必須是內政部認可名單上的考試和考場，有電子參考號碼，並在遞交前兩年內考取。</p><p class=\"cd-src\">來源：英國移民規則 EL 5.2、6.1、7.1 及內政部審批指引；核對日期 2026-12-26。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "豁免情形",
+   "模擬個案",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">情景模擬，非真實客人 <i>Illustrative examples</i></span><span class=\"ap-v tbd\">模擬</span></p><p class=\"ap-en\">Made-up examples to help you check</p><div class=\"cd-fee-table bno-t\"><table><thead><tr><th>模擬情況</th><th>結果</th><th>下一步</th></tr></thead><tbody><tr><td>陳太，38 歲。在香港兼讀，學位由英國大學頒發</td><td data-l=\"結果\"><span class=\"ap-yes\">英文過關，不用評估</span></td><td data-l=\"下一步\">備好證書、成績單，報生活知識試</td></tr><tr><td>李生，45 歲。香港的大學學士，英語授課</td><td data-l=\"結果\">英文可用學位，<span class=\"ap-no\">要做評估</span></td><td data-l=\"下一步\">先向大學拿英語授課信，再申請評估</td></tr><tr><td>黃生，41 歲。香港副學士，做了十年外資公司</td><td data-l=\"結果\"><span class=\"ap-no\">沒有豁免</span></td><td data-l=\"下一步\">考 B1 聽說試和生活知識試</td></tr><tr><td>張婆婆，64 歲零 9 個月，簽證還有一年</td><td data-l=\"結果\"><span class=\"ap-yes\">等 3 個月可全免</span></td><td data-l=\"下一步\">核對簽證到期日，滿 65 歲後遞交</td></tr><tr><td>阿明，19 歲。15 歲來英國讀中學，有英文會考證書</td><td data-l=\"結果\"><span class=\"ap-yes\">英文過關</span></td><td data-l=\"下一步\">交會考證書，仍要考生活知識試</td></tr><tr><td>何太，50 歲。中風後說話困難</td><td data-l=\"結果\">可申請豁免，逐宗審批</td><td data-l=\"下一步\">請醫生填表，寫明影響和持續時間</td></tr><tr><td>林生，36 歲。以前拿過英國學生簽證，當時達 B2</td><td data-l=\"結果\"><span class=\"ap-yes\">英文多半可再用</span></td><td data-l=\"下一步\">找出舊批准信和考試紀錄</td></tr></tbody></table></div><p class=\"ap-hl\"><b>重點：</b>找最接近自己的一行，再回上面看要交什麼。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "more": "<p>以上人物和情況全部是模擬，只為說明規則怎樣用，不是真實客人，也不代表審批結果。個案由英國內政部決定。</p><p class=\"cd-src\">按英國移民規則附錄 English Language 及 KOL UK 編寫；核對日期 2026-12-26。以官方最新公布為準。</p>"
    }
   ],
   [
@@ -491,20 +615,6 @@
    "<p class=\"ap-top\"><span class=\"ap-uni\">B1 聽說 <i>Speaking practice</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Mock speaking test</p><div class=\"ap-tags\"><span>自選題目</span><span>限時對答</span><span>廣東話講解</span></div><div class=\"ap-g\"><b>可以幫忙</b><dl><dt>模擬口試</dt><dd class=ap-yes>按考試題型練習</dd><dt>題目準備</dt><dd>五分鐘自選題</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多年沒講英文的，先試一次模擬再決定報哪種。</p>",
    {
     "chips": []
-   }
-  ],
-  [
-   "常見問題",
-   "簽證用過",
-   "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">舊證明 <i>Used before</i></span><span class=\"ap-v ok\">多半可用</span></p><p class=\"ap-en\">FAQ</p><div class=\"ap-tags\"><span>同級或以上</span><span>已獲接納</span></div><div class=\"ap-g\"><b>答案</b><dl><dt>以前申請已證明 B1</dt><dd class=ap-yes>可再用</dd><dt>港人簽證首次申請</dt><dd class=ap-tbd>當時不看英文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>以前用工作簽證證明過英文的，先找出批准紀錄。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-english-language"
-    },
-    "more": "<p>英文要求可用以下任一方式證明：以往申請已獲接納的同級證明、英語國家國籍、英語授課學位、兩年內的認可英文試，或在英國中小學取得的英文會考及高考。英國以外的學位須另有指定評估機構確認。</p><p class=\"cd-src\">來源：英國移民規則附錄 English Language（2026-12-10 版）；核對日期 2026-12-25。以官方最新公布為準。</p>"
    }
   ],
   [
