@@ -128,6 +128,7 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 
 ### 省 token 操作（強制，開工時先聲明）
 - 只讀需要的部分：用 grep／腳本抽取 h1、頁籤、卡片標題或指定 JSON 鍵，不整頁 cat 大型 HTML。
+- `apply-short-labels.cjs` 可加路徑片段只改指定頁，例如 `node scripts/apply-short-labels.cjs services/government-paperwork`；不加片段會改動全站數百頁（2026-12-26）。
 - 單頁定向：禁止 `node generate-site.js` 全站重建；共用腳本（apply-short-labels、apply-hub-cards、render-opt-support）會改動大量無關頁，跑完只保留本次相關檔，其餘 `git checkout --`。
 - 外部數字並行查證一輪；網頁抓取只問具體問題，不要求全文。
 - 不重做已完成的題圖、已上線內容或已模擬通過的 diff；擴充內容只改 JSON 卡片陣列。

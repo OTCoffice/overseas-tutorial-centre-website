@@ -1,8 +1,11 @@
-// 用法：node scripts/apply-short-labels.cjs
+// 用法：node scripts/apply-short-labels.cjs [路徑片段…]（不加片段會處理全站）
 // 按 content/short-labels.json 把入口頁標題／頁籤／按鈕縮到四字內，並把目標頁 h1 改成同名。可重複執行（已改過的會跳過）。
 const fs = require('fs'), path = require('path'), root = path.resolve(__dirname, '..');
 const M = require('../content/short-labels.json');
-const rd = f => fs.readFileSync(path.join(root, f), 'utf8'), wr = (f, s) => fs.writeFileSync(path.join(root, f), s);
+// 可加路徑片段，只寫入相符的檔案：node scripts/apply-short-labels.cjs services/government-paperwork
+const only = process.argv.slice(2);
+const rd = f => fs.readFileSync(path.join(root, f), 'utf8');
+const wr = (f, s) => { if (!only.length || only.some(x => f.includes(x))) fs.writeFileSync(path.join(root, f), s); };
 const exists = f => fs.existsSync(path.join(root, f));
 const sortLong = o => Object.entries(o).sort((a, b) => b[0].length - a[0].length);
 const log = [];
@@ -14,7 +17,8 @@ for (const [a, b] of sortLong({ ...M.categories, ...M.subgroups, ...M.services }
 wr('content/service-desk.cjs', data + desk.slice(cut));
 
 // 2) 目標頁 h1：服務卡片連到的中文頁 + 額外指定頁
-const groups = eval('(' + data.slice(data.indexOf('const groups=') + 13).replace(/;\s*$/, '') + ')');
+// 連同前面的輔助函式（如 schoolDirectory）一起執行，不可只截取 groups 字面值
+const groups = new Function('require', data + '\nreturn groups;')(require('module').createRequire(path.join(root, 'content/service-desk.cjs')));
 const titles = { ...M.pageTitles };
 for (const [, , , rows] of groups) for (const [, , items] of rows) for (const [name, url] of items)
   if (/^\/zh\/[^#?]*\/$/.test(url)) { if (titles[url] && titles[url] !== name) log.push(`衝突 ${url}: ${titles[url]} / ${name}`); else titles[url] = name; }
