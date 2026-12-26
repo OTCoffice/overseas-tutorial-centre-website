@@ -89,7 +89,7 @@ const countries = [
   place('europe','fr','france','法國',[['學徒與求職居留','/zh/france-study-work-settlement-support/'],['帶薪學徒制','france-apprenticeship']]),
   place('europe','de','germany','德國',[['雙元制培訓','germany-ausbildung'],['哥廷根招聘','germany-dual-goettingen'],['農業實習','europe-agriculture-internship']]),
   place('europe','ie','ireland','愛爾蘭',[['照護工作','ireland-care-worker'],['護士註冊','ireland-nurse']]),
-  place('europe','nl','netherlands','荷蘭',[['電工與就業','netherlands-electrician'],['求職年','graduate-job-search-visas']]),
+  place('europe','nl','netherlands','荷蘭',[['求職與跳槽','netherlands-job-search'],['電工與就業','netherlands-electrician'],['求職年','graduate-job-search-visas']]),
   place('europe','es','spain','西班牙',[['語言助教','spain-language-assistant']]),
   place('europe','dk','denmark','丹麥',[['農業實習','europe-agriculture-internship']]),
   place('europe','pl','poland','波蘭',[['工作與居留','poland-work-residence-support']]),
