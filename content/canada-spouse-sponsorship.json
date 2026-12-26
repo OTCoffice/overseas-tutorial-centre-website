@@ -11,18 +11,18 @@
  "heroSub": "太太或先生是加拿大人，一家人怎樣過去：先看配偶擔保，再查孩子是不是已經有國籍。",
  "waText": "你好，我想了解加拿大配偶擔保。\n配偶的加拿大身份（出生／入籍／血統）：\n目前住在哪裡：\n子女出生年份和地點：\n打算何時過去：",
  "titleZh": "加拿大配偶擔保｜公民在香港擔保配偶、子女國籍、費用與處理時間｜海外督導 OTC",
- "summaryZh": "加拿大公民住在海外怎樣擔保配偶：資格、入息、三年擔保責任、CA$1,345 政府費用、處理時間、子女血統國籍（C-3 法案）、回流計劃和到埗後的工作與入學安排。",
+ "summaryZh": "加拿大公民住在海外怎樣擔保配偶：資格、入息、三年擔保責任、CA$1,345 政府費用、處理時間、子女血統國籍（C-3 法案）、回流計劃和到埗後的工作與入學安排，以及楓葉卡過期後身份是否還在。",
  "shareImageZh": "/assets/social/canada-spouse-sponsorship-share-20261224.png",
  "socialImageVersion": "v=20261224-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "加拿大團聚",
- "checked": "2026-12-24",
+ "checked": "2026-12-26",
  "directory": {
   "title": "資格對照",
   "subtitle": "每張卡附官方或標明第三方來源。",
-  "searchPlaceholder": "配偶、子女國籍、費用",
+  "searchPlaceholder": "配偶、楓葉卡、費用",
   "tipLabel": "先講結論",
   "tip": "配偶是加拿大公民，一般不用先走技術移民；孩子可能已有國籍，先查清楚再遞表。",
   "groupTitle": "全部項目",
@@ -30,6 +30,10 @@
    {
     "id": "who",
     "label": "誰能擔保"
+   },
+   {
+    "id": "oldpr",
+    "label": "舊楓葉卡"
    },
    {
     "id": "kids",
@@ -63,6 +67,13 @@
     "desc": "擔保人資格、入息和限制",
     "heroNote": "公民在海外可以",
     "anchor": "sec-who"
+   },
+   {
+    "id": "oldpr",
+    "label": "舊楓葉卡",
+    "desc": "卡過期、人在海外，身份怎麼算",
+    "heroNote": "卡過期身份仍在",
+    "anchor": "sec-oldpr"
    },
    {
     "id": "kids",
@@ -162,6 +173,90 @@
     "primary": {
      "label": "官方說明",
      "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/family-sponsorship/spouse-partner-children/eligibility.html"
+    }
+   },
+   {
+    "group": "oldpr",
+    "tab": "oldpr",
+    "id": "s-oldpr",
+    "region": "舊楓葉卡",
+    "title": "身份還在",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">過期楓葉卡 <i>Expired PR card</i></span><span class=\"ap-v ok\">多數還在</span></p><p class=\"ap-en\">Status does not expire</p><div class=\"ap-tags\"><span>小時候登陸</span><span>卡已過期</span><span>人在海外</span></div><div class=\"ap-g\"><b>只有四種情形會失去</b><dl><dt>官員裁定</dt><dd>查問後認定，或旅行證被拒後上訴失敗</dd><dt>自己放棄</dt><dd>遞表並獲批</dd><dt>遣返令</dt><dd>已生效</dd><dt>入籍</dt><dd>成為加拿大公民</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>卡過期不等於身份沒了，先查清楚，再決定誰走哪條路。</p>",
+    "more": "<p>楓葉卡到期不會令永久居民身份失效。沒有住滿規定日數的人，在官方作出正式決定之前仍是永久居民。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/pr-card/understand-pr-status.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：了解永久居民身份（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/pr-card/understand-pr-status.html"
+    }
+   },
+   {
+    "group": "oldpr",
+    "tab": "oldpr",
+    "id": "s-730",
+    "region": "舊楓葉卡",
+    "title": "住滿兩年",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">居住要求 <i>Residency obligation</i></span><span class=\"ap-v tbd\">看日數</span></p><p class=\"ap-en\">730 days in five years</p><div class=\"ap-tags\"><span>五年內 730 日</span><span>不用連續</span><span>逐日倒數計</span></div><div class=\"ap-g\"><b>不夠日數怎麼看</b><dl><dt>身份</dt><dd class=\"ap-yes\">未裁定前仍保留</dd><dt>風險</dt><dd class=\"ap-no\">申請旅行證或入境時可能被查</dd><dt>小時候隨父母離開</dt><dd>官員會看是否已盡早回去，22 歲後尤其要說明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>小時候跟父母走的可以陳述理由，但年數越久越難，不要當成一定保得住。</p>",
+    "more": "<p>五年內要在加拿大住滿 730 日。日數不足時，官員可考慮人道因素，包括離開時是否為隨父母的兒童、是否在可行的最早時間返回、滿 22 歲後有沒有盡早回去，以及失去身份帶來的困難。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/permanent-residence/card/permanent-resident-determination.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：永久居民身份的認定（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/permanent-residence/card/permanent-resident-determination.html"
+    }
+   },
+   {
+    "group": "oldpr",
+    "tab": "oldpr",
+    "id": "s-prtd",
+    "region": "舊楓葉卡",
+    "title": "怎麼回去",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入境文件 <i>Travel document</i></span><span class=\"ap-v tbd\">先辦文件</span></p><p class=\"ap-en\">PRTD, not eTA</p><div class=\"ap-tags\"><span>沒有有效卡</span><span>不能用電子旅行證</span><span>先別買機票</span></div><div class=\"ap-g\"><b>兩個選擇</b><dl><dt>保留身份</dt><dd>在海外申請永久居民旅行證，通常只用一次</dd><dt>只想旅遊</dt><dd>先放棄身份，再辦電子旅行證或簽證</dd><dt>電子旅行證</dt><dd class=\"ap-no\">永久居民不能申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一申請旅行證，居住日數就會被審，材料備好才遞。</p>",
+    "more": "<p>人在海外、沒有有效楓葉卡的永久居民，乘飛機等商業交通工具回加拿大，需要永久居民旅行證。批出後通常只可單次入境，回到加拿大再申請新卡。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/pr-travel-document.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：永久居民旅行證（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/pr-travel-document.html"
+    }
+   },
+   {
+    "group": "oldpr",
+    "tab": "oldpr",
+    "id": "s-ee-pr",
+    "region": "舊楓葉卡",
+    "title": "計分變化",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">快速通道 <i>Express Entry score</i></span><span class=\"ap-v ok\">按單身計</span></p><p class=\"ap-en\">Spouse is already a PR</p><div class=\"ap-tags\"><span>對象是永居</span><span>不用另外遞表</span><span>如實申報</span></div><div class=\"ap-g\"><b>計分對照</b><dl><dt>對象是永居或公民</dt><dd class=\"ap-yes\">按沒有配偶計分</dd><dt>核心分上限</dt><dd class=\"ap-fee\">沒有配偶 570，有配偶 530</dd><dt>對象放棄身份後</dt><dd>隨行就按有配偶計分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先定對象的身份保留還是放棄，再填快速通道檔案，前後要一致。</p>",
+    "more": "<p>配偶或同居伴侶不隨行，或本身是加拿大公民、永久居民，申請人按「沒有配偶」一欄計分。2026 年 11 月 3 日起的計分表，核心分上限為 570 分（沒有配偶）和 530 分（有配偶）。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：綜合評分標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html"
+    }
+   },
+   {
+    "group": "oldpr",
+    "tab": "oldpr",
+    "id": "s-pr-sponsor",
+    "region": "舊楓葉卡",
+    "title": "由他擔保",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">永居擔保配偶 <i>PR as sponsor</i></span><span class=\"ap-v tbd\">要住加拿大</span></p><p class=\"ap-en\">Sponsor must live in Canada</p><div class=\"ap-tags\"><span>人要在加拿大</span><span>不用計分</span><span>兩條路可比較</span></div><div class=\"ap-g\"><b>能不能擔保</b><dl><dt>對象住在加拿大</dt><dd class=\"ap-yes\">可以申請擔保你</dd><dt>對象住在海外</dt><dd class=\"ap-no\">不能擔保，公民才可以</dd><dt>身份有疑問</dt><dd>先處理好居住日數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>分數夠就你先走快速通道；分數不夠，再考慮對象先回去住、之後擔保。</p>",
+    "more": "<p>擔保人須年滿 18 歲，並為加拿大公民、登記原住民或永久居民。永久居民住在加拿大境外時，不能擔保配偶或伴侶。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5289-sponsor-your-spouse-common-law-partner-conjugal-partner-dependent-child-complete-guide.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：配偶擔保完整指南（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/application-forms-guides/guide-5289-sponsor-your-spouse-common-law-partner-conjugal-partner-dependent-child-complete-guide.html"
+    }
+   },
+   {
+    "group": "oldpr",
+    "tab": "oldpr",
+    "id": "s-renounce",
+    "region": "舊楓葉卡",
+    "title": "放棄身份",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自願放棄 <i>Renunciation</i></span><span class=\"ap-v tbd\">想清楚</span></p><p class=\"ap-en\">Voluntary and free</p><div class=\"ap-tags\"><span>政府不收費</span><span>不會自動放棄</span><span>批了就沒有</span></div><div class=\"ap-g\"><b>什麼時候考慮</b><dl><dt>多年沒住</dt><dd>不打算補日數</dd><dt>只想短期去</dt><dd>要辦電子旅行證或簽證</dd><dt>想重新申請</dt><dd>可作隨行配偶，但要先算清分數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有人必須放棄，遞表前先比較三條路。</p>",
+    "more": "<p>永久居民可以自願申請放棄身份，移民局不收申請費，手上有楓葉卡的要交回。放棄獲批後，才可以申請電子旅行證或訪客簽證。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-26。</p><ul><li><a href=\"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/permanent-residence/card/renunciation-policy.html\" target=\"_blank\" rel=\"noopener\">加拿大移民局：自願放棄永久居民身份（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/permanent-residence/card/renunciation-policy.html"
     }
    },
    {
@@ -384,6 +479,6 @@
     }
    }
   ],
-  "footer": "<p>批核、費用和處理時間以加拿大移民局最新公布為準。OTC 負責前期準備，正式申請由持牌律師或顧問辦理。核對：2026-12-24。</p>"
+  "footer": "<p>批核、費用和處理時間以加拿大移民局最新公布為準。OTC 負責前期準備，正式申請由持牌律師或顧問辦理。核對：2026-12-26。</p>"
  }
 }
