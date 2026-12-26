@@ -8,13 +8,13 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/careers/jobs/">海外求職</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/careers/jobs/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['路線總覽', '人力資源', '跳槽方向', '簽證門檻', '補課考證', '投遞方法', '服務問答'].map(t => ({ id: t, label: t }));
+  const tabs = ["選崗位", "投簡歷", "辦工簽", "委託代辦"].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '荷蘭求職', subtitle: '人力資源崗位、跳槽方向、簽證薪資線、補課考證和投遞方法；按頁籤篩選，或搜尋關鍵詞。',
-    searchPlaceholder: '搜尋 招聘、薪資、求職年', groupTitle: '荷蘭求職',
-    tabs, tipLabel: '先說清楚', tip: '跳槽先看身份再看薪水；不包工作、不包居留，交錢包崗的千萬別信。',
+    title: '荷蘭求職', subtitle: `共 ${a.cards.length} 項，分四大類：選崗位、投簡歷、辦工簽、委託代辦。每類之下按小標題分組。`,
+    groups: a.groups, searchPlaceholder: '搜尋 專業、公司、高技移民', groupTitle: '荷蘭求職',
+    tabs, tipLabel: '先說清楚', tip: '不賣崗位、不包居留；交錢包工作、包身份的千萬別信。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

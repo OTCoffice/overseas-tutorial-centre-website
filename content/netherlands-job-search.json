@@ -2,9 +2,9 @@
  "slug": "netherlands-job-search",
  "path": "/zh/services/netherlands-job-search/",
  "name": "荷蘭求職",
- "sub": "中資起步・人力資源・跳槽・2027 薪資線・求職年",
- "summary": "在荷蘭找工作和跳槽：中資做人事能不能跳去歐美企業、人力資源崗位和薪資、2027 年高技移民薪資線、求職年、換雇主手續、荷語和證書怎麼補。",
- "audience": "在荷蘭讀書、實習、做第一份工作，或想從中資跳去跨國公司的人。",
+ "sub": "選崗位・投簡歷・辦工簽・委託代辦",
+ "summary": "荷蘭求職與工簽代辦：十二個熱門行業、十五類專業對口崗位、九類公司、招聘渠道、九種工作居留的薪資線與官費、高技移民八步流程，以及簡歷、代投、面試和材料代辦。",
+ "audience": "在荷蘭讀書或工作、想留下或跳槽的人；在國內想找荷蘭工作或準備外派的人。",
  "items": [
   [
    "免費初評",
@@ -24,13 +24,13 @@
   ]
  ],
  "materials": "護照、居留卡、學歷及畢業日期、個人簡歷、現職合同（如有）。",
- "english": "NETHERLANDS JOB SEARCH",
- "line": "HR · Career move",
+ "english": "NETHERLANDS JOBS AND WORK PERMITS",
+ "line": "Jobs · Work permits",
  "related": "/zh/services/netherlands-electrician/",
  "relatedName": "荷蘭電工",
- "titleZh": "荷蘭求職｜中資做人事怎麼跳歐美企業、2027 高技移民薪資線、求職年｜海外督導 OTC",
- "shareImageZh": "/assets/social/netherlands-job-search-share-20261226.png",
- "socialImageVersion": "v=20261226-1",
+ "titleZh": "荷蘭求職與工簽代辦｜熱門行業、專業對口、擔保公司、高技移民流程｜海外督導 OTC",
+ "shareImageZh": "/assets/social/netherlands-job-search-share-20261226b.png",
+ "socialImageVersion": "v=20261226-2",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
@@ -38,317 +38,802 @@
  "feeScope": "初評免費。求職、選校、材料如需委託，開始前書面列明內容、費用及時間。OTC 不包工作、不保證居留。",
  "thirdPartyCosts": "考證費、學費、居留官費、翻譯公證由本人支付。",
  "outcomes": "錄用由雇主決定；居留由荷蘭移民局審批。正式移民手續由持牌律師辦理。",
- "intro": "很多人在荷蘭的第一份工作是中資公司，擔心以後跳不出來。能跳，但要過三關：身份（新雇主要有移民局認可的擔保資格）、薪資（2027 年起近年畢業生每月 €3,241，三十歲以下 €4,523，三十歲及以上 €6,168）、荷蘭語。本頁以人力資源崗為主線，其他文職也適用。薪資行情為第三方公開資料，簽證數字以荷蘭移民局公布為準，核對日期 2026-12-26。",
+ "intro": "按順序看四件事：先選崗位（行業、專業、公司），再投簡歷（渠道、步驟），拿到錄用後辦工簽（類別、流程、後續身份），沒時間就委託代辦。荷蘭工簽主要看兩點：公司有沒有移民局認可的擔保資格，稅前月薪過不過線。2027 年起，近年畢業生 €3,241，三十歲以下 €4,523，三十歲起 €6,168。起薪為第三方公開行情，簽證數字以荷蘭移民局公布為準，核對日期 2026-12-26。",
  "cards": [
   [
-   "路線總覽",
-   "五步走",
+   "選崗位",
+   "半導體",
    "荷蘭",
-   "<p class=\"ap-hl\"><b>重點：</b>第一份工作先求穩身份、攢當地經驗；第二份再挑公司。兩步之間要看薪資門檻和新雇主有沒有擔保資格。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Semiconductors</i></span><span class=\"ap-v ok\">外國人多</span></p><p class=\"ap-en\">Chips and equipment</p><div class=\"ap-tags\"><span>恩荷芬</span><span>費爾德霍芬</span><span>奈梅亨</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>光刻、機電、嵌入式、工藝、供應鏈</dd><dt>代表公司</dt><dd>阿斯麥 ASML、恩智浦 NXP、先晶 ASM</dd><dt>起薪</dt><dd class=ap-fee>約 €3,000–4,000（工程類）</dd><dt>語言</dt><dd>英文辦公</dd><dt>官方缺口</dt><dd>機械、硬體、自動化工程師在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>工科生首選；部分崗位涉及出口管制，中國護照要先問清能不能做。</p>",
    {
     "chips": [],
-    "wide": true,
-    "steps": [
-     {
-      "label": "看身份",
-      "key": "求職年<em>用了沒有</em>",
-      "text": "每個學位一次，畢業三年內可申。",
-      "tag": "一年自由工作"
-     },
-     {
-      "label": "先入行",
-      "key": "中資或荷企<em>先拿全職</em>",
-      "text": "崗位寫清職責，別只做行政雜事。",
-      "tag": "攢當地經驗"
-     },
-     {
-      "label": "補短板",
-      "key": "荷語＋<em>勞動法</em>",
-      "text": "做滿一年，補一張看得懂的證。",
-      "tag": "下班補課"
-     },
-     {
-      "label": "跳槽",
-      "key": "雇主要是<em>認可擔保方</em>",
-      "text": "先查名冊，再投簡歷。",
-      "tag": "查移民局名冊"
-     },
-     {
-      "label": "談薪",
-      "key": "2027 年<em>€3,241 起</em>",
-      "text": "近年畢業生門檻；三十歲後常規線 €6,168。",
-      "tag": "過薪資線"
-     }
-    ]
-   }
-  ],
-  [
-   "路線總覽",
-   "中資起步",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">先進中資 <i>Chinese employer first</i></span><span class=\"ap-v ok\">可以當跳板</span></p><p class=\"ap-en\">A first Dutch contract counts</p><div class=\"ap-tags\"><span>當地合同</span><span>中英雙語</span><span>總部溝通</span></div><div class=\"ap-g\"><b>好處</b><dl><dt>經驗</dt><dd class=ap-yes>有荷蘭合同和稅單，簡歷看得見</dd><dt>語言</dt><dd class=ap-yes>中文加英文是優勢</dd></dl></div><div class=\"ap-g\"><b>短板</b><dl><dt>荷語</dt><dd class=ap-tbd>平時用不到，容易荒廢</dd><dt>職責</dt><dd class=ap-tbd>小公司常兼行政、採購</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能跳，但要在任內做出荷蘭本地的人事經驗，不是只服務外派同事。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "路線總覽",
-   "多久再跳",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">時間安排 <i>When to move</i></span><span class=\"ap-v tbd\">看合同</span></p><p class=\"ap-en\">Around the one-year mark</p><div class=\"ap-tags\"><span>先滿一年</span><span>看續約</span><span>看身份</span></div><div class=\"ap-g\"><b>怎麼安排</b><dl><dt>第 1–6 個月</dt><dd>學流程、記成果</dd><dt>第 7–12 個月</dt><dd>補荷語和勞動法、開始投</dd><dt>續約前</dt><dd>問清轉長期合同的條件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年左右開始看機會比較自然；身份快到期就以身份為先。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "路線總覽",
-   "該不該接",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">接受標準 <i>Take it or not</i></span><span class=\"ap-v tbd\">看四條</span></p><p class=\"ap-en\">Four checks before signing</p><div class=\"ap-tags\"><span>擔保資格</span><span>薪資</span><span>職責</span><span>轉正</span></div><div class=\"ap-g\"><b>接之前問</b><dl><dt>擔保</dt><dd>公司在不在移民局名冊</dd><dt>薪資</dt><dd>到期時夠不夠門檻</dd><dt>職責</dt><dd>入職、合同、薪資、病假碰不碰得到</dd><dt>轉正</dt><dd>白紙黑字寫條件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>四條有三條過關，就值得接；光是「團隊氛圍好」不夠。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "人力資源",
-   "沒專業背景",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">能不能轉 <i>No HR degree</i></span><span class=\"ap-v ok\">能，看經驗</span></p><p class=\"ap-en\">Experience over degree</p><div class=\"ap-tags\"><span>不是持牌行業</span><span>看經驗</span><span>荷語關鍵</span></div><div class=\"ap-g\"><b>現實</b><dl><dt>學位</dt><dd class=ap-yes>招聘多寫本科程度，不限專業的不少</dd><dt>經驗</dt><dd class=ap-tbd>很多崗要 3–5 年</dd><dt>語言</dt><dd class=ap-no>本地崗普遍要荷英雙語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>卡人的多半不是專業，是荷蘭語和本地勞動法。</p>",
-   {
-    "chips": [],
-    "more": "<p>人力資源在荷蘭不是需要執照的職業。公開職缺常見要求為相關經驗和荷英雙語，具體以各公司招聘啟事為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
-   }
-  ],
-  [
-   "人力資源",
-   "招聘崗",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">招聘專員 <i>Recruiter / Talent acquisition</i></span><span class=\"ap-v ok\">外國人較多</span></p><p class=\"ap-en\">Recruitment</p><div class=\"ap-tags\"><span>英文可做</span><span>看業績</span><span>技術招聘</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>月薪</dt><dd class=ap-fee>約 €3,300–4,800（企業內招聘，第三方）</dd><dt>語言</dt><dd class=ap-yes>國際公司英文可做</dd><dt>風險</dt><dd class=ap-tbd>行情差時先裁招聘</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>懂數據、會看技術簡歷的人，做技術招聘比純人事更有優勢。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "人力資源",
-   "人事營運",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">人事營運 <i>HR operations</i></span><span class=\"ap-v tbd\">多要荷語</span></p><p class=\"ap-en\">HR operations</p><div class=\"ap-tags\"><span>入離職</span><span>合同</span><span>病假</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>月薪</dt><dd class=ap-fee>約 €2,700–3,500（人事專員，第三方）</dd><dt>語言</dt><dd class=ap-no>多要荷英雙語</dd><dt>去處</dt><dd class=ap-yes>跨國公司共享中心</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跨國公司的歐洲共享中心，是不會荷語時最現實的入口。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "人力資源",
-   "薪資核算",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資與稅 <i>Payroll</i></span><span class=\"ap-v ok\">缺穩手</span></p><p class=\"ap-en\">Payroll administration</p><div class=\"ap-tags\"><span>細心</span><span>工具</span><span>法規</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>月薪</dt><dd class=ap-fee>約 €3,000–4,300（第三方）</dd><dt>門檻</dt><dd class=ap-tbd>要懂荷蘭薪資稅和集體協議</dd><dt>好處</dt><dd class=ap-yes>專業性強，跳槽好認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>喜歡數字、不愛社交的人，這條比做招聘穩。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "人力資源",
-   "人事數據",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">人事系統 <i>HRIS / People analytics</i></span><span class=\"ap-v ok\">適合數據背景</span></p><p class=\"ap-en\">HR systems and data</p><div class=\"ap-tags\"><span>系統</span><span>報表</span><span>數據治理</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>做什麼</dt><dd>維護人事系統、出報表、管資料品質</dd><dt>技能</dt><dd class=ap-yes>表格、查詢語言、可視化工具</dd><dt>語言</dt><dd class=ap-yes>英文環境較多</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做過客戶資料管理或數據治理的，這條最能把舊經驗接上。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "人力資源",
-   "外派簽證",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">全球派遣 <i>Global mobility</i></span><span class=\"ap-v ok\">中文有用</span></p><p class=\"ap-en\">Global mobility</p><div class=\"ap-tags\"><span>外派</span><span>簽證</span><span>搬遷</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>做什麼</dt><dd>辦高技移民、安家、稅務對接</dd><dt>優勢</dt><dd class=ap-yes>中資外派多，中文加英文吃香</dd><dt>去處</dt><dd class=ap-yes>四大、移民律所、搬遷公司</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在中資管過外派同事的簽證和安家，是跳去專業機構的好敲門磚。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "跳槽方向",
-   "去跨國公司",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">跨國企業 <i>Multinationals</i></span><span class=\"ap-v ok\">首選</span></p><p class=\"ap-en\">International employers</p><div class=\"ap-tags\"><span>英文辦公</span><span>有擔保</span><span>崗位細分</span></div><div class=\"ap-g\"><b>看哪裡</b><dl><dt>地區</dt><dd>阿姆斯特丹、鹿特丹、埃因霍溫、海牙</dd><dt>崗位</dt><dd class=ap-yes>共享中心、招聘、系統</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先投英文辦公、崗位分得細的公司，別一開始就擠本地中小企業。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "跳槽方向",
-   "去人力公司",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">招聘外包 <i>Agencies and outsourcing</i></span><span class=\"ap-v ok\">入門快</span></p><p class=\"ap-en\">Recruitment agencies</p><div class=\"ap-tags\"><span>底薪加提成</span><span>節奏快</span><span>練手</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>好處</dt><dd class=ap-yes>一年能看幾十家公司</dd><dt>壞處</dt><dd class=ap-tbd>壓力大、流動高</dd><dt>擔保</dt><dd class=ap-no>不是每家都有，要先查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想快速補本地人脈，做一年招聘外包很有用。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "跳槽方向",
-   "去英德比",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">換國家 <i>Other countries</i></span><span class=\"ap-v tbd\">身份重來</span></p><p class=\"ap-en\">UK, Germany, Belgium</p><div class=\"ap-tags\"><span>重新辦簽</span><span>語言不同</span><span>不自動轉</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>英國</dt><dd class=ap-tbd>要有擔保資格的雇主和薪資線</dd><dt>德國</dt><dd class=ap-tbd>多要德語</dd><dt>荷蘭身份</dt><dd class=ap-no>不能直接帶過去</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跨國跳等於重新辦工作簽，先在荷蘭把履歷做厚再談。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "跳槽方向",
-   "再讀一個碩",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">二碩 <i>Second master’s</i></span><span class=\"ap-v tbd\">別急</span></p><p class=\"ap-en\">Is a second degree worth it</p><div class=\"ap-tags\"><span>一年以上</span><span>學費高</span><span>新求職年</span></div><div class=\"ap-g\"><b>算帳</b><dl><dt>好處</dt><dd class=ap-yes>完成新學位，可再申一次求職年</dd><dt>代價</dt><dd class=ap-fee>非歐盟碩士一年多在兩萬歐元上下</dd><dt>風險</dt><dd class=ap-tbd>專業熱不代表好找工</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>為了身份可以考慮，單為轉行不划算；先用工作試方向。</p>",
-   {
-    "chips": [],
+    "group": "industry",
     "primary": {
      "label": "官方說明",
-     "href": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
     },
-    "more": "<p>移民局說明：完成不同的學業或研究後，可再次申請求職年；同一學業不可重複申請。申請須在畢業後三年內提出。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
    }
   ],
   [
-   "簽證門檻",
-   "薪資線",
+   "選崗位",
+   "軟件開發",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">高技移民 <i>Highly skilled migrant 2027</i></span><span class=\"ap-v tbd\">2027 新數</span></p><p class=\"ap-en\">Gross per month, excl. holiday pay</p><div class=\"ap-tags\"><span>1 月 1 日起</span><span>不含假期津貼</span><span>按遞件日</span></div><div class=\"ap-g\"><b>每月稅前</b><dl><dt>近年畢業生</dt><dd class=ap-fee>€3,241</dd><dt>30 歲以下</dt><dd class=ap-fee>€4,523</dd><dt>30 歲及以上</dt><dd class=ap-fee>€6,168</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人事初級崗大多只夠近年畢業生那條線，過了這個窗口就難很多。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Software</i></span><span class=\"ap-v ok\">外國人多</span></p><p class=\"ap-en\">Software engineering</p><div class=\"ap-tags\"><span>阿姆斯特丹</span><span>烏特勒支</span><span>代爾夫特</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>後端、全端、雲端、測試、網路安全</dd><dt>代表公司</dt><dd>Booking.com、Adyen、Picnic、Databricks</dd><dt>起薪</dt><dd class=ap-fee>約 €3,200–4,500</dd><dt>語言</dt><dd>英文辦公</dd><dt>官方缺口</dt><dd>開發、測試、安全在榜，偏好有經驗的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>初級崗競爭大，沒實習很難進大廠；先衝中型公司。</p>",
    {
     "chips": [],
+    "group": "industry",
     "primary": {
      "label": "官方說明",
-     "href": "https://ind.nl/en/required-amounts-income-requirements"
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
     },
-    "more": "<p>2027 年 1 月 1 日起：高技移民 30 歲及以上每月 €6,168，30 歲以下 €4,523，降低門檻 €3,241；均不含 8% 假期津貼。2026 年分別為 €5,942、€4,357、€3,122。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
    }
   ],
   [
-   "簽證門檻",
-   "低門檻窗口",
+   "選崗位",
+   "數據智能",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">畢業三年內 <i>Reduced criterion</i></span><span class=\"ap-v ok\">抓緊用</span></p><p class=\"ap-en\">Within three years of graduation</p><div class=\"ap-tags\"><span>求職年</span><span>畢業三年</span><span>沒辦過也可</span></div><div class=\"ap-g\"><b>誰能用</b><dl><dt>求職年期間</dt><dd class=ap-yes>雇主遞高技移民申請</dd><dt>畢業三年內</dt><dd class=ap-yes>符合求職年條件即可，不一定辦過</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>換工作時夠不夠格用低門檻，要按自己的畢業日期和居留紀錄逐案核對。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Data and AI</i></span><span class=\"ap-v tbd\">初級崗擠</span></p><p class=\"ap-en\">Data, BI, machine learning</p><div class=\"ap-tags\"><span>阿姆斯特丹</span><span>恩荷芬</span><span>鹿特丹</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>數據分析、數據工程、商業智能、機器學習</dd><dt>代表公司</dt><dd>Booking.com、荷蘭國際 ING、TomTom、Xebia</dd><dt>起薪</dt><dd class=ap-fee>年薪約 €35,800–53,500</dd><dt>語言</dt><dd>英文為主</dd><dt>官方缺口</dt><dd>分析師、數據科學家在榜，偏好有經驗的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>投分析崗的人最多；會搭數據管道的比只會做報表的好找。</p>",
    {
     "chips": [],
+    "group": "industry",
     "primary": {
      "label": "官方說明",
-     "href": "https://ind.nl/en/required-amounts-income-requirements"
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "金融支付",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Finance and fintech</i></span><span class=\"ap-v ok\">崗位多</span></p><p class=\"ap-en\">Banking and payments</p><div class=\"ap-tags\"><span>阿姆斯特丹</span><span>烏特勒支</span><span>鹿特丹</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>風險、合規、反洗錢、財務分析、量化</dd><dt>代表公司</dt><dd>ING、荷蘭銀行 ABN AMRO、荷蘭合作銀行、Adyen</dd><dt>起薪</dt><dd class=ap-fee>約 €3,200–4,200</dd><dt>語言</dt><dd>國際部門英文；零售部門荷語</dd><dt>官方缺口</dt><dd>會計、控制、合規、審計在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>反洗錢和客戶盡職調查會中文加分，是商科生較好進的口子。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "諮詢審計",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Consulting and audit</i></span><span class=\"ap-v tbd\">看荷語</span></p><p class=\"ap-en\">Consulting, audit, tax</p><div class=\"ap-tags\"><span>阿姆斯特丹</span><span>鹿特丹</span><span>烏特勒支</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>審計、稅務、風險諮詢、科技諮詢</dd><dt>代表公司</dt><dd>德勤、畢馬威、普華永道、安永、埃森哲</dd><dt>起薪</dt><dd class=ap-fee>約 €3,200–4,200</dd><dt>語言</dt><dd>審計多要荷語；科技和國際稅可英文</dd><dt>官方缺口</dt><dd>會計師、稅務顧問、商業顧問在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不會荷語別投本地審計，投國際稅、轉讓定價和科技諮詢。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "供應鏈物流",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Supply chain</i></span><span class=\"ap-v ok\">中文加分</span></p><p class=\"ap-en\">Logistics and procurement</p><div class=\"ap-tags\"><span>鹿特丹</span><span>芬洛</span><span>史基浦</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>計畫、採購、關務、貨代、倉儲管理</dd><dt>代表公司</dt><dd>馬士基、DHL、DSV、海尼根</dd><dt>起薪</dt><dd class=ap-fee>年薪約 €41,000–57,000（分析師）</dd><dt>語言</dt><dd>英文為主；倉庫現場荷語有用</dd><dt>官方缺口</dt><dd>物流經理、採購在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>對華貿易多，中文加英文很實用；文科商科都能轉。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "消費電商",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Consumer and e-commerce</i></span><span class=\"ap-v tbd\">競爭中等</span></p><p class=\"ap-en\">Retail, brands, marketplaces</p><div class=\"ap-tags\"><span>阿姆斯特丹</span><span>烏特勒支</span><span>希爾弗瑟姆</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>品類運營、數位行銷、客戶成功、產品</dd><dt>代表公司</dt><dd>聯合利華、阿迪達斯、耐克、Bol</dd><dt>起薪</dt><dd class=ap-fee>應屆約 €2,800–3,500</dd><dt>語言</dt><dd>歐洲總部英文；本地市場荷語</dd><dt>官方缺口</dt><dd>線上行銷、產品經理在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>投歐洲總部的崗，不投荷蘭本地市場的崗。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "生物醫藥",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Life sciences</i></span><span class=\"ap-v ok\">學歷要高</span></p><p class=\"ap-en\">Pharma, biotech, medtech</p><div class=\"ap-tags\"><span>萊頓</span><span>烏特勒支</span><span>阿姆斯特丹</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>研發、臨床、註冊、品質、醫療器材</dd><dt>代表公司</dt><dd>楊森、默沙東、健瑪保、飛利浦</dd><dt>起薪</dt><dd class=ap-fee>應屆約 €2,800–3,500</dd><dt>語言</dt><dd>研發英文；臨床面對病人要荷語</dd><dt>官方缺口</dt><dd>化學分析、品質管理、研發主管在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>研發崗多要碩士或博士；品質和註冊對碩士較友善。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "能源電網",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Energy</i></span><span class=\"ap-v ok\">長期缺人</span></p><p class=\"ap-en\">Grid, wind, solar, heat</p><div class=\"ap-tags\"><span>阿納姆</span><span>格羅寧根</span><span>海牙</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>電網、風電、電力電子、專案工程</dd><dt>代表公司</dt><dd>殼牌、TenneT、西門子、沃旭</dd><dt>起薪</dt><dd class=ap-fee>約 €3,000–4,000（工程類）</dd><dt>語言</dt><dd>跨國專案英文；配電網荷語</dd><dt>官方缺口</dt><dd>電氣工程師、專案主管在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>電氣專業最吃香；顧問公司比電網公司更收英文人。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "農業食品",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Agrifood</i></span><span class=\"ap-v ok\">對口就好找</span></p><p class=\"ap-en\">Food tech, seeds, dairy</p><div class=\"ap-tags\"><span>瓦赫寧恩</span><span>芬洛</span><span>鹿特丹</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>食品工藝、產品開發、品質、育種、採購</dd><dt>代表公司</dt><dd>菲仕蘭、聯合利華、帝斯曼芬美意、瑞克斯旺</dd><dt>起薪</dt><dd class=ap-fee>應屆約 €2,800–3,500</dd><dt>語言</dt><dd>研發英文；工廠現場荷語</dd><dt>官方缺口</dt><dd>食品工藝師、產品開發在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>瓦赫寧恩畢業生最對口；中資乳企也在招研發。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "建築水務",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Built environment</i></span><span class=\"ap-v tbd\">看荷語</span></p><p class=\"ap-en\">Civil, water, BIM</p><div class=\"ap-tags\"><span>鹿特丹</span><span>代爾夫特</span><span>阿姆斯特丹</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>結構、水利、岩土、建築資訊模型</dd><dt>代表公司</dt><dd>凱諦思 Arcadis、皇家哈斯康寧、輝固 Fugro</dd><dt>起薪</dt><dd class=ap-fee>約 €3,000–4,000（工程類）</dd><dt>語言</dt><dd>海外專案英文；本地專案荷語</dd><dt>官方缺口</dt><dd>土木、結構、專案主管在榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>水利和海事專案較收英文人；純建築設計崗少、要荷語。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "多語客服",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">行業 <i>Multilingual support</i></span><span class=\"ap-v ok\">入門快</span></p><p class=\"ap-en\">Customer support</p><div class=\"ap-tags\"><span>阿姆斯特丹</span><span>鹿特丹</span><span>恩荷芬</span></div><div class=\"ap-g\"><b>行業速覽</b><dl><dt>熱門崗位</dt><dd>中文客服、訂單處理、內容審核、銷售支援</dd><dt>代表公司</dt><dd>Booking.com、優步、各跨國公司共享中心</dd><dt>起薪</dt><dd class=ap-fee>應屆約 €2,800–3,500</dd><dt>語言</dt><dd>中文加英文</dd><dt>官方缺口</dt><dd>看語種招人，不看缺口榜</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最快能上班，但薪水可能過不了工簽線，簽之前先算。</p>",
+   {
+    "chips": [],
+    "group": "industry",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwv.nl/assets-kai/files/63956f9f-f057-445f-ad98-c3ce2c541b03/kansrijke-beroepen-2026-2027.pdf"
+    },
+    "more": "<p>「官方缺口」取自荷蘭就業局 2026–2027 年機會職業清單（大專以上級別）。清單說的是全國缺人，不等於每個崗位都收不會荷語的外國人。起薪為第三方公開行情，稅前。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "計算機",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Computer science</i></span><span class=\"ap-v ok\">好找</span></p><p class=\"ap-en\">Computer science, AI</p><div class=\"ap-tags\"><span>程式</span><span>雲端</span><span>安全</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>後端、雲端、嵌入式、安全工程師</dd><dt>優先行業</dt><dd>軟件、半導體、支付</dd><dt>好找程度</dt><dd>有實習好找，零經驗難</dd><dt>荷語要求</dt><dd>基本不用</dd><dt>起薪</dt><dd class=ap-fee>約 €3,200–4,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>刷題加一段荷蘭實習，比多一張證書有用。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "電氣電子",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Electrical engineering</i></span><span class=\"ap-v ok\">很好找</span></p><p class=\"ap-en\">Electrical and electronics</p><div class=\"ap-tags\"><span>硬體</span><span>電力</span><span>控制</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>硬體、電力電子、控制、測試工程師</dd><dt>優先行業</dt><dd>半導體、能源電網</dd><dt>好找程度</dt><dd>人少崗多</dd><dt>荷語要求</dt><dd>跨國公司不用</dd><dt>起薪</dt><dd class=ap-fee>約 €3,000–4,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷蘭最缺的工科之一，代爾夫特、恩荷芬畢業生常被提前搶。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "機械航太",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Mechanical and aerospace</i></span><span class=\"ap-v ok\">好找</span></p><p class=\"ap-en\">Mechanical, mechatronics</p><div class=\"ap-tags\"><span>設計</span><span>仿真</span><span>製造</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>機械設計、熱與流體、製造、品質工程師</dd><dt>優先行業</dt><dd>半導體、設備製造、海事</dd><dt>好找程度</dt><dd>會軟體仿真更好找</dd><dt>荷語要求</dt><dd>跨國公司不用</dd><dt>起薪</dt><dd class=ap-fee>約 €3,000–4,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>航太本業崗位少，多數人轉去半導體設備。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "數據統計",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Statistics and data science</i></span><span class=\"ap-v tbd\">競爭大</span></p><p class=\"ap-en\">Statistics, econometrics</p><div class=\"ap-tags\"><span>分析</span><span>風控</span><span>量化</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>風險建模、數據分析、量化研究</dd><dt>優先行業</dt><dd>金融、數據、電商</dd><dt>好找程度</dt><dd>風控比通用分析好找</dd><dt>荷語要求</dt><dd>銀行國際部不用</dd><dt>起薪</dt><dd class=ap-fee>年薪約 €35,800–53,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>計量經濟出身的，優先投銀行風險建模。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "金融會計",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Finance and accounting</i></span><span class=\"ap-v ok\">好找</span></p><p class=\"ap-en\">Finance, accounting, tax</p><div class=\"ap-tags\"><span>財務</span><span>合規</span><span>稅務</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>財務分析、應收應付、合規、國際稅</dd><dt>優先行業</dt><dd>金融、諮詢審計、共享中心</dd><dt>好找程度</dt><dd>會荷語翻倍</dd><dt>荷語要求</dt><dd>本地會計師事務所要</dd><dt>起薪</dt><dd class=ap-fee>約 €3,200–4,200</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中文加會計很少見，專找有中國母公司或子公司的集團。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "供應鏈管理",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Supply chain management</i></span><span class=\"ap-v ok\">好找</span></p><p class=\"ap-en\">Supply chain, logistics</p><div class=\"ap-tags\"><span>計畫</span><span>採購</span><span>關務</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>需求計畫、採購、關務、運營</dd><dt>優先行業</dt><dd>供應鏈物流、半導體、消費品</dd><dt>好找程度</dt><dd>崗位分布廣</dd><dt>荷語要求</dt><dd>辦公室崗多不用</dd><dt>起薪</dt><dd class=ap-fee>年薪約 €41,000–57,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會做數據表和企業資源系統，面試就贏一半。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "商科市場",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Business and marketing</i></span><span class=\"ap-v tbd\">偏難</span></p><p class=\"ap-en\">Business, marketing, management</p><div class=\"ap-tags\"><span>行銷</span><span>銷售</span><span>運營</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>數位行銷、商務拓展、專案助理、銷售支援</dd><dt>優先行業</dt><dd>消費電商、中資企業、供應鏈</dd><dt>好找程度</dt><dd>純市場崗難，銷售支援易</dd><dt>荷語要求</dt><dd>本地市場崗必須</dd><dt>起薪</dt><dd class=ap-fee>約 €2,800–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別只投市場部；中國業務、採購、專案崗更看重中文。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "人力資源",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Human resources</i></span><span class=\"ap-v tbd\">看荷語</span></p><p class=\"ap-en\">HR and psychology</p><div class=\"ap-tags\"><span>招聘</span><span>薪資</span><span>系統</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>招聘、人事營運、薪資核算、人事系統</dd><dt>優先行業</dt><dd>跨國共享中心、人力公司、中資</dd><dt>好找程度</dt><dd>招聘和系統崗較易</dd><dt>荷語要求</dt><dd>本地人事崗多要</dd><dt>起薪</dt><dd class=ap-fee>約 €2,700–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒專業背景也能做；從中資起步，摸熟合同、薪資、外派再跳。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "生物化學",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Life sciences and chemistry</i></span><span class=\"ap-v tbd\">看學歷</span></p><p class=\"ap-en\">Biology, chemistry, pharmacy</p><div class=\"ap-tags\"><span>研發</span><span>品質</span><span>臨床</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>研究助理、品質、註冊、臨床專員</dd><dt>優先行業</dt><dd>生物醫藥、農業食品、材料</dd><dt>好找程度</dt><dd>博士好找，本科難</dd><dt>荷語要求</dt><dd>實驗室不用，臨床要</dd><dt>起薪</dt><dd class=ap-fee>約 €2,800–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有碩士就投品質和註冊，別死磕研發。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "食品農業",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Food and agriculture</i></span><span class=\"ap-v ok\">好找</span></p><p class=\"ap-en\">Food science, plant science</p><div class=\"ap-tags\"><span>工藝</span><span>育種</span><span>品質</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>食品工藝、產品開發、育種、品質</dd><dt>優先行業</dt><dd>農業食品</dd><dt>好找程度</dt><dd>行業集中、認學校</dd><dt>荷語要求</dt><dd>研發不用，工廠要</dd><dt>起薪</dt><dd class=ap-fee>約 €2,800–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>圈子小，導師和實習公司的推薦最管用。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "土木建築",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Civil engineering, architecture</i></span><span class=\"ap-v tbd\">兩極</span></p><p class=\"ap-en\">Civil, architecture, urbanism</p><div class=\"ap-tags\"><span>結構</span><span>水利</span><span>規劃</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>結構、水利、建築資訊模型、專案工程</dd><dt>優先行業</dt><dd>建築水務、能源</dd><dt>好找程度</dt><dd>土木好找，建築設計難</dd><dt>荷語要求</dt><dd>本地專案要</dd><dt>起薪</dt><dd class=ap-fee>土木約 €3,000–4,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學建築的補建築資訊模型技能，轉技術崗好找得多。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "法律國關",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Law and international relations</i></span><span class=\"ap-v no\">難</span></p><p class=\"ap-en\">Law, public policy, IR</p><div class=\"ap-tags\"><span>合規</span><span>反洗錢</span><span>智財</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>合規、反洗錢、合同管理、智慧財產助理</dd><dt>優先行業</dt><dd>金融、諮詢、國際組織</dd><dt>好找程度</dt><dd>執業律師基本走不通</dd><dt>荷語要求</dt><dd>本地法律崗必須</dd><dt>起薪</dt><dd class=ap-fee>約 €2,800–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把目標改成合規和反洗錢，路就寬了。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "語言文科",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Humanities and languages</i></span><span class=\"ap-v tbd\">要轉方向</span></p><p class=\"ap-en\">Languages, media, arts</p><div class=\"ap-tags\"><span>客服</span><span>內容</span><span>專案</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>中文客服、內容審核、在地化、專案協調</dd><dt>優先行業</dt><dd>多語客服、電商、中資</dd><dt>好找程度</dt><dd>本專業崗少</dd><dt>荷語要求</dt><dd>多數崗加分</dd><dt>起薪</dt><dd class=ap-fee>約 €2,800–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先用中文進門，一年內轉去運營、採購或專案。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "設計傳媒",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Design and media</i></span><span class=\"ap-v no\">難</span></p><p class=\"ap-en\">Design, UX, media</p><div class=\"ap-tags\"><span>體驗設計</span><span>視覺</span><span>內容</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>介面與體驗設計、視覺、內容製作</dd><dt>優先行業</dt><dd>軟件、電商、品牌</dd><dt>好找程度</dt><dd>作品集決定一切</dd><dt>荷語要求</dt><dd>代理商多要</dd><dt>起薪</dt><dd class=ap-fee>約 €2,800–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>體驗設計比平面設計好找；作品集要有英文案例說明。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "教育心理",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">專業 <i>Education and psychology</i></span><span class=\"ap-v no\">要資格</span></p><p class=\"ap-en\">Education, psychology</p><div class=\"ap-tags\"><span>國際學校</span><span>研究</span><span>人事</span></div><div class=\"ap-g\"><b>專業對口</b><dl><dt>能投崗位</dt><dd>國際學校助教、研究助理、人事、培訓</dd><dt>優先行業</dt><dd>教育、人力資源</dd><dt>好找程度</dt><dd>公立教職和臨床要資格認可</dd><dt>荷語要求</dt><dd>必須</dd><dt>起薪</dt><dd class=ap-fee>約 €2,800–3,500</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>心理本科別等臨床崗，投招聘、用戶研究和人事。</p>",
+   {
+    "chips": [],
+    "group": "major"
+   }
+  ],
+  [
+   "選崗位",
+   "荷蘭巨頭",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Dutch multinationals</i></span><span class=\"ap-v ok\">首選</span></p><p class=\"ap-en\">Dutch-born global companies</p><div class=\"ap-tags\"><span>流程正規</span><span>崗位細</span><span>競爭大</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>阿斯麥、飛利浦、殼牌、海尼根、ING</dd><dt>常招崗位</dt><dd>工程、數據、財務、供應鏈、管理培訓</dd><dt>擔保資格</dt><dd>大多有</dd><dt>工作語言</dt><dd>英文</dd><dt>適合誰</dt><dd>應屆、有實習的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>管理培訓生通常提前近一年招，別等畢業才投。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "歐洲總部",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>European headquarters</i></span><span class=\"ap-v ok\">英文友好</span></p><p class=\"ap-en\">Regional HQs of foreign firms</p><div class=\"ap-tags\"><span>跨國團隊</span><span>英文辦公</span><span>轉崗多</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>耐克、特斯拉、優步、網飛、思科</dd><dt>常招崗位</dt><dd>財務、供應鏈、客服、行銷、法務</dd><dt>擔保資格</dt><dd>大多有</dd><dt>工作語言</dt><dd>英文</dd><dt>適合誰</dt><dd>不會荷語的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>崗位常直接寫明要哪國語言，搜「中文」能搜出一批。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "科技新創",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Scale-ups</i></span><span class=\"ap-v tbd\">先查資格</span></p><p class=\"ap-en\">Start-ups and scale-ups</p><div class=\"ap-tags\"><span>上手快</span><span>風險高</span><span>認作品</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>Adyen、Mollie、Picnic、Miro、Backbase</dd><dt>常招崗位</dt><dd>開發、產品、數據、增長</dd><dt>擔保資格</dt><dd>大的有，小的要查</dd><dt>工作語言</dt><dd>英文</dd><dt>適合誰</dt><dd>技術好、能扛事的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>小公司沒擔保資格也別急著放棄，先看歐盟藍卡走不走得通。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "銀行保險",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Banks and insurers</i></span><span class=\"ap-v ok\">穩定</span></p><p class=\"ap-en\">Banks, insurers, pension funds</p><div class=\"ap-tags\"><span>穩定</span><span>合規崗多</span><span>背景調查</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>ING、荷蘭銀行、合作銀行、荷蘭保險 NN</dd><dt>常招崗位</dt><dd>風險、合規、數據、內審</dd><dt>擔保資格</dt><dd>有</dd><dt>工作語言</dt><dd>國際部英文，其他荷語</dd><dt>適合誰</dt><dd>金融、統計、法律背景</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>反洗錢崗常經外包公司進，做滿一年再轉內部編制。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "量化交易",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Trading firms</i></span><span class=\"ap-v tbd\">門檻高</span></p><p class=\"ap-en\">Proprietary trading</p><div class=\"ap-tags\"><span>高薪</span><span>筆試難</span><span>只看能力</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>Optiver、IMC、Flow Traders</dd><dt>常招崗位</dt><dd>交易員、量化研究、低延遲開發</dd><dt>擔保資格</dt><dd>有</dd><dt>工作語言</dt><dd>英文</dd><dt>適合誰</dt><dd>數學競賽、頂尖理工</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先過線上心算和編程測試，練三個月再投，多數公司有冷凍期。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "諮詢外派",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Consulting and secondment</i></span><span class=\"ap-v ok\">收應屆多</span></p><p class=\"ap-en\">Consultancies and secondment firms</p><div class=\"ap-tags\"><span>培訓多</span><span>換客戶</span><span>簽約期長</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>凱捷、埃森哲、德勤、Xebia、各外派公司</dd><dt>常招崗位</dt><dd>科技顧問、數據、工程、合規</dd><dt>擔保資格</dt><dd>大的有</dd><dt>工作語言</dt><dd>看客戶，英荷各半</dd><dt>適合誰</dt><dd>想快速攢經驗的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽前看清違約金、培訓費返還和沒專案時發不發薪水。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "高校科研",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Universities and institutes</i></span><span class=\"ap-v ok\">不用荷語</span></p><p class=\"ap-en\">Universities and research institutes</p><div class=\"ap-tags\"><span>博士算工作</span><span>公開招聘</span><span>薪資透明</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>代爾夫特、恩荷芬、瓦赫寧恩、荷蘭應用科學院</dd><dt>常招崗位</dt><dd>博士生、研究助理、博士後、實驗技術員</dd><dt>擔保資格</dt><dd>有</dd><dt>工作語言</dt><dd>英文</dd><dt>適合誰</dt><dd>碩士有論文的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷蘭博士是受薪工作，月薪 €3,204–4,051，不用交學費。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "中資企業",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Chinese companies</i></span><span class=\"ap-v ok\">中文優勢</span></p><p class=\"ap-en\">Chinese firms in the Netherlands</p><div class=\"ap-tags\"><span>進門快</span><span>雙語</span><span>節奏快</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>華為、大疆、中遠海運、中國銀行、伊利</dd><dt>常招崗位</dt><dd>銷售、物流、財務、人事、技術支援</dd><dt>擔保資格</dt><dd>不一定，逐家查</dd><dt>工作語言</dt><dd>中英文</dd><dt>適合誰</dt><dd>缺第一份工作的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可以當跳板；入職前問清擔保資格、加班和轉正條件。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "選崗位",
+   "中小企業",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司 <i>Small and medium firms</i></span><span class=\"ap-v no\">難擔保</span></p><p class=\"ap-en\">Dutch SMEs</p><div class=\"ap-tags\"><span>荷語</span><span>人情味</span><span>少有擔保</span></div><div class=\"ap-g\"><b>公司特點</b><dl><dt>代表公司</dt><dd>地方製造商、貿易商、設計公司</dd><dt>常招崗位</dt><dd>工程、銷售、行政</dd><dt>擔保資格</dt><dd>大多沒有</dd><dt>工作語言</dt><dd>荷語</dd><dt>適合誰</dt><dd>有自由工作權的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>求職年期間可以去，但要想好一年後誰來擔保。</p>",
+   {
+    "chips": [],
+    "group": "company",
+    "primary": {
+     "label": "擔保名冊",
+     "href": "https://ind.nl/en/public-register-recognised-sponsors"
+    },
+    "more": "<p>移民局公開認可擔保方名冊，可按公司名或工商號查。2026 年 12 月名冊上約有 1.3 萬家機構。集團裡不同子公司要分開查，投遞前以名冊當天資料為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "投簡歷",
+   "領英",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">領英 <i>LinkedIn</i></span><span class=\"ap-v ok\">主力</span></p><p class=\"ap-en\">All professional roles</p><div class=\"ap-tags\"><span>職缺</span><span>內推</span><span>獵頭</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>荷蘭白領職缺最全</dd><dt>適合誰</dt><dd>所有人</dd><dt>怎麼用</dt><dd>設職缺提醒，投完找部門同事聊</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只點快速投遞基本沒回音，投完要補一條私訊。</p>",
+   {
+    "chips": [],
+    "group": "channel",
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.linkedin.com/jobs/"
     }
    }
   ],
   [
-   "簽證門檻",
-   "求職年",
+   "投簡歷",
+   "綜合職缺",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">求職年居留 <i>Orientation year</i></span><span class=\"ap-v ok\">自由工作</span></p><p class=\"ap-en\">Zoekjaar</p><div class=\"ap-tags\"><span>一年</span><span>不能續</span><span>不用工作許可</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>申請</dt><dd class=ap-yes>畢業後三年內</dd><dt>官費</dt><dd class=ap-fee>€254（2026）</dd><dt>審批</dt><dd>最長 90 天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒用過的，先想好什麼時候啟動，別在手上沒有面試時就開始倒數。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">綜合職缺站 <i>Indeed</i></span><span class=\"ap-v ok\">量大</span></p><p class=\"ap-en\">Broad job board</p><div class=\"ap-tags\"><span>全行業</span><span>含荷語崗</span><span>可篩選</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>全行業職缺，含本地小公司</dd><dt>適合誰</dt><dd>要比薪資、看市場的</dd><dt>怎麼用</dt><dd>用英文關鍵詞搜，濾掉荷語崗</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>職缺寫英文，不代表不要荷語，看清語言那一行。</p>",
    {
     "chips": [],
+    "group": "channel",
     "primary": {
-     "label": "官方說明",
-     "href": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
+     "label": "官方網站",
+     "href": "https://nl.indeed.com/"
     }
    }
   ],
   [
-   "簽證門檻",
-   "換雇主",
+   "投簡歷",
+   "外國人職缺",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">跳槽手續 <i>Changing employer</i></span><span class=\"ap-v tbd\">新雇主要合格</span></p><p class=\"ap-en\">Recognised sponsor only</p><div class=\"ap-tags\"><span>查名冊</span><span>四週內通知</span><span>薪資要過線</span></div><div class=\"ap-g\"><b>流程</b><dl><dt>新雇主</dt><dd class=ap-no>必須是認可擔保方</dd><dt>通知</dt><dd>新雇主四週內報移民局</dd><dt>薪資</dt><dd class=ap-tbd>按當時適用的門檻核</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到錄用先問一句「你們是不是移民局認可擔保方」，再談薪水。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">外國人職缺站 <i>IamExpat Jobs</i></span><span class=\"ap-v ok\">不用荷語</span></p><p class=\"ap-en\">Jobs for internationals</p><div class=\"ap-tags\"><span>按語言</span><span>按城市</span><span>更新快</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>專給外國人的職缺，標明語言</dd><dt>適合誰</dt><dd>不會荷語的</dd><dt>怎麼用</dt><dd>按城市和語言篩，搜中文</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>常見中英雙語的財務、供應鏈和客服崗。</p>",
    {
     "chips": [],
+    "group": "channel",
     "primary": {
-     "label": "官方說明",
-     "href": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+     "label": "官方網站",
+     "href": "https://www.iamexpat.nl/career/jobs-netherlands"
     }
    }
   ],
   [
-   "簽證門檻",
-   "失業怎麼辦",
+   "投簡歷",
+   "多語人力",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">求職緩衝 <i>If the job ends</i></span><span class=\"ap-v tbd\">有緩衝期</span></p><p class=\"ap-en\">Search period</p><div class=\"ap-tags\"><span>三個月</span><span>部分六個月</span><span>居留要有效</span></div><div class=\"ap-g\"><b>緩衝</b><dl><dt>一般</dt><dd class=ap-tbd>最長 3 個月</dd><dt>持證滿兩年</dt><dd class=ap-yes>2026 年 5 月 22 日後失業的，可到 6 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離職日期和協議別隨便簽，日期會影響緩衝期怎麼算。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多語人力公司 <i>Undutchables</i></span><span class=\"ap-v ok\">老牌</span></p><p class=\"ap-en\">Multilingual recruitment</p><div class=\"ap-tags\"><span>客服</span><span>財務</span><span>行政</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>客服、財務、銷售、物流多語崗</dd><dt>適合誰</dt><dd>應屆、想先上班的</dd><dt>怎麼用</dt><dd>註冊後主動約顧問通話</dd><dt>費用</dt><dd class=ap-fee>求職者免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先問這個崗由誰簽合同、誰擔保，再答應面試。</p>",
    {
     "chips": [],
+    "group": "channel",
     "primary": {
-     "label": "官方說明",
-     "href": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+     "label": "官方網站",
+     "href": "https://undutchables.nl/vacancies"
     }
    }
   ],
   [
-   "簽證門檻",
-   "稅務優惠",
+   "投簡歷",
+   "雙語獵頭",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">外派稅優 <i>Expat scheme</i></span><span class=\"ap-v tbd\">多半用不上</span></p><p class=\"ap-en\">27% from 2027</p><div class=\"ap-tags\"><span>須從國外招聘</span><span>薪資線</span><span>雇主同辦</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>比例</dt><dd class=ap-fee>2027 年起多數人降到 27%</dd><dt>條件</dt><dd class=ap-no>要從荷蘭境外招聘過來</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在荷蘭讀完書再受僱的人多半不符，別把它算進到手薪水。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">雙語獵頭公司 <i>Adams Recruitment</i></span><span class=\"ap-v ok\">有中文崗</span></p><p class=\"ap-en\">Multilingual recruitment</p><div class=\"ap-tags\"><span>中文崗</span><span>財務</span><span>供應鏈</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>客服、財務、人事、物流，招中文人才</dd><dt>適合誰</dt><dd>會中文加英文的</dd><dt>怎麼用</dt><dd>簡歷頂端寫明語言等級</dd><dt>費用</dt><dd class=ap-fee>求職者免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>集團會計一類的中文崗常同時要荷語，看清語言再投。</p>",
    {
     "chips": [],
+    "group": "channel",
     "primary": {
-     "label": "官方說明",
-     "href": "https://business.gov.nl/staff/employing-staff/the-expat-scheme-30-percent-ruling-in-the-netherlands/"
+     "label": "官方網站",
+     "href": "https://adamsrecruitment.com/"
     }
    }
   ],
   [
-   "補課考證",
-   "荷蘭語",
+   "投簡歷",
+   "英文人力",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">先學語言 <i>Dutch</i></span><span class=\"ap-v ok\">回報最高</span></p><p class=\"ap-en\">Language first</p><div class=\"ap-tags\"><span>先到 A2</span><span>再衝 B1</span><span>職場用語</span></div><div class=\"ap-g\"><b>怎麼學</b><dl><dt>第一年</dt><dd class=ap-yes>A2，能看郵件和合同大意</dd><dt>第二年</dt><dd class=ap-yes>B1–B2，能談病假和績效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人事這行，荷語從零到能用，比多一張文憑更能打開本地公司。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "補課考證",
-   "荷蘭人事課",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">本地課程 <i>Basisopleiding HRM</i></span><span class=\"ap-v ok\">不看學歷</span></p><p class=\"ap-en\">Dutch-taught, no entry requirement</p><div class=\"ap-tags\"><span>荷語授課</span><span>無學歷門檻</span><span>入門</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>學費</dt><dd class=ap-fee>€1,775 起，不含稅</dd><dt>開課</dt><dd>2027 年 2 月 15 日有一期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷語到 B1 再上，順便把勞動法用語學了。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英文人力公司 <i>Blue Lynx</i></span><span class=\"ap-v ok\">行政財務</span></p><p class=\"ap-en\">Recruitment agency</p><div class=\"ap-tags\"><span>行政</span><span>財務</span><span>客服</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>行政、財務、客服類國際崗</dd><dt>適合誰</dt><dd>文科、商科</dd><dt>怎麼用</dt><dd>上傳英文簡歷，等顧問篩</dd><dt>費用</dt><dd class=ap-fee>求職者免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>短期合同多，留意合同長度夠不夠辦身份。</p>",
    {
     "chips": [],
+    "group": "channel",
     "primary": {
-     "label": "官方說明",
-     "href": "https://pwacademy.nl/ncoi-praktijkgerichte-opleidingen/basisopleiding-hrm"
+     "label": "官方網站",
+     "href": "https://www.bluelynx.com/"
     }
    }
   ],
   [
-   "補課考證",
-   "英國人事證",
+   "投簡歷",
+   "學術職缺",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">特許人事協會 <i>CIPD Level 3 / 5</i></span><span class=\"ap-v ok\">英文可讀</span></p><p class=\"ap-en\">Online, English-taught</p><div class=\"ap-tags\"><span>線上</span><span>英文</span><span>國際認得</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>五級學費</dt><dd class=ap-fee>約 £1,844–2,700（各機構）</dd><dt>時長</dt><dd>約 12–18 個月</dd><dt>適合</dt><dd class=ap-yes>想留在跨國公司的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有人事學位的，用它證明自己懂這行；本地小公司不一定認得。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學術職缺站 <i>AcademicTransfer</i></span><span class=\"ap-v ok\">官方集中</span></p><p class=\"ap-en\">Dutch academic vacancies</p><div class=\"ap-tags\"><span>博士</span><span>博士後</span><span>研究員</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>各大學和研究所的博士、研究崗</dd><dt>適合誰</dt><dd>想讀受薪博士的</dd><dt>怎麼用</dt><dd>按學科設提醒，照要求寫動機信</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每個崗單獨寫信，群發一眼就被看出來。</p>",
    {
     "chips": [],
-    "more": "<p>五級證書由多家授權機構線上開課，價格和折扣各不相同。第三方公開報價，報名前以機構當期價格為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
-   }
-  ],
-  [
-   "補課考證",
-   "勞動法基礎",
-   "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">必懂四樣 <i>Dutch employment law basics</i></span><span class=\"ap-v ok\">面試常問</span></p><p class=\"ap-en\">Contracts, sickness, dismissal</p><div class=\"ap-tags\"><span>固定期合同</span><span>病假</span><span>解僱</span><span>集體協議</span></div><div class=\"ap-g\"><b>先弄懂</b><dl><dt>合同</dt><dd>固定期和長期合同的差別</dd><dt>病假</dt><dd>雇主要長期付薪和安排復工</dd><dt>解僱</dt><dd>不能隨便辭退</dd><dt>集體協議</dt><dd>行業統一的薪資和假期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能用英文把這四樣講清楚，面試官就不會再糾結你的專業。</p>",
-   {
-    "chips": [],
+    "group": "channel",
     "primary": {
-     "label": "官方說明",
-     "href": "https://business.gov.nl/"
+     "label": "官方網站",
+     "href": "https://www.academictransfer.com/en/"
     }
    }
   ],
   [
-   "投遞方法",
+   "投簡歷",
+   "中文職缺",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中文職缺站 <i>Jovijob</i></span><span class=\"ap-v ok\">中資多</span></p><p class=\"ap-en\">Chinese-speaking roles</p><div class=\"ap-tags\"><span>荷比盧</span><span>中資</span><span>德國</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>荷比盧和德國的中文崗、中資職缺</dd><dt>適合誰</dt><dd>中文是強項的</dd><dt>怎麼用</dt><dd>同一家公司再去官網核實</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遇到要先交押金或辦證費的，一律別理。</p>",
+   {
+    "chips": [],
+    "group": "channel",
+    "primary": {
+     "label": "官方網站",
+     "href": "https://www.jovijob.com/"
+    }
+   }
+  ],
+  [
+   "投簡歷",
+   "學生職缺",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學生職缺站 <i>Magnet.me</i></span><span class=\"ap-v ok\">應屆專用</span></p><p class=\"ap-en\">Internships and graduate jobs</p><div class=\"ap-tags\"><span>實習</span><span>管培</span><span>應屆</span></div><div class=\"ap-g\"><b>渠道用法</b><dl><dt>有什麼</dt><dd>實習、管理培訓生、應屆崗</dd><dt>適合誰</dt><dd>在校和剛畢業的</dd><dt>怎麼用</dt><dd>填好專業和語言，公司會主動找</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>很多管培寫明要荷語，先用語言條件篩掉。</p>",
+   {
+    "chips": [],
+    "group": "channel",
+    "primary": {
+     "label": "官方網站",
+     "href": "https://magnet.me/en"
+    }
+   }
+  ],
+  [
+   "投簡歷",
+   "定方向",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">定崗位方向 <i>Target roles</i></span><span class=\"ap-v tbd\">第 1 步</span></p><p class=\"ap-en\">Pick two role families</p><div class=\"ap-tags\"><span>兩類崗位</span><span>三十家公司</span><span>薪資線</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>選兩類崗位，列三十家在擔保名冊上的公司</dd><dt>花多久</dt><dd>3–5 天</dd><dt>做到什麼算過</dt><dd>每類崗位能說出三條自己符合的要求</dd><dt>常見錯誤</dt><dd>什麼崗都投，簡歷沒重點</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看身份還剩幾個月，再決定先求穩還是衝大廠。</p>",
+   {
+    "chips": [],
+    "group": "jobstep"
+   }
+  ],
+  [
+   "投簡歷",
    "改簡歷",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷重點 <i>CV</i></span><span class=\"ap-v ok\">寫數字</span></p><p class=\"ap-en\">Make the experience readable</p><div class=\"ap-tags\"><span>一到兩頁</span><span>寫結果</span><span>寫系統</span></div><div class=\"ap-g\"><b>怎麼寫</b><dl><dt>人數</dt><dd>管多少員工、幾國的人</dd><dt>流程</dt><dd>一個月辦幾個入職、幾份合同</dd><dt>系統</dt><dd>用過哪套人事系統</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別寫「負責人事工作」，寫「一年辦 40 個入職、12 個高技移民」。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英文簡歷 <i>CV</i></span><span class=\"ap-v tbd\">第 2 步</span></p><p class=\"ap-en\">One or two pages, results first</p><div class=\"ap-tags\"><span>一到兩頁</span><span>寫數字</span><span>標居留</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>改成一到兩頁英文，寫成果和工具</dd><dt>花多久</dt><dd>3–7 天</dd><dt>做到什麼算過</dt><dd>每條經歷都有數字或成品</dd><dt>常見錯誤</dt><dd>照抄中文簡歷、放一堆課程</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>頂端寫明居留身份和能開始上班的日期，公司最關心這個。</p>",
    {
     "chips": [],
-    "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/english-cv-interview-support/"
-    }
+    "group": "jobstep"
    }
   ],
   [
-   "投遞方法",
-   "查擔保名冊",
+   "投簡歷",
+   "求職信",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">先查再投 <i>Public register</i></span><span class=\"ap-v ok\">省一半力氣</span></p><p class=\"ap-en\">Recognised sponsors</p><div class=\"ap-tags\"><span>公開可查</span><span>按公司名</span><span>先篩後投</span></div><div class=\"ap-g\"><b>怎麼用</b><dl><dt>第一步</dt><dd>列想去的公司</dd><dt>第二步</dt><dd>逐家查名冊</dd><dt>第三步</dt><dd class=ap-yes>名冊上的優先投</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名冊上沒有的公司，不代表一定不行，但要重新申請資格，變數大。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">動機信 <i>Motivation letter</i></span><span class=\"ap-v tbd\">第 3 步</span></p><p class=\"ap-en\">Why this team</p><div class=\"ap-tags\"><span>半頁到一頁</span><span>針對崗位</span><span>不套模板</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>寫清為什麼是這家、這個崗、你能解決什麼</dd><dt>花多久</dt><dd>每封 1–2 小時</dd><dt>做到什麼算過</dt><dd>換掉公司名就讀不通</dd><dt>常見錯誤</dt><dd>全篇講自己多熱愛</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷蘭公司真的會看，尤其是中小公司和高校。</p>",
    {
     "chips": [],
+    "group": "jobstep"
+   }
+  ],
+  [
+   "投簡歷",
+   "投遞跟進",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">投遞與內推 <i>Applications</i></span><span class=\"ap-v tbd\">第 4 步</span></p><p class=\"ap-en\">Apply, then follow up</p><div class=\"ap-tags\"><span>每週固定</span><span>記表格</span><span>一週跟進</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>每週投固定數量，投完找在職者聊</dd><dt>花多久</dt><dd>6–12 週</dd><dt>做到什麼算過</dt><dd>回音率過一成就繼續，沒有就改簡歷</dd><dt>常見錯誤</dt><dd>只海投、不記錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三十份沒一個面試，問題在簡歷，不在運氣。</p>",
+   {
+    "chips": [],
+    "group": "jobstep"
+   }
+  ],
+  [
+   "投簡歷",
+   "面試",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">面試與測評 <i>Interviews</i></span><span class=\"ap-v tbd\">第 5 步</span></p><p class=\"ap-en\">Two to four rounds</p><div class=\"ap-tags\"><span>二至四輪</span><span>直接</span><span>雙向</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>人事、主管、專業題或案例，部分有線上測評</dd><dt>花多久</dt><dd>2–6 週</dd><dt>做到什麼算過</dt><dd>能用具體事例答出做法和結果</dd><dt>常見錯誤</dt><dd>答得太謙虛，不敢提問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷蘭人說話直，問你缺點就老實說，再講怎麼補。</p>",
+   {
+    "chips": [],
+    "group": "jobstep"
+   }
+  ],
+  [
+   "投簡歷",
+   "談合同",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">談薪簽約 <i>Offer and contract</i></span><span class=\"ap-v tbd\">第 6 步</span></p><p class=\"ap-en\">Salary, term, sponsorship</p><div class=\"ap-tags\"><span>薪資線</span><span>試用期</span><span>假期津貼</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>核對薪資、合同期、試用期、誰遞工簽</dd><dt>花多久</dt><dd>3–7 天</dd><dt>做到什麼算過</dt><dd>稅前月薪不含假期津貼也過門檻</dd><dt>常見錯誤</dt><dd>把 8% 假期津貼算進門檻</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>稅務優惠 2027 年起多數人降到 27%，還要符合從境外招聘等條件，在荷蘭畢業的多半用不上。</p>",
+   {
+    "chips": [],
+    "group": "jobstep"
+   }
+  ],
+  [
+   "辦工簽",
+   "高技移民",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">高技術移民 <i>Kennismigrant</i></span><span class=\"ap-v ok\">最常用</span></p><p class=\"ap-en\">Highly skilled migrant</p><div class=\"ap-tags\"><span>雇主擔保</span><span>不測市場</span><span>可計永居</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>拿到認可擔保公司合同的人</dd><dt>薪資線</dt><dd class=ap-fee>30 歲起 €6,168；30 歲以下 €4,523；近年畢業生 €3,241</dd><dt>誰來申請</dt><dd>只能由公司遞</dd><dt>審批</dt><dd>目標 2 週，法定 90 天</dd><dt>官費</dt><dd class=ap-fee>€438</dd><dt>最長</dt><dd>隨合同，最長 5 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最快最常見的一條；近年畢業生的低門檻要抓緊用。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+    },
+    "more": "<p>雇主須為移民局認可擔保方，薪資須達標且符合市場水平。低門檻適用於求職年期間申請，或畢業、博士答辯、研究居留結束後三年內且符合求職年條件的人。薪資均為稅前月薪，不含 8% 假期津貼。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "歐盟藍卡",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">歐盟藍卡 <i>EU Blue Card</i></span><span class=\"ap-v ok\">雇主可無資格</span></p><p class=\"ap-en\">European Blue Card</p><div class=\"ap-tags\"><span>看學歷</span><span>可跨國</span><span>六個月合同</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>有三年以上高等學歷，或五年相關經驗</dd><dt>薪資線</dt><dd class=ap-fee>€6,168；近年畢業生 €4,935</dd><dt>誰來申請</dt><dd>多由公司遞，也可本人遞</dd><dt>審批</dt><dd>擔保方 30 天，其他 90 天</dd><dt>官費</dt><dd class=ap-fee>€438</dd><dt>最長</dt><dd>合同加 3 個月，最長 5 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公司沒有擔保資格時的替代方案，但薪資線高不少。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work"
+    },
+    "more": "<p>合同至少六個月。學歷須經荷蘭學歷評估；受管制職業須另有執業資格。資訊科技主管及專業人員的經驗要求為三年。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "集團內調",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">集團內部調動 <i>Intra-corporate transfer</i></span><span class=\"ap-v tbd\">中資常用</span></p><p class=\"ap-en\">ICT permit</p><div class=\"ap-tags\"><span>母公司合同</span><span>先做滿</span><span>不計永居</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>非歐盟集團的主管、專才、實習生</dd><dt>薪資線</dt><dd class=ap-fee>比照高技移民水平</dd><dt>誰來申請</dt><dd>接收公司遞</dd><dt>審批</dt><dd>最長 90 天</dd><dt>官費</dt><dd class=ap-fee>€438</dd><dt>最長</dt><dd>主管和專才 3 年，實習生 1 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內中資員工外派最常走；這段時間不算進荷蘭永居年數。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work"
+    },
+    "more": "<p>須在集團內任職滿三個月，保留境外母公司勞動合同。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "單一許可",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">工作居留單一許可 <i>GVVA</i></span><span class=\"ap-v no\">難</span></p><p class=\"ap-en\">Single permit</p><div class=\"ap-tags\"><span>要測市場</span><span>薪資較低</span><span>九十天</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>薪資不夠高技移民線的崗位</dd><dt>薪資線</dt><dd class=ap-fee>市場或行業協議薪資</dd><dt>誰來申請</dt><dd>公司或本人遞</dd><dt>審批</dt><dd>最長 90 天</dd><dt>官費</dt><dd class=ap-fee>€438</dd><dt>最長</dt><dd>最長 3 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公司要先證明在歐盟內招不到人，普通崗位很難過。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work"
+    },
+    "more": "<p>就業局會就勞動市場情況提出意見。符合特定類別者可免市場測試，須逐案核對。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "科研居留",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">科研人員居留 <i>Researcher permit</i></span><span class=\"ap-v ok\">高校走這條</span></p><p class=\"ap-en\">Researcher (EU directive)</p><div class=\"ap-tags\"><span>高校</span><span>研究所</span><span>有接收協議</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>大學或研究所的研究員、部分博士生</dd><dt>薪資線</dt><dd class=ap-fee>不套高技移民門檻，須有足夠生活費</dd><dt>誰來申請</dt><dd>由擔保機構遞</dd><dt>審批</dt><dd>最長 90 天</dd><dt>官費</dt><dd class=ap-fee>以官方公布為準</dd><dt>最長</dt><dd>隨研究協議</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到高校職位後，走哪條由學校國際辦公室定。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work"
+    },
+    "more": "<p>須與認可研究機構簽有接收協議。具體費用、時長以移民局當期公布為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "求職年",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">畢業求職年 <i>Orientation year</i></span><span class=\"ap-v ok\">先留下來</span></p><p class=\"ap-en\">Zoekjaar</p><div class=\"ap-tags\"><span>不用錄用</span><span>自由工作</span><span>不能續</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>荷蘭畢業生；全球前 200 院校碩士、博士</dd><dt>薪資線</dt><dd class=ap-fee>無</dd><dt>誰來申請</dt><dd>本人遞</dd><dt>審批</dt><dd>最長 90 天</dd><dt>官費</dt><dd class=ap-fee>€263</dd><dt>最長</dt><dd>1 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>畢業三年內都能申，手上沒面試就別急著啟動倒數。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work/residence-permit-for-orientation-year"
+    },
+    "more": "<p>完成荷蘭本科、碩士、博士或符合條件的境外碩博學位後三年內可申。境外院校須達指定排名並符合語言要求。同一學業只能用一次。期間可自由工作，雇主不用另辦工作許可。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "自僱居留",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">自僱居留 <i>Self-employed permit</i></span><span class=\"ap-v no\">評分嚴</span></p><p class=\"ap-en\">Self-employed</p><div class=\"ap-tags\"><span>評分制</span><span>商業計畫</span><span>有客戶</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>有穩定客戶的自由職業者、小企業主</dd><dt>薪資線</dt><dd class=ap-fee>有最低經營收入要求</dd><dt>誰來申請</dt><dd>本人遞</dd><dt>審批</dt><dd>90 天，可延長</dd><dt>官費</dt><dd class=ap-fee>€438</dd><dt>最長</dt><dd>2 年，可續</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三大項各要 30 分以上，剛畢業的人很少過。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work/residence-permit-self-employed-person"
+    },
+    "more": "<p>由荷蘭企業局按個人經驗、商業計畫和對荷蘭經濟的價值評分。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "創業居留",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新創居留 <i>Start-up permit</i></span><span class=\"ap-v tbd\">要有導師</span></p><p class=\"ap-en\">Start-up permit</p><div class=\"ap-tags\"><span>創新</span><span>認可導師</span><span>一年</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>有創新產品、找到認可導師的人</dd><dt>薪資線</dt><dd class=ap-fee>無薪資線，須有足夠生活費</dd><dt>誰來申請</dt><dd>本人遞</dd><dt>審批</dt><dd>最長 90 天</dd><dt>官費</dt><dd class=ap-fee>€438</dd><dt>最長</dt><dd>1 年，之後轉自僱</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開奶茶店、代購不算創新，別被「創業移民」包裝騙了。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work"
+    },
+    "more": "<p>須與荷蘭企業局認可的導師簽約，並提交分步計畫。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "新創骨幹",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新創公司骨幹 <i>Essential start-up staff</i></span><span class=\"ap-v tbd\">試行中</span></p><p class=\"ap-en\">Essential start-up personnel</p><div class=\"ap-tags\"><span>小公司</span><span>拿股份</span><span>名額少</span></div><div class=\"ap-g\"><b>2027 年條件</b><dl><dt>適合誰</dt><dd>十五人以內創新公司的核心員工</dd><dt>薪資線</dt><dd class=ap-fee>不套高技移民門檻</dd><dt>誰來申請</dt><dd>以官方公布為準</dd><dt>審批</dt><dd>以官方公布為準</dd><dt>官費</dt><dd class=ap-fee>以官方公布為準</dd><dt>最長</dt><dd>最長 3 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公司要給至少 1% 股份，每家最多用五個名額；試行到 2028 年 6 月。</p>",
+   {
+    "chips": [],
+    "group": "permit",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work"
+    },
+    "more": "<p>試行計畫，條件及名額以移民局和荷蘭企業局當期公布為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
+   }
+  ],
+  [
+   "辦工簽",
+   "核資格",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">核擔保與薪資 <i>Eligibility</i></span><span class=\"ap-v tbd\">第 1 步</span></p><p class=\"ap-en\">Sponsor and salary check</p><div class=\"ap-tags\"><span>名冊</span><span>年齡</span><span>畢業日期</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>你和公司</dd><dt>花多久</dt><dd>1–2 天</dd><dt>要準備</dt><dd>公司註冊名、畢業日期、出生日期</dd><dt>完成標誌</dt><dd>在名冊上，薪資過對應門檻</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先算清自己適用哪條薪資線，再去談錢。</p>",
+   {
+    "chips": [],
+    "group": "process",
     "primary": {
      "label": "官方說明",
      "href": "https://ind.nl/en/public-register-recognised-sponsors"
@@ -356,59 +841,394 @@
    }
   ],
   [
-   "投遞方法",
-   "找內推",
+   "辦工簽",
+   "簽合同",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">人脈 <i>Referrals</i></span><span class=\"ap-v ok\">比海投有效</span></p><p class=\"ap-en\">Network</p><div class=\"ap-tags\"><span>校友</span><span>行業聚會</span><span>前同事</span></div><div class=\"ap-g\"><b>找誰</b><dl><dt>校友</dt><dd>同校在跨國公司做人事的</dd><dt>獵頭</dt><dd>專做人事崗的顧問</dd><dt>客戶方</dt><dd class=ap-yes>合作過的薪資和簽證公司</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中資常把薪資和簽證外包，那幾家供應商就是你的下一個雇主名單。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽勞動合同 <i>Contract</i></span><span class=\"ap-v tbd\">第 2 步</span></p><p class=\"ap-en\">Signed employment contract</p><div class=\"ap-tags\"><span>稅前月薪</span><span>合同期</span><span>職位</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>你和公司</dd><dt>花多久</dt><dd>3–7 天</dd><dt>要準備</dt><dd>合同或正式錄用書</dd><dt>完成標誌</dt><dd>雙方簽字，薪資不含假期津貼寫清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒簽合同公司不能遞，口頭錄用不算。</p>",
    {
-    "chips": []
+    "chips": [],
+    "group": "process"
    }
   ],
   [
-   "投遞方法",
-   "委託海投",
+   "辦工簽",
+   "備材料",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">代投服務 <i>Job search service</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Applications on your behalf</p><div class=\"ap-tags\"><span>開專用郵箱</span><span>批量投遞</span><span>面試陪練</span></div><div class=\"ap-g\"><b>做什麼</b><dl><dt>簡歷</dt><dd class=ap-yes>改成荷蘭看得懂的版本</dd><dt>投遞</dt><dd class=ap-yes>按名冊篩公司，批量投</dd><dt>面試</dt><dd class=ap-yes>練常見題</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看背景再定方向和數量；不包工作、不包居留。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">備齊文件 <i>Documents</i></span><span class=\"ap-v tbd\">第 3 步</span></p><p class=\"ap-en\">Personal documents</p><div class=\"ap-tags\"><span>護照</span><span>學歷</span><span>翻譯</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>你</dd><dt>花多久</dt><dd>1–3 週</dd><dt>要準備</dt><dd>護照、現有居留卡、學歷；帶家屬加結婚及出生公證</dd><dt>完成標誌</dt><dd>公司確認文件齊全</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內文件要不要公證認證和翻譯，先列清單再辦，別白跑。</p>",
    {
-    "chips": []
+    "chips": [],
+    "group": "process"
    }
   ],
   [
-   "服務問答",
-   "免費初評",
+   "辦工簽",
+   "遞申請",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">先看背景 <i>Free assessment</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Background check</p><div class=\"ap-tags\"><span>居留</span><span>學歷</span><span>經驗</span></div><div class=\"ap-g\"><b>給我們看</b><dl><dt>居留</dt><dd>種類和到期日</dd><dt>學歷</dt><dd>學校、專業、畢業日期</dd><dt>經驗</dt><dd>做過的崗位和語言</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先算清楚身份還剩多久、適用哪條薪資線，再談跳槽。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司遞交 <i>Application</i></span><span class=\"ap-v tbd\">第 4 步</span></p><p class=\"ap-en\">Employer files with the IND</p><div class=\"ap-tags\"><span>網上遞</span><span>公司付費</span><span>郵寄也可</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>公司</dd><dt>花多久</dt><dd>1 天</dd><dt>要準備</dt><dd>公司填表、上傳文件、繳費</dd><dt>完成標誌</dt><dd>收到移民局受理通知</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人在荷蘭可直接轉身份；人在國內，公司一起辦入境簽。</p>",
    {
-    "chips": []
+    "chips": [],
+    "group": "process",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+    },
+    "more": "<p>高技術移民只能由認可擔保方申請。人在境外且須辦入境簽的，公司同時申請入境簽和居留許可。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-26。</p>"
    }
   ],
   [
-   "服務問答",
-   "委託內容",
+   "辦工簽",
+   "等審批",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 做什麼 <i>What we do</i></span><span class=\"ap-v ok\">書面報價</span></p><p class=\"ap-en\">CV, applications, documents</p><div class=\"ap-tags\"><span>簡歷</span><span>海投</span><span>材料</span></div><div class=\"ap-g\"><b>內容</b><dl><dt>求職</dt><dd class=ap-yes>英文簡歷、投遞、面試陪練</dd><dt>讀書</dt><dd class=ap-yes>荷蘭碩士選校申請</dd><dt>居留</dt><dd class=ap-tbd>材料準備；正式手續轉介持牌律師</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>收費</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開始前書面列明內容和費用。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">等移民局決定 <i>Decision</i></span><span class=\"ap-v tbd\">第 5 步</span></p><p class=\"ap-en\">Two-week target</p><div class=\"ap-tags\"><span>兩週目標</span><span>九十天上限</span><span>別先上班</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>移民局</dd><dt>花多久</dt><dd>目標 2 週，法定 90 天</dd><dt>要準備</dt><dd>有補件通知盡快回</dd><dt>完成標誌</dt><dd>公司收到批准信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>批准信寫明可以上班之前，別提前開工。</p>",
    {
-    "chips": []
+    "chips": [],
+    "group": "process"
    }
   ],
   [
-   "服務問答",
-   "中資會拖累嗎",
+   "辦工簽",
+   "領入境簽",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>Will it hurt my CV</i></span><span class=\"ap-v ok\">不會</span></p><p class=\"ap-en\">Chinese employer on the CV</p><div class=\"ap-tags\"><span>看職責</span><span>看成果</span><span>看推薦人</span></div><div class=\"ap-g\"><b>答</b><dl><dt>不會</dt><dd class=ap-yes>有本地合同、有成果就算數</dd><dt>會吃虧</dt><dd class=ap-no>只做總部交辦的雜事</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公司名氣不是關鍵，關鍵是你能不能講出三件在荷蘭辦成的事。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">領入境簽 <i>MVV</i></span><span class=\"ap-v tbd\">第 6 步</span></p><p class=\"ap-en\">Entry visa for those abroad</p><div class=\"ap-tags\"><span>人在境外</span><span>按指紋</span><span>九十天入境</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>你</dd><dt>花多久</dt><dd>約 2–4 週</dd><dt>要準備</dt><dd>護照、照片、批准信</dd><dt>完成標誌</dt><dd>護照貼上入境簽</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有人在境外的要辦；人已在荷蘭有居留的跳過這步。</p>",
    {
-    "chips": []
+    "chips": [],
+    "group": "process"
    }
   ],
   [
-   "服務問答",
-   "要不要先裸辭",
+   "辦工簽",
+   "登記落地",
    "荷蘭",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>Quit first?</i></span><span class=\"ap-v no\">不建議</span></p><p class=\"ap-en\">Keep the permit safe</p><div class=\"ap-tags\"><span>身份</span><span>緩衝期</span><span>現金</span></div><div class=\"ap-g\"><b>答</b><dl><dt>持高技移民</dt><dd class=ap-no>離職就開始算緩衝期</dd><dt>求職年</dt><dd class=ap-tbd>一年照走，不會停</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有下家再走；身份比心情貴。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">市政登記 <i>Registration</i></span><span class=\"ap-v tbd\">第 7 步</span></p><p class=\"ap-en\">BRP and BSN</p><div class=\"ap-tags\"><span>住址</span><span>公民服務號</span><span>銀行</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>你</dd><dt>花多久</dt><dd>1–2 週</dd><dt>要準備</dt><dd>護照、出生公證、租房合同</dd><dt>完成標誌</dt><dd>拿到公民服務號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>租房時先問房東准不准登記住址，不准就別租。</p>",
    {
-    "chips": []
+    "chips": [],
+    "group": "process"
+   }
+  ],
+  [
+   "辦工簽",
+   "領居留卡",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">領卡與保險 <i>Residence card</i></span><span class=\"ap-v tbd\">第 8 步</span></p><p class=\"ap-en\">Card, insurance, TB test</p><div class=\"ap-tags\"><span>領卡</span><span>醫保</span><span>肺結核檢查</span></div><div class=\"ap-g\"><b>高技移民辦法</b><dl><dt>誰來做</dt><dd>你</dd><dt>花多久</dt><dd>2–4 週</dd><dt>要準備</dt><dd>批准信、護照、照片指紋</dd><dt>完成標誌</dt><dd>卡到手，四個月內買好荷蘭醫保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要不要做肺結核檢查看批准信，寫了就在三個月內做。</p>",
+   {
+    "chips": [],
+    "group": "process"
+   }
+  ],
+  [
+   "辦工簽",
+   "換公司",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">換雇主 <i>Change employer</i></span><span class=\"ap-v ok\">可以換</span></p><p class=\"ap-en\">New recognised sponsor</p><div class=\"ap-tags\"><span>查名冊</span><span>薪資過線</span><span>公司通報</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd>新公司也是認可擔保方，薪資達標</dd><dt>時間</dt><dd>新公司 4 週內通報</dd><dt>官費</dt><dd class=ap-fee>居留有效期內一般不用重新申請</dd><dt>怎麼辦</dt><dd>由新公司向移民局登記</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>從中資跳去歐美企業走的就是這一步。</p>",
+   {
+    "chips": [],
+    "group": "after",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+    }
+   }
+  ],
+  [
+   "辦工簽",
+   "失業緩衝",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">失業後找工作 <i>Search period</i></span><span class=\"ap-v tbd\">有期限</span></p><p class=\"ap-en\">Three to six months</p><div class=\"ap-tags\"><span>三個月</span><span>部分六個月</span><span>別拖</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd>居留許可仍在有效期內</dd><dt>時間</dt><dd>最長 3 個月；持證滿兩年可到 6 個月</dd><dt>官費</dt><dd class=ap-fee>無</dd><dt>怎麼辦</dt><dd>找到新擔保公司並登記</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>六個月那條適用 2026 年 5 月 22 日起失業的人；離職協議的日期別亂簽。</p>",
+   {
+    "chips": [],
+    "group": "after",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+    }
+   }
+  ],
+  [
+   "辦工簽",
+   "續簽",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">居留續期 <i>Extension</i></span><span class=\"ap-v ok\">公司辦</span></p><p class=\"ap-en\">Extension</p><div class=\"ap-tags\"><span>到期前辦</span><span>新合同</span><span>再核薪資</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd>合同續上，薪資仍達標</dd><dt>時間</dt><dd>到期前 3 個月內辦</dd><dt>官費</dt><dd class=ap-fee>€438</dd><dt>怎麼辦</dt><dd>公司向移民局遞續期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>換過公司的人，續期時適用的薪資線可能不同，提前問。</p>",
+   {
+    "chips": [],
+    "group": "after",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work/highly-skilled-migrant"
+    }
+   }
+  ],
+  [
+   "辦工簽",
+   "家屬隨行",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">配偶與子女 <i>Family</i></span><span class=\"ap-v ok\">配偶可工作</span></p><p class=\"ap-en\">Partner and children</p><div class=\"ap-tags\"><span>配偶</span><span>未成年子女</span><span>自由工作</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd>合法關係證明，主申請人收入達標</dd><dt>時間</dt><dd>可與主申請同時辦</dd><dt>官費</dt><dd class=ap-fee>配偶 €263；子女 €88</dd><dt>怎麼辦</dt><dd>公司可一併遞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>配偶拿到後可自由工作，兩個人一起找更划算。</p>",
+   {
+    "chips": [],
+    "group": "after",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits/work"
+    }
+   }
+  ],
+  [
+   "辦工簽",
+   "永久居留",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">永久居留 <i>Permanent residence</i></span><span class=\"ap-v tbd\">五年</span></p><p class=\"ap-en\">After five years</p><div class=\"ap-tags\"><span>住滿五年</span><span>融入考試</span><span>收入</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd>連續合法居住滿 5 年，過融入考試</dd><dt>時間</dt><dd>審批最長 6 個月</dd><dt>官費</dt><dd class=ap-fee>€263</dd><dt>怎麼辦</dt><dd>本人申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>集團內調的時間不計入；其他居留怎麼算要逐案核，早點轉高技移民最穩。</p>",
+   {
+    "chips": [],
+    "group": "after",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/residence-permits"
+    }
+   }
+  ],
+  [
+   "辦工簽",
+   "入籍",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">加入荷蘭籍 <i>Naturalisation</i></span><span class=\"ap-v tbd\">規定在變</span></p><p class=\"ap-en\">Citizenship</p><div class=\"ap-tags\"><span>現行五年</span><span>語言 A2</span><span>放棄原籍</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd>現行住滿 5 年、語言 A2，一般要放棄原國籍</dd><dt>時間</dt><dd>審批可到一年以上</dd><dt>官費</dt><dd class=ap-fee>以官方公布為準</dd><dt>怎麼辦</dt><dd>向市政廳申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>政府打算加長年限、把語言提到 B1，目前還沒生效，申請當天再核。</p>",
+   {
+    "chips": [],
+    "group": "after",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://ind.nl/en/dutch-citizenship"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "求職評估",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">求職評估 <i>Career check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free assessment</p><div class=\"ap-tags\"><span>身份</span><span>專業</span><span>薪資線</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>還沒定方向的人</dd><dt>我們做</dt><dd>看專業、經驗、身份剩餘時間</dd><dt>你提供</dt><dd>簡歷、居留卡、畢業日期</dd><dt>你拿到</dt><dd>該投哪類崗位、哪條薪資線</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看清楚再決定要不要委託。</p>",
+   {
+    "chips": [],
+    "group": "jobsvc",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "目標名單",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公司名單 <i>Target list</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Target employers</p><div class=\"ap-tags\"><span>名冊核對</span><span>按專業</span><span>按城市</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>知道專業、不知道投哪的</dd><dt>我們做</dt><dd>按崗位篩公司，逐家核擔保資格</dd><dt>你提供</dt><dd>目標崗位和城市</dd><dt>你拿到</dt><dd>公司表，附崗位和投遞入口</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名單只放查過擔保名冊的公司。</p>",
+   {
+    "chips": [],
+    "group": "jobsvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "簡歷代寫",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英文簡歷與求職信 <i>CV and letter</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">CV, letter, LinkedIn</p><div class=\"ap-tags\"><span>英文簡歷</span><span>求職信</span><span>領英</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>投了沒回音的</dd><dt>我們做</dt><dd>重寫簡歷、求職信、領英檔案</dd><dt>你提供</dt><dd>舊簡歷、項目資料、目標職缺</dd><dt>你拿到</dt><dd>英文定稿，可改中荷雙語版</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只寫你真做過的，不編經歷。</p>",
+   {
+    "chips": [],
+    "group": "jobsvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "代投職缺",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">全程代投 <i>Job applications</i></span><span class=\"ap-v ok\">可全包</span></p><p class=\"ap-en\">Applications on your behalf</p><div class=\"ap-tags\"><span>專用郵箱</span><span>海投</span><span>跟進</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>上班上學沒時間投的</dd><dt>我們做</dt><dd>開專用郵箱，投 100–200 家，定期回報</dd><dt>你提供</dt><dd>授權、定稿簡歷、可面試時間</dd><dt>你拿到</dt><dd>投遞紀錄和面試通知</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>投之前先給你看名單，你點頭才發。</p>",
+   {
+    "chips": [],
+    "group": "jobsvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "面試陪練",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">面試輔導 <i>Interview practice</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Mock interviews</p><div class=\"ap-tags\"><span>行為題</span><span>專業題</span><span>談薪</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>拿到面試但過不了的</dd><dt>我們做</dt><dd>按職缺出題，模擬並逐題改</dd><dt>你提供</dt><dd>職缺和簡歷</dd><dt>你拿到</dt><dd>題庫、回饋和改好的答案</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷蘭面試最常卡在「講不出自己做了什麼」。</p>",
+   {
+    "chips": [],
+    "group": "jobsvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "合同核對",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">錄用書核對 <i>Offer check</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Offer check</p><div class=\"ap-tags\"><span>薪資線</span><span>試用期</span><span>違約金</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>拿到錄用、不知道能不能簽的</dd><dt>我們做</dt><dd>核薪資線、擔保資格和不利條款</dd><dt>你提供</dt><dd>錄用書或合同</dd><dt>你拿到</dt><dd>問題清單和談薪說法</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只幫你看懂和列問題；要法律意見，由荷蘭律師出。</p>",
+   {
+    "chips": [],
+    "group": "jobsvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "工簽評估",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">路徑評估 <i>Permit route check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Permit route</p><div class=\"ap-tags\"><span>九條路徑</span><span>薪資線</span><span>時間表</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>不知道辦哪種居留的</dd><dt>我們做</dt><dd>比對高技移民、藍卡、內調、求職年</dd><dt>你提供</dt><dd>護照、居留卡、學歷、合同</dd><dt>你拿到</dt><dd>一頁路徑說明和時間表</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公司沒擔保資格，也會告訴你還有沒有別的路。</p>",
+   {
+    "chips": [],
+    "group": "visasvc",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "求職年代辦",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">求職年申請 <i>Orientation year</i></span><span class=\"ap-v ok\">可全辦</span></p><p class=\"ap-en\">Orientation year file</p><div class=\"ap-tags\"><span>資格核對</span><span>填表</span><span>補件</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>荷蘭畢業生、前 200 院校碩博</dd><dt>我們做</dt><dd>核資格、整理材料、預填表格、跟進補件</dd><dt>你提供</dt><dd>護照、學位證、語言證明</dd><dt>你拿到</dt><dd>可直接遞交的整套申請</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>由你本人遞交，我們把每一格先填好、核好。</p>",
+   {
+    "chips": [],
+    "group": "visasvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "高技移民材料",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">高技移民材料 <i>Kennismigrant file</i></span><span class=\"ap-v ok\">配合公司</span></p><p class=\"ap-en\">Employee-side documents</p><div class=\"ap-tags\"><span>公司遞件</span><span>員工材料</span><span>催進度</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>公司第一次辦、或人事不熟的</dd><dt>我們做</dt><dd>備員工材料、核薪資線、跟公司人事對接</dd><dt>你提供</dt><dd>合同、護照、學歷</dd><dt>你拿到</dt><dd>齊全的員工文件包和進度表</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>申請只能由公司遞，任何人說能替你個人直接辦，都別信。</p>",
+   {
+    "chips": [],
+    "group": "visasvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "藍卡內調材料",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">藍卡與集團內調 <i>Blue Card and ICT</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Blue Card and ICT file</p><div class=\"ap-tags\"><span>學歷評估</span><span>集團證明</span><span>外派</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>國內外派、或公司沒擔保資格的</dd><dt>我們做</dt><dd>比兩條路、備學歷評估和集團關係文件</dd><dt>你提供</dt><dd>母公司合同、學歷、任職證明</dd><dt>你拿到</dt><dd>整套材料和公司說明範本</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>外派想長留的，先想好怎麼轉成本地合同。</p>",
+   {
+    "chips": [],
+    "group": "visasvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "公證翻譯",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公證認證翻譯 <i>Legalisation</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Certificates and translation</p><div class=\"ap-tags\"><span>出生</span><span>結婚</span><span>無犯罪</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>帶家屬、或國內文件多的</dd><dt>我們做</dt><dd>列清單、安排公證認證和翻譯</dd><dt>你提供</dt><dd>身份證、戶口本、結婚證</dd><dt>你拿到</dt><dd>可在荷蘭使用的文件</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出生和結婚公證最常漏，落地登記時才發現就晚了。</p>",
+   {
+    "chips": [],
+    "group": "visasvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "落地安家",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">落地清單 <i>Settling in</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Registration and set-up</p><div class=\"ap-tags\"><span>市政登記</span><span>醫保</span><span>銀行</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>第一次到荷蘭的</dd><dt>我們做</dt><dd>預約市政登記、醫保、銀行、領卡步驟</dd><dt>你提供</dt><dd>航班、住址、批准信</dd><dt>你拿到</dt><dd>按日期排好的落地清單</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>到埠第一週辦完登記，後面領薪水、買保險才順。</p>",
+   {
+    "chips": [],
+    "group": "visasvc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ]
  ],
- "summaryZh": "在荷蘭找工作和跳槽：中資做人事能不能跳去歐美企業、人力資源崗位和薪資、2027 年高技移民薪資線、求職年、換雇主手續、荷語和證書怎麼補。"
+ "summaryZh": "荷蘭求職與工簽代辦：十二個熱門行業、十五類專業對口崗位、九類公司、招聘渠道、九種工作居留的薪資線與官費、高技移民八步流程，以及簡歷、代投、面試和材料代辦。",
+ "groups": [
+  {
+   "id": "industry",
+   "label": "熱門行業",
+   "desc": "十二個行業：招什麼、起薪、要不要荷語",
+   "anchor": "industry"
+  },
+  {
+   "id": "major",
+   "label": "對口專業",
+   "desc": "十五類專業：能投哪些崗位",
+   "anchor": "major"
+  },
+  {
+   "id": "company",
+   "label": "公司類型",
+   "desc": "九類公司：誰肯擔保、誰不肯",
+   "anchor": "company"
+  },
+  {
+   "id": "channel",
+   "label": "招聘渠道",
+   "desc": "九個投遞入口",
+   "anchor": "channel"
+  },
+  {
+   "id": "jobstep",
+   "label": "求職步驟",
+   "desc": "六步，從定方向到簽約",
+   "anchor": "jobstep"
+  },
+  {
+   "id": "permit",
+   "label": "工簽類別",
+   "desc": "九種居留：薪資線、審批、官費",
+   "anchor": "permit"
+  },
+  {
+   "id": "process",
+   "label": "工簽流程",
+   "desc": "八步，以高技移民為例",
+   "anchor": "process"
+  },
+  {
+   "id": "after",
+   "label": "後續身份",
+   "desc": "換公司、失業、家屬、永居",
+   "anchor": "after"
+  },
+  {
+   "id": "jobsvc",
+   "label": "求職代辦",
+   "desc": "六項，可單辦可全包",
+   "anchor": "jobsvc"
+  },
+  {
+   "id": "visasvc",
+   "label": "工簽代辦",
+   "desc": "六項，準備材料到落地",
+   "anchor": "visasvc"
+  }
+ ]
 }
