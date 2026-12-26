@@ -169,6 +169,100 @@
    "status": "open"
   },
   {
+   "id": "local-hkbu",
+   "subject": "local",
+   "region": "本地學位生",
+   "code": "轉讀浸大",
+   "title": "香港浸會大學 Hong Kong Baptist University",
+   "badge": "1 月 4 日截止",
+   "url": "https://admissions.hkbu.edu.hk/admissions/post-secondary-qualifications.html",
+   "internal": "",
+   "intro": "本地或海外大學的學士在讀生可以直接向浸大報名（非聯招）。官網沒有公開轉校生最低 GPA，逐個個案看。",
+   "duration": "—",
+   "background": "未設公開 GPA 分數線，看整體成績",
+   "language": "按浸大入學英文要求；托福網考 79（2026 年 1 月 21 日前考）或 4.5（新制）",
+   "deadline": "一年級為主；主輪 2027 年 1 月 4 日，延長輪 5 月 31 日",
+   "details": [
+    [
+     "誰可以報",
+     "正在本地或非本地大學修讀學士或以上課程的學生。"
+    ],
+    [
+     "截止日",
+     "本地及內地申請人：主輪 2026 年 10 月 2 日至 2027 年 1 月 4 日晚上 11 時 59 分；延長輪至 2027 年 5 月 31 日。"
+    ],
+    [
+     "補交成績",
+     "系統可上載文件及更新累積績點至 2027 年 9 月 3 日，第一學期成績未出也可以先報。"
+    ],
+    [
+     "資助學位",
+     "教資會一般不鼓勵在資助院校之間重複修讀資助學士課程，特殊情況才考慮。都大、東華、樹仁等不在八大之列，是否受影響仍以浸大審批為準。"
+    ]
+   ],
+   "sources": [
+    [
+     "浸大招生處：專上學歷申請人",
+     "https://admissions.hkbu.edu.hk/admissions/post-secondary-qualifications.html"
+    ],
+    [
+     "浸大非聯招申請日程",
+     "https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
+   "id": "local-eduhk",
+   "subject": "local",
+   "region": "本地學位生",
+   "code": "轉讀教大",
+   "title": "香港教育大學 The Education University of Hong Kong",
+   "badge": "1 月 6 日截止",
+   "url": "https://www.apply.eduhk.hk/ug/nonjupas",
+   "internal": "",
+   "intro": "本地或海外大學的學士在讀生可以走非聯招報教大，學校逐個個案考慮。官網沒有公開轉校生最低 GPA。",
+   "duration": "—",
+   "background": "未設公開 GPA 分數線，逐個個案看",
+   "language": "按教大入學語文要求；部分課程設面試",
+   "deadline": "一年級為主；主輪 2027 年 1 月 6 日，最後 5 月 18 日",
+   "details": [
+    [
+     "誰可以報",
+     "正在認可本地或非本地大學修讀學士或以上課程的學生。"
+    ],
+    [
+     "截止日",
+     "2026 年 10 月 5 日開始；2027 年 1 月 6 日前遞交優先考慮；最後收表 2027 年 5 月 18 日。"
+    ],
+    [
+     "面試",
+     "主輪面試或學科測試在 2027 年 1 月至 3 月，2 月至 8 月陸續放榜。"
+    ],
+    [
+     "學分",
+     "沒有獲整批學分的學生，註冊後可逐科申請學分轉移，按個案處理。"
+    ],
+    [
+     "資助學位",
+     "一般不鼓勵在八所資助院校之間重複修讀資助課程，特殊情況除外。"
+    ]
+   ],
+   "sources": [
+    [
+     "教大：非聯招一年級入學要求",
+     "https://www.apply.eduhk.hk/ug/nonjupas"
+    ],
+    [
+     "教大：非聯招重要日期",
+     "https://www.apply.eduhk.hk/ug/nonjupas_dates"
+    ]
+   ],
+   "fund": "na",
+   "status": "open"
+  },
+  {
    "id": "who",
    "subject": "base",
    "region": "先分清",
