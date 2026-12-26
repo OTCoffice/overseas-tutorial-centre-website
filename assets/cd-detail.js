@@ -110,3 +110,122 @@ html body .cd .cd-btns a[href*="%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9"]:hover{bac
   $('.cdx-x').addEventListener('click', () => d.close());
   d.addEventListener('click', e => { if (e.target === d) d.close(); });
 })();
+
+/* 自動收納（2026-12-26）：開頁攤開超過 40 張卡的目錄，按分區收成一行，點開才出卡片。
+   不改原有篩選腳本：先讓頁面自己決定哪些卡符合，再把過多的收起。結果 ≤12 張全部顯示；一區先顯示 9 張（手機 4 張）。已用 fold-directory 的頁（.cd.fd）不處理。 */
+(() => {
+  const LIMIT = 40, AUTO = 12, SM = matchMedia('(max-width:600px)').matches, FIRST = SM ? 4 : 6, SHOW = SM ? 4 : 9;
+  const X = 'html:root body:is(body,#otc-compact-layout) ';
+  // 另一類頁：卡片分散在多個分區格子，合計超過 40 張時，每格先顯示 6 張（分區超過 10 個時 3 張）
+  const grids = [...document.querySelectorAll('.country-study-grid,.wt-countries,.summer-hot-course-grid,.programme-grid,.uni-registry-grid,.gu-grid')];
+  const plain = grids.reduce((n, g) => n + g.children.length, 0) > LIMIT - 13 ? grids.filter(g => g.children.length > (grids.length > 10 ? 4 : 8)) : [];
+  const CAP = grids.length > 10 ? 3 : FIRST;
+  const off = e => getComputedStyle(e).display === 'none';
+  const dirs = [...document.querySelectorAll('.cd')].filter(r => !r.classList.contains('fd') && r.querySelectorAll('.cd-card').length > LIMIT && [...r.querySelectorAll('.cd-card')].filter(c => !off(c)).length > LIMIT);
+  if (!plain.length && !dirs.length) return;
+  const css = document.createElement('style');
+  css.id = 'cd-autofold';
+  css.textContent = `@media screen{:is(html,#a#b#c#d) .cdf-hide{display:none!important}}
+${X}.cd .cd-sec.cdf{grid-column:1/-1;position:relative;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important;margin:0!important;padding:9px 34px 9px 12px!important;min-height:40px;box-sizing:border-box;border:1px solid #e4dcc8!important;border-radius:7px;background:#fff;scroll-margin-top:90px;min-width:0}
+${X}.cd .cd-sec.cdf{display:flex}
+${X}.cd .cd-sec.cdf strong{font-size:14px!important;font-weight:700;color:#1b263d;line-height:1.3}
+${X}.cd .cd-sec.cdf>span,${X}.cd .cd-sec.cdf em{font-size:12px!important;font-style:normal}
+${X}.cd .cd-sec.cdf[hidden]{display:none!important}
+${X}.cd .cd-sec.cdf::after{content:none!important}
+${X}.cd .cd-sec.cdf:hover{background:#fbf9f4}
+${X}.cd .cd-sec.cdf.cdf-on{background:#f9f6ee}
+${X}.cd .cd-sec.cdf strong{flex:none;max-width:60%}
+${X}.cd .cd-sec.cdf>span{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#4b5563!important}
+${X}.cd .cd-sec.cdf em{flex:none;margin-left:auto;color:#74333a!important;font-weight:600!important}
+${X}.cd .cd-sec.cdf>button{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:7px;background:none;cursor:pointer}
+${X}.cd .cd-sec.cdf>button::after{content:"";position:absolute;right:14px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:1.5px solid #74333a;border-bottom:1.5px solid #74333a;transform:rotate(45deg)}
+${X}.cd .cd-sec.cdf.cdf-on>button::after{transform:rotate(225deg);margin-top:-2px}
+${X}.cd .cd-sec.cdf>button:focus-visible,${X}.cdf-more:focus-visible{outline:2px solid #526780;outline-offset:1px}
+${X}.cdf-more{grid-column:1/-1;justify-self:start;width:auto!important;margin:0 0 8px;padding:7px 16px;border:1px solid #c8ced6;border-radius:5px;background:#eef0f3;color:#1b263d;font:inherit;font-size:12.5px!important;font-weight:600;cursor:pointer}
+${X}.cdf-more[hidden]{display:none!important}`;
+  document.head.appendChild(css);
+  const mk = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.textContent = h; return e; };
+  const label = c => { const h = c.querySelector('h3,h4'); if (!h) return ''; const n = [...h.childNodes].find(x => x.nodeType === 3 && x.textContent.trim()); return (n || h).textContent.trim(); };
+  const boxes = dirs.map(root => {
+    const cards = [...root.querySelectorAll('.cd-card')], groups = [];
+    const tabName = id => { const b = [...root.querySelectorAll('.cd-tab')].find(x => x.dataset.tab === id); return b ? b.textContent.replace(/[（(]?\d+[)）]?\s*項?$/, '').trim() : ''; };
+    const add = (head, key) => { const g = { head, key, cards: [], open: false, all: false }; groups.push(g); return g; };
+    if (root.querySelector('.cd-sec')) {
+      let g = null;
+      [...root.querySelectorAll('.cd-sec,.cd-card')].forEach(e => {
+        if (e.classList.contains('cd-sec')) { g = add(e, e.dataset.sec); return; }
+        const own = !g || !g.key || !e.dataset.sec || e.dataset.sec === g.key;
+        if (!g || !own || (g.key && !e.dataset.sec && g.cards.some(c => c.dataset.sec))) { const last = groups[groups.length - 1]; (last && !last.head ? last : add(null)).cards.push(e); return; }
+        g.cards.push(e);
+      });
+    } else {
+      const by = new Map();
+      cards.forEach(c => { const k = c.dataset.tab || ''; if (!by.has(k)) by.set(k, []); by.get(k).push(c); });
+      const parent = cards[0].parentNode;
+      if (by.size > 1 && cards.every(c => c.parentNode === parent)) by.forEach((cs, k) => {
+        const h = mk('div', 'cd-sec'); h.dataset.cdfMade = ''; h.setAttribute('role', 'heading'); h.setAttribute('aria-level', '3');
+        h.append(mk('strong', '', tabName(k) || '其他'), mk('em')); parent.insertBefore(h, cs[0]);
+        let at = h; cs.forEach(c => { at.after(c); at = c; });
+        add(h, k).cards = cs;
+      }); else add(null).cards = cards;
+    }
+    groups.forEach(g => {
+      if (!g.cards.length) return;
+      g.more = mk('button', 'cdf-more'); g.more.type = 'button'; g.more.hidden = true;
+      g.cards[g.cards.length - 1].after(g.more);
+      g.more.onclick = e => { e.stopPropagation(); g.all = true; paint(); };
+      if (!g.head) return;
+      g.head.classList.add('cdf');
+      g.name = (g.head.querySelector('strong') || g.head).textContent.trim();
+      if (!g.head.querySelector('span')) { g.peek = mk('span'); (g.head.querySelector('strong') || g.head.firstChild).after(g.peek); }
+      g.btn = mk('button'); g.btn.type = 'button'; g.head.appendChild(g.btn);
+      g.btn.onclick = e => { e.stopPropagation(); g.open = !g.open; if (!g.open) g.all = false; paint(); };
+    });
+    let live = new Map(), total = 0, sig = '';
+    function paint() {
+      const few = total <= AUTO;
+      groups.forEach(g => {
+        const v = live.get(g) || [], on = few || !g.head || g.open, cap = few || g.all ? Infinity : g.head ? SHOW : FIRST;
+        g.cards.forEach(c => c.classList.remove('cdf-hide'));
+        v.forEach((c, i) => c.classList.toggle('cdf-hide', !on || i >= cap));
+        if (g.more) { const rest = on ? Math.max(0, v.length - cap) : 0; g.more.hidden = !rest; g.more.textContent = `再看 ${rest} 項`; }
+        if (!g.head) return;
+        if ('cdfMade' in g.head.dataset) { g.head.hidden = !v.length; const m = g.head.querySelector('em'); if (m) m.textContent = v.length + ' 項'; }
+        if (g.peek) g.peek.textContent = [...new Set(v.slice(0, 8).map(label).filter(Boolean))].slice(0, 5).join('、');
+        g.head.classList.toggle('cdf-on', on);
+        g.btn.setAttribute('aria-expanded', on); g.btn.setAttribute('aria-label', (on ? '收起' : '展開') + g.name);
+      });
+    }
+    function read(first) {
+      groups.forEach(g => g.cards.forEach(c => c.classList.remove('cdf-hide')));
+      live = new Map(); total = 0; let s = '';
+      groups.forEach((g, i) => { const v = g.cards.filter(c => !off(c)); live.set(g, v); total += v.length; if (v.length) s += i + ':' + v.length + ':' + g.cards.indexOf(v[0]) + ','; });
+      if (s !== sig) { sig = s; const a = groups.filter(g => g.head && live.get(g).length); groups.forEach(g => { g.open = g.all = false; }); if (a.length) a[0].open = true; }
+      paint();
+    }
+    return { root, read, reveal(t) {
+      const g = groups.find(x => x.head && (x.head === t || x.head.contains(t)) || x.cards.some(c => c === t || c.contains(t)));
+      if (!g) return false;
+      if (!(live.get(g) || []).length) return false;
+      g.open = true; if (g.head !== t && !(g.head && g.head.contains(t))) g.all = true; paint(); return true;
+    } };
+  });
+  const lists = plain.map(grid => {
+    const kids = [...grid.children], more = mk('button', 'cdf-more'); more.type = 'button'; grid.after(more);
+    let all = false, sig = -1;
+    const read = () => { kids.forEach(c => c.classList.remove('cdf-hide')); const v = kids.filter(c => !off(c)); if (v.length !== sig) { sig = v.length; all = false; } const cap = all || v.length <= CAP + 1 ? Infinity : CAP; v.forEach((c, i) => c.classList.toggle('cdf-hide', i >= cap)); more.hidden = cap === Infinity; more.textContent = `再看 ${v.length - CAP} 項`; };
+    more.onclick = () => { all = true; read(); };
+    return { root: grid, read, reveal(t) { if (!grid.contains(t)) return false; all = true; read(); return true; } };
+  });
+  const every = [...boxes, ...lists], refresh = () => every.forEach(b => b.read());
+  const go = id => { let t; try { t = document.getElementById(decodeURIComponent(id)); } catch (e) { return; } if (t && every.some(b => b.reveal(t))) t.scrollIntoView({ block: 'start' }); };
+  refresh();
+  ['click', 'input', 'change'].forEach(k => document.addEventListener(k, e => {
+    if (e.target.closest && e.target.closest('.cdf-more,.cdf>button,.cdx-btn,.cd-more-btn')) return;
+    const a = k === 'click' && e.target.closest && e.target.closest('a[href^="#"]');
+    setTimeout(() => { refresh(); if (a && a.getAttribute('href').length > 1) go(a.getAttribute('href').slice(1)); }, 0);
+    if (k === 'input') setTimeout(refresh, 260);
+  }));
+  addEventListener('hashchange', () => { refresh(); go(location.hash.slice(1)); });
+  if (location.hash.length > 1) setTimeout(() => go(location.hash.slice(1)), 120);
+})();

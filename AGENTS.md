@@ -160,6 +160,9 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 
 卡片只用於並列的具體項目（院校、網站、規則、題型等），而且同一頁卡片必須整齊等高：正文統一截成 4 行（`-webkit-line-clamp:4`＋固定高度），完整內容放「詳情」。服務說明（適用情況、流程、所需資料、交付、報價、協議）字數不一，不做卡片，改用整齊版塊：並列原因用等寬小格、流程用編號步驟格、清單用左右兩欄、報價用等寬價格欄；協議摘要、服務邊界、官方資料收進頁底 `<details>`，原錨點保留。分組時盡量讓每組卡數是 3 的倍數（桌面三欄不留單張孤卡）；零星一張的項目改成組下一行提示。範例：`/zh/services/credential-evaluation-document-coordination/`。
 
+## 卡片太多一律收納（2026-12-26 使用者確認）
+開頁不可一次攤開超過 40 張卡。新建或重做大型目錄用 `content/fold-directory.cjs`（範本：視覺傳達、藝術碩士）：六張精選、按國家或分類收成一行、先篩選再看、結果 ≤12 項才自動展開。其他 `.cd` 卡片頁由 `assets/cd-detail.js` 末段自動收納（超過 40 張時按 `.cd-sec` 分區或頁籤收合），頁面必須載入該腳本；不要另寫收合程式。
+
 ## 卡片目錄分區小標題（2026-12-04 使用者確認）
 
 卡片多的目錄頁必須有分類邏輯：頁籤按大類（如大洲），卡片區內再按次區域或子類加分區小標題＋分隔線（如北美／西歐／中歐／大洋洲／東亞），每區標題 14px 粗體、後接 12px 灰色說明、右側項數，標題下一條 36px 長 1px 金色細短線（不用通欄粗線，要細緻），篩選後無卡片的分區自動隱藏；hero 右側色塊與分區一一對應。用法：`directory.groups`（`id`、`label` ≤4 字、`desc` 描述）＋每張卡 `group`；`content/card-directory.cjs` 自動輸出 `.cd-sec`。範例：`content/immigration-info.json`（`node scripts/render-immigration-info.cjs`）。
