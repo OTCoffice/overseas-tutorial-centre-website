@@ -28,7 +28,7 @@ function region(m) {
     const lens = L.filter(x => x[1][2]).map(([k, x]) => `${k} ${x[2]}`);
     const ie = L.filter(x => x[1][3]).map(([k, x]) => `${k}雅思 ${x[3]}`);
     const prog = L.length ? L.map(([k, x]) => `${k} ${x[0]}`).join('；') : '電機、電子工程，學位名稱看當年專業目錄';
-    const rows = [...(ee ? [['學科榜', `電機第 ${ee}`]] : []), ['學費', fee], ['學制', lens.length ? lens.join('；') : m.len], ['授課', (own && own.lang) || m.lang], ['入學', m.req], ...(ie.length ? [['英文', ie.join('；')]] : [])];
+    const rows = [...(ee ? [['學科榜', `電機第 ${ee}`]] : []), ['學費', fee], ['學制', lens.length ? lens.join('；') : m.len], ['授課', (own && own.lang) || m.lang], ['入學', (own && own.req) || m.req], ...(ie.length ? [['英文', ie.join('；')]] : [])];
     const free = m.pay === 'free' && !ASK.test(en), third = L.length > 0;
     const src = [['QS 電機與電子工程學科排名 2026（英文）', QSU], ...(own ? own.src : m.src.filter(x => x[1] !== QSU))];
     cards.push({ small: true, tab: g, group: g, id: `${m.slug}-${i}`, title: zh, en, loc, badge: qs ? 'QS 第 ' + qs : '', prog, rows, chips: [], desc: '',
