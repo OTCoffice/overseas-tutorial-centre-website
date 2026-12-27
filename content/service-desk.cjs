@@ -242,6 +242,7 @@ const groups=[
   ["careers","求職與實習","按國家查找工作、實習機會、求職輔導與職業資格。",careerRows],
   ["living","海外生活","住宿、家校聯絡、旅行及房產管理。",[
     ["family-support","住宿監護",[
+      ["埃及地陪","/zh/services/egypt-guide/","埃及行程、門票、落地簽與安全提醒；中文導遊介紹。"],
       ["海外問診","/zh/services/overseas-medical-help/","在國外生病找誰看：英國就醫步驟、九國電話、中英病情用語；預約、翻譯、理賠和緩考協助。"],
       ["寄宿家庭","/zh/services/homestay/","歐洲、澳紐、北美與亞洲；地區服務、合作進度及住宿詢問。"],
       ["英愛寄宿","/zh/services/uk-ireland-homestay/","2027城市與餐食參考價、未成年住宿及供應商詢價。"],
