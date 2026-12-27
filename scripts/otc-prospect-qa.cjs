@@ -17,8 +17,8 @@ const items = [
     const rebuilt = require('../content/'+file+'.cjs')();
     assert(html.includes(renderStudyNote(note)), slug + ' output differs from source note');
     assert(rebuilt.includes(renderStudyNote(note)), slug + ' renderer would lose note');
-    const page = await browser.newPage();
     for (const width of [320,375,390,1280]) {
+      const page = await browser.newPage();
       await page.setViewportSize({width,height:900});
       const address = 'http://127.0.0.1:8765/zh/services/'+slug+'/#'+note.id;
       const res = await page.goto(address,{waitUntil:'domcontentloaded'});
@@ -34,6 +34,7 @@ const items = [
           parentLink:document.querySelector('.page-parent-link')?.getAttribute('href'),
           utilityBars:document.querySelectorAll('.page-utility-bar').length};});
       report.push({slug,width,...v});
+      console.log(JSON.stringify({slug,width,...v}));
       assert(v.noteWidth <= width && v.x >= -1 && v.noteOverflow <= 1 && v.uniqueId === 1, slug+' '+width+' '+JSON.stringify(v));
       assert.equal(v.linkCount,note.sources.length);
       assert.equal(v.hash,'#'+note.id);
@@ -43,8 +44,8 @@ const items = [
       if(width===375||width===1280) {
         await el.scrollIntoViewIfNeeded(); await page.screenshot({path:'/tmp/otc-qa/screenshots/'+slug+'-'+width+'.png'});
       }
+      await page.close();
     }
-    await page.close();
   }
   await browser.close();
   fs.writeFileSync('/tmp/otc-qa/screenshots/report.json',JSON.stringify(report,null,2));
