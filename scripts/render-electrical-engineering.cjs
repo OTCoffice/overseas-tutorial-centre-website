@@ -39,7 +39,7 @@ function write(p) {
   html = heroFacts(html, p.dir.tabs.map(t => ({ count: p.hubCount?.[t.id] || `${counts[t.id]} 項`, value: t.label, note: '', href: '#' + p.dir.groups.find(g => p.dir.cards.some(c => c.group === g.id && c.tab === t.id)).anchor })), counts);
   if (p.script) html = html.replace('</body>', () => p.script + '</body>');
   const out = path.join(root, p.path, 'index.html');
-  fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, html);
+  fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, p.path.endsWith('/electrical-engineering/uk/') ? html.replace('其他評估報價。</div>', '其他評估報價。專科生想讀一年制，看<a href="/zh/services/uk-engineering-top-up/">工程升本</a>。</div>') : html);
   written.push({ type: 'Page', title: p.title, url: p.path, desc: p.desc, name: p.h1 });
 }
 // 各國分頁

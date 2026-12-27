@@ -47,6 +47,7 @@ const groups=[
       ["韓國本科","/zh/services/korea-undergraduate-application/","TOPIK、免語言學部與預錄取，選校與申請材料。"],
       ["英國申請","/zh/services/uk-university-application/","英國本科、碩士申請：除 G5 外免代辦費，26 所大學學費、均分與雅思一覽。"],
       ["英國插班","/zh/services/uk-top-up/","讀英國本科大二或最後一年：3+1／2+2、專科、HND 升英國學士，按商科、會計、計算機比較。"],
+      ["工程升本","/zh/services/uk-engineering-top-up/","工科專科生一年讀完英國本科：電機、機械、土木、機電，逐校比學費和入學要求。"],
       ["澳洲升本","/zh/services/australia-top-up/","內地本科轉澳洲、大專插讀學士：學分減免、前 100 院校學費與兩年預算。"],
       ["愛蘭升本","/zh/services/ireland-top-up/","愛爾蘭專升本：七級加讀一年拿八級榮譽學士，公立理大學費每年 €12,500 起，畢業可留 12 個月找工；免代辦費。"],
       ["泰國語校","/zh/services/thailand-language-school/","曼谷英語語校與學生簽證：語校 90 天一續、最長一年；讀大學學位可一年一延。"],

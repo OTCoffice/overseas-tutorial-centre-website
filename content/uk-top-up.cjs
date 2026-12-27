@@ -10,7 +10,7 @@ module.exports=function(){
  const tabs=a.dir.tabs.map(x=>({id:x,label:x}));
  const cards=a.cards.map(c=>({tab:c[0],title:c[1],region:c[2],desc:c[3],...(c[4]||{})}));
  const dir=st.apHead(renderCardDirectory({title:a.dir.title,subtitle:a.dir.subtitle,searchPlaceholder:a.dir.search,groupTitle:'按類瀏覽',groups:a.groups,tabs,tipLabel:'先說清楚',tip:a.dir.tip,cards}).replace('<main class="cd" id="directory">','<section class="cd" id="directory">').replace('</main>','</section>'));
- const body=`<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`+dir+a.bodyHtml.replaceAll('AF_CONTACT',wa)+`<section><h2>官方資料</h2><p>資料核查：2026 年 12 月 6 日。院校與課程按現行官方頁整理，第三方資料已在卡上註明；申請時以目標入學年度官網為準。</p><ul>${refs}</ul><p><a href="/zh/subject-planning/accounting-finance/">會計金融</a> · <a href="/zh/services/diploma-to-degree-abroad/">專科出國</a> · <a href="/zh/services/btec-hnd-progression/">BTEC HND 銜接</a> · <a href="/zh/services/australia-top-up/">澳洲升本</a></p></section>`;
+ const body=`<section class="cv-intro"><h2>先看定位</h2><p>${a.intro}</p></section>`+dir+a.bodyHtml.replaceAll('AF_CONTACT',wa)+`<section><h2>官方資料</h2><p>資料核查：2026 年 12 月 6 日。院校與課程按現行官方頁整理，第三方資料已在卡上註明；申請時以目標入學年度官網為準。</p><ul>${refs}</ul><p><a href="/zh/services/uk-engineering-top-up/">工程升本</a> · <a href="/zh/subject-planning/accounting-finance/">會計金融</a> · <a href="/zh/services/diploma-to-degree-abroad/">專科出國</a> · <a href="/zh/services/btec-hnd-progression/">BTEC HND 銜接</a> · <a href="/zh/services/australia-top-up/">澳洲升本</a></p></section>`;
  let content=frame(a.name,body)
   .replace('OTC · 海外督導','海外督導雙語世界')
   .replace('<h2>教育服務與雙語學習</h2>','<h2>Top-up・大二或最後一年入學・一到兩年拿英國學士</h2>')

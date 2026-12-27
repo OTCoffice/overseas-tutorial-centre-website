@@ -1,0 +1,871 @@
+{
+ "route": "/zh/services/uk-engineering-top-up/",
+ "path": "/zh/services/uk-engineering-top-up/",
+ "file": "zh/services/uk-engineering-top-up/index.html",
+ "slug": "uk-engineering-top-up",
+ "name": "工程升本",
+ "parent": "/zh/services/uk-top-up/",
+ "parentName": "英國插班",
+ "eyebrow": "英國 · 專升本",
+ "h2": "工科專科生，一年讀完英國本科",
+ "heroSub": "18 所大學 30 個一年制課程，學費取自學校官網，最低 £16,200。專升本免收代辦費。",
+ "waText": "你好，想評估工程升本。\n專科學校和專業：\n平均分、有沒有掛科：\n雅思成績：\n總預算（人民幣）：\n想哪個月入學：",
+ "titleZh": "英國工程專升本｜電機、機械、土木 Top-up 一年制學費與要求｜海外督導 OTC",
+ "summaryZh": "英國工程專升本（Top-up）一年制：18 所大學 30 個課程，電機電子、機械、土木、機電和工程管理，逐校列出國際生學費、入學月份、成績和雅思要求；另有預算、學歷認證和畢業簽證。免收代辦費。",
+ "shareImageZh": "/assets/social/uk-engineering-top-up-share-20261227.png",
+ "socialImageVersion": "v=20261227-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "工程升本",
+ "checked": "2026-12-27",
+ "directory": {
+  "title": "一年制課程",
+  "subtitle": "18 所大學 30 個課程，每科按學費從低到高排。",
+  "searchPlaceholder": "機械、倫敦、1 月",
+  "tipLabel": "先說結論",
+  "tip": "專業要對口，雅思多數要 6。學費加生活費二十多萬人民幣起，只有十五萬的先看馬來西亞和韓國。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "fit",
+    "label": "先看適合"
+   },
+   {
+    "id": "ee",
+    "label": "電機電子"
+   },
+   {
+    "id": "me",
+    "label": "機械工程"
+   },
+   {
+    "id": "ce",
+    "label": "土木工程"
+   },
+   {
+    "id": "ge",
+    "label": "綜合工程"
+   },
+   {
+    "id": "fee",
+    "label": "費用總表"
+   },
+   {
+    "id": "app",
+    "label": "申請流程"
+   },
+   {
+    "id": "aft",
+    "label": "讀完之後"
+   }
+  ],
+  "groups": [
+   {
+    "id": "fit",
+    "label": "先看適合",
+    "desc": "專業、預算、其他路線",
+    "heroNote": "先看預算",
+    "anchor": "sec-fit"
+   },
+   {
+    "id": "ee",
+    "label": "電機電子",
+    "desc": "電機、電子、電子計算機",
+    "heroNote": "£16,200 起",
+    "anchor": "sec-ee"
+   },
+   {
+    "id": "me",
+    "label": "機械工程",
+    "desc": "機械、製造、維修",
+    "heroNote": "£17,000 起",
+    "anchor": "sec-me"
+   },
+   {
+    "id": "ce",
+    "label": "土木工程",
+    "desc": "土木、施工管理",
+    "heroNote": "£16,200 起",
+    "anchor": "sec-ce"
+   },
+   {
+    "id": "ge",
+    "label": "綜合工程",
+    "desc": "機電、工程管理、飛機維修",
+    "heroNote": "£16,200 起",
+    "anchor": "sec-ge"
+   },
+   {
+    "id": "fee",
+    "label": "費用總表",
+    "desc": "按學費從低到高",
+    "heroNote": "一眼比價",
+    "anchor": "sec-fee"
+   },
+   {
+    "id": "app",
+    "label": "申請流程",
+    "desc": "材料、面試、雅思不夠",
+    "heroNote": "免費代辦",
+    "anchor": "sec-app"
+   },
+   {
+    "id": "aft",
+    "label": "讀完之後",
+    "desc": "認證、碩士、留英",
+    "heroNote": "認證要看清",
+    "anchor": "sec-aft"
+   }
+  ],
+  "cards": [
+   {
+    "group": "fit",
+    "tab": "fit",
+    "id": "i-fit-0",
+    "region": "先看這裡",
+    "title": "適合誰讀",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">專科 高職 <i>Diploma holders</i></span><span class=\"ap-v ok\">工科對口</span></p><p class=\"ap-en\">One-year engineering top-up</p><div class=\"ap-tags\"><span>一年制</span><span>對口專業</span><span>雅思 6</span></div><div class=\"ap-g\"><b>看三點</b><dl><dt>專業</dt><dd>專科和報的課要對口，學校逐門比對</dd><dt>學歷</dt><dd>三年制專科、高級文憑，或本科讀完兩年</dd><dt>語言</dt><dd class=\"ap-score\">多數雅思 6，單項 5.5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>電機報電機，機械報機械。跨專業很難收。</p>",
+    "more": "<p>各校都要求相關專業的專科或同等學歷，並要成績單比對課程。中國專科是否等同，由學校逐個評估。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%E3%80%81%E6%9C%89%E6%B2%92%E6%9C%89%E6%8E%9B%E7%A7%91%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E7%B8%BD%E9%A0%90%E7%AE%97%EF%BC%88%E4%BA%BA%E6%B0%91%E5%B9%A3%EF%BC%89%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "fit",
+    "tab": "fit",
+    "id": "i-fit-1",
+    "region": "先看這裡",
+    "title": "預算多少",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學費 生活費 <i>Budget</i></span><span class=\"ap-v no\">十五萬不夠</span></p><p class=\"ap-en\">Tuition plus living costs</p><div class=\"ap-tags\"><span>學費</span><span>生活費</span><span>簽證存款</span></div><div class=\"ap-g\"><b>最少準備</b><dl><dt>外地</dt><dd class=\"ap-fee\">£27,027（學費 £16,200＋九個月生活費）</dd><dt>倫敦</dt><dd class=\"ap-fee\">£31,530（學費 £17,400＋九個月生活費）</dd><dt>生活費</dt><dd>外地每月 £1,203，倫敦 £1,570</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>折合人民幣二十多萬起，簽證費、機票、醫療附加費另計。</p>",
+    "more": "<p>生活費按英國政府學生簽證的存款標準計算：倫敦每月 £1,570，倫敦以外 £1,203，最多算九個月。實際花費因人而異。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/student-visa/money"
+    }
+   },
+   {
+    "group": "fit",
+    "tab": "fit",
+    "id": "i-fit-2",
+    "region": "先看這裡",
+    "title": "錢不夠呢",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">平價路線 <i>Lower-cost options</i></span><span class=\"ap-v tbd\">看預算</span></p><p class=\"ap-en\">Malaysia and Korea first</p><div class=\"ap-tags\"><span>馬來西亞</span><span>韓國</span><span>平價</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>十五萬</dt><dd class=\"ap-yes\">先看馬來西亞、韓國</dd><dt>二十多萬起</dt><dd>可以看英國一年制</dd><dt>英文弱</dt><dd>先補雅思，或看韓語授課的韓國插班</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>預算緊的不要硬上英國，中途斷錢最麻煩。</p>",
+    "more": "<p>馬來西亞和韓國的學校、費用和入學條件，見站內專頁。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "馬來西亞",
+     "href": "/zh/services/malaysia-study/"
+    },
+    "secondary": {
+     "label": "韓國插班",
+     "href": "/zh/services/korea-transfer-application/"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee1",
+    "region": "樸茨茅斯",
+    "title": "電子系統",
+    "chips": [],
+    "keywords": "樸茨茅斯大學 University of Portsmouth 電機電子 樸茨茅斯",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">樸茨茅斯大學 <i>University of Portsmouth</i></span><span class=\"ap-qs\">QS 2027 第 662</span></p><p class=\"ap-en\">Electronic Systems Engineering BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>樸茨茅斯</span><span>1 月、5 月、9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£16,200（2027 年 1 月、5 月入學）；9 月起 £17,750</dd><dt>入學</dt><dd>1 月、5 月、9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">電子類專科，或本科讀完兩年（240 學分）；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年三次入學。新課程，官網寫仍待最後核准，報名前先問學校。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 樸茨茅斯大學</p><p>Electronic Systems Engineering BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£16,200（2027 年 1 月、5 月入學）；9 月起 £17,750。入學月份：1 月、5 月、9 月。成績：電子類專科，或本科讀完兩年（240 學分）；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.port.ac.uk/study/courses/undergraduate/beng-hons-electronic-systems-engineering-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%A8%B8%E8%8C%A8%E8%8C%85%E6%96%AF%E5%A4%A7%E5%AD%B8%EF%BC%88Electronic%20Systems%20Engineering%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee2",
+    "region": "提賽德",
+    "title": "電機電子",
+    "chips": [],
+    "keywords": "提賽德大學 Teesside University 電機電子 米德爾斯堡",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">提賽德大學 <i>Teesside University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Electrical and Electronic Engineering BEng Tech (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>米德爾斯堡</span><span>1 月、9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,000（2026/27）</dd><dt>入學</dt><dd>1 月、9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專科數學學得少的，另有偏技術的電機電子技術專升本。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 提賽德大學</p><p>Electrical and Electronic Engineering BEng Tech (Top-up)，一年全日制，讀本科最後一年。學費：£17,000（2026/27）。入學月份：1 月、9 月。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p>學費取自同校機械專升本的官網價。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tees.ac.uk/undergraduate_courses/engineering_&_construction/beng_tech_(hons)_electrical_and_electronic_engineering_(top-up).cfm"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%8F%90%E8%B3%BD%E5%BE%B7%E5%A4%A7%E5%AD%B8%EF%BC%88Electrical%20and%20Electronic%20Engineering%20BEng%20Tech%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee3",
+    "region": "倫敦南岸",
+    "title": "電機電子",
+    "chips": [],
+    "keywords": "倫敦南岸大學 London South Bank University 電機電子 倫敦",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 第 901-950</span></p><p class=\"ap-en\">Electrical and Electronic Engineering BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>倫敦</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,400（2026/27）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在倫敦市中心，雅思要求比其他學校高半分。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 倫敦南岸大學</p><p>Electrical and Electronic Engineering BEng (Top-up)，一年全日制，讀本科最後一年。學費：£17,400（2026/27）。入學月份：9 月。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6.5。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lsbu.ac.uk/study/course-finder/electrical-and-electronic-engineering-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%80%AB%E6%95%A6%E5%8D%97%E5%B2%B8%E5%A4%A7%E5%AD%B8%EF%BC%88Electrical%20and%20Electronic%20Engineering%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee4",
+    "region": "桑德蘭",
+    "title": "電機電子",
+    "chips": [],
+    "keywords": "桑德蘭大學 University of Sunderland 電機電子 桑德蘭",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">桑德蘭大學 <i>University of Sunderland</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Electronic and Electrical Engineering BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>桑德蘭</span><span>1 月、9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,500（2026/27）</dd><dt>入學</dt><dd>1 月、9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">工程類專科，或相關本科 240 學分；數學、英文要及格</dd><dt>語言</dt><dd class=\"ap-score\">按國家要求，評估時核對</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官網顯示目前暫停收件，先問下一期開放時間。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 桑德蘭大學</p><p>Electronic and Electrical Engineering BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£17,500（2026/27）。入學月份：1 月、9 月。成績：工程類專科，或相關本科 240 學分；數學、英文要及格。語言：按國家要求，評估時核對。</p><p>入學月份、入學要求和收件狀態取自同校機械專升本頁。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sunderland.ac.uk/undergraduate/beng-hons-electronic-electrical-engineering-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%A1%91%E5%BE%B7%E8%98%AD%E5%A4%A7%E5%AD%B8%EF%BC%88Electronic%20and%20Electrical%20Engineering%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee5",
+    "region": "南威爾斯",
+    "title": "電機電子",
+    "chips": [],
+    "keywords": "南威爾斯大學 University of South Wales 電機電子 龐特普里斯",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南威爾斯大學 <i>University of South Wales</i></span><span class=\"ap-qs\">QS 2027 第 1201-1400</span></p><p class=\"ap-en\">Electrical and Electronic Engineering BSc (Top Up)</p><div class=\"ap-tags\"><span>一年制</span><span>龐特普里斯</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,600</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要求簡單，專科對口就可以報。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 南威爾斯大學</p><p>Electrical and Electronic Engineering BSc (Top Up)，一年全日制，讀本科最後一年。學費：£17,600。入學月份：9 月。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.southwales.ac.uk/courses/bsc-hons-electrical-and-electronic-engineering-top-up/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%8D%97%E5%A8%81%E7%88%BE%E6%96%AF%E5%A4%A7%E5%AD%B8%EF%BC%88Electrical%20and%20Electronic%20Engineering%20BSc%20%28Top%20Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee6",
+    "region": "英國",
+    "title": "電子工程",
+    "chips": [],
+    "keywords": "哈德斯菲爾德大學 University of Huddersfield 電機電子 哈德斯菲爾德",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哈德斯菲爾德大學 <i>University of Huddersfield</i></span><span class=\"ap-qs\">QS 2027 第 521</span></p><p class=\"ap-en\">Electronic Engineering BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>哈德斯菲爾德</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,600（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">專科成績良好，或相關本科讀完兩年</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）；托福 87</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>排名在這批學校裡靠前，學費不高。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 哈德斯菲爾德大學</p><p>Electronic Engineering BEng (Top-up)，一年全日制，讀本科最後一年。學費：£17,600（2027/28）。入學月份：9 月。成績：專科成績良好，或相關本科讀完兩年。語言：雅思 6（單項 5.5）；托福 87。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.hud.ac.uk/full-time/undergraduate/electronic-engineering-top-up-beng-hons"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%93%88%E5%BE%B7%E6%96%AF%E8%8F%B2%E7%88%BE%E5%BE%B7%E5%A4%A7%E5%AD%B8%EF%BC%88Electronic%20Engineering%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee7",
+    "region": "英國",
+    "title": "電機工程",
+    "chips": [],
+    "keywords": "謝菲爾德哈勒姆大學 Sheffield Hallam University 電機電子 謝菲爾德",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS 2027 第 1001-1200</span></p><p class=\"ap-en\">Electrical Engineering BEng (1 year top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>謝菲爾德</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£18,900（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>電機、機械、土木三科都有一年制，想比較專業的可以一起看。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 謝菲爾德哈勒姆大學</p><p>Electrical Engineering BEng (1 year top-up)，一年全日制，讀本科最後一年。學費：£18,900（2027/28）。入學月份：9 月。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p>雅思要求取自同校機械專升本頁。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.shu.ac.uk/courses/engineering/beng-honours-electrical-engineering-1-year-topup/full-time/2027"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%AC%9D%E8%8F%B2%E7%88%BE%E5%BE%B7%E5%93%88%E5%8B%92%E5%A7%86%E5%A4%A7%E5%AD%B8%EF%BC%88Electrical%20Engineering%20BEng%20%281%20year%20top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee8",
+    "region": "英國",
+    "title": "電子工程",
+    "chips": [],
+    "keywords": "牛津布魯克斯大學 Oxford Brookes University 電機電子 牛津",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">牛津布魯克斯大學 <i>Oxford Brookes University</i></span><span class=\"ap-qs\">QS 2027 第 411</span></p><p class=\"ap-en\">Electronic Engineering BEng (Final Year Direct Entry)</p><div class=\"ap-tags\"><span>一年制</span><span>牛津</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£19,300（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或同等學歷，讀過的課要對得上；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這批學校裡綜合排名最高。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 牛津布魯克斯大學</p><p>Electronic Engineering BEng (Final Year Direct Entry)，一年全日制，讀本科最後一年。學費：£19,300（2027/28）。入學月份：9 月。成績：相關專科或同等學歷，讀過的課要對得上；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.brookes.ac.uk/courses/undergraduate/electronic-engineering-beng-final-year-direct-entry"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E7%89%9B%E6%B4%A5%E5%B8%83%E9%AD%AF%E5%85%8B%E6%96%AF%E5%A4%A7%E5%AD%B8%EF%BC%88Electronic%20Engineering%20BEng%20%28Final%20Year%20Direct%20Entry%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee9",
+    "region": "諾森比亞",
+    "title": "電機工程",
+    "chips": [],
+    "keywords": "諾森比亞大學 Northumbria University 電機電子 紐卡斯爾",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">諾森比亞大學 <i>Northumbria University</i></span><span class=\"ap-qs\">QS 2027 第 528</span></p><p class=\"ap-en\">Electrical Engineering BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>紐卡斯爾</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£21,500（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">電機電子、機電或一般工程專科；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機電專科也收，在紐卡斯爾市中心。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 諾森比亞大學</p><p>Electrical Engineering BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£21,500（2027/28）。入學月份：9 月。成績：電機電子、機電或一般工程專科；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.northumbria.ac.uk/study-at-northumbria/courses/beng-hons-electrical-engineering-top-up-award-uufeei1/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%AB%BE%E6%A3%AE%E6%AF%94%E4%BA%9E%E5%A4%A7%E5%AD%B8%EF%BC%88Electrical%20Engineering%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee10",
+    "region": "肯特",
+    "title": "電子計算機",
+    "chips": [],
+    "keywords": "肯特大學 University of Kent 電機電子 坎特伯雷",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">肯特大學 <i>University of Kent</i></span><span class=\"ap-qs\">QS 2027 第 415</span></p><p class=\"ap-en\">Electronic and Computer Systems BEng (top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>坎特伯雷</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£23,950（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">電子、電氣專科，或國內本科讀完三年</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）；托福 80</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官網中文頁寫明收國內專科生。學費是這批裡最高的。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 肯特大學</p><p>Electronic and Computer Systems BEng (top-up)，一年全日制，讀本科最後一年。學費：£23,950（2027/28）。入學月份：9 月。成績：電子、電氣專科，或國內本科讀完三年。語言：雅思 6（單項 5.5）；托福 80。</p><p>收國內專科和語言分數取自肯特大學官網中文頁，該頁超過一年沒更新，報名前再核對。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kent.ac.uk/courses/undergraduate/2027/225/electronic-and-computer-systems"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%82%AF%E7%89%B9%E5%A4%A7%E5%AD%B8%EF%BC%88Electronic%20and%20Computer%20Systems%20BEng%20%28top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee11",
+    "region": "西倫敦",
+    "title": "電機電子",
+    "chips": [],
+    "keywords": "西倫敦大學 University of West London 電機電子 倫敦",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">西倫敦大學 <i>University of West London</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Electrical and Electronic Engineering BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>倫敦</span><span>評估時核對</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">官網未顯示，評估時核對</dd><dt>入學</dt><dd>評估時核對</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">電機類專科，或本科讀完兩年且成績良好</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要面試，還要考工程數學和電學，先備考再報。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 西倫敦大學</p><p>Electrical and Electronic Engineering BEng (Top-up)，一年全日制，讀本科最後一年。學費：官網未顯示，評估時核對。入學月份：評估時核對。成績：電機類專科，或本科讀完兩年且成績良好。語言：雅思 6（單項 5.5）。</p><p>官網註明這個一年制沒有工程技術學會認證。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uwl.ac.uk/course/undergraduate/electrical-and-electronic-engineering"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%A5%BF%E5%80%AB%E6%95%A6%E5%A4%A7%E5%AD%B8%EF%BC%88Electrical%20and%20Electronic%20Engineering%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ee",
+    "tab": "ee",
+    "id": "e-ee12",
+    "region": "雷克瑟姆",
+    "title": "電機工程",
+    "chips": [],
+    "keywords": "雷克瑟姆大學 Wrexham University 電機電子 雷克瑟姆",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">雷克瑟姆大學 <i>Wrexham University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Electrical Engineering BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>雷克瑟姆</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">官網未顯示，評估時核對</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學校文件寫明可辦學生簽證。同校也有機械、賽車工程一年制。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 雷克瑟姆大學</p><p>Electrical Engineering BEng (Top-Up)，一年全日制，讀本科最後一年。學費：官網未顯示，評估時核對。入學月份：9 月。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p>雅思要求取自同校電機課程。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://wrexham.ac.uk/courses/undergraduate-courses/electrical-engineering-top-up-/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E9%9B%B7%E5%85%8B%E7%91%9F%E5%A7%86%E5%A4%A7%E5%AD%B8%EF%BC%88Electrical%20Engineering%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me13",
+    "region": "提賽德",
+    "title": "機械工程",
+    "chips": [],
+    "keywords": "提賽德大學 Teesside University 機械工程 米德爾斯堡",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">提賽德大學 <i>Teesside University</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Mechanical Engineering BEng Tech (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>米德爾斯堡</span><span>1 月、9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,000（2026/27）</dd><dt>入學</dt><dd>1 月、9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機械類裡學費最低。數學弱的可看同校機械技術專升本。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 提賽德大學</p><p>Mechanical Engineering BEng Tech (Top-up)，一年全日制，讀本科最後一年。學費：£17,000（2026/27）。入學月份：1 月、9 月。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tees.ac.uk/undergraduate_courses/engineering_&_construction/beng_tech_(hons)_mechanical_engineering_(top-up).cfm"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%8F%90%E8%B3%BD%E5%BE%B7%E5%A4%A7%E5%AD%B8%EF%BC%88Mechanical%20Engineering%20BEng%20Tech%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me14",
+    "region": "倫敦南岸",
+    "title": "機械設計",
+    "chips": [],
+    "keywords": "倫敦南岸大學 London South Bank University 機械工程 倫敦",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 第 901-950</span></p><p class=\"ap-en\">Mechanical Engineering and Design BEng (Top up)</p><div class=\"ap-tags\"><span>一年制</span><span>倫敦</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,400（2026/27）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">專科第二年至少一半學分成績良好</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6；托福 80</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想留在倫敦讀機械的首選。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 倫敦南岸大學</p><p>Mechanical Engineering and Design BEng (Top up)，一年全日制，讀本科最後一年。學費：£17,400（2026/27）。入學月份：9 月。成績：專科第二年至少一半學分成績良好。語言：雅思 6；托福 80。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lsbu.ac.uk/study/course-finder/mechanical-engineering-design-beng-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%80%AB%E6%95%A6%E5%8D%97%E5%B2%B8%E5%A4%A7%E5%AD%B8%EF%BC%88Mechanical%20Engineering%20and%20Design%20BEng%20%28Top%20up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me15",
+    "region": "桑德蘭",
+    "title": "機械工程",
+    "chips": [],
+    "keywords": "桑德蘭大學 University of Sunderland 機械工程 桑德蘭",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">桑德蘭大學 <i>University of Sunderland</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Mechanical Engineering BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>桑德蘭</span><span>1 月、9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,500（2026/27）</dd><dt>入學</dt><dd>1 月、9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">工程類專科，或相關本科 240 學分；數學、英文要及格</dd><dt>語言</dt><dd class=\"ap-score\">按國家要求，評估時核對</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官網顯示目前暫停收件，先問下一期開放時間。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 桑德蘭大學</p><p>Mechanical Engineering BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£17,500（2026/27）。入學月份：1 月、9 月。成績：工程類專科，或相關本科 240 學分；數學、英文要及格。語言：按國家要求，評估時核對。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sunderland.ac.uk/undergraduate/beng-hons-mechanical-engineering-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%A1%91%E5%BE%B7%E8%98%AD%E5%A4%A7%E5%AD%B8%EF%BC%88Mechanical%20Engineering%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me16",
+    "region": "德比",
+    "title": "機械製造",
+    "chips": [],
+    "keywords": "德比大學 University of Derby 機械工程 德比",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德比大學 <i>University of Derby</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Mechanical and Manufacturing Engineering BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>德比</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,500（2026/27）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線，要交課程成績單比對</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有機械工程師學會認證。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 德比大學</p><p>Mechanical and Manufacturing Engineering BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£17,500（2026/27）。入學月份：9 月。成績：相關專科或高級文憑；官網未列均分線，要交課程成績單比對。語言：雅思 6（單項 5.5）。</p><p>學費和入學月份取自同校工程管理專升本，雅思取自同校機械課程。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.derby.ac.uk/undergraduate/engineering-courses/mechanical-manufacturing-engineering-beng-hons-top-up/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%BE%B7%E6%AF%94%E5%A4%A7%E5%AD%B8%EF%BC%88Mechanical%20and%20Manufacturing%20Engineering%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me17",
+    "region": "英國",
+    "title": "機械工程",
+    "chips": [],
+    "keywords": "哈德斯菲爾德大學 University of Huddersfield 機械工程 哈德斯菲爾德",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">哈德斯菲爾德大學 <i>University of Huddersfield</i></span><span class=\"ap-qs\">QS 2027 第 521</span></p><p class=\"ap-en\">Mechanical Engineering BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>哈德斯菲爾德</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,600（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">機械專科成績良好，或工程類專科</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）；托福 87</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>看重成績，專科平均分高的優先考慮。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 哈德斯菲爾德大學</p><p>Mechanical Engineering BEng (Top-up)，一年全日制，讀本科最後一年。學費：£17,600（2027/28）。入學月份：9 月。成績：機械專科成績良好，或工程類專科。語言：雅思 6（單項 5.5）；托福 87。</p><p>語言分數取自學校國際生統一要求。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://courses.hud.ac.uk/2027-28/undergraduate/mechanical-engineering-top-up-beng-hons/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%93%88%E5%BE%B7%E6%96%AF%E8%8F%B2%E7%88%BE%E5%BE%B7%E5%A4%A7%E5%AD%B8%EF%BC%88Mechanical%20Engineering%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me18",
+    "region": "蘭開夏",
+    "title": "機械維修",
+    "chips": [],
+    "keywords": "蘭開夏大學 University of Lancashire 機械工程 普雷斯頓",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蘭開夏大學 <i>University of Lancashire</i></span><span class=\"ap-qs\">QS 2027 第 1001-1200</span></p><p class=\"ap-en\">Mechanical Maintenance Engineering BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>普雷斯頓</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£18,750（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">機械類專科或同等學歷，逐個評估；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>適合機電維修、設備維護類專科。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 蘭開夏大學</p><p>Mechanical Maintenance Engineering BEng (Top-up)，一年全日制，讀本科最後一年。學費：£18,750（2027/28）。入學月份：9 月。成績：機械類專科或同等學歷，逐個評估；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p>學費取自同校工程本科的官網價。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lancashire.ac.uk/undergraduate/courses/mechanical-maintenance-engineering-beng-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%98%AD%E9%96%8B%E5%A4%8F%E5%A4%A7%E5%AD%B8%EF%BC%88Mechanical%20Maintenance%20Engineering%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me19",
+    "region": "英國",
+    "title": "機械工程",
+    "chips": [],
+    "keywords": "謝菲爾德哈勒姆大學 Sheffield Hallam University 機械工程 謝菲爾德",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS 2027 第 1001-1200</span></p><p class=\"ap-en\">Mechanical Engineering BEng (1 year top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>謝菲爾德</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£18,900（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要求寫得最清楚，國際生可以報。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 謝菲爾德哈勒姆大學</p><p>Mechanical Engineering BEng (1 year top-up)，一年全日制，讀本科最後一年。學費：£18,900（2027/28）。入學月份：9 月。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.shu.ac.uk/courses/engineering/beng-honours-mechanical-engineering-1-year-topup/full-time"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%AC%9D%E8%8F%B2%E7%88%BE%E5%BE%B7%E5%93%88%E5%8B%92%E5%A7%86%E5%A4%A7%E5%AD%B8%EF%BC%88Mechanical%20Engineering%20BEng%20%281%20year%20top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "me",
+    "tab": "me",
+    "id": "e-me20",
+    "region": "考文垂",
+    "title": "應用機械",
+    "chips": [],
+    "keywords": "考文垂大學 Coventry University 機械工程 考文垂",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考文垂大學 <i>Coventry University</i></span><span class=\"ap-qs\">QS 2027 第 581</span></p><p class=\"ap-en\">Applied Mechanical Engineering BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>考文垂</span><span>9 月、1 月、5 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£21,300（2027/28）</dd><dt>入學</dt><dd>9 月、1 月、5 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">工程類專科，要有較多機械或理科內容；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一年三次入學，錯過 9 月還有 1 月、5 月。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 考文垂大學</p><p>Applied Mechanical Engineering BEng (Top-up)，一年全日制，讀本科最後一年。學費：£21,300（2027/28）。入學月份：9 月、1 月、5 月。成績：工程類專科，要有較多機械或理科內容；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.coventry.ac.uk/course-structure/ug/top-up/applied-mechanical-engineering-bsc-hons-top-up/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%80%83%E6%96%87%E5%9E%82%E5%A4%A7%E5%AD%B8%EF%BC%88Applied%20Mechanical%20Engineering%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ce",
+    "tab": "ce",
+    "id": "e-ce21",
+    "region": "樸茨茅斯",
+    "title": "土木管理",
+    "chips": [],
+    "keywords": "樸茨茅斯大學 University of Portsmouth 土木工程 樸茨茅斯",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">樸茨茅斯大學 <i>University of Portsmouth</i></span><span class=\"ap-qs\">QS 2027 第 662</span></p><p class=\"ap-en\">Civil Engineering and Construction Management BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>樸茨茅斯</span><span>1 月、9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£16,200（2027 年 1 月入學）；9 月起 £17,750</dd><dt>入學</dt><dd>1 月、9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">必須是土木背景的專科，或本科讀完兩年</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>土木加施工管理，土木類裡學費最低。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 樸茨茅斯大學</p><p>Civil Engineering and Construction Management BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£16,200（2027 年 1 月入學）；9 月起 £17,750。入學月份：1 月、9 月。成績：必須是土木背景的專科，或本科讀完兩年。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.port.ac.uk/study/courses/undergraduate/beng-hons-civil-engineering-and-construction-management-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%A8%B8%E8%8C%A8%E8%8C%85%E6%96%AF%E5%A4%A7%E5%AD%B8%EF%BC%88Civil%20Engineering%20and%20Construction%20Management%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ce",
+    "tab": "ce",
+    "id": "e-ce22",
+    "region": "倫敦南岸",
+    "title": "土木工程",
+    "chips": [],
+    "keywords": "倫敦南岸大學 London South Bank University 土木工程 倫敦",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">倫敦南岸大學 <i>London South Bank University</i></span><span class=\"ap-qs\">QS 2027 第 901-950</span></p><p class=\"ap-en\">Civil Engineering BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>倫敦</span><span>評估時核對</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,400（2026/27）</dd><dt>入學</dt><dd>評估時核對</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">土木專科至少 60 學分成績良好，或讀完兩年土木</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）；托福 80</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在倫敦。同校另有建築設備工程一年制，專科要求相近。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 倫敦南岸大學</p><p>Civil Engineering BEng (Top-up)，一年全日制，讀本科最後一年。學費：£17,400（2026/27）。入學月份：評估時核對。成績：土木專科至少 60 學分成績良好，或讀完兩年土木。語言：雅思 6（單項 5.5）；托福 80。</p><p>學費取自同校機械、電機專升本的官網價。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lsbu.ac.uk/study/course-finder/beng-hons-civil-engineering-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%80%AB%E6%95%A6%E5%8D%97%E5%B2%B8%E5%A4%A7%E5%AD%B8%EF%BC%88Civil%20Engineering%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ce",
+    "tab": "ce",
+    "id": "e-ce23",
+    "region": "英國",
+    "title": "土木工程",
+    "chips": [],
+    "keywords": "謝菲爾德哈勒姆大學 Sheffield Hallam University 土木工程 謝菲爾德",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">謝菲爾德哈勒姆大學 <i>Sheffield Hallam University</i></span><span class=\"ap-qs\">QS 2027 第 1001-1200</span></p><p class=\"ap-en\">Civil Engineering BEng (1 year top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>謝菲爾德</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£18,900（2027/28）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或同等以上學歷；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>結構、基建方向，純土木首選。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 謝菲爾德哈勒姆大學</p><p>Civil Engineering BEng (1 year top-up)，一年全日制，讀本科最後一年。學費：£18,900（2027/28）。入學月份：9 月。成績：相關專科或同等以上學歷；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p>雅思要求取自同校機械專升本頁。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.shu.ac.uk/courses/engineering/beng-honours-civil-engineering-1-year-topup/full-time"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%AC%9D%E8%8F%B2%E7%88%BE%E5%BE%B7%E5%93%88%E5%8B%92%E5%A7%86%E5%A4%A7%E5%AD%B8%EF%BC%88Civil%20Engineering%20BEng%20%281%20year%20top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ge",
+    "tab": "ge",
+    "id": "e-ge24",
+    "region": "樸茨茅斯",
+    "title": "工程管理",
+    "chips": [],
+    "keywords": "樸茨茅斯大學 University of Portsmouth 綜合工程 樸茨茅斯",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">樸茨茅斯大學 <i>University of Portsmouth</i></span><span class=\"ap-qs\">QS 2027 第 662</span></p><p class=\"ap-en\">Engineering Management BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>樸茨茅斯</span><span>1 月、5 月、9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£16,200（2027 年 1 月、5 月入學）</dd><dt>入學</dt><dd>1 月、5 月、9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科，或本科讀完兩年；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不想再讀深入數學的，可走管理方向。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 樸茨茅斯大學</p><p>Engineering Management BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£16,200（2027 年 1 月、5 月入學）。入學月份：1 月、5 月、9 月。成績：相關專科，或本科讀完兩年；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p>2027 年 9 月起學費以官網為準，同校其他工程專升本為 £17,750。入學要求取自同校工程專升本。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://port.ac.uk/study/courses/undergraduate/beng-hons-engineering-management-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%A8%B8%E8%8C%A8%E8%8C%85%E6%96%AF%E5%A4%A7%E5%AD%B8%EF%BC%88Engineering%20Management%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ge",
+    "tab": "ge",
+    "id": "e-ge25",
+    "region": "英國",
+    "title": "工程管理",
+    "chips": [],
+    "keywords": "利茲貝克特大學 Leeds Beckett University 綜合工程 利茲",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">利茲貝克特大學 <i>Leeds Beckett University</i></span><span class=\"ap-qs\">QS 2027 第 1001-1200</span></p><p class=\"ap-en\">Engineering Management BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>利茲</span><span>評估時核對</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,345（2027/28）</dd><dt>入學</dt><dd>評估時核對</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">工程類專科，課程要合工程師協會標準</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在利茲市，生活費比倫敦低。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 利茲貝克特大學</p><p>Engineering Management BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£17,345（2027/28）。入學月份：評估時核對。成績：工程類專科，課程要合工程師協會標準。語言：雅思 6（單項 5.5）。</p><p>雅思要求取自同校電機課程。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.leedsbeckett.ac.uk/courses/engineering-management-beng/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%88%A9%E8%8C%B2%E8%B2%9D%E5%85%8B%E7%89%B9%E5%A4%A7%E5%AD%B8%EF%BC%88Engineering%20Management%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ge",
+    "tab": "ge",
+    "id": "e-ge26",
+    "region": "德比",
+    "title": "工程管理",
+    "chips": [],
+    "keywords": "德比大學 University of Derby 綜合工程 德比",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">德比大學 <i>University of Derby</i></span><span class=\"ap-qs\">QS 2027 未查到</span></p><p class=\"ap-en\">Engineering Management BEng (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>德比</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£17,500（2026/27）</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或專業資格；有多年工作經驗也可報</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>工作多年的技術人員可以考慮，可能要公司推薦信。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 德比大學</p><p>Engineering Management BEng (Top-Up)，一年全日制，讀本科最後一年。學費：£17,500（2026/27）。入學月份：9 月。成績：相關專科或專業資格；有多年工作經驗也可報。語言：雅思 6（單項 5.5）。</p><p>雅思要求取自同校工程課程。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.derby.ac.uk/undergraduate/engineering-courses/engineering-management-beng-hons-top-up/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%BE%B7%E6%AF%94%E5%A4%A7%E5%AD%B8%EF%BC%88Engineering%20Management%20BEng%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ge",
+    "tab": "ge",
+    "id": "e-ge27",
+    "region": "北安普頓",
+    "title": "綜合工程",
+    "chips": [],
+    "keywords": "北安普頓大學 University of Northampton 綜合工程 北安普頓",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">北安普頓大學 <i>University of Northampton</i></span><span class=\"ap-qs\">QS 2027 第 1201-1400</span></p><p class=\"ap-en\">Engineering BSc (Top-Up)</p><div class=\"ap-tags\"><span>一年制</span><span>北安普頓</span><span>評估時核對</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£18,500（2026/27）</dd><dt>入學</dt><dd>評估時核對</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關專科或高級文憑；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機械和電子都學，機電一體化專科好對接。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 北安普頓大學</p><p>Engineering BSc (Top-Up)，一年全日制，讀本科最後一年。學費：£18,500（2026/27）。入學月份：評估時核對。成績：相關專科或高級文憑；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.northampton.ac.uk/courses/engineering-topup-bsc-hons/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%8C%97%E5%AE%89%E6%99%AE%E9%A0%93%E5%A4%A7%E5%AD%B8%EF%BC%88Engineering%20BSc%20%28Top-Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ge",
+    "tab": "ge",
+    "id": "e-ge28",
+    "region": "蘭開夏",
+    "title": "機電智能",
+    "chips": [],
+    "keywords": "蘭開夏大學 University of Lancashire 綜合工程 普雷斯頓",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蘭開夏大學 <i>University of Lancashire</i></span><span class=\"ap-qs\">QS 2027 第 1001-1200</span></p><p class=\"ap-en\">Mechatronics and Intelligent Machines BEng (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>普雷斯頓</span><span>1 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£18,750（2027/28）</dd><dt>入學</dt><dd>1 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">機電類專科；官網未列均分線</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機電、機器人、自動化專科最對口。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 蘭開夏大學</p><p>Mechatronics and Intelligent Machines BEng (Top-up)，一年全日制，讀本科最後一年。學費：£18,750（2027/28）。入學月份：1 月。成績：機電類專科；官網未列均分線。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.lancashire.ac.uk/undergraduate/courses/mechatronics-intelligent-machines-beng-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E8%98%AD%E9%96%8B%E5%A4%8F%E5%A4%A7%E5%AD%B8%EF%BC%88Mechatronics%20and%20Intelligent%20Machines%20BEng%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ge",
+    "tab": "ge",
+    "id": "e-ge29",
+    "region": "英國",
+    "title": "工程科學",
+    "chips": [],
+    "keywords": "曼徹斯特城市大學 Manchester Metropolitan University 綜合工程 曼徹斯特",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">曼徹斯特城市大學 <i>Manchester Metropolitan University</i></span><span class=\"ap-qs\">QS 2027 第 600</span></p><p class=\"ap-en\">Engineering Science BSc (Top-up)</p><div class=\"ap-tags\"><span>一年制</span><span>曼徹斯特</span><span>9 月</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">£21,500</dd><dt>入學</dt><dd>9 月</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">專科成績良好，或本科第二年平均 50% 以上</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專為國際生開設。學校有國際生獎學金，一年制也能申請。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 曼徹斯特城市大學</p><p>Engineering Science BSc (Top-up)，一年全日制，讀本科最後一年。學費：£21,500。入學月份：9 月。成績：專科成績良好，或本科第二年平均 50% 以上。語言：雅思 6（單項 5.5）。</p><p>成績要求取自官網課程資料，2026-12-06 核對。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mmu.ac.uk/study/undergraduate/course/bsc-engineering-science-top-up"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E6%9B%BC%E5%BE%B9%E6%96%AF%E7%89%B9%E5%9F%8E%E5%B8%82%E5%A4%A7%E5%AD%B8%EF%BC%88Engineering%20Science%20BSc%20%28Top-up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "ge",
+    "tab": "ge",
+    "id": "e-ge30",
+    "region": "南威爾斯",
+    "title": "飛機維修",
+    "chips": [],
+    "keywords": "南威爾斯大學 University of South Wales 綜合工程 龐特普里斯",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南威爾斯大學 <i>University of South Wales</i></span><span class=\"ap-qs\">QS 2027 第 1201-1400</span></p><p class=\"ap-en\">Aircraft Engineering and Maintenance Systems BSc (Top Up)</p><div class=\"ap-tags\"><span>一年制</span><span>龐特普里斯</span><span>評估時核對</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">評估時核對</dd><dt>入學</dt><dd>評估時核對</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">飛機維修專科，或持有歐洲、英國維修執照</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6（單項 5.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>航空維修專科生的對口選擇，選擇很少。</p>",
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 南威爾斯大學</p><p>Aircraft Engineering and Maintenance Systems BSc (Top Up)，一年全日制，讀本科最後一年。學費：評估時核對。入學月份：評估時核對。成績：飛機維修專科，或持有歐洲、英國維修執照。語言：雅思 6（單項 5.5）。</p><p class=\"cd-source\">核對：2026-12-27。官方公開資料的中文摘要，非官方譯文；學費和要求以入學年度官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.southwales.ac.uk/courses/bsc-hons-aircraft-engineering-and-maintenance-systems-top-up/"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E7%94%B3%E8%AB%8B%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%EF%BC%9A%E5%8D%97%E5%A8%81%E7%88%BE%E6%96%AF%E5%A4%A7%E5%AD%B8%EF%BC%88Aircraft%20Engineering%20and%20Maintenance%20Systems%20BSc%20%28Top%20Up%29%EF%BC%89%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "fee",
+    "tab": "fee",
+    "id": "i-fee",
+    "region": "費用總表",
+    "title": "學費對比",
+    "chips": [],
+    "wide": true,
+    "desc": "<style>html:root body:is(body,#otc-compact-layout) .cd .fee-t{width:100%;min-width:620px;border-collapse:collapse;font-size:12px}html:root body:is(body,#otc-compact-layout) .cd .fee-t th{background:#1b263d;color:#f9f6ee;text-align:left;padding:6px 8px;font-weight:600}html:root body:is(body,#otc-compact-layout) .cd .fee-t td{padding:5px 8px;border-bottom:1px solid #e4dcc8}html:root body:is(body,#otc-compact-layout) .cd .fee-t td b{color:#74333a}</style><div style=\"overflow-x:auto\"><table class=\"fee-t\"><thead><tr><th>學費</th><th>大學</th><th>專業</th><th>入學</th><th>雅思</th></tr></thead><tbody><tr><td><b>£16,200（2027 年 1 月、5 月入學）；9 月起 £17,750</b></td><td>樸茨茅斯大學</td><td>電子系統</td><td>1 月、5 月、9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£16,200（2027 年 1 月入學）；9 月起 £17,750</b></td><td>樸茨茅斯大學</td><td>土木管理</td><td>1 月、9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£16,200（2027 年 1 月、5 月入學）</b></td><td>樸茨茅斯大學</td><td>工程管理</td><td>1 月、5 月、9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,000（2026/27）</b></td><td>提賽德大學</td><td>電機電子</td><td>1 月、9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,000（2026/27）</b></td><td>提賽德大學</td><td>機械工程</td><td>1 月、9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,345（2027/28）</b></td><td>利茲貝克特大學</td><td>工程管理</td><td>評估時核對</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,400（2026/27）</b></td><td>倫敦南岸大學</td><td>電機電子</td><td>9 月</td><td>6.5</td></tr><tr><td><b>£17,400（2026/27）</b></td><td>倫敦南岸大學</td><td>機械設計</td><td>9 月</td><td>6</td></tr><tr><td><b>£17,400（2026/27）</b></td><td>倫敦南岸大學</td><td>土木工程</td><td>評估時核對</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,500（2026/27）</b></td><td>桑德蘭大學</td><td>電機電子</td><td>1 月、9 月</td><td>評估時核對</td></tr><tr><td><b>£17,500（2026/27）</b></td><td>桑德蘭大學</td><td>機械工程</td><td>1 月、9 月</td><td>評估時核對</td></tr><tr><td><b>£17,500（2026/27）</b></td><td>德比大學</td><td>機械製造</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,500（2026/27）</b></td><td>德比大學</td><td>工程管理</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,600</b></td><td>南威爾斯大學</td><td>電機電子</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,600（2027/28）</b></td><td>哈德斯菲爾德大學</td><td>電子工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£17,600（2027/28）</b></td><td>哈德斯菲爾德大學</td><td>機械工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£18,500（2026/27）</b></td><td>北安普頓大學</td><td>綜合工程</td><td>評估時核對</td><td>6（單項 5.5）</td></tr><tr><td><b>£18,750（2027/28）</b></td><td>蘭開夏大學</td><td>機械維修</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£18,750（2027/28）</b></td><td>蘭開夏大學</td><td>機電智能</td><td>1 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£18,900（2027/28）</b></td><td>謝菲爾德哈勒姆大學</td><td>電機工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£18,900（2027/28）</b></td><td>謝菲爾德哈勒姆大學</td><td>機械工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£18,900（2027/28）</b></td><td>謝菲爾德哈勒姆大學</td><td>土木工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£19,300（2027/28）</b></td><td>牛津布魯克斯大學</td><td>電子工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£21,300（2027/28）</b></td><td>考文垂大學</td><td>應用機械</td><td>9 月、1 月、5 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£21,500（2027/28）</b></td><td>諾森比亞大學</td><td>電機工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£21,500</b></td><td>曼徹斯特城市大學</td><td>工程科學</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>£23,950（2027/28）</b></td><td>肯特大學</td><td>電子計算機</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>評估時核對</b></td><td>西倫敦大學</td><td>電機電子</td><td>評估時核對</td><td>6（單項 5.5）</td></tr><tr><td><b>評估時核對</b></td><td>雷克瑟姆大學</td><td>電機工程</td><td>9 月</td><td>6（單項 5.5）</td></tr><tr><td><b>評估時核對</b></td><td>南威爾斯大學</td><td>飛機維修</td><td>評估時核對</td><td>6（單項 5.5）</td></tr></tbody></table></div><p class=\"ap-hl\"><b>重點：</b>標 2026/27 的是本學年價錢，下學年可能會漲。專升本免收代辦費，學費、申請費、簽證費由學生自己付。</p>"
+   },
+   {
+    "group": "app",
+    "tab": "app",
+    "id": "i-flow",
+    "region": "申請流程",
+    "title": "申請流程",
+    "chips": [],
+    "wide": true,
+    "desc": "",
+    "steps": [
+     {
+      "label": "先評估",
+      "key": "專業<em>對口</em>嗎",
+      "text": "發專科成績單和課程名稱，先看哪幾所能報。",
+      "tag": "免費評估"
+     },
+     {
+      "label": "備材料",
+      "key": "成績單、課程描述",
+      "text": "畢業證、成績單、課程描述譯成英文，另備護照、推薦信、個人陳述。",
+      "tag": "課程描述最重要"
+     },
+     {
+      "label": "遞申請",
+      "key": "一次報<em>三到五所</em>",
+      "text": "有的學校要面試或考數學，我們提前講題型。",
+      "tag": "免費代辦"
+     },
+     {
+      "label": "拿錄取",
+      "key": "補雅思、交訂金",
+      "text": "雅思不夠可申請學校的語言班，達標後換正式錄取。",
+      "tag": "可先拿有條件錄取"
+     },
+     {
+      "label": "辦簽證",
+      "key": "存款、體檢、遞簽",
+      "text": "學費和九個月生活費要提前存好。",
+      "tag": "遞簽前再核對"
+     }
+    ]
+   },
+   {
+    "group": "app",
+    "tab": "app",
+    "id": "i-app-35",
+    "region": "申請資料",
+    "title": "雅思不夠",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英文過渡 <i>English support</i></span><span class=\"ap-v tbd\">差半分可補</span></p><p class=\"ap-en\">Pre-sessional English</p><div class=\"ap-tags\"><span>語言班</span><span>雅思輔導</span><span>免費申請</span></div><div class=\"ap-g\"><b>怎麼補</b><dl><dt>差 0.5 分</dt><dd class=\"ap-yes\">多數學校可先讀語言班再開課</dd><dt>差一分以上</dt><dd>先集中備考，再報下一期</dd><dt>語言班申請</dt><dd class=\"ap-yes\">我們免費代申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>語言班學費另計，名額有限，越早報越好。</p>",
+    "more": "<p>考文垂、樸茨茅斯等官網寫明，英文未達標可先完成學校的學前英語課再入讀。各校入讀分數不同。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "雅思輔導",
+     "href": "/zh/services/ielts-coaching/"
+    }
+   },
+   {
+    "group": "app",
+    "tab": "app",
+    "id": "i-app-36",
+    "region": "申請資料",
+    "title": "成績不好",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">掛科 畢業久 <i>Weak transcripts</i></span><span class=\"ap-v tbd\">逐校看</span></p><p class=\"ap-en\">Resits and older diplomas</p><div class=\"ap-tags\"><span>掛科</span><span>畢業多年</span><span>有經驗</span></div><div class=\"ap-g\"><b>先看情況</b><dl><dt>有掛科</dt><dd>補考及格後成績單能體現就先評估</dd><dt>畢業多年</dt><dd>附工作證明，說明做過什麼項目</dd><dt>有技術經驗</dt><dd class=\"ap-yes\">德比的工程管理接受多年工作經驗</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>哈德斯菲爾德、曼徹斯特城市要求成績良好，成績弱的先避開。</p>",
+    "more": "<p>多數學校逐個評估，不公布均分線。掛科和畢業年限能不能收，由學校決定。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%B7%A5%E7%A8%8B%E5%8D%87%E6%9C%AC%E3%80%82%0A%E5%B0%88%E7%A7%91%E5%AD%B8%E6%A0%A1%E5%92%8C%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%B9%B3%E5%9D%87%E5%88%86%E3%80%81%E6%9C%89%E6%B2%92%E6%9C%89%E6%8E%9B%E7%A7%91%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E7%B8%BD%E9%A0%90%E7%AE%97%EF%BC%88%E4%BA%BA%E6%B0%91%E5%B9%A3%EF%BC%89%EF%BC%9A%0A%E6%83%B3%E5%93%AA%E5%80%8B%E6%9C%88%E5%85%A5%E5%AD%B8%EF%BC%9A"
+    }
+   },
+   {
+    "group": "aft",
+    "tab": "aft",
+    "id": "i-aft-37",
+    "region": "申請資料",
+    "title": "國內認證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">留學服務中心 <i>Recognition in China</i></span><span class=\"ap-v tbd\">逐份評估</span></p><p class=\"ap-en\">Degree recognition</p><div class=\"ap-tags\"><span>360 元</span><span>逐份評估</span><span>必須出境讀</span></div><div class=\"ap-g\"><b>官方規定</b><dl><dt>在校讀滿</dt><dd>依證書、學校和學習經歷逐份評估</dd><dt>時長</dt><dd>原則上沒有統一時長要求</dd><dt>網課學位</dt><dd class=\"ap-no\">不在認證範圍，如提賽德 £6,600 的線上專升本</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要回國考公、落戶的，一定去英國讀面授，不要報網課。</p>",
+    "more": "<p>中國教育部留學服務中心說明：認證對境外學習時長沒有統一要求，按個案評估；跨境遠程學習取得的文憑不在認證範圍；認證費每份 360 元。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://zwfw.cscse.edu.cn/zwfw/lxfwzxwsfwdt2020/xlxwrz32/tzgg61/2026051815272573928/index.html"
+    },
+    "secondary": {
+     "label": "資歷認可",
+     "href": "/zh/services/qualification-recognition/"
+    }
+   },
+   {
+    "group": "aft",
+    "tab": "aft",
+    "id": "i-aft-38",
+    "region": "申請資料",
+    "title": "留英工作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業生簽證 <i>Graduate visa</i></span><span class=\"ap-v ok\">十八個月</span></p><p class=\"ap-en\">18 months from 2027</p><div class=\"ap-tags\"><span>本科可辦</span><span>不用擔保</span><span>自己找工作</span></div><div class=\"ap-g\"><b>新規定</b><dl><dt>時長</dt><dd class=\"ap-yes\">2027 年 1 月 1 日起申請，給 18 個月</dd><dt>以前</dt><dd>2026 年底前申請的是兩年</dd><dt>之後</dt><dd>要留下就得找到能擔保的雇主</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>現在報名的都按 18 個月算，入學後就要開始找實習。</p>",
+    "more": "<p>英國政府說明：2027 年 1 月 1 日或之後申請畢業生簽證，本科和碩士給 18 個月。申請時人要在英國，學校要先通知內政部已完成課程。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/graduate-visa"
+    },
+    "secondary": {
+     "label": "校招計劃",
+     "href": "/zh/services/uk-graduate-schemes/"
+    }
+   },
+   {
+    "group": "aft",
+    "tab": "aft",
+    "id": "i-aft-39",
+    "region": "申請資料",
+    "title": "接著讀碩",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一年制碩士 <i>One-year master’s</i></span><span class=\"ap-v ok\">可以接上</span></p><p class=\"ap-en\">From BEng to MSc</p><div class=\"ap-tags\"><span>一年制</span><span>二等學位</span><span>雅思 6–6.5</span></div><div class=\"ap-g\"><b>怎麼接</b><dl><dt>學位</dt><dd class=\"ap-score\">多數要二等學位，部分收二等二</dd><dt>語言</dt><dd class=\"ap-score\">多數雅思 6 到 6.5</dd><dt>時間</dt><dd>本科最後一年上學期就可以申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>專升本成績直接決定碩士去哪裡，第一學期就要認真。</p>",
+    "more": "<p>各校碩士要求不同，電機碩士的學費和分數見站內電機工程英國頁。</p><p class=\"cd-source\">核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "電機碩士",
+     "href": "/zh/subject-planning/electrical-engineering/uk/"
+    }
+   }
+  ],
+  "footer": "<p>學費和要求取自各校官網，部分按同校同類課程，見各卡「詳情」。核對：2026-12-27，以入學年度官網為準。簽證和學歷認證由官方決定，不打包票。</p>"
+ }
+}
