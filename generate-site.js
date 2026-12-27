@@ -191,6 +191,7 @@ require('./scripts/render-card-service.cjs')('hong-kong-design-masters');
 require('./scripts/render-card-service.cjs')('australia-postdoc');
 require('./scripts/render-card-service.cjs')('child-english');
 require('./scripts/render-card-service.cjs')('english-speaking');
+require('./scripts/render-card-service.cjs')('nyc-id-card');
 require('./scripts/render-card-service.cjs')('australia-482-progress');
 require('./scripts/render-biomedical-engineering.cjs');
 require('./scripts/render-electrical-engineering.cjs');

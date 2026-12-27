@@ -1,0 +1,556 @@
+{
+ "slug": "nyc-id-card",
+ "route": "/zh/services/nyc-id-card/",
+ "path": "/zh/services/nyc-id-card/",
+ "file": "zh/services/nyc-id-card/index.html",
+ "checked": "2026-12-27",
+ "count": 33,
+ "name": "紐約證件",
+ "eyebrow": "OTC · 簽證居留",
+ "sub": "中國護照怎麼辦紐約市民卡 IDNYC",
+ "intro": "住在紐約市的人，不論移民身份都能申請市政府的照片證件。這頁整理資格、材料、辦理步驟、用途和常見誤會。",
+ "parent": "/zh/services/categories/visa/",
+ "parentName": "簽證居留",
+ "ask": "你好，想問紐約市民卡 IDNYC。\n目前在哪裡：\n在紐約有沒有住址：\n想拿來做什麼：",
+ "titleZh": "紐約市民卡 IDNYC｜中國護照申請條件、住址材料、辦理流程與銀行開戶｜海外督導 OTC",
+ "summaryZh": "紐約市民卡 IDNYC：10 歲以上紐約市居民可申請，中國機讀護照加一份住址證明；2026 年底前申請免費。材料點數、預約、用途和常見誤會。",
+ "shareImageZh": "/assets/social/nyc-id-card-share-20261227.png",
+ "socialImageVersion": "v=20261227",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "紐約證件",
+ "directory": {
+  "title": "紐約市民卡",
+  "subtitle": "先看資格，再備材料。資料核對日期 2026-12-27。",
+  "searchPlaceholder": "護照、住址、銀行",
+  "tipLabel": "先說結論",
+  "tip": "要真的住在紐約市：中國護照加一份住址證明。2026 年 12 月 31 日前申請免費；網上暫不接新申請，到辦理中心交件。",
+  "tabs": [
+   {
+    "id": "who",
+    "label": "看資格"
+   },
+   {
+    "id": "docs",
+    "label": "備材料"
+   },
+   {
+    "id": "go",
+    "label": "去辦理"
+   },
+   {
+    "id": "use",
+    "label": "拿來用"
+   },
+   {
+    "id": "trap",
+    "label": "別搞錯"
+   },
+   {
+    "id": "help",
+    "label": "要幫忙"
+   }
+  ],
+  "groups": [
+   {
+    "id": "who",
+    "label": "看資格",
+    "desc": "誰能辦、多久、多少錢",
+    "heroNote": "",
+    "anchor": "sec-who"
+   },
+   {
+    "id": "docs",
+    "label": "備材料",
+    "desc": "點數和住址文件",
+    "heroNote": "",
+    "anchor": "sec-docs"
+   },
+   {
+    "id": "go",
+    "label": "去辦理",
+    "desc": "預約、到場、領卡",
+    "heroNote": "",
+    "anchor": "sec-go"
+   },
+   {
+    "id": "use",
+    "label": "拿來用",
+    "desc": "六種常見用途",
+    "heroNote": "",
+    "anchor": "sec-use"
+   },
+   {
+    "id": "trap",
+    "label": "別搞錯",
+    "desc": "六個常見誤會",
+    "heroNote": "",
+    "anchor": "sec-trap"
+   },
+   {
+    "id": "help",
+    "label": "要幫忙",
+    "desc": "三項委託服務",
+    "heroNote": "",
+    "anchor": "sec-help"
+   }
+  ],
+  "cards": [
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "w-what",
+    "region": "",
+    "title": "是什麼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">紐約市政府證件 <i>IDNYC</i></span><span class=\"ap-v ok\">市級</span></p><p class=\"ap-en\">New York City ID card</p><div class=\"ap-tags\"><span>附照片</span><span>獨立編號</span><span>市政府簽發</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>簽發</dt><dd class=\"ap-yes\">紐約市政府</dd><dt>外觀</dt><dd class=\"ap-yes\">實體卡、附照片</dd><dt>性質</dt><dd class=\"ap-yes\">市民身份證件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>是紐約市的證件，不是美國全國身份證。</p>",
+    "more": "<h4>說明</h4><p>美國沒有全國統一身份證；這張是紐約市發給本市居民的證件。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "w-resident",
+    "region": "",
+    "title": "住紐約",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">首要條件 <i>Residency</i></span><span class=\"ap-v ok\">必須</span></p><p class=\"ap-en\">You must live in New York City</p><div class=\"ap-tags\"><span>真實居住</span><span>五大區</span><span>有住址證明</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>範圍</dt><dd class=\"ap-yes\">紐約市居民</dd><dt>遊客</dt><dd class=\"ap-yes\">沒有住所不符合</dd><dt>證明</dt><dd class=\"ap-yes\">要交住址文件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>條件是人住在紐約市，不是有個收件地址就行。</p>",
+    "more": "<h4>說明</h4><p>官網：10 歲或以上的紐約市居民可申請。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "w-status",
+    "region": "",
+    "title": "身份限制",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">移民身份 <i>Immigration status</i></span><span class=\"ap-v ok\">不限</span></p><p class=\"ap-en\">Status does not matter</p><div class=\"ap-tags\"><span>不問身份</span><span>不需綠卡</span><span>不需國籍</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>國籍</dt><dd class=\"ap-yes\">不要求美國籍</dd><dt>綠卡</dt><dd class=\"ap-yes\">不要求</dd><dt>社安號</dt><dd class=\"ap-yes\">文件清單未列為必要</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>市政府表示不論移民身份都可申請。</p>",
+    "more": "<h4>說明</h4><p>拿到卡不代表取得任何居留或工作資格。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "w-age",
+    "region": "",
+    "title": "幾歲辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">年齡要求 <i>Minimum age</i></span><span class=\"ap-v ok\">10 歲起</span></p><p class=\"ap-en\">Age 10 and older</p><div class=\"ap-tags\"><span>10 歲起</span><span>兒童須陪同</span><span>分年期</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>最低年齡</dt><dd class=\"ap-yes\">10 歲</dd><dt>10–13 歲</dt><dd class=\"ap-yes\">由照顧人陪同親身辦</dd><dt>陪同人</dt><dd class=\"ap-yes\">在表格上簽名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帶孩子辦，照顧人的文件也要先查清。</p>",
+    "more": "<h4>說明</h4><p>年齡及陪同要求見紐約市 311 說明。</p><ul><li><a href=\"https://portal.311.nyc.gov/article/?kanumber=KA-02497\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://portal.311.nyc.gov/article/?kanumber=KA-02497"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "w-valid",
+    "region": "",
+    "title": "有效期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">使用年限 <i>Validity</i></span><span class=\"ap-v ok\">分年齡</span></p><p class=\"ap-en\">Two or five years</p><div class=\"ap-tags\"><span>16 歲起五年</span><span>10–15 歲兩年</span><span>到期續辦</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>16 歲或以上</dt><dd class=\"ap-yes\">5 年</dd><dt>10–15 歲</dt><dd class=\"ap-yes\">2 年</dd><dt>起算</dt><dd class=\"ap-yes\">批准日起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>卡面印有到期日，過期要續辦。</p>",
+    "more": "<h4>說明</h4><p>有效期按申請人年齡分兩檔。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "who",
+    "tab": "who",
+    "id": "w-free",
+    "region": "",
+    "title": "收費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請費用 <i>Fee</i></span><span class=\"ap-v ok\">限期免費</span></p><p class=\"ap-en\">Free through 31 December 2026</p><div class=\"ap-tags\"><span>到年底</span><span>之後看公布</span><span>官網為準</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>免費期限</dt><dd class=\"ap-yes\">2026 年 12 月 31 日或之前申請</dd><dt>其後</dt><dd class=\"ap-yes\">官網常見問題未寫明</dd><dt>提醒</dt><dd class=\"ap-yes\">辦前先看最新公布</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>年底前申請免費，之後收不收費以官網公布為準。</p>",
+    "more": "<h4>說明</h4><p>官網常見問題寫明 2026 年 12 月 31 日或之前申請免費。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "d-points",
+    "region": "",
+    "title": "計分制",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">文件點數 <i>Point system</i></span><span class=\"ap-v tbd\">要湊分</span></p><p class=\"ap-en\">Four points required</p><div class=\"ap-tags\"><span>合共 4 分</span><span>身份至少 3 分</span><span>住址至少 1 分</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>總分</dt><dd class=\"ap-yes\">至少 4 分</dd><dt>身份</dt><dd class=\"ap-yes\">至少 3 分</dd><dt>住址</dt><dd class=\"ap-yes\">至少 1 分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>光有護照不夠，還要一份住址證明。</p>",
+    "more": "<h4>說明</h4><p>紐約市申請文件指南的點數要求。</p><ul><li><a href=\"https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "d-pass",
+    "region": "",
+    "title": "中國護照",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">身份文件 <i>Foreign passport</i></span><span class=\"ap-v ok\">3 分</span></p><p class=\"ap-en\">Machine-readable passport</p><div class=\"ap-tags\"><span>機讀護照</span><span>帶原件</span><span>有效期內</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>機讀外國護照</dt><dd class=\"ap-yes\">3 分</dd><dt>非機讀護照</dt><dd class=\"ap-yes\">2 分</dd><dt>帶什麼</dt><dd class=\"ap-yes\">原件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有機讀碼的中國護照算 3 分。</p>",
+    "more": "<h4>說明</h4><p>過期護照另有計分，以官方清單為準。</p><ul><li><a href=\"https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "d-lease",
+    "region": "",
+    "title": "租房合同",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">住址文件 <i>Current lease</i></span><span class=\"ap-v ok\">1 分</span></p><p class=\"ap-en\">Residential lease or sublease</p><div class=\"ap-tags\"><span>本人名下</span><span>仍在租期</span><span>含分租</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>類型</dt><dd class=\"ap-yes\">住宅租約或分租約</dd><dt>姓名</dt><dd class=\"ap-yes\">寫本人名字</dd><dt>期限</dt><dd class=\"ap-yes\">現行有效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>合租、分租要確認合同上有本人名字。</p>",
+    "more": "<h4>說明</h4><p>租約作住址證明，計 1 分。</p><ul><li><a href=\"https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "d-bill",
+    "region": "",
+    "title": "水電賬單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">住址文件 <i>Utility bill</i></span><span class=\"ap-v ok\">60 天內</span></p><p class=\"ap-en\">Utility, cable or phone bill</p><div class=\"ap-tags\"><span>水電</span><span>電話</span><span>網絡</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>日期</dt><dd class=\"ap-yes\">60 天內</dd><dt>姓名地址</dt><dd class=\"ap-yes\">要與申請一致</dd><dt>分值</dt><dd class=\"ap-yes\">1 分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>超過 60 天的賬單不算。</p>",
+    "more": "<h4>說明</h4><p>水電、有線或電話賬單，須為 60 天內。</p><ul><li><a href=\"https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "d-bank",
+    "region": "",
+    "title": "銀行賬單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">住址文件 <i>Bank statement</i></span><span class=\"ap-v ok\">60 天內</span></p><p class=\"ap-en\">Bank or credit card statement</p><div class=\"ap-tags\"><span>銀行</span><span>信用卡</span><span>要有賬號</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>日期</dt><dd class=\"ap-yes\">60 天內</dd><dt>內容</dt><dd class=\"ap-yes\">有賬戶或客戶編號</dd><dt>分值</dt><dd class=\"ap-yes\">1 分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有賬號或客戶編號的通知單不行。</p>",
+    "more": "<h4>說明</h4><p>銀行、金融或信用卡賬單，須為 60 天內並有賬戶或客戶編號。</p><ul><li><a href=\"https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/assets/idnyc/downloads/pdf/idnyc-1c-english-largeprint.pdf"
+    }
+   },
+   {
+    "group": "docs",
+    "tab": "docs",
+    "id": "d-check",
+    "region": "",
+    "title": "清單工具",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">出發前自查 <i>Document guide</i></span><span class=\"ap-v ok\">官網查</span></p><p class=\"ap-en\">Check before you go</p><div class=\"ap-tags\"><span>查點數</span><span>帶原件</span><span>別用假件</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>工具</dt><dd class=\"ap-yes\">官網文件清單</dd><dt>原件</dt><dd class=\"ap-yes\">護照和住址證明</dd><dt>底線</dt><dd class=\"ap-yes\">不交假合同或借來的賬單</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出門前用官方清單核一遍，少跑一趟。</p>",
+    "more": "<h4>說明</h4><p>虛假文件會帶來法律後果，亦影響日後簽證。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/card/start-your-application.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/card/start-your-application.page"
+    }
+   },
+   {
+    "group": "go",
+    "tab": "go",
+    "id": "g-online",
+    "region": "",
+    "title": "網上申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">目前狀態 <i>Online portal</i></span><span class=\"ap-v no\">暫不接新件</span></p><p class=\"ap-en\">New applications unavailable online</p><div class=\"ap-tags\"><span>查核當天</span><span>到中心辦</span><span>留意更新</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>新申請</dt><dd class=\"ap-yes\">網上入口顯示暫不開放</dd><dt>可辦</dt><dd class=\"ap-yes\">改資料、補領</dd><dt>查核日</dt><dd class=\"ap-yes\">2026-12-27</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新申請要到辦理中心，入口何時重開看官網。</p>",
+    "more": "<h4>說明</h4><p>申請頁的「New application」標示為 Currently Unavailable。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/card/start-your-application.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/card/start-your-application.page"
+    }
+   },
+   {
+    "group": "go",
+    "tab": "go",
+    "id": "g-book",
+    "region": "",
+    "title": "網上預約",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">辦理中心 <i>Appointment</i></span><span class=\"ap-v ok\">每週五放號</span></p><p class=\"ap-en\">Book an enrolment centre slot</p><div class=\"ap-tags\"><span>下週名額</span><span>一人一個</span><span>可改期</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>放號</dt><dd class=\"ap-yes\">每週五</dd><dt>時段</dt><dd class=\"ap-yes\">下週一至週五</dd><dt>限制</dt><dd class=\"ap-yes\">一人只約一個</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>週五去搶下週的號，也可打 311 預約。</p>",
+    "more": "<h4>說明</h4><p>預約規則見官網申請頁。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/card/start-your-application.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/card/start-your-application.page"
+    }
+   },
+   {
+    "group": "go",
+    "tab": "go",
+    "id": "g-walk",
+    "region": "",
+    "title": "免約辦理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">現場排隊 <i>Walk-in centres</i></span><span class=\"ap-v ok\">四個點</span></p><p class=\"ap-en\">Walk-ins on set days</p><div class=\"ap-tags\"><span>先到先得</span><span>固定星期</span><span>出發前再查</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>週二／週三</dt><dd class=\"ap-yes\">East New York／Bronx Monterey</dd><dt>週四</dt><dd class=\"ap-yes\">曼哈頓 Union Square</dd><dt>週五</dt><dd class=\"ap-yes\">Queens 中央圖書館</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只限指定星期，其他中心仍要預約。</p>",
+    "more": "<h4>說明</h4><p>免預約地點及日期以官網當日公布為準。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/card/start-your-application.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/card/start-your-application.page"
+    }
+   },
+   {
+    "group": "go",
+    "tab": "go",
+    "id": "g-form",
+    "region": "",
+    "title": "填申請表",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">表格語言 <i>Application form</i></span><span class=\"ap-v ok\">有中文</span></p><p class=\"ap-en\">Forms in many languages</p><div class=\"ap-tags\"><span>簡體中文</span><span>可現場取</span><span>簽名</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>語言</dt><dd class=\"ap-yes\">提供中文版</dd><dt>取表</dt><dd class=\"ap-yes\">各辦理中心</dd><dt>姓名</dt><dd class=\"ap-yes\">照護照填</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拼音、生日照護照一字不差地填。</p>",
+    "more": "<h4>說明</h4><p>紐約市 311：辦理中心可取申請表，提供多種語言。</p><ul><li><a href=\"https://portal.311.nyc.gov/article/?kanumber=KA-02497\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://portal.311.nyc.gov/article/?kanumber=KA-02497"
+    }
+   },
+   {
+    "group": "go",
+    "tab": "go",
+    "id": "g-visit",
+    "region": "",
+    "title": "現場核驗",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">親身辦理 <i>In-person visit</i></span><span class=\"ap-v ok\">要本人</span></p><p class=\"ap-en\">Verification and photo</p><div class=\"ap-tags\"><span>交原件</span><span>拍照</span><span>拿回執</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>帶</dt><dd class=\"ap-yes\">護照和住址證明原件</dd><dt>做</dt><dd class=\"ap-yes\">核驗身份、現場拍照</dd><dt>保留</dt><dd class=\"ap-yes\">回執和確認號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>必須本人到場，不能由人代辦拍照。</p>",
+    "more": "<h4>說明</h4><p>有預約的把確認回執打印帶上。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/card/start-your-application.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/card/start-your-application.page"
+    }
+   },
+   {
+    "group": "go",
+    "tab": "go",
+    "id": "g-mail",
+    "region": "",
+    "title": "郵寄領卡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寄到住址 <i>Card by post</i></span><span class=\"ap-v ok\">約 14 日</span></p><p class=\"ap-en\">About 14 business days</p><div class=\"ap-tags\"><span>工作日</span><span>寄美國地址</span><span>保持收信</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>時間</dt><dd class=\"ap-yes\">批准後一般約 14 個工作日收到</dd><dt>寄往</dt><dd class=\"ap-yes\">申請住址</dd><dt>提醒</dt><dd class=\"ap-yes\">短期停留先算好時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>行程只有十天八天的，多半等不到卡。</p>",
+    "more": "<h4>說明</h4><p>時間為 311 的大約說法，實際以審核情況為準。</p><ul><li><a href=\"https://portal.311.nyc.gov/article/?kanumber=KA-02497\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://portal.311.nyc.gov/article/?kanumber=KA-02497"
+    }
+   },
+   {
+    "group": "use",
+    "tab": "use",
+    "id": "u-id",
+    "region": "",
+    "title": "身份證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日常使用 <i>Proof of identity</i></span><span class=\"ap-v ok\">市內用</span></p><p class=\"ap-en\">Identification in the city</p><div class=\"ap-tags\"><span>市府服務</span><span>進樓登記</span><span>核對身份</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>用途</dt><dd class=\"ap-yes\">市政府服務和辦公樓</dd><dt>性質</dt><dd class=\"ap-yes\">附照片證件</dd><dt>另查</dt><dd class=\"ap-yes\">私人機構各有規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>市內辦事方便，出了紐約別指望都認。</p>",
+    "more": "<h4>說明</h4><p>官網列明可用於市政服務。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/benefits/benefits.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/benefits/benefits.page"
+    }
+   },
+   {
+    "group": "use",
+    "tab": "use",
+    "id": "u-library",
+    "region": "",
+    "title": "圖書館",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公共服務 <i>Library card</i></span><span class=\"ap-v ok\">可當借書證</span></p><p class=\"ap-en\">Works as a library card</p><div class=\"ap-tags\"><span>紐約公共</span><span>布魯克林</span><span>皇后區</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>做法</dt><dd class=\"ap-yes\">請館員綁定</dd><dt>已有賬戶</dt><dd class=\"ap-yes\">可併到現有借書賬戶</dd><dt>範圍</dt><dd class=\"ap-yes\">紐約市公共圖書館</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>帶卡去櫃台說一聲就能綁。</p>",
+    "more": "<h4>說明</h4><p>官網：IDNYC 可作公共圖書館借書證。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/benefits/education.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/benefits/education.page"
+    }
+   },
+   {
+    "group": "use",
+    "tab": "use",
+    "id": "u-museum",
+    "region": "",
+    "title": "文化會籍",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">博物館等 <i>Cultural memberships</i></span><span class=\"ap-v ok\">部分免費</span></p><p class=\"ap-en\">Free or discounted memberships</p><div class=\"ap-tags\"><span>指定機構</span><span>一年會籍</span><span>名單會變</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>優惠</dt><dd class=\"ap-yes\">免費一年會籍或折扣票</dd><dt>範圍</dt><dd class=\"ap-yes\">參與機構</dd><dt>提醒</dt><dd class=\"ap-yes\">逐家看條款</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想去哪家先查名單，不是全部博物館都免費。</p>",
+    "more": "<h4>說明</h4><p>合作機構名單和條款由官網更新。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page"
+    }
+   },
+   {
+    "group": "use",
+    "tab": "use",
+    "id": "u-rx",
+    "region": "",
+    "title": "藥費折扣",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">健康福利 <i>Prescription discount</i></span><span class=\"ap-v ok\">折扣</span></p><p class=\"ap-en\">Prescription drug discounts</p><div class=\"ap-tags\"><span>處方藥</span><span>不是保險</span><span>藥房出示</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>用途</dt><dd class=\"ap-yes\">處方藥折扣</dd><dt>性質</dt><dd class=\"ap-yes\">不等於醫療保險</dd><dt>用法</dt><dd class=\"ap-yes\">在藥房出示卡</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>留學、探親仍然要另買醫療保險。</p>",
+    "more": "<h4>說明</h4><p>官網福利頁列有處方藥折扣。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/benefits/benefits.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/benefits/benefits.page"
+    }
+   },
+   {
+    "group": "use",
+    "tab": "use",
+    "id": "u-life",
+    "region": "",
+    "title": "生活折扣",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">運動出行 <i>Discounts</i></span><span class=\"ap-v ok\">看名單</span></p><p class=\"ap-en\">Fitness, cycling and more</p><div class=\"ap-tags\"><span>健身</span><span>單車</span><span>商戶</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>例子</dt><dd class=\"ap-yes\">公共單車、公園康樂中心</dd><dt>條件</dt><dd class=\"ap-yes\">按各商戶規定</dd><dt>更新</dt><dd class=\"ap-yes\">福利會增減</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>折扣是附帶好處，用前先看官網最新名單。</p>",
+    "more": "<h4>說明</h4><p>福利項目由官網更新。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/benefits/benefits.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/benefits/benefits.page"
+    }
+   },
+   {
+    "group": "use",
+    "tab": "use",
+    "id": "u-bank",
+    "region": "",
+    "title": "開戶認卡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">銀行與信用社 <i>Bank accounts</i></span><span class=\"ap-v tbd\">部分認</span></p><p class=\"ap-en\">Accepted by some institutions</p><div class=\"ap-tags\"><span>指定機構</span><span>另要材料</span><span>先打電話</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>認卡</dt><dd class=\"ap-yes\">官網名單上的銀行和信用社</dd><dt>常要</dt><dd class=\"ap-yes\">社安號或個人稅號、住址證明</dd><dt>結果</dt><dd class=\"ap-yes\">由機構決定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有 IDNYC 不保證開得成戶，先問清要什麼。</p>",
+    "more": "<h4>說明</h4><p>名單內不少機構仍要求社安號或 ITIN。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/benefits/banks-and-credit-unions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/benefits/banks-and-credit-unions.page"
+    }
+   },
+   {
+    "group": "trap",
+    "tab": "trap",
+    "id": "t-green",
+    "region": "",
+    "title": "不是綠卡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">居留身份 <i>Not a green card</i></span><span class=\"ap-v no\">無身份</span></p><p class=\"ap-en\">No immigration status</p><div class=\"ap-tags\"><span>不給居留</span><span>不延簽</span><span>照樣守簽證</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>居留</dt><dd class=\"ap-yes\">不提供</dd><dt>停留期</dt><dd class=\"ap-yes\">按簽證和入境章</dd><dt>超期</dt><dd class=\"ap-yes\">有卡也算超期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證到期就要走，這張卡幫不上。</p>",
+    "more": "<h4>說明</h4><p>IDNYC 是身份證件，與移民身份無關。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "trap",
+    "tab": "trap",
+    "id": "t-work",
+    "region": "",
+    "title": "不能打工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">工作許可 <i>No work permit</i></span><span class=\"ap-v no\">不可</span></p><p class=\"ap-en\">Not a work authorisation</p><div class=\"ap-tags\"><span>不是工卡</span><span>稅號也不行</span><span>查簽證條件</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>工作許可</dt><dd class=\"ap-yes\">不提供</dd><dt>ITIN</dt><dd class=\"ap-yes\">同樣不給工作許可</dd><dt>打工</dt><dd class=\"ap-yes\">按簽證規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>旅遊身份打工屬違規，日後簽證會出事。</p>",
+    "more": "<h4>說明</h4><p>美國稅務局：ITIN 不授予工作許可。</p><ul><li><a href=\"https://www.irs.gov/individuals/individual-taxpayer-identification-number\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irs.gov/individuals/individual-taxpayer-identification-number"
+    }
+   },
+   {
+    "group": "trap",
+    "tab": "trap",
+    "id": "t-itin",
+    "region": "",
+    "title": "個人稅號",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">報稅用途 <i>ITIN</i></span><span class=\"ap-v tbd\">只報稅</span></p><p class=\"ap-en\">Individual Taxpayer Identification Number</p><div class=\"ap-tags\"><span>稅務局發</span><span>不代替社安號</span><span>有報稅需要</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>用途</dt><dd class=\"ap-yes\">聯邦報稅</dd><dt>對象</dt><dd class=\"ap-yes\">拿不到社安號而有稅務需要的人</dd><dt>限制</dt><dd class=\"ap-yes\">不代替社安號</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>「有卡加稅號就不用社安號」是錯的。</p>",
+    "more": "<h4>說明</h4><p>ITIN 只作稅務用途。</p><ul><li><a href=\"https://www.irs.gov/individuals/individual-taxpayer-identification-number\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.irs.gov/individuals/individual-taxpayer-identification-number"
+    }
+   },
+   {
+    "group": "trap",
+    "tab": "trap",
+    "id": "t-drive",
+    "region": "",
+    "title": "不能開車",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">駕駛資格 <i>Not a licence</i></span><span class=\"ap-v no\">不可</span></p><p class=\"ap-en\">Not a driving licence</p><div class=\"ap-tags\"><span>不能駕駛</span><span>另考駕照</span><span>中國駕照另查</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>駕駛</dt><dd class=\"ap-yes\">不提供資格</dd><dt>駕照</dt><dd class=\"ap-yes\">由州車管局發</dd><dt>租車</dt><dd class=\"ap-yes\">按公司要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開車看駕照，跟這張卡兩回事。</p>",
+    "more": "<h4>說明</h4><p>IDNYC 不是駕駛執照。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "trap",
+    "tab": "trap",
+    "id": "t-fly",
+    "region": "",
+    "title": "出行證件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">旅行文件 <i>Travel document</i></span><span class=\"ap-v no\">別代護照</span></p><p class=\"ap-en\">Keep your passport with you</p><div class=\"ap-tags\"><span>出入境用護照</span><span>航空另查</span><span>簽證另帶</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>出入境</dt><dd class=\"ap-yes\">不能用</dd><dt>坐飛機</dt><dd class=\"ap-yes\">帶護照</dd><dt>跨州</dt><dd class=\"ap-yes\">別只帶這張</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出門旅行照樣帶護照。</p>",
+    "more": "<h4>說明</h4><p>出入境和航空查驗以相關部門規定為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。OTC 建議，按個人情況調整。</p>"
+   },
+   {
+    "group": "trap",
+    "tab": "trap",
+    "id": "t-rent",
+    "region": "",
+    "title": "為卡租房",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">常見誤解 <i>Renting for the card</i></span><span class=\"ap-v no\">不建議</span></p><p class=\"ap-en\">Do not rent just to get a card</p><div class=\"ap-tags\"><span>要真住</span><span>成本高</span><span>材料要真</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>條件</dt><dd class=\"ap-yes\">真實居住</dd><dt>成本</dt><dd class=\"ap-yes\">紐約租金遠高於卡的用處</dd><dt>風險</dt><dd class=\"ap-yes\">虛構住址屬提交假資料</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本來要去紐約讀書、陪讀、工作的，才順手辦。</p>",
+    "more": "<h4>說明</h4><p>條件以官網居民要求為準。</p><ul><li><a href=\"https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyc.gov/site/idnyc/frequently-asked-questions/frequently-asked-questions.page"
+    }
+   },
+   {
+    "group": "help",
+    "tab": "help",
+    "id": "h-doc",
+    "region": "",
+    "title": "材料核對",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Document check</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">Check your documents</p><div class=\"ap-tags\"><span>點數</span><span>日期</span><span>姓名一致</span></div><div class=\"ap-g\"><b>怎麼合作</b><dl><dt>我們做</dt><dd class=\"ap-yes\">按官方清單核對點數</dd><dt>你提供</dt><dd class=\"ap-yes\">護照資料頁和住址文件</dd><dt>你拿到</dt><dd class=\"ap-yes\">缺項清單</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出發前先核一遍。</p>",
+    "more": "<h4>說明</h4><p>費用按事項評估後報價。OTC 不代造住址或任何文件，簽證及法律問題由持牌律師處理。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。OTC 建議，按個人情況調整。</p>"
+   },
+   {
+    "group": "help",
+    "tab": "help",
+    "id": "h-book",
+    "region": "",
+    "title": "辦理指引",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Booking guidance</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">Plan your visit</p><div class=\"ap-tags\"><span>選中心</span><span>預約</span><span>填表</span></div><div class=\"ap-g\"><b>怎麼合作</b><dl><dt>我們做</dt><dd class=\"ap-yes\">說明預約步驟、協助看表格</dd><dt>你提供</dt><dd class=\"ap-yes\">方便的區域和日期</dd><dt>你拿到</dt><dd class=\"ap-yes\">辦理次序和清單</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>到場核驗和拍照要本人去。</p>",
+    "more": "<h4>說明</h4><p>費用按事項評估後報價。OTC 不代造住址或任何文件，簽證及法律問題由持牌律師處理。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。OTC 建議，按個人情況調整。</p>"
+   },
+   {
+    "group": "help",
+    "tab": "help",
+    "id": "h-study",
+    "region": "",
+    "title": "赴美升學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>US study</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">Study in the United States</p><div class=\"ap-tags\"><span>選校</span><span>申請</span><span>簽證材料</span></div><div class=\"ap-g\"><b>怎麼合作</b><dl><dt>我們做</dt><dd class=\"ap-yes\">選校、申請和學生簽證材料準備</dd><dt>你提供</dt><dd class=\"ap-yes\">成績、護照、預算</dd><dt>你拿到</dt><dd class=\"ap-yes\">院校名單和評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>真要去紐約讀書，住址和證件自然就有了。</p>",
+    "more": "<h4>說明</h4><p>費用按事項評估後報價。OTC 不代造住址或任何文件，簽證及法律問題由持牌律師處理。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。OTC 建議，按個人情況調整。</p>"
+   }
+  ]
+ },
+ "spans": {
+  "who": 4,
+  "docs": 4,
+  "go": 4,
+  "use": 4,
+  "trap": 4,
+  "help": 4
+ }
+}
