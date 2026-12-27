@@ -1,0 +1,537 @@
+{
+ "route": "/zh/subject-planning/engineering/",
+ "path": "/zh/subject-planning/engineering/",
+ "file": "zh/subject-planning/engineering/index.html",
+ "slug": "engineering-choice",
+ "name": "工科選科",
+ "parent": "/zh/subject-planning/",
+ "parentName": "學科規劃",
+ "eyebrow": "學科 · 工程",
+ "h2": "物理好、數學弱，讀哪個工科",
+ "heroSub": "工程都要用數學，只是輕重不同。先比十五個方向，再看馬來西亞預科要不要高級數學，最後看怎麼補。",
+ "waText": "你好，想問工科選科。\n現在讀什麼課程（中學會考／統考／高中）：\n物理、數學、高級數學成績：\n喜歡動手、畫圖還是寫程式：\n想在哪個國家讀：\n家長是否一起了解：",
+ "titleZh": "工科怎麼選｜物理好數學弱讀哪個工程、馬來西亞工程預科要不要高級數學｜海外督導 OTC",
+ "summaryZh": "工程選科指南：電機、機械、土木、材料、機電等 15 個方向的物理和數學輕重比較；馬大、諾丁漢、南安普敦、伍倫貢、泰萊、亞太、多媒體等工程預科的中學會考及高級數學要求、學費和入學月份；數學怎麼補。",
+ "shareImageZh": "/assets/social/engineering-choice-share-20261227.png",
+ "socialImageVersion": "v=20261227-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "工科選科",
+ "checked": "2026-12-27",
+ "directory": {
+  "title": "工科對照",
+  "subtitle": "學校要求以馬來西亞中學會考為主，其他學歷見詳情。",
+  "searchPlaceholder": "土木、預科、微分",
+  "tipLabel": "先說結論",
+  "tip": "物理好、數學普通，先看土木、材料、製造；機械最用得上物理，但要肯補微積分。電機電子的數學最重。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "branch",
+    "label": "選方向"
+   },
+   {
+    "id": "found",
+    "label": "讀預科"
+   },
+   {
+    "id": "route",
+    "label": "升學路"
+   },
+   {
+    "id": "math",
+    "label": "補數學"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "hi",
+    "label": "數學吃重",
+    "desc": "微積分、微分方程用得多",
+    "heroNote": "六科，先補數學",
+    "anchor": "sec-hi"
+   },
+   {
+    "id": "mid",
+    "label": "數學適中",
+    "desc": "數學照修，實驗和規範較多",
+    "heroNote": "土木、材料先看",
+    "anchor": "sec-mid"
+   },
+   {
+    "id": "alt",
+    "label": "相近專業",
+    "desc": "不讀工程學位的選擇",
+    "heroNote": "三個備選",
+    "anchor": "sec-alt"
+   },
+   {
+    "id": "need",
+    "label": "要考高數",
+    "desc": "中學會考要高級數學成績",
+    "heroNote": "馬大、諾丁漢",
+    "anchor": "sec-need"
+   },
+   {
+    "id": "open",
+    "label": "沒列高數",
+    "desc": "官網未列高級數學",
+    "heroNote": "伍倫貢、泰萊",
+    "anchor": "sec-open"
+   },
+   {
+    "id": "route",
+    "label": "升學路線",
+    "desc": "預科、高中、文憑怎麼選",
+    "heroNote": "六條路線",
+    "anchor": "sec-route"
+   },
+   {
+    "id": "math",
+    "label": "補習次序",
+    "desc": "按先後補，配合物理學",
+    "heroNote": "先代數後微分",
+    "anchor": "sec-math"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務",
+    "desc": "選科、申請、輔導",
+    "heroNote": "評估免費",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "hi",
+    "tab": "branch",
+    "id": "m-hi1",
+    "region": "選方向",
+    "title": "電機電子",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學吃重 <i>Maths-heavy</i></span><span class=\"ap-v no\">數學最重</span></p><p class=\"ap-en\">Electrical and Electronic Engineering</p><div class=\"ap-tags\"><span>電路</span><span>電磁</span><span>訊號</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>電學、磁學、電磁波</dd><dt>數學</dt><dd>微積分、微分方程、複數、線性代數</dd><dt>適合</dt><dd>物理好，數學也不怕</dd><dt>出路</dt><dd>電力、晶片、通訊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>喜歡電學但數學弱的，先補好數學再選。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "hi",
+    "tab": "branch",
+    "id": "m-hi2",
+    "region": "選方向",
+    "title": "航空航天",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學吃重 <i>Maths-heavy</i></span><span class=\"ap-v no\">數學很重</span></p><p class=\"ap-en\">Aerospace Engineering</p><div class=\"ap-tags\"><span>飛行</span><span>流體</span><span>結構</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>力學、流體、熱學</dd><dt>數學</dt><dd>微積分、微分方程、向量</dd><dt>適合</dt><dd>迷飛機、耐得住計算</dd><dt>出路</dt><dd>航空維修、製造、研發</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名字吸引人，計算量也大，別只憑興趣報。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "hi",
+    "tab": "branch",
+    "id": "m-hi3",
+    "region": "選方向",
+    "title": "化學工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學吃重 <i>Maths-heavy</i></span><span class=\"ap-v no\">數學很重</span></p><p class=\"ap-en\">Chemical Engineering</p><div class=\"ap-tags\"><span>化學</span><span>熱學</span><span>流程</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>熱學、流體</dd><dt>數學</dt><dd>微積分、微分方程、統計</dd><dt>適合</dt><dd>化學和物理都過得去</dd><dt>出路</dt><dd>石化、食品、製藥</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>化學不行的不要選，它不是只考物理。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "hi",
+    "tab": "branch",
+    "id": "m-hi4",
+    "region": "選方向",
+    "title": "機械工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學吃重 <i>Maths-heavy</i></span><span class=\"ap-v tbd\">數學偏重</span></p><p class=\"ap-en\">Mechanical Engineering</p><div class=\"ap-tags\"><span>力學</span><span>熱學</span><span>畫圖</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>力學、熱學、流體，物理用得最多</dd><dt>數學</dt><dd>微積分、微分方程</dd><dt>適合</dt><dd>喜歡拆東西、想知道怎麼動</dd><dt>出路</dt><dd>製造、汽車、樓宇設備</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最合物理好的人；數學補得上就值得選。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "hi",
+    "tab": "branch",
+    "id": "m-hi5",
+    "region": "選方向",
+    "title": "機電工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學吃重 <i>Maths-heavy</i></span><span class=\"ap-v tbd\">數學偏重</span></p><p class=\"ap-en\">Mechatronic Engineering</p><div class=\"ap-tags\"><span>機械</span><span>電子</span><span>寫程式</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>力學、電學</dd><dt>數學</dt><dd>微積分、線性代數、控制</dd><dt>適合</dt><dd>想做機械人和自動化</dd><dt>出路</dt><dd>自動化、機械人、設備</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三樣都要學，涉獵廣，功課也多。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "hi",
+    "tab": "branch",
+    "id": "m-hi6",
+    "region": "選方向",
+    "title": "電腦工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學吃重 <i>Maths-heavy</i></span><span class=\"ap-v tbd\">數學偏重</span></p><p class=\"ap-en\">Computer Engineering</p><div class=\"ap-tags\"><span>電路</span><span>晶片</span><span>寫程式</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>電學</dd><dt>數學</dt><dd>離散數學、線性代數、微積分</dd><dt>適合</dt><dd>愛寫程式也愛硬件</dd><dt>出路</dt><dd>嵌入式、晶片、軟件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寫程式的時間比算物理多。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "mid",
+    "tab": "branch",
+    "id": "m-mid1",
+    "region": "選方向",
+    "title": "土木工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學適中 <i>Moderate maths</i></span><span class=\"ap-v ok\">較易上手</span></p><p class=\"ap-en\">Civil Engineering</p><div class=\"ap-tags\"><span>結構</span><span>材料</span><span>工地</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>靜力學、材料力學、流體</dd><dt>數學</dt><dd>微積分照修，日常多用公式和規範</dd><dt>適合</dt><dd>力學好、想看到成品</dd><dt>出路</dt><dd>建築、道路、水利</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>物理好、數學普通的，先看這一科。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "mid",
+    "tab": "branch",
+    "id": "m-mid2",
+    "region": "選方向",
+    "title": "材料工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學適中 <i>Moderate maths</i></span><span class=\"ap-v ok\">較易上手</span></p><p class=\"ap-en\">Materials Engineering</p><div class=\"ap-tags\"><span>金屬</span><span>塑料</span><span>實驗</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>固體、熱學、電學</dd><dt>數學</dt><dd>微積分、統計</dd><dt>適合</dt><dd>喜歡做實驗、找原因</dd><dt>出路</dt><dd>半導體、金屬、電池</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>實驗多、死算少，化學也要跟得上。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "mid",
+    "tab": "branch",
+    "id": "m-mid3",
+    "region": "選方向",
+    "title": "製造工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學適中 <i>Moderate maths</i></span><span class=\"ap-v ok\">較易上手</span></p><p class=\"ap-en\">Manufacturing Engineering</p><div class=\"ap-tags\"><span>工廠</span><span>流程</span><span>品質</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>力學、材料</dd><dt>數學</dt><dd>統計、基本微積分</dd><dt>適合</dt><dd>喜歡安排流程、解決問題</dd><dt>出路</dt><dd>工廠、品質、供應鏈</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>數學偏統計，跟高級數學不是同一種難。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "mid",
+    "tab": "branch",
+    "id": "m-mid4",
+    "region": "選方向",
+    "title": "環境工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學適中 <i>Moderate maths</i></span><span class=\"ap-v ok\">較易上手</span></p><p class=\"ap-en\">Environmental Engineering</p><div class=\"ap-tags\"><span>水</span><span>空氣</span><span>廢物</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>流體、熱學</dd><dt>數學</dt><dd>微積分、統計</dd><dt>適合</dt><dd>關心環境、肯跑現場</dd><dt>出路</dt><dd>水務、環評、廢物處理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>化學和生物也要用，不是只靠物理。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "mid",
+    "tab": "branch",
+    "id": "m-mid5",
+    "region": "選方向",
+    "title": "生物醫學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學適中 <i>Moderate maths</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Biomedical Engineering</p><div class=\"ap-tags\"><span>醫療儀器</span><span>電子</span><span>人體</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>力學、電學</dd><dt>數學</dt><dd>微積分、統計；偏儀器的較重</dd><dt>適合</dt><dd>對醫療有興趣、肯讀生物</dd><dt>出路</dt><dd>醫療器材、醫院設備</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏電子的課程數學重，偏材料的輕一點。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "mid",
+    "tab": "branch",
+    "id": "m-mid6",
+    "region": "選方向",
+    "title": "石油工程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學適中 <i>Moderate maths</i></span><span class=\"ap-v tbd\">看學校</span></p><p class=\"ap-en\">Petroleum Engineering</p><div class=\"ap-tags\"><span>地質</span><span>流體</span><span>能源</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>流體、熱學</dd><dt>數學</dt><dd>微積分、微分方程</dd><dt>適合</dt><dd>能接受外派</dd><dt>出路</dt><dd>油氣、能源服務</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>職位跟油價走，不要只看薪水。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "alt",
+    "tab": "branch",
+    "id": "m-alt1",
+    "region": "選方向",
+    "title": "工程技術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">相近專業 <i>Related fields</i></span><span class=\"ap-v ok\">動手為主</span></p><p class=\"ap-en\">Engineering Technology</p><div class=\"ap-tags\"><span>實作</span><span>工場</span><span>應用</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>各科基礎，重應用</dd><dt>數學</dt><dd>應用數學，推導較少</dd><dt>適合</dt><dd>愛動手多過算題</dd><dt>出路</dt><dd>技術員、技術工程師</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學位跟工程學位分開認證，想做註冊工程師先問清楚。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "alt",
+    "tab": "branch",
+    "id": "m-alt2",
+    "region": "選方向",
+    "title": "工料測量",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">相近專業 <i>Related fields</i></span><span class=\"ap-v ok\">數學較輕</span></p><p class=\"ap-en\">Quantity Surveying</p><div class=\"ap-tags\"><span>建築</span><span>成本</span><span>合約</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>建築基礎</dd><dt>數學</dt><dd>加減乘除、統計為主</dd><dt>適合</dt><dd>細心、會溝通</dd><dt>出路</dt><dd>建築公司、測量行</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進建築業又不想算微積分，可以看這科。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "alt",
+    "tab": "branch",
+    "id": "m-alt3",
+    "region": "選方向",
+    "title": "產品設計",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">相近專業 <i>Related fields</i></span><span class=\"ap-v ok\">數學較輕</span></p><p class=\"ap-en\">Product Design</p><div class=\"ap-tags\"><span>畫圖</span><span>模型</span><span>用家</span></div><div class=\"ap-g\"><b>讀起來怎樣</b><dl><dt>物理</dt><dd>基本力學</dd><dt>數學</dt><dd>基本數學</dd><dt>適合</dt><dd>會畫畫、愛做東西</dd><dt>出路</dt><dd>產品、傢俬、交互設計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理科底子加會畫畫，是很好的組合；多數要交作品集。</p>",
+    "more": "<p>按各科常見課程內容整理，數學輕重是相對比較，不是官方分級。各校課程不同，報名前逐科看課程表。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "need",
+    "tab": "found",
+    "id": "m-need1",
+    "region": "讀預科",
+    "title": "馬大預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">馬來亞大學 <i>Universiti Malaya</i></span><span class=\"ap-v no\">高數要 B</span></p><p class=\"ap-en\">Foundation in Physical Sciences</p><div class=\"ap-tags\"><span>一年</span><span>七月入學</span><span>公立</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">數學 A-；高級數學、物理、化學、英文各 B</dd><dt>學制</dt><dd>1 年，兩學期</dd><dt>學費</dt><dd class=\"ap-fee\">RM19,600（本地，2026/27）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公立頂尖，高級數學差的很難進。</p>",
+    "more": "<p>中學會考須有五科優等，包括馬來文，歷史及格；數學至少 A-，高級數學、物理、化學和英文至少 B。只收馬來西亞公民。學費不適用於經大學中央申請入學的學生。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://study.um.edu.my/foundation-in-physical-sciences\" target=\"_blank\" rel=\"noopener\">馬來亞大學課程頁（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.um.edu.my/foundation-in-physical-sciences"
+    }
+   },
+   {
+    "group": "need",
+    "tab": "found",
+    "id": "m-need2",
+    "region": "讀預科",
+    "title": "諾大預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">諾丁漢大學馬來西亞校區 <i>University of Nottingham Malaysia</i></span><span class=\"ap-v no\">高數要 B</span></p><p class=\"ap-en\">Foundation in Engineering</p><div class=\"ap-tags\"><span>一年</span><span>英國學位</span><span>分兩種長度</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">五科 B，含數學、高級數學、物理</dd><dt>學制</dt><dd>1 年</dd><dt>學費</dt><dd class=\"ap-fee\">RM9,900／學期（本地，2024）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想拿英國學位可以看，但高級數學要有 B。</p>",
+    "more": "<p>中學會考三學期入學：五科 B，須含高級數學、數學、物理，道德和宗教科不計。統考兩學期入學：四科 B3 加一科 B4，須含數學和物理。頁面註明為 2024 年入學要求，新一年以校方公布為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://nottingham.edu.my/ugstudy/course/foundation-in-engineering\" target=\"_blank\" rel=\"noopener\">諾丁漢大學馬來西亞校區課程頁（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://nottingham.edu.my/ugstudy/course/foundation-in-engineering"
+    }
+   },
+   {
+    "group": "need",
+    "tab": "found",
+    "id": "m-need3",
+    "region": "讀預科",
+    "title": "南安預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南安普敦大學馬來西亞校區 <i>University of Southampton Malaysia</i></span><span class=\"ap-v no\">高數要 B+</span></p><p class=\"ap-en\">Engineering Foundation Year</p><div class=\"ap-tags\"><span>一年</span><span>升本校學位</span><span>三個工科</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">理科五科 A，含數學、物理；高級數學 B+</dd><dt>學制</dt><dd>1 年</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>門檻最高的一檔，適合成績很齊的學生。</p>",
+    "more": "<p>中學會考理科班五科 A，須含數學和物理，高級數學至少 B+。完成後可升讀工程學士或碩士連讀；馬來西亞校區設航空航天、電機電子、機械。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://cdn.southampton.ac.uk/my/foundation_programme/about_foundation.page\" target=\"_blank\" rel=\"noopener\">南安普敦大學預科頁（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cdn.southampton.ac.uk/my/foundation_programme/about_foundation.page"
+    }
+   },
+   {
+    "group": "need",
+    "tab": "found",
+    "id": "m-need4",
+    "region": "讀預科",
+    "title": "國油工科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國油科技大學 <i>Universiti Teknologi PETRONAS</i></span><span class=\"ap-v tbd\">高數要 C</span></p><p class=\"ap-en\">Engineering programmes</p><div class=\"ap-tags\"><span>工程見長</span><span>化學也要</span><span>本地生</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">數學、高級數學、物理、化學、英文、馬來文各 C</dd><dt>學制</dt><dd>以官網為準</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>高級數學有 C 就可以試，但化學也不能丟。</p>",
+    "more": "<p>官網列明化工、材料、機械、石油、土木、電腦及電機電子等工程課程，中學會考六科各至少 C。只收馬來西亞公民的本地申請另有規定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://utp.edu.my/Pages/Admission/Foundation/Local/Entry-Requirements.aspx\" target=\"_blank\" rel=\"noopener\">國油科技大學入學要求（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://utp.edu.my/Pages/Admission/Foundation/Local/Entry-Requirements.aspx"
+    }
+   },
+   {
+    "group": "open",
+    "tab": "found",
+    "id": "m-open1",
+    "region": "讀預科",
+    "title": "伍倫貢預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">馬來西亞伍倫貢大學 <i>UOW Malaysia</i></span><span class=\"ap-v ok\">沒列高數</span></p><p class=\"ap-en\">Foundation in Engineering</p><div class=\"ap-tags\"><span>一年</span><span>一年四次入學</span><span>升本校學位</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">五科優等，含數學和物理</dd><dt>入學</dt><dd>2027 年 1、5、9、10 月</dd><dt>學費</dt><dd class=\"ap-fee\">RM25,050（本地）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>物理和普通數學過關就能報，課裡再補數學。</p>",
+    "more": "<p>中學會考五科優等，須含數學和物理；統考三科 B，含數學和物理。2027 年入學日：1 月 25 日、5 月 24 日、9 月 20 日、10 月 18 日。國際生學費 RM40,250，未含簽證及稅項。課程內有三門數學、兩門物理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.uow.edu.my/programme/foundation-in-engineering\" target=\"_blank\" rel=\"noopener\">馬來西亞伍倫貢大學課程頁（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uow.edu.my/programme/foundation-in-engineering"
+    }
+   },
+   {
+    "group": "open",
+    "tab": "found",
+    "id": "m-open2",
+    "region": "讀預科",
+    "title": "泰萊預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">泰萊學院 <i>Taylor’s College</i></span><span class=\"ap-v ok\">沒列高數</span></p><p class=\"ap-en\">Foundation in Engineering</p><div class=\"ap-tags\"><span>一年</span><span>可轉海外</span><span>三次入學</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">五科優等，含數學和一科理科</dd><dt>入學</dt><dd>2、4、8 月</dd><dt>學費</dt><dd class=\"ap-fee\">RM32,500（本地）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費較高，想之後轉去英澳的可以比較。</p>",
+    "more": "<p>中學會考五科優等，須含數學和一科理科；統考三科 B，含數學和一科理科。國際生學費約 US$13,596，另加稅。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://college.taylors.edu.my/en/study/explore-all-programmes/school-of-pre-university-studies/foundation/foundation-in-engineering.html\" target=\"_blank\" rel=\"noopener\">泰萊學院課程頁（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://college.taylors.edu.my/en/study/explore-all-programmes/school-of-pre-university-studies/foundation/foundation-in-engineering.html"
+    }
+   },
+   {
+    "group": "open",
+    "tab": "found",
+    "id": "m-open3",
+    "region": "讀預科",
+    "title": "亞太預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">亞太科技大學 <i>Asia Pacific University</i></span><span class=\"ap-v ok\">沒列高數</span></p><p class=\"ap-en\">Foundation, Engineering route</p><div class=\"ap-tags\"><span>一年</span><span>三次入學</span><span>科技見長</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">五科優等，含數學及物理／化學／技術科</dd><dt>入學</dt><dd>2027 年 3、5、7 月</dd><dt>學費</dt><dd class=\"ap-fee\">RM28,200（本地）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀了預科還能轉電腦方向，留有餘地。</p>",
+    "more": "<p>中學會考五科優等，須含數學，另加物理、化學或技術科學其中一科；馬來文和歷史及格。2027 年入學日：3 月 23 日、5 月 13 日、7 月 1 日。國際生學費 RM29,800，未含稅。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://apu.edu.my/node/252\" target=\"_blank\" rel=\"noopener\">亞太科技大學課程頁（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://apu.edu.my/node/252"
+    }
+   },
+   {
+    "group": "open",
+    "tab": "found",
+    "id": "m-open4",
+    "region": "讀預科",
+    "title": "多媒體預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多媒體大學 <i>Multimedia University</i></span><span class=\"ap-v ok\">沒列高數</span></p><p class=\"ap-en\">Foundation in Engineering</p><div class=\"ap-tags\"><span>一年</span><span>三學期</span><span>電子見長</span></div><div class=\"ap-g\"><b>入學條件</b><dl><dt>成績</dt><dd class=\"ap-score\">五科 C，含英文、數學和一科工程相關科</dd><dt>學制</dt><dd>1 年，三學期</dd><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一學期先教代數和三角，給你時間補底子。</p>",
+    "more": "<p>中學會考五科至少 C，須含英文、數學和一科工程相關科目；統考四科 B。課程第一學期有代數與三角、力學，第二學期有微積分與線性代數、電磁學，第三學期有近代物理、機率統計。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.mmu.edu.my/?p=169\" target=\"_blank\" rel=\"noopener\">多媒體大學課程頁（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mmu.edu.my/?p=169"
+    }
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "m-route1",
+    "region": "升學路",
+    "title": "大學預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">升學路線 <i>One year</i></span><span class=\"ap-v ok\">最快</span></p><p class=\"ap-en\">Foundation</p><div class=\"ap-tags\"><span>約一年</span><span>跟定大學</span><span>邊讀邊補</span></div><div class=\"ap-g\"><b>路線對照</b><dl><dt>多久</dt><dd>約 1 年</dd><dt>數學</dt><dd>從代數、三角教起</dd><dt>升學</dt><dd>多數升本校工程學位</dd><dt>留意</dt><dd>轉去別校不一定認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>已想好讀工程，又想留時間補數學，選這條。</p>",
+    "more": "<p>預科多由各大學自辦，升本校最直接。轉往其他大學前先問清楚認不認。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "m-route2",
+    "region": "升學路",
+    "title": "英式高中",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">升學路線 <i>Up to two years</i></span><span class=\"ap-v tbd\">底子最硬</span></p><p class=\"ap-en\">A-Level</p><div class=\"ap-tags\"><span>約一年半至兩年</span><span>全球通用</span><span>數學物理必修</span></div><div class=\"ap-g\"><b>路線對照</b><dl><dt>多久</dt><dd>約 1.5–2 年</dd><dt>數學</dt><dd>純數和力學，難度高</dd><dt>升學</dt><dd>英國、澳洲、新加坡、香港都收</dd><dt>留意</dt><dd>數學拖後腿會影響整份成績</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想去英國名校讀工程，數學和物理兩科都要高分。</p>",
+    "more": "<p>英國大學工程本科多要求數學，不少同時要求物理，以各校課程頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "m-route3",
+    "region": "升學路",
+    "title": "中六課程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">升學路線 <i>Form six</i></span><span class=\"ap-v tbd\">學費最省</span></p><p class=\"ap-en\">STPM</p><div class=\"ap-tags\"><span>約一年半</span><span>政府開辦</span><span>難度高</span></div><div class=\"ap-g\"><b>路線對照</b><dl><dt>多久</dt><dd>約 1.5 年</dd><dt>數學</dt><dd>偏理論，考試佔比大</dd><dt>升學</dt><dd>本地公立大學為主，部分外國大學也收</dd><dt>留意</dt><dd>要自律，數學弱會吃力</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>省錢，但對數學弱的學生壓力最大。</p>",
+    "more": "<p>大學預科班課程由馬來西亞考試理事會主辦，學制和考期以官方公布為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "m-route4",
+    "region": "升學路",
+    "title": "工程文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">升學路線 <i>Diploma first</i></span><span class=\"ap-v ok\">門檻較低</span></p><p class=\"ap-en\">Diploma in Engineering</p><div class=\"ap-tags\"><span>約兩年半</span><span>重實作</span><span>可銜接學位</span></div><div class=\"ap-g\"><b>路線對照</b><dl><dt>多久</dt><dd>約 2.5 年</dd><dt>數學</dt><dd>應用為主</dd><dt>升學</dt><dd>按成績抵學分，插讀學位</dd><dt>留意</dt><dd>總時間比預科長</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>愛動手、考試一般的，讀文憑更踏實。</p>",
+    "more": "<p>以國能大學機械工程文憑為例：學制 2.5 年，中學會考三科至少 C，含數學和一科理工科目。文憑畢業可先工作，也可申請學分抵免升讀學位；抵多少由大學逐科審核。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "m-route5",
+    "region": "升學路",
+    "title": "統考升學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">升學路線 <i>UEC holders</i></span><span class=\"ap-v ok\">獨中適用</span></p><p class=\"ap-en\">UEC</p><div class=\"ap-tags\"><span>獨中文憑</span><span>不少大學收</span><span>看科目</span></div><div class=\"ap-g\"><b>路線對照</b><dl><dt>多久</dt><dd>高三考完即可申請</dd><dt>數學</dt><dd>多數要數學和物理達 B</dd><dt>升學</dt><dd>本地私立、新加坡、台灣、英國等</dd><dt>留意</dt><dd>本地公立大學以當年政策為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>獨中生先用統考成績報，不必急著再讀預科。</p>",
+    "more": "<p>各校對統考的等級和科目要求不同，以課程頁為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "route",
+    "tab": "route",
+    "id": "m-route6",
+    "region": "升學路",
+    "title": "國外預科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">升學路線 <i>Study abroad</i></span><span class=\"ap-v tbd\">直接出國</span></p><p class=\"ap-en\">International foundation</p><div class=\"ap-tags\"><span>約一年</span><span>在英澳讀</span><span>銜接大一</span></div><div class=\"ap-g\"><b>路線對照</b><dl><dt>多久</dt><dd>約 1 年</dd><dt>數學</dt><dd>按專業分組上課</dd><dt>升學</dt><dd>升合作大學大一</dd><dt>留意</dt><dd>學費和生活費高出不少</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>家裡預算夠、想早點適應國外的才選。</p>",
+    "more": "<p>國外預科由大學或合作學院開辦，升學成績要求以合約和校方公布為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "math",
+    "tab": "math",
+    "id": "m-math1",
+    "region": "補數學",
+    "title": "代數方程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學單元 <i>Maths topic</i></span><span class=\"ap-v no\">先補這個</span></p><p class=\"ap-en\">Algebra</p><div class=\"ap-tags\"><span>移項</span><span>二次方程</span><span>聯立</span></div><div class=\"ap-g\"><b>怎麼補</b><dl><dt>工程用在</dt><dd>每一條公式</dd><dt>常見毛病</dt><dd>移項錯、符號錯</dd><dt>怎麼練</dt><dd>每天十題，做完逐步對</dd><dt>大概</dt><dd>兩至三週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>很多人不是不會物理，是代數算錯。</p>",
+    "more": "<p>補習順序和時間為教學經驗整理，因人而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "math",
+    "tab": "math",
+    "id": "m-math2",
+    "region": "補數學",
+    "title": "三角函數",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學單元 <i>Maths topic</i></span><span class=\"ap-v no\">先補這個</span></p><p class=\"ap-en\">Trigonometry</p><div class=\"ap-tags\"><span>正弦</span><span>餘弦</span><span>角度</span></div><div class=\"ap-g\"><b>怎麼補</b><dl><dt>工程用在</dt><dd>拆力、斜面、交流電</dd><dt>常見毛病</dt><dd>分不清對邊鄰邊</dd><dt>怎麼練</dt><dd>先畫圖再列式</dd><dt>大概</dt><dd>兩週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>物理拆力做得好，三角其實已學了一半。</p>",
+    "more": "<p>補習順序和時間為教學經驗整理，因人而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "math",
+    "tab": "math",
+    "id": "m-math3",
+    "region": "補數學",
+    "title": "指數對數",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學單元 <i>Maths topic</i></span><span class=\"ap-v tbd\">接著補</span></p><p class=\"ap-en\">Exponents and logs</p><div class=\"ap-tags\"><span>增長</span><span>衰減</span><span>換底</span></div><div class=\"ap-g\"><b>怎麼補</b><dl><dt>工程用在</dt><dd>充放電、聲音、放射</dd><dt>常見毛病</dt><dd>背公式不懂意思</dd><dt>怎麼練</dt><dd>配合物理圖像看</dd><dt>大概</dt><dd>一至兩週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿電容充電的圖來學，比死背快。</p>",
+    "more": "<p>補習順序和時間為教學經驗整理，因人而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "math",
+    "tab": "math",
+    "id": "m-math4",
+    "region": "補數學",
+    "title": "微分入門",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學單元 <i>Maths topic</i></span><span class=\"ap-v tbd\">接著補</span></p><p class=\"ap-en\">Differentiation</p><div class=\"ap-tags\"><span>斜率</span><span>速度</span><span>最大值</span></div><div class=\"ap-g\"><b>怎麼補</b><dl><dt>工程用在</dt><dd>速度、加速度、優化</dd><dt>常見毛病</dt><dd>只會套，不知道在算什麼</dd><dt>怎麼練</dt><dd>用位移圖想斜率</dd><dt>大概</dt><dd>三至四週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把微分當成「變得多快」，物理好的人很快就通。</p>",
+    "more": "<p>補習順序和時間為教學經驗整理，因人而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "math",
+    "tab": "math",
+    "id": "m-math5",
+    "region": "補數學",
+    "title": "積分入門",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學單元 <i>Maths topic</i></span><span class=\"ap-v tbd\">接著補</span></p><p class=\"ap-en\">Integration</p><div class=\"ap-tags\"><span>面積</span><span>累加</span><span>做功</span></div><div class=\"ap-g\"><b>怎麼補</b><dl><dt>工程用在</dt><dd>做功、電量、重心</dd><dt>常見毛病</dt><dd>忘記常數和上下限</dd><dt>怎麼練</dt><dd>用速度圖的面積理解</dd><dt>大概</dt><dd>三至四週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>速度圖下面的面積就是路程，從這裡入手。</p>",
+    "more": "<p>補習順序和時間為教學經驗整理，因人而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "math",
+    "tab": "math",
+    "id": "m-math6",
+    "region": "補數學",
+    "title": "向量運算",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">數學單元 <i>Maths topic</i></span><span class=\"ap-v ok\">物理已學</span></p><p class=\"ap-en\">Vectors</p><div class=\"ap-tags\"><span>方向</span><span>分量</span><span>合力</span></div><div class=\"ap-g\"><b>怎麼補</b><dl><dt>工程用在</dt><dd>力、電場、導航</dd><dt>常見毛病</dt><dd>方向搞反</dd><dt>怎麼練</dt><dd>拿力學題當向量題做</dd><dt>大概</dt><dd>一週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這部分物理課已經練過，物理好的人在這裡佔便宜。</p>",
+    "more": "<p>補習順序和時間為教學經驗整理，因人而異。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc1",
+    "region": "代辦服務",
+    "title": "選科評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Free check</i></span><span class=\"ap-v ok\">評估免費</span></p><p class=\"ap-en\">Which engineering fits you</p><div class=\"ap-tags\"><span>看成績</span><span>看興趣</span><span>排次序</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>不知道選哪個工科</dd><dt>我們做</dt><dd>對照成績推薦兩三個方向和學校</dd><dt>你提供</dt><dd>各科成績、興趣、預算</dd><dt>費用</dt><dd class=\"ap-fee\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看成績單，再談專業。</p>",
+    "more": "<p>委託前先書面確認範圍和費用；學費、考試費由本人支付。未成年學生請家長一起了解和決定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%95%8F%E5%B7%A5%E7%A7%91%E9%81%B8%E7%A7%91%E3%80%82%0A%E7%8F%BE%E5%9C%A8%E8%AE%80%E4%BB%80%E9%BA%BC%E8%AA%B2%E7%A8%8B%EF%BC%88%E4%B8%AD%E5%AD%B8%E6%9C%83%E8%80%83%EF%BC%8F%E7%B5%B1%E8%80%83%EF%BC%8F%E9%AB%98%E4%B8%AD%EF%BC%89%EF%BC%9A%0A%E7%89%A9%E7%90%86%E3%80%81%E6%95%B8%E5%AD%B8%E3%80%81%E9%AB%98%E7%B4%9A%E6%95%B8%E5%AD%B8%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E5%96%9C%E6%AD%A1%E5%8B%95%E6%89%8B%E3%80%81%E7%95%AB%E5%9C%96%E9%82%84%E6%98%AF%E5%AF%AB%E7%A8%8B%E5%BC%8F%EF%BC%9A%0A%E6%83%B3%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E8%AE%80%EF%BC%9A%0A%E5%AE%B6%E9%95%B7%E6%98%AF%E5%90%A6%E4%B8%80%E8%B5%B7%E4%BA%86%E8%A7%A3%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc2",
+    "region": "代辦服務",
+    "title": "院校代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Applications</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Applications</p><div class=\"ap-tags\"><span>選校</span><span>文件</span><span>跟進</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>已定方向，想報本地或海外</dd><dt>我們做</dt><dd>排三檔學校、備文件、遞申請</dd><dt>你提供</dt><dd>成績單、身份證明、語言成績</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本地和海外可以一起報，拿到錄取再比。</p>",
+    "more": "<p>委託前先書面確認範圍和費用；學費、考試費由本人支付。未成年學生請家長一起了解和決定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%95%8F%E5%B7%A5%E7%A7%91%E9%81%B8%E7%A7%91%E3%80%82%0A%E7%8F%BE%E5%9C%A8%E8%AE%80%E4%BB%80%E9%BA%BC%E8%AA%B2%E7%A8%8B%EF%BC%88%E4%B8%AD%E5%AD%B8%E6%9C%83%E8%80%83%EF%BC%8F%E7%B5%B1%E8%80%83%EF%BC%8F%E9%AB%98%E4%B8%AD%EF%BC%89%EF%BC%9A%0A%E7%89%A9%E7%90%86%E3%80%81%E6%95%B8%E5%AD%B8%E3%80%81%E9%AB%98%E7%B4%9A%E6%95%B8%E5%AD%B8%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E5%96%9C%E6%AD%A1%E5%8B%95%E6%89%8B%E3%80%81%E7%95%AB%E5%9C%96%E9%82%84%E6%98%AF%E5%AF%AB%E7%A8%8B%E5%BC%8F%EF%BC%9A%0A%E6%83%B3%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E8%AE%80%EF%BC%9A%0A%E5%AE%B6%E9%95%B7%E6%98%AF%E5%90%A6%E4%B8%80%E8%B5%B7%E4%BA%86%E8%A7%A3%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc3",
+    "region": "代辦服務",
+    "title": "數理輔導",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Tutoring</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Maths and physics tutoring</p><div class=\"ap-tags\"><span>摸底</span><span>一對一</span><span>跟進度</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>高級數學弱，準備讀預科</dd><dt>我們做</dt><dd>先摸底，再按弱項排課</dd><dt>你提供</dt><dd>近期試卷、可上課時間</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開學前補好代數和三角，第一學期輕鬆很多。</p>",
+    "more": "<p>委託前先書面確認範圍和費用；學費、考試費由本人支付。未成年學生請家長一起了解和決定。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E5%95%8F%E5%B7%A5%E7%A7%91%E9%81%B8%E7%A7%91%E3%80%82%0A%E7%8F%BE%E5%9C%A8%E8%AE%80%E4%BB%80%E9%BA%BC%E8%AA%B2%E7%A8%8B%EF%BC%88%E4%B8%AD%E5%AD%B8%E6%9C%83%E8%80%83%EF%BC%8F%E7%B5%B1%E8%80%83%EF%BC%8F%E9%AB%98%E4%B8%AD%EF%BC%89%EF%BC%9A%0A%E7%89%A9%E7%90%86%E3%80%81%E6%95%B8%E5%AD%B8%E3%80%81%E9%AB%98%E7%B4%9A%E6%95%B8%E5%AD%B8%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E5%96%9C%E6%AD%A1%E5%8B%95%E6%89%8B%E3%80%81%E7%95%AB%E5%9C%96%E9%82%84%E6%98%AF%E5%AF%AB%E7%A8%8B%E5%BC%8F%EF%BC%9A%0A%E6%83%B3%E5%9C%A8%E5%93%AA%E5%80%8B%E5%9C%8B%E5%AE%B6%E8%AE%80%EF%BC%9A%0A%E5%AE%B6%E9%95%B7%E6%98%AF%E5%90%A6%E4%B8%80%E8%B5%B7%E4%BA%86%E8%A7%A3%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>數學輕重按常見課程內容比較，各校不同。學校要求和學費以校方最新公布為準。核對：2026-12-27。</p>"
+ }
+}

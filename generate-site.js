@@ -193,6 +193,7 @@ require('./scripts/render-card-service.cjs')('child-english');
 require('./scripts/render-card-service.cjs')('australia-482-progress');
 require('./scripts/render-biomedical-engineering.cjs');
 require('./scripts/render-electrical-engineering.cjs');
+require('./scripts/render-rule-page.cjs')('engineering-choice');
 require('./scripts/render-anthropology.cjs');
 require('./scripts/render-sports-leisure.cjs');
 require('./scripts/render-finance.cjs');
