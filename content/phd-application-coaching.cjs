@@ -71,6 +71,7 @@ html:root body:is(body,#otc-compact-layout) .phd-layout .cd .cd-search:focus{fon
 
 <div class="phd-layout">
 <section class="phd-intro"><div><p class="phd-kicker">博士申請輔導</p><h2>服務內容</h2><p>選校、文書、面試及錄取跟進，按申請進度安排輔導。</p></div><a class="phd-button" href="${wa}">立即諮詢 <span aria-hidden="true">↗</span></a></section>
+${renderStudyNote(a.prospectNote)}
 ${ppLabels(renderCardDirectory(a.directory))}
 <section id="insar-phd" class="phd-row" aria-labelledby="insar-phd-title">
 <div class="phd-label"><h2 id="insar-phd-title">InSAR 全獎博士與簽證</h2></div>
