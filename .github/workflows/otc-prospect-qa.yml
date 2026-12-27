@@ -1,0 +1,37 @@
+name: OTC targeted prospect QA
+on:
+  push:
+    branches:
+      - codex/otc-threads-dec27-safari-theatre-qa
+permissions:
+  contents: read
+jobs:
+  targeted-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Render source and verify covers
+        run: |
+          node --check content/travel-planning.cjs
+          node --check content/subject-study-hub.cjs
+          python3 scripts/check-herald-share.py content/travel-planning.json
+      - name: Install browser test dependency outside repository
+        run: |
+          mkdir -p /tmp/otc-qa
+          npm install --prefix /tmp/otc-qa --no-package-lock playwright@1.62.1
+          /tmp/otc-qa/node_modules/.bin/playwright install --with-deps chromium
+      - name: Check anchors and layouts at four viewport widths
+        run: |
+          python3 -m http.server 8765 >/tmp/otc-qa-server.log 2>&1 &
+          export NODE_PATH=/tmp/otc-qa/node_modules
+          node scripts/otc-prospect-qa.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: targeted-prospect-qa
+          path: /tmp/otc-qa/screenshots/
+          if-no-files-found: warn
