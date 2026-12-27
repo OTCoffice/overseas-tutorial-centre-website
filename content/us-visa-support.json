@@ -126,11 +126,23 @@
         "tab": "border",
         "region": "入境急件",
         "title": "逾期停留",
-        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">待過頭了 <i>Overstay</i></span><span class=\"ap-v no\">算天數</span></p><p class=\"ap-en\">180 days · 1 year</p><div class=\"ap-tags\"><span>一天也算</span><span>三年</span><span>十年</span></div><div class=\"ap-g\"><b>後果</b><dl><dt>任何逾期</dt><dd class=ap-no>原簽證自動失效</dd><dt>超過 180 天</dt><dd class=ap-no>離境後三年不能入境</dd><dt>滿一年</dt><dd class=ap-no>離境後十年不能入境</dd><dt>再申請</dt><dd class=ap-fee>一般要回國籍國辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離境本身可能觸發禁入期，走之前先請律師算清楚。</p>",
-        "more": "<p>超過 I-94 准許的期限，簽證即告失效，日後一般須在國籍國申請。單次非法停留超過 180 天但不足一年、自行離境的，三年內不能入境；滿一年或以上的為十年。D/S 身份的學生計算方法不同，未滿 18 歲等情況有例外。</p><p class=\"cd-src\">來源：美國移民局及天普大學國際辦公室。中文摘要，非官方譯文；核對日期 2026-12-24。能否入境由口岸官員決定，以官方最新公布為準。</p>",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">逾期停留 <i>Overstay</i></span><span class=\"ap-v tbd\">逐項核對</span></p><p class=\"ap-en\">Status · Authorized stay · Unlawful presence</p><div class=\"ap-tags\"><span>I-94</span><span>D/S</span><span>例外</span></div><div class=\"ap-g\"><b>先分清</b><dl><dt>逾期停留</dt><dd>先查獲准期限或 D/S</dd><dt>非法停留</dt><dd>與違反身分規定不是同一概念</dd><dt>禁入期</dt><dd>按法律門檻、離境情況及例外判斷</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離境本身可能觸發法律後果；個案先讓美國移民律師核對。</p>",
+        "more": "<p>USCIS 所稱 unlawful presence 指未經准許入境或假釋而在美停留，或已超過獲准停留期間。三年禁入通常涉及單次停留累積超過 180 天但不足一年非法停留、在遣返程序開始前離境，並於離境後三年內再申請入境；滿一年或以上非法停留而離境，另有十年禁入規定。法律存在例外；F-1 的 I-94 標記 D/S（duration of status）不等於固定截止日，需根據完整紀錄判斷。身分、獲准停留、非法停留及簽證有效性應分開判斷。</p><p><a href=\"https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility\" target=\"_blank\" rel=\"noopener\">USCIS：非法停留與禁入</a>；<a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/glossary.html\" target=\"_blank\" rel=\"noopener\">美國國務院：簽證術語</a>；<a href=\"https://www.uscis.gov/I-539\" target=\"_blank\" rel=\"noopener\">USCIS：I-539</a>。</p><p class=\"cd-src\">來源：USCIS 與美國國務院；個案需由具資格的美國移民律師判斷。中文摘要，非官方譯文；核對日期 2026-12-27。</p>",
         "primary": {
           "label": "官方說明",
           "href": "https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility"
+        }
+      },
+      {
+        "id": "border-i539-esta",
+        "tab": "border",
+        "region": "入境急件",
+        "title": "轉換身分",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">I-539 與 ESTA <i>Change of status</i></span><span class=\"ap-v tbd\">逐項核對</span></p><p class=\"ap-en\">F-1 · D/S · I-539 · ESTA</p><div class=\"ap-tags\"><span>拒簽</span><span>拒入境</span><span>逾期</span></div><div class=\"ap-g\"><b>先分清</b><dl><dt>I-539</dt><dd>境內延長或轉換非移民身分申請</dd><dt>ESTA</dt><dd>免簽旅行授權，官方問題逐項核對</dd><dt>F-1 / D/S</dt><dd>須核查完整身分和停留紀錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>I-539 被拒不等同於領館拒簽或口岸拒入境，也不代表一定有或沒有逾期。</p>",
+        "more": "<p>例如 F-1 學生在獲准停留期間遞交 I-539，審理中離境，並於境外收到拒絕通知。I-539 的境內身分申請被拒，本身不是使領館拒發簽證或口岸拒入境；但仍須核對 ESTA 當前問題的完整措辭及其他歷史事件。及時遞交申請、審理期間停留、離境日期、拒絕原因及 F-1 身分紀錄，均會影響判斷，不能單憑 pending 或 denied 選 Yes 或 No。</p><p>準備 I-94（尤其 D/S）、I-20／SEVIS 紀錄、I-539 收件及拒絕通知、離境證明、簽證與口岸入境紀錄。請具資格美國移民律師判斷後再如實填寫，不保證 ESTA 獲批或入境。</p><p><a href=\"https://esta.cbp.dhs.gov/\" target=\"_blank\" rel=\"noopener\">CBP：ESTA 官方網站</a>；<a href=\"https://www.uscis.gov/I-539\" target=\"_blank\" rel=\"noopener\">USCIS：I-539</a>；<a href=\"https://www.uscis.gov/laws-and-policy/other-resources/unlawful-presence-and-inadmissibility\" target=\"_blank\" rel=\"noopener\">USCIS：非法停留</a>。</p><p class=\"cd-src\">來源：CBP ESTA 及 USCIS。中文摘要，非官方譯文；核對日期 2026-12-27。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://esta.cbp.dhs.gov/"
         }
       },
       {

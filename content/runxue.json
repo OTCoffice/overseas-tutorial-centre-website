@@ -30,7 +30,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-09",
+ "updated": "2026-12-27",
  "feeScope": "初評免費。各路線的材料、投遞、簽證協助按專頁列明內容和費用，開始前書面報價。OTC 不包崗位、不保證錄取、簽證或居留。",
  "thirdPartyCosts": "語言課程及考試、學歷認證翻譯、簽證費、機票、保險及生活費由本人支付。",
  "outcomes": "錄取、崗位、簽證和居留分別由學校、僱主及各國移民部門決定。",
@@ -677,6 +677,21 @@
     "primary": {
      "label": "查看專頁",
      "href": "/zh/services/us-eb3-other-workers/"
+    }
+   }
+  ],
+  [
+   "學歷轉身",
+   "成年重啟",
+   "路線規劃",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">成年重啟 <i>Mature applicants</i></span><span class=\"ap-v tbd\">逐項核對</span></p><p class=\"ap-en\">Study · Train · Work</p><div class=\"ap-tags\"><span>成年留學</span><span>職訓</span><span>履歷空檔</span></div><div class=\"ap-g\"><b>先分清</b><dl><dt>升學</dt><dd>先核對學歷、英語及課程先修要求</dd><dt>職訓／就業</dt><dd>視地區、資格和合法工作路徑</dd><dt>無正式工作</dt><dd>如實整理現有經驗和技能，不虛構履歷</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>33 歲沒有正式工作經驗，不代表沒有升學或技能培訓路線，也不代表一定獲簽或可移居。</p>",
+   {
+    "id": "adult-restart",
+    "chips": [],
+    "more": "<p>先分開學歷轉身、技能職訓與就業／移民三種目標，評估現有學歷、英語、技能、預算和時間；無正式工作經驗者可如實整理學習、義工、照護、項目或自學經歷（如確實具備），不要編造工作紀錄。英國成熟學生申請是例子：院校可能接受不同資格或相關經歷，具體科目要求和入學由院校決定。可查看 Access to HE、Foundation 等選項是否適合。</p><p>如需英國 Student visa，須另行核對合資格辦學機構、CAS、英語、資金及其他要求。升學不等於取得工作或永久居留，移民、工作資格和簽證應另行核對。不適宜只憑年齡及工作年資承諾任何路線。</p><p><a href=\"https://www.ucas.com/applying/applying-to-university/mature-students/mature-students-your-qualifications\" target=\"_blank\" rel=\"noopener\">UCAS：Mature student qualifications</a>；<a href=\"https://www.gov.uk/student-visa\" target=\"_blank\" rel=\"noopener\">GOV.UK：Student visa</a>。</p><p class=\"cd-src\">來源：UCAS 與 GOV.UK，院校和簽證條件以官方最新規定為準。中文摘要，非官方譯文；核對日期 2026-12-27。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/student-visa"
     }
    }
   ],

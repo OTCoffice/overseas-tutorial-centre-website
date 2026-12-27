@@ -49,7 +49,7 @@
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-16",
+ "updated": "2026-12-27",
  "feeScope": "按科目、程度和課時，評估後逐課程報價；確認課時及費用後才開始。",
  "thirdPartyCosts": "教材、考試報名及其他第三方費用另計。",
  "outcomes": "輔導以學生理解、練習和自行完成為原則；OTC 不代寫作業、不代考、不提供可直接提交的答案，也不保證成績或錄取。",
@@ -471,6 +471,21 @@
    "<p class=\"ap-top\"><span class=\"ap-uni\">交稿管理 <i>Deadline routines</i></span><span class=\"ap-v ok\">可輔導</span></p><p class=\"ap-en\">Work back from due dates</p><div class=\"ap-tags\"><span>倒推</span><span>初稿</span><span>緩衝</span></div><div class=\"ap-g\"><b>輔導內容</b><dl><dt>做法</dt><dd>由交稿日倒推大綱、初稿、修改</dd><dt>緩衝</dt><dd>最少留三天</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最後一晚才寫，再會寫也沒用。</p>",
    {
     "chips": []
+   }
+  ],
+  [
+   "學習管理",
+   "小組評核",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">KCL 小組評核 <i>Group assessment</i></span><span class=\"ap-v tbd\">逐項核對</span></p><p class=\"ap-en\">KEATS · Attendance</p><div class=\"ap-tags\"><span>分組</span><span>出勤</span><span>請假</span></div><div class=\"ap-g\"><b>先分清</b><dl><dt>課程資料</dt><dd>KEATS assessment brief、rubric、課表</dd><dt>小組作業</dt><dd>確認分組、討論、個人貢獻及到場要求</dd><dt>請假</dt><dd>向 faculty 書面申請，不是自動獲批</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開學首週可能分組或有課堂參與要求，先核實時間，不要只看最終交稿日。</p>",
+   {
+    "id": "kcl-group-assessment",
+    "chips": [],
+    "more": "<p>King’s College London 要求參與課程所需的教學、評核、小組活動，及使用 KEATS 學習資料。評分及出勤要求以每門 module 的 assessment brief、rubric、課表及通知為準。即使最終是小組簡報，開學首週也可能分組或分工。</p><p>先在 KEATS 查 module code、assessment brief、出勤和分組安排，向 module leader 或 programme office 確認。短期缺席應向 faculty 電郵申報原因與日期，依程序等待批准；若涉及評核期間，按 mitigating circumstances 流程處理。批准的缺席仍可能記錄在 UKVI 出勤及監管紀錄，不能把批准視為自動免除其他義務。</p><p><a href=\"https://self-service.kcl.ac.uk/article/KA-02168/en-us\" target=\"_blank\" rel=\"noopener\">KCL：Attendance and engagement</a>；<a href=\"https://self-service.kcl.ac.uk/article/KA-02223/en-us\" target=\"_blank\" rel=\"noopener\">KCL：Short authorised absence</a>。</p><p class=\"cd-src\">來源：KCL Student Services；OTC 只提供學習管理及輔導，不代做評核，不保證請假批准。中文摘要，非官方譯文；核對日期 2026-12-27。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://self-service.kcl.ac.uk/article/KA-02168/en-us"
+    }
    }
   ],
   [
