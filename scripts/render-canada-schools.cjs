@@ -10,3 +10,10 @@ const entry=`<section class="band" id="canada-school-entry"><h2>中小學留學<
 ca=ca.includes('id="canada-school-entry"')?ca.replace(/<section class="band" id="canada-school-entry">[\s\S]*?<\/section>/,entry):ca.replace('<footer class="site-footer">',entry+'<footer class="site-footer">');fs.writeFileSync('zh/countries/canada/index.html',ca);
 fs.writeFileSync('zh/services/index.html',require('../content/service-desk.cjs')());
 console.log('Canada: public board guide, private school directory and application service rendered and indexed.');
+
+// Keep the Canada study service boundary and official source after regeneration.
+const caScope=fs.readFileSync(path.join(root,"content/canada-service-scope.html"),"utf8").trim();
+const caPage=path.join(root,"zh/countries/canada/index.html");
+let caHtml=fs.readFileSync(caPage,"utf8").replace(/<details id="canada-service-scope"[\s\S]*?<\/details>/g,"");
+if(!caHtml.includes('<footer class="site-footer"')) throw Error("Canada page footer missing");
+fs.writeFileSync(caPage,caHtml.replace('<footer class="site-footer"',caScope+'<footer class="site-footer"'));
