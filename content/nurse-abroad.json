@@ -2,8 +2,8 @@
  "slug": "nurse-abroad",
  "path": "/zh/services/nurse-abroad/",
  "name": "護士出國",
- "sub": "英國・愛爾蘭・紐西蘭・澳洲・加拿大・美國・中東・德國",
- "summary": "查各地註冊要求、醫院招聘條件及英國單人生活預算。持護理大專學歷者可另比較 11 所英國大學的升本課程。",
+ "sub": "英國・愛爾蘭・德國・紐西蘭・澳洲・加拿大・美國・中東",
+ "summary": "查各地註冊要求、醫院招聘條件及英國單人生活預算。持護理大專學歷者可另比較 11 所英國大學的升本課程。德國認可、起薪和永居條件另列一區。",
  "summaryZh": "海外註冊護士可否直接應徵醫院？比較英國、澳洲、加拿大和美國的註冊、考試及工作權，以英格蘭 NHS 薪金和 Sheffield 一房租金試算每月預算。另列 11 所英國大學護理升本課程及其他地區的執業途徑。",
  "audience": "國內在職或剛畢業的護士，想出國當註冊護士並長期留下，還沒決定去哪個國家的人。",
  "items": [
@@ -87,7 +87,7 @@
    "怎麼選",
    "推薦順序",
    "全球",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 建議 <i>Our pick</i> <i>Best value for Chinese nurses</i></span><span class=\"ap-v ok\">英愛紐</span></p><p class=\"ap-en\">English-speaking first</p><div class=\"ap-tags\"><span>英語國家</span><span>一考多用</span><span>核對合約</span></div><div class=\"ap-g\"><b>性價比排序</b><dl><dt>第一</dt><dd class=ap-yes>英國按職位查臨床經驗</dd><dt>第二</dt><dd class=ap-yes>愛爾蘭按工簽類別查續期</dd><dt>第三</dt><dd class=ap-yes>紐西蘭查綠名單職位條件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對三地認可的考試形式及各項分數。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 建議 <i>Our pick</i> <i>Best value for Chinese nurses</i></span><span class=\"ap-v ok\">英愛紐</span></p><p class=\"ap-en\">English-speaking first</p><div class=\"ap-tags\"><span>英語國家</span><span>一考多用</span><span>核對合約</span></div><div class=\"ap-g\"><b>性價比排序</b><dl><dt>第一</dt><dd class=ap-yes>英國按職位查臨床經驗</dd><dt>第二</dt><dd class=ap-yes>愛爾蘭按工簽類別查續期</dd><dt>第三</dt><dd class=ap-yes>紐西蘭查綠名單職位條件</dd><dt>有德語底子</dt><dd class=ap-yes>德國，認可須 B2，不用考雅思</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對三地認可的考試形式及各項分數。</p>",
    {
     "chips": []
    }
@@ -96,7 +96,7 @@
    "怎麼選",
    "不推薦",
    "全球",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">慎選 <i>Think twice</i> <i>Higher cost or language barrier</i></span><span class=\"ap-v no\">要慎重</span></p><p class=\"ap-en\">Small-language countries</p><div class=\"ap-tags\"><span>小語種</span><span>長時間</span><span>高成本</span></div><div class=\"ap-g\"><b>原因</b><dl><dt>德國、日本</dt><dd class=ap-no>要學到 B2／N1</dd><dt>澳加</dt><dd class=ap-tbd>按註冊途徑及省份查考試</dd><dt>中東</dt><dd class=ap-tbd>另查各地居留規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>為移民去學小語種很難，先走英語國家。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">慎選 <i>Think twice</i> <i>Higher cost or language barrier</i></span><span class=\"ap-v no\">要慎重</span></p><p class=\"ap-en\">Small-language countries</p><div class=\"ap-tags\"><span>小語種</span><span>長時間</span><span>高成本</span></div><div class=\"ap-g\"><b>原因</b><dl><dt>日本</dt><dd class=ap-no>要學到 N1</dd><dt>澳加</dt><dd class=ap-tbd>按註冊途徑及省份查考試</dd><dt>中東</dt><dd class=ap-tbd>另查各地居留規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>為移民去學小語種很難，先走英語國家。</p>",
    {
     "chips": []
    }
@@ -455,6 +455,62 @@
    }
   ],
   [
+   "德國",
+   "德國認可",
+   "德國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入行路線 <i>Recognition</i></span><span class=\"ap-v ok\">國內護士首選</span></p><p class=\"ap-en\">Recognition of foreign nursing training</p><div class=\"ap-tags\"><span>有護理學歷</span><span>不用重讀</span><span>全國有效</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合誰</dt><dd>國內護理畢業、有護士執照</dd><dt>德語</dt><dd class=ap-score>認可須 B2</dd><dt>時間</dt><dd>先審材料，有差距再補</dd><dt>拿到</dt><dd class=ap-yes>德國正式護士執照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內讀過護理的走這條，不必再讀三年。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gesetze-im-internet.de/pflbg/__40.html"
+    },
+    "more": "<p>第三國護理學歷與德國培訓沒有重大差別的，予以認可；有差別的，本人在知識考試和最長三年的適應培訓之間自選。條文沒有按國籍排除任何國家。在一個州拿到的認可，全國有效。</p><p class=\"cd-src\">來源：德國《護理職業法》第 40 條、Make it in Germany；核對日期 2026-12-27。以官方最新公布為準。 <a href=\"/zh/nursing/germany/\">延伸閱讀</a></p>"
+   }
+  ],
+  [
+   "德國",
+   "認可夥伴",
+   "德國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">入行路線 <i>Recognition partnership</i></span><span class=\"ap-v ok\">A2 可先去</span></p><p class=\"ap-en\">Anerkennungspartnerschaft</p><div class=\"ap-tags\"><span>先有合同</span><span>邊做邊辦</span><span>最長三年</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合誰</dt><dd>有兩年以上職業學歷或大學學位</dd><dt>德語</dt><dd class=ap-score>入境 A2</dd><dt>時間</dt><dd>首簽最長一年，合計三年</dd><dt>拿到</dt><dd class=ap-yes>先做助理，認可後轉護士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>德語不到 B2 又已經有德國雇主的，看這條。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.make-it-in-germany.com/de/arbeiten-in-deutschland/gefragte-berufe/pflegefachkraefte"
+    },
+    "more": "<p>申請人須有國家承認、至少兩年的職業學歷或大學學位，已簽德國工作合同，並與雇主訂立認可夥伴協議；德語要求 A2。可在認可完成前入境工作。</p><p class=\"cd-src\">來源：Make it in Germany；核對日期 2026-12-27。以官方最新公布為準。 <a href=\"/zh/nursing/germany/\">延伸閱讀</a></p>"
+   }
+  ],
+  [
+   "德國",
+   "德國起薪",
+   "德國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公立薪級 <i>P7</i></span><span class=\"ap-v ok\">P7</span></p><p class=\"ap-en\">Pflegefachkraft</p><div class=\"ap-tags\"><span>有執照</span><span>全職</span><span>起步級</span></div><div class=\"ap-g\"><b>每月稅前</b><dl><dt>崗位</dt><dd>拿到執照的護士</dd><dt>起薪</dt><dd class=ap-fee>€3,510</dd><dt>封頂</dt><dd class=ap-fee>€4,305</dd><dt>年終獎</dt><dd>約 90%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>認可前後起薪差約 €600，早辦早加薪。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.haufe.de/oeffentlicher-dienst/personal-tarifrecht/entgelttabellen/entgelttabelle-pflegedienst_144_520148.html"
+    },
+    "more": "<p>公立醫院及市屬養老機構護理薪級表，2026 年 5 月 1 日至 2027 年 3 月 31 日有效，全職月薪稅前。另有護理津貼、輪班津貼 100 歐元及三班輪轉津貼 250 歐元等。年終獎金為月薪的比例。</p><p class=\"cd-src\">來源：Haufe 公布的 TVöD 護理薪級表、公務員資訊網；核對日期 2026-12-27。以官方最新公布為準。 <a href=\"/zh/nursing/germany/\">延伸閱讀</a></p>"
+   }
+  ],
+  [
+   "德國",
+   "德國永居",
+   "德國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">後續身份 <i>§ 18c</i></span><span class=\"ap-v ok\">可申請</span></p><p class=\"ap-en\">Settlement permit</p><div class=\"ap-tags\"><span>三年</span><span>36 個月</span><span>保險</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>年期</dt><dd class=ap-score>三年；在德國讀完培訓的兩年</dd><dt>德語</dt><dd class=ap-score>B1</dd><dt>另須</dt><dd>繳滿養老保險，有工作和住房</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>養老保險別斷，三年要繳滿 36 個月。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html"
+    },
+    "more": "<p>持技術人才居留滿三年並繳滿 36 個月養老保險，可申請永居；在德國完成培訓或大學的，縮短為兩年及 24 個月。另須達到足夠德語及其他一般條件。</p><p class=\"cd-src\">來源：《居留法》第 18c 條；核對日期 2026-12-27。以官方最新公布為準。 <a href=\"/zh/nursing/germany/\">延伸閱讀</a></p>"
+   }
+  ],
+  [
    "紐西蘭",
    "紐西蘭護士",
    "紐西蘭",
@@ -543,19 +599,6 @@
    "<p class=\"ap-top\"><span class=\"ap-uni\">跳板 <i>Gulf states</i> <i>Employment and residence terms</i></span><span class=\"ap-v tbd\">過渡</span></p><p class=\"ap-en\">Stepping stone</p><div class=\"ap-tags\"><span>核對稅項</span><span>合約制</span><span>查居留</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>收入</dt><dd class=ap-yes>按工作地核對稅後薪金</dd><dt>身份</dt><dd class=ap-no>查清合約結束後的居留安排</dd><dt>用途</dt><dd class=ap-tbd>攢英語環境經驗</dd></dl></div><p class=\"ap-hl\"><b>提示：</b>簽約前查清住宿、津貼及工作許可的期限。</p>",
    {
     "chips": []
-   }
-  ],
-  [
-   "其他國家",
-   "德國護士",
-   "德國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">語言難 <i>Germany</i> <i>Recognition with German B2</i></span><span class=\"ap-v no\">不推薦</span></p><p class=\"ap-en\">Small-language route</p><div class=\"ap-tags\"><span>德語 B2</span><span>學歷認可</span><span>知識考試</span></div><div class=\"ap-g\"><b>重點</b><dl><dt>語言</dt><dd class=ap-no>德語 B2</dd><dt>認可</dt><dd class=ap-tbd>學歷認可或補考</dd><dt>身份</dt><dd class=ap-yes>技術工簽可轉永居</dd></dl></div><p class=\"ap-hl\"><b>提示：</b>德語要學到 B2 太難，不建議為移民專門學。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "查看專頁",
-     "href": "/zh/nursing/germany/"
-    }
    }
   ],
   [

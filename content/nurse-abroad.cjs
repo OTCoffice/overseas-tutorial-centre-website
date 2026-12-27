@@ -9,12 +9,12 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/runxue/">潤學合集</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/runxue/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['怎麼選', '雅思用途', '護理升本', '英國', '愛爾蘭', '紐西蘭', '澳洲', '其他國家', '服務內容'].map(t => ({ id: t, label: t }));
+  const tabs = ['怎麼選', '雅思用途', '護理升本', '英國', '愛爾蘭', '德國', '紐西蘭', '澳洲', '其他國家', '服務內容'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], { group: c[0], ...(c[4] || {}) }));
-  const groups = [['怎麼選','先定英文，再按學歷和經驗選國家','pick'],['雅思用途','大專護士考了雅思能做什麼','ielts'],['護理升本','英國一年讀完本科，收海外護理大專','topup'],['英國','NMC 註冊及 NHS 薪級','uk'],['愛爾蘭','NMBI 註冊及工作許可','ie'],['紐西蘭','學歷、經驗及綠名單條件','nz'],['澳洲','先確認註冊途徑及考試','au'],['其他國家','加拿大、中東、德國','more'],['服務內容','初評免費','otc']].map(([id, desc, x]) => ({ id, label: id, desc, anchor: 'sec-' + x }));
+  const groups = [['怎麼選','先定英文，再按學歷和經驗選國家','pick'],['雅思用途','大專護士考了雅思能做什麼','ielts'],['護理升本','英國一年讀完本科，收海外護理大專','topup'],['英國','NMC 註冊及 NHS 薪級','uk'],['愛爾蘭','NMBI 註冊及工作許可','ie'],['德國','學歷認可、起薪及永居','de'],['紐西蘭','學歷、經驗及綠名單條件','nz'],['澳洲','先確認註冊途徑及考試','au'],['其他國家','加拿大、中東','more'],['服務內容','初評免費','otc']].map(([id, desc, x]) => ({ id, label: id, desc, anchor: 'sec-' + x }));
   const dir = renderCardDirectory({
-    title: '各國對比', subtitle: '雅思用途、大專護理升本，以及英國、愛爾蘭、紐西蘭、澳洲、加拿大、中東、德國；按頁籤篩選，或搜尋關鍵詞。',
+    title: '各國對比', subtitle: '雅思用途、大專護理升本，以及英國、愛爾蘭、德國、紐西蘭、澳洲、加拿大、中東；按頁籤篩選，或搜尋關鍵詞。',
     searchPlaceholder: '搜尋 雅思、升本、永居', groupTitle: '各國對比',
     tabs, groups, tipLabel: '先說清楚', tip: '入學和護士註冊各有英語要求。報考前核對認可考試、單項分數及成績有效期。',
     cards
