@@ -3,22 +3,22 @@
  "path": "/zh/services/summer-research/",
  "file": "zh/services/summer-research/index.html",
  "slug": "summer-research",
- "checked": "2026-12-22",
- "titleZh": "暑期研究｜2027 本科生海外暑研 44 個項目：加州理工、麻省理工、歐洲核子中心，津貼與截止日｜海外督導 OTC",
- "summaryZh": "2027 年本科生海外暑期研究 44 個可申請項目中文卡片：美國、加拿大、歐洲、亞洲、中東、日本，列津貼、期間、收什麼學生及截止日，另列 7 個今年已截止項目。代辦費評估報價。",
- "shareImageZh": "/assets/social/summer-research-share-20261222.png",
- "socialImageVersion": "v=20261222-1",
+ "checked": "2026-12-27",
+ "titleZh": "暑期研究｜2027 海外暑研 53 個項目：理工、生物、法律、經濟社會、歷史藝術，津貼與截止日｜海外督導 OTC",
+ "summaryZh": "2027 年本科生、碩士生海外暑期研究 53 個可申請項目：計算機、數理、天文、生物、化學、法律、經濟社會、歷史藝術，逐項列津貼、期間、對象及截止日，另列 10 個今年已截止項目（含蘇黎世理工）。代辦費評估報價。",
+ "shareImageZh": "/assets/social/summer-research-share-20261227.png",
+ "socialImageVersion": "v=20261227-1",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "暑期研究",
- "open": 44,
+ "open": 53,
  "directory": {
   "title": "項目目錄",
-  "subtitle": "2027 年暑假 44 個可申請項目，另列 7 個今年已截止。先看「對象」一欄再選；代辦費評估報價。",
-  "searchPlaceholder": "學校、專業、國家",
+  "subtitle": "2027 年暑假 53 個可申請項目，另列 10 個今年已截止。先按學科選，再看津貼和截止日；代辦費評估報價。",
+  "searchPlaceholder": "學校、學科、國家",
   "tipLabel": "先說結論",
-  "tip": "麻省理工只收在美國讀大學的學生。在臺灣、香港、大陸讀書的，看加州理工、洛克菲勒、羅徹斯特和歐洲的項目。",
+  "tip": "多數項目一月截止。津貼由主辦方發，有的包住宿、有的要從津貼裡付房租，逐項看清楚。麻省理工只收在美國讀大學的學生。",
   "groupTitle": "全部項目",
   "tabs": [
    {
@@ -62,14 +62,21 @@
    {
     "id": "route",
     "label": "在哪讀書",
-    "desc": "能不能申，先看你現在在哪個國家讀大學",
+    "desc": "能不能申，先看現在在哪個國家讀大學",
     "heroNote": "",
     "anchor": "sec-route"
    },
    {
+    "id": "disc",
+    "label": "按學科",
+    "desc": "文科、法律、藝術也有；先找專業，再看津貼和截止日",
+    "heroNote": "",
+    "anchor": "sec-disc"
+   },
+   {
     "id": "usw",
     "label": "收海外生",
-    "desc": "在臺灣、香港、大陸等地讀大學也可以申",
+    "desc": "在臺灣、香港、大陸等地讀大學也收",
     "heroNote": "",
     "anchor": "sec-usw"
    },
@@ -90,7 +97,7 @@
    {
     "id": "euw",
     "label": "各國可申",
-    "desc": "歐洲研究所及大學，多數有津貼",
+    "desc": "理工、生物、法律、經濟社會，多數有津貼",
     "heroNote": "",
     "anchor": "sec-euw"
    },
@@ -138,10 +145,24 @@
    },
    {
     "id": "svc",
-    "label": "委託服務",
-    "desc": "收費、免費初評、相關專頁",
+    "label": "代辦方案",
+    "desc": "單項、組合、全程、明年預約，四選一",
     "heroNote": "",
     "anchor": "sec-svc"
+   },
+   {
+    "id": "svcw",
+    "label": "代辦項目",
+    "desc": "每一步都能單獨委託",
+    "heroNote": "",
+    "anchor": "sec-svcw"
+   },
+   {
+    "id": "svcl",
+    "label": "相關專頁",
+    "desc": "日本、韓國、博士、藝術",
+    "heroNote": "",
+    "anchor": "sec-svcl"
    }
   ],
   "cards": [
@@ -152,8 +173,8 @@
     "region": "在哪讀書",
     "title": "海外在讀",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺港澳、大陸、東南亞 <i>Enrolled outside the US</i></span><span class=\"ap-v ok\">選擇最多</span></p><p class=\"ap-en\">Open to students worldwide</p><div class=\"ap-tags\"><span>看學籍</span><span>不看護照</span><span>本科在讀</span></div><div class=\"ap-g\"><b>可以申</b><dl><dt>美國</dt><dd class=\"ap-yes\">加州理工、洛克菲勒、羅徹斯特等 6 個</dd><dt>歐洲</dt><dd class=\"ap-yes\">維也納、日內瓦、海德堡、赫爾辛基</dd><dt>麻省理工</dt><dd class=\"ap-no\">不收，須在美國大學就讀</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人在臺灣、香港或大陸讀大學，先看收各國學生的項目，不要把時間花在麻省理工。</p>",
-    "more": "<h4>說明</h4><p>麻省理工暑期研究只收目前就讀於美國境內院校的本科生；國際生若在美國院校全日制就讀可以申，在海外院校讀學士的學生及交換生不可以。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p><ul><li><a href=\"https://oge.mit.edu/msrp/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener\">麻省理工研究生教育處：常見問題</a></li></ul>"
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺港澳、大陸、東南亞 <i>Enrolled outside the US</i></span><span class=\"ap-v ok\">選擇最多</span></p><p class=\"ap-en\">Open to students worldwide</p><div class=\"ap-tags\"><span>看學籍</span><span>不看護照</span><span>本科在讀</span></div><div class=\"ap-g\"><b>能申</b><dl><dt>美國</dt><dd class=\"ap-yes\">加州理工、洛克菲勒、羅徹斯特等 9 個</dd><dt>歐洲</dt><dd class=\"ap-yes\">維也納、日內瓦、海德堡、赫爾辛基</dd><dt>麻省理工</dt><dd class=\"ap-no\">不收，須在美國大學就讀</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人在臺灣、香港或大陸讀大學，先看收各國學生的項目，不要把時間花在麻省理工。</p>",
+    "more": "<h4>說明</h4><p>麻省理工暑期研究只收目前就讀於美國境內院校的本科生；國際生若在美國院校全日制就讀也收，在海外院校讀學士的學生及交換生不收。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p><ul><li><a href=\"https://oge.mit.edu/msrp/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener\">麻省理工研究生教育處：常見問題</a></li></ul>"
    },
    {
     "group": "route",
@@ -162,7 +183,7 @@
     "region": "在哪讀書",
     "title": "美國在讀",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國大學全日制學生 <i>Enrolled in the US</i></span><span class=\"ap-v ok\">全部可看</span></p><p class=\"ap-en\">Full-time at a US institution</p><div class=\"ap-tags\"><span>F-1 學生</span><span>本科在讀</span><span>看校外許可</span></div><div class=\"ap-g\"><b>可以多申</b><dl><dt>只限在美</dt><dd class=\"ap-yes\">麻省理工、史丹佛、洛杉磯數學所</dd><dt>癌症中心</dt><dd class=\"ap-yes\">持有效簽證可申</dd><dt>工作許可</dt><dd class=\"ap-tbd\">先問學校國際處 CPT 等安排</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在美國讀本科的國際生，麻省理工等四個限在美學生的項目都值得試。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">美國大學全日制學生 <i>Enrolled in the US</i></span><span class=\"ap-v ok\">全部可看</span></p><p class=\"ap-en\">Full-time at a US institution</p><div class=\"ap-tags\"><span>F-1 學生</span><span>本科在讀</span><span>看校外許可</span></div><div class=\"ap-g\"><b>多申幾個</b><dl><dt>只限在美</dt><dd class=\"ap-yes\">麻省理工、史丹佛、洛杉磯數學所</dd><dt>癌症中心</dt><dd class=\"ap-yes\">持有效簽證可申</dd><dt>工作許可</dt><dd class=\"ap-tbd\">先問學校國際處 CPT 等安排</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在美國讀本科的國際生，麻省理工等四個限在美學生的項目都值得試。</p>",
     "more": "<h4>說明</h4><p>領薪或津貼的校外研究，國際生一般要先向本校國際學生辦公室確認身份許可。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p><ul><li><a href=\"https://oge.mit.edu/msrp/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener\">麻省理工研究生教育處：常見問題</a></li></ul>"
    },
    {
@@ -172,7 +193,7 @@
     "region": "在哪讀書",
     "title": "英歐在讀",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英國、歐盟等地大學學生 <i>Enrolled in Europe</i></span><span class=\"ap-v ok\">多五個點</span></p><p class=\"ap-en\">European Higher Education Area</p><div class=\"ap-tags\"><span>看學籍</span><span>大二為主</span><span>生命科學</span></div><div class=\"ap-g\"><b>安進歐洲項目</b><dl><dt>可選</dt><dd class=\"ap-yes\">劍橋、卡羅琳斯卡、巴斯德、慕尼黑、蘇黎世</dd><dt>年級</dt><dd>三年制讀大二；四年制讀大二或大三</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在英國讀大二的同學，可以用這個計劃去劍橋做八週研究。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英國、歐盟等地大學學生 <i>Enrolled in Europe</i></span><span class=\"ap-v ok\">多五個點</span></p><p class=\"ap-en\">European Higher Education Area</p><div class=\"ap-tags\"><span>看學籍</span><span>大二為主</span><span>生命科學</span></div><div class=\"ap-g\"><b>安進歐洲項目</b><dl><dt>可選</dt><dd class=\"ap-yes\">劍橋、卡羅琳斯卡、巴斯德、慕尼黑、蘇黎世</dd><dt>年級</dt><dd>三年制讀大二；四年制讀大二或大三</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在英國讀大二的同學，適合用這個計劃去劍橋做八週研究。</p>",
     "more": "<h4>說明</h4><p>安進學者歐洲項目要求在歐洲高等教育區國家的大學就讀，不看國籍。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p><ul><li><a href=\"https://amgenscholars.com/europe-programme/\" target=\"_blank\" rel=\"noopener\">安進學者：歐洲項目</a></li></ul>"
    },
    {
@@ -182,8 +203,134 @@
     "region": "在哪讀書",
     "title": "亞洲在讀",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺港澳、大陸、新馬等 <i>Enrolled in Asia</i></span><span class=\"ap-v ok\">離家最近</span></p><p class=\"ap-en\">Amgen Scholars Asia</p><div class=\"ap-tags\"><span>看學籍</span><span>生物醫藥</span><span>約八週</span></div><div class=\"ap-g\"><b>安進亞洲項目</b><dl><dt>可選</dt><dd class=\"ap-yes\">新加坡國立、清華、東京、京都</dd><dt>資助</dt><dd class=\"ap-fee\">新加坡國立 S$6,000；東京 28 萬日圓</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>生物、藥學、化學的同學，亞洲四個點和歐美項目可以同時準備。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">臺港澳、大陸、新馬等 <i>Enrolled in Asia</i></span><span class=\"ap-v ok\">離家最近</span></p><p class=\"ap-en\">Amgen Scholars Asia</p><div class=\"ap-tags\"><span>看學籍</span><span>生物醫藥</span><span>約八週</span></div><div class=\"ap-g\"><b>安進亞洲項目</b><dl><dt>可選</dt><dd class=\"ap-yes\">新加坡國立、清華、東京、京都</dd><dt>資助</dt><dd class=\"ap-fee\">新加坡國立 S$6,000；東京 28 萬日圓</dd><dt>截止</dt><dd class=\"ap-tbd\">2027 年 2 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>生物、藥學、化學的同學，亞洲四個點和歐美項目同時準備。</p>",
     "more": "<h4>說明</h4><p>安進學者亞洲項目只收在亞洲地區大學就讀的本科生。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p><ul><li><a href=\"https://www.kugd.k.kyoto-u.ac.jp/en/amgenscholars/\" target=\"_blank\" rel=\"noopener\">京都大學安進學者</a></li><li><a href=\"https://www.dbs.nus.edu.sg/outreach/amgen-scholars-program\" target=\"_blank\" rel=\"noopener\">新加坡國立大學安進學者</a></li></ul>"
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-cs",
+    "region": "按學科",
+    "title": "計算機",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Computer Science</i></span><span class=\"ap-v ok\">金額最清楚</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>阿爾托</dt><dd class=\"ap-fee\">€2,000 以上／月｜1 月 31 日</dd><dt>核子中心</dt><dd class=\"ap-fee\">94 瑞士法郎／日｜1 月 21 日</dd><dt>卡內基</dt><dd class=\"ap-fee\">獎學金｜1 月 20 日</dd><dt>蘇黎世</dt><dd class=\"ap-fee\">4,000 瑞士法郎｜11 月再開</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>蘇黎世今年已截，現在先投阿爾托、核子中心和卡內基。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E8%A8%88%E7%AE%97%E6%A9%9F%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-math",
+    "region": "按學科",
+    "title": "數學物理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Maths and Physics</i></span><span class=\"ap-v ok\">選擇多</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>聖塔菲</dt><dd class=\"ap-fee\">US$7,000｜1 月 13 日</dd><dt>核子中心</dt><dd class=\"ap-fee\">94 瑞士法郎／日｜1 月 21 日</dd><dt>德國電子</dt><dd class=\"ap-fee\">€28.5／日｜1 月 31 日</dd><dt>圓周所</dt><dd class=\"ap-fee\">實習有薪｜1 月 17 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>成績單上數學物理課分數高，比有沒有發表文章更實在。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%95%B8%E5%AD%B8%E7%89%A9%E7%90%86%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-astro",
+    "region": "按學科",
+    "title": "天文太空",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Astronomy</i></span><span class=\"ap-v ok\">多數包住</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>普朗克</dt><dd class=\"ap-fee\">約 €1,000／月｜1 月 14 日</dd><dt>萊頓</dt><dd class=\"ap-fee\">約 €196／週｜2 月 5 日</dd><dt>荷蘭射電</dt><dd class=\"ap-fee\">€190／週｜1 月 24 日</dd><dt>南方臺</dt><dd class=\"ap-fee\">生活津貼｜1 月 31 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>荷蘭兩個點都包住宿和旅費，本科高年級投萊頓，碩士投荷蘭射電。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%A4%A9%E6%96%87%E5%A4%AA%E7%A9%BA%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-bio",
+    "region": "按學科",
+    "title": "生物醫藥",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Life Sciences</i></span><span class=\"ap-v ok\">選擇多</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>洛克菲勒</dt><dd class=\"ap-fee\">US$6,500｜2 月 1 日</dd><dt>新加坡</dt><dd class=\"ap-fee\">S$6,000｜2 月 1 日</dd><dt>維也納</dt><dd class=\"ap-fee\">約 €820／月｜1 月 11 日</dd><dt>諾里奇</dt><dd class=\"ap-fee\">住宿＋津貼｜1 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有三個月實驗經驗先投維也納，沒有就投諾里奇和安進學者。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E7%94%9F%E7%89%A9%E9%86%AB%E8%97%A5%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-chem",
+    "region": "按學科",
+    "title": "化學材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Chemistry</i></span><span class=\"ap-v ok\">一月搶先</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>羅徹斯特</dt><dd class=\"ap-fee\">每週津貼｜1 月 8 日</dd><dt>西班牙</dt><dd class=\"ap-fee\">最多 €900／月｜約 3 月</dd><dt>弗里堡</dt><dd class=\"ap-fee\">住宿＋旅費｜已開放</dd><dt>沖繩</dt><dd class=\"ap-fee\">2,400 日圓／日｜4 月 15 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>羅徹斯特只剩十來天，材料沒齊就轉投西班牙和沖繩。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E5%8C%96%E5%AD%B8%E6%9D%90%E6%96%99%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-env",
+    "region": "按學科",
+    "title": "海洋環境",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Ocean and Environment</i></span><span class=\"ap-v ok\">理工可跨</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>伍茲霍爾</dt><dd class=\"ap-fee\">US$743／週｜2 月 1 日</dd><dt>東大柏</dt><dd class=\"ap-fee\">13 萬日圓｜1 月 13 日</dd><dt>沙特</dt><dd class=\"ap-fee\">US$1,000／月｜全年</dd><dt>歐洲</dt><dd class=\"ap-fee\">看課題組｜全年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>工程、化學、生物背景都對口，不限海洋專業。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%B5%B7%E6%B4%8B%E7%92%B0%E5%A2%83%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-law",
+    "region": "按學科",
+    "title": "法律",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Law</i></span><span class=\"ap-v ok\">週薪最高</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>劍橋</dt><dd class=\"ap-fee\">£1,000／週｜1 月 29 日</dd><dt>華盛頓</dt><dd class=\"ap-fee\">US$2,000／週｜1 月 29 日</dd><dt>波恩</dt><dd class=\"ap-fee\">以官網為準｜12 月 31 日</dd><dt>英歐遠程</dt><dd class=\"ap-fee\">£1,000／週｜1 月 29 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本科法律讀到最後一年才夠格投劍橋，其餘以研究生為主。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%B3%95%E5%BE%8B%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-soc",
+    "region": "按學科",
+    "title": "經濟社會",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>Economics and Society</i></span><span class=\"ap-v ok\">文科對口</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>科隆</dt><dd class=\"ap-fee\">€450／月｜全年</dd><dt>波恩</dt><dd class=\"ap-fee\">以官網為準｜12 月 31 日</dd><dt>聖塔菲</dt><dd class=\"ap-fee\">US$7,000｜1 月 13 日</dd><dt>東大柏</dt><dd class=\"ap-fee\">13 萬日圓｜1 月 13 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>德國兩個所從第五學期起收，津貼不夠生活費，要預留差額。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E7%B6%93%E6%BF%9F%E7%A4%BE%E6%9C%83%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "disc",
+    "tab": "route",
+    "id": "d-art",
+    "region": "按學科",
+    "title": "歷史藝術",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">對口項目 <i>History and Art</i></span><span class=\"ap-v ok\">博物館類</span></p><p class=\"ap-en\">Funding and deadline</p><div class=\"ap-tags\"><span>看津貼</span><span>看截止</span><span>看年級</span></div><div class=\"ap-g\"><b>津貼與截止</b><dl><dt>航太館</dt><dd class=\"ap-fee\">US$8,000｜1 月 31 日</dd><dt>古根漢</dt><dd class=\"ap-fee\">以官網為準｜9 月再截</dd><dt>策展</dt><dd class=\"ap-fee\">歸航太館｜1 月 31 日</dd><dt>設計</dt><dd class=\"ap-fee\">歸航太館｜1 月 31 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>航太館也收歷史、設計、寫作和教育背景，不是只要理工科。</p>",
+    "more": "<h4>說明</h4><p>金額及日期來自各項目卡片，完整條件及官方來源見該卡「詳情」。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%AD%B7%E5%8F%B2%E8%97%9D%E8%A1%93%E6%96%B9%E5%90%91%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
    },
    {
     "small": true,
@@ -405,6 +552,117 @@
     "secondary": {
      "label": "評估報價",
      "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "usw",
+    "tab": "us",
+    "id": "sr-riss",
+    "region": "",
+    "title": "卡內基梅隆大學",
+    "en": "Carnegie Mellon University",
+    "loc": "匹茲堡 Pittsburgh｜賓夕法尼亞州",
+    "badge": "1 月 20 日截",
+    "prog": "機械人暑研 Robotics Institute Summer Scholars",
+    "rows": [
+     [
+      "資助",
+      "獎學金＋導師帶做課題；不含住宿"
+     ],
+     [
+      "期間",
+      "十週，6/1–8/6"
+     ],
+     [
+      "對象",
+      "各國本科生；結束後至少還有一學期"
+     ],
+     [
+      "截止",
+      "2027-01-20 15:00"
+     ]
+    ],
+    "more": "<h4>卡內基梅隆大學 Carnegie Mellon University</h4><p>機械人暑研 Robotics Institute Summer Scholars</p><ul><li>資助：獎學金＋導師帶做課題；不含住宿</li><li>期間：十週，6/1–8/6</li><li>對象：各國本科生；結束後至少還有一學期</li><li>截止：2027-01-20 15:00</li></ul><p>獎學金金額寫在錄取信裡，官網未列固定數字；第三方名錄寫 US$7,200。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://riss.ri.cmu.edu/apply/\" target=\"_blank\" rel=\"noopener\">機械人研究所：申請頁</a></li><li><a href=\"https://www.pathwaystoscience.org/programhub.aspx?sort=SUM-CarnegieMellon-RoboticsRISS\" target=\"_blank\" rel=\"noopener\">理工項目名錄（第三方）</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%8D%A1%E5%85%A7%E5%9F%BA%E6%A2%85%E9%9A%86%E5%A4%A7%E5%AD%B8%EF%BD%9C%E6%A9%9F%E6%A2%B0%E4%BA%BA%E6%9A%91%E7%A0%94%20Robotics%20Institute%20Summer%20Scholars%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "usw",
+    "tab": "us",
+    "id": "sr-nasm",
+    "region": "",
+    "title": "國家航空太空館",
+    "en": "Smithsonian Air and Space Museum",
+    "loc": "華盛頓 Washington, DC｜美國",
+    "badge": "1 月 31 日截",
+    "prog": "博物館實習：歷史、策展、設計、傳播",
+    "rows": [
+     [
+      "資助",
+      "US$8,000"
+     ],
+     [
+      "期間",
+      "十週，5/31–8/6"
+     ],
+     [
+      "對象",
+      "本科、研究生、應屆畢業；外國學生可申（第三方）"
+     ],
+     [
+      "截止",
+      "2027-01-31 23:59（美東）"
+     ]
+    ],
+    "more": "<h4>國家航空太空館 Smithsonian Air and Space Museum</h4><p>博物館實習：歷史、策展、設計、傳播</p><ul><li>資助：US$8,000</li><li>期間：十週，5/31–8/6</li><li>對象：本科、研究生、應屆畢業；外國學生可申（第三方）</li><li>截止：2027-01-31 23:59（美東）</li></ul><p>方向包括策展、檔案、歷史、設計、寫作、教育及計算機。2027 年 3 月 19 日前通知結果。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://internships.si.edu/opportunity/summer-internship-program\" target=\"_blank\" rel=\"noopener\">史密森學會：暑期實習</a></li><li><a href=\"https://www.extern.com/post/national-air-and-space-museum-internship-guide\" target=\"_blank\" rel=\"noopener\">項目整理（第三方）</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%9C%8B%E5%AE%B6%E8%88%AA%E7%A9%BA%E5%A4%AA%E7%A9%BA%E9%A4%A8%EF%BD%9C%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%AF%A6%E7%BF%92%EF%BC%9A%E6%AD%B7%E5%8F%B2%E3%80%81%E7%AD%96%E5%B1%95%E3%80%81%E8%A8%AD%E8%A8%88%E3%80%81%E5%82%B3%E6%92%AD%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "usw",
+    "tab": "us",
+    "id": "sr-lawai-dc",
+    "region": "",
+    "title": "法律與智能所",
+    "en": "Institute for Law & AI",
+    "loc": "華盛頓 Washington, DC｜美國",
+    "badge": "1 月 29 日截",
+    "prog": "人工智能法律研究 Summer Fellowship",
+    "rows": [
+     [
+      "資助",
+      "US$2,000／週＋搬遷 US$10,000"
+     ],
+     [
+      "期間",
+      "十週，6/14–8/20"
+     ],
+     [
+      "對象",
+      "法學研究生、律師、學者"
+     ],
+     [
+      "截止",
+      "2027-01-29"
+     ]
+    ],
+    "more": "<h4>法律與智能所 Institute for Law & AI</h4><p>人工智能法律研究 Summer Fellowship</p><ul><li>資助：US$2,000／週＋搬遷 US$10,000</li><li>期間：十週，6/14–8/20</li><li>對象：法學研究生、律師、學者</li><li>截止：2027-01-29</li></ul><p>津貼屬應稅收入。金額及日期取自第三方整理，申請前再對官方公告。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://opportunitydesk.org/2026/08/31/institute-for-law-ai-summer-fellowship-2027/\" target=\"_blank\" rel=\"noopener\">項目整理（第三方）</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%B3%95%E5%BE%8B%E8%88%87%E6%99%BA%E8%83%BD%E6%89%80%EF%BD%9C%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E5%BE%8B%E7%A0%94%E7%A9%B6%20Summer%20Fellowship%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
     }
    },
    {
@@ -1075,6 +1333,265 @@
    },
    {
     "small": true,
+    "group": "euw",
+    "tab": "eu",
+    "id": "sr-lawai-uk",
+    "region": "",
+    "title": "法律與智能所",
+    "en": "Institute for Law & AI",
+    "loc": "劍橋 Cambridge｜英國",
+    "badge": "1 月 29 日截",
+    "prog": "歐盟人工智能法研究 Summer Research Fellowship",
+    "rows": [
+     [
+      "資助",
+      "£1,000／週＋搬遷 £7,000（第三方）"
+     ],
+     [
+      "期間",
+      "十週，6/28–9/3"
+     ],
+     [
+      "對象",
+      "法學最後一年優秀本科生、法學研究生、律師"
+     ],
+     [
+      "截止",
+      "2027-01-29"
+     ]
+    ],
+    "more": "<h4>法律與智能所 Institute for Law & AI</h4><p>歐盟人工智能法研究 Summer Research Fellowship</p><ul><li>資助：£1,000／週＋搬遷 £7,000（第三方）</li><li>期間：十週，6/28–9/3</li><li>對象：法學最後一年優秀本科生、法學研究生、律師</li><li>截止：2027-01-29</li></ul><p>十週津貼約 £10,000。另有以遠程為主的「法律前沿」組，常駐英國或歐盟同為 £1,000／週。須持有當地合法簽證。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://law-ai.org/srf-lf/\" target=\"_blank\" rel=\"noopener\">法律前沿組：官方說明</a></li><li><a href=\"https://mindshipglobal.com/opportunities/lawai-summer-research-fellowship-eu-law-2027/\" target=\"_blank\" rel=\"noopener\">歐盟法組：整理（第三方）</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%B3%95%E5%BE%8B%E8%88%87%E6%99%BA%E8%83%BD%E6%89%80%EF%BD%9C%E6%AD%90%E7%9B%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E7%A0%94%E7%A9%B6%20Summer%20Research%20Fellowship%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "euw",
+    "tab": "eu",
+    "id": "sr-mpifg",
+    "region": "",
+    "title": "普朗克社會所",
+    "en": "MPI for the Study of Societies",
+    "loc": "科隆 Cologne｜德國",
+    "badge": "全年自薦",
+    "prog": "經濟、社會學研究實習",
+    "rows": [
+     [
+      "資助",
+      "€450／月"
+     ],
+     [
+      "期間",
+      "自願實習最長十二週"
+     ],
+     [
+      "對象",
+      "經濟、社會科學；本科第五學期起或碩士"
+     ],
+     [
+      "截止",
+      "全年自薦，名額有限"
+     ]
+    ],
+    "more": "<h4>普朗克社會所 MPI for the Study of Societies</h4><p>經濟、社會學研究實習</p><ul><li>資助：€450／月</li><li>期間：自願實習最長十二週</li><li>對象：經濟、社會科學；本科第五學期起或碩士</li><li>截止：全年自薦，名額有限</li></ul><p>跟研究項目、聽講座及內部培訓，要求成績優秀、能獨立工作。€450 取自第三方整理；當地生活費明顯高於津貼，要自備差額。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.mpifg.de/427491/06-studierende\" target=\"_blank\" rel=\"noopener\">研究所：學生機會</a></li><li><a href=\"https://flexjobspace.com/2026/09/01/germany/\" target=\"_blank\" rel=\"noopener\">津貼整理（第三方）</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%99%AE%E6%9C%97%E5%85%8B%E7%A4%BE%E6%9C%83%E6%89%80%EF%BD%9C%E7%B6%93%E6%BF%9F%E3%80%81%E7%A4%BE%E6%9C%83%E5%AD%B8%E7%A0%94%E7%A9%B6%E5%AF%A6%E7%BF%92%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "euw",
+    "tab": "eu",
+    "id": "sr-mpicoll",
+    "region": "",
+    "title": "普朗克公共品所",
+    "en": "MPI for Research on Collective Goods",
+    "loc": "波恩 Bonn｜德國",
+    "badge": "12 月 31 日截",
+    "prog": "法律、經濟、心理學研究實習",
+    "rows": [
+     [
+      "資助",
+      "以官網為準"
+     ],
+     [
+      "期間",
+      "自願實習最長十二週"
+     ],
+     [
+      "對象",
+      "法律、經濟、心理、社會學；第五學期起"
+     ],
+     [
+      "截止",
+      "夏季學期 12-31；冬季學期 6-30"
+     ]
+    ],
+    "more": "<h4>普朗克公共品所 MPI for Research on Collective Goods</h4><p>法律、經濟、心理學研究實習</p><ul><li>資助：以官網為準</li><li>期間：自願實習最長十二週</li><li>對象：法律、經濟、心理、社會學；第五學期起</li><li>截止：夏季學期 12-31；冬季學期 6-30</li></ul><p>參與在研課題、報告會及內部課程，名額有限，看成績及研究興趣。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.coll.mpg.de/10833/Internships-Science\" target=\"_blank\" rel=\"noopener\">研究所：科研實習</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E6%99%AE%E6%9C%97%E5%85%8B%E5%85%AC%E5%85%B1%E5%93%81%E6%89%80%EF%BD%9C%E6%B3%95%E5%BE%8B%E3%80%81%E7%B6%93%E6%BF%9F%E3%80%81%E5%BF%83%E7%90%86%E5%AD%B8%E7%A0%94%E7%A9%B6%E5%AF%A6%E7%BF%92%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "euw",
+    "tab": "eu",
+    "id": "sr-jic",
+    "region": "",
+    "title": "約翰英納斯中心",
+    "en": "John Innes Centre",
+    "loc": "諾里奇 Norwich｜英國",
+    "badge": "1 月 15 日截",
+    "prog": "植物與微生物暑校 International Summer School",
+    "rows": [
+     [
+      "資助",
+      "住宿＋生活津貼＋旅費最多 £500"
+     ],
+     [
+      "期間",
+      "八週，6/28–8/20"
+     ],
+     [
+      "對象",
+      "各國本科中間年級；大一、最後一年、醫科不收"
+     ],
+     [
+      "截止",
+      "2027-01-15 24:00（英國）"
+     ]
+    ],
+    "more": "<h4>約翰英納斯中心 John Innes Centre</h4><p>植物與微生物暑校 International Summer School</p><ul><li>資助：住宿＋生活津貼＋旅費最多 £500</li><li>期間：八週，6/28–8/20</li><li>對象：各國本科中間年級；大一、最後一年、醫科不收</li><li>截止：2027-01-15 24:00（英國）</li></ul><p>津貼金額官網未列。旅費最多補一半、上限 £500，按非歐盟學生計，取自官網常見問題舊版。須一位老師網上遞交推薦意見。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://jic.ac.uk/training-careers/summer-schools/international-undergraduate/\" target=\"_blank\" rel=\"noopener\">研究中心：國際本科暑校</a></li><li><a href=\"https://opportunities.jic.ac.uk/summerprogramme/FAQs.htm\" target=\"_blank\" rel=\"noopener\">常見問題</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E7%B4%84%E7%BF%B0%E8%8B%B1%E7%B4%8D%E6%96%AF%E4%B8%AD%E5%BF%83%EF%BD%9C%E6%A4%8D%E7%89%A9%E8%88%87%E5%BE%AE%E7%94%9F%E7%89%A9%E6%9A%91%E6%A0%A1%20International%20Summer%20School%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "euw",
+    "tab": "eu",
+    "id": "sr-leaps",
+    "region": "",
+    "title": "萊頓天文臺",
+    "en": "Leiden Observatory",
+    "loc": "萊頓 Leiden｜荷蘭",
+    "badge": "1 月 4 日開",
+    "prog": "天文暑研 LEAPS",
+    "rows": [
+     [
+      "資助",
+      "約 €196／週＋住宿＋旅費＋醫保"
+     ],
+     [
+      "期間",
+      "十週，6/14–8/20"
+     ],
+     [
+      "對象",
+      "各國學生；開始前讀滿三年，未讀博士"
+     ],
+     [
+      "截止",
+      "2027-02-05 23:59（中歐）"
+     ]
+    ],
+    "more": "<h4>萊頓天文臺 Leiden Observatory</h4><p>天文暑研 LEAPS</p><ul><li>資助：約 €196／週＋住宿＋旅費＋醫保</li><li>期間：十週，6/14–8/20</li><li>對象：各國學生；開始前讀滿三年，未讀博士</li><li>截止：2027-02-05 23:59（中歐）</li></ul><p>歐洲太空總署的課題只收成員國院校學生，萊頓天文臺的課題不限國籍。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://leaps.strw.leidenuniv.nl/\" target=\"_blank\" rel=\"noopener\">萊頓天文臺：LEAPS</a></li><li><a href=\"https://leaps.strw.leidenuniv.nl/FAQ.php\" target=\"_blank\" rel=\"noopener\">常見問題</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E8%90%8A%E9%A0%93%E5%A4%A9%E6%96%87%E8%87%BA%EF%BD%9C%E5%A4%A9%E6%96%87%E6%9A%91%E7%A0%94%20LEAPS%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "euw",
+    "tab": "eu",
+    "id": "sr-astron",
+    "region": "",
+    "title": "荷蘭射電天文所",
+    "en": "ASTRON & JIVE",
+    "loc": "德溫厄洛 Dwingeloo｜荷蘭",
+    "badge": "1 月 24 日截",
+    "prog": "天文與工程暑研",
+    "rows": [
+     [
+      "資助",
+      "€190／週＋住宿＋全額旅費"
+     ],
+     [
+      "期間",
+      "十至十二週"
+     ],
+     [
+      "對象",
+      "碩士階段；天文、物理、計算機"
+     ],
+     [
+      "截止",
+      "2027-01-24 23:59（中歐）"
+     ]
+    ],
+    "more": "<h4>荷蘭射電天文所 ASTRON & JIVE</h4><p>天文與工程暑研</p><ul><li>資助：€190／週＋住宿＋全額旅費</li><li>期間：十至十二週</li><li>對象：碩士階段；天文、物理、計算機</li><li>截止：2027-01-24 23:59（中歐）</li></ul><p>2027 年最多七個名額：六個天文，一個工程或儀器。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.astron.nl/education/summer-research-programme/\" target=\"_blank\" rel=\"noopener\">研究所：暑期研究</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E8%8D%B7%E8%98%AD%E5%B0%84%E9%9B%BB%E5%A4%A9%E6%96%87%E6%89%80%EF%BD%9C%E5%A4%A9%E6%96%87%E8%88%87%E5%B7%A5%E7%A8%8B%E6%9A%91%E7%A0%94%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "euw",
+    "tab": "eu",
+    "id": "sr-iciq",
+    "region": "",
+    "title": "加泰化學所",
+    "en": "ICIQ",
+    "loc": "塔拉戈納 Tarragona｜西班牙",
+    "badge": "待開放",
+    "prog": "化學暑研 Summer Fellowship",
+    "rows": [
+     [
+      "資助",
+      "€30／日，每月最多 €900"
+     ],
+     [
+      "期間",
+      "最長三個月，6–9 月"
+     ],
+     [
+      "對象",
+      "化學、物理、生化、化工本科生"
+     ],
+     [
+      "截止",
+      "2027 年待公布；2026 年為 3 月 22 日"
+     ]
+    ],
+    "more": "<h4>加泰化學所 ICIQ</h4><p>化學暑研 Summer Fellowship</p><ul><li>資助：€30／日，每月最多 €900</li><li>期間：最長三個月，6–9 月</li><li>對象：化學、物理、生化、化工本科生</li><li>截止：2027 年待公布；2026 年為 3 月 22 日</li></ul><p>選擇多九個。以上按 2026 年公告整理，2027 年條件待公布。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://careers.iciq.org/departments/summer-fellowship-programme\" target=\"_blank\" rel=\"noopener\">研究所：暑期獎助</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%8A%A0%E6%B3%B0%E5%8C%96%E5%AD%B8%E6%89%80%EF%BD%9C%E5%8C%96%E5%AD%B8%E6%9A%91%E7%A0%94%20Summer%20Fellowship%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
     "group": "eua",
     "tab": "eu",
     "id": "sr-amgen-cam",
@@ -1595,43 +2112,6 @@
     "small": true,
     "group": "jp",
     "tab": "jp",
-    "id": "sr-utrip",
-    "region": "",
-    "title": "東京大學",
-    "en": "The University of Tokyo",
-    "loc": "東京 Tokyo",
-    "badge": "12 月 25 日截",
-    "prog": "理學院暑研 UTRIP",
-    "rows": [
-     [
-      "資助",
-      "獎學金 14–17 萬日圓＋免費住宿"
-     ],
-     [
-      "期間",
-      "六週，6/23–8/3"
-     ],
-     [
-      "對象",
-      "日本以外大學的本科生；理科"
-     ],
-     [
-      "截止",
-      "2026-12-25 17:00（日本）"
-     ]
-    ],
-    "more": "<h4>東京大學 The University of Tokyo</h4><p>理學院暑研 UTRIP</p><ul><li>資助：獎學金 14–17 萬日圓＋免費住宿</li><li>期間：六週，6/23–8/3</li><li>對象：日本以外大學的本科生；理科</li><li>截止：2026-12-25 17:00（日本）</li></ul><p>只剩幾天，要先確認成績單和推薦信能否趕上，再決定付款。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-22。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html\" target=\"_blank\" rel=\"noopener\">東京大學理學院</a></li></ul>",
-    "chips": [],
-    "desc": "",
-    "secondary": {
-     "label": "先問時間",
-     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E5%85%88%E7%9C%8B%E6%99%82%E9%96%93%E6%98%AF%E5%90%A6%E8%B6%95%E5%BE%97%E4%B8%8A%EF%BC%9A%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%B8%EF%BD%9C%E7%90%86%E5%AD%B8%E9%99%A2%E6%9A%91%E7%A0%94%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
-    }
-   },
-   {
-    "small": true,
-    "group": "jp",
-    "tab": "jp",
     "id": "sr-nig",
     "region": "",
     "title": "國立遺傳所",
@@ -1817,6 +2297,154 @@
     "small": true,
     "group": "done",
     "tab": "done",
+    "id": "sr-ethz-cs",
+    "region": "",
+    "title": "蘇黎世理工",
+    "en": "ETH Zurich",
+    "loc": "蘇黎世 Zurich｜瑞士",
+    "badge": "11 月再開",
+    "prog": "計算機暑研 Student Summer Research Fellowship",
+    "rows": [
+     [
+      "資助",
+      "4,000 瑞士法郎＋來回旅費＋簽證費"
+     ],
+     [
+      "期間",
+      "八週，2027 年為 7/2–8/27"
+     ],
+     [
+      "對象",
+      "計算機、電機、數學、物理；本科或碩士讀滿兩年；不限國籍"
+     ],
+     [
+      "截止",
+      "2027 年已於 2026-12-16 截止；下輪約 11 月 1 日開"
+     ]
+    ],
+    "more": "<h4>蘇黎世理工 ETH Zurich</h4><p>計算機暑研 Student Summer Research Fellowship</p><ul><li>資助：4,000 瑞士法郎＋來回旅費＋簽證費</li><li>期間：八週，2027 年為 7/2–8/27</li><li>對象：計算機、電機、數學、物理；本科或碩士讀滿兩年；不限國籍</li><li>截止：2027 年已於 2026-12-16 截止；下輪約 11 月 1 日開</li></ul><p>4,000 瑞士法郎是兩個月總數，房租和生活費都從這裡出，不是純賺。機票先墊付，到校後憑票報銷。官方不要求雅思、托福成績單，英語可能在面試裡看。材料三樣：英文簡歷（歐盟格式）、成績單、一頁以內的動機信。不要直接寫信給教授。方向：機器學習、安全、系統、機械人、編程語言、醫療信息、人機交互、理論、視覺計算。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://inf.ethz.ch/studies/summer-research-fellowship/how-to-apply.html\" target=\"_blank\" rel=\"noopener\">計算機系：申請辦法</a></li><li><a href=\"https://inf.ethz.ch/studies/summer-research-fellowship.html\" target=\"_blank\" rel=\"noopener\">計算機系：項目說明</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "預約明年",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E9%A0%90%E7%B4%84%E6%98%8E%E5%B9%B4%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%B3%E8%AB%8B%EF%BC%9A%E8%98%87%E9%BB%8E%E4%B8%96%E7%90%86%E5%B7%A5%EF%BD%9C%E8%A8%88%E7%AE%97%E6%A9%9F%E6%9A%91%E7%A0%94%20Student%20Summer%20Research%20Fellowship%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "done",
+    "tab": "done",
+    "id": "sr-mpics",
+    "region": "",
+    "title": "普朗克計算機",
+    "en": "Max Planck Computer Science",
+    "loc": "薩爾布呂肯 Saarbrücken 等｜德國",
+    "badge": "已截止",
+    "prog": "計算機研究實習 Research Internship",
+    "rows": [
+     [
+      "資助",
+      "津貼＋住宿＋來回旅費"
+     ],
+     [
+      "期間",
+      "12–14 週，5–8 月開始"
+     ],
+     [
+      "對象",
+      "各國本科、碩士、博士"
+     ],
+     [
+      "截止",
+      "2026-11-01 已截（第三方）"
+     ]
+    ],
+    "more": "<h4>普朗克計算機 Max Planck Computer Science</h4><p>計算機研究實習 Research Internship</p><ul><li>資助：津貼＋住宿＋來回旅費</li><li>期間：12–14 週，5–8 月開始</li><li>對象：各國本科、碩士、博士</li><li>截止：2026-11-01 已截（第三方）</li></ul><p>三所研究所合辦：信息學、軟件系統、安全與隱私。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://mindshipglobal.com/opportunities/max-planck-computer-science-research-internship-2027/\" target=\"_blank\" rel=\"noopener\">項目整理（第三方）</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "預約明年",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E9%A0%90%E7%B4%84%E6%98%8E%E5%B9%B4%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%B3%E8%AB%8B%EF%BC%9A%E6%99%AE%E6%9C%97%E5%85%8B%E8%A8%88%E7%AE%97%E6%A9%9F%EF%BD%9C%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A0%94%E7%A9%B6%E5%AF%A6%E7%BF%92%20Research%20Internship%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "done",
+    "tab": "done",
+    "id": "sr-pgc",
+    "region": "",
+    "title": "佩姬古根漢館",
+    "en": "Peggy Guggenheim Collection",
+    "loc": "威尼斯 Venice｜意大利",
+    "badge": "已截止",
+    "prog": "藝術史、博物館學 International Fellowship",
+    "rows": [
+     [
+      "資助",
+      "以官網為準"
+     ],
+     [
+      "期間",
+      "5–12 月批次"
+     ],
+     [
+      "對象",
+      "在讀或畢業一年內；藝術、藝術史、博物館學"
+     ],
+     [
+      "截止",
+      "2026-11-29 已截；1–5 月批次每年 9 月截"
+     ]
+    ],
+    "more": "<h4>佩姬古根漢館 Peggy Guggenheim Collection</h4><p>藝術史、博物館學 International Fellowship</p><ul><li>資助：以官網為準</li><li>期間：5–12 月批次</li><li>對象：在讀或畢業一年內；藝術、藝術史、博物館學</li><li>截止：2026-11-29 已截；1–5 月批次每年 9 月截</li></ul><p>全年分兩輪招人，錯過夏季批次就提前準備 9 月那一輪。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.guggenheim-venice.it/en/learn/international-fellowship-program/join-us-1/\" target=\"_blank\" rel=\"noopener\">館方：申請條件</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "預約明年",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E9%A0%90%E7%B4%84%E6%98%8E%E5%B9%B4%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%B3%E8%AB%8B%EF%BC%9A%E4%BD%A9%E5%A7%AC%E5%8F%A4%E6%A0%B9%E6%BC%A2%E9%A4%A8%EF%BD%9C%E8%97%9D%E8%A1%93%E5%8F%B2%E3%80%81%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%AD%B8%20International%20Fellowship%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "done",
+    "tab": "done",
+    "id": "sr-utrip",
+    "region": "",
+    "title": "東京大學",
+    "en": "The University of Tokyo",
+    "loc": "東京 Tokyo",
+    "badge": "已截止",
+    "prog": "理學院暑研 UTRIP",
+    "rows": [
+     [
+      "資助",
+      "獎學金 14–17 萬日圓＋免費住宿"
+     ],
+     [
+      "期間",
+      "六週，6/23–8/3"
+     ],
+     [
+      "對象",
+      "日本以外大學的本科生；理科"
+     ],
+     [
+      "截止",
+      "2026-12-25 已截"
+     ]
+    ],
+    "more": "<h4>東京大學 The University of Tokyo</h4><p>理學院暑研 UTRIP</p><ul><li>資助：獎學金 14–17 萬日圓＋免費住宿</li><li>期間：六週，6/23–8/3</li><li>對象：日本以外大學的本科生；理科</li><li>截止：2026-12-25 已截</li></ul><p>只剩幾天，要先確認成績單和推薦信能否趕上，再決定付款。</p><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-22。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html\" target=\"_blank\" rel=\"noopener\">東京大學理學院</a></li></ul>",
+    "chips": [],
+    "desc": "",
+    "secondary": {
+     "label": "預約明年",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E9%A0%90%E7%B4%84%E6%98%8E%E5%B9%B4%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%B3%E8%AB%8B%EF%BC%9A%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%B8%EF%BD%9C%E7%90%86%E5%AD%B8%E9%99%A2%E6%9A%91%E7%A0%94%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "done",
+    "tab": "done",
     "id": "sr-purdue",
     "region": "",
     "title": "普渡大學",
@@ -1885,43 +2513,6 @@
     "secondary": {
      "label": "預約明年",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E9%A0%90%E7%B4%84%E6%98%8E%E5%B9%B4%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%B3%E8%AB%8B%EF%BC%9A%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%85%A8%E7%90%83%E9%80%A3%E7%B5%90%EF%BD%9C%E5%85%A8%E7%90%83%E7%A0%94%E7%A9%B6%E5%AF%A6%E7%BF%92%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
-    }
-   },
-   {
-    "small": true,
-    "group": "done",
-    "tab": "done",
-    "id": "sr-ethz-cs",
-    "region": "",
-    "title": "蘇黎世理工",
-    "en": "ETH Zurich",
-    "loc": "蘇黎世 Zurich｜瑞士",
-    "badge": "已截止",
-    "prog": "計算機暑研 SSRF",
-    "rows": [
-     [
-      "資助",
-      "4,000 瑞士法郎＋旅費＋簽證費"
-     ],
-     [
-      "期間",
-      "7/2–8/27"
-     ],
-     [
-      "對象",
-      "計算機本科、碩士；讀滿兩年"
-     ],
-     [
-      "截止",
-      "2026-12-16 已截；下輪約 11 月開放"
-     ]
-    ],
-    "more": "<h4>蘇黎世理工 ETH Zurich</h4><p>計算機暑研 SSRF</p><ul><li>資助：4,000 瑞士法郎＋旅費＋簽證費</li><li>期間：7/2–8/27</li><li>對象：計算機本科、碩士；讀滿兩年</li><li>截止：2026-12-16 已截；下輪約 11 月開放</li></ul><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-22。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.masaischool.com/blog/international-summer-research-internships-2027/\" target=\"_blank\" rel=\"noopener\">項目整理</a></li></ul>",
-    "chips": [],
-    "desc": "",
-    "secondary": {
-     "label": "預約明年",
-     "href": "https://wa.me/447947991572?text=%E6%83%B3%E9%A0%90%E7%B4%84%E6%98%8E%E5%B9%B4%E7%9A%84%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%B3%E8%AB%8B%EF%BC%9A%E8%98%87%E9%BB%8E%E4%B8%96%E7%90%86%E5%B7%A5%EF%BD%9C%E8%A8%88%E7%AE%97%E6%A9%9F%E6%9A%91%E7%A0%94%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A"
     }
    },
    {
@@ -2049,7 +2640,7 @@
     "rows": [
      [
       "資助",
-      "有薪；金額以官網為準"
+      "約 €1,350／月＋旅費（第三方）"
      ],
      [
       "期間",
@@ -2064,7 +2655,7 @@
       "2026-11-16 已截（第三方）"
      ]
     ],
-    "more": "<h4>普朗克圖賓根 Max Planck Tübingen</h4><p>計算認知實習 CaCTüS</p><ul><li>資助：有薪；金額以官網為準</li><li>期間：三個月</li><li>對象：本科、碩士；計算神經、機器學習</li><li>截止：2026-11-16 已截（第三方）</li></ul><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-22。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.masaischool.com/blog/international-summer-research-internships-2027/\" target=\"_blank\" rel=\"noopener\">項目整理</a></li></ul>",
+    "more": "<h4>普朗克圖賓根 Max Planck Tübingen</h4><p>計算認知實習 CaCTüS</p><ul><li>資助：約 €1,350／月＋旅費（第三方）</li><li>期間：三個月</li><li>對象：本科、碩士；計算神經、機器學習</li><li>截止：2026-11-16 已截（第三方）</li></ul><p>代辦費評估報價，付給 OTC；主辦方如收報名費、參加費，以及機票、簽證等費用另付。錄取由主辦方決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-22。以主辦方當年公告為準。</p><ul><li><a href=\"https://www.masaischool.com/blog/international-summer-research-internships-2027/\" target=\"_blank\" rel=\"noopener\">項目整理</a></li></ul>",
     "chips": [],
     "desc": "",
     "secondary": {
@@ -2089,7 +2680,7 @@
     "region": "申請要點",
     "title": "推薦信",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最容易拖期 <i>References</i></span><span class=\"ap-v tbd\">提早找</span></p><p class=\"ap-en\">Ask early</p><div class=\"ap-tags\"><span>一至兩封</span><span>任課老師</span><span>同日截止</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>推薦人</dt><dd>由申請人自己找教過你的老師</dd><dt>內容</dt><dd class=\"ap-yes\">OTC 起草，推薦人修改確認並簽名</dd><dt>時間</dt><dd class=\"ap-no\">麻省理工、京都等推薦信與申請同時截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>至少提前三週跟老師說，不要等到截止前幾天。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">最容易拖期 <i>References</i></span><span class=\"ap-v tbd\">提早找</span></p><p class=\"ap-en\">Ask early</p><div class=\"ap-tags\"><span>一至兩封</span><span>任課老師</span><span>同日截止</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>推薦人</dt><dd>由申請人自己找教過課的老師</dd><dt>內容</dt><dd class=\"ap-yes\">OTC 起草，推薦人修改確認並簽名</dd><dt>時間</dt><dd class=\"ap-no\">麻省理工、京都等推薦信與申請同時截止</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>至少提前三週跟老師說，不要等到截止前幾天。</p>",
     "more": "<h4>說明</h4><p>不少項目由系統直接發信給推薦人，須由推薦人本人遞交。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p><ul><li><a href=\"https://oge.mit.edu/msrp/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener\">麻省理工研究生教育處：常見問題</a></li></ul>"
    },
    {
@@ -2099,39 +2690,179 @@
     "region": "申請要點",
     "title": "時間安排",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年暑假 <i>Timeline</i></span><span class=\"ap-v tbd\">現在開始</span></p><p class=\"ap-en\">December to June</p><div class=\"ap-tags\"><span>一月最密</span><span>二月收尾</span><span>三月放榜</span></div><div class=\"ap-g\"><b>按月份排</b><dl><dt>1 月上旬</dt><dd class=\"ap-no\">菲爾茲、羅徹斯特、維也納</dd><dt>1 月下旬</dt><dd class=\"ap-tbd\">麻省理工、核子中心、阿爾托</dd><dt>2 月</dt><dd class=\"ap-tbd\">洛克菲勒、安進、加州理工</dd><dt>4–6 月</dt><dd>辦簽證、訂機票</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一次準備三至五個項目，截止日前後錯開。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年暑假 <i>Timeline</i></span><span class=\"ap-v tbd\">現在開始</span></p><p class=\"ap-en\">December to June</p><div class=\"ap-tags\"><span>一月最密</span><span>二月收尾</span><span>三月放榜</span></div><div class=\"ap-g\"><b>按月份排</b><dl><dt>1 月上旬</dt><dd class=\"ap-no\">菲爾茲、羅徹斯特、維也納、諾里奇</dd><dt>1 月下旬</dt><dd class=\"ap-tbd\">卡內基、核子中心、阿爾托、航太館、法律</dd><dt>2 月</dt><dd class=\"ap-tbd\">洛克菲勒、安進、萊頓、加州理工</dd><dt>4–6 月</dt><dd>辦簽證、訂機票</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一次準備三至五個項目，截止日前後錯開。</p>",
     "more": "<h4>說明</h4><p>各項目具體時間見卡片。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p>"
    },
    {
     "group": "svc",
     "tab": "svc",
     "id": "s-fee",
-    "region": "委託服務",
-    "title": "代辦費用",
+    "region": "代辦方案",
+    "title": "單項代辦",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Service fee</i></span><span class=\"ap-v ok\">按項收費</span></p><p class=\"ap-en\">Per programme</p><div class=\"ap-tags\"><span>一個項目</span><span>可選十個</span><span>刷卡付款</span></div><div class=\"ap-g\"><b>代辦包括</b><dl><dt>核對</dt><dd class=\"ap-yes\">資格、年級、專業、學籍</dd><dt>文書</dt><dd class=\"ap-yes\">履歷、動機信修改，推薦信起草</dd><dt>遞交</dt><dd class=\"ap-yes\">填網申、上傳、跟進結果</dd><dt>另付</dt><dd class=\"ap-no\">主辦方報名費、參加費、機票、簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>付款前先把學校、年級、專業發給我們，確認符合資格再付。</p>",
-    "more": "<h4>說明</h4><p>錄取及資助由主辦方決定，OTC 不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">投一個項目 <i>Single programme</i></span><span class=\"ap-v ok\">一個項目</span></p><p class=\"ap-en\">One application</p><p class=\"sv-price\">評估報價</p><div class=\"ap-tags\"><span>核對資格</span><span>修改文書</span><span>網申遞交</span></div><div class=\"ap-g\"><b>方案內容</b><dl><dt>項目</dt><dd class=\"ap-yes\">一個</dd><dt>文書</dt><dd class=\"ap-yes\">簡歷、動機信、推薦信初稿</dd><dt>遞交</dt><dd class=\"ap-yes\">填表、上傳、跟進結果</dd><dt>另付</dt><dd class=\"ap-no\">報名費、機票、簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>目標已定、時間夠，選這個就行。</p>",
+    "more": "<h4>說明</h4><p>錄取及資助由主辦方決定，OTC 不保證錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
     "secondary": {
      "label": "評估報價",
-     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E5%96%AE%E9%A0%85%E4%BB%A3%E8%BE%A6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%E6%88%96%E9%A0%85%E7%9B%AE%EF%BC%9A"
     }
    },
    {
     "group": "svc",
     "tab": "svc",
-    "id": "s-check",
-    "region": "委託服務",
-    "title": "免費初評",
+    "id": "s-multi",
+    "region": "代辦方案",
+    "title": "組合代辦",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不確定選哪個 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Which programmes fit you</p><div class=\"ap-tags\"><span>看學籍</span><span>看專業</span><span>看時間</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>學校</dt><dd>在哪國、哪所大學、幾年級</dd><dt>成績</dt><dd>均分或 GPA，寫明滿分制</dd><dt>專業</dt><dd>主修及想做的方向</dd><dt>經驗</dt><dd>做過的實驗、課題或編程</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>我們先挑三至五個能申的，你再決定申幾個。</p>",
-    "more": "<h4>說明</h4><p>初評免費；確認後按項目數付款。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-22。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">投三至五個項目 <i>Three to five programmes</i></span><span class=\"ap-v ok\">較穩妥</span></p><p class=\"ap-en\">Shared documents</p><p class=\"sv-price\">評估報價</p><div class=\"ap-tags\"><span>日期錯開</span><span>文書共用</span><span>逐校改寫</span></div><div class=\"ap-g\"><b>方案內容</b><dl><dt>項目</dt><dd class=\"ap-yes\">三至五個，保底加衝高</dd><dt>文書</dt><dd class=\"ap-yes\">一套主稿，逐個項目改寫</dd><dt>遞交</dt><dd class=\"ap-yes\">按截止日排表，逐個提交</dd><dt>另付</dt><dd class=\"ap-no\">報名費、機票、簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額少、競爭大，三個起步比押一個穩。</p>",
+    "more": "<h4>說明</h4><p>阿爾托 2026 年約 5,500 人申請、錄取 70 人，單投一個風險高。錄取由主辦方決定。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
     "secondary": {
-     "label": "免費評估",
-     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E9%81%B8%E9%A0%85%E7%9B%AE%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A%0A%E5%81%9A%E9%81%8E%E7%9A%84%E7%A0%94%E7%A9%B6%EF%BC%9A"
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%B5%84%E5%90%88%E4%BB%A3%E8%BE%A6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%E6%88%96%E9%A0%85%E7%9B%AE%EF%BC%9A"
     }
    },
    {
     "group": "svc",
+    "tab": "svc",
+    "id": "s-full",
+    "region": "代辦方案",
+    "title": "全程代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">從選項目到出發 <i>End to end</i></span><span class=\"ap-v ok\">最省心</span></p><p class=\"ap-en\">From shortlist to departure</p><p class=\"sv-price\">評估報價</p><div class=\"ap-tags\"><span>申請遞交</span><span>面試輔導</span><span>簽證材料</span></div><div class=\"ap-g\"><b>方案內容</b><dl><dt>項目</dt><dd class=\"ap-yes\">組合代辦全部內容</dd><dt>面試</dt><dd class=\"ap-yes\">模擬面試、逐題修改</dd><dt>出發</dt><dd class=\"ap-yes\">簽證材料、住宿、報銷單據</dd><dt>另付</dt><dd class=\"ap-no\">報名費、機票、簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一次出國、學校沒人指導，選全程。</p>",
+    "more": "<h4>說明</h4><p>簽證由使領館決定；涉及正式法律代表時由持牌律師接手。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E5%85%A8%E7%A8%8B%E4%BB%A3%E8%BE%A6%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%E6%88%96%E9%A0%85%E7%9B%AE%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-next",
+    "region": "代辦方案",
+    "title": "明年預約",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">目標 2028 年暑假 <i>Plan for 2028</i></span><span class=\"ap-v tbd\">提前準備</span></p><p class=\"ap-en\">Start early</p><p class=\"sv-price\">評估報價</p><div class=\"ap-tags\"><span>蘇黎世</span><span>洛桑</span><span>普朗克</span></div><div class=\"ap-g\"><b>方案內容</b><dl><dt>補背景</dt><dd class=\"ap-yes\">課程、編程、實驗經歷</dd><dt>備材料</dt><dd class=\"ap-yes\">簡歷、陳述、推薦人</dd><dt>搶開放</dt><dd class=\"ap-yes\">各校一開放就提交</dd><dt>另付</dt><dd class=\"ap-no\">報名費、機票、簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>蘇黎世、洛桑、普朗克都在 11 月至 12 月截止，暑假前後開始準備剛好。</p>",
+    "more": "<h4>說明</h4><p>各校明年日期以當年公告為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E9%A0%90%E7%B4%84%202028%20%E5%B9%B4%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%E7%94%B3%E8%AB%8B%EF%BC%8C%E8%AB%8B%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%E5%8F%8A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E6%83%B3%E5%8E%BB%E7%9A%84%E5%9C%8B%E5%AE%B6%E6%88%96%E9%A0%85%E7%9B%AE%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-check",
+    "region": "代辦項目",
+    "title": "免費初評",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費 <i>Free check</i></span><span class=\"ap-v ok\">先做這步</span></p><p class=\"ap-en\">Which programmes fit</p><div class=\"ap-tags\"><span>看學籍</span><span>看專業</span><span>看時間</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">不確定投哪個</dd><dt>做什麼</dt><dd class=\"ap-yes\">核對資格，挑三至五個項目</dd><dt>要交</dt><dd class=\"\">學校、年級、專業、均分</dd><dt>拿到</dt><dd class=\"ap-yes\">項目名單及截止日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先初評再付款，不符合資格不收費。</p>",
+    "more": "<h4>說明</h4><p>初評免費；確認後按項目數付款。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%85%8D%E8%B2%BB%E5%88%9D%E8%A9%95%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-cv",
+    "region": "代辦項目",
+    "title": "簡歷修改",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Academic CV</i></span><span class=\"ap-v ok\">單獨可選</span></p><p class=\"ap-en\">English academic CV</p><div class=\"ap-tags\"><span>英文版</span><span>歐盟格式</span><span>一至兩頁</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">只有中文簡歷</dd><dt>做什麼</dt><dd class=\"ap-yes\">改成學術簡歷，突出課題</dd><dt>要交</dt><dd class=\"\">舊簡歷、課程、經歷</dd><dt>拿到</dt><dd class=\"ap-yes\">英文簡歷定稿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>蘇黎世指定歐盟格式，一般求職簡歷直接交會吃虧。</p>",
+    "more": "<h4>說明</h4><p>費用按項目數及材料基礎評估報價，確認後才開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E7%B0%A1%E6%AD%B7%E4%BF%AE%E6%94%B9%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-sop",
+    "region": "代辦項目",
+    "title": "動機陳述",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Statement</i></span><span class=\"ap-v ok\">單獨可選</span></p><p class=\"ap-en\">Motivation letter</p><div class=\"ap-tags\"><span>一頁以內</span><span>對準課題</span><span>逐校改寫</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">不知道寫什麼</dd><dt>做什麼</dt><dd class=\"ap-yes\">訪談取材、搭框架、修改英文</dd><dt>要交</dt><dd class=\"\">做過的研究、想做的方向</dd><dt>拿到</dt><dd class=\"ap-yes\">逐項目陳述定稿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寫清楚想跟哪個方向、會用什麼工具，比抒情有用。</p>",
+    "more": "<h4>說明</h4><p>費用按項目數及材料基礎評估報價，確認後才開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E5%8B%95%E6%A9%9F%E9%99%B3%E8%BF%B0%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-ref",
+    "region": "代辦項目",
+    "title": "推薦信件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>References</i></span><span class=\"ap-v ok\">單獨可選</span></p><p class=\"ap-en\">Recommendation letters</p><div class=\"ap-tags\"><span>一至兩封</span><span>老師親簽</span><span>同日截止</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">老師沒時間動筆</dd><dt>做什麼</dt><dd class=\"ap-yes\">起草推薦信初稿，排遞交日</dd><dt>要交</dt><dd class=\"\">推薦人、合作經過</dd><dt>拿到</dt><dd class=\"ap-yes\">初稿交老師修改簽署</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>推薦人由申請人自己找，內容由老師確認後親自遞交。</p>",
+    "more": "<h4>說明</h4><p>費用按項目數及材料基礎評估報價，確認後才開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E6%8E%A8%E8%96%A6%E4%BF%A1%E4%BB%B6%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-prof",
+    "region": "代辦項目",
+    "title": "聯絡導師",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Contact supervisors</i></span><span class=\"ap-v ok\">單獨可選</span></p><p class=\"ap-en\">Find a research group</p><div class=\"ap-tags\"><span>挑課題組</span><span>寫聯絡信</span><span>跟進回覆</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">全年招生的項目</dd><dt>做什麼</dt><dd class=\"ap-yes\">找對口課題組，寫聯絡信</dd><dt>要交</dt><dd class=\"\">成績單、簡歷、方向</dd><dt>拿到</dt><dd class=\"ap-yes\">導師名單及聯絡信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>歐洲分子生物室、阿卜杜拉國王大學適用；蘇黎世明文不准直接找教授。</p>",
+    "more": "<h4>說明</h4><p>費用按項目數及材料基礎評估報價，確認後才開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E8%81%AF%E7%B5%A1%E5%B0%8E%E5%B8%AB%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-app",
+    "region": "代辦項目",
+    "title": "網申遞交",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Online application</i></span><span class=\"ap-v ok\">單獨可選</span></p><p class=\"ap-en\">Submit and track</p><div class=\"ap-tags\"><span>開戶填表</span><span>上傳核對</span><span>跟進結果</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">表格多、時差亂</dd><dt>做什麼</dt><dd class=\"ap-yes\">填表、上傳、按當地時間提交</dd><dt>要交</dt><dd class=\"\">護照資料頁、成績單</dd><dt>拿到</dt><dd class=\"ap-yes\">提交回執及進度</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>截止時間多為當地時間，至少提前兩天交。</p>",
+    "more": "<h4>說明</h4><p>費用按項目數及材料基礎評估報價，確認後才開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E7%B6%B2%E7%94%B3%E9%81%9E%E4%BA%A4%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-int",
+    "region": "代辦項目",
+    "title": "面試輔導",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Interview coaching</i></span><span class=\"ap-v ok\">單獨可選</span></p><p class=\"ap-en\">Mock interviews</p><div class=\"ap-tags\"><span>英語面試</span><span>講課題</span><span>模擬問答</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">收到面試通知</dd><dt>做什麼</dt><dd class=\"ap-yes\">模擬面試、修改答案</dd><dt>要交</dt><dd class=\"\">項目資料、簡歷</dd><dt>拿到</dt><dd class=\"ap-yes\">題目清單及修改意見</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要求雅思的項目，英語多半在面試裡看。</p>",
+    "more": "<h4>說明</h4><p>費用按項目數及材料基礎評估報價，確認後才開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E9%9D%A2%E8%A9%A6%E8%BC%94%E5%B0%8E%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcw",
+    "tab": "svc",
+    "id": "s-visa",
+    "region": "代辦項目",
+    "title": "簽證材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">評估報價 <i>Visa documents</i></span><span class=\"ap-v ok\">單獨可選</span></p><p class=\"ap-en\">Prepare before departure</p><div class=\"ap-tags\"><span>材料清單</span><span>資金證明</span><span>報銷單據</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd class=\"\">拿到錄取</dd><dt>做什麼</dt><dd class=\"ap-yes\">列清單、核對材料、排預約</dd><dt>要交</dt><dd class=\"\">錄取信、護照、在讀證明</dd><dt>拿到</dt><dd class=\"ap-yes\">可遞交的材料包</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>機票先墊付、後報銷的項目，票據和登機證全部留好。</p>",
+    "more": "<h4>說明</h4><p>簽證由使領館決定；涉及正式法律代表時由持牌律師接手。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%9A%91%E6%9C%9F%E7%A0%94%E7%A9%B6%EF%BC%9A%E7%B0%BD%E8%AD%89%E6%9D%90%E6%96%99%E3%80%82%0A%E5%AD%B8%E6%A0%A1%E5%8F%8A%E5%B9%B4%E7%B4%9A%EF%BC%9A%0A%E5%B0%88%E6%A5%AD%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%8FGPA%EF%BC%88%E6%BB%BF%E5%88%86%E5%88%B6%EF%BC%89%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svcl",
     "tab": "svc",
     "id": "s-jp",
     "region": "相關專頁",
@@ -2145,7 +2876,7 @@
     }
    },
    {
-    "group": "svc",
+    "group": "svcl",
     "tab": "svc",
     "id": "s-kr",
     "region": "相關專頁",
@@ -2156,6 +2887,34 @@
     "secondary": {
      "label": "查看專頁",
      "href": "/zh/services/korea-lab-internship/"
+    }
+   },
+   {
+    "group": "svcl",
+    "tab": "svc",
+    "id": "s-phd",
+    "region": "相關專頁",
+    "title": "受薪博士",
+    "chips": [],
+    "desc": "歐洲帶薪博士崗位，暑研之後的下一步。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/europe-funded-phd/"
+    }
+   },
+   {
+    "group": "svcl",
+    "tab": "svc",
+    "id": "s-artint",
+    "region": "相關專頁",
+    "title": "藝術實習",
+    "chips": [],
+    "desc": "江浙滬藝術類實習，簡歷與作品集代辦。",
+    "more": "",
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/china-art-internship/"
     }
    }
   ]
