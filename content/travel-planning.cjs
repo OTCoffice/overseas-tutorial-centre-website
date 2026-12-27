@@ -1,4 +1,5 @@
 const {pageShell}=require('../site'),frame=require('./academic-subpage.cjs'),a=require('./travel-planning.json');
+const {renderStudyNote,style:noteStyle}=require('./study-topic-note.cjs');
 module.exports=()=>{
  const items=require('./travel-planning-items.cjs');
  const prompt='你好，我想諮詢旅遊規劃。\n旅行月份與天數：\n出發地與人數：\n預算與幣別：\n去過的國家：\n旅行興趣：\n自駕或步行需要：';
@@ -17,6 +18,7 @@ module.exports=()=>{
 <p><b>保加利亞</b>　索菲亞到班斯科約 2.5–3 小時，滑雪加溫泉飯店。</p>
 <p>想踩到雪就住山區，古城不一定天天有積雪。</p></div></div>
 <p class="trip-refs">2026 年 12 月 26 日核對，票價是當天查到 1 月出發的經濟艙最低價，隨時會變 · <a href="https://www.starlux-airlines.com/flights/zh-tw/flights-from-taipei-to-czech-republic">星宇航空票價</a> · <a href="https://visit.zakopane.pl/guides/weather-and-climate">札科帕內天氣</a> · <a href="https://regiontatry.sk/en/tourist-information/transport-in-the-region/">塔特拉交通</a></p></section>
+<!--tanzania-safari-note-->
 <section id="penang" class="trip-example">
 <h2>檳城短住一個月｜29 天 28 晚</h2>
 <p>想在同一個地方過日子，可以從喬治市的 Chowrasta Market 早市往外找房。早上買水果、喝咖啡，下午搭標有 Free CAT 的免費市區巴士。看房時，把早餐店、洗衣店和公車站都標在地圖上，看看雨天要走多遠。</p>
@@ -55,9 +57,9 @@ module.exports=()=>{
  let content=frame(a.name,body.replace(/<h2>(檳城短住[^<]+|斐濟遊學[^<]+)<\/h2>/g,'<h2-data>$1</h2-data>')).replaceAll('h2-data','h2').replace('<h2>教育服務與雙語學習</h2>','<h2>路線規劃 · 代訂協助 · 旅途支援</h2>').replace('按主題查閱服務、課程與出版資料，了解內容與聯絡方式。','看雪、海島、親子、蜜月都能排；挑好項目，按「立即代辦」就行。').replaceAll('href="https://wa.me/447947991572"',`href="${wa}"`)
    .replace('<p>海外督導 OTC｜海圖規劃・留學諮詢</p>','')
    .replace('<a class="btn btn-secondary" href="/zh/site-directory/">','<a class="btn btn-secondary btn-back" href="/zh/services/travel-services/" title="返回上級：旅行服務">返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">')
-   .replace('<!--trip-directory-->',()=>directory);
+   .replace('<!--trip-directory-->',()=>directory).replace('<!--tanzania-safari-note-->',()=>renderStudyNote(a.prospectNote));
  const raw=pageShell({title:a.titleZh,path:a.path,lang:'zh-Hant',locale:'zh',current:'services',bodyClass:'trade-page otc-trip',description:a.summaryZh,image:cover,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:content,shareAtBottom:true});
  const html=require('./hero-facts.cjs').heroFacts(raw,require('./hero-facts.json')['/zh/services/travel-planning']);
  return html.replace(/<span class="hf-count">（([^<]+)）<\/span>/g,'<span class="hf-count"> $1</span>').replace('<a class="page-parent-link" href="/zh/services/">返回上級頁面','<a class="page-parent-link" href="/zh/services/travel-services/">← 返回旅行服務')
-   .replace('</head>', '<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">'+css+'<link rel="stylesheet" href="/assets/travel-planning.css?v=20261221"></head>');
+   .replace('</head>', '<link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">'+css+noteStyle+'<link rel="stylesheet" href="/assets/travel-planning.css?v=20261221"></head>');
 };
