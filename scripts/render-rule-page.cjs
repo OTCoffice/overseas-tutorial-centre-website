@@ -38,5 +38,9 @@ const sm = path.join(root, 'sitemap.xml'); let s = fs.readFileSync(sm, 'utf8');
 const loc = `<url><loc>https://overseasuk.com${a.route}</loc></url>`;
 if (!s.includes(loc)) { s = s.replace('</urlset>', `  ${loc}\n</urlset>`); fs.writeFileSync(sm, s); }
 console.log('Updated search, directory and sitemap.');
+// 標準 hero 樣式與三個小按鈕（漏跑會令大標題變小）；簽證移民頁補頁底說明
+const run = (f) => require('child_process').execFileSync(process.execPath, [path.join(__dirname, f), a.route.replace(/^\/zh\//, '').replace(/\/$/, '')], { stdio: 'inherit' });
+run('apply-page-hero.cjs'); run('apply-legal-note.cjs');
+if (!fs.readFileSync(out, 'utf8').includes('otc-page-hero.css')) throw Error('hero css missing ' + a.route);
 };
 if (require.main === module) process.argv.slice(2).forEach(module.exports);
