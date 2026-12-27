@@ -1,3 +1,37 @@
+const {renderStudyNote,style:noteStyle}=require('./study-topic-note.cjs');
+const theatreNote={
+  "id": "uk-acting-playwriting",
+  "heading": "英國戲劇表演本科、碩士及喜劇寫作",
+  "paragraphs": [
+    "如果目標是上台演戲，先看 Acting／Performance；想從演員走向自創劇場，碩士可看 Theatre Making／Theatre Lab；想做喜劇寫手，則比較 Playwriting、Scriptwriting 和 Comedy Writing，三者的作品、試鏡要求和工作方向不完全相同。",
+    "<strong>以倫敦 RADA 目前公布的課程為例：</strong>BA (Hons) Acting 3 年全日制（國際生每年 £29,033），第一輪提交古典及當代獨白影片，後續試鏡及工作坊。MA Theatre Lab 1 年全日制（國際生 £30,250），適合已有表演訓練、想創作劇場作品的人；MA Playwriting 1 年 1 個月全日制（國際生 £30,250），重點是劇本創作及工作坊。以上為校方公布費用，申請不同年份請重查學費和截止時間。別把表演科系、舞台設計和編劇混當一種申請。",
+    "想同時寫喜劇，先試寫 3–5 分鐘獨角短劇、兩人喜劇場景及完整劇本大綱，再根據申請課程的具體要求整理作品；表演則準備獨白、試鏡和表演經歷。RADA 的 Acting 本科平均每週至少 35 小時面授，並可能有晚上和週六排練，不能把兼職收入當成學費來源。",
+    "<strong>在英國兼職也要看居留身份。</strong>Student route 一般不准自僱、經商或從事演藝工作（見 ST 26.5 及其有限例外）；是否可受僱寫劇本，取決於實際工作性質、合約和本人居留條件。未確認前不要接自由職業或演出合約，可先問校方國際學生團隊或合資格移民顧問。"
+  ],
+  "sources": [
+    [
+      "RADA｜BA Acting",
+      "https://www.rada.ac.uk/courses/ba-hons-acting/"
+    ],
+    [
+      "RADA｜MA Theatre Lab",
+      "https://www.rada.ac.uk/courses/ma-theatre-lab/"
+    ],
+    [
+      "RADA｜MA Playwriting",
+      "https://www.rada.ac.uk/courses/ma-playwriting/"
+    ],
+    [
+      "英國政府｜Appendix Student",
+      "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+    ],
+    [
+      "英國政府｜尋找合資格移民顧問",
+      "https://www.gov.uk/find-an-immigration-adviser"
+    ]
+  ],
+  "verified": "2026-12-27"
+};
 const { addGuide } = require('./study-work-guide.cjs');
 const {pageShell}=require('../site');
 const route='/zh/subject-planning/';
@@ -40,8 +74,9 @@ function render(){
 <p class="swg-note">資料核對於 2026 年 12 月 20 日。兩項百分比均為美國勞工統計局列出的全期就業人數變動，分別採用單一職業數據。年報練習為選科示例。</p>
 <a class="swg-jump" href="#sec-biz">商科法學 ↓</a>　<a class="swg-jump" href="#sec-stem">理工電腦 ↓</a></div></details>
 <script>(()=>{const block=document.getElementById('finance-computing');function reveal(){if(location.hash==='#'+block.id){block.open=true;block.scrollIntoView({block:'start'})}}reveal();window.addEventListener('hashchange',reveal)})();</script>
+${noteStyle}${renderStudyNote(theatreNote)}
 ${keep}${dir}
 <section class="band compact-band zh-planning-route" id="application"><div class="section-head compact-head"><div class="eyebrow">Preparation</div><h2>申請準備</h2></div><div class="zh-planning-board"><a href="/zh/countries/"><span>Destination</span><strong>國家與院校</strong><p>按目的地查閱院校、課程及入學資料。</p><em>國別留學規劃 →</em></a><a href="/zh/services/personal-statement-support/"><span>Application</span><strong>申請材料</strong><p>整理學習經歷、個人陳述與申請文件。</p><em>文書服務 →</em></a><a href="/zh/services/phd-application-coaching/"><span>Research</span><strong>博士研究</strong><p>研究題目、導師、資助與研究計劃。</p><em>博士申請 →</em></a></div></section><section class="band compact-band zh-planning-route" id="curating-career" aria-labelledby="curating-career-heading"><div class="section-head compact-head"><div class="eyebrow">Career Planning</div><h2 id="curating-career-heading">職業規劃｜英國藝術策展</h2></div><p>希望從事美術館、畫廊、展覽策劃、館藏研究或公共藝術項目，可比較以下研究生課程的策展實務、藝術史、館藏資源與實習安排。學位類別不盡相同。</p><ul class="curating-course-list"><li><strong>UAL · Chelsea College of Arts</strong>　<a href="https://www.arts.ac.uk/subjects/curation-and-culture/postgraduate/ma-curating-and-collections-chelsea" target="_blank" rel="noopener noreferrer">MA Curating and Collections</a><span> — 館藏、檔案、展覽與公眾活動</span></li><li><strong>Royal College of Art</strong>　<a href="https://www.rca.ac.uk/study/programme-finder/curating-contemporary-art-ma/" target="_blank" rel="noopener noreferrer">MA Curating Contemporary Art</a><span> — 當代藝術策展及跨領域合作</span></li><li><strong>Goldsmiths, University of London</strong>　<a href="https://www.gold.ac.uk/pg/mfa-curating/" target="_blank" rel="noopener noreferrer">MFA Curating</a><span> — 策展實踐與合作項目；學位為 MFA，非 MA</span></li><li><strong>University of Essex</strong>　<a href="https://www.essex.ac.uk/courses/pg00591/1/ma-curating" target="_blank" rel="noopener noreferrer">MA Curating</a><span> — 展覽史、博物館及展覽實務</span></li><li><strong>University of Edinburgh</strong>　<a href="https://www.eca.ed.ac.uk/programme/modern-and-contemporary-art-history-curating-and-criticism-msc" target="_blank" rel="noopener noreferrer">MSc Modern and Contemporary Art: History, Curating and Criticism</a><span> — 藝術史、策展批評與文化機構</span></li></ul><p>申請前請由校方官網核對當期入學要求、學費、作品／實務經驗要求及是否開放申請。資料核對：2026 年 11 月 20 日。</p><p><b>完整比較：</b><a href="/zh/subject-planning/curating-arts-management/">策展藝管｜英美歐亞 26 個策展、藝管與藝術市場碩士 →</a></p><p><a href="/zh/study-planning/#official-school-search">可直申高校與官方選校庫</a> · <a href="/zh/services/art-portfolio-coaching/">藝術與設計申請</a></p></section></main><style>.curating-course-list{padding-left:22px;line-height:1.75;margin:12px 0}.curating-course-list li{margin:8px 0;font-size:14px}.curating-course-list strong{color:#19394d}.curating-course-list a{font-weight:650;text-decoration:underline;text-underline-offset:3px}#curating-career{scroll-margin-top:95px}@media(max-width:650px){.curating-course-list{padding-left:20px}.curating-course-list li{margin:12px 0}}</style>
 <style>.subject-jump{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}.subject-jump a{border:1px solid #c7bcae;padding:8px 12px;color:#173e59;background:#fffaf0;font-size:14px}.subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.subject-grid article{padding:22px;min-width:0;border:1px solid #d7cbbc;border-top:4px solid #b88a2d;background:#fff7e6;scroll-margin-top:24px;display:flex;flex-direction:column}.subject-grid article:nth-child(4n+2){background:#eef3fb;border-top-color:#426397}.subject-grid article:nth-child(4n+3){background:#edf7f4;border-top-color:#39877e}.subject-grid article:nth-child(4n){background:#fff0ea;border-top-color:#b74732}.subject-grid h3{margin:0;color:#142e45;font-size:23px}.subject-grid p{font-size:14px;line-height:1.7;color:#4c596b;margin:10px 0}.subject-grid .subject-fields{font-weight:700;color:#173e59}.subject-grid a{margin-top:auto;padding-top:12px;font-size:13px;color:#173e59;text-decoration:underline;text-underline-offset:3px}.subject-study-main section{scroll-margin-top:24px}.subject-study-main .compact-band{padding-top:30px;padding-bottom:30px}@media(max-width:700px){.subject-grid{grid-template-columns:1fr}}</style>`}),route);}
-module.exports={route,subjects,render};
+module.exports={route,subjects,render,theatreNote};
 
