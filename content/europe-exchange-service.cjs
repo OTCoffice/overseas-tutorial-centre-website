@@ -1,3 +1,4 @@
+const { renderStudyNote, style: noteStyle } = require('./study-topic-note.cjs');
 const {pageShell}=require('../site');
 const a=require('./europe-exchange-service.json');
 const {renderCardDirectory}=require('./card-directory.cjs');
@@ -12,7 +13,8 @@ html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style>
 <section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外督導</div><h1>${a.name}</h1><h2>選課升碩</h2><p class="hero-sub">按兩校要求準備交換與訪問，兼顧學分、均分、實習及碩士申請。</p></div><aside class="service-hero-panel"></aside></div></div></section>
-${renderCardDirectory(a.directory)}`});
+${renderStudyNote(a.prospectNote)}
+${renderCardDirectory(a.directory)}`}).replace('</head>',noteStyle+'</head>');
 
 // Preserve the approved hero when this page is regenerated.
 const renderOriginal=module.exports;

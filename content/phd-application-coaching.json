@@ -5347,5 +5347,21 @@
    }
   ]
  },
- "bodyFormat": "card-directory"
+ "bodyFormat": "card-directory",
+ "prospectNote": {
+   "id": "germany-phd-interview-presentation",
+   "heading": "德國博士面試｜課題組問答與英文簡報",
+   "paragraphs": [
+     "導師的國籍不是判斷面試形式的依據。面試可能由導師單獨進行，也可能由幾位研究人員或甄選委員會參與；實際看邀請信。德國 Halle 的 IWH 博士項目官方甄選例子是約 45 分鐘，包含研究動機、背景和學術論文討論，投影片並非必需。這是個別項目例子，不是德國統一規則。",
+     "<strong>若未指定簡報長度：</strong>先寄信詢問「Could you let me know the expected presentation length, topic and format, and whether other members of the research group will join the interview?」同時準備可縮放的 8–10 分鐘版本（練習建議，非校方要求）：研究問題、背景與空缺、方法、最重要的結果或研究經驗、與該組的契合、下一步。時間短時先刪背景，保留研究邏輯和結果。",
+     "英文不用背長稿。準備一分鐘自我介紹、三個研究方法或局限問題、兩個向導師提出的問題；聽不清可禮貌請對方重述。不要假裝理解、虛構研究成果或讓他人代答。"
+   ],
+   "sources": [
+     [
+       "IWH Halle｜博士招生面試流程",
+       "https://www.iwh-halle.de/en/doctoral-programme/admission/timeline-and-process"
+     ]
+   ],
+   "verified": "2026-12-27"
+ }
 }

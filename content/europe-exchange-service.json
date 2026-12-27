@@ -343,5 +343,25 @@
     "footer": "資料核對：2026 年 11 月 26 日。當期要求以院校及主管機關公告與書面回覆為準。"
   },
   "bodyFormat": "card-directory",
-  "name": "歐洲交換"
+  "name": "歐洲交換",
+  "prospectNote": {
+    "id": "ku-leuven-arts-exchange",
+    "heading": "魯汶大學語言學碩士交換｜成本、選課與實習",
+    "paragraphs": [
+      "語言學研究生先看 KU Leuven 文學院（Faculty of Arts）的交換課程表，不要只看全校排名。校方說典型一學期修 25–32 ECTS，最低 18 ECTS；至少一半學分來自文學院課程，碩士課程所需英文能力為 C1。母校可能要求更多學分；接受的課程及學分轉換須兩校事前書面確認。",
+      "<strong>五個月預算例子：</strong>校方目前估計比利時每月生活費 €1,050–1,400，五個月約 €5,250–7,000，含一般住宿、膳食、學習材料及交通等生活開支；機票、簽證、押金現金周轉及額外旅行另預留，學費依校際協議。不是固定收費或資金證明門檻。",
+      "若研二上交換，先把魯汶考試／補考日期、母校論文和返校實習招聘日曆排在一起；問清掛科是否可補考、成績是否計入原校均分、是否影響畢業，並選一兩門真正對論文有用的課程。沒有可靠的全校掛科比例可用來斷言交換生一定會掛科。"
+    ],
+    "sources": [
+      [
+        "KU Leuven｜文學院交換選課",
+        "https://www.arts.kuleuven.be/english/education/leuven/Academic_information"
+      ],
+      [
+        "KU Leuven｜比利時生活費",
+        "https://www.kuleuven.be/english/education/life-at-ku-leuven/money-matters/cost-of-living-in-belgium"
+      ]
+    ],
+    "verified": "2026-12-27"
+  }
 }

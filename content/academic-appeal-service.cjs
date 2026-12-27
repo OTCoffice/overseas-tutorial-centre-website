@@ -1,3 +1,4 @@
+const { renderStudyNote, style: noteStyle } = require('./study-topic-note.cjs');
 const { pageShell } = require('../site');
 const { renderCardDirectory } = require('./card-directory.cjs');
 const { heroFacts } = require('./hero-facts.cjs');
@@ -46,7 +47,7 @@ module.exports = () => {
   const html = pageShell({ title:a.titleZh, current:'services', lang:'zh-Hant', locale:'zh', path:a.path,
     description:a.summaryZh, image:a.shareImageZh+'?'+a.socialImageVersion,
     imageWidth:1200, imageHeight:600, imageAlt:a.name, bodyClass:'professional-page',
-    body:hero+guide+renderCardDirectory(a.directory) });
-  return heroFacts(html, facts, counts).replace('</head>', css+graybar+style+'</head>')
+    body:hero+guide+renderStudyNote(a.prospectNote)+renderCardDirectory(a.directory) });
+  return heroFacts(html, facts, counts).replace('</head>', css+graybar+style+noteStyle+'</head>')
     .replace('留學申請 · 專業陪跑','留學申請 · 專業代辦');
 };
