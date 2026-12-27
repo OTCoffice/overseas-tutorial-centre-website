@@ -197,6 +197,7 @@ require('./scripts/render-electrical-engineering.cjs');
 require('./scripts/render-rule-page.cjs')('engineering-choice');
 require('./scripts/render-rule-page.cjs')('uk-engineering-top-up'); // /zh/services/uk-engineering-top-up/
 require('./scripts/render-anthropology.cjs');
+require('./scripts/render-music-therapy.cjs');
 require('./scripts/render-sports-leisure.cjs');
 require('./scripts/render-finance.cjs');
 require('./scripts/render-guangzhou-international-high-schools.cjs');

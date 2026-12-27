@@ -1,0 +1,1560 @@
+{
+ "route": "/zh/subject-planning/music-therapy/",
+ "path": "/zh/subject-planning/music-therapy/",
+ "file": "zh/subject-planning/music-therapy/index.html",
+ "slug": "music-therapy",
+ "checked": "2026-12-27",
+ "count": 26,
+ "titleZh": "音樂治療留學｜英美澳加等 26 所碩士：學費、樂器要求、雅思、註冊執業｜海外督導 OTC",
+ "summaryZh": "音樂治療碩士 26 所院校中文卡片：英國、愛爾蘭、澳洲、紐西蘭、美國、加拿大、荷蘭、新加坡、台灣，列學費、樂器要求、雅思和截止日，並說明各地註冊執業、心理諮商雙修和申請準備。",
+ "shareImageZh": "/assets/social/music-therapy-share-20261227.png",
+ "socialImageVersion": "v=20261227-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "音樂治療",
+ "directory": {
+  "title": "音樂治療",
+  "subtitle": "26 所院校，另有路線、準備和註冊說明。右上角「QS」為 2027 世界大學綜合排名。",
+  "searchPlaceholder": "學校、城市、樂器",
+  "tipLabel": "先說清楚",
+  "tip": "音樂治療師不是心理師。想兩樣都做，先看美國的諮商雙修；想省學費，先看英國德比大學。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "way",
+    "label": "先選路線"
+   },
+   {
+    "id": "uk",
+    "label": "英國愛爾蘭"
+   },
+   {
+    "id": "oc",
+    "label": "澳洲紐西蘭"
+   },
+   {
+    "id": "na",
+    "label": "北美院校"
+   },
+   {
+    "id": "ea",
+    "label": "歐洲亞洲"
+   },
+   {
+    "id": "prep",
+    "label": "申請準備"
+   },
+   {
+    "id": "reg",
+    "label": "註冊執業"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "way",
+    "label": "先選路線",
+    "desc": "四種讀法，按科系和目標選",
+    "heroNote": "",
+    "anchor": "sec-way"
+   },
+   {
+    "id": "uk",
+    "label": "英國全日",
+    "desc": "兩年全日制，畢業可申請註冊",
+    "heroNote": "",
+    "anchor": "sec-uk"
+   },
+   {
+    "id": "ukx",
+    "label": "英國受限",
+    "desc": "兼讀制，或須先有英國身份",
+    "heroNote": "",
+    "anchor": "sec-ukx"
+   },
+   {
+    "id": "ie",
+    "label": "愛爾蘭",
+    "desc": "兩年全日制",
+    "heroNote": "",
+    "anchor": "sec-ie"
+   },
+   {
+    "id": "au",
+    "label": "澳洲",
+    "desc": "全國兩所認可課程",
+    "heroNote": "",
+    "anchor": "sec-au"
+   },
+   {
+    "id": "nz",
+    "label": "紐西蘭",
+    "desc": "全國一所",
+    "heroNote": "",
+    "anchor": "sec-nz"
+   },
+   {
+    "id": "dual",
+    "label": "諮商雙修",
+    "desc": "心理諮商和音樂治療一起讀",
+    "heroNote": "",
+    "anchor": "sec-dual"
+   },
+   {
+    "id": "us",
+    "label": "美國碩士",
+    "desc": "多數要音樂本科，先補學分",
+    "heroNote": "",
+    "anchor": "sec-us"
+   },
+   {
+    "id": "ca",
+    "label": "加拿大",
+    "desc": "碩士或文憑，含實習",
+    "heroNote": "",
+    "anchor": "sec-ca"
+   },
+   {
+    "id": "eu",
+    "label": "歐洲",
+    "desc": "荷蘭，隔年招生",
+    "heroNote": "",
+    "anchor": "sec-eu"
+   },
+   {
+    "id": "as",
+    "label": "亞洲",
+    "desc": "新加坡英文授課、台灣中文授課",
+    "heroNote": "",
+    "anchor": "sec-as"
+   },
+   {
+    "id": "prep",
+    "label": "申請準備",
+    "desc": "樂器、學分、經驗、英文",
+    "heroNote": "",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "reg",
+    "label": "註冊執業",
+    "desc": "六個地方，誰發證、怎麼拿",
+    "heroNote": "",
+    "anchor": "sec-reg"
+   },
+   {
+    "id": "svc",
+    "label": "委託服務",
+    "desc": "免費評估、申請、面試",
+    "heroNote": "",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "w-ma",
+    "region": "讀法",
+    "title": "兩年碩士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">讀法 <i>Two-year master’s</i></span><span class=\"ap-v ok\">最常走</span></p><p class=\"ap-en\">Clinical master’s in music therapy</p><div class=\"ap-tags\"><span>大學畢業</span><span>會樂器</span><span>含實習</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合誰</dt><dd>任何科系畢業、會一樣樂器</dd><dt>時間</dt><dd>全日制 2 年</dd><dt>畢業拿到</dt><dd class=\"ap-yes\">可申請當地音樂治療師註冊</dd><dt>代表學校</dt><dd>德比、羅漢普頓、墨爾本</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒讀過音樂治療也能直接讀，靠樂器和相關經驗過關。</p>",
+    "more": "<h4>說明</h4><p>英國、愛爾蘭、澳洲、新加坡多為兩年全日制，課程包含校外實習和督導。多數學校偏好音樂本科，但心理、教育、護理、社工背景有足夠音樂能力也接受。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.roehampton.ac.uk/study/postgraduate-taught-courses/music-therapy/\" target=\"_blank\" rel=\"noopener\">羅漢普頓大學</a></li></ul>"
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "w-dual",
+    "region": "讀法",
+    "title": "諮商雙修",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">讀法 <i>Counseling plus music therapy</i></span><span class=\"ap-v ok\">兩個夢合一</span></p><p class=\"ap-en\">Clinical mental health counseling + music therapy</p><div class=\"ap-tags\"><span>心理諮商</span><span>音樂治療</span><span>美國</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合誰</dt><dd>既想當諮商師又想做音樂的人</dd><dt>時間</dt><dd>約 3 年，看背景</dd><dt>畢業拿到</dt><dd class=\"ap-yes\">可走諮商師和音樂治療師兩條路</dd><dt>代表學校</dt><dd>萊斯利大學、伊馬庫拉塔大學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想做心理又做音樂，先看這條；諮商師執照另有時數和考試。</p>",
+    "more": "<h4>說明</h4><p>美國有學校把臨床心理諮商和音樂治療放在同一個學程。畢業後音樂治療師要考全國認證考試，諮商師要按各州規定累積督導時數及考試。要回台灣當諮商心理師，須另查考選部對國外學歷、課程和實習的規定。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://catalog.immaculata.edu/graduate-catalog/academic-programs/music-therapy/\" target=\"_blank\" rel=\"noopener\">伊馬庫拉塔大學</a></li></ul>"
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "w-eq",
+    "region": "讀法",
+    "title": "補修銜接",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">讀法 <i>Equivalency route</i></span><span class=\"ap-v ok\">音樂系適用</span></p><p class=\"ap-en\">Equivalency plus master’s</p><div class=\"ap-tags\"><span>音樂本科</span><span>先補學分</span><span>再讀碩</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合誰</dt><dd>音樂本科，沒讀過音樂治療</dd><dt>時間</dt><dd>55–60 學分，另加實習</dd><dt>畢業拿到</dt><dd class=\"ap-yes\">可考美國音樂治療師認證</dd><dt>代表學校</dt><dd>洛約拉、莫洛伊、俄亥俄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>美國很多碩士要先補音樂治療基礎課，讀之前把總學分問清楚。</p>",
+    "more": "<h4>說明</h4><p>美國音樂治療的入門學歷是本科，所以只有音樂本科的人要先補同等課程。洛約拉大學新奧爾良分校為 55 學分，莫洛伊大學為 60 學分。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://2026bulletin.loyno.edu/graduate-bulletin/cmm\" target=\"_blank\" rel=\"noopener\">洛約拉大學課程手冊</a></li><li><a href=\"https://www.molloy.edu/academics/schools/arts-sciences/graduate/music-therapy/\" target=\"_blank\" rel=\"noopener\">莫洛伊大學</a></li></ul>"
+   },
+   {
+    "group": "way",
+    "tab": "way",
+    "id": "w-dip",
+    "region": "讀法",
+    "title": "研究文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">讀法 <i>Graduate diploma</i></span><span class=\"ap-v tbd\">學分要求高</span></p><p class=\"ap-en\">Graduate diploma in music therapy</p><div class=\"ap-tags\"><span>一年課程</span><span>加拿大</span><span>先修多</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>適合誰</dt><dd>音樂和心理學分都修夠的人</dd><dt>時間</dt><dd>約 1 年</dd><dt>畢業拿到</dt><dd class=\"ap-yes\">可走加拿大及美國認證</dd><dt>代表學校</dt><dd>康考迪亞大學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>時間最短，但音樂、心理各要 24 學分，缺一不可。</p>",
+    "more": "<h4>說明</h4><p>康考迪亞大學研究生文憑 28 學分，要求本科有音樂 24 學分、心理學 24 學分，另修過音樂治療導論。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.concordia.ca/academics/graduate/music-therapy-diploma.html\" target=\"_blank\" rel=\"noopener\">康考迪亞大學</a></li></ul>"
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-derby",
+    "region": "",
+    "title": "德比大學",
+    "en": "University of Derby",
+    "loc": "德比 Derby",
+    "badge": "學費較低",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "£21,240／全程（2027/28）"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "相關學士，或豐富經驗"
+     ],
+     [
+      "音樂",
+      "面試時看"
+     ],
+     [
+      "英文",
+      "雅思 7（各項 6.5）"
+     ],
+     [
+      "截止",
+      "2027 年 5 月 28 日"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>德比大學 University of Derby</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：£21,240／全程（2027/28）</li><li>學制：全日制 2 年</li><li>成績：相關學士，或豐富經驗</li><li>音樂：面試時看</li><li>英文：雅思 7（各項 6.5）</li><li>截止：2027 年 5 月 28 日</li></ul><p>學費是兩年全程的總價，本頁英國全日制課程裡最低。申請分批一起審，建議早遞。要有與情緒困擾、學習或發展障礙人士相處的經驗。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.derby.ac.uk/postgraduate/therapeutic-practice-courses/music-therapy-ma/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%BE%B7%E6%AF%94%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-roe",
+    "region": "",
+    "title": "羅漢普頓大學",
+    "en": "University of Roehampton",
+    "loc": "倫敦 London",
+    "badge": "可註冊",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "£19,549／年"
+     ],
+     [
+      "學制",
+      "全日制 2 年；兼讀 3 年"
+     ],
+     [
+      "成績",
+      "學士三等以上，多為音樂系"
+     ],
+     [
+      "音樂",
+      "主修樂器＋鍵盤；錄音 15 分鐘"
+     ],
+     [
+      "英文",
+      "雅思 7（各項 6.5）"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 11 日"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>羅漢普頓大學 University of Roehampton</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：£19,549／年</li><li>學制：全日制 2 年；兼讀 3 年</li><li>成績：學士三等以上，多為音樂系</li><li>音樂：主修樂器＋鍵盤；錄音 15 分鐘</li><li>英文：雅思 7（各項 6.5）</li><li>截止：2027 年 1 月 11 日</li></ul><p>心理、教育、護理、社工、表演等相關學歷，有音樂能力也可申請。錄音含兩首對比曲、一首鍵盤、一段即興。面試在 2 至 3 月。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.roehampton.ac.uk/study/postgraduate-taught-courses/music-therapy/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E7%BE%85%E6%BC%A2%E6%99%AE%E9%A0%93%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-aru",
+    "region": "",
+    "title": "安格利亞魯斯金大學",
+    "en": "Anglia Ruskin University",
+    "loc": "劍橋 Cambridge",
+    "badge": "可註冊",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "£19,750／年（2027/28）"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "未列分數，看音樂能力和經驗"
+     ],
+     [
+      "音樂",
+      "作品集、面試、試奏"
+     ],
+     [
+      "英文",
+      "雅思 7（各項 6.5）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>安格利亞魯斯金大學 Anglia Ruskin University</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：£19,750／年（2027/28）</li><li>學制：全日制 2 年</li><li>成績：未列分數，看音樂能力和經驗</li><li>音樂：作品集、面試、試奏</li><li>英文：雅思 7（各項 6.5）</li><li>截止：以官網為準</li></ul><p>1994 年起培訓音樂治療師，設有劍橋音樂治療研究所。申請人宜有相關臨床或照護經驗。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.aru.ac.uk/study/postgraduate/music-therapy\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%AE%89%E6%A0%BC%E5%88%A9%E4%BA%9E%E9%AD%AF%E6%96%AF%E9%87%91%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-qmu",
+    "region": "",
+    "title": "瑪格麗特女王大學",
+    "en": "Queen Margaret University",
+    "loc": "愛丁堡 Edinburgh",
+    "badge": "可註冊",
+    "prog": "音樂治療碩士 MSc Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "£16,725／年（第三方）"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "榮譽學士，或同等專業資格"
+     ],
+     [
+      "音樂",
+      "程度要高，不必識五線譜"
+     ],
+     [
+      "英文",
+      "雅思 7（各項 6.5）"
+     ],
+     [
+      "截止",
+      "招滿為止"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>瑪格麗特女王大學 Queen Margaret University</h4><p>音樂治療碩士 MSc Music Therapy</p><ul><li>學費：£16,725／年（第三方）</li><li>學制：全日制 2 年</li><li>成績：榮譽學士，或同等專業資格</li><li>音樂：程度要高，不必識五線譜</li><li>英文：雅思 7（各項 6.5）</li><li>截止：招滿為止</li></ul><p>沒有兼讀制。每週實習加上課約 3 天。要一年與社區、教育或醫療服務對象相處的經驗。面試多在 1 至 6 月。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.qmu.ac.uk/study-here/postgraduate-study/2027/msc-music-therapy\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E7%91%AA%E6%A0%BC%E9%BA%97%E7%89%B9%E5%A5%B3%E7%8E%8B%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "uk",
+    "tab": "uk",
+    "id": "s-gsmd",
+    "region": "",
+    "title": "市政廳音樂及戲劇學院",
+    "en": "Guildhall School of Music & Drama",
+    "loc": "倫敦 London",
+    "badge": "音樂專門院校",
+    "prog": "音樂治療碩士 MA in Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準；申請費 £129"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "榮譽學士，以音樂系最多"
+     ],
+     [
+      "音樂",
+      "試奏、面試，再交學術作業"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "2027 屆 12 月 9 日已截止"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>市政廳音樂及戲劇學院 Guildhall School of Music & Drama</h4><p>音樂治療碩士 MA in Music Therapy</p><ul><li>學費：以官網為準；申請費 £129</li><li>學制：全日制 2 年</li><li>成績：榮譽學士，以音樂系最多</li><li>音樂：試奏、面試，再交學術作業</li><li>英文：以官網為準</li><li>截止：2027 屆 12 月 9 日已截止</li></ul><p>音樂程度要求高，偏好大學畢業後有一些經驗的申請人。想報的看 2028 年入學。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.gsmd.ac.uk/study-with-guildhall/ma-in-music-therapy\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%B8%82%E6%94%BF%E5%BB%B3%E9%9F%B3%E6%A8%82%E5%8F%8A%E6%88%B2%E5%8A%87%E5%AD%B8%E9%99%A2%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ukx",
+    "tab": "uk",
+    "id": "s-usw",
+    "region": "",
+    "title": "南威爾斯大學",
+    "en": "University of South Wales",
+    "loc": "紐波特 Newport",
+    "badge": "只有兼讀",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "按學分收費"
+     ],
+     [
+      "學制",
+      "兼讀 3 年"
+     ],
+     [
+      "成績",
+      "相關學士，或豐富經驗"
+     ],
+     [
+      "音樂",
+      "主修樂器或人聲，不必識譜"
+     ],
+     [
+      "英文",
+      "雅思 7（各項 6.5）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>南威爾斯大學 University of South Wales</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：按學分收費</li><li>學制：兼讀 3 年</li><li>成績：相關學士，或豐富經驗</li><li>音樂：主修樂器或人聲，不必識譜</li><li>英文：雅思 7（各項 6.5）</li><li>截止：以官網為準</li></ul><p>只有兼讀制，要辦學生簽證的一般不適用；已有英國居留的可以考慮。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.southwales.ac.uk/courses/ma-music-therapy/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%8D%97%E5%A8%81%E7%88%BE%E6%96%AF%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ukx",
+    "tab": "uk",
+    "id": "s-uwe",
+    "region": "",
+    "title": "西英格蘭大學",
+    "en": "UWE Bristol",
+    "loc": "布里斯托 Bristol",
+    "badge": "只有兼讀",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "兼讀 3 年"
+     ],
+     [
+      "成績",
+      "良好學士"
+     ],
+     [
+      "音樂",
+      "即興和伴奏能力"
+     ],
+     [
+      "英文",
+      "雅思 6.5（第三方）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>西英格蘭大學 UWE Bristol</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：兼讀 3 年</li><li>成績：良好學士</li><li>音樂：即興和伴奏能力</li><li>英文：雅思 6.5（第三方）</li><li>截止：以官網為準</li></ul><p>只有兼讀制，要辦學生簽證的一般不適用。人在海外的可安排線上面試試奏。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://courses.uwe.ac.uk/B99942/music-therapy\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E8%A5%BF%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ukx",
+    "tab": "uk",
+    "id": "s-nr",
+    "region": "",
+    "title": "諾多夫羅賓斯",
+    "en": "Nordoff and Robbins",
+    "loc": "倫敦等地 London",
+    "badge": "須有英國身份",
+    "prog": "音樂治療碩士 Master of Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "£10,000／全程"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "看能力，不限科系"
+     ],
+     [
+      "音樂",
+      "要跟考官一起即興彈唱"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>諾多夫羅賓斯 Nordoff and Robbins</h4><p>音樂治療碩士 Master of Music Therapy</p><ul><li>學費：£10,000／全程</li><li>學制：全日制 2 年</li><li>成績：看能力，不限科系</li><li>音樂：要跟考官一起即興彈唱</li><li>英文：以官網為準</li><li>截止：以官網為準</li></ul><p>學校註明受簽證限制，只收已有權在英國居住和讀書的人。需要學生簽證的不能報。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.nordoff-robbins.org.uk/master-of-music-therapy-mmt/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E8%AB%BE%E5%A4%9A%E5%A4%AB%E7%BE%85%E8%B3%93%E6%96%AF%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ie",
+    "tab": "uk",
+    "id": "s-ul",
+    "region": "",
+    "title": "利默里克大學",
+    "en": "University of Limerick",
+    "loc": "利默里克 Limerick",
+    "badge": "愛爾蘭",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "€18,600／年"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "學士，約二級（第三方）"
+     ],
+     [
+      "音樂",
+      "主修樂器；鋼琴、吉他伴唱"
+     ],
+     [
+      "英文",
+      "雅思 6.5（各項 6）；托福 90"
+     ],
+     [
+      "截止",
+      "1 月 11 日；3 月 11 日"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>利默里克大學 University of Limerick</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：€18,600／年</li><li>學制：全日制 2 年</li><li>成績：學士，約二級（第三方）</li><li>音樂：主修樂器；鋼琴、吉他伴唱</li><li>英文：雅思 6.5（各項 6）；托福 90</li><li>截止：1 月 11 日；3 月 11 日</li></ul><p>兩批面試分別在 2 月和 4 月，先到先得。線上面試試奏。另要自費參加心理治療。2026/27 年收費表為 €18,000。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.ul.ie/gps/course/music-therapy-ma\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://www.ul.ie/fees/course-fees/postgraduate-fees/postgraduate-taught-fees-2026-2027\" target=\"_blank\" rel=\"noopener\">收費表</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%88%A9%E9%BB%98%E9%87%8C%E5%85%8B%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "oc",
+    "id": "s-mel",
+    "region": "",
+    "title": "墨爾本大學",
+    "en": "The University of Melbourne",
+    "loc": "墨爾本 Melbourne",
+    "badge": "QS 第 22",
+    "prog": "音樂治療碩士 Master of Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "A$46,976／年（2026）"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "任何科系學士，未列分數"
+     ],
+     [
+      "音樂",
+      "約考級 8 級術科、5 級樂理"
+     ],
+     [
+      "英文",
+      "雅思 6.5（各項 6）"
+     ],
+     [
+      "截止",
+      "2027 年 2 月 22 日開學"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>墨爾本大學 The University of Melbourne</h4><p>音樂治療碩士 Master of Music Therapy</p><ul><li>學費：A$46,976／年（2026）</li><li>學制：全日制 2 年</li><li>成績：任何科系學士，未列分數</li><li>音樂：約考級 8 級術科、5 級樂理</li><li>英文：雅思 6.5（各項 6）</li><li>截止：2027 年 2 月 22 日開學</li></ul><p>要 12.5 學分心理學或認可網上課，並有社區或健康相關經驗。交作品集、500 字陳述及試奏，入圍再面試。每年不超過 50 人。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/master-of-music-therapy/entry-requirements/\" target=\"_blank\" rel=\"noopener\">入學要求</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%A2%A8%E7%88%BE%E6%9C%AC%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "au",
+    "tab": "oc",
+    "id": "s-wsu",
+    "region": "",
+    "title": "西悉尼大學",
+    "en": "Western Sydney University",
+    "loc": "悉尼 Penrith, Sydney",
+    "badge": "可註冊",
+    "prog": "創意音樂治療碩士 Master of Creative Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "A$35,372／年（第三方）"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "音樂、教育、健康、社科等學士"
+     ],
+     [
+      "音樂",
+      "三段影片，線上試奏面試"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "2027 年 1 月 18 日"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>西悉尼大學 Western Sydney University</h4><p>創意音樂治療碩士 Master of Creative Music Therapy</p><ul><li>學費：A$35,372／年（第三方）</li><li>學制：全日制 2 年</li><li>成績：音樂、教育、健康、社科等學士</li><li>音樂：三段影片，線上試奏面試</li><li>英文：以官網為準</li><li>截止：2027 年 1 月 18 日</li></ul><p>2027 年 3 月 1 日開學，邊審邊發錄取。學生簽證只能讀全日制。每年約 30 人。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-creative-music-therapy\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E8%A5%BF%E6%82%89%E5%B0%BC%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "nz",
+    "tab": "oc",
+    "id": "s-vuw",
+    "region": "",
+    "title": "惠靈頓維多利亞大學",
+    "en": "Victoria University of Wellington",
+    "loc": "惠靈頓 Wellington",
+    "badge": "QS 第 241",
+    "prog": "音樂治療碩士 Master of Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "NZ$44,350／年（2026）"
+     ],
+     [
+      "學制",
+      "4 個學期"
+     ],
+     [
+      "成績",
+      "相關學士，或豐富經驗"
+     ],
+     [
+      "音樂",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5（各項 6）；托福 90"
+     ],
+     [
+      "截止",
+      "2027 年 2 月 22 日開學"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>惠靈頓維多利亞大學 Victoria University of Wellington</h4><p>音樂治療碩士 Master of Music Therapy</p><ul><li>學費：NZ$44,350／年（2026）</li><li>學制：4 個學期</li><li>成績：相關學士，或豐富經驗</li><li>音樂：以官網為準</li><li>英文：雅思 6.5（各項 6）；托福 90</li><li>截止：2027 年 2 月 22 日開學</li></ul><p>紐西蘭唯一的音樂治療碩士，與紐西蘭音樂治療協會合作開辦。學費為國際課程平台所列。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.idp.com/universities-and-colleges/victoria-university-of-wellington/master-of-music-therapy-by-coursework-and-research/PRG-NZ-00330304/\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E6%83%A0%E9%9D%88%E9%A0%93%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "dual",
+    "tab": "na",
+    "id": "s-les",
+    "region": "",
+    "title": "萊斯利大學",
+    "en": "Lesley University",
+    "loc": "麻州劍橋 Cambridge, MA",
+    "badge": "諮商雙修",
+    "prog": "臨床心理諮商（音樂治療）碩士 MA Clinical Mental Health Counseling: Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "US$1,410／學分（第三方）"
+     ],
+     [
+      "學制",
+      "約 3 年"
+     ],
+     [
+      "成績",
+      "GPA 3.0（第三方）"
+     ],
+     [
+      "音樂",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "托福 80（第三方）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>萊斯利大學 Lesley University</h4><p>臨床心理諮商（音樂治療）碩士 MA Clinical Mental Health Counseling: Music Therapy</p><ul><li>學費：US$1,410／學分（第三方）</li><li>學制：約 3 年</li><li>成績：GPA 3.0（第三方）</li><li>音樂：以官網為準</li><li>英文：托福 80（第三方）</li><li>截止：以官網為準</li></ul><p>以心理諮商為主體，音樂治療為專修方向。諮商師執照按各州規定另外辦理。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.mastersportal.com/studies/179476/clinical-mental-health-counseling-music-therapy.html\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E8%90%8A%E6%96%AF%E5%88%A9%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "dual",
+    "tab": "na",
+    "id": "s-imm",
+    "region": "",
+    "title": "伊馬庫拉塔大學",
+    "en": "Immaculata University",
+    "loc": "賓州 Pennsylvania",
+    "badge": "諮商雙修",
+    "prog": "音樂治療碩士，可併讀心理諮商 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "銜接班 60 學分"
+     ],
+     [
+      "成績",
+      "學士學位"
+     ],
+     [
+      "音樂",
+      "試奏面試；吉他、鋼琴、聲樂"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>伊馬庫拉塔大學 Immaculata University</h4><p>音樂治療碩士，可併讀心理諮商 MA Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：銜接班 60 學分</li><li>成績：學士學位</li><li>音樂：試奏面試；吉他、鋼琴、聲樂</li><li>英文：以官網為準</li><li>截止：以官網為準</li></ul><p>可讀臨床心理諮商與音樂治療雙學位，兩邊的實習都要完成。先修課包括樂理、聽寫、音樂史和基礎心理。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://catalog.immaculata.edu/graduate-catalog/academic-programs/music-therapy/\" target=\"_blank\" rel=\"noopener\">課程手冊</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E4%BC%8A%E9%A6%AC%E5%BA%AB%E6%8B%89%E5%A1%94%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "s-nyu",
+    "region": "",
+    "title": "紐約大學",
+    "en": "New York University",
+    "loc": "紐約 New York",
+    "badge": "QS 第 58",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "48–60 學分"
+     ],
+     [
+      "成績",
+      "不須音樂治療本科"
+     ],
+     [
+      "音樂",
+      "入學考樂理，另有面試"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "1 月 15 日（秋季）"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>紐約大學 New York University</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：48–60 學分</li><li>成績：不須音樂治療本科</li><li>音樂：入學考樂理，另有面試</li><li>英文：以官網為準</li><li>截止：1 月 15 日（秋季）</li></ul><p>偏心理治療取向，課程對應全國認證及紐約州執照。學費高，先算總學分再決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://steinhardt.nyu.edu/degree/ma-music-therapy\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://steinhardt.nyu.edu/degree/ma-music-therapy/how-apply\" target=\"_blank\" rel=\"noopener\">申請要求</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E7%B4%90%E7%B4%84%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "s-mol",
+    "region": "",
+    "title": "莫洛伊大學",
+    "en": "Molloy University",
+    "loc": "紐約長島 Long Island",
+    "badge": "音樂系適用",
+    "prog": "音樂治療碩士 MS Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "音樂本科 60 學分"
+     ],
+     [
+      "成績",
+      "音樂學士"
+     ],
+     [
+      "音樂",
+      "要試奏"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "2027 年 2 月 1 日"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>莫洛伊大學 Molloy University</h4><p>音樂治療碩士 MS Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：音樂本科 60 學分</li><li>成績：音樂學士</li><li>音樂：要試奏</li><li>英文：以官網為準</li><li>截止：2027 年 2 月 1 日</li></ul><p>已有音樂治療本科的為 48 學分。2 月 1 日也是獎學金和助教職的截止日。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.molloy.edu/academics/schools/arts-sciences/graduate/music-therapy/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E8%8E%AB%E6%B4%9B%E4%BC%8A%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "s-loy",
+    "region": "",
+    "title": "新奧爾良洛約拉大學",
+    "en": "Loyola University New Orleans",
+    "loc": "新奧爾良 New Orleans",
+    "badge": "音樂系適用",
+    "prog": "音樂治療銜接碩士 MMT Equivalency",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "55 學分"
+     ],
+     [
+      "成績",
+      "音樂學士"
+     ],
+     [
+      "音樂",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>新奧爾良洛約拉大學 Loyola University New Orleans</h4><p>音樂治療銜接碩士 MMT Equivalency</p><ul><li>學費：以官網為準</li><li>學制：55 學分</li><li>成績：音樂學士</li><li>音樂：以官網為準</li><li>英文：以官網為準</li><li>截止：以官網為準</li></ul><p>先補基礎課和實習，拿到全國認證後再讀 15 學分線上碩士課。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://2026bulletin.loyno.edu/graduate-bulletin/cmm\" target=\"_blank\" rel=\"noopener\">課程手冊</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E6%96%B0%E5%A5%A7%E7%88%BE%E8%89%AF%E6%B4%9B%E7%B4%84%E6%8B%89%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "s-ohio",
+    "region": "",
+    "title": "俄亥俄大學",
+    "en": "Ohio University",
+    "loc": "俄亥俄州 Athens, OH",
+    "badge": "音樂系適用",
+    "prog": "音樂治療碩士 MM Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "34 學分，另加補修"
+     ],
+     [
+      "成績",
+      "音樂學士"
+     ],
+     [
+      "音樂",
+      "要試奏"
+     ],
+     [
+      "英文",
+      "托福 80"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>俄亥俄大學 Ohio University</h4><p>音樂治療碩士 MM Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：34 學分，另加補修</li><li>成績：音樂學士</li><li>音樂：要試奏</li><li>英文：托福 80</li><li>截止：以官網為準</li></ul><p>沒讀過音樂治療的，補修多少學分由系主任逐案決定。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.ohio.edu/fine-arts/music/graduate/therapy\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E4%BF%84%E4%BA%A5%E4%BF%84%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "s-gcsu",
+    "region": "",
+    "title": "喬治亞學院",
+    "en": "Georgia College & State University",
+    "loc": "喬治亞州 Georgia",
+    "badge": "音樂系適用",
+    "prog": "音樂治療碩士 Master of Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "先補修再讀碩"
+     ],
+     [
+      "成績",
+      "GPA 2.75；音樂相關學士"
+     ],
+     [
+      "音樂",
+      "主修樂器，另加自彈自唱"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>喬治亞學院 Georgia College & State University</h4><p>音樂治療碩士 Master of Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：先補修再讀碩</li><li>成績：GPA 2.75；音樂相關學士</li><li>音樂：主修樂器，另加自彈自唱</li><li>英文：以官網為準</li><li>截止：以官網為準</li></ul><p>試奏可到場或交影片。銜接部分要到校讀。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.gcsu.edu/sites/default/files/documents/2026-09/Master%20of%20Music%20Therapy%20Handbook%202026-2027.pdf\" target=\"_blank\" rel=\"noopener\">2026–27 手冊</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%96%AC%E6%B2%BB%E4%BA%9E%E5%AD%B8%E9%99%A2%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "us",
+    "tab": "na",
+    "id": "s-np",
+    "region": "",
+    "title": "紐約州立大學紐柏茲分校",
+    "en": "SUNY New Paltz",
+    "loc": "紐約州 New Paltz, NY",
+    "badge": "音樂系適用",
+    "prog": "音樂治療碩士 MS Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "音樂學士（60 學分），GPA 3.0"
+     ],
+     [
+      "音樂",
+      "以官網為準"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 80"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>紐約州立大學紐柏茲分校 SUNY New Paltz</h4><p>音樂治療碩士 MS Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：以官網為準</li><li>成績：音樂學士（60 學分），GPA 3.0</li><li>音樂：以官網為準</li><li>英文：雅思 6.5；托福 80</li><li>截止：以官網為準</li></ul><p>要求為國際課程平台所列，遞件前再向學校核對。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://catalogue-prd-admin.idp.com/taiwan/Categories/Performing-Arts-and-Music/Music/Master-of-Science-in-Music-Therapy/p/PRG-US-00043367\" target=\"_blank\" rel=\"noopener\">課程資料</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E7%B4%90%E7%B4%84%E5%B7%9E%E7%AB%8B%E5%A4%A7%E5%AD%B8%E7%B4%90%E6%9F%8F%E8%8C%B2%E5%88%86%E6%A0%A1%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ca",
+    "tab": "na",
+    "id": "s-wlu",
+    "region": "",
+    "title": "勞里埃大學",
+    "en": "Wilfrid Laurier University",
+    "loc": "安省滑鐵盧 Waterloo, ON",
+    "badge": "加拿大",
+    "prog": "音樂治療碩士 Master of Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "CA$27,561／年（第三方）"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "四年學士 B（73% 起）"
+     ],
+     [
+      "音樂",
+      "鋼琴約考級 6 級，另有試奏"
+     ],
+     [
+      "英文",
+      "雅思 6.5；托福 83（第三方）"
+     ],
+     [
+      "截止",
+      "以官網為準"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>勞里埃大學 Wilfrid Laurier University</h4><p>音樂治療碩士 Master of Music Therapy</p><ul><li>學費：CA$27,561／年（第三方）</li><li>學制：全日制 2 年</li><li>成績：四年學士 B（73% 起）</li><li>音樂：鋼琴約考級 6 級，另有試奏</li><li>英文：雅思 6.5；托福 83（第三方）</li><li>截止：以官網為準</li></ul><p>音樂或心理等相關四年制榮譽學士可申請，另須修過指定心理學課。含 1,000 小時實習。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.wlu.ca/programs/music/graduate/music-therapy-mmt/index.html\" target=\"_blank\" rel=\"noopener\">課程頁</a></li><li><a href=\"https://academic-calendar.wlu.ca/program.php?cal=3&d=2840&p=6376&s=1090&y=88\" target=\"_blank\" rel=\"noopener\">2023/24 入學規定</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%8B%9E%E9%87%8C%E5%9F%83%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "ca",
+    "tab": "na",
+    "id": "s-con",
+    "region": "",
+    "title": "康考迪亞大學",
+    "en": "Concordia University",
+    "loc": "蒙特婁 Montréal, QC",
+    "badge": "文憑課程",
+    "prog": "音樂治療研究生文憑 Graduate Diploma in Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "約 1 年，28 學分"
+     ],
+     [
+      "成績",
+      "音樂、心理各 24 學分"
+     ],
+     [
+      "音樂",
+      "達音樂學士畢業程度"
+     ],
+     [
+      "英文",
+      "以官網為準"
+     ],
+     [
+      "截止",
+      "12 月 15 日"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>康考迪亞大學 Concordia University</h4><p>音樂治療研究生文憑 Graduate Diploma in Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：約 1 年，28 學分</li><li>成績：音樂、心理各 24 學分</li><li>音樂：達音樂學士畢業程度</li><li>英文：以官網為準</li><li>截止：12 月 15 日</li></ul><p>另要修過音樂治療導論 3 學分。讀完可再接線上為主的創意藝術治療碩士。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.concordia.ca/academics/graduate/music-therapy-diploma.html\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E5%BA%B7%E8%80%83%E8%BF%AA%E4%BA%9E%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "eu",
+    "tab": "ea",
+    "id": "s-cod",
+    "region": "",
+    "title": "科達茲藝術大學",
+    "en": "Codarts",
+    "loc": "鹿特丹 Rotterdam",
+    "badge": "隔年招生",
+    "prog": "音樂治療碩士 Master of Arts Therapies: Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "以官網為準"
+     ],
+     [
+      "學制",
+      "以官網為準"
+     ],
+     [
+      "成績",
+      "以官網為準"
+     ],
+     [
+      "音樂",
+      "小組試音，線上面談"
+     ],
+     [
+      "英文",
+      "要交英文證明"
+     ],
+     [
+      "截止",
+      "下一班 2028 年 9 月"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>科達茲藝術大學 Codarts</h4><p>音樂治療碩士 Master of Arts Therapies: Music Therapy</p><ul><li>學費：以官網為準</li><li>學制：以官網為準</li><li>成績：以官網為準</li><li>音樂：小組試音，線上面談</li><li>英文：要交英文證明</li><li>截止：下一班 2028 年 9 月</li></ul><p>每兩年招一次，2026 年 9 月已開班。荷蘭或英國學士可免英文證明。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.codarts.nl/en/education/masters/master-of-arts-therapies/music-therapy/admission\" target=\"_blank\" rel=\"noopener\">申請頁</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E7%A7%91%E9%81%94%E8%8C%B2%E8%97%9D%E8%A1%93%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "as",
+    "tab": "ea",
+    "id": "s-las",
+    "region": "",
+    "title": "拉薩爾藝術學院",
+    "en": "LASALLE College of the Arts",
+    "loc": "新加坡 Singapore",
+    "badge": "藝術專門院校",
+    "prog": "音樂治療碩士 MA Music Therapy",
+    "rows": [
+     [
+      "學費",
+      "S$43,056／全程（2025）"
+     ],
+     [
+      "學制",
+      "全日制 2 年"
+     ],
+     [
+      "成績",
+      "認可學士，未列分數"
+     ],
+     [
+      "音樂",
+      "兩首對比曲、伴唱、視奏、即興"
+     ],
+     [
+      "英文",
+      "雅思 7；托福 100"
+     ],
+     [
+      "截止",
+      "10 月起收件，招滿為止"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>拉薩爾藝術學院 LASALLE College of the Arts</h4><p>音樂治療碩士 MA Music Therapy</p><ul><li>學費：S$43,056／全程（2025）</li><li>學制：全日制 2 年</li><li>成績：認可學士，未列分數</li><li>音樂：兩首對比曲、伴唱、視奏、即興</li><li>英文：雅思 7；托福 100</li><li>截止：10 月起收件，招滿為止</li></ul><p>音樂、心理、社工、特教、諮商背景優先。全程每週要接受個人治療。下一屆 2027 年 8 月入學。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.lasalle.edu.sg/study/programmes/ma-music-therapy/\" target=\"_blank\" rel=\"noopener\">課程頁</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E6%8B%89%E8%96%A9%E7%88%BE%E8%97%9D%E8%A1%93%E5%AD%B8%E9%99%A2%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "as",
+    "tab": "ea",
+    "id": "s-fju",
+    "region": "",
+    "title": "輔仁大學",
+    "en": "Fu Jen Catholic University",
+    "loc": "新北 New Taipei",
+    "badge": "中文授課",
+    "prog": "音樂系碩士班音樂治療組",
+    "rows": [
+     [
+      "學費",
+      "依簡章"
+     ],
+     [
+      "學制",
+      "依簡章"
+     ],
+     [
+      "成績",
+      "學士，依簡章"
+     ],
+     [
+      "音樂",
+      "依簡章考試"
+     ],
+     [
+      "英文",
+      "不另要求雅思"
+     ],
+     [
+      "截止",
+      "依簡章"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>輔仁大學 Fu Jen Catholic University</h4><p>音樂系碩士班音樂治療組</p><ul><li>學費：依簡章</li><li>學制：依簡章</li><li>成績：學士，依簡章</li><li>音樂：依簡章考試</li><li>英文：不另要求雅思</li><li>截止：依簡章</li></ul><p>留在台灣讀的選擇之一，另設在職專班。適合先不出國、想邊工作邊讀的人。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.mttaptalk.com/musictherapyfaq\" target=\"_blank\" rel=\"noopener\">音樂治療常見問題</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E8%BC%94%E4%BB%81%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "small": true,
+    "group": "as",
+    "tab": "ea",
+    "id": "s-thu",
+    "region": "",
+    "title": "東海大學",
+    "en": "Tunghai University",
+    "loc": "台中 Taichung",
+    "badge": "中文授課",
+    "prog": "音樂系碩士班音樂治療組",
+    "rows": [
+     [
+      "學費",
+      "依簡章"
+     ],
+     [
+      "學制",
+      "依簡章"
+     ],
+     [
+      "成績",
+      "學士，依簡章"
+     ],
+     [
+      "音樂",
+      "依簡章考試"
+     ],
+     [
+      "英文",
+      "不另要求雅思"
+     ],
+     [
+      "截止",
+      "依簡章"
+     ]
+    ],
+    "chips": [],
+    "desc": "",
+    "more": "<h4>東海大學 Tunghai University</h4><p>音樂系碩士班音樂治療組</p><ul><li>學費：依簡章</li><li>學制：依簡章</li><li>成績：學士，依簡章</li><li>音樂：依簡章考試</li><li>英文：不另要求雅思</li><li>截止：依簡章</li></ul><p>中部的選擇。招生年度和名額以學校當年簡章為準。</p><p class=\"cd-source\">中文整理，非官方譯文；核對：2026-12-27。以學校當年公告為準。</p><ul><li><a href=\"https://www.mttaptalk.com/musictherapyfaq\" target=\"_blank\" rel=\"noopener\">音樂治療常見問題</a></li></ul>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%9A%E6%9D%B1%E6%B5%B7%E5%A4%A7%E5%AD%B8%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-inst",
+    "region": "要準備",
+    "title": "主修樂器",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要準備 <i>Main instrument</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">Principal instrument</p><div class=\"ap-tags\"><span>人聲也算</span><span>兩首對比</span><span>不看科系</span></div><div class=\"ap-g\"><b>做到什麼</b><dl><dt>要求</dt><dd>一樣樂器或人聲，程度要高</dd><dt>例子</dt><dd>墨爾本約為澳洲考級 8 級術科</dd><dt>怎麼補</dt><dd>定兩首風格不同的曲子，提早錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不是音樂系沒關係，但樂器程度騙不了人。</p>",
+    "more": "<h4>說明</h4><p>墨爾本大學列約 AMEB 8 級術科及 5 級樂理程度，不要求有正式證書。拉薩爾藝術學院要兩首對比曲目。南威爾斯大學和瑪格麗特女王大學註明不必識五線譜。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/master-of-music-therapy/entry-requirements/\" target=\"_blank\" rel=\"noopener\">墨爾本大學入學要求</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-key",
+    "region": "要準備",
+    "title": "自彈自唱",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要準備 <i>Functional musicianship</i></span><span class=\"ap-v ok\">常考</span></p><p class=\"ap-en\">Piano, guitar and voice</p><div class=\"ap-tags\"><span>鋼琴</span><span>吉他</span><span>即興</span></div><div class=\"ap-g\"><b>做到什麼</b><dl><dt>要求</dt><dd>用鋼琴或吉他邊彈邊唱，會即興</dd><dt>例子</dt><dd>利默里克要鋼琴和吉他各配唱一首</dd><dt>怎麼補</dt><dd>每天練簡單和弦伴唱</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>臨床上用得最多的是伴唱和即興，不是炫技。</p>",
+    "more": "<h4>說明</h4><p>利默里克大學面試要用鋼琴和吉他自彈自唱。拉薩爾藝術學院另考視奏、移調三和弦歌曲及即興。羅漢普頓大學錄音要含一段自由即興。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.ul.ie/gps/course/music-therapy-ma\" target=\"_blank\" rel=\"noopener\">利默里克大學</a></li><li><a href=\"https://www.lasalle.edu.sg/study/programmes/ma-music-therapy/\" target=\"_blank\" rel=\"noopener\">拉薩爾藝術學院</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-psy",
+    "region": "要準備",
+    "title": "心理學分",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要準備 <i>Psychology credits</i></span><span class=\"ap-v ok\">部分要求</span></p><p class=\"ap-en\">Psychology prerequisites</p><div class=\"ap-tags\"><span>澳洲</span><span>加拿大</span><span>可網修</span></div><div class=\"ap-g\"><b>做到什麼</b><dl><dt>要求</dt><dd>修過基礎心理學</dd><dt>例子</dt><dd>墨爾本要一門；康考迪亞要 24 學分</dd><dt>怎麼補</dt><dd>墨爾本接受指定網上課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒修過心理學，先補一門最划算。</p>",
+    "more": "<h4>說明</h4><p>墨爾本大學要 12.5 學分大學心理學，或完成認可的網上公開課。康考迪亞大學文憑課程要 24 學分，涵蓋導論、發展、異常、人格及研究方法。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://study.unimelb.edu.au/find/courses/graduate/master-of-music-therapy/entry-requirements/\" target=\"_blank\" rel=\"noopener\">墨爾本大學入學要求</a></li><li><a href=\"https://www.concordia.ca/academics/graduate/music-therapy-diploma.html\" target=\"_blank\" rel=\"noopener\">康考迪亞大學</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-exp",
+    "region": "要準備",
+    "title": "相關經驗",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要準備 <i>Relevant experience</i></span><span class=\"ap-v ok\">很看重</span></p><p class=\"ap-en\">Work or volunteering</p><div class=\"ap-tags\"><span>特教</span><span>長照</span><span>醫院</span></div><div class=\"ap-g\"><b>做到什麼</b><dl><dt>要求</dt><dd>跟孩子、長者或病友相處過</dd><dt>例子</dt><dd>瑪格麗特女王大學列一年相關經驗</dd><dt>怎麼補</dt><dd>到特教班、長照機構當志工</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒經驗的，申請前半年先去做志工。</p>",
+    "more": "<h4>說明</h4><p>英國、愛爾蘭、澳洲院校普遍要求與服務對象相處的工作或志願經驗。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.ucas.com/explore/courses/1f5fc2c3-5d93-a1f6-60e9-28e45c8afaa1/music-therapy\" target=\"_blank\" rel=\"noopener\">瑪格麗特女王大學</a></li></ul>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-eng",
+    "region": "要準備",
+    "title": "英文成績",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要準備 <i>English test</i></span><span class=\"ap-v ok\">早點考</span></p><p class=\"ap-en\">IELTS or TOEFL</p><div class=\"ap-tags\"><span>英國要 7</span><span>澳紐 6.5</span><span>單項有線</span></div><div class=\"ap-g\"><b>做到什麼</b><dl><dt>要求</dt><dd>雅思 6.5 至 7</dd><dt>例子</dt><dd>英國多為 7，各項 6.5</dd><dt>怎麼補</dt><dd>先考一次看弱項</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀這科要跟病人說話，口說最好先練起來。</p>",
+    "more": "<h4>說明</h4><p>英國院校因註冊要求，多數定雅思 7、各項不低於 6.5。墨爾本、惠靈頓及利默里克為 6.5、各項 6。拉薩爾藝術學院為 7。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.derby.ac.uk/postgraduate/therapeutic-practice-courses/music-therapy-ma/\" target=\"_blank\" rel=\"noopener\">德比大學</a></li></ul>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/ielts-coaching/"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "p-self",
+    "region": "要準備",
+    "title": "自我探索",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要準備 <i>Personal therapy</i></span><span class=\"ap-v ok\">另有花費</span></p><p class=\"ap-en\">Personal therapy during training</p><div class=\"ap-tags\"><span>在學期間</span><span>自費</span><span>心理準備</span></div><div class=\"ap-g\"><b>做到什麼</b><dl><dt>要求</dt><dd>在學期間自己也要接受心理治療</dd><dt>例子</dt><dd>拉薩爾要每週一次；利默里克自費</dd><dt>怎麼補</dt><dd>把這筆錢列入預算</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這是學費以外的開支，出發前就要算進去。</p>",
+    "more": "<h4>說明</h4><p>拉薩爾藝術學院要求全程每週接受個人治療。利默里克大學要求學生自費參加心理治療。市政廳音樂及戲劇學院亦說明費用不包含在學費內。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.lasalle.edu.sg/study/programmes/ma-music-therapy/\" target=\"_blank\" rel=\"noopener\">拉薩爾藝術學院</a></li></ul>"
+   },
+   {
+    "group": "reg",
+    "tab": "reg",
+    "id": "r-uk",
+    "region": "執業資格",
+    "title": "英國註冊",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業資格 <i>HCPC</i></span><span class=\"ap-v ok\">法定註冊</span></p><p class=\"ap-en\">Health and Care Professions Council</p><div class=\"ap-tags\"><span>受保護頭銜</span><span>先註冊</span><span>再執業</span></div><div class=\"ap-g\"><b>怎麼註冊</b><dl><dt>發證機構</dt><dd>英國健康與照護專業委員會</dd><dt>怎麼拿</dt><dd>讀認可碩士，畢業後申請</dd><dt>法律地位</dt><dd>必須註冊才能以此執業</dd><dt>要記的數</dt><dd class=\"ap-fee\">雅思多要 7，各項 6.5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>選校先看有沒有認可，沒有就不能註冊。</p>",
+    "more": "<h4>說明</h4><p>音樂治療師在英國屬藝術治療師類別，受健康與照護專業委員會規管。申請前請到官方名單核對課程是否仍獲認可。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.hcpc-uk.org/education/approved-programmes/education-programmes/ma-music-therapy7/\" target=\"_blank\" rel=\"noopener\">認可課程查詢</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hcpc-uk.org/education/approved-programmes/education-programmes/ma-music-therapy7/"
+    }
+   },
+   {
+    "group": "reg",
+    "tab": "reg",
+    "id": "r-au",
+    "region": "執業資格",
+    "title": "澳洲註冊",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業資格 <i>RMT</i></span><span class=\"ap-v ok\">協會註冊</span></p><p class=\"ap-en\">Registered Music Therapist</p><div class=\"ap-tags\"><span>兩所認可</span><span>海外可審</span><span>年費制</span></div><div class=\"ap-g\"><b>怎麼註冊</b><dl><dt>發證機構</dt><dd>澳洲音樂治療協會</dd><dt>怎麼拿</dt><dd>讀兩所認可碩士之一，或海外同等學歷</dd><dt>法律地位</dt><dd>協會自律註冊</dd><dt>要記的數</dt><dd class=\"ap-fee\">年費 A$611.61 起</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>全澳只有兩所認可課程，每年共約 80 個位。</p>",
+    "more": "<h4>說明</h4><p>墨爾本大學每年不超過 50 人，西悉尼大學約 30 人。海外同等學歷也可以申請註冊。不入會的執業註冊年費為 A$611.61，會員 A$643.80。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.austmta.org.au/about/about-rmts/be-an-rmt/\" target=\"_blank\" rel=\"noopener\">協會：如何成為註冊治療師</a></li><li><a href=\"https://www.austmta.org.au/about/about-amta/register-and-join\" target=\"_blank\" rel=\"noopener\">協會：註冊與入會</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.austmta.org.au/about/about-rmts/be-an-rmt/"
+    }
+   },
+   {
+    "group": "reg",
+    "tab": "reg",
+    "id": "r-us",
+    "region": "執業資格",
+    "title": "美國認證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業資格 <i>MT-BC</i></span><span class=\"ap-v ok\">全國考試</span></p><p class=\"ap-en\">Music Therapist – Board Certified</p><div class=\"ap-tags\"><span>認可學程</span><span>實習</span><span>考試</span></div><div class=\"ap-g\"><b>怎麼註冊</b><dl><dt>發證機構</dt><dd>美國音樂治療師認證委員會</dd><dt>怎麼拿</dt><dd>完成認可學程和實習後考試</dd><dt>法律地位</dt><dd>全國認證，部分州另發執照</dd><dt>要記的數</dt><dd class=\"ap-fee\">紐約州執照另要 1,500 小時督導</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想在紐約執業，除全國認證外還要創意藝術治療師執照。</p>",
+    "more": "<h4>說明</h4><p>紐約大學的課程符合全國認證及紐約州創意藝術治療師執照的學歷要求；後者須完成 1,500 小時督導執業。各州規定不同。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://steinhardt.nyu.edu/degree/ma-music-therapy\" target=\"_blank\" rel=\"noopener\">紐約大學課程頁</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://steinhardt.nyu.edu/degree/ma-music-therapy"
+    }
+   },
+   {
+    "group": "reg",
+    "tab": "reg",
+    "id": "r-ca",
+    "region": "執業資格",
+    "title": "加國認證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業資格 <i>MTA</i></span><span class=\"ap-v ok\">協會認證</span></p><p class=\"ap-en\">Music Therapist Accredited</p><div class=\"ap-tags\"><span>認可學程</span><span>千時實習</span><span>考試</span></div><div class=\"ap-g\"><b>怎麼註冊</b><dl><dt>發證機構</dt><dd>加拿大音樂治療師協會</dd><dt>怎麼拿</dt><dd>讀認可學程，完成實習，再考試</dd><dt>法律地位</dt><dd>協會認證，部分省另有規定</dd><dt>要記的數</dt><dd class=\"ap-fee\">實習 1,000 小時</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>實習多半沒有薪水，生活費要算進去。</p>",
+    "more": "<h4>說明</h4><p>勞里埃大學兩年制安排 1,000 小時無薪督導實習，畢業後可報考認證考試，並申請加拿大音樂治療師協會認證。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.wlu.ca/programs/music/graduate/music-therapy-mmt/index.html\" target=\"_blank\" rel=\"noopener\">勞里埃大學</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.wlu.ca/programs/music/graduate/music-therapy-mmt/index.html"
+    }
+   },
+   {
+    "group": "reg",
+    "tab": "reg",
+    "id": "r-nz",
+    "region": "執業資格",
+    "title": "紐國註冊",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業資格 <i>NZ RMTh</i></span><span class=\"ap-v ok\">協會註冊</span></p><p class=\"ap-en\">Registered Music Therapist (NZ)</p><div class=\"ap-tags\"><span>一所大學</span><span>畢業申請</span><span>協會管理</span></div><div class=\"ap-g\"><b>怎麼註冊</b><dl><dt>發證機構</dt><dd>紐西蘭音樂治療協會註冊委員會</dd><dt>怎麼拿</dt><dd>讀惠靈頓維多利亞大學碩士後申請</dd><dt>法律地位</dt><dd>協會自律註冊</dd><dt>要記的數</dt><dd class=\"ap-fee\">全國一所培訓大學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額少，試奏和經驗要早準備。</p>",
+    "more": "<h4>說明</h4><p>惠靈頓維多利亞大學的音樂治療碩士與紐西蘭音樂治療協會合作開辦，畢業後可向其註冊委員會申請。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://www.topuniversities.com/universities/victoria-university-wellington/postgrad/master-music-therapy-mmusther\" target=\"_blank\" rel=\"noopener\">課程介紹</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.topuniversities.com/universities/victoria-university-wellington/postgrad/master-music-therapy-mmusther"
+    }
+   },
+   {
+    "group": "reg",
+    "tab": "reg",
+    "id": "r-tw",
+    "region": "執業資格",
+    "title": "台灣認證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執業資格 <i>TCMT</i></span><span class=\"ap-v tbd\">學會認證</span></p><p class=\"ap-en\">Taiwan Certified Music Therapist</p><div class=\"ap-tags\"><span>國外學歷</span><span>千時實習</span><span>可免甄試</span></div><div class=\"ap-g\"><b>怎麼註冊</b><dl><dt>發證機構</dt><dd>臺灣音樂治療學會</dd><dt>怎麼拿</dt><dd>國內外主修音樂治療，加 1,000 小時實習，再甄審</dd><dt>法律地位</dt><dd>學會認證，不是國家執照</dd><dt>要記的數</dt><dd class=\"ap-fee\">證書效期 6 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在國外已拿到認可的證照，審查通過可免甄試。</p>",
+    "more": "<h4>說明</h4><p>申請人須為學會正式會員、具教育部認可的國內外音樂治療學士以上學歷，並完成至少 1,000 小時督導實習。國外學歷要經駐外單位驗證。持有效的國外音樂治療師證照並經審查通過者，可免甄試。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p><ul><li><a href=\"https://taiwanmusictherapy.org/standards-certification/board-certification/\" target=\"_blank\" rel=\"noopener\">學會：專業認證甄審</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://taiwanmusictherapy.org/standards-certification/board-certification/"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-eval",
+    "region": "委託服務",
+    "title": "免費評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Match your background</p><div class=\"ap-tags\"><span>看樂器</span><span>看科系</span><span>看英文</span></div><div class=\"ap-g\"><b>發給我們</b><dl><dt>學歷</dt><dd>大學科系、成績</dd><dt>音樂</dt><dd>樂器、程度，有影片更好</dd><dt>英文</dt><dd>雅思或托福</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看能報哪幾國，再決定要不要補學分。</p>",
+    "more": "<h4>說明</h4><p>初評免費。錄取由學校決定，OTC 不保證錄取，執業註冊由當地機構審批。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p>",
+    "secondary": {
+     "label": "免費評估",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AE%80%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%EF%BC%8C%E8%AB%8B%E5%B9%AB%E6%88%91%E8%A9%95%E4%BC%B0%E3%80%82%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-app",
+    "region": "委託服務",
+    "title": "院校申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>School application</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Applications and documents</p><div class=\"ap-tags\"><span>選校</span><span>文書</span><span>遞件</span></div><div class=\"ap-g\"><b>我們做</b><dl><dt>免費代辦</dt><dd>英國、愛爾蘭、澳洲、紐西蘭院校</dd><dt>評估報價</dt><dd class=\"ap-fee\">美國、加拿大、新加坡、歐洲等</dd><dt>你自付</dt><dd>申請費、學費、簽證費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多校一起報的，先把截止日排成一張表。</p>",
+    "more": "<h4>說明</h4><p>包括選校、個人陳述、推薦信初稿、表格和遞件。推薦人由申請人自己找並簽名。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E5%A7%94%E8%A8%97%E7%94%B3%E8%AB%8B%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%E7%A2%A9%E5%A3%AB%E3%80%82%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-int",
+    "region": "委託服務",
+    "title": "面試陪練",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">委託服務 <i>Interview practice</i></span><span class=\"ap-v ok\">可單辦</span></p><p class=\"ap-en\">Interview and audition practice</p><div class=\"ap-tags\"><span>中英問答</span><span>動機</span><span>影片檢查</span></div><div class=\"ap-g\"><b>我們做</b><dl><dt>練什麼</dt><dd>為什麼讀、怎麼看待病人、自己的經驗</dd><dt>看什麼</dt><dd>錄音錄影是否合規格</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>老師最想聽的是你為什麼想陪伴別人，不是你多會彈。</p>",
+    "more": "<h4>說明</h4><p>按目標學校的要求模擬面試，並核對錄音錄影的長度、曲目和格式。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-27。以主管機構最新公告為準。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E7%B7%B4%E9%9F%B3%E6%A8%82%E6%B2%BB%E7%99%82%E7%A2%A9%E5%A3%AB%E9%9D%A2%E8%A9%A6%E3%80%82%0A%E5%A4%A7%E5%AD%B8%E7%A7%91%E7%B3%BB%EF%BC%9A%0A%E6%9C%83%E5%93%AA%E4%BA%9B%E6%A8%82%E5%99%A8%E3%80%81%E7%A8%8B%E5%BA%A6%EF%BC%9A%0A%E9%9B%85%E6%80%9D%EF%BC%8F%E6%89%98%E7%A6%8F%EF%BC%9A%0A%E9%A0%90%E8%A8%88%E5%93%AA%E5%B9%B4%E5%87%BA%E5%9C%8B%EF%BC%9A"
+    }
+   }
+  ]
+ }
+}
