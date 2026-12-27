@@ -2809,6 +2809,11 @@
   }
  ],
  "/zh/services/international-transfer": [
+  {"label": "英國院校", "value": "141 所", "note": "二年級插班、120 學分", "href": "#uk-schools"},
+  {"label": "美國院校", "value": "60 所", "note": "常春藤到州立大學", "href": "#us-schools"},
+  {"label": "加國院校", "value": "40 所", "note": "多數最多抵兩年", "href": "#ca-schools"},
+  {"label": "澳洲院校", "value": "41 所", "note": "減免學分上限", "href": "#au-schools"},
+  {"label": "香港院校", "value": "17 所", "note": "資助八大及自資", "href": "#hk-schools"},
   {"label": "重點國家", "value": "12 國", "note": "英美加澳紐愛德荷日韓港新", "href": "#destinations"},
   {"label": "歐洲", "value": "45 項", "note": "西歐北歐南歐中東歐", "href": "#europe"},
   {"label": "北美", "value": "3 項", "note": "美國、加拿大、墨西哥", "href": "#north-america"},

@@ -1,0 +1,3285 @@
+{
+"checked": "2026-12-27",
+"countries": [
+{
+"id": "uk",
+"label": "英國院校",
+"groups": [
+{
+"id": "uk-ldn",
+"label": "倫敦",
+"desc": "倫敦院校，含藝術和專門院校",
+"schools": [
+{
+"zh": "帝國理工學院",
+"en": "Imperial College London",
+"qs": "2",
+"st": "p",
+"entry": "二年級，部分學系",
+"credit": "先聯絡招生處問名額",
+"grade": "按學系要求",
+"note": "收：生命科學、數學、物理。不收：工程學院各系",
+"url": "https://www.imperial.ac.uk/study/apply/undergraduate/entry-requirements/"
+},
+{
+"zh": "倫敦大學學院",
+"en": "University College London",
+"qs": "8",
+"st": "p",
+"entry": "二年級，只限名單課程",
+"credit": "學過的內容要接近 UCL 一年級，由學系審",
+"grade": "先達一年級入學要求；部分課程要二等一或一等",
+"note": "名單有古典學、希伯來與猶太研究、應用醫學、癌症生物醫學、感染與免疫、醫學創新、營養、運動醫學；醫學科學類極少批",
+"url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply"
+},
+{
+"zh": "倫敦國王學院",
+"en": "King's College London",
+"qs": "37",
+"st": "p",
+"entry": "二年級",
+"credit": "一年級單元要相同或極相近；部分海外學位要先讀滿兩年",
+"grade": "二等一或高二等一",
+"note": "不是每個專業都收，看課程頁；最後一年不收",
+"url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/transferring-to-kings"
+},
+{
+"zh": "倫敦政經學院",
+"en": "London School of Economics",
+"qs": "62",
+"st": "n",
+"entry": "二年級，極少批",
+"credit": "有空位才考慮",
+"grade": "競爭很高，未列分數",
+"note": "三年級不收；可由一年級重讀",
+"url": "https://portal.lse.ac.uk/admissions/s/article/is-it-possible-to-transfer-to-lse-from-another-institution"
+},
+{
+"zh": "倫敦瑪麗女王大學",
+"en": "Queen Mary University of London",
+"qs": "103",
+"st": "y",
+"entry": "二年級",
+"credit": "課程要相近，附單元說明或課程手冊",
+"grade": "二等一（英國 60%）",
+"note": "法律、醫科、牙科不收；最後一年不收",
+"url": "https://www.qmul.ac.uk/undergraduate/apply/how-to-apply/transfers/"
+},
+{
+"zh": "布魯內爾大學",
+"en": "Brunel University of London",
+"qs": "353",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "學系按單元定入讀年級，可能要補修",
+"grade": "看現時成績，未列分數",
+"note": "視空位而定",
+"url": "https://brunel.ac.uk/study/applicants/undergraduate-courses-how-to-apply/Looking-to-transfer-to-year-2"
+},
+{
+"zh": "倫敦大學城市聖喬治學院",
+"en": "City St George's, University of London",
+"qs": "361",
+"st": "p",
+"entry": "二年級",
+"credit": "舊校成績不計入學位等級，只看二、三年級",
+"grade": "一年級每個單元都要二等一",
+"note": "商學院、健康醫學、計算機不收（已有 2+2 協議除外）",
+"url": "https://www.citystgeorges.ac.uk/prospective-students/apply/alternative-entry-routes/second-year"
+},
+{
+"zh": "倫敦大學伯貝克學院",
+"en": "Birkbeck, University of London",
+"qs": "354",
+"st": "y",
+"entry": "二年級",
+"credit": "按先修學分認定（APL）逐案審",
+"grade": "未列分數",
+"note": "全日制經 UCAS 選二年級入學",
+"url": "https://www.bbk.ac.uk/student-services/admissions/transfer"
+},
+{
+"zh": "倫敦大學亞非學院",
+"en": "SOAS University of London",
+"qs": "458",
+"st": "y",
+"entry": "二年級",
+"credit": "120 學分，三年內修完",
+"grade": "先達該專業入學要求，未列均分",
+"note": "要讀過相近專業；部分專業另有先修要求",
+"url": "https://www.soas.ac.uk/sites/default/files/2026-06/REG-171-02%20Student%20Transfer%20Policy.pdf"
+},
+{
+"zh": "倫敦大學皇家霍洛威學院",
+"en": "Royal Holloway, University of London",
+"qs": "485",
+"st": "y",
+"entry": "二年級",
+"credit": "逐案審",
+"grade": "一年級二等一",
+"note": "三年級不收；只有部分學系收",
+"url": "https://www.royalholloway.ac.uk/studying-here/applying/undergraduate/entry-requirements/"
+},
+{
+"zh": "倫敦大學金史密斯學院",
+"en": "Goldsmiths, University of London",
+"qs": "",
+"st": "y",
+"entry": "二年級，部分專業",
+"credit": "一年 120 學分，等於歐洲 60 學分",
+"grade": "附成績單和預計成績，未列最低分",
+"note": "三年級極例外；對不上可能改由一年級讀",
+"url": "https://www.gold.ac.uk/media/docs/gam/Student-Transfer-Policy.pdf"
+},
+{
+"zh": "倫敦藝術大學",
+"en": "University of the Arts London",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "學位至少三分之二要在本校讀",
+"grade": "讀完一年，附作品集",
+"note": "三年級多數不收；國際生先問移民安排",
+"url": "https://www.arts.ac.uk/study-at-ual/apply/undergraduate"
+},
+{
+"zh": "金斯頓大學",
+"en": "Kingston University",
+"qs": "686",
+"st": "y",
+"entry": "二年級或最後一年",
+"credit": "最多抵三分之二，最少 30 學分",
+"grade": "未列分數",
+"note": "有專業認證的課程另有限制",
+"url": "https://assets.kingston.ac.uk/m/1c04e27df2b09b69/original/Policies-2025-26_AP13-Student-Transfer-Policy-2025-2026-A1.pdf"
+},
+{
+"zh": "西敏大學",
+"en": "University of Westminster",
+"qs": "",
+"st": "y",
+"entry": "二年級，三年級極少批",
+"credit": "學分數量和單元要對得上",
+"grade": "未列統一分數",
+"note": "收不收看課程頁，如生物醫學、語言類寫明可收",
+"url": "https://www.westminster.ac.uk/biological-and-biomedical-sciences-courses/2027-28/september/full-time/biomedical-science-bsc-honours"
+},
+{
+"zh": "密德薩斯大學",
+"en": "Middlesex University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "修過的大學單元可以算，一年 120 學分",
+"grade": "未列分數",
+"note": "全學位 360 學分",
+"url": "https://www.mdx.ac.uk/study/ways-to-study/advanced-entry-and-top-up-courses/"
+},
+{
+"zh": "西倫敦大學",
+"en": "University of West London",
+"qs": "",
+"st": "y",
+"entry": "二年級或最後一年",
+"credit": "按學分和單元逐案審",
+"grade": "未列分數",
+"note": "多數本科課程都可申請",
+"url": "https://www.uwl.ac.uk/study/transferring"
+},
+{
+"zh": "東倫敦大學",
+"en": "University of East London",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "逐案認定以往學分",
+"grade": "未列分數",
+"note": "官網這一頁寫的是英國學生補錄安排，國際生先問",
+"url": "https://www.uel.ac.uk/clearing/transfer"
+},
+{
+"zh": "倫敦都會大學",
+"en": "London Metropolitan University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "按單元和成績單逐案審",
+"grade": "未列分數",
+"note": "另有美國、加拿大學生轉學專頁",
+"url": "https://www.londonmet.ac.uk/applying/transferring-students/"
+},
+{
+"zh": "倫敦南岸大學",
+"en": "London South Bank University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "課程主任審以往內容",
+"grade": "附成績單，未列分數",
+"note": "多數本科收，個別課程不收",
+"url": "https://www.lsbu.ac.uk/study/undergraduate/advanced-entry"
+},
+{
+"zh": "羅漢普頓大學",
+"en": "University of Roehampton",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "可認部分或全部學分",
+"grade": "附成績單",
+"note": "讀完多年的學分另行評估",
+"url": "https://www.roehampton.ac.uk/student-support/application-support/transferring-to-roehampton/"
+},
+{
+"zh": "聖瑪麗大學",
+"en": "St Mary's University, Twickenham",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "二年級要有 120 個四級學分",
+"grade": "先達入學要求",
+"note": "有空位、內容對得上才收",
+"url": "https://www.stmarys.ac.uk/application-process/transfer/apply.aspx"
+},
+{
+"zh": "雷文斯本大學",
+"en": "Ravensbourne University London",
+"qs": "",
+"st": "y",
+"entry": "二年級，部分三年級",
+"credit": "二年級 120 學分，三年級 240 學分",
+"grade": "平均二等二（2023–24 規例）",
+"note": "設計、媒體類，內容要相近",
+"url": "https://www.ravensbourne.ac.uk/asset-bucket/prod/2024-09/Student_Transfer_Policy_24-25.pdf"
+},
+{
+"zh": "東北大學倫敦分校",
+"en": "Northeastern University London",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "至少 240 學分要在本校讀，所以最多抵一年",
+"grade": "未列分數",
+"note": "按較早版本政策，申請前再核對",
+"url": "https://www.nulondon.ac.uk/wp-content/uploads/2025/01/AY22-Recognised-Prior-Learning-and-Credit-Transfer-Policy-3.2.pdf"
+},
+{
+"zh": "里士滿美國大學",
+"en": "Richmond American University London",
+"qs": "",
+"st": "y",
+"entry": "按學分定",
+"credit": "最多轉 75 個美制學分（300 個英制）；十年前的課不收",
+"grade": "未列分數",
+"note": "四年制，拿英美兩邊認可的學位；最高年級的課要在本校讀",
+"url": "https://www.richmond.ac.uk/transfer-credits/"
+},
+{
+"zh": "格林威治大學",
+"en": "University of Greenwich",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.gre.ac.uk/"
+},
+{
+"zh": "攝政大學倫敦",
+"en": "Regent's University London",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.regents.ac.uk/"
+},
+{
+"zh": "皇家獸醫學院",
+"en": "Royal Veterinary College",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.rvc.ac.uk/"
+},
+{
+"zh": "法律大學",
+"en": "The University of Law",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.law.ac.uk/"
+}
+]
+},
+{
+"id": "uk-sth",
+"label": "南部",
+"desc": "英格蘭東南、西南及東部",
+"schools": [
+{
+"zh": "牛津大學",
+"en": "University of Oxford",
+"qs": "4",
+"st": "n",
+"entry": "由一年級讀起",
+"credit": "不設二年級轉入（第三方資料，未在官網核到原文）",
+"grade": "按一年級新生競爭",
+"note": "在讀大學生只能重新申請一年級",
+"url": "https://www.ox.ac.uk/"
+},
+{
+"zh": "劍橋大學",
+"en": "University of Cambridge",
+"qs": "6",
+"st": "n",
+"entry": "由一年級讀起",
+"credit": "休斯學院官網寫明不能從別校轉學分",
+"grade": "按一年級新生競爭",
+"note": "已有學士的，可另查第二學位縮短年期",
+"url": "https://www.hughes.cam.ac.uk/applying/undergraduates/who-can-apply/"
+},
+{
+"zh": "布里斯托大學",
+"en": "University of Bristol",
+"qs": "57",
+"st": "p",
+"entry": "二年級",
+"credit": "一年級內容要與本校高度一致",
+"grade": "一年級「好的」二等一",
+"note": "醫科、牙科、獸醫、創新類不收；其他看課程頁",
+"url": "https://www.bristol.ac.uk/study/undergraduate/apply/transfers/"
+},
+{
+"zh": "南安普敦大學",
+"en": "University of Southampton",
+"qs": "111",
+"st": "y",
+"entry": "二年級",
+"credit": "最多抵三分之一：120 個英國學分或 60 個歐洲學分",
+"grade": "二等一或以上",
+"note": "專業認證課程另有限制",
+"url": "https://www.southampton.ac.uk/about/governance/regulations-policies/student-regulations/student-transfer-policy"
+},
+{
+"zh": "埃克塞特大學",
+"en": "University of Exeter",
+"qs": "136",
+"st": "p",
+"entry": "二年級，更高極例外",
+"credit": "要修過對應的核心單元",
+"grade": "二等一，另達一年級入學要求",
+"note": "心理學、自然科學、法律、帶企業實習年的商科一般不收",
+"url": "https://www.exeter.ac.uk/undergraduate-degrees/apply/transferring-to-exeter/"
+},
+{
+"zh": "巴斯大學",
+"en": "University of Bath",
+"qs": "",
+"st": "p",
+"entry": "二年級，看當年名額",
+"credit": "可認先修學分",
+"grade": "未列分數",
+"note": "官網寫 2022 年因名額滿不收；之後各年先問",
+"url": "https://www.bath.ac.uk/legal-information/student-transfer-arrangements/"
+},
+{
+"zh": "雷丁大學",
+"en": "University of Reading",
+"qs": "196",
+"st": "p",
+"entry": "按認定學分",
+"credit": "五年內的學分；一般只可免修第一階段單元",
+"grade": "未列分數",
+"note": "計入學位等級的單元一般不能免修",
+"url": "https://www.reading.ac.uk/cqsd/-/media/project/functions/cqsd/documents/qap/rpl.pdf"
+},
+{
+"zh": "薩里大學",
+"en": "University of Surrey",
+"qs": "246",
+"st": "y",
+"entry": "二年級",
+"credit": "修過並合格的內容要對得上",
+"grade": "達該專業入學要求",
+"note": "很多本科收；有空位才批",
+"url": "https://www.surrey.ac.uk/apply/policies/student-transfers"
+},
+{
+"zh": "薩塞克斯大學",
+"en": "University of Sussex",
+"qs": "273",
+"st": "y",
+"entry": "二年級，多數專業",
+"credit": "英國 120 學分；海外至少 60 個歐洲學分；只認完整學年",
+"grade": "加權平均 60%，不可有補考",
+"note": "法律、醫科、心理、社工只收一年級；三年級不收",
+"url": "https://www.sussex.ac.uk/study/undergraduate/apply/transfers"
+},
+{
+"zh": "肯特大學",
+"en": "University of Kent",
+"qs": "415",
+"st": "y",
+"entry": "按課程",
+"credit": "先問招生處能接哪一年",
+"grade": "達該專業入學要求",
+"note": "只報肯特可直接在官網申請，不必經 UCAS",
+"url": "https://www.kent.ac.uk/transfer-in"
+},
+{
+"zh": "埃塞克斯大學",
+"en": "University of Essex",
+"qs": "438",
+"st": "y",
+"entry": "二年級或最後一年",
+"credit": "要修過指定先修單元並達到分數",
+"grade": "按課程，未列統一分數",
+"note": "護理、數學統計、數據科學不收；生物、法律、物理治療等部分課程也不收",
+"url": "https://www.essex.ac.uk/undergraduate/applying-to-essex/transferring-to-essex"
+},
+{
+"zh": "東安格利亞大學",
+"en": "University of East Anglia",
+"qs": "",
+"st": "y",
+"entry": "二年級（秋季）",
+"credit": "學院審批；程度和份量要相當",
+"grade": "舊校分數不計入學位等級",
+"note": "二年級春季插入要特批",
+"url": "https://www.uea.ac.uk/about/university-information/governance/policies-and-regulations/general-regulations/rpl-policy"
+},
+{
+"zh": "布萊頓大學",
+"en": "University of Brighton",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "以往大學學分、學歷或工作經驗可計入",
+"grade": "按課程",
+"note": "市場營銷等課程頁寫明可申請直入二、三年級",
+"url": "https://www.brighton.ac.uk/courses/study/marketing-management-bsc-hons.aspx"
+},
+{
+"zh": "樸茨茅斯大學",
+"en": "University of Portsmouth",
+"qs": "662",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "列出已修單元和學分；轉不齊就要多讀",
+"grade": "按課程",
+"note": "部分課程要作品集、面試或筆試",
+"url": "https://www.port.ac.uk/study/undergraduate/after-you-apply/changing-university"
+},
+{
+"zh": "普利茅斯大學",
+"en": "University of Plymouth",
+"qs": "",
+"st": "y",
+"entry": "按課程",
+"credit": "舊校成績和學分可能不計入學位等級",
+"grade": "按課程",
+"note": "先看學費和簽證影響",
+"url": "https://www.plymouth.ac.uk/study/transfer"
+},
+{
+"zh": "伯恩茅斯大學",
+"en": "Bournemouth University",
+"qs": "",
+"st": "y",
+"entry": "二年級或最後一年",
+"credit": "可免單元，也可免整年",
+"grade": "按課程",
+"note": "寫明歡迎國際生申請二年級或最後一年",
+"url": "https://www.bournemouth.ac.uk/study/undergraduate/how-apply/transferring-bu-or-applying-join-course-year-two-or-three"
+},
+{
+"zh": "西英格蘭大學",
+"en": "UWE Bristol",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "英國或海外大學的學分都可申請認定",
+"grade": "按課程",
+"note": "經 UCAS 選對入學年級，再填認定表",
+"url": "https://uwe.ac.uk/study/academic-information/suspend-transfer-or-withdraw/accredited-learning"
+},
+{
+"zh": "牛津布魯克斯大學",
+"en": "Oxford Brookes University",
+"qs": "",
+"st": "p",
+"entry": "按認定學分",
+"credit": "設帶學分入學，外校學分只算學分、不帶分數",
+"grade": "未列分數",
+"note": "年級由學系定，先問招生處",
+"url": "https://www.brookes.ac.uk/staff/student-support/student-central/staff-guides/credit-entry"
+},
+{
+"zh": "赫特福德大學",
+"en": "University of Hertfordshire",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "看內容是否相關、是否過時",
+"grade": "達入學要求，附成績單",
+"note": "部分課程不收直入三年級",
+"url": "https://www.herts.ac.uk/study/how-to-apply/transfer-to-herts"
+},
+{
+"zh": "安格利亞魯斯金大學",
+"en": "Anglia Ruskin University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "每年 120 學分，等於歐洲 60 學分",
+"grade": "附成績單及課程大綱",
+"note": "多數本科收",
+"url": "https://www.aru.ac.uk/study/undergraduate/how-to-apply/transfer"
+},
+{
+"zh": "白金漢大學",
+"en": "University of Buckingham",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "學習成果對得上才認",
+"grade": "按課程",
+"note": "醫科不認先修學分",
+"url": "https://www.buckingham.ac.uk/transfer-to-buckingham/"
+},
+{
+"zh": "坎特伯雷基督教會大學",
+"en": "Canterbury Christ Church University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "二年級 120 學分；三年級 240 學分",
+"grade": "要讀完整個學年",
+"note": "經 UCAS 選入學年級",
+"url": "https://www.canterbury.ac.uk/study-here/applying/applying-to-university-faqs"
+},
+{
+"zh": "奇切斯特大學",
+"en": "University of Chichester",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "二年級 120 學分；三年級 240 學分",
+"grade": "附成績單",
+"note": "經 UCAS 申請",
+"url": "https://www.chi.ac.uk/study/undergraduate/student-contract/"
+},
+{
+"zh": "索倫特大學",
+"en": "Southampton Solent University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級，部分課程",
+"credit": "其他大學的本科單元可以算",
+"grade": "按課程",
+"note": "看課程頁是否寫明",
+"url": "https://www.solent.ac.uk/courses/undergraduate/computer-networks-engineering-bsc/2026/bsc-hons-computer-networks-engineering-5-years-with-foundation-and-industry-years-2026"
+},
+{
+"zh": "巴斯斯巴大學",
+"en": "Bath Spa University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "已合格的學分可轉",
+"grade": "按課程",
+"note": "先發郵件問該年級有沒有開",
+"url": "https://www.bathspa.ac.uk/how-to-apply/transferring-to-bath-spa-university/"
+},
+{
+"zh": "格洛斯特大學",
+"en": "University of Gloucestershire",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "相關學分至少 120；內容要大幅重疊",
+"grade": "美國學生：讀完兩年本科，平均 2.7／4.0",
+"note": "學分不夠可能要補橋樑單元",
+"url": "https://www.glos.ac.uk/international/country-specific-information/usa/"
+},
+{
+"zh": "薩福克大學",
+"en": "University of Suffolk",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "舊學分按重疊內容認定",
+"grade": "按課程",
+"note": "經 UCAS 申請",
+"url": "https://www.uos.ac.uk/study/undergraduate-study/applying-for-a-course/recognition-of-prior-learning/"
+},
+{
+"zh": "普利茅斯馬容大學",
+"en": "Plymouth Marjon University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級，多數課程",
+"credit": "二年級 120 學分；三年級 240 學分",
+"grade": "附現時成績單",
+"note": "個別專業課程不收",
+"url": "https://www.marjon.ac.uk/courses/applying/transferring-universities/"
+},
+{
+"zh": "法爾茅斯大學",
+"en": "Falmouth University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "按先修認定，可免部分單元或整年",
+"grade": "按課程，多要作品集",
+"note": "寫明本地和國際生都可申請",
+"url": "https://www.falmouth.ac.uk/study/apply/apply-transfer-student"
+},
+{
+"zh": "創意藝術大學",
+"en": "University for the Creative Arts",
+"qs": "",
+"st": "y",
+"entry": "二年級，有時三年級",
+"credit": "二年級 120 學分；三年級 240 學分",
+"grade": "達一年級入學要求",
+"note": "要讀過相近專業",
+"url": "https://www.uca.ac.uk/study-at-uca/switch-to-uca/"
+},
+{
+"zh": "伯恩茅斯藝術大學",
+"en": "Arts University Bournemouth",
+"qs": "",
+"st": "y",
+"entry": "二年級，可能三年級",
+"credit": "每讀滿一年約 60 個歐洲學分",
+"grade": "讀完至少一整年",
+"note": "讀滿兩年可能入三年級",
+"url": "https://aub.ac.uk/apply/direct-entry-ba"
+},
+{
+"zh": "諾里奇藝術大學",
+"en": "Norwich University of the Arts",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "學分按先修認定",
+"grade": "按課程",
+"note": "一般只收下一學年開學時入學",
+"url": "https://norwichuni.ac.uk/courses/undergraduate/how-to-apply/student-transfer-arrangements/"
+},
+{
+"zh": "皇家農業大學",
+"en": "Royal Agricultural University",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "相近課程的學分可轉",
+"grade": "達該課程入學要求",
+"note": "全日制經 UCAS",
+"url": "https://www.rau.ac.uk/sites/default/files/policies/Transferring%20to%20RAU%20from%20another%20University_0.pdf"
+},
+{
+"zh": "哈特伯里大學",
+"en": "Hartpury University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "給學分，一般不帶分數",
+"grade": "按課程",
+"note": "寫明國際生可由別校轉入任何年級",
+"url": "https://www.hartpury.ac.uk/university/international/international-students/how-to-apply-as-an-international-student/international-undergraduate-application-guide/"
+},
+{
+"zh": "貝德福德大學",
+"en": "University of Bedfordshire",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "交成績單和單元表，由課程老師審",
+"grade": "按課程",
+"note": "經 UCAS 選第 2 或第 3 入學點",
+"url": "https://www.beds.ac.uk/howtoapply/guide-to-applying-to-uob/before-you-apply/advanced-entry/"
+},
+{
+"zh": "溫徹斯特大學",
+"en": "University of Winchester",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.winchester.ac.uk/"
+},
+{
+"zh": "白金漢郡新大學",
+"en": "Buckinghamshire New University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.bucks.ac.uk/"
+}
+]
+},
+{
+"id": "uk-mid",
+"label": "中部",
+"desc": "英格蘭東、西米德蘭",
+"schools": [
+{
+"zh": "華威大學",
+"en": "University of Warwick",
+"qs": "68",
+"st": "n",
+"entry": "二年級，極例外",
+"credit": "一年級 120 學分，內容要高度一致",
+"grade": "「好的」二等一",
+"note": "計算機、經濟、商學院、法律、數學、心理、生命科學、傳媒創意等都不收",
+"url": "https://warwick.ac.uk/study/undergraduate/applying/faqs/"
+},
+{
+"zh": "伯明翰大學",
+"en": "University of Birmingham",
+"qs": "68",
+"st": "p",
+"entry": "二年級",
+"credit": "要讀完同一專業的一年級",
+"grade": "官網舉例至少 70%",
+"note": "只收每學年開學時入學；最早 2027 年 9 月",
+"url": "https://admissions.bham.ac.uk/knowledgebase/article/KA-01333/"
+},
+{
+"zh": "諾丁漢大學",
+"en": "University of Nottingham",
+"qs": "97",
+"st": "p",
+"entry": "二年級或三年級，看課程",
+"credit": "可能另交先修認定申請",
+"grade": "達入學要求",
+"note": "先問招生處合不合資格，再走 UCAS",
+"url": "https://www.nottingham.ac.uk/help-and-support/frequently-asked-questions.html"
+},
+{
+"zh": "拉夫堡大學",
+"en": "Loughborough University",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "英國 120 學分，或歐洲 60 學分",
+"grade": "加權平均至少 60%",
+"note": "經 UCAS 申請，要寫明轉學理由",
+"url": "https://www.lboro.ac.uk/study/undergraduate/apply/entry-requirements/transfer-to-loughborough/"
+},
+{
+"zh": "阿斯頓大學",
+"en": "Aston University",
+"qs": "",
+"st": "y",
+"entry": "多數課程",
+"credit": "部分課程要一年級 120 學分",
+"grade": "部分課程要平均 60%",
+"note": "另要達中學入學要求",
+"url": "https://www.aston.ac.uk/undergraduate/your-application/student-transfer"
+},
+{
+"zh": "萊斯特大學",
+"en": "University of Leicester",
+"qs": "314",
+"st": "y",
+"entry": "一年級或二年級",
+"credit": "單元和分數要對得上課程大綱",
+"grade": "按課程",
+"note": "先發郵件問，多數經 UCAS",
+"url": "https://le.ac.uk/study/undergraduates/how-to-apply/applications/university-transfer"
+},
+{
+"zh": "基爾大學",
+"en": "Keele University",
+"qs": "",
+"st": "y",
+"entry": "二年級，多數課程",
+"credit": "認其他大學的學分",
+"grade": "按課程",
+"note": "醫科任何階段都不收；一年級第二學期可逐案",
+"url": "https://www.keele.ac.uk/study/undergraduate/apply/admissionsfaqs/"
+},
+{
+"zh": "考文垂大學",
+"en": "Coventry University",
+"qs": "581",
+"st": "y",
+"entry": "二年級或最後一年",
+"credit": "讀完一年可報二年級，讀完兩年可報最後一年",
+"grade": "按課程",
+"note": "9 月入學經 UCAS；不是每個課程都開",
+"url": "https://www.coventry.ac.uk/study-at-coventry/student-support/transfer-to-coventry-university/"
+},
+{
+"zh": "諾丁漢特倫特大學",
+"en": "Nottingham Trent University",
+"qs": "639",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "老師逐個單元審",
+"grade": "達入學要求",
+"note": "在外國讀滿一年本科的，也可評估插班",
+"url": "https://www.ntu.ac.uk/study-and-courses/undergraduate/applying-to-ntu/transfer"
+},
+{
+"zh": "伯明翰城市大學",
+"en": "Birmingham City University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "認定後按比例減學費",
+"grade": "按課程",
+"note": "參加米德蘭學分互認，學分一般五年內有效",
+"url": "https://www.bcu.ac.uk/student-info/how-to-apply/advanced-entry"
+},
+{
+"zh": "德比大學",
+"en": "University of Derby",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "米德蘭學分互認：可全部或部分抵用",
+"grade": "按課程",
+"note": "五所互認大學之間最順",
+"url": "https://www.derby.ac.uk/study/student-support/student-transfer-arrangements/midlands-credit-compass/"
+},
+{
+"zh": "林肯大學",
+"en": "University of Lincoln",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "五年內的學分可走米德蘭學分互認",
+"grade": "按課程",
+"note": "先問學院再申請",
+"url": "https://www.lincoln.ac.uk/abouttheuniversity/governance/universitypolicies/transferringstudies/"
+},
+{
+"zh": "伍爾弗漢普頓大學",
+"en": "University of Wolverhampton",
+"qs": "",
+"st": "y",
+"entry": "二年級或最後一年",
+"credit": "附成績單審核",
+"grade": "按課程",
+"note": "參加米德蘭學分互認",
+"url": "https://www.wlv.ac.uk/apply/how-to-apply/making-your-application/"
+},
+{
+"zh": "斯塔福德郡大學",
+"en": "University of Staffordshire",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "看單元和本校課程的對應程度",
+"grade": "按課程",
+"note": "參加米德蘭學分互認",
+"url": "https://www.staffs.ac.uk/admissions/undergraduate"
+},
+{
+"zh": "北安普頓大學",
+"en": "University of Northampton",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "要交單元說明、學習成果、級別和學分",
+"grade": "按課程",
+"note": "先發郵件問該課程收不收",
+"url": "https://askus.northampton.ac.uk/sas/faq/267936"
+},
+{
+"zh": "哈珀亞當斯大學",
+"en": "Harper Adams University",
+"qs": "",
+"st": "y",
+"entry": "二年級或以上",
+"credit": "按轉學政策審先修學分",
+"grade": "按課程",
+"note": "農業、食品、獸醫護理類為主",
+"url": "https://cdn.harper-adams.ac.uk/document/ki/key-info-page/Transfer-policy.pdf"
+},
+{
+"zh": "德蒙福特大學",
+"en": "De Montfort University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.dmu.ac.uk/"
+},
+{
+"zh": "伍斯特大學",
+"en": "University of Worcester",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.worcester.ac.uk/"
+},
+{
+"zh": "伯明翰紐曼大學",
+"en": "Birmingham Newman University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.newman.ac.uk/"
+},
+{
+"zh": "林肯主教大學",
+"en": "Lincoln Bishop University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.bishopg.ac.uk/"
+}
+]
+},
+{
+"id": "uk-nth",
+"label": "北部",
+"desc": "英格蘭北部",
+"schools": [
+{
+"zh": "曼徹斯特大學",
+"en": "University of Manchester",
+"qs": "40",
+"st": "p",
+"entry": "二年級",
+"credit": "要證明讀完等同一年級的內容，可能要課程大綱",
+"grade": "達一年級入學要求",
+"note": "部分學院不收，先問課程招生組",
+"url": "https://www.manchester.ac.uk/study/undergraduate/applying/how-to-apply/"
+},
+{
+"zh": "利茲大學",
+"en": "University of Leeds",
+"qs": "77",
+"st": "n",
+"entry": "商學院一般不收二年級",
+"credit": "商學院只對指定夥伴院校開放",
+"grade": "按學院",
+"note": "其他學院先問各自招生組",
+"url": "https://business.leeds.ac.uk/faculty/doc/apply-7"
+},
+{
+"zh": "謝菲爾德大學",
+"en": "University of Sheffield",
+"qs": "82",
+"st": "p",
+"entry": "二年級，部分課程",
+"credit": "120 學分",
+"grade": "達一年級要求，另定整體平均分",
+"note": "三、四年級不收，夥伴院校另計",
+"url": "https://sheffield.ac.uk/undergraduate/apply/application"
+},
+{
+"zh": "杜倫大學",
+"en": "Durham University",
+"qs": "85",
+"st": "y",
+"entry": "二年級，多數課程",
+"credit": "單元要對得上；離校時學籍良好",
+"grade": "達該專業入學要求",
+"note": "三、四年級不收；一年級全部收",
+"url": "https://www.durham.ac.uk/study/undergraduate/how-to-apply/what-happens-to-your-application/accreditation-of-prior-learning-apl/"
+},
+{
+"zh": "利物浦大學",
+"en": "University of Liverpool",
+"qs": "139",
+"st": "p",
+"entry": "二年級，看專業",
+"credit": "兩校一年級課程要相容",
+"grade": "整體和每個單元至少 55%",
+"note": "法律、心理、帶企業實習年的管理課程、醫護類不收",
+"url": "https://www.liverpool.ac.uk/undergraduate/applying/before-you-apply/transferring-for-student-and-applicants/"
+},
+{
+"zh": "紐卡斯爾大學",
+"en": "Newcastle University",
+"qs": "149",
+"st": "p",
+"entry": "按認定學分",
+"credit": "學分轉換只限在英國院校取得的學分",
+"grade": "要單元合格",
+"note": "海外在讀的先問學院能否走其他認定",
+"url": "https://www.ncl.ac.uk/mediav8/education-policy-and-governance-service/files/UniversityPolicy-CreditTransfer-RecognitionPriorLearning.pdf"
+},
+{
+"zh": "約克大學",
+"en": "University of York",
+"qs": "158",
+"st": "y",
+"entry": "二年級",
+"credit": "可認別校單元，一般五年內",
+"grade": "按學系",
+"note": "三、四年級不收；先找學系談",
+"url": "https://www.york.ac.uk/study/undergraduate/applying/entry/prior-learning/"
+},
+{
+"zh": "蘭卡斯特大學",
+"en": "Lancaster University",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "在英國其他院校修滿 120 學分或同等",
+"grade": "招生處和導師一起審",
+"note": "海外學分不走學分轉換，另作先修認定",
+"url": "https://www.lancaster.ac.uk/media/lancaster-university/content-assets/documents/student-based-services/asq/marp/RPL.pdf"
+},
+{
+"zh": "赫爾大學",
+"en": "University of Hull",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "單元和學分要對得上",
+"grade": "達入學要求",
+"note": "多數本科可以；先問招生組",
+"url": "https://www.hull.ac.uk/study/undergraduate/how-to-apply/transferring-from-another-university"
+},
+{
+"zh": "布拉德福德大學",
+"en": "University of Bradford",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "讀完至少一年（120 學分）",
+"grade": "附正式成績單和單元說明",
+"note": "市場營銷可入二、三年級；文件 8 月 31 日前交齊",
+"url": "https://www.bradford.ac.uk/undergraduate/apply/transfer"
+},
+{
+"zh": "曼徹斯特城市大學",
+"en": "Manchester Metropolitan University",
+"qs": "600",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "看以往課程對應程度",
+"grade": "按課程",
+"note": "多數全日制本科收",
+"url": "https://www.mmu.ac.uk/study/undergraduate/how-to-apply/transferring-to-manchester-met"
+},
+{
+"zh": "諾桑比亞大學",
+"en": "Northumbria University",
+"qs": "528",
+"st": "y",
+"entry": "二年級或最後一年",
+"credit": "附單元清單或課程連結",
+"grade": "按課程",
+"note": "運動科學、心理學不收最後一年",
+"url": "https://corp.northumbria.ac.uk/study-at-northumbria/admissions/apply-now"
+},
+{
+"zh": "謝菲爾德哈勒姆大學",
+"en": "Sheffield Hallam University",
+"qs": "",
+"st": "y",
+"entry": "可能入更高年級",
+"credit": "轉新專業要由一年級讀",
+"grade": "按課程",
+"note": "只收學年開學時入學",
+"url": "https://www.shu.ac.uk/study-here/apply/guides/transfers"
+},
+{
+"zh": "利茲貝克特大學",
+"en": "Leeds Beckett University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "在讀相近課程可申請學分轉換",
+"grade": "附分數和單元",
+"note": "經 UCAS 選入學點",
+"url": "https://www.leedsbeckett.ac.uk/student-information/course-information/undergraduate-and-postgraduate-taught-admissions/"
+},
+{
+"zh": "哈德斯菲爾德大學",
+"en": "University of Huddersfield",
+"qs": "",
+"st": "y",
+"entry": "一年級或以後，部分課程",
+"credit": "舊學分可用來入二年級",
+"grade": "按課程",
+"note": "先查課程對應",
+"url": "https://www.hud.ac.uk/undergraduate/how-to-apply/after-you-apply/"
+},
+{
+"zh": "利物浦約翰摩爾斯大學",
+"en": "Liverpool John Moores University",
+"qs": "",
+"st": "y",
+"entry": "可中途入學",
+"credit": "學分一般五年內，內容要等同",
+"grade": "按課程",
+"note": "由學院審",
+"url": "https://www.ljmu.ac.uk/~/media/staff-intranet/academic-registry/files/collab/advice-and-guidance/rpel-policy.pdf?la=en"
+},
+{
+"zh": "提賽德大學",
+"en": "Teesside University",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "相關四級學分可轉",
+"grade": "按課程",
+"note": "要讀相近專業",
+"url": "https://connect.tees.ac.uk/docs/publicdocumentslibraries/default-document-library/legal-and-governance-services/student-transfer-policy.pdf"
+},
+{
+"zh": "桑德蘭大學",
+"en": "University of Sunderland",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級，看課程頁",
+"credit": "個別審批",
+"grade": "看學歷和工作經驗",
+"note": "商業與人力資源直入高年級的，拿不到 CIPD 認證",
+"url": "https://www.sunderland.ac.uk/undergraduate/ba-hons-business-human-resource-management"
+},
+{
+"zh": "坎布里亞大學",
+"en": "University of Cumbria",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "二年級 120 個四級學分；三年級再加 120 個五級學分",
+"grade": "附正式成績單和學習成果",
+"note": "只收學年開始",
+"url": "https://www.cumbria.ac.uk/study/how-to-apply/recognition-of-prior-learning-rpl/"
+},
+{
+"zh": "切斯特大學",
+"en": "University of Chester",
+"qs": "",
+"st": "y",
+"entry": "二年級至四年級",
+"credit": "設簡易轉學計劃，認學歷和經驗",
+"grade": "按課程",
+"note": "有專人協助",
+"url": "https://www.chester.ac.uk/study/transfers/easy-transfer-scheme/"
+},
+{
+"zh": "邊山大學",
+"en": "Edge Hill University",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "已完成的學分會考慮",
+"grade": "達該年級要求",
+"note": "先看課程是否開放",
+"url": "https://www.edgehill.ac.uk/departments/support/registry/academic-records/transferring-course-or-mode-of-study/"
+},
+{
+"zh": "利茲三一大學",
+"en": "Leeds Trinity University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "按轉學標準審",
+"grade": "按課程",
+"note": "直入三年級會影響學位等級計算",
+"url": "https://www.leedstrinity.ac.uk/undergraduate/apply/entry-requirements/"
+},
+{
+"zh": "約克聖約翰大學",
+"en": "York St John University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "二年級 120 學分；三年級 240 學分",
+"grade": "按課程",
+"note": "所有本科都可申請，專業認證課程要求更貼近",
+"url": "https://www.yorksj.ac.uk/study/undergraduate/apply-for-undergraduate-degree/transferring-to-york-st-john-university/"
+},
+{
+"zh": "索爾福德大學",
+"en": "University of Salford",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.salford.ac.uk/"
+},
+{
+"zh": "蘭開夏大學",
+"en": "University of Lancashire",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.lancashire.ac.uk/"
+},
+{
+"zh": "利物浦霍普大學",
+"en": "Liverpool Hope University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.hope.ac.uk/"
+},
+{
+"zh": "大曼徹斯特大學",
+"en": "University of Greater Manchester",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.greatermanchester.ac.uk/"
+},
+{
+"zh": "利茲藝術大學",
+"en": "Leeds Arts University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.leeds-art.ac.uk/"
+}
+]
+},
+{
+"id": "uk-sco",
+"label": "蘇格蘭",
+"desc": "本科四年制，二年級入學讀三年",
+"schools": [
+{
+"zh": "愛丁堡大學",
+"en": "University of Edinburgh",
+"qs": "35",
+"st": "p",
+"entry": "一年級或二年級",
+"credit": "要修過指定先修課",
+"grade": "大學成績，也看高中成績",
+"note": "醫科、獸醫一般不收；二年級以上一般不收。內容按美國學生頁",
+"url": "https://www.ed.ac.uk/studying/international/country/americas/united-states-of-america/undergraduate-transfer-applicants"
+},
+{
+"zh": "格拉斯哥大學",
+"en": "University of Glasgow",
+"qs": "80",
+"st": "p",
+"entry": "二年級，逐案審",
+"credit": "按課程頁列明的高年級入學要求",
+"grade": "成績要特別好",
+"note": "文科、社科聯合學位逐案；在英國院校讀的，社科院一般不收",
+"url": "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/choosingyourdegree/advanced-entry/"
+},
+{
+"zh": "聖安德魯斯大學",
+"en": "University of St Andrews",
+"qs": "115",
+"st": "p",
+"entry": "按學分，每年名額少",
+"credit": "盡量把學分轉到學位所需總數",
+"grade": "先達最低入學成績和指定科目",
+"note": "國際生只報這一所，可不經 UCAS 直接申請；2027 年 1 月 13 日截止",
+"url": "https://www.st-andrews.ac.uk/study/undergraduate/apply/transfer/"
+},
+{
+"zh": "阿伯丁大學",
+"en": "University of Aberdeen",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "成績好的可直入二年級，學位縮到三年",
+"grade": "按課程頁",
+"note": "設專門的高年級入學說明",
+"url": "https://www.abdn.ac.uk/study/undergraduate/requirements/advanced-entry/"
+},
+{
+"zh": "思克萊德大學",
+"en": "University of Strathclyde",
+"qs": "",
+"st": "p",
+"entry": "二年級，部分課程",
+"credit": "外校學分轉換以英國院校為主",
+"grade": "工程、理科、商學院：學歷一般五年內",
+"note": "別校學生要達指定條件",
+"url": "https://www.strath.ac.uk/professionalservices/studentexperience/admissions/undergraduateadmissionsstatement/"
+},
+{
+"zh": "斯特靈大學",
+"en": "University of Stirling",
+"qs": "",
+"st": "y",
+"entry": "二年級，有時三年級",
+"credit": "美國學生至少 24 個美制學分",
+"grade": "按國家列明",
+"note": "部分課程才有高年級入學",
+"url": "https://www.stir.ac.uk/international/international-students/country-specific-information/americas/"
+},
+{
+"zh": "愛丁堡納皮爾大學",
+"en": "Edinburgh Napier University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "按已修程度定",
+"grade": "按課程",
+"note": "設英國大學轉學支援",
+"url": "https://www.napier.ac.uk/study-with-us/undergraduate/how-to-apply/the-application-process"
+},
+{
+"zh": "羅伯特戈登大學",
+"en": "Robert Gordon University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "以蘇格蘭高級文憑銜接為主",
+"grade": "按課程",
+"note": "其他學歷先問",
+"url": "https://www.rgu.ac.uk/study/apply/degree-link"
+},
+{
+"zh": "阿伯泰大學",
+"en": "Abertay University",
+"qs": "",
+"st": "y",
+"entry": "按學分",
+"credit": "學士最多認 240 學分",
+"grade": "按課程",
+"note": "有銜接協議的可更多",
+"url": "https://www.abertay.ac.uk/about/the-university/governance-and-management/freedom-of-information/822-academic-regulations/regulations-for-undergraduate-programmes/"
+},
+{
+"zh": "西蘇格蘭大學",
+"en": "University of the West of Scotland",
+"qs": "",
+"st": "y",
+"entry": "高年級，個別審",
+"credit": "按先修認定手冊",
+"grade": "按課程",
+"note": "在 UCAS 的入學點寫明",
+"url": "https://www.uws.ac.uk/media/qcxozvqz/uws-admissions-procedure-2025.pdf"
+},
+{
+"zh": "瑪格麗特女王大學",
+"en": "Queen Margaret University",
+"qs": "",
+"st": "y",
+"entry": "高年級",
+"credit": "由別校轉來屬帶學分入學",
+"grade": "按課程",
+"note": "由課程組審",
+"url": "https://www.qmu.ac.uk/about-the-university/partnerships/qmu-collaborations-manual/recognition-of-prior-learning"
+},
+{
+"zh": "高地與群島大學",
+"en": "University of the Highlands and Islands",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "別校未讀完的學分也可認",
+"grade": "按課程",
+"note": "申請表寫明入讀年級",
+"url": "https://www.uhi.ac.uk/en/studying-at-uhi/interested-in-applying/join-us-from-school-college-or-returning-to-study/recognition-of-prior-learning-and-credit-transfer/"
+},
+{
+"zh": "格拉斯哥藝術學院",
+"en": "The Glasgow School of Art",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "讀過相近藝術設計專業",
+"grade": "作品集",
+"note": "不少二年級新生由別校轉來",
+"url": "https://www.gsa.ac.uk/study-at-the-gsa/advanced-entry"
+},
+{
+"zh": "鄧迪大學",
+"en": "University of Dundee",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.dundee.ac.uk/"
+},
+{
+"zh": "赫瑞瓦特大學",
+"en": "Heriot-Watt University",
+"qs": "325",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.hw.ac.uk/"
+},
+{
+"zh": "格拉斯哥卡利多尼亞大學",
+"en": "Glasgow Caledonian University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.gcu.ac.uk/"
+},
+{
+"zh": "蘇格蘭農業大學",
+"en": "SRUC",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.sruc.ac.uk/"
+},
+{
+"zh": "蘇格蘭皇家音樂戲劇學院",
+"en": "Royal Conservatoire of Scotland",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.rcs.ac.uk/"
+}
+]
+},
+{
+"id": "uk-wal",
+"label": "威爾斯",
+"desc": "威爾斯院校",
+"schools": [
+{
+"zh": "卡迪夫大學",
+"en": "Cardiff University",
+"qs": "179",
+"st": "y",
+"entry": "二年級",
+"credit": "別校讀完一年級，可按先修認定入二年級",
+"grade": "按課程",
+"note": "夥伴院校可入二或三年級",
+"url": "https://www.cardiff.ac.uk/public-information/students-applicants/admissions-policies/recognition-of-prior-learning-for-admission"
+},
+{
+"zh": "斯旺西大學",
+"en": "Swansea University",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "英國或海外院校的學分；一般五年內，專業要相同",
+"grade": "舊校分數不計入學位等級",
+"note": "由學院審",
+"url": "https://www.swansea.ac.uk/media/Recognition-of-Prior-Learning-Policy.pdf"
+},
+{
+"zh": "亞伯里斯特威斯大學",
+"en": "Aberystwyth University",
+"qs": "",
+"st": "y",
+"entry": "二年級等",
+"credit": "英國和海外學分都可認，可只認個別單元",
+"grade": "按課程",
+"note": "要符合必修單元",
+"url": "https://www.aber.ac.uk/en/study-with-us/admissions/admit-policies/rpl/"
+},
+{
+"zh": "班戈大學",
+"en": "Bangor University",
+"qs": "",
+"st": "y",
+"entry": "二年級",
+"credit": "英國或海外大學的課程，程度和內容對應一年級",
+"grade": "按課程",
+"note": "國際生頁寫明可轉",
+"url": "https://www.bangor.ac.uk/international/applying/entryrequirements"
+},
+{
+"zh": "卡迪夫城市大學",
+"en": "Cardiff Metropolitan University",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "只認整個讀完的單元",
+"grade": "達該課程要求",
+"note": "有認證或實習的課程可能不收",
+"url": "https://www.cardiffmet.ac.uk/study/advice-for-applicants/recognising-prior-learning-rpl/"
+},
+{
+"zh": "南威爾斯大學",
+"en": "University of South Wales",
+"qs": "",
+"st": "y",
+"entry": "二年級或三年級",
+"credit": "別校單元可申請免修",
+"grade": "按課程",
+"note": "看與所報課程的關聯",
+"url": "https://www.southwales.ac.uk/apply/admissions-policy/"
+},
+{
+"zh": "威爾斯三一聖大衛大學",
+"en": "University of Wales Trinity Saint David",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "設可轉學分上限表",
+"grade": "附成績單",
+"note": "同一學分不可重複使用",
+"url": "https://uwtsd.ac.uk/media/4658/download?attachment="
+},
+{
+"zh": "雷瑟姆大學",
+"en": "Wrexham University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.wrexham.ac.uk/"
+}
+]
+},
+{
+"id": "uk-nir",
+"label": "北愛",
+"desc": "北愛爾蘭兩所大學",
+"schools": [
+{
+"zh": "貝爾法斯特女王大學",
+"en": "Queen's University Belfast",
+"qs": "",
+"st": "p",
+"entry": "二年級，逐案審",
+"credit": "美國社區學院學生：60 個美制學分",
+"grade": "美國社區學院：平均 3.0／4.0",
+"note": "其他國家學生先問招生處",
+"url": "https://www.qub.ac.uk/Study/international-students/north-america/community-college-applicants/"
+},
+{
+"zh": "阿爾斯特大學",
+"en": "Ulster University",
+"qs": "",
+"st": "y",
+"entry": "按認定學分",
+"credit": "已讀部分本科可免單元或入高年級",
+"grade": "按課程",
+"note": "要證明達到單元學習成果",
+"url": "https://www.ulster.ac.uk/study/entrance-requirements/undergraduate-entry-requirements"
+}
+]
+}
+]
+},
+{
+"id": "us",
+"label": "美國院校",
+"groups": [
+{
+"id": "us-ivy",
+"label": "常春藤校",
+"desc": "名額極少，多要讀完一年、不超過兩年",
+"schools": [
+{
+"zh": "哈佛大學",
+"en": "Harvard University",
+"qs": "5",
+"st": "n",
+"entry": "二或三年級，只收秋季",
+"credit": "讀完一年、不超過兩年；超過兩年不能申請",
+"grade": "競爭極高",
+"note": "3 月 1 日截止",
+"url": "https://college.harvard.edu/admissions/apply/transfer-applicants"
+},
+{
+"zh": "耶魯大學",
+"en": "Yale University",
+"qs": "16",
+"st": "n",
+"entry": "二或三年級，只收秋季",
+"credit": "最多轉 18 門課，至少 18 門在本校讀（學位 36 門）",
+"grade": "競爭極高",
+"note": "3 月 1 日截止",
+"url": "https://admissions.yale.edu/transfer-eligibility"
+},
+{
+"zh": "賓夕法尼亞大學",
+"en": "University of Pennsylvania",
+"qs": "15",
+"st": "n",
+"entry": "二或三年級，按學院",
+"credit": "讀完一至兩年；總課程和主修都要有一半在本校讀",
+"grade": "競爭極高",
+"note": "各學院收的年級不同",
+"url": "https://admissions.upenn.edu/how-to-apply/transfer-applicants/eligibility-credit-guidelines"
+},
+{
+"zh": "哥倫比亞大學",
+"en": "Columbia University",
+"qs": "43",
+"st": "n",
+"entry": "按學分定年級",
+"credit": "先有 24 學分；通識學院最多轉 60",
+"grade": "平均至少 3.5",
+"note": "工程學院數理也要 3.5",
+"url": "https://undergrad.admissions.columbia.edu/apply/transfer"
+},
+{
+"zh": "康奈爾大學",
+"en": "Cornell University",
+"qs": "16",
+"st": "p",
+"entry": "二或三年級，按學院",
+"credit": "多數學院最多 60 學分，工程最多 66",
+"grade": "農學院 3.0（生物 3.5）；商學院 3.5",
+"note": "勞工學院 3 月 15 日截止；商學院寫明收國際轉學生",
+"url": "https://business.cornell.edu/admissions/undergraduate/bs-aem/application-requirements/"
+},
+{
+"zh": "布朗大學",
+"en": "Brown University",
+"qs": "",
+"st": "n",
+"entry": "按學分定年級",
+"credit": "讀完一年、不超過兩年全日制",
+"grade": "競爭極高",
+"note": "各入學季的學期數限制不同",
+"url": "https://admission.brown.edu/apply/how-apply/eligibility-guidelines"
+},
+{
+"zh": "達特茅斯學院",
+"en": "Dartmouth College",
+"qs": "",
+"st": "n",
+"entry": "按學分定年級",
+"credit": "最多轉 17 個學分；入學後不再給",
+"grade": "競爭極高",
+"note": "課程材料要按期交審",
+"url": "https://registrar.dartmouth.edu/students/enrollment/incoming-transfer-students"
+},
+{
+"zh": "普林斯頓大學",
+"en": "Princeton University",
+"qs": "27",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://admission.princeton.edu/"
+}
+]
+},
+{
+"id": "us-prv",
+"label": "私立名校",
+"desc": "多要求一半學分在本校讀",
+"schools": [
+{
+"zh": "麻省理工學院",
+"en": "Massachusetts Institute of Technology",
+"qs": "1",
+"st": "n",
+"entry": "按學分定年級",
+"credit": "讀完兩個學期以上；超過五個學期可能不合資格",
+"grade": "競爭極高",
+"note": "名額很少，收國際大學學生",
+"url": "https://mitadmissions.org/apply/transfer/transfer-eligibility/"
+},
+{
+"zh": "史丹福大學",
+"en": "Stanford University",
+"qs": "2",
+"st": "n",
+"entry": "按學分定年級",
+"credit": "轉學生最多 90 個季度學分",
+"grade": "單科 C- 或以上",
+"note": "內容要與本校課程大幅重疊",
+"url": "https://studentservices.stanford.edu/my-academics/earn-my-degree/undergraduate-degree-progress/test-transfer-credit/undergraduate"
+},
+{
+"zh": "約翰霍普金斯大學",
+"en": "Johns Hopkins University",
+"qs": "20",
+"st": "p",
+"entry": "二或三年級，只收秋季",
+"credit": "文理最多 60 學分；工程 60–68",
+"grade": "單科 C 或以上",
+"note": "要有 12 學分以上才算轉學生",
+"url": "https://apply.jhu.edu/how-to-apply/transfer-students/transfer-credit-policies/"
+},
+{
+"zh": "西北大學",
+"en": "Northwestern University",
+"qs": "45",
+"st": "p",
+"entry": "只收秋季",
+"credit": "一般已讀完一年（24 學期學分或 36 季度學分）",
+"grade": "學籍良好",
+"note": "2027 年 3 月 1 日提前決定；4 月 1 日常規",
+"url": "https://admissions.northwestern.edu/faqs/transferring-to-northwestern/"
+},
+{
+"zh": "杜克大學",
+"en": "Duke University",
+"qs": "",
+"st": "n",
+"entry": "只收秋季，每年約 120 人",
+"credit": "至少讀完一年可轉課程",
+"grade": "競爭高",
+"note": "3 月 15 日截止",
+"url": "https://admissions.duke.edu/transfer/"
+},
+{
+"zh": "范德堡大學",
+"en": "Vanderbilt University",
+"qs": "",
+"st": "p",
+"entry": "只收秋季，每年約 450 人",
+"credit": "12 學分以上算轉學生",
+"grade": "按學院",
+"note": "優先截止 2 月 15 日（舊頁，申請前核對）",
+"url": "https://admissions.vanderbilt.edu/apply/transfer-process/"
+},
+{
+"zh": "聖母大學（美國）",
+"en": "University of Notre Dame",
+"qs": "",
+"st": "p",
+"entry": "讀滿一年",
+"credit": "至少 24 個可轉學分；至少 60 學分在本校讀",
+"grade": "中學和大學成績都看",
+"note": "按專業要求先修課",
+"url": "https://admissions.nd.edu/apply/resources-for/transfer-applicants/"
+},
+{
+"zh": "喬治城大學",
+"en": "Georgetown University",
+"qs": "",
+"st": "p",
+"entry": "讀一至四個學期可申請",
+"credit": "最多轉一半（60 學分）；至少讀四個學期",
+"grade": "建議 B+ 以上",
+"note": "環境與可持續學士：2027 年 3 月 1 日截止，其他課程另查",
+"url": "https://uadmissions.georgetown.edu/applying/transfer-credit/"
+},
+{
+"zh": "聖路易斯華盛頓大學",
+"en": "Washington University in St. Louis",
+"qs": "",
+"st": "p",
+"entry": "按學分定年級",
+"credit": "最多 60 學分；網課一般不認",
+"grade": "單科 C 或以上",
+"note": "文理學院規則",
+"url": "https://bulletin.wustl.edu/undergrad/admissions/"
+},
+{
+"zh": "埃默里大學",
+"en": "Emory University",
+"qs": "",
+"st": "p",
+"entry": "按學分定年級",
+"credit": "最多 62 學分",
+"grade": "按學院",
+"note": "文理學院規則",
+"url": "https://college.catalog.emory.edu/ecaspolicies/ap"
+},
+{
+"zh": "塔夫茨大學",
+"en": "Tufts University",
+"qs": "",
+"st": "p",
+"entry": "按學分定年級",
+"credit": "文理最多 60 學分；工程可能更多",
+"grade": "按學院",
+"note": "暑期課有另外上限",
+"url": "https://students.tufts.edu/registrar/make-request/transfer-credit"
+},
+{
+"zh": "南加州大學",
+"en": "University of Southern California",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "至少 64 學分在本校讀，即最多約轉 64",
+"grade": "讀完一年、成績好",
+"note": "沒有最低學分要求",
+"url": "https://admission.usc.edu/prospective-students/how-to-apply/transfer-students/"
+},
+{
+"zh": "紐約大學",
+"en": "New York University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多 64 學分；最後 64 學分在本校讀",
+"grade": "按學院",
+"note": "個人化學院：秋季 3 月 15 日、春季 10 月 15 日",
+"url": "https://bulletins.nyu.edu/undergraduate/arts-science/admissions/"
+},
+{
+"zh": "波士頓大學",
+"en": "Boston University",
+"qs": "",
+"st": "y",
+"entry": "9 月或 1 月",
+"credit": "最多 68 學分",
+"grade": "按學院",
+"note": "健康學院：3 月 15 日、11 月 1 日",
+"url": "https://www.bu.edu/academics/policies/transfer-of-undergraduate-credits/"
+},
+{
+"zh": "波士頓學院",
+"en": "Boston College",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多 60 學分；至少讀四個學期",
+"grade": "按學院",
+"note": "截止前要修完至少 9 學分",
+"url": "https://www.bc.edu/bc-web/admission/apply/transfer.html"
+},
+{
+"zh": "羅徹斯特大學",
+"en": "University of Rochester",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "兩年制學院最多 64 學分；至少在校讀四個學期、48 學分",
+"grade": "有競爭力的多已讀完一年",
+"note": "8 學分以上算轉學生",
+"url": "https://admissions.rochester.edu/applying/transfer-students/"
+},
+{
+"zh": "喬治華盛頓大學",
+"en": "George Washington University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "不設最低學分",
+"grade": "不設統一平均分",
+"note": "外文成績單要附認證英文翻譯",
+"url": "https://undergraduate.admissions.gwu.edu/apply/transfer-applicants"
+},
+{
+"zh": "邁阿密大學（佛州）",
+"en": "University of Miami",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "30 學分以上只看大學成績",
+"grade": "最低 2.0，實際看競爭",
+"note": "不足 30 學分另看高中成績",
+"url": "https://bulletin.miami.edu/general-university-information/undergraduate-policies-and-procedures/admission/transfer-admission/transfer-admission.pdf"
+},
+{
+"zh": "芝加哥大學",
+"en": "University of Chicago",
+"qs": "24",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.uchicago.edu/"
+},
+{
+"zh": "卡內基美隆大學",
+"en": "Carnegie Mellon University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.cmu.edu/"
+},
+{
+"zh": "萊斯大學",
+"en": "Rice University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.rice.edu/"
+},
+{
+"zh": "東北大學（波士頓）",
+"en": "Northeastern University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.northeastern.edu/"
+}
+]
+},
+{
+"id": "us-uc",
+"label": "加州大學",
+"desc": "九校統一規則，優先收加州社區大學學生",
+"schools": [
+{
+"zh": "加州大學（統一規則）",
+"en": "University of California",
+"qs": "",
+"st": "p",
+"entry": "多由三年級入讀",
+"credit": "先修滿 60 學期學分（90 季度學分）；低年級課最多抵 70",
+"grade": "外州和國際生平均 2.8",
+"note": "先完成七門指定課；多數校區優先加州社區大學",
+"url": "https://admission.universityofcalifornia.edu/counselors/preparing-transfer-students/transfer-requirements.html"
+},
+{
+"zh": "加州大學柏克萊分校",
+"en": "UC Berkeley",
+"qs": "20",
+"st": "p",
+"entry": "三年級",
+"credit": "至少 60 學期學分",
+"grade": "最低標準以上，競爭高",
+"note": "加州社區大學優先，其他院校也可申請",
+"url": "https://admissions.berkeley.edu/apply-to-berkeley/transfer-students/"
+},
+{
+"zh": "加州大學爾灣分校",
+"en": "UC Irvine",
+"qs": "",
+"st": "p",
+"entry": "三年級",
+"credit": "至少 60 學期學分",
+"grade": "國際生 2.8；有競爭力的在 3.0 以上",
+"note": "加州社區大學優先",
+"url": "https://catalogue.uci.edu/informationforprospectivestudents/undergraduateadmissions/"
+},
+{
+"zh": "加州大學戴維斯分校",
+"en": "UC Davis",
+"qs": "",
+"st": "p",
+"entry": "三年級",
+"credit": "至少 60 學期學分，只計合格的最多 14",
+"grade": "國際生 2.8",
+"note": "七門指定課都要 C 或以上",
+"url": "https://www.ucdavis.edu/sites/default/files/media/documents/F26-Transfer-Brochure-digital%20FINAL.pdf"
+},
+{
+"zh": "加州大學聖塔克魯茲分校",
+"en": "UC Santa Cruz",
+"qs": "",
+"st": "p",
+"entry": "三年級，名額許可才收低年級",
+"credit": "至少 60 學期學分",
+"grade": "七門指定課要 C 或以上",
+"note": "寫明鼓勵社區大學以外的學生申請",
+"url": "https://admissions.ucsc.edu/transfer-admission-requirements"
+}
+]
+},
+{
+"id": "us-mwe",
+"label": "中西部州校",
+"desc": "州立大學，轉學名額較多",
+"schools": [
+{
+"zh": "威斯康辛大學麥迪遜分校",
+"en": "University of Wisconsin–Madison",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "四年制大學的學分不設上限；兩年制最多 72",
+"grade": "不設統一最低分；商學院 3.0",
+"note": "至少 24 個可轉學分，另有外語和數學要求",
+"url": "https://transfer.wisc.edu/prospective-students"
+},
+{
+"zh": "密歇根大學安娜堡分校",
+"en": "University of Michigan",
+"qs": "",
+"st": "p",
+"entry": "按學院",
+"credit": "運動學院四年制最多 70；音樂學院 75；商學院 45；藝術學院 64",
+"grade": "音樂學院 3.0；其他按學院",
+"note": "每個學院規則不同",
+"url": "https://www.kines.umich.edu/admissions-aid/undergraduate/transfer"
+},
+{
+"zh": "伊利諾大學香檳分校",
+"en": "University of Illinois Urbana-Champaign",
+"qs": "",
+"st": "y",
+"entry": "按專業",
+"credit": "城市規劃要先有 60 學分",
+"grade": "工程最低 3.0；城市規劃 2.75",
+"note": "工程：優先 2 月 1 日，最後 4 月 1 日；都要先修課",
+"url": "https://grainger.illinois.edu/admissions/undergraduate/transfer"
+},
+{
+"zh": "普渡大學",
+"en": "Purdue University",
+"qs": "",
+"st": "y",
+"entry": "按專業",
+"credit": "土木工程：至少 24 個對應學分",
+"grade": "土木工程 3.0",
+"note": "要覆蓋大部分一年級工程課",
+"url": "https://engineering.purdue.edu/CCE/Academics/Undergraduate/transferring"
+},
+{
+"zh": "俄亥俄州立大學",
+"en": "The Ohio State University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "30 學分以上主要看大學成績",
+"grade": "一般 2.5 以上；工程國際生 3.0；商學院 3.1",
+"note": "商學院國際轉學生要少於 60 學分",
+"url": "https://undergrad.osu.edu/apply/transfer/admission-criteria"
+},
+{
+"zh": "明尼蘇達大學雙城分校",
+"en": "University of Minnesota Twin Cities",
+"qs": "",
+"st": "p",
+"entry": "按專業",
+"credit": "護理要先修完六門指定課",
+"grade": "護理 3.0",
+"note": "護理一年只收一次",
+"url": "https://admissions.tc.umn.edu/transfer-requirements-nursing"
+},
+{
+"zh": "密歇根州立大學",
+"en": "Michigan State University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "四年制大學最多可轉 150 學分；兩年制一般 60",
+"grade": "按專業",
+"note": "總數高，不等於都能用在主修",
+"url": "https://educationabroad.isp.msu.edu/explore/identity-and-diversity-abroad/transfer-students/"
+},
+{
+"zh": "印第安納大學伯明頓分校",
+"en": "Indiana University Bloomington",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.indiana.edu/"
+}
+]
+},
+{
+"id": "us-eas",
+"label": "東部州校",
+"desc": "東岸和南部州立大學",
+"schools": [
+{
+"zh": "維吉尼亞大學",
+"en": "University of Virginia",
+"qs": "",
+"st": "p",
+"entry": "讀完一年 24 學分；讀完兩年 54 學分",
+"credit": "120 學分至少 60 要在本校讀",
+"grade": "建議 B+ 以上",
+"note": "文理學院規則",
+"url": "https://records.ureg.virginia.edu/content.php?catoid=72&navoid=6694"
+},
+{
+"zh": "馬里蘭大學帕克分校",
+"en": "University of Maryland, College Park",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "至少修完 12 學期學分",
+"grade": "整體評估",
+"note": "考試學分不能湊最低學分",
+"url": "https://admissions.umd.edu/apply/transfer-applicants"
+},
+{
+"zh": "佛羅里達大學",
+"en": "University of Florida",
+"qs": "",
+"st": "y",
+"entry": "多由三年級入讀",
+"credit": "至少 60 學期學分",
+"grade": "最低 2.0，熱門專業更高",
+"note": "要有外語能力和專業先修課",
+"url": "https://admissions.ufl.edu/apply/transfer/eligibility"
+},
+{
+"zh": "羅格斯大學",
+"en": "Rutgers University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "四年制大學最多 90；社區學院最多 60",
+"grade": "按學院",
+"note": "環境與生物科學學院規則",
+"url": "https://sebs.rutgers.edu/admissions/transfer-students"
+},
+{
+"zh": "賓州州立大學",
+"en": "Pennsylvania State University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "修過 18 學分以上算轉學生",
+"grade": "最低 2.0，教育類 3.0",
+"note": "哈里斯堡校區規則，主校區另查",
+"url": "https://harrisburg.psu.edu/admissions/transfer-students-faq"
+},
+{
+"zh": "匹茲堡大學",
+"en": "University of Pittsburgh",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多 90 學分，不超過學位 75%；主修一半在本校讀",
+"grade": "建議 3.0 以上，24 學分以上",
+"note": "修了 48 學分以上，要有英文寫作和數學課",
+"url": "https://admissions.pitt.edu/transfer/transfer-credit-gpa-guidelines/"
+},
+{
+"zh": "石溪大學",
+"en": "Stony Brook University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多 84 學分，單科 C 或以上",
+"grade": "平均 2.8，一般先修 24 學分",
+"note": "熱門專業要求更高",
+"url": "https://www.stonybrook.edu/undergraduate-admissions/apply/transfer.php"
+},
+{
+"zh": "水牛城大學",
+"en": "University at Buffalo",
+"qs": "",
+"st": "y",
+"entry": "按專業",
+"credit": "修過 12 學分以上算轉學生",
+"grade": "會計 3.0；建築總平均 2.7；其他按專業",
+"note": "設計工作室課只當選修",
+"url": "https://www.buffalo.edu/admissions/apply/transfer.supplemental-admissions-criteria.html"
+},
+{
+"zh": "喬治亞理工學院",
+"en": "Georgia Institute of Technology",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.gatech.edu/"
+},
+{
+"zh": "北卡羅來納大學教堂山分校",
+"en": "University of North Carolina at Chapel Hill",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.unc.edu/"
+}
+]
+},
+{
+"id": "us-wst",
+"label": "西部州校",
+"desc": "西岸、山區和德州",
+"schools": [
+{
+"zh": "德州大學奧斯汀分校",
+"en": "University of Texas at Austin",
+"qs": "",
+"st": "p",
+"entry": "按學院",
+"credit": "至少 24 個可轉學分",
+"grade": "藝術學院優先考慮 3.0 以上",
+"note": "藝術學院 3 月 1 日截止，只收秋季",
+"url": "https://catalog.utexas.edu/general-information/admission/undergraduate-admission/"
+},
+{
+"zh": "德州農工大學",
+"en": "Texas A&M University",
+"qs": "",
+"st": "y",
+"entry": "按專業",
+"credit": "至少 24 學分；工業工程最多 60、生物 75",
+"grade": "最低 2.5；生物 3.0、工業工程 3.5",
+"note": "2027 夏秋季：1 月 1 日至 3 月 1 日申請",
+"url": "https://www.tamu.edu/admissions/how-to-apply/apply-as-transfer.html"
+},
+{
+"zh": "華盛頓大學",
+"en": "University of Washington",
+"qs": "",
+"st": "p",
+"entry": "按專業",
+"credit": "計算機學院：至少 30 個計分學分及先修課",
+"grade": "計算機學院國際生錄取多在 3.9 以上",
+"note": "其他學院另查",
+"url": "https://www.cs.washington.edu/academics/undergraduate/admissions/transfers/"
+},
+{
+"zh": "亞利桑那州立大學",
+"en": "Arizona State University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "12 學分以上算轉學生",
+"grade": "國際轉學生最低 2.5，商學院 3.0",
+"note": "12–23 學分的另要達新生要求",
+"url": "https://admission.asu.edu/apply/international/transfer"
+},
+{
+"zh": "奧勒岡大學",
+"en": "University of Oregon",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "四年制大學的學分不設上限；要有 62 個高年級學分",
+"grade": "外州和國際生 2.5",
+"note": "秋季優先截止 3 月 15 日；要有大學寫作和數學課",
+"url": "https://admissions.uoregon.edu/transfer/requirements"
+},
+{
+"zh": "奧勒岡州立大學",
+"en": "Oregon State University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "16 學期學分以上",
+"grade": "平均 2.25 以上",
+"note": "近期成績比重較高",
+"url": "https://admissions.oregonstate.edu/transfer-student-requirements"
+},
+{
+"zh": "猶他大學",
+"en": "University of Utah",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "整體評估",
+"grade": "不設最低平均分",
+"note": "多數專業另有要求",
+"url": "https://admissions.utah.edu/apply/transfer-students/transfer-admission-standards/"
+}
+]
+}
+]
+},
+{
+"id": "ca",
+"label": "加國院校",
+"groups": [
+{
+"id": "ca-on",
+"label": "安大略省",
+"desc": "轉學分常以 10.0 學分＝兩年計",
+"schools": [
+{
+"zh": "多倫多大學",
+"en": "University of Toronto",
+"qs": "32",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "密西沙加校區最多抵 10.0，學位共 20.0（兩年）",
+"grade": "按課程，競爭高",
+"note": "密西沙加的計算機不收轉學生；聖喬治、士嘉堡校區另看",
+"url": "https://www.utm.utoronto.ca/future-students/admissions/transfer-students"
+},
+{
+"zh": "滑鐵盧大學",
+"en": "University of Waterloo",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多抵一半；建築最多 1.0（兩門課）",
+"grade": "按課程",
+"note": "舊校分數不計入本校平均",
+"url": "https://uwaterloo.ca/future-students/transfer-students/transfer-credit-university-college"
+},
+{
+"zh": "女王大學",
+"en": "Queen's University",
+"qs": "",
+"st": "y",
+"entry": "高年級",
+"credit": "先修滿 24 學分（約四門全年課）",
+"grade": "文理學院 2.6；商學院最低 3.3，成功多在 3.7",
+"note": "商學院名額很少；工程要修過六門以上一年級課",
+"url": "https://www.queensu.ca/admission/applying/admission-requirements/admission-requirement.university-transfer"
+},
+{
+"zh": "約克大學（多倫多）",
+"en": "York University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "讀滿一年；國際和美國學生最多可得 90 學分",
+"grade": "平均 2.0／4.0，榮譽課程 2.3",
+"note": "商科、工程等另設更高要求",
+"url": "https://futurestudents.yorku.ca/your-application/how-apply/transfer-students"
+},
+{
+"zh": "圭爾夫大學",
+"en": "University of Guelph",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "修滿 2.0 學分以上；合格的大學課原則上逐門認",
+"grade": "按課程",
+"note": "已有學位者最多轉 10.0",
+"url": "https://www.uoguelph.ca/admission/undergraduate/transfer"
+},
+{
+"zh": "勞里埃大學",
+"en": "Wilfrid Laurier University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多 10.0 學分計入學位",
+"grade": "平均至少 70%",
+"note": "部分專業要求更高",
+"url": "https://www.wlu.ca/future-students/undergraduate/admissions/requirements/transfer.html"
+},
+{
+"zh": "布魯克大學",
+"en": "Brock University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "按轉學分政策逐門審",
+"grade": "讀完一學期，平均 60%",
+"note": "教育等課程另設上限",
+"url": "https://brocku.ca/admissions/undergraduate/transfer-students/university/"
+},
+{
+"zh": "特倫特大學",
+"en": "Trent University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多 10.0 學分（兩年）；單科要 60%",
+"grade": "平均 65%，部分專業 70–80%",
+"note": "讀完一學期就可申請",
+"url": "https://www.trentu.ca/futurestudents/admissions/transfer/university-transfer-students"
+},
+{
+"zh": "湖首大學",
+"en": "Lakehead University",
+"qs": "",
+"st": "y",
+"entry": "最多可減三年",
+"credit": "四年制最多 15 門全年課；三年制最多 10 門",
+"grade": "平均 60%，單科 60%",
+"note": "學分上限在加拿大算高",
+"url": "https://www.lakeheadu.ca/studentcentral/applying/general-admission-requirements/university-transfer-student"
+},
+{
+"zh": "溫莎大學",
+"en": "University of Windsor",
+"qs": "",
+"st": "p",
+"entry": "按學分定年級",
+"credit": "安省學院學生最多 10 個轉學分",
+"grade": "學院平均 3.0（70%）",
+"note": "大學轉大學的上限先問招生處",
+"url": "https://www.future.uwindsor.ca/application-process/transfer-student/"
+},
+{
+"zh": "麥克馬斯特大學",
+"en": "McMaster University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.mcmaster.ca/"
+},
+{
+"zh": "西安大略大學",
+"en": "Western University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.uwo.ca/"
+},
+{
+"zh": "渥太華大學",
+"en": "University of Ottawa",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.uottawa.ca/"
+},
+{
+"zh": "卡爾頓大學",
+"en": "Carleton University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://carleton.ca/"
+},
+{
+"zh": "多倫多都會大學",
+"en": "Toronto Metropolitan University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.torontomu.ca/"
+},
+{
+"zh": "安大略理工大學",
+"en": "Ontario Tech University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://ontariotechu.ca/"
+},
+{
+"zh": "尼皮辛大學",
+"en": "Nipissing University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.nipissingu.ca/"
+}
+]
+},
+{
+"id": "ca-bc",
+"label": "卑詩亞省",
+"desc": "卑詩省有轉學分指南，可先查",
+"schools": [
+{
+"zh": "英屬哥倫比亞大學",
+"en": "University of British Columbia",
+"qs": "45",
+"st": "y",
+"entry": "二年級 30 學分；三年級 54–60 學分",
+"credit": "商學院最多抵 50%；運動學最多 60 學分",
+"grade": "最低 60%（2.0／4.0），看最近 30 學分；商學院三年級 65%",
+"note": "熱門專業競爭高，另有先修課",
+"url": "https://you.ubc.ca/applying-ubc/requirements/university-college-transfer/"
+},
+{
+"zh": "西門菲沙大學",
+"en": "Simon Fraser University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "先修 24 學分；最多轉 60 學分",
+"grade": "商學院最低 2.67",
+"note": "工程、機電要指定先修課",
+"url": "https://www.sfu.ca/students/admission/admission-requirements/transfer/college-university.html"
+},
+{
+"zh": "維多利亞大學（加拿大）",
+"en": "University of Victoria",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多 30 校內單位（60 學分）計入學位",
+"grade": "最近約 8 門課平均達 C",
+"note": "讀過不足 8 門課，要另達高中要求",
+"url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_transfer_guide.pdf"
+},
+{
+"zh": "北英屬哥倫比亞大學",
+"en": "University of Northern British Columbia",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "至少 15 學分；四年制最多可得 90 學分",
+"grade": "平均 2.0（63%）",
+"note": "要先選專業",
+"url": "https://www.unbc.ca/programs-and-admissions/undergraduate/programs/general-studies"
+},
+{
+"zh": "阿爾伯塔大學",
+"en": "University of Alberta",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "教育學士：24 學分以上可申請，最多轉 60",
+"grade": "教育學士最低 2.0",
+"note": "其他學院各有規則",
+"url": "https://www.ualberta.ca/en/education/programs/undergraduate-admissions/transfer-student.html"
+},
+{
+"zh": "卡爾加里大學",
+"en": "University of Calgary",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "修滿 12 學分算轉學生；文學院最多轉 60，工程技術課最多 45",
+"grade": "最低 2.0，多數專業更高",
+"note": "按 2023 年校曆，申請前再核對",
+"url": "https://www.ucalgary.ca/pubs/calendar/archives/2023/a-5-3.html"
+},
+{
+"zh": "萊斯布里奇大學",
+"en": "University of Lethbridge",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "設學分對照庫，可先查",
+"grade": "六門以上可轉課程，平均 2.0",
+"note": "不足六門另看高中成績",
+"url": "https://www.ulethbridge.ca/ross/admissions/undergrad/transfer"
+},
+{
+"zh": "湯普森河大學",
+"en": "Thompson Rivers University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.tru.ca/"
+}
+]
+},
+{
+"id": "ca-prr",
+"label": "草原省份",
+"desc": "曼尼托巴、薩斯喀徹溫",
+"schools": [
+{
+"zh": "曼尼托巴大學",
+"en": "University of Manitoba",
+"qs": "",
+"st": "y",
+"entry": "最多減兩年",
+"credit": "最多 60 學分",
+"grade": "按學院",
+"note": "部分學院只認十年內的課",
+"url": "https://umanitoba.ca/explore/undergraduate-admissions/requirements/transfer-credit-information"
+},
+{
+"zh": "薩斯喀徹溫大學",
+"en": "University of Saskatchewan",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "商學院最多 60／120 學分",
+"grade": "按學院",
+"note": "海外部分院校的課可認",
+"url": "https://admissions.usask.ca/requirements/transfer-credit.php"
+},
+{
+"zh": "里賈納大學",
+"en": "University of Regina",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "工商管理學士最多 60 學分，其中商科課最多 30",
+"grade": "按學院",
+"note": "海外院校要獲當地教育部門認可",
+"url": "https://www.uregina.ca/registrar/transfer-credit/index.html"
+},
+{
+"zh": "溫尼伯大學",
+"en": "University of Winnipeg",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.uwinnipeg.ca/"
+}
+]
+},
+{
+"id": "ca-qc",
+"label": "魁北克省",
+"desc": "英語授課大學",
+"schools": [
+{
+"zh": "麥吉爾大學",
+"en": "McGill University",
+"qs": "30",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "文學院：至少 60 學分要在本校讀；商學士最多轉三分之一",
+"grade": "按學院，競爭高",
+"note": "社工最多轉 30 學分",
+"url": "https://coursecatalogue.mcgill.ca/en/undergraduate/arts/degree-requirements/minimum-credit/"
+},
+{
+"zh": "康考迪亞大學",
+"en": "Concordia University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "招生處按課程性質和分量批",
+"grade": "大學成績至少 C，按專業更高",
+"note": "文理和藝術學院先給總學分，再定用途",
+"url": "https://www.concordia.ca/admissions/undergraduate/requirements/transfer-students.html"
+},
+{
+"zh": "主教大學",
+"en": "Bishop's University",
+"qs": "",
+"st": "y",
+"entry": "最多減兩年",
+"credit": "120 學分最多抵 60；主修至少一半在本校讀",
+"grade": "單科要 C 或以上",
+"note": "已有學位者規則不同",
+"url": "https://www.ubishops.ca/future-students/admission-process/transfer-credits-at-bishops-university/"
+}
+]
+},
+{
+"id": "ca-atl",
+"label": "大西洋省",
+"desc": "新斯科舍、新不倫瑞克、愛德華王子島、紐芬蘭",
+"schools": [
+{
+"zh": "聖瑪麗大學（加拿大）",
+"en": "Saint Mary's University, Halifax",
+"qs": "",
+"st": "y",
+"entry": "最多減兩年",
+"credit": "最多 60 學分；學位和主修都要有一半在本校讀",
+"grade": "按課程",
+"note": "課程第一次評估最多約六星期",
+"url": "https://www.smu.ca/future-students/admissions/universitytransferstudents/transferfaqs/"
+},
+{
+"zh": "聖弗朗西斯澤維爾大學",
+"en": "St. Francis Xavier University",
+"qs": "",
+"st": "y",
+"entry": "一至三年級",
+"credit": "0–60 學分；單科 50% 以上可認",
+"grade": "按課程",
+"note": "不轉學分也算轉學生",
+"url": "https://www.stfx.ca/applications-admissions/admissions-information/admission-requirements/admission-requirements-0"
+},
+{
+"zh": "芒特愛立森大學",
+"en": "Mount Allison University",
+"qs": "",
+"st": "y",
+"entry": "最多減兩年",
+"credit": "最多 60 學分；先修課要 C- 或以上",
+"grade": "平均 2.0",
+"note": "只給學分，不計平均分",
+"url": "https://mta.ca/academic_calendar/_3.html"
+},
+{
+"zh": "愛德華王子島大學",
+"en": "University of Prince Edward Island",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "按轉學分規例審",
+"grade": "上一學年平均 60%",
+"note": "9 月入學，文件 8 月 15 日前交齊",
+"url": "https://calendar.upei.ca/current/chapter/university-transfer-students/"
+},
+{
+"zh": "阿卡迪亞大學",
+"en": "Acadia University",
+"qs": "",
+"st": "p",
+"entry": "按學分定年級",
+"credit": "運動學最多轉 60 學分",
+"grade": "按課程",
+"note": "其他專業先問",
+"url": "https://kinesiology.acadiau.ca/admissions-scholarships.html"
+},
+{
+"zh": "戴爾豪斯大學",
+"en": "Dalhousie University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.dal.ca/"
+},
+{
+"zh": "紐芬蘭紀念大學",
+"en": "Memorial University of Newfoundland",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.mun.ca/"
+},
+{
+"zh": "新不倫瑞克大學",
+"en": "University of New Brunswick",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.unb.ca/"
+}
+]
+}
+]
+},
+{
+"id": "au",
+"label": "澳洲院校",
+"groups": [
+{
+"id": "au-nsw",
+"label": "新州首都",
+"desc": "新南威爾斯及坎培拉",
+"schools": [
+{
+"zh": "新南威爾斯大學",
+"en": "UNSW Sydney",
+"qs": "19",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "最多抵學位的 50%；十年前的課不計",
+"grade": "大學平均 5.5／7",
+"note": "逐門對課程大綱",
+"url": "https://portal.insight.unsw.edu.au/knowledgebase/article/KA-02766/en-us"
+},
+{
+"zh": "悉尼大學",
+"en": "University of Sydney",
+"qs": "28",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "十年前的課不計，部分課程只認三至五年；文社學院曾列最多 96 學分（兩年）",
+"grade": "讀滿一年全日制，才看大學成績",
+"note": "另有海外銜接課程名單",
+"url": "https://www.sydney.edu.au/students/enrolment/credit/conditions-to-apply.html"
+},
+{
+"zh": "澳洲國立大學",
+"en": "Australian National University",
+"qs": "29",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "三年制學士（144 學分）最多抵 96；雙學位每個最多 60",
+"grade": "按課程",
+"note": "政策列為檢討中，申請前再核對",
+"url": "https://policies.anu.edu.au/ppl/document/ANUP_6278391"
+},
+{
+"zh": "悉尼科技大學",
+"en": "University of Technology Sydney",
+"qs": "87",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "國際研究及教育類最多抵一半；法律科目和非法律科目另設上限",
+"grade": "本科讀滿一年",
+"note": "各學院上限不同",
+"url": "https://www.uts.edu.au/for-students/admissions-entry/recognition-of-prior-learning"
+},
+{
+"zh": "麥覺理大學（麥考瑞）",
+"en": "Macquarie University",
+"qs": "126",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "至少一半要在本校讀，三年制最多抵約一年半",
+"grade": "按大學成績評估",
+"note": "市場營銷與傳媒學士在這所",
+"url": "https://policies.mq.edu.au/document/view.php?id=151"
+},
+{
+"zh": "臥龍崗大學",
+"en": "University of Wollongong",
+"qs": "195",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "按中國院校逐一列出可抵課程；名單外逐案",
+"grade": "名單課程多要均分 60–65%",
+"note": "先查名單有沒有你的學校",
+"url": "https://uow.edu.au/study/credit-for-prior-learning/china/suzhou-centennial-college"
+},
+{
+"zh": "紐卡斯爾大學（澳洲）",
+"en": "University of Newcastle, Australia",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "校外學歷最多抵課程的 50%",
+"grade": "按課程",
+"note": "部分課程另設更低上限",
+"url": "https://policies.newcastle.edu.au/document/view-current.php?id=346"
+},
+{
+"zh": "西悉尼大學",
+"en": "Western Sydney University",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "三年制學士最多約 50%",
+"grade": "按課程",
+"note": "文憑、高級文憑各有固定比例",
+"url": "https://policies.westernsydney.edu.au/document/view.current.php?id=176&version=10"
+},
+{
+"zh": "新英格蘭大學（澳洲）",
+"en": "University of New England, Australia",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "三年制 144 學分最多抵 96",
+"grade": "按課程",
+"note": "要自己做課程對照表",
+"url": "https://policies.une.edu.au/document/view-current.php?id=211&version=2"
+},
+{
+"zh": "查爾斯特大學",
+"en": "Charles Sturt University",
+"qs": "",
+"st": "y",
+"entry": "多可入二年級",
+"credit": "按國家列學分安排；香港院校畢業生可得 8 門課",
+"grade": "按課程",
+"note": "建議開學前六個月申請",
+"url": "https://study.csu.edu.au/international/apply/advanced-standing-and-credit"
+},
+{
+"zh": "南十字星大學",
+"en": "Southern Cross University",
+"qs": "",
+"st": "y",
+"entry": "減一年或一年半",
+"credit": "有中國學歷對照表：8 門或 12 門課",
+"grade": "按院校類別",
+"note": "大專看頒發院校類別",
+"url": "https://www.scu.edu.au/media/scu-dep/study/how-to-apply/documents/Comparable-prior-learning---China.pdf"
+},
+{
+"zh": "澳洲天主教大學",
+"en": "Australian Catholic University",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "三年制最多抵三分之二，四年制最多四分之三；十年內",
+"grade": "按課程",
+"note": "各州都有校區",
+"url": "https://www.acu.edu.au/study-at-acu/credit-and-prior-learning/how-to-apply-for-credit-for-prior-learning"
+},
+{
+"zh": "坎培拉大學",
+"en": "University of Canberra",
+"qs": "",
+"st": "p",
+"entry": "按減免學分定年級",
+"credit": "未讀完的學歷也可逐案認；工作經驗類最多 24 學分",
+"grade": "逐案審",
+"note": "正式學歷的上限看課程規則",
+"url": "https://canberra.edu.au/future-students/credit"
+},
+{
+"zh": "艾文代爾大學",
+"en": "Avondale University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.avondale.edu.au/"
+}
+]
+},
+{
+"id": "au-vic",
+"label": "維州塔州",
+"desc": "維多利亞及塔斯曼尼亞",
+"schools": [
+{
+"zh": "墨爾本大學",
+"en": "University of Melbourne",
+"qs": "22",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "校外學分最多佔學位 50%",
+"grade": "按課程",
+"note": "三年制學士共 300 學分，最多抵 150",
+"url": "https://students.unimelb.edu.au/course-admin/global-learning-programs/faculty-rules-and-restrictions"
+},
+{
+"zh": "蒙納士大學",
+"en": "Monash University",
+"qs": "31",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "課程超過 96 學分的，至少 48 學分要在本校讀；教育學院最多抵 60",
+"grade": "按大學成績評估",
+"note": "教育學院不收十年前的課",
+"url": "https://www.monash.edu/admissions/credit"
+},
+{
+"zh": "皇家墨爾本理工大學",
+"en": "RMIT University",
+"qs": "119",
+"st": "y",
+"entry": "減一年或一年半",
+"credit": "文憑一般抵 96 學分，高級文憑或副學士抵 144",
+"grade": "按課程",
+"note": "海外學歷逐案",
+"url": "https://policies.rmit.edu.au/document/view.php?id=37"
+},
+{
+"zh": "迪肯大學",
+"en": "Deakin University",
+"qs": "",
+"st": "y",
+"entry": "最多可減兩年",
+"credit": "三年制 24 學分最多抵 16；至少 8 要在本校讀",
+"grade": "按課程",
+"note": "四年制最多抵 21／32",
+"url": "https://www.deakin.edu.au/courses/recognition-of-prior-learning"
+},
+{
+"zh": "斯威本科技大學",
+"en": "Swinburne University of Technology",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "至少 25% 要在本校讀",
+"grade": "逐案審",
+"note": "附成績單及課程大綱",
+"url": "https://www.swinburne.edu.au/courses/enrolling/credit-for-prior-study-experience"
+},
+{
+"zh": "樂卓博大學",
+"en": "La Trobe University",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "有中國銜接名單；名單外逐案",
+"grade": "按課程",
+"note": "商科、會計、計算機較多",
+"url": "https://latr-dev.matrix.squiz.cloud/international/study/global-partnerships/articulations/china"
+},
+{
+"zh": "維多利亞大學（墨爾本）",
+"en": "Victoria University",
+"qs": "",
+"st": "y",
+"entry": "最多可減兩年",
+"credit": "至少 96 學分（約一年）要在本校讀",
+"grade": "按課程",
+"note": "每門課一般 12 學分",
+"url": "https://www.vu.edu.au/study-at-vu/apply-to-vu/credit-for-skills-past-study/credit-advanced-standing-for-he-courses"
+},
+{
+"zh": "聯邦大學（澳洲）",
+"en": "Federation University Australia",
+"qs": "",
+"st": "p",
+"entry": "按減免學分定年級",
+"credit": "工作經驗類認定最多 60 學分",
+"grade": "按課程",
+"note": "已修大學課程另走學分轉換",
+"url": "https://policy.federation.edu.au/academic_governance/policy/ch02.php"
+},
+{
+"zh": "塔斯曼尼亞大學",
+"en": "University of Tasmania",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "已完成和未完成的學歷分兩張附表定上限",
+"grade": "按課程",
+"note": "看學分程序附表 A、B",
+"url": "https://www.utas.edu.au/__data/assets/pdf_file/0005/1590422/Credit-Procedure.pdf"
+},
+{
+"zh": "神學大學",
+"en": "University of Divinity",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://divinity.edu.au/"
+}
+]
+},
+{
+"id": "au-qld",
+"label": "昆州北領",
+"desc": "昆士蘭及北領地",
+"schools": [
+{
+"zh": "昆士蘭大學",
+"en": "University of Queensland",
+"qs": "40",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "人文社科學院：校外學分最多佔 50%",
+"grade": "按大學成績評估",
+"note": "其他學院上限不同",
+"url": "https://hass.uq.edu.au/student-support/credit-previous-study"
+},
+{
+"zh": "昆士蘭科技大學",
+"en": "Queensland University of Technology",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "相關文憑銜接商學士可抵 96 學分（一年）",
+"grade": "按課程",
+"note": "商學士（市場營銷）頁寫明可申請先修減免",
+"url": "https://www.qut.edu.au/courses/bachelor-of-business-marketing"
+},
+{
+"zh": "格里菲斯大學",
+"en": "Griffith University",
+"qs": "",
+"st": "y",
+"entry": "按先例",
+"credit": "公開學分先例庫，可查同校同專業獲批多少",
+"grade": "按課程",
+"note": "先查先例再申請",
+"url": "https://app.griffith.edu.au/credit-precedent/credit_detail.php?pk1=71319"
+},
+{
+"zh": "詹姆斯庫克大學",
+"en": "James Cook University",
+"qs": "",
+"st": "y",
+"entry": "按課程上限",
+"credit": "每個課程列上限，如運動科學 72 學分最多抵 36；十年內",
+"grade": "按課程",
+"note": "看課程手冊「學分」一欄",
+"url": "https://www.jcu.edu.au/course-and-subject-handbook2/course-and-subject-handbook-2024/courses/undergraduate-courses/bachelor-of-sport-and-exercise-science"
+},
+{
+"zh": "南昆士蘭大學",
+"en": "University of Southern Queensland",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "指定學分只認十年內的學習；勉強合格的課不算",
+"grade": "按課程",
+"note": "上限看程序 4.5 節",
+"url": "https://policy.unisq.edu.au/documents/131190PL"
+},
+{
+"zh": "查爾斯達爾文大學",
+"en": "Charles Darwin University",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "對得上的單元直接抵；其餘可當選修學分",
+"grade": "按課程",
+"note": "未讀完的學歷也可申請",
+"url": "https://www.cdu.edu.au/current-students/student-admin/advanced-standing"
+},
+{
+"zh": "邦德大學",
+"en": "Bond University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://bond.edu.au/"
+},
+{
+"zh": "陽光海岸大學",
+"en": "University of the Sunshine Coast",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.usc.edu.au/"
+},
+{
+"zh": "中央昆士蘭大學",
+"en": "CQUniversity",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.cqu.edu.au/"
+}
+]
+},
+{
+"id": "au-saw",
+"label": "南澳西澳",
+"desc": "南澳及西澳",
+"schools": [
+{
+"zh": "阿德萊德大學",
+"en": "Adelaide University",
+"qs": "79",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "校外學分最多佔學士三分之二",
+"grade": "本科讀滿 6 個月可用大學成績",
+"note": "獎學金要求減免後仍讀滿約一年半",
+"url": "https://ask.adelaideuni.edu.au/app/answers/detail/a_id/4194/~/how-much-credit-can-i-get%3F"
+},
+{
+"zh": "弗林德斯大學",
+"en": "Flinders University",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "內容相近的大學課程最多可抵三分之二",
+"grade": "按課程",
+"note": "文憑或以上學歷一般最多 36 學分",
+"url": "https://students.flinders.edu.au/my-course/apply/credit-transfer"
+},
+{
+"zh": "托倫斯大學",
+"en": "Torrens University Australia",
+"qs": "",
+"st": "p",
+"entry": "按減免學分定年級",
+"credit": "已修科目可抵指定科目或選修；文憑或以上可整塊抵",
+"grade": "按課程",
+"note": "市場營銷、設計、酒店等課程頁有說明",
+"url": "https://www.torrens.edu.au/course/bachelor-of-business-marketing-information-set-2"
+},
+{
+"zh": "西澳大學",
+"en": "University of Western Australia",
+"qs": "77",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "最多抵 50%：24 門課最多抵 12 門",
+"grade": "按大學成績評估",
+"note": "內容和程度要相容",
+"url": "https://ipoint.uwa.edu.au/app/answers/detail/a_id/715/~/credit-for-undergraduate-studies-completed-at-another-institution"
+},
+{
+"zh": "科廷大學",
+"en": "Curtin University",
+"qs": "189",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "至少三分之一或 200 學分要在本校讀",
+"grade": "按大學成績評估",
+"note": "一年級課最多計 250 學分",
+"url": "https://www.curtin.edu.au/study/applying/credit-recognised-learning/"
+},
+{
+"zh": "伊迪斯科文大學",
+"en": "Edith Cowan University",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "有公開先例庫；會計類文憑銜接商學士最多抵 120／360",
+"grade": "按課程",
+"note": "先查先例",
+"url": "https://crpl.ecu.edu.au/crpl/getPrecedent?precedentId=33164"
+},
+{
+"zh": "聖母大學（澳洲）",
+"en": "University of Notre Dame Australia",
+"qs": "",
+"st": "y",
+"entry": "按減免學分定年級",
+"credit": "600 學分以上的學位，至少 200 要在本校讀；十年內",
+"grade": "按課程",
+"note": "部分課程時限更短",
+"url": "https://www.notredame.edu.au/__data/assets/pdf_file/0013/2056/Procedure-Credit.pdf"
+},
+{
+"zh": "莫道克大學",
+"en": "Murdoch University",
+"qs": "",
+"st": "q",
+"entry": "",
+"credit": "",
+"grade": "",
+"note": "",
+"url": "https://www.murdoch.edu.au/"
+}
+]
+}
+]
+}
+]
+}
