@@ -2,9 +2,9 @@
  "slug": "europe-funded-phd",
  "path": "/zh/services/europe-funded-phd/",
  "name": "受薪博士",
- "sub": "歐洲英語授課・全額資助博士集錦",
- "summary": "歐洲 13 個英語授課、發工資或全額資助的博士項目：ISTA、維也納生物中心、EMBL、馬普、荷蘭、挪威、EPFL、ETH、KTH、SISSA、GSSI、尚帕利莫、ELLIS；本科能否直申、薪資、截止一頁看齊。",
- "summaryZh": "歐洲 13 個英語授課、發工資或全額資助的博士項目：ISTA、維也納生物中心、EMBL、馬普、荷蘭、挪威、EPFL、ETH、KTH、SISSA、GSSI、尚帕利莫、ELLIS；本科能否直申、薪資、截止一頁看齊。",
+ "sub": "歐洲英語授課・全額資助・瑪麗居里博士網絡",
+ "summary": "歐洲 13 個發工資或全額資助的英語博士項目，另有歐盟瑪麗居里博士網絡專區：津貼、居住限制、六個正在招的網絡和應聘步驟。",
+ "summaryZh": "歐洲 13 個發工資或全額資助的英語博士項目，另有歐盟瑪麗居里博士網絡專區：津貼、居住限制、六個正在招的網絡和應聘步驟。",
  "audience": "理工、生命科學、電腦與 AI 方向的本科或碩士（含應屆），想到歐洲讀不花錢甚至有工資的博士。",
  "items": [
   [
@@ -29,17 +29,17 @@
  "line": "English-taught · Salaried or fully funded doctorates",
  "related": "/zh/services/austria-ista-phd/",
  "relatedName": "ISTA博士",
- "titleZh": "歐洲受薪博士｜ISTA、EMBL、EPFL、荷蘭、挪威等 13 個全英語受薪博士｜海外督導 OTC",
- "shareImageZh": "/assets/social/europe-funded-phd-share-20261210.png",
- "socialImageVersion": "v=20261210-1",
+ "titleZh": "歐洲受薪博士｜瑪麗居里博士網絡、ISTA、EMBL、EPFL 等全英語受薪博士｜海外督導 OTC",
+ "shareImageZh": "/assets/social/europe-funded-phd-share-20261227.png",
+ "socialImageVersion": "v=20261227",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-10",
+ "updated": "2026-12-27",
  "feeScope": "背景評估免費。申請代辦評估報價，含研究陳述與 CV、網申代填（本人核對確認）、推薦信協調及面試模擬；簽《資料保密承諾》後付款。錄取由各項目決定，OTC 不保證錄取。",
  "thirdPartyCosts": "個別項目收申請費（如 ETH）；簽證、居留、翻譯認證、機票住宿由本人支付。",
  "outcomes": "錄取由各項目及導師決定；資助金額以錄取合約為準。",
- "intro": "歐洲不少研究所和理工大學的博士生是正式員工，簽合約、按月領工資，全英語授課，不要求當地語言。這頁把 13 個這類項目放在一起，寫明本科能否直申、資助金額和最近截止。官方數字附來源，第三方數字另行標明，核對日期 2026-12-10。",
+ "intro": "歐洲不少研究所和理工大學的博士生是正式員工，簽合約、按月領工資，全英語授課，不要求當地語言。這頁分兩部分：一是 13 個院校項目，寫明本科能否直申、資助金額和最近截止；二是歐盟瑪麗居里博士網絡，寫明津貼、居住限制和正在招的崗位。官方數字附來源，第三方數字另行標明。院校項目核對日期 2026-12-10，居里博士 2026-12-27。",
  "cards": [
   [
    "院校項目",
@@ -233,6 +233,233 @@
     },
     "more": "<p>ELLIS 博士項目為跨國聯合指導網絡，本身不提供資助，導師的錄取可能以另行取得經費為條件。2026 年招生（2027 入學）10 月 31 日截止。</p><p><small>來源：ELLIS 招生公告及錄取指引；OTC 中文摘要，核對：2026-12-10。以各校及主辦機構官方最新公佈為準。</small></p>",
     "group": "net"
+   }
+  ],
+  [
+   "居里博士",
+   "生活津貼",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">津貼 <i>Living allowance</i></span><span class=\"ap-v ok\">稅前</span></p><p class=\"ap-en\">EUR 4,250 or 4,010 a month</p><div class=\"ap-tags\"><span>按月發</span><span>歐盟出資</span><span>乘係數</span></div><div class=\"ap-g\"><b>每月金額</b><dl><dt>金額</dt><dd class=ap-fee>新標準 €4,250；舊標準 €4,010</dd><dt>怎麼算</dt><dd>2026、2027 年獲批的網絡用新標準，較早獲批的多用舊標準</dd><dt>注意</dt><dd class=ap-tbd>含僱主社保，合同工資會低一些</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>看崗位公告寫哪個數，再乘當地係數。</p>",
+   {
+    "chips": [],
+    "group": "mpay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ffg.at/sites/default/files/2026-02/MSCA_DN_2026_27_BF_1.pdf"
+    },
+    "more": "<p>2026–2027 年工作計劃的生活津貼為每月 €4,250，乘以國家係數。較早獲批的網絡多為每月 €4,010（第三方整理）。金額是歐盟撥給僱主的單位費用，包括僱主和僱員的社保及稅。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "國家係數",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">津貼 <i>Country coefficient</i></span><span class=\"ap-v tbd\">看國家</span></p><p class=\"ap-en\">Adjusted by country</p><div class=\"ap-tags\"><span>丹麥最高</span><span>德國持平</span><span>南歐略低</span></div><div class=\"ap-g\"><b>每月金額</b><dl><dt>金額</dt><dd class=ap-fee>德國約 €4,314；荷蘭約 €4,752；西班牙約 €4,004</dd><dt>怎麼算</dt><dd>€4,250 乘係數：德國 101.5%、荷蘭 111.8%、西班牙 94.2%</dd><dt>注意</dt><dd class=ap-tbd>丹麥 131.3%、法國 116.6%、瑞典 119.3%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>係數高的國家房租也高，別只看數字。</p>",
+   {
+    "chips": [],
+    "group": "mpay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ffg.at/sites/default/files/2026-02/MSCA_DN_2026_27_BF_1.pdf"
+    },
+    "more": "<p>係數取自 2026–2027 年工作計劃（第三方轉述），金額為 €4,250 乘係數的計算結果，屬稅前、含僱主社保。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "流動家庭",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">津貼 <i>Mobility and family</i></span><span class=\"ap-v ok\">另加</span></p><p class=\"ap-en\">EUR 710 and EUR 660 a month</p><div class=\"ap-tags\"><span>每人都有</span><span>有家庭再加</span><span>不乘係數</span></div><div class=\"ap-g\"><b>每月金額</b><dl><dt>金額</dt><dd class=ap-fee>流動 €710；有家庭再加 €660</dd><dt>怎麼算</dt><dd>配偶、認可伴侶或受撫養子女算家庭</dd><dt>注意</dt><dd class=ap-tbd>各國扣稅和社保方式不同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>真實例子：波蘭一個崗位，連流動津貼稅前約 €2,834／月。</p>",
+   {
+    "chips": [],
+    "group": "mpay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ffg.at/sites/default/files/2026-02/MSCA_DN_2026_27_BF_1.pdf"
+    },
+    "more": "<p>流動津貼每月 €710，家庭津貼每月 €660（符合條件者）。波蘭西里西亞大學 2026 年公告：連生活和流動津貼，稅前約 €2,834／月；家庭津貼稅前約 €507／月。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "學歷國籍",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Eligibility</i></span><span class=\"ap-v ok\">不限國籍</span></p><p class=\"ap-en\">Any nationality, no doctorate yet</p><div class=\"ap-tags\"><span>中國護照</span><span>未有博士</span><span>多要碩士</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>任何國籍；入職時沒有博士學位</dd><dt>怎麼證明</dt><dd>畢業證、成績單；多數崗位要碩士</dd><dt>卡點</dt><dd class=ap-tbd>只有本科的，少數崗位才收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>碩士應屆最合適；本科生先看 ISTA。</p>",
+   {
+    "chips": [],
+    "group": "mcond",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
+    },
+    "more": "<p>官方說明：任何國籍均接受；聘用當日不得已有博士學位；項目期間須註冊博士課程。學歷門檻由各崗位自定，多數要求碩士或同等學歷。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "居住限制",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Mobility rule</i></span><span class=\"ap-v no\">最易卡住</span></p><p class=\"ap-en\">12 months in the last 36</p><div class=\"ap-tags\"><span>看應聘國</span><span>三年內</span><span>不足一年</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>入職前 36 個月內，在應聘國居住、工作或讀書不超過 12 個月</dd><dt>怎麼證明</dt><dd>護照出入境記錄、在讀和在職證明</dd><dt>卡點</dt><dd class=ap-tbd>在德國讀完兩年碩士，就不能應聘德國的崗位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>換個國家應聘就行：在德國讀碩，改投荷蘭、西班牙。</p>",
+   {
+    "chips": [],
+    "group": "mcond",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
+    },
+    "more": "<p>官方流動規則：聘用日前 36 個月內，在聘用機構所在國居住或從事主要活動（工作、讀書等）不得超過 12 個月。服義務兵役和短期旅遊不計入。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "合同學位",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Contract and degree</i></span><span class=\"ap-v ok\">全職受僱</span></p><p class=\"ap-en\">Full-time, 3 to 36 months</p><div class=\"ap-tags\"><span>勞動合同</span><span>有社保</span><span>註冊博士</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>全職聘用 3 至 36 個月；聯合博士最長 48 個月</dd><dt>怎麼證明</dt><dd>聘用合同和大學博士註冊</dd><dt>卡點</dt><dd class=ap-tbd>德國、北歐等地讀博常超過三年，後段經費要先問</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>面試時問清：第四年誰出錢、學費和註冊費誰付。</p>",
+   {
+    "chips": [],
+    "group": "mcond",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
+    },
+    "more": "<p>官方說明：每名博士候選人的資助期為 3 至 36 個月，聯合博士 3 至 48 個月。學費和註冊費由各大學規定，歐盟頁面沒有寫明一律免學費。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "癌症研究",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">安特衛普牽頭 <i>dIscOverNET</i></span><span class=\"ap-v ok\">正在招</span></p><p class=\"ap-en\">14 positions</p><div class=\"ap-tags\"><span>14 個崗位</span><span>最多投三個</span><span>免推薦信</span></div><div class=\"ap-g\"><b>招聘資料</b><dl><dt>截止</dt><dd class=ap-fee>2027 年 1 月 17 日</dd><dt>國家</dt><dd>荷蘭、比利時、法國、英國、意大利、西班牙</dd><dt>學歷</dt><dd class=ap-score>相關碩士；英文良好</dd><dt>入職</dt><dd>2027 年 9 至 10 月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>初輪不用推薦信，截止最近，先投這個。</p>",
+   {
+    "chips": [],
+    "group": "mopen",
+    "primary": {
+     "label": "招聘公告",
+     "href": "https://euraxess.ec.europa.eu/worldwide/india/news/europe-14-fully-funded-phd-positions-cancer-research-under-discovernet-msca"
+    },
+    "more": "<p>每個項目分開網申，最多三個，按志願排序；每個寫 150 至 200 字動機說明，附履歷、成績單、最高學位證書、身份證明及流動規則證明。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "宗教法律",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">隆德大學牽頭 <i>MINARET</i></span><span class=\"ap-v ok\">正在招</span></p><p class=\"ap-en\">15 positions, social science</p><div class=\"ap-tags\"><span>文科社科</span><span>15 個崗位</span><span>要寫作樣本</span></div><div class=\"ap-g\"><b>招聘資料</b><dl><dt>截止</dt><dd class=ap-fee>2027 年 1 月 31 日</dd><dt>國家</dt><dd>瑞典、德國、荷蘭、西班牙、法國、丹麥等</dd><dt>學歷</dt><dd class=ap-score>法律、政治、社會學、人類學等碩士</dd><dt>入職</dt><dd>2027 年 9 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文科生少有的機會，研究伊斯蘭法律文化。</p>",
+   {
+    "chips": [],
+    "group": "mopen",
+    "primary": {
+     "label": "招聘公告",
+     "href": "https://euraxess.ec.europa.eu/jobs/477077"
+    },
+    "more": "<p>須交一份 PDF：求職信、2 至 3 頁研究計劃、履歷、學位和成績證明、兩位推薦人及寫作樣本。每個崗位向所屬大學分別申請。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "玻璃修復",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">文物科技網絡 <i>GLASS-CARE</i></span><span class=\"ap-v ok\">正在招</span></p><p class=\"ap-en\">15 positions</p><div class=\"ap-tags\"><span>文物保護</span><span>化學材料</span><span>計算機</span></div><div class=\"ap-g\"><b>招聘資料</b><dl><dt>截止</dt><dd class=ap-fee>2027 年 1 月 31 日</dd><dt>國家</dt><dd>比利時、瑞士、西班牙、法國、波蘭、葡萄牙、挪威等</dd><dt>學歷</dt><dd class=ap-score>相關碩士；英文優秀</dd><dt>入職</dt><dd>約 2027 年 7 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學化學、材料、光學、文保的都對口。</p>",
+   {
+    "chips": [],
+    "group": "mopen",
+    "primary": {
+     "label": "招聘公告",
+     "href": "https://euraxess.ec.europa.eu/worldwide/india/news/europe-15-fully-funded-phd-positions-under-msca-glass-care-doctoral-network"
+    },
+    "more": "<p>材料：履歷、學位證書和成績單、申請問卷、所選項目的研究計劃、動機信、兩位推薦人聯絡方式。各校要求不同，以崗位公告為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "藥物材料",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">里爾大學牽頭 <i>IDEAS</i></span><span class=\"ap-v ok\">正在招</span></p><p class=\"ap-en\">Remaining positions</p><div class=\"ap-tags\"><span>藥學化學</span><span>材料</span><span>英文 B2</span></div><div class=\"ap-g\"><b>招聘資料</b><dl><dt>截止</dt><dd class=ap-fee>2027 年 1 月 30 日至 5 月 31 日，按崗位</dd><dt>國家</dt><dd>西班牙、波蘭、捷克、比利時、法國</dd><dt>學歷</dt><dd class=ap-score>相關碩士；捷克崗位收本科</dd><dt>入職</dt><dd>按崗位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>春季還有名額，準備慢的先看這個。</p>",
+   {
+    "chips": [],
+    "group": "mopen",
+    "primary": {
+     "label": "招聘公告",
+     "href": "https://euraxess.ec.europa.eu/worldwide/india/news/europe-15-fully-funded-phd-positions-available-under-msca-ideas-doctoral"
+    },
+    "more": "<p>餘下崗位截止日：西班牙 1 月 30 日；波蘭 1 月 31 日；捷克 5 月 1 日；比利時兩個、法國一個 5 月 31 日。生活津貼按 €4,010 乘國家係數。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "算力能源",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">丹麥科技大學牽頭 <i>AEGIS</i></span><span class=\"ap-v ok\">正在招</span></p><p class=\"ap-en\">15 projects</p><div class=\"ap-tags\"><span>數據中心</span><span>電力電子</span><span>AI 硬件</span></div><div class=\"ap-g\"><b>招聘資料</b><dl><dt>截止</dt><dd class=ap-fee>最遲 2027 年 3 月 31 日，部分崗位已滿</dd><dt>國家</dt><dd>丹麥、瑞士、奧地利、英國、德國、瑞典、芬蘭</dd><dt>學歷</dt><dd class=ap-score>相關碩士；能用英文工作</dd><dt>入職</dt><dd>按崗位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>部分崗位已招滿，先核對每個崗位的公告。</p>",
+   {
+    "chips": [],
+    "group": "mopen",
+    "primary": {
+     "label": "招聘公告",
+     "href": "https://euraxess.ec.europa.eu/worldwide/india/news/denmark-15-funded-phd-positions-available-sustainable-computing-and-energy"
+    },
+    "more": "<p>36 個月全職合同。各崗位截止日不同，公告列出的 2027 年 3 月 31 日未必適用於每個項目。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "激光製造",
+   "歐洲",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">聖地亞哥大學 <i>INTELLASE</i></span><span class=\"ap-v ok\">正在招</span></p><p class=\"ap-en\">Universidade de Santiago de Compostela</p><div class=\"ap-tags\"><span>物理</span><span>光子學</span><span>1 個崗位</span></div><div class=\"ap-g\"><b>招聘資料</b><dl><dt>截止</dt><dd class=ap-fee>2027 年 1 月 30 日前遞交</dd><dt>國家</dt><dd>西班牙</dd><dt>學歷</dt><dd class=ap-score>物理等相關碩士；要英文證明</dd><dt>入職</dt><dd>2027 年 3 月 1 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>稅前 €3,834／月，另加流動津貼 €710。</p>",
+   {
+    "chips": [],
+    "group": "mopen",
+    "primary": {
+     "label": "招聘公告",
+     "href": "https://euraxess.ec.europa.eu/jobs/487280"
+    },
+    "more": "<p>公告列明生活津貼每月 €3,833.56，流動津貼 €710，符合條件者家庭津貼 €660。截止時間為 1 月 31 日零時（馬德里時間）。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "居里博士",
+   "應聘步驟",
+   "歐洲",
+   "<p class=\"ap-hl\"><b>重點：</b>個人不向歐盟申請，是向已獲資助的網絡應聘崗位；新標準的崗位約 2027 年 8 月起陸續出現。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "group": "mhow",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://marie-sklodowska-curie-actions.ec.europa.eu/jobs"
+    },
+    "steps": [
+     {
+      "label": "查流動",
+      "key": "先排除<em>不能投的國家</em>",
+      "text": "三年內在某國住滿一年的，不投該國。",
+      "tag": "護照記錄"
+     },
+     {
+      "label": "搜崗位",
+      "key": "EURAXESS<em>每週搜</em>",
+      "text": "關鍵詞用 MSCA Doctoral Network 加專業名。",
+      "tag": "天天更新"
+     },
+     {
+      "label": "備材料",
+      "key": "一個崗位<em>一封信</em>",
+      "text": "英文履歷、動機信、成績單、兩位推薦人。",
+      "tag": "按崗位改"
+     },
+     {
+      "label": "面試",
+      "key": "多為<em>網上面試</em>",
+      "text": "講清研究經歷，問清合同工資和第四年經費。",
+      "tag": "導師組"
+     },
+     {
+      "label": "入職",
+      "key": "簽合同<em>辦居留</em>",
+      "text": "拿聘用合同辦簽證，同時註冊博士。",
+      "tag": "預留時間"
+     }
+    ]
    }
   ],
   [

@@ -8,11 +8,11 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/">留學申請</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/study/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['院校項目', '申請要點', '服務內容'].map(t => ({ id: t, label: t }));
+  const tabs = ['院校項目', '居里博士', '申請要點', '服務內容'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], Object.assign({group: (c[4]||{}).group || 'g-' + c[0]}, c[4] || {})));
   const dir = renderCardDirectory({
-    title: '受薪博士', subtitle: '13 個歐洲英語授課博士項目：學歷、資助、截止；按地區分組，或搜尋關鍵詞。', groups: [{id:'at',label:'奧地利',desc:'ISTA 與維也納生物中心，同城兩家',anchor:'sec-at'},{id:'de',label:'德國',desc:'EMBL、馬普研究院',anchor:'sec-de'},{id:'nl',label:'荷蘭',desc:'大學博士都是員工',anchor:'sec-nl'},{id:'no',label:'挪威',desc:'國家僱員，福利好',anchor:'sec-no'},{id:'ch',label:'瑞士',desc:'薪資最高',anchor:'sec-ch'},{id:'se',label:'瑞典',desc:'受僱博士，按職位招',anchor:'sec-se'},{id:'it',label:'意大利',desc:'研究院獎學金，含住宿或補助',anchor:'sec-it'},{id:'pt',label:'葡萄牙',desc:'神經科學輪轉制',anchor:'sec-pt'},{id:'net',label:'跨國網絡',desc:'歐洲 AI 導師聯招',anchor:'sec-net'},{id:'g-申請要點',label:'申請要點',desc:'',anchor:'sec-tips'},{id:'g-服務內容',label:'服務內容',desc:'',anchor:'sec-svc'}],
+    title: '受薪博士', subtitle: '13 個院校項目按地區分組，另有瑪麗居里博士網絡的津貼、條件和在招崗位。', groups: [{id:'at',label:'奧地利',desc:'ISTA 與維也納生物中心，同城兩家',anchor:'sec-at'},{id:'de',label:'德國',desc:'EMBL、馬普研究院',anchor:'sec-de'},{id:'nl',label:'荷蘭',desc:'大學博士都是員工',anchor:'sec-nl'},{id:'no',label:'挪威',desc:'國家僱員，福利好',anchor:'sec-no'},{id:'ch',label:'瑞士',desc:'薪資最高',anchor:'sec-ch'},{id:'se',label:'瑞典',desc:'受僱博士，按職位招',anchor:'sec-se'},{id:'it',label:'意大利',desc:'研究院獎學金，含住宿或補助',anchor:'sec-it'},{id:'pt',label:'葡萄牙',desc:'神經科學輪轉制',anchor:'sec-pt'},{id:'net',label:'跨國網絡',desc:'歐洲 AI 導師聯招',anchor:'sec-net'},{id:'mpay',label:'居里津貼',desc:'每月多少，怎麼算',anchor:'sec-msca'},{id:'mcond',label:'居里條件',desc:'國籍、居住限制、合同',anchor:'sec-msca-rule'},{id:'mopen',label:'正在招聘',desc:'六個網絡，2027 年截止',anchor:'sec-msca-open'},{id:'mhow',label:'應聘步驟',desc:'五步走完',anchor:'sec-msca-how'},{id:'g-申請要點',label:'申請要點',desc:'',anchor:'sec-tips'},{id:'g-服務內容',label:'服務內容',desc:'',anchor:'sec-svc'}],
     searchPlaceholder: '搜尋 神經、AI、截止', groupTitle: '受薪博士',
     tabs, tipLabel: '先說清楚', tip: '12 月到 1 月是截止高峰；多數項目要碩士，本科生先看 ISTA。錄取由各項目決定，說包錄取的別信。',
     cards
