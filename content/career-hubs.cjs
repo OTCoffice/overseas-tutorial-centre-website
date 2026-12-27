@@ -2,6 +2,7 @@ const {pageShell}=require('../site');
 const {learning,careers,jobs,careerRows,learningRows,regions,countries,parents}=require('./career-navigation.cjs');
 const {renderCardDirectory}=require('./card-directory.cjs');
 const {heroFacts}=require('./hero-facts.cjs');
+const { renderTopicNote, style: topicNoteStyle }=require('./otc-topic-notes.cjs');
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
 const links=items=>'<div class="destination-links">'+items.map(([title,url])=>`<a href="${esc(url)}">${esc(title)}</a>`).join('')+'</div>';
 const options={
@@ -92,7 +93,8 @@ module.exports=category=>{
   footer:route===jobs?'實習案例列出過往查閱的職缺。最新空缺及截止日期請查閱僱主的招聘頁。':''},
   {script:'',render:c=>renderCard(c).replace('<article ',`<article data-keywords="${esc(c.keywords||'')}" `)})
   .replace('<main class="cd"','<section class="cd"').replace('</main>','</section>');
- const body=hero+'<main class="band desk-index">'+grid+'</main>'+(route===learning?legacy:'')+interactions;
+ const topicNote=route===jobs ? topicNoteStyle+renderTopicNote('taiwan') : '';
+ const body=hero+'<main class="band desk-index">'+topicNote+grid+'</main>'+(route===learning?legacy:'')+interactions;
  const html=pageShell({title:title+'｜'+subtitle+'｜海外督導 OTC',path:route,body,lang:'zh-Hant',locale:'zh',current:'services',
    bodyClass:'service-desk-page career-hub',description,image:cover.image+'?'+cover.version,imageWidth:1200,imageHeight:600,imageAlt:title});
  return heroFacts(html,facts)

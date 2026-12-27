@@ -3,6 +3,7 @@ const fs = require('fs'), path = require('path');
 const { pageShell } = require('../site');
 const { renderCardDirectory } = require('../content/card-directory.cjs');
 const { heroFacts } = require('../content/hero-facts.cjs');
+const { renderTopicNote, style: topicNoteStyle } = require('../content/otc-topic-notes.cjs');
 const a = JSON.parse(fs.readFileSync(path.join(__dirname, '../content/architecture.json'), 'utf8'));
 const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent('你好，我是建築學背景，想諮詢留學申請。\n本科專業：\nGPA（滿分制）：\n雅思／托福：\n想去的國家：');
 const { renderCard } = require('../content/card-directory.cjs');
@@ -30,7 +31,8 @@ const AREA = [['as', '亞洲中東', '日本、印度、馬來西亞、港台等
 const written = [];
 function write(p) {
   const hero = `<section class="page-hero services-hero" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="1200" data-share-height="600" aria-label="${p.h1}"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 建築留學</div><h1>${p.h1}</h1><h2>${p.sub}</h2><p class="hero-sub">${p.intro}</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"></aside></div></div></section>`;
-  const body = hero + `<main id="directory"><nav class="mm-crumb" aria-label="麵包屑">${p.crumb}</nav>${st.apHead(renderCardDirectory(p.dir, { render: p.render || render }))}${p.after || ''}</main>`;
+  const topicNote = p.path === '/zh/subject-planning/architecture/mainland-china/' ? topicNoteStyle + renderTopicNote('architecture') : '';
+  const body = hero + `<main id="directory"><nav class="mm-crumb" aria-label="麵包屑">${p.crumb}</nav>${topicNote}${st.apHead(renderCardDirectory(p.dir, { render: p.render || render }))}${p.after || ''}</main>`;
   let html = pageShell({ title: p.title, current: 'services', bodyClass: 'architecture-page', lang: 'zh-Hant', locale: 'zh', path: p.path, description: p.desc, image: a.shareImageZh + '?' + a.socialImageVersion, imageWidth: 1200, imageHeight: 600, imageAlt: '建築留學', body });
   if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', () => GRAY + '</head>');
   html = html.replace('</head>', () => st.apcss + st.rulecss + pbcss + '<style>.mm-crumb{max-width:1180px;margin:14px auto 0;padding:0 20px;font-size:12px;color:#5b6675}.mm-crumb a{color:#174f68}</style></head>').replace(/<a class="page-parent-link" href="[^"]*">/, `<a class="page-parent-link" href="${p.parent}">`);

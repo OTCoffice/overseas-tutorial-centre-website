@@ -3,6 +3,7 @@ const fs = require('fs'), path = require('path');
 const { pageShell } = require('../site');
 const { renderCardDirectory } = require('../content/card-directory.cjs');
 const { heroFacts } = require('../content/hero-facts.cjs');
+const { renderTopicNote, style: topicNoteStyle } = require('../content/otc-topic-notes.cjs');
 function run(slug) {
 const a = JSON.parse(fs.readFileSync(path.join(__dirname, '../content/' + slug + '.json'), 'utf8'));
 const wa = 'https://wa.me/447947991572?text=' + encodeURIComponent(a.ask);
@@ -25,7 +26,8 @@ ${['fee:#b5272d:#74333a','free:#2f6b4f:#24533d','ask:#8a6d1f:#6d5618'].map(x => 
 const hero = `<section class="page-hero services-hero" data-share-image="${a.shareImageZh}?${a.socialImageVersion}" data-share-width="1200" data-share-height="600" aria-label="${a.name}"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">${a.eyebrow}</div><h1>${a.name}</h1><h2>${a.sub}</h2><p class="hero-sub">${a.intro}</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"></aside></div></div></section>`;
 const st = require('../content/card-page-styles.cjs');
 const crumb = `<nav class="mm-crumb" aria-label="麵包屑"><a href="${a.parent}" class="page-parent-link">${a.parentName}</a> / ${a.name}</nav>`;
-const body = hero + `<main id="directory">${crumb}${st.apHead(renderCardDirectory(a.directory, { render }))}</main>`;
+const topicNote = a.slug === 'hong-kong-design-jobs' ? topicNoteStyle + renderTopicNote('ual') : '';
+const body = hero + `<main id="directory">${crumb}${topicNote}${st.apHead(renderCardDirectory(a.directory, { render }))}</main>`;
 let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: a.slug + '-page', lang: 'zh-Hant', locale: 'zh', path: a.route, description: a.summaryZh, image: a.shareImageZh + '?' + a.socialImageVersion, imageWidth: a.socialImageWidth, imageHeight: a.socialImageHeight, imageAlt: a.name, body });
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
