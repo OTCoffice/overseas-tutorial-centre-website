@@ -32,6 +32,11 @@
     "note": "一二月、全年招"
    },
    {
+    "id": "uk",
+    "label": "英國項目",
+    "note": "劍橋、倫敦、利茲"
+   },
+   {
     "id": "us",
     "label": "北美項目",
     "note": "美國、加拿大"
@@ -39,7 +44,7 @@
    {
     "id": "eu",
     "label": "歐洲項目",
-    "note": "英、德、瑞、北歐"
+    "note": "德、瑞、奧、北歐"
    },
    {
     "id": "asia",
@@ -102,6 +107,13 @@
     "desc": "時間與課題組商定，寒假也適用",
     "heroNote": "",
     "anchor": "sec-wyr"
+   },
+   {
+    "id": "uk",
+    "label": "英國院校",
+    "desc": "先看對象：部分只收英國或歐洲在讀生",
+    "heroNote": "",
+    "anchor": "sec-uk"
    },
    {
     "id": "usw",
@@ -4613,8 +4625,8 @@
    },
    {
     "small": true,
-    "group": "euw",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "sr-leeds",
     "region": "",
     "title": "利茲大學",
@@ -4650,8 +4662,8 @@
    },
    {
     "small": true,
-    "group": "euw",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "sr-lawai-uk",
     "region": "",
     "title": "法律與智能所",
@@ -4761,8 +4773,8 @@
    },
    {
     "small": true,
-    "group": "euw",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "sr-jic",
     "region": "",
     "title": "約翰英納斯中心",
@@ -5080,8 +5092,8 @@
    {
     "gen": 2,
     "small": true,
-    "group": "euw",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "w2-5",
     "region": "",
     "title": "桑格研究所",
@@ -5113,8 +5125,8 @@
    },
    {
     "small": true,
-    "group": "eua",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "sr-amgen-cam",
     "region": "",
     "title": "劍橋大學",
@@ -5469,8 +5481,8 @@
    {
     "gen": 2,
     "small": true,
-    "group": "eup",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "w2-11",
     "region": "",
     "title": "克里克研究所",
@@ -5503,8 +5515,8 @@
    {
     "gen": 2,
     "small": true,
-    "group": "eup",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "w2-12",
     "region": "",
     "title": "倫敦大學學院",
@@ -5537,8 +5549,8 @@
    {
     "gen": 2,
     "small": true,
-    "group": "eup",
-    "tab": "eu",
+    "group": "uk",
+    "tab": "uk",
     "id": "w2-13",
     "region": "",
     "title": "劍橋癌症研究所",
