@@ -192,6 +192,7 @@ const groups=[
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
       ["英國陪讀","/zh/immigration-alliance/uk/#parent-of-child-student","查家長陪讀簽證的申請條件，對照孩子的年齡和兒童學生簽證。"],
+      ["美國E2","/zh/services/us-e2-investor/","台灣等條約國護照投資美國餐廳可不可行？對照北加新店、南加現店兩個項目和子女入學。"],
       ["美國陪讀","/zh/services/us-k12-accompany/","家長赴美讀書或工作，孩子怎麼入學？比較家長與孩子的簽證身分和公私校選擇。"],
       ["澳洲陪讀","/zh/services/australia-family-study/","了解學生監護人簽證（590）、孩子入學和家長在澳洲的安排。"],
       ["英國申根","/zh/services/uk-schengen-visa/","在英國辦法國等申根簽證：材料清單、機票訂位、€90 簽證費。"],

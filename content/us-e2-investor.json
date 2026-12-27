@@ -1,0 +1,618 @@
+{
+ "route": "/zh/services/us-e2-investor/",
+ "path": "/zh/services/us-e2-investor/",
+ "file": "zh/services/us-e2-investor/index.html",
+ "slug": "us-e2-investor",
+ "name": "美國E2",
+ "parent": "/zh/services/categories/visa/",
+ "parentName": "簽證交流",
+ "eyebrow": "簽證 · 美國投資",
+ "h2": "帶孩子去美國讀公立學校：E2 餐廳投資可不可行",
+ "heroSub": "台灣等條約國護照可以考慮；大陸、香港護照不能直接辦。這頁對照北加州新店和南加州炸雞店兩個項目，逐項說明能不能過、錢怎麼保護。",
+ "waText": "你好，想了解美國 E2 投資。\n護照國籍：\n可動用資金（美元）：\n資金來源：\n孩子年齡：\n想什麼時候去：\n有沒有餐飲或管理經驗：",
+ "titleZh": "美國 E2 簽證可行性分析｜北加州新餐廳 12 萬美元、南加州炸雞店 25 萬美元、子女讀公立中小學｜海外督導 OTC",
+ "summaryZh": "美國 E2 條約投資簽證可行性：北加州新開餐廳約 12 萬美元、南加州現有炸雞店 25 萬美元，對照國籍、投資比例、資金投入、經營規模等審查條件，附買店查核清單、流程、子女入學和身份限制。",
+ "shareImageZh": "/assets/social/us-e2-investor-share-20261227.png",
+ "socialImageVersion": "v=20261227-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "美國E2",
+ "checked": "2026-12-27",
+ "directory": {
+  "title": "可行分析",
+  "subtitle": "項目金額和時間由渠道提供，尚未核實。",
+  "searchPlaceholder": "炸雞店、租約、公立學校",
+  "tipLabel": "先說結論",
+  "tip": "南加現店較可行，查帳過關再談；北加新店要先看完整預算，籌備期間拿不到簽證。沒有人能保證簽證獲批。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "proj",
+    "label": "投資項目"
+   },
+   {
+    "id": "test",
+    "label": "審查條件"
+   },
+   {
+    "id": "mode",
+    "label": "投資方式"
+   },
+   {
+    "id": "due",
+    "label": "買店查核"
+   },
+   {
+    "id": "step",
+    "label": "辦理流程"
+   },
+   {
+    "id": "fam",
+    "label": "家庭子女"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務"
+   }
+  ],
+  "groups": [
+   {
+    "id": "proj",
+    "label": "投資項目",
+    "desc": "兩個渠道項目的初步判斷",
+    "heroNote": "北加新店、南加現店",
+    "anchor": "sec-proj"
+   },
+   {
+    "id": "test",
+    "label": "審查條件",
+    "desc": "官方標準逐項對照兩個項目",
+    "heroNote": "國籍、比例、投入",
+    "anchor": "sec-test"
+   },
+   {
+    "id": "mode",
+    "label": "投資方式",
+    "desc": "新開、頂讓、加盟、檔口",
+    "heroNote": "四種做法對比",
+    "anchor": "sec-mode"
+   },
+   {
+    "id": "due",
+    "label": "買店查核",
+    "desc": "付錢前要看的八樣東西",
+    "heroNote": "帳目、欠稅、租約",
+    "anchor": "sec-due"
+   },
+   {
+    "id": "step",
+    "label": "辦理流程",
+    "desc": "由評估到續簽",
+    "heroNote": "六步",
+    "anchor": "sec-step"
+   },
+   {
+    "id": "fam",
+    "label": "家庭子女",
+    "desc": "入學、工作、年齡、綠卡",
+    "heroNote": "可讀公立學校",
+    "anchor": "sec-fam"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務",
+    "desc": "評估、核對、材料、入學",
+    "heroNote": "初評免費",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "proj",
+    "tab": "proj",
+    "id": "m-proj1",
+    "region": "投資項目",
+    "title": "北加新店",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">北加州新開餐廳 <i>Northern California</i></span><span class=\"ap-v tbd\">有條件可行</span></p><p class=\"ap-en\">New restaurant, about US$120,000</p><div class=\"ap-tags\"><span>從零籌備</span><span>約兩年</span><span>金額較低</span></div><div class=\"ap-g\"><b>項目資料</b><dl><dt>費用</dt><dd class=\"ap-fee\">約 12 萬美元（渠道提供）</dd><dt>時間</dt><dd>籌備約兩年，接近開業才適合遞簽證</dd><dt>適合</dt><dd>不趕時間、想親自開店</dd><dt>最大疑問</dt><dd>12 萬能不能把整間店開起來</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要先看到完整開辦預算；總成本遠高於 12 萬的，簽證很難過。</p>",
+    "more": "<p>項目資料由渠道提供，財務、租約、執照和持股安排尚未核實，不構成投資邀約。金額、時間以書面文件為準，簽證由美國領事官決定，無法保證。業界整理的灣區快餐裝修成本為每平方呎 250–400 美元，接手有現成廚房的舊餐廳可以省不少。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.cloudkitchens.com/blog/how-much-does-it-cost-to-start-restaurant-business\" target=\"_blank\" rel=\"noopener\">2026 年餐廳開辦成本整理（英文，業界）</a></li></ul>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E7%BE%8E%E5%9C%8B%20E2%20%E6%8A%95%E8%B3%87%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%EF%BC%9A%0A%E5%8F%AF%E5%8B%95%E7%94%A8%E8%B3%87%E9%87%91%EF%BC%88%E7%BE%8E%E5%85%83%EF%BC%89%EF%BC%9A%0A%E8%B3%87%E9%87%91%E4%BE%86%E6%BA%90%EF%BC%9A%0A%E5%AD%A9%E5%AD%90%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%83%B3%E4%BB%80%E9%BA%BC%E6%99%82%E5%80%99%E5%8E%BB%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E9%A4%90%E9%A3%B2%E6%88%96%E7%AE%A1%E7%90%86%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "proj",
+    "tab": "proj",
+    "id": "m-proj2",
+    "region": "投資項目",
+    "title": "南加炸雞",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南加州現有炸雞店 <i>Southern California</i></span><span class=\"ap-v ok\">較可行</span></p><p class=\"ap-en\">Existing chicken shop, US$250,000</p><div class=\"ap-tags\"><span>現成店面</span><span>可即辦</span><span>帳目待查</span></div><div class=\"ap-g\"><b>項目資料</b><dl><dt>費用</dt><dd class=\"ap-fee\">25 萬美元（渠道提供）</dd><dt>時間</dt><dd>渠道估計 6–10 個月拿到簽證</dd><dt>適合</dt><dd>想早點赴美、孩子年紀已大</dd><dt>最大疑問</dt><dd>真實盈利、欠稅、租約還剩幾年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩個裡面先看這個，但要先查帳再付錢。</p>",
+    "more": "<p>項目資料由渠道提供，財務、租約、執照和持股安排尚未核實，不構成投資邀約。金額、時間以書面文件為準，簽證由美國領事官決定，無法保證。6–10 個月是渠道估計，實際要看查帳、過戶、備件和面談排期。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://business.lacity.gov/plan-business/buy-existing-business\" target=\"_blank\" rel=\"noopener\">洛杉磯市：買下現有生意（英文）</a></li></ul>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E7%BE%8E%E5%9C%8B%20E2%20%E6%8A%95%E8%B3%87%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%EF%BC%9A%0A%E5%8F%AF%E5%8B%95%E7%94%A8%E8%B3%87%E9%87%91%EF%BC%88%E7%BE%8E%E5%85%83%EF%BC%89%EF%BC%9A%0A%E8%B3%87%E9%87%91%E4%BE%86%E6%BA%90%EF%BC%9A%0A%E5%AD%A9%E5%AD%90%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%83%B3%E4%BB%80%E9%BA%BC%E6%99%82%E5%80%99%E5%8E%BB%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E9%A4%90%E9%A3%B2%E6%88%96%E7%AE%A1%E7%90%86%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "mode",
+    "tab": "mode",
+    "id": "m-mode1",
+    "region": "投資方式",
+    "title": "新開餐廳",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新開餐廳 <i>New build</i></span><span class=\"ap-v tbd\">慢</span></p><p class=\"ap-en\">Start from an empty unit</p><div class=\"ap-tags\"><span>自由度高</span><span>超支常見</span><span>要等許可</span></div><div class=\"ap-g\"><b>方式對比</b><dl><dt>費用</dt><dd class=\"ap-fee\">加州從約十幾萬到上百萬美元不等</dd><dt>時間</dt><dd>一年以上常見</dd><dt>簽證看點</dt><dd>要有租約、合約、已付款項</dd><dt>主要風險</dt><dd>許可拖延、裝修超支</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錢要花到接近開業，簽證才站得住。</p>",
+    "more": "<p>費用為業界整理的參考範圍，按城市、面積和店面狀況差別很大。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://pos.toasttab.com/blog/on-the-line/how-to-open-a-restaurant-in-california\" target=\"_blank\" rel=\"noopener\">加州開餐廳費用整理（英文，業界）</a></li><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://pos.toasttab.com/blog/on-the-line/how-to-open-a-restaurant-in-california"
+    }
+   },
+   {
+    "group": "mode",
+    "tab": "mode",
+    "id": "m-mode2",
+    "region": "投資方式",
+    "title": "頂讓現店",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">頂讓現店 <i>Buy an existing shop</i></span><span class=\"ap-v ok\">較快</span></p><p class=\"ap-en\">Take over a running business</p><div class=\"ap-tags\"><span>有營業紀錄</span><span>員工現成</span><span>要查舊帳</span></div><div class=\"ap-g\"><b>方式對比</b><dl><dt>費用</dt><dd class=\"ap-fee\">按盈利和設備議價</dd><dt>時間</dt><dd>查帳過戶約一至三個月</dd><dt>簽證看點</dt><dd>有報稅表和工資單，好證明</dd><dt>主要風險</dt><dd>接到前任欠稅、租約到期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有帳可查，是這條路最大的好處。</p>",
+    "more": "<p>費用為業界整理的參考範圍，按城市、面積和店面狀況差別很大。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://business.lacity.gov/plan-business/buy-existing-business\" target=\"_blank\" rel=\"noopener\">洛杉磯市：買下現有生意（英文）</a></li><li><a href=\"https://cdtfa.ca.gov/lawguides/vol1/sutr/1702.html\" target=\"_blank\" rel=\"noopener\">加州稅務局：接手生意的欠稅責任（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://business.lacity.gov/plan-business/buy-existing-business"
+    }
+   },
+   {
+    "group": "mode",
+    "tab": "mode",
+    "id": "m-mode3",
+    "region": "投資方式",
+    "title": "加盟開店",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">加盟開店 <i>Franchise</i></span><span class=\"ap-v tbd\">看品牌</span></p><p class=\"ap-en\">Open under a brand</p><div class=\"ap-tags\"><span>有體系</span><span>加盟費</span><span>限制多</span></div><div class=\"ap-g\"><b>方式對比</b><dl><dt>費用</dt><dd class=\"ap-fee\">加盟費加裝修加設備</dd><dt>時間</dt><dd>半年至一年多</dd><dt>簽證看點</dt><dd>加盟費不可退的部分可算投入</dd><dt>主要風險</dt><dd>抽成高、不能自己改</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看品牌的公開說明書，再談簽約。</p>",
+    "more": "<p>費用為業界整理的參考範圍，按城市、面積和店面狀況差別很大。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "mode",
+    "tab": "mode",
+    "id": "m-mode4",
+    "region": "投資方式",
+    "title": "小型檔口",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">小型檔口 <i>Small unit</i></span><span class=\"ap-v tbd\">金額較低</span></p><p class=\"ap-en\">Kiosk or second-hand kitchen</p><div class=\"ap-tags\"><span>面積小</span><span>設備現成</span><span>人手少</span></div><div class=\"ap-g\"><b>方式對比</b><dl><dt>費用</dt><dd class=\"ap-fee\">十幾萬美元有機會做到</dd><dt>時間</dt><dd>數月</dd><dt>簽證看點</dt><dd>投入比例高，但要證明請得起人</dd><dt>主要風險</dt><dd>賺得太少，被認定只夠餬口</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有 12 萬預算的，這種比大餐廳合理。</p>",
+    "more": "<p>費用為業界整理的參考範圍，按城市、面積和店面狀況差別很大。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.cloudkitchens.com/blog/how-much-does-it-cost-to-start-restaurant-business\" target=\"_blank\" rel=\"noopener\">2026 年餐廳開辦成本整理（英文，業界）</a></li><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cloudkitchens.com/blog/how-much-does-it-cost-to-start-restaurant-business"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test1",
+    "region": "審查條件",
+    "title": "國籍資格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">國籍資格 <i>Nationality</i></span><span class=\"ap-v no\">第一關</span></p><p class=\"ap-en\">Treaty country passport</p><div class=\"ap-tags\"><span>台灣可以</span><span>大陸不可以</span><span>香港不可以</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>要有條約國國籍</dd><dt>北加新店</dt><dd>相同</dd><dt>南加現店</dt><dd>相同</dd><dt>怎麼補</dt><dd>台灣、日本、韓國、新加坡、加拿大可以；大陸、香港、澳門、馬來西亞不在名單</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>護照不對，錢再多也辦不了，先看這一條。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/treaty.html\" target=\"_blank\" rel=\"noopener\">美國國務院：條約國名單（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/treaty.html"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test2",
+    "region": "審查條件",
+    "title": "投資比例",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">投資比例 <i>Substantial</i></span><span class=\"ap-v tbd\">最關鍵</span></p><p class=\"ap-en\">No fixed minimum amount</p><div class=\"ap-tags\"><span>沒有最低額</span><span>看比例</span><span>越便宜比例越高</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>沒有固定金額；生意越便宜，自己出的比例要越高</dd><dt>北加新店</dt><dd>總成本若 30 萬，12 萬只占四成，偏弱</dd><dt>南加現店</dt><dd>25 萬全額買下，比例沒問題</dd><dt>怎麼補</dt><dd>做一份完整開辦預算，證明出資占大部分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>十萬美元的生意全額出資通常算數，所以重點不是金額，是比例。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test3",
+    "region": "審查條件",
+    "title": "資金投入",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">資金投入 <i>At risk</i></span><span class=\"ap-v tbd\">要真花出去</span></p><p class=\"ap-en\">Committed, not just in the bank</p><div class=\"ap-tags\"><span>存款不算</span><span>託管可以</span><span>店抵押的貸款不算</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>錢要真的投入並承擔虧損；放在戶頭不算</dd><dt>北加新店</dt><dd>兩年內分批付款，每筆留單據</dd><dt>南加現店</dt><dd>可放託管，約定簽證批准才放款</dd><dt>怎麼補</dt><dd>合約寫明簽證不過怎麼退款</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>南加這種買賣可用「簽證批准才成交」的託管條款，風險小很多。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test4",
+    "region": "審查條件",
+    "title": "接近開業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">接近開業 <i>Ready to operate</i></span><span class=\"ap-v tbd\">北加要等</span></p><p class=\"ap-en\">Close to starting business</p><div class=\"ap-tags\"><span>只看店面不行</span><span>只簽約不行</span><span>要快開業</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>要接近開始營業，只簽合約或找店面不夠</dd><dt>北加新店</dt><dd>籌備前期不能遞，要等裝修和執照接近完成</dd><dt>南加現店</dt><dd>已在營業，符合</dd><dt>怎麼補</dt><dd>按進度排遞件時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>所以北加是快開業時才辦簽證，不是籌備期就能先住美國。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test5",
+    "region": "審查條件",
+    "title": "養得起人",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">養得起人 <i>Not marginal</i></span><span class=\"ap-v tbd\">常被問</span></p><p class=\"ap-en\">More than a living for the family</p><div class=\"ap-tags\"><span>不能只夠餬口</span><span>看五年</span><span>看請人</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>收入不能只夠一家生活，一般看五年內能否做到</dd><dt>北加新店</dt><dd>沒有紀錄，全靠商業計劃</dd><dt>南加現店</dt><dd>看近年報稅表和工資單</dd><dt>怎麼補</dt><dd>寫清楚請幾個美國員工、每年成長</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>夫妻兩人顧店不請人，最容易在這裡被拒。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test6",
+    "region": "審查條件",
+    "title": "親自經營",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">親自經營 <i>Develop and direct</i></span><span class=\"ap-v no\">不能當股東</span></p><p class=\"ap-en\">At least 50% or real control</p><div class=\"ap-tags\"><span>至少五成</span><span>要管事</span><span>不能純出錢</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>一般要持股至少 50%，或有實際控制權</dd><dt>北加新店</dt><dd>要問清楚幾個投資人分一間店</dd><dt>南加現店</dt><dd>要問清楚原老闆留不留股份</dd><dt>怎麼補</dt><dd>股權寫進公司文件，職務寫清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只出錢、店由別人管的安排，不符合這種簽證。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test7",
+    "region": "審查條件",
+    "title": "資金來源",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">資金來源 <i>Source of funds</i></span><span class=\"ap-v ok\">可準備</span></p><p class=\"ap-en\">Lawful and traceable</p><div class=\"ap-tags\"><span>薪資</span><span>賣房</span><span>贈與</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>要證明錢合法、是自己的</dd><dt>北加新店</dt><dd>相同</dd><dt>南加現店</dt><dd>相同</dd><dt>怎麼補</dt><dd>備齊銀行流水、報稅、賣房或贈與文件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>半年前就開始整理流水，別等到要遞件。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "test",
+    "tab": "test",
+    "id": "m-test8",
+    "region": "審查條件",
+    "title": "離境意向",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">離境意向 <i>Intent to depart</i></span><span class=\"ap-v ok\">要寫聲明</span></p><p class=\"ap-en\">Leave when status ends</p><div class=\"ap-tags\"><span>非移民簽</span><span>簽聲明</span><span>可續簽</span></div><div class=\"ap-g\"><b>逐項對照</b><dl><dt>官方要求</dt><dd>身份結束時要願意離開美國</dd><dt>北加新店</dt><dd>相同</dd><dt>南加現店</dt><dd>相同</dd><dt>怎麼補</dt><dd>遞件時附書面聲明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>真正想移民的，先問律師走別的路，面談時要照實回答。</p>",
+    "more": "<p>根據美國國務院簽證手冊和移民局公開說明整理，個案結論由領事官作出。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due1",
+    "region": "買店查核",
+    "title": "三年帳目",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">三年帳目 <i>Financials</i></span><span class=\"ap-v no\">必查</span></p><p class=\"ap-en\">Tax returns and bank statements</p><div class=\"ap-tags\"><span>報稅表</span><span>銀行流水</span><span>銷售機紀錄</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>近三年報稅表、銀行流水、銷售系統紀錄</dd><dt>為什麼</dt><dd>確認真賺錢，也是簽證的證據</dd><dt>不對勁</dt><dd>只給一張自製報表，不給報稅表</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>三份數字對不上的，不要買。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://business.lacity.gov/plan-business/buy-existing-business\" target=\"_blank\" rel=\"noopener\">洛杉磯市：買下現有生意（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://business.lacity.gov/plan-business/buy-existing-business"
+    }
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due2",
+    "region": "買店查核",
+    "title": "欠稅清單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">欠稅清單 <i>Tax clearance</i></span><span class=\"ap-v no\">必查</span></p><p class=\"ap-en\">Old tax debt can follow the buyer</p><div class=\"ap-tags\"><span>銷售稅</span><span>清稅證明</span><span>託管扣款</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>向加州稅務局申請清稅證明</dd><dt>為什麼</dt><dd>買家可能要替前任補繳銷售稅</dd><dt>不對勁</dt><dd>賣家催你快付、不肯走託管</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>清稅證明沒下來，尾款先不放。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://cdtfa.ca.gov/lawguides/vol1/sutr/1702.html\" target=\"_blank\" rel=\"noopener\">加州稅務局：接手生意的欠稅責任（英文）</a></li><li><a href=\"https://www.nossaman.com/newsroom-insights-worse-than-vermin-restaurant-buyer-gets-stuck-with-sellers-unpaid-sales-tax-tab\" target=\"_blank\" rel=\"noopener\">餐廳買家被追繳前任欠稅的案例（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://cdtfa.ca.gov/lawguides/vol1/sutr/1702.html"
+    }
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due3",
+    "region": "買店查核",
+    "title": "租約年期",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">租約年期 <i>Lease</i></span><span class=\"ap-v no\">必查</span></p><p class=\"ap-en\">Years left and landlord consent</p><div class=\"ap-tags\"><span>剩幾年</span><span>能否續</span><span>房東同意</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>剩餘年期、租金漲幅、房東同意轉讓書</dd><dt>為什麼</dt><dd>租約太短，簽證和生意都站不住</dd><dt>不對勁</dt><dd>剩不到兩年又沒有續租權</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>至少要撐過第一次續簽。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due4",
+    "region": "買店查核",
+    "title": "執照許可",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">執照許可 <i>Permits</i></span><span class=\"ap-v tbd\">必查</span></p><p class=\"ap-en\">Health, business and alcohol</p><div class=\"ap-tags\"><span>衛生許可</span><span>營業執照</span><span>酒牌</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>衛生檢查紀錄、營業許可、酒牌能否轉</dd><dt>為什麼</dt><dd>換老闆多半要重新申請</dd><dt>不對勁</dt><dd>近期有停業或重大扣分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>問清楚換手期間能不能照常營業。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://business.lacity.gov/plan-business/buy-existing-business\" target=\"_blank\" rel=\"noopener\">洛杉磯市：買下現有生意（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://business.lacity.gov/plan-business/buy-existing-business"
+    }
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due5",
+    "region": "買店查核",
+    "title": "設備清單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">設備清單 <i>Equipment</i></span><span class=\"ap-v tbd\">必查</span></p><p class=\"ap-en\">Owned, leased or pledged</p><div class=\"ap-tags\"><span>油鍋排煙</span><span>有無抵押</span><span>保養紀錄</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>炸爐、排煙、冷藏是自有、租的還是抵押</dd><dt>為什麼</dt><dd>修一套排煙可能好幾萬美元</dd><dt>不對勁</dt><dd>清單上沒寫誰的</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拍照列清單，寫進買賣合約。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due6",
+    "region": "買店查核",
+    "title": "人手工資",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">人手工資 <i>Staff</i></span><span class=\"ap-v tbd\">必查</span></p><p class=\"ap-en\">Payroll and minimum wage</p><div class=\"ap-tags\"><span>工資單</span><span>最低工資</span><span>有無欠薪</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>員工人數、工資單、有沒有勞資糾紛</dd><dt>為什麼</dt><dd>工資單可證明請了美國員工</dd><dt>不對勁</dt><dd>都是付現金，沒有紀錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>加州最低工資 2027 年一月起為每小時 17.4 美元；大型連鎖快餐為 20 美元。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.restaurantassociation.com/posts/california-fast-act-reshapes-fast-food-industry\" target=\"_blank\" rel=\"noopener\">加州快餐業最低工資說明（英文，業界）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.restaurantassociation.com/posts/california-fast-act-reshapes-fast-food-industry"
+    }
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due7",
+    "region": "買店查核",
+    "title": "合約條件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">合約條件 <i>Contract terms</i></span><span class=\"ap-v no\">必查</span></p><p class=\"ap-en\">What if the visa is refused</p><div class=\"ap-tags\"><span>簽證條款</span><span>退款</span><span>託管</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>簽證被拒時怎麼退、誰出費用</dd><dt>為什麼</dt><dd>沒寫清楚，簽證不過錢也拿不回</dd><dt>不對勁</dt><dd>只有口頭保證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>合約裡沒有「簽證不過就退」，先別簽。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "due",
+    "tab": "due",
+    "id": "m-due8",
+    "region": "買店查核",
+    "title": "品牌授權",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">品牌授權 <i>Brand</i></span><span class=\"ap-v tbd\">必查</span></p><p class=\"ap-en\">Who owns the name and recipes</p><div class=\"ap-tags\"><span>商標</span><span>配方</span><span>加盟關係</span></div><div class=\"ap-g\"><b>付錢之前</b><dl><dt>查什麼</dt><dd>店名、配方、供應商能不能繼續用</dd><dt>為什麼</dt><dd>炸雞店常靠品牌吃飯</dd><dt>不對勁</dt><dd>賣家自己還有另一間同名店</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寫明賣家幾年內不得在附近再開。</p>",
+    "more": "<p>一般查核清單，實際由加州會計師和商業律師處理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "step",
+    "tab": "step",
+    "id": "m-step1",
+    "region": "辦理流程",
+    "title": "資格評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">資格評估 <i>Assessment</i></span><span class=\"ap-v ok\">第一步</span></p><p class=\"ap-en\">Passport, money, children</p><div class=\"ap-tags\"><span>護照</span><span>資金</span><span>孩子年齡</span></div><div class=\"ap-g\"><b>兩個項目對照</b><dl><dt>做什麼</dt><dd>核對國籍、資金來源、孩子年齡</dd><dt>北加新店</dt><dd>約一週</dd><dt>南加現店</dt><dd>約一週</dd><dt>誰負責</dt><dd>海外督導</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先花一週確認能不能辦，別急著付訂金。</p>",
+    "more": "<p>時間為估算，以律師、賣家和領事機構實際進度為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "step",
+    "tab": "step",
+    "id": "m-step2",
+    "region": "辦理流程",
+    "title": "簽約託管",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽約託管 <i>Contract and escrow</i></span><span class=\"ap-v ok\">第二步</span></p><p class=\"ap-en\">Money moves only on conditions</p><div class=\"ap-tags\"><span>意向書</span><span>託管</span><span>退款條件</span></div><div class=\"ap-g\"><b>兩個項目對照</b><dl><dt>做什麼</dt><dd>談條件，錢進託管</dd><dt>北加新店</dt><dd>租店、設計、裝修分批簽</dd><dt>南加現店</dt><dd>買賣合約，約一至兩個月</dd><dt>誰負責</dt><dd>加州商業律師</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>任何款項都不要直接匯到個人戶頭。</p>",
+    "more": "<p>時間為估算，以律師、賣家和領事機構實際進度為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "step",
+    "tab": "step",
+    "id": "m-step3",
+    "region": "辦理流程",
+    "title": "查帳籌備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">查帳籌備 <i>Due diligence or build-out</i></span><span class=\"ap-v ok\">第三步</span></p><p class=\"ap-en\">Check books or build the shop</p><div class=\"ap-tags\"><span>查帳</span><span>裝修</span><span>許可</span></div><div class=\"ap-g\"><b>兩個項目對照</b><dl><dt>做什麼</dt><dd>現店查帳；新店裝修領證</dd><dt>北加新店</dt><dd>約一年至一年半</dd><dt>南加現店</dt><dd>約一至兩個月</dd><dt>誰負責</dt><dd>會計師、工程方</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>北加的時間主要花在這一步。</p>",
+    "more": "<p>時間為估算，以律師、賣家和領事機構實際進度為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "step",
+    "tab": "step",
+    "id": "m-step4",
+    "region": "辦理流程",
+    "title": "商業計劃",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">商業計劃 <i>Business plan</i></span><span class=\"ap-v ok\">第四步</span></p><p class=\"ap-en\">Five-year numbers and hiring</p><div class=\"ap-tags\"><span>五年預測</span><span>請人計劃</span><span>開辦預算</span></div><div class=\"ap-g\"><b>兩個項目對照</b><dl><dt>做什麼</dt><dd>寫五年計劃、請人計劃、資金圖</dd><dt>北加新店</dt><dd>用市場數據支撐</dd><dt>南加現店</dt><dd>用真實帳目支撐</dd><dt>誰負責</dt><dd>顧問整理，律師審閱</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>數字要跟帳目、租約、工資對得上。</p>",
+    "more": "<p>時間為估算，以律師、賣家和領事機構實際進度為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "step",
+    "tab": "step",
+    "id": "m-step5",
+    "region": "辦理流程",
+    "title": "遞件面談",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">遞件面談 <i>Filing and interview</i></span><span class=\"ap-v ok\">第五步</span></p><p class=\"ap-en\">Forms, fee and interview</p><div class=\"ap-tags\"><span>申請表</span><span>簽證費</span><span>面談</span></div><div class=\"ap-g\"><b>兩個項目對照</b><dl><dt>做什麼</dt><dd>填表、交費、送件、面談</dd><dt>北加新店</dt><dd>接近開業時</dd><dt>南加現店</dt><dd>過戶條件談好後</dd><dt>誰負責</dt><dd>美國移民律師</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證申請費 315 美元；另有一項 250 美元新費用已立法，2026 年 12 月仍未見開徵。</p>",
+    "more": "<p>時間為估算，以律師、賣家和領事機構實際進度為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://fam.state.gov/FAM/09FAM/09FAM040209.html\" target=\"_blank\" rel=\"noopener\">美國國務院簽證手冊：條約投資人審查標準（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://fam.state.gov/FAM/09FAM/09FAM040209.html"
+    }
+   },
+   {
+    "group": "step",
+    "tab": "step",
+    "id": "m-step6",
+    "region": "辦理流程",
+    "title": "赴美續簽",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">赴美續簽 <i>Arrival and renewal</i></span><span class=\"ap-v ok\">第六步</span></p><p class=\"ap-en\">Run it, then renew</p><div class=\"ap-tags\"><span>報到</span><span>報稅</span><span>續期</span></div><div class=\"ap-g\"><b>兩個項目對照</b><dl><dt>做什麼</dt><dd>到美國經營，按時報稅發薪</dd><dt>北加新店</dt><dd>開業後補足員工</dd><dt>南加現店</dt><dd>接手後保住營業額</dd><dt>誰負責</dt><dd>投資人本人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>續簽看的是真實營運，店收了身份也沒了。</p>",
+    "more": "<p>時間為估算，以律師、賣家和領事機構實際進度為準。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>"
+   },
+   {
+    "group": "fam",
+    "tab": "fam",
+    "id": "m-fam1",
+    "region": "家庭子女",
+    "title": "公立學校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公立學校 <i>Public school</i></span><span class=\"ap-v ok\">可以讀</span></p><p class=\"ap-en\">Children in E-2 dependent status</p><div class=\"ap-tags\"><span>小學</span><span>初中</span><span>高中</span></div><div class=\"ap-g\"><b>家人安排</b><dl><dt>規定</dt><dd>隨行子女可讀公立中小學，不受學生簽證的限制</dd><dt>注意</dt><dd>按住址分學區，要有租約等住址證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學生簽證不能讀公立小學和初中，公立高中也只限一年；這是 E2 最大的好處。</p>",
+    "more": "<p>根據美國移民局和國務院公開說明整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://travel.state.gov/content/travel/en/us-visas/study/student-visa/foreign-students-in-public-schools.html\" target=\"_blank\" rel=\"noopener\">美國國務院：外國學生讀公立學校（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa/foreign-students-in-public-schools.html"
+    }
+   },
+   {
+    "group": "fam",
+    "tab": "fam",
+    "id": "m-fam2",
+    "region": "家庭子女",
+    "title": "配偶工作",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">配偶工作 <i>Spouse work</i></span><span class=\"ap-v ok\">可以工作</span></p><p class=\"ap-en\">Work comes with the status</p><div class=\"ap-tags\"><span>不限雇主</span><span>免另申請</span><span>有薪水</span></div><div class=\"ap-g\"><b>家人安排</b><dl><dt>規定</dt><dd>配偶有有效身份就可以合法工作</dd><dt>注意</dt><dd>入境時確認身份記錄正確</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一人顧店、一人上班，壓力小很多。</p>",
+    "more": "<p>根據美國移民局和國務院公開說明整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors"
+    }
+   },
+   {
+    "group": "fam",
+    "tab": "fam",
+    "id": "m-fam3",
+    "region": "家庭子女",
+    "title": "滿二十一",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">滿二十一 <i>Turning 21</i></span><span class=\"ap-v no\">要提早想</span></p><p class=\"ap-en\">Children age out</p><div class=\"ap-tags\"><span>二十一歲</span><span>未婚</span><span>要轉身份</span></div><div class=\"ap-g\"><b>家人安排</b><dl><dt>規定</dt><dd>未滿 21 歲的未婚子女才算隨行</dd><dt>注意</dt><dd>滿 21 歲要轉學生等其他身份</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>孩子已經十八九歲的，這條路不划算。</p>",
+    "more": "<p>根據美國移民局和國務院公開說明整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors"
+    }
+   },
+   {
+    "group": "fam",
+    "tab": "fam",
+    "id": "m-fam4",
+    "region": "家庭子女",
+    "title": "停留多久",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">停留多久 <i>Length of stay</i></span><span class=\"ap-v ok\">可續期</span></p><p class=\"ap-en\">Two years each time</p><div class=\"ap-tags\"><span>每次兩年</span><span>續期不限次</span><span>生意要在</span></div><div class=\"ap-g\"><b>家人安排</b><dl><dt>規定</dt><dd>每次入境最長兩年，可一直延期</dd><dt>注意</dt><dd>台灣護照的簽證通常五年有效，但五年不等於能一次住五年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>看入境記錄上的日期，不是看簽證貼紙。</p>",
+    "more": "<p>根據美國移民局和國務院公開說明整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors"
+    }
+   },
+   {
+    "group": "fam",
+    "tab": "fam",
+    "id": "m-fam5",
+    "region": "家庭子女",
+    "title": "轉為綠卡",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">轉為綠卡 <i>Green card</i></span><span class=\"ap-v no\">不能直接轉</span></p><p class=\"ap-en\">No direct path</p><div class=\"ap-tags\"><span>非移民簽</span><span>另找路</span><span>及早規劃</span></div><div class=\"ap-g\"><b>家人安排</b><dl><dt>規定</dt><dd>E2 本身不能直接換綠卡</dd><dt>注意</dt><dd>想長住要另走雇主、親屬或投資移民</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>目的是拿綠卡的，先別把錢投進餐廳。</p>",
+    "more": "<p>根據美國移民局和國務院公開說明整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors\" target=\"_blank\" rel=\"noopener\">美國移民局：E-2 條約投資人（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/e-2-treaty-investors"
+    }
+   },
+   {
+    "group": "fam",
+    "tab": "fam",
+    "id": "m-fam6",
+    "region": "家庭子女",
+    "title": "入籍換照",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入籍換照 <i>Citizenship by investment</i></span><span class=\"ap-v tbd\">要先住滿</span></p><p class=\"ap-en\">Three-year rule</p><div class=\"ap-tags\"><span>投資入籍</span><span>住滿三年</span><span>先問律師</span></div><div class=\"ap-g\"><b>家人安排</b><dl><dt>規定</dt><dd>靠投資拿到條約國護照的，要先在當地連續住滿三年</dd><dt>注意</dt><dd>適用沒有拿過 E 類身份的人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大陸和香港家庭別聽「買本護照馬上辦」。</p>",
+    "more": "<p>根據美國移民局和國務院公開說明整理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p><ul><li><a href=\"https://www.law.cornell.edu/uscode/text/8/1101\" target=\"_blank\" rel=\"noopener\">美國法典：E 類簽證定義（英文）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.law.cornell.edu/uscode/text/8/1101"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc1",
+    "region": "代辦服務",
+    "title": "資格初評",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">免費評估 <i>Free assessment</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Can this family use E-2</p><div class=\"ap-tags\"><span>看護照</span><span>看資金</span><span>看孩子</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>不確定自己能不能辦</dd><dt>我們做</dt><dd>核對國籍、資金來源、孩子年齡，給出建議</dd><dt>你提供</dt><dd>護照國籍、資金範圍、孩子年齡</dd><dt>費用</dt><dd class=\"ap-fee\">免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先確認能不能走這條路。</p>",
+    "more": "<p>海外督導做前期評估和材料整理，不提供投資建議，不代收投資款。正式申請由美國持牌律師辦理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E7%BE%8E%E5%9C%8B%20E2%20%E6%8A%95%E8%B3%87%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%EF%BC%9A%0A%E5%8F%AF%E5%8B%95%E7%94%A8%E8%B3%87%E9%87%91%EF%BC%88%E7%BE%8E%E5%85%83%EF%BC%89%EF%BC%9A%0A%E8%B3%87%E9%87%91%E4%BE%86%E6%BA%90%EF%BC%9A%0A%E5%AD%A9%E5%AD%90%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%83%B3%E4%BB%80%E9%BA%BC%E6%99%82%E5%80%99%E5%8E%BB%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E9%A4%90%E9%A3%B2%E6%88%96%E7%AE%A1%E7%90%86%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc2",
+    "region": "代辦服務",
+    "title": "項目核對",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">項目資料核對 <i>Project check</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Ask the seller the right questions</p><div class=\"ap-tags\"><span>要文件</span><span>列疑點</span><span>比項目</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>已經看中北加或南加項目</dd><dt>我們做</dt><dd>向渠道索取帳目、租約、預算，列出疑點</dd><dt>你提供</dt><dd>意向項目、預算上限</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文件拿不出來的項目，我們會直說不建議。</p>",
+    "more": "<p>海外督導做前期評估和材料整理，不提供投資建議，不代收投資款。正式申請由美國持牌律師辦理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E7%BE%8E%E5%9C%8B%20E2%20%E6%8A%95%E8%B3%87%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%EF%BC%9A%0A%E5%8F%AF%E5%8B%95%E7%94%A8%E8%B3%87%E9%87%91%EF%BC%88%E7%BE%8E%E5%85%83%EF%BC%89%EF%BC%9A%0A%E8%B3%87%E9%87%91%E4%BE%86%E6%BA%90%EF%BC%9A%0A%E5%AD%A9%E5%AD%90%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%83%B3%E4%BB%80%E9%BA%BC%E6%99%82%E5%80%99%E5%8E%BB%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E9%A4%90%E9%A3%B2%E6%88%96%E7%AE%A1%E7%90%86%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc3",
+    "region": "代辦服務",
+    "title": "材料整理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請材料 <i>Document preparation</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Source of funds and plan</p><div class=\"ap-tags\"><span>資金流水</span><span>中英文</span><span>計劃書</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>決定投資，準備遞件</dd><dt>我們做</dt><dd>整理資金來源、履歷、商業計劃資料</dd><dt>你提供</dt><dd>銀行流水、報稅、學歷和工作證明</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>材料整理得好，律師費也省。</p>",
+    "more": "<p>海外督導做前期評估和材料整理，不提供投資建議，不代收投資款。正式申請由美國持牌律師辦理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E7%BE%8E%E5%9C%8B%20E2%20%E6%8A%95%E8%B3%87%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%EF%BC%9A%0A%E5%8F%AF%E5%8B%95%E7%94%A8%E8%B3%87%E9%87%91%EF%BC%88%E7%BE%8E%E5%85%83%EF%BC%89%EF%BC%9A%0A%E8%B3%87%E9%87%91%E4%BE%86%E6%BA%90%EF%BC%9A%0A%E5%AD%A9%E5%AD%90%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%83%B3%E4%BB%80%E9%BA%BC%E6%99%82%E5%80%99%E5%8E%BB%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E9%A4%90%E9%A3%B2%E6%88%96%E7%AE%A1%E7%90%86%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "m-svc4",
+    "region": "代辦服務",
+    "title": "子女入學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入學安排 <i>School enrolment</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">Pick the area with the school</p><div class=\"ap-tags\"><span>學區</span><span>插班</span><span>成績翻譯</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>為孩子讀書才去的家庭</dd><dt>我們做</dt><dd>按店面位置比較學區，準備入學文件</dd><dt>你提供</dt><dd>孩子年級、成績單、疫苗記錄</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先定學區再租房，別反過來。其他陪讀方式見<a href=\"/zh/services/us-k12-accompany/\">美國陪讀</a>。</p>",
+    "more": "<p>海外督導做前期評估和材料整理，不提供投資建議，不代收投資款。正式申請由美國持牌律師辦理。</p><p class=\"cd-source\">公開資料的中文整理，非官方譯文。核對：2026-12-27。以官方最新公布為準。</p>",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E4%BA%86%E8%A7%A3%E7%BE%8E%E5%9C%8B%20E2%20%E6%8A%95%E8%B3%87%E3%80%82%0A%E8%AD%B7%E7%85%A7%E5%9C%8B%E7%B1%8D%EF%BC%9A%0A%E5%8F%AF%E5%8B%95%E7%94%A8%E8%B3%87%E9%87%91%EF%BC%88%E7%BE%8E%E5%85%83%EF%BC%89%EF%BC%9A%0A%E8%B3%87%E9%87%91%E4%BE%86%E6%BA%90%EF%BC%9A%0A%E5%AD%A9%E5%AD%90%E5%B9%B4%E9%BD%A1%EF%BC%9A%0A%E6%83%B3%E4%BB%80%E9%BA%BC%E6%99%82%E5%80%99%E5%8E%BB%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E9%A4%90%E9%A3%B2%E6%88%96%E7%AE%A1%E7%90%86%E7%B6%93%E9%A9%97%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>本頁為公開資料整理，不是投資或法律意見，不構成招攬投資。海外督導做前期準備，正式申請由美國持牌律師辦理；簽證是否批准由美國領事官決定。核對：2026-12-27。</p>"
+ }
+}
