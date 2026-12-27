@@ -1,202 +1,705 @@
 {
-  "slug": "nursing-singapore",
-  "path": "/zh/nursing/singapore/",
-  "name": "新加坡",
-  "countryName": "新加坡",
-  "titleZh": "新加坡護理留學與護士註冊、就業居留｜海外督導雙語世界",
-  "summaryZh": "新加坡護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
-  "hero": "護理留學・護士註冊・就業居留",
-  "sub": "課程・註冊・就業",
-  "updated": "2026-11-26",
-  "shareImageZh": "/assets/social/nursing-singapore-share-20261126.png",
-  "socialImageVersion": "v=20261126",
-  "socialImageWidth": 1200,
-  "socialImageHeight": 600,
-  "socialImageSource": "share-only",
-  "directory": {
-    "title": "新加坡",
-    "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
-    "tabs": [
-      {
-        "id": "study",
-        "label": "留學課程"
-      },
-      {
-        "id": "registration",
-        "label": "護士註冊"
-      },
-      {
-        "id": "work",
-        "label": "就業居留"
-      },
-      {
-        "id": "apply",
-        "label": "申請準備"
-      },
-      {
-        "id": "cost",
-        "label": "費用服務"
-      },
-      {
-        "id": "sources",
-        "label": "官方資料"
-      }
-    ],
-    "searchPlaceholder": "搜尋課程、語言、註冊或居留",
-    "groupTitle": "全部要點",
-    "tipLabel": "重點",
-    "tip": "學位、專業註冊、僱主聘用及工作居留各有條件，請按每一步要求準備。",
-    "cards": [
-      {
-        "tab": "study",
-        "title": "升學銜接",
-        "region": "新加坡",
-        "desc": "<p>核對 SNB 認可本地註冊前課程及國際生資格 → 完成教育與實習 → 申請相應註冊及執業證 → 僱主聘用 → 工作准證。</p>",
-        "id": "study-route"
-      },
-      {
-        "tab": "registration",
-        "title": "持證銜接",
-        "region": "新加坡",
-        "desc": "<p>先獲符合資格的新加坡醫療機構聘用 → 由機構人事部與 SNB 聯絡並辦理申請 → 完成所需考試或能力評估 → 註冊／執業證與工作准證 → 到職。</p>",
-        "id": "licensed-route"
-      },
-      {
-        "tab": "study",
-        "title": "課程院校",
-        "region": "新加坡",
-        "desc": "<p>選課需分清 Registered Nurse 與 Enrolled Nurse，以及註冊前、文憑升學與持證進修課程。先查 SNB 認可範圍，再向院校核對國際生招生與實習資格；一般健康管理課程不代替護士註冊教育。</p>",
-        "id": "courses"
-      },
-      {
-        "tab": "study",
-        "title": "入學要求",
-        "region": "新加坡",
-        "desc": "<p>按院校確認學歷、科目、成績、英語及選拔方式；已有海外護士資格者應先了解僱主支持的 SNB 路線，不假定必須先讀本地碩士。</p>",
-        "id": "admission"
-      },
-      {
-        "tab": "apply",
-        "title": "語言要求",
-        "region": "新加坡",
-        "desc": "<p>教學、臨床溝通與 SNB 評估要求分別確認；外語文件須按 SNB 要求附正式英文翻譯。本頁不設所有課程及海外申請人通用的 IELTS 分數。</p>",
-        "id": "language"
-      },
-      {
-        "tab": "registration",
-        "title": "護士註冊",
-        "region": "新加坡",
-        "desc": "<p>海外護士須有相當的註冊前教育、原訓練國註冊、現行執業資格及近五年相關臨床實務。SNB 須先有合資格機構聘用才考慮申請；結果透過僱主通知，不由仲介取代人事部申請。</p>",
-        "id": "registration"
-      },
-      {
-        "tab": "work",
-        "title": "就業居留",
-        "region": "新加坡",
-        "desc": "<p>SNB 註冊與工作准證屬不同程序。僱主按職位及個人情況核對適用工作准證；如適用 S Pass，另查薪酬、僱主配額及徵費等要求。獲工作准證不等同永久居民批准。</p>",
-        "id": "migration",
-        "primary": {
-          "label": "工作准證",
-          "href": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility"
-        }
-      },
-      {
-        "tab": "apply",
-        "title": "申請材料",
-        "region": "新加坡",
-        "desc": "<p>護理教育及理論／實習時數、畢業證、原註冊及現行執照、工作證明與身分資料。學校成績及主管機構註冊驗證須按 SNB 規則直接送交。</p>",
-        "id": "materials"
-      },
-      {
-        "tab": "apply",
-        "title": "申請時程",
-        "region": "新加坡",
-        "desc": "<p>升學按校方學期安排；海外護士先處理僱主聘用與人事部資格確認，再準備驗證及所需考核。未獲聘用不能以自行付費預留 SNB 註冊名額。</p>",
-        "id": "timeline"
-      },
-      {
-        "tab": "apply",
-        "title": "申請流程",
-        "region": "新加坡",
-        "desc": "",
-        "id": "process",
-        "wide": true,
-        "steps": [
-          {
-            "label": "確認背景",
-            "key": "先看<em>走哪條路</em>",
-            "text": "是否持有護士資格、擬讀課程或直接認可。"
-          },
-          {
-            "label": "核對條件",
-            "key": "逐項對<em>認可與語言</em>",
-            "text": "專業認可、學歷、語言、臨床及可用申請渠道。"
-          },
-          {
-            "label": "準備文件",
-            "key": "按<em>權責分開</em>送件",
-            "text": "按院校、監管機構及本人／僱主權責送件。"
-          },
-          {
-            "label": "分段跟進",
-            "key": "錄取註冊<em>各自核對</em>",
-            "text": "錄取、註冊、聘用與居留各自核對結果。"
-          }
-        ]
-      },
-      {
-        "tab": "cost",
-        "title": "費用服務",
-        "region": "新加坡",
-        "desc": "<p>海外督導雙語世界｜招生部協助比較課程、核對入學條件、準備材料及跟進院校；註冊申請由本人、指定僱主或主管機構按規則辦理。</p><div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">安排</th></tr></thead><tbody><tr><th scope=\"row\">學費</th><td>依課程、入學年度與學生身分查學費；列明一年／全程及後續調整。</td></tr><tr><th scope=\"row\">生活實習</th><td>住宿、保險、交通、實習通勤或異地住宿；依城市與校方要求列支。</td></tr><tr><th scope=\"row\">資格考核</th><td>語言考試、文件驗證、認證翻譯、註冊、所需補修／考核與簽證由相關機構收費，依適用程序查價。</td></tr><tr><th scope=\"row\">申請服務</th><td>非香港院校申請沿用免費代辦安排，按一級／二級代理及校方允許渠道確認；獨立諮詢與其他委託另議。</td></tr><tr><th scope=\"row\">其他委託</th><td>語言與學習輔導、註冊文件準備及求職協助按範圍另行報價；個別移民及專業資格意見由相應合資格人士處理。</td></tr></tbody></table></div>",
-        "id": "fees",
-        "wide": true
-      },
-      {
-        "tab": "sources",
-        "title": "官方資料",
-        "region": "新加坡",
-        "desc": "<p><a href=\"https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/\" target=\"_blank\" rel=\"noopener\">海外申請 ↗</a> · <a href=\"https://www.snb.gov.sg/\" target=\"_blank\" rel=\"noopener\">護理局 ↗</a></p><p><a href=\"https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility\" target=\"_blank\" rel=\"noopener\">工作准證 ↗</a></p>",
-        "id": "sources",
-        "wide": true
-      }
-    ],
-    "footer": "資料核查：2026 年 11 月 26 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。"
+ "slug": "nursing-singapore",
+ "path": "/zh/nursing/singapore/",
+ "name": "新加坡",
+ "countryName": "新加坡",
+ "sub": "護士級別・護理局註冊・S 準證・永居",
+ "summary": "國內護士和護理生去新加坡：註冊護士與登記護士怎麼選，三條赴新路線和自費讀書，護理局註冊條件、執照考試與規費，2027 年 S 準證薪資線，薪資和永居。",
+ "audience": "國內在職護士、護理專業應屆生，以及想在新加坡讀護理的高中生。",
+ "items": [
+  [
+   "路線評估",
+   "看學歷、年資和英文。"
+  ],
+  [
+   "英文備考",
+   "面試英文、護理英文。"
+  ],
+  [
+   "求職材料",
+   "英文履歷、投遞、面試演練。"
+  ],
+  [
+   "註冊文件",
+   "時數證明、翻譯、核對。"
+  ]
+ ],
+ "materials": "護照、護理學歷與成績單、護士執業證書、在職證明、英文成績（如有）。",
+ "english": "SINGAPORE NURSING",
+ "line": "Singapore Nursing Board · S Pass",
+ "related": "/zh/services/nurse-abroad/",
+ "relatedName": "護士出國",
+ "relatedLinks": [
+  [
+   "/zh/services/uk-nurse/",
+   "英國護士"
+  ],
+  [
+   "/zh/services/ireland-nurse/",
+   "愛爾蘭護士"
+  ]
+ ],
+ "titleZh": "新加坡護士｜護理局註冊、執照考試、S 準證薪資線、應屆計劃與護理留學｜海外督導 OTC",
+ "shareImageZh": "/assets/social/nursing-singapore-share-20261227.png",
+ "socialImageVersion": "v=20261227",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-27",
+ "feeScope": "初步評估免費。英文備考、求職材料、院校申請和註冊文件等委託項目，開始前書面列明內容、費用及時間。OTC 不包工作，不保證註冊、準證或永居。",
+ "thirdPartyCosts": "護理局規費、考試費、翻譯認證、體檢、機票和學費由本人或雇主支付，以合同為準。",
+ "outcomes": "錄用由醫院決定；註冊由新加坡護理局審批；準證由人力部審批；永居由移民與關卡局審批。",
+ "intro": "先選路線，再過註冊，最後辦準證。有護士證和病房經驗的走在職直招；985、211 護理本科應屆生先看應屆計劃；高中生可比較公費大專和自費讀書。護理局註冊條件沒有列雅思分數，但執照考試和面試都用英文，考試只有兩次機會。2027 年 1 月 1 日起，S 準證新申請的最低固定月薪升到 S$3,600，並隨年齡遞增。數字核對日期 2026-12-27。",
+ "groups": [
+  {
+   "id": "level",
+   "label": "護士級別",
+   "desc": "三個級別：做什麼、要什麼條件",
+   "anchor": "sec-level"
   },
-  "review": {
-    "date": "2026-11-26",
-    "peerReferences": [
-      {
-        "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
-        "scope": "英國課程、選校、入學與職涯的編排。"
-      },
-      {
-        "url": "https://www.acic.com.tw/Nursing%20Regional.cfm",
-        "scope": "護理課程背景分類、院校與抵免問題，沿用本次總覽修訂已閱讀記錄。"
-      },
-      {
-        "url": "https://www.urwinner.net/agent/US/mcphsnursing.htm",
-        "scope": "美國第二學位、先修課與文件分類；不採其考照、薪酬與移民宣傳。"
-      },
-      {
-        "url": "https://educaregermany.de/faq-haufig-gestellte-fragen/",
-        "scope": "德國護理培訓、語言及抵埗支援的服務分類；不採其報價。"
-      }
-    ],
-    "officialSources": [
-      {
-        "label": "海外申請",
-        "url": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
-      },
-      {
-        "label": "護理局",
-        "url": "https://www.snb.gov.sg/"
-      },
-      {
-        "label": "工作准證",
-        "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility"
-      }
-    ],
-    "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
+  {
+   "id": "route",
+   "label": "赴新路線",
+   "desc": "在職直招、應屆計劃、公費大專",
+   "anchor": "sec-route"
+  },
+  {
+   "id": "school",
+   "label": "護理院校",
+   "desc": "自費讀三所；新加坡理工大學也有護理學士，國際生名額先問校方",
+   "anchor": "study-route"
+  },
+  {
+   "id": "rule",
+   "label": "註冊條件",
+   "desc": "護理局看的六件事",
+   "anchor": "sec-rule"
+  },
+  {
+   "id": "exam",
+   "label": "執照考試",
+   "desc": "形式、次數、預約",
+   "anchor": "sec-exam"
+  },
+  {
+   "id": "regstep",
+   "label": "流程費用",
+   "desc": "五步流程和官方規費",
+   "anchor": "timeline"
+  },
+  {
+   "id": "pass",
+   "label": "準證類別",
+   "desc": "三種準證並排看",
+   "anchor": "sec-pass"
+  },
+  {
+   "id": "pay",
+   "label": "薪資行情",
+   "desc": "官方指引底薪",
+   "anchor": "sec-pay"
+  },
+  {
+   "id": "stay",
+   "label": "居留家屬",
+   "desc": "家屬、換雇主、永居",
+   "anchor": "sec-stay"
+  },
+  {
+   "id": "svc",
+   "label": "代辦項目",
+   "desc": "六項可委託的工作",
+   "anchor": "sec-svc"
   }
+ ],
+ "cards": [
+  [
+   "選路線",
+   "註冊護士",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">級別 <i>Registered Nurse</i></span><span class=\"ap-v ok\">核心崗位</span></p><p class=\"ap-en\">RN, staff nurse</p><div class=\"ap-tags\"><span>本科為主</span><span>要考牌</span><span>可升專科</span></div><div class=\"ap-g\"><b>級別對比</b><dl><dt>做什麼</dt><dd>獨立負責病人護理，帶登記護士</dd><dt>學歷</dt><dd class=ap-score>大專文憑或本科；招國內護士多要本科</dd><dt>經驗</dt><dd class=ap-score>註冊滿 3 年、醫院 200 張床以上（招聘市場常見）</dd><dt>護理局註冊</dt><dd>要</dd><dt>常見準證</dt><dd>S 準證，資深可談就業準證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本科加三年病房經驗，直接按註冊護士投。</p>",
+   {
+    "chips": [],
+    "group": "level",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    },
+    "more": "<p>護理局的正式條件是：護理課程與新加坡認可課程程度相當、在原受訓地註冊、持現行執照、近五年有相關臨床實務。「註冊滿 3 年、200 張床以上」是招聘市場常見的篩選條件，不是護理局規定，各醫院不同。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "登記護士",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">級別 <i>Enrolled Nurse</i></span><span class=\"ap-v ok\">大專可投</span></p><p class=\"ap-en\">EN, assistant nurse</p><div class=\"ap-tags\"><span>大專可投</span><span>要考牌</span><span>可再升級</span></div><div class=\"ap-g\"><b>級別對比</b><dl><dt>做什麼</dt><dd>在註冊護士帶領下做病房護理</dd><dt>學歷</dt><dd class=ap-score>護理大專或本科</dd><dt>經驗</dt><dd class=ap-score>註冊滿 1 年、醫院 100 張床以上（招聘市場常見）</dd><dt>護理局註冊</dt><dd>要</dd><dt>常見準證</dt><dd>S 準證，看薪資是否過線</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大專生較現實的入口；先算薪資過不過準證線。</p>",
+   {
+    "chips": [],
+    "group": "level",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    },
+    "more": "<p>登記護士同樣要向護理局登記並考登記護士卷。經驗和床位要求取自中文招聘資料，屬市場常見條件，不是護理局規定。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "護理員",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">級別 <i>Healthcare Assistant</i></span><span class=\"ap-v tbd\">不算護士</span></p><p class=\"ap-en\">HCA, nursing aide</p><div class=\"ap-tags\"><span>不用考牌</span><span>薪資較低</span><span>不可帶家屬</span></div><div class=\"ap-g\"><b>級別對比</b><dl><dt>做什麼</dt><dd>照顧起居、量體徵、協助護士</dd><dt>學歷</dt><dd class=ap-score>看雇主</dd><dt>經驗</dt><dd class=ap-score>有照護經驗較好</dd><dt>護理局註冊</dt><dd>不屬護士註冊職級</dd><dt>常見準證</dt><dd>多為工作許可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想長留的別從這裡起步，做護理員不等於累積護士執業年資。</p>",
+   {
+    "chips": [],
+    "group": "level",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://isomer-user-content.by.gov.sg/3/c7cbc25a-06bf-44f4-954e-317ffe17c29d/Annex%20A%20-%20Updated%20Salary%20Guidelines%20for%20the%20Community%20Care%20Sector%20(as%20of%208%20April%202026).pdf"
+    },
+    "more": "<p>新加坡保健衛生部 2026 年社區照護薪資指引把護理員列在支援照護人員，與護士分開。工作許可持有人不可帶家屬。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "在職直招",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">路線 <i>Direct hire</i></span><span class=\"ap-v ok\">最常走</span></p><p class=\"ap-en\">Licensed nurses hired by hospitals</p><div class=\"ap-tags\"><span>有護士證</span><span>有病房經驗</span><span>醫院辦手續</span></div><div class=\"ap-g\"><b>路線對比</b><dl><dt>適合誰</dt><dd>國內在職護士</dd><dt>主要條件</dt><dd class=ap-score>護士證、現行執業註冊、近五年臨床經驗</dd><dt>拿到什麼</dt><dd class=ap-yes>醫院合同、註冊、工作準證</dd><dt>自己出錢</dt><dd class=ap-fee>護理局與考試規費，約 S$260</dd><dt>服務期</dt><dd class=ap-tbd>看合同，常見 2 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先拿到醫院聘用，護理局才受理；個人不能自己先報名。</p>",
+   {
+    "chips": [],
+    "group": "route",
+    "id": "licensed-route",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    },
+    "more": "<p>醫院須設有住院服務。人事部先向護理局查詢能否聘用海外護士，獲准後替你遞交註冊申請。規費估算：申請 S$60、註冊 S$55、執業證一年 S$55，另考試費 S$85 未含消費稅。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "應屆計劃",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">路線 <i>INOP</i></span><span class=\"ap-v ok\">應屆首選</span></p><p class=\"ap-en\">International Nurse Onboarding Programme</p><div class=\"ap-tags\"><span>北上廣深</span><span>985／211</span><span>有津貼</span></div><div class=\"ap-g\"><b>路線對比</b><dl><dt>適合誰</dt><dd>護理本科應屆生、大三大四在校生</dd><dt>主要條件</dt><dd class=ap-score>985／211 本科，均分 85% 以上或 GPA 3.0／4.0</dd><dt>拿到什麼</dt><dd class=ap-yes>底薪 S$2,970、津貼、住宿或住房補貼 S$500／月</dd><dt>自己出錢</dt><dd class=ap-fee>簡章未列自付費用</dd><dt>服務期</dt><dd class=ap-tbd>3 年；在校生簽 4 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>應屆沒經驗也能去的一條；入職先臨時註冊，第 18 個月再考牌。</p>",
+   {
+    "chips": [],
+    "group": "route",
+    "primary": {
+     "label": "招聘簡章",
+     "href": "https://jobsys.oss-cn-shenzhen.aliyuncs.com/images/ueditor/file/20251030/67d7203f28d06825ce28f651bc5b7d91.pdf"
+    },
+    "more": "<p>取自高校就業網轉載的 2026 年招聘簡章：應屆生津貼 S$24,000，在新加坡公立醫療機構服務 3 年；大三、大四學生津貼 S$36,960，服務 4 年；津貼分期發放。面試城市廣州，計劃 2026 年 7 月入職。簡章未列英文分數；底薪 S$2,970 低於 2027 年 S 準證線，簽約前問清固定津貼怎麼算。2027 年招聘以新一輪公告為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "公費大專",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">路線 <i>MOHH scholarship</i></span><span class=\"ap-v tbd\">名額少</span></p><p class=\"ap-en\">Nursing scholarship for China students</p><div class=\"ap-tags\"><span>學費全包</span><span>有生活費</span><span>服務期長</span></div><div class=\"ap-g\"><b>路線對比</b><dl><dt>適合誰</dt><dd>高中畢業、25 歲以下</dd><dt>主要條件</dt><dd class=ap-score>高考成績和英語好，通過新方筆試、面試；經合作院校報名</dd><dt>拿到什麼</dt><dd class=ap-yes>三年護理文憑，每月 S$900 生活費，機票和住宿</dd><dt>自己出錢</dt><dd class=ap-fee>無學費</dd><dt>服務期</dt><dd class=ap-tbd>畢業後工作 6 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>省錢但綁六年；是否開班先問合作院校。</p>",
+   {
+    "chips": [],
+    "group": "route",
+    "primary": {
+     "label": "項目說明",
+     "href": "https://cscse.edu.cn/cscse/gjhz/hlykjxjxm/xmjs/index.html"
+    },
+    "more": "<p>教育部留學服務中心與新加坡衛生部控股公司合作項目，在南洋理工學院或義安理工學院讀三年護理文憑，英語授課。慣常 10 月底至 11 月上旬筆試面試，次年 1 月初抵新。頁面註明簡章屬歷年版本，僅供參考。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "國大護理",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>National University of Singapore</i></span><span class=\"ap-v ok\">QS 2027 第 10</span></p><p class=\"ap-en\">BSc (Nursing)</p><div class=\"ap-tags\"><span>學士</span><span>實習多</span><span>高考可申</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學費</dt><dd class=ap-fee>領津貼 S$22,500／年；不領 S$38,750／年（2026/27，第三方轉述校方收費）</dd><dt>成績</dt><dd class=ap-score>高考成績申請，未公布護理分數線</dd><dt>語言</dt><dd class=ap-score>雅思 6.5（閱讀、寫作 6.5）；托福 92–93</dd><dt>學制</dt><dd>3 年；榮譽學位 4 年</dd><dt>畢業去向</dt><dd class=ap-yes>可申請註冊護士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>護理只收已有高考成績的考生，出分後要馬上補交。</p>",
+   {
+    "chips": [],
+    "group": "school",
+    "id": "courses",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://medicine.nus.edu.sg/nursing/"
+    },
+    "more": "<p>學費為非東協國際生 2026/27 學年數字，含消費稅；領教育部學費津貼者畢業後須在新加坡工作三年。英文要求為校方本科參考線。持國際學歷的 2027 年入學申請期為 2026 年 12 月 16 日至 2027 年 2 月 17 日，高考生日期以校方高考頁為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "南洋護理",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工學院 <i>Nanyang Polytechnic</i></span><span class=\"ap-v ok\">文憑</span></p><p class=\"ap-en\">Diploma in Nursing</p><div class=\"ap-tags\"><span>三年文憑</span><span>公立</span><span>學費較低</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學費</dt><dd class=ap-fee>領津貼 S$13,600／年，實付約 S$13,779（2026，第三方轉述校方收費）</dd><dt>成績</dt><dd class=ap-score>高中成績申請，英文和數學有最低要求</dd><dt>語言</dt><dd class=ap-score>交雅思或托福，或考校方英文入學試；分數以校方為準</dd><dt>學制</dt><dd>3 年</dd><dt>畢業去向</dt><dd class=ap-yes>可申請註冊護士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公立文憑最省錢；領津貼要在新加坡工作三年。</p>",
+   {
+    "chips": [],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyp.edu.sg/"
+    },
+    "more": "<p>學費為非東協國際生 2026 學年數字，含消費稅，已扣教育部學費津貼；另有少量雜費。與南洋理工大學是兩所不同學校。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "選路線",
+   "義安護理",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">義安理工學院 <i>Ngee Ann Polytechnic</i></span><span class=\"ap-v ok\">文憑</span></p><p class=\"ap-en\">Diploma in Nursing</p><div class=\"ap-tags\"><span>三年文憑</span><span>公立</span><span>公費生亦讀</span></div><div class=\"ap-g\"><b>課程資料</b><dl><dt>學費</dt><dd class=ap-fee>約 S$12,000／年（第三方資料）</dd><dt>成績</dt><dd class=ap-score>以校方公布為準</dd><dt>語言</dt><dd class=ap-score>收雅思或托福；分數以校方為準</dd><dt>學制</dt><dd>3 年</dd><dt>畢業去向</dt><dd class=ap-yes>可申請註冊護士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>和南洋理工學院一起報，多一個機會。</p>",
+   {
+    "chips": [],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.np.edu.sg/"
+    },
+    "more": "<p>公費大專項目的學生也在南洋或義安理工學院就讀。學費為第三方資料，未能從校方頁核實，報名前以校方當年收費表為準。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "過註冊",
+   "學歷相當",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Nursing education</i></span><span class=\"ap-v tbd\">護理局評估</span></p><p class=\"ap-en\">Equivalent pre-registration programme</p><div class=\"ap-tags\"><span>理論時數</span><span>實習時數</span><span>逐個評估</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>課程程度與新加坡認可課程相當</dd><dt>拿什麼證明</dt><dd>畢業證、成績單，列明理論和實習時數</dd><dt>誰來出</dt><dd>院校用官方郵箱或郵寄直接送交</dd><dt>常見卡點</dt><dd class=ap-tbd>成績單沒寫時數，要請學校補開</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>護理局沒有海外認可院校名單，只能逐個評。</p>",
+   {
+    "chips": [],
+    "group": "rule",
+    "id": "admission",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    },
+    "more": "<p>護理局網站說明沒有海外認可院校名單。文件須由院校官方郵箱寄出，或郵寄護理局；個人郵箱不接受。非英文文件要附認證英文翻譯。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "過註冊",
+   "原地註冊",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Home registration</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">Registered where you trained</p><div class=\"ap-tags\"><span>護士證</span><span>執業註冊</span><span>在有效期</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>在受訓地註冊，並持現行執業資格</dd><dt>拿什麼證明</dt><dd>護士執業證書及註冊驗證</dd><dt>誰來出</dt><dd>本人和主管機構</dd><dt>常見卡點</dt><dd class=ap-tbd>離職後註冊過期沒延續</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離職前先確認執業註冊還在有效期。</p>",
+   {
+    "chips": [],
+    "group": "rule",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    }
+   }
+  ],
+  [
+   "過註冊",
+   "五年臨床",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Recent practice</i></span><span class=\"ap-v ok\">看近五年</span></p><p class=\"ap-en\">Clinical practice in the past 5 years</p><div class=\"ap-tags\"><span>病房經驗</span><span>近五年</span><span>工作證明</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>近五年在原居地有相關臨床護理實務</dd><dt>拿什麼證明</dt><dd>在職證明，寫明科室和起止日期</dd><dt>誰來出</dt><dd>所在醫院</dd><dt>常見卡點</dt><dd class=ap-tbd>長期做行政或已離開臨床</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>脫離臨床越久越難，趁還在病房就投。</p>",
+   {
+    "chips": [],
+    "group": "rule",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    }
+   }
+  ],
+  [
+   "過註冊",
+   "醫院聘用",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Job offer</i></span><span class=\"ap-v ok\">先決條件</span></p><p class=\"ap-en\">Offer from an inpatient institution</p><div class=\"ap-tags\"><span>先有聘用</span><span>醫院遞件</span><span>結果給醫院</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>獲設有住院服務的合資格機構聘用</dd><dt>拿什麼證明</dt><dd>聘用通知</dd><dt>誰來出</dt><dd>醫院人事部</dd><dt>常見卡點</dt><dd class=ap-tbd>中介說可以先交錢排註冊名額</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有聘用就收費報註冊的，不要信。</p>",
+   {
+    "chips": [],
+    "group": "rule",
+    "id": "registration",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    },
+    "more": "<p>醫院人事部先向護理局查詢，獲准後代為遞件。申請結果由雇主通知，護理局不直接回覆個人。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "過註冊",
+   "英文能力",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>English</i></span><span class=\"ap-v tbd\">沒寫雅思</span></p><p class=\"ap-en\">No published IELTS score</p><div class=\"ap-tags\"><span>考試用英文</span><span>面試用英文</span><span>看醫院</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>護理局條件頁沒有列雅思分數</dd><dt>拿什麼證明</dt><dd>面試表現和執照考試；個別雇主另要成績</dd><dt>誰來出</dt><dd>本人</dd><dt>常見卡點</dt><dd class=ap-tbd>以為不考雅思就不用學英文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不用先考雅思，但要能用英文面試、交班、寫紀錄。</p>",
+   {
+    "chips": [],
+    "group": "rule",
+    "id": "language",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.moh.gov.sg/newsroom/english-language-proficiency-of-foreign-applicants"
+    },
+    "more": "<p>護理局海外護士頁沒有列出雅思或其他英文考試分數。衛生部 2010 年答覆說明，雇主以英文面試，執照考試也以英文進行；資料較舊，僅供了解做法。部分中文資料寫註冊護士要雅思 6.5，未見於護理局頁面。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "過註冊",
+   "文件清單",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Documents</i></span><span class=\"ap-v ok\">先備齊</span></p><p class=\"ap-en\">Paperwork checklist</p><div class=\"ap-tags\"><span>學歷</span><span>執照</span><span>工作證明</span></div><div class=\"ap-g\"><b>條件說明</b><dl><dt>要求</dt><dd class=ap-score>學歷、註冊、執照、工作、身分五類</dd><dt>拿什麼證明</dt><dd>護照、畢業證、成績單、護士證、執業註冊、在職證明</dd><dt>誰來出</dt><dd>本人收集，學校和醫院蓋章</dd><dt>常見卡點</dt><dd class=ap-tbd>中英文姓名、日期對不上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先開成績單和時數證明，這兩樣最花時間。</p>",
+   {
+    "chips": [],
+    "group": "rule",
+    "id": "materials",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+    }
+   }
+  ],
+  [
+   "過註冊",
+   "考試形式",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考試 <i>Format</i></span><span class=\"ap-v ok\">60 分鐘</span></p><p class=\"ap-en\">Computer-based licensure exam</p><div class=\"ap-tags\"><span>選擇題</span><span>英文</span><span>機考</span></div><div class=\"ap-g\"><b>考試規定</b><dl><dt>規定</dt><dd class=ap-score>60 分鐘選擇題，不加時</dd><dt>怎麼做</dt><dd>註冊護士和登記護士各考一卷，在 Pearson VUE 考場機考</dd><dt>注意</dt><dd class=ap-tbd>題數和及格線沒有公布</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看護理局的考試大綱和樣題，再做題庫。</p>",
+   {
+    "chips": [],
+    "group": "exam",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/snb-licensure-examinations/"
+    },
+    "more": "<p>2024 年 11 月 28 日起改為機考。護理局網站提供註冊護士、登記護士兩卷的考試大綱和樣題。中文資料常寫 60 道題，護理局未公布題數。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "過註冊",
+   "考試次數",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考試 <i>Attempts</i></span><span class=\"ap-v no\">只有兩次</span></p><p class=\"ap-en\">Two attempts, valid five years</p><div class=\"ap-tags\"><span>共兩次</span><span>五年有效</span><span>別裸考</span></div><div class=\"ap-g\"><b>考試規定</b><dl><dt>規定</dt><dd class=ap-score>每人共兩次機會</dd><dt>怎麼做</dt><dd>及格成績自考試日起五年有效</dd><dt>注意</dt><dd class=ap-tbd>兩次都用完就很難再走這條路</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別拿第一次試水溫，準備好才約考期。</p>",
+   {
+    "chips": [],
+    "group": "exam",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://isomer-user-content.by.gov.sg/78/ca1743f1-a9bd-4c30-8a5c-dcf6e3978321/Frequently%20Asked%20Questions_%20SNB%20LE%20(CBT)_25%20Apr%202025.pdf"
+    },
+    "more": "<p>護理局機考常見問題（2025 年 4 月版）：每名考生有兩次機會，及格成績自考試日起五年有效。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "過註冊",
+   "預約考試",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">考試 <i>Booking</i></span><span class=\"ap-v tbd\">先獲授權</span></p><p class=\"ap-en\">Authorisation to Test</p><div class=\"ap-tags\"><span>醫院申請</span><span>郵件授權</span><span>自己約</span></div><div class=\"ap-g\"><b>考試規定</b><dl><dt>規定</dt><dd class=ap-score>醫院遞件、護理局批准後才可報考</dd><dt>怎麼做</dt><dd>收到 Pearson VUE 授權郵件，在期限內選日期、考場並付費</dd><dt>注意</dt><dd class=ap-tbd>姓名要和護照一致；成績寄給雇主</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>收到授權郵件就約，考場位置以系統顯示為準。</p>",
+   {
+    "chips": [],
+    "group": "exam",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.pearsonvue.com/us/en/snb.html"
+    }
+   }
+  ],
+  [
+   "過註冊",
+   "註冊流程",
+   "新加坡",
+   "<p class=\"ap-hl\"><b>重點：</b>順序是先有醫院，再有考試，最後才是準證；反過來走不通。</p>",
+   {
+    "chips": [],
+    "wide": true,
+    "group": "regstep",
+    "id": "process",
+    "steps": [
+     {
+      "label": "投遞面試",
+      "key": "先拿<em>醫院聘用</em>",
+      "text": "英文履歷、英文面試，談好級別和固定月薪。",
+      "tag": "本人"
+     },
+     {
+      "label": "送交文件",
+      "key": "學校<em>直接寄出</em>",
+      "text": "成績單、時數、註冊驗證，非英文附認證翻譯。",
+      "tag": "本人・學校"
+     },
+     {
+      "label": "執照考試",
+      "key": "60 分鐘<em>機考</em>",
+      "text": "醫院遞件，獲授權後自己約考期。",
+      "tag": "醫院・本人"
+     },
+     {
+      "label": "批准註冊",
+      "key": "資料齊約<em>四週</em>",
+      "text": "可能先臨時註冊，或另做能力評估。",
+      "tag": "護理局"
+     },
+     {
+      "label": "準證入境",
+      "key": "雇主辦<em>工作準證</em>",
+      "text": "獲批後入境體檢、領證、上崗。",
+      "tag": "醫院"
+     }
+    ]
+   }
+  ],
+  [
+   "過註冊",
+   "官方費用",
+   "新加坡",
+   "<div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">金額</th><th scope=\"col\">何時付</th></tr></thead><tbody><tr><th scope=\"row\">海外護士註冊申請</th><td>S$60</td><td>遞件時付</td></tr><tr><th scope=\"row\">註冊護士註冊</th><td>S$55</td><td>獲批後付</td></tr><tr><th scope=\"row\">登記護士登記</th><td>S$50</td><td>獲批後付</td></tr><tr><th scope=\"row\">執業證（一年）</th><td>註冊護士 S$55；登記護士 S$35</td><td>每年續期</td></tr><tr><th scope=\"row\">執照考試</th><td>S$85（未含消費稅）</td><td>約考時付</td></tr><tr><th scope=\"row\">S 準證、體檢、機票</th><td>看雇主合同</td><td>問清誰付</td></tr></tbody></table></div>",
+   {
+    "chips": [],
+    "wide": true,
+    "group": "regstep",
+    "id": "fees",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.snb.gov.sg/resources/applicable-snb-fees/"
+    }
+   }
+  ],
+  [
+   "辦準證",
+   "S 準證",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">準證 <i>S Pass</i></span><span class=\"ap-v ok\">護士常用</span></p><p class=\"ap-en\">Skilled associate professionals</p><div class=\"ap-tags\"><span>雇主申請</span><span>有名額</span><span>隨年齡加</span></div><div class=\"ap-g\"><b>準證對比</b><dl><dt>薪資線</dt><dd class=ap-fee>2027 年起 S$3,600；30 歲 S$4,077；40 歲 S$4,759</dd><dt>名額</dt><dd>有配額，雇主付人頭稅</dd><dt>年期</dt><dd>首次最長 2 年，續簽最長 3 年</dd><dt>帶家屬</dt><dd>月薪滿 S$6,000 才可</dd><dt>申請永居</dt><dd>可以申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>薪資線按年齡加，年紀越大越要談高底薪。</p>",
+   {
+    "chips": [],
+    "group": "pass",
+    "id": "migration",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility"
+    },
+    "more": "<p>2027 年 1 月 1 日起的新申請，23 歲或以下固定月薪至少 S$3,600，逐年遞增，45 歲或以上 S$5,100；2026 年底前分別為 S$3,300 和 S$4,800。換雇主須由新雇主重新申請。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "辦準證",
+   "就業準證",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">準證 <i>Employment Pass</i></span><span class=\"ap-v tbd\">門檻較高</span></p><p class=\"ap-en\">Professionals and managers</p><div class=\"ap-tags\"><span>無配額</span><span>要計分</span><span>資深護士</span></div><div class=\"ap-g\"><b>準證對比</b><dl><dt>薪資線</dt><dd class=ap-fee>2027 年起 S$6,000，隨年齡升至 S$11,500</dd><dt>名額</dt><dd>無配額、無人頭稅</dd><dt>年期</dt><dd>以批准信為準</dd><dt>帶家屬</dt><dd>月薪滿 S$6,000 可以</dd><dt>申請永居</dt><dd>可以申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>護士長、專科護士才較有機會，新人不用想。</p>",
+   {
+    "chips": [],
+    "group": "pass",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf"
+    },
+    "more": "<p>2027 年 1 月 1 日起新申請適用，非金融業。大多數申請還要通過計分制度。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "辦準證",
+   "工作許可",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">準證 <i>Work Permit</i></span><span class=\"ap-v no\">別當跳板</span></p><p class=\"ap-en\">Semi-skilled workers</p><div class=\"ap-tags\"><span>護理員多用</span><span>無家屬</span><span>有配額</span></div><div class=\"ap-g\"><b>準證對比</b><dl><dt>薪資線</dt><dd class=ap-fee>無統一薪資線</dd><dt>名額</dt><dd>有配額，雇主付人頭稅</dd><dt>年期</dt><dd>以批准信為準</dd><dt>帶家屬</dt><dd>不可以</dd><dt>申請永居</dt><dd>不在可申請類別內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿工作許可進去再轉護士，中間沒有保證。</p>",
+   {
+    "chips": [],
+    "group": "pass",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mom.gov.sg/foreign-workforce-framework"
+    },
+    "more": "<p>人力部說明，中國籍勞工可受聘於各行業的工作許可崗位。移民局列出可申請永居的準證是就業準證和 S 準證。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "辦準證",
+   "登記薪資",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>Enrolled Nurse</i></span><span class=\"ap-v ok\">社區指引</span></p><p class=\"ap-en\">MOH community care guidelines 2026</p><div class=\"ap-tags\"><span>月底薪</span><span>中位年薪</span><span>未含加班</span></div><div class=\"ap-g\"><b>2026 年指引</b><dl><dt>起薪</dt><dd class=ap-fee>S$2,050／月</dd><dt>中段底薪</dt><dd class=ap-fee>S$3,570／月</dd><dt>年總薪中位數</dt><dd class=ap-fee>S$53,420</dd><dt>對準證線</dt><dd class=ap-tbd>起薪低於 S 準證線</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>底薪不夠線時，問清固定津貼算不算進準證月薪。</p>",
+   {
+    "chips": [],
+    "group": "pay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://isomer-user-content.by.gov.sg/3/c7cbc25a-06bf-44f4-954e-317ffe17c29d/Annex%20A%20-%20Updated%20Salary%20Guidelines%20for%20the%20Community%20Care%20Sector%20(as%20of%208%20April%202026).pdf"
+    },
+    "more": "<p>保健衛生部 2026 年 4 月 8 日公布的社區照護業薪資指引，為參考值，不是保證薪資；急症醫院按各集團薪級。底薪不含輪班津貼、加班費和獎金。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "辦準證",
+   "註冊薪資",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>Staff Nurse</i></span><span class=\"ap-v ok\">社區指引</span></p><p class=\"ap-en\">MOH community care guidelines 2026</p><div class=\"ap-tags\"><span>月底薪</span><span>中位年薪</span><span>未含加班</span></div><div class=\"ap-g\"><b>2026 年指引</b><dl><dt>起薪</dt><dd class=ap-fee>S$2,730／月</dd><dt>中段底薪</dt><dd class=ap-fee>S$4,980／月</dd><dt>年總薪中位數</dt><dd class=ap-fee>S$74,610</dd><dt>對準證線</dt><dd class=ap-tbd>起薪低於 S 準證線</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽約前把固定月薪和 2027 年準證線對一次。</p>",
+   {
+    "chips": [],
+    "group": "pay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://isomer-user-content.by.gov.sg/3/c7cbc25a-06bf-44f4-954e-317ffe17c29d/Annex%20A%20-%20Updated%20Salary%20Guidelines%20for%20the%20Community%20Care%20Sector%20(as%20of%208%20April%202026).pdf"
+    },
+    "more": "<p>保健衛生部 2026 年 4 月 8 日公布的社區照護業薪資指引，為參考值，不是保證薪資；急症醫院按各集團薪級。底薪不含輪班津貼、加班費和獎金。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "辦準證",
+   "資深薪資",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">薪資 <i>Senior Staff Nurse</i></span><span class=\"ap-v ok\">社區指引</span></p><p class=\"ap-en\">MOH community care guidelines 2026</p><div class=\"ap-tags\"><span>月底薪</span><span>中位年薪</span><span>未含加班</span></div><div class=\"ap-g\"><b>2026 年指引</b><dl><dt>起薪</dt><dd class=ap-fee>S$5,370／月</dd><dt>中段底薪</dt><dd class=ap-fee>S$7,150／月</dd><dt>年總薪中位數</dt><dd class=ap-fee>S$107,160</dd><dt>對準證線</dt><dd class=ap-tbd>起薪高於 45 歲的 S 準證線</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>升到這一級，帶家屬和申請永居都容易談。</p>",
+   {
+    "chips": [],
+    "group": "pay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://isomer-user-content.by.gov.sg/3/c7cbc25a-06bf-44f4-954e-317ffe17c29d/Annex%20A%20-%20Updated%20Salary%20Guidelines%20for%20the%20Community%20Care%20Sector%20(as%20of%208%20April%202026).pdf"
+    },
+    "more": "<p>保健衛生部 2026 年 4 月 8 日公布的社區照護業薪資指引，為參考值，不是保證薪資；急症醫院按各集團薪級。底薪不含輪班津貼、加班費和獎金。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "辦準證",
+   "帶家屬",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">居留 <i>Dependant’s Pass</i></span><span class=\"ap-v tbd\">看月薪</span></p><p class=\"ap-en\">Spouse and children</p><div class=\"ap-tags\"><span>配偶</span><span>子女</span><span>要夠薪</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd class=ap-score>就業準證或 S 準證，固定月薪滿 S$6,000</dd><dt>費用時間</dt><dd class=ap-fee>以人力部收費為準</dd><dt>注意</dt><dd class=ap-tbd>配偶要工作，須另有工作證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>護士剛入職多半不夠線，先做好分開住的打算。</p>",
+   {
+    "chips": [],
+    "group": "stay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mom.gov.sg/foreign-workforce-framework"
+    }
+   }
+  ],
+  [
+   "辦準證",
+   "換醫院",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">居留 <i>Change employer</i></span><span class=\"ap-v tbd\">重新申請</span></p><p class=\"ap-en\">New employer, new pass</p><div class=\"ap-tags\"><span>新雇主辦</span><span>看服務期</span><span>先別辭</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd class=ap-score>新雇主替你申請新準證</dd><dt>費用時間</dt><dd class=ap-fee>以合同和新申請為準</dd><dt>注意</dt><dd class=ap-tbd>有津貼的要先算違約金</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新準證批下來之前，不要先辭職。</p>",
+   {
+    "chips": [],
+    "group": "stay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mom.gov.sg/passes-and-permits/s-pass/key-facts"
+    }
+   }
+  ],
+  [
+   "辦準證",
+   "申請永居",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">居留 <i>Permanent residence</i></span><span class=\"ap-v tbd\">可申不保批</span></p><p class=\"ap-en\">Apply through ICA</p><div class=\"ap-tags\"><span>可自行申請</span><span>綜合審批</span><span>沒有年限公式</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>條件</dt><dd class=ap-score>持 S 準證或就業準證即可申請</dd><dt>費用時間</dt><dd class=ap-fee>每人 S$100，一般 6 個月內</dd><dt>注意</dt><dd class=ap-tbd>移民局不公布分數；隨父母拿永居的男孩要服兵役</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有「做滿幾年必給」，只能把薪資、年資、穩定度做好。</p>",
+   {
+    "chips": [],
+    "group": "stay",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ica.gov.sg/information-and-e-services/citizenship-and-permanent-residence/permanent-residence/permanent-residence-application"
+    },
+    "more": "<p>申請費不退。批准後另付入境許可 S$20、五年期再入境許可 S$50、身份證 S$50。資料齊全一般六個月內處理，有些個案更久。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "委託代辦",
+   "路線評估",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務 <i>Route check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free assessment</p><div class=\"ap-tags\"><span>看學歷</span><span>看年資</span><span>看英文</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>不知道投哪個級別、走哪條路的</dd><dt>我們做</dt><dd>對照各條路線和準證薪資線</dd><dt>你提供</dt><dd>學歷、護士證、科室年資、英文程度</dd><dt>你拿到</dt><dd class=ap-yes>能走哪條、還缺什麼</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不合適會直接說，也會比較英國、愛爾蘭。</p>",
+   {
+    "chips": [],
+    "group": "svc",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "英文備考",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務 <i>English coaching</i></span><span class=\"ap-v ok\">可分期學</span></p><p class=\"ap-en\">Medical English and exam prep</p><div class=\"ap-tags\"><span>面試英文</span><span>病房英文</span><span>考題練習</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>英文弱、怕面試的護士</dd><dt>我們做</dt><dd>安排面試英文、護理英文和模擬</dd><dt>你提供</dt><dd>程度測試、可上課時間</dd><dt>你拿到</dt><dd class=ap-yes>課表、練習和口語回饋</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英文先練三個月，再去約面試。</p>",
+   {
+    "chips": [],
+    "group": "svc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "求職材料",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務 <i>Job application</i></span><span class=\"ap-v ok\">全程跟進</span></p><p class=\"ap-en\">CV and hospital applications</p><div class=\"ap-tags\"><span>英文履歷</span><span>投遞</span><span>模擬面試</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>有護士證、有病房經驗的</dd><dt>我們做</dt><dd>寫履歷、整理職缺、面試演練</dd><dt>你提供</dt><dd>簡歷、科室經歷、證書</dd><dt>你拿到</dt><dd class=ap-yes>英文履歷和投遞紀錄</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不賣崗位、不收保證金，錄用由醫院決定。</p>",
+   {
+    "chips": [],
+    "group": "svc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "院校申請",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務 <i>School application</i></span><span class=\"ap-v ok\">可代辦</span></p><p class=\"ap-en\">Nursing school application</p><div class=\"ap-tags\"><span>選校</span><span>文書</span><span>遞交</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>想在新加坡讀護理的</dd><dt>我們做</dt><dd>選校、整理材料、遞交、追進度</dd><dt>你提供</dt><dd>成績單、護照、英文成績</dd><dt>你拿到</dt><dd class=ap-yes>申請紀錄和補件提醒</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>高考生先看申請截止日，錯過要等一年。</p>",
+   {
+    "chips": [],
+    "group": "svc",
+    "id": "apply",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "註冊文件",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務 <i>Registration papers</i></span><span class=\"ap-v ok\">可代辦</span></p><p class=\"ap-en\">Transcripts and translation</p><div class=\"ap-tags\"><span>時數證明</span><span>認證翻譯</span><span>核對姓名</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>已拿到醫院聘用的</dd><dt>我們做</dt><dd>列清單、安排翻譯、核對每份文件</dd><dt>你提供</dt><dd>證書原件掃描、學校聯絡方式</dd><dt>你拿到</dt><dd class=ap-yes>齊全的送件文件包</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>註冊由醫院遞交，我們只負責把文件備齊。</p>",
+   {
+    "chips": [],
+    "group": "svc",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "他國對比",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">服務 <i>Compare countries</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">UK, Ireland and others</p><div class=\"ap-tags\"><span>英國</span><span>愛爾蘭</span><span>德國</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合誰</dt><dd>新加坡薪資或身份不合心意的</dd><dt>我們做</dt><dd>比較考試、薪資、家屬和永居</dd><dt>你提供</dt><dd>家庭計劃、預算、英文程度</dd><dt>你拿到</dt><dd class=ap-yes>一頁對比和建議次序</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>重視帶家屬和永居的，先看英國和愛爾蘭。</p>",
+   {
+    "chips": [],
+    "group": "svc",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ]
+ ],
+ "review": {
+  "date": "2026-12-27",
+  "peerReferences": [
+   {
+    "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
+    "scope": "英國課程、選校、入學與職涯的編排。"
+   },
+   {
+    "url": "https://www.acic.com.tw/Nursing%20Regional.cfm",
+    "scope": "護理課程背景分類、院校與抵免問題，沿用本次總覽修訂已閱讀記錄。"
+   },
+   {
+    "url": "https://www.urwinner.net/agent/US/mcphsnursing.htm",
+    "scope": "美國第二學位、先修課與文件分類；不採其考照、薪酬與移民宣傳。"
+   },
+   {
+    "url": "https://educaregermany.de/faq-haufig-gestellte-fragen/",
+    "scope": "德國護理培訓、語言及抵埗支援的服務分類；不採其報價。"
+   }
+  ],
+  "officialSources": [
+   {
+    "label": "海外申請",
+    "url": "https://www.snb.gov.sg/for-professionals/becoming-a-nurse-or-midwife/apply-for-registration-enrolment/foreign-trained-nurses-midwives/"
+   },
+   {
+    "label": "護理局",
+    "url": "https://www.snb.gov.sg/"
+   },
+   {
+    "label": "工作准證",
+    "url": "https://www.mom.gov.sg/passes-and-permits/s-pass/eligibility"
+   }
+  ],
+  "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
+ },
+ "summaryZh": "國內護士和護理生去新加坡：註冊護士與登記護士怎麼選，三條赴新路線和自費讀書，護理局註冊條件、執照考試與規費，2027 年 S 準證薪資線，薪資和永居。"
 }
