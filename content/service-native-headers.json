@@ -342,6 +342,14 @@
     "height": 600,
     "file": "zh/nursing/singapore/index.html"
   },
+  "/zh/services/china-art-internship/": {
+    "title": "藝術實習",
+    "image": "/assets/social/china-art-internship-share-20261227.png",
+    "version": "v=20261227",
+    "width": 1200,
+    "height": 600,
+    "file": "zh/services/china-art-internship/index.html"
+  },
   "/zh/services/netherlands-job-search/": {
     "title": "荷蘭求職",
     "image": "/assets/social/netherlands-job-search-share-20261226b.png",
@@ -1262,12 +1270,12 @@
   },
   "/zh/services/internship-coaching/": {
     "title": "實習陪跑",
-    "image": "/assets/social/internship-coaching-share-20261124.png",
-    "version": "v=20261124-us-style",
+    "image": "/assets/social/internship-coaching-share-20261227.png",
+    "version": "v=20261227",
     "width": 1200,
     "height": 600,
     "file": "zh/services/internship-coaching/index.html",
-    "previousImage": "/assets/social/native-internship-coaching-20261030.png"
+    "previousImage": "/assets/social/internship-coaching-share-20261124.png"
   },
   "/zh/services/japan-employment-preparation/": {
     "title": "日本就業",

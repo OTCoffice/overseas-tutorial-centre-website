@@ -48,6 +48,7 @@ const careerRows = [
     ["政府交流","/zh/services/uk-government-authorised-exchange/","UKVI 31 項認可計劃：實習、研究、專業培訓、擔保機構與申請步驟。"],
     ["農業實習","/zh/services/europe-agriculture-internship/","丹麥、德國接收渠道、農場案例、薪酬食宿與申請支援。"],
     ["藝文實習","/zh/services/museum-gallery-internship/","博物館、美術館、畫廊、拍賣行實習和義工導賞：香港為主，附待遇、資格與截止日。"],
+    ["藝術實習","/zh/services/china-art-internship/","江浙滬及海外藝術類實習渠道，簡歷、作品集與代投服務。"],
     ["新傳實習","/zh/services/media-remote-internship/","新聞與傳播類遠程實踐；項目費 £150，任務及時數報名前確認。"],
     ["法國學徒制","/zh/services/france-apprenticeship/","帶薪學徒課程、申請條件與找雇主的步驟。"]
   ]],

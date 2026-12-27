@@ -1,0 +1,636 @@
+{
+ "slug": "china-art-internship",
+ "path": "/zh/services/china-art-internship/",
+ "name": "藝術實習",
+ "sub": "江浙滬及海外藝術實習・簡歷作品集代辦",
+ "summary": "江浙滬藝術類校外實習：美術館、畫廊、遊戲公司等招聘渠道和投遞方法，中英文簡歷、作品集、代投及面試陪練。",
+ "audience": "想找校外實習的藝術、設計、動畫、傳媒類大學生。",
+ "items": [
+  [
+   "簡歷改寫",
+   "中英文、按崗位。"
+  ],
+  [
+   "作品整理",
+   "選件、排版。"
+  ],
+  [
+   "代為投遞",
+   "清單與紀錄。"
+  ],
+  [
+   "面試陪練",
+   "講清作品。"
+  ]
+ ],
+ "materials": "專業、年級、城市、可實習時間、現有簡歷和作品。",
+ "english": "ART INTERNSHIPS IN SHANGHAI, JIANGSU AND ZHEJIANG",
+ "line": "Resume · Portfolio",
+ "related": "/zh/services/internship-coaching/",
+ "relatedName": "全球實習",
+ "titleZh": "國內藝術類實習｜江浙滬招聘渠道、簡歷與作品集代辦｜海外督導 OTC",
+ "shareImageZh": "/assets/social/china-art-internship-share-20261227.png",
+ "socialImageVersion": "v=20261227",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-27",
+ "feeScope": "初步諮詢免費。簡歷、作品集、代投、面試陪練按內容評估報價，開始前書面列明。OTC 不賣崗位、不保證錄取。",
+ "thirdPartyCosts": "交通、住宿、保險等由本人承擔。",
+ "outcomes": "是否錄用由用人單位決定。",
+ "intro": "藝術類實習拼的是簡歷和作品集。OTC 按崗位改中英文簡歷、整理作品集、寫投遞信、代投和陪練面試，評估報價。幾個同學一起找，每人單獨做一套、分開投。招聘信息會變，標「舊公告」的先發郵件確認。",
+ "cards": [
+  [
+   "簡歷服務",
+   "中文簡歷",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Resume</i></span><span class=\"ap-v ok\">主推</span></p><p class=\"ap-en\">Chinese resume</p><div class=\"ap-tags\"><span>一頁</span><span>按崗位</span><span>藝術生</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>投美術館、畫廊、設計公司、遊戲公司</dd><dt>我們做</dt><dd>把課程作業、展覽、比賽、社團經歷改寫成崗位看得懂的成果</dd><dt>需提供</dt><dd>現有簡歷或經歷清單、目標崗位</dd><dt>拿到</dt><dd>一頁中文簡歷，可改的原檔</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>藝術生常把簡歷寫成課程表；招聘的人要看做過什麼、用什麼工具、負責哪一步。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "英文簡歷",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>CV</i></span><span class=\"ap-v ok\">主推</span></p><p class=\"ap-en\">English CV</p><div class=\"ap-tags\"><span>外資畫廊</span><span>國際機構</span><span>留學</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>投國際畫廊、外資公司，或之後要留學</dd><dt>我們做</dt><dd>按英文履歷寫法重寫，不是逐句翻譯</dd><dt>需提供</dt><dd>中文經歷、英文成績（如有）</dd><dt>拿到</dt><dd>一頁英文簡歷</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>部分畫廊要求英文溝通，附英文簡歷更穩。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "作品集",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Portfolio</i></span><span class=\"ap-v ok\">主推</span></p><p class=\"ap-en\">Portfolio</p><div class=\"ap-tags\"><span>選件</span><span>排版</span><span>網站</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>作品有但很散、不知放哪些</dd><dt>我們做</dt><dd>按目標崗位挑作品、排順序、寫說明；需要的另建個人作品網站</dd><dt>需提供</dt><dd>原圖、影片、每件的分工說明</dd><dt>拿到</dt><dd>投遞用 PDF 作品集，另可加網頁版</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>設計、原畫、動畫崗位先看作品再看簡歷。現有作品整理一下就能投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "崗位改版",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Versions</i></span><span class=\"ap-v ok\">必做</span></p><p class=\"ap-en\">Tailored versions</p><div class=\"ap-tags\"><span>策展</span><span>設計</span><span>遊戲</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>同時投幾類崗位</dd><dt>我們做</dt><dd>一類崗位一個版本，關鍵詞對上招聘要求</dd><dt>需提供</dt><dd>想投的崗位連結</dd><dt>拿到</dt><dd>多個版本及使用說明</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一份簡歷投策展又投原畫，兩邊都不像。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "投遞信",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Email</i></span><span class=\"ap-v ok\">附送項</span></p><p class=\"ap-en\">Application email</p><div class=\"ap-tags\"><span>標題</span><span>正文</span><span>附件</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>發郵件投遞的崗位</dd><dt>我們做</dt><dd>寫郵件標題、正文和附件命名</dd><dt>需提供</dt><dd>到崗日期、每週天數、能做多久</dd><dt>拿到</dt><dd>可直接貼用的郵件模板</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>很多機構指定標題格式，寫錯容易被漏看。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "代投服務",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Apply</i></span><span class=\"ap-v tbd\">可委託</span></p><p class=\"ap-en\">Submissions</p><div class=\"ap-tags\"><span>找崗位</span><span>投遞</span><span>紀錄</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>課多、沒時間盯招聘</dd><dt>我們做</dt><dd>按城市和方向整理崗位清單並代為投遞</dd><dt>需提供</dt><dd>簡歷定稿、可實習時間</dd><dt>拿到</dt><dd>投遞紀錄表</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>代投不等於保錄取；用人單位自己決定。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "面試陪練",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Interview</i></span><span class=\"ap-v ok\">可加購</span></p><p class=\"ap-en\">Mock interview</p><div class=\"ap-tags\"><span>自我介紹</span><span>作品講述</span><span>追問</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>拿到面試、講作品容易卡</dd><dt>我們做</dt><dd>按崗位模擬問答，練三分鐘作品講述</dd><dt>需提供</dt><dd>招聘啟事、簡歷、作品集</dd><dt>拿到</dt><dd>問題清單和修改意見</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>面試常問某件作品裡哪一部分是本人做的，先想清楚。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "同學組團",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Group</i></span><span class=\"ap-v ok\">各做各的</span></p><p class=\"ap-en\">Group of friends</p><div class=\"ap-tags\"><span>各自版本</span><span>分開投</span><span>互不撞</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>幾個同學一起找實習</dd><dt>我們做</dt><dd>每人單獨做簡歷和作品集，按各自強項分配投遞方向</dd><dt>需提供</dt><dd>每人一份經歷清單</dd><dt>拿到</dt><dd>每人一套材料</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一單位一次收好幾個人很難，分開投中得快。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "簡歷服務",
+   "委託流程",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簡歷 <i>Steps</i></span><span class=\"ap-v ok\">先評估</span></p><p class=\"ap-en\">How it works</p><div class=\"ap-tags\"><span>傳資料</span><span>報價</span><span>交稿</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>適合</dt><dd>第一次委託</dd><dt>我們做</dt><dd>評估後書面列明內容、費用和時間，確認才開始</dd><dt>需提供</dt><dd>專業、年級、城市、現有簡歷</dd><dt>拿到</dt><dd>書面報價與交稿時間</dd><dt>費用</dt><dd><span class=\"ap-fee\">評估報價</span></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>資料發到 office@overseasuk.com，或加微信 overseasus。付款前先簽《資料保密承諾》。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E5%AF%A6%E7%BF%92%E7%B0%A1%E6%AD%B7"
+    }
+   }
+  ],
+  [
+   "實習機構",
+   "外灘美術",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">上海外灘美術館 <i></i></span><span class=\"ap-v ok\">長期招募</span></p><p class=\"ap-en\">Rockbund Art Museum</p><div class=\"ap-tags\"><span>上海</span><span>當代藝術</span><span>大三起</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>策展研究、公共項目、編輯出版、設計、媒體、運營等</dd><dt>要求</dt><dd>大三及以上或研究生</dd><dt>時間</dt><dd>6–12 個月，每週至少 3–4 天</dd><dt>投遞</dt><dd>hr@rockbundartmuseum.org，標題「姓名＋XX組實習生」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>投設計組要附作品集，編輯組附中英文文章。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rockbundartmuseum.org/join-us"
+    },
+    "more": "<p>招募頁寫長期招募，沒有列截止日期；要交自薦信、簡歷、成績單、身份證及學生證影本。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "當代藝館",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">上海當代藝術館 <i></i></span><span class=\"ap-v tbd\">舊公告</span></p><p class=\"ap-en\">MoCA Shanghai</p><div class=\"ap-tags\"><span>上海</span><span>策展</span><span>有津貼</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>策展、展覽執行實習</dd><dt>要求</dt><dd>本科及以上，藝術、傳媒、設計類優先</dd><dt>時間</dt><dd>每週至少 3 天，至少 3 個月；展覽執行津貼 100 元／天</dd><dt>投遞</dt><dd>artinfo@mocashanghai.org</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>約 2023 年公告，投前先發郵件確認還收不收。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看公告",
+     "href": "https://www.sohu.com/a/716408052_121124290"
+    },
+    "more": "<p>第三方轉載的招聘公告；實習滿 6 個月才可申請書面證明。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "龍美術館",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">上海龍美術館 <i></i></span><span class=\"ap-v tbd\">舊公告</span></p><p class=\"ap-en\">Long Museum</p><div class=\"ap-tags\"><span>上海</span><span>展覽</span><span>教育</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>展覽／教育、典藏研究、媒體、平面設計</dd><dt>要求</dt><dd>長期在上海；英文及藝術機構經驗優先</dd><dt>時間</dt><dd>每週 5 天，至少 3 個月</dd><dt>投遞</dt><dd>hr@thelongmuseum.org</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>全天崗，上課期間的同學不好排。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "http://www.thelongmuseum.org/page-366.html"
+    },
+    "more": "<p>館方實習生頁面的內容，未註明日期，投前先確認。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "藝術門",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">藝術門畫廊 <i></i></span><span class=\"ap-v tbd\">舊公告</span></p><p class=\"ap-en\">Pearl Lam Galleries</p><div class=\"ap-tags\"><span>上海黃浦</span><span>畫廊</span><span>英文</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>展覽項目和新媒體實習</dd><dt>要求</dt><dd>本科在讀起；傳媒、藝術設計、文史；英文溝通</dd><dt>時間</dt><dd>每週 3–4 天，3 個月以上</dd><dt>投遞</dt><dd>juliana@pearllamgalleries.com、moxian@pearllamgalleries.com</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要能獨立查藝術資料、整理英文文件。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看公告",
+     "href": "https://www.trueart.com/news/661889.html"
+    },
+    "more": "<p>藝術媒體轉載的招募公告，收件郵箱可能更換，先確認。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "貝浩登",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">貝浩登上海 <i></i></span><span class=\"ap-v tbd\">舊公告</span></p><p class=\"ap-en\">Perrotin Shanghai</p><div class=\"ap-tags\"><span>上海</span><span>國際畫廊</span><span>全職</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>畫廊實習崗位</dd><dt>要求</dt><dd>簡歷＋求職信，寫到崗時間和期望薪酬</dd><dt>時間</dt><dd>每週至少 5 天</dd><dt>投遞</dt><dd>shanghai@perrotin.com</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>求職信是硬要求，不要只丟簡歷。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看公告",
+     "href": "https://www.trueart.com/news/715776.html"
+    },
+    "more": "<p>藝術媒體轉載的招聘公告，約 2024 年，先確認。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "善怡藝術",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">善怡藝術 <i></i></span><span class=\"ap-v tbd\">舊公告</span></p><p class=\"ap-en\">ShinyArt</p><div class=\"ap-tags\"><span>上海</span><span>策展</span><span>平面</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>畫廊策展實習 1–2 名</dd><dt>要求</dt><dd>藝術管理、藝術史、純藝、視覺傳達在校生</dd><dt>時間</dt><dd>每週至少 3 天，4 個月以上</dd><dt>投遞</dt><dd>contact@shiny-art.net</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要會 Ai、Ps、PPT、Excel。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看公告",
+     "href": "https://www.everyart.cn/single/2885"
+    },
+    "more": "<p>2024 年 12 月公告，先確認是否仍招。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "疊紙遊戲",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">疊紙遊戲 <i></i></span><span class=\"ap-v ok\">寒假招募</span></p><p class=\"ap-en\">Papergames</p><div class=\"ap-tags\"><span>上海</span><span>美術類</span><span>動畫類</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>介面設計、3D 場景、分鏡、UI 動效、特效、角色原畫等</dd><dt>要求</dt><dd>美術或動畫相關，附作品</dd><dt>時間</dt><dd>2027 寒假實習</dd><dt>投遞</dt><dd>官網校招頁</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寒假找遊戲美術，先看這裡；崗位收滿會下架。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看崗位",
+     "href": "https://career.papegames.com/campus"
+    },
+    "more": "<p>2026-12-27 官網列有 2027 寒假實習的美術類與動畫 CG 類崗位，地點上海。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "南藝美館",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">南京藝術學院美術館 <i></i></span><span class=\"ap-v tbd\">限本校</span></p><p class=\"ap-en\">AMNUA</p><div class=\"ap-tags\"><span>南京</span><span>AIGC</span><span>視覺</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>影像製作、視頻剪輯、視覺設計助理</dd><dt>要求</dt><dd>公告寫面向本校招募</dd><dt>時間</dt><dd>以館方排班為準</dd><dt>投遞</dt><dd>按館方公告投遞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>南藝同學優先盯自家美術館。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看公告",
+     "href": "https://ms.lmmobile.cn/mobile/detail/2644.html"
+    },
+    "more": "<p>2025 年 4 月公告。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "美院就業",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中國美院就業網 <i></i></span><span class=\"ap-v ok\">校園渠道</span></p><p class=\"ap-en\">China Academy of Art careers</p><div class=\"ap-tags\"><span>杭州</span><span>雙選會</span><span>實習</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>就業及實習招聘信息、雙選會</dd><dt>要求</dt><dd>主要服務本校學生</dd><dt>時間</dt><dd>按學期發布</dd><dt>投遞</dt><dd>就業網及學院群</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>各校就業網都一樣：先看本校的，競爭比社會平台小。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看網站",
+     "href": "https://jiuye.caa.edu.cn/"
+    },
+    "more": "<p>中國美院曾在象山校區辦實習生招聘雙選會。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "實習僧",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">實習僧 <i></i></span><span class=\"ap-v ok\">綜合平台</span></p><p class=\"ap-en\">Shixiseng</p><div class=\"ap-tags\"><span>全國</span><span>藝術類</span><span>篩城市</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>美術館、畫廊、平面、藝術教育等實習</dd><dt>要求</dt><dd>看各崗位</dd><dt>時間</dt><dd>全年</dd><dt>投遞</dt><dd>平台直接投</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>按城市、每週天數篩，再逐個看公司。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看崗位",
+     "href": "https://www.shixiseng.com/interns?k=%E8%89%BA%E6%9C%AF&p=1"
+    },
+    "more": "<p>綜合實習招聘平台，崗位真偽和條件自行核實。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "藝術招聘",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">EveryArt 藝術招聘 <i></i></span><span class=\"ap-v ok\">行業社區</span></p><p class=\"ap-en\">EveryArt</p><div class=\"ap-tags\"><span>美術館</span><span>畫廊</span><span>策展</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>藝術機構招聘與實習公告</dd><dt>要求</dt><dd>看各公告</dd><dt>時間</dt><dd>全年</dd><dt>投遞</dt><dd>按公告郵箱投</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看發布日期，過期的不少。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看公告",
+     "href": "https://www.everyart.cn/tag/451"
+    },
+    "more": "<p>藝術行業社區的招聘話題。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "實習機構",
+   "直聘平台",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">BOSS 直聘 <i></i></span><span class=\"ap-v ok\">綜合平台</span></p><p class=\"ap-en\">BOSS Zhipin</p><div class=\"ap-tags\"><span>蘇州南京</span><span>杭州</span><span>在線聊</span></div><div class=\"ap-g\"><b>招聘信息</b><dl><dt>崗位</dt><dd>設計、美術、展覽類實習</dd><dt>要求</dt><dd>看各崗位</dd><dt>時間</dt><dd>全年</dd><dt>投遞</dt><dd>平台聊天投遞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>蘇州、南京、杭州的小公司多在這類平台招。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看網站",
+     "href": "https://www.zhipin.com/"
+    },
+    "more": "<p>要交錢、收押金、要求先培訓付費的一律不去。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "熱門方向",
+   "策展助理",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">策展 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Curatorial assistant</p><div class=\"ap-tags\"><span>研究</span><span>文案</span><span>布展</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>查資料、寫展覽文字、跟藝術家</dd><dt>投哪裡</dt><dd>美術館、畫廊</dd><dt>作品集</dt><dd>研究型短文、展覽方案</dd><dt>常用工具</dt><dd>Office、InDesign</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文字功夫是敲門磚。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "展覽執行",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">展覽 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Exhibition coordination</p><div class=\"ap-tags\"><span>現場</span><span>物料</span><span>協調</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>布撤展、清點、供應商聯絡</dd><dt>投哪裡</dt><dd>美術館、展覽公司</dd><dt>作品集</dt><dd>做過的展覽現場照片和分工</dd><dt>常用工具</dt><dd>CAD、SketchUp</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>肯跑現場的人容易留用。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "公共教育",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">公教 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Public programmes</p><div class=\"ap-tags\"><span>導覽</span><span>工作坊</span><span>活動</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>導覽、工作坊、親子活動</dd><dt>投哪裡</dt><dd>美術館、博物館</dd><dt>作品集</dt><dd>教案、活動記錄</dd><dt>常用工具</dt><dd>PPT、簡單設計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>表達清楚比作品更重要。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "平面設計",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">平面 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Graphic design</p><div class=\"ap-tags\"><span>海報</span><span>展覽物料</span><span>衍生品</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>海報、展簽、邀請函、周邊</dd><dt>投哪裡</dt><dd>美術館、品牌、設計公司</dd><dt>作品集</dt><dd>版式、系列海報、落地實物</dd><dt>常用工具</dt><dd>Ai、Ps、InDesign</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>放三到五個完整系列，勝過幾十張零散圖。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "介面設計",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">介面 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">UI design</p><div class=\"ap-tags\"><span>遊戲</span><span>應用</span><span>圖標</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>遊戲或應用介面、視覺海報</dd><dt>投哪裡</dt><dd>遊戲公司、互聯網公司</dd><dt>作品集</dt><dd>完整介面流程、圖標組</dd><dt>常用工具</dt><dd>Figma、Ps</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寫清解決什麼問題。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "角色原畫",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">原畫 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Character concept</p><div class=\"ap-tags\"><span>人設</span><span>立繪</span><span>Q版</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>人設、服裝、插圖</dd><dt>投哪裡</dt><dd>遊戲公司</dd><dt>作品集</dt><dd>立繪、三視圖、不同風格</dd><dt>常用工具</dt><dd>Ps、SAI</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遊戲公司看風格匹配，先看對方作品。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "動畫分鏡",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">動畫 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Animation and storyboard</p><div class=\"ap-tags\"><span>分鏡</span><span>3D</span><span>動效</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>分鏡、角色動畫、動效</dd><dt>投哪裡</dt><dd>遊戲、動畫公司</dd><dt>作品集</dt><dd>短片合集、分鏡頁</dd><dt>常用工具</dt><dd>Maya、AE、Unity</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>短片控制在一兩分鐘，最好的放最前。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "三維美術",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">三維 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">3D art</p><div class=\"ap-tags\"><span>場景</span><span>特效</span><span>燈光</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>場景、特效、燈光渲染</dd><dt>投哪裡</dt><dd>遊戲、影視公司</dd><dt>作品集</dt><dd>模型線框、渲染圖、引擎實機</dd><dt>常用工具</dt><dd>Maya、Blender、UE</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要放製作過程，不只成品。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "影像剪輯",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">影像 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Video editing</p><div class=\"ap-tags\"><span>拍攝</span><span>剪輯</span><span>短片</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>活動拍攝、短片剪輯</dd><dt>投哪裡</dt><dd>美術館、品牌、傳媒公司</dd><dt>作品集</dt><dd>成片合集、本人負責部分</dd><dt>常用工具</dt><dd>Pr、AE、剪映</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>標清拍攝、剪輯分別是誰做的。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "新媒體",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">運營 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Social media</p><div class=\"ap-tags\"><span>公眾號</span><span>小紅書</span><span>排版</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>寫稿、排版、做圖</dd><dt>投哪裡</dt><dd>藝術機構、品牌</dd><dt>作品集</dt><dd>寫過的推文、帳號數據</dd><dt>常用工具</dt><dd>排版工具、Ps</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有自己運營的帳號很加分。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "空間展陳",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">空間 <i>Direction</i></span><span class=\"ap-v ok\">可投</span></p><p class=\"ap-en\">Spatial design</p><div class=\"ap-tags\"><span>展陳</span><span>陳列</span><span>效果圖</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>展陳方案、效果圖、動線</dd><dt>投哪裡</dt><dd>展覽設計、裝飾公司</dd><dt>作品集</dt><dd>平面圖、效果圖、落地照</dd><dt>常用工具</dt><dd>CAD、SketchUp、3ds Max</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>環藝、建築、產品背景對口。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "熱門方向",
+   "藝術教育",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">教育 <i>Direction</i></span><span class=\"ap-v tbd\">分清崗位</span></p><p class=\"ap-en\">Art teaching</p><div class=\"ap-tags\"><span>少兒</span><span>課程</span><span>助教</span></div><div class=\"ap-g\"><b>方向速覽</b><dl><dt>做什麼</dt><dd>助教、備課、帶課</dd><dt>投哪裡</dt><dd>藝術培訓機構、活動中心</dd><dt>作品集</dt><dd>教案、學生作品示範</dd><dt>常用工具</dt><dd>PPT</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>崗位多，先問清是教學還是招生。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "投遞步驟",
+   "定好時間",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第一步 <i>Step</i></span><span class=\"ap-v ok\">照做</span></p><p class=\"ap-en\">Availability</p><div class=\"ap-tags\"><span>到崗日</span><span>每週天數</span><span>時長</span></div><div class=\"ap-g\"><b>步驟說明</b><dl><dt>做法</dt><dd>先寫清哪天到、每週幾天、做幾個月</dd><dt>要準備</dt><dd>課表、寒暑假日期</dd><dt>常見錯誤</dt><dd>只寫「有空就行」</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>時間寫得清楚的簡歷先被看。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "投遞步驟",
+   "列出清單",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第二步 <i>Step</i></span><span class=\"ap-v ok\">照做</span></p><p class=\"ap-en\">Shortlist</p><div class=\"ap-tags\"><span>城市</span><span>方向</span><span>十家起</span></div><div class=\"ap-g\"><b>步驟說明</b><dl><dt>做法</dt><dd>每人按方向列十家以上</dd><dt>要準備</dt><dd>招聘頁、郵箱、截止日</dd><dt>常見錯誤</dt><dd>只投一兩家就等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多投幾家，回覆才夠挑。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "投遞步驟",
+   "做好材料",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第三步 <i>Step</i></span><span class=\"ap-v ok\">照做</span></p><p class=\"ap-en\">Materials</p><div class=\"ap-tags\"><span>簡歷</span><span>作品集</span><span>成績單</span></div><div class=\"ap-g\"><b>步驟說明</b><dl><dt>做法</dt><dd>一頁簡歷＋精選作品集</dd><dt>要準備</dt><dd>學生證、成績單影本</dd><dt>常見錯誤</dt><dd>作品集太大發不出去</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>PDF 控制在 15MB 左右，檔名寫姓名和崗位。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "投遞步驟",
+   "發出投遞",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第四步 <i>Step</i></span><span class=\"ap-v ok\">照做</span></p><p class=\"ap-en\">Send</p><div class=\"ap-tags\"><span>標題</span><span>正文</span><span>附件</span></div><div class=\"ap-g\"><b>步驟說明</b><dl><dt>做法</dt><dd>按公告格式寫標題</dd><dt>要準備</dt><dd>姓名、組別、到崗時間</dd><dt>常見錯誤</dt><dd>群發同一封、漏附件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>正文三四句講清能做什麼。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "投遞步驟",
+   "面試跟進",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第五步 <i>Step</i></span><span class=\"ap-v ok\">照做</span></p><p class=\"ap-en\">Follow up</p><div class=\"ap-tags\"><span>回覆</span><span>作品講述</span><span>道謝</span></div><div class=\"ap-g\"><b>步驟說明</b><dl><dt>做法</dt><dd>一週沒回覆可禮貌跟一次</dd><dt>要準備</dt><dd>作品講述稿</dd><dt>常見錯誤</dt><dd>面試說不清分工</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>面完當天發一句道謝。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "投遞步驟",
+   "確認條件",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">第六步 <i>Step</i></span><span class=\"ap-v ok\">照做</span></p><p class=\"ap-en\">Agreement</p><div class=\"ap-tags\"><span>協議</span><span>保險</span><span>證明</span></div><div class=\"ap-g\"><b>步驟說明</b><dl><dt>做法</dt><dd>問清津貼、保險、實習證明</dd><dt>要準備</dt><dd>實習協議、學校表格</dd><dt>常見錯誤</dt><dd>做完才問能不能開證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要學校蓋章的，入職前先問。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "投遞步驟",
+   "避開陷阱",
+   "江浙滬",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">防騙 <i>Step</i></span><span class=\"ap-v no\">別碰</span></p><p class=\"ap-en\">Scams</p><div class=\"ap-tags\"><span>付費內推</span><span>假證明</span><span>押金</span></div><div class=\"ap-g\"><b>步驟說明</b><dl><dt>做法</dt><dd>只走官方渠道投遞</dd><dt>要準備</dt><dd>核實公司全稱</dd><dt>常見錯誤</dt><dd>花錢買實習、買證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>交錢包進大公司的別信；OTC 不賣崗位。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "查看報道",
+     "href": "https://www.chinanews.com/sh/2026/07-27/10666980.shtml"
+    },
+    "more": "<p>中國新聞網 2026 年 7 月報道付費內推實習的退費糾紛，部分企業也公開否認授權第三方收費招實習生。</p><p class=\"cd-src\">OTC 中文整理，核對日期 2026-12-27。</p>"
+   }
+  ],
+  [
+   "海外實習",
+   "古根漢威尼斯",
+   "義大利",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">義大利 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">Peggy Guggenheim Collection</p><div class=\"ap-tags\"><span>義大利</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>展廳、展覽、教育等美術館實務</dd><dt>條件</dt><dd>藝術、藝術史、博物館學相關背景；海外申請人網上直接申請</dd><dt>時間</dt><dd>分 1–5 月及 5–12 月兩期，按整月計</dd><dt>截止</dt><dd>5–12 月期 2026/11/29 已截止；1–5 月期按往年 9 月 20 日前後</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.guggenheim-venice.it/en/learn/international-fellowship-program/join-us-1/"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "大都會暑期",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">美國 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">The Metropolitan Museum of Art</p><div class=\"ap-tags\"><span>美國</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>各部門暑期實習</dd><dt>條件</dt><dd>大學二年級起及研究生；須有合法美國工作身份（J-1 經認可機構，館方不擔保）</dd><dt>時間</dt><dd>2027 年夏季 10 週</dd><dt>截止</dt><dd>2027/1/13（美東下午 5 時）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.metmuseum.org/opportunities/internships/faq"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "M+ 畢業實習",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">M+ 博物館</p><div class=\"ap-tags\"><span>香港</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>策展、藏品、公教等部門</dd><dt>條件</dt><dd>須香港永久居民；藝術、設計史、建築、電影等相關學位</dd><dt>時間</dt><dd>每年 9 月至翌年 8 月</dd><dt>截止</dt><dd>以官網招募為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.mplus.org.hk/en/join-the-team/m-internship/"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "新加坡美館",
+   "新加坡",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">National Gallery Singapore</p><div class=\"ap-tags\"><span>新加坡</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>策展、公教、觀眾拓展等</dd><dt>條件</dt><dd>在讀學生；外國人須另辦實習准證</dd><dt>時間</dt><dd>3–6 個月；5/6 月或 8/9 月開始</dd><dt>截止</dt><dd>5/6 月批次 1–2 月開放申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nationalgallery.sg/sg/en/about/careers-and-internships/internships.html"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "亞洲藝術文獻",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">Asia Art Archive 亞洲藝術文獻庫</p><div class=\"ap-tags\"><span>香港</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>檔案、研究、藝術史料整理</dd><dt>條件</dt><dd>本地及國際本科生、研究生</dd><dt>時間</dt><dd>30 天或 45 天；春、夏兩季</dd><dt>截止</dt><dd>每年 1 月、5 月公開招募</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://aaa.org.hk/en/about/Internships"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "OMA 建築",
+   "荷蘭",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">荷蘭 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">OMA 鹿特丹事務所</p><div class=\"ap-tags\"><span>荷蘭</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>建築設計、模型與渲染</dd><dt>條件</dt><dd>建築相關在讀或應屆；作品集、Rhino、AutoCAD；歐盟以外須另辦許可</dd><dt>時間</dt><dd>全職</dd><dt>截止</dt><dd>按批次滾動</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://omajobs.career.softgarden.de/jobs/52191464/Internship-Architecture/"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "拳頭插畫",
+   "遠程",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">遠程 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">Riot Games</p><div class=\"ap-tags\"><span>遠程</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>聯盟戰棋宣傳插畫</dd><dt>條件</dt><dd>2028 年畢業；須可在居住國合法工作；附作品集</dd><dt>時間</dt><dd>2027 年夏季 12 週</dd><dt>截止</dt><dd>2027/1/4（太平洋時間 23:59）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.riotgames.com/en/work-with-us/job/8356873?gh_jid=8356873"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "教科文組織",
+   "多國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">多國 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">UNESCO</p><div class=\"ap-tags\"><span>多國</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>教育、文化、科學、傳訊等部門</dd><dt>條件</dt><dd>20 歲以上；本科三年級起、碩博或畢業 12 個月內；英或法語</dd><dt>時間</dt><dd>1–6 個月</dd><dt>截止</dt><dd>人才庫按年開放，以官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://careers.unesco.org/"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "威尼斯雙年展",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">英國 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">British Council × esea contemporary</p><div class=\"ap-tags\"><span>英國</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>在威尼斯英國館任展覽大使並做個人研究</dd><dt>條件</dt><dd>英國的新晉創意人士，18 歲以上</dd><dt>時間</dt><dd>2027 年 5–11 月其中 30 天</dd><dt>截止</dt><dd>以公告為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.eseacontemporary.org/about"
+    }
+   }
+  ],
+  [
+   "海外實習",
+   "蓋蒂研究生",
+   "美國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">美國 <i>Overseas</i></span><span class=\"ap-v tbd\">留意條件</span></p><p class=\"ap-en\">Getty</p><div class=\"ap-tags\"><span>美國</span><span>藝術類</span></div><div class=\"ap-g\"><b>項目速覽</b><dl><dt>做什麼</dt><dd>策展、保護、研究等 12 個月實習</dd><dt>條件</dt><dd>在讀研究生或近年研究生畢業；不限國籍，海外者須符合 J-1</dd><dt>時間</dt><dd>全職約 12 個月</dd><dt>截止</dt><dd>2027–28 期已截止，下期秋季留意</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先核對國籍和工作許可，再投。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.getty.edu/projects/graduate-internships/"
+    }
+   }
+  ]
+ ],
+ "summaryZh": "江浙滬藝術類校外實習：美術館、畫廊、遊戲公司等招聘渠道和投遞方法，中英文簡歷、作品集、代投及面試陪練。"
+}
