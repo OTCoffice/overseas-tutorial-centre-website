@@ -1697,12 +1697,12 @@
 "zh": "普林斯頓大學",
 "en": "Princeton University",
 "qs": "27",
-"st": "q",
-"entry": "",
-"credit": "",
-"grade": "",
-"note": "",
-"url": "https://admission.princeton.edu/"
+"st": "n",
+"entry": "只收秋季；多入二年級，讀滿兩年可能入三年級",
+"credit": "要有一年全日制可轉學分；官網未列上限",
+"grade": "由學院審核",
+"note": "主修要求一般不能用轉學分抵；已有學士學位不收",
+"url": "https://admission.princeton.edu/transfer-students"
 }
 ]
 },
@@ -1935,12 +1935,12 @@
 "zh": "萊斯大學",
 "en": "Rice University",
 "qs": "",
-"st": "q",
-"entry": "",
-"credit": "",
-"grade": "",
-"note": "",
-"url": "https://www.rice.edu/"
+"st": "p",
+"entry": "秋季、春季",
+"credit": "至少 12 學分；在校至少讀四個學期",
+"grade": "近期平均 3.2，錄取者多在 3.5 以上",
+"note": "秋季 3 月 15 日截止，春季 10 月 15 日截止；音樂學院只收秋季",
+"url": "https://admission.rice.edu/apply/transfer-applicants"
 },
 {
 "zh": "東北大學（波士頓）",
@@ -2209,23 +2209,23 @@
 "zh": "喬治亞理工學院",
 "en": "Georgia Institute of Technology",
 "qs": "",
-"st": "q",
-"entry": "",
-"credit": "",
-"grade": "",
-"note": "",
-"url": "https://www.gatech.edu/"
+"st": "p",
+"entry": "按學期申請，國際生另有專頁",
+"credit": "至少 30 學期學分；美國以外的課要做學歷評估",
+"grade": "工程、計算機 3.3；其他學院 3.0",
+"note": "要先修完目標專業的指定課程和兩門英文寫作，托福雅思不能代替",
+"url": "https://admission.gatech.edu/transfer/application-requirements"
 },
 {
 "zh": "北卡羅來納大學教堂山分校",
 "en": "University of North Carolina at Chapel Hill",
 "qs": "",
-"st": "q",
-"entry": "",
-"credit": "",
-"grade": "",
-"note": "",
-"url": "https://www.unc.edu/"
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多轉 75 學分",
+"grade": "單科 C 或以上",
+"note": "海外課程要做逐科學歷評估",
+"url": "https://admissions.unc.edu/faqs/how-will-my-courses-transfer/"
 }
 ]
 },
@@ -2482,12 +2482,12 @@
 "zh": "多倫多都會大學",
 "en": "Toronto Metropolitan University",
 "qs": "",
-"st": "q",
-"entry": "",
-"credit": "",
-"grade": "",
-"note": "",
-"url": "https://www.torontomu.ca/"
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多抵一半，至少一半在本校讀",
+"grade": "大學課 60% 或 C-；學院課 70% 或 B-",
+"note": "十年前的課要由學院個別審核",
+"url": "https://www.torontomu.ca/transfer-credits/policies-terms/"
 },
 {
 "zh": "安大略理工大學",
@@ -2650,12 +2650,12 @@
 "zh": "溫尼伯大學",
 "en": "University of Winnipeg",
 "qs": "",
-"st": "q",
-"entry": "",
-"credit": "",
-"grade": "",
-"note": "",
-"url": "https://www.uwinnipeg.ca/"
+"st": "y",
+"entry": "按學分定年級",
+"credit": "最多轉 60 學分",
+"grade": "原校學業狀態良好；官網頁未列分數線",
+"note": "課程資料要在錄取後四個月內交齊",
+"url": "https://www.uwinnipeg.ca/future-student/requirements/transfer.html"
 }
 ]
 },
