@@ -10,7 +10,7 @@
  "socialImageSource": "share-only",
  "socialTitleZh": "港碩申請",
  "name": "港碩申請",
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "programmes": [
   {
    "id": "gba-cs-hku",
@@ -2858,6 +2858,172 @@
    "chips": [
     "2027/28 入學"
    ]
+  },
+  {
+   "id": "env-hku",
+   "subject": "environment",
+   "region": "香港大學 · HKU",
+   "badge": "環境管理",
+   "code": "港大",
+   "title": "環境管理",
+   "en": "MSc in Environmental Management",
+   "focus": "本科不限學科，想從環境技術轉向管理、政策或企業可持續崗位，可先看這個。",
+   "intro": "跨院系授課碩士，接受任何學科的學士學位；全日制一年，兼讀兩年。",
+   "chips": [
+    "環境管理"
+   ],
+   "facts": [
+    [
+     "學費",
+     "HK$210,000（2027-28 全日制）"
+    ],
+    [
+     "入學",
+     "任何學科學士"
+    ],
+    [
+     "語言",
+     "雅思 6（單項不低於 5.5）；托福 80"
+    ],
+    [
+     "非本地截止",
+     "2027 年 4 月 30 日"
+    ]
+   ],
+   "url": "https://www.scifac.hku.hk/prospective/tpg/EnvMan",
+   "details": [
+    [
+     "準備方向",
+     "挑一個做過的環境調查或課程設計，寫清楚自己負責哪一部分，想解決什麼管理問題。"
+    ]
+   ],
+   "sources": [
+    [
+     "港大理學院課程頁",
+     "https://www.scifac.hku.hk/prospective/tpg/EnvMan"
+    ]
+   ],
+   "checked": "2026-12-28",
+   "uni": {
+    "zh": "香港大學 · 環境管理",
+    "en": "The University of Hong Kong · MSc in Environmental Management",
+    "qs": 11,
+    "fee": "HK$210,000（2027-28 全日制）",
+    "score": "任何學科學士",
+    "lang": "雅思 6（單項不低於 5.5）；托福 80"
+   }
+  },
+  {
+   "id": "env-hkust",
+   "subject": "environment",
+   "region": "香港科技大學 · HKUST",
+   "badge": "可持續發展",
+   "code": "科大",
+   "title": "環境科學與可持續發展",
+   "en": "MSc in Environmental Science, Management and Sustainability",
+   "focus": "想兼顧環境科學和管理，往可持續發展、環境顧問方向走。",
+   "intro": "科大環境及可持續發展學部開辦，修讀期全日制 1 至 1.5 年。非本地申請 2027 年 6 月 1 日截止，滾動審核。",
+   "chips": [
+    "可持續發展"
+   ],
+   "facts": [
+    [
+     "學費",
+     "HK$198,000（全期）"
+    ],
+    [
+     "入學",
+     "認可學士（二等榮譽或同等）"
+    ],
+    [
+     "語言",
+     "雅思 6.5（單項不低於 5.5）；托福 80（2026 年 1 月 21 日起考的按新制 4.5）"
+    ],
+    [
+     "非本地截止",
+     "2027 年 6 月 1 日"
+    ]
+   ],
+   "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-evsm",
+   "details": [
+    [
+     "提醒",
+     "家中考試版本的語言成績不接受；本科全英授課可查豁免。"
+    ]
+   ],
+   "sources": [
+    [
+     "科大課程目錄",
+     "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-evsm"
+    ]
+   ],
+   "checked": "2026-12-28",
+   "uni": {
+    "zh": "香港科技大學 · 環境科學與可持續發展",
+    "en": "The Hong Kong University of Science and Technology · MSc in Environmental Science, Management and Sustainability",
+    "qs": 33,
+    "fee": "HK$198,000（全期）",
+    "score": "認可學士（二等榮譽或同等）",
+    "lang": "雅思 6.5（單項不低於 5.5）；托福 80（2026 年 1 月 21 日起考的按新制 4.5）"
+   }
+  },
+  {
+   "id": "env-polyu",
+   "subject": "environment",
+   "region": "香港理工大學 · PolyU",
+   "badge": "環境工程",
+   "code": "理大",
+   "title": "環境管理及工程",
+   "en": "MSc in Environmental Management and Engineering",
+   "focus": "想留在工程線，做污染治理、環保工程方向。",
+   "intro": "須修 31 學分，全日制通常一年。要求環境工程、土木、化工、屋宇設備、機械工程、應用科學或同等的榮譽學士。",
+   "chips": [
+    "環境工程"
+   ],
+   "facts": [
+    [
+     "學費",
+     "約 HK$240,000（每學分 HK$8,000，2027 入學）"
+    ],
+    [
+     "入學",
+     "環境工程或相關理工科榮譽學士"
+    ],
+    [
+     "語言",
+     "雅思 6；托福 80"
+    ],
+    [
+     "非本地截止",
+     "2027 年 2 月 25 日"
+    ]
+   ],
+   "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/31078-efm-epm",
+   "details": [
+    [
+     "提醒",
+     "環境生態工程本科先拿課程表對照先修要求，收不收由學系審核。"
+    ],
+    [
+     "學費算法",
+     "31 學分中 1 學分的學術誠信科目免費，按 30 學分計約 HK$240,000。"
+    ]
+   ],
+   "sources": [
+    [
+     "理大課程頁",
+     "https://www.polyu.edu.hk/study/pg/tpg/2027/31078-efm-epm"
+    ]
+   ],
+   "checked": "2026-12-28",
+   "uni": {
+    "zh": "香港理工大學 · 環境管理及工程",
+    "en": "The Hong Kong Polytechnic University · MSc in Environmental Management and Engineering",
+    "qs": 50,
+    "fee": "約 HK$240,000（每學分 HK$8,000，2027 入學）",
+    "score": "環境工程或相關理工科榮譽學士",
+    "lang": "雅思 6；托福 80"
+   }
   }
  ],
  "guide": [
