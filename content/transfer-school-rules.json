@@ -1,5 +1,5 @@
 {
-"checked": "2026-12-27",
+"checked": "2026-12-28",
 "countries": [
 {
 "id": "uk",
@@ -1952,6 +1952,196 @@
 "grade": "",
 "note": "",
 "url": "https://www.northeastern.edu/"
+},
+{
+"zh": "利哈伊大學",
+"en": "Lehigh University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "按修過課程逐門認定",
+"grade": "不設最低分；有競爭力約 3.25 以上",
+"note": "不要求 SAT／ACT",
+"url": "https://www2.lehigh.edu/admissions/transfer-students"
+},
+{
+"zh": "維拉諾瓦大學",
+"en": "Villanova University",
+"qs": "",
+"st": "p",
+"entry": "入學前須讀滿一年全日制",
+"credit": "多數最多抵 60 學分",
+"grade": "建議 GPA 3.0 以上",
+"note": "秋季截止 3 月 15 日；護理學院不收轉學",
+"url": "https://www.villanova.edu/university/undergraduate-admission/applying-to-villanova/transfer-applicants.html"
+},
+{
+"zh": "杜蘭大學",
+"en": "Tulane University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "要有英語寫作和較高階數學課",
+"grade": "GPA 3.0 或以上",
+"note": "修課組合看得很重",
+"url": "https://admission.tulane.edu/transfer"
+}
+]
+},
+{
+"id": "us-lac",
+"label": "文理學院",
+"desc": "只辦本科的小型名校，不參加 QS 綜合排名",
+"schools": [
+{
+"zh": "威廉姆斯學院",
+"en": "Williams College",
+"qs": "",
+"st": "n",
+"entry": "名額很少",
+"credit": "轉入學分可選擇放棄，多讀本校課",
+"grade": "競爭很高",
+"note": "3 月 3 日截止",
+"url": "https://www.williams.edu/admission-aid/apply/transfer/"
+},
+{
+"zh": "波莫納學院",
+"en": "Pomona College",
+"qs": "",
+"st": "n",
+"entry": "入學前讀滿一年全日制",
+"credit": "按課程認定",
+"grade": "競爭很高",
+"note": "2027 秋季 2 月 15 日截止",
+"url": "https://www.pomona.edu/node/3980"
+},
+{
+"zh": "斯沃斯莫爾學院",
+"en": "Swarthmore College",
+"qs": "",
+"st": "n",
+"entry": "只收秋季",
+"credit": "按課程認定",
+"grade": "競爭很高",
+"note": "4 月 1 日截止",
+"url": "https://www.swarthmore.edu/admissions-aid/apply-a-transfer-student"
+},
+{
+"zh": "鮑登學院",
+"en": "Bowdoin College",
+"qs": "",
+"st": "n",
+"entry": "只收秋季",
+"credit": "按課程認定",
+"grade": "競爭很高",
+"note": "2027 秋季 3 月 1 日截止",
+"url": "https://www.bowdoin.edu/admissions/apply/transfers"
+},
+{
+"zh": "瓦薩學院",
+"en": "Vassar College",
+"qs": "",
+"st": "p",
+"entry": "大一第一學期起可申請",
+"credit": "至少在本校讀四個全日制學期",
+"grade": "只認文理類課程",
+"note": "名額少",
+"url": "https://www.vassar.edu/admission/apply/transfer/"
+},
+{
+"zh": "衛斯理安大學",
+"en": "Wesleyan University",
+"qs": "",
+"st": "p",
+"entry": "讀滿一年、不超過兩年",
+"credit": "最少 6、最多 16 個本校學分",
+"grade": "按課程認定",
+"note": "申請時不申請助學金，第一年不能領",
+"url": "https://www.wesleyan.edu/admission/undergraduate-admission/transfer.html"
+},
+{
+"zh": "漢密爾頓學院",
+"en": "Hamilton College",
+"qs": "",
+"st": "p",
+"entry": "秋季、春季都收",
+"credit": "按課程認定",
+"grade": "不設最低分；錄取生多在 3.33 以上",
+"note": "秋季 3 月 15 日、春季 11 月 1 日截止",
+"url": "https://www.hamilton.edu/admission/apply/transfer"
+},
+{
+"zh": "里德學院",
+"en": "Reed College",
+"qs": "",
+"st": "p",
+"entry": "秋季、春季都收",
+"credit": "按課程認定",
+"grade": "整體評審",
+"note": "秋季優先 3 月 1 日、常規 5 月 1 日",
+"url": "https://www.reed.edu/admission-aid/how-to-apply/transfer/"
+},
+{
+"zh": "華盛頓與李大學",
+"en": "Washington and Lee University",
+"qs": "",
+"st": "p",
+"entry": "滾動放榜",
+"credit": "按課程認定",
+"grade": "整體評審",
+"note": "2026 屆截止 5 月 15 日",
+"url": "https://www.wlu.edu/admissions/apply/transfer-applicants"
+}
+]
+},
+{
+"id": "us-wom",
+"label": "女子學院",
+"desc": "只收女生；國際轉學限制多，要先看清",
+"schools": [
+{
+"zh": "韋爾斯利學院",
+"en": "Wellesley College",
+"qs": "",
+"st": "n",
+"entry": "24 歲以下國際大學生要按大一新生申請",
+"credit": "不能按轉學生申請",
+"grade": "—",
+"note": "中港澳台大學在讀生要特別注意",
+"url": "https://www.wellesley.edu/admission-aid/apply/transfer-and-davis-degree-program-applicants"
+},
+{
+"zh": "史密斯學院",
+"en": "Smith College",
+"qs": "",
+"st": "p",
+"entry": "一般要在北美大學在讀",
+"credit": "超過 64 個可轉學分不收",
+"grade": "按課程認定",
+"note": "秋季 3 月 1 日截止",
+"url": "https://smith.edu/node/4471"
+},
+{
+"zh": "巴納德學院",
+"en": "Barnard College",
+"qs": "",
+"st": "y",
+"entry": "秋季、春季都收",
+"credit": "須有 24–60 個可轉學分",
+"grade": "少於 24 學分按大一申請",
+"note": "秋季 3 月 1 日截止",
+"url": "https://barnard.edu/transfer-applicants"
+},
+{
+"zh": "布林莫爾學院",
+"en": "Bryn Mawr College",
+"qs": "",
+"st": "p",
+"entry": "只收秋季",
+"credit": "最多 16 個單位；至少在本校讀兩年",
+"grade": "整體評審",
+"note": "3 月 1 日截止",
+"url": "https://brynmawr.edu/admissions-aid/how-apply/transfer-students"
 }
 ]
 },
@@ -2014,6 +2204,112 @@
 "grade": "七門指定課要 C 或以上",
 "note": "寫明鼓勵社區大學以外的學生申請",
 "url": "https://admissions.ucsc.edu/transfer-admission-requirements"
+},
+{
+"zh": "加州大學洛杉磯分校",
+"en": "UCLA",
+"qs": "49",
+"st": "p",
+"entry": "大三，只收秋季",
+"credit": "春季結束前修滿 60 學期學分",
+"grade": "非加州生最低 GPA 2.8，實際競爭遠高於此",
+"note": "不參加 UC 轉學保證（TAG）",
+"url": "https://admission.ucla.edu/apply/transfer/transfer-requirements"
+},
+{
+"zh": "加州大學聖地牙哥分校",
+"en": "UC San Diego",
+"qs": "",
+"st": "p",
+"entry": "大三",
+"credit": "至少 60 學期學分（90 學季學分）",
+"grade": "最低 GPA 3.0，錄取生多數更高",
+"note": "不參加 TAG；不與加州社區大學以外簽銜接協議",
+"url": "https://www.admissions.ucsd.edu/transfer/application-requirements.html"
+},
+{
+"zh": "加州大學聖塔芭芭拉分校",
+"en": "UC Santa Barbara",
+"qs": "",
+"st": "p",
+"entry": "大三",
+"credit": "至少 60 學期學分",
+"grade": "TAG 要求 GPA 3.4，部分理科另有要求",
+"note": "TAG 只限加州社區大學學生",
+"url": "https://admission.universityofcalifornia.edu/_assets/files/transfer-requirements/updated_202728-tag-matrix_ada.pdf"
+}
+]
+},
+{
+"id": "us-csu",
+"label": "加州州大",
+"desc": "CSU 系統：60 學分升大三是主路",
+"schools": [
+{
+"zh": "長堤州立大學",
+"en": "Cal State Long Beach",
+"qs": "",
+"st": "y",
+"entry": "大三",
+"credit": "60 學期學分",
+"grade": "寫作、口語、思辨、數學四門要 C 以上",
+"note": "Cal State Apply 申請，另交補充表",
+"url": "https://www.csulb.edu/international/future-students/transfer-admissions-requirements"
+},
+{
+"zh": "北嶺州立大學",
+"en": "Cal State Northridge",
+"qs": "",
+"st": "y",
+"entry": "只收大三",
+"credit": "60 學期學分",
+"grade": "最低 GPA 2.0",
+"note": "現時不收低年級轉學",
+"url": "https://www.csun.edu/prospective-students/transfer/eligibility"
+},
+{
+"zh": "富勒頓州立大學",
+"en": "Cal State Fullerton",
+"qs": "",
+"st": "y",
+"entry": "只收大三",
+"credit": "60 學分，含 30 通識",
+"grade": "四門基礎課 C- 以上",
+"note": "不收低年級轉學",
+"url": "https://www.fullerton.edu/admissions/prospective-students/transfer.html"
+},
+{
+"zh": "洛杉磯州立大學",
+"en": "Cal State LA",
+"qs": "",
+"st": "y",
+"entry": "低年級和大三都收",
+"credit": "少於或滿 60 學分兩套要求",
+"grade": "熱門專業另有要求",
+"note": "Cal State Apply 申請",
+"url": "https://www.calstatela.edu/admissions/transfer/transfering-cal-state-la"
+},
+{
+"zh": "東灣州立大學",
+"en": "Cal State East Bay",
+"qs": "",
+"st": "y",
+"entry": "大三和低年級",
+"credit": "大三要 60 學分",
+"grade": "最低 GPA 2.0 起",
+"note": "護理要求更高",
+"url": "https://www.csueastbay.edu/iao/how-to-apply/transfer-undergraduate/admission-requirements.html"
+},
+{
+"zh": "聖貝納迪諾州立大學",
+"en": "Cal State San Bernardino",
+"qs": "",
+"st": "y",
+"entry": "大三",
+"credit": "境外大學修滿 60 學分可申請",
+"grade": "按 CSU 要求",
+"note": "英文翻譯件、資金證明、護照",
+"url": "https://www.csusb.edu/international-education/international-admissions/apply/upper-division-transfer-admissions"
 }
 ]
 },
@@ -2109,6 +2405,50 @@
 "grade": "",
 "note": "",
 "url": "https://www.indiana.edu/"
+},
+{
+"zh": "愛荷華大學",
+"en": "University of Iowa",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "滿 24 學期學分按大學成績審",
+"grade": "GPA 2.5 以上",
+"note": "少於 24 學分連高中成績一起看",
+"url": "https://admissions.uiowa.edu/future-students/international-transfer-student-admission"
+},
+{
+"zh": "愛荷華州立大學",
+"en": "Iowa State University",
+"qs": "540",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "至少 24 個可轉學分",
+"grade": "最低 GPA 2.25",
+"note": "部分專業和國際生標準更高",
+"url": "https://iastate.edu/admission-and-aid/admissions/transfer-students/transfer-requirements"
+},
+{
+"zh": "密蘇里大學",
+"en": "University of Missouri",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "按課程認定",
+"grade": "已修大學學分 GPA 2.5",
+"note": "錄取不等於進熱門專業",
+"url": "https://admissions.missouri.edu/apply/transfer/admission-requirements"
+},
+{
+"zh": "堪薩斯州立大學",
+"en": "Kansas State University",
+"qs": "",
+"st": "y",
+"entry": "按學分定年級",
+"credit": "按課程認定",
+"grade": "大學成績 GPA 2.0 起",
+"note": "工商科建議 2.5",
+"url": "https://www.k-state.edu/admissions/undergrad/manhattan/apply/international/requirements.html"
 }
 ]
 },
@@ -2226,6 +2566,61 @@
 "grade": "單科 C 或以上",
 "note": "海外課程要做逐科學歷評估",
 "url": "https://admissions.unc.edu/faqs/how-will-my-courses-transfer/"
+},
+{
+"zh": "紐約州立大學賓漢姆頓分校",
+"en": "Binghamton University",
+"qs": "",
+"st": "y",
+"entry": "秋季、春季都收",
+"credit": "C- 以上課程多數可轉",
+"grade": "最低 GPA 3.0",
+"note": "秋季優先 3 月 1 日、春季 11 月 15 日",
+"url": "https://www.binghamton.edu/admissions/apply/international/transfers.html"
+},
+{
+"zh": "紐約州立大學奧爾巴尼分校",
+"en": "University at Albany",
+"qs": "",
+"st": "y",
+"entry": "滾動錄取",
+"credit": "最多抵 90 學分",
+"grade": "按課程認定",
+"note": "提前 11 月 1 日、常規 3 月 1 日",
+"url": "https://www.albany.edu/international-admissions/steps-apply-international-undergraduate-student"
+},
+{
+"zh": "麻省大學阿默斯特分校",
+"en": "UMass Amherst",
+"qs": "",
+"st": "p",
+"entry": "國際生一般只收秋季",
+"credit": "要能直接進所選專業",
+"grade": "一般 GPA 2.7 以上",
+"note": "已在美國讀書者才考慮春季",
+"url": "https://www.umass.edu/admissions/international-transfer-applicants"
+},
+{
+"zh": "康涅狄格大學",
+"en": "University of Connecticut",
+"qs": "",
+"st": "p",
+"entry": "國際生不收春季",
+"credit": "至少 12 個可轉學分",
+"grade": "熱門專業另有先修",
+"note": "建議做成績單認證",
+"url": "https://admissions.uconn.edu/apply/international/transfer"
+},
+{
+"zh": "德拉瓦大學",
+"en": "University of Delaware",
+"qs": "",
+"st": "y",
+"entry": "秋季、春季都收",
+"credit": "按專業要求",
+"grade": "各專業最低分不同",
+"note": "秋季建議 6 月 1 日、春季 11 月 1 日前",
+"url": "https://www.udel.edu/apply/undergraduate-admissions/transfer-students/"
 }
 ]
 },
@@ -2310,6 +2705,397 @@
 "grade": "不設最低平均分",
 "note": "多數專業另有要求",
 "url": "https://admissions.utah.edu/apply/transfer-students/transfer-admission-standards/"
+},
+{
+"zh": "亞利桑那大學",
+"en": "University of Arizona",
+"qs": "",
+"st": "y",
+"entry": "滿 12 個可轉學分算轉學生",
+"credit": "有網上學分預查工具",
+"grade": "按年齡和專業定分數",
+"note": "22 歲以上最低 2.0",
+"url": "https://www.arizona.edu/admissions/undergraduate/transfer"
+},
+{
+"zh": "科羅拉多大學波德分校",
+"en": "University of Colorado Boulder",
+"qs": "",
+"st": "y",
+"entry": "不設最低轉學學分",
+"credit": "學分少會連高中成績看",
+"grade": "超過 36 學分的部分專業要先修課 3.0",
+"note": "熱門專業更嚴",
+"url": "https://www.colorado.edu/admissions/process/transfer/timeline/admissions-criteria"
+},
+{
+"zh": "華盛頓州立大學",
+"en": "Washington State University",
+"qs": "",
+"st": "y",
+"entry": "讀滿一年",
+"credit": "至少 27 學期學分",
+"grade": "國際轉學生 GPA 2.5",
+"note": "門檻清楚",
+"url": "https://ip.wsu.edu/future-students/about-wsu-programs/transfer-to-wsu/"
+}
+]
+}
+]
+},
+{
+"id": "us-path",
+"label": "美國通道",
+"groups": [
+{
+"id": "us-p-state",
+"label": "州內保送",
+"desc": "社區大學讀兩年，按州協議升本科",
+"schools": [
+{
+"zh": "加州大學轉學保證",
+"en": "UC TAG",
+"qs": "",
+"st": "path",
+"tag": "保證錄取",
+"url": "https://admission.universityofcalifornia.edu/_blocks/admission-requirements-blocks/transfer/202728-tag-matrix_ada.pdf",
+"rows": [
+[
+"適合",
+"加州社區大學學生（含 F-1）"
+],
+[
+"學校",
+"戴維斯、爾灣、默塞德、河濱、聖塔芭芭拉、聖克魯茲"
+],
+[
+"時間",
+"9 月 1–30 日遞 TAG"
+],
+[
+"注意",
+"伯克利、洛杉磯、聖地牙哥不參加"
+]
+]
+},
+{
+"zh": "加州大學最低門檻",
+"en": "UC junior transfer",
+"qs": "",
+"st": "path",
+"tag": "大三入讀",
+"url": "https://admission.universityofcalifornia.edu/counselors/_files/documents/presenting-yourself-on-the-uc-application-transfer.pdf",
+"rows": [
+[
+"學分",
+"60 學期學分（90 學季學分）"
+],
+[
+"成績",
+"非加州生 GPA 2.8、加州生 2.4"
+],
+[
+"課程",
+"指定七門課組合"
+],
+[
+"注意",
+"達標只是能審，不等於錄取"
+]
+]
+},
+{
+"zh": "加州州大升本",
+"en": "CSU upper-division",
+"qs": "",
+"st": "path",
+"tag": "大三入讀",
+"url": "https://www.calstate.edu/apply/transfer/Pages/upper-division-transfer.aspx/",
+"rows": [
+[
+"學分",
+"60 學分，含 30 通識"
+],
+[
+"必修",
+"寫作、口語、思辨、數學"
+],
+[
+"成績",
+"最低 2.0 起，非本州生更高"
+],
+[
+"注意",
+"熱門校區和專業另有分數線"
+]
+]
+},
+{
+"zh": "佛羅里達 2+2",
+"en": "Florida 2+2 Articulation",
+"qs": "",
+"st": "path",
+"tag": "保證升本",
+"url": "https://www.fldoe.org/schools/higher-ed/fl-college-system/dual-enroll-transfer/postsecondary-articulation.stml",
+"rows": [
+[
+"條件",
+"公立州立學院拿文學副學士"
+],
+[
+"保證",
+"進州立大學系統高年級"
+],
+[
+"通識",
+"36 學分整組承認"
+],
+[
+"注意",
+"不保證指定大學和熱門專業"
+]
+]
+},
+{
+"zh": "維吉尼亞保證錄取",
+"en": "Virginia GAA",
+"qs": "",
+"st": "path",
+"tag": "保證錄取",
+"url": "https://www.transfervirginia.org/guaranteed-admission-agreements",
+"rows": [
+[
+"條件",
+"州內社區大學副學士＋指定 GPA"
+],
+[
+"學校",
+"30 多所四年制院校"
+],
+[
+"例子",
+"維吉尼亞大學文理學院有協議"
+],
+[
+"注意",
+"每校分數和課程不同"
+]
+]
+},
+{
+"zh": "北卡銜接協議",
+"en": "North Carolina CAA",
+"qs": "",
+"st": "path",
+"tag": "大三身份",
+"url": "https://www.cfnc.org/plan-your-future/plan-for-college/transfer-student-planner/transfer-student-guarantees/",
+"rows": [
+[
+"條件",
+"社區大學拿 AA、AS 或 AFA"
+],
+[
+"保證",
+"大三身份、60–61 學分"
+],
+[
+"範圍",
+"北卡大學系統及參與私校"
+],
+[
+"注意",
+"專業仍要另審"
+]
+]
+},
+{
+"zh": "華盛頓直接轉學",
+"en": "Washington DTA",
+"qs": "",
+"st": "path",
+"tag": "學分打包",
+"url": "https://wsac.wa.gov/node/50",
+"rows": [
+[
+"條件",
+"社區大學 DTA 副學士"
+],
+[
+"效果",
+"公立本科通識基本完成"
+],
+[
+"國際生",
+"西華盛頓大學對合作社區大學有錄取保證"
+],
+[
+"注意",
+"理工另有 AS-T 路線"
+]
+]
+},
+{
+"zh": "麻省轉學計劃",
+"en": "MassTransfer",
+"qs": "",
+"st": "path",
+"tag": "州內銜接",
+"url": "https://www.mass.edu/masstransfer/",
+"rows": [
+[
+"適合",
+"麻省社區大學學生"
+],
+[
+"內容",
+"通識整組轉、部分專業直通"
+],
+[
+"查詢",
+"官網按學校和專業查協議"
+],
+[
+"注意",
+"不同專業條件不同"
+]
+]
+}
+]
+},
+{
+"id": "us-p-apply",
+"label": "申請手續",
+"desc": "轉學申請比新生多出的幾樣",
+"schools": [
+{
+"zh": "通用轉學申請",
+"en": "Common App for Transfer",
+"qs": "",
+"st": "path",
+"tag": "申請系統",
+"url": "https://www.commonapp.org/transfer",
+"rows": [
+[
+"用途",
+"一份資料投多所大學"
+],
+[
+"變動",
+"2027–2028 週期併入新系統"
+],
+[
+"提醒",
+"舊系統資料要自己匯出存底"
+],
+[
+"注意",
+"加州和部分州大用自己的系統"
+]
+]
+},
+{
+"zh": "院校報告",
+"en": "College Report",
+"qs": "",
+"st": "path",
+"tag": "現校出具",
+"url": "https://admissions.yale.edu/transfer-application-instructions",
+"rows": [
+[
+"內容",
+"現讀大學證明在讀和操行"
+],
+[
+"誰填",
+"學院或教務處人員"
+],
+[
+"交法",
+"由學校直接寄或發郵件"
+],
+[
+"注意",
+"提早找老師，假期會拖"
+]
+]
+},
+{
+"zh": "期中成績報告",
+"en": "Mid-Term Report",
+"qs": "",
+"st": "path",
+"tag": "在讀必交",
+"url": "https://admission.brown.edu/transfer/application-checklist",
+"rows": [
+[
+"內容",
+"本學期各科暫時成績"
+],
+[
+"誰填",
+"各校要求不同"
+],
+[
+"時間",
+"多在截止後一至兩個月"
+],
+[
+"注意",
+"成績下滑會影響錄取"
+]
+]
+},
+{
+"zh": "成績單認證",
+"en": "Credential evaluation",
+"qs": "",
+"st": "path",
+"tag": "境外生",
+"url": "https://admissions.uconn.edu/apply/international/transfer",
+"rows": [
+[
+"用途",
+"境外學分和成績換算"
+],
+[
+"要求",
+"有的必交，有的只建議"
+],
+[
+"準備",
+"成績單加每門課大綱"
+],
+[
+"注意",
+"先看目標校指定哪家機構"
+]
+]
+},
+{
+"zh": "轉學獎學金",
+"en": "Jack Kent Cooke Transfer",
+"qs": "",
+"st": "path",
+"tag": "獎學金",
+"url": "https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/how-to-apply/",
+"rows": [
+[
+"適合",
+"社區大學成績優秀、經濟有需要者"
+],
+[
+"限制",
+"讀過四年制大學不能申"
+],
+[
+"本屆",
+"2027 秋季批次 12 月 9 日已截"
+],
+[
+"注意",
+"下一批要在大一就準備"
+]
+]
 }
 ]
 }

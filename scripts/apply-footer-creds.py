@@ -17,9 +17,14 @@ ITEMS = [
     ("qeac-15434-dark.png", "", "澳洲 QEAC", "#15434", "QEAC (Australia)", "#15434"),
     ("thumb-british-council-122644.png", "", "英國顧問培訓證書", "British Council #122644", "UK Agent and Counsellor", "British Council #122644"),
     ("thumb-study-nt-agent.png", "", "澳洲北領地代理培訓", "Study NT 結業證書", "Northern Territory Agent", "Study NT certificate"),
-    (None, "CANADA", "加拿大代理課程", "ICEF CCEA 修畢", "Canada Agent Course", "ICEF CCEA completed"),
+    (None, "CANADA", "加拿大代理課程", "ICEF CCEA 完成培訓", "Canada Agent Course", "ICEF CCEA training completed"),
+    (None, "USA", "美國代理課程", "ICEF USATC 完成培訓", "US Agent Course", "ICEF USATC training completed"),
+    (None, "NZ", "紐西蘭代理課程", "ICEF NZEAC 完成培訓", "New Zealand Agent Course", "ICEF NZEAC training completed"),
     ("thumb-teachingenglish-2026.png", "", "英語教學培訓", "British Council 12 小時", "TeachingEnglish Training", "British Council, 12 hours"),
 ]
+
+
+FLAG = {"CANADA": "🍁", "USA": "★", "NZ": "✦"}
 
 
 def creds(zh: bool) -> str:
@@ -31,9 +36,9 @@ def creds(zh: bool) -> str:
             mark = (f'<img src="{B}{img}" alt="{title}" width="{w}" height="46" loading="lazy" '
                     f'style="display:block;width:{w}px;height:46px;object-fit:contain;border-radius:2px">')
         else:
-            mark = ('<span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;'
+            mark = (f'<span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;'
                     'width:33px;height:46px;background:#fff;color:#b3261e;border-radius:2px;font-size:16px;'
-                    'line-height:1;flex-direction:column">🍁<span style="font-size:6px;font-weight:700;'
+                    f'line-height:1;flex-direction:column">{FLAG[tile]}<span style="font-size:5px;font-weight:700;'
                     f'margin-top:3px">{tile}</span></span>')
         cells.append(
             f'<a href="{PAGE}" style="display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;'

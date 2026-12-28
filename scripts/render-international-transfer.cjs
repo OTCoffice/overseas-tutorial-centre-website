@@ -3,7 +3,7 @@ const fs=require('node:fs'),path=require('node:path');
 const {pageShell}=require('../site');
 const regions=require('../content/international-transfer-destinations.json');
 const P='/zh/services/international-transfer/';
-const SHARE='/assets/social/international-transfer-share-20261227.png',VER='v=20261227-us-style';
+const SHARE='/assets/social/international-transfer-share-20261228.png',VER='v=20261228-us-style';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug=code=>code==='PT'?'portugal':code.toLowerCase();
 const GROUPS={
@@ -34,12 +34,12 @@ const rules=require('../content/transfer-school-rules.json');
 const hk=require('../content/hong-kong-university-transfer.json').programmes.filter(p=>['ugc','self'].includes(p.subject));
 const ST={y:['可轉','ok'],p:['有限制','tbd'],n:['很難','no'],q:['待確認','ask']};
 const APPLY='https://wa.me/447947991572?text=';
-const school=(tab,s)=>{const [lab,cls]=ST[s.st];const rows=s.rows||[['入讀',s.entry],['學分',s.credit],['成績',s.grade],['注意',s.note]];
+const school=(tab,s)=>{const [lab,cls]=s.tag?[s.tag,'ok']:ST[s.st];const rows=s.rows||[['入讀',s.entry],['學分',s.credit],['成績',s.grade],['注意',s.note]];
 return `<article class="cd-card cd-school" data-tab="${tab}" data-st="${s.st}"><div class="itm-top"><span class="itm-code">${s.qs?'QS 2027 第 '+esc(s.qs):''}</span><span class="sr-v ${cls}">${lab}</span></div><h3 class="itm-zh">${esc(s.zh)}<span class="itm-en">${esc(s.en)}</span></h3>${s.st==='q'?'<p class="itm-route">官網未找到清楚的轉學規則。交成績單後，我們替你向招生處問。</p>':`<dl class="sr-dl">${rows.filter(r=>r[1]).map(([k,v])=>`<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`}<div class="cd-btns"><a class="cd-p" href="${esc(s.url)}"${s.url[0]==='/'?'':' target="_blank" rel="noopener"'}>${s.url[0]==='/'?'查看專頁':s.st==='q'?'學校官網':'官方說明'}</a><a class="cd-s" href="${APPLY+encodeURIComponent('想問轉學：'+s.zh)}" target="_blank" rel="noopener">委託申請</a></div></article>`};
 const hkRow=p=>{const f={};for(const [,r] of p.n.g)for(const [k,v] of r)f[k]=v;const m=/第 ([\d–]+)/.exec(p.n.mark[1]);return {zh:p.n.uni,en:p.n.uen,qs:m?m[1]:'',st:['hkust','cityu','lingnan','hsuhk','hksyu','sfu','uowchk','local-hkbu','local-eduhk','thei'].includes(p.id)?'y':'p',rows:[['入讀',f['入讀']],['成績',f['成績']],['對象',f['誰可報']],['截止',f['截止']]],url:'/zh/services/hong-kong-university-transfer/#'+p.id}};
 const lists=[...rules.countries.map(c=>({id:c.id+'-schools',label:c.label,groups:c.groups})),{id:'hk-schools',label:'香港院校',groups:[['ugc','資助八大','大學教育資助委員會資助'],['self','自資院校','自資院校及演藝學院']].map(([k,label,desc])=>({label,desc,schools:hk.filter(p=>p.subject===k).map(hkRow)}))}];
 const count=l=>l.groups.reduce((n,g)=>n+g.schools.length,0);
-const schoolTotal=lists.reduce((n,l)=>n+count(l),0),ask=lists.flatMap(l=>l.groups.flatMap(g=>g.schools)).filter(s=>s.st==='q').length;
+const schoolTotal=lists.filter(l=>!l.id.startsWith('us-path')).reduce((n,l)=>n+count(l),0),ask=lists.flatMap(l=>l.groups.flatMap(g=>g.schools)).filter(s=>s.st==='q').length;
 const LINK={GB:'uk-schools',US:'us-schools',CA:'ca-schools',AU:'au-schools',HK:'hk-schools'};
 const all=regions.flatMap(r=>r.destinations.map(d=>({...d,region:r.id})));
 const by=Object.fromEntries(all.map(d=>[d.code,d]));
@@ -55,7 +55,7 @@ const tabs=[...lists.map(l=>[l.id,l.label]),['featured','重點國家'],...regio
 const total=all.length;
 const wa='https://wa.me/447947991572?text='+encodeURIComponent('我想問國際轉學。\n現讀國家及院校：\n專業及年級：\n想轉去：');
 const body=`
-<section class="page-hero services-hero" data-share-image="${SHARE}?${VER}" data-share-width="1200" data-share-height="600" aria-label="國際轉學"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外督導</div><h1>國際轉學</h1><h2>${schoolTotal} 所院校逐校學分規則</h2><p class="hero-sub">英國、美國、加拿大、澳洲、香港逐校列出能入幾年級、學分最多抵多少、成績要求、哪些專業不收；另有全球 ${total} 個國家及地區的官方入口。</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"><a href="#destinations"><strong>重點國家</strong><span>12 個熱門地</span></a></aside></div></div></section>
+<section class="page-hero services-hero" data-share-image="${SHARE}?${VER}" data-share-width="1200" data-share-height="600" aria-label="國際轉學"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 海外督導</div><h1>國際轉學</h1><h2>${schoolTotal} 所院校逐校學分規則</h2><p class="hero-sub">英國、美國、加拿大、澳洲、香港逐校列出（美國另有州內保送通道）能入幾年級、學分最多抵多少、成績要求、哪些專業不收；另有全球 ${total} 個國家及地區的官方入口。</p><div class="actions"><a class="btn btn-primary" href="${wa}">立即諮詢</a></div><p>海外督導 OTC｜海圖規劃・留學諮詢</p></div><aside class="service-hero-panel"><a href="#destinations"><strong>重點國家</strong><span>12 個熱門地</span></a></aside></div></div></section>
 <main class="em-directory cd it-dir" id="directory">
 <nav aria-label="麵包屑" class="em-crumb"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/">留學申請</a> / 國際轉學</nav>
 <div class="em-controls"><div class="em-tabs" role="group" aria-label="地區">${tabs.map(([id,l],i)=>`<button type="button" data-tab="${id}" aria-pressed="${i?'false':'true'}">${l}</button>`).join('')}</div><input id="em-search" type="search" aria-label="搜尋" placeholder="學校、專業、國家"><select id="em-st" aria-label="轉學難度"><option value="">全部難度</option><option value="y">可轉</option><option value="p">有限制</option><option value="n">很難</option><option value="q">待確認</option></select></div>
