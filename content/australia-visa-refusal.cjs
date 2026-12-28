@@ -8,12 +8,12 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/visa/">簽證交流</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/visa/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['路線總覽', '拒簽原因', '境內覆核', '境外重遞', '學簽拒簽', '旅簽拒簽', '嚴重後果', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
+  const tabs = ['路線總覽', '轉簽指南', '拒簽原因', '境內覆核', '境外重遞', '學簽拒簽', '旅簽拒簽', '嚴重後果', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '拒簽處理', subtitle: '拒簽原因、覆核、重遞、學簽旅簽與後果；按頁籤篩選，或搜尋關鍵詞。',
-    searchPlaceholder: '搜尋 覆核、學簽、21 天', groupTitle: '拒簽處理',
+    searchPlaceholder: '搜尋 覆核、轉簽、28 天', groupTitle: '拒簽處理',
     tabs, tipLabel: '先說清楚', tip: '不包簽、不保證覆核成功；叫你造假或「包過」的一律別信。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
