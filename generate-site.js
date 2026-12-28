@@ -116,6 +116,7 @@ require('./scripts/render-europe-exchange-service.cjs');
 require('./scripts/render-erasmus-mundus.cjs');
 require('./scripts/render-hungary-scholarship.cjs');
 require('./scripts/render-france-apprenticeship.cjs');
+require('./scripts/render-english-apprenticeship.cjs');
 
 // Preserve admissions interview and supplemental application coaching.
 require("./scripts/render-university-interview.cjs");
