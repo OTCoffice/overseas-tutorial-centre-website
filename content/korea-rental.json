@@ -1,261 +1,484 @@
 {
- "slug": "korea-rental",
- "path": "/zh/services/korea-rental/",
- "name": "韓國租房",
- "en": "Korea Rent & Living Costs",
- "titleZh": "韓國租房｜首爾一個月花多少、月租押金、合約補發｜海外督導 OTC",
- "summaryZh": "首爾留學每月花費：單間、考試院、宿舍月租，吃飯交通和健保；附押金留證、合約丟了怎麼補、轉租要房東同意。",
- "parent": "/zh/services/categories/living/",
- "shareImageZh": "/assets/social/korea-rental-share-20261225.png",
- "socialImageVersion": "v=20261225",
- "socialImageWidth": 1200,
- "socialImageHeight": 600,
- "socialImageSource": "share-only",
- "socialTitleZh": "韓國租房",
- "directory": {
-  "title": "韓國租房",
-  "subtitle": "首爾每月花費、合約補發、轉租規則和押金留證。",
-  "searchPlaceholder": "搜尋 月租、合約、押金",
-  "groupTitle": "韓國租房",
-  "tipLabel": "先說清楚",
-  "tip": "一般資料整理，不是法律意見。押金或轉租有爭議時，請找韓國律師或法律扶助機構。",
-  "tabs": [
-   {
-    "id": "cost",
-    "label": "每月花費"
-   },
-   {
-    "id": "copy",
-    "label": "合約補發"
-   },
-   {
-    "id": "sub",
-    "label": "轉租規則"
-   },
-   {
-    "id": "safe",
-    "label": "押金留證"
-   },
-   {
-    "id": "svc",
-    "label": "協助服務"
-   }
-  ],
-  "cards": [
-   {
-    "tab": "cost",
-    "id": "budget",
-    "title": "每月總數",
-    "region": "首爾留學",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">首爾留學生 <i>Monthly budget</i></span><span class=\"ap-v ok\">先看這張</span></p><p class=\"ap-en\">Rent included</p><div class=\"ap-tags\"><span>連房租</span><span>不含學費</span><span>不含押金</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>省著過</dt><dd>考試院或雙人宿舍，約 95–115 萬韓元，折 4,800–5,800 元</dd><dt>住單間</dt><dd>約 150–185 萬韓元，折 7,500–9,300 元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跟家裡談，單間按每月八九千人民幣算，另外備押金。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://studyinkorea.go.kr/ko/life/livingExpense.do"
-    },
-    "more": "<h4>中文摘要</h4><p>這是 OTC 按本頁各項數字加出來的估算，不是官方標準。省著過：住處約 40–55 萬、吃飯 30–40 萬、交通通訊約 10–12 萬、健保約 8 萬韓元。</p><p>住單間：月租加管理費約 71 萬、吃飯 50–70 萬、交通通訊約 12–15 萬、健保約 8 萬，其餘留作日用和雜費。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://studyinkorea.go.kr/ko/life/livingExpense.do\" target=\"_blank\" rel=\"noopener\">韓國留學官網：生活費</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
-   },
-   {
-    "tab": "cost",
-    "id": "studio",
-    "title": "單間月租",
-    "region": "大學附近",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學附近單間 <i>One-room studio</i></span><span class=\"ap-v ok\">最多人租</span></p><p class=\"ap-en\">Rent and maintenance</p><div class=\"ap-tags\"><span>押金制</span><span>管理費另計</span><span>2026 年 7 月</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>月租</dt><dd>平均 62.5 萬韓元，加管理費合共 70.9 萬，折約 3,600 元</dd><dt>押金</dt><dd>一般 1,000 萬韓元，折約 5 萬元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>梨花女大附近最貴，連管理費約 87 萬韓元。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://www.fnnews.com/news/202610090343485982"
-    },
-    "more": "<h4>中文摘要</h4><p>租房平台「多房」統計首爾 10 所主要大學附近 33 平方米以下單間：2026 年 7 月平均月租 62.5 萬韓元（押金 1,000 萬為準），比上年同月高 7.7%。月租加管理費平均 70.9 萬韓元。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://www.fnnews.com/news/202610090343485982\" target=\"_blank\" rel=\"noopener\">金融新聞：大學區單間月租</a></li></ul>"
-   },
-   {
-    "tab": "cost",
-    "id": "goshiwon",
-    "title": "考試院",
-    "region": "考試院小",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考試院小房 <i>Goshiwon</i></span><span class=\"ap-v ok\">省錢</span></p><p class=\"ap-en\">Small private room</p><div class=\"ap-tags\"><span>房間小</span><span>多數共用廚房</span><span>先看窗戶</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>月租</dt><dd>漢陽大附近約 35–55 萬韓元，折 1,800–2,800 元</dd><dt>新裝修</dt><dd>帶獨立衛浴和窗，再貴 5–15 萬韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剛到首爾先住一兩個月，看熟地方再租單間也可以。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://creatrip.com/en/languagecourse/seriescontent/15173/"
-    },
-    "more": "<h4>中文摘要</h4><p>以漢陽大學首爾校區附近沙斤洞為例，考試院月租約 35–55 萬韓元；新建、有獨立衛浴和對外窗的房間會高 5–15 萬韓元。其他大學區價格不同。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://creatrip.com/en/languagecourse/seriescontent/15173/\" target=\"_blank\" rel=\"noopener\">漢陽大附近住宿比較</a></li></ul>"
-   },
-   {
-    "tab": "cost",
-    "id": "dorm",
-    "title": "學校宿舍",
-    "region": "校內宿舍",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校內宿舍 <i>Dormitory</i></span><span class=\"ap-v ok\">名額有限</span></p><p class=\"ap-en\">Per semester</p><div class=\"ap-tags\"><span>不用押金</span><span>按學期交</span><span>早點報</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>雙人間</dt><dd>梨花女大約 150–200 萬韓元一學期，折 7,500–1 萬元</dd><dt>單人間</dt><dd>約 250–350 萬韓元一學期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>宿舍最省心，錄取後第一時間申請。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://oia.ewha.ac.kr/oia/2264/subview.do"
-    },
-    "more": "<h4>中文摘要</h4><p>梨花女大國際處估算（2025 年 11 月）：校內雙人間每學期約 150–200 萬韓元，單人間約 250–350 萬韓元，不收押金。各校收費和供餐安排不同。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
-   },
-   {
-    "tab": "cost",
-    "id": "food",
-    "title": "吃飯交通",
-    "region": "吃和行",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">吃和行 <i>Food and transport</i></span><span class=\"ap-v ok\">彈性最大</span></p><p class=\"ap-en\">Meals, subway, bus</p><div class=\"ap-tags\"><span>食堂最省</span><span>外食貴</span><span>地鐵公車</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>自己煮、吃食堂</dt><dd>約 20–30 萬韓元一個月</dd><dt>天天外食</dt><dd>每天約 2.35 萬韓元，一個月約 70 萬</dd><dt>交通</dt><dd>約 5–10 萬韓元一個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會煮飯，一個月能省一兩千人民幣。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://studyinkorea.go.kr/ko/life/livingExpense.do"
-    },
-    "more": "<h4>中文摘要</h4><p>韓國留學官網估算每月伙食 20–30 萬、交通 5–10 萬韓元，學校食堂一餐約 5,000–15,000 韓元。梨花女大按外食估算每天約 23,539 韓元；地鐵 1,650、公車 1,500 韓元一程。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://studyinkorea.go.kr/ko/life/livingExpense.do\" target=\"_blank\" rel=\"noopener\">韓國留學官網：生活費</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
-   },
-   {
-    "tab": "cost",
-    "id": "insurance",
-    "title": "健保雜費",
-    "region": "必交的錢",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">必交的錢 <i>Health insurance</i></span><span class=\"ap-v ok\">別漏算</span></p><p class=\"ap-en\">National Health Insurance</p><div class=\"ap-tags\"><span>每月都交</span><span>登錄證</span><span>開學一次性</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>國民健保</dt><dd>2026 年每月 79,310 韓元，折約 400 元</dd><dt>外國人登錄</dt><dd>一次 5 萬韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>健保是必交的，寄帳單到登記地址，搬家要記得改。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://global.seoultech.ac.kr/bound/inbound/living"
-    },
-    "more": "<h4>中文摘要</h4><p>首爾科技大學說明，2026 年留學生國民健康保險每月 79,310 韓元，帳單寄到登記的韓國住址。梨花女大列明外國人登錄費一次 5 萬韓元，書本文具約 30 萬韓元。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://global.seoultech.ac.kr/bound/inbound/living\" target=\"_blank\" rel=\"noopener\">首爾科技大學：留學生生活</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
-   },
-   {
-    "tab": "copy",
-    "id": "agent",
-    "title": "找中介",
-    "region": "原來的中",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">原來的中介 <i>Original agent</i></span><span class=\"ap-v ok\">先找這裡</span></p><p class=\"ap-en\">Ask for the filed copy</p><div class=\"ap-tags\"><span>保存 5 年</span><span>要副本</span><span>帶證件</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>依據</dt><dd class=\"ap-yes\">中介要保存合約 5 年</dd><dt>帶甚麼</dt><dd>護照或外國人登錄證、房屋地址</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>當初有中介就最簡單，直接請他影印或掃描一份。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://www.newsis.com/view/NISX20221028_0002065873"
-    },
-    "more": "<h4>中文摘要</h4><p>一般由中介辦理的租約，房東、租客和中介各存一份，中介自簽約日起要保存 5 年，可以要求提供副本。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.newsis.com/view/NISX20221028_0002065873\" target=\"_blank\" rel=\"noopener\">紐西斯：合約遺失處理</a></li></ul>"
-   },
-   {
-    "tab": "copy",
-    "id": "owner",
-    "title": "找房東",
-    "region": "房東那一",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">房東那一份 <i>Landlord copy</i></span><span class=\"ap-v ok\">同時問</span></p><p class=\"ap-en\">Ask the landlord</p><div class=\"ap-tags\"><span>拍照也行</span><span>兩頁都要</span><span>看蓋章</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>請對方</dt><dd>拍下或掃描整份合約，連特約條款</dd><dt>核對</dt><dd>押金、月租、日期、雙方簽章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>房東現在是跟你要合約，也可以反過來請他把手上那份傳給你。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041"
-    },
-    "more": "<h4>中文摘要</h4><p>可依次找房東、中介、不動產交易管理系統、居民中心或登記所；辦過租房貸款的，也可以問銀行有沒有留副本。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041\" target=\"_blank\" rel=\"noopener\">第三方：副本去哪找</a></li></ul>"
-   },
-   {
-    "tab": "copy",
-    "id": "fixed",
-    "title": "確定日期",
-    "region": "居民中心",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">居民中心 <i>Fixed-date record</i></span><span class=\"ap-v ok\">能查紀錄</span></p><p class=\"ap-en\">확정일자 record</p><div class=\"ap-tags\"><span>本人申請</span><span>看有沒有辦過</span><span>可查內容</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>去哪</dt><dd>當初辦理的居民中心或登記所</dd><dt>申請</dt><dd class=\"ap-score\">임대차 정보제공 요청</dd></dl></div><div class=\"ap-g\"><b>用處</b><dl><dt>證明</dt><dd class=\"ap-yes\">簽約日、押金和確定日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>辦過確定日期才有這條紀錄。它不等於原合約，但能證明租約存在。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://www.homehappyhelper.com/2026/12/lease-contract-lost-reissue.html"
-    },
-    "more": "<h4>中文摘要</h4><p>沒有「合約補發」這個窗口，最接近的做法是向辦理確定日期的機構申請租賃資料。租約當事人可以查閱或取得機構保存的合約資料。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.homehappyhelper.com/2026/12/lease-contract-lost-reissue.html\" target=\"_blank\" rel=\"noopener\">第三方：引住宅租賃保護法</a></li></ul>"
-   },
-   {
-    "tab": "copy",
-    "id": "report",
-    "title": "申報紀錄",
-    "region": "租賃申報",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">租賃申報 <i>Lease report</i></span><span class=\"ap-v tbd\">有申報才有</span></p><p class=\"ap-en\">Real estate transaction system</p><div class=\"ap-tags\"><span>網上查</span><span>看申報證明</span><span>押金月租</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>去哪</dt><dd>不動產交易管理系統</dd><dt>找甚麼</dt><dd class=\"ap-score\">주택 임대차 신고필증</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽約後有申報過租賃的，可以下載申報證明做佐證。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://rtms.molit.go.kr"
-    },
-    "more": "<h4>中文摘要</h4><p>租賃申報證明列有押金、月租和期間，可作為輔助證明。沒有申報過就查不到。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://rtms.molit.go.kr\" target=\"_blank\" rel=\"noopener\">不動產交易管理系統</a></li></ul>"
-   },
-   {
-    "tab": "copy",
-    "id": "resign",
-    "title": "能重簽嗎",
-    "region": "雙方同意",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">雙方同意 <i>Re-signing</i></span><span class=\"ap-v tbd\">小心寫</span></p><p class=\"ap-en\">Replacement copy</p><div class=\"ap-tags\"><span>照原條件</span><span>註明遺失</span><span>寫原日期</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>做法</dt><dd class=\"ap-yes\">寫明原簽約日、原條件、因遺失補立</dd></dl></div><div class=\"ap-g\"><b>不要</b><dl><dt>別這樣</dt><dd class=\"ap-no\">當成新約重簽，或自己補簽房東的名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>找不到副本才走這步。日期寫錯，押金的先後順位可能受影響。</p>",
-    "primary": {
-     "label": "資料來源",
-     "href": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041"
-    },
-    "more": "<h4>中文摘要</h4><p>合約遺失不代表租約失效，不必急著重簽。找不到副本時，可按原簽約日和原條件補立一份作遺失確認用。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041\" target=\"_blank\" rel=\"noopener\">第三方：重簽注意</a></li></ul>"
-   },
-   {
-    "tab": "sub",
-    "id": "consent",
-    "title": "房東同意",
-    "region": "民法 6",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">民法 629 條 <i>Landlord consent</i></span><span class=\"ap-v no\">一定要有</span></p><p class=\"ap-en\">Subletting needs consent</p><div class=\"ap-tags\"><span>事先取得</span><span>寫成文字</span><span>全屋或一房</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>原則</dt><dd class=\"ap-no\">沒有房東同意不能轉租</dd><dt>後果</dt><dd class=\"ap-no\">房東可以解除租約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先拿到房東同意，再收下一位租客的錢。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
-    },
-    "more": "<h4>中文摘要</h4><p>轉租合約在原租客和新租客之間有效，但原租客未經房東同意不能轉租；違反時房東可解除租約。法院對沒有背信的特殊情況有例外，要看個案。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租的限制</a></li></ul>"
-   },
-   {
-    "tab": "sub",
-    "id": "letter",
-    "title": "同意書",
-    "region": "寫清五項",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寫清五項 <i>Consent letter</i></span><span class=\"ap-v ok\">照著寫</span></p><p class=\"ap-en\">What to write</p><div class=\"ap-tags\"><span>地址</span><span>期間</span><span>簽名</span></div><div class=\"ap-g\"><b>要寫</b><dl><dt>房屋</dt><dd>完整地址和房號</dd><dt>人</dt><dd>原租客、新租客、房東</dd><dt>錢</dt><dd>押金、月租交給誰</dd><dt>期間</dt><dd>不超過原租約到期日</dd><dt>簽章</dt><dd class=\"ap-yes\">三方簽名和日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>聊天紀錄也要留，但有簽名的同意書最清楚。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
-    },
-    "more": "<h4>中文摘要</h4><p>法律沒有規定同意的格式。為免爭議，建議寫成書面，列明轉租的範圍、期間、人和付款方式。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租</a></li></ul>"
-   },
-   {
-    "tab": "sub",
-    "id": "duty",
-    "title": "轉租責任",
-    "region": "你還是租",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">你還是租客 <i>You remain liable</i></span><span class=\"ap-v tbd\">責任沒走</span></p><p class=\"ap-en\">Original lease continues</p><div class=\"ap-tags\"><span>月租照交</span><span>損壞照賠</span><span>押金未退</span></div><div class=\"ap-g\"><b>關係</b><dl><dt>對房東</dt><dd class=\"ap-no\">原租約繼續，月租仍由你負責</dd><dt>對新租客</dt><dd>你等於他的房東</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想完全脫身，應談「換租客、重簽新約」，不是轉租。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
-    },
-    "more": "<h4>中文摘要</h4><p>房東同意轉租後，原租客與房東的關係照舊存在；新租客同時對房東負直接義務。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租</a></li></ul>"
-   },
-   {
-    "tab": "safe",
-    "id": "proof",
-    "title": "押金留證",
-    "region": "錢和人對",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">錢和人對得上 <i>Deposit evidence</i></span><span class=\"ap-v ok\">全部存檔</span></p><p class=\"ap-en\">Keep records</p><div class=\"ap-tags\"><span>轉帳紀錄</span><span>收據</span><span>房東帳戶</span></div><div class=\"ap-g\"><b>要留</b><dl><dt>付款</dt><dd class=\"ap-yes\">押金、月租轉帳紀錄</dd><dt>房況</dt><dd>入住和退租照片影片</dd><dt>對話</dt><dd>退租、轉租的聊天紀錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>合約丟了，轉帳紀錄就是最有力的旁證，現在就下載。</p>"
-   },
-   {
-    "tab": "safe",
-    "id": "red",
-    "title": "付款紅線",
-    "region": "轉租常見",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">轉租常見坑 <i>Payment red flags</i></span><span class=\"ap-v no\">先別付</span></p><p class=\"ap-en\">Before paying</p><div class=\"ap-tags\"><span>核對屋主</span><span>看同意書</span><span>別付現金</span></div><div class=\"ap-g\"><b>別付</b><dl><dt>沒同意書</dt><dd class=\"ap-no\">對方說房東知道但拿不出文字</dd><dt>名字不同</dt><dd class=\"ap-no\">收款帳戶不是房東也不是原租客</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>接手別人的轉租房，也用同一張清單核對。</p>"
-   },
-   {
-    "tab": "svc",
-    "id": "help",
-    "title": "免費初評",
-    "region": "看你缺甚",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看你缺甚麼 <i>Free review</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What to ask for</p><div class=\"ap-tags\"><span>缺哪份</span><span>找誰要</span><span>韓文怎麼說</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>文件</dt><dd>還能從哪裡補到</dd><dt>順序</dt><dd>先找誰、怎麼開口</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把租屋城市、有沒有中介、有沒有辦過確定日期告訴我們。</p>", "primary": {"label": "立即諮詢", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E9%9F%93%E5%9C%8B%E7%A7%9F%E6%88%BF%EF%BC%88%E5%85%8D%E8%B2%BB%E5%88%9D%E8%A9%95%EF%BC%89%0A%E7%A7%9F%E5%B1%8B%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E4%B8%AD%E4%BB%8B%EF%BC%9A%0A%E9%81%87%E5%88%B0%E7%9A%84%E5%95%8F%E9%A1%8C%EF%BC%9A"}
-   },
-   {
-    "tab": "svc",
-    "id": "paid",
-    "title": "文件協助",
-    "region": "韓文訊息",
-    "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓文訊息 <i>Korean messages</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Letters and translation</p><div class=\"ap-tags\"><span>韓文訊息</span><span>同意書草稿</span><span>合約翻譯</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>溝通</dt><dd>寫給中介和房東的韓文訊息</dd><dt>文件</dt><dd>同意書草稿、合約中文說明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不代你簽名，也不處理訴訟。</p>", "primary": {"label": "立即諮詢", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E9%9F%93%E5%9C%8B%E7%A7%9F%E6%88%BF%EF%BC%88%E6%96%87%E4%BB%B6%E5%8D%94%E5%8A%A9%EF%BC%89%0A%E7%A7%9F%E5%B1%8B%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E4%B8%AD%E4%BB%8B%EF%BC%9A%0A%E9%81%87%E5%88%B0%E7%9A%84%E5%95%8F%E9%A1%8C%EF%BC%9A"}
-   }
-  ]
- }
+  "slug": "korea-rental",
+  "path": "/zh/services/korea-rental/",
+  "name": "韓國租房",
+  "en": "Korea Rent & Living Costs",
+  "titleZh": "韓國租房｜中文房產中介、大學周邊房租、押金合約｜海外督導 OTC",
+  "summaryZh": "首爾租房怎麼找：看房平台、首爾市指定中文房產中介電話、中介費上限、大學周邊單間月租、合約補發、轉租和押金留證。",
+  "parent": "/zh/services/categories/living/",
+  "shareImageZh": "/assets/social/korea-rental-share-20261225.png",
+  "socialImageVersion": "v=20261225",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "韓國租房",
+  "directory": {
+    "title": "韓國租房",
+    "subtitle": "找房渠道、中文房產中介電話、大學周邊房租、合約押金。",
+    "searchPlaceholder": "搜尋 中介、弘大、押金",
+    "groupTitle": "韓國租房",
+    "tipLabel": "先說清楚",
+    "tip": "一般資料整理，不是法律意見。押金或轉租有爭議時，請找韓國律師或法律扶助機構。",
+    "tabs": [
+      {
+        "id": "find",
+        "label": "找房渠道"
+      },
+      {
+        "id": "agent",
+        "label": "房產中介"
+      },
+      {
+        "id": "area",
+        "label": "大學周邊"
+      },
+      {
+        "id": "cost",
+        "label": "每月花費"
+      },
+      {
+        "id": "copy",
+        "label": "合約補發"
+      },
+      {
+        "id": "sub",
+        "label": "轉租規則"
+      },
+      {
+        "id": "safe",
+        "label": "押金留證"
+      },
+      {
+        "id": "svc",
+        "label": "協助服務"
+      }
+    ],
+    "cards": [
+      {
+        "tab": "find",
+        "id": "apps",
+        "title": "看房平台",
+        "region": "手機軟件",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">找房軟件 <i>Apps</i></span><span class=\"ap-v ok\">先看行情</span></p><p class=\"ap-en\">Zigbang · Dabang</p><div class=\"ap-tags\"><span>韓文介面</span><span>照片加價格</span><span>先問還在不在</span></div><div class=\"ap-g\"><b>常用三個</b><dl><dt>直房</dt><dd>직방 Zigbang，單間多</dd><dt>多房</dt><dd>다방 Dabang，大學周邊多</dd><dt>房東直租</dt><dd>피터팬 Peter Pan，留意身份核對</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>平台價格只當行情參考，房子要現場看過才算數。</p>",
+        "primary": {
+          "label": "直房網站",
+          "href": "https://www.zigbang.com/"
+        },
+        "more": "<h4>怎麼用</h4><p>搜學校附近地鐵站名，篩選月租（월세）、單間（원룸）。同一套房常有多家中介重複刊登，先發訊息問是否仍在。</p><p class=\"cd-source\">平台介紹為 OTC 整理。核對：2026-12-28。</p><ul><li><a href=\"https://www.zigbang.com/\" target=\"_blank\" rel=\"noopener\">直房 Zigbang</a></li><li><a href=\"https://www.dabangapp.com/\" target=\"_blank\" rel=\"noopener\">多房 Dabang</a></li><li><a href=\"https://www.peterpanz.com/\" target=\"_blank\" rel=\"noopener\">Peter Pan</a></li></ul>"
+      },
+      {
+        "tab": "find",
+        "id": "naver",
+        "title": "地圖找房",
+        "region": "韓國網站",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">Naver 房產 <i>Naver Land</i></span><span class=\"ap-v ok\">比價用</span></p><p class=\"ap-en\">Map search</p><div class=\"ap-tags\"><span>地圖找房</span><span>中介刊登</span><span>比同區價</span></div><div class=\"ap-g\"><b>怎麼看</b><dl><dt>搜什麼</dt><dd>大學名或地鐵站名</dd><dt>看什麼</dt><dd>押金／月租、管理費、面積、樓層</dd><dt>半地下</dt><dd>寫 반지하，潮濕、易進水</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>面積寫的是平方米，20 平方米左右就是普通單間。</p>",
+        "primary": {
+          "label": "Naver 房產",
+          "href": "https://land.naver.com/"
+        }
+      },
+      {
+        "tab": "find",
+        "id": "school",
+        "title": "學校渠道",
+        "region": "不花錢",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學校 <i>University</i></span><span class=\"ap-v ok\">新生先問</span></p><p class=\"ap-en\">Ask your school</p><div class=\"ap-tags\"><span>宿舍</span><span>寄宿</span><span>前輩轉租</span></div><div class=\"ap-g\"><b>三條路</b><dl><dt>國際處</dt><dd>問外國學生宿舍和合作住處</dd><dt>語學堂</dt><dd>部分學校有宿舍名額</dd><dt>學生群</dt><dd>轉租多，付款前核對房東</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>宿舍最省心，名額有截止日，拿到錄取就申請。</p>",
+        "primary": {
+          "label": "官方指南",
+          "href": "https://studyinkorea.go.kr/"
+        }
+      },
+      {
+        "tab": "find",
+        "id": "view",
+        "title": "看房清單",
+        "region": "現場核對",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看房 <i>Viewing</i></span><span class=\"ap-v tbd\">逐項看</span></p><p class=\"ap-en\">Before you sign</p><div class=\"ap-tags\"><span>拍照錄影</span><span>白天再看</span><span>問清管理費</span></div><div class=\"ap-g\"><b>現場看</b><dl><dt>房子</dt><dd>水壓、熱水、暖氣、霉斑、窗戶</dd><dt>費用</dt><dd>管理費包不包水電網、燃氣</dd><dt>安全</dt><dd>門鎖、監控、夜路、離地鐵距離</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>原有損壞當場拍照發給房東留底，退房時少扯皮。</p>"
+      },
+      {
+        "tab": "find",
+        "id": "fake",
+        "title": "假房源",
+        "region": "小心",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">假廣告 <i>Fake listings</i></span><span class=\"ap-v no\">別急著付</span></p><p class=\"ap-en\">Too cheap to be true</p><div class=\"ap-tags\"><span>價格太低</span><span>只肯線上</span><span>催付訂金</span></div><div class=\"ap-g\"><b>常見手法</b><dl><dt>引流房</dt><dd>到店說剛租出，改推貴的</dd><dt>假房東</dt><dd>不給看身份和登記簿</dd><dt>催訂金</dt><dd>看房前先要錢</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒看房、沒核對房東，一分錢也不轉。</p>"
+      },
+      {
+        "tab": "agent",
+        "id": "check",
+        "title": "查中介",
+        "region": "簽約之前",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">查資格 <i>Verify</i></span><span class=\"ap-v ok\">必做</span></p><p class=\"ap-en\">Licensed agent only</p><div class=\"ap-tags\"><span>執照掛牆</span><span>登記號</span><span>本人簽約</span></div><div class=\"ap-g\"><b>核對三樣</b><dl><dt>登記號</dt><dd>중개등록번호，網上查得到</dd><dt>代表人</dt><dd>與牆上執照、身份證同一人</dd><dt>保險</dt><dd>공제증서，出事有賠付依據</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>「室長」「助理」不是持牌中介，簽約要持牌人在場。</p>",
+        "primary": {
+          "label": "查詢入口",
+          "href": "https://www.vworld.kr/"
+        },
+        "more": "<h4>中文摘要</h4><p>韓國中介須登記開業，辦公室要掛登記證、資格證、收費表和保險證書。可用政府地圖平台 V-World 或首爾不動產情報廣場查中介登記狀態。</p><p class=\"cd-source\">OTC 中文整理。核對：2026-12-28。</p><ul><li><a href=\"https://www.vworld.kr/\" target=\"_blank\" rel=\"noopener\">V-World</a></li><li><a href=\"https://land.seoul.go.kr/\" target=\"_blank\" rel=\"noopener\">首爾不動產情報廣場</a></li></ul>"
+      },
+      {
+        "tab": "agent",
+        "id": "fee",
+        "title": "中介費",
+        "region": "首爾住房",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">中介費上限 <i>Brokerage fee cap</i></span><span class=\"ap-v tbd\">能講價</span></p><p class=\"ap-en\">Legal ceiling</p><div class=\"ap-tags\"><span>法定上限</span><span>另加增值稅</span><span>成交才付</span></div><div class=\"ap-g\"><b>換算和費率</b><dl><dt>換算</dt><dd>押金＋月租×100；不足 5,000 萬改用×70</dd><dt>5,000 萬以下</dt><dd>0.5%，最多 20 萬韓元</dd><dt>5,000 萬–1 億</dt><dd>0.4%，最多 30 萬韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>例：押金 1,000 萬、月租 60 萬，中介費上限 28 萬韓元（未含稅）。</p>",
+        "primary": {
+          "label": "首爾費率表",
+          "href": "https://land.seoul.go.kr/land/broker/brokerageCommission.do"
+        },
+        "more": "<h4>中文摘要</h4><p>住房租賃：5,000 萬以下 0.5%（上限 20 萬）；5,000 萬至 1 億 0.4%（上限 30 萬）；1 億至 6 億 0.3%。符合條件的 85 平方米以下住宅式辦公樓 0.4%。以上是上限，雙方可商定更低，增值稅另計。</p><p class=\"cd-source\">首爾市公布費率的中文整理。核對：2026-12-28。</p><ul><li><a href=\"https://land.seoul.go.kr/land/broker/brokerageCommission.do\" target=\"_blank\" rel=\"noopener\">首爾不動產情報廣場</a></li></ul>"
+      },
+      {
+        "tab": "agent",
+        "id": "mapo",
+        "title": "弘大中介",
+        "region": "麻浦區",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">弘大・新村 <i>Hongdae</i></span><span class=\"ap-v ok\">中文中介</span></p><p class=\"ap-en\">Mapo-gu</p><div class=\"ap-tags\"><span>弘益大</span><span>延世大</span><span>西江大</span></div><div class=\"ap-g\"><b>首爾市指定中文中介</b><dl><dt>正다운</dt><dd>정다운공인중개사 <a href=\"tel:+8223328944\">02-332-8944</a>｜弘益路 10</dd><dt>弘大入口</dt><dd>홍대입구공인중개사 <a href=\"tel:+8223338288\">02-333-8288</a>｜弘益路 10</dd><dt>泉石</dt><dd>샘터공인중개사 <a href=\"tel:+8223389989\">02-338-9989</a>｜上水洞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>去弘大、新村一帶讀書，先打這三家。</p>",
+        "primary": {
+          "label": "官方名單",
+          "href": "https://news.seoul.go.kr/citybuild/archives/530434"
+        },
+        "more": "<h4>說明</h4><p>首爾市指定「글로벌 부동산중개사무소」（外語中介），名單會調整，去之前先打電話確認營業和中文人員。OTC 與下列中介沒有合作或分成關係。</p><p class=\"cd-source\">電話、地址按首爾市名單的第三方整理版（2026-12-05 更新）。核對：2026-12-28。</p><ul><li><a href=\"https://news.seoul.go.kr/citybuild/archives/530434\" target=\"_blank\" rel=\"noopener\">首爾市：外語中介說明和名單</a></li><li><a href=\"https://seoulstart.com/housing/agents\" target=\"_blank\" rel=\"noopener\">名單整理版</a></li><li><a href=\"https://land.seoul.go.kr/\" target=\"_blank\" rel=\"noopener\">首爾不動產情報廣場</a></li></ul>"
+      },
+      {
+        "tab": "agent",
+        "id": "gwangjin",
+        "title": "建大中介",
+        "region": "廣津區",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">建大・世宗 <i>Konkuk</i></span><span class=\"ap-v ok\">中文中介</span></p><p class=\"ap-en\">Gwangjin-gu</p><div class=\"ap-tags\"><span>建國大</span><span>世宗大</span><span>紫陽洞</span></div><div class=\"ap-g\"><b>首爾市指定中文中介</b><dl><dt>新世界</dt><dd>뉴월드부동산 <a href=\"tel:+8224688080\">02-468-8080</a></dd><dt>長元</dt><dd>장원공인중개사 <a href=\"tel:+8224448066\">02-444-8066</a></dd><dt>黃金</dt><dd>황금부동산 <a href=\"tel:+8224637001\">02-463-7001</a></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>建大、聖水一帶找房用得上。</p>",
+        "primary": {
+          "label": "官方名單",
+          "href": "https://news.seoul.go.kr/citybuild/archives/530434"
+        },
+        "more": "<h4>說明</h4><p>首爾市指定「글로벌 부동산중개사무소」（外語中介），名單會調整，去之前先打電話確認營業和中文人員。OTC 與下列中介沒有合作或分成關係。</p><p class=\"cd-source\">電話、地址按首爾市名單的第三方整理版（2026-12-05 更新）。核對：2026-12-28。</p><ul><li><a href=\"https://news.seoul.go.kr/citybuild/archives/530434\" target=\"_blank\" rel=\"noopener\">首爾市：外語中介說明和名單</a></li><li><a href=\"https://seoulstart.com/housing/agents\" target=\"_blank\" rel=\"noopener\">名單整理版</a></li><li><a href=\"https://land.seoul.go.kr/\" target=\"_blank\" rel=\"noopener\">首爾不動產情報廣場</a></li></ul>"
+      },
+      {
+        "tab": "agent",
+        "id": "daerim",
+        "title": "大林中介",
+        "region": "永登浦區",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大林・九老 <i>Daerim</i></span><span class=\"ap-v ok\">中文中介</span></p><p class=\"ap-en\">Yeongdeungpo · Guro</p><div class=\"ap-tags\"><span>華人多</span><span>中文通</span><span>通勤區</span></div><div class=\"ap-g\"><b>首爾市指定中文中介</b><dl><dt>大林</dt><dd>대림공인중개사 <a href=\"tel:+8228315365\">02-831-5365</a></dd><dt>Mento</dt><dd>부동산멘토 <a href=\"tel:+82226664600\">02-2666-4600</a></dd><dt>我們</dt><dd>우리공인중개사（九老）<a href=\"tel:+8228686669\">02-868-6669</a></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>房租較省，先算到學校的通勤時間。</p>",
+        "primary": {
+          "label": "官方名單",
+          "href": "https://news.seoul.go.kr/citybuild/archives/530434"
+        },
+        "more": "<h4>說明</h4><p>首爾市指定「글로벌 부동산중개사무소」（外語中介），名單會調整，去之前先打電話確認營業和中文人員。OTC 與下列中介沒有合作或分成關係。</p><p class=\"cd-source\">電話、地址按首爾市名單的第三方整理版（2026-12-05 更新）。核對：2026-12-28。</p><ul><li><a href=\"https://news.seoul.go.kr/citybuild/archives/530434\" target=\"_blank\" rel=\"noopener\">首爾市：外語中介說明和名單</a></li><li><a href=\"https://seoulstart.com/housing/agents\" target=\"_blank\" rel=\"noopener\">名單整理版</a></li><li><a href=\"https://land.seoul.go.kr/\" target=\"_blank\" rel=\"noopener\">首爾不動產情報廣場</a></li></ul>"
+      },
+      {
+        "tab": "agent",
+        "id": "other",
+        "title": "其他中介",
+        "region": "首爾各區",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">其他區 <i>Elsewhere</i></span><span class=\"ap-v ok\">中文中介</span></p><p class=\"ap-en\">More districts</p><div class=\"ap-tags\"><span>慶熙・外大</span><span>龍山</span><span>江南南部</span></div><div class=\"ap-g\"><b>首爾市指定中文中介</b><dl><dt>中浪</dt><dd>사가정아이파크 <a href=\"tel:+8224334353\">02-433-4353</a></dd><dt>龍山</dt><dd>스타팍스 <a href=\"tel:+82263371000\">02-6337-1000</a></dd><dt>瑞草</dt><dd>강남효성프라임 <a href=\"tel:+8225822110\">02-582-2110</a></dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名單裡沒有的區，打 120 轉外語諮詢問最近的一家。</p>",
+        "primary": {
+          "label": "官方名單",
+          "href": "https://news.seoul.go.kr/citybuild/archives/530434"
+        },
+        "more": "<h4>說明</h4><p>首爾市指定「글로벌 부동산중개사무소」（外語中介），名單會調整，去之前先打電話確認營業和中文人員。OTC 與下列中介沒有合作或分成關係。</p><p class=\"cd-source\">電話、地址按首爾市名單的第三方整理版（2026-12-05 更新）。核對：2026-12-28。</p><ul><li><a href=\"https://news.seoul.go.kr/citybuild/archives/530434\" target=\"_blank\" rel=\"noopener\">首爾市：外語中介說明和名單</a></li><li><a href=\"https://seoulstart.com/housing/agents\" target=\"_blank\" rel=\"noopener\">名單整理版</a></li><li><a href=\"https://land.seoul.go.kr/\" target=\"_blank\" rel=\"noopener\">首爾不動產情報廣場</a></li></ul>"
+      },
+      {
+        "tab": "agent",
+        "id": "message",
+        "title": "韓文開口",
+        "region": "直接複製",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">問房訊息 <i>Message</i></span><span class=\"ap-v ok\">複製就發</span></p><p class=\"ap-en\">Korean template</p><div class=\"ap-tags\"><span>預算</span><span>入住日</span><span>地鐵站</span></div><div class=\"ap-g\"><b>韓文範本</b><dl><dt>開頭</dt><dd>안녕하세요. 외국인 유학생입니다.</dd><dt>條件</dt><dd>○○역 근처 원룸, 보증금 ○○○만원, 월세 ○○만원 이하</dd><dt>日期</dt><dd>○월 ○일 입주 희망, 방 있나요?</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中介回覆後先問能不能看房、管理費多少。</p>",
+        "more": "<h4>完整範本</h4><p>안녕하세요. 외국인 유학생입니다. ○○대학교에 다닙니다. ○○역 근처 원룸을 찾고 있습니다. 보증금 ○○○만원, 월세(관리비 포함) ○○만원 이하입니다. ○월 ○일에 입주하고 싶습니다. 중국어 상담이 가능한가요?</p><p>意思：您好，我是外國留學生，在某大學就讀，想找某站附近單間，押金和月租（含管理費）在某數以下，某月某日入住，能否中文諮詢？</p>"
+      },
+      {
+        "tab": "area",
+        "id": "sinchon",
+        "title": "新村一帶",
+        "region": "偏貴",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">梨大・延世 <i>Sinchon</i></span><span class=\"ap-v no\">偏貴</span></p><p class=\"ap-en\">Studio near campus</p><div class=\"ap-tags\"><span>押金 1,000 萬</span><span>33㎡ 以下</span><span>韓元/月</span></div><div class=\"ap-g\"><b>2026 年 7 月平均月租</b><dl><dt>梨花女大</dt><dd>76.7 萬（管理費 10.3 萬）</dd><dt>延世大</dt><dd>67.8 萬</dd><dt>西江大</dt><dd>管理費 6.2 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>預算緊就往地鐵外兩三站找。</p>",
+        "primary": {
+          "label": "數據來源",
+          "href": "https://www.mt.co.kr/estate/2026/08/11/2026081108482147212"
+        },
+        "more": "<h4>中文摘要</h4><p>房產平台 Dabang 統計首爾主要大學周邊單間：押金 1,000 萬韓元、33 平方米以下。10 所大學平均月租 62.5 萬，管理費 8.4 萬。</p><p class=\"cd-source\">韓國《Money Today》2026-08-11 報道的中文整理，為平台掛牌均價。核對：2026-12-28。</p><ul><li><a href=\"https://www.mt.co.kr/estate/2026/08/11/2026081108482147212\" target=\"_blank\" rel=\"noopener\">原報道</a></li></ul>"
+      },
+      {
+        "tab": "area",
+        "id": "mid",
+        "title": "城北城東",
+        "region": "中等",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">漢陽・外大 <i>East</i></span><span class=\"ap-v tbd\">中等</span></p><p class=\"ap-en\">Studio near campus</p><div class=\"ap-tags\"><span>押金 1,000 萬</span><span>33㎡ 以下</span><span>韓元/月</span></div><div class=\"ap-g\"><b>2026 年 7 月平均月租</b><dl><dt>韓國外大</dt><dd>67.0 萬</dd><dt>漢陽大</dt><dd>62.8 萬</dd><dt>10 校平均</dt><dd>62.5 萬＋管理費 8.4 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>管理費另計，比價要把兩項加起來。</p>",
+        "primary": {
+          "label": "數據來源",
+          "href": "https://www.mt.co.kr/estate/2026/08/11/2026081108482147212"
+        },
+        "more": "<h4>中文摘要</h4><p>房產平台 Dabang 統計首爾主要大學周邊單間：押金 1,000 萬韓元、33 平方米以下。10 所大學平均月租 62.5 萬，管理費 8.4 萬。</p><p class=\"cd-source\">韓國《Money Today》2026-08-11 報道的中文整理，為平台掛牌均價。核對：2026-12-28。</p><ul><li><a href=\"https://www.mt.co.kr/estate/2026/08/11/2026081108482147212\" target=\"_blank\" rel=\"noopener\">原報道</a></li></ul>"
+      },
+      {
+        "tab": "area",
+        "id": "south",
+        "title": "冠岳銅雀",
+        "region": "較省",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">首爾大・中央 <i>South</i></span><span class=\"ap-v ok\">較省</span></p><p class=\"ap-en\">Studio near campus</p><div class=\"ap-tags\"><span>押金 1,000 萬</span><span>33㎡ 以下</span><span>韓元/月</span></div><div class=\"ap-g\"><b>2026 年 7 月平均月租</b><dl><dt>首爾大</dt><dd>53.3 萬（管理費 9.1 萬）</dd><dt>中央大</dt><dd>52.2 萬（管理費 10.2 萬）</dd><dt>成均館大</dt><dd>55.0 萬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>便宜的區也在漲，開學前一兩個月就要訂。</p>",
+        "primary": {
+          "label": "數據來源",
+          "href": "https://www.mt.co.kr/estate/2026/08/11/2026081108482147212"
+        },
+        "more": "<h4>中文摘要</h4><p>房產平台 Dabang 統計首爾主要大學周邊單間：押金 1,000 萬韓元、33 平方米以下。10 所大學平均月租 62.5 萬，管理費 8.4 萬。</p><p class=\"cd-source\">韓國《Money Today》2026-08-11 報道的中文整理，為平台掛牌均價。核對：2026-12-28。</p><ul><li><a href=\"https://www.mt.co.kr/estate/2026/08/11/2026081108482147212\" target=\"_blank\" rel=\"noopener\">原報道</a></li></ul>"
+      },
+      {
+        "tab": "cost",
+        "id": "budget",
+        "title": "每月總數",
+        "region": "首爾留學",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">首爾留學生 <i>Monthly budget</i></span><span class=\"ap-v ok\">先看這張</span></p><p class=\"ap-en\">Rent included</p><div class=\"ap-tags\"><span>連房租</span><span>不含學費</span><span>不含押金</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>省著過</dt><dd>考試院或雙人宿舍，約 95–115 萬韓元，折 4,800–5,800 元</dd><dt>住單間</dt><dd>約 150–185 萬韓元，折 7,500–9,300 元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>跟家裡談，單間按每月八九千人民幣算，另外備押金。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://studyinkorea.go.kr/ko/life/livingExpense.do"
+        },
+        "more": "<h4>中文摘要</h4><p>這是 OTC 按本頁各項數字加出來的估算，不是官方標準。省著過：住處約 40–55 萬、吃飯 30–40 萬、交通通訊約 10–12 萬、健保約 8 萬韓元。</p><p>住單間：月租加管理費約 71 萬、吃飯 50–70 萬、交通通訊約 12–15 萬、健保約 8 萬，其餘留作日用和雜費。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://studyinkorea.go.kr/ko/life/livingExpense.do\" target=\"_blank\" rel=\"noopener\">韓國留學官網：生活費</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+      },
+      {
+        "tab": "cost",
+        "id": "studio",
+        "title": "單間月租",
+        "region": "大學附近",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學附近單間 <i>One-room studio</i></span><span class=\"ap-v ok\">最多人租</span></p><p class=\"ap-en\">Rent and maintenance</p><div class=\"ap-tags\"><span>押金制</span><span>管理費另計</span><span>2026 年 7 月</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>月租</dt><dd>平均 62.5 萬韓元，加管理費合共 70.9 萬，折約 3,600 元</dd><dt>押金</dt><dd>一般 1,000 萬韓元，折約 5 萬元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>梨花女大附近最貴，連管理費約 87 萬韓元。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.fnnews.com/news/202610090343485982"
+        },
+        "more": "<h4>中文摘要</h4><p>租房平台「多房」統計首爾 10 所主要大學附近 33 平方米以下單間：2026 年 7 月平均月租 62.5 萬韓元（押金 1,000 萬為準），比上年同月高 7.7%。月租加管理費平均 70.9 萬韓元。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://www.fnnews.com/news/202610090343485982\" target=\"_blank\" rel=\"noopener\">金融新聞：大學區單間月租</a></li></ul>"
+      },
+      {
+        "tab": "cost",
+        "id": "goshiwon",
+        "title": "考試院",
+        "region": "考試院小",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考試院小房 <i>Goshiwon</i></span><span class=\"ap-v ok\">省錢</span></p><p class=\"ap-en\">Small private room</p><div class=\"ap-tags\"><span>房間小</span><span>多數共用廚房</span><span>先看窗戶</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>月租</dt><dd>漢陽大附近約 35–55 萬韓元，折 1,800–2,800 元</dd><dt>新裝修</dt><dd>帶獨立衛浴和窗，再貴 5–15 萬韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剛到首爾先住一兩個月，看熟地方再租單間也可以。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://creatrip.com/en/languagecourse/seriescontent/15173/"
+        },
+        "more": "<h4>中文摘要</h4><p>以漢陽大學首爾校區附近沙斤洞為例，考試院月租約 35–55 萬韓元；新建、有獨立衛浴和對外窗的房間會高 5–15 萬韓元。其他大學區價格不同。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://creatrip.com/en/languagecourse/seriescontent/15173/\" target=\"_blank\" rel=\"noopener\">漢陽大附近住宿比較</a></li></ul>"
+      },
+      {
+        "tab": "cost",
+        "id": "dorm",
+        "title": "學校宿舍",
+        "region": "校內宿舍",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校內宿舍 <i>Dormitory</i></span><span class=\"ap-v ok\">名額有限</span></p><p class=\"ap-en\">Per semester</p><div class=\"ap-tags\"><span>不用押金</span><span>按學期交</span><span>早點報</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>雙人間</dt><dd>梨花女大約 150–200 萬韓元一學期，折 7,500–1 萬元</dd><dt>單人間</dt><dd>約 250–350 萬韓元一學期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>宿舍最省心，錄取後第一時間申請。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://oia.ewha.ac.kr/oia/2264/subview.do"
+        },
+        "more": "<h4>中文摘要</h4><p>梨花女大國際處估算（2025 年 11 月）：校內雙人間每學期約 150–200 萬韓元，單人間約 250–350 萬韓元，不收押金。各校收費和供餐安排不同。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+      },
+      {
+        "tab": "cost",
+        "id": "food",
+        "title": "吃飯交通",
+        "region": "吃和行",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">吃和行 <i>Food and transport</i></span><span class=\"ap-v ok\">彈性最大</span></p><p class=\"ap-en\">Meals, subway, bus</p><div class=\"ap-tags\"><span>食堂最省</span><span>外食貴</span><span>地鐵公車</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>自己煮、吃食堂</dt><dd>約 20–30 萬韓元一個月</dd><dt>天天外食</dt><dd>每天約 2.35 萬韓元，一個月約 70 萬</dd><dt>交通</dt><dd>約 5–10 萬韓元一個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>會煮飯，一個月能省一兩千人民幣。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://studyinkorea.go.kr/ko/life/livingExpense.do"
+        },
+        "more": "<h4>中文摘要</h4><p>韓國留學官網估算每月伙食 20–30 萬、交通 5–10 萬韓元，學校食堂一餐約 5,000–15,000 韓元。梨花女大按外食估算每天約 23,539 韓元；地鐵 1,650、公車 1,500 韓元一程。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://studyinkorea.go.kr/ko/life/livingExpense.do\" target=\"_blank\" rel=\"noopener\">韓國留學官網：生活費</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+      },
+      {
+        "tab": "cost",
+        "id": "insurance",
+        "title": "健保雜費",
+        "region": "必交的錢",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">必交的錢 <i>Health insurance</i></span><span class=\"ap-v ok\">別漏算</span></p><p class=\"ap-en\">National Health Insurance</p><div class=\"ap-tags\"><span>每月都交</span><span>登錄證</span><span>開學一次性</span></div><div class=\"ap-g\"><b>大約多少</b><dl><dt>國民健保</dt><dd>2026 年每月 79,310 韓元，折約 400 元</dd><dt>外國人登錄</dt><dd>一次 5 萬韓元</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>健保是必交的，寄帳單到登記地址，搬家要記得改。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://global.seoultech.ac.kr/bound/inbound/living"
+        },
+        "more": "<h4>中文摘要</h4><p>首爾科技大學說明，2026 年留學生國民健康保險每月 79,310 韓元，帳單寄到登記的韓國住址。梨花女大列明外國人登錄費一次 5 萬韓元，書本文具約 30 萬韓元。</p><p class=\"cd-source\">中文整理，非官方譯文。人民幣按 2026-12-23 中間價約 1 元兌 199 韓元折算。核對：2026-12-25。</p><ul><li><a href=\"https://global.seoultech.ac.kr/bound/inbound/living\" target=\"_blank\" rel=\"noopener\">首爾科技大學：留學生生活</a></li><li><a href=\"https://oia.ewha.ac.kr/oia/2264/subview.do\" target=\"_blank\" rel=\"noopener\">梨花女大：生活費估算</a></li></ul>"
+      },
+      {
+        "tab": "copy",
+        "id": "agent",
+        "title": "找中介",
+        "region": "原來的中",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">原來的中介 <i>Original agent</i></span><span class=\"ap-v ok\">先找這裡</span></p><p class=\"ap-en\">Ask for the filed copy</p><div class=\"ap-tags\"><span>保存 5 年</span><span>要副本</span><span>帶證件</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>依據</dt><dd class=\"ap-yes\">中介要保存合約 5 年</dd><dt>帶甚麼</dt><dd>護照或外國人登錄證、房屋地址</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>當初有中介就最簡單，直接請他影印或掃描一份。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.newsis.com/view/NISX20221028_0002065873"
+        },
+        "more": "<h4>中文摘要</h4><p>一般由中介辦理的租約，房東、租客和中介各存一份，中介自簽約日起要保存 5 年，可以要求提供副本。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.newsis.com/view/NISX20221028_0002065873\" target=\"_blank\" rel=\"noopener\">紐西斯：合約遺失處理</a></li></ul>"
+      },
+      {
+        "tab": "copy",
+        "id": "owner",
+        "title": "找房東",
+        "region": "房東那一",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">房東那一份 <i>Landlord copy</i></span><span class=\"ap-v ok\">同時問</span></p><p class=\"ap-en\">Ask the landlord</p><div class=\"ap-tags\"><span>拍照也行</span><span>兩頁都要</span><span>看蓋章</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>請對方</dt><dd>拍下或掃描整份合約，連特約條款</dd><dt>核對</dt><dd>押金、月租、日期、雙方簽章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>房東現在是跟你要合約，也可以反過來請他把手上那份傳給你。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041"
+        },
+        "more": "<h4>中文摘要</h4><p>可依次找房東、中介、不動產交易管理系統、居民中心或登記所；辦過租房貸款的，也可以問銀行有沒有留副本。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041\" target=\"_blank\" rel=\"noopener\">第三方：副本去哪找</a></li></ul>"
+      },
+      {
+        "tab": "copy",
+        "id": "fixed",
+        "title": "確定日期",
+        "region": "居民中心",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">居民中心 <i>Fixed-date record</i></span><span class=\"ap-v ok\">能查紀錄</span></p><p class=\"ap-en\">확정일자 record</p><div class=\"ap-tags\"><span>本人申請</span><span>看有沒有辦過</span><span>可查內容</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>去哪</dt><dd>當初辦理的居民中心或登記所</dd><dt>申請</dt><dd class=\"ap-score\">임대차 정보제공 요청</dd></dl></div><div class=\"ap-g\"><b>用處</b><dl><dt>證明</dt><dd class=\"ap-yes\">簽約日、押金和確定日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>辦過確定日期才有這條紀錄。它不等於原合約，但能證明租約存在。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.homehappyhelper.com/2026/12/lease-contract-lost-reissue.html"
+        },
+        "more": "<h4>中文摘要</h4><p>沒有「合約補發」這個窗口，最接近的做法是向辦理確定日期的機構申請租賃資料。租約當事人可以查閱或取得機構保存的合約資料。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.homehappyhelper.com/2026/12/lease-contract-lost-reissue.html\" target=\"_blank\" rel=\"noopener\">第三方：引住宅租賃保護法</a></li></ul>"
+      },
+      {
+        "tab": "copy",
+        "id": "report",
+        "title": "申報紀錄",
+        "region": "租賃申報",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">租賃申報 <i>Lease report</i></span><span class=\"ap-v tbd\">有申報才有</span></p><p class=\"ap-en\">Real estate transaction system</p><div class=\"ap-tags\"><span>網上查</span><span>看申報證明</span><span>押金月租</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>去哪</dt><dd>不動產交易管理系統</dd><dt>找甚麼</dt><dd class=\"ap-score\">주택 임대차 신고필증</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽約後有申報過租賃的，可以下載申報證明做佐證。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://rtms.molit.go.kr"
+        },
+        "more": "<h4>中文摘要</h4><p>租賃申報證明列有押金、月租和期間，可作為輔助證明。沒有申報過就查不到。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://rtms.molit.go.kr\" target=\"_blank\" rel=\"noopener\">不動產交易管理系統</a></li></ul>"
+      },
+      {
+        "tab": "copy",
+        "id": "resign",
+        "title": "能重簽嗎",
+        "region": "雙方同意",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">雙方同意 <i>Re-signing</i></span><span class=\"ap-v tbd\">小心寫</span></p><p class=\"ap-en\">Replacement copy</p><div class=\"ap-tags\"><span>照原條件</span><span>註明遺失</span><span>寫原日期</span></div><div class=\"ap-g\"><b>可以</b><dl><dt>做法</dt><dd class=\"ap-yes\">寫明原簽約日、原條件、因遺失補立</dd></dl></div><div class=\"ap-g\"><b>不要</b><dl><dt>別這樣</dt><dd class=\"ap-no\">當成新約重簽，或自己補簽房東的名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>找不到副本才走這步。日期寫錯，押金的先後順位可能受影響。</p>",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041"
+        },
+        "more": "<h4>中文摘要</h4><p>合約遺失不代表租約失效，不必急著重簽。找不到副本時，可按原簽約日和原條件補立一份作遺失確認用。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.ajd.co.kr/contents/basic-tip/detail/%EC%9E%84%EB%8C%80%EC%B0%A8%EA%B3%84%EC%95%BD%EC%84%9C_%EB%B6%84%EC%8B%A4_%EC%8B%9C_%EC%9E%AC%EC%9E%91%EC%84%B1_%EB%B0%A9%EB%B2%95%EA%B3%BC_%EC%82%AC%EB%B3%B8_%EB%B0%9C%EA%B8%89%EB%B0%9B%EB%8A%94_%EA%B3%B3_%EC%B4%9D%EC%A0%95%EB%A6%AC-93041\" target=\"_blank\" rel=\"noopener\">第三方：重簽注意</a></li></ul>"
+      },
+      {
+        "tab": "sub",
+        "id": "consent",
+        "title": "房東同意",
+        "region": "民法 6",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">民法 629 條 <i>Landlord consent</i></span><span class=\"ap-v no\">一定要有</span></p><p class=\"ap-en\">Subletting needs consent</p><div class=\"ap-tags\"><span>事先取得</span><span>寫成文字</span><span>全屋或一房</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>原則</dt><dd class=\"ap-no\">沒有房東同意不能轉租</dd><dt>後果</dt><dd class=\"ap-no\">房東可以解除租約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先拿到房東同意，再收下一位租客的錢。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
+        },
+        "more": "<h4>中文摘要</h4><p>轉租合約在原租客和新租客之間有效，但原租客未經房東同意不能轉租；違反時房東可解除租約。法院對沒有背信的特殊情況有例外，要看個案。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租的限制</a></li></ul>"
+      },
+      {
+        "tab": "sub",
+        "id": "letter",
+        "title": "同意書",
+        "region": "寫清五項",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">寫清五項 <i>Consent letter</i></span><span class=\"ap-v ok\">照著寫</span></p><p class=\"ap-en\">What to write</p><div class=\"ap-tags\"><span>地址</span><span>期間</span><span>簽名</span></div><div class=\"ap-g\"><b>要寫</b><dl><dt>房屋</dt><dd>完整地址和房號</dd><dt>人</dt><dd>原租客、新租客、房東</dd><dt>錢</dt><dd>押金、月租交給誰</dd><dt>期間</dt><dd>不超過原租約到期日</dd><dt>簽章</dt><dd class=\"ap-yes\">三方簽名和日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>聊天紀錄也要留，但有簽名的同意書最清楚。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
+        },
+        "more": "<h4>中文摘要</h4><p>法律沒有規定同意的格式。為免爭議，建議寫成書面，列明轉租的範圍、期間、人和付款方式。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租</a></li></ul>"
+      },
+      {
+        "tab": "sub",
+        "id": "duty",
+        "title": "轉租責任",
+        "region": "你還是租",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">你還是租客 <i>You remain liable</i></span><span class=\"ap-v tbd\">責任沒走</span></p><p class=\"ap-en\">Original lease continues</p><div class=\"ap-tags\"><span>月租照交</span><span>損壞照賠</span><span>押金未退</span></div><div class=\"ap-g\"><b>關係</b><dl><dt>對房東</dt><dd class=\"ap-no\">原租約繼續，月租仍由你負責</dd><dt>對新租客</dt><dd>你等於他的房東</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想完全脫身，應談「換租客、重簽新約」，不是轉租。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html"
+        },
+        "more": "<h4>中文摘要</h4><p>房東同意轉租後，原租客與房東的關係照舊存在；新租客同時對房東負直接義務。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://www.easylaw.go.kr/CSA/template/hwp/csm/629/4-3-2-3/parsed/content.view.html\" target=\"_blank\" rel=\"noopener\">韓國法制處：轉租</a></li></ul>"
+      },
+      {
+        "tab": "safe",
+        "id": "proof",
+        "title": "押金留證",
+        "region": "錢和人對",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">錢和人對得上 <i>Deposit evidence</i></span><span class=\"ap-v ok\">全部存檔</span></p><p class=\"ap-en\">Keep records</p><div class=\"ap-tags\"><span>轉帳紀錄</span><span>收據</span><span>房東帳戶</span></div><div class=\"ap-g\"><b>要留</b><dl><dt>付款</dt><dd class=\"ap-yes\">押金、月租轉帳紀錄</dd><dt>房況</dt><dd>入住和退租照片影片</dd><dt>對話</dt><dd>退租、轉租的聊天紀錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>合約丟了，轉帳紀錄就是最有力的旁證，現在就下載。</p>"
+      },
+      {
+        "tab": "safe",
+        "id": "red",
+        "title": "付款紅線",
+        "region": "轉租常見",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">轉租常見坑 <i>Payment red flags</i></span><span class=\"ap-v no\">先別付</span></p><p class=\"ap-en\">Before paying</p><div class=\"ap-tags\"><span>核對屋主</span><span>看同意書</span><span>別付現金</span></div><div class=\"ap-g\"><b>別付</b><dl><dt>沒同意書</dt><dd class=\"ap-no\">對方說房東知道但拿不出文字</dd><dt>名字不同</dt><dd class=\"ap-no\">收款帳戶不是房東也不是原租客</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>接手別人的轉租房，也用同一張清單核對。</p>"
+      },
+      {
+        "tab": "svc",
+        "id": "help",
+        "title": "免費初評",
+        "region": "看你缺甚",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看你缺甚麼 <i>Free review</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">What to ask for</p><div class=\"ap-tags\"><span>缺哪份</span><span>找誰要</span><span>韓文怎麼說</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>文件</dt><dd>還能從哪裡補到</dd><dt>順序</dt><dd>先找誰、怎麼開口</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把租屋城市、有沒有中介、有沒有辦過確定日期告訴我們。</p>",
+        "primary": {
+          "label": "立即諮詢",
+          "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E9%9F%93%E5%9C%8B%E7%A7%9F%E6%88%BF%EF%BC%88%E5%85%8D%E8%B2%BB%E5%88%9D%E8%A9%95%EF%BC%89%0A%E7%A7%9F%E5%B1%8B%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E4%B8%AD%E4%BB%8B%EF%BC%9A%0A%E9%81%87%E5%88%B0%E7%9A%84%E5%95%8F%E9%A1%8C%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "svc",
+        "id": "paid",
+        "title": "文件協助",
+        "region": "韓文訊息",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">韓文訊息 <i>Korean messages</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Letters and translation</p><div class=\"ap-tags\"><span>韓文訊息</span><span>同意書草稿</span><span>合約翻譯</span></div><div class=\"ap-g\"><b>可以幫</b><dl><dt>溝通</dt><dd>寫給中介和房東的韓文訊息</dd><dt>文件</dt><dd>同意書草稿、合約中文說明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不代你簽名，也不處理訴訟。</p>",
+        "primary": {
+          "label": "立即諮詢",
+          "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E9%9F%93%E5%9C%8B%E7%A7%9F%E6%88%BF%EF%BC%88%E6%96%87%E4%BB%B6%E5%8D%94%E5%8A%A9%EF%BC%89%0A%E7%A7%9F%E5%B1%8B%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%9C%89%E6%B2%92%E6%9C%89%E4%B8%AD%E4%BB%8B%EF%BC%9A%0A%E9%81%87%E5%88%B0%E7%9A%84%E5%95%8F%E9%A1%8C%EF%BC%9A"
+        }
+      },
+      {
+        "tab": "svc",
+        "id": "free",
+        "title": "免費諮詢",
+        "region": "首爾市府",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">官方幫忙 <i>City help</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free counselling</p><div class=\"ap-tags\"><span>中文</span><span>租房合約</span><span>押金糾紛</span></div><div class=\"ap-g\"><b>找誰</b><dl><dt>外國人居民中心</dt><dd><a href=\"tel:+82222294900\">02-2229-4900</a>｜help@sfrc.seoul.kr</dd><dt>租賃支援中心</dt><dd><a href=\"tel:+82221331200\">02-2133-1200</a>（韓語）</dd><dt>茶山熱線</dt><dd><a href=\"tel:+822120\">02-120</a> 按 9 選中文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽約前看不懂，先找官方問一次，不花錢。</p>",
+        "primary": {
+          "label": "市府介紹",
+          "href": "https://news.seoul.go.kr/welfare/archives/144416"
+        }
+      },
+      {
+        "tab": "svc",
+        "id": "contact",
+        "title": "代聯中介",
+        "region": "OTC 協助",
+        "chips": [],
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">聯絡中介 <i>Agent contact</i></span><span class=\"ap-v ok\">評估報價</span></p><p class=\"ap-en\">We contact agents</p><div class=\"ap-tags\"><span>韓文詢問</span><span>整理回覆</span><span>核對資料</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>您提供</dt><dd>學校、預算、入住日、想住的地鐵站</dd><dt>OTC 做</dt><dd>韓文詢問中介、整理房源和費用</dd><dt>不做</dt><dd>不代付押金、不代簽約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>房子和房東仍要本人或受託人現場核對。</p>",
+        "primary": {
+          "label": "評估報價",
+          "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A%E9%9F%93%E5%9C%8B%E7%A7%9F%E6%88%BF%E8%81%AF%E7%B5%A1%E4%B8%AD%E4%BB%8B"
+        }
+      }
+    ]
+  }
 }
