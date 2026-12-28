@@ -78,6 +78,10 @@
     "searchPlaceholder": "搜尋關鍵詞",
     "tabs": [
       {
+        "id": "ai",
+        "label": "AI題庫"
+      },
+      {
         "id": "mock",
         "label": "模擬面試"
       },
@@ -109,6 +113,308 @@
     "tip": "",
     "groupTitle": "大學入學面試與補充申請輔導｜面試輔導要點",
     "cards": [
+      {
+        "id": "ai-how",
+        "tab": "ai",
+        "region": "用法",
+        "title": "怎麼練",
+        "chips": [
+          "計時作答",
+          "追問",
+          "回饋"
+        ],
+        "desc": "<p>AI 題庫按報考院校、課程和面試通知出題。</p><p><b>一節流程：</b>抽題 → 計時作答 1–2 分鐘 → AI 追問 → 回饋內容、結構和表達 → 再答一次。</p><p>下面各卡是公開示例題，按個案設定的整套題目在報名後使用。</p>",
+        "noteLabel": "提醒",
+        "note": "練習題非院校真題；不代寫背誦稿。",
+        "wide": false
+      },
+      {
+        "id": "ai-motive",
+        "tab": "ai",
+        "region": "通用",
+        "title": "動機題",
+        "chips": [
+          "選科",
+          "選校",
+          "規劃"
+        ],
+        "desc": "<p>考的是為何選這科、這間學校。</p><p><b>1.</b> 為甚麼選這個課程？<br><span lang=\"en\">Why this programme?</span></p><p><b>2.</b> 為甚麼選我們學校？<br><span lang=\"en\">Why our university?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>為甚麼選這個課程？<br><span lang=\"en\">Why this programme?</span></li><li>為甚麼選我們學校？<br><span lang=\"en\">Why our university?</span></li><li>五年後想做甚麼？<br><span lang=\"en\">Where do you see yourself in five years?</span></li><li>這個課程哪一科最吸引？<br><span lang=\"en\">Which course in the curriculum interests you most?</span></li><li>如果不獲取錄，下一步怎樣？<br><span lang=\"en\">What is your plan if you are not admitted?</span></li></ul>"
+      },
+      {
+        "id": "ai-self",
+        "tab": "ai",
+        "region": "通用",
+        "title": "自我介紹",
+        "chips": [
+          "經歷",
+          "強弱",
+          "例子"
+        ],
+        "desc": "<p>每個優點都要配一件真事。</p><p><b>1.</b> 用一分鐘介紹自己。<br><span lang=\"en\">Introduce yourself in one minute.</span></p><p><b>2.</b> 講一次失敗和學到甚麼。<br><span lang=\"en\">Tell us about a failure and what you learned.</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>用一分鐘介紹自己。<br><span lang=\"en\">Introduce yourself in one minute.</span></li><li>講一次失敗和學到甚麼。<br><span lang=\"en\">Tell us about a failure and what you learned.</span></li><li>最大的弱點是甚麼？<br><span lang=\"en\">What is your main weakness?</span></li><li>講一次與人合作的經歷。<br><span lang=\"en\">Describe a time you worked in a team.</span></li><li>課餘最投入的事是甚麼？<br><span lang=\"en\">What do you care about outside school?</span></li></ul>"
+      },
+      {
+        "id": "ai-group",
+        "tab": "ai",
+        "region": "小組",
+        "title": "小組討論",
+        "chips": [
+          "表達",
+          "回應",
+          "總結"
+        ],
+        "desc": "<p>看能否講清觀點、接住別人、推進討論。</p><p><b>1.</b> 學校應否禁售含糖飲品？<br><span lang=\"en\">Should schools ban sugary drinks?</span></p><p><b>2.</b> AI 應否用於功課？<br><span lang=\"en\">Should AI be allowed for coursework?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>學校應否禁售含糖飲品？<br><span lang=\"en\">Should schools ban sugary drinks?</span></li><li>AI 應否用於功課？<br><span lang=\"en\">Should AI be allowed for coursework?</span></li><li>資源有限，四個社區項目只能資助一個，怎樣選？<br><span lang=\"en\">With one budget, which of four community projects would you fund?</span></li><li>外賣即棄餐具應否全面禁止？<br><span lang=\"en\">Should all disposable takeaway tableware be banned?</span></li></ul>"
+      },
+      {
+        "id": "ai-ask",
+        "tab": "ai",
+        "region": "通用",
+        "title": "追問反問",
+        "chips": [
+          "追問",
+          "反問"
+        ],
+        "desc": "<p>背稿最怕追問；最後的提問也看準備。</p><p><b>1.</b> 可否舉一個例子？<br><span lang=\"en\">Can you give an example?</span></p><p><b>2.</b> 反對的人會怎樣說？<br><span lang=\"en\">What would someone who disagrees say?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>可否舉一個例子？<br><span lang=\"en\">Can you give an example?</span></li><li>反對的人會怎樣說？<br><span lang=\"en\">What would someone who disagrees say?</span></li><li>剛才提到的經歷，本人做了哪部分？<br><span lang=\"en\">What exactly was your role?</span></li><li>反問：一年級學生有甚麼實習機會？<br><span lang=\"en\">Ask them: what placements are open to students?</span></li></ul>"
+      },
+      {
+        "id": "ai-food",
+        "tab": "ai",
+        "region": "專業",
+        "title": "營養食品",
+        "chips": [
+          "食安",
+          "營養",
+          "時事"
+        ],
+        "desc": "<p>食物科學、食物安全及營養課程用。</p><p><b>1.</b> 食物科技和人類營養，想讀哪邊？為甚麼？<br><span lang=\"en\">Food technology or human nutrition: which and why?</span></p><p><b>2.</b> 講一宗近期食物安全新聞，問題出在哪一環？<br><span lang=\"en\">Pick a recent food safety incident. Where did the system fail?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>食物科技和人類營養，想讀哪邊？為甚麼？<br><span lang=\"en\">Food technology or human nutrition: which and why?</span></li><li>講一宗近期食物安全新聞，問題出在哪一環？<br><span lang=\"en\">Pick a recent food safety incident. Where did the system fail?</span></li><li>代糖是否比糖健康？<br><span lang=\"en\">Are sweeteners healthier than sugar?</span></li><li>怎樣向長者解釋低鹽飲食？<br><span lang=\"en\">How would you explain a low-salt diet to an older person?</span></li><li>超加工食品應否加警告標籤？<br><span lang=\"en\">Should ultra-processed food carry warning labels?</span></li><li>植物肉能否取代肉類？<br><span lang=\"en\">Can plant-based meat replace meat?</span></li></ul>"
+      },
+      {
+        "id": "ai-nursing",
+        "tab": "ai",
+        "region": "專業",
+        "title": "護理題庫",
+        "chips": [
+          "照護",
+          "倫理",
+          "溝通"
+        ],
+        "desc": "<p>護理及精神護理課程用。</p><p><b>1.</b> 病人拒絕服藥，怎樣處理？<br><span lang=\"en\">A patient refuses medication. What would you do?</span></p><p><b>2.</b> 護士最重要的特質是甚麼？<br><span lang=\"en\">What is the most important quality in a nurse?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>病人拒絕服藥，怎樣處理？<br><span lang=\"en\">A patient refuses medication. What would you do?</span></li><li>護士最重要的特質是甚麼？<br><span lang=\"en\">What is the most important quality in a nurse?</span></li><li>發現同事出錯，會怎樣做？<br><span lang=\"en\">You notice a colleague has made an error. What now?</span></li><li>怎樣應付輪班壓力？<br><span lang=\"en\">How would you cope with shift work?</span></li><li>家屬要求隱瞞病情，怎樣看？<br><span lang=\"en\">A family asks you to hide a diagnosis. Your view?</span></li></ul>"
+      },
+      {
+        "id": "ai-therapy",
+        "tab": "ai",
+        "region": "專業",
+        "title": "治療題庫",
+        "chips": [
+          "言語",
+          "物治",
+          "職治"
+        ],
+        "desc": "<p>言語治療、物理治療、職業治療用。</p><p><b>1.</b> 這個專業和其他治療專業有何分別？<br><span lang=\"en\">How does this profession differ from other therapies?</span></p><p><b>2.</b> 小朋友不肯配合訓練，怎樣辦？<br><span lang=\"en\">A child will not cooperate. What would you do?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>這個專業和其他治療專業有何分別？<br><span lang=\"en\">How does this profession differ from other therapies?</span></li><li>小朋友不肯配合訓練，怎樣辦？<br><span lang=\"en\">A child will not cooperate. What would you do?</span></li><li>怎樣向家長解釋進度很慢？<br><span lang=\"en\">How would you explain slow progress to parents?</span></li><li>人口老化帶來甚麼需要？<br><span lang=\"en\">What does an ageing population need from your field?</span></li><li>講一次耐心幫人的經歷。<br><span lang=\"en\">Describe a time you helped someone patiently.</span></li></ul>"
+      },
+      {
+        "id": "ai-pharm",
+        "tab": "ai",
+        "region": "專業",
+        "title": "藥劑獸醫",
+        "chips": [
+          "藥劑",
+          "獸醫",
+          "情境"
+        ],
+        "desc": "<p>藥劑及獸醫課程用。</p><p><b>1.</b> 顧客沒有處方要買處方藥，怎樣處理？<br><span lang=\"en\">Someone asks for a prescription drug without a prescription.</span></p><p><b>2.</b> 抗藥性為何是問題？<br><span lang=\"en\">Why does antimicrobial resistance matter?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>顧客沒有處方要買處方藥，怎樣處理？<br><span lang=\"en\">Someone asks for a prescription drug without a prescription.</span></li><li>抗藥性為何是問題？<br><span lang=\"en\">Why does antimicrobial resistance matter?</span></li><li>主人無力負擔治療，怎樣做？<br><span lang=\"en\">An owner cannot afford treatment. What would you do?</span></li><li>安樂死的倫理考慮是甚麼？<br><span lang=\"en\">What are the ethics of euthanising an animal?</span></li><li>講一次觀察或實習中的發現。<br><span lang=\"en\">What did you learn from your work experience?</span></li></ul>"
+      },
+      {
+        "id": "ai-edu",
+        "tab": "ai",
+        "region": "專業",
+        "title": "教育社工",
+        "chips": [
+          "教育",
+          "社工",
+          "情境"
+        ],
+        "desc": "<p>教育、社工、心理相關課程用。</p><p><b>1.</b> 學生上課一直玩手機，怎樣處理？<br><span lang=\"en\">A pupil keeps using a phone in class. What would you do?</span></p><p><b>2.</b> 融合教育最大的困難是甚麼？<br><span lang=\"en\">What is the hardest part of inclusive education?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>學生上課一直玩手機，怎樣處理？<br><span lang=\"en\">A pupil keeps using a phone in class. What would you do?</span></li><li>融合教育最大的困難是甚麼？<br><span lang=\"en\">What is the hardest part of inclusive education?</span></li><li>朋友透露情緒困擾並要求保密，怎樣做？<br><span lang=\"en\">A friend confides distress and asks you to keep it secret.</span></li><li>好老師的條件是甚麼？<br><span lang=\"en\">What makes a good teacher?</span></li><li>社區最需要改善的問題是甚麼？<br><span lang=\"en\">What problem in your community most needs attention?</span></li></ul>"
+      },
+      {
+        "id": "ai-biz",
+        "tab": "ai",
+        "region": "專業",
+        "title": "商科題庫",
+        "chips": [
+          "商業",
+          "時事",
+          "個案"
+        ],
+        "desc": "<p>商科、酒店旅遊、市場管理用。</p><p><b>1.</b> 講一間欣賞的公司和原因。<br><span lang=\"en\">Which company do you admire and why?</span></p><p><b>2.</b> 一間茶餐廳生意下跌，怎樣分析？<br><span lang=\"en\">A local café is losing customers. How would you analyse it?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>講一間欣賞的公司和原因。<br><span lang=\"en\">Which company do you admire and why?</span></li><li>一間茶餐廳生意下跌，怎樣分析？<br><span lang=\"en\">A local café is losing customers. How would you analyse it?</span></li><li>AI 會取代哪些工作？<br><span lang=\"en\">Which jobs will AI replace?</span></li><li>企業利潤和環保衝突時怎樣取捨？<br><span lang=\"en\">How should firms trade off profit and environment?</span></li><li>本地旅遊業可以怎樣吸引回頭客？<br><span lang=\"en\">How can local tourism win repeat visitors?</span></li></ul>"
+      },
+      {
+        "id": "ai-tech",
+        "tab": "ai",
+        "region": "專業",
+        "title": "理工題庫",
+        "chips": [
+          "工程",
+          "電腦",
+          "解難"
+        ],
+        "desc": "<p>工程、電腦、數據科學用。</p><p><b>1.</b> 講一個做過的專案和遇到的難題。<br><span lang=\"en\">Describe a project and the hardest problem in it.</span></p><p><b>2.</b> 怎樣向十歲小朋友解釋互聯網？<br><span lang=\"en\">Explain the internet to a ten-year-old.</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>講一個做過的專案和遇到的難題。<br><span lang=\"en\">Describe a project and the hardest problem in it.</span></li><li>怎樣向十歲小朋友解釋互聯網？<br><span lang=\"en\">Explain the internet to a ten-year-old.</span></li><li>程式出錯時第一步做甚麼？<br><span lang=\"en\">Your program fails. What do you do first?</span></li><li>人工智能有甚麼風險？<br><span lang=\"en\">What are the risks of AI?</span></li><li>估算全港一天用多少支膠樽。<br><span lang=\"en\">Estimate how many plastic bottles the city uses in a day.</span></li></ul>"
+      },
+      {
+        "id": "ai-med",
+        "tab": "ai",
+        "region": "專業",
+        "title": "醫牙題庫",
+        "chips": [
+          "MMI",
+          "倫理",
+          "溝通"
+        ],
+        "desc": "<p>醫科、牙科多站式面試（MMI）用，每站限時作答。</p><p><b>1.</b> 兩個病人都急需一張病床，怎樣決定？<br><span lang=\"en\">Two patients need the last bed. How do you decide?</span></p><p><b>2.</b> 怎樣向病人講壞消息？<br><span lang=\"en\">How would you break bad news to a patient?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>兩個病人都急需一張病床，怎樣決定？<br><span lang=\"en\">Two patients need the last bed. How do you decide?</span></li><li>怎樣向病人講壞消息？<br><span lang=\"en\">How would you break bad news to a patient?</span></li><li>十六歲病人要求向父母保密，怎樣處理？<br><span lang=\"en\">A 16-year-old asks you not to tell their parents.</span></li><li>為甚麼讀醫而不是護理？<br><span lang=\"en\">Why medicine rather than nursing?</span></li><li>看圖兩分鐘，向對方描述。<br><span lang=\"en\">Describe a picture so your partner can draw it.</span></li><li>公營醫院輪候時間長，可以怎樣改善？<br><span lang=\"en\">How could public hospital waiting times be reduced?</span></li></ul>"
+      },
+      {
+        "id": "ai-law",
+        "tab": "ai",
+        "region": "專業",
+        "title": "法律題庫",
+        "chips": [
+          "案例",
+          "辯論",
+          "時事"
+        ],
+        "desc": "<p>法律學士、JD 用。</p><p><b>1.</b> 法律和道德有甚麼分別？<br><span lang=\"en\">How do law and morality differ?</span></p><p><b>2.</b> 明知當事人有罪，律師應否代表？<br><span lang=\"en\">Should a lawyer defend a client they believe is guilty?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>法律和道德有甚麼分別？<br><span lang=\"en\">How do law and morality differ?</span></li><li>明知當事人有罪，律師應否代表？<br><span lang=\"en\">Should a lawyer defend a client they believe is guilty?</span></li><li>社交平台應否為用戶言論負責？<br><span lang=\"en\">Should platforms be liable for what users post?</span></li><li>講一條認為需要修改的法例。<br><span lang=\"en\">Name a law you would change and why.</span></li><li>讀一段案情，兩分鐘後講立場。<br><span lang=\"en\">Read a short scenario and state your position in two minutes.</span></li></ul>"
+      },
+      {
+        "id": "ai-hotel",
+        "tab": "ai",
+        "region": "專業",
+        "title": "酒旅題庫",
+        "chips": [
+          "服務",
+          "情境",
+          "行業"
+        ],
+        "desc": "<p>酒店、旅遊、款待管理用。</p><p><b>1.</b> 客人投訴房間未收拾好，怎樣處理？<br><span lang=\"en\">A guest complains the room is not ready. What do you do?</span></p><p><b>2.</b> 好服務是甚麼？舉一個親身例子。<br><span lang=\"en\">What is good service? Give an example.</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>客人投訴房間未收拾好，怎樣處理？<br><span lang=\"en\">A guest complains the room is not ready. What do you do?</span></li><li>好服務是甚麼？舉一個親身例子。<br><span lang=\"en\">What is good service? Give an example.</span></li><li>本地旅遊業最大的挑戰是甚麼？<br><span lang=\"en\">What is the biggest challenge for local tourism?</span></li><li>為甚麼想做款待業？<br><span lang=\"en\">Why hospitality?</span></li><li>團隊趕不及時，怎樣分工？<br><span lang=\"en\">Your team is running late. How do you divide the work?</span></li></ul>"
+      },
+      {
+        "id": "ai-social",
+        "tab": "ai",
+        "region": "專業",
+        "title": "社科數據",
+        "chips": [
+          "社會",
+          "社工",
+          "數據"
+        ],
+        "desc": "<p>社會科學、應用社會科學、社會數據科學用。</p><p><b>1.</b> 講一個關心的社會議題和原因。<br><span lang=\"en\">Which social issue concerns you and why?</span></p><p><b>2.</b> 怎樣判斷一份民調是否可信？<br><span lang=\"en\">How would you judge whether a survey is reliable?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>講一個關心的社會議題和原因。<br><span lang=\"en\">Which social issue concerns you and why?</span></li><li>怎樣判斷一份民調是否可信？<br><span lang=\"en\">How would you judge whether a survey is reliable?</span></li><li>大數據會帶來甚麼私隱問題？<br><span lang=\"en\">What privacy problems does big data create?</span></li><li>社工和義工有何分別？<br><span lang=\"en\">How is a social worker different from a volunteer?</span></li><li>貧窮可以怎樣量度？<br><span lang=\"en\">How can poverty be measured?</span></li></ul>"
+      },
+      {
+        "id": "ai-arts",
+        "tab": "ai",
+        "region": "藝術",
+        "title": "藝術表演",
+        "chips": [
+          "音樂",
+          "戲劇",
+          "作品"
+        ],
+        "desc": "<p>演藝、音樂、設計及媒體創作用。</p><p><b>1.</b> 講一件最滿意的作品和創作過程。<br><span lang=\"en\">Talk about your best work and how you made it.</span></p><p><b>2.</b> 影響最深的藝術家是誰？<br><span lang=\"en\">Who has influenced you most?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>講一件最滿意的作品和創作過程。<br><span lang=\"en\">Talk about your best work and how you made it.</span></li><li>影響最深的藝術家是誰？<br><span lang=\"en\">Who has influenced you most?</span></li><li>試奏或表演出錯，怎樣處理？<br><span lang=\"en\">What do you do if you make a mistake mid-performance?</span></li><li>收到嚴厲批評怎樣回應？<br><span lang=\"en\">How do you respond to harsh criticism?</span></li><li>畢業後怎樣靠這門藝術生活？<br><span lang=\"en\">How will you make a living from your art?</span></li></ul>"
+      },
+      {
+        "id": "ai-counsel",
+        "tab": "ai",
+        "region": "研所",
+        "title": "諮商心理",
+        "chips": [
+          "研所",
+          "演練",
+          "倫理"
+        ],
+        "desc": "<p>台灣諮商、心理研究所口試用。</p><p><b>1.</b> 為甚麼轉讀諮商？<br><span lang=\"en\">Why are you moving into counselling?</span></p><p><b>2.</b> 來談者透露想傷害自己，第一步做甚麼？<br><span lang=\"en\">A client says they want to hurt themselves. What is your first step?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>為甚麼轉讀諮商？<br><span lang=\"en\">Why are you moving into counselling?</span></li><li>來談者透露想傷害自己，第一步做甚麼？<br><span lang=\"en\">A client says they want to hurt themselves. What is your first step?</span></li><li>保密原則甚麼時候例外？<br><span lang=\"en\">When can confidentiality be broken?</span></li><li>自己的經歷會怎樣影響晤談？<br><span lang=\"en\">How might your own history affect a session?</span></li><li>想研究甚麼題目？<br><span lang=\"en\">What would you like to research?</span></li></ul>"
+      },
+      {
+        "id": "ai-phd",
+        "tab": "ai",
+        "region": "研究",
+        "title": "研究博士",
+        "chips": [
+          "研究",
+          "方法",
+          "導師"
+        ],
+        "desc": "<p>研究型碩士、博士面試用。</p><p><b>1.</b> 兩分鐘講清研究問題。<br><span lang=\"en\">State your research question in two minutes.</span></p><p><b>2.</b> 為甚麼用這個方法？有甚麼限制？<br><span lang=\"en\">Why this method, and what are its limits?</span></p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "more": "<p><strong>練習題（非院校真題）</strong></p><ul><li>兩分鐘講清研究問題。<br><span lang=\"en\">State your research question in two minutes.</span></li><li>為甚麼用這個方法？有甚麼限制？<br><span lang=\"en\">Why this method, and what are its limits?</span></li><li>研究和導師的方向怎樣接上？<br><span lang=\"en\">How does your project fit your supervisor’s work?</span></li><li>結果和預期相反，怎樣辦？<br><span lang=\"en\">What if your results contradict your hypothesis?</span></li><li>經費和時間不夠，先砍哪部分？<br><span lang=\"en\">If time or funding runs short, what do you cut first?</span></li></ul>"
+      },
       {
         "id": "mock-method",
         "tab": "mock",
@@ -717,6 +1023,27 @@
           "href": "https://facdent.hku.hk/learning/undergraduate.php"
         },
         "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><p>港大牙醫學院：非聯招考生沿用港大一般入學標準，可參考聯招科目要求（英文 4 級、數學 3 級、生物或化學 3 級）；成績好、修讀科學科、個人陳述與推薦信出色、把牙科列作第一志願者優先。一般要先面試才發錄取。2027 年入學首輪評審截止 2026 年 11 月 25 日中午，正式截止 2027 年 8 月 25 日中午。</p><p>加拿大卑詩省文憑：港大要求最好五科平均 90% 或以上，12 年級英文 80%。非本地生牙科學費每年 590,000 港元。</p><p>日後想回加拿大執業：港大牙科學位不在加拿大牙科認證委員會認可名單內，要走加拿大國家牙科考試局的等效程序（三項考試）才可考執照。卑詩大學牙醫則要先讀滿三年本科（90 學分）才能申請。</p><p>來源：港大牙醫學院、港大招生處、加拿大國家牙科考試局；核對日期 2026-12-19。</p>"
+      },
+      {
+        "id": "hk-polyu-fsn",
+        "tab": "hk",
+        "region": "香港",
+        "badge": "食營",
+        "title": "理大食營",
+        "chips": [
+          "JS3255",
+          "英語",
+          "個人或小組"
+        ],
+        "desc": "<p>理大食物科學及營養學組合課程 BSc (Hons) Scheme in Food Science and Nutrition。面試以英語進行，個人或小組形式，獲篩選者才受邀。</p><p><b>時長：</b>聯招約 30 分鐘（文憑試放榜後）；非聯招一年級約 45–60 分鐘（11 月至 8 月）。</p><p><b>準備重點：</b>食物科技與人類營養的分別、一宗食安新聞、英語小組討論。</p>",
+        "noteLabel": "",
+        "note": "",
+        "wide": false,
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.polyu.edu.hk/study/ug/non-jupas/2027/js3255"
+        },
+        "more": "<p><strong>中文摘要（非官方翻譯）</strong></p><ul><li>2027 年 9 月入學；目的：評估申請人是否適合本組合課程。</li><li>聯招：文憑試放榜後如有需要安排，約 30 分鐘，英語，個人或小組。</li><li>非聯招一年級：11 月至 8 月如有需要安排，約 45–60 分鐘，英語，個人或小組。</li><li>非本地及其他學歷：11 月至 7 月如有需要安排，約 30 分鐘，英語，海外申請人可網上面試。</li></ul><p>來源：香港理工大學本科課程頁；核對日期 2026-12-28，以面試通知為準。</p>"
       },
       {
         "id": "tw-ntnu-security",
