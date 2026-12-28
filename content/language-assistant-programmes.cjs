@@ -8,13 +8,13 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/runxue/">潤學合集</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/runxue/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['先看定位', '教英語', '歐洲中文', '亞洲中文', '美洲中文', '台灣華語', '服務問答'].map(t => ({ id: t, label: t }));
+  const tabs = a.tabs.map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '助教項目', subtitle: '各國語言助教項目；按頁籤篩選，或搜尋國家、護照。',
     searchPlaceholder: '搜尋台灣、日本、中文', groupTitle: '潤學案例',
-    tabs, tipLabel: '先說清楚', tip: '先按護照看能報哪些；都是政府交換項目，入選由官方決定，不是移民通道，交錢包入選的別信。',
+    tabs, groups: a.groups, tipLabel: '先說清楚', tip: '先按護照看能報哪些；都是政府交換項目，入選由官方決定，不是移民通道，交錢包入選的別信。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
   const start = html.indexOf('<section><h2 id="topic-0">'), end = html.indexOf('<section><h2 id="topic-4">');

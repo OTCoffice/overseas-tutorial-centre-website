@@ -1,266 +1,983 @@
 {
- "slug": "language-assistant-programmes",
- "path": "/zh/services/language-assistant-programmes/",
- "name": "助教合集",
- "sub": "潤學合集・各國語言助教・按護照看能報哪些",
- "summary": "各國政府語言助教項目合集：西班牙英語與中文助教、英國中文助教、法國與德國華語助教、日本 JET 國際交流員、韓國中文項目、國際中文志願者、美國富布萊特、台灣教育部華語教師；按大陸、台灣、港澳護照標明能報哪些。",
- "audience": "英語、中文或其他外語好，想以助教身份在國外住一年的本科生、畢業生和華語老師。",
- "items": [
-  [
-   "免費初評",
-   "按護照、語言、學歷篩出能報的項目。"
+  "slug": "language-assistant-programmes",
+  "path": "/zh/services/language-assistant-programmes/",
+  "name": "助教合集",
+  "sub": "潤學合集・各國語言助教・按護照看能報哪些",
+  "summary": "各國語言助教合集：按護照看西班牙、英國、法國、德國、日本、韓國、美國、紐西蘭、澳洲等項目，附條件、補助、時間表、申請材料與相關職位。",
+  "audience": "英語、中文或其他外語好，想以助教身份在國外住一年的本科生、畢業生和華語老師。",
+  "items": [
+    [
+      "免費初評",
+      "按護照、語言、學歷篩出能報的項目。"
+    ],
+    [
+      "申請材料",
+      "動機信、推薦信草稿、翻譯。"
+    ],
+    [
+      "網申簽證",
+      "平台填表、材料核對、簽證清單。"
+    ]
   ],
-  [
-   "申請材料",
-   "動機信、推薦信草稿、翻譯。"
+  "materials": "護照、學位證及成績單、語言證書、推薦人聯絡方式、可出發時間。",
+  "english": "LANGUAGE ASSISTANT PROGRAMMES",
+  "line": "Teach · Live · Explore",
+  "related": "/zh/services/runxue/",
+  "relatedName": "潤學合集",
+  "titleZh": "助教合集｜各國語言助教項目：西班牙、英國、法國、德國、日本、韓國、美國｜海外督導 OTC",
+  "shareImageZh": "/assets/social/language-assistant-programmes-share-20261209.png",
+  "socialImageVersion": "v=20261209-1",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2026-12-28",
+  "feeScope": "初評免費。材料撰寫、網申和簽證材料如需委託，開始前書面列明內容、費用及時間。OTC 不保證入選、分配或簽證。",
+  "thirdPartyCosts": "語言考試、文件翻譯、無犯罪紀錄證明、簽證費、機票及生活費由本人支付（部分項目有機票補助）。",
+  "outcomes": "入選與分配由各國主辦機構決定；簽證由各國使領館審批。",
+  "intro": "語言助教多是政府或官方機構之間的交換項目：到當地學校協助語言課，每週十幾個小時，領補助過一年。能不能報，第一看護照：大陸護照主要看西班牙、英國中文、日本國際交流員、韓國、紐西蘭和國際中文志願者；台灣護照有法國、德國、富布萊特及教育部多個通道；港澳護照主要看西班牙英語助教；星馬、英美護照另有通道。下面分六欄：選項目、查護照、辦申請、任期後、相關項目、代辦。",
+  "cards": [
+    [
+      "選項目",
+      "西英助教",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">西班牙教育部 <i>Auxiliares de Conversación</i></span><span class=\"ap-v ok\">大陸港澳可報</span></p><p class=\"ap-en\">English assistants in Spain</p><div class=\"ap-tags\"><span>英語 C2</span><span>14–16 節</span><span>6 月報名</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>大陸、香港、澳門</dd><dt>語言</dt><dd class=ap-score>英語 C2</dd><dt>資格</dt><dd>畢業或大四</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>€800–1,000／月＋醫保</dd><dt>任期</dt><dd>約 11 月至 5 月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>華人能報的英語助教裡最主要的一個，詳情看專頁。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/spain-language-assistant/"
+        }
+      }
+    ],
+    [
+      "選項目",
+      "西中助教",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">西班牙教育部 <i>Auxiliares de chino</i></span><span class=\"ap-v tbd\">名額少</span></p><p class=\"ap-en\">Chinese assistants in Spain</p><div class=\"ap-tags\"><span>語言文學</span><span>14 小時</span><span>6 月報名</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>中國大陸</dd><dt>語言</dt><dd class=ap-score>中文母語；西語有加分</dd><dt>資格</dt><dd>語言文學類（優先西語）或應屆</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>最低 €800／月（14 小時）</dd><dt>任期</dt><dd>11/1–5/31</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>西語專業出身的優先看這個。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.educacionfpydeportes.gob.es/china/en/convocatorias-y-programas/convocatorias-china/auxiliares-conversacion.html"
+        },
+        "more": "<p>2026–2027 屆報名期為 2026 年 6 月 2 日至 30 日；每週 14 小時，每月最低 800 歐元，部分自治區因課時增加而略高。</p><p class=\"cd-src\">來源：西班牙教育部駐華教育處中文助教頁；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "英國中文",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">英國文化協會 <i>Mandarin Language Assistants</i></span><span class=\"ap-v ok\">大陸可報</span></p><p class=\"ap-en\">British Council MLA</p><div class=\"ap-tags\"><span>中小學</span><span>12 小時起</span><span>政府交換</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中國大陸</dd><dt>語言</dt><dd class=ap-score>英語面試</dd><dt>資格</dt><dd>經國內學校、教育部門推薦</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>按英國最低時薪，每週 12 小時起</dd><dt>任期</dt><dd>9 月中至 6 月底</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要先在國內拿到推薦名額。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.britishcouncil.org/school-resources/employ-language-assistant/how-it-works/appointment-payment"
+        },
+        "more": "<p>英國文化協會：中文語言助教任期為 2026 年 9 月中至 2027 年 6 月 30 日；學校須支付移民健康附加費及按國家最低時薪計的工資，每週最少 12 小時；助教以政府授權交換簽證赴英，由英國文化協會擔保。大陸渠道：歷年由英國使館文化教育處與國家漢辦（現中外語言交流合作中心）合作選拔，須經所在學校及教育部門推薦。</p><p class=\"cd-src\">來源：英國文化協會「聘請語言助教」頁及歷年中文助教申請指南；核對日期 2026-12-09。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "英國外派",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">英國文化協會 <i>English Language Assistants</i></span><span class=\"ap-v tbd\">看資格</span></p><p class=\"ap-en\">Assistants from the UK</p><div class=\"ap-tags\"><span>西班牙</span><span>奧地利等</span><span>1/28 截止</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>在英就學者（資格看官方頁）</dd><dt>語言</dt><dd class=ap-score>英語母語水平</dd><dt>資格</dt><dd>本科在讀或畢業</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>津貼或工資，按派往國</dd><dt>任期</dt><dd>2027 年秋起一學年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在英國讀書、拿英國學制出身的同學別漏了，從英國端報名。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.britishcouncil.org/study-work-abroad/english-language-assistants/spain"
+        },
+        "more": "<p>2027–2028 屆西班牙等目的地，申請截止 2027 年 1 月 28 日，推薦人截止 2 月 11 日；西班牙任期 2027 年 10 月 1 日至 2028 年 5 月 31 日（馬德里到 6 月 30 日）。</p><p class=\"cd-src\">來源：British Council Language Assistants 時間表及目的地頁；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "法國華語",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">法國教育國際中心 <i>Assistants de langue chinoise</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">Chinese assistants in France</p><div class=\"ap-tags\"><span>大二以上</span><span>法語 B1</span><span>經濟艙機票</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中華民國國籍、在台設籍</dd><dt>語言</dt><dd class=ap-score>法語 B1 以上</dd><dt>資格</dt><dd>大二以上在學、20–35 歲</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>月薪稅前 €1,010.67（淨約 €780–815）</dd><dt>任期</dt><dd>10/1–4/30</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣大學生很實際的歐洲助教機會；上一屆分兩輪甄選（1 月、3 月截止）。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lmit.edu.tw/zh/news_list/2"
+        },
+        "more": "<p>2026–2027 屆：每週約 12 小時，台灣教育部補助一張往返經濟艙機票（上限 1,850 美元）；須附學校推薦及同意公函。2027–2028 屆時間以新公告為準。</p><p class=\"cd-src\">來源：台灣教育部甄選簡章（元智大學轉發）；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "德國華語",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部・PAD <i>Fremdsprachenassistenz</i></span><span class=\"ap-v ok\">台灣徵選中</span></p><p class=\"ap-en\">Chinese assistants in Germany</p><div class=\"ap-tags\"><span>中小學</span><span>5 個名額</span><span>1/15 截止</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>台灣籍設籍（大陸交換恢復中）</dd><dt>語言</dt><dd class=ap-score>德語 A2</dd><dt>資格</dt><dd>大三以上或碩士在學</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>稅後 €1,000／月</dd><dt>任期</dt><dd>2027/9–2028/7</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>短期助教，不是雙元制職業培訓；雙元制在「相關項目」欄。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lmit.edu.tw/sc/world_detail_edu/1411"
+        },
+        "more": "<p>台灣教育部 116001A 號通告：名額 5 名，每週 12 小時，截止 2027 年 1 月 15 日 23:00（台灣時間），須學校推薦公函，網上報名並寄電郵。大陸方面 PAD 註明恢復交換仍在籌備。</p><p class=\"cd-src\">來源：臺灣華語教育資源中心通告、KMK-PAD；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "北美助教",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">西班牙教育部 NALCAP <i>North American assistants</i></span><span class=\"ap-v tbd\">限美加籍</span></p><p class=\"ap-en\">For US and Canadian citizens</p><div class=\"ap-tags\"><span>美國護照</span><span>加拿大</span><span>在校或畢業</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>美國、加拿大公民</dd><dt>語言</dt><dd class=ap-score>英語母語水平</dd><dt>資格</dt><dd>大學在讀或畢業，專業不限</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>每月津貼，按地區</dd><dt>任期</dt><dd>約一學年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿美加護照的華裔走這個通道，不走中國護照的名額。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.educacionfpydeportes.gob.es/eeuu/en_US/convocatorias-programas/convocatorias-eeuu/nalcap/announcements.html"
+        },
+        "more": "<p>NALCAP 面向美國、加拿大在讀大學生及畢業生，專業不限；持歐盟加美加雙重國籍者用歐盟護照登記、走 NALCAP 名額。</p><p class=\"cd-src\">來源：西班牙教育部 NALCAP 公告及說明；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "意大利",
+      "eu",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">意大利教育部 <i>Assistenti di lingua</i></span><span class=\"ap-v no\">華人不可報</span></p><p class=\"ap-en\">EU partner countries only</p><div class=\"ap-tags\"><span>只限合作國</span><span>歐洲</span><span>不收華人</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>奧、比、法、英、愛、德、西</dd><dt>語言</dt><dd class=ap-score>合作國語言</dd><dt>資格</dt><dd>合作國在讀或畢業</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>—</dd><dt>任期</dt><dd>—</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>意大利的助教交換只對歐洲合作國，華人別白費功夫。</p>",
+      {
+        "chips": [],
+        "group": "eu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mim.gov.it/documents/20182/8782792/Circolare+prot.+n.+60+del+6+febbraio+2025.pdf"
+        },
+        "more": "<p>意大利教育部 2025 年通函：外國語言助教交換依據與奧地利、比利時、法國、英國、愛爾蘭、德國及西班牙的文化協定實施。</p><p class=\"cd-src\">來源：意大利教育與功績部 2025 年 2 月 6 日第 60 號通函；核對日期 2026-12-09。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "JET交流",
+      "as",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">日本 JET 計畫 <i>JET CIR</i></span><span class=\"ap-v ok\">大陸可報</span></p><p class=\"ap-en\">Coordinator for International Relations</p><div class=\"ap-tags\"><span>日語好</span><span>地方政府</span><span>最多 5 年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中國（4 月赴日）</dd><dt>語言</dt><dd class=ap-score>日語工作水平</dd><dt>資格</dt><dd>學士</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>第一年約 ¥4,020,000／年</dd><dt>任期</dt><dd>一年一簽，最多 5 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中日文都好的人最合適，待遇在助教類裡最高。</p>",
+      {
+        "chips": [],
+        "group": "as",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mext.go.jp/content/20261020-mxt_kyoiku01-000052617_1.pdf"
+        },
+        "more": "<p>JET 分英語指導助手（ALT）、國際交流員（CIR）、體育交流員三類；任期一年，最長可續到五年。中國、新加坡都在招致國之列。</p><p class=\"cd-src\">來源：日本文部科學省 JET 概要（2026 年度）；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "日本英語",
+      "as",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">日本 JET 計畫 <i>JET ALT</i></span><span class=\"ap-v tbd\">看國籍</span></p><p class=\"ap-en\">Assistant Language Teacher</p><div class=\"ap-tags\"><span>中小學</span><span>英語好</span><span>秋季報名</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>參加國國籍；美英加澳等為主，星馬可看</dd><dt>語言</dt><dd class=ap-score>英語母語水平</dd><dt>資格</dt><dd>學士</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>約 ¥4,020,000／年起</dd><dt>任期</dt><dd>一年一簽，最多 5 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中國護照別按英語助教準備；新加坡等護照可按當地日本大使館章程報。</p>",
+      {
+        "chips": [],
+        "group": "as",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.sg.emb-japan.go.jp/itpr_en/culture_jet.html"
+        },
+        "more": "<p>2027 屆：新加坡申請截止 2026 年 11 月 6 日，澳洲 11 月 5 日，均已截止；下一屆一般同季開放。</p><p class=\"cd-src\">來源：日本駐新加坡、駐澳大利亞使館 JET 頁；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "韓國中文",
+      "as",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">韓國 CPIK 項目 <i>Chinese Program in Korea</i></span><span class=\"ap-v ok\">大陸可報</span></p><p class=\"ap-en\">Chinese teaching in Korea</p><div class=\"ap-tags\"><span>中小學</span><span>含住宿</span><span>一年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中國公民</dd><dt>語言</dt><dd class=ap-score>中文母語；韓語優先</dd><dt>資格</dt><dd>學士；先經語合中心培訓選派</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>中韓分擔，含住宿</dd><dt>任期</dt><dd>一年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>去韓國中小學教中文，走國內選派渠道。</p>",
+      {
+        "chips": [],
+        "group": "as",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.niied.go.kr"
+        },
+        "more": "<p>韓國國立國際教育院 CPIK：中國公民持學士學位、完成中外語言交流合作中心行前培訓後赴韓國學校任中文輔助教師；薪資由中韓雙方分擔，提供住宿，任期一年。</p><p class=\"cd-src\">來源：韓國國立國際教育院 CPIK（經 Seoulstart 對照官網整理，2026-11-03）；核對日期 2026-12-09。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "韓國英語",
+      "as",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">韓國 EPIK <i>English Program in Korea</i></span><span class=\"ap-v no\">母語國限定</span></p><p class=\"ap-en\">Public school English teachers</p><div class=\"ap-tags\"><span>公立學校</span><span>7 國護照</span><span>學士</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>美英加愛澳紐南非等（印度另案）</dd><dt>語言</dt><dd class=ap-score>英語母語</dd><dt>資格</dt><dd>學士</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>工資＋住宿，按官方章程</dd><dt>任期</dt><dd>一年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中國、台灣、港澳護照不在常規名單。</p>",
+      {
+        "chips": [],
+        "group": "as",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.epik.go.kr"
+        }
+      }
+    ],
+    [
+      "選項目",
+      "台灣英語",
+      "as",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部國教署 <i>Foreign English Teacher Program</i></span><span class=\"ap-v tbd\">外籍英師</span></p><p class=\"ap-en\">TFETP co-teaching</p><div class=\"ap-tags\"><span>中小學</span><span>協同教學</span><span>全年招募</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>外籍人士，以英語母語者為主</dd><dt>語言</dt><dd class=ap-score>英語母語水平</dd><dt>資格</dt><dd>學士及教學資格，看章程</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>月薪按學歷資歷</dd><dt>任期</dt><dd>一學年，可續</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>這是正式外籍英語教師，不是助教；拿外國護照的華裔可看。</p>",
+      {
+        "chips": [],
+        "group": "as",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://english.moe.gov.tw/fp-117-40175-873e6-1.html"
+        },
+        "more": "<p>台灣教育部 2026 年繼續招募外籍英語教學人員，與本地中小學教師協同授課。</p><p class=\"cd-src\">來源：台灣教育部英文網新聞稿；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "越南華語",
+      "as",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部 <i>Mandarin teachers to Vietnam</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">Teachers to Vietnam and Laos</p><div class=\"ap-tags\"><span>大學為主</span><span>US$1,700</span><span>機票補助</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中華民國國籍</dd><dt>語言</dt><dd class=ap-score>中文母語；能力證書或外語能力</dd><dt>資格</dt><dd>2 年以上華語教學經驗</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>生活費 US$1,700／月＋當地津貼</dd><dt>任期</dt><dd>約一學年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有教學經驗的台灣老師看這個，每年初招募。</p>",
+      {
+        "chips": [],
+        "group": "as",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lmit.edu.tw/sc/login"
+        },
+        "more": "<p>2026 年招募約 17 名赴越南及寮國 11 所學校，2 月 25 日截止；補助經濟艙機票（上限 750 美元）、每月生活費 1,700 美元、教材費 300 美元。</p><p class=\"cd-src\">來源：文藻外語大學招募公告（1111 新聞）；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "富布萊特",
+      "am",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">美國國務院 <i>Fulbright FLTA</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">Foreign Language Teaching Assistant</p><div class=\"ap-tags\"><span>大學中文課</span><span>J 簽證</span><span>一學年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>台灣（美方 2020 年取消大陸、香港富布萊特）</dd><dt>語言</dt><dd class=ap-score>英語工作水平</dd><dt>資格</dt><dd>由學術交流基金會甄選</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>津貼＋學費支持，按院校</dd><dt>任期</dt><dd>一學年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣華語老師進美國大學當助教的正規渠道。</p>",
+      {
+        "chips": [],
+        "group": "am",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.fulbright.org.tw/zh-hant/foreign-language-teaching-assistant-fulbright-program-flta/"
+        },
+        "more": "<p>富布萊特外語教學助理（FLTA）由美國國務院教育文化事務局贊助、國際教育協會與台灣學術交流基金會辦理，讓台灣教師赴美國大學擔任中文教學助理。美方於 2020 年取消與中國大陸、香港的富布萊特項目，台灣名額因此增加。</p><p class=\"cd-src\">來源：台灣學術交流基金會、台北時報 2021-02-19；核對日期 2026-12-09。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "美國華師",
+      "am",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">美國國務院 TCLP <i>Teachers of Critical Languages</i></span><span class=\"ap-v tbd\">在職教師</span></p><p class=\"ap-en\">Mandarin teachers in US schools</p><div class=\"ap-tags\"><span>中小學</span><span>在職老師</span><span>一學年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>台灣可看；大陸以美方公告為準</dd><dt>語言</dt><dd class=ap-score>英語能授課溝通</dd><dt>資格</dt><dd>在職中文或英語教師</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>項目資助，含生活津貼</dd><dt>任期</dt><dd>一學年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>是給在職老師的，不收應屆生。</p>",
+      {
+        "chips": [],
+        "group": "am",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://exchanges.state.gov/us/program/teachers-critical-languages-program"
+        },
+        "more": "<p>TCLP 由美國國務院出資，把海外中文、阿拉伯語教師派到美國中小學一學年；近年面向學校的招募公告寫明中文教師來自台灣。</p><p class=\"cd-src\">來源：美國國務院及 American Councils 公告；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "艾米蒂",
+      "am",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">Amity Institute <i>J-1 Intern Program</i></span><span class=\"ap-v tbd\">自費項目</span></p><p class=\"ap-en\">Language interns in US schools</p><div class=\"ap-tags\"><span>寄宿家庭</span><span>J-1</span><span>一學期起</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>不限中國護照，簽證另審</dd><dt>語言</dt><dd class=ap-score>英語能課堂溝通</dd><dt>資格</dt><dd>在讀生或應屆，看章程</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>食宿由寄宿家庭提供；津貼最低 US$200／月</dd><dt>任期</dt><dd>一學期至一學年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>津貼很少，圖的是美國課堂經歷；要自己付項目費和機票。</p>",
+      {
+        "chips": [],
+        "group": "am",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://amity.org/frequently-asked-questions/"
+        },
+        "more": "<p>Amity 是美國國務院指定的 J-1 交流項目機構；實習生一般住寄宿家庭，食宿免費，學校另付最低每月 200 美元津貼。</p><p class=\"cd-src\">來源：Amity Institute 官網及院校說明；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "台生赴美",
+      "am",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部・AIT <i>Taiwan Education Intern Program</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">US school internships</p><div class=\"ap-tags\"><span>華語 5 名</span><span>STEM 5 名</span><span>J-1</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中華民國國籍</dd><dt>語言</dt><dd class=ap-score>英語工作水平</dd><dt>資格</dt><dd>教師證（畢業 12 個月內）或相關在學生</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>按接待學校安排</dd><dt>任期</dt><dd>10–12 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>上一輪 4 月 30 日截止，下一輪看新公告。</p>",
+      {
+        "chips": [],
+        "group": "am",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cenet.org/custom-exchanges-programs-taiwan-education-intern-program"
+        },
+        "more": "<p>115 學年度甄選 STEM 與華語教學各 5 名赴美國中小學實習，J-1 Intern 簽證，預計 8 月起 10–12 個月。</p><p class=\"cd-src\">來源：臺灣華語教育資源中心公告；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "紐中助教",
+      "oz",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">中紐自貿協定 <i>Mandarin Language Assistant</i></span><span class=\"ap-v ok\">大陸可報</span></p><p class=\"ap-en\">MLA in New Zealand schools</p><div class=\"ap-tags\"><span>寄宿家庭</span><span>US$1,000</span><span>1–2 月到崗</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中國大陸</dd><dt>語言</dt><dd class=ap-score>英語能日常和教學溝通</dd><dt>資格</dt><dd>多由國內高校、語合中心選拔，常要求碩士在讀</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>US$1,000／月，中方承擔旅費和寄宿</dd><dt>任期</dt><dd>一年，最長 3 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額跟著孔子學院合作高校走，先問本校國際處。</p>",
+      {
+        "chips": [],
+        "group": "oz",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.wgtn.ac.nz/ci/chinese-in-new-zealand-schools/mandarin-language-programme/mla-scheme"
+        },
+        "more": "<p>中方承擔國際旅費和寄宿費用，並向每位助教發放每月 1,000 美元津貼；2027 屆預計 1 月底至 2 月初抵達。</p><p class=\"cd-src\">來源：惠靈頓維多利亞大學孔子學院 MLA 頁；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "澳洲維州",
+      "oz",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">維州教育部 <i>Language Assistants Program</i></span><span class=\"ap-v tbd\">學校申請</span></p><p class=\"ap-en\">Language assistants in Victoria</p><div class=\"ap-tags\"><span>公立學校</span><span>寄宿家庭</span><span>學校申請</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>中國志願者經國內選派；本地人可直接應聘</dd><dt>語言</dt><dd class=ap-score>中文母語＋英語溝通</dd><dt>資格</dt><dd>看選派方章程</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>津貼與住宿按項目</dd><dt>任期</dt><dd>多為一學年或三個學期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>維州是學校向教育部申請名額，個人通常走國際中文志願者。</p>",
+      {
+        "chips": [],
+        "group": "oz",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www2.education.vic.gov.au/pal/languages-education/guidance/language-assistants-program"
+        },
+        "more": "<p>維州 2027 年語言助教計畫開放學校申請，助教來源包括本地及海外；歷年有中方選派的中文助教。</p><p class=\"cd-src\">來源：維州教育部 LAP 指引；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "中文志願",
+      "mc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">中外語言交流合作中心 <i>Chinese volunteers</i></span><span class=\"ap-v ok\">大陸可報</span></p><p class=\"ap-en\">International Chinese teacher volunteers</p><div class=\"ap-tags\"><span>21–50 歲</span><span>普通話二甲</span><span>多國</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中國公民</dd><dt>語言</dt><dd class=ap-score>普通話二甲；歐美大洋洲英語六級 425，其他四級 425 或當地語</dd><dt>資格</dt><dd>本科畢業、在讀研或部分在職教師</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>生活津貼、住宿、保險、旅費按國家規定</dd><dt>任期</dt><dd>多為一年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>崗位遍布亞洲、歐洲、美洲、大洋洲，選擇最多。</p>",
+      {
+        "chips": [],
+        "group": "mc",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://pmplatform.chinese.cn"
+        },
+        "more": "<p>普通話二級甲等；赴歐美及大洋洲英語原則上六級 425 分，其他地區四級 425 分或熟練當地語言；年齡原則上 21–50 歲。</p><p class=\"cd-src\">來源：高校轉發的 2025 年志願者崗位信息表；核對日期 2026-12-28。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "華語教師",
+      "mc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部 <i>MOE Chinese teachers abroad</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">Teachers sent overseas</p><div class=\"ap-tags\"><span>US$1,600–1,700</span><span>機票補助</span><span>可續</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中華民國國籍、在台設籍</dd><dt>語言</dt><dd class=ap-score>華語教學能力證書或相關外語能力</dd><dt>資格</dt><dd>學士以上＋教學經驗</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>生活費約 US$1,600–1,700／月（依計畫）</dd><dt>任期</dt><dd>累計最多 4 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有華語教學證書的台灣老師，可去多國大學任教。</p>",
+      {
+        "chips": [],
+        "group": "mc",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lmit.edu.tw"
+        },
+        "more": "<p>教育部補助選送華語教學人員赴國外學校任教：華語教師須具教育部對外華語教學能力證書，或學士以上並符合外語條件及教學經驗；補助期間一年為原則、續聘可延，累計不超過四年。2026 年越南計畫每月生活費 1,700 美元、機票上限 750 美元、教材費 300 美元；美國加州大學聖塔芭芭拉分校計畫每月 1,600 美元。</p><p class=\"cd-src\">來源：教育部補助要點、臺灣華語教育資源中心 2026 年公告；核對日期 2026-12-09。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "選項目",
+      "華語助理",
+      "mc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部 <i>MOE teaching assistants</i></span><span class=\"ap-v ok\">台灣在學生</span></p><p class=\"ap-en\">Teaching assistants abroad</p><div class=\"ap-tags\"><span>在學生</span><span>保留學籍</span><span>歐美</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中華民國國籍、在台設籍</dd><dt>語言</dt><dd class=ap-score>授課國語言或英語</dd><dt>資格</dt><dd>華語教學系所在學，或修畢 100 小時師資班</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>收入</dt><dd class=ap-fee>補助約 US$600–800／月（依計畫）</dd><dt>任期</dt><dd>以一年為限</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還在讀書的台灣學生可報。</p>",
+      {
+        "chips": [],
+        "group": "mc",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lmit.edu.tw"
+        },
+        "more": "<p>教育部選送華語教學助理：須為國內華語文教學相關系所在學生，或曾修畢 100 小時以上華語師資培訓班；任教期間保有學籍，補助以一年為限。歷年德國大學案例：教育部每月生活補助 800 美元、機票補助，學校另付月薪約 400–600 歐元。</p><p class=\"cd-src\">來源：教育部補助要點、歷年選送華語教學助理通告；核對日期 2026-12-09。以官方最新公布為準。</p>"
+      }
+    ],
+    [
+      "查護照",
+      "大陸護照",
+      "pp",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">大陸護照 <i>Mainland China</i></span><span class=\"ap-v ok\">選擇較多</span></p><p class=\"ap-en\">Mainland China passport options</p><div class=\"ap-tags\"><span>中文類多</span><span>西班牙英語</span><span>日韓紐</span></div><div class=\"ap-g\"><b>可報</b><dl><dt>中文類</dt><dd>西班牙、英國、韓國、紐西蘭、國際中文志願者、日本交流員</dd><dt>英語類</dt><dd>西班牙（英語 C2）</dd></dl></div><div class=\"ap-g\"><b>起步</b><dl><dt>先看</dt><dd class=ap-score>專業和外語成績</dd><dt>再做</dt><dd>定國家、查當年公告</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中文類大多要經國內學校或語合中心選拔。</p>",
+      {
+        "chips": [],
+        "group": "pp"
+      }
+    ],
+    [
+      "查護照",
+      "台灣護照",
+      "pp",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">台灣護照 <i>Taiwan</i></span><span class=\"ap-v ok\">官方渠道多</span></p><p class=\"ap-en\">Taiwan passport options</p><div class=\"ap-tags\"><span>法德</span><span>美國</span><span>華語師資</span></div><div class=\"ap-g\"><b>可報</b><dl><dt>中文類</dt><dd>法國、德國、富布萊特、TCLP、越南、華語教師與助理</dd><dt>英語類</dt><dd>多數英語助教限母語國</dd></dl></div><div class=\"ap-g\"><b>起步</b><dl><dt>先看</dt><dd class=ap-score>是否在學、是否設籍</dd><dt>再做</dt><dd>向學校要推薦公函</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>很多項目要學校公函，至少提前一個月辦。</p>",
+      {
+        "chips": [],
+        "group": "pp"
+      }
+    ],
+    [
+      "查護照",
+      "港澳護照",
+      "pp",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">港澳護照 <i>Hong Kong / Macao</i></span><span class=\"ap-v tbd\">選擇較少</span></p><p class=\"ap-en\">Hong Kong / Macao passport options</p><div class=\"ap-tags\"><span>西班牙</span><span>英語 C2</span><span>看簽證</span></div><div class=\"ap-g\"><b>可報</b><dl><dt>中文類</dt><dd>以各項目公告為準</dd><dt>英語類</dt><dd>西班牙（英語 C2）</dd></dl></div><div class=\"ap-g\"><b>起步</b><dl><dt>先看</dt><dd class=ap-score>英語證書</dd><dt>再做</dt><dd>6 月盯西班牙開放</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>持英國國民（海外）或其他護照的，逐項看官方資格。</p>",
+      {
+        "chips": [],
+        "group": "pp"
+      }
+    ],
+    [
+      "查護照",
+      "星馬護照",
+      "pp",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">星馬護照 <i>Singapore / Malaysia</i></span><span class=\"ap-v tbd\">看日本</span></p><p class=\"ap-en\">Singapore / Malaysia passport options</p><div class=\"ap-tags\"><span>JET</span><span>地方崗</span><span>使館報</span></div><div class=\"ap-g\"><b>可報</b><dl><dt>中文類</dt><dd>日本交流員（按當地使館章程）</dd><dt>英語類</dt><dd>JET 英語助手（按使館章程）</dd></dl></div><div class=\"ap-g\"><b>起步</b><dl><dt>先看</dt><dd class=ap-score>本國日本使館公告</dd><dt>再做</dt><dd>備體檢和推薦信</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新加坡 2027 屆已在 2026 年 11 月截止，準備下一屆。</p>",
+      {
+        "chips": [],
+        "group": "pp"
+      }
+    ],
+    [
+      "查護照",
+      "英美護照",
+      "pp",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">英美護照 <i>Native English</i></span><span class=\"ap-v ok\">母語通道</span></p><p class=\"ap-en\">Native-English only</p><div class=\"ap-tags\"><span>入籍華人</span><span>英語助教</span><span>多國</span></div><div class=\"ap-g\"><b>可報</b><dl><dt>中文類</dt><dd>中文類多限中國或台灣身分</dd><dt>英語類</dt><dd>JET、EPIK、台灣英師、北美赴西、英國外派</dd></dl></div><div class=\"ap-g\"><b>起步</b><dl><dt>先看</dt><dd class=ap-score>用哪本護照報</dd><dt>再做</dt><dd>核對學制與居住要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>入籍華裔的英語通道比中國護照寬得多。</p>",
+      {
+        "chips": [],
+        "group": "pp"
+      }
+    ],
+    [
+      "查護照",
+      "雙重身分",
+      "pp",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">雙重身分 <i>Dual status</i></span><span class=\"ap-v tbd\">先分清</span></p><p class=\"ap-en\">Dual status passport options</p><div class=\"ap-tags\"><span>永居不等於國籍</span><span>護照為準</span><span>逐項核</span></div><div class=\"ap-g\"><b>可報</b><dl><dt>中文類</dt><dd>按遞交護照認定</dd><dt>英語類</dt><dd>有項目還看中學和大學在哪讀</dd></dl></div><div class=\"ap-g\"><b>起步</b><dl><dt>先看</dt><dd class=ap-score>國籍、永居、就讀地</dd><dt>再做</dt><dd>寫信向主辦方確認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>法國等項目還要求主要學歷在遞件國完成，別只看護照。</p>",
+      {
+        "chips": [],
+        "group": "pp"
+      }
+    ],
+    [
+      "辦申請",
+      "一月截止",
+      "time",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 1 月 <i>Timeline</i></span><span class=\"ap-v tbd\">快到了</span></p><p class=\"ap-en\">Application window</p><div class=\"ap-tags\"><span>1/15 德國</span><span>1/28 英國</span><span>抓緊</span></div><div class=\"ap-g\"><b>項目</b><dl><dt>對象</dt><dd>德國華語（台灣）、英國外派</dd><dt>時間</dt><dd class=ap-score>1/15、1/28</dd></dl></div><div class=\"ap-g\"><b>準備</b><dl><dt>要做</dt><dd>公函、推薦人、網申</dd><dt>提前</dt><dd>現在就開始</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩個都要第三方出文件，別拖到最後一週。</p>",
+      {
+        "chips": [],
+        "group": "time"
+      }
+    ],
+    [
+      "辦申請",
+      "春季窗口",
+      "time",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 1–3 月 <i>Timeline</i></span><span class=\"ap-v tbd\">看公告</span></p><p class=\"ap-en\">Application window</p><div class=\"ap-tags\"><span>法國</span><span>台灣</span><span>兩輪</span></div><div class=\"ap-g\"><b>項目</b><dl><dt>對象</dt><dd>法國華語（台灣）及多個台灣教育部通告</dd><dt>時間</dt><dd class=ap-score>上一屆為 1 月、3 月</dd></dl></div><div class=\"ap-g\"><b>準備</b><dl><dt>要做</dt><dd>法語證明、戶籍、公函</dd><dt>提前</dt><dd>先考法語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>每週看一次教育部華語資源中心公告。</p>",
+      {
+        "chips": [],
+        "group": "time",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://lmit.edu.tw/zh/news_list/2"
+        }
+      }
+    ],
+    [
+      "辦申請",
+      "六月窗口",
+      "time",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 6 月 <i>Timeline</i></span><span class=\"ap-v tbd\">西班牙</span></p><p class=\"ap-en\">Application window</p><div class=\"ap-tags\"><span>6/2–30</span><span>英語、中文</span><span>名額先到</span></div><div class=\"ap-g\"><b>項目</b><dl><dt>對象</dt><dd>西班牙英語及中文助教</dd><dt>時間</dt><dd class=ap-score>2026 年為 6/2–30</dd></dl></div><div class=\"ap-g\"><b>準備</b><dl><dt>要做</dt><dd>英語證書、動機信、無犯罪</dd><dt>提前</dt><dd>春天考證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>西班牙只開一個月，證書要提前拿到手。</p>",
+      {
+        "chips": [],
+        "group": "time",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/spain-language-assistant/"
+        }
+      }
+    ],
+    [
+      "辦申請",
+      "秋季窗口",
+      "time",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">每年 9–11 月 <i>Timeline</i></span><span class=\"ap-v tbd\">JET</span></p><p class=\"ap-en\">Application window</p><div class=\"ap-tags\"><span>日本</span><span>使館遞件</span><span>次年赴日</span></div><div class=\"ap-g\"><b>項目</b><dl><dt>對象</dt><dd>JET（按各國使館章程）</dd><dt>時間</dt><dd class=ap-score>約 9–11 月</dd></dl></div><div class=\"ap-g\"><b>準備</b><dl><dt>要做</dt><dd>體檢、推薦信、成績單</dd><dt>提前</dt><dd>暑假備材料</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中國籍是 4 月赴日批次，時間表以使館公告為準。</p>",
+      {
+        "chips": [],
+        "group": "time"
+      }
+    ],
+    [
+      "辦申請",
+      "語言證書",
+      "doc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">語言證書 <i>Language certificate</i></span><span class=\"ap-v tbd\">材料</span></p><p class=\"ap-en\">Application document</p><div class=\"ap-tags\"><span>考試</span><span>有效期</span><span>成績單</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰出</dt><dd>考試機構</dd><dt>做法</dt><dd>按項目要求選雅思、托福、DELE、DELF、JLPT、歌德</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>提前</dt><dd class=ap-score>2–4 個月</dd><dt>用在</dt><dd>西班牙、法國、德國、日本</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看項目認哪幾種證書，再報名考試。</p>",
+      {
+        "chips": [],
+        "group": "doc",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/language-studio/"
+        }
+      }
+    ],
+    [
+      "辦申請",
+      "動機信",
+      "doc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">動機信 <i>Statement of purpose</i></span><span class=\"ap-v tbd\">材料</span></p><p class=\"ap-en\">Application document</p><div class=\"ap-tags\"><span>一頁</span><span>寫具體</span><span>對項目</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰出</dt><dd>本人（可委託修改）</dd><dt>做法</dt><dd>寫清為什麼去、能教什麼、回來做什麼</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>提前</dt><dd class=ap-score>2–3 週</dd><dt>用在</dt><dd>多數項目</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>通用範文一眼看得出，要對著學校和學生寫。</p>",
+      {
+        "chips": [],
+        "group": "doc"
+      }
+    ],
+    [
+      "辦申請",
+      "推薦信",
+      "doc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">推薦信 <i>Reference letter</i></span><span class=\"ap-v tbd\">材料</span></p><p class=\"ap-en\">Application document</p><div class=\"ap-tags\"><span>老師</span><span>主管</span><span>蓋章</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰出</dt><dd>任課老師或主管</dd><dt>做法</dt><dd>先約好推薦人，給材料和截止日</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>提前</dt><dd class=ap-score>3–4 週</dd><dt>用在</dt><dd>JET、英國、多數選派</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>推薦人截止日可能另有一天，別漏。</p>",
+      {
+        "chips": [],
+        "group": "doc"
+      }
+    ],
+    [
+      "辦申請",
+      "學校公函",
+      "doc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">學校公函 <i>School endorsement</i></span><span class=\"ap-v tbd\">材料</span></p><p class=\"ap-en\">Application document</p><div class=\"ap-tags\"><span>在學生</span><span>推薦</span><span>同意</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰出</dt><dd>就讀學校</dd><dt>做法</dt><dd>向系辦或國際處申請推薦及同意公函</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>提前</dt><dd class=ap-score>3–6 週</dd><dt>用在</dt><dd>台灣各通告、國內選派</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>校內流程慢，是最常卡住的一步。</p>",
+      {
+        "chips": [],
+        "group": "doc"
+      }
+    ],
+    [
+      "辦申請",
+      "無犯罪",
+      "doc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">無犯罪 <i>Police certificate</i></span><span class=\"ap-v tbd\">材料</span></p><p class=\"ap-en\">Application document</p><div class=\"ap-tags\"><span>簽證用</span><span>翻譯</span><span>認證</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰出</dt><dd>公安、警政署或居住國警方</dd><dt>做法</dt><dd>按目的國要求辦公證、翻譯、認證</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>提前</dt><dd class=ap-score>1–2 個月</dd><dt>用在</dt><dd>西班牙、法國、日本等簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多國要求開立不久的證明，別辦太早。</p>",
+      {
+        "chips": [],
+        "group": "doc"
+      }
+    ],
+    [
+      "辦申請",
+      "體檢證明",
+      "doc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">體檢證明 <i>Medical certificate</i></span><span class=\"ap-v tbd\">材料</span></p><p class=\"ap-en\">Application document</p><div class=\"ap-tags\"><span>按需</span><span>指定表</span><span>簽字</span></div><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>誰出</dt><dd>醫院或醫生</dd><dt>做法</dt><dd>用項目指定表格</dd></dl></div><div class=\"ap-g\"><b>時間</b><dl><dt>提前</dt><dd class=ap-score>2–4 週</dd><dt>用在</dt><dd>JET、部分簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有病史的按章程如實申報。</p>",
+      {
+        "chips": [],
+        "group": "doc"
+      }
+    ],
+    [
+      "辦申請",
+      "網上報名",
+      "step",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">網上報名 <i>Online application</i></span><span class=\"ap-v tbd\">第一步</span></p><p class=\"ap-en\">Process step</p><div class=\"ap-tags\"><span>官方平台</span><span>上傳</span><span>確認信</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>在官方平台填表上傳</dd><dt>看什麼</dt><dd>護照、學歷、語言是否符合</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>時間</dt><dd class=ap-score>截止前兩週交</dd><dt>常見坑</dt><dd>檔案格式、漏簽名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遞交後存截圖和確認郵件。</p>",
+      {
+        "chips": [],
+        "group": "step"
+      }
+    ],
+    [
+      "辦申請",
+      "面試",
+      "step",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">面試 <i>Interview</i></span><span class=\"ap-v tbd\">第二步</span></p><p class=\"ap-en\">Process step</p><div class=\"ap-tags\"><span>線上或現場</span><span>外語</span><span>情景題</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>自我介紹、試講、情景問答</dd><dt>看什麼</dt><dd>動機、適應力、教學想法</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>時間</dt><dd class=ap-score>多在截止後 1–3 個月</dd><dt>常見坑</dt><dd>只背稿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>準備一段 5 分鐘的文化小課。</p>",
+      {
+        "chips": [],
+        "group": "step",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/internship-coaching/"
+        }
+      }
+    ],
+    [
+      "辦申請",
+      "分配學校",
+      "step",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">分配學校 <i>Placement</i></span><span class=\"ap-v tbd\">第三步</span></p><p class=\"ap-en\">Process step</p><div class=\"ap-tags\"><span>地區意願</span><span>錄取信</span><span>候補</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>等分配通知，按期回覆接受</dd><dt>看什麼</dt><dd>城市生活費、通勤、住宿</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>時間</dt><dd class=ap-score>多在開學前 2–5 個月</dd><dt>常見坑</dt><dd>逾期不回覆被取消</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大城市名額搶手，小城開銷低。</p>",
+      {
+        "chips": [],
+        "group": "step"
+      }
+    ],
+    [
+      "辦申請",
+      "辦簽證",
+      "step",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">辦簽證 <i>Visa</i></span><span class=\"ap-v tbd\">第四步</span></p><p class=\"ap-en\">Process step</p><div class=\"ap-tags\"><span>錄取信</span><span>保險</span><span>資金</span></div><div class=\"ap-g\"><b>這一步</b><dl><dt>做什麼</dt><dd>按使領館清單遞件</dd><dt>看什麼</dt><dd>簽證類別、有效期、能否續</dd></dl></div><div class=\"ap-g\"><b>注意</b><dl><dt>時間</dt><dd class=ap-score>至少提前 2 個月</dd><dt>常見坑</dt><dd>材料過期、預約排不上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英國這類走政府授權交換簽證。</p>",
+      {
+        "chips": [],
+        "group": "step",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-government-authorised-exchange/"
+        }
+      }
+    ],
+    [
+      "任期後",
+      "身份限制",
+      "after",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">身份限制 <i>Status</i></span><span class=\"ap-v no\">不等於移民</span></p><p class=\"ap-en\">After the placement</p><div class=\"ap-tags\"><span>交換簽證</span><span>到期離境</span><span>不保居留</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>路線</dt><dd>按交換簽證停留</dd><dt>前提</dt><dd class=ap-score>任期內身份有效</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>注意</dt><dd>助教年限通常不能當移民承諾</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把它當體驗和跳板，想留下要另外規劃。</p>",
+      {
+        "chips": [],
+        "group": "after"
+      }
+    ],
+    [
+      "任期後",
+      "續任一年",
+      "after",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">續任一年 <i>Renewal</i></span><span class=\"ap-v tbd\">看項目</span></p><p class=\"ap-en\">After the placement</p><div class=\"ap-tags\"><span>表現</span><span>名額</span><span>年限</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>路線</dt><dd>向學校和主辦方申請續任</dd><dt>前提</dt><dd class=ap-score>在期限內提交、學校同意</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>注意</dt><dd>各項目上限不同，逾期不補</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>JET 最長 5 年；西班牙按當屆續任規定。</p>",
+      {
+        "chips": [],
+        "group": "after"
+      }
+    ],
+    [
+      "任期後",
+      "留下讀書",
+      "after",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">留下讀書 <i>Further study</i></span><span class=\"ap-v ok\">常見路線</span></p><p class=\"ap-en\">After the placement</p><div class=\"ap-tags\"><span>碩士</span><span>學生簽證</span><span>獎學金</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>路線</dt><dd>任期中申請當地碩士</dd><dt>前提</dt><dd class=ap-score>語言成績、學歷、資金</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>注意</dt><dd>換學生簽證的地點和時間要先查</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>邊當助教邊看學校，比在國內盲申踏實。</p>",
+      {
+        "chips": [],
+        "group": "after",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/international-application-support/"
+        }
+      }
+    ],
+    [
+      "任期後",
+      "轉做教師",
+      "after",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">轉做教師 <i>Become a teacher</i></span><span class=\"ap-v tbd\">要資格</span></p><p class=\"ap-en\">After the placement</p><div class=\"ap-tags\"><span>教師證</span><span>認證</span><span>雇主</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>路線</dt><dd>讀教育類課程、拿當地教師資格</dd><dt>前提</dt><dd class=ap-score>學歷認證、語言、實習</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>注意</dt><dd>助教經歷不等於教師資格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>澳紐、英國缺部分科目老師，看專頁。</p>",
+      {
+        "chips": [],
+        "group": "after",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-nz-teaching/"
+        }
+      }
+    ],
+    [
+      "任期後",
+      "回國求職",
+      "after",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">回國求職 <i>Back home</i></span><span class=\"ap-v ok\">加分</span></p><p class=\"ap-en\">After the placement</p><div class=\"ap-tags\"><span>經歷</span><span>推薦信</span><span>語言</span></div><div class=\"ap-g\"><b>怎麼走</b><dl><dt>路線</dt><dd>進學校、語言機構、涉外崗位</dd><dt>前提</dt><dd class=ap-score>帶走推薦信和工作證明</dd></dl></div><div class=\"ap-g\"><b>提醒</b><dl><dt>注意</dt><dd>回國前把文件開齊</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>離任前請校長或指導老師寫推薦信。</p>",
+      {
+        "chips": [],
+        "group": "after",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/chinese-major-abroad/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "英國教師",
+      "job",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">英國教師 <i>Teacher in the UK</i></span><span class=\"ap-v tbd\">正式職位</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>教師資格</span><span>工作簽</span><span>中小學</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>在英國中小學任教</dd><dt>適合</dt><dd>有師範背景、英語好</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>按教師薪級</dd><dt>和助教差別</dt><dd>正式工作，要資格</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想長期留英教書的看這條。</p>",
+      {
+        "chips": [],
+        "group": "job",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-primary-teacher/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "澳紐教師",
+      "job",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">澳紐教師 <i>Teaching in AU and NZ</i></span><span class=\"ap-v tbd\">正式職位</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>註冊</span><span>技術移民</span><span>缺口</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>在澳洲、紐西蘭註冊任教</dd><dt>適合</dt><dd>教育學歷、英語達標</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>按當地教師薪級</dd><dt>和助教差別</dt><dd>可接移民路線，門檻高</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英語門檻先過再談。</p>",
+      {
+        "chips": [],
+        "group": "job",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-nz-teaching/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "日本就業",
+      "job",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">日本就業 <i>Jobs in Japan</i></span><span class=\"ap-v tbd\">就業</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>日語</span><span>工作簽</span><span>新卒</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>日本企業或機構工作</dd><dt>適合</dt><dd>日語好、有學歷</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>按職位</dd><dt>和助教差別</dt><dd>正式僱用</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做完交流員想留日本的接這條。</p>",
+      {
+        "chips": [],
+        "group": "job",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-employment-preparation/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "中企外派",
+      "job",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">中企外派 <i>Overseas posting</i></span><span class=\"ap-v tbd\">就業</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>中企</span><span>外語</span><span>海外</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>中資公司海外崗位</dd><dt>適合</dt><dd>外語好、能長駐</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>工資＋外派補貼</dd><dt>和助教差別</dt><dd>看公司不看項目</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想出國又要收入穩的看這個。</p>",
+      {
+        "chips": [],
+        "group": "job",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/china-company-overseas-posting/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "中文出路",
+      "job",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">中文出路 <i>Chinese majors abroad</i></span><span class=\"ap-v tbd\">職業規劃</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>中文系</span><span>深造</span><span>職位</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>中文、漢教專業的升學和職位</dd><dt>適合</dt><dd>中文相關專業</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>按路線</dd><dt>和助教差別</dt><dd>助教只是其中一條</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看全局再挑項目。</p>",
+      {
+        "chips": [],
+        "group": "job",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/chinese-major-abroad/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "互惠生",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">互惠生 <i>Au pair</i></span><span class=\"ap-v tbd\">寄宿交換</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>寄宿家庭</span><span>帶孩子</span><span>零用錢</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>住當地家庭照看孩子、學語言</dd><dt>適合</dt><dd>18–30 歲左右、喜歡孩子</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>食宿＋零用錢</dd><dt>和助教差別</dt><dd>在家庭不在學校</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有學歷優勢的年輕人更容易上手。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/au-pair-support/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "營地工作",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">營地工作 <i>Summer camp</i></span><span class=\"ap-v tbd\">暑期</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>夏令營</span><span>短期</span><span>J-1</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>暑期在美國營地帶活動或做後勤</dd><dt>適合</dt><dd>在校大學生</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>營地津貼</dd><dt>和助教差別</dt><dd>兩三個月，不用停學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有暑假時間的看這個。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-camp-work/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "打工度假",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working holiday</i></span><span class=\"ap-v tbd\">名額制</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>18–30</span><span>一年</span><span>邊玩邊做</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>持打工度假簽證合法打工</dd><dt>適合</dt><dd>年齡、學歷、資金符合</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>按當地工資</dd><dt>和助教差別</dt><dd>工作不限教學，名額少</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大陸名額緊，先看有沒有自己的份。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-korea-working-holiday/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "工假平替",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">工假平替 <i>Alternatives</i></span><span class=\"ap-v tbd\">替代路線</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>學習簽</span><span>可打工</span><span>名額穩</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>用可打工的學習簽證出去</dd><dt>適合</dt><dd>搶不到打工度假名額</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>兼職工資</dd><dt>和助教差別</dt><dd>要交學費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想穩拿出去機會的看這裡。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/working-holiday-alternatives/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "雙元制",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">雙元制 <i>Ausbildung</i></span><span class=\"ap-v tbd\">職業培訓</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>德語 B1</span><span>帶薪</span><span>三年</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>德國企業加職校的帶薪培訓</dd><dt>適合</dt><dd>德語 B1、願意學技能</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>培訓津貼</dd><dt>和助教差別</dt><dd>可接工作居留，年限長</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想在德國長期發展的走這條，不是助教。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/germany-ausbildung/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "聯合碩士",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">聯合碩士 <i>Erasmus Mundus</i></span><span class=\"ap-v tbd\">獎學金</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>多國</span><span>碩士</span><span>競爭大</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>在歐洲多所大學讀聯合碩士</dd><dt>適合</dt><dd>本科成績好、英語好</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>獎學金視錄取</dd><dt>和助教差別</dt><dd>讀學位而非工作</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>任期中就可以開始準備。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/erasmus-mundus/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "歐洲交換",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">歐洲交換 <i>Europe exchange</i></span><span class=\"ap-v tbd\">在校生</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>本科</span><span>學分</span><span>一學期</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>以交換生身分去歐洲讀一學期</dd><dt>適合</dt><dd>本校有合作院校</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>一般無工資</dd><dt>和助教差別</dt><dd>學分交換</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還沒畢業、不想停學的看這個。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/europe-exchange-support/"
+        }
+      }
+    ],
+    [
+      "相關項目",
+      "授權交換",
+      "prog",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">授權交換 <i>UK exchange visa</i></span><span class=\"ap-v tbd\">英國簽證</span></p><p class=\"ap-en\">Related option</p><div class=\"ap-tags\"><span>擔保</span><span>短期</span><span>交流</span></div><div class=\"ap-g\"><b>是什麼</b><dl><dt>做什麼</dt><dd>經擔保機構赴英交流、實習、研究</dd><dt>適合</dt><dd>有機構擔保</dd></dl></div><div class=\"ap-g\"><b>比一比</b><dl><dt>收入</dt><dd class=ap-fee>按崗位</dd><dt>和助教差別</dt><dd>範圍比助教廣</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>英國中文助教用的就是這類簽證。</p>",
+      {
+        "chips": [],
+        "group": "prog",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-government-authorised-exchange/"
+        }
+      }
+    ],
+    [
+      "代辦",
+      "免費初評",
+      "svc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">免費初評 <i>Free assessment</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>護照</span><span>語言</span><span>學歷</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>還不知道能報哪個</dd><dt>OTC 做</dt><dd>按護照、語言、學歷篩項目</dd><dt>要提供</dt><dd>護照國籍、學歷、語言成績</dd></dl></div><div class=\"ap-g\"><b>交付</b><dl><dt>拿到</dt><dd class=ap-yes>可報清單和時間表</dd><dt>費用</dt><dd class=ap-fee>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先把基本情況發來。</p>",
+      {
+        "chips": [],
+        "group": "svc"
+      }
+    ],
+    [
+      "代辦",
+      "材料修改",
+      "svc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">材料修改 <i>Documents</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>動機信</span><span>推薦信</span><span>翻譯</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>文件寫不好、時間緊</dd><dt>OTC 做</dt><dd>動機信、簡歷、推薦信草稿、翻譯</dd><dt>要提供</dt><dd>經歷、成績單、項目名</dd></dl></div><div class=\"ap-g\"><b>交付</b><dl><dt>拿到</dt><dd class=ap-yes>成稿文件</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>推薦信由推薦人本人確認簽署。</p>",
+      {
+        "chips": [],
+        "group": "svc"
+      }
+    ],
+    [
+      "代辦",
+      "網申代填",
+      "svc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">網申代填 <i>Application</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>平台</span><span>核對</span><span>截止</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>怕漏項、看不懂外文平台</dd><dt>OTC 做</dt><dd>預填表格、核對材料、盯截止日</dd><dt>要提供</dt><dd>護照、證書、照片</dd></dl></div><div class=\"ap-g\"><b>交付</b><dl><dt>拿到</dt><dd class=ap-yes>填好的申請供本人核對</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本人核對無誤再遞交。</p>",
+      {
+        "chips": [],
+        "group": "svc"
+      }
+    ],
+    [
+      "代辦",
+      "面試輔導",
+      "svc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">面試輔導 <i>Interview coaching</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>模擬</span><span>試講</span><span>反饋</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>拿到面試</dd><dt>OTC 做</dt><dd>模擬問答、試講、改表達</dd><dt>要提供</dt><dd>申請材料、面試通知</dd></dl></div><div class=\"ap-g\"><b>交付</b><dl><dt>拿到</dt><dd class=ap-yes>練習記錄和修改意見</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>外語試講建議至少練兩輪。</p>",
+      {
+        "chips": [],
+        "group": "svc"
+      }
+    ],
+    [
+      "代辦",
+      "語言課程",
+      "svc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">語言課程 <i>Language classes</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>雅思</span><span>法語</span><span>一對一</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>語言還沒達標</dd><dt>OTC 做</dt><dd>按項目要求安排課程</dd><dt>要提供</dt><dd>目前水平、目標考試和日期</dd></dl></div><div class=\"ap-g\"><b>交付</b><dl><dt>拿到</dt><dd class=ap-yes>學習計畫和授課</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先摸底再報價。</p>",
+      {
+        "chips": [],
+        "group": "svc"
+      }
+    ],
+    [
+      "代辦",
+      "簽證清單",
+      "svc",
+      "<p class=\"ap-top\"><span class=\"ap-uni\">簽證清單 <i>Visa checklist</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>清單</span><span>翻譯</span><span>時間</span></div><div class=\"ap-g\"><b>服務</b><dl><dt>適合</dt><dd>已拿到錄取信</dd><dt>OTC 做</dt><dd>列簽證清單、核對材料、排時間</dd><dt>要提供</dt><dd>錄取信、護照、保險資料</dd></dl></div><div class=\"ap-g\"><b>交付</b><dl><dt>拿到</dt><dd class=ap-yes>逐項清單</dd><dt>費用</dt><dd class=ap-fee>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遇到拒簽史等複雜情況轉持牌律師。</p>",
+      {
+        "chips": [],
+        "group": "svc"
+      }
+    ]
   ],
-  [
-   "網申簽證",
-   "平台填表、材料核對、簽證清單。"
-  ]
- ],
- "materials": "護照、學位證及成績單、語言證書、推薦人聯絡方式、可出發時間。",
- "english": "LANGUAGE ASSISTANT PROGRAMMES",
- "line": "Teach · Live · Explore",
- "related": "/zh/services/runxue/",
- "relatedName": "潤學合集",
- "titleZh": "助教合集｜各國語言助教項目：西班牙、英國、法國、德國、日本、韓國、美國｜海外督導 OTC",
- "shareImageZh": "/assets/social/language-assistant-programmes-share-20261209.png",
- "socialImageVersion": "v=20261209-1",
- "socialImageWidth": 1200,
- "socialImageHeight": 600,
- "socialImageSource": "share-only",
- "updated": "2026-12-28",
- "feeScope": "初評免費。材料撰寫、網申和簽證材料如需委託，開始前書面列明內容、費用及時間。OTC 不保證入選、分配或簽證。",
- "thirdPartyCosts": "語言考試、文件翻譯、無犯罪紀錄證明、簽證費、機票及生活費由本人支付（部分項目有機票補助）。",
- "outcomes": "入選與分配由各國主辦機構決定；簽證由各國使領館審批。",
- "intro": "語言助教是各國政府之間的交換項目：到當地學校協助語言課，每週十幾個小時，領補助過一年。能不能報，第一看護照：大陸護照主要能報西班牙英語和中文助教、英國中文助教、日本 JET 國際交流員、韓國中文項目和國際中文志願者；台灣護照能報法國、德國華語助教、美國富布萊特和教育部華語教師；港澳護照能報西班牙英語助教。日韓台的英語助教多數只收英語母語國。每張卡寫了條件、補助和渠道，附官方連結和核對日期。",
- "cards": [
-  [
-   "先看定位",
-   "是什麼",
-   "總覽",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">語言助教 <i>Language assistant</i></span><span class=\"ap-v ok\">先看懂</span></p><p class=\"ap-en\">Assistant, not teacher</p><div class=\"ap-tags\"><span>協助老師</span><span>一學年</span><span>有補助</span></div><div class=\"ap-g\"><b>特點</b><dl><dt>角色</dt><dd>協助本地老師上語言課，不獨立帶班</dd><dt>任期</dt><dd>多為 7–10 個月</dd><dt>收入</dt><dd>每月補助或工資，夠基本生活</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>本質是政府間交換項目：去體驗一年、練語言、拿補助，不是正式教職。</p>",
-   {
-    "chips": []
-   }
+  "summaryZh": "各國語言助教合集：按護照看西班牙、英國、法國、德國、日本、韓國、美國、紐西蘭、澳洲等項目，附條件、補助、時間表、申請材料與相關職位。",
+  "tabs": [
+    "選項目",
+    "查護照",
+    "辦申請",
+    "任期後",
+    "相關項目",
+    "代辦"
   ],
-  [
-   "先看定位",
-   "護照對照",
-   "總覽",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">誰能報 <i>Who can apply</i></span><span class=\"ap-v tbd\">看護照</span></p><p class=\"ap-en\">By passport</p><div class=\"ap-tags\"><span>大陸</span><span>台灣</span><span>港澳</span></div><div class=\"ap-g\"><b>大陸</b><dl><dt>可報</dt><dd class=ap-yes>西班牙英語／中文、英國中文、日本 JET 國際交流員、韓國中文、國際中文志願者</dd></dl></div><div class=\"ap-g\"><b>台灣</b><dl><dt>可報</dt><dd class=ap-yes>法國華語、德國華語、美國富布萊特、教育部華語教師</dd></dl></div><div class=\"ap-g\"><b>港澳</b><dl><dt>可報</dt><dd class=ap-yes>西班牙英語助教</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先按自己的護照看能報哪幾個，別白準備。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "先看定位",
-   "不是移民",
-   "總覽",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">身份 <i>Status</i></span><span class=\"ap-v no\">非移民路線</span></p><p class=\"ap-en\">Exchange status only</p><div class=\"ap-tags\"><span>一年一簽</span><span>到期回國</span><span>可續有限</span></div><div class=\"ap-g\"><b>實況</b><dl><dt>簽證</dt><dd>交換、實習或專門簽證</dd><dt>續約</dt><dd class=ap-tbd>多數可續 1–3 年，有上限</dd><dt>轉身份</dt><dd class=ap-no>要另走留學、工作路線</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把它當跳板：體驗、練語言、攢經歷，想留下要另外規劃。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "先看定位",
-   "母語國限定",
-   "總覽",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">英語項目 <i>Native-English only</i></span><span class=\"ap-v no\">華人難報</span></p><p class=\"ap-en\">JET ALT · EPIK · Taiwan FET</p><div class=\"ap-tags\"><span>日本英語助教</span><span>韓國英語</span><span>台灣英語</span></div><div class=\"ap-g\"><b>限制</b><dl><dt>韓國公立學校英語教師</dt><dd class=ap-no>只收美英加澳紐愛南非 7 國公民（另有印度教師例外）</dd><dt>日本 JET 英語助教</dt><dd class=ap-no>以英語母語國為主</dd><dt>華人英語助教</dt><dd class=ap-yes>目前只見西班牙收大陸、港澳</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>網上「去日韓教英語」多數只收英語母語國，華人護照先看西班牙。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.epik.go.kr"
+  "groups": [
+    {
+      "id": "eu",
+      "label": "歐洲",
+      "desc": "西班牙、英、法、德、意"
     },
-    "more": "<p>韓國公立學校英語教師計畫（EPIK）申請資格：美國、英國、加拿大、愛爾蘭、澳洲、紐西蘭、南非公民，須持學士學位；中國公民可經 CPIK 到韓國學校教中文。</p><p class=\"cd-src\">來源：首爾 Seoulstart 對照 epik.go.kr 整理（第三方，2026-11-03 核對）；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "教英語",
-   "西班牙英語",
-   "西班牙",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">西班牙教育部 <i>Auxiliares de Conversación</i></span><span class=\"ap-v ok\">大陸港澳可報</span></p><p class=\"ap-en\">English assistants in Spain</p><div class=\"ap-tags\"><span>英語 C2</span><span>€800–1,000</span><span>6 月報名</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中國大陸、香港、澳門</dd><dt>英語</dt><dd class=ap-score>C2（接近母語）</dd><dt>學歷</dt><dd>畢業或大四</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>補助</dt><dd class=ap-fee>€800–1,000／月＋醫保</dd><dt>工時</dt><dd>14–16 小時／週</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>華人能報的英語助教裡最主要的一個，詳情看專頁。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/spain-language-assistant/"
+    {
+      "id": "as",
+      "label": "亞洲",
+      "desc": "日本、韓國、台灣、越南"
+    },
+    {
+      "id": "am",
+      "label": "美洲",
+      "desc": "美國各類交流"
+    },
+    {
+      "id": "oz",
+      "label": "澳紐",
+      "desc": "紐西蘭、澳洲"
+    },
+    {
+      "id": "mc",
+      "label": "多國派遣",
+      "desc": "兩岸官方派出"
+    },
+    {
+      "id": "pp",
+      "label": "護照對照",
+      "desc": "按護照看能報哪些"
+    },
+    {
+      "id": "time",
+      "label": "時間表",
+      "desc": "2027 年主要窗口"
+    },
+    {
+      "id": "doc",
+      "label": "申請材料",
+      "desc": "每樣誰出、提前多久"
+    },
+    {
+      "id": "step",
+      "label": "辦理流程",
+      "desc": "報名到簽證"
+    },
+    {
+      "id": "after",
+      "label": "任期之後",
+      "desc": "續任、升學、轉職"
+    },
+    {
+      "id": "job",
+      "label": "相關職位",
+      "desc": "同樣用語言出國的工作"
+    },
+    {
+      "id": "prog",
+      "label": "相關項目",
+      "desc": "交換、寄宿、培訓、獎學金"
+    },
+    {
+      "id": "svc",
+      "label": "委託代辦",
+      "desc": "按需逐項委託"
     }
-   }
-  ],
-  [
-   "歐洲中文",
-   "西班牙中文",
-   "西班牙",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">西班牙教育部 <i>Auxiliares de chino</i></span><span class=\"ap-v tbd\">名額少</span></p><p class=\"ap-en\">Chinese assistants in Spain</p><div class=\"ap-tags\"><span>語言文學</span><span>14–16 小時</span><span>6 月報名</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>中國大陸</dd><dt>學歷</dt><dd class=ap-score>語言文學類（優先西語）或應屆</dd><dt>加分</dt><dd>DELE 西語證書</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>補助</dt><dd class=ap-fee>14 小時最低 €800／月</dd><dt>任期</dt><dd>11/1–5/31</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>西語專業出身的優先看這個。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "查看專頁",
-     "href": "/zh/services/spain-language-assistant/"
-    }
-   }
-  ],
-  [
-   "歐洲中文",
-   "英國中文",
-   "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">英國文化協會 <i>Mandarin Language Assistants</i></span><span class=\"ap-v tbd\">經國內推薦</span></p><p class=\"ap-en\">British Council MLA</p><div class=\"ap-tags\"><span>中小學</span><span>12 小時起</span><span>9 月到 6 月</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>中國大陸</dd><dt>渠道</dt><dd class=ap-tbd>經國內學校、教育部門推薦，中外語言交流合作中心選拔</dd><dt>簽證</dt><dd>英國文化協會擔保政府授權交換簽證</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>工資</dt><dd class=ap-fee>英方學校按國家最低時薪付，每週 12 小時起</dd><dt>任期</dt><dd>2026 年 9 月中至 2027 年 6 月 30 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在英國中小學協助中文課，要先在國內拿到推薦名額。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.britishcouncil.org/school-resources/employ-language-assistant/how-it-works/appointment-payment"
-    },
-    "more": "<p>英國文化協會：中文語言助教任期為 2026 年 9 月中至 2027 年 6 月 30 日；學校須支付移民健康附加費及按國家最低時薪計的工資，每週最少 12 小時；助教以政府授權交換簽證赴英，由英國文化協會擔保。大陸渠道：歷年由英國使館文化教育處與國家漢辦（現中外語言交流合作中心）合作選拔，須經所在學校及教育部門推薦。</p><p class=\"cd-src\">來源：英國文化協會「聘請語言助教」頁及歷年中文助教申請指南；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "歐洲中文",
-   "法國華語",
-   "法國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">法國教育國際中心 <i>Assistants de langue chinoise</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">Chinese assistants in France</p><div class=\"ap-tags\"><span>大二以上</span><span>法語 B1</span><span>10 月到 4 月</span></div><div class=\"ap-g\"><b>台灣條件</b><dl><dt>身分</dt><dd>中華民國國籍、在學大二以上</dd><dt>年齡</dt><dd class=ap-score>20–35 歲</dd><dt>法語</dt><dd class=ap-score>至少 B1</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>月薪</dt><dd class=ap-fee>法國本土約 €780–815 淨</dd><dt>工時</dt><dd>每週 12 小時</dd><dt>任期</dt><dd>10/1–4/30</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣大學生最實際的歐洲助教機會，法語要 B1。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.france-education-international.fr/venir-en-france/devenir-assistant-de-langue-en-france"
-    },
-    "more": "<p>法國教育國際中心（FEI）2026-2027：助教合同 7 個月（10 月 1 日至 4 月 30 日），每週 12 小時，法國本土月薪約 780–815 歐元淨額，旅費及食宿自理。台法外語實習生交流計畫：台灣大二以上在學生、20–35 歲、法文至少 B1，經 ADELE 平台申請並向教育部提交學校推薦函。大陸申請渠道請向法方或國內主管單位確認。</p><p class=\"cd-src\">來源：法國教育國際中心 2026-2027 目的地說明、教育部台法外語實習生交流計畫簡章；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "歐洲中文",
-   "德國華語",
-   "德國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部・德國中小學 <i>PAD Fremdsprachenassistenz</i></span><span class=\"ap-v ok\">台灣徵選中</span></p><p class=\"ap-en\">Chinese assistants in Germany</p><div class=\"ap-tags\"><span>中小學</span><span>€1,000／月</span><span>1/15 截止</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>台灣</dt><dd class=ap-yes>台籍設籍、大三以上或碩士在學、德語 A2</dd><dt>大陸</dt><dd class=ap-tbd>中德交換恢復中</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>月薪</dt><dd class=ap-fee>稅後 €1,000</dd><dt>名額</dt><dd>5 名（2027–2028）</dd><dt>截止</dt><dd>2027-01-15 23:00（台灣時間）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>短期助教，不是雙元制職業培訓；<a href=\"/zh/services/germany-ausbildung/\">雙元制看專頁</a>。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://lmit.edu.tw/sc/world_detail_edu/1411"
-    },
-    "more": "<p>台灣教育部通告 116001A：華語教學助理赴德國中學任教，擬聘 5 名，聘期 2027-09-15 至 2028-07-15，每週協助 12 小時，稅後月薪 1,000 歐元，含健康、意外及責任保險，協助找住宿；教育部補助行前培訓及一張經濟艙機票（上限 1,850 美元）。</p><p>資格：中華民國國籍且在台灣設有戶籍，聘期內具國內學生身分；大學三年級以上（含碩士在學生）；德語 A2。</p><p>申請：所屬學校須在截止前函送推薦及同意公函；本人另須在臺灣華語教育資源中心網站註冊應徵，並以電郵繳交文件。缺件不受理。</p><p>德方交流中心（PAD）的台灣申請人頁面另寫須有學士學位、35 歲以下，與通告的在學條件不同，報名前向承辦單位確認。大陸方面：PAD 寫與中華人民共和國的交換仍在籌備恢復。</p><p class=\"cd-src\">來源：<a href=\"https://lmit.edu.tw/sc/world_detail_edu/1411\">教育部通告 116001A</a>、<a href=\"https://www.kmk-pad.org/programme/fremdsprachenassistenz/fsa-programm-fuer-studierende-aus-dem-ausland/taiwan\">PAD 台灣頁</a>；核對日期 2026-12-28。</p>"
-   }
-  ],
-  [
-   "歐洲中文",
-   "意大利",
-   "意大利",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">意大利教育部 <i>Assistenti di lingua</i></span><span class=\"ap-v no\">華人不可報</span></p><p class=\"ap-en\">EU partner countries only</p><div class=\"ap-tags\"><span>只限歐洲</span><span>英法德西</span><span>奧比愛</span></div><div class=\"ap-g\"><b>規定</b><dl><dt>合作國</dt><dd>奧地利、比利時、法國、英國、愛爾蘭、德國、西班牙</dd><dt>華人</dt><dd class=ap-no>不在名單</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>意大利的助教交換只對歐洲國家，華人別白費功夫。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.mim.gov.it/documents/20182/8782792/Circolare+prot.+n.+60+del+6+febbraio+2025.pdf"
-    },
-    "more": "<p>意大利教育部 2025 年通函：外國語言助教交換依據與奧地利、比利時、法國、英國、愛爾蘭、德國及西班牙的文化協定實施。</p><p class=\"cd-src\">來源：意大利教育與功績部 2025 年 2 月 6 日第 60 號通函；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "亞洲中文",
-   "日本交流員",
-   "日本",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">日本 JET 計畫 <i>JET CIR</i></span><span class=\"ap-v ok\">大陸可報</span></p><p class=\"ap-en\">Coordinator for International Relations</p><div class=\"ap-tags\"><span>日語好</span><span>地方政府</span><span>年薪 402 萬</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd class=ap-yes>中國為參加國（4 月入境）</dd><dt>語言</dt><dd class=ap-score>國際交流員需日語能力</dd><dt>學歷</dt><dd>學士</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>年薪</dt><dd class=ap-fee>第一年 ¥4,020,000</dd><dt>合同</dt><dd>一年一簽，最多 5 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中文、日語都好的人最適合，在日本地方政府做國際交流，待遇是助教類最高的。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.cn.emb-japan.go.jp/"
-    },
-    "more": "<p>JET 計畫（外語指導等外國青年聘用項目）由日本總務省、外務省、文部科學省及自治體國際化協會合作實施；中國屬 4 月入境國，國際交流員（CIR）在地方政府國際交流部門工作。年薪第一年 4,020,000 日圓，第二至五年遞增，一年一簽、最多 5 年。</p><p class=\"cd-src\">來源：日本駐華使館 JET 招募要領、JET 官方待遇說明（經第三方整理）；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "亞洲中文",
-   "韓國中文",
-   "韓國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">韓國教育部 <i>CPIK</i></span><span class=\"ap-v tbd\">經語合中心</span></p><p class=\"ap-en\">Chinese Program in Korea</p><div class=\"ap-tags\"><span>中小學</span><span>包住宿</span><span>一年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>護照</dt><dd>中國公民，學士</dd><dt>渠道</dt><dd class=ap-tbd>先經中外語言交流合作中心培訓選派</dd><dt>優先</dt><dd>中文教學、韓語、教育專業</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>薪資</dt><dd>中韓雙方分擔，含住宿</dd><dt>任期</dt><dd>一年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>去韓國中小學教中文，名額最多的國家之一，要走國內選派。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.niied.go.kr"
-    },
-    "more": "<p>韓國國立國際教育院 CPIK：中國公民持學士學位、完成中外語言交流合作中心行前培訓後赴韓國學校任中文輔助教師；薪資由中韓雙方分擔，提供住宿，任期一年。</p><p class=\"cd-src\">來源：韓國國立國際教育院 CPIK（經 Seoulstart 對照官網整理，2026-11-03）；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "亞洲中文",
-   "國際志願者",
-   "多國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">中外語言交流合作中心 <i>Chinese volunteers</i></span><span class=\"ap-v ok\">大陸可報</span></p><p class=\"ap-en\">International Chinese teacher volunteers</p><div class=\"ap-tags\"><span>22–50 歲</span><span>普通話二甲</span><span>多國</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>學歷</dt><dd>本科畢業、在讀研究生或在職教師</dd><dt>語言</dt><dd class=ap-score>普通話二甲；英語四／六級 425 或懂當地語</dd><dt>年齡</dt><dd class=ap-score>原則上 22–50 歲</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>補貼</dt><dd class=ap-fee>生活津貼、住宿、保險、國際旅費按國家規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國家派出的中文教學志願者，崗位遍布亞洲、美洲、大洋洲，選擇最多。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://pmplatform.chinese.cn"
-    },
-    "more": "<p>國際中文教育志願者：本科以上應屆畢業生、在讀研究生、往屆志願者及部分在職教師可報；普通話二級甲等，赴歐美大洋洲英語六級 425 分、其他地區四級 425 分或熟練當地語言；年齡原則上 22–50 歲；生活津貼、住宿、保險、國際旅費按國家規定。崗位例子：韓國、菲律賓、智利、墨西哥、哥斯大黎加、澳洲等。</p><p class=\"cd-src\">來源：中外語言交流合作中心歷年志願者岗位信息表（高校轉發）；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "美洲中文",
-   "美國富布萊特",
-   "美國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">美國國務院 <i>Fulbright FLTA</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">Foreign Language Teaching Assistant</p><div class=\"ap-tags\"><span>大學中文課</span><span>J 簽證</span><span>一學年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>台灣</dt><dd class=ap-yes>可報，由學術交流基金會辦理</dd><dt>大陸、香港</dt><dd class=ap-no>美方 2020 年取消當地富布萊特</dd></dl></div><div class=\"ap-g\"><b>工作</b><dl><dt>內容</dt><dd>在美國大學協助中文課，同時修課</dd><dt>簽證</dt><dd>J 類交流簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣華語老師去美國大學當助教的正規渠道。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.fulbright.org.tw/zh-hant/foreign-language-teaching-assistant-fulbright-program-flta/"
-    },
-    "more": "<p>富布萊特外語教學助理（FLTA）由美國國務院教育文化事務局贊助、國際教育協會與台灣學術交流基金會辦理，讓台灣教師赴美國大學擔任中文教學助理。美方於 2020 年取消與中國大陸、香港的富布萊特項目，台灣名額因此增加。</p><p class=\"cd-src\">來源：台灣學術交流基金會、台北時報 2021-02-19；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "台灣華語",
-   "華語教師",
-   "多國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部 <i>華語教師赴外</i></span><span class=\"ap-v ok\">台灣可報</span></p><p class=\"ap-en\">MOE Chinese teachers abroad</p><div class=\"ap-tags\"><span>每月 US$1,600–1,700</span><span>機票補助</span><span>可續 4 年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>身分</dt><dd>中華民國國籍、在台設籍</dd><dt>資格</dt><dd class=ap-score>教育部華語教學能力證書，或學士以上＋外語能力＋教學經驗</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>生活費</dt><dd class=ap-fee>每月約 US$1,600–1,700（依計畫）</dd><dt>其他</dt><dd>機票、教材費補助；累計最多 4 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有華語教學證書的台灣老師，可去越南、美國、法國等大學任教。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://lmit.edu.tw"
-    },
-    "more": "<p>教育部補助選送華語教學人員赴國外學校任教：華語教師須具教育部對外華語教學能力證書，或學士以上並符合外語條件及教學經驗；補助期間一年為原則、續聘可延，累計不超過四年。2026 年越南計畫每月生活費 1,700 美元、機票上限 750 美元、教材費 300 美元；美國加州大學聖塔芭芭拉分校計畫每月 1,600 美元。</p><p class=\"cd-src\">來源：教育部補助要點、臺灣華語教育資源中心 2026 年公告；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "台灣華語",
-   "華語助理",
-   "多國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">台灣教育部 <i>華語教學助理</i></span><span class=\"ap-v ok\">在學生</span></p><p class=\"ap-en\">MOE teaching assistants</p><div class=\"ap-tags\"><span>在學生</span><span>每月 US$800</span><span>一年</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>身分</dt><dd>國內華語教學系所在學生，或修過 100 小時華語師資班</dd><dt>學籍</dt><dd>任教期間保留國內學籍</dd></dl></div><div class=\"ap-g\"><b>待遇</b><dl><dt>補助</dt><dd class=ap-fee>每月生活費約 US$800（歷年德國案例）</dd><dt>期限</dt><dd>補助以一年為限</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>還在讀書的台灣學生，可去德國、法國大學當華語教學助理。</p>",
-   {
-    "chips": [],
-    "primary": {
-     "label": "官方說明",
-     "href": "https://lmit.edu.tw"
-    },
-    "more": "<p>教育部選送華語教學助理：須為國內華語文教學相關系所在學生，或曾修畢 100 小時以上華語師資培訓班；任教期間保有學籍，補助以一年為限。歷年德國大學案例：教育部每月生活補助 800 美元、機票補助，學校另付月薪約 400–600 歐元。</p><p class=\"cd-src\">來源：教育部補助要點、歷年選送華語教學助理通告；核對日期 2026-12-09。以官方最新公布為準。</p>"
-   }
-  ],
-  [
-   "服務問答",
-   "怎麼挑",
-   "總覽",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">常見問題 <i>FAQ</i></span><span class=\"ap-v tbd\">看三件事</span></p><p class=\"ap-en\">How to choose</p><div class=\"ap-tags\"><span>護照</span><span>語言</span><span>時間</span></div><div class=\"ap-g\"><b>先看</b><dl><dt>護照</dt><dd>決定能報哪幾個</dd><dt>語言</dt><dd>英語 C2、法語 B1、日語好…</dd><dt>時間</dt><dd>多數提前 6–10 個月報名</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>按護照篩出可報的，再看語言門檻和報名月份。</p>",
-   {
-    "chips": []
-   }
-  ],
-  [
-   "服務問答",
-   "OTC 幫什麼",
-   "總覽",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">服務範圍 <i>Services</i></span><span class=\"ap-v tbd\">逐項報價</span></p><p class=\"ap-en\">Plan · Documents · Visa</p><div class=\"ap-tags\"><span>選項目</span><span>材料</span><span>簽證</span></div><div class=\"ap-g\"><b>可委託</b><dl><dt>初評</dt><dd class=ap-yes>免費，看護照、語言、學歷</dd><dt>材料</dt><dd>動機信、推薦信草稿、翻譯</dd><dt>網申</dt><dd>平台填表、核對材料</dd></dl></div><div class=\"ap-g\"><b>邊界</b><dl><dt>入選</dt><dd class=ap-no>由各國官方決定</dd><dt>費用</dt><dd class=ap-fee>開始前書面報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先把護照、學歷和語言成績發來，免費幫你篩出能報的項目。</p>",
-   {
-    "chips": []
-   }
   ]
- ],
- "summaryZh": "各國語言助教合集：按大陸、台灣、港澳護照標明能報的西班牙、英國、法國、德國、日本、韓國、美國等項目，附條件、補助與官方連結。"
 }
