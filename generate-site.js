@@ -184,6 +184,7 @@ require('./scripts/render-card-service.cjs')('senior-study');
 require('./scripts/render-card-service.cjs')('taiwan-special-admission');
 require('./scripts/render-card-service.cjs')('vancouver-study-tour');
 require('./scripts/render-card-service.cjs')('rehabilitation-study');
+require('./scripts/render-card-service.cjs')('us-physiotherapy');
 require('./scripts/render-card-service.cjs')('world-physiotherapy');
 require('./scripts/render-card-service.cjs')('uk-physiotherapy');
 require('./scripts/render-card-service.cjs')('australia-physiotherapy');

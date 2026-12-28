@@ -4364,5 +4364,6 @@
  },
  {"route": "/zh/services/australia-physiotherapy/", "slug": "australia-physiotherapy", "head": "澳洲物療", "en": "Physiotherapy in Australia", "items": ["本科與本碩連讀", "入行碩士", "臨床博士與研究"]},
  {"route": "/zh/services/uk-physiotherapy/", "slug": "uk-physiotherapy", "head": "英國物療", "en": "Physiotherapy in the UK", "items": ["本科與本碩連讀", "轉讀入行碩士", "臨床博士"]},
- {"route": "/zh/services/world-physiotherapy/", "slug": "world-physiotherapy", "head": "各地物療", "en": "Physiotherapy Worldwide", "items": ["香港與加拿大", "愛爾蘭", "紐西蘭與新加坡"]}
+ {"route": "/zh/services/world-physiotherapy/", "slug": "world-physiotherapy", "head": "各地物療", "en": "Physiotherapy Worldwide", "items": ["香港與加拿大", "愛爾蘭", "紐西蘭與新加坡"]},
+ {"route": "/zh/services/us-physiotherapy/", "slug": "us-physiotherapy", "head": "美國物療", "en": "Physical Therapy in the USA", "items": ["臨床博士院校", "按州分區", "先修課與認證"]}
 ]

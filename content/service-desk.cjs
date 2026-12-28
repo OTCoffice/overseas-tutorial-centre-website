@@ -129,6 +129,7 @@ const groups=[
       ["澳洲物療","/zh/services/australia-physiotherapy/","澳洲物理治療本科、碩士、臨床博士與研究博士全名錄。"],
       ["英國物療","/zh/services/uk-physiotherapy/","英國物理治療課程全名錄。"],
       ["各地物療","/zh/services/world-physiotherapy/","港加愛紐新物理治療課程全名錄。"],
+      ["美國物療","/zh/services/us-physiotherapy/","美國物理治療課程全名錄。"],
       ["康復留學","/zh/services/rehabilitation-study/","康復治療學申請香港、英國、澳洲碩士：能不能註冊治療師，學費、雅思、先修課與截止日。"],
       ["特殊選才","/zh/services/taiwan-special-admission/","台灣大學特殊選才：新住民子女、經濟弱勢資格，優先錄取規定，備審寫法與放棄期限。"],
       ["台灣商管","/zh/services/taiwan-business-gsat/","學測個人申請：輔大等 8 校 33 個商管系，去年級分與今年倍率。"],
