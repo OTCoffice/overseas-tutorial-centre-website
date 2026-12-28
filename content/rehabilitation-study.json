@@ -4,7 +4,7 @@
  "path": "/zh/services/rehabilitation-study/",
  "file": "zh/services/rehabilitation-study/index.html",
  "checked": "2026-12-25",
- "count": 17,
+ "count": 42,
  "name": "康復留學",
  "eyebrow": "OTC · 醫學健康",
  "sub": "能當治療師｜只拿學位｜轉理科",
@@ -12,8 +12,8 @@
  "parent": "/zh/services/categories/study/",
  "parentName": "留學申請",
  "ask": "想諮詢康復治療學留學。\n本科學校、專業全名：\n均分：\n雅思或六級：\n想當治療師還是轉理科：\n預算：",
- "titleZh": "康復治療學留學｜香港、英國、澳洲十二個課程：學費、雅思、能否註冊治療師｜海外督導 OTC",
- "summaryZh": "康復治療學本科能不能申請海外碩士：執照型與學位型的分別，香港理工大學、布魯內爾、昆士蘭、阿德雷德等十二個課程的學費、雅思、先修課與截止日。",
+ "titleZh": "康復治療學留學｜香港、英國、澳洲 35 個課程：學費、雅思、能否註冊治療師｜海外督導 OTC",
+ "summaryZh": "康復治療學本科能不能申請海外碩士：執照型與學位型的分別，香港理工大學、布魯內爾、昆士蘭、阿德雷德等 35 個課程的學費、雅思、先修課與截止日。",
  "shareImageZh": "/assets/social/rehabilitation-study-share-20261225.png",
  "socialImageVersion": "v=20261225",
  "socialImageWidth": 1200,
@@ -22,7 +22,7 @@
  "socialTitleZh": "康復留學",
  "directory": {
   "title": "康復目錄",
-  "subtitle": "香港、英國、澳洲十二個課程：學費、要求、截止日，標明能不能考執照。",
+  "subtitle": "香港、英國、澳洲 35 個課程：學費、要求、截止日，標明能不能考執照。",
   "searchPlaceholder": "學校、執照、雅思",
   "tipLabel": "先說結論",
   "tip": "康復治療學能申海外碩士。想在當地當治療師，讀兩年的執照型；只想提升學歷，讀一年的學位型。",
@@ -74,14 +74,14 @@
    {
     "id": "au",
     "label": "澳洲",
-    "desc": "兩到三年，雅思要求高",
+    "desc": "碩士、臨床博士、研究博士",
     "heroNote": "",
     "anchor": "sec-au"
    },
    {
     "id": "svc",
     "label": "委託服務",
-    "desc": "免費初看、申請代辦",
+    "desc": "免費代辦、收費代辦、文書修訂",
     "heroNote": "",
     "anchor": "sec-svc"
    }
@@ -254,6 +254,128 @@
    {
     "group": "au",
     "tab": "au",
+    "id": "a-ms-canb-29",
+    "region": "",
+    "title": "堪培拉",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">堪培拉大學 <i>University of Canberra</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>堪培拉</span><span>QS 477</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">兩年制</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">相關本科＋先修課</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://www.canberra.edu.au/course/768AA/2/2027.pdf\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.canberra.edu.au/course/768AA/2/2027.pdf"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-uts-35",
+    "region": "",
+    "title": "悉尼科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼科技大學 <i>University of Technology Sydney</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>悉尼</span><span>QS 87</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">認證再核</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">運動科學等相關本科</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>認證狀態要先向學校再核實，才好遞交。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。認證狀態要先向學校再核實，才好遞交。</p><ul><li><a href=\"https://www.uts.edu.au/courses/master-of-physiotherapy\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uts.edu.au/courses/master-of-physiotherapy"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-lat-27",
+    "region": "",
+    "title": "拉籌伯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拉籌伯大學 <i>La Trobe University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy Practice</p><div class=\"ap-tags\"><span>碩士</span><span>墨爾本・本迪戈</span><span>QS 241</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">全程約 A$115,200</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">一月開學</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">解剖兩門、生理一門</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy Practice，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://search.studyaustralia.gov.au/career/physiotherapists/24635b4edeb18871f5d7ad33eaaef937/courses\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-vu-30",
+    "region": "",
+    "title": "維多利亞",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">維多利亞大學 <i>Victoria University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>墨爾本</span><span>QS 696</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">七月開學</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">相關本科；2027 年 7 月開</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://www.vu.edu.au/courses/master-of-physiotherapy-hmps\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.vu.edu.au/courses/master-of-physiotherapy-hmps"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-swin-31",
+    "region": "",
+    "title": "斯威本科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">斯威本科技大學 <i>Swinburne University of Technology</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>墨爾本</span><span>QS 291</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 A$53,600／年（第三方）</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">八月開學</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">相關本科＋先修課</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://www.swinburne.edu.au/study/course/Master-of-Physiotherapy-MA-PHYS/international\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.swinburne.edu.au/study/course/Master-of-Physiotherapy-MA-PHYS/international"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-rmit-32",
+    "region": "",
+    "title": "皇家墨爾本理工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">皇家墨爾本理工大學 <i>RMIT University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>墨爾本</span><span>QS 119</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">墨爾本北區</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">相關本科＋先修課</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc287\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/mc287"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-utas-34",
+    "region": "",
+    "title": "塔斯馬尼亞",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">塔斯馬尼亞大學 <i>University of Tasmania</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>朗塞斯頓</span><span>QS 311</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">塔州唯一</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">相關本科＋先修課</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://physiocouncil.com.au/international-services/international-accreditation/accredited-programs\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://physiocouncil.com.au/international-services/international-accreditation/accredited-programs"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
     "id": "a-uq",
     "region": "",
     "title": "昆士蘭",
@@ -267,6 +389,24 @@
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-cdu-36",
+    "region": "",
+    "title": "查爾斯達爾文",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">查爾斯達爾文大學 <i>Charles Darwin University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>達爾文</span><span>QS 551</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">A$34,736／年（2027）</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">學費最低</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">相關本科＋先修課</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://www.cdu.edu.au/study/course/master-physiotherapy\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.cdu.edu.au/study/course/master-physiotherapy"
     }
    },
    {
@@ -290,6 +430,42 @@
    {
     "group": "au",
     "tab": "au",
+    "id": "a-ms-flin-28",
+    "region": "",
+    "title": "弗林德斯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">弗林德斯大學 <i>Flinders University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>南澳鄉鎮校區</span><span>QS 374</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 A$55,100／年（2026，第三方）</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">先修較多</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">解剖、生理各兩門</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://www.flinders.edu.au/study/courses/postgraduate-physiotherapy\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.flinders.edu.au/study/courses/postgraduate-physiotherapy"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-ms-nd-33",
+    "region": "",
+    "title": "澳洲聖母",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">澳洲聖母大學 <i>University of Notre Dame Australia</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Master of Physiotherapy</p><div class=\"ap-tags\"><span>碩士</span><span>費利曼圖</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">2 年</dd><dt>特點</dt><dd class=\"ap-no\">年初開學</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">解剖兩門、生理、病理；GPA 2.5</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>相關本科畢業讀兩年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy，2 年。相關本科畢業讀兩年，畢業可申請註冊。</p><ul><li><a href=\"https://www.notredame.edu.au/programs/school-of-physiotherapy/postgraduate/master-of-physiotherapy\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.notredame.edu.au/programs/school-of-physiotherapy/postgraduate/master-of-physiotherapy"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
     "id": "a-melb",
     "region": "",
     "title": "墨爾本",
@@ -300,6 +476,70 @@
      "label": "官方說明",
      "href": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-physiotherapy/entry-requirements/"
     },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-dpt-syd-39",
+    "region": "",
+    "title": "悉尼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>The University of Sydney</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Doctor of Physiotherapy</p><div class=\"ap-tags\"><span>臨床博士</span><span>悉尼</span><span>QS 28</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 A$72,800／年（第三方）</dd><dt>學制</dt><dd class=\"ap-yes\">3 年・二月</dd><dt>特點</dt><dd class=\"ap-no\">擇優排名</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">相關本科；解剖、生理基礎</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀過本科再讀三年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Doctor of Physiotherapy，3 年・二月。讀過本科再讀三年，畢業可申請註冊。</p><ul><li><a href=\"https://www.sydney.edu.au/handbooks/2027/medicine-health/postgraduate/coursework/physiotherapy/course-resolutions.html\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sydney.edu.au/handbooks/2027/medicine-health/postgraduate/coursework/physiotherapy/course-resolutions.html"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-monash",
+    "region": "",
+    "title": "蒙納士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蒙納士大學 <i>Monash University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Doctor of Physiotherapy</p><div class=\"ap-tags\"><span>三年</span><span>七月入學</span><span>不可延期</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以學校官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">三年全日制</dd><dt>截止</dt><dd class=\"ap-no\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">學士均分 70；解剖、生理、生物統計</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先修課須在十年內讀完。</p>",
+    "more": "<h4>說明</h4><p>官網課程頁列出的是本地生要求：學士均分 70 以上，解剖、生理、生物統計十年內修畢；國際生要求和學費另核對。</p><ul><li><a href=\"https://www.monash.edu/study/courses/find-a-course/physiotherapy-m6032\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-28。以學校官網為準。</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.monash.edu/study/courses/find-a-course/physiotherapy-m6032"
+    },
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-dpt-mq-41",
+    "region": "",
+    "title": "麥考瑞",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">麥考瑞大學 <i>Macquarie University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Doctor of Physiotherapy</p><div class=\"ap-tags\"><span>臨床博士</span><span>悉尼</span><span>QS 126</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 A$66,300／年（2027，第三方）</dd><dt>學制</dt><dd class=\"ap-yes\">3 年・二月</dd><dt>特點</dt><dd class=\"ap-no\">名額少</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">解剖、生理、心理、研究方法</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀過本科再讀三年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Doctor of Physiotherapy，3 年・二月。讀過本科再讀三年，畢業可申請註冊。</p><ul><li><a href=\"https://oztrekk.com/programs/physiotherapy/\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-dpt-cur-42",
+    "region": "",
+    "title": "科廷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科廷大學 <i>Curtin University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Doctor of Physiotherapy</p><div class=\"ap-tags\"><span>臨床博士</span><span>珀斯</span><span>QS 189</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">約 A$50,853／年（2024，第三方）</dd><dt>學制</dt><dd class=\"ap-yes\">3 年</dd><dt>特點</dt><dd class=\"ap-no\">門檻較寬</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">肌肉骨骼解剖、生理、研究方法</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀過本科再讀三年，畢業可申請註冊。</p>",
+    "more": "<h4>說明</h4><p>Doctor of Physiotherapy，3 年。讀過本科再讀三年，畢業可申請註冊。</p><ul><li><a href=\"https://www.topuniversities.com/universities/curtin-university/postgrad/doctor-physiotherapy\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
@@ -326,16 +566,146 @@
    {
     "group": "au",
     "tab": "au",
-    "id": "a-monash",
+    "id": "a-adv-uq-44",
+    "region": "",
+    "title": "昆士蘭",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">昆士蘭大學 <i>The University of Queensland</i></span><span class=\"ap-v no\">進修型</span></p><p class=\"ap-en\">Master of Physiotherapy（肌肉骨骼／運動）</p><div class=\"ap-tags\"><span>已註冊者</span><span>布里斯本</span><span>QS 40</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">2 年兼讀</dd><dt>特點</dt><dd class=\"ap-no\">專科頭銜</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">須已是物理治療師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只收已註冊的物理治療師，不是入行通道。</p>",
+    "more": "<h4>說明</h4><p>Master of Physiotherapy（肌肉骨骼／運動），2 年兼讀。只收已註冊的物理治療師，不是入行通道。</p><ul><li><a href=\"https://study.uq.edu.au/program/5221\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://study.uq.edu.au/program/5221"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-adl-45",
+    "region": "",
+    "title": "阿德雷德",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">阿德雷德大學 <i>Adelaide University</i></span><span class=\"ap-v no\">進修型</span></p><p class=\"ap-en\">Master of Advanced Clinical Physiotherapy</p><div class=\"ap-tags\"><span>已註冊者</span><span>阿德雷德</span><span>QS 79</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">全程約 A$52,200</dd><dt>學制</dt><dd class=\"ap-yes\">1 年・七月</dd><dt>特點</dt><dd class=\"ap-no\">專科進修</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">須已是物理治療師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只收已註冊的物理治療師，不是入行通道。</p>",
+    "more": "<h4>說明</h4><p>Master of Advanced Clinical Physiotherapy，1 年・七月。只收已註冊的物理治療師，不是入行通道。</p><ul><li><a href=\"https://search.studyaustralia.gov.au/career/physiotherapists/24635b4edeb18871f5d7ad33eaaef937/courses\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-swin-46",
+    "region": "",
+    "title": "斯威本科技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">斯威本科技大學 <i>Swinburne University of Technology</i></span><span class=\"ap-v no\">進修型</span></p><p class=\"ap-en\">Master of Sports and Exercise Physiotherapy</p><div class=\"ap-tags\"><span>已註冊者</span><span>墨爾本</span><span>QS 291</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">A$41,600／年（2027）</dd><dt>學制</dt><dd class=\"ap-yes\">1 年</dd><dt>特點</dt><dd class=\"ap-no\">運動方向</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">須已是物理治療師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只收已註冊的物理治療師，不是入行通道。</p>",
+    "more": "<h4>說明</h4><p>Master of Sports and Exercise Physiotherapy，1 年。只收已註冊的物理治療師，不是入行通道。</p><ul><li><a href=\"https://www.swinburne.edu.au/course/postgraduate/master-of-sports-and-exercise-physiotherapy\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    },
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.swinburne.edu.au/course/postgraduate/master-of-sports-and-exercise-physiotherapy"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-uq-47",
+    "region": "",
+    "title": "昆士蘭",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">昆士蘭大學 <i>The University of Queensland</i></span><span class=\"ap-v no\">研究型</span></p><p class=\"ap-en\">PhD 研究博士（物理治療方向）</p><div class=\"ap-tags\"><span>研究博士</span><span>布里斯本</span><span>QS 40</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">按研究方向另核</dd><dt>學制</dt><dd class=\"ap-yes\">3–4 年全日制</dd><dt>特點</dt><dd class=\"ap-no\">找導師</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">榮譽或研究型碩士背景；先聯繫導師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做研究用，讀完不等於取得註冊資格。</p>",
+    "more": "<h4>說明</h4><p>PhD 研究博士（物理治療方向），3–4 年全日制。做研究用，讀完不等於取得註冊資格。</p><ul><li><a href=\"\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-syd-48",
+    "region": "",
+    "title": "悉尼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">悉尼大學 <i>The University of Sydney</i></span><span class=\"ap-v no\">研究型</span></p><p class=\"ap-en\">PhD 研究博士（物理治療方向）</p><div class=\"ap-tags\"><span>研究博士</span><span>悉尼</span><span>QS 28</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">按研究方向另核</dd><dt>學制</dt><dd class=\"ap-yes\">3–4 年全日制</dd><dt>特點</dt><dd class=\"ap-no\">找導師</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">榮譽或研究型碩士背景；先聯繫導師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做研究用，讀完不等於取得註冊資格。</p>",
+    "more": "<h4>說明</h4><p>PhD 研究博士（物理治療方向），3–4 年全日制。做研究用，讀完不等於取得註冊資格。</p><ul><li><a href=\"\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-melb-49",
+    "region": "",
+    "title": "墨爾本",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">墨爾本大學 <i>The University of Melbourne</i></span><span class=\"ap-v no\">研究型</span></p><p class=\"ap-en\">PhD 研究博士（物理治療方向）</p><div class=\"ap-tags\"><span>研究博士</span><span>墨爾本</span><span>QS 22</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">按研究方向另核</dd><dt>學制</dt><dd class=\"ap-yes\">3–4 年全日制</dd><dt>特點</dt><dd class=\"ap-no\">找導師</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">榮譽或研究型碩士背景；先聯繫導師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做研究用，讀完不等於取得註冊資格。</p>",
+    "more": "<h4>說明</h4><p>PhD 研究博士（物理治療方向），3–4 年全日制。做研究用，讀完不等於取得註冊資格。</p><ul><li><a href=\"\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-mon-50",
     "region": "",
     "title": "蒙納士",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蒙納士大學 <i>Monash University</i></span><span class=\"ap-v no\">執照型</span></p><p class=\"ap-en\">Doctor of Physiotherapy</p><div class=\"ap-tags\"><span>三年</span><span>七月入學</span><span>不可延期</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">以學校官網為準</dd><dt>學制</dt><dd class=\"ap-yes\">三年全日制</dd><dt>截止</dt><dd class=\"ap-no\">以官網為準</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">學士均分 70；解剖、生理、生物統計</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先修課須在十年內讀完。</p>",
-    "more": "<h4>說明</h4><p>官網課程頁列出的是本地生要求：學士均分 70 以上，解剖、生理、生物統計十年內修畢；國際生要求和學費另核對。</p><ul><li><a href=\"https://www.monash.edu/study/courses/find-a-course/physiotherapy-m6032\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理，核對：2026-12-28。以學校官網為準。</p>",
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.monash.edu/study/courses/find-a-course/physiotherapy-m6032"
-    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">蒙納士大學 <i>Monash University</i></span><span class=\"ap-v no\">研究型</span></p><p class=\"ap-en\">PhD 研究博士（物理治療方向）</p><div class=\"ap-tags\"><span>研究博士</span><span>墨爾本</span><span>QS 31</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">按研究方向另核</dd><dt>學制</dt><dd class=\"ap-yes\">3–4 年全日制</dd><dt>特點</dt><dd class=\"ap-no\">找導師</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">榮譽或研究型碩士背景；先聯繫導師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做研究用，讀完不等於取得註冊資格。</p>",
+    "more": "<h4>說明</h4><p>PhD 研究博士（物理治療方向），3–4 年全日制。做研究用，讀完不等於取得註冊資格。</p><ul><li><a href=\"\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-lat-51",
+    "region": "",
+    "title": "拉籌伯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拉籌伯大學 <i>La Trobe University</i></span><span class=\"ap-v no\">研究型</span></p><p class=\"ap-en\">PhD 研究博士（物理治療方向）</p><div class=\"ap-tags\"><span>研究博士</span><span>墨爾本・本迪戈</span><span>QS 241</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">按研究方向另核</dd><dt>學制</dt><dd class=\"ap-yes\">3–4 年全日制</dd><dt>特點</dt><dd class=\"ap-no\">找導師</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">榮譽或研究型碩士背景；先聯繫導師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做研究用，讀完不等於取得註冊資格。</p>",
+    "more": "<h4>說明</h4><p>PhD 研究博士（物理治療方向），3–4 年全日制。做研究用，讀完不等於取得註冊資格。</p><ul><li><a href=\"\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-cur-52",
+    "region": "",
+    "title": "科廷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科廷大學 <i>Curtin University</i></span><span class=\"ap-v no\">研究型</span></p><p class=\"ap-en\">PhD 研究博士（物理治療方向）</p><div class=\"ap-tags\"><span>研究博士</span><span>珀斯</span><span>QS 189</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">按研究方向另核</dd><dt>學制</dt><dd class=\"ap-yes\">3–4 年全日制</dd><dt>特點</dt><dd class=\"ap-no\">找導師</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">榮譽或研究型碩士背景；先聯繫導師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做研究用，讀完不等於取得註冊資格。</p>",
+    "more": "<h4>說明</h4><p>PhD 研究博士（物理治療方向），3–4 年全日制。做研究用，讀完不等於取得註冊資格。</p><ul><li><a href=\"\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
+    "secondary": {
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "au",
+    "tab": "au",
+    "id": "a-adv-grif-53",
+    "region": "",
+    "title": "格里菲斯",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">格里菲斯大學 <i>Griffith University</i></span><span class=\"ap-v no\">研究型</span></p><p class=\"ap-en\">PhD 研究博士（物理治療方向）</p><div class=\"ap-tags\"><span>研究博士</span><span>黃金海岸・布里斯本</span><span>QS 230</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學費</dt><dd class=\"ap-fee\">按研究方向另核</dd><dt>學制</dt><dd class=\"ap-yes\">3–4 年全日制</dd><dt>特點</dt><dd class=\"ap-no\">找導師</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-tbd\">榮譽或研究型碩士背景；先聯繫導師</dd><dt>語言</dt><dd class=\"ap-yes\">以學校官網為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做研究用，讀完不等於取得註冊資格。</p>",
+    "more": "<h4>說明</h4><p>PhD 研究博士（物理治療方向），3–4 年全日制。做研究用，讀完不等於取得註冊資格。</p><ul><li><a href=\"\" target=\"_blank\" rel=\"noopener\">資料來源</a></li></ul><p class=\"cd-source\">OTC 整理。以學校官網為準。</p>",
     "secondary": {
      "label": "免費代辦",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
@@ -348,8 +718,8 @@
     "region": "",
     "title": "免費初看",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看課程 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free first look</p><div class=\"ap-tags\"><span>看成績單</span><span>看學位名</span><span>定路線</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>走哪型</dt><dd class=\"ap-yes\">執照型還是學位型</dd><dt>缺什麼</dt><dd class=\"ap-yes\">差哪門先修、差多少雅思</dd><dt>選校</dt><dd class=\"ap-yes\">每個國家先列三所</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把成績單和專業全名發來，先判斷你能報哪一型。</p>",
-    "more": "<h4>說明</h4><p>錄取由學校決定，註冊由當地管理機構決定，不保證結果。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先看課程 <i>Free check</i></span><span class=\"ap-v ok\">免費</span></p><p class=\"ap-en\">Free first look</p><div class=\"ap-tags\"><span>看成績單</span><span>看學位名</span><span>定路線</span></div><div class=\"ap-g\"><b>我們看</b><dl><dt>走哪型</dt><dd class=\"ap-yes\">執照型還是學位型</dd><dt>缺什麼</dt><dd class=\"ap-yes\">差哪門先修、差多少雅思</dd><dt>選校</dt><dd class=\"ap-yes\">每個國家先列三所</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把成績單和專業全名發來，先判斷能報哪一型。</p>",
+    "more": "<h4>說明</h4><p>錄取由學校決定，註冊由當地管理機構決定，不保證結果。</p>",
     "secondary": {
      "label": "免費評估",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
@@ -360,12 +730,40 @@
     "tab": "svc",
     "id": "s-app",
     "region": "",
-    "title": "申請代辦",
+    "title": "免費代辦",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英澳免費 <i>Application</i></span><span class=\"ap-v ok\">英澳免費</span></p><p class=\"ap-en\">UK and Australia free</p><div class=\"ap-tags\"><span>填表</span><span>文書</span><span>跟進</span></div><div class=\"ap-g\"><b>費用</b><dl><dt>英國、澳洲</dt><dd class=\"ap-yes\">上列院校免代辦費</dd><dt>香港</dt><dd class=\"ap-tbd\">評估後報價</dd><dt>另付</dt><dd class=\"ap-no\">學費、簽證、考試費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先備齊成績單和身份證明，再開始填表。</p>",
-    "more": "<h4>說明</h4><p>英國頂尖院校及部分院校另議，以評估結果為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-25。以學校官網為準。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請代辦 <i>Application</i></span><span class=\"ap-v ok\">免代辦費</span></p><p class=\"ap-en\">Free application</p><div class=\"ap-tags\"><span>填表</span><span>遞交</span><span>跟進</span></div><div class=\"ap-g\"><b>免費範圍</b><dl><dt>英國</dt><dd class=\"ap-yes\">大部分院校</dd><dt>澳洲</dt><dd class=\"ap-yes\">院校全部免費</dd><dt>紐西蘭</dt><dd class=\"ap-yes\">院校全部免費</dd><dt>愛爾蘭</dt><dd class=\"ap-yes\">院校全部免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先備齊成績單和身份證明，再開始填表。</p>",
+    "more": "<h4>說明</h4><p>免的是代辦費。學費、簽證費、考試費照付給學校或官方。排名特別高的院校不在免費範圍。</p>",
     "secondary": {
-     "label": "免費評估",
+     "label": "免費代辦",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-paid",
+    "region": "",
+    "title": "收費代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">名校與香港 <i>Top universities</i></span><span class=\"ap-v tbd\">評估報價</span></p><p class=\"ap-en\">Paid application</p><div class=\"ap-tags\"><span>排名特高</span><span>香港院校</span><span>無佣院校</span></div><div class=\"ap-g\"><b>哪些收費</b><dl><dt>名校</dt><dd class=\"ap-tbd\">排名特別高的院校</dd><dt>香港</dt><dd class=\"ap-tbd\">理工大學等院校</dd><dt>其他</dt><dd class=\"ap-tbd\">不付佣金的院校</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看成績和目標學校，書面報價確認後才開始。</p>",
+    "more": "<h4>說明</h4><p>按院校、課程難度和個人條件評估後報價。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "s-ps",
+    "region": "",
+    "title": "文書修訂",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">個人陳述 <i>Personal statement</i></span><span class=\"ap-v tbd\">另收費</span></p><p class=\"ap-en\">Statement editing</p><div class=\"ap-tags\"><span>問題大</span><span>要重寫</span><span>另報價</span></div><div class=\"ap-g\"><b>什麼情況</b><dl><dt>結構</dt><dd class=\"ap-tbd\">主線不清，要重組</dd><dt>內容</dt><dd class=\"ap-tbd\">和專業對不上，要重寫</dd><dt>語言</dt><dd class=\"ap-tbd\">錯漏多，要大改</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>免費代辦不包括大幅修訂，需要時另外報價。</p>",
+    "more": "<h4>說明</h4><p>看過初稿後判斷修改幅度，先報價，確認後再改。</p>",
+    "secondary": {
+     "label": "評估報價",
      "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%BA%B7%E5%BE%A9%E6%B2%BB%E7%99%82%E5%AD%B8%E7%95%99%E5%AD%B8%E3%80%82%0A%E6%9C%AC%E7%A7%91%E5%AD%B8%E6%A0%A1%E3%80%81%E5%B0%88%E6%A5%AD%E5%85%A8%E5%90%8D%EF%BC%9A%0A%E5%9D%87%E5%88%86%EF%BC%9A%0A%E9%9B%85%E6%80%9D%E6%88%96%E5%85%AD%E7%B4%9A%EF%BC%9A%0A%E6%83%B3%E7%95%B6%E6%B2%BB%E7%99%82%E5%B8%AB%E9%82%84%E6%98%AF%E8%BD%89%E7%90%86%E7%A7%91%EF%BC%9A%0A%E9%A0%90%E7%AE%97%EF%BC%9A"
     }
    }
@@ -375,7 +773,7 @@
   "way": 4,
   "hk": 4,
   "uk": 3,
-  "au": 6,
-  "svc": 6
+  "au": 3,
+  "svc": 3
  }
 }
