@@ -327,6 +327,27 @@
         "group": "europe-all"
       },
       {
+       "tab": "eu",
+       "region": "英國",
+       "badge": "建築人才",
+       "title": "建築人才",
+       "chips": [
+        "RIBA",
+        "免僱主",
+        "永居"
+       ],
+       "desc": "建築師申請英國全球人才簽證：RIBA 背書條件、三類證據、公開案例、獲批數據、費用與永居。",
+       "primary": {
+        "label": "官方說明",
+        "href": "https://www.gov.uk/global-talent-arts-culture/architecture"
+       },
+       "secondary": {
+        "label": "查看專頁",
+        "href": "/zh/services/architect-global-talent/"
+       },
+       "group": "west-europe"
+      },
+      {
         "tab": "eu",
         "id": "uk-work",
         "region": "英國",
