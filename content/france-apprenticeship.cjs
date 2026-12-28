@@ -1,5 +1,6 @@
 const {pageShell}=require('../site');
 const a=require('./france-apprenticeship.json');
+const masterList=require('./france-appr-list.cjs');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,text)=>`<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const card=p=>`<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-fund="${p.fund}" data-status="${p.status}">
@@ -24,6 +25,7 @@ module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'fran
 <div class="em-count"><h2>項目目錄</h2><span role="status" aria-live="polite"><b id="em-count">${a.programmes.length}</b> / ${a.programmes.length} 個精選項目</span></div>
 <div class="em-grid">${a.programmes.map(card).join('')}</div><p id="em-empty" hidden>沒有符合的項目，請調整條件或清除篩選。</p>
 <p class="em-checked">核對：2026-11-28 · 現有課程參考，非保證開放名額。新屆日程、外國學歷、語言、居留與企業合約逐項確認。</p>
+${masterList()}
 <section class="em-guides" aria-label="共用申請說明">${guide}</section>
 </main>
 <style>
