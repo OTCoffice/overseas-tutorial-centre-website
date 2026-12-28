@@ -42,6 +42,11 @@ module.exports = () => renderProgrammePage(a, {
     ['學科規劃', 'materials', '材料工程', '港三與城大、理大對口課程；其他國家看學科規劃「材料留學」', a.programmes.filter(p => p.subject === 'materials').map(p => p.id), 'section-materials'],
     ['學科規劃', 'environment', '環境碩士', '環境本科接讀或轉向管理；先查目標崗位的招聘要求，再決定讀不讀', a.programmes.filter(p => p.subject === 'environment').map(p => p.id), 'section-environment'],
     ['學科規劃', 'ai', '人工智能', '本科背景、學費與截止日', a.programmes.filter(p => p.subject === 'ai').map(p => p.id), 'section-ai'],
+    ['學科規劃', 'social-data', '社科數據', 'AI 倫理、社會數據、計算社科怎麼選', [
+      'social-hku-aies', 'social-hku-sda', 'social-cuhksz-css',
+      topic('social-choose', '怎麼選', '先定畢業去向。想回內地進大廠做數據類崗位，優先量化課多、實習時間足的兩年制（如港中深計算社會科學）。想一年讀完、留港找研究或分析工作，看港大社會數據分析。喜歡倫理、政策與寫作，看港大人工智能倫理。手上只有一個錄取、另一個還在等：先問清留位費能否退、截止哪天，再決定要不要保底。', 'social-cuhksz-css', '港中深課程'),
+      topic('social-after', '台灣與留港', '在香港就讀的內地學生，能在網上申請赴台觀光許可；在深圳就讀走不了這條路。畢業留港工作，港大和港中深應屆畢業生都能按非本地畢業生安排申請，首次逗留一般 24 個月，詳見「畢業留港」。', 'rule-iang', '畢業留港'),
+    ], 'section-social-data'],
     ['學科規劃', 'law', '法律課程', '跨科與進階法律研習', [
       topic('law-conversion', '跨科讀法律', '非法學背景可比較各校法律博士（JD）的入學條件、修業年期和後續專業訓練。以執業為目標時，應另查專業資格要求。', 'hku-jd', '港大法律博士'),
       topic('law-advanced', '法學碩士', '已修讀法律的申請人，可先列出要加強的法律領域，再比較普通法、商法等方向的選修課及研究要求。', 'cuhk-llm', '中大普通法'),

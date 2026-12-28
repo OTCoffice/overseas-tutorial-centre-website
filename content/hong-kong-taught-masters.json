@@ -3024,8 +3024,162 @@
     "score": "環境工程或相關理工科榮譽學士",
     "lang": "雅思 6；托福 80"
    }
-  }
+  },
+{
+ "id": "social-hku-aies",
+ "subject": "social-data",
+ "region": "香港大學 · HKU",
+ "badge": "人文取向",
+ "code": "港大",
+ "title": "人工智能倫理",
+ "en": "MA in AI, Ethics and Society",
+ "focus": "偏哲學、倫理與社會議題，寫作和論證多；量化與編程訓練要靠選課、實習另外補。",
+ "intro": "港大文學院開辦的一年全日制授課碩士，從規範角度研究人工智能及相關技術的影響，結合哲學、電腦科學、社會科學和人文學科。",
+ "chips": [
+  "人文取向"
  ],
+ "facts": [
+  [
+   "學費",
+   "HK$312,000（2027-28，暫定）"
+  ],
+  [
+   "截止",
+   "2027 年 1/22、4/30、6/30"
+  ],
+  [
+   "背景",
+   "哲學主修，或讀過相關議題"
+  ]
+ ],
+ "url": "https://portal.hku.hk/tpg-admissions/programme-details?programme=master-of-arts-in-the-field-of-ai%2C-ethics-and-society-arts",
+ "details": [
+  [
+   "適合誰",
+   "喜歡讀寫和思辨，想做科技政策、倫理治理、研究深造。"
+  ],
+  [
+   "提醒",
+   "目標是內地大廠數據或技術崗位，單靠本課程不夠，要自己補量化和實習。"
+  ]
+ ],
+ "sources": [
+  [
+   "港大招生頁",
+   "https://portal.hku.hk/tpg-admissions/programme-details?programme=master-of-arts-in-the-field-of-ai%2C-ethics-and-society-arts"
+  ],
+  [
+   "課程招生說明",
+   "https://maaies.arts.hku.hk/admissions"
+  ]
+ ],
+ "checked": "2026-12-28"
+},
+{
+ "id": "social-hku-sda",
+ "subject": "social-data",
+ "region": "香港大學 · HKU",
+ "badge": "數據取向",
+ "code": "港大",
+ "title": "社會數據分析",
+ "en": "MSocSc in Social Data Analytics",
+ "focus": "社會科學題目配數據方法：統計、機器學習、編程，另有畢業專題。",
+ "intro": "港大社會科學學院的一年全日制碩士，8 門課加畢業專題，開學前另有必修的暑期密集訓練。",
+ "chips": [
+  "數據取向"
+ ],
+ "facts": [
+  [
+   "學費",
+   "HK$265,000（2027-28，待校方批准）"
+  ],
+  [
+   "截止",
+   "第二輪 2027/1/4；第三輪 3/1"
+  ],
+  [
+   "背景",
+   "社科優先；學過統計或編程更好"
+  ]
+ ],
+ "url": "https://www.socsc.hku.hk/sda",
+ "details": [
+  [
+   "適合誰",
+   "社科本科，想學數據方法，找研究、市場、諮詢、政策分析類工作。"
+  ],
+  [
+   "時間",
+   "第一輪 2026/12/1 已截止；第二輪 2027/1/4 中午（香港時間）。"
+  ]
+ ],
+ "sources": [
+  [
+   "課程官網",
+   "https://www.socsc.hku.hk/sda"
+  ]
+ ],
+ "checked": "2026-12-28"
+},
+{
+ "id": "social-cuhksz-css",
+ "subject": "social-data",
+ "region": "港中大（深圳）",
+ "badge": "深圳就讀",
+ "code": "港中深",
+ "title": "計算社會科學",
+ "en": "MSc in Computational Social Science",
+ "focus": "兩年制，在深圳上課；計算方法配一門社科或人文方向，在當地找實習方便。",
+ "intro": "港中大（深圳）人文社科學院的理學碩士，把計算方法用於政治、心理、公共政策、社會學、語言、文學等方向。合格畢業生獲香港中文大學學位。",
+ "chips": [
+  "深圳就讀"
+ ],
+ "facts": [
+  [
+   "學費",
+   "人民幣 280,000（兩年，校方收費表）"
+  ],
+  [
+   "截止",
+   "第二輪 2026/11/21–2027/3/21"
+  ],
+  [
+   "語言",
+   "雅思 6.5／托福 79（院系要求為準）"
+  ]
+ ],
+ "url": "https://hsspg.cuhk.edu.cn/article/515",
+ "details": [
+  [
+   "適合誰",
+   "想回內地就業、願意多讀一年換量化訓練和實習時間。"
+  ],
+  [
+   "留港",
+   "大灣區校園應屆畢業生同樣能申請 24 個月留港工作。"
+  ],
+  [
+   "提醒",
+   "第一輪 2026/11/16 已截止；學費以錄取通知為準。"
+  ]
+ ],
+ "sources": [
+  [
+   "2027 秋季招生公告",
+   "https://hsspg.cuhk.edu.cn/article/515"
+  ],
+  [
+   "校方收費標準",
+   "https://www.cuhk.edu.cn/en/node/8803"
+  ],
+  [
+   "入境處說明",
+   "https://www.immd.gov.hk/hks/faq/non-local-graduates-return-employment-arrangement.html"
+  ]
+ ],
+ "checked": "2026-12-28"
+}
+],
  "guide": [
   {
    "id": "interview",
