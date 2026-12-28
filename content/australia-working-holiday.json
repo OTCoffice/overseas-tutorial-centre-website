@@ -2424,6 +2424,18 @@
    "desc": "<table><thead><tr><th>日期</th><th>事項</th></tr></thead><tbody><tr><td>2026-12-01</td><td>二三簽登記開放</td></tr><tr><td>2027 年 1 月中</td><td>第一輪邀請，之後每月一輪</td></tr><tr><td>2027-02-28</td><td>過渡期最後一天：完成工作即可直接遞交</td></tr><tr><td>2027-03-01</td><td>須邀請才可申請；二簽工作增至 120 天</td></tr></tbody></table><p>核對：2026-11-30；以內政部公告為準。</p>"
   },
   {
+   "id": "driving",
+   "tab": "apply",
+   "title": "維州開車：台灣、大陸、香港駕照",
+   "desc": "<p>打算在維多利亞州（墨爾本）居住及駕駛不足 6 個月，持有效的海外駕照即能開車；非英文駕照要附譯本，正本隨身帶。</p><p>住滿或打算住超過 6 個月，要換領維州駕照；6 個月由開始居住那天起算，中途出境再回來也不重新計。</p><p>核對：2026-12-28。<a href=\"https://www.vicroads.vic.gov.au/licences/convert-your-licence/driving-with-your-overseas-licence\" target=\"_blank\" rel=\"noopener\">VicRoads 官方說明</a>。其他州規定不同，另查當地交通部門。</p>"
+  },
+  {
+   "id": "driving",
+   "tab": "apply",
+   "title": "維州開車：台灣、大陸、香港駕照",
+   "desc": "<p>打算在維多利亞州（墨爾本）居住及駕駛不足 6 個月，持有效的海外駕照即能開車；非英文駕照要附譯本，正本隨身帶。</p><p>住滿或打算住超過 6 個月，要換領維州駕照；6 個月由開始居住那天起算，中途出境再回來也不重新計。</p><p>核對：2026-12-28。<a href=\"https://www.vicroads.vic.gov.au/licences/convert-your-licence/driving-with-your-overseas-licence\" target=\"_blank\" rel=\"noopener\">VicRoads 官方說明</a>。其他州規定不同，另查當地交通部門。</p>"
+  },
+  {
    "id": "budget",
    "tab": "fund",
    "title": "費用預算",
