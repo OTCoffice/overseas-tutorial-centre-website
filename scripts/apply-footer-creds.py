@@ -36,10 +36,11 @@ def creds(zh: bool) -> str:
             mark = (f'<img src="{B}{img}" alt="{title}" width="{w}" height="46" loading="lazy" '
                     f'style="display:block;width:{w}px;height:46px;object-fit:contain;border-radius:2px">')
         else:
-            mark = (f'<span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;'
-                    'width:33px;height:46px;background:#fff;color:#b3261e;border-radius:2px;font-size:16px;'
-                    f'line-height:1;flex-direction:column">{FLAG[tile]}<span style="font-size:5px;font-weight:700;'
-                    f'margin-top:3px">{tile}</span></span>')
+            mark = ('<svg aria-hidden="true" viewBox="0 0 66 92" width="33" height="46" '
+                    'style="flex:none;background:#fff;border-radius:2px">'
+                    f'<text x="33" y="44" text-anchor="middle" font-size="30" fill="#b3261e">{FLAG[tile]}</text>'
+                    f'<text x="33" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" '
+                    f'textLength="{min(58, len(tile) * 11)}" lengthAdjust="spacingAndGlyphs">{tile}</text></svg>')
         cells.append(
             f'<a href="{PAGE}" style="display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;'
             f'text-align:left;line-height:1.35">{mark}<span><b style="display:block;font-weight:600">{title}</b>'
