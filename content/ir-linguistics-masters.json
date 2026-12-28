@@ -14,7 +14,7 @@
  "socialTitleZh": "國關語言碩士",
  "directory": {
   "title": "課程比較",
-  "subtitle": "精選 13 個課程，非完整名單。入學要求以各校最新公布為準。",
+  "subtitle": "精選 20 個課程，非完整名單。入學要求以各校最新公布為準。",
   "tabs": [
    {
     "id": "pol",
@@ -27,6 +27,10 @@
    {
     "id": "hkus",
     "label": "港美院校"
+   },
+   {
+    "id": "ivy",
+    "label": "美國藤校"
    },
    {
     "id": "prep",
@@ -204,6 +208,97 @@
     "more": "<p>中文摘要 · 核對日期 2026-12-28。英語成績要求以項目頁面最新公布為準。</p><p><a href=\"https://sfs.georgetown.edu/ma-security-studies/admissions-tuition/how-to-apply/\">原文頁面</a></p>"
    },
    {
+    "id": "ivy-1",
+    "tab": "ivy",
+    "region": "公共政策",
+    "badge": "QS 2027 第 5",
+    "title": "哈佛大學 Harvard University",
+    "desc": "<p><b>Kennedy School · Master in Public Policy</b></p><p><strong>本輪已截止（2026-12-01）</strong></p><p>雅思 7 或新制托福 5</p><p>GRE 必交，符合條件可申請豁免</p><p>工作經驗非必須但優先，新生多有 2 至 3 年</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。需交英語成績的申請人另交影片文書。下一輪日期以官網公布為準。</p><p><a href=\"https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply\">原文頁面</a></p>"
+   },
+   {
+    "id": "ivy-2",
+    "tab": "ivy",
+    "region": "公共政策",
+    "badge": "QS 2027 第 27",
+    "title": "普林斯頓大學 Princeton University",
+    "desc": "<p><b>SPIA · Master in Public Affairs (MPA)</b></p><p><strong>本輪已截止（2026-12-15）</strong></p><p>MPA 必交 GRE，不設豁免</p><p>每年只有一輪申請</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://spia.princeton.edu/graduate-admissions/faqs"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。下一輪以官網公布為準。一年制 MPP 面向資深在職人士。</p><p><a href=\"https://spia.princeton.edu/graduate-admissions/faqs\">原文頁面</a></p>"
+   },
+   {
+    "id": "ivy-3",
+    "tab": "ivy",
+    "region": "全球事務",
+    "badge": "QS 2027 =16",
+    "title": "耶魯大學 Yale University",
+    "desc": "<p><b>Jackson School · MPP in Global Affairs</b></p><p><strong>1 月初截止</strong></p><p>手冊寫網申開放至 1 月 2 日</p><p>非母語者須交托福、雅思或多鄰國</p><p>項目頁寫明學費全額資助</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://catalog.yale.edu/global-affairs/admissions-requirements"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。確切日期以網申系統為準。招生人數平均約 40 人。</p><p><a href=\"https://catalog.yale.edu/global-affairs/admissions-requirements\">原文頁面</a></p>"
+   },
+   {
+    "id": "ivy-4",
+    "tab": "ivy",
+    "region": "國際事務",
+    "badge": "QS 2027 =43",
+    "title": "哥倫比亞大學 Columbia University",
+    "desc": "<p><b>SIPA · Master of International Affairs</b></p><p><strong>常規截止 02-05</strong></p><p>提早輪 11-01 已過</p><p>3 月 10 日放榜</p><p>分數與學費以官方為準</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sipa.columbia.edu/node/11101"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。美東時間 23:59 截止。</p><p><a href=\"https://www.sipa.columbia.edu/node/11101\">原文頁面</a></p>"
+   },
+   {
+    "id": "ivy-5",
+    "tab": "ivy",
+    "region": "公共事務",
+    "badge": "QS 2027 第 66",
+    "title": "布朗大學 Brown University",
+    "desc": "<p><b>Watson School · Master of Public Affairs</b></p><p><strong>截止 2027-01-15</strong></p><p>一年制</p><p>國際生須交托福或雅思</p><p>GRE 可不交，但建議交</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://home.watson.brown.edu/mpa/admissions/requirements"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。不交 GRE 者須另交量化背景簡歷。</p><p><a href=\"https://home.watson.brown.edu/mpa/admissions/requirements\">原文頁面</a></p>"
+   },
+   {
+    "id": "ivy-6",
+    "tab": "ivy",
+    "region": "公共管理",
+    "badge": "QS 2027 =16",
+    "title": "康奈爾大學 Cornell University",
+    "desc": "<p><b>Brooks School · Master of Public Administration</b></p><p><strong>截止 01-15</strong></p><p>英語要求按研究生院規定</p><p>完整申請後安排線上面試</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.publicpolicy.cornell.edu/masters/mpa/residential/apply/"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。申請頁只列月日，年份以網申系統為準。</p><p><a href=\"https://www.publicpolicy.cornell.edu/masters/mpa/residential/apply/\">原文頁面</a></p>"
+   },
+   {
+    "id": "ivy-7",
+    "tab": "ivy",
+    "region": "跨文化",
+    "badge": "QS 2027 第 15",
+    "title": "賓夕法尼亞大學 University of Pennsylvania",
+    "desc": "<p><b>Language, Globalization, and Intercultural Studies MSEd</b></p><p><strong>滾動錄取</strong></p><p>教育研究生院，秋季入學</p><p>原跨文化交流項目改名</p><p>含 160 小時實地觀察實習</p><p>分數與學費以官方為準</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gse.upenn.edu/node/7362"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。7 門必修加 5 門選修，可跨院選課。應用語言學背景對口。</p><p><a href=\"https://www.gse.upenn.edu/node/7362\">原文頁面</a></p>"
+   },
+   {
     "id": "ir-14",
     "tab": "prep",
     "region": "績點對照",
@@ -211,6 +306,19 @@
     "title": "3.6 績點怎麼排",
     "desc": "<p><b>衝刺、主申、保底</b></p><p><strong>按官方分數線分三層</strong></p><p><b>差距大：</b>劍橋兩個項目、牛津國關</p><p><b>可衝：</b>牛津應用語言與二語習得、牛津全球挑戰政治</p><p><b>主申：</b>UCL 應用語言；LSE 國關競爭大，兼投</p>",
     "more": "<p>中文摘要 · 核對日期 2026-12-28。依各校公布的最低要求整理，達線不保證錄取。內地及澳門學歷換算由校方判定。</p>"
+   },
+   {
+    "id": "ivy-prep",
+    "tab": "prep",
+    "region": "藤校背景",
+    "badge": "補背景",
+    "title": "藤校要補什麼",
+    "desc": "<p><b>公共政策與國際事務類</b></p><p><strong>工作經驗、GRE、量化課</strong></p><p>GRE：哈佛原則上要交，普林斯頓 MPA 必交</p><p>量化：修統計、微積分或中級經濟學並拿 B+ 以上</p><p>經歷：全職工作比短期實習有分量</p><p>應用語言方向：先看賓大跨文化、哥大應用語言</p>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions/how-apply"
+    },
+    "more": "<p>中文摘要 · 核對日期 2026-12-28。哈佛 GRE 豁免要求整體成績 B 以上，且統計／微積分及中級經濟學達 B+。其餘為 OTC 申請建議。</p>"
    },
    {
     "id": "ir-15",
@@ -227,7 +335,7 @@
     "region": "時間表",
     "badge": "2027 入學",
     "title": "先看最近的截止日",
-    "desc": "<p><b>1 月至 5 月</b></p><p><strong>按截止先後遞交</strong></p><p>01-07：牛津（國關、全球挑戰、二語習得）</p><p>01-15：喬治城外交學院優先輪</p><p>03-22：UCL 應用語言（需簽證者）</p><p>05-13：劍橋語言學</p>",
+    "desc": "<p><b>2027 入學</b></p><p><strong>1 月至 5 月</strong></p><p>01-07：牛津（國關、全球挑戰、二語習得）</p><p>01-15：布朗、康奈爾、喬治城外交學院優先輪</p><p>02-05：哥大國際事務學院</p><p>03-22：UCL 應用語言（需簽證者）</p><p>05-13：劍橋語言學</p>",
     "more": "<p>中文摘要 · 核對日期 2026-12-28。日期取自各校頁面；部分課程提早滿額。2028 年入學者按下一輪公告。</p>"
    },
    {
