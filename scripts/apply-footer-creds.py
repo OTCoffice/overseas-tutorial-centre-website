@@ -1,53 +1,97 @@
 #!/usr/bin/env python3
-"""Insert counsellor credential badge line into every footer-legal block (idempotent).
+"""Insert or refresh the counsellor training strip in every footer-legal block (idempotent).
 
 Usage: python3 scripts/apply-footer-creds.py [path-fragment]
+Edit ITEMS to add a training. Only list courses that have a completion record.
 """
+import json
 import pathlib
 import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-MARK = 'class="footer-creds"'
-ICEF = "https://www.icef.com/academy/courses/australia-education-agent-training-course-aeatc/"
+PAGE = "/zh/services/otc-credentials/"
+B = "/assets/badges/"
+# image (None = text tile), tile text, zh title, zh detail, en title, en detail
+ITEMS = [
+    ("qeac-15434-dark.png", "", "澳洲 QEAC", "#15434", "QEAC (Australia)", "#15434"),
+    ("thumb-british-council-122644.png", "", "英國顧問培訓證書", "British Council #122644", "UK Agent and Counsellor", "British Council #122644"),
+    ("thumb-study-nt-agent.png", "", "澳洲北領地代理培訓", "Study NT 結業證書", "Northern Territory Agent", "Study NT certificate"),
+    (None, "CANADA", "加拿大代理課程", "ICEF CCEA 修畢", "Canada Agent Course", "ICEF CCEA completed"),
+    ("thumb-teachingenglish-2026.png", "", "英語教學培訓", "British Council 12 小時", "TeachingEnglish Training", "British Council, 12 hours"),
+]
 
-TEXT_ZH = "顧問資格：澳洲合格教育代理顧問 QEAC #15434｜英國文化協會英國代理顧問培訓證書 #122644"
-TEXT_EN = "Counsellor credentials: QEAC #15434 (Australia) · British Council UK Agent and Counsellor Training, cert. 122644"
 
-
-def creds(lang_zh: bool) -> str:
-    text = TEXT_ZH if lang_zh else TEXT_EN
+def creds(zh: bool) -> str:
+    cells = []
+    for img, tile, zt, zd, et, ed in ITEMS:
+        title, detail = (zt, zd) if zh else (et, ed)
+        if img:
+            w = 46 if img.startswith("qeac") else 33
+            mark = (f'<img src="{B}{img}" alt="{title}" width="{w}" height="46" loading="lazy" '
+                    f'style="display:block;width:{w}px;height:46px;object-fit:contain;border-radius:2px">')
+        else:
+            mark = ('<span aria-hidden="true" style="display:flex;align-items:center;justify-content:center;'
+                    'width:33px;height:46px;background:#fff;color:#b3261e;border-radius:2px;font-size:16px;'
+                    'line-height:1;flex-direction:column">🍁<span style="font-size:6px;font-weight:700;'
+                    f'margin-top:3px">{tile}</span></span>')
+        cells.append(
+            f'<a href="{PAGE}" style="display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;'
+            f'text-align:left;line-height:1.35">{mark}<span><b style="display:block;font-weight:600">{title}</b>'
+            f'<span style="display:block;opacity:.75">{detail}</span></span></a>'
+        )
+    head = "顧問培訓與證書（Maria Xiao）" if zh else "Counsellor training (Maria Xiao)"
     return (
-        '<span class="footer-creds" style="display:inline-flex;align-items:center;justify-content:center;'
-        'gap:8px;flex-wrap:wrap;text-align:center">'
-        f'<a href="{ICEF}" target="_blank" rel="noopener" title="ICEF Academy QEAC #15434" '
-        'style="text-decoration:none;line-height:0">'
-        '<img src="/assets/badges/qeac-15434-dark.png" alt="ICEF Academy Badge: QEAC #15434" '
-        'width="32" height="32" loading="lazy" style="display:block;width:32px;height:32px"></a>'
-        f"<span>{text}</span></span>"
+        '<span class="footer-creds" style="display:flex;flex-direction:column;align-items:center;gap:8px;'
+        'width:100%;flex:0 0 100%;text-align:center;font-size:12px">'
+        f'<span>{head}</span>'
+        '<span style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px 22px">'
+        + "".join(cells) + "</span><!--/footer-creds--></span>"
     )
 
 
-OPEN = re.compile(r'(<div class="footer-legal">)')
+NEW_RE = re.compile(r'<span class="footer-creds".*?<!--/footer-creds--></span>', re.S)
+OLD_RE = re.compile(r'<span class="footer-creds".*?</span></span>', re.S)
+OPEN = '<div class="footer-legal">'
+
+
+def apply(html: str, zh: bool) -> str:
+    block = creds(zh)
+    if "<!--/footer-creds-->" in html:
+        return NEW_RE.sub(lambda m: block, html)
+    if 'class="footer-creds"' in html:
+        return OLD_RE.sub(lambda m: creds(not ('Counsellor credentials' in m.group(0))), html)
+    return html.replace(OPEN, OPEN + block, 1)
 
 
 def main() -> None:
-    frag = sys.argv[1] if len(sys.argv) > 1 else ""
+    frag = sys.argv[1].strip("/") if len(sys.argv) > 1 else ""
     changed = 0
-    for path in ROOT.rglob("*.html"):
+    files = list(ROOT.rglob("*.html")) + [ROOT / "site.js"]
+    for path in files:
         rel = path.relative_to(ROOT).as_posix()
-        if "node_modules" in rel or (frag and frag.strip("/") not in rel):
+        if "node_modules" in rel or (frag and frag not in rel):
             continue
         html = path.read_text(encoding="utf-8")
-        if MARK in html or '<div class="footer-legal">' not in html:
+        if OPEN not in html:
             continue
         m = re.search(r'<html[^>]*\blang="([^"]+)"', html[:2000])
-        lang_zh = (m.group(1).lower().startswith("zh")) if m else rel.startswith("zh/")
-        new = OPEN.sub(lambda mm: mm.group(1) + creds(lang_zh), html, count=1)
+        zh = m.group(1).lower().startswith("zh") if m else rel.startswith("zh/")
+        new = apply(html, zh)
         if new != html:
             path.write_text(new, encoding="utf-8")
             changed += 1
-    print(f"footer creds added: {changed}")
+    # pages stored as a JSON string inside a module
+    for path in [ROOT / "content" / "grant-funding.cjs"]:
+        src = path.read_text(encoding="utf-8")
+        head, sep, body = src.partition("module.exports=()=>")
+        if sep and not frag:
+            html = json.loads(body.strip().rstrip(";"))
+            new = apply(html, True)
+            if new != html:
+                path.write_text(head + sep + json.dumps(new, ensure_ascii=False), encoding="utf-8")
+                changed += 1
+    print(f"footer creds updated: {changed}")
 
 
 if __name__ == "__main__":
