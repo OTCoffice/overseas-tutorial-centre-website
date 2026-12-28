@@ -1,0 +1,543 @@
+{
+ "title": "加國路線",
+ "subtitle": "按辦事先後分六步；學費為加元，資料核對 2026-12-28。",
+ "tabs": [
+  {
+   "id": "選校",
+   "label": "選校"
+  },
+  {
+   "id": "申請",
+   "label": "申請"
+  },
+  {
+   "id": "學簽",
+   "label": "學簽"
+  },
+  {
+   "id": "費用",
+   "label": "費用"
+  },
+  {
+   "id": "打工",
+   "label": "打工"
+  },
+  {
+   "id": "畢業",
+   "label": "畢業"
+  }
+ ],
+ "searchPlaceholder": "搜尋學校、學簽、費用",
+ "cards": [
+  {
+   "tab": "選校",
+   "region": "加拿大",
+   "title": "大學學位",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學 <i>University</i></span><span class=\"ap-v ok\">本科碩博</span></p><p class=\"ap-en\">Bachelor · Master · PhD</p><div class=\"ap-tags\"><span>學術研究</span><span>Co-op 可選</span><span>3–4 年</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>本科年費</dt><dd class=ap-fee>全國平均 CAD 41,746（2025/26）</dd><dt>適合</dt><dd>高中成績好、想拿學位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學位畢業生申請畢業工簽沒有專業限制。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.educanada.ca/programs-programmes/index.aspx?lang=eng"
+   },
+   "more": "<p>學位畢業生申請畢業工簽沒有專業限制。</p><ul><li>本科年費：全國平均 CAD 41,746（2025/26）</li><li>適合：高中成績好、想拿學位</li></ul><p>來源：EduCanada、加拿大統計局；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/programmes/"
+   }
+  },
+  {
+   "tab": "選校",
+   "region": "加拿大",
+   "title": "文憑課程",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公立學院 <i>College · Polytechnic</i></span><span class=\"ap-v tbd\">查專業</span></p><p class=\"ap-en\">Diploma · Certificate</p><div class=\"ap-tags\"><span>偏應用</span><span>1–3 年</span><span>多有實習</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>年費</dt><dd class=ap-fee>約 CAD 16,000–25,000</dd><dt>工簽</dt><dd class=ap-tbd>多數要符合指定專業</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名前先用課程 CIP 代碼核對能否拿畢業工簽。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
+   },
+   "more": "<p>報名前先用課程 CIP 代碼核對能否拿畢業工簽。</p><ul><li>年費：約 CAD 16,000–25,000</li><li>工簽：多數要符合指定專業</li></ul><p>來源：EduCanada、IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/pgwp/"
+   }
+  },
+  {
+   "tab": "選校",
+   "region": "加拿大",
+   "title": "本科文理",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多倫多大學 <i>University of Toronto</i></span><span class=\"ap-v ok\">代表大學</span></p><p class=\"ap-en\">Arts and Science</p><div class=\"ap-tags\"><span>安大略省</span><span>QS 前 40</span><span>競爭激烈</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>首年學費</dt><dd class=ap-fee>約 CAD 66,110（第三方資料，2026/27）</dd><dt>另付</dt><dd>雜費及醫保</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>預算和成績都要高，需同時備好穩妥校。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/universities/canada/university-of-toronto/"
+   }
+  },
+  {
+   "tab": "選校",
+   "region": "加拿大",
+   "title": "本科文科",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">英屬哥倫比亞大學 <i>UBC</i></span><span class=\"ap-v ok\">代表大學</span></p><p class=\"ap-en\">Bachelor of Arts</p><div class=\"ap-tags\"><span>溫哥華</span><span>2026/27</span><span>30 學分</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>首年學費</dt><dd class=ap-fee>CAD 51,530</dd><dt>漲幅</dt><dd>在讀期間每年最多 3%</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>工程首年約 CAD 66,200，專業之間差距大。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://students.ubc.ca/?p=1386"
+   },
+   "more": "<p>工程首年約 CAD 66,200，專業之間差距大。</p><ul><li>首年學費：CAD 51,530</li><li>漲幅：在讀期間每年最多 3%</li></ul><p>來源：UBC 學費表；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/universities/canada/university-of-british-columbia/"
+   }
+  },
+  {
+   "tab": "選校",
+   "region": "加拿大",
+   "title": "本科文理",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">曼尼托巴大學 <i>University of Manitoba</i></span><span class=\"ap-v ok\">預算友好</span></p><p class=\"ap-en\">Arts · Science</p><div class=\"ap-tags\"><span>溫尼伯</span><span>秋冬兩學期</span><span>含醫保</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>文科</dt><dd class=ap-fee>約 CAD 24,000／年</dd><dt>理科</dt><dd class=ap-fee>約 CAD 28,000；工程約 31,400</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想讀正規大學而預算有限，可先看中部省份。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://umanitoba.ca/explore/student-experience/tuition-and-financial-supports"
+   },
+   "more": "<p>想讀正規大學而預算有限，可先看中部省份。</p><ul><li>文科：約 CAD 24,000／年</li><li>理科：約 CAD 28,000；工程約 31,400</li></ul><p>來源：曼尼托巴大學；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/universities/canada/university-of-manitoba/"
+   }
+  },
+  {
+   "tab": "選校",
+   "region": "加拿大",
+   "title": "文憑課程",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">喬治布朗 <i>George Brown Polytechnic</i></span><span class=\"ap-v ok\">代表學院</span></p><p class=\"ap-en\">Diploma · Postgraduate</p><div class=\"ap-tags\"><span>多倫多市中心</span><span>2026/27</span><span>兩學期</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>基本學費</dt><dd class=ap-fee>CAD 16,762 起／2 學期</dd><dt>另付</dt><dd>雜費及醫保；部分專業更貴</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學院學費比大學低很多，重點看就業對口。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.georgebrown.ca/node/41166"
+   },
+   "more": "<p>學院學費比大學低很多，重點看就業對口。</p><ul><li>基本學費：CAD 16,762 起／2 學期</li><li>另付：雜費及醫保；部分專業更貴</li></ul><p>來源：George Brown 學費頁；核對日期 2026-12-28。以官方最新公布為準。</p>"
+  },
+  {
+   "tab": "申請",
+   "region": "加拿大",
+   "title": "申請節奏",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">時間表 <i>Timeline</i></span><span class=\"ap-v ok\">提早一年</span></p><p class=\"ap-en\">12–18 months ahead</p><div class=\"ap-tags\"><span>定方向</span><span>備語言</span><span>投申請</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>前 12–18 月</dt><dd>定學段、專業、預算、省份</dd><dt>前 9–12 月</dt><dd>選校、材料、首輪遞交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>熱門、帶實習和獎學金課程截止更早。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/application/"
+   }
+  },
+  {
+   "tab": "申請",
+   "region": "加拿大",
+   "title": "材料清單",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">成績材料 <i>Documents</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">Transcripts and references</p><div class=\"ap-tags\"><span>成績單</span><span>推薦信</span><span>個人陳述</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>通用</dt><dd>成績單、畢業或在讀證明、CV</dd><dt>另加</dt><dd>藝術要作品集；研究型要研究計劃</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最終清單以每個課程官網為準。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/programmes/"
+   }
+  },
+  {
+   "tab": "申請",
+   "region": "加拿大",
+   "title": "英語要求",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">語言成績 <i>Language test</i></span><span class=\"ap-v tbd\">逐校不同</span></p><p class=\"ap-en\">IELTS · TOEFL</p><div class=\"ap-tags\"><span>雅思</span><span>托福</span><span>法語</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>本科常見</dt><dd class=ap-tbd>雅思 6.5；托福 86 左右</dd><dt>高要求</dt><dd>多大碩士雅思 7.0（各 6.5）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有全國統一分數，按課程查。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/programmes/"
+   }
+  },
+  {
+   "tab": "申請",
+   "region": "加拿大",
+   "title": "名校碩士",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">碩士名校 <i>Master&#39;s</i></span><span class=\"ap-v ok\">代表課程</span></p><p class=\"ap-en\">McGill · Toronto</p><div class=\"ap-tags\"><span>麥吉爾</span><span>多倫多</span><span>2026/27</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>麥吉爾研究型</dt><dd class=ap-fee>CAD 21,349</dd><dt>多大資訊碩士</dt><dd class=ap-fee>CAD 46,080</dd><dt>多大工程碩士</dt><dd class=ap-fee>CAD 72,850</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>研究型通常比授課型便宜，資助機會也較多。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/costs/"
+   }
+  },
+  {
+   "tab": "申請",
+   "region": "加拿大",
+   "title": "紀念大學",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">平價碩士 <i>Affordable option</i></span><span class=\"ap-v ok\">預算友好</span></p><p class=\"ap-en\">Memorial University</p><div class=\"ap-tags\"><span>紐芬蘭省</span><span>文科 MA</span><span>工程 MEng</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>一年制 MA</dt><dd class=ap-fee>全程 CAD 6,654（符合 Plan C）</dd><dt>兩年制</dt><dd class=ap-fee>全程 CAD 9,666</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學費低，但生活費證明照樣要足額。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.mun.ca/become/graduate/programs-and-courses/english/"
+   },
+   "more": "<p>學費低，但生活費證明照樣要足額。</p><ul><li>一年制 MA：全程 CAD 6,654（符合 Plan C）</li><li>兩年制：全程 CAD 9,666</li></ul><p>來源：紀念大學；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/costs/"
+   }
+  },
+  {
+   "tab": "申請",
+   "region": "加拿大",
+   "title": "院校申請",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">代辦服務 <i>Application support</i></span><span class=\"ap-v ok\">免費初評</span></p><p class=\"ap-en\">School application</p><div class=\"ap-tags\"><span>選校建議</span><span>材料清單</span><span>代遞跟進</span></div><div class=\"ap-g\"><b>委託項目</b><dl><dt>我們做</dt><dd>初評、選校、遞交、跟進 offer</dd><dt>你提供</dt><dd>護照、學歷成績、預算、入學季</dd><dt>另付</dt><dd class=ap-fee>院校申請費、考試、翻譯等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>符合條件的公立院校申請免代辦費。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/canada-school-application/"
+   }
+  },
+  {
+   "tab": "學簽",
+   "region": "加拿大",
+   "title": "指定院校",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">錄取信 <i>Letter of acceptance</i></span><span class=\"ap-v ok\">必須</span></p><p class=\"ap-en\">Designated Learning Institution</p><div class=\"ap-tags\"><span>DLI</span><span>院校驗證</span><span>單獨上傳</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>來源</dt><dd>指定院校名單內的學校</dd><dt>核實</dt><dd>移民局向院校確認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>交留位費前先查學校在名單內。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html"
+   },
+   "more": "<p>交留位費前先查學校在名單內。</p><ul><li>來源：指定院校名單內的學校</li><li>核實：移民局向院校確認</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/study-permit/"
+   }
+  },
+  {
+   "tab": "學簽",
+   "region": "加拿大",
+   "title": "證明信",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">省級證明 <i>PAL · TAL</i></span><span class=\"ap-v tbd\">多數要</span></p><p class=\"ap-en\">Attestation letter</p><div class=\"ap-tags\"><span>大專本科要</span><span>公立碩博免</span><span>中小學免</span></div><div class=\"ap-g\"><b>誰要交</b><dl><dt>要交</dt><dd class=ap-tbd>多數大專及本科申請人</dd><dt>免交</dt><dd class=ap-yes>公立院校學位型碩博、K–12</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>魁北克另需省批准書 CAQ。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents.html"
+   },
+   "more": "<p>魁北克另需省批准書 CAQ。</p><ul><li>要交：多數大專及本科申請人</li><li>免交：公立院校學位型碩博、K–12</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/study-permit/"
+   }
+  },
+  {
+   "tab": "學簽",
+   "region": "加拿大",
+   "title": "配額政策",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">年度名額 <i>2027 cap</i></span><span class=\"ap-v tbd\">有上限</span></p><p class=\"ap-en\">309,670 applications</p><div class=\"ap-tags\"><span>2026/12/1 公布</span><span>各省分配</span><span>與 2026 持平</span></div><div class=\"ap-g\"><b>2027 年</b><dl><dt>須附證明信的受理上限</dt><dd class=ap-tbd>309,670 份</dd><dt>學簽簽發目標</dt><dd>403,000（2026 為 408,000）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名額由省分給學校，拿到錄取信後盡早辦。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html"
+   },
+   "more": "<p>名額由省分給學校，拿到錄取信後盡早辦。</p><ul><li>須附證明信的受理上限：309,670 份</li><li>學簽簽發目標：403,000（2026 為 408,000）</li></ul><p>來源：IRCC 2026 年 12 月 1 日公告；核對日期 2026-12-28。以官方最新公布為準。</p>"
+  },
+  {
+   "tab": "學簽",
+   "region": "加拿大",
+   "title": "資金證明",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">生活費用 <i>Proof of funds</i></span><span class=\"ap-v no\">不含學費</span></p><p class=\"ap-en\">CAD 23,448</p><div class=\"ap-tags\"><span>單人一年</span><span>魁省另計</span><span>學費另加</span></div><div class=\"ap-g\"><b>金額</b><dl><dt>2026/9/1 起</dt><dd class=ap-fee>CAD 23,448</dd><dt>單人加一名家屬</dt><dd class=ap-fee>CAD 29,192</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>首年學費和往返機票要另外準備。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"
+   },
+   "more": "<p>首年學費和往返機票要另外準備。</p><ul><li>2026/9/1 起：CAD 23,448</li><li>單人加一名家屬：CAD 29,192</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/study-permit/"
+   }
+  },
+  {
+   "tab": "學簽",
+   "region": "加拿大",
+   "title": "登機文件",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">入境旅行 <i>POE letter · eTA</i></span><span class=\"ap-v ok\">出發前查</span></p><p class=\"ap-en\">Passport · eTA · LOA</p><div class=\"ap-tags\"><span>介紹信</span><span>旅行證</span><span>不要托運</span></div><div class=\"ap-g\"><b>隨身帶</b><dl><dt>台灣護照</dt><dd>有身分證字號者搭機需 eTA</dd><dt>大陸護照</dt><dd>普通護照通常需訪客簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>入境介紹信不是學簽，也不能代替旅行證件。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html"
+   },
+   "more": "<p>入境介紹信不是學簽，也不能代替旅行證件。</p><ul><li>台灣護照：有身分證字號者搭機需 eTA</li><li>大陸護照：普通護照通常需訪客簽證</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/study-permit/"
+   }
+  },
+  {
+   "tab": "學簽",
+   "region": "加拿大",
+   "title": "誰能代辦",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">持牌代理 <i>Licensed representative</i></span><span class=\"ap-v tbd\">有界限</span></p><p class=\"ap-en\">RCIC · Lawyer</p><div class=\"ap-tags\"><span>選校歸 OTC</span><span>簽證歸持牌</span><span>不保結果</span></div><div class=\"ap-g\"><b>分工</b><dl><dt>OTC</dt><dd class=ap-yes>選校、院校申請、文件清單</dd><dt>持牌顧問或律師</dt><dd class=ap-tbd>學簽建議及代理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有償代理移民申請須具加拿大認可資格。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigration-citizenship-representative.html"
+   },
+   "more": "<p>有償代理移民申請須具加拿大認可資格。</p><ul><li>OTC：選校、院校申請、文件清單</li><li>持牌顧問或律師：學簽建議及代理</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>"
+  },
+  {
+   "tab": "費用",
+   "region": "加拿大",
+   "title": "高中學費",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">公立中學 <i>TDSB</i></span><span class=\"ap-v ok\">2026/27</span></p><p class=\"ap-en\">Toronto public board</p><div class=\"ap-tags\"><span>九至十二年級</span><span>寄宿另計</span><span>監護另計</span></div><div class=\"ap-g\"><b>一年</b><dl><dt>合計</dt><dd class=ap-fee>CAD 17,900</dd><dt>包含</dt><dd>學費 17,000、保險 500、申請費 400</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>申請費不退；寄宿和監護另行詢價。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.tdsb.on.ca/internationalstudents/Home/Fee-Schedules"
+   },
+   "more": "<p>申請費不退；寄宿和監護另行詢價。</p><ul><li>合計：CAD 17,900</li><li>包含：學費 17,000、保險 500、申請費 400</li></ul><p>來源：多倫多教育局；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/schools/"
+   }
+  },
+  {
+   "tab": "費用",
+   "region": "加拿大",
+   "title": "私校學費",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">私立中小學 <i>Private schools</i></span><span class=\"ap-v tbd\">差距大</span></p><p class=\"ap-en\">Day · Boarding</p><div class=\"ap-tags\"><span>走讀</span><span>寄宿</span><span>逐校報價</span></div><div class=\"ap-g\"><b>年費</b><dl><dt>走讀</dt><dd class=ap-fee>CAD 15,000–30,000</dd><dt>寄宿</dt><dd class=ap-fee>CAD 63,000–83,000</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公立中小學約 CAD 10,000–17,000。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.educanada.ca/programs-programmes/index.aspx?lang=eng"
+   },
+   "more": "<p>公立中小學約 CAD 10,000–17,000。</p><ul><li>走讀：CAD 15,000–30,000</li><li>寄宿：CAD 63,000–83,000</li></ul><p>來源：EduCanada；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/private-school-alliance/canada/"
+   }
+  },
+  {
+   "tab": "費用",
+   "region": "加拿大",
+   "title": "大學學費",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">大學平均 <i>Tuition average</i></span><span class=\"ap-v tbd\">看專業</span></p><p class=\"ap-en\">National average</p><div class=\"ap-tags\"><span>本科</span><span>研究生</span><span>2025/26</span></div><div class=\"ap-g\"><b>年均</b><dl><dt>本科</dt><dd class=ap-fee>CAD 41,746</dd><dt>研究生</dt><dd class=ap-fee>CAD 24,028</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>做預算要換成目標課程的收費表。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www150.statcan.gc.ca/n1/daily-quotidien/250910/dq250910d-eng.htm"
+   },
+   "more": "<p>做預算要換成目標課程的收費表。</p><ul><li>本科：CAD 41,746</li><li>研究生：CAD 24,028</li></ul><p>來源：加拿大統計局；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/costs/"
+   }
+  },
+  {
+   "tab": "費用",
+   "region": "加拿大",
+   "title": "生活開支",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">食宿示例 <i>Winnipeg</i></span><span class=\"ap-v ok\">中等城市</span></p><p class=\"ap-en\">Room and board</p><div class=\"ap-tags\"><span>合租</span><span>12 個月</span><span>校方估算</span></div><div class=\"ap-g\"><b>一年</b><dl><dt>房租連水電</dt><dd class=ap-fee>CAD 9,540–19,070</dd><dt>膳食</dt><dd class=ap-fee>CAD 3,820</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>新生另留約 CAD 2,065 安家費。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://umanitoba.ca/international/financial-resources"
+   },
+   "more": "<p>新生另留約 CAD 2,065 安家費。</p><ul><li>房租連水電：CAD 9,540–19,070</li><li>膳食：CAD 3,820</li></ul><p>來源：曼尼托巴大學；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/costs/"
+   }
+  },
+  {
+   "tab": "費用",
+   "region": "加拿大",
+   "title": "魁省財力",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">魁北克省 <i>Quebec</i></span><span class=\"ap-v tbd\">另一套</span></p><p class=\"ap-en\">Quebec threshold</p><div class=\"ap-tags\"><span>蒙特利爾</span><span>2026 年</span><span>另需 CAQ</span></div><div class=\"ap-g\"><b>單人一年</b><dl><dt>基本生活資金</dt><dd class=ap-fee>CAD 24,617</dd><dt>另付</dt><dd>學費和往返旅費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀麥吉爾按魁北克標準，不套用 23,448。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.quebec.ca/en/education/study-quebec/required-conditions/costs-studies"
+   },
+   "more": "<p>讀麥吉爾按魁北克標準，不套用 23,448。</p><ul><li>基本生活資金：CAD 24,617</li><li>另付：學費和往返旅費</li></ul><p>來源：魁北克政府費用標準；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/costs/"
+   }
+  },
+  {
+   "tab": "費用",
+   "region": "加拿大",
+   "title": "家庭預算",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">預算試算 <i>Budget tool</i></span><span class=\"ap-v ok\">免費用</span></p><p class=\"ap-en\">Family budget</p><div class=\"ap-tags\"><span>加元計算</span><span>可改數字</span><span>看月結餘</span></div><div class=\"ap-g\"><b>算什麼</b><dl><dt>收入</dt><dd>每年可負擔金額</dd><dt>支出</dt><dd>學費、醫保、機票、房租、膳食</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先算每年能負擔多少、能支持幾年。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/costs/"
+   }
+  },
+  {
+   "tab": "打工",
+   "region": "加拿大",
+   "title": "在讀打工",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">校外工作 <i>Off-campus work</i></span><span class=\"ap-v ok\">可以</span></p><p class=\"ap-en\">24 hours per week</p><div class=\"ap-tags\"><span>正常學期</span><span>指定假期</span><span>合併計算</span></div><div class=\"ap-g\"><b>時數</b><dl><dt>學期中</dt><dd class=ap-yes>每週最多 24 小時</dd><dt>指定假期</dt><dd class=ap-yes>不限時數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>超時可能失去學生身份，工時要自己記。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+   },
+   "more": "<p>超時可能失去學生身份，工時要自己記。</p><ul><li>學期中：每週最多 24 小時</li><li>指定假期：不限時數</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/work/"
+   }
+  },
+  {
+   "tab": "打工",
+   "region": "加拿大",
+   "title": "不能打工",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">資格限制 <i>Who cannot</i></span><span class=\"ap-v no\">不一定行</span></p><p class=\"ap-en\">Language or prep only</p><div class=\"ap-tags\"><span>語言班</span><span>興趣課</span><span>先修課</span></div><div class=\"ap-g\"><b>誰不行</b><dl><dt>語言或興趣課</dt><dd class=ap-no>通常不可校外工作</dd><dt>進正課前的先修</dt><dd class=ap-no>通常不可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀語言班那段時間別指望打工收入。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+   },
+   "more": "<p>讀語言班那段時間別指望打工收入。</p><ul><li>語言或興趣課：通常不可校外工作</li><li>進正課前的先修：通常不可</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/work/"
+   }
+  },
+  {
+   "tab": "打工",
+   "region": "加拿大",
+   "title": "帶薪實習",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">實習課程 <i>Co-op · Internship</i></span><span class=\"ap-v ok\">免另辦</span></p><p class=\"ap-en\">Student work placement</p><div class=\"ap-tags\"><span>課程必修</span><span>2026/4/1 起</span><span>專上學生</span></div><div class=\"ap-g\"><b>新規</b><dl><dt>工簽</dt><dd class=ap-yes>不用另辦 co-op work permit</dd><dt>舊許可</dt><dd>有效期內照用</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>選課時問清實習是否必修、誰安排僱主。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work.html"
+   },
+   "more": "<p>選課時問清實習是否必修、誰安排僱主。</p><ul><li>工簽：不用另辦 co-op work permit</li><li>舊許可：有效期內照用</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/work/"
+   }
+  },
+  {
+   "tab": "打工",
+   "region": "加拿大",
+   "title": "海外僱主",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">遠程工作 <i>Remote work</i></span><span class=\"ap-v tbd\">分情況</span></p><p class=\"ap-en\">Foreign employer</p><div class=\"ap-tags\"><span>境外公司</span><span>遠程</span><span>守學簽條件</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>時數</dt><dd class=ap-tbd>一般不計入 24 小時上限</dd><dt>前提</dt><dd>持續符合學簽條件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>情況特殊時先問持牌顧問。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+   },
+   "more": "<p>情況特殊時先問持牌顧問。</p><ul><li>時數：一般不計入 24 小時上限</li><li>前提：持續符合學簽條件</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>"
+  },
+  {
+   "tab": "打工",
+   "region": "加拿大",
+   "title": "工資作用",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">收入與資金 <i>Funds vs wages</i></span><span class=\"ap-v no\">不能抵</span></p><p class=\"ap-en\">Not proof of funds</p><div class=\"ap-tags\"><span>收入不保證</span><span>財力另證</span><span>學費另備</span></div><div class=\"ap-g\"><b>做預算</b><dl><dt>學簽</dt><dd class=ap-no>不能用預期工資抵財力證明</dd><dt>生活</dt><dd>打工只當補貼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別把打工當學費主要來源。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/costs/"
+   }
+  },
+  {
+   "tab": "打工",
+   "region": "加拿大",
+   "title": "不讀書去",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">打工度假 <i>Working holiday</i></span><span class=\"ap-v tbd\">另一條路</span></p><p class=\"ap-en\">IEC open work permit</p><div class=\"ap-tags\"><span>18–35 歲</span><span>指定國家地區</span><span>開放工簽</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>年齡</dt><dd>多數 35 歲以下</dd><dt>名額</dt><dd class=ap-tbd>按國家地區分配</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想先體驗再決定讀不讀書，可看這條。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/canada-working-holiday/"
+   }
+  },
+  {
+   "tab": "畢業",
+   "region": "加拿大",
+   "title": "畢業工簽",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業工簽 <i>PGWP</i></span><span class=\"ap-v tbd\">要核對</span></p><p class=\"ap-en\">Post-Graduation Work Permit</p><div class=\"ap-tags\"><span>看院校</span><span>看課程</span><span>看語言</span></div><div class=\"ap-g\"><b>三層核對</b><dl><dt>學校</dt><dd>在指定院校名單</dd><dt>課程</dt><dd>具體課程符合資格</dd><dt>本人</dt><dd>語言、全日制、期限</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>同一所學校不是每個課程都符合。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
+   },
+   "more": "<p>同一所學校不是每個課程都符合。</p><ul><li>學校：在指定院校名單</li><li>課程：具體課程符合資格</li><li>本人：語言、全日制、期限</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/pgwp/"
+   }
+  },
+  {
+   "tab": "畢業",
+   "region": "加拿大",
+   "title": "畢業語言",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">語言門檻 <i>CLB · NCLC</i></span><span class=\"ap-v tbd\">按層次</span></p><p class=\"ap-en\">CLB 7 or CLB 5</p><div class=\"ap-tags\"><span>聽說讀寫</span><span>四項都要</span><span>英或法語</span></div><div class=\"ap-g\"><b>最低要求</b><dl><dt>大學學位</dt><dd class=ap-tbd>CLB 7</dd><dt>學院等非大學課程</dt><dd class=ap-tbd>CLB 5</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>入學語言過了，畢業時仍要交成績。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
+   },
+   "more": "<p>入學語言過了，畢業時仍要交成績。</p><ul><li>大學學位：CLB 7</li><li>學院等非大學課程：CLB 5</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/pgwp/"
+   }
+  },
+  {
+   "tab": "畢業",
+   "region": "加拿大",
+   "title": "能留多久",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">工簽長度 <i>Duration</i></span><span class=\"ap-v ok\">最長三年</span></p><p class=\"ap-en\">Up to 3 years</p><div class=\"ap-tags\"><span>碩士優待</span><span>看課程長度</span><span>看護照期限</span></div><div class=\"ap-g\"><b>長度</b><dl><dt>碩士滿 8 個月</dt><dd class=ap-yes>可申請 3 年</dd><dt>8 個月至不足 2 年</dt><dd>通常不超過課程長度</dd><dt>2 年或以上</dt><dd class=ap-yes>最長 3 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>護照快到期會縮短工簽，先換護照。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
+   },
+   "more": "<p>護照快到期會縮短工簽，先換護照。</p><ul><li>碩士滿 8 個月：可申請 3 年</li><li>8 個月至不足 2 年：通常不超過課程長度</li><li>2 年或以上：最長 3 年</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/pgwp/"
+   }
+  },
+  {
+   "tab": "畢業",
+   "region": "加拿大",
+   "title": "指定專業",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">專業清單 <i>Field of study</i></span><span class=\"ap-v tbd\">非學位看</span></p><p class=\"ap-en\">CIP code</p><div class=\"ap-tags\"><span>六位代碼</span><span>學院文憑</span><span>2026 凍結</span></div><div class=\"ap-g\"><b>怎麼查</b><dl><dt>學位畢業</dt><dd class=ap-yes>沒有專業限制</dd><dt>非學位</dt><dd class=ap-tbd>多數要在清單內</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2026 年清單不增不減，之後可能調整。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html"
+   },
+   "more": "<p>2026 年清單不增不減，之後可能調整。</p><ul><li>學位畢業：沒有專業限制</li><li>非學位：多數要在清單內</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/countries/canada/pgwp/"
+   }
+  },
+  {
+   "tab": "畢業",
+   "region": "加拿大",
+   "title": "經驗移民",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">快速移民 <i>Express Entry</i></span><span class=\"ap-v tbd\">不保證</span></p><p class=\"ap-en\">Canadian Experience Class</p><div class=\"ap-tags\"><span>加國工作經驗</span><span>語言分數</span><span>打分抽選</span></div><div class=\"ap-g\"><b>看條件</b><dl><dt>經驗</dt><dd>1 年（1,560 小時）技術工作</dd><dt>結果</dt><dd class=ap-tbd>按分數抽選，不保證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀書不等於移民，選專業時一併看職業。</p>",
+   "primary": {
+    "label": "官方說明",
+    "href": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
+   },
+   "more": "<p>讀書不等於移民，選專業時一併看職業。</p><ul><li>經驗：1 年（1,560 小時）技術工作</li><li>結果：按分數抽選，不保證</li></ul><p>來源：IRCC；核對日期 2026-12-28。以官方最新公布為準。</p>",
+   "secondary": {
+    "label": "查看專頁",
+    "href": "/zh/services/canada-express-entry/"
+   }
+  },
+  {
+   "tab": "畢業",
+   "region": "加拿大",
+   "title": "省提名路",
+   "chips": [],
+   "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">轉身份 <i>Study to PR</i></span><span class=\"ap-v tbd\">看省份</span></p><p class=\"ap-en\">Provincial nomination</p><div class=\"ap-tags\"><span>安省</span><span>卑詩</span><span>亞省等</span></div><div class=\"ap-g\"><b>怎麼選</b><dl><dt>省提名</dt><dd class=ap-tbd>各省條件不同</dd><dt>選校</dt><dd>讀書省份影響後路</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想留下的話，選省份和選學校同樣重要。</p>",
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/services/canada-study-to-pr/"
+   }
+  }
+ ]
+}
