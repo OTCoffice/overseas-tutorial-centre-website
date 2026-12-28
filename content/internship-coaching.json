@@ -1,8 +1,8 @@
 {
   "slug": "internship-coaching",
   "path": "/zh/services/internship-coaching/",
-  "titleZh": "全球 152 項實習職缺與項目｜藝術、遊戲、國際組織、科研｜海外督導 OTC",
-  "summaryZh": "按地區和方向查閱 152 項海外實習：僱主官方職缺，加藝術博物館、遊戲美術、國際組織和科研實習項目，逐卡列出條件、時間和申請入口；另有廣州日語語培實習入口。",
+  "titleZh": "全球 164 項實習職缺與項目｜藝術、遊戲、國際組織、科研｜海外督導 OTC",
+  "summaryZh": "按地區和方向查閱 164 項海外實習：僱主官方職缺，加藝術博物館、遊戲美術、國際組織和科研實習項目，逐卡列出條件、時間和申請入口；另有廣州日語語培實習入口。",
   "shareImageZh": "/assets/social/internship-coaching-share-20261227.png",
   "socialImageVersion": "v=20261227",
   "socialImageWidth": 1200,
@@ -10,7 +10,7 @@
   "socialImageSource": "share-only",
   "bodyFormat": "card-directory",
   "name": "實習陪跑",
-  "sub": "152 項職缺與項目・工作內容・申請條件",
+  "sub": "164 項職缺與項目・工作內容・申請條件",
   "intro": "先比對在讀年級、語言、工作權和可參與日期，再選工作內容。卡面列出關鍵門檻；有工作權要求的職缺不能直接用 GAE 取代，須由僱主和相應主辦方確認。",
   "updated": "2026-12-28",
   "catalogue": [
@@ -1578,114 +1578,6 @@
         "status": "published-at-check"
       },
       "kind": "具名實習職缺"
-    },
-    {
-      "id": "lang-otc-talent",
-      "title": "OTC 日語師資",
-      "group": "語培實習",
-      "tab": "語培實習",
-      "region": "海外督導",
-      "chips": [
-        "OTC 招募",
-        "儲備人才"
-      ],
-      "desc": "<dl class=\"detail-facts\"><dt>招募對象</dt><dd>日語教學、培訓人員（含實習）</dd><dt>投遞資料</dt><dd>履歷、日語級別、教學經驗、可投入時間</dd><dt>安排</dt><dd>列入儲備人才，有合適教學項目時聯絡</dd></dl>",
-      "more": "<h4>加入儲備人才</h4><p>海外督導 OTC 招募日語教學培訓人員。履歷寄 office@overseasuk.com，主旨寫「儲備人才｜日語教培」；亦可加微信 overseasus。</p><p>列入儲備不等於錄用，實際工作內容、時間及報酬按個別項目另行確認。</p>",
-      "primary": {
-        "label": "加入儲備人才",
-        "href": "mailto:office@overseasuk.com?subject=%E5%84%B2%E5%82%99%E4%BA%BA%E6%89%8D%EF%BD%9C%E6%97%A5%E8%AA%9E%E6%95%99%E5%9F%B9&body=%E5%A7%93%E5%90%8D%EF%BC%9A%0A%E6%89%80%E5%9C%A8%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%97%A5%E8%AA%9E%E7%B4%9A%E5%88%A5%EF%BC%88JLPT%20%E7%AD%89%EF%BC%89%EF%BC%9A%0A%E6%95%99%E5%AD%B8%E6%88%96%E5%9F%B9%E8%A8%93%E7%B6%93%E9%A9%97%EF%BC%9A%0A%E5%8F%AF%E9%96%8B%E5%A7%8B%E6%99%82%E9%96%93%E8%88%87%E5%8F%AF%E6%8A%95%E5%85%A5%E6%99%82%E6%95%B8%EF%BC%9A%0A%EF%BC%88%E8%AB%8B%E9%99%84%E5%B1%A5%E6%AD%B7%EF%BC%89"
-      },
-      "kind": "OTC 招募"
-    },
-    {
-      "id": "lang-gz-baijia",
-      "title": "百家日語實習",
-      "group": "語培實習",
-      "tab": "語培實習",
-      "region": "廣州越秀",
-      "chips": [
-        "日語教學",
-        "招聘平台"
-      ],
-      "desc": "<dl class=\"detail-facts\"><dt>機構</dt><dd>百家先生學堂（華樂一帶）</dd><dt>職位</dt><dd>日語實習教師，150–200 元／天</dd><dt>要求</dt><dd>本科；協助備課、授課、課堂管理</dd></dl>",
-      "more": "<h4>招聘資訊</h4><p>來源為 BOSS 直聘的廣州實習助教列表（2026 年 2 月版本）：日語實習教師，負責課程教學與準備、協助日語教師管理課堂、參與日語活動。</p><p>此崗位刊登已久，投遞前先在平台確認是否仍在招。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
-      "primary": {
-        "label": "招聘頁",
-        "href": "https://m.zhipin.com/zhaopin/1f2ba93e85114bf71HV62N2_FQ~~/"
-      },
-      "kind": "招聘平台職缺"
-    },
-    {
-      "id": "lang-gz-yihanyu",
-      "title": "對外漢語日語",
-      "group": "語培實習",
-      "tab": "語培實習",
-      "region": "廣州天河",
-      "chips": [
-        "N2 以上",
-        "兼職／全職"
-      ],
-      "desc": "<dl class=\"detail-facts\"><dt>機構</dt><dd>廣州易漢語教育（粵墾路）</dd><dt>職位</dt><dd>線下對外漢語教師（日語方向）</dd><dt>要求</dt><dd>大專；日語 N2、普通話二甲、國際漢語教師資格初級</dd></dl>",
-      "more": "<h4>招聘資訊</h4><p>智聯招聘刊登：招 2–3 人、常年招聘，薪資標示 5,000–10,000 元，可上廣州線下課。屬授課崗位，並非專設實習；在讀生先問是否接受及能否開實習證明。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
-      "primary": {
-        "label": "招聘頁",
-        "href": "https://www.zhaopin.com/zhaopin/15553e86122a45eca7c8e03cca8ccb2e/"
-      },
-      "kind": "招聘平台職缺"
-    },
-    {
-      "id": "lang-gz-coach",
-      "title": "行知廣州校",
-      "group": "語培實習",
-      "tab": "語培實習",
-      "region": "廣州",
-      "chips": [
-        "日本升學塾",
-        "自薦投遞"
-      ],
-      "desc": "<dl class=\"detail-facts\"><dt>機構</dt><dd>行知學園廣州辦事處（廣州大道中）</dd><dt>方向</dt><dd>日語及日本升學輔導</dd><dt>投遞</dt><dd>集團招聘郵箱；實習名額須先詢問</dd></dl>",
-      "more": "<h4>官方資料</h4><p>廣州校地址：廣州市廣州大道中 289 號南方同創匯 202。集團招聘郵箱 recruit@koyo-mail.com，招聘頁寫明 3 個工作日內聯絡；該頁未列廣州實習崗。</p><p><a href=\"https://www.coach-edu.com/index.php?catid=34\">集團招聘頁</a></p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
-      "primary": {
-        "label": "官方說明",
-        "href": "https://www.coach-edu.com/index.php?id=1372"
-      },
-      "kind": "機構自薦"
-    },
-    {
-      "id": "lang-gz-liepin",
-      "title": "廣州日語職位",
-      "group": "語培實習",
-      "tab": "語培實習",
-      "region": "廣州",
-      "chips": [
-        "招聘平台",
-        "日企・培訓"
-      ],
-      "desc": "<dl class=\"detail-facts\"><dt>內容</dt><dd>廣州日語相關職位總表</dd><dt>可見方向</dt><dd>日語採編實習、培訓機構、日企事務與營業</dd><dt>用法</dt><dd>篩選實習及應屆可投</dd></dl>",
-      "more": "<h4>搜尋方法</h4><p>除教培機構外，一併查看日企事務、客服、內容及遊戲測試的實習，取得日語實務經歷的路徑更多。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
-      "primary": {
-        "label": "招聘頁",
-        "href": "https://www.liepin.com/city-gz/zpriyu/"
-      },
-      "kind": "招聘入口"
-    },
-    {
-      "id": "lang-gz-lecturer",
-      "title": "日語講師招聘",
-      "group": "語培實習",
-      "tab": "語培實習",
-      "region": "廣州",
-      "chips": [
-        "招聘平台",
-        "機構名單"
-      ],
-      "desc": "<dl class=\"detail-facts\"><dt>內容</dt><dd>廣州日語培訓機構的講師招聘</dd><dt>用途</dt><dd>找出正在招人的機構，再問實習名額</dd><dt>留意</dt><dd>多數全職崗要求本科及教學經驗</dd></dl>",
-      "more": "<h4>使用方法</h4><p>列表可見天河、越秀等區的日語培訓機構。全職講師要求不適合在讀生時，向同一機構詢問助教或教務實習。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
-      "primary": {
-        "label": "招聘頁",
-        "href": "https://www.zhipin.com/zhaopin/7ca669e47c190c1503R82du6Fw~~/"
-      },
-      "kind": "招聘入口"
     },
     {
       "id": "job-744000166377818",
@@ -4215,6 +4107,330 @@
       }
     },
     {
+      "id": "lang-otc-talent",
+      "title": "OTC 日語師資",
+      "group": "語培實習",
+      "tab": "語培實習",
+      "region": "海外督導",
+      "chips": [
+        "OTC 招募",
+        "儲備人才"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>招募對象</dt><dd>日語教學、培訓人員（含實習）</dd><dt>投遞資料</dt><dd>履歷、日語級別、教學經驗、可投入時間</dd><dt>安排</dt><dd>列入儲備人才，有合適教學項目時聯絡</dd></dl>",
+      "more": "<h4>加入儲備人才</h4><p>海外督導 OTC 招募日語教學培訓人員。履歷寄 office@overseasuk.com，主旨寫「儲備人才｜日語教培」；亦可加微信 overseasus。</p><p>列入儲備不等於錄用，實際工作內容、時間及報酬按個別項目另行確認。</p>",
+      "primary": {
+        "label": "加入儲備人才",
+        "href": "mailto:office@overseasuk.com?subject=%E5%84%B2%E5%82%99%E4%BA%BA%E6%89%8D%EF%BD%9C%E6%97%A5%E8%AA%9E%E6%95%99%E5%9F%B9&body=%E5%A7%93%E5%90%8D%EF%BC%9A%0A%E6%89%80%E5%9C%A8%E5%9F%8E%E5%B8%82%EF%BC%9A%0A%E6%97%A5%E8%AA%9E%E7%B4%9A%E5%88%A5%EF%BC%88JLPT%20%E7%AD%89%EF%BC%89%EF%BC%9A%0A%E6%95%99%E5%AD%B8%E6%88%96%E5%9F%B9%E8%A8%93%E7%B6%93%E9%A9%97%EF%BC%9A%0A%E5%8F%AF%E9%96%8B%E5%A7%8B%E6%99%82%E9%96%93%E8%88%87%E5%8F%AF%E6%8A%95%E5%85%A5%E6%99%82%E6%95%B8%EF%BC%9A%0A%EF%BC%88%E8%AB%8B%E9%99%84%E5%B1%A5%E6%AD%B7%EF%BC%89"
+      },
+      "kind": "OTC 招募"
+    },
+    {
+      "id": "lang-gz-baijia",
+      "title": "百家日語實習",
+      "group": "語培實習",
+      "tab": "語培實習",
+      "region": "廣州越秀",
+      "chips": [
+        "日語教學",
+        "招聘平台"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>機構</dt><dd>百家先生學堂（華樂一帶）</dd><dt>職位</dt><dd>日語實習教師，150–200 元／天</dd><dt>要求</dt><dd>本科；協助備課、授課、課堂管理</dd></dl>",
+      "more": "<h4>招聘資訊</h4><p>來源為 BOSS 直聘的廣州實習助教列表（2026 年 2 月版本）：日語實習教師，負責課程教學與準備、協助日語教師管理課堂、參與日語活動。</p><p>此崗位刊登已久，投遞前先在平台確認是否仍在招。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
+      "primary": {
+        "label": "招聘頁",
+        "href": "https://m.zhipin.com/zhaopin/1f2ba93e85114bf71HV62N2_FQ~~/"
+      },
+      "kind": "招聘平台職缺"
+    },
+    {
+      "id": "lang-gz-yihanyu",
+      "title": "對外漢語日語",
+      "group": "語培實習",
+      "tab": "語培實習",
+      "region": "廣州天河",
+      "chips": [
+        "N2 以上",
+        "兼職／全職"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>機構</dt><dd>廣州易漢語教育（粵墾路）</dd><dt>職位</dt><dd>線下對外漢語教師（日語方向）</dd><dt>要求</dt><dd>大專；日語 N2、普通話二甲、國際漢語教師資格初級</dd></dl>",
+      "more": "<h4>招聘資訊</h4><p>智聯招聘刊登：招 2–3 人、常年招聘，薪資標示 5,000–10,000 元，可上廣州線下課。屬授課崗位，並非專設實習；在讀生先問是否接受及能否開實習證明。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
+      "primary": {
+        "label": "招聘頁",
+        "href": "https://www.zhaopin.com/zhaopin/15553e86122a45eca7c8e03cca8ccb2e/"
+      },
+      "kind": "招聘平台職缺"
+    },
+    {
+      "id": "lang-gz-coach",
+      "title": "行知廣州校",
+      "group": "語培實習",
+      "tab": "語培實習",
+      "region": "廣州",
+      "chips": [
+        "日本升學塾",
+        "自薦投遞"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>機構</dt><dd>行知學園廣州辦事處（廣州大道中）</dd><dt>方向</dt><dd>日語及日本升學輔導</dd><dt>投遞</dt><dd>集團招聘郵箱；實習名額須先詢問</dd></dl>",
+      "more": "<h4>官方資料</h4><p>廣州校地址：廣州市廣州大道中 289 號南方同創匯 202。集團招聘郵箱 recruit@koyo-mail.com，招聘頁寫明 3 個工作日內聯絡；該頁未列廣州實習崗。</p><p><a href=\"https://www.coach-edu.com/index.php?catid=34\">集團招聘頁</a></p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.coach-edu.com/index.php?id=1372"
+      },
+      "kind": "機構自薦"
+    },
+    {
+      "id": "lang-gz-liepin",
+      "title": "廣州日語職位",
+      "group": "語培實習",
+      "tab": "語培實習",
+      "region": "廣州",
+      "chips": [
+        "招聘平台",
+        "日企・培訓"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>內容</dt><dd>廣州日語相關職位總表</dd><dt>可見方向</dt><dd>日語採編實習、培訓機構、日企事務與營業</dd><dt>用法</dt><dd>篩選實習及應屆可投</dd></dl>",
+      "more": "<h4>搜尋方法</h4><p>除教培機構外，一併查看日企事務、客服、內容及遊戲測試的實習，取得日語實務經歷的路徑更多。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
+      "primary": {
+        "label": "招聘頁",
+        "href": "https://www.liepin.com/city-gz/zpriyu/"
+      },
+      "kind": "招聘入口"
+    },
+    {
+      "id": "lang-gz-lecturer",
+      "title": "日語講師招聘",
+      "group": "語培實習",
+      "tab": "語培實習",
+      "region": "廣州",
+      "chips": [
+        "招聘平台",
+        "機構名單"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>內容</dt><dd>廣州日語培訓機構的講師招聘</dd><dt>用途</dt><dd>找出正在招人的機構，再問實習名額</dd><dt>留意</dt><dd>多數全職崗要求本科及教學經驗</dd></dl>",
+      "more": "<h4>使用方法</h4><p>列表可見天河、越秀等區的日語培訓機構。全職講師要求不適合在讀生時，向同一機構詢問助教或教務實習。</p><p>核對日期 2026 年 12 月 28 日；名額及條件以招聘方最新回覆為準。</p>",
+      "primary": {
+        "label": "招聘頁",
+        "href": "https://www.zhipin.com/zhaopin/7ca669e47c190c1503R82du6Fw~~/"
+      },
+      "kind": "招聘入口"
+    },
+    {
+      "id": "ind-ft-news",
+      "title": "FT 新聞實習",
+      "group": "傳媒出版",
+      "tab": "傳媒出版",
+      "region": "美國紐約",
+      "chips": [
+        "金融時報",
+        "有薪"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>時間</dt><dd>2027 年 6 月 7 日至 8 月 13 日</dd><dt>薪酬</dt><dd>時薪 22 美元，每週 40 小時</dd><dt>條件</dt><dd>須有美國工作權</dd></dl>",
+      "more": "<h4>FT 新聞實習</h4><p>Financial Times 美國編輯部暑期實習，在紐約新聞編輯部參與報道。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方職缺",
+        "href": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/4986425101"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-ft-ops",
+      "title": "FT 營運實習",
+      "group": "傳媒出版",
+      "tab": "傳媒出版",
+      "region": "英國",
+      "chips": [
+        "金融時報",
+        "1 月截止"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>時間</dt><dd>2027 年 1 月起，6 個月</dd><dt>截止</dt><dd>2027 年 1 月 8 日，招滿可能提早關閉</dd><dt>方向</dt><dd>營運支援</dd></dl>",
+      "more": "<h4>FT 營運實習</h4><p>FT Operations Intern。官方提醒：招聘不收取任何費用，也不索取財務資料。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方職缺",
+        "href": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-reuters",
+      "title": "路透新聞實習",
+      "group": "傳媒出版",
+      "tab": "傳媒出版",
+      "region": "英國倫敦",
+      "chips": [
+        "財經新聞",
+        "有薪"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>時間</dt><dd>2027 年 6 月 21 日起，12 週</dd><dt>內容</dt><dd>採寫與深度報道，配資深編輯導師</dd><dt>要求</dt><dd>良好英語寫作與採訪能力</dd></dl>",
+      "more": "<h4>路透新聞實習</h4><p>Reuters News Internship Program（財經市場方向，倫敦），資料取自 Bright Network 轉載頁。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "招聘頁",
+        "href": "https://www.brightnetwork.co.uk/graduate-jobs/thomson-reuters/reuters-news-internship-program-finance-markets-london-2027-aqxj"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-prh",
+      "title": "企鵝出版實習",
+      "group": "傳媒出版",
+      "tab": "傳媒出版",
+      "region": "美國遠程",
+      "chips": [
+        "圖書出版",
+        "有薪"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>形式</dt><dd>遠程、有薪</dd><dt>部門</dt><dd>成人書、童書及公司職能</dd><dt>流程</dt><dd>含部門主管面試</dd></dl>",
+      "more": "<h4>企鵝出版實習</h4><p>Penguin Random House（美國）實習項目頁。工作地點及身份要求按當期公告確認。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://careers.penguinrandomhouse.com/internships/"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-freshfields",
+      "title": "富而德暑期",
+      "group": "法律實習",
+      "tab": "法律實習",
+      "region": "英國倫敦",
+      "chips": [
+        "律所",
+        "有薪"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>時間</dt><dd>2027 年 6 月 28 日至 7 月 16 日，或 7 月 26 日至 8 月 13 日</dd><dt>對象</dt><dd>大學倒數第二年、最後一年及畢業生，不限專業</dd><dt>條件</dt><dd>須有英國工作權；學生簽證限假期參加</dd></dl>",
+      "more": "<h4>富而德暑期</h4><p>Freshfields Summer Vacation Scheme，三週。申請窗口以官方頁為準。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.freshfields.com/en-gb/careers/uk/earlycareers/freshfields-vacation-schemes"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-aoshearman",
+      "title": "安理謝爾曼",
+      "group": "法律實習",
+      "tab": "法律實習",
+      "region": "英國倫敦",
+      "chips": [
+        "律所",
+        "週薪 500 鎊"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>時間</dt><dd>暑期 2027 年 7 月 5 日至 16 日</dd><dt>對象</dt><dd>暑期項目面向倒數第二年學生</dd><dt>截止</dt><dd>本輪暑期申請已過（2026 年 11 月），關注下一輪</dd></dl>",
+      "more": "<h4>安理謝爾曼</h4><p>A&O Shearman London Vacation Scheme。冬季項目另有安排。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://careers.aoshearman.com/london-vacation-schemes"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-linklaters",
+      "title": "年利達假期",
+      "group": "法律實習",
+      "tab": "法律實習",
+      "region": "英國倫敦",
+      "chips": [
+        "律所",
+        "2–3 週"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>安排</dt><dd>冬季、春季、暑期假期實習</dd><dt>出路</dt><dd>培訓合約的主要入口</dd><dt>截止</dt><dd>暑期 2027 本輪已過（2026 年 12 月），關注下一輪</dd></dl>",
+      "more": "<h4>年利達假期</h4><p>Linklaters Vacation Schemes，在倫敦辦公室體驗實習律師工作。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://www.linklaters.com/fr-fr/careers/early-careers/university-and-graduate-opportunities/vacation-schemes"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-blackrock",
+      "title": "貝萊德暑期",
+      "group": "金融實習",
+      "tab": "金融實習",
+      "region": "歐洲中東非",
+      "chips": [
+        "資產管理",
+        "8 週"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>時間</dt><dd>每年 6 至 8 月，8 週</dd><dt>規則</dt><dd>只能報一個項目，最多兩個職能</dd><dt>提醒</dt><dd>2027 輪 2026 年年中已開放，及早看下一輪</dd></dl>",
+      "more": "<h4>貝萊德暑期</h4><p>BlackRock Summer Internship Programme（EMEA）。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方職缺",
+        "href": "https://careers.blackrock.com/job/london/2027-summer-internship-program-emea/45831/97150826672"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-goldman",
+      "title": "高盛暑期分析",
+      "group": "金融實習",
+      "tab": "金融實習",
+      "region": "全球",
+      "chips": [
+        "投資銀行",
+        "9–10 週"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>時間</dt><dd>暑期 9 至 10 週</dd><dt>對象</dt><dd>本科及研究生在讀</dd><dt>提醒</dt><dd>暑期招聘常提前一年開始</dd></dl>",
+      "more": "<h4>高盛暑期分析</h4><p>Goldman Sachs Summer Analyst Program，各地區、部門分開刊登。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方職缺",
+        "href": "https://higher.gs.com/roles/184166"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-marriott-apac",
+      "title": "萬豪亞太實習",
+      "group": "酒店實習",
+      "tab": "酒店實習",
+      "region": "亞太區",
+      "chips": [
+        "酒店",
+        "在讀生"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>對象</dt><dd>申請時須在讀</dd><dt>部門</dt><dd>酒店多個營運部門</dd><dt>優先</dt><dd>酒店管理相關專業</dd></dl>",
+      "more": "<h4>萬豪亞太實習</h4><p>Marriott Asia Pacific excluding China Hotel Internship Program，不含中國內地。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方職缺",
+        "href": "https://careers.marriott.com/asia-pacific-excluding-china-hotel-internship-program/job/31D799D6E42BA9893861C3657A37B04C"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-marriott-emea",
+      "title": "萬豪歐非實習",
+      "group": "酒店實習",
+      "tab": "酒店實習",
+      "region": "歐洲中東非",
+      "chips": [
+        "酒店",
+        "應屆可"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>對象</dt><dd>在讀大學生及應屆畢業生</dd><dt>內容</dt><dd>萬豪管理酒店實地培訓</dd><dt>查找</dt><dd>官方頁可查當期職缺</dd></dl>",
+      "more": "<h4>萬豪歐非實習</h4><p>EMEA Marriott University Internship Program。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://life.marriott.com/?p=395578"
+      },
+      "kind": "行業項目"
+    },
+    {
+      "id": "ind-marriott-hq",
+      "title": "萬豪總部實習",
+      "group": "酒店實習",
+      "tab": "酒店實習",
+      "region": "美國",
+      "chips": [
+        "總部職能",
+        "暑期"
+      ],
+      "desc": "<dl class=\"detail-facts\"><dt>地點</dt><dd>馬里蘭州 Bethesda 總部，部分區域辦公室</dd><dt>招聘</dt><dd>每年 9 至 11 月查看</dd><dt>對象</dt><dd>本科及研究生</dd></dl>",
+      "more": "<h4>萬豪總部實習</h4><p>Marriott HQ Fellowship／Internship Program。</p><p>核對日期 2026 年 12 月 28 日；開放狀態及條件以招聘方頁面為準。</p>",
+      "primary": {
+        "label": "官方說明",
+        "href": "https://careers.marriott.com/?p=368147"
+      },
+      "kind": "行業項目"
+    },
+    {
       "id": "tw-ntu-oip",
       "title": "台大引水人",
       "group": "台灣計畫",
@@ -4505,8 +4721,8 @@
       "作品集輔導"
     ]
   ],
-  "directoryTitle": "152 項實習職缺與項目",
-  "directorySummary": "2026 年 12 月 28 日更新：120 項僱主具名職缺，另加 32 項藝術、遊戲、國際組織及科研實習項目。搜尋公司、城市或技能。台灣學生可申請的政府與大學實習計畫另列。廣州日語語培招聘入口及 OTC 儲備招募另列，不計入上述數目。",
+  "directoryTitle": "164 項實習職缺與項目",
+  "directorySummary": "2026 年 12 月 28 日更新：120 項僱主具名職缺，另加 44 項藝術、遊戲、國際組織、科研、傳媒、法律、金融及酒店實習項目。搜尋公司、城市或技能。台灣學生可申請的政府與大學實習計畫另列。廣州日語語培招聘入口及 OTC 儲備招募另列，不計入上述數目。",
   "directoryFooter": "此為已核對的精選名單，並非全球全部職缺。同一僱主不同職務／城市分列；招聘網站、模擬練習、台灣計畫、留英須知與 UKVI 計劃沒有計入上述數目。職缺可能隨時關閉，請由官方入口確認。",
   "introTitle": "先選可申請的職缺"
 }
