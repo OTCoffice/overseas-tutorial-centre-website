@@ -398,7 +398,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 <div class="cd-top"><span class="cd-region">服務</span><span class="cd-badge">費用</span></div>
 <h3>費用</h3>
 <div class="cd-chips"><span>首次免費</span></div>
-<div class="cd-desc"><p>首次諮詢免費。<b>比利時</b>：已找好接待家庭評估報價（材料、合約審核、遞簽）；從找家庭開始評估報價（找家庭、對接面試到拿簽證，不承諾一定配到），按付款當天匯率折算。其他國家先核對目的地收費規定，允許的才按實際範圍書面報價。荷蘭 IND 限制準備費用 €34 以內，OTC 不向荷蘭互惠生收陪跑費；德國媒合費上限 €150。</p></div>
+<div class="cd-desc"><p>首次諮詢免費。<b>德國</b>：¥6,800（找接待家庭、核對合約、簽證材料；簽證費、機票、考試費另付，不保證配對）。<b>比利時</b>：已找好接待家庭評估報價（材料、合約審核、遞簽）；從找家庭開始評估報價（找家庭、對接面試到拿簽證，不承諾一定配到），按付款當天匯率折算。其他國家先核對目的地收費規定，允許的才按實際範圍書面報價。荷蘭 IND 限制準備費用 €34 以內，OTC 不向荷蘭互惠生收陪跑費；德國媒合費上限 €150。</p></div>
 
 
 
@@ -441,7 +441,7 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-sec em{margin-left:auto;font
 </article></div>
 <p class="cd-empty">沒有符合的項目，換個關鍵詞試試。</p>
 <div class="cd-foot"><p>OTC 為獨立申請支援服務，並非美國指定 sponsor、荷蘭 IND 認可機構或瑞士 SECO 認可機構；許可、簽證與家庭安排由相應機構決定。</p></div>
-</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||x.textContent.toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261226c" defer></script>
+</main><script>(()=>{const r=document.querySelector('.cd');if(!r)return;let t='all';const q=r.querySelector('.cd-search'),cs=[...r.querySelectorAll('.cd-card')],e=r.querySelector('.cd-empty'),n=r.querySelector('.cd-count');function f(){const k=(q.value||'').trim().toLowerCase();let c=0;cs.forEach(x=>{const ok=(t==='all'||x.dataset.tab===t)&&(!k||(x.textContent + ' ' + (x.dataset.keywords || '')).toLowerCase().includes(k));x.style.display=ok?'':'none';if(ok)c++});e.style.display=c?'none':'block';n.textContent=c;r.querySelectorAll('.cd-sec').forEach(h=>{const v=cs.filter(x=>x.dataset.sec===h.dataset.sec&&x.style.display!=='none').length;h.style.display=v?'':'none';const m=h.querySelector('em');if(m)m.textContent=v+' 項'})}r.querySelectorAll('.cd-tab').forEach(b=>b.onclick=()=>{r.querySelectorAll('.cd-tab').forEach(y=>y.classList.remove('on'));b.classList.add('on');t=b.dataset.tab;f()});q.oninput=f;if(location.hash){const h=r.querySelector(location.hash);if(h)h.scrollIntoView()}})();</script><script src="/assets/cd-detail.js?v=20261226c" defer></script>
 
     <div class="page-utility-bar" data-page-share>
       <div class="page-utility-inner">
