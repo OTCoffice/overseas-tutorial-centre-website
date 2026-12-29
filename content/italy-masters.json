@@ -4,7 +4,7 @@
   "name": "意大利碩士",
   "en": "Italy English-taught Masters",
   "titleZh": "意大利碩士｜海外督導 OTC",
-  "summaryZh": "意大利公立英授兩年商科碩士：學費、2027/28 招生、助學金與畢業求職。",
+  "summaryZh": "意大利公立英授兩年商科及食品碩士：學費、2027/28 招生、助學金與畢業求職。",
   "parent": "/zh/countries/italy/",
   "shareImageZh": "/assets/social/italy-masters-share-20261221.png",
   "socialImageVersion": "v=20261221",
@@ -75,6 +75,30 @@
         "more": "<p>中文摘要 · 核對：2026-12-21</p><p>2027/28 第二輪截止 2027-03-01，需核對本人國籍適用輪次。</p><p><a href=\"https://apply.unipd.it/courses/course/223\">原始來源</a></p>"
       },
       {
+        "id": "parma-food-safety",
+        "tab": "school",
+        "title": "帕爾馬大學 University of Parma",
+        "region": "帕爾馬 · 公立",
+        "desc": "<p>食品安全與風險管理 Food Safety and Food Risk Management · 兩年英語授課；英語 B2；本科相關科目至少 60 ECTS。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://corsi.unipr.it/en/node/10741"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-29</p><p>非歐盟學生須先做預評估；2026/27 第二批 6 月 4 日至 26 日，2027/28 等公告。學費按學校當年費用規定。</p><p><a href=\"https://corsi.unipr.it/en/node/10741\">原始來源</a></p>"
+      },
+      {
+        "id": "parma-food-law",
+        "tab": "school",
+        "title": "帕爾馬大學 University of Parma",
+        "region": "帕爾馬 · 公立",
+        "desc": "<p>全球食品法 Global Food Law · 兩年英語授課；英語 B2；不限本科專業，入學前審核背景。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://corsi.unipr.it/en/node/14306"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-29</p><p>屬法學類碩士，含歐盟食品風險評估與 EFSA 角色等課程。</p><p><a href=\"https://corsi.unipr.it/en/node/14306\">原始來源</a></p>"
+      },
+      {
         "id": "ergo",
         "tab": "policy",
         "title": "大區助學金",
@@ -97,6 +121,18 @@
           "href": "https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3301/Conversione-del-permesso-di-soggiorno-da-studio-a-lavoro-Cosa-e-cambiato-con-il-decreto-Cutro"
         },
         "more": "<p>中文摘要 · 核對：2026-12-21</p><p>正式申請前依所在地主管機關確認。</p><p><a href=\"https://integrazionemigranti.gov.it/it-it/Ricerca-news/Dettaglio-news/id/3301/Conversione-del-permesso-di-soggiorno-da-studio-a-lavoro-Cosa-e-cambiato-con-il-decreto-Cutro\">原始來源</a></p>"
+      },
+      {
+        "id": "efsa",
+        "tab": "policy",
+        "title": "歐洲食品安全局",
+        "region": "帕爾馬 · EFSA",
+        "desc": "<p>EFSA 帶薪實習 5–12 個月，非歐盟學生名額有限；正式科學崗位一般限歐盟、冰島、挪威國籍。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.efsa.europa.eu/en/careers/starting-your-career-at-efsa"
+        },
+        "more": "<p>中文摘要 · 核對：2026-12-29</p><p>實習要求截止日前已取得大學學位、英語 B2。正式職位國籍要求以各招聘公告為準；畢業後長期就業應以企業職位為主，並學意大利語。</p><p><a href=\"https://www.efsa.europa.eu/en/careers/starting-your-career-at-efsa\">原始來源</a></p>"
       }
     ],
     "footer": "<h3>選校及申請</h3><p>公立無佣金院校評估報價，零錄取全退；委託及退款條件書面確認。</p><p><a href='/zh/services/italy-media-masters/'>意大利傳媒碩士專頁</a></p>"
