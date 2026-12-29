@@ -44,6 +44,8 @@ function write(p) {
   fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, html);
   written.push({ type: 'Page', title: p.title, url: p.path, desc: p.desc, name: p.h1 });
 }
+// 莫納什建築住宿與上課（2026-12-29，核對官網）
+const monashLife = `<style>html:root body:is(body,#otc-compact-layout) .ar-life{max-width:1180px;margin:22px auto 0;padding:0 20px}html:root body:is(body,#otc-compact-layout) .ar-life h2{font-size:18px!important;margin:0 0 10px!important}html:root body:is(body,#otc-compact-layout) .ar-life .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}html:root body:is(body,#otc-compact-layout) .ar-life .c{background:#fbf9f4;border:1px solid #e4dcc8;border-radius:6px;padding:10px 12px;font-size:13px;line-height:1.7;color:#1b263d}html:root body:is(body,#otc-compact-layout) .ar-life .c b{display:block;color:#74333a}html:root body:is(body,#otc-compact-layout) .ar-life .s{font-size:11px;color:#6b7280;margin:8px 0 0!important}html:root body:is(body,#otc-compact-layout) .ar-life .s a{color:#174f68}@media(max-width:700px){html:root body:is(body,#otc-compact-layout) .ar-life .g{grid-template-columns:1fr}}</style><section class="ar-life" id="monash-life"><h2>莫納什建築：住哪裡、上什麼</h2><div class="g"><div class="c"><b>校區在 Caulfield</b>建築本科在 Caulfield 校區上課，Caulfield 火車站就在校區對面，市中心坐火車能到。</div><div class="c"><b>租哪一區</b>優先找 Caulfield、Caulfield North、Carnegie、Malvern 一帶，趕圖晚回家比較省事。想住市中心，先算通勤時間和租金。</div><div class="c"><b>工作室與模型</b>本科約一半時間在設計工作室，設計課會做實體模型；租房要留放模型和工具的地方。讀完本科可直升兩年建築碩士。</div></div><p class="s">核對：2026-12-29。<a href="https://www.monash.edu/study/courses/find-a-course/architectural-design-f2001/?international=true" target="_blank" rel="noopener">課程官方說明 ↗</a>　<a href="https://www.monash.edu/accommodation/students/off-campus-support-archived/caulfield-campus" target="_blank" rel="noopener">校區周邊 ↗</a></p></section>`;
 // 各國分頁
 for (const r of regions) {
   const n = r.schools;
@@ -57,7 +59,7 @@ for (const r of regions) {
     crumb: `<a href="/zh/subject-planning/">學科規劃</a> / <a href="${BASE}" class="page-parent-link">建築留學</a> / ${r.name}`,
     dir: { title: `${r.zh}院校`, subtitle: `${n} 所院校。寫「以官網為準」的，評估時按你要讀的課程查清。`, searchPlaceholder: '學校、城市', tipLabel: '服務費', tip: '評估報價。標「免費申請」的院校，學生不用付服務費。', groupTitle: r.name,
       tabs: [{ id: 'info', label: '先看重點' }, ...r.groups.map(g => ({ id: g.id, label: g.label }))], groups: [{ id: 'info', label: '先看重點', desc: '', anchor: 'sec-info' }, ...r.groups], cards: [facts, ...r.cards] },
-    after: `<nav class="ar-peers" aria-label="其他國家">${peers}</nav>` });
+    after: (r.slug === 'australia-nz' ? monashLife : '') + `<nav class="ar-peers" aria-label="其他國家">${peers}</nav>` });
 }
 // 總頁：路線＋國家入口＋委託服務。搜尋校名可找到所屬國家（data-keywords）。
 const keep = a.directory.cards.filter(c => c.tab === 'route' || c.tab === 'svc');
