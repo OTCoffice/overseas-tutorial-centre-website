@@ -28,7 +28,7 @@ function renderMastersDirectory(d) {
   const script = `<script src="/assets/masters-directory.js?v=${version}" defer></script><script src="/assets/cd-detail.js?v=20261226c" defer></script>`;
   function render(c) {
     if (!c.html) return renderCard(c);
-    return c.html.replace('<article class="cd-card"', `<article class="cd-card" data-tab="${esc(c.tab)}" data-sec="${esc(c.group)}"`);
+    return c.html.replace(/<article class="cd-card([^"]*)"/, (_, more) => `<article class="cd-card${more}" data-tab="${esc(c.tab)}" data-sec="${esc(c.group)}"`);
   }
   const directory = renderCardDirectory({...d,tabs,groups,groupTitle:'全部項目'}, { afterBar, script, render });
   return `<link rel="stylesheet" href="/assets/masters-directory.css?v=${version}">\n` +
