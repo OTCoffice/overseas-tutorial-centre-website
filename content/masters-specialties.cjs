@@ -112,6 +112,7 @@ const sections = {
     ['院校比較', 'reach', '衝刺院校', byTab('名校項目')],
     ['院校比較', 'target', '主申院校', byTab('主申院校')],
     ['院校比較', 'other', '備選院校', byTitle('達拉斯', '史蒂文斯')],
+    ['院校比較', 'accounting', '會計院校', byTab('會計碩士')],
     ['入學要求', 'language', '成績要求', byTitle('差半分', '托福互換', '績點夠嗎')],
     ['材料時程', 'documents', '申請材料', byTab('申請材料')],
     ['材料時程', 'timeline', '申請時程', c => c.tab === '時間節點' || c.title === '重考時程'],
