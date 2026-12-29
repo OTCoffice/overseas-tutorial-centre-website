@@ -1,0 +1,202 @@
+{
+ "slug": "hong-kong-residency-routes",
+ "path": "/zh/services/hong-kong-residency-routes/",
+ "name": "香港身份",
+ "sub": "留港與永居路線",
+ "summary": "讀書、人才、專才、勞工各條香港簽證路線，首次逗留多久，哪些年期不能算永居。",
+ "summaryZh": "讀書、人才、專才、勞工各條香港簽證路線，首次逗留多久，哪些年期不能算永居。",
+ "audience": "想經讀書或工作留港的人士。",
+ "items": [
+  [
+   "路線評估",
+   "對照各類簽證。"
+  ],
+  [
+   "升學申請",
+   "港校選校。"
+  ],
+  [
+   "材料整理",
+   "清單和翻譯安排。"
+  ],
+  [
+   "進度跟進",
+   "節點提醒。"
+  ]
+ ],
+ "materials": "學歷、成績單、旅行證件、履歷、工作證明。",
+ "english": "HONG KONG RESIDENCY",
+ "line": "Study · Work · Stay",
+ "related": "/zh/services/hong-kong-taught-masters/",
+ "relatedName": "香港授課碩士",
+ "titleZh": "香港身份怎樣拿｜IANG、高才通、專才與七年永居｜海外督導 OTC",
+ "shareImageZh": "/assets/social/hong-kong-residency-routes-share-20261229.png",
+ "socialImageVersion": "v=20261229-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-29",
+ "feeScope": "先免費初步了解。委託前書面列明內容、費用及時間。OTC 不保證錄取、簽證或就業。",
+ "thirdPartyCosts": "學費、政府及第三方費用由本人支付。",
+ "outcomes": "錄取、簽證和文件是否接納由院校或政府部門決定。",
+ "intro": "聽到「讀完給兩年、七年永居」，先分清是哪一種簽證：年期、續簽條件、能不能算永居都不同。核對日期 2026-12-29。",
+ "cards": [
+  [
+   "看規則",
+   "七年永居",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">通常居住滿七年 <i>Right of abode</i></span><span class=\"ap-v tbd\">看類別</span></p><p class=\"ap-en\">Seven years</p><div class=\"ap-tags\"><span>連續居住</span><span>以港為永久居所</span><span>另行申請</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>年期</dt><dd class=ap-fee>連續通常居住 7 年</dd><dt>還要</dt><dd>以香港為永久居住地</dd><dt>結果</dt><dd class=ap-tbd>合資格才批，不是自動</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>七年只是門檻之一，期間簽證要接得上。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.hk/en/residents/immigration/idcard/roa/eligible"
+    },
+    "more": "<p>香港政府一站通列明永久性居民類別及居港權條件。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "看規則",
+   "哪些不算",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">不計通常居住 <i>Not ordinary residence</i></span><span class=\"ap-v no\">不算年期</span></p><p class=\"ap-en\">Excluded periods</p><div class=\"ap-tags\"><span>輸入勞工</span><span>外傭</span><span>先問清</span></div><div class=\"ap-g\"><b>不算作通常居住</b><dl><dt>輸入勞工</dt><dd class=ap-no>政府輸入勞工計劃的合約僱員</dd><dt>外傭</dt><dd class=ap-no>外籍家庭傭工</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>招生或中介講七年永居，先問簽的是哪一種簽證。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immd.gov.hk/eng/services/roa/term.html"
+    },
+    "more": "<p>入境事務處解釋：按政府輸入勞工計劃受僱為合約工人，或受僱為外來家庭傭工期間，不視為通常居於香港。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "看規則",
+   "先問清楚",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學校說的計劃 <i>Ask the scheme name</i></span><span class=\"ap-v tbd\">必問</span></p><p class=\"ap-en\">Get it in writing</p><div class=\"ap-tags\"><span>計劃名稱</span><span>簽證類別</span><span>官方網址</span></div><div class=\"ap-g\"><b>問四樣</b><dl><dt>名稱</dt><dd>中英文全名</dd><dt>簽證</dt><dd>批什麼、批多久</dd><dt>續簽</dt><dd>要什麼工作和薪酬</dd><dt>依據</dt><dd class=ap-yes>入境處官網網址</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿不出入境處網址的承諾，先別交錢。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "看規則",
+   "生活成本",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港開銷 <i>Cost of living</i></span><span class=\"ap-v tbd\">要算清</span></p><p class=\"ap-en\">Budget first</p><div class=\"ap-tags\"><span>住宿</span><span>工資</span><span>備用金</span></div><div class=\"ap-g\"><b>先算</b><dl><dt>住宿</dt><dd>通常是最大一筆</dd><dt>工資</dt><dd>看行業起薪能否覆蓋</dd><dt>備用</dt><dd class=ap-yes>預留幾個月生活費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能不能留，很大程度看找到的工作撐不撐得住開銷。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "讀書留港",
+   "非本地生",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">畢業留港 IANG <i>Non-local graduates</i></span><span class=\"ap-v ok\">路徑清楚</span></p><p class=\"ap-en\">IANG</p><div class=\"ap-tags\"><span>全日制</span><span>學士或以上</span><span>24 個月</span></div><div class=\"ap-g\"><b>怎麼算</b><dl><dt>資格</dt><dd class=ap-yes>在港全日制經評審學士或以上</dd><dt>應屆</dt><dd class=ap-yes>畢業 6 個月內，不用先有工作</dd><dt>首次</dt><dd class=ap-fee>24 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>內地生想留港，讀學位走 IANG 最直接。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immd.gov.hk/hkt/services/visas/IANG.html"
+    },
+    "more": "<p>非本地應屆畢業生申請時無須已覓得工作，符合一般入境規定可留港 24 個月。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "讀書留港",
+   "職專畢業",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">高級文憑 VPAS <i>Vocational scheme</i></span><span class=\"ap-v tbd\">指定課程</span></p><p class=\"ap-en\">VPAS</p><div class=\"ap-tags\"><span>VTC</span><span>高級文憑</span><span>試行</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>院校</dt><dd>職業訓練局指定全日制高級文憑</dd><dt>屆別</dt><dd class=ap-tbd>指定入學年度，屬試行計劃</dd><dt>續簽</dt><dd class=ap-tbd>要有對口工作</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只限指定課程，入學前到職訓局名單上核對課名和年度。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immd.gov.hk/eng/services/visas/vpas.html"
+    },
+    "more": "<p>職業專才接納計劃適用於職業訓練局指定全日制高級文憑課程的非本地畢業生，屬試行計劃。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "人才專才",
+   "高才通",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">頂尖人才通行證 <i>Top Talent Pass</i></span><span class=\"ap-v tbd\">看條件</span></p><p class=\"ap-en\">TTPS</p><div class=\"ap-tags\"><span>高收入</span><span>指定名校</span><span>不需先受僱</span></div><div class=\"ap-g\"><b>首次逗留</b><dl><dt>A 類</dt><dd>36 個月</dd><dt>B、C 類</dt><dd>24 個月</dd><dt>續簽</dt><dd class=ap-tbd>要在港受僱或辦業務</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名校或高收入才適用，拿到簽證仍要在港找到工作。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hkengage.gov.hk/en/how-to-apply-for-a-visa/talent-admission-schemes"
+    },
+    "more": "<p>高才通 A 類首次一般獲准逗留 36 個月，B、C 類 24 個月。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "人才專才",
+   "內地專才",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">輸入內地人才 <i>ASMTP</i></span><span class=\"ap-v tbd\">要有僱主</span></p><p class=\"ap-en\">Employer required</p><div class=\"ap-tags\"><span>先有工作</span><span>學歷或經驗</span><span>市場薪酬</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>前提</dt><dd class=ap-tbd>香港僱主聘用</dd><dt>首次</dt><dd>最長 36 個月或合約期</dd><dt>適合</dt><dd>有專業經驗的人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有僱主開不了；校招和行業招聘要提早盯。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hkengage.gov.hk/en/how-to-apply-for-a-visa/talent-admission-schemes"
+    },
+    "more": "<p>輸入內地人才計劃首次一般獲准逗留 36 個月或按僱傭合約期（以較短者為準）。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "人才專才",
+   "優才計劃",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">打分甄選 <i>Quality Migrant</i></span><span class=\"ap-v tbd\">競爭大</span></p><p class=\"ap-en\">QMAS</p><div class=\"ap-tags\"><span>不需先受僱</span><span>學歷年齡經驗</span><span>甄選</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>方式</dt><dd>按條件評分甄選</dd><dt>首次</dt><dd>36 個月（綜合計分類）</dd><dt>準備</dt><dd>學歷、工作、語言證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>應屆和年資淺的人勝算有限。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://hkengage.gov.hk/en/how-to-apply-for-a-visa/talent-admission-schemes"
+    },
+    "more": "<p>優秀人才入境計劃綜合計分制獲批者首次一般獲准逗留 36 個月。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "人才專才",
+   "輸入勞工",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">補充勞工計劃 <i>Labour importation</i></span><span class=\"ap-v no\">不通永居</span></p><p class=\"ap-en\">Imported workers</p><div class=\"ap-tags\"><span>合約制</span><span>指定工種</span><span>年期不算</span></div><div class=\"ap-g\"><b>要點</b><dl><dt>性質</dt><dd>僱主按計劃輸入勞工</dd><dt>永居</dt><dd class=ap-no>合約期間不算通常居住</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想拿永居別走這條。</p>",
+   {
+    "chips": [],
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.immd.gov.hk/eng/services/roa/term.html"
+    },
+    "more": "<p>入境事務處：按政府輸入勞工計劃受僱的合約工人，期間不視為通常居於香港。</p><p class=\"cd-src\">來源：院校官方網站及公開資料；核對日期 2026-12-29。以官方最新公布為準。</p>"
+   }
+  ],
+  [
+   "辦申請",
+   "材料清單",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">先備齊 <i>Documents</i></span><span class=\"ap-v tbd\">必備</span></p><p class=\"ap-en\">Get ready</p><div class=\"ap-tags\"><span>學歷</span><span>成績</span><span>工作</span></div><div class=\"ap-g\"><b>要準備</b><dl><dt>學歷</dt><dd>畢業證、成績單</dd><dt>身份</dt><dd>旅行證件</dd><dt>其他</dt><dd>履歷、工作證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>把學歷和經歷給齊，才判斷得準走哪條。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "辦申請",
+   "代辦服務",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">OTC 能做 <i>What we do</i></span><span class=\"ap-v ok\">可委託</span></p><p class=\"ap-en\">Support</p><div class=\"ap-tags\"><span>路線評估</span><span>升學申請</span><span>材料整理</span></div><div class=\"ap-g\"><b>幫手內容</b><dl><dt>評估</dt><dd class=ap-yes>對照各類簽證條件</dd><dt>升學</dt><dd class=ap-yes>港校選校和申請</dd><dt>材料</dt><dd class=ap-yes>清單、翻譯安排、整理</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>正式入境申請有需要時由持牌律師接手，不保證獲批。</p>",
+   {
+    "chips": []
+   }
+  ],
+  [
+   "辦申請",
+   "服務費用",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">收費方式 <i>Fees</i></span><span class=\"ap-v tbd\">評估後定</span></p><p class=\"ap-en\">Quoted</p><div class=\"ap-tags\"><span>先評估</span><span>書面報價</span><span>分項列明</span></div><div class=\"ap-g\"><b>另付</b><dl><dt>政府</dt><dd>簽證費</dd><dt>學校</dt><dd>申請費、學費</dd><dt>第三方</dt><dd>翻譯、認證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>合作院校免代辦費。</p>",
+   {
+    "chips": []
+   }
+  ]
+ ]
+}

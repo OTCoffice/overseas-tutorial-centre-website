@@ -2234,6 +2234,9 @@
   "en": "Supply Chain Masters 2027",
   "items": ["恒大・理大・城大", "馬大・北方大學", "學費與入學要求"]
  },
+ {"route": "/zh/services/hong-kong-residency-routes/", "slug": "hong-kong-residency-routes", "head": "香港身份\n先分清簽證", "en": "Hong Kong Residency", "items": ["IANG 24 個月", "高才・專才・優才", "七年永居怎麼算"]},
+ {"route": "/zh/services/australia-uk-masters-cost/", "slug": "australia-uk-masters-cost", "head": "碩士一年花多少\n澳洲・英國", "en": "Masters Costs", "items": ["學費範圍", "生活費", "簽證資金"]},
+ {"route": "/zh/services/certified-translation/", "slug": "certified-translation", "head": "中文文件\n認證翻譯英文", "en": "Certified Translation", "items": ["準確聲明", "學歷・戶籍・財力", "倫敦・遠程辦理"]},
  {
   "route": "/zh/services/portugal-d2/",
   "slug": "portugal-d2",
