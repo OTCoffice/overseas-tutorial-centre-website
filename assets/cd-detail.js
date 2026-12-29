@@ -131,7 +131,7 @@ html body .cd .cd-btns a[href*="%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9"]:hover{bac
   const plain = grids.reduce((n, g) => n + g.children.length, 0) > LIMIT - 13 ? grids.filter(g => g.children.length > (grids.length > 10 ? 4 : 8)) : [];
   const CAP = grids.length > 10 ? 3 : FIRST;
   const off = e => getComputedStyle(e).display === 'none';
-  const dirs = [...document.querySelectorAll('.cd')].filter(r => !r.classList.contains('fd') && r.querySelectorAll('.cd-card').length > LIMIT && [...r.querySelectorAll('.cd-card')].filter(c => !off(c)).length > LIMIT);
+  const dirs = [...document.querySelectorAll('.cd')].filter(r => !r.classList.contains('fd') && !r.hasAttribute('data-nofold') && r.querySelectorAll('.cd-card').length > LIMIT && [...r.querySelectorAll('.cd-card')].filter(c => !off(c)).length > LIMIT);
   if (!plain.length && !dirs.length) return;
   const css = document.createElement('style');
   css.id = 'cd-autofold';

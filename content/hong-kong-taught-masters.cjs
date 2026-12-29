@@ -4,6 +4,15 @@ const hero=`<section class="page-hero services-hero" data-hero-refined="true" ar
 // 港碩代辦：評估報價，專業不限（2026-12-23 使用者確認，取代 £50）。新加坡院校不適用。
 const payLink='https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A';
 const pay='<style id="cd-pay">html body .cd .cd-btns a[href*="buy.stripe.com"],html body .cd .cd-btns a[href*="buy.stripe.com"]:visited{background:#b5272d!important;color:#fff!important;font-weight:700}html body .cd .cd-btns a[href*="buy.stripe.com"]:hover{background:#74333a!important;color:#fff!important}</style>';
+const L=require('./hong-kong-taught-masters-list.json');
+const schoolKey=id=>(String(id).match(/(hkust|hku|cuhk|polyu|cityu|hkbu|lingnan|eduhk|hsu|hkmu|hksyu|nus|ntu)/)||[])[1]||'other';
+const ask=t=>'https://wa.me/447947991572?text='+encodeURIComponent('想評估港碩申請：'+t);
+const mini=p=>({id:p.id,html:`<article class="cd-card hk-mini" id="${p.id}" data-school="${p.s}"><div class="hm-top"><b>${p.school}</b><span>${p.qs?'QS '+p.qs:p.abbr}</span></div><h3>${esc(p.zh)}</h3><div class="hk-en" lang="en">${esc(p.en)}</div><div class="hm-fee">${esc(p.fee)}${p.note?`<small>${esc(p.note)}</small>`:''}</div><div class="hm-req">認可學士｜${esc(p.lang)}</div><div class="cd-btns"><a class="cd-p" href="${p.url}" target="_blank" rel="noopener">官方說明</a><a class="cd-s hm-go" href="${ask(p.school+' '+p.zh)}" target="_blank" rel="noopener">我要申請</a></div></article>`});
+const tones={hku:['#14703f','#e6f6ec'],cuhk:['#6b2585','#f4e9f9'],hkust:['#0b4f9c','#e5f0fd'],polyu:['#a3163f','#fdeaef'],cityu:['#c2540a','#fff0e2'],hkbu:['#0b7276','#e2f6f6'],lingnan:['#c0262c','#fdecec'],eduhk:['#5f7412','#f2f7dc'],hsu:['#946b00','#fff5d6'],hkmu:['#1d3f8f','#e9edfb'],hksyu:['#8a3d6b','#f9eaf3'],nus:['#b85c00','#fff2df'],ntu:['#9b1c31','#fceaec'],other:['#3d5a73','#eaf1f7']};
+const P='html body.hk-tpg-page .cd';
+const colors='<style id="hk-colors">'+Object.entries(tones).map(([k,[c,bg]])=>`${P} .cd-card[data-school="${k}"]{background:${bg}!important;border:1px solid ${c}40!important;border-top:4px solid ${c}!important}${P} .cd-card[data-school="${k}"] h3,${P} .cd-card[data-school="${k}"] .hm-top b{color:${c}!important}${P} .cd-card[data-school="${k}"] .hm-top span,${P} .cd-card[data-school="${k}"] .cd-badge{background:${c}!important;color:#fff!important}`).join('')+
+`${P} .cd-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important}@media(max-width:1000px){${P} .cd-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}@media(max-width:760px){${P} .cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}}@media(max-width:340px){${P} .cd-grid{grid-template-columns:1fr!important}}
+${P} .cd-card.hk-mini{padding:8px 9px!important;gap:2px!important}${P} .hm-top{display:flex;justify-content:space-between;align-items:center;gap:4px}${P} .hm-top b{font-size:12px}${P} .hm-top span{font:700 10px/16px Arial,sans-serif;padding:0 5px;border-radius:3px;white-space:nowrap}${P} .hk-mini h3{font-size:15px!important;line-height:20px!important}${P} .hk-mini .hk-en{font-size:11px;line-height:14px;min-height:28px;overflow:hidden}${P} .hm-fee{font:800 15px/20px Arial,sans-serif;color:#b5272d}${P} .hm-fee small{font:11px/14px sans-serif;color:#5b6472;margin-left:5px}${P} .hm-req{font-size:11px;line-height:15px;color:#2f3d4f;margin-bottom:4px}${P} .cd-card .cd-btns a{min-height:28px!important;padding:3px!important}${P} .cd-card .cd-btns a.hm-go{background:#b5272d!important;color:#fff!important;font-weight:700}${P} .cd-card:not([data-school]){background:#fff5d6!important;border-top:4px solid #ae9340!important}</style>`;
 const card=p=>{
  const u=p.uni;
  const name=u?u.zh:p.code+' · '+p.title;
@@ -12,7 +21,7 @@ const card=p=>{
  const date=p.checked||(u?'2026-12-10':/-(jd|llm)$/.test(p.id)?'2026-12-11':'2026-12-02');
  const hk=!/新加坡|南洋|NUS|NTU/.test(p.region)&&!p.id.startsWith('rule-');
  const consult='https://wa.me/447947991572?text='+encodeURIComponent('你好，想諮詢港碩申請「'+name+'」'+(p.en?'（'+p.en+'）':''));
- return `<article class="cd-card" id="${p.id}" data-subject="${p.subject}">
+ return `<article class="cd-card" id="${p.id}" data-subject="${p.subject}" data-school="${schoolKey(p.id)}">
 <div class="cd-top"><span class="cd-region">${esc(p.region)}</span><span class="cd-badge">${u?'QS 2027 第 '+u.qs:esc(p.badge)}</span></div>
 <h3>${esc(name)}</h3><div class="hk-en" lang="${p.en?'en':'zh-Hant'}">${esc(p.en?en:p.badge+' · '+p.chips[0])}</div>
 <p class="hk-focus">${esc(p.focus)}</p><dl class="em-facts">${rows(info)}</dl>
@@ -22,21 +31,14 @@ const card=p=>{
 
 module.exports = () => renderProgrammePage(a, {
   hero, card, searchPlaceholder: '搜尋院校、課程、截止日',
-  footer: '本頁精選部分課程，資料於 2026 年 12 月 2–28 日分項核對。院校卡列校級要求及學費例子，個別課程要求可能較高。往屆資料僅供參考。',
+  footer: '本頁精選部分課程，資料於 2026 年 12 月 2–29 日分項核對；標「第三方」「擬定」的學費以院校公告為準。院校卡列校級要求及學費例子，個別課程要求可能較高。往屆資料僅供參考。',
   sections: [
     ['申請概覽', 'overview', '申請安排', '修讀方式與申請輪次', [
       topic('study-mode', '全日制與兼讀制', '選校時把每週上課時間、修業年期和到校要求列在一起。需要學生簽證的申請人，還要向院校確認所選班別能否辦理入境手續。', 'cuhk-chinese', '中大中文課程'),
       'rounds',
     ]],
-    ['學科規劃', 'business', '商管碩士', '行銷、資訊管理與人力資源', [
-      topic('mgmt-marketing', '行銷管理', '想研究顧客如何選擇品牌，可從市場研究和消費者分析入手。整理一份自己做過的問卷或市場調查，說清楚結果如何影響行銷決策。', 'polyu-marketing', '理大市場管理'),
-      topic('mgmt-information', '資訊系統', '有商科和資訊科技經驗的申請人，可用一個系統導入案例說明業務需求、技術選擇和實施成效。', 'hkust-ism', '科大資訊管理'),
-      topic('mgmt-hr', '人力資源', '比較招聘、培訓及組織管理課程時，可從過去參與的團隊項目中選一個人員分工或績效評估問題，說明想深入研究的方向。', 'hkbu-mhrm', '浸大人力資源'),
-    ]],
-    ['學科規劃', 'media', '傳媒碩士', '品牌傳播與數碼媒體', [
-      topic('media-marketing', '整合行銷傳播', '偏好廣告、公關或品牌策劃，可整理一項跨媒體活動，說明目標受眾、渠道選擇和成效。', 'cityu-imc', '城大整合營銷傳播'),
-      topic('media-digital', '傳播與新媒體', '想研究社群平台或內容製作，可用一份作品或研究報告，分析不同平台如何影響觀眾參與。', 'cityu-cnm', '城大傳播與新媒體'),
-    ]],
+    ['學科規劃', 'business', '商管碩士', '金融、會計、營銷、分析、人力與管理', L.business.map(mini)],
+    ['學科規劃', 'media', '傳媒碩士', '新聞、傳播、營銷與影視', L.media.map(mini)],
     ['學科規劃', 'gba-cs', '計算機', '大灣區就業與港新碩士比較', a.programmes.filter(p => p.subject === 'gba-cs').map(p => p.id), 'section-gba-cs'],
     ['學科規劃', 'electronics', '電子資訊', '本科就業或讀港碩，先看目標職位的學歷要求。薪資與回本試算見中大電子工程「詳情」。', a.programmes.filter(p => p.subject === 'electronics').map(p => p.id), 'section-electronics'],
     ['學科規劃', 'materials', '材料工程', '港三與城大、理大對口課程；其他國家看學科規劃「材料留學」', a.programmes.filter(p => p.subject === 'materials').map(p => p.id), 'section-materials'],
@@ -47,13 +49,8 @@ module.exports = () => renderProgrammePage(a, {
       topic('social-choose', '怎麼選', '先定畢業去向。想回內地進大廠做數據類崗位，優先量化課多、實習時間足的兩年制（如港中深計算社會科學）。想一年讀完、留港找研究或分析工作，看港大社會數據分析。喜歡倫理、政策與寫作，看港大人工智能倫理。手上只有一個錄取、另一個還在等：先問清留位費能否退、截止哪天，再決定要不要保底。', 'social-cuhksz-css', '港中深課程'),
       topic('social-after', '台灣與留港', '在香港就讀的內地學生，能在網上申請赴台觀光許可；在深圳就讀走不了這條路。畢業留港工作，港大和港中深應屆畢業生都能按非本地畢業生安排申請，首次逗留一般 24 個月，詳見「畢業留港」。', 'rule-iang', '畢業留港'),
     ], 'section-social-data'],
-    ['學科規劃', 'law', '法律課程', '跨科與進階法律研習', [
-      topic('law-conversion', '跨科讀法律', '非法學背景可比較各校法律博士（JD）的入學條件、修業年期和後續專業訓練。以執業為目標時，應另查專業資格要求。', 'hku-jd', '港大法律博士'),
-      topic('law-advanced', '法學碩士', '已修讀法律的申請人，可先列出要加強的法律領域，再比較普通法、商法等方向的選修課及研究要求。', 'cuhk-llm', '中大普通法'),
-    ]],
-    ['學科規劃', 'social-work', '社工碩士', '課程與職業資格', [
-      topic('social-work-study', '社會工作', '比較中大與理大課程時，要分清進修和專業訓練的差別。若希望畢業後註冊，應向註冊機構核對課程認可及實習要求。', 'polyu-msw', '理大社會工作'),
-    ]],
+    ['學科規劃', 'law', '法律課程', 'JD 與 LLM', L.law.map(mini)],
+    ['學科規劃', 'social-work', '社工碩士', '課程與註冊資格', L['social-work'].map(mini)],
     school(a, 'hku', '香港大學', '工程、商科與法律'),
     school(a, 'cuhk', '香港中文大學', '中文、社工與法律'),
     school(a, 'hkust', '香港科技大學', '資訊系統與商科'),
@@ -73,4 +70,4 @@ module.exports = () => renderProgrammePage(a, {
     ['簽證行前', 'stay', '畢業留港', '非本地畢業生留港安排', ['rule-iang', 'rule-iang-extend'], 'section-rules'],
     ['申請服務', 'services', '專業代辦', '委託範圍與收費', ['service', 'fee', 'related']],
   ],
-}).replace('</head>', pay + '</head>');
+}).replace('</head>', pay + colors + '</head>').replace('<main class="cd"', '<main data-nofold class="cd"').replace('cd-detail.js?v=20261226c', 'cd-detail.js?v=20261229a');
