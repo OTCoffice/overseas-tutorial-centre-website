@@ -1,5 +1,74 @@
 {
 "checked": "2026-12-28",
+"comparison2027": {
+"checked": "2026-12-29",
+"title": "2027 年入學比較：Avondale／UChicago",
+"intro": "校方 2026 年 12 月 28 日回覆 OTC；以下為官方政策核對摘要。Avondale 適用 2027 年第一學期；UChicago 適用 2027 秋季招生，學分細則參考現行 2026–27 Catalog。",
+"schools": [
+"艾文代爾大學（澳洲）",
+"芝加哥大學（美國）"
+],
+"rows": [
+[
+"申請期限",
+"1 月 4 日：境外國際生；2 月 1 日：境內國際生（護理 N3 境內另為 1 月 4 日）",
+"3 月 1 日：Transfer Early Decision、Rolling 優先期限；6 月 1 日：Rolling 最晚截止"
+],
+[
+"轉入資格",
+"多數本科可申請；須滿足學科、英語及相關入學要求",
+"已完成至少一個全日制本科修讀期；境外學歷個案審核；不收第二學士"
+],
+[
+"學分上限",
+"最多 50% 課程；至少 50% 在 Avondale 完成",
+"每原校學年 1,200 units、每修讀期 400；芝大至少 6 個學季、1,800 units"
+],
+[
+"認定條件",
+"一般近 10 年，護理近 7 年；課程對應及成績逐案審",
+"一般單科 C 以上，部分 B 以上；內容、層級及學習量相符"
+],
+[
+"核心限制",
+"課程及臨床實習限制另審；不保證跳級",
+"人文、文明研究、社會科學 Core 不可抵免；須在芝大完成過半主修要求"
+],
+[
+"審核安排",
+"先申請入學，再申請抵免；通常約四週",
+"錄取後初評，暑期持最終正式成績單完成正式評估"
+],
+[
+"財務提醒",
+"視課程和資格確認學費及獎學金；50% 上限不代表費用必減半",
+"國際轉學生不獲校方助學金，須證明足以負擔全額費用"
+]
+],
+"footer": "OTC 建議：先取得正式錄取及逐科學分結果，再確認剩餘必修、可畢業時間、總費用及簽證安排；不要在原校先行退學。",
+"links": [
+[
+"Avondale 學分認定",
+"https://www.avondale.edu.au/study/apply/advanced-standing/"
+],
+[
+"Avondale 2027 學術日曆（草案）",
+"https://www.avondale.edu.au/wp-content/uploads/2026/02/2027-HE-Academic-Calendar-v1.2-February-2026.pdf"
+],
+[
+"UChicago 轉學招生",
+"https://collegeadmissions.uchicago.edu/apply/transfer-applicants/"
+],
+[
+"UChicago 2026–27 Catalog（索引版本）",
+"https://uchicago-preview.courseleaf.com/thecollege/transfercredit/transferstudents/"
+],
+[
+"UChicago 國際生資助",
+"https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/"
+]
+]
+},
 "countries": [
 {
 "id": "uk",
@@ -1914,11 +1983,47 @@
 "en": "University of Chicago",
 "qs": "24",
 "st": "p",
-"entry": "全日制本科讀滿一學期就按轉學生申請；已有學士學位不收",
-"credit": "至少在本校讀六個學季、修 18 門；一學年最多轉 12 門，錄取後才最終核定",
-"grade": "單科 C 以上，C- 不算；理科主修的理科課要 B",
-"note": "2027 年提前決定 3 月 1 日截止；滾動錄取優先 3 月 1 日、最晚 6 月 1 日。微積分、網課不轉；助學金要同時申請",
-"url": "https://collegeadmissions.uchicago.edu/apply/transfer-applicants/"
+"entry": "秋季入學；已讀至少一個全日制本科學期的學生可申請轉學，境外學歷逐案審；不收第二學士",
+"credit": "原校每學年最多 1,200 units、每修讀期 400；至少在芝大讀 6 quarters、修 1,800 units（18 門）",
+"grade": "單科 C 或以上（C−、P 不直接認定；部分科目須 B 或以上），不等同錄取最低 GPA",
+"note": "2027：Transfer ED 3 月 1 日；Rolling 優先 3 月 1 日、最晚 6 月 1 日。人文、文明研究、社會科學 Core 不可抵免；國際轉學生無校方助學金。",
+"url": "https://collegeadmissions.uchicago.edu/apply/transfer-applicants/",
+"detail": {
+"checked": "2026-12-29",
+"reply": "校方 2026 年 12 月 28 日回覆 OTC，建議依個別修讀背景查閱 Transfer Applicants 及 College Catalog，並向招生處核對個案。",
+"points": [
+"轉入年級不由原校讀了幾年直接決定。通常需已在其他院校以全日制學士學位學生身分完成至少一個修讀期；2027 秋季入學。已獲學士者不可申請第二學士。",
+"現行 2026–27 College Catalog 列明：每原校學年最多 1,200 units（約 12 門芝大課程），每個修讀期最多 400 units；芝大至少修讀六個學季（暑期不計）及 1,800 units，完成 Core 並以芝大課號完成過半主修要求。學分上限不是保證，亦不能直接套用 50% 比例。",
+"單科應來自認可且授予學士學位的院校，課程程度、內容與學習成果須相近；一般至少 3 semester hours 或 4 quarter hours，沒有標準學分制時至少 30 接觸小時。最低 C；部分科目 B 或更高。主要為線上授課的學程、非大學程度科目、部分職業技術課、實習或既有經驗通常不認。微積分 Core 抵免須經認證考試或指定進階課程。",
+"錄取後、回覆入學意願前有初步學分評估；暑期收到正式最終成績單後有正式評估。須提供高中及大學正式成績單、College Transfer Report 等；課程大綱可供抵免審查。人文、文明研究、社會科學 Core 不得抵免，國際轉學生須能證明具備全額自費能力。"
+],
+"sources": [
+[
+"Transfer Applicants（申請及日期）",
+"https://collegeadmissions.uchicago.edu/apply/transfer-applicants/"
+],
+[
+"College Catalog（校方提供的網址）",
+"https://collegecatalog.uchicago.edu/thecollege/transfercredit/transferstudents/"
+],
+[
+"2026–27 Catalog（索引版本）",
+"https://uchicago-preview.courseleaf.com/thecollege/transfercredit/transferstudents/"
+],
+[
+"招生 FAQ",
+"https://collegeadmissions.uchicago.edu/apply/uchicago-admissions-faq/"
+],
+[
+"International Financial Aid",
+"https://collegeadmissions.uchicago.edu/financial-support/international-financial-aid/"
+],
+[
+"新生學分評估指引",
+"https://college.uchicago.edu/advising/incoming-transfer-students"
+]
+]
+}
 },
 {
 "zh": "卡內基美隆大學",
@@ -3738,12 +3843,39 @@
 "zh": "艾文代爾大學",
 "en": "Avondale University",
 "qs": "",
-"st": "q",
-"entry": "",
-"credit": "",
-"grade": "",
-"note": "",
-"url": "https://www.avondale.edu.au/"
+"st": "y",
+"entry": "多數本科接受中途轉學；按獲批學分安排修讀進度",
+"credit": "最多認定課程 50%；至少 50% 須在 Avondale 完成",
+"grade": "須達澳洲學術標準及課程入學要求，未公布統一轉學最低分",
+"note": "2027 第一學期：境外國際生 1 月 4 日；境內國際生 2 月 1 日。護理 N3 另有較早期限。",
+"url": "https://www.avondale.edu.au/study/apply/advanced-standing/",
+"detail": {
+"checked": "2026-12-29",
+"reply": "校方 2026 年 12 月 28 日回覆 OTC：大部分課程可接受中途轉學，須符合入學、簽證及本校修讀比例要求。",
+"points": [
+"先提交 Avondale 入學申請，再申請 Advanced Standing（先前學習認定／學分抵免）。50% 是可批上限，不是保證。三年制課程即使抵滿，也仍須在 Avondale 完成至少一半；必修課及開課次序可能延長修業時間。",
+"一般課程以最近 10 年完成的科目為通常審核範圍；護理學士通常為最近 7 年。備妥認證成績單、已完成資格的證明（如適用）、逐科課程大綱；護理另須提交臨床實習時數、地點、技能及評核紀錄。通常約四週審核，旺季可能更久。",
+"2027 年第一學期國際生境外及境內申請期限分別為 1 月 4 日及 2 月 1 日（校方回信與學術日曆草案一致）；日曆另列護理 N3 境內申請 1 月 4 日截止。特定課程是否開放、所需成績、英語與簽證條件仍須按個案核對。"
+],
+"sources": [
+[
+"Advanced Standing（學分認定）",
+"https://www.avondale.edu.au/study/apply/advanced-standing/"
+],
+[
+"Advanced Standing Policy and Procedure",
+"https://avondale.atlassian.net/wiki/spaces/policies/pages/438468940/Advanced%2BStanding%2BPolicy%2Band%2BProcedure"
+],
+[
+"2027 學術日曆（草案）",
+"https://www.avondale.edu.au/wp-content/uploads/2026/02/2027-HE-Academic-Calendar-v1.2-February-2026.pdf"
+],
+[
+"國際學生申請",
+"https://www.avondale.edu.au/international/"
+]
+]
+}
 }
 ]
 },
