@@ -1,0 +1,336 @@
+{
+  "slug": "masters-application",
+  "path": "/zh/services/masters-application/",
+  "name": "碩士申請",
+  "en": "Masters Applications",
+  "titleZh": "碩士申請｜海外督導 OTC",
+  "summaryZh": "按地區或專業查看授課碩士：英國、港台、歐洲、亞洲、美洲及中東。",
+  "parent": "/zh/services/categories/study/",
+  "shareImageZh": "/assets/social/masters-application-share-20261230.png",
+  "socialImageVersion": "v=20261230",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "碩士申請",
+  "directory": {
+    "title": "碩士項目",
+    "subtitle": "按地區或專業進入相應專頁。",
+    "tabs": [
+      {
+        "id": "area",
+        "label": "按地區"
+      },
+      {
+        "id": "subject",
+        "label": "按專業"
+      }
+    ],
+    "groups": [
+      {
+        "id": "英國",
+        "label": "英國",
+        "tab": "area"
+      },
+      {
+        "id": "港台",
+        "label": "港台",
+        "tab": "area"
+      },
+      {
+        "id": "歐洲",
+        "label": "歐洲",
+        "tab": "area"
+      },
+      {
+        "id": "亞洲",
+        "label": "亞洲",
+        "tab": "area"
+      },
+      {
+        "id": "美洲中東",
+        "label": "美洲中東",
+        "tab": "area"
+      },
+      {
+        "id": "藝術傳媒",
+        "label": "藝術傳媒",
+        "tab": "subject"
+      },
+      {
+        "id": "社科教育",
+        "label": "社科教育",
+        "tab": "subject"
+      },
+      {
+        "id": "跨科規劃",
+        "label": "跨科規劃",
+        "tab": "subject"
+      }
+    ],
+    "cards": [
+      {
+        "id": "m-uk-masters",
+        "tab": "area",
+        "group": "英國",
+        "region": "英國",
+        "title": "英國碩士",
+        "desc": "<p>傳媒、商科、教育、電腦與犯罪學課程。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/uk-masters/"
+        }
+      },
+      {
+        "id": "m-uk-masters-deferral",
+        "tab": "area",
+        "group": "英國",
+        "region": "英國",
+        "title": "碩士延期",
+        "desc": "<p>錄取後延期入學：政策、押金與期限。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/uk-masters-deferral/"
+        }
+      },
+      {
+        "id": "m-hong-kong-taught-masters",
+        "tab": "area",
+        "group": "港台",
+        "region": "港台",
+        "title": "港碩申請",
+        "desc": "<p>香港授課碩士學費、入學要求與輪次。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/hong-kong-taught-masters/"
+        }
+      },
+      {
+        "id": "m-taiwan-masters",
+        "tab": "area",
+        "group": "港台",
+        "region": "港台",
+        "title": "台灣碩士",
+        "desc": "<p>台灣研究所申請。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/taiwan-masters/"
+        }
+      },
+      {
+        "id": "m-ireland-masters",
+        "tab": "area",
+        "group": "歐洲",
+        "region": "歐洲",
+        "title": "愛爾蘭碩士",
+        "desc": "<p>課程、申請與畢業去向。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/ireland-masters/"
+        }
+      },
+      {
+        "id": "m-italy-masters",
+        "tab": "area",
+        "group": "歐洲",
+        "region": "歐洲",
+        "title": "意大利碩士",
+        "desc": "<p>公立英授兩年商科碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/italy-masters/"
+        }
+      },
+      {
+        "id": "m-poland-masters",
+        "tab": "area",
+        "group": "歐洲",
+        "region": "歐洲",
+        "title": "波蘭碩士",
+        "desc": "<p>公立英授商科與金融碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/poland-masters/"
+        }
+      },
+      {
+        "id": "m-affordable-france-public-masters",
+        "tab": "area",
+        "group": "歐洲",
+        "region": "歐洲",
+        "title": "法國公立",
+        "desc": "<p>公立大學平價碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/affordable-france-public-masters/"
+        }
+      },
+      {
+        "id": "m-affordable-small-country-masters",
+        "tab": "area",
+        "group": "歐洲",
+        "region": "歐洲",
+        "title": "小國碩士",
+        "desc": "<p>歐洲小國平價碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/affordable-small-country-masters/"
+        }
+      },
+      {
+        "id": "m-korea-masters-application",
+        "tab": "area",
+        "group": "亞洲",
+        "region": "亞洲",
+        "title": "韓國碩士",
+        "desc": "<p>韓國大學院申請。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/korea-masters-application/"
+        }
+      },
+      {
+        "id": "m-singapore-masters",
+        "tab": "area",
+        "group": "亞洲",
+        "region": "亞洲",
+        "title": "新加坡碩士",
+        "desc": "<p>新加坡授課碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/singapore-masters/"
+        }
+      },
+      {
+        "id": "m-us-masters-application",
+        "tab": "area",
+        "group": "美洲中東",
+        "region": "美洲中東",
+        "title": "美國碩士",
+        "desc": "<p>選校、推薦信與申請。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/us-masters-application/"
+        }
+      },
+      {
+        "id": "m-middle-east-masters",
+        "tab": "area",
+        "group": "美洲中東",
+        "region": "美洲中東",
+        "title": "中東碩士",
+        "desc": "<p>中東院校碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/middle-east-masters/"
+        }
+      },
+      {
+        "id": "m-art-masters-uk-hk",
+        "tab": "subject",
+        "group": "藝術傳媒",
+        "region": "藝術傳媒",
+        "title": "藝術碩士",
+        "desc": "<p>27 國及地區藝術設計碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/art-masters-uk-hk/"
+        }
+      },
+      {
+        "id": "m-art-history-masters-schools",
+        "tab": "subject",
+        "group": "藝術傳媒",
+        "region": "藝術傳媒",
+        "title": "藝術史碩",
+        "desc": "<p>藝術史授課碩士院校。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/art-history-masters-schools/"
+        }
+      },
+      {
+        "id": "m-film-directing-masters",
+        "tab": "subject",
+        "group": "藝術傳媒",
+        "region": "藝術傳媒",
+        "title": "電影導演",
+        "desc": "<p>電影導演碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/film-directing-masters/"
+        }
+      },
+      {
+        "id": "m-ir-linguistics-masters",
+        "tab": "subject",
+        "group": "社科教育",
+        "region": "社科教育",
+        "title": "國關語言",
+        "desc": "<p>政治、國關與語言學碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/ir-linguistics-masters/"
+        }
+      },
+      {
+        "id": "m-special-education-masters",
+        "tab": "subject",
+        "group": "社科教育",
+        "region": "社科教育",
+        "title": "特教碩士",
+        "desc": "<p>特殊教育碩士。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/special-education-masters/"
+        }
+      },
+      {
+        "id": "m-chinese-major-masters",
+        "tab": "subject",
+        "group": "社科教育",
+        "region": "社科教育",
+        "title": "中文碩士",
+        "desc": "<p>中文專業升碩。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/chinese-major-masters/"
+        }
+      },
+      {
+        "id": "m-cross-discipline-masters",
+        "tab": "subject",
+        "group": "跨科規劃",
+        "region": "跨科規劃",
+        "title": "跨科碩士",
+        "desc": "<p>跨專業申請。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/cross-discipline-masters/"
+        }
+      },
+      {
+        "id": "m-masters-country-planning",
+        "tab": "subject",
+        "group": "跨科規劃",
+        "region": "跨科規劃",
+        "title": "碩士選國",
+        "desc": "<p>按背景與預算選國家。</p>",
+        "primary": {
+          "label": "查看服務 →",
+          "href": "/zh/services/masters-country-planning/"
+        }
+      }
+    ]
+  },
+  "cover": {
+    "route": "/zh/services/masters-application/",
+    "slug": "masters-application",
+    "head": "碩士申請",
+    "en": "Masters Applications",
+    "items": [
+      "按地區選校",
+      "按專業選校",
+      "評估報價"
+    ]
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "slug": "uk-masters",
+  "path": "/zh/services/uk-masters/",
+  "name": "英國碩士",
+  "en": "UK Taught Masters",
+  "titleZh": "英國碩士｜海外督導 OTC",
+  "summaryZh": "傳媒、商科、教育、電腦與犯罪學授課碩士的學費、入學要求與官方來源。",
+  "parent": "/zh/services/masters-application/",
+  "shareImageZh": "/assets/social/uk-masters-share-20261230.png",
+  "socialImageVersion": "v=20261230",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "socialTitleZh": "英國碩士",
+  "directory": {
+    "title": "英國課程",
+    "subtitle": "16 個精選授課碩士；非完整名單。各校最新費用與入學要求以來源為準。",
+    "tabs": [
+      {
+        "id": "傳媒",
+        "label": "傳媒"
+      },
+      {
+        "id": "商科",
+        "label": "商科"
+      },
+      {
+        "id": "教育",
+        "label": "教育"
+      },
+      {
+        "id": "電腦",
+        "label": "電腦"
+      },
+      {
+        "id": "犯罪學",
+        "label": "犯罪學"
+      }
+    ],
+    "groups": [
+      {
+        "id": "傳媒",
+        "label": "傳媒",
+        "tab": "傳媒"
+      },
+      {
+        "id": "商科",
+        "label": "商科",
+        "tab": "商科"
+      },
+      {
+        "id": "教育",
+        "label": "教育",
+        "tab": "教育"
+      },
+      {
+        "id": "電腦",
+        "label": "電腦",
+        "tab": "電腦"
+      },
+      {
+        "id": "犯罪學",
+        "label": "犯罪學",
+        "tab": "犯罪學"
+      }
+    ],
+    "cards": [
+      {
+        "id": "compare-1",
+        "tab": "傳媒",
+        "group": "傳媒",
+        "region": "傳媒",
+        "badge": "QS 2027 =8",
+        "title": "倫敦大學學院 University College London",
+        "desc": "<p><b>Digital Media: Education MA</b></p><p><strong>£40,800</strong> · 2027/28</p><p>本科資格及語言級別按校方課程頁核對</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/digital-media-education-ma"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.ucl.ac.uk/study/prospective-students/graduate/courses/digital-media-education-ma\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/ucl\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-2",
+        "tab": "傳媒",
+        "group": "傳媒",
+        "region": "傳媒",
+        "badge": "QS 2027 37",
+        "title": "倫敦國王學院 King's College London",
+        "desc": "<p><b>Digital Culture & Society MA</b></p><p><strong>£35,950</strong> · 2026/27 參考</p><p>英國 2:1（相關科目），Band B；海外對等另查</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/digital-culture-and-society-ma/fees"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.kcl.ac.uk/study/postgraduate-taught/courses/digital-culture-and-society-ma/requirements\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/kings-college-london\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-3",
+        "tab": "傳媒",
+        "group": "傳媒",
+        "region": "傳媒",
+        "badge": "QS 2027 =40",
+        "title": "曼徹斯特大學 University of Manchester",
+        "desc": "<p><b>Digital Media, Culture and Society MA</b></p><p><strong>£34,800</strong> · 2027/28</p><p>人文／社科 2:1 或以上；IELTS 7.0（寫作7.0，其餘6.5），TOEFL iBT 100（寫作25，其餘22）</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.manchester.ac.uk/study/masters/courses/list/20641/ma-digital-media-culture-and-society/"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.manchester.ac.uk/study/masters/courses/list/20641/ma-digital-media-culture-and-society/\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/university-manchester\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-4",
+        "tab": "商科",
+        "group": "商科",
+        "region": "商科",
+        "badge": "QS 2027 =8",
+        "title": "倫敦大學學院 University College London",
+        "desc": "<p><b>Management MSc</b></p><p><strong>£44,400</strong> · 2027/28</p><p>不限本科學科，英國 2:1 或對等，UCL Level 2</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/management-msc"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.ucl.ac.uk/study/prospective-students/graduate/courses/management-msc\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/ucl\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-5",
+        "tab": "商科",
+        "group": "商科",
+        "region": "商科",
+        "badge": "QS 2027 37",
+        "title": "倫敦國王學院 King's College London",
+        "desc": "<p><b>International Management MSc</b></p><p><strong>£42,900</strong> · 2027/28</p><p>英國高 2:1（65%）或對等，不限專業；語言按校方要求</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/international-management-msc/fees"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.kcl.ac.uk/study/postgraduate-taught/courses/international-management-msc/requirements\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/kings-college-london\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-6",
+        "tab": "商科",
+        "group": "商科",
+        "region": "商科",
+        "badge": "QS 2027 =40",
+        "title": "曼徹斯特大學 University of Manchester",
+        "desc": "<p><b>Management MSc</b></p><p><strong>£34,800</strong> · 2027/28</p><p>本科背景及英語要求依課程及國別資格表</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.alliancembs.manchester.ac.uk/study/masters/msc-management/"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.alliancembs.manchester.ac.uk/study/masters/msc-management/\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/university-manchester\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-7",
+        "tab": "教育",
+        "group": "教育",
+        "region": "教育",
+        "badge": "QS 2027 =8",
+        "title": "倫敦大學學院 University College London",
+        "desc": "<p><b>Education MA</b></p><p><strong>£40,800</strong> · 2027/28</p><p>本科對等資格及語言級別見課程頁</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/education-ma"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.ucl.ac.uk/study/prospective-students/graduate/courses/education-ma\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/ucl\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-8",
+        "tab": "教育",
+        "group": "教育",
+        "region": "教育",
+        "badge": "QS 2027 37",
+        "title": "倫敦國王學院 King's College London",
+        "desc": "<p><b>Education MA</b></p><p><strong>£34,000</strong> · 2027/28</p><p>教育相關本科 2:1（60%）或對等，教師可申</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/education-ma/fees"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.kcl.ac.uk/study/postgraduate-taught/courses/education-ma/requirements\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/kings-college-london\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-9",
+        "tab": "教育",
+        "group": "教育",
+        "region": "教育",
+        "badge": "QS 2027 =40",
+        "title": "曼徹斯特大學 University of Manchester",
+        "desc": "<p><b>Digital Technologies, Communication and Education MA</b></p><p><strong>£32,000</strong> · 2027/28</p><p>IELTS 6.0（寫作6.0，最多一項5.5，其餘6.0）；本科門檻見課程頁</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.manchester.ac.uk/study/masters/courses/list/07022/ma-digital-technologies-communication-and-education/"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.manchester.ac.uk/study/masters/courses/list/07022/ma-digital-technologies-communication-and-education/\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/university-manchester\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-10",
+        "tab": "電腦",
+        "group": "電腦",
+        "region": "電腦",
+        "badge": "QS 2027 =8",
+        "title": "倫敦大學學院 University College London",
+        "desc": "<p><b>Computer Science MSc</b></p><p><strong>£44,400</strong> · 2027/28</p><p>轉專業課程：非電腦／IT 本科 2:1 或對等，語言依 UCL 課程要求</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/ucl\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-11",
+        "tab": "電腦",
+        "group": "電腦",
+        "region": "電腦",
+        "badge": "QS 2027 37",
+        "title": "倫敦國王學院 King's College London",
+        "desc": "<p><b>Advanced Computing MSc</b></p><p><strong>£42,900</strong> · 2027/28</p><p>電腦或定量相關本科高2:1（65%），程式及數學基礎；Band B</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-computing-msc/fees"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-computing-msc/requirements\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/kings-college-london\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-12",
+        "tab": "電腦",
+        "group": "電腦",
+        "region": "電腦",
+        "badge": "QS 2027 =40",
+        "title": "曼徹斯特大學 University of Manchester",
+        "desc": "<p><b>Advanced Computer Science MSc</b></p><p><strong>£41,400</strong> · 2027/28</p><p>電腦背景；IELTS 7.0（各6.5），舊制 TOEFL 100（各22）／新制5（各4.5）</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/"
+        },
+        "more": "<p>中文摘要 · 2026-12-21。全日制費用口徑，學分制按實際修讀量。海外本科換算按學校、學歷及課程政策；未明示的雅思、托福、分數以原文確認。</p><p><a href=\"https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/\">學歷及語言要求</a> · <a href=\"https://www.topuniversities.com/universities/university-manchester\">QS 2027 綜合排名</a></p>"
+      },
+      {
+        "id": "compare-cyber-ed",
+        "tab": "電腦",
+        "group": "電腦",
+        "region": "網安",
+        "badge": "QS 2027 35",
+        "title": "愛丁堡大學 University of Edinburgh",
+        "desc": "<p><b>Cyber Security, Privacy and Trust MSc</b></p><p><strong>學費以官網為準</strong> · 2027 入學</p><p>二等一；要會寫程式、修過足量數學；雅思 7.0（三項 6.5，一項可 6.0）。密碼學、區塊鏈等選課空間大</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/971-cyber-security-privacy-and-trust"
+        },
+        "more": "<p>中文摘要 · 2026-12-24。2027 年入學：首輪 3 月 31 日前申請，次輪 5 月 31 日前。國家網路安全中心認證要按指定組合修滿 100 學分，選課前先對清單。</p>"
+      },
+      {
+        "id": "compare-cyber-kcl",
+        "tab": "電腦",
+        "group": "電腦",
+        "region": "網安",
+        "badge": "QS 2027 37",
+        "title": "倫敦國王學院 King's College London",
+        "desc": "<p><b>Cyber Security MSc</b></p><p><strong>£42,900</strong> · 2027/28</p><p>高二等一（65%），電腦或定量相關本科優先；英語 Band B。課程本身有國家網路安全中心認證，在倫敦市中心上課</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/cyber-security-msc/fees"
+        },
+        "more": "<p>中文摘要 · 2026-12-24。2027/28 國際生全日制學費 £42,900；課程頁列明獲國家網路安全中心（NCSC）認證，最後完成一個大型專題。</p>"
+      },
+      {
+        "id": "compare-crim-edinburgh",
+        "tab": "犯罪學",
+        "group": "犯罪學",
+        "region": "犯罪學",
+        "badge": "QS 2027 35",
+        "title": "愛丁堡大學 University of Edinburgh",
+        "desc": "<p><b>Criminology and Criminal Justice MSc</b>（一年全日制）</p><p><strong>£33,600 · 2027/28</strong></p><p>法律或社會科學 2:1；雅思 7.0（寫作 7.0，其餘 6.5），托福按新制 5.0（寫作 5.0，其餘 4.5）</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/162-criminology-and-criminal-justice"
+        },
+        "more": "<p>中文摘要 · 2026-12-30。國際生一年學費 £33,600。2027 年 9 月入學，申請截止 2027-06-30，名額滿可能提早關閉；校方寫明不需留位訂金。</p>"
+      },
+      {
+        "id": "compare-crim-glasgow",
+        "tab": "犯罪學",
+        "group": "犯罪學",
+        "region": "犯罪學",
+        "badge": "QS 2027 80",
+        "title": "格拉斯哥大學 University of Glasgow",
+        "desc": "<p><b>Criminology & Criminal Justice MSc</b>（一年全日制）</p><p><strong>£27,390 · 2027/28</strong></p><p>任何學科 2:1，2:2 連工作經驗可酌情；雅思 6.5（單項不低於 6.0），托福 92</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gla.ac.uk/postgraduate/taught/criminology-criminal-justice/"
+        },
+        "more": "<p>中文摘要 · 2026-12-30。國際生學費 £27,390，另有 £2,000 訂金。2027 年 9 月入學分六輪滾動審批，最後一輪 2027-07-08。</p>"
+      }
+    ],
+    "footer": "<h3>畢業去向與預算</h3><p>英國授課碩士常見一年全日制。畢業簽證自 2027 年 1 月 1 日起遞交的本科及碩士申請為 18 個月。學費以校方公佈為準，生活費另計。</p>"
+  },
+  "cover": {
+    "route": "/zh/services/uk-masters/",
+    "slug": "uk-masters",
+    "head": "英國碩士",
+    "en": "UK Taught Masters",
+    "items": [
+      "精選授課課程",
+      "學費與入學",
+      "評估報價"
+    ]
+  }
+}

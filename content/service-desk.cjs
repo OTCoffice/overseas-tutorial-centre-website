@@ -84,7 +84,7 @@ const groups=[
       ["碩士延期","/zh/services/uk-masters-deferral/","英國授課型碩士錄取後延期入學：各校政策、押金、申請期限及獎學金。"],
       ["波蘭碩士","/zh/services/poland-masters/","波蘭公立英授商科與金融碩士：2026/27 學費、2027/28 申請及畢業出路。"],
       ["意大利碩士","/zh/services/italy-masters/","意大利公立英授兩年商科碩士：學費、2027/28 招生、助學金與畢業求職。"],
-      ["英港碩士","/zh/services/uk-hk-masters-compare/","按傳媒、商科、教育、電腦與犯罪學比較英國及香港授課碩士，兼顧學費、入學門檻及畢業去向。"],
+      ["碩士申請","/zh/services/masters-application/","按地區或專業查看授課碩士：英國、港台、歐洲、亞洲、美洲及中東。"],
       ["國關語言","/zh/services/ir-linguistics-masters/","政治學、國際關係、應用語言學碩士的成績線、雅思要求與截止日。"],
       ["博士申請","/zh/services/phd-application-coaching/","研究方向、導師與資助、研究計劃及面試。"],
       ["歐洲讀博","/zh/services/europe-phd/","歐洲 31 國 145 所大學博士：英國全獎、荷蘭北歐受僱、德國免學費、法意西獎學金，按國家分組。"],
