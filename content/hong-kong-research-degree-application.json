@@ -1,8 +1,8 @@
 {
  "slug": "hong-kong-research-degree-application",
  "name": "香港研博",
- "sub": "香港研究型碩士與博士・八校獎學金、助學金、學費與申請時間",
- "summary": "想讀香港 MPhil／PhD？本頁整理香港博士研究生獎學金、各校助學金和學費，以及港大、中大、科大等八所大學的研究型碩博要點。",
+ "sub": "香港研究型碩士與博士・八校及自資院校、獎學金、學費與申請時間",
+ "summary": "想讀香港 MPhil／PhD？本頁整理香港博士研究生獎學金、各校助學金和學費，以及港大、中大、科大等八所大學的研究型碩博要點，另列都會大學、樹仁大學等自資院校的博士課程。",
  "audience": "想申請香港研究型碩士（MPhil）或博士（PhD），需要選校、聯絡導師、準備研究計劃和爭取獎學金的學生。",
  "items": [
   [
@@ -28,14 +28,14 @@
  "related": "/zh/services/phd-application-coaching/",
  "relatedName": "博士申請",
  "path": "/zh/services/hong-kong-research-degree-application/",
- "titleZh": "香港研博｜香港 MPhil／PhD 申請：博士獎學金、助學金、學費與八校要點｜海外督導 OTC",
- "shareImageZh": "/assets/social/hong-kong-research-degree-application-share-20261212.png",
- "socialImageVersion": "v=20261212-us-style",
+ "titleZh": "香港研博｜香港 MPhil／PhD 申請：博士獎學金、助學金、學費與院校要點｜海外督導 OTC",
+ "shareImageZh": "/assets/social/hong-kong-research-degree-application-share-20261230.png",
+ "socialImageVersion": "v=20261230-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
- "updated": "2026-12-12",
+ "updated": "2026-12-30",
  "socialImageSource": "share-only",
- "intro": "香港研究型碩士（MPhil）和博士（PhD）基本是「導師說了算」：先找對導師、寫好研究計劃，錄取後大多會發研究生助學金，每年約 HK$23 萬，扣完學費仍有生活費。最頂的是研究資助局的香港博士研究生獎學金，2027/28 年每月 HK$28,700。右上角為 QS 2027 世界大學綜合排名；金額取自官網並註明學年。",
+ "intro": "香港研究型碩士（MPhil）和博士（PhD）基本是「導師說了算」：先找對導師、寫好研究計劃，錄取後大多會發研究生助學金，每年約 HK$23 萬，扣完學費仍有生活費。最頂的是研究資助局的香港博士研究生獎學金，2027/28 年每月 HK$28,700。博士獎學金只限八所資助大學；都大、樹仁等自資院校也招研博，另列一組。八校右上角為 QS 2027 世界大學綜合排名；金額取自官網並註明學年。",
  "cards": [
   [
    "獎學資助",
@@ -125,7 +125,10 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 香港大學研究生院：香港博士研究生獎學金</p><p>港大 2027/28 獲香港博士研究生獎學金者每月 HK$28,700、差旅津貼每年 HK$14,400，並自動升級為港大校長博士獎學金：首年另發 HK$40,000、其後每年 HK$20,000，並豁免標準修業期學費（2027/28 年每年 HK$49,500）。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://gradsch.hku.hk/hkpfs\" target=\"_blank\" rel=\"noopener\">香港大學研究生院：香港博士研究生獎學金</a></li></ul>",
     "group": "uni",
     "id": "hk-hku",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -144,7 +147,10 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 中大研究生院</p><p>中大研究型研究生學費 2027-28 年每年 HK$49,500；2027-28 年博士獎學金整套資助最高約 HK$181 萬；未獲研究資助局選中的提名人仍可獲錄取並發助學金。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/fees\" target=\"_blank\" rel=\"noopener\">中大研究生院</a></li></ul>",
     "group": "uni",
     "id": "hk-cuhk",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -163,7 +169,10 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 科大研究生院：獎學金與學費</p><p>科大研究生助學金每年 HK$229,620；博士獎學金每年 HK$344,400，最長四年；國際博士新生另有紅鳥博士獎。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://fytgs.hkust.edu.hk/fees\" target=\"_blank\" rel=\"noopener\">科大研究生院：獎學金與學費</a></li></ul>",
     "group": "uni",
     "id": "hk-hkust",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -182,7 +191,10 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 理大研究生院：獎學金計劃</p><p>理大博士獎學金得主每年 HK$344,400，並以學費豁免形式發研究卓越獎學金；國際博士獎學金每年 HK$230,640（確認資格後 HK$235,920）。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.polyu.edu.hk/en/gs/prospective-students/fellowship-scholarship-schemes/\" target=\"_blank\" rel=\"noopener\">理大研究生院：獎學金計劃</a></li></ul>",
     "group": "uni",
     "id": "hk-polyu",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -201,7 +213,10 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 城大研究生院：香港博士研究生獎學金</p><p>城大 2027/28 獲獎者每月 HK$28,700、差旅津貼每年 HK$14,400；另有入學獎學金約 HK$111,300 抵學費及宿費；四年制博士第四年由城大補足同等生活費。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.cityu.edu.hk/en/pg/research-degree-programmes/hk-phd-fellowship-scheme\" target=\"_blank\" rel=\"noopener\">城大研究生院：香港博士研究生獎學金</a></li></ul>",
     "group": "uni",
     "id": "hk-cityu",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -220,7 +235,10 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 浸大研究生院：香港博士研究生獎學金</p><p>浸大 2027/28 博士獎學金得主每月 HK$28,700，另有精英學者獎每年 HK$40,000（首三年）；學費資助學額 2027/28 年每年 HK$49,500。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://gs.hkbu.edu.hk/page/detail/281\" target=\"_blank\" rel=\"noopener\">浸大研究生院：香港博士研究生獎學金</a></li></ul>",
     "group": "uni",
     "id": "hk-hkbu",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -239,7 +257,10 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 教大研究生院</p><p>教大研究型研究生課程以教育、語言、心理為主；四年制博士由研究生院在標準修業期內補足每月生活費。金額以官網為準。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://gs.eduhk.hk/\" target=\"_blank\" rel=\"noopener\">教大研究生院</a></li></ul>",
     "group": "uni",
     "id": "hk-eduhk",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -258,7 +279,98 @@
     "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 嶺南大學研究生院</p><p>嶺南大學研究型碩博以人文、社科、商科為主，規模小、師生比高。助學金金額以官網為準。</p><p class=\"cd-source\">核對：2026-12-12。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.ln.edu.hk/sgs/\" target=\"_blank\" rel=\"noopener\">嶺南大學研究生院</a></li></ul>",
     "group": "uni",
     "id": "hk-lingnan",
-    "secondary": {"label": "評估報價", "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"}
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "自資院校",
+   "都大研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港都會大學 <i>Hong Kong Metropolitan University</i></span><span class=\"ap-qs\">自資院校</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>研究型碩博</span><span>專業博士</span><span>春秋入學</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd class=\"\">香港 Hong Kong</dd><dt>學費</dt><dd class=\"ap-fee\">碩士 HK$57,410／年；博士 HK$75,040／年（2027/28）</dd><dt>助學金</dt><dd class=\"\">全日制可經學院提名申請</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">博士：碩士學位，或一級榮譽學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5，寫作 6.0</dd><dt>截止</dt><dd class=\"\">2027 年秋季全日制：2027 年 3 月 31 日</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>秋季入學還開放申請，錯過八校主輪可以看。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.hkmu.edu.hk/rpg/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 香港都會大學研究型研究生招生</p><p>招收研究型碩士、博士及多個專業博士。2027 年秋季全日制申請期為 2026 年 11 月 1 日至 2027 年 3 月 31 日；遞交前宜先就研究計劃諮詢校內研究人員。</p><p class=\"cd-source\">核對：2026-12-30。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://admissions.hkmu.edu.hk/rpg/\" target=\"_blank\" rel=\"noopener\">香港都會大學研究型研究生招生</a></li></ul>",
+    "group": "sf",
+    "id": "hk-hkmu",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "自資院校",
+   "樹仁研博",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港樹仁大學 <i>Hong Kong Shue Yan University</i></span><span class=\"ap-qs\">自資院校</span></p><p class=\"ap-en\">MPhil／PhD（研究型碩士／博士）</p><div class=\"ap-tags\"><span>研究型碩博</span><span>人文社科</span><span>有助學金</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>學科</dt><dd class=\"\">中文、經濟、英文、歷史、心理、社會學</dd><dt>學費</dt><dd class=\"ap-fee\">全日制 HK$69,000／年（2026/27）</dd><dt>助學金</dt><dd class=\"\">合資格全日制生通常可獲</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學科二等甲級榮譽學士或碩士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5；托福 90</dd><dt>時間</dt><dd class=\"\">2026/27 主輪至 4 月 30 日；2027/28 待公佈</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文科、社科方向的另一條研博路。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://gs.hksyu.edu/gs/Application/PG_Admissions%20Guidebook%202026-27%20Entry_Chi.pdf"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 樹仁大學研究院入學指南</p><p>研究型課程涵蓋中文、經濟、英文、歷史、心理及社會學，須交研究計劃並通過面試。上列學費與日期屬 2026/27 學年。</p><p class=\"cd-source\">核對：2026-12-30。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://gs.hksyu.edu/gs/Application/PG_Admissions%20Guidebook%202026-27%20Entry_Chi.pdf\" target=\"_blank\" rel=\"noopener\">樹仁大學研究院入學指南</a></li></ul>",
+    "group": "sf",
+    "id": "hk-hksyu",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "自資院校",
+   "東華博士",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東華學院 <i>Tung Wah College</i></span><span class=\"ap-qs\">自資院校</span></p><p class=\"ap-en\">PhD in Nursing（護理學哲學博士）</p><div class=\"ap-tags\"><span>護理</span><span>應用研究</span><span>全日或兼讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>城市</dt><dd class=\"\">香港 Hong Kong</dd><dt>學費</dt><dd class=\"ap-fee\">非本地全日制 HK$128,900／年（2027/28）</dd><dt>期程</dt><dd class=\"\">全日 36 個月；兼讀 48 個月</dd><dt>方向</dt><dd class=\"\">臨床護理與醫療實務研究</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關碩士（含論文），或一級榮譽學士</dd><dt>語言</dt><dd class=\"ap-score\">雅思 6.5（各項 5.5）；托福 79</dd><dt>面試</dt><dd class=\"\">入圍者須面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有臨床經驗的護理人員可留意。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.twc.edu.hk/tc/Programmes/phdn"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 東華學院護理學哲學博士</p><p>自資開辦的護理學哲學博士，着重把臨床觀察轉為實證研究。以英語授課取得認可大學學位者，一般可免交語言成績。</p><p class=\"cd-source\">核對：2026-12-30。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://www.twc.edu.hk/tc/Programmes/phdn\" target=\"_blank\" rel=\"noopener\">東華學院護理學哲學博士</a></li></ul>",
+    "group": "sf",
+    "id": "hk-twc",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "自資院校",
+   "恒大博士",
+   "香港",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">香港恒生大學 <i>The Hang Seng University of Hong Kong</i></span><span class=\"ap-qs\">自資院校</span></p><p class=\"ap-en\">DDA（決策分析博士，專業博士）</p><div class=\"ap-tags\"><span>專業博士</span><span>數據決策</span><span>全日或兼讀</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>期程</dt><dd class=\"\">全日制 3 年；兼讀制 6 年</dd><dt>學費</dt><dd class=\"ap-fee\">全期 HK$600,000（2026/27）</dd><dt>類型</dt><dd class=\"\">專業博士，修課加論文</dd></dl></div><div class=\"ap-g\"><b>入學要求</b><dl><dt>成績</dt><dd class=\"ap-score\">相關學科學位，詳見官網</dd><dt>語言</dt><dd class=\"ap-score\">以官網為準</dd><dt>首屆</dt><dd class=\"\">2026/27 學年開辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>屬專業博士，與研究型 PhD 不同，報讀前看清。</p>",
+   {
+    "chips": [],
+    "noteLabel": "適合",
+    "note": "",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://dda.hsu.edu.hk/"
+    },
+    "more": "<p class=\"cd-source\">官方說明｜中文摘要 · 恒生大學決策分析博士</p><p>香港首個決策分析專業博士，修讀授課單元、住宿單元及博士論文。面向希望以數據支持管理決策的在職人士。</p><p class=\"cd-source\">核對：2026-12-30。官方公開資料的中文摘要，非官方譯文；最新日期與費用以學校公佈為準。</p><ul><li><a href=\"https://dda.hsu.edu.hk/\" target=\"_blank\" rel=\"noopener\">恒生大學決策分析博士</a></li></ul>",
+    "group": "sf",
+    "id": "hk-hsuhk",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
    }
   ],
   [
@@ -332,16 +444,17 @@
    }
   ]
  ],
- "summaryZh": "想讀香港 MPhil／PhD？本頁整理香港博士研究生獎學金、各校助學金和學費，以及港大、中大、科大等八所大學的研究型碩博要點。",
+ "summaryZh": "想讀香港 MPhil／PhD？本頁整理香港博士研究生獎學金、各校助學金和學費，以及港大、中大、科大等八所大學的研究型碩博要點，另列都會大學、樹仁大學等自資院校的博士課程。",
  "dir": {
   "tabs": [
    "獎學資助",
    "八校研博",
+   "自資院校",
    "申請要點",
    "服務內容"
   ],
   "title": "香港研博目錄",
-  "subtitle": "獎學金 4 項＋八校研博＋申請要點；按按鈕切換，或搜尋校名、獎學金。",
+  "subtitle": "獎學金 4 項＋八校研博＋自資院校＋申請要點；按按鈕切換，或搜尋校名、獎學金。",
   "search": "搜尋 中大、博士獎學金、助學金",
   "tip": "金額以各校及研究資助局最新公佈為準；錄取與資助由大學決定。「評估報價」按鈕只適用研究型碩士，按院校數計；博士先免費評估再報價。",
   "group": "按類別瀏覽"
@@ -359,6 +472,13 @@
    "label": "八校研博",
    "desc": "港大、中大、科大等八校",
    "anchor": "sec-uni",
+   "heroNote": ""
+  },
+  {
+   "id": "sf",
+   "label": "自資院校",
+   "desc": "都大、樹仁、東華、恒大",
+   "anchor": "sec-sf",
    "heroNote": ""
   },
   {
