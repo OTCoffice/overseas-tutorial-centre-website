@@ -17,6 +17,7 @@ module.exports = ({pageShell, hero, contact, css, schools, schoolURL}) => {
       <tr><th scope="row"><a href="${schoolURL(hufs)}">韓國外國語大學</a></th><td>查看當期國際生插班簡章。按專科學歷、目標系所及授課語言核對可申請年級、韓語或英語要求，以及入學後學分認定。<br><a href="https://international.hufs.ac.kr/">韓外大國際招生 ↗</a></td></tr>
       <tr><th scope="row"><a href="${schoolURL(sim)}">新加坡 SIM GE</a></th><td>先選具體本科課程，確認頒授學位的合作大學、英語要求及是否接受現有專科學歷作學分抵免。向課程方確認剩餘修讀時間及費用。<br><a href="https://www.sim.edu.sg/degrees-diplomas/sim-global-education/university-partners-sim-ge">SIM 合作大學 ↗</a> · <a href="https://www.sim.edu.sg/degrees-diplomas/admissions">SIM 申請入口 ↗</a></td></tr>
     </tbody></table>
+    <div id="self-funded-transfer"><h3>預算有限的大專生：先畢業，再比較日本與韓國</h3><p>在讀生先完成原專科的畢業論文和實習，保留畢業證及成績單；不要因想出國而提前退學。若現階段無力負擔海外學費及生活費，可先完成國內專升本，再比較有獎學金的海外碩士，不要把海外打工當作全部資金來源。</p><p>五年制大專也要核對院校認可的學歷性質。日本並非一律從大一讀四年，部分大學開設編入學，但接收資格、入學年級、學分及日語要求由各校決定；韓國大學插班亦須核對當期簡章、專科學歷、TOPIK、專業及可抵學分，不能預先保證兩年畢業。</p><p>若已報讀日本語言學校，先索取書面退費、取消入學及在留資格認定證明書（COE）處理規則；取得另一條路線的書面入學資格及總費用資料後，再決定是否取消。比較語言學習、剩餘本科學制、學費、生活費、保險和簽證資金要求。</p><p><a href="https://www.studyinjapan.go.jp/en/planning/learn-about-schools/universities/" target="_blank" rel="noopener">日本官方大學與編入學指引</a> · <a href="/zh/services/korea-transfer-application/">韓國插班院校與 TOPIK 指引</a>（2026-12-30 核對）</p></div>
   </section>
   <section class="uni-section" id="fees">
     <h2>免費代辦與費用</h2>
