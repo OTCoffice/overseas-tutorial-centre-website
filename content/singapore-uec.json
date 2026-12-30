@@ -2,8 +2,8 @@
  "route": "/zh/services/singapore-uec/",
  "file": "zh/services/singapore-uec/index.html",
  "slug": "singapore-uec",
- "titleZh": "新加坡升學｜UEC 獨中生申請新加坡理工學院與大學：日期、要求、學費津貼｜海外督導 OTC",
- "summaryZh": "馬來西亞 UEC 獨中生升讀新加坡：五所理工學院及南大、國大、科技設計大學的申請日期與要求，學費津貼和三年工作義務。",
+ "titleZh": "新加坡升學｜公立理工、大學、藝術學院、私立院校：日期、要求、學費津貼｜海外督導 OTC",
+ "summaryZh": "馬來西亞 UEC 獨中生升讀新加坡：理工學院、六所公立大學、藝術學院、預科及私立文憑的日期、要求和學費。",
  "shareImageZh": "/assets/social/singapore-uec-share-20261230.png",
  "socialImageVersion": "v=20261230-us-style",
  "socialImageWidth": 1200,
@@ -14,15 +14,19 @@
  "path": "/zh/services/singapore-uec/",
  "directory": {
   "title": "院校目錄",
-  "subtitle": "UEC 申請新加坡理工學院與公立大學；2027 年 4 月入學。",
+  "subtitle": "公立理工、大學、藝術學院和私立院校；成績一般的看「私立」。",
   "searchPlaceholder": "院校、日期、學費",
-  "tipLabel": "先看日期",
-  "tip": "SP、TP、NP 的 UEC 申請在 2027 年 1 月；大學各有截止日。",
+  "tipLabel": "先看成績",
+  "tip": "成績一般的，展開「預科基礎」「私立文憑」；理工學院 1 月申請。",
   "groupTitle": "全部項目",
   "tabs": [
    {
     "id": "school",
     "label": "院校"
+   },
+   {
+    "id": "pei",
+    "label": "私立"
    },
    {
     "id": "apply",
@@ -49,8 +53,36 @@
     "id": "uni",
     "label": "公立大學",
     "desc": "直接讀本科",
-    "heroNote": "NTU、NUS、SUTD",
+    "heroNote": "六所公立",
     "anchor": "sec-uni"
+   },
+   {
+    "id": "arts",
+    "label": "藝術學院",
+    "desc": "兩所藝術院校",
+    "heroNote": "NAFA、LASALLE",
+    "anchor": "sec-arts"
+   },
+   {
+    "id": "ite",
+    "label": "工藝教育",
+    "desc": "職業技術",
+    "heroNote": "不收國際生",
+    "anchor": "sec-ite"
+   },
+   {
+    "id": "base",
+    "label": "預科基礎",
+    "desc": "成績一般先讀",
+    "heroNote": "門檻最低",
+    "anchor": "sec-base"
+   },
+   {
+    "id": "dip",
+    "label": "私立文憑",
+    "desc": "可銜接學位",
+    "heroNote": "十多所",
+    "anchor": "sec-dip"
    },
    {
     "id": "choose",
@@ -186,7 +218,7 @@
     "region": "新加坡",
     "title": "公立本科",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>Nanyang Technological University</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">現已開放；上屆 1/20 截止</dd><dt>要求</dt><dd class=\"ap-score\">UEC 高中各科良好，含英文及華文或馬來文</dd><dt>其他</dt><dd>美術、技術、電腦科不計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文商組不能報工程、電腦和多數理科。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>Nanyang Technological University</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">2026/10/15–2027/1/20（第三方）</dd><dt>要求</dt><dd class=\"ap-score\">UEC 高中各科良好，含英文及華文或馬來文</dd><dt>其他</dt><dd>美術、技術、電腦科不計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文商組不能報工程、電腦和多數理科。</p>",
     "more": "<p>醫科及要求高中數學的課程須有高級數學（一）（二）。結果預計 2027 年 4 月至 7 月。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications/malaysia-uec\" target=\"_blank\" rel=\"noopener\">NTU：UEC 入學要求</a></li><li><a href=\"https://www.ntu.edu.sg/admissions/undergraduate/important-dates\" target=\"_blank\" rel=\"noopener\">NTU：重要日期</a></li></ul>",
     "primary": {
      "label": "官方說明",
@@ -204,7 +236,7 @@
     "region": "新加坡",
     "title": "公立本科",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>National University of Singapore</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">以官網為準（上屆至 2/23）</dd><dt>要求</dt><dd class=\"ap-score\">看 UEC 要求頁及課程先修科</dd><dt>其他</dt><dd>至少 12 年普通教育</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>另要看英文成績要求。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>National University of Singapore</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">2026/12/16–2027/2/17（第三方）</dd><dt>要求</dt><dd class=\"ap-score\">看 UEC 要求頁及課程先修科</dd><dt>其他</dt><dd>至少 12 年普通教育</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>另要看英文成績要求。</p>",
     "more": "<p>上一屆國際學歷申請期為 2025 年 12 月 3 日至 2026 年 2 月 23 日。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.nus.edu.sg/oam/admissions/international-qualifications-for-foreigners\" target=\"_blank\" rel=\"noopener\">NUS：國際學歷申請</a></li></ul>",
     "primary": {
      "label": "官方說明",
@@ -222,7 +254,7 @@
     "region": "新加坡",
     "title": "公立本科",
     "chips": [],
-    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科技設計大學 <i>Singapore University of Technology and Design</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">以官網公布為準</dd><dt>要求</dt><dd class=\"ap-score\">12 年普通教育；收 UEC</dd><dt>其他</dt><dd>入圍者考大學入學試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏工程和設計，理科生看。</p>",
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科技設計大學 <i>Singapore University of Technology and Design</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">2027/1/4–3/5（第三方）</dd><dt>要求</dt><dd class=\"ap-score\">12 年普通教育；收 UEC</dd><dt>其他</dt><dd>入圍者考大學入學試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏工程和設計，理科生看。</p>",
     "more": "<p>UEC 屬其他國際學歷類別，入圍者須考 SUTD 入學試。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications\" target=\"_blank\" rel=\"noopener\">SUTD：其他國際學歷</a></li></ul>",
     "primary": {
      "label": "官方說明",
@@ -417,6 +449,550 @@
     "secondary": {
      "label": "評估報價",
      "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "school",
+    "id": "smu",
+    "region": "新加坡",
+    "title": "公立本科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡管理大學 <i>Singapore Management University</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">2026/11/16–2027/3/19</dd><dt>要求</dt><dd class=\"ap-score\">看官網學歷要求</dd><dt>其他</dt><dd>入圍者面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏商、經、法、資訊。</p>",
+    "more": "<p>2027 學年申請期 2026 年 11 月 16 日至 2027 年 3 月 19 日；結果 2 至 7 月電郵通知。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://admissions.smu.edu.sg/admissions-requirements/important-dates\" target=\"_blank\" rel=\"noopener\">SMU：重要日期</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.smu.edu.sg/admissions-requirements/important-dates"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "school",
+    "id": "sit",
+    "region": "新加坡",
+    "title": "公立本科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡理工大學 <i>Singapore Institute of Technology</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">2027/1/6–3/19（第三方）</dd><dt>要求</dt><dd class=\"ap-score\">看各課程要求</dd><dt>其他</dt><dd>注重實習應用</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>應用型本科，工程、護理、資訊。</p>",
+    "more": "<p>日期取自第三方整理，遞交前以校方公布為準。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.uni2study.com/articles/singapore-university-application-dates-international-applicants\" target=\"_blank\" rel=\"noopener\">整理頁：2027 申請期</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.uni2study.com/articles/singapore-university-application-dates-international-applicants"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "school",
+    "id": "suss",
+    "region": "新加坡",
+    "title": "公立本科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新躍社科大學 <i>Singapore University of Social Sciences</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">2027 年 7 月班已開放</dd><dt>要求</dt><dd class=\"ap-score\">看官網學歷要求</dd><dt>其他</dt><dd>有面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>社科、商科、社工、法律。</p>",
+    "more": "<p>2027 年 7 月入學的申請由 2026 年 11 月起；上一屆為 11 月 19 日至 3 月 19 日。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.suss.edu.sg/full-time-undergraduate/how-to-apply\" target=\"_blank\" rel=\"noopener\">SUSS：如何申請</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.suss.edu.sg/full-time-undergraduate/how-to-apply"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "arts",
+    "tab": "school",
+    "id": "a-nafa",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "南洋藝術學院",
+    "zh": "南洋藝術學院",
+    "en": "Nanyang Academy of Fine Arts",
+    "prog": "美術、設計、表演藝術文憑",
+    "fee": "約 S$14,350–16,100／年（東盟全費，2027）",
+    "len": "3 年",
+    "req": "作品集或入學試；英文達標",
+    "tag": "藝術文憑",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.nafa.edu.sg/admissions/fees/diploma/programme-fees"
+   },
+   {
+    "group": "arts",
+    "tab": "school",
+    "id": "a-lasalle",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "拉薩爾藝術學院",
+    "zh": "拉薩爾藝術學院",
+    "en": "LASALLE College of the Arts",
+    "prog": "美術、設計、媒體、音樂文憑",
+    "fee": "全費 S$24,973／年；津貼後 S$10,740（2024）",
+    "len": "3 年",
+    "req": "作品集；2027/1/25 前交（音樂 2/28）",
+    "tag": "藝術文憑",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.lasalle.edu.sg/admissions/diploma-admissions/fees"
+   },
+   {
+    "group": "ite",
+    "tab": "school",
+    "id": "i-ite",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "工藝教育學院",
+    "zh": "工藝教育學院",
+    "en": "Institute of Technical Education",
+    "prog": "職業技術課程 Nitec",
+    "fee": "不適用",
+    "len": "—",
+    "req": "不收持外國學歷的國際生",
+    "tag": "不能報",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.ite.edu.sg/admissions/full-time-courses/other-qualifications"
+   },
+   {
+    "group": "base",
+    "tab": "pei",
+    "id": "b-mdis",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "管理發展學院",
+    "zh": "管理發展學院",
+    "en": "MDIS",
+    "prog": "國際預科文憑 Foundation Diploma",
+    "fee": "S$6,049.50（時裝方向全日制）",
+    "len": "6 個月起",
+    "req": "10 年教育；雅思 5.5 或校內英文試",
+    "tag": "門檻低",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.mdis.edu.sg/international-foundation-diploma-in-stema-fashion-design"
+   },
+   {
+    "group": "base",
+    "tab": "pei",
+    "id": "b-kaplan",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "楷博高等教育",
+    "zh": "楷博高等教育",
+    "en": "Kaplan Singapore",
+    "prog": "預科文憑 Foundation Diploma",
+    "fee": "約 S$7,553.70（2026 國際生總費）",
+    "len": "6 個月",
+    "req": "按課程；英文達標",
+    "tag": "門檻低",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.kaplan.com.sg/academic-levels/diplomas-courses?versionb=1"
+   },
+   {
+    "group": "base",
+    "tab": "pei",
+    "id": "b-amity",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "阿米提學院",
+    "zh": "阿米提學院",
+    "en": "Amity Global Institute",
+    "prog": "預科文憑 Foundation Diploma",
+    "fee": "S$7,500＋雜費 S$1,080（未含稅）",
+    "len": "以官網為準",
+    "req": "16 歲；至少 1 科 O 水準；雅思 5.5",
+    "tag": "門檻低",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.amitysingapore.sg/courses/foundation-diploma/"
+   },
+   {
+    "group": "base",
+    "tab": "pei",
+    "id": "b-jcu",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "詹姆斯庫克",
+    "zh": "詹姆斯庫克",
+    "en": "James Cook University Singapore",
+    "prog": "大學預科 Foundation（含加長版）",
+    "fee": "S$19,075；加長版 S$25,745.80",
+    "len": "以官網為準",
+    "req": "未達本科直入者；英文達標",
+    "tag": "銜接本校",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.jcu.edu.sg/courses-and-study/fees"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-kaplan",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "楷博高等教育",
+    "zh": "楷博高等教育",
+    "en": "Kaplan Singapore",
+    "prog": "私立文憑（商、資訊、傳媒等）",
+    "fee": "約 S$17,254.70（2026 國際生總費）",
+    "len": "8 個月",
+    "req": "O 水準 3 科或同等",
+    "tag": "銜接學位",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.kaplan.com.sg/academic-levels/diplomas-courses?versionb=1"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-psb",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "博偉學院",
+    "zh": "博偉學院",
+    "en": "PSB Academy",
+    "prog": "文憑（商、資訊、工程、傳媒）",
+    "fee": "約 S$12,644–14,388（全程，第三方）",
+    "len": "約 12 個月",
+    "req": "16 歲；雅思 5.5",
+    "tag": "銜接學位",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-sim",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "新加坡管理學院",
+    "zh": "新加坡管理學院",
+    "en": "SIM Global Education",
+    "prog": "文憑（管理、會計、資訊等）",
+    "fee": "約 S$10,100–13,100（第三方）",
+    "len": "以官網為準",
+    "req": "高中程度；英文達標",
+    "tag": "銜接學位",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.sim.edu.sg"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-jcu",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "詹姆斯庫克",
+    "zh": "詹姆斯庫克",
+    "en": "James Cook University Singapore",
+    "prog": "高等教育文憑（商、資訊、心理）",
+    "fee": "S$23,631.20；心理 S$24,590.40",
+    "len": "以官網為準",
+    "req": "高中畢業未達直入；英文達標",
+    "tag": "銜接本科",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.jcu.edu.sg/courses-and-study/fees"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-curtin",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "科廷新加坡",
+    "zh": "科廷新加坡",
+    "en": "Curtin Singapore",
+    "prog": "大學文憑 Diploma（分兩階段）",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "雅思 5.5（單項 5.0）；藝術二階 6.0",
+    "tag": "銜接本科",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://curtin.edu.sg/how-to-apply/admission-criteria/english-prerequisites/"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-mdis",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "管理發展學院",
+    "zh": "管理發展學院",
+    "en": "MDIS",
+    "prog": "管理、傳媒、健康等文憑",
+    "fee": "健康管理 S$7,085；其他以官網為準",
+    "len": "管理約 7 個月",
+    "req": "雅思 5.5 或校內英文試",
+    "tag": "銜接學位",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.mdis.edu.sg/diploma-in-management-studies"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-tmc",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "智源教育學院",
+    "zh": "智源教育學院",
+    "en": "TMC Academy",
+    "prog": "文憑、高級文憑（商、資訊、傳媒）",
+    "fee": "按課程報價",
+    "len": "以官網為準",
+    "req": "16 歲起；部分須先讀預科",
+    "tag": "銜接學位",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.tmc.edu.sg/programmes/diploma-information-technology"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-shatec",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "新加坡酒店學院",
+    "zh": "新加坡酒店學院",
+    "en": "SHATEC",
+    "prog": "廚藝、烘焙、酒店文憑",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "17 歲；國際生 10 年教育",
+    "tag": "廚藝酒店",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    },
+    "href": "https://www.shatec.sg/international-diploma-in-culinary-arts/"
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-dim",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "第明思學院",
+    "zh": "第明思學院",
+    "en": "Dimensions International College",
+    "prog": "商、酒店、物流、心理文憑",
+    "fee": "約 S$6,800–9,500（第三方）",
+    "len": "8–14 個月",
+    "req": "按課程",
+    "tag": "費用較低",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-nim",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "南洋管理學院",
+    "zh": "南洋管理學院",
+    "en": "Nanyang Institute of Management",
+    "prog": "管理、物流文憑",
+    "fee": "約 S$9,592（管理，第三方）",
+    "len": "8 個月",
+    "req": "按課程",
+    "tag": "費用較低",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-erc",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "睿思學院",
+    "zh": "睿思學院",
+    "en": "ERC Institute",
+    "prog": "商、酒店、資訊文憑",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "按課程",
+    "tag": "私立文憑",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-eaim",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "東亞管理學院",
+    "zh": "東亞管理學院",
+    "en": "East Asia Institute of Management",
+    "prog": "商、酒店文憑及學位",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "按課程",
+    "tag": "私立文憑",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-raffles",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "萊佛士高等教育",
+    "zh": "萊佛士高等教育",
+    "en": "Raffles College of Higher Education",
+    "prog": "設計、商科文憑",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "按課程",
+    "tag": "設計商科",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "dip",
+    "tab": "pei",
+    "id": "p-auston",
+    "mini": true,
+    "loc": "新加坡 Singapore",
+    "region": "新加坡",
+    "title": "奧斯頓學院",
+    "zh": "奧斯頓學院",
+    "en": "Auston Institute of Management",
+    "prog": "工程、資訊文憑",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "按課程",
+    "tag": "工科",
+    "chips": [],
+    "desc": "",
+    "xlink": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "choose",
+    "tab": "apply",
+    "id": "c-private",
+    "region": "新加坡",
+    "title": "私立須知",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">路線比較 <i>Guide</i></span><span class=\"ap-qs\">須知</span></p><p class=\"ap-en\">報私立前先看</p><div class=\"ap-tags\"><span>核認證</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>認證</dt><dd>查 EduTrust 是否有效</dd><dt>打工</dt><dd class=\"ap-no\">學生准證一般不准打工</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學位由合作大學頒發，先查僱主認不認。</p>",
+    "more": "<p>持學生准證的國際學生一般不得打工，以移民局規定為準。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.jcu.edu.sg/courses-and-study/fees\" target=\"_blank\" rel=\"noopener\">JCU：學費及准證說明</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.jcu.edu.sg/courses-and-study/fees"
     }
    }
   ],
