@@ -17,8 +17,9 @@ const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${titl
 module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'hungary-scholarship-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
 <header class="em-heading"><div><p class="em-kicker">OTC · 2027 入學</p><h1>${a.name}<span>Stipendium Hungaricum</span></h1></div><a class="em-catalogue" href="https://stipendiumhungaricum.hu/apply/" target="_blank" rel="noopener">官方申請指南 ↗</a></header>
-<p class="em-intro">英授碩士選校參考；可選課程依派出方及 2027/28 官方名單確認。</p>
+<p class="em-intro">英授碩士與博士申請參考；可選課程依派出方及 2027/28 官方名單確認。</p>
 ${a.chinaEligibilityHtml}
+${a.doctoralHtml}
 <div class="em-controls"><div class="em-tabs" role="group" aria-label="學科篩選"><button type="button" data-subject="all" aria-pressed="true">全部</button><button type="button" data-subject="environment" aria-pressed="false">環境工程</button><button type="button" data-subject="engineering" aria-pressed="false">電腦與數據</button></div><input id="em-search" type="search" aria-label="搜尋項目" placeholder="項目、國家、專業"></div>
 <div class="em-refine"><select id="em-fund" aria-label="資助類型"><option value="all">SH 資助資格待核對</option></select><select id="em-status" aria-label="申請狀態"><option value="all">全部申請狀態</option><option value="upcoming">派出方資格待核對</option></select><button type="button" id="em-reset">清除篩選</button></div>
 <p class="em-tip"><strong>2027/28 已開放｜1月15日14:00 CET截止</strong> 獲獎免學費，另有生活及住宿支援；仍須自備差額。獎學金不是「零開支」，英語要求依課程。</p>

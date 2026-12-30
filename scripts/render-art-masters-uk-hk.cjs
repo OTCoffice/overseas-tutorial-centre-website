@@ -90,7 +90,7 @@ const directory = renderFoldDirectory({ title: '課程目錄', subtitle: `${rows
   .replace('<main class="cd fd" id="directory">', '<section class="cd fd" id="directory" aria-label="課程目錄">').replace('</main><script>', '</section><script>');
 const resources = `<div class="art-resources">
 <section id="sec-cmp" aria-labelledby="art-compare"><h2 id="art-compare">選校與學歷認可</h2>
-${a.comparisons.map(c=>`<details id="${esc(c.id)}"><summary>${esc(c.label)}</summary><div>${c.intro || ''}${c.more}</div></details>`).join('\n')}</section>
+${a.comparisons.map(c=>`<details id="${esc(c.id)}"${c.open ? ' open' : ''}><summary>${esc(c.label)}</summary><div>${c.intro || ''}${c.more}</div></details>`).join('\n')}</section>
 <section id="sec-svc" aria-labelledby="art-services"><h2 id="art-services">OTC 申請服務</h2>
 ${a.services.map(c=>`<a id="${esc(c.id)}" href="${esc(c.primary.href)}">${esc(c.label)} <span aria-hidden="true">→</span></a>`).join('\n')}</section>
 </div><a class="art-return" href="#directory">返回課程目錄 ↑</a>`;
