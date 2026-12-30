@@ -1,0 +1,425 @@
+{
+ "route": "/zh/services/singapore-uec/",
+ "file": "zh/services/singapore-uec/index.html",
+ "slug": "singapore-uec",
+ "titleZh": "新加坡升學｜UEC 獨中生申請新加坡理工學院與大學：日期、要求、學費津貼｜海外督導 OTC",
+ "summaryZh": "馬來西亞 UEC 獨中生升讀新加坡：五所理工學院及南大、國大、科技設計大學的申請日期與要求，學費津貼和三年工作義務。",
+ "shareImageZh": "/assets/social/singapore-uec-share-20261230.png",
+ "socialImageVersion": "v=20261230-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "獅城升學",
+ "checked": "2026-12-30",
+ "path": "/zh/services/singapore-uec/",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "UEC 申請新加坡理工學院與公立大學；2027 年 4 月入學。",
+  "searchPlaceholder": "院校、日期、學費",
+  "tipLabel": "先看日期",
+  "tip": "SP、TP、NP 的 UEC 申請在 2027 年 1 月；大學各有截止日。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "school",
+    "label": "院校"
+   },
+   {
+    "id": "apply",
+    "label": "申請"
+   },
+   {
+    "id": "cost",
+    "label": "費用"
+   },
+   {
+    "id": "svc",
+    "label": "代辦"
+   }
+  ],
+  "groups": [
+   {
+    "id": "poly",
+    "label": "理工學院",
+    "desc": "五所公立理工",
+    "heroNote": "SP、TP、NP 等",
+    "anchor": "sec-poly"
+   },
+   {
+    "id": "uni",
+    "label": "公立大學",
+    "desc": "直接讀本科",
+    "heroNote": "NTU、NUS、SUTD",
+    "anchor": "sec-uni"
+   },
+   {
+    "id": "choose",
+    "label": "路線選擇",
+    "desc": "理工還是大學",
+    "heroNote": "四個問題",
+    "anchor": "sec-choose"
+   },
+   {
+    "id": "prep",
+    "label": "申請準備",
+    "desc": "文件、英文、志願",
+    "heroNote": "文件與英文",
+    "anchor": "sec-prep"
+   },
+   {
+    "id": "time",
+    "label": "時間安排",
+    "desc": "2027 年 4 月入學",
+    "heroNote": "一月至七月",
+    "anchor": "sec-time"
+   },
+   {
+    "id": "fee",
+    "label": "學費津貼",
+    "desc": "津貼與服務義務",
+    "heroNote": "津貼與約束",
+    "anchor": "sec-fee"
+   },
+   {
+    "id": "svc",
+    "label": "代辦項目",
+    "desc": "OTC 協助範圍",
+    "heroNote": "選校、網申、文書",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "poly",
+    "tab": "school",
+    "id": "sp",
+    "region": "新加坡",
+    "title": "理工文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡理工學院 <i>Singapore Polytechnic</i></span><span class=\"ap-qs\">公立理工</span></p><p class=\"ap-en\">全日制文憑 Diploma</p><div class=\"ap-tags\"><span>直招 DAE</span><span>3 年為主</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>UEC 出願</dt><dd class=\"ap-score\">2027 年 1 月初</dd><dt>要求</dt><dd class=\"ap-score\">看各文憑課程頁</dd><dt>入學試</dt><dd>以課程頁為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>成績公布即開放，盡早交。</p>",
+    "more": "<p>UEC 申請人 2027 年 1 月初申請，4 月入學結果 3 月 31 日前電郵通知。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.sp.edu.sg/admissions/guides/direct-admissions-exercise\" target=\"_blank\" rel=\"noopener\">SP：直接招生 DAE</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sp.edu.sg/admissions/guides/direct-admissions-exercise"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "poly",
+    "tab": "school",
+    "id": "tp",
+    "region": "新加坡",
+    "title": "理工文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">淡馬錫理工學院 <i>Temasek Polytechnic</i></span><span class=\"ap-qs\">公立理工</span></p><p class=\"ap-en\">全日制文憑 Diploma</p><div class=\"ap-tags\"><span>直招 DAE</span><span>3 年為主</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>UEC 出願</dt><dd class=\"ap-score\">2027 年 1 月</dd><dt>要求</dt><dd class=\"ap-score\">最低要求比照 O-Level</dd><dt>入學試</dt><dd>UEC 免考</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最多填 3 個課程，只會拿到 1 個錄取。</p>",
+    "more": "<p>交 UEC 成績單；非英文須附公證譯本。結果 2027 年 3 月 31 日前公布。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.tp.edu.sg/admissions-and-finance/application-guide-for-prospective-students/foreign-international-qualifications-dae.html\" target=\"_blank\" rel=\"noopener\">TP：國際學歷 DAE</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tp.edu.sg/admissions-and-finance/application-guide-for-prospective-students/foreign-international-qualifications-dae.html"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "poly",
+    "tab": "school",
+    "id": "np",
+    "region": "新加坡",
+    "title": "理工文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">義安理工學院 <i>Ngee Ann Polytechnic</i></span><span class=\"ap-qs\">公立理工</span></p><p class=\"ap-en\">全日制文憑 Diploma</p><div class=\"ap-tags\"><span>直招 DAE</span><span>3 年為主</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>UEC 出願</dt><dd class=\"ap-score\">2027 年 1 月</dd><dt>要求</dt><dd class=\"ap-score\">按課程最低要求對照科目</dd><dt>入學試</dt><dd>UEC 免考</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最多填 3 個志願。</p>",
+    "more": "<p>UEC 申請期 2027 年 1 月，結果 3 月 31 日前公布。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.np.edu.sg/admissions-enrolment/guide-for-prospective-students/international-qualification-holder\" target=\"_blank\" rel=\"noopener\">NP：國際學歷持有人</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.np.edu.sg/admissions-enrolment/guide-for-prospective-students/international-qualification-holder"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "poly",
+    "tab": "school",
+    "id": "nyp",
+    "region": "新加坡",
+    "title": "理工文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工學院 <i>Nanyang Polytechnic</i></span><span class=\"ap-qs\">公立理工</span></p><p class=\"ap-en\">全日制文憑 Diploma</p><div class=\"ap-tags\"><span>直招 DAE</span><span>3 年為主</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>UEC 出願</dt><dd>以官網公布為準</dd><dt>要求</dt><dd class=\"ap-score\">須達課程最低要求</dd><dt>入學試</dt><dd>可能面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日期未核到，1 月先上官網看。</p>",
+    "more": "<p>UEC 可經直接招生申請，入圍者可能需要面試。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.nyp.edu.sg/student/study/admissions/international-qualification/dae\" target=\"_blank\" rel=\"noopener\">NYP：國際學歷 DAE</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyp.edu.sg/student/study/admissions/international-qualification/dae"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "poly",
+    "tab": "school",
+    "id": "rp",
+    "region": "新加坡",
+    "title": "理工文憑",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">共和理工學院 <i>Republic Polytechnic</i></span><span class=\"ap-qs\">公立理工</span></p><p class=\"ap-en\">全日制文憑 Diploma</p><div class=\"ap-tags\"><span>直招 DAE</span><span>3 年為主</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>UEC 出願</dt><dd>2026/10/19–30（已過）</dd><dt>要求</dt><dd class=\"ap-score\">按招生頁</dd><dt>入學試</dt><dd>見招生頁</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日期表把一般國際學歷放在十月窗口，想報先向學校確認。</p>",
+    "more": "<p>招生頁列明 SPM 另有 2027 年 3 月 15–19 日窗口（只限已有正式成績者）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.rp.edu.sg/admissions/guides/other-qualifications/\" target=\"_blank\" rel=\"noopener\">RP：其他學歷申請</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.rp.edu.sg/admissions/guides/other-qualifications/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "school",
+    "id": "ntu",
+    "region": "新加坡",
+    "title": "公立本科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">南洋理工大學 <i>Nanyang Technological University</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">現已開放；上屆 1/20 截止</dd><dt>要求</dt><dd class=\"ap-score\">UEC 高中各科良好，含英文及華文或馬來文</dd><dt>其他</dt><dd>美術、技術、電腦科不計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文商組不能報工程、電腦和多數理科。</p>",
+    "more": "<p>醫科及要求高中數學的課程須有高級數學（一）（二）。結果預計 2027 年 4 月至 7 月。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications/malaysia-uec\" target=\"_blank\" rel=\"noopener\">NTU：UEC 入學要求</a></li><li><a href=\"https://www.ntu.edu.sg/admissions/undergraduate/important-dates\" target=\"_blank\" rel=\"noopener\">NTU：重要日期</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications/malaysia-uec"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "school",
+    "id": "nus",
+    "region": "新加坡",
+    "title": "公立本科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">新加坡國立大學 <i>National University of Singapore</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">以官網為準（上屆至 2/23）</dd><dt>要求</dt><dd class=\"ap-score\">看 UEC 要求頁及課程先修科</dd><dt>其他</dt><dd>至少 12 年普通教育</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>另要看英文成績要求。</p>",
+    "more": "<p>上一屆國際學歷申請期為 2025 年 12 月 3 日至 2026 年 2 月 23 日。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.nus.edu.sg/oam/admissions/international-qualifications-for-foreigners\" target=\"_blank\" rel=\"noopener\">NUS：國際學歷申請</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nus.edu.sg/oam/admissions/international-qualifications-for-foreigners"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "uni",
+    "tab": "school",
+    "id": "sutd",
+    "region": "新加坡",
+    "title": "公立本科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">科技設計大學 <i>Singapore University of Technology and Design</i></span><span class=\"ap-qs\">公立大學</span></p><p class=\"ap-en\">學士學位 Bachelor</p><div class=\"ap-tags\"><span>直接讀本科</span><span>競爭大</span></div><div class=\"ap-g\"><b>申請要點</b><dl><dt>出願</dt><dd class=\"ap-score\">以官網公布為準</dd><dt>要求</dt><dd class=\"ap-score\">12 年普通教育；收 UEC</dd><dt>其他</dt><dd>入圍者考大學入學試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏工程和設計，理科生看。</p>",
+    "more": "<p>UEC 屬其他國際學歷類別，入圍者須考 SUTD 入學試。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications\" target=\"_blank\" rel=\"noopener\">SUTD：其他國際學歷</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sutd.edu.sg/admissions/undergraduate/other-international-qualifications"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "choose",
+    "tab": "apply",
+    "id": "c-poly",
+    "region": "新加坡",
+    "title": "先讀理工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">路線比較 <i>Guide</i></span><span class=\"ap-qs\">須知</span></p><p class=\"ap-en\">理工文憑</p><div class=\"ap-tags\"><span>動手實作</span><span>可再升大</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>適合</dt><dd>成績中等、想早點學專業</dd><dt>之後</dt><dd>工作，或憑文憑申請大學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>文憑約三年，再讀大學總時間較長。</p>"
+   },
+   {
+    "group": "choose",
+    "tab": "apply",
+    "id": "c-uni",
+    "region": "新加坡",
+    "title": "直讀大學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">路線比較 <i>Guide</i></span><span class=\"ap-qs\">須知</span></p><p class=\"ap-en\">本科學位</p><div class=\"ap-tags\"><span>成績要高</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>適合</dt><dd>UEC 多科成績好</dd><dt>注意</dt><dd>熱門科系競爭大</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大學和理工能同時準備，不必二選一。</p>"
+   },
+   {
+    "group": "choose",
+    "tab": "apply",
+    "id": "c-group",
+    "region": "新加坡",
+    "title": "看清文理",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">路線比較 <i>Guide</i></span><span class=\"ap-qs\">須知</span></p><p class=\"ap-en\">文理組限制</p><div class=\"ap-tags\"><span>選科</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>理科組</dt><dd>工程、理科、電腦選擇多</dd><dt>文商組</dt><dd class=\"ap-no\">NTU 工程及電腦相關不收</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看高中組別，再挑課程。</p>",
+    "more": "<p>文商組 UEC 申請人不符合工程、大部分理科、電腦及人工智能相關課程的資格。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications/malaysia-uec\" target=\"_blank\" rel=\"noopener\">NTU：UEC 入學要求</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ntu.edu.sg/admissions/undergraduate/admission-guide/international-qualifications/malaysia-uec"
+    }
+   },
+   {
+    "group": "choose",
+    "tab": "apply",
+    "id": "c-back",
+    "region": "新加坡",
+    "title": "準備後備",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">路線比較 <i>Guide</i></span><span class=\"ap-qs\">須知</span></p><p class=\"ap-en\">兩手準備</p><div class=\"ap-tags\"><span>保底</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>新加坡</dt><dd>私立院校另有入學時間</dd><dt>馬來西亞</dt><dd>本地大學及分校</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>理工結果三月底才出，後備要先想好。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "apply",
+    "id": "d-result",
+    "region": "新加坡",
+    "title": "成績文件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請準備 <i>Prepare</i></span><span class=\"ap-qs\">準備</span></p><p class=\"ap-en\">成績單</p><div class=\"ap-tags\"><span>清單</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>UEC</dt><dd>成績單，列滿分及評級制度</dd><dt>翻譯</dt><dd>非英文須公證英譯</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拿到成績當週就掃描好。</p>",
+    "more": "<p>成績單應顯示各科滿分及評分制度；非英文須附公證英文譯本。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.tp.edu.sg/admissions-and-finance/application-guide-for-prospective-students/foreign-international-qualifications-dae.html\" target=\"_blank\" rel=\"noopener\">TP：所需文件</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tp.edu.sg/admissions-and-finance/application-guide-for-prospective-students/foreign-international-qualifications-dae.html"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "apply",
+    "id": "d-english",
+    "region": "新加坡",
+    "title": "英文要求",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請準備 <i>Prepare</i></span><span class=\"ap-qs\">準備</span></p><p class=\"ap-en\">英文</p><div class=\"ap-tags\"><span>清單</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>理工</dt><dd>按課程最低要求</dd><dt>大學</dt><dd>按各校英文要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>UEC 英文偏弱的，先查清要不要另考。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "apply",
+    "id": "d-choice",
+    "region": "新加坡",
+    "title": "志願排序",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">申請準備 <i>Prepare</i></span><span class=\"ap-qs\">準備</span></p><p class=\"ap-en\">填志願</p><div class=\"ap-tags\"><span>清單</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>TP</dt><dd>最多 3 個</dd><dt>NP</dt><dd>最多 3 個</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只發一個錄取，順序要想清楚。</p>",
+    "more": "<p>最多選 3 個課程，錄取者只獲一個名額。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.tp.edu.sg/admissions-and-finance/application-guide-for-prospective-students/foreign-international-qualifications-dae.html\" target=\"_blank\" rel=\"noopener\">TP：國際學歷 DAE</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tp.edu.sg/admissions-and-finance/application-guide-for-prospective-students/foreign-international-qualifications-dae.html"
+    }
+   },
+   {
+    "group": "time",
+    "tab": "apply",
+    "id": "t-jan",
+    "region": "新加坡",
+    "title": "一月出願",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 4 月入學 <i>Timeline</i></span><span class=\"ap-qs\">時間</span></p><p class=\"ap-en\">2027 年 1 月</p><div class=\"ap-tags\"><span>時間線</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>理工</dt><dd>SP、TP、NP 申請</dd><dt>大學</dt><dd>NTU、NUS 按各自日期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一月是最要緊的一個月。</p>"
+   },
+   {
+    "group": "time",
+    "tab": "apply",
+    "id": "t-mar",
+    "region": "新加坡",
+    "title": "三月放榜",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 4 月入學 <i>Timeline</i></span><span class=\"ap-qs\">時間</span></p><p class=\"ap-en\">2027 年 3 月</p><div class=\"ap-tags\"><span>時間線</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>理工</dt><dd>3 月 31 日前出結果</dd><dt>做</dt><dd>看電郵、按期接受</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>過期不接受等於放棄。</p>"
+   },
+   {
+    "group": "time",
+    "tab": "apply",
+    "id": "t-apr",
+    "region": "新加坡",
+    "title": "四月以後",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2027 年 4 月入學 <i>Timeline</i></span><span class=\"ap-qs\">時間</span></p><p class=\"ap-en\">2027 年 4–7 月</p><div class=\"ap-tags\"><span>時間線</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>理工</dt><dd>4 月開學</dd><dt>大學</dt><dd>結果約 4–7 月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學生准證按學校指示辦理。</p>"
+   },
+   {
+    "group": "fee",
+    "tab": "cost",
+    "id": "f-np",
+    "region": "新加坡",
+    "title": "理工學費",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學費與資助 <i>Fees</i></span><span class=\"ap-qs\">費用</span></p><p class=\"ap-en\">義安理工文憑</p><div class=\"ap-tags\"><span>有津貼</span></div><div class=\"ap-g\"><b>金額與條件</b><dl><dt>東盟學生</dt><dd class=\"ap-fee\">每年 S$12,558（非護理，含雜費）</dd><dt>條件</dt><dd>已接受教育部學費津貼</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2026 年入學價，2027 年以學校公布為準。</p>",
+    "more": "<p>2026 年入學、領取學費津貼的東盟學生，非護理文憑每年 S$12,558；護理 S$12,526.40。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://np.edu.sg/admissions-enrolment/academic-matters/course-fees\" target=\"_blank\" rel=\"noopener\">NP：學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://np.edu.sg/admissions-enrolment/academic-matters/course-fees"
+    }
+   },
+   {
+    "group": "fee",
+    "tab": "cost",
+    "id": "f-tg",
+    "region": "新加坡",
+    "title": "學費津貼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學費與資助 <i>Fees</i></span><span class=\"ap-qs\">費用</span></p><p class=\"ap-en\">教育部津貼</p><div class=\"ap-tags\"><span>服務 3 年</span></div><div class=\"ap-g\"><b>金額與條件</b><dl><dt>好處</dt><dd>學費大幅降低</dd><dt>代價</dt><dd class=\"ap-score\">畢業後在新加坡公司工作 3 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽約前想清楚，毀約要賠。</p>",
+    "more": "<p>接受津貼的國際學生須簽約，畢業後為新加坡機構工作 3 年。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.nyp.edu.sg/student/study/financial-matters/fees\" target=\"_blank\" rel=\"noopener\">NYP：學費與服務義務</a></li><li><a href=\"https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees\" target=\"_blank\" rel=\"noopener\">NTU：學費與津貼</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.nyp.edu.sg/student/study/financial-matters/fees"
+    }
+   },
+   {
+    "group": "fee",
+    "tab": "cost",
+    "id": "f-no",
+    "region": "新加坡",
+    "title": "不領津貼",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學費與資助 <i>Fees</i></span><span class=\"ap-qs\">費用</span></p><p class=\"ap-en\">全額學費</p><div class=\"ap-tags\"><span>無約束</span></div><div class=\"ap-g\"><b>金額與條件</b><dl><dt>學費</dt><dd>另按全額計，以學校公布為準</dd><dt>自由</dt><dd>不受 3 年工作約束</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>打算畢業即回國的，先比較兩種算法。</p>",
+    "more": "<p>不接受或未簽津貼契約的國際學生須付全費。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.sp.edu.sg/admissions/course-fees\" target=\"_blank\" rel=\"noopener\">SP：文憑學費</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.sp.edu.sg/admissions/course-fees"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-plan",
+    "region": "新加坡",
+    "title": "選校選科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 OTC <i>Service</i></span><span class=\"ap-qs\">代辦</span></p><p class=\"ap-en\">按成績定位</p><div class=\"ap-tags\"><span>評估報價</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>我們做</dt><dd>按成績、組別、預算列院校和課程</dd><dt>要提供</dt><dd>成績單、想讀方向、預算</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>免費初步評估。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-apply",
+    "region": "新加坡",
+    "title": "網申代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 OTC <i>Service</i></span><span class=\"ap-qs\">代辦</span></p><p class=\"ap-en\">理工及大學申請</p><div class=\"ap-tags\"><span>評估報價</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>我們做</dt><dd>整理文件、填表、核對期限</dd><dt>不做</dt><dd>不保證錄取</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未滿 18 歲請家長一起確認。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-doc",
+    "region": "新加坡",
+    "title": "文書面試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 OTC <i>Service</i></span><span class=\"ap-qs\">代辦</span></p><p class=\"ap-en\">陳述與面試</p><div class=\"ap-tags\"><span>評估報價</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>我們做</dt><dd>個人陳述修改、面試練習</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>校方報名費、學費另付。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>日期、要求及學費以各校當年公布為準。核對：2026-12-30。OTC 提供選校、申請及文書協助，費用評估報價，不保證錄取結果。</p>"
+ }
+}
