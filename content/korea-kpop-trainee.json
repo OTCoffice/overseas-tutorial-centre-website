@@ -1,0 +1,982 @@
+{
+ "slug": "korea-kpop-trainee",
+ "path": "/zh/services/korea-kpop-trainee/",
+ "name": "韓國練習生",
+ "sub": "台灣選科・韓國升學・甄選・簽約防詐",
+ "summary": "想當韓國練習生怎麼準備：台灣華岡藝校等演藝科系怎麼選、韓國藝高與大學、韓語學習、經紀公司甄選、合約與簽證、防詐重點。",
+ "audience": "想走韓國練習生路線的國中、高中生及家長。",
+ "items": [
+  [
+   "免費初評",
+   "看年齡、程度、預算。"
+  ],
+  [
+   "選校選科",
+   "台灣科系與韓國院校。"
+  ],
+  [
+   "升學代辦",
+   "韓國院校申請與文件。"
+  ],
+  [
+   "合約整理",
+   "重點條款中文整理。"
+  ]
+ ],
+ "materials": "年級、成績單、學舞或學唱年資、韓文程度、預算；未滿 18 歲由家長提供。",
+ "english": "K-POP TRAINEE PATHWAYS",
+ "line": "School · Audition · Contract",
+ "related": "/zh/services/korea-undergraduate-application/",
+ "relatedName": "韓國本科",
+ "titleZh": "韓國練習生怎麼準備｜華岡藝校選科、韓國藝高大學、甄選、合約防詐｜海外督導 OTC",
+ "shareImageZh": "/assets/social/korea-kpop-trainee-share-20261230.png",
+ "socialImageVersion": "v=20261230-1",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "updated": "2026-12-30",
+ "feeScope": "初評免費；合作院校免費代辦。其他服務開始前書面列明內容與費用。",
+ "thirdPartyCosts": "學費、考試費、營隊費、機票住宿、簽證費及翻譯公證由本人支付。",
+ "outcomes": "甄選、簽約由經紀公司決定；錄取由院校決定；簽證由韓國機關審批。OTC 不保證出道。",
+ "intro": "先顧學籍，再拚甄選。台灣讀高中期間練舞、練唱、學韓文；收到通知先查公司、看合約。未滿 18 歲請家長一起看。",
+ "cards": [
+  [
+   "台灣選科",
+   "街舞組",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">華岡藝校舞蹈科 <i>HKA Dance</i></span><span class=\"ap-v ok\">主攻跳舞</span></p><p class=\"ap-en\">Street dance</p><div class=\"ap-tags\"><span>Hip-Hop</span><span>Locking</span><span>Urban</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>課程</dt><dd>Hip-Hop、Locking、New Jazz、Popping、Urban Dance</dd><dt>適合</dt><dd>舞蹈是最強項、想走舞擔</dd><dt>要補</dt><dd>歌唱與韓文另外安排</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想以舞蹈應考，這組最直接；分組依學校較早年度簡章，當年度課表先向學校確認。</p>",
+   {
+    "chips": [],
+    "group": "hka",
+    "primary": {
+     "label": "招生簡章",
+     "href": "https://jr.hs.ntnu.edu.tw/wp-content/uploads/2020/03/1583830834-632904052.pdf"
+    },
+    "more": "<p>想以舞蹈應考，這組最直接；分組依學校較早年度簡章，當年度課表先向學校確認。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "歌舞劇組",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">華岡藝校表演藝術科 <i>HKA Performing Arts</i></span><span class=\"ap-v ok\">唱跳兼修</span></p><p class=\"ap-en\">Musical theatre</p><div class=\"ap-tags\"><span>流行舞</span><span>流行歌唱</span><span>聲音開發</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>課程</dt><dd>爵士、踢踏、國標等舞蹈，加流行歌唱與聲音開發</dd><dt>適合</dt><dd>唱和跳都想練</dd><dt>要補</dt><dd>舞蹈強度靠課後加練</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想同時練唱跳的首選之一。</p>",
+   {
+    "chips": [],
+    "group": "hka",
+    "primary": {
+     "label": "招生簡章",
+     "href": "https://jr.hs.ntnu.edu.tw/wp-content/uploads/2020/03/1583830834-632904052.pdf"
+    },
+    "more": "<p>想同時練唱跳的首選之一。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "戲劇科",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">華岡藝校戲劇科 <i>HKA Drama</i></span><span class=\"ap-v tbd\">偏演員</span></p><p class=\"ap-en\">Acting and streaming</p><div class=\"ap-tags\"><span>表演</span><span>主持</span><span>配音</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>課程</dt><dd>創作性戲劇、街舞、主持、配音、歌唱等</dd><dt>適合</dt><dd>想走演員、主持、直播</dd><dt>要補</dt><dd>舞蹈時數另外加強</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>目標是偶像唱跳的話，先比較舞蹈科與表演藝術科。</p>",
+   {
+    "chips": [],
+    "group": "hka",
+    "primary": {
+     "label": "招生簡章",
+     "href": "https://jr.hs.ntnu.edu.tw/wp-content/uploads/2020/03/1583830834-632904052.pdf"
+    },
+    "more": "<p>目標是偶像唱跳的話，先比較舞蹈科與表演藝術科。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "古典舞組",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">華岡藝校舞蹈科 <i>HKA Classical</i></span><span class=\"ap-v tbd\">打基本功</span></p><p class=\"ap-en\">Ballet and Chinese dance</p><div class=\"ap-tags\"><span>芭蕾</span><span>現代舞</span><span>中國舞</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>課程</dt><dd>芭蕾、現代舞、中國舞、民間舞</dd><dt>適合</dt><dd>想升舞蹈大學、重視基本功</dd><dt>要補</dt><dd>流行舞風另外學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>基本功扎實，但舞風和偶像舞台不同。</p>",
+   {
+    "chips": [],
+    "group": "hka",
+    "primary": {
+     "label": "招生簡章",
+     "href": "https://jr.hs.ntnu.edu.tw/wp-content/uploads/2020/03/1583830834-632904052.pdf"
+    },
+    "more": "<p>基本功扎實，但舞風和偶像舞台不同。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "招生方式",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">華岡藝校 <i>Admissions</i></span><span class=\"ap-v ok\">看最新簡章</span></p><p class=\"ap-en\">How to get in</p><div class=\"ap-tags\"><span>預備生</span><span>特招</span><span>轉學考</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>管道</dt><dd>華藝預備生甄選、特色招生、免試入學、轉學考</dd><dt>準備</dt><dd>才藝影片、成績單、出缺勤紀錄</dd><dt>地點</dt><dd>台北士林；外縣市要考慮住宿</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>預備生甄選通常在寒假前後收件，國三前就要準備影片。</p>",
+   {
+    "chips": [],
+    "group": "hka",
+    "primary": {
+     "label": "學校官網",
+     "href": "https://www.hka.edu.tw/"
+    },
+    "more": "<p>預備生甄選通常在寒假前後收件，國三前就要準備影片。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "莊敬高職",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新北市 <i>Juang Jing</i></span><span class=\"ap-v ok\">演藝大科</span></p><p class=\"ap-en\">Performing arts dept</p><div class=\"ap-tags\"><span>街舞組</span><span>戲劇組</span><span>古典舞</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>科別</dt><dd>表演藝術科</dd><dt>分組</dt><dd>流行街舞、戲劇表演、古典舞蹈（依招生網站）</dd><dt>留意</dt><dd>網站稱有經紀公司到校甄選，名單逐年確認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>貼文下常被推薦的另一所；參觀時問清楚近一年到校甄選的公司。</p>",
+   {
+    "chips": [],
+    "group": "more",
+    "primary": {
+     "label": "學校官網",
+     "href": "https://www.jjvs.ntpc.edu.tw/department.php?type_id=10&ver=2015"
+    },
+    "more": "<p>貼文下常被推薦的另一所；參觀時問清楚近一年到校甄選的公司。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "育達高中",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">台北市 <i>Yu Da</i></span><span class=\"ap-v ok\">台北市區</span></p><p class=\"ap-en\">Variety, dance, drama</p><div class=\"ap-tags\"><span>綜藝</span><span>舞蹈</span><span>戲劇</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>科別</dt><dd>表演藝術科</dd><dt>方向</dt><dd>綜藝、舞蹈、戲劇</dd><dt>體驗</dt><dd>曾辦國中生 KPOP 街舞免費課程（2024）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國中生先參加體驗課，再決定報不報。</p>",
+   {
+    "chips": [],
+    "group": "more",
+    "primary": {
+     "label": "科系網頁",
+     "href": "https://web3.yudah.tp.edu.tw/art"
+    },
+    "more": "<p>國中生先參加體驗課，再決定報不報。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "南強工商",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">新北市 <i>Nan Chiang</i></span><span class=\"ap-v ok\">舞台經驗</span></p><p class=\"ap-en\">Performing arts dept</p><div class=\"ap-tags\"><span>舞蹈</span><span>戲劇</span><span>啦啦隊</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>科別</dt><dd>表演藝術科</dd><dt>特色</dt><dd>舞蹈、戲劇、啦啦隊比賽多</dd><dt>留意</dt><dd>韓文與唱歌訓練向學校問清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>重舞台與比賽經驗的學生可列入比較。</p>",
+   {
+    "chips": [],
+    "group": "more",
+    "primary": {
+     "label": "科系網頁",
+     "href": "http://art.ncvs.ntpc.edu.tw/"
+    },
+    "more": "<p>重舞台與比賽經驗的學生可列入比較。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "泰北高中",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">台北市 <i>Tai Pei</i></span><span class=\"ap-v tbd\">名額較少</span></p><p class=\"ap-en\">Performing arts dept</p><div class=\"ap-tags\"><span>特色招生</span><span>小名額</span><span>士林</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>科別</dt><dd>表演藝術科</dd><dt>名額</dt><dd>台北市 115 學年度特招表列約 10 名</dd><dt>報名</dt><dd>特色招生甄選入學</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可作備選；名額以當年度簡章為準。</p>",
+   {
+    "chips": [],
+    "group": "more",
+    "primary": {
+     "label": "招生一覽",
+     "href": "https://www.blsh.tp.edu.tw/uploads/1768385320047Lg3Wxxa9.pdf"
+    },
+    "more": "<p>可作備選；名額以當年度簡章為準。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "青年高中",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">台中市 <i>Youth Senior High</i></span><span class=\"ap-v ok\">中部選擇</span></p><p class=\"ap-en\">Street dance class</p><div class=\"ap-tags\"><span>街舞專班</span><span>MV 舞</span><span>古典組</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>科別</dt><dd>舞蹈科</dd><dt>分組</dt><dd>流行舞蹈／街舞專班、古典組</dd><dt>適合</dt><dd>中南部學生，不必北上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>中部想走街舞的學生先看這所。</p>",
+   {
+    "chips": [],
+    "group": "more",
+    "primary": {
+     "label": "科系網頁",
+     "href": "https://sites.google.com/gm.youth.tc.edu.tw/dance"
+    },
+    "more": "<p>中部想走街舞的學生先看這所。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "臺藝舞蹈",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣藝術大學 <i>NTUA Dance</i></span><span class=\"ap-v ok\">回台升學</span></p><p class=\"ap-en\">Dance degree</p><div class=\"ap-tags\"><span>大學</span><span>學測</span><span>術科</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>系別</dt><dd>舞蹈學系</dd><dt>方向</dt><dd>舞蹈表演、編創、教學</dd><dt>用途</dt><dd>練習生之外的穩定學歷路線</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>高中三年別只練舞，學測科目要顧。</p>",
+   {
+    "chips": [],
+    "group": "uni",
+    "primary": {
+     "label": "校系資料",
+     "href": "https://www.unews.com.tw/School/Department/27/774"
+    },
+    "more": "<p>高中三年別只練舞，學測科目要顧。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "文大舞蹈",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">中國文化大學 <i>PCCU Dance</i></span><span class=\"ap-v ok\">回台升學</span></p><p class=\"ap-en\">Dance degree</p><div class=\"ap-tags\"><span>大學</span><span>雙主修</span><span>出國演出</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>系別</dt><dd>舞蹈學系</dd><dt>課程</dt><dd>芭蕾、現代舞、中國舞主修</dd><dt>彈性</dt><dd>可修雙學位、輔系</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想保留轉向空間的學生可考慮。</p>",
+   {
+    "chips": [],
+    "group": "uni",
+    "primary": {
+     "label": "校系資料",
+     "href": "https://collego.edu.tw/Highschool/DepartmentIntro?dept_id=017073"
+    },
+    "more": "<p>想保留轉向空間的學生可考慮。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "台灣選科",
+   "師大表藝",
+   "台灣",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國立臺灣師範大學 <i>NTNU Performing Arts</i></span><span class=\"ap-v tbd\">重學業</span></p><p class=\"ap-en\">Performing arts degree</p><div class=\"ap-tags\"><span>大學</span><span>跨領域</span><span>在校成績</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>系別</dt><dd>表演藝術學系</dd><dt>方向</dt><dd>表演、製作、行銷</dd><dt>準備</dt><dd>在校成績與基本功並重</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>走不了偶像，也能往幕後和製作發展。</p>",
+   {
+    "chips": [],
+    "group": "uni",
+    "primary": {
+     "label": "校系資料",
+     "href": "https://collego.edu.tw/Highschool/DepartmentIntro?dept_id=002039"
+    },
+    "more": "<p>走不了偶像，也能往幕後和製作發展。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "韓國升學",
+   "首爾公演",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">首爾公演藝術高中 <i>SOPA</i></span><span class=\"ap-v tbd\">外國生先問</span></p><p class=\"ap-en\">Arts high school</p><div class=\"ap-tags\"><span>實用舞蹈</span><span>實用音樂</span><span>戲劇影像</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>科別</dt><dd>實用舞蹈、實用音樂、戲劇影像</dd><dt>校友</dt><dd>多位偶像出身此校</dd><dt>外國生</dt><dd>入學資格、居留身分與韓語要求逐年向學校確認</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名氣大不等於收海外生；先問清楚再準備。</p>",
+   {
+    "chips": [],
+    "group": "high",
+    "primary": {
+     "label": "學校簡介",
+     "href": "https://en.wikipedia.org/wiki/School_of_Performing_Arts_Seoul"
+    },
+    "more": "<p>名氣大不等於收海外生；先問清楚再準備。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "韓國升學",
+   "翰林藝高",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">翰林演藝藝術高中 <i>Hanlim</i></span><span class=\"ap-v tbd\">外國生先問</span></p><p class=\"ap-en\">Multi-art high school</p><div class=\"ap-tags\"><span>實用舞蹈</span><span>實用音樂</span><span>模特兒</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>科別</dt><dd>演藝、音樂劇、實用舞蹈、實用音樂、模特兒、影像製作</dd><dt>入學</dt><dd>術科甄選</dd><dt>外國生</dt><dd>名額與條件以學校當年度公告為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未滿 18 歲赴韓讀高中，監護人與住宿安排要一起解決。</p>",
+   {
+    "chips": [],
+    "group": "high",
+    "primary": {
+     "label": "學校簡介",
+     "href": "https://en.wikipedia.org/wiki/Hanlim_Arts_School"
+    },
+    "more": "<p>未滿 18 歲赴韓讀高中，監護人與住宿安排要一起解決。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "韓國升學",
+   "赴韓讀高中",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">低齡赴韓 <i>Under 18</i></span><span class=\"ap-v no\">門檻高</span></p><p class=\"ap-en\">Schooling as a minor</p><div class=\"ap-tags\"><span>監護人</span><span>住宿</span><span>韓語授課</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>授課</dt><dd>多為韓語</dd><dt>要有</dt><dd>合法居留身分、監護安排、生活費</dd><dt>替代</dt><dd>台灣讀完高中再赴韓</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>多數家庭先在台灣讀高中、同時練韓文和舞蹈，風險較低。</p>",
+   {
+    "chips": [],
+    "group": "high"
+   }
+  ],
+  [
+   "韓國升學",
+   "首爾藝大",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">首爾藝術大學 <i>SeoulArts</i></span><span class=\"ap-v ok\">收國際生</span></p><p class=\"ap-en\">International admissions</p><div class=\"ap-tags\"><span>影片審查</span><span>線上面試</span><span>獎學金</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>2027 招生</dt><dd>已開放國際生申請</dd><dt>術科</dt><dd>戲劇、舞蹈、韓國傳統音樂要交影片並線上面試</dd><dt>其他</dt><dd>各主修審查方式不同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>高中畢業後的正規路線之一。</p>",
+   {
+    "chips": [],
+    "group": "uni2",
+    "primary": {
+     "label": "招生報導",
+     "href": "https://www.koreajoongangdaily.com/korea/seoularts-opens-2027-admissions-for-international-students/13019207"
+    },
+    "more": "<p>高中畢業後的正規路線之一。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "韓國升學",
+   "韓藝綜",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">韓國藝術綜合學校 <i>K-Arts</i></span><span class=\"ap-v tbd\">門檻高</span></p><p class=\"ap-en\">National arts university</p><div class=\"ap-tags\"><span>舞蹈院</span><span>術科考</span><span>多考期</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>舞蹈</dt><dd>舞蹈表演、編舞、舞蹈理論</dd><dt>舞種</dt><dd>韓國舞、芭蕾、現代舞</dd><dt>適合</dt><dd>舞蹈基本功很強的學生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>偏純藝術舞蹈，不是偶像培訓。</p>",
+   {
+    "chips": [],
+    "group": "uni2",
+    "primary": {
+     "label": "招生簡章",
+     "href": "https://www.karts.ac.kr/upload_file/application/2027%20Admissions%20Guide%28for%20Bachelor%29.pdf"
+    },
+    "more": "<p>偏純藝術舞蹈，不是偶像培訓。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "韓國升學",
+   "東亞放送",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">東亞放送藝術大學 <i>DIMA</i></span><span class=\"ap-v ok\">實作多</span></p><p class=\"ap-en\">Broadcasting and arts</p><div class=\"ap-tags\"><span>表演</span><span>音樂</span><span>內容</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>方向</dt><dd>廣播、音樂、表演、內容創作</dd><dt>特色</dt><dd>實作課多</dd><dt>語言</dt><dd>韓語上課</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想進韓國演藝產業幕前幕後都可看。</p>",
+   {
+    "chips": [],
+    "group": "uni2"
+   }
+  ],
+  [
+   "韓國升學",
+   "慶熙音樂",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">慶熙大學 <i>Kyung Hee</i></span><span class=\"ap-v ok\">流行音樂</span></p><p class=\"ap-en\">Post Modern Music</p><div class=\"ap-tags\"><span>聲樂</span><span>器樂</span><span>作曲</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>系別</dt><dd>後現代音樂（國際校區）</dd><dt>入學</dt><dd>新入學與插班</dd><dt>準備</dt><dd>韓語能力與術科影片</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>主唱方向可列入比較。</p>",
+   {
+    "chips": [],
+    "group": "uni2",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/countries/south-korea/kyung-hee-university/"
+    }
+   }
+  ],
+  [
+   "韓國升學",
+   "世宗音樂",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">世宗大學 <i>Sejong</i></span><span class=\"ap-v ok\">實用音樂</span></p><p class=\"ap-en\">Applied music</p><div class=\"ap-tags\"><span>歌唱影片</span><span>TOPIK</span><span>插班</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>系別</dt><dd>實用音樂</dd><dt>作品</dt><dd>2–3 首不同語言與節奏的演唱影片（第三方整理）</dd><dt>資格</dt><dd>高中畢業或應屆；TOPIK 2 級或校內考</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>主唱、創作方向的選項；條件以學校簡章為準。</p>",
+   {
+    "chips": [],
+    "group": "uni2",
+    "primary": {
+     "label": "第三方資料",
+     "href": "https://liuxue.xdf.cn/blog/blog_7782931.shtml"
+    },
+    "more": "<p>主唱、創作方向的選項；條件以學校簡章為準。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "韓國升學",
+   "韓國本科",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">本科申請 <i>Undergraduate</i></span><span class=\"ap-v ok\">可代辦</span></p><p class=\"ap-en\">Apply from Taiwan</p><div class=\"ap-tags\"><span>高中畢業</span><span>TOPIK</span><span>合作院校</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>條件</dt><dd>高中畢業；多數系要韓語成績</dd><dt>時間</dt><dd>春、秋兩季招生</dd><dt>服務</dt><dd>合作院校免費代辦，其他評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先有學籍，再參加甄選，退路比較多。</p>",
+   {
+    "chips": [],
+    "group": "uni2",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/korea-undergraduate-application/"
+    }
+   }
+  ],
+  [
+   "學韓文",
+   "國中起步",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">國中階段 <i>Junior high</i></span><span class=\"ap-v ok\">越早越好</span></p><p class=\"ap-en\">Start early</p><div class=\"ap-tags\"><span>發音</span><span>日常會話</span><span>唱詞</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>目標</dt><dd>讀得出、聽得懂課堂指令</dd><dt>頻率</dt><dd>每週固定 2–3 次</dd><dt>順便</dt><dd>用韓文自我介紹</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>韓文是甄選和訓練都用得到的底子。</p>",
+   {
+    "chips": [],
+    "group": "plan"
+   }
+  ],
+  [
+   "學韓文",
+   "高中目標",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">高中階段 <i>Senior high</i></span><span class=\"ap-v ok\">考檢定</span></p><p class=\"ap-en\">TOPIK target</p><div class=\"ap-tags\"><span>TOPIK 3 級</span><span>會話</span><span>面試</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>目標</dt><dd>畢業前 TOPIK 3 級左右</dd><dt>用途</dt><dd>升學、語學堂分班、和公司溝通</dd><dt>練習</dt><dd>模擬面試、聽力</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有成績比口頭說「會一點」有說服力。</p>",
+   {
+    "chips": [],
+    "group": "plan"
+   }
+  ],
+  [
+   "學韓文",
+   "檢定報名",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">韓語能力考試 <i>TOPIK</i></span><span class=\"ap-v ok\">可代報名</span></p><p class=\"ap-en\">Registration help</p><div class=\"ap-tags\"><span>台灣考場</span><span>一年數次</span><span>官方考費</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>考試</dt><dd>TOPIK Ⅰ（1–2 級）、TOPIK Ⅱ（3–6 級）</dd><dt>服務</dt><dd>OTC 代報名</dd><dt>費用</dt><dd>考試費另付</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考期和名額固定，提早排。</p>",
+   {
+    "chips": [],
+    "group": "plan",
+    "primary": {
+     "label": "考試官網",
+     "href": "https://www.topik.go.kr/"
+    },
+    "more": "<p>考期和名額固定，提早排。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "學韓文",
+   "語學堂",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">大學韓語中心 <i>Language institute</i></span><span class=\"ap-v tbd\">高中畢業起</span></p><p class=\"ap-en\">University programmes</p><div class=\"ap-tags\"><span>D-4 簽證</span><span>約 10 週一期</span><span>年四期</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>資格</dt><dd>多數要高中畢業</dd><dt>學費</dt><dd>延世一期約 ₩1,860,000–1,960,000（第三方），教材另計</dd><dt>簽證</dt><dd>超過 90 天辦 D-4</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>高中還沒畢業，多半進不了正規語學堂。</p>",
+   {
+    "chips": [],
+    "group": "school",
+    "primary": {
+     "label": "第三方整理",
+     "href": "https://seoulstart.com/opportunities/yonsei-korean-language-institute"
+    },
+    "more": "<p>高中還沒畢業，多半進不了正規語學堂。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "學韓文",
+   "青少年營",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">寒暑期短課 <i>Youth programme</i></span><span class=\"ap-v ok\">未成年可看</span></p><p class=\"ap-en\">Teen summer school</p><div class=\"ap-tags\"><span>暑假</span><span>短期</span><span>護照影本</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>例子</dt><dd>高麗大學 2027 青少年暑期班，限 14–18 歲</dd><dt>報名</dt><dd>2027 年 4/26–5/24，限首 30 名</dd><dt>陪同</dt><dd>監護安排先問清</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>暑假去兩三週，先試適不適應首爾生活。</p>",
+   {
+    "chips": [],
+    "group": "school",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://klceng.korea.ac.kr/klceng/course/teen_guide.do"
+    },
+    "more": "<p>暑假去兩三週，先試適不適應首爾生活。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "學韓文",
+   "短期簽證",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">90 天內 <i>Short stay</i></span><span class=\"ap-v tbd\">看課程</span></p><p class=\"ap-en\">Under 90 days</p><div class=\"ap-tags\"><span>短期課</span><span>停留期</span><span>入境條件</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>超過 90 天</dt><dd>一般辦 D-4</dd><dt>90 天內</dt><dd>依護照與課程性質決定</dd><dt>注意</dt><dd>旅遊身分不能打工、不能演出收酬</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>報名前把簽證類別問清楚。</p>",
+   {
+    "chips": [],
+    "group": "school",
+    "primary": {
+     "label": "第三方整理",
+     "href": "https://jusome.com/zh/blog/korea-language-institute-d4-visa-guide-zh"
+    },
+    "more": "<p>報名前把簽證類別問清楚。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "拚甄選",
+   "SM 甄選",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">SM 娛樂 <i>SM</i></span><span class=\"ap-v ok\">2027 已公布</span></p><p class=\"ap-en\">2027 global audition</p><div class=\"ap-tags\"><span>2008–2016 年生</span><span>聲樂舞蹈</span><span>說唱演技</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>2027 場地</dt><dd>韓國、日本、美國、加拿大、中國</dd><dt>年齡</dt><dd>2008–2016 年出生，不限國籍</dd><dt>台灣</dt><dd>公告五地沒有台灣，留意官網線上投件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只認官方甄選網站和官方帳號公布的場次。</p>",
+   {
+    "chips": [],
+    "group": "co",
+    "primary": {
+     "label": "韓媒報導",
+     "href": "https://sports.khan.co.kr/en/article/202612011315007"
+    },
+    "more": "<p>只認官方甄選網站和官方帳號公布的場次。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "拚甄選",
+   "JYP 甄選",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">JYP 娛樂 <i>JYP</i></span><span class=\"ap-v ok\">看期別</span></p><p class=\"ap-en\">Boy group audition</p><div class=\"ap-tags\"><span>2008–2016 年生</span><span>男團</span><span>線上</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>2026 例</dt><dd>男團甄選限 2008–2016 年出生男生</dd><dt>重視</dt><dd>舞蹈、品行</dd><dt>注意</dt><dd>每期性別、年齡不同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒開女生場時別硬投，等下一期。</p>",
+   {
+    "chips": [],
+    "group": "co",
+    "primary": {
+     "label": "相關報導",
+     "href": "https://respawn.outlookindia.com/pop-culture/pop-culture-news/jyp-global-auditions-2026-search-for-next-stray-kids-begins"
+    },
+    "more": "<p>沒開女生場時別硬投，等下一期。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "拚甄選",
+   "YG 甄選",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">YG 娛樂 <i>YG</i></span><span class=\"ap-v ok\">到過台灣</span></p><p class=\"ap-en\">2026 global audition</p><div class=\"ap-tags\"><span>2008–2015 年生</span><span>台灣場</span><span>巡迴</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>2026</dt><dd>7–12 月全球甄選，10 月有台灣場</dd><dt>年齡</dt><dd>2008–2015 年出生</dd><dt>明年</dt><dd>留意官方甄選網站</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>台灣場不用出國，是很好的第一次實戰。</p>",
+   {
+    "chips": [],
+    "group": "co",
+    "primary": {
+     "label": "相關報導",
+     "href": "https://www.koreajoongangdaily.com/entertainment/yg-entertainment-launches-global-audition-tour/12786133"
+    },
+    "more": "<p>台灣場不用出國，是很好的第一次實戰。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "拚甄選",
+   "BIGHIT",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">HYBE 旗下 <i>BIGHIT MUSIC</i></span><span class=\"ap-v tbd\">男生場</span></p><p class=\"ap-en\">Global audition</p><div class=\"ap-tags\"><span>線上＋現場</span><span>男生</span><span>年度</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>2026</dt><dd>9 月 14 日至 12 月 5 日收件（已截止）</dd><dt>方式</dt><dd>官方甄選網站</dd><dt>下期</dt><dd>以官方公告為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>BTS 所屬公司，競爭非常激烈。</p>",
+   {
+    "chips": [],
+    "group": "co",
+    "primary": {
+     "label": "相關報導",
+     "href": "https://www.musicbusinessworldwide.com/bts-label-bighit-music-opens-global-audition-in-15-cities-in-search-of-new-male-talent/"
+    },
+    "more": "<p>BTS 所屬公司，競爭非常激烈。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "拚甄選",
+   "中型公司",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">其他經紀公司 <i>Mid-size agencies</i></span><span class=\"ap-v ok\">機會分散</span></p><p class=\"ap-en\">Spread your tries</p><div class=\"ap-tags\"><span>月例甄選</span><span>線上信箱</span><span>官方帳號</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>做法</dt><dd>列 5–10 家，逐家看官網甄選頁</dd><dt>紀錄</dt><dd>投過哪家、日期、結果</dd><dt>核對</dt><dd>公司是否在韓國合法登記</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只盯四大，容易錯過適合自己的公司。</p>",
+   {
+    "chips": [],
+    "group": "co"
+   }
+  ],
+  [
+   "拚甄選",
+   "舞蹈影片",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">投件準備 <i>Dance clip</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">One take</p><div class=\"ap-tags\"><span>一鏡到底</span><span>全身入鏡</span><span>不加濾鏡</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>長度</dt><dd>約 1 分鐘上下，依公告</dd><dt>畫面</dt><dd>全身、光線足、背景乾淨</dd><dt>內容</dt><dd>選能顯出律動的歌</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>剪接越多，評審越看不出實力。</p>",
+   {
+    "chips": [],
+    "group": "prep"
+   }
+  ],
+  [
+   "拚甄選",
+   "歌唱影片",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">投件準備 <i>Vocal clip</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">Clean vocal</p><div class=\"ap-tags\"><span>清唱</span><span>原聲</span><span>韓文歌</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>內容</dt><dd>一首抒情、一首節奏</dd><dt>錄音</dt><dd>不修音、少混響</dd><dt>加分</dt><dd>韓文咬字清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>音準和聲音特色比飆高音重要。</p>",
+   {
+    "chips": [],
+    "group": "prep"
+   }
+  ],
+  [
+   "拚甄選",
+   "自介照片",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">投件準備 <i>Photos and intro</i></span><span class=\"ap-v ok\">自然</span></p><p class=\"ap-en\">Natural look</p><div class=\"ap-tags\"><span>素顏近照</span><span>全身照</span><span>韓文自介</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>照片</dt><dd>近照、側面、全身，不過度修圖</dd><dt>自介</dt><dd>姓名、年齡、特長、學習時間</dd><dt>注意</dt><dd>不上傳證件號碼、住址</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未成年投件由家長看過再送出。</p>",
+   {
+    "chips": [],
+    "group": "prep"
+   }
+  ],
+  [
+   "拚甄選",
+   "體能健康",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">長期準備 <i>Health first</i></span><span class=\"ap-v ok\">別節食</span></p><p class=\"ap-en\">Stay healthy</p><div class=\"ap-tags\"><span>體能</span><span>睡眠</span><span>受傷</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>訓練</dt><dd>有氧與核心，循序加量</dd><dt>飲食</dt><dd>正常三餐，不為上鏡節食</dd><dt>受傷</dt><dd>痛就停，看醫生</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>發育期的身體比一次甄選重要。</p>",
+   {
+    "chips": [],
+    "group": "prep"
+   }
+  ],
+  [
+   "拚甄選",
+   "落選之後",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">心理準備 <i>After rejection</i></span><span class=\"ap-v tbd\">很常見</span></p><p class=\"ap-en\">Try again</p><div class=\"ap-tags\"><span>回饋</span><span>半年</span><span>再投</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>現實</dt><dd>多數人投很多次都沒回音</dd><dt>做法</dt><dd>每半年重錄一次，看得出進步</dd><dt>界線</dt><dd>學業照常</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒回音不代表沒天分，也可能是公司當期沒缺。</p>",
+   {
+    "chips": [],
+    "group": "prep"
+   }
+  ],
+  [
+   "拚甄選",
+   "台灣研習",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">在台短期營 <i>Camps in Taiwan</i></span><span class=\"ap-v tbd\">非保證</span></p><p class=\"ap-en\">Local workshops</p><div class=\"ap-tags\"><span>週末營</span><span>寒假營</span><span>模擬甄選</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>行情</dt><dd>曾見三天 NT$16,800（2025，第三方）</dd><dt>內容</dt><dd>舞蹈、歌唱、模擬面試</dd><dt>問清</dt><dd>師資、評審是誰、退費規定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>營隊是上課，不是經紀公司錄取。</p>",
+   {
+    "chips": [],
+    "group": "camp",
+    "primary": {
+     "label": "第三方公告",
+     "href": "https://928education.com/listing/a159/"
+    },
+    "more": "<p>營隊是上課，不是經紀公司錄取。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "拚甄選",
+   "首爾營隊",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">赴韓短期營 <i>Camps in Seoul</i></span><span class=\"ap-v tbd\">自費體驗</span></p><p class=\"ap-en\">Paid camps</p><div class=\"ap-tags\"><span>1–2 週</span><span>宿舍</span><span>成果發表</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>行情</dt><dd>約 US$900 至 7,000（第三方公開價，含不含住宿差很多）</dd><dt>問清</dt><dd>未成年監護、宿舍管理、保險</dd><dt>結果</dt><dd>正規營隊會寫明不保證出道</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看合約寫什麼，不看廣告說什麼。</p>",
+   {
+    "chips": [],
+    "group": "camp",
+    "primary": {
+     "label": "第三方公告",
+     "href": "https://sopacamp.com/programs/international-kpop-camp-for-teens-2027?lang=en"
+    },
+    "more": "<p>先看合約寫什麼，不看廣告說什麼。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "拚甄選",
+   "舞蹈學院",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">首爾學院月課 <i>Academies</i></span><span class=\"ap-v tbd\">自費</span></p><p class=\"ap-en\">Monthly courses</p><div class=\"ap-tags\"><span>月繳</span><span>聲樂</span><span>舞蹈</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>行情</dt><dd>有學院標示每月 ₩350,000–500,000（第三方）</dd><dt>居留</dt><dd>超過免簽期要合適簽證</dd><dt>問清</dt><dd>上課時數、甄選次數有沒有寫進合約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>「每週有甄選」要寫成書面，否則難追究。</p>",
+   {
+    "chips": [],
+    "group": "camp",
+    "primary": {
+     "label": "第三方公告",
+     "href": "https://kpopseoul.co.kr/?lang=en"
+    },
+    "more": "<p>「每週有甄選」要寫成書面，否則難追究。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "標準合約",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">韓國文化體育觀光部 <i>Standard contract</i></span><span class=\"ap-v ok\">2026 新版</span></p><p class=\"ap-en\">Trainee contract</p><div class=\"ap-tags\"><span>練習生契約</span><span>青少年附約</span><span>官方範本</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>實施</dt><dd>2026 年 1 月 1 日公告新版</dd><dt>內容</dt><dd>心理健康支援、解約賠償期限</dd><dt>做法</dt><dd>拿公司合約逐條對照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公司不肯用官方範本，要問原因。</p>",
+   {
+    "chips": [],
+    "group": "pact",
+    "primary": {
+     "label": "官方公告",
+     "href": "https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=22173"
+    },
+    "more": "<p>公司不肯用官方範本，要問原因。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "保護條款",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">未成年練習生 <i>Youth rider</i></span><span class=\"ap-v ok\">要寫進去</span></p><p class=\"ap-en\">Protection for minors</p><div class=\"ap-tags\"><span>受教權</span><span>禁暴力</span><span>保護負責人</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>受教權</dt><dd>不得強迫缺課或退學</dd><dt>禁止</dt><dd>暴力、脅迫、辱罵、性騷擾</dd><dt>公司</dt><dd>須指定青少年保護負責人並告知監護人</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽約前請公司寫出保護負責人姓名和聯絡方式。</p>",
+   {
+    "chips": [],
+    "group": "pact",
+    "primary": {
+     "label": "韓媒報導",
+     "href": "https://www.starnewskorea.com/pop-culture/2026/01/02/2026010208163823249"
+    },
+    "more": "<p>2026 年版青少年附屬協議新增：禁止強迫缺課或退學、禁止暴力與言語及性方面傷害、危及健康安全時不得強迫演出，經紀公司須指定青少年保護負責人並告知本人與監護人。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "年限費用",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽約必看 <i>Term and cost</i></span><span class=\"ap-v tbd\">逐條看</span></p><p class=\"ap-en\">Read the fine print</p><div class=\"ap-tags\"><span>專屬期</span><span>培訓費</span><span>違約金</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>年限</dt><dd>出道後專屬合約常見最長 7 年</dd><dt>費用</dt><dd>培訓、住宿多記為成本，出道後扣回</dd><dt>違約</dt><dd>賠多少、怎麼算要寫清楚</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>看不懂的韓文條款不要簽，先翻譯再給律師看。</p>",
+   {
+    "chips": [],
+    "group": "pact",
+    "primary": {
+     "label": "第三方整理",
+     "href": "https://k-korea.blog/zh/how-kpop-trainee-system-works-zh/"
+    },
+    "more": "<p>看不懂的韓文條款不要簽，先翻譯再給律師看。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "家長同意",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">法定代理人 <i>Guardian consent</i></span><span class=\"ap-v no\">缺一不可</span></p><p class=\"ap-en\">Parents must sign</p><div class=\"ap-tags\"><span>監護人</span><span>中文譯本</span><span>副本</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>簽署</dt><dd>未成年簽約要法定代理人同意</dd><dt>保留</dt><dd>中韓文本各一份副本</dd><dt>界線</dt><dd>不讓孩子單獨去談約</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>任何要求瞞著父母的公司，直接離開。</p>",
+   {
+    "chips": [],
+    "group": "pact"
+   }
+  ],
+  [
+   "簽約簽證",
+   "藝興簽證",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">E-6 藝術興行 <i>E-6 visa</i></span><span class=\"ap-v tbd\">靠公司</span></p><p class=\"ap-en\">Signed trainees</p><div class=\"ap-tags\"><span>公司擔保</span><span>雇用推薦</span><span>監護同意</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>對象</dt><dd>簽約後在韓活動者</dd><dt>手續</dt><dd>公司協助取得文化部門推薦</dd><dt>未成年</dt><dd>另附監護人同意書</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有合約和公司擔保，辦不了這類簽證。</p>",
+   {
+    "chips": [],
+    "group": "visa",
+    "primary": {
+     "label": "第三方整理",
+     "href": "https://koreankorea.com/kpop-trainee-foreigner/"
+    },
+    "more": "<p>沒有合約和公司擔保，辦不了這類簽證。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "研修簽證",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">K-Culture 研修 <i>Training visa</i></span><span class=\"ap-v tbd\">看公告</span></p><p class=\"ap-en\">K-culture training</p><div class=\"ap-tags\"><span>未簽約</span><span>舞蹈研修</span><span>試行</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>由來</dt><dd>韓國 2024 年宣布試行，給想受訓的外國人</dd><dt>年齡</dt><dd>民間資料多寫 18 歲以上</dd><dt>條件</dt><dd>指定機構、財力證明；以法務部公告為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未成年不要指望靠這個簽證長住受訓。</p>",
+   {
+    "chips": [],
+    "group": "visa",
+    "primary": {
+     "label": "相關報導",
+     "href": "https://asianews.network/south-korea-to-pilot-visa-for-k-pop-trainees/"
+    },
+    "more": "<p>未成年不要指望靠這個簽證長住受訓。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "旅遊身分",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">免簽入境 <i>Visa-free entry</i></span><span class=\"ap-v no\">不能受訓</span></p><p class=\"ap-en\">Tourist status</p><div class=\"ap-tags\"><span>短期</span><span>不得工作</span><span>勿超期</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>可以</dt><dd>旅遊、參加甄選類短期行程依規定</dd><dt>不行</dt><dd>打工、有酬演出、長期受訓</dd><dt>風險</dt><dd>違規影響之後簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>叫你用旅遊身分長期受訓的，一定有問題。</p>",
+   {
+    "chips": [],
+    "group": "visa"
+   }
+  ],
+  [
+   "簽約簽證",
+   "先收費用",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">防詐第一條 <i>Upfront fees</i></span><span class=\"ap-v no\">高風險</span></p><p class=\"ap-en\">Pay to pass</p><div class=\"ap-tags\"><span>報名費</span><span>保證金</span><span>培訓費</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>常見</dt><dd>通過後要你繳費才能簽約</dd><dt>正規</dt><dd>大公司甄選通常不收報名費</dd><dt>做法</dt><dd>不匯款、不刷卡分期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>「錄取了，先繳錢」幾乎都有問題。</p>",
+   {
+    "chips": [],
+    "group": "fraud",
+    "primary": {
+     "label": "第三方整理",
+     "href": "https://k-korea.blog/zh/how-kpop-trainee-system-works-zh/"
+    },
+    "more": "<p>「錄取了，先繳錢」幾乎都有問題。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "當天錄取",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">催簽話術 <i>Rush to sign</i></span><span class=\"ap-v no\">先停下</span></p><p class=\"ap-en\">Same-day offer</p><div class=\"ap-tags\"><span>當天通知</span><span>限時簽</span><span>拍攝費</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>數據</dt><dd>韓國消費者院 2023 至 2026 年 6 月收到 366 件補習班式經紀公司糾紛</dd><dt>受害</dt><dd>兒童青少年約佔一半</dd><dt>手法</dt><dd>面試後當天或隔天通知錄取並催簽</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>給自己至少一週查證再回覆。</p>",
+   {
+    "chips": [],
+    "group": "fraud",
+    "primary": {
+     "label": "韓媒報導",
+     "href": "https://www.khan.co.kr/en/article/202610221510017"
+    },
+    "more": "<p>韓國消費者院統計顯示，學院型經紀公司糾紛逐年增加，兒童及青少年佔約五成；常見手法是面試後很快通知通過並催促簽約。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "假培訓班",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">海外學員案例 <i>Fake academies</i></span><span class=\"ap-v no\">查清楚</span></p><p class=\"ap-en\">Promised auditions</p><div class=\"ap-tags\"><span>承諾甄選</span><span>課很少</span><span>人身安全</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>案例</dt><dd>BBC 報導有海外學員繳高額學費，承諾的甄選沒兌現</dd><dt>另有</dt><dd>學員指控職員性騷擾，公司否認</dd><dt>做法</dt><dd>要住宿管理、陪同與申訴管道</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未成年海外受訓，安全比機會重要。</p>",
+   {
+    "chips": [],
+    "group": "fraud",
+    "primary": {
+     "label": "新聞報導",
+     "href": "https://www.storm.mg/article/11101647"
+    },
+    "more": "<p>風傳媒轉述 BBC 調查：部分首爾培訓機構以試鏡機會招收外國學員，學員稱課程和試鏡未兌現並有騷擾指控，機構否認。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "查證清單",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽約前查 <i>Checklist</i></span><span class=\"ap-v ok\">照做</span></p><p class=\"ap-en\">Verify first</p><div class=\"ap-tags\"><span>公司登記</span><span>官方帳號</span><span>第二意見</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>查</dt><dd>韓國公司名、登記、官網網域</dd><dt>核</dt><dd>甄選通知是否來自官方信箱</dd><dt>問</dt><dd>在台灣報 165 反詐專線</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>截圖、收據、對話全部留存。</p>",
+   {
+    "chips": [],
+    "group": "fraud",
+    "primary": {
+     "label": "反詐網站",
+     "href": "https://165.npa.gov.tw/"
+    },
+    "more": "<p>截圖、收據、對話全部留存。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "簽約簽證",
+   "退路規劃",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">兩手準備 <i>Plan B</i></span><span class=\"ap-v ok\">要有</span></p><p class=\"ap-en\">Keep studying</p><div class=\"ap-tags\"><span>高中學歷</span><span>大學</span><span>幕後</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>現實</dt><dd>練習生多年未必出道</dd><dt>退路</dt><dd>高中畢業、舞蹈或韓語科系</dd><dt>轉向</dt><dd>編舞、舞蹈教學、經紀企劃、韓語工作</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>學歷保住，夢想才追得久。</p>",
+   {
+    "chips": [],
+    "group": "fraud",
+    "primary": {
+     "label": "深度報導",
+     "href": "https://www.twreporter.org/a/those-returning-k-pop-idol-trainees"
+    },
+    "more": "<p>《報導者》訪問曾赴韓的台灣練習生，談到語言、生活費、身心壓力和回台後的出路。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-30；招生與甄選條件每年會改，報名前以原公告為準。</p>"
+   }
+  ],
+  [
+   "委託代辦",
+   "免費初評",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">路線評估 <i>First look</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>年齡</span><span>舞蹈</span><span>韓文</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>剛起步的家庭</dd><dt>做什麼</dt><dd>看年齡、程度、預算，排路線</dd><dt>要提供</dt><dd>年級、學舞年資、韓文程度</dd><dt>拿到</dt><dd>兩三條可走的路</dd><dt>費用</dt><dd>免費</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>未滿 18 歲由家長或監護人聯絡。</p>",
+   {
+    "chips": [],
+    "group": "study",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E9%9F%93%E5%9C%8B%E7%B7%B4%E7%BF%92%E7%94%9F%E8%B7%AF%E7%B7%9A%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "選校選科",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">台韓比較 <i>School choice</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>高職</span><span>藝校</span><span>大學</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>國中、高中生家庭</dd><dt>做什麼</dt><dd>比較台灣科系與韓國升學條件</dd><dt>要提供</dt><dd>成績單、興趣、地區</dd><dt>拿到</dt><dd>學校清單與時間表</dd><dt>費用</dt><dd>評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先保學籍，再談甄選。</p>",
+   {
+    "chips": [],
+    "group": "study",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E9%9F%93%E5%9C%8B%E7%B7%B4%E7%BF%92%E7%94%9F%E8%B7%AF%E7%B7%9A%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "升學代辦",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">韓國院校 <i>Applications</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>本科</span><span>語學堂</span><span>文件</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>高中畢業或應屆</dd><dt>做什麼</dt><dd>選校、文件、遞交</dd><dt>要提供</dt><dd>成績單、護照、財力證明</dd><dt>拿到</dt><dd>申請進度與錄取文件</dd><dt>費用</dt><dd>合作院校免費代辦，其他評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>錄取與否由學校決定。</p>",
+   {
+    "chips": [],
+    "group": "study",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E9%9F%93%E5%9C%8B%E7%B7%B4%E7%BF%92%E7%94%9F%E8%B7%AF%E7%B7%9A%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "韓語安排",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">語言規劃 <i>Korean plan</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>TOPIK</span><span>代報名</span><span>面試</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>想考檢定的學生</dd><dt>做什麼</dt><dd>排學習進度、TOPIK 代報名</dd><dt>要提供</dt><dd>現有程度、目標日期</dd><dt>拿到</dt><dd>學習表與報名資料</dd><dt>費用</dt><dd>評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考試費另付。</p>",
+   {
+    "chips": [],
+    "group": "study",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E9%9F%93%E5%9C%8B%E7%B7%B4%E7%BF%92%E7%94%9F%E8%B7%AF%E7%B7%9A%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "合約整理",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">簽約前 <i>Contract check</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>翻譯</span><span>條款表</span><span>律師</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>收到公司合約的家庭</dd><dt>做什麼</dt><dd>中文整理重點條款、列疑問；法律意見交律師</dd><dt>要提供</dt><dd>合約全文</dd><dt>拿到</dt><dd>條款對照表與待問清單</dd><dt>費用</dt><dd>評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>OTC 不代簽經紀約。</p>",
+   {
+    "chips": [],
+    "group": "care",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E9%9F%93%E5%9C%8B%E7%B7%B4%E7%BF%92%E7%94%9F%E8%B7%AF%E7%B7%9A%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "簽證材料",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出發前 <i>Visa papers</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>D-4</span><span>清單</span><span>監護</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>語學堂、升學學生</dd><dt>做什麼</dt><dd>材料核對與填表</dd><dt>要提供</dt><dd>入學文件、護照、財力</dd><dt>拿到</dt><dd>材料包</dd><dt>費用</dt><dd>評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證由韓國機關審批。</p>",
+   {
+    "chips": [],
+    "group": "care",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E9%9F%93%E5%9C%8B%E7%B7%B4%E7%BF%92%E7%94%9F%E8%B7%AF%E7%B7%9A%EF%BC%9A"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "首爾親子",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">親子體驗 <i>Family trip</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>舞蹈課</span><span>妝髮</span><span>拍攝</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>想先帶孩子看看的家庭</dd><dt>做什麼</dt><dd>比較舞蹈、妝髮、拍攝行程</dd><dt>要提供</dt><dd>日期、人數、年齡</dd><dt>拿到</dt><dd>行程比較與預訂協助</dd><dt>費用</dt><dd>評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先體驗一次，再決定要不要走這條路。</p>",
+   {
+    "chips": [],
+    "group": "care",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/seoul-family-kpop-experience/"
+    }
+   }
+  ],
+  [
+   "委託代辦",
+   "服務界線",
+   "韓國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">先說清楚 <i>What we do not do</i></span><span class=\"ap-v ok\">家長聯絡</span></p><p class=\"ap-en\">OTC service</p><div class=\"ap-tags\"><span>不保錄取</span><span>不收甄選費</span><span>不仲介簽約</span></div><div class=\"ap-g\"><b>重點資料</b><dl><dt>適合誰</dt><dd>所有家庭</dd><dt>做什麼</dt><dd>升學、語言、文件支援</dd><dt>要提供</dt><dd>真實資料</dd><dt>拿到</dt><dd>書面列明的服務內容</dd><dt>費用</dt><dd>評估後定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>OTC 不是經紀公司，不保證甄選、出道或簽證。</p>",
+   {
+    "chips": [],
+    "group": "care",
+    "primary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%A9%95%E4%BC%B0%E9%9F%93%E5%9C%8B%E7%B7%B4%E7%BF%92%E7%94%9F%E8%B7%AF%E7%B7%9A%EF%BC%9A"
+    }
+   }
+  ]
+ ],
+ "summaryZh": "想當韓國練習生怎麼準備：台灣華岡藝校等演藝科系怎麼選、韓國藝高與大學、韓語學習、經紀公司甄選、合約與簽證、防詐重點。",
+ "groups": [
+  {
+   "id": "hka",
+   "label": "華岡藝校",
+   "desc": "科系怎麼選",
+   "anchor": "g-hka"
+  },
+  {
+   "id": "more",
+   "label": "其他高中",
+   "desc": "北部和中部的演藝科",
+   "anchor": "g-more"
+  },
+  {
+   "id": "uni",
+   "label": "大學銜接",
+   "desc": "高中以後的學歷",
+   "anchor": "g-uni"
+  },
+  {
+   "id": "high",
+   "label": "韓國藝高",
+   "desc": "外國生條件另問",
+   "anchor": "g-high"
+  },
+  {
+   "id": "uni2",
+   "label": "韓國大學",
+   "desc": "高中畢業後",
+   "anchor": "g-uni2"
+  },
+  {
+   "id": "plan",
+   "label": "學習進度",
+   "desc": "分階段",
+   "anchor": "g-plan"
+  },
+  {
+   "id": "school",
+   "label": "韓國課程",
+   "desc": "語學堂和短期班",
+   "anchor": "g-school"
+  },
+  {
+   "id": "co",
+   "label": "公司甄選",
+   "desc": "以官方公告為準",
+   "anchor": "g-co"
+  },
+  {
+   "id": "prep",
+   "label": "投件準備",
+   "desc": "影片和健康",
+   "anchor": "g-prep"
+  },
+  {
+   "id": "camp",
+   "label": "營隊學院",
+   "desc": "自費上課不等於錄取",
+   "anchor": "g-camp"
+  },
+  {
+   "id": "pact",
+   "label": "合約條款",
+   "desc": "簽名前看",
+   "anchor": "g-pact"
+  },
+  {
+   "id": "visa",
+   "label": "簽證類別",
+   "desc": "身分不同",
+   "anchor": "g-visa"
+  },
+  {
+   "id": "fraud",
+   "label": "防詐退路",
+   "desc": "家長必看",
+   "anchor": "g-fraud"
+  },
+  {
+   "id": "study",
+   "label": "升學代辦",
+   "desc": "評估和申請",
+   "anchor": "g-study"
+  },
+  {
+   "id": "care",
+   "label": "陪同支援",
+   "desc": "文件和行程",
+   "anchor": "g-care"
+  }
+ ]
+}
