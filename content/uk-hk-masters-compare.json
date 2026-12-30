@@ -4,17 +4,17 @@
   "name": "英港碩士",
   "en": "UK & Hong Kong Masters",
   "titleZh": "英港碩士｜海外督導 OTC",
-  "summaryZh": "按傳媒、商科、教育與電腦比較英國及香港授課碩士，兼顧學費、入學門檻及畢業去向。",
+  "summaryZh": "按傳媒、商科、教育、電腦與犯罪學比較英國及香港授課碩士，兼顧學費、入學門檻及畢業去向。",
   "parent": "/zh/services/categories/study/",
-  "shareImageZh": "/assets/social/uk-hk-masters-compare-share-20261221.png",
-  "socialImageVersion": "v=20261221",
+  "shareImageZh": "/assets/social/uk-hk-masters-compare-share-20261230.png",
+  "socialImageVersion": "v=20261230",
   "socialImageWidth": 1200,
   "socialImageHeight": 600,
   "socialImageSource": "share-only",
   "socialTitleZh": "英港碩士",
   "directory": {
     "title": "課程比較",
-    "subtitle": "英國 14 個、香港 14 個精選課程；非完整名單。各校最新費用與入學要求以來源為準。",
+    "subtitle": "英國 16 個、香港 16 個精選課程；非完整名單。各校最新費用與入學要求以來源為準。",
     "tabs": [
       {
         "id": "uk",
@@ -47,6 +47,11 @@
         "tab": "uk"
       },
       {
+        "id": "uk-犯罪學",
+        "label": "英國 · 犯罪學",
+        "tab": "uk"
+      },
+      {
         "id": "hk-傳媒",
         "label": "香港 · 傳媒",
         "tab": "hk"
@@ -64,6 +69,11 @@
       {
         "id": "hk-電腦",
         "label": "香港 · 電腦",
+        "tab": "hk"
+      },
+      {
+        "id": "hk-犯罪學",
+        "label": "香港 · 犯罪學",
         "tab": "hk"
       },
       {
@@ -464,6 +474,62 @@
           "href": "https://mals.hkbu.edu.hk/upload/page/22/download/6a96a239d3af1.pdf"
         },
         "more": "<p>中文摘要 · 2026-12-24。2027/28 學費：本地 HK$172,800，非本地 HK$191,700。語言成績須在錄取信發出日前兩年內；不接受家用版托福及雅思指示測試。資料未提及實習安排。</p>"
+      },
+      {
+        "id": "compare-crim-edinburgh",
+        "tab": "uk",
+        "group": "uk-犯罪學",
+        "region": "犯罪學",
+        "badge": "QS 2027 35",
+        "title": "愛丁堡大學 University of Edinburgh",
+        "desc": "<p><b>Criminology and Criminal Justice MSc</b>（一年全日制）</p><p><strong>£33,600 · 2027/28</strong></p><p>法律或社會科學 2:1；雅思 7.0（寫作 7.0，其餘 6.5），托福按新制 5.0（寫作 5.0，其餘 4.5）</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://study.ed.ac.uk/programmes/postgraduate-taught/162-criminology-and-criminal-justice"
+        },
+        "more": "<p>中文摘要 · 2026-12-30。國際生一年學費 £33,600。2027 年 9 月入學，申請截止 2027-06-30，名額滿可能提早關閉；校方寫明不需留位訂金。</p>"
+      },
+      {
+        "id": "compare-crim-glasgow",
+        "tab": "uk",
+        "group": "uk-犯罪學",
+        "region": "犯罪學",
+        "badge": "QS 2027 80",
+        "title": "格拉斯哥大學 University of Glasgow",
+        "desc": "<p><b>Criminology & Criminal Justice MSc</b>（一年全日制）</p><p><strong>£27,390 · 2027/28</strong></p><p>任何學科 2:1，2:2 連工作經驗可酌情；雅思 6.5（單項不低於 6.0），托福 92</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gla.ac.uk/postgraduate/taught/criminology-criminal-justice/"
+        },
+        "more": "<p>中文摘要 · 2026-12-30。國際生學費 £27,390，另有 £2,000 訂金。2027 年 9 月入學分六輪滾動審批，最後一輪 2027-07-08。</p>"
+      },
+      {
+        "id": "compare-crim-hku",
+        "tab": "hk",
+        "group": "hk-犯罪學",
+        "region": "犯罪學",
+        "badge": "QS 2027 11",
+        "title": "香港大學 The University of Hong Kong",
+        "desc": "<p><b>MSocSc in Criminology</b>（全日制一年，晚間及個別週末上課）</p><p><strong>HK$216,300 · 2027/28</strong></p><p>學士，社科、人文、法律、教育或商科優先；雅思 6.0（單項不低於 5.5），托福舊制 80</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://sociology.hku.hk/taught-postgraduate/tpg-criminology"
+        },
+        "more": "<p>中文摘要 · 2026-12-30。主輪已於 2026-11-13 截止；補錄第一輪 2027-01-15、第二輪 2027-03-01（香港時間中午十二時）。可能安排筆試及面試。刑事司法、社福等相關工作經驗可作考慮。</p>"
+      },
+      {
+        "id": "compare-crim-cityu",
+        "tab": "hk",
+        "group": "hk-犯罪學",
+        "region": "犯罪學",
+        "badge": "QS 2027 =52",
+        "title": "香港城市大學 City University of Hong Kong",
+        "desc": "<p><b>MA Applied Social Sciences（犯罪學方向）</b></p><p><strong>學費以官方公佈為準</strong></p><p>認可學士；非英語授課背景需雅思 6.0、托福新制 4 或六級 450</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-liberal-arts-and-social-sciences/department-of-social-and-behavioural-sciences/p77"
+        },
+        "more": "<p>中文摘要 · 2026-12-30。30 學分，含犯罪學碩士論文；一般全日制一年。2027 入學申請截止 2027-05-31，滾動審批，宜早交。</p>"
       }
     ],
     "footer": "<h3>畢業去向與預算</h3><p>想在華語媒體、香港及大灣區工作，可以先比較香港課程語言、招聘市場與當地實習機會；想進入英語職場或國際媒體，可比較英國課程的作品、行業項目與招聘要求。兩地全日制授課碩士常見一年；求職都不保證。上表英國精選學費 £32,000 至 £44,400，香港有按課程及按學分的不同口徑，須另留生活費。</p><p>英國 Graduate Route：符合資格者於 2026-12-31 或之前申請為兩年；2027-01-01 起申請為 18 個月（博士三年）。<a href=\"https://www.gov.uk/graduate-visa\">英國政府</a>。香港 IANG：符合資格的非本地應屆畢業生，在畢業六個月內申請通常毋須已取得聘用，初次一般可獲 24 個月。<a href=\"https://www.immd.gov.hk/eng/services/visas/IANG.html\">香港入境處</a>。申請資格、語言要求及就業形勢以當時規則為準。</p><h3>OTC 服務</h3><p>英國除 G5 外符合合作免費代辦渠道的課程免代辦費；港校服務按院校及課程逐案確認。校方若不接受代理，學生須自行申請，OTC 僅提供獨立選校及材料指導。<a href=\"/zh/services/hong-kong-taught-masters/\">港碩申請</a></p>"
