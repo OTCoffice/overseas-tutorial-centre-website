@@ -22,6 +22,10 @@
    {
     "id": "type",
     "label": "題型範圍"
+   },
+   {
+    "id": "exp",
+    "label": "實習經驗"
    }
   ],
   "tip": "面試形式以學校當年面試通知為準；題目為練習用，不是學校實際試題。",
@@ -269,6 +273,56 @@
      "圖表"
     ],
     "desc": "<p>藥量換算、讀圖表、排序決策等限時題，練習邊算邊講思路。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false
+   },
+   {
+    "id": "e1",
+    "tab": "exp",
+    "region": "時數",
+    "title": "經驗門檻",
+    "chips": [
+     "70時",
+     "18月"
+    ],
+    "desc": "<p>以英國皇家獸醫學院為例：獸醫診所至少 70 小時，家居以外接觸活動物的環境至少 70 小時，只計申請截止前 18 個月。各校要求不同，以當年官網為準。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.ucas.com/explore/courses/f7254ac4-57de-a135-289d-f86d71cc0a67/veterinary-medicine"
+    }
+   },
+   {
+    "id": "e2",
+    "tab": "exp",
+    "region": "香港",
+    "title": "義工選擇",
+    "chips": [
+     "16歲",
+     "非診所"
+    ],
+    "desc": "<p>嘉道理農場動物保育部義工須年滿 16 歲，未滿 18 歲要家長同意書，最少服務十天；愛護動物協會義工須年滿 16 歲並持香港身份證。</p>",
+    "noteLabel": "",
+    "note": "",
+    "wide": false,
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kfbg.org/tc/volunteer/fauna-conservation-volunteer/"
+    }
+   },
+   {
+    "id": "e3",
+    "tab": "exp",
+    "region": "診所",
+    "title": "經驗紀錄",
+    "chips": [
+     "日期",
+     "反思"
+    ],
+    "desc": "<p>診所經驗要自行向獸醫診所查詢。每次記下日期、時數、接觸過的動物、看到的處理和自己的想法，填申請表和面試都用得着。</p>",
     "noteLabel": "",
     "note": "",
     "wide": false
