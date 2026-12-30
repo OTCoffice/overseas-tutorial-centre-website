@@ -61,6 +61,8 @@ const groups=[
       ["UCL本科","/zh/services/ucl-undergraduate/","UCL 51 個本科專業的發錄取比例、分數線、雅思與學費對照。"],
       ["入學面試","/zh/services/university-interview-coaching/","Kira 限時錄影、書面補充申請、經歷整理及模擬回饋。"],
       ["獸醫面試","/zh/services/vet-school-interview/","英國獸醫學院 MMI 題庫、全真模擬與書面回饋。"],
+      ["選課推薦","/zh/services/course-selection/","大學選課、莫納什經濟必修與專修。"],
+      ["活動規劃","/zh/services/activity-planning/","心理認知與各專業科研、實習安排。"],
       ["申請流程","/zh/study-planning/#apply","查看申請材料、提交方式及錄取後安排。"],
       ["美國轉學","/zh/services/us-transfer/","境外轉入或境內轉校：60 學分門檻、申請系統、截止、文書與 I-20。"],
       ["國際轉學","/zh/services/international-transfer/","按國家及地區查閱轉學途徑、學分認定與官方入口。"],
