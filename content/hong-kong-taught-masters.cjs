@@ -57,6 +57,7 @@ module.exports = () => renderProgrammePage(a, {
       topic('social-after', '台灣與留港', '在香港就讀的內地學生，能在網上申請赴台觀光許可；在深圳就讀走不了這條路。畢業留港工作，港大和港中深應屆畢業生都能按非本地畢業生安排申請，首次逗留一般 24 個月，詳見「畢業留港」。', 'rule-iang', '畢業留港'),
     ], 'section-social-data'],
     ['學科規劃', 'law', '法律課程', 'JD 與 LLM', L.law.map(mini)],
+    ['學科規劃', 'education', '教育學', '教育學碩士', L.education.map(mini)],
     ['學科規劃', 'language', '語言研究', '語言學與語言研究碩士', L.language.map(mini)],
     ['學科規劃', 'criminology', '犯罪學', '犯罪學與刑事司法方向', L.criminology.map(mini)],
     ['學科規劃', 'social-work', '社工碩士', '課程與註冊資格', L['social-work'].map(mini)],

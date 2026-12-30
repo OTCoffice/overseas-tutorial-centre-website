@@ -686,5 +686,46 @@
    "lang": "雅思 6／托福新制 4",
    "url": "https://www.cityu.edu.hk/zh-cn/pg/programme/program-list/2027/college-of-liberal-arts-and-social-sciences/department-of-social-and-behavioural-sciences/p77"
   }
+ ],
+ "education": [
+  {
+   "id": "x-education-hku-1",
+   "s": "hku",
+   "zh": "教育學",
+   "en": "Master of Education",
+   "fee": "HK$240,000",
+   "note": "2027/28 待校方批准",
+   "school": "香港大學",
+   "abbr": "HKU",
+   "qs": 11,
+   "lang": "雅思 6（單項 5.5）／托福 80",
+   "url": "https://web.edu.hku.hk/programme/med/tuition-and-fees"
+  },
+  {
+   "id": "x-education-cuhk-1",
+   "s": "cuhk",
+   "zh": "教育學",
+   "en": "Master of Education",
+   "fee": "HK$198,000",
+   "note": "現行學分費",
+   "school": "中文大學",
+   "abbr": "CUHK",
+   "qs": 18,
+   "lang": "雅思 6.5／托福 79",
+   "url": "https://www.gs.cuhk.edu.hk/programmes/education/master-education"
+  },
+  {
+   "id": "x-education-eduhk-1",
+   "s": "eduhk",
+   "zh": "教育學",
+   "en": "Master of Education",
+   "fee": "HK$200,000",
+   "note": "2027/28 暫定",
+   "school": "香港教育大學",
+   "abbr": "EdUHK",
+   "qs": 406,
+   "lang": "雅思 6／托福 80",
+   "url": "https://gs.eduhk.hk/prospective/med/"
+  }
  ]
 }
