@@ -18,13 +18,14 @@ ITEMS = [
     ("thumb-british-council-122644.png", "", "英國顧問培訓證書", "British Council #122644", "UK Agent and Counsellor", "British Council #122644"),
     ("thumb-study-nt-agent.png", "", "澳洲北領地代理培訓", "Study NT 結業證書", "Northern Territory Agent", "Study NT certificate"),
     (None, "CANADA", "加拿大代理課程", "ICEF CCEA 完成培訓", "Canada Agent Course", "ICEF CCEA training completed"),
-    (None, "USA", "美國代理課程", "ICEF USATC 完成培訓", "US Agent Course", "ICEF USATC training completed"),
+    ("https://www.icef.com/academy/wp-json/badge/v1/embed/a2aTr000000ilknIAA", "", "美國 USCG", "ICEF USCG #1229", "US Course Graduate", "ICEF USCG #1229"),
+    (None, "FR", "法國留學顧問培訓", "ICEF ASF 完成培訓", "Advising for Study in France", "ICEF ASF training completed"),
     (None, "NZ", "紐西蘭代理課程", "ICEF NZEAC 完成培訓", "New Zealand Agent Course", "ICEF NZEAC training completed"),
     ("thumb-teachingenglish-2026.png", "", "英語教學培訓", "British Council 12 小時", "TeachingEnglish Training", "British Council, 12 hours"),
 ]
 
 
-FLAG = {"CANADA": "🍁", "USA": "★", "NZ": "✦"}
+FLAG = {"CANADA": "🍁", "USA": "★", "NZ": "✦", "FR": "✦"}
 
 
 def creds(zh: bool) -> str:
@@ -32,8 +33,9 @@ def creds(zh: bool) -> str:
     for img, tile, zt, zd, et, ed in ITEMS:
         title, detail = (zt, zd) if zh else (et, ed)
         if img:
-            w = 46 if img.startswith("qeac") else 33
-            mark = (f'<img src="{B}{img}" alt="{title}" width="{w}" height="46" loading="lazy" '
+            w = 46 if img.startswith(("qeac", "https://")) else 33
+            src = img if img.startswith("https://") else B + img
+            mark = (f'<img src="{src}" alt="{title}" width="{w}" height="46" loading="lazy" '
                     f'style="display:block;width:{w}px;height:46px;object-fit:contain;border-radius:2px">')
         else:
             mark = ('<svg aria-hidden="true" viewBox="0 0 66 92" width="33" height="46" '
@@ -41,8 +43,9 @@ def creds(zh: bool) -> str:
                     f'<text x="33" y="44" text-anchor="middle" font-size="30" fill="#b3261e">{FLAG[tile]}</text>'
                     f'<text x="33" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" '
                     f'textLength="{min(58, len(tile) * 11)}" lengthAdjust="spacingAndGlyphs">{tile}</text></svg>')
+        href = PAGE + ("#uscg-1229" if "USCG #1229" in detail else "#asf-training" if tile == "FR" else "")
         cells.append(
-            f'<a href="{PAGE}" style="display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;'
+            f'<a href="{href}" style="display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;'
             f'text-align:left;line-height:1.35">{mark}<span><b style="display:block;font-weight:600">{title}</b>'
             f'<span style="display:block;opacity:.75">{detail}</span></span></a>'
         )
