@@ -2772,6 +2772,36 @@
   {"label": "名校卷", "value": "先官方", "note": "再做名校卷練手感", "href": "#s-order"},
   {"label": "OTC服務", "value": "免費摸底", "note": "中英文寫作及說話", "href": "#v-en-writing"}
  ],
+ "/zh/services/hk-ad-year-two": [
+ {
+  "label": "有分數線",
+  "value": "（10 項）",
+  "note": "官網寫明 GPA",
+  "href": "#directory",
+  "tab": "有分數線"
+ },
+ {
+  "label": "逐案審批",
+  "value": "（7 項）",
+  "note": "按科目決定",
+  "href": "#directory",
+  "tab": "逐案審批"
+ },
+ {
+  "label": "要留意",
+  "value": "（5 項）",
+  "note": "不收或未寫年級",
+  "href": "#directory",
+  "tab": "要留意"
+ },
+ {
+  "label": "點樣申",
+  "value": "（5 項）",
+  "note": "步驟與代辦",
+  "href": "#directory",
+  "tab": "點樣申"
+ }
+],
  "/zh/services/hk-dse-pathways": [
   {
    "label": "先搞清",
