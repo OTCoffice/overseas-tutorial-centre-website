@@ -92,6 +92,7 @@ const groups=[
       ["受薪博士","/zh/services/europe-funded-phd/","歐盟瑪麗居里博士網絡，及 ISTA、EMBL、EPFL、荷蘭、挪威等 13 個全英語受薪博士。"],
       ["日本IT","/zh/services/japan-it/","計算機專業去日本：東大京大修士、英語項目、院試、新卒就活與工作簽證。"],
       ["日本讀研","/zh/services/japan-graduate-application/","修士與研究生路線、研究科與導師、研究計畫及出願準備。"],
+      ["陶瓷考學","陶瓷考學","日本美大陶瓷大學院：考科、作品、日語、出願日期與學費，作品集老師怎麼選。"],
       ["日本社會學","/zh/services/japan-ai-sociology/","想研究人為什麼向 AI 說心事？從日本四位教師的研究，比較問卷、媒體分析與心理實驗，再查修士考試和指導資格。"],
       ["美研申請","/zh/services/us-masters-application/","美國授課碩士：第二輪截止、雅思 7.0／7.5 門檻、12 所名校英語要求。"],
       ["美國合作","/zh/services/us-partner-schools/","美國簽約院校免代辦費：本特利大學本科及碩士學費、截止與語言要求，持續更新。"],

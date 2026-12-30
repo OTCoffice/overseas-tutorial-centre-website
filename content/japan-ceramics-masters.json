@@ -1,0 +1,474 @@
+{
+ "route": "/zh/services/japan-ceramics-masters/",
+ "file": "zh/services/japan-ceramics-masters/index.html",
+ "slug": "japan-ceramics-masters",
+ "titleZh": "日本美大陶瓷大學院｜多摩、武藏野、東藝、京都藝大、金澤、愛知考試與出願時間、作品集老師怎麼選｜海外督導 OTC",
+ "summaryZh": "日本美術大學陶瓷（陶藝）大學院：六所學校的考科、作品要求、日語門檻、出願日期與學費，研究生路線，作品集老師挑選方法及 2028 年入學時間表。",
+ "shareImageZh": "/assets/social/japan-ceramics-masters-share-20261230.png",
+ "socialImageVersion": "v=20261230-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "陶瓷考學",
+ "checked": "2026-12-30",
+ "path": "/zh/services/japan-ceramics-masters/",
+ "directory": {
+  "title": "院校目錄",
+  "subtitle": "日本美大陶瓷大學院精選（非完整名單）；2027 年 4 月入學多數已截止，可按本屆要項準備 2028 年。",
+  "searchPlaceholder": "院校、考科、日語",
+  "tipLabel": "先看日期",
+  "tip": "京都藝大 9 月、東京藝大 11 月、多摩／武藏野／金澤 12 月初出願均已截止；下一輪按 2027 年秋季準備。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "school",
+    "label": "院校"
+   },
+   {
+    "id": "exam",
+    "label": "考試"
+   },
+   {
+    "id": "prep",
+    "label": "備考"
+   },
+   {
+    "id": "svc",
+    "label": "代辦"
+   }
+  ],
+  "groups": [
+   {
+    "id": "east",
+    "label": "東京三校",
+    "desc": "多摩、武藏野、東京藝大",
+    "heroNote": "多摩、武藏、東藝",
+    "anchor": "sec-east"
+   },
+   {
+    "id": "west",
+    "label": "地方公立",
+    "desc": "京都、金澤、愛知三所公立藝大",
+    "heroNote": "京都、金澤、愛知",
+    "anchor": "sec-west"
+   },
+   {
+    "id": "route",
+    "label": "過渡路線",
+    "desc": "研究生與研修生",
+    "heroNote": "研究生、研修生",
+    "anchor": "sec-route"
+   },
+   {
+    "id": "item",
+    "label": "考核項目",
+    "desc": "作品、實技、筆試、面試",
+    "heroNote": "作品、實技、面試",
+    "anchor": "sec-item"
+   },
+   {
+    "id": "lang",
+    "label": "日語門檻",
+    "desc": "各校日語要求",
+    "heroNote": "N1、N2、英語例外",
+    "anchor": "sec-lang"
+   },
+   {
+    "id": "tutor",
+    "label": "選擇老師",
+    "desc": "換私塾前先問清楚",
+    "heroNote": "六個問題",
+    "anchor": "sec-tutor"
+   },
+   {
+    "id": "time",
+    "label": "時間安排",
+    "desc": "以 2028 年 4 月入學倒排",
+    "heroNote": "四個階段",
+    "anchor": "sec-time"
+   },
+   {
+    "id": "svc",
+    "label": "代辦項目",
+    "desc": "OTC 協助範圍",
+    "heroNote": "選校、文書、出願",
+    "anchor": "sec-svc"
+   }
+  ],
+  "cards": [
+   {
+    "group": "east",
+    "tab": "school",
+    "id": "tama",
+    "region": "東京",
+    "title": "陶瓷修士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">多摩美術大學 <i>Tama Art University</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">工藝專攻（陶）</p><div class=\"ap-tags\"><span>私立</span><span>論文＋面試</span><span>可帶作品</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地區</dt><dd>東京</dd><dt>學費</dt><dd class=\"ap-fee\">首年 1,819,000 日圓（2026 年度參考）</dd><dt>出願</dt><dd>2026/12/1–12/8（已截止）</dd></dl></div><div class=\"ap-g\"><b>考試要求</b><dl><dt>考試</dt><dd class=\"ap-score\">2027/1/25 小論文，1/26 起面試</dd><dt>語言</dt><dd class=\"ap-score\">日語 N1，或 EJU 日語讀解聽解 260＋記述 35</dd><dt>作品</dt><dd>作品 2 件＋作品集</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>小論文可用英文作答，用英文則免日語考試；陶專業不要求事前面談。</p>",
+    "more": "<h4>考試</h4><p>小論文與面試；面試時提交作品與作品集。</p><h4>日程</h4><p>出願 12/1–12/8，小論文 1/25，面試 1/26（人多時延至 1/27）。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.tamabi.ac.jp/wp-content/uploads/2026/07/2027master.pdf\" target=\"_blank\" rel=\"noopener\">多摩美大：2027 大學院募集要項</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.tamabi.ac.jp/wp-content/uploads/2026/07/2027master.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "east",
+    "tab": "school",
+    "id": "musabi",
+    "region": "東京",
+    "title": "陶瓷修士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">武藏野美術大學 <i>Musashino Art University</i></span><span class=\"ap-qs\">藝術專門院校</span></p><p class=\"ap-en\">工藝工業設計課程（含陶瓷）</p><div class=\"ap-tags\"><span>私立</span><span>構想力考試</span><span>B 日程</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地區</dt><dd>東京</dd><dt>學費</dt><dd class=\"ap-fee\">首年約 188 萬日圓，另加留學生 363,000 日圓</dd><dt>出願</dt><dd>2026/11/24–12/1（已截止）</dd></dl></div><div class=\"ap-g\"><b>考試要求</b><dl><dt>考試</dt><dd class=\"ap-score\">2027/1/20 構想力測試＋面試（面試 1/20–21）</dd><dt>語言</dt><dd class=\"ap-score\">日語 N2 或 EJU；另有面試後申請的例外</dd><dt>作品</dt><dd>研究計畫 800–1,200 字、作品最多 3 件＋作品集或論文</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>建議出願前做事前諮詢（2027 年度截止為 11/9）。</p>",
+    "more": "<h4>考試</h4><p>構想力測試 9:00–12:00，其後面試。</p><h4>語言</h4><p>日語未達標但能以英語等溝通者，可按要項向研究室查詢。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.musabi.ac.jp/wp-content/uploads/2026/07/2027_master_guideline_1.pdf\" target=\"_blank\" rel=\"noopener\">武藏野美大：2027 修士募集要項</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.musabi.ac.jp/wp-content/uploads/2026/07/2027_master_guideline_1.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "east",
+    "tab": "school",
+    "id": "geidai",
+    "region": "東京",
+    "title": "陶瓷修士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">東京藝術大學 <i>Tokyo University of the Arts</i></span><span class=\"ap-qs\">日本國立藝大</span></p><p class=\"ap-en\">工藝專攻・陶藝</p><div class=\"ap-tags\"><span>國立</span><span>實技最重</span><span>第 2 期</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地區</dt><dd>東京</dd><dt>學費</dt><dd class=\"ap-fee\">每年 642,960 日圓；入學金 338,400 日圓</dd><dt>出願</dt><dd>2026/11/13–11/20（已截止）</dd></dl></div><div class=\"ap-g\"><b>考試要求</b><dl><dt>考試</dt><dd class=\"ap-score\">2027/2/12 寫生；2/13 作品審查、鉛筆寫生、筆試；2/14 面試</dd><dt>語言</dt><dd class=\"ap-score\">日語要求以募集要項為準</dd><dt>作品</dt><dd>A4 作品集（20 袋以內）＋近 2 年作品最多 3 件</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考著色寫生與鉛筆寫生，素描底子要提早練。</p>",
+    "more": "<h4>陶藝考科</h4><p>實技（著色寫生、鉛筆寫生）、作品集與作品審查、陶藝專業筆試、面試。放榜 2/20。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://admissions.geidai.ac.jp/en/wp-content/uploads/2026/07/2027finearts_master_guideline.pdf\" target=\"_blank\" rel=\"noopener\">東京藝大：2027 美術研究科修士要項</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://admissions.geidai.ac.jp/en/wp-content/uploads/2026/07/2027finearts_master_guideline.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "west",
+    "tab": "school",
+    "id": "kcua",
+    "region": "京都",
+    "title": "陶瓷修士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">京都市立藝術大學 <i>Kyoto City University of Arts</i></span><span class=\"ap-qs\">公立藝大</span></p><p class=\"ap-en\">工藝專攻・陶瓷器</p><div class=\"ap-tags\"><span>公立</span><span>兩階段</span><span>日語材料</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地區</dt><dd>京都</dd><dt>學費</dt><dd class=\"ap-fee\">每年 535,800 日圓；入學金市外 482,000 日圓</dd><dt>出願</dt><dd>2026/9/1–9/11（已截止）</dd></dl></div><div class=\"ap-g\"><b>考試要求</b><dl><dt>考試</dt><dd class=\"ap-score\">初審作品集＋研究計畫；複審 11/14、11/16（小論文、外語、專業論述、作品、面試）</dd><dt>語言</dt><dd class=\"ap-score\">日語 N2 以上，須交成績證明</dd><dt>作品</dt><dd>近 1 年作品最多 3 件（180×90 公分以內）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>出願比多數學校早三個月，九月就截止。</p>",
+    "more": "<h4>初審</h4><p>作品集與研究計畫（約 1,200 字），以日語製作。</p><h4>複審</h4><p>小論文、外語、專業論述、提交作品、面試。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.kcua.ac.jp/wp-content/uploads/77d7bd0512f9cc4b7de437807f3a1ee3.pdf\" target=\"_blank\" rel=\"noopener\">京都藝大：2027 美術研究科募集要項</a></li><li><a href=\"https://www.kcua.ac.jp/admission/arts-gr/\" target=\"_blank\" rel=\"noopener\">京都藝大：大學院入試</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kcua.ac.jp/wp-content/uploads/77d7bd0512f9cc4b7de437807f3a1ee3.pdf"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "west",
+    "tab": "school",
+    "id": "kanazawa",
+    "region": "金澤",
+    "title": "陶瓷修士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">金澤美術工藝大學 <i>Kanazawa College of Art</i></span><span class=\"ap-qs\">公立藝大</span></p><p class=\"ap-en\">工藝專攻（陶瓷）</p><div class=\"ap-tags\"><span>公立</span><span>工藝重鎮</span><span>網上出願</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地區</dt><dd>石川縣金澤</dd><dt>學費</dt><dd class=\"ap-fee\">以學校公布為準</dd><dt>出願</dt><dd>2026/12/1–12/8（已截止）</dd></dl></div><div class=\"ap-g\"><b>考試要求</b><dl><dt>考試</dt><dd class=\"ap-score\">考科以募集要項為準</dd><dt>語言</dt><dd class=\"ap-score\">以募集要項為準</dd><dt>作品</dt><dd>材料清單見要項附表</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>2028 年入學先下載本屆要項，對照考科準備。</p>",
+    "more": "<h4>出願</h4><p>2027 年度修士出願 2026/12/1–12/8，網上系統提交。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.kanazawa-bidai.ac.jp/admission-info/master/\" target=\"_blank\" rel=\"noopener\">金澤美大：修士課程入試</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.kanazawa-bidai.ac.jp/admission-info/master/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "west",
+    "tab": "school",
+    "id": "aichi",
+    "region": "愛知",
+    "title": "陶瓷修士",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛知縣立藝術大學 <i>Aichi University of the Arts</i></span><span class=\"ap-qs\">公立藝大</span></p><p class=\"ap-en\">美術專攻・陶瓷領域</p><div class=\"ap-tags\"><span>公立</span><span>1 月下旬考</span><span>紙本要項</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>地區</dt><dd>愛知縣</dd><dt>學費</dt><dd class=\"ap-fee\">以學校公布為準</dd><dt>出願</dt><dd>以紙本募集要項為準</dd></dl></div><div class=\"ap-g\"><b>考試要求</b><dl><dt>考試</dt><dd class=\"ap-score\">2027/1/30–31</dd><dt>語言</dt><dd class=\"ap-score\">日語 N2 以上（出願時須已合格）</dd><dt>要項</dt><dd>須向學校索取紙本（含願書）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>六校中考期偏晚，手上有 N2 又已備好作品者，先向學校確認是否仍能出願。</p>",
+    "more": "<h4>博士前期</h4><p>考試 2027/1/30–31；外國人出願時須有 N2 以上。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.aichi-fam-u.ac.jp/admission/information/03.html\" target=\"_blank\" rel=\"noopener\">愛知藝大：大學院入試（美術）</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aichi-fam-u.ac.jp/admission/information/03.html"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "route",
+    "tab": "school",
+    "id": "aichi-ug-res",
+    "region": "日本",
+    "title": "秋季研究",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛知縣立藝術大學 <i>研究生</i></span><span class=\"ap-qs\">過渡路線</span></p><p class=\"ap-en\">美術學部研究生（後期入學）</p><div class=\"ap-tags\"><span>一年期</span><span>秋季入學</span></div><div class=\"ap-g\"><b>時間安排</b><dl><dt>出願</dt><dd class=\"ap-score\">2027/4/7–4/14</dd><dt>要項</dt><dd>2027 年 1 月中旬公布</dd><dt>陶瓷</dt><dd>能否接收以要項為準</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想早一步進校熟悉研究室，可盯 1 月公布的要項。</p>",
+    "more": "<p>後期入學研究生出願 2027/4/7–4/14，募集要項預定 2027 年 1 月中旬公布。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.aichi-fam-u.ac.jp/admission/information/07.html\" target=\"_blank\" rel=\"noopener\">愛知藝大：研究生・研修生選考</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aichi-fam-u.ac.jp/admission/information/07.html"
+    }
+   },
+   {
+    "group": "route",
+    "tab": "school",
+    "id": "aichi-kenshu",
+    "region": "日本",
+    "title": "大院研修",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">愛知縣立藝術大學 <i>研修生</i></span><span class=\"ap-qs\">不授學分</span></p><p class=\"ap-en\">美術研究科研修生</p><div class=\"ap-tags\"><span>一年期</span><span>無學分</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>出願</dt><dd class=\"ap-score\">2026/12/2–12/9（已截止）</dd><dt>性質</dt><dd>研修特定主題，不取得學分</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>下一輪以學校公布為準。</p>",
+    "more": "<p>研修生期間一年，不能取得學分。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.aichi-fam-u.ac.jp/admission/information/07.html\" target=\"_blank\" rel=\"noopener\">愛知藝大：研究生・研修生選考</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.aichi-fam-u.ac.jp/admission/information/07.html"
+    }
+   },
+   {
+    "group": "route",
+    "tab": "school",
+    "id": "musabi-res",
+    "region": "日本",
+    "title": "停收提醒",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">武藏野美術大學 <i>研究生</i></span><span class=\"ap-qs\">路線已變</span></p><p class=\"ap-en\">工藝工業設計・學部研究生</p><div class=\"ap-tags\"><span>注意舊資料</span></div><div class=\"ap-g\"><b>基本資料</b><dl><dt>現況</dt><dd class=\"ap-score\">工藝工業設計已不再收學部研究生</dd><dt>改走</dt><dd>直接考修士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>舊攻略寫的研究生跳板，這裡走不通。</p>",
+    "more": "<p>2027 年度學部研究生募集要項列明的招收範圍已不含工藝工業設計。</p><p class=\"cd-source\">官方頁面相關內容的中文整理，非官方譯文。核對：2026-12-30。</p><ul><li><a href=\"https://www.musabi.ac.jp/wp-content/uploads/2026/07/2027_research_student_guideline.pdf\" target=\"_blank\" rel=\"noopener\">武藏野美大：2027 研究生募集要項</a></li></ul>",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.musabi.ac.jp/wp-content/uploads/2026/07/2027_research_student_guideline.pdf"
+    }
+   },
+   {
+    "group": "item",
+    "tab": "exam",
+    "id": "portfolio",
+    "region": "日本",
+    "title": "作品取向",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考核項目 <i>Exam</i></span><span class=\"ap-qs\">考試</span></p><p class=\"ap-en\">作品集</p><div class=\"ap-tags\"><span>各校不同</span><span>現有作品</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>多摩</dt><dd>面試時交作品 2 件＋作品集</dd><dt>武藏野</dt><dd>作品最多 3 件＋作品集或論文</dd><dt>東藝</dt><dd>A4 作品集 20 袋以內＋作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先定學校，再按要項裁作品集，不要一本交所有學校。</p>"
+   },
+   {
+    "group": "item",
+    "tab": "exam",
+    "id": "works",
+    "region": "日本",
+    "title": "實物作品",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考核項目 <i>Exam</i></span><span class=\"ap-qs\">考試</span></p><p class=\"ap-en\">提交作品</p><div class=\"ap-tags\"><span>件數有限</span><span>年份限制</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>東藝</dt><dd>最多 3 件，近 2 年製作</dd><dt>京都</dt><dd>最多 3 件，近 1 年製作</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>燒成要時間，作品要提前半年以上排窯。</p>"
+   },
+   {
+    "group": "item",
+    "tab": "exam",
+    "id": "jitsugi",
+    "region": "日本",
+    "title": "寫生實技",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考核項目 <i>Exam</i></span><span class=\"ap-qs\">考試</span></p><p class=\"ap-en\">實技考試</p><div class=\"ap-tags\"><span>現場考</span><span>素描</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>東藝</dt><dd>著色寫生、鉛筆寫生</dd><dt>武藏野</dt><dd>構想力測試 3 小時</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只改作品集不練現場考，容易吃虧。</p>"
+   },
+   {
+    "group": "item",
+    "tab": "exam",
+    "id": "essay",
+    "region": "日本",
+    "title": "筆試論述",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考核項目 <i>Exam</i></span><span class=\"ap-qs\">考試</span></p><p class=\"ap-en\">小論文與筆試</p><div class=\"ap-tags\"><span>專業知識</span><span>寫作</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>多摩</dt><dd>小論文</dd><dt>京都</dt><dd>小論文、專業論述、外語</dd><dt>東藝</dt><dd>陶藝專業知識筆試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>用日語寫陶瓷材料、技法與創作想法，要單獨練。</p>"
+   },
+   {
+    "group": "item",
+    "tab": "exam",
+    "id": "plan",
+    "region": "日本",
+    "title": "研究計畫",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考核項目 <i>Exam</i></span><span class=\"ap-qs\">考試</span></p><p class=\"ap-en\">研究計畫書</p><div class=\"ap-tags\"><span>創作方向</span><span>字數</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>武藏野</dt><dd>A4，800–1,200 字</dd><dt>京都</dt><dd>約 1,200 字</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寫清楚做什麼、用什麼土與燒法、為何選這個研究室。</p>"
+   },
+   {
+    "group": "item",
+    "tab": "exam",
+    "id": "mensetsu",
+    "region": "日本",
+    "title": "口頭面試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">考核項目 <i>Exam</i></span><span class=\"ap-qs\">考試</span></p><p class=\"ap-en\">面試</p><div class=\"ap-tags\"><span>日語</span><span>講作品</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>內容</dt><dd>講作品、研究計畫、入學後打算</dd><dt>準備</dt><dd>每件作品備好日語說明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>老師代寫的稿背不熟，一追問就露底。</p>"
+   },
+   {
+    "group": "lang",
+    "tab": "exam",
+    "id": "n1",
+    "region": "日本",
+    "title": "一級日語",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日語要求 <i>Japanese</i></span><span class=\"ap-qs\">語言</span></p><p class=\"ap-en\">N1</p><div class=\"ap-tags\"><span>最穩妥</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>多摩</dt><dd>N1 或 EJU 指定分數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>目標包含多摩，就按 N1 備考。</p>"
+   },
+   {
+    "group": "lang",
+    "tab": "exam",
+    "id": "n2",
+    "region": "日本",
+    "title": "二級日語",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日語要求 <i>Japanese</i></span><span class=\"ap-qs\">語言</span></p><p class=\"ap-en\">N2</p><div class=\"ap-tags\"><span>門檻</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>武藏野</dt><dd>N2 或 EJU</dd><dt>京都</dt><dd>N2 以上</dd><dt>愛知</dt><dd>N2 以上</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>JLPT 每年 7 月、12 月開考，趕在出願前拿到成績。</p>"
+   },
+   {
+    "group": "lang",
+    "tab": "exam",
+    "id": "eng",
+    "region": "日本",
+    "title": "英文例外",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">日語要求 <i>Japanese</i></span><span class=\"ap-qs\">語言</span></p><p class=\"ap-en\">英語作答</p><div class=\"ap-tags\"><span>有條件</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>多摩</dt><dd>小論文可用英文寫，免日語考試</dd><dt>武藏野</dt><dd>可按要項查詢面試後申請的例外</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>例外只限個別學校，入學後上課仍多用日語。</p>"
+   },
+   {
+    "group": "tutor",
+    "tab": "prep",
+    "id": "ask-exam",
+    "region": "日本",
+    "title": "先問考科",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選作品集老師 <i>Tutor</i></span><span class=\"ap-qs\">選師</span></p><p class=\"ap-en\">問得出考科嗎</p><div class=\"ap-tags\"><span>第一步</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>問法</dt><dd>「這間學校陶瓷考什麼、哪天出願？」</dd><dt>合格</dt><dd>當場講得出或翻要項答</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>反過來問學生考什麼的老師，選校幫不上忙。</p>"
+   },
+   {
+    "group": "tutor",
+    "tab": "prep",
+    "id": "ask-list",
+    "region": "日本",
+    "title": "要選校單",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選作品集老師 <i>Tutor</i></span><span class=\"ap-qs\">選師</span></p><p class=\"ap-en\">選校名單</p><div class=\"ap-tags\"><span>衝穩保</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>內容</dt><dd>每校考科、日語、出願日、作品件數</dd><dt>數量</dt><dd>衝、穩、保各至少一所</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有書面名單和時間表，容易錯過出願。</p>"
+   },
+   {
+    "group": "tutor",
+    "tab": "prep",
+    "id": "ask-craft",
+    "region": "日本",
+    "title": "看懂工藝",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選作品集老師 <i>Tutor</i></span><span class=\"ap-qs\">選師</span></p><p class=\"ap-en\">陶瓷專業</p><div class=\"ap-tags\"><span>專業對口</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>問</dt><dd>教過陶瓷或工藝的學生嗎</dd><dt>看</dt><dd>對土、釉、燒成能否給意見</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>純美術或設計背景的老師，未必熟悉工藝系。</p>"
+   },
+   {
+    "group": "tutor",
+    "tab": "prep",
+    "id": "ask-rhythm",
+    "region": "日本",
+    "title": "約定頻率",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選作品集老師 <i>Tutor</i></span><span class=\"ap-qs\">選師</span></p><p class=\"ap-en\">上課與回饋</p><div class=\"ap-tags\"><span>不放養</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>寫明</dt><dd>多久一次、改幾輪、幾天回覆</dd><dt>付款</dt><dd>分期付，不一次付清</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>人好不等於有進度，每月對一次時間表。</p>"
+   },
+   {
+    "group": "tutor",
+    "tab": "prep",
+    "id": "ask-trial",
+    "region": "日本",
+    "title": "先試一課",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選作品集老師 <i>Tutor</i></span><span class=\"ap-qs\">選師</span></p><p class=\"ap-en\">試聽</p><div class=\"ap-tags\"><span>換之前</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>帶上</dt><dd>現有作品照片＋目標學校</dd><dt>比較</dt><dd>回饋是否具體到某件作品</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>換私塾前試聽兩三家。</p>"
+   },
+   {
+    "group": "tutor",
+    "tab": "prep",
+    "id": "ask-self",
+    "region": "日本",
+    "title": "分清分工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">選作品集老師 <i>Tutor</i></span><span class=\"ap-qs\">選師</span></p><p class=\"ap-en\">自己要做的事</p><div class=\"ap-tags\"><span>省時間</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>自己</dt><dd>查要項、定日期、練日語</dd><dt>老師</dt><dd>作品方向、研究計畫、模擬面試</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要項每年 7 月前後公布，親自看一遍最保險。</p>"
+   },
+   {
+    "group": "time",
+    "tab": "prep",
+    "id": "t1",
+    "region": "日本",
+    "title": "開年打底",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2028 年 4 月入學 <i>Timeline</i></span><span class=\"ap-qs\">時間</span></p><p class=\"ap-en\">2027 年 1–6 月</p><div class=\"ap-tags\"><span>時間線</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>做</dt><dd>日語衝 N2／N1、整理舊作、定研究方向</dd><dt>考</dt><dd>7 月 JLPT</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>起步先做語言，作品同步燒。</p>"
+   },
+   {
+    "group": "time",
+    "tab": "prep",
+    "id": "t2",
+    "region": "日本",
+    "title": "夏季定校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2028 年 4 月入學 <i>Timeline</i></span><span class=\"ap-qs\">時間</span></p><p class=\"ap-en\">2027 年 7–8 月</p><div class=\"ap-tags\"><span>時間線</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>做</dt><dd>下載 2028 要項，核對考科與日期</dd><dt>約</dt><dd>研究室事前諮詢</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>京都藝大九月出願，八月前要備齊。</p>"
+   },
+   {
+    "group": "time",
+    "tab": "prep",
+    "id": "t3",
+    "region": "日本",
+    "title": "秋冬出願",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2028 年 4 月入學 <i>Timeline</i></span><span class=\"ap-qs\">時間</span></p><p class=\"ap-en\">2027 年 9–12 月</p><div class=\"ap-tags\"><span>時間線</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>京都</dt><dd>9 月</dd><dt>東藝</dt><dd>11 月</dd><dt>多摩、武藏、金澤</dt><dd>約 11–12 月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日期按 2027 年度推算，以 2028 要項為準。</p>"
+   },
+   {
+    "group": "time",
+    "tab": "prep",
+    "id": "t4",
+    "region": "日本",
+    "title": "冬末應考",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2028 年 4 月入學 <i>Timeline</i></span><span class=\"ap-qs\">時間</span></p><p class=\"ap-en\">2027 年 11 月–2028 年 2 月</p><div class=\"ap-tags\"><span>時間線</span></div><div class=\"ap-g\"><b>怎麼做</b><dl><dt>順序</dt><dd>京都 → 武藏、多摩 → 愛知 → 東藝</dd><dt>做</dt><dd>模擬面試、寫生衝刺</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>各校考期錯開，能多考幾所。</p>"
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-plan",
+    "region": "日本",
+    "title": "選校時表",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 OTC <i>Service</i></span><span class=\"ap-qs\">代辦</span></p><p class=\"ap-en\">選校與時間表</p><div class=\"ap-tags\"><span>評估報價</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>我們做</dt><dd>按背景、日語、作品列學校與出願日</dd><dt>要提供</dt><dd>本科專業、日語成績、作品照片、入學年份</dd></dl></div><p class=\"ap-hl\"><b>提示：</b>免費初步評估。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-graduate-application/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-docs",
+    "region": "日本",
+    "title": "文書面試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 OTC <i>Service</i></span><span class=\"ap-qs\">代辦</span></p><p class=\"ap-en\">研究計畫與面試</p><div class=\"ap-tags\"><span>評估報價</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>我們做</dt><dd>研究計畫書修改、出願材料、日語面試練習</dd><dt>不做</dt><dd>不代做作品，不保證錄取</dd></dl></div><p class=\"ap-hl\"><b>提示：</b>費用按難易程度評估。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/art-portfolio-coaching/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   },
+   {
+    "group": "svc",
+    "tab": "svc",
+    "id": "v-apply",
+    "region": "日本",
+    "title": "出願代辦",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">海外督導 OTC <i>Service</i></span><span class=\"ap-qs\">代辦</span></p><p class=\"ap-en\">遞交申請</p><div class=\"ap-tags\"><span>評估報價</span></div><div class=\"ap-g\"><b>服務內容</b><dl><dt>我們做</dt><dd>索取要項、整理表格、核對郵寄期限</dd><dt>費用</dt><dd class=\"ap-fee\">評估報價</dd></dl></div><p class=\"ap-hl\"><b>提示：</b>校方報名費、學費另付。</p>",
+    "primary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-graduate-application/"
+    },
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ],
+  "footer": "<p>日期、考科、學費及要求以各校當年募集要項為準。核對：2026-12-30。OTC 提供選校、文書、面試練習及出願協助，費用評估報價，不保證錄取結果。</p>"
+ }
+}
