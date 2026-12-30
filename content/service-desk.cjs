@@ -270,7 +270,7 @@ const groups=[
       ["旅遊規劃","/zh/services/travel-planning/","歐洲看雪、海島、親子、蜜月等 164 項；行程規劃、機票住宿代訂，挑好立即代辦。"],
       ["旅行服務","/zh/services/travel-services/","家長探校、送學、畢業典禮與英國自由行；行程規劃和單項代辦評估報價。"],
       ["韓國練習生","/zh/services/korea-kpop-trainee/","台灣藝校選科、韓國藝高大學、甄選、合約與防詐。"],
-      ["澳門讀研","/zh/services/macau-masters/","澳大、澳科大工科碩士，雙非門檻與截止日期。"],
+      ["澳門碩博","/zh/services/macau-masters/","各學科碩士、博士專業總表，逐校排名、學費與截止。"],
       ["首爾親子","/zh/services/seoul-family-kpop-experience/","舞蹈、妝髮與拍攝比較；兒童年齡、家長陪同及預訂協助。"]
     ]]
   ]],
