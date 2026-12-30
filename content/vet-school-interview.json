@@ -9,7 +9,7 @@
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "updated": "2026-12-08",
- "intro": "英國獸醫錄取的最後一關是面試，各校形式差很遠：愛丁堡七站 MMI、格拉斯哥網上或香港現場、諾丁漢觀察題、薩里錄影、劍橋學院面試。OTC 的獸醫面試題庫按這些學校分類，覆蓋英國 11 所獸醫學院的本科、畢業生加速和預科課程，再配合全真模擬。題庫和練習內容在付款後於學員平台開放，這頁先介紹內容和流程。",
+ "intro": "英國獸醫錄取的最後一關是面試，各校形式差很遠：愛丁堡七站 MMI、格拉斯哥網上或香港現場、諾丁漢觀察題、薩里錄影、劍橋學院面試。OTC 的獸醫面試題庫按這些學校分類，覆蓋英國 11 所獸醫學院的本科、畢業生加速和預科課程，再配合全真模擬。題庫和練習內容在付款後於學員平台開放，這頁先介紹內容和流程。香港城大獸醫的非聯招日期見下方城大卡，另可安排全真模擬面試。",
  "directory": {
   "title": "題庫範圍",
   "subtitle": "按學校看面試形式和題庫重點，或按題型瀏覽；完整題目在學員平台。",
@@ -31,6 +31,24 @@
   "tip": "面試形式以學校當年面試通知為準；題目為練習用，不是學校實際試題。",
   "groupTitle": "題庫範圍",
   "cards": [
+   {
+     "id": "cityu",
+     "tab": "school",
+     "region": "香港",
+     "title": "城大",
+     "chips": [
+       "Casper",
+       "MMI"
+     ],
+     "desc": "<p>2027 年非聯招：1 月 15 日截止，文件一併上載；入圍者 1 月中收到 Casper 報名邀請，1 月 27 日考；MMI 3 月 13–14 日。按站點安排全真模擬。</p>",
+     "noteLabel": "",
+     "note": "",
+     "wide": false,
+     "primary": {
+       "label": "官方說明",
+       "href": "https://www.cityu.edu.hk/jcc/education/bachelor-veterinary-medicine/admission/non-jupas"
+     }
+   },
    {
     "id": "rvc",
     "tab": "school",
