@@ -10,7 +10,7 @@
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "socialTitleZh": "DSE升學",
- "checked": "2026-12-12",
+ "checked": "2026-12-30",
  "programmes": [
   {
    "id": "dse-score",
@@ -183,6 +183,109 @@
    ],
    "fund": "na",
    "status": "check"
+  },
+  {
+   "subject": "hk",
+   "region": "香港",
+   "duration": "—",
+   "fund": "na",
+   "status": "check",
+   "language": "英文 2 級起",
+   "internal": "/zh/asso-hd-university-progression/",
+   "id": "hk-subdeg-min",
+   "code": "副學位",
+   "title": "最低門檻",
+   "badge": "五科 2 級",
+   "url": "https://www.hkeaa.edu.hk/tc/recognition/local_studies_and_employment/local/",
+   "intro": "副學士和高級文憑的最低要求：文憑試五科 2 級，當中包括中文和英文。公社科考「達標」可算一科。個別課程另有要求。",
+   "background": "五科 2 級（含中英）",
+   "deadline": "副學士／高級文憑",
+   "details": [
+    [
+     "科目算法",
+     "五個科目（包括中國語文和英國語文）達第 2 級；公民與社會發展科及應用學習科目以「達標」計；數學延伸部分第 2 級亦接受。"
+    ],
+    [
+     "溫書次序",
+     "先保中文、英文到 2 級，再湊足另外三科。"
+    ]
+   ],
+   "sources": [
+    [
+     "考評局：本地大學及專上教育",
+     "https://www.hkeaa.edu.hk/tc/recognition/local_studies_and_employment/local/"
+    ]
+   ]
+  },
+  {
+   "subject": "hk",
+   "region": "香港",
+   "duration": "—",
+   "fund": "na",
+   "status": "check",
+   "language": "英文 2 級起",
+   "internal": "/zh/asso-hd-university-progression/",
+   "id": "hk-eapp",
+   "code": "E-APP",
+   "title": "提早報名",
+   "badge": "首輪開放中",
+   "url": "https://www.eapp.gov.hk/tc/",
+   "intro": "聯招以外的副學位和學士課程，放榜前經 E-APP 一次過報，院校有機會先發有條件取錄。首輪到 2027 年 5 月 18 日，次輪 5 月 21 日至 7 月 6 日。",
+   "background": "2027 年應屆考生",
+   "deadline": "首輪較早處理",
+   "details": [
+    [
+     "時間",
+     "首輪 2026 年 12 月 3 日至 2027 年 5 月 18 日；次輪 2027 年 5 月 21 日至 7 月 6 日。"
+    ],
+    [
+     "涵蓋",
+     "約 27 所專上院校、超過 460 個課程；平台免費，不保證取錄。"
+    ],
+    [
+     "留意",
+     "收到有條件取錄後，留位費和期限按各院校公布。"
+    ]
+   ],
+   "sources": [
+    [
+     "E-APP 官方網站",
+     "https://www.eapp.gov.hk/tc/"
+    ]
+   ]
+  },
+  {
+   "subject": "hk",
+   "region": "香港",
+   "duration": "—",
+   "fund": "na",
+   "status": "check",
+   "language": "文憑包括中英文",
+   "internal": "/zh/asso-hd-university-progression/",
+   "id": "hk-dae",
+   "code": "兜底",
+   "title": "應用教育",
+   "badge": "未達 2 級",
+   "url": "https://amp.edb.edcity.hk/tc/faq",
+   "intro": "放榜後未夠五科 2 級，可讀應用教育文憑（前身毅進）。完成後相當於文憑試五科 2 級（含中英），之後再報副學位。",
+   "background": "中六離校生",
+   "deadline": "讀完再升副學位",
+   "details": [
+    [
+     "資歷",
+     "應用教育文憑的資歷相當於文憑試五科（包括中國語文和英國語文）第 2 級；修畢延伸數學補充科目者，另計數學。"
+    ],
+    [
+     "留意",
+     "個別副學位課程可能另有科目要求，報讀前查院校。"
+    ]
+   ],
+   "sources": [
+    [
+     "教育局 AMP：常見問題",
+     "https://amp.edb.edcity.hk/tc/faq"
+    ]
+   ]
   },
   {
    "id": "hk-asso",
