@@ -284,3 +284,4 @@ test('both public payment routes reuse the invoice function within the function 
   assert.equal(functions.some((name) => routes.includes(name.slice(0, -3))), false);
   assert.ok(functions.length <= 12);
 });
+test('claimable sandbox credentials are accepted only in test mode',()=>{assert.equal(checkoutConfig({...env,OTC_PAST_PAPERS_STRIPE_KEY:'rkcs_test_synthetic'}).mode,'test');assert.equal(checkoutConfig({...env,OTC_PAST_PAPERS_CHECKOUT:'live',VERCEL_ENV:'production',OTC_PAST_PAPERS_STRIPE_KEY:'rkcs_test_synthetic',OTC_PAST_PAPERS_WEBHOOK_SECRET:'whsec_synthetic',RESEND_API_KEY:'synthetic'}),null);assert.equal(checkoutConfig({...env,OTC_PAST_PAPERS_STRIPE_KEY:'rkcs_live_synthetic'}),null)});
