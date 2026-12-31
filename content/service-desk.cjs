@@ -239,6 +239,7 @@ const groups=[
       ["中文出路","/zh/services/chinese-major-abroad/","中文系出國：海外教中文崗位、國際中文教師證書、語言翻譯碩士與第二外語選擇。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
       ["澳洲碩博","/zh/services/australia-research-masters/","研究型與授課型比較、485 工簽、打分與墨大生物科技要求。"],
+      ["青年百億","/zh/services/taiwan-youth-pathfinder/","舊金山高中生見習的資格、面談時程與準備。"],
       ["澳洲博後","/zh/services/australia-postdoc/","自帶簽證是什麼意思、482 和 408 擔保、485、轉永居與審批時間。"],
       ["澳洲幼教","/zh/services/australia-early-childhood/","幼教老師及托育員：ACECQA 評估、482／186 擔保、維州 190、加薪與入行獎勵。"],
       ["香港專線","/zh/services/australia-hong-kong-stream/","港人澳洲 189／191 香港專線永居、485／482 五年簽及核對註冊移民代理。"],

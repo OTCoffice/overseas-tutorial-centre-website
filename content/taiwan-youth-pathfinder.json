@@ -1,0 +1,215 @@
+{
+ "slug": "taiwan-youth-pathfinder",
+ "route": "/zh/services/taiwan-youth-pathfinder/",
+ "path": "/zh/services/taiwan-youth-pathfinder/",
+ "file": "zh/services/taiwan-youth-pathfinder/index.html",
+ "checked": "2026-12-31",
+ "count": 9,
+ "name": "青年百億",
+ "eyebrow": "OTC · 台灣計畫",
+ "sub": "舊金山高中生見習",
+ "intro": "MJ-2-1 資格、時程和面談準備。",
+ "parent": "/zh/services/taiwan-exchange-support/",
+ "parentName": "台灣交換",
+ "ask": "想評估青年百億面談準備。（未成年請由家長聯絡）\n年級：\n英文程度：\n申請項目：",
+ "titleZh": "青年百億｜MJ-2-1 舊金山高中生見習、面談時程與準備｜海外督導 OTC",
+ "summaryZh": "青年百億海外圓夢 MJ-2-1 舊金山見習：15 至 17 歲資格、獎勵金撥付、116 年第一梯次書審與面談時程、評分比例與面談準備。",
+ "shareImageZh": "/assets/social/taiwan-youth-pathfinder-share-20261231.png",
+ "socialImageVersion": "v=20261231",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "青年百億",
+ "directory": {
+  "title": "舊金山組",
+  "subtitle": "資格、時程、評分與面談準備。",
+  "searchPlaceholder": "面談、資格、費用",
+  "tipLabel": "目前進度",
+  "tip": "116 年第一梯次面談排在 1 月中旬至 2 月上旬，正式錄取名單要看官方平臺通知。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "mj",
+    "label": "項目資格"
+   },
+   {
+    "id": "time",
+    "label": "時程評分"
+   },
+   {
+    "id": "prep",
+    "label": "面談備案"
+   }
+  ],
+  "groups": [
+   {
+    "id": "mj",
+    "label": "項目資格",
+    "desc": "舊金山 17 日",
+    "heroNote": "",
+    "anchor": "sec-mj"
+   },
+   {
+    "id": "time",
+    "label": "時程評分",
+    "desc": "書審與面談",
+    "heroNote": "",
+    "anchor": "sec-time"
+   },
+   {
+    "id": "prep",
+    "label": "面談備案",
+    "desc": "練習與替代",
+    "heroNote": "",
+    "anchor": "sec-prep"
+   }
+  ],
+  "cards": [
+   {
+    "group": "mj",
+    "tab": "mj",
+    "id": "mj21",
+    "region": "",
+    "title": "舊金山見習",
+    "chips": [
+     "MJ-2-1",
+     "20 名"
+    ],
+    "desc": "共創未來新視界：116 年 7 月 11 日至 27 日，含飛行共 17 日，走訪灣區社會企業與育成組織。",
+    "more": "<p>主題是社會創新與影響力創業，見習單位參考包括 Berkeley SkyDeck 等。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://twpathfinder.yda.gov.tw/overview1517"
+    }
+   },
+   {
+    "group": "mj",
+    "tab": "mj",
+    "id": "who",
+    "region": "",
+    "title": "申請資格",
+    "chips": [
+     "15 至 17 歲",
+     "英文 B2"
+    ],
+    "desc": "中華民國國籍，15 至未滿 18 歲或高中職在學；中英文能力佳，英文約 CEFR B2。",
+    "more": "<p>B2 要求能做基本社交與商務對話。需自備筆電等設備，並全程參加行前培訓、海外見習與返國推廣。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://twpathfinder.yda.gov.tw/overview1517"
+    }
+   },
+   {
+    "group": "mj",
+    "tab": "mj",
+    "id": "cost",
+    "region": "",
+    "title": "費用補助",
+    "chips": [
+     "獎勵金",
+     "分兩期"
+    ],
+    "desc": "獎勵金分兩期撥付：90% 行前、10% 結案後，依實際支出核銷；必要時要先墊付。",
+    "more": "<p>機票限經濟艙。旅行保險由參加者自行投保，海外意外至少新臺幣 200 萬元、醫療 20 萬元。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://twpathfinder.yda.gov.tw/signup_d/online_signup_151730_file1"
+    }
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "schedule",
+    "region": "",
+    "title": "審查時程",
+    "chips": [
+     "12 月書審",
+     "1 至 2 月面談"
+    ],
+    "desc": "116 年第一梯次：11 月 30 日截止，12 月中下旬書審，1 月中旬至 2 月上旬面談。",
+    "more": "<p>面談以線上為主。錄取公告日期簡章未寫明，結果在計畫平臺通知，要自己登入查詢；錄取後 1 週內回覆繳件。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://twpathfinder.yda.gov.tw/signup_d/online_signup_151730_file1"
+    }
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "score",
+    "region": "",
+    "title": "評分重點",
+    "chips": [
+     "40・20・40",
+     "三項"
+    ],
+    "desc": "學經歷與圓夢機會的契合 40%、申請動機 20%、預期效益與未來發展 40%。",
+    "more": "<p>依第一梯次海外翱翔組簡章的一般申請審查項目。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://twpathfinder.yda.gov.tw/signup_d/online_signup_151730_file1"
+    }
+   },
+   {
+    "group": "time",
+    "tab": "time",
+    "id": "minor",
+    "region": "",
+    "title": "未成年文件",
+    "chips": [
+     "監護人同意",
+     "錄取後繳件"
+    ],
+    "desc": "未滿 18 歲要附監護人同意書；錄取後另有行政契約、保證人等文件。",
+    "more": "<p>文件格式和期限以簡章及錄取通知為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://twpathfinder.yda.gov.tw/signup_d/online_signup_151730_file1"
+    }
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "interview",
+    "region": "",
+    "title": "面談準備",
+    "chips": [
+     "自我介紹",
+     "動機"
+    ],
+    "desc": "準備中英文自我介紹；把社團、專題經歷連到社會創新，並講清楚回國後要做什麼。",
+    "more": "<p>練習回答：為什麼是這個計畫、能帶回什麼、遇到分工問題怎麼處理。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "mock",
+    "region": "",
+    "title": "模擬面談",
+    "chips": [
+     "家長聯絡",
+     "評估報價"
+    ],
+    "desc": "OTC 提供中英文模擬面談與表達練習；未成年人請由家長聯絡。",
+    "more": "<p>不代寫成果、不保證錄取，與主辦單位無合作或代理關係。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>"
+   },
+   {
+    "group": "prep",
+    "tab": "prep",
+    "id": "backup",
+    "region": "",
+    "title": "沒上備案",
+    "chips": [
+     "下一梯次",
+     "暑期項目"
+    ],
+    "desc": "沒錄取還能看下一梯次或自費暑期項目；先比對年齡、費用和簽證。",
+    "more": "<p>下一梯次的日期、項目與年齡條件，以官方平臺公告為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以官方平台公告為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://twpathfinder.yda.gov.tw/overview1517"
+    }
+   }
+  ]
+ }
+}
