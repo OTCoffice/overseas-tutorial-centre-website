@@ -4425,5 +4425,7 @@
  },
  {"route": "/zh/services/interview-coaching/", "slug": "interview-coaching", "head": "面試輔導", "en": "Interview Coaching", "items": ["大學入學面試", "獸醫考試與面試", "台灣研究所"]},
  {"route": "/zh/subject-planning/ireland-veterinary/", "slug": "ireland-veterinary", "head": "愛爾蘭獸醫", "en": "Irish Vet Schools", "items": ["UCD・SETU・ATU", "入學要求", "Casper 與 GAMSAT"]},
- {"route": "/zh/subject-planning/new-zealand-veterinary/", "slug": "new-zealand-veterinary", "head": "紐西蘭獸醫", "en": "New Zealand Vet School", "items": ["梅西大學 BVSc", "2027 國際學費", "Casper 與 MMI"]}
+ {"route": "/zh/subject-planning/new-zealand-veterinary/", "slug": "new-zealand-veterinary", "head": "紐西蘭獸醫", "en": "New Zealand Vet School", "items": ["梅西大學 BVSc", "2027 國際學費", "Casper 與 MMI"]},
+{"route": "/zh/vocational-training/ecfvg/", "slug": "ecfvg", "head": "獸醫認證", "en": "ECFVG for Foreign Vet Grads", "items": ["BCSE 與 CPE", "英語要求", "實習申請"]},
+{"route": "/zh/vocational-training/pave/", "slug": "pave", "head": "獸醫認證", "en": "PAVE Certificate Pathway", "items": ["QSE 備考", "臨床輪轉 ECE", "實習申請"]}
 ]
