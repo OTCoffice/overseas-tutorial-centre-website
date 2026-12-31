@@ -86,7 +86,7 @@ ${c.chips?.length ? `<div class="cd-chips">${c.chips.map(x => `<span>${esc(x)}</
 <div class="cd-desc">${c.steps?.length ? require('./step-flow.cjs').renderSteps(c.steps) + (c.desc || '') : c.desc}</div>
 ${c.more ? `<template class="cd-more">${c.more}</template>` : ''}
 ${c.note ? `<div class="cd-note"><b>${esc(c.noteLabel || '提醒')}：</b>${c.note}</div>` : ''}
-${c.primary || c.secondary ? `<div class="cd-btns">${btn(c.primary, 'cd-p')}${btn(c.secondary, 'cd-s')}</div>` : ''}
+${c.primary || c.secondary || c.actions ? `<div class="cd-btns">${btn(c.primary, 'cd-p')}${btn(c.secondary, 'cd-s')}${(c.actions || []).map(a => btn(a, 'cd-s')).join('')}</div>` : ''}
 </article>`;
 }
 function gridHtml(d, render = card) {

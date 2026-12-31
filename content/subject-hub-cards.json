@@ -403,14 +403,44 @@
    "group": "med",
    "title": "澳洲獸醫",
    "region": "獸醫",
-   "desc": "墨大、悉大 DVM 先修科與 7 所獸醫學院，本科直入或學士後四年。",
+   "desc": "墨大、悉大 DVM 先修科與 8 所獸醫學院，本科直入或學士後四年。",
    "chips": [
     "DVM",
-    "7 所"
+    "8 所"
    ],
    "primary": {
     "label": "查看專頁",
     "href": "/zh/subject-planning/australia-veterinary/"
+   }
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "愛爾蘭獸醫",
+   "region": "獸醫",
+   "desc": "UCD、SETU、ATU 三所獸醫學院的入學要求與面試。",
+   "chips": [
+    "3 所",
+    "Casper"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/ireland-veterinary/"
+   }
+  },
+  {
+   "tab": "醫學健康",
+   "group": "med",
+   "title": "紐西蘭獸醫",
+   "region": "獸醫",
+   "desc": "梅西大學 BVSc 學費、甄選與 MMI。",
+   "chips": [
+    "梅西",
+    "BVSc"
+   ],
+   "primary": {
+    "label": "查看專頁",
+    "href": "/zh/subject-planning/new-zealand-veterinary/"
    }
   },
   {

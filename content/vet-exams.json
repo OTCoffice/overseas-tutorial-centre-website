@@ -1,0 +1,955 @@
+{
+ "checked": "2026-12-31",
+ "schools": [
+  {
+   "id": "rvc",
+   "c": "英國",
+   "region": "倫敦",
+   "title": "RVC",
+   "en": "Royal Veterinary College",
+   "chips": [
+    "MMI",
+    "現場"
+   ],
+   "exam": "不設學前考；申請後另交補充問卷。",
+   "iv": "MMI，不經面試不發錄取；同時報多個 RVC 獸醫課程只面一次。2027 入學面試現場進行。",
+   "q": [
+    [
+     "一位主人想給超重的狗繼續加餐，理由是「牠開心就好」。你怎樣回應？",
+     "先聽對方顧慮，再講體重對關節和壽命的影響，給一個做得到的小步驟。"
+    ],
+    [
+     "講一次你在診所或農場看到、令你改變看法的事。",
+     "交代情境、看到甚麼、原本怎樣想、後來怎樣改。"
+    ]
+   ],
+   "src": [
+    [
+     "RVC 面試甄選說明",
+     "https://www.rvc.ac.uk/Media/Default/study/Undergraduate/documents/How%20do%20we%20select%20applicants%20for%20our%20Veterinary%20Medicine%20degrees%202026%20entry.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "cam",
+   "c": "英國",
+   "region": "劍橋",
+   "title": "劍橋大學",
+   "en": "University of Cambridge",
+   "chips": [
+    "ESAT",
+    "學院面試"
+   ],
+   "exam": "ESAT（工程與科學入學試），10 月應考。",
+   "iv": "學院面試，2027 入學主要在 2026 年 12 月 7–18 日，網上或現場按學院安排。",
+   "q": [
+    [
+     "為甚麼大型動物的四肢比例上比小型動物粗？",
+     "從體重按體積、骨強度按截面積增長講起，邊推邊講。"
+    ],
+    [
+     "給你一條陌生動物的頭骨圖，你怎樣推斷牠吃甚麼？",
+     "先描述牙齒和顎的形狀，再提出假設和驗證方法。"
+    ]
+   ],
+   "src": [
+    [
+     "劍橋獸醫課程",
+     "https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "bri",
+   "c": "英國",
+   "region": "布里斯托",
+   "title": "布里斯托大學",
+   "en": "University of Bristol",
+   "chips": [
+    "補充問卷",
+    "少面試"
+   ],
+   "exam": "不設筆試；補充評估問卷（SAQ）佔排序 70%。",
+   "iv": "一般不面試，只在特殊情況安排。",
+   "q": [
+    [
+     "問卷寫作練習：舉一件事說明你怎樣在壓力下照顧動物。",
+     "寫具體時間、你做的事和結果，避免只寫「我很喜歡動物」。"
+    ],
+    [
+     "問卷寫作練習：你觀察到獸醫工作中最難的一面是甚麼？",
+     "用親眼所見的例子，再寫你準備怎樣面對。"
+    ]
+   ],
+   "src": [
+    [
+     "布里斯托 2027 招生說明",
+     "https://www.bristol.ac.uk/study/media/undergraduate/admissions-statements/2027/veterinary-science.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "ed",
+   "c": "英國",
+   "region": "愛丁堡",
+   "title": "愛丁堡大學",
+   "en": "University of Edinburgh",
+   "chips": [
+    "7 站",
+    "香港面試"
+   ],
+   "exam": "不設學前考；10 月 22 日前交工作經驗表（WES）。",
+   "iv": "現場 MMI，7 站、每站 10 分鐘。2027 入學香港場 2027 年 1 月 24–25 日，另有新加坡、吉隆坡、舊金山、紐約和愛丁堡場。",
+   "q": [
+    [
+     "看一組兩種藥物的存活曲線圖，講出你的解讀和疑問。",
+     "先讀軸和樣本，再比趨勢，最後指出資料未能回答的事。"
+    ],
+    [
+     "不用計算機：犬隻 22 公斤，藥量每公斤 4 毫克，藥液每毫升 20 毫克，應抽多少？",
+     "22×4＝88 毫克，88÷20＝4.4 毫升；邊算邊講單位。"
+    ]
+   ],
+   "src": [
+    [
+     "愛丁堡面試說明",
+     "https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": [
+    "五個有考官的站：工作經驗、職業認識、動物福利、數據解讀、道德兩難；兩個無考官站：實作任務和心算（不可用計算機）。",
+    "學校目標 2027 年 3 月 31 日前發錄取決定。"
+   ]
+  },
+  {
+   "id": "gla",
+   "c": "英國",
+   "region": "格拉斯哥",
+   "title": "格拉斯哥大學",
+   "en": "University of Glasgow",
+   "chips": [
+    "香港現場",
+    "網上"
+   ],
+   "exam": "不設學前考；UCAS 後交工作經驗表。",
+   "iv": "國際生網上面試 2026 年 12 月至 2027 年 2 月，香港及新加坡現場 2027 年 1 月。",
+   "q": [
+    [
+     "獸醫界目前有甚麼議題令你關注？為甚麼？",
+     "選一個（如抗藥性），講背景、各方立場和獸醫可做的事。"
+    ],
+    [
+     "小組任務中有人一直打斷別人，你怎樣處理？",
+     "先顧任務，再用具體、不指責的說法請大家輪流講。"
+    ]
+   ],
+   "src": [
+    [
+     "格拉斯哥面試指引",
+     "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/guidelines/"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "liv",
+   "c": "英國",
+   "region": "利物浦",
+   "title": "利物浦大學",
+   "en": "University of Liverpool",
+   "chips": [
+    "網上錄影",
+    "問卷"
+   ],
+   "exam": "不設筆試；問卷 10 月 29 日前交（2027 入學）。",
+   "iv": "網上錄影 MMI，11–12 月。",
+   "q": [
+    [
+     "看鏡頭 4 分鐘：你從工作經驗中學到獸醫需要甚麼特質？",
+     "挑兩個特質，各配一個親見例子，留半分鐘收尾。"
+    ],
+    [
+     "救助站收容已滿，又送來一隻受傷的流浪貓，你會考慮甚麼？",
+     "先講動物福利和即時痛楚，再講資源、法律責任和可轉介的地方。"
+    ]
+   ],
+   "src": [
+    [
+     "獸醫學院協會招生指南 2027",
+     "https://www.vetschoolscouncil.ac.uk/wp-content/uploads/2026/07/VSC-course-guide-2027.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "nott",
+   "c": "英國",
+   "region": "諾丁漢",
+   "title": "諾丁漢大學",
+   "en": "University of Nottingham",
+   "chips": [
+    "情境判斷",
+    "Teams 面試"
+   ],
+   "exam": "申請後兩週內交兩份問卷，其中一份是情境判斷測試（SJT）。",
+   "iv": "網上（MS Teams）面試，另有觀察題。",
+   "q": [
+    [
+     "看一段農場情境後，講出你注意到的三件事。",
+     "按安全、動物狀態、人員做法的次序描述，只講看得到的。"
+    ],
+    [
+     "同事趕時間跳過洗手步驟，你怎樣做？（情境判斷）",
+     "即時而禮貌地提醒；重複發生才向負責人反映。"
+    ]
+   ],
+   "src": [
+    [
+     "獸醫學院協會招生指南 2027",
+     "https://www.vetschoolscouncil.ac.uk/wp-content/uploads/2026/07/VSC-course-guide-2027.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "sur",
+   "c": "英國",
+   "region": "吉爾福德",
+   "title": "薩里大學",
+   "en": "University of Surrey",
+   "chips": [
+    "預錄 MMI",
+    "問卷"
+   ],
+   "exam": "面試前先填網上問卷篩選。",
+   "iv": "網上預錄 MMI，2026 年 11 月至 2027 年 1 月；不要求獸醫工作經驗。",
+   "q": [
+    [
+     "限時回答：最近一次你處理失敗的經驗是甚麼？",
+     "一句講事件，重點講你之後改了甚麼。"
+    ],
+    [
+     "主人要求為健康的狗安樂死，因為要搬家。你怎樣想？",
+     "指出動物利益，探討送養等替代方案，說明獸醫可以拒絕。"
+    ]
+   ],
+   "src": [
+    [
+     "薩里獸醫課程",
+     "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "aber",
+   "c": "英國",
+   "region": "威爾士",
+   "title": "阿伯里斯特威斯大學",
+   "en": "Aberystwyth University with RVC",
+   "chips": [
+    "現場 MMI",
+    "RVC 合辦"
+   ],
+   "exam": "不設學前考；經 RVC 申請。",
+   "iv": "在阿伯里斯特威斯現場面試，不面試不發錄取。",
+   "q": [
+    [
+     "牧場主說治療費高過羊的價值，你怎樣討論？",
+     "承認經濟現實，同時守住福利底線，提出可行的治療或處置選項。"
+    ],
+    [
+     "農村獸醫人手不足，你認為可以怎樣改善？",
+     "從培訓、待命制度、遠程支援各講一點和它的限制。"
+    ]
+   ],
+   "src": [
+    [
+     "UCAS 課程頁",
+     "https://www.ucas.com/explore/courses/18d252a1-8cc3-4012-9c9f-c159c084711e/course?studyYear=2027"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "har",
+   "c": "英國",
+   "region": "斯塔福德郡",
+   "title": "哈珀與基爾獸醫學院",
+   "en": "Harper & Keele Veterinary School",
+   "chips": [
+    "MMI",
+    "暫不收學簽"
+   ],
+   "exam": "不設筆試；10 月 22 日前交工作經驗表（2027 入學）。",
+   "iv": "校內現場 MMI，2026 年 11 月至 2027 年 1 月；每站約 10 分鐘（學校頁），含討論、實作和情境模擬。需要學生簽證的申請人暫不受理。",
+   "q": [
+    [
+     "按指示向「考官」解釋怎樣安全抱起一隻緊張的兔子。",
+     "分步講，先講安全和動物壓力，再確認對方聽懂。"
+    ],
+    [
+     "你和隊友對一個病例看法不同，但要一起匯報，怎樣處理？",
+     "列出分歧依據，找可查證的點，匯報時如實講不確定處。"
+    ]
+   ],
+   "src": [
+    [
+     "學校申請說明",
+     "https://www.harperkeelevetschool.ac.uk/study/430/how-to-apply/"
+    ],
+    [
+     "UCAS 國際生說明",
+     "https://digital.ucas.com/coursedisplay/courses/6f80a7a0-2ce7-471b-9e43-562715dd72f0"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "lan",
+   "c": "英國",
+   "region": "普雷斯頓",
+   "title": "蘭開夏大學",
+   "en": "University of Lancashire",
+   "chips": [
+    "MMI",
+    "海外網上"
+   ],
+   "exam": "不設筆試；申請後交背景問卷。",
+   "iv": "校內 MMI 6 站、每站 10 分鐘；海外申請人網上 4 站（獸醫學院協會 2027 指南）。通常 12 月至 4 月。",
+   "q": [
+    [
+     "網上站：用兩分鐘向寵物主人解釋為甚麼要絕育。",
+     "講好處和風險，不用術語，最後問對方顧慮。"
+    ],
+    [
+     "為甚麼選一所仍在認可程序中的新學院？",
+     "表明你知道認可狀態，講課程和實習特點與你的關係。"
+    ]
+   ],
+   "src": [
+    [
+     "蘭開夏 BVMS 申請說明",
+     "https://lancashire.ac.uk/undergraduate/how-to-apply/bvms"
+    ],
+    [
+     "獸醫學院協會招生指南 2027",
+     "https://www.vetschoolscouncil.ac.uk/wp-content/uploads/2026/07/VSC-course-guide-2027.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "sruc",
+   "c": "英國",
+   "region": "蘇格蘭 Aberdeen",
+   "title": "SRUC 獸醫學院",
+   "en": "SRUC School of Veterinary Medicine",
+   "chips": [
+    "面試小組",
+    "待認可"
+   ],
+   "exam": "不設筆試；另向 SRUC 交三份文件。",
+   "iv": "11 月至 2 月現場面試，一名學者加一名當地執業獸醫；網上面試只限英國其他地區申請人按需要提出。",
+   "q": [
+    [
+     "講講你的工作經驗總結中最想讓我們追問的一段。",
+     "選一段有細節、有反思的，準備好追問。"
+    ],
+    [
+     "給院長的信裡你為甚麼選 SRUC？面試時怎樣展開？",
+     "連到鄉郊執業、實習模式和你自己的經歷，避免套話。"
+    ]
+   ],
+   "src": [
+    [
+     "SRUC 獸醫學院",
+     "https://www.sruc.ac.uk/study-with-us/school-of-veterinary-medicine"
+    ],
+    [
+     "獸醫學院協會招生指南 2027",
+     "https://www.vetschoolscouncil.ac.uk/wp-content/uploads/2026/07/VSC-course-guide-2027.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/uk-veterinary/",
+   "detail": [
+    "課程正向 RCVS 申請認可。是否受理需學生簽證的申請人，公開資料未註明，申請前須向學校確認。"
+   ]
+  },
+  {
+   "id": "ucd",
+   "c": "愛爾蘭",
+   "region": "都柏林",
+   "title": "都柏林大學學院",
+   "en": "University College Dublin",
+   "chips": [
+    "GAMSAT",
+    "面試"
+   ],
+   "exam": "中學直入按 Leaving Cert／A-level 等成績；歐盟畢業生入讀要考 GAMSAT。",
+   "iv": "獲選者由學院直接通知面試；非歐盟申請人面試可由秋末至早春。",
+   "q": [
+    [
+     "為甚麼到愛爾蘭讀獸醫？離家讀五年怎樣適應？",
+     "講課程和執業目標，再講具體的支援與生活安排。"
+    ],
+    [
+     "你知道我們學院做哪些研究？哪一項令你有興趣？",
+     "面試前讀學院網站，挑一項講清楚為甚麼。"
+    ]
+   ],
+   "src": [
+    [
+     "UCD 國際獸醫申請",
+     "https://www.ucd.ie/global/study-at-ucd/unitedstatesofamerica/undergraduate/informationforapplicants/veterinarymedicine"
+    ]
+   ],
+   "subj": "/zh/subject-planning/ireland-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "setu",
+   "c": "愛爾蘭",
+   "region": "沃特福德",
+   "title": "東南理工大學",
+   "en": "South East Technological University",
+   "chips": [
+    "經驗檔案",
+    "新校"
+   ],
+   "exam": "不設筆試；須交工作經驗檔案（時數紀錄及推薦），2027 入學 7 月 1 日前（成年學生 6 月 1 日前）。",
+   "iv": "公開招生頁未列面試安排。",
+   "q": [
+    [
+     "檔案寫作練習：在農場的一天，你做了甚麼、學到甚麼？",
+     "按日期記下任務和動物，寫一句反思。"
+    ],
+    [
+     "檔案寫作練習：哪次經驗讓你看到獸醫工作的壓力？",
+     "寫事實和你的反應，不寫可識別客戶的資料。"
+    ]
+   ],
+   "src": [
+    [
+     "SETU 獸醫課程",
+     "https://www.setu.ie/courses/mvb-in-veterinary-medicine"
+    ]
+   ],
+   "subj": "/zh/subject-planning/ireland-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "atu",
+   "c": "愛爾蘭",
+   "region": "萊特肯尼",
+   "title": "大西洋理工大學",
+   "en": "Atlantic Technological University",
+   "chips": [
+    "Casper",
+    "新校"
+   ],
+   "exam": "Casper，2027 入學考期 2027 年 1 月 16 日及 2 月 21 日；60 小時獸醫診所經驗表 5 月 31 日前交。",
+   "iv": "公開招生頁未列面試；按最低要求、經驗紀錄及 Casper 甄選。",
+   "q": [
+    [
+     "Casper 練習：朋友請你幫忙瞞著組員缺席，你怎樣做？",
+     "講清各方感受、你的決定和理由，給替代方案。"
+    ],
+    [
+     "Casper 練習：你發現自己交出的紀錄有錯，但沒人察覺。",
+     "主動更正、說明影響、講怎樣避免再犯。"
+    ]
+   ],
+   "src": [
+    [
+     "ATU BVMS",
+     "https://www.atu.ie/courses/bachelor-of-veterinary-medicine-and-surgery-bvms"
+    ]
+   ],
+   "subj": "/zh/subject-planning/ireland-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "melb",
+   "c": "澳洲",
+   "region": "墨爾本",
+   "title": "墨爾本大學",
+   "en": "University of Melbourne",
+   "chips": [
+    "Casper",
+    "DVM"
+   ],
+   "exam": "DVM 須考 Casper。",
+   "iv": "現行招生頁未列面試環節。",
+   "q": [
+    [
+     "Casper 練習：同事把功勞說成是自己的，你怎樣處理？",
+     "先了解情況、私下溝通，再按需要找負責人。"
+    ],
+    [
+     "Casper 練習：客人堅持要無效的治療，你怎樣回應？",
+     "尊重關切、解釋證據、提出有效選項。"
+    ]
+   ],
+   "src": [
+    [
+     "墨大 DVM 申請",
+     "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-veterinary-medicine/how-to-apply/"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "syd",
+   "c": "澳洲",
+   "region": "悉尼",
+   "title": "悉尼大學",
+   "en": "University of Sydney",
+   "chips": [
+    "Casper",
+    "DVM"
+   ],
+   "exam": "Casper（CSP-20400），另交入學陳述；2027 入學最後考期 2026 年 9 月 13 日。",
+   "iv": "官網常見問題提及 Kira Talent 錄影評估；是否安排以當年招生指南為準。",
+   "q": [
+    [
+     "錄影練習：兩分鐘講一次照顧動物的經驗如何影響你選科。",
+     "一個例子、一個反思、一句目標。"
+    ],
+    [
+     "Casper 練習：小組有人長期不交工作，你怎樣做？",
+     "先私下了解原因，訂分工和期限，仍無改善才上報。"
+    ]
+   ],
+   "src": [
+    [
+     "悉大 2027 DVM 招生指南",
+     "https://www.sydney.edu.au/content/dam/courses/science/2027-dvm-admission-guide.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "uq",
+   "c": "澳洲",
+   "region": "布里斯本",
+   "title": "昆士蘭大學",
+   "en": "University of Queensland",
+   "chips": [
+    "Casper",
+    "最低分"
+   ],
+   "exam": "獸醫本科指定 Casper（CSP-10400），一年一次，最低分 −0.5，考前 3 天截止報名。",
+   "iv": "不設面試；按學業成績及 Casper。",
+   "q": [
+    [
+     "Casper 練習：你的兼職主管叫你賣快過期的貨品給客人。",
+     "說明法規和顧客利益，向主管提出做法。"
+    ],
+    [
+     "Casper 練習：同學向你抄功課，說不抄就要掛科。",
+     "拒絕抄襲，但提供溫習幫助和求助途徑。"
+    ]
+   ],
+   "src": [
+    [
+     "昆大獸醫科學",
+     "https://study.uq.edu.au/program/2378"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "murd",
+   "c": "澳洲",
+   "region": "珀斯",
+   "title": "莫道克大學",
+   "en": "Murdoch University",
+   "chips": [
+    "Casper",
+    "MMI"
+   ],
+   "exam": "Casper；z 分低於 −1.75 或有警示不獲考慮。",
+   "iv": "中學畢業申請人先按學業 70%＋Casper 30% 入圍，再 MMI；最後排名 MMI 50%、學業 30%、Casper 20%。",
+   "q": [
+    [
+     "MMI：西澳乾旱，農場要減羊群，主人很難過。你怎樣談？",
+     "先同理，再講福利、可行選項和支援途徑。"
+    ],
+    [
+     "MMI：看一張體重紀錄表，找出異常並提出下一步。",
+     "描述趨勢、列可能原因、說需要甚麼資料。"
+    ]
+   ],
+   "src": [
+    [
+     "莫道克獸醫課程",
+     "https://www.murdoch.edu.au/course/undergraduate/b1402"
+    ],
+    [
+     "莫道克獸醫面試說明",
+     "https://www.murdoch.edu.au/schools/veterinary-medicine/study/admissions/admissions-interviews"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "adel",
+   "c": "澳洲",
+   "region": "阿德萊德",
+   "title": "阿德萊德大學",
+   "en": "Adelaide University",
+   "chips": [
+    "Casper",
+    "問卷"
+   ],
+   "exam": "理學士（獸醫生物科學）入學：問卷加 Casper 佔 50%，學業佔 50%。DVM 只收本校該學士畢業生。",
+   "iv": "公開資料未列面試。",
+   "q": [
+    [
+     "問卷練習：你接觸過哪些生產動物？做過甚麼？",
+     "列場所、時數、任務和學到的事。"
+    ],
+    [
+     "Casper 練習：朋友把客戶寵物照片未經同意貼上網。",
+     "指出私隱問題，建議刪除並告知主人。"
+    ]
+   ],
+   "src": [
+    [
+     "理學士（獸醫生物科學）",
+     "https://adelaideuni.edu.au/study/degrees/bachelor-of-science-veterinary-bioscience"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "jcu",
+   "c": "澳洲",
+   "region": "湯斯維爾",
+   "title": "詹姆斯庫克大學",
+   "en": "James Cook University",
+   "chips": [
+    "Casper",
+    "Kira 錄影"
+   ],
+   "exam": "Casper；國際生另交申請表及托福 94 等語言成績。",
+   "iv": "Kira Talent 網上錄影面試。國際生名額約 5 個。",
+   "q": [
+    [
+     "錄影練習：你對熱帶或鄉郊獸醫工作有甚麼認識？",
+     "講一兩個具體病患或產業例子和你的準備。"
+    ],
+    [
+     "錄影練習：遇到蛇咬傷的狗，主人很慌，你怎樣溝通？",
+     "先安頓、問關鍵資料、講下一步；診斷治療交獸醫。"
+    ]
+   ],
+   "src": [
+    [
+     "JCU 常見問題",
+     "https://www.jcu.edu.au/applying-to-jcu/international/coursework/capped-courses/faqs"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "csu",
+   "c": "澳洲",
+   "region": "沃加沃加",
+   "title": "查爾斯特大學",
+   "en": "Charles Sturt University",
+   "chips": [
+    "Casper",
+    "Zoom 面試"
+   ],
+   "exam": "第一階段：申請、Casper、補充表格及雅思。",
+   "iv": "第二階段：Zoom 面試。",
+   "q": [
+    [
+     "你沒有農場經驗，怎樣準備鄉郊大動物為主的課程？",
+     "如實講現有經驗和入學前的補足計劃。"
+    ],
+    [
+     "牧場一批牛出現跛行，你會先問主人甚麼？",
+     "問數目、時間、場地和飼料變化，先顧人畜安全。"
+    ]
+   ],
+   "src": [
+    [
+     "查爾斯特國際生補充申請表",
+     "https://cdn.csu.edu.au/__data/assets/pdf_file/0018/4319100/international-supplementary-application-form.pdf"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "scu",
+   "c": "澳洲",
+   "region": "南十字星",
+   "title": "南十字星大學",
+   "en": "Southern Cross University",
+   "chips": [
+    "新課程",
+    "待認可"
+   ],
+   "exam": "公開資料未列指定筆試；雅思 7.0。",
+   "iv": "書面申請通過者可能獲邀網上面試。",
+   "q": [
+    [
+     "為甚麼選一個仍在認可程序中的新課程？",
+     "講你查過的認可狀態、風險和選擇理由。"
+    ],
+    [
+     "你會怎樣向新同學解釋團隊合作在診所的作用？",
+     "用一個交接出錯的例子講清楚。"
+    ]
+   ],
+   "src": [
+    [
+     "SCU 獸醫常見問題",
+     "https://www.scu.edu.au/science-and-engineering/veterinary-medicine-application-details/veterinary-faqs/"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": [
+    "獸醫醫學學士（榮譽）5 年，AVBC 認可審批中。"
+   ]
+  },
+  {
+   "id": "massey",
+   "c": "紐西蘭",
+   "region": "北帕默斯頓",
+   "title": "梅西大學",
+   "en": "Massey University",
+   "chips": [
+    "STAT",
+    "Casper",
+    "MMI"
+   ],
+   "exam": "先讀入學學期；進專業階段的甄選包括 STAT 和 Casper。",
+   "iv": "MMI。",
+   "q": [
+    [
+     "MMI：主人用網上偏方給貓驅蟲，你怎樣回應？",
+     "不嘲笑，講危險成分和安全做法，建議就診。"
+    ],
+    [
+     "MMI：紐西蘭的生物保安和獸醫有甚麼關係？",
+     "舉外來疫病例子，講監測和通報的角色。"
+    ]
+   ],
+   "src": [
+    [
+     "梅西大學 BVSc 升讀專業階段",
+     "https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/school-of-veterinary-science/progression-re-entry-and-transfer-into-the-professional-phase-of-the-bvsc/"
+    ]
+   ],
+   "subj": "/zh/subject-planning/new-zealand-veterinary/",
+   "detail": []
+  },
+  {
+   "id": "cityu",
+   "c": "香港",
+   "region": "香港",
+   "title": "香港城市大學",
+   "en": "City University of Hong Kong",
+   "chips": [
+    "Casper",
+    "MMI"
+   ],
+   "exam": "非聯招 2027：2027 年 1 月 15 日截止；入圍者 1 月中獲邀報 Casper，1 月 27 日考。",
+   "iv": "MMI，2027 年 3 月 13–14 日。",
+   "q": [
+    [
+     "香港流浪牛或野豬引起投訴，獸醫可以做甚麼？",
+     "講公眾安全、動物福利和各部門角色。"
+    ],
+    [
+     "MMI：主人用廣東話描述狗隻嘔吐，要你向英語醫生轉述。",
+     "按時間、次數、食物和精神狀態整理，確認無遺漏。"
+    ]
+   ],
+   "src": [
+    [
+     "城大非聯招",
+     "https://www.cityu.edu.hk/jcc/education/bachelor-veterinary-medicine/admission/non-jupas"
+    ]
+   ],
+   "subj": "/zh/subject-planning/australia-veterinary/",
+   "detail": []
+  }
+ ],
+ "general": [
+  {
+   "id": "gmmi",
+   "title": "MMI 多站面試",
+   "chips": [
+    "各國通用"
+   ],
+   "desc": "英國、澳洲、紐西蘭、香港多數院校採用。每站一個題目，通常 5–10 分鐘，各站獨立評分。",
+   "q": [
+    [
+     "角色扮演：告訴主人寵物要截肢。",
+     "先問對方知道多少，分段講，停下來讓對方反應。"
+    ],
+    [
+     "倫理：一藥難求時救寵物還是流浪動物？",
+     "列持份者和原則，表明立場並承認代價。"
+    ]
+   ],
+   "src": [
+    [
+     "愛丁堡面試說明",
+     "https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews"
+    ]
+   ]
+  },
+  {
+   "id": "gcasper",
+   "title": "Casper",
+   "chips": [
+    "情境判斷",
+    "學前考"
+   ],
+   "desc": "網上限時情境判斷測試，以打字及錄影回答。澳洲、愛爾蘭 ATU、香港城大及紐西蘭梅西採用。",
+   "q": [
+    [
+     "看到同事被客人辱罵，你怎樣做？",
+     "顧安全、支持同事、冷靜處理客人、事後跟進。"
+    ],
+    [
+     "你答應幫朋友搬家，卻臨時被排班。",
+     "儘早告知、提出替代、考慮雙方後果。"
+    ]
+   ],
+   "src": [
+    [
+     "Casper 官方",
+     "https://acuityinsights.com/casper/"
+    ]
+   ]
+  },
+  {
+   "id": "gesat",
+   "title": "ESAT",
+   "chips": [
+    "劍橋",
+    "學前考"
+   ],
+   "desc": "劍橋獸醫須考的工程與科學入學試，按指定科目作答選擇題。10 月應考，須另行報名。",
+   "q": [
+    [
+     "練習方向：限時做數學一及所選理科模組。",
+     "先做官方樣題，記下超時的題型。"
+    ],
+    [
+     "練習方向：不用計算機估算。",
+     "練單位換算、指數和比例。"
+    ]
+   ],
+   "src": [
+    [
+     "ESAT 官方",
+     "https://esat-tmua.ac.uk/"
+    ]
+   ]
+  },
+  {
+   "id": "ggamsat",
+   "title": "GAMSAT",
+   "chips": [
+    "畢業生",
+    "學前考"
+   ],
+   "desc": "愛爾蘭 UCD 歐盟畢業生入讀獸醫要考。內容為推理、寫作及生物和物理科學；愛爾蘭考期設於 3 月等。",
+   "q": [
+    [
+     "寫作練習：就「人與動物的責任」寫一篇短文。",
+     "立論、例子、反方、結論。"
+    ],
+    [
+     "推理練習：讀生理學圖表作答。",
+     "先看變量和單位，再讀題。"
+    ]
+   ],
+   "src": [
+    [
+     "GAMSAT 官方",
+     "https://gamsat.acer.org/"
+    ]
+   ]
+  },
+  {
+   "id": "gstat",
+   "title": "STAT",
+   "chips": [
+    "紐西蘭",
+    "學前考"
+   ],
+   "desc": "ACER 的特別招生考試，考語文及量化推理；梅西獸醫甄選使用。",
+   "q": [
+    [
+     "量化練習：比例和百分比變化。",
+     "寫出步驟，先估再算。"
+    ],
+    [
+     "語文練習：找出一段論述的假設。",
+     "問：少了哪句話，結論就不成立？"
+    ]
+   ],
+   "src": [
+    [
+     "STAT 官方",
+     "https://www.acer.org/au/stat"
+    ]
+   ]
+  },
+  {
+   "id": "gform",
+   "title": "書面問卷",
+   "chips": [
+    "經驗表",
+    "情境判斷"
+   ],
+   "desc": "布里斯托以補充問卷排序；諾丁漢交情境判斷問卷；RVC、愛丁堡、格拉斯哥、哈珀基爾等另交經驗或補充表格，各有限期。",
+   "q": [
+    [
+     "你的經驗表：每段寫地點、時數、動物和任務。",
+     "日期與推薦人資料要對得上。"
+    ],
+    [
+     "反思題：一次你改變做法的經驗。",
+     "原做法、回饋、新做法、結果。"
+    ]
+   ],
+   "src": [
+    [
+     "獸醫學院協會招生指南 2027",
+     "https://www.vetschoolscouncil.ac.uk/wp-content/uploads/2026/07/VSC-course-guide-2027.pdf"
+    ]
+   ]
+  }
+ ]
+}

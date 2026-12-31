@@ -1,0 +1,141 @@
+{
+ "updated": "2026-12-31",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialImageVersion": "v=20261231-us-style",
+ "path": "/zh/subject-planning/new-zealand-veterinary/",
+ "name": "紐西蘭獸醫",
+ "titleZh": "紐西蘭獸醫｜梅西大學 BVSc 學費、入學要求、Casper 與 MMI｜海外督導 OTC",
+ "summaryZh": "紐西蘭唯一的獸醫學位：梅西大學 BVSc 的入讀路線、2027 國際學費、STAT、Casper 與 MMI。",
+ "shareImageZh": "/assets/social/new-zealand-veterinary-share-20261231.png",
+ "intro": "紐西蘭只有梅西大學開設獸醫學位。BVSc 共 5 年：先讀一個入學學期，經甄選進入專業階段；已有理科學位的國際生可直接申請專業階段。",
+ "heading": "梅西大學 BVSc",
+ "dir": {
+  "tabs": [
+   "先看定位",
+   "院校",
+   "考試與申請"
+  ],
+  "search": "搜尋 學校、考試、雅思",
+  "tip": "認可狀態、學費和截止日期以入學年度官網為準。",
+  "title": "紐西蘭獸醫",
+  "subtitle": "入讀路線、學費和甄選方式。"
+ },
+ "groups": [
+  {
+   "id": "route",
+   "label": "先看定位",
+   "anchor": "sec-route"
+  },
+  {
+   "id": "sch",
+   "label": "院校",
+   "anchor": "sec-sch"
+  },
+  {
+   "id": "iv",
+   "label": "考試與申請",
+   "anchor": "sec-iv"
+  }
+ ],
+ "cards": [
+  {
+   "tab": "先看定位",
+   "group": "route",
+   "title": "入學學期",
+   "region": "2 月開課",
+   "desc": "<p>Manawatū 校區 2 月開始的入學學期，成績和甄選測試決定能否進入專業階段。</p>",
+   "chips": [
+    "甄選",
+    "Manawatū"
+   ]
+  },
+  {
+   "tab": "先看定位",
+   "group": "route",
+   "title": "畢業生路線",
+   "region": "國際生",
+   "desc": "<p>按大學理科成績直接申請專業階段，同樣要完成指定甄選測試。</p>",
+   "chips": [
+    "理科學位",
+    "Casper"
+   ]
+  },
+  {
+   "tab": "先看定位",
+   "group": "route",
+   "title": "學費",
+   "region": "2027",
+   "desc": "<p>2027 年國際生估算：獸醫學士每年 NZ$86,750；入學學期另按 Pre-Selection Semester 收費（學費表列 NZ$43,570）。</p>",
+   "chips": [
+    "NZ$86,750",
+    "每年"
+   ]
+  },
+  {
+   "tab": "院校",
+   "group": "sch",
+   "id": "massey",
+   "title": "梅西大學",
+   "region": "北帕默斯頓",
+   "desc": "<p class=\"ap-en\">Massey University</p><div class=\"lv\"><div class=\"lv-row lv-ug\"><b class=\"lv-b\">本科</b><div><span class=\"lv-n\">獸醫科學學士 BVSc</span><small>5 年；國際生 NZ$86,750／年（2027 估算）</small></div></div><div class=\"lv-row lv-pg\"><b class=\"lv-b\">畢業生</b><div><span class=\"lv-n\">持理科學位申請專業階段</span><small>按大學成績與甄選測試</small></div></div></div><p class=\"ap-ex\"><b>入學要求：</b>中學或大學成績按官網；雅思見官網</p>",
+   "more": "<p>Massey University</p><p><b>考試與面試：</b>進專業階段的甄選包括 STAT、Casper 和 MMI。</p><ul><li><a href=\"https://www.massey.ac.nz/about/colleges-schools-and-institutes/college-of-sciences/school-of-veterinary-science/progression-re-entry-and-transfer-into-the-professional-phase-of-the-bvsc/\" target=\"_blank\" rel=\"noopener\">梅西升讀專業階段 ↗</a></li><li><a href=\"https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-domestic-and-international-students/tuition-fees-for-international-students\" target=\"_blank\" rel=\"noopener\">梅西國際學費 ↗</a></li></ul><p class=\"cd-source\">核對：2026-12-31。以入學年度官網為準。</p>",
+   "chips": [
+    "STAT",
+    "Casper",
+    "MMI"
+   ],
+   "actions": [
+    {
+     "label": "考試與面試",
+     "href": "/zh/services/vet-school-interview/#massey"
+    },
+    {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%20%E6%A2%85%E8%A5%BF%E5%A4%A7%E5%AD%B8%20%E7%8D%B8%E9%86%AB%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%AD%B7%E5%8F%8A%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A"
+    },
+    {
+     "label": "申請代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E6%A2%85%E8%A5%BF%E5%A4%A7%E5%AD%B8%20%E7%8D%B8%E9%86%AB%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%AD%B7%E5%8F%8A%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E5%85%A5%E5%AD%B8%E5%B9%B4%E4%BB%BD%EF%BC%9A"
+    }
+   ]
+  },
+  {
+   "tab": "考試與申請",
+   "group": "iv",
+   "title": "考試與面試",
+   "region": "OTC",
+   "desc": "<p>各校學前考與面試安排、練習題示例和模擬面試。</p>",
+   "chips": [
+    "Casper",
+    "MMI"
+   ],
+   "primary": {
+    "label": "查看",
+    "href": "/zh/services/vet-school-interview/"
+   }
+  },
+  {
+   "tab": "考試與申請",
+   "group": "iv",
+   "title": "申請代辦",
+   "region": "OTC",
+   "desc": "<p>選校、核對先修科和語言要求、整理工作經驗、撰寫個人陳述、遞交申請。</p>",
+   "chips": [
+    "選校",
+    "文書"
+   ],
+   "actions": [
+    {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%20%E7%B4%90%E8%A5%BF%E8%98%AD%E7%8D%B8%E9%86%AB%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%AD%B7%E5%8F%8A%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E8%8B%B1%E6%96%87%E6%88%90%E7%B8%BE%EF%BC%9A"
+    },
+    {
+     "label": "申請代辦",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E7%94%B3%E8%AB%8B%E4%BB%A3%E8%BE%A6%EF%BC%9A%E7%B4%90%E8%A5%BF%E8%98%AD%E7%8D%B8%E9%86%AB%E3%80%82%0A%E7%9B%AE%E5%89%8D%E5%AD%B8%E6%AD%B7%E5%8F%8A%E6%88%90%E7%B8%BE%EF%BC%9A%0A%E5%85%A5%E5%AD%B8%E5%B9%B4%E4%BB%BD%EF%BC%9A"
+    }
+   ]
+  }
+ ]
+}

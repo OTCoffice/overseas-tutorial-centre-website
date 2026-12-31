@@ -1,4 +1,7 @@
 {
+ "/zh/services/interview-coaching": [{"value": "大學入學", "count": "本科・碩士", "note": "Kira、模擬面試", "tab": "uni"}, {"value": "獸醫", "count": "25 所", "note": "學前考與面試", "tab": "med"}, {"value": "台灣研究所", "count": "3 類", "note": "傳播、商管、諮商", "tab": "tw"}, {"value": "預約", "count": "WhatsApp", "note": "報上學校與日期", "href": "https://wa.me/447947991572"}],
+ "/zh/subject-planning/ireland-veterinary": [{"value": "院校", "count": "3 所", "note": "UCD、SETU、ATU", "href": "#sec-sch"}, {"value": "路線", "count": "本科・畢業生", "note": "CAO 與 GAMSAT", "href": "#sec-route"}, {"value": "考試與申請", "count": "Casper", "note": "學前考與面試", "href": "#sec-iv"}, {"value": "面試", "count": "模擬培訓", "note": "各校安排與題庫", "href": "/zh/services/vet-school-interview/#sec-ie"}],
+ "/zh/subject-planning/new-zealand-veterinary": [{"value": "院校", "count": "梅西大學", "note": "BVSc 五年", "href": "#sec-sch"}, {"value": "2027 學費", "count": "NZ$86,750", "note": "國際生每年估算", "href": "#sec-route"}, {"value": "考試與申請", "count": "Casper・MMI", "note": "甄選與面試", "href": "#sec-iv"}, {"value": "面試", "count": "模擬培訓", "note": "各校安排與題庫", "href": "/zh/services/vet-school-interview/#sec-nz"}],
  "/zh/services/chinese-major-abroad": [{"value":"選語言","count":"3 項","note":"西、韓、英","href":"#lang-es"},{"value":"教中文","count":"4 項","note":"助教與志願者","href":"#es-aux"},{"value":"證書","count":"2 項","note":"教中文要考的","href":"#ctcsol"},{"value":"讀碩士","count":"8 項","note":"港英語言翻譯","href":"#polyu-tcfl"}],
   "/zh/services/france-apprenticeship/": [{"value": "餐飲酒店", "count": "2 項", "note": "CAP 烹飪・BTS 管理", "href": "#ferrandi-cap"}, {"value": "電氣資訊", "count": "2 項", "note": "BTS 電氣・碩士", "href": "#bts-electrical"}, {"value": "碩士清單", "count": "1,894 項", "note": "按專業分類查找", "href": "#masters"}, {"value": "申請須知", "count": "4 類", "note": "工資・資格・求職・費用", "href": "#guides"}],
  "/zh/services/english-apprenticeship": [{"href": "#countries", "value": "各國資格", "count": "6 國", "note": "先看能不能申"}, {"href": "#list", "value": "項目清單", "count": "766 項", "note": "英國、加拿大"}],
@@ -2336,14 +2339,14 @@
   {"value": "先看定位", "count": "5 項", "note": "兩種入法、認證、時程", "href": "#sec-route"},
   {"value": "先修科目", "count": "5 項", "note": "墨大生物生化・悉大加化學", "href": "#sec-prereq"},
   {"value": "畢業生入", "count": "2 所", "note": "墨大、悉大 4 年 DVM", "href": "#sec-pg"},
-  {"value": "本科直入", "count": "5 所", "note": "昆大、莫道克、阿德萊德等", "href": "#sec-ug"},
+  {"value": "本科直入", "count": "6 所", "note": "昆大、莫道克、阿德萊德等", "href": "#sec-ug"},
   {"value": "香港院校", "count": "1 所", "note": "城大獸醫學學士", "href": "#sec-other"},
   {"value": "面試培訓", "count": "2 項", "note": "Casper、題庫與代辦", "href": "#sec-iv"}
  ],
  "/zh/subject-planning/uk-veterinary": [
   {"value": "先看定位", "count": "6 項", "note": "認證、志願、時程、面試", "href": "#sec-route"},
   {"value": "老牌名校", "count": "6 所", "note": "RVC、劍橋、愛丁堡、格拉斯哥", "href": "#sec-old"},
-  {"value": "新設院校", "count": "5 所", "note": "諾丁漢、薩里、阿伯等", "href": "#sec-new"},
+  {"value": "新設院校", "count": "6 所", "note": "諾丁漢、薩里、SRUC 等", "href": "#sec-new"},
   {"value": "面試培訓", "count": "3 項", "note": "題庫、MMI 模擬、付費入口", "href": "#sec-iv"}
  ],
  "/zh/subject-planning/music": [
@@ -9017,9 +9020,9 @@
   {"value": "委託服務", "count": "3 項", "note": "評估報價", "tab": "委託服務"}
  ],
 "/zh/services/vet-school-interview": [
-  {"value": "按校題庫", "count": "10 校", "note": "RVC、愛丁堡、城大等", "tab": "school"},
-  {"value": "題型範圍", "count": "6 類", "note": "動機、倫理、時事、角色扮演", "tab": "type"},
-  {"value": "實習經驗", "count": "3 項", "note": "時數門檻、香港義工", "tab": "exp"},
+  {"value": "通用考試", "count": "6 類", "note": "MMI、Casper、GAMSAT", "href": "#sec-gen"},
+  {"value": "英國", "count": "12 所", "note": "RVC、愛丁堡、SRUC", "tab": "uk"},
+  {"value": "愛澳紐港", "count": "13 所", "note": "按國家分類", "href": "#sec-ie"},
   {"value": "模擬套餐", "count": "HK$2,800", "note": "兩輪模擬＋學員平台", "href": "#topic-2"}
  ],
  "/zh/services/vocational-quals-hong-kong": [

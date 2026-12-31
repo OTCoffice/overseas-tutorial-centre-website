@@ -1,216 +1,52 @@
 {
  "path": "/zh/services/vet-school-interview/",
- "name": "獸醫面試",
- "titleZh": "獸醫面試｜英國獸醫學院 MMI 題庫與模擬培訓｜海外督導 OTC",
- "summaryZh": "英國獸醫學院面試培訓：按 RVC、劍橋、愛丁堡、格拉斯哥、諾丁漢等校的面試形式整理題庫，涵蓋動機、工作經驗、倫理、時事、角色扮演及數據題，配合 MMI 全真模擬與書面回饋；付款後在 OTC 學員平台練習。",
- "shareImageZh": "/assets/social/vet-school-interview-share-20261208.png",
- "socialImageVersion": "v=20261208-us-style",
+ "name": "獸醫考試與面試",
+ "titleZh": "獸醫考試與面試｜英國、愛爾蘭、澳洲、紐西蘭、香港獸醫學院學前考與 MMI｜海外督導 OTC",
+ "summaryZh": "按國家查獸醫學院的學前考（Casper、ESAT、GAMSAT、STAT）與面試（MMI、錄影、學院面試），25 所院校附練習題示例、官方來源，可直接查課程、諮詢及申請代辦。",
+ "shareImageZh": "/assets/social/vet-school-interview-share-20261231.png",
+ "socialImageVersion": "v=20261231-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "updated": "2026-12-08",
- "intro": "英國獸醫錄取的最後一關是面試，各校形式差很遠：愛丁堡七站 MMI、格拉斯哥網上或香港現場、諾丁漢觀察題、薩里錄影、劍橋學院面試。OTC 的獸醫面試題庫按這些學校分類，覆蓋英國 11 所獸醫學院的本科、畢業生加速和預科課程，再配合全真模擬。題庫和練習內容在付款後於學員平台開放，這頁先介紹內容和流程。香港城大獸醫的非聯招日期見下方城大卡，另可安排全真模擬面試。",
+ "updated": "2026-12-31",
+ "intro": "獸醫錄取通常要過兩關：學前考和面試，各國各校差別很大。下面按國家列出英國、愛爾蘭、澳洲、紐西蘭和香港 25 所獸醫學院的安排；每張卡點「詳情」看練習題示例和官方來源，「課程詳情」連到學費和入學要求。",
  "directory": {
-  "title": "題庫範圍",
-  "subtitle": "按學校看面試形式和題庫重點，或按題型瀏覽；完整題目在學員平台。",
-  "searchPlaceholder": "搜尋 學校、MMI、倫理",
+  "title": "各國獸醫考試與面試",
+  "subtitle": "學前考與面試並列；練習題由 OTC 編寫，並非學校試題。",
+  "searchPlaceholder": "搜尋 學校、Casper、MMI",
   "tabs": [
    {
-    "id": "school",
-    "label": "按校題庫"
+    "id": "gen",
+    "label": "通用"
    },
    {
-    "id": "type",
-    "label": "題型範圍"
+    "id": "uk",
+    "label": "英國"
+   },
+   {
+    "id": "ie",
+    "label": "愛爾蘭"
+   },
+   {
+    "id": "au",
+    "label": "澳洲"
+   },
+   {
+    "id": "nz",
+    "label": "紐西蘭"
+   },
+   {
+    "id": "hk",
+    "label": "香港"
    },
    {
     "id": "exp",
     "label": "實習經驗"
    }
   ],
-  "tip": "面試形式以學校當年面試通知為準；題目為練習用，不是學校實際試題。",
-  "groupTitle": "題庫範圍",
+  "tip": "日期和要求按 2027 入學公開資料整理（核對 2026 年 12 月 31 日），以當年招生頁和面試通知為準。",
+  "groupTitle": "按國家地區",
   "cards": [
-   {
-     "id": "cityu",
-     "tab": "school",
-     "region": "香港",
-     "title": "城大",
-     "chips": [
-       "Casper",
-       "MMI"
-     ],
-     "desc": "<p>2027 年非聯招：1 月 15 日截止，文件一併上載；入圍者 1 月中收到 Casper 報名邀請，1 月 27 日考；MMI 3 月 13–14 日。按站點安排全真模擬。</p>",
-     "noteLabel": "",
-     "note": "",
-     "wide": false,
-     "primary": {
-       "label": "官方說明",
-       "href": "https://www.cityu.edu.hk/jcc/education/bachelor-veterinary-medicine/admission/non-jupas"
-     }
-   },
-   {
-    "id": "rvc",
-    "tab": "school",
-    "region": "倫敦",
-    "title": "RVC",
-    "chips": [
-     "MMI",
-     "只面一次"
-    ],
-    "desc": "<p>皇家獸醫學院所有獸醫課程必面試，同時報幾個課程只面一次。題庫按 MMI 站點分：動機、動物福利、團隊、溝通、工作經驗反思。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.rvc.ac.uk/study/undergraduate"
-    }
-   },
-   {
-    "id": "cam",
-    "tab": "school",
-    "region": "劍橋",
-    "title": "劍橋",
-    "chips": [
-     "學院面試",
-     "ESAT"
-    ],
-    "desc": "<p>學院面試多為兩場：一場看是否適合讀獸醫，一場偏科學推理，從 A-level 內容延伸追問。練習重點是邊想邊講、接受提示後修正。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.undergraduate.study.cam.ac.uk/courses/veterinary-medicine-vetmb"
-    }
-   },
-   {
-    "id": "ed",
-    "tab": "school",
-    "region": "愛丁堡",
-    "title": "愛丁堡",
-    "chips": [
-     "7站",
-     "每站10分"
-    ],
-    "desc": "<p>七站 MMI，每站 10 分鐘，五站有面試官，包括工作經驗站；國際生可在香港等地面試。題庫按七站時長做限時練習。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://vet.ed.ac.uk/studying/undergraduate/how-to-apply/interviews"
-    }
-   },
-   {
-    "id": "gla",
-    "tab": "school",
-    "region": "格拉斯哥",
-    "title": "格拉斯哥",
-    "chips": [
-     "網上",
-     "香港現場"
-    ],
-    "desc": "<p>國際生網上面試 12 月至 2 月，香港及新加坡現場 1 月。評核解難、倫理、格拉斯哥課程、工作經驗、時事和團隊合作，題庫逐項對應。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/guidelines/"
-    }
-   },
-   {
-    "id": "nott",
-    "tab": "school",
-    "region": "諾丁漢",
-    "title": "諾丁漢",
-    "chips": [
-     "網上",
-     "觀察題"
-    ],
-    "desc": "<p>網上面試加觀察題：先看一段情境，再講你觀察到甚麼、會怎樣處理。練習重點是描述要具體、先講動物福利和安全。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/2027/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
-    }
-   },
-   {
-    "id": "liv",
-    "tab": "school",
-    "region": "利物浦",
-    "title": "利物浦",
-    "chips": [
-     "面試",
-     "工作經驗"
-    ],
-    "desc": "<p>須面試才發錄取。題庫側重工作經驗反思、職業認識和溝通情境，配合工作經驗紀錄逐段整理答案。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.liverpool.ac.uk/courses/2027/veterinary-science-bvsc"
-    }
-   },
-   {
-    "id": "sur",
-    "tab": "school",
-    "region": "吉爾福德",
-    "title": "薩里",
-    "chips": [
-     "錄影 MMI",
-     "不需經驗"
-    ],
-    "desc": "<p>網上預錄 MMI，不要求獸醫工作經驗。練習看鏡頭作答、限時開頭和收尾，錄影後逐題回看。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.surrey.ac.uk/undergraduate/veterinary-medicine-and-science"
-    }
-   },
-   {
-    "id": "aber",
-    "tab": "school",
-    "region": "威爾士",
-    "title": "阿伯",
-    "chips": [
-     "現場 MMI",
-     "RVC 處理"
-    ],
-    "desc": "<p>與 RVC 合辦，申請交 RVC，面試在阿伯里斯特威斯現場。題庫加入農場及生產動物、鄉村獸醫服務的題目。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.ucas.com/explore/courses/18d252a1-8cc3-4012-9c9f-c159c084711e/course?studyYear=2027"
-    }
-   },
-   {
-    "id": "bri",
-    "tab": "school",
-    "region": "布里斯托",
-    "title": "布里斯托",
-    "chips": [
-     "補充問卷",
-     "少面試"
-    ],
-    "desc": "<p>一般不面試，改以補充評估問卷（佔 70%）排序。我們把面試題庫的經驗反思用在問卷寫作上。</p>",
-    "noteLabel": "",
-    "note": "",
-    "wide": false,
-    "primary": {
-     "label": "官方說明",
-     "href": "https://www.bristol.ac.uk/study/media/undergraduate/admissions-statements/2027/veterinary-science.pdf"
-    }
-   },
    {
     "id": "q1",
     "tab": "type",
@@ -369,6 +205,6 @@
    "每輪後給內容、結構、表達三方面回饋。"
   ]
  ],
- "fee": "模擬面試套餐 HK$2,800：初談、經歷提綱、獸醫面試題庫（學員平台）、兩輪全真模擬及書面回饋。經 OTC 公司 Stripe 帳戶收款，付款後寄電郵收據並開通學員平台。增加模擬輪次、個人陳述修改另列。",
+ "fee": "模擬面試套餐 HK$2,800：初談、經歷提綱、獸醫面試題庫（學員平台）、兩輪全真模擬及書面回饋。經 OTC 公司 Stripe 帳戶收款，付款後寄電郵收據並開通學員平台。增加模擬輪次、學前考輔導、個人陳述修改及院校申請代辦另行評估報價。",
  "stripe": "https://buy.stripe.com/3cI9ATfQWf7Sa8daKE2cg05"
 }

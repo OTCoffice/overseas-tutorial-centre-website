@@ -3171,39 +3171,9 @@
    "錢途與學費"
   ]
  },
- {
-  "route": "/zh/subject-planning/australia-veterinary/",
-  "slug": "australia-veterinary",
-  "head": "澳洲獸醫",
-  "en": "Australian Vet Schools",
-  "items": [
-   "墨大悉大 DVM 先修科",
-   "7 所澳洲獸醫學院",
-   "學費、Casper 與面試"
-  ]
- },
- {
-  "route": "/zh/subject-planning/uk-veterinary/",
-  "slug": "uk-veterinary",
-  "head": "英國獸醫",
-  "en": "UK Vet Schools",
-  "items": [
-   "11 所獸醫學院",
-   "學費與入學要求",
-   "MMI 面試培訓"
-  ]
- },
- {
-  "route": "/zh/services/vet-school-interview/",
-  "slug": "vet-school-interview",
-  "head": "獸醫面試",
-  "en": "Vet School Interview",
-  "items": [
-   "按校分類題庫",
-   "MMI 全真模擬",
-   "學員平台練習"
-  ]
- },
+ {"route": "/zh/subject-planning/australia-veterinary/", "slug": "australia-veterinary", "head": "澳洲獸醫", "en": "Australian Vet Schools", "items": ["墨大悉大 DVM 先修科", "8 所澳洲獸醫學院", "學費、Casper 與面試"]},
+ {"route": "/zh/subject-planning/uk-veterinary/", "slug": "uk-veterinary", "head": "英國獸醫", "en": "UK Vet Schools", "items": ["12 所獸醫學院", "學費與入學要求", "MMI 面試培訓"]},
+ {"route": "/zh/services/vet-school-interview/", "slug": "vet-school-interview", "head": "獸醫考面", "en": "Vet Exams and Interviews", "items": ["英愛澳紐港 25 所", "學前考與 MMI", "全真模擬"]},
  {
   "route": "/zh/subject-planning/accounting-finance/",
   "slug": "accounting-finance",
@@ -4452,5 +4422,8 @@
    "難易搭配",
    "退課截止"
   ]
- }
+ },
+ {"route": "/zh/services/interview-coaching/", "slug": "interview-coaching", "head": "面試輔導", "en": "Interview Coaching", "items": ["大學入學面試", "獸醫考試與面試", "台灣研究所"]},
+ {"route": "/zh/subject-planning/ireland-veterinary/", "slug": "ireland-veterinary", "head": "愛爾蘭獸醫", "en": "Irish Vet Schools", "items": ["UCD・SETU・ATU", "入學要求", "Casper 與 GAMSAT"]},
+ {"route": "/zh/subject-planning/new-zealand-veterinary/", "slug": "new-zealand-veterinary", "head": "紐西蘭獸醫", "en": "New Zealand Vet School", "items": ["梅西大學 BVSc", "2027 國際學費", "Casper 與 MMI"]}
 ]

@@ -1,0 +1,158 @@
+{
+ "path": "/zh/services/interview-coaching/",
+ "name": "面試輔導",
+ "titleZh": "面試輔導｜大學入學、獸醫學院、台灣研究所面試｜海外督導 OTC",
+ "summaryZh": "大學入學面試、獸醫學院考試與面試、台灣研究所面試：按申請目標選擇，查看各校安排、題庫和模擬面試。",
+ "updated": "2026-12-31",
+ "shareImageZh": "/assets/social/interview-coaching-share-20261231.png",
+ "socialImageVersion": "v=20261231-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "heading": "大學・獸醫・研究所",
+ "intro": "按申請目標選擇：本科和碩士的入學面試、獸醫學院的學前考與面試、台灣研究所甄試。",
+ "groups": [
+  {
+   "id": "uni",
+   "label": "大學入學",
+   "anchor": "sec-uni"
+  },
+  {
+   "id": "med",
+   "label": "專業學科",
+   "anchor": "sec-med"
+  },
+  {
+   "id": "tw",
+   "label": "台灣研究所",
+   "anchor": "sec-tw"
+  }
+ ],
+ "dir": {
+  "title": "面試輔導",
+  "subtitle": "每項有各校安排、練習和模擬面試。",
+  "search": "搜尋 學校、科目",
+  "tabs": [
+   [
+    "uni",
+    "大學入學"
+   ],
+   [
+    "med",
+    "專業學科"
+   ],
+   [
+    "tw",
+    "台灣研究所"
+   ]
+  ],
+  "tip": "練習題由 OTC 編寫；錄取由院校決定。"
+ },
+ "cards": [
+  {
+   "tab": "uni",
+   "group": "uni",
+   "title": "大學入學面試",
+   "region": "香港・英美・台灣",
+   "desc": "<p>Kira 限時錄影、書面補充申請、經歷整理和模擬回饋。</p>",
+   "chips": [
+    "Kira",
+    "模擬"
+   ],
+   "actions": [
+    {
+     "label": "查看",
+     "href": "/zh/services/university-interview-coaching/"
+    },
+    {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%A4%A7%E5%AD%B8%E5%85%A5%E5%AD%B8%E9%9D%A2%E8%A9%A6%E9%9D%A2%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E8%AE%80%E5%AD%B8%E6%A0%A1%E5%8F%8A%E8%AA%B2%E7%A8%8B%EF%BC%9A%0A%E9%9D%A2%E8%A9%A6%E6%97%A5%E6%9C%9F%EF%BC%9A"
+    }
+   ]
+  },
+  {
+   "tab": "med",
+   "group": "med",
+   "title": "獸醫考試與面試",
+   "region": "英愛澳紐港",
+   "desc": "<p>Casper、ESAT、GAMSAT 等學前考和 25 所獸醫學院的面試。</p>",
+   "chips": [
+    "25 所",
+    "MMI"
+   ],
+   "actions": [
+    {
+     "label": "查看",
+     "href": "/zh/services/vet-school-interview/"
+    },
+    {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%8D%B8%E9%86%AB%E8%80%83%E8%A9%A6%E8%88%87%E9%9D%A2%E8%A9%A6%E9%9D%A2%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E8%AE%80%E5%AD%B8%E6%A0%A1%E5%8F%8A%E8%AA%B2%E7%A8%8B%EF%BC%9A%0A%E9%9D%A2%E8%A9%A6%E6%97%A5%E6%9C%9F%EF%BC%9A"
+    }
+   ]
+  },
+  {
+   "tab": "tw",
+   "group": "tw",
+   "title": "台灣傳播研究所",
+   "region": "台灣",
+   "desc": "<p>傳播類研究所甄試與面試準備。</p>",
+   "chips": [
+    "傳播",
+    "甄試"
+   ],
+   "actions": [
+    {
+     "label": "查看",
+     "href": "/zh/services/taiwan-communication-graduate-exam/"
+    },
+    {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%8F%B0%E7%81%A3%E5%82%B3%E6%92%AD%E7%A0%94%E7%A9%B6%E6%89%80%E9%9D%A2%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E8%AE%80%E5%AD%B8%E6%A0%A1%E5%8F%8A%E8%AA%B2%E7%A8%8B%EF%BC%9A%0A%E9%9D%A2%E8%A9%A6%E6%97%A5%E6%9C%9F%EF%BC%9A"
+    }
+   ]
+  },
+  {
+   "tab": "tw",
+   "group": "tw",
+   "title": "台灣商管研究所",
+   "region": "台灣",
+   "desc": "<p>商管類研究所甄試與面試準備。</p>",
+   "chips": [
+    "商管",
+    "甄試"
+   ],
+   "actions": [
+    {
+     "label": "查看",
+     "href": "/zh/services/taiwan-business-graduate-exam/"
+    },
+    {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%8F%B0%E7%81%A3%E5%95%86%E7%AE%A1%E7%A0%94%E7%A9%B6%E6%89%80%E9%9D%A2%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E8%AE%80%E5%AD%B8%E6%A0%A1%E5%8F%8A%E8%AA%B2%E7%A8%8B%EF%BC%9A%0A%E9%9D%A2%E8%A9%A6%E6%97%A5%E6%9C%9F%EF%BC%9A"
+    }
+   ]
+  },
+  {
+   "tab": "tw",
+   "group": "tw",
+   "title": "台灣心理諮商研究所",
+   "region": "台灣",
+   "desc": "<p>心理與諮商類研究所考試與面試準備。</p>",
+   "chips": [
+    "諮商",
+    "甄試"
+   ],
+   "actions": [
+    {
+     "label": "查看",
+     "href": "/zh/services/taiwan-counselling-graduate-exam/"
+    },
+    {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%E5%8F%B0%E7%81%A3%E5%BF%83%E7%90%86%E8%AB%AE%E5%95%86%E7%A0%94%E7%A9%B6%E6%89%80%E9%9D%A2%E8%A9%A6%E3%80%82%0A%E5%A0%B1%E8%AE%80%E5%AD%B8%E6%A0%A1%E5%8F%8A%E8%AA%B2%E7%A8%8B%EF%BC%9A%0A%E9%9D%A2%E8%A9%A6%E6%97%A5%E6%9C%9F%EF%BC%9A"
+    }
+   ]
+  }
+ ]
+}

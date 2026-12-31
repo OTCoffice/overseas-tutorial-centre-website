@@ -1,4 +1,9 @@
 {
+ "/zh/services/interview-coaching/": {"title": "面試輔導", "image": "/assets/social/interview-coaching-share-20261231.png", "version": "v=20261231-us-style", "width": 1200, "height": 600, "file": "zh/services/interview-coaching/index.html"},
+ "/zh/subject-planning/uk-veterinary/": {"title": "英國獸醫", "image": "/assets/social/uk-veterinary-share-20261231.png", "version": "v=20261231-us-style", "width": 1200, "height": 600, "file": "zh/subject-planning/uk-veterinary/index.html"},
+ "/zh/subject-planning/australia-veterinary/": {"title": "澳洲獸醫", "image": "/assets/social/australia-veterinary-share-20261231.png", "version": "v=20261231-us-style", "width": 1200, "height": 600, "file": "zh/subject-planning/australia-veterinary/index.html"},
+ "/zh/subject-planning/ireland-veterinary/": {"title": "愛爾蘭獸醫", "image": "/assets/social/ireland-veterinary-share-20261231.png", "version": "v=20261231-us-style", "width": 1200, "height": 600, "file": "zh/subject-planning/ireland-veterinary/index.html"},
+ "/zh/subject-planning/new-zealand-veterinary/": {"title": "紐西蘭獸醫", "image": "/assets/social/new-zealand-veterinary-share-20261231.png", "version": "v=20261231-us-style", "width": 1200, "height": 600, "file": "zh/subject-planning/new-zealand-veterinary/index.html"},
  "/zh/services/singapore-uec/": {"title": "獅城升學", "image": "/assets/social/singapore-uec-share-20261230.png", "version": "v=20261230-us-style", "width": 1200, "height": 600, "file": "zh/services/singapore-uec/index.html"},
  "/zh/services/japan-ceramics-masters/": {"title": "陶瓷考學", "image": "/assets/social/japan-ceramics-masters-share-20261230.png", "version": "v=20261230-us-style", "width": 1200, "height": 600, "file": "zh/services/japan-ceramics-masters/index.html"},
  "/zh/services/art-masters-uk-hk/": {"title":"藝術碩士","image":"/assets/social/art-masters-uk-hk-share-20261223.png","version":"v=20261223-us-style","width":1200,"height":600,"file":"zh/services/art-masters-uk-hk/index.html","previousImage":"/assets/social/art-masters-uk-hk-share-20261222.png"},
@@ -2289,14 +2294,7 @@
     "height": 600,
     "file": "zh/services/japan-summer-research/index.html"
   },
-  "/zh/services/vet-school-interview/": {
-    "title": "獸醫面試",
-    "image": "/assets/social/vet-school-interview-share-20261208.png",
-    "version": "v=20261208-us-style",
-    "width": 1200,
-    "height": 600,
-    "file": "zh/services/vet-school-interview/index.html"
-  },
+  "/zh/services/vet-school-interview/": {"title": "獸醫考試與面試", "image": "/assets/social/vet-school-interview-share-20261231.png", "version": "v=20261231-us-style", "width": 1200, "height": 600, "file": "zh/services/vet-school-interview/index.html", "previousImage": "/assets/social/vet-school-interview-share-20261208.png"},
   "/zh/study-planning/ucl-slade-fine-art/": {
     "image": "/assets/social/ucl-slade-fine-art-share-20261208.png",
     "version": "v=20261208",
