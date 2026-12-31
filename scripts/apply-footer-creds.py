@@ -51,7 +51,7 @@ def creds(zh: bool) -> str:
             f'text-align:left;line-height:1.35">{mark}<span><b style="display:block;font-weight:600">{title}</b>'
             f'<span style="display:block;opacity:.75">{detail}</span></span></a>'
         )
-    head = "顧問培訓與證書（Maria Xiao）" if zh else "Counsellor training (Maria Xiao)"
+    head = "顧問培訓與證書（海外督導 OTC）" if zh else "Counsellor training (Overseas Tutorial Centre Ltd)"
     return (
         '<span class="footer-creds" style="display:flex;flex-direction:column;align-items:center;gap:8px;'
         'width:100%;flex:0 0 100%;text-align:center;font-size:12px">'
