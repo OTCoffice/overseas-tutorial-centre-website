@@ -1,0 +1,226 @@
+{
+ "slug": "us-humanities-phd",
+ "route": "/zh/services/us-humanities-phd/",
+ "path": "/zh/services/us-humanities-phd/",
+ "file": "zh/services/us-humanities-phd/index.html",
+ "checked": "2026-12-31",
+ "count": 10,
+ "name": "美國文博",
+ "eyebrow": "OTC · 博士申請",
+ "sub": "全獎、花費與留美",
+ "intro": "文科博士能不能去、能不能留。",
+ "parent": "/zh/services/phd-application-coaching/",
+ "parentName": "博士申請",
+ "ask": "想評估美國文科博士。\n本科學校、專業、均分：\n研究方向：\n英語成績：",
+ "titleZh": "美國文博｜美國文科博士全獎、花費與畢業留美｜海外督導 OTC",
+ "summaryZh": "美國文科博士全獎：耶魯、普林斯頓津貼數字，資助不保證的項目，約20萬元啟動資金夠不夠，畢業 OPT 12 個月、H-1B 免抽籤僱主。",
+ "shareImageZh": "/assets/social/us-humanities-phd-share-20261231.png",
+ "socialImageVersion": "v=20261231",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "美國文博",
+ "directory": {
+  "title": "全獎路線",
+  "subtitle": "院校資助、啟動資金與畢業去向。",
+  "searchPlaceholder": "全獎、花費、H-1B",
+  "tipLabel": "先看這條",
+  "tip": "只申有資助的博士；沒有資助的錄取不要硬去。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "school",
+    "label": "院校資助"
+   },
+   {
+    "id": "money",
+    "label": "花費申請"
+   },
+   {
+    "id": "stay",
+    "label": "畢業留美"
+   }
+  ],
+  "groups": [
+   {
+    "id": "school",
+    "label": "院校資助",
+    "desc": "津貼與招生",
+    "heroNote": "",
+    "anchor": "sec-school"
+   },
+   {
+    "id": "money",
+    "label": "花費申請",
+    "desc": "啟動與選校",
+    "heroNote": "",
+    "anchor": "sec-money"
+   },
+   {
+    "id": "stay",
+    "label": "畢業留美",
+    "desc": "OPT 與 H-1B",
+    "heroNote": "",
+    "anchor": "sec-stay"
+   }
+  ],
+  "cards": [
+   {
+    "group": "school",
+    "tab": "school",
+    "id": "yale",
+    "region": "",
+    "title": "耶魯大學",
+    "chips": [
+     "QS 前 30",
+     "全獎",
+     "年津貼 $52,046"
+    ],
+    "desc": "Yale University：博士生全部全獎，學費全免另發生活津貼；2026–27 人文社科最低 52,046 美元。",
+    "more": "<p>入學要求：本科或以上學位，各系要求不同；通常需寫作樣本、推薦信，非英語母語者需托福或雅思（各系分數看官方頁）。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://gsas.yale.edu/resources/graduate-financial-aid/phd-stipends"
+    }
+   },
+   {
+    "group": "school",
+    "tab": "school",
+    "id": "princeton",
+    "region": "",
+    "title": "普林斯頓",
+    "chips": [
+     "QS 前 30",
+     "全獎",
+     "年津貼 $52,680 起"
+    ],
+    "desc": "Princeton University：承諾所有博士生在正常年限內全額資助；2026–27 十二個月津貼 52,680 至 55,440 美元。",
+    "more": "<p>人文博士正常年限一般五年。入學要求按各系公布；寫作樣本和研究方向匹配最關鍵。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://gradschool.princeton.edu/student-experience/student-support-and-benefit-highlights"
+    }
+   },
+   {
+    "group": "school",
+    "tab": "school",
+    "id": "indiana",
+    "region": "",
+    "title": "印第安納大學",
+    "chips": [
+     "比較文學",
+     "資助不保證"
+    ],
+    "desc": "Indiana University Bloomington：比較文學靠助教、獎學金等多種來源，系方說明不保證固定年限的資助。",
+    "more": "<p>錄取後先看資助信：幾年、含不含學費和醫保、暑假有沒有錢。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://complit.indiana.edu/graduate/financial-support.html"
+    }
+   },
+   {
+    "group": "school",
+    "tab": "school",
+    "id": "chicago",
+    "region": "",
+    "title": "芝加哥大學",
+    "chips": [
+     "暫停過招生",
+     "先查"
+    ],
+    "desc": "University of Chicago：藝術與人文多數博士項目 2026–27 學年一次性暫停招生，申請前先確認是否已恢復。",
+    "more": "<p>近兩年多所大學縮減博士名額，名單要留足保底，每年重新核對是否招生。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://artshumanities.uchicago.edu/building-future-arts-humanities-uchicago-responses-frequently-asked-questions"
+    }
+   },
+   {
+    "group": "money",
+    "tab": "money",
+    "id": "start",
+    "region": "",
+    "title": "啟動資金",
+    "chips": [
+     "約 20 萬元",
+     "夠啟動"
+    ],
+    "desc": "拿全獎，20 萬元人民幣主要用於申請費、語言考試、簽證、機票和首月房租押金。",
+    "more": "<p>自費讀文科博士則遠遠不夠；不建議接受沒有資助的錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>"
+   },
+   {
+    "group": "money",
+    "tab": "money",
+    "id": "list",
+    "region": "",
+    "title": "選校數量",
+    "chips": [
+     "8 至 12 所",
+     "分檔"
+    ],
+    "desc": "文科博士名額少，按研究方向找導師，建議衝刺、匹配、穩妥分檔申 8 至 12 所。",
+    "more": "<p>先定研究問題，再找做同一方向的導師；只看排名容易全部落空。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>"
+   },
+   {
+    "group": "money",
+    "tab": "money",
+    "id": "prep",
+    "region": "",
+    "title": "材料順序",
+    "chips": [
+     "寫作樣本",
+     "推薦信"
+    ],
+    "desc": "先做寫作樣本和研究興趣陳述，再聯繫推薦人、考語言；多數 12 月至 1 月截止。",
+    "more": "<p>工作兩年的申請人要準備能說明學術能力的材料；本科成績和第二外語按專業要求看。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>"
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "opt",
+    "region": "",
+    "title": "畢業實習",
+    "chips": [
+     "OPT 12 個月",
+     "無 STEM 延期"
+    ],
+    "desc": "文科博士畢業一般只有 12 個月 OPT，不能像理工科那樣再延 24 個月。",
+    "more": "<p>找工作要提前一年開始。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/stem-employment-pathways/nonimmigrant-pathways-for-stem-employment-in-the-united-states"
+    }
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "exempt",
+    "region": "",
+    "title": "免抽籤僱主",
+    "chips": [
+     "大學",
+     "研究機構"
+    ],
+    "desc": "大學、大學附屬非營利機構、非營利研究機構、政府研究機構的 H-1B 不受名額限制。",
+    "more": "<p>並不是所有非營利組織都免抽籤。免抽籤不等於一定擔保，先要拿到職位。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.uscis.gov/working-in-the-united-states/stem-employment-pathways/nonimmigrant-pathways-for-stem-employment-in-the-united-states"
+    }
+   },
+   {
+    "group": "stay",
+    "tab": "stay",
+    "id": "risk",
+    "region": "",
+    "title": "留下風險",
+    "chips": [
+     "政策常變",
+     "留後路"
+    ],
+    "desc": "學術教職競爭大，H-1B 和綠卡政策常有變動；讀博期間就準備行業出路和第二國選項。",
+    "more": "<p>寫作、編輯、數據、博物館、基金會和高校行政都是常見轉向；不能保證留美。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31；以各校與官方最新公布為準。</p>"
+   }
+  ]
+ }
+}
