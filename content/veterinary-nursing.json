@@ -1,0 +1,116 @@
+{
+ "updated": "2026-12-31",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialImageVersion": "v=20261231-us-style",
+ "path": "/zh/subject-planning/veterinary-nursing/",
+ "name": "獸醫護士",
+ "titleZh": "獸醫護士｜英國 RVN 註冊、皇家獸醫學院與澳洲技校課程學費｜海外督導 OTC",
+ "summaryZh": "香港及海外學生讀獸醫護理：英國 RVN 註冊、皇家獸醫學院學位、澳洲技校四級證書的學費與要求。",
+ "shareImageZh": "/assets/social/veterinary-nursing-share-20261231.png",
+ "intro": "本地課程不多，可以到英國讀有 RCVS 認可的學位，或到澳洲讀技校四級證書。兩地註冊要求不同，先想好將來在哪裡工作。",
+ "heading": "英國・澳洲獸醫護理",
+ "dir": {
+  "tabs": [
+   "先看定位",
+   "英國",
+   "澳洲"
+  ],
+  "search": "搜尋 學校、註冊、學費",
+  "tip": "註冊認可、學費和簽證條件以入學年度官網為準。",
+  "title": "獸醫護士",
+  "subtitle": "課程、學費和註冊。"
+ },
+ "groups": [
+  {
+   "id": "route",
+   "label": "先看定位",
+   "anchor": "sec-route"
+  },
+  {
+   "id": "uk",
+   "label": "英國",
+   "anchor": "sec-uk"
+  },
+  {
+   "id": "au",
+   "label": "澳洲",
+   "anchor": "sec-au"
+  }
+ ],
+ "cards": [
+  {
+   "tab": "先看定位",
+   "group": "route",
+   "title": "護士與獸醫",
+   "region": "兩條路",
+   "desc": "<p>獸醫護士在獸醫團隊做護理工作，有自己的課程和註冊。獸醫學位不等於護士資格。</p>",
+   "chips": [
+    "職業定位",
+    "註冊"
+   ],
+   "more": "<p>英國皇家獸醫學院（監管機構 RCVS）說明，只有獸醫外科資格的人不能因此註冊為獸醫護士。</p><ul><li><a href=\"https://www.rcvs.org.uk/veterinary-professionals/registration/join-the-register-of-veterinary-nurses/register-as-an-overseas-qualified-veterinary-nurse\" target=\"_blank\" rel=\"noopener\">英國皇家獸醫學院：海外護士註冊 ↗</a></li></ul><p>中文摘要，資料核對：2026 年 12 月 31 日。</p>"
+  },
+  {
+   "tab": "先看定位",
+   "group": "route",
+   "title": "英國註冊",
+   "region": "RVN",
+   "desc": "<p>在英國做獸醫護士要先列入 RCVS 名冊，短期工作簽證期間也一樣。</p>",
+   "chips": [
+    "必須註冊",
+    "英國"
+   ],
+   "more": "<p>英國註冊由 RCVS 管理。</p><ul><li><a href=\"https://www.rcvs.org.uk/veterinary-professionals/registration/join-the-register-of-veterinary-nurses\" target=\"_blank\" rel=\"noopener\">RCVS：獸醫護士註冊 ↗</a></li></ul><p>中文摘要，資料核對：2026 年 12 月 31 日。</p>"
+  },
+  {
+   "tab": "先看定位",
+   "group": "route",
+   "title": "海外資格",
+   "region": "轉英國",
+   "desc": "<p>ACOVENE 認證的資格免考；大部分其他海外資格要通過註冊前考試。</p>",
+   "chips": [
+    "資格評估",
+    "考試"
+   ],
+   "more": "<p>先交資格評估，獲邀後才能報考。部分香港等地院校的資格列在認可清單，以清單為準。</p><ul><li><a href=\"https://www.rcvs.org.uk/veterinary-professionals/registration/join-the-register-of-veterinary-nurses/register-as-an-overseas-qualified-veterinary-nurse\" target=\"_blank\" rel=\"noopener\">RCVS：海外護士註冊 ↗</a></li><li><a href=\"https://www.rcvs.org.uk/veterinary-professionals/registration/join-the-register-of-veterinary-nurses/veterinary-nurse-pre-registration-exams\" target=\"_blank\" rel=\"noopener\">RCVS：註冊前考試 ↗</a></li></ul><p>中文摘要，資料核對：2026 年 12 月 31 日。</p>"
+  },
+  {
+   "tab": "英國",
+   "group": "uk",
+   "title": "皇家獸醫學院",
+   "region": "倫敦／赫特福德",
+   "desc": "<p class=\"ap-en\">Royal Veterinary College</p><p>FdSc 3 年可註冊 RVN；BSc 共 4 年。國際生 £18,870／年（2025–26）。</p><p class=\"ap-ex\"><b>入學要求：</b>生物等科目及動物診所實習經歷；雅思 7.0，各項不低於 6.5（約托福 100）。</p>",
+   "chips": [
+    "FdSc",
+    "BSc"
+   ],
+   "more": "<p>RCVS 認可其 FdSc，完成後可申請註冊。學費為官方 2025–26 國際學費，入學年度以官網為準。</p><ul><li><a href=\"https://rvc.ac.uk/study/undergraduate/bsc-veterinary-nursing\" target=\"_blank\" rel=\"noopener\">課程頁 ↗</a></li><li><a href=\"https://www.rvc.ac.uk/study/fees-and-funding/fees\" target=\"_blank\" rel=\"noopener\">學費表 ↗</a></li><li><a href=\"https://digital.ucas.com/coursedisplay/courses/2eafe313-ede1-afcc-0885-11b540f77479\" target=\"_blank\" rel=\"noopener\">UCAS 課程資料 ↗</a></li></ul><p>中文摘要，資料核對：2026 年 12 月 31 日。</p>"
+  },
+  {
+   "tab": "澳洲",
+   "group": "au",
+   "title": "昆士蘭技校",
+   "region": "TAFE Queensland",
+   "desc": "<p class=\"ap-en\">TAFE Queensland</p><p>動物護理三級＋獸醫護理四級雙證，國際生全程 A$27,200。</p><p class=\"ap-ex\"><b>入學要求：</b>學歷、實習及英語分數以官網為準。</p>",
+   "chips": [
+    "ACM40418",
+    "雙證"
+   ],
+   "more": "<p>課程含校內獸醫診所訓練。學費按官網國際生全程價。</p><ul><li><a href=\"https://tafeqld.edu.au/course/18/18845/certificate-iii-in-animal-care-services-certificate-iv-in-veterinary-nursing\" target=\"_blank\" rel=\"noopener\">TAFE Queensland 課程頁 ↗</a></li></ul><p>中文摘要，資料核對：2026 年 12 月 31 日。</p>"
+  },
+  {
+   "tab": "澳洲",
+   "group": "au",
+   "title": "西澳技校",
+   "region": "珀斯",
+   "desc": "<p class=\"ap-en\">TAFE International Western Australia</p><p>獸醫護理四級證書，兩學期，學費 A$15,014，另加資源及材料費 A$1,574。</p><p class=\"ap-ex\"><b>入學要求：</b>須安排實習；學歷及英語分數以官網為準。</p>",
+   "chips": [
+    "ACM40418",
+    "兩學期"
+   ],
+   "more": "<p>西澳執業須向州獸醫委員會註冊，本證書只滿足部分註冊要求。</p><ul><li><a href=\"https://www.tafeinternational.wa.edu.au/tafe-courses/acm40418-certificate-iv-veterinary-nursing\" target=\"_blank\" rel=\"noopener\">TAFE WA 課程頁 ↗</a></li></ul><p>中文摘要，資料核對：2026 年 12 月 31 日。</p>"
+  }
+ ]
+}
