@@ -20,12 +20,14 @@ ITEMS = [
     (None, "CANADA", "加拿大代理課程", "ICEF CCEA 完成培訓", "Canada Agent Course", "ICEF CCEA training completed"),
     ("https://www.icef.com/academy/wp-json/badge/v1/embed/a2aTr000000ilknIAA", "", "美國 USCG", "ICEF USCG #1229", "US Course Graduate", "ICEF USCG #1229"),
     (None, "FR", "法國留學顧問培訓", "ICEF ASF 完成培訓", "Advising for Study in France", "ICEF ASF training completed"),
+    (None, "JP", "日本代理培訓", "ICEF JEAC 完成培訓", "Japan Education Agent Course", "ICEF JEAC training completed"),
+    (None, "MT", "馬耳他代理培訓", "ICEF MATC 完成培訓", "Malta Agent Training Course", "ICEF MATC training completed"),
     (None, "NZ", "紐西蘭代理課程", "ICEF NZEAC 完成培訓", "New Zealand Agent Course", "ICEF NZEAC training completed"),
     ("thumb-teachingenglish-2026.png", "", "英語教學培訓", "British Council 12 小時", "TeachingEnglish Training", "British Council, 12 hours"),
 ]
 
 
-FLAG = {"CANADA": "🍁", "USA": "★", "NZ": "✦", "FR": "✦"}
+FLAG = {"CANADA": "🍁", "USA": "★", "NZ": "✦", "FR": "✦", "JP": "✦", "MT": "✦"}
 
 
 def creds(zh: bool) -> str:
@@ -43,7 +45,7 @@ def creds(zh: bool) -> str:
                     f'<text x="33" y="44" text-anchor="middle" font-size="30" fill="#b3261e">{FLAG[tile]}</text>'
                     f'<text x="33" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e" '
                     f'textLength="{min(58, len(tile) * 11)}" lengthAdjust="spacingAndGlyphs">{tile}</text></svg>')
-        href = PAGE + ("#uscg-1229" if "USCG #1229" in detail else "#asf-training" if tile == "FR" else "")
+        href = PAGE + ("#uscg-1229" if "USCG #1229" in detail else {"FR": "#asf-training", "JP": "#jeac-training", "MT": "#matc-training"}.get(tile, ""))
         cells.append(
             f'<a href="{href}" style="display:flex;align-items:center;gap:7px;text-decoration:none;color:inherit;'
             f'text-align:left;line-height:1.35">{mark}<span><b style="display:block;font-weight:600">{title}</b>'
