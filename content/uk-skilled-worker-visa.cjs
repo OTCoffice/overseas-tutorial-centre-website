@@ -8,11 +8,11 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/visa/">簽證居留</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/visa/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ["審理延誤", "資格門檻", "官方費用", "身份前景", "委託代辦"].map(t => ({ id: t, label: t }));
+  const tabs = ["審理延誤", "資格門檻", "官方費用", "境內轉簽", "家屬同行", "拒簽原因", "身份前景", "委託代辦"].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '英國工簽', subtitle: `共 ${a.cards.length} 項：延誤處理、資格門檻、官方費用、身份前景與代辦。`,
+    title: '英國工簽', subtitle: `共 ${a.cards.length} 項：延誤處理、資格門檻、官方費用、轉簽、家屬、拒簽、身份前景與代辦。`,
     groups: a.groups, searchPlaceholder: '搜尋 延誤、薪資、永居', groupTitle: '英國工簽',
     tabs, tipLabel: '先說清楚', tip: '卡在雇主那一步的，申請人自己改不了；先拿到書面紀錄。',
     cards

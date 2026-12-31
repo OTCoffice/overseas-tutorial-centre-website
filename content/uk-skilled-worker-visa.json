@@ -3,7 +3,7 @@
  "path": "/zh/services/uk-skilled-worker-visa/",
  "name": "英國工簽",
  "sub": "審理延誤・資格門檻・官方費用",
- "summary": "英國技術工作簽證遞交後延誤怎麼辦：審理時限、進度查詢、移民技能費欠繳、擔保證明開工日期修改、薪資英文門檻、官費與 2027 永居新規。",
+ "summary": "英國技術工作簽證遞交後延誤怎麼辦、境內轉簽、家屬同行與拒簽覆核：審理時限、進度查詢、移民技能費欠繳、擔保證明開工日期修改、薪資英文門檻、官費與 2027 永居新規。",
  "audience": "拿到英國聘用、正在申請技術工作簽證，或遞交後久無結果的人。",
  "items": [
   [
@@ -303,18 +303,213 @@
    }
   ],
   [
-   "身份前景",
    "家屬同行",
+   "職業限制",
    "英國",
-   "<p class=\"ap-top\"><span class=\"ap-uni\">家屬 <i>Family</i></span><span class=\"ap-v tbd\">看職業</span></p><p class=\"ap-en\">Dependants</p><div class=\"ap-tags\"><span>配偶</span><span>子女</span><span>中等技能限制</span></div><div class=\"ap-g\"><b>能否帶人</b><dl><dt>高技能職業</dt><dd>一般可以</dd><dt>中等技能新案</dt><dd>原則上不行</dd><dt>費用</dt><dd>每人交申請費和醫療附加</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>談聘用條件前先確認職業代碼。</p>",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">限制 <i>Skill level</i></span><span class=\"ap-v tbd\">看職業</span></p><p class=\"ap-en\">Medium skilled limits</p><div class=\"ap-tags\"><span>中等技能</span><span>2025-07-22</span><span>例外</span></div><div class=\"ap-g\"><b>能否帶人</b><dl><dt>高技能職業</dt><dd>配偶和子女能申請</dd><dt>中等技能</dt><dd>原則上不行</dd><dt>例外</dt><dd>2025-07-22 前起持續持同類簽證，或子女在英國出生等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>談聘用條件前先確認職業代碼。</p>",
    {
     "chips": [],
-    "group": "later",
+    "group": "family",
     "primary": {
      "label": "官方說明",
-     "href": "https://www.gov.uk/skilled-worker-visa"
+     "href": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children"
     },
     "more": "<p>談聘用條件前先確認職業代碼。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "境內轉簽",
+   "誰能轉簽",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">條件 <i>Switching</i></span><span class=\"ap-v ok\">多數能</span></p><p class=\"ap-en\">Who can switch</p><div class=\"ap-tags\"><span>境內遞交</span><span>職位合資格</span><span>英文達標</span></div><div class=\"ap-g\"><b>基本要求</b><dl><dt>身份</dt><dd>持其他簽證身在英國</dd><dt>職位</dt><dd>符合技術工簽條件</dd><dt>英文</dt><dd>聽說讀寫達標</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遞交前舊簽證要仍然有效。</p>",
+   {
+    "chips": [],
+    "group": "switch",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/skilled-worker-visa/switch-to-this-visa"
+    },
+    "more": "<p>遞交前舊簽證要仍然有效。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "境內轉簽",
+   "學簽轉工",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">學生 <i>Student</i></span><span class=\"ap-v tbd\">有條件</span></p><p class=\"ap-en\">From Student visa</p><div class=\"ap-tags\"><span>課程完成</span><span>開工日</span><span>博士</span></div><div class=\"ap-g\"><b>三選一</b><dl><dt>一</dt><dd>擔保課程已完成</dd><dt>二</dt><dd>開工日在課程結束之後</dd><dt>三</dt><dd>全日制博士已讀滿 24 個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>開工日填早了，是學生轉工簽常見的坑。</p>",
+   {
+    "chips": [],
+    "group": "switch",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/skilled-worker-visa/switch-to-this-visa"
+    },
+    "more": "<p>開工日填早了，是學生轉工簽常見的坑。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "境內轉簽",
+   "不能境內",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">限制 <i>Barred</i></span><span class=\"ap-v no\">要出境</span></p><p class=\"ap-en\">Cannot switch</p><div class=\"ap-tags\"><span>訪客</span><span>短期學生</span><span>季節工</span></div><div class=\"ap-g\"><b>以下身份</b><dl><dt>例子</dt><dd>訪客、短期學生、陪讀家長</dd><dt>例子</dt><dd>季節工、私人家傭、保釋</dd><dt>做法</dt><dd>離境後在境外遞交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>持訪客身份拿到聘用，別在英國境內硬遞。</p>",
+   {
+    "chips": [],
+    "group": "switch",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/skilled-worker-visa/switch-to-this-visa"
+    },
+    "more": "<p>持訪客身份拿到聘用，別在英國境內硬遞。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "境內轉簽",
+   "等候出境",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">出行 <i>Travel</i></span><span class=\"ap-v no\">別離境</span></p><p class=\"ap-en\">Travel while pending</p><div class=\"ap-tags\"><span>境內案</span><span>視為撤回</span><span>共同旅行區</span></div><div class=\"ap-g\"><b>結果出來前</b><dl><dt>不能去</dt><dd>英國、愛爾蘭及海峽群島、曼島以外</dd><dt>後果</dt><dd>申請視為撤回</dd><dt>安排</dt><dd>回鄉和出差先延後</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>境內轉簽的人，等結果期間別訂機票。</p>",
+   {
+    "chips": [],
+    "group": "switch",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/skilled-worker-visa/switch-to-this-visa"
+    },
+    "more": "<p>境內轉簽的人，等結果期間別訂機票。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "家屬同行",
+   "誰算家屬",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">範圍 <i>Who</i></span><span class=\"ap-v ok\">配偶子女</span></p><p class=\"ap-en\">Eligible dependants</p><div class=\"ap-tags\"><span>配偶</span><span>伴侶</span><span>18 歲以下</span></div><div class=\"ap-g\"><b>資格</b><dl><dt>伴侶</dt><dd>合法婚姻、民事結合或同居滿 2 年</dd><dt>子女</dt><dd>18 歲以下並同住</dd><dt>超齡</dt><dd>原本已持家屬身份才行</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>關係證明要早準備。</p>",
+   {
+    "chips": [],
+    "group": "family",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children"
+    },
+    "more": "<p>關係證明要早準備。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "家屬同行",
+   "家屬存款",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">資金 <i>Funds</i></span><span class=\"ap-v tbd\">另外加</span></p><p class=\"ap-en\">Family funds</p><div class=\"ap-tags\"><span>£285</span><span>£315</span><span>28 天</span></div><div class=\"ap-g\"><b>最低金額</b><dl><dt>配偶</dt><dd>£285</dd><dt>第一個孩子</dt><dd>£315</dd><dt>其後每個</dt><dd>£200</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>要連續持有 28 天；在英滿 12 個月或雇主擔保首月費用的可免。</p>",
+   {
+    "chips": [],
+    "group": "family",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children"
+    },
+    "more": "<p>要連續持有 28 天；在英滿 12 個月或雇主擔保首月費用的可免。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "家屬同行",
+   "伴侶工作",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">權利 <i>Rights</i></span><span class=\"ap-v ok\">能工作</span></p><p class=\"ap-en\">Partner can work</p><div class=\"ap-tags\"><span>全職</span><span>兼職</span><span>有例外</span></div><div class=\"ap-g\"><b>拿到身份後</b><dl><dt>工作</dt><dd>一般能工作</dd><dt>例外</dt><dd>職業運動員和教練不行</dd><dt>福利</dt><dd>多數公共福利領不到</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>一家人算帳時，福利別算進去。</p>",
+   {
+    "chips": [],
+    "group": "family",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/skilled-worker-visa/your-partner-and-children"
+    },
+    "more": "<p>一家人算帳時，福利別算進去。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "拒簽原因",
+   "薪資不足",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">常見 <i>Common</i></span><span class=\"ap-v no\">會拒</span></p><p class=\"ap-en\">Salary below threshold</p><div class=\"ap-tags\"><span>門檻</span><span>現行薪</span><span>工時</span></div><div class=\"ap-g\"><b>查三項</b><dl><dt>年薪</dt><dd>過一般門檻</dd><dt>職業</dt><dd>過該代碼現行薪</dd><dt>工時</dt><dd>合約與擔保證明一致</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>津貼和花紅未必算進薪資。</p>",
+   {
+    "chips": [],
+    "group": "reason",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker"
+    },
+    "more": "<p>津貼和花紅未必算進薪資。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "拒簽原因",
+   "證明填錯",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">雇主 <i>Sponsor</i></span><span class=\"ap-v no\">會拒</span></p><p class=\"ap-en\">CoS errors</p><div class=\"ap-tags\"><span>代碼</span><span>薪資</span><span>日期</span></div><div class=\"ap-g\"><b>逐格核對</b><dl><dt>常錯</dt><dd>職業代碼、薪資、工時</dd><dt>常錯</dt><dd>開工日期、職位名稱</dd><dt>期限</dt><dd>發出超過 3 個月未用會失效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遞交前向雇主要一份擔保證明內容核對。</p>",
+   {
+    "chips": [],
+    "group": "reason",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://assets.publishing.service.gov.uk/media/6ac6118ad9c21d62c0226814/Sponsor_guidance-part-2-sponsor-a-worker-10-26-v1.0.pdf"
+    },
+    "more": "<p>遞交前向雇主要一份擔保證明內容核對。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "拒簽原因",
+   "職位存疑",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">審查 <i>Check</i></span><span class=\"ap-v tbd\">看證據</span></p><p class=\"ap-en\">Genuine vacancy</p><div class=\"ap-tags\"><span>真實職位</span><span>職責</span><span>代碼相符</span></div><div class=\"ap-g\"><b>容易被問</b><dl><dt>情形</dt><dd>職責寫得空泛</dd><dt>情形</dt><dd>工作內容和代碼對不上</dd><dt>情形</dt><dd>像是為辦簽證而設的職位</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能說清每天做什麼，面談時才站得住。</p>",
+   {
+    "chips": [],
+    "group": "reason",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker"
+    },
+    "more": "<p>能說清每天做什麼，面談時才站得住。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "拒簽原因",
+   "材料不齊",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Evidence</i></span><span class=\"ap-v no\">會拒</span></p><p class=\"ap-en\">Missing evidence</p><div class=\"ap-tags\"><span>英文證明</span><span>存款</span><span>肺結核</span></div><div class=\"ap-g\"><b>常漏</b><dl><dt>英文</dt><dd>認可考試或學歷認證</dd><dt>存款</dt><dd>持有期不足 28 天</dd><dt>其他</dt><dd>指定國家的肺結核檢測</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別等遞交當天才湊材料。</p>",
+   {
+    "chips": [],
+    "group": "reason",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-skilled-worker"
+    },
+    "more": "<p>別等遞交當天才湊材料。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "拒簽原因",
+   "境外覆核",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">覆核 <i>Review</i></span><span class=\"ap-v tbd\">28 天內</span></p><p class=\"ap-en\">Review from outside</p><div class=\"ap-tags\"><span>£80</span><span>12 個月以上</span><span>查錯</span></div><div class=\"ap-g\"><b>行政覆核</b><dl><dt>期限</dt><dd>收到決定 28 天內</dd><dt>費用</dt><dd>£80</dd><dt>時間</dt><dd>目前要 12 個月或更久</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>覆核是查移民局有沒有判錯；急著入職，重新遞交可能更快，先比較。</p>",
+   {
+    "chips": [],
+    "group": "review",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/ask-for-a-visa-administrative-review"
+    },
+    "more": "<p>覆核是查移民局有沒有判錯；急著入職，重新遞交可能更快，先比較。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
+   }
+  ],
+  [
+   "拒簽原因",
+   "境內覆核",
+   "英國",
+   "<p class=\"ap-top\"><span class=\"ap-uni\">覆核 <i>Review</i></span><span class=\"ap-v tbd\">14 天內</span></p><p class=\"ap-en\">Review inside UK</p><div class=\"ap-tags\"><span>£80</span><span>別離境</span><span>限期短</span></div><div class=\"ap-g\"><b>行政覆核</b><dl><dt>期限</dt><dd>收到決定 14 天內</dd><dt>費用</dt><dd>£80</dd><dt>離境</dt><dd>覆核視為撤回</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>拒信到手當天就要看期限。</p>",
+   {
+    "chips": [],
+    "group": "review",
+    "primary": {
+     "label": "官方說明",
+     "href": "https://www.gov.uk/ask-for-a-visa-administrative-review/if-youre-in-the-uk"
+    },
+    "more": "<p>拒信到手當天就要看期限。</p><p class=\"cd-src\">OTC 中文摘要，核對日期 2026-12-31。</p>"
    }
   ],
   [
@@ -340,7 +535,7 @@
    }
   ]
  ],
- "summaryZh": "英國技術工作簽證遞交後延誤怎麼辦：審理時限、進度查詢、移民技能費欠繳、擔保證明開工日期修改、薪資英文門檻、官費與 2027 永居新規。",
+ "summaryZh": "英國技術工作簽證遞交後延誤怎麼辦、境內轉簽、家屬同行與拒簽覆核：審理時限、進度查詢、移民技能費欠繳、擔保證明開工日期修改、薪資英文門檻、官費與 2027 永居新規。",
  "groups": [
   {
    "id": "clock",
@@ -377,6 +572,30 @@
    "label": "長期身份",
    "desc": "永居、轉工、家屬",
    "anchor": "later"
+  },
+  {
+   "id": "switch",
+   "label": "境內轉簽",
+   "desc": "誰能轉、學生、出行",
+   "anchor": "switch"
+  },
+  {
+   "id": "family",
+   "label": "家屬同行",
+   "desc": "範圍、存款、工作",
+   "anchor": "family"
+  },
+  {
+   "id": "reason",
+   "label": "拒簽原因",
+   "desc": "遞交前先查",
+   "anchor": "reason"
+  },
+  {
+   "id": "review",
+   "label": "拒後覆核",
+   "desc": "期限與費用",
+   "anchor": "review"
   },
   {
    "id": "help",
