@@ -9,12 +9,12 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/visa/">簽證交流</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/visa/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['新加坡', '旅遊簽證', '路線總覽', '誰來辦', '工作簽證', '家屬簽證', '經營管理', '永住歸化', '規費時程', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
+  const tabs = ['馬來西亞', '新加坡', '旅遊簽證', '路線總覽', '誰來辦', '工作簽證', '家屬簽證', '經營管理', '永住歸化', '規費時程', '服務內容', '常見問題'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
     title: '日本簽證', subtitle: '旅遊簽證、海外居留受理地、在留更新、工作、家屬、經營管理、永住歸化與規費；按頁籤篩選，或搜尋關鍵詞。',
-    searchPlaceholder: '搜尋 新加坡、流水、永住、技人國', groupTitle: '全部要點',
+    searchPlaceholder: '搜尋 馬來西亞、新加坡、流水、永住、技人國', groupTitle: '全部要點',
     tabs, tipLabel: '先說清楚', tip: '旅遊簽證由日本使領館審查，在留許可由入管審查；各領區要求不同，不保證獲簽。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
