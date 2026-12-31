@@ -4,25 +4,25 @@
  "path": "/zh/services/australia-research-masters/",
  "file": "zh/services/australia-research-masters/index.html",
  "checked": "2026-12-31",
- "count": 9,
- "name": "澳洲研碩",
+ "count": 12,
+ "name": "澳洲碩博",
  "eyebrow": "OTC · 澳洲留學",
- "sub": "研究型還是授課型",
+ "sub": "研究型碩士接博士",
  "intro": "想留下，首選研究型碩士接博士。以墨爾本大學生物科技方向為例。",
  "parent": "/zh/services/australia-study/",
  "parentName": "澳洲留學",
  "ask": "你好，想評估澳洲研究型／授課型碩士。\n本科學校、專業、均分：\n畢業時間：\n想讀方向：",
- "titleZh": "澳洲研究型碩士｜授課型比較、485 工簽、博士 50 分、墨大生物科技｜海外督導 OTC",
- "summaryZh": "澳洲研究型碩士和授課型碩士怎麼選：485 工簽 3 年與 2 年、2027 年 7 月新打分表博士 50 分、墨爾本大學生物科技碩士與研究型碩士入學要求、申請時間表。",
- "shareImageZh": "/assets/social/australia-research-masters-share-20261231.png",
- "socialImageVersion": "v=20261231",
+ "titleZh": "澳洲碩博｜研究型碩士接博士、獎學金、485 工簽、博士 50 分｜海外督導 OTC",
+ "summaryZh": "澳洲研究型碩士接博士怎麼走：與授課型比較、墨爾本大學碩士和博士入學要求、研究獎學金、485 工簽、2027 年 7 月新打分表博士 50 分、申請時間表。",
+ "shareImageZh": "/assets/social/australia-research-masters-share-20261231b.png",
+ "socialImageVersion": "v=20261231b",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
- "socialTitleZh": "澳洲研碩",
+ "socialTitleZh": "澳洲碩博",
  "directory": {
-  "title": "研碩比較",
-  "subtitle": "工簽、打分、墨大入學要求與申請時間表。",
+  "title": "碩博比較",
+  "subtitle": "工簽、打分、碩士與博士要求、獎學金與申請時間表。",
   "searchPlaceholder": "工簽、均分、導師",
   "tipLabel": "先說結論",
   "tip": "想留澳洲，首選研究型碩士，接著讀博士、申請獎學金；博士在新打分表加 50 分。永居仍要職業評估、英語和獲邀。",
@@ -35,6 +35,10 @@
    {
     "id": "unimelb",
     "label": "墨大生科"
+   },
+   {
+    "id": "phd",
+    "label": "讀博安排"
    },
    {
     "id": "apply",
@@ -55,6 +59,13 @@
     "desc": "入學要求",
     "heroNote": "",
     "anchor": "sec-unimelb"
+   },
+   {
+    "id": "phd",
+    "label": "讀博安排",
+    "desc": "要求與獎學金",
+    "heroNote": "",
+    "anchor": "sec-phd"
    },
    {
     "id": "apply",
@@ -161,6 +172,57 @@
     "secondary": {
      "label": "官方說明",
      "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-biotechnology/entry-requirements/"
+    }
+   },
+   {
+    "group": "phd",
+    "tab": "phd",
+    "id": "phdentry",
+    "region": "",
+    "title": "博士要求",
+    "chips": [
+     "研究經歷",
+     "均分 75"
+    ],
+    "desc": "墨大理學博士：相關專業四年榮譽學位或含研究的碩士，研究部分相當於全年四分之一以上，末兩年均分 75。",
+    "more": "<p>另需導師同意指導。達到最低要求不等於錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/doctor-of-philosophy-science/entry-requirements/"
+    }
+   },
+   {
+    "group": "phd",
+    "tab": "phd",
+    "id": "scholar",
+    "region": "",
+    "title": "研究獎學金",
+    "chips": [
+     "自動評選",
+     "學費全免名額"
+    ],
+    "desc": "墨大研究型碩士和博士的國際申請人自動參評；獲獎可免學費，另有生活費，2027 年標準為每年 41,100 澳元。",
+    "more": "<p>碩士最多 2 年；博士學費最多 4 年、生活費最多 3.5 年。名額按成績和研究潛力競爭，不是人人都有。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://scholarships.unimelb.edu.au/awards/graduate-research-scholarships"
+    }
+   },
+   {
+    "group": "phd",
+    "tab": "phd",
+    "id": "phdvisa",
+    "region": "",
+    "title": "博士畢業",
+    "chips": [
+     "工簽 3 年",
+     "打分 50"
+    ],
+    "desc": "博士畢業後 485 工簽 3 年；2027 年 7 月起的新打分表，博士加 50 分。",
+    "more": "<p>技術移民仍要職業評估、英語和獲邀，分數高不等於一定獲批。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470"
     }
    },
    {
