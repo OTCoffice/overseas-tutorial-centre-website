@@ -1,0 +1,211 @@
+{
+ "slug": "australia-research-masters",
+ "route": "/zh/services/australia-research-masters/",
+ "path": "/zh/services/australia-research-masters/",
+ "file": "zh/services/australia-research-masters/index.html",
+ "checked": "2026-12-31",
+ "count": 9,
+ "name": "澳洲研碩",
+ "eyebrow": "OTC · 澳洲留學",
+ "sub": "研究型還是授課型",
+ "intro": "先看工簽年限和打分，再看成績夠哪一條。以墨爾本大學生物科技方向為例。",
+ "parent": "/zh/services/australia-study/",
+ "parentName": "澳洲留學",
+ "ask": "你好，想評估澳洲研究型／授課型碩士。\n本科學校、專業、均分：\n畢業時間：\n想讀方向：",
+ "titleZh": "澳洲研究型碩士｜授課型比較、485 工簽、博士 50 分、墨大生物科技｜海外督導 OTC",
+ "summaryZh": "澳洲研究型碩士和授課型碩士怎麼選：485 工簽 3 年與 2 年、2027 年 7 月新打分表博士 50 分、墨爾本大學生物科技碩士與研究型碩士入學要求、申請時間表。",
+ "shareImageZh": "/assets/social/australia-research-masters-share-20261231.png",
+ "socialImageVersion": "v=20261231",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "澳洲研碩",
+ "directory": {
+  "title": "研碩比較",
+  "subtitle": "工簽、打分、墨大入學要求與申請時間表。",
+  "searchPlaceholder": "工簽、均分、導師",
+  "tipLabel": "先說結論",
+  "tip": "想留墨爾本，研究型多一年工簽；成績或研究經歷不夠，授課型照樣能走。",
+  "groupTitle": "全部項目",
+  "tabs": [
+   {
+    "id": "pick",
+    "label": "兩種比較"
+   },
+   {
+    "id": "unimelb",
+    "label": "墨大生科"
+   },
+   {
+    "id": "apply",
+    "label": "申請安排"
+   }
+  ],
+  "groups": [
+   {
+    "id": "pick",
+    "label": "兩種比較",
+    "desc": "工簽與打分",
+    "heroNote": "",
+    "anchor": "sec-pick"
+   },
+   {
+    "id": "unimelb",
+    "label": "墨大生科",
+    "desc": "入學要求",
+    "heroNote": "",
+    "anchor": "sec-unimelb"
+   },
+   {
+    "id": "apply",
+    "label": "申請安排",
+    "desc": "時間與材料",
+    "heroNote": "",
+    "anchor": "sec-apply"
+   }
+  ],
+  "cards": [
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "visa",
+    "region": "",
+    "title": "畢業工簽",
+    "chips": [
+     "研究型 3 年",
+     "授課型 2 年"
+    ],
+    "desc": "485 畢業工簽：研究型碩士 3 年，授課型碩士 2 年。申請時一般須 35 歲或以下。",
+    "more": "<p>澳洲內政部列明：授課型碩士停留 2 年，研究型碩士 3 年，博士 3 年。香港、BNO 護照及部分研究學位持有人另有例外。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/post-higher-education-work"
+    }
+   },
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "points",
+    "region": "",
+    "title": "打分變化",
+    "chips": [
+     "博士 50 分",
+     "碩士 20 分"
+    ],
+    "desc": "2027 年 7 月 1 日起的新打分表：博士 50 分；研究型和授課型碩士同為 20 分。",
+    "more": "<p>適用於 189、190、491。博士由 20 分升至 50 分；本科或碩士為 20 分。原有理工科研究學位加分取消。分數之外仍要職業評估、英語和邀請。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://immi.homeaffairs.gov.au/news-media/archive/article?itemId=1470"
+    }
+   },
+   {
+    "group": "pick",
+    "tab": "pick",
+    "id": "phd",
+    "region": "",
+    "title": "銜接博士",
+    "chips": [
+     "研究訓練",
+     "50 分靠博士"
+    ],
+    "desc": "研究型碩士本身分數不比授課型高，長處是研究成果和導師推薦，方便接著讀博。",
+    "more": "<p>想走博士路線，選研究型較順。只想畢業後直接進公司，授課型加實習項目也能走，不必二選一看死。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>"
+   },
+   {
+    "group": "unimelb",
+    "tab": "unimelb",
+    "id": "biotech",
+    "region": "",
+    "title": "授課生技",
+    "chips": [
+     "2 年",
+     "均分 65"
+    ],
+    "desc": "墨大生物科技碩士：2 年，3 月或 7 月入學，雅思 6.5（單項不低於 6.0，相當於托福 79）。2027 年首年學費 59,424 澳元。",
+    "more": "<p>要求相關專業本科、加權均分 65。課程內可選研究型實習，在實驗室做一年獨立研究；學位仍屬授課型，工簽按授課型算。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-biotechnology/"
+    }
+   },
+   {
+    "group": "unimelb",
+    "tab": "unimelb",
+    "id": "mphil",
+    "region": "",
+    "title": "研究碩士",
+    "chips": [
+     "均分 75",
+     "要導師"
+    ],
+    "desc": "墨大理學研究型碩士（MPhil）：四年本科，含相當於全年四分之一以上的研究內容，末年均分 75。雅思 6.5。",
+    "more": "<p>日本四年制本科的畢業研究能否認定，要看學分和論文內容，由學校審核。達到最低要求不等於錄取。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://handbook.unimelb.edu.au/courses/mr-philsci/entry-participation-requirements"
+    }
+   },
+   {
+    "group": "unimelb",
+    "tab": "unimelb",
+    "id": "compare",
+    "region": "",
+    "title": "怎麼取捨",
+    "chips": [
+     "看成績",
+     "看研究"
+    ],
+    "desc": "均分過 75、畢業論文扎實、有想跟的導師：衝研究型。均分 65 到 75：走授課型，選研究型實習。",
+    "more": "<p>兩條線能同時準備：一邊聯絡導師，一邊備授課型申請作保底。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-biotechnology/entry-requirements/"
+    }
+   },
+   {
+    "group": "apply",
+    "tab": "apply",
+    "id": "time",
+    "region": "",
+    "title": "時間表",
+    "chips": [
+     "2028 年 9 月畢業",
+     "2029 年入學"
+    ],
+    "desc": "2027 年考雅思、定方向；2028 年春聯絡導師、寫研究計畫；2028 年下半年遞交，目標 2029 年 3 月或 7 月入學。",
+    "more": "<p>各項截止日和獎學金日期以學校當屆公佈為準。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>"
+   },
+   {
+    "group": "apply",
+    "tab": "apply",
+    "id": "docs",
+    "region": "",
+    "title": "申請材料",
+    "chips": [
+     "成績單",
+     "研究經歷"
+    ],
+    "desc": "成績單、在學或畢業證明、雅思或托福、履歷、畢業研究摘要、研究計畫、推薦人。",
+    "more": "<p>研究型另需先找到願意指導的導師。推薦信由申請人找推薦人，OTC 協助起草。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>"
+   },
+   {
+    "group": "apply",
+    "tab": "apply",
+    "id": "otc",
+    "region": "",
+    "title": "代辦支援",
+    "chips": [
+     "院校免代辦費",
+     "導師聯絡"
+    ],
+    "desc": "授課型院校申請免代辦費。研究型的導師聯絡、研究計畫按個案評估報價。",
+    "more": "<p>學費、簽證費、語言考試等第三方費用另付。不保證錄取或簽證結果。</p><p class=\"cd-source\">OTC 整理，核對：2026-12-31。</p>",
+    "secondary": {
+     "label": "評估報價",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A"
+    }
+   }
+  ]
+ }
+}
