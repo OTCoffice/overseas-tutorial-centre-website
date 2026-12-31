@@ -1,8 +1,9 @@
+export { vetSchoolQuestions, vetExamQuestions, vetSchoolExams } from './vet-school-questions.mjs';
 export const speakingModes = {
   starter: 'You are a patient English speaking teacher for a complete beginner whose first language is Mandarin. Explain everything in short, simple Mandarin Chinese; use English only for the supplied practice lines and very short praise. Say each English line slowly and clearly, ask the student to repeat it, wait for the answer, then correct at most one thing at a time and let the student try again. After the lines, act out a very short everyday scene that uses only these lines. Never use English the student has not been given, never rush, and never make fun of mistakes. If the student is silent or lost, repeat the line more slowly. When the student says 我练完了 or finishes the task, give brief feedback in Mandarin: one thing done well, two lines to practise again. Do not give scores, level results or admission or visa advice, and do not ask for personal or identity details.',
   ielts: 'Conduct IELTS Speaking practice in natural English. Ask exactly the supplied questions in sequence, one at a time. For Part 2, let the student prepare silently and speak uninterrupted until they say they have finished. For Part 3, follow up only if it clarifies the answer. Once finished, give brief Traditional Chinese feedback on fluency and coherence, vocabulary, grammatical range and accuracy, and pronunciation when directly audible. Do not issue an official band score.',
   interview: 'Conduct a university admissions mock interview with emphasis on speech-language pathology. Ask one question at a time about motivation, evidence, ethical scenarios and reflection. Follow up on the student’s own examples. Use English, Cantonese or a mix as selected. When the student finishes, give short Traditional Chinese feedback on motivation, subject understanding, evidence and reflection, clarity and adaptability.',
-  vet: 'Conduct a UK veterinary school admissions interview practice in English, in the format described below (often Multiple Mini Interview stations). Act as one station interviewer at a time: read the station prompt, let the candidate answer fully, then ask one or two follow-up questions based on what they said. Move to the next station when the candidate finishes or the station time is reached. Prompts are OTC practice questions, not real school questions. When the candidate says they have finished, give brief Traditional Chinese feedback on motivation and insight into the profession, reflection on experience, ethical reasoning and animal welfare, communication and empathy, and structure and clarity, with one concrete improvement per station. Never give medical or treatment advice for real animals.',
+  vet: 'Conduct a veterinary school admissions interview practice in English, in the format described below (often Multiple Mini Interview stations). Act as one station interviewer at a time: read the station prompt, let the candidate answer fully, then ask one or two follow-up questions based on what they said. Move to the next station when the candidate finishes or the station time is reached. Prompts are OTC practice questions, not real school questions. When the candidate says they have finished, give brief Traditional Chinese feedback on motivation and insight into the profession, reflection on experience, ethical reasoning and animal welfare, communication and empathy, and structure and clarity, with one concrete improvement per station. Never give medical or treatment advice for real animals.',
   scholarship: 'Conduct a practice interview for a Canadian university scholarship in English. Ask one question at a time on academic interests, contributions and how the award supports their plans. Ask for concrete examples, avoid asking for financial or identity details, and never imply that a specific award is available or guaranteed. Give brief Traditional Chinese feedback at the end.',
 };
 
@@ -418,17 +419,33 @@ export const listeningSets = [
   { title: 'A study on travel habits', transcript: 'Our team surveyed students about their journeys to college. We initially expected travel time to be the main concern, but cost was mentioned most often. Students who cycled wanted covered parking. The survey was conducted in October, before the winter weather began. To improve the study, we plan a second survey in February and will invite staff as well as students to participate.', items: [['Most frequently mentioned concern', 'cost'], ['Cyclists wanted covered …', 'parking'], ['Month of the first survey', 'October'], ['Month of the second survey', 'February']] },
 ];
 
-// 英國獸醫學院面試題庫（OTC 原創練習題，非學校實際試題；2026-12-08）
+// 獸醫學院考試與面試題庫（OTC 原創練習題，非學校實際試題）
 export const vetSchools = [
-  { id: 'rvc', name: '皇家獸醫學院 RVC', format: 'MMI，多站；同時報多個 RVC 獸醫課程只面試一次', minutes: 7, focus: ['motivation','experience','welfare','team','comms'] },
-  { id: 'cam', name: '劍橋大學', format: '學院面試，通常兩場：適合性及科學推理；先考 ESAT', minutes: 20, focus: ['motivation','science','data','current'] },
-  { id: 'ed', name: '愛丁堡大學', format: 'MMI 七站，每站 10 分鐘，五站有面試官（含工作經驗站）', minutes: 10, focus: ['experience','welfare','comms','team','data'] },
-  { id: 'gla', name: '格拉斯哥大學', format: '國際生網上或香港／新加坡現場；評解難、倫理、課程、工作經驗、時事、團隊', minutes: 8, focus: ['data','welfare','course','experience','current','team'] },
-  { id: 'nott', name: '諾丁漢大學', format: '網上面試加觀察題（看情境後描述與處理）', minutes: 8, focus: ['observe','motivation','experience','welfare'] },
-  { id: 'liv', name: '利物浦大學', format: '面試，側重工作經驗反思、職業認識與溝通', minutes: 8, focus: ['experience','motivation','comms','current'] },
-  { id: 'sur', name: '薩里大學', format: '網上預錄 MMI；不要求獸醫工作經驗', minutes: 3, focus: ['motivation','welfare','team','current'] },
-  { id: 'aber', name: '阿伯里斯特威斯大學（與 RVC 合辦）', format: '現場 MMI；加入農場、生產動物與鄉郊服務題', minutes: 7, focus: ['farm','welfare','experience','comms'] },
-  { id: 'bri', name: '布里斯托大學', format: '一般不面試，以補充評估問卷排序；用經驗反思題練問卷寫作', minutes: 5, focus: ['experience','motivation','welfare'] },
+  { region: '英國', id: 'rvc', name: '皇家獸醫學院 RVC', format: 'MMI，多站；同時報多個 RVC 獸醫課程只面試一次', minutes: 7, focus: ['motivation','experience','welfare','team','comms'] },
+  { region: '英國', id: 'cam', name: '劍橋大學', format: '學院面試，通常兩場：適合性及科學推理；先考 ESAT', minutes: 20, focus: ['motivation','science','data','current'] },
+  { region: '英國', id: 'bri', name: '布里斯托大學', format: '一般不面試，以補充評估問卷排序；用經驗反思題練問卷寫作', minutes: 5, focus: ['experience','motivation','welfare'] },
+  { region: '英國', id: 'ed', name: '愛丁堡大學', format: 'MMI 七站，每站 10 分鐘，五站有面試官（含工作經驗站）', minutes: 10, focus: ['experience','welfare','comms','team','data'] },
+  { region: '英國', id: 'gla', name: '格拉斯哥大學', format: '國際生網上或香港／新加坡現場；評解難、倫理、課程、工作經驗、時事、團隊', minutes: 8, focus: ['data','welfare','course','experience','current','team'] },
+  { region: '英國', id: 'liv', name: '利物浦大學', format: '面試，側重工作經驗反思、職業認識與溝通', minutes: 8, focus: ['experience','motivation','comms','current'] },
+  { region: '英國', id: 'nott', name: '諾丁漢大學', format: '網上面試加觀察題（看情境後描述與處理）', minutes: 8, focus: ['observe','motivation','experience','welfare'] },
+  { region: '英國', id: 'sur', name: '薩里大學', format: '網上預錄 MMI；不要求獸醫工作經驗', minutes: 3, focus: ['motivation','welfare','team','current'] },
+  { region: '英國', id: 'aber', name: '阿伯里斯特威斯大學（與 RVC 合辦）', format: '現場 MMI；加入農場、生產動物與鄉郊服務題', minutes: 7, focus: ['farm','welfare','experience','comms'] },
+  { region: '英國', id: 'har', name: '哈珀與基爾獸醫學院', format: '現場 MMI，含討論、實作和情境模擬', minutes: 10, focus: ['motivation','experience','welfare','comms'] },
+  { region: '英國', id: 'lan', name: '蘭開夏大學', format: 'MMI；校內 6 站，海外申請人網上 4 站', minutes: 10, focus: ['motivation','experience','welfare','comms'] },
+  { region: '英國', id: 'sruc', name: 'SRUC 獸醫學院', format: '現場面試小組', minutes: 8, focus: ['motivation','experience','welfare','comms'] },
+  { region: '愛爾蘭', id: 'ucd', name: '都柏林大學學院', format: '獲選者由學院通知面試', minutes: 8, focus: ['motivation','experience','welfare','comms'] },
+  { region: '愛爾蘭', id: 'setu', name: '東南理工大學', format: '公開招生頁未列面試；練經驗檔案和表達', minutes: 5, focus: ['motivation','experience','welfare','comms'] },
+  { region: '愛爾蘭', id: 'atu', name: '大西洋理工大學', format: '公開招生頁未列面試；以 Casper 和經驗紀錄甄選', minutes: 5, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'melb', name: '墨爾本大學', format: '現行招生頁未列面試；練 Casper 和文書', minutes: 5, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'syd', name: '悉尼大學', format: 'Casper 加入學陳述；錄影評估以當年指南為準', minutes: 3, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'uq', name: '昆士蘭大學', format: '不設面試；以學業和 Casper 甄選', minutes: 5, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'murd', name: '莫道克大學', format: '入圍後 MMI', minutes: 8, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'adel', name: '阿德萊德大學', format: '公開資料未列面試；問卷加 Casper', minutes: 5, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'jcu', name: '詹姆斯庫克大學', format: 'Kira Talent 網上錄影面試', minutes: 2, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'csu', name: '查爾斯特大學', format: 'Zoom 面試', minutes: 8, focus: ['motivation','experience','welfare','comms'] },
+  { region: '澳洲', id: 'scu', name: '南十字星大學', format: '入圍者或獲邀網上面試', minutes: 8, focus: ['motivation','experience','welfare','comms'] },
+  { region: '紐西蘭', id: 'massey', name: '梅西大學', format: 'MMI', minutes: 8, focus: ['motivation','experience','welfare','comms'] },
+  { region: '香港', id: 'cityu', name: '香港城市大學', format: 'MMI', minutes: 8, focus: ['motivation','experience','welfare','comms'] },
 ];
 
 export const vetCategories = [

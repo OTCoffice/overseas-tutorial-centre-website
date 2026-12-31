@@ -1,4 +1,4 @@
-import { questionSets, writingTasks, listeningSets, vetSchools, vetCategories, vetStations, starterWeeks } from './question-bank.mjs';
+import { questionSets, writingTasks, listeningSets, vetSchools, vetCategories, vetStations, starterWeeks, vetSchoolQuestions, vetExamQuestions, vetSchoolExams } from './question-bank.mjs';
 
 const get = id => document.getElementById(id);
 const fillOptions = (select, options) => {
@@ -126,16 +126,27 @@ function renderStarterDays() {
 get('starter-week').onchange = () => { if (voice) stopVoice(); renderStarterDays(); };
 get('starter-day').onchange = () => { if (voice) stopVoice(); renderStarter(); };
 renderStarterDays();
-const catName = Object.fromEntries(vetCategories);
-fillOptions(get('vet-school'), vetSchools.map(item => [item.id, item.name]));
-fillOptions(get('vet-cat'), vetCategories);
+const catName = { ...Object.fromEntries(vetCategories), exam: '學前考' };
+for (const region of new Set(vetSchools.map(item => item.region))) {
+  const group = document.createElement('optgroup');
+  group.label = region;
+  for (const item of vetSchools.filter(school => school.region === region)) group.append(new Option(item.name, item.id));
+  get('vet-school').append(group);
+}
+fillOptions(get('vet-cat'), [['exam', '本校學前考練習'], ['general', '通用重點題'], ...vetCategories]);
 const esc = text => String(text).replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+function vetItems(school, cat) {
+  const own = vetSchoolQuestions[school.id].map(([c, q, frame]) => ({ cat: c, q, frame }));
+  if (cat === 'all') return own;
+  if (cat === 'exam') return vetSchoolExams[school.id].flatMap(exam => vetExamQuestions[exam]).map(([q, frame]) => ({ cat: 'exam', q, frame }));
+  if (cat === 'general') return vetStations.filter(item => school.focus.includes(item.cat));
+  return [...own, ...vetStations].filter(item => item.cat === cat);
+}
 function renderVet() {
   const school = vetSchools.find(item => item.id === get('vet-school').value) || vetSchools[0];
-  const cat = get('vet-cat').value;
   get('vet-format').textContent = '面試形式：' + school.format + '｜每站約 ' + school.minutes + ' 分鐘';
-  const list = vetStations.filter(item => cat === 'all' ? school.focus.includes(item.cat) : item.cat === cat);
-  get('vet-list').innerHTML = list.map(item => `<li><span class="tag">${esc(catName[item.cat])}</span><span class="q" lang="en">${esc(item.q)}</span><details><summary>作答框架與追問</summary><p>${esc(item.frame)}</p><ul lang="en">${item.follow.map(f => `<li>${esc(f)}</li>`).join('')}</ul></details></li>`).join('');
+  const list = vetItems(school, get('vet-cat').value);
+  get('vet-list').innerHTML = list.length ? list.map(item => `<li><span class="tag">${esc(catName[item.cat])}</span><span class="q" lang="en">${esc(item.q)}</span><details><summary>${item.follow ? '作答框架與追問' : '作答提示'}</summary><p>${esc(item.frame)}</p>${item.follow ? `<ul lang="en">${item.follow.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}</details></li>`).join('') : '<li>此校公開資料未列指定學前考。</li>';
 }
 get('vet-school').onchange = renderVet;
 get('vet-cat').onchange = renderVet;
