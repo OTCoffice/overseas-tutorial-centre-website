@@ -7,7 +7,7 @@
   "summaryZh": "韓國護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
   "hero": "護理留學・護士註冊・就業居留",
   "sub": "課程・註冊・就業",
-  "updated": "2026-11-26",
+  "updated": "2027-01-01",
   "shareImageZh": "/assets/social/nursing-south-korea-share-20261126.png",
   "socialImageVersion": "v=20261126",
   "socialImageWidth": 1200,
@@ -15,7 +15,7 @@
   "socialImageSource": "share-only",
   "directory": {
     "title": "韓國護理",
-    "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
+    "subtitle": "院校、韓語門檻、資格認定、國家考試與在留途徑，按現有背景查閱。",
     "tabs": [
       {
         "id": "study",
@@ -52,14 +52,11 @@
         "title": "升學銜接",
         "region": "韓國護理",
         "desc": "<p>確認院校護理課程、國際生招生與國考資格 → 完成韓語及入學要求 → 完成護理教育與實習 → 國家考試及免許 → 求職與適用在留安排。</p>",
-        "id": "study-route"
-      },
-      {
-        "tab": "registration",
-        "title": "持證銜接",
-        "region": "韓國護理",
-        "desc": "<p>先向國試院核對海外院校認定與護理國考資格 → 提交學歷、原國資格及指定文件 → 完成適用審查與考試 → 韓國免許 → 僱主聘用與在留資格。</p>",
-        "id": "licensed-route"
+        "id": "study-route",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "study",
@@ -70,6 +67,10 @@
         "primary": {
           "label": "韓國留學",
           "href": "/zh/countries/south-korea/"
+        },
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
         }
       },
       {
@@ -77,14 +78,93 @@
         "title": "入學要求",
         "region": "韓國護理",
         "desc": "<p>國際生學歷、韓語、科目與面試由院校規定。學校招生資格與國試院的海外資格審核分開確認，不因取得韓國研究生 offer 推定能考護士免許。</p>",
-        "id": "admission"
+        "id": "admission",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
-        "tab": "apply",
-        "title": "語言要求",
+        "tab": "study",
+        "title": "延世大學",
+        "region": "韓國院校",
+        "desc": "<p>延世大學看護大學（Yonsei University）外國人特別招生：看護、醫、牙、藥要求 TOPIK 5級或以上，或延世韓國語學堂5級結業（2027學年度要項）。</p>",
+        "id": "school-yonsei",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://admission.yonsei.ac.kr/seoul/upload/guide/20260529144906YVFHLB.PDF"
+        },
+        "more": "<p>延世大學看護大學（Yonsei University）外國人特別招生：看護、醫、牙、藥要求 TOPIK 5級或以上，或延世韓國語學堂5級結業（2027學年度要項）。</p><p>資料來源：延世大學2027學年度外國人特別招生要項。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "三育大學",
+        "region": "韓國院校",
+        "desc": "<p>三育大學看護學科（Sahmyook University）要求 TOPIK 4級或以上，或國內大學韓語課程同等結業，另有校內考試通道。</p>",
+        "id": "school-syu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://iie.syu.ac.kr/admission/undergraduate"
+        },
+        "more": "<p>三育大學看護學科（Sahmyook University）要求 TOPIK 4級或以上，或國內大學韓語課程同等結業，另有校內考試通道。</p><p>資料來源：三育大學國際教育院招生頁。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "存款證明",
+        "region": "韓國院校",
+        "desc": "<p>三育大學要求存款證明2,000萬韓元以上，網上報名起30天內開立；高中畢業及成績文件須海牙認證或領事認證。</p>",
+        "id": "money-syu",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://iie.syu.ac.kr/admission/undergraduate"
+        },
+        "more": "<p>三育大學要求存款證明2,000萬韓元以上，網上報名起30天內開立；高中畢業及成績文件須海牙認證或領事認證。</p><p>資料來源：三育大學國際教育院招生頁。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "國籍條件",
+        "region": "韓國院校",
+        "desc": "<p>「外國人特別招生」一般要求本人及父母均非韓國籍；雙重國籍含韓國籍者不能走這條。高麗大學、延世大學要項都有寫明。</p>",
+        "id": "who-foreign",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://admission.yonsei.ac.kr/seoul/upload/guide/20260529144906YVFHLB.PDF"
+        },
+        "more": "<p>「外國人特別招生」一般要求本人及父母均非韓國籍；雙重國籍含韓國籍者不能走這條。高麗大學、延世大學要項都有寫明。</p><p>資料來源：延世大學2027學年度外國人特別招生要項。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "韓語目標",
+        "region": "韓國院校",
+        "desc": "<p>看護科門檻比一般學科高：一般本科常收 TOPIK 3級，看護多要4至5級。課堂、臨床實習及國考全用韓語。</p>",
+        "id": "topik-plan",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "registration",
+        "title": "持證銜接",
         "region": "韓國護理",
-        "desc": "<p>韓語須能應付課堂、臨床溝通與國考，具體語言證明依院校與當期考試要求。未核實統一分數前，不把一般 TOPIK 入學分數寫成全國護士發牌門檻。</p>",
-        "id": "language"
+        "desc": "<p>先向國試院核對海外院校認定與護理國考資格 → 提交學歷、原國資格及指定文件 → 完成適用審查與考試 → 韓國免許 → 僱主聘用與在留資格。</p>",
+        "id": "licensed-route"
       },
       {
         "tab": "registration",
@@ -92,6 +172,78 @@
         "region": "韓國護理",
         "desc": "<p>Kuksiwon（韓國保健醫療人國家試驗院）提供海外畢業生取得免許及院校認定程序。護理與醫師等其他職類流程不同；應按 Nurse 類別及所需原國資格辦理。</p>",
         "id": "registration"
+      },
+      {
+        "tab": "registration",
+        "title": "外國學歷",
+        "region": "持照路線",
+        "desc": "<p>外國護士：畢業學校須屬保健福祉部認可院校，並持當地護士執照，方可報考韓國護士國家考試。</p>",
+        "id": "f-flow",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mohw.go.kr/menu.es?mid=a10702020300"
+        },
+        "more": "<p>外國護士：畢業學校須屬保健福祉部認可院校，並持當地護士執照，方可報考韓國護士國家考試。</p><p>資料來源：韓國保健福祉部〈外國大學畢業者應試程序〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "院校審查",
+        "region": "持照路線",
+        "desc": "<p>院校未列入認可名單的，先向韓國保健醫療人國家考試院（國試院）申請外國學校認定審查，經委員會審議及保健福祉部批准。</p>",
+        "id": "f-review",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mohw.go.kr/menu.es?mid=a10702020300"
+        },
+        "more": "<p>院校未列入認可名單的，先向韓國保健醫療人國家考試院（國試院）申請外國學校認定審查，經委員會審議及保健福祉部批准。</p><p>資料來源：韓國保健福祉部〈外國大學畢業者應試程序〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "不設預試",
+        "region": "持照路線",
+        "desc": "<p>預備考試只適用於醫生、牙醫、韓醫、藥劑師；護士認定通過後直接應考國家考試，合格才發執照。</p>",
+        "id": "f-prelim",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mohw.go.kr/menu.es?mid=a10702020300"
+        },
+        "more": "<p>預備考試只適用於醫生、牙醫、韓醫、藥劑師；護士認定通過後直接應考國家考試，合格才發執照。</p><p>資料來源：韓國保健福祉部〈外國大學畢業者應試程序〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "考試日期",
+        "region": "國家考試",
+        "desc": "<p>第67回護士國家考試：2027年1月22日舉行，2月16日放榜。每年一般在1月考一次，下一屆留意國試院公告。</p>",
+        "id": "exam-date",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://foxcg.com/kuksiwon-exam-schedule-guide/"
+        },
+        "more": "<p>第67回護士國家考試：2027年1月22日舉行，2月16日放榜。每年一般在1月考一次，下一屆留意國試院公告。</p><p>資料來源：國試院2027年施行計劃公告（第三方整理）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "合格標準",
+        "region": "國家考試",
+        "desc": "<p>現行：總分六成以上，且每科四成以上。官方2026年12月提出改由審議委員會定合格線，2027年1月6日前收意見，尚未定案。</p>",
+        "id": "exam-line",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://dailymedi.com/news/news_view.php?wr_id=943835"
+        },
+        "more": "<p>現行：總分六成以上，且每科四成以上。官方2026年12月提出改由審議委員會定合格線，2027年1月6日前收意見，尚未定案。</p><p>資料來源：Dailymedi 2026年12月18日報道。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "合格人數",
+        "region": "國家考試",
+        "desc": "<p>2026年：26,291人應考、25,092人合格，合格率95.4%。考生以韓國看護大學畢業生為主，外國學歷者難度另計。</p>",
+        "id": "exam-rate",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://dailymedi.com/news/news_view.php?wr_id=943835"
+        },
+        "more": "<p>2026年：26,291人應考、25,092人合格，合格率95.4%。考生以韓國看護大學畢業生為主，外國學歷者難度另計。</p><p>資料來源：Dailymedi（引國試院數字）。核對日期：2027-01-01。以官方最新公告為準。</p>"
       },
       {
         "tab": "work",
@@ -105,18 +257,73 @@
         }
       },
       {
+        "tab": "work",
+        "title": "照護工簽",
+        "region": "在留途徑",
+        "desc": "<p>韓國大學專科或以上畢業的留學生，考取療養保護士並受僱於長期照護機構，可由 D-2／D-10 轉 E-7，每次最長3年。這是照護職位，不是護士。</p>",
+        "id": "care-e7",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.go.kr/bbs/immigration/220/593873/artclView.do"
+        },
+        "more": "<p>韓國大學專科或以上畢業的留學生，考取療養保護士並受僱於長期照護機構，可由 D-2／D-10 轉 E-7，每次最長3年。這是照護職位，不是護士。</p><p>資料來源：韓國出入境外國人政策本部（2025年4月）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "work",
+        "title": "護士工簽",
+        "region": "在留途徑",
+        "desc": "<p>外國人當護士一般走 E-7（特定活動）：先有韓國護士執照，再由僱主簽約申請。審批看職位、薪酬與學歷。</p>",
+        "id": "e7-nurse",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.immigration.go.kr/immigration_eng/index.do"
+        },
+        "more": "<p>外國人當護士一般走 E-7（特定活動）：先有韓國護士執照，再由僱主簽約申請。審批看職位、薪酬與學歷。</p><p>資料來源：韓國出入境外國人政策本部。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "work",
+        "title": "求職簽證",
+        "region": "在留途徑",
+        "desc": "<p>法務部2026年12月30日公布：2027年上半年起，TOPIK 未達4級的畢業生，D-10 求職簽由最長3年縮為最長2年。</p>",
+        "id": "d10-2027",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://casrai.org/news/south-korea-job-search-visa-two-years-korean-test-2027"
+        },
+        "more": "<p>法務部2026年12月30日公布：2027年上半年起，TOPIK 未達4級的畢業生，D-10 求職簽由最長3年縮為最長2年。</p><p>資料來源：CASRAI 2027年1月報道（引韓國法務部方案）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "apply",
+        "title": "語言要求",
+        "region": "韓國護理",
+        "desc": "<p>韓語須能應付課堂、臨床溝通與國考，具體語言證明依院校與當期考試要求。未核實統一分數前，不把一般 TOPIK 入學分數寫成全國護士發牌門檻。</p>",
+        "id": "language",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
         "tab": "apply",
         "title": "申請材料",
         "region": "韓國護理",
         "desc": "<p>學歷、完整成績、課程／臨床教育資料、海外院校認可與原國免許等，依國試院當期文件清單確認翻譯及認證；先核對院校認定狀態，再付考試或課程費。</p>",
-        "id": "materials"
+        "id": "materials",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "apply",
         "title": "申請時程",
         "region": "韓國護理",
         "desc": "<p>按院校學期和國試院年度公告倒排，預留海外學歷認定與翻譯時間。不同職類的預備考試安排不能直接套用護理。</p>",
-        "id": "timeline"
+        "id": "timeline",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "apply",
@@ -146,7 +353,49 @@
             "key": "錄取註冊<em>各自核對</em>",
             "text": "錄取、註冊、聘用與居留各自核對結果。"
           }
-        ]
+        ],
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "高中路線",
+        "region": "申請準備",
+        "desc": "<p>高中畢業：韓語至 TOPIK 4–5級 → 看護大學（4年）→ 國家考試 → 求職與工簽。連語言期通常要預5至6年。</p>",
+        "id": "plan-hs",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "持照路線",
+        "region": "申請準備",
+        "desc": "<p>已是護士：查母校是否獲認可 → 認定審查 → 韓語 → 國家考試 → 僱主與 E-7。認可未過先不要報班交錢。</p>",
+        "id": "plan-rn",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "申請材料",
+        "region": "申請準備",
+        "desc": "<p>護照與親屬關係文件、畢業證及成績單（認證）、TOPIK、存款證明、結核檢查（部分學校要求6個月內）；持照者加執照及課程時數。</p>",
+        "id": "docs-kr",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://iie.syu.ac.kr/admission/undergraduate"
+        },
+        "more": "<p>護照與親屬關係文件、畢業證及成績單（認證）、TOPIK、存款證明、結核檢查（部分學校要求6個月內）；持照者加執照及課程時數。</p><p>資料來源：三育大學國際教育院招生頁。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "cost",
@@ -154,7 +403,22 @@
         "region": "韓國護理",
         "desc": "<p>海外督導雙語世界｜招生部協助比較課程、核對入學條件、準備材料及跟進院校；註冊申請由本人、指定僱主或主管機構按規則辦理。</p><div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">安排</th></tr></thead><tbody><tr><th scope=\"row\">學費</th><td>依課程、入學年度與學生身分查學費；列明一年／全程及後續調整。</td></tr><tr><th scope=\"row\">生活實習</th><td>住宿、保險、交通、實習通勤或異地住宿；依城市與校方要求列支。</td></tr><tr><th scope=\"row\">資格考核</th><td>語言考試、文件驗證、認證翻譯、註冊、所需補修／考核與簽證由相關機構收費，依適用程序查價。</td></tr><tr><th scope=\"row\">申請服務</th><td>非香港院校申請沿用免費代辦安排，按一級／二級代理及校方允許渠道確認；獨立諮詢與其他委託另議。</td></tr><tr><th scope=\"row\">其他委託</th><td>語言與學習輔導、註冊文件準備及求職協助按範圍另行報價；個別移民及專業資格意見由相應合資格人士處理。</td></tr></tbody></table></div>",
         "id": "fees",
-        "wide": true
+        "wide": true,
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "cost",
+        "title": "花費預算",
+        "region": "費用預算",
+        "desc": "<p>預算分開列：韓語學堂、本科4年學費、住宿生活、認證翻譯及考試報名。各校看護學費以當年要項為準，OTC 按目標院校列表。</p>",
+        "id": "mid-care",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "sources",
@@ -168,7 +432,7 @@
     "footer": "資料核查：2026 年 11 月 26 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。"
   },
   "review": {
-    "date": "2026-11-26",
+    "date": "2027-01-01",
     "peerReferences": [
       {
         "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
@@ -199,6 +463,62 @@
       {
         "label": "在留查詢",
         "url": "https://www.immigration.go.kr/immigration_eng/index.do"
+      },
+      {
+        "label": "延世大學",
+        "url": "https://admission.yonsei.ac.kr/seoul/upload/guide/20260529144906YVFHLB.PDF"
+      },
+      {
+        "label": "三育大學",
+        "url": "https://iie.syu.ac.kr/admission/undergraduate"
+      },
+      {
+        "label": "存款證明",
+        "url": "https://iie.syu.ac.kr/admission/undergraduate"
+      },
+      {
+        "label": "國籍條件",
+        "url": "https://admission.yonsei.ac.kr/seoul/upload/guide/20260529144906YVFHLB.PDF"
+      },
+      {
+        "label": "外國學歷",
+        "url": "https://www.mohw.go.kr/menu.es?mid=a10702020300"
+      },
+      {
+        "label": "院校審查",
+        "url": "https://www.mohw.go.kr/menu.es?mid=a10702020300"
+      },
+      {
+        "label": "不設預試",
+        "url": "https://www.mohw.go.kr/menu.es?mid=a10702020300"
+      },
+      {
+        "label": "考試日期",
+        "url": "https://foxcg.com/kuksiwon-exam-schedule-guide/"
+      },
+      {
+        "label": "合格標準",
+        "url": "https://dailymedi.com/news/news_view.php?wr_id=943835"
+      },
+      {
+        "label": "合格人數",
+        "url": "https://dailymedi.com/news/news_view.php?wr_id=943835"
+      },
+      {
+        "label": "照護工簽",
+        "url": "https://www.immigration.go.kr/bbs/immigration/220/593873/artclView.do"
+      },
+      {
+        "label": "護士工簽",
+        "url": "https://www.immigration.go.kr/immigration_eng/index.do"
+      },
+      {
+        "label": "求職簽證",
+        "url": "https://casrai.org/news/south-korea-job-search-visa-two-years-korean-test-2027"
+      },
+      {
+        "label": "申請材料",
+        "url": "https://iie.syu.ac.kr/admission/undergraduate"
       }
     ],
     "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"

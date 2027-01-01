@@ -7,7 +7,7 @@
   "summaryZh": "日本護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
   "hero": "護理留學・護士註冊・就業居留",
   "sub": "課程・註冊・就業",
-  "updated": "2026-11-26",
+  "updated": "2027-01-01",
   "shareImageZh": "/assets/social/nursing-japan-share-20261126.png",
   "socialImageVersion": "v=20261126",
   "socialImageWidth": 1200,
@@ -15,7 +15,7 @@
   "socialImageSource": "share-only",
   "directory": {
     "title": "日本護理",
-    "subtitle": "先分清尚未持證或已有護士資格，再按階段查看條件。",
+    "subtitle": "院校、資格認定、國家考試、薪酬與申請準備，按現有背景查閱。",
     "tabs": [
       {
         "id": "study",
@@ -52,7 +52,113 @@
         "title": "升學銜接",
         "region": "日本護理",
         "desc": "<p>選擇可取得看護師國家考試資格的日本課程 → 完成日語及入學選拔 → 完成理論／臨床教育 → 國家考試與看護師免許 → 僱主聘用及適用在留資格。</p>",
-        "id": "study-route"
+        "id": "study-route",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "課程院校",
+        "region": "日本護理",
+        "desc": "<p>看護大學、短期大學或指定養成機構的課程與受驗資格須逐項確認。介護福祉士、介護工作與看護師屬不同資格，不能把介護課程或特定技能介護當作護士換照。</p>",
+        "id": "courses",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "入學要求",
+        "region": "日本護理",
+        "desc": "<p>留學生招生、學歷、日語、筆試與面試依學校。先確認課程是否接受相應在留身分與海外學歷，以及畢業可取得哪一種國家考試資格。</p>",
+        "id": "admission",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "千葉大學",
+        "region": "日本院校",
+        "desc": "<p>千葉大學看護學部（Chiba University）設私費外國人留學生選拔，名額若干。考日本留學試驗（日語＋理科兩科），2025年度要項要求各科得分七成以上。</p>",
+        "id": "school-chiba",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.n.chiba-u.jp/admission/undergraduate/pdf/international_student.pdf"
+        },
+        "more": "<p>千葉大學看護學部（Chiba University）設私費外國人留學生選拔，名額若干。考日本留學試驗（日語＋理科兩科），2025年度要項要求各科得分七成以上。</p><p>資料來源：千葉大學看護學部募集要項（2025年度）。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "岡山大學",
+        "region": "日本院校",
+        "desc": "<p>岡山大學醫學部保健學科（Okayama University，含看護）參加私費外國人留學生選拔：日本留學試驗考日語、數學及理科兩科。名額與專攻以當年要項為準。</p>",
+        "id": "school-okayama",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/kansuruyoko/2027-034_shihi.pdf"
+        },
+        "more": "<p>岡山大學醫學部保健學科（Okayama University，含看護）參加私費外國人留學生選拔：日本留學試驗考日語、數學及理科兩科。名額與專攻以當年要項為準。</p><p>資料來源：岡山大學2027年度私費外國人留學生選拔要項。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "鹿兒島大",
+        "region": "日本院校",
+        "desc": "<p>鹿兒島大學醫學部保健學科（Kagoshima University，含看護）招私費外國人留學生，名額若干；日本留學試驗外，另須 TOEFL iBT 或 TOEIC 成績。</p>",
+        "id": "school-kagoshima",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.kagoshima-u.ac.jp/exam/R09-senbatu-15.pdf"
+        },
+        "more": "<p>鹿兒島大學醫學部保健學科（Kagoshima University，含看護）招私費外國人留學生，名額若干；日本留學試驗外，另須 TOEFL iBT 或 TOEIC 成績。</p><p>資料來源：鹿兒島大學入學者選拔要項（令和9年度）。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "城西國際",
+        "region": "日本院校",
+        "desc": "<p>城西國際大學看護學部（Josai International University，私立）2027年度留學生名額2人；學費每年約100萬日圓，入學金27萬、其他約60.7萬（第三方資料）。</p>",
+        "id": "school-jiu",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.jpss.jp/jp/univ/252/3746/"
+        },
+        "more": "<p>城西國際大學看護學部（Josai International University，私立）2027年度留學生名額2人；學費每年約100萬日圓，入學金27萬、其他約60.7萬（第三方資料）。</p><p>資料來源：JAPAN STUDY SUPPORT（非學校官網）。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "study",
+        "title": "並非全收",
+        "region": "日本院校",
+        "desc": "<p>不是每間看護學部都收留學生。例如新潟醫療福祉大學看護學科寫明不設外國人留學生選拔。揀校先查募集要項有沒有留學生入口。</p>",
+        "id": "not-all",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nuhw.ac.jp/admission/pdf/requirements_foreign.pdf"
+        },
+        "more": "<p>不是每間看護學部都收留學生。例如新潟醫療福祉大學看護學科寫明不設外國人留學生選拔。揀校先查募集要項有沒有留學生入口。</p><p>資料來源：新潟醫療福祉大學外國人留學生選拔要項。核對日期：2027-01-01。以官方最新公告為準。</p>",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "registration",
@@ -62,32 +168,119 @@
         "id": "licensed-route"
       },
       {
-        "tab": "study",
-        "title": "課程院校",
-        "region": "日本護理",
-        "desc": "<p>看護大學、短期大學或指定養成機構的課程與受驗資格須逐項確認。介護福祉士、介護工作與看護師屬不同資格，不能把介護課程或特定技能介護當作護士換照。</p>",
-        "id": "courses"
-      },
-      {
-        "tab": "study",
-        "title": "入學要求",
-        "region": "日本護理",
-        "desc": "<p>留學生招生、學歷、日語、筆試與面試依學校。先確認課程是否接受相應在留身分與海外學歷，以及畢業可取得哪一種國家考試資格。</p>",
-        "id": "admission"
-      },
-      {
-        "tab": "apply",
-        "title": "語言要求",
-        "region": "日本護理",
-        "desc": "<p>海外看護師受驗資格認定所列 N1 文件，適用於未畢業於日本中學及高中的申請人；符合豁免情況須按厚生勞動省清單。N1 證明不代替專業課程審查或國家考試。</p>",
-        "id": "language"
-      },
-      {
         "tab": "registration",
         "title": "護士註冊",
         "region": "日本護理",
         "desc": "<p>海外資格不自動轉為日本看護師免許。認定需比較教育、科目與理論／臨床時數；受驗資格認定、國家考試合格及免許登記是不同階段。</p>",
         "id": "registration"
+      },
+      {
+        "tab": "registration",
+        "title": "學歷年限",
+        "region": "認定基準",
+        "desc": "<p>海外看護學校須以高中畢業（12年教育）為入學起點，修業3年以上，累計教育約15年以上。</p>",
+        "id": "c-school",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+        },
+        "more": "<p>海外看護學校須以高中畢業（12年教育）為入學起點，修業3年以上，累計教育約15年以上。</p><p>資料來源：厚生勞動省〈看護師國家試驗受驗資格認定〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "學分時數",
+        "region": "認定基準",
+        "desc": "<p>課程須達97學分、3,000小時以上，涵蓋日本指定課程的基礎、專門及統合各領域；時數須由校長證明。</p>",
+        "id": "c-hours",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+        },
+        "more": "<p>課程須達97學分、3,000小時以上，涵蓋日本指定課程的基礎、專門及統合各領域；時數須由校長證明。</p><p>資料來源：厚生勞動省〈看護師國家試驗受驗資格認定〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "原地執照",
+        "region": "認定基準",
+        "desc": "<p>學校須獲當地政府認可；申請人持有當地有效護士執照，而當地須設有國家考試或同等制度。</p>",
+        "id": "c-license",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+        },
+        "more": "<p>學校須獲當地政府認可；申請人持有當地有效護士執照，而當地須設有國家考試或同等制度。</p><p>資料來源：厚生勞動省〈看護師國家試驗受驗資格認定〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "認定文件",
+        "region": "認定基準",
+        "desc": "<p>申請書、住民或身分證明、一個月內健康診斷書、執照、畢業證、成績與時數證明、課程對照表、學校認可證明及 N1 證明。外文附日譯，部分須使領館認證。</p>",
+        "id": "c-docs",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+        },
+        "more": "<p>申請書、住民或身分證明、一個月內健康診斷書、執照、畢業證、成績與時數證明、課程對照表、學校認可證明及 N1 證明。外文附日譯，部分須使領館認證。</p><p>資料來源：厚生勞動省〈看護師國家試驗受驗資格認定〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "遞件方式",
+        "region": "認定基準",
+        "desc": "<p>本人先向厚生勞動省事前確認，文件公證後寄送；趕7月 N1 的申請人另有安排。上一輪公證文件須於9月12日前送達，新一輪以公告為準。</p>",
+        "id": "c-apply",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mhlw.go.jp/stf/newpage_37746.html"
+        },
+        "more": "<p>本人先向厚生勞動省事前確認，文件公證後寄送；趕7月 N1 的申請人另有安排。上一輪公證文件須於9月12日前送達，新一輪以公告為準。</p><p>資料來源：厚生勞動省〈看護師國家試驗受驗資格認定〉（7月 N1 受驗者用）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "考試日期",
+        "region": "國家考試",
+        "desc": "<p>第116回看護師國家試驗：2027年2月14日（星期日）舉行，2026年11月6日至27日收件。下一屆（第117回）通常於夏季公告。</p>",
+        "id": "exam-date",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.kango-roo.com/work/6032/"
+        },
+        "more": "<p>第116回看護師國家試驗：2027年2月14日（星期日）舉行，2026年11月6日至27日收件。下一屆（第117回）通常於夏季公告。</p><p>資料來源：看護roo!（轉引厚生勞動省2026年8月3日官報公告）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "考場費用",
+        "region": "國家考試",
+        "desc": "<p>考場設於北海道、東京、愛知、大阪、福岡、沖繩等12個都道府縣；受驗手續費5,400日圓，須在日本應考。</p>",
+        "id": "exam-site",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://studying.jp/kangoshi/about-more/examschedule.html"
+        },
+        "more": "<p>考場設於北海道、東京、愛知、大阪、福岡、沖繩等12個都道府縣；受驗手續費5,400日圓，須在日本應考。</p><p>資料來源：STUDYing 看護師講座（第116回日程）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "合格基準",
+        "region": "國家考試",
+        "desc": "<p>必修題須得八成以上；一般題與情境題的合格線每年浮動。第115回（2026年）整體合格率88.3%，留學背景考生不可直接套用。</p>",
+        "id": "exam-pass",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.kango-roo.com/work/2137/"
+        },
+        "more": "<p>必修題須得八成以上；一般題與情境題的合格線每年浮動。第115回（2026年）整體合格率88.3%，留學背景考生不可直接套用。</p><p>資料來源：看護roo! 歷屆合格基準。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "registration",
+        "title": "考試科目",
+        "region": "國家考試",
+        "desc": "<p>人體構造機能、疾病成因、健康支援與社會保障，及基礎、居家、成人、老年、小兒、母性、精神看護與統合實踐，全以日語出題。</p>",
+        "id": "exam-scope",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/kangoshi"
+        },
+        "more": "<p>人體構造機能、疾病成因、健康支援與社會保障，及基礎、居家、成人、老年、小兒、母性、精神看護與統合實踐，全以日語出題。</p><p>資料來源：厚生勞動省〈看護師國家試驗の施行〉。核對日期：2027-01-01。以官方最新公告為準。</p>"
       },
       {
         "tab": "work",
@@ -101,18 +294,73 @@
         }
       },
       {
+        "tab": "work",
+        "title": "護士薪酬",
+        "region": "薪酬參考",
+        "desc": "<p>正看護師平均年收約524.7萬日圓（平均42.1歲；月薪36.6萬×12＋獎金85.6萬），稅前數字，夜班津貼影響很大。</p>",
+        "id": "salary",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.kango-roo.com/work/306/"
+        },
+        "more": "<p>正看護師平均年收約524.7萬日圓（平均42.1歲；月薪36.6萬×12＋獎金85.6萬），稅前數字，夜班津貼影響很大。</p><p>資料來源：厚生勞動省令和7年賃金構造基本統計調查（看護roo! 整理）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "work",
+        "title": "年齡薪酬",
+        "region": "薪酬參考",
+        "desc": "<p>同一統計按年齡：20代約474萬、30代約505萬、40代約556萬、50代約576萬日圓。新人通常低於全體平均。</p>",
+        "id": "salary-age",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://job-medley.com/tips/?p=27757"
+        },
+        "more": "<p>同一統計按年齡：20代約474萬、30代約505萬、40代約556萬、50代約576萬日圓。新人通常低於全體平均。</p><p>資料來源：厚生勞動省統計（Job Medley 整理）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "work",
+        "title": "准看護師",
+        "region": "薪酬參考",
+        "desc": "<p>准看護師由都道府縣發牌，平均年收約427.5萬日圓，比正看護師低約97萬。升學前先分清課程通往哪一種資格。</p>",
+        "id": "junkan",
+        "primary": {
+          "label": "資料來源",
+          "href": "https://www.kango-roo.com/work/11719/"
+        },
+        "more": "<p>准看護師由都道府縣發牌，平均年收約427.5萬日圓，比正看護師低約97萬。升學前先分清課程通往哪一種資格。</p><p>資料來源：厚生勞動省令和7年統計（看護roo! 整理）。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "apply",
+        "title": "語言要求",
+        "region": "日本護理",
+        "desc": "<p>海外看護師受驗資格認定所列 N1 文件，適用於未畢業於日本中學及高中的申請人；符合豁免情況須按厚生勞動省清單。N1 證明不代替專業課程審查或國家考試。</p>",
+        "id": "language",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
         "tab": "apply",
         "title": "申請材料",
         "region": "日本護理",
         "desc": "<p>海外免許、畢業證、成績與課程大綱、理論／臨床單位與時數對照表、院校認可資料、適用 N1 證明及日文翻譯／公證，按厚生勞動省當年度格式準備。</p>",
-        "id": "materials"
+        "id": "materials",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "apply",
         "title": "申請時程",
         "region": "日本護理",
         "desc": "<p>厚生勞動省受驗資格認定有年度受理與原件核對安排，須先確認當期截止日。不要把已過的年度收件日期當成仍可申請；日語、文件認定及國家考試分別倒排。</p>",
-        "id": "timeline"
+        "id": "timeline",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "apply",
@@ -142,7 +390,44 @@
             "key": "錄取註冊<em>各自核對</em>",
             "text": "錄取、註冊、聘用與居留各自核對結果。"
           }
-        ]
+        ],
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "留考準備",
+        "region": "申請準備",
+        "desc": "<p>多數大學看護科以日本留學試驗（EJU，6月及11月）為門檻，理科通常要兩科；課堂與實習全日語，建議以 N1 為目標。</p>",
+        "id": "eju",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "高中路線",
+        "region": "申請準備",
+        "desc": "<p>高中畢業：日語 → 日本留學試驗 → 看護大學或專門學校 → 國家考試。由日語起步，通常要預5年以上。</p>",
+        "id": "plan-hs",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
+      },
+      {
+        "tab": "apply",
+        "title": "持照路線",
+        "region": "申請準備",
+        "desc": "<p>已是護士：先對照97學分、3,000小時 → 考 N1 → 受驗資格認定 → 國家考試。時數不足者先問清補救辦法，再決定是否赴日重讀。</p>",
+        "id": "plan-rn",
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "cost",
@@ -150,7 +435,11 @@
         "region": "日本護理",
         "desc": "<p>海外督導雙語世界｜招生部協助比較課程、核對入學條件、準備材料及跟進院校；註冊申請由本人、指定僱主或主管機構按規則辦理。</p><div class=\"cd-table\"><table><thead><tr><th scope=\"col\">項目</th><th scope=\"col\">安排</th></tr></thead><tbody><tr><th scope=\"row\">學費</th><td>依課程、入學年度與學生身分查學費；列明一年／全程及後續調整。</td></tr><tr><th scope=\"row\">生活實習</th><td>住宿、保險、交通、實習通勤或異地住宿；依城市與校方要求列支。</td></tr><tr><th scope=\"row\">資格考核</th><td>語言考試、文件驗證、認證翻譯、註冊、所需補修／考核與簽證由相關機構收費，依適用程序查價。</td></tr><tr><th scope=\"row\">申請服務</th><td>非香港院校申請沿用免費代辦安排，按一級／二級代理及校方允許渠道確認；獨立諮詢與其他委託另議。</td></tr><tr><th scope=\"row\">其他委託</th><td>語言與學習輔導、註冊文件準備及求職協助按範圍另行報價；個別移民及專業資格意見由相應合資格人士處理。</td></tr></tbody></table></div>",
         "id": "fees",
-        "wide": true
+        "wide": true,
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        }
       },
       {
         "tab": "sources",
@@ -164,7 +453,7 @@
     "footer": "資料核查：2026 年 11 月 26 日。課程例子與官方查詢入口供比較，並非完整院校名錄或合作代理名單。招生、專業認可及居留以當期官方規定與個別審核為準。"
   },
   "review": {
-    "date": "2026-11-26",
+    "date": "2027-01-01",
     "peerReferences": [
       {
         "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
@@ -195,6 +484,74 @@
       {
         "label": "醫療在留",
         "url": "https://www.moj.go.jp/isa/applications/status/medicalservices.html"
+      },
+      {
+        "label": "千葉大學",
+        "url": "https://www.n.chiba-u.jp/admission/undergraduate/pdf/international_student.pdf"
+      },
+      {
+        "label": "岡山大學",
+        "url": "https://www.okayama-u.ac.jp/user/st/nyushika/2027/pdf/kansuruyoko/2027-034_shihi.pdf"
+      },
+      {
+        "label": "鹿兒島大",
+        "url": "https://www.kagoshima-u.ac.jp/exam/R09-senbatu-15.pdf"
+      },
+      {
+        "label": "城西國際",
+        "url": "https://www.jpss.jp/jp/univ/252/3746/"
+      },
+      {
+        "label": "並非全收",
+        "url": "https://www.nuhw.ac.jp/admission/pdf/requirements_foreign.pdf"
+      },
+      {
+        "label": "學歷年限",
+        "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+      },
+      {
+        "label": "學分時數",
+        "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+      },
+      {
+        "label": "原地執照",
+        "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+      },
+      {
+        "label": "認定文件",
+        "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-10800000-Iseikyoku/0000207274.pdf"
+      },
+      {
+        "label": "遞件方式",
+        "url": "https://www.mhlw.go.jp/stf/newpage_37746.html"
+      },
+      {
+        "label": "考試日期",
+        "url": "https://www.kango-roo.com/work/6032/"
+      },
+      {
+        "label": "考場費用",
+        "url": "https://studying.jp/kangoshi/about-more/examschedule.html"
+      },
+      {
+        "label": "合格基準",
+        "url": "https://www.kango-roo.com/work/2137/"
+      },
+      {
+        "label": "考試科目",
+        "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/kangoshi"
+      },
+      {
+        "label": "護士薪酬",
+        "url": "https://www.kango-roo.com/work/306/"
+      },
+      {
+        "label": "年齡薪酬",
+        "url": "https://job-medley.com/tips/?p=27757"
+      },
+      {
+        "label": "准看護師",
+        "url": "https://www.kango-roo.com/work/11719/"
       }
     ],
     "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
