@@ -4,6 +4,8 @@
 
 每次更新的交付也必須同步刷新交接備份包、回滾記錄及包內／ZIP 整體 SHA256，保留前版，確認清單、雜湊、ZIP CRC 與檔案內容完整一致後才結案；補備份只在本地完成，不再觸發額外建置或付費資源。
 
+每次收尾須主動向使用者回報網站驗收、備份完整性與交付位置、Vercel 有無新增建置三項實際結果，並交代免費額度／費用；未確認項目如實標明，不等使用者再次提醒。
+
 Production: `otc-portal-free`, account `d64f2af38813ad4f4c2f61fc426cf471`.
 The apex, www and otc routes serve this Worker; alias hosts redirect to the apex through the zone canonical redirect rule. Keep mail DNS and strict TLS unchanged.
 
