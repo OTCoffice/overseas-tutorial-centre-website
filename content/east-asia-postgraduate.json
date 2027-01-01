@@ -2,8 +2,8 @@
  "slug": "east-asia-postgraduate",
  "name": "東亞研究",
  "sub": "碩士與博士項目｜英國・北美・歐洲・亞太",
- "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 63 個，列課程原名、官網，已核對者附學費與要求。",
- "summaryZh": "東亞研究碩士博士項目 63 個：英國、北美、歐洲、亞太。",
+ "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 85 個，列課程原名、官網，已核對者附學費與要求。",
+ "summaryZh": "東亞研究碩士博士項目 85 個：英國、北美、歐洲、亞太。",
  "audience": "想讀東亞研究、中國研究、日本研究、韓國研究碩士或博士的同學。",
  "items": [
   [
@@ -32,14 +32,14 @@
  "thirdPartyCosts": "學校申請費、語言考試、成績認證及翻譯等第三方費用由學生自付。",
  "outcomes": "OTC 不保證錄取；學費、截止日、入學要求以各校當年官網為準。",
  "path": "/zh/services/east-asia-postgraduate/",
- "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 63 個｜海外督導 OTC",
+ "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 85 個｜海外督導 OTC",
  "shareImageZh": "/assets/social/east-asia-postgraduate-share-20270101.png",
  "socialImageVersion": "v=20270101-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "updated": "2027-01-01",
- "intro": "收錄 63 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用法語、荷蘭語、德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
+ "intro": "收錄 85 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用法語、荷蘭語、德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
  "groups": [
   {
    "id": "oxc",
@@ -49,10 +49,17 @@
    "anchor": "sec-oxc"
   },
   {
+   "id": "lon",
+   "label": "倫敦",
+   "desc": "亞非・政經・國王",
+   "heroNote": "亞非・政經・國王",
+   "anchor": "sec-lon"
+  },
+  {
    "id": "ukx",
    "label": "其他英校",
-   "desc": "倫敦・英北・蘇格蘭",
-   "heroNote": "倫敦・英北・蘇格蘭",
+   "desc": "英格蘭・蘇格蘭",
+   "heroNote": "英格蘭・蘇格蘭",
    "anchor": "sec-ukx"
   },
   {
@@ -301,7 +308,7 @@
    "",
    {
     "mini": true,
-    "group": "ukx",
+    "group": "lon",
     "zh": "倫敦大學亞非學院",
     "en": "SOAS University of London",
     "loc": "倫敦 London｜英格蘭 England",
@@ -1001,7 +1008,7 @@
    "",
    {
     "mini": true,
-    "group": "ukx",
+    "group": "lon",
     "zh": "倫敦大學亞非學院",
     "en": "SOAS University of London",
     "loc": "倫敦 London｜英格蘭 England",
@@ -1021,7 +1028,7 @@
    "",
    {
     "mini": true,
-    "group": "ukx",
+    "group": "lon",
     "zh": "倫敦大學亞非學院",
     "en": "SOAS University of London",
     "loc": "倫敦 London｜英格蘭 England",
@@ -1392,6 +1399,446 @@
     "tag": "碩士",
     "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-contemporary-chinese-studies/",
     "id": "eas-63"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Taiwan Studies",
+    "fee": "£26,330",
+    "len": "1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-taiwan-studies",
+    "id": "eas-64"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Japanese Studies and Intensive Language",
+    "fee": "£26,330／年",
+    "len": "2年",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-japanese-studies-and-intensive-language",
+    "id": "eas-65"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Japanese Studies (Dual Degree with Sophia University)",
+    "fee": "£26,330／年",
+    "len": "2年",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-japanese-studies-dual-degree-programme",
+    "id": "eas-66"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA (discipline) and Intensive Language (Japanese)",
+    "fee": "以官網為準",
+    "len": "2年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-and-intensive-language-japanese",
+    "id": "eas-67"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MPhil / PhD, East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://www.soas.ac.uk/east-asia/",
+    "id": "eas-68"
+   }
+  ],
+  [
+   "英國",
+   "倫敦政經",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦政治經濟學院",
+    "en": "The London School of Economics and Political Science",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MSc China in Comparative Perspective",
+    "fee": "£32,000（2027-28）",
+    "len": "1年",
+    "req": "2027年9月27日開學",
+    "tag": "碩士",
+    "href": "https://www.lse.ac.uk/study-at-lse/graduate/msc-china-in-comparative-perspective",
+    "id": "eas-69"
+   }
+  ],
+  [
+   "英國",
+   "國王學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦國王學院",
+    "en": "King's College London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MSc China & Globalisation",
+    "fee": "以官網為準",
+    "len": "1年；兼讀2年",
+    "req": "不要求中文基礎",
+    "tag": "碩士",
+    "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/china-and-globalisation-msc",
+    "id": "eas-70"
+   }
+  ],
+  [
+   "英國",
+   "國王學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦國王學院",
+    "en": "King's College London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "Chinese Studies Research MPhil / PhD",
+    "fee": "以官網為準",
+    "len": "博士3年",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://www.kcl.ac.uk/study/postgraduate-research/areas/chinese-studies-research-mphil-phd",
+    "id": "eas-71"
+   }
+  ],
+  [
+   "英國",
+   "牛津",
+   "牛津",
+   "",
+   {
+    "mini": true,
+    "group": "oxc",
+    "zh": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford｜英格蘭 England",
+    "prog": "DPhil in Asian and Middle Eastern Studies",
+    "fee": "£39,300／年（2027-28）",
+    "len": "3–4年",
+    "req": "2027年1月5日截止",
+    "tag": "博士",
+    "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-asian-and-middle-eastern-studies",
+    "id": "eas-72"
+   }
+  ],
+  [
+   "英國",
+   "愛丁堡",
+   "愛丁堡",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "愛丁堡大學",
+    "en": "The University of Edinburgh",
+    "loc": "愛丁堡 Edinburgh｜蘇格蘭 Scotland",
+    "prog": "Chinese PhD / MSc by Research",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.ed.ac.uk/literatures-languages-cultures/asian-studies",
+    "id": "eas-73"
+   }
+  ],
+  [
+   "英國",
+   "愛丁堡",
+   "愛丁堡",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "愛丁堡大學",
+    "en": "The University of Edinburgh",
+    "loc": "愛丁堡 Edinburgh｜蘇格蘭 Scotland",
+    "prog": "Japanese PhD / MSc by Research",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.ed.ac.uk/literatures-languages-cultures/asian-studies",
+    "id": "eas-74"
+   }
+  ],
+  [
+   "英國",
+   "愛丁堡",
+   "愛丁堡",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "愛丁堡大學",
+    "en": "The University of Edinburgh",
+    "loc": "愛丁堡 Edinburgh｜蘇格蘭 Scotland",
+    "prog": "Korean Studies MSc by Research",
+    "fee": "以官網為準",
+    "len": "1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://study.ed.ac.uk/programmes/postgraduate-research/974-korean-studies",
+    "id": "eas-75"
+   }
+  ],
+  [
+   "英國",
+   "利茲",
+   "利茲",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "利茲大學",
+    "en": "University of Leeds",
+    "loc": "利茲 Leeds｜英格蘭 England",
+    "prog": "PhD, East Asian Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://phd.leeds.ac.uk/research-area/172-languages-cultures-and-societies",
+    "id": "eas-76"
+   }
+  ],
+  [
+   "英國",
+   "曼大",
+   "曼徹斯特",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "曼徹斯特大學",
+    "en": "The University of Manchester",
+    "loc": "曼徹斯特 Manchester｜英格蘭 England",
+    "prog": "PhD East Asian Studies",
+    "fee": "以官網為準",
+    "len": "3年；兼讀6年",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08014/phd-east-asian-studies/",
+    "id": "eas-77"
+   }
+  ],
+  [
+   "英國",
+   "曼大",
+   "曼徹斯特",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "曼徹斯特大學",
+    "en": "The University of Manchester",
+    "loc": "曼徹斯特 Manchester｜英格蘭 England",
+    "prog": "PhD Chinese Studies",
+    "fee": "以官網為準",
+    "len": "3年；兼讀6年",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/06087/phd-chinese-studies/",
+    "id": "eas-78"
+   }
+  ],
+  [
+   "英國",
+   "曼大",
+   "曼徹斯特",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "曼徹斯特大學",
+    "en": "The University of Manchester",
+    "loc": "曼徹斯特 Manchester｜英格蘭 England",
+    "prog": "PhD Japanese Studies",
+    "fee": "以官網為準",
+    "len": "3年；兼讀6年",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/06905/phd-japanese-studies/",
+    "id": "eas-79"
+   }
+  ],
+  [
+   "英國",
+   "布里斯托",
+   "布里斯托",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "布里斯托大學",
+    "en": "University of Bristol",
+    "loc": "布里斯托 Bristol｜英格蘭 England",
+    "prog": "PhD East Asian Studies",
+    "fee": "以官網為準",
+    "len": "全日制最長4年",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://www.bristol.ac.uk/study/postgraduate/research/east-asian-studies/",
+    "id": "eas-80"
+   }
+  ],
+  [
+   "英國",
+   "杜倫",
+   "杜倫",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "杜倫大學",
+    "en": "Durham University",
+    "loc": "杜倫 Durham｜英格蘭 England",
+    "prog": "MA / MPhil / PhD in Chinese Studies (research)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.durham.ac.uk/departments/academic/modern-languages-cultures/undergraduate-study/language-areas/chinese-studies/",
+    "id": "eas-81"
+   }
+  ],
+  [
+   "英國",
+   "諾丁漢",
+   "諾丁漢",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "諾丁漢大學",
+    "en": "University of Nottingham",
+    "loc": "諾丁漢 Nottingham｜英格蘭 England",
+    "prog": "Modern Languages and Culture Studies PhD (Chinese)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "2:1，一般需碩士",
+    "tag": "博士",
+    "href": "https://www.nottingham.ac.uk/pgstudy/course/research/modern-languages-and-culture-phd",
+    "id": "eas-82"
+   }
+  ],
+  [
+   "英國",
+   "格拉斯哥",
+   "格拉斯哥",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "格拉斯哥大學",
+    "en": "University of Glasgow",
+    "loc": "格拉斯哥 Glasgow｜蘇格蘭 Scotland",
+    "prog": "Chinese Studies PhD / MPhil",
+    "fee": "以官網為準",
+    "len": "博士3年",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.gla.ac.uk/postgraduate/research/chinese-studies/",
+    "id": "eas-83"
+   }
+  ],
+  [
+   "英國",
+   "聖安",
+   "聖安德魯斯",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "聖安德魯斯大學",
+    "en": "University of St Andrews",
+    "loc": "聖安德魯斯 St Andrews｜蘇格蘭 Scotland",
+    "prog": "Chinese PhD / MPhil / MSt (Res)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.st-andrews.ac.uk/modern-languages/subjects/chinese/",
+    "id": "eas-84"
+   }
+  ],
+  [
+   "英國",
+   "東英",
+   "諾里奇",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "東英吉利大學",
+    "en": "University of East Anglia",
+    "loc": "諾里奇 Norwich｜英格蘭 England",
+    "prog": "MA Interdisciplinary Japanese Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.sainsbury-institute.org/teaching/ma-in-interdisciplinary-japanese-studies",
+    "id": "eas-85"
    }
   ]
  ]
