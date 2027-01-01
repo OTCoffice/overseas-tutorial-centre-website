@@ -1,0 +1,408 @@
+{
+ "slug": "schengen-visa",
+ "path": "/zh/services/schengen-visa/",
+ "name": "申根簽證",
+ "en": "Schengen Visa",
+ "titleZh": "申根簽證材料清單｜在職、自僱、學生、兒童、退休、無業、探親、商務分類，代辦 300 元｜海外督導 OTC",
+ "summaryZh": "按身份和目的查材料。代辦費 300 元人民幣或等值，官方簽證費另付。",
+ "parent": "/zh/services/categories/visa/",
+ "shareImageZh": "/assets/social/schengen-visa-share-20270101.png",
+ "socialImageVersion": "v=20270101",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "申根簽證",
+ "directory": {
+  "title": "申根簽證",
+  "subtitle": "先看清身份，再備材料。",
+  "searchPlaceholder": "搜尋 身份、材料",
+  "groupTitle": "申根簽證",
+  "tipLabel": "先說清楚",
+  "tip": "各國各領區清單略有不同，遞件前以當地簽證中心最新清單為準。",
+  "tabs": [
+   {
+    "id": "who",
+    "label": "按身份"
+   },
+   {
+    "id": "pain",
+    "label": "常見難題"
+   },
+   {
+    "id": "aim",
+    "label": "探親商務"
+   },
+   {
+    "id": "base",
+    "label": "通用材料"
+   },
+   {
+    "id": "fee",
+    "label": "費用遞簽"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "who",
+    "id": "employed",
+    "title": "在職申根",
+    "region": "在職申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">上班族 <i>Employees</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Employees</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>在職證明、營業執照、工資流水</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>大專學歷不影響。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%9C%A8%E8%81%B7%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-employed/"
+    }
+   },
+   {
+    "tab": "who",
+    "id": "self",
+    "title": "自僱申根",
+    "region": "自僱申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">老闆與自由職業 <i>Self-employed</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Self-employed</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>營業執照或職業證明、流水</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>收入紀錄要連得上。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%87%AA%E5%83%B1%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-self/"
+    }
+   },
+   {
+    "tab": "who",
+    "id": "student",
+    "title": "學生申根",
+    "region": "學生申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">在讀大學生 <i>Students</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Students</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>學生證、學校證明、父母資助材料</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>滿 18 歲父母出錢要公證認證。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AD%B8%E7%94%9F%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-student/"
+    }
+   },
+   {
+    "tab": "who",
+    "id": "minor",
+    "title": "兒童申根",
+    "region": "兒童申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">未滿十八歲 <i>Children</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Children</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>准假信、親屬公證、同意書</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公證認證提前兩個月辦。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%85%92%E7%AB%A5%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-minor/"
+    }
+   },
+   {
+    "tab": "who",
+    "id": "retired",
+    "title": "退休申根",
+    "region": "退休申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">退休人員 <i>Retirees</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Retirees</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>退休金證明、流水、保險</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先確認能買保險。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E9%80%80%E4%BC%91%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-retired/"
+    }
+   },
+   {
+    "tab": "who",
+    "id": "jobless",
+    "title": "無業申根",
+    "region": "無業申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">待業與主婦 <i>Not working</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Not working</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>收入或配偶材料、解釋信</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>回國理由要寫實。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E7%84%A1%E6%A5%AD%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-unemployed/"
+    }
+   },
+   {
+    "tab": "aim",
+    "id": "visit",
+    "title": "探親申根",
+    "region": "探親申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">探親訪友 <i>Family visits</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Family visits</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>邀請函、親屬公證、擔保</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>認證最先辦。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%8E%A2%E8%A6%AA%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-visit/"
+    }
+   },
+   {
+    "tab": "aim",
+    "id": "business",
+    "title": "商務申根",
+    "region": "商務申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">出差開會 <i>Business</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">Business</p><div class=\"ap-g\"><b>另交材料</b><dl><dt>主要</dt><dd>邀請函、在職證明、執照</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不能拿去打工。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%95%86%E5%8B%99%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/schengen-business/"
+    }
+   },
+   {
+    "tab": "aim",
+    "id": "uk",
+    "title": "英國申根",
+    "region": "英國申根",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">人在英國 <i>Applying from the UK</i></span><span class=\"ap-v tbd\">在英遞簽</span></p><p class=\"ap-en\">For UK residents</p><div class=\"ap-g\"><b>適合</b><dl><dt>人群</dt><dd>在英國讀書工作、持中國護照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>在英國遞簽，材料另有清單。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%8B%B1%E5%9C%8B%E7%94%B3%E6%A0%B9"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/uk-schengen-visa/"
+    }
+   },
+   {
+    "tab": "base",
+    "id": "passport",
+    "title": "護照表格",
+    "region": "護照表格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Passport and form</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Passport and form</p><div class=\"ap-g\"><b>內容</b><dl><dt>護照</dt><dd>離境後仍有效三個月、簽發未滿十年、兩張空白頁</dd><dt>申請表</dt><dd>本人簽中文名，未成年由父母簽</dd><dt>照片</dt><dd>六個月內白底彩照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>表上的單位、電話要和證明一字不差。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%AD%B7%E7%85%A7%E8%A1%A8%E6%A0%BC"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單列明護照、申請表、近期白底彩照；護照須在離境後至少三個月有效、簽發不足十年、有兩張空白頁。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "trip",
+    "title": "機酒保險",
+    "region": "機酒保險",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Bookings and insurance</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Bookings and insurance</p><div class=\"ap-g\"><b>內容</b><dl><dt>機票</dt><dd>往返預訂單</dd><dt>住宿</dt><dd>覆蓋在申根區每一晚</dd><dt>行程</dt><dd>每天所在城市</dd><dt>保險</dt><dd>保額三萬歐元以上，全程有效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證沒下來前，先訂可退的。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%A9%9F%E9%85%92%E4%BF%9D%E9%9A%AA"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單要求往返機票預訂單、覆蓋整個停留期的住宿證明、逐日行程，以及保額至少三萬歐元的旅行醫療保險。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "funds",
+    "title": "戶口流水",
+    "region": "戶口流水",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Hukou and bank statement</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Hukou and bank statement</p><div class=\"ap-g\"><b>內容</b><dl><dt>流水</dt><dd>最近三個月，定期存款不算</dd><dt>戶口本</dt><dd>所有頁複印件，另附身份證</dd><dt>外籍</dt><dd>中國居留許可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>集體戶口一樣能申，交哪幾頁先問簽證中心。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%88%B6%E5%8F%A3%E6%B5%81%E6%B0%B4"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單要求最近三個月銀行對帳單（不收定期存款帳戶）、中國公民戶口本全部頁複印件、非中國公民的有效居留許可。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "fee",
+    "id": "help",
+    "title": "代辦費用",
+    "region": "代辦費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一口價 <i>Service fee</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">What the fee covers</p><div class=\"ap-g\"><b>包含</b><dl><dt>材料</dt><dd>清單、逐項核對、證明範本、行程表、申請表</dd><dt>遞簽</dt><dd>預約和錄指紋提醒</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>微信支付。不做假材料，不保證出簽，結果由領事館決定。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%BB%A3%E8%BE%A6%E8%B2%BB%E7%94%A8"
+    }
+   },
+   {
+    "tab": "fee",
+    "id": "official",
+    "title": "官方費用",
+    "region": "官方費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">另付官費 <i>Official fees</i></span><span class=\"ap-v tbd\">歐元計</span></p><p class=\"ap-en\">Paid to consulate and visa centre</p><div class=\"ap-g\"><b>簽證費</b><dl><dt>12 歲起</dt><dd>90 歐元</dd><dt>6 至 11 歲</dt><dd>45 歐元</dd><dt>6 歲以下</dt><dd>免費</dd></dl></div><div class=\"ap-g\"><b>另付</b><dl><dt>其他</dt><dd>服務費、保險、機票、酒店、公證認證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官費按遞件當日人民幣標準收。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AE%98%E6%96%B9%E8%B2%BB%E7%94%A8"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://eur-lex.europa.eu/eli/reg_del/2024/1415/oj/eng"
+    },
+    "more": "<h4>中文摘要</h4><p>歐盟 2024/1415 號授權條例：申根短期簽證費 90 歐元，6 歲至未滿 12 歲兒童 45 歐元；6 歲以下按簽證法免收。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://eur-lex.europa.eu/eli/reg_del/2024/1415/oj/eng\" target=\"_blank\" rel=\"noopener\">EUR-Lex：申根簽證費</a></li></ul>"
+   },
+   {
+    "tab": "fee",
+    "id": "time",
+    "title": "何時遞件",
+    "region": "何時遞件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">十五天起 <i>Timing</i></span><span class=\"ap-v ok\">早點約</span></p><p class=\"ap-en\">15 days to 6 months before</p><div class=\"ap-tags\"><span>先約號</span><span>一個月前</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>最早</dt><dd>出發前六個月</dd><dt>最晚</dt><dd>出發前十五天</dd><dt>審理</dt><dd>一般十五天，最長四十五天</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>簽證費</dt><dd>90 歐元，服務費另計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>旺季約號難，想五一走，年後就要開始約。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%BD%95%E6%99%82%E9%81%9E%E4%BB%B6"
+    },
+    "more": "<h4>中文摘要</h4><p>申請須在出發前六個月之內、最晚十五天前遞交；一般審理十五天，需要補件或詳細審查時可延長到四十五天。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en\" target=\"_blank\" rel=\"noopener\">歐盟委員會：申請申根簽證</a></li></ul>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
+    }
+   },
+   {
+    "tab": "fee",
+    "id": "country",
+    "title": "選哪一國",
+    "region": "按行程",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">按行程 <i>Which country</i></span><span class=\"ap-v tbd\">住最久那國</span></p><p class=\"ap-en\">Main destination</p><div class=\"ap-tags\"><span>停留最久</span><span>首個入境</span><span>別騙簽</span></div><div class=\"ap-g\"><b>規則</b><dl><dt>多國</dt><dd>向停留最久的國家申請</dd><dt>天數一樣</dt><dd>向第一個入境國申請</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>別為了好過而亂選國家，行程對不上反而會被拒。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E9%81%B8%E5%93%AA%E4%B8%80%E5%9C%8B"
+    }
+   },
+   {
+    "tab": "pain",
+    "id": "pain-1",
+    "title": "白本護照",
+    "region": "白本護照",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E7%99%BD%E6%9C%AC%E8%AD%B7%E7%85%A7"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">沒有任何出入境紀錄</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>材料做實，行程短一點，國家少一點</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一次去，五到十天最好解釋。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-2",
+    "title": "拒過簽證",
+    "region": "拒過簽證",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%8B%92%E9%81%8E%E7%B0%BD%E8%AD%89"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">其他國家或申根拒過</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>如實填寫，對照拒簽理由補材料</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>隱瞞比拒簽本身更麻煩。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-3",
+    "title": "約不到號",
+    "region": "約不到號",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E7%B4%84%E4%B8%8D%E5%88%B0%E8%99%9F"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">旺季簽證中心沒位置</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>提前兩三個月盯號，查同領區其他中心</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最早可在出發前六個月遞。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-4",
+    "title": "時間很趕",
+    "region": "時間很趕",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%99%82%E9%96%93%E5%BE%88%E8%B6%95"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">出發不到十五天</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>先問使領館有沒有加急理由，否則改期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有簽證前不要買死機票。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-5",
+    "title": "戶籍外地",
+    "region": "戶籍外地",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%88%B6%E7%B1%8D%E5%A4%96%E5%9C%B0"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">戶口不在常住地</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>備居住證、社保等常住證明，先確認領區</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遞錯領區會被退件。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-6",
+    "title": "只給幾天",
+    "region": "只給幾天",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%8F%AA%E7%B5%A6%E5%B9%BE%E5%A4%A9"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">簽證有效期跟行程一樣短</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>出發前核對起止日期和停留天數</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>改行程超出日期就不能用。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-7",
+    "title": "護照被扣",
+    "region": "護照被扣",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%AD%B7%E7%85%A7%E8%A2%AB%E6%89%A3"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">審理期間護照在使館</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>同期有別的行程要先排開</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>遞件前想清楚兩個月內的出行。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-8",
+    "title": "指紋要求",
+    "region": "指紋要求",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%8C%87%E7%B4%8B%E8%A6%81%E6%B1%82"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要不要本人到場</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>59 個月內錄過指紋通常可沿用；12 歲以下免錄</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>是否免到場以簽證中心答覆為準。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-9",
+    "title": "被拒怎辦",
+    "region": "被拒怎辦",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%A2%AB%E6%8B%92%E6%80%8E%E8%BE%A6"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">拿到拒簽信</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>看勾選理由，按信上方式和期限申訴，或補件重遞</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>原樣再遞，多半還是拒。</p>"
+   }
+  ]
+ }
+}

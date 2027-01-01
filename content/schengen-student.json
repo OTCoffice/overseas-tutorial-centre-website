@@ -1,0 +1,297 @@
+{
+ "slug": "schengen-student",
+ "path": "/zh/services/schengen-student/",
+ "name": "學生申根",
+ "en": "Schengen Visa for Students",
+ "titleZh": "學生申根材料清單｜在讀大學生，代辦 300 元｜海外督導 OTC",
+ "summaryZh": "在讀大學生申根要交什麼：學生證、學校證明、父母資助材料、親屬公證認證。代辦費 300 元人民幣或等值，官方簽證費另付。",
+ "parent": "/zh/services/schengen-visa/",
+ "shareImageZh": "/assets/social/schengen-student-share-20270101.png",
+ "socialImageVersion": "v=20270101",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "學生申根",
+ "directory": {
+  "title": "學生申根",
+  "subtitle": "先看清身份，再備材料。",
+  "searchPlaceholder": "搜尋 身份、材料",
+  "groupTitle": "學生申根",
+  "tipLabel": "先說清楚",
+  "tip": "各國各領區清單略有不同，遞件前以當地簽證中心最新清單為準。",
+  "tabs": [
+   {
+    "id": "docs",
+    "label": "專屬材料"
+   },
+   {
+    "id": "pain",
+    "label": "常見難題"
+   },
+   {
+    "id": "base",
+    "label": "通用材料"
+   },
+   {
+    "id": "fee",
+    "label": "費用遞簽"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "docs",
+    "id": "card",
+    "title": "學生證件",
+    "region": "學生證件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Student card</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Student card</p><div class=\"ap-g\"><b>內容</b><dl><dt>學生證</dt><dd>原件</dd><dt>複印件</dt><dd>一併備好</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>快畢業的先看學生證有效期。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AD%B8%E7%94%9F%E8%AD%89%E4%BB%B6"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>學生須提交學生證原件。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "letter",
+    "title": "學校證明",
+    "region": "學校證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>University letter</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">University letter</p><div class=\"ap-g\"><b>內容</b><dl><dt>內容</dt><dd>在讀身份、年級、專業</dd><dt>建議寫</dt><dd>准假或假期時間、回校日期</dd><dt>格式</dt><dd>學校抬頭紙蓋章</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>寒暑假出行也要開。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AD%B8%E6%A0%A1%E8%AD%89%E6%98%8E"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>學生須提交大學出具的證明。准假、回校日期等寫法屬常見做法。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "parents",
+    "title": "父母資助",
+    "region": "父母資助",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Parents sponsorship</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Parents sponsorship</p><div class=\"ap-g\"><b>內容</b><dl><dt>流水</dt><dd>父母最近三個月</dd><dt>在職證明</dt><dd>父母單位出具</dd><dt>營業執照</dt><dd>僱主有執照的蓋章交</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>誰出錢就交誰的材料。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E7%88%B6%E6%AF%8D%E8%B3%87%E5%8A%A9"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>學生須提交父母的銀行流水和在職證明，要求與僱員相同。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "notary",
+    "title": "親屬公證",
+    "region": "親屬公證",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">滿十八歲 <i>Relationship certificate</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Relationship certificate</p><div class=\"ap-g\"><b>內容</b><dl><dt>對象</dt><dd>滿 18 歲、父母出錢</dd><dt>手續</dt><dd>公證加海牙認證</dd><dt>時間</dt><dd>提前兩個月辦</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>最容易漏、也最花時間的一項。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%A6%AA%E5%B1%AC%E5%85%AC%E8%AD%89"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>年滿 18 歲的學生另交經公證並附 Apostille 的親屬關係證明。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "self",
+    "title": "自費學生",
+    "region": "自費學生",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自己出錢 <i>Self-funded</i></span><span class=\"ap-v tbd\">視情況</span></p><p class=\"ap-en\">Self-funded</p><div class=\"ap-g\"><b>內容</b><dl><dt>流水</dt><dd>本人最近三個月</dd><dt>來源</dt><dd>獎學金、兼職、存款來源說明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只有一筆臨時大額存款不好解釋。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%87%AA%E8%B2%BB%E5%AD%B8%E7%94%9F"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>資金證明須為最近三個月銀行對帳單。來源說明屬補充材料。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "passport",
+    "title": "護照表格",
+    "region": "護照表格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Passport and form</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Passport and form</p><div class=\"ap-g\"><b>內容</b><dl><dt>護照</dt><dd>離境後仍有效三個月、簽發未滿十年、兩張空白頁</dd><dt>申請表</dt><dd>本人簽中文名，未成年由父母簽</dd><dt>照片</dt><dd>六個月內白底彩照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>表上的單位、電話要和證明一字不差。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%AD%B7%E7%85%A7%E8%A1%A8%E6%A0%BC"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單列明護照、申請表、近期白底彩照；護照須在離境後至少三個月有效、簽發不足十年、有兩張空白頁。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "trip",
+    "title": "機酒保險",
+    "region": "機酒保險",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Bookings and insurance</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Bookings and insurance</p><div class=\"ap-g\"><b>內容</b><dl><dt>機票</dt><dd>往返預訂單</dd><dt>住宿</dt><dd>覆蓋在申根區每一晚</dd><dt>行程</dt><dd>每天所在城市</dd><dt>保險</dt><dd>保額三萬歐元以上，全程有效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證沒下來前，先訂可退的。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%A9%9F%E9%85%92%E4%BF%9D%E9%9A%AA"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單要求往返機票預訂單、覆蓋整個停留期的住宿證明、逐日行程，以及保額至少三萬歐元的旅行醫療保險。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "funds",
+    "title": "戶口流水",
+    "region": "戶口流水",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Hukou and bank statement</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Hukou and bank statement</p><div class=\"ap-g\"><b>內容</b><dl><dt>流水</dt><dd>最近三個月，定期存款不算</dd><dt>戶口本</dt><dd>所有頁複印件，另附身份證</dd><dt>外籍</dt><dd>中國居留許可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>集體戶口一樣能申，交哪幾頁先問簽證中心。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%88%B6%E5%8F%A3%E6%B5%81%E6%B0%B4"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單要求最近三個月銀行對帳單（不收定期存款帳戶）、中國公民戶口本全部頁複印件、非中國公民的有效居留許可。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "fee",
+    "id": "help",
+    "title": "代辦費用",
+    "region": "代辦費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一口價 <i>Service fee</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">What the fee covers</p><div class=\"ap-g\"><b>包含</b><dl><dt>材料</dt><dd>清單、逐項核對、證明範本、行程表、申請表</dd><dt>遞簽</dt><dd>預約和錄指紋提醒</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>微信支付。不做假材料，不保證出簽，結果由領事館決定。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%BB%A3%E8%BE%A6%E8%B2%BB%E7%94%A8"
+    }
+   },
+   {
+    "tab": "fee",
+    "id": "official",
+    "title": "官方費用",
+    "region": "官方費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">另付官費 <i>Official fees</i></span><span class=\"ap-v tbd\">歐元計</span></p><p class=\"ap-en\">Paid to consulate and visa centre</p><div class=\"ap-g\"><b>簽證費</b><dl><dt>12 歲起</dt><dd>90 歐元</dd><dt>6 至 11 歲</dt><dd>45 歐元</dd><dt>6 歲以下</dt><dd>免費</dd></dl></div><div class=\"ap-g\"><b>另付</b><dl><dt>其他</dt><dd>服務費、保險、機票、酒店、公證認證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官費按遞件當日人民幣標準收。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AE%98%E6%96%B9%E8%B2%BB%E7%94%A8"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://eur-lex.europa.eu/eli/reg_del/2024/1415/oj/eng"
+    },
+    "more": "<h4>中文摘要</h4><p>歐盟 2024/1415 號授權條例：申根短期簽證費 90 歐元，6 歲至未滿 12 歲兒童 45 歐元；6 歲以下按簽證法免收。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://eur-lex.europa.eu/eli/reg_del/2024/1415/oj/eng\" target=\"_blank\" rel=\"noopener\">EUR-Lex：申根簽證費</a></li></ul>"
+   },
+   {
+    "tab": "fee",
+    "id": "time",
+    "title": "何時遞件",
+    "region": "何時遞件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">十五天起 <i>Timing</i></span><span class=\"ap-v ok\">早點約</span></p><p class=\"ap-en\">15 days to 6 months before</p><div class=\"ap-tags\"><span>先約號</span><span>一個月前</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>最早</dt><dd>出發前六個月</dd><dt>最晚</dt><dd>出發前十五天</dd><dt>審理</dt><dd>一般十五天，最長四十五天</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>簽證費</dt><dd>90 歐元，服務費另計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>旺季約號難，想五一走，年後就要開始約。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%BD%95%E6%99%82%E9%81%9E%E4%BB%B6"
+    },
+    "more": "<h4>中文摘要</h4><p>申請須在出發前六個月之內、最晚十五天前遞交；一般審理十五天，需要補件或詳細審查時可延長到四十五天。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en\" target=\"_blank\" rel=\"noopener\">歐盟委員會：申請申根簽證</a></li></ul>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
+    }
+   },
+   {
+    "tab": "pain",
+    "id": "pain-1",
+    "title": "快畢業了",
+    "region": "快畢業了",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%BF%AB%E7%95%A2%E6%A5%AD%E4%BA%86"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業和行程撞在一起</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>交畢業後去向：錄取、入職或考試通知</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有去向的，寫清回國安排。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-2",
+    "title": "休學期間",
+    "region": "休學期間",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%BC%91%E5%AD%B8%E6%9C%9F%E9%96%93"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">在讀身份暫停</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>附休學和復學日期證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>只交舊學生證不夠。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-3",
+    "title": "沒有流水",
+    "region": "沒有流水",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%B2%92%E6%9C%89%E6%B5%81%E6%B0%B4"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">自己名下沒什麼錢</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>用父母流水和在職證明加親屬公證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>父母臨時轉一大筆不如直接交父母流水。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-4",
+    "title": "公證太慢",
+    "region": "公證太慢",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%85%AC%E8%AD%89%E5%A4%AA%E6%85%A2"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">滿 18 歲認證趕不上</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>放假前兩三個月辦，趕不上就改期</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先辦公證，再約遞簽。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-5",
+    "title": "學校不開",
+    "region": "學校不開",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AD%B8%E6%A0%A1%E4%B8%8D%E9%96%8B"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">放假找不到人蓋章</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>學期結束前先開好，留出有效時間</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日期要蓋住整個行程。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-6",
+    "title": "畢業待業",
+    "region": "畢業待業",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E7%95%A2%E6%A5%AD%E5%BE%85%E6%A5%AD"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">畢業了還沒工作</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>按無業情形準備</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要再用學生身份遞。</p>"
+   }
+  ]
+ }
+}

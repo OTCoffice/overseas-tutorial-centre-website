@@ -1,0 +1,280 @@
+{
+ "slug": "schengen-retired",
+ "path": "/zh/services/schengen-retired/",
+ "name": "退休申根",
+ "en": "Schengen Visa for Retirees",
+ "titleZh": "退休申根材料清單｜退休人員，代辦 300 元｜海外督導 OTC",
+ "summaryZh": "退休人員申根要交什麼：退休證明、退休金流水、保險。代辦費 300 元人民幣或等值，官方簽證費另付。",
+ "parent": "/zh/services/schengen-visa/",
+ "shareImageZh": "/assets/social/schengen-retired-share-20270101.png",
+ "socialImageVersion": "v=20270101",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "退休申根",
+ "directory": {
+  "title": "退休申根",
+  "subtitle": "先看清身份，再備材料。",
+  "searchPlaceholder": "搜尋 身份、材料",
+  "groupTitle": "退休申根",
+  "tipLabel": "先說清楚",
+  "tip": "各國各領區清單略有不同，遞件前以當地簽證中心最新清單為準。",
+  "tabs": [
+   {
+    "id": "docs",
+    "label": "專屬材料"
+   },
+   {
+    "id": "pain",
+    "label": "常見難題"
+   },
+   {
+    "id": "base",
+    "label": "通用材料"
+   },
+   {
+    "id": "fee",
+    "label": "費用遞簽"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "docs",
+    "id": "pension",
+    "title": "退休證明",
+    "region": "退休證明",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Pension proof</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Pension proof</p><div class=\"ap-g\"><b>內容</b><dl><dt>退休證明</dt><dd>退休金證明</dd><dt>替代</dt><dd>其他固定收入證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>退休證和領款紀錄一起交更清楚。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E9%80%80%E4%BC%91%E8%AD%89%E6%98%8E"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>退休人士須提交退休金證明或其他固定收入證明。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "bank",
+    "title": "退休流水",
+    "region": "退休流水",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Pension account</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Pension account</p><div class=\"ap-g\"><b>內容</b><dl><dt>帳戶</dt><dd>退休金入帳的帳戶</dd><dt>時間</dt><dd>最近三個月</dd><dt>定期</dt><dd>不算</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不要臨時轉一大筆進去。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E9%80%80%E4%BC%91%E6%B5%81%E6%B0%B4"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>資金證明為最近三個月銀行對帳單，不收定期存款帳戶。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "insure",
+    "title": "高齡保險",
+    "region": "高齡保險",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Insurance</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Insurance</p><div class=\"ap-g\"><b>內容</b><dl><dt>保額</dt><dd>三萬歐元以上</dd><dt>年齡</dt><dd>看清投保上限</dd><dt>期間</dt><dd>蓋住整個行程</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先確認能買到保險，再訂機票。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E9%AB%98%E9%BD%A1%E4%BF%9D%E9%9A%AA"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>旅行醫療保險保額至少三萬歐元，覆蓋整個申根區和停留期。年齡上限由保險公司規定。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "docs",
+    "id": "kids",
+    "title": "子女出資",
+    "region": "子女出資",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">子女付費 <i>Family support</i></span><span class=\"ap-v tbd\">視情況</span></p><p class=\"ap-en\">Family support</p><div class=\"ap-g\"><b>內容</b><dl><dt>寫明</dt><dd>誰付費用</dd><dt>關係</dt><dd>親屬關係公證</dd><dt>流水</dt><dd>出資人最近三個月</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>能用自己退休金覆蓋的，材料最簡單。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AD%90%E5%A5%B3%E5%87%BA%E8%B3%87"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>旅遊清單對退休人士要求退休金或其他固定收入證明；由子女出資時附關係和資金材料屬常見做法。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "passport",
+    "title": "護照表格",
+    "region": "護照表格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Passport and form</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Passport and form</p><div class=\"ap-g\"><b>內容</b><dl><dt>護照</dt><dd>離境後仍有效三個月、簽發未滿十年、兩張空白頁</dd><dt>申請表</dt><dd>本人簽中文名，未成年由父母簽</dd><dt>照片</dt><dd>六個月內白底彩照</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>表上的單位、電話要和證明一字不差。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%AD%B7%E7%85%A7%E8%A1%A8%E6%A0%BC"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單列明護照、申請表、近期白底彩照；護照須在離境後至少三個月有效、簽發不足十年、有兩張空白頁。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "trip",
+    "title": "機酒保險",
+    "region": "機酒保險",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Bookings and insurance</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Bookings and insurance</p><div class=\"ap-g\"><b>內容</b><dl><dt>機票</dt><dd>往返預訂單</dd><dt>住宿</dt><dd>覆蓋在申根區每一晚</dd><dt>行程</dt><dd>每天所在城市</dd><dt>保險</dt><dd>保額三萬歐元以上，全程有效</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證沒下來前，先訂可退的。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%A9%9F%E9%85%92%E4%BF%9D%E9%9A%AA"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單要求往返機票預訂單、覆蓋整個停留期的住宿證明、逐日行程，以及保額至少三萬歐元的旅行醫療保險。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "base",
+    "id": "funds",
+    "title": "戶口流水",
+    "region": "戶口流水",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">要交 <i>Hukou and bank statement</i></span><span class=\"ap-v ok\">必交</span></p><p class=\"ap-en\">Hukou and bank statement</p><div class=\"ap-g\"><b>內容</b><dl><dt>流水</dt><dd>最近三個月，定期存款不算</dd><dt>戶口本</dt><dd>所有頁複印件，另附身份證</dd><dt>外籍</dt><dd>中國居留許可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>集體戶口一樣能申，交哪幾頁先問簽證中心。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%88%B6%E5%8F%A3%E6%B5%81%E6%B0%B4"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf"
+    },
+    "more": "<h4>中文摘要</h4><p>清單要求最近三個月銀行對帳單（不收定期存款帳戶）、中國公民戶口本全部頁複印件、非中國公民的有效居留許可。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://ambpechino.esteri.it/wp-content/uploads/2026/06/Checklist-for-Tourism.pdf\" target=\"_blank\" rel=\"noopener\">義大利駐華使館：旅遊簽證清單（2026 年 6 月）</a></li></ul>"
+   },
+   {
+    "tab": "fee",
+    "id": "help",
+    "title": "代辦費用",
+    "region": "代辦費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">一口價 <i>Service fee</i></span><span class=\"ap-v ok\">300 元</span></p><p class=\"ap-en\">What the fee covers</p><div class=\"ap-g\"><b>包含</b><dl><dt>材料</dt><dd>清單、逐項核對、證明範本、行程表、申請表</dd><dt>遞簽</dt><dd>預約和錄指紋提醒</dd></dl></div><div class=\"ap-g\"><b>代價</b><dl><dt>代辦費</dt><dd class=\"ap-fee\">300 元人民幣或等值</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>微信支付。不做假材料，不保證出簽，結果由領事館決定。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%BB%A3%E8%BE%A6%E8%B2%BB%E7%94%A8"
+    }
+   },
+   {
+    "tab": "fee",
+    "id": "official",
+    "title": "官方費用",
+    "region": "官方費用",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">另付官費 <i>Official fees</i></span><span class=\"ap-v tbd\">歐元計</span></p><p class=\"ap-en\">Paid to consulate and visa centre</p><div class=\"ap-g\"><b>簽證費</b><dl><dt>12 歲起</dt><dd>90 歐元</dd><dt>6 至 11 歲</dt><dd>45 歐元</dd><dt>6 歲以下</dt><dd>免費</dd></dl></div><div class=\"ap-g\"><b>另付</b><dl><dt>其他</dt><dd>服務費、保險、機票、酒店、公證認證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>官費按遞件當日人民幣標準收。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AE%98%E6%96%B9%E8%B2%BB%E7%94%A8"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://eur-lex.europa.eu/eli/reg_del/2024/1415/oj/eng"
+    },
+    "more": "<h4>中文摘要</h4><p>歐盟 2024/1415 號授權條例：申根短期簽證費 90 歐元，6 歲至未滿 12 歲兒童 45 歐元；6 歲以下按簽證法免收。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。</p><ul><li><a href=\"https://eur-lex.europa.eu/eli/reg_del/2024/1415/oj/eng\" target=\"_blank\" rel=\"noopener\">EUR-Lex：申根簽證費</a></li></ul>"
+   },
+   {
+    "tab": "fee",
+    "id": "time",
+    "title": "何時遞件",
+    "region": "何時遞件",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">十五天起 <i>Timing</i></span><span class=\"ap-v ok\">早點約</span></p><p class=\"ap-en\">15 days to 6 months before</p><div class=\"ap-tags\"><span>先約號</span><span>一個月前</span></div><div class=\"ap-g\"><b>時間</b><dl><dt>最早</dt><dd>出發前六個月</dd><dt>最晚</dt><dd>出發前十五天</dd><dt>審理</dt><dd>一般十五天，最長四十五天</dd></dl></div><div class=\"ap-g\"><b>費用</b><dl><dt>簽證費</dt><dd>90 歐元，服務費另計</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>旺季約號難，想五一走，年後就要開始約。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%BD%95%E6%99%82%E9%81%9E%E4%BB%B6"
+    },
+    "more": "<h4>中文摘要</h4><p>申請須在出發前六個月之內、最晚十五天前遞交；一般審理十五天，需要補件或詳細審查時可延長到四十五天。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-25。</p><ul><li><a href=\"https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en\" target=\"_blank\" rel=\"noopener\">歐盟委員會：申請申根簽證</a></li></ul>",
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/applying-schengen-visa_en"
+    }
+   },
+   {
+    "tab": "pain",
+    "id": "pain-1",
+    "title": "年紀太大",
+    "region": "年紀太大",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%B9%B4%E7%B4%80%E5%A4%AA%E5%A4%A7"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">保險公司不接</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>先找可承保高齡的申根保險</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>買不到保險就遞不了。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-2",
+    "title": "身體狀況",
+    "region": "身體狀況",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E8%BA%AB%E9%AB%94%E7%8B%80%E6%B3%81"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">有慢性病</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>看清保險除外條款，帶足藥和處方</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>既往病症常常不賠。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-3",
+    "title": "沒退休金",
+    "region": "沒退休金",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E6%B2%92%E9%80%80%E4%BC%91%E9%87%91"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">只有子女供養</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>附親屬關係和子女收入、流水</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>如實寫，不要造退休證明。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-4",
+    "title": "不會填表",
+    "region": "不會填表",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E4%B8%8D%E6%9C%83%E5%A1%AB%E8%A1%A8"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">不懂外文、不會約號</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>由子女或代辦協助，簽名本人簽</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>指紋和簽名要本人完成。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-5",
+    "title": "退而不休",
+    "region": "退而不休",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E9%80%80%E8%80%8C%E4%B8%8D%E4%BC%91"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">返聘或還在做事</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>退休證明加現單位證明</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>兩種身份寫一致。</p>"
+   },
+   {
+    "tab": "pain",
+    "id": "pain-6",
+    "title": "子女在歐",
+    "region": "子女在歐",
+    "chips": [],
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%AB%AE%E8%A9%A2%E7%94%B3%E6%A0%B9%E7%B0%BD%E8%AD%89%EF%BC%9A%E5%AD%90%E5%A5%B3%E5%9C%A8%E6%AD%90"
+    },
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">其實是去探親</span><span class=\"ap-v tbd\">難題</span></p><p class=\"ap-en\">Common problem</p><div class=\"ap-g\"><b>怎麼辦</b><dl><dt>做法</dt><dd>按探親遞，交邀請函和關係公證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>用旅遊理由住子女家容易對不上。</p>"
+   }
+  ]
+ }
+}
