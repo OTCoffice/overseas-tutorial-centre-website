@@ -1,5 +1,7 @@
 # Cloudflare production hosting
 
+固定操作規範：[docs/CLOUDFLARE-OPERATIONS.md](../docs/CLOUDFLARE-OPERATIONS.md)。所有更新均須先確認免費額度，透過現有 Git 自動部署，完成線上驗收、核對 Vercel 無新增建置並保留回滾記錄；不需使用者再次提醒。本文件只補充 runtime 技術細節，舊的手動發布／回滾描述以固定規範為準。
+
 Production: `otc-portal-free`, account `d64f2af38813ad4f4c2f61fc426cf471`.
 The apex, www and otc routes serve this Worker; alias hosts redirect to the apex through the zone canonical redirect rule. Keep mail DNS and strict TLS unchanged.
 
@@ -9,6 +11,6 @@ Publish by pushing to main; do not also deploy manually (a manual upload of olde
 
 Bindings: ASSETS, OTC_WORKER_VERSION (version_metadata), REGISTRATION_WORKFLOW -> otc-free-registration / RegistrationWorkflow, DEADLINE_WORKFLOW -> otc-free-deadline / DeadlineWorkflow. Compatibility date 2026-12-31; flags nodejs_compat and nodejs_compat_populate_process_env. Workers.dev and previews disabled in production.
 
-Deploy the full Worker with secrets, update both managed Workflow definitions to the new script, then deploy the same Worker again so bindings capture the new Workflow versions. Definition updates alone do not update the version pinned by existing Worker bindings. Default workflow retries, deadline sleep and idempotency must be preserved. The optional notification sink is restricted to the named isolated QA database and preview mode; never add the staging sink flag to production.
+Normal releases use the existing automatic Wrangler deployment. When changing workflows, verify that the new Worker bindings actually use the updated Workflow versions; definition updates alone do not update versions pinned by existing bindings. For an exceptional authorized API maintenance deployment, preserve the complete environment, synchronize the definitions, and refresh bindings in a coordinated deployment; never overwrite newer Git releases with an old manual bundle. Preserve workflow retries, deadline sleep and idempotency. The optional notification sink is restricted to the named isolated QA database and preview mode; never add the staging sink flag to production.
 
-Verify public routes, production anonymous API permission boundaries, isolated authenticated role tests, static checksums, redirects, TLS and mail DNS after each release. Preserve the Vercel historical deployment until rollback is no longer needed. Current DNS origin targets are retained solely for rollback; active Worker routes handle production traffic. Roll back by removing only the three OTC Worker routes and the newly created canonical alias ruleset, then restoring the www/otc DNS proxy flags to their recorded previous values. Full records and exact IDs are in the migration output backup, not this repository. Do not delete Neon or Resend marketplace integrations when managing Vercel billing.
+After each release, verify public routes, production anonymous permission boundaries and changed functionality, plus isolated authenticated role tests when the backend changes. Check content, redirects, TLS, mail DNS and absence of new Vercel builds. Prefer rollback to a verified Cloudflare version, pausing Builds if necessary. DNS/origin rollback to historical Vercel is an emergency fallback only: follow the fixed operations document and exact migration backup IDs, check Hobby limitations, and do not trigger a new Vercel build. Do not delete Neon or Resend integrations or historical data.

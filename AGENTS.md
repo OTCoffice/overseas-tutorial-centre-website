@@ -1,5 +1,20 @@
 # OTC website publishing instructions
 
+## 固定發布規範：Cloudflare 免費部署（2027-01-01 使用者確認）
+
+所有網站更新、發布、驗收及回滾，先讀並遵守 [Cloudflare 操作規範](docs/CLOUDFLARE-OPERATIONS.md)。這是持續有效的專案要求，不需使用者每次提醒；其他文件中的舊 Vercel 發布步驟不得沿用。
+
+- 正常發布只推送 GitHub `main`，由 Cloudflare Workers Builds 自動建置、測試及部署至 `otc-portal-free`。不要另外執行 Vercel deploy、建立 Vercel deploy hook，或手動上傳舊成品覆蓋新的 Cloudflare 部署。
+- 永久保留 `vercel.json` 的 `git.deploymentEnabled: false`，Vercel 保持 Hobby。每次更新前後確認沒有新增 Vercel 建置；不能只以 Git push 成功宣稱網站已上線。
+- Cloudflare Workers／Workflows／Builds 保持 Free。先核對相關免費額度及超額付費狀態；額度不足或無法確認零新增費用時，停止需要消耗額度的步驟、保存工作並說明具體阻礙。不要購買、升級、開啟按量付費或自動儲值。
+- 更新前記錄基準提交、目前成功的 Cloudflare 版本、路由／設定變更及回滾版本；保留並行內容和最新共用頁腳，不 force-push，不盲目還原整份舊設定。
+- 更新後確認該提交的 Cloudflare 建置 Ready、正式版本接收流量，驗證根域名、www、otc 的 HTTPS／轉址及修改過的頁面／功能；維持 strict TLS，保留郵件 MX/TXT。
+- 登入、權限、私有檔案、工作流或付款程式有改動時，加做相關隔離帳戶驗收；不更改真實客戶帳戶、不發起真實付款。純文案／規範更新按影響範圍檢查，不重跑有外部副作用的測試。
+- 真實測試郵件必須有明確收件人與封數授權，先確認免費額度及超額付費關閉，再以新防重複識別碼寄送並查詢送達；不把舊郵件 delivered 當作新郵件測試。AI 語音／生成未確認免費額度前維持停用。
+- 密鑰只留在 Cloudflare Secrets 或既有安全儲存；不得顯示、寫入 Git、靜態網站、建置日誌或備份包。隔離測試完成後移除臨時寄信憑據並恢復模擬寄信。
+- 回滾優先使用 Cloudflare 已驗證的歷史版本，必要時暫停 Cloudflare Builds 防止覆蓋；不以新 Vercel 建置或重新開通 Pro 作為例行回滾。
+- 每次交付保存提交、建置／版本、驗收範圍與結果、Vercel 無新增建置及費用狀態、備份／回滾位置。未測、失敗或刻意停用項目要明列，不宣稱所有生產功能均已端到端測試。
+
 ## 官網目錄與上下級連結（2026-12-21）
 
 新增網頁、卡片、頁首捷徑或篩選按鈕前，核對既有的上一級、同層分類和下級入口。同一排只用一種分類標準。地區、學科、學歷、申請條件、比較資料及委託服務分區呈現。院校或單一專題放入所屬分類，其他位置需要引用時連回同一內容，避免重複計數。
