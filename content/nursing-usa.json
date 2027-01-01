@@ -7,7 +7,7 @@
   "summaryZh": "美國護理課程、入學與語言要求、海外護士資格認可、就業居留銜接、申請材料及費用。按尚未持證或已有護士資格選擇準備方向。",
   "hero": "護理留學・護士註冊・就業居留",
   "sub": "課程・註冊・就業",
-  "updated": "2026-12-04",
+  "updated": "2027-01-01",
   "shareImageZh": "/assets/social/nursing-usa-share-20261126.png",
   "socialImageVersion": "v=20261126",
   "socialImageWidth": 1200,
@@ -90,6 +90,57 @@
         "desc": "<p>Direct-entry MSN 給非護理學士唸，畢業可考 NCLEX-RN；國際生名額、先修課及能否辦學生身分逐校核對。</p>",
         "group": "course",
         "id": "direct-entry"
+      },
+      {
+        "tab": "study",
+        "title": "社區學院",
+        "region": "美國護理",
+        "desc": "<p>社區學院的護理副學士（ADN／ASN）約2至3年，畢業同樣能考 NCLEX-RN，是取得 RN 較省學費的路線；先修科目、排隊與錄取名額各校不同。</p>",
+        "group": "course",
+        "id": "adn",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+        },
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        },
+        "more": "<p>社區學院的護理副學士（ADN／ASN）約2至3年，畢業同樣能考 NCLEX-RN，是取得 RN 較省學費的路線；先修科目、排隊與錄取名額各校不同。</p><p>資料來源：美國勞工統計局 Occupational Outlook Handbook。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "study",
+        "title": "銜接學士",
+        "region": "美國護理",
+        "desc": "<p>持 ADN、ASN 或文憑的註冊護士，能修讀 RN-to-BSN 課程補學士學位；部分僱主（尤其醫院）要求學士。</p>",
+        "group": "course",
+        "id": "rn-bsn",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+        },
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        },
+        "more": "<p>持 ADN、ASN 或文憑的註冊護士，能修讀 RN-to-BSN 課程補學士學位；部分僱主（尤其醫院）要求學士。</p><p>資料來源：美國勞工統計局 Occupational Outlook Handbook。核對日期：2027-01-01。以官方最新公告為準。</p>"
+      },
+      {
+        "tab": "study",
+        "title": "聯邦資助",
+        "region": "美國護理",
+        "desc": "<p>美國公民（含雙重國籍者）讀認可課程，能填 FAFSA 申請聯邦學生資助；州內學費另看各州居住年限規定，回美不久未必即時適用。</p>",
+        "group": "course",
+        "id": "fafsa",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://studentaid.gov/understand-aid/eligibility/requirements"
+        },
+        "secondary": {
+          "label": "立即諮詢",
+          "href": "#contact"
+        },
+        "more": "<p>美國公民（含雙重國籍者）讀認可課程，能填 FAFSA 申請聯邦學生資助；州內學費另看各州居住年限規定，回美不久未必即時適用。</p><p>資料來源：美國聯邦學生資助署。核對日期：2027-01-01。以官方最新公告為準。</p>"
       },
       {
         "tab": "study",
@@ -415,7 +466,7 @@
     ]
   },
   "review": {
-    "date": "2026-11-26",
+    "date": "2027-01-01",
     "peerReferences": [
       {
         "url": "https://gostudyin.com/study-in-uk/popular-courses/nursing/",
@@ -450,6 +501,14 @@
       {
         "label": "就業移民",
         "url": "https://www.uscis.gov/working-in-the-united-states"
+      },
+      {
+        "label": "RN 學歷路線",
+        "url": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+      },
+      {
+        "label": "聯邦資助資格",
+        "url": "https://studentaid.gov/understand-aid/eligibility/requirements"
       }
     ],
     "removed": "刪除通用空泛段落、重複聯絡框及過時未重核費用；留學、註冊與工作居留分開銜接。"
