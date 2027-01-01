@@ -112,3 +112,15 @@ test('School types, destinations and parent visas stay at separate levels',()=>{
     else assert.ok(page(target).includes('href="'+visa+'#parent-visa"'));
   }
 });
+
+test('Every staged standard footer uses canonical credentials and approved compact typography',()=>{
+  const sync=require('../lib/navigation/credentials.cjs');
+  for(const url of files){
+    const html=page(url);
+    if(!/<footer\b[^>]*class="[^"]*\bsite-footer\b[^"]*"[^>]*>/i.test(html)||!html.includes('class="footer-legal"'))continue;
+    assert.equal((html.match(/class="footer-creds"/g)||[]).length,1,url);
+    assert.equal((html.match(/id="otc-footer-credentials-layout"/g)||[]).length,1,url);
+    assert.equal((html.match(/class="creds-item"/g)||[]).length,11,url);
+    assert.equal(sync(html),html,url);
+  }
+});

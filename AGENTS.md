@@ -213,3 +213,10 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 ## 考務代辦例外（2026-12-26 使用者確認）
 
 `/zh/services/exam-registration/`（考務代辦，上級為政務代辦）代報名費直接標「£10」，每人每場，官方考費另付；不套用「評估報價」。只代報名，不代考、不保分；規定只能本人報名的考試（如托福）寫「陪同本人操作」。
+
+## 共用 Footer 證書區（2027-01-01 使用者確認）
+
+- 唯一資料與樣式來源為 `lib/navigation/credentials.cjs`，正式資格與已完成培訓分組，11px、400 常規細字、左對齊，培訓不顯示時數、不冒充正式資格。不得另造舊版 HTML、CSS 或第二份名單。
+- 新頁由 `site.js` 共用 `renderCredentials(locale)` 及同一樣式；本地預覽及發布後處理亦使用該模組。發佈時最後統一所有標準 footer（含非 index HTML），不碰無共用 footer 的登入／管理工具。
+- 只有在有已核實證據時才更新共用名單。需要同步靜態檔時執行 `node scripts/sync-footer-creds.cjs [路徑片段]`；舊 `python3 scripts/apply-footer-creds.py` 只是相同工具的相容入口，不能覆蓋新版。
+- 回歸檢查：`node --test tests/footer-credentials.test.cjs`；正式全站生成後 `node --test tests/site-navigation.test.cjs`。任何分支同步須保留尚未提交的其他改動，不可強制覆蓋。
