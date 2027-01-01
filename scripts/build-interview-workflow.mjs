@@ -16,7 +16,7 @@ await mkdir('lib/generated',{recursive:true});
 await new InterviewWorkflowBuilder({workingDir:process.cwd(),dirs:['workflows'],watch:false,clientBundlePath:resolve('lib/generated/interview-client.mjs'),sourcemap:false,discoverWorkflowsInNodeModules:false}).build();
 
 // Stage the existing static site without publishing backend source or dependencies.
-const excluded=new Set(['public','node_modules','api','lib','db','scripts','workflows','tests','docs','AGENTS.md','README.md','package.json','package-lock.json','vercel.json','generate-site.js','build_university_capability_statement.py']);
+const excluded=new Set(['public','cloudflare','node_modules','api','lib','db','scripts','workflows','tests','docs','AGENTS.md','README.md','package.json','package-lock.json','vercel.json','generate-site.js','build_university_capability_statement.py']);
 await rm('public',{recursive:true,force:true});await mkdir('public');
 for(const entry of await readdir('.')){
  if(entry.startsWith('.')||excluded.has(entry))continue;
