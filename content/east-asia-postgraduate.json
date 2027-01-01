@@ -2,8 +2,8 @@
  "slug": "east-asia-postgraduate",
  "name": "東亞研究",
  "sub": "碩士與博士項目｜英國・北美・歐洲・亞太",
- "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 85 個，列課程原名、官網，已核對者附學費與要求。",
- "summaryZh": "東亞研究碩士博士項目 85 個：英國、北美、歐洲、亞太。",
+ "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 104 個，列課程原名、官網，已核對者附學費與要求。",
+ "summaryZh": "東亞研究碩士博士項目 104 個：英國、北美、歐洲、亞太。",
  "audience": "想讀東亞研究、中國研究、日本研究、韓國研究碩士或博士的同學。",
  "items": [
   [
@@ -32,14 +32,14 @@
  "thirdPartyCosts": "學校申請費、語言考試、成績認證及翻譯等第三方費用由學生自付。",
  "outcomes": "OTC 不保證錄取；學費、截止日、入學要求以各校當年官網為準。",
  "path": "/zh/services/east-asia-postgraduate/",
- "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 85 個｜海外督導 OTC",
+ "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 104 個｜海外督導 OTC",
  "shareImageZh": "/assets/social/east-asia-postgraduate-share-20270101.png",
  "socialImageVersion": "v=20270101-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "updated": "2027-01-01",
- "intro": "收錄 85 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用法語、荷蘭語、德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
+ "intro": "收錄 104 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用法語、荷蘭語、德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
  "groups": [
   {
    "id": "oxc",
@@ -1592,7 +1592,7 @@
     "zh": "愛丁堡大學",
     "en": "The University of Edinburgh",
     "loc": "愛丁堡 Edinburgh｜蘇格蘭 Scotland",
-    "prog": "Chinese PhD / MSc by Research",
+    "prog": "Chinese PhD / MSc by Research ／ Japanese PhD / MSc by Research",
     "fee": "以官網為準",
     "len": "以官網為準",
     "req": "以官網為準",
@@ -1612,33 +1612,13 @@
     "zh": "愛丁堡大學",
     "en": "The University of Edinburgh",
     "loc": "愛丁堡 Edinburgh｜蘇格蘭 Scotland",
-    "prog": "Japanese PhD / MSc by Research",
-    "fee": "以官網為準",
-    "len": "以官網為準",
-    "req": "以官網為準",
-    "tag": "碩博",
-    "href": "https://www.ed.ac.uk/literatures-languages-cultures/asian-studies",
-    "id": "eas-74"
-   }
-  ],
-  [
-   "英國",
-   "愛丁堡",
-   "愛丁堡",
-   "",
-   {
-    "mini": true,
-    "group": "ukx",
-    "zh": "愛丁堡大學",
-    "en": "The University of Edinburgh",
-    "loc": "愛丁堡 Edinburgh｜蘇格蘭 Scotland",
     "prog": "Korean Studies MSc by Research",
     "fee": "以官網為準",
     "len": "1年",
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://study.ed.ac.uk/programmes/postgraduate-research/974-korean-studies",
-    "id": "eas-75"
+    "id": "eas-74"
    }
   ],
   [
@@ -1658,7 +1638,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://phd.leeds.ac.uk/research-area/172-languages-cultures-and-societies",
-    "id": "eas-76"
+    "id": "eas-75"
    }
   ],
   [
@@ -1678,7 +1658,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08014/phd-east-asian-studies/",
-    "id": "eas-77"
+    "id": "eas-76"
    }
   ],
   [
@@ -1698,7 +1678,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/06087/phd-chinese-studies/",
-    "id": "eas-78"
+    "id": "eas-77"
    }
   ],
   [
@@ -1718,7 +1698,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/06905/phd-japanese-studies/",
-    "id": "eas-79"
+    "id": "eas-78"
    }
   ],
   [
@@ -1738,7 +1718,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.bristol.ac.uk/study/postgraduate/research/east-asian-studies/",
-    "id": "eas-80"
+    "id": "eas-79"
    }
   ],
   [
@@ -1758,7 +1738,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.durham.ac.uk/departments/academic/modern-languages-cultures/undergraduate-study/language-areas/chinese-studies/",
-    "id": "eas-81"
+    "id": "eas-80"
    }
   ],
   [
@@ -1778,7 +1758,7 @@
     "req": "2:1，一般需碩士",
     "tag": "博士",
     "href": "https://www.nottingham.ac.uk/pgstudy/course/research/modern-languages-and-culture-phd",
-    "id": "eas-82"
+    "id": "eas-81"
    }
   ],
   [
@@ -1798,7 +1778,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.gla.ac.uk/postgraduate/research/chinese-studies/",
-    "id": "eas-83"
+    "id": "eas-82"
    }
   ],
   [
@@ -1818,7 +1798,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.st-andrews.ac.uk/modern-languages/subjects/chinese/",
-    "id": "eas-84"
+    "id": "eas-83"
    }
   ],
   [
@@ -1838,7 +1818,407 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.sainsbury-institute.org/teaching/ma-in-interdisciplinary-japanese-studies",
+    "id": "eas-84"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Chinese Studies and Intensive Language",
+    "fee": "£26,330／年",
+    "len": "2年",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-chinese-studies-and-intensive-language",
     "id": "eas-85"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Korean Studies and Intensive Language",
+    "fee": "£26,330／年",
+    "len": "2年",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-korean-studies-and-intensive-language",
+    "id": "eas-86"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA History of Art and Archaeology of East Asia",
+    "fee": "£26,330",
+    "len": "1年",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-history-art-and-archaeology-east-asia",
+    "id": "eas-87"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA History of Art and Archaeology of East Asia and Intensive Language",
+    "fee": "£25,320／年",
+    "len": "2年",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-history-art-and-archaeology-east-asia-and-intensive-language",
+    "id": "eas-88"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA (discipline) and Intensive Language (Chinese)",
+    "fee": "以官網為準",
+    "len": "2年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-and-intensive-language-chinese",
+    "id": "eas-89"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Translation and Intercultural Studies (Chinese / Japanese / Korean)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-translation-and-intercultural-studies",
+    "id": "eas-90"
+   }
+  ],
+  [
+   "英國",
+   "倫敦政經",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦政治經濟學院",
+    "en": "The London School of Economics and Political Science",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "LSE-PKU Double Degree in MSc International Affairs",
+    "fee": "以官網為準",
+    "len": "2年（北大＋倫敦政經）",
+    "req": "2027年3月22日截止",
+    "tag": "碩士",
+    "href": "https://www.lse.ac.uk/study-at-lse/graduate/lse-pku-double-degree-in-msc-international-affairs",
+    "id": "eas-91"
+   }
+  ],
+  [
+   "英國",
+   "倫敦政經",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦政治經濟學院",
+    "en": "The London School of Economics and Political Science",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "LSE-Fudan Double Degree, Global Political Economy of China and Europe",
+    "fee": "首年 £32,000（2027-28）",
+    "len": "2年（倫敦政經＋復旦）",
+    "req": "隨到隨審",
+    "tag": "碩士",
+    "href": "https://www.lse.ac.uk/study-at-lse/graduate/lse-fudan-double-degree-in-the-global-political-economy-of-china-and-europe",
+    "id": "eas-92"
+   }
+  ],
+  [
+   "英國",
+   "伯貝克",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "lon",
+    "zh": "倫敦大學伯貝克學院",
+    "en": "Birkbeck, University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Modern Languages and Comparative Literatures (Japanese) / Japanese MPhil/PhD",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.bbk.ac.uk/school/creative-arts-culture-and-communication/japanese",
+    "id": "eas-93"
+   }
+  ],
+  [
+   "英國",
+   "牛津",
+   "牛津",
+   "",
+   {
+    "mini": true,
+    "group": "oxc",
+    "zh": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford｜英格蘭 England",
+    "prog": "MSc in Contemporary Chinese Studies",
+    "fee": "以官網為準",
+    "len": "9個月",
+    "req": "2027年1月26日截止",
+    "tag": "碩士",
+    "href": "https://www.ox.ac.uk/admissions/graduate/courses/msc-contemporary-chinese-studies",
+    "id": "eas-94"
+   }
+  ],
+  [
+   "英國",
+   "牛津",
+   "牛津",
+   "",
+   {
+    "mini": true,
+    "group": "oxc",
+    "zh": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford｜英格蘭 England",
+    "prog": "MSt in Traditional China",
+    "fee": "以官網為準",
+    "len": "9個月",
+    "req": "2027年1月5日截止",
+    "tag": "碩士",
+    "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-traditional-china",
+    "id": "eas-95"
+   }
+  ],
+  [
+   "英國",
+   "牛津",
+   "牛津",
+   "",
+   {
+    "mini": true,
+    "group": "oxc",
+    "zh": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford｜英格蘭 England",
+    "prog": "MSt in Korean Studies",
+    "fee": "以官網為準",
+    "len": "9個月",
+    "req": "2027年1月5日截止",
+    "tag": "碩士",
+    "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-korean-studies",
+    "id": "eas-96"
+   }
+  ],
+  [
+   "英國",
+   "牛津",
+   "牛津",
+   "",
+   {
+    "mini": true,
+    "group": "oxc",
+    "zh": "牛津大學",
+    "en": "University of Oxford",
+    "loc": "牛津 Oxford｜英格蘭 England",
+    "prog": "MSt in Asian and Middle Eastern Studies (Chinese / Japanese)",
+    "fee": "£46,350（2027-28）",
+    "len": "9個月",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-asian-and-middle-eastern-studies",
+    "id": "eas-97"
+   }
+  ],
+  [
+   "英國",
+   "劍橋",
+   "劍橋",
+   "",
+   {
+    "mini": true,
+    "group": "oxc",
+    "zh": "劍橋大學",
+    "en": "University of Cambridge",
+    "loc": "劍橋 Cambridge｜英格蘭 England",
+    "prog": "MPhil AMES by Research (Chinese Studies)",
+    "fee": "以官網為準",
+    "len": "1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchr",
+    "id": "eas-98"
+   }
+  ],
+  [
+   "英國",
+   "紐卡素",
+   "紐卡素",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "紐卡素大學",
+    "en": "Newcastle University",
+    "loc": "紐卡素 Newcastle｜英格蘭 England",
+    "prog": "Japanese Studies MLitt",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.ncl.ac.uk/postgraduate/degrees/7823f/",
+    "id": "eas-99"
+   }
+  ],
+  [
+   "英國",
+   "紐卡素",
+   "紐卡素",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "紐卡素大學",
+    "en": "Newcastle University",
+    "loc": "紐卡素 Newcastle｜英格蘭 England",
+    "prog": "Modern Languages MPhil / PhD (Chinese, Japanese)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.ncl.ac.uk/sml/study-with-us/postgraduate/research/",
+    "id": "eas-100"
+   }
+  ],
+  [
+   "英國",
+   "利物浦",
+   "利物浦",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "利物浦大學",
+    "en": "University of Liverpool",
+    "loc": "利物浦 Liverpool｜英格蘭 England",
+    "prog": "MRes Modern Languages and Cultures (Chinese Studies)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.liverpool.ac.uk/languages-cultures-and-film/study/subjects/chinese/",
+    "id": "eas-101"
+   }
+  ],
+  [
+   "英國",
+   "蘭開夏",
+   "普雷斯頓",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "蘭開夏大學",
+    "en": "University of Lancashire",
+    "loc": "普雷斯頓 Preston｜英格蘭 England",
+    "prog": "North Korean Studies MA by Research / PhD",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://www.lancashire.ac.uk/subjects/languages",
+    "id": "eas-102"
+   }
+  ],
+  [
+   "英國",
+   "聖三一",
+   "斯旺西",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "威爾士三一聖大衛大學",
+    "en": "University of Wales Trinity Saint David",
+    "loc": "威爾士 Wales",
+    "prog": "MA Chinese Buddhist Textual Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.uwtsd.ac.uk/programme-courses/postgraduate-pgce/history-and-archaeology/chinese-buddhist-textual-studies-full",
+    "id": "eas-103"
+   }
+  ],
+  [
+   "英國",
+   "聖三一",
+   "斯旺西",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "威爾士三一聖大衛大學",
+    "en": "University of Wales Trinity Saint David",
+    "loc": "威爾士 Wales",
+    "prog": "MA Confucian Classical Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.uwtsd.ac.uk/sinology",
+    "id": "eas-104"
    }
   ]
  ]
