@@ -1,0 +1,20 @@
+// 生產環境自動部署設定（對照 cloudflare/README.md）。密鑰保留在 Cloudflare，不寫入倉庫。
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "otc-portal-free",
+  "account_id": "d64f2af38813ad4f4c2f61fc426cf471",
+  "main": "cloudflare/dist/worker.mjs",
+  "no_bundle": true,
+  "rules": [{ "type": "ESModule", "globs": ["**/*.mjs"] }],
+  "compatibility_date": "2026-12-31",
+  "compatibility_flags": ["nodejs_compat", "nodejs_compat_populate_process_env"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "keep_vars": true,
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/.well-known/workflow/*"] },
+  "version_metadata": { "binding": "OTC_WORKER_VERSION" },
+  "workflows": [
+    { "name": "otc-free-registration", "binding": "REGISTRATION_WORKFLOW", "class_name": "RegistrationWorkflow" },
+    { "name": "otc-free-deadline", "binding": "DEADLINE_WORKFLOW", "class_name": "DeadlineWorkflow" }
+  ]
+}
