@@ -17,6 +17,8 @@
 
 `vercel.json` 仍是既有轉址、rewrite 和 header 的資料來源；保留它不代表使用 Vercel 發布。不可刪除此檔，亦不可將其中的自動部署旗標改回 true。
 
+2027-01-01 跳轉循環修復：舊 bulk redirect 曾令根域名永久跳到 www，訪客瀏覽器留有快取，與 www→根域名形成循環。Redirect Rules 第 1 條「OTC stale-cache loop breaker」把無查詢字串的 www／otc 請求以 307 轉到根域名並加 `?from=www`；首頁 `otc-redirect-repair` 腳本清掉舊快取。兩者保留，不要新增任何根域名→www 的跳轉。
+
 ## 更新前
 
 1. 讀 `AGENTS.md`、本規範及相關內容／功能規則；取得最新 `main`，檢查工作目錄，保留其他人的未提交內容與並行更新。不要 force-push。
