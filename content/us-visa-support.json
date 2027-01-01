@@ -617,7 +617,17 @@
         "title": "真實紀錄",
         "desc": "<p>按受理地要求整理收入、儲蓄、資助與合理支出，能說明大額款項來源。不要短期借款製造餘額、買流水或編造在職證明；OTC 不提供材料造假或統一通過話術。</p>"
       },
-      {"id": "b2-working", "tab": "b2", "region": "赴美目的", "title": "在職旅簽", "desc": "<p>旅遊簽不要求先取得執業資格。實習、剛入職的申請人（如實習律師）重點證明回國約束：單位在職或實習證明連准假信、收入流水、行程、資金及出境紀錄。移民簽面談暫停不影響旅遊簽。</p>", "primary": {"label": "官方說明 →", "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"}},
+      {
+        "id": "b2-working",
+        "tab": "b2",
+        "region": "赴美目的",
+        "title": "在職旅簽",
+        "desc": "<p>旅遊簽不要求先取得執業資格。實習、剛入職的申請人（如實習律師）重點證明回國約束：單位在職或實習證明連准假信、收入流水、行程、資金及出境紀錄。移民簽面談暫停不影響旅遊簽。</p>",
+        "primary": {
+          "label": "官方說明 →",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visitor.html"
+        }
+      },
       {
         "id": "b2-1",
         "tab": "b2",
@@ -808,6 +818,18 @@
         "primary": {
           "label": "官方說明 →",
           "href": "https://travel.state.gov/content/travel/en/us-visas/study/student-visa.html"
+        }
+      },
+      {
+        "id": "apply-ds160-freelance",
+        "tab": "docs",
+        "region": "申請材料",
+        "title": "自由職業",
+        "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">工作欄怎麼填 <i>DS-160 work section</i></span><span class=\"ap-v tbd\">如實填</span></p><p class=\"ap-en\">Freelancer and multiple jobs</p><div class=\"ap-tags\"><span>按主業</span><span>寫自僱</span><span>在美不接工</span></div><div class=\"ap-g\"><b>填表思路</b><dl><dt>職業</dt><dd>按收入和時間最多的本行選；清單沒有對應項才選 Other 並說明</dd><dt>僱主</dt><dd class=\"ap-fee\">自僱寫登記的商號，沒有就寫 Self-employed</dd><dt>多家機構</dt><dd class=\"ap-yes\">當前欄填主要一份，其他在工作說明裡簡述</dd><dt>在美期間</dt><dd class=\"ap-no\">旅遊簽不在美國接工作，包括遠程</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>表格、收入證明和面談說法要對得上。</p>",
+        "more": "<p>當前工作欄只有一組僱主資料。主業填在這一組，其他身分在工作說明中如實寫明；每月收入按平均數填，並能用入帳紀錄、合約或報稅資料解釋。以前的工作按表格提問另填。表格版面以填表當日官網為準。</p><p class=\"cd-src\">來源：美國國務院 DS-160 說明及公開填表經驗整理。中文摘要，非官方譯文；核對日期 2027-01-01。能否獲簽由簽證官決定。</p>",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms/ds-160-online-nonimmigrant-visa-application.html"
         }
       },
       {
