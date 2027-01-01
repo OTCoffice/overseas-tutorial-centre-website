@@ -115,7 +115,7 @@ const groups=[
       ["藝史院校","/zh/services/art-history-masters-schools/","藝術史與視覺文化碩士院校集錦：英國、北美、歐洲、港新台、澳紐 93 個項目。"],
       ["荷蘭音樂","/zh/services/netherlands-conservatories/","荷蘭音樂學院申請：阿姆斯特丹音樂學院、海牙皇家等 5 所，錄影預選、試音與學費。"],
       ["東亞研究","/zh/services/east-asia-postgraduate/","東亞研究及中日韓研究碩士、博士項目：英國、北美、歐洲、亞太 104 個。"],
-      ["史博院校","/zh/services/history-phd-schools/","全球與帝國史、思想史博士院校集錦：英國、北美、歐洲、亞太 48 個項目。"],
+      ["史學博士","/zh/services/history-phd-schools/","全球與帝國史、思想史博士院校集錦：英國、北美、歐洲、亞太 48 個項目。"],
       ["藝史轉史","/zh/services/oxford-art-history-phd/","牛津藝術史碩士轉歷史博士：碩士兩條路、博士門檻、補歷史底與時間線。"],
       ["跨科碩士","/zh/services/cross-discipline-masters/","文科、藝術、傳媒本科跨專業讀碩士：文泛商、文泛科與半跨路線比較。"],
       ["醫生轉行","/zh/services/doctor-career-change/","醫學背景轉行讀碩士：公共衛生、健康數據、轉碼、管理，英國香港院校。"],
