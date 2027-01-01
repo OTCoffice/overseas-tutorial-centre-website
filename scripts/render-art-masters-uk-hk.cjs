@@ -25,6 +25,12 @@ const artCSS = `<style id="art-layout">
 .art-resources details div{padding:0 13px 10px}
 .art-resources details :is(p,h4,ul){margin:4px 0;font-size:12px;line-height:1.65}
 .art-resources .cd-source{color:#606777}
+.art-uk-cost{margin:10px 20px;padding:12px 16px;border:1px solid #d8d4c7;border-left:4px solid #a9822f;background:#fff}
+.art-uk-cost h2{margin:0 0 6px;font-size:17px}
+.art-uk-cost ul{margin:0;padding-left:18px;font-size:14px;line-height:1.75}
+.art-uk-cost b{margin-right:8px}
+.art-directory .art-uk-cost a.art-uk-cta{display:inline-block;background:#9d2530;color:#fff;padding:8px 18px;border-radius:4px;font-weight:700;text-decoration:none;margin-right:12px}
+@media(max-width:760px){.art-uk-cost{margin-inline:14px}}
 .art-return{margin:6px 20px 22px;font-size:12px;display:inline-block}
 @media(min-width:761px){
 html:root body:is(body,#otc-compact-layout).art-masters-page .page-hero #hero-facts.service-hero-panel.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important}
@@ -95,7 +101,16 @@ ${a.comparisons.map(c=>`<details id="${esc(c.id)}"${c.open ? ' open' : ''}><summ
 ${a.services.map(c=>`<a id="${esc(c.id)}" href="${esc(c.primary.href)}">${esc(c.label)} <span aria-hidden="true">→</span></a>`).join('\n')}</section>
 </div><a class="art-return" href="#directory">返回課程目錄 ↑</a>`;
 
-const body = hero + `<main class="art-directory">${crumb}${directory}${resources}</main>`;
+// 英國一年花費（2027-01-01 核對 gov.uk）
+const ukCost = `<section id="uk-cost" class="art-uk-cost" aria-labelledby="uk-cost-h"><h2 id="uk-cost-h">英國讀一年設計碩士要花多少</h2><ul>
+<li><b>學費</b>一年制多數 £19,500–36,000；皇家藝術學院、牛津、UCL 斯萊德在 £40,000 以上</li>
+<li><b>生活費</b>按簽證資金標準：倫敦每月 £1,570、倫敦以外 £1,203，計 9 個月（£14,130／£10,827）；實際住滿一年要多備幾個月</li>
+<li><b>簽證</b>申請費 £558，醫療附加費學生每年 £776（按簽證長度收）</li>
+<li><b>合計</b>約 £32,000–52,000，大約人民幣 30–50 萬；不含機票和作品集材料</li>
+<li><b>畢業後</b>2027 年 1 月 1 日起申請畢業簽證，碩士可留 18 個月</li>
+<li><b>代辦</b>皇家藝術學院、倫敦藝術大學等價格另議，多數英國院校免代辦費</li>
+</ul><p><a class="art-uk-cta" href="${wa}">立即諮詢</a> <a href="https://www.gov.uk/student-visa" target="_blank" rel="noopener">英國政府學生簽證說明</a></p></section>`;
+const body = hero + `<main class="art-directory">${crumb}${ukCost}${directory}${resources}</main>`;
 let html = pageShell({ title: a.titleZh, current: 'services', bodyClass: 'art-masters-page', lang: 'zh-Hant', locale: 'zh', path: a.route, description: a.summaryZh, image: a.shareImageZh + '?' + a.socialImageVersion, imageWidth: a.socialImageWidth, imageHeight: a.socialImageHeight, imageAlt: '藝術碩士｜英歐美澳亞藝術與設計課程', body });
 const GRAY = fs.readFileSync(path.join(__dirname, '../content/cd-graybar.css.html'), 'utf8');
 if (!html.includes('<style id="cd-graybar">')) html = html.replace('</head>', GRAY + '</head>');
