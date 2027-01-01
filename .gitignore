@@ -15,3 +15,8 @@ lib/generated/
 public/
 
 node_modules
+
+# Generated Cloudflare hosting artifacts
+cloudflare/dist/
+cloudflare/worker-source.mjs
+cloudflare/capacity.json

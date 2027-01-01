@@ -900,5 +900,8 @@
       "source": "/api/client-account/:accountPath*",
       "destination": "/api/client-auth/?path=account"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": false
+  }
 }
