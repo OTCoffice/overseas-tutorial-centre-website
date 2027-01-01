@@ -11,6 +11,7 @@
   "workers_dev": false,
   "preview_urls": false,
   "keep_vars": true,
+  "vars": { "OTC_INTERVIEW_VOICE_ENABLED": "disabled" },
   "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/.well-known/workflow/*"] },
   "version_metadata": { "binding": "OTC_WORKER_VERSION" },
   "workflows": [

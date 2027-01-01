@@ -102,3 +102,9 @@
 - 備份：最新包及回滾記錄已更新；內容檔案數，SHA256、ZIP CRC、內容一致性結果；附交付位置。
 - Vercel：更新前後最新建置是否相同；新增建置數，或未確認的具體原因。
 - 費用：免費方案／額度核對結果；新增扣費情況。
+
+## 面試語音預配置（保持停用）
+
+正式面試及設備短測統一使用 `lib/interview-voice-policy.mjs` 的 `gpt-realtime-2.1-mini`，不再讀取舊 `OTC_INTERVIEW_REALTIME_MODEL`。`wrangler.jsonc` 明確設定 `OTC_INTERVIEW_VOICE_ENABLED=disabled`；即使已有 API key，也不能開始語音或扣除面試次數。日後啟用需另獲使用者批准及核對費用控制，不能自行充值。
+
+正式面試只接受綁定計劃／預約時段，伺服器 deadline 最多為請求開始後 30 分鐘，預約較早結束則提前終止；沒有有效時段一律拒絕。保留 durable deadline 及 provider hangup，排程失敗不得返回可用連線。設備短測仍為 3 分鐘。30 分鐘限制不是金額上限；本次僅用模擬 provider 測試，不呼叫真實 AI。

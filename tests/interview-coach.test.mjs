@@ -5,16 +5,16 @@ import vm from 'node:vm';
 import {interviewHandler} from '../lib/interview-coach.mjs';
 
 const config = {VERCEL_ENV:'preview', OTC_INTERVIEW_PILOT:'enabled', DATABASE_URL:'postgresql://test:test@pilot.invalid/neondb',
-  OTC_INTERVIEW_DATABASE_HOST:'pilot.invalid', OTC_INTERVIEW_OPENAI_KEY:'synthetic-test-key'};
-const body = {consent:true, mode:'mixed', sdp:'v=0\r\nsynthetic offer'};
+  OTC_INTERVIEW_DATABASE_HOST:'pilot.invalid', OTC_INTERVIEW_VOICE_ENABLED:'enabled',OTC_INTERVIEW_OPENAI_KEY:'synthetic-test-key'};
+const body = {consent:true, profileConsent:true, mode:'mixed', sdp:'v=0\r\nsynthetic offer'};
 function fixture({env={}, user={id:'synthetic-student'}, rows=[{remaining_sessions:0}], query, upstream}={}) {
   const calls={auth:0, queries:0, upstream:0};
-  const handler=interviewHandler({lookupRound:async()=>null,env:{...config,...env},
+  const handler=interviewHandler({lookupRound:async()=>({profile:'synthetic',questions:[],round_no:1}),allocateRound:async()=>{const values=await (query?query():Promise.resolve(rows));return values[0]?{...values[0],id:'live',deadline:new Date(Date.now()+1800000).toISOString()}:undefined;},armDeadline:async()=> 'synthetic-run',env:{...config,...env},
     identity:async()=>{calls.auth++; if(user instanceof Error)throw user; return user;},
     assertSameOrigin:req=>{if(req.headers.origin!=='https://pilot.invalid')throw Object.assign(Error('Wrong origin'),{status:403});},
     fail:(res,e)=>res.status(e.status||500).json({error:e.status?e.message:'Service unavailable'}),
     sql:()=>async(...args)=>{calls.queries++; return query?query(...args):rows;},
-    upstreamFetch:async(url,options)=>{calls.upstream++; return upstream?upstream(url,options):new Response('v=0\r\nsynthetic answer');}});
+    upstreamFetch:async(url,options)=>{calls.upstream++; return upstream?upstream(url,options):new Response('v=0\r\nsynthetic answer',{headers:{Location:'/calls/rtc_synthetic'}});}});
   return {calls, async run({method='POST', requestBody=body, origin='https://pilot.invalid'}={}) {
     const res={statusCode:200,headers:{},setHeader(k,v){this.headers[k]=v;},status(n){this.statusCode=n;return this;},json(j){this.body=j;return this;},end(){return this;}};
     await handler({method,body:requestBody,headers:{origin}},res);return res;
@@ -35,7 +35,7 @@ test('invalid consent, language, SDP and JSON fail before reserving a credit',as
   }
 });
 test('missing provider configuration and absent grants do not trigger a paid call',async()=>{
-  const missing=fixture({env:{OTC_INTERVIEW_OPENAI_KEY:''}});assert.equal((await missing.run()).statusCode,503);assert.equal(missing.calls.queries,0);
+  const missing=fixture({env:{OTC_INTERVIEW_VOICE_ENABLED:'enabled',OTC_INTERVIEW_OPENAI_KEY:''}});assert.equal((await missing.run()).statusCode,503);assert.equal(missing.calls.queries,0);
   const noGrant=fixture({rows:[]});assert.equal((await noGrant.run()).statusCode,403);assert.equal(noGrant.calls.upstream,0);
   assert.equal((await noGrant.run({method:'GET'})).statusCode,403);
 });
@@ -48,12 +48,12 @@ test('concurrent starts with one credit permit one provider call',async()=>{
 test('connection payload keeps the project key on the server and bounds each generated response',async()=>{
   const f=fixture({upstream:async(url,options)=>{
     assert.equal(url,'https://api.openai.com/v1/realtime/calls');assert.equal(options.headers.Authorization,'Bearer synthetic-test-key');
-    const session=JSON.parse(options.body.get('session'));assert.equal(session.max_output_tokens,4096);
+    const session=JSON.parse(options.body.get('session'));assert.equal(session.max_output_tokens,4096);assert.equal(session.model,'gpt-realtime-2.1-mini');
     assert.match(session.instructions,/Cantonese/);assert.match(session.instructions,/one question at a time/);
     assert.notEqual(options.headers['OpenAI-Safety-Identifier'],'synthetic-student');
-    return new Response('v=0\r\nanswer');}});
+    return new Response('v=0\r\nanswer',{headers:{Location:'/calls/rtc_synthetic'}});}});
   const response=await f.run();assert.equal(response.statusCode,200);
-  assert.deepEqual(Object.keys(response.body).sort(),['remaining','sdp']);assert.ok(!JSON.stringify(response.body).includes('synthetic-test-key'));
+  assert.deepEqual(Object.keys(response.body).sort(),['deadline','remaining','sdp','serverNow','sessionId']);assert.ok(!JSON.stringify(response.body).includes('synthetic-test-key'));
 });
 test('provider refusal or malformed answer never returns upstream details or refunds uncertain usage',async()=>{
   for(const upstream of [async()=>new Response('sensitive upstream detail',{status:401}),async()=>new Response('not SDP')]){
@@ -89,4 +89,12 @@ test('a cancelled SDP request cannot resurrect a session after its late response
 test('a permission error stays visible after credits refresh',async()=>{
   const f=clientFixture({microphone:()=>Promise.reject(Error('Microphone permission denied'))});await flush();await f.elements.start.onclick();await flush();
   assert.equal(f.elements.status.textContent,'Microphone permission denied');assert.equal(f.posts.length,0);
+});
+
+test('voice remains off without explicit opt-in even if a provider key exists',async()=>{
+ for(const value of [undefined,'disabled','false','true']){
+  const f=fixture({env:{OTC_INTERVIEW_VOICE_ENABLED:value}});
+  assert.equal((await f.run()).statusCode,503);assert.equal(f.calls.queries,0);assert.equal(f.calls.upstream,0);
+  assert.equal((await f.run({method:'GET'})).body.voiceConfigured,false);
+ }
 });
