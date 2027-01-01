@@ -2,6 +2,8 @@
 
 固定操作規範：[docs/CLOUDFLARE-OPERATIONS.md](../docs/CLOUDFLARE-OPERATIONS.md)。所有更新均須先確認免費額度，透過現有 Git 自動部署，完成線上驗收、核對 Vercel 無新增建置並保留回滾記錄；不需使用者再次提醒。本文件只補充 runtime 技術細節，舊的手動發布／回滾描述以固定規範為準。
 
+每次更新的交付也必須同步刷新交接備份包、回滾記錄及包內／ZIP 整體 SHA256，保留前版，確認清單、雜湊、ZIP CRC 與檔案內容完整一致後才結案；補備份只在本地完成，不再觸發額外建置或付費資源。
+
 Production: `otc-portal-free`, account `d64f2af38813ad4f4c2f61fc426cf471`.
 The apex, www and otc routes serve this Worker; alias hosts redirect to the apex through the zone canonical redirect rule. Keep mail DNS and strict TLS unchanged.
 
