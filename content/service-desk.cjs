@@ -202,6 +202,7 @@ const groups=[
       ["潤學合集","/zh/services/runxue/","職業培訓、技工移民、平價留學、語言助教、打工度假、人才簽證、學歷轉身：按背景找出國路線。"],
       ["美國簽證","/zh/services/us-visa-support/","DS-160 資料核對、文件整理、預約流程與面試準備。"],
       ["英國學簽","/zh/services/uk-student-visa/","CAS 核對、資金證明 28 天、TB 檢測、網申填表及遞簽陪跑。"],
+      ["希臘黃金簽證","/zh/services/greece-golden-visa/","雅典與其他地區門檻、家屬、短租限制、轉讓稅與遞件流程。"],
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
       ["英國陪讀","/zh/immigration-alliance/uk/#parent-of-child-student","查家長陪讀簽證的申請條件，對照孩子的年齡和兒童學生簽證。"],
