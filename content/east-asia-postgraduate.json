@@ -2,8 +2,8 @@
  "slug": "east-asia-postgraduate",
  "name": "東亞碩博",
  "sub": "東亞研究碩士與博士｜英國・北美・歐洲・亞太",
- "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 43 個，列課程原名、官網，已核對者附學費與要求。",
- "summaryZh": "東亞研究碩士博士項目 43 個：英國、北美、歐洲、亞太。",
+ "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 63 個，列課程原名、官網，已核對者附學費與要求。",
+ "summaryZh": "東亞研究碩士博士項目 63 個：英國、北美、歐洲、亞太。",
  "audience": "想讀東亞研究、中國研究、日本研究、韓國研究碩士或博士的同學。",
  "items": [
   [
@@ -32,14 +32,14 @@
  "thirdPartyCosts": "學校申請費、語言考試、成績認證及翻譯等第三方費用由學生自付。",
  "outcomes": "OTC 不保證錄取；學費、截止日、入學要求以各校當年官網為準。",
  "path": "/zh/services/east-asia-postgraduate/",
- "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 43 個｜海外督導 OTC",
+ "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 63 個｜海外督導 OTC",
  "shareImageZh": "/assets/social/east-asia-postgraduate-share-20270101.png",
  "socialImageVersion": "v=20270101-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "updated": "2027-01-01",
- "intro": "收錄 43 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
+ "intro": "收錄 63 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用法語、荷蘭語、德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
  "groups": [
   {
    "id": "oxc",
@@ -51,8 +51,8 @@
   {
    "id": "ukx",
    "label": "其他英校",
-   "desc": "倫敦・蘇格蘭",
-   "heroNote": "倫敦・蘇格蘭",
+   "desc": "倫敦・英北・蘇格蘭",
+   "heroNote": "倫敦・英北・蘇格蘭",
    "anchor": "sec-ukx"
   },
   {
@@ -79,8 +79,8 @@
   {
    "id": "euw",
    "label": "西歐",
-   "desc": "荷・德・奧",
-   "heroNote": "荷・德・奧",
+   "desc": "荷比德瑞法奧",
+   "heroNote": "荷比德瑞法奧",
    "anchor": "sec-euw"
   },
   {
@@ -105,6 +105,13 @@
    "anchor": "sec-hksg"
   },
   {
+   "id": "tw",
+   "label": "台灣",
+   "desc": "台北",
+   "heroNote": "台北",
+   "anchor": "sec-tw"
+  },
+  {
    "id": "jpkr",
    "label": "日韓",
    "desc": "東京・首爾",
@@ -121,8 +128,8 @@
   {
    "id": "au",
    "label": "澳洲",
-   "desc": "堪培拉",
-   "heroNote": "堪培拉",
+   "desc": "堪培拉・墨爾本",
+   "heroNote": "堪培拉・墨爾本",
    "anchor": "sec-au"
   }
  ],
@@ -985,6 +992,406 @@
     "tag": "碩士",
     "href": "https://programsandcourses.anu.edu.au/2026/program/masia",
     "id": "eas-43"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Chinese Studies",
+    "fee": "£26,330",
+    "len": "1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-chinese-studies",
+    "id": "eas-44"
+   }
+  ],
+  [
+   "英國",
+   "亞非學院",
+   "倫敦",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "倫敦大學亞非學院",
+    "en": "SOAS University of London",
+    "loc": "倫敦 London｜英格蘭 England",
+    "prog": "MA Korean Studies",
+    "fee": "£26,330",
+    "len": "1年",
+    "req": "2:2 或以上",
+    "tag": "碩士",
+    "href": "https://www.soas.ac.uk/study/find-course/ma-korean-studies",
+    "id": "eas-45"
+   }
+  ],
+  [
+   "英國",
+   "謝菲爾德",
+   "謝菲爾德",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "謝菲爾德大學",
+    "en": "The University of Sheffield",
+    "loc": "謝菲爾德 Sheffield｜英格蘭 England",
+    "prog": "MA Politics and Media in East Asia",
+    "fee": "以官網為準",
+    "len": "1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/politics-and-media-east-asia-ma",
+    "id": "eas-46"
+   }
+  ],
+  [
+   "英國",
+   "謝菲爾德",
+   "謝菲爾德",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "謝菲爾德大學",
+    "en": "The University of Sheffield",
+    "loc": "謝菲爾德 Sheffield｜英格蘭 England",
+    "prog": "MSc East Asian Business",
+    "fee": "以官網為準",
+    "len": "1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://sheffield.ac.uk/las/postgraduate/east-asian-studies-courses",
+    "id": "eas-47"
+   }
+  ],
+  [
+   "英國",
+   "謝菲爾德",
+   "謝菲爾德",
+   "",
+   {
+    "mini": true,
+    "group": "ukx",
+    "zh": "謝菲爾德大學",
+    "en": "The University of Sheffield",
+    "loc": "謝菲爾德 Sheffield｜英格蘭 England",
+    "prog": "PhD East Asian Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://www.sheffield.ac.uk/las/phd/east-asian-studies",
+    "id": "eas-48"
+   }
+  ],
+  [
+   "北美",
+   "密歇根",
+   "安娜堡",
+   "",
+   {
+    "mini": true,
+    "group": "usm",
+    "zh": "密歇根大學",
+    "en": "University of Michigan",
+    "loc": "安娜堡 Ann Arbor｜密歇根 Michigan",
+    "prog": "MA International and Regional Studies (Chinese Studies)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "12月15日截止",
+    "tag": "碩士",
+    "href": "https://ii.umich.edu/lrccs/students/degree-programs.html",
+    "id": "eas-49"
+   }
+  ],
+  [
+   "北美",
+   "密歇根",
+   "安娜堡",
+   "",
+   {
+    "mini": true,
+    "group": "usm",
+    "zh": "密歇根大學",
+    "en": "University of Michigan",
+    "loc": "安娜堡 Ann Arbor｜密歇根 Michigan",
+    "prog": "MA International and Regional Studies (Japanese Studies)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "12月15日截止",
+    "tag": "碩士",
+    "href": "https://ii.umich.edu/cjs/graduate-students.html",
+    "id": "eas-50"
+   }
+  ],
+  [
+   "歐洲",
+   "魯汶",
+   "魯汶",
+   "",
+   {
+    "mini": true,
+    "group": "euw",
+    "zh": "魯汶大學",
+    "en": "KU Leuven",
+    "loc": "魯汶 Leuven｜比利時 Belgium",
+    "prog": "Master Japanse studies",
+    "fee": "以官網為準",
+    "len": "2年（120 ECTS）",
+    "req": "荷蘭語授課",
+    "tag": "碩士",
+    "href": "https://www.kuleuven.be/programmes/opleidingen/master-japanse-studies",
+    "id": "eas-51"
+   }
+  ],
+  [
+   "歐洲",
+   "魯汶",
+   "魯汶",
+   "",
+   {
+    "mini": true,
+    "group": "euw",
+    "zh": "魯汶大學",
+    "en": "KU Leuven",
+    "loc": "魯汶 Leuven｜比利時 Belgium",
+    "prog": "Master Chinese studies",
+    "fee": "以官網為準",
+    "len": "2年（120 ECTS）",
+    "req": "荷蘭語授課",
+    "tag": "碩士",
+    "href": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_54086540",
+    "id": "eas-52"
+   }
+  ],
+  [
+   "歐洲",
+   "蘇黎世",
+   "蘇黎世",
+   "",
+   {
+    "mini": true,
+    "group": "euw",
+    "zh": "蘇黎世大學",
+    "en": "Universität Zürich",
+    "loc": "蘇黎世 Zurich｜瑞士 Switzerland",
+    "prog": "MA Sinology",
+    "fee": "以官網為準",
+    "len": "主修 90 ECTS",
+    "req": "有中文基礎；德語授課",
+    "tag": "碩士",
+    "href": "https://www.aoi.uzh.ch/en/studies/masterconsecutive/chinesestudies.html",
+    "id": "eas-53"
+   }
+  ],
+  [
+   "歐洲",
+   "法國東方語院",
+   "巴黎",
+   "",
+   {
+    "mini": true,
+    "group": "euw",
+    "zh": "法國國立東方語言文化學院",
+    "en": "Inalco",
+    "loc": "巴黎 Paris｜法國 France",
+    "prog": "Master LLCER Études chinoises",
+    "fee": "以官網為準",
+    "len": "2年（120 ECTS）",
+    "req": "有相應語言基礎；法語授課",
+    "tag": "碩士",
+    "href": "https://www.inalco.fr/sites/default/files/2025-09/Brochure%20Master%20LLCER%20Chinois%202025-2030.pdf",
+    "id": "eas-54"
+   }
+  ],
+  [
+   "歐洲",
+   "法國東方語院",
+   "巴黎",
+   "",
+   {
+    "mini": true,
+    "group": "euw",
+    "zh": "法國國立東方語言文化學院",
+    "en": "Inalco",
+    "loc": "巴黎 Paris｜法國 France",
+    "prog": "Master LLCER Études japonaises",
+    "fee": "以官網為準",
+    "len": "2年（120 ECTS）",
+    "req": "有相應語言基礎；法語授課",
+    "tag": "碩士",
+    "href": "https://www.inalco.fr/sites/default/files/2025-09/Brochure%20JAPON%20LLCER%20MASTER%202025-2030.pdf",
+    "id": "eas-55"
+   }
+  ],
+  [
+   "歐洲",
+   "法國東方語院",
+   "巴黎",
+   "",
+   {
+    "mini": true,
+    "group": "euw",
+    "zh": "法國國立東方語言文化學院",
+    "en": "Inalco",
+    "loc": "巴黎 Paris｜法國 France",
+    "prog": "Master LLCER Études coréennes",
+    "fee": "以官網為準",
+    "len": "2年（120 ECTS）",
+    "req": "有相應語言基礎；法語授課",
+    "tag": "碩士",
+    "href": "https://www.inalco.fr/sites/default/files/2025-03/BROCHURE_MASTER_2024-2025_COREEN.pdf",
+    "id": "eas-56"
+   }
+  ],
+  [
+   "亞太",
+   "港大",
+   "香港",
+   "",
+   {
+    "mini": true,
+    "group": "hksg",
+    "zh": "香港大學",
+    "en": "The University of Hong Kong",
+    "loc": "薄扶林 Pok Fu Lam｜香港 Hong Kong",
+    "prog": "MA in Chinese Historical Studies",
+    "fee": "HK$229,000",
+    "len": "全日制1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://machs.chinese.hku.hk/en/admission/fee_and_government_grant_loan_scheme/",
+    "id": "eas-57"
+   }
+  ],
+  [
+   "亞太",
+   "港大",
+   "香港",
+   "",
+   {
+    "mini": true,
+    "group": "hksg",
+    "zh": "香港大學",
+    "en": "The University of Hong Kong",
+    "loc": "薄扶林 Pok Fu Lam｜香港 Hong Kong",
+    "prog": "Master of China Development Studies",
+    "fee": "HK$230,000",
+    "len": "全日制1年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://calendar.hku.hk/schedule-of-fees/",
+    "id": "eas-58"
+   }
+  ],
+  [
+   "亞太",
+   "政大",
+   "台北",
+   "",
+   {
+    "mini": true,
+    "group": "tw",
+    "zh": "國立政治大學",
+    "en": "National Chengchi University",
+    "loc": "台北 Taipei｜台灣 Taiwan",
+    "prog": "International Master's Program in Asia-Pacific Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "英語授課；B2 以上",
+    "tag": "碩士",
+    "href": "https://imas.nccu.edu.tw/",
+    "id": "eas-59"
+   }
+  ],
+  [
+   "亞太",
+   "政大",
+   "台北",
+   "",
+   {
+    "mini": true,
+    "group": "tw",
+    "zh": "國立政治大學",
+    "en": "National Chengchi University",
+    "loc": "台北 Taipei｜台灣 Taiwan",
+    "prog": "International Doctoral Program in Asia-Pacific Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "須碩士；英語授課",
+    "tag": "博士",
+    "href": "https://idas.nccu.edu.tw/PageDoc/Detail?fid=13492&id=38545",
+    "id": "eas-60"
+   }
+  ],
+  [
+   "亞太",
+   "首爾大學",
+   "首爾",
+   "",
+   {
+    "mini": true,
+    "group": "jpkr",
+    "zh": "首爾大學",
+    "en": "Seoul National University",
+    "loc": "首爾 Seoul｜韓國 Korea",
+    "prog": "MA / PhD Korean Studies (GSIS)",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "英語授課",
+    "tag": "碩博",
+    "href": "https://gsis.snu.ac.kr/",
+    "id": "eas-61"
+   }
+  ],
+  [
+   "亞太",
+   "清華",
+   "北京",
+   "",
+   {
+    "mini": true,
+    "group": "cn",
+    "zh": "清華大學",
+    "en": "Tsinghua University",
+    "loc": "北京 Beijing｜中國 China",
+    "prog": "蘇世民書院 全球事務碩士",
+    "fee": "全額獎學金",
+    "len": "1年",
+    "req": "28歲以下；英語授課",
+    "tag": "碩士",
+    "href": "https://www.schwarzmanscholars.org/",
+    "id": "eas-62"
+   }
+  ],
+  [
+   "亞太",
+   "墨大",
+   "墨爾本",
+   "",
+   {
+    "mini": true,
+    "group": "au",
+    "zh": "墨爾本大學",
+    "en": "The University of Melbourne",
+    "loc": "墨爾本 Melbourne｜維多利亞 Victoria",
+    "prog": "Master of Contemporary Chinese Studies",
+    "fee": "A$48,992／年（2026）",
+    "len": "2年",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-contemporary-chinese-studies/",
+    "id": "eas-63"
    }
   ]
  ]
