@@ -14,8 +14,8 @@
  "socialTitleZh": "日本酒店",
  "directory": {
   "title": "日本酒店",
-  "subtitle": "兩張簽證、日語要求、找工和防坑。",
-  "searchPlaceholder": "搜尋 前台、N2、特定技能",
+  "subtitle": "簽證路線、客房清掃、日語要求、找工和防坑。",
+  "searchPlaceholder": "搜尋 前台、客房清掃、N2",
   "groupTitle": "日本酒店",
   "tipLabel": "先說清楚",
   "tip": "部分內容來自日本行政書士和人才公司的公開整理，已註明；申請以日本出入國在留管理廳公布為準。OTC 只做前期準備。",
@@ -77,6 +77,7 @@
     },
     "more": "<h4>中文摘要</h4><p>2 號要通過 2 號評價試驗，並有一邊指導一邊從事的實務經驗 2 年以上。2027 年 4 月起新申請在留資格認定的，另要日語 B1 程度以上。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2026-12-24。</p><ul><li><a href=\"https://corp.careerlink.asia/shukuhaku/\" target=\"_blank\" rel=\"noopener\">人才公司：宿泊分野</a></li></ul>"
    },
+   {"tab": "visa", "id": "room-cleaning", "title": "客房清掃", "region": "樓宇清掃", "chips": [], "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特定技能 1 號 <i>Building Cleaning</i></span><span class=\"ap-v tbd\">先找僱主</span></p><p class=\"ap-en\">Hotel room cleaning jobs</p><div class=\"ap-tags\"><span>考技能試</span><span>日語 N4</span><span>直接僱用</span></div><div class=\"ap-g\"><b>條件</b><dl><dt>技能</dt><dd class=\"ap-yes\">樓宇清掃 1 號評價試驗合格</dd><dt>日語</dt><dd>N4 或 JFT-Basic</dd></dl></div><div class=\"ap-g\"><b>範圍</b><dl><dt>客房</dt><dd class=\"ap-yes\">客房鋪床、清掃在內，不能只鋪床</dd></dl></div><div class=\"ap-g\"><b>限制</b><dl><dt>考場</dt><dd class=\"ap-no\">中國大陸未列入海外考場</dd><dt>派遣</dt><dd class=\"ap-no\">不接受派遣，僱主直接聘用</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>考過試不等於有簽證，先拿到日本僱主的僱用合同。大陸找外派中介，先查對外勞務合作資質，收押金的別碰。費用：評估報價。</p>", "primary": {"label": "官方說明", "href": "https://www.mhlw.go.jp/content/11130500/001157540.pdf"}, "secondary": {"label": "立即諮詢", "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E6%97%A5%E6%9C%AC%E5%AE%A2%E6%88%BF%E6%B8%85%E6%8E%83%EF%BC%9A"}, "more": "<h4>中文摘要</h4><p>厚生勞動省分野協議會決定列出樓宇清掃分野的從事業務，酒店等客房清掃在範圍內。受入營業所須有建築物清掃業等登記，僱用方式為直接僱用。全國大樓清潔協會公布的評價試驗實施國（海外）未列中國。</p><p class=\"cd-source\">中文整理，非官方譯文。核對：2027-01-01。OTC 只做資訊和材料準備，不做勞務派遣。</p><ul><li><a href=\"https://www.mhlw.go.jp/content/11130500/001157540.pdf\" target=\"_blank\" rel=\"noopener\">厚生勞動省：可從事業務</a></li><li><a href=\"https://www.j-bma.or.jp/results-announcement/121040\" target=\"_blank\" rel=\"noopener\">全國大樓清潔協會：試驗實施國</a></li></ul>"},
    {
     "tab": "visa",
     "id": "cmp",
