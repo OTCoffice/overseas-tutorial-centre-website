@@ -2,8 +2,8 @@
  "slug": "east-asia-postgraduate",
  "name": "東亞研究",
  "sub": "碩士與博士項目｜英國・北美・歐洲・亞太",
- "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 104 個，列課程原名、官網，已核對者附學費與要求。",
- "summaryZh": "東亞研究碩士博士項目 104 個：英國、北美、歐洲、亞太。",
+ "summary": "東亞研究及中國、日本、韓國研究的碩士與博士項目：英國、北美、歐洲、亞太共 121 個，列課程原名、官網，已核對者附學費與要求。",
+ "summaryZh": "東亞研究碩士博士項目 121 個：英國、北美、歐洲、亞太。",
  "audience": "想讀東亞研究、中國研究、日本研究、韓國研究碩士或博士的同學。",
  "items": [
   [
@@ -32,14 +32,14 @@
  "thirdPartyCosts": "學校申請費、語言考試、成績認證及翻譯等第三方費用由學生自付。",
  "outcomes": "OTC 不保證錄取；學費、截止日、入學要求以各校當年官網為準。",
  "path": "/zh/services/east-asia-postgraduate/",
- "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 104 個｜海外督導 OTC",
+ "titleZh": "東亞研究碩士博士項目｜英國、北美、歐洲、亞太 121 個｜海外督導 OTC",
  "shareImageZh": "/assets/social/east-asia-postgraduate-share-20270101.png",
  "socialImageVersion": "v=20270101-us-style",
  "socialImageWidth": 1200,
  "socialImageHeight": 600,
  "socialImageSource": "share-only",
  "updated": "2027-01-01",
- "intro": "收錄 104 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用法語、荷蘭語、德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
+ "intro": "收錄 121 個東亞研究及中、日、韓研究的碩士與博士項目，按地區分組；未列盡全部院校，會陸續增補。美國多所名校的東亞系只收博士，想讀碩士要找區域研究項目。歐洲部分課程用法語、荷蘭語、德語、丹麥語或意大利語授課。學費欄寫「以官網為準」表示尚未逐項核實。",
  "groups": [
   {
    "id": "oxc",
@@ -72,8 +72,8 @@
   {
    "id": "usd",
    "label": "美國博士",
-   "desc": "語言文明系博士",
-   "heroNote": "語言文明系博士",
+   "desc": "博士及碩博項目",
+   "heroNote": "博士及碩博項目",
    "anchor": "sec-usd"
   },
   {
@@ -583,6 +583,286 @@
   ],
   [
    "北美",
+   "哥大",
+   "紐約",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "哥倫比亞大學",
+    "en": "Columbia University",
+    "loc": "紐約 New York｜紐約州 New York",
+    "prog": "MA / PhD East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://ealac.columbia.edu/program/graduate/",
+    "id": "eas-23"
+   }
+  ],
+  [
+   "北美",
+   "史丹福",
+   "史丹福",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "史丹福大學",
+    "en": "Stanford University",
+    "loc": "史丹福 Stanford｜加州 California",
+    "prog": "MA / PhD East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://ealc.stanford.edu/graduate-program/phd/applying-phd",
+    "id": "eas-24"
+   }
+  ],
+  [
+   "北美",
+   "南加大",
+   "洛杉磯",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "南加州大學",
+    "en": "University of Southern California",
+    "loc": "洛杉磯 Los Angeles｜加州 California",
+    "prog": "PhD East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://dornsife.usc.edu/ealc/ph-d-program-description/",
+    "id": "eas-25"
+   }
+  ],
+  [
+   "北美",
+   "UCLA",
+   "洛杉磯",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "加州大學洛杉磯分校",
+    "en": "University of California, Los Angeles",
+    "loc": "洛杉磯 Los Angeles｜加州 California",
+    "prog": "PhD Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://grad.ucla.edu/programs/humanities/asian-languages-and-cultures-department/asian-languages-and-cultures/",
+    "id": "eas-26"
+   }
+  ],
+  [
+   "北美",
+   "華大",
+   "聖路易",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "聖路易華盛頓大學",
+    "en": "Washington University in St. Louis",
+    "loc": "聖路易 St. Louis｜密蘇里州 Missouri",
+    "prog": "MA / PhD East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://bulletin.wustl.edu/grad/artsci/eastasianlanguagesandcultures/",
+    "id": "eas-27"
+   }
+  ],
+  [
+   "北美",
+   "伊大",
+   "香檳",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "伊利諾大學厄巴納－香檳分校",
+    "en": "University of Illinois Urbana-Champaign",
+    "loc": "香檳 Champaign｜伊利諾州 Illinois",
+    "prog": "MA / PhD East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://ealc.illinois.edu/degree-programs/degree-programs/graduate/graduate-program-east-asian-languages-and-cultures",
+    "id": "eas-28"
+   }
+  ],
+  [
+   "北美",
+   "俄勒岡",
+   "尤金",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "俄勒岡大學",
+    "en": "University of Oregon",
+    "loc": "尤金 Eugene｜俄勒岡州 Oregon",
+    "prog": "MA / PhD East Asian Languages and Literatures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "2027年秋季暫停招生",
+    "tag": "碩博",
+    "href": "https://humanities.uoregon.edu/east-asian-lang-lit/graduate-programs",
+    "id": "eas-29"
+   }
+  ],
+  [
+   "北美",
+   "印大",
+   "布盧明頓",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "印第安納大學布盧明頓分校",
+    "en": "Indiana University Bloomington",
+    "loc": "布盧明頓 Bloomington｜印第安納州 Indiana",
+    "prog": "MA / PhD East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://ealc.indiana.edu/graduate/index.html",
+    "id": "eas-30"
+   }
+  ],
+  [
+   "北美",
+   "俄亥俄",
+   "哥倫布",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "俄亥俄州立大學",
+    "en": "The Ohio State University",
+    "loc": "哥倫布 Columbus｜俄亥俄州 Ohio",
+    "prog": "MA / PhD East Asian Languages and Literatures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://gpadmissions.osu.edu/programs/program.aspx?prog=0023",
+    "id": "eas-31"
+   }
+  ],
+  [
+   "北美",
+   "UCSB",
+   "聖巴巴拉",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "加州大學聖塔芭芭拉分校",
+    "en": "University of California, Santa Barbara",
+    "loc": "聖塔芭芭拉 Santa Barbara｜加州 California",
+    "prog": "MA / PhD East Asian Languages and Cultural Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://eastasian.ucsb.edu/",
+    "id": "eas-32"
+   }
+  ],
+  [
+   "北美",
+   "UCI",
+   "爾灣",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "加州大學爾灣分校",
+    "en": "University of California, Irvine",
+    "loc": "爾灣 Irvine｜加州 California",
+    "prog": "PhD East Asian Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "博士",
+    "href": "https://catalogue.uci.edu/schoolofhumanities/departmentofeastasianstudies/eastasianstudies_phd/",
+    "id": "eas-33"
+   }
+  ],
+  [
+   "北美",
+   "亞利桑那",
+   "圖森",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "亞利桑那大學",
+    "en": "University of Arizona",
+    "loc": "圖森 Tucson｜亞利桑那州 Arizona",
+    "prog": "MA / PhD East Asian Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://eas.arizona.edu/graduate/prospective-students/graduate-studies",
+    "id": "eas-34"
+   }
+  ],
+  [
+   "北美",
+   "紐約大學",
+   "紐約",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "紐約大學",
+    "en": "New York University",
+    "loc": "紐約 New York｜紐約州 New York",
+    "prog": "MA / PhD East Asian Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://as.nyu.edu/departments/eas/graduate.html",
+    "id": "eas-35"
+   }
+  ],
+  [
+   "北美",
+   "夏威夷",
+   "檀香山",
+   "",
+   {
+    "mini": true,
+    "group": "usd",
+    "zh": "夏威夷大學馬諾阿分校",
+    "en": "University of Hawaiʻi at Mānoa",
+    "loc": "檀香山 Honolulu｜夏威夷州 Hawaii",
+    "prog": "MA / PhD East Asian Languages and Literatures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩博",
+    "href": "https://eall.manoa.hawaii.edu/graduate-programs/",
+    "id": "eas-36"
+   }
+  ],
+  [
+   "北美",
    "多大",
    "多倫多",
    "",
@@ -598,7 +878,7 @@
     "req": "至少一門東亞語言強；博士須碩士 A-",
     "tag": "碩博",
     "href": "https://sgs.calendar.utoronto.ca/degree/East-Asian-Studies",
-    "id": "eas-23"
+    "id": "eas-37"
    }
   ],
   [
@@ -618,7 +898,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://asia.ubc.ca/graduate/",
-    "id": "eas-24"
+    "id": "eas-38"
    }
   ],
   [
@@ -638,7 +918,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.mcgill.ca/gradapplicants/programs/east-asian-studies",
-    "id": "eas-25"
+    "id": "eas-39"
    }
   ],
   [
@@ -658,7 +938,7 @@
     "req": "論文型；自動考慮資助",
     "tag": "碩士",
     "href": "https://www.ualberta.ca/en/east-asian-studies/graduate-program/index.html",
-    "id": "eas-26"
+    "id": "eas-40"
    }
   ],
   [
@@ -678,7 +958,7 @@
     "req": "英語授課",
     "tag": "碩士",
     "href": "https://www.universiteitleiden.nl/en/education/study-programmes/master/asian-studies/east-asian-studies",
-    "id": "eas-27"
+    "id": "eas-41"
    }
   ],
   [
@@ -698,7 +978,7 @@
     "req": "碩士多用德語；博士德語或英語",
     "tag": "碩博",
     "href": "https://www.zo.uni-heidelberg.de/en/zo/studium/studiengaenge",
-    "id": "eas-28"
+    "id": "eas-42"
    }
   ],
   [
@@ -718,7 +998,7 @@
     "req": "碩士 A-；英語 C1＋一門東亞語 B2",
     "tag": "博士",
     "href": "https://www.geas.fu-berlin.de/application/index.html",
-    "id": "eas-29"
+    "id": "eas-43"
    }
   ],
   [
@@ -738,7 +1018,7 @@
     "req": "英語授課；2027年3月1日至4月6日申請",
     "tag": "碩士",
     "href": "https://ecos.univie.ac.at/",
-    "id": "eas-30"
+    "id": "eas-44"
    }
   ],
   [
@@ -758,7 +1038,7 @@
     "req": "社科或人文本科；瑞典英語6",
     "tag": "碩士",
     "href": "https://www.lunduniversity.lu.se/lubas/i-uoh-lu-HAAST",
-    "id": "eas-31"
+    "id": "eas-45"
    }
   ],
   [
@@ -778,7 +1058,7 @@
     "req": "只用丹麥語授課",
     "tag": "碩士",
     "href": "https://www.ku.dk/studies/masters/asian-studies",
-    "id": "eas-32"
+    "id": "eas-46"
    }
   ],
   [
@@ -798,7 +1078,7 @@
     "req": "意大利語授課",
     "tag": "碩士",
     "href": "https://www.unive.it/web/en/7812/graduate",
-    "id": "eas-33"
+    "id": "eas-47"
    }
   ],
   [
@@ -818,7 +1098,7 @@
     "req": "英語為主；2月28日截止",
     "tag": "碩士",
     "href": "https://www.gs.cuhk.edu.hk/programmes/arts/ma-china-studies",
-    "id": "eas-34"
+    "id": "eas-48"
    }
   ],
   [
@@ -838,7 +1118,7 @@
     "req": "研究計劃加中文能力",
     "tag": "碩博",
     "href": "https://www.ccs.cuhk.edu.hk/admission/mphil-phd-in-chinese-studies/",
-    "id": "eas-35"
+    "id": "eas-49"
    }
   ],
   [
@@ -858,7 +1138,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://fass.nus.edu.sg/cs/discovergrad/",
-    "id": "eas-36"
+    "id": "eas-50"
    }
   ],
   [
@@ -878,7 +1158,7 @@
     "req": "英語授課；10月入學",
     "tag": "碩博",
     "href": "https://itasia.iii.u-tokyo.ac.jp/",
-    "id": "eas-37"
+    "id": "eas-51"
    }
   ],
   [
@@ -898,7 +1178,7 @@
     "req": "日語或英語授課",
     "tag": "碩博",
     "href": "https://www.waseda.jp/fire/gsaps/en",
-    "id": "eas-38"
+    "id": "eas-52"
    }
   ],
   [
@@ -918,7 +1198,7 @@
     "req": "英語授課",
     "tag": "碩博",
     "href": "https://gsis.yonsei.ac.kr/",
-    "id": "eas-39"
+    "id": "eas-53"
    }
   ],
   [
@@ -938,7 +1218,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://int.korea.ac.kr/_res/kuis_ko/etc/infoBrochure_gsis.pdf",
-    "id": "eas-40"
+    "id": "eas-54"
    }
   ],
   [
@@ -958,7 +1238,7 @@
     "req": "英語授課；約11月底截止",
     "tag": "碩士",
     "href": "https://yenchingacademy.pku.edu.cn/info/1040/5413.htm",
-    "id": "eas-41"
+    "id": "eas-55"
    }
   ],
   [
@@ -978,7 +1258,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://programsandcourses.anu.edu.au/program/manps",
-    "id": "eas-42"
+    "id": "eas-56"
    }
   ],
   [
@@ -998,7 +1278,7 @@
     "req": "相關學歷 GPA 4/7",
     "tag": "碩士",
     "href": "https://programsandcourses.anu.edu.au/2026/program/masia",
-    "id": "eas-43"
+    "id": "eas-57"
    }
   ],
   [
@@ -1018,7 +1298,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-chinese-studies",
-    "id": "eas-44"
+    "id": "eas-58"
    }
   ],
   [
@@ -1038,7 +1318,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-korean-studies",
-    "id": "eas-45"
+    "id": "eas-59"
    }
   ],
   [
@@ -1058,7 +1338,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/politics-and-media-east-asia-ma",
-    "id": "eas-46"
+    "id": "eas-60"
    }
   ],
   [
@@ -1078,7 +1358,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://sheffield.ac.uk/las/postgraduate/east-asian-studies-courses",
-    "id": "eas-47"
+    "id": "eas-61"
    }
   ],
   [
@@ -1098,7 +1378,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.sheffield.ac.uk/las/phd/east-asian-studies",
-    "id": "eas-48"
+    "id": "eas-62"
    }
   ],
   [
@@ -1118,7 +1398,7 @@
     "req": "12月15日截止",
     "tag": "碩士",
     "href": "https://ii.umich.edu/lrccs/students/degree-programs.html",
-    "id": "eas-49"
+    "id": "eas-63"
    }
   ],
   [
@@ -1138,7 +1418,67 @@
     "req": "12月15日截止",
     "tag": "碩士",
     "href": "https://ii.umich.edu/cjs/graduate-students.html",
-    "id": "eas-50"
+    "id": "eas-64"
+   }
+  ],
+  [
+   "北美",
+   "匹茲堡",
+   "匹茲堡",
+   "",
+   {
+    "mini": true,
+    "group": "usm",
+    "zh": "匹茲堡大學",
+    "en": "University of Pittsburgh",
+    "loc": "匹茲堡 Pittsburgh｜賓夕法尼亞州 Pennsylvania",
+    "prog": "MA East Asian Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://www.deall.pitt.edu/graduate",
+    "id": "eas-65"
+   }
+  ],
+  [
+   "北美",
+   "喬治城",
+   "華盛頓",
+   "",
+   {
+    "mini": true,
+    "group": "usm",
+    "zh": "喬治城大學",
+    "en": "Georgetown University",
+    "loc": "華盛頓 Washington, DC",
+    "prog": "MA Asian Studies",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://grad.georgetown.edu/asian-studies/",
+    "id": "eas-66"
+   }
+  ],
+  [
+   "北美",
+   "堪薩斯",
+   "勞倫斯",
+   "",
+   {
+    "mini": true,
+    "group": "usm",
+    "zh": "堪薩斯大學",
+    "en": "University of Kansas",
+    "loc": "勞倫斯 Lawrence｜堪薩斯州 Kansas",
+    "prog": "MA East Asian Languages and Cultures",
+    "fee": "以官網為準",
+    "len": "以官網為準",
+    "req": "以官網為準",
+    "tag": "碩士",
+    "href": "https://ealc.ku.edu/graduate",
+    "id": "eas-67"
    }
   ],
   [
@@ -1158,7 +1498,7 @@
     "req": "荷蘭語授課",
     "tag": "碩士",
     "href": "https://www.kuleuven.be/programmes/opleidingen/master-japanse-studies",
-    "id": "eas-51"
+    "id": "eas-68"
    }
   ],
   [
@@ -1178,7 +1518,7 @@
     "req": "荷蘭語授課",
     "tag": "碩士",
     "href": "https://onderwijsaanbod.kuleuven.be/opleidingen/n/SC_54086540",
-    "id": "eas-52"
+    "id": "eas-69"
    }
   ],
   [
@@ -1198,7 +1538,7 @@
     "req": "有中文基礎；德語授課",
     "tag": "碩士",
     "href": "https://www.aoi.uzh.ch/en/studies/masterconsecutive/chinesestudies.html",
-    "id": "eas-53"
+    "id": "eas-70"
    }
   ],
   [
@@ -1218,7 +1558,7 @@
     "req": "有相應語言基礎；法語授課",
     "tag": "碩士",
     "href": "https://www.inalco.fr/sites/default/files/2025-09/Brochure%20Master%20LLCER%20Chinois%202025-2030.pdf",
-    "id": "eas-54"
+    "id": "eas-71"
    }
   ],
   [
@@ -1238,7 +1578,7 @@
     "req": "有相應語言基礎；法語授課",
     "tag": "碩士",
     "href": "https://www.inalco.fr/sites/default/files/2025-09/Brochure%20JAPON%20LLCER%20MASTER%202025-2030.pdf",
-    "id": "eas-55"
+    "id": "eas-72"
    }
   ],
   [
@@ -1258,7 +1598,7 @@
     "req": "有相應語言基礎；法語授課",
     "tag": "碩士",
     "href": "https://www.inalco.fr/sites/default/files/2025-03/BROCHURE_MASTER_2024-2025_COREEN.pdf",
-    "id": "eas-56"
+    "id": "eas-73"
    }
   ],
   [
@@ -1278,7 +1618,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://machs.chinese.hku.hk/en/admission/fee_and_government_grant_loan_scheme/",
-    "id": "eas-57"
+    "id": "eas-74"
    }
   ],
   [
@@ -1298,7 +1638,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://calendar.hku.hk/schedule-of-fees/",
-    "id": "eas-58"
+    "id": "eas-75"
    }
   ],
   [
@@ -1318,7 +1658,7 @@
     "req": "英語授課；B2 以上",
     "tag": "碩士",
     "href": "https://imas.nccu.edu.tw/",
-    "id": "eas-59"
+    "id": "eas-76"
    }
   ],
   [
@@ -1338,7 +1678,7 @@
     "req": "須碩士；英語授課",
     "tag": "博士",
     "href": "https://idas.nccu.edu.tw/PageDoc/Detail?fid=13492&id=38545",
-    "id": "eas-60"
+    "id": "eas-77"
    }
   ],
   [
@@ -1358,7 +1698,7 @@
     "req": "英語授課",
     "tag": "碩博",
     "href": "https://gsis.snu.ac.kr/",
-    "id": "eas-61"
+    "id": "eas-78"
    }
   ],
   [
@@ -1378,7 +1718,7 @@
     "req": "28歲以下；英語授課",
     "tag": "碩士",
     "href": "https://www.schwarzmanscholars.org/",
-    "id": "eas-62"
+    "id": "eas-79"
    }
   ],
   [
@@ -1398,7 +1738,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://study.unimelb.edu.au/find/courses/graduate/master-of-contemporary-chinese-studies/",
-    "id": "eas-63"
+    "id": "eas-80"
    }
   ],
   [
@@ -1418,7 +1758,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-taiwan-studies",
-    "id": "eas-64"
+    "id": "eas-81"
    }
   ],
   [
@@ -1438,7 +1778,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-japanese-studies-and-intensive-language",
-    "id": "eas-65"
+    "id": "eas-82"
    }
   ],
   [
@@ -1458,7 +1798,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-japanese-studies-dual-degree-programme",
-    "id": "eas-66"
+    "id": "eas-83"
    }
   ],
   [
@@ -1478,7 +1818,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-and-intensive-language-japanese",
-    "id": "eas-67"
+    "id": "eas-84"
    }
   ],
   [
@@ -1498,7 +1838,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.soas.ac.uk/east-asia/",
-    "id": "eas-68"
+    "id": "eas-85"
    }
   ],
   [
@@ -1518,7 +1858,7 @@
     "req": "2027年9月27日開學",
     "tag": "碩士",
     "href": "https://www.lse.ac.uk/study-at-lse/graduate/msc-china-in-comparative-perspective",
-    "id": "eas-69"
+    "id": "eas-86"
    }
   ],
   [
@@ -1538,7 +1878,7 @@
     "req": "不要求中文基礎",
     "tag": "碩士",
     "href": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/china-and-globalisation-msc",
-    "id": "eas-70"
+    "id": "eas-87"
    }
   ],
   [
@@ -1558,7 +1898,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.kcl.ac.uk/study/postgraduate-research/areas/chinese-studies-research-mphil-phd",
-    "id": "eas-71"
+    "id": "eas-88"
    }
   ],
   [
@@ -1578,7 +1918,7 @@
     "req": "2027年1月5日截止",
     "tag": "博士",
     "href": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-asian-and-middle-eastern-studies",
-    "id": "eas-72"
+    "id": "eas-89"
    }
   ],
   [
@@ -1598,7 +1938,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.ed.ac.uk/literatures-languages-cultures/asian-studies",
-    "id": "eas-73"
+    "id": "eas-90"
    }
   ],
   [
@@ -1618,7 +1958,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://study.ed.ac.uk/programmes/postgraduate-research/974-korean-studies",
-    "id": "eas-74"
+    "id": "eas-91"
    }
   ],
   [
@@ -1638,7 +1978,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://phd.leeds.ac.uk/research-area/172-languages-cultures-and-societies",
-    "id": "eas-75"
+    "id": "eas-92"
    }
   ],
   [
@@ -1658,7 +1998,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08014/phd-east-asian-studies/",
-    "id": "eas-76"
+    "id": "eas-93"
    }
   ],
   [
@@ -1678,7 +2018,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/06087/phd-chinese-studies/",
-    "id": "eas-77"
+    "id": "eas-94"
    }
   ],
   [
@@ -1698,7 +2038,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/06905/phd-japanese-studies/",
-    "id": "eas-78"
+    "id": "eas-95"
    }
   ],
   [
@@ -1718,7 +2058,7 @@
     "req": "以官網為準",
     "tag": "博士",
     "href": "https://www.bristol.ac.uk/study/postgraduate/research/east-asian-studies/",
-    "id": "eas-79"
+    "id": "eas-96"
    }
   ],
   [
@@ -1738,7 +2078,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.durham.ac.uk/departments/academic/modern-languages-cultures/undergraduate-study/language-areas/chinese-studies/",
-    "id": "eas-80"
+    "id": "eas-97"
    }
   ],
   [
@@ -1758,7 +2098,7 @@
     "req": "2:1，一般需碩士",
     "tag": "博士",
     "href": "https://www.nottingham.ac.uk/pgstudy/course/research/modern-languages-and-culture-phd",
-    "id": "eas-81"
+    "id": "eas-98"
    }
   ],
   [
@@ -1778,7 +2118,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.gla.ac.uk/postgraduate/research/chinese-studies/",
-    "id": "eas-82"
+    "id": "eas-99"
    }
   ],
   [
@@ -1798,7 +2138,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.st-andrews.ac.uk/modern-languages/subjects/chinese/",
-    "id": "eas-83"
+    "id": "eas-100"
    }
   ],
   [
@@ -1818,7 +2158,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.sainsbury-institute.org/teaching/ma-in-interdisciplinary-japanese-studies",
-    "id": "eas-84"
+    "id": "eas-101"
    }
   ],
   [
@@ -1838,7 +2178,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-chinese-studies-and-intensive-language",
-    "id": "eas-85"
+    "id": "eas-102"
    }
   ],
   [
@@ -1858,7 +2198,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-korean-studies-and-intensive-language",
-    "id": "eas-86"
+    "id": "eas-103"
    }
   ],
   [
@@ -1878,7 +2218,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-history-art-and-archaeology-east-asia",
-    "id": "eas-87"
+    "id": "eas-104"
    }
   ],
   [
@@ -1898,7 +2238,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-history-art-and-archaeology-east-asia-and-intensive-language",
-    "id": "eas-88"
+    "id": "eas-105"
    }
   ],
   [
@@ -1918,7 +2258,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-and-intensive-language-chinese",
-    "id": "eas-89"
+    "id": "eas-106"
    }
   ],
   [
@@ -1938,7 +2278,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.soas.ac.uk/study/find-course/ma-translation-and-intercultural-studies",
-    "id": "eas-90"
+    "id": "eas-107"
    }
   ],
   [
@@ -1958,7 +2298,7 @@
     "req": "2027年3月22日截止",
     "tag": "碩士",
     "href": "https://www.lse.ac.uk/study-at-lse/graduate/lse-pku-double-degree-in-msc-international-affairs",
-    "id": "eas-91"
+    "id": "eas-108"
    }
   ],
   [
@@ -1978,7 +2318,7 @@
     "req": "隨到隨審",
     "tag": "碩士",
     "href": "https://www.lse.ac.uk/study-at-lse/graduate/lse-fudan-double-degree-in-the-global-political-economy-of-china-and-europe",
-    "id": "eas-92"
+    "id": "eas-109"
    }
   ],
   [
@@ -1998,7 +2338,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.bbk.ac.uk/school/creative-arts-culture-and-communication/japanese",
-    "id": "eas-93"
+    "id": "eas-110"
    }
   ],
   [
@@ -2018,7 +2358,7 @@
     "req": "2027年1月26日截止",
     "tag": "碩士",
     "href": "https://www.ox.ac.uk/admissions/graduate/courses/msc-contemporary-chinese-studies",
-    "id": "eas-94"
+    "id": "eas-111"
    }
   ],
   [
@@ -2038,7 +2378,7 @@
     "req": "2027年1月5日截止",
     "tag": "碩士",
     "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-traditional-china",
-    "id": "eas-95"
+    "id": "eas-112"
    }
   ],
   [
@@ -2058,7 +2398,7 @@
     "req": "2027年1月5日截止",
     "tag": "碩士",
     "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-korean-studies",
-    "id": "eas-96"
+    "id": "eas-113"
    }
   ],
   [
@@ -2078,7 +2418,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.ox.ac.uk/admissions/graduate/courses/mst-asian-and-middle-eastern-studies",
-    "id": "eas-97"
+    "id": "eas-114"
    }
   ],
   [
@@ -2098,7 +2438,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.postgraduate.study.cam.ac.uk/courses/directory/amammpchr",
-    "id": "eas-98"
+    "id": "eas-115"
    }
   ],
   [
@@ -2118,7 +2458,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.ncl.ac.uk/postgraduate/degrees/7823f/",
-    "id": "eas-99"
+    "id": "eas-116"
    }
   ],
   [
@@ -2138,7 +2478,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.ncl.ac.uk/sml/study-with-us/postgraduate/research/",
-    "id": "eas-100"
+    "id": "eas-117"
    }
   ],
   [
@@ -2158,7 +2498,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.liverpool.ac.uk/languages-cultures-and-film/study/subjects/chinese/",
-    "id": "eas-101"
+    "id": "eas-118"
    }
   ],
   [
@@ -2178,7 +2518,7 @@
     "req": "以官網為準",
     "tag": "碩博",
     "href": "https://www.lancashire.ac.uk/subjects/languages",
-    "id": "eas-102"
+    "id": "eas-119"
    }
   ],
   [
@@ -2198,7 +2538,7 @@
     "req": "2:2 或以上",
     "tag": "碩士",
     "href": "https://www.uwtsd.ac.uk/programme-courses/postgraduate-pgce/history-and-archaeology/chinese-buddhist-textual-studies-full",
-    "id": "eas-103"
+    "id": "eas-120"
    }
   ],
   [
@@ -2218,7 +2558,7 @@
     "req": "以官網為準",
     "tag": "碩士",
     "href": "https://www.uwtsd.ac.uk/sinology",
-    "id": "eas-104"
+    "id": "eas-121"
    }
   ]
  ]
