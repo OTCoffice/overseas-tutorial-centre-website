@@ -1,4 +1,4 @@
-// 生產環境自動部署設定（對照 cloudflare/README.md）。密鑰保留在 Cloudflare，不寫入倉庫。
+// 生產環境自動部署設定：推送到 main 即由 Cloudflare 構建發布（對照 cloudflare/README.md）。密鑰保留在 Cloudflare。
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "otc-portal-free",
