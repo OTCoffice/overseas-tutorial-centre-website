@@ -52,6 +52,7 @@ const groups=[
       ["愛蘭升本","/zh/services/ireland-top-up/","愛爾蘭專升本：七級加讀一年拿八級榮譽學士，公立理大學費每年 €12,500 起，畢業可留 12 個月找工；免代辦費。"],
       ["泰國語校","/zh/services/thailand-language-school/","曼谷英語語校與學生簽證：語校 90 天一續、最長一年；讀大學學位可一年一延。"],
       ["西語語校","/zh/services/spain-language-school/","西班牙語校長期學生簽證：台北送件、每週約 20 小時面授、語言課只能延期一次。"],
+      ["英語求職","/zh/services/japan-english-jobs/","只會英語去日本工作：崗位、簽證與路線。"],
       ["日本語校","/zh/services/japan-language-school/","日本語言學校：認可語校、入學時期、N5 門檻、各校學費，語校後升大學或專門學校。"],
       ["日本專門","/zh/services/japan-senmon/","日本專門學校：日語 N2 或語校一年，影視、動畫遊戲、時尚、料理、IT、酒店 27 所東京大阪學校學費。"],
       ["專科出國","/zh/services/diploma-to-degree-abroad/","15 萬預算比較馬來西亞、韓國專升本及專升碩，另列英國 Top-up 和澳洲學分減免。"],

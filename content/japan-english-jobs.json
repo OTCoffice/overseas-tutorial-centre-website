@@ -1,0 +1,629 @@
+{
+ "slug": "japan-english-jobs",
+ "path": "/zh/services/japan-english-jobs/",
+ "name": "英語求職",
+ "en": "Working in Japan with English",
+ "titleZh": "不會日語能去日本工作嗎？只會英語的工作、簽證與路線",
+ "summaryZh": "只會英語去日本：哪些工作能做、要什麼簽證、去哪投，沒條件時怎麼先讀書。",
+ "parent": "/zh/services/categories/employment/",
+ "shareImageZh": "/assets/social/japan-english-jobs-share-20270101.png",
+ "socialImageVersion": "v=20270101-us-style",
+ "socialImageWidth": 1200,
+ "socialImageHeight": 600,
+ "socialImageSource": "share-only",
+ "socialTitleZh": "不會日語能去日本工作嗎",
+ "directory": {
+  "title": "英語求職",
+  "subtitle": "按步驟看，點「立即諮詢」問自己的情況。",
+  "searchPlaceholder": "搜尋 外教、IT、簽證",
+  "groupTitle": "英語求職",
+  "tipLabel": "先說清楚",
+  "tip": "能去，但崗位窄：主要看學歷、專業和年資。長住和升職仍要學日語。不包工作、不包簽證。",
+  "tabs": [
+   {
+    "id": "job",
+    "label": "選崗位"
+   },
+   {
+    "id": "visa",
+    "label": "辦簽證"
+   },
+   {
+    "id": "apply",
+    "label": "投簡歷"
+   },
+   {
+    "id": "study",
+    "label": "先讀書"
+   },
+   {
+    "id": "help",
+    "label": "找代辦"
+   }
+  ],
+  "groups": [
+   {
+    "id": "tech",
+    "label": "技術崗位",
+    "desc": "英語機會最多"
+   },
+   {
+    "id": "teach",
+    "label": "教育崗位",
+    "desc": "看英語背景"
+   },
+   {
+    "id": "biz",
+    "label": "其他行業",
+    "desc": "多數要日語"
+   },
+   {
+    "id": "visa",
+    "label": "簽證類別",
+    "desc": "各有門檻"
+   },
+   {
+    "id": "where",
+    "label": "招聘渠道",
+    "desc": "去哪投"
+   },
+   {
+    "id": "steps",
+    "label": "求職步驟",
+    "desc": "從履歷到入境"
+   },
+   {
+    "id": "degree",
+    "label": "升學路線",
+    "desc": "先讀後找"
+   },
+   {
+    "id": "svc",
+    "label": "代辦服務",
+    "desc": "評估報價"
+   }
+  ],
+  "cards": [
+   {
+    "tab": "job",
+    "id": "dev",
+    "title": "軟件開發",
+    "region": "軟件開發",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">工程師 <i>Software developer</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">English-speaking engineering roles</p><div class=\"ap-g\"><b>要點</b><dl><dt>日語</dt><dd class=ap-yes>不少職位不要求</dd><dt>門檻</dt><dd>相關學歷或年資</dd><dt>競爭</dt><dd class=ap-tbd>只會英語的崗位很搶</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有寫程式的底子，這條最通。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%BB%9F%E4%BB%B6%E9%96%8B%E7%99%BC"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.tokyodev.com/articles/first-job-programmer-japan"
+    },
+    "more": "<h4>中文摘要</h4><p>TokyoDev 2025 年開發者調查中，約半數受訪者工作中很少或從不用日語。</p><p>只要求英語的職位競爭激烈。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.tokyodev.com/articles/first-job-programmer-japan\">TokyoDev：在日本做開發者（第三方）</a></li></ul>",
+    "group": "tech"
+   },
+   {
+    "tab": "job",
+    "id": "data",
+    "title": "數據 AI",
+    "region": "數據 AI",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">技術崗 <i>Data and AI</i></span><span class=\"ap-v tbd\">有難度</span></p><p class=\"ap-en\">Data, AI and cloud roles</p><div class=\"ap-g\"><b>要點</b><dl><dt>日語</dt><dd>看公司</dd><dt>要看</dt><dd>作品、年資</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>外資和英語團隊機會多些，新人要拿得出作品。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E6%95%B8%E6%93%9A%20AI"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.tokyodev.com/articles/first-job-programmer-japan"
+    },
+    "more": "<h4>中文摘要</h4><p>是否要求日語由各公司決定，投遞前看職缺的語言欄。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.tokyodev.com/articles/first-job-programmer-japan\">TokyoDev：在日本做開發者（第三方）</a></li></ul>",
+    "group": "tech"
+   },
+   {
+    "tab": "job",
+    "id": "it-study",
+    "title": "IT升學",
+    "region": "IT升學",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">先讀修士 <i>IT master</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Master’s then job hunting</p><div class=\"ap-g\"><b>要點</b><dl><dt>途徑</dt><dd>英語授課修士</dd><dt>之後</dt><dd>在日本就活</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有年資的，先讀書再找工作穩得多。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9AIT%E5%8D%87%E5%AD%B8"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-it/"
+    },
+    "more": "<h4>中文摘要</h4><p>計算機專業修士、學費、英語項目與就活時間見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-it/\">OTC 專頁</a></li></ul>",
+    "group": "tech"
+   },
+   {
+    "tab": "job",
+    "id": "eikaiwa",
+    "title": "英會話校",
+    "region": "英會話校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教英語 <i>Eikaiwa</i></span><span class=\"ap-v tbd\">有難度</span></p><p class=\"ap-en\">English conversation schools</p><div class=\"ap-g\"><b>要點</b><dl><dt>學歷</dt><dd>本科以上</dd><dt>英語</dt><dd>母語級；非母語多要 12 年英語授課</dd><dt>月薪</dt><dd>約 25–30 萬日元（第三方）</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國內普通本科、沒讀過英語授課的，這條很難過簽。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%8B%B1%E6%9C%83%E8%A9%B1%E6%A0%A1"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://interacnetwork.com/how-to-apply/requirements"
+    },
+    "more": "<h4>中文摘要</h4><p>僱主要求：英語母語級、接受至少 12 年英語授課教育、大學本科。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://interacnetwork.com/how-to-apply/requirements\">Interac：ALT 應聘條件（僱主）</a></li></ul>",
+    "group": "teach"
+   },
+   {
+    "tab": "job",
+    "id": "alt",
+    "title": "公校外教",
+    "region": "公校外教",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">ALT <i>Assistant Language Teacher</i></span><span class=\"ap-v tbd\">有難度</span></p><p class=\"ap-en\">ALT in public schools</p><div class=\"ap-g\"><b>要點</b><dl><dt>學歷</dt><dd>本科以上</dd><dt>要求</dt><dd>12 年英語授課教育</dd><dt>國籍</dt><dd>部分項目按國籍招</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>國際學校一路讀上來的可以試。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%85%AC%E6%A0%A1%E5%A4%96%E6%95%99"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://interacnetwork.com/how-to-apply/requirements"
+    },
+    "more": "<h4>中文摘要</h4><p>ALT 配合日本教師在公立中小學上課；應聘要求本科及 12 年英語授課教育。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://interacnetwork.com/how-to-apply/requirements\">Interac：ALT 應聘條件（僱主）</a></li></ul>",
+    "group": "teach"
+   },
+   {
+    "tab": "job",
+    "id": "intl-school",
+    "title": "國際學校",
+    "region": "國際學校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">教師 <i>International school</i></span><span class=\"ap-v tbd\">有難度</span></p><p class=\"ap-en\">International school teacher</p><div class=\"ap-g\"><b>要點</b><dl><dt>要有</dt><dd>教師資格與教學經驗</dd><dt>日語</dt><dd>多不要求</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>是老師出身才考慮。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%9C%8B%E9%9A%9B%E5%AD%B8%E6%A0%A1"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://interacnetwork.com/how-to-apply/requirements"
+    },
+    "more": "<h4>中文摘要</h4><p>國際學校另按學校要求招聘，一般看教師資格與經驗。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://interacnetwork.com/how-to-apply/requirements\">Interac：ALT 應聘條件（僱主）</a></li></ul>",
+    "group": "teach"
+   },
+   {
+    "tab": "job",
+    "id": "sales",
+    "title": "外資企業",
+    "region": "外資企業",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">商務崗 <i>Foreign firms</i></span><span class=\"ap-v tbd\">有難度</span></p><p class=\"ap-en\">Business roles at multinationals</p><div class=\"ap-g\"><b>要點</b><dl><dt>日語</dt><dd>對日本客戶的多要 N2</dd><dt>要看</dt><dd>行業年資</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有幾年對口經驗、英語工作過，才有競爭力。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%A4%96%E8%B3%87%E4%BC%81%E6%A5%AD"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    },
+    "more": "<h4>中文摘要</h4><p>主要用語言能力做對人業務者，第 3、4 類企業須提交 CEFR B2 相當的語言證明（按工作用語言）。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/status/gijinkoku.html\">出入國在留管理廳：技術・人文知識・國際業務</a></li></ul>",
+    "group": "biz"
+   },
+   {
+    "tab": "job",
+    "id": "hotel",
+    "title": "酒店服務",
+    "region": "酒店服務",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">接客 <i>Hospitality</i></span><span class=\"ap-v no\">不行</span></p><p class=\"ap-en\">Front desk and service</p><div class=\"ap-g\"><b>要點</b><dl><dt>日語</dt><dd class=ap-no>基本要 N2</dd><dt>替代</dt><dd>先學日語</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>接待客人的崗位，只會英語行不通。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E9%85%92%E5%BA%97%E6%9C%8D%E5%8B%99"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-hotel-work/"
+    },
+    "more": "<h4>中文摘要</h4><p>酒店前台技人國與特定技能的日語要求見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-hotel-work/\">OTC 專頁</a></li></ul>",
+    "group": "biz"
+   },
+   {
+    "tab": "job",
+    "id": "factory",
+    "title": "藍領現場",
+    "region": "藍領現場",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">特定技能 <i>Specified skilled worker</i></span><span class=\"ap-v no\">不行</span></p><p class=\"ap-en\">SSW requires Japanese</p><div class=\"ap-g\"><b>要點</b><dl><dt>要考</dt><dd class=ap-no>日語＋行業技能</dd><dt>學歷</dt><dd>不要求本科</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>藍領簽證一樣要考日語。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%97%8D%E9%A0%98%E7%8F%BE%E5%A0%B4"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/insights/japan-specified-skilled-worker-guide/"
+    },
+    "more": "<h4>中文摘要</h4><p>特定技能須通過日語測試及行業技能測試，19 個領域見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/insights/japan-specified-skilled-worker-guide/\">OTC 專頁</a></li></ul>",
+    "group": "biz"
+   },
+   {
+    "tab": "visa",
+    "id": "gijinkoku",
+    "title": "技人國",
+    "region": "技人國",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">主要工簽 <i>Engineer / Humanities</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">Most common work visa</p><div class=\"ap-g\"><b>要點</b><dl><dt>學歷</dt><dd>本科，或相關年資</dd><dt>工作</dt><dd>要和專業對口</dd><dt>雇主</dt><dd>先拿到內定</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>工簽跟著工作走，先有公司要，才辦得了。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E6%8A%80%E4%BA%BA%E5%9C%8B"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    },
+    "more": "<h4>中文摘要</h4><p>「技術・人文知識・國際業務」要求學歷或實務經驗與工作內容相關。</p><p>2026 年 4 月 15 日起，部分企業的對人業務崗位須另交語言能力證明。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/status/gijinkoku.html\">出入國在留管理廳：技術・人文知識・國際業務</a></li></ul>",
+    "group": "visa"
+   },
+   {
+    "tab": "visa",
+    "id": "b2-rule",
+    "title": "語言新規",
+    "region": "語言新規",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">2026 起 <i>Language rule</i></span><span class=\"ap-v tbd\">注意</span></p><p class=\"ap-en\">CEFR B2 for language-based roles</p><div class=\"ap-g\"><b>要點</b><dl><dt>對象</dt><dd>第 3、4 類企業的對人業務</dd><dt>標準</dt><dd>工作用語言 B2</dd><dt>日語</dt><dd>N2 等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>網上舊帖說完全不用語言證明，現在要看崗位。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%AA%9E%E8%A8%80%E6%96%B0%E8%A6%8F"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    },
+    "more": "<h4>中文摘要</h4><p>2026 年 4 月 15 日起的申請適用；日本大學畢業等可視同具備日語 B2。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/status/gijinkoku.html\">出入國在留管理廳：技術・人文知識・國際業務</a></li></ul>",
+    "group": "visa"
+   },
+   {
+    "tab": "visa",
+    "id": "jfind",
+    "title": "名校求職",
+    "region": "名校求職",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">J-Find <i>Future Creation Individual</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Job-hunting visa for top universities</p><div class=\"ap-g\"><b>要點</b><dl><dt>學校</dt><dd>世界排名指定名校</dd><dt>畢業</dt><dd>5 年內</dd><dt>存款</dt><dd>約 20 萬日元</dd><dt>停留</dt><dd class=ap-yes>最長 2 年</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>名校畢業的可以先入境再找工作，不用先有內定。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%90%8D%E6%A0%A1%E6%B1%82%E8%81%B7"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.mofa.go.jp/ca/fna/page22e_001037.html"
+    },
+    "more": "<h4>中文摘要</h4><p>指定大學近 5 年畢業者，可在日本停留最長 2 年求職或籌備創業；需證明約 20 萬日元生活資金。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.mofa.go.jp/ca/fna/page22e_001037.html\">日本外務省：未來創造人才簽證</a></li></ul>",
+    "group": "visa"
+   },
+   {
+    "tab": "visa",
+    "id": "hsp",
+    "title": "高度人才",
+    "region": "高度人才",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">積分 <i>Highly Skilled Professional</i></span><span class=\"ap-v tbd\">有難度</span></p><p class=\"ap-en\">Points-based visa</p><div class=\"ap-g\"><b>要點</b><dl><dt>分數</dt><dd>70 分起</dd><dt>計分</dt><dd>學歷、年收、年齡</dd><dt>好處</dt><dd>永住快</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>日語不是硬門檻，但年收要夠。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E9%AB%98%E5%BA%A6%E4%BA%BA%E6%89%8D"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-highly-skilled-professional/"
+    },
+    "more": "<h4>中文摘要</h4><p>高度人才積分與永住路徑見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-highly-skilled-professional/\">OTC 專頁</a></li></ul>",
+    "group": "visa"
+   },
+   {
+    "tab": "visa",
+    "id": "holiday",
+    "title": "打工度假",
+    "region": "打工度假",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">看護照 <i>Working holiday</i></span><span class=\"ap-v tbd\">注意</span></p><p class=\"ap-en\">Depends on nationality</p><div class=\"ap-g\"><b>要點</b><dl><dt>大陸護照</dt><dd class=ap-no>沒有這個簽證</dd><dt>台港等</dt><dd class=ap-yes>有名額</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看自己拿什麼護照。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E6%89%93%E5%B7%A5%E5%BA%A6%E5%81%87"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-working-holiday/"
+    },
+    "more": "<h4>中文摘要</h4><p>日本打工度假按國籍地區開放，中國大陸不在名單內；台灣、香港可申請。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-working-holiday/\">OTC 專頁</a></li></ul>",
+    "group": "visa"
+   },
+   {
+    "tab": "visa",
+    "id": "student",
+    "title": "留學打工",
+    "region": "留學打工",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">每週 28 時 <i>Student work</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Part-time while studying</p><div class=\"ap-g\"><b>要點</b><dl><dt>上限</dt><dd>每週 28 小時</dd><dt>先辦</dt><dd>資格外活動許可</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>讀書期間邊打工邊學日語。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E7%95%99%E5%AD%B8%E6%89%93%E5%B7%A5"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-coe/"
+    },
+    "more": "<h4>中文摘要</h4><p>留學生取得資格外活動許可後，每週打工以 28 小時為限。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-coe/\">OTC 專頁</a></li></ul>",
+    "group": "visa"
+   },
+   {
+    "tab": "apply",
+    "id": "tokyodev",
+    "title": "開發職缺",
+    "region": "開發職缺",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">網站 <i>TokyoDev</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Developer job board</p><div class=\"ap-g\"><b>要點</b><dl><dt>適合</dt><dd>軟件工程師</dd><dt>看</dt><dd>日語欄、能否海外投</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>可直接篩不要求日語的崗位。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E9%96%8B%E7%99%BC%E8%81%B7%E7%BC%BA"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.tokyodev.com/articles/first-job-programmer-japan"
+    },
+    "more": "<h4>中文摘要</h4><p>列出面向國際開發者的職位，標明日語要求與是否接受海外申請。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.tokyodev.com/articles/first-job-programmer-japan\">TokyoDev：在日本做開發者（第三方）</a></li></ul>",
+    "group": "where"
+   },
+   {
+    "tab": "apply",
+    "id": "boards",
+    "title": "雙語職缺",
+    "region": "雙語職缺",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">網站 <i>Bilingual job boards</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Daijob, CareerCross, GaijinPot</p><div class=\"ap-g\"><b>要點</b><dl><dt>適合</dt><dd>商務、教育、服務</dd><dt>看</dt><dd>最低日語等級</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>職缺寫 Japanese: None 的才投。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E9%9B%99%E8%AA%9E%E8%81%B7%E7%BC%BA"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.tokyodev.com/articles/first-job-programmer-japan"
+    },
+    "more": "<h4>中文摘要</h4><p>雙語招聘網站的職缺多列最低日語等級，投遞前逐條核對。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.tokyodev.com/articles/first-job-programmer-japan\">TokyoDev：在日本做開發者（第三方）</a></li></ul>",
+    "group": "where"
+   },
+   {
+    "tab": "apply",
+    "id": "linkedin",
+    "title": "領英內推",
+    "region": "領英內推",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">人脈 <i>LinkedIn</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Referrals and recruiters</p><div class=\"ap-g\"><b>要點</b><dl><dt>做法</dt><dd>英文檔案＋主動聯絡</dd><dt>對象</dt><dd>獵頭、在日同行</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>外資和英語團隊常看領英。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E9%A0%98%E8%8B%B1%E5%85%A7%E6%8E%A8"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.tokyodev.com/articles/first-job-programmer-japan"
+    },
+    "more": "<h4>中文摘要</h4><p>開發者職位可經職缺板、招聘顧問與內推等渠道投遞。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.tokyodev.com/articles/first-job-programmer-japan\">TokyoDev：在日本做開發者（第三方）</a></li></ul>",
+    "group": "where"
+   },
+   {
+    "tab": "apply",
+    "id": "resume",
+    "title": "英文履歷",
+    "region": "英文履歷",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">材料 <i>Resume</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">English resume</p><div class=\"ap-g\"><b>要點</b><dl><dt>英語崗</dt><dd>交英文履歷</dd><dt>重點</dt><dd>項目、成果、簽證情況</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簡歷寫清楚做過什麼，比寫性格有用。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%8B%B1%E6%96%87%E5%B1%A5%E6%AD%B7"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.tokyodev.com/articles/first-job-programmer-japan"
+    },
+    "more": "<h4>中文摘要</h4><p>申請英語崗位用英文履歷；日系崗位另備日文履歷書。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.tokyodev.com/articles/first-job-programmer-japan\">TokyoDev：在日本做開發者（第三方）</a></li></ul>",
+    "group": "steps"
+   },
+   {
+    "tab": "apply",
+    "id": "interview",
+    "title": "線上面試",
+    "region": "線上面試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">流程 <i>Interview</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Remote interviews</p><div class=\"ap-g\"><b>要點</b><dl><dt>常見</dt><dd>多輪線上</dd><dt>先問</dt><dd>是否代辦簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>第一輪就問清楚公司肯不肯擔保簽證。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E7%B7%9A%E4%B8%8A%E9%9D%A2%E8%A9%A6"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.tokyodev.com/articles/first-job-programmer-japan"
+    },
+    "more": "<h4>中文摘要</h4><p>是否接受海外申請、是否擔保簽證，各公司不同。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.tokyodev.com/articles/first-job-programmer-japan\">TokyoDev：在日本做開發者（第三方）</a></li></ul>",
+    "group": "steps"
+   },
+   {
+    "tab": "apply",
+    "id": "coe",
+    "title": "在留資格",
+    "region": "在留資格",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">COE <i>Certificate of Eligibility</i></span><span class=\"ap-v ok\">必備</span></p><p class=\"ap-en\">Employer files the COE</p><div class=\"ap-g\"><b>要點</b><dl><dt>誰辦</dt><dd>一般由公司</dd><dt>之後</dt><dd>到使館領簽證</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>公司交付 COE 後才去辦簽證。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%9C%A8%E7%95%99%E8%B3%87%E6%A0%BC"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    },
+    "more": "<h4>中文摘要</h4><p>海外招聘一般先申請在留資格認定證明書，再憑以申請簽證。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/status/gijinkoku.html\">出入國在留管理廳：技術・人文知識・國際業務</a></li></ul>",
+    "group": "steps"
+   },
+   {
+    "tab": "apply",
+    "id": "scam",
+    "title": "收費陷阱",
+    "region": "收費陷阱",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">防騙 <i>Scams</i></span><span class=\"ap-v no\">不行</span></p><p class=\"ap-en\">Beware of paid job offers</p><div class=\"ap-g\"><b>要點</b><dl><dt>警惕</dt><dd>收錢包工作、包簽</dd><dt>要看</dt><dd>公司名、合同</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>沒有公司名和合同的，一分錢別付。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E6%94%B6%E8%B2%BB%E9%99%B7%E9%98%B1"
+    },
+    "secondary": {
+     "label": "官方說明",
+     "href": "https://www.moj.go.jp/isa/applications/status/gijinkoku.html"
+    },
+    "more": "<h4>中文摘要</h4><p>工簽審查對象是實際雇主與工作內容，沒有人能包過。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"https://www.moj.go.jp/isa/applications/status/gijinkoku.html\">出入國在留管理廳：技術・人文知識・國際業務</a></li></ul>",
+    "group": "steps"
+   },
+   {
+    "tab": "study",
+    "id": "sgu",
+    "title": "英授學位",
+    "region": "英授學位",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">本科修士 <i>English-taught degrees</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Degrees taught in English</p><div class=\"ap-g\"><b>要點</b><dl><dt>語言</dt><dd>雅思／托福</dd><dt>學校</dt><dd>東大、早慶、京大等</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不會日語也能入學，在讀期間補日語。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%8B%B1%E6%8E%88%E5%AD%B8%E4%BD%8D"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-sgu-planning/"
+    },
+    "more": "<h4>中文摘要</h4><p>英語授課本科與碩士的分數、學費和截止日期見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-sgu-planning/\">OTC 專頁</a></li></ul>",
+    "group": "degree"
+   },
+   {
+    "tab": "study",
+    "id": "grad",
+    "title": "大學院",
+    "region": "大學院",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">修士 <i>Graduate school</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Master’s route</p><div class=\"ap-g\"><b>要點</b><dl><dt>適合</dt><dd>已有本科</dd><dt>出口</dt><dd>就活、技人國</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>有本科的，讀修士是換身分最穩的路之一。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%A4%A7%E5%AD%B8%E9%99%A2"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-graduate-application/"
+    },
+    "more": "<h4>中文摘要</h4><p>大學院選校與申請規劃見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-graduate-application/\">OTC 專頁</a></li></ul>",
+    "group": "degree"
+   },
+   {
+    "tab": "study",
+    "id": "lang",
+    "title": "語言學校",
+    "region": "語言學校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學日語 <i>Language school</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Learn Japanese first</p><div class=\"ap-g\"><b>要點</b><dl><dt>目標</dt><dd>一兩年到 N2</dd><dt>打工</dt><dd>每週 28 小時</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>想長住日本，日語遲早要補。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%A0%A1"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-language-school/"
+    },
+    "more": "<h4>中文摘要</h4><p>日本語言學校入學、學費與升學見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-language-school/\">OTC 專頁</a></li></ul>",
+    "group": "degree"
+   },
+   {
+    "tab": "study",
+    "id": "senmon",
+    "title": "專門學校",
+    "region": "專門學校",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">學技術 <i>Vocational college</i></span><span class=\"ap-v tbd\">有難度</span></p><p class=\"ap-en\">Japanese-taught</p><div class=\"ap-g\"><b>要點</b><dl><dt>日語</dt><dd class=ap-no>要求 N2 左右</dd><dt>好處</dt><dd>學一門手藝</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先有日語底子再考慮。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%B0%88%E9%96%80%E5%AD%B8%E6%A0%A1"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-senmon/"
+    },
+    "more": "<h4>中文摘要</h4><p>專門學校的學費與日語門檻見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-senmon/\">OTC 專頁</a></li></ul>",
+    "group": "degree"
+   },
+   {
+    "tab": "help",
+    "id": "assess",
+    "title": "背景評估",
+    "region": "背景評估",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">第一步 <i>Assessment</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Which route fits</p><div class=\"ap-g\"><b>要點</b><dl><dt>要看</dt><dd>學歷、年資、英語、護照</dd><dt>費用</dt><dd>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>先看清楚能走哪條，再花錢花時間。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E8%83%8C%E6%99%AF%E8%A9%95%E4%BC%B0"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-employment-preparation/"
+    },
+    "more": "<h4>中文摘要</h4><p>日本就業準備的路線與分流見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-employment-preparation/\">OTC 專頁</a></li></ul>",
+    "group": "svc"
+   },
+   {
+    "tab": "help",
+    "id": "cv",
+    "title": "履歷面試",
+    "region": "履歷面試",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">輔導 <i>CV and interview</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Resume and interview prep</p><div class=\"ap-g\"><b>要點</b><dl><dt>做</dt><dd>英文履歷、模擬面試</dd><dt>費用</dt><dd>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>不承諾內定。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%B1%A5%E6%AD%B7%E9%9D%A2%E8%A9%A6"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-employment-preparation/"
+    },
+    "more": "<h4>中文摘要</h4><p>按目標崗位整理履歷與面試。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-employment-preparation/\">OTC 專頁</a></li></ul>",
+    "group": "svc"
+   },
+   {
+    "tab": "help",
+    "id": "apply-study",
+    "title": "升學申請",
+    "region": "升學申請",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">代辦 <i>Study applications</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Apply to Japanese schools</p><div class=\"ap-g\"><b>要點</b><dl><dt>做</dt><dd>選校、文書、網申</dd><dt>費用</dt><dd>評估報價</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>走讀書路線的一條龍跟進。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E5%8D%87%E5%AD%B8%E7%94%B3%E8%AB%8B"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-graduate-application/"
+    },
+    "more": "<h4>中文摘要</h4><p>選校、文書與申請安排見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-graduate-application/\">OTC 專頁</a></li></ul>",
+    "group": "svc"
+   },
+   {
+    "tab": "help",
+    "id": "visa-help",
+    "title": "簽證材料",
+    "region": "簽證材料",
+    "chips": [],
+    "desc": "<p class=\"ap-top\"><span class=\"ap-uni\">整理 <i>Visa documents</i></span><span class=\"ap-v ok\">可行</span></p><p class=\"ap-en\">Document preparation</p><div class=\"ap-g\"><b>要點</b><dl><dt>做</dt><dd>材料清單、翻譯</dd><dt>正式遞交</dt><dd>本人、公司或持牌人士</dd></dl></div><p class=\"ap-hl\"><b>重點：</b>簽證結果由入管決定。</p>",
+    "primary": {
+     "label": "立即諮詢",
+     "href": "https://wa.me/447947991572?text=%E6%83%B3%E8%AB%AE%E8%A9%A2%E8%8B%B1%E8%AA%9E%E5%8E%BB%E6%97%A5%E6%9C%AC%E5%B7%A5%E4%BD%9C%EF%BC%9A%E7%B0%BD%E8%AD%89%E6%9D%90%E6%96%99"
+    },
+    "secondary": {
+     "label": "查看專頁",
+     "href": "/zh/services/japan-visa/"
+    },
+    "more": "<h4>中文摘要</h4><p>日本簽證類別與材料見專頁。</p><p class=\"cd-source\">中文整理，以原文為準。核對：2027-01-01。</p><ul><li><a href=\"/zh/services/japan-visa/\">OTC 專頁</a></li></ul>",
+    "group": "svc"
+   }
+  ]
+ }
+}
