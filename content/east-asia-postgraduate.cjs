@@ -4,7 +4,7 @@ const W = '/zh/services/east-asia-postgraduate/#topic-4';
 module.exports = () => {
   let html = require('./professional-service-page.cjs')(a);
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/services/categories/study/">');
-  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 東亞碩博</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/">留學申請</a> / <a href="/zh/services/categories/study/" class="page-parent-link">留學申請</a> / 東亞碩博</nav>');
+  html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / 東亞研究</nav>', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/services/categories/study/">留學申請</a> / <a href="/zh/services/categories/study/" class="page-parent-link">留學申請</a> / 東亞研究</nav>');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
   const tabs = ['英國','北美','歐洲','亞太'].map(x => ({ id: x, label: x }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
