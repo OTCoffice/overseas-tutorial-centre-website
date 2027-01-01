@@ -64,7 +64,7 @@ def S(cid,title,desc,href):
 extra+=[S('svc-vs','訪問學者','聯絡導師、邀請信、研究計劃與簽證文件準備。','/zh/services/visiting-scholar-support/'),S('svc-phd','博士申請','研究計劃、導師聯絡與全獎申請。','/zh/services/phd-application-coaching/'),S('svc-bphd','商科博士','香港、英美全獎商科博士及在職 DBA。','/zh/subject-planning/business-phd/')]
 groups+=[dict(id='prep',label='申請要點',desc='資助類型、導師、材料、時間',anchor='sec-prep'),dict(id='svc',label='相關服務',desc='OTC 訪學及博士服務',anchor='sec-svc')]
 soon=[c for c in cards if c['st']=='open' and next((r for r in rows if r['id']==c['id']))['iso']][:3]
-tip='；'.join(f"{c['zh']}（{next(r for r in rows if r['id']==c['id'])['deadline']}）" for c in soon)
+tip='；'.join(dict.fromkeys(f"{c['zh']}（{next(r for r in rows if r['id']==c['id'])['deadline']}）" for c in soon))
 matrix=[dict(tab=t,label=short,total=sum(c['tab']==t for c in cards),counts={s:sum(c['tab']==t and s in c['subj'] for c in cards) for s in SK}) for t,_,short,_n in TABS]
 d=json.load(open(f'{ROOT}/content/{slug}.json'))
 d.update({'route':f'/zh/services/{slug}/','file':f'zh/services/{slug}/index.html','slug':slug,'path':f'/zh/services/{slug}/',
