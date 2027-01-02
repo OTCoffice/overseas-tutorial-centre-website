@@ -12,7 +12,7 @@ ${p.en?`<div class="aunz-titles"><h3>${esc(p.code)}</h3><p class="aunz-en">${esc
 <div class="cd-btns"><a class="cd-p" href="${esc(p.url)}" target="_blank" rel="noopener" aria-label="${esc(p.code)} 官方說明">官方說明</a>${p.courseEn?`<a class="aunz-consult" href="https://wa.me/447947991572?text=${encodeURIComponent('我想諮詢澳紐教師課程：'+p.code+'（'+p.en+'）｜'+p.title+'（'+p.courseEn+'）。請招生部協助了解入學資格與申請安排。')}" target="_blank" rel="noopener" aria-label="諮詢${esc(p.code)} ${esc(p.title)}">立即諮詢</a>`:''}</div>
 </article>`;
 const groups=[['apply','申請準備'],['service','申請服務']];
-const sections=a.sections.map(p=>`<section class="aunz-section" id="${p.id}" data-subject="${p.subject}"><h2>${esc(p.title)}</h2>${p.body}<p class="cd-source">官方來源中文摘要 · 核對：2026-12-13；申請時以主管機關最新要求為準。</p></section>`).join('');
+const sections=a.sections.map(p=>`<section class="aunz-section" id="${p.id}" data-subject="${p.subject}"><h2>${esc(p.title)}</h2>${p.body}<p class="cd-source">官方來源中文摘要 · 核對：${p.checked||'2026-12-13'}；申請時以主管機關最新要求為準。</p></section>`).join('');
 const guide=groups.map(([tab,title])=>`<details class="em-guide"><summary>${title}</summary><div class="em-guide-body">${a.guide.filter(c=>c.tab===tab).map(c=>`<section id="${c.id}"><h3>${esc(c.title)}</h3>${c.desc}${c.primary?`<p>${link(c.primary.href,c.primary.label)}</p>`:''}</section>`).join('')}</div></details>`).join('');
 module.exports=()=>pageShell({title:a.titleZh,current:'services',bodyClass:'aunz-teach-page',lang:'zh-Hant',locale:'zh',path:a.path,description:a.summaryZh,image:a.shareImageZh+'?'+a.socialImageVersion,imageWidth:a.socialImageWidth,imageHeight:a.socialImageHeight,imageAlt:a.name,body:`
 <main class="em-directory cd" id="directory">
