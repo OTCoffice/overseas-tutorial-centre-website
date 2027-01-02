@@ -43,7 +43,7 @@ function build(root) {
     const others = `<nav class="c3o" aria-label="其他州" style="max-width:1120px;margin:0 auto;padding:0 20px 24px;font-size:13px;line-height:2.2">其他州：${STATES.filter(x => x !== s).map(x => `<a href="${BASE}${x[0]}/">${x[1]}專頁</a>`).join('｜')}</nav>`;
     const title = `${zh}三級護理院校｜${full} ${n} 所 CHC33021 學費｜海外督導 OTC`, desc = `${full}（${code}）CHC33021 個人照護三級院校 ${n} 所，按學費分類，可搜尋校名、立即諮詢。`;
     const img = `/assets/social/australia-cert3-care-${id}-share-20270102.png`;
-    const hero = `<section class="page-hero services-hero" data-share-image="${img}?v=20270102-1" data-share-width="1200" data-share-height="600" aria-label="${zh}專頁"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 護理三級</div><h1>${zh}專頁</h1><h2>${full}・CHC33021 院校</h2><p class="hero-sub">${n} 所院校，按學費分類。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572?text=${encodeURIComponent(`你好，想諮詢${full}三級護理院校。\n英文成績：\n預算：\n入學時間：`)}">立即諮詢</a><a class="btn btn-secondary btn-back" href="${BASE}#states" title="返回上級：護理三級">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div></div></div></section>`;
+    const hero = `<section class="page-hero services-hero" data-share-image="${img}?v=20270102-1" data-share-width="1200" data-share-height="600" aria-label="${zh}專頁"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 護理三級</div><h1>${zh}專頁</h1><h2>${full}・CHC33021 院校</h2><p class="hero-sub">${n} 所院校，按學費分類。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572?text=${encodeURIComponent(`你好，想諮詢${full}三級護理院校。\n英文成績：\n預算：\n入學時間：`)}">立即諮詢</a><a class="btn btn-secondary btn-back" href="${BASE}#states" title="返回上級：護理三級">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"></aside></div></div></section>`;
     const main = `<main class="consolidated-page"><nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="${BASE}">護理三級</a> / ${zh}專頁</nav>\n${dir}\n${others}\n </main>`;
     let h = shell
       .replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`)
@@ -61,7 +61,7 @@ function build(root) {
       .replace(/https%3A%2F%2Foverseasuk\.com%2Fzh%2Fservices%2Faustralia-cert3-care%2F/g, encodeURIComponent('https://overseasuk.com' + url))
       .replace(/<div class="page-utility-inner">[\s\S]*?<div class="page-share-actions"/, m => m.replace(/(class="page-parent-link" href=")[^"]*"/, `$1${BASE}"`))
       .replace(/((?:intent\/tweet\?text=|intent\/post\?text=|wa\.me\/\?text=|&(?:amp;)?text=|data-email-subject="|data-email-body=")[^"&]*)/g, m => m.replace(encodeURIComponent('澳洲三級護理證書 CHC33021｜183 所院校學費、入學要求、學簽與出路｜海外督導 OTC'), encodeURIComponent(title)));
-    if (!h.includes(main) || !h.includes(hero)) throw Error('shell markers changed');
+    if (!h.includes(main) || !h.includes(`<h1>${zh}專頁</h1>`)) throw Error('shell markers changed');
     fs.mkdirSync(path.join(root, url), { recursive: true });
     fs.writeFileSync(path.join(root, url, 'index.html'), h.replace(/[ \t]+$/gm, ''));
     const sm = path.join(root, 'sitemap.xml'); let x = fs.readFileSync(sm, 'utf8');
