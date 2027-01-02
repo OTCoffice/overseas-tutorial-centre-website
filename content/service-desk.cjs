@@ -206,6 +206,7 @@ const groups=[
       ["英國學簽","/zh/services/uk-student-visa/","CAS 核對、資金證明 28 天、TB 檢測、網申填表及遞簽陪跑。"],
       ["希臘黃金簽證","/zh/services/greece-golden-visa/","雅典與其他地區門檻、家屬、短租限制、轉讓稅與遞件流程。"],
       ["越南簽證","/zh/services/vietnam-visa/","需求確認、文件檢查、申請協調與進度跟進。"],
+      ["澳洲伴侶","/zh/services/australia-partner-visa/","配偶、事實伴侶、未婚伴侶簽證。"],
       ["澳洲旅簽","/zh/services/australia-visitor-visa/","600 訪客簽證：在職收入、資金、行程與回國約束材料整理。"],
       ["英國陪讀","/zh/immigration-alliance/uk/#parent-of-child-student","查家長陪讀簽證的申請條件，對照孩子的年齡和兒童學生簽證。"],
       ["美國E2","/zh/services/us-e2-investor/","台灣等條約國護照投資美國餐廳可不可行？對照北加新店、南加現店兩個項目和子女入學。"],
