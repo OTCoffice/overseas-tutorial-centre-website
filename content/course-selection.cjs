@@ -11,7 +11,7 @@ module.exports = () => {
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const cards = a.cards.map(c => C(c[0], c[1], c[2], c[3], c[4] || {}));
   const dir = renderCardDirectory({
-    title: '選課目錄', subtitle: '莫納什經濟學與通用選課方法；按頁籤篩選，或搜尋課程代碼。',
+    title: '選課目錄', subtitle: '莫納什經濟學學士、商科碩士與通用選課方法；按頁籤篩選，或搜尋課程代碼。',
     searchPlaceholder: '搜尋 ECC2000、計量、退課', groupTitle: '選課目錄',
     tabs, groups: a.groups, tipLabel: '先說清楚', tip: '課程代碼和要求按入學年份走，選之前以本人那一年的手冊為準。',
     cards
