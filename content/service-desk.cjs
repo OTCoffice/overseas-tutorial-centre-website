@@ -231,6 +231,7 @@ const groups=[
       ["歐洲季節工","/zh/services/europe-seasonal-work/","芬蘭冬季、克羅地亞夏季：酒店度假村招工入口、許可、工資和住宿。"],
       ["日本酒店","/zh/services/japan-hotel-work/","酒店前台走技人國還是特定技能，日語要求、找工和防坑。"],
       ["社統考試","/zh/services/korea-kiip/","韓國社會統合課程三種評價的題型、合格線、教材和備考。"],
+      ["澳洲打工","/zh/services/australia-work/","打工度假、學生簽、畢業工簽、僱主擔保、技術移民的門檻和英文要求。"],
       ["407簽證","/zh/services/australia-407-training/","在校生、在職者、考註冊、想做護工和擔保機構分開看 407 條件、流程、官費與收費陷阱。"],
       ["482進度","/zh/services/australia-482-progress/","482 現在審到幾月、五組優先次序、補件與過橋簽證。"],
       ["韓國多簽","/zh/services/korea-multiple-visa/","五年簽到期後，畢業生和去過韓國的人怎樣再辦，附十年多次條件和官方收費。"],

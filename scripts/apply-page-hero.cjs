@@ -75,7 +75,8 @@ function pageTitle(route, lang) {
 function parentRoute(route, html) {
   const owner = require('../content/career-navigation.cjs').parents[route];
   if (owner) return owner;
-  const m = html.match(/class="page-parent-link"[^>]*href="([^"#?]+)"/) || html.match(/href="([^"#?]+)"[^>]*class="page-parent-link"/);
+  // 上級連結可帶 #錨點（如 /zh/services/categories/visa/#visa-applications），取路徑部分
+  const m = html.match(/class="page-parent-link"[^>]*href="([^"#?]+)(?:[#?][^"]*)?"/) || html.match(/href="([^"#?]+)(?:[#?][^"]*)?"[^>]*class="page-parent-link"/);
   if (m && m[1].startsWith('/') && m[1] !== route) return m[1];
   const parts = route.split('/').filter(Boolean);
   while (parts.length > 1) { parts.pop(); const r = '/' + parts.join('/') + '/'; if (fs.existsSync(path.join(ROOT, r, 'index.html'))) return r; }
