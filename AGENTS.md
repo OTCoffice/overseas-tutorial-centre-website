@@ -227,6 +227,10 @@ html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visib
 - 按鈕：`label:'評估報價'`，`href:'https://wa.me/447947991572?text=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%83%B3%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%83%B9%EF%BC%9A'`。`assets/cd-detail.js` 自動套磚紅底色，並把卡片院校、課程帶進訊息。不要再放 Stripe 付款連結；付款連結在書面報價、客戶確認後另發。
 - 例外：官方規費、學費等第三方費用照寫；雅思、模擬面試、英文履歷等固定套餐仍用原付款連結。
 
+## 英國福利公開標價例外（2027-01-02 使用者確認）
+
+`/zh/services/uk-benefits-support/` 公開標價：簡單表格 £30、一般申請 £60、複雜申請 £150、覆核／申訴材料 £150 起；須 FCA 授權或 IAA 註冊的項目寫明不收費代辦。不套用「評估報價」。
+
 ## 考務代辦例外（2026-12-26 使用者確認）
 
 `/zh/services/exam-registration/`（考務代辦，上級為政務代辦）代報名費直接標「£10」，每人每場，官方考費另付；不套用「評估報價」。只代報名，不代考、不保分；規定只能本人報名的考試（如托福）寫「陪同本人操作」。
