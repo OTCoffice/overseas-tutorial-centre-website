@@ -35,43 +35,7 @@ html body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}
 html body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}
 html body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}
 </style><link rel="stylesheet" id="otc-page-hero-css" href="/assets/otc-page-hero.css?v=20261204f">
-<style id="hero-facts-css">
-html:root body:is(body,#otc-compact-layout) #hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-content:stretch}
-html:root body:is(body,#otc-compact-layout) #hero-facts>a{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:6px!important;padding:14px 16px!important;min-height:0!important;text-decoration:none!important;color:#f9f6ee!important;transition:background .2s}
-html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact) .hf-more{display:none!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts>a::before{content:none!important;display:none!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-label{font-size:11px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:.08em;color:rgba(249,246,238,.78)!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-family:inherit;font-size:12px!important;line-height:1.4!important;font-weight:700!important;color:#fff!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value .hf-count{font-size:inherit!important;font-weight:400!important;color:rgba(249,246,238,.82)!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-note{font-size:11px!important;line-height:1.45!important;color:rgba(249,246,238,.82)!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points{display:block!important;margin:0!important;padding:0!important;list-style:none!important;font-size:12px!important;line-height:1.55!important;color:rgba(249,246,238,.9)!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li{margin:0!important;padding:0 0 0 10px!important;position:relative;list-style:none!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li::before{content:"";position:absolute;left:0;top:.65em;width:4px;height:4px;border-radius:50%;background:#e8b84b}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-points{color:#3d4640!important;font-size:11px!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts .hf-more{font-size:12px!important;line-height:1.4!important;color:#e8b84b!important;font-weight:700!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts>a:hover .hf-more,html:root body:is(body,#otc-compact-layout) #hero-facts>a:focus-visible .hf-more{text-decoration:underline}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(4,minmax(0,1fr))!important;margin:12px 0 4px}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a{color:#29332e!important;border-left:4px solid #d7ad55;background:rgba(215,173,85,.14);border-radius:4px;padding:10px 12px!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(2){border-left-color:#5b9a88;background:rgba(91,154,136,.14)}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(3){border-left-color:#d85c3b;background:rgba(216,92,59,.12)}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(4){border-left-color:#7e8faf;background:rgba(126,143,175,.16)}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-label{color:#5d665f!important;font-size:11px!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{color:#1b263d!important;font-size:16px!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-note{color:#58615a!important;font-size:11px!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-more{color:#74333a!important;font-size:11px!important}
-@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{font-size:14px!important}}
-@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-size:12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts>a{padding:10px 12px!important}}
-html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite) .hf-value{font-size:11px!important;font-weight:600!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a{border-left:0!important;position:relative!important;padding-left:14px!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a::before{content:""!important;display:block!important;position:absolute!important;left:0!important;top:12px!important;width:2px!important;height:11px!important;background:#ae9340!important;border-radius:1px}
-html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+2)::before{background:#5b9a88!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
-html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
-@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
-</style><style id="de-work-guide">
+<style id="de-work-guide">
 /* Keep the comparison outside the route filters. */
 #warehouse-18b{box-sizing:border-box;max-width:1060px;margin:12px auto 32px;padding:20px 24px;background:#fffdf8;color:#1b263d;border:1px solid #ded8cb;border-radius:10px;scroll-margin-top:84px;font-size:14px;line-height:1.8;overflow-wrap:anywhere}
 #warehouse-18b .de-kicker{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:12px;color:#74333a;font-weight:600}
@@ -112,7 +76,43 @@ html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy
 }
 @media(max-width:600px){html:root body:is(body,#otc-compact-layout) #directory.cd .cd-grid>.cd-card.cd-mini{grid-column:1/-1}}
 </style>
-</head>
+<style id="hero-facts-css">
+html:root body:is(body,#otc-compact-layout) #hero-facts{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;align-content:stretch}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a{display:flex!important;flex-direction:column!important;justify-content:space-between!important;gap:6px!important;padding:14px 16px!important;min-height:0!important;text-decoration:none!important;color:#f9f6ee!important;transition:background .2s}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;align-content:center!important;align-self:center!important;grid-auto-rows:auto!important;height:auto!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-compact:not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact) .hf-more{display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:10px 12px!important;gap:4px!important;justify-content:flex-start!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a::before{content:none!important;display:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-label{font-size:11px!important;line-height:1.4!important;font-weight:700!important;letter-spacing:.08em;color:rgba(249,246,238,.78)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-family:inherit;font-size:12px!important;line-height:1.4!important;font-weight:700!important;color:#fff!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value .hf-count{font-size:inherit!important;font-weight:400!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-note{font-size:11px!important;line-height:1.45!important;color:rgba(249,246,238,.82)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points{display:block!important;margin:0!important;padding:0!important;list-style:none!important;font-size:12px!important;line-height:1.55!important;color:rgba(249,246,238,.9)!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li{margin:0!important;padding:0 0 0 10px!important;position:relative;list-style:none!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-points li::before{content:"";position:absolute;left:0;top:.65em;width:4px;height:4px;border-radius:50%;background:#e8b84b}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-points{color:#3d4640!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts .hf-more{font-size:12px!important;line-height:1.4!important;color:#e8b84b!important;font-weight:700!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts>a:hover .hf-more,html:root body:is(body,#otc-compact-layout) #hero-facts>a:focus-visible .hf-more{text-decoration:underline}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(4,minmax(0,1fr))!important;margin:12px 0 4px}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a{color:#29332e!important;border-left:4px solid #d7ad55;background:rgba(215,173,85,.14);border-radius:4px;padding:10px 12px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(2){border-left-color:#5b9a88;background:rgba(91,154,136,.14)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(3){border-left-color:#d85c3b;background:rgba(216,92,59,.12)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite>a:nth-child(4){border-left-color:#7e8faf;background:rgba(126,143,175,.16)}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-label{color:#5d665f!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{color:#1b263d!important;font-size:16px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-note{color:#58615a!important;font-size:11px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-more{color:#74333a!important;font-size:11px!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}html:root body:is(body,#otc-compact-layout) #hero-facts.hf-lite .hf-value{font-size:14px!important}}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts .hf-value{font-size:12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts>a{padding:10px 12px!important}}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite) .hf-value{font-size:11px!important;font-weight:600!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a{border-left:0!important;position:relative!important;padding-left:14px!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a::before{content:""!important;display:block!important;position:absolute!important;left:0!important;top:12px!important;width:2px!important;height:11px!important;background:#ae9340!important;border-radius:1px}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+2)::before{background:#5b9a88!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+3)::before{background:#d85c3b!important}
+html:root body:is(body,#otc-compact-layout) #hero-facts:not(.hf-lite)>a:nth-child(4n+4)::before{background:#7e8faf!important}
+@media(max-width:700px){html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact){grid-template-columns:repeat(2,minmax(0,1fr))!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a{padding:8px 8px 8px 12px!important}html:root body:is(body,#otc-compact-layout) #hero-facts:is(:has(>a:nth-child(5)),.hf-compact)>a::before{top:10px!important}}
+</style></head>
 <body>
 
     <header class="site-header">
@@ -135,7 +135,7 @@ html:root body:is(body,#otc-compact-layout) #hero-facts.otc-groups[data-taxonomy
     </header>
 
 
-      <section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 移民聯盟</div><h1>德國移民政策</h1><h2>藍卡・機會卡・雙元制・入籍</h2><p class="hero-sub">按赴德目的查看居留條件、申請資格與官方文件。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/immigration-alliance/" title="返回上級：移民聯盟">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p><a href="https://www.make-it-in-germany.com/en/" target="_blank" rel="noopener">Make it in Germany 官方入口 ↗</a></p></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"><a href="#directory" data-cd-tab="otc"><strong class="hf-value">OTC專頁<span class="hf-count">（8 項）</span></strong><span class="hf-note">已做成專頁的路線</span><span class="hf-more">看 8 項 →</span></a><a href="#directory" data-cd-tab="train"><strong class="hf-value">職業培訓<span class="hf-count">（2 項）</span></strong><span class="hf-note">雙元制與學歷認可</span><span class="hf-more">看 2 項 →</span></a><a href="#directory" data-cd-tab="work"><strong class="hf-value">工作居留<span class="hf-count">（4 項）</span></strong><span class="hf-note">藍卡與專業人才</span><span class="hf-more">看 4 項 →</span></a><a href="#directory" data-cd-tab="job"><strong class="hf-value">求職居留<span class="hf-count">（3 項）</span></strong><span class="hf-note">機會卡與畢業求職</span><span class="hf-more">看 3 項 →</span></a><a href="#directory" data-cd-tab="study"><strong class="hf-value">留學語言<span class="hf-count">（2 項）</span></strong><span class="hf-note">大學與語言課程</span><span class="hf-more">看 2 項 →</span></a><a href="#directory" data-cd-tab="self"><strong class="hf-value">自雇創業<span class="hf-count">（1 項）</span></strong><span class="hf-note">自雇與自由職業</span><span class="hf-more">看 1 項 →</span></a><a href="#directory" data-cd-tab="research"><strong class="hf-value">科研簽證<span class="hf-count">（6 項）</span></strong><span class="hf-note">接待協議、文件、保險</span><span class="hf-more">看 6 項 →</span></a><a href="#directory" data-cd-tab="settle"><strong class="hf-value">家庭定居<span class="hf-count">（3 項）</span></strong><span class="hf-note">家庭團聚、永居與入籍</span><span class="hf-more">看 3 項 →</span></a></aside></div></div></section>
+      <section class="page-hero services-hero"><div class="band"><div class="service-hero-layout"><div><div class="eyebrow">OTC · 移民聯盟</div><h1>德國移民政策</h1><h2>藍卡・機會卡・雙元制・入籍</h2><p class="hero-sub">按赴德目的查看居留條件、申請資格與官方文件。</p><div class="actions"><a class="btn btn-primary" href="https://wa.me/447947991572">立即諮詢</a><a class="btn btn-secondary btn-back" href="/zh/immigration-alliance/" title="返回上級：移民聯盟">← 返回上級</a><a class="btn btn-secondary" href="/zh/site-directory/">全站目錄</a></div><p><a href="https://www.make-it-in-germany.com/en/" target="_blank" rel="noopener">Make it in Germany 官方入口 ↗</a></p></div><aside class="service-hero-panel hf-compact" id="hero-facts" aria-label="重點數字"><a href="#directory" data-cd-tab="train"><strong class="hf-value">職業培訓<span class="hf-count">（9 項）</span></strong><span class="hf-note">雙元制與學歷認可</span><span class="hf-more">看 9 項 →</span></a><a href="#directory" data-cd-tab="work"><strong class="hf-value">工作居留<span class="hf-count">（4 項）</span></strong><span class="hf-note">藍卡與專業人才</span><span class="hf-more">看 4 項 →</span></a><a href="#directory" data-cd-tab="job"><strong class="hf-value">求職居留<span class="hf-count">（3 項）</span></strong><span class="hf-note">機會卡與畢業求職</span><span class="hf-more">看 3 項 →</span></a><a href="#directory" data-cd-tab="study"><strong class="hf-value">留學語言<span class="hf-count">（2 項）</span></strong><span class="hf-note">大學與語言課程</span><span class="hf-more">看 2 項 →</span></a><a href="#directory" data-cd-tab="self"><strong class="hf-value">自雇創業<span class="hf-count">（2 項）</span></strong><span class="hf-note">自雇與自由職業</span><span class="hf-more">看 2 項 →</span></a><a href="#directory" data-cd-tab="research"><strong class="hf-value">科研簽證<span class="hf-count">（6 項）</span></strong><span class="hf-note">接待協議、文件、保險</span><span class="hf-more">看 6 項 →</span></a><a href="#directory" data-cd-tab="settle"><strong class="hf-value">家庭定居<span class="hf-count">（3 項）</span></strong><span class="hf-note">家庭團聚、永居與入籍</span><span class="hf-more">看 3 項 →</span></a></aside></div></div></section>
 
       
       <style>
@@ -202,67 +202,59 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body
 @media(max-width:600px){html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card{grid-column:1/-1}html:root body:is(body,#otc-compact-layout) .cd .cd-grid>.cd-card.cd-mini{grid-column:span 6}}
 </style><section class="cd band" id="directory"><span id="routes"></span>
 <div class="cd-head"><h2>德國移民路線</h2><p><a class="de-jump" href="#warehouse-18b">海外倉能辦 §18b 工簽嗎？查看雇主聲明、三年永居算例與雙元制比較 ↓</a></p></div>
-<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="otc">OTC專頁</button><button type="button" class="cd-tab" data-tab="train">職業培訓</button><button type="button" class="cd-tab" data-tab="work">工作居留</button><button type="button" class="cd-tab" data-tab="job">求職居留</button><button type="button" class="cd-tab" data-tab="study">留學語言</button><button type="button" class="cd-tab" data-tab="self">自雇創業</button><button type="button" class="cd-tab" data-tab="research">科研簽證</button><button type="button" class="cd-tab" data-tab="settle">家庭定居</button><input class="cd-search" type="search" placeholder="搜尋簽證、職業或關鍵詞" aria-label="搜尋"></div>
+<div class="cd-bar"><button type="button" class="cd-tab on" data-tab="all">全部</button><button type="button" class="cd-tab" data-tab="train">職業培訓</button><button type="button" class="cd-tab" data-tab="work">工作居留</button><button type="button" class="cd-tab" data-tab="job">求職居留</button><button type="button" class="cd-tab" data-tab="study">留學語言</button><button type="button" class="cd-tab" data-tab="self">自雇創業</button><button type="button" class="cd-tab" data-tab="research">科研簽證</button><button type="button" class="cd-tab" data-tab="settle">家庭定居</button><input class="cd-search" type="search" placeholder="搜尋簽證、職業或關鍵詞" aria-label="搜尋"></div>
 <div class="cd-tip">「官方說明」與「官網」連至政府資料。「詳情」提供中文摘要，「專頁」可查看 OTC 整理的申請資料。</div>
 <div class="cd-grouphead">德國移民路線<span><span class="cd-count">29</span> 項</span></div>
-<div class="cd-grid"><div class="cd-sec" data-sec="otc" role="heading" aria-level="3" id="r-otc"><strong>OTC專頁</strong><span>已做成專頁的路線</span><em>8 項</em></div>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<div class="cd-grid"><div class="cd-sec" data-sec="train" role="heading" aria-level="3" id="r-train"><strong>職業培訓</strong><span>雙元制與學歷認可</span><em>9 項</em></div>
+<article class="cd-card cd-mini" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>德國物流</h3>
 <p class="cdm-en">Logistics Ausbildung</p><p class="cdm-prog">潤學案例：文科大專學德語到 B2，貨運代理學徒 3 年有津貼，考證留任。</p>
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業培訓</dd><dt>期限</dt><dd>3 年</dd><dt>門檻</dt><dd>德語 B2</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/germany-logistics-ausbildung/">專頁 →</a></div>
+<div class="cdm-foot"><span>職業培訓</span><a href="/zh/services/germany-logistics-ausbildung/">專頁 →</a></div>
 </article>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<article class="cd-card cd-mini" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>德國護士</h3>
 <p class="cdm-en">Nursing Ausbildung</p><p class="cdm-prog">潤學案例：高中畢業學德語到 B2，護理培訓 3 年，國家考試拿執照。</p>
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業培訓</dd><dt>期限</dt><dd>3 年</dd><dt>門檻</dt><dd>德語 B2</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/germany-nurse-ausbildung/">專頁 →</a></div>
+<div class="cdm-foot"><span>職業培訓</span><a href="/zh/services/germany-nurse-ausbildung/">專頁 →</a></div>
 </article>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<article class="cd-card cd-mini" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>德國酒店</h3>
 <p class="cdm-en">Hotel Ausbildung</p><p class="cdm-prog">潤學案例：大專學德語到 B1，酒店學徒 3 年輪崗，考證留任。</p>
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業培訓</dd><dt>期限</dt><dd>3 年</dd><dt>門檻</dt><dd>德語 B1</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/germany-hotel-ausbildung/">專頁 →</a></div>
+<div class="cdm-foot"><span>職業培訓</span><a href="/zh/services/germany-hotel-ausbildung/">專頁 →</a></div>
 </article>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<article class="cd-card cd-mini" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>德國雙元</h3>
 <p class="cdm-en">Ausbildung</p><p class="cdm-prog">雙元制職業培訓總覽：行業、津貼、申請與簽證。</p>
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業培訓</dd><dt>期限</dt><dd>2–3.5 年</dd><dt>門檻</dt><dd>德語 B1–B2</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/germany-ausbildung/">專頁 →</a></div>
+<div class="cdm-foot"><span>職業培訓</span><a href="/zh/services/germany-ausbildung/">專頁 →</a></div>
 </article>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<article class="cd-card cd-mini" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>動物護理</h3>
 <p class="cdm-en">Animal care</p><p class="cdm-prog">動物護理類雙元制培訓。</p>
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業培訓</dd><dt>期限</dt><dd>3 年</dd><dt>門檻</dt><dd>德語</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/germany-animal-care-ausbildung/">專頁 →</a></div>
+<div class="cdm-foot"><span>職業培訓</span><a href="/zh/services/germany-animal-care-ausbildung/">專頁 →</a></div>
 </article>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<article class="cd-card cd-mini" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>哥廷雙元</h3>
 <p class="cdm-en">Göttingen dual study</p><p class="cdm-prog">哥廷根地區雙元制課程。</p>
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">職業培訓</dd><dt>期限</dt><dd>按課程</dd><dt>門檻</dt><dd>德語</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/germany-dual-goettingen/">專頁 →</a></div>
+<div class="cdm-foot"><span>職業培訓</span><a href="/zh/services/germany-dual-goettingen/">專頁 →</a></div>
 </article>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
-<div class="cd-top"><span class="cd-region">德國</span></div>
-<h3>德國自僱</h3>
-<p class="cdm-en">Freelance residence</p><p class="cdm-prog">自由職業及自雇居留申請。</p>
-<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留許可</dd><dt>期限</dt><dd>按審批</dd><dt>門檻</dt><dd>客戶與收入</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/services/germany-freelance-residence/">專頁 →</a></div>
-</article>
-<article class="cd-card cd-mini" data-tab="otc" data-sec="otc">
+<article class="cd-card cd-mini" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>德國護理</h3>
 <p class="cdm-en">Germany nursing</p><p class="cdm-prog">護士學歷認可、補差與執照。</p>
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">醫護</dd><dt>期限</dt><dd>按認可</dd><dt>門檻</dt><dd>德語 B2</dd></dl>
-<div class="cdm-foot"><span>OTC專頁</span><a href="/zh/nursing/germany/">專頁 →</a></div>
+<div class="cdm-foot"><span>職業培訓</span><a href="/zh/nursing/germany/">專頁 →</a></div>
 </article>
-<div class="cd-sec" data-sec="train" role="heading" aria-level="3" id="r-train"><strong>職業培訓</strong><span>雙元制與學歷認可</span><em>2 項</em></div>
 <article class="cd-card cd-mini de-route" data-keywords="Ausbildung 仓储 双元制 物流" data-tab="train" data-sec="train">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>職業培訓</h3>
@@ -351,7 +343,14 @@ html:root body:is(body,#otc-compact-layout) .cd .cd-mini .cd-btns,html:root body
 <dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留許可</dd><dt>期限</dt><dd>最長 1 年</dd><dt>門檻</dt><dd>語言學校錄取</dd></dl>
 <div class="cdm-foot"><span>語言</span><a href="https://www.make-it-in-germany.com/en/visa-residence" target="_blank" rel="noopener">官網 ↗</a></div>
 </article>
-<div class="cd-sec" data-sec="self" role="heading" aria-level="3" id="r-self"><strong>自雇創業</strong><span>自雇與自由職業</span><em>1 項</em></div>
+<div class="cd-sec" data-sec="self" role="heading" aria-level="3" id="r-self"><strong>自雇創業</strong><span>自雇與自由職業</span><em>2 項</em></div>
+<article class="cd-card cd-mini" data-tab="self" data-sec="self">
+<div class="cd-top"><span class="cd-region">德國</span></div>
+<h3>德國自僱</h3>
+<p class="cdm-en">Freelance residence</p><p class="cdm-prog">自由職業及自雇居留申請。</p>
+<dl class="cdm-facts"><dt>身份</dt><dd class="cdm-fee">居留許可</dd><dt>期限</dt><dd>按審批</dd><dt>門檻</dt><dd>客戶與收入</dd></dl>
+<div class="cdm-foot"><span>自雇創業</span><a href="/zh/services/germany-freelance-residence/">專頁 →</a></div>
+</article>
 <article class="cd-card cd-mini" data-tab="self" data-sec="self">
 <div class="cd-top"><span class="cd-region">德國</span></div>
 <h3>自雇創業</h3>
