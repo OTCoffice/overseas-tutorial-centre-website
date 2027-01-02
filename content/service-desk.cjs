@@ -250,6 +250,7 @@ const groups=[
       ["中文碩士","/zh/services/chinese-major-masters/","漢語言文學留學上集・本專業與漢學研究。"],
       ["跨科碩士","/zh/services/chinese-major-conversion/","漢語言文學留學下集・跨專業申請。"],
       ["中文出路","/zh/services/chinese-major-abroad/","中文系出國：海外教中文崗位、國際中文教師證書、語言翻譯碩士與第二外語選擇。"],
+      ["護理三級","/zh/services/australia-cert3-care/","CHC33021 183 所院校學費、入學要求、學生簽證和畢業出路。"],
       ["澳洲醫護擔保移民","/zh/services/australia-healthcare-sponsorship/","澳洲護士、護理員及專職醫療 482 擔保、ACILA、考牌評估、186 永居與 Medicare。"],
       ["澳洲碩博","/zh/services/australia-research-masters/","研究型與授課型比較、485 工簽、打分與墨大生物科技要求。"],
       ["青年百億","/zh/services/taiwan-youth-pathfinder/","舊金山高中生見習的資格、面談時程與準備。"],
