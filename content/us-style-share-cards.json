@@ -4513,5 +4513,93 @@
 {"route": "/zh/services/andorra-benefits-support/", "slug": "andorra-benefits-support", "head": "安國福利", "en": "Andorra Benefits", "items": ["家庭・照顧・住房", "官方渠道與文件", "授權聯絡與跟進"]},
 {"route": "/zh/services/san-marino-benefits-support/", "slug": "san-marino-benefits-support", "head": "聖馬福利", "en": "San Marino Benefits", "items": ["家庭・照顧・住房", "官方渠道與文件", "授權聯絡與跟進"]},
 {"route": "/zh/services/puerto-rico-benefits-support/", "slug": "puerto-rico-benefits-support", "head": "波多福利", "en": "Puerto Rico Benefits", "items": ["家庭・照顧・住房", "官方渠道與文件", "授權聯絡與跟進"]},
-{"route": "/zh/services/benefits-claims/", "slug": "benefits-claims", "head": "福利申領", "en": "Benefits Application Support", "items": ["43個國家與地區", "現金・服務・減免", "文件協助與跟進"]}
+{"route": "/zh/services/benefits-claims/", "slug": "benefits-claims", "head": "福利申領", "en": "Benefits Application Support", "items": ["43個國家與地區", "現金・服務・減免", "文件協助與跟進"]},
+{
+ "route": "/zh/services/australia-cert3-care/nsw/",
+ "slug": "australia-cert3-care-nsw",
+ "head": "新州三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · NSW",
+ "items": [
+  "65 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+},
+{
+ "route": "/zh/services/australia-cert3-care/vic/",
+ "slug": "australia-cert3-care-vic",
+ "head": "維州三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · VIC",
+ "items": [
+  "54 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+},
+{
+ "route": "/zh/services/australia-cert3-care/qld/",
+ "slug": "australia-cert3-care-qld",
+ "head": "昆州三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · QLD",
+ "items": [
+  "26 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+},
+{
+ "route": "/zh/services/australia-cert3-care/wa/",
+ "slug": "australia-cert3-care-wa",
+ "head": "西澳三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · WA",
+ "items": [
+  "16 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+},
+{
+ "route": "/zh/services/australia-cert3-care/sa/",
+ "slug": "australia-cert3-care-sa",
+ "head": "南澳三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · SA",
+ "items": [
+  "9 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+},
+{
+ "route": "/zh/services/australia-cert3-care/tas/",
+ "slug": "australia-cert3-care-tas",
+ "head": "塔州三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · TAS",
+ "items": [
+  "5 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+},
+{
+ "route": "/zh/services/australia-cert3-care/act/",
+ "slug": "australia-cert3-care-act",
+ "head": "首都三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · ACT",
+ "items": [
+  "6 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+},
+{
+ "route": "/zh/services/australia-cert3-care/nt/",
+ "slug": "australia-cert3-care-nt",
+ "head": "北領地三級護理\n院校專頁",
+ "en": "Certificate III Individual Support · NT",
+ "items": [
+  "2 所院校",
+  "按學費分類",
+  "立即諮詢"
+ ]
+}
 ]

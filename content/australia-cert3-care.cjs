@@ -7,13 +7,13 @@ module.exports = () => {
   html = html.replace('<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / ', '<nav aria-label="麵包屑"><a href="/zh/services/">服務總覽</a> / <a href="/zh/australia-vet-tafe-pathways/">職業教育</a> / ');
   html = html.replace('<a class="page-parent-link" href="/zh/services/">', '<a class="page-parent-link" href="/zh/australia-vet-tafe-pathways/">');
   html = html.replace(/(<section><h2 id="topic-4">[\s\S]*?<\/p>)<div class="actions">[\s\S]*?(?=<p>相關服務：)/, '$1');
-  const tabs = ['選院校', '辦入學', '讀之後'].map(t => ({ id: t, label: t }));
+  const tabs = ['辦入學', '讀之後'].map(t => ({ id: t, label: t }));
   const C = (tab, title, region, desc, extra = {}) => ({ tab, title, region, desc, ...extra });
   const big = a.cards.map(c => C(c[0], c[1], c[2], c[3], { group: 'go', ...(c[4] || {}) }));
-  const cards = [...big.filter(c => c.tab === '選院校'), ...a.minis.map(m => m.group === 'qld' ? { ...m, group: 'qldx' } : m), ...big.filter(c => c.tab !== '選院校')];
+  const cards = big.filter(c => c.tab !== '選院校');
   const dir = renderCardDirectory({
-    title: '院校與出路', subtitle: '按州看院校，或搜尋校名。', groups: [{id:'mel',label:'重點維州',desc:'墨爾本',anchor:'mel'},{id:'syd',label:'重點新州',desc:'雪梨',anchor:'syd'},{id:'adl',label:'重點南澳',desc:'阿德雷德',anchor:'adl'},{id:'qld',label:'重點昆州',desc:'黃金海岸',anchor:'qld'},{id:'nsw',label:'新州',desc:'NSW',anchor:'nsw'},{id:'vic',label:'維州',desc:'VIC',anchor:'vic'},{id:'qldx',label:'昆州',desc:'QLD',anchor:'qldx'},{id:'wa',label:'西澳',desc:'WA',anchor:'wa'},{id:'sa',label:'南澳',desc:'SA',anchor:'sa'},{id:'tas',label:'塔州',desc:'TAS',anchor:'tas'},{id:'act',label:'首都',desc:'ACT',anchor:'act'},{id:'nt',label:'北領地',desc:'NT',anchor:'nt'},{id:'go',label:'辦理',desc:'入學與出路',anchor:'go'}],
-    searchPlaceholder: '搜尋 校名、城市', groupTitle: '院校與出路',
+    title: '辦理與出路', subtitle: '入學、學簽和畢業後去向。', groups: [{id:'go',label:'辦理',desc:'入學與出路',anchor:'go'}],
+    searchPlaceholder: '搜尋', groupTitle: '辦理與出路',
     tabs, tipLabel: '先說清楚', tip: '直讀學簽一般要雅思 6.0，比部分學校門檻高；讀完不保證聘用、擔保或永居。',
     cards
   }).replace('<main class="cd" id="directory">', '<section class="cd" id="directory">').replace('</main>', '</section>');
@@ -29,5 +29,5 @@ module.exports = () => {
   const graybar = '<style id="cd-graybar">/* 官方說明｜詳情 灰條（2026-11-28 規則） */\nhtml body .cd .cd-btns{display:flex;flex-wrap:nowrap;gap:0;margin-top:auto;background:#e1e4e8;border:1px solid #c8ced6;border-radius:5px;overflow:hidden}\nhtml body .cd .cd-btns .cd-p,html body .cd .cd-btns .cd-p:visited,html body .cd .cd-btns .cd-s,html body .cd .cd-btns .cd-s:visited,html body .cd .cd-btns .cdx-btn{display:flex;align-items:center;justify-content:center;flex:1 1 0;min-width:0;background:transparent;color:#364152;border:0;border-radius:0;box-shadow:none;padding:7px 5px;min-height:36px;font:inherit;font-size:12px;line-height:1.4;text-decoration:none;white-space:nowrap}\nhtml body .cd .cd-btns>*+*{border-left:1px solid #c8ced6!important}\nhtml body .cd .cd-btns .cd-p:hover,html body .cd .cd-btns .cd-s:hover{background:#d5dae0;color:#1b263d}\nhtml body .cd .cd-btns .cdx-btn{background:#4b5563;color:#fff;cursor:pointer}\nhtml body .cd .cd-btns .cdx-btn:hover{background:#374151;color:#fff}\nhtml body .cd .cd-btns a:focus-visible,html body .cd .cd-btns button:focus-visible{outline:2px solid #526780;outline-offset:-2px}\n</style>';
   const dir2 = dir.replace(/<div class="cd-top"><span class="cd-region">[^<]*<\/span><\/div>\s*<h3>([^<]*)<\/h3>(\s*<div class="cd-desc">)<p class="ap-top">([\s\S]*?)<\/p><p class="ap-en">([^<]*)<\/p>/g, (m, t, mid, top, en) => `<div class="cd-top ap-head">${top}</div>\n<h3>${t} <span class="ap-en">${en}</span></h3>${mid}`);
   const S = require('./card-page-styles.cjs');
-  return (html.slice(0, start) + intro + flow + dir2 + html.slice(end)).replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>");
+  return (html.slice(0, start) + intro + require('./australia-cert3-states.cjs').buttons(a) + flow + dir2 + html.slice(end)).replace("</head>", css + graybar + S.apcss + S.rulecss + "</head>");
 };
