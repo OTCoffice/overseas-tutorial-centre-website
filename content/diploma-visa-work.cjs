@@ -40,7 +40,7 @@ c('au','oceania','澳洲','Australia','485 簽 2 年','上課及考試期間每�
  ['專科學分減免','海外已修學分不能直接計入澳洲學習要求。若只剩一年在澳修讀，單靠這一年通常無法達標。接受減免前，請校方列明剩餘課程週數。'],
  ['學生簽證費用','2026 年 7 月 1 日起一般申請費為 A$2,500。單人 12 個月生活費證明為 A$29,710，另加旅費、最多首 12 個月未付學費及 OSHC 保險。']],
  [['Study Australia 畢業簽證 485','https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/temporary-graduate-visa-subclass-485'],['Study Australia 學生簽證','https://www.studyaustralia.gov.au/en/plan-your-move/your-guide-to-visas/student-visa-subclass-500'],['澳洲內政部 485 學習要求','https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/temporary-graduate-485/meeting-the-temporary-graduate-visa-subclass-485-study-requirement'],['Study Australia 申請費調整','https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase'],['生活費標準 LIN 19/198','https://www.legislation.gov.au/F2019L01366/latest/details']],
- [[S+'australia-top-up/','澳洲升本'],[S+'australia-student-visa-funds/','學簽資金'],[S+'australia-study/','澳洲留學'],[A+'australia/','澳洲移民政策']],['rule-au-work','rule-au-485','rule-au-cost']),
+ [[S+'australia-top-up/','澳洲升本'],[S+'australia-student-visa-funds/','學簽資金'],[S+'australia-study/','澳洲留學'],[A+'australia/','澳洲移民']],['rule-au-work','rule-au-485','rule-au-cost']),
 c('nz','oceania','紐西蘭','New Zealand','工簽最長 3 年','學期中每週最多 25 小時，正式假期可全職','學士在紐全日制讀滿 30 週可申請畢業工簽，最長 3 年','學分減免會縮短在紐讀書時間，可能影響工簽長度',[
  ['在學打工','2025 年 11 月 3 日起，合資格學生學期中每週可工作 25 小時。舊簽證列明 20 小時者，須另申請更改條件。'],
  ['畢業工簽','學士課程須在紐西蘭全日制修讀至少 30 週，並在學生簽證到期後 3 個月內申請。工簽期限按在紐修讀該學歷的時間計算。'],
