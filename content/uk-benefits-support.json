@@ -1,0 +1,1517 @@
+{
+  "slug": "uk-benefits-support",
+  "path": "/zh/services/uk-benefits-support/",
+  "name": "英國福利",
+  "titleZh": "英國福利｜現金津貼、照顧、住房與地方補助申請協助｜海外督導 OTC",
+  "summary": "英國福利與補助目錄：家庭育兒、照顧殘障、病假就業、低收入住房、退休喪親、醫療能源、學生交通及四地制度；文件整理、填表協助、授權聯絡與進度跟進，評估報價。",
+  "summaryZh": "英國福利與補助目錄，區分現金、NI抵免、減免、指定用途支援及須還貸款；協助整理文件、理解表格與跟進進度。",
+  "shareImageZh": "/assets/social/uk-benefits-support-share-20270102.png",
+  "socialImageVersion": "v=20270102",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2027-01-02",
+  "directory": {
+    "title": "福利目錄",
+    "subtitle": "97項福利、減免及辦理事項，按主題篩選，或搜尋英文名稱、地區及支援類型。地方方案會變動，不能把名錄視為全英每個地方的完整清單。",
+    "tabs": [
+      {
+        "id": "家庭育兒",
+        "label": "家庭育兒"
+      },
+      {
+        "id": "照顧殘障",
+        "label": "照顧殘障"
+      },
+      {
+        "id": "病假就業",
+        "label": "病假就業"
+      },
+      {
+        "id": "低收住房",
+        "label": "低收住房"
+      },
+      {
+        "id": "退休喪親",
+        "label": "退休喪親"
+      },
+      {
+        "id": "醫療能源",
+        "label": "醫療能源"
+      },
+      {
+        "id": "學生交通",
+        "label": "學生交通"
+      },
+      {
+        "id": "地方制度",
+        "label": "地方制度"
+      },
+      {
+        "id": "申請跟進",
+        "label": "申請跟進"
+      }
+    ],
+    "searchPlaceholder": "搜尋 PIP、威爾斯、貸款",
+    "groupTitle": "福利與辦理事項",
+    "tipLabel": "適用範圍",
+    "tip": "按居住地、年齡、收入資產、NI供款與身份核對。各項未必能同時領取，部分會影響既有福利。",
+    "cards": [
+      {
+        "tab": "家庭育兒",
+        "title": "兒童津貼",
+        "region": "英國；分區申請",
+        "desc": "兒童及合資格教育資料、照顧責任與收入申報。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Child Benefit",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/child-benefit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Child Benefit。兒童及合資格教育資料、照顧責任與收入申報。</p><p>適用範圍：英國；分區申請；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/child-benefit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "監護津貼",
+        "region": "英國；分區申請",
+        "desc": "照顧父母身故兒童的資料及特定例外核對。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Guardian’s Allowance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/guardians-allowance"
+        },
+        "more": "<p><strong>中文摘要</strong>：Guardian’s Allowance。照顧父母身故兒童的資料及特定例外核對。</p><p>適用範圍：英國；分區申請；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/guardians-allowance\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "生育工資",
+        "region": "英國僱員；分區規則",
+        "desc": "任職、收入及孕產證明，與僱主核對支付。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Statutory Maternity Pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/maternity-pay-leave"
+        },
+        "more": "<p><strong>中文摘要</strong>：Statutory Maternity Pay。任職、收入及孕產證明，與僱主核對支付。</p><p>適用範圍：英國僱員；分區規則；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/maternity-pay-leave\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "生育津貼",
+        "region": "英國；分區申請",
+        "desc": "不能取得法定生育工資時核對工作及收入紀錄。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Maternity Allowance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/maternity-allowance"
+        },
+        "more": "<p><strong>中文摘要</strong>：Maternity Allowance。不能取得法定生育工資時核對工作及收入紀錄。</p><p>適用範圍：英國；分區申請；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/maternity-allowance\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "陪產工資",
+        "region": "英國僱員；分區規則",
+        "desc": "育兒安排、通知期限及僱主所需證明。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Statutory Paternity Pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/paternity-pay-leave"
+        },
+        "more": "<p><strong>中文摘要</strong>：Statutory Paternity Pay。育兒安排、通知期限及僱主所需證明。</p><p>適用範圍：英國僱員；分區規則；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/paternity-pay-leave\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "共享育假",
+        "region": "英國僱員；分區規則",
+        "desc": "雙方工作紀錄及共享育兒假／工資安排。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Shared Parental Pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/shared-parental-leave-and-pay"
+        },
+        "more": "<p><strong>中文摘要</strong>：Shared Parental Pay。雙方工作紀錄及共享育兒假／工資安排。</p><p>適用範圍：英國僱員；分區規則；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/shared-parental-leave-and-pay\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "領養工資",
+        "region": "英國僱員；分區規則",
+        "desc": "領養或合資格代孕資料，核對通知及工作條件。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Statutory Adoption Pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/adoption-pay-leave"
+        },
+        "more": "<p><strong>中文摘要</strong>：Statutory Adoption Pay。領養或合資格代孕資料，核對通知及工作條件。</p><p>適用範圍：英國僱員；分區規則；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/adoption-pay-leave\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "新生照護",
+        "region": "大不列顛；北愛另查",
+        "desc": "新生兒接受醫療照護的假期與工資文件。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Neonatal Care Pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/neonatal-care-pay-leave"
+        },
+        "more": "<p><strong>中文摘要</strong>：Neonatal Care Pay。新生兒接受醫療照護的假期與工資文件。</p><p>適用範圍：大不列顛；北愛另查；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/neonatal-care-pay-leave\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "生育補助",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "出生、家庭及合資格福利資料；蘇格蘭另有制度。",
+        "chips": [
+          "一次補助"
+        ],
+        "keywords": "Sure Start Maternity Grant",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/sure-start-maternity-grant"
+        },
+        "more": "<p><strong>中文摘要</strong>：Sure Start Maternity Grant。出生、家庭及合資格福利資料；蘇格蘭另有制度。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：一次補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/sure-start-maternity-grant\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "育兒補助",
+        "region": "英國",
+        "desc": "工作、收入與合資格托育供應商資料。",
+        "chips": [
+          "專戶補助"
+        ],
+        "keywords": "Tax-Free Childcare",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/tax-free-childcare"
+        },
+        "more": "<p><strong>中文摘要</strong>：Tax-Free Childcare。工作、收入與合資格托育供應商資料。</p><p>適用範圍：英國；類型：專戶補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/tax-free-childcare\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "托育時數",
+        "region": "英格蘭；其他地區另查",
+        "desc": "按地區核對免費或資助托育時數及年齡。",
+        "chips": [
+          "服務減免"
+        ],
+        "keywords": "Funded childcare",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/help-with-childcare-costs"
+        },
+        "more": "<p><strong>中文摘要</strong>：Funded childcare。按地區核對免費或資助托育時數及年齡。</p><p>適用範圍：英格蘭；其他地區另查；類型：服務減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/help-with-childcare-costs\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "健康食品",
+        "region": "英格蘭、威爾斯、北愛",
+        "desc": "孕婦、幼童食品及維他命支援；蘇格蘭另查。",
+        "chips": [
+          "食品支援"
+        ],
+        "keywords": "Healthy Start",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/healthy-start"
+        },
+        "more": "<p><strong>中文摘要</strong>：Healthy Start。孕婦、幼童食品及維他命支援；蘇格蘭另查。</p><p>適用範圍：英格蘭、威爾斯、北愛；類型：食品支援。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/healthy-start\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "免費校餐",
+        "region": "地方制度；四區有別",
+        "desc": "學校、收入及所在地校餐制度的申請。",
+        "chips": [
+          "服務減免"
+        ],
+        "keywords": "Free school meals",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/apply-free-school-meals"
+        },
+        "more": "<p><strong>中文摘要</strong>：Free school meals。學校、收入及所在地校餐制度的申請。</p><p>適用範圍：地方制度；四區有別；類型：服務減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/apply-free-school-meals\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "家庭育兒",
+        "title": "子女扶養",
+        "region": "大不列顛；北愛另查",
+        "desc": "分居家庭扶養費安排；非政府福利津貼。",
+        "chips": [
+          "扶養安排"
+        ],
+        "keywords": "Child Maintenance Service",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/child-maintenance-service"
+        },
+        "more": "<p><strong>中文摘要</strong>：Child Maintenance Service。分居家庭扶養費安排；非政府福利津貼。</p><p>適用範圍：大不列顛；北愛另查；類型：扶養安排。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/child-maintenance-service\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "照顧津貼",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "照顧時數、本人收入及被照顧者合資格福利。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Carer’s Allowance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/carers-allowance"
+        },
+        "more": "<p><strong>中文摘要</strong>：Carer’s Allowance。照顧時數、本人收入及被照顧者合資格福利。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/carers-allowance\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "照顧抵免",
+        "region": "大不列顛；北愛另查",
+        "desc": "保障國民保險紀錄，並非現金；必要時附照顧證明。",
+        "chips": [
+          "NI抵免"
+        ],
+        "keywords": "Carer’s Credit",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/carers-credit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Carer’s Credit。保障國民保險紀錄，並非現金；必要時附照顧證明。</p><p>適用範圍：大不列顛；北愛另查；類型：NI抵免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/carers-credit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "個人獨立",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "日常生活及行動需要、申請表、評估與決定信。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Personal Independence Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/pip"
+        },
+        "more": "<p><strong>中文摘要</strong>：Personal Independence Payment。日常生活及行動需要、申請表、評估與決定信。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/pip\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "兒童殘障",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "兒童照顧及行動需要；蘇格蘭新申請另查。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "DLA for children",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/disability-living-allowance-children"
+        },
+        "more": "<p><strong>中文摘要</strong>：DLA for children。兒童照顧及行動需要；蘇格蘭新申請另查。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/disability-living-allowance-children\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "長者照護",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "達退休年齡人士的照顧或監護需要。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Attendance Allowance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/attendance-allowance"
+        },
+        "more": "<p><strong>中文摘要</strong>：Attendance Allowance。達退休年齡人士的照顧或監護需要。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/attendance-allowance\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "職災補助",
+        "region": "大不列顛；北愛另查",
+        "desc": "工作事故或指定職業病及醫療紀錄。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Industrial Injuries Disablement Benefit",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/industrial-injuries-disablement-benefit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Industrial Injuries Disablement Benefit。工作事故或指定職業病及醫療紀錄。</p><p>適用範圍：大不列顛；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/industrial-injuries-disablement-benefit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "工作支援",
+        "region": "英格蘭、威爾斯、蘇格蘭",
+        "desc": "殘障或健康需要相關的工作支援及評估。",
+        "chips": [
+          "工作資助"
+        ],
+        "keywords": "Access to Work",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/access-to-work"
+        },
+        "more": "<p><strong>中文摘要</strong>：Access to Work。殘障或健康需要相關的工作支援及評估。</p><p>適用範圍：英格蘭、威爾斯、蘇格蘭；類型：工作資助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/access-to-work\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "居家改建",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "無障礙改建、地方政府評估及申請次序。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Disabled Facilities Grants",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/disabled-facilities-grants"
+        },
+        "more": "<p><strong>中文摘要</strong>：Disabled Facilities Grants。無障礙改建、地方政府評估及申請次序。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/disabled-facilities-grants\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "直接付款",
+        "region": "地方社會照護",
+        "desc": "社會照護評估後的支援安排，不等於自由使用津貼。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Social care direct payments",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/apply-direct-payments"
+        },
+        "more": "<p><strong>中文摘要</strong>：Social care direct payments。社會照護評估後的支援安排，不等於自由使用津貼。</p><p>適用範圍：地方社會照護；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/apply-direct-payments\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "照顧評估",
+        "region": "地方制度；四區有別",
+        "desc": "照顧者需要、喘息照護及地方服務安排。",
+        "chips": [
+          "評估轉介"
+        ],
+        "keywords": "Carer’s assessment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nhs.uk/conditions/social-care-and-support-guide/support-and-benefits-for-carers/carer-assessments/"
+        },
+        "more": "<p><strong>中文摘要</strong>：Carer’s assessment。照顧者需要、喘息照護及地方服務安排。</p><p>適用範圍：地方制度；四區有別；類型：評估轉介。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.nhs.uk/conditions/social-care-and-support-guide/support-and-benefits-for-carers/carer-assessments/\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "藍牌泊車",
+        "region": "大不列顛；北愛另查",
+        "desc": "泊車證明、行動需要與所在地審核。",
+        "chips": [
+          "交通優惠"
+        ],
+        "keywords": "Blue Badge",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/apply-blue-badge"
+        },
+        "more": "<p><strong>中文摘要</strong>：Blue Badge。泊車證明、行動需要與所在地審核。</p><p>適用範圍：大不列顛；北愛另查；類型：交通優惠。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/apply-blue-badge\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "車稅減免",
+        "region": "英國；福利條件有別",
+        "desc": "按合資格福利及車輛用途核對減免。",
+        "chips": [
+          "稅費減免"
+        ],
+        "keywords": "Vehicle tax exemption",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/financial-help-disabled/vehicles-and-transport"
+        },
+        "more": "<p><strong>中文摘要</strong>：Vehicle tax exemption。按合資格福利及車輛用途核對減免。</p><p>適用範圍：英國；福利條件有別；類型：稅費減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/financial-help-disabled/vehicles-and-transport\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "照顧殘障",
+        "title": "傷殘免稅",
+        "region": "英國",
+        "desc": "合資格殘障用品與服務的增值稅減免。",
+        "chips": [
+          "稅費減免"
+        ],
+        "keywords": "VAT relief",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/financial-help-disabled/vat-relief"
+        },
+        "more": "<p><strong>中文摘要</strong>：VAT relief。合資格殘障用品與服務的增值稅減免。</p><p>適用範圍：英國；類型：稅費減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/financial-help-disabled/vat-relief\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "病假就業",
+        "title": "法定病薪",
+        "region": "英國僱員；分區規則",
+        "desc": "病假、合資格日、薪資紀錄與SSP1資料。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Statutory Sick Pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/statutory-sick-pay"
+        },
+        "more": "<p><strong>中文摘要</strong>：Statutory Sick Pay。病假、合資格日、薪資紀錄與SSP1資料。</p><p>適用範圍：英國僱員；分區規則；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/statutory-sick-pay\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "病假就業",
+        "title": "就業支援",
+        "region": "大不列顛；北愛另查",
+        "desc": "工作能力、NI供款、Fit Note及評估資料。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "New Style ESA",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/employment-support-allowance"
+        },
+        "more": "<p><strong>中文摘要</strong>：New Style ESA。工作能力、NI供款、Fit Note及評估資料。</p><p>適用範圍：大不列顛；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/employment-support-allowance\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "病假就業",
+        "title": "求職津貼",
+        "region": "大不列顛；北愛另查",
+        "desc": "失業、找工及NI供款資料。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "New Style JSA",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/jobseekers-allowance"
+        },
+        "more": "<p><strong>中文摘要</strong>：New Style JSA。失業、找工及NI供款資料。</p><p>適用範圍：大不列顛；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/jobseekers-allowance\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "病假就業",
+        "title": "裁員補償",
+        "region": "英國僱員；分區規則",
+        "desc": "任職及裁員文件，與一般福利申請分開。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Statutory redundancy pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/redundancy-your-rights/redundancy-pay"
+        },
+        "more": "<p><strong>中文摘要</strong>：Statutory redundancy pay。任職及裁員文件，與一般福利申請分開。</p><p>適用範圍：英國僱員；分區規則；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/redundancy-your-rights/redundancy-pay\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "病假就業",
+        "title": "欠薪申索",
+        "region": "大不列顛；北愛另查",
+        "desc": "僱主破產時的欠薪、假期薪酬及補償文件。",
+        "chips": [
+          "法定申索"
+        ],
+        "keywords": "Employer insolvency payments",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/claim-redundancy"
+        },
+        "more": "<p><strong>中文摘要</strong>：Employer insolvency payments。僱主破產時的欠薪、假期薪酬及補償文件。</p><p>適用範圍：大不列顛；北愛另查；類型：法定申索。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/claim-redundancy\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "病假就業",
+        "title": "就業費用",
+        "region": "大不列顛；北愛另查",
+        "desc": "向顧問查交通、面試或找工支援，並非人人自動獲批。",
+        "chips": [
+          "個別資助"
+        ],
+        "keywords": "Jobcentre support",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/contact-jobcentre-plus"
+        },
+        "more": "<p><strong>中文摘要</strong>：Jobcentre support。向顧問查交通、面試或找工支援，並非人人自動獲批。</p><p>適用範圍：大不列顛；北愛另查；類型：個別資助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/contact-jobcentre-plus\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "綜合福利",
+        "region": "大不列顛；北愛另查",
+        "desc": "家庭收入、資產、租金、子女及工作狀況。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Universal Credit",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/universal-credit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Universal Credit。家庭收入、資產、租金、子女及工作狀況。</p><p>適用範圍：大不列顛；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/universal-credit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "住房福利",
+        "region": "地方政府；分區制度",
+        "desc": "是否仍可新申請取決年齡、住宿及其他福利。",
+        "chips": [
+          "住房支援"
+        ],
+        "keywords": "Housing Benefit",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/housing-benefit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Housing Benefit。是否仍可新申請取決年齡、住宿及其他福利。</p><p>適用範圍：地方政府；分區制度；類型：住房支援。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/housing-benefit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "市稅減免",
+        "region": "大不列顛地方制度",
+        "desc": "低收入家庭市政稅減免；北愛使用rates制度。",
+        "chips": [
+          "稅費減免"
+        ],
+        "keywords": "Council Tax Reduction",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/apply-council-tax-reduction"
+        },
+        "more": "<p><strong>中文摘要</strong>：Council Tax Reduction。低收入家庭市政稅減免；北愛使用rates制度。</p><p>適用範圍：大不列顛地方制度；類型：稅費減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/apply-council-tax-reduction\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "額外租助",
+        "region": "地方政府；分區制度",
+        "desc": "住房支援不足時的地方酌情援助及當期規則。",
+        "chips": [
+          "酌情補助"
+        ],
+        "keywords": "Discretionary Housing Payments",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/government/publications/claiming-discretionary-housing-payments"
+        },
+        "more": "<p><strong>中文摘要</strong>：Discretionary Housing Payments。住房支援不足時的地方酌情援助及當期規則。</p><p>適用範圍：地方政府；分區制度；類型：酌情補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/government/publications/claiming-discretionary-housing-payments\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "房貸利息",
+        "region": "大不列顛；北愛另查",
+        "desc": "合資格房貸利息貸款，須說明償還及抵押條款。",
+        "chips": [
+          "須還貸款"
+        ],
+        "keywords": "Support for Mortgage Interest",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/support-for-mortgage-interest"
+        },
+        "more": "<p><strong>中文摘要</strong>：Support for Mortgage Interest。合資格房貸利息貸款，須說明償還及抵押條款。</p><p>適用範圍：大不列顛；北愛另查；類型：須還貸款。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/support-for-mortgage-interest\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "預支福利",
+        "region": "大不列顛；北愛另查",
+        "desc": "首筆付款前的預支，後續會扣回。",
+        "chips": [
+          "須還預支"
+        ],
+        "keywords": "Universal Credit advance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/universal-credit/get-an-advance-first-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Universal Credit advance。首筆付款前的預支，後續會扣回。</p><p>適用範圍：大不列顛；北愛另查；類型：須還預支。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/universal-credit/get-an-advance-first-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "預算貸款",
+        "region": "大不列顛；北愛另查",
+        "desc": "按既有福利及開支核對；與UC預算預支分開。",
+        "chips": [
+          "須還貸款"
+        ],
+        "keywords": "Budgeting Loan",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/budgeting-help-benefits"
+        },
+        "more": "<p><strong>中文摘要</strong>：Budgeting Loan。按既有福利及開支核對；與UC預算預支分開。</p><p>適用範圍：大不列顛；北愛另查；類型：須還貸款。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/budgeting-help-benefits\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "急難援助",
+        "region": "英格蘭地方政府",
+        "desc": "食物、能源及急難支援按地方計劃及當期預算核對。",
+        "chips": [
+          "酌情支援"
+        ],
+        "keywords": "Local welfare assistance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/cost-living-help-local-council"
+        },
+        "more": "<p><strong>中文摘要</strong>：Local welfare assistance。食物、能源及急難支援按地方計劃及當期預算核對。</p><p>適用範圍：英格蘭地方政府；類型：酌情支援。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/cost-living-help-local-council\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "無家可歸",
+        "region": "地方制度；四區有別",
+        "desc": "緊急住宿、預防無家可歸及地方政府聯絡。",
+        "chips": [
+          "住宿服務"
+        ],
+        "keywords": "Homelessness assistance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness"
+        },
+        "more": "<p><strong>中文摘要</strong>：Homelessness assistance。緊急住宿、預防無家可歸及地方政府聯絡。</p><p>適用範圍：地方制度；四區有別；類型：住宿服務。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/if-youre-homeless-at-risk-of-homelessness\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "低收住房",
+        "title": "市稅優惠",
+        "region": "大不列顛地方制度",
+        "desc": "殘障、嚴重認知障礙等優惠需逐項核對條件。",
+        "chips": [
+          "稅費減免"
+        ],
+        "keywords": "Council Tax discounts",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/council-tax/discounts-for-disabled-people"
+        },
+        "more": "<p><strong>中文摘要</strong>：Council Tax discounts。殘障、嚴重認知障礙等優惠需逐項核對條件。</p><p>適用範圍：大不列顛地方制度；類型：稅費減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/council-tax/discounts-for-disabled-people\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "國家退休",
+        "region": "英國；跨境另查",
+        "desc": "退休預測、NI年資與領取申請。",
+        "chips": [
+          "退休金"
+        ],
+        "keywords": "State Pension",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/new-state-pension"
+        },
+        "more": "<p><strong>中文摘要</strong>：State Pension。退休預測、NI年資與領取申請。</p><p>適用範圍：英國；跨境另查；類型：退休金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/new-state-pension\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "退休補助",
+        "region": "大不列顛；北愛另查",
+        "desc": "退休年齡家庭的收入、儲蓄與伴侶情況。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Pension Credit",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/pension-credit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Pension Credit。退休年齡家庭的收入、儲蓄與伴侶情況。</p><p>適用範圍：大不列顛；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/pension-credit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "國保抵免",
+        "region": "英國；分區申請",
+        "desc": "病假、失業、育兒或照顧等抵免原因。",
+        "chips": [
+          "NI抵免"
+        ],
+        "keywords": "National Insurance credits",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/national-insurance-credits"
+        },
+        "more": "<p><strong>中文摘要</strong>：National Insurance credits。病假、失業、育兒或照顧等抵免原因。</p><p>適用範圍：英國；分區申請；類型：NI抵免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/national-insurance-credits\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "年資缺口",
+        "region": "英國",
+        "desc": "核對年資、漏報及可補繳年度，先查是否已有抵免。",
+        "chips": [
+          "紀錄核對"
+        ],
+        "keywords": "NI record review",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/check-national-insurance-record"
+        },
+        "more": "<p><strong>中文摘要</strong>：NI record review。核對年資、漏報及可補繳年度，先查是否已有抵免。</p><p>適用範圍：英國；類型：紀錄核對。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/check-national-insurance-record\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "喪親支援",
+        "region": "大不列顛；北愛另查",
+        "desc": "伴侶身故、家庭及供款資料與申請期限。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Bereavement Support Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/bereavement-support-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Bereavement Support Payment。伴侶身故、家庭及供款資料與申請期限。</p><p>適用範圍：大不列顛；北愛另查；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/bereavement-support-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "喪葬援助",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "喪葬責任、開支及合資格福利；蘇格蘭另查。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Funeral Expenses Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/funeral-payments"
+        },
+        "more": "<p><strong>中文摘要</strong>：Funeral Expenses Payment。喪葬責任、開支及合資格福利；蘇格蘭另查。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/funeral-payments\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "失子工資",
+        "region": "英國僱員；分區規則",
+        "desc": "失去子女後的法定假期與工資資料。",
+        "chips": [
+          "僱主支付"
+        ],
+        "keywords": "Parental Bereavement Pay",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/parental-bereavement-pay-leave"
+        },
+        "more": "<p><strong>中文摘要</strong>：Parental Bereavement Pay。失去子女後的法定假期與工資資料。</p><p>適用範圍：英國僱員；分區規則；類型：僱主支付。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/parental-bereavement-pay-leave\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "兒童殯葬",
+        "region": "英格蘭；其他地區另查",
+        "desc": "兒童殯葬費用支援及承辦方申請安排。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Children’s Funeral Fund",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/child-funeral-costs"
+        },
+        "more": "<p><strong>中文摘要</strong>：Children’s Funeral Fund。兒童殯葬費用支援及承辦方申請安排。</p><p>適用範圍：英格蘭；其他地區另查；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/child-funeral-costs\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "醫療能源",
+        "title": "醫療低收",
+        "region": "四區醫療制度有別",
+        "desc": "牙科、眼鏡等醫療費支援，按地區HC表格核對。",
+        "chips": [
+          "醫療減免"
+        ],
+        "keywords": "NHS Low Income Scheme",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nhsbsa.nhs.uk/nhs-low-income-scheme"
+        },
+        "more": "<p><strong>中文摘要</strong>：NHS Low Income Scheme。牙科、眼鏡等醫療費支援，按地區HC表格核對。</p><p>適用範圍：四區醫療制度有別；類型：醫療減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.nhsbsa.nhs.uk/nhs-low-income-scheme\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "醫療能源",
+        "title": "處方減免",
+        "region": "各地制度有別",
+        "desc": "處方、牙科、驗眼及交通補助的官方入口。",
+        "chips": [
+          "醫療減免"
+        ],
+        "keywords": "Prescription help",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/help-nhs-costs"
+        },
+        "more": "<p><strong>中文摘要</strong>：Prescription help。處方、牙科、驗眼及交通補助的官方入口。</p><p>適用範圍：各地制度有別；類型：醫療減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/help-nhs-costs\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "醫療能源",
+        "title": "暖屋折扣",
+        "region": "英格蘭、威爾斯、蘇格蘭",
+        "desc": "年度能源帳單折扣；地區及供應商安排有別。",
+        "chips": [
+          "帳單減免"
+        ],
+        "keywords": "Warm Home Discount",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/the-warm-home-discount-scheme"
+        },
+        "more": "<p><strong>中文摘要</strong>：Warm Home Discount。年度能源帳單折扣；地區及供應商安排有別。</p><p>適用範圍：英格蘭、威爾斯、蘇格蘭；類型：帳單減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/the-warm-home-discount-scheme\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "醫療能源",
+        "title": "冬季燃料",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "按年度年齡、居住及收入規則核對；蘇格蘭另查。",
+        "chips": [
+          "季節付款"
+        ],
+        "keywords": "Winter Fuel Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/winter-fuel-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Winter Fuel Payment。按年度年齡、居住及收入規則核對；蘇格蘭另查。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：季節付款。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/winter-fuel-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "醫療能源",
+        "title": "寒天補助",
+        "region": "英格蘭、威爾斯；北愛另查",
+        "desc": "按地區天氣及合資格福利核對；蘇格蘭另查。",
+        "chips": [
+          "季節付款"
+        ],
+        "keywords": "Cold Weather Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/cold-weather-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Cold Weather Payment。按地區天氣及合資格福利核對；蘇格蘭另查。</p><p>適用範圍：英格蘭、威爾斯；北愛另查；類型：季節付款。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/cold-weather-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "醫療能源",
+        "title": "節能改建",
+        "region": "各地計劃有別",
+        "desc": "住屋保暖、供暖改善與當期政府計劃查詢。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Energy improvements",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/energy-grants-calculator"
+        },
+        "more": "<p><strong>中文摘要</strong>：Energy improvements。住屋保暖、供暖改善與當期政府計劃查詢。</p><p>適用範圍：各地計劃有別；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/energy-grants-calculator\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "醫療能源",
+        "title": "水費支援",
+        "region": "英格蘭、威爾斯",
+        "desc": "水費封頂、社會費率或欠費協助，按供應商核對。",
+        "chips": [
+          "帳單減免"
+        ],
+        "keywords": "Water bill support",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.ccw.org.uk/save-money-and-water/help-with-bills/"
+        },
+        "more": "<p><strong>中文摘要</strong>：Water bill support。水費封頂、社會費率或欠費協助，按供應商核對。</p><p>適用範圍：英格蘭、威爾斯；類型：帳單減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.ccw.org.uk/save-money-and-water/help-with-bills/\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "殘障助學",
+        "region": "學生資助機構分區",
+        "desc": "學習需要評估、設備及支援，不是一般生活費。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Disabled Students’ Allowance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/disabled-students-allowance-dsa"
+        },
+        "more": "<p><strong>中文摘要</strong>：Disabled Students’ Allowance。學習需要評估、設備及支援，不是一般生活費。</p><p>適用範圍：學生資助機構分區；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/disabled-students-allowance-dsa\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "育兒助學",
+        "region": "英格蘭學生資助；其他另查",
+        "desc": "全日制學生的註冊托育開支及資助資料。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Childcare Grant",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/childcare-grant"
+        },
+        "more": "<p><strong>中文摘要</strong>：Childcare Grant。全日制學生的註冊托育開支及資助資料。</p><p>適用範圍：英格蘭學生資助；其他另查；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/childcare-grant\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "家長助學",
+        "region": "英格蘭學生資助；其他另查",
+        "desc": "有子女學生的學習開支支援。",
+        "chips": [
+          "助學補助"
+        ],
+        "keywords": "Parents’ Learning Allowance",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/parents-learning-allowance"
+        },
+        "more": "<p><strong>中文摘要</strong>：Parents’ Learning Allowance。有子女學生的學習開支支援。</p><p>適用範圍：英格蘭學生資助；其他另查；類型：助學補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/parents-learning-allowance\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "成人扶養",
+        "region": "英格蘭學生資助；其他另查",
+        "desc": "學生供養成年家屬的收入及資助資料。",
+        "chips": [
+          "助學補助"
+        ],
+        "keywords": "Adult Dependants’ Grant",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/adult-dependants-grant"
+        },
+        "more": "<p><strong>中文摘要</strong>：Adult Dependants’ Grant。學生供養成年家屬的收入及資助資料。</p><p>適用範圍：英格蘭學生資助；其他另查；類型：助學補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/adult-dependants-grant\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "青年托育",
+        "region": "英格蘭",
+        "desc": "年輕家長繼續教育的托育安排。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Care to Learn",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/care-to-learn"
+        },
+        "more": "<p><strong>中文摘要</strong>：Care to Learn。年輕家長繼續教育的托育安排。</p><p>適用範圍：英格蘭；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/care-to-learn\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "進修助學",
+        "region": "英格蘭",
+        "desc": "教育機構管理的交通、設備及就學開支支援。",
+        "chips": [
+          "助學補助"
+        ],
+        "keywords": "16 to 19 Bursary Fund",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/1619-bursary-fund"
+        },
+        "more": "<p><strong>中文摘要</strong>：16 to 19 Bursary Fund。教育機構管理的交通、設備及就學開支支援。</p><p>適用範圍：英格蘭；類型：助學補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/1619-bursary-fund\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "交通優惠",
+        "region": "地方制度；四區有別",
+        "desc": "殘障或長者交通優惠，按住址及地方規則核對。",
+        "chips": [
+          "交通優惠"
+        ],
+        "keywords": "Concessionary travel",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/apply-for-disabled-bus-pass"
+        },
+        "more": "<p><strong>中文摘要</strong>：Concessionary travel。殘障或長者交通優惠，按住址及地方規則核對。</p><p>適用範圍：地方制度；四區有別；類型：交通優惠。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/apply-for-disabled-bus-pass\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "學生交通",
+        "title": "鐵路優惠",
+        "region": "大不列顛",
+        "desc": "合資格殘障人士鐵路優惠，並非現金福利。",
+        "chips": [
+          "交通優惠"
+        ],
+        "keywords": "Disabled Persons Railcard",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/financial-help-disabled/vehicles-and-transport"
+        },
+        "more": "<p><strong>中文摘要</strong>：Disabled Persons Railcard。合資格殘障人士鐵路優惠，並非現金福利。</p><p>適用範圍：大不列顛；類型：交通優惠。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/financial-help-disabled/vehicles-and-transport\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "威爾斯急助",
+        "region": "威爾斯",
+        "desc": "緊急援助及獨立生活用品；部分項目須認可夥伴轉介。",
+        "chips": [
+          "酌情補助"
+        ],
+        "keywords": "Discretionary Assistance Fund",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.wales/discretionary-assistance-fund-daf"
+        },
+        "more": "<p><strong>中文摘要</strong>：Discretionary Assistance Fund。緊急援助及獨立生活用品；部分項目須認可夥伴轉介。</p><p>適用範圍：威爾斯；類型：酌情補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.wales/discretionary-assistance-fund-daf\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "威爾斯托育",
+        "region": "威爾斯",
+        "desc": "按家長及兒童條件核對托育申請。",
+        "chips": [
+          "托育資助"
+        ],
+        "keywords": "Childcare Offer for Wales",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.wales/childcare-offer-for-wales-campaign"
+        },
+        "more": "<p><strong>中文摘要</strong>：Childcare Offer for Wales。按家長及兒童條件核對托育申請。</p><p>適用範圍：威爾斯；類型：托育資助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.wales/childcare-offer-for-wales-campaign\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "校服補助",
+        "region": "威爾斯",
+        "desc": "校服、用品等學校開支，按地方申請。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "School Essentials Grant",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.wales/school-essentials-grant"
+        },
+        "more": "<p><strong>中文摘要</strong>：School Essentials Grant。校服、用品等學校開支，按地方申請。</p><p>適用範圍：威爾斯；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.wales/school-essentials-grant\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "威爾斯保暖",
+        "region": "威爾斯",
+        "desc": "家居能源、保暖及合資格改善支援。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Nest",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.wales/nest"
+        },
+        "more": "<p><strong>中文摘要</strong>：Nest。家居能源、保暖及合資格改善支援。</p><p>適用範圍：威爾斯；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.wales/nest\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "福利核對",
+        "region": "威爾斯",
+        "desc": "政府資助的福利核對及申請協助入口。",
+        "chips": [
+          "免費諮詢"
+        ],
+        "keywords": "Claim What’s Yours",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.wales/claim-whats-yours-campaign"
+        },
+        "more": "<p><strong>中文摘要</strong>：Claim What’s Yours。政府資助的福利核對及申請協助入口。</p><p>適用範圍：威爾斯；類型：免費諮詢。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.wales/claim-whats-yours-campaign\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "成人殘障",
+        "region": "蘇格蘭",
+        "desc": "成人殘障申請；不要當作英格蘭PIP同一申請渠道。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Adult Disability Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/adult-disability-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Adult Disability Payment。成人殘障申請；不要當作英格蘭PIP同一申請渠道。</p><p>適用範圍：蘇格蘭；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/adult-disability-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "兒童殘障",
+        "region": "蘇格蘭",
+        "desc": "兒童照顧及行動需要的蘇格蘭支援。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Child Disability Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/child-disability-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Child Disability Payment。兒童照顧及行動需要的蘇格蘭支援。</p><p>適用範圍：蘇格蘭；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/child-disability-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "長者殘障",
+        "region": "蘇格蘭",
+        "desc": "退休年齡人士照顧需要的地區福利。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Pension Age Disability Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/pension-age-disability-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Pension Age Disability Payment。退休年齡人士照顧需要的地區福利。</p><p>適用範圍：蘇格蘭；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/pension-age-disability-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "照顧支付",
+        "region": "蘇格蘭",
+        "desc": "蘇格蘭照顧者付款，另核對附加支援。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Carer Support Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/carer-support-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Carer Support Payment。蘇格蘭照顧者付款，另核對附加支援。</p><p>適用範圍：蘇格蘭；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/carer-support-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "照顧附助",
+        "region": "蘇格蘭",
+        "desc": "Scottish Carer Supplement及Carer Additional Person Payment的當期安排。",
+        "chips": [
+          "附加付款"
+        ],
+        "keywords": "Scottish carer payments",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/browse/benefits/carers"
+        },
+        "more": "<p><strong>中文摘要</strong>：Scottish carer payments。Scottish Carer Supplement及Carer Additional Person Payment的當期安排。</p><p>適用範圍：蘇格蘭；類型：附加付款。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/browse/benefits/carers\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "青年照顧",
+        "region": "蘇格蘭",
+        "desc": "年輕照顧者的地區補助。",
+        "chips": [
+          "補助"
+        ],
+        "keywords": "Young Carer Grant",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/young-carer-grant"
+        },
+        "more": "<p><strong>中文摘要</strong>：Young Carer Grant。年輕照顧者的地區補助。</p><p>適用範圍：蘇格蘭；類型：補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/young-carer-grant\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "兒童付款",
+        "region": "蘇格蘭",
+        "desc": "低收入家庭兒童付款，按年齡及福利條件。",
+        "chips": [
+          "現金"
+        ],
+        "keywords": "Scottish Child Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/scottish-child-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Scottish Child Payment。低收入家庭兒童付款，按年齡及福利條件。</p><p>適用範圍：蘇格蘭；類型：現金。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/scottish-child-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "起步補助",
+        "region": "蘇格蘭",
+        "desc": "孕產、早教及入學階段的不同支援。",
+        "chips": [
+          "補助"
+        ],
+        "keywords": "Best Start Grant",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/best-start-grant-best-start-foods"
+        },
+        "more": "<p><strong>中文摘要</strong>：Best Start Grant。孕產、早教及入學階段的不同支援。</p><p>適用範圍：蘇格蘭；類型：補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/best-start-grant-best-start-foods\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "起步食品",
+        "region": "蘇格蘭",
+        "desc": "孕婦及幼童健康食品支援。",
+        "chips": [
+          "食品支援"
+        ],
+        "keywords": "Best Start Foods",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/best-start-grant-best-start-foods"
+        },
+        "more": "<p><strong>中文摘要</strong>：Best Start Foods。孕婦及幼童健康食品支援。</p><p>適用範圍：蘇格蘭；類型：食品支援。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/best-start-grant-best-start-foods\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "冬季暖助",
+        "region": "蘇格蘭",
+        "desc": "Pension Age Winter Heating、Winter Heating及Child Winter Heating等分項核對。",
+        "chips": [
+          "季節付款"
+        ],
+        "keywords": "Scottish heating support",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/browse/benefits/heating-and-housing"
+        },
+        "more": "<p><strong>中文摘要</strong>：Scottish heating support。Pension Age Winter Heating、Winter Heating及Child Winter Heating等分項核對。</p><p>適用範圍：蘇格蘭；類型：季節付款。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/browse/benefits/heating-and-housing\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "蘇格蘭急助",
+        "region": "蘇格蘭",
+        "desc": "Crisis Grant及Community Care Grant，向地方議會申請。",
+        "chips": [
+          "酌情補助"
+        ],
+        "keywords": "Scottish Welfare Fund",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/scottish-welfare-fund"
+        },
+        "more": "<p><strong>中文摘要</strong>：Scottish Welfare Fund。Crisis Grant及Community Care Grant，向地方議會申請。</p><p>適用範圍：蘇格蘭；類型：酌情補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/scottish-welfare-fund\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "喪葬支援",
+        "region": "蘇格蘭",
+        "desc": "蘇格蘭喪葬開支支援及責任資料。",
+        "chips": [
+          "指定用途"
+        ],
+        "keywords": "Funeral Support Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/funeral-support-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Funeral Support Payment。蘇格蘭喪葬開支支援及責任資料。</p><p>適用範圍：蘇格蘭；類型：指定用途。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/funeral-support-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "就業起步",
+        "region": "蘇格蘭",
+        "desc": "開始工作相關費用及年齡、福利條件核對。",
+        "chips": [
+          "補助"
+        ],
+        "keywords": "Job Start Payment",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.mygov.scot/job-start-payment"
+        },
+        "more": "<p><strong>中文摘要</strong>：Job Start Payment。開始工作相關費用及年齡、福利條件核對。</p><p>適用範圍：蘇格蘭；類型：補助。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.mygov.scot/job-start-payment\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "北愛福利",
+        "region": "北愛爾蘭",
+        "desc": "UC、PIP、ESA、照顧、退休及家庭項目由北愛渠道核對。",
+        "chips": [
+          "官方目錄"
+        ],
+        "keywords": "Northern Ireland benefits",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nidirect.gov.uk/information-and-services/benefits-and-money/benefits-and-financial-support"
+        },
+        "more": "<p><strong>中文摘要</strong>：Northern Ireland benefits。UC、PIP、ESA、照顧、退休及家庭項目由北愛渠道核對。</p><p>適用範圍：北愛爾蘭；類型：官方目錄。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.nidirect.gov.uk/information-and-services/benefits-and-money/benefits-and-financial-support\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "北愛急助",
+        "region": "北愛爾蘭",
+        "desc": "危機支援、是否須還款及申請條件須逐項核對。",
+        "chips": [
+          "補助或貸款"
+        ],
+        "keywords": "Discretionary Support",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nidirect.gov.uk/articles/discretionary-support"
+        },
+        "more": "<p><strong>中文摘要</strong>：Discretionary Support。危機支援、是否須還款及申請條件須逐項核對。</p><p>適用範圍：北愛爾蘭；類型：補助或貸款。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.nidirect.gov.uk/articles/discretionary-support\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "地方制度",
+        "title": "北愛房稅",
+        "region": "北愛爾蘭",
+        "desc": "Domestic rates、Rate Relief及住房補助，不套用Council Tax規則。",
+        "chips": [
+          "住房減免"
+        ],
+        "keywords": "Rate Relief and Housing Benefit",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.nidirect.gov.uk/articles/how-much-housing-benefit-and-rate-relief-homeowner-can-get"
+        },
+        "more": "<p><strong>中文摘要</strong>：Rate Relief and Housing Benefit。Domestic rates、Rate Relief及住房補助，不套用Council Tax規則。</p><p>適用範圍：北愛爾蘭；類型：住房減免。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.nidirect.gov.uk/articles/how-much-housing-benefit-and-rate-relief-homeowner-can-get\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "終末支援",
+        "region": "四區渠道有別",
+        "desc": "與醫護核對所需證明及相應福利的特別程序。",
+        "chips": [
+          "加快程序"
+        ],
+        "keywords": "Special rules for end of life",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/benefits-end-of-life"
+        },
+        "more": "<p><strong>中文摘要</strong>：Special rules for end of life。與醫護核對所需證明及相應福利的特別程序。</p><p>適用範圍：四區渠道有別；類型：加快程序。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/benefits-end-of-life\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "特別補償",
+        "region": "英國；個別制度",
+        "desc": "退役軍人、礦業職業病、間皮瘤及疫苗損害等另按專門制度核對。",
+        "chips": [
+          "指定申索"
+        ],
+        "keywords": "Specialist compensation",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/browse/benefits/disability"
+        },
+        "more": "<p><strong>中文摘要</strong>：Specialist compensation。退役軍人、礦業職業病、間皮瘤及疫苗損害等另按專門制度核對。</p><p>適用範圍：英國；個別制度；類型：指定申索。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/browse/benefits/disability\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "既有福利",
+        "region": "依既有個案",
+        "desc": "舊制收入補助、稅務抵免、DLA等先核對轉制及既有決定，不當作普遍新申請渠道。",
+        "chips": [
+          "既有紀錄"
+        ],
+        "keywords": "Legacy benefits",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/browse/benefits/manage-your-benefit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Legacy benefits。舊制收入補助、稅務抵免、DLA等先核對轉制及既有決定，不當作普遍新申請渠道。</p><p>適用範圍：依既有個案；類型：既有紀錄。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/browse/benefits/manage-your-benefit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "決定覆核",
+        "region": "大不列顛；分區另查",
+        "desc": "整理決定信、理由、證據與截止；複雜爭議轉介專業顧問。",
+        "chips": [
+          "行政程序"
+        ],
+        "keywords": "Mandatory reconsideration",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/mandatory-reconsideration"
+        },
+        "more": "<p><strong>中文摘要</strong>：Mandatory reconsideration。整理決定信、理由、證據與截止；複雜爭議轉介專業顧問。</p><p>適用範圍：大不列顛；分區另查；類型：行政程序。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/mandatory-reconsideration\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "福利申訴",
+        "region": "大不列顛；分區另查",
+        "desc": "整理時序及文件，法院或審裁處代理另行安排。",
+        "chips": [
+          "行政程序"
+        ],
+        "keywords": "Benefit appeal",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/appeal-benefit-decision"
+        },
+        "more": "<p><strong>中文摘要</strong>：Benefit appeal。整理時序及文件，法院或審裁處代理另行安排。</p><p>適用範圍：大不列顛；分區另查；類型：行政程序。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/appeal-benefit-decision\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "授權代理",
+        "region": "大不列顛；分區另查",
+        "desc": "一般協助授權不等於正式受委任管理福利。",
+        "chips": [
+          "授權程序"
+        ],
+        "keywords": "DWP appointee",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/become-appointee-for-someone-claiming-benefits"
+        },
+        "more": "<p><strong>中文摘要</strong>：DWP appointee。一般協助授權不等於正式受委任管理福利。</p><p>適用範圍：大不列顛；分區另查；類型：授權程序。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/become-appointee-for-someone-claiming-benefits\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "訪視支援",
+        "region": "大不列顛；分區另查",
+        "desc": "需要額外協助人士的官方訪視安排。",
+        "chips": [
+          "申請支援"
+        ],
+        "keywords": "Benefit support visits",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/support-visit-benefit-claim"
+        },
+        "more": "<p><strong>中文摘要</strong>：Benefit support visits。需要額外協助人士的官方訪視安排。</p><p>適用範圍：大不列顛；分區另查；類型：申請支援。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/support-visit-benefit-claim\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "欠款扣回",
+        "region": "大不列顛；分區另查",
+        "desc": "核對通知、扣回及覆核安排，避免忽略期限。",
+        "chips": [
+          "紀錄核對"
+        ],
+        "keywords": "Benefit overpayments",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/benefit-overpayments"
+        },
+        "more": "<p><strong>中文摘要</strong>：Benefit overpayments。核對通知、扣回及覆核安排，避免忽略期限。</p><p>適用範圍：大不列顛；分區另查；類型：紀錄核對。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/benefit-overpayments\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "變更申報",
+        "region": "依福利及地區",
+        "desc": "工作、收入、住址、住院與照顧變化需按所領福利申報。",
+        "chips": [
+          "行政程序"
+        ],
+        "keywords": "Change of circumstances",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/browse/benefits/manage-your-benefit"
+        },
+        "more": "<p><strong>中文摘要</strong>：Change of circumstances。工作、收入、住址、住院與照顧變化需按所領福利申報。</p><p>適用範圍：依福利及地區；類型：行政程序。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/browse/benefits/manage-your-benefit\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      },
+      {
+        "tab": "申請跟進",
+        "title": "移民條件",
+        "region": "英國",
+        "desc": "居留、慣常居住、跨境及NRPF須個別核對；移民法律問題轉介持牌專業人士。",
+        "chips": [
+          "資格核對"
+        ],
+        "keywords": "Public funds restrictions",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.gov.uk/government/publications/public-funds--2"
+        },
+        "more": "<p><strong>中文摘要</strong>：Public funds restrictions。居留、慣常居住、跨境及NRPF須個別核對；移民法律問題轉介持牌專業人士。</p><p>適用範圍：英國；類型：資格核對。</p><p>申請前核對官方當期資格、金額、互相影響及期限。此項收錄供查詢與文件協助，不代表每位客戶均符合資格。</p><p>來源：<a href=\"https://www.gov.uk/government/publications/public-funds--2\" target=\"_blank\" rel=\"noopener\">官方項目或分類入口</a>；目錄整理日期：2027-01-02。</p>"
+      }
+    ]
+  }
+}

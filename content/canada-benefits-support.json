@@ -1,0 +1,146 @@
+{
+  "slug": "canada-benefits-support",
+  "path": "/zh/services/canada-benefits-support/",
+  "name": "加國福利",
+  "country": "加拿大",
+  "agency": "Service Canada、CRA及省政府",
+  "official": "https://www.canada.ca/en/services/benefits.html",
+  "region": "北美",
+  "programs": [
+    "Canada Child Benefit、托育支援",
+    "Employment Insurance及病假／育兒給付",
+    "Canada Disability Benefit、CPP Disability",
+    "CPP、OAS、GIS",
+    "省級社會援助、住房及能源支援",
+    "Benefits Finder、省及領地福利"
+  ],
+  "titleZh": "加國福利｜加拿大福利申領、官方渠道與文件協助｜海外督導 OTC",
+  "summary": "加拿大福利申領協助：家庭、就業病假、殘障照顧、退休、住房與低收入支援；官方渠道、文件準備、授權聯絡及進度跟進，評估報價。",
+  "summaryZh": "加拿大福利項目索引及文件協助，依當地身份、居住、供款及家庭條件核對。",
+  "shareImageZh": "/assets/social/canada-benefits-support-share-20270102.png",
+  "socialImageVersion": "v=20270102",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2027-01-02",
+  "directory": {
+    "title": "項目索引",
+    "subtitle": "按類型查看主要查詢方向；須再到官方入口確認個別項目。本頁不聲稱已完整列出每個省、州、市鎮及短期方案。",
+    "tabs": [
+      {
+        "id": "家庭育兒",
+        "label": "家庭育兒"
+      },
+      {
+        "id": "就業病假",
+        "label": "就業病假"
+      },
+      {
+        "id": "殘障照顧",
+        "label": "殘障照顧"
+      },
+      {
+        "id": "退休喪親",
+        "label": "退休喪親"
+      },
+      {
+        "id": "住房低收",
+        "label": "住房低收"
+      },
+      {
+        "id": "官方查詢",
+        "label": "官方查詢"
+      }
+    ],
+    "searchPlaceholder": "搜尋 項目、住房、育兒",
+    "groupTitle": "查詢方向",
+    "tipLabel": "資格材料",
+    "tip": "國籍不等於資格；居留身份、實際居住、等待期、供款、收入資產與家庭狀況按項目分別核對。",
+    "cards": [
+      {
+        "tab": "家庭育兒",
+        "title": "家庭育兒",
+        "region": "加拿大",
+        "chips": [
+          "官方項目索引"
+        ],
+        "desc": "Canada Child Benefit、托育支援。辦理前按所在地及個人情況核對具體項目；準備子女、家庭關係、出生及實際照顧安排。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/services/benefits.html"
+        },
+        "more": "<p><strong>加拿大項目索引</strong>：Canada Child Benefit、托育支援。</p><p>主管渠道：Service Canada、CRA及省政府。本頁列出查詢方向，不代表上述項目可全部同時領取或向同一機關提交。</p><p>材料方向：子女、家庭關係、出生及實際照顧安排。正式表格、資格、開放狀態、金額及期限，須進入官方網站按項目核對。</p><p>來源：<a href=\"https://www.canada.ca/en/services/benefits.html\" target=\"_blank\" rel=\"noopener\">官方主管機關入口</a>；目錄整理2027-01-02。OTC不把入口連通當作個人資格已核准。</p>"
+      },
+      {
+        "tab": "就業病假",
+        "title": "就業病假",
+        "region": "加拿大",
+        "chips": [
+          "官方項目索引"
+        ],
+        "desc": "Employment Insurance及病假／育兒給付。辦理前按所在地及個人情況核對具體項目；準備工作、薪資、終止僱傭、疾病及供款紀錄。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/services/benefits.html"
+        },
+        "more": "<p><strong>加拿大項目索引</strong>：Employment Insurance及病假／育兒給付。</p><p>主管渠道：Service Canada、CRA及省政府。本頁列出查詢方向，不代表上述項目可全部同時領取或向同一機關提交。</p><p>材料方向：工作、薪資、終止僱傭、疾病及供款紀錄。正式表格、資格、開放狀態、金額及期限，須進入官方網站按項目核對。</p><p>來源：<a href=\"https://www.canada.ca/en/services/benefits.html\" target=\"_blank\" rel=\"noopener\">官方主管機關入口</a>；目錄整理2027-01-02。OTC不把入口連通當作個人資格已核准。</p>"
+      },
+      {
+        "tab": "殘障照顧",
+        "title": "殘障照顧",
+        "region": "加拿大",
+        "chips": [
+          "官方項目索引"
+        ],
+        "desc": "Canada Disability Benefit、CPP Disability。辦理前按所在地及個人情況核對具體項目；準備健康與功能影響、照顧需要、專業評估。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/services/benefits.html"
+        },
+        "more": "<p><strong>加拿大項目索引</strong>：Canada Disability Benefit、CPP Disability。</p><p>主管渠道：Service Canada、CRA及省政府。本頁列出查詢方向，不代表上述項目可全部同時領取或向同一機關提交。</p><p>材料方向：健康與功能影響、照顧需要、專業評估。正式表格、資格、開放狀態、金額及期限，須進入官方網站按項目核對。</p><p>來源：<a href=\"https://www.canada.ca/en/services/benefits.html\" target=\"_blank\" rel=\"noopener\">官方主管機關入口</a>；目錄整理2027-01-02。OTC不把入口連通當作個人資格已核准。</p>"
+      },
+      {
+        "tab": "退休喪親",
+        "title": "退休喪親",
+        "region": "加拿大",
+        "chips": [
+          "官方項目索引"
+        ],
+        "desc": "CPP、OAS、GIS。辦理前按所在地及個人情況核對具體項目；準備年齡、年資、退休或親屬身故證明。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/services/benefits.html"
+        },
+        "more": "<p><strong>加拿大項目索引</strong>：CPP、OAS、GIS。</p><p>主管渠道：Service Canada、CRA及省政府。本頁列出查詢方向，不代表上述項目可全部同時領取或向同一機關提交。</p><p>材料方向：年齡、年資、退休或親屬身故證明。正式表格、資格、開放狀態、金額及期限，須進入官方網站按項目核對。</p><p>來源：<a href=\"https://www.canada.ca/en/services/benefits.html\" target=\"_blank\" rel=\"noopener\">官方主管機關入口</a>；目錄整理2027-01-02。OTC不把入口連通當作個人資格已核准。</p>"
+      },
+      {
+        "tab": "住房低收",
+        "title": "住房低收",
+        "region": "加拿大",
+        "chips": [
+          "官方項目索引"
+        ],
+        "desc": "省級社會援助、住房及能源支援。辦理前按所在地及個人情況核對具體項目；準備收入資產、租約、家庭成員及地方住址。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/services/benefits.html"
+        },
+        "more": "<p><strong>加拿大項目索引</strong>：省級社會援助、住房及能源支援。</p><p>主管渠道：Service Canada、CRA及省政府。本頁列出查詢方向，不代表上述項目可全部同時領取或向同一機關提交。</p><p>材料方向：收入資產、租約、家庭成員及地方住址。正式表格、資格、開放狀態、金額及期限，須進入官方網站按項目核對。</p><p>來源：<a href=\"https://www.canada.ca/en/services/benefits.html\" target=\"_blank\" rel=\"noopener\">官方主管機關入口</a>；目錄整理2027-01-02。OTC不把入口連通當作個人資格已核准。</p>"
+      },
+      {
+        "tab": "官方查詢",
+        "title": "官方查詢",
+        "region": "加拿大",
+        "chips": [
+          "官方項目索引"
+        ],
+        "desc": "Benefits Finder、省及領地福利。辦理前按所在地及個人情況核對具體項目；準備既有申請編號、通知、決定信及官方回覆。",
+        "primary": {
+          "label": "官方說明",
+          "href": "https://www.canada.ca/en/services/benefits.html"
+        },
+        "more": "<p><strong>加拿大項目索引</strong>：Benefits Finder、省及領地福利。</p><p>主管渠道：Service Canada、CRA及省政府。本頁列出查詢方向，不代表上述項目可全部同時領取或向同一機關提交。</p><p>材料方向：既有申請編號、通知、決定信及官方回覆。正式表格、資格、開放狀態、金額及期限，須進入官方網站按項目核對。</p><p>來源：<a href=\"https://www.canada.ca/en/services/benefits.html\" target=\"_blank\" rel=\"noopener\">官方主管機關入口</a>；目錄整理2027-01-02。OTC不把入口連通當作個人資格已核准。</p>"
+      }
+    ]
+  }
+}

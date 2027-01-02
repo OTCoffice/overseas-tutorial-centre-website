@@ -1,0 +1,646 @@
+{
+  "slug": "benefits-claims",
+  "path": "/zh/services/benefits-claims/",
+  "name": "福利申領",
+  "titleZh": "福利申領｜43個先進經濟體的福利與文件協助｜海外督導 OTC",
+  "summary": "43個國家與地區的福利申領入口：家庭、殘障、照顧、病假失業、住房、退休、教育及急難支援。按國家查看官方渠道，文件整理、填表協助與授權跟進，評估報價。",
+  "summaryZh": "43個國家與地區：官方渠道、材料準備、填表協助與授權跟進。",
+  "shareImageZh": "/assets/social/benefits-claims-share-20270102.png",
+  "socialImageVersion": "v=20270102",
+  "socialImageWidth": 1200,
+  "socialImageHeight": 600,
+  "socialImageSource": "share-only",
+  "updated": "2027-01-02",
+  "directory": {
+    "title": "國家地區",
+    "subtitle": "先選實際居住地，查看該地福利及主管機關。",
+    "tabs": [
+      {
+        "id": "歐洲",
+        "label": "歐洲"
+      },
+      {
+        "id": "北美",
+        "label": "北美"
+      },
+      {
+        "id": "大洋洲",
+        "label": "大洋洲"
+      },
+      {
+        "id": "亞洲",
+        "label": "亞洲"
+      },
+      {
+        "id": "美洲地區",
+        "label": "美洲地區"
+      }
+    ],
+    "searchPlaceholder": "搜尋 國家、地區",
+    "groupTitle": "國家與地區",
+    "cards": [
+      {
+        "title": "英國福利",
+        "tab": "歐洲",
+        "region": "英國",
+        "desc": "DWP、HMRC及四地主管機關。97項福利及行政事項。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/uk-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.gov.uk/browse/benefits"
+        }
+      },
+      {
+        "title": "美國福利",
+        "tab": "北美",
+        "region": "美國",
+        "desc": "USA.gov、SSA及州政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/us-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.usa.gov/benefits"
+        }
+      },
+      {
+        "title": "加國福利",
+        "tab": "北美",
+        "region": "加拿大",
+        "desc": "Service Canada、CRA及省政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/canada-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.canada.ca/en/services/benefits.html"
+        }
+      },
+      {
+        "title": "澳洲福利",
+        "tab": "大洋洲",
+        "region": "澳洲",
+        "desc": "Services Australia、州及領地政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/australia-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.servicesaustralia.gov.au/"
+        }
+      },
+      {
+        "title": "紐國福利",
+        "tab": "大洋洲",
+        "region": "紐西蘭",
+        "desc": "Work and Income、Inland Revenue。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/new-zealand-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.workandincome.govt.nz/products/a-z-benefits"
+        }
+      },
+      {
+        "title": "愛國福利",
+        "tab": "歐洲",
+        "region": "愛爾蘭",
+        "desc": "Department of Social Protection、Intreo、HSE。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/ireland-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.gov.ie/en/department-of-social-protection/"
+        }
+      },
+      {
+        "title": "德國福利",
+        "tab": "歐洲",
+        "region": "德國",
+        "desc": "Bundesagentur für Arbeit、Familienkasse、地方機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/germany-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.arbeitsagentur.de/"
+        }
+      },
+      {
+        "title": "法國福利",
+        "tab": "歐洲",
+        "region": "法國",
+        "desc": "CAF、France Travail、Assurance Maladie。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/france-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.caf.fr/allocataires/aides-et-demarches"
+        }
+      },
+      {
+        "title": "日本福利",
+        "tab": "亞洲",
+        "region": "日本",
+        "desc": "厚生勞動省、年金機構及市區町村。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/japan-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.mhlw.go.jp/english/"
+        }
+      },
+      {
+        "title": "韓國福利",
+        "tab": "亞洲",
+        "region": "韓國",
+        "desc": "Bokjiro、保健福祉部及地方窗口。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/south-korea-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.bokjiro.go.kr/"
+        }
+      },
+      {
+        "title": "星國福利",
+        "tab": "亞洲",
+        "region": "新加坡",
+        "desc": "SupportGoWhere、MSF、CPF及HDB。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/singapore-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://supportgowhere.life.gov.sg/"
+        }
+      },
+      {
+        "title": "香港福利",
+        "tab": "亞洲",
+        "region": "香港",
+        "desc": "社會福利署、在職家庭津貼辦事處。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/hong-kong-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.swd.gov.hk/"
+        }
+      },
+      {
+        "title": "澳門福利",
+        "tab": "亞洲",
+        "region": "澳門",
+        "desc": "社會工作局、社會保障基金。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/macao-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.ias.gov.mo/"
+        }
+      },
+      {
+        "title": "台灣福利",
+        "tab": "亞洲",
+        "region": "台灣",
+        "desc": "衛福部、勞保局及地方政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/taiwan-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.mohw.gov.tw/"
+        }
+      },
+      {
+        "title": "以國福利",
+        "tab": "亞洲",
+        "region": "以色列",
+        "desc": "National Insurance Institute及地方機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/israel-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.btl.gov.il/English%20Homepage/Pages/default.aspx"
+        }
+      },
+      {
+        "title": "奧國福利",
+        "tab": "歐洲",
+        "region": "奧地利",
+        "desc": "聯邦入口、AMS及州政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/austria-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.oesterreich.gv.at/"
+        }
+      },
+      {
+        "title": "比國福利",
+        "tab": "歐洲",
+        "region": "比利時",
+        "desc": "Social Security Belgium、區域機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/belgium-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.socialsecurity.be/"
+        }
+      },
+      {
+        "title": "荷國福利",
+        "tab": "歐洲",
+        "region": "荷蘭",
+        "desc": "SVB、UWV、Dienst Toeslagen及市政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/netherlands-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.svb.nl/en/"
+        }
+      },
+      {
+        "title": "盧國福利",
+        "tab": "歐洲",
+        "region": "盧森堡",
+        "desc": "Guichet、CAE、ADEM及社保機構。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/luxembourg-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://guichet.public.lu/en/citoyens.html"
+        }
+      },
+      {
+        "title": "瑞士福利",
+        "tab": "歐洲",
+        "region": "瑞士",
+        "desc": "聯邦、州及市鎮機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/switzerland-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.ch.ch/en/"
+        }
+      },
+      {
+        "title": "列支福利",
+        "tab": "歐洲",
+        "region": "列支敦士登",
+        "desc": "Landesverwaltung、AHV-IV-FAK。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/liechtenstein-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.llv.li/"
+        }
+      },
+      {
+        "title": "冰島福利",
+        "tab": "歐洲",
+        "region": "冰島",
+        "desc": "Island.is、TR及勞動機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/iceland-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://island.is/en"
+        }
+      },
+      {
+        "title": "挪威福利",
+        "tab": "歐洲",
+        "region": "挪威",
+        "desc": "NAV、Husbanken及地方政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/norway-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.nav.no/en/home"
+        }
+      },
+      {
+        "title": "瑞典福利",
+        "tab": "歐洲",
+        "region": "瑞典",
+        "desc": "Försäkringskassan、退休及市政機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/sweden-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.forsakringskassan.se/english"
+        }
+      },
+      {
+        "title": "芬蘭福利",
+        "tab": "歐洲",
+        "region": "芬蘭",
+        "desc": "Kela、就業基金及地方服務。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/finland-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.kela.fi/"
+        }
+      },
+      {
+        "title": "丹麥福利",
+        "tab": "歐洲",
+        "region": "丹麥",
+        "desc": "Udbetaling Danmark、市政府及失業基金。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/denmark-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://lifeindenmark.borger.dk/"
+        }
+      },
+      {
+        "title": "愛沙福利",
+        "tab": "歐洲",
+        "region": "愛沙尼亞",
+        "desc": "Social Insurance Board、Töötukassa。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/estonia-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://sotsiaalkindlustusamet.ee/en"
+        }
+      },
+      {
+        "title": "拉國福利",
+        "tab": "歐洲",
+        "region": "拉脫維亞",
+        "desc": "VSAA、NVA及地方政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/latvia-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.vsaa.gov.lv/en"
+        }
+      },
+      {
+        "title": "立國福利",
+        "tab": "歐洲",
+        "region": "立陶宛",
+        "desc": "Sodra、SPIS及市政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/lithuania-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.sodra.lt/en/"
+        }
+      },
+      {
+        "title": "捷克福利",
+        "tab": "歐洲",
+        "region": "捷克",
+        "desc": "MPSV、Labour Office、ČSSZ。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/czechia-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.mpsv.cz/en"
+        }
+      },
+      {
+        "title": "斯伐福利",
+        "tab": "歐洲",
+        "region": "斯洛伐克",
+        "desc": "勞動社會家庭部、Sociálna poisťovňa。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/slovakia-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.employment.gov.sk/en/"
+        }
+      },
+      {
+        "title": "斯文福利",
+        "tab": "歐洲",
+        "region": "斯洛文尼亞",
+        "desc": "社會保障機關、CSD、ZPIZ。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/slovenia-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.gov.si/en/policies/social-security/"
+        }
+      },
+      {
+        "title": "克國福利",
+        "tab": "歐洲",
+        "region": "克羅地亞",
+        "desc": "政府入口、HZMO、HZZ、HZZO。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/croatia-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://gov.hr/en"
+        }
+      },
+      {
+        "title": "保國福利",
+        "tab": "歐洲",
+        "region": "保加利亞",
+        "desc": "NSSI、Social Assistance Agency。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/bulgaria-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.nssi.bg/en/"
+        }
+      },
+      {
+        "title": "意國福利",
+        "tab": "歐洲",
+        "region": "意大利",
+        "desc": "INPS、地方市政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/italy-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.inps.it/"
+        }
+      },
+      {
+        "title": "西國福利",
+        "tab": "歐洲",
+        "region": "西班牙",
+        "desc": "Seguridad Social、SEPE及自治區。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/spain-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.seg-social.es/"
+        }
+      },
+      {
+        "title": "葡國福利",
+        "tab": "歐洲",
+        "region": "葡萄牙",
+        "desc": "Segurança Social、IEFP及市政府。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/portugal-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.seg-social.pt/"
+        }
+      },
+      {
+        "title": "希國福利",
+        "tab": "歐洲",
+        "region": "希臘",
+        "desc": "政府入口、OPEKA、DYPA、e-EFKA。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/greece-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.gov.gr/en"
+        }
+      },
+      {
+        "title": "塞國福利",
+        "tab": "歐洲",
+        "region": "塞浦路斯",
+        "desc": "政府入口、社保及福利管理機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/cyprus-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.gov.cy/"
+        }
+      },
+      {
+        "title": "馬國福利",
+        "tab": "歐洲",
+        "region": "馬耳他",
+        "desc": "Department of Social Security。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/malta-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://socialsecurity.gov.mt/"
+        }
+      },
+      {
+        "title": "安國福利",
+        "tab": "歐洲",
+        "region": "安道爾",
+        "desc": "CASS、政府社會事務部門。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/andorra-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.cass.ad/"
+        }
+      },
+      {
+        "title": "聖馬福利",
+        "tab": "歐洲",
+        "region": "聖馬力諾",
+        "desc": "Istituto per la Sicurezza Sociale。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/san-marino-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.iss.sm/"
+        }
+      },
+      {
+        "title": "波多福利",
+        "tab": "美洲地區",
+        "region": "波多黎各",
+        "desc": "波多黎各政府及相關聯邦機關。6類項目及申請準備。",
+        "primary": {
+          "label": "查看專頁",
+          "href": "/zh/services/puerto-rico-benefits-support/"
+        },
+        "secondary": {
+          "label": "官方入口",
+          "href": "https://www.pr.gov/"
+        }
+      }
+    ]
+  }
+}
