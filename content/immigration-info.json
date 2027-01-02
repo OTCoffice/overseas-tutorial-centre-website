@@ -618,7 +618,8 @@
         },
         "group": "central-europe"
       },
-      {
+      {"tab": "oc", "id": "au-407", "region": "澳洲", "badge": "職業培訓", "title": "407簽證", "chips": ["培訓簽", "需擔保", "最長兩年"], "desc": "工作場所職業培訓簽證，須擔保和提名獲批、境外遞簽，主申請人簽證費 535 澳元。", "primary": {"label": "官方說明", "href": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/training-407"}, "secondary": {"label": "查看專頁", "href": "/zh/services/australia-407-training/"}, "group": "oceania"},
+   {
         "tab": "oc",
         "id": "au-work",
         "region": "澳洲",

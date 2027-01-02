@@ -26,7 +26,7 @@ for (const c of data.directory.cards) {
   const facts = HF[href.replace(/\/$/, '')] || HF[href] || [];
   let more = '';
   if (d && !/^Overseas Tutorial Centre Ltd|^海外督導 OTC 中文官網/.test(unesc(d))) more += `<p>${esc(unesc(d))}</p>`;
-  if (facts.length) more += `<ul>${facts.map(x => `<li><b>${esc(x.label)}：</b>${esc(x.value)}${x.note ? `（${esc(x.note)}）` : ''}</li>`).join('')}</ul>`;
+  if (facts.length) more += `<ul>${facts.map(x => `<li><b>${esc(x.label ?? x.value)}：</b>${esc(x.label ? x.value : x.count)}${x.note ? `（${esc(x.note)}）` : ''}</li>`).join('')}</ul>`;
   if (!more) continue;
   more += `<p><small>來源：OTC 專頁《${esc(name)}》整理${c.primary ? '；官方原文見「官方說明」' : ''}。專頁列有核對日期，申請前以官方最新公布為準。</small></p>`;
   c.more = more;
